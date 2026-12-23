@@ -1,5 +1,7 @@
 # Module B plans: status (2026-12-22)
 
+**LOCKED 23 Dec 2026 (night): all 20 classes.** Past questions: zero misses. Mind map in each. Fresh listeners: every class 8 or more after its fixes. Notes below are history.
+
 Plans: `../inbox/gemini_ABM_PLAN_B_r1.md` (B01–B08), `…_part2.md` (B09–B16 and the audit). **Accepted, with these corrections. This file wins.**
 All 42 sub-topics placed; the sums recomputed, right. Order B01 → B16 stands; three splits by topic since (B06, B07, B08 each have a "b" class). Tuckman's group stages are taught once, in B06.
 

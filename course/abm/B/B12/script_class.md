@@ -1,6 +1,6 @@
 # B12 · "Finding What a Rating Cannot See" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B12 + B_status.md + gemini_ABM_DEPTH_BD_r1.md rows B5.3–B5.6. Course order: B11 → B12 → B13.
 
@@ -72,7 +72,7 @@ N009 · Harshad closes the cabin door and asks Prerna to sit down. Notice what h
 
 > 1 S: Harshad's cabin, Vadodara branch · two chairs across a clean desk, door shut
 
-N010 · In Human Resources management, employee counselling is a confidential, supportive discussion aimed at helping an employee understand a work or personal difficulty and find a workable way forward.
+N010 · In Human Resources, employee counselling is simply a private, supportive talk to help an officer understand a work or personal difficulty and find a practical way forward.
 
 > 1 N: "Employee Counselling: confidential, supportive talk to uncover root cause & build a way forward" [F2]
 
@@ -128,7 +128,7 @@ N023 · Notice the exam trap here. If a question mentions Carl Rogers or asks wh
 
 > 1 B: "Trap watch: Rogers / no advice = Non-Directive · Eclectic / shared = Participative"
 
-N024 · Lock in our first memory line: Directive tells, Non-directive listens, Participative builds together.
+N024 · Keep our first memory line close: Directive tells, Non-directive listens, Participative builds together.
 
 > 1 C: Hook 1 · "Directive tells, Non-directive listens, Participative builds together"
 
@@ -150,7 +150,7 @@ N028 · Both officers know how to appraise a working-capital limit. Both know Re
 
 > 1 N: "Same credit knowledge · different leadership readiness"
 
-N029 · Stop right there. Those two words sound almost identical: competence and competency. Many students treat them as spelling variants. In Human Resources and in your exam, they are not the same thing.
+N029 · Pause here for a moment. Those two words sound almost identical: competence and competency. Many students treat them as spelling variants, yet in Human Resources and in your exam they are not the same thing.
 
 > 1 S: Split board: "Competence" vs "Competency"
 
@@ -178,7 +178,7 @@ N035 · Competency. It describes how the person behaves, and that behaviour trav
 
 > 1 N: "Test A: Competence (task output) · Test B: Competency (personal behaviour) ✓"
 
-N036 · Where did this whole competency movement come from? Remember three milestones and three names, in exact order.
+N036 · Before we open the main competency model, the exam also asks where this whole competency movement came from. Remember three milestones and three names, in exact order.
 
 > 1 S: Timeline card: "1973 McClelland → 1982 Boyatzis → 1993 Spencer & Spencer"
 
@@ -194,7 +194,7 @@ N039 · Third, in nineteen ninety-three, Lyle Spencer and Signe Spencer publishe
 
 > 1 N: "1993 · Lyle & Signe Spencer · 'Competence at Work' (Iceberg Model)" [F5]
 
-N040 · Before we look at the iceberg, lock in our second memory line: Competence is the job's standard; Competency is the person's habit.
+N040 · Before we look at the iceberg, keep our second memory line close: Competence is the job's standard; Competency is the person's habit.
 
 > 1 C: Hook 2 · "Competence is the job's standard; Competency is the person's habit"
 
@@ -234,7 +234,7 @@ N049 · When a bank maps all the competencies required for a role like Regional 
 
 > 1 N: "Competency Mapping: identifying key role competencies & assessing people against them"
 
-N050 · Lock in our third memory line: Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives.
+N050 · Keep our third memory line close: Above the waterline sit Skills and Knowledge; below it sit Self-Concept, Traits, and Motives.
 
 > 1 C: Hook 3 · "Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives"
 
@@ -252,7 +252,7 @@ N053 · Now Jayanth faces the practical question: if Traits, Self-Concept, and M
 
 > 1 S: Ahmedabad Zonal Office conference wing · banner: "Two-Day Leadership Assessment Panel"
 
-N054 · The answer is an Assessment Centre. And stop right here for the single biggest exam trap in this entire chapter.
+N054 · The answer is an Assessment Centre, and here sits the single biggest exam trap in this entire chapter.
 
 > 1 C: "Warning: Assessment Centre ≠ a physical building!"
 
@@ -276,9 +276,9 @@ N059 · Let us walk through all five classic exercises inside Ahmedabad Zonal Of
 
 > 1 M: 5 tiles light up sequentially: "1. In-Basket · 2. LGD · 3. Role Play · 4. Business Game · 5. Case Analysis"
 
-N060 · Day One, nine in the morning. Nirav and Madhuri each walk into a quiet room. On the desk sits a thick tray of twenty-two urgent items: a customer fraud alert, an angry union email, a Reserve Bank of India inspection reminder, a staff leave request, and a large borrower asking for an immediate ad-hoc limit. They have ninety minutes to sort, prioritise, delegate, and write decisions.
+N060 · Day One at nine in the morning, Nirav and Madhuri each walk into a quiet room. On the desk sits a thick tray of twenty-two urgent branch items. There is a customer fraud alert, a reminder about an RBI inspection, a request for an ad-hoc limit, and even a staff leave request. They have ninety minutes to sort them, hand some over, and write their decisions.
 
-> 1 G: Tile 1 "In-Basket Exercise" glows · overflowing desk tray + 90-minute timer [F6]
+> 1 G: Tile 1 "In-Basket Exercise" glows · overflowing desk tray (fraud alert · union email · RBI inspection reminder · leave request · ad-hoc limit request) + 90-minute timer [F6]
 
 N061 · That is the In-Basket Exercise. It simulates a manager's real desk under time pressure, testing prioritisation, delegation, and administrative judgement. Madhuri flags the fraud alert and inspection first, delegates routine leave, and escalates the ad-hoc limit with clear conditions. Nirav tries to answer every routine mail himself and runs out of time on the fraud alert.
 
@@ -296,7 +296,7 @@ N064 · Day One, three in the afternoon. Madhuri walks into a room where a train
 
 > 1 G: Tile 3 "Role Play" glows · candidate facing an actor playing an angry client [F6]
 
-N065 · That is Role Play. A live simulation of a sensitive interpersonal encounter, such as handling an upset customer or a defensive subordinate. Assessors watch empathy, listening, composure, and problem-solving in real time, not what the candidate claims they would do on paper.
+N065 · That is Role Play. It is a live test of a tough face-to-face situation, such as handling an upset customer or a defensive subordinate. Assessors watch empathy, listening, composure, and problem-solving in real time, not what the candidate claims they would do on paper.
 
 > 1 N: "Role Play: live interpersonal simulation → tests empathy, composure & communication" [F6]
 
@@ -322,7 +322,7 @@ N070 · Notice what happened across those two days. Jayanth and his fellow asses
 
 N071 · Now two questions in one, so take a moment. First, a candidate is placed alone at a desk with fifteen urgent memos and emails and one hour to decide what to act on, what to delegate, and what to defer — which exercise is this? Second, if a bank holds a one-hour written multiple-choice test in a big hall called "The Regional Assessment Centre," is that an Assessment Centre?
 
-> 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 7 s
+> 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 10 s
 
 N072 · First, that is the In-Basket exercise. Second, no — calling a building an "Assessment Centre" does not make a written test one. A real Assessment Centre is a multi-exercise, multi-assessor simulation method, never a single test or a room.
 
@@ -350,7 +350,7 @@ N077 · The core principle behind behavioural interviewing is simple: what a per
 
 > 1 N: "Core principle: past behaviour predicts future results [F7] · BEI linked to McClelland (seen in class notes)"
 
-N078 · Now, how do both the interviewer and the candidate keep a real past story crisp, complete, and evidence-based instead of a vague ramble? They use the STAR technique.
+N078 · Now, how do both the interviewer and the candidate keep a real past story clear, complete, and evidence-based instead of a vague ramble? They use the STAR technique.
 
 > 1 S: STAR 4-Block Card appears · "S · T · A · R" [F7]
 
@@ -382,11 +382,11 @@ N085 · Now catch the classic acronym trap before the exam sets it for you: STAR
 
 > 1 S: STAR vs SMART Split Card appears
 
-N086 · SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound. You use SMART when setting future goals in performance planning. STAR stands for Situation, Task, Action, and Result. You use STAR when unpacking real past behaviour in a Behavioural Event Interview.
+N086 · SMART stands for Specific and Measurable, Achievable and Relevant, and Time-bound. You use SMART when setting future goals in performance planning. STAR stands for Situation and Task, then Action and Result. You use STAR when unpacking real past behaviour in a Behavioural Event Interview.
 
 > 1 N: "SMART = future goal-setting (Specific, Measurable, Achievable, Relevant, Time-bound) · STAR = past-behaviour interview (Situation, Task, Action, Result)"
 
-N087 · Lock in our fourth and final memory line: STAR looks back at what you did; SMART looks ahead at what you will hit.
+N087 · Keep our fourth and final memory line close: STAR looks back at what you did; SMART looks ahead at what you will hit.
 
 > 1 C: Hook 4 · "STAR looks back at what you did; SMART looks ahead at what you will hit"
 
@@ -404,7 +404,7 @@ N090 · Let us put all four tools to work on a completely fresh bank and five ex
 
 > 1 S: Konark Bank, Bhubaneswar & Cuttack · cast card: "Subhash (BM) · Komal (Ops) · Ritika (Scale 3) · Tanmay (AGM) · Sabita (Assessor)"
 
-N091 · At the Cuttack branch, the manager, Subhash, notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully, shares his operational concerns, and together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at the regional office in Bhubaneswar, two assessors, Tanmay and Sabita, are running a two-day promotion exercise for Scale Three officer Ritika, including a group problem with no chairperson, a tense customer simulation, and a structured past-incident interview.
+N091 · At the Cuttack branch, the manager is Subhash. He notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully and shares his operational concerns. Together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at the regional office in Bhubaneswar, two assessors, Tanmay and Sabita, run a two-day promotion exercise for Ritika, a Scale Three officer. She gets a group problem with no chairperson. Then a tense customer simulation. Then a structured interview on past incidents.
 
 > 1 C: "Konark Bank Case: Subhash + Komal (branch talk) · Tanmay + Sabita + Ritika (2-day panel + interview)"
 
@@ -516,11 +516,13 @@ N117 · Employee counselling — directive, non-directive, and participative. Co
 
 > 1 M: reveal all 4 nodes "Counselling (3 Styles)" · "Competence vs Competency & Iceberg" · "Assessment Centre (5 Exercises)" · "BEI & STAR vs SMART"
 
+> 1 M: centre "Counselling Competencies Assessment" · "Employee Counselling Styles: Directive tells, Non-directive listens, Carl Rogers; Participative eclectic blends both as equal partners; Four steps: rapport, explore, plan, follow up" · "Competence vs Competency: Competence: job standard, Competency: behaviour (trap); McClelland 1973: test competence rather than intelligence; Boyatzis 1982 Competent Manager, Spencers 1993 Iceberg" · "Competency Iceberg Model: Above waterline: visible Knowledge and Skills; Below waterline: Self-Concept, Traits, and core Motives; Deeper traits harder to see or train" · "Assessment Centres: Multi-exercise multi-assessor process, never a building (trap); Belongs to performance management, not campus hiring; In-Basket, Leaderless Group Discussion, Role Play; Business Game and Case Analysis with presentation" · "BEI and STAR: Probes real past incidents, never hypotheticals; STAR: Situation, Task, Action 60%, Result; STAR looks back, SMART sets future goals"
+
 N118 · Carry our four lines out of the room. Directive tells, Non-directive listens, Participative builds together. Competence is the job's standard; Competency is the person's habit. Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives. STAR looks back at what you did; SMART looks ahead at what you will hit.
 
 > 1 C: 4-hook summary card
 
-N119 · One small exercise before your next shift. Pick one tough moment you handled at your branch in the last six months and write it out in four crisp STAR lines — making sure Action is the longest line on the page.
+N119 · One small exercise before your next shift. Pick one tough moment you handled at your branch in the last six months and write it out in four clear STAR lines, making sure Action is the longest line on the page.
 
 > 1 C: homework card "Write 1 real branch incident in STAR (Situation, Task, Action, Result — make Action the longest)" · C: "You can now (B5.3–B5.6): Separate Directive, Non-Directive & Participative counselling · Distinguish Competence vs Competency & map the Iceberg · Identify all 5 Assessment Centre exercises · Structure a BEI with STAR without confusing it with SMART"
 

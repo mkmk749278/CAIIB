@@ -1,6 +1,6 @@
 # C09 · "Spotless on Thirty-First March, Cracked by Fifth April: Creative Accounting and Related-Party Transactions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed
 - Syllabus: C2.14, C2.15. Facts with opened sources: `gemini_ABM_SCRIPT_C09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhadravati Bank, Belagavi: Avinash, Usha; Malaprabha Cables Limited, Mr. Vasant.
@@ -230,7 +230,7 @@ N054 · Careful here — this is one of the commonest exam misconceptions. A tra
 
 > 1 C: "Key Rule: Related-party deals are NOT illegal — they must be fair (arm's length) and disclosed"
 
-N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. The full list is on the board. Each of them needs the Board's approval, by a resolution at a Board meeting.
+N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. All seven items are shown for you here, from goods and property to services and paid posts. Each of them needs the Board's approval, by a resolution at a Board meeting.
 
 > 1 N: "Companies Act s. 188(1): Board resolution needed for 7 RPT categories (goods, property, leasing, services, agent, office of profit, underwriting)"
 
@@ -451,6 +451,8 @@ N108 · Name four things from memory: the one cash-flow warning that exposes pap
 N109 · Net profit rising while operating cash flow falls warns of paper profit; ordinary course of business plus arm's-length pricing exempts a deal from Section one hundred eighty-eight consent though never from Accounting Standard eighteen disclosure; and a shared director, lender, trade union, public utility or single major customer is not automatically a related party.
 
 > 1 G: "Recap: Profit↑/OCF↓ · Ordinary course + Arm's length (still disclose under AS 18) · Lender/Union/Utility/1 common director excluded"
+
+> 1 M: centre "Creative Accounting and RPTs" · "Window Dressing vs Fraud: Thirty-first March illusion check fifth April; Window dressing grey area fraud forged; Rising profit negative operating cash warns (trap)" · "Balance Sheet Tricks: Channel stuffing violates AS 9 GST mismatch; Capitalising repairs stretching life violates AS 10; AS 6 depreciation merged into AS 10; Evergreening debtors hiding AS 29 provisions" · "Related Party Section 2(76): Directors KMP relatives partnership private companies; Public company director plus over 2%; Holding subsidiary associate and fellow subsidiary; Brother-in-law excluded from Act relative list" · "Ind AS 24 Exclusions: Shared director not automatic Ind AS 24; Joint venture partners lenders trade unions; Public utilities single big customer excluded" · "Section 188 Approvals: Board approval unless ordinary arm's-length; Prior ordinary resolution above rule thresholds; Goods services 10% turnover property net worth; Office of profit over 2.5 lakh monthly" · "Penalties Disclosures Round-Tripping: Related shareholder barred except private 90%; Ratify three months penalty 25L or 5L; AS 18 disclosure required even arm's-length (trap); Round-trip circular trading fabricates turnover debtors"
 
 N110 · The next time you pick up a renewal file at your branch, pull the bank statement for the first five days of April before you celebrate a clean thirty-first March ratio.
 

@@ -136,6 +136,10 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
    "2/3 Share", "+4m", "+1m"). "Which is not true" questions use `UI.svgFourOptions` (A15b `shared.js`): four boards in one
    colour, each lit as the voice reads it. Before zipping, look at a frame inside every long pause and ask: could I answer
    from this screen alone?
+   **The student must be able to answer from the screen alone** (student review of public videos, 2026-12-23): during the
+   whole pause show the full question in plain words, **every option or statement as a readable phrase** ("NRO interest is
+   tax-free", never "NRO · Int."), and **every figure and rate the sum needs**. Use the empty lower half for it. In a case of
+   several steps a small "Given" box keeps all the case figures on screen until the last step.
 5. **Traps:** write the wrong belief, then strike it in coral on the exact word that corrects it.
 6. Each concept ends on a clean 2–4-word anchor held 2–3 s.
 7. Numericals: direction first (should the number go up or down?), then one line per spoken step, earlier lines dimmed;
@@ -146,7 +150,23 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 10. Short tags echo the spoken words ("HALF CHATTER" for "half of that time goes in greetings"), never a new claim.
 11. **Who is who (A16b, 2026-12-22):** every person card carries the right name, place and status from the script (resident / NRI,
     exporter / importer, buyer / seller, bank / customer). A shared drawing has no default person: pass the name each time.
-11. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
+12. **Draw how it works, not boxes with two words** (student review of A05 and A14 plus Claude's look, 2026-12-23). At most one
+    screen in four may be plain cards. Dates and periods = a timeline or calendar; money split = one bar that breaks into its
+    parts; who pays whom = people with moving arrows; a ladder of limits = steps; a comparison = a scale. The object of the
+    story (her $60,000 bill) stays on screen and changes, instead of a new set of boxes.
+13. **Whole words**: "Interest for 90 days", never "Int ÷ 360"; "Without recourse", never "Without".
+14. **The last picture is one full mind map** with every branch the voice names (five topics = five branches), whole on the screen
+    for 5 s, so a student can take a screenshot and revise from it.
+15. **No slide that only says "Asked" or "Exam"**: a small tag in the corner is enough, the idea stays in the middle.
+16. **One anchor picture per class.** Choose the one drawing that carries the class (the seven-stop road of Incoterms, the stacked
+    credit bar) and keep coming back to it: zoom into the part being taught, change it, zoom out again. Two classes must never
+    look like the same slides with other words. When a rule comes from a paper (a letter of credit, a policy, a sanction letter),
+    draw that paper in four short lines and circle the line that matters.
+17. **Numbers:** dollars, euros and pounds take international commas ($125,400), only rupees take lakh commas (₹1,25,400). A
+    calculator string never runs out of its display: shrink it or use two lines. Show every step of a sum, the subtraction in the
+    middle too. Several inputs stand in a small two-column grid with their names, never in one line with commas.
+18. **When a sum needs more time than its pause**, show a small "pause the video" sign beside the countdown.
+19. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
    only between things in different places.
 
 ## Captions

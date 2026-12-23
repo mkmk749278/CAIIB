@@ -1,6 +1,6 @@
 # C21 · "Watching the Loan: Monitoring, Supervision, and Loan Review" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: C6.1, C6.2 monitoring, supervision and loan review. Facts with opened sources: `gemini_ABM_SCRIPT_C21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Ghataprabha Commercial Bank, Gokak: Ningappa, Shantala, loan review officer Nagendra; borrower Gokak Weaves.
@@ -142,6 +142,10 @@ N034 · The fourth tool looks at the business itself. Many banks take a report e
 
 > 1 C: "Tool 4A — QIS (Forms I, II, III) & MSOD: Quarterly funds-flow and operational tracking for large working capital borrowers"
 
+N034a · An older name also comes in the options: Monthly Select Operational Data, or MSOD. It is the same idea, but every month: a few figures of sales, stock and dues from the borrower. If a list of monitoring tools has it, do not strike it off.
+
+> 1 C: "Post-sanction follow-up · MSOD (monthly) · QIS (quarterly) · audited balance sheet (yearly)"
+
 N034b · And once a year, the bank reviews the whole limit with the audited accounts. No limit should run on for years without this.
 
 > 1 C: "Tool 4B — Annual Review / Renewal: Yearly assessment on audited balance sheet"
@@ -197,6 +201,10 @@ N046 · A borrower has three crore rupees of cash credit and two crore of bank g
 N047 · Yes. Three and two make five, and the guarantees count too.
 
 > 1 G: reveal "YES — ₹3 cr (fund) + ₹2 cr (non-fund) = ₹5 cr aggregate exposure"
+
+N047a · One kind of loan is never on this list: crop loans. They are exempt from CRILC. Other farm loans are not.
+
+> 1 C: "CRILC exempt: crop loans · other agricultural loans of ₹5 crore and above are reported"
 
 N048 · Another borrower has four crore rupees in all. The bank red-flags his account on a Monday. Is it reported, and by when?
 
@@ -347,6 +355,8 @@ N083 · From memory now. When does the watching begin? What are the two limits o
 N084 · From the day the money goes out. Five crore for the monthly report, three crore for a red flag, within seven days. And he reports to the Board or its committee.
 
 > 1 G: reveal "Day 1 · CRILC ₹5 cr / RFA ₹3 cr in 7 days · LRM independent → Board / Board Committee"
+
+> 1 M: centre "Credit Monitoring and Audit" · "Day-One Monitoring: Starts on disbursement, not default (trap); Check end-use, security value, and business performance; Warning signs: late statements, bounces, missing GST; Higher limit for growing orders not warning" · "Five Monitoring Tools: Unit and godown inspection with own eyes; Monthly stock and book debts statement; Stock and receivables audit by outside CA; Quarterly QIS, monthly MSOD, plus annual review" · "CRILC Reporting Rules: Monthly report for Rs 5 crore plus; Count fund-based plus guarantees and LCs together; Weekly Friday report when large borrower defaults; Crop loans exempt, other farm loans included" · "Early Warning and Fraud: EWS system connected to Core Banking System; Suspected fraud marked as Red Flagged Account; RFA Rs 3 crore+, 7 days (trap); Old Rs 50 crore RFA limit gone" · "Loan Review Mechanism: Independent post-sanction Credit Audit of big loans; Cover 30% to 40% of loans yearly; Audit high-value loans within 3 months; Loan Review Officers report directly to Board"
 
 N085 · All this was one account. But a bank has lakhs of them. So how does it measure the risk of all its loans, and put a price on it? Think about that until we meet.
 

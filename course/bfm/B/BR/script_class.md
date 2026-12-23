@@ -266,6 +266,10 @@ N059 · Two ratios watch this. The LCR asks, can you live through thirty bad day
 
 > 1 N: "LCR: 30 days · NSFR: 1 year · both at least 100 %"
 
+N059a · Both are one simple division. LCR: good liquid assets, divided by the net cash that goes out in thirty days. NSFR: the stable funding you have, divided by the stable funding you need. Then times one hundred.
+
+> 1 C: "LCR = HQLA ÷ net outflows, 30 days · NSFR = available stable funding ÷ required stable funding · × 100"
+
 N060 · So the last sum of the day, the LCR. The bank has liquid assets of three hundred and sixty crore. In thirty days one thousand two hundred crore may go out, and one thousand crore should come in. Careful, there is a trap.
 
 > 1 B: "Sum 4 · Liquid assets ₹360 crore · Out ₹1,200 crore · In ₹1,000 crore · LCR?" · H: 35 s

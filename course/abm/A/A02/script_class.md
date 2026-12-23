@@ -1,6 +1,6 @@
 # A02 · "From a Drawer of Files to One Table: Collecting Data, Tabulation, and Frequency Distributions" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/8.5, r2 9/9 and 9, every point fixed · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/8.5, r2 9/9 and 9, every point fixed · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
 
 - Plan: gemini_ABM_PLAN_A_r1.md §A02 + A_status.md (wins over plan: teach class width = (highest − lowest) ÷ number of classes with teacher + learner sum; one-way, two-way and many-way tables on a card) + bank.csv A1.5–A1.7 (and mis-tagged A1.1–A1.4 rows). Course order: A01 → A02 → A03.
 
@@ -108,15 +108,15 @@ N018 · By Wednesday afternoon, all forty-two loan files are complete. Now Dheer
 
 > 1 N: "Classification = grouping raw data into classes by one clear basis" [F3]
 
-N019 · Dheeraj tests four ways to sort the exact same forty-two files. Each way is one of the four classic bases of classification.
+N019 · Dheeraj tests four ways to sort those forty-two files. Each way is one of the four classic bases of classification.
 
 > 1 C: "Four Bases of Classification: Geographical · Chronological · Qualitative · Quantitative" [F4]
 
-N020 · First, he sorts the files by tehsil — Lucknow city, Malihabad, Mohanlalganj, and Bakshi Ka Talab. Grouping by place, district, or state is geographical classification, also called spatial classification.
+N020 · First, he sorts the files by tehsil — Lucknow city, Malihabad, Mohanlalganj, and Bakshi Ka Talab. Grouping by place, district, or state is geographical classification. Exams also call it spatial classification.
 
 > 1 N: "1. Geographical (Spatial) = by place (taluk, district, state, country)" [F4]
 
-N021 · Second, he sorts the files by the year each loan was sanctioned — two thousand twenty-two, twenty-three, twenty-four, twenty-five. Grouping by time — years, quarters, or months — is chronological classification, also called temporal classification.
+N021 · Second, he sorts the files by the year each loan was sanctioned — from two thousand twenty-two to twenty-five. Grouping by time — years, quarters, or months — is chronological classification. Exams also call it temporal classification.
 
 > 1 N: "2. Chronological (Temporal) = by time (year, quarter, month)" [F4]
 
@@ -198,11 +198,11 @@ N040 · Your turn on the basic calculator. Suppose a branch's savings account op
 
 > 1 N: "Your turn: Lowest = 22, Highest = 46, Classes = 6 → Class Width?" · H: 10 s
 
-N041 · Working in thousands, press four six, minus, two two, equals — running figure twenty-four. Now press divide, six, equals — four. The class width is four thousand rupees. Checking the other way, twenty-two plus six times four lands right back on forty-six.
+N041 · Working in thousands, press four six minus two two equals — running figure twenty-four. Now press divide six equals — four. The class width is four thousand rupees. Checking the other way, twenty-two plus six times four lands right back on forty-six.
 
 > 1 B: "Calc: 46 − 22 = 24 → ÷ 6 = 4 ✓ · Check: 22 + (6 × 4) = 46 ✓" [F6]
 
-N042 · Notice the flip side of that exact same formula: if the exam gives you the lowest value, the highest value, and the class width, and asks for the number of classes, you simply divide the range by the class width.
+N042 · Notice the flip side of that formula: if the exam gives you the lowest value, the highest value, and the class width, and asks for the number of classes, you simply divide the range by the class width.
 
 > 1 C: "Number of Classes = (Highest − Lowest) ÷ Class Width" [F6]
 
@@ -218,7 +218,11 @@ N045 · In the first style — thirty to forty, forty to fifty, fifty to sixty �
 
 > 1 N: "Exclusive Method: upper limit repeats as next lower limit · upper limit is EXCLUDED from that row" [F7]
 
-N046 · So under exclusive classes forty to fifty and fifty to sixty, where does a borrower aged exactly fifty go? Fifty is kicked out of forty to fifty and counted inside fifty to sixty.
+N045a · There is one small exception, only for the very highest value in the table. If it sits exactly on the last upper limit, nobody opens a new class for one value. The last class keeps both its ends, and a small note goes under the table.
+
+> 1 N: "Highest value = last upper limit → the last class includes it (note under the table)"
+
+N046 · Now back to our borrower. Under exclusive classes forty to fifty and fifty to sixty, where does a borrower aged exactly fifty go? Fifty is kicked out of forty to fifty and counted inside fifty to sixty.
 
 > 1 G: "Exclusive 40–50, 50–60 → value 50 goes into 50–60 ✓ (never 40–50)" [F7]
 
@@ -230,7 +234,7 @@ N048 · Watch out for one classic trap here. Suppose you see classes written as 
 
 > 1 C: "Trap watch: 0–4, 5–9, 10–14 = INCLUSIVE (gap of 1 between 4 and 5)" [F7]
 
-N049 · Lock that difference in with one crisp line: Exclusive kicks the upper limit up; Inclusive keeps both ends inside.
+N049 · Remember that difference simply: Exclusive kicks the upper limit up to the next class; Inclusive keeps both ends inside.
 
 > 1 C: "Hook 2 · Exclusive kicks the upper limit up; Inclusive keeps both ends inside" [F7]
 
@@ -250,6 +254,11 @@ N053 · And check the true class width of thirty-one to forty now: forty point f
 
 > 1 B: "True Width of 31–40 = 40.5 − 30.5 = 10 ✓ (Check: 40 − 31 + 1 = 10 ✓)" [F8]
 
+N053a · One exam name to keep in mind for these true class boundaries: past papers also call them the actual class limits.
+
+
+> 1 C: "True class boundaries = actual class limits"
+
 N054 · One last number for each row before Dheeraj puts the drawer away: the class mark, also called the class midpoint. Once forty-two individual files are grouped into classes, we lose the exact figure of each file — statistics calls that loss of information — and every later calculation uses the middle value of the class to represent the whole row.
 
 > 1 N: "Class Mark (Midpoint) = (Lower Limit + Upper Limit) ÷ 2 · represents the class in calculations" [F9]
@@ -262,7 +271,7 @@ N056 · Your turn on the basic calculator. Take the inclusive age class twenty-o
 
 > 1 N: "Your turn: Class 21–30 → Class Mark (Midpoint)?" · H: 10 s
 
-N057 · Press two one, plus, three zero, equals — running figure fifty-one. Press divide, two, equals — twenty-five point five years. Checking with the true boundaries twenty point five and thirty point five gives the exact same sum of fifty-one divided by two, twenty-five point five.
+N057 · Press two one plus three zero equals — running figure fifty-one. Press divide two equals — twenty-five point five years. Checking with the true boundaries twenty point five and thirty point five gives the same sum of fifty-one divided by two: twenty-five point five.
 
 > 1 B: "Calc (21–30): 21 + 30 = 51 → ÷ 2 = 25.5 ✓ · True boundaries: (20.5 + 30.5) ÷ 2 = 25.5 ✓" [F9]
 
@@ -296,7 +305,7 @@ N064 · To unpack the actual class frequency of forty to sixty lakh, subtract th
 
 > 1 B: "Calc (40–60L): 54 − 30 = 24 loans" [F10]
 
-N065 · Do the same for thirty to forty lakh: thirty minus fifteen equals fifteen loans. And let us double-check the whole unpacked table by adding every single slab back up: six, plus nine for twenty to thirty, plus fifteen for thirty to forty, plus twenty-four for forty to sixty, plus six for sixty to eighty equals sixty — exact match with the total.
+N065 · Do the same for thirty to forty lakh: thirty minus fifteen equals fifteen loans. Let us double-check the whole unpacked table by adding every slab back up: six plus nine plus fifteen plus twenty-four plus six equals sixty. That matches the total.
 
 > 1 B: "Unpeeled f: 6 + 9 + 15 + 24 + 6 = 60 ✓ (matches N = 60)" [F10]
 
@@ -312,15 +321,15 @@ N068 · Now answer Kalpana's second question: what share of Lucknow's sixty hous
 
 > 1 C: "Relative Frequency (RF) = Class Frequency ÷ Total Observations (N)" [F1]
 
-N069 · On your basic calculator: press two four, divide, six zero, equals — zero point four zero, which is forty per cent of the branch's housing book. Checking a second way: all five relative frequencies — zero point one zero, zero point one five, zero point two five, zero point four zero, and zero point one zero — add cleanly to one point zero zero.
+N069 · On your basic calculator, press two four divide six zero equals — zero point four zero, which is forty per cent of the branch's housing book. Checking a second way, all five relative frequencies on the card add cleanly to one point zero zero.
 
-> 1 B: "Calc (40–60L RF): 24 ÷ 60 = 0.40 (40%) ✓ · Sum of all RFs = 1.00 ✓" [F1]
+> 1 B: "Calc (40–60L RF): 24 ÷ 60 = 0.40 (40%) ✓ · 0.10 + 0.15 + 0.25 + 0.40 + 0.10 = 1.00 ✓" [F1]
 
 N070 · Now comes Kalpana's third question, and this has come up in past exams repeatedly: is forty to sixty lakh more crowded per lakh than thirty to forty lakh?
 
 > 1 S: Split comparison: 30–40L (f = 15, width = 10L) vs 40–60L (f = 24, width = 20L)
 
-N071 · Compare the widths of those two slabs. Thirty to forty lakh is ten lakh wide. Forty to sixty lakh is twenty lakh wide — twice as wide! Comparing raw counts of twenty-four against fifteen is unfair, just like comparing the crowd in a two-room hall against a one-room office.
+N071 · Compare the widths of those two slabs. Thirty to forty lakh is ten lakh wide. Forty to sixty lakh is twenty lakh wide — twice as wide. Comparing raw counts of twenty-four against fifteen is unfair, just like comparing the crowd in a two-room hall against a one-room office.
 
 > 1 N: "Unequal widths: 30–40L = ₹10L wide · 40–60L = ₹20L wide (twice as wide!)" [F11]
 
@@ -344,11 +353,26 @@ N076 · Never mix up relative frequency and frequency density. Hold this one lin
 
 > 1 C: "Hook 3 · Divide by total for share (RF = f ÷ N), divide by width for density (FD = f ÷ width)" [F1] [F11]
 
-N077 · Your turn on the basic calculator with the exact same sixty-loan table. Less than twenty lakh has six loans, and less than thirty lakh has fifteen loans. For the twenty-to-thirty lakh slab, find three numbers: its class frequency, its relative frequency, and its frequency density.
+N076a · Exam papers also use two quick alternate names here: relative frequency multiplied by one hundred is called percentage frequency, and frequency density is also called class density.
 
-> 1 N: "Your turn (N = 60): <20L = 6, <30L = 15 → For 20–30L find: (1) f, (2) RF, (3) FD" · H: 15 s
 
-N078 · Step one, class frequency: press one five, minus, six, equals — nine loans. Step two, relative frequency: press nine, divide, six zero, equals — zero point one five, or fifteen per cent. Step three, clear the screen for frequency density: width is thirty minus twenty, which is ten, so press nine, divide, one zero, equals — zero point nine loans per lakh.
+> 1 C: "Relative frequency × 100 = percentage frequency · frequency density = class density"
+
+N076b · Eighteen loans out of sixty fall in one class, and the class is six lakh wide. What is the percentage frequency, and what is the class density?
+
+
+> 1 C: "18 of 60 loans · width 6 · percentage = ? · density = ?" · H: 12 s
+
+N076c · Eighteen divided by sixty times one hundred gives thirty per cent for percentage frequency, and eighteen divided by six gives three loans per lakh for class density.
+
+
+> 1 B: "18 ÷ 60 × 100 = 30 % · 18 ÷ 6 = 3"
+
+N077 · Your turn on the basic calculator with that sixty-loan table. Less than twenty lakh has six loans, and less than thirty lakh has fifteen loans. For the twenty-to-thirty lakh slab, find three numbers: its class frequency, its relative frequency, and its frequency density.
+
+> 1 N: "Your turn (N = 60): <20L = 6, <30L = 15 → For 20–30L find: (1) f, (2) RF, (3) FD" · H: 20 s
+
+N078 · Step one, class frequency: press one five minus six equals — nine loans. Step two, relative frequency: press nine divide six zero equals — zero point one five, or fifteen per cent. Step three, clear the screen for frequency density: width is thirty minus twenty, which is ten. Press nine divide one zero equals — zero point nine loans per lakh.
 
 > 1 B: "Calc (20–30L): 15 − 6 = 9 ✓ · 9 ÷ 60 = 0.15 (15%) ✓ · 9 ÷ 10 = 0.9 FD ✓" [F1] [F10] [F11]
 
@@ -374,7 +398,7 @@ N083 · Second is the frequency polygon. Take the midpoint — the class mark �
 
 > 1 C: "Frequency Polygon = straight lines joining Class Marks (midpoints), closed to baseline at both ends" [F11]
 
-N084 · Why would a banker draw a frequency polygon instead of a histogram? Whenever you want to compare two or more distributions on the exact same axes — say Lucknow branch against neighbouring Kanpur branch — two sets of bars would collide and hide each other, while two clean lines read effortlessly.
+N084 · Why would a banker draw a frequency polygon instead of a histogram? Whenever you want to compare two or more distributions on the same axes — say Lucknow branch against neighbouring Kanpur branch — two sets of bars would collide and hide each other, while two clean lines read effortlessly.
 
 > 1 N: "Frequency Polygon shines when comparing 2+ branches on one graph" [F11]
 
@@ -390,7 +414,7 @@ N087 · Now picture what happens when Dheeraj draws both ogives on the same grap
 
 > 1 G: "Ogive intersection → drop perpendicular to x-axis = MEDIAN (never Mean)" [F12]
 
-N088 · Seal all three curves with one memory line: Less-than rises on upper walls, More-than falls on lower walls, and where they meet is the Median.
+N088 · Remember all three curves with one simple rule: Less-than rises on upper walls, More-than falls on lower walls, and where they meet is the Median.
 
 > 1 C: "Hook 4 · Less-than rises on upper walls, More-than falls on lower walls, and where they meet is the Median" [F12]
 
@@ -412,25 +436,25 @@ N092 · Vinay has handed Radhika a five-row less-than table with unequal deposit
 
 > 1 C: "Tunga Bank Tirupati (N = 80 FDs) · <2L: 12 | <5L: 27 | <10L: 52 | <20L: 72 | <40L: 80"
 
-N093 · Five questions on this table, basic calculator ready. Question one: fifty-two deposits are below ten lakh, and seventy-two below twenty lakh. How many fixed deposits sit in the ten-to-twenty lakh slab, and what is the frequency density of that slab?
+N093 · Five questions on this table — pick up your basic calculator. Question one: fifty-two deposits are below ten lakh, and seventy-two below twenty lakh. How many fixed deposits sit in the ten-to-twenty lakh slab, and what is the frequency density of that slab?
 
-> 1 N: "Case Q1: For 10–20L slab (<10L = 52, <20L = 72) → (1) Class frequency? (2) Frequency density?" · H: 10 s
+> 1 N: "Case Q1: For 10–20L slab (<10L = 52, <20L = 72) → (1) Class frequency? (2) Frequency density?" · H: 12 s
 
-N094 · Unpack the frequency first: press seven two, minus, five two, equals — twenty deposits. Width is twenty minus ten, which is ten lakh. Press two zero, divide, one zero, equals — two point zero deposits per lakh. Notice why the two near misses fail: reading seventy-two directly forgets it is cumulative and gives seven point two, while dividing twenty by eighty gives zero point two five, which is relative frequency, not frequency density.
+N094 · Unpack the frequency first: press seven two minus five two equals — twenty deposits. Width is twenty minus ten, which is ten lakh. Press two zero divide one zero equals — two point zero deposits per lakh. Notice why the two near misses fail: reading seventy-two directly forgets it is cumulative and gives seven point two, while dividing twenty by eighty gives zero point two five — relative frequency, not frequency density.
 
 > 1 B: "Case Q1: f = 72 − 52 = 20 ✓ · FD = 20 ÷ 10 = 2.0 ✓ (Near misses: 72 is CF; 20 ÷ 80 = 0.25 is RF)" [F10] [F11]
 
 N095 · Question two: twenty-seven deposits are below five lakh, and fifty-two below ten lakh. Compare the five-to-ten lakh slab against the ten-to-twenty lakh slab. On a properly drawn histogram, which bar stands taller, and how many times taller is it?
 
-> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 15 s
+> 1 N: "Case Q2: Compare 5–10L (<5L = 27, <10L = 52) vs 10–20L (FD = 2.0) → Which histogram bar is taller, and how many times taller?" · H: 20 s
 
-N096 · First find the five-to-ten lakh frequency: press five two, minus, two seven, equals — twenty-five deposits. Width is ten minus five, which is five lakh. Press two five, divide, five, equals — frequency density five point zero. Now press five, divide, two, equals — two point five. So the five-to-ten lakh bar stands two point five times taller. The near miss is comparing raw counts twenty-five against twenty, which falsely makes it look only one point two five times taller because it ignores that ten to twenty lakh is twice as wide.
+N096 · First find the five-to-ten lakh frequency: press five two minus two seven equals — twenty-five deposits. Width is ten minus five, which is five lakh. Press two five divide five equals — frequency density five point zero. Now press five divide two equals — two point five. So the five-to-ten lakh bar stands two point five times taller. The near miss is comparing raw counts twenty-five against twenty — that falsely looks like one point two five times because it ignores that ten to twenty lakh is twice as wide.
 
 > 1 B: "Case Q2: 5–10L f = 52 − 27 = 25 → FD = 25 ÷ 5 = 5.0 · Ratio = 5.0 ÷ 2.0 = 2.5× taller ✓ (Raw 25 ÷ 20 = 1.25× is wrong)" [F11]
 
 N097 · Question three: out of eighty deposits, fifty-two are below ten lakh. How many are ten lakh or more? That is the more-than cumulative frequency at ten lakh.
 
-> 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 7 s
+> 1 N: "Case Q3: How many deposits are ₹10L or more? (N = 80, <10L = 52)" · H: 10 s
 
 N098 · Twenty-eight deposits. Take total eighty minus fifty-two below ten lakh — press eight zero, minus, five two, equals twenty-eight. Checking the second way: twenty deposits in ten to twenty lakh plus eight deposits in twenty to forty lakh also equals twenty-eight. The near miss of fifty-two counts deposits below ten lakh instead of ten lakh and above, while taking only twenty leaves out the eight deposits in twenty to forty lakh.
 
@@ -438,7 +462,7 @@ N098 · Twenty-eight deposits. Take total eighty minus fifty-two below ten lakh 
 
 N099 · Question four: remember twenty-seven deposits are below five lakh and fifty-two are below ten lakh. If Radhika plots both the less-than ogive and the more-than ogive for these eighty deposits, which slab contains the crossing point, and which average does that crossing give?
 
-> 1 N: "Case Q4: Both ogives plotted (N = 80) → (1) Which slab holds the crossing? (2) Which average?" · H: 7 s
+> 1 N: "Case Q4: Both ogives plotted (N = 80) → (1) Which slab holds the crossing? (2) Which average?" · H: 10 s
 
 N100 · Five to ten lakh, and it gives the median. Half of eighty is forty; the less-than cumulative count is twenty-seven at five lakh and crosses forty inside five to ten lakh, where it reaches fifty-two. Picking ten to twenty lakh just because it looks near the middle ignores the actual counts, and calling the crossing the arithmetic mean confuses the median with the mean.
 
@@ -454,9 +478,9 @@ N102 · The footnote. A source note only tells the reader where the data came fr
 
 ## Quick Six-Question Exam Round
 
-N103 · Now six quick exam-style questions across the rest of today's ground. Question one, calculator ready: a branch's daily clearing cheque counts run from a lowest value of one hundred twenty to a highest value of two hundred twenty-five, and each class interval has a width of fifteen. How many class intervals will the table have?
+N103 · Now six quick exam-style questions across the rest of today's ground. Question one, with your calculator: a branch's daily clearing cheque counts run from a lowest value of one hundred twenty to a highest value of two hundred twenty-five, and each class interval has a width of fifteen. How many class intervals will the table have?
 
-> 1 N: "Q1: Lowest = 120, Highest = 225, Class Width = 15 → Number of classes?" · H: 10 s
+> 1 N: "Q1: Lowest = 120, Highest = 225, Class Width = 15 → Number of classes?" · H: 12 s
 
 N104 · Seven classes. Press two two five, minus, one two zero, equals — one hundred five. Press divide, one five, equals — seven. Checking the second way: one hundred twenty plus seven times fifteen lands right on two hundred twenty-five.
 
@@ -506,11 +530,13 @@ N114 · Upper class boundaries for the less-than ogive, and lower class boundari
 
 N115 · Before we wrap up, four steps took us from a messy drawer to a finished chart. Say all four to yourself first.
 
-> 1 S: blank 4-branch Mind Map with "Lucknow Loan Table" at centre · H: 8 s
+> 1 S: blank 4-branch Mind Map with "Lucknow Loan Table" at centre · H: 12 s
 
-N116 · First, gathering and sorting: primary versus secondary data, the five collection modes, the four bases of classification, and the parts of a table. Second, building the rows: spotting outliers, class width from range divided by classes, inclusive versus exclusive limits, and class mark. Third, unpacking cumulative tables: subtracting to get frequency, dividing by total for relative frequency, and dividing by width for frequency density. Fourth, drawing the picture: touching-bar histograms, midpoint frequency polygons, and rising and falling ogives meeting at the median.
+N116 · Let us review the four steps on the card in front of you. First comes gathering and sorting your data. Second comes building the frequency table with proper limits and class marks. Third comes unpacking cumulative tables into relative frequency and frequency density. Fourth comes turning that table into histograms, polygons, and ogives that meet at the median.
 
 > 1 M: reveal all 4 nodes "Collect & Classify" · "Width, Limits & Midpoint" · "CF, RF & Density" · "Histogram, Polygon & Ogive"
+
+> 1 M: centre "Data and Frequency Tables" · "Data Collection: Primary = fresh, Secondary = already collected; Direct personal, indirect oral, telephone, observation; Mailed questionnaire starts with pilot survey" · "Classification Bases: Geographical by place, chronological by time; Qualitative by attribute, quantitative by number" · "Table Parts: Number, title, headnote, body, footnote, source; Stub = row heading, Caption = column; One-way, two-way, and many-way tables" · "Frequency Table: Class width = range divided by classes; Exclusive kicks upper limit to next class; Inclusive adds 0.5 for actual class limits; Class mark = midpoint, spot extreme outliers" · "Cumulative and Density: Less-than table: subtract previous row (trap); More-than sums down, relative = f/N; Frequency density = f/width (trap)" · "Statistical Charts: Histogram touches, uses density, shows mode; Frequency polygon joins midpoints to compare; Less-than and more-than ogives meet at median"
 
 N117 · Carry these four lines in your pocket. Stub starts the row, Caption crowns the column. Exclusive kicks the upper limit up; Inclusive keeps both ends inside. Divide by total for share, divide by width for density. Less-than rises on upper walls, More-than falls on lower walls, and where they meet is the Median.
 

@@ -97,6 +97,12 @@ N020 · Alongside CRR, treasury maintains the Statutory Liquidity Ratio, or SLR,
 N020a · With those reserves, treasury also files regulatory returns to RBI on time covering reserve compliance, forex positions, and liquidity.
 > 1 N: "+ regulatory returns to RBI: reserves · forex positions · liquidity"
 
+N020b · Two of these returns have names that you should know. Form A goes to RBI every fortnight and is about the CRR. Form eight goes every month and is about the SLR. Both go online, on RBI's portal CIMS, with the digital signatures of two officers.
+> 1 C: "Form A: fortnightly, CRR · Form VIII: monthly, SLR · CIMS portal · two digital signatures" [CRR-SLR Directions para 38]
+
+N020c · Older books still speak of a provisional and a final Form A. Since December twenty twenty-five there is only one.
+> 1 N: "Provisional + final Form A ✗ · one single Form A ✓"
+
 N021 · Function two is global liquidity, Asset-Liability Management or ALM, and internal transfer pricing: the treasury head sits on the Asset-Liability Committee, or ALCO, and sets the internal price of funds between branches and head office.
 > 1 N: "2. Liquidity, ALM & internal transfer pricing (ALCO)" [F4]
 

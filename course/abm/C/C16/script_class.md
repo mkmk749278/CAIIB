@@ -1,6 +1,6 @@
 # C16 · "Fine Return on Paper, Empty Hand in Year Two: Project Appraisal — DSCR, Payback, NPV, IRR, and Break-Even" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C4.2 to C4.4 (project appraisal sums). Facts with opened sources: `gemini_ABM_SCRIPT_C16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tamiraparani Commercial Bank, Tirunelveli: Murugan, Kayal; Nellai Spice Mills Private Limited, Arumugam.
@@ -63,6 +63,21 @@ N012 · Financial appraisal tests whether the rupees actually work: cash coverag
 N013 · Faizan has already visited Shiroli and cleared the technical, market, and management checks, so the file now rests on financial viability.
 
 > 13 N: "Technical, Market & Managerial pillars cleared → Now Financial Appraisal"
+
+N013a · For a big project, banks also check one fifth angle alongside those four pillars, called economic appraisal. It asks what the project gives to the country, not to the owner: jobs, foreign exchange saved, and the harm to land, water and air.
+
+
+> 1 S: factory in the middle, arrows to "jobs" "foreign exchange" "land, water, air" · 2 C: "Economic appraisal: benefit and cost to society"
+
+N013b · A plant earns well for its owner, but it dirties the only river of the town. Which appraisal passes, and which one may fail?
+
+
+> 1 C: "Good profit, dirty river · financial = ? · economic = ?" · H: 6 s
+
+N013c · The financial one passes. The economic one may fail.
+
+
+> 1 C: "Financial ✓ · Economic ✗"
 
 N014 · Quick check before our first sum: in past exams, candidates often misplace break-even and sensitivity analysis — do they belong to Technical Appraisal or Financial Appraisal?
 
@@ -156,6 +171,26 @@ N035 · Forty-five divided by thirty gives one point five zero, and checking bac
 
 > 35 N: "Answer: DSCR = 45 ÷ 30 = 1.50 (Check: 1.50 × 30 = 45)"
 
+N035a · Right beside DSCR sits a close cousin that came up in December twenty twenty six, a ratio with a strange name called the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
+
+
+> 1 C: "Vanquish ratio = term loan ÷ EBITDA"
+
+N035b · A company's term loan is one hundred twenty lakh rupees. Its profit after tax is fourteen lakh, tax is six, interest is nine, and depreciation is eleven. First find the EBITDA, then the ratio.
+
+
+> 1 C: "Loan 120 · PAT 14 · tax 6 · interest 9 · depreciation 11 · EBITDA = ? · ratio = ?" · H: 15 s
+
+N035c · Add them all back: fourteen, six, nine and eleven make forty lakh. One hundred twenty divided by forty is three.
+
+
+> 1 B: "14 + 6 + 9 + 11 = 40 · 120 ÷ 40 = 3"
+
+N035d · So if all of that went to the loan, it would take three years. A smaller number is better. And if you stop before you add depreciation, you have EBIT, twenty-nine lakh.
+
+
+> 1 C: "Lower is better · EBIT = 14 + 6 + 9 = 29 (no depreciation added back)"
+
 ## Chapter 3 — Payback Period: How Fast Does the Money Come Back?
 
 N036 · Now Mr. Mohite asks a plain business question: how many years will it take for the winding machine to earn back our one hundred twenty-five lakh rupee outlay?
@@ -242,6 +277,14 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 > 55 N: "NPV @ 10% = 152.08 − 125.00 = +₹27.08 lakh (Accept: NPV > 0)"
 
+N055a · There is one shortcut on NPV when a project pays the same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
+
+> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 18 s
+
+N055b · The factors add up to two point four eight seven. So about two lakh forty-nine thousand rupees. If the first lakh comes today and not after a year, multiply once more by one point one.
+
+> 1 B: "2.487 × 1 lakh = ₹2.49 lakh · annuity due (paid at the start): × 1.10 = ₹2.74 lakh"
+
 N056 · Next, Vaishali asks for the Internal Rate of Return, or IRR — simply the discount rate that pushes NPV down to zero.
 
 > 56 N: "IRR = Discount rate where NPV = 0 (Accept if IRR > Cost of Capital)"
@@ -296,6 +339,26 @@ N068 · Finally, divide ten by the total swing of twelve point nine nine, multip
 
 > 68 N: "IRR = 10 + (10 ÷ 12.99) × 10 = 17.70% (Check: 10% < 17.70% < 20%)"
 
+N068a · Notice that this same discounting method also gives you the NPV of a bond, and one paper in twenty twenty six asked that exact sum. The cash that comes in is the interest, and at the end the face value.
+
+
+> 1 S: timeline of four small coins and one big note "bond: interest, then face value"
+
+N068b · A bond of one thousand rupees pays eight per cent a year, half-yearly, for two years. You want ten per cent. It is sold at nine hundred fifty. So each half-year brings forty rupees, and we discount at five per cent, four times.
+
+
+> 1 B: "Face 1,000 · ₹40 each half-year · 4 half-years · rate 5 % · price 950"
+
+N068c · The four discount factors add up to three point five four six. The last one alone is zero point eight two two seven. What is the bond worth today, and what is the NPV?
+
+
+> 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 20 s
+
+N068d · Forty times three point five four six is one hundred forty-one point eight four, and one thousand times zero point eight two two seven is eight hundred twenty-two point seven. Together, about nine hundred sixty-four rupees fifty-four. You pay nine hundred fifty, so the NPV is plus fourteen rupees fifty-four.
+
+
+> 1 B: calculator "141.84 + 822.70 = 964.54 · − 950 = + ₹14.54"
+
 ## Chapter 5 — Break-Even Point, Capacity Share, and Margin of Safety
 
 N069 · One last big question sits on Vaishali's desk, and past papers ask it again and again: how many motors must the new line sell just to stop losing money?
@@ -348,7 +411,7 @@ N080 · Unit One is far safer: a lower break-even point is always better because
 
 ## Learner Sum 4 — Break-Even in Units, Rupees, Capacity Share, and Margin of Safety
 
-N081 · One last sum. Write down these four figures.
+N081 · One last sum. Write down these five figures.
 
 > 81 N: "Learner Sum 4 · FC ₹12L | SP ₹250 | VC ₹150 | Capacity 20,000 units | Projected Sales 16,000 units (₹40L)"
 
@@ -440,7 +503,7 @@ N102 · Fourth, Arumugam projects actual sales of forty thousand bags — one hu
 
 N103 · Question four: what is the Margin of Safety in rupees and as a percentage of projected sales?
 
-> 103 N: "Case Q4: Margin of Safety in ₹ and %? · H: 8 s"
+> 103 N: "Case Q4: Margin of Safety in ₹ and %? · H: 12 s"
 
 N104 · Subtract one hundred twenty lakh from one hundred sixty lakh to get forty lakh rupees, and divide forty by one hundred sixty to get twenty-five per cent of projected sales.
 
@@ -521,6 +584,12 @@ N121 · Four things from memory. Where does the interest go in DSCR? Why does th
 N122 · Check yourself: interest sits in both numerator and denominator of DSCR; every single year must stay above one; accept when NPV is positive and IRR beats cost of capital; and a lower break-even point is better, because it leaves a wider Margin of Safety.
 
 > 122 N: "1. Interest top & bottom · 2. Worst year > 1.0 · 3. NPV > 0 / IRR > Cost · 4. Lower BEP = safer"
+
+> 1 M: centre "Project Appraisal Tools" · "Four Appraisal Pillars: Technical, Commercial/Market, Managerial, Financial; BEP and sensitivity sit in Financial (trap)" · "DSCR: Gross DSCR = (PAT+Dep+Int)/(Int+Principal); Net DSCR drops interest both sides; Average DSCR = total cash/total service; Every single year must exceed 1 (trap)" · "Payback Period: Years to recover initial project outlay; Ignores time value and post-payback cash; Discounted payback always exceeds simple payback" · "NPV, IRR, and PI: Accept when NPV>0 and PI>1; IRR = rate making NPV equal zero; Mutually exclusive projects follow NPV rule; Negative NPV means IRR < discount rate" · "Break-Even and Safety: Contribution = Selling Price - Variable Cost; BEP units = Fixed Cost / Contribution; BEP rupees = Fixed Cost / PV-ratio; Cash BEP drops depreciation from Fixed Cost" · "Capacity and Stress: Lower BEP percentage means safer project; Thumb rule: <50% healthy, >=85% risky; Margin of Safety = (Sales - BEP)/Sales; Sensitivity tests price drop or cost rise"
+
+N122a · Keep one last exam line on break even in mind too: managers use it for strategic planning decisions on price, product choice, and how much to produce. One paper had exactly this as a gap to fill.
+
+> 1 C: "Break-even point → strategic planning decisions (asked as fill in the blank)"
 
 N123 · Next time a term-loan proposal reaches your branch, check the weakest single year's DSCR and the break-even share of capacity before you admire the headline return.
 

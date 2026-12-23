@@ -1,6 +1,6 @@
 # C29 · "Who Sits in the Chair? The Insolvency Code, Its People, and the 2026 Law" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C29_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C29_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: C8.6 insolvency and bankruptcy: meaning, institutions, appeals, 2026 amendments. Facts with opened sources: `gemini_ABM_SCRIPT_C29_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Penganga Commercial Bank, Nanded: Chandrakant, Lalita; Nanded Dal and Oil Mills, Tryambak.
@@ -57,6 +57,21 @@ N013 · Insolvent. The land does not matter; it could not pay on time. And a com
 N014 · One law in India handles all this, the Insolvency and Bankruptcy Code of twenty sixteen. We say IBC.
 
 > 1 C: "Insolvency and Bankruptcy Code, 2016 (IBC)"
+
+N014a · Why did we need a new law? Before it, there were many laws, and each had its own court. The Code put them together. It wants the work to finish in time, so that the business does not lose its value. It wants to help new business and easy credit, and to be fair to everybody. And it set up a Board to watch over it.
+
+
+> 1 S: six small cards "one law · in time · best value · entrepreneurship and credit · balance all interests · set up IBBI" [IBC long title]
+
+N014b · Now, one paper asked what was not a purpose of the Code. To promote entrepreneurship, or to increase the recovery of bank NPAs?
+
+
+> 1 C: "Not a purpose: promote entrepreneurship, or recover bank NPAs?" · H: 6 s
+
+N014c · To recover NPAs. It sounds right to a banker, but the law does not say it. Entrepreneurship is there in its opening words. Some old answer keys have it the wrong way.
+
+
+> 1 N: "Recovery of bank NPAs: not in the law's opening words ✗"
 
 N015 · It covers companies and Limited Liability Partnerships. It also covers partnership firms, individuals, and people like Vasantrao, who have given a personal guarantee for a company.
 
@@ -123,6 +138,11 @@ N029 · Third, the man who goes to the factory and runs the case, the Insolvency
 N030 · He is a member of an agency that watches his work. And in the case, you will hear him called the Resolution Professional.
 
 > 1 C: "Insolvency Professional Agency (IPA) · in the case: Resolution Professional (RP)"
+
+N030a · There are three such agencies. Each one belongs to an institute: the Chartered Accountants, the Company Secretaries, and the Cost Accountants.
+
+
+> 1 C: "Three agencies: IIIP of ICAI · ICSI IIP · IPA of ICMAI" [IBBI register]
 
 N031 · What if Vasantrao does not accept the order of the NCLT? He goes one step up, to the National Company Law Appellate Tribunal, NCLAT.
 
@@ -223,13 +243,13 @@ N058 · No. The old automatic stop is gone.
 
 > 1 C: "No interim moratorium"
 
-N056 · The same new law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
+N056 · To round off the May twenty twenty-six changes, the same law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
 
 > 1 C: "Fast-track process: removed · group, cross-border and creditor-initiated insolvency: passed, not yet in force (December 2026)"
 
 ## Practice case: Penganga Commercial Bank, Nanded
 
-N059 · Now to Nanded, to Penganga Commercial Bank. Chandrakant is the branch manager and Lalita is the credit officer. Their borrower is Nanded Dal and Oil Mills Private Limited.
+N059 · Now let us test all of this on a practice case at Penganga Commercial Bank in Nanded, where Chandrakant is the branch manager and Lalita is the credit officer. Their borrower is Nanded Dal and Oil Mills Private Limited.
 
 > 1 C: "Penganga Commercial Bank, Nanded · Nanded Dal and Oil Mills Pvt Ltd"
 
@@ -285,6 +305,7 @@ N073 · Now from memory. What is the difference between bankruptcy and liquidati
 
 N073a · Bankruptcy is for a person or a firm, and liquidation is for a company. The NCLT, and then the NCLAT. Thirty days, and fifteen more for a good reason.
 > 1 C: "Person or firm · company · NCLT → NCLAT · 30 + 15 days"
+> 1 M: centre "IBC Framework 2026" · "Three Distinct Words: Insolvency = unable to pay debts due; Bankruptcy = individuals and partnership firms (trap); Liquidation = closing and selling a company" · "Scope and Threshold: IBC 2016 overrides conflicting laws; Default threshold ₹1 crore (Mar 2020); Excludes banks, insurers, NBFCs unless notified" · "IBC Institutions: Information Utility NeSL record proves default; NCLT for companies/LLPs, DRT for individuals; IBBI regulator (10 members), IP runs case" · "Appeals and Timelines: NCLT to NCLAT: 30d+15d, decide 3 months; NCLAT to Supreme Court: 45d + 15d; Supreme Court hears question of law only" · "Control and 2026 Guarantors: Admission suspends board, creditor-in-control; Company guarantor case goes to same NCLT; May 2026 ends guarantor interim moratorium (trap); RP report 21 days, fast-track closed"
 
 N074 · Now think of the mill. The case is admitted, and the professional has the keys. Who will decide its future? How many days do they have? And what about a bank that does not agree?
 

@@ -1,6 +1,7 @@
 # ABM Script — Financial Statements: Balance Sheet and Profit & Loss (r2)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 to C2.5 (reading the accounts). Facts with opened sources: `gemini_ABM_SCRIPT_C05_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Swarnamukhi Mercantile Bank, Nellore: Harish, Swathi; Simhapuri Auto Forgings Private Limited, Mr. Subbarao.
@@ -348,7 +349,23 @@ N083 · Now subtract depreciation of eighty lakh rupees, which brings us to two 
 
 > 83 N: "EBITDA ₹350L − Depreciation ₹80L = EBIT ₹270L"
 
-N084 · That two hundred seventy lakh is EBIT — Earnings Before Interest and Taxes — also called operating profit, because it shows what the business earned before paying lenders or the government.
+N083a · Hold on at that eighty lakh. How did the accountant find it? There are two ways to write a machine off. Under the straight line method, it loses the same amount every year. Under the written down value method, it loses a fixed percentage of whatever is left.
+
+> 1 C: "Straight line: same rupees every year · Written down value (WDV): same % of what is left"
+
+
+
+N083b · A machine costs ten lakh, with no value at the end, and it lives for ten years. Straight line, one lakh every year. Now with fifteen per cent written down value. How much in the first year, and how much in the second?
+
+> 1 C: "₹10 lakh · WDV 15 % → year 1 = ? · year 2 = ?" · H: 18 s
+
+
+
+N083c · In the first, one lakh fifty thousand. Eight and a half lakh is left. So in the second, one lakh twenty-seven thousand five hundred. Every year a bit less.
+
+> 1 B: "10,00,000 × 15 % = 1,50,000 · 8,50,000 × 15 % = 1,27,500"
+
+N084 · Returning to Sarang Pumps' profit ladder, that two hundred seventy lakh left after depreciation is EBIT, Earnings Before Interest and Taxes, also called operating profit, because it shows what the business earned before paying lenders or the government.
 
 > 84 N: "EBIT = ₹270L · Operating Profit before lenders & tax"
 
@@ -394,7 +411,7 @@ N094 · Why must a banker strip that one-time profit out before judging repaymen
 
 N095 · Quick check: why does a credit officer add depreciation back to Profit After Tax when calculating Cash Accruals?
 
-> 95 N: "Check: Why add Depreciation back to PAT for Cash Accruals? · H: 5 s"
+> 95 N: "Check: Why add Depreciation back to PAT for Cash Accruals? · H: 7 s"
 
 N096 · Because depreciation was deducted to compute accounting profit even though no cash actually left the company's bank account, so that cash is still available to service debt.
 
@@ -406,9 +423,25 @@ N097 · Here is your second and final practice sum, with the full six-line profi
 
 > 97 N: "Learner Sum 2 · P&L Table: Sales ₹1,000L | COGS ₹650L | OpEx ₹140L | Dep ₹50L | Int ₹40L | Tax ₹30L | One-off Land Sale Gain ₹60L"
 
-N098 · Start with the top three operating lines: net sales are one thousand lakh rupees, cost of goods sold is six hundred fifty lakh, and operating expenses are one hundred forty lakh.
+N098 · Start with the top three operating lines: net sales are one thousand lakh rupees, and operating expenses are one hundred forty lakh. Between them comes the cost of goods sold.
 
-> 98 N: "Core lines: Sales ₹1,000L · COGS ₹650L · OpEx ₹140L"
+> 98 N: "Core lines: Sales ₹1,000L · COGS ? · OpEx ₹140L"
+
+N098a · Here the paper does not hand it to you. It gives you the stock figures, and you build it. What was there in the morning, plus what you bought and the wages paid in the factory, minus what is still there at night.
+
+> 1 C: "Cost of goods sold = opening stock + purchases + direct costs − closing stock"
+
+
+
+N098b · Opening stock ninety, purchases five hundred, factory wages one hundred forty, closing stock eighty. What did the goods cost?
+
+> 1 C: "90 + 500 + 140 − 80 = ?" · H: 14 s
+
+
+
+N098c · Six hundred fifty lakh. Now all three lines are ready.
+
+> 1 B: "650"
 
 N099 · Below that, the board shows depreciation of fifty lakh, interest of forty lakh, and tax of thirty lakh.
 
@@ -425,6 +458,10 @@ N101 · Pause the video if you need longer, and find three numbers from the core
 N102 · Let us check the keys step by step: one thousand minus six hundred fifty gives gross profit of three hundred fifty lakh, and minus one hundred forty gives Core EBITDA of two hundred ten lakh rupees.
 
 > 102 N: "Core EBITDA: 1,000 − 650 − 140 = ₹210 lakh"
+
+N102a · And as a part of the sales? Two hundred ten by one thousand is twenty-one per cent. This is the EBITDA margin.
+
+> 1 B: "EBITDA margin = EBITDA ÷ net sales = 210 ÷ 1,000 = 21 %"
 
 N103 · Now subtract depreciation of fifty, interest of forty, and tax of thirty — one hundred twenty lakh in total — leaving Core PAT of ninety lakh rupees.
 
@@ -486,7 +523,7 @@ N116 · Reported current liabilities are two hundred twenty lakh, leaving out fi
 
 N117 · Question two: what is Simhapuri's banker-adjusted Net Working Capital?
 
-> 117 N: "Case Q2: Banker-adjusted NWC? · H: 10 s"
+> 117 N: "Case Q2: Banker-adjusted NWC? · H: 14 s"
 
 N118 · Removing sixty lakh of stale debtors brings adjusted current assets down to four hundred lakh rupees.
 
@@ -526,7 +563,7 @@ N126 · Separately, under Other Income sits a one-time profit of seventy lakh ru
 
 N127 · Question four: what is Simhapuri's true Core EBITDA for assessing repayment capacity?
 
-> 127 N: "Case Q4: True Core EBITDA? · H: 10 s"
+> 127 N: "Case Q4: True Core EBITDA? · H: 14 s"
 
 N128 · One thousand eight hundred minus one thousand two hundred sixty gives gross profit of five hundred forty lakh, and minus two hundred twenty leaves Core EBITDA of three hundred twenty lakh rupees.
 
@@ -542,7 +579,7 @@ N130 · Fifth, starting from that Core EBITDA, the board lists three final charg
 
 N131 · Question five: what are Simhapuri's Core Cash Accruals available for debt servicing?
 
-> 131 N: "Case Q5: Core Cash Accruals? · H: 10 s"
+> 131 N: "Case Q5: Core Cash Accruals? · H: 14 s"
 
 N132 · Subtracting those three charges removes one hundred fifty lakh from Core EBITDA, leaving Core PAT of one hundred seventy lakh rupees.
 
@@ -611,6 +648,8 @@ N146 · Four things from your own memory: what do we strip out for TNW, what two
 N147 · Check yourself: strip intangibles, fictitious assets, and revaluation reserves for TNW; remove debtors past six months and add twelve-month loan instalments for Adjusted NWC; drop one-off non-operating gains from EBITDA; and add depreciation back to PAT for Cash Accruals.
 
 > 147 N: "1. TNW · 2. Adjusted NWC · 3. Core EBITDA · 4. Cash Accruals"
+
+> 1 M: centre "Balance Sheet and P&L" · "Schedule III Current Rule: Current = within 12 months or cycle; Unclear operating cycle defaults to 12 months; Capital advances, DTA/DTL are non-current; Contingent liabilities sit in notes only" · "Tangible Net Worth: TNW = Capital + Free Reserves; Deduct goodwill and preliminary expenses; Exclude Revaluation Reserve from TNW (trap); Quasi-Equity needs signed subordination letter" · "Adjusted NWC: Drop debtors overdue past 6 months; Add 12-month term-loan instalments to CL (trap); Cash Credit is a current liability; NWC Ratio = NWC / Current Assets" · "P&L Ladder: Sales minus COGS equals Gross Profit; EBITDA sits before depreciation and interest; Depreciation uses Straight-Line or WDV method; EBIT-Interest=PBT, PBT-Tax=PAT" · "Core EBITDA and Cash: Core EBITDA strips one-off Other Income; Cash Accruals = PAT + Depreciation"
 
 N148 · Next time a borrower's balance sheet lands on your branch desk, pick up a red pencil and scan those four lines before you glance at the grand total.
 

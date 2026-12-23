@@ -1,6 +1,6 @@
 # B10b · "The Bonus That Broke a Bank" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · blind listening r1 7/9/9/9, r2 9/9/–/9, every point fixed · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · blind listening r1 7/9/9/9, r2 9/9/–/9, every point fixed · Full classroom rewrite matching model_script_B05.md: one boardroom story at Triveni Commercial Bank, Mumbai (MD & CEO Siddharth, NRC Chair Nandini, CRO Rohit, Treasury Head Tanvi); desk-prompt → pause → answer → why; ≤ 1 new number per spoken line (outside calculator sums); zero spoken digits; exact teaching order (covered → how much → in what form → when → taken back → control staff → surprise leave); varied turn openings; corrected card-only 150%/50%-of-fixed-pay rule; soft RBI "may not be necessary" wording for cash < ₹25 lakh; Black-Scholes, NED ₹30 lakh & extra MRT tests on cards only; Panchsheel Private Bank Pune 5-mark case.
 
 - Plan: Unit B4.2 (Part 2) · Course order: B10 → B10b → B11.
 
@@ -92,7 +92,7 @@ N014 · Why force half of total pay to be variable? So that an executive's walle
 
 > 1 N: "Why: links executive fortune to real bank performance"
 
-N015 · Siddharth laughs and flips the page: great, then give me a variable bonus equal to four hundred per cent of my fixed pay! Pause — does the Reserve Bank allow four hundred per cent?
+N015 · Siddharth laughs and flips the page: fine, then give me a variable bonus equal to four hundred per cent of my fixed pay. Pause — does the Reserve Bank allow four hundred per cent?
 
 > 1 N: "Siddharth proposes variable pay = 400% of fixed pay → allowed? What is the cap?" · H: 5 s
 
@@ -130,7 +130,7 @@ N023 · At least sixty-seven per cent — roughly two-thirds — must be non-cas
 
 > 1 G: tier 2 "Variable > 200% of fixed → at least 67% NON-CASH" · C: "Card note: Share-linked grants fair-valued on grant date using Black-Scholes model" [F8]
 
-N024 · Lock that step-up with one clear image: Two hundred is the bridge — half in shares below, two-thirds in shares above.
+N024 · Keep that step-up in one clear picture: Two hundred is the bridge — half in shares below, two-thirds in shares above.
 
 > 1 C: hook card 2 "Two hundred is the bridge: half in shares below, two-thirds in shares above"
 
@@ -182,7 +182,7 @@ N035 · Over a three-year deferral, pro-rata means at most thirty-three point th
 
 ## Chapter 5 · What Can Be Taken Back — Malus vs Clawback
 
-N036 · The room falls quiet. Siddharth looks straight at Nandini: what if those corporate loans actually do turn sour two years from now? She points to two separate teeth written into his contract: Malus and Clawback.
+N036 · The room falls quiet. Siddharth looks straight at Nandini: what if those corporate loans actually do turn sour two years from now? She points to two separate penalty clauses written into his contract, called Malus and Clawback.
 
 > 1 S: split board "Malus (stops UNVESTED pay)" vs "Clawback (recovers ALREADY PAID/VESTED pay)" [F10]
 
@@ -194,7 +194,7 @@ N038 · Malus. Malus lets the bank prevent the vesting of all or part of deferre
 
 > 1 G: left card "Malus = prevents vesting of UNVESTED deferred pay" [F10]
 
-N039 · Watch one sharp regulatory trigger here: if the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported — an NPA or asset-classification divergence crossing the public disclosure threshold — the bank must invoke Malus and bar unvested variable pay for that assessment year.
+N039 · Watch one sharp regulatory trigger here. Suppose the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported. When that NPA or asset-classification divergence crosses the public disclosure threshold, the bank must invoke Malus and bar unvested variable pay for that assessment year.
 
 > 1 B: trigger badge "NPA divergence > public disclosure threshold → Malus mandatory for that assessment year" [F10]
 
@@ -212,7 +212,7 @@ N042 · Hold the contrast in one line: Malus locks what is waiting, Clawback pul
 
 ## Chapter 6 · Who Is Kept Apart — Control Function Staff
 
-N043 · Sitting quietly at the far end of the boardroom is Rohit, Triveni's Chief Risk Officer. Siddharth waves at him: if I must take fifty per cent variable pay, surely Risk, Compliance, and Internal Audit should too!
+N043 · Sitting quietly at the far end of the boardroom is Rohit, Triveni's Chief Risk Officer. Siddharth waves at him: if I must take fifty per cent variable pay, surely Risk, Compliance, and Internal Audit should too.
 
 > 1 S: CRO Rohit at far end of boardroom table · "Control Function Staff: Risk · Compliance · Internal Audit"
 
@@ -220,7 +220,7 @@ N044 · Think like a cricket fan for five seconds. If you pay the umpire a bonus
 
 > 1 N: "Does the 50% variable pay floor apply to Risk, Compliance & Audit staff?" · H: 5 s
 
-N045 · Never. Under Guideline four, Control Function staff must be compensated independently of the business verticals they oversee, with pay weighted in favour of fixed compensation. The fifty per cent variable floor does not apply to them.
+N045 · Never. Under Guideline four of the Reserve Bank's pay rules, Control Function staff must be compensated independently of the business verticals they oversee, with pay weighted in favour of fixed compensation. The fifty per cent variable floor does not apply to them.
 
 > 1 B: rule badge "Control Function Staff: weighted toward FIXED pay · 50% variable floor does NOT apply" [F10]
 
@@ -238,7 +238,7 @@ N048 · Why send a trusted dealer home without a single day's warning? Because e
 
 > 1 N: "Fraud control: a hand-over without warning exposes hidden entries"
 
-N049 · Know the live home of this rule. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five.
+N049 · Remember where this rule now sits in the regulations. The older twenty twenty-one circular was repealed on twenty-eighth November twenty twenty-five and folded into the Commercial Banks Miscellaneous Directions of twenty twenty-five.
 
 > 1 C: "RBI (Commercial Banks – Miscellaneous) Directions, 2025 (updated Oct 2026) · Chapter IX, Paras 61–63B" [F11]
 
@@ -264,7 +264,7 @@ N054 · Keep all three mandatory-leave rules in one line: Ten straight days, zer
 
 ## Case Study · Panchsheel Private Bank, Pune (Five-Mark Case)
 
-N055 · Now test the whole boardroom toolkit in a five-mark case at Panchsheel Private Bank in Pune. Keep your calculator ready.
+N055 · Now test the whole boardroom toolkit in a five-mark case at Panchsheel Private Bank in Pune. Keep your calculator beside you.
 
 > 1 S: case card "Panchsheel Private Bank · Pune · 5-Mark Case Study"
 
@@ -278,7 +278,7 @@ N057 · At the same meeting, directors review Chief Compliance Officer Seema's f
 
 N058 · Question one of five. Express Gaurav's four crore eighty lakh rupee variable pay as a percentage of his two crore rupee fixed pay, and state whether it stays within the Reserve Bank ceiling. Pause and calculate.
 
-> 1 N: "Case Q1: Variable ₹480 lakh ÷ Fixed ₹200 lakh × 100 = ? · Within 300% cap?" · H: 8 s
+> 1 N: "Case Q1: Variable ₹480 lakh ÷ Fixed ₹200 lakh × 100 = ? · Within 300% cap?" · H: 12 s
 
 N059 · In lakh, four hundred eighty divided by two hundred times one hundred equals two hundred forty per cent. That sits safely inside the three hundred per cent ceiling.
 
@@ -286,7 +286,7 @@ N059 · In lakh, four hundred eighty divided by two hundred times one hundred eq
 
 N060 · Question two. Because two hundred forty per cent crosses two hundred per cent of fixed pay, what minimum percentage and rupee amount of Gaurav's variable pay must be non-cash? Pause and work it out.
 
-> 1 N: "Case Q2: 240% > 200% fixed → min non-cash % and ₹ amount on ₹480 lakh?" · H: 10 s
+> 1 N: "Case Q2: 240% > 200% fixed → min non-cash % and ₹ amount on ₹480 lakh?" · H: 15 s
 
 N061 · Above two hundred per cent of fixed pay, at least sixty-seven per cent must be non-cash. Four hundred eighty lakh times zero point six seven equals three hundred twenty-one point six lakh rupees, or three crore twenty-one point six lakh.
 
@@ -294,7 +294,7 @@ N061 · Above two hundred per cent of fixed pay, at least sixty-seven per cent m
 
 N062 · Question three. What minimum rupee amount of Gaurav's total variable pay must be deferred, and for at least how many years? Pause and compute.
 
-> 1 N: "Case Q3: Min 60% of ₹480 lakh deferred → ₹ amount & minimum years?" · H: 10 s
+> 1 N: "Case Q3: Min 60% of ₹480 lakh deferred → ₹ amount & minimum years?" · H: 12 s
 
 N063 · At least sixty per cent of total variable pay must be deferred for a minimum of three years. Four hundred eighty lakh times zero point six zero gives two hundred eighty-eight lakh, or two crore eighty-eight lakh rupees.
 
@@ -354,11 +354,13 @@ N075 · A first-year joining bonus, paid strictly in share-linked instruments.
 
 N076 · Walk back through Triveni's boardroom from memory — from who the rules cover, through the pay caps and deferral teeth, down to the ten-day surprise leave.
 
-> 1 S: blank 7-branch Mind Map "Triveni Commercial Bank · RBI Pay & Leave Rules" · H: 8 s
+> 1 S: blank 7-branch Mind Map "Triveni Commercial Bank · RBI Pay & Leave Rules" · H: 12 s
 
 N077 · Carry our four lines with you: Fifty of total to start, Three hundred of fixed to stop. Two hundred is the bridge: half in shares below, two-thirds in shares above. Malus locks what is waiting, Clawback pulls back what was paid. Ten straight days, zero warning, email only.
 
 > 1 C: 4-hook summary card
+
+> 1 M: centre "RBI Executive Pay Rules" · "Scope and Approval: Private and foreign bank WTDs, MD, CEO; Material Risk Takers: risk impact, top 0.3%; Prior RBI approval Section 35B Pravaah portal" · "Variable Pay Limits: Variable pay minimum 50% of total pay; Maximum variable pay 300% of fixed pay; 50% total floor, 300% fixed cap (trap); Poor performance cuts variable pay to zero" · "Share-Linked and Bans: Up to 200% fixed: minimum 50% non-cash; Above 200% fixed: minimum 67% share-linked; No guaranteed bonus except first-year share joining; Hedging or insuring executive pay strictly banned" · "Deferral and Vesting: Defer minimum 60% variable pay 3+ years; Defer minimum 50% cash bonus 3+ years; Cash under 25 lakh deferral not mandatory; Vesting after 1 year, max pro-rata yearly" · "Malus Clawback Controls: Malus freezes unvested pay, NPA divergence triggers; Clawback recovers already paid bonus for fraud; Control staff fixed-heavy, no 50% floor (trap)" · "Mandatory Surprise Leave: 2025 Miscellaneous Directions for sensitive staff positions; Minimum 10 unbroken working days, zero warning; Zero system or VPN access, email only"
 
 N078 · And carry one sharp question into our next class. Every reward we studied across both lessons — from a public sector clerk's PLI to a private bank CEO's deferred shares — rests on one foundation: a performance rating. Next class we ask the hardest question in Human Resources: who says that rating is actually fair?
 

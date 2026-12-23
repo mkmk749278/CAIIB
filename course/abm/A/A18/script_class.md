@@ -1,6 +1,6 @@
 # A18 · "Two Columns Side by Side: Scatter Diagrams and Correlation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A18_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 8.5
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A18_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 8.5
 - Syllabus: A7.1. Facts with opened sources: `gemini_ABM_SCRIPT_A18_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Wainganga Bank, Amravati: Rohini, Uday, Kiran.
@@ -46,7 +46,7 @@ N009 · Alka smiles and says, before we promise Kalpana a forecasting formula ne
 
 > 1 C: today's goal "Read a scatter diagram · Compute Pearson r (pairs, totals, covariance) & Spearman ρ (with and without ties) · Interpret r² · Separate SE(r) from PE"
 
-N010 · By the end of this class, you will be able to read a scatter diagram, compute correlation from raw pairs, totals, covariance, and ranks, explain what the square of correlation really tells you, and separate standard error from probable error.
+N010 · By the end of this class, you will be able to read a scatter diagram and compute correlation from raw pairs, totals, covariance, or ranks. You will also explain what the square of correlation really tells you and separate standard error from probable error.
 
 > 1 C: hold goal banner
 
@@ -114,7 +114,7 @@ N025 · That number is Pearson correlation, also called the product-moment corre
 
 > 1 C: label "Pearson correlation coefficient = r"
 
-N026 · Before we calculate r, four rules about r, because questions are built on them.
+N026 · First, four rules about r, because questions are built on them.
 
 > 1 C: 4 properties of r "1. −1 ≤ r ≤ +1 · 2. Unitless & scale-invariant · 3. Symmetric (r_xy = r_yx) · 4. Does not prove causation"
 
@@ -134,11 +134,11 @@ N030 · Now let us compute r for Lucknow's five months using the deviation metho
 
 > 1 C: Lucknow 5-pair table on board — X (Marketing ₹ lakh): 2, 4, 6, 8, 10 · Y (Deposits ₹ crore): 10, 13, 18, 21, 28
 
-N031 · First, find the two means. The five marketing spends — two, four, six, eight, ten — add up to thirty; divide by five and the mean of X is six. The five deposit figures — ten, thirteen, eighteen, twenty-one, twenty-eight — add up to ninety; divide by five and the mean of Y is eighteen.
+N031 · First, find the two means from the five pairs on the board. The five marketing spends — starting at two and stepping up to ten — add up to thirty; divide by five and the mean of X is six. The five deposit figures — running from ten up to twenty-eight — add up to ninety; divide by five and the mean of Y is eighteen.
 
 > 1 N: "x̄ = 30 ÷ 5 = 6 · ȳ = 90 ÷ 5 = 18"
 
-N032 · Second, subtract each mean from its column to get the deviations, called dx and dy. Subtracting six from X gives minus four, minus two, zero, plus two, plus four. Subtracting eighteen from Y gives minus eight, minus five, zero, plus three, plus ten.
+N032 · Second, subtract each mean from its column to get the deviations, called dx and dy, shown row by row on the board. Subtracting six from X gives deviations from minus four up to plus four. Subtracting eighteen from Y gives deviations from minus eight up to plus ten.
 
 > 1 C: add columns dx = [−4, −2, 0, +2, +4] · dy = [−8, −5, 0, +3, +10]
 
@@ -146,7 +146,7 @@ N033 · Third, build three totals: the sum of squared dx, the sum of squared dy,
 
 > 1 C: formula "r = Σ(dx · dy) ÷ √(Σdx² × Σdy²)"
 
-N034 · Square each dx: sixteen, four, zero, four, sixteen — they add up to forty. Square each dy: sixty-four, twenty-five, zero, nine, one hundred — they add up to one hundred and ninety-eight. Multiply each pair of dx and dy: thirty-two, ten, zero, six, forty — they add up to eighty-eight.
+N034 · Square each dx on the board — from sixteen down to zero and back to sixteen — and they add up to forty. Square each dy — from sixty-four up to one hundred — and they add up to one hundred and ninety-eight. Multiply each pair of dx and dy — from thirty-two to forty — and they add up to eighty-eight.
 
 > 1 N: "Σdx² = 40 · Σdy² = 198 · Σ(dx·dy) = 88"
 
@@ -166,19 +166,19 @@ N038 · Plus zero point nine eight eight eight. Dheeraj tells Alka, Lucknow's fi
 
 > 1 C: result "Lucknow 5 months: r = +0.9888 (very strong positive linear correlation)"
 
-N039 · Your turn on the board. Five nearby branches track monthly staff training hours, X, against monthly customer complaints, Y. The five pairs stand on the board: X is one, two, three, four, five; Y is ten, nine, six, four, one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
+N039 · Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. Training hours are one, two, three, four and five. Complaints, in the same order, are ten, nine, six, four and one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
 
-> 1 C: learner sum on board "X (Training hrs): 1, 2, 3, 4, 5 · Y (Complaints): 10, 9, 6, 4, 1 · Find Pearson r" · H: 15 s
+> 1 C: learner sum on board "X (Training hrs): 1, 2, 3, 4, 5 · Y (Complaints): 10, 9, 6, 4, 1 · Find Pearson r" · H: 25 s
 
 N040 · Let us walk through it step by step. The mean of X is fifteen divided by five, which is three. The mean of Y is thirty divided by five, which is six.
 
 > 1 N: "x̄ = 15 ÷ 5 = 3 · ȳ = 30 ÷ 5 = 6"
 
-N041 · Subtract the means: dx is minus two, minus one, zero, plus one, plus two; dy is plus four, plus three, zero, minus two, minus five. Notice how the signs point in opposite directions — expect a negative r.
+N041 · Subtract the means on the board: dx runs from minus two up to plus two while dy runs in reverse from plus four down to minus five. Notice how the signs point in opposite directions — expect a negative r.
 
 > 1 C: "dx = [−2, −1, 0, +1, +2] · dy = [+4, +3, 0, −2, −5]"
 
-N042 · Now total the three columns. Sum of squared dx is four plus one plus zero plus one plus four, which equals ten. Sum of squared dy is sixteen plus nine plus zero plus four plus twenty-five, which equals fifty-four. Sum of dx times dy is minus eight, minus three, zero, minus two, minus ten, which equals minus twenty-three.
+N042 · Now total the three columns on the board. The squared dx values add up to ten. The squared dy values add up to fifty-four. The five products of dx and dy — all zero or negative — add up to minus twenty-three.
 
 > 1 N: "Σdx² = 10 · Σdy² = 54 · Σ(dx·dy) = −23"
 
@@ -211,6 +211,26 @@ N048 · Your turn by ear. Covariance of X and Y is minus twelve point six, stand
 N049 · Multiply three point five by six to get twenty-one. Divide minus twelve point six by twenty-one — you get minus zero point six zero. Moderate-to-strong negative correlation, clean and exact.
 
 > 1 N: "3.5 × 6 = 21 · −12.6 ÷ 21 = −0.60"
+
+N049a · Sometimes the paper wants the covariance itself. We have already done most of the work. Remember in Lucknow, when we multiplied each pair of deviations and added them up, the total was eighty-eight. Divide by the five months: seventeen point six. That is the covariance.
+
+
+> 1 S: "Σ(dx × dy) = 88" · 2 B: "÷ 5 = 17.6 = covariance" · 3 N: "for a sample: ÷ (n − 1) = 88 ÷ 4 = 22"
+
+N049b · So covariance is the average of the products of the deviations. If the question says the data are only a sample, divide by n minus one — that is four — and you get twenty-two.
+
+
+> 1 C: "Population: ÷ n · Sample: ÷ (n − 1)"
+
+N049c · And you can also work that first shortcut backwards when the exam gives you r and the two standard deviations. The correlation is zero point six, and the two Standard Deviations are five and four. What is the covariance?
+
+
+> 1 C: "r = 0.6 · SD of X = 5 · SD of Y = 4 · covariance = ?" · H: 7 s
+
+N049d · Zero point six times five times four, twelve.
+
+
+> 1 C: "Cov = r × SD of X × SD of Y = 12"
 
 N050 · Now shortcut two: when the question gives you raw totals straight away — n, sum of X, sum of Y, sum of X squared, sum of Y squared, and sum of X times Y. You do not need to find means or deviations at all.
 
@@ -246,7 +266,7 @@ N057 · Let us name the two symbols clearly before we calculate: n is the number
 
 > 1 C: Lucknow 5 sub-branches on board "R_x (Service): 1, 2, 3, 4, 5 · R_y (Deposits): 1, 3, 2, 5, 4"
 
-N058 · Look at the five sub-branches on the board: service ranks are one, two, three, four, five; deposit-growth ranks are one, three, two, five, four. Subtracting rank of Y from rank of X gives d equal to zero, minus one, plus one, minus one, plus one. Notice they add up to zero.
+N058 · Look at the five sub-branches on the board: service ranks run from one to five, and deposit-growth ranks stay close behind them. Subtracting rank of Y from rank of X gives five small rank differences — zero, minus one, and plus one — and notice they add up to zero.
 
 > 1 N: "d = [0, −1, +1, −1, +1] · Σd = 0 · d² = [0, 1, 1, 1, 1] → Σd² = 4"
 
@@ -262,11 +282,11 @@ N061 · Memorise the two numbers you will meet most often: when two items tie, m
 
 > 1 C: tied-rank formula "ρ = 1 − [ 6 · (Σd² + Σ(m³ − m)/12) ÷ (n · (n² − 1)) ]"
 
-N062 · Let us work one tie on the board. Suppose our second and third sub-branches tie in service, so rank of X is one, two point five, two point five, four, five, while rank of Y stays one, two, three, five, four.
+N062 · Let us work one tie on the board. Suppose our second and third sub-branches tie in service: both share rank two point five in column X, while column Y keeps its five distinct ranks from one to five.
 
 > 1 C: tied example on board "R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 2, 3, 5, 4 · m = 2 (one pair tied)"
 
-N063 · Subtract rank of Y from rank of X: d is zero, plus zero point five, minus zero point five, minus one, plus one. Square each d: zero, zero point two five, zero point two five, one, one — the sum of d squared is two point five.
+N063 · Subtract rank of Y from rank of X on the board: the five differences range from minus one to plus one, with the tied pair giving plus zero point five and minus zero point five. Square each difference and add them up — the sum of d squared is two point five.
 
 > 1 N: "d = [0, +0.5, −0.5, −1, +1] → Σd² = 2.5"
 
@@ -274,11 +294,11 @@ N064 · Now add the tie adjustment for that one tied pair: zero point five. Two 
 
 > 1 N: "2.5 + 0.5 = 3 · 6 × 3 = 18 · 18 ÷ 120 = 0.15 · ρ = 1 − 0.15 = +0.85"
 
-N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column, so m equals two. The five rank pairs stand on the board: rank of X is one, two point five, two point five, four, five; rank of Y is one, four, two, five, three. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
+N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. In column X the ranks are one, two point five, two point five, four and five. In column Y, in the same order, they are one, four, two, five and three. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
 
-> 1 C: learner sum on board "n = 5 · R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 4, 2, 5, 3 · Find Spearman ρ (with tie)" · H: 15 s
+> 1 C: learner sum on board "n = 5 · R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 4, 2, 5, 3 · Find Spearman ρ (with tie)" · H: 25 s
 
-N066 · Let us check each line. Subtracting rank of Y from rank of X gives d equal to zero, minus one point five, plus zero point five, minus one, plus two. Squaring each gives zero, two point two five, zero point two five, one, four — sum of d squared equals seven point five.
+N066 · Let us check each line on the board. Subtracting rank of Y from rank of X gives five differences running from minus one point five up to plus two. Squaring each difference and adding them gives a sum of d squared equal to seven point five.
 
 > 1 N: "d = [0, −1.5, +0.5, −1, +2] → Σd² = 7.5"
 
@@ -336,6 +356,10 @@ N079 · For the standard error of r: n minus two is fifty-two minus two, which e
 
 > 1 N: "0.36 ÷ 50 = 0.0072 → √ = 0.0849 · SE(r) = 0.0849"
 
+N079a · Is this correlation real, or only luck? To test whether the true correlation is zero, divide r by its standard error to get a test score called t. Zero point eight zero by zero point zero eight four nine is nine point four two. That is far above the usual ninety-five per cent cutoff of one point nine six for a large sample. So the correlation is real.
+
+> 1 B: "Test ρ = 0: r ÷ SE(r) = 0.80 ÷ 0.0849 = 9.42 · above 1.96 → significant"
+
 N080 · Now for the probable error: first find the square root of fifty-two — press fifty-two and square root to get seven point two one one one. Multiply zero point six seven four five by zero point three six to get zero point two four two eight. Divide zero point two four two eight by seven point two one one one — probable error equals zero point zero three three seven. Multiply by six to get zero point two zero two zero. Since zero point eight zero is far above zero point two zero two zero, the correlation is highly significant.
 
 > 1 N: "√52 = 7.2111 · 0.6745 × 0.36 = 0.2428 · 0.2428 ÷ 7.2111 = 0.0337 · 6 × PE = 0.2020 < 0.80"
@@ -355,6 +379,26 @@ N083 · First, r squared: minus zero point six zero times minus zero point six z
 N084 · Second, the standard error: n minus two is thirty-eight minus two, which equals thirty-six. Divide zero point six four by thirty-six to get zero point zero one seven eight. Press the square root key — you get zero point one three three three.
 
 > 1 N: "0.64 ÷ 36 = 0.017778 → √ = 0.1333 · SE(r) = 0.1333"
+
+N084a · Remember how we just used this Standard Error to test whether a correlation is real or came by chance: dividing r by its Standard Error gives a t value.
+
+
+> 1 C: "t = r ÷ SE of r · degrees of freedom n − 2"
+
+N084b · Try it — and pause the video if you need a few extra seconds on the calculator. Eighteen branches, and r is zero point six. What is t?
+
+
+> 1 S: Given box "n = 18 · r = 0.6" · 2 N: "SE of r = √((1 − r²) ÷ (n − 2))" · H: 18 s
+
+N084c · One minus zero point three six is zero point six four. Divide by sixteen, zero point zero four, and the root is zero point two. Zero point six divided by zero point two is three. Because eighteen is a smaller sample, we check the t-table at n minus two — sixteen degrees of freedom — where the ninety-five per cent cutoff is two point one two. Three is bigger, so the correlation is real, not chance.
+
+
+> 1 B: "0.64 ÷ 16 = 0.04 · √ = 0.2 · t = 0.6 ÷ 0.2 = 3" · 2 C: "3 > 2.12: significant"
+
+N084d · One last quick note before we move to our practice case: when a paper asks for a rough ninety-five per cent confidence interval around r, it simply takes r plus or minus one point nine six Standard Errors, just as you did for the mean.
+
+
+> 1 C: "Rough 95 % range: r ± 1.96 × SE of r"
 
 ## Practice case
 
@@ -390,7 +434,7 @@ N092 · Many pick an answer like extra-strong positive correlation when they see
 
 > 1 C: trap note "|r| > 1 is always an error, never 'extra-strong'"
 
-N093 · Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, n equals five, sum of X is fifteen, sum of Y is fifty, sum of X squared is fifty-five, sum of Y squared is five hundred forty, and sum of X times Y is one hundred thirty-four, where X is turnaround time in hours and Y is customer satisfaction score. Compute Pearson r from these totals. Pause the video if you need a few extra moments.
+N093 · Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, X is turnaround time in hours and Y is customer satisfaction score. The six totals are n equal to five, sum of X equal to fifteen, sum of Y equal to fifty, sum of X squared equal to fifty-five, sum of Y squared equal to five hundred forty, and sum of X times Y equal to one hundred thirty-four. Compute Pearson r from these totals. Pause the video if you need a few extra moments.
 
 > 1 C: Q3 on board "n = 5 · ΣX = 15 · ΣY = 50 · ΣX² = 55 · ΣY² = 540 · ΣXY = 134 → Find Pearson r" · H: 15 s
 
@@ -412,7 +456,7 @@ N097 · Watch out for dropping the minus sign on the numerator and reporting plu
 
 N098 · Question four. In Wainganga Bank's credit-monitoring review, the correlation between weekly borrower visits and overdue non-performing asset percentage is minus zero point nine zero. Kiran makes two claims: first, that ninety per cent of the variation in overdue percentage is explained by borrower visits; second, that sending officers on more visits automatically causes overdues to drop. What is wrong with each claim, and what is the true explained percentage?
 
-> 1 C: Q4 "r = −0.90 (visits vs NPA %) · Claim 1: '90% explained' · Claim 2: 'Visits cause lower NPA' → Correct both" · H: 7 s
+> 1 C: Q4 "r = −0.90 (visits vs NPA %) · Claim 1: '90% explained' · Claim 2: 'Visits cause lower NPA' → Correct both" · H: 10 s
 
 N099 · Both claims slip. First, explained variation is r squared, not r: minus zero point nine zero squared is zero point eight one, so eighty-one per cent of the variation is linearly explained, leaving nineteen per cent unexplained. Second, strong correlation never proves causation by itself — a third factor like stronger local crop prices or tighter initial loan screening could drive both higher visits and lower overdues.
 
@@ -444,13 +488,15 @@ N105 · Five clean answers at Amravati — Rohini signs off the quarterly note, 
 
 ## Closing
 
-N106 · Before we wrap up, try a quick recall without looking back. Name the four main tools we used today to judge how two columns move together.
+N106 · To close, try a quick recall without looking back. Name the four main tools we used today to judge how two columns move together.
 
-> 1 C: blank 4-slot recall card · H: 8 s
+> 1 C: blank 4-slot recall card · H: 12 s
 
-N107 · First, the scatter diagram — plot the dots first to spot direction, strength, curves, and outliers. Second, Pearson correlation r — from deviations, raw totals, or covariance over the two standard deviations, always between minus one and plus one. Third, Spearman rank correlation rho — using rank differences, and adding m cubed minus m over twelve whenever ranks tie. Fourth, the coefficient of determination r squared — the share of variation explained, paired with standard error on n minus two under the root and probable error on zero point six seven four five over root n.
+N107 · First is the scatter diagram: plot the dots first to spot direction, strength, curves, and outliers. Second is Pearson correlation r — built from deviations or raw totals or covariance over the two standard deviations — always between minus one and plus one. Third is Spearman rank correlation rho using rank differences and adding m cubed minus m over twelve whenever ranks tie. Fourth is the coefficient of determination r squared for the share of variation explained, paired with standard error on n minus two under the root and probable error on zero point six seven four five over root n.
 
 > 1 C: reveal all 4 nodes "1. Scatter Diagram" · "2. Pearson r (−1 to +1)" · "3. Spearman ρ (+ tie term)" · "4. r², SE(r) & PE"
+
+> 1 M: centre "Correlation Analysis" · "Scatter Diagram: Plot dots first before calculating; Shows direction, strength, curves, outliers; U-shape curve gives near-zero r (trap)" · "Pearson r Basics: Lies between -1 and +1; Pure unitless number, symmetric x-y; Correlation never proves causation (trap); r = Covariance / (SDx x SDy)" · "Pearson r Formulas: Deviation: Sum(dx dy)/sqrt(Sum dx² Sum dy²); Raw: (n SumXY - SumX SumY)/denominator" · "Spearman Rank rho: rho = 1 - 6Sum(d²)/(n(n²-1)); Tie add-on = (m³ - m)/12; m=2 adds 0.5, m=3 adds 2" · "r-Squared and Error: r² = explained variance, never negative; SE(r) = sqrt((1 - r²)/(n - 2)); PE = 0.6745(1 - r²) / sqrt(n); Significant when |r| > 6 PE"
 
 N109 · One short homework sum before our next class. Pearson r is minus zero point seven zero. What is the coefficient of determination, and what percentage of the variation in Y stays unexplained by X?
 

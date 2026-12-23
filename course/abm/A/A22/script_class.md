@@ -1,6 +1,6 @@
 # A22 · "Four Corners, One Best Mix: Linear Programming with a Graph" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9
 - Syllabus: A8.1. Facts with opened sources: `gemini_ABM_SCRIPT_A22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kshipra Bank, Ujjain: Devendra, Meenakshi, Harsh.
@@ -30,7 +30,7 @@ N005 · This week, credit officer Dheeraj and his team have exactly one hundred 
 
 > 1 C: "Capacity card: Credit officer hours <= 100 | Audit hours <= 110."
 
-N006 · Alka's branch can process two loan products: housing loans, earning fifty thousand rupees per file after its direct costs, which the papers call its contribution, and micro, small, and medium enterprise loans, or MSME loans, earning forty thousand rupees per file.
+N006 · Alka's branch can process two loan products. Housing loans earn fifty thousand rupees per file after direct costs — which the papers call its contribution. Micro, small, and medium enterprise loans — or MSME loans — earn forty thousand rupees per file.
 
 > 1 C: "Product card: Housing Loan (x) = ₹50,000 net | MSME Loan (y) = ₹40,000 net."
 
@@ -286,6 +286,41 @@ N069 · Second, past exams also ask about a special linear programming case call
 
 > 1 C: "Boundary note 2 (Dec 2026 PYQ): Assignment Problem = n×n square matrix, 1-to-1 matching (1 officer -> 1 task), solved by Hungarian Method."
 
+N069a · Let us do a small one. Three officers and three jobs. Alka's table shows the hours. Officer one: nine, two, seven. Officer two: six, four, three. Officer three: five, eight, one.
+
+
+> 1 B: "Hours · Officer 1: 9, 2, 7 · Officer 2: 6, 4, 3 · Officer 3: 5, 8, 1"
+
+N069b · Step one, go row by row. In each row, find the smallest number and take it away from the whole row. Row one drops by two. Row two drops by three. Row three drops by one. Now every row has a zero.
+
+
+> 1 B: "Row step · 7, 0, 5 · 3, 1, 0 · 4, 7, 0"
+
+N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest is three, so take three away. Now see where the zeros stand. Officer one has a zero at job two. Officer two has zeros at jobs one and three. Officer three has a zero at job three.
+
+
+> 1 B: "Column step · 4, 0, 5 · 0, 1, 0 · 1, 7, 0"
+
+N069d · Step three, cover all the zeros with as few straight lines as you can. If the number of lines equals the number of officers, you can assign. Here it takes three lines for three officers. So who gets which job? Choose zeros, one in each row, and one in each column.
+
+
+> 1 B: "3 officers = 3 lines → assign at the zeros" · H: 18 s
+
+N069e · Officer one takes job two, officer two takes job one, and officer three takes job three. Now go back to the first table for the hours: two, six and one. Nine hours in all.
+
+
+> 1 G: "1 → job 2 · 2 → job 1 · 3 → job 3 · total 2 + 6 + 1 = 9 hours"
+
+N069f · And if the lines are fewer than the officers? Take the smallest number that no line covers. Subtract it from all the uncovered numbers, add it where two lines cross, and try the lines again.
+
+
+> 1 C: "Lines fewer than n: smallest uncovered number → subtract from uncovered, add at crossings, repeat"
+
+N069g · Three exam rules on this from past papers: first, the table must be square, so if the numbers are unequal, add a dummy row or column of zeros. Each officer gets only one job. And if the table shows profits, subtract every number from the largest one first, then do the same steps.
+
+
+> 1 C: "Square table (else dummy of zeros) · one officer, one job · profits: largest − each number first"
+
 N070 · Now a new bank, and five questions.
 
 > 1 S: "Capstone Case Study: Kshipra Bank, Ujjain."
@@ -308,7 +343,7 @@ N074 · Let us check question one. The two constraints are three X plus two Y le
 
 N075 · Question two: find the corner point where the valuation line three X plus two Y equals one hundred twenty crosses the legal line X plus two Y equals eighty.
 
-> 1 C: "Case Q2: Find intersection of 3x + 2y = 120 and x + 2y = 80" · H: 15 s
+> 1 C: "Case Q2: Find intersection of 3x + 2y = 120 and x + 2y = 80" · H: 20 s
 
 N076 · Subtract the legal line straight from the valuation line because both already have two Y. Three X minus X leaves two X; one hundred twenty minus eighty leaves forty. Divide forty by two: X equals twenty gold loan batches.
 
@@ -344,7 +379,7 @@ N083 · No. The legal desk could do it: thirty plus forty is seventy hours. But 
 
 N084 · Question five, the final twist: suppose vehicle loan contribution drops from forty five thousand to forty thousand rupees, so the objective becomes Z equals sixty X plus forty Y. Compute Z at forty comma zero and at twenty comma thirty, and name the special graphical result that appears.
 
-> 1 C: "Case Q5: With Z = 60x + 40y, evaluate (40,0) and (20,30) and name the special outcome" · H: 15 s
+> 1 C: "Case Q5: With Z = 60x + 40y, evaluate (40,0) and (20,30) and name the special outcome" · H: 20 s
 
 N085 · At forty comma zero: sixty times forty equals two thousand four hundred. At twenty comma thirty: sixty times twenty is one thousand two hundred, plus forty times thirty which is one thousand two hundred, also equals two thousand four hundred.
 
@@ -353,6 +388,8 @@ N085 · At forty comma zero: sixty times forty equals two thousand four hundred.
 N086 · Because the objective line sixty X plus forty Y now has the same slope as the valuation wall, the one that is fully used, three X plus two Y equals one hundred twenty, both corners tie at twenty four lakh rupees. That is multiple optimal solutions — every mix on the line segment between twenty comma thirty and forty comma zero earns the same twenty four lakh rupees.
 
 > 1 G: "Q5 Answer: Multiple optimal solutions along the edge from (20,30) to (40,0)."
+
+> 1 M: centre "Linear Programming Graph" · "Three LP Pieces: Decision variables X, Y >= 0; Objective function Z = profit/cost; Constraints use <= cap, >= floor" · "Plotting and Shading: Put Y=0 for X-intercept (trap); Put X=0 for Y-intercept; Test origin (0,0) to shade" · "Feasible Corners: Optimal sits at feasible corner point; Solve crossing walls for inner corner; Evaluate Z at every corner point; Isoprofit line slides to farthest corner" · "Three Special Outcomes: Multiple optimal when Z parallels wall; Infeasible when shaded regions never overlap; Unbounded when region opens, missing cap" · "Method Boundaries: Graphical method handles 2 variables only (trap); 3+ variables need Simplex method; Assignment problem uses Hungarian method"
 
 N087 · Homework, for the simplex method. Devendra makes ten gold batches and thirty vehicle batches. His legal desk had eighty hours: one hour for a gold batch, two for a vehicle batch. How many legal hours stay unused?
 

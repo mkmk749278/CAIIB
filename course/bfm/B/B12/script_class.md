@@ -96,6 +96,9 @@ N016 · Two lines sit in the middle at fifteen percent: commercial banking and a
 N016e · And the last three carry twelve percent: retail banking, asset management, and retail brokerage.
 > 1 N: "And the last three carry"
 
+N016s · Past papers also asked you to match the work to the line. Home loans, deposits and cards for ordinary people are retail banking. Project finance, trade finance, bank guarantees and factoring are commercial banking. Factoring is the one that people put in the wrong place.
+> 1 C: "Retail banking 12 %: retail loans, deposits, cards · Commercial banking 15 %: project finance, trade finance, guarantees, bills, FACTORING"
+
 N016a · Know the key sub-activities too: Corporate Finance at eighteen percent covers underwriting public issues, and Trading and Sales at eighteen percent covers market making, proprietary positions, sales, and treasury.
 > 1 N: "Trading & Sales 18 %: market making · proprietary · sales · treasury"
 
@@ -209,6 +212,17 @@ N038 · Tool one is business process mapping: charting every step of a workflow 
 N039 · Tool two is Risk and Control Self-Assessment, RCSA, often paired with scorecards, where teams score inherent risk, control strength, and residual risk.
 > 1 N: "RCSA + Scorecards: Inherent risk − Controls = Residual risk" [F11]
 
+N039a · Books also turn that score into one number. Multiply probability by impact. Then multiply by the part that the control does not cover. And take the square root.
+> 1 C: "Risk level = √(probability × impact × (1 − control))" (textbook score, not an RBI formula)
+
+N039b · A teller fraud has probability five and impact eight, and the controls stop twenty-five percent of it. What is the risk level?
+> 1 C: "√(5 × 8 × (1 − 0.25)) = ?" · H: 12 s
+
+N039c · Five times eight is forty. Seventy-five percent is left, so thirty. The square root of thirty is about five point four eight.
+> 1 B: calculator "5 × 8 = 40 · × 0.75 = 30 · √30 = 5.48"
+
+N039d · The slip is to multiply by the control itself. A stronger control must bring the risk down, never up.
+> 1 N: "× control ✗ · × (1 − control) ✓"
 
 N040 · Tool three is operational risk event and loss data, logging internal losses along with near misses and outsourced-agent losses.
 > 1 S: loss database icon "Internal losses + Near misses + External data" [F12]

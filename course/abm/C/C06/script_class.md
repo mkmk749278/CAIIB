@@ -1,6 +1,7 @@
 # ABM C06 (r2) — Cash Flow and Funds Flow Statements: Where Did the Cash Go?
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.3 (cash flow and funds flow). Facts with opened sources: `gemini_ABM_SCRIPT_C06_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Arasalar Urban Cooperative Bank, Kumbakonam: Thenmozhi, Aravindan; Swamimalai Spinning Mills (Murugesan).
@@ -187,7 +188,29 @@ N043 · The Funds Flow Statement answers this. It looks at net working capital, 
 
 > 1 C: "DISTINCTION: Cash Flow = Cash & Cash Equivalents · Funds Flow = Net Working Capital (LT Sources vs. LT Uses)"
 
-N044 · The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation.
+N043a · One list says where long-term money came from, the other where it went. To make them you need two balance sheets, last year's and this year's, and also the profit and loss account. From one paper alone it can't be made.
+
+> 1 C: "Funds Flow needs: 2 balance sheets in a row + the P&L account · 'from the income statement only' ✗"
+
+
+
+N043b · And it comes in two pieces. One shows how the working capital changed. The other shows where the money came from and where it went.
+
+> 1 C: "1. Schedule of changes in working capital · 2. Sources and application of funds"
+
+
+
+N043c · A dealer pays his old bill, two lakh in cash. Does the working capital change?
+
+> 1 C: "Debtor pays ₹2 lakh cash → net working capital?" · H: 5 s
+
+
+
+N043d · No. Debtors go down by two, cash goes up by two. Both are current assets.
+
+> 1 C: "Current ↔ current: no change"
+
+N044 · Now back to the two lists of sources and uses of funds. The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation.
 
 > 1 C: "LONG-TERM SOURCES: Fresh Equity · New Term Loans · Cash Accruals (PAT + Dep) · Sale of Fixed Assets"
 
@@ -315,9 +338,27 @@ N076 · For a company, financing. For a bank, operating. And the last one means 
 
 > 1 G: "Company: Financing · Bank: Operating · Use > money in → diversion of short-term funds"
 
+> 1 M: centre "Cash and Funds Flow" · "Cash Flow Structure: 3 heads: Operating, Investing, Financing; Cash equivalents mature within 3 months; Non-cash items stay in notes only; Ind AS-7 includes overdraft, AS-3 excludes" · "Indirect Operating Cash: Start with Net Profit, add Depreciation; Add Interest Paid, deduct Interest Received; Current Assets up deduct, Liabilities up add" · "Company vs Bank Heads: Dividends paid = Financing for all; Company interest paid = Financing head; Bank interest paid/received = Operating (trap); Bank dividend received = Operating head" · "Funds Flow Statement: Needs 2 balance sheets plus P&L; Funds mean Net Working Capital change; Long-term uses > sources = diversion (trap); Short-term money diverted to fixed assets"
+
 N080 · One question to take home. All this is about last year. But the loan is for next year. How does a banker test figures that have not happened yet?
 
 > 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
+
+N080a · Hold your pen for one extra minute for two quick cash-management points that exams often add here. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
+
+> 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 10 s
+
+N080b · Eleven thousand, then twelve thousand one hundred. The second ten per cent is counted on eleven, not on ten. And in the cash flow statement it stands under financing.
+
+> 1 B: "10,000 × 1.10 = 11,000 · × 1.10 = 12,100 · dividend paid = financing activity"
+
+N080c · And how does a good company manage its cash? It plans the money for the coming weeks, a cash budget. It collects fast from its customers. It pays its suppliers on the due day, not before. And what lies idle, it puts to work for a short time.
+
+> 1 C: "Fund management: cash budget · collect fast · pay on the due date · invest idle money short-term"
+
+N080s · Papers call these the techniques of fund management. Two more names belong here. Baumol's model finds the best amount of cash to keep when the need is steady. The Miller-Orr model is for a need that jumps up and down, so it sets an upper and a lower limit.
+
+> 1 C: "Cash budget · fast collection · pay on the due date · park idle money · Baumol: steady need · Miller–Orr: upper and lower limit"
 
 N081 · Omkar closes last year's accounts. Next time we open a sheet about the year that has not come yet.
 

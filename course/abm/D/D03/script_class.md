@@ -1,6 +1,6 @@
 # D03 · "Audit Where the Risk Lives: Risk-Based Internal Audit, Concurrent Audit, and Supervisory Returns" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D03_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D03_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D2.1 internal audit, D2.2 reporting to RBI. Facts with opened sources: `gemini_ABM_SCRIPT_D03_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Umiam Commercial Bank, Shillong: Bharathi, Hemanta.
@@ -21,6 +21,10 @@ N002 · You check the branches, he says. Compliance checks the branches too. But
 N003 · Zubin laughs. I do. Compliance, the loan department, the risk department, all of them. Internal audit can look into every room of the bank.
 
 > 1 C: "Internal audit covers every activity, also Risk Management and Compliance"
+
+N003a · Sounds like the same job, says Tenzin. No. Compliance takes a few cases and tests whether one rule is followed. That is compliance testing, and it is the second line. The audit then looks at everybody, compliance too. That is the third line.
+
+> 1 C: "Compliance testing = 2nd line, one rule · Internal audit = 3rd line, everybody"
 
 ## Which branch first?
 
@@ -47,6 +51,14 @@ N028 · To choose the branch he asks only two questions. The first: how much can
 N029 · The second: how good are the locks on the doors? If nobody checks the files and the cash, the locks are bad. RBI calls it control risk.
 
 > 1 C: "Question 2: control risk = weak checks (low, medium, high)"
+
+N029a · And what does he look at before he answers these two questions? RBI names nine things. Start with the past, the last audit reports, RBI's last inspection, the outside auditors.
+
+> 1 C: "Risk assessment looks at: 1. past internal audits · 2. RBI's inspection · 3. outside auditors"
+
+N029b · Then ask, what has changed? New business, new people at the top, something new in the whole industry. And last, how long ago was the visit, how big and difficult is the business, and are the results strangely far from the budget?
+
+> 1 C: "4. new business · 5. new managers · 6. industry trend · 7. time since last audit · 8. volume, complexity · 9. far from budget"
 
 N031 · Two questions, three answers each. That gives nine boxes, with letters from A to I.
 
@@ -105,6 +117,10 @@ N043 · Tenzin has a cheaper idea. Why not give the whole audit department to an
 N044 · Not allowed. The bank must do its own internal audit. But suppose nobody here understands cyber security. Then it may hire an expert on contract. The expert helps, and the report still belongs to the bank's own auditors.
 
 > 1 C: "Never outsource the function · experts on contract, if the skill is missing · report owned by regular audit staff"
+
+N044a · So who may touch the bank's papers from outside, and how? With a proper contract. The auditors of the bank stay in charge, the papers stay in the bank, and the expert keeps every detail strictly confidential.
+
+> 1 C: "Expert on contract: missing skill only · ownership of the report stays with internal audit"
 
 N024 · The expert can also be somebody who has retired from the bank. For at most three years.
 
@@ -180,6 +196,14 @@ N071 · When the manager is part of it.
 
 > 1 C: "Except when the Branch Manager is involved"
 
+N071a · And when a serious lapse reaches RBI, the letter comes straight to the Head Office: this went wrong, show cause why we should not punish you. Who writes the answer?
+
+> 1 C: "Show-cause notice from RBI: who answers?" · H: 4 s
+
+N071b · Not one person. The department where it happened answers point by point, and its head signs. Then Legal and Compliance read it. Only then does it go to RBI, before the last date.
+
+> 1 C: "Department's point-by-point reply, signed by its head → Legal + Compliance check → RBI, in time"
+
 ## RBI is waiting for the numbers
 
 N073 · The last stop is not a branch. In Siliguri a young officer sits in front of a screen and sends the bank's numbers to RBI. Such reports are called supervisory returns.
@@ -189,6 +213,11 @@ N073 · The last stop is not a branch. In Siliguri a young officer sits in front
 N075 · It is done online. A paper by post, or a file by email, counts as not sent. Only if the portal is down may RBI ask for an email, and then you send it online again as soon as the portal works.
 
 > 1 C: "Online only · portal down: email as a stop-gap, then file online again"
+
+N075a · The portal has a name that you may meet in the paper, CIMS. That is Centralised Information Management System.
+
+
+> 1 C: "CIMS = Centralised Information Management System · RBI's portal for returns"
 
 N082 · How much time does she have? The more often a return comes, the shorter the time. For the weekly one the week ends on Friday, and by Wednesday it must be there.
 
@@ -229,6 +258,11 @@ N040 · And why does RBI collect all these returns? It wants to see how healthy 
 N041 · The last letter is a trap. In the international version it means sensitivity to market risk. In RBI's own version for Indian banks it meant systems and controls. So read whether the question asks about India.
 
 > 1 C: "S = Systems and Controls (RBI, Indian banks) · S = Sensitivity to market risk (international)"
+
+N041a · The marks themselves went from one to five in the American system where CAMELS was born. And one was the best, not five.
+
+
+> 1 C: "CAMELS marks: 1 = best · 5 = worst"
 
 ## Shillong, Umiam Commercial Bank
 
@@ -285,6 +319,10 @@ N111 · In the car back, Tenzin closes his eyes and goes through the day. Do it 
 N113 · Box C. At least once a year. Fifteen days.
 
 > 1 C: "C · once a year · 15 days"
+
+N113a · In your head, put one picture on the wall. A bag, and five things in it. The nine boxes. The rule that nobody may buy the auditor. The three bosses. The auditor beside the branch. And the clock for RBI's returns.
+
+> 1 M: centre "Zubin's bag" · "RBIA: 9 boxes, C = 100 %" · "Independent: no bonus, no outsourcing" · "Boss: ACB, MD or WTD" · "Concurrent: 3 / 5 years, age 70" · "Returns: Wednesday, 7, 15, 21 days"
 
 N121 · For tonight, take a page and make two columns. On the left the Chief Compliance Officer, on the right the Head of Internal Audit. Who is the boss, how long do they stay, and who meets them alone? You will see how alike they are.
 

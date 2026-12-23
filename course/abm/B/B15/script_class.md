@@ -1,6 +1,6 @@
 # B15 · "The Staff Records Behind One Login" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
 - Syllabus: B7.1 to B7.5. Facts with opened sources: `gemini_ABM_SCRIPT_B15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · DPDP Act 2023: main duties in force 18 months after the Rules of Nov 2025, G.S.R. 843(E) of 13 Nov 2025, so from May 2027 (read in secondary copies only; at the freeze read the gazette text and any 2026 change) · May / June 2027".
 - Story: Narmada Bank, Kochi Zonal Office and Aluva branch (illustrative): Bindu, Tomy, Shaji, Sreeja. Case: Satluj Bank Chandigarh: Gurpreet, Simran, Karan, Parul.
@@ -102,6 +102,10 @@ N022 · HRIS stands for Human Resource Information System. HRMS stands for Human
 
 > 1 N: "Full forms — HRIS = Human Resource Information System | HRMS = Human Resource Management System"
 
+N022a · And do not mix them with HRD, Human Resource Development. HRD is not software. It is the work of growing people, as we learned in our first class. The software only helps with it, for example with training records and appraisals.
+
+> 1 C: "HRIS (data, payroll) is inside HRMS (whole suite) · HRD = developing people, not a software"
+
 N023 · Before I draw the boundary, ask yourself: between an HRIS and an HRMS, which one is the core employee-record and payroll engine, and which one is the wider management suite?
 
 > 1 N: "Question prompt — Which sits inside the other: HRIS inside HRMS, or HRMS inside HRIS?" · H: 5 s
@@ -168,7 +172,12 @@ N038 · Screen One — payslips, leave applications, and personal address update
 
 > 1 N: "Base tier highlighted — Operational e-HRM: Payroll, leave, personal data updates → Efficiency & cost savings"
 
-N039 · Screen Two — online recruitment and interviews, e-learning, e-appraisal, and reward communication — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships, communication, and service quality between employees, managers, and HR.
+N038a · A past question calls this first level Transactional e-HRM. It is the same thing. Payslips and leave are daily transactions.
+
+
+> 1 N: "Operational = Transactional e-HRM in some papers"
+
+N039 · Screen Two — covering online recruitment, e-learning, e-appraisal and rewards — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships and service quality between employees, managers and HR.
 
 > 1 N: "Middle tier highlighted — Relational e-HRM: e-Recruitment, e-Learning, e-Appraisal, Rewards → Supporting HR interactions & virtual relationships"
 
@@ -176,7 +185,7 @@ N040 · Now the trap of this chapter. When an exam asks about Relational e-HRM, 
 
 > 1 N: "Warning banner — TRAP ALERT: 'Relational e-HRM' ≠ Relational SQL Database!"
 
-N041 · That is wrong. Here, relational comes from relationships, not from database tables: connecting applicants, employees, line managers, and HR through digital workflows like e-recruitment, e-training, and online appraisals.
+N041 · That is wrong. Here relational comes from relationships, not from database tables: connecting applicants, employees and managers with HR through digital workflows like e-recruitment and online appraisals.
 
 > 1 N: "Memory hook — Relational e-HRM = Relationships & Interactions (hiring, training, appraisal, team collaboration), NOT SQL tables"
 
@@ -270,7 +279,7 @@ N062 · Let us verify both figures. For Ludhiana, six divided by fifty equals tw
 
 N063 · Question Five. Karan emails Simran asking for the personal health-insurance claim records of officers in Parul's Patiala branch so he can compare sick-leave patterns. Under the DPDP Act, twenty twenty-three, who is the Data Fiduciary, who is the Data Principal, and why must Simran refuse?
 
-> 1 N: "Case Q5 — DPDP roles (Data Fiduciary vs Data Principal) + why must Simran refuse?" · H: 7 s
+> 1 N: "Case Q5 — DPDP roles (Data Fiduciary vs Data Principal) + why must Simran refuse?" · H: 10 s
 
 N064 · Satluj Bank is the Data Fiduciary, and each Patiala employee is the Data Principal. Simran must refuse because Karan has no authorised supervisory role over Patiala staff; sharing personal health records outside role-based access goes against the bank's duty, under section eight, to guard personal data.
 
@@ -324,13 +333,15 @@ N075 · Any of coaching, handling interpersonal conflict, empathy, or fair human
 
 ## Closing recall
 
-N076 · Before we close, tell yourself two things. What are the three levels of e-HRM? And which sits inside which: HRIS, HRMS, Cloud HRM?
+N076 · To wrap up, tell yourself two things. What are the three levels of e-HRM? And which sits inside which: HRIS, HRMS, Cloud HRM?
 
 > 1 N: "3-Anchor Recap Card — 1. Data → Information (Aluva 20% vs Zone 8%) | 2. HRIS ⊂ HRMS ⊂ Cloud HRM | 3. e-HRM: Operational / Relational (Interactions, NOT SQL) / Transformational + DPDP 2023/2025" · H: 8 s
 
 N077 · The three levels are operational, relational and transformational, and relational means relationships. And HRIS sits inside HRMS, and both can sit in the cloud.
 
 > 1 N: "Data → information · operational, relational, transformational · HRIS inside HRMS inside Cloud HRM"
+
+> 1 M: centre "IT and e-HRM Systems" · "Data and IT Role: Raw dates become information via attrition rates; IT cuts payroll, leave, accounting clerical drudgery; Decentralises employee access, frees HR for strategy; Software never replaces coaching, empathy, conflict resolution" · "HRIS HRMS Cloud: HRIS = core demographics, payroll, leave, compliance; HRMS wraps HRIS with onboarding, learning, appraisals; Cloud HRM hosts both HRIS and HRMS; HRD grows people, never software" · "Three e-HRM Levels: Lepak-Snell 1998: Operational, Relational, Transformational; Operational or Transactional: payslips, leave, address updates; Relational: e-learning, e-appraisal relationships, not database (trap); Transformational = 5-year strategic skills, talent pipeline" · "Data Privacy DPDP: Role-based access restricts medical and payroll files; DPDP Act 2023 rules bind May 2027; Bank: Data Fiduciary, Employee: Data Principal; Section 7(i) employment, Section 8 security (trap)"
 
 N078 · Keep that three-step portal map in mind, and next time we ask what a bank can learn once all these records sit in one clean place.
 

@@ -108,6 +108,8 @@ N021 · In securitisation, the originating bank sells a pool of performing loans
 N022 · The SPE slices those pool cash flows into at least two tranches, such as senior, middle-tier mezzanine, and first-loss equity, and sells Asset-Backed or Mortgage-Backed Securities to investors.
 > 1 S: waterfall slicing pool into Senior, Mezzanine, Equity tranches (ABS/MBS) · 2 N: "Min note size = ₹1 crore" [F4][F8]
 
+N022s · One special kind is the CMO, the collateralised mortgage obligation. It is made from home loans too, but the tranches stand in a queue for the principal. The first tranche is repaid first, so its holders get their money early, and the last ones wait the longest.
+> 1 C: "CMO = collateralised mortgage obligation · home-loan pool · tranches repaid one after another"
 
 N023 · Not every loan can enter that pool. RBI bars re-securitisation, synthetic deals that pass risk through derivatives without selling the loans, revolving lines such as credit-card pools or cash credit, and restructured loans still in their cooling period.
 > 1 S: red stamp "PROHIBITED: re-securitisation · synthetic · revolving · restructured" [F5]

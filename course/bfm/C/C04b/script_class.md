@@ -95,6 +95,9 @@ N022 · Both pipes are credit-push only, meaning only the sender pushes funds ou
 N023 · Both offer a free beneficiary name look-up before sending, and use an eleven-character IFSC: four bank letters, zero, and six branch characters.
 > 1 C: card "IFSC (11 chars): 4 bank + 0 + 6 branch · free name look-up" [F7, F13]
 
+N023a · And when should NEFT money reach the other account? Within two hours after its batch is settled.
+> 1 C: "NEFT: credit within 2 hours of batch settlement" [RBI NEFT FAQ 17]
+
 N024 · RBI waived its processing fee in July two thousand nineteen, and online NEFT is free for savings bank account holders.
 > 1 N: "RBI fee waived: 1 Jul 2019 · online NEFT for SB: free (1 Jan 2020)" [F5, F12] · H: 2 s
 

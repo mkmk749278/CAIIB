@@ -1,6 +1,6 @@
 # B13 · "Is Every Quarrel Bad? Conflict: Concept, Types, Reasons, and Phases" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B13 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (B6.1–B6.5) + bank.csv (all B6.1–B6.5 and conflict rows). Course order: B12 → B13 → B14.
 
@@ -88,7 +88,7 @@ N013 · Same sentence, completely different reaction. Why did conflict start wit
 
 > 1 N: "Same remark, two reactions → basis is PERCEPTION (how each person interprets it)" [F3]
 
-N014 · Now walk back to our Rajkot credit desk. Three managers overhear Jignesh and Madhavi arguing over that two-crore file, and each manager sees the exact same quarrel through a completely different lens.
+N014 · Now walk back to our Rajkot credit desk. Three managers overhear Jignesh and Madhavi arguing over that two-crore file, and each manager sees that same quarrel through a completely different lens.
 
 > 1 S: Three-Manager Lens Board appears with 3 portraits: Dilip, Zoya, Rustom [F3]
 
@@ -112,7 +112,7 @@ N019 · Then Rustom, the visiting regional credit head, steps in with a third vi
 
 > 1 G: Lens 3 "Rustom · Interactionist View (modern): minimal conflict keeps a team self-critical & sharp" [F3]
 
-N020 · Rustom is speaking the Interactionist view, the modern view accepted today. A completely peaceful team can grow sleepy, static, and blind to risk. Keep all three views in one line: Suppress it, Accept it, Channel it — Traditional, Human Relations, Interactionist.
+N020 · Rustom is speaking the Interactionist view, the modern view accepted today. A completely peaceful team can grow sleepy and blind to risk. Keep all three views in one line. Traditional: suppress it. Human Relations: accept it. Interactionist: channel it.
 
 > 1 C: hook card 1 "Suppress it, Accept it, Channel it — Traditional, Human Relations, Interactionist"
 
@@ -150,7 +150,7 @@ N028 · The Human Relations view. Traditional would try to stamp it out complete
 
 ## Chapter 2 · Types of Conflict: Inside One Head, Between People, and Across Teams
 
-N029 · After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways: by how many people are involved, by what the clash is about, and by whether it sits in goals, ideas, or feelings.
+N029 · After lunch, Rustom sits down with the branch staff to untangle what is actually happening, because calling everything "a fight" hides the real problem. You can classify conflict in three practical ways: by how many people are involved, by what the clash is about, and by whether it sits in goals, ideas, feelings, or behaviour.
 
 > 1 S: three branching doors on board: "Who Is Involved" · "What It Is About" · "Goals, Ideas, Feelings"
 
@@ -238,7 +238,7 @@ N050 · Affective conflict happens when feelings and emotions clash — anger, r
 
 > 1 G: badge 3 "Affective Conflict: incompatible feelings/emotions · Behavioural: unacceptable actions" [F5]
 
-N051 · One quick recall from our class on roles: when a boss demands speed while a customer demands slow quality checks inside the same job, that is intra-role conflict; and when a job asks you to do something against your own ethics, that is person-role conflict.
+N051 · And tie this back for a moment to our earlier class on roles: when a boss demands speed while a customer demands slow checks in the same job, that is intra-role conflict, and when a job clashes with your own ethics, like the value conflict we just saw, that is person-role conflict.
 
 > 1 N: "Recall from Roles class: intra-role (competing demands in one role) · person-role (job vs personal ethics)"
 
@@ -280,7 +280,7 @@ N060 · Fifth: communication breakdowns and status inconsistencies. When an urge
 
 > 1 G: node 5 "Communication Breakdowns & Status Inconsistencies (unequal perks or missing info)" [F8]
 
-N061 · Add individual differences — temperament, tolerance for ambiguity, working style — and remember from our earlier class on roles that Role Expectation Conflict and Resource Inadequacy also feed this pressure. They add to the same pressure.
+N061 · Add individual differences such as temperament, tolerance for ambiguity, and working style. Remember too from our earlier class on roles that Role Expectation Conflict, when people expect clashing things from your desk, and Resource Inadequacy, when you lack the tools or staff to deliver, add to the same pressure.
 
 > 1 N: "Also connects to Individual Differences + Role Expectation Conflict & Resource Inadequacy (Roles class)" [F8]
 
@@ -288,7 +288,7 @@ N062 · Now pause on one vital distinction that has tripped up candidates in pas
 
 > 1 S: split card · "Why conflict starts / why people react" vs "How a manager should respond"
 
-N063 · Question one: why do two officers react differently when a manager says the exact same thing, or what drives a person's personal reaction to conflict? As we saw at the start, the answer is Perception.
+N063 · Question one: why do two officers react differently when a manager says the very same thing, or what drives a person's personal reaction to conflict? As we saw at the start, the answer is Perception.
 
 > 1 G: side 1 "Why a person reacts / why conflict starts = PERCEPTION" [F3]
 
@@ -366,7 +366,7 @@ N081 · Track three is the five-phase communication list that also appears in pa
 
 > 1 G: track 3 "5-Phase Communication List: 1. Prelude → 2. Triggering Event → 3. Initiation → 4. Differentiation → 5. Resolution" [F11]
 
-N082 · Walk through those five words briefly. Phase one, Prelude, is the backdrop — the setting, lack of coordination, and differences in culture, religion, education, or background that make a clash possible.
+N082 · Let us walk through those five phases on the card. Phase one is Prelude, the backdrop that makes a clash possible: the setting, poor coordination, and differences in culture or religion, education or background.
 
 > 1 N: "Prelude: background climate & dissimilarities (culture, background, coordination gaps)" [F11]
 
@@ -374,7 +374,7 @@ N083 · Phase two, Triggering Event, is the specific spark — a sharp refusal, 
 
 > 1 N: "Triggering Event: the spark (rebuff, criticism) — needs Prelude conditions to escalate" [F11]
 
-N084 · Phase three, Initiation, is the first open move: Jignesh finally confronts Madhavi at the credit desk. Phase four, Differentiation, is the back-and-forth after that. Both sides give their reasons, and the quarrel either cools down or grows. Phase five, Resolution, is exploring options to settle it.
+N084 · Next come the final three phases. Phase three is Initiation, when Jignesh first confronts Madhavi at the credit desk. Phase four is Differentiation, where both sides give their reasons and the quarrel either cools down or grows. Phase five is Resolution, where they explore options to settle it.
 
 > 1 N: "Initiation (clash begins) → Differentiation (differences voiced) → Resolution (options to settle)" [F11]
 
@@ -382,7 +382,7 @@ N085 · Notice how cleanly you can decode any exam question on conflict phases i
 
 > 1 C: hook card 4 "Latent means Pondy, Frustration means Thomas, Prelude means the five-phase communication track"
 
-N086 · One last boundary before our case study. Do not mix Pondy's five stages over time with Thomas and Kilmann's five conflict-handling modes — competing, collaborating, compromising, avoiding, accommodating — which tell you how to resolve a clash and belong to our next class. And do not mix them with Bruce Tuckman's five group stages — Forming, Storming, Norming, Performing, Adjourning.
+N086 · One last boundary to keep clear before our case study. Do not mix Pondy's five conflict stages with Thomas and Kilmann's five conflict-handling modes like competing and collaborating, which belong to our next class. And do not mix them with Bruce Tuckman's five group stages from Forming to Adjourning.
 
 > 1 B: comparison card "Pondy = 5 conflict STAGES · Thomas–Kilmann = 5 response MODES (next class) · Tuckman = 5 GROUP stages"
 
@@ -458,7 +458,7 @@ N103 · First, Bharath is responding on Facts — verified system records, never
 
 ## Quick Six-Question Exam Round
 
-N104 · Six crisp exam-style questions to test the corners our checks and case did not touch.
+N104 · Six quick exam-style questions to test the corners our checks and case did not touch.
 
 > 1 S: clean board "Quick 6-Question Exam Round"
 
@@ -516,11 +516,13 @@ N117 · Before we wrap up, name the four big parts of our Rajkot day to yourself
 
 > 1 S: blank Mind Map with "Conflict in a Bank" at centre and 4 empty branches · H: 8 s
 
-N118 · First, the concept, the twenty per cent time share, the three views, and the inverted-U curve of functional versus dysfunctional conflict. Second, the types — levels from intrapersonal to interorganisational, task-relationship-value, and goal, cognitive, affective and behavioural. Third, the structural reasons inside a bank, plus perception versus facts. Fourth, the three phase lists: Pondy's five, Thomas's four, and the prelude five.
+N118 · All four parts of our Rajkot day sit together on the card. You have the concept with its twenty per cent time share and inverted-U curve, the main conflict types across levels and focus, the structural causes with perception versus facts, and all three phase lists from Pondy, Thomas, and the prelude track.
 
 > 1 M: reveal 4 nodes "Concept, 3 Views & Inverted-U" · "Types & Levels" · "Bank Structural Causes" · "3 Phase Lists (Pondy · Thomas · Prelude)"
 
-N119 · Carry our four short lines with you. Suppress it, Accept it, Channel it — Traditional, Human Relations, Interactionist. Two goods, two bads, one mixed bag — Approach, Avoidance, Both. Head perceives before the gut feels — Latent, Perceived, Felt, Manifest, Aftermath. Latent means Pondy, Frustration means Thomas, Prelude means the five-phase communication track.
+> 1 M: centre "Workplace Conflict Basics" · "Concept and Views: Managers spend ~20% time handling conflict; Traditional suppress, Human Relations accept, Interactionist channel; Inverted-U curve: moderate functional conflict peaks performance; Hocker-Wilmot: conflict is universal and inevitable" · "Conflict Levels: Intrapersonal Lewin: Approach-Approach, Avoidance-Avoidance, Approach-Avoidance; Interpersonal two people, Intergroup teams, Interorganisational institutions; All three Lewin shapes sit inside (trap)" · "Focus and Content: Harvard types: Task, Relationship, Value conflict; Value includes personal, ethical, cultural beliefs (trap); Goal outcomes, Cognitive ideas, Affective feelings, Behavioural" · "Structural Causes: Scarce shared resources and high task interdependence; Jurisdictional ambiguity over unclear task ownership; Clashing scorecards, communication gaps, status differences; Perception drives reaction, Facts guide manager response" · "Three Phase Tracks: Pondy 1967: Latent, Perceived, Felt, Manifest, Aftermath; Thomas 1976: Frustration, Conceptualisation, Behaviour, Outcome; Prelude, Triggering Event, Initiation, Differentiation, Resolution"
+
+N119 · Carry our four short lines with you. One, suppress it, accept it, channel it: the three views in order. Two, two goods, two bads, one mixed bag: approach, avoidance, and both. Three, the head perceives before the gut feels: that keeps Pondy's five in order. Four, the first word tells you whose list it is. Latent means Pondy. Frustration means Thomas. Prelude means the five-phase communication track.
 
 > 1 C: 4-hook summary card
 
@@ -532,6 +534,6 @@ N121 · And carry this question into our next class. Once a quarrel is out in th
 
 > 1 S: preview card "Next class: Follett's 3 Methods, Thomas–Kilmann's 5 Modes, Blake & Mouton Grid & Negotiation (BATNA, ZOPA, LTR)"
 
-N122 · Keep those three lenses steady at your desk, and next time we learn the ways out, in a new city with a new quarrel.
+N122 · Keep these conflict tools steady at your desk, and next time we learn the ways out, in a new city with a new quarrel.
 
 > 1 S: closing card with Inverted-U Curve + Pondy 5-Stage Track

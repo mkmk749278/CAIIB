@@ -1,5 +1,7 @@
 # Module A (Statistics) plans: accepted (2026-12-22)
 
+**LOCKED 23 Dec 2026 (night): all 24 classes.** Past questions: zero misses. Mind map in each. Fresh listeners: every class 8 or more after its fixes. Notes below are history.
+
 `../inbox/gemini_ABM_PLAN_A_r1.md`, `_part2`, `_part3`: 24 lessons (A01–A23 with A22b).
 - All 56 official topics have their lesson, by their official names; all 92 fact rows are placed.
 - Every sum recomputed by machine: answers right. **One wrong side-check, A04 kind 3**: with a mean of 32 and a geometric mean of 24 the two numbers are **10.83 and 53.17**, not 11.09 and 52.91.

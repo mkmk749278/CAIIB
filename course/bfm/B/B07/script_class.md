@@ -112,7 +112,7 @@ N023 · Investment-grade corporate bonds, rated triple A down to triple B, follo
 N024 · Add one quick line for foreign sovereigns and bad-loan paper: foreign governments rated triple A or double A take zero, double B to single B take nine percent, and below B or unrated take thirteen and a half percent. Security receipts, the paper an asset reconstruction company issues when it buys bad loans from a bank, also carry thirteen and a half percent.
 > 1 C: card "foreign governments: AAA–AA 0 · A–BBB three steps · BB–B 9 · below B / unrated 13.5 · security receipts 13.5 %" [F10, F13]
 
-N025 · Your turn on the calculator, and feel free to Try it on the calculator; stop the video if you need longer. The trading desk holds fifty crore of a State-guaranteed bond with three years left. What is its specific risk charge?
+N025 · Your turn on the calculator; stop the video if you need longer. The trading desk holds fifty crore of a State-guaranteed bond with three years left. What is its specific risk charge?
 > 1 S: try card "₹50 cr · State-guaranteed · 3 years left · specific charge?" · H: 10 s
 
 N026 · Check your figure. Three years is over two years, so the rate is one point eight percent. Fifty times zero point zero one eight gives zero point nine crore, or ninety lakh.

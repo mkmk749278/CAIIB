@@ -1,6 +1,6 @@
 # C20 · "Paying Out the Loan: Consortium, Syndication, Straight-Through Lending, and Co-Lending" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: C5.3 disbursal, consortium, syndication, straight-through processing and co-lending. Facts with opened sources: `gemini_ABM_SCRIPT_C20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhandara Commercial Bank, Bhandara: Ramling, Manjula; borrower Kailash.
@@ -138,7 +138,11 @@ N036 · When? Before any new facility. And from an existing borrower too, when h
 
 > 1 G: "Annex I trigger: fresh facilities + existing borrowers with sanctioned limits ₹5 crore and above" [F6]
 
-N037 · Second, the banks tell each other how the account is running, at least once in every quarter.
+N036a · In CRILC there is one more number. For a current account, banks report from a balance of one crore rupees. So one crore for the current account, five crore for the loans.
+
+> 1 C: "CRILC: loans ₹5 crore and above · current account balance ₹1 crore and above"
+
+N037 · Now back to the sharing duties. Second, the banks must tell each other how the account is running, at least once in every quarter.
 
 > 1 N: "Para 128(2) · Annex II: Account-conduct exchange among lenders at least quarterly" [F6]
 
@@ -149,6 +153,10 @@ N039 · Third, a certificate from a professional, preferably a Company Secretary
 N040 · And fourth, the bank must use the reports of the credit information companies, not only what the borrower tells it.
 
 > 1 N: "Para 128(4): Mandatory Credit Information Company (CIC) reports" [F6]
+
+N040a · But is this not the customer's secret? So the loan agreement itself must have a clause that lets the banks exchange his information. If an exam statement says banks should avoid such a clause, it is wrong. It is the same with avoiding credit reports.
+
+> 1 N: "Para 128(5): suitable clauses in loan agreements for exchange of credit information (confidentiality)" [F6]
 
 N041 · One more duty. The borrower has loans in dollars, and nothing protects him if the rupee falls. Somebody must watch this risk for all the banks.
 
@@ -161,6 +169,38 @@ N042 · In a consortium, the leader does it. In multiple banking, the bank with 
 N043 · From these duties, exams ask three figures most: five crore for the declaration, every quarter for the exchange, and a professional for the certificate.
 
 > 1 B: "Hook 2: Five crore asks (Annex I), quarterly shares (Annex II), professional certifies (Annex III)"
+
+N043a · There is one more rule where many banks share a borrower: who may open his current account? RBI updated it on the first of April, twenty twenty-six, to stop borrowers from hiding sales money in another bank.
+
+> 1 C: "Who may open a current account for a borrower? · CRM Directions, Chapter XIA · from 1 April 2026"
+
+N043b · Start with the free ones. A cash credit account has no restriction at all here, because it is tied to stock and debtors. And if the customer's total borrowing from all banks is less than ten crore rupees, any bank may open his current account or overdraft.
+
+> 1 C: "Cash credit: no restriction · Current account / overdraft: no restriction if all banks' exposure is below ₹10 crore"
+
+N043c · From ten crore rupees, the bank must have a real share. At least ten per cent of the total exposure, or at least ten per cent of the fund-based part. Either one is enough.
+
+> 1 C: "₹10 crore or more: bank needs 10 % of total exposure OR 10 % of fund-based exposure"
+
+N043d · What if no bank reaches ten per cent, or only one does? Then the two banks with the largest exposure may keep these accounts.
+
+> 1 C: "None or only one bank at 10 % -> the two largest lenders may keep them"
+
+N043e · Any other bank can keep only a collection account. Money may come in, but within two working days it must go to the borrower's main account.
+
+> 1 C: "Other banks: collection account only · money moved within 2 working days to the designated account"
+
+N043f · Banks must check all this at least once every half year. And here is the trap. Until March twenty twenty-six, the old circular had five crore and fifty crore rupees, not ten. Your options may still have them.
+
+> 1 C: "Check at least half-yearly · old lines: ₹5 crore, ₹50 crore (2022 circular) ✗ · now: ₹10 crore"
+
+N043g · Try one. A company has borrowed twenty crore rupees from many banks. Your bank's share is one crore, all of it a guarantee. The company wants a current account with you. Two other banks hold more than ten per cent each. Can you open it?
+
+> 1 C: "Total ₹20 crore · your bank ₹1 crore, only a guarantee · current account?" · H: 12 s
+
+N043h · Not a normal one. One out of twenty is five per cent, and your fund-based share is zero. You can offer only a collection account.
+
+> 1 B: "1 / 20 = 5 %, below 10 % · fund-based share 0 -> collection account only"
 
 ## Chapter 3 · Loan Syndication
 
@@ -395,6 +435,8 @@ N102 · Four things from memory. Whom does the bank pay for a machine? What make
 N103 · The seller, directly. A formal agreement, a lead bank and joint papers. The arranger. And each lender keeps ten per cent, and the share moves within fifteen days.
 
 > 1 C: "Summary: Direct vendor pay · MBA ≠ Consortium (Annex II quarterly) · MLA Syndication · STP APIs · CLA 10% / 15d / 5%"
+
+> 1 M: centre "Disbursal and Credit Sharing" · "Loan Disbursal Controls: Five checks: acceptance, papers, margin, insurance, permissions; Pay supplier directly, never current account (trap); Stage payment needs CA and Engineer certificates; Post-disbursal visit: verify serial number and board" · "Consortium vs Multiple Banking: Consortium: lead bank, joint papers, pari passu; Multiple banking: separate appraisals, agreements, and securities; Declaration at Rs 5 crore, quarterly exchange; CS/CMA/CA compliance certificate, CIC reports, forex monitor" · "Current Account Rules 2026: CRILC: Rs 1 crore CA, 5 loans; April 2026 threshold Rs 10 crore (trap); Above Rs 10 crore: need 10% share; Others keep collection account: sweep 2 days" · "Loan Syndication: Mandated Lead Arranger prepares confidential Information Memorandum; Underwritten: arranger funds shortfall, Best-Efforts: tries only; Club Deal: 3 to 5 equal banks; Minimum Holding Period does not apply here" · "Straight-Through Processing: Automated MUDRA, personal, small working capital loans; Credit Underwriting Engine pulls KYC, GST, ITR; Business Rules Engine filters, Scorecard prices loan; Issues Key Facts Statement, doubtful cases manual" · "Co-Lending Rules 2026: Effective Jan 2026: commercial banks, AIFIs, NBFCs; Excludes SFBs, LABs, RRBs, consortium, multiple, syndication; Keep 10% share, transfer within 15 days; Max 5% DLG, escrow, blended rate, SMA"
 
 N104 · The money is out now. How will the branch know, month after month, that the loan is still healthy?
 

@@ -1,6 +1,6 @@
 # A22b · "Table by Table to the Best Mix: The Simplex Method" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22b_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 9 / 9.5 / 8.5, fixed; r2: 8.5 / 9 / 9 / 9
 - Syllabus: A8.2. Facts with opened sources: `gemini_ABM_SCRIPT_A22b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Nagavali Bank, Srikakulam: Srinivas, Kavitha, Ramesh.
@@ -53,6 +53,11 @@ N010 · One question here: how much profit does a slack variable earn in the obj
 N011 · One quick contrast for theory questions: less than or equal to adds a slack variable for unused hours; greater than or equal to subtracts a surplus variable for the extra above a floor and adds an artificial placeholder variable; and an exact equals constraint adds an artificial variable.
 
 > 1 C: "Mini-card: <= adds slack | >= subtracts surplus + adds artificial | = adds artificial."
+
+N011a · That artificial variable is only a helper. It must not stay in the answer. So in a profit problem we give it a huge loss, minus M, and in a cost problem a huge cost, plus M. The table then pushes it out by itself. This is called the Big M method.
+
+
+> 1 C: "Big M: artificial variable gets −M (max) or +M (min) → it is pushed out"
 
 N012 · Step two is setting up the first table. Where does simplex always start? Right at the origin corner, where Alka sanctions zero housing loans and zero MSME loans.
 
@@ -186,7 +191,7 @@ N044 · Look at the entire bottom row: zero, zero, plus twenty, plus ten. Not a 
 
 > 1 G: "Optimal Table 2 bottom row: [0, 0, +20, +10] >= 0 -> OPTIMAL!"
 
-N045 · Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, S one and S two are zero, and total profit Z is fifty times thirty, one thousand five hundred, plus forty times forty, one thousand six hundred, equals three thousand one hundred thousand, or thirty one lakh rupees — matching our graph to the exact rupee.
+N045 · Read Alka's final answer straight off the right hand side: X equals thirty housing loans, Y equals forty MSME loans, and both S one and S two are zero. Total profit Z is fifty times thirty — one thousand five hundred — plus forty times forty — one thousand six hundred — which equals three thousand one hundred thousand, or thirty one lakh rupees, matching our graph to the exact rupee.
 
 > 1 B: "Final answer: x = 30, y = 40, s1 = 0, s2 = 0, Z = 3,100 (₹31.00 lakh)."
 
@@ -198,15 +203,20 @@ N047 · What does a shadow price of twenty under S one tell Alka? If she arrange
 
 > 1 B: "Duality cross-check: (20 × 100) + (10 × 110) = 2,000 + 1,100 = 3,100!"
 
-N048 · Check it on your calculator: twenty times one hundred credit hours is two thousand; ten times one hundred ten audit hours is one thousand one hundred; two thousand plus one thousand one hundred equals exact three thousand one hundred. Every rupee of profit is accounted for by the value of the hours.
+N048 · Check it on your calculator: twenty times one hundred credit hours is two thousand, ten times one hundred ten audit hours is one thousand one hundred, and two thousand plus one thousand one hundred equals exactly three thousand one hundred. Every rupee of profit is accounted for by the value of the hours.
 
 > 1 G: "Green tick on 3,100 duality match."
+
+N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Limits become variables, and variables become limits. And both give the same final figure.
+
+
+> 1 C: "Duality: max profit ↔ min cost · limits ↔ variables · same final value"
 
 N049 · Now your turn to practice the two remaining table skills: first, computing one new row, and second, reading a finished table.
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
 
-N050 · Suppose a new pivot row for X one is one, zero point five, zero point two five, zero, with right hand side twenty. An old row S two is three, five, zero, one, with right hand side ninety. Notice old row S two has three in the pivot column. Compute the new S two row, and pause the video if you want a little extra time.
+N050 · Look at the two rows on the board: our new pivot row for X one reads one, zero point five, zero point two five, zero, with right hand side twenty; and old row S two reads three, five, zero, one, with right hand side ninety. Compute the new S two row, and pause the video if you want a little extra time.
 
 > 1 B: "Old s2: [3, 5, 0, 1 | 90] minus 3 × New pivot [1, 0.5, 0.25, 0 | 20]" · H: 25 s
 
@@ -218,13 +228,33 @@ N052 · Now subtract from old row S two: three minus three is zero; five minus o
 
 > 1 B: "New s2 row: [0, 3.5, -0.75, 1 | 30]."
 
-N053 · Now try reading a finished final table. A final maximisation table shows basic variables X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each, with bottom Z minus C row showing zero, zero, plus fifteen under S one, and plus eight under S two. Is it optimal, what is total profit Z, and what is one extra hour of resource one worth?
+N053 · Now try reading a finished final table. Basic variable X one equals twenty five earning forty thousand each, and X two equals fifteen earning thirty thousand each. The bottom Z minus C row shows zero under X one and X two — plus fifteen under S one and plus eight under S two. Is this table optimal, what is total profit Z, and what is one extra hour of resource one worth?
 
 > 1 C: "Learner Drill 3 (Read Final Table): x1 = 25 (c=40), x2 = 15 (c=30), z_j - c_j = [0, 0, +15, +8]" · H: 20 s
 
-N054 · Let us check. First, every Z minus C entry is zero or positive, so yes, it is optimal. Second, press forty times twenty five to get one thousand; press thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen, so one extra hour of resource one is worth fifteen thousand rupees.
+N054 · Let us check. First, every Z minus C entry is zero or positive so the table is optimal. Second, press forty times twenty five to get one thousand and thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen — so one extra hour of resource one is worth fifteen thousand rupees.
 
 > 1 B: "Solution: Optimal (all >= 0) | Z = 1,000 + 450 = 1,450 (₹14.50 lakh) | Shadow price s1 = ₹12k."
+
+N054a · A finished table can also carry a message. The papers ask for three such messages.
+
+
+> 1 C: "Three messages in the final table"
+
+N054b · One. An artificial variable is still in the basis, with a value above zero. Then the limits fight each other, and there is no feasible answer.
+
+
+> 1 C: "Artificial variable still there → infeasible"
+
+N054c · Two. A variable outside the basis shows zero in the last row. Then another plan gives the same profit. More than one best answer.
+
+
+> 1 C: "Zero under a non-basic variable → multiple optimal solutions"
+
+N054d · Three. A variable is in the basis, but its value is zero. This is called degeneracy. It comes when two rows tie in the ratio test.
+
+
+> 1 C: "Basic variable = 0 → degenerate (tie in the ratio test)"
 
 N055 · Now a new bank, and five questions in the style of the exam.
 
@@ -282,9 +312,11 @@ N068 · Every Z minus C value is zero or positive, so the table is optimal. Plus
 
 > 1 B: "Q5 Answer: Optimal! Shadow prices -> ₹12k/hr for inspection (s1), ₹4k/hr for appraisal (s2)."
 
-N069 · That closes our linear programming pair. Before we move to simulation in our final Module A class, take this quick check home with you.
+N069 · That closes our linear programming pair. To wrap up today before simulation in our final Module A class, take this quick check home with you.
 
 > 1 C: "Homework card (A22b): Entering column has a1 = -2 (RHS = 40) and a2 = +5 (RHS = 100). Which row leaves, and what is the minimum ratio?"
+
+> 1 M: centre "Simplex Method" · "Standard Form: <= adds slack S, profit 0; >= subtracts surplus, adds artificial variable; = constraint adds artificial variable; Initial table starts at origin (0,0)" · "Entering Variable: Z-C row, most negative enters; Z-C optimal when all >= 0; C-Z row, largest positive enters; C-Z optimal when all <= 0" · "Leaving Row Ratio: Ratio = RHS / positive key entry; Smallest positive ratio leaves basis; Skip zero or negative entries (trap); All entries <= 0 means unbounded" · "Pivot and Update: New pivot row = Old / pivot; Other row = Old minus coeff*new; Zero out rest of key column" · "Optimal and Shadow Price: Shadow price sits under slack column; Extra profit per extra resource unit (trap); Unused resource gives zero shadow price"
 
 N070 · In a simplex maximisation table where the entering column has entries minus two with right hand side forty, and plus five with right hand side one hundred, which row leaves the basis and what is the minimum ratio?
 

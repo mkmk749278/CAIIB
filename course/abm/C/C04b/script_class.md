@@ -1,6 +1,7 @@
 # C04b · "Reading from the Back: Auditor's Report, Standards, and Tax Audit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1, C2.2 (audit reports, accounting standards, legal position). Facts with opened sources: `gemini_ABM_SCRIPT_C04b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Noyyal Commercial Bank, Erode: Subramanian, Gayathri, Selvam; Bhavanisagar Spices Private Limited, Nandakumar.
@@ -198,6 +199,10 @@ N046 · First, undisputed statutory arrears beyond six months signal acute cash-
 
 > 46 G: Answer — "1. Cash-flow stress (statutory arrears > 6 months) · 2. Short-term funds diverted to long-term asset"
 
+N046a · Now what about a borrower who is not a company, such as a trader or partnership firm, must their accounts be audited too? RBI wants the bank to insist on it when the loan is large. The number is in the bank's own policy, and in the papers it is working capital of twenty-five lakh and above.
+
+> 1 C: "Borrower not a company: audited accounts for working capital of ₹25 lakh and above (bank policy, asked)"
+
 ## Accounting Standards Met Inside Those Remarks
 
 N047 · Omkar closes Panchganga's file and comes back to Sarang Pumps. He still has to find out what that one matter was. The auditor's paragraph after the words except for gives a number: Accounting Standard two.
@@ -292,7 +297,11 @@ N069 · Did last year's missed expense slip quietly into this year's profit? Acc
 
 > 69 C: "AS 5 — Net Profit/Loss, Prior Period Items & Policy Changes"
 
-N070 · What about the factory shed and the machines? Accounting Standard ten: Property, Plant and Equipment. Depreciation is in it too. It once had its own standard, number six, but that is now part of ten.
+N069a · Side note on three extra numbers that show up in matching questions: Accounting Standard sixteen covers interest on money borrowed for building something. Nineteen is about leases. And twenty is the profit for each share.
+
+> 1 C: "AS 16 Borrowing Costs · AS 19 Leases · AS 20 Earnings Per Share"
+
+N070 · Coming back to our main list, what about the factory shed and the machines? Accounting Standard ten covers Property, Plant and Equipment. Depreciation is in it too. It once had its own standard, number six, but that is now part of ten.
 
 > 70 C: "AS 10 — Property, Plant & Equipment (includes depreciation after AS 6 merger)"
 
@@ -368,11 +377,11 @@ N087 · Second, the tax audit. Why do bankers insist on a tax audit report even 
 
 > 87 N: "Why tax audit matters: Independent CA verification for non-corporate borrowers too"
 
-N088 · Watch the law transition carefully for your exam: under the older Income-tax Act of nineteen sixty-one, tax audit sat under Section forty-four A B.
+N088 · Watch the law transition carefully for your exam: under the older Income-tax Act of nineteen sixty-one, tax audit sat under Section forty-four AB.
 
 > 88 C: "Old Law (IT Act, 1961): Section 44AB"
 
-N089 · Those older tax audits were filed in Forms three C A, three C B, and three C D, which you will still spot on older borrower files.
+N089 · Those older tax audits were filed in Forms three CA, three CB, and three CD, which you will still spot on older borrower files.
 
 > 89 N: "Old forms: 3CA / 3CB / 3CD"
 
@@ -492,7 +501,7 @@ N117 · Question four. Subramanian hands Gayathri a second Erode company file wi
 
 N118 · What is the first practical step Gayathri must take before allowing any further drawings?
 
-> 118 C: "First step before allowing further drawings?" · H: 7 s
+> 118 C: "First step before allowing further drawings?" · H: 10 s
 
 N119 · Gayathri must immediately recalculate Drawing Power using the lower verified stock figure, restrict any excess drawings above the revised limit, and call for a physical stock inspection and written reconciliation from the borrower.
 
@@ -560,7 +569,7 @@ N134 · Third: under the new Income-tax Act of two thousand twenty-five, what is
 
 > 134 C: "QF3: Section 63 (IT Act, 2025, from TY 2026–27) → prescribed Form number?" · H: 5 s
 
-N135 · Form Number twenty-six, replacing the older trio of Forms three C A, three C B, and three C D.
+N135 · Form Number twenty-six, replacing the older trio of Forms three CA, three CB, and three CD.
 
 > 135 G: Answer — "Form No. 26"
 
@@ -593,6 +602,8 @@ N141 · Unmodified or clean, Qualified, Adverse, and Disclaimer of Opinion.
 N142 · The next time an audited report lands on your desk at the branch, turn straight to the back before you look at sales or profit: read the opinion, scan the three CARO remarks, check the notes, and only then trust the front numbers.
 
 > 142 S: Omkar closing Sarang Pumps' report with back-to-front bookmarks in place
+
+> 1 M: centre "Audit Reports and Standards" · "Four Auditor Opinions: Read back to front opinion first; Unmodified clean Qualified isolated caution (trap); Adverse material pervasive proven wrong; Disclaimer blocked from sufficient evidence" · "Three CARO 2020 Remarks: Working capital above five crore stock match; Undisputed statutory dues unpaid six months; Term loan or short-term fund diversion; Non-company audit twenty-five lakh working capital" · "Core Accounting Standards: Section 133 ICAI NFRA Central Government; AS 2 lower of cost or NRV; AS 9 postpone revenue if collection uncertain; AS 29 probable provision possible contingent note" · "More Accounting Standards: AS 1 policies AS 3 dividend financing; AS 5 prior period AS 10 PPE; AS 6 depreciation merged into AS 10; AS 18 related party 16 19 20" · "Ind AS Applicability: Listed companies except SME exchange; Unlisted companies NBFCs net worth 250 crore; Non-corporates and small companies stay AS; RBI deferred Ind AS for banks" · "Books and Tax Audit: Section 128 preserve books eight years; Section 63 Form 26 replaces 44AB 3CA-3CD; One crore ten if cash 5% (trap); Both cash sides 5% professionals fifty lakh" · "Financial Statement Formats: Companies follow Schedule Three Companies Act; Banks follow BR Act Section 29; Bank format under BR Third Schedule"
 
 N143 · Now carry one question with you into our next class: once you have the audited Balance Sheet and Profit and Loss Account in front of you, how does a credit officer read every line of both statements differently from an accountant?
 

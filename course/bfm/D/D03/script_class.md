@@ -462,6 +462,9 @@ N070e · A loan unsecured from the start takes twenty-five per cent for the firs
 N071 · Lock in the jump: on the secured part, doubtful one jumps from twenty-five to forty per cent, and from doubtful two, accelerated provisioning takes one hundred per cent on both parts.
 > 1 B: box "Accelerated: D1 secured 25 → 40% · D2: 100% secured AND unsecured" [F34]
 
+N071z · Old questions also name non-cooperative borrowers in this table. RBI cancelled that category in July twenty twenty-four. So today think only of the repeat wilful defaulter.
+> 1 N: "Non-cooperative borrower ✗ withdrawn, July 2024" [Wilful Defaulters MD 2024 para 2(5)]
+
 N071a · This repeat-wilful-defaulter table has come up in July twenty twenty-four, December twenty twenty-five, June twenty twenty-six and December twenty twenty-six.
 > 1 C: badge "Asked: Jul 2024 · Dec 2025 · Jun 2026 · Dec 2026"
 

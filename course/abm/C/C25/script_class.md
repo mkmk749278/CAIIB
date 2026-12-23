@@ -1,6 +1,6 @@
 # C25 · "Evening of the Thirty-First: Warning Buckets, NPA Classes, and Provisions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
 - Syllabus: C8.1 SMA, NPA, asset classes, provisioning. Facts with opened sources: `gemini_ABM_SCRIPT_C25_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Dudhganga Commercial Bank, Balapur: Sulochana, Bajirao; Gajanan Spinning Mills.
@@ -21,6 +21,11 @@ N002 · In the last class we asked: Sahyadri misses an instalment with us. What 
 N006 · Vaishali tells him, bring your calendar and a calculator. Today you will need both.
 
 > 1 C: "Today: count the days, then count the money"
+
+N006a · All these rules have one short name in papers, IRAC: Income Recognition and Asset Classification.
+
+
+> 1 C: "IRAC = Income Recognition and Asset Classification"
 
 ## Counting the days
 
@@ -89,6 +94,10 @@ N026 · Farm loans follow the crop, not the ninety days. For a short crop, it is
 N026a · Two more go into this list. A bill that is more than ninety days late. And a limit that nobody has renewed for one hundred eighty days after its due date.
 > 1 C: "Bill overdue over 90 days → NPA · limit not renewed within 180 days of the due date → NPA"
 
+N026b · The computer checks these signs every day. But the management sits down with the list of bad loans every quarter. Papers have asked how often, and they want quarterly.
+
+> 1 C: "NPA marking: daily, by the system · review of NPAs: quarterly"
+
 N027 · One account is below its limit. In ninety days, the bank charged one lakh rupees of interest, and the customer paid in forty thousand. Is it an NPA?
 
 > 1 C: "Below the limit · interest ₹1,00,000 · credits ₹40,000 in 90 days · NPA?" · H: 7 s
@@ -117,6 +126,11 @@ N033 · There is also the interest. On a good loan, the bank counts it as income
 
 > 1 C: "NPA: income on cash basis only · unrealised interest reversed"
 
+N033a · What if interest is still due on a bad loan? The bank writes it only in a side book, the memorandum account. It is not income, and it is not added to the loan.
+
+
+> 1 S: big ledger "loan" and a thin side book "memorandum account: interest not received" [IRACP paras 133, 134]
+
 ## Setting money aside
 
 N035 · Now the calculator. For every loan, the bank must keep some of its profit aside, a provision. Even good loans need a little.
@@ -142,6 +156,16 @@ N039 · The provision is fifteen per cent of the full amount. We do not subtract
 N040 · If the loan had no real security from the first day, it is ten per cent more, twenty-five. There is one exception, some infrastructure loans whose cash comes through a protected account. For them it is twenty.
 
 > 1 C: "Unsecured from the start: 25 % · infrastructure with escrow: 20 %"
+
+N040a · No real security means ten per cent of the loan or less, on the first day. Now, fifteen lakh of security behind a sub-standard loan of one hundred. Do we split it, and take twenty-five per cent on the open part?
+
+
+> 1 C: "Unsecured = security ≤ 10 % from the first day · loan 100, security 15, sub-standard · split it?" · H: 6 s
+
+N040b · No. It is a secured loan, so fifteen per cent on all of it. In the sub-standard year there is no splitting, and no guarantee is subtracted either.
+
+
+> 1 C: "Sub-standard: no split · no deduction for ECGC or CGTMSE" [IRACP paras 5(13), 85]
 
 N041 · After twelve months, it becomes doubtful. Now we cut the loan into two parts, the part that the security covers, and the part that it does not.
 
@@ -171,6 +195,23 @@ N047 · And if the security is worth less than ten per cent of the loan, forget 
 
 > 1 C: "Security below 10 % of the outstanding → Loss asset"
 
+N047a · Hold these two apart. If the security was ten per cent or less from the first day, the loan is unsecured, and in the first year it takes twenty-five per cent. If the security was good and then disappeared, it is a loss asset, one hundred per cent.
+
+
+> 1 C: "Never had security: 25 % in the first year · Had it and lost it: loss asset, 100 %"
+
+N047b · There is a faster table too, accelerated provisioning. It is for companies with a director whose name stands more than once in the list of wilful defaulters. For the first six months nothing changes. After six months, fifteen becomes twenty-five, and for a loan without security, twenty-five becomes forty.
+
+> 1 C: "Accelerated, 6 months to 1 year as NPA: secured 15 → 25 % · unsecured 25 → 40 % (infrastructure 20 %)"
+
+N047c · In the second year, forty on the covered part. From the third year, one hundred on everything. Now such a loan, eighty crore, without security, seven months bad. How much?
+
+> 1 B: "Accelerated · unsecured · ₹80 crore · 7 months as NPA = ?" · H: 12 s
+
+N047d · Forty per cent of eighty, thirty-two crore. And even a good loan to such a company needs five per cent.
+
+> 1 B: "80 × 40 % = ₹32 crore · standard account of such a company: 5 %"
+
 N049 · Vaishali has four files for this closing. Take your calculator.
 
 > 1 C: "Four files · provision?"
@@ -198,6 +239,21 @@ N055 · Now you. A loan has been doubtful for two years. The outstanding is eigh
 N056 · Forty per cent of fifty is twenty. The uncovered thirty is taken in full. Fifty lakh rupees.
 
 > 1 C: "50 × 40 % = 20 · 80 − 50 = 30 · ₹50 lakh"
+
+N056a · Watch for one line in such questions: the outstanding includes unrealised interest, kept in interest suspense. Take it out first. That money was never a real part of the loan.
+
+
+> 1 C: "Interest suspense: subtract it first" [IRACP para 108]
+
+N056b · The outstanding is sixty-six lakh rupees, and six lakh of it is in interest suspense. The security is worth forty lakh. The loan is in its first doubtful year. What is the provision?
+
+
+> 1 C: "66 lakh, of which 6 interest suspense · security 40 · first doubtful year · provision = ?" · H: 25 s
+
+N056c · Sixty-six minus six is sixty. Twenty-five per cent of forty is ten, and the uncovered twenty comes in full. Thirty lakh rupees.
+
+
+> 1 B: "66 − 6 = 60 · 25 % × 40 = 10 · 60 − 40 = 20 · total 30 lakh"
 
 ## When somebody has insured the loan
 
@@ -229,6 +285,31 @@ N066 · Sixty minus twenty is forty. ECGC takes twenty, and twenty is left. Then
 
 > 1 C: "60 − 20 = 40 · cover 20 · left 20 · 20 × 40 % = 8 · ₹28 lakh"
 
+N066a · CGTMSE works in the same order. Security first, then the cover, on what is left. RBI's own example gives a limit: seventy-five per cent of the loan, or seventy-five per cent of the uncovered part, or a fixed amount, whichever is the least.
+
+
+> 1 C: "CGTMSE cover in RBI's example: least of 75 % of the loan · 75 % of the uncovered part · the fixed limit (₹37.50 lakh)" [IRACP para 111, Illustration III]
+
+N066b · A loan of twenty lakh rupees has been doubtful for more than two years. The security is four lakh. Use that rule. What is the provision?
+
+
+> 1 C: "Loan 20 lakh · security 4 · doubtful more than 2 years · CGTMSE · provision = ?" · H: 30 s
+
+N066c · Sixteen lakh is uncovered. The trust takes seventy-five per cent of it, twelve, and four is left. Add forty per cent of the security, one point six. Five lakh sixty thousand rupees.
+
+
+> 1 B: "20 − 4 = 16 · 75 % = 12 · left 4 · 40 % × 4 = 1.6 · total 5.6 lakh"
+
+N066d · Now step away from loans for one special provision that still shows up in this chapter. A bank keeps its own account abroad, called a Nostro. Sometimes a debit there does not match our books, and nobody can explain it. After two years, the bank must provide for it in full.
+
+
+> 1 C: "Nostro: unmatched debit, more than 2 years → 100 % provision"
+
+N066e · And an unmatched credit? After three years, it goes into a Blocked Account, and counts for the cash reserve ratio, CRR, and the statutory liquidity ratio, SLR.
+
+
+> 1 C: "Nostro: unmatched credit, more than 3 years → Blocked Account, counted for CRR and SLR"
+
 N067 · Two short things before the case. How well is a bank protected against its bad loans? We look at the Provisioning Coverage Ratio, PCR.
 
 > 1 C: "Provisioning Coverage Ratio (PCR)"
@@ -248,9 +329,13 @@ N070 · The seventy was asked only once, on the figures of September twenty ten.
 N070a · And a new system is coming, Expected Credit Loss, ECL. From first April twenty twenty-seven, banks will set money aside for losses they expect, not only for loans that are already late. For your exam, the rules of this class are still the ones in force on the cut-off date.
 > 1 C: "Issued, coming: Expected Credit Loss (ECL) from 1 April 2027 · in force at the 31 December 2026 cut-off: today's rules"
 
+N070b · You can already know its shape. There are three stages. Stage one is a healthy loan, and the bank thinks of the losses of the next twelve months. In stage two the risk has gone up a lot, usually after thirty days of delay. In stage three the loan is bad. In both of these, it thinks of the losses of the loan's whole life.
+
+> 1 S: three steps "Stage 1 healthy: 12 months" "Stage 2 more than 30 days late: whole life" "Stage 3 bad: whole life" [RBI Directions 2026, in force 1 April 2027]
+
 ## Practice case: Dudhganga Commercial Bank, Balapur
 
-N071 · Now to Balapur, to Dudhganga Commercial Bank. Sulochana is the branch manager, and Bajirao is the credit officer.
+N071 · Now let us put these rules to work in a practice case at Dudhganga Commercial Bank in Balapur, where Sulochana is the branch manager and Bajirao is the credit officer.
 
 > 1 C: "Dudhganga Commercial Bank, Balapur"
 
@@ -310,6 +395,7 @@ N086 · Now from memory. A cash credit skips one SMA step. Which one? What must 
 
 N086a · SMA zero. All the arrears, in all his loans. And forty per cent on the covered part, one hundred on the rest.
 > 1 C: "SMA-0 · all arrears, all facilities · 40 % and 100 %"
+> 1 M: centre "SMA, NPA, and Provisions" · "SMA Warning Buckets: Day-end overdue: SMA-0 1-30 days; SMA-1 31-60 days, SMA-2 61-90 days; Cash credit skips SMA-0 completely (trap)" · "NPA Triggers: Term loan/bill overdue >90 days; CC out of order for 90 days; Unrenewed limit past 180 days; Farm: 2 short crop, 1 long crop" · "Borrower-Wise and Upgrade: Borrower-wise: one bad loan taints all; Upgrade needs all arrears cleared (trap); NPA interest counted on cash basis only" · "Standard Asset Provisions: Farm, home, micro/small = 0.25%; CRE 1%, Residential Housing CRE 0.75%; Other standard loans = 0.40%" · "NPA Provision Rates: Sub-standard <=12m: 15% secured, 25% unsecured; Unsecured infra escrow = 20%; Doubtful secured: D1=25%, D2=40%, D3=100%; Doubtful unsecured and Loss = 100%" · "Erosion, ECGC, and PCR: Security <50% Doubtful, <10% Loss; ECGC/CGTMSE applies after deducting security; PCR = Provisions/Gross NPA, no RBI floor; ECL framework starts 1 April 2027"
 
 N087 · Now a harder question. All these borrowers were unlucky or slow. What if a man has the money and simply does not pay? Or what if he took our loan and quietly bought flats with it?
 

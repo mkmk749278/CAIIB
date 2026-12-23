@@ -1,6 +1,6 @@
 # C10 · "How Many Days the Money Is Away: Working Capital, the Operating Cycle, and the Liquidity Cushion" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C10_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C10_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: C3.1 (operating cycle, working capital). Facts with opened sources: `gemini_ABM_SCRIPT_C10_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Wardha Commercial Bank, Wardha: Nandkishore, Vaijayanti, Abhijit; Vidarbha Cotton Yarns.
@@ -184,11 +184,19 @@ N042 · Here is the new insight for today: where does that eighty lakh rupees ac
 
 > 1 C: "Board Check: Long-Term Sources ₹970L − Long-Term Uses ₹890L = ₹80L = NWC"
 
-N043 · Now go from the other side. Take the long-term funds, and subtract the fixed assets and other long-term uses. You get the same eighty lakh rupees. So Net Working Capital is the borrower's own long-term cushion inside current assets.
+N043 · So there is a second way to find it. Take the long-term funds, and subtract the fixed assets and other long-term uses. You get the same eighty lakh rupees. So Net Working Capital is the borrower's own long-term cushion inside current assets.
 
 > 1 B: "NWC = Owner's long-term margin inside Current Assets"
 
-N044 · Divide that eighty lakh rupees of Net Working Capital by four hundred lakh rupees of Current Assets and multiply by one hundred: twenty per cent. That is Sarang Pumps' Net Working Capital ratio.
+N043a · Some questions hide the current liabilities, and you must use this other side. The owners' funds are four hundred lakh, the term loan is one hundred, the cash credit two hundred. The machines and the building stand at three hundred eighty. What is the Net Working Capital?
+
+> 1 B: "Net worth 400 · term loan 100 · cash credit 200 · fixed assets 380 → NWC = ?" · H: 12 s
+
+N043b · Four hundred and one hundred are long-term, five hundred. Minus three hundred eighty is one hundred twenty. The cash credit is short-term money, so it stays out.
+
+> 1 B: "(400 + 100) − 380 = ₹120 lakh · cash credit is NOT a long-term source"
+
+N044 · Now come back to Sarang Pumps. Divide its eighty lakh rupees of Net Working Capital by its four hundred lakh rupees of Current Assets and multiply by one hundred: twenty per cent. That is Sarang Pumps' Net Working Capital ratio.
 
 > 1 C: "NWC Ratio = (80 ÷ 400) × 100 = 20%"
 
@@ -299,6 +307,8 @@ N069 · Third: what happens to a borrower's working capital requirement in rupee
 N070 · It falls, because the same rupee completes more cycles in a year.
 
 > 1 G: "Recall 3: Shorter cycle → more cycles/year → lower working capital needed"
+
+> 1 M: centre "Working Capital Operating Cycle" · "Gross Operating Cycle: Raw material plus WIP plus finished; Add debtors collection period in days; Days from raw material to cash" · "Net Operating Cycle: Subtract creditors payment period from Gross (trap); Also called cash conversion cycle; Suppliers fund those days not borrower" · "Days to Rupee Requirement: Cycles equal 360 or 365 over Net; Working capital equals operating cost over cycles; Shorter cycle means fewer rupees borrowed; Compare cycle against same industry peers" · "Gross vs Net WC: Gross Working Capital equals Current Assets; NWC equals Current Assets minus Liabilities; NWC also long-term sources minus uses; Cash credit short-term excluded from long-term" · "Layers and Liquidity Yardstick: Permanent core funded by long-term funds; Seasonal temporary bulge funded by bank; 25% NWC gives 1.33 Current Ratio; Dead stock makes 2:1 ratio misleading (trap)"
 
 N071 · Carry this question into our next class: once you know how much working capital a business needs, how do banks calculate the exact Maximum Permissible Bank Finance, MPBF for short, using the Turnover, Tandon, and Cash Budget methods?
 

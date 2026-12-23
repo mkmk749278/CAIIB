@@ -1,0 +1,49 @@
+## A16 · clarity 7 · flow 7 · exam 7 · keep watching 7  (first listen) → 9 · 9 · 9 · 9 (after your fixes)
+
+Stops: N047 six loan numbers read in one string; N065 two comma-heavy lists of five numbers back to back; N079 long eleven-comma case setup
+
+```
+N047 | Here are Dheeraj's six random vehicle loans on the board, ranging from twenty lakh to thirty-eight lakh rupees. [CARD] <!-- 20, 24, 28, 30, 34, 38 lakh rupees -->
+N065 | Second, take each gap from fourteen and square it. Minus four and plus four each square to sixteen. Minus two and plus two each square to four, and zero squares to zero. Add those five squares: sixteen plus four plus zero plus four plus sixteen equals forty.
+N079 | Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Five random farm-equipment loans ranging from sixteen to thirty lakh rupees stand on the board. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies. [CARD] <!-- 16, 18, 22, 24, 30 lakh rupees -->
+```
+
+## A17 · clarity 7 · flow 7 · exam 7 · keep watching 7  (first listen) → 9 · 9 · 9 · 9 (after your fixes)
+
+Stops: N029 three Z-value rules packed into one seven-comma sentence; N100 seven-comma calculator chain
+
+```
+N010 | Every Confidence Interval has the same two-part skeleton: you start at your point estimate in the middle, and you step out by one Margin of Error to the left and one Margin of Error to the right.
+N013 | Imagine Dheeraj drew one hundred separate random samples of sixty-four loans from the same branch portfolio and built one hundred separate confidence intervals using the same formula.
+N029 | For ninety per cent confidence, five per cent sits in each tail and Z is one point six four five. For ninety-five per cent confidence, two point five per cent sits in each tail and Z is one point nine six. For ninety-nine per cent confidence, half a per cent sits in each tail and Z is two point five eight — two point five seven six in full.
+N041 | Now compare that against ninety-nine per cent confidence on the same sixty-four loans: multiply Standard Error two by two point five eight to get a Margin of Error of five point one six lakh rupees, which stretches the interval out to thirty-nine point eight four lakh up to fifty point one six lakh—a wider span of ten point three two lakh.
+N055 | The proportion Confidence Interval uses the same skeleton—point estimate plus or minus Z times Standard Error—except now the Standard Error of a proportion is the square root of sample proportion times one minus sample proportion, all divided by sample size.
+N063 | Press zero point six four, times zero point three six, divided by four hundred, equals zero point zero zero zero five seven six, and press square root—it lands cleanly on zero point zero two four, or two point four per cent.
+N069 | Be careful here — do not round one hundred and fifty-seven point three five down to one hundred and fifty-seven.
+N073 | Let us compute it on the basic calculator: since the square root of zero point two five is zero point five zero, press one point nine six, times zero point five, divided by zero point zero four, equals twenty-four point five; then multiply twenty-four point five by itself to get six hundred point two five—and round up to six hundred and one accounts.
+N100 | Sample proportion is two hundred and sixty divided by four hundred, which is zero point six five, so one minus the proportion is zero point three five. Press zero point six five times zero point three five divided by four hundred equals zero point zero zero zero five six eight seven five. Press the square root key and you get a Standard Error of zero point zero two three eight five.
+N103 | Press one point nine six, times zero point five, divided by zero point zero two, equals forty-nine; multiply forty-nine by forty-nine, and it lands on an exact whole number—two thousand four hundred and one customers.
+```
+
+## A18 · clarity 7 · flow 7 · exam 7 · keep watching 7  (first listen) → 9 · 9 · 9 · 9 (after your fixes)
+
+Stops: N031-N034 and N039-N042 long spoken strings of five-row table numbers; N058-N066 long rank-list readouts; N084a repeats the N079a real-vs-chance question as if new; N107 twelve-comma closing recap
+
+```
+N010 | By the end of this class, you will be able to read a scatter diagram and compute correlation from raw pairs, totals, covariance, or ranks. You will also explain what the square of correlation really tells you and separate standard error from probable error.
+N031 | First, find the two means from the five pairs on the board. The five marketing spends — starting at two and stepping up to ten — add up to thirty; divide by five and the mean of X is six. The five deposit figures — running from ten up to twenty-eight — add up to ninety; divide by five and the mean of Y is eighteen. [CARD] <!-- X: 2, 4, 6, 8, 10 (sum 30, mean 6); Y: 10, 13, 18, 21, 28 (sum 90, mean 18) -->
+N032 | Second, subtract each mean from its column to get the deviations, called dx and dy, shown row by row on the board. Subtracting six from X gives deviations from minus four up to plus four. Subtracting eighteen from Y gives deviations from minus eight up to plus ten. [CARD] <!-- dx: -4, -2, 0, +2, +4; dy: -8, -5, 0, +3, +10 -->
+N034 | Square each dx on the board — from sixteen down to zero and back to sixteen — and they add up to forty. Square each dy — from sixty-four up to one hundred — and they add up to one hundred and ninety-eight. Multiply each pair of dx and dy — from thirty-two to forty — and they add up to eighty-eight. [CARD] <!-- dx^2: 16, 4, 0, 4, 16 (sum 40); dy^2: 64, 25, 0, 9, 100 (sum 198); dx*dy: 32, 10, 0, 6, 40 (sum 88) -->
+N039 | Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. The five pairs stand on the board: training hours rise from one to five while complaints drop from ten down to one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time. (pause 15 s) [CARD] <!-- X: 1, 2, 3, 4, 5; Y: 10, 9, 6, 4, 1 -->
+N041 | Subtract the means on the board: dx runs from minus two up to plus two while dy runs in reverse from plus four down to minus five. Notice how the signs point in opposite directions — expect a negative r. [CARD] <!-- dx: -2, -1, 0, +1, +2; dy: +4, +3, 0, -2, -5 -->
+N042 | Now total the three columns on the board. The squared dx values add up to ten. The squared dy values add up to fifty-four. The five products of dx and dy — all zero or negative — add up to minus twenty-three. [CARD] <!-- dx^2: 4+1+0+1+4 = 10; dy^2: 16+9+0+4+25 = 54; dx*dy: -8, -3, 0, -2, -10 (sum -23) -->
+N058 | Look at the five sub-branches on the board: service ranks run from one to five, and deposit-growth ranks stay close behind them. Subtracting rank of Y from rank of X gives five small rank differences — zero, minus one, and plus one — and notice they add up to zero. [CARD] <!-- Rank X: 1, 2, 3, 4, 5; Rank Y: 1, 3, 2, 5, 4; d: 0, -1, +1, -1, +1 (sum 0) -->
+N062 | Let us work one tie on the board. Suppose our second and third sub-branches tie in service: both share rank two point five in column X, while column Y keeps its five distinct ranks from one to five. [CARD] <!-- Rank X: 1, 2.5, 2.5, 4, 5; Rank Y: 1, 2, 3, 5, 4 -->
+N063 | Subtract rank of Y from rank of X on the board: the five differences range from minus one to plus one, with the tied pair giving plus zero point five and minus zero point five. Square each difference and add them up — the sum of d squared is two point five. [CARD] <!-- d: 0, +0.5, -0.5, -1, +1; d^2: 0, 0.25, 0.25, 1, 1 (sum 2.5) -->
+N065 | Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. Both rank columns stand on the board — column X has the tie at two point five, and column Y has all five distinct ranks. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments. (pause 15 s) [CARD] <!-- Rank X: 1, 2.5, 2.5, 4, 5; Rank Y: 1, 4, 2, 5, 3 -->
+N066 | Let us check each line on the board. Subtracting rank of Y from rank of X gives five differences running from minus one point five up to plus two. Squaring each difference and adding them gives a sum of d squared equal to seven point five. [CARD] <!-- d: 0, -1.5, +0.5, -1, +2; d^2: 0, 2.25, 0.25, 1, 4 (sum 7.5) -->
+N084a | Remember how we just used this Standard Error to test whether a correlation is real or came by chance: dividing r by its Standard Error gives a t value.
+N093 | Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, X is turnaround time in hours and Y is customer satisfaction score, with all six column totals — n equal to five through sum of X times Y equal to one hundred thirty-four — shown on the card. Compute Pearson r from these totals. Pause the video if you need a few extra moments. (pause 15 s) [CARD] <!-- n = 5, sum X = 15, sum Y = 50, sum X^2 = 55, sum Y^2 = 540, sum XY = 134 -->
+N107 | First is the scatter diagram: plot the dots first to spot direction, strength, curves, and outliers. Second is Pearson correlation r — built from deviations or raw totals or covariance over the two standard deviations — always between minus one and plus one. Third is Spearman rank correlation rho using rank differences and adding m cubed minus m over twelve whenever ranks tie. Fourth is the coefficient of determination r squared for the share of variation explained, paired with standard error on n minus two under the root and probable error on zero point six seven four five over root n.
+```
+

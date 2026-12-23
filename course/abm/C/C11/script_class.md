@@ -1,6 +1,6 @@
 # C11 · "Four Ways to Size the Limit: Turnover, MPBF, Cash Budget, and Drawing Power" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C11_r1.md`), corrected by Claude; sums and rules checked · cash budget now carries the deficit forward; blind listening r1: 8 / 8 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C11_r1.md`), corrected by Claude; sums and rules checked · cash budget now carries the deficit forward; blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: C3.4. Facts with opened sources: `gemini_ABM_SCRIPT_C11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Purna Bank, Akola: Archana, Girish; Vidarbha Agro Tools, Mr. Kadu.
@@ -18,7 +18,7 @@ N002 · That was our exact homework question from the previous class: once a bra
 
 > 1 C: "C10 Homework: Operating cycle tells you total need → C11 methods tell you how much the bank will fund"
 
-N003 · The short answer is that banks never fund a business's entire working capital out of depositor money; every method splits the need between the borrower's own long-term stake and the bank's credit limit, and then checks the monthly stock statement before letting a single rupee leave the counter.
+N003 · The short answer is that banks never fund a business's entire working capital out of depositor money. Every method splits the need between the borrower's own long-term stake and the bank's credit limit, and then checks the monthly stock statement before letting a single rupee leave the counter.
 
 > 1 N: "Rule behind every method: Borrower brings margin (NWC) + Bank funds the balance"
 
@@ -80,7 +80,7 @@ N017 · Careful here. Many candidates see twenty-five per cent in the Nayak form
 
 > 1 G: "Common mistake: sanctioning 25% as bank loan instead of 20%"
 
-N018 · Keep this one-line hook in your head: twenty-five is the whole pot; twenty from the bank, five from the owner.
+N018 · Keep this simple rule in mind: twenty-five is the whole pot; twenty from the bank, five from the owner.
 
 > 1 C: "Hook 1: 25% is the whole pot — 20% Bank + 5% Owner"
 
@@ -122,15 +122,19 @@ N027 · Notice why that distinction matters in the exam hall: know the twenty pe
 
 N028 · Your turn at the calculator. A small valve maker in Kolhapur projects annual sales of three hundred lakh rupees, all non-digital, and asks for a Cash Credit limit under the Nayak method. Work out the total working capital need, the minimum bank finance, and the borrower's margin.
 
-> 1 C: "Learner Sum 1 · Projected Turnover = ₹300 lakh (non-digital) · Find Total WC (25%), Bank Finance (20%), Margin (5%)" · H: 10 s
+> 1 C: "Learner Sum 1 · Projected Turnover = ₹300 lakh (non-digital) · Find Total WC (25%), Bank Finance (20%), Margin (5%)" · H: 15 s
 
 N029 · Let us check your keys: three hundred times twenty-five per cent gives seventy-five lakh rupees of total working capital need.
 
 > 1 B: "300 × 25% = ₹75 lakh (Total WC)"
 
-N030 · Three hundred times twenty per cent gives sixty lakh rupees of minimum bank finance, and three hundred times five per cent gives fifteen lakh rupees of borrower margin. Check: sixty plus fifteen equals seventy-five lakh rupees.
+N029a · Three hundred times twenty per cent gives sixty lakh rupees of minimum bank finance, and three hundred times five per cent gives fifteen lakh rupees of borrower margin. Check: sixty plus fifteen equals seventy-five lakh rupees.
 
 > 1 B: "Bank = 300 × 20% = ₹60 lakh · Margin = 300 × 5% = ₹15 lakh · Check: 60 + 15 = 75"
+
+N030 · Now a small question before we leave the turnover method. Which current ratio is hidden in it? The working capital is twenty-five parts and the bank gives twenty. Twenty-five divided by twenty is one point two five. So for the turnover method the papers say one point two five, and for the ideal one, one point three three.
+
+> 1 C: "Turnover method: current ratio 25 ÷ 20 = 1.25 · ideal (Method Two) = 1.33"
 
 ## Chapter 2 · Tandon Committee MPBF Methods One, Two, and Three
 
@@ -272,7 +276,7 @@ N064 · Bills sitting unpaid past ninety days may be disputed or turning bad, so
 
 > 1 G: "Remove unpaid creditors from stock; remove overdue bills from debtors BEFORE applying margins"
 
-N065 · Remember this hook for every Drawing Power table: unpaid stock belongs to the supplier; overdue bills belong to the doubt pile.
+N065 · Keep this simple rule for every Drawing Power table: unpaid stock belongs to the supplier, and overdue bills cannot be counted as safe security.
 
 > 1 C: "Hook 3: Unpaid stock → supplier's · Overdue debtors → doubt pile · Remove both FIRST"
 
@@ -485,6 +489,8 @@ N115 · Third rapid check: under the Nayak Committee Turnover Method for Micro a
 N116 · Twenty-five per cent total working capital, twenty per cent minimum bank finance, and five per cent borrower margin.
 
 > 1 B: "Answer: 25% Total WC · 20% Bank · 5% Borrower Margin"
+
+> 1 M: centre "Working Capital Assessment" · "Nayak Turnover Method: MSE limits up to Rs 5 crore; 25% need: 20% bank, 5% owner (trap); Digital turnover: up to 30% IBA policy; Turnover current ratio 1.25, ideal 1.33" · "Tandon Method One: Working Capital Gap = TCA minus OCL; Never put Cash Credit inside OCL; Owner brings 25% of Working Capital Gap; Bank funds 75% gap, ratio floor 1.17" · "Tandon Two and Three: Chore Committee standard: 25% of TCA; Deduct higher of required or actual NWC; Method Two minimum Current Ratio 1.33; Method Three: 100% core assets, never used" · "Drawing Power Monthly: Paid stock = total stock minus creditors; Strip out debtors overdue beyond 90 days; Apply stock and debtor margins to net; Draw lower of DP or limit (trap)" · "Cash Budget Method: For seasonal sugar, tea, construction, software; Monthly projected cash receipts minus payments; Limit set from cumulative peak deficit; Surplus months pay the bank account down"
 
 N117 · Here is your homework puzzle before we meet again: what if the borrower is an information technology or software firm with zero raw material and zero factory stock — how do banks finance its working capital? We will answer that right at the start of our next class.
 

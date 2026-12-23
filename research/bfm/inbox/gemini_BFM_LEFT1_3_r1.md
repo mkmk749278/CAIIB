@@ -1,0 +1,36 @@
+# CAIIB BFM — Past-Question Audit (Classes A14, A15, A15b, A16, A16b, A17, A18, A19, AR)
+
+| No. | Verdict | Your answer, worked out from the classes only (at most 20 words; a sum: show it) | Exact spoken words that gave it to you |
+|---|---|---|---|
+| 1 | YES | DDA: USD current, 3-yr/3-cr, max 5, no interest; EEFC: 100% earnings, no interest; RFC(D): resident notes/gifts, no interest. | "A firm can hold up to five Diamond Dollar Accounts in all. Each is a U-S dollar current account: no interest" |
+| 2 | YES | Within one month from the close of the exhibition/trade fair; then the balance must be repatriated to India. | "One month from the day the fair closes. Then the balance must come home to India." |
+| 3 | YES | SITES (single customer) and MITES (multi-customer) cover commercial and political risk up to 80% for 12 months. | "Both pay eighty per cent, and both run for twelve months. They cover commercial and political risk." |
+| 4 | CHANGED | Rs 20 lakh minimum annual premium today (recalled Rs 10 lakh is old rule; AR warns about Rs 10 lakh). | "One who pays a premium of twenty lakh rupees or more in a year. An older paper had ten lakh. Today it is twenty." |
+| 5 | YES | SAL stands for Specific Approval List — exporters with whom ECGC has had trouble; banks must ask ECGC first. | "And three letters: S-A-L. Specific Approval List. These are exporters with whom ECGC has had trouble." |
+| 6 | NO | Forex, LRS, ECB, ECGC, NRI/FCNR, NRE/NRO, PIO, TCS are taught; NOOPL (Net Overnight Open Position Limit) is missing. |  |
+| 7 | NO | NRI/PIO, NRE/NRO, LRS, TCS, ECB, ECGC, DDA turnover are taught; NOOPL and LC parties/components ('Not part of LC') are missing. |  |
+| 8 | NO | LRS case, 11 Incoterms, and irrevocable-LC default are taught; Red Clause LC and full forex rate calculations are missing. |  |
+| 9 | YES | LRS bars Schedule I, margin trading, forex trading, FCCBs; LRS rupee loan to NRI bars chit funds and Nidhi companies. | "No chit fund and no Nidhi company. No farming or plantation. And no business in real estate, farm houses or development rights." |
+| 10 | YES | 180 days: uninvested income earned on overseas investments under LRS must be reinvested or repatriated within 180 days. | "He can invest it again. If he does not, he must bring it back within one hundred eighty days." |
+| 11 | NO | Current account, NRE/NRO, ECGC Standard Policy, and ADRs are taught; Irrevocable LC definition and amendment rules are missing. |  |
+| 12 | YES | RFC(D) is for resident individuals' unspent travel notes/foreign gifts; non-interest-bearing current account; convert monthly inflows by next month-end. | "Any resident individual opens RFC D for unspent travel notes or foreign gifts. RFC D is strictly a non-interest-bearing current account." |
+| 13 | YES | STAT 5 was the RBI forex return for FCNR(B) deposits (now replaced by monthly NRD-CSR return). | "STAT five was the return for FCNR B deposits. STAT eight was for NRE and NRO." |
+| 14 | YES | STAT 6 is incorrect — FCNR(B) return was STAT 5 (STAT 8 = NRE/NRO; BAL = nostro/vostro balances). | "It had STAT six for FCNR B. Wrong, that is STAT five. And BAL was the statement of balances" |
+| 15 | YES | When she moves abroad again, her foreign currency (RFC/RFC(D)) balance can be converted back into an NRE or FCNR(B) account. | "Next year he moves abroad again. That balance can go back into an NRE or an FCNR B account." |
+| 16 | YES | Interest-free (zero interest), minimum maturity 1 year, under LRS, credited to the NRI close relative's NRO account. | "None: it must be interest-free, for at least one year, paid into her NRO account." |
+| 17 | YES | Zero / interest-free, with a minimum maturity of one year, credited to the NRI relative's NRO account. | "Interest-free, for at least one year, paid into his NRO account: his rupee account in India as a non-resident." |
+| 18 | YES | Under LRS, interest-free, min 1 year, to NRO account, India use only; barred for chit funds, Nidhi, real estate, farming. | "Interest-free, for at least one year, paid into his NRO account: his rupee account in India as a non-resident." |
+| 19 | YES | Loan must be interest-free, minimum 1-year maturity, credited to NRO account, and used only in India. | "None: it must be interest-free, for at least one year, paid into her NRO account." |
+| 20 | NO | ECB rules and event-based Form ECB-2 (7 calendar days) are taught in A19; Chain Rule for cross-rate calculation is missing. |  |
+
+## 1. What to add
+
+- **Q6 & Q7 — NOOPL (Net Overnight Open Position Limit)** (`A02` / `B09` / `AR`): Add a brief recall line in `AR` (and verify full coverage in `A02` / `B09`) defining NOOPL as the Board-approved overnight forex exposure limit (capped at 25% of total Tier I + Tier II capital) calculated via the shorthand method (higher of total net long or total net short positions across currencies and gold) for forex risk capital charge. Official source: https\://m.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=10485
+- **Q7 — Parties and components of a Letter of Credit ('Not part of LC')** (`A08` / `AR`): Verify full coverage in `A08` (and add a quick list in `AR`) naming the core parties to an LC (Applicant, Issuing Bank, Advising Bank, Beneficiary, Confirming Bank, Nominated/Negotiating Bank, Reimbursing Bank) and distinguishing documents/parties that are not part of an LC. Official source: NO SOURCE (ICC UCP 600 — paid publication, no open official URL).
+- **Q8 — Red Clause LC and forex rate calculations** (`A08` & `A03`/`A04` / `AR`): Verify `A08` teaches Red Clause LC (authorises the advising/nominated bank to grant pre-shipment advance to the exporter before shipment/presentation of documents, originally printed in red ink) and `A03`/`A04` teach direct/indirect/cross forex rate calculations; if `AR` is meant to stand alone for Module A revision, add a one-line mention of Red Clause LC in `AR`. Official source: NO SOURCE (ICC trade finance standard / textbook).
+- **Q11 — Irrevocable LC definition and amendment rule** (`A08` / `AR`): `AR` notes that every LC under UCP 600 is irrevocable, but does not state what irrevocable means. Add one line in `AR` (and confirm in `A08`) that an irrevocable LC is a definite undertaking of the issuing bank that cannot be amended or cancelled without the agreement of the issuing bank, the confirming bank (if any), and the beneficiary (UCP 600 Articles 2 & 10). Official source: NO SOURCE (ICC UCP 600 — paid publication, no open official URL).
+- **Q20 — Chain Rule for cross-currency rate calculation** (`A04` / `AR`): Verify `A04` teaches the Chain Rule (multiplying successive exchange rates across an intermediate currency such as USD to derive a cross rate, e.g., EUR/INR = EUR/USD × USD/INR) and optionally add a one-line reminder in `AR`. Official source: NO SOURCE (standard forex arithmetic / textbook).
+
+## 2. Contradictions
+
+None found across A14, A15, A15b, A16, A16b, A17, A18, A19, and AR. All overlapping numbers and rules (Export Turnover Policy ₹20 lakh minimum premium vs old ₹10 lakh, self-declaration up to ₹10 lakh per shipping bill, ECB USD 1 billion / 300% net worth limit, LRS rupee loan to NRI relative interest-free / min 1 year / NRO / barred end-uses, RFC/RFC(D) rules, and NRO USD 1 million cap) are consistent across the classes.

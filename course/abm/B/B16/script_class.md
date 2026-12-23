@@ -1,6 +1,6 @@
 # B16 · "What a Bank Can Learn From Its Own Records" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
 - Syllabus: B7.6 to B7.9 and the Module B round-up. Facts with opened sources: `gemini_ABM_SCRIPT_B16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · May / June 2027".
 - Story: Narmada Bank, Jaipur Zonal Office and Ajmer branch (illustrative): Raghuveer, Lakshya, Meenal, Devansh. Case: Mahanadi Bank Bilaspur: Pradeep, Nivedita, Rakesh, Shruti.
@@ -26,7 +26,7 @@ N004 · Raghuveer can walk onto a farm, listen to a borrower for ten minutes, an
 
 > 1 N: "Story hook — 32 years of rural credit intuition walking out the gate on retirement day"
 
-N005 · Up at Jaipur Zonal Office, Meenal, the Zonal HR Head, and Devansh, her Analytics and Learning Lead, face four linked questions: how to audit HR practices, how to capture Raghuveer's wisdom before he leaves, how to deliver modern digital training, and how to turn staff numbers into clear decisions.
+N005 · Up at Jaipur Zonal Office, Zonal HR Head Meenal and her Analytics and Learning Lead Devansh face four linked questions shown on the card: auditing HR practices, capturing Raghuveer's wisdom before he leaves, delivering digital training and turning staff numbers into clear decisions.
 
 > 1 N: "Lesson roadmap — 1. HR Research & HR Audit | 2. Knowledge Management & SECI | 3. Tech in Training (LMS vs Content) | 4. Four Tiers of HR Analytics + 2 Sums | 5. Module B 16-Class Arc"
 
@@ -94,6 +94,11 @@ N020 · Who leads a bank's formal effort to capture and protect this institution
 
 > 1 N: "Role card — Chief Knowledge Officer (CKO): Leads knowledge capture & sharing to prevent brain drain | Note (seen in class notes): Knowledge workers include creators, handlers, and processors"
 
+N020b · So why does a bank spend money on all this? Past case studies often ask for the main goal, which is better work from employees, sharper decisions, and fresh ideas. If one option says raise employee productivity, and the others say cut cost, or enter new markets, take productivity.
+
+
+> 1 C: "Goals of KM: employee productivity ↑ · better decisions · innovation" · 2 N: "not: cost-cutting, advertising, market reach"
+
 N021 · Before we trace how Raghuveer's wisdom moves from his head into the bank's system, learn one list that past papers ask often: the five core components of Knowledge Management.
 
 > 1 N: "High-weight badge — Five Core Components of KM (10+ exam sources): People, Process, Technology, Structure, Culture"
@@ -118,7 +123,7 @@ N026 · Move Three — Combination (Explicit to Explicit). Back in Jaipur, Meena
 
 > 1 N: "C — Combination (Explicit → Explicit): Merging checklist + RBI circulars + policy into one digital handbook"
 
-N027 · Move Four — Internalisation (Explicit to Tacit). Over the next six months, Lakshya reads that digital handbook and applies it across fifty live farm loans. Through practice and learning-by-doing, those written rules sink in and become Lakshya's own automatic credit instinct — completing the spiral and starting the next turn!
+N027 · Move Four — Internalisation, from explicit to tacit. Over the next six months, Lakshya reads that digital handbook and applies it across fifty live farm loans. Through practice and learning-by-doing, those written rules sink in and become Lakshya's own automatic credit instinct — completing the spiral and starting the next turn.
 
 > 1 N: "I — Internalisation (Explicit → Tacit): Lakshya applies the handbook on 50 loans until it becomes personal instinct"
 
@@ -148,7 +153,12 @@ N033 · For uniform rules like KYC or anti-money-laundering updates across ten t
 
 > 1 N: "Method guide — WBT/CBT (self-paced scale) | VILT (live remote interaction) | VR/AR & Simulations (safe hands-on practice)"
 
-N034 · Past papers have also asked which statements about e-learning are true. It lets learners study at their own pace, can induce a sense of isolation when done alone, and can be both cost-effective at scale and costly to develop upfront — all three are true.
+N033a · Don't mix up VR and AR. In Virtual Reality, you wear the headset and the whole world is made by the computer. In Augmented Reality, you still see your real counter, and the computer adds labels and instructions on top of it.
+
+
+> 1 S: left, officer inside a computer-made vault "VR: all computer" · right, a real counter with floating labels "AR: real + added"
+
+N034 · Past papers have also asked which statements about e-learning are true. It lets learners study at their own pace, can make a lone learner feel isolated, and can be both cost effective at scale and costly to develop upfront, and all three are true.
 
 > 1 N: "E-learning reality card — Self-paced (True) | Can feel isolating (True) | Cost-effective at scale yet costly to build upfront (True)"
 
@@ -190,9 +200,9 @@ N043 · Tier Four — Prescriptive Analytics asks: "What should we do about it?"
 
 > 1 N: "Tier 4 — Prescriptive: 'What should we do?' (Recommending optimal action — like a doctor's prescription)"
 
-N044 · Before we touch the calculator: which tier forecasts which officers are likely to quit next quarter, and which tier recommends the exact retention step the bank should take?
+N044 · Now try a quick check before the calculator comes out, which tier forecasts which officers are likely to quit next quarter, and which tier recommends the exact retention step the bank should take?
 
-> 1 N: "Quick check — Forecast flight risk = ? | Recommend retention intervention = ?" · H: 5 s
+> 1 N: "Quick check — Forecast flight risk = ? | Recommend retention intervention = ?" · H: 7 s
 
 N045 · Forecasting who is likely to quit is Predictive Analytics. Recommending the optimal retention step is Prescriptive Analytics.
 
@@ -204,15 +214,15 @@ N046 · Now pick up your basic calculator for two sums from Jaipur Zonal Office.
 
 N047 · Sum One — Annual Attrition Rate on Average Strength. Jaipur zone opened the year with four hundred eighty officers, closed the year with five hundred twenty officers, and saw forty-five voluntary exits during the year. First compute the average headcount, then compute the annual attrition percentage.
 
-> 1 N: "Sum 1 — Opening = 480 | Closing = 520 | Voluntary Exits = 45 → Find Average Strength & Attrition Rate %" · H: 10 s
+> 1 N: "Sum 1 — Opening = 480 | Closing = 520 | Voluntary Exits = 45 → Find Average Strength & Attrition Rate %" · H: 14 s
 
-N048 · Let us punch it in step by step. Opening four hundred eighty plus closing five hundred twenty equals one thousand. Divide by two, and average strength is five hundred. Now divide forty-five exits by five hundred and multiply by one hundred: forty-five divided by five hundred is zero point zero nine, times one hundred equals nine per cent. Double-check backwards: nine per cent of five hundred is exactly forty-five.
+N048 · Let us work it out step by step. Opening four hundred eighty plus closing five hundred twenty equals one thousand. Divide by two, and average strength is five hundred. Now divide forty-five exits by five hundred and multiply by one hundred: forty-five divided by five hundred is zero point zero nine, times one hundred equals nine per cent. Double-check backwards: nine per cent of five hundred is exactly forty-five.
 
 > 1 N: "Sum 1 Solution — Avg Strength = (480 + 520) / 2 = 500 | Attrition Rate = (45 / 500) × 100 = 9.0% | Check: 9% × 500 = 45"
 
 N049 · Sum Two — Training Return on Investment, or ROI. It is the net benefit divided by the cost, times one hundred. Devansh spent four lakh rupees rolling out the digital Agri-Credit training module across Jaipur zone. Over the year, lower documentation errors and faster loan turnarounds produced a measurable benefit of five lakh twenty thousand rupees. Calculate the net benefit and the Training ROI percentage.
 
-> 1 N: "Sum 2 — Training Cost = ₹4,00,000 | Measurable Benefit = ₹5,20,000 → Find Net Benefit & Training ROI %" · H: 10 s
+> 1 N: "Sum 2 — Training Cost = ₹4,00,000 | Measurable Benefit = ₹5,20,000 → Find Net Benefit & Training ROI %" · H: 14 s
 
 N050 · Let us work it together. Five lakh twenty thousand minus four lakh gives a net benefit of one lakh twenty thousand rupees. Now divide net benefit by training cost and multiply by one hundred: one lakh twenty thousand divided by four lakh equals zero point three zero, times one hundred equals thirty per cent. Double-check backwards: thirty per cent of four lakh is exactly one lakh twenty thousand.
 
@@ -226,7 +236,7 @@ N051 · Now a new bank and five questions. Move east to Mahanadi Bank in Raipur.
 
 N052 · Here is Question One. Before Rakesh retires, Shruti accompanies him on factory inspections for ten days; next, Rakesh documents his unwritten borrower red flags into a written MSME playbook; finally, Nivedita merges that playbook with bank credit circulars onto the intranet. Name all three SECI moves in order.
 
-> 1 N: "Case Q1 — Shadowing (Step 1) → Written playbook (Step 2) → Intranet merger with circulars (Step 3): Name all 3 SECI moves" · H: 7 s
+> 1 N: "Case Q1 — Shadowing (Step 1) → Written playbook (Step 2) → Intranet merger with circulars (Step 3): Name all 3 SECI moves" · H: 9 s
 
 N053 · Step One is Socialisation (tacit to tacit). Step Two is Externalisation (tacit to explicit). Step Three is Combination (explicit to explicit).
 
@@ -234,7 +244,7 @@ N053 · Step One is Socialisation (tacit to tacit). Step Two is Externalisation 
 
 N054 · Question Two. Pradeep launches a Knowledge Management assessment across Mahanadi Bank, and a trainee suggests adding "Advertising" as a sixth core component of Knowledge Management. Name the five that belong in Pradeep's KM framework.
 
-> 1 N: "Case Q2 — Name the exact five core components of Knowledge Management" · H: 5 s
+> 1 N: "Case Q2 — Name the exact five core components of Knowledge Management" · H: 10 s
 
 N055 · People, Process, Technology, Structure, and Culture — advertising is not one of the five.
 
@@ -256,9 +266,9 @@ N059 · Output B explains why resignations happened, so it is Diagnostic Analyti
 
 > 1 N: "Case A4 — Output B: Diagnostic Analytics | Output D: Prescriptive Analytics"
 
-N060 · Question Five — calculator ready. Bilaspur cluster opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
+N060 · Question Five is a short sum. Bilaspur cluster opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
 
-> 1 N: "Case Q5 — Opening = 180 | Closing = 220 | Exits = 16 → Find Average Strength & Attrition Rate %" · H: 10 s
+> 1 N: "Case Q5 — Opening = 180 | Closing = 220 | Exits = 16 → Find Average Strength & Attrition Rate %" · H: 14 s
 
 N061 · One hundred eighty plus two hundred twenty equals four hundred; divide by two for an average strength of two hundred officers. Sixteen exits divided by two hundred is zero point zero eight, times one hundred equals eight per cent. Double-check: eight per cent of two hundred is sixteen.
 
@@ -301,6 +311,8 @@ N069 · When two officers quarrelled, we asked whether the quarrel was healthy, 
 N070 · And behind all of it sit the records: one login last time, and today what the bank can learn from them.
 
 > 1 N: "Arc 7 — HRIS, HRMS, e-HRM, HR audit, SECI, analytics"
+
+> 1 M: centre "HR Audit, KM, Analytics" · "HR Research and Audit: HR Audit is voluntary diagnostic check; Comparative, Outside Authority, Statistical approaches; Compliance and MBO audit approaches" · "Knowledge Management: Polanyi: Explicit written vs Tacit personal; Chief Knowledge Officer leads KM; People, Process, Tech, Structure, Culture (trap)" · "Nonaka-Takeuchi SECI: Socialisation = Tacit to Tacit; Externalisation = Tacit to Explicit; Combination = Explicit to Explicit; Internalisation = Explicit to Tacit" · "Tech in Training: Enterprise LMS = platform and tracking (trap); WBT, VILT, VR = training content; Kirkpatrick 4 levels evaluate training" · "HR Analytics Tiers: Descriptive shows what happened in past; Diagnostic explains why it happened; Predictive forecasts what will happen next; Prescriptive recommends what action to take" · "Two Exam Formulas: Attrition = (Exits/Avg Strength) x 100; Training ROI = ((Benefit-Cost)/Cost) x 100"
 
 N071 · Close your Module B notebook. Next time a stranger walks into the branch and asks the bank for money, and Module C begins.
 

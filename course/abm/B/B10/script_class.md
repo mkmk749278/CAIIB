@@ -1,6 +1,6 @@
 # B10 · "What Is This Job Worth?" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9
 
 - Plan: Unit B4.1 & B4.2 · Course order: B09 → B10 → B10b.
 
@@ -44,7 +44,7 @@ N003 · At Narmada Bank's Bhopal branch, Scale Two credit officer Pranav walks t
 
 > 1 S: shared printer tray at Bhopal branch · Pranav picks up Ritu's salary slip by mistake
 
-N004 · Pranav folds it back at once without reading the deductions. Still, one figure stays in his head: Ritu sits in the exact same grade, yet her monthly pay is noticeably higher than his.
+N004 · Pranav folds it back at once without reading the deductions. Still, one figure stays in his head: Ritu sits in the same grade, yet her monthly pay is noticeably higher than his.
 
 > 1 N: "Pranav (Scale II Credit) & Ritu (Scale II Ops) · same grade, different monthly pay"
 
@@ -82,6 +82,11 @@ N012 · Quick recall from our third class: we already unpacked all nine dimensio
 
 > 1 N: "Recall (B03): 9 climate dimensions — Structure, Responsibility, Reward, Risk, Warmth, Support, Standards, Conflict, Identity"
 
+N012a · Why does a bank spend money on such a survey? To find what is wrong before people leave. To compare one branch or zone with another. And to do it again next year, and see if the changes really helped.
+
+
+> 1 C: "Climate survey: find the problem early · compare units · check if changes worked"
+
 N013 · Watch a favourite trap instead. Suppose a survey committee lists four items: leadership trust, reward fairness, team warmth, and a financial audit. Which one does not belong inside an organisational climate survey?
 
 > 1 N: "Which does NOT belong in a climate survey: leadership trust · reward fairness · team warmth · financial audit?" · H: 5 s
@@ -108,7 +113,7 @@ N018 · Now Lokesh turns to Pranav's real question: how does a bank decide what 
 
 > 1 S: banner "Job Evaluation = comparing jobs to find their relative worth"
 
-N019 · Remember one golden rule before we touch any method. Does job evaluation rate the person sitting in the chair, or the chair itself?
+N019 · Keep one simple rule in mind before we touch any method. Does job evaluation rate the person sitting in the chair, or the chair itself?
 
 > 1 N: "Golden rule: Job evaluation values the person or the seat?" · H: 5 s
 
@@ -172,6 +177,14 @@ N034 · The Credit Analyst scores higher on Skill because of the specialised qua
 
 > 1 N: "Credit Analyst (higher Skill) · Point Rating = Quantitative ✓"
 
+N034a · But how does Lokesh know what other banks pay for the same seat? He asks them. That is a salary survey. In the papers it is the most popular and the most reliable method for comparing pay with the market.
+
+> 1 C: "Benchmarking pay: salary survey = most popular, most reliable (asked)"
+
+N034b · While we are on market pay, watch one quick exam pairing on pay words: older papers pair wages with the unskilled worker, salary with the clerk and the supervisor, and remuneration with top management. A paper gave four pairs, and the wrong one was: supervisor, remuneration.
+
+> 1 C: "Unskilled → wages · Clerical, supervisory → salary · Top management → remuneration"
+
 ## Chapter 3 · The Wage Ladder — One Family's Month and the Code on Wages
 
 N035 · Pricing a seat tells you which job stands above which. It still does not tell you how many rupees belong at the bottom rung. To picture India's four wage concepts, Lokesh points to the branch security guard and his family's monthly budget.
@@ -194,7 +207,7 @@ N039 · Step up to Rung Two: the Need-Based Minimum Wage, defined by the fifteen
 
 > 1 G: rung 2 "2. Need-Based Minimum Wage (15th ILC, July 1957)" · C: "Norms: 3 consumption units · 2,700 calories/adult · 72 yards cloth/yr · subsidised housing · 20% fuel/lighting/misc" [F2]
 
-N040 · For one earning member, it counted the family — husband, wife and two children — as three consumption units, that is, three adult shares, with food calories, yearly cloth, subsidised housing rent, and twenty per cent extra for fuel, lighting, and miscellaneous needs. The exact household norms are listed beside us for revision.
+N040 · For one earning member, it counted the family as three consumption units, that is, three adult shares: husband, wife and two children. It priced their food by calories, their cloth by the year, and a subsidised house rent. Then it added twenty per cent for fuel, lighting and other small needs. The exact household norms are listed beside us for revision.
 
 > 1 N: "15th ILC (1957): quantifies minimum human needs for a 3-unit family" [F2]
 
@@ -206,7 +219,7 @@ N042 · Fair Wage sits between the Minimum Wage at the bottom and the Living Wag
 
 > 1 G: rung 3 "3. Fair Wage: Floor = Minimum Wage · Ceiling = Living Wage · upper limit set by capacity to pay" [F1]
 
-N043 · Finally, Rung Four at the top: Living Wage, set out as a constitutional ideal under Article forty-three. For our guard's family, a Living Wage buys not just essentials, but comfort, children's higher education, leisure, and security against old age or illness.
+N043 · Finally, Rung Four at the top: Living Wage, set out as a constitutional ideal under Article forty-three. For our guard's family, it buys more than the essentials. It buys comfort, leisure, and higher education for the children. And it gives security against old age and illness.
 
 > 1 G: rung 4 "4. Living Wage (Article 43 ideal): comfort, leisure, education & social security" [F1]
 
@@ -217,6 +230,19 @@ N044 · Hold all four rungs in one rhythm: Survive on Minimum, Feed on Need-Base
 N045 · Now bring the law right up to date. India merged four older wage and bonus Acts into the Code on Wages of twenty nineteen, which came into force on twenty-first November twenty twenty-five.
 
 > 1 C: "Code on Wages, 2019 (in force 21 Nov 2025 · Central Rules 8 May 2026) · Note: ESIC Act was India's first social security legislation" [F3] [F4]
+
+N045a · The four old Acts are asked by name: Payment of Wages, Minimum Wages, Payment of Bonus, and Equal Remuneration.
+
+
+> 1 S: four old files going into one new file "Code on Wages 2019: Payment of Wages 1936 · Minimum Wages 1948 · Payment of Bonus 1965 · Equal Remuneration 1976"
+
+N045b · Three rules from these old Acts live on in the Code. Monthly wages must be paid by the seventh of the next month. All the cuts together can't be more than half of the wages. And overtime is paid at double the normal rate.
+
+> 1 C: "Pay by the 7th of next month · deductions at most 50 % · overtime at least 2 × normal rate"
+
+N045c · And minimum wages must be looked at again, at the latest every five years. Watch one more exam trap: if a question asks whether compensation is governed by the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act, the answer is all of them, because the Industrial Disputes Act covers layoff and retrenchment pay.
+
+> 1 C: "Minimum wage revised within 5 years · Compensation: Wages Act + Bonus Act + Industrial Disputes Act (lay-off, retrenchment) = all"
 
 N046 · Under this Code, the Central Government sets a national Floor Wage based on minimum living standards. Suppose a state government tries to fix a minimum wage below that national Floor Wage. Is that allowed?
 
@@ -236,7 +262,7 @@ N049 · Fair Wage — anchored above the minimum floor by the industry's capacit
 
 ## Chapter 4 · Wages, Salary, Remuneration, Pay Mix, and Compa-Ratio
 
-N050 · Back at the Bhopal table, Pranav says, sir, wages, salary, remuneration — do they not all mean the same thing? Lokesh shakes his head and slows right down.
+N050 · Back at the Bhopal table, Pranav remembers those three pay words and asks, sir, beyond exam labels, how do wages, salary, and remuneration actually differ on our branch floor? Lokesh shakes his head and slows right down.
 
 > 1 S: 3 distinct desk cards appear: "Wages" · "Salary" · "Remuneration"
 
@@ -252,7 +278,7 @@ N053 · Third, add up Pranav's monthly salary, his leased quarters, medical cove
 
 > 1 G: card 3 "Remuneration: broad umbrella (pay + allowances + perks + benefits)"
 
-N054 · Lock those three words in one line: Wages count hours, Salary counts months, Remuneration counts everything.
+N054 · Keep those three words in one line: Wages count hours, Salary counts months, Remuneration counts everything.
 
 > 1 C: hook card 3 "Wages count hours, Salary counts months, Remuneration counts everything"
 
@@ -272,7 +298,7 @@ N058 · Performance-linked rewards improve motivation. Wages, salary, and remune
 
 > 1 N: "(B) Performance-linked rewards improve motivation ✓"
 
-N059 · Now Lokesh finally answers Pranav's printer-tray mystery: why does Ritu earn more inside the exact same Scale Two grade? HR measures where an officer sits inside a pay band using the Compa-Ratio.
+N059 · Now Lokesh finally answers Pranav's printer-tray mystery: why does Ritu earn more inside the same Scale Two grade? HR measures where an officer sits inside a pay band using the Compa-Ratio.
 
 > 1 S: Compa-Ratio formula card "Compa-Ratio = (Actual Salary ÷ Salary Range Midpoint) × 100" · N: "Class-note bands (for reference): 80–87 · 88–95 · 96–103 · 104–111 · 112–120" [F5]
 
@@ -364,7 +390,7 @@ N080 · Ten days. Twelve point five per cent sits in the above ten to fifteen pe
 
 > 1 N: "Case Q2: 3rd slab (>10% to 15%) → 10 days ✓ (Net Profit condition met)" [F6]
 
-N081 · Question three. Let us meet clerk Bharti first: Basic Pay thirty-six thousand rupees and DA nine thousand rupees. Taking a standard thirty-day month, what is Bharti's PLI payout in rupees? Pause and punch it in.
+N081 · Question three. Let us meet clerk Bharti first: Basic Pay thirty-six thousand rupees and DA nine thousand rupees. Taking a standard thirty-day month, what is Bharti's PLI payout in rupees? Pause and work it out.
 
 > 1 N: "Case Q3 (Bharti): Basic ₹36,000 + DA ₹9,000 · 10 days · 1 day = (Basic+DA) ÷ 30 → PLI (₹)?" · H: 10 s
 
@@ -426,7 +452,9 @@ N094 · Nil. Below five per cent Operating Profit growth pays zero days, even wi
 
 N095 · Pause with the blank board for a moment and trace Pranav's afternoon in Bhopal: listening tools, four ways to price a seat, four rungs of the wage ladder, three pay words plus Compa-Ratio, and the PLI slabs.
 
-> 1 S: blank 5-branch Mind Map "Bhopal Branch · Compensation & Feedback" · H: 8 s
+> 1 S: blank 5-branch Mind Map "Bhopal Branch · Compensation & Feedback" · H: 15 s
+
+> 1 M: centre "Feedback Evaluation and Pay" · "Listening Tools: Formal surveys, appraisals, informal open-door chats; Exit interview captures candid departing feedback; Climate survey excludes financial audit (trap); 360-degree feedback gathers multi-rater workplace views" · "Job Evaluation Methods: Prices the seat, never the person (trap); Non-quantitative whole-job: Ranking and Job Grading; Quantitative factor-based: Point Rating, Factor Comparison; Salary survey checks market pay most reliably" · "Four Wage Concepts: Minimum Wage mandatory regardless capacity to pay; Need-Based 1957 ILC: 3 units, 20% extras; Fair Wage 1948 capped by paying capacity; Living Wage Article 43 comfort, leisure, security" · "Code on Wages 2019: Effective Nov 2025, merges 4 wage Acts; Pay 7th, max 50% cuts, 2x overtime; Review minimum wages every 5 years; Central Floor Wage: no state pays below" · "Pay Terms Compa-Ratio: Wages hours, Salary months, Remuneration everything; Fixed, Variable, Cafeteria Pay form Total Rewards; Compa-Ratio = actual salary/midpoint * 100" · "Bank PLI Slabs: 2020 Note: <5% nil, 5-10% 5 days; >10-15% 10 days, >15% 15 days; No Net Profit caps at 5 days; 2024 9th Note: continuous 5-15, 5/8 parameters"
 
 N096 · Carry our four memory lines with you — and carry one unsettling question into the next class. Modest PLI works well in a public sector bank; but what happens when a private bank's top executive demands a giant all-cash bonus today for loans that might blow up three years from now? That boardroom clash is next.
 

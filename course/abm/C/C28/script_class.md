@@ -1,6 +1,6 @@
 # C28 · "Selling a Stressed Loan: ARCs, Security Receipts, and Swiss Challenge" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C28_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C28_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
 - Syllabus: C8.5 transfer of stressed loans, ARCs, security receipts, Swiss Challenge. Facts with opened sources: `gemini_ABM_SCRIPT_C28_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhogawati Commercial Bank, Solapur: Kedar, Mandakini; Kundalika Looms.
@@ -35,6 +35,16 @@ N007 · It means a loan that is already an NPA, or one that is late and on the w
 N008 · The best known buyer is an Asset Reconstruction Company, an ARC. RBI gives it a licence to buy bad loans and recover them. It has the time and the people for this work.
 
 > 1 C: "Asset Reconstruction Company (ARC): registered with RBI, buys and recovers bad loans"
+
+N008a · RBI also wants it to be strong. Its own funds must be at least three hundred crore rupees, and its capital at least fifteen per cent of its risk weighted assets.
+
+
+> 1 C: "ARC: net owned fund ₹300 crore · capital adequacy 15 %" [ARC Directions paras 14, 93]
+
+N008b · If it wants to buy a whole company in an insolvency case, as a resolution applicant, it needs one thousand crore.
+
+
+> 1 C: "As resolution applicant under IBC: net owned fund ₹1,000 crore" [para 18]
 
 N009 · Another bank can also buy, or a finance company, or an institution such as NABARD. But the old owner cannot come back through another door. Those whom the insolvency law bars, under section twenty-nine A, cannot buy.
 
@@ -89,6 +99,11 @@ N021 · What is a Security Receipt? The ARC puts the loan in a trust, and gives 
 N022 · The paper says: when I recover money from this factory, I will pay you. If nothing is recovered, nothing is paid.
 
 > 1 C: "Pays only when, and if, the ARC recovers"
+
+N022a · And the ARC must put its own money into these papers too, so that it also loses if it does a bad job. It must hold fifteen per cent of the receipts held by the selling banks, or two and a half per cent of all the receipts, whichever is higher.
+
+
+> 1 C: "ARC's own share: 15 % of sellers' holding or 2.5 % of all SRs, whichever is higher" [para 81]
 
 N023 · So the bank must not value it too high. In our books it is the lower of two figures: what the ARC says it is worth today, or the book value of the loan on the day we sold it.
 
@@ -211,7 +226,7 @@ N056 · Suppose somebody offers sixty-eight. Now the first ARC gets a chance. If
 
 > 1 C: "Highest counter-bid = challenger bid · first bidder may match or beat it"
 
-N056a · The bank may still say no to the winner. But then it must at once make a provision. It is the discount in that bid or the normal provision, whichever is higher.
+N056a · The bank may still say no to the winner. But then it must at once make a provision. That provision must be the discount offered in that winning bid or the normal required provision, whichever is higher.
 > 1 C: "Bank refuses the winner → immediate provision: higher of (discount in the challenger bid, normal provision)"
 
 N052 · When must a bank do this? If it has talked to only one buyer, and the borrower owes one hundred crore rupees or more to all his lenders together. Not to us alone, to all of them.
@@ -301,6 +316,8 @@ N074 · Only when the cash is more than the net book value, and only the differe
 N075 · And it is a must when one buyer was called and all lenders together have one hundred crore or more, or when all the lenders exit together.
 
 > 1 C: "Bilateral + ₹100 crore of all lenders · or joint exit under an ICA"
+
+> 1 M: centre "Selling Stressed Loans" · "Buyers and True Sale: Stressed loans include NPA and SMA; Buyers: ARCs, banks, NBFCs, S.29A barred; True sale by assignment/novation, no buyback; No fresh loan for 12 months" · "Security Receipts (SRs): ARC issues trust SRs, 5-8 yr recovery; Unpaid after period = 100% loss provision; Book at lower of NAV or NBV; NBV = Outstanding minus Provisions held" · "Profit and Loss Rules: Loss below NBV hits profit immediately; ARC profit = Cash minus NBV (trap); Cash < NBV means zero profit today; Bank/NBFC buyer must pay 100% cash" · "Govt-Guaranteed SRs: Full excess over NBV booked as profit; Non-cash excess deducted from CET-1; No dividend paid from non-cash excess" · "Swiss Challenge Auction: Minimum mark-up = 5%-15% of base; Mandatory bilateral >=₹100 crore all lenders (trap); Mandatory on ICA 75%/60% joint exit; >=₹100 crore sale needs 2 valuations"
 
 N077 · Now a question to take home. In the newspaper you read that one company is insolvent, and that one man is bankrupt. Is it the same thing?
 

@@ -1,6 +1,6 @@
 # C18 · "Loan Papers, Limitation, and Guarantors" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C18_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C18_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C5.1 documentation, limitation and guarantees. Facts with opened sources: `gemini_ABM_SCRIPT_C18_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Girna Commercial Bank, Jalgaon: Hemraj, Vilasini; borrower Sukhdev, guarantor Nivrutti.
@@ -76,7 +76,12 @@ N017 · The Letter of Continuity.
 
 > 1 G: "Letter of Continuity"
 
-N018 · Mr. Mohite picks up the pen. Vaishali stops him too: first she checks the stamp duty on every sheet.
+N017a · Speaking of overdrafts, one short name from past papers is CTOD, a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
+
+
+> 1 C: "CTOD: clean temporary overdraft · short time · no security"
+
+N018 · Back at the table, Mr. Mohite picks up the pen. Vaishali stops him too: first she checks the stamp duty on every sheet.
 
 > 1 S: Vaishali checking revenue stamps and non-judicial stamp paper before signature
 
@@ -95,6 +100,26 @@ N022 · For a promissory note or a bill of exchange, there is no way out. If the
 N023 · Three more checks. No blank spaces before the signature. All papers signed before the money goes out. And if property is mortgaged, the title deeds and the valuation are checked first.
 
 > 1 C: "Execution basics · Fill all blanks · Sign before disbursement · Verify title deeds & valuation"
+
+N023a · Checking the title is a real piece of work. A lawyer looks at the past owners, usually for thirteen years, and often thirty, and writes a search report. He says who owns it, and if anybody else already has a claim on it.
+
+
+> 1 S: a chain of old owners leading to today's owner "title search report: owner · earlier claims"
+
+N023b · And one check is not enough for a big loan. From five crore rupees, RBI wants the title papers to be checked again and again, until the loan is fully repaid. This is called the legal audit.
+
+
+> 1 C: "Loan of ₹5 crore and above: periodic legal audit of title deeds, till fully repaid" [Fraud Risk Management Directions 2026 para 61]
+
+N023c · A bank checked the papers of a six crore loan very well before it paid out. The manager says, that is enough. Is he right?
+
+
+> 1 C: "₹6 crore loan · checked once, before payment · enough?" · H: 5 s
+
+N023d · No. It is above five crore, so the legal audit must be repeated, as often as the bank's Board has fixed.
+
+
+> 1 C: "Not enough: repeat it, as the Board's policy says"
 
 N024 · While Mr. Mohite signs, field officer Faizan walks in with a reminder from another file: a customer who fully repaid his personal housing loan twenty-six days ago is asking for his original sale deed.
 
@@ -120,7 +145,7 @@ N029 · And if the bank loses the papers? It must help the borrower get duplicat
 
 > 1 C: "Lost / damaged originals → Bank bears duplicate cost · 60 days total before ₹5,000/day"
 
-N030 · One more check on stamps, before we leave them. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
+N030 · Before we move on from loan papers, let us do one quick check on stamp duty. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
 
 > 1 N: "Unstamped DPN + offer to pay 10× penalty → Admitted?" · H: 5 s
 
@@ -259,6 +284,31 @@ N063 · A guarantor stands for a cash credit limit of ten lakh rupees. The borro
 N064 · Six lakh rupees. The three lakh came after his notice.
 
 > 1 G: "₹6 lakh · Past drawings remain covered"
+
+N064a · Now look at a common branch situation where someone offers property for another person's loan. A doctor borrows for his new hospital. The land that he offers is not his. It belongs to his father. How should the father sign?
+
+
+> 1 S: hospital, son "borrower", land with the father's name "father signs as ?" · H: 6 s
+
+N064b · Twice. As the mortgagor, because he gives his land. And as a guarantor, because then he also promises to pay.
+
+
+> 1 C: "Owner of the property: mortgagor + guarantor"
+
+N064c · Why both? If he is only the mortgagor, the bank can take the land, and nothing more. If the land sells for too little, the rest is gone. As a guarantor, he himself is also bound.
+
+
+> 1 C: "Mortgagor: only the property · Guarantor: he himself is bound"
+
+N064d · It is the same when a director gives his own house for the company's loan. The company and the director are two different persons in law.
+
+
+> 1 C: "Company's loan, director's house: director = mortgagor + guarantor"
+
+N064e · And if another company wants to stand as the guarantor? First the bank looks into its memorandum and its board resolution. Is it allowed to give guarantees at all? The Companies Act also puts limits on this.
+
+
+> 1 C: "Company as guarantor: check memorandum · board resolution · Companies Act ss. 185, 186"
 
 N065 · Now turn it around. Once a guarantor has signed, the bank's own mistake can set him free.
 
@@ -410,7 +460,7 @@ N102 · No. His liability is co-extensive, so the bank can ask him at once.
 
 ## One Slip at the Counter
 
-N103 · One small thing that catches many people at the counter.
+N103 · One last practical trap on that three-year clock that catches many people at the counter.
 
 > 1 N: "Exam Practice Round · 5 fresh questions"
 
@@ -431,6 +481,8 @@ N114 · Four things from memory. The time to sue on a promissory note. The time 
 N115 · Three years. Twelve years. Section twenty-five, sub-section three of the Contract Act. And thirty days.
 
 > 1 C: "3 years (DPN) · 12 years (Mortgage) · Contract Act s. 25(3) · 30 days (RBI deed release)"
+
+> 1 M: centre "Loan Docs and Guarantors" · "Core Loan Documents: Sanction letter alone never proves debt; Cash credit: DPN + Letter of Continuity; Term loan needs Term Loan Agreement" · "Stamps and Deed Return: Stamp Act S.35 bars unstamped evidence; DPN/bill cannot be cured by penalty (trap); Return personal property deeds within 30 days; Delay ₹5,000/day, lost deeds get 60 days" · "Limitation Act Clocks: Time-barred stops suit, never wipes debt; DPN = 3 years from note date; Mortgage = 12 years from due date; Guarantee = 3 years from demand refusal" · "Restarting Limitation: S.18 AOD signed before 3 years expire; S.19 part-payment signed by borrower (trap); Clock restarts from signature/payment date; Expired debt needs Contract Act S.25(3) promise" · "Guarantor Liability: Contract Act S.126: creditor, debtor, surety; S.128 liability is co-extensive with borrower; Continuing guarantee notice stops future draws only" · "Discharge and Rights: Variance, release, time-agreement discharge surety; S.137 mere forbearance never discharges surety; Lost security discharges up to its value; Rights: Subrogation, Indemnity, Equal co-surety share"
 
 N116 · At your branch tomorrow, open one live loan file. Look at the date on its promissory note or its last acknowledgement, and see how much of the three years is left.
 

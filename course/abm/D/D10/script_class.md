@@ -1,6 +1,7 @@
 # D10 · "The Unsigned Letter on the Desk: Whistle-Blowers, the PIDPI Resolution, and Vigil Mechanisms" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D5.4, D5.5 whistle-blowing: PIDPI, RBI Protected Disclosure Scheme, vigil mechanism, whistle-blower policy. Facts with opened sources: `gemini_ABM_SCRIPT_D10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Rushikulya Bank, Berhampur (public sector): Sujatha, Naresh.
@@ -30,6 +31,14 @@ N007b · A person who sees something wrong and reports it is called a whistle-bl
 
 > 1 C: "Whistle-blower"
 
+N007c · So four things must come together. A person who blows the whistle. Something wrong that he has seen. Somebody who may receive it. And a policy that shows the way. Textbooks call these the four parts of whistle-blowing.
+
+> 1 C: "4 parts: whistle-blower · wrongdoing · authority · policy"
+
+N007d · If he tells somebody inside his own bank, it is internal whistle-blowing. If he goes to somebody outside, it is external. The envelope that you will see now goes outside.
+
+> 1 C: "Internal: inside the organisation · External: to an outside authority"
+
 ## The envelope to Delhi
 
 N009 · Let us begin with the public sector banks, which belong to the Government. Since two thousand and four, a resolution of the Government of India protects the people who write such letters. Its name is long, so everybody says PIDPI.
@@ -39,6 +48,10 @@ N009 · Let us begin with the public sector banks, which belong to the Governmen
 N012 · Public Interest Disclosure and Protection of Informers. Past exams want the full name, and the year.
 
 > 1 C: "PIDPI = Public Interest Disclosure and Protection of Informers · 21 April 2004, amended 2013"
+
+N012s · Why do we have it? It makes an office transparent, and it builds a culture of accountability. A past paper left exactly this word out, and you had to fill it in.
+
+> 1 C: "Whistleblower policy: transparency and a culture of ACCOUNTABILITY"
 
 N013 · Anybody may write, an officer, a customer, or an organisation. About corruption, or about somebody who misuses his post.
 
@@ -63,6 +76,10 @@ N023 · A clerk sends a letter without a name. But he puts photos of all nine fa
 N024 · No. No name, no action, even with the best proof. This has come up in past exams as a false statement.
 
 > 1 C: "Still no action"
+
+N024a · But read the question slowly. Some banks have their own telephone line inside the house, and there you may call without a name. That is the bank's own policy. In the Government's resolution and in RBI's scheme, the name must be there.
+
+> 1 C: "Bank's own internal line: may accept no name · PIDPI and RBI's scheme: name needed"
 
 ## A name inside, nothing outside
 
@@ -162,13 +179,25 @@ N070 · In exceptional cases you may go straight to the chairperson of that comm
 
 > 1 C: "Direct access to the chairperson · disclosed on the website and in the Board's report"
 
-N072 · A company makes biscuits. It is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism?
+N070a · For listed companies SEBI says the same in its own rules, in Regulation twenty-two. And the finance companies? From the Middle Layer upwards, RBI wants a whistle-blower system for directors and staff.
+
+> 1 C: "Listed: SEBI LODR reg. 22 · NBFC Middle and Upper Layer: RBI"
+
+N072 · Back to the Companies Act. A company makes biscuits, it is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism?
 
 > 1 C: "Not listed · no deposits · bank loans ₹60 crore · Needed?" · H: 7 s
 
 N073 · Yes, because sixty is more than fifty.
 
 > 1 C: "Yes"
+
+N073a · One statement to think about. India has one single law that is in force and protects every whistle-blower, in private companies too. Right?
+
+> 1 C: "'One law in force protects every whistle-blower' → right?" · H: 5 s
+
+N073b · Wrong. You saw it today. A resolution for the public sector, RBI's scheme for private banks, and the Companies Act for some companies. A patchwork, not one coat.
+
+> 1 C: "PIDPI resolution · RBI's scheme · Companies Act s. 177 · SEBI reg. 22 → a patchwork"
 
 ## Berhampur, Rushikulya Bank
 
@@ -229,6 +258,10 @@ N100 · And what must be inside, but never outside?
 N100b · Your name.
 
 > 1 C: "The name"
+
+N100c · Put the envelope in the middle of a page and draw three arrows. Public sector bank, to the CVC. Private or foreign bank, to RBI. A company, to its Audit Committee. And under the envelope three small words. Closed. Signed inside. Silent outside.
+
+> 1 M: centre "Closed envelope" · arrow "PSB → CVC (PIDPI 2004)" · arrow "Private / foreign → RBI" · arrow "Company → Audit Committee (listed, deposits, > ₹50 crore)" · below "Name inside · no receipt · 1 month, 12 weeks"
 
 N101 · Now you know the way for a bank. But across the street from Teesta Bank there is a finance company. It also gives loans. Think about it until next time: does RBI want the same from it?
 

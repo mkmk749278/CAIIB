@@ -1,6 +1,7 @@
 # CAIIB ABM · Module C · Lesson C01
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.1, C1.2, C1.3. Facts with opened sources: `gemini_ABM_SCRIPT_C01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tapi Commercial Bank, Jalgaon: Yogesh, Chaitali, Damodar, Santosh.
@@ -80,7 +81,19 @@ N017 · That is why bank credit drives capital formation, creates employment, an
 
 > 1 S: Real-economy impact: Capital formation · Jobs · Production
 
-N018 · Inside the bank's own balance sheet, loans and advances are usually the single largest earning asset, bringing in the interest income that pays depositors and staff.
+N017a · Because bank credit moves with the wider economy, a lending officer also watches national growth: when GDP rises, businesses build and borrow, and loans expand too. If the trend turns down, he becomes careful.
+
+> 1 C: "GDP trend up → demand for credit up · trend down → banks careful"
+
+N017b · A lending officer also watches two numbers from the Government's budget. Fiscal deficit: all it spends, minus all it receives without borrowing. That gap it must borrow. Revenue deficit is smaller: only the everyday spending, like salaries and interest, above the everyday income.
+
+> 1 C: "Fiscal deficit = total expenditure − receipts without borrowings · Revenue deficit = revenue expenditure − revenue receipts"
+
+N017c · If the Government borrows much, less money may be left for companies, and interest can rise. While we are on public spending, keep one economist's name ready for a one mark question: Hugh Dalton, who said public spending is justified as long as the good it does outweighs the pain of taxation.
+
+> 1 C: "High government borrowing → less for others, rates up · Dalton: maximum social advantage"
+
+N018 · Now bring that wider picture back inside the bank's own balance sheet, where loans and advances are usually the single largest earning asset, bringing in the interest income that pays depositors and staff.
 
 > 1 S: On the bank's balance sheet: Largest earning asset
 
@@ -119,6 +132,10 @@ N026 · One thing many get wrong: credit risk does not arise only from internal 
 N027 · It arises from both internal factors inside the bank and external factors outside the bank, such as a failed monsoon, a sudden drop in commodity prices, or a policy shift.
 
 > 1 S: Both Internal (weak appraisal/structuring) + External (economy/weather/policy)
+
+N027a · And there is a loss that no rating can see coming. A flood takes the whole factory in one night, or a court orders a penalty that is larger than the company. Everything the borrower owns is gone. Past papers call this annihilation risk.
+
+> 1 C: "Annihilation risk: one event wipes out the borrower's whole net worth · no rating model catches it"
 
 N028 · Two quick checks.
 
@@ -189,6 +206,10 @@ N043 · Those Narasimham reforms reshaped modern credit management: they brought
 N044 · One recommendation of his that past papers ask: the Narasimham Committee also recommended bank consolidation and mergers to build stronger, well-capitalised banks capable of funding large projects and competing internationally.
 
 > 1 S: Exam point: Narasimham Committee recommended bank mergers & consolidation
+
+N044a · He also drew a picture of how the banks should look one day. At the top he pictured three large international banks, and below them eight to ten national banks serving the whole country. And under these, local and regional banks.
+
+> 1 S: pyramid of three steps · C: "Narasimham 1991: 3 international banks · 8 to 10 national banks · local and regional banks"
 
 N045 · Finally, strong lending needed strong recovery laws, so India strengthened legal enforcement through Debt Recovery Tribunals in nineteen ninety-three and the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act of two thousand two, known as SARFAESI.
 
@@ -314,6 +335,10 @@ N074 · Vaishali sends Faizan, the field officer, to Shiroli and gives Omkar the
 
 > 1 S: Five Cs: Character · Capacity · Capital · Collateral · Conditions
 
+N074a · To test those five Cs properly, Faizan first performs due diligence, a phrase you will hear in every credit department. It only means, look yourself before you believe. Does this man exist, does the land belong to him, what do other banks say about him?
+
+> 1 C: "Due diligence = check for yourself before lending: identity · title search · credit report · other banks · defaulter lists"
+
 N075 · First is Character: the borrower's integrity, reputation, and willingness to repay, which Faizan checks by speaking with local suppliers, reviewing past bank statements, and verifying credit bureau records.
 
 > 1 S: 1. Character — Integrity & willingness to repay
@@ -352,7 +377,7 @@ N083 · Two quick checks on the Cs of credit and independent appraisal before we
 
 N084 · First: when Faizan verifies Mister Mohite's clean supplier track record and willingness to pay, while Omkar checks Sarang Pumps' own equity stake in the workshop, which two Cs are they testing?
 
-> 1 S: Q1: Supplier integrity + borrower's own equity — which two Cs? · H: 5 s
+> 1 S: Q1: Supplier integrity + borrower's own equity — which two Cs? · H: 7 s
 
 N085 · Character for integrity and willingness to pay, and Capital for the borrower's own equity stake.
 
@@ -360,7 +385,7 @@ N085 · Character for integrity and willingness to pay, and Capital for the borr
 
 N086 · Second: why should a bank conduct its own independent credit appraisal instead of simply adopting a favourable report prepared by an outside consultant?
 
-> 1 S: Q2: Why do independent appraisal instead of relying on an outside consultant? · H: 5 s
+> 1 S: Q2: Why do independent appraisal instead of relying on an outside consultant? · H: 7 s
 
 N087 · Because outside consultants may have a conflict of interest, especially when engaged or paid by the borrower, so independent verification protects the bank's depositors.
 
@@ -394,7 +419,7 @@ N093 · Five questions on this case — take your time on each one.
 
 N094 · Question one: Damodar offers eighty lakh rupees of urban land for a forty lakh rupee advance, yet Chaitali recommends declining the proposal; which combination of cardinal principles best justifies her refusal?
 
-> 1 S: Case Q1: Declining Damodar despite 2x land cover — which principles? · H: 6 s
+> 1 S: Case Q1: Declining Damodar despite 2x land cover — which principles? · H: 8 s
 
 N095 · Purpose and Safety — the funds are sought for speculative hoarding rather than a productive activity, and there is no dependable operating cash flow; many pick Security, but high collateral never cures a speculative purpose or missing repayment capacity.
 
@@ -404,7 +429,7 @@ N096 · Question two is a small sum. The branch has lent fifty crore rupees in a
 
 > 1 S: Case Q2: Total ₹50 crore, cotton 60%. New non-cotton loans needed for a 50% share? · H: 15 s
 
-N097 · Cotton is sixty per cent of fifty: thirty crore. For thirty to be half, the whole must be sixty. Sixty minus fifty: ten crore rupees of new loans, none of them in cotton. The near miss is five crore, ten per cent of today's fifty; it forgets that the total grows too.
+N097 · Cotton is sixty per cent of fifty: thirty crore. For thirty to be half, the whole must be sixty. Sixty minus fifty: ten crore rupees of new loans, none of them in cotton. Many candidates pick five crore by mistake, taking ten per cent of today's fifty and forgetting that the total loan book grows too.
 
 > 1 S: 50 × 60% = 30 · 30 ÷ 0.50 = 60 · 60 − 50 = ₹10 crore
 
@@ -418,7 +443,7 @@ N099 · Diversification, or spread of risk — refusing to let a single sector d
 
 N100 · Question four: when Chaitali reviews Santosh's clean repayment history, his steady supermarket cash inflows, and his twelve lakh rupees of personal equity in the cold storage, which classic trio of credit appraisal is she completing?
 
-> 1 S: Case Q4: Repayment history + cash inflows + personal equity — which trio? · H: 5 s
+> 1 S: Case Q4: Repayment history + cash inflows + personal equity — which trio? · H: 7 s
 
 N101 · The classic Three Cs of Credit: Character, Capacity, and Capital.
 
@@ -480,7 +505,7 @@ N114 · False. Fourteen banks, those with deposits above fifty crore rupees. Six
 
 N115 · Sixth: in the six cardinal principles of lending, where does Security stand relative to Safety and Liquidity, and why?
 
-> 1 S: Q 6: Where does Security stand among the cardinal principles? · H: 5 s
+> 1 S: Q 6: Where does Security stand among the cardinal principles? · H: 7 s
 
 N116 · Security stands last as a fallback cushion — Safety of repayment and timely Liquidity from productive cash flows always come first.
 
@@ -489,6 +514,8 @@ N116 · Security stands last as a fallback cushion — Safety of repayment and t
 N117 · Back at Bhima Bank in Kolhapur, Omkar closes the day with Sarang Pumps' appraisal underway and a fresh rule written on the top of his desk pad: lend to steady cash and honest purpose first, and keep security as your safety net.
 
 > 1 S: Key takeaway: Cash flow & purpose first · Security is the safety net
+
+> 1 M: centre "Principles of Sound Lending" · "Role of Credit: Financial intermediation moves savings to borrowers; Non-productive credit causes inflationary pressure (trap); Credit risk is internal plus external" · "Banking History Milestones: 1967 Social Control, Jul 1969 14 banks; Dec 1969 Lead Bank by Gadgil, Nariman; Aug 1975 Tandon need-based, 1980 6 banks; Dec 1980 Chore, 1991/98 Narasimham consolidation" · "Recovery Laws: DRT 1993 and SARFAESI Act 2002; IBC May 2016 brought creditor-in-control regime" · "Six Cardinal Principles: Safety first, Liquidity second, Profitability third; Purpose fourth means productive, never speculative; Diversification fifth spreads sector concentration risk; Security sixth is fallback cushion only (trap)" · "Five Cs and Appraisal: Classic 3 Cs = Character, Capacity, Capital; Plus Collateral and external Conditions; Independent appraisal never trusts borrower consultant"
 
 N118 · Before our next class, take one question home with you: once you know the principles of lending, how do legal borrower types — a sole proprietor, a partnership, a limited liability partnership, a company, or a trust — change the way a bank lends?
 

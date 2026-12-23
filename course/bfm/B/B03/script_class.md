@@ -258,6 +258,9 @@ N062 · Two SDs is four thousand. Five minus four is one, and five plus four is 
 N063 · One more idea, and we'll use it fully later in Module B. Risk managers care about one side only, the losses. That's one tail.
 > 1 S: the left tail of the curve shades red, "one tail = losses"
 
+N063a · This one side has a name in the exam, downside potential. It looks only at how much we can lose, not at the good days. Of the three ways to measure market risk, sensitivity, volatility and downside potential, it says the most, because the other two are already inside it.
+> 1 C: "Sensitivity → Volatility → Downside potential (most complete; VaR is built on it)" [recalls 19, 56, 111]
+
 N064 · In the exam you'll be given the number of SDs for one tail: about one point six five for ninety-five per cent, and two point three three for ninety-nine per cent. Basel's nineteen ninety-six value-at-risk standard uses ninety-nine per cent, one-tailed.
 > 1 S: two tags on the left tail "1.65σ · 95% one-tailed" · "2.33σ · 99% one-tailed" [F10, F11] · 2 N: "VaR: B09"
 
@@ -286,6 +289,12 @@ N071a · In risk management, volatility means how widely a value swings around i
 
 N071b · So a share that moves between five hundred, five hundred and fifty and four hundred and sixty is more volatile than one that moves between five hundred, five hundred and five and four hundred and ninety-eight. Its values sit farther from the mean.
 > 1 S: two price strips "500 · 550 · 460" and "500 · 505 · 498" · 2 B: wider band around the first
+
+N071c · Some papers describe it with other words. They say volatility joins two things. How strongly your position reacts when something moves. And how restless that something itself is.
+> 1 C: "In exam words: volatility = sensitivity of the target variable + instability of the underlying parameters" [recalls 80, 90]
+
+N071d · Think of the bank's dollars. A war begins somewhere, and the rupee jumps up and down for days. The restless rupee is one half. How many dollars the bank holds is the other half.
+> 1 S: a map with a small flash, a jumping USD/INR line · 2 N: "geopolitical shock → exchange rate volatility → forex portfolio"
 
 N072 · Think about this first. A share's daily volatility is one per cent. Over a year of two hundred and fifty trading days, is its annual volatility two hundred and fifty per cent, or something much smaller? Make your call.
 > 1 S: two answer cards "1% × 250 = 250%?" · "smaller?" · 2 C: pause card · H: 4 s

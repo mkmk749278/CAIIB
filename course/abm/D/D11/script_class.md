@@ -1,6 +1,7 @@
 # D11 · "Three Small Finance Companies, One Big Layer: NBFC Scale-Based Regulation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.3 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D2.1, D2.3 finance companies: scale based regulation, layers, group test, 50-50 test, NOF, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chaliyar Group, Kannur: Hemalatha, Srivatsa.
@@ -48,6 +49,10 @@ N011 · The ground floor is the Base Layer. Here are the companies that take no 
 
 > 1 C: "Base Layer: non-deposit, below ₹1,000 crore"
 
+N011a · There is one small group that does not even need a flat in this house. They take no money from the public, they have no customers, and they are smaller than one thousand crore. Since the first of July, twenty twenty-six, they need no registration with RBI. Think of a family that only looks after its own shares.
+
+> 1 C: "No public funds + no customer interface + below ₹1,000 crore → exempt from registration since 1 July 2026 (Unregistered Type I)"
+
 N012 · One floor up is the Middle Layer. Here are those with one thousand crore and more. And every company that may take fixed deposits from the public, even if it is tiny.
 
 > 1 C: "Middle Layer: ₹1,000 crore and above · every deposit-taking NBFC, any size"
@@ -68,6 +73,18 @@ N017 · And right under the roof, the Top Layer? Go up and look. It is empty. RB
 
 > 1 C: "Top Layer: ideally empty"
 
+N017a · Since when does this house stand? Since the first of October, twenty twenty-two. Papers have asked for the date.
+
+> 1 C: "Scale-based regulation: from 1 October 2022"
+
+N017b · And if one day RBI does send a company to the Top Layer? Then it must hold more capital than all the others, and RBI tells it by letter how much.
+
+> 1 C: "Top Layer: higher capital charge, told to the company when it is placed there"
+
+N017c · Does the Top Layer also need a bigger Net Owned Fund? There is no separate number for it. That money depends on what the company does, not on its floor. You will see the numbers in a minute.
+
+> 1 C: "NOF goes by the kind of NBFC, not by the layer · Top Layer: extra capital, no separate NOF"
+
 N014 · Some companies always live on the same floor, however big they are. The lending platforms where people lend to people, P-two-P, and the account aggregators, who only carry your bank data to a lender when you say yes, always stay in the Base Layer.
 
 > 1 C: "Always Base: P2P · Account Aggregator · NOFHC · Type I NBFC"
@@ -75,6 +92,14 @@ N014 · Some companies always live on the same floor, however big they are. The 
 N013 · Others can never live on the ground floor, for example housing finance and infrastructure finance companies. They begin in the Middle Layer.
 
 > 1 C: "Never Base: deposit-taking · Housing Finance · Infrastructure Finance · Core Investment | Always Middle: Primary Dealers, Infrastructure Debt Funds"
+
+N013a · Two more that you will always meet on the first floor are the primary dealers, who deal in Government bonds, and the infrastructure debt funds. And two more live downstairs for ever, the holding company that only holds the shares of a bank's group, and the company that takes no public money and has no customers, even if it is above one thousand crore.
+
+> 1 C: "Always Middle: SPD · IDF-NBFC · all deposit takers // Always Base: P2P · AA · NOFHC · Type I (no public funds, no customers)"
+
+N013b · And the companies of the Government? For years they had an easier life. Since June twenty twenty-six they go to their floor by size, like everybody else.
+
+> 1 C: "Government NBFCs: old exemptions withdrawn, June 2026"
 
 ## Three small ones
 
@@ -144,6 +169,10 @@ N039 · Two crore for the platforms and the aggregators. Ten crore for the norma
 
 > 1 C: "₹2 crore: P2P, AA, Type I · ₹10 crore: ICC, MFI, Factor · ₹300 crore: IFC, IDF"
 
+N039x · The normal loan company has a name in the papers, Investment and Credit Company, ICC. So for ICC, MFI and factor it is ten.
+
+> 1 C: "NBFC-ICC · NBFC-MFI · NBFC-Factor: ₹10 crore · P2P, Account Aggregator: ₹2 crore"
+
 N040 · Many old companies started with much less than ten crore. They have time until the thirty-first of March, twenty twenty-seven. After that they lose their registration.
 
 > 1 C: "Existing ICC / MFI / Factor: ₹10 crore by 31 March 2027, else no registration"
@@ -152,13 +181,25 @@ N041 · And RBI wants to know who stands behind the company, beginning with the 
 
 > 1 C: "New investors from FATF non-compliant countries: together below 20 % of voting power"
 
+N041a · The people at the top may not be everywhere at the same time. From the Middle Layer upwards, a top manager holds no post in a second big finance company. And an independent director sits at three such tables at most.
+
+> 1 C: "Middle / Upper: top managers in one NBFC only (subsidiary allowed) · independent director: at most 3"
+
+N041b · Bigger than five thousand crore? Then there must be a Chief Risk Officer too. From April twenty twenty-seven also in every company that takes deposits, big or small.
+
+> 1 C: "CRO: above ₹5,000 crore · from 1 April 2027 also every deposit taker"
+
 ## The big ones
 
 N044 · Back to our house with the four floors. A company has grown to one lakh crore, and a letter from RBI arrives. Welcome to the Upper Layer. Within three months the Board must have a plan for all the stricter rules. Within twenty-four months the company must follow every one of them.
 
 > 1 C: "RBI's letter → Board-approved plan: 3 months · full compliance: 24 months"
 
-N046 · From when do we count the twenty-four months? From the letter. The three months are inside.
+N044a · Will it always be one lakh crore? No. RBI looks at this number again every three years.
+
+> 1 N: "Upper Layer limit ₹1 lakh crore: reviewed every 3 years"
+
+N046 · Now back to the Upper Layer timeline: from when do we count those twenty-four months? From the letter. The three months for the Board's plan are inside.
 
 > 1 C: "24 months from the letter; the 3 months are inside, not added"
 
@@ -188,13 +229,37 @@ N058 · In the Upper Layer, at least nine per cent must be pure share capital an
 
 > 1 C: "Upper Layer: CET1 9 % · Base Layer: leverage not more than 7"
 
-N060 · The second one, do not put all your eggs into one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent.
+N058a · There is one special guest, the gold loan company. It needs Tier One of twelve per cent, wherever it lives.
+
+> 1 C: "Gold-loan NBFC: Tier 1 12 % · total 15 %"
+
+N058b · And a microfinance company, which gives very small loans to poor families? Its name must be true. At least sixty per cent of its assets have to be microfinance loans. Old books say seventy-five.
+
+> 1 C: "NBFC-MFI: at least 60 % of total assets (net of intangible assets) in microfinance loans · old: 75 %"
+
+N058c · When does a loan become bad on the ground floor? For years it could be late for one hundred and eighty days. Since the end of March twenty twenty-six it is ninety days on every floor, the same as in a bank.
+
+> 1 C: "NPA in the Base Layer: 180 → 150 (Mar 2024) → 120 (Mar 2025) → more than 90 days (31 March 2026)"
+
+N060 · The second notebook rule is lending limits: do not put all your eggs into one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent.
 
 > 1 C: "Middle: single party 25 % · group 40 % of Tier 1"
 
 N061 · In the Upper Layer it is tighter. Twenty per cent for one borrower, twenty-five for a group. With a good reason the Board may allow twenty-five for one borrower too.
 
 > 1 C: "Upper: single 20 % (Board: up to 25 %) · group 25 %"
+
+N061a · In the Middle Layer two cases get a little more room. If the loan is for infrastructure, five per cent more for one borrower and ten for a group. And a company that lives only from infrastructure starts higher, thirty and fifty.
+
+> 1 C: "Middle Layer: infra loan +5 / +10 · IFC: 30 % / 50 %"
+
+N061b · Now try a quick sum without options. A normal finance company in the Middle Layer has eight hundred crore of Tier One. How much may it lend to one borrower, and how much if the extra part is for a road project?
+
+> 1 C: "Tier 1 ₹800 crore · one borrower = ? · with infrastructure = ?" · H: 12 s
+
+N061c · A quarter of eight hundred is two hundred crore. With five per cent more it is thirty per cent, so two hundred and forty.
+
+> 1 C: "25 % = ₹200 crore · 30 % = ₹240 crore"
 
 N059 · Third, somebody wants a loan to buy new shares, an IPO. No finance company may give him more than one crore rupees.
 
@@ -259,6 +324,10 @@ N076 · Walk down the house once more, without looking. Which floor is empty? Wh
 N077 · The Top Layer is empty. The Upper begins at one lakh crore, the Middle at one thousand crore. And P-two-P platforms and account aggregators always live downstairs.
 
 > 1 C: "Top · ₹1,00,000 crore · ₹1,000 crore · P2P, AA"
+
+N077a · Take the house with you as a picture. Four floors, and on every door one number. Only on the highest door you write, empty. And in the staircase hang the four numbers from your notebook.
+
+> 1 M: house · "Base: < ₹1,000 cr, P2P, AA" · "Middle: ≥ ₹1,000 cr or deposits, HFC, IFC" · "Upper: ≥ ₹1 lakh cr, 5 years" · "Top: empty" · stairs "Capital 15 · Exposure 25 / 40 · IPO ₹1 cr · 10 branches"
 
 N079 · On the way out Tenzin looks for the compliance officer of Mechi Finance, somebody like Sunanda. He finds an empty chair. Think about it. Must every finance company have such a person, or only the big ones?
 

@@ -248,6 +248,38 @@ N055 · Only the savings account, and in it at most two lakh rupees for each cus
 
 > 1 N: "Payments bank: deposits up to ₹2 lakh, no lending, no credit cards · capital 15 % for both"
 
+N055a · The visitor has one more priority question, about the amounts. Take the old ones first, because old papers have them: a school building up to five crore, and an education loan up to twenty lakh. Today a school building is up to eight crore, a hospital in a smaller town up to twelve crore, and an education loan up to twenty-five lakh.
+
+> 1 C: "PSL today: education ₹25 lakh (old 20) · school, drinking water, sanitation ₹8 crore (old 5) · health care in Tier II–VI centres ₹12 crore"
+
+N055b · Solar panels: for one household, ten lakh, and that has not changed. For a company that makes power from the sun, thirty-five crore. And a bank that misses its target puts the missing money into a fund with NABARD, the RIDF. Say it fully: Rural Infrastructure Development Fund. One option said Deployment. That is wrong.
+
+> 1 C: "Renewable energy: household ₹10 lakh · power generator ₹35 crore · RIDF = Rural Infrastructure DEVELOPMENT Fund (✗ Deployment)"
+
+N055c · On the planner's desk lies a company's balance sheet, and three words from the papers are written on it. First, interest coverage: how many times can the profit pay the interest? Profit before interest and tax, divided by the interest. The company earns sixty crore and pays thirty in interest. How many times?
+
+> 1 B: "Interest coverage ratio = EBIT ÷ interest = 60 ÷ 30 = ?" · H: 6 s
+
+N055d · Two times. Below one and a half, bankers start to worry. If it falls below one, the profit doesn't even pay the interest.
+
+> 1 G: "ICR = 2 times · below 1.5 = warning (common practice)"
+
+N055e · Second, going concern. When we write the accounts, we assume that the company will go on working for years, and will not close down. And third, ERP, enterprise resource planning. It is one software for the whole company: the money, the people, the stock, all in one place.
+
+> 1 C: "Going concern = the business will continue for the foreseeable future · ERP = Enterprise Resource Planning (one system for the core business processes)"
+
+N055f · The bank earns fees too, without giving any loan. In an escrow account, two people make a deal, and the bank holds the money in between. It pays only when the agreed condition is met.
+
+> 1 C: "Escrow agency: bank holds the money, releases it when the condition is met → fee income"
+
+N055g · And one from the news on his screen. How much money is there in the country? M-one is the cash with people and the money in their demand deposits. You can use it at once, so it is called narrow money. Add post office savings, and you have M-two. M-one plus the time deposits in banks is M-three, broad money. Which one is the least liquid of these, M-one or M-three?
+
+> 1 C: "M1 = currency + demand deposits + other deposits with RBI (narrow) · M2 = M1 + post office savings · M3 = M1 + time deposits (broad) · M4 = M3 + all post office deposits" · H: 5 s
+
+N055h · M-three. A time deposit cannot be spent today. The narrower the money, the faster you can use it.
+
+> 1 G: "Liquidity: M1 most → M4 least"
+
 ## Branch Ten · RAROC and EVA
 
 N056 · The last table. Half past eleven. On it lies one loan that they must decide before midnight. You carried three names home from the last class, RAROC, RAPM and EVA. The first one we need now.

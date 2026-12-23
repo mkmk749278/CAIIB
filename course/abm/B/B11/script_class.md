@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 
@@ -102,7 +102,7 @@ N017 · Hold those six steps in one clean line: Set, Share, Measure, Compare, Ta
 
 > 1 C: hook card 1 "Set, Share, Measure, Compare, Talk, Act — six steps in order"
 
-N018 · Quick check before we open the methods drawer. Suppose a branch head sets the year's audit benchmarks in April, never shares them with a new credit officer, and then deducts twenty marks in March for missing them. Which of the six steps broke down, and which of the two broad appraisal purposes — judging or developing — is harmed when an officer is too scared of losing pay to admit a training need?
+N018 · Quick check before we open the methods drawer. Suppose a branch head sets the year's audit benchmarks in April, never shares them with a new credit officer, and then deducts twenty marks in March for missing them. Which of the six steps broke down? And which of the two broad appraisal purposes — judging or developing — is harmed when an officer is too scared of losing pay to admit a training need?
 
 > 1 C: Check 1 "1) Which step broke down? · 2) Which purpose is harmed?" · H: 7 s
 
@@ -144,7 +144,7 @@ N027 · In Forced Choice, Suhas does not sort people into bell-curve buckets. In
 
 > 1 N: "Forced Choice: pick from pre-written phrase sets; HR holds the scoring key" [F1] [F2]
 
-N028 · Lock that split with one line: Forced Choice hides the key; Forced Distribution caps the buckets.
+N028 · Keep that split in one line: Forced Choice hides the key; Forced Distribution caps the buckets.
 
 > 1 C: hook card 2 "Forced Choice hides the key; Forced Distribution caps the buckets"
 
@@ -180,9 +180,9 @@ N036 · How many forms is that? It matters, because past candidates were asked e
 
 > 1 B: exam alert "Past no-option question: How many traditional appraisal methods?"
 
-N037 · Books count differently. One university syllabus lists seven traditional methods; another splits Grading and Man-to-Man comparison out and counts nine; and the Indian banking course text counts Essay and Confidential Report as one, and so reaches eight — Ranking, Paired Comparison, Grading or Forced Distribution, Forced Choice, Checklist, Graphic Rating Scale, Critical Incident, and Essay or Confidential Report.
+N037 · Books count differently. One university syllabus lists seven traditional methods, and another splits Grading and Man-to-Man comparison out to count nine. Including Forced Choice, we just met nine names, and the Indian banking course text merges Essay and Confidential Report into one, which brings the total to eight past focused single boss methods.
 
-> 1 N: "Textbooks vary (IGNOU: 7 · some texts: 9 · CAIIB course text count: 8)" [F1] [F2]
+> 1 N: "Textbooks vary (IGNOU: 7 · some texts: 9 · CAIIB course text: 8) — Ranking · Paired Comparison · Grading / Forced Distribution · Forced Choice · Checklist · Graphic Rating Scale · Critical Incident · Essay / Confidential Report" [F1] [F2]
 
 N038 · So here is your practical rule for the exam hall. If a question with no options asks for the number of traditional methods, enter eight: that is the answer past candidates report. And if an option question asks you to spot a traditional method among modern ones, look for the past-focused, single-boss tools we just walked through.
 
@@ -278,7 +278,7 @@ N060 · Two-part check on modern methods. First: who provides feedback in a Thre
 
 > 1 C: Check 3 "1) Who rates in 360° besides the boss? · 2) Who introduced MBO (1954) & what makes it different?" · H: 8 s
 
-N061 · First, Three-Sixty-Degree Appraisal collects feedback from peers, subordinates, self-assessment, and often customers alongside the superior. Second, Peter Drucker introduced Management by Objectives in nineteen fifty-four, and its defining feature is collaborative, participative goal setting paired with self-control and periodic coaching reviews.
+N061 · First, Three-Sixty-Degree Appraisal collects feedback from all around the officer: the boss and the peers, the subordinates, the officer himself, and often customers too. Second, Management by Objectives, which Peter Drucker introduced in nineteen fifty-four. Its defining feature is that goals are set together, by boss and officer. Self-control and regular coaching reviews go with it.
 
 > 1 N: "Answers: 1) Peers, subordinates, self (+ customers) · 2) Peter Drucker (1954); joint goal setting & periodic review" [F1] [F2] [F6]
 
@@ -296,7 +296,7 @@ N064 · Suhas just committed two classic errors at once. First, letting one brig
 
 > 1 M: Lens 1 "Halo Effect (Thorndike, 1920): 1 positive trait inflates ALL ratings" [F3] [F7]
 
-N065 · Second, giving heavy weight to the last week of March while forgetting eleven ordinary months is the Recency Error. When staff notice a boss suffers from recency bias, they coast through the year and put on a frantic burst of activity right before appraisal season. Its mirror opposite — letting an early first impression lock in the year-end score — is the Primacy Effect.
+N065 · Second, giving heavy weight to the last week of March while forgetting eleven ordinary months is the Recency Error. When staff notice a boss suffers from recency bias, they coast through the year and put on a frantic burst of activity right before appraisal season. Its mirror opposite — letting an early first impression fix the year-end score — is the Primacy Effect.
 
 > 1 M: Lens 2 "Recency Error: over-weighting final weeks (opposite = Primacy / first impression)" [F2] [F7]
 
@@ -372,7 +372,7 @@ N082 · Second, he stays descriptive rather than evaluative — citing specific 
 
 N083 · One more. A branch manager says, I do not need to talk to my staff during the year because we already hold a thorough annual appraisal every March. Why is that manager confusing Performance Appraisal with Performance Management?
 
-> 1 C: Check 5 "Annual March form only vs year-round coaching = ?" · H: 5 s
+> 1 C: Check 5 "Annual March form only vs year-round coaching = ?" · H: 7 s
 
 N084 · Because Performance Appraisal is only one periodic snapshot inside Performance Management. True Performance Management is continuous — combining goal alignment, ongoing coaching, timely feedback, and development throughout the year so the annual review holds no surprises.
 
@@ -396,7 +396,7 @@ N088 · Question one: which specific rater error did Venu commit when he marked 
 
 > 1 C: "Case Q1: Marking Anoop down right after Shobha = which rater error?" · H: 5 s
 
-N089 · Contrast Error — judging Anoop against the colleague rated right before him instead of against fixed performance standards. The near miss is Horns Effect, which would require one specific negative trait in Anoop himself dragging down his own scores; here the distortion came from comparing him with Shobha.
+N089 · Contrast Error — judging Anoop against the colleague rated right before him instead of against fixed performance standards. Do not pick Horns Effect by mistake, because that needs one negative trait in Anoop himself dragging down his scores, whereas here the distortion came from comparing him with Shobha.
 
 > 1 N: "Case A1: Contrast Error (near miss: Horns = own negative trait, not peer comparison)" [F7]
 
@@ -410,7 +410,7 @@ N091 · Behaviourally Anchored Rating Scales, or BARS, developed by Patricia Smi
 
 N092 · Question three: Eapen suggests Seven-Twenty-Degree Appraisal for senior branch heads, and Venu objects, saying, we do not have twice as many raters to survey. How should Eapen correct Venu?
 
-> 1 C: "Case Q3: How does 720° differ from 360°?" · H: 5 s
+> 1 C: "Case Q3: How does 720° differ from 360°?" · H: 8 s
 
 N093 · Seven-Twenty-Degree Appraisal does not mean doubling the number of raters in one round. It means conducting a three-sixty-degree appraisal twice — an initial round to evaluate performance and set targets, followed months later by a second round to review progress and provide feedback and guidance. The trap is treating seven-twenty as a larger one-shot survey.
 
@@ -484,9 +484,11 @@ N109 · Here is one small habit to try at your own desk before the next review s
 
 > 1 C: Closing recall "6 Steps (Set-Share-Measure-Compare-Talk-Act) · 6 Errors (Halo, Horns, Recency, Central Tendency, Leniency/Strictness, Contrast)" · H: 8 s
 
-N110 · Set, Share, Measure, Compare, Talk, Act. And the errors to watch: Halo, Horns, Recency, Central Tendency, Leniency or Strictness, and Contrast. Now Suhas's ratings in Vadodara are finally fair — yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap, or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
+N110 · Those six steps are Set, Share, Measure, Compare, Talk, and Act, and alongside them keep your six rater errors like Halo, Horns, and Contrast ready for the exam hall. Now Suhas's ratings in Vadodara are finally fair, yet a fair rating only starts the real work. When an appraisal uncovers a clear performance gap or spots an officer with hidden leadership potential, how do banks counsel staff and objectively test what they can handle next? That is our next class.
 
-> 1 S: bridge card to next class "Performance Counselling, Competency Mapping & Assessment Centres"
+> 1 C: "Set → Share → Measure → Compare → Talk → Act · Errors: Halo · Horns · Recency · Central Tendency · Leniency / Strictness · Contrast" · S: bridge card to next class "Performance Counselling, Competency Mapping & Assessment Centres"
+
+> 1 M: centre "Performance Appraisal Management" · "Purpose and Process: Judging = administrative pay, Developing = coaching; Set, Share, Measure, Compare, Talk, Act; Immediate fixes fire, basic fixes root cause" · "Traditional Appraisal Methods: Eight single-boss methods: Ranking, Paired n(n-1)/2; Forced Distribution buckets, Forced Choice key (trap); Graphic Scale 1-5, Checklist, Essay, Confidential; Critical Incident by John Flanagan 1954" · "Weighted KRA Score: Multiply each KRA score by percentage weight; Sum weighted scores for final KRA total" · "Modern Appraisal Methods: MBO Peter Drucker 1954: joint goals, self-control; BARS Smith-Kendall 1963: behaviourally anchored rating scales; 360-degree multi-rater, 720-degree runs two rounds (trap); Psychological tests potential, Likert-Flamholtz Human Asset" · "Six Rater Errors: Halo bright lifts, Horns dark drags; Recency weighs March, Primacy locks first impression; Central Tendency middle, Leniency vs Strictness; Contrast compares prior peer, Similar-to-Me, Spillover" · "Management and Review: Appraisal: annual exam, Management: whole year; Open non-directive, stay descriptive on observed behaviour; Never compare peers or link to pay"
 
 N111 · We leave Vadodara with cleaner sheets and sharper eyes — keep those six lenses handy, and I will meet you at the counselling table next time.
 

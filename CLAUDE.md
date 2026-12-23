@@ -146,9 +146,10 @@ Never a new loose doc.
   cards, balance, arrows and sums that build with the voice. No people, rooms, decoration or caption strip. Skill v3 section "Which look?"; reference
   `TA05_r1` in Drive `_gemini/stage_kit/reference/`; `"look": "room"` in `stage.json` is only the check mode's name. Any review of a cut asks first: does
   each picture make the concept clear? Do not add richness round by round. Module A videos stay as they are. AR, BR, CR, DR are in `ORDER.txt`. PLAYBOOK §7b point 13.
-- **ABM (CAIIB Paper 1, our second subject): all 93 class scripts LOCKED (2026-12-23)**: A 24, B 20, C 33, D 16, in `course/abm/<module>/<ID>/`; plans, facts, bank of 3,918 recalled questions
-  in `research/abm/` (`plans/*_status.md` win over the plans). Listening 8+ on every class. Private voice page (all 93): https://claude.ai/artifact/5LKfeuCjvswX8LRTmYaDPz. Next: owner records into Drive
-  `ABM/<ID>/voice/part_N.mp3`, then enhance → stage video (give ABM its own id prefix, e.g. `ABM_A01`, before the first build). Scripts stay in this repo (owner, 2026-12-23: "keep them no problem"); paid test questions still never.
+- **ABM (CAIIB Paper 1, our second subject): all 95 class scripts LOCKED (2026-12-23 night): ready to record.** A 24, B 20, C 35, D 16, in `course/abm/<module>/<ID>/`. Past-question check: 3,295 questions, zero misses (18 recalls were unreadable); a full
+  mind map in every class; every class heard by fresh listeners, and every class that first scored under 8 was heard again after its fixes (all 8 to 9). Research in `research/abm/` (`plans/*_status.md` win over the plans). Private voice page: https://claude.ai/artifact/5LKfeuCjvswX8LRTmYaDPz.
+  Next: owner records into Drive `ABM/<ID>/voice/part_N.mp3`, then enhance → stage video (id prefix `ABM_`, e.g. `ABM_A01`, before the first build). Year-end rule check first for any figure in `D_status.md`'s re-check list. Scripts stay in this repo; paid test questions never.
+  **Fresh-listener rule:** the writer's (or the same Gemini's) own score does not count: `tools/research/abm_listen_task.py <ID> rN "Title"`, fixes with `abm_oldnew.py` and `abm_pauses.py`, a second fresh listen for anything under 8 or much changed.
   **BFM: all 78 scripts LOCKED** (revision classes AR, BR, CR, DR included); 00 and A00–A22 voiced and built; to record: AR, then B, C, D (49 classes).
 - **ABFM and BRBL started (owner, 2026-12-23: "start remaining subjects too… but in hurry don't lose the quality as you did earlier for ABM").** `research/abfm/`, `research/brbl/` (25 units / 226 sub-topics; 63 / 443). Order of work: PLAYBOOK §4c,
   the eight steps: past questions complete BEFORE the plan, the plan lists every question a class must answer, then the script, then two fresh listens. Never write a script before its module's bank and fact sheet are closed.
@@ -472,6 +473,11 @@ a large bank; few questions repeat. So content is built in layers, each checked 
 9. **After launch**: after every exam cycle, check what learners recall against the ledger; keep an errata list.
    (No human beta group is available, owner 2026-11-20, so layers 7 and 8 carry that weight.)
 10. RBI changes up to the cut-off: taught in their lesson and collected in U01.
+
+11. **No script locks before its past-question check (owner, 2026-12-23: "how you accepted without checking?").** Right facts and a good listening score are not enough: `tools/research/abm_depth_task.py <module>` sends every
+    recalled question, syllabus point, today's question forms, learning steps and a mind map to Gemini against the spoken words; Claude verifies and fills every gap; each class has a mind map. ABM and BFM: done 2026-12-23, zero misses.
+    **Pass mark (owner, 2026-12-23: "we should not miss a single question asked in previous questions… able to answer every question after watching our classes"): zero misses, both subjects.** After the fixes every bank
+    question is checked again against the final spoken words; each must be COVERED with a quote (a changed rule: today's rule plus the old figure as a trap; a bare topic name: taught well enough for a case). Report the count honestly. A public BFM video cannot be changed: its gap goes into a later class, the revision class or an extra class.
 
 ## Teaching method (owner, 2026-11-21: "injecting the concept into the brain is important… students should satisfy")
 Every script follows `research/pedagogy/teaching_method.md` (deep research on learning science, video evidence and master

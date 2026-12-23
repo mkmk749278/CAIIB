@@ -1,6 +1,6 @@
 # A20 · "Four Forces in One Ledger: Time Series Components and Trend" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A20_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 8.5
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A20_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 8.5
 - Syllabus: A7.3. Facts with opened sources: `gemini_ABM_SCRIPT_A20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Mahi Bank, Udaipur: Vikram, Shraddha, Narendar.
@@ -44,11 +44,11 @@ N008 · Let us name our terms and letters aloud first, so every symbol is plain 
 
 > 1 B: "Time Series: observations recorded at successive regular intervals of time · Y = actual value · X = coded time"
 
-N009 · A time series is simply a sequence of observations recorded at regular intervals of time — every day, every month, every quarter, or every year. We call the observed figure capital Y, and the four forces inside it TSCI: capital T for Secular Trend, capital S for Seasonal Variation, capital C for Cyclical Variation, and capital I for Irregular Variation.
+N009 · A time series is a sequence of observations recorded at regular time intervals such as monthly or quarterly. We call the observed figure capital Y, and the four forces inside it TSCI, standing for Trend, Seasonal, Cyclical and Irregular variation.
 
 > 1 G: Highlight T, S, C, I on board
 
-N010 · Force one is Secular Trend, capital T: the smooth, broad, long-term direction of the series — upward, downward, or steady — over many years, like Gomti Bank's steady multi-year deposit growth or the long-run rise in the Consumer Price Index, CPI.
+N010 · Force one is Secular Trend, written as capital T. It is the smooth long-term direction over many years — upward, downward or steady — like Gomti Bank's multi-year deposit growth or the long-run rise in the Consumer Price Index, CPI.
 
 > 1 N: "T · Secular Trend: smooth long-term upward or downward drift over many years"
 
@@ -64,7 +64,7 @@ N013 · Force three is Cyclical Variation, capital C: wave-like business swings 
 
 > 1 B: "C · Cyclical Variation (> 1 year): Prosperity → Recession → Depression → Recovery"
 
-N014 · Every business cycle moves through four classic phases: prosperity, recession, depression, and recovery. In past exams, whenever a question lists prosperity, recession, and depression, the answer is always cyclical variation — and the standard way to isolate it after removing trend and season is called the residual method, meaning what is left over.
+N014 · Every business cycle moves through four classic phases: prosperity, recession, depression, and recovery. When a past exam lists these phases, the answer is always cyclical variation. And the standard way to isolate it, after removing trend and season, is the residual method, meaning what is left over.
 
 > 1 N: "Cyclical measurement: Residual Method (remove T and S to leave C × I, then smooth I)"
 
@@ -164,7 +164,7 @@ N037 · When the window length is an odd number — like three years or five yea
 
 > 1 N: "Odd period k (3, 5): MA sits cleanly on the middle period"
 
-N038 · Watch a three-year moving average on Dheeraj's exact same five-year deposit numbers: two hundred ten, two hundred thirty-five, two hundred fifty, two hundred seventy-five, and three hundred five.
+N038 · Watch a three-year moving average on Dheeraj's same five-year deposit table on the board, starting at two hundred ten and rising to three hundred five.
 
 > 1 B: "3-Yr MA on [210, 235, 250, 275, 305]:"
 
@@ -254,7 +254,7 @@ N059 · But if we code the middle of the time periods as zero so that the sum of
 
 > 1 B: "When ΣX = 0: a = ΣY ÷ n | b = ΣXY ÷ ΣX²"
 
-N060 · But there is a condition: those two shortcut formulas work only when the coded X values add up to zero. If you code years as one, two, three, four, five, their sum is fifteen, not zero, and the shortcuts give a wrong answer.
+N060 · There is one condition: those two shortcut formulas work only when the coded X values add up to zero. If you code five years as one through five, their sum is fifteen, not zero, so the shortcuts give a wrong answer.
 
 > 1 G: "Trap alert: Check ΣX = 0 BEFORE using a = ΣY ÷ n and b = ΣXY ÷ ΣX²!"
 
@@ -294,7 +294,7 @@ N069 · If you have four years — Years one, two, three, four — the centre fa
 
 > 1 N: "Even n = 4: origin between Yr 2 & Yr 3 · 1 unit of X = HALF a year"
 
-N070 · So Year one gets minus three, Year two gets minus one, Year three gets plus one, and Year four gets plus three. Notice two vital things: first, minus three minus one plus one plus three still sums cleanly to zero; second, every consecutive year jumps by two units of X, so Year five will be plus five, not plus four.
+N070 · So the four years take the odd steps minus three, minus one, plus one and plus three. Notice two things: they still sum cleanly to zero, and every consecutive year jumps by two units of X, so Year five will be plus five and not plus four.
 
 > 1 G: "Each full year = +2 steps in X (Yr 4 is +3 ⇒ Yr 5 is +5!)"
 
@@ -318,7 +318,7 @@ N075 · Press thirty-two divided by twenty equals one point six zero crore per h
 
 > 1 B: "Forecast Yr 5 (X = +5): 1.60 [×] 5 [=] 8 [+] 15 [=] ₹23.00 cr"
 
-N076 · Your turn — hit pause if you need a little extra time on your calculator. Kalpana's digital transactions in lakh over four years are twenty, twenty-four, thirty, and thirty-four. Using X equal to minus three, minus one, plus one, plus three, find a, find b, and forecast Year five at X equal to plus five.
+N076 · Your turn — pause the video if you need extra time on your calculator. Look at Kalpana's four-year digital transactions in lakh on the board: twenty, twenty-four, thirty, and thirty-four, with the even-year X codes beside them. Find a and b, then forecast Year five at X equal to plus five.
 
 > 1 B: "Your turn (Even n = 4): Y = [20, 24, 30, 34] · X = [−3, −1, +1, +3] · Find a, b, and Yr 5 (X = +5)" · H: 25 s
 
@@ -334,7 +334,7 @@ N079 · Finally, Year five sits at X equal to plus five: press two point four ze
 
 > 1 B: "Forecast Yr 5 (X = +5): 2.40 [×] 5 [=] 12 [+] 27 [=] 39 lakh" · G: Highlight 39 lakh
 
-N080 · Before our case study, keep two quick extra rules in your pocket — both have appeared as crisp one-mark questions in past exams.
+N080 · Before our case study, keep two quick extra topics in your pocket, the second-degree parabola and trend percentages, both of which have appeared in past exams.
 
 > 1 C: "Curved (Parabolic) Trend: Y_c = a + bX + cX² · When ΣX = 0 & ΣX³ = 0, middle slope is still b = ΣXY ÷ ΣX²"
 
@@ -345,6 +345,55 @@ N081 · First, when growth curves upward or bends instead of moving in a straigh
 N082 · Second, Percentage of Trend equals actual Y divided by trend value Y-c times one hundred — for instance, if actual deposits are two hundred fifty crore against a trend of two hundred crore, two hundred fifty divided by two hundred times one hundred gives one hundred twenty-five per cent, showing actual business stands twenty-five per cent above trend.
 
 > 1 G: Highlight both pocket cards briefly
+
+N082p · Take care, a similar name means another sum. A trend percentage against a base year has no trend line in it. Sales were two hundred crore in the base year, and now they are two hundred fifty. Fifty divided by two hundred, times one hundred: a rise of twenty-five per cent.
+
+> 1 B: "Trend % against a base year = (current − base) ÷ base × 100 = (250 − 200) ÷ 200 × 100 = 25 %"
+
+N082a · Returning to Percentage of Trend, there is one close cousin called the relative cyclical residual: take actual minus trend, divide by the trend, and multiply by one hundred.
+
+
+> 1 C: "Relative cyclical residual = (Actual − Trend) ÷ Trend × 100"
+
+N082b · Another branch has two hundred twenty-five crore, against a trend of two hundred fifty. What is its percentage of trend, and what is its relative cyclical residual?
+
+
+> 1 C: "Actual 225 · Trend 250 · % of trend = ? · residual = ?" · H: 12 s
+
+N082c · Ninety per cent of trend. And the residual is minus ten per cent, because the branch is ten per cent below its trend. The two always differ by one hundred.
+
+
+> 1 B: "225 ÷ 250 = 90 % · 90 − 100 = −10 %"
+
+N082d · These two figures also show you an outlier, a figure that lies far away from all the others. If most years are within five per cent of trend, and one year is forty per cent above, look at that year first.
+
+
+> 1 S: small bars near a line, one bar far above, circled "outlier"
+
+N082e · Now come back to the second-degree parabola for a moment. Its middle number, b, was easy. To find a and c, there are two equations. The sum of Y is n times a, plus c times the sum of X squared. And the sum of X squared Y is a times the sum of X squared, plus c times the sum of X to the power four. Both stay on the card.
+
+
+> 1 C: "ΣY = n·a + c·ΣX² · ΣX²Y = a·ΣX² + c·ΣX⁴"
+
+N082f · Five years: ten, thirteen, eighteen, twenty-five, thirty-four. The sum of Y is one hundred. The sum of X squared times Y is two hundred fourteen. X squared adds to ten, and X to the power four adds to thirty-four.
+
+
+> 1 B: table "X: −2 −1 0 1 2 · Y: 10 13 18 25 34 · ΣY 100 · ΣX²Y 214 · ΣX² 10 · ΣX⁴ 34"
+
+N082g · So one hundred is five a plus ten c. And two hundred fourteen is ten a plus thirty-four c. Double the first one and take it away from the second. What is left?
+
+
+> 1 C: "100 = 5a + 10c · 214 = 10a + 34c · c = ? · a = ?" · H: 15 s
+
+N082h · Fourteen is fourteen c. So c is one. Put it back in the first equation: five a is ninety, and a is eighteen.
+
+
+> 1 B: "214 − 200 = 14 · 34c − 20c = 14c · c = 1 · a = (100 − 10) ÷ 5 = 18"
+
+N082i · And look at the table. Eighteen is exactly the middle year, where X is zero.
+
+
+> 1 G: circle Y = 18 at X = 0
 
 ## Summary Board Before the Case Study
 
@@ -392,7 +441,7 @@ N092 · Positive side is three hundred sixty-four, minus two hundred fifty-two g
 
 N093 · Question three: using Udaipur's trend equation, forecast the gold-loan book for Year seven.
 
-> 1 B: "Case Q3: Forecast Year 7 using Y_c = 102 + 11.20X (origin Yr 3)" · H: 7 s
+> 1 B: "Case Q3: Forecast Year 7 using Y_c = 102 + 11.20X (origin Yr 3)" · H: 12 s
 
 N094 · Year seven is four years past Year three, so X equals plus four. Press eleven point two zero times four equals forty-four point eight zero, then plus one hundred two equals one hundred forty-six point eight zero crore rupees.
 
@@ -400,7 +449,7 @@ N094 · Year seven is four years past Year three, so X equals plus four. Press e
 
 N095 · Now Question four: Shraddha calculates the three-year moving average for Year three — and Narendar remarks that taking a moving average eliminates the secular trend along with seasonal noise. First compute the Year three moving average, and second say whether Narendar is right.
 
-> 1 B: "Case Q4: (a) Find 3-Yr MA for Yr 3 · (b) Does MA eliminate secular trend? Is Narendar right?" · H: 10 s
+> 1 B: "Case Q4: (a) Find 3-Yr MA for Yr 3 · (b) Does MA eliminate secular trend? Is Narendar right?" · H: 15 s
 
 N096 · Part a: average Years two, three, and four — press ninety-two plus one hundred plus one hundred twelve equals three hundred four, divided by three equals one hundred one point three three crore rupees.
 
@@ -412,7 +461,7 @@ N097 · Part b — watch out for a near miss here: moving averages smooth out se
 
 N098 · Now Question five — the closing twist at Udaipur. In Year five, actual gold loans were one hundred twenty-six crore against a least-squares trend value of one hundred twenty-four point four zero crore — check it: one hundred two plus eleven point two zero times two. First find the Percentage of Trend for Year five; second, if wedding demand lifts gold loans every autumn quarter inside the year, which time-series component is that?
 
-> 1 B: "Case Q5: (a) % of Trend for Yr 5 (Actual 126, Trend 124.40) · (b) Recurring autumn wedding surge = which component?" · H: 10 s
+> 1 B: "Case Q5: (a) % of Trend for Yr 5 (Actual 126, Trend 124.40) · (b) Recurring autumn wedding surge = which component?" · H: 15 s
 
 N099 · Part a: press one hundred twenty-six divided by one hundred twenty-four point four zero equals one point zero one two eight six, times one hundred equals one hundred one point two nine per cent — actual gold loans sat about one point three per cent above trend.
 
@@ -439,6 +488,8 @@ N103 · Three: shortcuts work only when X sums to zero. Four: even years step by
 N104 · Back in Lucknow, Alka now has a clean separation of all four forces inside Gomti Bank's deposit chart: the long-term secular climb measured by least squares, the recurring festival peaks, the multi-year business cycle, and that one-off flood dip.
 
 > 1 S: Alka, Dheeraj, and Farooq file the decomposed 5-year Lucknow deposit report for Kalpana
+
+> 1 M: centre "Time Series Analysis" · "Four Components TSCI: Secular Trend T long-term direction; Seasonal S repeats inside one year; Cyclical C past one year, four phases; Irregular I one-off shocks, residual isolates C" · "Decomposition Models: Additive Y = T+S+C+I; Multiplicative Y = T×S×C×I; Multiplicative default in banking; Quarterly indices sum 400, monthly 1200" · "Freehand and Semi-Averages: Freehand curve quick but subjective; Semi-averages split series into two halves; Odd years discard middle year completely; Annual rise = gap / midpoint difference" · "Moving Averages: Smooths seasonal, cyclical, irregular noise; Never eliminates secular trend (trap); Odd period sits on middle year; Even period centres in two-period pairs" · "Least Squares Trend: Yc = a+bX minimises squared gaps; Shortcuts require sum of X=0 (trap); a = sum(Y)/n, b = sum(XY)/sum(X²); Even years step by twos: -3,-1,+1,+3" · "Parabola and Trend Share: Curved trend uses second-degree parabola; Centred parabola keeps b = sum(XY)/sum(X²); Percentage of Trend = (Y/Yc)×100"
 
 N105 · Here is your one-line homework to bring into next class — write it cleanly at the foot of your page.
 

@@ -1,6 +1,6 @@
 # B07 · "Diversity at Work, and a Safe Workplace: Who and Where" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c2.1 LOCKED (22 Dec 2026)** · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B06 → B07 → B07b → B08.
 
@@ -111,13 +111,13 @@ N026 · Keep one caution in mind. If a bank runs any of these as a one-day forma
 > 1 N: "Limit: isolated initiatives fail unless linked to appraisal, pay & promotion systems" [F3]
 
 N027 · Let us check these ideas with three fresh officers. Tarun is twenty-five and loves automated spreadsheets; Gopal is fifty-six and prefers paper vouchers. Which two diversity layers are showing?
-> 1 N: "Check 1A: age (25 vs 56) and work attitude → which two diversity layers?" · H: 5 s
+> 1 N: "Check 1A: age (25 vs 56) and work attitude → which two diversity layers?" · H: 7 s
 
 N028 · Age is surface-level diversity because anyone sees it immediately. Their work attitude is deep-level diversity because you only learn it by working side by side.
 > 1 N: "Check 1A: Age = Surface-level ✓ · Work attitude = Deep-level ✓" [F1]
 
 N029 · Next, Rekha is a top-rated Scale Three officer. The promotion panel skips her for regional head on an unspoken belief that women rarely relocate. Name both concepts at work.
-> 1 N: "Check 1B: unspoken belief about women + blocked senior role → name both concepts" · H: 5 s
+> 1 N: "Check 1B: unspoken belief about women + blocked senior role → name both concepts" · H: 7 s
 
 N030 · The sweeping assumption about all women is stereotyping, and the invisible barrier blocking her from the senior chair is the glass ceiling.
 > 1 N: "Check 1B: Stereotyping + Glass Ceiling ✓" [F2]
@@ -169,7 +169,7 @@ N044 · It also covers showing pornography, or any other unwelcome physical, ver
 N045 · It also covers pressure tied to such conduct, like promising her special favour in her job, or threatening harm to her present or future career.
 > 1 N: "s. 3(2) quid pro quo: promise of preferential treatment · threat to employment status" [F6]
 
-N046 · They also include interfering with her work to create an intimidating or hostile environment, or humiliating treatment likely to affect her health or safety.
+N046 · And it covers interfering with her work to create an intimidating or hostile environment, or humiliating treatment likely to affect her health or safety.
 > 1 N: "s. 3(2) hostile environment: work interference · intimidating/hostile environment · humiliating treatment" [F6]
 
 N046a · Which section puts that protection into law? Section three. It says plainly that no woman shall be subjected to sexual harassment at any workplace. Past papers have asked for that section number.
@@ -190,7 +190,7 @@ N050 · Now comes Kavya's big question: where does her file go? Should she just 
 N051 · An informal chat alone is not enough. The Act has two committees, and one number decides between them: ten workers.
 > 1 N: "Two-tier system: read s. 4 (IC) and s. 6 (LC) together" [F7]
 
-N052 · At any workplace with ten or more workers, the employer must set up an Internal Committee by a written order. If offices sit at different places, it is one at every office or administrative unit. That is section four.
+N052 · At any workplace with ten or more workers, the employer must set up an Internal Committee by a written order. If a bank has offices at different places, it must set up an Internal Committee at every office or administrative unit. That rule sits in section four.
 > 1 G: left gate "Internal Committee (s. 4): written order at each office/unit (≥10 workers)" [F7]
 
 N053 · What if a small rural branch has fewer than ten workers, so no Internal Committee exists? Is that branch exempt from the law? Think for a moment.
@@ -232,7 +232,7 @@ N064 · Now look quickly at the Local Committee under section six. The State Gov
 N065 · The District Officer appoints a Nodal Officer in every block, taluka, or ward to receive complaints and forward them to the Local Committee within seven days.
 > 1 N: "Nodal Officer (s. 6(2)): block/taluka/tehsil/ward · forwards complaints to LC within 7 days" [F7]
 
-N066 · Five members sit on the Local Committee. The Chairperson is a woman respected for her social work. With her sits a woman who works in that block or ward, and the district's social welfare officer. That makes three.
+N066 · Five members sit on the Local Committee. The Chairperson is a woman respected for her social work. With her sits a woman working in a block, taluka, or ward of that district, along with the district's social welfare officer. That makes three.
 > 1 N: "LC (s. 7): Chairperson (eminent woman) + 1 local woman + ex-officio District Social Welfare/WCD officer" [F7]
 
 N067 · Two more members come from women's organisations or know this subject well. At least one of the two is a woman. And here too, nobody serves for more than three years.
@@ -264,7 +264,7 @@ N074 · Chitra, a senior officer there, tells head office to simply hire more wo
 N075 · Meanwhile, Meghna, the management trainee, faces repeated unwelcome remarks from Branch Manager Sandeep inside a bank-hired cab returning from a borrower visit.
 > 1 N: "Meghna (trainee) · Sandeep (Branch Manager) · remarks inside bank-hired cab"
 
-N076 · Because the district headquarters is far away, Meghna hands her written complaint to the block Nodal Officer. Four crisp questions now.
+N076 · Because the district headquarters is far away, Meghna hands her written complaint to the block Nodal Officer. Four quick questions now.
 > 1 N: "Meghna files with block Nodal Officer"
 
 N077 · Question one. Which diversity approach is Chitra proposing, and why is it not enough on its own?
@@ -303,7 +303,7 @@ N087 · The ninth of December, two thousand thirteen. April twenty-second was Pr
 > 1 N: "Q1: 9 December 2013 ✓ (S.O. 3606(E))" [F4]
 
 N088 · Two. In one plain sentence, how is workplace inclusion different from workplace diversity?
-> 1 N: "Q2: Difference between diversity and inclusion?" · H: 5 s
+> 1 N: "Q2: Difference between diversity and inclusion?" · H: 7 s
 
 N089 · Diversity is having different people in the room; inclusion is making sure every person is accepted, heard, and treated fairly inside.
 > 1 N: "Q2: Diversity = in the room · Inclusion = accepted, heard, treated fairly ✓" [F1] [F2]
@@ -336,6 +336,7 @@ N097 · It protects any woman at a workplace, including trainees, contract staff
 
 N098 · Ten workers or more: the Internal Committee, at least half of it women. Fewer than ten, or a complaint against the employer himself: the Local Committee.
 > 1 M: "4. ≥10 → IC (s. 4, ≥50% women) · <10 or employer → LC (s. 6)"
+> 1 M: centre "Diversity and POSH Doors" · "Workplace Diversity Layers: Surface-level visible age, gender, physical traits; Deep-level attitudes, values, and thinking styles; Hidden private medical or family traits; Reduces groupthink, resolves conflict, aids customers" · "Inclusion and Barriers: Diversity is presence, Inclusion is fairness; Stereotyping pastes group belief on individual; Glass ceiling blocks women from top chairs; Fewer big desks and rigid hours" · "Three Management Approaches: Diversity enlargement hires to change headcount; Diversity sensitivity trains on bias, respect; Cultural audit diagnoses hidden system barriers; One-day formalities fail without system fixes" · "POSH Act Basics: Vishaka guidelines 13 August 1997; Presidential assent 22 April 2013; In force 9 December 2013 (trap); Section 3 prohibits harassment at workplace" · "Who and Where Covered: Any woman, employed, customer, or applicant; Regular, temporary, trainee, apprentice, contract, volunteer; Unwelcome sexual conduct, pressure, hostile environment; Extended workplace includes travel, employer transport" · "Internal Committee Sec 4: Required at ten or more workers; Four plus members, senior woman chairs; Two internal, one external NGO member; Half women, 3-year term, 2016 rename (trap)" · "Local Committee Sec 6: Under ten workers or against employer; District Officer appoints block Nodal Officer; Nodal Officer forwards within 7 days; Five members, social-work woman chairs, 3 years"
 
 N099 · And so Kavya's file has found the right door: Vasudha's Internal Committee.
 > 1 M: "5. Kavya's file → Vasudha's Internal Committee"

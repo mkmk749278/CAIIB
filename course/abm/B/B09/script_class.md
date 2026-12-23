@@ -1,6 +1,6 @@
 # B09 · "Who Is Supposed to Do This?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
 
 - Syllabus: B3.5: task, position, job and role; job analysis; Role Analysis Technique; Pareek's ten role stresses.
 
@@ -57,7 +57,7 @@ N012 · Let us test that right now with a quick check. Suppose Narmada Bank open
 N013 · That single seat for one person is a position. Only when you group all similar agricultural loan officer seats across branches do you call it a job.
 > 1 N: Answer reveal: Position (one seat, one person)
 
-N014 · Before we move ahead, one quick question from last class, from the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
+N014 · One quick link back to last class at the cash counter in Coimbatore. If the bank adds two more routine counter tasks at the same level to that officer's seat, is that job enlargement or job enrichment?
 > 1 N: Recall bridge to B08b: Enlargement vs Enrichment · H: 5 s
 
 N015 · Job enlargement — horizontal loading at the same level. Adding decision authority and deeper ownership would be vertical loading, or job enrichment.
@@ -138,7 +138,7 @@ N037 · In step two, Nandita writes on a board what she believes her prescribed 
 N038 · In step three, expectations go both ways. Nandita states what she needs from Smita, Ajay, and Prabhakar to succeed, and they state what they expect from her, hashing out overlaps until there is consensus.
 > 1 N: Step 3: Mutual expectations — what Nandita expects from them, and what they expect from her
 
-N039 · In step four, the agreed purpose, activities, and mutual expectations are written down as a crisp role profile that the whole team owns and uses.
+N039 · In step four, the agreed purpose, activities, and mutual expectations are written down as a clear role profile that the whole team owns and uses.
 > 1 N: Step 4: Written Role Profile — shared, living reference for the team
 
 N040 · Notice RAT's real payoff: instead of a top-down manual nobody reads, RAT clarifies expectations and obligations face to face, strengthening communication, collaboration, and team effectiveness.
@@ -342,6 +342,7 @@ N100 · She saw how job analysis splits into two papers — job description for 
 
 N101 · And whenever clarity broke down, she could name every pressure across Pareek's ten stresses: I don't know, they pull me two ways, too much or too little, and I am shrinking.
 > 1 N: Recap visual: Four stress groups
+> 1 M: centre "Job and Role Analysis" · "Four Basic Terms: Task = single unit of work; Position = tasks of one person; Job = group of similar positions; Role = expected behaviour in position" · "Job Analysis Outputs: Job Description = duties of job; Job Specification = skills of person; Salary/benefits sit outside JD and JS (trap)" · "Four Data Methods: Observation of employee at work; Interview with job holder or boss; Structured questionnaire across branches; Outside specialists or HR consultants" · "Role Set and RAT: Role Set = people linked to role; Dayal-Thomas 4-step Role Analysis Technique; Purpose, activities, mutual expectations, role profile" · "Pareek 10 Role Stresses: Clarity = Role Ambiguity; Conflict = REC, Inter-Role, Self-Role Distance (trap); Load = Overload, Resource, Personal Inadequacy; Growth = Erosion, Stagnation, Role Isolation"
 
 N102 · By Friday evening, Nandita, Prabhakar, Smita, Ajay, and Tejas sign a one-page role profile, and the branch finally breathes easy.
 > 1 N: Closing bridge to B10: Job Evaluation & Compensation

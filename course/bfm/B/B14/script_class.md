@@ -43,11 +43,17 @@ N008b · Watch how the exam frames them: LCR sums often appear without options, 
 N009 · The thirty-day stress scenario blends bank-specific trouble and a market-wide freeze at the exact same time.
 > [S | 30-day stress scenario checklist | F2]
 
-N010 · It models five shocks hitting together: retail deposit runs, lost wholesale funding, rating-downgrade collateral calls, wider market haircuts, and sudden credit-line drawdowns.
-> [S | Scenario items: retail run-off, wholesale loss, downgrade collateral calls, undrawn facilities | F2]
+N010 · RBI lists seven shocks that hit together. Think of three groups. Money stops coming in: retail depositors run, unsecured lenders stay away, and so do some of the lenders who had security. Markets turn against the bank: its own rating falls by up to three notches, so it must hand over more collateral, and haircuts grow. And customers pull: they draw their unused credit lines, and the bank may even buy back its own debt, only to save its name.
+> 1 S: three boxes "Money stops: 1 retail run · 2 unsecured wholesale · 3 secured short-term" "Markets turn: 4 downgrade up to 3 notches · 5 bigger haircuts" "Customers pull: 6 unused credit lines · 7 debt buyback for reputation" [ALM25 para 104]
 
-N010a · The July twenty twenty-four sitting checked these five Basel stress shocks together in a multi-statement question where every shock applies at once.
+N010a · The July twenty twenty-four sitting checked these stress shocks together in a multi-statement question where every one of them applies at once.
 > 1 C: badge "Asked: Jul 2024 · all shocks together"
+
+N010b · One exam point inside that list: how far must the rating fall in this scenario?
+> 1 C: "Downgrade in the LCR scenario: up to ? notches" · H: 4 s
+
+N010c · Up to three notches.
+> 1 C: "up to 3 notches"
 
 N011 · Now look at the numerator: not every bond on a bank's balance sheet qualifies as High-Quality Liquid Assets, or HQLA.
 > [S | HQLA 5-feature badge: Unencumbered, Low risk, Easy valuation, Active market, Central-bank eligible | F3]
@@ -155,6 +161,18 @@ N030 · Here is the quick ratio trick: if Level two can be at most forty percent
 N031 · Actual Level two is three hundred and fifty plus one hundred, or four hundred and fifty crore. Deduct the fifty crore excess, leaving six hundred plus four hundred, or one thousand crore of adjusted HQLA.
 > [N | Calc Step 2: Actual L2 = ₹450 cr -> Excess ₹50 cr deducted -> HQLA = ₹1,000 cr | F8]
 
+N031a · The smaller cap works the same way. If Level two-B can be at most fifteen percent, then Level one and Level two-A must be at least eighty-five. So take Level one plus two-A, multiply by fifteen, divide by eighty-five.
+> 1 S: a bar split "85 % = Level 1 + 2A | 15 % = 2B" · 2 C: "2B allowed = (Level 1 + 2A) × 15 ÷ 85"
+
+N031b · Try it. After haircuts, Level one is one thousand five hundred crore, two-A is two hundred, and two-B is four hundred. How much of two-B counts, and what is the total HQLA?
+> 1 S: Given box "L1 1,500 · 2A 200 · 2B 400 (after haircuts)" · H: 12 s
+
+N031c · One thousand seven hundred times fifteen, divided by eighty-five, is three hundred. So one hundred crore of two-B is lost, and HQLA is one thousand five hundred plus two hundred plus three hundred, two thousand crore. Three hundred out of two thousand is exactly fifteen percent.
+> 1 S: "1,700 × 15 ÷ 85 = 300 · cut 100 · HQLA 2,000" · 2 C: "300 ÷ 2,000 = 15 % ✓" [ALM25 para 148]
+
+N031d · RBI writes one more test into the formula, fifteen over sixty of Level one alone. It bites only when two-A is so large that the forty percent cap is hit too.
+> 1 N: "Second test: 2B ≤ Level 1 × 15 ÷ 60, when the 40 % cap also binds" [ALM25 para 148]
+
 N032 · Quick check: combined across MSF and FALLCR, what percentage of NDTL can banks carve out of mandatory SLR into Level one?
 > [H | Pause 3s — Check Q: "What total % of NDTL is carved out of SLR via MSF plus FALLCR?" | F5] · H: 4 s
 
@@ -227,6 +245,9 @@ N047a · And if a large non-SBC corporate trust places one hundred crore of unse
 N047b · Forty percent, or forty crore, down from the old one hundred percent rate.
 > [N | Answer: 40% (₹40 cr) | F10]
 
+N047p · And money that a company must keep with the bank for its clearing, custody or cash management does not run so easily. These operational deposits take twenty-five percent, or only five percent if they are insured.
+> 1 C: "Operational deposits: 25 % · insured 5 %" [ALM25 para 170]
+
 N047j · Carry this chant for the denominator: April twenty twenty-six adds two point five for digital retail to seven point five and twelve point five, cuts non-financial entities from one hundred to forty, and caps inflows at seventy-five percent.
 > 1 N: "Carry this chant for the"
 
@@ -256,6 +277,9 @@ N055 · When a bank actually draws liquidity under FALLCR, the borrowing cost is
 
 N056 · And a bank may tap FALLCR only after exhausting every other eligible High-Quality Liquid Asset, including its two percent MSF carve-out.
 > [S | FALLCR Exhaustion Rule | F5]
+
+N056a · The bank must even declare to RBI that everything else is used up. And the bonds take the same haircuts as under MSF.
+> 1 C: "FALLCR: declaration that other HQLA is exhausted · MSF haircuts" [ALM25 para 141]
 
 N057 · Remember the seven point five crore threshold for Small Business Customers: deposits up to seven point five crore follow retail run-off rates, whereas larger non-financial entities take forty percent.
 > [S | Small Business Customer Threshold | F9–F10]
@@ -363,7 +387,7 @@ N062m · Question four, without options: up to what aggregate funding amount is 
 N062n · Seven point five crore rupees.
 > 1 N: "₹7.5 cr"
 
-N062o · Question five, mini-case, and Try it on the calculator; stop the video if you need longer. What is its LCR percentage?
+N062o · Question five is a small case. A bank holds three thousand two hundred crore of Level one assets, one thousand two hundred crore of Level two-A bonds, and four hundred crore of Level two-B bonds, all before haircuts. Its thirty-day net cash outflows are four thousand crore. What is its LCR? Take your calculator, and pause the video if you need longer.
 > 1 S: "Q5: L1 3,200 · 2A 1,200 · 2B 400 · outflows 4,000" · H: 18 s
 
 N062p · One hundred and ten point five percent. Level two-A after its fifteen percent haircut is one thousand two hundred times zero point eight five, or one thousand and twenty crore; Level two-B after its fifty percent haircut is two hundred crore. Adding three thousand two hundred gives four thousand four hundred and twenty crore of eligible HQLA, well within both caps. Dividing four thousand four hundred and twenty by four thousand times one hundred gives one hundred and ten point five percent.

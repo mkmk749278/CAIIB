@@ -1,6 +1,8 @@
 # Module D plans: status (2026-12-22)
 
-**All 16 Module D scripts locked on 23 Dec 2026** (listening 8 or more on every point). With A 24, B 20 and C 33, all 93 ABM scripts are ready to voice.
+**LOCKED 23 Dec 2026 (night): all 16 classes.** Past questions: zero misses. Mind map in each. Fresh listeners: every class 8 or more after its fixes. Notes below are history.
+
+**Reopened and closed the same day (23 Dec 2026); the gap list was `D_gaps_2026-12-23.md`.** Earlier the same day: **all 16 Module D scripts locked** (listening 8 or more on every point). With A 24, B 20 and C 33, all 93 ABM scripts are ready to voice.
 
 Plans: `../inbox/gemini_ABM_PLAN_D_r1.md` (D01–D08), `…_part2.md` (D09–D16 and the audit). **Accepted, with these corrections. This file wins.**
 All 40 sub-topics and all 230 fact rows are placed. The sums in D04, D07, D08, D11, D13 and D15 were recomputed and are right. Order stands, no split.
@@ -38,3 +40,4 @@ Four classes read against the plans; the D rows of its Part 2 belong to the plan
 - **For D13**: Companies Act s. 447 read on ca2013.com: ₹10 lakh or 1 % of turnover, whichever is lower; 6 months to 10 years; fine 1 to 3 times; public interest at least 3 years; smaller frauds up to 5 years or fine up to ₹50 lakh or both.
 - **D13 (23 Dec 2026)**: Companies Act s. 447 (ca2013.com, and two court judgments), BNS ss. 336, 338, 340 (text on advocatekhoj.com; s. 336 terms agree with NCRB's table), RBI 13641 paras 46, 59–61. A forged cheque is a valuable security: s. 338 (up to 10 years or life), so the 7-year example is a salary slip.
 - **D14 (23 Dec 2026)**: RBI (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 (Id 13643, 31 Jul 2026) replaced the IT Governance Master Direction of 2023: paras 27 (CISO), 151 (VA 6 months, PT 12 months), 182 (**cyber incident to RBI on DAKSH within six hours of detection**, CERT-In too), 193 (list of attacks). Customer side: RBI's BE(A)WARE booklet. Any lesson citing the 2023 direction: use this one.
+- **Second check (23 Dec 2026), D04–D16**: 445 rows. What was still thin is now spoken: SEBI regulation numbers, AS 15 / 22, list of sensitive positions, STR in 7 working days, audit-firm caps 4 / 8 / 8 and NBFC Form A, quarterly legal-audit note, virus / worm, CERT-In logs 180 days, old 21-day FMR, GM-rank officer, closure up to ₹1 crore, CVO clocks, Top Layer capital, unregistered small NBFC. Read by Claude in RBI / CERT-In text except: STR 7 days (PMLA rules), SEBI 30 / 33 numbers (common knowledge, 46 / 47 seen), CVO 1 / 3 months and QPR by the 10th (read by Gemini in the CVC Manual 2021), Scale III–IV (past-paper answer only): re-check at the freeze.

@@ -1,6 +1,6 @@
 # A09 · "What Are the Odds? Probability Rules, Conditional Probability, and Bayes' Theorem" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A09_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A09_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A6.1, A6.2. Facts with opened sources: `gemini_ABM_SCRIPT_A09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Shipra Bank, Gwalior: Mukesh, Vandana, Tarun.
@@ -14,7 +14,7 @@ N001 · At Gomti Bank's Lucknow branch, Credit Officer Dheeraj closes the skewne
 
 > 1 S: title card "What Are the Odds?" · subtitle "CAIIB Advanced Bank Management · Module A · May / June 2027"
 
-N002 · Before filing it away, he checks the homework sum from last time: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that is three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
+N002 · Before filing it away, he checks the kurtosis homework sum from last time: twenty-five times twenty-five is six hundred twenty-five, and one thousand eight hundred seventy-five divided by that is three. Exactly three, so the excess is zero: mesokurtic, the normal shape.
 
 > 1 N: "Last class check: σ = 2 → σ⁴ = 16 · β₂ = 64 ÷ 16 = 4 (> 3, leptokurtic)"
 
@@ -44,7 +44,7 @@ N008 · Notice the three building blocks already sitting in that tray. Picking o
 
 > 1 C: "Experiment = action · Sample space (S) = all outcomes · Event (E) = target outcomes"
 
-N009 · Because every folder has the exact same chance of being picked and no folder can be two loan types at once, we use classical probability: divide the number of favorable outcomes by the total number of equally likely outcomes.
+N009 · Because every folder has the same chance of being picked and no folder can be two loan types at once, we use classical probability: divide the number of favorable outcomes by the total number of equally likely outcomes.
 
 > 1 C: "Classical Probability: P(E) = Favorable outcomes ÷ Total equally likely outcomes"
 
@@ -64,11 +64,16 @@ N013 · What if you cannot list equally likely outcomes ahead of time — say, y
 
 > 1 C: "Empirical / Relative Frequency: Observed count ÷ Total trials (from stable past data)"
 
+N013a · And when there is no count and no record at all, say, the chance that a brand-new scheme works in its first year, an experienced officer gives his own estimate. That is subjective probability. So three kinds: classical, empirical and subjective.
+
+
+> 1 C: "Three kinds: classical (equal chances) · empirical (past records) · subjective (expert's judgement)"
+
 N014 · In exams, classical probability often shows up with a standard deck of fifty-two playing cards. There are four aces in the deck, so the chance of drawing an ace on one pick is four divided by fifty-two, which simplifies to one over thirteen, or about zero point zero seven six nine.
 
 > 1 B: "Single Ace: 4 ÷ 52 = 1/13 ≈ 0.0769"
 
-N015 · Now try a classic dice problem that has come up in past exams. Two fair six-sided dice are thrown together, giving thirty-six equally likely pairs. What is the probability that the sum of the two numbers is a prime number? Count the pairs that add to two, three, five, seven, or eleven, divide by thirty-six, and reduce the fraction. Stop the video if you need longer.
+N015 · Now try a classic dice problem from past exams. Two fair six-sided dice are thrown together, giving thirty-six equally likely pairs. What is the probability that the sum of the two numbers is a prime number? Count the pairs that add to two, three, five, seven or eleven; then divide by thirty-six and reduce the fraction. Stop the video if you need longer.
 
 > 1 C: "Two dice (36 pairs) · Prime sums: 2, 3, 5, 7, 11 · Find P(prime sum)" · H: 15 s
 
@@ -110,7 +115,7 @@ N024 · Farooq jumps in quickly: "Thirty plus twenty is fifty, so half the files
 
 > 1 N: "Farooq's trap: 30 + 20 = 50 (counts the 10 shared files twice!)"
 
-N025 · Look closely at those ten files that have both late KYC and missing income proof. Farooq counted them once inside the thirty, and counted the exact same ten files a second time inside the twenty.
+N025 · Look closely at those ten files that have both late KYC and missing income proof. Farooq counted them once inside the thirty, and counted those same ten files a second time inside the twenty.
 
 > 1 G: Venn diagram · Two overlapping circles · Center overlap = 10 glowing
 
@@ -152,7 +157,7 @@ N034 · On your basic calculator, press zero point nine zero, times, zero point 
 
 > 1 B: "0.90 × 0.80 = 0.72 (72%)"
 
-N035 · The exact same rule solves a classic dice question: throw two fair dice, what is the chance of getting a three on both? The first die does not influence the second, so multiply one-sixth times one-sixth to get one over thirty-six.
+N035 · The same rule solves a classic dice question: throw two fair dice, what is the chance of getting a three on both? The first die does not influence the second, so multiply one-sixth times one-sixth to get one over thirty-six.
 
 > 1 B: "Both dice show 3: (1/6) × (1/6) = 1/36"
 
@@ -182,7 +187,7 @@ N041 · Keep that second memory hook handy: No replacement shrinks the pot on ev
 
 N042 · Now try a past-exam card sum yourself. Two cards are drawn one after another without replacement from a standard deck of fifty-two cards. Remember there are four aces in the deck. What is the probability that both cards are aces?
 
-> 1 C: "52 cards · 4 aces · Draw 2 without replacement · Find P(both aces)" · H: 10 s
+> 1 C: "52 cards · 4 aces · Draw 2 without replacement · Find P(both aces)" · H: 15 s
 
 N043 · Check your key presses. First ace: four over fifty-two. Second ace without replacement: three over fifty-one. Multiply the tops: four times three equals twelve. Multiply the bottoms: fifty-two times fifty-one equals two thousand six hundred and fifty-two. Divide twelve by two thousand six hundred and fifty-two: zero point zero zero four five, which simplifies to one over two hundred and twenty-one.
 
@@ -196,11 +201,11 @@ N045 · Before we move on from the multiplication rule, let us defuse one notori
 
 > 1 C: "Trap Alert: Mutually Exclusive ≠ Independent"
 
-N046 · Picture a single loan account at Lucknow. It cannot be classified as Standard and Loss at the exact same moment — those two classifications are mutually exclusive.
+N046 · Picture a single loan account at Lucknow. It cannot be classified as Standard and Loss at the same moment — those two classifications are mutually exclusive.
 
 > 1 N: "Same loan: Standard vs. Loss → Cannot happen together (Mutually Exclusive)"
 
-N047 · Now ask yourself: if I tell you that a loan is already classified as Standard, what just happened to the probability that it is a Loss asset? It dropped straight to zero! Knowing one happened completely changed the probability of the other.
+N047 · Now ask yourself: if I tell you that a loan is already classified as Standard, what just happened to the probability that it is a Loss asset? It dropped straight to zero. Knowing one happened completely changed the probability of the other.
 
 > 1 G: "If P(A) > 0 and P(B) > 0 and mutually exclusive → P(B | A) = 0 ≠ P(B) → DEPENDENT!"
 
@@ -264,11 +269,19 @@ N061 · Because we are given that the borrower is self-employed, our universe sh
 
 > 1 G: Self-Employed row highlighted · 18 overdue out of 80 total
 
-N062 · Press eighteen, divided by, eighty, equals zero point two two five, or twenty-two point five per cent. Notice how much higher that is than the fifteen per cent branch average!
+N062 · Press eighteen, divided by, eighty, equals zero point two two five, or twenty-two point five per cent. Notice how much higher that is than the fifteen per cent branch average.
 
 > 1 B: "P(Overdue | Self-Employed) = 18 ÷ 80 = 0.225 (22.5%)"
 
-N063 · Now watch the reverse question, and do not flip the given! The table is still on the board. Out of the thirty overdue loans in total, twelve are salaried and eighteen are self-employed. Given that a loan is already overdue, what is the probability it belongs to a salaried borrower?
+N062a · As a formula it is short. Both together, divided by the condition. Eighteen by two hundred, divided by eighty by two hundred.
+
+> 1 B: "P(B|A) = P(A and B) ÷ P(A) = 0.09 ÷ 0.40 = 0.225"
+
+N062b · Turn that formula round, and you get the multiplication rule for dependent events: the chance of A times the chance of B given A. Here eighty over two hundred is zero point four, and zero point four times zero point two two five gives zero point zero nine, which is eighteen over two hundred, the chance of being both self-employed and overdue.
+
+> 1 B: "P(A and B) = P(A) × P(B|A) = 0.40 × 0.225 = 0.09"
+
+N063 · Now watch the reverse question, and do not flip the given. The table is still on the board. Out of the thirty overdue loans in total, twelve are salaried and eighteen are self-employed. Given that a loan is already overdue, what is the probability it belongs to a salaried borrower?
 
 > 1 C: "Board table: 30 Overdue total (12 Salaried, 18 Self-Employed) · Find P(Salaried | Overdue)" · H: 10 s
 
@@ -314,7 +327,7 @@ N073 · Now put all the bad loans into one basket. Total NPAs across Lucknow equ
 
 > 1 B: "Total NPAs = 12 + 20 = 32"
 
-N074 · Out of those thirty-two bad loans, twenty came from Direct Selling Agents. Press twenty, divided by, thirty-two, equals zero point six two five — sixty-two point five percent!
+N074 · Out of those thirty-two bad loans, twenty came from Direct Selling Agents. Press twenty, divided by, thirty-two, equals zero point six two five — sixty-two point five per cent.
 
 > 1 B: "P(DSA | NPA) = 20 ÷ 32 = 0.625 (62.5%)"
 
@@ -322,7 +335,12 @@ N075 · Look at what just happened, and not one Greek letter in it. You just app
 
 > 1 C: "Bayes' Theorem: Prior P(DSA) = 40% + Evidence (NPA) → Posterior P(DSA | NPA) = 62.5%"
 
-N076 · If you ever want the formal equation, it is the exact same arithmetic written in decimals: numerator zero point four zero times zero point zero five, divided by the sum of zero point six zero times zero point zero two plus zero point four zero times zero point zero five. Both routes give zero point six two five.
+N075a · Some papers print it only as a formula, so know its face. On top, one branch of the tree: the prior, times the chance of the evidence on that branch. Below, the same product for every branch, added together.
+
+
+> 1 C: "P(A₁ | B) = P(A₁) × P(B | A₁) ÷ [ P(A₁) × P(B | A₁) + P(A₂) × P(B | A₂) ]"
+
+N076 · In our Lucknow numbers, that formula is the same arithmetic in decimals. The top is zero point four zero times zero point zero five, and the bottom adds zero point six zero times zero point zero two to zero point four zero times zero point zero five. Both routes give zero point six two five.
 
 > 1 C: "Bayes Formula: P(D|NPA) = [P(D)·P(NPA|D)] ÷ [P(B)·P(NPA|B) + P(D)·P(NPA|D)]"
 
@@ -332,7 +350,7 @@ N077 · Remember our fourth memory hook: Given shrinks the room; Bayes builds a 
 
 N078 · Your turn with the thousand-loan tree, and the four numbers are on the board. Next quarter, suppose Branch Desk originates fifty per cent of loans with a four per cent NPA rate, and Direct Selling Agents originate fifty per cent with a six per cent NPA rate. If a loan turns NPA, what is the probability it came from a Direct Selling Agent?
 
-> 1 C: "Board: 1,000 loans · Branch 50% (4% NPA) · DSA 50% (6% NPA) · Find P(DSA | NPA)" · H: 15 s
+> 1 C: "Board: 1,000 loans · Branch 50% (4% NPA) · DSA 50% (6% NPA) · Find P(DSA | NPA)" · H: 20 s
 
 N079 · Walk the tree. Branch Desk has five hundred loans; four per cent of five hundred is twenty NPAs. Direct Selling Agents have five hundred loans; six per cent of five hundred is thirty NPAs. Total NPAs equal twenty plus thirty, which is fifty. Now press thirty, divided by, fifty, equals zero point six zero — sixty per cent.
 
@@ -344,7 +362,7 @@ N080 · Notice the management takeaway for Alka: even when Direct Selling Agents
 
 ## Counting with Combinations Inside Probability, Plus Permutations
 
-N081 · Before the meeting ends, Alka has one practical staffing task: she must pick a three-officer credit committee out of seven eligible officers at Lucknow. Order does not matter — picking Alka, Dheeraj, and Farooq creates the exact same committee as picking Farooq, Alka, and Dheeraj. This exact group-selection question has come up in past exams.
+N081 · Before the meeting ends, Alka has one practical staffing task: she must pick a three-officer credit committee out of seven eligible officers at Lucknow. Order does not matter — picking Alka, Dheeraj, and Farooq creates the same committee as picking Farooq, Alka, and Dheeraj. This exact group-selection question has come up in past exams.
 
 > 1 S: 7 eligible officers · Picking a 3-officer committee (order does not matter)
 
@@ -376,11 +394,21 @@ N088 · Third, divide favorable by total: press one hundred and ninety-two, divi
 
 > 1 B: "192 ÷ 1326 = 32/221 ≈ 0.1448"
 
+N088a · Now change one word. Not exactly one ace, but at least one ace. Two aces are also allowed now. Which shortcut will you use?
+
+
+> 1 B: "2 cards · P(at least one ace) = ?" · H: 10 s
+
+N088b · Go through none. Pairs with no ace: forty-eight times forty-seven divided by two gives one thousand one hundred and twenty-eight. Take that from one thousand three hundred and twenty-six, and one hundred and ninety-eight pairs remain. Divide one hundred and ninety-eight by one thousand three hundred and twenty-six, and you get zero point one four nine three.
+
+
+> 1 B: "1,326 − 1,128 = 198 · 198 ÷ 1,326 = 0.1493" · 2 N: "exactly one 0.1448 · at least one 0.1493"
+
 N089 · Try a short branch combination sum yourself. From a folder of six loan files — two gold loans and four housing loans — an auditor picks two files at random. Using combinations on your calculator, what is the probability that both picked files are gold loans?
 
-> 1 C: "6 files (2 gold, 4 housing) · Pick 2 · Find P(both gold)" · H: 10 s
+> 1 C: "6 files (2 gold, 4 housing) · Pick 2 · Find P(both gold)" · H: 15 s
 
-N090 · Total pairs is six C two: six times five divided by two equals fifteen. Favorable pairs is two C two: there is only one way to pick both gold loans. Divide one by fifteen: zero point zero six six seven, or one over fifteen. Notice that multiplying without replacement — two over six times one over five — gives two over thirty, which is the exact same one over fifteen!
+N090 · Total pairs is six C two: six times five divided by two equals fifteen. Favorable pairs is two C two: there is only one way to pick both gold loans. Divide one by fifteen: zero point zero six six seven, or one over fifteen. Notice that multiplying without replacement — two over six times one over five — gives two over thirty, which is the same one over fifteen.
 
 > 1 B: "Total 6C2 = 15 · Favorable 2C2 = 1 · P = 1/15 ≈ 0.0667"
 
@@ -422,13 +450,13 @@ N099 · Question three. A randomly selected Gwalior loan has turned NPA. Using t
 
 > 1 C: "Case Q3: Board NPAs = 14 Branch + 21 App = 35 · Find P(Digital App | NPA)" · H: 10 s
 
-N100 · Total NPAs equal fourteen plus twenty-one, which is thirty-five. Press twenty-one, divided by, thirty-five, equals zero point six zero, or sixty per cent. Many pick zero point zero seven, which is the forward rate of NPA given the App, or zero point three zero, which is only the App's prior share of all loans.
+N100 · Total NPAs equal fourteen plus twenty-one, which is thirty-five. Press twenty-one divided by thirty-five to get zero point six zero or sixty per cent. Many pick zero point zero seven, which is the forward rate of NPA given the App, or zero point three zero for the App's prior share of all loans.
 
 > 1 B: "Q3 Answer: 21 ÷ 35 = 0.60 (60%) · Not 0.07 (forward rate) or 0.30 (prior)"
 
 N101 · Question four. Shipra Bank runs three independent Automated Teller Machines, or ATMs, in Gwalior. On salary day, each machine has a ten per cent chance of going down and a ninety per cent chance of staying up. What is the probability that at least one ATM goes down?
 
-> 1 C: "Case Q4: 3 independent ATMs · 10% down (90% up) each · Find P(at least one down)" · H: 10 s
+> 1 C: "Case Q4: 3 independent ATMs · 10% down (90% up) each · Find P(at least one down)" · H: 15 s
 
 N102 · Use the complement rule. The chance all three stay up is zero point nine zero times zero point nine zero times zero point nine zero, which equals zero point seven two nine. Subtract from one: one minus zero point seven two nine equals zero point two seven one, or twenty-seven point one per cent. Watch out for zero point three zero — adding ten per cent three times ignores the overlap when multiple machines fail together.
 
@@ -480,7 +508,7 @@ N113 · Permutations, because the two posts are distinct; six times five equals 
 
 > 1 B: "RF 4 Answer: Permutations · 6P2 = 6 × 5 = 30 ways"
 
-N114 · Five. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
+N114 · Five, a quick counting puzzle that past papers pair with this bulb question. A box holds ten bulbs: four working and six defective. Each day three bulbs are tested, any defective ones found are replaced with working bulbs, and all are returned. Under the best case, how many bulbs are working after four consecutive days?
 
 > 1 C: "RF 5: 10 bulbs (4 working, 6 defective) · Test 3/day & replace defective · Best case after 4 days?" · H: 10 s
 
@@ -505,6 +533,8 @@ N118 · Before we close today's notebook, take a quiet breath and recall the fou
 N119 · Those four rules are the Addition Rule for either-or, the Multiplication Rule for and, the Complement Rule for at least one, and Bayes' Theorem for updating odds with a thousand-account tree.
 
 > 1 B: "1. Addition Rule · 2. Multiplication Rule · 3. Complement Rule · 4. Bayes' Theorem"
+
+> 1 M: centre "Probability and Bayes" · "Probability Foundations: Classical favorable/total, Empirical frequency, Subjective estimate; Every probability lies between 0 and 1; Sample space outcomes always sum to 1" · "Addition Rule: OR adds: mutually exclusive P(A)+P(B); Overlapping subtracts P(A and B) once" · "Multiplication Rule: AND multiplies: independent P(A)*P(B); Without replacement shrinks denominator each draw; Mutually exclusive does not mean independent (trap)" · "Complement Rule: P(at least one) = 1 - P(none); Faster than adding multiple success cases" · "Conditional and Bayes: P(B|A) = P(AB)/P(A), never flip given (trap); Thomas Bayes updates prior to posterior; 1,000-account tree: branch / sum of branches" · "Counting Rules: Combinations nCr: order does not matter; Permutations nPr: order matters"
 
 N120 · Here is one small habit to try at your desk this week: the next time a monthly NPA report splits bad loans across two channels, sketch a quick thousand-account tree on scrap paper before assuming the biggest volume channel is the real culprit.
 

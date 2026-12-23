@@ -1,6 +1,6 @@
 # C30 · "Day One to Day Three Hundred Thirty: The Insolvency Process" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C30_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9.5 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C30_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9.5 / 9, fixed
 - Syllabus: C8.6 corporate insolvency resolution process: filing, moratorium, CoC, votes, timeline, plan. Facts with opened sources: `gemini_ABM_SCRIPT_C30_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Kayadhu Commercial Bank, Hingoli: Rupali, Umakant; Asna Oil Mills.
@@ -107,6 +107,26 @@ N028 · No. During the moratorium the bank must wait like everybody else.
 N029 · The professional now gives a notice in the newspapers and calls everybody who has a claim. He checks the claims, and then he forms the Committee of Creditors. This committee is the real boss.
 
 > 1 C: "Public announcement → claims checked → Committee of Creditors (CoC)"
+
+N029a · This has a clock. The notice must come within three days of his appointment. And the last date to send a claim is the fourteenth day, also counted from his appointment.
+
+
+> 1 S: line from "appointed" to "3 days: notice" to "14 days: last date for claims" [CIRP Regulations, reg. 6]
+
+N029b · How do we send our claim? A bank is a financial creditor, and it must send it electronically. The cotton supplier is an operational creditor. He may go himself, post it, or send it electronically.
+
+
+> 1 C: "Financial creditor: electronic only · Operational creditor: in person, by post, or electronic" [regs. 7, 8]
+
+N029c · The professional was appointed on the first of June. Our officer sends the bank's claim by courier on the tenth. What is wrong?
+
+
+> 1 C: "Appointed 1 June · bank's claim by courier, 10 June · what is wrong?" · H: 6 s
+
+N029d · Not the date, the way. A bank's claim must be electronic.
+
+
+> 1 C: "In time ✓ · by courier ✗"
 
 N032 · Who has a vote? The financial creditors, the lenders. A bigger loan has a bigger vote.
 
@@ -276,7 +296,17 @@ N082 · The lower one is four. So Venna Bank must get at least four crore rupees
 
 > 1 C: "Minimum = ₹4 crore"
 
-N078 · For a supplier it is the opposite. He gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
+N082a · Papers also ask for the recovery rate. It is one small division: the money that came, divided by the claims that were admitted. In another case the claims are eight hundred crore rupees, and two hundred eighty came back. What is the rate?
+
+
+> 1 C: "Recovery ÷ admitted claims × 100 = ?" · H: 10 s
+
+N082b · Thirty-five per cent.
+
+
+> 1 B: "280 ÷ 800 × 100 = 35 %"
+
+N078 · Coming back to minimum payouts under a plan, for a supplier it works the opposite way: he gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
 
 > 1 C: "Operational creditor: at least the HIGHER of the two"
 
@@ -347,6 +377,7 @@ N113 · Now from memory. What are the three voting numbers, and what is each for
 
 N113a · Fifty-one for ordinary matters, sixty-six for big ones, ninety to withdraw. One hundred eighty days, ninety more, and never beyond three hundred thirty. The window closes with the first invitation for plans. And the bank that said no gets at least the lower of the two amounts.
 > 1 C: "51 / 66 / 90 · 180 + 90, limit 330 · before the first invitation · the lower amount"
+> 1 M: centre "Insolvency Process CIRP" · "Initiation (May 2026): Financial creditor files direct, must admit complete; Operational creditor: 10d notice + IU filing; Corporate debtor: special resolution, IBBI picks IRP; NCLT admits/refuses within 14 days" · "Moratorium Shield: Day 1 = Insolvency Commencement Date; Bars suits, SARFAESI, asset transfers; Guarantor NOT covered by moratorium (trap); Breach penalty ₹1 lakh to ₹2 crore" · "Committee of Creditors: Financial creditors vote, related parties excluded; Quorum = 33% of voting share; 51% ordinary, 66% major, 90% withdraw; Withdraw before first plan invite only (trap)" · "Timelines and S.29A: 180 days + one 90-day extension; Hard outer limit = 330 days total; S.29A bars wilful defaulters and 1-yr NPAs; MSME promoter bids if not wilful" · "Plan Approval and Minimums: 66% CoC approves, NCLT decides in 30d; Clean slate wipes unlisted old claims; Dissenting FC gets lower of two amounts; OC gets higher, breach fine max(₹1cr, 20%)"
 
 N114 · Now a question to take home. Suppose no buyer comes, and the company is closed and sold. The workers, the banks, the tax office and the owners all stand in one line. Who is first, and who is last?
 

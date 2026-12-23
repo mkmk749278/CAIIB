@@ -1,6 +1,7 @@
 # C02 · "Who May Sign? Types of Borrowers, Types of Credit, and Credit Management" · CLASS EDITION (c1, paced for the ear, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 9 / 8.5 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 9 / 8.5 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.3, C1.4 (types of borrowers, facilities, credit policy). Facts with opened sources: `gemini_ABM_SCRIPT_C02_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Gomai Commercial Bank, Dhule: Anant, Deepali, Pravin; Khandesh Precision Private Limited.
@@ -52,6 +53,10 @@ N010 · Why does age matter so much? Because the law protects people who cannot 
 
 > 1 C: "C: Indian Contract Act, 1872 (s. 11) · Adult + Sound mind + Not disqualified"
 
+N010a · Quick sidebar on the four laws we will use today, since papers like to ask their years: the Contract Act is eighteen seventy-two, Partnership is nineteen thirty-two, the LLP Act is two thousand eight, and the Companies Act is two thousand thirteen. Now back to age.
+
+> 1 C: "Contract Act 1872 · Partnership Act 1932 · LLP Act 2008 · Companies Act 2013"
+
 N011 · A minor — anyone under eighteen — cannot make a binding contract, so a loan signed by a minor is void from the very start.
 
 > 1 C: "B: Minor's loan agreement = void from the start (void ab initio)"
@@ -84,7 +89,7 @@ N018 · Because they are one person, Ganpatrao carries unlimited personal liabil
 
 > 1 C: "N: Default → bank can reach business and personal assets"
 
-N019 · So in a sole proprietorship, a shop with one owner, the owner and the shop are one. A company or an LLP is a separate person.
+N019 · Unlike a company or an LLP, which is a separate legal person, a one owner shop and its proprietor stay legally one.
 
 > 1 C: "G: Shop and owner share one skin; company and LLP stand apart"
 
@@ -150,6 +155,16 @@ N034 · So for an LLP file, Omkar checks the Certificate of Incorporation, the L
 
 > 1 C: "N: LLP checklist: Certificate of Incorporation + LLP Agreement + designated partners' resolution"
 
+N034a · How many people does an LLP need? At least two partners, and upwards there is no limit. Two of them must be designated partners, and one of these two must live in India.
+
+> 1 C: "LLP: min 2 partners, no maximum · min 2 designated partners, 1 resident in India"
+
+
+
+N034b · Earlier Shantanu had wondered, if my partner does something stupid in an LLP, do I have to pay with my house? In a firm, yes. In an LLP, no. There each partner acts for the LLP, not for the other partners.
+
+> 1 C: "Partner = agent of the LLP, not of the other partners"
+
 N035 · Keep one sharp rule from section five of the LLP Act — it has come up in past exams. Only an individual or a body corporate can be a partner in an LLP, so a traditional partnership firm cannot join an LLP as a partner.
 
 > 1 C: "B: LLP Act s. 5: only an individual or body corporate may be a partner (NOT a partnership firm)"
@@ -199,6 +214,10 @@ N045 · Watch one important catch inside that exclusion: a short-term loan taken
 N046 · So on one side: capital, free reserves and securities premium. On the other: all borrowings, except the bank's short-term loans.
 
 > 1 C: "G: Capital, free reserves, and securities premium — minus short-term bank loans"
+
+N046a · One reserve never counts here. A company looks at its old land, writes a higher value in its books, and calls the difference revaluation reserve. No money has come in. So it is not a free reserve.
+
+> 1 C: "Revaluation reserve ✗ not a free reserve"
 
 N047 · Let us work one clean public company example together on your basic exam calculator, one figure at a time.
 
@@ -278,6 +297,10 @@ N065 · The senior-most managing member, called the Karta, may borrow for legal 
 
 > 1 C: "N: Karta = unlimited personal liability · Coparceners = limited to joint family share"
 
+N065a · A trap with the names. The Hindu Succession Act tells who inherits. It does not create the family business. An option that says the HUF is governed only by this Act is wrong.
+
+> 1 C: "'HUF governed solely by the Hindu Succession Act' ✗ · Hindu law as a whole"
+
 N066 · For the charitable school — a Trust or registered Society — borrowing power is never automatic. Omkar must read the Trust Deed or Society Bye-laws to confirm borrowing is expressly allowed, verify registration, and take a trustees' or committee resolution.
 
 > 1 C: "N: Trust / Society: express borrowing clause in Deed / Bye-laws + registration + resolution"
@@ -303,6 +326,22 @@ N070 · Vaishali draws one clean line on the board: cash leaving the bank today,
 N071 · In a fund-based facility, actual cash leaves the bank on day one — whether through Cash Credit or Overdraft for daily expenses, a Term Loan for machinery, or Bill Discounting where the bank pays the seller up front.
 
 > 1 C: "C: Fund-Based: Cash Credit · Overdraft · Demand Loan · Term Loan · Bill Purchase/Discounting · Export Packing Credit"
+
+N071a · Some of these look like twins. Cash credit and overdraft, for example. Both go up and down. But cash credit hangs on the stock and the customers' bills. An overdraft sits on a current account, often against a fixed deposit, or a house.
+
+> 1 C: "Cash credit: against stock and receivables · Overdraft: on a current account, against FD, property or clean"
+
+
+
+N071b · Next, compare a demand loan with a term loan: a demand loan can be called back by the bank any day. The second comes back in instalments, over years, on fixed dates.
+
+> 1 C: "Demand loan: repayable when the bank asks · Term loan: instalments on fixed dates"
+
+
+
+N071c · For trade bills, if the buyer must pay as soon as he sees the bill, the bank purchases it. If he has ninety days, the bank discounts it.
+
+> 1 C: "Sight bill → purchased · Usance bill → discounted"
 
 N072 · In a non-fund-based facility, zero cash leaves on day one. The bank lends its name by promising to pay a third party only if the borrower fails to perform or pay.
 
@@ -357,6 +396,10 @@ N084 · Fifth, post-sanction monitoring: three months after disbursement, Omkar 
 N085 · Sixth, recovery framework: when a stressed borrower misses two instalments and asks Omkar to informally wait six months, the policy binder says no — written recovery and restructuring steps take over on schedule.
 
 > 1 C: "N: 6. Recovery & Restructuring Framework (structured action on overdue accounts)"
+
+N085a · Who writes this binder, and how long does it live? The Board approves it, and the Board looks at it again from time to time, usually once a year. Not every month. And every officer and every auditor measures a loan against it.
+
+> 1 C: "Credit policy: approved and reviewed by the Board, usually yearly · 'monthly' ✗"
 
 N086 · Quick check: a branch manager wants to sanction a loan to a profitable hotel chain, even though the bank has already hit its internal hospitality sector cap. Which pillar of the Credit Policy stops the sanction?
 
@@ -463,6 +506,8 @@ N111 · Four things from memory. Which borrowers are separate legal persons? In 
 N112 · A company and an LLP are separate persons; a sole proprietorship is not. A partner signs in the firm's name, and alone he can never mortgage the firm's land. The ceiling is capital, free reserves and securities premium. And in a fund-based limit, cash leaves the bank on day one.
 
 > 1 C: "G: All four on the board"
+
+> 1 M: centre "Borrowers and Credit Facilities" · "Individuals and Proprietors: Contract Act 1872 minor loan void; No ratification at eighteen guardian signs; Proprietorship not separate unlimited personal liability" · "Partnership Firms: Partnership Act 1932 joint several liability; Section 19 no mortgage personal account (trap); Section 22 execute in firm name" · "LLP Structure: LLP Act 2008 limited perpetual corporate; Two partners two designated one resident; Section 5 excludes ordinary partnership firm" · "Companies Act 2013: MOA objects AOA rules Section 179(3); Section 180(1)(c) three-fourths special resolution ceiling; Paid-up capital free reserves securities premium; Capex temporary loans count private default (trap)" · "HUF Trusts Societies: HUF Hindu law Karta unlimited liability; Coparceners liability limited to family share; Trusts societies need deed bye-law power" · "Fund vs Non-Fund: Fund-based cash day one CC OD; Demand term loans sight usance bills; Non-fund contingent BG LC Co-acceptance" · "Bank Credit Policy: Board-approved policy reviewed every year; Exposure ceilings delegation total borrower exposure; Risk pricing cash-flow appraisal monitoring recovery"
 
 N113 · Next time you open a real loan file at your branch, spot two things — the borrower's constitutional paper and whether each limit is fund-based or non-fund-based.
 

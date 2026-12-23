@@ -1,6 +1,7 @@
 # C03 · "Priority Sector Lending: Targets, Categories, and Shortfall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C03_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (priority sector). Facts with opened sources: `gemini_ABM_SCRIPT_C03_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjira Commercial Bank, Nizamabad: Prashanthi, Raghavendra, Sushma.
@@ -67,6 +68,34 @@ N013 · And on which date do you take that figure? Not today's balance sheet. Yo
 N014 · In plain words, what is ANBC? Start with the bank's total loans in India, subtract bills rediscounted with RBI and approved institutions to get Net Bank Credit, then make a few adjustments that RBI lists; they are on the board. In an exam sum, ANBC is usually given to you.
 
 > 1 C: "ANBC Formula (Para 6.1): Bank Credit in India (I) − Bills rediscounted with RBI/approved FIs (II) = Net Bank Credit (III) + Outstanding RIDF/eligible shortfall funds & PSLCs (IV) − Eligible infra/affordable housing long-term bonds (V) − Eligible FCNR(B)/NRE advances (VI) − PSB GoI Recapitalization Bonds (VII) + Other PSL-eligible investments (VIII) + Non-SLR HTM bonds (IX). Note: Do not deduct provisions or accrued interest from NBC." [F2]
+
+N014a · In the newer papers you must do these adjustments yourself. So let us give them a meaning. Three things are added, because they are priority money in another coat. What the bank had to park with NABARD when it missed a target. You also add investments that count as priority sector, and non SLR bonds that the bank holds to maturity.
+
+> 1 C: "ADD: deposits with NABARD / SIDBI / NHB / MUDRA for shortfall + net PSLCs · investments that count as priority sector · non-SLR bonds held to maturity (HTM)"
+
+
+
+N014b · And three are taken away, because there the Government or RBI wants to help the bank. Loans that stand on its own long bonds for infrastructure and cheap houses. Loans from fresh NRI deposits that are free from CRR. And in public sector banks, the recapitalisation bonds.
+
+> 1 C: "SUBTRACT: exempt long-term infra / affordable housing bonds · advances from eligible FCNR(B) / NRE deposits · recapitalisation bonds (PSBs)"
+
+
+
+N014c · Try one. Bank credit is nine hundred crore, and bills rediscounted are fifty. Deposits with NABARD are thirty, exempt infrastructure bonds sixty, and non-SLR bonds held to maturity twenty. What is the ANBC?
+
+> 1 C: "900 · bills 50 · NABARD 30 · infra bonds 60 · non-SLR HTM 20 → ANBC = ?" · H: 20 s
+
+
+
+N014d · Nine hundred minus fifty is eight hundred fifty. Plus thirty, minus sixty, plus twenty. Eight hundred forty crore rupees.
+
+> 1 B: "900 − 50 = 850 (net bank credit) · + 30 − 60 + 20 = 840"
+
+
+
+N014e · And if they tell you the provisions too, put them aside. They are never taken off here.
+
+> 1 C: "Do not deduct provisions or accrued interest"
 
 N015 · Why does RBI also compare ANBC against CEOBSE? Because some banks—especially foreign banks—do huge business through guarantees and derivatives off the balance sheet rather than funded loans.
 
@@ -156,7 +185,15 @@ N035 · Weaker Sections is an overlapping umbrella. It covers Small and Marginal
 
 > 1 C: "Weaker Sections (Para 17 — overlapping 12% for SCBs/SFBs/UCBs, 15% for RRBs): SMFs · Artisans/village/cottage ≤₹2 lakh · SC/ST · NRLM/SRMS/DRI · SHGs/JLGs · Microfinance loans · Individual women ≤₹2 lakh (no ₹2L cap for UCBs) · Distressed farmers · Other distressed persons ≤₹1 lakh · Persons with disabilities (no minimum loan threshold) · Transgenders · Notified minorities · PMJDY overdrafts." [F5]
 
-N036 · Notice that persons with disabilities qualify under Weaker Sections with no minimum loan threshold. And notice what just happened to Bhausaheb Patil's single three lakh rupee crop loan.
+N035a · Hold Weaker Sections for just thirty seconds while we note two quick priority sector extras that exams test alongside it. First, what about village industries and Khadi units? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises — the size of the unit does not matter.
+
+> 1 C: "Khadi & Village Industries units: ALL loans = Micro Enterprises (PSL)"
+
+N035b · Can Bhima Bank also reach a farmer through a finance company, an NBFC? Yes. The bank lends to the NBFC, and the NBFC lends to the farmer. For farming, the farmer's term loan counts up to ten lakh. For a small business, up to twenty lakh. And all such loans together, at most five per cent of the bank's priority sector lending.
+
+> 1 C: "Through an NBFC (on-lending): agriculture term loan ₹10 lakh · MSE ₹20 lakh per borrower · overall cap 5 % of total PSL"
+
+N036 · Now back to Weaker Sections: notice that persons with disabilities qualify with no minimum loan threshold. And notice what just happened to Bhausaheb Patil's single three lakh rupee crop loan.
 
 > 1 N: "Persons with disabilities → Weaker Sections (no minimum threshold)" [F5]
 
@@ -286,9 +323,37 @@ N067 · Watch out for old notes that still quote twenty-five thousand rupees for
 
 > 1 C: "Trap Check: Charge waiver is ₹50,000 (NOT old ₹25,000)" [F9]
 
-N068 · Other priority categories—such as renewable energy, healthcare infrastructure, start-ups, export credit, and on-lending—each carry their own per-borrower ceilings, all gathered together on one reference table for your revision.
+N068 · Five more limits come up in past papers. Omkar writes them on the inside of his drawer. First the sun. A company that makes solar or wind power may get up to thirty-five crore rupees, and a family for its own roof up to ten lakh.
 
-> 1 C: "Other PSL Ceilings (RBI MD 2025, Updated 11 Sep 2026) · Renewable Energy (Para 15): ₹35 cr (power generators/utilities; old ₹30 cr), ₹10 lakh (individual households) · Social Infra (Para 14): ₹8 cr (schools/water/sanitation), ₹12 cr (healthcare, Tier II–VI; UCBs <1L pop) · Start-ups (Para 9.3/10/16): ₹50 cr (Agri/MSME/Other) · Agri Infra & Food/Agro-Processing (Para 9.2/9.3): ₹100 cr · Warehouse Receipts (Para 9.1): ₹90 lakh (NWR/eNWR), ₹60 lakh (other) · Export Credit (Para 11): Domestic/SFB/UCB incremental up to 2% of ANBC/CEOBSE (cap ₹50 cr/borrower) · On-lending Cap (Para 22–25): NBFCs/HFCs/NCDC capped at 5% of prev-yr PSL (Agri term ₹10L, MSE ₹20L, HFC ₹20L); SFB to MFIs 10% (MFI GLP ≤₹500 cr)." [F7]
+> 1 C: "Renewable energy: ₹35 crore per borrower · households ₹10 lakh · old ₹30 crore ✗"
+
+N068s · In older papers the first figure is thirty crore. Today it is thirty-five.
+
+> 1 C: "₹30 crore ✗ → ₹35 crore ✓"
+
+N068a · Then the young companies. A loan to a start-up counts up to fifty crore.
+
+> 1 C: "Start-ups: up to ₹50 crore"
+
+N068b · Then a farmer who does not want to sell his turmeric today. He puts it in a warehouse and borrows against the receipt, for at most twelve months. With an electronic negotiable receipt up to ninety lakh, with an ordinary one up to sixty lakh.
+
+> 1 C: "Farmer against warehouse receipt, ≤ 12 months: NWR / e-NWR ₹90 lakh · other receipts ₹60 lakh · old ₹75 lakh ✗"
+
+N068c · The warehouse itself is agriculture infrastructure. It counts up to one hundred crore for one borrower, all banks together. The same limit stands for food processing.
+
+> 1 C: "Agriculture infrastructure ₹100 crore · Food and agro-processing ₹100 crore · from the whole banking system"
+
+N068d · And a hospital in a smaller town, up to twelve crore. The girls' school was eight, remember. So the hospital gets more than the school.
+
+> 1 C: "Health care, Tier II to VI: ₹12 crore · Schools, water, sanitation: ₹8 crore"
+
+N068e · A solar company has already taken thirty-two crore and wants five more. Does the new loan still fit into priority sector?
+
+> 1 C: "Solar company: ₹32 crore + ₹5 crore → priority sector?" · H: 5 s
+
+N068f · No. Together it would be thirty-seven, and the limit is thirty-five.
+
+> 1 C: "₹37 crore > ₹35 crore ✗"
 
 ## How Targets Change for Other Types of Banks
 
@@ -470,7 +535,7 @@ N111 · Its one main category is Agriculture. Because zero point eight hectares 
 
 N112 · Question three, spotting loans that look eligible but are not: Sushma brings two files. First, a thirty lakh rupee home loan to one of the bank's own branch officers for a thirty-eight lakh rupee house in Nizamabad. Second, a thirty lakh rupee education loan for a student going abroad. Do either of these count?
 
-> 1 H: 6 s
+> 1 H: 8 s
 
 N113 · Neither counts. First, even though thirty lakh and thirty-eight lakh sit comfortably inside Nizamabad's thirty-five lakh and forty-four lakh housing ceilings, housing loans to a bank's own employees are strictly barred from priority sector.
 
@@ -510,7 +575,7 @@ N121 · Credit risk and loan assets do not move—they stay with the selling ban
 
 ## Closing Recall and Next Step
 
-N122 · Before we finish, pull back four things from memory: the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
+N122 · To close out this class, pull back four things from memory, the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
 
 > 1 H: 20 s
 
@@ -521,6 +586,8 @@ N123 · Higher of ANBC or CEOBSE from last year's same date. Forty total, eighte
 N124 · Education up to twenty-five lakh, housing fifty-forty-five-thirty-five on both loan and cost, zero charges up to fifty thousand, and on PSLCs the risk stays with the seller while the certificate expires on thirty-first March.
 
 > 1 C: "Anchor 3 & 4: Education ≤₹25L · Housing 50/45/35 (both loan & cost; no staff) · Zero charges ≤₹50,000 · PSLC: risk stays with seller, expires 31 March · RIDF: Bank Rate − 2/3/4 pp"
+
+> 1 M: centre "Priority Sector Lending" · "Target Base ANBC: Higher of ANBC or CEOBSE (trap); Preceding year date never total deposits; Bank credit minus bills plus RIDF bonds; Subtract exempt bonds never deduct provisions" · "Domestic Bank Targets: Forty percent total eighteen percent Agriculture; Fourteen percent NCF ten percent SMF; Marginal one hectare small two hectares; Seven point five Micro twelve Weaker" · "Weaker and On-Lending: SC ST women artisans two lakh; KVI micro PwDs transgenders minorities SHGs; One main category overlaps sub-targets; NBFC agri ten business twenty five percent" · "Housing and Social Limits: Housing fifty forty-five thirty-five lakh tiers; House cost sixty-three fifty-seven forty-four lakh; Staff housing loans strictly barred (trap); Education twenty-five lakh social eight twelve crore" · "Other Key Limits: Zero loan charges up to fifty thousand; Renewable thirty-five crore rooftop ten lakh; Start-ups fifty crore agri infra hundred crore; Warehouse receipts e-NWR ninety ordinary sixty lakh" · "Other Bank Categories: Foreign under twenty branches thirty-two export; RRBs seventy-five percent fifteen weaker cap; SFBs sixty percent eighteen seven-point-five twelve; UCBs sixty percent no agriculture target" · "Shortfall PSLCs RIDF: Four-quarter average e-Kuber PSLCs twenty-five lakh; Four PSLC types expire March thirty-one; PSLC zero asset or risk transfer; RIDF Bank Rate minus two three four"
 
 N125 · Here is one question to carry from Kolhapur to our next class. Omkar's best borrower repays on time, every time, and wants ten times more. Is there a point where RBI tells the bank to stop, however good the borrower is?
 

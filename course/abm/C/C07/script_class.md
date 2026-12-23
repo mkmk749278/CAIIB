@@ -1,6 +1,7 @@
 # C07 · "From the Past Year to the Next One: Projected Statements, Purpose of Analysis, and Rearranging for CMA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.6 to C2.8 (projections, CMA). Facts with opened sources: `gemini_ABM_SCRIPT_C07_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Hagari Grameen Bank, Sindhanur: Basavaraj, Girija; Vijayanagara Agro Mills Private Limited, Mr. Lingaraj.
@@ -68,9 +69,35 @@ N014 · That single shift in outlook explains everything Vaishali is about to do
 
 > 1 C: "S: Back to the Kolhapur credit desk"
 
+N014a · To compare Sarang Pumps cleanly against bigger rivals and its own past years, Vaishali uses two quick tricks that past papers love. Sarang Pumps sells for twenty crore, another pump maker for two hundred. Who controls his costs better? The rupees do not tell you.
+
+> 1 S: two profit statements, very different sizes
+
+
+
+N014b · So write every line as a part of one hundred. In the profit statement the sales are one hundred. In the balance sheet the total is one hundred. Then a small company and a giant stand on the same step. This is a common-size statement.
+
+> 1 C: "Common-size: P&L → net sales = 100 % · balance sheet → total assets = 100 %"
+
+
+
+N014c · The small one pays two crore of wages on twenty crore of sales. The big one, twenty-four on two hundred. Who uses more of his sales for wages?
+
+> 1 C: "Wages 2 on 20 · 24 on 200 → who pays the larger share?" · H: 8 s
+
+
+
+N014d · The big one. Twelve per cent, against ten.
+
+> 1 B: "2 ÷ 20 = 10 % · 24 ÷ 200 = 12 %"
+
+N014e · And if you want to see one company over many years? Take the first year as one hundred, and write the other years against it. Sales of ten crore, then twelve, then fifteen become one hundred, one hundred twenty, one hundred fifty. This is trend analysis. One old paper called it the pyramid method.
+
+> 1 C: "Trend analysis (asked as 'pyramid method'): first year = 100 → 120 → 150 · Common-size: one year, every line as % of sales or total"
+
 ## Testing the Projection Guess by Guess
 
-N015 · Let us take the first big guess on Sarang Pumps' sheet: sales jumping forty-five per cent in a single year.
+N015 · With those two comparison tools ready, let us test the first big guess on Tejal's sheet, sales jumping forty five per cent in a single year.
 
 > 1 C: "C: Sarang Pumps Guess 1 — Sales growth +45% · Checklist: Past growth? Installed capacity? Confirmed orders?"
 
@@ -433,6 +460,8 @@ N102 · Third: why does a ten per cent drop in sales usually cause a much larger
 N103 · Because fixed costs stay put even when sales and variable costs shrink, so the full loss of contribution hits profit directly.
 
 > 1 C: "B: Fixed costs stay unchanged"
+
+> 1 M: centre "Projections and CMA Rearrangement" · "Banker Lens and Tools: Owners read ceiling bankers read floor; Common-size sales or balance sheet hundred; Trend analysis base year hundred pyramid" · "Testing Projection Guesses: Verify sales jump with confirmed orders; Check stock debtor days against norms; Fast growth without capital causes overtrading (trap); Sanction on banker adjusted stressed figures" · "Sensitivity What-If Analysis: Contribution equals sales minus variable costs; Fixed costs stay put when sales drop; Small sales dip hits profit harder (trap); Raw material price rise shrinks profit" · "Four CMA Rearrangements: Twelve-month term loan into current liabilities; Debtors over six months into non-current; Dead stock shifted to non-current assets; Deduct goodwill fictitious items for TNW" · "Law vs CMA Practice: Twelve-month debt is Schedule Three law; Slow debtors dead stock banker caution; Rearrangement shrinks Net Working Capital cushion"
 
 N104 · Before you leave, here is your homework question to carry into our next class: once you have rearranged the Balance Sheet into clean CMA numbers, which exact ratios measure Liquidity, Solvency, Activity, and Profitability, and how does DuPont link them?
 

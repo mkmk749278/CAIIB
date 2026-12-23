@@ -1,5 +1,5 @@
 # B02 · "HR Professionals, Strategic HRM and HR in India" · CLASS EDITION (script r1, with cue sheet)
-- Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9; Social Security Code points confirmed 22 Dec 2026: s. 2(26) in the enacted text, one-year gratuity, 1–2 % / 5 % and 20 employees in PIB factsheets; voice page 4 parts
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9; Social Security Code points confirmed 22 Dec 2026: s. 2(26) in the enacted text, one-year gratuity, 1–2 % / 5 % and 20 employees in PIB factsheets; voice page 4 parts
 - Plan: gemini_ABM_PLAN_B_r1.md §B02 + B_status.md (overrides PLAN_B_r1 on Welfare Officer threshold & bank back-office trap) + gemini_ABM_DEPTH_BD_r1.md + gemini_ABM_FACTS_AB_r2.md. Course order: B01 → B02 → B03.
 - Syllabus: B1.3 (Role of HR Professionals — Ulrich's four roles, IIBF's four-role framing, HR as an enabler, line vs staff/corporate functions, HRM vs HRD, Pareek & Rao's HRD manager attributes), B1.4 (Strategic HRM — linking HR with business strategy, Ulrich & Lake's three elements, Becker-Huselid-Ulrich Technical vs Strategic HRM & HPWS, Vertical vs Horizontal fit and bundling, HR climate surveys), B1.5 (Development of HR Functions in India — 1923–1961 statutory roots, 1975 L&T & SBI HRD movement, NHRDN 1985 & AHRD 1990, Four Labour Codes effective 21 November 2025: OSHWC Code 2020 & OSHWC Central Rules 2026 Rule 57, Code on Social Security 2020 ss. 2(26), 53, 113–114, 139).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B02_r1_part2.md, rows cited as [F1]–[F9]. Sums: none (conceptual, statutory, and case-based lesson).
@@ -62,7 +62,7 @@ N018 · Notice that Ulrich's model has been asked in past exams as a match-the-f
 > 1 C: matching pairs card "Strategic Partner ↔ Strategic HR · Admin Expert ↔ Firm Infrastructure · Employee Champion ↔ Employee Contribution · Change Agent ↔ Transformation & Change" [F1]
 
 N019 · Let us test that right now. At Narmada Bank, Joseph streamlines the medical-reimbursement portal so claims settle in two days instead of twenty. Which Ulrich role is he performing, and which axis pair does it sit on?
-> 1 N: "Check: faster medical claims portal → which Ulrich role & axes?" · H: 7 s
+> 1 N: "Check: faster medical claims portal → which Ulrich role & axes?" · H: 10 s
 
 N020 · Administrative Expert — management of firm infrastructure — sitting on day-to-day operations and processes.
 > 1 G: bottom-left box lights up "Administrative Expert · Day-to-Day + Processes ✓" [F1]
@@ -70,7 +70,19 @@ N020 · Administrative Expert — management of firm infrastructure — sitting 
 N023 · Four boxes, one short line to carry them: Strategy, Systems, People, Change. Ulrich's four chairs.
 > 1 C: memory hook 1 "Strategy, Systems, People, Change — Ulrich's four chairs"
 
-N021 · Now a second set of names. Indian banking study material also gives HR work four role titles: the Core role, the People role, the Organisational Value role, also called the Value-Added role, and the Business Transformation role. They describe much the same work, in simpler words.
+N023a · Beyond Ulrich's four chairs, exams also test a five-role list of HR work. Watch Joseph do all five in one week. He helps a branch that is short of people: the supportive role. He studies why officers leave, and builds a better transfer system: system development and research.
+> 1 C: "1 Supportive · 2 System development and research"
+
+N023b · He plans the training budget and follows it up: the managerial role. He teaches new officers a skill: developing competence. And he helps two quarrelling teams to talk to each other again: the process role.
+> 1 C: "3 Managerial · 4 Developing competence · 5 Process"
+
+N023c · Joseph runs a survey to find out why so many clerks fall sick in March. Which of the five is it?
+> 1 C: "Survey on sick leave = which role?" · H: 5 s
+
+N023d · System development and research. He is looking for the cause.
+> 1 C: "System development and research"
+
+N021 · Now one more set of names. Indian banking study material also gives HR work four role titles: the Core role, the People role, the Organisational Value role — also called the Value-Added role — and the Business Transformation role. They describe much the same work in simpler words.
 > 1 C: 4-row parallel table "Core role · People role · Value-Added / Org Value role · Business Transformation role"
 
 N022 · Hear each one on Shanthi's desk. Core is the daily foundation: hiring, pay, compliance. People is support, morale and capability. Organisational Value is work that raises productivity and shows in the results. Business Transformation carries the bank through a big change. So when an option says role titles like Core or People, use this set; when it says infrastructure or contribution, it is Ulrich.
@@ -106,6 +118,9 @@ N032 · The two sides meet at one place, though. Udai Pareek, the scholar who he
 N033 · It works the other way too. Shanthi is an HR person, but for Joseph she is simply his manager. She gives him work, checks how long it takes, and keeps him growing: a higher qualification, a study circle, time with technical experts.
 > 1 N: "HR managers also build their own team: qualifications, study circles, technical exposure"
 
+N033a · And one thing more: a real problem to solve as a small project. So there are four ways to make HR people better: qualification, study circle, experts, and project study. A past question listed all four, and all four were right.
+> 1 C: "Higher qualification · study circle · technical experts · problem-based project study: all four"
+
 N034 · Let us lock the Line-versus-Staff idea with our second hook.
 > 1 S: simple road graphic with HR laying the road and a branch manager driving
 
@@ -127,11 +142,14 @@ N039 · Managerial attributes cover running the function smoothly — planning, 
 N040 · Personality attributes cover the inner human qualities of the HR professional — empathy, objectivity and fairness, openness to feedback, integrity, and one phrase that has been asked in past exams more than once: concern for excellence.
 > 1 N: bucket 3 "Personality: empathy, objectivity & fairness, integrity, CONCERN FOR EXCELLENCE"
 
-N041 · Stay on that phrase, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
+N040a · A past matching question gave one more sign of a good personality. When the team wins, he shares the credit. When it fails, he does not point at others.
+> 1 C: "Shares credit · accepts the team's failure"
+
+N041 · Now come back to concern for excellence, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
 > 1 B: circle around "Concern for excellence → Personality (NOT Managerial)"
 
 N042 · Now two people. Officer one listens to both sides and never plays favourites. Officer two can build a good appraisal system from a blank page. Which bucket is each one showing?
-> 1 N: "Fair to both sides → ? · Builds an appraisal system → ?" · H: 6 s
+> 1 N: "Fair to both sides → ? · Builds an appraisal system → ?" · H: 8 s
 
 N043 · Fairness is Personality; it is who the person is. Building an appraisal system is Technical; it is knowledge of the craft.
 > 1 G: "Fairness = Personality · Builds an appraisal system = Technical"
@@ -170,6 +188,18 @@ N053 · Quick check with two pieces of work. Joseph corrects a mistake in the ov
 
 N054 · Correcting the payment is Technical HRM: a basic, delivered well. Redesigning everything together is Strategic HRM, and what she is building is a High-Performance Work System.
 > 1 G: "Basics = Technical HRM ✓ · HPWS = Strategic HRM ✓" [F1]
+
+N054a · What must a person be able to do for such work? The American society for HR people, also shortened to SHRM, has a list of nine competencies, and papers have asked three or four of them. Let us sort them into three groups.
+> 1 C: "SHRM list: 9 competencies"
+
+N054b · About people: relationship management, communication, and global and cultural effectiveness. About character: leadership, and ethical practice. About the job: business acumen, consultation, critical evaluation, and of course HR expertise.
+> 1 S: three boxes "People: relationship management · communication · global and cultural" "Character: leadership · ethical practice" "Job: business acumen · consultation · critical evaluation · HR expertise"
+
+N054c · Which set comes fully from that list? One: communication, cash handling, business acumen. Two: relationship management, communication, business acumen.
+> 1 C: "Set 1: communication, cash handling, business acumen · Set 2: relationship management, communication, business acumen" · H: 6 s
+
+N054d · Set two. Cash handling is a good thing at a counter, but it is not on the list.
+> 1 C: "Set 2"
 
 N055 · Now the most important idea in Strategic HRM: fit. Shanthi draws a bridge, with a pillar standing top to bottom, and a beam lying left to right.
 > 1 S: Shanthi drawing a bridge with a vertical pillar and a horizontal beam
@@ -237,7 +267,7 @@ N075 · Two years after that came the Apprentices Act of nineteen sixty-one, bui
 > 1 M: pin 5 "1961 · Apprentices Act (still in force today)" [F8]
 
 N076 · Two of those five old laws are asked by name. Which Act was India's earliest employee welfare and compensation statute, and which nineteen fifty-nine statute made vacancy notification mandatory?
-> 1 N: "Check: earliest welfare law? · 1959 mandatory vacancy notification law?" · H: 7 s
+> 1 N: "Check: earliest welfare law? · 1959 mandatory vacancy notification law?" · H: 9 s
 
 N077 · The Workmen's Compensation Act of nineteen twenty-three was the earliest, and the Employment Exchanges, Compulsory Notification of Vacancies, Act of nineteen fifty-nine made vacancy notification mandatory.
 > 1 G: "1923 Workmen's Compensation Act ✓ · 1959 Employment Exchanges Act ✓"
@@ -263,6 +293,14 @@ N083 · On the twenty-first of November, two thousand and twenty-five, the Gover
 N084 · Those four codes are the Code on Wages, the Industrial Relations Code, the Occupational Safety, Health and Working Conditions Code — shortened to OSHWC Code — and the Code on Social Security. Today we focus closely on the two codes that reshape HR administration and welfare directly: the OSHWC Code and the Code on Social Security.
 > 1 M: 4 Code tiles; "OSHWC Code, 2020" and "Code on Social Security, 2020" highlighted [F5]
 
+N084a · But first a word on the Industrial Relations Code, because a past paper asked about it. It took the place of three old Acts. A paper asked only the year of one: the Trade Unions Act is from nineteen twenty-six. The Standing Orders Act is nineteen forty-six, and the Industrial Disputes Act is nineteen forty-seven.
+
+> 1 C: "Industrial Relations Code replaced: Trade Unions Act 1926 · Standing Orders Act 1946 · Industrial Disputes Act 1947"
+
+N084p · So under which law is a union registered today? Earlier the Trade Unions Act. Now the Industrial Relations Code. And if the options carry only the old names, the Trade Unions Act is the answer.
+
+> 1 C: "Trade union registered under: Trade Unions Act 1926 → now Industrial Relations Code 2020"
+
 N085 · Start with the OSHWC Code of two thousand and twenty. It replaces thirteen central labour laws — including the old Factories Act of nineteen forty-eight — with one single legislation.
 > 1 N: "OSHWC Code, 2020: replaces 13 central labour laws (incl. Factories Act, 1948)" [F6]
 
@@ -278,7 +316,7 @@ N088 · Third, and go slowly here, because this one is easy to get half right. W
 N089 · Under the old Factories Act of nineteen forty-eight, a factory needed a Welfare Officer at five hundred or more workers. Under the OSHWC Code of two thousand and twenty and Rule fifty-seven of the OSHWC Central Rules of two thousand and twenty-six — notified on the eighth of May, two thousand and twenty-six — that headcount threshold was lowered to two hundred and fifty or more workers.
 > 1 C: comparison card "Old (Factories Act 1948, s. 49): Factory ≥ 500 workers → New (OSHWC Central Rules 2026, Rule 57): Factory, Mine, or Plantation ≥ 250 workers" [F4, F7]
 
-N090 · Wait — do not stop at the number two hundred and fifty! Listen to the three words right before it in Rule fifty-seven: the employer of every factory, mine, and plantation ordinarily employing two hundred and fifty or more workers must appoint a Welfare Officer.
+N090 · Wait — do not stop at the number two hundred and fifty. Listen to the three words right before it in Rule fifty-seven: the employer of every factory, mine and plantation ordinarily employing two hundred and fifty or more workers must appoint a Welfare Officer.
 > 1 G: three words glowing bright "FACTORY · MINE · PLANTATION" [F7]
 
 N091 · Try it on Shanthi's neighbour. A carton factory down the road has two hundred and eighty workers. Did it need a Welfare Officer under the old Act, and does it need one now?
@@ -305,8 +343,24 @@ N097 · Remember the old nineteen fifty-nine Employment Exchanges Act we pinned 
 N098 · And remember the Apprentices Act of nineteen sixty-one? Section two, clause twenty-six of the Code on Social Security explicitly carves out apprentices engaged under the Apprentices Act of nineteen sixty-one from the definition of employee — confirming that the nineteen sixty-one Act still stands on its own.
 > 1 N: "s. 2(26): carves out Apprentices Act, 1961 (still in force)" [F8]
 
-N099 · Next, three headline changes under the Code on Social Security. First, Fixed-Term Employees, or FTEs, hired for a fixed period. For regular staff, gratuity normally needs five years of service. Under Section fifty-three, that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service. So for the exam: one year, not five, and the amount is pro rata, in proportion to the time worked.
+N099 · Next come three headline changes under the Code on Social Security. First is Fixed-Term Employees, or FTEs. Regular staff normally need five years of service for gratuity, but under Section fifty-three that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service, and the amount is paid pro rata for the time worked.
 > 1 C: card "s. 53 · fixed term ends: five-year rule not needed, gratuity pro rata · Labour Ministry: eligible after 1 year" [F8, F9]
+
+N099a · How is gratuity counted? For every completed year of service, fifteen days' wages. And a month is taken as twenty-six working days. So the last monthly wage, times fifteen, divided by twenty-six, times the years.
+
+> 1 C: "Gratuity = last monthly wage × 15 ÷ 26 × completed years"
+
+N099b · An officer's last wage was twenty-six thousand rupees a month, and he worked for eight years. What is his gratuity?
+
+> 1 C: "₹26,000 · 8 years · gratuity = ?" · H: 14 s
+
+N099c · Twenty-six thousand divided by twenty-six is one thousand a day. Fifteen days make fifteen thousand. Eight years make one lakh twenty thousand rupees.
+
+> 1 B: calculator "26,000 ÷ 26 × 15 × 8 = 1,20,000"
+
+N099d · The slip is to divide by thirty. The law counts twenty-six days, because the weekly holidays are taken out.
+
+> 1 N: "÷ 30 ✗ · ÷ 26 ✓"
 
 N100 · Second, gig and platform workers, like the riders who bring your food. Sections one hundred and thirteen and one hundred and fourteen bring them under social security. The Code calls their platform companies aggregators. An aggregator contributes one to two per cent of its annual turnover, but never more than five per cent of what it pays, or has to pay, to these workers.
 > 1 C: card "ss. 113–114 · Gig & Platform Workers · Aggregator contribution: 1–2% of annual turnover, capped at 5% of amount paid/payable" [F5, F9]
@@ -347,7 +401,7 @@ N111 · A formal letter of appointment, in the prescribed format. A message with
 > 1 N: "Q2: letter of appointment in the prescribed format" [F6]
 
 N112 · Question three: is the payroll clerk right about Meera? Give the section.
-> 1 N: "Case Q3: is the clerk right about Meera? Which section?" · H: 6 s
+> 1 N: "Case Q3: is the clerk right about Meera? Which section?" · H: 8 s
 
 N113 · No. Section fifty-three of the Code on Social Security. The five years are not needed when a fixed term ends, so Meera gets gratuity pro rata for her fourteen months. The clerk is using the rule for regular employees.
 > 1 N: "Q3: No · s. 53, fixed term ended: gratuity pro rata, five years not needed" [F8, F9]
@@ -359,7 +413,7 @@ N115 · Vertical or external fit is present on hiring because recruitment aligns
 > 1 N: "Q4: Vertical/External fit present (hiring) · Horizontal/Internal fit broken (appraisal clash) ✓" [F2]
 
 N116 · Question five: Shanthi does two things. First, she redesigns the appraisal sheet so that it serves the digital goal. Then she sits with the staff and helps them let go of the old way of working. Which of Ulrich's four roles is the first, and which is the second?
-> 1 N: "Case Q5: redesign appraisal for the goal → ? · help staff let go of old habits → ?" · H: 7 s
+> 1 N: "Case Q5: redesign appraisal for the goal → ? · help staff let go of old habits → ?" · H: 9 s
 
 N117 · The first is the Strategic Partner, because she ties an HR system to the business strategy. The second is the Change Agent, because she carries people through a change.
 > 1 N: "Q5: Strategic Partner + Change Agent ✓" [F1]
@@ -370,7 +424,7 @@ N118 · Six short questions to finish, on points the case did not touch.
 > 1 C: round title "Six Questions · Past-Exam Style"
 
 N119 · Question one: under Dave Ulrich's nineteen ninety-seven model, which role focuses on day-to-day operations and people, formally termed the management of employee contribution?
-> 1 N: "Q1: Day-to-day + People ('management of employee contribution') → Ulrich role?" · H: 4 s
+> 1 N: "Q1: Day-to-day + People ('management of employee contribution') → Ulrich role?" · H: 5 s
 
 N120 · Employee Champion.
 > 1 N: "Q1: Employee Champion ✓" [F1]
@@ -410,8 +464,9 @@ N130 · No. A Welfare Officer may not appear for the management against workers,
 N131 · Let us pull the day at Shanthi's office together. It had five big parts. Say as many of them as you can before I do.
 > 1 S: blank Mind Map with "Narmada Bank · Regional HR, Bengaluru" at centre and 5 empty branches · H: 12 s
 
-N132 · First, HR roles — Ulrich's four chairs, the four parallel banking-exam labels, HR as an enabler, and line versus staff. Second, Pareek and Rao's Technical, Managerial, and Personality attributes. Third, Strategic HRM — Ulrich and Lake's triangle, Technical versus Strategic HRM and HPWS, vertical versus horizontal fit, and HR climate surveys. Fourth, India's HR journey from nineteen twenty-three through nineteen seventy-five at Larsen and Toubro and State Bank of India. And fifth, the Four Labour Codes effective twenty-first November two thousand and twenty-five — especially the OSHWC Welfare Officer trap and Social Security Code rules for Fixed-Term Employees and gig workers.
+N132 · All five parts stand on the summary card: HR roles including Ulrich's four chairs and line versus staff, Pareek and Rao's three HRD attributes, Strategic HRM with vertical and horizontal fit, India's HR journey from nineteen twenty-three to nineteen seventy-five and the Four Labour Codes effective twenty-first November two thousand and twenty-five.
 > 1 M: reveal all 5 nodes "HR Roles & Enabler" · "Pareek & Rao Attributes" · "SHRM & Fit" · "India HR Timeline" · "Four Labour Codes (2025/2026)"
+> 1 M: centre "HR Roles and Codes" · "Ulrich 1997 Four Roles: Strategic Partner and Administrative Expert; Employee Champion and Change Agent; Axes Future vs Day-to-day, Process vs People; Banking Core, People, Organisational, Transformation" · "HRD Roles and Attributes: Supportive, System, Managerial, Competence, Process roles; Pareek 1990 line managers, four growth ways; Pareek Rao Technical, Managerial, Personality attributes; Concern for excellence is Personality attribute" · "Strategic HRM: Ulrich Lake 1990 strategy, capabilities, practices; Becker Huselid Ulrich Technical vs HPWS; Vertical strategy fit, Horizontal bundling fit; SHRM nine competencies People, Character, Job" · "India HR Timeline: 1923 Workmen Compensation Act earliest; 1948 ESI and Factories Sec 49; 1959 Employment Exchanges, 1961 Apprentices Act; 1975 L&T SBI, 1985 NHRDN, 1990 AHRD" · "Four Labour Codes: 29 laws, 4 codes, 21 Nov 2025; Wages, IR, OSHWC, Social Security Codes; IR replaced 1926, 1946, 1947 Acts; EPF covers 20 staff, climate survey" · "OSHWC Code 2020: Replaces 13 laws, formal appointment letter; Inspector-cum-Facilitator replaces old inspector role; Welfare Officer 250 factory, mine, plantation (trap); Rule 57 of 8 May 2026" · "Social Security Code: Replaces 9 laws, Sec 139 Career Centres; Sec 2(26) excludes apprentices, FTE 1 year; Sec 53 gratuity wage x 15/26 (trap); Sec 113-114 gig 1-2% cap 5%"
 
 N133 · Four short lines to keep sharp before exam day. Strategy, Systems, People, Change: Ulrich's four chairs. HR builds the road; line managers drive the car. Vertical aims up at business goals; horizontal links practices side by side. And two fifty, only in a factory, a mine or a plantation.
 > 1 C: 4-hook summary card

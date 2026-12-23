@@ -1,6 +1,6 @@
 # A06 · "Same Average, Wildly Different Risk: Range, Quartile Deviation, and Mean Deviation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A06_r1.md`), corrected by Claude; every sum checked · blind listening r1 9/9/–/9, every point fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A06_r1.md`), corrected by Claude; every sum checked · blind listening r1 9/9/–/9, every point fixed
 - Syllabus: A3.7, A3.8, A3.9. Facts with opened sources: `gemini_ABM_SCRIPT_A06_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Betwa Bank, Jhansi: Brijesh, Priyanka, Nilesh.
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · At Gomti Bank's Lucknow branch, Dheeraj finishes last class's homework note in two lines: with a mean of forty-two thousand rupees and a median of thirty-nine thousand, three times thirty-nine thousand is one lakh seventeen thousand, minus two times forty-two thousand which is eighty-four thousand, giving an estimated mode of thirty-three thousand rupees.
+N001 · At Gomti Bank's Lucknow branch, Dheeraj finishes last class's homework note using three median minus two mean. With a mean of forty-two thousand rupees and a median of thirty-nine thousand, three times thirty-nine thousand is one lakh seventeen thousand, minus two times forty-two thousand which is eighty-four thousand, giving an estimated mode of thirty-three thousand rupees.
 
 > 1 S: Lucknow credit desk; Dheeraj closes A05 notebook · N: "Mode ≈ 3(39,000) − 2(42,000) = ₹33,000"
 
@@ -18,7 +18,7 @@ N002 · Open a fresh page beside Dheeraj today — we have spent three classes f
 
 > 2 C: "CAIIB Advanced Bank Management · Module A · Range, Quartile Deviation & Mean Deviation (IGNOU Unit 2 & Unit 14) · May / June 2027"
 
-N003 · Regional Credit Head Kalpana sends Alka a two-line branch comparison: Lucknow Main and Kanpur Road both report the exact same average small-business loan of twenty-five lakh rupees.
+N003 · Regional Credit Head Kalpana sends Alka a two-line branch comparison: Lucknow Main and Kanpur Road both report the same average small-business loan of twenty-five lakh rupees.
 
 > 3 S: Alka reading Kalpana's two-branch memo · B: "Lucknow Main Mean = ₹25L · Kanpur Road Mean = ₹25L"
 
@@ -80,7 +80,7 @@ N017 · First find the sum on your calculator: sixty-eight plus twelve equals ei
 
 > 17 N: "Calc: 68 + 12 = 80 · 56 ÷ 80 = 0.70"
 
-N018 · Let us double-check that by halving both numbers: half the range is twenty-eight and the mid-range is forty, and twenty-eight divided by forty is still zero point seven zero — exact match.
+N018 · Let us double-check that by halving both numbers. Half the range is twenty-eight, and the mid-range, which is half of their sum, is forty. Twenty-eight divided by forty gives zero point seven zero again.
 
 > 18 B: Check — "Half-range 28 ÷ Mid-range 40 = 0.70"
 
@@ -150,7 +150,7 @@ N034 · On the calculator: forty-four plus twenty-four equals sixty-eight. Now d
 
 > 34 N: "Calc: 44 + 24 = 68 · 20 ÷ 68 = 0.2941 (29.41%)"
 
-N035 · Double-check using the mid-quartile: quartile deviation ten divided by mid-quartile thirty-four also equals zero point two nine four one. Notice the twin pattern: difference over sum builds both range and quartile coefficients.
+N035 · Double-check using the mid-quartile, which is half of their sum: quartile deviation ten divided by mid-quartile thirty-four also equals zero point two nine four one. Notice the twin pattern: difference over sum builds both range and quartile coefficients.
 
 > 35 C: "Difference over Sum builds both Range and Quartile coefficients"
 
@@ -208,7 +208,7 @@ N048 · Now compute the unit-free coefficient of mean deviation: divide the mean
 
 > 48 C: "Coeff. of MD (from Mean) = MD ÷ Mean · 4.8 ÷ 16 = 0.30"
 
-N049 · Now watch one property that has come up in past exams: what happens if we measure mean deviation of the exact same five numbers from their median instead of their mean?
+N049 · Now watch one property that has come up in past exams. What happens if we measure the mean deviation of those same five numbers from their median instead of their mean?
 
 > 49 G: Switch reference point from Mean (16) to Median (14) on "10, 12, [14], 18, 26"
 
@@ -226,7 +226,7 @@ N052 · Remember both rules together: mean deviation is always least when measur
 
 N053 · Now your turn with four numbers: daily cheque-clearing counts at Lucknow's counter over four days are twelve, sixteen, twenty, and thirty-two. Find the mean deviation from the mean and its coefficient.
 
-> 53 B: "4 Daily Clearing Counts: 12, 16, 20, 32 → Find MD from Mean & Coeff. of MD" · H: 15 s
+> 53 B: "4 Daily Clearing Counts: 12, 16, 20, 32 → Find MD from Mean & Coeff. of MD" · H: 25 s
 
 N054 · First find the mean: twelve plus sixteen plus twenty plus thirty-two equals eighty, divided by four gives twenty.
 
@@ -236,7 +236,7 @@ N055 · Now take the positive gaps from twenty: eight, four, zero, and twelve. A
 
 > 55 C: "Calc: |x − 20| = 8, 4, 0, 12 → Sum = 24 ÷ 4 = 6 (MD) · 6 ÷ 20 = 0.30"
 
-N056 · Balance check on your answer: twelve and sixteen sit twelve units below twenty, while thirty-two sits twelve units above twenty; twelve plus twelve equals twenty-four, divided by four is six — exact match.
+N056 · Balance check on your answer: twelve and sixteen sit twelve units below twenty, while thirty-two sits twelve units above twenty. Twelve plus twelve equals twenty-four, and divided by four that gives six again.
 
 > 56 N: "Balance check: 12 below + 12 above = 24 ÷ 4 = 6"
 
@@ -292,7 +292,7 @@ N068 · Eighteen minus ten equals eight days, divided by two gives a quartile de
 
 N069 · Question three: on the Jhansi figures standing on the board, compute the coefficient of quartile deviation for both desks — retail has quartiles ten and eighteen, while small enterprises have quartiles twelve and twenty-six — and state which desk is actually more consistent for typical borrowers.
 
-> 69 B: "Q3: Retail (Q1=10, Q3=18) vs MSME (Q1=12, Q3=26) → Coeff. of QD & More Consistent Desk" · H: 15 s
+> 69 B: "Q3: Retail (Q1=10, Q3=18) vs MSME (Q1=12, Q3=26) → Coeff. of QD & More Consistent Desk" · H: 25 s
 
 N070 · For retail, eight divided by twenty-eight equals zero point two eight five seven. For small enterprises, fourteen divided by thirty-eight equals zero point three six eight four. Because zero point two eight five seven is smaller, the retail desk is actually far more consistent once that single court-stuck outlier is set aside. Many pick the small-enterprise desk after being fooled by retail's wide forty-day range.
 
@@ -328,7 +328,32 @@ N077 · The range, because it relies exclusively on the single highest and singl
 
 > 77 C: "Ans 1: Range (uses only L and S)"
 
-N078 · Question two: in statistics, what is the exact name of the formula third quartile minus first quartile, without dividing by two?
+N077a · The papers have asked it another way too, with no range in the options. Then choose variance. It squares every distance, so one far value becomes very large.
+
+
+> 1 C: "Most affected by extremes: range · not in the options? → variance"
+
+N077b · We called such a far value an outlier, one figure very different from all the others.
+
+
+> 1 S: dots together, one dot far away "outlier"
+
+N077c · There is a simple rule to spot one. Take the gap from the first quartile to the third quartile, and multiply it by one point five. Go that far below the first quartile, and that far above the third. Anything outside those fences is an outlier.
+
+
+> 1 C: "Outlier: below Q1 − 1.5 × IQR, or above Q3 + 1.5 × IQR"
+
+N077d · The first quartile is ten days, and the third is eighteen. One file took thirty-five days. Is it an outlier?
+
+
+> 1 C: "Q1 = 10 · Q3 = 18 · one file: 35 days · outlier?" · H: 15 s
+
+N077e · Eighteen minus ten is eight, and eight times one point five is twelve. Eighteen plus twelve gives an upper fence of thirty. Thirty-five sits outside thirty, so yes, it is an outlier.
+
+
+> 1 B: "8 × 1.5 = 12 · 18 + 12 = 30 · 35 > 30 → outlier"
+
+N078 · Back to our quick checks. Question two: in statistics, what is the exact name of the formula third quartile minus first quartile, without dividing by two?
 
 > 78 B: "Q2: What is (Q3 − Q1) called?" · H: 5 s
 
@@ -377,6 +402,8 @@ N088 · Before we close Lucknow's spread ledger, pause and name the four dispers
 N089 · They are the range, the interquartile range and quartile deviation, the mean deviation — from both mean and median — and their unit-free relative coefficients.
 
 > 89 C: "1. Range · 2. IQR & Quartile Deviation · 3. Mean Deviation · 4. Relative Coefficients"
+
+> 1 M: centre "Range Quartile Mean Deviation" · "Absolute vs Relative: Absolute keeps units, relative is unit-free; Smaller relative measure means steadier consistency" · "Range: Range = Largest minus Smallest; Coefficient = (L-S)/(L+S); Wrecked by outliers, fails on open-ended tables" · "IQR and Quartile Deviation: IQR = Q3-Q1, QD halves it (trap); Coefficient of QD = (Q3-Q1)/(Q3+Q1); Only spread working on open-ended tables; Outlier fences sit 1.5*IQR beyond Q1, Q3" · "Mean Deviation: MD = sum |x-avg|/N, grouped uses f*m; Least when measured from Median (trap); Coefficient = MD divided by average used; Ignores minus signs, cannot combine algebraically"
 
 N090 · One quick homework thought for your notebook before next class: if a branch loan-turnaround table has an open-ended top class reading above sixty days, explain in one sentence why you can still compute quartile deviation even though you cannot compute range.
 

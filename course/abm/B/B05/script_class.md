@@ -1,5 +1,5 @@
 # B05 · "Career Path, Talent Management, and Succession Planning" · CLASS EDITION (r1, with cue sheet)
-- Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9; last open facts read in open papers: Schein's eight anchors (PMC5600941, PMC9821735), Hankin 1997 (PMC6372409), replacement against succession planning (PMC4825495, PMC13183841)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9; last open facts read in open papers: Schein's eight anchors (PMC5600941, PMC9821735), Hankin 1997 (PMC6372409), replacement against succession planning (PMC4825495, PMC13183841)
 - Plan: gemini_ABM_PLAN_B_r1.md §B05 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B04 → B05 → B06.
 - Syllabus: B2.4 (Career Path Planning — career planning vs management vs development, four career stages and book variations, Driver's four career concepts, Schein's career anchors, Rousseau's psychological contract, Dalton–Thompson–Price four career roles), B2.6 (Talent Management — McKinsey 'War for Talent', Kahn's employee engagement, Ulrich's multiplicative 3 Cs of Talent vs Attracting/Retaining 3 Cs), B2.7 (Succession Planning — succession vs career vs replacement planning, Kurt Lewin's 3-step change model, knowledge management link).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B05_r1_part2.md, rows cited as [F1]–[F11]. Sums: one conceptual multiplicative illustration for Ulrich's 3 Cs (explicitly framed as a way to picture the idea, not a measured score; verified two ways with basic calculator key presses).
@@ -80,7 +80,7 @@ N020 · Stage four is Disengagement, above sixty or so. The officer slowly hands
 N021 · Keep those four words in order with one short line: Explore, Establish, Maintain, Disengage, four chapters of a working life.
 > 1 C: hook card 1 "Explore, Establish, Maintain, Disengage — four chapters of a working life"
 
-N022 · The names and ages change from book to book. One university text says trial, advancement, mid-career and late career. Douglas Hall has five stages: entry, progress, mid-career, later career, and end of career. So if an option uses a different label, match the idea and not the birthday.
+N022 · The names and ages change from book to book. One university text says trial, advancement, mid-career and late career. Douglas Hall has five stages. They begin with entry and progress. Then come mid-career and later career, and last, the end of career. So if an option uses a different label, match the idea and not the birthday.
 > 1 N: "Note: books differ on labels & ages (Trial/Advancement/Mid/Late · Hall: Entry→Progress→Mid→Later→End)" [F2] [F3]
 
 N024 · Karthik and Ananya are only a few desks apart, and yet the same order would make one of them happy and the other one leave. Why? Because, as Michael Driver showed, people carry four very different pictures of what a good career looks like.
@@ -302,7 +302,11 @@ N100 · You know this from cricket. The substitute who runs on when a fielder tw
 N101 · And there is something no chart can hold. The treasury head knows which dealer to call when the market freezes, and it is written nowhere. Saving that knowledge before he retires is Knowledge Management, and it needs people, process and structure working together.
 > 1 N: "Knowledge Management: people, process & structure preserving retiring know-how"
 
-N102 · So Raghavan calls a zonal meeting and announces a change. From now on, officers can grow on two ladders: the branch management ladder, or a specialist ladder for treasury and credit. And for the top posts, seniority alone will not be enough.
+N101a · Some books make the list longer, five parts. They add the technology that stores the knowledge, and a culture in which people like to share it.
+
+> 1 C: "Knowledge Management: people · process · structure · technology · culture of sharing"
+
+N102 · To put these new career and succession plans into action across the zone, Raghavan calls a zonal meeting and announces a change. From now on, officers can grow on two ladders: the branch management ladder, or a specialist ladder for treasury and credit. And for the top posts, seniority alone will not be enough.
 > 1 S: Zonal meeting room · several senior managers frown and murmur against changing the old seniority rule
 
 N103 · The room goes quiet. Then an old hand says: sir, we have always gone by seniority. Why disturb what is working?
@@ -329,7 +333,7 @@ N109 · Three steps, then: that is Lewin. If a question speaks of eight steps, i
 N110 · Our last memory line: Unfreeze the old, Move to the new, Refreeze to make it stay.
 > 1 C: hook card 4 "Unfreeze the old, Move to the new, Refreeze to make it stay"
 
-N111 · Back in Mysuru, a second email arrives. Karthik's transfer is cancelled. He joins the pool for the treasury post, with the retiring head as his mentor for two years. And Ananya gets three years of planned postings, credit, operations, then retail, on her way to a branch of her own. Two officers, two different ladders.
+N111 · Back in Mysuru, a second email arrives. Karthik's transfer is cancelled, and he joins the pool for the treasury post with the retiring head as his mentor for two years. Ananya gets three years of planned postings — credit, operations, and retail — on her way to a branch of her own. Two officers, two different ladders.
 > 1 S: Karthik closes his resume draft and opens the treasury succession brief; Ananya marks her three-year plan
 
 N113 · Check this one. A bank picks six officers for one future post. For three years it gives them special postings and a guide. Then the general manager retires early, and on that same day a name is taken from a chart, for four weeks. Which part is succession planning, and which part is replacement planning?
@@ -434,10 +438,11 @@ N143 · Exploration, Establishment, Maintenance, Disengagement.
 N144 · Before we close, go back over it yourself. Five big parts, from the stages of a career to a block of ice. Try to name them before I do.
 > 1 M: empty map, five branches · H: 10 s
 
-N145 · One, the stages, and Driver's four pictures of a career. Two, Schein's anchors, and the promise nobody wrote down. Three, the four roles, from Apprentice to Sponsor. Four, talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. And five, succession, replacement, and Lewin's block of ice.
+N145 · One is the stages and Driver's four pictures of a career. Two is Schein's anchors and the promise nobody wrote down. Three is the four roles from Apprentice to Sponsor. Four is talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. Five is succession, replacement, and Lewin's block of ice.
 > 1 M: reveal all 5 nodes "Career Stages & Driver" · "Schein Anchors & Contract" · "4 Career Roles" · "Talent, Kahn & Both 3 Cs" · "Succession & Lewin"
+> 1 M: centre "Careers and Talent Management" · "Career Stages: Planning individual, Management bank, Development shared; Exploration under 30, Establishment 30-45; Maintenance 45-60, Disengagement over 60; Hall model divides career into 5 stages" · "Driver Career Concepts: Linear upward climb in hierarchy; Steady-state deep craft, not frequent shifts (trap); Spiral moves across related fields; Transitory frequent moves across unrelated fields" · "Anchors and Contract: Schein eight career anchors, five original; Technical, Managerial, Autonomy, Security, Entrepreneurial; Three added Service, Pure Challenge, Lifestyle; Rousseau Psychological Contract Transactional vs Relational" · "Four Career Roles: Dalton, Thompson, and Price four roles; Apprentice works under dependence; Colleague works with independence; Mentor guides juniors, Sponsor sets direction" · "Talent and Engagement: McKinsey 1997 War for Talent, Hankin; Kahn 1990 Meaningfulness, Safety, and Availability; Ulrich Competence x Commitment x Contribution (trap); Retention 3 Cs Compensation, Career, Culture" · "Succession and Knowledge: Succession long-term pool 2-5 years; Replacement short-term stand-in chart; Career-linked training cuts staff attrition; Knowledge Management people, process, structure, tech, culture" · "Change Models: Kurt Lewin three-step change model; Unfreezing, Changing or Moving, and Refreezing; John Kotter eight-step change model"
 
-N146 · Take the four lines with you. Explore, Establish, Maintain, Disengage, four chapters of a working life. Apprentice learns, Colleague stands alone, Mentor lifts juniors, Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution, multiply, never add. Unfreeze the old, Move to the new, Refreeze to make it stay.
+N146 · Take the four lines with you. A working life has four chapters: Explore, Establish, Maintain, Disengage. The Apprentice learns and the Colleague stands alone. The Mentor lifts juniors and the Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution. Multiply them, never add. And for any change: unfreeze the old, move to the new, refreeze to make it stay.
 > 1 C: 4-hook summary card
 
 N147 · Something small to do before your next working day. Write down the one anchor you would not give up, and one skill you want to go deeper in this year.

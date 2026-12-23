@@ -68,6 +68,21 @@ N014 · The bank buys, so take the lower rate from both pairs. One point zero ni
 
 > 1 B: "Method 1: 1.0920 × 86.20 = 94.1304"
 
+N014a · Keep these two pairs in mind for one more kind of sum, a profit from three currencies. A dealer starts with ninety-three lakh fifty thousand rupees. The market gives him one dollar for eighty-five rupees, one euro for one point one dollars, and ninety-four rupees for one euro.
+
+
+> 1 S: triangle "rupee → dollar → euro → rupee" · 2 C: "₹93,50,000 · USD/INR 85 · EUR/USD 1.10 · EUR/INR 94"
+
+N014b · He goes round once: rupee, dollar, euro, and back to rupee. How much more does he have?
+
+
+> 1 C: "Round the triangle: profit = ?" · H: 12 s
+
+N014c · Divide by eighty-five: one lakh ten thousand dollars. Divide by one point one: one lakh euros. Times ninety-four: ninety-four lakh rupees. He gains fifty thousand. It is compound arbitrage, because three currencies are in it.
+
+
+> 1 B: calculator "93,50,000 ÷ 85 ÷ 1.10 × 94 = 94,00,000 · profit ₹50,000"
+
 N016 · Now forwards. Until October twenty twenty-six, a customer could cancel a forward contract and book it again. Since the tenth of October, a cancelled rupee forward cannot be booked again, with any bank.
 
 > 1 C: "Old vs New (1) · Oct 2026: Cancelled rupee forward CANNOT be rebooked"
@@ -130,6 +145,30 @@ N031 · And it is not a cost. He gets it back against his income tax.
 
 > 1 G: "TCS = Rs 16,000 (2% on Rs 8 lakh excess only)"
 
+N031a · Not every bill abroad is LRS. A company pays a foreign consultant. Without asking RBI, it can pay up to ten million dollars for an infrastructure project, and one million for any other. LRS is only for persons.
+
+
+> 1 C: "Company, consultancy from abroad: USD 10 million per infrastructure project · USD 1 million others"
+
+N031b · Two payments. A daughter travels with her father for his operation abroad, and needs money for her stay. And a businessman wants to pay the first costs of opening his company's branch abroad. Which one fits under LRS?
+
+
+> 1 C: "Daughter with a patient · costs of a new branch abroad · which is LRS?" · H: 6 s
+
+N031c · The daughter's. The branch is the company's own business.
+
+
+> 1 C: "Attendant of a patient ✓ · company's branch costs ✗"
+
+N031d · And if a man invests abroad under LRS, and the income lies there unused? He can invest it again. If he does not, he must bring it back within one hundred eighty days.
+
+
+> 1 C: "LRS income not reinvested: bring it back in 180 days" [LRS Master Direction para 17]
+
+N031e · One more from this table. A man lends rupees to his son, who is an NRI. The son may use the money in India, but not for everything. No chit fund and no Nidhi company. No farming or plantation. And no business in real estate, farm houses or development rights.
+
+> 1 C: "Rupee loan to an NRI relative ✗ chit fund · Nidhi company · agriculture / plantation · real estate business · farm houses · TDRs"
+
 ## Branch Three (Two O'Clock) · People Abroad
 
 N032 · Two o'clock is people abroad. Meera works as a nurse in Dubai and gets rent from her flat in Kochi. Where does the rent go: her NRE account or her NRO account?
@@ -160,6 +199,49 @@ N039 · Income tax counts only the days he is in India, and does not ask why. An
 
 > 1 C: "Old vs New (6) · Income-tax Act 2025: 'tax year' replaces 'previous year' · Counts physical days"
 
+N039a · A few more questions from this counter. Meera wants a rupee loan in India. Into which account can the bank pay the money, NRE or NRO? And can she buy farm land with it?
+
+
+> 1 B: "Loan to an NRI · NRE or NRO? · farm land?" · H: 6 s
+
+N039b · Only NRO. And no farm land, no plantation, no real estate business. For personal needs, or her own business here, yes.
+
+
+> 1 C: "Loan to NRI: credit NRO, never NRE · personal or own business ✓ · farming, plantation, real estate business ✗"
+
+N039c · Her brother in Kochi holds her Power of Attorney. He can pay her local bills, and send money abroad to Meera herself. To nobody else abroad. He can't make a gift from the account, and he can't open a new NRE or FCNR B account in her name.
+
+
+> 1 C: "Resident PoA holder: local bills ✓ · remit to the holder herself ✓ · gifts ✗ · new account ✗"
+
+N039d · She lands with twenty thousand dollars in her bag. When does she need the Currency Declaration Form? Above five thousand dollars in notes, or above ten thousand in all, with traveller's cheques. So here, yes. With that form, the dollars can go into her NRE account.
+
+
+> 1 C: "CDF: notes > USD 5,000, or notes + cheques > USD 10,000"
+
+N039e · Who must ask RBI before opening an account here? A person or company from Pakistan, and a company from Bangladesh. A person from Bangladesh does not need to ask, if the visa and the residence permit are valid.
+
+
+> 1 C: "RBI approval first: Pakistan (persons, entities) · Bangladesh (entities) · Bangladesh person: valid visa + permit"
+
+N039f · Vikram is home now, with dollars in his RFC Domestic account. Next year he moves abroad again. That balance can go back into an NRE or an FCNR B account.
+
+
+> 1 C: "Resident again → non-resident: RFC(D) balance → NRE / FCNR(B)"
+
+N039p · What is this RFC Domestic account? A resident comes back from a trip with some dollars left, or he gets a gift in dollars from abroad. He can keep them in this account, as foreign money. But not for long. What comes in during one month must be changed into rupees by the last day of the next month, except what he needs for an allowed payment.
+
+> 1 C: "RFC(D): resident individual · leftover travel money, gifts, honorarium from abroad · convert to ₹ by the last day of the NEXT month"
+
+N039g · And two old report names. STAT five was the return for FCNR B deposits. STAT eight was for NRE and NRO. Today one monthly return, NRD-CSR, covers non-resident deposits.
+
+
+> 1 C: "Old: STAT 5 = FCNR(B) · STAT 8 = NRE / NRO · now: NRD-CSR, monthly"
+
+N039h · A paper gave the pairs and asked which one is wrong. It had STAT six for FCNR B. Wrong, that is STAT five. And BAL was the statement of balances in the bank's nostro and vostro accounts.
+
+> 1 C: "STAT 5 = FCNR(B) · STAT 8 = NRE / NRO · BAL = nostro and vostro balances · ✗ STAT 6 for FCNR(B)"
+
 ## Branch Four (Three O'Clock) · Trade Documents
 
 N040 · Three o'clock is trade documents. Meena sells CIF Rotterdam. The ship leaves Chennai, and two days later a storm sinks her container. Whose loss is it?
@@ -174,6 +256,14 @@ N042 · Incoterms twenty twenty has eleven rules: seven for any transport, and f
 
 > 1 C: "Old vs New (7) · Incoterms 2020: 11 rules (7 any mode, 4 sea) · DPU replaces DAT"
 
+N042a · Two more changes came in twenty twenty. Under FCA, the buyer can tell his carrier to give the seller an on-board bill of lading, because many letters of credit ask for one. And in FCA and the three D rules, the seller or buyer may use his own truck.
+
+> 1 C: "Incoterms 2020: FCA with on-board bill of lading · own transport allowed in FCA, DAP, DPU, DDP"
+
+N042b · And one trap. DDP is the most the seller can do, but he does not unload. The buyer does. Only in DPU does the seller unload.
+
+> 1 C: "DDP: seller pays import duty, buyer unloads · DPU: seller unloads, buyer pays import duty"
+
 N043 · UCP six hundred has thirty-nine articles. The old one, UCP five hundred, had forty-nine. And today every letter of credit is irrevocable, unlike the old days.
 
 > 1 C: "Old vs New (8) · UCP 600: 39 articles, all irrevocable (old UCP 500: 49 articles, revocable allowed)"
@@ -181,6 +271,29 @@ N043 · UCP six hundred has thirty-nine articles. The old one, UCP five hundred,
 N044 · Three numbers from the same class. The bank gets five banking days to check. It sends one refusal notice, with all the faults in it. And original transport documents must come within twenty-one days of shipment.
 
 > 1 N: "Revisit the class on UCP 600 checking and dates for full calendar drills"
+
+N044a · The bill of lading comes back in paper after paper, for its three jobs. It is a receipt: the goods are on the ship. It shows the contract of carriage. And it is a document of title: whoever holds it can claim the goods.
+
+
+> 1 C: "Bill of lading: receipt for the goods · evidence of the contract of carriage · document of title"
+
+N044b · Must its date and the date of shipment be the same?
+
+
+> 1 C: "Bill of lading date = shipment date, always?" · H: 5 s
+
+N044c · Not always. If there is a separate on-board note with its own date, that date is the shipment date.
+
+
+> 1 C: "Dated on-board note → that is the shipment date" [UCP 600, Article 20]
+
+N044d · And what is written on it? The goods, the ship, and the signature of the carrier or his agent. If the letter of credit asks, its number and the issuing bank's name too. The seller hands over the full set of originals. The non-negotiable copies are only for information; nobody can claim goods with them.
+
+> 1 C: "Bill of lading: goods moved · full set of originals + non-negotiable copies · signed by carrier / agent · LC number and issuing bank if asked"
+
+N044e · A paper also asked history. Banks look at documents on their face. Which edition of the rules first used those words? The answer given was UCP two hundred twenty-two, the edition of nineteen sixty-two.
+
+> 1 C: "'On their face' first in UCP 222 (1962), recalled answer"
 
 ## Branch Five (Four to Six O'Clock) · Exporters and Importers
 
@@ -191,6 +304,21 @@ N045 · Four, five and six o'clock belong together: exporters, importers, and th
 N046 · Nine months from shipment. With a rupee invoice, twelve. The bank follows her bill in EDPMS. For an importer's payment it is IDPMS. E for export, I for import.
 
 > 1 C: "Pair 3 · EDPMS (exports) vs IDPMS (imports) · Realisation: 9 months normal, 12 months in INR"
+
+N046a · And when Meena's money has come, the bank sends an electronic certificate to the foreign trade office, DGFT. It is called e-BRC, the bank realisation certificate. She needs it for her export benefits.
+
+
+> 1 C: "e-BRC: electronic bank realisation certificate · bank → DGFT"
+
+N046b · Suppose Meena takes her goods to a trade fair in Paris and sells them there. She may open a foreign currency account abroad for that money. After the fair closes, how long can she keep it there?
+
+
+> 1 S: Meena's stall at a trade fair · "account abroad for sale proceeds" · H: 5 s
+
+N046c · One month from the day the fair closes. Then the balance must come home to India.
+
+
+> 1 C: "Exhibition / trade fair account: bring the balance home within 1 month of closing"
 
 N047 · October twenty twenty-six changed this branch the most. The old twenty-one days to give the export documents to the bank? Now each bank decides, in its own policy.
 
@@ -246,6 +374,11 @@ N059 · Do not mix up ECB with foreign direct investment, FDI. An ECB is a loan,
 
 > 1 C: "Pair 4 · ECB (foreign debt, MAMP, repayment) vs FDI (equity ownership, Form FC-GPR 30d)"
 
+N059a · And the third kind, the portfolio investor, FPI. It buys shares and bonds in the market, and may hold them for a short time or a long time. Both are allowed.
+
+
+> 1 C: "FPI: buys in the market · short term and long term both allowed"
+
 ## Branch Seven (Eight O'Clock) · Insurance and Risk
 
 N060 · Eight o'clock is insurance and risk. ECGC protects Meena with a policy. What does it give to the bank that lends to her?
@@ -255,6 +388,24 @@ N060 · Eight o'clock is insurance and risk. ECGC protects Meena with a policy. 
 N061 · A cover, called ECIB. Old books call it a guarantee. The policy protects the exporter if the buyer fails. The cover protects the bank if the exporter fails.
 
 > 1 C: "Old vs New (15) · ECGC for banks = Cover (ECIB) · Surety Cover & EF Cover (old: EPG & EFG) · Small exporter WT: 90%"
+
+N061t · Very large exporters have their own policy, the Export Turnover Policy. Who can take it? One who pays a premium of twenty lakh rupees or more in a year. An older paper had ten lakh. Today it is twenty.
+
+> 1 C: "Export Turnover Policy: premium ≥ ₹20 lakh a year · old answer ₹10 lakh ✗"
+
+N061a · ECGC also covers exporters who sell IT services, not goods. There are two policies. One for a specific customer, one for many customers. The papers call them SITES and MITES. S for single, M for multi.
+
+
+> 1 C: "IT-enabled services: Specific Customer (SITES) · Multi Customer (MITES)"
+
+N061b · Both pay eighty per cent, and both run for twelve months. They cover commercial and political risk.
+
+
+> 1 C: "80% cover · 12 months · commercial + political risk"
+
+N061p · And three letters: SAL. Specific Approval List. These are exporters with whom ECGC has had trouble. If a bank wants cover on a loan to one of them, it must first ask ECGC.
+
+> 1 C: "SAL = Specific Approval List (ECGC): bank needs ECGC's prior approval for these exporters"
 
 ## Branch Eight (Nine O'Clock) · Referees
 
@@ -284,6 +435,11 @@ N067 · Two traps here. A bank could once open only one IBU. That limit went awa
 
 > 1 C: "Old vs New (16b) · Old 1-IBU limit gone (Jul 2023) · No RBI LOLR · Non-individual CRR/SLR exempt · RDRR 3%"
 
+N067a · Some papers still use the old name, Offshore Banking Unit, OBU. Read it as IBU.
+
+
+> 1 C: "OBU (old name) = IBU"
+
 ## Branch Ten (Eleven O'Clock) · Pipes and Plumbing
 
 N068 · Eleven o'clock, the last stop: accounts abroad and payment systems. An Indian bank talks about its own dollar account in New York. Is it Nostro, Vostro or Loro?
@@ -301,6 +457,28 @@ N070 · Two strict rules. No bank may keep an account relation with a shell bank
 N071 · And remember what SWIFT does. It carries the message; the accounts move the money. Since November twenty twenty-five, those messages use a new format, ISO two zero zero two two.
 
 > 1 C: "Old vs New (16c) · ISO 20022 replaced MT (Nov 2025) · T2 replaced TARGET2 · EDPMS/IDPMS cover services too"
+
+N071a · Banks also report. FETERS, every fortnight, on forex transactions. And IBS, International Banking Statistics, every quarter, on what the bank owes and is owed abroad.
+
+
+> 1 C: "FETERS: fortnightly · IBS: quarterly"
+
+N071p · In FETERS every transaction carries a purpose code: why did this money move? The bank uploads it on RBI's portal, bop dot rbi dot org dot in. Payments abroad by card and UPI go in a separate one, FETERS Cards, every month, within seven working days.
+
+> 1 C: "FETERS: fortnightly, purpose codes, bop.rbi.org.in · FETERS-Cards: monthly, within 7 working days"
+
+N071q · I-F-S-C has two meanings. One is the International Financial Services Centre, our ten o'clock. The other is on every cheque book: the Indian Financial System Code. Eleven characters. Four letters for the bank, then a zero, then six for the branch.
+
+> 1 C: "IFSC = Indian Financial System Code: 11 characters = 4 bank + 0 + 6 branch · not GIFT City's IFSC"
+
+N071r · And a small finance bank that wants a full forex licence, AD Category One? First it must work two years as Category Two. And its capital must be at least fifteen per cent, its net NPA not above six. The rest is on the card. Do not mix it with the list for joining a currency exchange. There the net NPA is three.
+
+> 1 C: "SFB → AD Cat-I: 2 years as AD-II · net worth ₹500 crore · CRAR ≥ 15 % · net NPA ≤ 6 % · 2 years' profit  |  Bank joining a currency exchange: ₹500 crore · net NPA ≤ 3 % · 3 years' profit"
+
+N071b · And for blockchain, one company name: IBBIC, now called IBDIC. A group of Indian banks owns it, in equal shares. It puts inland letters of credit on a blockchain.
+
+
+> 1 C: "IBBIC (now IBDIC): owned by a group of banks, equal shares · inland LCs"
 
 ## Final Mixed Round
 

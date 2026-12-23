@@ -1,6 +1,7 @@
 # ABM C04 (r2) — Financial Statements, Accounting Concepts, Conventions, and Stock Valuation
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 (financial statements, concepts, conventions, stock). Facts with opened sources: `gemini_ABM_SCRIPT_C04_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pranhita Commercial Bank, Karimnagar: Sudheer, Keerthi; Manair Agro Components (Madan).
@@ -254,6 +255,40 @@ N061 · That is the Dual Aspect Concept. Every transaction has two sides, a debi
 
 > 1 C: "CONCEPT 6: Dual Aspect Concept — Assets = Liabilities + Capital (Every debit has an equal credit)"
 
+N061a · But which side gets the debit? Omkar never could remember it. Vaishali says, there are only three kinds of accounts, and each has its own small rule.
+
+> 1 C: "Three kinds: Personal · Real · Nominal"
+
+
+
+N061b · First, people. A dealer, a bank, a company. Who receives something is debited, and who gives something is credited.
+
+> 1 C: "Personal: debit the receiver · credit the giver"
+
+
+
+N061c · Then things. Cash, a machine, stock. What comes in is debited, and what goes out is credited.
+
+> 1 C: "Real: debit what comes in · credit what goes out"
+
+
+
+N061d · And then words like rent, salary, interest. You can't touch them. The costs and the losses are debited. What you earn is credited.
+
+> 1 C: "Nominal: debit expenses and losses · credit incomes and gains"
+
+
+
+N061e · Tejal pays fifty thousand rupees of rent in cash. Which account do you debit, and which do you credit?
+
+> 1 C: "Rent ₹50,000 paid in cash → debit ? · credit ?" · H: 9 s
+
+
+
+N061f · Debit rent, because it is an expense. Credit cash, because it goes out.
+
+> 1 C: "Debit Rent (nominal) · Credit Cash (real)"
+
 N062 · Next, two entries at the end of March. The factory's electricity bill for March is not yet paid. And some pumps went out on credit in March, with the money coming in April.
 
 > 1 C: "FINDING 6: Unpaid March electricity bill + March credit sales collected in April."
@@ -422,7 +457,7 @@ N102 · Tejal's accountant had booked all three batches at cost: eighteen plus t
 
 > 1 C: "BOOKED AT COST: 18 + 12 + 6 = ₹36.00 L"
 
-N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. A higher closing stock makes the cost of goods sold look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
+N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. Because closing stock is subtracted when calculating the cost of goods sold, a higher closing stock makes that cost look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
 
 > 1 C: "OVERSTATEMENT: ₹36.00 L − ₹32.50 L = ₹3.50 L overstated stock & profit"
 
@@ -564,7 +599,9 @@ N138 · And stock goes in at cost or NRV, whichever is lower. Raw material stays
 
 > 1 C: "RECALL 4: AS 2 — Lower of Cost & NRV; RM at cost if FG sells ≥ cost."
 
-N139 · Before we wrap up, take one homework question with you for next time. The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?
+> 1 M: centre "Financial Statements Basics" · "Five Financial Statements: Section 2(40) Balance Sheet and P&L; Cash Flow and Changes in Equity; Explanatory Notes policies contingent liabilities; Section 128 accrual Section 129 true fair" · "Cash Flow Exemption: Exempt OPC Small Dormant private start-up; Small capital ten turnover hundred crore (trap); Both small company limits must hold; Bank can still demand Cash Flow" · "Users of Accounts: Internal users management and employees; External users bankers investors creditors tax; Customers and credit rating agencies" · "Core Accounting Concepts: Business Entity Money Measurement Going Concern; Accounting Period Historical Cost Dual Aspect; Accrual Matching Realisation upon delivery; Personal receiver Real in Nominal expenses" · "Conventions and AS 1: Prudence Consistency Full Disclosure Materiality; AS 1 Going Concern Consistency Accrual; Prudence not fundamental assumption (trap); Substance over Form guides policy choice" · "AS 2 Stock Valuation: Lower of Cost or NRV; NRV selling price minus completion selling costs; Raw materials cost if finished profitable; Overstated stock inflates profit Drawing Power"
+
+N139 · Take one homework question with you for next time. The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?
 
 > 1 C: "HOMEWORK: 'The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?'"
 

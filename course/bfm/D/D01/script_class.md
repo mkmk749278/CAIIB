@@ -177,6 +177,8 @@ N038 · No, the Third Schedule Form A has no current versus non-current split.
 N038a · Because Form A has no current versus non-current split, a company's current ratio, current assets over current liabilities, and liquid ratio, quick assets over current liabilities, are mainly for appraising a borrower. If an exam case still asks for them, just plug in the figures it gives. For a bank's own liquidity, the real norms are CRR, the Cash Reserve Ratio, SLR, and the liquidity coverage ratio, holding enough easy-to-sell assets for thirty days of stress.
 > 1 N: "Current ratio = CA ÷ CL · liquid ratio = quick assets ÷ CL · borrower tools; bank liquidity: CRR · SLR · LCR" [F7, F45]
 
+N038b · Quick assets are the ones that turn into cash soon. So take the current assets, and leave out the stock and the prepaid expenses. A trader has current assets of six hundred, with stock one hundred fifty and prepaid thirty. Current liabilities are three hundred. The current ratio is two. For the liquid ratio, six hundred minus one hundred eighty is four hundred twenty, divided by three hundred: one point four.
+> 1 B: "Current ratio = 600 ÷ 300 = 2.0 · Liquid ratio = (600 − 150 − 30) ÷ 300 = 1.4"
 
 N039 · Now we answer Divya's question with two shelves, Sources left, Uses right. They always balance: every rupee raised sits in some asset.
 > 1 S: two-shelf diagram filling item by item · N: "Total Capital & Liabilities = Total Assets" · M: node "Components" [F10]

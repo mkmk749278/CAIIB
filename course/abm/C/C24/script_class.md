@@ -1,6 +1,6 @@
 # C24 · "Protection Without Selling: Credit Derivatives and Credit Information Companies" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: C7.1 credit derivatives; C7.2 credit information companies, CRILC, LEI. Facts with opened sources: `gemini_ABM_SCRIPT_C24_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Yeldari Mercantile Bank, Parli: Vedanti, Prasanna; Digambar Agro Mills.
@@ -167,6 +167,10 @@ N049 · India has four of them: CIBIL, Equifax, Experian, and CRIF High Mark.
 
 > 1 C: "TransUnion CIBIL · Equifax · Experian · CRIF High Mark"
 
+N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, three fourths of it paid. Some exam notes mention one hundred crore for the net owned fund, but that figure is not in the Act.
+
+> 1 C: "CIC, Act of 2005: authorised ₹30 crore · issued ₹20 crore · 75 % paid up · (one recalled answer: ₹100 crore)"
+
 N050 · Most of us say CIBIL and stop there. But a bank must be a member of all four.
 
 > 1 C: "A bank must join ALL FOUR"
@@ -229,6 +233,16 @@ N065 · The bank sends this every month. And if such a borrower defaults, it goe
 
 > 1 C: "Monthly report · weekly report of defaults every Friday"
 
+N065a · The urban co-operative banks send it too, but only once a quarter, within thirty days of the quarter's end.
+
+
+> 1 C: "Urban co-operative banks: quarterly · within 30 days"
+
+N065b · Current accounts have a lower reporting limit. There, a balance of one crore rupees is enough to report, whether credit or debit. One paper asked just this number, without options. So: five crore for exposure, one crore for a current account.
+
+
+> 1 C: "Exposure ₹5 crore · current account balance ₹1 crore"
+
 N067 · But companies have similar names. How do you know that it is the same Sahyadri?
 
 > 1 C: "Same name, same company?"
@@ -240,6 +254,14 @@ N068 · For that there is a number, the Legal Entity Identifier, LEI. It has twe
 N069 · A company that owes five crore rupees or more to all banks and finance companies together must have an LEI. Without it, the bank cannot give a new loan, or renew the old one.
 
 > 1 C: "₹5 crore and above, all lenders together · no LEI → no new loan, no renewal"
+
+N069a · The number is valid for one year, and then it must be renewed. RBI brought it in steps. The biggest borrowers came first, and those above twenty-five crore had to take it by April twenty twenty-three.
+
+> 1 C: "LEI: 20 characters, valid 1 year, renew every year · above ₹25 crore: by 30 April 2023"
+
+N069b · Those above ten crore had time until April twenty twenty-four, and the last group, from five crore up to ten, until April twenty twenty-five. So now all three groups are in.
+
+> 1 C: "Above ₹10 crore up to ₹25 crore: 30 April 2024 · ₹5 crore up to ₹10 crore: 30 April 2025"
 
 N070 · This is not for individuals. Government departments are also exempt. But a government-owned company is not; it needs one like everybody else.
 
@@ -255,7 +277,7 @@ N073 · No. The guarantee also counts. Four and two make six crore, so it needs 
 
 ## Practice case: Yeldari Mercantile Bank, Parli
 
-N074 · Let us go to Parli, to Yeldari Mercantile Bank. Vedanti is the credit manager, and Prasanna is the new officer.
+N074 · Now let us put both topics together in a quick practice case at Yeldari Mercantile Bank in Parli. Vedanti is the credit manager, and Prasanna is the new officer.
 
 > 1 C: "Yeldari Mercantile Bank, Parli"
 
@@ -301,7 +323,7 @@ N084 · Eight days late. Eight hundred rupees.
 
 N085 · Question five: must the bank report this mill on CRILC? And can Vedanti renew the limit next week?
 
-> 1 C: "Q5: CRILC? · Renewal next week?" · H: 8 s
+> 1 C: "Q5: CRILC? · Renewal next week?" · H: 12 s
 
 N086 · The total is eight crore rupees. So yes, it goes on CRILC. And no, she cannot renew it until the LEI comes.
 
@@ -315,6 +337,7 @@ N089 · Now from memory. Which is funded, the CDS or the Credit-Linked Note? How
 
 N089a · The Credit-Linked Note. All four. And the ninth, the sixteenth, the twenty-third, and the last day of the month.
 > 1 C: "CLN · all four · 9th, 16th, 23rd, last day"
+> 1 M: centre "Derivatives and Credit Bureaus" · "Credit Default Swap: Transfers default risk without selling bond; CDS is unfunded, pays quarterly premium; Cash, physical, or auction settlement; Report OTC deals to CCIL in 30m" · "RBI CDS Rules: Rated rupee bonds and money-market paper; SFBs, PBs, LABs, RRBs cannot market-make; Individuals barred, small firm hedges only" · "CLN and TRS: CLN is funded upfront by investor (trap); TRS transfers default plus price risk; CDS ignores interest-rate price drops" · "Credit Bureaus (CICs): CIC Act 2005, join all 4 bureaus; CIBIL, Equifax, Experian, CRIF High Mark; Join cap ₹10,000, annual cap ₹5,000; Report 9th, 16th, 23rd, month-end (trap)" · "CIC Disputes and Rules: Resolve in 30d (21d bank, 9d CIC); Late ₹100/day, pay within 5 working days; Never reject first-time borrower without history" · "CRILC and LEI: CRILC: ₹5 crore+, monthly + Friday default; LEI: 20-char code for ₹5 crore+ non-individuals; Count fund plus non-fund limits together; No renewal without LEI, PSUs need LEI"
 
 N090 · Now, Sahyadri. Suppose it misses an instalment with us also. What do we call that loan after thirty days? After sixty? And on which day does it become a bad loan?
 

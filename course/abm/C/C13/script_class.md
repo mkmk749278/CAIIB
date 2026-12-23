@@ -1,6 +1,6 @@
 # C13 · "Seventy-Three Days to Wait, Cash Needed on Monday: Bills, Discounting Rules, and TReDS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C3.7 (bills finance, TReDS, factoring). Facts with opened sources: `gemini_ABM_SCRIPT_C13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pennaiyar Commercial Bank, Hosur: Gajendran, Kalaivani; Hosur Precision Gears, Sivakumar.
@@ -83,6 +83,14 @@ N017 · Quick check before our first sum: if a seller hands Bhima Bank a demand 
 N018 · Bill Purchase — a demand or sight bill is always purchased, whereas a usance or time bill is always discounted.
 
 > 1 C: "N: 'Answer: Bill Purchase (Demand = Purchase | Usance = Discount)'"
+
+N018a · One more thing about these bills. On which day does a usance bill end? Papers give a date and ask you to count. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
+
+> 1 B: "120 days from 10 January 2027 = ?" · H: 20 s
+
+N018b · The first day does not count, so January has twenty-one days left. Add twenty-eight days of February to reach forty-nine, thirty-one days of March to reach eighty, and thirty days of April to reach one hundred and ten. Ten more days take us to the tenth of May.
+
+> 1 B: "Jan 21 → + Feb 28 = 49 → + Mar 31 = 80 → + Apr 30 = 110 → + 10 = 10 May 2027 · days of grace, if the question asks, come after"
 
 ## Chapter 2 — Calculating Bill Discounting Proceeds on the Basic Calculator
 
@@ -280,7 +288,23 @@ N065 · Notice how cleanly that contrasts with ordinary branch discounting: at a
 
 > 1 C: "N: 'Contrast: Branch Bill Discounting = WITH recourse | TReDS = WITHOUT recourse to MSME'"
 
-N066 · Three quick two thousand twenty-six TReDS rules round out the syllabus: first, every TReDS operator must maintain a minimum net-worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
+N065a · What Tejal did here has an old name, factoring. A factor buys her unpaid bills. For a bill of fifty thousand rupees he usually gives about eighty per cent at once, forty thousand. When the buyer has paid, she gets the rest, minus his fee.
+
+> 1 B: "Bill 50,000 → 80 % now = 40,000 · fee say 1,000 → rest later = 9,000"
+
+N065b · He also keeps the list of her customers and collects from them. With recourse, she must pay back if the buyer fails. Without recourse, the factor loses. Can a bank do this work itself, or only through a subsidiary?
+
+> 1 C: "Factor: finance · sales ledger · collection · credit protection (without recourse)" · H: 4 s
+
+N065c · Both. In its own department, or through a subsidiary. A paper had the sentence, only departmentally, and that was the wrong one.
+
+> 1 C: "Banks: factoring departmentally ✓ or through a subsidiary ✓ · 'only departmentally' ✗"
+
+N065d · And forfaiting? Its cousin for exports. The bills are for a longer time, often for machines. The forfaiter pays the exporter and never comes back to him. So forfaiting is always without recourse.
+
+> 1 C: "Factoring: short bills, mostly home trade, with or without recourse · Forfaiting: export bills, medium to long, always without recourse"
+
+N066 · Back on TReDS, three quick two thousand twenty-six rules round out the syllabus: first, every TReDS operator must maintain a minimum net-worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
 
 > 1 C: "N: '2026 Rule 1 (Paras 9–11): TReDS operator minimum net-worth = ₹25 crore (existing by 31 Mar 2028)'"
 
@@ -292,7 +316,7 @@ N068 · Third, if a financier buys credit insurance on TReDS, the insurance prem
 
 > 1 C: "N: '2026 Rule 3 (Para 21): Insurance premium NEVER on seller; NOT a Credit Risk Mitigant (CRM)'"
 
-N069 · One last pair of terms from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables — on TReDS always without recourse — whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
+N069 · And to put Factoring and Forfaiting side by side from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables, on TReDS always without recourse, whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
 
 > 1 C: "N: 'Factoring (short-term receivables) vs. Forfaiting (medium/long-term export receivables, without recourse)'"
 
@@ -445,6 +469,8 @@ N106 · Four things from memory. Which bill is purchased, and which is discounte
 N107 · Check yourself: demand bills are purchased and usance bills are discounted; accommodation bills with no goods are strictly banned; corporates above two hundred fifty crore rupees turnover and all CPSEs must join TReDS; and TReDS is strictly without recourse to the MSME seller.
 
 > 1 C: "N: '1. Demand=Purchase, Usance=Discount · 2. No Accommodation Bills · 3. >₹250 cr TReDS · 4. Without Recourse'"
+
+> 1 M: centre "Bills Finance and TReDS" · "Bill Types and Discount: NI Act 1881: drawer, drawee, payee; Demand bill purchased, usance bill discounted; Clean vs Documentary, DP vs DA; Discount = FV x Rate x Days/365" · "RBI Bill Prohibitions: Accommodation/kite bills strictly banned (trap); Branch bills stay with recourse; Rediscounting = bank usance only, no services; No Repo using discounted bills" · "TReDS 2026 Directions: PSS Act 2007, MSME sellers only; Buyers > ₹250 crore plus CPSEs (trap); 5 participants including insurers, guarantee trust; Operator net worth ₹25cr by Mar 2028" · "TReDS Mechanics: Buyer-uploaded Factoring Unit = Reverse Factoring; Strictly without recourse to MSME seller; Register receivable assignment with CERSAI; Insurance = no seller charge, no CRM" · "Factoring vs Forfaiting: Factoring covers short-term domestic/export receivables; Forfaiting covers medium-term exports without recourse"
 
 N108 · Next time an MSME customer walks up to your desk holding a long-dated invoice on a large corporate buyer, check whether that buyer is already on TReDS before locking up the borrower's Cash Credit limit.
 

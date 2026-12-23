@@ -1,6 +1,6 @@
 # Lesson A23 · Simulation
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A23_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A23_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 9 / 9 / 9 / 9, fixed
 - Syllabus: A9.1, A9.2 (simulation). Facts with opened sources: `gemini_ABM_SCRIPT_A23_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Musi Commercial Bank, Warangal: Srinath, Padmaja, Raghuram.
@@ -20,7 +20,7 @@ N002 · First, the simplex homework. The entering column had minus two against f
 
 ## Why Simulation Exists
 
-N003 · Now look at Farooq's morning headache. Every weekday at nine thirty, he has to requisition wrapped cash packets from the currency chest for the teller counters. Over the past one hundred working days, daily demand has bounced randomly between ten, twenty, thirty, and forty packets, with no neat pattern. If he orders too few, counters run dry before lunch; if he orders too many, idle cash sits in the branch vault earning nothing.
+N003 · Now look at Farooq's morning headache. Every weekday at nine thirty he has to requisition wrapped cash packets from the currency chest for the teller counters. Over the past one hundred working days, daily demand has bounced randomly between ten and forty packets in steps of ten with no neat pattern. If he orders too few, counters run dry before lunch. If he orders too many, idle cash sits in the branch vault earning nothing.
 
 > 3 S: Gomti Bank Cash-Packet Demand · 10, 20, 30, or 40 packets/day (random)
 
@@ -88,7 +88,7 @@ N018 · Now pick up your basic exam calculator and add the five demands: ten, th
 
 > 18 S: Basic Calculator · 10 + 30 + 20 + 40 + 20 = 120 → ÷ 5 = 24.00 packets/day
 
-N019 · Now it is your turn on the same Lucknow table, which stays on the board in front of you. Simulate the next five days using these five random numbers on the board: zero five, eighty-nine, sixty-four, ninety-two, and fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
+N019 · Now it is your turn on the same Lucknow table in front of you. Simulate the next five days using the five random numbers on the board: zero five, eighty-nine, sixty-four, ninety-two, and fifty-eight. Map each number to its packet demand, add the five demands, and divide by five to get your simulated average.
 
 > 19 S: Your Turn (Lucknow Table: 10: 00–19 | 20: 20–54 | 30: 55–84 | 40: 85–99) · RNs: 05, 89, 64, 92, 58 · Find 5-day average · H: 30 s
 
@@ -132,13 +132,33 @@ N028 · No. Simulation does not find the best answer on its own, and papers ask 
 
 > 28 S: TRAP · Simulation ≠ Optimisation · It evaluates the policy you test ("what-if" tool)
 
-N029 · Before we leave Farooq's counter, three terms from his own set-up that come up in papers.
+N028a · What else goes against it? It takes time, money, and people who know computers. Every run is only an estimate. And if the chances you put in are wrong, the answer is wrong.
+
+
+> 1 C: "Limits: needs computer skill · costs time and money · only an estimate · wrong inputs → wrong answer"
+
+N028b · A paper may give you three statements. One, it studies a real system through a model. Two, it needs computer knowledge. Three, it imitates the real system. Which are true?
+
+
+> 1 B: "1 studies through a model · 2 needs computer knowledge · 3 imitates the real system" · H: 5 s
+
+N028c · All three. And if they ask where it is not used, look for the job where a plain formula gives the exact answer, like simple interest. Queues, stock, traffic and weather are all uncertain, so simulation helps there.
+
+
+> 1 C: "Fits: queues · stock · traffic · weather · Not needed: exact formula, e.g. simple interest"
+
+N029 · Three terms from Farooq's own set-up also come up in past papers.
 
 > 29 N: "Three Methodology Building Blocks"
 
 N030 · First, every simulation separates controllable inputs, the ones Farooq decides, such as how many packets to stock, from uncontrollable inputs, such as how many customers walk in.
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
+
+N030a · Before anyone trusts those inputs and the model, two look-alike checks matter in exams. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
+
+
+> 1 C: "Verification = model built correctly · Validation = model matches the real world"
 
 N031 · Second, a simulation clock can advance in two ways. With fixed time steps, we check the counter at equal gaps, say every five minutes, and we may miss exactly when something happened. With next-event steps, the clock jumps straight from one customer to the next and skips the quiet minutes.
 
@@ -154,7 +174,7 @@ N033 · Time to put all of this to work in a five-question exam-style case at a 
 
 > 33 S: Case · Musi Commercial Bank, Warangal · Stock = 30 cards/day · Profit/sold = ₹80 · Loss/unsold = ₹20
 
-N034 · Over the past fifty working days, daily demand for travel cards was twenty cards on fifteen days, thirty cards on twenty days, forty cards on ten days, and fifty cards on five days. That table stays on the board for all five questions, along with four random numbers for a four-day trial: eighteen, seventy-four, forty-two, and ninety-five.
+N034 · Over the past fifty working days, daily demand for travel cards across the four rows on the board was twenty cards on fifteen days, thirty cards on twenty days, forty cards on ten days, and fifty cards on five days. That table stays on the board for all five questions, along with the four random numbers for a four-day trial — starting with eighteen and ending with ninety-five.
 
 > 34 S: Warangal Demand (50 days) · 20: 15d | 30: 20d | 40: 10d | 50: 5d · 4-Day RNs: 18, 74, 42, 95
 
@@ -172,7 +192,7 @@ N037 · Let us finish the remaining two tag rows on the board before Question tw
 
 N038 · Question two. Using the four random numbers on the board—eighteen, seventy-four, forty-two, and ninety-five—compute the average simulated daily demand over those four days.
 
-> 38 S: Q2 · RNs: 18, 74, 42, 95 → Find 4-day average simulated demand · H: 15 s
+> 38 S: Q2 · RNs: 18, 74, 42, 95 → Find 4-day average simulated demand · H: 20 s
 
 N039 · Map each random number: eighteen gives twenty cards, seventy-four gives forty cards, forty-two gives thirty cards, and ninety-five gives fifty cards. On your basic calculator: twenty plus forty plus thirty plus fifty equals one hundred forty; divide by four equals thirty-five cards per day. Do not mix it up with twenty-seven point five—that happens if you cap demand at the stock of thirty before averaging, which gives average sales rather than average demand.
 
@@ -188,7 +208,7 @@ N041 · Go day by day. On day one only twenty are asked for: twenty sold, ten le
 
 N042 · Question four. Suppose on day five, Padmaja tests a dynamic stocking rule: order whatever number of cards was demanded the previous day. Day four's demand was fifty cards, so she stocks fifty cards on day five, and day five's random number is twelve. What is day five's net profit?
 
-> 42 S: Q4 · Day 5 stock = Day 4 demand (50) · Day 5 RN = 12 · Profit ₹80/sold, Loss ₹20/unsold · Find Day 5 net profit · H: 15 s
+> 42 S: Q4 · Day 5 stock = Day 4 demand (50) · Day 5 RN = 12 · Profit ₹80/sold, Loss ₹20/unsold · Find Day 5 net profit · H: 20 s
 
 N043 · Random number twelve sits in zero zero to two nine, so day five demand is twenty cards. Having stocked fifty cards, Padmaja sells twenty cards and is left with thirty unsold cards. On your basic calculator: twenty times eighty equals one thousand six hundred rupees; thirty times twenty equals six hundred rupees; one thousand six hundred minus six hundred equals one thousand rupees net profit. Watch out for one thousand six hundred rupees—that ignores the steep six hundred rupee loss from over-ordering based on yesterday's spike.
 
@@ -211,6 +231,8 @@ N046 · Before we close Module A, pause and say four things from memory: the two
 N047 · Here they are: for zero zero to nine nine tags, each row ends one below the cumulative percentage so zero zero to one nine holds twenty numbers; a short run wanders around the true expected value; simulation tests a policy rather than finding a guaranteed mathematical optimum; and a simulation clock advances either in fixed time ticks or by jumping from one event to the next.
 
 > 47 S: 4 Pillars · 00–19 = 20 nums · Short run wanders · Tests policy (no optimum) · Fixed vs next-event clock
+
+> 1 M: centre "Monte Carlo Simulation" · "Deterministic vs Stochastic: Linear programming is deterministic, optimises; Simulation is stochastic, tests what-if plans; Simulation never guarantees mathematical optimum (trap)" · "Monte Carlo Steps: List outcomes and past probabilities; Build cumulative probability column; Assign random-number tag intervals; Draw random numbers and simulate days" · "Random Number Tags: 00-99 table ends 1 below cumulative; 20% gets 00-19, not 00-20 (trap); Next row starts at prior cumulative" · "Run Length and Inputs: Short runs wander from expected value; Long runs settle near true mean; Controllable inputs = stock we decide; Uncontrollable inputs = random customer demand" · "Clock and Stopping: Fixed-time clock steps at equal gaps; Next-event clock jumps event to event; Stop by period, trials, or steady state"
 
 N048 · Here is one quick homework problem for your Module A revision. In a zero zero to nine nine random-number table, if an event has a probability of zero point one five and the previous cumulative probability was zero point four zero, what exact two-digit random-number interval do you assign to this event?
 

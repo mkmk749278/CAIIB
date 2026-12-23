@@ -1,6 +1,6 @@
 # ABM · Module A · Lesson A08 — Skewness and kurtosis
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A08_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A08_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A3.11. Facts with opened sources: `gemini_ABM_SCRIPT_A08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Brahmaputra Bank, Guwahati: Bimal, Anwesha, Tapan.
@@ -14,7 +14,7 @@ N001 · Set your notebook beside Dheeraj at Gomti Bank's Lucknow branch, where h
 
 > 1 C: A07 homework check card "CV = 25% · Fund 1 Mean = 12% → SD = 3% · Fund 2 Mean = 16% → SD = 4%"
 
-N002 · Before Dheeraj can close the file, Kalpana drops two one-page loan-loss sheets on Alka's desk. Both sheets show the exact same average loan loss of twenty-four lakh rupees, and the exact same standard deviation of six lakh rupees — yet Kalpana marks only the second sheet in red ink.
+N002 · Before Dheeraj can close the file, Kalpana drops two one-page loan-loss sheets on Alka's desk. Both sheets show the same average loan loss of twenty-four lakh rupees, and the same standard deviation of six lakh rupees — yet Kalpana marks only the second sheet in red ink.
 
 > 1 S: split branch card "Portfolio A: Mean ₹24L, SD ₹6L" vs "Portfolio B: Mean ₹24L, SD ₹6L (Flagged in Red)"
 
@@ -32,7 +32,7 @@ N005 · Skewness simply means lack of symmetry — how much a frequency curve le
 
 > 1 C: contrast strip "Skewness = Sideways tilt (asymmetry) · Kurtosis = Peak sharpness & tail heaviness"
 
-N006 · Let us put the three pictures of tilt on the board, one at a time, each tied to a real desk at Lucknow. Picture one is a symmetrical curve: fold it straight down the middle and both halves match like a mirror. On this curve, the arithmetic mean, the median, and the mode sit at the exact same point, so skewness is zero.
+N006 · Let us put the three pictures of tilt on the board, one at a time, each tied to a real desk at Lucknow. Picture one is a symmetrical curve: fold it straight down the middle and both halves match like a mirror. On this curve, the arithmetic mean, the median, and the mode sit at the same point, so skewness is zero.
 
 > 1 S: Picture 1 — Symmetrical Bell Curve "Mean = Median = Mode · Sk = 0"
 
@@ -114,7 +114,7 @@ N025 · Past exams often turn this exact formula backwards: they give you Karl P
 
 > 1 C: reverse problem card "Sk₂ = +0.5 · Median = 64 · SD = 12 → Find Mean"
 
-N026 · Suppose a branch portfolio has skewness plus zero point five, median sixty-four, and standard deviation twelve. Undo the division and the three in reverse order on your basic calculator: type zero point five, times, twelve, equals — six. Press divide by three, equals — two. That means mean minus sixty-four equals plus two, so press plus sixty-four, equals — sixty-six.
+N026 · Suppose a branch portfolio has skewness plus zero point five, median sixty-four, and standard deviation twelve. Undo the formula in reverse order on your basic calculator: type zero point five times twelve equals six. Then press divide by three equals two. That means mean minus sixty-four equals plus two, so press plus sixty-four equals sixty-six.
 
 > 1 M: calculator steps "0.5 × 12 = 6 → ÷ 3 = 2 → + 64 = 66 (Mean)"
 
@@ -144,7 +144,7 @@ N032 · If the upper gap is wider than the lower gap, the curve stretches to the
 
 > 1 C: formula card "Bowley's Skewness: Sk_B = (Q₃ + Q₁ − 2Q₂) ÷ (Q₃ − Q₁) · Bounds: −1 to +1"
 
-N033 · Remember two useful facts about Bowley's measure: its value always sits strictly between minus one and plus one, and it works cleanly on open-ended tables or unequal class widths because it only looks at the middle fifty per cent of the data. Its trade-off is that it ignores the extreme twenty-five per cent at each end.
+N033 · Remember two useful facts about Bowley's measure: its value never goes below minus one or above plus one, and it works cleanly on open-ended tables or unequal class widths because it only looks at the middle fifty per cent of the data. Its trade-off is that it ignores the extreme twenty-five per cent at each end.
 
 > 1 C: properties strip "Bounds: −1 ≤ Sk_B ≤ +1 · Works on open-ended tables · Uses middle 50% only"
 
@@ -156,7 +156,7 @@ N035 · Find the upper gap: forty minus twenty-six equals fourteen. Find the low
 
 > 1 M: calculator steps "Upper gap: 40 − 26 = 14 · Lower gap: 26 − 20 = 6 · (14 − 6) ÷ (40 − 20) = 8 ÷ 20 = +0.40"
 
-N036 · Let us verify with the direct formula as our second check: Q-three plus Q-one is forty plus twenty equals sixty; two times median is two times twenty-six equals fifty-two; sixty minus fifty-two is eight; divided by twenty gives plus zero point four zero — an exact match. The upper half stretches wider than the lower half, telling Farooq that deposit balances lean right.
+N036 · Let us verify with the direct formula as our second check: Q-three plus Q-one is forty plus twenty equals sixty; two times median is two times twenty-six equals fifty-two; sixty minus fifty-two is eight; divided by twenty gives plus zero point four zero — matching our two-gap result. The upper half stretches wider than the lower half, telling Farooq that deposit balances lean right.
 
 > 1 C: Method 2 check "(40 + 20 − 2×26) ÷ (40 − 20) = (60 − 52) ÷ 20 = 8 ÷ 20 = +0.40 ✓"
 
@@ -170,7 +170,7 @@ N038 · Work the two gaps cleanly: upper gap is thirty-five minus twenty-seven e
 
 ## Part 4: Skewness From Moments — and the Beta-One Sign Trap
 
-N039 · Karl Pearson and Bowley rely on averages or quartiles, yet quantitative risk teams also measure shape directly from central moments — averages of powers of deviations from the mean. You already know the second central moment, called mu-two: it is simply the variance, or standard deviation squared.
+N039 · Karl Pearson and Bowley use averages or quartiles, while risk teams also measure shape from central moments, which simply average the squared, cubed, or fourth power gaps from the mean. You already know the second central moment, called mu-two: it is simply the variance, or standard deviation squared.
 
 > 1 C: moments ladder "μ₁ = 0 (always) · μ₂ = σ² (Variance) · μ₃ = avg of (X − Mean)³ · μ₄ = avg of (X − Mean)⁴"
 
@@ -182,7 +182,7 @@ N041 · Karl Pearson defined the moment coefficient of skewness, called beta-one
 
 > 1 C: formula card "Moment Skewness: β₁ = μ₃² ÷ μ₂³ · γ₁ = ±√β₁ = μ₃ ÷ σ³ (sign from μ₃)"
 
-N042 · Stop right here on the sharpest trap in moment skewness: look closely at beta-one. Because mu-three is squared in the numerator and mu-two is a positive variance cubed in the denominator, beta-one can never be negative — it is always zero or positive.
+N042 · Watch the sharpest trap in moment skewness: look closely at beta-one. Because mu-three is squared in the numerator and mu-two is a positive variance cubed in the denominator, beta-one can never be negative — it is always zero or positive.
 
 > 1 C: trap banner "TRAP: β₁ is a square (always ≥ 0) — NEVER read direction from β₁! Always read sign from μ₃."
 
@@ -194,15 +194,15 @@ N044 · Let us work one moment-skewness sum on a basic calculator with no square
 
 > 1 C: worked problem "Given μ₂ = 4 · μ₃ = −16 → Find β₁, γ₁ & skew direction"
 
-N045 · First compute the numerator, mu-three squared, ignoring the minus sign because a negative times a negative is positive: type sixteen, times, sixteen, equals — two hundred fifty-six. Jot that down. Next compute the denominator, mu-two cubed: type four, times, four, times, four, equals — sixty-four. Now divide: two hundred fifty-six, divide by sixty-four, equals four point zero zero.
+N045 · First compute the numerator mu-three squared. Ignore the minus sign because a negative times a negative is positive: type sixteen times sixteen equals two hundred fifty-six, and jot that down. Next compute the denominator mu-two cubed: type four times four times four equals sixty-four. Now divide two hundred fifty-six by sixty-four: you get four point zero zero.
 
 > 1 M: calculator steps "16 × 16 = 256 (μ₃²) · 4 × 4 × 4 = 64 (μ₂³) · 256 ÷ 64 = 4.00 (β₁)"
 
-N046 · Now read the direction carefully: beta-one is plus four, yet mu-three is minus sixteen — negative! Therefore the distribution is negatively skewed, and gamma-one is minus square root of four, which is minus two point zero zero.
+N046 · Now read the direction carefully: beta-one is plus four, yet mu-three is minus sixteen — negative. Therefore the distribution is negatively skewed, and gamma-one is minus square root of four, which is minus two point zero zero.
 
 > 1 C: verdict badge "β₁ = 4.00 · μ₃ = −16 < 0 → Negatively Skewed (γ₁ = −2.00)"
 
-N047 · Let us verify via standard deviation as our second check: since mu-two is four, standard deviation is square root of four, which is two. Standard deviation cubed is two times two times two, equals eight. Divide mu-three minus sixteen by eight to get gamma-one equals minus two, and minus two squared gives beta-one equals four — exact match.
+N047 · Let us verify via standard deviation as our second check: since mu-two is four, standard deviation is square root of four, which is two. Standard deviation cubed is two times two times two, equals eight. Divide mu-three minus sixteen by eight to get gamma-one equals minus two, and minus two squared gives beta-one equals four — matching our first result.
 
 > 1 C: Method 2 check "σ = √4 = 2 → σ³ = 8 → γ₁ = −16 ÷ 8 = −2.00 → β₁ = (−2)² = 4.00 ✓"
 
@@ -216,7 +216,7 @@ N049 · Step by step on the calculator: mu-three squared is twenty-seven times t
 
 ## Part 5: Kurtosis — The Three Pictures of Peak and Beta-Two
 
-N050 · Now Alka asks the second shape question: what if two portfolios are both perfectly symmetrical — zero skewness — and have the exact same variance, yet one still blows up during a sudden market shock? That is what kurtosis measures: how sharply peaked the centre is and how heavy the tails are compared to a normal bell curve.
+N050 · Now Alka asks the second shape question: what if two portfolios are both perfectly symmetrical — zero skewness — and have the same variance, yet one still blows up during a sudden market shock? That is what kurtosis measures: how sharply peaked the centre is and how heavy the tails are compared to a normal bell curve.
 
 > 1 S: transition card "Skewness = Sideways Tilt · Now: Kurtosis = Peak Sharpness & Tail Weight"
 
@@ -232,7 +232,7 @@ N053 · Now let us place the three pictures of peak on the board, one at a time,
 
 > 1 S: Picture 1 — Mesokurtic Curve "β₂ = 3 · Excess = 0 · Normal benchmark (Lucknow daily ATM cash)"
 
-N054 · Clear Picture one and bring up Picture two: a leptokurtic curve — remember lepto like leaping tall and thin. Its peak rises sharper and taller than the normal bell, and crucially for bankers, it carries heavier, fatter tails. Here beta-two is greater than three, and excess kurtosis is positive. At the branch and treasury desk, daily bond-yield swings and crisis credit losses are leptokurtic: quiet on most days near the centre, yet carrying rare, extreme tail shocks.
+N054 · Clear Picture one and bring up Picture two: a leptokurtic curve. Remember lepto like leaping tall and thin. Its peak rises sharper and taller than the normal bell, and for bankers it carries heavier and fatter tails. Here beta-two is greater than three and excess kurtosis is positive. At the branch and treasury desk, daily bond-yield swings and crisis credit losses are leptokurtic: quiet near the centre on most days, yet carrying rare extreme tail shocks.
 
 > 1 S: Picture 2 — Leptokurtic Curve "β₂ > 3 · Excess > 0 · Tall peak & FAT tails (Treasury shocks / crisis losses)"
 
@@ -244,7 +244,7 @@ N056 · Let us work one kurtosis sum on the basic calculator, using no square ke
 
 > 1 C: worked problem "Given μ₂ = 5 · μ₄ = 95 → Find β₂, Excess Kurtosis & curve type"
 
-N057 · First square mu-two by multiplying it by itself: type five, times, five, equals — twenty-five. Now divide mu-four by that denominator: type ninety-five, divide by twenty-five, equals — three point eight zero. Subtract three for excess kurtosis: press minus three, equals — plus zero point eight zero. Because beta-two is above three, this curve is leptokurtic — warning Alka of heavy tail-shock risk.
+N057 · First square mu-two by multiplying it by itself: type five times five equals twenty-five. Now divide mu-four by that denominator: type ninety-five divided by twenty-five equals three point eight zero. Subtract three for excess kurtosis: press minus three equals plus zero point eight zero. Because beta-two is above three, this curve is leptokurtic and warns Alka of heavy tail-shock risk.
 
 > 1 M: calculator steps "5 × 5 = 25 (μ₂²) · 95 ÷ 25 = 3.80 (β₂) · 3.80 − 3 = +0.80 → Leptokurtic"
 
@@ -252,9 +252,9 @@ N058 · Let us verify a second way: if someone forgot to square mu-two and divid
 
 > 1 C: Method 2 check "β₂ × μ₂² = 3.80 × 25 = 95 = μ₄ ✓ (Don't forget to square μ₂!)"
 
-N059 · Your turn on the basic calculator: a branch deposit-flow series has second central moment mu-two equal to six, and fourth central moment mu-four equal to ninety. Calculate beta-two, find the excess kurtosis, and classify the peak shape.
+N059 · Your turn on the calculator, and pause the video if you need a moment. A branch deposit flow series has second central moment mu two equal to six, and fourth central moment mu four equal to ninety. Calculate beta two, find the excess kurtosis, and classify the peak shape.
 
-> 1 C: learner check "μ₂ = 6 · μ₄ = 90 → Find β₂, Excess Kurtosis & shape" · H: 12 s
+> 1 C: learner check "μ₂ = 6 · μ₄ = 90 → Find β₂, Excess Kurtosis & shape" · H: 18 s
 
 N060 · Square mu-two first: six times six equals thirty-six. Divide ninety by thirty-six: equals two point five zero. Subtract three: minus zero point five zero. Because beta-two of two point five zero is below three — and excess kurtosis is negative — the curve is platykurtic, meaning a flatter peak with thinner tails. Back-check: two point five zero times thirty-six equals ninety.
 
@@ -266,7 +266,7 @@ N061 · Let us step out of Lucknow for a five-question treasury case at Brahmapu
 
 > 1 S: Guwahati Case Title "Brahmaputra Bank, Guwahati · Bimal, Anwesha & Tapan · Two-Fund Shape Audit"
 
-N062 · Look at the compact five-row summary table standing on the board, in basis points of daily yield change. Both funds share the exact same standard deviation of six basis points, which means second central moment mu-two equals thirty-six for both. Fund Alpha has mean twenty, median eighteen, and fourth central moment mu-four equal to four thousand five hundred thirty-six. Fund Beta has mean eighteen, median twenty, and fourth central moment mu-four equal to three thousand two hundred forty.
+N062 · Look at the compact five-row summary table standing on the board, in basis points of daily yield change. Both funds share the same standard deviation of six basis points, which means second central moment mu-two equals thirty-six for both. Fund Alpha has mean twenty, median eighteen, and fourth central moment mu-four equal to four thousand five hundred thirty-six. Fund Beta has mean eighteen, median twenty, and fourth central moment mu-four equal to three thousand two hundred forty.
 
 > 1 S: board table (5 rows × 3 cols) "Metric | Fund Alpha | Fund Beta || Mean | 20 bps | 18 bps || Median | 18 bps | 20 bps || SD (σ) | 6 bps | 6 bps || μ₂ (σ²) | 36 | 36 || μ₄ | 4,536 | 3,240"
 
@@ -286,15 +286,15 @@ N066 · Subtract median from mean first: twenty minus eighteen equals two. Multi
 
 > 1 M: Q2 solution "(20 − 18) = 2 → × 3 = 6 → ÷ 6 = +1.00 ✓"
 
-N067 · Question three for Tapan: using Fund Alpha's moments — mu-two equal to thirty-six and mu-four equal to four thousand five hundred thirty-six — calculate kurtosis beta-two, state the excess kurtosis, and classify the curve.
+N067 · Question three for Tapan, and pause here for the bigger numbers. Using Fund Alpha's moments, mu two equal to thirty six and mu four equal to four thousand five hundred thirty six, calculate kurtosis beta two, state the excess kurtosis, and classify the curve.
 
-> 1 C: Case Q3 "Fund Alpha: μ₂ = 36 · μ₄ = 4,536 → Find β₂, Excess & shape" · H: 15 s
+> 1 C: Case Q3 "Fund Alpha: μ₂ = 36 · μ₄ = 4,536 → Find β₂, Excess & shape" · H: 25 s
 
-N068 · First square mu-two on your basic calculator: thirty-six, times, thirty-six, equals — one thousand two hundred ninety-six. Now divide: four thousand five hundred thirty-six, divide by one thousand two hundred ninety-six, equals three point five zero. Subtract three to get excess kurtosis plus zero point five zero. Because beta-two exceeds three, Fund Alpha is leptokurtic. Check via SD to the fourth power: six times six times six times six is also one thousand two hundred ninety-six, and three point five zero times one thousand two hundred ninety-six gives four thousand five hundred thirty-six.
+N068 · First square mu-two on your basic calculator: thirty-six times thirty-six equals one thousand two hundred ninety-six. Now divide four thousand five hundred thirty-six by one thousand two hundred ninety-six to get three point five zero. Subtract three for an excess kurtosis of plus zero point five zero. Because beta-two exceeds three, Fund Alpha is leptokurtic. Check via SD to the fourth power: six times six times six times six is also one thousand two hundred ninety-six, and multiplying by three point five zero returns four thousand five hundred thirty-six.
 
 > 1 M: Q3 solution "36 × 36 = 1,296 → 4,536 ÷ 1,296 = 3.50 (β₂) · Excess = +0.50 → Leptokurtic ✓"
 
-N069 · Question four: using that exact same denominator of one thousand two hundred ninety-six, compute kurtosis beta-two and excess kurtosis for Fund Beta, whose fourth central moment mu-four is three thousand two hundred forty, and name its peak shape.
+N069 · Question four: using that same denominator of one thousand two hundred ninety-six, compute kurtosis beta-two and excess kurtosis for Fund Beta, whose fourth central moment mu-four is three thousand two hundred forty, and name its peak shape.
 
 > 1 C: Case Q4 "Fund Beta: μ₂² = 1,296 · μ₄ = 3,240 → Find β₂, Excess & shape" · H: 12 s
 
@@ -302,7 +302,7 @@ N070 · Type three thousand two hundred forty, divide by one thousand two hundre
 
 > 1 M: Q4 solution "3,240 ÷ 1,296 = 2.50 (β₂) · Excess = −0.50 → Platykurtic ✓"
 
-N071 · Question five for Branch Manager Bimal: both funds have the exact same standard deviation of six basis points, yet which fund hides heavier tail-shock risk during a sudden interest-rate spike, and why?
+N071 · Question five for Branch Manager Bimal: both funds have the same standard deviation of six basis points, yet which fund hides heavier tail-shock risk during a sudden interest-rate spike, and why?
 
 > 1 C: Case Q5 "Same SD (6 bps) — which fund carries heavier tail-shock risk & why?" · H: 7 s
 
@@ -314,9 +314,9 @@ N072 · Fund Alpha. Its leptokurtic beta-two of three point five zero signals fa
 
 N073 · Before we close the notebook, six quick checks in the style of past papers. Question one: a test prints three statements — first, distortion from a symmetrical bell curve is kurtosis; second, kurtosis measures only flatness; third, skewness measures peakedness. Which of those three statements is correct?
 
-> 1 C: Quick Q1 "3 swapped statements: (1) Asymmetry = kurtosis · (2) Kurtosis = flatness only · (3) Skewness = peakedness → Which is correct?" · H: 7 s
+> 1 C: Quick Q1 "3 swapped statements: (1) Asymmetry = kurtosis · (2) Kurtosis = flatness only · (3) Skewness = peakedness → Which is correct?" · H: 12 s
 
-N074 · None of them! Statement one and statement three swap skewness and kurtosis, and statement two wrongly restricts kurtosis to flatness when kurtosis measures both peakedness and flatness relative to a normal bell. Always check for the definition-swap trap.
+N074 · None of them. Statement one and statement three swap skewness and kurtosis, and statement two wrongly restricts kurtosis to flatness when kurtosis measures both peakedness and flatness relative to a normal bell. Always check for the definition-swap trap.
 
 > 1 C: Q1 answer "None of the three is correct (Skewness = asymmetry; Kurtosis = peakedness & flatness)"
 
@@ -354,7 +354,7 @@ N082 · Negatively skewed. Beta-one is a squared ratio so it is always positive;
 
 N083 · Question six: why can Bowley's coefficient of skewness still be calculated on an open-ended income table where Karl Pearson's skewness fails?
 
-> 1 C: Quick Q6 "Why does Bowley work on open-ended tables where Pearson fails?" · H: 5 s
+> 1 C: Quick Q6 "Why does Bowley work on open-ended tables where Pearson fails?" · H: 8 s
 
 N084 · Because Bowley uses only the three quartiles — Q-one, median, and Q-three — which never need the finite midpoints of the first or last open brackets, whereas Karl Pearson needs the arithmetic mean and standard deviation.
 
@@ -362,13 +362,15 @@ N084 · Because Bowley uses only the three quartiles — Q-one, median, and Q-th
 
 ## Close
 
-N085 · Before we pack away today's shape sheets, pull the four tools we built today back from memory first.
+N085 · Now put your pen down for a moment and pull the four tools we built today back from memory.
 
-> 1 S: 4-branch Mind Map with "Shape: Skewness & Kurtosis" at centre · H: 8 s
+> 1 S: 4-branch Mind Map with "Shape: Skewness & Kurtosis" at centre · H: 12 s
 
-N086 · First, Karl Pearson's skewness — both the mode version and the median version, including back-solving a missing mean. Second, Bowley's quartile skewness between minus one and plus one for open-ended tables. Third, moment skewness beta-one and gamma-one, always reading direction from mu-three. Fourth, kurtosis beta-two and excess kurtosis classifying mesokurtic, leptokurtic, and platykurtic curves.
+N086 · First is Karl Pearson's skewness in both its mode and median forms, including back-solving a missing mean. Second is Bowley's quartile skewness between minus one and plus one for open-ended tables. Third is moment skewness with beta-one and gamma-one, always reading direction from mu-three. Fourth is kurtosis beta-two and excess kurtosis for mesokurtic, leptokurtic, and platykurtic curves.
 
 > 1 M: reveal 4 nodes "Karl Pearson (Mode & Median)" · "Bowley (Quartiles)" · "Moments (β₁, γ₁, μ₃ sign)" · "Kurtosis (β₂ vs 3, 3 Peaks)"
+
+> 1 M: centre "Skewness and Kurtosis" · "Distribution Tilt: Symmetrical: Mean = Median = Mode; Positive skew: tail right, Mean>Median>Mode (trap); Negative skew: tail left, Mean<Median<Mode" · "Karl Pearson Skewness: Mode form: (Mean - Mode) / SD; Median form: 3(Mean-Median)/SD, range -3 to +3; Back-solve missing Mean from Pearson formula" · "Bowley Quartile Skewness: Formula: (Q3+Q1-2*Median)/(Q3-Q1); Ranges -1 to +1, handles open-ended tables" · "Moment Skewness: beta1 = mu3²/mu2³, sign from mu3 (trap); gamma1 = mu3 / SD³" · "Kurtosis Peak Shape: beta2 = mu4/mu2² = mu4/SD⁴ (square mu2); Mesokurtic: beta2 = 3, excess = 0; Leptokurtic > 3: tall peak, fat tails; Platykurtic < 3: flat peak, thin tails"
 
 N087 · Keep our four memory lines steady: skewness is named after the long tail, never the hump; positive skew puts bulk on the left and mean above median above mode; beta-one is a square so take the sign from mu-three; square mu-two for beta-two, and compare beta-two with three while comparing excess kurtosis with zero.
 

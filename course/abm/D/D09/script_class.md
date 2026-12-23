@@ -1,6 +1,6 @@
 # D09 · "One Hundred Twenty Per Cent of Target, Forty Unhappy Borrowers: Compliance Culture and GRC" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
 - Syllabus: D5.1 to D5.3, D5.6 compliance culture, GRC, why compliance programmes fail. Facts with opened sources: `gemini_ABM_SCRIPT_D09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kalpathy Bank, Palakkad: Shailaja, Satyajit, Pradyumna.
@@ -18,7 +18,7 @@ N005 · In her bag she has forty letters. Forty small shopkeepers have a loan at
 
 > 1 C: "40 complaints: insurance debited without asking"
 
-N002 · You took a question home. What makes an officer follow the rule when nobody is watching? Here we have the opposite. Nobody was watching, and forty times nobody followed it.
+N002 · Last time I left you with a question. What makes an officer follow the rule when nobody is watching? Here we have the opposite. Nobody was watching, and forty times nobody followed it.
 
 > 1 C: "Why follow a rule when nobody is watching?"
 
@@ -56,6 +56,18 @@ N018b · The third. Past papers ask it the other way round, too: which one is no
 
 > 1 C: "3 → healthy culture (= NOT a sign of poor culture)"
 
+N018c · How do you know a good culture when you walk into a bank? Look for the opposite of those cracks. The boss keeps the rules himself. People speak up, and nothing bad happens to them. Training never stops. The bonus is not only for sales.
+
+> 1 C: "Good culture: 1. example from the top · 2. speaking up is safe · 3. training · 4. fair rewards"
+
+N018d · Departments talk to each other. Compliance is independent. Somebody is responsible for every mistake. Problems are looked for early. Nobody is too important for the rules. And from time to time the bank asks, how are we really doing?
+
+> 1 C: "5. no silos · 6. independent compliance · 7. accountability · 8. early search for risk · 9. no exceptions · 10. regular self-check"
+
+N018e · Ten signs. One paper has asked for them as a list. You do not need the words, you need the picture. Think of the branch with the cake, and turn everything round.
+
+> 1 C: "Ten signs = the branch with the cake, turned round"
+
 ## What RBI wants from the bank
 
 N013 · You cannot order people to be honest. But RBI's rules on compliance ask for a few things that help. First, compliance is not only the work of Sunanda's department. It belongs to the whole bank.
@@ -88,13 +100,17 @@ N034b · When it is still an idea. A wrong product is cheap on paper, and expens
 
 ## One file, three questions
 
-N021 · Now three letters, G-R-C. Governance, Risk and Compliance. It sounds like a thick book. But take only one of those forty loan files, and ask it three questions.
+N021 · To stop departments from checking things separately like that, banks use three letters: G-R-C. Governance, Risk and Compliance. It sounds like a thick book. But take only one of those forty loan files, and ask it three questions.
 
 > 1 C: "GRC = Governance, Risk and Compliance"
 
 N023 · The first: do our Board and our bosses want us to do business like this? Who decides, and who answers for it? This is governance.
 
 > 1 C: "Governance: direction, tone at the top, oversight, accountability"
+
+N023a · Don't mix it up with management. Governance decides the direction and watches. Management drives.
+
+> 1 C: "Governance: direction, oversight · Management: daily running"
 
 N024 · The second: what can go wrong here, and how much would it hurt? This is risk.
 
@@ -107,6 +123,10 @@ N025 · The third: is it allowed? Did the customer really say yes? This is compl
 N028 · In a bank with silos, three departments ask these questions on three different days, in three different lists. In a bank with GRC they look at one file together. Less work is done twice, and the Board sees one picture.
 
 > 1 C: "Integrated GRC: no silos, no double work, one view for better decisions"
+
+N028a · What does the bank gain from it? The same thing is not checked three times. It costs less. The Board sees trouble earlier. And when a rule changes, the bank changes faster.
+
+> 1 C: "GRC gains: no double checks · lower cost · one view of risk · faster change · fewer penalties"
 
 N026 · Many banks buy a computer system for it. It has one part each for incidents, for policies and for audits, and one where the branches check themselves.
 
@@ -186,13 +206,17 @@ N044 · The direction from the top, somebody who watches, and somebody who answe
 
 ## Before you go
 
-N050 · What do the three letters stand for? And which four cracks did Sunanda find in the branch with the cake?
+N050 · That wraps up Kalpathy Bank — now one quick recap before we finish. What do the three letters stand for? And which four cracks did Sunanda find in the branch with the cake?
 
 > 1 C: "1. G, R, C? · 2. Four cracks?" · H: 14 s
 
 N051 · Governance, Risk and Compliance. A bonus only for sales, a bad tone from the top, silos, and the fear of speaking up.
 
 > 1 C: "GRC · incentives · tone · silos · fear"
+
+N051a · Now one tree for the whole class. The roots are the culture. The trunk has three rings, one for each letter of GRC. And on top there are five sick branches: the bonus, the tone from the top, the silos, the fear, and ticking the box without checking. Cut any one of them, and the tree gets better.
+
+> 1 M: roots "Culture: everybody's work" · trunk "G direction · R what can go wrong · C is it allowed" · branches "Bonus · Tone · Silos · Fear · Tick-box"
 
 N056 · Stay with the fear for a moment. The young clerk had a bad feeling, and she kept quiet. Suppose you see something really bad in your own branch, and your boss is a part of it. Whom can you tell without losing your job?
 

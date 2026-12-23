@@ -1,6 +1,6 @@
 # A10 · "From Single Odds to Expected Rupees: Random Variables, Expectation, and Standard Deviation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A10_r1.md`), corrected by Claude; every sum checked · blind listening r1 asked
 - Syllabus: A6.3, A6.4, A6.5. Facts with opened sources: `gemini_ABM_SCRIPT_A10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Subarnarekha Bank, Jamshedpur: Dipankar, Barnali, Pranjal.
@@ -82,7 +82,7 @@ N017 · Every valid discrete probability distribution must pass two checks. Firs
 
 > 1 C: "Two Validity Checks: (1) 0 ≤ P(x) ≤ 1 for every x · (2) ∑ P(x) = 1 exactly"
 
-N018 · Notice our second memory hook: Every table adds to one before you multiply. Always run that sum check first!
+N018 · Remember this simple check before you multiply: every probability table must add up to one. Always run that sum check first.
 
 > 1 C: "Hook: Every table adds to one before you multiply"
 
@@ -102,13 +102,53 @@ N022 · For Alka, checking that probabilities sum to one guarantees no economic 
 
 > 1 N: "Branch takeaway: Checking ∑ P(x) = 1 ensures no scenario is missing"
 
-N022a · The same table can be read as a running total. Zero cash-outs, zero point four zero. One or fewer, zero point four zero plus zero point three zero, that is zero point seven zero. Two or fewer, zero point nine zero. Three or fewer, one.
+N022a · Now look back at Farooq's ATM cash-outs table. That same table can also be read as a running total: zero cash-outs is zero point four zero; one or fewer is zero point four zero plus zero point three zero, which is zero point seven zero; two or fewer is zero point nine zero; and three or fewer is one.
 
 > 1 B: "0: 0.40 | ≤ 1: 0.70 | ≤ 2: 0.90 | ≤ 3: 1.00"
 
 N022b · This running total has its own name: the Cumulative Distribution Function, or CDF, written capital F of x. It answers the question "at most how many", and at the top value it always reaches one.
 
 > 1 C: "CDF, F(x) = chance that X is x or less"
+
+N022c · Three short names look alike in the options, so sort them now. PMF, probability mass function, is for things you count. It gives the chance of each exact value.
+
+
+> 1 C: "PMF · counted · chance of each exact value"
+
+N022d · PDF, probability density function, is for things you measure. It is the height of the smooth curve. The height is not a chance. The area under the curve is the chance, and the whole area is one.
+
+
+> 1 C: "PDF · measured · height of the curve · area = probability · total area = 1"
+
+N022e · And CDF works for both. It is the running total up to a value. So for a measured thing, which one gives you a probability straight away: the PDF, or the CDF?
+
+
+> 1 B: "PDF or CDF: which one is already a probability?" · H: 5 s
+
+N022f · The CDF. With the PDF, you still have to find an area.
+
+
+> 1 G: "CDF ✓"
+
+N022g · While continuous curves are fresh in your mind, note one smooth curve that has come up as a sum in past papers: the exponential distribution. It is used for how long you wait or how long a machine lasts, and you need only the mean.
+
+
+> 1 S: a curve that starts high and falls away · "exponential: waiting time, lifetime"
+
+N022h · The chance that it lasts longer than a certain time is e to the power minus time over mean. For less than that time, take it away from one.
+
+
+> 1 C: "P(X > t) = e to the power −(t ÷ mean) · P(X < t) = 1 − that" · 2 N: "mean = SD in this curve"
+
+N022i · A bulb lasts one thousand hours on average. What is the chance that it fails before five hundred hours? The paper gives e to the power minus zero point five as zero point six zero six five.
+
+
+> 1 B: "mean 1,000 h · t = 500 h · e to the power −0.5 = 0.6065 · P(X < 500) = ?" · H: 12 s
+
+N022j · Five hundred over one thousand is zero point five. One minus zero point six zero six five is zero point three nine three five. So about thirty-nine per cent, not fifty.
+
+
+> 1 B: "1 − 0.6065 = 0.3935" · 2 N: "half the mean ≠ half the chance"
 
 ## Expected Value: The Probability-Weighted Long-Term Average
 
@@ -136,11 +176,11 @@ N028 · Row two, normal year: press four, times, zero point five zero, equals tw
 
 > 1 B: "Row 2: 4 × 0.50 = +2.0"
 
-N029 · Row three, downturn: watch the minus sign! The loss is minus six lakh. Press six, times, zero point two zero, equals one point two — and remember it is a loss, so jot down minus one point two.
+N029 · Row three, downturn: watch the minus sign. The loss is minus six lakh. Press six times zero point two zero to get one point two, and because it is a loss, jot down minus one point two.
 
 > 1 B: "Row 3: −6 × 0.20 = −1.2 (keep the minus sign!)"
 
-N030 · Now combine the three jotted figures: press three point zero, plus, two point zero, minus, one point two, equals three point eight. The expected profit is plus three point eight lakh rupees!
+N030 · Now combine the three jotted figures: press three point zero plus two point zero minus one point two, which equals three point eight. The expected profit is plus three point eight lakh rupees.
 
 > 1 B: "E(X) = 3.0 + 2.0 − 1.2 = +3.8 lakh rupees"
 
@@ -190,7 +230,7 @@ N041 · Row two: press four, times, four, times, zero point five zero, equals ei
 
 > 1 B: "Row 2: 4 × 4 × 0.50 = 8.0"
 
-N042 · Row three: remember that minus six times minus six is positive thirty-six! A squared number is never negative. Press six, times, six, times, zero point two zero, equals seven point two. Jot down seven point two.
+N042 · Row three: remember that minus six times minus six is positive thirty-six. A squared number is never negative. Press six times six times zero point two zero to get seven point two, and jot down seven point two.
 
 > 1 B: "Row 3: (−6) × (−6) × 0.20 = 36 × 0.20 = 7.2 (always positive!)"
 
@@ -206,17 +246,17 @@ N045 · Step three: subtract to get Variance. Press forty-five point two, minus,
 
 > 1 B: "Var(X) = 45.2 − 14.44 = 30.76"
 
-N046 · Step four: take the square root for Standard Deviation. With thirty point seven six on screen, press the square-root key: you get five point five four six — about five point five five lakh rupees!
+N046 · Step four: take the square root for Standard Deviation. With thirty point seven six on screen, press the square-root key and you get five point five four six, or about five point five five lakh rupees.
 
 > 1 B: "SD(X) = √30.76 ≈ 5.546 lakh rupees"
 
-N047 · Look at what that number tells Alka immediately: expected profit is three point eight lakh, while the typical swing is five point five five lakh — bigger than the average profit itself! That is a high-volatility product that needs a tight credit cap before launch.
+N047 · Look at what that number tells Alka right away: expected profit is three point eight lakh, while the typical swing is five point five five lakh, bigger than the average profit itself. That is a high-volatility product that needs a tight credit cap before launch.
 
 > 1 N: "Branch takeaway: SD (₹5.55L) > E(X) (₹3.80L) → high risk, needs credit cap"
 
-N048 · Now your turn on a four-row board table that closely mirrors a past exam sum. The table is up on the board: daily ATM outages X take the values zero, one, two, and three, with probabilities zero point two five, zero point one five, zero point two zero, and zero point four zero. First check they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
+N048 · Now your turn on a four-row board table of daily ATM outages that mirrors a past exam sum. The four rows on the board give zero outages at zero point two five, one outage at zero point one five, two outages at zero point two zero, and three outages at zero point four zero. First check that they add to one, then find E of X, Variance, and Standard Deviation. Stop the video while you work through the four rows.
 
-> 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 15 s
+> 1 C: "Board Table (ATM Outages): X = 0 (0.25) · 1 (0.15) · 2 (0.20) · 3 (0.40) · Find E(X), Var(X), SD(X)" · H: 25 s
 
 N049 · Let us walk every key press together. First check sum of probabilities: zero point two five plus zero point one five plus zero point two zero plus zero point four zero equals exactly one.
 
@@ -238,7 +278,11 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
-N053a · Before we convert Lucknow's ATM outages into rupees, one small two-row table that past papers ask: a single trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
+N053x · One quick exam extension on this same standard deviation: if a paper gives you forty days and asks for the standard error of that average, simply divide the standard deviation by the square root of forty, so one point two one nine six divided by six point three two four six gives zero point one nine two eight.
+
+> 1 B: "n = 40: SE = 1.2196 ÷ √40 = 1.2196 ÷ 6.3246 = 0.1928 · (÷ 40 ✗)"
+
+N053a · One more tiny two-row table comes up in past papers right here: a single trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
 
 > 1 B: "Yes = 1 · p = 0.80 | No = 0 · q = 0.20"
 
@@ -250,13 +294,18 @@ N053c · Now multiply the two chances: zero point eight zero times zero point tw
 
 > 1 G: "One trial: variance = p × q = 0.80 × 0.20 = 0.16"
 
+N053d · And one yes-or-no trial has a name in the papers: a Bernoulli trial.
+
+
+> 1 C: "Bernoulli trial = one trial, two results · variance = p × q"
+
 ## Linear Transformations: What Happens to Mean and Variance Under a + bX
 
 N054 · Now Farooq brings in the rupee bill for those ATM outages. Every time Lucknow's ATM goes out of cash, the branch pays five hundred rupees in emergency cash-van charges, plus a fixed daily monitoring fee of two hundred rupees whether there is an outage or not. So total daily cost Y equals two hundred plus five hundred X.
 
 > 1 S: Farooq's cash-van invoice · Daily Cost Y = ₹200 fixed + ₹500 × X outages
 
-N055 · Do we need to rebuild the entire four-row table from scratch in rupees? Not at all! Linear transformation rules update the mean, variance, and standard deviation in one quick step.
+N055 · Do we need to rebuild the entire four-row table from scratch in rupees? Not at all. Linear transformation rules update the mean, variance, and standard deviation in one quick step.
 
 > 1 C: "Linear Transform Y = a + bX · Mean: E(a + bX) = a + b·E(X)"
 
@@ -264,13 +313,21 @@ N056 · First, the mean follows both the fixed shift — two hundred here — an
 
 > 1 B: "E(Y) = 200 + (500 × 1.75) = 200 + 875 = ₹1,075/day"
 
-N057 · Now pause and think about spread! Adding a fixed two hundred rupee fee to every single day lifts Monday, Tuesday, and Wednesday by the exact same two hundred rupees. Did the gap between a busy day and a quiet day change by even one paisa? No!
+N057 · Now pause and think about spread. Adding a fixed two hundred rupee fee to every single day lifts Monday, Tuesday, and Wednesday by the same two hundred rupees. Did the gap between a busy day and a quiet day change by even one paisa? No.
 
 > 1 G: "Fixed shift (+a) moves all values equally → adds ZERO to Variance or SD!"
 
-N058 · That is why the constant a vanishes completely from Variance and Standard Deviation. Only the multiplier b affects spread: Standard Deviation gets multiplied by the absolute value of b, while Variance — because it is in squared units — gets multiplied by b squared!
+N058 · That is why the constant a vanishes completely from Variance and Standard Deviation. Only the multiplier b affects spread: Standard Deviation gets multiplied by the absolute value of b, while Variance — because it is in squared units — gets multiplied by b squared.
 
 > 1 C: "Spread Rules: SD(a + bX) = |b| · SD(X) · Var(a + bX) = b² · Var(X)"
+
+N058a · Books change the letters. One writes a times X plus b, another writes a plus b times X. So do not learn the letter. The number that is added disappears. The number that multiplies X stays, and in variance it is squared.
+
+> 1 C: "aX + b or a + bX: the ADDED number drops out · the MULTIPLIER stays (squared in variance)"
+
+N058b · And how does such a table look as a picture? When any discrete probability table is drawn as a bar chart, the height of each bar is the probability of that value, and all the bar heights together make one.
+
+> 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
 
 N059 · Keep our fourth memory hook close: Shift moves the mean alone; scale stretches the spread, and squares the variance.
 
@@ -282,9 +339,9 @@ N060 · Let us check Lucknow's daily cost spread. Standard deviation of outages 
 
 N061 · Now try a past-exam favorite yourself — it takes three key presses. If the variance of a random variable X is three, what is the variance of four X plus two?
 
-> 1 C: "Given Var(X) = 3 · Find Var(4X + 2)" · H: 10 s
+> 1 C: "Given Var(X) = 3 · Find Var(4X + 2)" · H: 12 s
 
-N062 · The constant plus two drops out completely. The multiplier four gets squared: four times four equals sixteen. Now multiply sixteen times three to get forty-eight. Never multiply three by four to get twelve, and never add two!
+N062 · The constant plus two drops out completely. The multiplier four gets squared: four times four equals sixteen. Now multiply sixteen times three to get forty-eight. Never multiply three by four to get twelve, and never add two.
 
 > 1 B: "Var(4X + 2) = 4² × Var(X) = 16 × 3 = 48"
 
@@ -298,7 +355,7 @@ N064 · Now let us step out of Lucknow and test our full toolkit at a fresh bran
 
 > 1 S: Subarnarekha Bank, Jamshedpur branch · Dipankar, Barnali and Pranjal reviewing POS support sheets
 
-N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board displays the branch's three-row daily service-ticket distribution. Daily service tickets X take the values zero, one, or two, with probabilities zero point two zero for zero tickets, zero point five zero for one ticket, and a missing value k for two tickets.
+N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board shows the three-row daily service-ticket table. Tickets X run from zero to two, with probability zero point two zero for zero tickets, zero point five zero for one ticket, and a missing value k for two tickets.
 
 > 1 C: "Jamshedpur POS Tickets (X): 0 (P = 0.20) · 1 (P = 0.50) · 2 (P = k)"
 
@@ -308,7 +365,7 @@ N066 · Each technician visit costs four hundred rupees per ticket, plus a fixed
 
 N067 · Question one. What must the missing probability k be for two daily tickets so that Barnali's table is a valid probability distribution?
 
-> 1 C: "Case Q1: P(0) = 0.20 · P(1) = 0.50 · P(2) = k · Find k" · H: 7 s
+> 1 C: "Case Q1: P(0) = 0.20 · P(1) = 0.50 · P(2) = k · Find k" · H: 10 s
 
 N068 · Zero point two zero plus zero point five zero equals zero point seven zero. Subtract from one: one minus zero point seven zero equals zero point three zero. Do not mix it up with zero point seven zero, which is the sum of the first two rows rather than the remaining share.
 
@@ -408,17 +465,19 @@ N090 · The probability that X is three or less. Capital F is the cumulative fun
 
 N091 · Before we close today's notebook, pause for a moment and recall the four core steps we used to judge any uncertain bank product today.
 
-> 1 C: "Final Recall: Name the 4 steps to evaluate a discrete random variable" · H: 8 s
+> 1 C: "Final Recall: Name the 4 steps to evaluate a discrete random variable" · H: 12 s
 
 N092 · First, verify that all probabilities add to one; second, compute Expected Value by summing x times P of x; third, find Variance and Standard Deviation by summing x times x times P of x and subtracting the mean squared; and fourth, apply a plus b X linear rules whenever fixed fees or scaling change.
 
 > 1 B: "1. Check ∑P=1 · 2. E(X)=∑xP · 3. Var=E(X²)−μ² & SD=√Var · 4. a+bX rules"
 
+> 1 M: centre "Random Variables and Expectation" · "Discrete vs Continuous: Discrete counts jumps, Continuous measures smooth range; Continuous exact point probability = 0 (trap)" · "Distribution Functions: PMF discrete chance, PDF area equals chance; CDF F(x) = running total P(X<=x); Valid table: 0<=P<=1, total sums to 1; Exponential survival: P(T>t) = e to the power -t/mean" · "Expected Value: E(X) = sum of x*P(x); Probability-weighted long-run average outcome" · "Variance SD Bernoulli: Var(X) = E(X²) - [E(X)]²; SD = sqrt(Var), Standard Error = SD/sqrt(n); Bernoulli yes/no trial: Variance = p*q" · "Linear Rules: Y = a+bX: Mean = a+b*E(X); Constant a vanishes from spread (trap); SD(Y) = |b|*SD(X), Var(Y) = b²*Var(X)"
+
 N093 · Try this one small habit at your desk this week: whenever a new deposit or loan pitch quotes an average return across optimistic, normal, and downturn scenarios, ask to see the probability weight on each row before trusting the headline number.
 
 > 1 N: "Desk habit: Always ask for scenario probabilities behind any projected return"
 
-N094 · Today we finished with a single yes-or-no borrower EMI check; next class, Alka asks what happens when Lucknow runs that exact same yes-or-no check across ten independent loans in a row — moving straight into the Binomial and Poisson distributions.
+N094 · Today we finished with a single yes-or-no borrower EMI check; next class, Alka asks what happens when Lucknow runs that same yes-or-no check across ten independent loans in a row — moving straight into the Binomial and Poisson distributions.
 
 > 1 C: "Next class (A11): Binomial & Poisson Distributions"
 

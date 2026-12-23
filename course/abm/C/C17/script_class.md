@@ -1,6 +1,6 @@
 # C17 · "Infrastructure Projects and RBI's Project Finance Rules" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 8 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C17_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 8 / 8.5 / 9 / 8.5, fixed
 - Syllabus: C4.5 infrastructure projects and RBI project finance rules. Facts with opened sources: `gemini_ABM_SCRIPT_C17_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Terna Commercial Bank, Dharashiv: Mahendra, Snehal, Rajaram.
@@ -63,6 +63,14 @@ N013 · A company borrows for a new power plant. Sixty per cent of the repayment
 N014 · No. Only forty per cent comes from the new plant, and it must be at least fifty-one. This is an ordinary company loan.
 
 > 1 C: "G: 'Answer: At least 51% from project cash flows'"
+
+N014a · And who may get a project loan? Only companies? No. Any business, a partnership too, if the project is sound.
+
+> 1 C: "Project loan: any business entity, if viable"
+
+N014b · And what makes a project infrastructure? Is a road infrastructure because it costs more than one hundred crore? No. The cost does not decide. The Government has a list, the harmonised master list. What stands on it is infrastructure: roads, power, water, telecom.
+
+> 1 C: "Infrastructure = on the Government's Harmonised Master List · '₹100 crore construction cost' ✗"
 
 N015 · RBI divides the life of a project into three phases: design, construction and operation.
 
@@ -153,6 +161,16 @@ N036 · No. In HAM, NHAI takes the toll and the traffic risk. The builder must o
 
 > 1 C: "G: 'Answer: No — traffic risk sits with NHAI, not the builder'"
 
+N036a · Three government names also come in papers. The National Infrastructure Pipeline is the big list of projects. PM Gati Shakti is one digital map, where roads, rail, ports and power are planned together. And Viability Gap Funding is a grant.
+
+
+> 1 C: "National Infrastructure Pipeline: list of projects · PM Gati Shakti: one planning map · Viability Gap Funding: grant"
+
+N036b · A grant for whom? For a public-private project that the public needs, but that cannot earn enough by itself. The grant closes that gap.
+
+
+> 1 S: bar "cost" taller than bar "what it can earn", the space between filled "government grant"
+
 ## Part 3: DCCO and How Long It May Move Under RBI's 2025 Directions
 
 N037 · Now they open the file. Tamhini Expressway should have opened fourteen months ago.
@@ -186,6 +204,14 @@ N043 · Fourteen months is well inside three years. So Tamhini Expressway can st
 N044 · A delay also costs money. The banks may give up to ten per cent of the original project cost for this, plus the interest during construction. It should come from a Standby Credit Facility, a spare limit agreed at the very start.
 
 > 1 C: "C: 'Cost Overrun: Standby Credit Facility (SBCF) up to 10% of original project cost (in addition to IDC)'"
+
+N044a · And only if the project does not become weaker by it. The owners must put in their share too, so that debt to equity stays the same or gets better. The rating also must not fall. If there was no standby limit, the extra loan is costlier.
+
+> 1 C: "Cost overrun: ≤ 10 % of original cost + IDC · D/E and rating unchanged or better · no SBCF (infrastructure): extra risk premium"
+
+N044s · And when does the bank pay it out? Not in one go. The owners bring in their part first, and then the bank's money comes in step with the work.
+
+> 1 C: "Overrun money: after the promoters' share · in step with the progress of the work"
 
 N045 · And if the government now says, make it six lanes, not four? If the cost goes up by twenty-five per cent or more, the date can be fixed again, and the loan stays standard. But a project gets this only once in its life.
 
@@ -237,7 +263,11 @@ N058 · When the project opens, the bank takes this extra part back.
 
 > 1 C: "G: 'Hook 3: Three for roads, two for the rest — add three-seven-five or five-six-two-five each quarter'"
 
-N060 · Now Tamhini Expressway. The outstanding is four hundred crore rupees. The banks move the date by fifteen months, that is, five quarters.
+N058a · And the old flat five per cent for a moved date? You may still see it among the options. It has gone.
+
+> 1 C: "Flat 5 % for DCCO extension ✗ · now 0.375 % / 0.5625 % per quarter"
+
+N060 · Now Tamhini Expressway. The outstanding is four hundred crore rupees. Since the road is already fourteen months late, the banks move the date by fifteen months, that is, five full quarters.
 
 > 1 C: "C: 'Teacher Sum: Infra Highway · Funded O/S = ₹400 cr · DCCO deferred = 5 quarters (15 months for 14-month delay)'"
 
@@ -374,6 +404,8 @@ N092 · Now from memory. How much land must be in hand under PPP, and how much f
 N093 · Fifty per cent under PPP, and seventy-five for the others. In toll it is the builder. In annuity and HAM it is the authority. And the date can move up to three years for infrastructure, and two for the rest.
 
 > 1 C: "G: 'Hooks 1 & 2 anchored'"
+
+> 1 M: centre "Project Finance 2025" · "Project Finance Rules: Effective 1 October 2025, SPV separates cash; 51% plus repayment from project, harmonised list; Three phases: design, construction, operation, 90% closure; Repayment plus moratorium within 85% economic life" · "Land and Lender Share: Land before disbursement: 50% PPP, 75% others; Power transmission land decided by lender; Min share: 10% up to 1500 crore; Above 1500 crore: 5% or 150 crore" · "Road PPP Models: BOT-Toll: builder collects toll, bears traffic risk; BOT-Annuity: fixed NHAI payments, authority traffic risk; HAM: 40% govt, 60% builder, NHAI risk; NIP list, PM Gati Shakti, VGF grant" · "DCCO Deferment Limits: Delay: 30-day review, 180-day plan or NPA; Deferment: 3 years infra, 2 others (trap); Cost overrun: 10% Standby Credit plus IDC; Scope change 25% plus cost: once only" · "Standard Asset Provisioning: Construction: 1% infra/housing, 1.25% other CRE; Operational: 0.40% infra, 0.75% housing, 1% CRE; Quarterly deferment: 0.375% infra, 0.5625% others (trap); Extra provision reversed once project opens" · "Solving ALM Risk: Take-out finance: IIFCL or NaBFID buys loan; Unconditional shifts credit risk, conditional needs targets; 5/25 scheme: 25-year loan refinanced every 5; Partial Credit Enhancement lifts project bond ratings"
 
 N095 · Now a question for next time. A loan is sanctioned. Which papers, and whose guarantee, will let the bank recover its money in court?
 

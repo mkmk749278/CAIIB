@@ -1,6 +1,6 @@
 # A21 · "Growth or the Festival? Seasonal Index, Irregular Shocks, and Forecasting" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed
 - Syllabus: A7.4, A7.5, A7.6. Facts with opened sources: `gemini_ABM_SCRIPT_A21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sone Commercial Bank, Ranchi: Manoj, Pallavi, Vikas.
@@ -22,7 +22,7 @@ N003 · In a six-year time series from two thousand twenty-one to two thousand t
 
 > 1 N: "2021, 2022, 2023, 2024, 2025, 2026 → X = ? (ΣX = 0, no decimals)" · H: 8 s
 
-N004 · Place the origin right between the two middle years, two thousand twenty-three and two thousand twenty-four, and step by two half-years at a time: minus five, minus three, minus one, plus one, plus three, plus five. They add neatly to zero, with not a single decimal in sight.
+N004 · Place the origin right between the two middle years, two thousand twenty-three and two thousand twenty-four, and step by two half-years at a time in odd numbers from minus five up to plus five. They add neatly to zero with no decimals in sight.
 
 > 1 N: "X = −5, −3, −1, +1, +3, +5 · ΣX = 0"
 
@@ -114,11 +114,31 @@ N024 · That last step is needed in every method. Four quarterly indices must ad
 
 > 1 C: normalization rule "Adjusted SI = Raw SI × (400 ÷ Sum of Raw SIs) · Monthly: use 1,200"
 
+N024a · One small exam twist inside that averaging step: papers often ask for the modified mean, also called the revised mean. When you have several ratios for the same quarter across different years, throw out the highest and the lowest before averaging, because one strange year can pull the average away.
+
+
+> 1 S: five ratios in a row, the smallest and the largest crossed out "modified (revised) mean"
+
+N024b · For the first quarter, the ratios are eighty-two, eighty-six, eighty-eight, ninety, and one hundred fourteen. What is the modified mean?
+
+
+> 1 C: "82 · 86 · 88 · 90 · 114 → modified mean = ?" · H: 12 s
+
+N024c · Throw out eighty-two and one hundred fourteen. The other three add up to two hundred sixty-four, and divided by three, that is eighty-eight. The ordinary average would say ninety-two, only because of that one strange year.
+
+
+> 1 B: "(86 + 88 + 90) ÷ 3 = 88 · ordinary mean 92"
+
+N024d · Then you do the same last step as before: make the four quarters add up to four hundred.
+
+
+> 1 C: "Modified means → adjust to total 400"
+
 N025 · Keep this first pocket line steady: four quarters total four hundred, twelve months total twelve hundred.
 
 > 1 C: memory hook 1 "Four quarters total four hundred, twelve months total twelve hundred"
 
-N026 · Your turn on the board. Two years of gold-loan disbursals stand on the board in crore rupees: year one is sixty, seventy-two, ninety-two, eighty; year two is sixty-eight, eighty, one hundred, eighty-eight. Compute the third-quarter seasonal index by simple averages, and then deseasonalise an actual third-quarter disbursal of one hundred forty-four crore rupees. Because this takes more than three calculator steps, pause the video if you need longer.
+N026 · Your turn on the board, with two years of quarterly gold-loan disbursals in crore rupees: first quarter sixty and sixty-eight, second quarter seventy-two and eighty, third quarter ninety-two and one hundred, and fourth quarter eighty and eighty-eight. Compute the third-quarter seasonal index by simple averages, and then deseasonalise an actual third-quarter disbursal of one hundred forty-four crore rupees. Pause the video if you need longer.
 
 > 1 C: learner sum on board "Y1: 60, 72, 92, 80 · Y2: 68, 80, 100, 88 · Find Q3 SI & deseasonalise actual Q3 = ₹144 cr" · H: 15 s
 
@@ -258,7 +278,7 @@ N058 · Notice how cleanly the error-correction check confirms F four: month thr
 
 N059 · Your turn by ear. Alpha equals zero point four zero, last month's forecast was one hundred fifty accounts, and last month's actual figure came in at one hundred sixty-five accounts. Compute next month's forecast using single exponential smoothing.
 
-> 1 N: "α = 0.40 · F_old = 150 · D_old = 165 → F_next = ?" · H: 10 s
+> 1 N: "α = 0.40 · F_old = 150 · D_old = 165 → F_next = ?" · H: 12 s
 
 N060 · Multiply zero point four zero by one hundred sixty-five to get sixty-six. One minus zero point four zero is zero point six zero; multiply zero point six zero by one hundred fifty to get ninety. Add sixty-six and ninety — next month's forecast is one hundred fifty-six accounts.
 
@@ -354,7 +374,7 @@ N081 · The near miss is leaving one hundred twenty untouched because three hund
 
 N082 · Question two. Using that normalised third-quarter seasonal index of one hundred twenty-two point four five, Pallavi looks at actual third-quarter ATM cash outflow of two hundred forty-five lakh rupees. Strip out the seasonal effect to find the deseasonalised cash outflow.
 
-> 1 N: "Q2 · Actual Q3 = ₹245 lakh · Adjusted Q3 SI = 122.45 → Deseasonalised outflow = ?" · H: 10 s
+> 1 N: "Q2 · Actual Q3 = ₹245 lakh · Adjusted Q3 SI = 122.45 → Deseasonalised outflow = ?" · H: 12 s
 
 N083 · Divide actual outflow by the seasonal index and multiply by one hundred: two hundred forty-five divided by one hundred twenty-two point four five equals two point zero zero zero eight; multiply by one hundred — the deseasonalised outflow is two hundred point zero eight lakh rupees.
 
@@ -400,7 +420,47 @@ N093 · The common slip here is assuming equal MAD means equal MSE — squaring 
 
 > 1 C: Q5 trap note "MSE squares errors, penalising one large miss far more heavily than MAD"
 
-N094 · Manoj signs the plan for the ATM cash.
+N093a · Manoj signs off on Ranchi's ATM cash plan, and before we close today's class, take one forecasting name that came up repeatedly in twenty twenty-six exam papers: ARMA. It sounds hard, but you already know both halves of it.
+
+
+> 1 C: "ARMA = AR + MA"
+
+N093b · AR is autoregressive. Today's figure is guessed from its own past figures. Those past figures are called lags. Last month is lag one, the month before is lag two.
+
+
+> 1 S: a row of months, arrows from the past two months to today "lags = past values" · 2 C: "AR: autoregressive"
+
+N093c · MA is moving average, but not the moving average that we drew before. Here it means the past mistakes of the forecast. What we missed last month helps us to correct this month. Those mistakes are called residuals.
+
+
+> 1 S: small gaps between forecast and actual, arrows to today "residuals = past errors" · 2 C: "MA: moving average of past errors"
+
+N093d · Let us use it once. The model starts with twenty. It adds zero point seven times last month's figure, and zero point four times last month's error. Last month was one hundred crore, and the real figure was five crore above the forecast. What is this month's forecast?
+
+
+> 1 C: "20 + 0.7 × last figure + 0.4 × last error · last figure 100 · last error +5 · forecast = ?" · H: 12 s
+
+N093e · Twenty plus seventy plus two. Ninety-two crore.
+
+
+> 1 B: "20 + 0.7 × 100 + 0.4 × 5 = 20 + 70 + 2 = 92"
+
+N093f · ARMA works only when the series is steady, with no climb and no fall in the long run. The word for that is stationary. If the figures keep climbing, we first take the differences from month to month, and then the name gets one more letter: ARIMA.
+
+
+> 1 C: "Stationary series: ARMA · climbing series: take differences first, ARIMA"
+
+N093g · So in ARMA, which word means the past values, and which word means the past errors?
+
+
+> 1 C: "Past values = ? · past errors = ?" · H: 5 s
+
+N093h · Lags are the past values. Residuals are the past errors.
+
+
+> 1 C: "Lags: past values · Residuals: past errors"
+
+N094 · That is every forecasting tool for today.
 
 > 1 S: Ranchi team closing the quarterly cash-planning ledger
 
@@ -413,6 +473,8 @@ N095 · Now without your notes. What must the four quarterly indices add up to? 
 N096 · Four hundred. We divide to take the season out, and multiply to build a quota. A small alpha is smooth. And MSE punishes the big miss, because it squares it.
 
 > 1 C: reveal all 4 nodes "1. Seasonal Index (400 / 1,200)" · "2. Deseasonalise (÷) & Quotas (×)" · "3. Irregular & Exp. Smoothing" · "4. MAD, MSE & MAPE"
+
+> 1 M: centre "Seasonality and Smoothing" · "Seasonal Index Rules: Simple averages vs ratio-to-moving-average CMA; 4 quarters sum to 400; 12 months sum to 1200; Scale by 400 / raw sum" · "Deseasonalise vs Quota: Deseasonalise = Actual / SI x 100; Multiplying instead of dividing (trap); Quarterly quota = Avg quarter x SI/100" · "Time-Series Components: Seasonal repeats within one calendar year; Cyclical swings span several years; Irregular = strike/flood, never project; Additive subtracts, multiplicative divides by TxSxC" · "Exponential Smoothing: Next F = alpha*D + (1-alpha)*F; Error form = F + alpha(D-F); Alpha lies in (0, 1]; Small alpha = smoother line (trap)" · "Forecast Error Measures: Forecast error e = Actual - Forecast; MAD = average of absolute errors; MSE = average of squared errors; MAPE = avg(|e|/Actual)%, breaks at zero"
 
 N097 · And keep one last rule: a strike or a flood of this year never goes into next year's target.
 

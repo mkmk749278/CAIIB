@@ -1,6 +1,6 @@
 # A15 · "Lopsided Loans, Smooth Averages: Central Limit Theorem and Small Populations" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A15_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A15_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: A2.3 to A2.6. Facts with opened sources: `gemini_ABM_SCRIPT_A15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Palar Bank, Vellore: Elango, Malathi, Kannan.
@@ -18,7 +18,7 @@ N002 · Twenty-five times nine gives two hundred twenty-five accounts, and you c
 
 > 1 N: "Check: σ = 6 × √25 = 30L · 30 ÷ √225 = 30 ÷ 15 = 2L"
 
-N003 · Good to have your pen and basic calculator ready beside Lucknow's credit ledger today.
+N003 · Keep your pen and basic calculator beside Lucknow's credit ledger today.
 
 > 1 C: "CAIIB Advanced Bank Management · Module A · Central Limit Theorem & Finite Population Multiplier · May / June 2027"
 
@@ -48,11 +48,11 @@ N009 · Those two questions are the entire heart of today's lesson: the Central 
 
 ## Pillar 1: Sampling from Normal vs Non-Normal Populations & the Central Limit Theorem
 
-N010 · Let us quickly name the six short symbols we will use. Do not memorise them now. Every time, I will say the plain words beside them.
+N010 · We will use six short symbols today. Do not memorise them now.
 
 > 1 B: Symbol key on board: μ = population mean · σ = population SD · x̄ = sample mean · n = sample size · N = population size · SE = Standard Error
 
-N011 · Small Greek letter mu stands for the true population mean, small Greek letter sigma stands for the population standard deviation, x-bar stands for the sample mean, small n is the sample size, capital N is the total population size, and SE stands for Standard Error — the standard deviation of sample means.
+N011 · Mu is the true population mean. Sigma is the population standard deviation. SE is the Standard Error. The others are on the card, and every time one comes up, I will say the plain words beside it.
 
 > 1 G: Highlight each symbol as spoken: μ, σ, x̄, n, N, SE
 
@@ -130,7 +130,7 @@ N029 · Gomti Bank's lopsided personal-loan book has population mean mu equal to
 
 > 1 B: "Given: μ = ₹18L · σ = ₹12L · N = 4,000 (skewed) · n = 36"
 
-N030 · Dheeraj picks a random sample of thirty-six loans. Notice two checks right away: thirty-six is at least thirty, so CLT lets us use the normal bell curve for the sample mean; and thirty-six out of four thousand is under one per cent, well below five per cent, so no small-population adjustment is needed.
+N030 · Dheeraj picks a random sample of thirty-six loans. Notice two checks right away: thirty-six is at least thirty, so CLT lets us use the normal bell curve for the sample mean; and thirty-six out of four thousand is under one per cent, well below the five per cent small-population cut-off we will cover in a moment, so no adjustment is needed.
 
 > 1 N: "Check 1: n = 36 ≥ 30 ⇒ CLT applies · Check 2: 36 ÷ 4,000 = 0.9% ≤ 5% ⇒ no FPC"
 
@@ -166,7 +166,7 @@ N038 · So even though the branch loan book is skewed, there is only about a six
 
 > 1 S: Alka nods and notes 6.68% on Kalpana's memo
 
-N039 · Your turn now. Keep the exact same Gomti Bank loan book — mean eighteen lakh rupees, population standard deviation twelve lakh rupees, large regional pool — but now Alka pulls a bigger sample of sixty-four loans.
+N039 · Your turn now. Keep the same Gomti Bank loan book — mean eighteen lakh rupees, population standard deviation twelve lakh rupees, large regional pool — but now Alka pulls a bigger sample of sixty-four loans.
 
 > 1 B: "Your turn: μ = ₹18L · σ = ₹12L · n = 64 · Find P(x̄ < ₹15L)"
 
@@ -189,6 +189,21 @@ N043 · Third, the left tail below minus two point zero: press zero point five m
 N044 · If you reached two point two eight per cent, you just nailed the full Central Limit Theorem calculation end to end.
 
 > 1 S: Dheeraj gives a thumbs-up across the desk
+
+N044a · One more shape of this question. Not above, not below, but between. Take the same thirty-six loans, with a mean of eighteen lakh and a Standard Error of two lakh. What is the chance that the average falls between sixteen lakh and twenty-one lakh?
+
+
+> 1 S: the bell, centre 18, marks at 16 and 21, the middle part empty
+
+N044b · The two marks sit on two sides of the centre. So find each side alone. Sixteen is one Standard Error below, area zero point three four one three. Twenty-one is one point five above, area zero point four three three two. Now, do we add them or subtract them?
+
+
+> 1 B: left slice "0.3413" · 2 B: right slice "0.4332" · 3 C: "Add or subtract?" · H: 6 s
+
+N044c · Add, because the two slices lie side by side, with the centre between them. Zero point seven seven four five, about seventy-seven per cent. You subtract only when both marks are on the same side of the centre.
+
+
+> 1 C: "0.3413 + 0.4332 = 0.7745" · 2 N: "Opposite sides: add · same side: subtract"
 
 ## Pillar 2: The Finite Population Multiplier (FPC)
 
@@ -326,7 +341,7 @@ N076 · The individual loan balances are heavily right-skewed, with a true popul
 
 > 1 N: "Population: skewed right · μ = ₹50L · σ = ₹20L"
 
-N077 · Elango asks Credit Analyst Malathi and Audit Officer Kannan to pull a random sample of one hundred accounts without replacement. Five crisp questions follow, just like a five-mark exam caselet.
+N077 · Elango asks Credit Analyst Malathi and Audit Officer Kannan to pull a random sample of one hundred accounts without replacement. Five short questions follow, just like a five-mark exam caselet.
 
 > 1 N: "Sample: n = 100 without replacement · 5 Questions"
 
@@ -348,7 +363,7 @@ N081 · On your calculator: press four hundred minus one hundred equals three hu
 
 N082 · Question three: first find the plain infinite-population Standard Error, and then compute the finite-population Standard Error of the sample mean in lakh rupees.
 
-> 1 B: "Case Q3: Find Infinite SE and Finite SE (σ = ₹20L, n = 100, FPC = 0.8671)" · H: 10 s
+> 1 B: "Case Q3: Find Infinite SE and Finite SE (σ = ₹20L, n = 100, FPC = 0.8671)" · H: 15 s
 
 N083 · First, the plain Standard Error: twenty divided by the square root of one hundred is twenty divided by ten, which is exactly two lakh rupees.
 
@@ -400,7 +415,7 @@ N094 · Rapid question one: which of the following statements about the Central 
 
 > 1 B: "Rapid Q1 (Find INCORRECT): A) n ≥ 50 · B) works without knowing pop shape · C) x̄ approaches normal as n grows" · H: 10 s
 
-N095 · Statement A is incorrect! The Central Limit Theorem threshold for a non-normal population is thirty or more, not fifty. Statements B and C are both true.
+N095 · Statement A is incorrect. The Central Limit Theorem threshold for a non-normal population is thirty or more, not fifty. Statements B and C are both true.
 
 > 1 G: "Q1 Answer: A is INCORRECT (threshold is n ≥ 30, not 50)"
 
@@ -418,9 +433,9 @@ N098 · Now press six thousand two hundred fifty minus nine hundred equals five 
 
 N099 · Rapid question three: a bank's gold-loan ticket sizes are already normally distributed with a mean of ten lakh rupees and a standard deviation of three lakh rupees. A manager pulls a tiny sample of nine loans from a regional pool of five thousand loans. Can she use the normal distribution for the sample mean, and what is the Standard Error?
 
-> 1 B: "Rapid Q3: Already Normal pop (μ = ₹10L, σ = ₹3L) · N = 5,000 · n = 9 · Normal valid? SE?" · H: 7 s
+> 1 B: "Rapid Q3: Already Normal pop (μ = ₹10L, σ = ₹3L) · N = 5,000 · n = 9 · Normal valid? SE?" · H: 10 s
 
-N100 · Yes, she can! Because the population is already normal, the sampling distribution of the sample mean is exact normal for any sample size — even nine, well below thirty.
+N100 · Yes, she can. Because the population is already normal, the sampling distribution of the sample mean is exact normal for any sample size — even nine, well below thirty.
 
 > 1 B: "Q3 Answer (Part 1): YES — Normal parent works for ANY n (even n = 9)"
 
@@ -445,6 +460,8 @@ N104 · Three: root the ratio, shrink the error — Finite Population Multiplier
 N105 · Now let us circle right back to Dheeraj's opening puzzle at Gomti Bank, Lucknow: even though the personal-loan book is visibly right-skewed, Kalpana can safely use the bell curve on the average of thirty-six files because thirty-six clears the thirty-file Central Limit Theorem bar — and whenever Farooq moves to a small finite desk, he simply checks both keys and roots the ratio.
 
 > 1 S: Alka, Dheeraj, and Farooq wrap up at Lucknow desk with both sheets reconciled
+
+> 1 M: centre "CLT and FPC" · "Central Limit Theorem: Single loans stay skewed, averages bell; Sample means centre at population mu; Spread of means is SE = sigma/root(n); SE always smaller than sigma" · "CLT Sample Size Rule: Normal parent exact normal for any n; Skewed parent needs n >= 30 (trap); Past exam decoy claims n >= 50" · "CLT Z-Score Steps: Compute SE = sigma/root(n) first; z = (x-bar - mu) / SE; Never divide by raw sigma; Read tail as 0.50 minus table area" · "Finite Population Multiplier: FPC = root((N-n)/(N-1)); Always <= 1, shrinks Standard Error; Forgetting square root is common blunder (trap); Full census n=N gives SE=0" · "Two FPC Gatekeeper Keys: Key 1: sampling without replacement; Key 2: sampling fraction n/N > 5%; Both keys must turn together; With replacement drops FPC completely"
 
 N106 · Here is your one-line homework to bring into next class — jot it down cleanly before you close your notebook.
 

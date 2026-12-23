@@ -1,6 +1,6 @@
 # B07b · "The Complaint: Dates, Inquiry and Safeguards" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B07 → B07b → B08.
 
@@ -126,13 +126,13 @@ N031 · Three months from the twelfth of February is the twelfth of May. With th
 > 1 N: "Check 1A: 12 May 2026 · Extended: 12 Aug 2026 ✓ (s. 9)" [F8]
 
 N032 · Second, a written complaint arrives on the first of June, two thousand twenty-six. By what exact date must the ninety-day inquiry finish?
-> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 10 s
+> 1 N: "Check 1B: Complaint 1 Jun 2026 → 90-day inquiry deadline?" · H: 15 s
 
 N033 · Twenty-nine days left in June, thirty-one in July, and thirty in August make ninety days. The deadline is the thirtieth of August.
 > 1 N: "Check 1B: 30 Aug 2026 ✓ (29 Jun + 31 Jul + 30 Aug = 90 days; s. 11)" [F9]
 
 N034 · Third, the inquiry report reaches the employer on the fifteenth of September, two thousand twenty-six. By what exact date must the employer act?
-> 1 N: "Check 1C: Report received 15 Sep 2026 → 60-day action deadline?" · H: 10 s
+> 1 N: "Check 1C: Report received 15 Sep 2026 → 60-day action deadline?" · H: 15 s
 
 N035 · Fifteen days left in September, thirty-one in October, and fourteen in November make sixty days. The employer must act by the fourteenth of November.
 > 1 N: "Check 1C: 14 Nov 2026 ✓ (15 Sep + 31 Oct + 14 Nov = 60 days; s. 13)" [F9]
@@ -175,7 +175,23 @@ N046 · Every year, the committee submits an annual report of cases to the emplo
 N047 · What if an employer ignores all this, or never forms an Internal Committee? Section twenty-six: a fine of up to fifty thousand rupees the first time.
 > 1 B: "s. 26: 1st offence fine up to ₹50,000" [F10]
 
-N048 · Do it again, and the punishment doubles. The business can even lose its licence.
+N047a · While we are on section numbers, past papers also test four specific sections of this Act directly. Section eight is about grants: the Government pays the fees of the Local Committee. Section fifteen is how the compensation is decided.
+
+> 1 C: "POSH Act: s. 8 grants for the Local Committee · s. 15 compensation"
+
+N047b · Section seventeen is the penalty for telling the names, and section nineteen is the list of the employer's duties.
+
+> 1 C: "s. 17 penalty for breaking confidentiality · s. 19 employer's duties"
+
+N047c · Put the confidentiality rule and its penalty together: which two section numbers sit side by side?
+
+> 1 C: "secret = s. ? · penalty = s. ?" · H: 5 s
+
+N047d · Sixteen, then seventeen. The penalty comes right after the rule.
+
+> 1 C: "16 secret · 17 penalty"
+
+N048 · Now back to section twenty-six for an employer who breaks the law a second time: the punishment doubles, and the business can even lose its licence.
 > 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
 
 N049 · This workplace law walks beside the criminal law. And here past exams ask one thing again and again: the section number.
@@ -250,7 +266,7 @@ N070 · No, for two reasons under section ten: conciliation is allowed only at t
 > 1 N: "Case Q3: Unlawful ✗ (s. 10: woman's request only + NO monetary settlement)" [F8]
 
 N071 · Question four. The inquiry ended on the tenth of August, and the report reached the District Officer on the twentieth of August. Was the report on time, and by what exact date must the District Officer act?
-> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 12 s
+> 1 N: "Case Q4: 10 Aug → report 20 Aug (on time?) · 60-day action deadline from 20 Aug?" · H: 15 s
 
 N072 · Yes, ten days meets section thirteen. Sixty days from the twentieth of August is eleven days left in August, thirty in September, and nineteen in October, landing on the nineteenth of October.
 > 1 N: "Case Q4: 20 Aug = 10 days ✓ · Action deadline = 19 Oct 2026 ✓ (11 Aug + 30 Sep + 19 Oct = 60d; s. 13)" [F9]
@@ -309,6 +325,7 @@ N088 · On the way, she could ask for extra leave. A complaint that is not prove
 
 N089 · Outside the bank, two more doors stay open: section seventy-five of the BNS, and SHe-Box.
 > 1 M: "5. Employer penalty (s. 26) · BNS s. 75 · SHe-Box"
+> 1 M: centre "POSH Timelines and Safeguards" · "Filing and Conciliation: Section 9 file within 3 months; Extendable 3 more months in writing; Section 10 conciliation only on woman request; No monetary settlement in conciliation (trap)" · "Inquiry and Deadlines: Send copy 7 days, reply 10 days; Three-member quorum, civil powers, no lawyers; Section 11 finish inquiry in 90 days; Section 13 report 10, bank acts 60" · "Compensation and Relief: Section 15 trauma, career loss, medical, income; Unpaid amount recovered as land revenue; Appeal within 90 days of recommendations; Sec 12 extra 3-month leave, transfer (trap)" · "Privacy and False Claims: Section 14 unproven never means malicious; Section 16 overrides RTI, protects identities; Section 17 leak penalty 5,000 rupees; Section 8 Government grants to Local Committee" · "Employer Duties and Fines: Section 19 safe workplace, notice, training, report; Disclose case counts in annual report; Section 26 first fine up to 50,000; Repeat doubles penalty, licence cancelled" · "Criminal Law and SHe-Box: BNS Sec 75 replaced IPC 354A; Physical, favour, porn 3 years, remarks 1; BNS Sec 74 replaced IPC 354; SHe-Box portal August 2024 Mission Shakti"
 
 N090 · One small thing before you put your phone down: write the five calendar numbers on a sticky note, three plus three, ninety, ten, sixty, ninety, and stick it inside your diary.
 > 1 C: "Action: Write 3+3 · 90 · 10 · 60 · 90 in your diary" · C: "You can now (B3.3): Compute every POSH deadline · Apply interim relief, privacy, penalties, BNS s. 75 & SHe-Box"

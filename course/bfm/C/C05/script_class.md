@@ -95,6 +95,9 @@ N025 · All transferable SLR Central G-secs qualify, plus fixed-coupon State Gov
 N025a · The reverse step is reconstitution: reassembling the stripped pieces back into the original G-sec on e-Kuber. STRIPS and reconstitution appeared repeatedly in December twenty twenty-six.
 > 1 N: "Reconstitution = STRIPS put back into the original G-sec (e-Kuber) · Dec 2026, many times" [F7]
 
+N025c · How many pieces do you get? A five-year bond pays ten half-yearly coupons. So ten coupon pieces, and one more for the principal. Eleven. And RBI does not auction them. They are only cut out of a bond that already exists.
+> 1 B: one bond cut into ten small blocks and one big block, "10 coupon STRIPS + 1 principal STRIP = 11" · 2 C: "Not auctioned: made from an existing bond" [G-Sec Primer 1.2 viii]
+
 N025b · A bank may strip eligible G-secs held in its available-for-sale or trading portfolios, AFS or FVTPL, which we unpack in a moment, and stripping itself books no profit or loss.
 > 1 N: "Strip from AFS or FVTPL (incl. HFT) · no P&L on stripping" [F8]
 
@@ -260,6 +263,15 @@ N079c · Half-year coupon is four rupees. Gain to par is four rupees over six ha
 
 N079d · Average price is ninety-eight. Divide to get four point seven six percent per half-year, then double it to nine point five two percent a year. Stopping at four point seven six is the trap.
 > 1 N: "4.6667 ÷ 98 × 100 = 4.76% half-year × 2 = 9.52% ✓ · 4.76 = trap ✗" [F28]
+
+N079e · Sometimes the options sit so close together that the approximation cannot choose. Then the paper usually gives you two prices. A three-year bond with a seven percent coupon is worth ninety-seven point four two at a yield of eight percent, and ninety-four point nine four at nine percent. It trades at ninety-six. Where is its yield?
+> 1 S: line from 8 % (97.42) to 9 % (94.94), a mark at price 96 "yield = ?"
+
+N079f · Between eight and nine. From eight to nine, the price falls by two point four eight. We need a fall of only one point four two. How far along the way is that?
+> 1 C: "1.42 ÷ 2.48 = ?" · H: 8 s
+
+N079g · Zero point five seven. So the yield is eight point five seven percent.
+> 1 B: calculator "97.42 − 96 = 1.42 · 97.42 − 94.94 = 2.48 · 1.42 ÷ 2.48 = 0.57 · YTM 8.57 %"
 
 N080 · Now step to secondary trading between coupon dates. The price quoted on screen is the clean price.
 > 1 N: "Clean Price = quoted price (excludes accrued interest)" [F29]

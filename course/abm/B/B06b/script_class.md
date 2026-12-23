@@ -1,5 +1,5 @@
 # B06b · "Learning, Power, and Teams" · CLASS EDITION (r2, with cue sheet)
-- Status: **c1.1 LOCKED (22 Dec 2026)** · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`)
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - Syllabus: B3.1 & B3.2 (Locus of Control — Rotter vs Self-Efficacy — Bandura; Learning at Work — Thorndike's Law of Effect, Skinner's Operant Conditioning, Bandura's Social Learning Theory; Perception & Fundamental Attribution Error — Ross; Bases of Power — French & Raven's five bases + reflected power as exam-paper term; Group vs Team; Tuckman's five stages of group development).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F14]–[F20] (academic/university pages opened in full; reflected power taught in one line as an exam-paper term without an invented source).
@@ -34,10 +34,10 @@ N004 · Four troubles: blame, silence, power, and no team. We will take them one
 N005 · Watch how Prashant and Revathi react when Monday's sanction report arrives two hours late. Prashant throws his hands up and says, the head office server always hangs and branch clerks never send clean scans — nothing we do here will change it.
 > 1 M: Davanagere Team Map · Node 1 appears: "Locus of Control vs Self-Efficacy" [F14]
 
-N006 · Revathi looks at the exact same delay and says, if we send branches a one-page pre-check sheet by ten in the morning, we can cut half these missing scans ourselves.
+N006 · Revathi looks at the same delay and says, if we send branches a one-page pre-check sheet by ten in the morning, we can cut half these missing scans ourselves.
 > 1 N: "Prashant: blames outside forces · Revathi: looks at what she can control" [F14]
 
-N007 · In nineteen sixty-six, Julian Rotter gave that contrast a crisp name: Locus of Control — where you believe the steering wheel of your outcomes sits.
+N007 · In nineteen sixty-six, Julian Rotter gave that contrast a plain name: Locus of Control — where you believe the steering wheel of your outcomes sits.
 > 1 N: "Julian Rotter (1966): Locus of Control (where outcomes come from)" [F14]
 
 N008 · An officer with an Internal Locus of Control believes results come mainly from their own effort, preparation, and choices — like Revathi rewriting the pre-check sheet. An officer with an External Locus of Control believes outcomes are controlled by luck, fate, unfair bosses, or outside systems — like Prashant blaming the server for everything.
@@ -145,10 +145,50 @@ N039 · Fifth is Referent power — influence earned through genuine respect, wa
 N040 · Some papers use one more label, outside French and Raven's five: Reflected power. It is borrowed. A person has no rank of his own, but he stands close to somebody who has.
 > 1 N: "Exam-paper extra term: Reflected Power = informal clout borrowed via proximity to a senior executive" [F20]
 
+N040a · Raven himself later added a sixth one, Informational power. You hold a fact or an argument that others need. Beyond the French and Raven list, recent papers also use four looser names.
+
+> 1 C: "Raven's later sixth: Informational power · 'emotional power' is not in the five"
+
+N040b · Let us take each of those four through a person. Knowledge power: Revathi knows how the model works, and others have to come to her. It is close to expert power. Charismatic power: a leader walks in, speaks for two minutes, and people want to follow. It is close to referent power.
+
+> 1 C: "Knowledge power ≈ Expert (you know it) · Charismatic power ≈ Referent (your personality pulls people)"
+
+N040c · Emotional power is not one of the five — it is a loose name for reading how people feel, staying calm yourself, and moving them by their feelings. And collaborative power is not held over anybody. It grows between people when they put their strengths together.
+
+> 1 C: "Emotional power = moving people through feelings · Collaborative power = power WITH others, not over them"
+
+N040d · Try one. Two branches fight over a customer. Neha brings both managers to one table, joins the two teams, and together they win the account. No order, no reward, no threat. Which power is it?
+
+> 1 C: "Two rival branches join and win together: which power?" · H: 6 s
+
+N040e · Collaborative. The strength came from joining, not from anybody's chair.
+
+> 1 G: "Collaborative ✓"
+
 N041 · Lock French and Raven's five in one rhythm: Title gives Legitimate, Prizes give Reward, Fear gives Coercive, Skill gives Expert, Respect gives Referent.
 > 1 C: "Memory hook: Title = Legitimate · Prizes = Reward · Fear = Coercive · Skill = Expert · Respect = Referent"
 
-N042 · Quick check. First: branch officers willingly adopt Harish's new audit routine simply because they deeply admire his integrity and want to work like him. Second: a manager warns clerks that anyone leaving before seven in the evening will get an adverse remark in their file. Name each base of power.
+N041a · Since power is what you hold and leadership is how you use it, stay with our Davanagere floor for two leadership styles that exams test right alongside power. A transactional leader works by exchange. Finish the target, get the reward. Miss it, and he corrects you.
+
+> 1 C: "Transactional leader: exchange · target → reward, slip → correction"
+
+N041b · A transformational leader changes what people want. He gives them a picture of the future, asks for new ideas, cares about each person, and they do more than they were asked.
+
+> 1 C: "Transformational leader: vision · new ideas · care for each person · example"
+
+N041i · Alongside those two, exams also test an older list of three styles that asks a simpler question: who makes the decisions? In the autocratic style, the boss decides alone. In the democratic or participative style, he asks the team first. In the laissez-faire style he leaves it to them, and stays out.
+
+> 1 C: "Who decides? Autocratic: the boss alone · Democratic / participative: boss with the team · Laissez-faire (free rein): the team"
+
+N041c · Now test transactional and transformational on our floor. Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
+
+> 1 B: "Girish: 40 files → early Saturday · Harish: the desk no customer has to chase" · H: 6 s
+
+N041d · Girish is transactional there, and Harish transformational. A good branch needs both.
+
+> 1 G: "Girish = transactional · Harish = transformational"
+
+N042 · To make sure the leadership styles did not push the five power bases out of your head, here is a quick check on French and Raven. First: branch officers willingly adopt Harish's new audit routine simply because they deeply admire his integrity and want to work like him. Second: a manager warns clerks that anyone leaving before seven in the evening will get an adverse remark in their file. Name each base of power.
 > 1 N: "Check: (1) followed out of admiration for Harish · (2) threat of adverse file remark" · H: 6 s
 
 N043 · Following Harish out of admiration is Referent power. Threatening an adverse remark is Coercive power.
@@ -180,7 +220,7 @@ N050 · Stage four is Performing. By week three, the team runs like clockwork. T
 N051 · And stage five is Adjourning, added by Tuckman in nineteen seventy-seven. The backlog is cleared, the task force wraps up its final report, celebrates the win, and the four officers disband back to their regular desks.
 > 1 G: "5. Adjourning (1977): task complete, wrap-up, celebration & disbanding" [F17]
 
-N052 · Meet, clash, agree, deliver, part. Forming, Storming, Norming, Performing, Adjourning.
+N052 · Hear the five stages as one simple story: meet is Forming, clash is Storming, agree is Norming, deliver is Performing, and part is Adjourning.
 > 1 C: "Memory hook: Meet (Forming) · Clash (Storming) · Agree (Norming) · Deliver (Performing) · Part (Adjourning)"
 
 N053 · Quick check on Tuckman. First: during week one, two officers argue loudly over who controls the sanction checklist and refuse to compromise. Second: after hitting every target, the temporary project committee hands over its playbook and formally dissolves. Name both stages.
@@ -212,7 +252,7 @@ N056d · And there is a committee on faster credit. For three weeks they argued.
 N057 · Question one. What kind of locus of control is Gautam displaying when he blames the software and crop prices for missing his target?
 > 1 N: "Q1: Gautam blames software & market prices → which locus of control?" · H: 5 s
 
-N058 · External locus of control — attributing outcomes to outside forces beyond his own action. The near miss is Internal locus of control, where he would examine his own follow-up plan and effort first.
+N058 · External locus of control — attributing outcomes to outside forces beyond his own action. Do not mix it up with Internal locus of control, where he would check his own follow up plan and effort first.
 > 1 N: "Q1: External Locus of Control ✓ (near miss: Internal Locus)" [F14]
 
 N059 · Question two. In B. F. Skinner's operant conditioning, which lever is Hema using when she excuses clean desks from the dreaded Saturday-morning compliance call?
@@ -230,7 +270,7 @@ N062 · Expert power — influence flowing from rare, specialised skill. It is n
 N063 · Question four. Whose learning theory best explains how Jyoti picked up the veteran's calm customer-handling steps simply by watching?
 > 1 N: "Q4: Jyoti learns by watching veteran without direct reward → whose theory?" · H: 5 s
 
-N064 · Albert Bandura's Social Learning Theory — observational learning and modeling. The near miss is Skinner's Operant Conditioning, which relies on direct rewards or penalties applied to Jyoti's own actions rather than learning by watching a role model.
+N064 · Albert Bandura's Social Learning Theory — observational learning and modeling. Do not pick Skinner's Operant Conditioning by mistake, because that needs direct rewards or penalties on Jyoti's own actions rather than learning by watching a role model.
 > 1 N: "Q4: Bandura's Social Learning Theory ✓ (near miss: Skinner Operant Conditioning)" [F15]
 
 N065 · Question five. Which of Bruce Tuckman's five stages has Ballari's credit-speed committee just entered?
@@ -241,7 +281,7 @@ N066 · Norming — setting shared ground rules, clarifying roles, and building 
 
 ## Quick Round · Six Past-Exam Style Questions
 
-N067 · Six quick questions to lock in the remaining points. One. Whose Law of Effect states that behaviour followed by a satisfying consequence tends to be repeated?
+N067 · Six quick questions to check the remaining points. One. Whose Law of Effect states that behaviour followed by a satisfying consequence tends to be repeated?
 > 1 N: "R1: Law of Effect (satisfying result repeats behaviour) → who?" · H: 4 s
 
 N068 · Edward Thorndike.
@@ -280,10 +320,11 @@ N078 · Polite and cautious is Forming; smooth peak execution is Performing.
 ## Close
 
 N079 · Girish's table in Davanagere is clean. Before I go back over the class, try it yourself: what were the four troubles, and what helped with each?
-> 1 S: Davanagere conference room, clean table · H: 9 s
+> 1 S: Davanagere conference room, clean table · H: 15 s
 
 N080 · Blame: Rotter's locus of control, and next to it self-efficacy. Silence: Thorndike, Skinner's four levers, and Bandura's learning by watching. And on the way, the attribution error, when Revathi came late. Power: French and Raven's five. And no team: Tuckman's five stages, from Forming to Adjourning.
 > 1 M: complete Davanagere Team Map reveals all 5 nodes
+> 1 M: centre "Control, Learning, Power, Teams" · "Control and Self-Efficacy: Julian Rotter 1966 Locus of Control; Internal own effort vs External luck; Albert Bandura 1977 task-specific Self-Efficacy; Broad steering wheel vs narrow confidence" · "Workplace Learning: Thorndike Law of Effect pleasant repeats; Skinner Positive adds prize, Punishment penalises; Negative Reinforcement lifts pain, grows habit (trap); Extinction removes payoff, Bandura observational modeling" · "Perception and Attribution: Perception selects, organises, gives meaning; Lee Ross 1977 Fundamental Attribution Error (trap); Over-blame others character, overlook their situation; Blame outside situation for own mistakes" · "Bases of Power: French Raven 1959 five power bases; Position Legitimate, Reward, and Coercive power; Personal Expert skill and Referent respect; Reflected, Informational, Knowledge, Charismatic, Emotional, Collaborative" · "Leadership Styles: Transactional leader works by target exchange; Transformational leader inspires vision and ideas; Autocratic decides alone, Democratic asks team; Laissez-faire leaves decisions to the team" · "Groups and Tuckman Stages: Working group individual sum, team synergy; Bruce Tuckman 1965 four plus 1977 fifth; Forming polite, Storming clash, Norming rules; Performing peak delivery, Adjourning wraps up"
 
 N081 · One small habit for this week. When a colleague makes a mistake, wait five seconds, and think of one thing in the situation that could have caused it. Then speak.
 > 1 C: "Desk action: Pause 5 seconds & check the situation before judging a colleague's character"

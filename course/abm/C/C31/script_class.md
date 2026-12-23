@@ -1,6 +1,6 @@
 # C31 · "Who Is Paid First? Liquidation, Section 53 and the Pre-Pack" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.6 liquidation, Section 53 order of payment, pre-packaged insolvency. Facts with opened sources: `gemini_ABM_SCRIPT_C31_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Adan Commercial Bank, Karanja: Medha, Dagdu; Karanja Cotton Mills, Shilpa Garments.
@@ -204,6 +204,21 @@ N051 · All must be over in one hundred twenty days: ninety for the committee, a
 
 > 1 C: "120 days = 90 + 30, no extension"
 
+N051a · Back to that fifty-one per cent vote for a moment — be careful with two different numbers. To start, fifty-one per cent. But to accept the owner's plan at the end, the committee still needs sixty-six.
+
+
+> 1 C: "Start the Pre-Pack: 51 % · approve the plan: 66 %" [IBC s. 54K(13)]
+
+N051b · And if somebody has already filed an ordinary insolvency case against the same company? If the Pre-Pack comes within fourteen days after that, the tribunal looks at the Pre-Pack first. After fourteen days, the ordinary case goes first.
+
+
+> 1 S: line with "ordinary case filed", then "within 14 days: Pre-Pack first", "after 14 days: ordinary case first" [IBC s. 11A]
+
+N051c · Why do some notes say, up to one crore rupees? Because from one crore, the ordinary process is open. A Pre-Pack can start from ten lakh, so it helps those below one crore. But nothing in this rule stops a bigger default.
+
+
+> 1 N: "Pre-Pack: from ₹10 lakh · ordinary case: from ₹1 crore"
+
 N052 · And the owner stays in his chair. The professional only watches. This is the big difference from the normal process.
 
 > 1 C: "Board keeps running the company (debtor in possession) · professional oversees"
@@ -271,6 +286,8 @@ N074 · Now the whole line from memory, from the first place to the last.
 N075 · Costs. Then workers for twenty-four months, with the secured banks. Other employees for twelve months. Lenders without security. Government for two years, with the shortfall of a bank that sold outside. All other dues. Preference shareholders. Equity shareholders.
 
 > 1 C: "a costs · b workmen 24 m + secured · c employees 12 m · d unsecured financial · e government 2 y + shortfall · f others · g preference · h equity"
+
+> 1 M: centre "Liquidation and Pre-Pack" · "Liquidation Triggers: 330d expiry, rejected plan, 66% CoC, breach; May 2026 allows one 120d reopen (66%); IBBI names new liquidator in 10d (trap); 180d+90d sell, PF/pension/gratuity excluded" · "Secured Creditor Choice: Relinquish to pool or realise outside; Notify outside sale within 14 days; Joint charge needs 66% by value" · "Section 53 Waterfall (a-d): a = CIRP and liquidation costs; b = Workmen 24m + relinquished secured; c = Other employees 12 months (trap); d = Unsecured financial + uncovered shortfall" · "Section 53 Waterfall (e-h): e = Govt 2yrs + outside-sale shortfall; Statutory tax first charge stays at e; f = Other dues, suppliers, older taxes; g = Preference, h = Equity last" · "Pre-Pack (PPIRP): MSMEs, default >=₹10 lakh, 3-yr gap; Special resolution + 51% lenders (May 2026); 120 days (90 CoC, 30 NCLT), fixed; Debtor in control, haircut invites rival bids"
 
 ## The end of Module C
 

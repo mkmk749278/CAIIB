@@ -1,6 +1,6 @@
 # A14 · "One Hundred Files from Two Thousand: Sampling Methods and the Standard Error" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A14_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A14_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: A2.1, A2.2. Facts with opened sources: `gemini_ABM_SCRIPT_A14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vaigai Commercial Bank, Tiruchirappalli: Subramani, Revathi, Harikrishna.
@@ -136,7 +136,7 @@ N029 · Suppose Alka draws the number seven at random. Then she picks file numbe
 
 N030 · Now your turn on the calculator. Suppose a regional office has one thousand five hundred small-business accounts in a numbered list, and Audit wants a systematic sample of sixty files. Find the interval k, and if the random start is twelve, name the first three file numbers picked.
 
-> 1 C: "Board: N = 1,500 | n = 60 | Random start = 12 | Find k and first 3 file numbers" · H: 10 s
+> 1 C: "Board: N = 1,500 | n = 60 | Random start = 12 | Find k and first 3 file numbers" · H: 15 s
 
 N031 · Let us check your steps. Press one thousand five hundred, divide by sixty, equals: you get twenty-five. Double-check: twenty-five times sixty is one thousand five hundred.
 
@@ -176,7 +176,7 @@ N039 · Then you draw a random sample from every single stratum. Notice that wor
 
 > 1 G: "Highlight: Homogeneous INSIDE each stratum; sample from EVERY stratum"
 
-N040 · How many files should come from each stratum under proportionate allocation? Each stratum gets the exact same share of the sample as its share of the population: multiply the total sample size by that group's size, then divide by the total population.
+N040 · How many files should come from each stratum under proportionate allocation? Each stratum gets the same share of the sample as its share of the population: multiply the total sample size by that group's size, then divide by the total population.
 
 > 1 B: "Formula: n_i = n × (N_i ÷ N) | Or sampling fraction f = n ÷ N, then n_i = N_i × f"
 
@@ -188,7 +188,7 @@ N042 · Now multiply each stratum size by zero point zero five. Retail: one thou
 
 > 1 B: "Table fill: Retail 55 | MSME 30 | Agri 15 | Total = 55 + 30 + 15 = 100 ✓"
 
-N043 · Let us double-check using the direct share formula: one hundred times one thousand one hundred, divided by two thousand, is fifty-five; one hundred times six hundred, divided by two thousand, is thirty; one hundred times three hundred, divided by two thousand, is fifteen. Add them up: fifty-five plus thirty plus fifteen equals one hundred. Exact match.
+N043 · Let us double-check using the direct share formula: one hundred times one thousand one hundred divided by two thousand is fifty-five; one hundred times six hundred divided by two thousand is thirty; one hundred times three hundred divided by two thousand is fifteen. Add them up: fifty-five plus thirty plus fifteen equals one hundred — both ways give the same counts.
 
 > 1 B: "Check: 55 + 30 + 15 = 100 ✓"
 
@@ -244,7 +244,7 @@ N055 · Part one is Stratified Random Sampling—homogeneous product groups, sam
 
 ## Non-Probability Sampling Contrast
 
-N056 · Before we leave sampling methods, remember Farooq grabbing the first one hundred files from the front drawer. That belongs to a separate family: Non-Probability Sampling.
+N056 · Now recall Farooq grabbing the first one hundred files from the front drawer. That belongs to a separate family: Non-Probability Sampling.
 
 > 1 C: "Single summary card: Non-Probability Sampling (Convenience · Judgment/Purposive · Quota · Snowball)"
 
@@ -268,9 +268,13 @@ N061 · Fourth is Snowball Sampling. You start with a few hard-to-find responden
 
 > 1 B: "4. Snowball = referrals from existing subjects (rare / hidden populations)"
 
-N062 · Before we test non-probability traps, note one real-world sampling fact from past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
+N062 · One real-world probability sampling fact also turns up in past papers: Television Rating Points, or TRP, use people-meters placed in a representative sample of households across regions and viewer segments.
 
 > 1 N: "Quick exam note: TRP uses sample panel households (applied stratified/multi-stage sampling)"
+
+N062a · Older papers wanted a shorter answer to "which sampling is used for TRP": simple random sampling, because the homes are picked by chance. If the options also offer stratified or multi-stage sampling, where sampling happens in two or more steps, that fits the real panel better.
+
+> 1 C: "TRP question: random sampling · if stratified or multi-stage is offered, take it"
 
 N063 · Let us run a quick check on non-probability traps. Suppose a credit officer wants to study forty MSME borrowers and sixty Retail borrowers, so he stands near the lobby desk and interviews the first forty MSME visitors and the first sixty Retail visitors who walk in. Is that Stratified Random Sampling or Quota Sampling?
 
@@ -294,7 +298,7 @@ N067 · Any summary measure—mean, median, mode, or standard deviation—calcul
 
 > 1 B: "Left: Parameter = Population measure (μ, σ, N) — fixed, usually unknown"
 
-N068 · When the exact same summary measure—mean, median, mode, or standard deviation—is calculated from a sample of one hundred loans, it is called a Statistic. We write the sample mean as x-bar and the sample standard deviation as small s.
+N068 · When the same summary measure—mean, median, mode, or standard deviation—is calculated from a sample of one hundred loans, it is called a Statistic. We write the sample mean as x-bar and the sample standard deviation as small s.
 
 > 1 B: "Right: Statistic = Sample measure (x̄, s, n) — varies from sample to sample"
 
@@ -328,6 +332,10 @@ N075 · For an infinite population—or when sampling with replacement from a la
 
 > 1 B: "Write: SE(x̄) = σ ÷ √n (or s ÷ √n when σ is unknown)"
 
+N075a · And if the population is small, and the sample is more than five per cent of it, the error becomes smaller. We multiply by a correction factor. You will do that sum in the next class. For now, remember only this: an infinite population needs no correction, a finite one may.
+
+> 1 C: "Infinite population: SE = σ ÷ √n · Finite (n above 5 % of N, no replacement): × √((N − n) ÷ (N − 1)), next class"
+
 N076 · Pause and nail the distinction between Standard Deviation and Standard Error, because this is where many candidates lose easy marks.
 
 > 1 C: "Comparison box: SD (σ) = spread of INDIVIDUAL files | SE (σ ÷ √n) = spread of SAMPLE MEANS (x̄)"
@@ -344,7 +352,7 @@ N079 · On your basic eight-function calculator, take the square root of the sam
 
 > 1 B: "Method 1: √81 = 9 → SE = 36 ÷ 9 = ₹4.00 lakh | Keys: 81 √ (9); 36 ÷ 9 = (4)"
 
-N080 · Let us double-check by an independent route—through the variance of the sample mean. Square thirty-six by pressing thirty-six times thirty-six: one thousand two hundred ninety-six. Divide by eighty-one: you get sixteen. Press the square root key on sixteen: you get four lakh rupees again. Exact match.
+N080 · Let us double-check by an independent route—through the variance of the sample mean. Square thirty-six by pressing thirty-six times thirty-six: one thousand two hundred ninety-six. Divide by eighty-one: you get sixteen. Press the square root key on sixteen: you get four lakh rupees again — the same answer.
 
 > 1 B: "Method 2: Var(x̄) = (36 × 36) ÷ 81 = 1,296 ÷ 81 = 16 → SE = √16 = ₹4.00 lakh ✓"
 
@@ -378,11 +386,11 @@ N087 · Now watch Farooq walk into a trap that many of us fall into. Suppose at 
 
 > 1 C: "Board: σ = ₹24 lakh | n = 36 → SE = 24 ÷ √36 = 24 ÷ 6 = ₹4 lakh"
 
-N088 · Kalpana asks Alka to cut that Standard Error in half—from four lakh rupees down to two lakh rupees. Farooq immediately volunteers: let us double the sample from thirty-six files to seventy-two files!
+N088 · Kalpana asks Alka to cut that Standard Error in half—from four lakh rupees down to two lakh rupees. Farooq immediately volunteers: let us double the sample from thirty-six files to seventy-two files.
 
 > 1 S: "Farooq suggesting n = 72 to halve the error"
 
-N089 · Let us test Farooq's guess on the calculator. Press seventy-two, then square root: you get roughly eight point four eight five three. Now divide twenty-four by eight point four eight five three: you get about two point eight three lakh rupees—nowhere near two lakh rupees!
+N089 · Let us test Farooq's guess on the calculator. Press seventy-two, then square root: you get roughly eight point four eight five three. Now divide twenty-four by eight point four eight five three: you get about two point eight three lakh rupees—nowhere near two lakh rupees.
 
 > 1 B: "Test n = 72: √72 ≈ 8.4853 → SE = 24 ÷ 8.4853 ≈ ₹2.83 lakh ≠ ₹2 lakh ✗"
 
@@ -410,9 +418,34 @@ N095 · Let us check both ways. Directly by the four-times rule: press forty-nin
 
 > 1 B: "Method 1: 49 × 4 = 196 accounts ✓"
 
-N096 · Independent check via implied sigma: at forty-nine accounts, the square root is seven, so implied sigma is eight times seven, which is fifty-six lakh rupees. To reach a Standard Error of four, divide fifty-six by four to get fourteen, then fourteen times fourteen equals one hundred ninety-six accounts. Exact match.
+N096 · Independent check via implied sigma: at forty-nine accounts, the square root is seven, so implied sigma is eight times seven, which is fifty-six lakh rupees. To reach a Standard Error of four, divide fifty-six by four to get fourteen, then fourteen times fourteen equals one hundred ninety-six accounts — the same figure.
 
 > 1 B: "Method 2: σ = 8 × √49 = 56 → √n = 56 ÷ 4 = 14 → n = 14 × 14 = 196 ✓"
+
+N096a · Till now we took an average, in rupees. Sometimes the answer is only yes or no: is this loan overdue or not? Then we work with a proportion, small p, the share that says yes. The rest, one minus p, is called q.
+
+
+> 1 S: ten file icons, some marked "overdue" · 2 C: "p = share of yes · q = 1 − p"
+
+N096b · The Standard Error of a proportion is the square root of the whole fraction p times q divided by n. This sum has come up in past exams more than once.
+
+
+> 1 C: "SE of a proportion = √(p × q ÷ n)"
+
+N096c · Suppose twenty per cent of a sample of one hundred files are overdue. So p is zero point two and q is zero point eight. Press zero point two times zero point eight equals zero point one six. Divide by one hundred to get zero point zero zero one six. Now press the square root key: you get zero point zero four, or four per cent.
+
+
+> 1 B: calculator "0.2 × 0.8 = 0.16 · ÷ 100 = 0.0016 · √ = 0.04"
+
+N096d · Your turn. Thirty per cent say yes in a sample of eighty-four. What is the Standard Error of the proportion?
+
+
+> 1 C: "p = 0.30 · n = 84 · SE = ?" · H: 18 s
+
+N096e · Zero point three times zero point seven is zero point two one. Divide by eighty-four, zero point zero zero two five. The square root is zero point zero five, five per cent. If you got zero point zero zero two five, you forgot the root key at the end.
+
+
+> 1 B: calculator "0.3 × 0.7 = 0.21 · ÷ 84 = 0.0025 · √ = 0.05" · 2 C: trap "0.0025 = root forgotten ✗"
 
 ## Case Study · Vaigai Commercial Bank, Tiruchirappalli
 
@@ -420,7 +453,7 @@ N097 · Now let us leave Lucknow and travel south to Vaigai Commercial Bank in T
 
 > 1 S: "Vaigai Commercial Bank, Tiruchirappalli zonal office — Subramani, Revathi, Harikrishna"
 
-N098 · Branch Manager Subramani, Audit Officer Revathi, and Credit Officer Harikrishna are designing an audit of their zone's three thousand active borrowers spread across thirty branches. Look at the four-row table on the board: one thousand eight hundred Salaried borrowers, nine hundred Self-Employed borrowers, and three hundred Corporate borrowers, with a population standard deviation of loan balance equal to thirty lakh rupees. Audit plans a sample of one hundred files.
+N098 · Branch Manager Subramani, Audit Officer Revathi, and Credit Officer Harikrishna are designing an audit of their zone's three thousand active borrowers spread across thirty branches. Look at the four-row table on the board: one thousand eight hundred Salaried borrowers, nine hundred Self-Employed borrowers, and three hundred Corporate borrowers, plus the total row of three thousand, with a population standard deviation of loan balance equal to thirty lakh rupees. Audit plans a sample of one hundred files.
 
 > 1 C: "Board table (Trichy Case): Salaried 1,800 | Self-Employed 900 | Corporate 300 | Total N = 3,000 across 30 branches | σ = ₹30 lakh | Planned n = 100"
 
@@ -466,7 +499,7 @@ N108 · Halving the Standard Error takes four times the sample size: one hundred
 
 ## Rapid Recall and Homework
 
-N109 · Before we wrap up, three short questions on what we built today.
+N109 · To close today's class, try three short questions on what we built.
 
 > 1 C: "Recap card: 4 Anchors (Strata vs Cluster · Parameter vs Statistic · SD vs SE · 4× Rule)"
 
@@ -493,6 +526,8 @@ N114 · Third: what happens to the Standard Error if you quadruple your sample s
 N115 · Standard Error drops to exactly half, because dividing by the square root of four divides by two. Meanwhile, the population Standard Deviation stays unchanged—it describes individual files, not sample averages.
 
 > 1 B: "Tick 3: 4× n → SE halves; σ unchanged ✓"
+
+> 1 M: centre "Sampling and Error" · "Census vs Sample: Census checks all N, zero sampling error; Sampling error from partial subset n; Non-sampling error spoils even a census (trap)" · "Simple and Systematic: SRS gives equal chance, needs frame; Systematic interval k = N / n; Random start between 1 and k; Fails when list has matching periodicity" · "Stratified vs Cluster: Strata homogeneous inside, sample every group; Proportionate share = n × group/N; Clusters mixed inside, pick whole groups (trap); Cluster cuts travel cost, higher error" · "Non-Probability Methods: No known chance, no Standard Error; Convenience picks easiest, Judgment by expert; Quota fills counts without random draw; Snowball uses referrals, TRP uses household meters" · "Parameter vs Statistic: Parameter describes population mu and sigma; Statistic describes sample x-bar and s; Sample mean x-bar is unbiased for mu" · "Standard Error: SE = sigma / root(n); SD watches file, SE watches average; Halving SE needs four times sample; Factor m smaller needs m² sample"
 
 N116 · Now here is your homework to bring to our next class, where Alka asks why the bell curve works for an average even when the loans themselves are lopsided.
 

@@ -1,6 +1,6 @@
 # C22 · "Credit Risk: Where It Comes From and What Softens It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: C7.1–C7.3 credit risk: sources, measurement, mitigation. Facts with opened sources: `gemini_ABM_SCRIPT_C22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Aghanashini Commercial Bank, Kumta: Ganapati, Samina, Vidya.
@@ -142,6 +142,10 @@ N035 · How much will we lose? This is the Loss Given Default, LGD. If the bank 
 
 > 1 C: "LGD (Loss Given Default) = 100% − Recovery Rate"
 
+N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. Exam papers call that recovery risk, and group it with default, spread, and downgrade as the four credit risk types on a single loan.
+
+> 1 C: "Transaction risk: default · spread · downgrade · recovery (how much comes back, and when)"
+
 N036 · How much will he owe? This is the Exposure at Default, EAD. Count what he has drawn, and also what he may still draw before he fails.
 
 > 1 N: "EAD (Exposure at Default) = drawn balance + expected draw on undrawn commitments"
@@ -244,6 +248,14 @@ N061 · The second is a guarantee. Someone stronger promises to pay. ECGC does i
 
 > 1 C: "2. Guarantees: third-party / ECGC / CGTMSE backstops (full ECGC & CGTMSE mechanics in C25)"
 
+N061a · A case has come on this. A company sells abroad and takes an export guarantee. What is the main purpose: more profit, more customers, less tax, or less risk?
+
+> 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 4 s
+
+N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before claiming the guarantee, the bank and the exporter first sit together and talk to the buyer. And if the guarantee agency sets more money aside in reserves, the reason is simple: it wants to be ready in case many buyers fail.
+
+> 1 C: "Purpose: reduce export risk · buyer delays: bank and exporter negotiate first, then claim · stricter provisions = ready for defaults"
+
 N062 · The third is netting. If the borrower also has a deposit with us, and we have the legal right, we set it off against the loan. Only the difference is at risk.
 
 > 1 N: "3. Netting: legally enforceable set-off of loans against deposits lowers net exposure"
@@ -251,6 +263,18 @@ N062 · The third is netting. If the borrower also has a deposit with us, and we
 N063 · The fourth is to spread. Lend to different industries and places, and share the very big loans with other banks.
 
 > 1 N: "4. Diversification & Syndication: spread across sectors, geographies, and multiple lenders"
+
+N063s · For this a bank writes limits for itself. So much for steel at the most, so much for real estate. It looks at risk on two levels, the single loan, that is micro, and the whole book of loans together, that is macro. A past paper said macro looks only at single loans. That was the wrong statement.
+
+> 1 C: "Own limits for each sector · Micro: one loan · Macro: the whole portfolio"
+
+N063t · At the single loan level, when an account shows stress, banks use three steps that exam papers call the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
+
+> 1 C: "Stress → Rectification · Restructuring · Recovery (details in the class on restructuring)"
+
+N063a · That same idea of spreading applies to the bank's own investments too, holding some Government bonds, some company bonds, and a little in shares. When one falls, another may stand. The papers call it diversification.
+
+> 1 C: "Government bonds + corporate bonds + shares: diversify the portfolio"
 
 N064 · The fifth is covenants, the borrower's written promises. Some say what he will do: insure the machine, send his accounts. Others say what he will not do without asking us: take a new loan, or sell a fixed asset.
 
@@ -296,6 +320,26 @@ N074 · If the company draws on the line, it must repay within thirty days. If i
 
 > 1 N: "Drawn PCE tranche: repay within 30 days · NPA if unpaid ≥ 90 days from due date"
 
+N074a · Now, the bank's own capital for this line. It uses the bond's rating before the help, not after it. And if the two agencies differ, it takes the lower one.
+
+
+> 1 C: "PCE capital: rating before enhancement · two ratings differ → the lower"
+
+N074b · Take a line of fifty crore on a triple B bond. The risk weight is one hundred per cent, and the capital needed is nine per cent. How much capital does the bank keep?
+
+
+> 1 B: "₹50 cr × 100% × 9% = ?" · H: 12 s
+
+N074c · Four point five crore.
+
+
+> 1 G: "₹4.5 crore"
+
+N074d · Who can get this help? Companies and project vehicles, municipal corporations, and finance companies, NBFCs, which take no deposits and have assets of one thousand crore or more.
+
+
+> 1 C: "PCE for: companies / SPVs · municipal corporations · non-deposit NBFCs, assets ≥ ₹1,000 cr"
+
 N076 · A company wants to issue bonds for two hundred crore rupees. Bhima Bank's Tier One capital is, let us say, four hundred crore, and it has given no such line before. What is the most it can offer?
 
 > 1 C: "Check: Bond = ₹200 cr (BBB−) · Bank Tier 1 = ₹400 cr · Max PCE by one bank?" · H: 25 s
@@ -337,6 +381,11 @@ N083 · And then the limits on one name. You met them in the class on what a ban
 N084 · Both stand on Tier One capital, not on the total capital.
 
 > 1 C: "LEF Base: Eligible Capital Base = Effective Tier 1 Capital (NOT Tier 1 + Tier 2)"
+
+N084a · One more number hides here. When does RBI call an exposure large at all? When it reaches ten per cent of Tier One capital. So ten is the definition. Twenty and twenty-five are the ceilings.
+
+
+> 1 C: "10% of Tier 1 = 'large exposure' · 20% single, 25% group = ceilings"
 
 N086 · One borrower: twenty per cent. In an exceptional case, the Board can allow five per cent more.
 
@@ -413,6 +462,8 @@ N118 · Close your notes. Which three things do you multiply for the Expected Lo
 N119 · PD, LGD and EAD. Security brings down the LGD. Capital is for the Unexpected Loss. And twenty per cent for one borrower, twenty-five for a group, of Tier One capital.
 
 > 1 G: "Recap: EL = PD×LGD×EAD · Collateral → LGD · Capital → UL · LEF 20% / 25% of Tier 1"
+
+> 1 M: centre "Credit Risk and Mitigants" · "Types of Credit Risk: Default risk = missed payment; Migration/spread risk = rating downgrade; Concentration = one borrower, group, trade; Country/transfer, settlement, and tail risk" · "Expected vs Unexpected Loss: Expected Loss = PDxLGDxEAD; LGD = 100% minus recovery rate; Security lowers LGD, never PD (trap); EL in pricing/provisions, UL in capital" · "Five Mitigants: Security >=₹50 crore needs 2 valuations; Register security charge with CERSAI; Guarantees (ECGC, CGTMSE) and Netting; Diversification and positive/negative Covenants" · "Partial Credit Enhancement: Irrevocable credit line, never guarantee (trap); Cap = 50% of bond issue total; Bank aggregate cap = 20% Tier 1; Min BBB-, 2 ratings, 30d+90d NPA" · "Policy and Exposure Limits: LEI 20-character code from ₹5 crore; Country rating needed at >=1% total assets; Single borrower 20% Tier 1 (+5% Board); Group 25% Tier-1, Gold NBFC 7.5% total"
 
 N120 · One thing is still open. We said three per cent for Panhala Castings. Who decides that number? And is the bank's own rating the same as the rating of an outside agency? Think of it before the next class.
 

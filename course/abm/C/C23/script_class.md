@@ -1,6 +1,6 @@
 # C23 · "Credit Ratings: Inside the Bank and Outside It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C23_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C23_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: C7.4 credit rating: internal and external, models, migration. Facts with opened sources: `gemini_ABM_SCRIPT_C23_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pachora Mercantile Bank, Chalisgaon: Charulata, Murlidhar; Amalner Textiles, Girish.
@@ -162,6 +162,21 @@ N038a · Before we leave the rating sheet, two famous scoring models. One is for
 
 > 1 N: "Altman Z-score: < 1.81 Distress · 1.81–2.99 Grey · > 2.99 Safe" [F14]
 
+N038c · One paper gave the five ratios and the five weights, and asked for the score. Multiply each pair and add. Working capital to total assets has one point two. Retained earnings, one point four. Earnings before interest and tax, three point three. Market value of equity to liabilities, zero point six. And sales, one.
+
+
+> 1 B: "Z = 1.2 × WC/TA + 1.4 × RE/TA + 3.3 × EBIT/TA + 0.6 × equity value/liabilities + 1.0 × sales/TA"
+
+N038d · Now the ratios, in the same order, are zero point two, zero point one, zero point one, zero point five and one. Stop the video and work it out. What is the score, and in which zone?
+
+
+> 1 B: "0.2 · 0.1 · 0.1 · 0.5 · 1.0 → Z = ? · zone = ?" · H: 30 s
+
+N038e · Zero point two four, zero point one four, zero point three three, zero point three zero, and one. Together, two point zero one. The grey zone.
+
+
+> 1 B: "0.24 + 0.14 + 0.33 + 0.30 + 1.00 = 2.01 → grey"
+
 N038b · The second is CAMELS. This is not for borrowers. It is how a bank itself is rated by its supervisor. The letters are capital adequacy, asset quality, management, earnings, liquidity, and in India the S is systems and controls.
 
 > 1 N: "India's CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems & controls" [F14]
@@ -213,6 +228,15 @@ N049 · It must be registered with SEBI, and it must also be accepted by RBI. RB
 N050 · There are seven Indian ones. CRISIL, ICRA and CARE are the names you know.
 
 > 1 C: "7 Accredited Domestic ECAIs: CARE · CRISIL · India Ratings · ICRA · Brickwork (restrictions lifted Jun 2025) · Acuite · INFOMERICS" [F8]
+
+N050p · CARE was once a long name: Credit Analysis and Research Limited.
+
+> 1 C: "CARE = Credit Analysis and Research Limited (now CARE Ratings)"
+
+N050a · The other four are India Ratings, Acuite, Brickwork and Infomerics.
+
+
+> 1 C: "CRISIL · ICRA · CARE · India Ratings · Acuite · Brickwork · Infomerics"
 
 N051 · For foreign borrowers there are Fitch, Moody's, and Standard and Poor's. In July twenty twenty-five RBI added one more, CareEdge Global, from India's International Financial Services Centre.
 
@@ -274,7 +298,7 @@ N067 · The bank's own rating usually looks at today: this month's late payments
 
 > 1 N: "Internal Rating = Point-in-Time (PiT) · reacts quickly to current stress" [F13]
 
-N068 · Banks also count how many borrowers move from one rating to another in a year. How many A's became triple B? How many defaulted? The table is called a Rating Migration Matrix. From it the bank can estimate the Probability of Default for each rating. That is where a number like our three per cent comes from.
+N068 · Banks also count how many borrowers move from one rating to another in a year. How many A's became triple B? How many defaulted? The table is called a Rating Migration Matrix. From it the bank can estimate the Probability of Default for each rating. That is where a default probability like, say, three per cent comes from.
 
 > 1 N: "Rating Migration / Transition Matrix tracks upgrades, downgrades, and default shifts over time" [F13]
 
@@ -361,6 +385,8 @@ N097 · Close your notes. Name the four things in a bank's own rating sheet. Whi
 N098 · Financial, business, management and facility. Obligor for the borrower, facility for the loan. And triple B minus.
 
 > 1 G: "4 Pillars: Financial · Business/Industry · Management · Facility/Security"
+
+> 1 M: centre "Internal and External Ratings" · "Internal vs External: Rating = opinion, never a guarantee; Internal sets sanction authority, rate, monitoring; External sets regulatory capital risk weight; Internal = Point-in-Time, External = Through-the-Cycle" · "Internal Rating Sheet: 4 heads: Financial, Business, Management, Facility; Interest rate is never an input (trap); Rating Migration Matrix estimates annual PD" · "Famous Scoring Models: Altman Z-score: <1.81 distress, >2.99 safe; 1.81 to 2.99 = grey zone; CAMELS rates banks, S = Systems India" · "Two-Dimensional Rating: Obligor Rating = borrower PD; Facility Rating = loan LGD; Extra collateral lifts Facility, not Obligor (trap)" · "External ECAIs and Grades: SEBI-registered, RBI-approved = 7 Indian ECAIs; Foreign: Fitch, Moody's, S&P, CareEdge Global; BBB- and above = investment grade; Short-term scale runs A1+ to A4, D" · "Risk Weights: AAA=20%, AA=30%, A=50%, BBB=100%; BB and below = 150% risk weight; Unrated >₹200 crore = 150% weight; Dropped rating >₹100 crore = 150% weight"
 
 N100 · Now think about this. A bank likes a customer and wants to keep his loan, but it does not want all the risk. Can it pass on only the risk, to somebody else? And who keeps the record of how you and I repaid all our old loans?
 

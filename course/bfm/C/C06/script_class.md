@@ -177,6 +177,21 @@ N049 · Duration works best for small, parallel yield shifts; on large hikes, ac
 N049a · And when yields drop sharply, actual price gains are slightly larger than duration predicts. Also remember duration assumes the entire yield curve shifts in parallel, meaning short-term and long-term rates move by the exact same amount.
 > 1 N: "Big fall in yield: actual gain > duration estimate · assumes a parallel shift" [F10, F11]
 
+N049b · If the paper gives you a number for convexity, use it. A bond has Modified Duration four point five and convexity thirty, and yields rise one percent. Duration alone says a fall of four and a half percent. Convexity gives a little back: half, times thirty, times zero point zero one, times zero point zero one. That is zero point one five percent. So the fall is four point three five.
+> 1 B: calculator "0.5 × 30 × 0.01 × 0.01 = 0.0015 = 0.15 %" · 2 C: "−4.50 % + 0.15 % = −4.35 %"
+
+N049c · The convexity part is always added, whether rates go up or down. It is a friend to the holder of an ordinary bond.
+> 1 C: "Convexity: added both ways"
+
+N049d · And one more name, effective duration. Some bonds let the company pay back early. Their cash flows change when rates change, so the plank does not work. There you test the bond: what is the price if yields fall a little, and what is it if they rise a little?
+> 1 C: "Bond with a call or put option: use effective duration"
+
+N049e · The price today is a hundred. If yields fall half a percent, it is a hundred and two point one. If they rise half a percent, ninety-eight point one. Take the gap, and divide it by twice the price times the change in yield. What do you get?
+> 1 C: "(102.1 − 98.1) ÷ (2 × 100 × 0.005) = ?" · H: 10 s
+
+N049f · Four divided by one. Effective duration is four.
+> 1 B: "4.0 ÷ 1.0 = 4"
+
 N050 · Two quick checks. First: Modified Duration is five, and yield falls fifty basis points. Does price rise or fall, and by how much?
 > 1 S: pause card "Ch 2 Check · Q1: MD = 5, Δy = −50 bps → %ΔP?" · H: 5 s
 
@@ -191,6 +206,21 @@ N053 · One point zero four, because half of eight percent is four percent.
 
 N053a · Keep this habit locked in: always match the Modified Duration denominator to the coupon frequency.
 > 1 C: summary strip "Ch 2: MD = D ÷ (1 + y/n); %ΔP ≈ −MD × Δy"
+
+N053b · This one saves you minutes. In June twenty twenty-five the paper gave five-year and six-year bonds at par, paying half-yearly. That is ten or twelve rows of a table. When a bond trades at par, there is a short way.
+> 1 S: a long table of ten rows crossed out, beside one short line "At par: a short way"
+
+N053c · Take a five-year bond at par, eight percent, paid half-yearly. Each half-year is four percent. Key in one, and divide by one point zero four, ten times. You get zero point six seven five six.
+> 1 B: calculator "1 ÷ 1.04, ten times = 0.6756"
+
+N053d · Take that away from one, and divide by zero point zero four. Eight point one one. Those are half-years, so what is it in years?
+> 1 B: calculator "1 − 0.6756 = 0.3244 · ÷ 0.04 = 8.11 half-years" · 2 C: "In years = ?" · H: 6 s
+
+N053e · Four point zero six. And look at what you have. This is already the Modified Duration, with no table and no second division.
+> 1 C: "Modified Duration 4.06" · 2 C: "Bond at par: MD = (1 − discount factor) ÷ half-year yield ÷ 2"
+
+N053f · Use it only when the coupon and the yield are the same, because only then is the bond at par.
+> 1 N: "Only at par: coupon = yield"
 
 ## Chapter 3 · BPV and PV01
 

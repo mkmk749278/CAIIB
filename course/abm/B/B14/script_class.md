@@ -1,6 +1,6 @@
 # B14 · "Which Way Out of a Quarrel? Conflict Resolution and Negotiation" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B14 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (rows B6.6–B6.8). Course order: B13 → B14 → B15.
 
@@ -98,13 +98,23 @@ N016 · Two practical habits made that meeting work. First, Sujata based her res
 
 > 1 N: "Core habits: respond on Facts · practise Active Listening"
 
-N017 · Past exams have also tested a short three-step sequence for resolving workplace conflict: Listen, Talk, Resolve, shortened to L T R. Keep that order: Listen first, then Talk, then Resolve.
+N017 · Past exams have also tested a short three-step sequence for resolving workplace conflict: Listen, Talk, Resolve, shortened to LTR. Keep that order: Listen first, then Talk, then Resolve.
 
 > 1 C: "LTR = Listen, Talk, Resolve (three-step sequence as asked in past exams; Dec 2025 & Jun 2026)"
 
+N017a · One paper wrote the middle step as mediate: listen, mediate, resolve. It is the same order. In mediation, a neutral person helps the two sides to agree, but does not decide for them.
+
+
+> 1 C: "listen → talk / mediate → resolve" · 2 N: "mediator helps, does not decide"
+
+N017b · If the neutral person does decide, and both must accept it, that is arbitration.
+
+
+> 1 C: "mediation = helps them agree · arbitration = gives a binding decision"
+
 N018 · Quick check. Suppose a branch head settles a leave clash by cutting both officers' requested holidays in half, and both leave the room unhappy. Under Follett's framework, which method was used, and why did Follett warn against relying on it?
 
-> 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 5 s
+> 1 C: "Check 1: Both officers' leave cut in half — which Follett method, and why does it fail?" · 2 H: 7 s
 
 N019 · That is Compromise, because both sides gave up part of what they wanted. Follett warned that Compromise does not settle the root desire, so the same conflict returns later in another form.
 
@@ -312,7 +322,7 @@ N068 · Let us check on the basic calculator. Borrower's ceiling is nine crore r
 
 > 1 B: calc "9 − 7.5 = 1.5" → "ZOPA = ₹7.5 cr to ₹9.0 cr (width ₹1.5 cr)"
 
-N069 · Let us verify a second way: add the width back to the bank's floor. Seven point five, plus, one point five, equals nine crore rupees. Exact match. So a positive ZOPA exists from seven point five crore to nine crore rupees.
+N069 · Let us verify a second way by adding the width back to the bank's floor. Seven point five plus one point five equals nine crore rupees again. So a positive ZOPA exists from seven point five crore to nine crore rupees.
 
 > 1 B: check 2 "7.5 + 1.5 = 9.0 ✓ · Positive ZOPA exists"
 
@@ -324,7 +334,7 @@ N071 · Now flip the numbers for a moment. What if the bank's auction estimate w
 
 > 1 B: "No-ZOPA test: 9.0 − 9.5 = −0.5 cr → no overlap → walk away to BATNA"
 
-N072 · Lock in the three terms with one hook: BATNA is your exit door, Reservation Price is the last figure you will accept, and ZOPA is the shared room.
+N072 · Hold the three terms with one simple picture: BATNA is your exit door, Reservation Price is the last figure you will accept, and ZOPA is the shared room.
 
 > 1 C: hook "BATNA is your exit door, Reservation Price is your floor, ZOPA is the shared room"
 
@@ -354,7 +364,7 @@ N078 · Question one: identify the Zone of Possible Agreement and compute its wi
 
 > 1 C: "Case Q1: What is the ZOPA and its width?" · 2 H: 10 s
 
-N079 · The ZOPA runs from four crore rupees to five point two crore rupees, with a width of one point two crore rupees. On the calculator: five point two minus four equals one point two; second check, four plus one point two equals five point two. Note the near miss: three point five to five point two crore is wrong because three point five crore sits zero point five crore below the bank's walk-away floor.
+N079 · The ZOPA runs from four crore rupees to five point two crore rupees, with a width of one point two crore rupees. On the calculator: five point two minus four equals one point two; second check, four plus one point two equals five point two. Watch out for a common mistake: three point five to five point two crore is wrong because three point five crore sits zero point five crore below the bank's walk away floor.
 
 > 1 B: "ZOPA: ₹4.0 cr to ₹5.2 cr · Width: 5.2 − 4.0 = 1.2 cr (check: 4.0 + 1.2 = 5.2) · Near miss ₹3.5–5.2 cr wrong"
 
@@ -406,13 +416,13 @@ N090 · Assertiveness — concern for your own needs — and Cooperativeness —
 
 N091 · Two: where does Compromising sit on those two Thomas–Kilmann axes, and when is it the right choice?
 
-> 1 C: "R2: Compromising on TKI axes + when is it right?" · 2 H: 5 s
+> 1 C: "R2: Compromising on TKI axes + when is it right?" · 2 H: 7 s
 
 N092 · Moderate assertiveness and moderate cooperativeness. It is right when equally matched parties face a tight deadline and need a quick, workable middle ground.
 
 > 1 G: "Moderate Assertive, Moderate Coop · Equal power + time pressure" [F2]
 
-N093 · Three: in workplace conflict resolution as asked in past exams, what is the full form and exact sequence of L T R?
+N093 · Three: in workplace conflict resolution as asked in past exams, what is the full form and exact sequence of LTR?
 
 > 1 C: "R3: Full form and exact order of LTR?" · 2 H: 5 s
 
@@ -442,9 +452,11 @@ N099 · Before we close, name the four big frameworks of today's class to yourse
 
 > 1 M: blank 4-block lesson map on screen · 2 H: 8 s
 
-N100 · Every block locks back in cleanly: Domination, Compromise, Integration plus L T R; Assertiveness and Cooperativeness across Competing, Avoiding, Accommodating, Compromising, and Collaborating; Production-first coordinates from one-one to nine-nine; and your BATNA exit door framing the shared ZOPA room.
+N100 · Every framework from today fits together cleanly: Follett's three ways with LTR, Thomas Kilmann's five modes across Assertiveness and Cooperativeness, Blake and Mouton's production first coordinates from one one to nine nine, and your BATNA exit door framing the shared ZOPA room.
 
 > 1 M: all 4 blocks populate in full on screen
+
+> 1 M: centre "Conflict Resolution Negotiation" · "Follett and LTR: Follett 1925: Domination, Compromise, Integration preferred (trap); Active listening = most vital manager attribute; Three-step LTR: Listen, Talk or Mediate, Resolve; Mediator helps agree, Arbitrator binds decision" · "Thomas-Kilmann 5 Modes: Axes: Assertiveness (self) vs Cooperativeness (other); Competing high-low compliance, Avoiding low-low trivial; Accommodating low-high yields, Compromising moderate-moderate middle; Collaborating high-high solves both sides fully" · "Blake-Mouton Grid 1964: Read Production first, People second (trap); 1,1 Impoverished, 1,9 Country Club, 9,1 Authority-Compliance; 5,5 Middle-of-the-Road, 9,9 Team Management ideal" · "Negotiation Approaches: Distributive fixed pie, win-lose, short-term; Integrative expandable pie, mutual gain, long-term; Fisher-Ury 1981 Principled: separate people from problem; Interests not positions, mutual options, objective criteria" · "BATNA and ZOPA: BATNA = Best Alternative To Negotiated Agreement; Keep BATNA private, sets Reservation walk-away price; ZOPA = buyer max minus seller min"
 
 N101 · One small practice step before you close your notebook: pick one real disagreement from your branch this past month, write down which Thomas–Kilmann mode was used, and check whether a different mode would have served better.
 

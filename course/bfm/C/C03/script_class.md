@@ -86,6 +86,9 @@ N022 · Next come Cash Management Bills, or CMBs, announced in August twenty oh 
 N023 · The Government of India issues CMBs for temporary cash flow mismatches, with non-standard maturities under ninety-one days.
 > 1 N: "Purpose: temporary GoI cash mismatch · Tenor: < 91 days" [F9, F10]
 
+N023a · And the smallest amount? Ten thousand rupees, and then in multiples of ten thousand, the same as for a T-Bill.
+> 1 C: "CMB: minimum ₹10,000 · multiples of ₹10,000"
+
 N024 · Like T-Bills, CMBs are discounted, settle on T plus one, qualify for repo, and count as SLR, Statutory Liquidity Ratio, securities.
 > 1 N: "CMB: discount · T+1 · repo-eligible · SLR-eligible (BR Act s. 24)" [F8, F10]
 
@@ -138,6 +141,15 @@ N038 · Up to five percent within the notified amount. For dated G-secs, a singl
 
 N039 · Two sharp exceptions. State Governments, eligible Provident Funds, and designated foreign central banks bid in T-Bill non-competitive bidding outside the notified amount, with no cap.
 > 1 N: "T-Bill institutional NCB (States/PFs): OUTSIDE notified · no cap" [F17]
+
+N039a · And when a State Government sells its own bonds, the State Development Loans? The auction is usually on a Tuesday, and the small investors get more room. Ten percent of the issue is kept for them, and one bid may take at most one percent of the issue.
+> 1 S: two columns "Central G-sec: 5 % for retail · ₹2 crore a bid" "State loan: 10 % for retail · 1 % of the issue a bid" [G-Sec Primer 4.4]
+
+N039b · So: ten percent reserved for retail. Is that a bond of the Centre, or of a State?
+> 1 C: "10 % for retail: Centre or State?" · H: 4 s
+
+N039c · Of a State. The Centre keeps five.
+> 1 C: "State 10 % · Centre 5 %"
 
 N040 · And Regional Rural Banks and Co-operative Banks use non-competitive bidding only in dated G-secs, never in T-Bills.
 > 1 N: "RRBs & Co-op banks: NCB in dated G-Secs ONLY" [F17]
@@ -280,6 +292,9 @@ N083 · Before our Commercial Paper sum, clear four twenty twenty-four to twenty
 
 N084 · Both Commercial Paper, CP, and Certificates of Deposit, CD, are demat only, in multiples of five lakh rupees. The old one-lakh CD minimum ended in twenty twenty-one.
 > 1 N: "CP & CD: demat only · min ₹5 lakh & multiples (old ₹1L CD gone)" [F25, F29]
+
+N084s · And a CD is a negotiable paper. The holder can sell it to someone else before it matures, which you can't do with a fixed deposit. Banks usually pay a little more on it, because they want big money quickly.
+> 1 C: "CD: negotiable · usually a higher rate than a fixed deposit · ₹5 lakh and multiples · 7 days to 1 year"
 
 N085 · CP runs seven days to one year, needs a Scheduled Commercial Bank as Issuing and Paying Agent, or IPA, and carries a minimum rating of A-three.
 > 1 N: "CP: 7d–1y · IPA = Scheduled Commercial Bank · min rating A3" [F25, F26, F27]

@@ -1,6 +1,6 @@
 # C08 · "The Ratios a Banker Looks At" · CLASS EDITION (c1, rewritten for the ear, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed
 - Syllabus: C2.4, C2.5 (ratio analysis, DuPont). Facts with opened sources: `gemini_ABM_SCRIPT_C08_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Sina Commercial Bank, Barshi: Rukmini, Meghana; Siddheshwar Gears.
@@ -104,6 +104,26 @@ N025 · So the quick ratio is zero point nine. The first one looked very comfort
 
 > 1 G: "QR = 90 ÷ 100 = 0.90 (Check: 0.90 × 100 + 60 = 150)"
 
+N025a · Now a favourite sum, with borrowing in it. A firm has current assets of five thousand rupees and current liabilities of three thousand. It takes a short-term loan and buys a machine. The current ratio must not go below one point two five. How much can it borrow?
+
+
+> 1 C: "CA 5,000 · CL 3,000 · short-term loan, spent on a machine · ratio not below 1.25 · loan = ?" · H: 18 s
+
+N025b · The money has gone into a machine, so current assets stay at five thousand. Divide by one point two five: current liabilities can be four thousand. So one thousand more.
+
+
+> 1 B: calculator "5,000 ÷ 1.25 = 4,000 · 4,000 − 3,000 = 1,000"
+
+N025c · But if the loan buys stock, both sides grow. Take two hundred of current assets and one hundred of current liabilities, and add fifty to both. The ratio falls from two to one point six seven.
+
+
+> 1 B: "200 ÷ 100 = 2 · 250 ÷ 150 = 1.67"
+
+N025d · Remember it like this. When the ratio is above one, adding the same amount to both sides pulls it down, and taking the same amount away pushes it up. Below one, it is the opposite.
+
+
+> 1 C: "Ratio above 1: add to both ↓ · take from both ↑ · below 1: the opposite"
+
 ## Whose Money Is It: Debt-to-Equity and TOL to TNW
 
 N026 · The second question: whose money is running this factory? Is it the family's, or other people's? Tejal is not sure.
@@ -141,6 +161,10 @@ N033 · For Sarang Pumps, three hundred twenty of long-term debt and three hundr
 N034 · Divide by six hundred fifty: zero point nine eight. Outsiders have put in less than the family has. That is good.
 
 > 1 G: "TOL / TNW = 640 ÷ 650 = 0.98 (low leverage)"
+
+N034a · Watch for one exam twist on this same ratio, where the paper puts total tangible assets below the line instead of net worth. These are all the assets except goodwill and the like. Here that is six hundred forty of the outsiders plus six hundred fifty of the family, one thousand two hundred ninety. So the ratio is about zero point five.
+
+> 1 B: "Total outside liabilities ÷ total tangible assets = 640 ÷ 1,290 = 0.50"
 
 N035 · Another borrower has long-term debt of two hundred lakh rupees, current liabilities of one hundred lakh, and a tangible net worth of one hundred lakh. Find both ratios.
 
@@ -276,6 +300,18 @@ N068 · These are profitability ratios. The net profit margin is profit after ta
 
 > 1 G: "Net Profit Margin = (150 ÷ 2,000) × 100 = 7.50%"
 
+N068a · On the way to that net profit margin, exams also test two earlier profit margins, so picture a small shop for a moment. It sold for thirteen lakh, and goods for one lakh came back. So net sales are twelve. The goods it sold had cost eight. Four is left. This is the gross profit. Then rent and salaries of one lakh go out, and three is left. This is the operating profit.
+
+> 1 B: "Net sales 13 − 1 = 12 · cost of goods sold 8 · gross profit 4 · operating expenses 1 · operating profit 3 (₹ lakh)"
+
+N068b · Now both as a part of net sales. What do you get?
+
+> 1 B: "Gross profit ratio = ? · Operating profit ratio = ?" · H: 10 s
+
+N068c · Four by twelve is thirty-three per cent, and three by twelve is twenty-five. Interest does not come in here. Nor does the profit on an old machine that was sold. The paper puts them in only to test you.
+
+> 1 B: "Gross profit ratio 4 ÷ 12 = 33.33 % · Operating profit ratio 3 ÷ 12 = 25 % · leave out interest and gain on sale of assets"
+
 N069 · Next is Return on Capital Employed, ROCE. It is EBIT divided by all the long-term money, the owners' and the lenders'.
 
 > 1 C: "ROCE = EBIT ÷ (TNW + Long-Term Debt) × 100"
@@ -300,9 +336,38 @@ N074 · One, the net profit margin. Two, asset turnover: sales divided by total 
 
 > 1 G: "Sarang Pumps DuPont: 7.50% × 1.5504 × 1.9846 = 23.08%"
 
+N074a · Some papers call asset turnover the project turnover ratio. It is the same sum.
+
+
+> 1 C: "Project turnover ratio = sales ÷ total assets"
+
 N076 · Two companies can both have a return of twenty per cent. One earns it with a good margin. The other earns it with borrowed money. In a bad year, the second one falls first.
 
 > 1 S: "Contrast card · Healthy ROE (strong margin) vs Risky ROE (thin margin + heavy debt)"
+
+N076a · For a company with shares there are two more. Earnings per share, EPS, is the profit after tax, minus the preference dividend, divided by the number of equity shares. And the price of one share divided by its EPS is the PE ratio, the profit multiple.
+
+
+> 1 C: "EPS = (PAT − preference dividend) ÷ equity shares · P/E = share price ÷ EPS"
+
+N076b · Profit after tax is fifty lakh rupees, the preference dividend is ten lakh, and there are eight lakh equity shares. One share sells at sixty rupees. Find the EPS and the PE ratio.
+
+
+> 1 C: "PAT 50 lakh · preference dividend 10 lakh · 8 lakh shares · price ₹60 · EPS = ? · P/E = ?" · H: 15 s
+
+N076c · Forty lakh divided by eight lakh, five rupees a share. Sixty divided by five is twelve times.
+
+
+> 1 B: "40 ÷ 8 = ₹5 · 60 ÷ 5 = 12 times"
+
+N076d · Three more exam ratios will wait for our project appraisal class, namely break even, margin of safety, and the Vanquish Ratio, which divides long term debt by EBITDA.
+
+
+> 1 C: "Later: break-even · margin of safety · Vanquish ratio = long-term debt ÷ EBITDA"
+
+N076e · EBITDA is long, but it only counts what goes out later: earnings before interest, tax, depreciation and amortisation.
+
+> 1 C: "EBITDA = Earnings Before Interest, Tax, Depreciation and Amortisation"
 
 N077 · Now Tejal has her five answers. The debt is low and the earnings are strong, but the cash comes slowly. She does not need a bigger loan. She needs to collect faster.
 
@@ -379,6 +444,8 @@ N094 · Without your notes now. Which goes out of quick assets, stock or debtors
 N095 · Stock goes out, and debtors stay. It is only a yardstick. Profit after tax, depreciation and interest go on top. And the three parts are the margin, the asset turnover and the equity multiplier.
 
 > 1 G: "1. Stock out, debtors in · 2. 1.33 = yardstick, not law · 3. PAT + depreciation + interest · 4. Margin × Asset turnover × Equity multiplier"
+
+> 1 M: centre "Financial Ratio Analysis" · "Liquidity Ratios: Current Ratio current assets over liabilities; One point three three yardstick not law; Quick Ratio drops stock keeps debtors (trap); Same change above one reverses below" · "Leverage Ratios: Debt to Equity long-term debt over TNW; TOL to TNW counts all outside liabilities; Total tangible assets excludes goodwill fictitious" · "Coverage Ratios: Interest Coverage equals EBIT over interest; DSCR PAT plus depreciation plus interest; Divide DSCR by interest plus principal; Multi-year DSCR sum totals never average (trap)" · "Activity Turnover Ratios: Inventory Turnover COGS over average stock; Debtors Turnover credit sales over debtors; Days equals 360 or 365 over turnover" · "Profitability and DuPont: Gross operating net margin exclude interest; ROCE EBIT over capital ROE PAT TNW; DuPont margin times turnover times multiplier; Asset turnover also called project turnover" · "Share and Project Ratios: EPS PAT minus preference over shares; PE Ratio share price over EPS; Vanquish Ratio long-term debt over EBITDA; Break-even and margin of safety"
 
 N097 · One doubt before we stop. All these ratios come from the borrower's own balance sheet. What if he has dressed it up for thirty-first March? Keep that doubt with you.
 

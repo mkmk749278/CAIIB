@@ -1,6 +1,6 @@
 # A19 · "Turning Two Columns into a Forecast: Linear Regression, the Two Lines, and Standard Error of Estimate" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 8.5 / 8 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 8.5 / 8 / 9 / 8.5, fixed
 - Syllabus: A6.2 (regression). Facts with opened sources: `gemini_ABM_SCRIPT_A19_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative); case: Indravati Bank, Jagdalpur: Mukul, Leela, Tushar.
@@ -371,7 +371,22 @@ N089 · So Alka tells Kalpana that the forecast of thirty-one point two zero cro
 
 > 89 N: "Typical miss ≈ ±₹1.21 crore around the line"
 
-N090 · Try one yourself: a branch analyst fits a simple linear regression across six branches and gets a sum of squared errors equal to sixteen — what is the standard error of estimate?
+N089a · Kalpana wants more than "usually". She wants a band that is right nineteen times out of twenty. With many branches in the data, we take one point nine six standard errors on each side.
+
+
+> 1 S: the regression line with a shaded band on both sides "forecast ± 1.96 × standard error · 95 %"
+
+N089b · So if a forecast is fifty crore and the standard error is three crore, pause the video if you need a moment and find the ninety-five per cent band.
+
+
+> 1 C: "50 ± 1.96 × 3 = ? to ?" · H: 18 s
+
+N089c · Five point eight eight on each side. From forty-four point one two to fifty-five point eight eight crore.
+
+
+> 1 B: calculator "1.96 × 3 = 5.88 · 50 − 5.88 = 44.12 · 50 + 5.88 = 55.88"
+
+N090 · Now try a standard error of estimate sum yourself: a branch analyst fits a simple linear regression across six branches and gets a sum of squared errors equal to sixteen, so what is the standard error of estimate?
 
 > 90 C: "n = 6 · SSE = 16 → Find Standard Error of Estimate" · H: 10 s
 
@@ -394,6 +409,26 @@ N094 · Alka shuts that idea down right away: Lucknow's line was built only on s
 N095 · Plugging in fifty lakh is dangerous extrapolation far outside the observed data, because once spend climbs that high, the local market saturates and the straight-line pattern bends or breaks down completely.
 
 > 95 N: "Extrapolation far outside observed X is a risky guess, not a forecast"
+
+N095a · One last slope shortcut shows up in past papers when a question does not give you the gaps from the mean, only plain totals. Then the slope equals n times the sum of XY, minus sum of X times sum of Y, divided by n times the sum of X squared, minus the square of the sum of X.
+
+
+> 1 C: "b = (n × ΣXY − ΣX × ΣY) ÷ (n × ΣX² − (ΣX)²)"
+
+N095b · Pause the video and try it on five branches where the sum of X is fifteen, the sum of Y is forty, the sum of XY is one hundred forty, and the sum of X squared is fifty-five: what is the slope?
+
+
+> 1 C: "n 5 · ΣX 15 · ΣY 40 · ΣXY 140 · ΣX² 55 · b = ?" · H: 30 s
+
+N095c · On top, seven hundred minus six hundred is one hundred. Below, two hundred seventy-five minus two hundred twenty-five is fifty. The slope is two.
+
+
+> 1 B: calculator "5 × 140 − 15 × 40 = 100 · 5 × 55 − 15 × 15 = 50 · 100 ÷ 50 = 2"
+
+N095d · And the intercept, as always, is mean of Y minus slope times mean of X. Here mean of Y is forty divided by five, which is eight, and mean of X is fifteen divided by five, which is three. So eight minus two times three is two.
+
+
+> 1 B: "a = 8 − 2 × 3 = 2 · line: Y = 2 + 2X"
 
 ## Case Study: Indravati Bank, Jagdalpur
 
@@ -423,7 +458,7 @@ N101 · If you got twelve, you divided by five and forgot to square it. A slope 
 
 N102 · Second, Mukul plans eighteen per cent credit growth next year while a zonal circular asks about fifty per cent growth: using the line six point four zero plus two point four zero X, forecast non-performing asset growth at eighteen per cent and decide whether the line holds at fifty per cent.
 
-> 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 12 s
+> 102 C: "Case Q2: Forecast ŷ at X = 18%, and judge X = 50%" · H: 15 s
 
 N103 · Multiply two point four zero by eighteen to get forty-three point two zero, and add six point four zero to get forty-nine point six zero per cent.
 
@@ -459,7 +494,7 @@ N110 · Avoid dividing covariance by twenty-five instead of two hundred twenty-f
 
 N111 · Fifth, Tushar asks how wide the usual forecast miss is around Jagdalpur's line so Mukul can set his budget: with twelve branches and a sum of squared errors of nine hundred seventy-two, calculate the standard error of estimate.
 
-> 111 C: "Case Q5: Find S_e | n = 12, SSE = 972" · H: 12 s
+> 111 C: "Case Q5: Find S_e | n = 12, SSE = 972" · H: 15 s
 
 N112 · Subtract two from twelve to get ten, divide nine hundred seventy-two by ten to get ninety-seven point two, and press the square root key to get nine point eight six per cent.
 
@@ -521,6 +556,8 @@ N127 · Four things from memory. Where do the two lines always cross? Which sign
 N128 · Both lines cross at the point of averages, correlation takes the common sign of both slopes, the standard error divides by n minus two, and forecasting far beyond observed X is risky extrapolation.
 
 > 128 G: Tick all four closing recall pillars
+
+> 1 M: centre "Linear Regression" · "Line Y on X: Y = a + byx × X; OLS minimises sum of squared vertical errors; Intercept a = meanY - byx×meanX; X and Y need not match units" · "Three Slope Formulas: Sum cross products / sum squared X; Covariance / variance of X (trap); r × (SD_Y / SD_X); Rearrange jumbled lines to isolate Y" · "Line X on Y: Cannot flip Y on X algebraically; Minimises horizontal errors, Y on bottom; Intercept = meanX - bxy×meanY; Both lines cross at (meanX, meanY)" · "Correlation from Slopes: r = root(byx × bxy); r takes common sign of slopes (trap); Product byx × bxy never exceeds 1; r=0 gives 90 degrees, +-1 coincides" · "Forecast Error and Limits: SE of estimate = root(SSE/(n-2)); SSE = sum(y²) - byx×sum(xy); Loses 2 degrees of freedom; Far beyond observed X is risky extrapolation"
 
 N129 · One tiny habit before you put your pen down: jot on the top corner of your rough sheet that Y on X keeps X on the bottom and X on Y keeps Y on the bottom.
 

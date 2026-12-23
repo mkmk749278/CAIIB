@@ -1,6 +1,6 @@
 # A16 · "Six Files on the Desk: Estimators, Four Qualities, and Point Estimates" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 8 / 8 / 8.5 / 7, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 8 / 8 / 8.5 / 7, fixed
 - Syllabus: A7.1, A7.2, A7.3. Facts with opened sources: `gemini_ABM_SCRIPT_A16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kaveri Grameen Bank, Thanjavur: Senthil, Lavanya, Prabhakar.
@@ -140,6 +140,11 @@ N031 · Ask this question to separate Efficiency from Unbiasedness: if two estim
 
 > 1 N: "Separating question: Unbiased = right center; Efficient = smallest variance"
 
+N031a · One classic term from past papers belongs right here: an estimator that is a simple weighted sum of the sample values is called linear. If it is linear, unbiased, and has the smallest variance of all such estimators, it is called the best linear unbiased estimator, BLUE. The sample mean is one.
+
+
+> 1 C: "BLUE = Best Linear Unbiased Estimator · best = smallest variance · the sample mean"
+
 N032 · Now look at Quality three: Consistency. What happens when Kalpana gives Dheeraj more time so his sample size small n grows larger—from six files to sixty, to six hundred, and conceptually toward infinity?
 
 > 1 C: "Panel 3 (Consistency): As n → ∞, estimator converges in probability to true parameter θ (variance → 0)"
@@ -202,7 +207,7 @@ N046 · Now let us put the calculator to work on Dheeraj's desk at Gomti Bank.
 
 > 1 M: "Roadmap glow: Part 3 — Computing Point Estimates (x̄, s², s, p̂)"
 
-N047 · Here are Dheeraj's six vehicle loans, picked at random, in lakh rupees: twenty, twenty-four, twenty-eight, thirty, thirty-four, and thirty-eight.
+N047 · Here are Dheeraj's six random vehicle loans on the board, ranging from twenty lakh to thirty-eight lakh rupees.
 
 > 1 C: "Board table (6 rows): Loan 1: ₹20L | Loan 2: ₹24L | Loan 3: ₹28L | Loan 4: ₹30L | Loan 5: ₹34L | Loan 6: ₹38L"
 
@@ -270,7 +275,7 @@ N064 · Let us check your work step by step. First, add the five loans: ten plus
 
 > 1 B: "Step 1: 10 + 12 + 14 + 16 + 18 = 70 → 70 ÷ 5 = ₹14.00 lakh ✓"
 
-N065 · Second, find the gaps from fourteen: minus four, minus two, zero, plus two, plus four. Square each gap: sixteen, four, zero, four, sixteen. Add those five squares: sixteen plus four plus zero plus four plus sixteen equals forty.
+N065 · Second, take each gap from fourteen and square it. Minus four and plus four each square to sixteen. Minus two and plus two each square to four, and zero squares to zero. Add those five squares: sixteen plus four plus zero plus four plus sixteen equals forty.
 
 > 1 B: "Step 2: Deviations −4, −2, 0, +2, +4 → Squares 16, 4, 0, 4, 16 → SS = 40"
 
@@ -332,13 +337,13 @@ N078 · Now let us travel south to Kaveri Grameen Bank in Thanjavur for a five-q
 
 > 1 S: "Kaveri Grameen Bank, Thanjavur regional cabin — Senthil, Lavanya, Prabhakar"
 
-N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Five farm-equipment loans, picked at random, stand on the board, in lakh rupees: sixteen, eighteen, twenty-two, twenty-four, and thirty. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies.
+N079 · Branch Manager Senthil, Credit Analyst Lavanya, and Inspection Officer Prabhakar are reviewing their farm-equipment loan portfolio. Five random farm-equipment loans ranging from sixteen to thirty lakh rupees stand on the board. In addition, out of two hundred loan files checked for collateral compliance, thirty-six lacked updated insurance policies.
 
 > 1 C: "Board table (Thanjavur Case): 5 Loans (₹ lakh): 16 | 18 | 22 | 24 | 30 || Compliance check: 36 of 200 lacked updated insurance"
 
-N080 · Question one. Take the five loans again: sixteen, eighteen, twenty-two, twenty-four and thirty. What is the best single guess for the average farm-equipment loan of the whole branch?
+N080 · Question one. Here are the five loans: sixteen, eighteen, twenty-two, twenty-four and thirty. What is the best single guess for the average farm-equipment loan of the whole branch?
 
-> 1 B: "Q1: Sample = 16, 18, 22, 24, 30 → find point estimate of μ" · H: 10 s
+> 1 B: "Q1: Sample = 16, 18, 22, 24, 30 → find point estimate of μ" · H: 15 s
 
 N081 · Check your calculator: sixteen plus eighteen is thirty-four; plus twenty-two is fifty-six; plus twenty-four is eighty; plus thirty equals one hundred ten. Press divide by five, equals: twenty-two lakh rupees.
 
@@ -421,6 +426,8 @@ N099 · Fourth: what is the one glaring weakness of reporting a point estimate a
 N100 · A point estimate gives only a single number with no built-in measure of precision or margin of error—so the committee cannot see how wide the sampling wobble around that number might be.
 
 > 1 B: "Tick 4: Point estimate has no precision band → leads to Interval Estimation in A17 ✓"
+
+> 1 M: centre "Point Estimation" · "Estimator vs Estimate: Estimator is formula, a random variable; Estimate is specific value from sample; Recipe vs dish on the plate" · "Point vs Interval: Point gives one single best-guess number; No built-in signal of sampling error; Interval gives range with confidence level" · "Four Estimator Qualities: Unbiased: E(theta-hat) = theta at fixed n; Efficient: smallest variance among unbiased; Consistent: closes in as n grows (trap); Sufficient: uses every drop of sample info" · "Mean and Variance Estimates: Sample mean x-bar estimates population mu; Unbiased s² divides by n-1 (trap); Dividing by n underestimates true variance; Sample SD s = root(s²)" · "Proportion Point Estimate: Sample proportion p-hat = x / n; Unbiased estimate of population proportion p; Small sample best mean estimate is x-bar"
 
 N101 · That brings us straight to your homework for our next class, where we will build confidence intervals step by step.
 

@@ -1,6 +1,6 @@
 # C27 · "Which Door, Which Clock: Recovery Options, Restructuring, and RBI's Stressed Assets Framework" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.3–C8.4 stressed assets: legal forums, compromise, technical write-off, resolution framework. Facts with opened sources: `gemini_ABM_SCRIPT_C27_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjra Commercial Bank, Kaij: Anagha, Vinayak; Dhondiba; Wagh Steels.
@@ -26,7 +26,7 @@ N004 · Bhimrao owes twelve lakh rupees, with no security, and he has closed his
 
 > 1 C: "Bhimrao: ₹12 lakh, no security · Sadanand: ₹1.40 crore, shop mortgaged · Purandar Alloys: ₹1,800 crore to all banks, ₹400 crore to us"
 
-N005 · Omkar says, send all three to the Tribunal. Let us see if he can.
+N005 · Omkar says, send all three to the recovery tribunal. Let us see if he can.
 
 > 1 C: "Omkar: 'Send all three to the Tribunal.'"
 
@@ -51,6 +51,26 @@ N009 · If somebody is not happy with the DRT's order, he appeals to the Appella
 
 > 1 C: "Appeal: Debts Recovery Appellate Tribunal (DRAT), within 30 days"
 
+N009a · And an appeal is not free. The borrower must first deposit half of the money that the DRT says he owes. The appellate tribunal can bring it down, but never below one fourth.
+
+
+> 1 C: "Deposit before appeal: 50 % of the debt · can be reduced, not below 25 %" [RDB Act s. 21]
+
+N009b · The law also gives them a clock. The DRT should finish a case in one hundred eighty days, and the DRAT an appeal in six months. Real cases often take longer, but the paper asks what the law says.
+
+
+> 1 C: "DRT: 180 days · DRAT: 6 months" [RDB Act ss. 19(24), 20(6)]
+
+N009c · The DRT has said that a company owes two crore rupees. The company wants to appeal. How much does it deposit, and what is the least it could be?
+
+
+> 1 C: "Debt ₹2 crore · deposit = ? · lowest = ?" · H: 7 s
+
+N009d · One crore. And if the tribunal agrees, down to fifty lakh.
+
+
+> 1 C: "50 % = ₹1 crore · 25 % = ₹50 lakh"
+
 N010 · For Sadanand, the amount is big enough for the DRT. And because his shop is mortgaged, the bank also has the SARFAESI Act. It can take the shop and sell it without going to court.
 
 > 1 C: "Sadanand: DRT possible · SARFAESI possible (mortgaged shop)"
@@ -69,7 +89,7 @@ N014 · To the DRT. SARFAESI is closed because of the farm land, and the amount 
 
 ## Settling for less, and writing off
 
-N015 · Sometimes the best answer is to talk. Vaishali puts one more file on the desk, Hirabai's. She owes forty-five lakh rupees on a house loan. She says, I can bring thirty-six lakh in two months, please close the loan. If the bank agrees, it is a compromise settlement. People also call it a one-time settlement.
+N015 · Sometimes the best answer is to talk. Vaishali pulls out one extra file for this, Hirabai's. She owes forty-five lakh rupees on a house loan. She says, I can bring thirty-six lakh in two months, please close the loan. If the bank agrees, it is a compromise settlement. People also call it a one-time settlement.
 
 > 1 C: "Hirabai: owes ₹45 lakh · offers ₹36 lakh in 2 months · Compromise settlement (one-time settlement)"
 
@@ -84,7 +104,7 @@ N017 · The officer who gave the loan cannot approve the settlement; somebody at
 
 > 1 C: "Approval: at least one level higher, not the sanctioning officer · new loan only after 12 months (farm credit: Board decides)"
 
-N018 · Now Bhimrao again. The bank has already set aside the full twelve lakh for his loan. It removes the loan from its books. This is a technical write-off. Omkar asks, so he need not pay any more?
+N018 · Now, what if a borrower cannot settle at all — let us come back to Bhimrao. The bank has already set aside the full twelve lakh for his loan. It removes the loan from its books. This is a technical write-off. Omkar asks, so he need not pay any more?
 
 > 1 C: "Bhimrao: ₹12 lakh, fully provided · technical write-off · Is he free?" · H: 5 s
 
@@ -100,6 +120,14 @@ N021 · The loans fall by forty, to one hundred sixty. The provisions also fall 
 
 > 1 C: "160 − 80 = ₹80 crore · no change"
 
+N021p · And if not everything was set aside? A loan of ten crore, with six set aside. The bank writes it off. How much goes out of this year's profit?
+
+> 1 B: "Loan 10 · provision held 6 · write-off → charge to profit = ?" · H: 8 s
+
+N021q · Only the four that were missing.
+
+> 1 B: "10 − 6 = ₹4 crore"
+
 N021b · So, Sadanand. Selling his shop would finish him, and the bank would get little for a wet building. Vaishali wants to know whether his business can live again.
 > 1 C: "Sadanand: can the business live again?"
 
@@ -112,13 +140,41 @@ N021d · Nobody told him, and those days are gone. So we must use the ordinary w
 N021e · It has a price. If a loan is standard and you restructure it, on that day it becomes sub-standard. If it is already bad, as his is, it stays in the same class.
 > 1 C: "Restructured: standard → sub-standard at once · NPA → stays in its class"
 
-N021f · When does it become good again? For a small firm like his, with loans below twenty-five crore rupees, after one year of clean payment, counted from the first instalment. He must never be late by more than thirty days.
+N021l · The same thought helps a small customer. A man loses his job and cannot pay his instalments. Should the officer wait for the default, send a recovery agent, or talk to him now?
+
+> 1 C: "Job lost · wait, recovery agent, or talk now?" · H: 5 s
+
+N021m · Talk now. Offer him some months without instalments, or smaller ones, before he defaults. It protects his credit score, and the bank's money too.
+
+> 1 C: "Act before the default: deferment or smaller instalments"
+
+N021r · Some customers also have an insurance for the loan. If they die, or lose the job, it pays the instalments. It is called loan payment protection. The bank may offer it, but never force it.
+
+> 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
+
+N021s · It does not pay for everything. The policy names the covered events, and often has a waiting period at the start and a maximum payout limit. An illness that he hid is usually not covered.
+
+> 1 C: "Loan payment protection: death, disability, job loss · waiting period, limit, exclusions · voluntary, never forced with the loan"
+
+N021f · Now back to Sadanand's restructured loan: when does a restructured account become standard again? For a small firm like his, with loans below twenty-five crore rupees, after one year of clean payment counted from the first instalment — and he must never be late by more than thirty days.
 > 1 C: "MSME below ₹25 crore: 1 year of satisfactory performance from the first payment due · never more than 30 days late"
 
 N021g · A bigger borrower must also repay at least ten per cent of the loan, and one year must have passed.
 > 1 C: "Others: at least 10 % of principal repaid, and not before 1 year"
 
-N021h · Small firms have their own scheme, of seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore, and decides: correct it, restructure it, or recover the money.
+N021i · And if all the lenders together have one hundred crore rupees or more in it, a rating agency must also say that the loan is good again, triple B minus or better. From five hundred crore, two agencies.
+
+> 1 C: "₹100 crore and above: rating BBB− or better · ₹500 crore and above: two ratings" [Stressed Assets Directions para 60]
+
+N021j · Can everybody get a restructuring? No. Two people walk into the bank. One has made false bills and taken the money out. The other could pay, and does not. Which of them can ask for it?
+
+> 1 S: two chairs "fraud" and "wilful defaulter" · 2 C: "Restructuring for whom?" · H: 5 s
+
+N021k · Neither. Fraud and wilful default are shut out. There is one door: if the old owners go completely, and new owners come, the bank may look at the business again. And the case against the old owners goes on.
+
+> 1 C: "Fraud, wilful default: no restructuring · exception: complete change of owners" [paras 84–85]
+
+N021h · Before we move to big corporate loans, remember that small firms have their own restructuring scheme, issued on seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore, and decides: correct it, restructure it, or recover the money.
 > 1 C: "MSME revival framework (17 March 2016): loans up to ₹25 crore · committee · rectification, restructuring, recovery"
 
 ## The big borrower and the calendar
@@ -126,6 +182,11 @@ N021h · Small firms have their own scheme, of seventeenth March twenty sixteen.
 N022 · The third file is Purandar Alloys. When many banks have lent to one company, each may pull in its own direction. So RBI has a calendar for them. It began with the famous rules of seventh June twenty nineteen, and today it is in the Directions of twenty twenty-five.
 
 > 1 C: "Resolution of Stressed Assets Directions, 2025 · from the framework of 7 June 2019"
+
+N022a · Old names still sit in the options: CDR, SDR, S four A, and the five by twenty-five scheme. Those were earlier schemes for big loans. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
+
+
+> 1 N: "CDR · SDR · S4A · 5/25 ✗ old schemes" · 2 C: "Today: Resolution of Stressed Assets"
 
 N023 · It starts on the day the company first defaults with any of these lenders. From that day they have thirty days to look at the account and choose a way. This is the Review Period.
 
@@ -252,6 +313,7 @@ N054 · Now from memory. From what amount does the DRT take a case? After how ma
 
 N054a · Twenty lakh rupees. One hundred eighty days, from the end of the Review Period. And three hundred sixty-five days, from its start.
 > 1 C: "₹20 lakh · 180 days from the END · 365 days from the START"
+> 1 M: centre "Recovery and Restructuring" · "Recovery Forums: Civil Lok Adalat up to ₹20 lakh; DRT Lok Adalat from ₹10 lakh; DRT ₹20 lakh+, DRAT appeal 30 days; SARFAESI skips court, bars farm, <=1L, <20%" · "Compromise and Write-Off: Compromise/OTS paid within 3 months (trap); Above 3 months counts as restructuring; 12-month cooling period, higher authority approves; Technical write-off keeps recovery alive, net unchanged" · "Restructuring Rules: Calamity relief: <=30d late, act within 45d; Standard loan drops to sub-standard on restructuring; Upgrade: 1yr clean, >=₹25cr needs 10% repaid; MSME scheme Mar 2016 up to ₹25cr" · "Stressed Assets Calendar: 7 Jun 2019 / 2025 RBI Directions; 30-day Review Period and ICA signing; ICA binds at 75% value, 60% number; Dissenting lender gets at least liquidation value" · "ICE and Extra Provisions: ICE: >=₹100cr 1 ECAI, >=₹500cr 2, >=RP4; Extra provision applies for >=₹1,500 crore; +20% 180d post-Review, +15% 365d default (trap); IBC reverses 50% filing, 50% admission"
 
 N064 · Now think about this. A bank is tired of a bad loan. It does not want courts, meetings and calendars. Can it sell the loan to somebody? Who will buy it, and how will he pay?
 

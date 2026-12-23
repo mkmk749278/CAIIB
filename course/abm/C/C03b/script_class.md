@@ -1,6 +1,7 @@
 # C03b · "When the Reserve Bank Says Stop: Exposure Limits and Loans a Bank May Not Give" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (exposure limits and bans). Facts with opened sources: `gemini_ABM_SCRIPT_C03b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Nira Commercial Bank, Satara: Mangesh, Kalyani; Deccan Textiles, Satara Yarns, Karad Spices (Raosaheb).
@@ -47,6 +48,10 @@ N008 · That is why the Reserve Bank of India, RBI for short, sets its Large Exp
 N009 · Why exclude Tier Two? Because Tier One is the bank's permanent, loss-absorbing cushion, whereas Tier Two debt cannot absorb losses smoothly while the bank is still open.
 
 > 1 B: "Tier 1 = permanent cushion · Tier 2 = ignored"
+
+N009a · As a quick anchor, RBI requires a bank to hold at least seven per cent Tier One capital against risk weighted assets, including five and a half per cent common equity, within a nine per cent total capital floor plus the capital buffer.
+
+> 1 C: "Minimum: CET1 5.5 % · Tier 1 7 % · total 9 % of RWA · capital conservation buffer extra"
 
 N010 · First, RBI defines a Large Exposure as any exposure to a borrower or group that reaches ten per cent or more of the bank's Tier One capital.
 
@@ -108,6 +113,10 @@ N024 · For a group of connected counterparties, RBI caps total exposure at twen
 
 > 1 C: "Group of connected counterparties cap = 25% of Tier 1 (no +5% extra)"
 
+N024x · Older papers give fifteen per cent for one borrower and forty for a group. That was the rule before. Now it is twenty and twenty-five, and it is counted on Tier One alone.
+
+> 1 C: "Old: 15 % single · 40 % group ✗ → today: 20 % (+5 % Board) · 25 % of Tier One"
+
 N025 · On Bhima Bank's eight thousand crore rupees of Tier One capital, type eight thousand, multiply by twenty-five, press per cent: the group ceiling is two thousand crore rupees.
 
 > 1 C: "Calc: 8000 × 25 % = ₹2,000 cr (Group cap)"
@@ -131,6 +140,34 @@ N029 · Find the normal single-borrower ceiling and the connected-group ceiling 
 N030 · Ignore the two hundred fifty crore rupees of Tier Two capital. Five hundred multiplied by twenty per cent gives one hundred crore rupees for a single borrower, and five hundred multiplied by twenty-five per cent gives one hundred twenty-five crore rupees for a connected group.
 
 > 1 C: "Answer: Single = ₹100 cr (500 × 20 %) · Group = ₹125 cr (500 × 25 %) · C Reference Card (not read in full): NBFC limits — Single non-gold NBFC 20% Tier 1; Gold-loan NBFC 7.5% capital funds (+5% if infra); NBFC group 25% Tier 1."
+
+N030a · What if the borrower is itself a finance company, an NBFC? For one NBFC, twenty per cent of Tier One. Old papers say fifteen; that has changed. For a group with NBFCs in it, twenty-five.
+
+> 1 C: "Single NBFC: 20 % of Tier 1 (old 15 %) · Group with NBFCs: 25 % of Tier 1"
+
+N030b · But an NBFC that lends mostly against gold jewellery is kept much lower. Seven and a half per cent, and now careful, of the total capital, Tier One plus Tier Two. If it passes the extra money on to infrastructure, five per cent more, so twelve and a half.
+
+> 1 C: "Gold-loan NBFC (gold loans ≥ 50 % of assets): 7.5 % of Tier 1 + Tier 2 · up to 12.5 % if on-lent to infrastructure"
+
+N030c · Bhima Bank has Tier One of eight thousand crore and Tier Two of two thousand. How much can it lend to one gold loan company?
+
+> 1 B: "Tier 1 = 8,000 · Tier 2 = 2,000 · one gold-loan NBFC → ?" · H: 10 s
+
+N030d · Here both are counted, so ten thousand. Seven and a half per cent of it is seven hundred fifty crore.
+
+> 1 B: "10,000 × 7.5 % = ₹750 crore"
+
+N030e · Past papers also speak of a specified borrower. That was a very big borrower, with limits of more than ten thousand crore from all banks together. RBI had special rules to push him towards the bond market. From January twenty twenty-six those rules are gone, and each bank's Board makes its own policy for such borrowers.
+
+> 1 C: "Specified borrower (old rule): bank limits above ₹10,000 crore · deleted from Jan 2026 → Board policy"
+
+N030f · Alongside these big borrower ceilings, one everyday cap appears on every retail loan paper: loan to value, or LTV, such as lending forty lakh against a fifty lakh house. The LTV is eighty per cent. For home loans up to thirty lakh, RBI allows ninety per cent. Up to seventy-five lakh, eighty. Above that, seventy-five.
+
+> 1 C: "LTV = loan ÷ value · Home loan ≤ ₹30 lakh: 90 % · ₹30–75 lakh: 80 % · above ₹75 lakh: 75 %"
+
+N030g · For a gold loan, the ceiling also changes with the loan amount. Up to two and a half lakh, eighty-five per cent. Up to five lakh, eighty. Above five lakh, seventy-five.
+
+> 1 C: "Gold loan (consumption): ≤ ₹2.5 lakh 85 % · ≤ ₹5 lakh 80 % · above ₹5 lakh 75 %"
 
 ## 2 · Shares, Capital Market Exposure, and Section Nineteen Two
 
@@ -182,6 +219,52 @@ N042 · Take thirty per cent of forty crore rupees: forty multiplied by thirty p
 
 > 1 C: "Calc: 40 × 30 % = ₹12 cr vs 1000 × 30 % = ₹300 cr → Cap = ₹12 cr"
 
+N042a · For an individual retail borrower, the same question comes in smaller sums: say Tejal's uncle holds listed shares worth ten lakh rupees. How much may the bank lend him on them?
+
+> 1 S: Tejal's uncle, a statement of shares · "₹10 lakh"
+
+
+
+N042b · Sixty rupees for every hundred. So six lakh. On most mutual funds seventy-five, and on debt funds eighty-five, because they shake less.
+
+> 1 C: "Loan to an individual: listed shares 60 % · mutual funds 75 % · debt funds 85 %"
+
+
+
+N042c · And all banks together may lend one person at most one crore against such securities. If he wants to apply for a new issue, an IPO, then twenty-five lakh, and a quarter of the money must be his own.
+
+> 1 C: "Against shares etc.: ₹1 crore per person, all banks · IPO / FPO / ESOP: ₹25 lakh, 25 % own cash"
+
+
+
+N042d · Until June twenty twenty-six the numbers were ten lakh on paper shares, twenty lakh on demat shares, and ten lakh for an IPO. They are still in the old papers.
+
+> 1 C: "Old: ₹10 lakh physical · ₹20 lakh demat · ₹10 lakh IPO ✗"
+
+
+
+N042e · And stockbrokers? If the bank gives a guarantee for a stockbroker, half of it must be covered by collateral, and twenty five per cent of the whole guarantee must be kept in cash.
+
+> 1 C: "Guarantee for a stockbroker: 50 % collateral, of which 25 % (of the guarantee) in cash"
+
+
+
+N042f · Partly paid shares, or shares that are still locked in, the bank does not take at all.
+
+> 1 C: "No loan against: partly paid shares · shares under lock-in · the bank's own shares"
+
+
+
+N042g · Now try one retail securities sum yourself, and pause if you need a moment: Tejal's uncle's cousin brings listed shares worth eight lakh and mutual funds worth four lakh, so what is the most he can borrow?
+
+> 1 C: "Shares ₹8 lakh · mutual funds (not debt) ₹4 lakh → ?" · H: 18 s
+
+
+
+N042h · Four lakh eighty thousand, and three lakh. Together seven lakh eighty thousand rupees.
+
+> 1 B: "8 × 60 % = 4.80 · 4 × 75 % = 3.00 · ₹7.80 lakh"
+
 ## 3 · Statutory Bans: Own Shares and Bank Directors
 
 N043 · Now the Pune committee opens File Three. A wealthy borrower asks for a five crore rupee loan and offers Bhima Bank's own shares as security.
@@ -216,7 +299,7 @@ N050 · Section twenty, sub-section one, clause b of the Banking Regulation Act 
 
 > 1 C: "BR Act s. 20(1)(b): Ban on loans/commitments to bank directors or firms/companies where director is interested"
 
-N051 · The same ban covers companies where a bank director is a director or holds a substantial interest, that is, a big share in it, unless that company is a subsidiary of the bank, a not-for-profit Section Eight company, or a government company. Own shares, own directors, never on the bank's own risk.
+N051 · The same ban covers companies where a bank director is a director or holds a substantial interest — that is, a big share in it — unless that company is a subsidiary of the bank, a not-for-profit Section Eight company, or a government company. Own shares, own directors — never on the bank's own risk.
 
 > 1 N: "Hook: 'Own shares, own directors, never on the bank's own risk'"
 
@@ -286,7 +369,7 @@ N067 · RBI advises banks to desist from granting advances against fixed deposit
 
 > 1 C: "RBI Prohibition 4: Desist from advances against FDRs / term deposits of other banks"
 
-N068 · The same builder has already bought his land, and the plan is approved. Now he wants money to put up the building. May the bank lend for that?
+N068 · Now think back to that private builder from a moment ago: suppose he has already bought his land with an approved plan, and now wants money to put up the building. May the bank lend for that?
 
 > 1 C: "Check: land already bought, plan approved · loan for the construction?" · H: 5 s
 
@@ -442,10 +525,12 @@ N104 · At most seventy-five per cent bank funding, with consolidated debt-to-eq
 
 > 1 G: "Recall 3: ≤ 75% bank funding · Consolidated D/E ≤ 3:1"
 
-N105 · Here is your question to carry into our next class: once a loan passes all of these RBI and statutory gates, how does a banker read the borrower's own accounts to see whether he can actually repay?
+> 1 M: centre "Exposure and Lending Limits" · "Large Exposure Framework: Tier 1 base never Tier 2 (trap); Large exposure ten percent Tier 1; Single twenty plus five group twenty-five; NBFC twenty group twenty-five gold seven-point-five" · "LTV and Capital: Minimum CET1 five-point-five Tier 1 seven; CRAR nine percent specified borrower removed; Home LTV ninety eighty seventy-five percent; Gold LTV eighty-five eighty seventy-five percent" · "Shares CME Section 19(2): Total CME forty direct equity twenty percent; Section 19(2) thirty percent lower cap; Shares sixty MF seventy-five debt eighty-five; Retail cap one crore IPO twenty-five lakh" · "Broker and Share Rules: Stockbroker guarantee fifty margin twenty-five cash; No partly paid or locked-in shares" · "Statutory Bans BR Act: Section 20(1)(a) bans own shares (trap); Section 20(1)(b) bans directors connected firms; Exemptions own FD G-Sec cash-backed guarantee; Section 20A debt waiver needs RBI approval" · "RBI Prohibitions and Acquisitions: No buy-back bullion raw land other FDs; Acquisition net worth five hundred crore; Three-year PAT bank funds seventy-five percent; Debt equity three to one CME twenty"
 
-> 1 C: "Next-class homework: 'Once a loan passes these gates, how does a banker read the borrower's own accounts to see whether he can repay?'"
+N105 · Here is your question to carry into our next class. The loan has passed all these gates. Now what may the bank ask for it? Who decides the interest rate, the bank alone, or RBI?
 
-N106 · We step off the evening train in Kolhapur with Sarang Pumps' clean file in hand, and next time we open its balance sheet line by line.
+> 1 C: "Next-class homework: 'Who decides the interest rate of a loan, the bank alone or RBI?'"
+
+N106 · We step off the evening train in Kolhapur with Sarang Pumps' clean file in hand. On Omkar's desk two letters are already waiting, and both are about interest.
 
 > 1 S: "Kolhapur station evening lights; end card"

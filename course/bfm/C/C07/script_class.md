@@ -201,6 +201,21 @@ N098a · These are RBI's outer ceilings. Inside them, the bank's own Board fixes
 N102c · A bank with stronger risk systems may set maturity-bucket limits using PV zero one, another name for BPV, and Value at Risk, which we unpack shortly, in place of this gap limit. In December twenty twenty-six, the gap limit came as a case with maturity buckets from overnight to a few months.
 > 1 N: "Stronger banks: tenor-wise PV01 + VaR in place of AGL · Dec 2026: AGL bucket case" [F9]
 
+N102d · So let us work one. Imran's bank expects these dollars. In the first month, thirty million come in and twenty-two million go out. In the second month, fifteen million come in and twenty-five million go out. What is the gap in each month?
+> 1 S: table "Month 1: in 30, out 22 · Month 2: in 15, out 25 · gap = in − out = ?" · H: 10 s
+
+N102e · Plus eight million in the first month, minus ten million in the second. A gap is simply what comes in less what goes out, in that bucket.
+> 1 C: "Month 1: +8 million · Month 2: −10 million"
+
+N102f · Now suppose the Board allows nine million for any one month. That is the Individual Gap Limit. Which month breaks it?
+> 1 C: "Individual limit: 9 million · which month?" · H: 5 s
+
+N102g · The second. Minus or plus does not matter there, because ten million is bigger than nine.
+> 1 C: "Month 2: 10 > 9, breach"
+
+N102h · The aggregate limit then looks at all the months together. How they are added up is written in the bank's own policy, so read the question for it. If it says add them ignoring the signs, eight and ten make eighteen million.
+> 1 C: "Add as the question tells you · ignoring signs: 8 + 10 = 18 million"
+
 N102a · The Board's figure is then shared out among the dealers. Imran gets an overnight share, and also a daylight limit for the working day.
 > 1 N: "The Board's figure is then"
 

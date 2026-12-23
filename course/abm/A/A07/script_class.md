@@ -1,6 +1,6 @@
 # A07 · "How Wide Is the Wobble: Standard Deviation, Variance, and Coefficient of Variation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.3 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.3 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A07_r1.md`), corrected by Claude; every sum checked · blind listening r1, r2: 7 / 7 / 9 / 7.5, fixed; r3: 9 / 9 / 9.5 / 9
 - Syllabus: A3.10. Facts with opened sources: `gemini_ABM_SCRIPT_A07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vedavati Bank, Kadapa: Prakash, Meenakshi, Arvind, Jyoti.
@@ -92,7 +92,7 @@ N020 · Square each raw number by pressing multiply and the number again. Square
 
 > 1 B: "Σx² = 196 + 324 + 484 + 676 + 900 = 2,580"
 
-N021 · Now compute n times mean times mean on your calculator: five times twenty-two equals one hundred ten, times twenty-two equals two thousand four hundred twenty. Subtract: two thousand five hundred eighty minus two thousand four hundred twenty equals one hundred sixty — exact match with our deviation table.
+N021 · Now compute n times mean times mean on your calculator: five times twenty-two equals one hundred ten, times twenty-two equals two thousand four hundred twenty. Subtract: two thousand five hundred eighty minus two thousand four hundred twenty equals one hundred sixty — matching our deviation table.
 
 > 1 G: "n·x̄² = 5 × 22 × 22 = 2,420 · SS = 2,580 − 2,420 = 160 ✓"
 
@@ -116,7 +116,7 @@ N026 · Your turn at the basic calculator. Five days of cheque-clearing delays a
 
 > 1 C: Learner Sum L1 "5 days: 6, 8, 10, 12, 14 → Find Mean, Population SD (σ), and Sample SD (s)" · H: 15 s
 
-N027 · Let us check your steps. Sum is six plus eight plus ten plus twelve plus fourteen equals fifty, divided by five gives a mean of ten. Gaps from ten are minus four, minus two, zero, plus two, plus four. Square each gap by multiplying by itself: four times four is sixteen, two times two is four, zero, four, sixteen. Total sum of squares is forty. Population variance is forty divided by five equals eight, square root of eight is two point eight three minutes. Sample variance is forty divided by four equals ten, square root of ten is three point one six minutes.
+N027 · Let us check your steps. The five values add up to fifty. Divide by five, and the mean is ten. The gaps from ten are four and two on each side, and one zero. Square them: sixteen and four, then zero, then four and sixteen. That is forty in total. Population variance is forty divided by five, which is eight, and its square root is two point eight three minutes. Sample variance is forty divided by four, which is ten, and its square root is three point one six minutes.
 
 > 1 G: "Mean = 10 · SS = 16+4+0+4+16 = 40 · σ = √(40÷5) = √8 = 2.83 · s = √(40÷4) = √10 = 3.16 ✓"
 
@@ -134,7 +134,7 @@ N030 · Almost nothing changes at all. Each class midpoint m stands in for every
 
 > 1 C: formula card "Grouped Population SD: σ = √[ Σ f·(m − x̄)² ÷ N ], where N = Σf"
 
-N031 · Let us work a clean four-row grouped table together. Lucknow groups ten branch loan turnaround times into four classes with midpoints ten, twenty, thirty, and forty hours, and frequencies two, three, three, and two. Find the population standard deviation.
+N031 · Let us work a four-row grouped table on the board. Lucknow groups ten branch loan turnaround times into four classes: midpoint ten with frequency two; twenty with three; thirty with three; and forty with two. Find the population standard deviation.
 
 > 1 C: Teacher Sum T2 table "Midpoint m: 10, 20, 30, 40 | Frequency f: 2, 3, 3, 2 · Find Population SD"
 
@@ -154,7 +154,7 @@ N035 · Step four: add the four weighted squares: four hundred fifty plus sevent
 
 > 1 G: "Σf·(m−25)² = 1,050 · σ² = 1,050 ÷ 10 = 105 · σ = √105 = 10.25 hours ✓"
 
-N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Do the same for the other three rows — squaring twenty, thirty, and forty and multiplying each by its frequency — and the column adds up to seven thousand three hundred.
+N036 · Let us verify one thousand fifty using the grouped shortcut: sum of f times m squared, minus N times mean squared. Take the first row: ten times ten is one hundred, times its frequency two is two hundred. Do the same for the other three rows — squaring twenty, thirty, and forty and multiplying each by its frequency — and all four rows add up to seven thousand three hundred.
 
 > 1 B: "Shortcut check: Σ(f·m²) = 200 + 1,200 + 2,700 + 3,200 = 7,300"
 
@@ -170,7 +170,7 @@ N039 · Your turn on a clean three-row grouped table on the board. Value ten has
 
 > 1 C: Learner Sum L2 table "x: 10, 20, 30 | f: 2, 6, 2 → Find Population SD (σ)" · H: 15 s
 
-N040 · Let us check row by row. Total frequency N is two plus six plus two equals ten. Mean is twenty plus one hundred twenty plus sixty equals two hundred, divided by ten equals twenty. Gaps from twenty are minus ten, zero, and plus ten. Square each gap by multiplying it by itself and multiply by frequency: row one, ten times ten is one hundred, times two is two hundred; row two, zero times zero is zero, times six is zero; row three, ten times ten is one hundred, times two is two hundred. Sum of weighted squares is four hundred. Divide four hundred by ten to get variance forty, and press square root on forty: population standard deviation is six point three two.
+N040 · Let us check row by row. Total frequency N is ten. The mean is two hundred divided by ten, which is twenty. The gaps from twenty are minus ten, zero, and plus ten. Now square each gap and multiply by its frequency. Row one: one hundred times two is two hundred. Row two is zero. Row three is two hundred again. The sum is four hundred. Divide by ten to get variance forty. Press square root, and the population standard deviation is six point three two.
 
 > 1 G: "N = 10 · Mean = 20 · Σf(x−20)² = 200 + 0 + 200 = 400 · σ = √(400÷10) = √40 = 6.32 ✓"
 
@@ -214,11 +214,47 @@ N049 · In one line: add a constant and spread stands still; multiply by k and S
 
 N050 · Your turn on the scaling rule. A loan-yield series X has a variance of seven. Every observation is transformed into Y equals five X minus four. Find the new variance and the new standard deviation on your basic calculator.
 
-> 1 C: Learner Sum L3 "Var(X) = 7 · Y = 5X − 4 → Find Var(Y) and SD(Y)" · H: 10 s
+> 1 C: Learner Sum L3 "Var(X) = 7 · Y = 5X − 4 → Find Var(Y) and SD(Y)" · H: 15 s
 
 N051 · Let us check. Drop the minus four completely because subtracting a constant never changes spread. Square the multiplier five: five times five equals twenty-five. Multiply twenty-five by seven: new variance is one hundred seventy-five. Press the square-root key on one hundred seventy-five: new standard deviation is thirteen point two three.
 
 > 1 G: "Var(Y) = (5 × 5) × 7 = 25 × 7 = 175 · SD(Y) = √175 = 13.23 ✓"
+
+N051a · One more spread sum comes up in the exam, and then we answer Kalpana. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+
+
+> 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
+
+N051b · So the rule is: variance inside, plus the square of the distance from the combined mean. Then the root. Try it. Two teams have ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
+
+
+> 1 C: "variance inside + distance² , then √" · "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 20 s
+
+N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
+
+
+> 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
+
+N051d · The slip is to answer three, because both teams have three. The teams are different from each other, so together the spread is bigger.
+
+
+> 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
+
+N051p · If the two groups are not equal in size, we weight each group by its count. Forty loans average ten lakh with a standard deviation of three, and sixty loans average fifteen lakh with a standard deviation of four. First find the combined mean: forty times ten is four hundred, sixty times fifteen is nine hundred, and their sum divided by one hundred is thirteen.
+
+> 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
+
+N051q · Now each group has two parts: its own variance, and the square of its distance from thirteen. Group one: the variance is nine. The distance is three, squared is nine. Together eighteen. Group two: the variance is sixteen. The distance is two, squared is four. Together twenty.
+
+> 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
+
+N051r · Forty times eighteen is seven hundred twenty. Sixty times twenty is one thousand two hundred. Together one thousand nine hundred twenty, divided by one hundred: nineteen point two. The square root is four point three eight.
+
+> 1 B: "Combined variance = (40 × 18 + 60 × 20) ÷ 100 = 19.2 · SD = √19.2 = 4.38"
+
+N051s · The two parts have names, and one paper asked them. The spread inside each group is the within-group variation. The distance between the group averages and the combined average is the between-group variation.
+
+> 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
 
 ## Part 4: Coefficient of Variation — Comparing Steadiness Across Different Averages
 
@@ -242,6 +278,10 @@ N056 · Remember what CV measures: it measures variation, or wobble. So a lower 
 
 > 1 G: "Lower CV = more consistent → Kanpur (10%) is steadier than Lucknow (15%) ✓"
 
+N056a · Some papers do not say per cent. They say coefficient of standard deviation. It is the same division, without the hundred. For Lucknow it is zero point one five.
+
+> 1 B: "Coefficient of SD = SD ÷ mean = 0.15 · CV = 0.15 × 100 = 15 %"
+
 N057 · Note one quick domain boundary on CV: because Mean sits in the denominator, Coefficient of Variation requires a strictly positive mean. If the mean is zero, dividing by zero is undefined, and if values cross from negative to positive around a near-zero mean, CV explodes and becomes meaningless.
 
 > 1 N: "CV requires Mean > 0 (undefined when Mean = 0)"
@@ -254,7 +294,7 @@ N059 · Let us work one together so you never fall into the dropped-hundred trap
 
 > 1 C: Teacher Sum T4 "SD = ₹12L · CV = 25% → Find Arithmetic Mean"
 
-N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent .
+N060 · Press twelve divided by twenty-five equals zero point four eight. Do not stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent.
 
 > 1 G: "Mean = (12 ÷ 25) × 100 = 0.48 × 100 = ₹48L · Check: (12 ÷ 48) × 100 = 25% ✓"
 
@@ -274,9 +314,17 @@ N064 · Let us check your calculator. Nine divided by fifteen equals zero point 
 
 > 1 G: "Mean = (9 ÷ 15) × 100 = 0.60 × 100 = ₹60L ✓"
 
+N064a · One more short sum that past papers put beside these: the standard error. It has its own class later. The sum is the standard deviation, divided by the square root of the number of values. Try it, and pause the video if you need to. The variance is one point zero six, and there are forty values. What are the standard deviation and the standard error?
+
+> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 15 s
+
+N064b · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the slip.
+
+> 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
+
 ## Case Study: Vedavati Bank, Kadapa
 
-N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Kadapa branch, Branch Manager Prakash gathers Credit Officer Meenakshi, Operations Officer Arvind, and Treasury Officer Jyoti for a five-question quarterly risk and consistency review.
+N065 · Now let us put every tool to work at another bank. At Vedavati Bank's Kadapa branch, Branch Manager Prakash sits down with his officers, Meenakshi, Arvind and Jyoti, for a five-question quarterly risk and consistency review.
 
 > 1 S: Vedavati Bank, Kadapa branch — Prakash, Meenakshi, Arvind, and Jyoti at the review table
 
@@ -300,7 +348,7 @@ N070 · Question three comes from Arvind's teller desk. Over four days, the tell
 
 > 1 C: Case Q3 "4 days: 10, 14, 18, 22 → Find Population SD (σ) and Sample SD (s)" · H: 15 s
 
-N071 · Add ten plus fourteen plus eighteen plus twenty-two equals sixty-four, divided by four gives a mean of sixteen. Gaps from sixteen are minus six, minus two, plus two, and plus six. Square each gap by multiplying it by itself: six times six is thirty-six, two times two is four, two times two is four, six times six is thirty-six. Sum of squares is eighty. Population variance is eighty divided by four equals twenty, square root of twenty is four point four seven. Sample variance is eighty divided by three equals twenty-six point six seven, square root is five point one six.
+N071 · The four values add up to sixty-four. Divide by four, and the mean is sixteen. The gaps from sixteen are six and two on each side. Square them: thirty-six and four, then four and thirty-six. That is eighty in total. Population variance is eighty divided by four, which is twenty, and its square root is four point four seven. Sample variance is eighty divided by three, which is twenty-six point six seven, and its square root is five point one six.
 
 > 1 G: "Mean = 16 · SS = 80 · σ = √(80÷4) = √20 = 4.47 · s = √(80÷3) = √26.67 = 5.16 ✓"
 
@@ -351,6 +399,8 @@ N087 · Before we close the Lucknow desk: four tools carried this lesson. Say al
 N088 · First, ungrouped variance and standard deviation — using N for a population and n minus one for a sample, squaring each gap by pressing multiply and the number again. Second, grouped table standard deviation weighting every squared gap by its frequency f. Third, zero spread for identical values plus the origin-and-scale rules. Fourth, Coefficient of Variation to compare relative consistency across different averages and back-solve missing means.
 
 > 1 M: reveal 4 nodes "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
+
+> 1 M: centre "Standard Deviation and CV" · "Ungrouped Variance SD: Population divides by N, sample n-1 (trap); Variance never negative, SD = square root; Shortcut: sum x² - n*mean²" · "Grouped Standard Deviation: Sum f*(m-mean)² divided by total N; Shortcut: sum f*m² - N*mean²" · "Shift Scale Combined: Identical values give zero spread; Adding constant leaves SD and variance unchanged; Multiply by k: SD*|k|, variance*k²; Combined variance adds within and between groups" · "CV and Standard Error: CV = (SD/Mean)*100, lower CV steadier (trap); Coefficient of SD = SD/Mean, needs Mean>0; Back-solve Mean = (SD/CV)*100; Standard Error = SD / sqrt(n)"
 
 N090 · One quick practice sum for your desk before we meet again: two equity funds both show an identical coefficient of variation of twenty-five per cent, but Fund One averages twelve per cent return while Fund Two averages sixteen per cent return. Work out the standard deviation of each fund on your basic calculator.
 

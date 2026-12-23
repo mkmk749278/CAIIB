@@ -1,6 +1,7 @@
 # ABM · Module D · Lesson D15 · Reporting a Fraud: Red Flags, Days and Provision
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D7.5 fraud: early warning, red flag, natural justice, reporting to police, RBI and DAKSH, provisions, after a fraud. Facts with opened sources: `gemini_ABM_SCRIPT_D15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chilika Bank, Gopalpur (private): Manjari, Ratna.
@@ -47,6 +48,10 @@ N017 · If all loans and guarantees to this customer together make three crore r
 N018 · Old books say fifty crore here. That was the rule before. Today it is three.
 
 > 1 C: "Old trap: ₹50 crore ✗ · now ₹3 crore"
+
+N018a · Whose three crore? What this one bank has given him. It may be alone, or three banks may lend together. Each bank looks at its own part.
+
+> 1 C: "₹3 crore: this bank's own exposure · sole, multiple or consortium"
 
 N021 · And a flag cannot wave for years. Within one hundred and eighty days the bank decides, fraud or no fraud. If it needs longer, it must explain that to a special committee of the Board.
 
@@ -98,9 +103,21 @@ N038 · Ten million is one crore. So it is six crore, and the C-B-I gets it.
 
 > 1 C: "60 million = ₹6 crore → CBI"
 
+N038a · In old papers you see other steps for the public sector banks. Three crore, twenty-five crore, fifty crore, and a joint director in Delhi. All gone. Only one line is left, six crore.
+
+> 1 C: "Old steps ₹3 / 25 / 50 crore, CBI Joint Director ✗ · Now one line: ₹6 crore"
+
 N039 · The second door is RBI. There is an online form, the Fraud Monitoring Return, FMR. It goes in for every fraud, even for five hundred rupees, within fourteen days from that date of classification.
 
 > 1 C: "FMR (Fraud Monitoring Return): every amount · within 14 days of classification"
+
+N039c · Old papers say twenty-one days, and they count from the day the fraud was found. Both are gone. It is fourteen, and it runs from the day the bank has decided, yes, this is fraud.
+
+> 1 C: "Old: 21 days from detection ✗ · Now: 14 days from classification"
+
+N039d · In the bank one senior person answers for all this reporting. He must be at least a general manager.
+
+> 1 C: "Responsible for fraud reporting: General Manager or above"
 
 N039b · All these forms together make one big list, the Central Fraud Registry. Before you give somebody a loan, look for his name there.
 
@@ -113,6 +130,34 @@ N041 · Older teachers tell you about a flash report and a monthly certificate. 
 N043 · Now another kind. A customer calls, somebody has paid with my card. That is a payment fraud, and it has its own quick road, a system called DAKSH. Seven days, and every amount. Even if somebody only tried and failed.
 
 > 1 C: "Payment fraud: DAKSH, within 7 calendar days · any amount · attempted ones too"
+
+N043c · DAKSH is quite young. It took this job on the first of January twenty twenty-three. Before that it was a portal called EDSP.
+
+> 1 C: "Payment frauds: EDSP → DAKSH from 1 Jan 2023"
+
+N043a · Such cases also have a list of their own, the Central Payments Fraud Information Registry, CPFIR. The card fraud goes there. The rice mill goes into the other one.
+
+> 1 C: "CPFIR: payment frauds · CFR: frauds reported in the FMR"
+
+N043d · One card case can end up in both. If it turns out that the bank itself was cheated, it goes into the FMR too.
+
+> 1 C: "Payment fraud later found to be a fraud on the bank → also FMR → Central Fraud Registry"
+
+N043e · Now a trick. Somebody brings false papers for a loan of one and a half crore. The bank notices it in time, and no money goes out. Must RBI be told?
+
+> 1 C: "Attempted loan fraud, ₹1.5 crore, stopped in time. Report to RBI?" · H: 5 s
+
+N043f · No. Since fifteenth November twenty twelve, such a failed attempt is not reported to RBI. From one crore rupees it goes to the Audit Committee of the bank's own Board. There they read how he tried, and what stopped him. Some old answers say yes. They are wrong.
+
+> 1 C: "Attempted fraud ≥ ₹1 crore: Audit Committee of the Board, not RBI (circular of 15 Nov 2012) · attempted PAYMENT fraud: DAKSH, any amount"
+
+N043g · And the frauds that did happen? The seniors bring a regular review of them to the Board or its Audit Committee. Why all this trouble? Because people trust us with their money, and that trust needs the highest ethical standards.
+
+> 1 C: "Periodic fraud review → Board / ACB · purpose: public trust, highest ethical standards"
+
+N043b · And if somebody comes with a real gun, and not with a computer? A robbery or a theft goes to RBI within seven days too, even if they ran away with nothing. And after every quarter there is a list of all of them, within fifteen days.
+
+> 1 C: "Robbery, theft, dacoity, burglary (attempts too): RBI in 7 days · quarterly return in 15 days"
 
 N040 · So, two forms. A loan fraud goes into the FMR, in how many days? And the card fraud into DAKSH, in how many?
 
@@ -136,7 +181,15 @@ N059 · And if you were late with the report? Then the whole amount, at once.
 
 > 1 C: "Reported late: 100 % at once"
 
-N060 · A sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
+N059a · And RBI may also fine the bank for being late. That power is in the Banking Regulation Act, Section forty-seven A.
+
+> 1 C: "Late or missing report: RBI's penalty power, BR Act s. 47A"
+
+N059b · And when may the bank close the file? When the court or the police have finished, and the staff question is finished too. For small cases there is a short cut, only for the reports. A case of up to one crore can be closed there early, if the staff side is done and the police or the court case has taken more than three years.
+
+> 1 C: "Closing for statistics: up to ₹1 crore · staff side complete · more than 3 years with police or court"
+
+N060 · Now back to spreading the loss — a quick sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
 
 > 1 C: "₹16 crore · found in Q3 · 4 equal quarters · One part?" · H: 7 s
 
@@ -185,6 +238,14 @@ N072 · But suppose the mill goes through the insolvency court and gets new, hon
 N051 · Who watches all this from above? The special committee of the Board for frauds. At least three members of the Board. And the chair is never the Managing Director, but an independent or a non-executive director.
 
 > 1 C: "SCBMF: at least 3 Board members (1 whole-time + at least 2 independent / non-executive) · headed by an independent / non-executive director"
+
+N051a · Its short name in the exam is SCBMF. One of the three is a whole-time director, and at least two come from outside the daily business.
+
+> 1 C: "SCBMF: at least 3 = 1 whole-time + 2 independent / non-executive · chair not the MD"
+
+N051b · What does it do? It asks why the fraud was possible, and what must change. And the Board looks at the whole fraud policy again, at least once in three years.
+
+> 1 C: "SCBMF: root cause, better controls · Fraud policy: Board review at least once in 3 years"
 
 ## Gopalpur, Chilika Bank
 
@@ -241,6 +302,10 @@ N086 · Four clocks, and you give me the thing that belongs to each. Seven. Four
 N086b · Seven for the red flag on CRILC, and for a payment fraud on DAKSH. Fourteen for the FMR. Twenty-one for the customer's answer. One hundred and eighty for the decision.
 
 > 1 C: "7: CRILC, DAKSH · 14: FMR · 21: reply · 180: decision"
+
+N086c · Now see the road from above. First a smell, then a flag. A letter, and then the order. There the road splits, left to the police and right to RBI. And at the far end stand the bill, the staff, and the five years.
+
+> 1 M: road "Sign 30 days → Flag 7 / 180 days → Notice 21 days → Order" · left "Police: ₹1 lakh+ · PSB CBI from ₹6 cr · private SFIO from ₹1 cr" · right "RBI: FMR 14 · DAKSH 7" · end "Provision 4 quarters · staff, ABBFF ₹3 cr · 5 years no credit"
 
 N087 · The young officer who wrote rice is sitting outside Sunanda's door. He says, I made a mistake, I did not steal. Is there a difference? And who decides that?
 

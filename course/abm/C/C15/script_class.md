@@ -1,6 +1,6 @@
 # C15 · "Seven Years Ahead: Term Loans, Deferred Payment Guarantees, and Loan Appraisal vs. Project Appraisal" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C4.1, C4.2, C4.3 (term loans, deferred payment guarantees, appraisal). Facts with opened sources: `gemini_ABM_SCRIPT_C15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Vashishti Commercial Bank, Chiplun: Shrikant, Roshni; Lote Auto Parts, Greenleaf Paper Mills.
@@ -116,6 +116,21 @@ N026 · Alongside repayment, the bank takes a margin—the promoter's own contri
 
 > 1 C: "Margin (promoter's contribution) · Primary security (hypothecation of machinery; mortgage of land and building) · Reference Card: RBI Project Finance Directions 2025 Para 13(c) — total tenor including moratorium ≤ 85% of project's economic life."
 
+N026a · When must the promoter bring that money? Banks accept three ways. All of it before the bank gives a rupee. Or about half first, and the rest in stages. Or side by side with the loan, in the same proportion from the first day.
+
+
+> 1 S: three timelines "all first" "40–50 % first, rest in stages" "side by side with the loan" 
+
+N026b · So if an exam question asks which timing banks allow, and one option says any of these, pick that option.
+
+
+> 1 C: "Promoter's money: any of the three methods"
+
+N026c · Remember too that a term or project loan is not restricted to companies alone. A proprietor, a partnership, a trust, any business entity can, if the project itself is sound.
+
+
+> 1 C: "Project loan: any business entity, if the project is viable"
+
 N027 · Finally, Vaishali reminds Omkar about the bank's own balance sheet: when a bank funds a four-year term loan using one-year customer deposits, it faces Asset-Liability Mismatch, ALM for short, so long-term pricing and liquidity must be managed carefully.
 
 > 1 C: "Bank-side risk: Asset-Liability Mismatch (ALM) & interest-rate risk"
@@ -148,7 +163,7 @@ N033 · Omkar looks relieved and says that since no cash leaves today, he can cl
 
 N034 · Vaishali stops his hand. Why must a bank appraise a Deferred Payment Guarantee as carefully as a Term Loan?
 
-> 1 G: "Reason first: 'Why appraise a DPG like a Term Loan?'" · H: 5 s
+> 1 G: "Reason first: 'Why appraise a DPG like a Term Loan?'" · H: 7 s
 
 N035 · Both pay for fixed assets over several years. And a guarantee has no conditions. When the supplier claims, RBI wants the bank to pay at once, without argument. If the buyer misses even one instalment, the bank pays.
 
@@ -256,7 +271,19 @@ N060 · The fourth is financial viability. What will the whole project cost, and
 
 > 1 C: "Pillar 4 — Financial & Economic Viability: Cost of Project, Means of Finance, DER, DSCR, NPV, IRR (taught in C16)"
 
-N061 · Notice how examiners test those four pillars: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
+N060a · Two numbers bankers like to see: a debt-to-equity ratio not above two to one, and a DSCR around one and a half. For big infrastructure they accept more debt, often three to one. This is banking habit, not an RBI rule.
+
+> 1 C: "Usual comfort: debt–equity ≤ 2 : 1 (infrastructure up to 3 : 1) · DSCR about 1.5 · bank practice, not an RBI limit"
+
+N060b · On the financial viability side, a factory's numbers can also get a boost from the Government's Production Linked Incentive scheme, PLI for short. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
+
+> 1 C: "PLI = Production Linked Incentive: % of incremental sales, chosen sectors · (HR: Performance Linked Incentive)"
+
+N060s · The numbers of PLI are asked too. It is for fourteen sectors of manufacturing, and the Government has set aside about one point nine seven lakh crore rupees.
+
+> 1 C: "PLI: 14 sectors · about ₹1.97 lakh crore · reward on extra sales over a base year"
+
+N061 · Keeping those four pillars straight, notice one exam trap on where tools sit: break even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"
 
@@ -363,6 +390,8 @@ N085 · Third: what is the main difference between a Term Loan and a Deferred Pa
 N086 · Outlay of funds on day one—and the bank's DPG liability reduces progressively with every instalment paid on schedule.
 
 > 1 G: "Recall 3: Outlay of funds · Liability reduces with each paid instalment"
+
+> 1 M: centre "Term Loans and DPG" · "Term Loan Repayment: Repaid from future cash accruals, not asset; Cash accruals = PAT plus depreciation (trap); Moratorium pauses principal, never pauses interest (trap); Repayment: equal principal, EMI, step-up, ballooning" · "Margin, Security, ALM: Promoter margin: upfront, staged, or proportionate; Security: hypothecation of machines, mortgage land; Any sound business entity can borrow; Short deposits funding long loans creates ALM" · "Deferred Payment Guarantee: Backs multi-year instalments for capital machinery; Differs from term loan in day-one outlay; Appraise like term loan, full cash default; Liability shrinks as each instalment is paid" · "Term vs Project Appraisal: Term Loan Appraisal: existing firm, one asset; Project Finance: 51% plus from project cash; Four pillars: technical, market, managerial, financial; Break-even and sensitivity sit in market/financial" · "Benchmarks and PLI Scheme: Typical debt-to-equity 2:1, infrastructure often 3:1; Typical DSCR around 1.5, banking habit; PLI: 14 sectors, Rs 1.97 lakh crore"
 
 N087 · Carry this question into our next class: Sarang Pumps' winding machine promises extra cash for four years. How does an officer test, on a basic calculator, whether that cash covers the bank every single year?
 

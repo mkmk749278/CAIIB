@@ -1,6 +1,6 @@
 # A01 · "What Statistics Is For, and Where It Misleads" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8.5/8 and 8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A01_r1.md`), form changed and corrected by Claude. Class intervals, width and class mark moved to A02, which teaches them in full.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8.5/8 and 8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A01_r1.md`), form changed and corrected by Claude. Class intervals, width and class mark moved to A02, which teaches them in full.
 - Syllabus: A1.1 to A1.4. Facts with opened sources: `gemini_ABM_SCRIPT_A01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow branch (illustrative): Alka, Dheeraj, Farooq.
@@ -15,11 +15,11 @@ N001 · Welcome to Advanced Bank Management, ABM for short. This is our first cl
 
 > 1 N: "Title card — 'ABM · Module A · Lesson A01: What statistics is for, and where it misleads' | Subtitle: 'Four modules · Plain 12-digit calculator · Starting from zero'"
 
-N002 · The ABM paper has four modules. Module A is Statistics, Module B is Human Resource Management, Module C is Credit Management, and Module D is Compliance and Corporate Governance. In recent exams, Credit Management and Human Resource Management have carried the largest shares of recalled questions, Statistics sits right beside them with steady numerical caselets, and Compliance rounds out the paper. In Module A, a calm method earns the marks.
+N002 · The ABM paper has four modules: Statistics in Module A and Human Resource Management in Module B, followed by Credit Management in Module C and Compliance and Corporate Governance in Module D. Credit Management and Human Resource Management carry the largest shares of recent recalled questions. Statistics sits right beside them with steady numerical caselets, and Compliance rounds out the paper. In Module A, a calm method earns the marks.
 
 > 1 N: "4-row table — ABM Paper Map | Module A: Statistics (heavy numerical caselets) | Module B: Human Resource Management | Module C: Credit Management | Module D: Compliance & Corporate Governance"
 
-N003 · Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve in this course uses only the plain twelve-digit exam calculator — plus, minus, multiply, divide, per cent, and square root. No brackets, no square key. Whenever we pick up the calculator, I will call out every key in the exact order you press it, one step to a line.
+N003 · Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve uses only the six basic keys on the plain twelve-digit exam calculator — such as plus, divide, and square root — with no brackets and no square key. Whenever we pick up the calculator, I will call out every key in order, one step to a line.
 
 > 1 N: "Calculator card — Basic 12-digit calculator keys highlighted: + − × ÷ % √ | No brackets · No x² key"
 
@@ -37,7 +37,11 @@ N006 · Look at the four practical functions statistics performs for Alka that m
 
 > 1 N: "4-bullet card — Four Functions of Statistics (A1.2) | 1. Simplifies raw mass into one readable table | 2. Permits comparison across time or branches | 3. Tests relationships and forecasts trends | 4. Guides policy under uncertainty (Descriptive vs Inferential)"
 
-N007 · That fourth job splits statistics into two halves you will meet throughout Module A. When you organise and summarise the data already on your desk — through tables, charts, or averages — you are doing descriptive statistics. When you inspect fifty loan files out of five thousand and use them to judge the health of the whole branch book, you are doing inferential statistics.
+N006a · One quick note on the word itself, because exams use it in two ways. Statistics can mean the figures themselves, like the deposit statistics of a bank. And it can mean the method: collect, arrange, present, analyse, and then draw a conclusion. Both meanings show up in exam questions, so keep both in mind.
+
+> 1 C: "Statistics (plural) = the figures · Statistics (singular) = the method: collect → organise → present → analyse → interpret · always about a group"
+
+N007 · Now come back to Alka's fourth job: guiding branch policy under uncertainty. That job splits statistics into two halves you will meet throughout Module A. When you organise and summarise the data already on your desk — through tables, charts, or averages — you are doing descriptive statistics. When you inspect fifty loan files out of five thousand and use them to judge the health of the whole branch book, you are doing inferential statistics.
 
 > 1 N: "Split card — Descriptive vs Inferential Statistics | Descriptive: summarises the data you have (tables, averages, charts) | Inferential: uses a sample to draw careful conclusions about the whole population"
 
@@ -57,7 +61,7 @@ N010 · Now Alka turns the page over and shows the five actual accounts. Four or
 
 > 1 N: "Table — 5 New Savings Accounts (Gomti Bank, Lucknow) | Acct 1: ₹20,000 | Acct 2: ₹25,000 | Acct 3: ₹22,000 | Acct 4: ₹28,000 | Acct 5 (Temple Trust): ₹9,05,000 | Mean = ₹2,00,000"
 
-N011 · Check the arithmetic on your basic calculator. Key in twenty thousand, plus twenty-five thousand, plus twenty-two thousand, plus twenty-eight thousand, plus nine lakh five thousand, press equals — you see ten lakh. Now press divide, five, equals — you get two lakh rupees. Farooq's arithmetic was completely right, yet the average told a misleading story because one extreme figure pulled the entire mean upward.
+N011 · Check the arithmetic on your basic calculator. Key in twenty thousand plus twenty-five thousand plus twenty-two thousand plus twenty-eight thousand plus nine lakh five thousand and press equals — you see ten lakh. Now press divide five equals — you get two lakh rupees. Farooq's arithmetic was completely right, yet the average told a misleading story because one extreme figure pulled the entire mean upward.
 
 > 1 N: "Calculator tape — Mean of 5 accounts | 20000 + 25000 + 22000 + 28000 + 905000 = 1000000 | ÷ 5 = 200000"
 
@@ -67,7 +71,7 @@ N012 · In statistics, that extreme value sitting far away from the rest of the 
 
 ### Trap Two — The percentage without its base
 
-N013 · Now Dheeraj reads the second headline. Our gold-loan sanctions jumped one hundred per cent this week! If you heard that in a regional review meeting, what would you assume?
+N013 · Now Dheeraj reads the second headline. Our gold-loan sanctions jumped one hundred per cent this week. If you heard that in a regional review meeting, what would you assume?
 
 > 1 N: "Headline card — Dheeraj's report: 'Gold-loan sanctions jumped 100% this week!' | Question: Should the branch hire an extra gold appraiser?" · H: 6 s
 
@@ -77,7 +81,7 @@ N014 · Alka asks one quiet question: one hundred per cent of what? Dheeraj flip
 
 ### Trap Three — A sample of the wrong people
 
-N015 · Here is the third headline. Farooq stood near the cash counter between ten and eleven in the morning, asked thirty walk-in customers whether they wanted mobile banking, and twenty-four said no. Eighty per cent against mobile banking! Should Alka cancel the digital helpdesk?
+N015 · Here is the third headline. Farooq stood near the cash counter between ten and eleven in the morning, asked thirty walk-in customers whether they wanted mobile banking, and twenty-four said no. Eighty per cent against mobile banking. Should Alka cancel the digital helpdesk?
 
 > 1 N: "Headline card — Farooq's survey: '80% of 30 customers do not want mobile banking' | Surveyed: walk-ins between 10 AM and 11 AM" · H: 6 s
 
@@ -133,17 +137,22 @@ N027 · Second pair: primary and secondary data. When Dheeraj and his field offi
 
 > 1 N: "Split card — Primary vs Secondary Data | Primary: collected fresh at first hand (field officers interviewing 40 borrowers) | Secondary: already collected & published by others (RBI bulletin, Census)"
 
-N028 · Third pair, which past papers have asked directly: attribute versus variate. A non-numerical characteristic that varies from individual to individual — such as a customer's occupation, gender, loan category, or district — is called an attribute. When a characteristic is expressed as a number — such as account balance, age, or number of visits — it is called a variate, or quantitative variable.
+N028 · Third pair, which past papers have asked directly: attribute versus variate. A non-numerical characteristic that varies from individual to individual — such as a customer's occupation, gender, or district — is called an attribute. When a characteristic is expressed as a number — such as account balance, age, or number of visits — it is called a variate or quantitative variable.
 
 > 1 N: "Split card — Attribute (Qualitative) vs Variate (Quantitative) | Attribute: non-numerical trait that varies across individuals (occupation, gender, district, NPA status) | Variate: numerical variable"
 
-N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values: the number of customers entering Gomti Bank today, the number of cheques bounced this month, or the number of doctors among one hundred students. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval: percentage of marks, income, expenditure, time taken to finish a test, height, or weight.
+N028a · One exam tip here, some old papers dropped the word non numerical and simply asked what we call a characteristic that varies from person to person. If the word variable is not among the options, choose attribute.
+
+
+> 1 C: "Varies from person to person = ? · no 'variable' in the options → attribute"
+
+N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole number jumps with gaps between values, like the number of customers entering Gomti Bank today, cheques bounced this month, or how many students in a group of one hundred become doctors. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval — such as percentage of marks, income, or time taken to finish a test.
 
 > 1 N: "Split card — Discrete vs Continuous Variates | Discrete (counted in whole jumps): daily branch visitors, bounced cheques, doctors among 100 students | Continuous (measured; takes any decimal/fraction in a range): income, expenditure, % marks, time, height, weight"
 
 N030 · Now four items for you: customers visiting the branch, time taken to clear a cheque, percentage of marks, and a borrower's district. Which is discrete, which are continuous, and which is an attribute?
 
-> 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 8 s
+> 1 N: "Quick sort check — Classify each: (1) Customers visiting branch (2) Time to clear a cheque (3) Percentage of marks (4) Borrower's district" · H: 12 s
 
 N031 · Check your list. Customers visiting the branch is discrete — you count whole people. Time taken to clear a cheque and percentage of marks are both continuous — they can take decimals and fractions inside a range. And a borrower's district is an attribute. It is a quality, not a measured number.
 
@@ -182,3 +191,6 @@ N038 · Secondary data. Somebody else had already collected and published it.
 N039 · So you know what statistics is for, three ways a true figure can fool you, and the words the paper uses. Next class, Alka opens a drawer of loan files, and we turn that pile into one clean table.
 
 > 1 N: "Bridge card — Next Class: A02 | 40 raw loan files on Alka's desk → One clean frequency table, cumulative frequencies, and charts"
+
+> 1 M: centre "Statistics and Data" · "What Statistics Does: Latin status means state facts; Collect, organise, present, analyse, interpret; Descriptive summarises observed sample data; Inferential predicts the whole population" · "Three Data Traps: Outlier pulls average off centre; Percentage without base misleads (trap); Convenience sample hides quiet customers" · "Four Limitations: Studies aggregates, never one case; Needs numbers, misses pure feelings; True on average, not always; Never self-explanatory, easily misused" · "Population vs Sample: Population = whole group, gives Parameter; Sample = part, gives Statistic (trap); P for Population and Parameter; S for Sample and Statistic" · "Data Sources: Primary = collected fresh first-hand; Secondary = already collected and published" · "Attribute vs Variate: Attribute = non-numeric quality or label; Discrete variate = counted whole numbers; Continuous variate = measured any fraction"
+

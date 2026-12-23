@@ -1,6 +1,6 @@
 # D01 · "Who Says Not Yet: Compliance Policy, Programme, and Scope" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D1.1 to D1.4 compliance function: policy, programme, scope. Facts with opened sources: `gemini_ABM_SCRIPT_D01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Sileru Commercial Bank, Warangal: Raghuvir, Naveed, Sumathi.
@@ -48,6 +48,10 @@ N010 · And rule here means more than the law. The bank's industry bodies have r
 
 > 1 C: "Laws · regulations · standards of industry bodies · codes of conduct"
 
+N010a · So what is compliance itself? The bank knows its rules, follows them, and can show that it did.
+
+> 1 C: "Compliance = know the rule, follow it, be able to prove it"
+
 N011 · One short form from old papers belongs here, GRC. It stands for Governance, Risk and Compliance.
 
 > 1 C: "GRC = Governance, Risk and Compliance"
@@ -64,7 +68,7 @@ N014 · Books call these the three lines of defence. First the business. Second,
 
 > 1 C: "1 Business · 2 Compliance, risk management · 3 Internal audit · Compliance staff: no audit duty"
 
-N016 · Tenzin has a cousin in a Small Finance Bank. So these RBI Directions are for him too, he says.
+N016 · That separation rule comes from RBI's Compliance Directions, and Tenzin asks if they also cover his cousin in a Small Finance Bank.
 
 > 1 C: "Cousin in a Small Finance Bank"
 
@@ -76,7 +80,7 @@ N018 · Three kinds of banks are outside it: Small Finance Banks, Payments Banks
 
 > 1 C: "Not covered here: Small Finance Banks · Payments Banks · Local Area Banks"
 
-N019 · A bank is short of people. It asks an officer of the compliance department to inspect two branches this month. Is that all right?
+N019 · Now a small case. A bank is short of people. It asks an officer of the compliance department to inspect two branches this month. Is that all right?
 
 > 1 C: "Compliance officer does branch audit for a month?" · H: 6 s
 
@@ -118,6 +122,10 @@ N028 · Three years is something else. Once in three years, somebody from outsid
 
 > 1 C: "Policy review: every year · outside check of compliance quality: at least once in 3 years"
 
+N028a · This check has a long name in RBI's rules, and past papers use the short one. Quality Assurance and Improvement Programme, QAIP.
+
+> 1 C: "QAIP = Quality Assurance and Improvement Programme · outside review at least once in 3 years"
+
 N031 · What else is in the blue file? First, whom it is for. Everybody. Compliance is not the job of one department, it is a habit of the whole bank.
 
 > 1 C: "For everybody, not one department"
@@ -134,6 +142,10 @@ N034 · And their rights. They may see any paper that they need. And they may te
 
 > 1 C: "Rights: see any record needed · speak directly to the Board or the ACB"
 
+N034a · They may also start an investigation of their own. And if they need somebody from outside for it, the Chief Compliance Officer decides that alone.
+
+> 1 C: "Rights: see any record · investigate · outside expert if the CCO wants one · report straight to the Board"
+
 N035 · A quick look back at the blue file. Who writes it? And how often must the Board look at it again?
 
 > 1 C: "Who writes the policy? · Board's review: how often?" · H: 8 s
@@ -141,6 +153,10 @@ N035 · A quick look back at the blue file. Who writes it? And how often must th
 N036 · The senior management writes it. The Board reviews it at least once a year.
 
 > 1 C: "Senior management · at least once a year"
+
+N036a · That blue file also has one rule for any overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when, and the answer was within five days after the month ends.
+
+> 1 C: "Branch abroad: host + home rules, the stricter wins · policy review yearly · testing quarterly · certificate within 5 days of month-end (recalled answer)"
 
 ## One paper from the regional office
 
@@ -168,7 +184,15 @@ N046 · Then a clerk in a branch calls. He wants to know if the rules allow some
 
 > 1 C: "Compliance answers the staff's questions on rules"
 
-N047 · So the operating manual of every desk must have a chapter on compliance. If it has none, the bank writes a separate compliance manual for that work, and the Chief Compliance Officer approves it.
+N046a · And what if RBI writes a new rule tonight? Compliance must see that it reaches every desk quickly, and the manuals are changed.
+
+> 1 C: "New RBI rule → sent on promptly → manuals updated"
+
+N046b · It also sends round something less pleasant. From time to time, a list of what went wrong in other branches, and how to stop it from happening here.
+
+> 1 C: "Compliance failures: circulated among staff, with preventive steps"
+
+N047 · And for every desk, the operating manual must have a chapter on compliance. If it has none, the bank writes a separate compliance manual for that work, and the Chief Compliance Officer approves it.
 
 > 1 C: "No compliance chapter in the manual → separate function-wise manual, approved by the CCO"
 
@@ -183,6 +207,39 @@ N049 · The list has two names in the exam. Monitorable Action Plan, MAP. Or Ris
 N050 · Every point on it must be finished in the time RBI has given, and well before the next inspection cycle begins. An inspector who finds the same hole two times is not a happy inspector.
 
 > 1 C: "Finish in the time given, and well before the next supervisory cycle"
+
+N050a · Two reports leave this room. A short one may go to the Managing Director every month, about the compliance risk. And once a year, a big review.
+
+> 1 C: "Monthly: short report to MD / senior management · Yearly: the annual review"
+
+N050b · What is in the big one? The failures of the year, and what they cost. The new rules of the year, and what the bank did about them. Whether compliance is still independent. And the plan for next year.
+
+> 1 C: "Annual review: failures and losses · new rules and steps · independence · procedures · fair practices · plan for next year"
+
+N050c · The Board does not wait for the big one only. It, or its Audit Committee, looks at the compliance work every quarter, and the Chief Compliance Officer sits in that meeting.
+
+
+> 1 C: "Policy: at least once a year · compliance work: every quarter, by the Board or ACB" [CF26 para 9]
+
+N050d · In some banks all of this still lives in fifty Excel sheets. RBI wants one system for the whole bank, where every rule has an owner, a delay needs somebody's approval, and the senior management sees everything on one screen, a dashboard.
+
+
+> 1 S: many small sheets fly into one screen "Compliance dashboard" [CF26 para 74]
+
+N050e · And the public also gets to know. If a regulator has punished the bank, it must write that in its annual report, with the steps it took afterwards.
+
+
+> 1 C: "Penalties and corrective steps: disclosed in the annual report" [CF26 para 43]
+
+N050f · So keep two clocks apart. The compliance policy, how often? And the compliance work, how often?
+
+
+> 1 C: "Policy: ? · Compliance work: ?" · H: 8 s
+
+N050g · The policy once a year at least. The work, every quarter.
+
+
+> 1 C: "Policy: yearly · work: every quarter"
 
 N051 · Another region wants to start a new home loan. It writes in its note: compliance will clear it before the launch, and we will watch it closely for three months. What must change?
 
@@ -221,6 +278,18 @@ N062 · Yes. The insurance regulator, IRDAI, and SEBI for the share market. If t
 N063 · Also codes that the bank has signed of its own free will. And its own internal rules. If you promise a customer something, you keep it, law or no law.
 
 > 1 C: "Voluntary codes and the bank's own rules: inside the scope"
+
+N063a · So there are four kinds, and a question may ask you to sort them. The law of the land, that is statutory compliance. The rules of RBI, SEBI or IRDAI, that is regulatory. A code you signed freely, voluntary. And your own policies, internal.
+
+> 1 C: "Statutory (Acts) · Regulatory (RBI, SEBI, IRDAI) · Voluntary (codes) · Internal (own policies)"
+
+N063b · Try it. The bank has joined a code on fair treatment of small borrowers, and no law forced it to. Which kind?
+
+> 1 C: "A code joined freely → which kind?" · H: 6 s
+
+N063c · Voluntary. But once you have signed, you must keep it.
+
+> 1 C: "Voluntary to join, binding once joined"
 
 N065 · And one thing that people like to hide. Suppose IRDAI is not happy with the bank and says so. Then the compliance function must tell RBI about it.
 
@@ -272,15 +341,27 @@ N080 · They must be finished in the time RBI gave, and well before the next cyc
 
 > 1 C: "In the given time, well before the next cycle"
 
+N080a · Now one in the exam's own style. Which of these is not the work of the compliance department? Reading a new circular before it goes out. Watching a new product for six months. Or doing the internal audit of a branch?
+
+> 1 C: "NOT compliance work? 1. Vet circulars · 2. Watch new products · 3. Internal audit of a branch" · H: 6 s
+
+N080b · The third. That is Zubin's bag, not Sunanda's.
+
+> 1 C: "3 → internal audit stays separate"
+
 ## From memory
 
 N081 · Put the pen down and answer from memory. Which three kinds of banks are outside these Directions? How long is a new product watched closely? And how often does an outsider check the quality of the compliance work?
 
-> 1 C: "1. Three kinds of banks outside? · 2. New product watched for? · 3. Outside check: how often?" · H: 14 s
+> 1 C: "1. Three kinds of banks outside? · 2. New product watched for? · 3. Outside check: how often?" · H: 18 s
 
 N082 · Small Finance Banks, Payments Banks and Local Area Banks. The first six months. At least once in three years.
 
 > 1 C: "SFB, Payments Bank, LAB · 6 months · once in 3 years"
+
+N082a · And now the whole class on one page. In the middle, compliance. Five roads go out of it. Why, the three dangers. The policy. The new product. The group and the other regulators. And RBI's list of repairs. If you can say two things on each road, you have it.
+
+> 1 M: centre "Compliance" · "Why: penalty, loss, name" · "Policy: Board, yearly" · "New product: clear first, 6 months" · "Group: subsidiaries a must" · "RBI's list: MAP / RMP in time"
 
 N083 · One small job for you. Write two lines: what the Board does with the policy, and what the senior management does. Then ask yourself who runs it every day. And can the Managing Director transfer that person next month?
 

@@ -200,6 +200,30 @@ N052b · Keep the sequence for those blocks clean: deduct the haircut first to g
 N053 · Over-the-counter repos must be reported within fifteen minutes, and borrowings via Government-security repos are exempt from CRR and SLR.
 > 1 N: "≤ 15 min: CROMS / F-TRAC · G-sec repo CRR/SLR exempt" [F26]
 
+N053a · That relief is only for Government securities. If the bank borrows by a repo in corporate bonds, the money counts as a liability for CRR and SLR.
+> 1 C: trap card "Repo in G-secs: no CRR / SLR · repo in corporate bonds: counts" [CRR-SLR Directions 2025]
+
+N053b · Now the case block that came again and again in December twenty twenty-six. Deccan Bank gives Government bonds with a face value of ten crore. The clean price is ninety-nine rupees. The coupon is seven point two percent, and the last coupon was fifty days ago. Haircut two percent, repo rate six percent, ten days.
+> 1 S: Given box "Face ₹10 cr · clean 99 · coupon 7.2 % · 50 days since coupon · haircut 2 % · repo 6 % · 10 days"
+
+N053c · Step one, the true price. The bond has earned interest for fifty days, and it goes with the bond. For Government bonds we count a year of three hundred and sixty days here. What is the price with that interest, the dirty price?
+> 1 C: "Dirty price = clean price + accrued interest = ?" · H: 12 s
+
+N053d · Seven point two times fifty, divided by three hundred and sixty, is one rupee. Ninety-nine plus one, one hundred. So the bonds are worth exactly ten crore.
+> 1 B: calculator "7.2 × 50 ÷ 360 = 1.00 · 99 + 1 = 100 · value ₹10 crore"
+
+N053e · Step two, the cash today. Take off the haircut of two percent, and Deccan Bank gets nine crore eighty lakh.
+> 1 B: "₹10 cr less 2 % = ₹9.80 cr"
+
+N053f · Step three, the interest. Now the year has three hundred and sixty-five days, because this is money market interest. How much must the bank pay back after ten days?
+> 1 C: "9.80 crore × 6 % × 10 ÷ 365 = ?" · H: 14 s
+
+N053g · Interest of one lakh sixty-one thousand and ninety-six rupees. So it pays back nine crore eighty-one lakh sixty-one thousand and ninety-six.
+> 1 B: calculator "98,000,000 × 0.06 × 10 ÷ 365 = 1,61,096" · 2 C: "Second leg ₹9,81,61,096"
+
+N053h · Two different years in one sum, that is the trap. Three hundred and sixty for the bond's own interest, three hundred and sixty-five for the repo.
+> 1 C: trap "Bond interest: 360 · repo interest: 365"
+
 N054 · Now meet TREPS: the Triparty Repo Dealing System. Here a third party manages collateral between borrower and lender.
 > 1 C: names-first card "TREPS = Triparty Repo Dealing System" [F27]
 
