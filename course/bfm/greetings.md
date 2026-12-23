@@ -64,6 +64,7 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | B13b | "Good evening, everyone. Today we open R-B-I's liquidity rulebook." | "Keep those ratios sharp. Grab a cup of tea, and we'll take on the thirty-day survival test next class." |
 | B14 | "Good to have you here, everyone. Today, Basel Three's thirty-day liquidity shield." | "Check the inflow cap before you divide, every time. That's it for today; we'll finish liquidity, and Module B, next class." |
 | B14b | "Hello, everyone, and well done for getting here. This is our last liquidity class, and the last class of Module B." | "That's Module B, every branch of it. Be proud of that. Take tonight off, and we'll pull the whole module together in the revision class." |
+| BR (c1 locked) | Six o'clock in the morning at Godavari Bank. The lights are still off, and the phone on the risk desk is ringing. | Go home, he says, tomorrow is another day. Next time we visit another bank, South Bank, and stay in its dealing room for a whole module. Sleep well. |
 
 ## Module C
 
@@ -84,6 +85,7 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | C08b | "There you are, everyone. Last class closed with three words, swap the risk, and that's today's whole job." | "Pay or receive, that grid is yours now. Give it one calm look; next class, we buy the right to say no." |
 | C09 | "Nice and settled, everyone? Last class promised the right to say no; today we find out what that right costs." | "Every right has its price, and you can count it now. Keep that thought; next class, we open the rulebook behind it." |
 | C09b | "Welcome along, everyone. The rulebook I promised is open on the desk, and today we read it, one tab at a time." | "Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you." |
+| CR (c1) | Meera's desk at South Bank is almost empty. The photo is gone, the coffee cup is gone, and next to the keyboard stands a small plant with a note. | After this we leave the dealing room and look at the whole bank, its own balance sheet. Take a day off first, you have earned it. |
 
 ## Module D
 
@@ -99,3 +101,4 @@ order, so they stand; change A07's lines if it is ever re-voiced.
 | D06b | "Welcome back to the treasury floor, everyone. Last class put a price on South Bank's gap; today the Board asks what we do about it." | "Reshape, hedge, control, report: that is how a bank tames its rate risk. Next, we see whether the profit it earns was worth the risk." |
 | D07 | "Right then, everyone. The rate story is done; today South Bank asks a bigger question: how much profit is good profit?" | "Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. Next class, every rupee of it gets a return." |
 | D07b | "Last lesson of Module D, everyone. Capital got allocated last class; today every rupee of it has to earn its keep." | "Return against risk, a fair price, and value after every cost: that completes Module D. The revision puts the whole map in one place." |
+| DR (c1 locked) | The thirty-first of March at South Bank. It is half past eight in the evening, and nobody has gone home. | Go through the four maps once more before the exam. Then put everything away and sleep. All the best to you. |
