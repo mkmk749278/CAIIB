@@ -277,6 +277,12 @@ N070 · And note one bridge forward: Herzberg's research directly inspired **job
 N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of **satisfaction** is **no satisfaction**, not dissatisfaction. And the opposite of **dissatisfaction** is **no dissatisfaction**, not satisfaction. Two separate scales!
 > 1 B: "Satisfaction ↔ No Satisfaction · Dissatisfaction ↔ No Dissatisfaction"
 
+N071i · One more name from past papers, Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
+> 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
+
+N071k · So is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. And it has two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
+> 1 C: "Motivation = the wish to work · Appraisal = measuring the result · Individual level: needs, goals · Organisation level: rewards, leadership, job design"
+
 N072 · Lock in our fourth memory line: **Hygiene stops the ache, Motivators light the spark.**
 > 1 C: Hook 4 — "Hygiene stops the ache, Motivators light the spark"
 

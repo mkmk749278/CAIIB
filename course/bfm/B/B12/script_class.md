@@ -96,6 +96,9 @@ N016 · Two lines sit in the middle at fifteen percent: commercial banking and a
 N016e · And the last three carry twelve percent: retail banking, asset management, and retail brokerage.
 > 1 N: "And the last three carry"
 
+N016s · Past papers also asked you to match the work to the line. Home loans, deposits and cards for ordinary people are retail banking. Project finance, trade finance, bank guarantees and factoring are commercial banking. Factoring is the one that people put in the wrong place.
+> 1 C: "Retail banking 12 %: retail loans, deposits, cards · Commercial banking 15 %: project finance, trade finance, guarantees, bills, FACTORING"
+
 N016a · Know the key sub-activities too: Corporate Finance at eighteen percent covers underwriting public issues, and Trading and Sales at eighteen percent covers market making, proprietary positions, sales, and treasury.
 > 1 N: "Trading & Sales 18 %: market making · proprietary · sales · treasury"
 

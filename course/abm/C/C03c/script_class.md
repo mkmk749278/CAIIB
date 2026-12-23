@@ -54,6 +54,10 @@ N010 · The oldest was the Benchmark Prime Lending Rate. It ended in the middle 
 
 > 1 C: "BPLR: till 30 June 2010 · Base Rate: 1 July 2010 to 31 March 2016, reviewed every quarter"
 
+N010a · A question from twenty twenty-five asked what that oldest rate was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
+
+> 1 C: "BPLR = actual cost of funds + operating expenses + minimum margin (provisions, capital charge, profit)"
+
 N011 · On the first of April, twenty sixteen, came the one that the exam loves. MCLR, the marginal cost of funds based lending rate.
 
 > 1 C: "MCLR: from 1 April 2016" · G: "1 April 2016"

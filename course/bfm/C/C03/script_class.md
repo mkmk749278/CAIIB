@@ -293,6 +293,9 @@ N083 · Before our Commercial Paper sum, clear four twenty twenty-four to twenty
 N084 · Both Commercial Paper, CP, and Certificates of Deposit, CD, are demat only, in multiples of five lakh rupees. The old one-lakh CD minimum ended in twenty twenty-one.
 > 1 N: "CP & CD: demat only · min ₹5 lakh & multiples (old ₹1L CD gone)" [F25, F29]
 
+N084s · And a CD is a negotiable paper. The holder can sell it to someone else before it matures, which you can't do with a fixed deposit. Banks usually pay a little more on it, because they want big money quickly.
+> 1 C: "CD: negotiable · usually a higher rate than a fixed deposit · ₹5 lakh and multiples · 7 days to 1 year"
+
 N085 · CP runs seven days to one year, needs a Scheduled Commercial Bank as Issuing and Paying Agent, or IPA, and carries a minimum rating of A-three.
 > 1 N: "CP: 7d–1y · IPA = Scheduled Commercial Bank · min rating A3" [F25, F26, F27]
 

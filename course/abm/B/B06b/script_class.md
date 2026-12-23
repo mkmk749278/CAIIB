@@ -176,6 +176,10 @@ N041b · A transformational leader changes what people want. He gives them a pic
 
 > 1 C: "Transformational leader: vision · new ideas · care for each person · example"
 
+N041i · There is one older list, and it asks a different question. Who decides here? In the autocratic style, the boss decides alone. In the democratic or participative style, he asks the team first. In the laissez-faire style he leaves it to them, and stays out.
+
+> 1 C: "Who decides? Autocratic: the boss alone · Democratic / participative: boss with the team · Laissez-faire (free rein): the team"
+
 N041c · Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
 
 > 1 B: "Girish: 40 files → early Saturday · Harish: the desk no customer has to chase" · H: 6 s
