@@ -1,6 +1,6 @@
 # D11 · "Three Small Finance Companies, One Big Layer: NBFC Scale-Based Regulation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
+- Status: **c1.2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3 asked
 - Syllabus: D2.1, D2.3 finance companies: scale based regulation, layers, group test, 50-50 test, NOF, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chaliyar Group, Kannur: Hemalatha, Srivatsa.
@@ -48,7 +48,7 @@ N011 · The ground floor is the Base Layer. Here are the companies that take no 
 
 > 1 C: "Base Layer: non-deposit, below ₹1,000 crore"
 
-N012 · One floor up is the Middle Layer. Here are those with one thousand crore and more. And every company that takes deposits from the public, even if it is tiny.
+N012 · One floor up is the Middle Layer. Here are those with one thousand crore and more. And every company that may take fixed deposits from the public, even if it is tiny.
 
 > 1 C: "Middle Layer: ₹1,000 crore and above · every deposit-taking NBFC, any size"
 
@@ -60,15 +60,15 @@ N019 · The Middle Layer. When it is people's savings, size does not matter.
 
 > 1 C: "Middle Layer"
 
-N016 · The third floor is the Upper Layer. Until June twenty twenty-six RBI used a complicated score for it. Now it is one number. One lakh crore rupees or more.
+N016 · One more floor up is the Upper Layer. Until June twenty twenty-six RBI used a complicated score for it. Now it is one number. One lakh crore rupees or more.
 
 > 1 C: "Upper Layer: assets of ₹1,00,000 crore and above (since June 2026)"
 
-N017 · And the fourth floor, the Top Layer? Go up and look. It is empty. RBI wants it empty. Only a company that becomes really dangerous for the whole system would be sent there.
+N017 · And right under the roof, the Top Layer? Go up and look. It is empty. RBI wants it empty. Only a company that becomes really dangerous for the whole system would be sent there.
 
 > 1 C: "Top Layer: ideally empty"
 
-N014 · Some companies always live on the same floor, however big they are. The lending platforms where people lend to people, P-two-P, and the account aggregators always stay in the Base Layer.
+N014 · Some companies always live on the same floor, however big they are. The lending platforms where people lend to people, P-two-P, and the account aggregators, who only carry your bank data to a lender when you say yes, always stay in the Base Layer.
 
 > 1 C: "Always Base: P2P · Account Aggregator · NOFHC · Type I NBFC"
 
@@ -82,9 +82,9 @@ N020 · Back to the three small companies. RBI has seen this trick before. You c
 
 > 1 C: "Same group: total assets of all its NBFCs are added"
 
-N022 · Take your calculator. Four hundred plus three hundred and eighty plus three hundred and fifty.
+N022 · Four hundred plus three hundred and eighty plus three hundred and fifty. How much is it together?
 
-> 1 C: "400 + 380 + 350 = ?" · H: 8 s
+> 1 C: "400 + 380 + 350 = ?" · H: 12 s
 
 N024 · One thousand one hundred and thirty crore. Together they are over the line. So all three go up to the Middle Layer.
 
@@ -136,7 +136,7 @@ N033 · Two hundred and forty minus twenty is two hundred and twenty. One hundre
 
 > 1 C: "115 ÷ 220 = 52.27 % ✓ (115 ÷ 240 = 47.92 % ✗)"
 
-N038 · And the company needs money of its own. This is the Net Owned Fund, the owners' own money after losses and goodwill are taken out. Remember three numbers, two, ten and three hundred crore.
+N038 · The test is passed, but the company still gets no licence. It also needs money of its own. This is the Net Owned Fund, the owners' own money after losses and goodwill are taken out. Remember three numbers, two, ten and three hundred crore.
 
 > 1 C: "Net Owned Fund (NOF): ₹2 crore · ₹10 crore · ₹300 crore"
 
@@ -148,13 +148,13 @@ N040 · Many old companies started with much less than ten crore. They have time
 
 > 1 C: "Existing ICC / MFI / Factor: ₹10 crore by 31 March 2027, else no registration"
 
-N041 · RBI also looks where the owners come from. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
+N041 · And RBI wants to know who stands behind the company, and first, where the owners come from. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
 
 > 1 C: "New investors from FATF non-compliant countries: together below 20 % of voting power"
 
 ## The big ones
 
-N044 · Now a company has grown to one lakh crore, and a letter from RBI arrives. Welcome to the Upper Layer. Within three months the Board must have a plan. Within twenty-four months everything must be done.
+N044 · Back to our house with the four floors. A company has grown to one lakh crore, and a letter from RBI arrives. Welcome to the Upper Layer. Within three months the Board must have a plan for all the stricter rules. Within twenty-four months the company must follow every one of them.
 
 > 1 C: "RBI's letter → Board-approved plan: 3 months · full compliance: 24 months"
 
@@ -166,15 +166,11 @@ N047 · And within three years it must be listed on a stock exchange, unless it 
 
 > 1 C: "Listing within 3 years (not if fully owned and controlled by the Government)"
 
-N048 · Who comes up stays up, for at least five years.
-
-> 1 C: "Upper Layer: at least 5 years"
-
-N051 · A company in the Upper Layer has heavy losses in its second year. It shrinks far below one lakh crore. Can it go down now and have easier rules?
+N051 · Now think of a company up there. In its second year it has heavy losses, and shrinks far below one lakh crore. Can it go down now and have easier rules?
 
 > 1 C: "Shrinks because of losses, year 2 · Back to Middle?" · H: 7 s
 
-N052 · No. A sick patient does not get less care. It may leave early only if it is healthy, and has decided by itself to become smaller.
+N052 · No. Who comes up stays up, for at least five years. A sick patient does not get less care. It may leave early only if it is healthy, and has decided by itself to become smaller.
 
 > 1 C: "No: early exit only for a voluntary, Board-approved strategic move"
 
@@ -192,7 +188,7 @@ N058 · In the Upper Layer, at least nine per cent must be pure share capital an
 
 > 1 C: "Upper Layer: CET1 9 % · Base Layer: leverage not more than 7"
 
-N060 · Then the eggs in one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent.
+N060 · The second one, do not put all your eggs into one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent.
 
 > 1 C: "Middle: single party 25 % · group 40 % of Tier 1"
 
@@ -204,7 +200,7 @@ N059 · Third, somebody wants a loan to buy new shares, an IPO. No finance compa
 
 > 1 C: "IPO funding: maximum ₹1 crore per borrower"
 
-N055 · The fourth rule is about the computer. A company in the Middle or Upper Layer with ten or more branches needs one central system for all of them, like the core banking of a bank. Offices that never see a customer do not count as branches.
+N055 · The fourth rule is about the software. A company in the Middle or Upper Layer with ten or more branches needs one central system for all of them, like the core banking of a bank. Offices that never see a customer do not count as branches.
 
 > 1 C: "Core Financial Services Solution (CFSS): Middle / Upper with 10 or more service units · back offices not counted"
 

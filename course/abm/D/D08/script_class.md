@@ -1,6 +1,6 @@
 # D08 · "Who Tests the Testers: Compliance Testing, Statutory Audit, Credit Audit, and Good Compliance" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8 / 9 / 9, fixed
 - Syllabus: D4.4 to D4.8 compliance testing, statutory audit, credit audit, good compliance. Facts with opened sources: `gemini_ABM_SCRIPT_D08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Pamba Bank, Kollam (public sector): Anirban, Sumitra.
@@ -18,7 +18,7 @@ N002 · Last time we left one question open. You say that your brakes are good, 
 
 > 1 C: "Who tests the brakes?"
 
-N004 · In the note are two wishes. The first: we are so happy with our statutory auditors, the outside firm that signs the yearly accounts. Three years they have been here. Let us keep them for a fourth.
+N004 · In the note are two wishes. The first: we are so happy with our statutory auditors, the outside firm that signs the yearly accounts. They have been here for three years. Let us keep them for a fourth.
 
 > 1 C: "Wish 1: keep the statutory auditor for a 4th year"
 
@@ -78,7 +78,7 @@ N024 · Suppose a firm leaves after only one year. Is its waiting time shorter?
 
 > 1 C: "Left after 1 year · waiting time?" · H: 5 s
 
-N024b · No. Six years, also after a part of a term. And the bank cannot throw the firm out early either. For that it needs RBI's permission first.
+N024b · No. Six years, even after a part of a term. And the bank cannot throw the firm out early either. For that it needs RBI's permission first.
 
 > 1 C: "Still 6 years · removal before 3 years: prior approval of RBI"
 
@@ -112,7 +112,7 @@ N032 · Three years, and then six.
 
 ## How many firms?
 
-N033 · One signature is not always enough. How big is the bank? Add up everything it owns, the total assets. From fifteen thousand crore rupees, it needs at least two firms, and they audit together.
+N033 · In a large bank, the signature of one audit firm is not enough. So how big is the bank? Add up everything it owns, the total assets. From fifteen thousand crore rupees, it needs at least two firms, and they audit together.
 
 > 1 C: "Total assets ₹15,000 crore and above: joint audit, at least 2 firms"
 
@@ -124,7 +124,7 @@ N036 · There is also an upper limit, and this too goes by the total assets. Up 
 
 > 1 C: "Up to ₹5 lakh crore: 4 · up to ₹10 lakh crore: 6"
 
-N037 · Up to twenty lakh crore, eight. And the very largest may have twelve.
+N037 · Up to twenty lakh crore, eight. And above twenty lakh crore, twelve.
 
 > 1 C: "Up to ₹20 lakh crore: 8 · above: 12"
 
@@ -226,7 +226,7 @@ N069 · Yes. It should have been with RBI ten days ago.
 
 > 1 C: "60 days are over"
 
-N070 · Fifth: to save money, the lawyer should look at title deeds only for loans above ten crore. And once is enough.
+N070 · Fifth: to save money, the lawyer should look at title deeds only for loans above ten crore. And once is enough. What do you say?
 
 > 1 C: "5. Legal audit only above ₹10 crore, once?" · H: 6 s
 
