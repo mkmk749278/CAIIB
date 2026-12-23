@@ -9,9 +9,9 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
 | 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
 | 2c Papers and web pages (rows, raw; all collected 2026-12-24) | 3,339 | 3,014 | 2,682 | 2,048 |
-| 2c2 One clean list, no raw row lost (machine count) | cut, not sent (`JAIIB_IEIFS_BANK_*`) | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | jobs 1-4 of 9 with Gemini | jobs 1, 2 back and counted; 3-7 with Gemini |
+| 2c2 One clean list, no raw row lost (machine count) | cut, not sent (`JAIIB_IEIFS_BANK_*`) | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | 1-4 of 9 back and counted; 5-9 with Gemini | 1,055 questions, every raw row counted |
 | 2d Question bank closed | no | no | no | no |
-| 4 Fact rows (quotes checked by machine) | no | 1,935 rows (`ppb/facts/facts_all.csv`): 1,311 quotes found, 251 not confirmed yet, 373 textbook ideas | no | no |
+| 4 Fact rows (quotes checked by machine) | no | 1,935 rows (`ppb/facts/facts_all.csv`): 1,311 quotes found, 251 not confirmed yet, 373 textbook ideas | no | with Gemini (`JAIIB_RBWM_SOURCES_1`-`5`) |
 | 4b Today's answer for every past question | no | done for the web list: 1,087 different questions (`ppb/recalls/answers.csv`) | no | no |
 
 **First paper: PPB**: most sub-topics (417), 3,014 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
