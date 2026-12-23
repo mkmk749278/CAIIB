@@ -171,3 +171,5 @@ Quick way to repeat this: `https://www.rbi.org.in/notifications_rss.xml` lists t
 | Already in our lessons: daily CRR 90 % (310), FERR (320), repo 6.00 % (322), penal rate (324), non-resident debt (325) | 27 Nov to 4 Dec | done | none |
 
 **Year-end check (1 to 3 Jan 2027):** everything RBI issues from 22 to 31 Dec 2026, then stamp the lessons. Rules issued after 31 Dec 2026 are outside the May / June 2027 exam.
+
+**Loans against shares (in force 1 Jul 2026, Credit Facilities Directions paras 219A–219ZB):** taught in ABM C03b; searched all BFM scripts on 23 Dec 2026: no BFM class teaches the old limits. The same for MSME collateral and CGTMSE limits (ABM C03d).
