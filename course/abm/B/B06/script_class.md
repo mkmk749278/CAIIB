@@ -261,8 +261,14 @@ N060 · By Friday Girish has another question. Two people can have similar trait
 N061 · Prashant is about to shout at Neha. One voice in him says: shout, now. Sigmund Freud called that the Id; it wants pleasure and relief at once. Another voice says: a good man never insults a colleague. That is the Superego, the conscience. And the one that makes him breathe, and ask for the file quietly, is the Ego. It deals with reality, and keeps peace between the other two.
 > 1 N: "Freud: Id (pleasure/impulse) · Ego (reality referee) · Superego (moral conscience)" [F10]
 
+N061a · The name of this whole idea is the psychoanalytic theory. If an option says psychoanalytic, think of Freud and his three voices.
+> 1 C: "Freud: Id · Ego · Superego = Psychoanalytic theory"
+
 N062 · Second, Erik Erikson, who trained in Freud's circle in Vienna, looked beyond childhood and argued that personality keeps growing across eight psychosocial stages across a whole lifetime.
 > 1 M: Erikson 8-stage timeline (4 childhood + 4 from adolescence onward) [F11]
+
+N062a · At every stage there is one struggle that must be settled. Erikson calls it a psychosocial crisis, and the books also call it a period of creative tension. A paper gave both, and the answer was both.
+> 1 C: "Each Erikson stage = a definite psychosocial crisis = a period of creative tension (both)"
 
 N063 · Four of the eight belong to childhood. A baby learns to trust. A small child learns to do things alone. Then he starts things on his own, and at school he learns to work. Trust, Autonomy, Initiative, Industry. The other four are the ones we meet in a bank, so let us see them as four short scenes.
 > 1 N: "1 Trust vs Mistrust · 2 Autonomy vs Shame · 3 Initiative vs Guilt · 4 Industry vs Inferiority" [F11]

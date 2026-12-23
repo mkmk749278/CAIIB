@@ -229,6 +229,9 @@ N067 · What about the Unknown pane? Feedback alone cannot unlock what nobody kn
 N068 · One quick trap to clear before we test this. Do not confuse the Johari Window with three-sixty-degree feedback. Johari Window is a personal self-awareness and communication model by Luft and Ingham; three-sixty-degree feedback is a formal performance appraisal method where bosses, peers, and subordinates rate you.
 > 1 C: trap card "Johari Window = self-awareness model (Luft & Ingham) ≠ 360-degree appraisal"
 
+N068a · And one case from the papers. A team is spread over five countries, and the Johari Window is not working well. Why? In some cultures people do not speak about themselves in front of others, and nobody tells the boss his fault. So people do not open up, the feedback does not come, and the open pane stays small.
+> 1 C: "Global team: culture can inhibit open communication → less sharing, less feedback → Open pane stays small"
+
 N069 · Let us run three sharp checks on the window. First: a branch manager has a habit of tapping his pen impatiently while customers speak. Every clerk notices it, but the manager has no idea. Which pane is that, and what shrinks it?
 > 1 S: question card "1. Habit noticed by staff, unknown to manager → pane & action?" · H: 5 s
 
@@ -266,6 +269,9 @@ N081 · Middle circle, A for Adult. The Adult ego state is our calm, rational, o
 
 N082 · Bottom circle, C for Child. The Child ego state carries our raw feelings, curiosity, and early coping habits. It also has two sides: the Free or Natural Child, who is playful, curious, and enjoys the moment, and the Adapted Child, who either obeys meekly to avoid trouble or rebels and sulks when pushed.
 > 1 G: bottom circle C glows · N: "Child: Free/Natural (curious, spontaneous) · Adapted (compliant or rebellious)" [F6]
+
+N082a · Some books add a third child, the Little Professor. Give a small boy a locked box. Nobody has taught him, but he looks, he guesses, he tries, and he opens it. That is the clever, curious part of the Child, the one that works things out by feeling.
+> 1 C: "Child: Natural (plays) · Adapted (obeys or rebels) · Little Professor (curious, intuitive, works it out)"
 
 N083 · One caution here. If you have heard of Sigmund Freud's Id, Ego and Superego, that is a different set of three. We meet it properly in a later class.
 > 1 C: two separate boxes "Berne: Parent · Adult · Child" | "Freud: later class"

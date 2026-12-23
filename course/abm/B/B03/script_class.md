@@ -256,6 +256,9 @@ N081 · So good trainers and good theories are there. But Lakshmi's old workshop
 N082 · Step one, Training Needs Analysis. She does not ask what Imran would like to attend. She compares what his counter needs with what he can do today, and finds the gap: he knows the rules, but he freezes in front of a person. Step two, Design. She writes down what he must be able to do at the end, and chooses the content and the trainer for that.
 > 1 G: steps 1–2 "Training Needs Analysis (TNA)" & "Training Design & Trainer Prep"
 
+N082p · While we look at Imran's work, three words can be confused. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular chair must do: this officer, at this branch.
+> 1 C: "Company function = an area of the bank · Job function = a kind of work · Position function = the duties of one chair"
+
 N083 · Step three, Delivery, the training itself. Step four, Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
 > 1 G: steps 3–4 "Delivery" & "Evaluation" closing the loop
 
@@ -264,6 +267,15 @@ N084 · Delivery can happen in three places. The first is the real desk, with re
 
 N085 · The second is away from the counter, somewhere safe. That is off-the-job training: lectures, case studies, role plays, simulations. Imran practises an angry customer in Chennai before he meets one in the queue.
 > 1 M: delivery split right "Off-the-Job: Lectures · Case Studies · Role Plays · Simulations"
+
+N085a · Two old names come with these lists. Demonstration: the trainer does the job in front of you, at the desk itself. That is on-the-job. Vestibule training: a copy of the counter is built in another room, with the same machine and the same forms, but no real customer. That is off-the-job.
+> 1 C: "On-the-job: coaching, apprenticeship, rotation, demonstration · Off-the-job: vestibule (a copy of the workplace), role play, lecture"
+
+N085b · A paper gave five names: coaching, vestibule, demonstration, role playing, apprenticeship. Which three are on-the-job?
+> 1 C: "coaching · vestibule · demonstration · role playing · apprenticeship: which three are on-the-job?" · H: 7 s
+
+N085c · Coaching, demonstration and apprenticeship. In the other two, nobody is at the real desk.
+> 1 G: "Coaching ✓ Demonstration ✓ Apprenticeship ✓"
 
 N086 · And the third is a screen, at your own pace: E-learning. A bank can reach thousands of officers at a low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
 > 1 C: card "E-Learning: Self-Paced · Scalable · Consistent · Cost-Effective"

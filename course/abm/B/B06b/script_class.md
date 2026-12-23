@@ -149,6 +149,22 @@ N040a · Raven himself later added a sixth one, Informational power. You hold a 
 
 > 1 C: "Raven's later sixth: Informational power · 'emotional power' is not in the five"
 
+N040b · In recent papers there are four more such names, so let us take each one through a person. Knowledge power: Revathi knows how the model works, and others have to come to her. It is close to expert power. Charismatic power: a leader walks in, speaks for two minutes, and people want to follow. It is close to referent power.
+
+> 1 C: "Knowledge power ≈ Expert (you know it) · Charismatic power ≈ Referent (your personality pulls people)"
+
+N040c · Emotional power: he reads how people feel, he stays calm himself, and he moves them by that. And collaborative power is not held over anybody. It grows between people, when they put their strengths together.
+
+> 1 C: "Emotional power = moving people through feelings · Collaborative power = power WITH others, not over them"
+
+N040d · Try one. Two branches fight over a customer. Neha brings both managers to one table, joins the two teams, and together they win the account. No order, no reward, no threat. Which power is it?
+
+> 1 C: "Two rival branches join and win together: which power?" · H: 6 s
+
+N040e · Collaborative. The strength came from joining, not from anybody's chair.
+
+> 1 G: "Collaborative ✓"
+
 N041 · Lock French and Raven's five in one rhythm: Title gives Legitimate, Prizes give Reward, Fear gives Coercive, Skill gives Expert, Respect gives Referent.
 > 1 C: "Memory hook: Title = Legitimate · Prizes = Reward · Fear = Coercive · Skill = Expert · Respect = Referent"
 

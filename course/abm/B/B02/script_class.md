@@ -297,6 +297,10 @@ N084a · The Industrial Relations Code took the place of three old Acts. A paper
 
 > 1 C: "Industrial Relations Code replaced: Trade Unions Act 1926 · Standing Orders Act 1946 · Industrial Disputes Act 1947"
 
+N084p · So under which law is a union registered today? Earlier the Trade Unions Act. Now the Industrial Relations Code. And if the options carry only the old names, the Trade Unions Act is the answer.
+
+> 1 C: "Trade union registered under: Trade Unions Act 1926 → now Industrial Relations Code 2020"
+
 N085 · Start with the OSHWC Code of two thousand and twenty. It replaces thirteen central labour laws — including the old Factories Act of nineteen forty-eight — with one single legislation.
 > 1 N: "OSHWC Code, 2020: replaces 13 central labour laws (incl. Factories Act, 1948)" [F6]
 

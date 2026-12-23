@@ -275,6 +275,14 @@ N044c · Not always. If there is a separate on-board note with its own date, tha
 
 > 1 C: "Dated on-board note → that is the shipment date" [UCP 600, Article 20]
 
+N044d · And what is written on it? The goods, the ship, and the signature of the carrier or his agent. If the letter of credit asks, its number and the issuing bank's name too. The seller hands over the full set of originals. The non-negotiable copies are only for information; nobody can claim goods with them.
+
+> 1 C: "Bill of lading: goods moved · full set of originals + non-negotiable copies · signed by carrier / agent · LC number and issuing bank if asked"
+
+N044e · A paper also asked history. Banks look at documents on their face. Which edition of the rules first used those words? The answer given was UCP two hundred twenty-two, the edition of nineteen sixty-two.
+
+> 1 C: "'On their face' first in UCP 222 (1962), recalled answer"
+
 ## Branch Five (Four to Six O'Clock) · Exporters and Importers
 
 N045 · Four, five and six o'clock belong together: exporters, importers, and the loan before the ship leaves. Meena ships to Hamburg on the twentieth of January, twenty twenty-seven. How many months does she have to bring the money in? And if the invoice is in rupees?

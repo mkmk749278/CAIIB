@@ -134,6 +134,9 @@ N037 · C stands for Complexity. It means many interconnected moving parts, rule
 N038 · A stands for Ambiguity. It means hazy reality with no historical precedent and no clear cause-and-effect rulebook. You have no map because nobody has walked this exact road before.
 > 1 G: quadrant A "Ambiguity = No Precedent / No Map"
 
+N038a · What does all this do to a plan? You get less time. Lead time is the gap between deciding something and having it ready. When a rule changes in a month, a training plan that needs a year is already late. So plan in short steps, and keep checking.
+> 1 C: "VUCA → shorter lead time: plan in short steps, review often"
+
 N039 · Before she wipes the board, Shanthi adds a younger cousin of VUCA: BANI. Brittle, Anxious, Nonlinear, Incomprehensible. It has come up only a few times, so keep just the four words, and that the last letter, I, is Incomprehensible.
 > 1 N: side badge "BANI: Brittle · Anxious · Nonlinear · Incomprehensible (I)"
 
@@ -156,6 +159,9 @@ N044 · That stopwatch mindset comes straight from Frederick Winslow Taylor, the
 
 N045 · Taylor did not invent every piece alone. Decades earlier, Charles Babbage had laid the groundwork by showing how division of labour lowers costs and sharpens skill. Right alongside Taylor, Henry Gantt built the visual Gantt scheduling chart while Frank and Lillian Gilbreth pioneered motion studies to cut wasted physical effort.
 > 1 N: supporting strip "Babbage (Division of Labour) · Gantt (Chart) & Gilbreths (Motion Studies)"
+
+N045a · One more idea from this family. The supervisor does not check every voucher. She looks only when something is far away from the standard. This is management by exception: routine work goes on without the boss, and only the unusual case comes to her.
+> 1 C: "Management by exception: routine runs alone · only big deviations go up to the manager"
 
 N046 · Next, Joseph and Shanthi pass the reception lounge where a wealthy local builder is pressing a clerk to put his nephew straight onto a counter post without sitting the written exam. Shanthi steps in politely, opens the bank's recruitment rulebook, and explains that every candidate must clear the exact same merit test.
 > 1 S: Shanthi politely showing the written recruitment rulebook to a visitor at reception
@@ -203,6 +209,12 @@ N056 · Back at Shanthi's desk at three in the afternoon, the phone rings. The I
 
 N057 · Shanthi gently puts her hand over the form. Wait, Joseph, she says. Before we hire even one person, HR asks three disciplined questions. How many people will we need? Whom do we already have? And what is the exact gap between the two?
 > 1 M: three-question board "1. Demand (Need) · 2. Supply (Have) · 3. Gap (Shortage or Surplus)"
+
+N057a · And where do you look for that person? Inside the bank, or outside? Promoting your own people is quick, and it keeps them happy. But if a bank only ever looks inside, no new ideas come in, and slowly the performance itself goes down. A paper asked exactly this.
+> 1 C: "Only internal hiring, always → no fresh ideas → job performance declines (asked)"
+
+N057b · A second one from the papers. People keep leaving a bank, one after another. Which HR function should work on it first? Not recruitment. Employee relations: listening to people, settling their grievances, making them want to stay.
+> 1 C: "High turnover → Employee Relations (listen, settle grievances, retain)"
 
 N058 · That disciplined process is Human Resource Planning, or HR Planning. Its goal is simple and vital: having the right number of people, with the right skills, in the right branches, at the right time.
 > 1 C: definition card "HR Planning: Right Number · Right Skills · Right Place · Right Time"
