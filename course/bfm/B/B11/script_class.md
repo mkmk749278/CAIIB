@@ -316,6 +316,20 @@ N065 · Try a quick mental figure: a bank has Tier One capital of eight thousand
 N066 · One thousand six hundred crore, with exceptional Board approval able to stretch it up to twenty-five percent, or two thousand crore.
 > 1 N: "Keys: 8000 × 20 % = ₹1,600 cr (25% = ₹2,000 cr)" [F20]
 
+N066a · Does the limit apply to everybody? Think of the biggest borrower in the country, the Government of India. If the twenty percent ceiling applied there, no bank could keep its SLR bonds. So exposures to the Government of India, the State Governments and the RBI stay outside. So do loans that the Government of India fully guarantees.
+> 1 C: "Outside the LEF: Government of India · States · RBI · loans fully guaranteed by the Government of India" [CRM-C25 para 8]
+
+N066b · Money that banks lend each other within the day is outside too, and so are food credit and the deposits kept with NABARD or SIDBI for a priority sector shortfall.
+> 1 N: "Also outside: intra-day interbank · food credit · PSL shortfall deposits (NABARD, NHB, SIDBI, MUDRA)" [CRM-C25 para 8]
+
+N066c · And a finance company, an NBFC? It is inside, and RBI holds one company to twenty percent. A gold loan company is much tighter: seven point five percent of capital funds.
+> 1 C: "One NBFC: 20 % · gold loan NBFC: 7.5 % of capital funds" [CRM-C25 paras 79-80]
+
+N066d · Check yourself. One company borrows with a full guarantee of the Government of India. Does it eat into the bank's large exposure limit?
+> 1 C: "Loan fully guaranteed by the Government of India: inside or outside the LEF?" · H: 5 s
+
+N066e · Outside. Principal and interest are both guaranteed, so for this limit the bank is looking at the Government, not at the company.
+> 1 C: "Outside ✓"
 
 N067 · Now watch a subtle diversification trap: suppose a bank lends to one steel company and one cement company owned by completely different promoters.
 > 1 S: two factories "Steel Corp" & "Cement Co" both linked to "Govt Capex" [F21]
