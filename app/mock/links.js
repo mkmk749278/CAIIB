@@ -74,6 +74,26 @@ const LINKS = {
   "v": "FA5xhJo70nA",
   "on": "2026-12-23T04:30:00Z",
   "t": "Class 18: ECGC Covers for Banks (ECIB)"
+ },
+ "A16": {
+  "v": "muQA6Omb1vw",
+  "on": "2026-12-23T10:30:00Z",
+  "t": "Class 19: LRS and TCS"
+ },
+ "A18": {
+  "v": "bMtpzm9maJI",
+  "on": "2026-12-24T01:30:00Z",
+  "t": "Class 22: Resident or NRI? FEMA vs Income-tax Act 2025"
+ },
+ "A17": {
+  "v": "k9VpPnJZyho",
+  "on": "2026-12-23T16:00:00Z",
+  "t": "Class 21: NRE"
+ },
+ "A19": {
+  "v": "NnytaOUCUt0",
+  "on": "2026-12-24T04:30:00Z",
+  "t": "Class 23: Borrowing Abroad: the 2026 ECB Rules"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185};
