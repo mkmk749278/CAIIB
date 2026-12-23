@@ -212,17 +212,17 @@ N049 · Multiply three point five by six to get twenty-one. Divide minus twelve 
 
 > 1 N: "3.5 × 6 = 21 · −12.6 ÷ 21 = −0.60"
 
-N049a · Sometimes the paper wants the covariance itself. We have already done most of the work. In Lucknow, the deviations multiplied and added gave eighty-eight. Divide by the five months: seventeen point six. That is the covariance.
+N049a · Sometimes the paper wants the covariance itself. We have already done most of the work. Remember in Lucknow, when we multiplied each pair of deviations and added them up, the total was eighty-eight. Divide by the five months: seventeen point six. That is the covariance.
 
 
 > 1 S: "Σ(dx × dy) = 88" · 2 B: "÷ 5 = 17.6 = covariance" · 3 N: "for a sample: ÷ (n − 1) = 88 ÷ 4 = 22"
 
-N049b · So covariance is the average of the products of the deviations. If the question says the data are only a sample, divide by one less, by four, and you get twenty-two.
+N049b · So covariance is the average of the products of the deviations. If the question says the data are only a sample, divide by n minus one — that is four — and you get twenty-two.
 
 
 > 1 C: "Population: ÷ n · Sample: ÷ (n − 1)"
 
-N049c · And it also goes backwards. The correlation is zero point six, and the two Standard Deviations are five and four. What is the covariance?
+N049c · And you can also work that first shortcut backwards when the exam gives you r and the two standard deviations. The correlation is zero point six, and the two Standard Deviations are five and four. What is the covariance?
 
 
 > 1 C: "r = 0.6 · SD of X = 5 · SD of Y = 4 · covariance = ?" · H: 7 s
@@ -356,7 +356,7 @@ N079 · For the standard error of r: n minus two is fifty-two minus two, which e
 
 > 1 N: "0.36 ÷ 50 = 0.0072 → √ = 0.0849 · SE(r) = 0.0849"
 
-N079a · Is this correlation real, or only luck? To test whether the true correlation is zero, divide r by its standard error. Zero point eight zero by zero point zero eight four nine is nine point four two. That is far above one point nine six. So the correlation is real.
+N079a · Is this correlation real, or only luck? To test whether the true correlation is zero, divide r by its standard error to get a test score called t. Zero point eight zero by zero point zero eight four nine is nine point four two. That is far above the usual ninety-five per cent cutoff of one point nine six for a large sample. So the correlation is real.
 
 > 1 B: "Test ρ = 0: r ÷ SE(r) = 0.80 ÷ 0.0849 = 9.42 · above 1.96 → significant"
 
@@ -385,17 +385,17 @@ N084a · Remember how we just used this Standard Error to test whether a correla
 
 > 1 C: "t = r ÷ SE of r · degrees of freedom n − 2"
 
-N084b · Try it. Eighteen branches, and r is zero point six. What is t?
+N084b · Try it — and pause the video if you need a few extra seconds on the calculator. Eighteen branches, and r is zero point six. What is t?
 
 
-> 1 S: Given box "n = 18 · r = 0.6" · 2 N: "SE of r = √((1 − r²) ÷ (n − 2))" · H: 14 s
+> 1 S: Given box "n = 18 · r = 0.6" · 2 N: "SE of r = √((1 − r²) ÷ (n − 2))" · H: 18 s
 
-N084c · One minus zero point three six is zero point six four. Divide by sixteen, zero point zero four, and the root is zero point two. Zero point six divided by zero point two is three. The table value for sixteen degrees of freedom is two point one two. Three is bigger, so the correlation is real, not chance.
+N084c · One minus zero point three six is zero point six four. Divide by sixteen, zero point zero four, and the root is zero point two. Zero point six divided by zero point two is three. Because eighteen is a smaller sample, we check the t-table at n minus two — sixteen degrees of freedom — where the ninety-five per cent cutoff is two point one two. Three is bigger, so the correlation is real, not chance.
 
 
 > 1 B: "0.64 ÷ 16 = 0.04 · √ = 0.2 · t = 0.6 ÷ 0.2 = 3" · 2 C: "3 > 2.12: significant"
 
-N084d · For a rough ninety-five per cent range around r, papers simply take r, plus or minus one point nine six Standard Errors, as you did for the mean.
+N084d · One last quick note before we move to our practice case: when a paper asks for a rough ninety-five per cent confidence interval around r, it simply takes r plus or minus one point nine six Standard Errors, just as you did for the mean.
 
 
 > 1 C: "Rough 95 % range: r ± 1.96 × SE of r"

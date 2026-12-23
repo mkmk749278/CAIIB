@@ -341,6 +341,8 @@ N077 · The three levels are operational, relational and transformational, and r
 
 > 1 N: "Data → information · operational, relational, transformational · HRIS inside HRMS inside Cloud HRM"
 
+> 1 M: centre "IT and e-HRM Systems" · "Data and IT Role: Raw dates become information via attrition rates; IT cuts payroll, leave, accounting clerical drudgery; Decentralises employee access, frees HR for strategy; Software never replaces coaching, empathy, conflict resolution" · "HRIS HRMS Cloud: HRIS = core demographics, payroll, leave, compliance; HRMS wraps HRIS with onboarding, learning, appraisals; Cloud HRM hosts both HRIS and HRMS; HRD grows people, never software" · "Three e-HRM Levels: Lepak-Snell 1998: Operational, Relational, Transformational; Operational or Transactional: payslips, leave, address updates; Relational: e-learning, e-appraisal relationships, not database (trap); Transformational = 5-year strategic skills, talent pipeline" · "Data Privacy DPDP: Role-based access restricts medical and payroll files; DPDP Act 2023 rules bind May 2027; Bank: Data Fiduciary, Employee: Data Principal; Section 7(i) employment, Section 8 security (trap)"
+
 N078 · Keep that three-step portal map in mind, and next time we ask what a bank can learn once all these records sit in one clean place.
 
 > 1 N: "Next lesson card — B16: HR Research, Knowledge Management, Digital Training & HR Analytics"

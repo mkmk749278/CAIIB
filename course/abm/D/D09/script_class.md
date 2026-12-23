@@ -18,7 +18,7 @@ N005 · In her bag she has forty letters. Forty small shopkeepers have a loan at
 
 > 1 C: "40 complaints: insurance debited without asking"
 
-N002 · You took a question home. What makes an officer follow the rule when nobody is watching? Here we have the opposite. Nobody was watching, and forty times nobody followed it.
+N002 · Last time I left you with a question. What makes an officer follow the rule when nobody is watching? Here we have the opposite. Nobody was watching, and forty times nobody followed it.
 
 > 1 C: "Why follow a rule when nobody is watching?"
 
@@ -100,7 +100,7 @@ N034b · When it is still an idea. A wrong product is cheap on paper, and expens
 
 ## One file, three questions
 
-N021 · Now three letters, G-R-C. Governance, Risk and Compliance. It sounds like a thick book. But take only one of those forty loan files, and ask it three questions.
+N021 · To stop departments from checking things separately like that, banks use three letters: G-R-C. Governance, Risk and Compliance. It sounds like a thick book. But take only one of those forty loan files, and ask it three questions.
 
 > 1 C: "GRC = Governance, Risk and Compliance"
 
@@ -124,7 +124,7 @@ N028 · In a bank with silos, three departments ask these questions on three dif
 
 > 1 C: "Integrated GRC: no silos, no double work, one view for better decisions"
 
-N028a · What does the bank win with it? The same thing is not checked three times. It costs less. The Board sees trouble earlier. And when a rule changes, the bank changes faster.
+N028a · What does the bank gain from it? The same thing is not checked three times. It costs less. The Board sees trouble earlier. And when a rule changes, the bank changes faster.
 
 > 1 C: "GRC gains: no double checks · lower cost · one view of risk · faster change · fewer penalties"
 
@@ -206,7 +206,7 @@ N044 · The direction from the top, somebody who watches, and somebody who answe
 
 ## Before you go
 
-N050 · What do the three letters stand for? And which four cracks did Sunanda find in the branch with the cake?
+N050 · That wraps up Kalpathy Bank — now one quick recap before we finish. What do the three letters stand for? And which four cracks did Sunanda find in the branch with the cake?
 
 > 1 C: "1. G, R, C? · 2. Four cracks?" · H: 14 s
 
@@ -214,7 +214,7 @@ N051 · Governance, Risk and Compliance. A bonus only for sales, a bad tone from
 
 > 1 C: "GRC · incentives · tone · silos · fear"
 
-N051a · Now one tree for the whole class. The roots are the culture. The trunk has three rings, one for each letter of GRC. And on top there are five sick branches. Cut any one of them, and the tree gets better.
+N051a · Now one tree for the whole class. The roots are the culture. The trunk has three rings, one for each letter of GRC. And on top there are five sick branches: the bonus, the tone from the top, the silos, the fear, and ticking the box without checking. Cut any one of them, and the tree gets better.
 
 > 1 M: roots "Culture: everybody's work" · trunk "G direction · R what can go wrong · C is it allowed" · branches "Bonus · Tone · Silos · Fear · Tick-box"
 

@@ -72,7 +72,7 @@ N009 · Harshad closes the cabin door and asks Prerna to sit down. Notice what h
 
 > 1 S: Harshad's cabin, Vadodara branch · two chairs across a clean desk, door shut
 
-N010 · In Human Resources management, employee counselling is a confidential, supportive discussion aimed at helping an employee understand a work or personal difficulty and find a workable way forward.
+N010 · In Human Resources, employee counselling is simply a private, supportive talk to help an officer understand a work or personal difficulty and find a practical way forward.
 
 > 1 N: "Employee Counselling: confidential, supportive talk to uncover root cause & build a way forward" [F2]
 
@@ -178,7 +178,7 @@ N035 · Competency. It describes how the person behaves, and that behaviour trav
 
 > 1 N: "Test A: Competence (task output) · Test B: Competency (personal behaviour) ✓"
 
-N036 · Where did this whole competency movement come from? Remember three milestones and three names, in exact order.
+N036 · Before we open the main competency model, the exam also asks where this whole competency movement came from. Remember three milestones and three names, in exact order.
 
 > 1 S: Timeline card: "1973 McClelland → 1982 Boyatzis → 1993 Spencer & Spencer"
 
@@ -276,7 +276,7 @@ N059 · Let us walk through all five classic exercises inside Ahmedabad Zonal Of
 
 > 1 M: 5 tiles light up sequentially: "1. In-Basket · 2. LGD · 3. Role Play · 4. Business Game · 5. Case Analysis"
 
-N060 · Day One at nine in the morning, Nirav and Madhuri each walk into a quiet room. On the desk sits a thick tray of twenty-two urgent branch items shown on the card, from a customer fraud alert to a staff leave request. They have ninety minutes to sort, prioritise, delegate, and write decisions.
+N060 · Day One at nine in the morning, Nirav and Madhuri each walk into a quiet room. On the desk sits a thick tray of twenty-two urgent branch items. There is a customer fraud alert, a reminder about an RBI inspection, a request for an ad-hoc limit, and even a staff leave request. They have ninety minutes to sort them, hand some over, and write their decisions.
 
 > 1 G: Tile 1 "In-Basket Exercise" glows · overflowing desk tray (fraud alert · union email · RBI inspection reminder · leave request · ad-hoc limit request) + 90-minute timer [F6]
 
@@ -296,7 +296,7 @@ N064 · Day One, three in the afternoon. Madhuri walks into a room where a train
 
 > 1 G: Tile 3 "Role Play" glows · candidate facing an actor playing an angry client [F6]
 
-N065 · That is Role Play. A live simulation of a sensitive interpersonal encounter, such as handling an upset customer or a defensive subordinate. Assessors watch empathy, listening, composure, and problem-solving in real time, not what the candidate claims they would do on paper.
+N065 · That is Role Play. It is a live test of a tough face-to-face situation, such as handling an upset customer or a defensive subordinate. Assessors watch empathy, listening, composure, and problem-solving in real time, not what the candidate claims they would do on paper.
 
 > 1 N: "Role Play: live interpersonal simulation → tests empathy, composure & communication" [F6]
 
@@ -322,7 +322,7 @@ N070 · Notice what happened across those two days. Jayanth and his fellow asses
 
 N071 · Now two questions in one, so take a moment. First, a candidate is placed alone at a desk with fifteen urgent memos and emails and one hour to decide what to act on, what to delegate, and what to defer — which exercise is this? Second, if a bank holds a one-hour written multiple-choice test in a big hall called "The Regional Assessment Centre," is that an Assessment Centre?
 
-> 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 7 s
+> 1 N: "Check 3: (1) 15 urgent memos in 1 hr = which exercise? (2) 1-hr MCQ in a hall = Assessment Centre?" · H: 10 s
 
 N072 · First, that is the In-Basket exercise. Second, no — calling a building an "Assessment Centre" does not make a written test one. A real Assessment Centre is a multi-exercise, multi-assessor simulation method, never a single test or a room.
 
@@ -515,6 +515,8 @@ N116 · Before we wrap up, name the four tools of today's class to yourself.
 N117 · Employee counselling — directive, non-directive, and participative. Competence versus competency, and Spencer and Spencer's iceberg. Assessment centres — a multi-exercise, multi-assessor method inside performance management, never a building. And Behavioural Event Interviews structured with STAR, kept cleanly apart from SMART.
 
 > 1 M: reveal all 4 nodes "Counselling (3 Styles)" · "Competence vs Competency & Iceberg" · "Assessment Centre (5 Exercises)" · "BEI & STAR vs SMART"
+
+> 1 M: centre "Counselling Competencies Assessment" · "Employee Counselling Styles: Directive tells, Non-directive listens, Carl Rogers; Participative eclectic blends both as equal partners; Four steps: rapport, explore, plan, follow up" · "Competence vs Competency: Competence: job standard, Competency: behaviour (trap); McClelland 1973: test competence rather than intelligence; Boyatzis 1982 Competent Manager, Spencers 1993 Iceberg" · "Competency Iceberg Model: Above waterline: visible Knowledge and Skills; Below waterline: Self-Concept, Traits, and core Motives; Deeper traits harder to see or train" · "Assessment Centres: Multi-exercise multi-assessor process, never a building (trap); Belongs to performance management, not campus hiring; In-Basket, Leaderless Group Discussion, Role Play; Business Game and Case Analysis with presentation" · "BEI and STAR: Probes real past incidents, never hypotheticals; STAR: Situation, Task, Action 60%, Result; STAR looks back, SMART sets future goals"
 
 N118 · Carry our four lines out of the room. Directive tells, Non-directive listens, Participative builds together. Competence is the job's standard; Competency is the person's habit. Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives. STAR looks back at what you did; SMART looks ahead at what you will hit.
 

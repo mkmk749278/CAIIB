@@ -488,6 +488,8 @@ N110 · Those six steps in order — from setting standards to taking action —
 
 > 1 C: "Set → Share → Measure → Compare → Talk → Act · Errors: Halo · Horns · Recency · Central Tendency · Leniency / Strictness · Contrast" · S: bridge card to next class "Performance Counselling, Competency Mapping & Assessment Centres"
 
+> 1 M: centre "Performance Appraisal Management" · "Purpose and Process: Judging = administrative pay, Developing = coaching; Set, Share, Measure, Compare, Talk, Act; Immediate fixes fire, basic fixes root cause" · "Traditional Appraisal Methods: Eight single-boss methods: Ranking, Paired n(n-1)/2; Forced Distribution buckets, Forced Choice key (trap); Graphic Scale 1-5, Checklist, Essay, Confidential; Critical Incident by John Flanagan 1954" · "Weighted KRA Score: Multiply each KRA score by percentage weight; Sum weighted scores for final KRA total" · "Modern Appraisal Methods: MBO Peter Drucker 1954: joint goals, self-control; BARS Smith-Kendall 1963: behaviourally anchored rating scales; 360-degree multi-rater, 720-degree runs two rounds (trap); Psychological tests potential, Likert-Flamholtz Human Asset" · "Six Rater Errors: Halo bright lifts, Horns dark drags; Recency weighs March, Primacy locks first impression; Central Tendency middle, Leniency vs Strictness; Contrast compares prior peer, Similar-to-Me, Spillover" · "Management and Review: Appraisal: annual exam, Management: whole year; Open non-directive, stay descriptive on observed behaviour; Never compare peers or link to pay"
+
 N111 · We leave Vadodara with cleaner sheets and sharper eyes — keep those six lenses handy, and I will meet you at the counselling table next time.
 
 > 1 S: Vadodara regional office closing card; Narmada Bank desk neat and clear

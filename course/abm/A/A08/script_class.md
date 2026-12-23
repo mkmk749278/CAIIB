@@ -370,6 +370,8 @@ N086 · First is Karl Pearson's skewness in both its mode and median forms, incl
 
 > 1 M: reveal 4 nodes "Karl Pearson (Mode & Median)" · "Bowley (Quartiles)" · "Moments (β₁, γ₁, μ₃ sign)" · "Kurtosis (β₂ vs 3, 3 Peaks)"
 
+> 1 M: centre "Skewness and Kurtosis" · "Distribution Tilt: Symmetrical: Mean = Median = Mode; Positive skew: tail right, Mean>Median>Mode (trap); Negative skew: tail left, Mean<Median<Mode" · "Karl Pearson Skewness: Mode form: (Mean - Mode) / SD; Median form: 3(Mean-Median)/SD, range -3 to +3; Back-solve missing Mean from Pearson formula" · "Bowley Quartile Skewness: Formula: (Q3+Q1-2*Median)/(Q3-Q1); Ranges -1 to +1, handles open-ended tables" · "Moment Skewness: beta1 = mu3²/mu2³, sign from mu3 (trap); gamma1 = mu3 / SD³" · "Kurtosis Peak Shape: beta2 = mu4/mu2² = mu4/SD⁴ (square mu2); Mesokurtic: beta2 = 3, excess = 0; Leptokurtic > 3: tall peak, fat tails; Platykurtic < 3: flat peak, thin tails"
+
 N087 · Keep our four memory lines steady: skewness is named after the long tail, never the hump; positive skew puts bulk on the left and mean above median above mode; beta-one is a square so take the sign from mu-three; square mu-two for beta-two, and compare beta-two with three while comparing excess kurtosis with zero.
 
 > 1 C: 4-hook summary card

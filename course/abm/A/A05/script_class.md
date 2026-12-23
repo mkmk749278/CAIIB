@@ -503,6 +503,8 @@ N116 · They are the raw and grouped median, the three quartiles, the raw and gr
 
 > 116 C: "1. Median · 2. Three Quartiles · 3. Mode (+ Missing f) · 4. Empirical Estimate"
 
+> 1 M: centre "Median Quartiles and Mode" · "Raw Median: Sort data in order first (trap); Middle value, or average of two middle; Positional average, ignores extreme outliers" · "Three Quartiles: Three cuts split data into four parts; Q1 at 25%, Q2 median, Q3 75%; Raw positions: (n+1)/4 and 3(n+1)/4" · "Raw Mode: Most frequent value, works on categories; Bimodal has two modes, never average (trap)" · "Grouped Median Quartiles: L + ((N/2-cf)/f)*h, use preceding cf; Subtract 0.5 for inclusive class boundaries; Works cleanly on open-ended class tables; Q1 uses N/4, Q3 uses 3N/4" · "Grouped Mode Empirical: Mode = L + ((f1-f0)/(2f1-f0-f2))*h; Needs equal exclusive classes, peel L, h; Mode = 3 Median - 2 Mean; Empirical rule fits moderately skewed data only"
+
 N117 · One quick homework sum for your own notebook before next class: in a moderately skewed branch deposit book, the arithmetic mean is forty-two thousand rupees and the median is thirty-nine thousand rupees — estimate the mode using the empirical relation.
 
 > 117 N: "Homework: Mean = ₹42,000, Median = ₹39,000 → Estimate Mode"

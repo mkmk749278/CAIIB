@@ -454,6 +454,8 @@ N092 · First: recovery is what you save; Loss Given Default is what you lose, s
 
 > 92 B: Four-Hook Summary Card — "1. LGD = 1 − Recovery · 2. One-tailed z & × √t · 3. Month→Day ÷ √(days) · 4. Parity = European only"
 
+> 1 M: centre "Applied Risk Models" · "Credit Expected Loss: EL = PD × LGD × EAD; LGD = 1 minus recovery rate (trap); EL covered by pricing and provisions; Unexpected Loss absorbed by regulatory capital" · "Value at Risk Basics: Max loss over horizon at confidence; One-tailed left loss tail only; 95% uses 1.645 or 1.65 (trap); 99% one-tailed z = 2.33" · "VaR Scaling and Mean: One-day VaR = Position×z×sigma; Multi-day scales by root of days; Month to day divides by root days; Mean-adjusted VaR = Position(z×sigma - mu)" · "Option Basics: Right without obligation at strike K; European exercises only on expiry date; American exercises any day until expiry; Payoff floored at zero, Intrinsic + Time" · "Put-Call Parity: Call + PV(K) = Put + Spot; PV(K) = K × e⁻ʳᵀ; Holds for European options only; Five inputs: Spot, Strike, Time, Rate, Volatility"
+
 N093 · Here is one short homework problem to bring to our next class: if a portfolio's one-day ninety-five per cent Value at Risk is forty lakh rupees, what is its four-day ninety-five per cent Value at Risk, assuming independent daily returns with zero mean?
 
 > 93 C: "Homework for next class: 1-day 95% VaR = ₹40 lakh → Find 4-day 95% VaR (zero mean, independent daily returns)"

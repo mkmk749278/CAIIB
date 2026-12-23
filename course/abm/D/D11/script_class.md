@@ -93,7 +93,7 @@ N013 · Others can never live on the ground floor, for example housing finance a
 
 > 1 C: "Never Base: deposit-taking · Housing Finance · Infrastructure Finance · Core Investment | Always Middle: Primary Dealers, Infrastructure Debt Funds"
 
-N013a · Two more that you will always meet on the first floor are the primary dealers, who deal in Government bonds, and the infrastructure debt funds. And two more live downstairs for ever, the holding company that only holds the shares of a bank's group, and the company that takes no public money and has no customers.
+N013a · Two more that you will always meet on the first floor are the primary dealers, who deal in Government bonds, and the infrastructure debt funds. And two more live downstairs for ever, the holding company that only holds the shares of a bank's group, and the company that takes no public money and has no customers, even if it is above one thousand crore.
 
 > 1 C: "Always Middle: SPD · IDF-NBFC · all deposit takers // Always Base: P2P · AA · NOFHC · Type I (no public funds, no customers)"
 
@@ -253,9 +253,9 @@ N061a · In the Middle Layer two cases get a little more room. If the loan is fo
 
 > 1 C: "Middle Layer: infra loan +5 / +10 · IFC: 30 % / 50 %"
 
-N061b · No options now. A normal finance company in the Middle Layer has eight hundred crore of Tier One. How much may it lend to one borrower, and how much if the extra part is for a road project?
+N061b · Now try a quick sum without options. A normal finance company in the Middle Layer has eight hundred crore of Tier One. How much may it lend to one borrower, and how much if the extra part is for a road project?
 
-> 1 C: "Tier 1 ₹800 crore · one borrower = ? · with infrastructure = ?" · H: 8 s
+> 1 C: "Tier 1 ₹800 crore · one borrower = ? · with infrastructure = ?" · H: 12 s
 
 N061c · A quarter of eight hundred is two hundred crore. With five per cent more it is thirty per cent, so two hundred and forty.
 

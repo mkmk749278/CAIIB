@@ -71,13 +71,13 @@ N011 · Remember Taylor's scientific management from nineteen eleven. Taylor bel
 
 N011a · His tool was the time and motion study. Somebody stands beside the worker with a stopwatch and counts every movement. Now, what does such a study never see?
 
-> 1 S: man with a stopwatch beside a worker "time and motion study" · H: 5 s
+> 1 S: man with a stopwatch beside a worker "time and motion study" · H: 8 s
 
 N011b · It never sees the person. It counts only the work. That he is tired, or that he works better beside his friend, is not on that paper. Past exams ask exactly this weakness.
 
 > 1 C: "Time and motion study: only work activities · misses fatigue and informal relations"
 
-N011c · One more old name stands beside Taylor: Henri Fayol. Taylor looked at the worker and his job, while Fayol looked at the manager. He gave five functions — plan, organise, command, coordinate, and control — along with fourteen principles such as unity of command: one person, one boss.
+N011c · Before we leave that classical era, keep one more name beside Taylor: Henri Fayol. While Taylor studied the worker's task, Fayol studied how a manager runs the office. He gave five functions: plan, organise, command, coordinate and control. He also gave fourteen principles, such as unity of command: one person, one boss.
 
 > 1 C: "Fayol: 5 functions of a manager · 14 principles · unity of command"
 
@@ -99,7 +99,7 @@ N016 · Mayo wrote that this view treats society as a horde of unorganised indiv
 N017 · Watch one exam detail carefully. Many banking exam questions link the money-only rabble hypothesis to Taylor's economic-man view and ask two things: what does the rabble hypothesis assume, and who criticised it?
 > 1 B: "Exam link: Rabble Hypothesis = disorganised crowd driven solely by self-interest / money · Criticised by Elton Mayo"
 
-N018 · Keep both answers locked in: the rabble hypothesis assumes workers are a disorganised crowd pursuing self-interest and money alone, and Elton Mayo is the thinker who named and tore it down.
+N018 · Remember both parts together: the rabble hypothesis assumes workers are a disorganised crowd pursuing self-interest and money alone, and Elton Mayo is the thinker who named and tore it down.
 > 1 G: highlight "Elton Mayo criticised the Rabble Hypothesis" [F2]
 
 N019 · Pause and think about Ramesh in his cabin. Notice how a manager's *belief* about human nature shapes every decision he makes. That brings us straight to Douglas McGregor in nineteen sixty.
@@ -129,19 +129,19 @@ N026 · Treat a capable officer like a Theory X shirker, and she soon acts like 
 N027 · Notice also that Theory X leans on tight external control and lower-level rewards like pay and job safety, while Theory Y taps higher-level drives like pride, creativity, and growth.
 > 1 N: "Theory X → external control · Theory Y → self-control & higher needs"
 
-N027a · Do not mix up motivation and morale. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
+N027a · Before we go on, one pair that papers like to mix up: motivation and morale. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
 
 > 1 C: "Motivation: one person's drive · Morale: the mood of the team"
 
-N027b · Four things lift morale, and a past paper gave all four. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their health, and let them take part. All four are correct.
+N027b · Four things lift morale, and a past paper gave all four. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their health, and let them take part.
 
 > 1 C: "Morale: share goals · value ideas · recognise milestones · wellness and participation"
 
-N027c · A paper put the same thing in other words: individual level and organisation level. At the individual level, ask what this one person needs. Growth, respect, money. At the organisation level, ask what the bank does for everybody: fair rewards, a good culture, a clear goal.
+N027c · Papers also speak of motivation at two levels: individual level and organisation level. At the individual level, ask what this one person needs. Growth, respect, money. At the organisation level, ask what the bank does for everybody: fair rewards, a good culture, a clear goal.
 
 > 1 C: "Individual level: one person's needs · Organisation level: rewards, culture, shared goal for all"
 
-N028 · Keep our first memory line: X watches the clock, Y trusts the mind.
+N028 · Now back to McGregor, with our first memory line: X watches the clock, Y trusts the mind.
 > 1 C: Hook 1 — "X watches the clock, Y trusts the mind"
 
 N029 · Quick check before we move on. Manoj, a branch head, believes his clerks will slack off unless he locks the attendance register at nine-thirty sharp and signs off every voucher himself. Which of McGregor's theories matches Manoj's belief?
@@ -277,13 +277,13 @@ N070 · And note one bridge forward: Herzberg's research directly inspired job e
 N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of satisfaction is no satisfaction, not dissatisfaction. And the opposite of dissatisfaction is no dissatisfaction, not satisfaction — two separate scales.
 > 1 B: "Satisfaction ↔ No Satisfaction · Dissatisfaction ↔ No Dissatisfaction"
 
-N071i · One more name from past papers, Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
+N071i · One more thinker wanted real, grown-up work for people, just like Herzberg: Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
 > 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
 
-N071k · One question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. And motivation has two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
+N071k · And here is a question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. And remember the two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
 > 1 C: "Motivation = the wish to work · Appraisal = measuring the result · Individual level: needs, goals · Organisation level: rewards, leadership, job design"
 
-N072 · Keep our fourth memory line for Herzberg: Hygiene stops the ache, Motivators light the spark.
+N072 · And for Herzberg, our fourth memory line: Hygiene stops the ache, Motivators light the spark.
 > 1 C: Hook 4 — "Hygiene stops the ache, Motivators light the spark"
 
 N073 · Now Ramesh looks across the Coimbatore hall at three different officers: Padma, Shalini, and Karim. All three work under the same manager and the same rules, yet each one lights up for a completely different reason.
@@ -366,8 +366,8 @@ N097 · Question one. Why did upgrading the air-conditioning, canteen, and conve
 N098 · Herzberg's Two-Factor Theory — those upgrades are Hygiene (maintenance) factors. Fixing them removed dissatisfaction and brought staff to neutral, without adding motivators. A common trap is calling the conveyance allowance a motivator; under Herzberg, pay and working conditions are hygiene factors.
 > 1 N: "Q1 Answer: Herzberg's Two-Factor · Hygiene / Maintenance factors ✓ (not Motivators)" [F6]
 
-N099 · Question two. Which of McClelland's three acquired needs is strongest in Swati?
-> 1 N: "Case Q2: Swati wants moderate targets, personal ownership & evening feedback — which need?" · H: 5 s
+N099 · Question two. Remember Swati, who wants clear weekly benchmarks, moderate stretch targets, and daily conversion feedback: which of McClelland's three acquired needs is strongest in her?
+> 1 N: "Case Q2: Swati wants moderate targets, personal ownership & evening feedback — which need?" · H: 8 s
 
 N100 · Need for Achievement. Moderate, achievable stretch targets, personal responsibility, and immediate feedback are the three hallmarks of high achievement motivation. Do not confuse this with Need for Power — Swati is measuring her own performance against a standard, not trying to direct or influence other staff.
 > 1 N: "Q2 Answer: McClelland's Need for Achievement (nAch) ✓ (not nPow)" [F8]
@@ -434,10 +434,11 @@ N119 · Content theories ask what motivates people; Process theories ask how mot
 ## Close
 
 N120 · Before we pack up, picture an empty map with Coimbatore branch at the centre and four blank arms. Say the four big blocks to yourself first.
-> 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 13 s
+> 1 S: blank Mind Map with "Coimbatore Branch · What Do People Want?" at centre and 4 empty branches · H: 18 s
 
 N121 · First, the shift from Taylor and the rabble hypothesis to Mayo and McGregor's Theory X and Theory Y. Second, Maslow's five steps — with his own non-rigid caveat — and Alderfer's three-band ERG bridge. Third, Herzberg's two separate scales of hygiene and motivators. Fourth, McClelland's three learned drives and the line separating content from process.
 > 1 M: reveal all 4 nodes "Taylor, Mayo, Rabble & Theory X/Y" · "Maslow 5 & Alderfer ERG" · "Herzberg 2 Scales" · "McClelland 3 Needs & Content vs Process"
+> 1 M: centre "Content Motivation Theories" · "Early Thinkers: Taylor 1911 time-motion misses the person; Fayol 5 functions, 14 principles, unity command; Elton Mayo 1945 Hawthorne criticised rabble hypothesis; Rabble hypothesis = unorganised money-only crowd" · "McGregor and Morale: Theory X controls, Theory Y trusts self-direction; Manager assumptions, not employee personality types (trap); Motivation = individual, Morale = whole team; Morale: goal, ideas, milestones, health participation" · "Maslow 1943 Hierarchy: Physiological, Safety, Social, Esteem, Self-actualisation; Satisfied need no longer motivates effort; Maslow warned order is not rigid" · "Alderfer 1969 ERG: Existence, Relatedness, Growth compress five steps; Multiple need levels activate at once; Frustration-regression slides down when Growth blocked" · "Herzberg 1959 Two-Factor: Hygiene context: pay, security, conditions, policy (trap); Motivators content: achievement, recognition, responsibility, growth; Two scales: opposite dissatisfaction is no dissatisfaction; Argyris: tight rules treat adults like children" · "McClelland Three Needs: Achievement: moderate risk, responsibility, rapid feedback; Affiliation wants warmth, avoids unpopular conflict; Institutional social power beats personal ego power; Content asks what, Process asks how"
 
 N122 · Take our four short lines with you. X watches the clock, Y trusts the mind. Bread, Shield, Bond, Pride, Peak: five steps up Maslow's ladder. Blocked at Growth, slide back down: that is Alderfer. Hygiene stops the ache, Motivators light the spark.
 > 1 C: 4-hook summary card

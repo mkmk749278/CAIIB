@@ -557,6 +557,8 @@ N128 · Both lines cross at the point of averages, correlation takes the common 
 
 > 128 G: Tick all four closing recall pillars
 
+> 1 M: centre "Linear Regression" · "Line Y on X: Y = a + byx × X; OLS minimises sum of squared vertical errors; Intercept a = meanY - byx×meanX; X and Y need not match units" · "Three Slope Formulas: Sum cross products / sum squared X; Covariance / variance of X (trap); r × (SD_Y / SD_X); Rearrange jumbled lines to isolate Y" · "Line X on Y: Cannot flip Y on X algebraically; Minimises horizontal errors, Y on bottom; Intercept = meanX - bxy×meanY; Both lines cross at (meanX, meanY)" · "Correlation from Slopes: r = root(byx × bxy); r takes common sign of slopes (trap); Product byx × bxy never exceeds 1; r=0 gives 90 degrees, +-1 coincides" · "Forecast Error and Limits: SE of estimate = root(SSE/(n-2)); SSE = sum(y²) - byx×sum(xy); Loses 2 degrees of freedom; Far beyond observed X is risky extrapolation"
+
 N129 · One tiny habit before you put your pen down: jot on the top corner of your rough sheet that Y on X keeps X on the bottom and X on Y keeps Y on the bottom.
 
 > 129 N: "Habit: Y on X → X below · X on Y → Y below"

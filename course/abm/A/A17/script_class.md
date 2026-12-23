@@ -522,6 +522,8 @@ N111 · Half the sum of the two limits gives the point estimate, half the gap gi
 
 > 1 G: "(L+U)÷2 = center | (U−L)÷2 = E | Reject true H₀ = Type I error"
 
+> 1 M: centre "Confidence Intervals" · "Meaning and Width: Point estimate plus-minus Z × SE; 95% describes method, not moving mean; Higher confidence widens net, SE unchanged; Bigger sample tightens net, 4x halves error" · "Critical Z Values: 90% two-sided Z = 1.645; 95% two-sided Z = 1.96 (trap); 99% two-sided Z = 2.58; 1SE 68.3%, 2SE 95.5%, 3SE 99.7%" · "CI for Mean: x-bar plus-minus Z × sigma/root(n); Apply FPC if without replacement and >5%; Small n<30, unknown sigma uses t(n-1)" · "CI for Proportion: p-hat = x / n; SE = root(p-hat(1-p-hat)/n); Interval = p-hat plus-minus Z × SE" · "Minimum Sample Size: Mean n = (Z×sigma/E)²; Proportion worst-case p = q = 0.50; Always round sample size up (trap)" · "Reverse CI and Errors: Point estimate = half sum of limits; Margin of Error = half limit gap; Type 1 alpha rejects true null; Type 2 beta misses false null"
+
 N112 · The near miss is grabbing one point six four five for a ninety-five per cent Confidence Interval or rounding a sample size down to the nearest integer—never let either slip past you.
 
 > 1 C: "Near-miss watch: 1.96 (not 1.645) for 95% CI | Round n UP"

@@ -432,6 +432,8 @@ N088 · Thirty days for RoC. And under SARFAESI: sixty to pay, fifteen to reply,
 
 > 1 C: "G: ''"
 
+> 1 M: centre "Charges and SARFAESI" · "Movables and Claims: Pledge: bank holds goods, Contract Act s172; Hypothecation: borrower holds goods, SARFAESI Act s2; Fixed charge: one asset, floating: changing stock; NWR pledged via WDRA, Assignment s38 LIC" · "Mortgages and Bank Rights: Six TPA mortgages: Simple, Conditional, Usufructuary, English; Equitable mortgage: deposit title deeds, plus Anomalous; General Lien s171 excludes lockers, safe custody; Set-off same right, Negative Lien no charge" · "Coverage and Registration: Security Coverage Ratio: current security by loan; RoC s77: companies register within 30 days; RoC late windows: 60 plus 60 days; Return personal loan deeds in 30 days" · "CERSAI Priority Rules: SARFAESI s20, run by Section 8 company; No CERSAI means no SARFAESI s26D (trap); CERSAI gives priority even over taxes s26E; Insolvency law overrides priority if case runs" · "SARFAESI Scope and Notice: 2002 Act, Authorised Officer Chief Manager plus; Exempt s31: farm land, pledge, <=1 lakh; Need 20% plus unpaid, NBFC 20 lakh; Joint lenders: 60% agrees, not 75% (trap)" · "SARFAESI Clocks and Appeals: s13(2) demand 60 days, reply objection 15; s13(4) possession: newspaper notice within 7 days; s14 DM order 30-60 days, sale 30/15; DRT 45 days, DRAT 30 days, 50%-25%"
+
 N089 · The papers are signed and the charges are registered. Now the money can go out. How does the bank make sure it goes where it should?
 
 > 1 C: "C: 'C19 Homework: How do banks safely disburse funds, share large loans & prevent diversion?'"

@@ -534,6 +534,8 @@ N119 · Those four rules are the Addition Rule for either-or, the Multiplication
 
 > 1 B: "1. Addition Rule · 2. Multiplication Rule · 3. Complement Rule · 4. Bayes' Theorem"
 
+> 1 M: centre "Probability and Bayes" · "Probability Foundations: Classical favorable/total, Empirical frequency, Subjective estimate; Every probability lies between 0 and 1; Sample space outcomes always sum to 1" · "Addition Rule: OR adds: mutually exclusive P(A)+P(B); Overlapping subtracts P(A and B) once" · "Multiplication Rule: AND multiplies: independent P(A)*P(B); Without replacement shrinks denominator each draw; Mutually exclusive does not mean independent (trap)" · "Complement Rule: P(at least one) = 1 - P(none); Faster than adding multiple success cases" · "Conditional and Bayes: P(B|A) = P(AB)/P(A), never flip given (trap); Thomas Bayes updates prior to posterior; 1,000-account tree: branch / sum of branches" · "Counting Rules: Combinations nCr: order does not matter; Permutations nPr: order matters"
+
 N120 · Here is one small habit to try at your desk this week: the next time a monthly NPA report splits bad loans across two channels, sketch a quick thousand-account tree on scrap paper before assuming the biggest volume channel is the real culprit.
 
 > 1 N: "Desk habit: Sketch a 1,000-account tree on your next channel-wise NPA sheet"

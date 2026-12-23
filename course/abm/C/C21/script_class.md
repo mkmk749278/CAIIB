@@ -356,6 +356,8 @@ N084 · From the day the money goes out. Five crore for the monthly report, thre
 
 > 1 G: reveal "Day 1 · CRILC ₹5 cr / RFA ₹3 cr in 7 days · LRM independent → Board / Board Committee"
 
+> 1 M: centre "Credit Monitoring and Audit" · "Day-One Monitoring: Starts on disbursement, not default (trap); Check end-use, security value, and business performance; Warning signs: late statements, bounces, missing GST; Higher limit for growing orders not warning" · "Five Monitoring Tools: Unit and godown inspection with own eyes; Monthly stock and book debts statement; Stock and receivables audit by outside CA; Quarterly QIS, monthly MSOD, plus annual review" · "CRILC Reporting Rules: Monthly report for Rs 5 crore plus; Count fund-based plus guarantees and LCs together; Weekly Friday report when large borrower defaults; Crop loans exempt, other farm loans included" · "Early Warning and Fraud: EWS system connected to Core Banking System; Suspected fraud marked as Red Flagged Account; RFA Rs 3 crore+, 7 days (trap); Old Rs 50 crore RFA limit gone" · "Loan Review Mechanism: Independent post-sanction Credit Audit of big loans; Cover 30% to 40% of loans yearly; Audit high-value loans within 3 months; Loan Review Officers report directly to Board"
+
 N085 · All this was one account. But a bank has lakhs of them. So how does it measure the risk of all its loans, and put a price on it? Think about that until we meet.
 
 > 1 C: "Homework for C22: Monitoring spots stress in one account — how do banks measure, price, and mitigate Credit Risk across an entire loan portfolio?"

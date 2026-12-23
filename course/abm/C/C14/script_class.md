@@ -80,7 +80,7 @@ N012d · Only the third, because there real money has been received and must go 
 
 > 1 C: "Advance payment guarantee = financial · bid bond, earnest money guarantee = performance" [CA25]
 
-N012e · Why does the exam care? Because of capital. A guarantee is only a promise, so the bank first turns it into a loan amount with the Credit Conversion Factor. Financial guarantee, one hundred per cent. Performance guarantee and bid bond, fifty. A short trade Letter of Credit, twenty.
+N012e · Why does the exam care? Because of capital. A guarantee is only a promise, so to work out how much capital the bank must set aside, it first turns that promise into a loan amount using the Credit Conversion Factor: one hundred per cent for a financial guarantee, fifty per cent for a performance guarantee or bid bond, and twenty per cent for a short-term trade Letter of Credit, which we will cover shortly.
 
 
 > 1 C: "CCF: financial guarantee 100 % · performance, bid bond 50 % · short-term trade LC 20 %" [CA25]
@@ -88,7 +88,7 @@ N012e · Why does the exam care? Because of capital. A guarantee is only a promi
 N012f · Now a sum. Milind's guarantee limit is one hundred lakh. Forty lakh is already in use. He has won a tender of five hundred lakh, and his bid bond is back. He must give five per cent as performance guarantee and ten per cent as advance payment guarantee. Is his limit enough?
 
 
-> 1 S: Given box "Limit ₹100 lakh · in use ₹40 lakh · tender ₹500 lakh · PG 5 % · APG 10 %" · H: 15 s
+> 1 S: Given box "Limit ₹100 lakh · in use ₹40 lakh · tender ₹500 lakh · PG 5 % · APG 10 %" · H: 20 s
 
 N012g · Five per cent of five hundred lakh is twenty-five lakh, and ten per cent is fifty lakh, making seventy-five lakh of new guarantees. Add the forty lakh already in use and you reach one hundred and fifteen lakh, so he is fifteen lakh short. The bid bond is back, so it is not counted any more.
 
@@ -104,7 +104,7 @@ N013 · Now return to Milind's plea. Under the Reserve Bank of India's Non-Fund 
 
 > 1 C: "C: RBI NFB Directions 2025 (eff. 1 Apr 2026) — Irrevocable · Unconditional · Incontrovertible"
 
-N014 · In plain words, irrevocable means the bank cannot cancel it on its own, and unconditional means the bank must pay without arguing the moment a valid claim arrives within the guarantee terms.
+N014 · In plain words, irrevocable means the bank cannot cancel it on its own, unconditional means it must pay without arguing once a valid claim arrives within the guarantee terms, and incontrovertible means the bank cannot dispute or question that valid claim.
 
 > 1 C: "N: Without demur = without raising objections or stalling"
 
@@ -166,15 +166,15 @@ N028 · Also, banks must never issue a guarantee promising to redeem deposits, c
 
 > 1 C: "N: No BG assuring repayment of deposits or bonds"
 
-N028b · And how long may a guarantee run? Old papers say, at most ten years. Today a commercial bank writes this into its own policy, together with the claim period. That is the extra time in which the department may still ask for the money. If a bank wants to close its door after a claim period, the Contract Act says it must be at least one year.
+N028b · Now, how long can a bank guarantee run? Old papers say at most ten years, but today each commercial bank writes this into its own policy, along with the claim period — the extra time in which the department may still ask for the money. Under the Contract Act, if a bank wants its liability to end after that claim period, the claim period must be at least one year.
 
 > 1 C: "Tenor: old rule 10 years; now the bank's own policy (from 1 Apr 2026) · claim period to end the bank's liability: at least 1 year (Contract Act s. 28, Exception 3)"
 
-N028c · And inflation? If steel and labour cost more, Milind's next contract is bigger, and five per cent of a bigger contract is a bigger guarantee. So the limit must grow, though he does no more work than before.
+N028c · One practical point on guarantee limits is inflation: if steel and labour cost more, Milind's next contract is bigger, so five per cent of that bigger contract means a bigger guarantee, and the limit must grow even though he does no more work than before.
 
 > 1 C: "Inflation → bigger contract values → bigger guarantees → bigger limit"
 
-N028a · Going back to corporate bonds, one permitted way a bank can support them is Partial Credit Enhancement, or PCE. Here the bank backs a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
+N028a · Earlier we saw that banks cannot guarantee corporate bonds, so the one permitted way a bank can support them is Partial Credit Enhancement, or PCE. Here the bank backs a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
 
 
 > 1 C: "PCE: a line of credit, not a guarantee · up to 50 % of the bond issue · all lenders together" [NFB Directions 2025 para 28]
@@ -261,13 +261,13 @@ N046b · If the steel comes from Korea, it is a foreign LC. The rules are the sa
 
 > 1 C: "Foreign LC: UCP 600 · SWIFT MT 700 · FEMA rules · 11 Incoterms 2020 (EXW FCA CPT CIP DAP DPU DDP | FAS FOB CFR CIF)"
 
-N046g · Four families are enough here. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier, and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
+N046g · Start with the four families first, and then we will quickly tag the eleven codes under them so you can spot them in the exam. With E, the buyer collects the goods at the factory. With F, the seller hands them to the carrier, and the buyer pays the freight. With C, the seller pays the freight, but the risk is already the buyer's. With D, the seller carries everything until the goods arrive.
 
 > 1 C: "E: EXW · F: FCA FAS FOB · C: CPT CIP CFR CIF (CIP, CIF: seller insures) · D: DAP DPU DDP · only sea: FAS FOB CFR CIF"
 
-N046h · A pump is sold on CIF terms. It falls into the sea in the middle of the way. Whose loss is it?
+N046h · Suppose a pump is sold on CIF — a C-family term — and it falls into the sea on the way. Whose loss is it?
 
-> 1 C: "CIF · lost at sea · whose risk?" · H: 4 s
+> 1 C: "CIF · lost at sea · whose risk?" · H: 8 s
 
 N046i · The buyer's. The risk passed when the pump was on board. But the seller had to buy the insurance, so the buyer claims there.
 
@@ -281,15 +281,15 @@ N046t · In between come five that people mix up. FCA, the seller gives the good
 
 > 1 C: "FCA Free Carrier · CPT Carriage Paid To · CIP Carriage and Insurance Paid To · DAP Delivered at Place (buyer unloads) · DPU Delivered at Place Unloaded (seller unloads; was DAT)"
 
-N046c · Now one quick LC check. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
+N046c · Before we leave foreign LCs, here is one quick check on a common LC phrase, with or without recourse. The seller's bank buys his papers without recourse, and then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
 
-> 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 4 s
+> 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 8 s
 
 N046d · No. Without recourse means nobody comes back to him. The loss stays with the bank that bought the papers. With recourse, he would have to return the money.
 
 > 1 C: "Without recourse: the buying bank bears it · with recourse: the seller returns the money"
 
-N046e · There is another way to pay for the Korean steel: buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
+N046e · Before we return to Jamshedpur, note one other way to pay for that Korean steel instead of an LC: buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
 
 > 1 C: "Buyer's credit = loan from abroad to the importer · non-capital goods: 1 year or operating cycle, whichever is less · capital goods: 3 years"
 
@@ -435,7 +435,7 @@ N079a · One small step can come after this. The customer puts his own money wit
 
 > 1 B: "LC 60 · margin 20 % = 12 · bank's net exposure = ₹48 lakh"
 
-N079b · And how much margin does RBI ask for on an ordinary guarantee? No number. The bank's own policy decides. One answer in the papers was one hundred ten per cent. That is one bank's habit, not a rule.
+N079b · What about margin on an ordinary guarantee — does RBI fix a minimum? No, the bank's own policy decides; if you see one hundred ten per cent in an old paper, that is just one bank's habit, not an RBI rule.
 
 > 1 C: "Margin on guarantees: bank's Board policy · RBI fixes it only for stockbrokers (50 % / 100 %) · '110 %' = recalled answer, bank policy"
 
@@ -495,15 +495,15 @@ N092 · Twelve LCs a year — three hundred sixty divided by thirty equals twelv
 
 > 1 C: "B: Q1 Answer — 360 ÷ 30 = 12 LCs/year (1 LC every month)"
 
-N092a · Karthikeyan's order size did not fall from the sky. There is a formula for the Economic Order Quantity: two, times yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then the square root.
+N092a · Before question two, a short stop. Where does Karthikeyan's order size come from? There is a formula for the Economic Order Quantity: two, times yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then the square root.
 
 
 > 1 C: "EOQ = √(2 × yearly demand × cost per order ÷ yearly holding cost per unit)"
 
-N092b · Say a shop sells twelve hundred bags a year. One order costs three hundred rupees. Keeping one bag for a year costs twenty rupees. How many bags should it order each time?
+N092b · Say a shop sells twelve hundred bags a year. One order costs three hundred rupees. Keeping one bag for a year costs twenty rupees. How many bags should it order each time? Pause the video if you need the calculator.
 
 
-> 1 S: Given box "Demand 1,200 · per order ₹300 · holding ₹20" · H: 12 s
+> 1 S: Given box "Demand 1,200 · per order ₹300 · holding ₹20" · H: 25 s
 
 N092c · Two times twelve hundred times three hundred is seven lakh twenty thousand. Divide by twenty, thirty-six thousand. The square root is about one hundred and ninety bags.
 
@@ -559,6 +559,8 @@ N102 · Before we close, try naming four things from memory: the two narrow cour
 N103 · Let us check them together: fraud and irretrievable harm are the two court exceptions; a Red Clause LC means a pre-shipment cash advance; UCP six hundred gives a maximum of five banking days; and devolvement converts a non-fund facility immediately into a fund-based advance.
 
 > 1 C: "B: 1. Fraud & Irretrievable harm · 2. Pre-shipment advance · 3. Max 5 banking days · 4. Instant fund-based advance"
+
+> 1 M: centre "Bank Guarantees and LCs" · "Bank Guarantee Types: Financial: 100% CCF, advance payment included; Performance and bid bond: 50% CCF (trap); Deferred Payment Guarantee appraised like term loan; Irrevocable, unconditional, stop only for fraud, harm" · "RBI Guarantee Safeguards: Issue only to funded borrowers unless exempt; No bond guarantees, Partial Credit Enhancement 50%; Claim period minimum 1 year under Contract; Broker client 50%/25%, proprietary 100%/50% cash" · "Letter of Credit Parties: UCP 600: deal only in documents (trap); Applicant, Issuing, Advising, Beneficiary, Confirming, Negotiating; Examine documents within 5 banking days maximum; Present within 21 days, SWIFT MT 700" · "LC Types and Trade: Red = pre-shipment cash, Green adds godown; Incoterms: E, F, C, D, 4 sea; Without recourse: buyer bank bears issuing default; Buyer credit: 1 year raw, 3 capital" · "LC Limit and EOQ: Monthly LC purchases times lead plus usance; Use only LC share, exclude cash purchases; EOQ: root of 2x demand x order/cost; Short trade LC carries 20% CCF" · "Devolvement and Co-Acceptance: Devolvement instantly becomes a fund-based loan; Co-accept only genuine trade bills with stock; Never co-accept accommodation or other-bank bills; No LOU or LOC for buyer credit"
 
 N104 · Next time you see a Bank Guarantee or Letter of Credit register at your branch, glance at the expiry date and the margin held — you will spot the real risk at a glance.
 

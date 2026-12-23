@@ -456,6 +456,8 @@ N100 · Every framework from today sits together on the card: Follett's three wa
 
 > 1 M: all 4 blocks populate in full on screen
 
+> 1 M: centre "Conflict Resolution Negotiation" · "Follett and LTR: Follett 1925: Domination, Compromise, Integration preferred (trap); Active listening = most vital manager attribute; Three-step LTR: Listen, Talk or Mediate, Resolve; Mediator helps agree, Arbitrator binds decision" · "Thomas-Kilmann 5 Modes: Axes: Assertiveness (self) vs Cooperativeness (other); Competing high-low compliance, Avoiding low-low trivial; Accommodating low-high yields, Compromising moderate-moderate middle; Collaborating high-high solves both sides fully" · "Blake-Mouton Grid 1964: Read Production first, People second (trap); 1,1 Impoverished, 1,9 Country Club, 9,1 Authority-Compliance; 5,5 Middle-of-the-Road, 9,9 Team Management ideal" · "Negotiation Approaches: Distributive fixed pie, win-lose, short-term; Integrative expandable pie, mutual gain, long-term; Fisher-Ury 1981 Principled: separate people from problem; Interests not positions, mutual options, objective criteria" · "BATNA and ZOPA: BATNA = Best Alternative To Negotiated Agreement; Keep BATNA private, sets Reservation walk-away price; ZOPA = buyer max minus seller min"
+
 N101 · One small practice step before you close your notebook: pick one real disagreement from your branch this past month, write down which Thomas–Kilmann mode was used, and check whether a different mode would have served better.
 
 > 1 N: "Desk step: map 1 real branch disagreement to its TKI mode"

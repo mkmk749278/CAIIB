@@ -445,6 +445,8 @@ N095 · Stock goes out, and debtors stay. It is only a yardstick. Profit after t
 
 > 1 G: "1. Stock out, debtors in · 2. 1.33 = yardstick, not law · 3. PAT + depreciation + interest · 4. Margin × Asset turnover × Equity multiplier"
 
+> 1 M: centre "Financial Ratio Analysis" · "Liquidity Ratios: Current Ratio current assets over liabilities; One point three three yardstick not law; Quick Ratio drops stock keeps debtors (trap); Same change above one reverses below" · "Leverage Ratios: Debt to Equity long-term debt over TNW; TOL to TNW counts all outside liabilities; Total tangible assets excludes goodwill fictitious" · "Coverage Ratios: Interest Coverage equals EBIT over interest; DSCR PAT plus depreciation plus interest; Divide DSCR by interest plus principal; Multi-year DSCR sum totals never average (trap)" · "Activity Turnover Ratios: Inventory Turnover COGS over average stock; Debtors Turnover credit sales over debtors; Days equals 360 or 365 over turnover" · "Profitability and DuPont: Gross operating net margin exclude interest; ROCE EBIT over capital ROE PAT TNW; DuPont margin times turnover times multiplier; Asset turnover also called project turnover" · "Share and Project Ratios: EPS PAT minus preference over shares; PE Ratio share price over EPS; Vanquish Ratio long-term debt over EBITDA; Break-even and margin of safety"
+
 N097 · One doubt before we stop. All these ratios come from the borrower's own balance sheet. What if he has dressed it up for thirty-first March? Keep that doubt with you.
 
 > 1 S: "Bridge to next class · Window dressing & related-party red flags"

@@ -557,6 +557,8 @@ N113 · First, simple and grouped arithmetic mean using class marks and the step
 
 > 1 M: reveal 4 nodes "Simple & Grouped Mean" · "Missing Frequency" · "Corrected Mean" · "Combined & Reverse Mean"
 
+> 1 M: centre "Arithmetic Mean" · "Ungrouped Mean: Mean = sum divided by count; Sum of deviations always equals zero; Squared deviations minimum, sensitive to outliers; Changes with both origin and scale" · "Grouped Mean: Multiply midpoint by f, divide by N; Inclusive class midpoints stay unchanged; Step-deviation: A + (sum fd/N)*i (trap); Cannot calculate on open-ended class tables" · "Missing Frequency: Mean times total equals sum of fm; Use total count equation for two stains; AP missing term = (first + last)/2" · "Corrected Mean: Wrong mean times count gives wrong total; Drop wrong value, add right, divide again" · "Combined Mean: Total first, never average group means (trap); Convert mixed units before adding totals; Reverse-solve by subtracting known total and count; Weighted mean weights values by importance"
+
 N114 · Keep our four rules handy. Add all and divide by count — deviations around the mean always cancel to zero. Multiply midpoint by frequency and divide the sum by total count. For a wrong entry: multiply the wrong mean by count, drop the wrong figure, add the right one, and divide again. For combined mean: find total first and count next — never average two averages unless the headcounts match.
 
 > 1 C: 4-hook summary card

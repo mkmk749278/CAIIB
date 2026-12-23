@@ -26,7 +26,7 @@ N004 · Bhimrao owes twelve lakh rupees, with no security, and he has closed his
 
 > 1 C: "Bhimrao: ₹12 lakh, no security · Sadanand: ₹1.40 crore, shop mortgaged · Purandar Alloys: ₹1,800 crore to all banks, ₹400 crore to us"
 
-N005 · Omkar says, send all three to the Tribunal. Let us see if he can.
+N005 · Omkar says, send all three to the recovery tribunal. Let us see if he can.
 
 > 1 C: "Omkar: 'Send all three to the Tribunal.'"
 
@@ -89,7 +89,7 @@ N014 · To the DRT. SARFAESI is closed because of the farm land, and the amount 
 
 ## Settling for less, and writing off
 
-N015 · Sometimes the best answer is to talk. Vaishali puts one more file on the desk, Hirabai's. She owes forty-five lakh rupees on a house loan. She says, I can bring thirty-six lakh in two months, please close the loan. If the bank agrees, it is a compromise settlement. People also call it a one-time settlement.
+N015 · Sometimes the best answer is to talk. Vaishali pulls out one extra file for this, Hirabai's. She owes forty-five lakh rupees on a house loan. She says, I can bring thirty-six lakh in two months, please close the loan. If the bank agrees, it is a compromise settlement. People also call it a one-time settlement.
 
 > 1 C: "Hirabai: owes ₹45 lakh · offers ₹36 lakh in 2 months · Compromise settlement (one-time settlement)"
 
@@ -104,7 +104,7 @@ N017 · The officer who gave the loan cannot approve the settlement; somebody at
 
 > 1 C: "Approval: at least one level higher, not the sanctioning officer · new loan only after 12 months (farm credit: Board decides)"
 
-N018 · Now Bhimrao again. The bank has already set aside the full twelve lakh for his loan. It removes the loan from its books. This is a technical write-off. Omkar asks, so he need not pay any more?
+N018 · Now, what if a borrower cannot settle at all — let us come back to Bhimrao. The bank has already set aside the full twelve lakh for his loan. It removes the loan from its books. This is a technical write-off. Omkar asks, so he need not pay any more?
 
 > 1 C: "Bhimrao: ₹12 lakh, fully provided · technical write-off · Is he free?" · H: 5 s
 
@@ -122,7 +122,7 @@ N021 · The loans fall by forty, to one hundred sixty. The provisions also fall 
 
 N021p · And if not everything was set aside? A loan of ten crore, with six set aside. The bank writes it off. How much goes out of this year's profit?
 
-> 1 B: "Loan 10 · provision held 6 · write-off → charge to profit = ?" · H: 4 s
+> 1 B: "Loan 10 · provision held 6 · write-off → charge to profit = ?" · H: 8 s
 
 N021q · Only the four that were missing.
 
@@ -152,7 +152,7 @@ N021r · Some customers also have an insurance for the loan. If they die, or los
 
 > 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
 
-N021s · It does not pay for everything. The policy names the events, and often there is a waiting time at the start, and a highest amount. An illness that he hid is usually not covered. And the bank may offer this insurance, but it cannot force it on him.
+N021s · It does not pay for everything. The policy names the covered events, and often has a waiting period at the start and a maximum payout limit. An illness that he hid is usually not covered.
 
 > 1 C: "Loan payment protection: death, disability, job loss · waiting period, limit, exclusions · voluntary, never forced with the loan"
 
@@ -174,7 +174,7 @@ N021k · Neither. Fraud and wilful default are shut out. There is one door: if t
 
 > 1 C: "Fraud, wilful default: no restructuring · exception: complete change of owners" [paras 84–85]
 
-N021h · Small firms have their own scheme, of seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore, and decides: correct it, restructure it, or recover the money.
+N021h · Before we move to big corporate loans, remember that small firms have their own restructuring scheme, issued on seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore, and decides: correct it, restructure it, or recover the money.
 > 1 C: "MSME revival framework (17 March 2016): loans up to ₹25 crore · committee · rectification, restructuring, recovery"
 
 ## The big borrower and the calendar

@@ -503,6 +503,8 @@ N114 · Binomial needs fixed n independent yes-or-no trials with Variance smalle
 
 > 1 G: "4 core rules recapped"
 
+> 1 M: centre "Binomial and Poisson" · "Binomial BINS Conditions: Binary two outcomes; Independent trials; Fixed count n; Same probability p, q=1-p" · "Binomial Probability: P(r) = nCr pʳ qⁿ⁻ʳ; At least one = 1 - P(0); At most one includes P(0) (trap)" · "Binomial Spread and Mode: Mean = np, Variance = npq; Variance always below mean; Reverse q = Variance / Mean; Mode m=(n+1)p, integer bimodal (trap)" · "Poisson Distribution: Rare events in fixed window; Mean = Variance = lambda; SD = root(lambda), e = 2.718; P(x) = e to the power -lambda lambdaˣ / x!" · "Poisson Scaling and Bridge: Scale lambda before computing probability; Large n, small p: lambda = np; Recurrence: P(x) = P(x-1) lambda/x" · "Skewness and Kurtosis: Binomial skew = (q-p)/root(npq); Binomial kurtosis = 3 + (1-6pq)/npq; Poisson skew = 1/root(lambda); Poisson kurtosis = 3 + 1/lambda"
+
 N115 · Watch two slips: picking four point five as the Binomial mode for eight trials at half probability, and forgetting P of zero inside an at-most Poisson sum.
 
 > 1 C: "Near-miss watch: Floor non-integer mode (4.5 → 4) | Always include P(0)"

@@ -461,6 +461,8 @@ N105 · Now let us circle right back to Dheeraj's opening puzzle at Gomti Bank, 
 
 > 1 S: Alka, Dheeraj, and Farooq wrap up at Lucknow desk with both sheets reconciled
 
+> 1 M: centre "CLT and FPC" · "Central Limit Theorem: Single loans stay skewed, averages bell; Sample means centre at population mu; Spread of means is SE = sigma/root(n); SE always smaller than sigma" · "CLT Sample Size Rule: Normal parent exact normal for any n; Skewed parent needs n >= 30 (trap); Past exam decoy claims n >= 50" · "CLT Z-Score Steps: Compute SE = sigma/root(n) first; z = (x-bar - mu) / SE; Never divide by raw sigma; Read tail as 0.50 minus table area" · "Finite Population Multiplier: FPC = root((N-n)/(N-1)); Always <= 1, shrinks Standard Error; Forgetting square root is common blunder (trap); Full census n=N gives SE=0" · "Two FPC Gatekeeper Keys: Key 1: sampling without replacement; Key 2: sampling fraction n/N > 5%; Both keys must turn together; With replacement drops FPC completely"
+
 N106 · Here is your one-line homework to bring into next class — jot it down cleanly before you close your notebook.
 
 > 1 C: "Homework for A16: If you sample n = 50 accounts without replacement from a branch of N = 2,000 accounts, what is n/N in %, and do you need the Finite Population Multiplier?"

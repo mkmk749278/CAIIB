@@ -471,6 +471,8 @@ N092 · First, verify that all probabilities add to one; second, compute Expecte
 
 > 1 B: "1. Check ∑P=1 · 2. E(X)=∑xP · 3. Var=E(X²)−μ² & SD=√Var · 4. a+bX rules"
 
+> 1 M: centre "Random Variables and Expectation" · "Discrete vs Continuous: Discrete counts jumps, Continuous measures smooth range; Continuous exact point probability = 0 (trap)" · "Distribution Functions: PMF discrete chance, PDF area equals chance; CDF F(x) = running total P(X<=x); Valid table: 0<=P<=1, total sums to 1; Exponential survival: P(T>t) = e to the power -t/mean" · "Expected Value: E(X) = sum of x*P(x); Probability-weighted long-run average outcome" · "Variance SD Bernoulli: Var(X) = E(X²) - [E(X)]²; SD = sqrt(Var), Standard Error = SD/sqrt(n); Bernoulli yes/no trial: Variance = p*q" · "Linear Rules: Y = a+bX: Mean = a+b*E(X); Constant a vanishes from spread (trap); SD(Y) = |b|*SD(X), Var(Y) = b²*Var(X)"
+
 N093 · Try this one small habit at your desk this week: whenever a new deposit or loan pitch quotes an average return across optimistic, normal, and downturn scenarios, ask to see the probability weight on each row before trusting the headline number.
 
 > 1 N: "Desk habit: Always ask for scenario probabilities behind any projected return"

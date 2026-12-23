@@ -308,6 +308,8 @@ N070 · It falls, because the same rupee completes more cycles in a year.
 
 > 1 G: "Recall 3: Shorter cycle → more cycles/year → lower working capital needed"
 
+> 1 M: centre "Working Capital Operating Cycle" · "Gross Operating Cycle: Raw material plus WIP plus finished; Add debtors collection period in days; Days from raw material to cash" · "Net Operating Cycle: Subtract creditors payment period from Gross (trap); Also called cash conversion cycle; Suppliers fund those days not borrower" · "Days to Rupee Requirement: Cycles equal 360 or 365 over Net; Working capital equals operating cost over cycles; Shorter cycle means fewer rupees borrowed; Compare cycle against same industry peers" · "Gross vs Net WC: Gross Working Capital equals Current Assets; NWC equals Current Assets minus Liabilities; NWC also long-term sources minus uses; Cash credit short-term excluded from long-term" · "Layers and Liquidity Yardstick: Permanent core funded by long-term funds; Seasonal temporary bulge funded by bank; 25% NWC gives 1.33 Current Ratio; Dead stock makes 2:1 ratio misleading (trap)"
+
 N071 · Carry this question into our next class: once you know how much working capital a business needs, how do banks calculate the exact Maximum Permissible Bank Finance, MPBF for short, using the Turnover, Tandon, and Cash Budget methods?
 
 > 1 C: "Next-class homework (Plan C10): 'Once you know how much working capital a business needs, how do banks calculate the exact Maximum Permissible Bank Finance (MPBF) using Tandon, Nayak, and Cash Budget methods?'"

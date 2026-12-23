@@ -389,6 +389,8 @@ N082 · Check your three answers: above two crore rupees, software firms use the
 
 > 1 M: reveal all 3 boxes "Monthly Cash Budget" · "≥ ₹150 cr → ≥ 60% WCL (excl. export & inland bills)" · "CP: 7 days–1 yr · A3"
 
+> 1 M: centre "Corporate Working Capital" · "Software Firm Finance: Up to Rs 2 crore: 20% turnover; Above Rs 2 crore: monthly cash budget; Risks: attrition, client concentration, IP disputes; ECGC cover and export credit rates" · "RBI Loan System: Banking system limit Rs 150 crore plus; Exclude export and inland bills first (trap); Minimum 60% loan, maximum 40% Cash Credit; Minimum tenor 7 days, per bank level" · "Packing Credit Basics: Pre-shipment loan closed by export bill; No papers in 360 days loses concession; Running account closes oldest loan, PCFC dollars; Deduct freight, insurance, then apply margin" · "Exemptions and Undrawn CC: Exempt: intra-day, Food Credit, CCPs, overseas branches; Undrawn CC: 20% Credit Conversion Factor (trap); Bank investment in CP counts as loan" · "Commercial Paper Rules: Unsecured promissory note, minimum Rs 5 lakh; Tenor 7 days to 1 year maximum; Standard accounts, minimum rating A3, bank IPA; No underwriting, options, grace, 25% individual cap" · "CP Issue and Default: LLP or society needs Rs 100 crore; Settle within 4 working days, buyback 7; Default bars new issue for 6 months"
+
 N083 · Next time you review any corporate working capital sanction note at your desk, glance first at the total banking-system limit and check whether export credit and inland bills were taken out before computing the loan share.
 
 > 1 C: desk habit "Check total banking-system WC ≥ ₹150 cr · carve out export & inland bills first"

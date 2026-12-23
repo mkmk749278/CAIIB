@@ -599,6 +599,8 @@ N138 · And stock goes in at cost or NRV, whichever is lower. Raw material stays
 
 > 1 C: "RECALL 4: AS 2 — Lower of Cost & NRV; RM at cost if FG sells ≥ cost."
 
+> 1 M: centre "Financial Statements Basics" · "Five Financial Statements: Section 2(40) Balance Sheet and P&L; Cash Flow and Changes in Equity; Explanatory Notes policies contingent liabilities; Section 128 accrual Section 129 true fair" · "Cash Flow Exemption: Exempt OPC Small Dormant private start-up; Small capital ten turnover hundred crore (trap); Both small company limits must hold; Bank can still demand Cash Flow" · "Users of Accounts: Internal users management and employees; External users bankers investors creditors tax; Customers and credit rating agencies" · "Core Accounting Concepts: Business Entity Money Measurement Going Concern; Accounting Period Historical Cost Dual Aspect; Accrual Matching Realisation upon delivery; Personal receiver Real in Nominal expenses" · "Conventions and AS 1: Prudence Consistency Full Disclosure Materiality; AS 1 Going Concern Consistency Accrual; Prudence not fundamental assumption (trap); Substance over Form guides policy choice" · "AS 2 Stock Valuation: Lower of Cost or NRV; NRV selling price minus completion selling costs; Raw materials cost if finished profitable; Overstated stock inflates profit Drawing Power"
+
 N139 · Before we wrap up, take one homework question with you for next time. The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?
 
 > 1 C: "HOMEWORK: 'The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?'"

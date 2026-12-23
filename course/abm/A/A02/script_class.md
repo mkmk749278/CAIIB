@@ -536,6 +536,8 @@ N116 · Let us review the four steps on the card in front of you. First comes ga
 
 > 1 M: reveal all 4 nodes "Collect & Classify" · "Width, Limits & Midpoint" · "CF, RF & Density" · "Histogram, Polygon & Ogive"
 
+> 1 M: centre "Data and Frequency Tables" · "Data Collection: Primary = fresh, Secondary = already collected; Direct personal, indirect oral, telephone, observation; Mailed questionnaire starts with pilot survey" · "Classification Bases: Geographical by place, chronological by time; Qualitative by attribute, quantitative by number" · "Table Parts: Number, title, headnote, body, footnote, source; Stub = row heading, Caption = column; One-way, two-way, and many-way tables" · "Frequency Table: Class width = range divided by classes; Exclusive kicks upper limit to next class; Inclusive adds 0.5 for actual class limits; Class mark = midpoint, spot extreme outliers" · "Cumulative and Density: Less-than table: subtract previous row (trap); More-than sums down, relative = f/N; Frequency density = f/width (trap)" · "Statistical Charts: Histogram touches, uses density, shows mode; Frequency polygon joins midpoints to compare; Less-than and more-than ogives meet at median"
+
 N117 · Carry these four lines in your pocket. Stub starts the row, Caption crowns the column. Exclusive kicks the upper limit up; Inclusive keeps both ends inside. Divide by total for share, divide by width for density. Less-than rises on upper walls, More-than falls on lower walls, and where they meet is the Median.
 
 > 1 C: 4-hook summary card

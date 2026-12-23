@@ -427,6 +427,8 @@ N100 · A point estimate gives only a single number with no built-in measure of 
 
 > 1 B: "Tick 4: Point estimate has no precision band → leads to Interval Estimation in A17 ✓"
 
+> 1 M: centre "Point Estimation" · "Estimator vs Estimate: Estimator is formula, a random variable; Estimate is specific value from sample; Recipe vs dish on the plate" · "Point vs Interval: Point gives one single best-guess number; No built-in signal of sampling error; Interval gives range with confidence level" · "Four Estimator Qualities: Unbiased: E(theta-hat) = theta at fixed n; Efficient: smallest variance among unbiased; Consistent: closes in as n grows (trap); Sufficient: uses every drop of sample info" · "Mean and Variance Estimates: Sample mean x-bar estimates population mu; Unbiased s² divides by n-1 (trap); Dividing by n underestimates true variance; Sample SD s = root(s²)" · "Proportion Point Estimate: Sample proportion p-hat = x / n; Unbiased estimate of population proportion p; Small sample best mean estimate is x-bar"
+
 N101 · That brings us straight to your homework for our next class, where we will build confidence intervals step by step.
 
 > 1 C: "Homework card: 'A branch's point estimate of average SME loan size is ₹45 lakh from a sample of n = 64 loans (σ = ₹16 lakh). Why is ₹45 lakh alone risky to report to the Credit Committee without a ± margin of error?'"

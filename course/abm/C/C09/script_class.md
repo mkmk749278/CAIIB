@@ -452,6 +452,8 @@ N109 · Net profit rising while operating cash flow falls warns of paper profit;
 
 > 1 G: "Recap: Profit↑/OCF↓ · Ordinary course + Arm's length (still disclose under AS 18) · Lender/Union/Utility/1 common director excluded"
 
+> 1 M: centre "Creative Accounting and RPTs" · "Window Dressing vs Fraud: Thirty-first March illusion check fifth April; Window dressing grey area fraud forged; Rising profit negative operating cash warns (trap)" · "Balance Sheet Tricks: Channel stuffing violates AS 9 GST mismatch; Capitalising repairs stretching life violates AS 10; AS 6 depreciation merged into AS 10; Evergreening debtors hiding AS 29 provisions" · "Related Party Section 2(76): Directors KMP relatives partnership private companies; Public company director plus over 2%; Holding subsidiary associate and fellow subsidiary; Brother-in-law excluded from Act relative list" · "Ind AS 24 Exclusions: Shared director not automatic Ind AS 24; Joint venture partners lenders trade unions; Public utilities single big customer excluded" · "Section 188 Approvals: Board approval unless ordinary arm's-length; Prior ordinary resolution above rule thresholds; Goods services 10% turnover property net worth; Office of profit over 2.5 lakh monthly" · "Penalties Disclosures Round-Tripping: Related shareholder barred except private 90%; Ratify three months penalty 25L or 5L; AS 18 disclosure required even arm's-length (trap); Round-trip circular trading fabricates turnover debtors"
+
 N110 · The next time you pick up a renewal file at your branch, pull the bank statement for the first five days of April before you celebrate a clean thirty-first March ratio.
 
 > 1 N: "Desk habit: Check 28 March to 5 April cash credit movement before trusting 31 March ratios"

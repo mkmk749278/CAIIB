@@ -489,6 +489,8 @@ N104 · Back in Lucknow, Alka now has a clean separation of all four forces insi
 
 > 1 S: Alka, Dheeraj, and Farooq file the decomposed 5-year Lucknow deposit report for Kalpana
 
+> 1 M: centre "Time Series Analysis" · "Four Components TSCI: Secular Trend T long-term direction; Seasonal S repeats inside one year; Cyclical C past one year, four phases; Irregular I one-off shocks, residual isolates C" · "Decomposition Models: Additive Y = T+S+C+I; Multiplicative Y = T×S×C×I; Multiplicative default in banking; Quarterly indices sum 400, monthly 1200" · "Freehand and Semi-Averages: Freehand curve quick but subjective; Semi-averages split series into two halves; Odd years discard middle year completely; Annual rise = gap / midpoint difference" · "Moving Averages: Smooths seasonal, cyclical, irregular noise; Never eliminates secular trend (trap); Odd period sits on middle year; Even period centres in two-period pairs" · "Least Squares Trend: Yc = a+bX minimises squared gaps; Shortcuts require sum of X=0 (trap); a = sum(Y)/n, b = sum(XY)/sum(X²); Even years step by twos: -3,-1,+1,+3" · "Parabola and Trend Share: Curved trend uses second-degree parabola; Centred parabola keeps b = sum(XY)/sum(X²); Percentage of Trend = (Y/Yc)×100"
+
 N105 · Here is your one-line homework to bring into next class — write it cleanly at the foot of your page.
 
 > 1 C: "Homework for A21: In a 6-year time series (even n = 6), what coded X-values can you assign so that ΣX = 0 without using decimals?"

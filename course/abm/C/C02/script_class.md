@@ -507,6 +507,8 @@ N112 · A company and an LLP are separate persons; a sole proprietorship is not.
 
 > 1 C: "G: All four on the board"
 
+> 1 M: centre "Borrowers and Credit Facilities" · "Individuals and Proprietors: Contract Act 1872 minor loan void; No ratification at eighteen guardian signs; Proprietorship not separate unlimited personal liability" · "Partnership Firms: Partnership Act 1932 joint several liability; Section 19 no mortgage personal account (trap); Section 22 execute in firm name" · "LLP Structure: LLP Act 2008 limited perpetual corporate; Two partners two designated one resident; Section 5 excludes ordinary partnership firm" · "Companies Act 2013: MOA objects AOA rules Section 179(3); Section 180(1)(c) three-fourths special resolution ceiling; Paid-up capital free reserves securities premium; Capex temporary loans count private default (trap)" · "HUF Trusts Societies: HUF Hindu law Karta unlimited liability; Coparceners liability limited to family share; Trusts societies need deed bye-law power" · "Fund vs Non-Fund: Fund-based cash day one CC OD; Demand term loans sight usance bills; Non-fund contingent BG LC Co-acceptance" · "Bank Credit Policy: Board-approved policy reviewed every year; Exposure ceilings delegation total borrower exposure; Risk pricing cash-flow appraisal monitoring recovery"
+
 N113 · Next time you open a real loan file at your branch, spot two things — the borrower's constitutional paper and whether each limit is fund-based or non-fund-based.
 
 > 1 C: "N: Branch habit: spot constitutional paper + fund vs non-fund split"

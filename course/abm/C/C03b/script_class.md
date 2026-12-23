@@ -525,6 +525,8 @@ N104 · At most seventy-five per cent bank funding, with consolidated debt-to-eq
 
 > 1 G: "Recall 3: ≤ 75% bank funding · Consolidated D/E ≤ 3:1"
 
+> 1 M: centre "Exposure and Lending Limits" · "Large Exposure Framework: Tier 1 base never Tier 2 (trap); Large exposure ten percent Tier 1; Single twenty plus five group twenty-five; NBFC twenty group twenty-five gold seven-point-five" · "LTV and Capital: Minimum CET1 five-point-five Tier 1 seven; CRAR nine percent specified borrower removed; Home LTV ninety eighty seventy-five percent; Gold LTV eighty-five eighty seventy-five percent" · "Shares CME Section 19(2): Total CME forty direct equity twenty percent; Section 19(2) thirty percent lower cap; Shares sixty MF seventy-five debt eighty-five; Retail cap one crore IPO twenty-five lakh" · "Broker and Share Rules: Stockbroker guarantee fifty margin twenty-five cash; No partly paid or locked-in shares" · "Statutory Bans BR Act: Section 20(1)(a) bans own shares (trap); Section 20(1)(b) bans directors connected firms; Exemptions own FD G-Sec cash-backed guarantee; Section 20A debt waiver needs RBI approval" · "RBI Prohibitions and Acquisitions: No buy-back bullion raw land other FDs; Acquisition net worth five hundred crore; Three-year PAT bank funds seventy-five percent; Debt equity three to one CME twenty"
+
 N105 · Here is your question to carry into our next class. The loan has passed all these gates. Now what may the bank ask for it? Who decides the interest rate, the bank alone, or RBI?
 
 > 1 C: "Next-class homework: 'Who decides the interest rate of a loan, the bank alone or RBI?'"

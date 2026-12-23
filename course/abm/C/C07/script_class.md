@@ -461,6 +461,8 @@ N103 · Because fixed costs stay put even when sales and variable costs shrink, 
 
 > 1 C: "B: Fixed costs stay unchanged"
 
+> 1 M: centre "Projections and CMA Rearrangement" · "Banker Lens and Tools: Owners read ceiling bankers read floor; Common-size sales or balance sheet hundred; Trend analysis base year hundred pyramid" · "Testing Projection Guesses: Verify sales jump with confirmed orders; Check stock debtor days against norms; Fast growth without capital causes overtrading (trap); Sanction on banker adjusted stressed figures" · "Sensitivity What-If Analysis: Contribution equals sales minus variable costs; Fixed costs stay put when sales drop; Small sales dip hits profit harder (trap); Raw material price rise shrinks profit" · "Four CMA Rearrangements: Twelve-month term loan into current liabilities; Debtors over six months into non-current; Dead stock shifted to non-current assets; Deduct goodwill fictitious items for TNW" · "Law vs CMA Practice: Twelve-month debt is Schedule Three law; Slow debtors dead stock banker caution; Rearrangement shrinks Net Working Capital cushion"
+
 N104 · Before you leave, here is your homework question to carry into our next class: once you have rearranged the Balance Sheet into clean CMA numbers, which exact ratios measure Liquidity, Solvency, Activity, and Profitability, and how does DuPont link them?
 
 > 1 C: "C: C07 Homework → Next Class (C08): Liquidity, Solvency, Activity & Profitability Ratios + DuPont"

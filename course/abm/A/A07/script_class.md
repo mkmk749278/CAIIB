@@ -400,6 +400,8 @@ N088 · First, ungrouped variance and standard deviation — using N for a popul
 
 > 1 M: reveal 4 nodes "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
 
+> 1 M: centre "Standard Deviation and CV" · "Ungrouped Variance SD: Population divides by N, sample n-1 (trap); Variance never negative, SD = square root; Shortcut: sum x² - n*mean²" · "Grouped Standard Deviation: Sum f*(m-mean)² divided by total N; Shortcut: sum f*m² - N*mean²" · "Shift Scale Combined: Identical values give zero spread; Adding constant leaves SD and variance unchanged; Multiply by k: SD*|k|, variance*k²; Combined variance adds within and between groups" · "CV and Standard Error: CV = (SD/Mean)*100, lower CV steadier (trap); Coefficient of SD = SD/Mean, needs Mean>0; Back-solve Mean = (SD/CV)*100; Standard Error = SD / sqrt(n)"
+
 N090 · One quick practice sum for your desk before we meet again: two equity funds both show an identical coefficient of variation of twenty-five per cent, but Fund One averages twelve per cent return while Fund Two averages sixteen per cent return. Work out the standard deviation of each fund on your basic calculator.
 
 > 1 C: homework card "Both funds CV = 25% · Fund 1 Mean = 12% · Fund 2 Mean = 16% → Find SD of each" · C: "You can now (A3.10): Compute population & sample SD/Variance (raw & grouped) · Apply shift & scale rules · Compare consistency via CV & back-solve Mean/SD"

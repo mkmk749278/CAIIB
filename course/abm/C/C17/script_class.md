@@ -405,6 +405,8 @@ N093 · Fifty per cent under PPP, and seventy-five for the others. In toll it is
 
 > 1 C: "G: 'Hooks 1 & 2 anchored'"
 
+> 1 M: centre "Project Finance 2025" · "Project Finance Rules: Effective 1 October 2025, SPV separates cash; 51% plus repayment from project, harmonised list; Three phases: design, construction, operation, 90% closure; Repayment plus moratorium within 85% economic life" · "Land and Lender Share: Land before disbursement: 50% PPP, 75% others; Power transmission land decided by lender; Min share: 10% up to 1500 crore; Above 1500 crore: 5% or 150 crore" · "Road PPP Models: BOT-Toll: builder collects toll, bears traffic risk; BOT-Annuity: fixed NHAI payments, authority traffic risk; HAM: 40% govt, 60% builder, NHAI risk; NIP list, PM Gati Shakti, VGF grant" · "DCCO Deferment Limits: Delay: 30-day review, 180-day plan or NPA; Deferment: 3 years infra, 2 others (trap); Cost overrun: 10% Standby Credit plus IDC; Scope change 25% plus cost: once only" · "Standard Asset Provisioning: Construction: 1% infra/housing, 1.25% other CRE; Operational: 0.40% infra, 0.75% housing, 1% CRE; Quarterly deferment: 0.375% infra, 0.5625% others (trap); Extra provision reversed once project opens" · "Solving ALM Risk: Take-out finance: IIFCL or NaBFID buys loan; Unconditional shifts credit risk, conditional needs targets; 5/25 scheme: 25-year loan refinanced every 5; Partial Credit Enhancement lifts project bond ratings"
+
 N095 · Now a question for next time. A loan is sanctioned. Which papers, and whose guarantee, will let the bank recover its money in court?
 
 > 1 C: "C: 'C17 Homework: What legal documents & third-party guarantee clauses ensure court-enforceable recovery?'"

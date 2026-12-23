@@ -391,6 +391,8 @@ N086 · Outlay of funds on day one—and the bank's DPG liability reduces progre
 
 > 1 G: "Recall 3: Outlay of funds · Liability reduces with each paid instalment"
 
+> 1 M: centre "Term Loans and DPG" · "Term Loan Repayment: Repaid from future cash accruals, not asset; Cash accruals = PAT plus depreciation (trap); Moratorium pauses principal, never pauses interest (trap); Repayment: equal principal, EMI, step-up, ballooning" · "Margin, Security, ALM: Promoter margin: upfront, staged, or proportionate; Security: hypothecation of machines, mortgage land; Any sound business entity can borrow; Short deposits funding long loans creates ALM" · "Deferred Payment Guarantee: Backs multi-year instalments for capital machinery; Differs from term loan in day-one outlay; Appraise like term loan, full cash default; Liability shrinks as each instalment is paid" · "Term vs Project Appraisal: Term Loan Appraisal: existing firm, one asset; Project Finance: 51% plus from project cash; Four pillars: technical, market, managerial, financial; Break-even and sensitivity sit in market/financial" · "Benchmarks and PLI Scheme: Typical debt-to-equity 2:1, infrastructure often 3:1; Typical DSCR around 1.5, banking habit; PLI: 14 sectors, Rs 1.97 lakh crore"
+
 N087 · Carry this question into our next class: Sarang Pumps' winding machine promises extra cash for four years. How does an officer test, on a basic calculator, whether that cash covers the bank every single year?
 
 > 1 C: "Homework: 'Does the machine's cash cover the bank in every one of the four years?' · DSCR · NPV · IRR · Break-even · Sensitivity"

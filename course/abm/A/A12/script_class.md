@@ -505,6 +505,8 @@ N116 · All four ideas sit on your summary card: the bell curve and its three ba
 
 > 1 M: reveal 4 nodes — "Bell & Bands" · "Z-Score" · "Tails & Slices" · "Reverse Cut-Off"
 
+> 1 M: centre "Normal Distribution" · "Bell Curve Shape: Continuous symmetric bell curve; Mean = median = mode at centre; Total area 1, each half 0.50; Fixed by mean mu and SD sigma" · "Empirical Rule Bands: Plus-minus 1 SD holds 68.26%; Plus-minus 2 SD holds 95.44%; Plus-minus 3 SD holds 99.73%; Exact 95%=1.96, 99%=2.58 (trap)" · "Z-Score Standardisation: z = (x - mu) / sigma; Standard normal mean 0, SD 1; Negative z means left of mean; Single exact point has probability zero" · "Reading Centre-to-Z Table: Sketch bell before subtracting; Tail = 0.50 minus table area (trap); Opposite sides of mean add areas; Same side of mean subtract areas" · "Working Backwards: Cut-off x = mu + z×sigma; Multiply z by sigma before adding; Top or bottom 5% uses z=1.645; Normal approximates Binomial: np, root(npq)"
+
 N117 · Try this small homework on your own desk before we meet again: if exam scores follow a normal distribution with a mean of sixty and a standard deviation of ten, what z-score corresponds to a score of seventy-five, and what percentage of candidates fall between fifty and seventy?
 
 > 1 C: homework card "Normal μ = 60, σ = 10 → (1) z for 75? (2) % between 50 and 70?" · C: "Next class: Credit Risk, Value at Risk & Option Valuation"

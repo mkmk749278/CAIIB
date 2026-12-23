@@ -403,6 +403,8 @@ N089 · They are the range, the interquartile range and quartile deviation, the 
 
 > 89 C: "1. Range · 2. IQR & Quartile Deviation · 3. Mean Deviation · 4. Relative Coefficients"
 
+> 1 M: centre "Range Quartile Mean Deviation" · "Absolute vs Relative: Absolute keeps units, relative is unit-free; Smaller relative measure means steadier consistency" · "Range: Range = Largest minus Smallest; Coefficient = (L-S)/(L+S); Wrecked by outliers, fails on open-ended tables" · "IQR and Quartile Deviation: IQR = Q3-Q1, QD halves it (trap); Coefficient of QD = (Q3-Q1)/(Q3+Q1); Only spread working on open-ended tables; Outlier fences sit 1.5*IQR beyond Q1, Q3" · "Mean Deviation: MD = sum |x-avg|/N, grouped uses f*m; Least when measured from Median (trap); Coefficient = MD divided by average used; Ignores minus signs, cannot combine algebraically"
+
 N090 · One quick homework thought for your notebook before next class: if a branch loan-turnaround table has an open-ended top class reading above sixty days, explain in one sentence why you can still compute quartile deviation even though you cannot compute range.
 
 > 90 N: "Homework: Open-ended 'Above 60 days' → Why QD works when Range fails"

@@ -527,6 +527,8 @@ N115 · Standard Error drops to exactly half, because dividing by the square roo
 
 > 1 B: "Tick 3: 4× n → SE halves; σ unchanged ✓"
 
+> 1 M: centre "Sampling and Error" · "Census vs Sample: Census checks all N, zero sampling error; Sampling error from partial subset n; Non-sampling error spoils even a census (trap)" · "Simple and Systematic: SRS gives equal chance, needs frame; Systematic interval k = N / n; Random start between 1 and k; Fails when list has matching periodicity" · "Stratified vs Cluster: Strata homogeneous inside, sample every group; Proportionate share = n × group/N; Clusters mixed inside, pick whole groups (trap); Cluster cuts travel cost, higher error" · "Non-Probability Methods: No known chance, no Standard Error; Convenience picks easiest, Judgment by expert; Quota fills counts without random draw; Snowball uses referrals, TRP uses household meters" · "Parameter vs Statistic: Parameter describes population mu and sigma; Statistic describes sample x-bar and s; Sample mean x-bar is unbiased for mu" · "Standard Error: SE = sigma / root(n); SD watches file, SE watches average; Halving SE needs four times sample; Factor m smaller needs m² sample"
+
 N116 · Now here is your homework to bring to our next class, where Alka asks why the bell curve works for an average even when the loans themselves are lopsided.
 
 > 1 C: "Homework card: 'If a sample of n = 25 gives a Standard Error of ₹6 lakh, what sample size n is needed to reduce the Standard Error to ₹2 lakh?'"
