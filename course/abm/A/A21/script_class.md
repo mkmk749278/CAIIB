@@ -1,6 +1,6 @@
 # A21 · "Growth or the Festival? Seasonal Index, Irregular Shocks, and Forecasting" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed
 - Syllabus: A7.4, A7.5, A7.6. Facts with opened sources: `gemini_ABM_SCRIPT_A21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sone Commercial Bank, Ranchi: Manoj, Pallavi, Vikas.
@@ -100,14 +100,14 @@ N022 · Now the first quarter: eighty-four divided by eighty, times one hundred.
 
 > 1 C: Lucknow verdict "Q1 deseasonalised = ₹105 cr · Q3 deseasonalised = ₹105 cr → Festival lift, not structural boom"
 
-N023 · But what if the sales are also climbing every year? Then the simple method mixes growth with season, and we use another one, the ratio-to-moving-average method. Its five steps are on the card.
+N023 · But what if the sales are also climbing every year? Then the simple method mixes growth with season, and we use another one, the ratio-to-moving-average method. We go through it step by step.
 
 > 1 C: Ratio-to-Moving-Average 5-step card "1. 4-quarter MA → 2. 2-period Centered MA (CMA) → 3. (Actual Y ÷ CMA) × 100 → 4. Average per quarter → 5. Normalise to 400 (or 1,200 for months)"
 
 N023a · First, take the average of every four quarters in a row. This is the moving average. It has all four seasons inside it, so the season goes out. But four is an even number, so the middle of four quarters falls between two quarters.
 > 1 C: "Q1 Q2 | Q3 Q4 → the middle falls between Q2 and Q3"
 
-N023b · So we take the average of two such averages, one after the other. Now it sits exactly on one quarter. This is the centred moving average, CMA. Then we see each real figure as a percentage of its CMA, average those for each quarter, and bring the total to four hundred.
+N023b · So we take the average of two such averages, one after the other. Now it sits exactly on one quarter. This is the centred moving average, CMA. Then divide each real figure by its CMA, times one hundred. Take the average for each quarter, and bring the total to four hundred.
 > 1 C: "Centred Moving Average (CMA) → actual ÷ CMA × 100 → average each quarter → total 400"
 
 N024 · That last step is needed in every method. Four quarterly indices must add up to four hundred, and twelve monthly ones to one thousand two hundred. If they do not, multiply each one by four hundred and divide by the total you have.
@@ -166,7 +166,7 @@ N036 · Put the two directions side by side so you never reverse them — our se
 
 N037 · Your turn by ear. A zone gives a branch an annual deposit target of six hundred crore rupees, and the fourth-quarter seasonal index is one hundred fifteen. What is the branch's fourth-quarter deposit quota?
 
-> 1 N: "Annual target = ₹600 cr · Q4 SI = 115 → Q4 quota = ?" · H: 10 s
+> 1 N: "Annual target = ₹600 cr · Q4 SI = 115 → Q4 quota = ?" · H: 15 s
 
 N038 · Divide six hundred by four to get an average quarter of one hundred fifty crore rupees. Multiply one hundred fifty by one hundred fifteen to get seventeen thousand two hundred fifty, then divide by one hundred — the fourth-quarter quota is one hundred seventy-two point five zero crore rupees.
 
@@ -178,7 +178,7 @@ N039 · Once you remove trend, seasonal swings, and multi-year business cycles f
 
 > 1 C: heading "3 · Irregular Variation (I)"
 
-N040 · In an additive model, irregular variation is what is left after subtracting trend, seasonal, and cyclical pieces from the actual value. In a multiplicative model, it is the actual value divided by trend times seasonal times cyclical.
+N040 · In an additive model, irregular variation is what is left after subtracting trend, seasonal, and cyclical pieces from the actual value. In a multiplicative model, first multiply trend, seasonal and cyclical with each other. Then divide the actual value by that product.
 
 > 1 C: formulas "Additive: I = Y − (T + S + C) · Multiplicative: I = Y ÷ (T × S × C)"
 
@@ -342,7 +342,7 @@ N078 · Branch Manager Manoj, Analytics Officer Pallavi, and Operations Officer 
 
 N079 · Question one stands on the board. Pallavi computes four raw quarterly seasonal indices for ATM cash outflow: first quarter eighty, second quarter ninety-six, third quarter one hundred twenty, fourth quarter ninety-six. Their total is three hundred ninety-two. Normalise the third-quarter seasonal index of one hundred twenty.
 
-> 1 C: Q1 on board "Raw SIs: Q1=80, Q2=96, Q3=120, Q4=96 · Sum = 392 → Normalise Q3 SI (120)" · H: 10 s
+> 1 C: Q1 on board "Raw SIs: Q1=80, Q2=96, Q3=120, Q4=96 · Sum = 392 → Normalise Q3 SI (120)" · H: 15 s
 
 N080 · Four quarterly indices must sum to four hundred, so the adjustment factor is four hundred divided by three hundred ninety-two, which equals one point zero two zero four. Multiply one hundred twenty by one point zero two zero four — the normalised third-quarter seasonal index is one hundred twenty-two point four five.
 
@@ -414,7 +414,7 @@ N096 · Four hundred. We divide to take the season out, and multiply to build a 
 
 > 1 C: reveal all 4 nodes "1. Seasonal Index (400 / 1,200)" · "2. Deseasonalise (÷) & Quotas (×)" · "3. Irregular & Exp. Smoothing" · "4. MAD, MSE & MAPE"
 
-N097 · And one thing we never carried into next year: the strike and the flood.
+N097 · And keep one last rule: a strike or a flood of this year never goes into next year's target.
 
 > 1 C: 4-hook summary card
 

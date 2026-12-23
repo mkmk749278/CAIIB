@@ -1,6 +1,6 @@
 # ABM C06 (r2) — Cash Flow and Funds Flow Statements: Where Did the Cash Go?
 
-- Status: **c2 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2 asked
+- Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9
 - Syllabus: C2.3 (cash flow and funds flow). Facts with opened sources: `gemini_ABM_SCRIPT_C06_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Arasalar Urban Cooperative Bank, Kumbakonam: Thenmozhi, Aravindan; Swamimalai Spinning Mills (Murugesan).
@@ -187,7 +187,7 @@ N043 · The Funds Flow Statement answers this. It looks at net working capital, 
 
 > 1 C: "DISTINCTION: Cash Flow = Cash & Cash Equivalents · Funds Flow = Net Working Capital (LT Sources vs. LT Uses)"
 
-N044 · The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, the profit after tax plus depreciation.
+N044 · The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation.
 
 > 1 C: "LONG-TERM SOURCES: Fresh Equity · New Term Loans · Cash Accruals (PAT + Dep) · Sale of Fixed Assets"
 
@@ -199,7 +199,7 @@ N046 · For Sarang Pumps, what came in was its cash accruals. One hundred fifty 
 
 > 1 C: "SARANG PUMPS (LT Sources): Cash Accruals = 150 + 80 = ₹230 L"
 
-N047 · What went out was one hundred twenty for the machine and eighty for the term loan. That is two hundred.
+N047 · What went out was one hundred twenty for the machine and eighty for the term loan. That is two hundred. The interest we do not count again, it was already cut before the net profit.
 
 > 1 C: "SARANG PUMPS (LT Uses): Machine ₹120 L + Term Loan Repaid ₹80 L = ₹200 L"
 
