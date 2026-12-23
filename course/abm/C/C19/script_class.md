@@ -72,11 +72,11 @@ N014 · Hypothecation. A truck can be moved, and it stays with the borrower. If 
 
 > 1 C: "G: 'Bank holds the pledge; borrower runs the hypothecation'"
 
-N014a · December twenty twenty-six asked these two by their law. Pledge is in the Indian Contract Act, section one hundred seventy-two. Hypothecation is in the SARFAESI Act, section two.
+N014a · One quick exam detail on those two, because December twenty twenty-six asked them by their exact law. Pledge is in the Indian Contract Act, section one hundred seventy-two. Hypothecation is in the SARFAESI Act, section two.
 
 > 1 C: "Pledge: Contract Act, s. 172, lender holds · Hypothecation: SARFAESI Act, s. 2(1)(n), borrower holds"
 
-N014b · One more thing can be pledged: a paper. A trader keeps his grain in a registered warehouse and gets a Negotiable Warehouse Receipt, NWR for short. Whoever holds it by a proper transfer has the right to the grain.
+N014b · Now come back to pledge for one special case, because a paper can be pledged too. A trader keeps his grain in a registered warehouse and gets a Negotiable Warehouse Receipt, NWR for short. Whoever holds it by a proper transfer has the right to the grain.
 
 > 1 C: "Negotiable Warehouse Receipt (NWR / e-NWR) · Warehousing (Development and Regulation) Act, 2007 · transferred by endorsement"
 
@@ -124,9 +124,9 @@ N024 · He does not. Sarang Pumps keeps the shed and works in it. Only the deeds
 
 > 1 G: "Shed with the owner · deeds with the bank"
 
-N024a · Something sad can happen in between. The owner of a mortgaged house dies. Is the bank's security gone, even on a very big loan?
+N024a · One more practical point on a mortgage. Suppose the owner of a mortgaged house dies before the loan is repaid. Is the bank's security gone, even on a very big loan?
 
-> 1 C: "The owner of the mortgaged property dies. Security gone?" · H: 4 s
+> 1 C: "The owner of the mortgaged property dies. Security gone?" · H: 6 s
 
 N024b · No. The house goes to his heirs, but with the mortgage on it. The bank tells them, and its right stays.
 
@@ -188,13 +188,13 @@ N033 · An assignment, and LIC must register it in its books.
 
 > 1 C: "G: 'Answer: Assignment'"
 
-N033a · Now a small sum that comes in case questions. How well does the security cover the loan? Divide the security by the loan outstanding, and multiply by one hundred. That is the Security Coverage Ratio.
+N033a · Once a bank takes any of these securities, it checks one quick number that comes up in case questions. How well does the security cover the loan? Divide the security by the loan outstanding, and multiply by one hundred. That is the Security Coverage Ratio.
 
 > 1 B: "Security Coverage Ratio = security available today / loan outstanding today x 100"
 
 N033b · A company borrowed eight crore rupees, with security worth ten crore. Three years later, it still owes five crore, and the security has lost four crore of its value. What is the ratio now?
 
-> 1 B: "Then: loan 8, security 10 · Now: owes 5, security lost 4 · ratio today = ?" · H: 10 s
+> 1 B: "Then: loan 8, security 10 · Now: owes 5, security lost 4 · ratio today = ?" · H: 15 s
 
 N033c · Ten minus four leaves six crore. Six divided by five, times one hundred, is one hundred twenty per cent. Use today's figures on both sides. If you put the old loan of eight below, you got seventy-five.
 
@@ -246,7 +246,7 @@ N042 · If it is registered, the bank is paid before all other debts, even befor
 
 > 1 C: "C: 'SARFAESI s. 26E: Registered secured creditor gets PRIORITY over other debts & Govt taxes (subject to IBC)'"
 
-N043 · And when the loan is over, all this must be undone, and quickly. Once a personal loan is fully repaid, the bank must return the property papers and remove its charge within thirty days. For every day of delay, it pays the borrower five thousand rupees.
+N043 · And when the loan is over, all this must be undone, and quickly. Once a personal loan backed by property, such as a home loan, is fully repaid, the bank must return the property papers and remove its charge within thirty days. For every day of delay, it pays the borrower five thousand rupees.
 
 > 1 C: "C: 'RBI Circular 12535 (Sept 2023): Return original deeds & clear registry within 30 days of closure · Penalty = ₹5,000/day'"
 
@@ -366,7 +366,7 @@ N072 · Sixty days in all.
 
 ## Part 4: Case Study — Udgir Commercial Bank, Udgir
 
-N073 · Now to another bank. At Udgir Commercial Bank in Udgir, Branch Manager Suryakant sits with Recovery Officer Sulabha and Credit Officer Pandurang. One borrower, Marathwada Dal Mills, has three bad loans.
+N073 · Now let us test these recovery rules on a case at Udgir Commercial Bank in Udgir, where Branch Manager Suryakant sits with Recovery Officer Sulabha and Credit Officer Pandurang. One borrower, Marathwada Dal Mills, has three bad loans.
 
 > 1 C: "S: Udgir Commercial Bank, Udgir · Suryakant, Sulabha, and Pandurang reviewing NPA files"
 

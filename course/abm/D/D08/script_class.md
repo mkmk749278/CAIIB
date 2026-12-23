@@ -273,7 +273,7 @@ N071 · Two mistakes. It begins at five crore, and it goes on until the loan is 
 
 N071a · Sumitra has a sixth paper for you. A loan of high risk was last read by the credit audit in April. It is now August. And a low-risk loan was read last December. Which one is late?
 
-> 1 C: "High risk: last in April, now August · Low risk: last December → who is late?" · H: 6 s
+> 1 C: "High risk: last in April, now August · Low risk: last December → who is late?" · H: 8 s
 
 N071b · The first. High risk means three months, so July. The other one has time until December.
 

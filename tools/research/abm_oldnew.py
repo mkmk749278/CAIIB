@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); from abm_polish import nums, script
 i, r, *a = sys.argv[1:]
 opt = lambda o: {int(x) for x in a[a.index(o) + 1].split(',')} if o in a else set()
-t = Path(f'research/abm/inbox/gemini_ABM_LISTEN_{i}_{r}.md').read_text().replace('\\', '').replace('**', '')
+t = Path(f'research/abm/inbox/gemini_ABM_LISTEN_{i}_{r}.md').read_text().replace('\\', '').replace('**', '').replace('`', '')
 p = script(i); s = p.read_text(); n = 0
 for k, (o, w) in enumerate(re.findall(r'OLD:\W*?"(.*?)"\s*\n*\W*NEW:\W*?"(.*?)"\s*(?:\n|$|Why|\(|—)', t)):
     o, w = (re.sub(r'\s*\(pause \d+ seconds?\)', '', x).replace('**', '') for x in (o, w))

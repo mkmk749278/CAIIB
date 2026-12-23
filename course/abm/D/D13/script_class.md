@@ -70,7 +70,7 @@ N010a · And is this law only for government companies? No, for every company, p
 
 ## The price of the lie
 
-N011 · And what does it cost him? For this the law first asks, is it a big fraud or a small one? The line is ten lakh rupees, or one per cent of the company's turnover. Whichever is lower.
+N011 · Now back to our director. What does the fraud cost him? For this the law first asks, is it a big fraud or a small one? The line is ten lakh rupees, or one per cent of the company's turnover. Whichever is lower.
 
 > 1 C: "The line: ₹10 lakh or 1 % of turnover, whichever is lower"
 

@@ -68,7 +68,7 @@ N014 · Books call these the three lines of defence. First the business. Second,
 
 > 1 C: "1 Business · 2 Compliance, risk management · 3 Internal audit · Compliance staff: no audit duty"
 
-N016 · Tenzin has a cousin in a Small Finance Bank. So these RBI Directions are for him too, he says.
+N016 · That separation rule comes from RBI's Compliance Directions, and Tenzin asks if they also cover his cousin in a Small Finance Bank.
 
 > 1 C: "Cousin in a Small Finance Bank"
 
@@ -80,7 +80,7 @@ N018 · Three kinds of banks are outside it: Small Finance Banks, Payments Banks
 
 > 1 C: "Not covered here: Small Finance Banks · Payments Banks · Local Area Banks"
 
-N019 · A bank is short of people. It asks an officer of the compliance department to inspect two branches this month. Is that all right?
+N019 · Now a small case. A bank is short of people. It asks an officer of the compliance department to inspect two branches this month. Is that all right?
 
 > 1 C: "Compliance officer does branch audit for a month?" · H: 6 s
 
@@ -154,7 +154,7 @@ N036 · The senior management writes it. The Board reviews it at least once a ye
 
 > 1 C: "Senior management · at least once a year"
 
-N036a · One quick detail for an overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when: five days after the month ends.
+N036a · That blue file also has one rule for any overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when, and the answer was within five days after the month ends.
 
 > 1 C: "Branch abroad: host + home rules, the stricter wins · policy review yearly · testing quarterly · certificate within 5 days of month-end (recalled answer)"
 
@@ -234,7 +234,7 @@ N050e · And the public also gets to know. If a regulator has punished the bank,
 N050f · So keep two clocks apart. The compliance policy, how often? And the compliance work, how often?
 
 
-> 1 C: "Policy: ? · Compliance work: ?" · H: 5 s
+> 1 C: "Policy: ? · Compliance work: ?" · H: 8 s
 
 N050g · The policy once a year at least. The work, every quarter.
 
@@ -353,7 +353,7 @@ N080b · The third. That is Zubin's bag, not Sunanda's.
 
 N081 · Put the pen down and answer from memory. Which three kinds of banks are outside these Directions? How long is a new product watched closely? And how often does an outsider check the quality of the compliance work?
 
-> 1 C: "1. Three kinds of banks outside? · 2. New product watched for? · 3. Outside check: how often?" · H: 14 s
+> 1 C: "1. Three kinds of banks outside? · 2. New product watched for? · 3. Outside check: how often?" · H: 18 s
 
 N082 · Small Finance Banks, Payments Banks and Local Area Banks. The first six months. At least once in three years.
 

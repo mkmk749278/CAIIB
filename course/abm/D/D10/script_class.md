@@ -183,7 +183,7 @@ N070a · For listed companies SEBI says the same in its own rules, in Regulation
 
 > 1 C: "Listed: SEBI LODR reg. 22 · NBFC Middle and Upper Layer: RBI"
 
-N072 · A company makes biscuits. It is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism?
+N072 · Back to the Companies Act. A company makes biscuits, it is not listed, and it takes no deposits. But it has loans of sixty crore from two banks. Does it need a vigil mechanism?
 
 > 1 C: "Not listed · no deposits · bank loans ₹60 crore · Needed?" · H: 7 s
 

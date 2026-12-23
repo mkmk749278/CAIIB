@@ -62,7 +62,7 @@ N018 · Notice that Ulrich's model has been asked in past exams as a match-the-f
 > 1 C: matching pairs card "Strategic Partner ↔ Strategic HR · Admin Expert ↔ Firm Infrastructure · Employee Champion ↔ Employee Contribution · Change Agent ↔ Transformation & Change" [F1]
 
 N019 · Let us test that right now. At Narmada Bank, Joseph streamlines the medical-reimbursement portal so claims settle in two days instead of twenty. Which Ulrich role is he performing, and which axis pair does it sit on?
-> 1 N: "Check: faster medical claims portal → which Ulrich role & axes?" · H: 7 s
+> 1 N: "Check: faster medical claims portal → which Ulrich role & axes?" · H: 10 s
 
 N020 · Administrative Expert — management of firm infrastructure — sitting on day-to-day operations and processes.
 > 1 G: bottom-left box lights up "Administrative Expert · Day-to-Day + Processes ✓" [F1]
@@ -70,7 +70,7 @@ N020 · Administrative Expert — management of firm infrastructure — sitting 
 N023 · Four boxes, one short line to carry them: Strategy, Systems, People, Change. Ulrich's four chairs.
 > 1 C: memory hook 1 "Strategy, Systems, People, Change — Ulrich's four chairs"
 
-N023a · A second list has been asked too, with five roles. Watch Joseph do all five in one week. He helps a branch that is short of people: the supportive role. He studies why officers leave, and builds a better transfer system: system development and research.
+N023a · Beyond Ulrich's four chairs, exams also test a five-role list of HR work. Watch Joseph do all five in one week. He helps a branch that is short of people: the supportive role. He studies why officers leave, and builds a better transfer system: system development and research.
 > 1 C: "1 Supportive · 2 System development and research"
 
 N023b · He plans the training budget and follows it up: the managerial role. He teaches new officers a skill: developing competence. And he helps two quarrelling teams to talk to each other again: the process role.
@@ -118,7 +118,7 @@ N032 · The two sides meet at one place, though. Udai Pareek, the scholar who he
 N033 · It works the other way too. Shanthi is an HR person, but for Joseph she is simply his manager. She gives him work, checks how long it takes, and keeps him growing: a higher qualification, a study circle, time with technical experts.
 > 1 N: "HR managers also build their own team: qualifications, study circles, technical exposure"
 
-N033a · And one thing more, a real problem to solve as a small project. So there are four ways to make HR people better: qualification, study circle, experts, and project study. A past question listed all four, and all four were right.
+N033a · And one thing more: a real problem to solve as a small project. So there are four ways to make HR people better: qualification, study circle, experts, and project study. A past question listed all four, and all four were right.
 > 1 C: "Higher qualification · study circle · technical experts · problem-based project study: all four"
 
 N034 · Let us lock the Line-versus-Staff idea with our second hook.
@@ -142,14 +142,14 @@ N039 · Managerial attributes cover running the function smoothly — planning, 
 N040 · Personality attributes cover the inner human qualities of the HR professional — empathy, objectivity and fairness, openness to feedback, integrity, and one phrase that has been asked in past exams more than once: concern for excellence.
 > 1 N: bucket 3 "Personality: empathy, objectivity & fairness, integrity, CONCERN FOR EXCELLENCE"
 
-N040a · One more from a past matching question. When the team wins, he shares the credit. When it fails, he does not point at others.
+N040a · A past matching question gave one more sign of a good personality. When the team wins, he shares the credit. When it fails, he does not point at others.
 > 1 C: "Shares credit · accepts the team's failure"
 
-N041 · Stay on that earlier phrase, concern for excellence, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
+N041 · Now come back to concern for excellence, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
 > 1 B: circle around "Concern for excellence → Personality (NOT Managerial)"
 
 N042 · Now two people. Officer one listens to both sides and never plays favourites. Officer two can build a good appraisal system from a blank page. Which bucket is each one showing?
-> 1 N: "Fair to both sides → ? · Builds an appraisal system → ?" · H: 6 s
+> 1 N: "Fair to both sides → ? · Builds an appraisal system → ?" · H: 8 s
 
 N043 · Fairness is Personality; it is who the person is. Building an appraisal system is Technical; it is knowledge of the craft.
 > 1 G: "Fairness = Personality · Builds an appraisal system = Technical"
@@ -267,7 +267,7 @@ N075 · Two years after that came the Apprentices Act of nineteen sixty-one, bui
 > 1 M: pin 5 "1961 · Apprentices Act (still in force today)" [F8]
 
 N076 · Two of those five old laws are asked by name. Which Act was India's earliest employee welfare and compensation statute, and which nineteen fifty-nine statute made vacancy notification mandatory?
-> 1 N: "Check: earliest welfare law? · 1959 mandatory vacancy notification law?" · H: 7 s
+> 1 N: "Check: earliest welfare law? · 1959 mandatory vacancy notification law?" · H: 9 s
 
 N077 · The Workmen's Compensation Act of nineteen twenty-three was the earliest, and the Employment Exchanges, Compulsory Notification of Vacancies, Act of nineteen fifty-nine made vacancy notification mandatory.
 > 1 G: "1923 Workmen's Compensation Act ✓ · 1959 Employment Exchanges Act ✓"
@@ -293,7 +293,7 @@ N083 · On the twenty-first of November, two thousand and twenty-five, the Gover
 N084 · Those four codes are the Code on Wages, the Industrial Relations Code, the Occupational Safety, Health and Working Conditions Code — shortened to OSHWC Code — and the Code on Social Security. Today we focus closely on the two codes that reshape HR administration and welfare directly: the OSHWC Code and the Code on Social Security.
 > 1 M: 4 Code tiles; "OSHWC Code, 2020" and "Code on Social Security, 2020" highlighted [F5]
 
-N084a · The Industrial Relations Code took the place of three old Acts. A paper asked only the year of one: the Trade Unions Act is from nineteen twenty-six. The Standing Orders Act is nineteen forty-six, and the Industrial Disputes Act is nineteen forty-seven.
+N084a · But first a word on the Industrial Relations Code, because a past paper asked about it. It took the place of three old Acts. A paper asked only the year of one: the Trade Unions Act is from nineteen twenty-six. The Standing Orders Act is nineteen forty-six, and the Industrial Disputes Act is nineteen forty-seven.
 
 > 1 C: "Industrial Relations Code replaced: Trade Unions Act 1926 · Standing Orders Act 1946 · Industrial Disputes Act 1947"
 
@@ -352,7 +352,7 @@ N099a · How is gratuity counted? For every completed year of service, fifteen d
 
 N099b · An officer's last wage was twenty-six thousand rupees a month, and he worked for eight years. What is his gratuity?
 
-> 1 C: "₹26,000 · 8 years · gratuity = ?" · H: 10 s
+> 1 C: "₹26,000 · 8 years · gratuity = ?" · H: 14 s
 
 N099c · Twenty-six thousand divided by twenty-six is one thousand a day. Fifteen days make fifteen thousand. Eight years make one lakh twenty thousand rupees.
 
@@ -401,7 +401,7 @@ N111 · A formal letter of appointment, in the prescribed format. A message with
 > 1 N: "Q2: letter of appointment in the prescribed format" [F6]
 
 N112 · Question three: is the payroll clerk right about Meera? Give the section.
-> 1 N: "Case Q3: is the clerk right about Meera? Which section?" · H: 6 s
+> 1 N: "Case Q3: is the clerk right about Meera? Which section?" · H: 8 s
 
 N113 · No. Section fifty-three of the Code on Social Security. The five years are not needed when a fixed term ends, so Meera gets gratuity pro rata for her fourteen months. The clerk is using the rule for regular employees.
 > 1 N: "Q3: No · s. 53, fixed term ended: gratuity pro rata, five years not needed" [F8, F9]
@@ -413,7 +413,7 @@ N115 · Vertical or external fit is present on hiring because recruitment aligns
 > 1 N: "Q4: Vertical/External fit present (hiring) · Horizontal/Internal fit broken (appraisal clash) ✓" [F2]
 
 N116 · Question five: Shanthi does two things. First, she redesigns the appraisal sheet so that it serves the digital goal. Then she sits with the staff and helps them let go of the old way of working. Which of Ulrich's four roles is the first, and which is the second?
-> 1 N: "Case Q5: redesign appraisal for the goal → ? · help staff let go of old habits → ?" · H: 7 s
+> 1 N: "Case Q5: redesign appraisal for the goal → ? · help staff let go of old habits → ?" · H: 9 s
 
 N117 · The first is the Strategic Partner, because she ties an HR system to the business strategy. The second is the Change Agent, because she carries people through a change.
 > 1 N: "Q5: Strategic Partner + Change Agent ✓" [F1]
@@ -424,7 +424,7 @@ N118 · Six short questions to finish, on points the case did not touch.
 > 1 C: round title "Six Questions · Past-Exam Style"
 
 N119 · Question one: under Dave Ulrich's nineteen ninety-seven model, which role focuses on day-to-day operations and people, formally termed the management of employee contribution?
-> 1 N: "Q1: Day-to-day + People ('management of employee contribution') → Ulrich role?" · H: 4 s
+> 1 N: "Q1: Day-to-day + People ('management of employee contribution') → Ulrich role?" · H: 5 s
 
 N120 · Employee Champion.
 > 1 N: "Q1: Employee Champion ✓" [F1]

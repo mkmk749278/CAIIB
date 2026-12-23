@@ -135,7 +135,7 @@ N046 · No, twice no. The ten days must be at a stretch, and they must be a surp
 
 N046a · And one with no options. A cashier went on leave on Monday and came back on the next Friday, with one bank holiday in between. How many working days was he away? The week has five working days.
 
-> 1 C: "Leave Monday to Thursday of next week · 5-day week · 1 holiday → working days?" · H: 7 s
+> 1 C: "Leave Monday to Thursday of next week · 5-day week · 1 holiday → working days?" · H: 10 s
 
 N046b · Five days in the first week, and four in the second, from Monday to Thursday. That is nine. Take away the holiday, eight. Too short, he needs ten.
 

@@ -64,7 +64,7 @@ N013 · Faizan has already visited Shiroli and cleared the technical, market, an
 
 > 13 N: "Technical, Market & Managerial pillars cleared → Now Financial Appraisal"
 
-N013a · For a big project there is one more view, the economic appraisal. It asks what the project gives to the country, not to the owner: jobs, foreign exchange saved, and the harm to land, water and air.
+N013a · For a big project, banks also check one fifth angle alongside those four pillars, called economic appraisal. It asks what the project gives to the country, not to the owner: jobs, foreign exchange saved, and the harm to land, water and air.
 
 
 > 1 S: factory in the middle, arrows to "jobs" "foreign exchange" "land, water, air" · 2 C: "Economic appraisal: benefit and cost to society"
@@ -171,7 +171,7 @@ N035 · Forty-five divided by thirty gives one point five zero, and checking bac
 
 > 35 N: "Answer: DSCR = 45 ÷ 30 = 1.50 (Check: 1.50 × 30 = 45)"
 
-N035a · Before we leave DSCR, one close cousin came up in December twenty twenty-six — a ratio with a strange name, the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
+N035a · Right beside DSCR sits a close cousin that came up in December twenty twenty six, a ratio with a strange name called the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
 
 
 > 1 C: "Vanquish ratio = term loan ÷ EBITDA"
@@ -179,7 +179,7 @@ N035a · Before we leave DSCR, one close cousin came up in December twenty twent
 N035b · A company's term loan is one hundred twenty lakh rupees. Its profit after tax is fourteen lakh, tax is six, interest is nine, and depreciation is eleven. First find the EBITDA, then the ratio.
 
 
-> 1 C: "Loan 120 · PAT 14 · tax 6 · interest 9 · depreciation 11 · EBITDA = ? · ratio = ?" · H: 12 s
+> 1 C: "Loan 120 · PAT 14 · tax 6 · interest 9 · depreciation 11 · EBITDA = ? · ratio = ?" · H: 15 s
 
 N035c · Add them all back: fourteen, six, nine and eleven make forty lakh. One hundred twenty divided by forty is three.
 
@@ -277,9 +277,9 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 > 55 N: "NPV @ 10% = 152.08 − 125.00 = +₹27.08 lakh (Accept: NPV > 0)"
 
-N055a · If the same amount comes every year, it has a name, an annuity. Then you need not multiply each year. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
+N055a · There is one shortcut on NPV when a project pays the exact same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
 
-> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 6 s
+> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 12 s
 
 N055b · The factors add up to two point four eight seven. So about two lakh forty-nine thousand rupees. If the first lakh comes today and not after a year, multiply once more by one point one.
 
@@ -339,7 +339,7 @@ N068 · Finally, divide ten by the total swing of twelve point nine nine, multip
 
 > 68 N: "IRR = 10 + (10 ÷ 12.99) × 10 = 17.70% (Check: 10% < 17.70% < 20%)"
 
-N068a · The same discounting method also gives you the NPV of a bond, and one paper in twenty twenty-six asked it. The cash that comes in is the interest, and at the end the face value.
+N068a · Notice that this same discounting method also gives you the NPV of a bond, and one paper in twenty twenty six asked that exact sum. The cash that comes in is the interest, and at the end the face value.
 
 
 > 1 S: timeline of four small coins and one big note "bond: interest, then face value"
@@ -352,7 +352,7 @@ N068b · A bond of one thousand rupees pays eight per cent a year, half-yearly, 
 N068c · The four discount factors add up to three point five four six. The last one alone is zero point eight two two seven. What is the bond worth today, and what is the NPV?
 
 
-> 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 14 s
+> 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 20 s
 
 N068d · Forty times three point five four six is one hundred forty-one point eight four, and one thousand times zero point eight two two seven is eight hundred twenty-two point seven. Together, about nine hundred sixty-four rupees fifty-four. You pay nine hundred fifty, so the NPV is plus fourteen rupees fifty-four.
 
@@ -503,7 +503,7 @@ N102 · Fourth, Arumugam projects actual sales of forty thousand bags — one hu
 
 N103 · Question four: what is the Margin of Safety in rupees and as a percentage of projected sales?
 
-> 103 N: "Case Q4: Margin of Safety in ₹ and %? · H: 8 s"
+> 103 N: "Case Q4: Margin of Safety in ₹ and %? · H: 12 s"
 
 N104 · Subtract one hundred twenty lakh from one hundred sixty lakh to get forty lakh rupees, and divide forty by one hundred sixty to get twenty-five per cent of projected sales.
 
@@ -587,7 +587,7 @@ N122 · Check yourself: interest sits in both numerator and denominator of DSCR;
 
 > 1 M: centre "Project Appraisal Tools" · "Four Appraisal Pillars: Technical, Commercial/Market, Managerial, Financial; BEP and sensitivity sit in Financial (trap)" · "DSCR: Gross DSCR = (PAT+Dep+Int)/(Int+Principal); Net DSCR drops interest both sides; Average DSCR = total cash/total service; Every single year must exceed 1 (trap)" · "Payback Period: Years to recover initial project outlay; Ignores time value and post-payback cash; Discounted payback always exceeds simple payback" · "NPV, IRR, and PI: Accept when NPV>0 and PI>1; IRR = rate making NPV equal zero; Mutually exclusive projects follow NPV rule; Negative NPV means IRR < discount rate" · "Break-Even and Safety: Contribution = Selling Price - Variable Cost; BEP units = Fixed Cost / Contribution; BEP rupees = Fixed Cost / PV-ratio; Cash BEP drops depreciation from Fixed Cost" · "Capacity and Stress: Lower BEP percentage means safer project; Thumb rule: <50% healthy, >=85% risky; Margin of Safety = (Sales - BEP)/Sales; Sensitivity tests price drop or cost rise"
 
-N122a · And why do we find the break-even point at all? It helps with strategic planning decisions: what price, which product, how much to produce. One paper had exactly this as a gap to fill.
+N122a · Keep one last exam line on break even in mind too: managers use it for strategic planning decisions on price, product choice, and how much to produce. One paper had exactly this as a gap to fill.
 
 > 1 C: "Break-even point → strategic planning decisions (asked as fill in the blank)"
 

@@ -126,7 +126,7 @@ N026b · So if an exam question asks which timing banks allow, and one option sa
 
 > 1 C: "Promoter's money: any of the three methods"
 
-N026c · And who can get a project loan? Not only a company. A proprietor, a partnership, a trust, any business entity can, if the project itself is sound.
+N026c · Remember too that a term or project loan is not restricted to companies alone. A proprietor, a partnership, a trust, any business entity can, if the project itself is sound.
 
 
 > 1 C: "Project loan: any business entity, if the project is viable"
@@ -163,7 +163,7 @@ N033 · Omkar looks relieved and says that since no cash leaves today, he can cl
 
 N034 · Vaishali stops his hand. Why must a bank appraise a Deferred Payment Guarantee as carefully as a Term Loan?
 
-> 1 G: "Reason first: 'Why appraise a DPG like a Term Loan?'" · H: 5 s
+> 1 G: "Reason first: 'Why appraise a DPG like a Term Loan?'" · H: 7 s
 
 N035 · Both pay for fixed assets over several years. And a guarantee has no conditions. When the supplier claims, RBI wants the bank to pay at once, without argument. If the buyer misses even one instalment, the bank pays.
 
@@ -275,7 +275,7 @@ N060a · Two numbers bankers like to see: a debt-to-equity ratio not above two t
 
 > 1 C: "Usual comfort: debt–equity ≤ 2 : 1 (infrastructure up to 3 : 1) · DSCR about 1.5 · bank practice, not an RBI limit"
 
-N060b · The Government can help too. There is a scheme called Production Linked Incentive, PLI. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
+N060b · On the financial viability side, a factory's numbers can also get a boost from the Government's Production Linked Incentive scheme, PLI for short. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
 
 > 1 C: "PLI = Production Linked Incentive: % of incremental sales, chosen sectors · (HR: Performance Linked Incentive)"
 
@@ -283,7 +283,7 @@ N060s · The numbers of PLI are asked too. It is for fourteen sectors of manufac
 
 > 1 C: "PLI: 14 sectors · about ₹1.97 lakh crore · reward on extra sales over a base year"
 
-N061 · Coming back to those four pillars, notice how examiners test them: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
+N061 · Keeping those four pillars straight, notice one exam trap on where tools sit: break even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"
 

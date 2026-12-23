@@ -86,7 +86,7 @@ N018 · Bill Purchase — a demand or sight bill is always purchased, whereas a 
 
 N018a · One more thing about these bills. On which day does a usance bill end? Papers give a date and ask you to count. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
 
-> 1 B: "120 days from 10 January 2027 = ?" · H: 8 s
+> 1 B: "120 days from 10 January 2027 = ?" · H: 20 s
 
 N018b · The first day does not count, so January has twenty-one days left. Add twenty-eight days of February to reach forty-nine, thirty-one days of March to reach eighty, and thirty days of April to reach one hundred and ten. Ten more days take us to the tenth of May.
 
@@ -316,7 +316,7 @@ N068 · Third, if a financier buys credit insurance on TReDS, the insurance prem
 
 > 1 C: "N: '2026 Rule 3 (Para 21): Insurance premium NEVER on seller; NOT a Credit Risk Mitigant (CRM)'"
 
-N069 · To put that pair side by side from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables, on TReDS always without recourse, whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
+N069 · And to put Factoring and Forfaiting side by side from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables, on TReDS always without recourse, whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
 
 > 1 C: "N: 'Factoring (short-term receivables) vs. Forfaiting (medium/long-term export receivables, without recourse)'"
 

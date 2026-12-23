@@ -167,10 +167,10 @@ N038c · One paper gave the five ratios and the five weights, and asked for the 
 
 > 1 B: "Z = 1.2 × WC/TA + 1.4 × RE/TA + 3.3 × EBIT/TA + 0.6 × equity value/liabilities + 1.0 × sales/TA"
 
-N038d · Say the ratios are zero point two, zero point one, zero point one, zero point five and one. What is the score, and in which zone?
+N038d · Now the ratios, in the same order, are zero point two, zero point one, zero point one, zero point five and one. Stop the video and work it out. What is the score, and in which zone?
 
 
-> 1 B: "0.2 · 0.1 · 0.1 · 0.5 · 1.0 → Z = ? · zone = ?" · H: 14 s
+> 1 B: "0.2 · 0.1 · 0.1 · 0.5 · 1.0 → Z = ? · zone = ?" · H: 30 s
 
 N038e · Zero point two four, zero point one four, zero point three three, zero point three zero, and one. Together, two point zero one. The grey zone.
 
@@ -298,7 +298,7 @@ N067 · The bank's own rating usually looks at today: this month's late payments
 
 > 1 N: "Internal Rating = Point-in-Time (PiT) · reacts quickly to current stress" [F13]
 
-N068 · Banks also count how many borrowers move from one rating to another in a year. How many A's became triple B? How many defaulted? The table is called a Rating Migration Matrix. From it the bank can estimate the Probability of Default for each rating. That is where a number like our three per cent comes from.
+N068 · Banks also count how many borrowers move from one rating to another in a year. How many A's became triple B? How many defaulted? The table is called a Rating Migration Matrix. From it the bank can estimate the Probability of Default for each rating. That is where a default probability like, say, three per cent comes from.
 
 > 1 N: "Rating Migration / Transition Matrix tracks upgrades, downgrades, and default shifts over time" [F13]
 

@@ -49,7 +49,7 @@ N009 · Why exclude Tier Two? Because Tier One is the bank's permanent, loss-abs
 
 > 1 B: "Tier 1 = permanent cushion · Tier 2 = ignored"
 
-N009a · And how much Tier One must a bank have at all? Seven per cent of its risk-weighted assets. Of that, five and a half must be common equity. All the capital together is nine. The buffer comes on top.
+N009a · As a quick anchor, RBI requires a bank to hold at least seven per cent Tier One capital against risk weighted assets, including five and a half per cent common equity, within a nine per cent total capital floor plus the capital buffer.
 
 > 1 C: "Minimum: CET1 5.5 % · Tier 1 7 % · total 9 % of RWA · capital conservation buffer extra"
 
@@ -151,7 +151,7 @@ N030b · But an NBFC that lends mostly against gold jewellery is kept much lower
 
 N030c · Bhima Bank has Tier One of eight thousand crore and Tier Two of two thousand. How much can it lend to one gold loan company?
 
-> 1 B: "Tier 1 = 8,000 · Tier 2 = 2,000 · one gold-loan NBFC → ?" · H: 7 s
+> 1 B: "Tier 1 = 8,000 · Tier 2 = 2,000 · one gold-loan NBFC → ?" · H: 10 s
 
 N030d · Here both are counted, so ten thousand. Seven and a half per cent of it is seven hundred fifty crore.
 
@@ -161,7 +161,7 @@ N030e · Past papers also speak of a specified borrower. That was a very big bor
 
 > 1 C: "Specified borrower (old rule): bank limits above ₹10,000 crore · deleted from Jan 2026 → Board policy"
 
-N030f · And one ratio stands on every loan paper: loan to value, LTV. A house is worth fifty lakh and the bank lends forty. The LTV is eighty per cent. For home loans up to thirty lakh, RBI allows ninety per cent. Up to seventy-five lakh, eighty. Above that, seventy-five.
+N030f · Alongside these big borrower ceilings, one everyday cap appears on every retail loan paper: loan to value, or LTV, such as lending forty lakh against a fifty lakh house. The LTV is eighty per cent. For home loans up to thirty lakh, RBI allows ninety per cent. Up to seventy-five lakh, eighty. Above that, seventy-five.
 
 > 1 C: "LTV = loan ÷ value · Home loan ≤ ₹30 lakh: 90 % · ₹30–75 lakh: 80 % · above ₹75 lakh: 75 %"
 
@@ -219,7 +219,7 @@ N042 · Take thirty per cent of forty crore rupees: forty multiplied by thirty p
 
 > 1 C: "Calc: 40 × 30 % = ₹12 cr vs 1000 × 30 % = ₹300 cr → Cap = ₹12 cr"
 
-N042a · At home the same question is smaller. Tejal's uncle has listed shares worth ten lakh rupees. How much may the bank lend him on them?
+N042a · For an individual retail borrower, the same question comes in smaller sums: say Tejal's uncle holds listed shares worth ten lakh rupees. How much may the bank lend him on them?
 
 > 1 S: Tejal's uncle, a statement of shares · "₹10 lakh"
 
@@ -255,9 +255,9 @@ N042f · Partly paid shares, or shares that are still locked in, the bank does n
 
 
 
-N042g · Now you. The uncle's cousin has shares for eight lakh and mutual funds for four lakh. What is the most he can get?
+N042g · Now try one retail securities sum yourself, and pause if you need a moment: Tejal's uncle's cousin brings listed shares worth eight lakh and mutual funds worth four lakh, so what is the most he can borrow?
 
-> 1 C: "Shares ₹8 lakh · mutual funds (not debt) ₹4 lakh → ?" · H: 12 s
+> 1 C: "Shares ₹8 lakh · mutual funds (not debt) ₹4 lakh → ?" · H: 18 s
 
 
 
@@ -369,7 +369,7 @@ N067 · RBI advises banks to desist from granting advances against fixed deposit
 
 > 1 C: "RBI Prohibition 4: Desist from advances against FDRs / term deposits of other banks"
 
-N068 · The same builder has already bought his land, and the plan is approved. Now he wants money to put up the building. May the bank lend for that?
+N068 · Now think back to that private builder from a moment ago: suppose he has already bought his land with an approved plan, and now wants money to put up the building. May the bank lend for that?
 
 > 1 C: "Check: land already bought, plan approved · loan for the construction?" · H: 5 s
 

@@ -87,7 +87,7 @@ N018 · The financial loss, and the good name.
 
 ## Two risks with big names
 
-N026 · Two neighbours have come up in past exams, so meet them quickly. If the owners of a bank choose the wrong road, for example, they open two hundred branches where nobody needs them, that is strategic risk.
+N026 · A few neighbouring risks have come up in past exams, so meet them quickly. If the owners of a bank choose the wrong road, for example, they open two hundred branches where nobody needs them, that is strategic risk.
 
 > 1 C: "Strategic risk: poor business decisions, or not reacting to change"
 

@@ -267,7 +267,7 @@ N058a · And the old flat five per cent for a moved date? You may still see it a
 
 > 1 C: "Flat 5 % for DCCO extension ✗ · now 0.375 % / 0.5625 % per quarter"
 
-N060 · Now Tamhini Expressway. The outstanding is four hundred crore rupees. The banks move the date by fifteen months, that is, five quarters.
+N060 · Now Tamhini Expressway. The outstanding is four hundred crore rupees. Since the road is already fourteen months late, the banks move the date by fifteen months, that is, five full quarters.
 
 > 1 C: "C: 'Teacher Sum: Infra Highway · Funded O/S = ₹400 cr · DCCO deferred = 5 quarters (15 months for 14-month delay)'"
 

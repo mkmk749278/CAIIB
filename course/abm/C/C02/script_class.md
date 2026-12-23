@@ -89,7 +89,7 @@ N018 · Because they are one person, Ganpatrao carries unlimited personal liabil
 
 > 1 C: "N: Default → bank can reach business and personal assets"
 
-N019 · So in a sole proprietorship, a shop with one owner, the owner and the shop are one. A company or an LLP is a separate person.
+N019 · Unlike a company or an LLP, which is a separate legal person, a one owner shop and its proprietor stay legally one.
 
 > 1 C: "G: Shop and owner share one skin; company and LLP stand apart"
 
@@ -161,7 +161,7 @@ N034a · How many people does an LLP need? At least two partners, and upwards th
 
 
 
-N034b · Shantanu asks, if my partner does something stupid in an LLP, do I have to pay with my house? In a firm, yes. In an LLP, no. There each partner acts for the LLP, not for the other partners.
+N034b · Earlier Shantanu had wondered, if my partner does something stupid in an LLP, do I have to pay with my house? In a firm, yes. In an LLP, no. There each partner acts for the LLP, not for the other partners.
 
 > 1 C: "Partner = agent of the LLP, not of the other partners"
 
@@ -333,13 +333,13 @@ N071a · Some of these look like twins. Cash credit and overdraft, for example. 
 
 
 
-N071b · Demand loan and term loan. The first the bank can call back any day. The second comes back in instalments, over years, on fixed dates.
+N071b · Next, compare a demand loan with a term loan: a demand loan can be called back by the bank any day. The second comes back in instalments, over years, on fixed dates.
 
 > 1 C: "Demand loan: repayable when the bank asks · Term loan: instalments on fixed dates"
 
 
 
-N071c · And bills. If the buyer must pay as soon as he sees the bill, the bank purchases it. If he has ninety days, the bank discounts it.
+N071c · For trade bills, if the buyer must pay as soon as he sees the bill, the bank purchases it. If he has ninety days, the bank discounts it.
 
 > 1 C: "Sight bill → purchased · Usance bill → discounted"
 

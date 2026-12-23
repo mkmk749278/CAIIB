@@ -206,7 +206,7 @@ N047b · There is a faster table too, accelerated provisioning. It is for compan
 
 N047c · In the second year, forty on the covered part. From the third year, one hundred on everything. Now such a loan, eighty crore, without security, seven months bad. How much?
 
-> 1 B: "Accelerated · unsecured · ₹80 crore · 7 months as NPA = ?" · H: 6 s
+> 1 B: "Accelerated · unsecured · ₹80 crore · 7 months as NPA = ?" · H: 12 s
 
 N047d · Forty per cent of eighty, thirty-two crore. And even a good loan to such a company needs five per cent.
 
@@ -248,7 +248,7 @@ N056a · Watch for one line in such questions: the outstanding includes unrealis
 N056b · The outstanding is sixty-six lakh rupees, and six lakh of it is in interest suspense. The security is worth forty lakh. The loan is in its first doubtful year. What is the provision?
 
 
-> 1 C: "66 lakh, of which 6 interest suspense · security 40 · first doubtful year · provision = ?" · H: 12 s
+> 1 C: "66 lakh, of which 6 interest suspense · security 40 · first doubtful year · provision = ?" · H: 25 s
 
 N056c · Sixty-six minus six is sixty. Twenty-five per cent of forty is ten, and the uncovered twenty comes in full. Thirty lakh rupees.
 
@@ -293,14 +293,14 @@ N066a · CGTMSE works in the same order. Security first, then the cover, on what
 N066b · A loan of twenty lakh rupees has been doubtful for more than two years. The security is four lakh. Use that rule. What is the provision?
 
 
-> 1 C: "Loan 20 lakh · security 4 · doubtful more than 2 years · CGTMSE · provision = ?" · H: 12 s
+> 1 C: "Loan 20 lakh · security 4 · doubtful more than 2 years · CGTMSE · provision = ?" · H: 30 s
 
 N066c · Sixteen lakh is uncovered. The trust takes seventy-five per cent of it, twelve, and four is left. Add forty per cent of the security, one point six. Five lakh sixty thousand rupees.
 
 
 > 1 B: "20 − 4 = 16 · 75 % = 12 · left 4 · 40 % × 4 = 1.6 · total 5.6 lakh"
 
-N066d · One more provision, not for a loan at all. A bank keeps its own account abroad, a Nostro. Sometimes a debit there does not match our books, and nobody can explain it. After two years, the bank must provide for it in full.
+N066d · Now step away from loans for one special provision that still shows up in this chapter. A bank keeps its own account abroad, called a Nostro. Sometimes a debit there does not match our books, and nobody can explain it. After two years, the bank must provide for it in full.
 
 
 > 1 C: "Nostro: unmatched debit, more than 2 years → 100 % provision"
@@ -335,7 +335,7 @@ N070b · You can already know its shape. There are three stages. Stage one is a 
 
 ## Practice case: Dudhganga Commercial Bank, Balapur
 
-N071 · Now to Balapur, to Dudhganga Commercial Bank. Sulochana is the branch manager, and Bajirao is the credit officer.
+N071 · Now let us put these rules to work in a practice case at Dudhganga Commercial Bank in Balapur, where Sulochana is the branch manager and Bajirao is the credit officer.
 
 > 1 C: "Dudhganga Commercial Bank, Balapur"
 

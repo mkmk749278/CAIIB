@@ -107,7 +107,7 @@ N025 · So the quick ratio is zero point nine. The first one looked very comfort
 N025a · Now a favourite sum, with borrowing in it. A firm has current assets of five thousand rupees and current liabilities of three thousand. It takes a short-term loan and buys a machine. The current ratio must not go below one point two five. How much can it borrow?
 
 
-> 1 C: "CA 5,000 · CL 3,000 · short-term loan, spent on a machine · ratio not below 1.25 · loan = ?" · H: 12 s
+> 1 C: "CA 5,000 · CL 3,000 · short-term loan, spent on a machine · ratio not below 1.25 · loan = ?" · H: 18 s
 
 N025b · The money has gone into a machine, so current assets stay at five thousand. Divide by one point two five: current liabilities can be four thousand. So one thousand more.
 
@@ -162,7 +162,7 @@ N034 · Divide by six hundred fifty: zero point nine eight. Outsiders have put i
 
 > 1 G: "TOL / TNW = 640 ÷ 650 = 0.98 (low leverage)"
 
-N034a · One paper put the total tangible assets below the line, not the net worth. These are all the assets except goodwill and the like. Here that is six hundred forty of the outsiders plus six hundred fifty of the family, one thousand two hundred ninety. So the ratio is about zero point five.
+N034a · Watch for one exam twist on this same ratio, where the paper puts total tangible assets below the line instead of net worth. These are all the assets except goodwill and the like. Here that is six hundred forty of the outsiders plus six hundred fifty of the family, one thousand two hundred ninety. So the ratio is about zero point five.
 
 > 1 B: "Total outside liabilities ÷ total tangible assets = 640 ÷ 1,290 = 0.50"
 
@@ -300,13 +300,13 @@ N068 · These are profitability ratios. The net profit margin is profit after ta
 
 > 1 G: "Net Profit Margin = (150 ÷ 2,000) × 100 = 7.50%"
 
-N068a · Before that come two bigger profits. Take a small shop. It sold for thirteen lakh, and goods for one lakh came back. So net sales are twelve. The goods it sold had cost eight. Four is left. This is the gross profit. Then rent and salaries of one lakh go out, and three is left. This is the operating profit.
+N068a · On the way to that net profit margin, exams also test two earlier profit margins, so picture a small shop for a moment. It sold for thirteen lakh, and goods for one lakh came back. So net sales are twelve. The goods it sold had cost eight. Four is left. This is the gross profit. Then rent and salaries of one lakh go out, and three is left. This is the operating profit.
 
 > 1 B: "Net sales 13 − 1 = 12 · cost of goods sold 8 · gross profit 4 · operating expenses 1 · operating profit 3 (₹ lakh)"
 
 N068b · Now both as a part of net sales. What do you get?
 
-> 1 B: "Gross profit ratio = ? · Operating profit ratio = ?" · H: 6 s
+> 1 B: "Gross profit ratio = ? · Operating profit ratio = ?" · H: 10 s
 
 N068c · Four by twelve is thirty-three per cent, and three by twelve is twenty-five. Interest does not come in here. Nor does the profit on an old machine that was sold. The paper puts them in only to test you.
 
@@ -353,14 +353,14 @@ N076a · For a company with shares there are two more. Earnings per share, EPS, 
 N076b · Profit after tax is fifty lakh rupees, the preference dividend is ten lakh, and there are eight lakh equity shares. One share sells at sixty rupees. Find the EPS and the PE ratio.
 
 
-> 1 C: "PAT 50 lakh · preference dividend 10 lakh · 8 lakh shares · price ₹60 · EPS = ? · P/E = ?" · H: 10 s
+> 1 C: "PAT 50 lakh · preference dividend 10 lakh · 8 lakh shares · price ₹60 · EPS = ? · P/E = ?" · H: 15 s
 
 N076c · Forty lakh divided by eight lakh, five rupees a share. Sixty divided by five is twelve times.
 
 
 > 1 B: "40 ÷ 8 = ₹5 · 60 ÷ 5 = 12 times"
 
-N076d · Three more ratios come in the project class: break-even, margin of safety, and the one with the strange name, the Vanquish Ratio, long-term debt divided by EBITDA.
+N076d · Three more exam ratios will wait for our project appraisal class, namely break even, margin of safety, and the Vanquish Ratio, which divides long term debt by EBITDA.
 
 
 > 1 C: "Later: break-even · margin of safety · Vanquish ratio = long-term debt ÷ EBITDA"

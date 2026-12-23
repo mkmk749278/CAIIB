@@ -50,11 +50,11 @@ N009 · Vaishali says, over the years RBI has changed the hook three times. If y
 
 > 1 S: timeline, empty
 
-N010 · The oldest was the Benchmark Prime Lending Rate. It ended in the middle of twenty ten. Then came the Base Rate, from the first of July, twenty ten. One number for the whole bank, looked at again every quarter.
+N010 · The oldest was the Benchmark Prime Lending Rate. It ended in the middle of twenty ten. After it came the Base Rate, from the first of July, twenty ten. That was one number for the whole bank, looked at again every quarter.
 
 > 1 C: "BPLR: till 30 June 2010 · Base Rate: 1 July 2010 to 31 March 2016, reviewed every quarter"
 
-N010a · A question from twenty twenty-five asked what that oldest rate, the Benchmark Prime Lending Rate, was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
+N010a · Go back to the oldest one for a moment. A question from twenty twenty-five asked what the Benchmark Prime Lending Rate was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
 
 > 1 C: "BPLR = actual cost of funds + operating expenses + minimum margin (provisions, capital charge, profit)"
 
@@ -244,7 +244,7 @@ N052 · One more thing decides what a loan costs. How often is the interest adde
 
 > 1 C: "Interest at monthly rests"
 
-N053 · Then the interest of January also pays interest in February. Twelve per cent a year is one per cent a month. One rupee becomes one point zero one, twelve times over, and that is one point one two six eight.
+N053 · Then the interest of January also pays interest in February. Twelve per cent a year is one per cent a month. One rupee gets multiplied by one point zero one, twelve times in a row, and that gives one point one two six eight.
 
 > 1 B: "1.01 × 1.01 … twelve times = 1.1268 → 12.68 %"
 
@@ -278,7 +278,7 @@ N060 · Wrong. A car loan is a retail loan, so it must have the external benchma
 
 > 1 C: "2 → external benchmark"
 
-N061 · The third needs the calculator. One-year MCLR eight point four per cent. Business strategy zero point three, risk premium one point one five. What does the steel company pay? And how much interest is that for the first month on ten crore rupees?
+N061 · The third needs the calculator. One-year MCLR is eight point four per cent, and the spread has two parts: business strategy at zero point three, and risk premium at one point one five. What does the steel company pay? And how much interest is that for the first month on ten crore rupees?
 
 > 1 C: "3. MCLR 8.40 · strategy 0.30 · risk 1.15 → rate = ? · one month on ₹10 crore = ?" · H: 25 s
 

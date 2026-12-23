@@ -188,7 +188,7 @@ N043 · The Funds Flow Statement answers this. It looks at net working capital, 
 
 > 1 C: "DISTINCTION: Cash Flow = Cash & Cash Equivalents · Funds Flow = Net Working Capital (LT Sources vs. LT Uses)"
 
-N043a · Two lists of what? Not of the profit alone. You need two balance sheets, last year's and this year's, and also the profit and loss account. From one paper alone it can't be made.
+N043a · One list says where long-term money came from, the other where it went. To make them you need two balance sheets, last year's and this year's, and also the profit and loss account. From one paper alone it can't be made.
 
 > 1 C: "Funds Flow needs: 2 balance sheets in a row + the P&L account · 'from the income statement only' ✗"
 
@@ -344,9 +344,9 @@ N080 · One question to take home. All this is about last year. But the loan is 
 
 > 1 C: "HOMEWORK: 'Historical statements tell you what happened last year — how do bankers rearrange statements and test a borrower's future financial projections?'"
 
-N080a · Two small things before you go. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
+N080a · Hold your pen for one extra minute for two quick cash-management points that exams often add here. A company pays a dividend of ten thousand rupees, and it rises by ten per cent every year. How much flows out in the first year after that, and in the second?
 
-> 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 6 s
+> 1 B: "Dividend 10,000 · +10 % a year → year 1 = ? · year 2 = ?" · H: 10 s
 
 N080b · Eleven thousand, then twelve thousand one hundred. The second ten per cent is counted on eleven, not on ten. And in the cash flow statement it stands under financing.
 

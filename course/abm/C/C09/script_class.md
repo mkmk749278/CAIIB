@@ -230,7 +230,7 @@ N054 · Careful here — this is one of the commonest exam misconceptions. A tra
 
 > 1 C: "Key Rule: Related-party deals are NOT illegal — they must be fair (arm's length) and disclosed"
 
-N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. The full list is on the board. Each of them needs the Board's approval, by a resolution at a Board meeting.
+N055 · Section one hundred eighty-eight of the Companies Act lists seven kinds of related-party contracts, from buying and selling goods to renting property and taking services. All seven items are shown for you here, from goods and property to services and paid posts. Each of them needs the Board's approval, by a resolution at a Board meeting.
 
 > 1 N: "Companies Act s. 188(1): Board resolution needed for 7 RPT categories (goods, property, leasing, services, agent, office of profit, underwriting)"
 

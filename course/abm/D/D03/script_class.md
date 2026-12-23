@@ -196,7 +196,7 @@ N071 · When the manager is part of it.
 
 > 1 C: "Except when the Branch Manager is involved"
 
-N071a · And sometimes the letter goes the other way. RBI writes to the Head Office: this went wrong, show cause why we should not punish you. Who writes the answer?
+N071a · And when a serious lapse reaches RBI, the letter comes straight to the Head Office: this went wrong, show cause why we should not punish you. Who writes the answer?
 
 > 1 C: "Show-cause notice from RBI: who answers?" · H: 4 s
 

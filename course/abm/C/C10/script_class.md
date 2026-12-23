@@ -184,13 +184,13 @@ N042 · Here is the new insight for today: where does that eighty lakh rupees ac
 
 > 1 C: "Board Check: Long-Term Sources ₹970L − Long-Term Uses ₹890L = ₹80L = NWC"
 
-N043 · Now go from the other side. Take the long-term funds, and subtract the fixed assets and other long-term uses. You get the same eighty lakh rupees. So Net Working Capital is the borrower's own long-term cushion inside current assets.
+N043 · So there is a second way to find it. Take the long-term funds, and subtract the fixed assets and other long-term uses. You get the same eighty lakh rupees. So Net Working Capital is the borrower's own long-term cushion inside current assets.
 
 > 1 B: "NWC = Owner's long-term margin inside Current Assets"
 
 N043a · Some questions hide the current liabilities, and you must use this other side. The owners' funds are four hundred lakh, the term loan is one hundred, the cash credit two hundred. The machines and the building stand at three hundred eighty. What is the Net Working Capital?
 
-> 1 B: "Net worth 400 · term loan 100 · cash credit 200 · fixed assets 380 → NWC = ?" · H: 8 s
+> 1 B: "Net worth 400 · term loan 100 · cash credit 200 · fixed assets 380 → NWC = ?" · H: 12 s
 
 N043b · Four hundred and one hundred are long-term, five hundred. Minus three hundred eighty is one hundred twenty. The cash credit is short-term money, so it stays out.
 

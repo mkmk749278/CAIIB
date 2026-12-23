@@ -261,7 +261,7 @@ N070 · Back to the financial results, within forty-eight hours comes the advert
 
 > 1 C: "Regulation 47: newspaper within 48 hours, with a QR code"
 
-N071 · The Board meets on a Thursday. The letter goes to the exchange on Tuesday. All are working days. Is that early enough?
+N071 · Now test that two working days rule before the meeting. The Board meets on a Thursday, and the letter goes to the exchange on Tuesday, with all working days. Is that early enough?
 
 > 1 C: "Letter: Tuesday · meeting: Thursday · Enough?" · H: 8 s
 
@@ -277,7 +277,7 @@ N070b · And other news? A big fire, a big loss, a director who leaves. If the B
 
 > 1 C: "Material news: Board decision 30 min · from inside 12 h · from outside 24 h"
 
-N070c · Who says what is big? For some events SEBI has already decided, they are always big. For the others there are three measures, two per cent of the turnover, two per cent of the net worth, five per cent of the average profit. The smallest of them counts.
+N070c · Who says what is big? Paragraph A events are always big because SEBI has already decided them. For Paragraph B events there are three measures, two per cent of the turnover, two per cent of the net worth, five per cent of the average profit. The smallest of them counts.
 
 > 1 C: "Material: 2 % turnover · 2 % net worth · 5 % average profit → the lowest"
 

@@ -279,7 +279,7 @@ N062 · Let us verify both figures. For Ludhiana, six divided by fifty equals tw
 
 N063 · Question Five. Karan emails Simran asking for the personal health-insurance claim records of officers in Parul's Patiala branch so he can compare sick-leave patterns. Under the DPDP Act, twenty twenty-three, who is the Data Fiduciary, who is the Data Principal, and why must Simran refuse?
 
-> 1 N: "Case Q5 — DPDP roles (Data Fiduciary vs Data Principal) + why must Simran refuse?" · H: 7 s
+> 1 N: "Case Q5 — DPDP roles (Data Fiduciary vs Data Principal) + why must Simran refuse?" · H: 10 s
 
 N064 · Satluj Bank is the Data Fiduciary, and each Patiala employee is the Data Principal. Simran must refuse because Karan has no authorised supervisory role over Patiala staff; sharing personal health records outside role-based access goes against the bank's duty, under section eight, to guard personal data.
 
@@ -333,7 +333,7 @@ N075 · Any of coaching, handling interpersonal conflict, empathy, or fair human
 
 ## Closing recall
 
-N076 · Before we close, tell yourself two things. What are the three levels of e-HRM? And which sits inside which: HRIS, HRMS, Cloud HRM?
+N076 · To wrap up, tell yourself two things. What are the three levels of e-HRM? And which sits inside which: HRIS, HRMS, Cloud HRM?
 
 > 1 N: "3-Anchor Recap Card — 1. Data → Information (Aluva 20% vs Zone 8%) | 2. HRIS ⊂ HRMS ⊂ Cloud HRM | 3. e-HRM: Operational / Relational (Interactions, NOT SQL) / Transformational + DPDP 2023/2025" · H: 8 s
 

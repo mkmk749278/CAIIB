@@ -167,7 +167,7 @@ N049 · India has four of them: CIBIL, Equifax, Experian, and CRIF High Mark.
 
 > 1 C: "TransUnion CIBIL · Equifax · Experian · CRIF High Mark"
 
-N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, three fourths of it paid. One recalled answer said one hundred crore for the net owned fund. That is not in the Act.
+N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, three fourths of it paid. Some exam notes mention one hundred crore for the net owned fund, but that figure is not in the Act.
 
 > 1 C: "CIC, Act of 2005: authorised ₹30 crore · issued ₹20 crore · 75 % paid up · (one recalled answer: ₹100 crore)"
 
@@ -238,7 +238,7 @@ N065a · The urban co-operative banks send it too, but only once a quarter, with
 
 > 1 C: "Urban co-operative banks: quarterly · within 30 days"
 
-N065b · Current accounts have a lower line. There, a balance of one crore rupees is enough, credit or debit. One paper asked just this number, without options. So: five crore for exposure, one crore for a current account.
+N065b · Current accounts have a lower reporting limit. There, a balance of one crore rupees is enough to report, whether credit or debit. One paper asked just this number, without options. So: five crore for exposure, one crore for a current account.
 
 
 > 1 C: "Exposure ₹5 crore · current account balance ₹1 crore"
@@ -277,7 +277,7 @@ N073 · No. The guarantee also counts. Four and two make six crore, so it needs 
 
 ## Practice case: Yeldari Mercantile Bank, Parli
 
-N074 · Let us go to Parli, to Yeldari Mercantile Bank. Vedanti is the credit manager, and Prasanna is the new officer.
+N074 · Now let us put both topics together in a quick practice case at Yeldari Mercantile Bank in Parli. Vedanti is the credit manager, and Prasanna is the new officer.
 
 > 1 C: "Yeldari Mercantile Bank, Parli"
 
@@ -323,7 +323,7 @@ N084 · Eight days late. Eight hundred rupees.
 
 N085 · Question five: must the bank report this mill on CRILC? And can Vedanti renew the limit next week?
 
-> 1 C: "Q5: CRILC? · Renewal next week?" · H: 8 s
+> 1 C: "Q5: CRILC? · Renewal next week?" · H: 12 s
 
 N086 · The total is eight crore rupees. So yes, it goes on CRILC. And no, she cannot renew it until the LEI comes.
 

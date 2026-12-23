@@ -299,14 +299,14 @@ N082 · The lower one is four. So Venna Bank must get at least four crore rupees
 N082a · Papers also ask for the recovery rate. It is one small division: the money that came, divided by the claims that were admitted. In another case the claims are eight hundred crore rupees, and two hundred eighty came back. What is the rate?
 
 
-> 1 C: "Recovery ÷ admitted claims × 100 = ?" · H: 7 s
+> 1 C: "Recovery ÷ admitted claims × 100 = ?" · H: 10 s
 
 N082b · Thirty-five per cent.
 
 
 > 1 B: "280 ÷ 800 × 100 = 35 %"
 
-N078 · Now back to minimum payouts under a plan: for a supplier it is the opposite. He gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
+N078 · Coming back to minimum payouts under a plan, for a supplier it works the opposite way: he gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
 
 > 1 C: "Operational creditor: at least the HIGHER of the two"
 

@@ -52,7 +52,7 @@ N012 · But the committee only recommends. The Board decides.
 
 > 1 C: "Committee recommends · BOARD decides"
 
-N012a · Do not mix him up with the CEO. For the CEO the Board's yes is not enough. RBI must approve him before he starts, by section thirty-five B of the Banking Regulation Act. For the compliance officer, the bank only tells RBI's Department of Supervision.
+N012a · One quick exam contrast here, so you do not mix the compliance head up with the bank's CEO. For the CEO the Board's yes is not enough. RBI must approve him before he starts, by section thirty-five B of the Banking Regulation Act. For the compliance officer, the bank only tells RBI's Department of Supervision.
 
 > 1 C: "MD & CEO: prior approval of RBI, s. 35B BR Act · CCO: Board decides, RBI (Department of Supervision) is informed"
 
@@ -60,7 +60,7 @@ N012s · The CEO has limits too. In a private bank nobody can be CEO after the a
 
 > 1 C: "Private bank MD & CEO: up to age 70 · at most 15 years · promoter or major shareholder 12 · then a gap of 3 years"
 
-N013 · Back to the compliance officer: there must be no vigilance case waiting against him, and nothing adverse from RBI.
+N013 · Keep those CEO limits aside, and come back to the compliance officer: there must be no vigilance case waiting against him, and nothing adverse from RBI.
 
 > 1 C: "No pending vigilance case or adverse RBI observation"
 
@@ -260,7 +260,7 @@ N076c · For your four numbers this means something. The fifty-five years and th
 
 > 1 C: "From April 2027: age limit = bank's own policy · 15 years → 'relevant experience' · Stay: 3 years, 2 levels"
 
-N076d · And the letter to RBI gets a date. At least five working days before. In the very biggest banks, the ones the whole country depends on, that is not enough. There RBI must first say yes.
+N076d · And the prior letter to RBI now gets a fixed timeline. It must go at least five working days before. In the very biggest banks, the ones the whole country depends on, that is not enough. There RBI must first say yes.
 
 > 1 C: "Intimation: at least 5 working days before · D-SIBs: RBI's prior approval"
 
@@ -321,7 +321,7 @@ N091 · No. At least once a year.
 
 ## From memory
 
-N102 · Now without paper, four numbers. The highest age. The years in banking, and in control work. The shortest term. And how often does the Audit Committee meet the CCO alone, if his boss is the Managing Director?
+N102 · Now without paper, four quick checks. The highest age. The years in banking, and in control work. The shortest term. And how often does the Audit Committee meet the CCO alone, if his boss is the Managing Director?
 
 > 1 C: "1. Age? · 2. Years in all / in control work? · 3. Shortest term? · 4. ACB meets the CCO alone?" · H: 16 s
 

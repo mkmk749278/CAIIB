@@ -193,7 +193,7 @@ N043a · Papers sometimes add a detail here. If a bank has several branches in o
 
 > 1 C: "Past-paper answer: Scale III–IV officer for a cluster of foreign branches"
 
-N044 · Two compliance officers. One sits in the legal department, one in the loan sales department. Which one must have a line to Sunanda?
+N044 · Now test that second line rule. Two compliance officers, one in the legal department and one in the loan sales department. Which one must have a line to Sunanda?
 
 > 1 C: "Legal · loan sales · Who must have a line to the CCO?" · H: 6 s
 
@@ -251,7 +251,7 @@ N068 · Today that is fine, until the end of March, twenty twenty-seven. And Cyn
 
 N068a · She has one question left for him. The Audit Committee met with four directors, and two of them were independent. Was that a good meeting?
 
-> 1 C: "ACB meeting: 4 present, 2 independent → valid?" · H: 5 s
+> 1 C: "ACB meeting: 4 present, 2 independent → valid?" · H: 8 s
 
 N068b · No. Two thirds of four is more than two, so the meeting needed three independent directors.
 

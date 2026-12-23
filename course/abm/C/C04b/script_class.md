@@ -199,7 +199,7 @@ N046 · First, undisputed statutory arrears beyond six months signal acute cash-
 
 > 46 G: Answer — "1. Cash-flow stress (statutory arrears > 6 months) · 2. Short-term funds diverted to long-term asset"
 
-N046a · And a small firm that is not a company, a trader for example? Must his accounts be audited too? RBI wants the bank to insist on it when the loan is large. The number is in the bank's own policy, and in the papers it is working capital of twenty-five lakh and above.
+N046a · Now what about a borrower who is not a company, such as a trader or partnership firm, must their accounts be audited too? RBI wants the bank to insist on it when the loan is large. The number is in the bank's own policy, and in the papers it is working capital of twenty-five lakh and above.
 
 > 1 C: "Borrower not a company: audited accounts for working capital of ₹25 lakh and above (bank policy, asked)"
 
@@ -297,11 +297,11 @@ N069 · Did last year's missed expense slip quietly into this year's profit? Acc
 
 > 69 C: "AS 5 — Net Profit/Loss, Prior Period Items & Policy Changes"
 
-N069a · Three more, only by name, because they stand in the matching questions. Sixteen is about the interest on money that you borrowed for building something. Nineteen is about leases. And twenty is the profit for each share.
+N069a · Side note on three extra numbers that show up in matching questions: Accounting Standard sixteen covers interest on money borrowed for building something. Nineteen is about leases. And twenty is the profit for each share.
 
 > 1 C: "AS 16 Borrowing Costs · AS 19 Leases · AS 20 Earnings Per Share"
 
-N070 · What about the factory shed and the machines? Accounting Standard ten: Property, Plant and Equipment. Depreciation is in it too. It once had its own standard, number six, but that is now part of ten.
+N070 · Coming back to our main list, what about the factory shed and the machines? Accounting Standard ten covers Property, Plant and Equipment. Depreciation is in it too. It once had its own standard, number six, but that is now part of ten.
 
 > 70 C: "AS 10 — Property, Plant & Equipment (includes depreciation after AS 6 merger)"
 
@@ -501,7 +501,7 @@ N117 · Question four. Subramanian hands Gayathri a second Erode company file wi
 
 N118 · What is the first practical step Gayathri must take before allowing any further drawings?
 
-> 118 C: "First step before allowing further drawings?" · H: 7 s
+> 118 C: "First step before allowing further drawings?" · H: 10 s
 
 N119 · Gayathri must immediately recalculate Drawing Power using the lower verified stock figure, restrict any excess drawings above the revised limit, and call for a physical stock inspection and written reconciliation from the borrower.
 

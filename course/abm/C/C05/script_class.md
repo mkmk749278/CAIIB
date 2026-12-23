@@ -349,7 +349,7 @@ N083 · Now subtract depreciation of eighty lakh rupees, which brings us to two 
 
 > 83 N: "EBITDA ₹350L − Depreciation ₹80L = EBIT ₹270L"
 
-N083a · Eighty lakh, but how did the accountant find this number? There are two ways to write a machine off. In the straight line, it loses the same amount every year. In the written down value, it loses a percentage of what is left.
+N083a · Before we give that figure a name, stop at the eighty lakh. How did the accountant find it? There are two ways to write a machine off. In the straight line, it loses the same amount every year. In the written down value, it loses a percentage of what is left.
 
 > 1 C: "Straight line: same rupees every year · Written down value (WDV): same % of what is left"
 
@@ -357,7 +357,7 @@ N083a · Eighty lakh, but how did the accountant find this number? There are two
 
 N083b · A machine costs ten lakh, with no value at the end, and it lives for ten years. Straight line, one lakh every year. Now with fifteen per cent written down value. How much in the first year, and how much in the second?
 
-> 1 C: "₹10 lakh · WDV 15 % → year 1 = ? · year 2 = ?" · H: 12 s
+> 1 C: "₹10 lakh · WDV 15 % → year 1 = ? · year 2 = ?" · H: 18 s
 
 
 
@@ -365,7 +365,7 @@ N083c · In the first, one lakh fifty thousand. Eight and a half lakh is left. S
 
 > 1 B: "10,00,000 × 15 % = 1,50,000 · 8,50,000 × 15 % = 1,27,500"
 
-N084 · Back to our main sum: that two hundred seventy lakh is EBIT — Earnings Before Interest and Taxes — also called operating profit, because it shows what the business earned before paying lenders or the government.
+N084 · Returning to Sarang Pumps' profit ladder, that two hundred seventy lakh left after depreciation is EBIT, Earnings Before Interest and Taxes, also called operating profit, because it shows what the business earned before paying lenders or the government.
 
 > 84 N: "EBIT = ₹270L · Operating Profit before lenders & tax"
 
@@ -411,7 +411,7 @@ N094 · Why must a banker strip that one-time profit out before judging repaymen
 
 N095 · Quick check: why does a credit officer add depreciation back to Profit After Tax when calculating Cash Accruals?
 
-> 95 N: "Check: Why add Depreciation back to PAT for Cash Accruals? · H: 5 s"
+> 95 N: "Check: Why add Depreciation back to PAT for Cash Accruals? · H: 7 s"
 
 N096 · Because depreciation was deducted to compute accounting profit even though no cash actually left the company's bank account, so that cash is still available to service debt.
 
@@ -427,7 +427,7 @@ N098 · Start with the top three operating lines: net sales are one thousand lak
 
 > 98 N: "Core lines: Sales ₹1,000L · COGS ₹650L · OpEx ₹140L"
 
-N098a · Sometimes the paper does not give you the cost of goods sold. It gives you the stock, and you must build it. What was there in the morning, plus what you bought, minus what is still there at night.
+N098a · Notice how an exam paper might make you build that same cost of goods sold from stock figures instead of handing it to you. What was there in the morning, plus what you bought, minus what is still there at night.
 
 > 1 C: "Cost of goods sold = opening stock + purchases + direct costs − closing stock"
 
@@ -435,7 +435,7 @@ N098a · Sometimes the paper does not give you the cost of goods sold. It gives 
 
 N098b · Opening stock ninety, purchases five hundred, factory wages one hundred forty, closing stock eighty. What did the goods cost?
 
-> 1 C: "90 + 500 + 140 − 80 = ?" · H: 8 s
+> 1 C: "90 + 500 + 140 − 80 = ?" · H: 10 s
 
 
 

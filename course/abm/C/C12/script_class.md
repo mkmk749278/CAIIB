@@ -118,7 +118,7 @@ N026 · You must exclude export credit limits, both pre-shipment and post-shipme
 
 > 1 C: "Carve out FIRST: (1) Export credit (pre & post-shipment) · (2) Inland sales bills limit" [F2]
 
-N026a · Pre-shipment credit is also called packing credit. The exporter has an order or an LC from abroad, but the ship has not left. He needs money now, to buy, to make and to pack. When the buyer's money comes, it closes this loan first. In BFM it has its own class.
+N026a · Since we just excluded pre shipment export credit, pause for one minute on what it means, because banks call it packing credit: the exporter has an order or an LC from abroad, and the ship has not left yet. He needs money now, to buy, to make and to pack. When the buyer's money comes, it closes this loan first. In BFM it has its own class.
 
 > 1 C: "Pre-shipment (packing) credit: against an export order or LC, before shipment · repaid from the export money"
 
@@ -126,19 +126,19 @@ N026b · How long? For as long as he needs to make and ship, the bank decides. B
 
 > 1 C: "Packing credit: bank fixes the period · no export documents in 360 days → not export credit from day one"
 
-N026c · A good old exporter gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in dollars too. That is PCFC.
+N026c · A good old exporter gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in foreign currency such as dollars too, which is called PCFC, or Packing Credit in Foreign Currency.
 
 > 1 C: "Running account: no prior order or LC, good track record, first in first out · PCFC = Pre-shipment Credit in Foreign Currency"
 
 N026s · How big can the loan be? An exporter has an order for one hundred lakh, and that price includes ten lakh of sea freight and insurance. The bank keeps a margin of ten per cent. What is the packing credit?
 
-> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 6 s
+> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 12 s
 
 N026t · First take out the freight and the insurance, because they are not needed to make the goods. Ninety is left. Minus ten per cent of ninety, it is eighty-one lakh. And when the goods have gone, the export bill pays this loan back.
 
 > 1 B: "100 − 10 = 90 (FOB) · 90 − 9 = ₹81 lakh · repaid from the export bill"
 
-N027 · Now come back to the Loan System split and keep one short line in your pocket for this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
+N027 · That was packing credit. Now back to the Loan System split. One short line holds this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
 
 > 1 N: "Hook: Exclude export & inland bills first → 60% loan, 40% CC"
 
@@ -249,7 +249,7 @@ N051 · Four safeguards stand beside A three. A Scheduled Commercial Bank must a
 
 > 1 C: "CP Safeguards: Scheduled Bank IPA · No grace period · No underwriting / co-acceptance / call-put options · Buyback only after 7 days" [F9]
 
-N051a · A few more numbers the paper likes. All individuals together may take at most twenty-five per cent of an issue. The deal must be settled within four working days. And the company can buy its paper back only after seven days, with the same offer to all investors.
+N051a · Keep four last operational limits on Commercial Paper ready for the exam: all individuals together may take at most twenty five per cent of an issue. The deal must be settled within four working days. And the company can buy its paper back only after seven days, with the same offer to all investors.
 
 
 > 1 C: "Individuals and HUFs: up to 25 % of an issue · settlement within T + 4 · buyback only after 7 days"

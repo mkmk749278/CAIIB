@@ -142,7 +142,7 @@ N035 · How much will we lose? This is the Loss Given Default, LGD. If the bank 
 
 > 1 C: "LGD (Loss Given Default) = 100% − Recovery Rate"
 
-N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. That is recovery risk. So a loan has four risks in the papers: default, spread, downgrade and recovery.
+N035a · And nobody knows this number before. The bank may get less than it hoped, or much later. Exam papers call that recovery risk, and group it with default, spread, and downgrade as the four credit risk types on a single loan.
 
 > 1 C: "Transaction risk: default · spread · downgrade · recovery (how much comes back, and when)"
 
@@ -252,7 +252,7 @@ N061a · A case has come on this. A company sells abroad and takes an export gua
 
 > 1 C: "Export guarantee, main purpose? profit · market share · tax · risk" · H: 4 s
 
-N061b · Less risk. If the buyer abroad does not pay, the loss is covered. And first the bank and the exporter sit together and talk to the buyer. If the guarantee agency itself must keep more money aside, the reason is the same. It wants to be ready, if many buyers fail.
+N061b · Less risk. If the buyer abroad does not pay, the loss is covered. Before claiming the guarantee, the bank and the exporter first sit together and talk to the buyer, and if the guarantee agency sets more money aside, the reason is the same. It wants to be ready, if many buyers fail.
 
 > 1 C: "Purpose: reduce export risk · buyer delays: bank and exporter negotiate first, then claim · stricter provisions = ready for defaults"
 
@@ -268,11 +268,11 @@ N063s · For this a bank writes limits for itself. So much for steel at the most
 
 > 1 C: "Own limits for each sector · Micro: one loan · Macro: the whole portfolio"
 
-N063t · And when a loan shows stress, there are three ways, and the papers call them the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
+N063t · At the single loan level, when an account shows stress, banks use three steps that exam papers call the three Rs. Rectification: the borrower puts the account in order. Restructuring: he gets easier terms. Recovery: the bank goes for its money.
 
 > 1 C: "Stress → Rectification · Restructuring · Recovery (details in the class on restructuring)"
 
-N063a · For the bank's own investments it is the same. Some in Government bonds, some in company bonds, a little in shares. When one falls, another may stand. The papers call it diversification.
+N063a · That same idea of spreading applies to the bank's own investments too, holding some Government bonds, some company bonds, and a little in shares. When one falls, another may stand. The papers call it diversification.
 
 > 1 C: "Government bonds + corporate bonds + shares: diversify the portfolio"
 
@@ -328,7 +328,7 @@ N074a · Now, the bank's own capital for this line. It uses the bond's rating be
 N074b · Take a line of fifty crore on a triple B bond. The risk weight is one hundred per cent, and the capital needed is nine per cent. How much capital does the bank keep?
 
 
-> 1 B: "₹50 cr × 100% × 9% = ?" · H: 8 s
+> 1 B: "₹50 cr × 100% × 9% = ?" · H: 12 s
 
 N074c · Four point five crore.
 

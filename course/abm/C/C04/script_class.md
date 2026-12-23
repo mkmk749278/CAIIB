@@ -281,7 +281,7 @@ N061d · And then words like rent, salary, interest. You can't touch them. The c
 
 N061e · Tejal pays fifty thousand rupees of rent in cash. Which account do you debit, and which do you credit?
 
-> 1 C: "Rent ₹50,000 paid in cash → debit ? · credit ?" · H: 7 s
+> 1 C: "Rent ₹50,000 paid in cash → debit ? · credit ?" · H: 9 s
 
 
 
@@ -457,7 +457,7 @@ N102 · Tejal's accountant had booked all three batches at cost: eighteen plus t
 
 > 1 C: "BOOKED AT COST: 18 + 12 + 6 = ₹36.00 L"
 
-N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. A higher closing stock makes the cost of goods sold look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
+N103 · Subtract the two totals: thirty-six minus thirty-two point five equals three point five lakh rupees. Because closing stock is subtracted when calculating the cost of goods sold, a higher closing stock makes that cost look lower. So it overstated Sarang Pumps' profit by three lakh fifty thousand rupees.
 
 > 1 C: "OVERSTATEMENT: ₹36.00 L − ₹32.50 L = ₹3.50 L overstated stock & profit"
 
@@ -601,7 +601,7 @@ N138 · And stock goes in at cost or NRV, whichever is lower. Raw material stays
 
 > 1 M: centre "Financial Statements Basics" · "Five Financial Statements: Section 2(40) Balance Sheet and P&L; Cash Flow and Changes in Equity; Explanatory Notes policies contingent liabilities; Section 128 accrual Section 129 true fair" · "Cash Flow Exemption: Exempt OPC Small Dormant private start-up; Small capital ten turnover hundred crore (trap); Both small company limits must hold; Bank can still demand Cash Flow" · "Users of Accounts: Internal users management and employees; External users bankers investors creditors tax; Customers and credit rating agencies" · "Core Accounting Concepts: Business Entity Money Measurement Going Concern; Accounting Period Historical Cost Dual Aspect; Accrual Matching Realisation upon delivery; Personal receiver Real in Nominal expenses" · "Conventions and AS 1: Prudence Consistency Full Disclosure Materiality; AS 1 Going Concern Consistency Accrual; Prudence not fundamental assumption (trap); Substance over Form guides policy choice" · "AS 2 Stock Valuation: Lower of Cost or NRV; NRV selling price minus completion selling costs; Raw materials cost if finished profitable; Overstated stock inflates profit Drawing Power"
 
-N139 · Before we wrap up, take one homework question with you for next time. The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?
+N139 · Take one homework question with you for next time. The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?
 
 > 1 C: "HOMEWORK: 'The auditor of Sarang Pumps writes that the accounts are true and fair, except for one thing. Is that a clean report?'"
 

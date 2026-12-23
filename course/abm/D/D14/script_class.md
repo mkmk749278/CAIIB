@@ -65,7 +65,7 @@ N012 · Vishing. And did you hear the word quickly? They always want you to hurr
 
 > 1 C: "Vishing · false urgency"
 
-N013 · There is one more trick at this door. Somebody shows you a QR code and says, scan it, enter your PIN, and you will receive money. Is that possible?
+N013 · Here is another trick at this door. Somebody shows you a QR code and says, scan it, enter your PIN, and you will receive money. Is that possible?
 
 > 1 C: "'Scan and enter your PIN to receive money.'" · H: 4 s
 
@@ -149,7 +149,7 @@ N028b · And sometimes you only open a bad web page, you click on nothing, and i
 
 > 1 C: "Drive-by download: visiting the page is enough"
 
-N029 · The second one breaks nothing. It only watches, and writes down every key that you press. Spyware.
+N029 · Now back to our list. The second one breaks nothing. It only watches, and writes down every key that you press. Spyware.
 
 > 1 C: "Spyware: watches secretly · keylogger"
 

@@ -126,7 +126,7 @@ N026a · How big can such a unit be? A factory, up to fifty lakh rupees. A shop 
 
 N026b · The person also brings his own money: ten per cent, or five for the special groups. Now a woman in a village near Kolhapur starts a unit of twenty lakh. How much is the subsidy, and how much must she bring?
 
-> 1 B: "Woman · rural · project ₹20 lakh → subsidy? own money?" · H: 8 s
+> 1 B: "Woman · rural · project ₹20 lakh → subsidy? own money?" · H: 10 s
 
 N026c · Thirty-five per cent, so seven lakh. And she brings five per cent, one lakh.
 
@@ -138,7 +138,7 @@ N027 · And to remember who runs PMEGP, think of the word village. A person in a
 
 ## And if she can't pay?
 
-N028 · Omkar is worried. Fifteen lakh, and nothing in my hand? For this there is a trust, CGTMSE. The bank pays a fee every year, and if the loan goes bad, the trust pays a large part of the loss.
+N028 · Omkar is worried. Fifteen lakh, and nothing in my hand? For this there is a guarantee trust called CGTMSE, the Credit Guarantee Fund Trust for Micro and Small Enterprises. The bank pays a fee every year, and if the loan goes bad, the trust pays a large part of the loss.
 
 > 1 C: "CGTMSE = Credit Guarantee Fund Trust for Micro and Small Enterprises · pays a part of the bank's loss"
 
@@ -172,7 +172,7 @@ N032 · And she should not have to run to two counters, one for the machine and 
 
 > 1 C: "Composite loan (term loan + working capital): up to ₹1 crore"
 
-N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. The one crore is RBI's. In RBI's MSME rules there is no composite loan of twenty-five crore. That number belongs to something else, and it comes in a minute.
+N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. The one crore is RBI's. In RBI's MSME rules there is no composite loan of twenty five crore, because twenty five crore is actually the limit for the stressed MSME revival framework we are about to meet.
 
 > 1 C: "Composite loan: ₹1 crore (MSME, RBI) · ₹25 crore = the revival framework, not a composite loan"
 
@@ -184,11 +184,11 @@ N032c · And some small firms don't need a loan at all. They need a partner who 
 
 > 1 C: "Self-Reliant India Fund = Fund of Funds for MSMEs · ₹10,000 crore Government + ₹40,000 crore private = ₹50,000 crore equity"
 
-N033 · A bank also has three goals for the small ones. The loans to micro and small units should grow by twenty per cent a year. The number of micro accounts by ten per cent. And sixty rupees out of every hundred should go to the micro units.
+N033 · Beyond individual borrowers, RBI also sets three yearly targets for every bank on micro and small units: total loans to micro and small units should grow by twenty per cent a year. The number of micro accounts by ten per cent. And sixty rupees out of every hundred should go to the micro units.
 
 > 1 C: "Goals: MSE credit +20 % a year · micro accounts +10 % · 60 % of MSE credit to micro"
 
-N034 · And if an MSME gets into trouble, it is not thrown out at once. Up to loans of twenty-five crore there is a framework, and a committee looks for a way to save it.
+N034 · Finally, if a unit gets into trouble, it is not declared dead at once: up to loans of twenty five crore, RBI's revival framework puts a committee in place to look for a way to save it.
 
 > 1 C: "Revival and rehabilitation framework: loans up to ₹25 crore · committee decides"
 
@@ -214,7 +214,7 @@ N039 · Let us count. The Bank Rate is six and a quarter per cent. Three times t
 
 > 1 B: "6.25 × 3 = 18.75 % a year · ₹10,00,000 · 2 months"
 
-N040 · Eighteen point seven five divided by twelve is one point five six two five per cent a month. Ten lakh times one point zero one five six two five, and once more. That is ten lakh thirty-one thousand four hundred ninety-four.
+N040 · Eighteen point seven five divided by twelve is one point five six two five per cent a month. Multiply ten lakh by one point zero one five six two five for month one, and multiply by that same number once more for month two, which gives ten lakh thirty one thousand four hundred ninety four.
 
 > 1 B: "10,00,000 × 1.015625 × 1.015625 = ₹10,31,494"
 
