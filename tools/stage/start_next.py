@@ -78,11 +78,11 @@ def main():
                     f'(BFM/{nxt}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
         print(f'{nxt}: stage audio missing; Claude told on the tracking PR')
         return
-    room = ids.index(nxt) >= ids.index('AR')  # the refined A05 look (owner, 2026-12-23)
-    look = ('''- Look: **the room look** (skill v3, section "Which look?"): you are the director. Shared parts are in
-  `video/stage/_shared/room/`, the reference clip in Drive `CAIIB/_gemini/stage_kit/reference/`. Not the old A00 look.
-  Check the owner's four fixes before you zip: people and varied bright places, no half-empty screen, a calculator
-  that shows one number at a time, no small labels.
+    room = ids.index(nxt) >= ids.index('AR')  # the clean look of the first A05 cut (owner, 2026-12-23); 'room' is only the check mode's name
+    look = ('''- Look: **the clean look** (skill v3, section "Which look?"; the owner chose the first A05 cut). Reference: Drive
+  `CAIIB/_gemini/stage_kit/reference/TA05_r1.zip` and `TA05_r1_frames.jpg`; shared parts `video/stage/_shared/room/`. Not the old A00 look.
+  A plain dark background, one idea at a time, large and simple, built with the voice. No people, no rooms, no decoration, no
+  caption strip: only what helps him understand the concept. The names and the story stay in the voice.
   The end: the class mind map, then your picture to remember, then the OfficerOS end card on the last spoken line.'''
             if room else '''- Look and kit: the finished `video/stage/A00/` and `video/stage/_shared/` (same frame, chapter header, caption bar,
   OfficerOS opening and end card; the last spoken line is the OfficerOS closing line: make it the end card).''')

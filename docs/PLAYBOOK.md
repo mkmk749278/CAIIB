@@ -873,6 +873,13 @@ took it for AR and Module B on, with four fixes: bright varied places with peopl
 calculator, bigger labels. The checks have a mode for it (`"look": "room"`): the layout rules go, the rest stays, and the calculator's
 display is worked out from the keys. Module A videos stay up as they are; remaking S00 and A00 comes later, by the YouTube figures.
 
+**13a. The first cut wins (owner, 2026-12-23 evening).** After six rounds the clip had acting characters, a port, a branch and a lamp. The owner: "This
+is not a movie to do that much. And that animated characters also not good, keep simple things on screen. They have to understand
+concept… to be frank first cut is better." So AR and Module B use the first cut (r1): plain background, one idea at a time, cards, a
+balance, arrows, the sum. What went wrong: each round added richness because reviewers (Gemini as a blind student, and Claude) scored
+the look, and nobody asked whether a new thing explained anything. Now the only test is "does it help him understand this idea?", and a
+clip the owner already likes gets repairs, not new ideas. `people.js` and `places.js` are removed from the shared parts.
+
 ## 8. Drive: where media lives (2026-11-19)
 
 **2026-12-23, public folder closed.** Gemini 1 refused to save its answers: "a safety check against creating publicly accessible files". The CAIIB folder had an "anyone with the link" share since 19 December, put there so that Gemini could fetch whole videos (its Drive connector stops at 10 MB). Now the folder is Restricted, and only the one review cut is public, through its own link (tested on A22: opens within seconds of `share`, closed within 30 s of `unshare`).
