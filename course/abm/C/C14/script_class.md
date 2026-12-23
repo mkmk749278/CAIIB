@@ -166,6 +166,14 @@ N028 · Also, banks must never issue a guarantee promising to redeem deposits, c
 
 > 1 C: "N: No BG assuring repayment of deposits or bonds"
 
+N028b · And how long may a guarantee run? Old papers say, at most ten years. Today a commercial bank writes this into its own policy, together with the claim period. That is the extra time in which the department may still ask for the money. If a bank wants to close its door after a claim period, the Contract Act says it must be at least one year.
+
+> 1 C: "Tenor: old rule 10 years; now the bank's own policy (from 1 Apr 2026) · claim period to end the bank's liability: at least 1 year (Contract Act s. 28, Exception 3)"
+
+N028c · And inflation? If steel and labour cost more, Milind's next contract is bigger, and five per cent of a bigger contract is a bigger guarantee. So the limit must grow, though he does no more work than before.
+
+> 1 C: "Inflation → bigger contract values → bigger guarantees → bigger limit"
+
 N028a · One permitted door has the name Partial Credit Enhancement, PCE. The bank stands behind a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
 
 
@@ -244,6 +252,30 @@ N045 · Step five: the mill loads the steel onto trucks, collects the lorry rece
 N046 · Under UCP six hundred, every bank examining the documents gets a maximum of five banking days following the day of presentation to accept them or send a refusal notice.
 
 > 1 C: "G: Highlight 'maximum 5 banking days'"
+
+N046a · And the seller has a clock too. He must bring the papers within twenty-one days after shipment, if the LC says nothing else, and always before the LC ends.
+
+> 1 C: "Presentation: within 21 calendar days after shipment · never after expiry"
+
+N046b · If the steel comes from Korea, it is a foreign LC. The rules are the same UCP six hundred. The LC goes to the bank there as a SWIFT message, MT seven hundred. And who pays the ship, and who carries the risk at sea? For this there are the Incoterms, eleven short codes like FOB and CIF. In BFM they have a whole class.
+
+> 1 C: "Foreign LC: UCP 600 · SWIFT MT 700 · FEMA rules · 11 Incoterms 2020 (EXW FCA CPT CIP DAP DPU DDP | FAS FOB CFR CIF)"
+
+N046c · One case. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
+
+> 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 4 s
+
+N046d · No. Without recourse means nobody comes back to him. The loss stays with the bank that bought the papers. With recourse, he would have to return the money.
+
+> 1 C: "Without recourse: the buying bank bears it · with recourse: the seller returns the money"
+
+N046e · There is another way to pay for the Korean steel: buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
+
+> 1 C: "Buyer's credit = loan from abroad to the importer · non-capital goods: 1 year or operating cycle, whichever is less · capital goods: 3 years"
+
+N046f · The limit is fifty million dollars for one import. For oil, airlines and shipping, one hundred and fifty. And since the big fraud of twenty eighteen, an Indian bank may not give a letter of undertaking or a letter of comfort for it.
+
+> 1 C: "Per import: USD 50 million · oil / gas, airlines, shipping: USD 150 million · LoU and LoC ✗ since March 2018"
 
 N047 · Now pause for a classic mistake that trips up counter staff and exam candidates alike. Omkar asks Vaishali whether Bhima Bank can refuse to pay the Jamshedpur mill if Faizan opens the steel bundles at Shiroli and finds rust.
 
@@ -378,6 +410,10 @@ N078 · Check it a second way: three hundred sixty times ninety divided by three
 N079 · Notice why that seventy-five per cent step mattered: if you forgot to strip out the cash purchases and used all four hundred eighty lakh rupees, you would have over-sanctioned the limit at one hundred twenty lakh rupees.
 
 > 1 C: "N: Always apply the LC share % first"
+
+N079a · One small step can come after this. The customer puts his own money with the bank against the LC, the margin. For a sixty lakh LC with a margin of twenty per cent, he puts in twelve. The bank's own risk is then forty-eight.
+
+> 1 B: "LC 60 · margin 20 % = 12 · bank's net exposure = ₹48 lakh"
 
 ## When the Bank Must Pay: Devolvement and Co-Acceptance
 

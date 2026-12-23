@@ -49,6 +49,10 @@ N009 · Why exclude Tier Two? Because Tier One is the bank's permanent, loss-abs
 
 > 1 B: "Tier 1 = permanent cushion · Tier 2 = ignored"
 
+N009a · And how much Tier One must a bank have at all? Seven per cent of its risk-weighted assets. Of that, five and a half must be common equity. All the capital together is nine. The buffer comes on top.
+
+> 1 C: "Minimum: CET1 5.5 % · Tier 1 7 % · total 9 % of RWA · capital conservation buffer extra"
+
 N010 · First, RBI defines a Large Exposure as any exposure to a borrower or group that reaches ten per cent or more of the bank's Tier One capital.
 
 > 1 C: "Large Exposure threshold = 10% of Tier 1 capital"

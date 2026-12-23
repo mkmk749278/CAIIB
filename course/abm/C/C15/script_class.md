@@ -271,6 +271,10 @@ N060 · The fourth is financial viability. What will the whole project cost, and
 
 > 1 C: "Pillar 4 — Financial & Economic Viability: Cost of Project, Means of Finance, DER, DSCR, NPV, IRR (taught in C16)"
 
+N060a · Two numbers bankers like to see: a debt-to-equity ratio not above two to one, and a DSCR around one and a half. For big infrastructure they accept more debt, often three to one. This is banking habit, not an RBI rule.
+
+> 1 C: "Usual comfort: debt–equity ≤ 2 : 1 (infrastructure up to 3 : 1) · DSCR about 1.5 · bank practice, not an RBI limit"
+
 N061 · Notice how examiners test those four pillars: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"

@@ -102,6 +102,10 @@ N022 · HRIS stands for Human Resource Information System. HRMS stands for Human
 
 > 1 N: "Full forms — HRIS = Human Resource Information System | HRMS = Human Resource Management System"
 
+N022a · And do not mix them with HRD, Human Resource Development. HRD is not software. It is the work of growing people, as we learned in our first class. The software only helps with it, for example with training records and appraisals.
+
+> 1 C: "HRIS (data, payroll) is inside HRMS (whole suite) · HRD = developing people, not a software"
+
 N023 · Before I draw the boundary, ask yourself: between an HRIS and an HRMS, which one is the core employee-record and payroll engine, and which one is the wider management suite?
 
 > 1 N: "Question prompt — Which sits inside the other: HRIS inside HRMS, or HRMS inside HRIS?" · H: 5 s

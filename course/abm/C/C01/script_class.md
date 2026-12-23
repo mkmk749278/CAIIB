@@ -81,6 +81,18 @@ N017 · That is why bank credit drives capital formation, creates employment, an
 
 > 1 S: Real-economy impact: Capital formation · Jobs · Production
 
+N017a · So a banker also watches the country. If the national income, the GDP, is growing, people build, buy and borrow, and loans grow too. If the trend turns down, he becomes careful.
+
+> 1 C: "GDP trend up → demand for credit up · trend down → banks careful"
+
+N017b · And two words from the Government's budget. Fiscal deficit: all it spends, minus all it receives without borrowing. That gap it must borrow. Revenue deficit is smaller: only the everyday spending, like salaries and interest, above the everyday income.
+
+> 1 C: "Fiscal deficit = total expenditure − receipts without borrowings · Revenue deficit = revenue expenditure − revenue receipts"
+
+N017c · If the Government borrows much, less money may be left for companies, and interest can rise. And one economist's name for a one-mark question: Hugh Dalton. Public spending is right as long as the good it does is bigger than the pain of the tax.
+
+> 1 C: "High government borrowing → less for others, rates up · Dalton: maximum social advantage"
+
 N018 · Inside the bank's own balance sheet, loans and advances are usually the single largest earning asset, bringing in the interest income that pays depositors and staff.
 
 > 1 S: On the bank's balance sheet: Largest earning asset

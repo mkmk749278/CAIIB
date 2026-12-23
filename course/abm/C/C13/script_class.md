@@ -84,6 +84,14 @@ N018 · Bill Purchase — a demand or sight bill is always purchased, whereas a 
 
 > 1 C: "N: 'Answer: Bill Purchase (Demand = Purchase | Usance = Discount)'"
 
+N018a · One more thing about these bills. On which day does a usance bill end? Papers give a date and ask you to count. A bill of one hundred and twenty days, from the tenth of January twenty twenty-seven. Which day?
+
+> 1 B: "120 days from 10 January 2027 = ?" · H: 8 s
+
+N018b · The first day does not count. January has twenty-one days left. With February, forty-nine. With March, eighty. With April, one hundred and ten. Ten more, so the tenth of May.
+
+> 1 B: "Jan 21 → + Feb 28 = 49 → + Mar 31 = 80 → + Apr 30 = 110 → + 10 = 10 May 2027 · days of grace, if the question asks, come after"
+
 ## Chapter 2 — Calculating Bill Discounting Proceeds on the Basic Calculator
 
 N019 · Tejal now asks Omkar the practical question every borrower asks: if Bhima Bank discounts her ten-lakh-rupee, seventy-three-day bill at twelve per cent per annum, she wants to know how much cash lands in her account on Monday.

@@ -91,6 +91,10 @@ N014d · The big one. Twelve per cent, against ten.
 
 > 1 B: "2 ÷ 20 = 10 % · 24 ÷ 200 = 12 %"
 
+N014e · And if you want to see one company over many years? Take the first year as one hundred, and write the other years against it. Sales of ten crore, then twelve, then fifteen become one hundred, one hundred twenty, one hundred fifty. This is trend analysis. One old paper called it the pyramid method.
+
+> 1 C: "Trend analysis (asked as 'pyramid method'): first year = 100 → 120 → 150 · Common-size: one year, every line as % of sales or total"
+
 ## Testing the Projection Guess by Guess
 
 N015 · Let us take the first big guess on Sarang Pumps' sheet: sales jumping forty-five per cent in a single year.

@@ -296,6 +296,18 @@ N068 · These are profitability ratios. The net profit margin is profit after ta
 
 > 1 G: "Net Profit Margin = (150 ÷ 2,000) × 100 = 7.50%"
 
+N068a · Before that come two bigger profits. Take a small shop. It sold for thirteen lakh, and goods for one lakh came back. So net sales are twelve. The goods it sold had cost eight. Four is left. This is the gross profit. Then rent and salaries of one lakh go out, and three is left. This is the operating profit.
+
+> 1 B: "Net sales 13 − 1 = 12 · cost of goods sold 8 · gross profit 4 · operating expenses 1 · operating profit 3 (₹ lakh)"
+
+N068b · Now both as a part of net sales. What do you get?
+
+> 1 B: "Gross profit ratio = ? · Operating profit ratio = ?" · H: 6 s
+
+N068c · Four by twelve is thirty-three per cent, and three by twelve is twenty-five. Interest does not come in here. Nor does the profit on an old machine that was sold. The paper puts them in only to test you.
+
+> 1 B: "Gross profit ratio 4 ÷ 12 = 33.33 % · Operating profit ratio 3 ÷ 12 = 25 % · leave out interest and gain on sale of assets"
+
 N069 · Next is Return on Capital Employed, ROCE. It is EBIT divided by all the long-term money, the owners' and the lenders'.
 
 > 1 C: "ROCE = EBIT ÷ (TNW + Long-Term Debt) × 100"
@@ -348,6 +360,10 @@ N076d · Three more ratios come in the project class: break-even, margin of safe
 
 
 > 1 C: "Later: break-even · margin of safety · Vanquish ratio = long-term debt ÷ EBITDA"
+
+N076e · EBITDA is long, but it only counts what goes out later: earnings before interest, tax, depreciation and amortisation.
+
+> 1 C: "EBITDA = Earnings Before Interest, Tax, Depreciation and Amortisation"
 
 N077 · Now Tejal has her five answers. The debt is low and the earnings are strong, but the cash comes slowly. She does not need a bigger loan. She needs to collect faster.
 
