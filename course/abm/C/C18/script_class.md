@@ -76,6 +76,11 @@ N017 · The Letter of Continuity.
 
 > 1 G: "Letter of Continuity"
 
+N017a · And one short name from the papers, CTOD, a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
+
+
+> 1 C: "CTOD: clean temporary overdraft · short time · no security"
+
 N018 · Mr. Mohite picks up the pen. Vaishali stops him too: first she checks the stamp duty on every sheet.
 
 > 1 S: Vaishali checking revenue stamps and non-judicial stamp paper before signature
@@ -95,6 +100,26 @@ N022 · For a promissory note or a bill of exchange, there is no way out. If the
 N023 · Three more checks. No blank spaces before the signature. All papers signed before the money goes out. And if property is mortgaged, the title deeds and the valuation are checked first.
 
 > 1 C: "Execution basics · Fill all blanks · Sign before disbursement · Verify title deeds & valuation"
+
+N023a · Checking the title is a real piece of work. A lawyer looks at the past owners, usually for thirteen years, and often thirty, and writes a search report. He says who owns it, and if anybody else already has a claim on it.
+
+
+> 1 S: a chain of old owners leading to today's owner "title search report: owner · earlier claims"
+
+N023b · And one check is not enough for a big loan. From five crore rupees, RBI wants the title papers to be checked again and again, until the loan is fully repaid. This is called the legal audit.
+
+
+> 1 C: "Loan of ₹5 crore and above: periodic legal audit of title deeds, till fully repaid" [Fraud Risk Management Directions 2026 para 61]
+
+N023c · A bank checked the papers of a six crore loan very well before it paid out. The manager says, that is enough. Is he right?
+
+
+> 1 C: "₹6 crore loan · checked once, before payment · enough?" · H: 5 s
+
+N023d · No. It is above five crore, so the check must come back, as often as the bank's Board has fixed.
+
+
+> 1 C: "Not enough: repeat it, as the Board's policy says"
 
 N024 · While Mr. Mohite signs, field officer Faizan walks in with a reminder from another file: a customer who fully repaid his personal housing loan twenty-six days ago is asking for his original sale deed.
 
@@ -259,6 +284,31 @@ N063 · A guarantor stands for a cash credit limit of ten lakh rupees. The borro
 N064 · Six lakh rupees. The three lakh came after his notice.
 
 > 1 G: "₹6 lakh · Past drawings remain covered"
+
+N064a · Now a different case. A doctor borrows for his new hospital. The land that he offers is not his. It belongs to his father. How should the father sign?
+
+
+> 1 S: hospital, son "borrower", land with the father's name "father signs as ?" · H: 6 s
+
+N064b · Twice. As the mortgagor, because he gives his land. And as a guarantor, because then he also promises to pay.
+
+
+> 1 C: "Owner of the property: mortgagor + guarantor"
+
+N064c · Why both? If he is only the mortgagor, the bank can take the land, and nothing more. If the land sells for too little, the rest is gone. As a guarantor, he himself is also bound.
+
+
+> 1 C: "Mortgagor: only the property · Guarantor: he himself is bound"
+
+N064d · It is the same when a director gives his own house for the company's loan. The company and the director are two different persons in law.
+
+
+> 1 C: "Company's loan, director's house: director = mortgagor + guarantor"
+
+N064e · And if another company wants to stand as the guarantor? First the bank looks into its memorandum and its board resolution. Is it allowed to give guarantees at all? The Companies Act also puts limits on this.
+
+
+> 1 C: "Company as guarantor: check memorandum · board resolution · Companies Act ss. 185, 186"
 
 N065 · Now turn it around. Once a guarantor has signed, the bank's own mistake can set him free.
 

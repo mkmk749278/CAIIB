@@ -338,6 +338,22 @@ N098 · And remember the Apprentices Act of nineteen sixty-one? Section two, cla
 N099 · Next, three headline changes under the Code on Social Security. First, Fixed-Term Employees, or FTEs, hired for a fixed period. For regular staff, gratuity normally needs five years of service. Under Section fifty-three, that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service. So for the exam: one year, not five, and the amount is pro rata, in proportion to the time worked.
 > 1 C: card "s. 53 · fixed term ends: five-year rule not needed, gratuity pro rata · Labour Ministry: eligible after 1 year" [F8, F9]
 
+N099a · How is gratuity counted? For every completed year of service, fifteen days' wages. And a month is taken as twenty-six working days. So the last monthly wage, times fifteen, divided by twenty-six, times the years.
+
+> 1 C: "Gratuity = last monthly wage × 15 ÷ 26 × completed years"
+
+N099b · An officer's last wage was twenty-six thousand rupees a month, and he worked for eight years. What is his gratuity?
+
+> 1 C: "₹26,000 · 8 years · gratuity = ?" · H: 10 s
+
+N099c · Twenty-six thousand divided by twenty-six is one thousand a day. Fifteen days make fifteen thousand. Eight years make one lakh twenty thousand rupees.
+
+> 1 B: calculator "26,000 ÷ 26 × 15 × 8 = 1,20,000"
+
+N099d · The slip is to divide by thirty. The law counts twenty-six days, because the weekly holidays are taken out.
+
+> 1 N: "÷ 30 ✗ · ÷ 26 ✓"
+
 N100 · Second, gig and platform workers, like the riders who bring your food. Sections one hundred and thirteen and one hundred and fourteen bring them under social security. The Code calls their platform companies aggregators. An aggregator contributes one to two per cent of its annual turnover, but never more than five per cent of what it pays, or has to pay, to these workers.
 > 1 C: card "ss. 113–114 · Gig & Platform Workers · Aggregator contribution: 1–2% of annual turnover, capped at 5% of amount paid/payable" [F5, F9]
 

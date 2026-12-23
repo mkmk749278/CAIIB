@@ -153,6 +153,16 @@ N036 · No. In HAM, NHAI takes the toll and the traffic risk. The builder must o
 
 > 1 C: "G: 'Answer: No — traffic risk sits with NHAI, not the builder'"
 
+N036a · Three government names also come in papers. The National Infrastructure Pipeline is the big list of projects. PM Gati Shakti is one digital map, where roads, rail, ports and power are planned together. And Viability Gap Funding is a grant.
+
+
+> 1 C: "National Infrastructure Pipeline: list of projects · PM Gati Shakti: one planning map · Viability Gap Funding: grant"
+
+N036b · A grant for whom? For a public-private project that the public needs, but that cannot earn enough by itself. The grant closes that gap.
+
+
+> 1 S: bar "cost" taller than bar "what it can earn", the space between filled "government grant"
+
 ## Part 3: DCCO and How Long It May Move Under RBI's 2025 Directions
 
 N037 · Now they open the file. Tamhini Expressway should have opened fourteen months ago.

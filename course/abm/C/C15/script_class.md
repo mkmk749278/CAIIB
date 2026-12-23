@@ -116,6 +116,21 @@ N026 · Alongside repayment, the bank takes a margin—the promoter's own contri
 
 > 1 C: "Margin (promoter's contribution) · Primary security (hypothecation of machinery; mortgage of land and building) · Reference Card: RBI Project Finance Directions 2025 Para 13(c) — total tenor including moratorium ≤ 85% of project's economic life."
 
+N026a · When must the promoter bring that money? Banks accept three ways. All of it before the bank gives a rupee. Or about half first, and the rest in stages. Or side by side with the loan, in the same proportion from the first day.
+
+
+> 1 S: three timelines "all first" "40–50 % first, rest in stages" "side by side with the loan" 
+
+N026b · So if a paper asks which one banks use, and any of these is an option, that is the answer.
+
+
+> 1 C: "Promoter's money: any of the three methods"
+
+N026c · And who can get a project loan? Not only a company. A proprietor, a partnership, a trust, any business entity can, if the project itself is sound.
+
+
+> 1 C: "Project loan: any business entity, if the project is viable"
+
 N027 · Finally, Vaishali reminds Omkar about the bank's own balance sheet: when a bank funds a four-year term loan using one-year customer deposits, it faces Asset-Liability Mismatch, ALM for short, so long-term pricing and liquidity must be managed carefully.
 
 > 1 C: "Bank-side risk: Asset-Liability Mismatch (ALM) & interest-rate risk"

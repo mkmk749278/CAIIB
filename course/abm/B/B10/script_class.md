@@ -82,6 +82,11 @@ N012 · Quick recall from our third class: we already unpacked all nine dimensio
 
 > 1 N: "Recall (B03): 9 climate dimensions — Structure, Responsibility, Reward, Risk, Warmth, Support, Standards, Conflict, Identity"
 
+N012a · Why does a bank spend money on such a survey? To find what is wrong before people leave. To compare one branch or zone with another. And to do it again next year, and see if the changes really helped.
+
+
+> 1 C: "Climate survey: find the problem early · compare units · check if changes worked"
+
 N013 · Watch a favourite trap instead. Suppose a survey committee lists four items: leadership trust, reward fairness, team warmth, and a financial audit. Which one does not belong inside an organisational climate survey?
 
 > 1 N: "Which does NOT belong in a climate survey: leadership trust · reward fairness · team warmth · financial audit?" · H: 5 s
@@ -217,6 +222,11 @@ N044 · Hold all four rungs in one rhythm: Survive on Minimum, Feed on Need-Base
 N045 · Now bring the law right up to date. India merged four older wage and bonus Acts into the Code on Wages of twenty nineteen, which came into force on twenty-first November twenty twenty-five.
 
 > 1 C: "Code on Wages, 2019 (in force 21 Nov 2025 · Central Rules 8 May 2026) · Note: ESIC Act was India's first social security legislation" [F3] [F4]
+
+N045a · The four old Acts are asked by name: Payment of Wages, Minimum Wages, Payment of Bonus, and Equal Remuneration.
+
+
+> 1 S: four old files going into one new file "Code on Wages 2019: Payment of Wages 1936 · Minimum Wages 1948 · Payment of Bonus 1965 · Equal Remuneration 1976"
 
 N046 · Under this Code, the Central Government sets a national Floor Wage based on minimum living standards. Suppose a state government tries to fix a minimum wage below that national Floor Wage. Is that allowed?
 

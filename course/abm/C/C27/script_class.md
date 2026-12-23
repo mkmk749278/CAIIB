@@ -132,6 +132,14 @@ N021d · Nobody told him, and those days are gone. So we must use the ordinary w
 N021e · It has a price. If a loan is standard and you restructure it, on that day it becomes sub-standard. If it is already bad, as his is, it stays in the same class.
 > 1 C: "Restructured: standard → sub-standard at once · NPA → stays in its class"
 
+N021l · The same thought helps a small customer. A man loses his job and cannot pay his instalments. Should the officer wait for the default, send a recovery agent, or talk to him now?
+
+> 1 C: "Job lost · wait, recovery agent, or talk now?" · H: 5 s
+
+N021m · Talk now. Offer him some months without instalments, or smaller ones, before he defaults. It protects his credit score, and the bank's money too.
+
+> 1 C: "Act before the default: deferment or smaller instalments"
+
 N021f · When does it become good again? For a small firm like his, with loans below twenty-five crore rupees, after one year of clean payment, counted from the first instalment. He must never be late by more than thirty days.
 > 1 C: "MSME below ₹25 crore: 1 year of satisfactory performance from the first payment due · never more than 30 days late"
 

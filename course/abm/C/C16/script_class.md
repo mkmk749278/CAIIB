@@ -64,6 +64,21 @@ N013 · Faizan has already visited Shiroli and cleared the technical, market, an
 
 > 13 N: "Technical, Market & Managerial pillars cleared → Now Financial Appraisal"
 
+N013a · For a big project there is one more view, the economic appraisal. It asks what the project gives to the country, not to the owner: jobs, foreign exchange saved, and the harm to land, water and air.
+
+
+> 1 S: factory in the middle, arrows to "jobs" "foreign exchange" "land, water, air" · 2 C: "Economic appraisal: benefit and cost to society"
+
+N013b · A plant earns well for its owner, but it dirties the only river of the town. Which appraisal passes, and which one may fail?
+
+
+> 1 C: "Good profit, dirty river · financial = ? · economic = ?" · H: 6 s
+
+N013c · The financial one passes. The economic one may fail.
+
+
+> 1 C: "Financial ✓ · Economic ✗"
+
 N014 · Quick check before our first sum: in past exams, candidates often misplace break-even and sensitivity analysis — do they belong to Technical Appraisal or Financial Appraisal?
 
 > 14 N: "Check: Break-Even & Sensitivity — Technical or Financial Appraisal? · H: 5 s"
@@ -155,6 +170,26 @@ N034 · Add the top first: twenty-four plus twelve plus nine equals forty-five l
 N035 · Forty-five divided by thirty gives one point five zero, and checking backwards, one point five zero times thirty equals forty-five again.
 
 > 35 N: "Answer: DSCR = 45 ÷ 30 = 1.50 (Check: 1.50 × 30 = 45)"
+
+N035a · In December twenty twenty-six, papers asked a ratio with a strange name, the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
+
+
+> 1 C: "Vanquish ratio = term loan ÷ EBITDA"
+
+N035b · A company's term loan is one hundred twenty lakh rupees. Its profit after tax is fourteen lakh, tax is six, interest is nine, and depreciation is eleven. First find the EBITDA, then the ratio.
+
+
+> 1 C: "Loan 120 · PAT 14 · tax 6 · interest 9 · depreciation 11 · EBITDA = ? · ratio = ?" · H: 12 s
+
+N035c · Add them all back: fourteen, six, nine and eleven make forty lakh. One hundred twenty divided by forty is three.
+
+
+> 1 B: "14 + 6 + 9 + 11 = 40 · 120 ÷ 40 = 3"
+
+N035d · So if all of that went to the loan, it would take three years. A smaller number is better. And if you stop before you add depreciation, you have EBIT, twenty-nine lakh.
+
+
+> 1 C: "Lower is better · EBIT = 14 + 6 + 9 = 29 (no depreciation added back)"
 
 ## Chapter 3 — Payback Period: How Fast Does the Money Come Back?
 
@@ -295,6 +330,26 @@ N067 · At twenty per cent, sixty-six divided by one point two zero equals fifty
 N068 · Finally, divide ten by the total swing of twelve point nine nine, multiply by ten, and add to ten per cent — giving an IRR of seventeen point seven zero per cent.
 
 > 68 N: "IRR = 10 + (10 ÷ 12.99) × 10 = 17.70% (Check: 10% < 17.70% < 20%)"
+
+N068a · The same method also gives you the NPV of a bond, and one paper in twenty twenty-six asked it. The cash that comes in is the interest, and at the end the face value.
+
+
+> 1 S: timeline of four small coins and one big note "bond: interest, then face value"
+
+N068b · A bond of one thousand rupees pays eight per cent a year, half-yearly, for two years. You want ten per cent. It is sold at nine hundred fifty. So each half-year brings forty rupees, and we discount at five per cent, four times.
+
+
+> 1 B: "Face 1,000 · ₹40 each half-year · 4 half-years · rate 5 % · price 950"
+
+N068c · The four discount factors add up to three point five four six. The last one alone is zero point eight two two seven. What is the bond worth today, and what is the NPV?
+
+
+> 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 14 s
+
+N068d · One hundred forty-one point eight four, plus eight hundred twenty-two point seven. About nine hundred sixty-four rupees fifty-four. You pay nine hundred fifty, so the NPV is plus fourteen rupees fifty-four.
+
+
+> 1 B: calculator "141.84 + 822.70 = 964.54 · − 950 = + ₹14.54"
 
 ## Chapter 5 — Break-Even Point, Capacity Share, and Margin of Safety
 

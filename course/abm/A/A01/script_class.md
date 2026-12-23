@@ -137,6 +137,11 @@ N028 · Third pair, which past papers have asked directly: attribute versus vari
 
 > 1 N: "Split card — Attribute (Qualitative) vs Variate (Quantitative) | Attribute: non-numerical trait that varies across individuals (occupation, gender, district, NPA status) | Variate: numerical variable"
 
+N028a · Some old papers left out the word non-numerical. They only asked: what do we call a characteristic that varies from person to person? If the word variable is not among the options, choose attribute.
+
+
+> 1 C: "Varies from person to person = ? · no 'variable' in the options → attribute"
+
 N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values: the number of customers entering Gomti Bank today, the number of cheques bounced this month, or the number of doctors among one hundred students. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval: percentage of marks, income, expenditure, time taken to finish a test, height, or weight.
 
 > 1 N: "Split card — Discrete vs Continuous Variates | Discrete (counted in whole jumps): daily branch visitors, bounced cheques, doctors among 100 students | Continuous (measured; takes any decimal/fraction in a range): income, expenditure, % marks, time, height, weight"

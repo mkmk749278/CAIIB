@@ -250,6 +250,11 @@ N053 · And check the true class width of thirty-one to forty now: forty point f
 
 > 1 B: "True Width of 31–40 = 40.5 − 30.5 = 10 ✓ (Check: 40 − 31 + 1 = 10 ✓)" [F8]
 
+N053a · Papers have another name for these true boundaries. They call them the actual class limits.
+
+
+> 1 C: "True class boundaries = actual class limits"
+
 N054 · One last number for each row before Dheeraj puts the drawer away: the class mark, also called the class midpoint. Once forty-two individual files are grouped into classes, we lose the exact figure of each file — statistics calls that loss of information — and every later calculation uses the middle value of the class to represent the whole row.
 
 > 1 N: "Class Mark (Midpoint) = (Lower Limit + Upper Limit) ÷ 2 · represents the class in calculations" [F9]
@@ -343,6 +348,21 @@ N075 · Double-check both with the area test: one point five times width ten equ
 N076 · Never mix up relative frequency and frequency density. Hold this one line: Divide by total for share, divide by width for density.
 
 > 1 C: "Hook 3 · Divide by total for share (RF = f ÷ N), divide by width for density (FD = f ÷ width)" [F1] [F11]
+
+N076a · Two more names from the papers. Relative frequency times one hundred is the percentage frequency. And frequency density is also called class density.
+
+
+> 1 C: "Relative frequency × 100 = percentage frequency · frequency density = class density"
+
+N076b · Eighteen loans out of sixty fall in one class, and the class is six lakh wide. What is the percentage frequency, and what is the class density?
+
+
+> 1 C: "18 of 60 loans · width 6 · percentage = ? · density = ?" · H: 8 s
+
+N076c · Thirty per cent. And three loans per lakh.
+
+
+> 1 B: "18 ÷ 60 × 100 = 30 % · 18 ÷ 6 = 3"
 
 N077 · Your turn on the basic calculator with the exact same sixty-loan table. Less than twenty lakh has six loans, and less than thirty lakh has fifteen loans. For the twenty-to-thirty lakh slab, find three numbers: its class frequency, its relative frequency, and its frequency density.
 
