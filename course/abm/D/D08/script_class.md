@@ -1,6 +1,6 @@
 # D08 · "Who Tests the Testers: Compliance Testing, Statutory Audit, Credit Audit, and Good Compliance" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2 asked
 - Syllabus: D4.4 to D4.8 compliance testing, statutory audit, credit audit, good compliance. Facts with opened sources: `gemini_ABM_SCRIPT_D08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Pamba Bank, Kollam (public sector): Anirban, Sumitra.
@@ -10,15 +10,15 @@
 
 ## Warm-up
 
-N001 · A small paper is going from table to table at Teesta Bank, and everybody who reads it signs it. Then it comes to Sunanda. She does not sign. She takes out a ruler and a pencil.
+N001 · An office note is going from table to table at Teesta Bank, and everybody who reads it signs it. Then it comes to Sunanda. She does not sign. She takes out a ruler and a pencil.
 
 > 1 C: "One paper, many signatures, one missing"
 
-N002 · You had to think about one thing. You say your brakes are good. But who tests them? Today we meet four testers. One of them you know already, Zubin.
+N002 · Last time we left one question open. You say that your brakes are good, but who tests them? Today we meet four testers.
 
 > 1 C: "Who tests the brakes?"
 
-N004 · On the paper are two wishes. The first: we are so happy with our statutory auditors, the outside firm that signs the yearly accounts. Three years they have been here. Let us keep them for a fourth.
+N004 · In the note are two wishes. The first: we are so happy with our statutory auditors, the outside firm that signs the yearly accounts. Three years they have been here. Let us keep them for a fourth.
 
 > 1 C: "Wish 1: keep the statutory auditor for a 4th year"
 
@@ -36,11 +36,11 @@ N007 · Sunanda draws a line through the first, and then a line through the seco
 
 ## The first tester sits inside
 
-N010 · The compliance department itself is the first tester. It picks enough cases, goes to the branches, and looks whether the rule is really followed. The result goes to the Board, its Audit Committee, or the Managing Director.
+N010 · The compliance department itself is the first tester. It picks a few cases, goes to the branches, and checks whether the rule is really followed. The result goes to the Board, its Audit Committee, or the Managing Director.
 
 > 1 C: "Compliance testing: sufficient and representative · result to Board / ACB / MD & CEO"
 
-N011 · And who tests the compliance department? Zubin does. That was in his car. But he works for the same bank.
+N011 · And who tests the compliance department? Zubin, the internal auditor. But he works for the same bank.
 
 > 1 C: "Compliance is audited by Internal Audit"
 
@@ -48,11 +48,11 @@ N013 · So there is also a stranger. The compliance department must have a progr
 
 > 1 C: "Quality assurance and improvement programme · independent external review at least once in 3 years"
 
-N015 · Tenzin writes, the outside review comes every year, like the review of the compliance policy. Is that right?
+N015 · And the policy of the compliance department, how often is that looked at? Do you still know it?
 
-> 1 C: "'Outside review: every year.' Right?" · H: 6 s
+> 1 C: "The compliance policy: reviewed how often?" · H: 6 s
 
-N016 · Only the policy is looked at every year. The stranger comes at least once in three years.
+N016 · Every year. So keep the two apart. The policy every year, and the stranger at least once in three years.
 
 > 1 C: "Policy: every year · outside review: at least once in 3 years"
 
@@ -62,7 +62,7 @@ N017 · And if compliance finds something ugly, and the big bosses do not want t
 
 ## The firm that signs the accounts
 
-N020 · Now the second tester, the one from the paper. A firm of chartered accountants comes from outside, checks the yearly accounts and signs them. This is the statutory auditor.
+N020 · Now the second tester, the one from the note. A firm of chartered accountants comes from outside, checks the yearly accounts and signs them. This is the statutory auditor.
 
 > 1 C: "Statutory auditor: outside firm, signs the annual accounts"
 
@@ -86,7 +86,7 @@ N025 · That was the first wish. And the second? The concurrent auditor checks t
 
 > 1 C: "Concurrent auditor ≠ statutory auditor of the same bank"
 
-N026 · It is similar with other jobs. If a firm has done some other work for the bank, for example it advised the bank, then between that work and the audit there must be at least one year.
+N026 · It is the same with other work. If a firm has advised the bank, for example, there must be a gap of at least one year before it may audit the accounts.
 
 > 1 C: "Non-audit work ↔ statutory audit: gap of at least 1 year, before and after"
 
@@ -94,7 +94,7 @@ N028 · A bank may not simply hire its auditor. Every year it asks RBI first, be
 
 > 1 C: "Prior approval of RBI, every year: apply before 31 July"
 
-N029 · When the work is done, the auditors write a second, much longer report, about loans, controls and compliance. It is called the Long Form Audit Report, LFAR. The bank sends it to RBI within sixty days.
+N029 · When the work is done, the auditors write a second, much longer report, about loans, controls and compliance. It is called the Long Form Audit Report, LFAR. After the bank has received it, it has sixty days to send it on to RBI.
 
 > 1 C: "LFAR = Long Form Audit Report · to RBI within 60 days of receiving it"
 
@@ -112,7 +112,7 @@ N032 · Three years, and then six.
 
 ## How many firms?
 
-N033 · One signature is not always enough. A bank with fifteen thousand crore rupees or more needs at least two firms, and they audit together.
+N033 · One signature is not always enough. How big is the bank? Add up everything it owns, the total assets. From fifteen thousand crore rupees, it needs at least two firms, and they audit together.
 
 > 1 C: "Total assets ₹15,000 crore and above: joint audit, at least 2 firms"
 
@@ -120,7 +120,7 @@ N034 · The two must really be strangers. No partner may belong to both.
 
 > 1 C: "No common partner, not from the same network"
 
-N036 · There is also an upper limit, and it grows with the bank. Up to five lakh crore rupees, four firms. Up to ten lakh crore, six.
+N036 · There is also an upper limit, and this too goes by the total assets. Up to five lakh crore rupees, four firms. Up to ten lakh crore, six.
 
 > 1 C: "Up to ₹5 lakh crore: 4 · up to ₹10 lakh crore: 6"
 
@@ -140,11 +140,11 @@ N043 · Eighty thousand divided by five lakh, times one hundred, is sixteen per 
 
 > 1 C: "80,000 ÷ 5,00,000 × 100 = 16 % ≥ 15 %"
 
-N045 · Now yours. The advances are four lakh crore, and the top twenty have fifty-six thousand crore. Enough? And this bank has total assets of twelve lakh crore. How many firms at most?
+N045 · Now yours. The advances are four lakh crore, and the top twenty have fifty-six thousand crore. Is that enough?
 
-> 1 C: "Advances ₹4,00,000 crore · top 20: ₹56,000 crore · assets ₹12 lakh crore · Cover? · Maximum firms?" · H: 18 s
+> 1 C: "Advances ₹4,00,000 crore · top 20: ₹56,000 crore · Enough?" · H: 18 s
 
-N046 · Only fourteen per cent, so not enough. More branches must be added. And at most eight firms.
+N046 · Only fourteen per cent, so not enough. More branches must be added.
 
 > 1 C: "56,000 ÷ 4,00,000 × 100 = 14 % < 15 % · maximum 8"
 
@@ -166,7 +166,7 @@ N054 · The second half. He writes his report and goes home. The court case is t
 
 > 1 C: "Credit audit never starts recovery action"
 
-N051 · And the fourth tester reads only one kind of paper, the title deeds of the property. RBI is afraid of false deeds. So for every borrower with five crore rupees or more, the deeds are checked by a lawyer again and again.
+N051 · And the fourth tester is the legal audit. A lawyer reads only one kind of paper, the title deeds of the property. RBI is afraid of false deeds. So for every loan of five crore rupees or more, the deeds are checked again and again.
 
 > 1 C: "Legal audit of title deeds: credit facilities of ₹5 crore and above"
 
@@ -190,7 +190,7 @@ N057 · And a young clerk who has made a mistake says so at eleven o'clock, not 
 
 ## Kollam, Pamba Bank
 
-N059 · In Kollam there is Pamba Bank, a public sector bank with total assets of eighteen lakh crore rupees. Sumitra prepares the Board meeting, and Anirban has brought her five papers.
+N059 · Now you sit at the table yourself. In Kollam there is Pamba Bank, a public sector bank with total assets of eighteen lakh crore rupees. Sumitra prepares the Board meeting, and Anirban has brought her five papers.
 
 > 1 C: "Pamba Bank, Kollam (public sector) · total assets ₹18 lakh crore · Sumitra, Anirban"
 
@@ -204,7 +204,7 @@ N063 · No. Up to twenty lakh crore, the limit is eight.
 
 N064 · Second: the advances are six lakh crore, and the top twenty branches have ninety-six thousand crore. Do they cover enough?
 
-> 1 C: "2. Advances ₹6,00,000 crore · top 20: ₹96,000 crore · Enough?" · H: 12 s
+> 1 C: "2. Advances ₹6,00,000 crore · top 20: ₹96,000 crore · Enough?" · H: 18 s
 
 N065 · Ninety-six thousand divided by six lakh, that is sixteen per cent. Yes.
 
@@ -240,7 +240,7 @@ N072 · Now the four testers, without looking. Who are they? And one number: how
 
 > 1 C: "1. Four testers? · 2. Outside review of compliance: how often?" · H: 14 s
 
-N074 · Compliance testing, the statutory auditor, credit audit, and the legal audit of the deeds. And Zubin stands behind them all. The stranger comes at least once in three years.
+N074 · Compliance testing, the statutory auditor, credit audit, and the legal audit of the deeds. And Zubin, the internal auditor, stands behind them all. The stranger comes at least once in three years.
 
 > 1 C: "Compliance testing · statutory audit · credit audit · legal audit of title deeds · 3 years"
 

@@ -1,0 +1,150 @@
+<title>D09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + How honest people get there + What RBI wants from the bank + One file, three questions + Thick books that nobody opens + Palakkad, Kalpathy Bank + Before you go (N001–N057)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N057", "text": "In the big hall of Teesta Bank there is cake. One branch has sold twenty per cent more insurance than planned, and a regional head has written on the wall screen, our heroes. Sunanda takes a piece of cake and does not eat it. In her bag she has forty letters. Forty small shopkeepers have a loan at this branch. And all of them have paid for an insurance policy that they never asked for. It was simply cut from their loan accounts. You took a question home. What makes an officer follow the rule when nobody is watching? Here we have the opposite. Nobody was watching, and forty times nobody followed it. Tenzin says, then there must be a very bad person in that branch. What do you think? One bad person, or something else? Sunanda has been there. She found no bad person. She found a bonus that depended only on sales. She found a message from the regional head. Great quarter, it said, do the paperwork later. When the boss calls the rule paperwork, everybody below him has understood. This is called the tone from the top. The risk department had seen the first complaints in June. It wrote them into its own list and told nobody. And a young clerk had a bad feeling, but she was afraid to say so. There is a word for departments that do not talk to each other, and exams love it. They work in silos. A silo is a tall closed tower for grain. You sit in yours, I sit in mine, and between us there is no window. So there was no bad person, but a bad culture. Four small cracks, and forty customers fell through. Which of these is a sign of a good culture? Checks are felt as a nuisance. Nobody asks why we always do it this way. Staff are encouraged to say what worries them. The third. Past papers ask it the other way round, too: which one is not a sign of poor culture? The answer is the same. You cannot order people to be honest. But RBI's rules on compliance ask for a few things that help. First, compliance is not only the work of Sunanda's department. It belongs to the whole bank. So everybody gets training, again and again, and not only the new ones. Second, your yearly appraisal. The bank may look there not only at what you sold, but also at how well you followed the rules. Third, when a rule is broken, the bank must ask who was responsible. Always, not only when RBI has noticed it. And all this belongs in the compliance policy, the tone from the top too. A small test. The bank plans a new loan for students. When do you call the compliance people? When the first complaints come, or when the product is still an idea? When it is still an idea. A wrong product is cheap on paper, and expensive with forty customers. Now three letters, GRC. Governance, Risk and Compliance. It sounds like a thick book. But take only one of those forty loan files, and ask it three questions. The first: do our Board and our bosses want us to do business like this? Who decides, and who answers for it? This is governance. The second: what can go wrong here, and how much would it hurt? This is risk. The third: is it allowed? Did the customer really say yes? This is compliance. In a bank with silos, three departments ask these questions on three different days, in three different lists. In a bank with GRC they look at one file together. Less work is done twice, and the Board sees one picture. Many banks buy a computer system for it. It has one part each for incidents, for policies and for audits, and one where the branches check themselves. The exam likes to put strangers among them. Two have come up in the past. Profitability is not a part of GRC. And a customer feedback module does not belong to such a system. Tenzin says, this is something for the very big banks. We in Siliguri do not need it. Is he right? No. The three questions fit a small bank, and also a finance company. Only the computer system will be smaller. Almost every bank has a compliance policy. Thick, and beautifully printed. So why does it still go wrong? You have already seen four reasons in one branch, the bonus, the boss, the silos and the fear. Two more come from the compliance office itself. It has too few people. Or it sees the problem and reports it too late. And then there is the most common one. People tick the box and do not look. Now another bank, and you can test yourself on it. In Palakkad, at Kalpathy Bank, an angry letter from RBI has arrived. Three people sit at the table. Shailaja from compliance, Pradyumna from risk, and Satyajit, who is responsible for sales. Pradyumna says, I had all the warnings in my list since March. Shailaja says, and why do I hear it only today? What is this defect called? They work in silos. Satyajit is angry. Rules are Shailaja's job, he says, my people must sell. What does RBI say to that? Compliance is a culture of the whole bank, so it is the job of his people too. His people get their bonus and their yearly rating only for sales. What may the bank also look at in the appraisal? At their record in following the rules. A salesman offers them a GRC system with four parts. Incidents, policies, audits, and customer feedback. Which one is the stranger? Customer feedback. And the last one. The Board wants to know what the G in GRC should bring to this table. Say it in your own words. The direction from the top, somebody who watches, and somebody who answers for it. What do the three letters stand for? And which four cracks did Sunanda find in the branch with the cake? Governance, Risk and Compliance. A bonus only for sales, a bad tone from the top, silos, and the fear of speaking up. Stay with the fear for a moment. The young clerk had a bad feeling, and she kept quiet. Suppose you see something really bad in your own branch, and your boss is a part of it. Whom can you tell without losing your job? The cake in the big hall is gone, and somebody has quietly switched off the screen with the word heroes. Tomorrow a letter without a signature will lie on Sunanda's table."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

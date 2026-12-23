@@ -1,6 +1,6 @@
 # D09 · "One Hundred Twenty Per Cent of Target, Forty Unhappy Borrowers: Compliance Culture and GRC" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
 - Syllabus: D5.1 to D5.3, D5.6 compliance culture, GRC, why compliance programmes fail. Facts with opened sources: `gemini_ABM_SCRIPT_D09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kalpathy Bank, Palakkad: Shailaja, Satyajit, Pradyumna.
@@ -14,7 +14,7 @@ N001 · In the big hall of Teesta Bank there is cake. One branch has sold twenty
 
 > 1 C: "Target plus 20 per cent · 'Our heroes'"
 
-N005 · In her bag she has forty letters. Forty small shopkeepers have a loan at this branch. And all of them have paid for an insurance that they never asked for. It was simply cut from their loan accounts.
+N005 · In her bag she has forty letters. Forty small shopkeepers have a loan at this branch. And all of them have paid for an insurance policy that they never asked for. It was simply cut from their loan accounts.
 
 > 1 C: "40 complaints: insurance debited without asking"
 
@@ -108,7 +108,7 @@ N028 · In a bank with silos, three departments ask these questions on three dif
 
 > 1 C: "Integrated GRC: no silos, no double work, one view for better decisions"
 
-N026 · Many banks buy a computer system for it. Inside are parts for incidents, for policies, for audits, and for the self-assessment of the branches that you know.
+N026 · Many banks buy a computer system for it. It has one part each for incidents, for policies and for audits, and one where the branches check themselves.
 
 > 1 C: "GRC system: incident, policy and compliance, audit management, RCSA, key risk indicators"
 
@@ -130,7 +130,7 @@ N031 · Almost every bank has a compliance policy. Thick, and beautifully printe
 
 > 1 C: "A thick policy, and still fined" · H: 3 s
 
-N032 · You have already seen four reasons in one branch, the bonus, the boss, the silos and the fear. Two more come from the compliance office itself. It has too few people. Or it sees the problem and tells it too late.
+N032 · You have already seen four reasons in one branch, the bonus, the boss, the silos and the fear. Two more come from the compliance office itself. It has too few people. Or it sees the problem and reports it too late.
 
 > 1 C: "Why programmes fail: incentives · tone · silos · fear · too few people · late escalation"
 
@@ -140,7 +140,7 @@ N032b · And then there is the most common one. People tick the box and do not l
 
 ## Palakkad, Kalpathy Bank
 
-N036 · In Palakkad, at Kalpathy Bank, an angry letter from RBI has arrived. Three people sit at the table. Shailaja from compliance, Pradyumna from risk, and Satyajit, who is responsible for sales.
+N036 · Now another bank, and you can test yourself on it. In Palakkad, at Kalpathy Bank, an angry letter from RBI has arrived. Three people sit at the table. Shailaja from compliance, Pradyumna from risk, and Satyajit, who is responsible for sales.
 
 > 1 C: "Kalpathy Bank, Palakkad · Shailaja: compliance · Pradyumna: risk · Satyajit: sales"
 
@@ -160,7 +160,7 @@ N048 · Compliance is a culture of the whole bank, so it is the job of his peopl
 
 > 1 C: "Culture across the bank, not one department's job"
 
-N045 · His people get their bonus and their marks only for sales. What may the bank also look at in the appraisal?
+N045 · His people get their bonus and their yearly rating only for sales. What may the bank also look at in the appraisal?
 
 > 1 C: "3. Appraisal: what else may count?" · H: 6 s
 
@@ -178,7 +178,7 @@ N042 · Customer feedback.
 
 N043 · And the last one. The Board wants to know what the G in GRC should bring to this table. Say it in your own words.
 
-> 1 C: "5. What does governance bring?" · H: 8 s
+> 1 C: "5. What does governance bring?" · H: 12 s
 
 N044 · The direction from the top, somebody who watches, and somebody who answers for it.
 
