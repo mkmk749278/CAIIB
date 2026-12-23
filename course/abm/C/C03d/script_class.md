@@ -120,6 +120,18 @@ N026 · And who runs it? Not NABARD, not SIDBI. It is KVIC, the Khadi and Villag
 
 > 1 C: "PMEGP → KVIC (not NABARD, not SIDBI)"
 
+N026a · How big can such a unit be? A factory, up to fifty lakh rupees. A shop or a service, up to twenty lakh. And part of it is a gift from the Government, a subsidy. In a town fifteen per cent, in a village twenty-five. For women, SC and ST people and other special groups it is ten more: twenty-five in a town, thirty-five in a village.
+
+> 1 C: "PMEGP project: manufacturing ₹50 lakh · service / business ₹20 lakh · Subsidy: general 15 % urban, 25 % rural · special 25 % urban, 35 % rural"
+
+N026b · The person also brings his own money: ten per cent, or five for the special groups. Now a woman in a village near Kolhapur starts a unit of twenty lakh. How much is the subsidy, and how much must she bring?
+
+> 1 B: "Woman · rural · project ₹20 lakh → subsidy? own money?" · H: 8 s
+
+N026c · Thirty-five per cent, so seven lakh. And she brings five per cent, one lakh.
+
+> 1 B: "35 % × 20 = ₹7 lakh · 5 % × 20 = ₹1 lakh"
+
 N027 · Think of the word village. A person in a village starts a small unit, and the Village Industries Commission stands behind it.
 
 > 1 N: "Village unit → Village Industries Commission"
@@ -134,6 +146,18 @@ N029 · How large may such a loan be? The ceiling went from five crore to ten cr
 
 > 1 C: "CGTMSE ceiling: ₹10 crore from 1 April 2025 · before: ₹5 crore"
 
+N029a · And how much of the loss does the trust pay? Between seventy-five and ninety per cent. The smallest loans and women get the better share, so if a paper asks about a woman entrepreneur, look for ninety.
+
+> 1 C: "CGTMSE pays 75–90 % of the amount in default · women entrepreneurs: 90 % (recalled) · bank pays a yearly fee"
+
+N029b · Now a case. A small unit does not fit the trust's rules. But the business is good, and the plan to repay is sound. Should Omkar send the man away?
+
+> 1 C: "Good unit, sound repayment plan, but no CGTMSE cover: refuse?" · H: 5 s
+
+N029c · No. The trust is only a help for the bank. The loan stands on the business. If the business is good, he can give it.
+
+> 1 G: "Lend on viability ✓ · CGTMSE is a help, not a condition"
+
 N030 · But the trust does not make a gift to Shobha. She still owes the whole loan. It only helps the bank to say yes.
 
 > 1 C: "Guarantee protects the bank · the borrower still owes everything"
@@ -147,6 +171,18 @@ N031 · A small workshop can't wait three months. So for a loan up to twenty-fiv
 N032 · And she should not have to run to two counters, one for the machine and one for the leather. Both can come from one window, up to one crore. This is a composite loan.
 
 > 1 C: "Composite loan (term loan + working capital): up to ₹1 crore"
+
+N032a · Some notes say one crore for MSMEs and twenty-five crore for companies. The one crore is RBI's. In RBI's MSME rules there is no composite loan of twenty-five crore. That number belongs to something else, and it comes in a minute.
+
+> 1 C: "Composite loan: ₹1 crore (MSME, RBI) · ₹25 crore = the revival framework, not a composite loan"
+
+N032b · Does Shobha need a credit rating from an agency? For RBI's capital rules, not if everything the bank has lent to her is up to seven and a half crore. She is then a small, retail type of borrower.
+
+> 1 C: "External rating not compulsory if total exposure ≤ ₹7.5 crore (regulatory retail)"
+
+N032c · And some small firms don't need a loan at all. They need a partner who puts in capital. For this there is the Self-Reliant India Fund. The Government gives ten thousand crore, private funds add forty thousand, and together they buy shares in growing MSMEs. It is called a fund of funds, because it puts its money into other funds.
+
+> 1 C: "Self-Reliant India Fund = Fund of Funds for MSMEs · ₹10,000 crore Government + ₹40,000 crore private = ₹50,000 crore equity"
 
 N033 · A bank also has three goals for the small ones. The loans to micro and small units should grow by twenty per cent a year. The number of micro accounts by ten per cent. And sixty rupees out of every hundred should go to the micro units.
 

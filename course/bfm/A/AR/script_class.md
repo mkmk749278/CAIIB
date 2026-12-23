@@ -165,7 +165,7 @@ N031d · And if a man invests abroad under LRS, and the income lies there unused
 
 > 1 C: "LRS income not reinvested: bring it back in 180 days" [LRS Master Direction para 17]
 
-N031e · One more from this table. A man lends rupees to his son, who is an NRI. The son may use the money in India, but not for everything. No chit fund, no Nidhi company, no farming or plantation, no real estate business, no farm houses, and no trading in development rights, TDRs.
+N031e · One more from this table. A man lends rupees to his son, who is an NRI. The son may use the money in India, but not for everything. No chit fund and no Nidhi company. No farming or plantation. And no business in real estate, farm houses or development rights.
 
 > 1 C: "Rupee loan to an NRI relative ✗ chit fund · Nidhi company · agriculture / plantation · real estate business · farm houses · TDRs"
 
@@ -237,6 +237,10 @@ N039g · And two old report names. STAT five was the return for FCNR B deposits.
 
 
 > 1 C: "Old: STAT 5 = FCNR(B) · STAT 8 = NRE / NRO · now: NRD-CSR, monthly"
+
+N039h · A paper gave the pairs and asked which one is wrong. It had STAT six for FCNR B. Wrong, that is STAT five. And BAL was the statement of balances in the bank's nostro and vostro accounts.
+
+> 1 C: "STAT 5 = FCNR(B) · STAT 8 = NRE / NRO · BAL = nostro and vostro balances · ✗ STAT 6 for FCNR(B)"
 
 ## Branch Four (Three O'Clock) · Trade Documents
 
@@ -454,6 +458,18 @@ N071a · Banks also report. FETERS, every fortnight, on forex transactions. And 
 
 
 > 1 C: "FETERS: fortnightly · IBS: quarterly"
+
+N071p · In FETERS every transaction carries a purpose code: why did this money move? The bank uploads it on RBI's portal, bop dot rbi dot org dot in. Payments abroad by card and UPI go in a separate one, FETERS Cards, every month, within seven working days.
+
+> 1 C: "FETERS: fortnightly, purpose codes, bop.rbi.org.in · FETERS-Cards: monthly, within 7 working days"
+
+N071q · I-F-S-C has two meanings. One is the International Financial Services Centre, our ten o'clock. The other is on every cheque book: the Indian Financial System Code. Eleven characters. Four letters for the bank, then a zero, then six for the branch.
+
+> 1 C: "IFSC = Indian Financial System Code: 11 characters = 4 bank + 0 + 6 branch · not GIFT City's IFSC"
+
+N071r · And a small finance bank that wants a full forex licence, AD Category One? First it must work two years as Category Two. And its capital must be at least fifteen per cent, its net NPA not above six. The rest is on the card. Do not mix it with the list for joining a currency exchange. There the net NPA is three.
+
+> 1 C: "SFB → AD Cat-I: 2 years as AD-II · net worth ₹500 crore · CRAR ≥ 15 % · net NPA ≤ 6 % · 2 years' profit  |  Bank joining a currency exchange: ₹500 crore · net NPA ≤ 3 % · 3 years' profit"
 
 N071b · And for blockchain, one company name: IBBIC, now called IBDIC. A group of Indian banks owns it, in equal shares. It puts inland letters of credit on a blockchain.
 

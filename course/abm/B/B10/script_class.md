@@ -177,6 +177,14 @@ N034 · The Credit Analyst scores higher on Skill because of the specialised qua
 
 > 1 N: "Credit Analyst (higher Skill) · Point Rating = Quantitative ✓"
 
+N034a · But how does Lokesh know what other banks pay for the same seat? He asks them. That is a salary survey. In the papers it is the most popular and the most reliable method for comparing pay with the market.
+
+> 1 C: "Benchmarking pay: salary survey = most popular, most reliable (asked)"
+
+N034b · There is also a small word game. We say wages for the unskilled worker, salary for the clerk and the supervisor, and remuneration for the top management. A paper gave four pairs, and the wrong one was: supervisor, remuneration.
+
+> 1 C: "Unskilled → wages · Clerical, supervisory → salary · Top management → remuneration"
+
 ## Chapter 3 · The Wage Ladder — One Family's Month and the Code on Wages
 
 N035 · Pricing a seat tells you which job stands above which. It still does not tell you how many rupees belong at the bottom rung. To picture India's four wage concepts, Lokesh points to the branch security guard and his family's monthly budget.
@@ -227,6 +235,14 @@ N045a · The four old Acts are asked by name: Payment of Wages, Minimum Wages, P
 
 
 > 1 S: four old files going into one new file "Code on Wages 2019: Payment of Wages 1936 · Minimum Wages 1948 · Payment of Bonus 1965 · Equal Remuneration 1976"
+
+N045b · Three rules from these old Acts live on in the Code. Monthly wages must be paid by the seventh of the next month. All the cuts together can't be more than half of the wages. And overtime is paid at double the normal rate.
+
+> 1 C: "Pay by the 7th of next month · deductions at most 50 % · overtime at least 2 × normal rate"
+
+N045c · And minimum wages must be looked at again, at the latest every five years. One more trap: which Act governs compensation, the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act? All of them. The last one because of the money paid when people are laid off or retrenched.
+
+> 1 C: "Minimum wage revised within 5 years · Compensation: Wages Act + Bonus Act + Industrial Disputes Act (lay-off, retrenchment) = all"
 
 N046 · Under this Code, the Central Government sets a national Floor Wage based on minimum living standards. Suppose a state government tries to fix a minimum wage below that national Floor Wage. Is that allowed?
 

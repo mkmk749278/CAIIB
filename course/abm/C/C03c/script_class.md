@@ -80,6 +80,10 @@ N016 · Second, some milk he may not sell. RBI keeps a part of the bank's money,
 
 > 1 M: "2. Negative carry on CRR"
 
+N016a · On which deposits is this CRR counted? Only on what the bank owes in India. Suppose Bhima Bank had a branch in London. The deposits there would not be counted.
+
+> 1 C: "CRR is on liabilities in India · overseas branches are left out"
+
 N017 · Third, his bicycle and his helper. The operating costs.
 
 > 1 M: "3. Operating costs"

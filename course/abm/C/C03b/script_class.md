@@ -133,6 +133,34 @@ N030 · Ignore the two hundred fifty crore rupees of Tier Two capital. Five hund
 
 > 1 C: "Answer: Single = ₹100 cr (500 × 20 %) · Group = ₹125 cr (500 × 25 %) · C Reference Card (not read in full): NBFC limits — Single non-gold NBFC 20% Tier 1; Gold-loan NBFC 7.5% capital funds (+5% if infra); NBFC group 25% Tier 1."
 
+N030a · What if the borrower is itself a finance company, an NBFC? For one NBFC, twenty per cent of Tier One. Old papers say fifteen; that has changed. For a group with NBFCs in it, twenty-five.
+
+> 1 C: "Single NBFC: 20 % of Tier 1 (old 15 %) · Group with NBFCs: 25 % of Tier 1"
+
+N030b · But an NBFC that lends mostly against gold jewellery is kept much lower. Seven and a half per cent, and now careful, of the total capital, Tier One plus Tier Two. If it passes the extra money on to infrastructure, five per cent more, so twelve and a half.
+
+> 1 C: "Gold-loan NBFC (gold loans ≥ 50 % of assets): 7.5 % of Tier 1 + Tier 2 · up to 12.5 % if on-lent to infrastructure"
+
+N030c · Bhima Bank has Tier One of eight thousand crore and Tier Two of two thousand. How much can it lend to one gold loan company?
+
+> 1 B: "Tier 1 = 8,000 · Tier 2 = 2,000 · one gold-loan NBFC → ?" · H: 7 s
+
+N030d · Here both are counted, so ten thousand. Seven and a half per cent of it is seven hundred fifty crore.
+
+> 1 B: "10,000 × 7.5 % = ₹750 crore"
+
+N030e · Past papers also speak of a specified borrower. That was a very big borrower, with limits of more than ten thousand crore from all banks together. RBI had special rules to push him towards the bond market. From January twenty twenty-six those rules are gone, and each bank's Board makes its own policy for such borrowers.
+
+> 1 C: "Specified borrower (old rule): bank limits above ₹10,000 crore · deleted from Jan 2026 → Board policy"
+
+N030f · And one ratio stands on every loan paper: loan to value, LTV. A house is worth fifty lakh and the bank lends forty. The LTV is eighty per cent. For home loans up to thirty lakh, RBI allows ninety per cent. Up to seventy-five lakh, eighty. Above that, seventy-five.
+
+> 1 C: "LTV = loan ÷ value · Home loan ≤ ₹30 lakh: 90 % · ₹30–75 lakh: 80 % · above ₹75 lakh: 75 %"
+
+N030g · For a gold loan it goes by the loan too. Up to two and a half lakh, eighty-five per cent. Up to five lakh, eighty. Above five lakh, seventy-five.
+
+> 1 C: "Gold loan (consumption): ≤ ₹2.5 lakh 85 % · ≤ ₹5 lakh 80 % · above ₹5 lakh 75 %"
+
 ## 2 · Shares, Capital Market Exposure, and Section Nineteen Two
 
 N031 · Between committee files, Omkar asks whether a bank can freely invest in stock-market shares or lend freely against shares whenever equity markets are booming.
