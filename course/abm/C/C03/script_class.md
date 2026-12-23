@@ -286,9 +286,33 @@ N067 · Watch out for old notes that still quote twenty-five thousand rupees for
 
 > 1 C: "Trap Check: Charge waiver is ₹50,000 (NOT old ₹25,000)" [F9]
 
-N068 · Other priority categories—such as renewable energy, healthcare infrastructure, start-ups, export credit, and on-lending—each carry their own per-borrower ceilings, all gathered together on one reference table for your revision.
+N068 · Five more limits come up in past papers. Omkar writes them on the inside of his drawer. First the sun. A company that makes solar or wind power may get up to thirty-five crore rupees, and a family for its own roof up to ten lakh.
 
-> 1 C: "Other PSL Ceilings (RBI MD 2025, Updated 11 Sep 2026) · Renewable Energy (Para 15): ₹35 cr (power generators/utilities; old ₹30 cr), ₹10 lakh (individual households) · Social Infra (Para 14): ₹8 cr (schools/water/sanitation), ₹12 cr (healthcare, Tier II–VI; UCBs <1L pop) · Start-ups (Para 9.3/10/16): ₹50 cr (Agri/MSME/Other) · Agri Infra & Food/Agro-Processing (Para 9.2/9.3): ₹100 cr · Warehouse Receipts (Para 9.1): ₹90 lakh (NWR/eNWR), ₹60 lakh (other) · Export Credit (Para 11): Domestic/SFB/UCB incremental up to 2% of ANBC/CEOBSE (cap ₹50 cr/borrower) · On-lending Cap (Para 22–25): NBFCs/HFCs/NCDC capped at 5% of prev-yr PSL (Agri term ₹10L, MSE ₹20L, HFC ₹20L); SFB to MFIs 10% (MFI GLP ≤₹500 cr)." [F7]
+> 1 C: "Renewable energy: ₹35 crore per borrower · households ₹10 lakh · old ₹30 crore ✗"
+
+N068a · Then the young companies. A loan to a start-up counts up to fifty crore.
+
+> 1 C: "Start-ups: up to ₹50 crore"
+
+N068b · Then a farmer who does not want to sell his turmeric today. He puts it in a warehouse and borrows against the receipt, for at most twelve months. With an electronic negotiable receipt up to ninety lakh, with an ordinary one up to sixty lakh.
+
+> 1 C: "Farmer against warehouse receipt, ≤ 12 months: NWR / e-NWR ₹90 lakh · other receipts ₹60 lakh · old ₹75 lakh ✗"
+
+N068c · The warehouse itself is agriculture infrastructure. It counts up to one hundred crore for one borrower, all banks together. The same limit stands for food processing.
+
+> 1 C: "Agriculture infrastructure ₹100 crore · Food and agro-processing ₹100 crore · from the whole banking system"
+
+N068d · And a hospital in a smaller town, up to twelve crore. The girls' school was eight, remember. So the hospital gets more than the school.
+
+> 1 C: "Health care, Tier II to VI: ₹12 crore · Schools, water, sanitation: ₹8 crore"
+
+N068e · A solar company has already taken thirty-two crore and wants five more. Does the new loan still fit into priority sector?
+
+> 1 C: "Solar company: ₹32 crore + ₹5 crore → priority sector?" · H: 5 s
+
+N068f · No. Together it would be thirty-seven, and the limit is thirty-five.
+
+> 1 C: "₹37 crore > ₹35 crore ✗"
 
 ## How Targets Change for Other Types of Banks
 

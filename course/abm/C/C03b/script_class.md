@@ -1,6 +1,7 @@
 # C03b · "When the Reserve Bank Says Stop: Exposure Limits and Loans a Bank May Not Give" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C03b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.5 (exposure limits and bans). Facts with opened sources: `gemini_ABM_SCRIPT_C03b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Nira Commercial Bank, Satara: Mangesh, Kalyani; Deccan Textiles, Satara Yarns, Karad Spices (Raosaheb).
@@ -181,6 +182,52 @@ N041 · What is the maximum paid-up value of Kaveri Forgings shares Bhima Bank m
 N042 · Take thirty per cent of forty crore rupees: forty multiplied by thirty per cent is twelve crore rupees. Thirty per cent of Bhima Bank's one thousand crore rupees is three hundred crore rupees. Whichever is less is twelve crore rupees.
 
 > 1 C: "Calc: 40 × 30 % = ₹12 cr vs 1000 × 30 % = ₹300 cr → Cap = ₹12 cr"
+
+N042a · At home the same question is smaller. Tejal's uncle has listed shares worth ten lakh rupees. How much may the bank lend him on them?
+
+> 1 S: Tejal's uncle, a statement of shares · "₹10 lakh"
+
+
+
+N042b · Sixty rupees for every hundred. So six lakh. On most mutual funds seventy-five, and on debt funds eighty-five, because they shake less.
+
+> 1 C: "Loan to an individual: listed shares 60 % · mutual funds 75 % · debt funds 85 %"
+
+
+
+N042c · And all banks together may lend one person at most one crore against such securities. If he wants to apply for a new issue, an IPO, then twenty-five lakh, and a quarter of the money must be his own.
+
+> 1 C: "Against shares etc.: ₹1 crore per person, all banks · IPO / FPO / ESOP: ₹25 lakh, 25 % own cash"
+
+
+
+N042d · Until June twenty twenty-six the numbers were ten lakh on paper shares, twenty lakh on demat shares, and ten lakh for an IPO. They are still in the old papers.
+
+> 1 C: "Old: ₹10 lakh physical · ₹20 lakh demat · ₹10 lakh IPO ✗"
+
+
+
+N042e · And stockbrokers? If the bank gives a guarantee for a broker, half of it must be covered, and of the whole guarantee twenty-five per cent must lie there in cash.
+
+> 1 C: "Guarantee for a stockbroker: 50 % collateral, of which 25 % (of the guarantee) in cash"
+
+
+
+N042f · Partly paid shares, or shares that are still locked in, the bank does not take at all.
+
+> 1 C: "No loan against: partly paid shares · shares under lock-in · the bank's own shares"
+
+
+
+N042g · Now you. The uncle's cousin has shares for eight lakh and mutual funds for four lakh. What is the most he can get?
+
+> 1 C: "Shares ₹8 lakh · mutual funds (not debt) ₹4 lakh → ?" · H: 12 s
+
+
+
+N042h · Four lakh eighty thousand, and three lakh. Together seven lakh eighty thousand rupees.
+
+> 1 B: "8 × 60 % = 4.80 · 4 × 75 % = 3.00 · ₹7.80 lakh"
 
 ## 3 · Statutory Bans: Own Shares and Bank Directors
 
@@ -442,10 +489,10 @@ N104 · At most seventy-five per cent bank funding, with consolidated debt-to-eq
 
 > 1 G: "Recall 3: ≤ 75% bank funding · Consolidated D/E ≤ 3:1"
 
-N105 · Here is your question to carry into our next class: once a loan passes all of these RBI and statutory gates, how does a banker read the borrower's own accounts to see whether he can actually repay?
+N105 · Here is your question to carry into our next class. The loan has passed all these gates. Now what may the bank ask for it? Who decides the interest rate, the bank alone, or RBI?
 
-> 1 C: "Next-class homework: 'Once a loan passes these gates, how does a banker read the borrower's own accounts to see whether he can repay?'"
+> 1 C: "Next-class homework: 'Who decides the interest rate of a loan, the bank alone or RBI?'"
 
-N106 · We step off the evening train in Kolhapur with Sarang Pumps' clean file in hand, and next time we open its balance sheet line by line.
+N106 · We step off the evening train in Kolhapur with Sarang Pumps' clean file in hand. On Omkar's desk two letters are already waiting, and both are about interest.
 
 > 1 S: "Kolhapur station evening lights; end card"

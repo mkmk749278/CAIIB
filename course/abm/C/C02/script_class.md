@@ -1,6 +1,7 @@
 # C02 · "Who May Sign? Types of Borrowers, Types of Credit, and Credit Management" · CLASS EDITION (c1, paced for the ear, with cue sheet)
 
 - Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C02_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 9 / 8.5 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.3, C1.4 (types of borrowers, facilities, credit policy). Facts with opened sources: `gemini_ABM_SCRIPT_C02_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Gomai Commercial Bank, Dhule: Anant, Deepali, Pravin; Khandesh Precision Private Limited.
@@ -51,6 +52,10 @@ N009 · An individual borrower is governed by the Indian Contract Act — this h
 N010 · Why does age matter so much? Because the law protects people who cannot legally bind themselves. Only an adult of sound mind who is not barred by law can sign a binding loan contract.
 
 > 1 C: "C: Indian Contract Act, 1872 (s. 11) · Adult + Sound mind + Not disqualified"
+
+N010a · Papers like to ask for the year too. The Contract Act is the grandfather, eighteen seventy-two. Partnership, nineteen thirty-two. The LLP, two thousand eight. And the Companies Act of today, two thousand thirteen.
+
+> 1 C: "Contract Act 1872 · Partnership Act 1932 · LLP Act 2008 · Companies Act 2013"
 
 N011 · A minor — anyone under eighteen — cannot make a binding contract, so a loan signed by a minor is void from the very start.
 
@@ -150,6 +155,16 @@ N034 · So for an LLP file, Omkar checks the Certificate of Incorporation, the L
 
 > 1 C: "N: LLP checklist: Certificate of Incorporation + LLP Agreement + designated partners' resolution"
 
+N034a · How many people does an LLP need? At least two partners, and upwards there is no limit. Two of them must be designated partners, and one of these two must live in India.
+
+> 1 C: "LLP: min 2 partners, no maximum · min 2 designated partners, 1 resident in India"
+
+
+
+N034b · Shantanu asks, if my partner does something stupid in an LLP, do I have to pay with my house? In a firm, yes. In an LLP, no. There each partner acts for the LLP, not for the other partners.
+
+> 1 C: "Partner = agent of the LLP, not of the other partners"
+
 N035 · Keep one sharp rule from section five of the LLP Act — it has come up in past exams. Only an individual or a body corporate can be a partner in an LLP, so a traditional partnership firm cannot join an LLP as a partner.
 
 > 1 C: "B: LLP Act s. 5: only an individual or body corporate may be a partner (NOT a partnership firm)"
@@ -199,6 +214,10 @@ N045 · Watch one important catch inside that exclusion: a short-term loan taken
 N046 · So on one side: capital, free reserves and securities premium. On the other: all borrowings, except the bank's short-term loans.
 
 > 1 C: "G: Capital, free reserves, and securities premium — minus short-term bank loans"
+
+N046a · One reserve never counts here. A company looks at its old land, writes a higher value in its books, and calls the difference revaluation reserve. No money has come in. So it is not a free reserve.
+
+> 1 C: "Revaluation reserve ✗ not a free reserve"
 
 N047 · Let us work one clean public company example together on your basic exam calculator, one figure at a time.
 
@@ -278,6 +297,10 @@ N065 · The senior-most managing member, called the Karta, may borrow for legal 
 
 > 1 C: "N: Karta = unlimited personal liability · Coparceners = limited to joint family share"
 
+N065a · A trap with the names. The Hindu Succession Act tells who inherits. It does not create the family business. An option that says the HUF is governed only by this Act is wrong.
+
+> 1 C: "'HUF governed solely by the Hindu Succession Act' ✗ · Hindu law as a whole"
+
 N066 · For the charitable school — a Trust or registered Society — borrowing power is never automatic. Omkar must read the Trust Deed or Society Bye-laws to confirm borrowing is expressly allowed, verify registration, and take a trustees' or committee resolution.
 
 > 1 C: "N: Trust / Society: express borrowing clause in Deed / Bye-laws + registration + resolution"
@@ -303,6 +326,22 @@ N070 · Vaishali draws one clean line on the board: cash leaving the bank today,
 N071 · In a fund-based facility, actual cash leaves the bank on day one — whether through Cash Credit or Overdraft for daily expenses, a Term Loan for machinery, or Bill Discounting where the bank pays the seller up front.
 
 > 1 C: "C: Fund-Based: Cash Credit · Overdraft · Demand Loan · Term Loan · Bill Purchase/Discounting · Export Packing Credit"
+
+N071a · Some of these look like twins. Cash credit and overdraft, for example. Both go up and down. But cash credit hangs on the stock and the customers' bills. An overdraft sits on a current account, often against a fixed deposit, or a house.
+
+> 1 C: "Cash credit: against stock and receivables · Overdraft: on a current account, against FD, property or clean"
+
+
+
+N071b · Demand loan and term loan. The first the bank can call back any day. The second comes back in instalments, over years, on fixed dates.
+
+> 1 C: "Demand loan: repayable when the bank asks · Term loan: instalments on fixed dates"
+
+
+
+N071c · And bills. If the buyer must pay as soon as he sees the bill, the bank purchases it. If he has ninety days, the bank discounts it.
+
+> 1 C: "Sight bill → purchased · Usance bill → discounted"
 
 N072 · In a non-fund-based facility, zero cash leaves on day one. The bank lends its name by promising to pay a third party only if the borrower fails to perform or pay.
 
@@ -357,6 +396,10 @@ N084 · Fifth, post-sanction monitoring: three months after disbursement, Omkar 
 N085 · Sixth, recovery framework: when a stressed borrower misses two instalments and asks Omkar to informally wait six months, the policy binder says no — written recovery and restructuring steps take over on schedule.
 
 > 1 C: "N: 6. Recovery & Restructuring Framework (structured action on overdue accounts)"
+
+N085a · Who writes this binder, and how long does it live? The Board approves it, and the Board looks at it again from time to time, usually once a year. Not every month. And every officer and every auditor measures a loan against it.
+
+> 1 C: "Credit policy: approved and reviewed by the Board, usually yearly · 'monthly' ✗"
 
 N086 · Quick check: a branch manager wants to sanction a loan to a profitable hotel chain, even though the bank has already hit its internal hospitality sector cap. Which pillar of the Credit Policy stops the sanction?
 

@@ -1,4 +1,5 @@
 # B01 · "The family of risks" · CLASS EDITION (script c4, with cue sheet)
+- **c4.2 (2026-12-23)**: zero-miss check BFM_BCHECK1: N097b, N103a–b, N108a added (legal risk from documents, direct / indirect, litigation, liability risk, COP).
 * Craft: 2026-12-18, live-lecture pass (Gemini, skill caiib-live-lecture-craft v2) checked by Claude; content review `course/bfm/_batches/craft_all/review_B1.md`, all fixes applied. **LOCKED (craft).**
 
 - **c4 (2026-12-14)**: file renamed `script_class.md`; sameness pass (template slots rewritten as lesson transitions, no fact changed); K-Y-C spoken with its full form; then the past-question pass with Module B batch 1.
@@ -399,6 +400,9 @@ N097 · Then Basel adds one sentence, and the exam loves it. It includes legal r
 N097a · Legal risk here includes exposure to fines, penalties or punitive damages. Keep that word, fines. It comes back in a minute.
 > 1 S: a small tag under "+ legal": "fines · penalties · damages" [F27a]
 
+N097b · Papers can do the same damage. A document is missing, or a contract cannot be enforced in court. An exporter who does not give the documents he must give, that too is legal risk.
+> 1 N: "missing or defective documents · unenforceable contract → legal risk" [pq 60]
+
 N098 · Now a fraud hits the papers. Money is lost, and the bank's name is dragged through the news. Is that damage to its name operational risk, by Basel's definition, or outside it?
 > 1 S: cloud "Some of you": "reputation → operational" · 2 S: cloud "Others": "outside" · 3 C: pause card · H: 4 s
 
@@ -419,6 +423,12 @@ N102a · Negative publicity and reputational risk are a recurring exam favourite
 
 N103 · And reputation can pull in other risks. A run of withdrawals becomes liquidity risk. That's why it's watched under Pillar two, which you'll meet in the Basel classes.
 > 1 S: arrow from the cloud to the liquidity door [F30] · 2 N: "Pillar 2: B04b"
+
+N103a · Some question papers sort all this in another way. Credit, market and operational risk hit the bank directly. They call them direct risks. Reputational and strategic risk come out of something else that went wrong first, so they call them indirect.
+> 1 C: "As past papers sort it: direct = credit, market, operational · indirect = reputational, strategic" [pq 75, 86]
+
+N103b · And a bad name does not only cost customers. It can also end in court cases. So litigation belongs to it too.
+> 1 N: "reputational risk → loss of customers, funding · litigation" [pq 13, 86]
 
 N104 · Strategic risk. Loss from wrong business decisions, or from carrying them out badly. Entering the wrong market. A product nobody wants.
 > 1 S: a signpost pointing the wrong way, "strategic: wrong decisions" [F31]
@@ -455,6 +465,9 @@ N107 · And climate risk, in two kinds. Physical risk, which is acute, like floo
 
 N108 · Transition means new climate rules, new technology and customers changing what they buy. These are from RBI's draft disclosure framework. And climate risk hits through the old doors. A flooded borrower is a credit loss.
 > 1 S: three tags under "transition": "rules · technology · customer choices" · 2 S: an arrow from the rain to the credit door [F34]
+
+N108a · Some books count a third kind, liability risk. People who were hurt by climate change go to court, and a company has to pay. And if you see the letters C-O-P in an option, that is the Conference of the Parties, the yearly climate meeting of the countries of the United Nations.
+> 1 N: "third kind in some lists: liability risk" · 2 N: "COP = Conference of the Parties (UN climate convention)" [pq 70, 72, 81]
 
 
 N109 · Now come back to our branch morning: the flooded factory, the falling bond, the cash shortage, the viral story. Name the risks behind them. How many do you count?

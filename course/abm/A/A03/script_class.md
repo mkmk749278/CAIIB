@@ -1,6 +1,7 @@
 # A03 · "One Number for the Whole Table: Arithmetic Mean, Missing Frequency, and Combined Mean" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/8/–/8, every point fixed, r2 8/8/9/8, every point fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: A3.1, A3.2. Facts with opened sources: `gemini_ABM_SCRIPT_A03_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sabarmati Bank, Surat: Hemant, Sarita, Zafar.
@@ -59,6 +60,22 @@ N011 · Add the negatives: minus eight and minus two make minus ten. Add the pos
 N012 · That gives us the first property of the arithmetic mean, and it has come up in past exams: the sum of deviations of all observations from their arithmetic mean is always zero. That is why the mean behaves like the exact balance point of a see-saw.
 
 > 1 C: "Property 1: Σ(x − x̄) = 0 ALWAYS · Mean = balance point" [F2] [F5]
+
+N012a · There is a second property, and papers like to put it right beside the first. Square these distances before you add them. Then the total is not zero, of course. But it is the smallest total that you can get from any point.
+
+> 1 C: "Sum of deviations from the mean = 0 · Sum of SQUARED deviations from the mean = the smallest possible"
+
+
+
+N012b · Try it. From twenty the squares are sixty-four, four, sixteen and thirty-six, together one hundred twenty. Now measure from twenty-one. Eighty-one, nine, nine and twenty-five.
+
+> 1 B: "from 20: 64 + 4 + 16 + 36 = 120 · from 21: 81 + 9 + 9 + 25 = ?" · H: 6 s
+
+
+
+N012c · One hundred twenty-four, so it became more. Wherever you go, away from the mean it grows.
+
+> 1 B: "124 > 120"
 
 N013 · Keep that in one easy line: add all, divide by count — and deviations around the mean always cancel to zero.
 
@@ -125,6 +142,10 @@ N027 · Here, three times ten is thirty, five times twenty is one hundred, and t
 N028 · Now look at a continuous grouped table — class intervals like ten to twenty, twenty to thirty, and so on. We no longer know the exact figure of each individual day or loan, so we let each class be represented by its class mark, the midpoint we learned in our previous class: lower limit plus upper limit, divided by two.
 
 > 1 C: "Continuous Grouped Mean: x̄ = Σ(f × m) ÷ Σf · where m = (LL + UL) ÷ 2" [F2] [F3]
+
+N028a · Sometimes the classes are written ten to nineteen, twenty to twenty-nine. Do you have to repair them first? Not for the mean. Ten plus nineteen, by two, is fourteen point five. And nine point five plus nineteen point five, by two, is the same.
+
+> 1 B: "(10 + 19) ÷ 2 = 14.5 = (9.5 + 19.5) ÷ 2"
 
 N029 · Dheeraj puts a five-row table of forty days of Lucknow's NEFT — National Electronic Funds Transfer — daily voucher totals in lakh rupees on the board. Because there are five rows, read them right from the board with me.
 
@@ -260,6 +281,40 @@ N061 · Now set twenty-three times eighteen plus x equal to four hundred plus tw
 
 > 1 G: "Calc: 23×18 = 414 · 414 − 400 = 14 · 25 − 23 = 2 · 14 ÷ 2 = 7 ✓ · Check: 575 ÷ 25 = 23 ✓"
 
+N061a · Farooq drops his tea on the next sheet, and now two frequencies are gone. Don't panic. He knows two things about them, so he can find both.
+
+> 1 S: a tea stain over two cells · N: "two unknowns, two facts"
+
+
+
+N061b · The classes have the midpoints ten, twenty, thirty and forty. The frequencies are five, a stain, ten and another stain. Altogether there are thirty accounts, and their mean is twenty-five.
+
+> 1 B: "midpoint 10 · 20 · 30 · 40 | f: 5 · x · 10 · y | N = 30, mean = 25"
+
+
+
+N061c · First fact, the number of accounts. Thirty minus five minus ten is fifteen. So the two stains together are fifteen.
+
+> 1 B: "x + y = 15"
+
+
+
+N061d · Second fact, the total. Thirty times twenty-five is seven hundred fifty. The two rows that we can read give fifty and three hundred. So four hundred is left for the stains.
+
+> 1 B: "750 − 50 − 300 = 400 = 20x + 40y"
+
+
+
+N061e · Now a small trick. Pretend that all fifteen sit in the lower class, with twenty each. That gives only three hundred. One hundred is missing. And every account that moves up from twenty to forty brings twenty more.
+
+> 1 B: "15 × 20 = 300 · missing 100 · each move + 20"
+
+
+
+N061f · One hundred by twenty, so five accounts must move up. Then ten remain below.
+
+> 1 B: "y = 5 · x = 10 · check: 50 + 200 + 300 + 200 = 750"
+
 ## Corrected Mean After a Wrong Entry
 
 N062 · Half an hour later, Alka signs off an average of forty-two lakh across twenty-five business loans. Just before the report leaves the branch, Dheeraj catches a keying slip: one loan of thirty-five lakh was wrongly typed in as eighty-five lakh.
@@ -331,6 +386,22 @@ N077 · Add the three totals: one zero zero zero, plus, two one zero zero, equal
 N078 · Second check using deviations from sixty thousand: officers sit twenty below, giving twenty-five times minus twenty, minus five hundred; clerks sit at zero; managers sit thirty above, giving twenty times thirty, plus six hundred. Net deviation is plus one hundred divided by eighty staff, plus one point two five; sixty plus one point two five gives sixty-one point two five thousand.
 
 > 1 B: "Check 2 (Deviations from 60): (−500 + 0 + 600) ÷ 80 = +1.25 → 60 + 1.25 = ₹61.25k ✓"
+
+N078a · You have just weighted a mean. Each branch mean counted as heavily as its number of accounts. Books call this the weighted arithmetic mean, and the weights can also be something else, like marks or importance.
+
+> 1 C: "Weighted mean = sum of (weight × value) ÷ sum of weights"
+
+
+
+N078b · Suppose a bank counts recovery three times, deposits two times, and service once. A branch gets sixty, seventy-five and ninety points. What is its weighted mean?
+
+> 1 C: "Weights 3 · 2 · 1 | points 60 · 75 · 90 → ?" · H: 15 s
+
+
+
+N078c · One hundred eighty, and one hundred fifty, and ninety. Together four hundred twenty. Divided by six, not by three. Seventy.
+
+> 1 B: "(180 + 150 + 90) ÷ 6 = 70"
 
 N079 · Before we move on, watch a trap that catches many officers on salary questions: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the exact same unit first, all in thousands or all in rupees, before multiplying.
 

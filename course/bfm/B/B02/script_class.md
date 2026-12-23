@@ -227,6 +227,9 @@ N054 · Now the balance-sheet committee, ALCO. It is headed by the CEO, the chai
 N055 · Its members can include the heads of treasury, credit, investment, international banking, risk and economic research. ALCO decides the mix of deposits and loans and the funding plan, within the Board's limits.
 > 1 S: ALCO chairs "treasury · credit · investment · international · risk · research" · 2 N: "funding mix · maturity profile · within Board limits" [F12]
 
+N055a · When the treasury makes a plan for interest rate risk, three things must lie on the table together. How much risk the Board wants. Where the bank's assets and liabilities stand today. And how strongly its income moves when rates move.
+> 1 C: "Interest rate risk plan = risk appetite + ALM position + rate sensitivity" [pq 3]
+
 N056 · And it has a support group of operating staff. The ALM support group, where ALM means asset liability management, prepares the reports and simulations for ALCO.
 > 1 S: a box under ALCO "ALM support group · reports, simulations" [F12]
 
@@ -385,6 +388,9 @@ N097 · Now, the exam asks about one famous framework. COSO. It stands for the C
 N098 · COSO defined ERM in two thousand four as a process, run by the board, management and staff, applied in setting strategy and across the business. It spots events that may affect the firm and keeps risk within its appetite.
 > 1 C: card "COSO 2004: ERM = a process · board, management, staff · strategy setting · within risk appetite" [F21]
 
+N098c · And why does this body exist at all? To give companies good advice, frameworks for internal control, for managing risk, for governance, and for stopping fraud.
+> 1 N: "COSO's mission: internal control · ERM · governance · fraud deterrence" [pq 50]
+
 N098a · Notice the word process. ERM runs all year, not once a year.
 > 1 B: circle "process" on the COSO card
 
@@ -533,6 +539,24 @@ N135a · Catching trouble early lets RBI take prompt corrective action, and RBI 
 
 N135b · Prompt Corrective Action, PCA, is another familiar exam name, appearing in both June and December twenty twenty-three.
 > 1 S: exam chips "Jun 2023 · Dec 2023" [recalls]
+
+N135c · So what does RBI look at before it steps in? Three things. The capital. The bad loans, by the net N-P-A ratio. And the leverage ratio. Profit used to be on this list too. Since January twenty twenty-two it is not.
+> 1 C: "PCA watches: Capital (CRAR / CET1) · Net NPA · Leverage" · 2 B: strike "ROA (profit) – till 2021" [RBI/2021-22/118]
+
+N135d · For each of them there are three steps on a staircase, and the third is the worst. Take the net N-P-As. From six per cent the bank stands on step one. From nine, on step two. From twelve, on step three.
+> 1 S: staircase · 2 B: "Net NPA: 6 % → Threshold 1 · 9 % → 2 · 12 % → 3" [RBI/2021-22/118 Annex C]
+
+N135e · And what happens there? On the first step, no free hand with dividends, and the owners must bring capital. On the second, no new branches as the bank likes. On the third, limits on big spending also.
+> 1 C: "Step 1: dividend restricted, owners bring capital · Step 2: + branch expansion · Step 3: + capital expenditure" [Annex G]
+
+N135f · How does the bank come down again? Four quarters in a row with no breach, and one of these results must be the audited one for the year. And RBI itself must feel sure.
+> 1 C: "Exit: 4 clean quarters in a row, one audited annual + RBI's comfort" [Annex F]
+
+N135g · Try one. A bank has net N-P-As of nine and a half per cent. Which step, and may it open branches as it likes?
+> 1 C: "Net NPA 9.5 % → step ? · new branches ?" · H: 5 s
+
+N135h · Step two. And no, branch expansion is restricted from there.
+> 1 G: "Threshold 2 → branch expansion restricted"
 
 N136 · It depends on reliable data from the bank, so that RBI's off-site checks, done from its own office, can be trusted.
 > 1 N: "needs a robust off-site system and good data" [F33]

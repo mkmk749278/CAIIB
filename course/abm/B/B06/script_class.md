@@ -1,6 +1,7 @@
 # B06 · "Behaviour at Work and Personality" · CLASS EDITION (r2, with cue sheet)
 - Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9, its three wording edits applied (`listener_c2.md`)
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: B3.1 (Individual Behaviour at Work — Lewin's B = f(P, E), Kluckhohn & Murray maxim, four factor categories, whole person, Davis & Newstrom four OB models; Left/Right brain hemispheres + modern caveat; Type A & Type B; Trait theories — Allport, Cattell 16PF, Eysenck PEN, Big Five OCEAN; MBTI; Freud's Id/Ego/Superego; Erikson's eight psychosocial stages; Rogers' Self-Concept; Holland's RIASEC personality-job fit).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F1]–[F19] (all academic/university pages opened in full).
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · Behaviour & Personality (Lewin 1936 · Allport 1937 · Kluckhohn & Murray · Erikson 1950 · Rogers 1951 · Friedman & Rosenman 1959 · Holland 1959/1973 · Davis & Newstrom · Cattell · Eysenck · McCrae & Costa · Myers & Briggs) · May / June 2027".
@@ -64,6 +65,10 @@ N014 · Quick check on the four buckets. A bank officer snaps at a borrower beca
 N015 · Organisational. Targets and staffing come straight from the bank's own structure and management.
 > 1 N: "Organisational ✓ (inside the bank's control)"
 
+N015a · One of the causes is disputed: the nature of the job. We put it with the bank, because the bank makes the job. Some past papers put it with the environment. So read the options first, and only choose environment if organisational is not there.
+
+> 1 C: "Nature of the job: organisational · some old keys: environmental → look at the options"
+
 N016 · One more truth before Girish sets the tone of the room. When Narmada Bank hires Prashant or Neha, it cannot hire only their typing speed and leave their worries at the gate. That is the concept of the whole person: skills, emotions, family stress, and pride all walk into the branch together.
 > 1 N: "Whole Person Concept: skills + emotions + home life arrive together"
 
@@ -104,6 +109,30 @@ N027 · In the classic view, the left hemisphere handles analytical, logical, se
 
 N028 · The right hemisphere takes the whole picture at once: space and patterns, faces, art and imagination, feelings, and in the classic lists, the spiritual side too. Think of Neha at the whiteboard.
 > 1 G: "Right hemisphere (classic): Visual · Spatial · Faces · Artistic · Emotional · Spiritual · Holistic" [F3]
+
+N028a · How do we know this at all? From Roger Sperry. He studied patients whose two halves had been cut apart to stop heavy epilepsy, and in nineteen eighty-one he got the Nobel Prize for it.
+
+> 1 N: "Split brain · Roger Sperry · Nobel Prize 1981"
+
+
+
+N028b · He showed a strange thing. The halves work crosswise. The left half moves the right hand, and the right half moves the left hand. And speaking sits mostly on the left.
+
+> 1 S: a head from above, two crossing arrows to the hands
+
+> 1 C: "Left half → right side of the body · Right half → left side · speech: left"
+
+
+
+N028c · Revathi lifts her right hand to write a number. Which half of her brain gives the order?
+
+> 1 C: "Right hand moves → which half?" · H: 4 s
+
+
+
+N028d · The left one.
+
+> 1 C: "→ left hemisphere"
 
 N029 · Is it really so neat? No. Modern brain science shows that both halves work together all the time, and nobody is purely left-brained or right-brained. But the exam asks the classic list, so know the list, and know that it is a simple picture.
 > 1 C: "Science caveat: 'left-brained vs right-brained' people is a myth · Exam match: Left = sequential/logical · Right = artistic/emotional/holistic" [F3]
@@ -149,8 +178,16 @@ N041 · A cardinal trait is one rare ruling passion that defines an entire life 
 N042 · Next came Raymond Cattell. He defined personality as the pattern that lets us predict what a person will do in a given situation, and used a statistical tool called factor analysis to distil thousands of words down to sixteen basic personality factors, known as sixteen P-F.
 > 1 N: "Cattell: predicts behaviour · 16 Personality Factors (16PF) via factor analysis" [F6]
 
+N042a · Take one of his sixteen, dominant or submissive. Somebody who always lets the others go first and gives way easily, he stands on the submissive side.
+
+> 1 C: "Cattell, one of 16: dominant ↔ submissive · submissive = lets others take the lead"
+
 N043 · Third came Hans Eysenck, with only three, and he tied them to the body itself. They spell PEN. Psychoticism: how tough and impulsive a person is. Extraversion: how much he goes out to people. And Neuroticism: how easily he worries.
 > 1 N: "Eysenck PEN (3 biological dimensions): Psychoticism · Extraversion · Neuroticism" [F7]
+
+N043a · Eysenck did not begin with three. First he had only two, Extraversion and Neuroticism. Psychoticism came later. If a question says two dimensions, these two are meant.
+
+> 1 C: "Eysenck first: 2 dimensions = Extraversion + Neuroticism · later + Psychoticism = PEN"
 
 N044 · Here is a twist papers have used. P, E and N: that is all Eysenck has. So Openness is not in his model. It belongs to the next one.
 > 1 C: "Trap guard: Eysenck PEN = P, E, N only (NO Openness!)" [F7]
@@ -160,6 +197,22 @@ N045 · Quick check on those three pioneers before we reach the Big Five. Which 
 
 N046 · Raymond Cattell. Allport gave the three layers; Eysenck gave the three PEN dimensions; Cattell gave the sixteen factors.
 > 1 N: "Cattell (16PF) ✓" [F6]
+
+N046a · Where do such traits come from? The trait people say, a good part we bring with us from birth. Albert Bandura says something else. We look at others, we see what brings them praise, and we copy it. That is social learning.
+
+> 1 C: "Trait theory: heredity counts a lot · Social learning (Bandura): we learn by watching others"
+
+
+
+N046b · Neha's father was a quiet man. She became talkative, because her first manager was like that and everybody liked him. Which of the two would explain it?
+
+> 1 C: "Copied from her first manager → trait or social learning?" · H: 4 s
+
+
+
+N046c · Social learning. She watched him, and she copied.
+
+> 1 C: "→ social learning"
 
 N047 · Now meet the model modern workplace research uses most: the Big Five, or Five-Factor Model, shaped by Paul Costa and Robert McCrae. Remember it by one word: OCEAN. Let us put a real person beside each of the five letters.
 > 1 M: OCEAN 5-trait wave appears: "O · C · E · A · N" [F8]
@@ -213,6 +266,22 @@ N062 · Second, Erik Erikson, who trained in Freud's circle in Vienna, looked be
 
 N063 · Four of the eight belong to childhood. A baby learns to trust. A small child learns to do things alone. Then he starts things on his own, and at school he learns to work. Trust, Autonomy, Initiative, Industry. The other four are the ones we meet in a bank, so let us see them as four short scenes.
 > 1 N: "1 Trust vs Mistrust · 2 Autonomy vs Shame · 3 Initiative vs Guilt · 4 Industry vs Inferiority" [F11]
+
+N063a · And if it goes wrong? The baby who can't rely on anybody learns mistrust. The small child who is always laughed at feels shame and doubt. The one who hears stop it all day feels guilt. And at school, the one who never manages feels inferior.
+
+> 1 C: "Trust ↔ mistrust · Autonomy ↔ shame and doubt · Initiative ↔ guilt · Industry ↔ inferiority"
+
+
+
+N063b · A boy of nine gets bad marks again and again, and he says, I am worth less than the others. Which pair is this?
+
+> 1 C: "Age 9, 'I am worth less than the others' → ?" · H: 5 s
+
+
+
+N063c · Industry and inferiority, the school years.
+
+> 1 C: "→ Industry vs Inferiority"
 
 N064 · Stage five is Adolescence: Identity versus Role Confusion. Picture a seventeen-year-old student trying to decide who she is and what path fits her before college.
 > 1 G: "5. Adolescence: Identity vs Role Confusion" [F11]

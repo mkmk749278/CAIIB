@@ -1,6 +1,7 @@
 # CAIIB ABM · Module C · Lesson C01
 
 - Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C1.1, C1.2, C1.3. Facts with opened sources: `gemini_ABM_SCRIPT_C01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tapi Commercial Bank, Jalgaon: Yogesh, Chaitali, Damodar, Santosh.
@@ -120,6 +121,10 @@ N027 · It arises from both internal factors inside the bank and external factor
 
 > 1 S: Both Internal (weak appraisal/structuring) + External (economy/weather/policy)
 
+N027a · And there is a loss that no rating can see before. A flood takes the whole factory in one night, or a court orders a penalty that is larger than the company. Everything the borrower owns is gone. Past papers call this annihilation risk.
+
+> 1 C: "Annihilation risk: one event wipes out the borrower's whole net worth · no rating model catches it"
+
 N028 · Two quick checks.
 
 > 1 S: Chapter 1 Quick Check (2 questions)
@@ -189,6 +194,10 @@ N043 · Those Narasimham reforms reshaped modern credit management: they brought
 N044 · One recommendation of his that past papers ask: the Narasimham Committee also recommended bank consolidation and mergers to build stronger, well-capitalised banks capable of funding large projects and competing internationally.
 
 > 1 S: Exam point: Narasimham Committee recommended bank mergers & consolidation
+
+N044a · He also drew a picture of how the banks should look one day. At the top three big banks that work in the whole world. Below them eight to ten banks for the whole country. And under these, local and regional banks.
+
+> 1 S: pyramid of three steps · C: "Narasimham 1991: 3 international banks · 8 to 10 national banks · local and regional banks"
 
 N045 · Finally, strong lending needed strong recovery laws, so India strengthened legal enforcement through Debt Recovery Tribunals in nineteen ninety-three and the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act of two thousand two, known as SARFAESI.
 
@@ -313,6 +322,10 @@ N073 · With the six principles clear, Omkar asks how to actually evaluate Miste
 N074 · Vaishali sends Faizan, the field officer, to Shiroli and gives Omkar the classic framework every credit officer uses: the Five Cs of Credit.
 
 > 1 S: Five Cs: Character · Capacity · Capital · Collateral · Conditions
+
+N074a · Before the five Cs, a word that you will hear in every credit department. Due diligence. It only means, look yourself before you believe. Does this man exist, does the land belong to him, what do other banks say about him?
+
+> 1 C: "Due diligence = check for yourself before lending: identity · title search · credit report · other banks · defaulter lists"
 
 N075 · First is Character: the borrower's integrity, reputation, and willingness to repay, which Faizan checks by speaking with local suppliers, reviewing past bank statements, and verifying credit bureau records.
 

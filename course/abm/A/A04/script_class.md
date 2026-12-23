@@ -1,6 +1,7 @@
 # A04 · "When Numbers Multiply or Flip: Geometric Mean, Harmonic Mean, and the Three-Mean Ladder" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A04_r1.md`), corrected by Claude; every sum checked · blind listening r1 8/8/8/8, every point fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: A3.3, A3.4. Facts with opened sources: `gemini_ABM_SCRIPT_A04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Yamuna Grameen Bank, Dehradun: Naveen, Shilpa, Jitendra, Rekha.
@@ -184,6 +185,16 @@ N042 · Your calculator shows three point five seven, while the exact sixth root
 
 > 1 G: "Grouped GM ≈ 3.56 (12-press: 3.57) · Check: AM = (4+12+8)÷6 = 4.00 > GM ✓"
 
+N042a · And if the table has classes, ten to twenty and so on? Then the midpoint takes the place of the value, exactly as in the last class. Everything else stays.
+
+> 1 C: "Classes → use the midpoint as x · the same for geometric and harmonic mean"
+
+
+
+N042b · If a paper gives you logarithms, it wants the other road. Multiply every log by its frequency, add, divide by the total, and take the antilog.
+
+> 1 C: "GM = antilog ( sum of f × log x ÷ N )"
+
 N043 · Before you try one yourself, note the one absolute wall where geometric mean stops working — another concept tested in a past exam. If even a single observation in the dataset is zero, the entire product collapses to zero and the geometric mean drops to zero, losing all information about the other values. And if any observation is negative, an even root does not exist in real numbers — so geometric mean cannot be computed when data contain zero or negative values.
 
 > 1 C: limitation card "GM limitation: Cannot be computed if any observation is zero (product → 0) or negative (even root undefined)"
@@ -258,6 +269,22 @@ N060 · Match your screen with mine. Two times forty times sixty is four thousan
 
 > 1 G: "HM = (2 × 40 × 60) ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h ✓"
 
+N060a · But careful. This short way works only when both distances are the same. The van drives one hundred twenty kilometres at forty, and then one hundred eighty at sixty.
+
+> 1 S: road with two unequal parts · B: "120 km at 40 · 180 km at 60"
+
+
+
+N060b · Go back to what speed really is. The whole way, divided by the whole time. Three hours, and again three hours. So three hundred by six.
+
+> 1 B: "300 km ÷ (3 h + 3 h) = 50 km/h"
+
+
+
+N060c · Fifty. The short way would have given forty-eight. Books call it the weighted harmonic mean, but it is only the whole way by the whole time.
+
+> 1 C: "Weighted HM = sum of weights ÷ sum of (weight ÷ x) · short way 48 ✗"
+
 N061 · Now let us add frequencies to the harmonic mean, because grouped harmonic mean has also turned up in a past exam. When each value x occurs f times, instead of adding one over x, you add frequency divided by x for every row, and divide total frequency N by that sum.
 
 > 1 C: formula card "Grouped HM = N ÷ Σ(f / x), where N = Σf"
@@ -289,6 +316,28 @@ N067 · Your turn on a grouped harmonic mean table on the board. Value two has f
 N068 · Let us check row by row. Total frequency N is two plus four plus four equals ten. Now compute f divided by x: two divided by two is one point zero; four divided by four is one point zero; four divided by eight is zero point five. Add them: one plus one plus zero point five equals two point five. Divide ten by two point five, and you get an exact harmonic mean of four.
 
 > 1 G: "N = 10 · Σ(f/x) = 1.0 + 1.0 + 0.5 = 2.5 · HM = 10 ÷ 2.5 = 4 ✓"
+
+N068a · What if one of the numbers was copied wrongly, and you find out later? The harmonic mean of four numbers was given as twenty, but somebody wrote forty where it should be ten.
+
+> 1 B: "n = 4, HM = 20 · 40 was wrong, 10 is right"
+
+
+
+N068b · Go back one step, to the sum of the reciprocals. Four by twenty is zero point two. Take away one by forty, and add one by ten.
+
+> 1 B: "4 ÷ 20 = 0.200 · − 0.025 · + 0.100 = 0.275"
+
+
+
+N068c · Four by zero point two seven five is about fourteen point five five. The way is the same as with the ordinary mean. Repair the sum, then divide again.
+
+> 1 B: "4 ÷ 0.275 = 14.55"
+
+
+
+N068d · And if every number becomes double? Then the geometric and the harmonic mean double as well. But if you add ten to every number, they do not simply grow by ten. That works only for the arithmetic mean.
+
+> 1 C: "Multiply all by k: AM, GM, HM × k · Add a constant: only the AM moves by the same amount"
 
 ## Part 5: The Three-Mean Ladder — AM ≥ GM ≥ HM and GM² = AM × HM
 
