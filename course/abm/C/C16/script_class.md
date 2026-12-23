@@ -277,7 +277,7 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 > 55 N: "NPV @ 10% = 152.08 − 125.00 = +₹27.08 lakh (Accept: NPV > 0)"
 
-N055a · There is one shortcut on NPV when a project pays the exact same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
+N055a · There is one shortcut on NPV when a project pays the same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
 
 > 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 12 s
 

@@ -185,7 +185,7 @@ N059a · And RBI may also fine the bank for being late. That power is in the Ban
 
 > 1 C: "Late or missing report: RBI's penalty power, BR Act s. 47A"
 
-N059b · And when may the bank close the file? When the court or the police have finished, and the staff question is finished too. For small cases there is a short cut on paper. Up to one crore, if the staff side is done and the police or the court have needed more than three years.
+N059b · And when may the bank close the file? When the court or the police have finished, and the staff question is finished too. For small cases there is a short cut, only for the reports. A case of up to one crore can be closed there early, if the staff side is done and the police or the court case has taken more than three years.
 
 > 1 C: "Closing for statistics: up to ₹1 crore · staff side complete · more than 3 years with police or court"
 

@@ -145,7 +145,7 @@ N029 · And if the bank loses the papers? It must help the borrower get duplicat
 
 > 1 C: "Lost / damaged originals → Bank bears duplicate cost · 60 days total before ₹5,000/day"
 
-N030 · One more check on stamps, before we leave them. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
+N030 · Before we move on from loan papers, let us do one quick check on stamp duty. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
 
 > 1 N: "Unstamped DPN + offer to pay 10× penalty → Admitted?" · H: 5 s
 
@@ -285,7 +285,7 @@ N064 · Six lakh rupees. The three lakh came after his notice.
 
 > 1 G: "₹6 lakh · Past drawings remain covered"
 
-N064a · Now a different case. A doctor borrows for his new hospital. The land that he offers is not his. It belongs to his father. How should the father sign?
+N064a · Now look at a common branch situation where someone offers property for another person's loan. A doctor borrows for his new hospital. The land that he offers is not his. It belongs to his father. How should the father sign?
 
 
 > 1 S: hospital, son "borrower", land with the father's name "father signs as ?" · H: 6 s
@@ -460,7 +460,7 @@ N102 · No. His liability is co-extensive, so the bank can ask him at once.
 
 ## One Slip at the Counter
 
-N103 · One small thing that catches many people at the counter.
+N103 · One last practical trap on that three-year clock that catches many people at the counter.
 
 > 1 N: "Exam Practice Round · 5 fresh questions"
 

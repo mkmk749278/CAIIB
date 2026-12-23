@@ -100,7 +100,7 @@ N022 · The paper says: when I recover money from this factory, I will pay you. 
 
 > 1 C: "Pays only when, and if, the ARC recovers"
 
-N022a · And the ARC must put its own money into these papers too, so that it also loses if it does a bad job. It takes fifteen per cent of what the sellers hold, or two and a half per cent of all the receipts, whichever is higher.
+N022a · And the ARC must put its own money into these papers too, so that it also loses if it does a bad job. It must hold fifteen per cent of the receipts held by the selling banks, or two and a half per cent of all the receipts, whichever is higher.
 
 
 > 1 C: "ARC's own share: 15 % of sellers' holding or 2.5 % of all SRs, whichever is higher" [para 81]
@@ -226,7 +226,7 @@ N056 · Suppose somebody offers sixty-eight. Now the first ARC gets a chance. If
 
 > 1 C: "Highest counter-bid = challenger bid · first bidder may match or beat it"
 
-N056a · The bank may still say no to the winner. But then it must at once make a provision. It is the discount in that bid or the normal provision, whichever is higher.
+N056a · The bank may still say no to the winner. But then it must at once make a provision. That provision must be the discount offered in that winning bid or the normal required provision, whichever is higher.
 > 1 C: "Bank refuses the winner → immediate provision: higher of (discount in the challenger bid, normal provision)"
 
 N052 · When must a bank do this? If it has talked to only one buyer, and the borrower owes one hundred crore rupees or more to all his lenders together. Not to us alone, to all of them.

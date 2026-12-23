@@ -243,13 +243,13 @@ N058 · No. The old automatic stop is gone.
 
 > 1 C: "No interim moratorium"
 
-N056 · The same new law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
+N056 · To round off the May twenty twenty-six changes, the same law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
 
 > 1 C: "Fast-track process: removed · group, cross-border and creditor-initiated insolvency: passed, not yet in force (December 2026)"
 
 ## Practice case: Penganga Commercial Bank, Nanded
 
-N059 · Now to Nanded, to Penganga Commercial Bank. Chandrakant is the branch manager and Lalita is the credit officer. Their borrower is Nanded Dal and Oil Mills Private Limited.
+N059 · Now let us test all of this on a practice case at Penganga Commercial Bank in Nanded, where Chandrakant is the branch manager and Lalita is the credit officer. Their borrower is Nanded Dal and Oil Mills Private Limited.
 
 > 1 C: "Penganga Commercial Bank, Nanded · Nanded Dal and Oil Mills Pvt Ltd"
 

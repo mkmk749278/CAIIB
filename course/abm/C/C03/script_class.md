@@ -69,7 +69,7 @@ N014 · In plain words, what is ANBC? Start with the bank's total loans in India
 
 > 1 C: "ANBC Formula (Para 6.1): Bank Credit in India (I) − Bills rediscounted with RBI/approved FIs (II) = Net Bank Credit (III) + Outstanding RIDF/eligible shortfall funds & PSLCs (IV) − Eligible infra/affordable housing long-term bonds (V) − Eligible FCNR(B)/NRE advances (VI) − PSB GoI Recapitalization Bonds (VII) + Other PSL-eligible investments (VIII) + Non-SLR HTM bonds (IX). Note: Do not deduct provisions or accrued interest from NBC." [F2]
 
-N014a · In the newer papers you must do these adjustments yourself. So let us give them a meaning. Three things are added, because they are priority money in another coat. What the bank had to park with NABARD when it missed a target. Investments that count as priority sector. And bonds outside the SLR that it holds until the end.
+N014a · In the newer papers you must do these adjustments yourself. So let us give them a meaning. Three things are added, because they are priority money in another coat. What the bank had to park with NABARD when it missed a target. You also add investments that count as priority sector, and non SLR bonds that the bank holds to maturity.
 
 > 1 C: "ADD: deposits with NABARD / SIDBI / NHB / MUDRA for shortfall + net PSLCs · investments that count as priority sector · non-SLR bonds held to maturity (HTM)"
 
@@ -185,7 +185,7 @@ N035 · Weaker Sections is an overlapping umbrella. It covers Small and Marginal
 
 > 1 C: "Weaker Sections (Para 17 — overlapping 12% for SCBs/SFBs/UCBs, 15% for RRBs): SMFs · Artisans/village/cottage ≤₹2 lakh · SC/ST · NRLM/SRMS/DRI · SHGs/JLGs · Microfinance loans · Individual women ≤₹2 lakh (no ₹2L cap for UCBs) · Distressed farmers · Other distressed persons ≤₹1 lakh · Persons with disabilities (no minimum loan threshold) · Transgenders · Notified minorities · PMJDY overdrafts." [F5]
 
-N035a · Two quick priority-sector extras before we return to Weaker Sections. First, what about village industries and the Khadi people? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises — the size of the unit does not matter.
+N035a · Hold Weaker Sections for just thirty seconds while we note two quick priority sector extras that exams test alongside it. First, what about village industries and Khadi units? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises — the size of the unit does not matter.
 
 > 1 C: "Khadi & Village Industries units: ALL loans = Micro Enterprises (PSL)"
 
@@ -535,7 +535,7 @@ N111 · Its one main category is Agriculture. Because zero point eight hectares 
 
 N112 · Question three, spotting loans that look eligible but are not: Sushma brings two files. First, a thirty lakh rupee home loan to one of the bank's own branch officers for a thirty-eight lakh rupee house in Nizamabad. Second, a thirty lakh rupee education loan for a student going abroad. Do either of these count?
 
-> 1 H: 6 s
+> 1 H: 8 s
 
 N113 · Neither counts. First, even though thirty lakh and thirty-eight lakh sit comfortably inside Nizamabad's thirty-five lakh and forty-four lakh housing ceilings, housing loans to a bank's own employees are strictly barred from priority sector.
 
@@ -575,7 +575,7 @@ N121 · Credit risk and loan assets do not move—they stay with the selling ban
 
 ## Closing Recall and Next Step
 
-N122 · Before we finish, pull back four things from memory: the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
+N122 · To close out this class, pull back four things from memory, the base rule, the domestic percentages, the housing and charge ceilings, and the two PSLC truths.
 
 > 1 H: 20 s
 
