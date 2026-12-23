@@ -1,6 +1,7 @@
 # ABM · Module D · Lesson D15 · Reporting a Fraud: Red Flags, Days and Provision
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D7.5 fraud: early warning, red flag, natural justice, reporting to police, RBI and DAKSH, provisions, after a fraud. Facts with opened sources: `gemini_ABM_SCRIPT_D15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chilika Bank, Gopalpur (private): Manjari, Ratna.
@@ -110,6 +111,14 @@ N039 · The second door is RBI. There is an online form, the Fraud Monitoring Re
 
 > 1 C: "FMR (Fraud Monitoring Return): every amount · within 14 days of classification"
 
+N039c · Old papers say twenty-one days, and they count from the day the fraud was found. Both are gone. It is fourteen, and it runs from the day the bank has decided, yes, this is fraud.
+
+> 1 C: "Old: 21 days from detection ✗ · Now: 14 days from classification"
+
+N039d · In the bank one senior person answers for all this reporting. He must be at least a general manager.
+
+> 1 C: "Responsible for fraud reporting: General Manager or above"
+
 N039b · All these forms together make one big list, the Central Fraud Registry. Before you give somebody a loan, look for his name there.
 
 > 1 C: "Central Fraud Registry (CFR)"
@@ -155,6 +164,10 @@ N059 · And if you were late with the report? Then the whole amount, at once.
 N059a · And RBI may also fine the bank for being late. That power is in the Banking Regulation Act, Section forty-seven A.
 
 > 1 C: "Late or missing report: RBI's penalty power, BR Act s. 47A"
+
+N059b · And when may the bank close the file? When the court or the police have finished, and the staff question is finished too. For small cases there is a short cut on paper. Up to one crore, if the staff side is done and the police or the court have needed more than three years.
+
+> 1 C: "Closing for statistics: up to ₹1 crore · staff side complete · more than 3 years with police or court"
 
 N060 · A sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
 

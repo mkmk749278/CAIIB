@@ -1,6 +1,7 @@
 # D07 · "Ten Deals, Nine Unchecked Months: Compliance Risk, Inherent Risk, and Control Risk" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D4.1 compliance issues, D4.2 compliance risk, D4.3 inherent risk, control risk and scoring. Facts with opened sources: `gemini_ABM_SCRIPT_D07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Netravati Commercial Bank, Mangaluru: Soumya, Madhumita.
@@ -227,6 +228,10 @@ N073a · One more habit belongs to the compliance risk of every branch, and that
 N073b · And if something looks wrong, the amount does not matter at all. That is the suspicious transaction report, and nobody tells the customer about it.
 
 > 1 C: "STR: any amount · do not tip off the customer"
+
+N073c · How fast must it go? Within seven working days, once the bank has come to the view that the thing is suspicious.
+
+> 1 C: "STR: within 7 working days of concluding that it is suspicious"
 
 ## Mangaluru, Netravati Commercial Bank
 

@@ -1,6 +1,7 @@
 # D05 · Who does what: from the Board to the branch
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D3.1, D3.2, D3.4, D3.5 organisation of compliance: Board, senior management, Head Office, departments, field, overseas. Facts with opened sources: `gemini_ABM_SCRIPT_D05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Zuari Bank, Panaji: Cynthia, Anselm.
@@ -179,6 +180,10 @@ N042 · In departments that do not sell anything, for example legal or risk, it 
 N043 · And abroad? The bank opens a branch in Singapore. There the rules of Singapore count. So somebody does the work who knows them.
 
 > 1 C: "Overseas: local people with local knowledge do it, under the CCO's oversight"
+
+N043a · Papers sometimes add a detail here. If a bank has several branches in one part of the world, one officer may look after the whole group. Past papers call him an officer of Scale three or four.
+
+> 1 C: "Past-paper answer: Scale III–IV officer for a cluster of foreign branches"
 
 N044 · Two compliance officers. One sits in the legal department, one in the loan sales department. Which one must have a line to Sunanda?
 

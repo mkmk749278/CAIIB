@@ -66,11 +66,17 @@ N009 · The next layer up is Additional Tier One, AT one, made of perpetual inst
 N010 · Non-cumulative is the crucial word: if the bank skips a coupon or dividend, it is gone forever and does not pile up. The bank can call these instruments back only after at least five years, and only with RBI's prior approval.
 > 1 C: card "non-cumulative: a skipped payment is never owed · call after 5 years, with RBI approval" [F7] · 2 B: circle "non-cumulative"
 
+N010w · AT one bonds carry a tripwire. If common equity falls to six point one two five per cent of risk-weighted assets, these bonds are written down or turned into shares, so their holders take the loss while the bank is still open.
+> 1 S: a tripwire at "CET1 6.125 %"; the AT1 brick crumbles or turns into the CET1 colour [CA25: AT1 loss absorption, pre-specified trigger]
+
 N011 · CET one and AT one together form Tier One. On top sits Tier Two, with two main pieces: general provisions kept as an unallocated cushion for standard assets, capped at one point two five per cent of credit risk-weighted assets, and subordinated bonds with at least five years' original maturity.
 > 1 S: the third brick "Tier 2" · 2 C: card "general provisions ≤ 1.25 % of credit R-W-A · bonds, min. 5 years" [F8, F9]
 
 N012 · Watch one classic slip: a specific provision against a loan that has already turned bad, a non-performing asset or NPA, is not capital. It is already spoken for; only the general cushion counts.
 > 1 C: trap card "specific provision on an N-P-A as Tier 2 ✗ · general provisions ✓" [F8]
+
+N012a · And one more thing eats capital. When RBI inspects the bank and finds that provisions on bad loans were too low, the missing amount must be booked. It eats the profit, and so it eats the capital, and the ratio falls.
+> 1 C: card "Provision shortfall found by RBI → less profit → less capital"
 
 N013 · These layers sit in that order for one clear reason: Tier One is going-concern capital that absorbs losses while the bank keeps operating, while Tier Two is gone-concern capital that absorbs losses only in liquidation. Which layer do depositors want more of?
 > 1 S: the stack split by a line "Tier 1: going concern · Tier 2: gone concern" [F1, F2] · H: 4 s
@@ -104,6 +110,9 @@ N021 · And one leftover from nineteen ninety-six: Tier Three short-term bonds f
 
 N024 · So hold the stack in one line: Tier One is going-concern capital while the bank runs; Tier Two is gone-concern capital in liquidation; goodwill and losses come out of common equity, and property revaluation counts at forty-five per cent.
 > 1 S: answer "✓ deducted" · 2 M: lesson-map node 1 "layers: C-E-T 1 · A-T 1 · Tier 2 · deductions" · H: 1 s
+
+N024a · Two old textbook words, so they don't surprise you. Undisclosed reserves were a Tier Two item in the first Basel rules; under today's RBI rules you do not count them. And risk-weighted assets divided by total assets is called risk-weight density: it tells you how risky the average rupee of the bank is.
+> 1 C: card "Undisclosed reserves: old Basel Tier 2 only · RWA ÷ total assets = risk-weight density"
 
 ## Chapter 2 · The minimums and the conservation buffer
 
@@ -166,6 +175,27 @@ N042 · Empty. Common equity must first fill the one point five per cent AT one 
 
 N043 · Three quick rules on using the buffer: draw it down only under genuine stress rather than to chase market share; put a plan to rebuild it into the bank's ICAAP, its own capital assessment from our Pillar Two class; and when the standalone bank ratio and the consolidated group ratio differ, follow the lower one for payout limits.
 > 1 C: card "draw only under stress · plan to rebuild · solo vs group: the lower decides" [F21, F22]
+
+N044a · Past papers take this one step further and let two or three years pass. The bank's loans grow, a little profit is added every year, and you must say if common equity still reaches eight per cent. It is only slow work, so let's do one together.
+> 1 S: a small case box "RWA grows · profit added · is CET1 + CCB still met?"
+
+N044b · Risk-weighted assets are eighty thousand crore, and they grow by twenty-five per cent every year. Common equity is seven thousand crore. Each year the bank keeps profits equal to one per cent of that year's closing risk-weighted assets. We want the position after two years.
+> 1 S: Given box "RWA 80,000 · +25 % a year · CET1 7,000 · retained 1 % of closing RWA · 2 years" (stays until N044f)
+
+N044c · Year one. Eighty thousand times one point two five is one lakh. One per cent of that is one thousand, so common equity becomes eight thousand.
+> 1 S: row "Year 1 · RWA 1,00,000 · + 1,000 · CET1 8,000"
+
+N044d · Your turn for year two. Grow the assets first, then add the profit. What is common equity now, and is it eight per cent?
+> 1 S: row "Year 2 · RWA ? · + ? · CET1 ?" · H: 12 s
+
+N044e · One lakh times one point two five is one lakh twenty-five thousand. One per cent is one thousand two hundred and fifty, so common equity is nine thousand two hundred and fifty. Eight per cent of one lakh twenty-five thousand is ten thousand.
+> 1 S: row "Year 2 · RWA 1,25,000 · + 1,250 · CET1 9,250" · 2 S: "needed 8 % = 10,000"
+
+N044f · So the bank is short by seven hundred and fifty crore. It earned a profit in both years, and still it fell behind, because its loans grew faster than its capital.
+> 1 S: answer box "short by 750 crore" · 2 S: a tall loan tower running away from a short capital brick
+
+N044g · Two slips to avoid. Do not add twenty-five and twenty-five and call it fifty per cent; growth sits on growth. And read the profit rate slowly: a recalled question had zero point zero one per cent, and that is one rupee in every ten thousand, not one in a hundred.
+> 1 C: trap card "+25 % twice = +56.25 %, not +50 % · 0.01 % = 1 in 10,000"
 
 N045 · Hold those minimums together: India's floor is five point five, seven, and nine, plus two point five of conservation buffer in common equity on top, taking the totals to eight, nine and a half, and eleven point five.
 > 1 S: answer "✓ 80 %" · 2 M: lesson-map node 2 "5.5 · 7 · 9 · C-C-B 2.5 → 8 · 11.5 · payout tap" · H: 1 s

@@ -1,6 +1,7 @@
 # D08 · "Who Tests the Testers: Compliance Testing, Statutory Audit, Credit Audit, and Good Compliance" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D08_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D4.4 to D4.8 compliance testing, statutory audit, credit audit, good compliance. Facts with opened sources: `gemini_ABM_SCRIPT_D08_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Pamba Bank, Kollam (public sector): Anirban, Sumitra.
@@ -98,6 +99,14 @@ N028 · A bank may not simply hire its auditor. Every year it asks RBI first, be
 
 > 1 C: "Prior approval of RBI, every year: apply before 31 July"
 
+N028a · Is it the same for a finance company, an NBFC? No. It does not ask first. It only informs RBI, within one month, on Form A.
+
+> 1 C: "NBFC: no prior approval · informs RBI within 1 month · Form A"
+
+N028b · And how many banks may one audit firm take in a year? Four commercial banks, and among them only one from the public sector. On top of that, eight urban cooperative banks and eight NBFCs. Four, eight, eight.
+
+> 1 C: "One firm in a year: 4 commercial banks (at most 1 PSB) · 8 UCBs · 8 NBFCs"
+
 N029 · When the work is done, the auditors write a second, much longer report, about loans, controls and compliance. It is called the Long Form Audit Report, LFAR. After the bank has received it, it has sixty days to send it on to RBI.
 
 > 1 C: "LFAR = Long Form Audit Report · to RBI within 60 days of receiving it"
@@ -189,6 +198,14 @@ N054 · The second half. He writes his report and goes home. The court case is t
 N051 · And the fourth tester is the legal audit. A lawyer reads only one kind of paper, the title deeds of the property. RBI is afraid of false deeds. So for every loan of five crore rupees or more, the deeds are checked again and again.
 
 > 1 C: "Legal audit of title deeds: credit facilities of ₹5 crore and above"
+
+N051a · And somebody must see that this really happens. Every quarter a note goes to the Board, or to its Audit Committee. How many deeds were due, how many were checked, what was wrong.
+
+> 1 C: "Legal audit ≥ ₹5 crore: review note to the Board / ACB every quarter"
+
+N051c · Careful with the five crore. For the legal audit, RBI has fixed it. For the credit audit, each bank's own Board fixes the amount, and in many papers it is also five crore.
+
+> 1 C: "₹5 crore: RBI's own figure for the legal audit · credit audit: the bank's policy decides"
 
 N052 · Until when? Until the loan is fully repaid.
 

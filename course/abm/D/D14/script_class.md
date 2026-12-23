@@ -1,6 +1,7 @@
 # ABM · D14 · Banking and Cyber Frauds
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D7.4 banking and cyber frauds: attacks on people, on the way and on machines; what bank and customer do. Facts with opened sources: `gemini_ABM_SCRIPT_D14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Dhansiri Bank, Silchar (private): Tripti, Partha.
@@ -140,6 +141,14 @@ N028 · The Trojan, like the wooden horse of Troy. It does not copy itself from 
 
 > 1 C: "Trojan: pretends to be useful software · Worm: spreads by itself"
 
+N028a · And a virus? It needs a carrier. It sticks to another file, and it wakes up when you open that file. The worm needs nobody, it walks alone.
+
+> 1 C: "Virus: attached to a file · Worm: spreads by itself · Trojan: comes as a present"
+
+N028b · And sometimes you only open a bad web page, you click on nothing, and it is already on your machine. That is called drive-by downloading.
+
+> 1 C: "Drive-by download: visiting the page is enough"
+
 N029 · The second one breaks nothing. It only watches, and writes down every key that you press. Spyware.
 
 > 1 C: "Spyware: watches secretly · keylogger"
@@ -194,6 +203,10 @@ N041 · And if it still happens, one night, at two? Then a very short clock runs
 
 > 1 C: "Cyber incident: report to RBI on DAKSH within 6 hours of detection · notify CERT-In"
 
+N041c · For CERT-In the clock is also six hours. And it wants one more thing. The bank must keep the logs of its computers for a hundred and eighty days, and it must keep them in India.
+
+> 1 C: "CERT-In: report within 6 hours · logs kept 180 days, in India"
+
 N041a · Sometimes a question comes from the other side, from the bank that wants to start a new loan app. Which risks come with it? People who do not pay back, that is credit risk. A system that fails, or a hacker, that is operational risk.
 
 > 1 C: "New loan app: credit · operational and cyber · liquidity · market · strategic · fraud"
@@ -201,6 +214,10 @@ N041a · Sometimes a question comes from the other side, from the bank that want
 N041b · Too many loans at the same time, and no cash left, that is liquidity risk. And if nobody wants the app, it was the wrong road from the beginning. That is strategic risk.
 
 > 1 C: add "no cash → liquidity · wrong idea → strategic"
+
+N041d · And one more, if prices move against the bank, interest rates for example. That is market risk. In the past paper the answer was, all of these.
+
+> 1 C: "Credit, operational, liquidity, strategic, market: all of these"
 
 N042 · So much for the bank. And what about you, when you are the customer? No link from a stranger. No OTP and no PIN to anybody. And if your money goes, block the card and call nineteen thirty. The faster you call, the better the chance that the money can still be stopped.
 

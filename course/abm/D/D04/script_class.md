@@ -1,6 +1,7 @@
 # Lesson D04 — What a Bank Must Disclose, Accounting Standards and Listing Rules
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D2.3 disclosures, D2.4 accounting standards in banks. Facts with opened sources: `gemini_ABM_SCRIPT_D04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Subansiri Commercial Bank, Kakinada: Vasanthi, Debajit.
@@ -214,6 +215,10 @@ N064 · And the last one. Accounting Standard twenty-eight is about things that 
 
 > 1 C: "AS 28, impairment: mainly fixed assets · not loans and investments"
 
+N064a · Two more numbers from past papers, only to recognise them. Fifteen is about what the bank owes its own people, pension and gratuity. Twenty-two is about taxes on income.
+
+> 1 C: "AS 15 Employee Benefits · AS 22 Accounting for Taxes on Income"
+
 ## Two days, thirty minutes, forty-eight hours
 
 N067 · Teesta Bank is also listed on the stock exchange. So SEBI wants to hear from it too, and this is a matter of days and hours.
@@ -267,6 +272,18 @@ N070c · Who says what is big? For some events SEBI has already decided, they ar
 N070d · Old books give you twenty-one days for the governance report and for the list of complaints. Since the end of twenty twenty-four that is gone from the regulation, and SEBI fixes the day itself. For the list of shareholders, twenty-one days are still right.
 
 > 1 C: "21 days: shareholding pattern ✓ · governance report, complaints: SEBI fixes the date"
+
+N070g · Papers also ask for the numbers of these SEBI rules, so let us put a number on each door. Twenty-nine is the letter before the meeting. Thirty is big news. Thirty-three is the results. Forty-six is the bank's own website. And forty-seven is the newspaper.
+
+> 1 C: "SEBI Listing Regulations: 29 prior notice · 30 material events · 33 results · 46 website · 47 newspaper"
+
+N070h · You read, regulation thirty. What is it about?
+
+> 1 C: "Regulation 30 = ?" · H: 4 s
+
+N070j · Big news. And the results are thirty-three.
+
+> 1 C: "30 = material events · 33 = financial results"
 
 ## Kakinada, Subansiri Commercial Bank
 
