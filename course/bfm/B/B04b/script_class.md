@@ -151,6 +151,12 @@ N036 · Then comes the paper itself. The Board-approved ICAAP document goes to R
 N037 · It has eight sections, running from the executive summary to how the bank uses the ICAAP inside daily decisions. RBI expects it to drive real capital allocation, pricing and budgets, not sit unread in a file.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
 
+N037c · Let us walk through the eight once, like a story. A short summary. The background of the bank. Where it stands today and where it wants to go. How much capital that needs. What could go wrong. How the risks add up. Who has tested it. And how the bank really uses it.
+> 1 C: "ICAAP document: 1 Executive summary · 2 Background · 3 Current and projected positions · 4 Capital adequacy · 5 Key sensitivities and future scenarios · 6 Aggregation and diversification · 7 Testing and adoption · 8 Use of the ICAAP" [CA25, Chapter V D]
+
+N037d · The last one has a name of its own, the use test. If nobody opens the paper before giving a big loan, the bank has failed the use test.
+> 1 N: "Use test = is the ICAAP really used in daily decisions?"
+
 N037a · Check. Who bears the ultimate responsibility for a bank's ICAAP, and at what levels must it be prepared?
 > 1 N: "Check Who bears the ultimate" · H: 4 s
 
@@ -218,6 +224,9 @@ N056a · And the written summaries that go with the numbers? Under the Basel bas
 N056b · Four more tables describe the capital itself, DF eleven to DF fourteen. Remember one: DF thirteen, the main features of each capital instrument. It does not wait for the half-year. The day the bank issues, repays or changes an instrument, that table is updated.
 > 1 C: four tabs "DF-11 composition · DF-12 reconciliation · DF-13 features · DF-14 full terms" · 2 B: box DF-13 "update on issue / repay / change" [F30]
 
+N056c · The leverage ratio comes with it. Its tables, DF seventeen and DF eighteen, go out every half-year like the rest. But three numbers can't wait so long. Every quarter the bank shows its Tier One capital, its exposure, and the ratio itself.
+> 1 C: "Leverage ratio: DF-17, DF-18 half-yearly · every quarter: Tier 1 capital, exposure measure, ratio" [CA25, para 270(6)]
+
 N057 · Disclosure frequency, with exactly those three tables, was asked in December twenty twenty-six.
 > 1 C: past-exam tag "Dec 2026 · D-F 2, 3, 4 · quarterly"
 
@@ -255,6 +264,9 @@ N067 · Step one: which RBI stress-testing group is this bank in, using one bill
 
 N068 · One lakh eighty thousand crore divided by one hundred gives one thousand eight hundred billion rupees. Since that sits between five hundred and two thousand billion, it is in Group B.
 > 1 S: the calculator "180000 ÷ 100 = 1800" · 2 S: answer box "₹1,800 bn → Group B" [F26]
+
+N068a · Newer papers write big numbers in millions. One crore is ten million. So one lakh eighty thousand crore becomes eighteen lakh million. One zero more, not one less.
+> 1 B: "₹1 crore = 10 million · ₹1 billion = 100 crore = 1,000 million"
 
 N069 · Step two: find its capital ratio, and its headroom above eleven point five per cent, India's combined minimum with the capital conservation buffer that we'll unpack next class. Pause with your calculator or follow along.
 > 1 S: step card "2 · C-R-A-R? · room above 11.5%?" · H: 10 s

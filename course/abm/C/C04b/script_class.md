@@ -1,6 +1,7 @@
 # C04b · "Reading from the Back: Auditor's Report, Standards, and Tax Audit" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1, C2.2 (audit reports, accounting standards, legal position). Facts with opened sources: `gemini_ABM_SCRIPT_C04b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Noyyal Commercial Bank, Erode: Subramanian, Gayathri, Selvam; Bhavanisagar Spices Private Limited, Nandakumar.
@@ -291,6 +292,10 @@ N068 · Where did the cash really go? That is Accounting Standard three, the Cas
 N069 · Did last year's missed expense slip quietly into this year's profit? Accounting Standard five makes him show it separately, as a prior period item. It also covers a change in accounting policy.
 
 > 69 C: "AS 5 — Net Profit/Loss, Prior Period Items & Policy Changes"
+
+N069a · Three more, only by name, because they stand in the matching questions. Sixteen is about the interest on money that you borrowed for building something. Nineteen is about leases. And twenty is the profit for each share.
+
+> 1 C: "AS 16 Borrowing Costs · AS 19 Leases · AS 20 Earnings Per Share"
 
 N070 · What about the factory shed and the machines? Accounting Standard ten: Property, Plant and Equipment. Depreciation is in it too. It once had its own standard, number six, but that is now part of ten.
 

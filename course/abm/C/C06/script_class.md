@@ -1,6 +1,7 @@
 # ABM C06 (r2) — Cash Flow and Funds Flow Statements: Where Did the Cash Go?
 
 - Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C06_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, rewritten in plain words; r2: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.3 (cash flow and funds flow). Facts with opened sources: `gemini_ABM_SCRIPT_C06_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Arasalar Urban Cooperative Bank, Kumbakonam: Thenmozhi, Aravindan; Swamimalai Spinning Mills (Murugesan).
@@ -186,6 +187,28 @@ N042 · Vaishali is not finished. The cash was short, she says. But did Mr. Mohi
 N043 · The Funds Flow Statement answers this. It looks at net working capital, that is, current assets minus current liabilities. And it compares two lists.
 
 > 1 C: "DISTINCTION: Cash Flow = Cash & Cash Equivalents · Funds Flow = Net Working Capital (LT Sources vs. LT Uses)"
+
+N043a · Two lists of what? Not of the profit alone. You need two balance sheets, last year's and this year's, and also the profit and loss account. From one paper alone it can't be made.
+
+> 1 C: "Funds Flow needs: 2 balance sheets in a row + the P&L account · 'from the income statement only' ✗"
+
+
+
+N043b · And it comes in two pieces. One shows how the working capital changed. The other shows where the money came from and where it went.
+
+> 1 C: "1. Schedule of changes in working capital · 2. Sources and application of funds"
+
+
+
+N043c · A dealer pays his old bill, two lakh in cash. Does the working capital change?
+
+> 1 C: "Debtor pays ₹2 lakh cash → net working capital?" · H: 5 s
+
+
+
+N043d · No. Debtors go down by two, cash goes up by two. Both are current assets.
+
+> 1 C: "Current ↔ current: no change"
 
 N044 · The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation.
 

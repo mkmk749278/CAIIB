@@ -1,6 +1,7 @@
 # ABM C04 (r2) — Financial Statements, Accounting Concepts, Conventions, and Stock Valuation
 
 - Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C04_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 8.5 / 9 / 8.5, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 (financial statements, concepts, conventions, stock). Facts with opened sources: `gemini_ABM_SCRIPT_C04_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pranhita Commercial Bank, Karimnagar: Sudheer, Keerthi; Manair Agro Components (Madan).
@@ -253,6 +254,40 @@ N060 · Five rules so far. For the sixth, take a quick look at the total. After 
 N061 · That is the Dual Aspect Concept. Every transaction has two sides, a debit and an equal credit.
 
 > 1 C: "CONCEPT 6: Dual Aspect Concept — Assets = Liabilities + Capital (Every debit has an equal credit)"
+
+N061a · But which side gets the debit? Omkar never could remember it. Vaishali says, there are only three kinds of accounts, and each has its own small rule.
+
+> 1 C: "Three kinds: Personal · Real · Nominal"
+
+
+
+N061b · First, people. A dealer, a bank, a company. Who receives something is debited, and who gives something is credited.
+
+> 1 C: "Personal: debit the receiver · credit the giver"
+
+
+
+N061c · Then things. Cash, a machine, stock. What comes in is debited, and what goes out is credited.
+
+> 1 C: "Real: debit what comes in · credit what goes out"
+
+
+
+N061d · And then words like rent, salary, interest. You can't touch them. The costs and the losses are debited. What you earn is credited.
+
+> 1 C: "Nominal: debit expenses and losses · credit incomes and gains"
+
+
+
+N061e · Tejal pays fifty thousand rupees of rent in cash. Which account do you debit, and which do you credit?
+
+> 1 C: "Rent ₹50,000 paid in cash → debit ? · credit ?" · H: 7 s
+
+
+
+N061f · Debit rent, because it is an expense. Credit cash, because it goes out.
+
+> 1 C: "Debit Rent (nominal) · Credit Cash (real)"
 
 N062 · Next, two entries at the end of March. The factory's electricity bill for March is not yet paid. And some pumps went out on credit in March, with the money coming in April.
 

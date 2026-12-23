@@ -90,6 +90,9 @@ N021 · So regulators moved to risk-based rules: the more risk a bank takes, the
 N022 · Now the rule-writers. The committee sits at the BIS in Basel, Switzerland. Its aim is to strengthen banking supervision worldwide so the financial system stays stable. It began with ten countries and today has forty-five member institutions from twenty-eight jurisdictions.
 > 1 S: building "B-I-S · Basel" · 2 S: membership count "G10 → 45 institutions · 28 jurisdictions" [F5]
 
+N022a · The BIS itself is much older, from nineteen thirty. And India sits at the committee's table too. Our member is the Reserve Bank of India.
+> 1 N: "BIS: 1930 · India's member in the Basel Committee: RBI (since 2009)"
+
 N023 · Basel, Switzerland. Link the committee's name to the Swiss town once, and that mark is yours.
 > 1 S: map pin "Basel" pulses · 2 N: "B-I-S → Basel"
 
@@ -107,6 +110,9 @@ N027 · And in nineteen ninety-seven, the Core Principles for Effective Banking 
 
 N027a · One of those twenty-nine is worth a name, because it brings back our nineteen seventy-five story of who watches a foreign branch. Principle Thirteen: home and host relationships.
 > 1 S: under "29 principles" a tag "No. 13 · home–host" linked by a line to the 1975 Concordat [F33]
+
+N027b · Don't mix it up with number ten. Principle Ten is about the reports that a bank sends to its supervisor.
+> 1 N: "Principle 10: supervisory reporting · Principle 13: home–host"
 
 N028 · Check yourself on one detail: if a new Basel standard comes out today, does it bind your bank tomorrow?
 > 1 S: question card · H: 4 s
@@ -263,6 +269,9 @@ N077 · Operational risk has its own menu. Basic Indicator Approach, the simples
 
 N078 · Basel Two also pushed home and host supervisors to cooperate much more closely, with the home supervisor taking the lead, a detail that came up directly in the December twenty twenty-three paper.
 > 1 S: the home ⇄ host bridge from chapter 1, now thicker · 2 C: past-exam tag "Dec 2023" · 3 B: circle "Basel Two" [F23]
+
+N078a · Some answer keys on the internet say Basel Three here. The committee's own history says it about Basel Two. So stay with Basel Two.
+> 1 C: "Home–host cooperation 'even greater degree' → Basel II · key 'Basel III' ✗" [BIS, History of the Basel Committee]
 
 N079 · As for scope, it applies to a banking group on a consolidated basis, taking the bank and its financial group together so the same capital isn't counted twice, while also testing each bank stand-alone. Investments in insurance subsidiaries are, in principle, deducted from capital.
 > 1 S: a group tree "parent bank · finance subsidiaries" in one box "consolidated" · 2 S: one bank alone "stand-alone" · 3 B: strike the insurance branch "deducted" [F24]

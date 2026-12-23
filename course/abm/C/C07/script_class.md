@@ -1,6 +1,7 @@
 # C07 · "From the Past Year to the Next One: Projected Statements, Purpose of Analysis, and Rearranging for CMA" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C07_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.6 to C2.8 (projections, CMA). Facts with opened sources: `gemini_ABM_SCRIPT_C07_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Hagari Grameen Bank, Sindhanur: Basavaraj, Girija; Vijayanagara Agro Mills Private Limited, Mr. Lingaraj.
@@ -67,6 +68,28 @@ N013 · Keep this simple line with you: owners read for the ceiling, while banke
 N014 · That single shift in outlook explains everything Vaishali is about to do with Tejal's projection.
 
 > 1 C: "S: Back to the Kolhapur credit desk"
+
+N014a · One more trick to compare two papers. Sarang Pumps sells for twenty crore, another pump maker for two hundred. Who controls his costs better? The rupees don't tell you.
+
+> 1 S: two profit statements, very different sizes
+
+
+
+N014b · So write every line as a part of one hundred. In the profit statement the sales are one hundred. In the balance sheet the total is one hundred. Then a small company and a giant stand on the same step. This is a common-size statement.
+
+> 1 C: "Common-size: P&L → net sales = 100 % · balance sheet → total assets = 100 %"
+
+
+
+N014c · The small one pays two crore of wages on twenty crore of sales. The big one, twenty-four on two hundred. Who uses more of his sales for wages?
+
+> 1 C: "Wages 2 on 20 · 24 on 200 → who pays the larger share?" · H: 8 s
+
+
+
+N014d · The big one. Twelve per cent, against ten.
+
+> 1 B: "2 ÷ 20 = 10 % · 24 ÷ 200 = 12 %"
 
 ## Testing the Projection Guess by Guess
 
