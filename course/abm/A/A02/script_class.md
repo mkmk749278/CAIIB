@@ -218,6 +218,10 @@ N045 · In the first style — thirty to forty, forty to fifty, fifty to sixty �
 
 > 1 N: "Exclusive Method: upper limit repeats as next lower limit · upper limit is EXCLUDED from that row" [F7]
 
+N045a · So where does the very highest value go, if it sits exactly on the last upper limit? Nobody opens a new class for one value. We let the last class keep both its ends, and we write a small note under the table.
+
+> 1 N: "Highest value = last upper limit → the last class includes it (note under the table)"
+
 N046 · So under exclusive classes forty to fifty and fifty to sixty, where does a borrower aged exactly fifty go? Fifty is kicked out of forty to fifty and counted inside fifty to sixty.
 
 > 1 G: "Exclusive 40–50, 50–60 → value 50 goes into 50–60 ✓ (never 40–50)" [F7]

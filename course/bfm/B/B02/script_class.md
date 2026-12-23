@@ -546,6 +546,12 @@ N135c · So what does RBI look at before it steps in? Three things. The capital.
 N135d · For each of them there are three steps on a staircase, and the third is the worst. Take the net N-P-As. From six per cent the bank stands on step one. From nine, on step two. From twelve, on step three.
 > 1 S: staircase · 2 B: "Net NPA: 6 % → Threshold 1 · 9 % → 2 · 12 % → 3" [RBI/2021-22/118 Annex C]
 
+N135i · For capital, RBI measures how far the bank has fallen. The minimum with the buffer is eleven and a half per cent. Up to two and a half points below it is step one. Up to four points below is step two. More than four, step three.
+> 1 S: staircase · 2 B: "CRAR + buffer 11.5 %: up to 250 bps below → 1 · 250 to 400 → 2 · over 400 → 3" [RBI/2021-22/118 Annex C]
+
+N135j · So a bank at eight per cent is three and a half points short: step two. The leverage ratio works the same way, with half a point for each step. And the C-E-T one ratio has its own limits too. A fall in either one, total capital or C-E-T one, is enough.
+> 1 B: "11.5 − 8 = 3.5 points → Threshold 2" · 2 C: "Leverage: up to 50 bps below → 1 · 50 to 100 → 2 · over 100 → 3 · CET1: 162.5 / 312.5 bps · CRAR or CET1, either triggers" [Annex C]
+
 N135e · And what happens there? On the first step, no free hand with dividends, and the owners must bring capital. On the second, no new branches as the bank likes. On the third, limits on big spending also.
 > 1 C: "Step 1: dividend restricted, owners bring capital · Step 2: + branch expansion · Step 3: + capital expenditure" [Annex G]
 

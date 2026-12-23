@@ -37,6 +37,10 @@ N006 · Look at the four practical functions statistics performs for Alka that m
 
 > 1 N: "4-bullet card — Four Functions of Statistics (A1.2) | 1. Simplifies raw mass into one readable table | 2. Permits comparison across time or branches | 3. Tests relationships and forecasts trends | 4. Guides policy under uncertainty (Descriptive vs Inferential)"
 
+N006a · The word has two meanings, and exams use both. Statistics can mean the figures themselves, like the deposit statistics of a bank. And it can mean the method: collect, arrange, present, analyse, and then draw a conclusion. The method never speaks about one single person. It speaks about the group.
+
+> 1 C: "Statistics (plural) = the figures · Statistics (singular) = the method: collect → organise → present → analyse → interpret · always about a group"
+
 N007 · That fourth job splits statistics into two halves you will meet throughout Module A. When you organise and summarise the data already on your desk — through tables, charts, or averages — you are doing descriptive statistics. When you inspect fifty loan files out of five thousand and use them to judge the health of the whole branch book, you are doing inferential statistics.
 
 > 1 N: "Split card — Descriptive vs Inferential Statistics | Descriptive: summarises the data you have (tables, averages, charts) | Inferential: uses a sample to draw careful conclusions about the whole population"

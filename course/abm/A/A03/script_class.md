@@ -315,6 +315,13 @@ N061f · One hundred by twenty, so five accounts must move up. Then ten remain b
 
 > 1 B: "y = 5 · x = 10 · check: 50 + 200 + 300 + 200 = 750"
 
+N061p · There is one more missing number in old papers: a missing term in a series. Eleven, blank, blank, twenty-six. The gap between the numbers is always the same. Find the two in the middle.
+
+> 1 B: "11 · ? · ? · 26 (equal gaps)" · H: 8 s
+N061q · From eleven to twenty-six is fifteen, and there are three gaps. Fifteen divided by three is five. So sixteen and twenty-one. And the mean of such a series needs no adding: first plus last, divided by two. Eighteen point five.
+
+> 1 B: "(26 − 11) ÷ 3 = 5 → 11, 16, 21, 26 · mean = (11 + 26) ÷ 2 = 18.5"
+
 ## Corrected Mean After a Wrong Entry
 
 N062 · Half an hour later, Alka signs off an average of forty-two lakh across twenty-five business loans. Just before the report leaves the branch, Dheeraj catches a keying slip: one loan of thirty-five lakh was wrongly typed in as eighty-five lakh.
