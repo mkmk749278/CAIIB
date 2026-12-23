@@ -195,6 +195,14 @@ N038b · One boundary to guard: provisions on standard loans sit in Schedule fiv
 N038c · Gross NPA, net NPA, and PCR were asked in December twenty twenty-three, July twenty twenty-four, and December twenty twenty-six.
 > 1 C: badge "Gross / net NPA · PCR: Dec 2023 · Jul 2024 · Dec 2026"
 
+N038d · Papers also want net NPA as a percentage. Take care with the lower number. It is net advances: all the loans, minus the provisions held for bad loans.
+> 1 C: "Net NPA % = net NPA ÷ net advances × 100 · net advances = gross advances − NPA provisions"
+
+N038e · Say all the loans of this branch are eighty crore rupees, which is eight thousand lakh. The provisions are one hundred forty-two lakh. What is its net NPA ratio?
+> 1 C: "Net NPA 98 lakh · gross advances 8,000 lakh · provisions 142 lakh · % = ?" · H: 12 s
+
+N038f · Net advances are seven thousand eight hundred fifty-eight. Ninety-eight divided by that is one point two five percent.
+> 1 B: calculator "8,000 − 142 = 7,858 · 98 ÷ 7,858 × 100 = 1.25 %"
 
 N039 · Two for you now, answers aloud.
 > 1 C: card (Q1–Q2)
@@ -385,6 +393,8 @@ N073a · That is the lowest investment grade, meaning reasonably safe. From five
 N074 · Small firms, MSME loans below twenty-five crore, follow a simpler test: one year of clean payment from the first instalment.
 > 1 N: "MSME < ₹25 cr: specified period = 1 year from first payment · nothing overdue > 30 days (RSA 6(14), 6(16), 59)" [F23]
 
+N074a · And what is clean for a cash credit or an overdraft? It has no instalments. There, the balance must not stay above the limit, or the drawing power if that is lower, for more than thirty days in a row.
+> 1 C: "Cash credit / overdraft: never above the limit or drawing power for more than 30 days in a row" [RSA 6(14)]
 
 N075 · The watch does not stop at the upgrade. It runs on as the specified period, until twenty per cent is repaid.
 > 1 C: card "Specified period: from the plan's start until ≥ 20 % repaid (RSA 6(16))" [F25]
