@@ -126,13 +126,13 @@ N026b · How long? For as long as he needs to make and ship, the bank decides. B
 
 > 1 C: "Packing credit: bank fixes the period · no export documents in 360 days → not export credit from day one"
 
-N026c · A good old exporter gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in foreign currency such as dollars too, which is called PCFC, or Packing Credit in Foreign Currency.
+N026c · An established exporter with a good track record gets it even before the order has come. This is a running account, and the oldest loan is closed first. And he can take it in foreign currency such as dollars too, which is called PCFC, or Packing Credit in Foreign Currency.
 
 > 1 C: "Running account: no prior order or LC, good track record, first in first out · PCFC = Pre-shipment Credit in Foreign Currency"
 
 N026s · How big can the loan be? An exporter has an order for one hundred lakh, and that price includes ten lakh of sea freight and insurance. The bank keeps a margin of ten per cent. What is the packing credit?
 
-> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 12 s
+> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 15 s
 
 N026t · First take out the freight and the insurance, because they are not needed to make the goods. Ninety is left. Minus ten per cent of ninety, it is eighty-one lakh. And when the goods have gone, the export bill pays this loan back.
 
@@ -287,7 +287,7 @@ N057 · Out of the remaining eighty crore rupees with Indrayani Commercial Bank,
 
 N058 · Question one: Aarti wonders whether the Reserve Bank's sixty per cent Loan System rule applies to Indrayani Commercial Bank's share, since Indrayani's own limit is only one hundred crore rupees, below one hundred fifty crore rupees. Does the rule apply to Indrayani Bank's share, and why?
 
-> 1 N: "Case Q1: Indrayani share ₹100 cr, total banking system WC ₹300 cr → Does 60% rule apply?" · H: 10 s
+> 1 N: "Case Q1: Indrayani share ₹100 cr, total banking system WC ₹300 cr → Does 60% rule apply?" · H: 12 s
 
 N059 · Yes, it applies. The one hundred fifty crore rupee threshold is tested on the borrower's aggregate fund-based working capital limit from the entire banking system, which is three hundred crore rupees here, and under the Credit Risk Directions the sixty-forty split must be maintained at the individual bank level even in a consortium.
 

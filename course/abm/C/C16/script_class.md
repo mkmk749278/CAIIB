@@ -279,7 +279,7 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 N055a · There is one shortcut on NPV when a project pays the same amount every year, which is called an annuity, because then you do not need to multiply each year separately. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
 
-> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 12 s
+> 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 18 s
 
 N055b · The factors add up to two point four eight seven. So about two lakh forty-nine thousand rupees. If the first lakh comes today and not after a year, multiply once more by one point one.
 
@@ -411,7 +411,7 @@ N080 · Unit One is far safer: a lower break-even point is always better because
 
 ## Learner Sum 4 — Break-Even in Units, Rupees, Capacity Share, and Margin of Safety
 
-N081 · One last sum. Write down these four figures.
+N081 · One last sum. Write down these five figures.
 
 > 81 N: "Learner Sum 4 · FC ₹12L | SP ₹250 | VC ₹150 | Capacity 20,000 units | Projected Sales 16,000 units (₹40L)"
 

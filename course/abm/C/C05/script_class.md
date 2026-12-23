@@ -349,7 +349,7 @@ N083 · Now subtract depreciation of eighty lakh rupees, which brings us to two 
 
 > 83 N: "EBITDA ₹350L − Depreciation ₹80L = EBIT ₹270L"
 
-N083a · Before we give that figure a name, stop at the eighty lakh. How did the accountant find it? There are two ways to write a machine off. In the straight line, it loses the same amount every year. In the written down value, it loses a percentage of what is left.
+N083a · Hold on at that eighty lakh. How did the accountant find it? There are two ways to write a machine off. In the straight line, it loses the same amount every year. In the written down value, it loses a percentage of what is left.
 
 > 1 C: "Straight line: same rupees every year · Written down value (WDV): same % of what is left"
 
@@ -423,11 +423,11 @@ N097 · Here is your second and final practice sum, with the full six-line profi
 
 > 97 N: "Learner Sum 2 · P&L Table: Sales ₹1,000L | COGS ₹650L | OpEx ₹140L | Dep ₹50L | Int ₹40L | Tax ₹30L | One-off Land Sale Gain ₹60L"
 
-N098 · Start with the top three operating lines: net sales are one thousand lakh rupees, cost of goods sold is six hundred fifty lakh, and operating expenses are one hundred forty lakh.
+N098 · Start with the top three operating lines: net sales are one thousand lakh rupees, and operating expenses are one hundred forty lakh. Between them comes the cost of goods sold.
 
-> 98 N: "Core lines: Sales ₹1,000L · COGS ₹650L · OpEx ₹140L"
+> 98 N: "Core lines: Sales ₹1,000L · COGS ? · OpEx ₹140L"
 
-N098a · Notice how an exam paper might make you build that same cost of goods sold from stock figures instead of handing it to you. What was there in the morning, plus what you bought, minus what is still there at night.
+N098a · Here the paper does not hand it to you. It gives you the stock figures, and you build it. What was there in the morning, plus what you bought, minus what is still there at night.
 
 > 1 C: "Cost of goods sold = opening stock + purchases + direct costs − closing stock"
 
@@ -439,7 +439,7 @@ N098b · Opening stock ninety, purchases five hundred, factory wages one hundred
 
 
 
-N098c · Six hundred fifty lakh. And there is the number from the board again.
+N098c · Six hundred fifty lakh. Now all three lines are ready.
 
 > 1 B: "650"
 
@@ -523,7 +523,7 @@ N116 · Reported current liabilities are two hundred twenty lakh, leaving out fi
 
 N117 · Question two: what is Simhapuri's banker-adjusted Net Working Capital?
 
-> 117 N: "Case Q2: Banker-adjusted NWC? · H: 10 s"
+> 117 N: "Case Q2: Banker-adjusted NWC? · H: 14 s"
 
 N118 · Removing sixty lakh of stale debtors brings adjusted current assets down to four hundred lakh rupees.
 
@@ -563,7 +563,7 @@ N126 · Separately, under Other Income sits a one-time profit of seventy lakh ru
 
 N127 · Question four: what is Simhapuri's true Core EBITDA for assessing repayment capacity?
 
-> 127 N: "Case Q4: True Core EBITDA? · H: 10 s"
+> 127 N: "Case Q4: True Core EBITDA? · H: 14 s"
 
 N128 · One thousand eight hundred minus one thousand two hundred sixty gives gross profit of five hundred forty lakh, and minus two hundred twenty leaves Core EBITDA of three hundred twenty lakh rupees.
 
@@ -579,7 +579,7 @@ N130 · Fifth, starting from that Core EBITDA, the board lists three final charg
 
 N131 · Question five: what are Simhapuri's Core Cash Accruals available for debt servicing?
 
-> 131 N: "Case Q5: Core Cash Accruals? · H: 10 s"
+> 131 N: "Case Q5: Core Cash Accruals? · H: 14 s"
 
 N132 · Subtracting those three charges removes one hundred fifty lakh from Core EBITDA, leaving Core PAT of one hundred seventy lakh rupees.
 

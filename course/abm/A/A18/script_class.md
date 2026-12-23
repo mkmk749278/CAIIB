@@ -114,7 +114,7 @@ N025 · That number is Pearson correlation, also called the product-moment corre
 
 > 1 C: label "Pearson correlation coefficient = r"
 
-N026 · Before we calculate r, four rules about r, because questions are built on them.
+N026 · First, four rules about r, because questions are built on them.
 
 > 1 C: 4 properties of r "1. −1 ≤ r ≤ +1 · 2. Unitless & scale-invariant · 3. Symmetric (r_xy = r_yx) · 4. Does not prove causation"
 
@@ -166,9 +166,9 @@ N038 · Plus zero point nine eight eight eight. Dheeraj tells Alka, Lucknow's fi
 
 > 1 C: result "Lucknow 5 months: r = +0.9888 (very strong positive linear correlation)"
 
-N039 · Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. The five pairs stand on the board: training hours rise from one to five while complaints drop from ten down to one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
+N039 · Your turn on the board. Five nearby branches track monthly staff training hours as X against monthly customer complaints as Y. Training hours are one, two, three, four and five. Complaints, in the same order, are ten, nine, six, four and one. Work out Pearson r using the deviation method. Because this takes more than three calculator steps, pause the video if you want extra time.
 
-> 1 C: learner sum on board "X (Training hrs): 1, 2, 3, 4, 5 · Y (Complaints): 10, 9, 6, 4, 1 · Find Pearson r" · H: 15 s
+> 1 C: learner sum on board "X (Training hrs): 1, 2, 3, 4, 5 · Y (Complaints): 10, 9, 6, 4, 1 · Find Pearson r" · H: 25 s
 
 N040 · Let us walk through it step by step. The mean of X is fifteen divided by five, which is three. The mean of Y is thirty divided by five, which is six.
 
@@ -294,9 +294,9 @@ N064 · Now add the tie adjustment for that one tied pair: zero point five. Two 
 
 > 1 N: "2.5 + 0.5 = 3 · 6 × 3 = 18 · 18 ÷ 120 = 0.15 · ρ = 1 − 0.15 = +0.85"
 
-N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. Both rank columns stand on the board — column X has the tie at two point five, and column Y has all five distinct ranks. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
+N065 · Your turn on the board. Five loan officers are ranked on audit quality and recovery speed, with one tied pair in the first column so m equals two. In column X the ranks are one, two point five, two point five, four and five. In column Y, in the same order, they are one, four, two, five and three. Compute Spearman rho with the tie adjustment. Pause the video if you need a few extra moments.
 
-> 1 C: learner sum on board "n = 5 · R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 4, 2, 5, 3 · Find Spearman ρ (with tie)" · H: 15 s
+> 1 C: learner sum on board "n = 5 · R_x: 1, 2.5, 2.5, 4, 5 · R_y: 1, 4, 2, 5, 3 · Find Spearman ρ (with tie)" · H: 25 s
 
 N066 · Let us check each line on the board. Subtracting rank of Y from rank of X gives five differences running from minus one point five up to plus two. Squaring each difference and adding them gives a sum of d squared equal to seven point five.
 
@@ -434,7 +434,7 @@ N092 · Many pick an answer like extra-strong positive correlation when they see
 
 > 1 C: trap note "|r| > 1 is always an error, never 'extra-strong'"
 
-N093 · Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, X is turnaround time in hours and Y is customer satisfaction score, with all six column totals — n equal to five through sum of X times Y equal to one hundred thirty-four — shown on the card. Compute Pearson r from these totals. Pause the video if you need a few extra moments.
+N093 · Question three stands on the board. Across five quarters of Wainganga Bank's gold-loan desk, X is turnaround time in hours and Y is customer satisfaction score. The six totals are n equal to five, sum of X equal to fifteen, sum of Y equal to fifty, sum of X squared equal to fifty-five, sum of Y squared equal to five hundred forty, and sum of X times Y equal to one hundred thirty-four. Compute Pearson r from these totals. Pause the video if you need a few extra moments.
 
 > 1 C: Q3 on board "n = 5 · ΣX = 15 · ΣY = 50 · ΣX² = 55 · ΣY² = 540 · ΣXY = 134 → Find Pearson r" · H: 15 s
 
@@ -456,7 +456,7 @@ N097 · Watch out for dropping the minus sign on the numerator and reporting plu
 
 N098 · Question four. In Wainganga Bank's credit-monitoring review, the correlation between weekly borrower visits and overdue non-performing asset percentage is minus zero point nine zero. Kiran makes two claims: first, that ninety per cent of the variation in overdue percentage is explained by borrower visits; second, that sending officers on more visits automatically causes overdues to drop. What is wrong with each claim, and what is the true explained percentage?
 
-> 1 C: Q4 "r = −0.90 (visits vs NPA %) · Claim 1: '90% explained' · Claim 2: 'Visits cause lower NPA' → Correct both" · H: 7 s
+> 1 C: Q4 "r = −0.90 (visits vs NPA %) · Claim 1: '90% explained' · Claim 2: 'Visits cause lower NPA' → Correct both" · H: 10 s
 
 N099 · Both claims slip. First, explained variation is r squared, not r: minus zero point nine zero squared is zero point eight one, so eighty-one per cent of the variation is linearly explained, leaving nineteen per cent unexplained. Second, strong correlation never proves causation by itself — a third factor like stronger local crop prices or tighter initial loan screening could drive both higher visits and lower overdues.
 
@@ -488,9 +488,9 @@ N105 · Five clean answers at Amravati — Rohini signs off the quarterly note, 
 
 ## Closing
 
-N106 · Before we wrap up, try a quick recall without looking back. Name the four main tools we used today to judge how two columns move together.
+N106 · To close, try a quick recall without looking back. Name the four main tools we used today to judge how two columns move together.
 
-> 1 C: blank 4-slot recall card · H: 8 s
+> 1 C: blank 4-slot recall card · H: 12 s
 
 N107 · First is the scatter diagram: plot the dots first to spot direction, strength, curves, and outliers. Second is Pearson correlation r — built from deviations or raw totals or covariance over the two standard deviations — always between minus one and plus one. Third is Spearman rank correlation rho using rank differences and adding m cubed minus m over twelve whenever ranks tie. Fourth is the coefficient of determination r squared for the share of variation explained, paired with standard error on n minus two under the root and probable error on zero point six seven four five over root n.
 

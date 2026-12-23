@@ -285,7 +285,7 @@ N063a · So there are four kinds, and a question may ask you to sort them. The l
 
 N063b · Try it. The bank has joined a code on fair treatment of small borrowers, and no law forced it to. Which kind?
 
-> 1 C: "A code joined freely → which kind?" · H: 4 s
+> 1 C: "A code joined freely → which kind?" · H: 6 s
 
 N063c · Voluntary. But once you have signed, you must keep it.
 

@@ -136,7 +136,7 @@ N021 · An ordinary billing quarrel with a government engineer is neither fraud 
 
 > 1 C: "S: Vaishali signing the payment voucher; Milind accepting the reality"
 
-N022 · Quick check before we move on. Suppose a builder's Performance Guarantee is invoked within its validity, and the builder shows Omkar photos proving the bridge is finished. There is no court stay. Should Bhima Bank pay the beneficiary or hold payment until the engineer visits?
+N022 · Try one quick check on that rule. Suppose a builder's Performance Guarantee is invoked within its validity, and the builder shows Omkar photos proving the bridge is finished. There is no court stay. Should Bhima Bank pay the beneficiary or hold payment until the engineer visits?
 
 > 1 C: "C: Desk Check — Valid invocation, photos shown, no court order → Pay or Hold?" · H: 6 s
 
@@ -277,11 +277,19 @@ N046s · There are eleven terms in all. Four are only for ships: FAS, FOB, CFR a
 
 > 1 C: "11 terms · ships only: FAS FOB CFR CIF · any transport: EXW FCA CPT CIP DAP DPU DDP · least for the seller: EXW · most: DDP"
 
-N046t · In between come five that people mix up. FCA, the seller gives the goods to the buyer's carrier. CPT, he also pays the freight. CIP, he pays the freight and the insurance. DAP, the goods arrive and the buyer unloads them. DPU, the seller unloads them too, and it is the only term where he must.
+N046t · In between come five that people mix up. Take them as a ladder. On each step the seller does a little more. FCA: he gives the goods to the buyer's carrier, and his work is over. Next step, CPT. He also pays the freight. Next, CIP. He pays the freight and the insurance. Now the D steps. DAP: he brings the goods all the way, and the buyer unloads them. And DPU: he unloads them too. It is the only term where the seller must unload.
 
 > 1 C: "FCA Free Carrier · CPT Carriage Paid To · CIP Carriage and Insurance Paid To · DAP Delivered at Place (buyer unloads) · DPU Delivered at Place Unloaded (seller unloads; was DAT)"
 
-N046c · Before we leave foreign LCs, here is one quick check on a common LC phrase, with or without recourse. The seller's bank buys his papers without recourse, and then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
+N046u · A machine goes by truck and train. The seller pays the freight and the insurance. Which code is it?
+
+> 1 C: "By truck and train · seller pays freight + insurance → which code?" · H: 6 s
+
+N046v · CIP. CIF would be the same idea, but only for a ship.
+
+> 1 C: "→ CIP · by ship: CIF"
+
+N046c · On that same foreign LC, check one common phrase you will see in exams, with or without recourse. The seller's bank buys his papers without recourse, and then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
 
 > 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 8 s
 
@@ -289,7 +297,7 @@ N046d · No. Without recourse means nobody comes back to him. The loss stays wit
 
 > 1 C: "Without recourse: the buying bank bears it · with recourse: the seller returns the money"
 
-N046e · Before we return to Jamshedpur, note one other way to pay for that Korean steel instead of an LC: buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
+N046e · One other way to pay for that Korean steel instead of an LC is buyer's credit. A bank abroad lends to Sarang Pumps, and the mill in Korea gets its money at once. For steel and other raw material, up to one year or the operating cycle, whichever is shorter. For a machine, up to three years.
 
 > 1 C: "Buyer's credit = loan from abroad to the importer · non-capital goods: 1 year or operating cycle, whichever is less · capital goods: 3 years"
 
@@ -461,7 +469,7 @@ N084 · Keep this third memory line with you: the day a promise devolves, off-ba
 
 > 1 C: "C: Memory hook 3 — 'The day a promise devolves, off-balance-sheet turns into a live loan.'"
 
-N085 · Before we leave Kolhapur, one brief word on a close cousin of the LC: co-acceptance of bills, where a buyer's bank puts its own signature on a trade bill promising to pay the seller if the buyer defaults on the due date.
+N085 · Right beside the LC sits one close cousin called co acceptance of bills, where a buyer's bank puts its own signature on a trade bill promising to pay the seller if the buyer defaults on the due date.
 
 > 1 C: "C: Co-Acceptance Safeguards (RBI NFB Directions 2025) — Genuine trade bills only · Goods received in stock · Never co-accept bills drawn by another RE or already funded by any RE"
 
@@ -495,7 +503,7 @@ N092 · Twelve LCs a year — three hundred sixty divided by thirty equals twelv
 
 > 1 C: "B: Q1 Answer — 360 ÷ 30 = 12 LCs/year (1 LC every month)"
 
-N092a · Before question two, a short stop. Where does Karthikeyan's order size come from? There is a formula for the Economic Order Quantity: two, times yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then the square root.
+N092a · Hold question two for one minute to see how a mill works out that Economic Order Quantity in the first place. There is a formula for the Economic Order Quantity: two, times yearly demand, times the cost of one order, divided by the cost of keeping one unit for a year. Then the square root.
 
 
 > 1 C: "EOQ = √(2 × yearly demand × cost per order ÷ yearly holding cost per unit)"

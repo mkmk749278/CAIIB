@@ -165,7 +165,7 @@ N030f · Alongside these big borrower ceilings, one everyday cap appears on ever
 
 > 1 C: "LTV = loan ÷ value · Home loan ≤ ₹30 lakh: 90 % · ₹30–75 lakh: 80 % · above ₹75 lakh: 75 %"
 
-N030g · For a gold loan it goes by the loan too. Up to two and a half lakh, eighty-five per cent. Up to five lakh, eighty. Above five lakh, seventy-five.
+N030g · For a gold loan, the ceiling also changes with the loan amount. Up to two and a half lakh, eighty-five per cent. Up to five lakh, eighty. Above five lakh, seventy-five.
 
 > 1 C: "Gold loan (consumption): ≤ ₹2.5 lakh 85 % · ≤ ₹5 lakh 80 % · above ₹5 lakh 75 %"
 
@@ -243,7 +243,7 @@ N042d · Until June twenty twenty-six the numbers were ten lakh on paper shares,
 
 
 
-N042e · And stockbrokers? If the bank gives a guarantee for a broker, half of it must be covered, and of the whole guarantee twenty-five per cent must lie there in cash.
+N042e · And stockbrokers? If the bank gives a guarantee for a stockbroker, half of it must be covered by collateral, and twenty five per cent of the whole guarantee must be kept in cash.
 
 > 1 C: "Guarantee for a stockbroker: 50 % collateral, of which 25 % (of the guarantee) in cash"
 

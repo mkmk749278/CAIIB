@@ -198,7 +198,7 @@ N045 · Quick check on those three pioneers first. Which theorist used factor an
 N046 · Raymond Cattell. Allport gave the three layers; Eysenck gave the three PEN dimensions; Cattell gave the sixteen factors.
 > 1 N: "Cattell (16PF) ✓" [F6]
 
-N046a · Where do such traits come from? The trait people say, a good part we bring with us from birth. Albert Bandura says something else. We look at others, we see what brings them praise, and we copy it. That is social learning.
+N046a · Pause on the trait ladder for one quick contrast on where traits come from: trait theorists say much of it is inborn, while Albert Bandura says something else. We look at others, we see what brings them praise, and we copy it. That is social learning.
 
 > 1 C: "Trait theory: heredity counts a lot · Social learning (Bandura): we learn by watching others"
 
@@ -214,7 +214,7 @@ N046c · Social learning. She watched him, and she copied.
 
 > 1 C: "→ social learning"
 
-N047 · Now meet the model modern workplace research uses most: the Big Five, or Five-Factor Model, shaped by Paul Costa and Robert McCrae. Remember it by one word: OCEAN. Let us put a real person beside each of the five letters.
+N047 · Now for the fourth and most widely used model on the trait ladder: the Big Five, or Five Factor Model, shaped by Paul Costa and Robert McCrae. Remember it by one word: OCEAN. Let us put a real person beside each of the five letters.
 > 1 M: OCEAN 5-trait wave appears: "O · C · E · A · N" [F8]
 
 N048 · O is Openness to experience — curious, imaginative, hungry for new methods. That is Neha, always testing a fresh digital layout.
@@ -248,7 +248,7 @@ N057 · MBTI asks four either-or questions. Extraversion or Introversion. Sensin
 > 1 N: "4 pairs (E/I · S/N · T/F · J/P) → 2×2×2×2 = 16 types" [F9]
 
 N058 · Quick check. Which tool sorts people into sixteen discrete types using four either-or pairs, and which one measures sixteen continuous factors through factor analysis?
-> 1 N: "Check: 16 discrete types (4 pairs) vs 16 continuous factors → name both" · H: 5 s
+> 1 N: "Check: 16 discrete types (4 pairs) vs 16 continuous factors → name both" · H: 8 s
 
 N059 · MBTI gives sixteen discrete types from four pairs; Cattell's sixteen P-F gives sixteen continuous factors from factor analysis. Never mix up those two sixteens.
 > 1 N: "MBTI (16 types) vs Cattell 16PF (16 factors) ✓" [F6] [F9]

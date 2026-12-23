@@ -85,7 +85,7 @@ N017a · Because bank credit moves with the wider economy, a lending officer als
 
 > 1 C: "GDP trend up → demand for credit up · trend down → banks careful"
 
-N017b · And two words from the Government's budget. Fiscal deficit: all it spends, minus all it receives without borrowing. That gap it must borrow. Revenue deficit is smaller: only the everyday spending, like salaries and interest, above the everyday income.
+N017b · A lending officer also watches two numbers from the Government's budget. Fiscal deficit: all it spends, minus all it receives without borrowing. That gap it must borrow. Revenue deficit is smaller: only the everyday spending, like salaries and interest, above the everyday income.
 
 > 1 C: "Fiscal deficit = total expenditure − receipts without borrowings · Revenue deficit = revenue expenditure − revenue receipts"
 
@@ -133,7 +133,7 @@ N027 · It arises from both internal factors inside the bank and external factor
 
 > 1 S: Both Internal (weak appraisal/structuring) + External (economy/weather/policy)
 
-N027a · And there is a loss that no rating can see before. A flood takes the whole factory in one night, or a court orders a penalty that is larger than the company. Everything the borrower owns is gone. Past papers call this annihilation risk.
+N027a · And there is a loss that no rating can see coming. A flood takes the whole factory in one night, or a court orders a penalty that is larger than the company. Everything the borrower owns is gone. Past papers call this annihilation risk.
 
 > 1 C: "Annihilation risk: one event wipes out the borrower's whole net worth · no rating model catches it"
 
@@ -377,7 +377,7 @@ N083 · Two quick checks on the Cs of credit and independent appraisal before we
 
 N084 · First: when Faizan verifies Mister Mohite's clean supplier track record and willingness to pay, while Omkar checks Sarang Pumps' own equity stake in the workshop, which two Cs are they testing?
 
-> 1 S: Q1: Supplier integrity + borrower's own equity — which two Cs? · H: 5 s
+> 1 S: Q1: Supplier integrity + borrower's own equity — which two Cs? · H: 7 s
 
 N085 · Character for integrity and willingness to pay, and Capital for the borrower's own equity stake.
 
@@ -419,7 +419,7 @@ N093 · Five questions on this case — take your time on each one.
 
 N094 · Question one: Damodar offers eighty lakh rupees of urban land for a forty lakh rupee advance, yet Chaitali recommends declining the proposal; which combination of cardinal principles best justifies her refusal?
 
-> 1 S: Case Q1: Declining Damodar despite 2x land cover — which principles? · H: 6 s
+> 1 S: Case Q1: Declining Damodar despite 2x land cover — which principles? · H: 8 s
 
 N095 · Purpose and Safety — the funds are sought for speculative hoarding rather than a productive activity, and there is no dependable operating cash flow; many pick Security, but high collateral never cures a speculative purpose or missing repayment capacity.
 
@@ -443,7 +443,7 @@ N099 · Diversification, or spread of risk — refusing to let a single sector d
 
 N100 · Question four: when Chaitali reviews Santosh's clean repayment history, his steady supermarket cash inflows, and his twelve lakh rupees of personal equity in the cold storage, which classic trio of credit appraisal is she completing?
 
-> 1 S: Case Q4: Repayment history + cash inflows + personal equity — which trio? · H: 5 s
+> 1 S: Case Q4: Repayment history + cash inflows + personal equity — which trio? · H: 7 s
 
 N101 · The classic Three Cs of Credit: Character, Capacity, and Capital.
 

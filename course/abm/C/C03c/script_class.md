@@ -98,7 +98,7 @@ N018 · And fourth, if you want the price for a whole year, and not only for tom
 
 N019 · Now close your eyes and say the four. The milk, the milk he can't sell, the bicycle, the long promise.
 
-> 1 C: "Four parts of MCLR = ?" · H: 6 s
+> 1 C: "Four parts of MCLR = ?" · H: 10 s
 
 N020 · Funds, negative carry on CRR, operating costs, tenor premium.
 
