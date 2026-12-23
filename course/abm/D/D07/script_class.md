@@ -1,6 +1,6 @@
 # D07 · "Ten Deals, Nine Unchecked Months: Compliance Risk, Inherent Risk, and Control Risk" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: D4.1 compliance issues, D4.2 compliance risk, D4.3 inherent risk, control risk and scoring. Facts with opened sources: `gemini_ABM_SCRIPT_D07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Netravati Commercial Bank, Mangaluru: Soumya, Madhumita.
@@ -14,7 +14,7 @@ N001 · Tenzin is in a very good mood. On his table lies the file of a forex des
 
 > 1 C: "The file of the forex desk · 'Low risk'"
 
-N002 · But before he may show it, one question from last time. You had two checks. One stops the wrong voucher before it is posted. The other finds a wrong entry in the evening. Which one is preventive, and which one is detective?
+N002 · But before he shows it, one question from last time. You had two checks. One stops the wrong voucher before it is posted. The other finds a wrong entry in the evening. Which one is preventive, and which one is detective?
 
 > 1 C: "Before posting? · After posting?" · H: 6 s
 
@@ -56,7 +56,7 @@ N016 · The rules are not only the laws and RBI's circulars. An association that
 
 > 1 C: "Laws, regulations, rules, codes of conduct, and standards of self-regulatory organisations"
 
-N020 · And how does such a trouble begin? Never with a big bang. A return goes out late. A KYC paper is missing. A customer signs something that nobody explained to her. An old audit point sleeps in a drawer.
+N020 · And how does such trouble begin? Never with a big bang. A return goes out late. A KYC paper is missing. A customer signs something that nobody explained to her. An old audit point sleeps in a drawer.
 
 > 1 C: "Late return · missing KYC · unclear sale · old audit point"
 

@@ -1,0 +1,150 @@
+<title>D07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Three ways to get hurt + Two risks with big names + The road and the brakes + You cannot take the middle + Two small multiplications + Mangaluru, Netravati Commercial Bank + Without the notebook (N001–N098)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N098", "text": "Tenzin is in a very good mood. On his table lies the file of a forex desk, and he has already written two words on the cover. Low risk. But before he shows it, one question from last time. You had two checks. One stops the wrong voucher before it is posted. The other finds a wrong entry in the evening. Which one is preventive, and which one is detective? Before is preventive. After is detective. And the forex desk of our main branch has a problem with the second one. Tenzin explains his two words. This desk does only ten small deals a month, he says. What can go wrong there? Zubin opens the file at the last page. The suspense account of this desk, where unclear entries wait, has not been matched by anybody for nine months. So what do you write on the cover? You will find the answer yourself in a few minutes. First Tenzin must know what kind of risk we are talking about. A bank breaks a rule. What can happen to it? Tenzin says at once, RBI will fine us. Yes. That is the first way to get hurt. The second way costs real money. The bank must pay back customers, or it loses a court case. The third costs no money today. People read about it in the newspaper, and they take their deposits to another bank. Now you have RBI's definition of compliance risk, almost word by word. Sanctions, a big financial loss, or a loss of reputation, the good name of the bank, because the bank did not follow the rules. The rules are not only the laws and RBI's circulars. An association that sets rules for its own members counts too. In forex, that is FEDAI. And how does such trouble begin? Never with a big bang. A return goes out late. A KYC paper is missing. A customer signs something that nobody explained to her. An old audit point sleeps in a drawer. So Sunanda does not wait for the bang. At least once a year she goes through the whole bank and asks where it could happen. And a short report on it may go to the Managing Director every month. The people at the desk can also look at themselves. They sit together and ask, what can go wrong in our own work, and do our checks still hold? This is called Risk and Control Self-Assessment, RCSA. Tenzin wants to say it back. Compliance risk is the risk that RBI fines us. What did he forget? The financial loss, and the good name. Two neighbours have come up in past exams, so meet them quickly. If the owners of a bank choose the wrong road, for example, they open two hundred branches where nobody needs them, that is strategic risk. And if a fraud eats the whole capital, or a ban closes the bank, the exam calls it annihilation risk. You will not find this word in RBI's rules, only in question papers. Back to Tenzin's file. Zubin asks him, do you drive in the hills? Then you know two questions that have nothing to do with each other. How dangerous is the road? And how good are my brakes? The road is the business itself. Large forex deals with foreign banks are a mountain road. Ten small deals a month are a village lane. This is inherent risk, the danger that is there before anybody checks anything. The brakes are the checks. If nobody matches the suspense account for nine months, there are no brakes. This is control risk. You met both on the way with Zubin. And after all the checks a little danger always stays, because people make mistakes. That is residual risk. It never becomes zero. Tenzin writes in his notebook: inherent risk is what is left after our checks. Is the sentence right? No. He has mixed up the two ends. Inherent is before the checks, residual is after them. Now judge the forex desk. The road is a village lane. And there are no brakes. High risk. Not low, and also not medium, as many people think. Without brakes you can have an accident in a village lane too. RBI puts this into a square with nine boxes, with the letters A to I. The three rows are the road, with the mountain on top and the village lane at the bottom. The three columns are the brakes, good, medium and bad. So the village lane without brakes sits in the last corner, box I. Now the first corner, box A. A digital loan desk gives out a thousand loans a day, and its checks are excellent. A mountain road with very good brakes. Is this only medium? No, it is high risk. Good brakes do not make the mountain flat. And when the brakes get worse on this road, you move along the top row. Box B is very high risk, and box C, without brakes, is extremely high. There Zubin checks every transaction. Only if both are low is the risk low, that is box G. And beside the box Zubin always writes one more word, better, worse, or the same. If a box is already very high, and it says worse, he does not wait for his next turn. He goes there at once. Many banks also want a number. RBI does not give a formula for it, but past exams have asked one that many banks use. You only multiply, twice. First, the road. How likely is a threat, and how open are we to it? Threat times vulnerability is the inherent risk. Then the brakes. Inherent risk times control risk is the residual risk. Tenzin tries it with the locker room. He gives the threat a four, and the vulnerability a three. For the brakes he takes a number between zero and one, and small is good. He takes zero point four. Four times three is twelve. Twelve times zero point four is four point eight. That is what remains. Now you. Threat three, vulnerability five, and the control risk is again zero point four. What is the residual risk? Three times five is fifteen. Fifteen times zero point four is six. And is six good or bad? For this the same model has a scale from one to ten. Read it like a fever thermometer, not like marks at school. A high number is bad. There are four steps on the thermometer. Up to three, the desk is well controlled. Up to five, it meets the requirement. Up to seven, it needs improvement. And above seven, it needs significant improvement. So Tenzin's locker room, with four point eight, just meets the requirement. And yours, with six? Yours needs improvement. One branch gets a two. Tenzin wants to send them a sad letter, only two out of ten. Should he? He should send flowers. On this thermometer two means well controlled. Now to Mangaluru, to Netravati Commercial Bank. Madhumita, the auditor, and Soumya, from operations, have two desks to judge. The first desk opens accounts for online shops, hundreds in a day. Every file is checked by a second person and by the system. The second desk looks after old lockers. Little happens there. But for two years nobody has checked the spare keys. Question one: Soumya says, desk one is dangerous but well checked, desk two is safe but badly checked. So both are medium. What do you tell her? Both are high. Desk one is box A, and desk two is box I. Nobody takes the middle. Question two: for the lockers Madhumita writes threat five, vulnerability three, and control risk zero point five. What is the residual risk? Fifteen, times one half. Seven point five. Question three: where on the thermometer is that? Above seven. It needs significant improvement. Question four: next month one person of the checking team at desk one leaves. The brakes are now only medium, and it is getting worse. Into which box does the desk move, and when does Madhumita go there? Box B, very high risk. And because it is getting worse, she goes at once. Question five: the compliance head did her risk assessment twenty months ago. The branches have not changed, she says. Is that fine? No. Once a year is the least. Without your notebook now. In what three ways can a broken rule hurt the bank? And which risk comes before the checks, and which after? Sanctions, a financial loss, and the good name. Inherent before, residual after. Tomorrow, take one job from your own desk. Write down two things, how dangerous the road is, and how good the brakes are. And then think one step further. You say that your brakes are good. Who tests them? In the evening Tenzin takes the file with the two words on the cover. He crosses out low and writes high. Then he goes home, a little slower than usual."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
