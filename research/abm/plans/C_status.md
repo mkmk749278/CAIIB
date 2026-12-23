@@ -45,3 +45,9 @@ India Code refused the container; texts read elsewhere:
 - **RBI 13 Sep 2023** (Id 12535): 30 days, ₹5,000 a day, 60 days when papers are lost. **Transfer and Distribution of Credit Risk Directions 2025 para 122**: loss guarantee up to 5 % of loans outstanding; para 105: KFS.
 - **CRILC ₹5 crore**: Resolution of Stressed Assets Directions 2025 (Id 13145) paras 17, 18.
 - Still from knowledge: NBFC ₹20 lakh line (S.O. of Feb 2021); Stamp Act s. 35 proviso (a) (no penalty route for a promissory note).
+
+## Law checks for C09, C21, C22, C26 (23 Dec 2026)
+- C09: Companies Act s. 2(76), s. 188 (provisos, (3), (5)) and Rule 15 read on ca2013.com: all match.
+- C21: 13145 paras 16–18 (CRILC), 13641 para 22 (RFA ₹3 crore, 7 days), Id 85 (Loan Review Mechanism).
+- C22: PCE 12889 (50 % of issue, 20 % of Tier 1, BBB−, two ECAIs, never a guarantee, 30 + 90 days); 13153 (two valuations at ₹50 crore, country risk 1 %); 13152 (LEF, NBFC 20 %, gold-loan NBFC 7.5 / 12.5 %).
+- C26: 13144 read in full; the 2014 non-cooperative borrower circular was repealed by 12713 para 2(5) (30 July 2024), so it is taught only as an old rule.

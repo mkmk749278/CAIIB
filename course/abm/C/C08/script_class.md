@@ -374,7 +374,7 @@ N093 · The DSCR. It has only eighty-five paise for every rupee it must pay the 
 
 N094 · Without your notes now. Which goes out of quick assets, stock or debtors? Is one point three three a law? What do we put on top in the DSCR? And what are the three parts of DuPont?
 
-> 1 C: "Closing Recall · 4 Memory Hooks" · H: 20 s
+> 1 C: "1. Which goes out of quick assets? · 2. Is 1.33 a law? · 3. DSCR: what is on top? · 4. Three parts of DuPont?" · H: 20 s
 
 N095 · Stock goes out, and debtors stay. It is only a yardstick. Profit after tax, depreciation and interest go on top. And the three parts are the margin, the asset turnover and the equity multiplier.
 
