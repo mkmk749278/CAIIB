@@ -460,7 +460,7 @@ N093h · Lags are the past values. Residuals are the past errors.
 
 > 1 C: "Lags: past values · Residuals: past errors"
 
-N094 · Manoj signs the plan for the ATM cash.
+N094 · That is every forecasting tool for today.
 
 > 1 S: Ranchi team closing the quarterly cash-planning ledger
 
