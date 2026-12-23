@@ -190,6 +190,21 @@ N044 · If you reached two point two eight per cent, you just nailed the full Ce
 
 > 1 S: Dheeraj gives a thumbs-up across the desk
 
+N044a · One more shape of this question. Not above, not below, but between. Back to the sample of thirty-six loans, with a Standard Error of two lakh. What is the chance that the average falls between sixteen lakh and twenty-one lakh?
+
+
+> 1 S: the bell, centre 18, marks at 16 and 21, the middle part empty
+
+N044b · The two marks sit on two sides of the centre. So find each side alone. Sixteen is one Standard Error below, area zero point three four one three. Twenty-one is one point five above, area zero point four three three two. Now, do we add them or subtract them?
+
+
+> 1 B: left slice "0.3413" · 2 B: right slice "0.4332" · 3 C: "Add or subtract?" · H: 6 s
+
+N044c · Add, because the two slices lie side by side, with the centre between them. Zero point seven seven four five, about seventy-seven per cent. You subtract only when both marks are on the same side of the centre.
+
+
+> 1 C: "0.3413 + 0.4332 = 0.7745" · 2 N: "Opposite sides: add · same side: subtract"
+
 ## Pillar 2: The Finite Population Multiplier (FPC)
 
 N045 · Now Farooq leans across the desk with his slim corporate folder and raises the second big question of the day.

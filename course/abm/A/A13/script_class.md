@@ -80,6 +80,21 @@ N017 · Let us verify that a second way by finding the Expected Loss percentage 
 
 > 17 N: "Check: EL rate = 0.025 × 0.35 = 0.00875 (0.875%) · 40 × 0.00875 = ₹0.35 cr (₹35 lakh)"
 
+N017a · What if the customer has not drawn the full limit? A borrower in trouble usually draws more before he fails. So the bank counts the drawn amount plus a part of the undrawn amount. That part is called the Credit Conversion Factor, C C F.
+
+
+> 1 C: "EAD = drawn + undrawn × CCF"
+
+N017b · Say twenty crore is drawn, ten crore is undrawn, and the factor is fifty per cent. What is the Exposure at Default?
+
+
+> 1 C: "Drawn ₹20 cr · undrawn ₹10 cr · CCF 50 % · EAD = ?" · H: 6 s
+
+N017c · Twenty plus five, twenty-five crore. And if the bank cancels the undrawn limit in time, there is nothing left to draw, so only the twenty crore counts.
+
+
+> 1 C: "₹25 cr · undrawn limit cancelled: ₹20 cr"
+
 N018 · Your turn on the basic calculator. Dheeraj picks up a second file: a small-business loan with Exposure at Default of fifty lakh rupees, Probability of Default of zero point zero one, and expected collateral recovery of sixty per cent. Find the Expected Loss in lakh rupees and in plain rupees.
 
 > 18 C: "Learner Sum 1 · EAD = ₹50 lakh · PD = 0.01 · Recovery = 60% → Find EL" · H: 10 s
@@ -113,6 +128,11 @@ N024 · That picture explains the second trap. Value at Risk only guards the lef
 N025 · Instead, remember the exact one-tailed z values for VaR. At ninety-five per cent confidence, textbooks and past exams use either one point six four five or one point six five — always use whichever figure the question states, and if neither is stated, default to one point six four five and check one point six five against the choices. At ninety-nine per cent confidence, the one-tailed cutoff is two point three three, rounded from two point three two six.
 
 > 25 C: "One-tailed VaR z-values · 95%: 1.645 or 1.65 (follow the question!) · 99%: 2.33 (2.326)"
+
+N025a · If the question says ninety per cent, the one-tailed value is one point two eight. One point six four five belongs to ninety per cent only when both tails are counted, and that is the trap.
+
+
+> 1 C: "VaR 90 % one-tailed: z = 1.28 · trap 1.645"
 
 N026 · For a daily trading desk where the single-day average return is tiny and treated as zero, one-day parametric Value at Risk is simply three numbers multiplied together: Position value, times the one-tailed z value, times the daily volatility — that is, the daily standard deviation of returns.
 
@@ -218,6 +238,26 @@ N051 · Check your display. Step one: press one point six four five, times, zero
 
 > 51 B: Calc tape — 1.645 × 0.15 = 0.24675 · − 0.08 = 0.16675 · × 50,000 = ₹8,337.50
 
+N051a · What we did till now is only one way to find Value at Risk. It is called the parametric method, or variance-covariance, because it trusts the bell curve.
+
+
+> 1 S: three boxes "Parametric: bell curve" "Historical: past days" "Monte Carlo: computer paths"
+
+N051b · The second way is historical simulation. Take the last, say, five hundred days of real prices, line up the losses, and read the bad end. No bell curve is needed. The third is Monte Carlo simulation: the computer invents thousands of possible price paths and counts the bad ones.
+
+
+> 1 B: box two and box three light up in turn
+
+N051c · So which method needs no bell curve and uses only what really happened?
+
+
+> 1 C: "No bell curve · only real past prices = ?" · H: 4 s
+
+N051d · Historical simulation.
+
+
+> 1 C: "Historical simulation"
+
 ## Chapter 3 · The Options Desk: Payoffs, Put-Call Parity, and Five Pricing Inputs
 
 N052 · Alka now walks to the third desk of the morning, where Kalpana has forwarded a client enquiry on options. Let us recall in one plain line what an option is: imagine an Indian importer who must pay dollars three months from now and buys a call option to lock in a ceiling exchange rate — the option gives the importer the right, but never the obligation, to buy at that agreed strike price while walking away if the market rate turns cheaper.
@@ -283,6 +323,26 @@ N066 · Finally, before we leave the options desk, Farooq pins one compact refer
 N067 · Notice what is NOT one of those five inputs: the expected future growth rate of the stock does not enter the classic formula at all, because the pricing relies on hedging the payoff rather than guessing which way the stock will grow. Keep those exact five inputs clear for any quick objective question.
 
 > 67 N: "Note: Expected stock return is NOT an input; Volatility (σ) is the only unobservable input" · [F7]
+
+N067a · This five-input model has a famous name, Black-Scholes. And there is a second model, the binomial model. It goes step by step: at every step the price can only go up or go down, like a tree with two branches each time.
+
+
+> 1 S: left "Black-Scholes · 5 inputs · European" · right a small up/down tree "Binomial"
+
+N067b · Traders also ask how much the option price moves when one input moves. These are called the Greeks. Delta is for the share price. Vega is for volatility. Theta is for time, the value that melts away each day.
+
+
+> 1 C: "Delta: share price · Vega: volatility · Theta: time"
+
+N067c · Nothing else changes, only one more day passes, and your option is worth a little less. Which Greek is that?
+
+
+> 1 C: "One day passes, the option loses value: which Greek?" · H: 4 s
+
+N067d · Theta.
+
+
+> 1 C: "Theta"
 
 ## Case Study · Hooghly Commercial Bank, Kolkata Branch
 

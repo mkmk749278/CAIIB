@@ -272,6 +272,10 @@ N062 · Before we test non-probability traps, note one real-world sampling fact 
 
 > 1 N: "Quick exam note: TRP uses sample panel households (applied stratified/multi-stage sampling)"
 
+N062a · Older papers wanted a shorter answer to "which sampling is used for TRP": simple random sampling, because the homes are picked by chance. If the options also offer stratified or multi-stage sampling, that fits the real panel better.
+
+> 1 C: "TRP question: random sampling · if stratified or multi-stage is offered, take it"
+
 N063 · Let us run a quick check on non-probability traps. Suppose a credit officer wants to study forty MSME borrowers and sixty Retail borrowers, so he stands near the lobby desk and interviews the first forty MSME visitors and the first sixty Retail visitors who walk in. Is that Stratified Random Sampling or Quota Sampling?
 
 > 1 C: "the question stays on the board" · H: 5 s
@@ -413,6 +417,31 @@ N095 · Let us check both ways. Directly by the four-times rule: press forty-nin
 N096 · Independent check via implied sigma: at forty-nine accounts, the square root is seven, so implied sigma is eight times seven, which is fifty-six lakh rupees. To reach a Standard Error of four, divide fifty-six by four to get fourteen, then fourteen times fourteen equals one hundred ninety-six accounts. Exact match.
 
 > 1 B: "Method 2: σ = 8 × √49 = 56 → √n = 56 ÷ 4 = 14 → n = 14 × 14 = 196 ✓"
+
+N096a · Till now we took an average, in rupees. Sometimes the answer is only yes or no: is this loan overdue or not? Then we work with a proportion, small p, the share that says yes. The rest, one minus p, is called q.
+
+
+> 1 S: ten file icons, some marked "overdue" · 2 C: "p = share of yes · q = 1 − p"
+
+N096b · The Standard Error of a proportion is the square root of p times q, divided by n. This sum has come up in past exams more than once.
+
+
+> 1 C: "SE of a proportion = √(p × q ÷ n)"
+
+N096c · Suppose twenty per cent of a sample of one hundred files are overdue. So p is zero point two, and q is zero point eight. Press zero point two, times, zero point eight, equals, zero point one six. Divide by one hundred, zero point zero zero one six. Now the square root key: zero point zero four, or four per cent.
+
+
+> 1 B: calculator "0.2 × 0.8 = 0.16 · ÷ 100 = 0.0016 · √ = 0.04"
+
+N096d · Your turn. Thirty per cent say yes in a sample of eighty-four. What is the Standard Error of the proportion?
+
+
+> 1 C: "p = 0.30 · n = 84 · SE = ?" · H: 12 s
+
+N096e · Zero point three times zero point seven is zero point two one. Divide by eighty-four, zero point zero zero two five. The square root is zero point zero five, five per cent. If you got zero point zero zero two five, you forgot the root key at the end.
+
+
+> 1 B: calculator "0.3 × 0.7 = 0.21 · ÷ 84 = 0.0025 · √ = 0.05" · 2 C: trap "0.0025 = root forgotten ✗"
 
 ## Case Study · Vaigai Commercial Bank, Tiruchirappalli
 
