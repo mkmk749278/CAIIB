@@ -1,6 +1,7 @@
 # D11 · "Three Small Finance Companies, One Big Layer: NBFC Scale-Based Regulation" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D2.1, D2.3 finance companies: scale based regulation, layers, group test, 50-50 test, NOF, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chaliyar Group, Kannur: Hemalatha, Srivatsa.
@@ -48,6 +49,10 @@ N011 · The ground floor is the Base Layer. Here are the companies that take no 
 
 > 1 C: "Base Layer: non-deposit, below ₹1,000 crore"
 
+N011a · There is one small group that does not even need a flat in this house. They take no money from the public, they have no customers, and they are smaller than one thousand crore. Since the first of July, twenty twenty-six, they need no registration with RBI. Think of a family that only looks after its own shares.
+
+> 1 C: "No public funds + no customer interface + below ₹1,000 crore → exempt from registration since 1 July 2026 (Unregistered Type I)"
+
 N012 · One floor up is the Middle Layer. Here are those with one thousand crore and more. And every company that may take fixed deposits from the public, even if it is tiny.
 
 > 1 C: "Middle Layer: ₹1,000 crore and above · every deposit-taking NBFC, any size"
@@ -71,6 +76,10 @@ N017 · And right under the roof, the Top Layer? Go up and look. It is empty. RB
 N017a · Since when does this house stand? Since the first of October, twenty twenty-two. Papers have asked for the date.
 
 > 1 C: "Scale-based regulation: from 1 October 2022"
+
+N017b · And if one day RBI does send a company up there? Then it must hold more capital than all the others, and RBI tells it by letter how much.
+
+> 1 C: "Top Layer: higher capital charge, told to the company when it is placed there"
 
 N014 · Some companies always live on the same floor, however big they are. The lending platforms where people lend to people, P-two-P, and the account aggregators, who only carry your bank data to a lender when you say yes, always stay in the Base Layer.
 
@@ -177,6 +186,10 @@ N041b · Bigger than five thousand crore? Then there must be a Chief Risk Office
 N044 · Back to our house with the four floors. A company has grown to one lakh crore, and a letter from RBI arrives. Welcome to the Upper Layer. Within three months the Board must have a plan for all the stricter rules. Within twenty-four months the company must follow every one of them.
 
 > 1 C: "RBI's letter → Board-approved plan: 3 months · full compliance: 24 months"
+
+N044a · Will it always be one lakh crore? No. RBI looks at this number again every three years.
+
+> 1 N: "Upper Layer limit ₹1 lakh crore: reviewed every 3 years"
 
 N046 · From when do we count the twenty-four months? From the letter. The three months are inside.
 

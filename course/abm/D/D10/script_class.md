@@ -1,6 +1,7 @@
 # D10 · "The Unsigned Letter on the Desk: Whistle-Blowers, the PIDPI Resolution, and Vigil Mechanisms" · CLASS EDITION (c1, with cue sheet)
 
 - Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D10_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 9 / 9 / 9 / 9
+- 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D5.4, D5.5 whistle-blowing: PIDPI, RBI Protected Disclosure Scheme, vigil mechanism, whistle-blower policy. Facts with opened sources: `gemini_ABM_SCRIPT_D10_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Rushikulya Bank, Berhampur (public sector): Sujatha, Naresh.
@@ -71,6 +72,10 @@ N023 · A clerk sends a letter without a name. But he puts photos of all nine fa
 N024 · No. No name, no action, even with the best proof. This has come up in past exams as a false statement.
 
 > 1 C: "Still no action"
+
+N024a · But read the question slowly. Some banks have their own telephone line inside the house, and there you may call without a name. That is the bank's own policy. In the Government's resolution and in RBI's scheme, the name must be there.
+
+> 1 C: "Bank's own internal line: may accept no name · PIDPI and RBI's scheme: name needed"
 
 ## A name inside, nothing outside
 
