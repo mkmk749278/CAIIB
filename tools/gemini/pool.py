@@ -103,6 +103,7 @@ def decide(jobs, st, now):
         if j['answered'] > j['asked']:
             held.pop(k); G[h['g']]['rest'] = 0; G[h['g']]['free_at'] = now  # an answer shows it is awake: no more rest
             G[h['g']]['jobs'] = G[h['g']].get('jobs', 0) + 1; st['last'][k] = h['g']
+            G[h['g']]['done_given'] = max(G[h['g']].get('done_given', 0), h['given'])
             acts.append(('done', k, h['g'])); continue
         if j['asked'] > h['asked']:  # a new round of the same request: same Gemini, clock starts again
             h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
@@ -117,6 +118,9 @@ def decide(jobs, st, now):
             others = [o for o in on(g) if o != k and held[o]['given'] <= h['given']]
             since = max(h['given'], G[g].get('free_at', 0))
             if not others and now - since > M['start'] * 60: late = 'did not start'
+            # it answered a job given later and left this one (2026-12-23: A15 and A21 waited over an hour): pass it on, no rest
+            if G[g].get('done_given', 0) > h['given'] and now - h['given'] > M['start'] * 60:
+                st['tried'].setdefault(k, []).append(g); held.pop(k); continue
         if late:
             G[g]['rest'] = now + M['rest'] * 60; G[g]['why'] = f"{late}: {j['slug']}"
             st['tried'].setdefault(k, []).append(g); held.pop(k)
@@ -143,7 +147,8 @@ def decide(jobs, st, now):
         same = st['last'].get(k); first = same if same in G else j['home']
         can = [g for g in G if ready(g) and len(on(g)) < 2]
         free = [g for g in can if not on(g)]
-        fresh = [g for g in free if g not in tried] or free
+        fresh = [g for g in free if g not in tried]
+        if not fresh and not [g for g in G if ready(g) and g not in tried]: fresh = free  # back to one that left it only when nobody else is awake
         if first in fresh: g = first
         elif j['stage'] and same and ready(first) and now - j['asked'] < M['keep_with_same'] * 60: continue  # a lesson stays with its builder
         elif fresh: g = min(fresh, key=lambda g: (G[g].get('jobs', 0), g))

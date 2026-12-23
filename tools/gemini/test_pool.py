@@ -56,4 +56,7 @@ ok('part 1 of 3 is not the whole answer', pool.missing([A + '.md.docx'], f'({A}_
 ok('all parts saved', pool.missing([A + '.md.docx', A + '_part2.md.docx', A + '_part3.md.docx'], f'{A}_part2 {A}_part3', A + '_part3.md.docx'), [])
 ok('another task\'s part2 in the text does not count', pool.missing([A + '.md'], 'read gemini_ABM_FACTS_AB_r1_part2.md', A + '.md'), [])
 ok('an older round does not count', pool.missing([A + '.md', 'from_gemini_ABM_PLAN_A_r2.md'], 'Part 1 of 2: x', 'from_gemini_ABM_PLAN_A_r2.md'), [2])
+s = state('1', '2'); J = {'a': job(T)}; pool.decide(J, s, T); J['c'] = job(T + 1); pool.decide(J, s, T + 2); s['held']['c']['g'] = '1'; J['c']['answered'] = T + 40 * MIN
+ok('a job left behind for a newer one goes to another Gemini', gives(pool.decide(J, s, T + 41 * MIN)), [('a', '2')])
+ok('and the one that left it does not rest', s['geminis']['1'].get('rest', 0), 0)
 print(f'pool: {n} cases PASS')
