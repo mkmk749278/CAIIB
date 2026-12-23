@@ -109,7 +109,15 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
 14. **The last picture is one full mind map** with every branch the voice names (five topics = five branches), whole on the screen
     for 5 s, so a student can take a screenshot and revise from it.
 15. **No slide that only says "Asked" or "Exam"**: a small tag in the corner is enough, the idea stays in the middle.
-16. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
+16. **One anchor picture per class.** Choose the one drawing that carries the class (the seven-stop road of Incoterms, the stacked
+    credit bar) and keep coming back to it: zoom into the part being taught, change it, zoom out again. Two classes must never
+    look like the same slides with other words. When a rule comes from a paper (a letter of credit, a policy, a sanction letter),
+    draw that paper in four short lines and circle the line that matters.
+17. **Numbers:** dollars, euros and pounds take international commas ($125,400), only rupees take lakh commas (₹1,25,400). A
+    calculator string never runs out of its display: shrink it or use two lines. Show every step of a sum, the subtraction in the
+    middle too. Several inputs stand in a small two-column grid with their names, never in one line with commas.
+18. **When a sum needs more time than its pause**, show a small "pause the video" sign beside the countdown.
+19. Motion is calm and monotonic: things move in, settle and stay. No sway loops, no shaking, no hard cuts; crossfades
    only between things in different places.
 
 ## Captions
