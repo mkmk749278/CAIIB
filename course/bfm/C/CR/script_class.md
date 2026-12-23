@@ -1,6 +1,6 @@
 # CR · "Module C in one sitting" · CLASS EDITION (revision, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · written by Claude on Gemini r1's fact list (part 2; its script file never reached Drive); every figure taken from the locked Module C classes · blind listening r1: 7 / 8 / 7.5 / 8, fixed; r2 asked
+- Status: **c1.2 (23 Dec 2026)** · written by Claude on Gemini r1's fact list (part 2; its script file never reached Drive); every figure taken from the locked Module C classes · blind listening r1: 7 / 8 / 7.5 / 8, fixed; r2: 9 / 9 / 9 / 9, fixed · **LOCKED**
 - Syllabus: Module C, all of it (revision; no new facts).
 - Rule / Edition note (opening card): "CAIIB Bank Financial Management · Module C revision · May / June 2027".
 - Story: South Bank treasury, Meera's last day; Nisha takes over; Farhan and Mr. Thomas from the module (illustrative).
@@ -58,7 +58,7 @@ N011 · And a textile company with too much cash, may it come here?
 
 > 1 B: "A company: lend? · borrow?" · H: 5 s
 
-N012 · Only to lend, and only in Term Money. It can never borrow here. This is new since the thirtieth of November, twenty twenty-six.
+N012 · Only to lend, and only in Term Money. It can never borrow here. It is in the new rules of the thirtieth of November, twenty twenty-six.
 
 > 1 N: "Companies: Term Money, lending only"
 
@@ -84,7 +84,7 @@ N017 · His own. This is a Multiple Price auction. For all bonds and bills of th
 
 > 1 N: "Multiple Price: Government of India borrowing since 1 April 2024"
 
-N018 · A bill brings no interest. We buy it cheaper, and get the full hundred later. So here is one. Ninety-one days, price ninety-eight rupees fifty. What is the yield for a year, in per cent?
+N018 · A bill pays no interest. We buy it cheaper, and get the full hundred later. So here is one. Ninety-one days, price ninety-eight rupees fifty. What is the yield for a year, in per cent?
 
 > 1 B: "Sum 1 · 91-day T-Bill at ₹98.50 · yield?" · H: 35 s
 
@@ -206,9 +206,9 @@ N045 · So we take only half of the yield, four per cent. Four point six eight d
 
 N046 · Now one basis point, a hundredth of one per cent. How many rupees does it cost?
 
-> 1 B: "₹2 crore × 4.50 × 0.0001 = ?" · H: 18 s
+> 1 B: "₹2 crore × 4.50 × 0.0001 = ?" · H: 20 s
 
-N047 · Two crore, times four and a half, times zero point zero zero zero one. Nine thousand rupees. This is the basis point value, the BPV. And if rates jump by twenty points, one lakh eighty thousand are gone.
+N047 · Two crore, times four and a half, times zero point zero zero zero one. Nine thousand rupees. This is the basis point value, the BPV. And if rates jump by twenty points, one lakh eighty thousand rupees are gone.
 
 > 1 B: "BPV ₹9,000 · 20 basis points → ₹1,80,000"
 
