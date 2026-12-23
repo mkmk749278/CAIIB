@@ -229,6 +229,11 @@ N050 · There are seven Indian ones. CRISIL, ICRA and CARE are the names you kno
 
 > 1 C: "7 Accredited Domestic ECAIs: CARE · CRISIL · India Ratings · ICRA · Brickwork (restrictions lifted Jun 2025) · Acuite · INFOMERICS" [F8]
 
+N050a · The other four are India Ratings, Acuite, Brickwork and Infomerics.
+
+
+> 1 C: "CRISIL · ICRA · CARE · India Ratings · Acuite · Brickwork · Infomerics"
+
 N051 · For foreign borrowers there are Fitch, Moody's, and Standard and Poor's. In July twenty twenty-five RBI added one more, CareEdge Global, from India's International Financial Services Centre.
 
 > 1 N: "International ECAIs: Fitch · Moody's · S&P · plus CareEdge Global IFSC Ltd. (Jul 2025)" [F9]

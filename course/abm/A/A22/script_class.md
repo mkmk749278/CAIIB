@@ -286,6 +286,41 @@ N069 · Second, past exams also ask about a special linear programming case call
 
 > 1 C: "Boundary note 2 (Dec 2026 PYQ): Assignment Problem = n×n square matrix, 1-to-1 matching (1 officer -> 1 task), solved by Hungarian Method."
 
+N069a · Let us do a small one. Three officers and three jobs. Alka's table shows the hours. Officer one: nine, two, seven. Officer two: six, four, three. Officer three: five, eight, one.
+
+
+> 1 B: "Hours · Officer 1: 9, 2, 7 · Officer 2: 6, 4, 3 · Officer 3: 5, 8, 1"
+
+N069b · Step one, go row by row. In each row, find the smallest number and subtract it from that row. Now each row has a zero.
+
+
+> 1 B: "Row step · 7, 0, 5 · 3, 1, 0 · 4, 7, 0"
+
+N069c · Step two, do the same column by column. Only the first column has no zero. Its smallest is three, so take three away.
+
+
+> 1 B: "Column step · 4, 0, 5 · 0, 1, 0 · 1, 7, 0"
+
+N069d · Step three, cover all the zeros with as few straight lines as you can. If the number of lines equals the number of officers, you can assign. Here it takes three lines for three officers. So who gets which job? Choose zeros, one in each row, and one in each column.
+
+
+> 1 B: "3 officers = 3 lines → assign at the zeros" · H: 12 s
+
+N069e · Officer one takes job two, officer two takes job one, and officer three takes job three. Now go back to the first table for the hours: two, six and one. Nine hours in all.
+
+
+> 1 G: "1 → job 2 · 2 → job 1 · 3 → job 3 · total 2 + 6 + 1 = 9 hours"
+
+N069f · And if the lines are fewer than the officers? Take the smallest number that no line covers. Subtract it from all the uncovered numbers, add it where two lines cross, and try the lines again.
+
+
+> 1 C: "Lines fewer than n: smallest uncovered number → subtract from uncovered, add at crossings, repeat"
+
+N069g · Three questions on this from the papers. The table must be square, so if the numbers are unequal, add a dummy row or column of zeros. Each officer gets only one job. And if the table shows profits, subtract every number from the largest one first, then do the same steps.
+
+
+> 1 C: "Square table (else dummy of zeros) · one officer, one job · profits: largest − each number first"
+
 N070 · Now a new bank, and five questions.
 
 > 1 S: "Capstone Case Study: Kshipra Bank, Ujjain."

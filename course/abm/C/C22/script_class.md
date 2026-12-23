@@ -296,6 +296,26 @@ N074 · If the company draws on the line, it must repay within thirty days. If i
 
 > 1 N: "Drawn PCE tranche: repay within 30 days · NPA if unpaid ≥ 90 days from due date"
 
+N074a · Now, the bank's own capital for this line. It uses the bond's rating before the help, not after it. And if the two agencies differ, it takes the lower one.
+
+
+> 1 C: "PCE capital: rating before enhancement · two ratings differ → the lower"
+
+N074b · Take a line of fifty crore on a triple B bond. The risk weight is one hundred per cent, and the capital needed is nine per cent. How much capital does the bank keep?
+
+
+> 1 B: "₹50 cr × 100% × 9% = ?" · H: 8 s
+
+N074c · Four point five crore.
+
+
+> 1 G: "₹4.5 crore"
+
+N074d · Who can get this help? Companies and project vehicles, municipal corporations, and finance companies, NBFCs, which take no deposits and have assets of one thousand crore or more.
+
+
+> 1 C: "PCE for: companies / SPVs · municipal corporations · non-deposit NBFCs, assets ≥ ₹1,000 cr"
+
 N076 · A company wants to issue bonds for two hundred crore rupees. Bhima Bank's Tier One capital is, let us say, four hundred crore, and it has given no such line before. What is the most it can offer?
 
 > 1 C: "Check: Bond = ₹200 cr (BBB−) · Bank Tier 1 = ₹400 cr · Max PCE by one bank?" · H: 25 s
@@ -337,6 +357,11 @@ N083 · And then the limits on one name. You met them in the class on what a ban
 N084 · Both stand on Tier One capital, not on the total capital.
 
 > 1 C: "LEF Base: Eligible Capital Base = Effective Tier 1 Capital (NOT Tier 1 + Tier 2)"
+
+N084a · One more number hides here. When does RBI call an exposure large at all? When it reaches ten per cent of Tier One capital. So ten is the definition. Twenty and twenty-five are the ceilings.
+
+
+> 1 C: "10% of Tier 1 = 'large exposure' · 20% single, 25% group = ceilings"
 
 N086 · One borrower: twenty per cent. In an exceptional case, the Board can allow five per cent more.
 

@@ -54,6 +54,11 @@ N011 · One quick contrast for theory questions: less than or equal to adds a sl
 
 > 1 C: "Mini-card: <= adds slack | >= subtracts surplus + adds artificial | = adds artificial."
 
+N011a · That artificial variable is only a helper. It must not stay in the answer. So in a profit problem we give it a huge loss, minus M, and in a cost problem a huge cost, plus M. The table then pushes it out by itself. This is called the Big M method.
+
+
+> 1 C: "Big M: artificial variable gets −M (max) or +M (min) → it is pushed out"
+
 N012 · Step two is setting up the first table. Where does simplex always start? Right at the origin corner, where Alka sanctions zero housing loans and zero MSME loans.
 
 > 1 C: "Table 0 (Origin corner: x = 0, y = 0, Z = 0). Highlight Basic column: s1 = 100, s2 = 110."
@@ -202,6 +207,11 @@ N048 · Check it on your calculator: twenty times one hundred credit hours is tw
 
 > 1 G: "Green tick on 3,100 duality match."
 
+N048a · This cross-check has a name, duality. Every problem has a partner problem. If the first one looks for the most profit, the partner looks for the least cost. Limits become variables, and variables become limits. And both give the same final figure.
+
+
+> 1 C: "Duality: max profit ↔ min cost · limits ↔ variables · same final value"
+
 N049 · Now your turn to practice the two remaining table skills: first, computing one new row, and second, reading a finished table.
 
 > 1 C: "Learner Drill 2 (New Row Elimination)."
@@ -225,6 +235,26 @@ N053 · Now try reading a finished final table. A final maximisation table shows
 N054 · Let us check. First, every Z minus C entry is zero or positive, so yes, it is optimal. Second, press forty times twenty five to get one thousand; press thirty times fifteen to get four hundred fifty; add them to get one thousand four hundred fifty thousand, or fourteen point five lakh rupees. Third, the shadow price under S one is fifteen, so one extra hour of resource one is worth fifteen thousand rupees.
 
 > 1 B: "Solution: Optimal (all >= 0) | Z = 1,000 + 450 = 1,450 (₹14.50 lakh) | Shadow price s1 = ₹12k."
+
+N054a · A finished table can also carry a message. The papers ask for three such messages.
+
+
+> 1 C: "Three messages in the final table"
+
+N054b · One. An artificial variable is still in the basis, with a value above zero. Then the limits fight each other, and there is no feasible answer.
+
+
+> 1 C: "Artificial variable still there → infeasible"
+
+N054c · Two. A variable outside the basis shows zero in the last row. Then another plan gives the same profit. More than one best answer.
+
+
+> 1 C: "Zero under a non-basic variable → multiple optimal solutions"
+
+N054d · Three. A variable is in the basis, but its value is zero. This is called degeneracy. It comes when two rows tie in the ratio test.
+
+
+> 1 C: "Basic variable = 0 → degenerate (tie in the ratio test)"
 
 N055 · Now a new bank, and five questions in the style of the exam.
 

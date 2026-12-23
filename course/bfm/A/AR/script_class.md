@@ -195,6 +195,41 @@ N039 · Income tax counts only the days he is in India, and does not ask why. An
 
 > 1 C: "Old vs New (6) · Income-tax Act 2025: 'tax year' replaces 'previous year' · Counts physical days"
 
+N039a · A few more questions from this counter. Meera wants a rupee loan in India. Into which account can the bank pay the money, NRE or NRO? And can she buy farm land with it?
+
+
+> 1 B: "Loan to an NRI · NRE or NRO? · farm land?" · H: 6 s
+
+N039b · Only NRO. And no farm land, no plantation, no real estate business. For personal needs, or her own business here, yes.
+
+
+> 1 C: "Loan to NRI: credit NRO, never NRE · personal or own business ✓ · farming, plantation, real estate business ✗"
+
+N039c · Her brother in Kochi holds her Power of Attorney. He can pay her local bills, and send money abroad to Meera herself. To nobody else abroad. He can't make a gift from the account, and he can't open a new NRE or FCNR B account in her name.
+
+
+> 1 C: "Resident PoA holder: local bills ✓ · remit to the holder herself ✓ · gifts ✗ · new account ✗"
+
+N039d · She lands with twenty thousand dollars in her bag. When does she need the Currency Declaration Form? Above five thousand dollars in notes, or above ten thousand in all, with traveller's cheques. So here, yes. With that form, the dollars can go into her NRE account.
+
+
+> 1 C: "CDF: notes > USD 5,000, or notes + cheques > USD 10,000"
+
+N039e · Who must ask RBI before opening an account here? A person or company from Pakistan, and a company from Bangladesh. A person from Bangladesh does not need to ask, if the visa and the residence permit are valid.
+
+
+> 1 C: "RBI approval first: Pakistan (persons, entities) · Bangladesh (entities) · Bangladesh person: valid visa + permit"
+
+N039f · Vikram is home now, with dollars in his RFC Domestic account. Next year he moves abroad again. That balance can go back into an NRE or an FCNR B account.
+
+
+> 1 C: "Resident again → non-resident: RFC(D) balance → NRE / FCNR(B)"
+
+N039g · And two old report names. STAT five was the return for FCNR B deposits. STAT eight was for NRE and NRO. Today one monthly return, NRD-CSR, covers non-resident deposits.
+
+
+> 1 C: "Old: STAT 5 = FCNR(B) · STAT 8 = NRE / NRO · now: NRD-CSR, monthly"
+
 ## Branch Four (Three O'Clock) · Trade Documents
 
 N040 · Three o'clock is trade documents. Meena sells CIF Rotterdam. The ship leaves Chennai, and two days later a storm sinks her container. Whose loss is it?
@@ -311,6 +346,11 @@ N059 · Do not mix up ECB with foreign direct investment, FDI. An ECB is a loan,
 
 > 1 C: "Pair 4 · ECB (foreign debt, MAMP, repayment) vs FDI (equity ownership, Form FC-GPR 30d)"
 
+N059a · And the third kind, the portfolio investor, FPI. It buys shares and bonds in the market, and may hold them for a short time or a long time. Both are allowed.
+
+
+> 1 C: "FPI: buys in the market · short term and long term both allowed"
+
 ## Branch Seven (Eight O'Clock) · Insurance and Risk
 
 N060 · Eight o'clock is insurance and risk. ECGC protects Meena with a policy. What does it give to the bank that lends to her?
@@ -359,6 +399,11 @@ N067 · Two traps here. A bank could once open only one IBU. That limit went awa
 
 > 1 C: "Old vs New (16b) · Old 1-IBU limit gone (Jul 2023) · No RBI LOLR · Non-individual CRR/SLR exempt · RDRR 3%"
 
+N067a · Some papers still use the old name, Offshore Banking Unit, OBU. Read it as IBU.
+
+
+> 1 C: "OBU (old name) = IBU"
+
 ## Branch Ten (Eleven O'Clock) · Pipes and Plumbing
 
 N068 · Eleven o'clock, the last stop: accounts abroad and payment systems. An Indian bank talks about its own dollar account in New York. Is it Nostro, Vostro or Loro?
@@ -376,6 +421,16 @@ N070 · Two strict rules. No bank may keep an account relation with a shell bank
 N071 · And remember what SWIFT does. It carries the message; the accounts move the money. Since November twenty twenty-five, those messages use a new format, ISO two zero zero two two.
 
 > 1 C: "Old vs New (16c) · ISO 20022 replaced MT (Nov 2025) · T2 replaced TARGET2 · EDPMS/IDPMS cover services too"
+
+N071a · Banks also report. FETERS, every fortnight, on forex transactions. And IBS, International Banking Statistics, every quarter, on what the bank owes and is owed abroad.
+
+
+> 1 C: "FETERS: fortnightly · IBS: quarterly"
+
+N071b · And for blockchain, one company name: IBBIC, now called IBDIC. A group of Indian banks owns it, in equal shares. It puts inland letters of credit on a blockchain.
+
+
+> 1 C: "IBBIC (now IBDIC): owned by a group of banks, equal shares · inland LCs"
 
 ## Final Mixed Round
 

@@ -132,6 +132,21 @@ N028 · No. Simulation does not find the best answer on its own, and papers ask 
 
 > 28 S: TRAP · Simulation ≠ Optimisation · It evaluates the policy you test ("what-if" tool)
 
+N028a · What else goes against it? It takes time, money, and people who know computers. Every run is only an estimate. And if the chances you put in are wrong, the answer is wrong.
+
+
+> 1 C: "Limits: needs computer skill · costs time and money · only an estimate · wrong inputs → wrong answer"
+
+N028b · A paper may give you three statements. One, it studies a real system through a model. Two, it needs computer knowledge. Three, it imitates the real system. Which are true?
+
+
+> 1 B: "1 studies through a model · 2 needs computer knowledge · 3 imitates the real system" · H: 5 s
+
+N028c · All three. And if they ask where it is not used, look for the job where a plain formula gives the exact answer, like simple interest. Queues, stock, traffic and weather are all uncertain, so simulation helps there.
+
+
+> 1 C: "Fits: queues · stock · traffic · weather · Not needed: exact formula, e.g. simple interest"
+
 N029 · Before we leave Farooq's counter, three terms from his own set-up that come up in papers.
 
 > 29 N: "Three Methodology Building Blocks"
@@ -139,6 +154,11 @@ N029 · Before we leave Farooq's counter, three terms from his own set-up that c
 N030 · First, every simulation separates controllable inputs, the ones Farooq decides, such as how many packets to stock, from uncontrollable inputs, such as how many customers walk in.
 
 > 30 S: Controllable Inputs (decision levers: servers, stock) vs Uncontrollable Inputs (random demand, weather)
+
+N030a · Two checks come before anyone trusts the model, and their names look alike. Verification asks: did we build the model correctly, with no mistakes in the program? Validation asks: does it behave like the real branch?
+
+
+> 1 C: "Verification = model built correctly · Validation = model matches the real world"
 
 N031 · Second, a simulation clock can advance in two ways. With fixed time steps, we check the counter at equal gaps, say every five minutes, and we may miss exactly when something happened. With next-event steps, the clock jumps straight from one customer to the next and skips the quiet minutes.
 

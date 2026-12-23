@@ -229,6 +229,16 @@ N065 · The bank sends this every month. And if such a borrower defaults, it goe
 
 > 1 C: "Monthly report · weekly report of defaults every Friday"
 
+N065a · The urban co-operative banks send it too, but only once a quarter, within thirty days of the quarter's end.
+
+
+> 1 C: "Urban co-operative banks: quarterly · within 30 days"
+
+N065b · Current accounts have a lower line. There, a balance of one crore rupees is enough, credit or debit. One paper asked just this number, without options. So: five crore for exposure, one crore for a current account.
+
+
+> 1 C: "Exposure ₹5 crore · current account balance ₹1 crore"
+
 N067 · But companies have similar names. How do you know that it is the same Sahyadri?
 
 > 1 C: "Same name, same company?"
