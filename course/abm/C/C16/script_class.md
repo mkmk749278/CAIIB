@@ -1,6 +1,6 @@
 # C16 · "Fine Return on Paper, Empty Hand in Year Two: Project Appraisal — DSCR, Payback, NPV, IRR, and Break-Even" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C4.2 to C4.4 (project appraisal sums). Facts with opened sources: `gemini_ABM_SCRIPT_C16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tamiraparani Commercial Bank, Tirunelveli: Murugan, Kayal; Nellai Spice Mills Private Limited, Arumugam.
@@ -110,7 +110,7 @@ N024 · On top we have thirty-one lakh rupees, and below the line we owe nine la
 
 > 24 N: "Year 2 DSCR = 31 ÷ 34 = 0.91 (< 1.00 — Cash shortfall of ₹3 lakh)"
 
-N025 · Careful here: Omkar checks Years Three and Four on the board — one point eight one in Year Three and two point one eight in Year Four — and then computes the Average DSCR over all four years.
+N025 · Years Three and Four are much stronger. The inflows are fifty-six and sixty-one lakh, and the DSCR is one point eight one, then two point one eight. Now Omkar works out the average over all four years.
 
 > 25 N: "Year 3 DSCR: 56 ÷ 31 = 1.81 | Year 4 DSCR: 61 ÷ 28 = 2.18"
 
@@ -146,7 +146,7 @@ N032 · Your turn on the basic calculator: a project earns PAT of twenty-four la
 
 N033 · Its annual term-loan principal instalment is twenty-one lakh rupees — calculate the Gross DSCR.
 
-> 33 N: "Find Gross DSCR · Basic calculator keys: + then ÷ · H: 10 s"
+> 33 N: "Find Gross DSCR · Basic calculator keys: + then ÷ · H: 20 s"
 
 N034 · Add the top first: twenty-four plus twelve plus nine equals forty-five lakh rupees; add the bottom: nine plus twenty-one equals thirty lakh rupees.
 
@@ -272,7 +272,7 @@ N062 · Lower than twelve per cent, because a higher discount rate shrinks prese
 
 ## Learner Sum 3 — Two-Year NPV and IRR on the Basic Calculator
 
-N063 · Now try a clean two-year NPV and IRR sum on your own calculator, with the short table standing on the board.
+N063 · Now try a clean two-year NPV and IRR sum on your own calculator.
 
 > 63 N: "Learner Sum 3 · Outlay ₹100L | Yr1 ₹66L · Yr2 ₹60.5L | Test at 10% and 20%"
 
@@ -282,7 +282,7 @@ N064 · Initial outlay is one hundred lakh rupees; Year One brings in sixty-six 
 
 N065 · Pause the video if you need extra time: find the NPV at ten per cent, then at twenty per cent, and interpolate the IRR.
 
-> 65 N: "Solve NPV @ 10%, NPV @ 20%, and IRR · H: 15 s"
+> 65 N: "Solve NPV @ 10%, NPV @ 20%, and IRR · H: 40 s"
 
 N066 · At ten per cent, press sixty-six divided by one point one zero equals sixty lakh, and sixty point five divided by one point one zero twice equals fifty lakh; sixty plus fifty minus one hundred gives an NPV of plus ten lakh rupees.
 
@@ -348,7 +348,7 @@ N080 · Unit One is far safer: a lower break-even point is always better because
 
 ## Learner Sum 4 — Break-Even in Units, Rupees, Capacity Share, and Margin of Safety
 
-N081 · Last practice sum on your calculator, with all four inputs standing on the board.
+N081 · One last sum. Write down these four figures.
 
 > 81 N: "Learner Sum 4 · FC ₹12L | SP ₹250 | VC ₹150 | Capacity 20,000 units | Projected Sales 16,000 units (₹40L)"
 
@@ -362,7 +362,7 @@ N083 · Installed capacity is twenty thousand units, and projected sales are six
 
 N084 · Pause the video if you need longer, and find BEP in units, BEP in rupees, BEP as a share of capacity, and the Margin of Safety.
 
-> 84 N: "Solve BEP (units, ₹, % capacity) & Margin of Safety · H: 15 s"
+> 84 N: "Solve BEP (units, ₹, % capacity) & Margin of Safety · H: 30 s"
 
 N085 · First, contribution is two hundred fifty minus one hundred fifty equals one hundred rupees per unit, so P/V ratio is forty per cent; twelve lakh divided by one hundred gives twelve thousand units.
 
@@ -392,13 +392,13 @@ N090 · First, for Year One, Nellai Spice Mills projects PAT of twenty-eight lak
 
 N091 · Question one: what is Nellai Spice Mills' Year One Gross DSCR?
 
-> 91 N: "Case Q1: Year 1 Gross DSCR? · H: 10 s"
+> 91 N: "Case Q1: Year 1 Gross DSCR? · H: 20 s"
 
 N092 · Add twenty-eight plus sixteen plus sixteen to get sixty lakh on top, and sixteen plus twenty-four to get forty lakh below; sixty divided by forty equals one point five zero.
 
 > 92 N: "Answer Q1: (28 + 16 + 16) ÷ (16 + 24) = 60 ÷ 40 = 1.50"
 
-N093 · The near miss is forgetting to add the sixteen lakh of interest back on top, which drops the ratio wrongly to one point one zero.
+N093 · If you got one point one zero, you forgot to add the sixteen lakh of interest on top.
 
 > 93 N: "Near miss: Omitting ₹16L interest from numerator → wrong 44 ÷ 40 = 1.10"
 
@@ -424,7 +424,7 @@ N098 · Third, the plant's annual fixed cost is fifty-four lakh rupees, each spi
 
 N099 · Question three: what is Nellai Spice Mills' Break-Even Point as a percentage of installed capacity?
 
-> 99 N: "Case Q3: BEP as % of installed capacity? · H: 10 s"
+> 99 N: "Case Q3: BEP as % of installed capacity? · H: 20 s"
 
 N100 · Contribution is four hundred minus two hundred twenty equals one hundred eighty rupees per bag, so fifty-four lakh divided by one hundred eighty gives thirty thousand bags — and thirty thousand divided by fifty thousand capacity equals sixty per cent.
 
@@ -468,7 +468,7 @@ N109 · Treating the base-case sixteen per cent IRR as safe without acting on th
 
 ## Quick-Fire Past-Exam Round
 
-N110 · Five short past-exam checks now on angles neither Kolhapur nor Tirunelveli tested yet.
+N110 · The spice mill's file is closed. Five quick rules now that past papers like. Try to guess each one before you hear it.
 
 > 110 N: "Quick-Fire Round · 5 fresh exam angles"
 
@@ -496,11 +496,11 @@ N116 · Discounted Payback Period is always longer, because discounting shrinks 
 
 > 116 N: "Answer: Discounted Payback (discounted inflows are smaller)"
 
-N117 · Four: when two mutually exclusive projects of different sizes give conflicting rankings under NPV and IRR, which rule should a manager follow to maximize wealth?
+N117 · Four: only one of two projects can be chosen. They are of different sizes, NPV prefers one and IRR prefers the other. Which rule should you follow?
 
 > 117 N: "QF 4: Mutually exclusive conflict — NPV or IRR? · H: 5 s"
 
-N118 · NPV, because NPV measures actual rupee wealth added, whereas IRR is only a percentage that ignores project scale.
+N118 · NPV. It tells you how many rupees you gain. IRR is only a percentage and does not see the size of the project.
 
 > 118 N: "Answer: NPV (measures absolute rupee wealth added)"
 
@@ -514,11 +514,11 @@ N120 · Depreciation, because no cash leaves the bank account for depreciation.
 
 ## Closing Recall and Next Step
 
-N121 · Before we close Sarang Pumps' project file, pause and pull four core rules from memory: where term-loan interest sits in DSCR, why the worst year beats the average, when NPV and IRR say accept, and whether a lower or higher break-even point is better.
+N121 · Four things from memory. Where does the interest go in DSCR? Why does the worst year matter more than the average? When do NPV and IRR say yes? And which is better, a lower or a higher break-even point?
 
-> 121 N: "Recall 4 core rules from memory · H: 8 s"
+> 121 N: "Recall 4 core rules from memory · H: 15 s"
 
-N122 · Check yourself: interest sits in both numerator and denominator of DSCR; every single year must stay above one; accept when NPV is positive and IRR beats cost of capital; and a lower break-even point always means a wider Margin of Safety.
+N122 · Check yourself: interest sits in both numerator and denominator of DSCR; every single year must stay above one; accept when NPV is positive and IRR beats cost of capital; and a lower break-even point is better, because it leaves a wider Margin of Safety.
 
 > 122 N: "1. Interest top & bottom · 2. Worst year > 1.0 · 3. NPV > 0 / IRR > Cost · 4. Lower BEP = safer"
 

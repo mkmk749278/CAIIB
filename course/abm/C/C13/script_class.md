@@ -1,6 +1,6 @@
 # C13 · "Seventy-Three Days to Wait, Cash Needed on Monday: Bills, Discounting Rules, and TReDS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C3.7 (bills finance, TReDS, factoring). Facts with opened sources: `gemini_ABM_SCRIPT_C13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Pennaiyar Commercial Bank, Hosur: Gajendran, Kalaivani; Hosur Precision Gears, Sivakumar.
@@ -122,7 +122,7 @@ N026 · A supplier brings a fifteen-lakh-rupee usance bill payable in one hundre
 
 N027 · Calculate the discount amount and the net proceeds credited to the supplier.
 
-> 1 C: "N: 'Find Discount & Net Proceeds'" · H: 10 s
+> 1 C: "N: 'Find Discount & Net Proceeds'" · H: 20 s
 
 N028 · First, fifteen lakh times ten per cent gives one lakh fifty thousand rupees for a full year; multiply by one hundred forty-six and divide by three hundred sixty-five to get sixty thousand rupees of discount.
 
@@ -248,7 +248,7 @@ N057 · Crucially, under the twenty-twenty-six Directions, acceptance creates an
 
 > 1 C: "N: 'Para 15(i): Buyer's unconditional duty to pay — NO set-offs for quality disputes'"
 
-N058 · At the same time, Tejal gives a declaration that those pumps are not already financed or charged to another bank, and the platform files the assignment with CERSAI and notifies both working-capital banks so nobody double-finances the same invoice.
+N058 · At the same time, Tejal gives a declaration that those pumps are not already financed or charged to another bank, and the platform records the assignment with CERSAI, the central registry of securities, and notifies both working-capital banks so nobody double-finances the same invoice.
 
 > 1 C: "N: 'Double-finance guard: Seller undertaking + CERSAI filing + intimation to CC banks'"
 
@@ -268,7 +268,7 @@ N062 · Now the question this whole platform turns on: if Western Agro Tractors 
 
 > 1 C: "N: 'THE BIG TRAP: Buyer defaults on Day 73 — who bears the loss?'" · H: 5 s
 
-N063 · Under Paragraph Twenty of the RBI TReDS Directions, two thousand twenty-six, every Factoring Unit discounted on TReDS is strictly without recourse to the seller — nobody can come back to Sarang Pumps for a single rupee.
+N063 · Under RBI's TReDS Directions of two thousand twenty-six, every Factoring Unit discounted on TReDS is strictly without recourse to the seller — nobody can come back to Sarang Pumps for a single rupee.
 
 > 1 C: "N: 'Para 20: Strictly WITHOUT RECOURSE to MSME Seller — Financier bears buyer default'"
 
@@ -288,21 +288,13 @@ N067 · Second, financiers may trade discounted Factoring Units in a secondary m
 
 > 1 C: "N: '2026 Rule 2 (Para 19): Secondary market — financiers can rediscount FUs to other financiers'"
 
-N068 · Third, if a financier buys credit insurance on TReDS, the insurance premium can never be charged to the MSME seller, and credit insurance does not count as a Credit Risk Mitigant for prudential capital relief.
+N068 · Third, if a financier buys credit insurance on TReDS, the insurance premium can never be charged to the MSME seller, and credit insurance does not count as a Credit Risk Mitigant. In plain words, the financier must still keep the same capital for this loan.
 
 > 1 C: "N: '2026 Rule 3 (Para 21): Insurance premium NEVER on seller; NOT a Credit Risk Mitigant (CRM)'"
 
 N069 · One last pair of terms from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables — on TReDS always without recourse — whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
 
 > 1 C: "N: 'Factoring (short-term receivables) vs. Forfaiting (medium/long-term export receivables, without recourse)'"
-
-N070 · Quick check: on TReDS, if a large corporate buyer defaults on the due date, can the winning financier recover the money from the MSME seller or from the TReDS operator?
-
-> 1 C: "N: 'Check: Corporate buyer defaults on TReDS — can financier recover from MSME or TReDS?'" · H: 5 s
-
-N071 · Neither — TReDS discounting is strictly without recourse to the MSME seller, and buyer default is not the responsibility of the TReDS platform; the financier bears the buyer's credit risk.
-
-> 1 C: "N: 'Answer: Neither — Financier bears buyer default risk (without recourse to MSME)'"
 
 ## Case Study — Pennaiyar Commercial Bank, Hosur
 
@@ -340,7 +332,7 @@ N079 · Second, once Coromandel accepts the twenty-lakh-rupee, seventy-three-day
 
 N080 · Question two: calculate the discount deducted and the net amount credited to Sivakumar's bank account.
 
-> 1 C: "N: 'Case Q2: Discount and Net Proceeds on basic calculator?'" · H: 10 s
+> 1 C: "N: 'Case Q2: Discount and Net Proceeds on basic calculator?'" · H: 20 s
 
 N081 · Press twenty lakh times nine per cent equals one lakh eighty thousand rupees; multiply by seventy-three and divide by three hundred sixty-five to get thirty-six thousand rupees of discount, leaving nineteen lakh sixty-four thousand rupees net.
 
@@ -374,7 +366,7 @@ N088 · Question four: does RBI's twenty-twenty-six TReDS Direction permit charg
 
 > 1 C: "N: 'Case Q4: Insurance premium on seller & CRM benefit allowed?'" · H: 7 s
 
-N089 · No to both: Paragraph Twenty-One clearly states that insurance premium shall not be levied on the seller, and credit insurance shall not be treated as a Credit Risk Mitigant for prudential benefits.
+N089 · No to both. The premium can never be charged to the seller, and the insurance does not reduce the capital that the financier must keep.
 
 > 1 C: "N: 'Answer Q4: No to both — Premium barred on seller; NOT a CRM (Para 21)'"
 
@@ -400,7 +392,7 @@ N094 · Discounting a bill just because the drawer is a known customer without v
 
 ## Quick-Fire Past-Exam Round
 
-N095 · Five short past-exam checks now on angles neither Kolhapur nor Hosur tested yet.
+N095 · The Hosur file is closed. Five short ones to finish, and all of them have come up in past exams.
 
 > 1 C: "N: 'Quick-Fire Round · 5 fresh past-exam angles'"
 
@@ -416,7 +408,7 @@ N098 · Two: when the corporate buyer — instead of the MSME seller — initiat
 
 > 1 C: "N: 'QF 2: Buyer uploads the Factoring Unit — name of the transaction?'" · H: 5 s
 
-N099 · Reverse Factoring, as defined in Paragraph Three of the twenty-twenty-six TReDS Directions.
+N099 · Reverse factoring.
 
 > 1 C: "N: 'Answer: Reverse Factoring (Para 3(iii))'"
 
@@ -446,9 +438,9 @@ N105 · No — RBI guidelines explicitly bar banks from entering into Repo trans
 
 ## Closing Recall and Next Step
 
-N106 · Before Tejal logs off TReDS, pause and pull four firm rules from memory: which bill is purchased versus discounted, which bill RBI bans outright, what buyer turnover mandates TReDS onboarding, and who bears default risk on TReDS.
+N106 · Four things from memory. Which bill is purchased, and which is discounted? Which bill does RBI ban outright? From what turnover must a buyer join TReDS? And who bears the loss if the buyer does not pay?
 
-> 1 C: "N: 'Recall 4 core rules from memory'" · H: 8 s
+> 1 C: "N: 'Recall 4 core rules from memory'" · H: 15 s
 
 N107 · Check yourself: demand bills are purchased and usance bills are discounted; accommodation bills with no goods are strictly banned; corporates above two hundred fifty crore rupees turnover and all CPSEs must join TReDS; and TReDS is strictly without recourse to the MSME seller.
 
@@ -460,7 +452,7 @@ N108 · Next time an MSME customer walks up to your desk holding a long-dated in
 
 N109 · And here is your question before we meet again: what if a buyer does not want cash today, only the bank's written promise to pay if the buyer defaults — how do Bank Guarantees and Letters of Credit work?
 
-> 1 C: "N: 'Next class question: How do Bank Guarantees & Letters of Credit work?'" · H: 5 s
+> 1 C: "N: 'Next class question: How do Bank Guarantees & Letters of Credit work?'" · H: 2 s
 
 N110 · Pack away Tejal's seventy-three-day tractor invoice, keep that three-hundred-sixty-five-day calculator chain handy, and next time we step onto the non-fund side of the credit counter.
 
