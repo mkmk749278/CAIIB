@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""make.py <IEIFS|PPB|AFM|RBWM> <papers|pages> <folder> <out.md>: fill RECALLS_r1_template.md for one batch of input files."""
+"""make.py <IEIFS|PPB|AFM|RBWM> <papers|pages|late> <folder> <out.md>: fill RECALLS_r1_template.md for one batch of input files."""
 import sys, re
 from pathlib import Path
 p, kind, folder, out = sys.argv[1:]; here = Path(__file__).parent

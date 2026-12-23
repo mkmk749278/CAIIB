@@ -10,7 +10,9 @@ subprocess.run([D, 'rclone', 'copy', f'gd:_gemini/handoff/JAIIB_{paper}_{kind}',
 syl = set(re.findall(r'^- ([A-D]\d+\.\d+) ', (ROOT / f'research/jaiib/{paper.lower()}/syllabus_official.md').read_text(), re.M))
 rows, bad = [], []
 for f in sorted(box.glob('from_gemini*')):
-    t = f.read_text(encoding='utf-8-sig', errors='replace').replace('\r', ''); i = n = 0
+    t = f.read_text(encoding='utf-8-sig', errors='replace').replace('\r', ''); n = 0
+    t = re.sub(r'\\([-\\`*_{}\[\]()#+.!|>~=<:$&@%/])', r'\1', t)  # Google Docs export escapes; two spaces end each line
+    t = re.sub(r'(?m) +$', '', t)
     for block in re.split(r'(?m)^(?=cycle,exam_date)', t)[1:]:
         block = re.split(r'(?m)^```', block)[0]
         for r in csv.reader(io.StringIO('\n'.join(l for l in block.split('\n')[1:] if l.strip()))):
