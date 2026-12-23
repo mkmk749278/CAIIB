@@ -1,6 +1,6 @@
 # B08 · "What Do People Want?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 all 8 or 9, every fix made · · Gemini r1, read in full and corrected by Claude
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Gemini r1, read in full and corrected by Claude
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B08 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B07b → B08 → B08b → B09.
 

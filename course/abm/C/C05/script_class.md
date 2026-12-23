@@ -1,6 +1,6 @@
 # ABM Script — Financial Statements: Balance Sheet and Profit & Loss (r2)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C05_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1 to C2.5 (reading the accounts). Facts with opened sources: `gemini_ABM_SCRIPT_C05_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
@@ -349,7 +349,7 @@ N083 · Now subtract depreciation of eighty lakh rupees, which brings us to two 
 
 > 83 N: "EBITDA ₹350L − Depreciation ₹80L = EBIT ₹270L"
 
-N083a · Hold on at that eighty lakh. How did the accountant find it? There are two ways to write a machine off. In the straight line, it loses the same amount every year. In the written down value, it loses a percentage of what is left.
+N083a · Hold on at that eighty lakh. How did the accountant find it? There are two ways to write a machine off. Under the straight line method, it loses the same amount every year. Under the written down value method, it loses a fixed percentage of whatever is left.
 
 > 1 C: "Straight line: same rupees every year · Written down value (WDV): same % of what is left"
 
@@ -427,7 +427,7 @@ N098 · Start with the top three operating lines: net sales are one thousand lak
 
 > 98 N: "Core lines: Sales ₹1,000L · COGS ? · OpEx ₹140L"
 
-N098a · Here the paper does not hand it to you. It gives you the stock figures, and you build it. What was there in the morning, plus what you bought, minus what is still there at night.
+N098a · Here the paper does not hand it to you. It gives you the stock figures, and you build it. What was there in the morning, plus what you bought and the wages paid in the factory, minus what is still there at night.
 
 > 1 C: "Cost of goods sold = opening stock + purchases + direct costs − closing stock"
 
@@ -435,7 +435,7 @@ N098a · Here the paper does not hand it to you. It gives you the stock figures,
 
 N098b · Opening stock ninety, purchases five hundred, factory wages one hundred forty, closing stock eighty. What did the goods cost?
 
-> 1 C: "90 + 500 + 140 − 80 = ?" · H: 10 s
+> 1 C: "90 + 500 + 140 − 80 = ?" · H: 14 s
 
 
 

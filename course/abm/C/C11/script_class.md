@@ -1,6 +1,6 @@
 # C11 · "Four Ways to Size the Limit: Turnover, MPBF, Cash Budget, and Drawing Power" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C11_r1.md`), corrected by Claude; sums and rules checked · cash budget now carries the deficit forward; blind listening r1: 8 / 8 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C11_r1.md`), corrected by Claude; sums and rules checked · cash budget now carries the deficit forward; blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: C3.4. Facts with opened sources: `gemini_ABM_SCRIPT_C11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Purna Bank, Akola: Archana, Girish; Vidarbha Agro Tools, Mr. Kadu.

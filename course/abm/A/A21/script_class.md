@@ -1,6 +1,6 @@
 # A21 · "Growth or the Festival? Seasonal Index, Irregular Shocks, and Forecasting" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A21_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 9 / 8, fixed; r2: 8.5 / 8.5 / 9 / 8.5, fixed
 - Syllabus: A7.4, A7.5, A7.6. Facts with opened sources: `gemini_ABM_SCRIPT_A21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Sone Commercial Bank, Ranchi: Manoj, Pallavi, Vikas.

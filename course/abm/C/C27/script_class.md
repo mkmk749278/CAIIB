@@ -1,6 +1,6 @@
 # C27 · "Which Door, Which Clock: Recovery Options, Restructuring, and RBI's Stressed Assets Framework" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C27_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.3–C8.4 stressed assets: legal forums, compromise, technical write-off, resolution framework. Facts with opened sources: `gemini_ABM_SCRIPT_C27_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Manjra Commercial Bank, Kaij: Anagha, Vinayak; Dhondiba; Wagh Steels.

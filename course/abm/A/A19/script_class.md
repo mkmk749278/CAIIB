@@ -1,6 +1,6 @@
 # A19 · "Turning Two Columns into a Forecast: Linear Regression, the Two Lines, and Standard Error of Estimate" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 8.5 / 8 / 9 / 8.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 8.5 / 8 / 9 / 8.5, fixed
 - Syllabus: A6.2 (regression). Facts with opened sources: `gemini_ABM_SCRIPT_A19_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative); case: Indravati Bank, Jagdalpur: Mukul, Leela, Tushar.

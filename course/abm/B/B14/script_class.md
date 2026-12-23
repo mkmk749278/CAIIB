@@ -1,6 +1,6 @@
 # B14 · "Which Way Out of a Quarrel? Conflict Resolution and Negotiation" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 9/9/9/8.5, every point fixed · from Gemini r1. Part 2 (from_gemini_ABM_SCRIPT_B14_r1_part2.md) accompanies this script with opened primary sources, full bank.csv coverage (B6.6–B6.8 and mis-tagged rows), double-checked rupee sums, and blind-listening log.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B14 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (rows B6.6–B6.8). Course order: B13 → B14 → B15.
 

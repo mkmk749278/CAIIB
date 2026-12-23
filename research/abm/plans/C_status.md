@@ -1,5 +1,7 @@
 # Module C plans: status (2026-12-22)
 
+**LOCKED 23 Dec 2026 (night): all 35 classes.** Past questions: zero misses. Mind map in each. Fresh listeners: every class 8 or more after its fixes. Notes below are history.
+
 Plans: `../inbox/gemini_ABM_PLAN_C_r1.md` (C01–C10), `…_part2.md` (C11–C21), `…_part3.md` (C22–C31 and the audit).
 **24 of 31 lessons accepted. Seven go back to Gemini (r2): C04, C07, C15, C20, C27, C28, C29.** All the arithmetic is right; the faults are rules and missing topics.
 

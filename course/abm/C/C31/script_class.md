@@ -1,6 +1,6 @@
 # C31 · "Who Is Paid First? Liquidation, Section 53 and the Pre-Pack" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C31_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.6 liquidation, Section 53 order of payment, pre-packaged insolvency. Facts with opened sources: `gemini_ABM_SCRIPT_C31_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Adan Commercial Bank, Karanja: Medha, Dagdu; Karanja Cotton Mills, Shilpa Garments.

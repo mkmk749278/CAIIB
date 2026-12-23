@@ -1,6 +1,6 @@
 # D05 · Who does what: from the Board to the branch
 
-- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D05_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: D3.1, D3.2, D3.4, D3.5 organisation of compliance: Board, senior management, Head Office, departments, field, overseas. Facts with opened sources: `gemini_ABM_SCRIPT_D05_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".

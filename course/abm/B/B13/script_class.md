@@ -1,6 +1,6 @@
 # B13 · "Is Every Quarrel Bad? Conflict: Concept, Types, Reasons, and Phases" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/8/9/8.5, every point fixed · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B13 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (B6.1–B6.5) + bank.csv (all B6.1–B6.5 and conflict rows). Course order: B12 → B13 → B14.
 

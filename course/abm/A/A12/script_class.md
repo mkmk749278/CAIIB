@@ -1,6 +1,6 @@
 # A12 · "Reading the Bell: The Normal Curve and the Z Table" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A12_r1.md`), corrected by Claude; every sum checked · blind listening r2: 9 / 9 / 9.5 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A12_r1.md`), corrected by Claude; every sum checked · blind listening r2: 9 / 9 / 9.5 / 9
 - Syllabus: A6.8. Facts with opened sources: `gemini_ABM_SCRIPT_A12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Vamsadhara Bank, Visakhapatnam: Murali, Aruna, Venkatesh.

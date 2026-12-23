@@ -1,6 +1,6 @@
 # B11 · "Is This Rating Fair?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/7.5, r2 9/8.5, every point fixed · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B11 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 & Part 3. Course order: B10b → B11 → B12.
 

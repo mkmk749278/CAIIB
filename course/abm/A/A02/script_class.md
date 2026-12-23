@@ -1,6 +1,6 @@
 # A02 · "From a Drawer of Files to One Table: Collecting Data, Tabulation, and Frequency Distributions" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/8.5, r2 9/9 and 9, every point fixed · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/8.5, r2 9/9 and 9, every point fixed · Gemini 1 draft following ABM_SCRIPT_RULES.md + model_script_B05.md + A_status.md + gemini_ABM_PLAN_A_r1.md §A02
 
 - Plan: gemini_ABM_PLAN_A_r1.md §A02 + A_status.md (wins over plan: teach class width = (highest − lowest) ÷ number of classes with teacher + learner sum; one-way, two-way and many-way tables on a card) + bank.csv A1.5–A1.7 (and mis-tagged A1.1–A1.4 rows). Course order: A01 → A02 → A03.
 

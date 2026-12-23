@@ -1,6 +1,6 @@
 # D01 · "Who Says Not Yet: Compliance Policy, Programme, and Scope" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D01_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D1.1 to D1.4 compliance function: policy, programme, scope. Facts with opened sources: `gemini_ABM_SCRIPT_D01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Sileru Commercial Bank, Warangal: Raghuvir, Naveed, Sumathi.

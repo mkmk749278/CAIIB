@@ -1,5 +1,5 @@
 # B01 · "HRM and HRD: What Each Does" · CLASS EDITION (script r2, with cue sheet)
-- Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9, two small wordings applied; voice page 3 parts
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9, two small wordings applied; voice page 3 parts
 - Plan: gemini_ABM_PLAN_B_r1.md §B01 + B_status.md + gemini_ABM_DEPTH_BD_r1.md (early thinkers timeline: Owen, Babbage, Taylor, Gantt & Gilbreths, Weber, Mayo/Hawthorne, Drucker, Schein; HR Planning demand/supply/gap/remedies). Course order: B01 → B02 → B03.
 - Syllabus: B1.1 (The Perspective — Human Capital in the Knowledge Era, 4 HR evolution waves, VUCA framework & origin, early management thinkers), B1.2 (Relationship between HRM & HRD, core HRM functions & acquisition subsystem, Human Resource Planning: demand forecast, supply forecast, gap, shortage & surplus remedies).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B01_r2_part2.md, rows cited as [F1]–[F12]. Sums: one live HR Planning headcount sum in Chapter 5 (120 - 8 - 4 = 108 supply; 120 + 15 = 135 demand; 135 - 108 = 27 shortage) plus one practice check (90 - 78 = 12 shortage).

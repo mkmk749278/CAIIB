@@ -1,6 +1,6 @@
 # A03 · "One Number for the Whole Table: Arithmetic Mean, Missing Frequency, and Combined Mean" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/8/–/8, every point fixed, r2 8/8/9/8, every point fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A03_r1.md`), corrected by Claude; every sum checked · blind listening r1 7/8/–/8, every point fixed, r2 8/8/9/8, every point fixed
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: A3.1, A3.2. Facts with opened sources: `gemini_ABM_SCRIPT_A03_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".

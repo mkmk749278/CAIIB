@@ -1,6 +1,6 @@
 # B09 · "Who Is Supposed to Do This?" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 9/8/9/9, every fix made · · Gemini r1, read in full and corrected by Claude (cues moved under their lines, pauses added, names changed)
 
 - Syllabus: B3.5: task, position, job and role; job analysis; Role Analysis Technique; Pareek's ten role stresses.
 

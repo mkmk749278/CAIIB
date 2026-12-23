@@ -1,6 +1,6 @@
 # C04b · "Reading from the Back: Auditor's Report, Standards, and Tax Audit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: C2.1, C2.2 (audit reports, accounting standards, legal position). Facts with opened sources: `gemini_ABM_SCRIPT_C04b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".

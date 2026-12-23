@@ -1,6 +1,6 @@
 # A13 · "One Morning at Three Desks: Expected Loss, Value at Risk, and Options" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A13_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A13_r1.md`), corrected by Claude; every sum checked · blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: A6.9, A6.10, A6.11. Facts with opened sources: `gemini_ABM_SCRIPT_A13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Hooghly Commercial Bank, Kolkata: Subir, Anindita, Debashish.

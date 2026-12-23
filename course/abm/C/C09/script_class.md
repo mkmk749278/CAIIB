@@ -1,6 +1,6 @@
 # C09 · "Spotless on Thirty-First March, Cracked by Fifth April: Creative Accounting and Related-Party Transactions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 7.5, fixed; r2: 8 / 8 / 9 / 9, fixed
 - Syllabus: C2.14, C2.15. Facts with opened sources: `gemini_ABM_SCRIPT_C09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhadravati Bank, Belagavi: Avinash, Usha; Malaprabha Cables Limited, Mr. Vasant.

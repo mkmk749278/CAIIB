@@ -1,6 +1,6 @@
 # A16 · "Six Files on the Desk: Estimators, Four Qualities, and Point Estimates" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 8 / 8 / 8.5 / 7, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A16_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7 / 8 / 8 / 8, fixed; r2: 8 / 8 / 8.5 / 7, fixed
 - Syllabus: A7.1, A7.2, A7.3. Facts with opened sources: `gemini_ABM_SCRIPT_A16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kaveri Grameen Bank, Thanjavur: Senthil, Lavanya, Prabhakar.

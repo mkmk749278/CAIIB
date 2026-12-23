@@ -1,6 +1,6 @@
 # C12 · "Software Firms, the Loan System, and Other Working Capital Questions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C12_r1.md`), corrected by Claude; sums and rules checked · software yardstick taught as the earlier RBI circular (Loans and Advances master circular 2.3.17), not in the 2025 Directions; blind listening r1: 8 / 8 / 9 / 9
 - Syllabus: C3.5 (software, loan system, CP). Facts with opened sources: `gemini_ABM_SCRIPT_C12_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Indrayani Commercial Bank, Solapur: Aarti, Milind; Vidyut Cables Limited.

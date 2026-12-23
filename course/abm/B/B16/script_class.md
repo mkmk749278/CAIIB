@@ -1,6 +1,6 @@
 # B16 · "What a Bank Can Learn From Its Own Records" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8.5/9.5/9/9.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B16_r1.md`), form changed and corrected by Claude.
 - Syllabus: B7.6 to B7.9 and the Module B round-up. Facts with opened sources: `gemini_ABM_SCRIPT_B16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · May / June 2027".
 - Story: Narmada Bank, Jaipur Zonal Office and Ajmer branch (illustrative): Raghuveer, Lakshya, Meenal, Devansh. Case: Mahanadi Bank Bilaspur: Pradeep, Nivedita, Rakesh, Shruti.

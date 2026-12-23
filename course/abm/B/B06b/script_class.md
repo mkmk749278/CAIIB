@@ -1,5 +1,5 @@
 # B06b · "Learning, Power, and Teams" · CLASS EDITION (r2, with cue sheet)
-- Status: **c1.1 LOCKED (22 Dec 2026)** · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · Gemini blind listening r1 9 / 8 / 9 / 9, its four wording edits and one longer pause applied (`listener_c1.md`)
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - Syllabus: B3.1 & B3.2 (Locus of Control — Rotter vs Self-Efficacy — Bandura; Learning at Work — Thorndike's Law of Effect, Skinner's Operant Conditioning, Bandura's Social Learning Theory; Perception & Fundamental Attribution Error — Ross; Bases of Power — French & Raven's five bases + reflected power as exam-paper term; Group vs Team; Tuckman's five stages of group development).
 - Facts & Proof: from_gemini_ABM_SCRIPT_B06_r2_part2.md, rows cited as [F14]–[F20] (academic/university pages opened in full; reflected power taught in one line as an exam-paper term without an invented source).

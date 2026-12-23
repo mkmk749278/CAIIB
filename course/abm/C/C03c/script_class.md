@@ -1,6 +1,6 @@
 # C03c · "What a Loan Costs: Base Rate, MCLR and the External Benchmark" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1 (23 Dec 2026) · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come
 - Syllabus: C1.7 (interest rates on advances). Facts: RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025 (28 Nov 2025, id 13149), paras 5, 6, 10–45; method of the marginal cost: RBI/2015-16/273 of 17 Dec 2015, annex (92 % / 8 %); external benchmark start dates: RBI/2019-20/53 (4 Sep 2019) and RBI/2019-20/167 (26 Feb 2020).
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Vaitarna Commercial Bank, Palghar: Mugdha, Sanket.

@@ -1,6 +1,6 @@
 # B04 · "Attitudes and Self-Development" · CLASS EDITION (pilot script r1, with cue sheet)
 
-- Status: **LOCKED c2.1 (22 Dec 2026)** · Gemini draft, read in full and corrected by Claude; blind listening c1 7 / 7, c2 **9 / 8.5 / 9 / 9** (`listener_c2.md`), its three edits applied · first ABM script, the form model for the course.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: LOCKED c2.1 (22 Dec 2026) · Gemini draft, read in full and corrected by Claude; blind listening c1 7 / 7, c2 9 / 8.5 / 9 / 9 (`listener_c2.md`), its three edits applied · first ABM script, the form model for the course.
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B04 + B_status.md + gemini_ABM_DEPTH_BD_r1.md Part 2 (Katz's four functions of attitude, Schutz's FIRO-B, self-awareness tools) & Part 3. Course order: B03 → B04 → B05.
 

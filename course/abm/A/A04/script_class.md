@@ -1,6 +1,6 @@
 # A04 · "When Numbers Multiply or Flip: Geometric Mean, Harmonic Mean, and the Three-Mean Ladder" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A04_r1.md`), corrected by Claude; every sum checked · blind listening r1 8/8/8/8, every point fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A04_r1.md`), corrected by Claude; every sum checked · blind listening r1 8/8/8/8, every point fixed
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: A3.3, A3.4. Facts with opened sources: `gemini_ABM_SCRIPT_A04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".

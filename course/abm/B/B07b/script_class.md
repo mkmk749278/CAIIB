@@ -1,6 +1,6 @@
 # B07b · "The Complaint: Dates, Inquiry and Safeguards" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.1 LOCKED (22 Dec 2026)** · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 LOCKED (22 Dec 2026) · blind listening r1 all 8 or 9, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B07 → B07b → B08.
 

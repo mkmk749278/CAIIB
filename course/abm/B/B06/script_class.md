@@ -1,5 +1,5 @@
 # B06 · "Behaviour at Work and Personality" · CLASS EDITION (r2, with cue sheet)
-- Status: **c2.1 LOCKED (22 Dec 2026)** · Gemini blind listening r2 9 / 9 / 9 / 9, its three wording edits applied (`listener_c2.md`)
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · Gemini blind listening r2 9 / 9 / 9 / 9, its three wording edits applied (`listener_c2.md`)
 - Plan: gemini_ABM_PLAN_B_r1.md §B06 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B05 → B06 → B06b → B07.
 - 2026-12-23: past-question gaps filled (zero-miss check); not locked until the re-check passes.
 - Syllabus: B3.1 (Individual Behaviour at Work — Lewin's B = f(P, E), Kluckhohn & Murray maxim, four factor categories, whole person, Davis & Newstrom four OB models; Left/Right brain hemispheres + modern caveat; Type A & Type B; Trait theories — Allport, Cattell 16PF, Eysenck PEN, Big Five OCEAN; MBTI; Freud's Id/Ego/Superego; Erikson's eight psychosocial stages; Rogers' Self-Concept; Holland's RIASEC personality-job fit).

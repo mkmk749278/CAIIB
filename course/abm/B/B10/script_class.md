@@ -1,6 +1,6 @@
 # B10 · "What Is This Job Worth?" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · Full classroom rewrite matching model_script_B05.md: one idea per beat, desk-prompt → pause → answer → why, ≤ 1 new number per spoken line (outside calculator sums), zero spoken digits, slowed down on 4 core concepts (job evaluation on branch cash officer, wage ladder on one family's month, wages/salary/remuneration, PLI slabs one employee at a time), fresh names & town (Bhopal; Pranav, Ritu, Lokesh, Umesh; Mahanadi Bank Raipur: Harish, Bharti, Charan, Devika). · r2: 9 / 9 / 9 / 9
 
 - Plan: Unit B4.1 & B4.2 · Course order: B09 → B10 → B10b.
 

@@ -1,6 +1,6 @@
 # B07 · "Diversity at Work, and a Safe Workplace: Who and Where" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **c2.1 LOCKED (22 Dec 2026)** · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c2.1 LOCKED (22 Dec 2026) · blind listening r2 9/8/9/9 · · blind listening r1 7/8/9/8, every fix made · · Claude read every line against the Act: dense lists loosened, section 3 and IPC 354A / 354 against BNS 75 / 74 now spoken (the section number is what past exams ask most); base: Gemini r2
 
 - Plan: gemini_ABM_PLAN_B_r1.md §B07 + B_status.md + gemini_ABM_DEPTH_BD_r1.md. Course order: B06 → B07 → B07b → B08.
 

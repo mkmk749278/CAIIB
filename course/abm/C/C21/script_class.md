@@ -1,6 +1,6 @@
 # C21 · "Watching the Loan: Monitoring, Supervision, and Loan Review" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C21_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7.5 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: C6.1, C6.2 monitoring, supervision and loan review. Facts with opened sources: `gemini_ABM_SCRIPT_C21_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Ghataprabha Commercial Bank, Gokak: Ningappa, Shantala, loan review officer Nagendra; borrower Gokak Weaves.

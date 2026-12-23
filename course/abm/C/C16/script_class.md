@@ -1,6 +1,6 @@
 # C16 · "Fine Return on Paper, Empty Hand in Year Two: Project Appraisal — DSCR, Payback, NPV, IRR, and Break-Even" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 9 / 9, fixed
 - Syllabus: C4.2 to C4.4 (project appraisal sums). Facts with opened sources: `gemini_ABM_SCRIPT_C16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Tamiraparani Commercial Bank, Tirunelveli: Murugan, Kayal; Nellai Spice Mills Private Limited, Arumugam.

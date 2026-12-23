@@ -1,6 +1,6 @@
 # C03d · "Micro, Small, Medium: the Limits, the Collateral Rule and the Late Buyer" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1 (23 Dec 2026) · written by Claude for the past-question gap (no ABM class taught it) · not locked: listening and the zero-miss check still to come
 - Syllabus: C1.7 (MSME lending). Facts: RBI Master Direction – Lending to MSME Sector (id 11060, updated 9 Feb 2026), paras 2.1–2.4, 3.2, 4.1, 4.2, 4.4, 4.6, 5.6; S.O. 1364(E) of 21 Mar 2025 (limits), S.O. 2119(E) of 26 Jun 2020 (exports left out, land and building left out); MSMED Act 2006 ss. 2(b), 15, 16, 18; CGTMSE: cover ceiling ₹10 crore from 1 Apr 2025 (Circular 250/2024-25; trust site refuses our fetch, seen through search: re-check at the freeze).
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Savitri Commercial Bank, Mahad: Revati, Prajwal.

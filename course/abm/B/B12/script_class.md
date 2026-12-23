@@ -1,6 +1,6 @@
 # B12 · "Finding What a Rating Cannot See" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 LOCKED (23 Dec 2026)** · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, every point fixed · before that: c2.1 locked first 23 Dec 2026 · blind listening r1 7/8/9/8, every point fixed, r2 9/8.5/9/9 · from Gemini r1.
 
 - Plan: gemini_ABM_PLAN_B_r1_part2.md §B12 + B_status.md + gemini_ABM_DEPTH_BD_r1.md rows B5.3–B5.6. Course order: B11 → B12 → B13.
 

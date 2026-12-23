@@ -1,6 +1,6 @@
 # B15 · "The Staff Records Behind One Login" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8/9/9/8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_B15_r1.md`), form changed and corrected by Claude.
 - Syllabus: B7.1 to B7.5. Facts with opened sources: `gemini_ABM_SCRIPT_B15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module B · DPDP Act 2023: main duties in force 18 months after the Rules of Nov 2025, G.S.R. 843(E) of 13 Nov 2025, so from May 2027 (read in secondary copies only; at the freeze read the gazette text and any 2026 change) · May / June 2027".
 - Story: Narmada Bank, Kochi Zonal Office and Aluva branch (illustrative): Bindu, Tomy, Shaji, Sreeja. Case: Satluj Bank Chandigarh: Gurpreet, Simran, Karan, Parul.
@@ -177,7 +177,7 @@ N038a · A past question calls this first level Transactional e-HRM. It is the s
 
 > 1 N: "Operational = Transactional e-HRM in some papers"
 
-N039 · Screen Two — covering online recruitment, e-learning and e-appraisal — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships and service quality between employees, managers and HR.
+N039 · Screen Two — covering online recruitment, e-learning, e-appraisal and rewards — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships and service quality between employees, managers and HR.
 
 > 1 N: "Middle tier highlighted — Relational e-HRM: e-Recruitment, e-Learning, e-Appraisal, Rewards → Supporting HR interactions & virtual relationships"
 

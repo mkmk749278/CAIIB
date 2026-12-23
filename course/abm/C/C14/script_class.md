@@ -1,6 +1,6 @@
 # C14 · "A Written Promise Instead of Cash: Bank Guarantees and Letters of Credit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, r8, every point fixed · before that: c1.1 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 9 / 9 / 9, fixed
 - Syllabus: C3.8 (non-fund limits: LC and guarantee). Facts with opened sources: `gemini_ABM_SCRIPT_C14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhavani Commercial Bank, Salem: Natarajan, Thenmozhi; Shevaroy Yarn Mills Private Limited, Karthikeyan.
@@ -283,7 +283,7 @@ N046t · In between come five that people mix up. Take them as a ladder. On each
 
 N046u · A machine goes by truck and train. The seller pays the freight and the insurance. Which code is it?
 
-> 1 C: "By truck and train · seller pays freight + insurance → which code?" · H: 6 s
+> 1 C: "By truck and train · seller pays freight + insurance → which code?" · H: 8 s
 
 N046v · CIP. CIF would be the same idea, but only for a ship.
 
@@ -301,7 +301,7 @@ N046e · One other way to pay for that Korean steel instead of an LC is buyer's 
 
 > 1 C: "Buyer's credit = loan from abroad to the importer · non-capital goods: 1 year or operating cycle, whichever is less · capital goods: 3 years"
 
-N046f · The limit is fifty million dollars for one import. For oil, airlines and shipping, one hundred and fifty. And since the big fraud of twenty eighteen, an Indian bank may not give a letter of undertaking or a letter of comfort for it.
+N046f · The limit is fifty million dollars for one import, and one hundred and fifty million dollars for oil, airlines and shipping. And since the big fraud of twenty eighteen, an Indian bank may not give a letter of undertaking or a letter of comfort for it.
 
 > 1 C: "Per import: USD 50 million · oil / gas, airlines, shipping: USD 150 million · LoU and LoC ✗ since March 2018"
 

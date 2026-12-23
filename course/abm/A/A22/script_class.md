@@ -1,6 +1,6 @@
 # A22 · "Four Corners, One Best Mix: Linear Programming with a Graph" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A22_r1.md`), corrected by Claude; every sum checked · blind listening r1: 7.5 / 8 / 9 / 8.5, fixed; r2: 9 / 8.5 / 9 / 9
 - Syllabus: A8.1. Facts with opened sources: `gemini_ABM_SCRIPT_A22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative), as in A01 and A02; case: Kshipra Bank, Ujjain: Devendra, Meenakshi, Harsh.

@@ -1,6 +1,6 @@
 # C20 · "Paying Out the Loan: Consortium, Syndication, Straight-Through Lending, and Co-Lending" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, r8, every point fixed · before that: c1.2 locked first 23 Dec 2026 · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: C5.3 disbursal, consortium, syndication, straight-through processing and co-lending. Facts with opened sources: `gemini_ABM_SCRIPT_C20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhandara Commercial Bank, Bhandara: Ramling, Manjula; borrower Kailash.
@@ -142,7 +142,7 @@ N036a · In CRILC there is one more number. For a current account, banks report 
 
 > 1 C: "CRILC: loans ₹5 crore and above · current account balance ₹1 crore and above"
 
-N037 · Second, the banks must tell each other how the account is running, at least once in every quarter.
+N037 · Now back to the sharing duties. Second, the banks must tell each other how the account is running, at least once in every quarter.
 
 > 1 N: "Para 128(2) · Annex II: Account-conduct exchange among lenders at least quarterly" [F6]
 

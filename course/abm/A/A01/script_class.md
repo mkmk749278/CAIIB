@@ -1,6 +1,6 @@
 # A01 · "What Statistics Is For, and Where It Misleads" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (23 Dec 2026)** · blind listening r1 8.5/8 and 8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A01_r1.md`), form changed and corrected by Claude. Class intervals, width and class mark moved to A02, which teaches them in full.
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r6, then r7, every point fixed · before that: c1.1 locked first 23 Dec 2026 · blind listening r1 8.5/8 and 8.5, every point fixed · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_A01_r1.md`), form changed and corrected by Claude. Class intervals, width and class mark moved to A02, which teaches them in full.
 - Syllabus: A1.1 to A1.4. Facts with opened sources: `gemini_ABM_SCRIPT_A01_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow branch (illustrative): Alka, Dheeraj, Farooq.

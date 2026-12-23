@@ -1,6 +1,6 @@
 # D09 · "One Hundred Twenty Per Cent of Target, Forty Unhappy Borrowers: Compliance Culture and GRC" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 (23 Dec 2026): past-question gaps filled, mind map added; not locked until the zero-miss check passes** · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
+- Status: **LOCKED (23 Dec 2026, night)** · past-question check: zero misses · full mind map · fresh blind listeners: first r5, then r7, every point fixed · before that: c2 (23 Dec 2026): past-question gaps filled, mind map added · c1 was · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D09_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8 / 8 / 8 / 9, fixed
 - Syllabus: D5.1 to D5.3, D5.6 compliance culture, GRC, why compliance programmes fail. Facts with opened sources: `gemini_ABM_SCRIPT_D09_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kalpathy Bank, Palakkad: Shailaja, Satyajit, Pradyumna.
