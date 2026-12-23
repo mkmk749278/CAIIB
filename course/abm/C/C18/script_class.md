@@ -1,6 +1,6 @@
 # C18 · "Loan Papers, Limitation, and Guarantors" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C18_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C18_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C5.1 documentation, limitation and guarantees. Facts with opened sources: `gemini_ABM_SCRIPT_C18_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Girna Commercial Bank, Jalgaon: Hemraj, Vilasini; borrower Sukhdev, guarantor Nivrutti.
@@ -120,7 +120,7 @@ N029 · And if the bank loses the papers? It must help the borrower get duplicat
 
 > 1 C: "Lost / damaged originals → Bank bears duplicate cost · 60 days total before ₹5,000/day"
 
-N030 · Now back to stamps. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
+N030 · One more check on stamps, before we leave them. A borrower signed a promissory note with no revenue stamp. Two years later the bank offers to pay ten times the duty as a penalty. Will the court accept the note?
 
 > 1 N: "Unstamped DPN + offer to pay 10× penalty → Admitted?" · H: 5 s
 
@@ -216,7 +216,7 @@ N053 · If you got the year twenty-nine, you added three years to the old last d
 
 ## Chapter Three · The Third-Party Guarantor: Liability and Discharge
 
-N054 · Back at Sarang Pumps's table, Mr. Mohite is about to sign a personal guarantee alongside the company's term loan agreement, and he pauses to ask Vaishali what that extra signature really binds him to.
+N054 · Back at the table with Sarang Pumps, Mr. Mohite is about to sign a personal guarantee alongside the company's term loan agreement, and he pauses to ask Vaishali what that extra signature really binds him to.
 
 > 1 S: Mr. Mohite pausing with his pen over the Guarantee Deed
 

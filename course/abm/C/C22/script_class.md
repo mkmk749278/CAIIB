@@ -1,6 +1,6 @@
 # C22 · "Credit Risk: Where It Comes From and What Softens It" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C22_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 9 / 9, fixed; r2 asked
 - Syllabus: C7.1–C7.3 credit risk: sources, measurement, mitigation. Facts with opened sources: `gemini_ABM_SCRIPT_C22_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Aghanashini Commercial Bank, Kumta: Ganapati, Samina, Vidya.
@@ -68,7 +68,7 @@ N017 · Something has. A weaker borrower should pay a higher rate. If the bank h
 
 > 1 N: "Migration / Spread Risk hurts value and capital BEFORE a single payment is missed"
 
-N018 · This is migration risk, also called spread risk. Migration here means moving down the rating ladder.
+N018 · This is migration risk. Migration here means moving down the rating ladder. It is also called spread risk, because a weaker borrower must pay a bigger spread, the extra interest above the base rate.
 
 > 1 C: "Key point: Downgrade = immediate value drop & higher risk weight even at 0 days past due"
 
@@ -310,27 +310,31 @@ N078 · So far we have looked at single loans. Now look at the whole bank. Every
 
 > 1 S: Vaishali opening Bhima Bank's Board-approved Credit Risk Management binder
 
-N079 · That is why RBI wants each bank to have a credit risk policy, approved by its Board. It covers things like country risk, valuation and borrowers with foreign currency loans.
+N079 · That is why RBI wants each bank to have a credit risk policy, approved by its Board. Let us take three things from such a policy.
 
 > 1 C: "RBI Governance: Comprehensive Board-approved Credit Risk Management Policy"
 
-N080 · And the bank must judge every loan itself. It cannot lean on a report from the borrower's own consultant.
+N080 · First, the bank must judge every loan itself. It cannot lean on a report from the borrower's own consultant.
 
 > 1 N: "Independent appraisal (no reliance on borrower's consultants) + Credit Audit reviews CRM policy effectiveness"
 
-N081 · From five crore rupees, a borrower who is not an individual also needs a Legal Entity Identifier, LEI. It is a code of twenty characters, the same all over the world.
+N081 · To do that, it must know exactly who the borrower is. Two companies can have almost the same name. So from five crore rupees, a borrower who is not an individual needs a Legal Entity Identifier, LEI. It is one code of twenty characters, and it is the same all over the world.
 
 > 1 C: "₹5 crore threshold: 20-digit LEI mandatory for non-individual borrowers · CRILC reporting starts at ₹5 crore"
 
-N082 · Panhala Castings has its dollar loan open. If the dollar goes up, the loan grows. For such borrowers the bank must work out how much they could lose, and if it is a lot, keep extra provision and capital.
+N082 · Second, borrowers with foreign money. You remember Panhala Castings: a dollar loan, and no protection. If the dollar goes up, it owes more rupees. For such borrowers the bank must work out how much they could lose, and if it is a lot, keep extra provision and capital.
 
 > 1 N: "UFCE: measure potential FX loss vs EBID → incremental provisioning (20–80 bps) & +25% pts risk weight above 75%"
 
-N083 · Now the limits on one name. You met them in the class on what a bank may not lend, so let us see what stayed with you.
+N090 · Third, countries. When the bank's exposure to one country reaches one per cent of its total assets, it needs its own rating of that country, and looks at it again at least once a year.
+
+> 1 C: "Country Risk: ≥ 1% of total assets triggers policy & internal rating (annual review) · Cap ≤ regulatory capital (excl. insignificant risk)"
+
+N083 · And then the limits on one name. You met them in the class on what a bank may not lend. Two of them you must know even in your sleep.
 
 > 1 S: Vaishali drawing a stepped ladder of percentage caps on the whiteboard
 
-N084 · They all stand on Tier One capital, not on the total capital.
+N084 · Both stand on Tier One capital, not on the total capital.
 
 > 1 C: "LEF Base: Eligible Capital Base = Effective Tier 1 Capital (NOT Tier 1 + Tier 2)"
 
@@ -342,18 +346,6 @@ N087 · A group of connected borrowers: twenty-five per cent, and the Board cann
 
 > 1 C: "Group of Connected Counterparties Cap: 25% of Tier 1 (hard cap, no +5%)"
 
-N088 · A finance company, an NBFC: twenty per cent, and twenty-five for a group of them. Another bank: twenty-five.
-
-> 1 C: "Tier 1 Specialist Caps: Interbank 25% · Single regular NBFC 20% · Connected NBFC group 25%"
-
-N089 · One exception is on a different base. If at least half of an NBFC's business is gold loans, the limit is seven and a half per cent of the bank's total capital, Tier One and Tier Two. It can go up to twelve and a half, if the extra money is lent on for infrastructure.
-
-> 1 C: "Gold-loan NBFC Exception: 7.5% of Total Capital Funds (12.5% with 5% infrastructure on-lending)"
-
-N090 · And for a country? When the bank's exposure to one country reaches one per cent of its total assets, it needs a policy for country risk and its own rating of that country, reviewed at least once a year.
-
-> 1 C: "Country Risk: ≥ 1% of total assets triggers policy & internal rating (annual review) · Cap ≤ regulatory capital (excl. insignificant risk)"
-
 N092 · A bank has total capital of seven hundred fifty crore rupees. Of this, Tier One is five hundred crore. How much can it normally lend to one company?
 
 > 1 C: "Check: Total Capital = ₹750 cr · Tier 1 Capital = ₹500 cr · Normal single-borrower cap?" · H: 12 s
@@ -361,6 +353,10 @@ N092 · A bank has total capital of seven hundred fifty crore rupees. Of this, T
 N093 · Twenty per cent of five hundred crore, one hundred crore rupees. If you got one hundred fifty, you used the total capital.
 
 > 1 B: "500 × 0.20 = ₹100 crore (Tier 1 base, NOT ₹750 cr total capital)"
+
+N088 · A finance company also stands at twenty per cent, and another bank at twenty-five. The one trap is a finance company whose main business is gold loans. For it the limit is much smaller, seven and a half per cent, and it is taken on the total capital.
+
+> 1 C: "NBFC 20 % (group 25 %) · bank 25 % of Tier 1 · NBFC with 50 % or more in gold loans: 7.5 % of TOTAL capital (12.5 % if the extra is on-lent for infrastructure)"
 
 ## Chapter 5 · Kumta Branch Case Study (Five Questions)
 
@@ -394,7 +390,7 @@ N100 · They are one connected group. Twenty-five per cent of six hundred crore 
 
 N101 · Question four: a company wants the bank to give a guarantee for its bonds, as Partial Credit Enhancement. The bonds are rated double B plus. Can Samina agree?
 
-> 1 C: "Case Q4: Infrastructure firm seeks Bank Guarantee as PCE on a BB+ bond — permissible?" · H: 7 s
+> 1 C: "Case Q4: Infrastructure firm seeks Bank Guarantee as PCE on a BB+ bond — permissible?" · H: 11 s
 
 N102 · No, for two reasons. It cannot be a guarantee. And double B plus is below triple B minus.
 

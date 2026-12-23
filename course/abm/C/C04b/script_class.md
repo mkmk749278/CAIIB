@@ -1,6 +1,6 @@
 # C04b · "Reading from the Back: Auditor's Report, Standards, and Tax Audit" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C04b_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 9 / 9 / 9.5 / 9.5, fixed
 - Syllabus: C2.1, C2.2 (audit reports, accounting standards, legal position). Facts with opened sources: `gemini_ABM_SCRIPT_C04b_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Noyyal Commercial Bank, Erode: Subramanian, Gayathri, Selvam; Bhavanisagar Spices Private Limited, Nandakumar.
@@ -38,7 +38,7 @@ N007 · Pull up a chair at the Kolhapur credit table, and let us open an audited
 
 > 7 S: Vaishali and Omkar seated at the Kolhapur credit desk
 
-N008 · By the end of this class, you will know how to read an audited annual report from the back page forward and spot the red flags that protect a lender.
+N008 · We go through those back pages one after another, and look for the red flags that protect a lender.
 
 > 8 M: Lesson compass — "Opinions · CARO Remarks · AS & Ind AS · Legal & Tax Audit"
 
@@ -512,7 +512,7 @@ N122 · Their total receipts are six hundred fifty lakh rupees with twenty-six l
 
 N123 · Under Section sixty-three of the Income-tax Act, two thousand twenty-five, is a tax audit mandatory for Perundurai Agro Traders?
 
-> 123 C: "Case Q5: Is a tax audit mandatory?" · H: 25 s
+> 123 C: "Case Q5: Is a tax audit mandatory?" · H: 35 s
 
 N124 · No, a tax audit is not mandatory. Check cash receipts first: twenty-six divided by six hundred fifty times one hundred equals four per cent.
 
