@@ -1,6 +1,6 @@
 # A19 · "Turning Two Columns into a Forecast: Linear Regression, the Two Lines, and Standard Error of Estimate" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_A19_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2: 8.5 / 8 / 9 / 8.5, fixed
 - Syllabus: A6.2 (regression). Facts with opened sources: `gemini_ABM_SCRIPT_A19_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module A · May / June 2027".
 - Story: Gomti Bank, Lucknow (illustrative); case: Indravati Bank, Jagdalpur: Mukul, Leela, Tushar.
@@ -161,7 +161,7 @@ N034a · The third way is for a question that gives the correlation. Multiply it
 
 ## Rearranging a Jumbled Line, Increments, and Units
 
-N035 · Later that afternoon, Kalpana's analyst forwards an old deposit equation written in jumbled accounting form, five Y minus twenty X minus one hundred equals zero, and Alka wants to know how much extra spend X is needed to lift deposits Y by twenty-eight units.
+N035 · Sometimes the exam does not give you data at all. It gives a finished line, but in a jumbled form. Kalpana's analyst sends one just like that: five Y minus twenty X minus one hundred equals zero, and Alka wants to know how much extra spend X is needed to lift deposits Y by twenty-eight units.
 
 > 35 S: Alka reads analyst email · B: "5Y − 20X − 100 = 0 · Target ΔY = 28 → Find ΔX"
 
@@ -433,7 +433,7 @@ N104 · Eighteen per cent sits close to Jagdalpur's fourteen per cent average, w
 
 > 104 N: "Q2: 49.60% at X = 18% · X = 50% = risky extrapolation"
 
-N105 · Third, Audit Officer Tushar wants to know how tightly credit growth and bad-loan growth move together before filing his regional audit note: using covariance sixty, standard deviation of X five, and standard deviation of Y fifteen, compute the correlation coefficient r.
+N105 · Third, Audit Officer Tushar wants to know how tightly credit growth and bad-loan growth move together before filing his regional audit note: using covariance sixty, standard deviation of X five, and standard deviation of Y fifteen, find the correlation r. Remember, it is the covariance divided by the two standard deviations multiplied together.
 
 > 105 C: "Case Q3: Compute r | Cov = 60, σ_x = 5, σ_y = 15" · H: 10 s
 
@@ -487,7 +487,7 @@ N117 · Question two: the line of Y on X is Y equals two plus two X, and the lin
 
 > 117 C: "Q2: Y = 2 + 2X and X = 1 + 0.4Y → Find (x̄, ȳ)" · H: 40 s
 
-N118 · Both lines pass through the two means, so solve them together. In the second line, put two plus two X in place of Y. Zero point four times two is zero point eight, and zero point four times two X is zero point eight X. So X equals one point eight plus zero point eight X.
+N118 · Both lines pass through the two means, so solve them together. In the second line, put two plus two X in place of Y. Zero point four times two is zero point eight, and zero point four times two X is zero point eight X. Add the one that was already there. So X equals one point eight plus zero point eight X.
 
 > 118 B: "X = 1 + 0.4(2 + 2X) = 1.8 + 0.8X → 0.2X = 1.8 → x̄ = 9 · ȳ = 2 + 18 = 20 · check: 1 + 0.4 × 20 = 9 ✓"
 

@@ -1,6 +1,6 @@
 # C08 · "The Ratios a Banker Looks At" · CLASS EDITION (c1, rewritten for the ear, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c2 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2 asked
 - Syllabus: C2.4, C2.5 (ratio analysis, DuPont). Facts with opened sources: `gemini_ABM_SCRIPT_C08_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Sina Commercial Bank, Barshi: Rukmini, Meghana; Siddheshwar Gears.
@@ -10,408 +10,380 @@
 
 ## Warm-up
 
-N001 · Imagine two factories sitting across Vaishali's desk at Bhima Bank in Kolhapur, and both show the same net profit of one crore rupees.
+N001 · Two factories made the same profit last year: one crore rupees each. One of them will grow. The other will miss its next instalment.
 
-> 1 C: "S: Title card 'The Ratios a Banker Looks At' · CAIIB Advanced Bank Management · Module C · May / June 2027 · Two folders, both Net Profit ₹1 cr"
+> 1 S: "Title card 'The Ratios a Banker Looks At' · CAIIB Advanced Bank Management · Module C · May / June 2027 · Two folders, both Net Profit ₹1 cr"
 
-N002 · Welcome to class. One of those factories is healthy and ready to grow, while the other is weeks away from bouncing its next instalment.
+N002 · Good to see you. The profit is the same, so the profit cannot tell you which is which.
 
-> 1 C: "S: Vaishali's desk · Folder A glowing steady vs Folder B flashing cash warning"
+> 1 S: "Vaishali's desk · Folder A glowing steady vs Folder B flashing cash warning"
 
-N003 · Raw profit hides that gap because a single rupee figure never tells you how much capital earned it or how much cash is actually free this month.
+N003 · It does not say how much money was needed to earn it. And it does not say how much cash is free this month.
 
-> 1 C: "N: Profit alone hides capital used & short-term cash pressure"
+> 1 N: "Profit alone hides capital used & short-term cash pressure"
 
-N004 · That answers our last question: once statements are rearranged into clean Credit Monitoring Arrangement numbers, four families of ratios expose a borrower's true health in minutes.
+N004 · Ratios say it. Last time we rearranged the balance sheet of Sarang Pumps, and you had to think which ratios we would take from it.
 
-> 1 C: "C: Four Ratio Families · Liquidity · Leverage & Coverage · Activity · Profitability (DuPont)"
+> 1 C: "Five questions: 1. This year's bills · 2. Whose money · 3. Interest and instalment · 4. How fast · 5. How much it earns"
 
-N005 · Today we sit with Vaishali, Omkar, and Tejal as they run Sarang Pumps' rearranged numbers through all four families, and by the end you will read any borrower's ratios with calm clarity.
+N005 · Vaishali has five questions for Tejal, Mr. Mohite's daughter, who keeps the accounts. Each question is one family of ratios. Omkar will do the sums.
 
-> 1 C: "S: Bhima Bank, Kolhapur · Vaishali, Omkar, and Tejal opening Sarang Pumps' clean CMA sheet"
+> 1 S: "Bhima Bank, Kolhapur · Vaishali, Omkar, and Tejal opening Sarang Pumps' clean CMA sheet"
 
 ## Can It Pay This Month: Current and Quick Ratios
 
-N006 · Vaishali pushes Sarang Pumps' rearranged sheet across the table to Tejal and asks the first banker's question — whether the workshop can pay the bills falling due this year.
+N006 · The first question: can you pay the bills that fall due this year? Tejal looks at the sheet.
 
-> 1 C: "S: Vaishali asking Tejal: 'Can Sarang Pumps pay this year's bills?'"
+> 1 S: "Vaishali asking Tejal: 'Can Sarang Pumps pay this year's bills?'"
 
-N007 · That question belongs to Liquidity Ratios, and the first measure is the Current Ratio — Current Assets divided by Current Liabilities.
+N007 · This is liquidity. The first ratio is the current ratio: current assets divided by current liabilities.
 
-> 1 C: "C: Current Ratio = Current Assets ÷ Current Liabilities"
+> 1 C: "Current Ratio = Current Assets ÷ Current Liabilities"
 
-N008 · On Sarang Pumps' rearranged sheet, Current Assets stand at four hundred lakh rupees, and Current Liabilities stand at three hundred twenty lakh rupees.
+N008 · Sarang Pumps has current assets of four hundred lakh rupees and current liabilities of three hundred twenty.
 
-> 1 C: "B: Sarang Pumps (CMA) · Current Assets ₹400 L · Current Liabilities ₹320 L"
+> 1 B: "Sarang Pumps (CMA) · Current Assets ₹400 L · Current Liabilities ₹320 L"
 
-N009 · Let us run that on the basic calculator: press four hundred, divide by three hundred twenty, and your display reads one point two five.
+N009 · Four hundred divided by three hundred twenty is one point two five.
 
-> 1 C: "G: 400 ÷ 320 = 1.25"
+> 1 G: "400 ÷ 320 = 1.25"
 
-N010 · Check it backwards: one point two five times three hundred twenty brings you right back to four hundred.
+N011 · Are they breaking a rule, asks Omkar. It is below one point three three.
 
-> 1 C: "N: Check: 1.25 × 320 = 400 ✓"
+> 1 S: "Omkar pointing at 1.25 vs 1.33 on the sheet"
 
-N011 · Omkar frowns and asks whether Sarang Pumps broke a law by sitting below one point three three.
+N012 · No. One point three three comes from the Second Method of Lending, where one quarter of the current assets must be paid from long-term money. It is a yardstick, not a law.
 
-> 1 C: "S: Omkar pointing at 1.25 vs 1.33 on the sheet"
+> 1 C: "1.33 Current Ratio = Second Method of Lending yardstick (25% NWC), NOT a law"
 
-N012 · Careful here, Vaishali tells him: one point three three is a working-capital yardstick from the Second Method of Lending, where at least a quarter of current assets comes from long-term funds — it is not a statutory law.
+N013 · But now think of a bad month. No pumps are sold, and the stock just sits in the shed.
 
-> 1 C: "C: 1.33 Current Ratio = Second Method of Lending yardstick (25% NWC), NOT a law"
+> 1 S: "Sarang Pumps finished-pump shed in Shiroli · stock crates stacked"
 
-N013 · Now Vaishali asks a sharper question — what happens if pump sales slow down next month and stock sits unsold in the shed.
+N014 · For this we have the quick ratio, also called the acid-test ratio. From the current assets, take out the stock and the prepaid expenses. Then divide by the current liabilities.
 
-> 1 C: "S: Sarang Pumps finished-pump shed in Shiroli · stock crates stacked"
+> 1 C: "Quick Ratio = (Current Assets − Inventory − Prepaid) ÷ Current Liabilities"
 
-N014 · To test that, bankers use the Quick Ratio, also called the Acid-Test Ratio: take Current Assets, subtract inventory and prepaid expenses, and divide by Current Liabilities.
+N015 · Stock goes out because it must first be sold, and that takes time.
 
-> 1 C: "C: Quick Ratio = (Current Assets − Inventory − Prepaid) ÷ Current Liabilities"
+> 1 N: "Inventory removed — slowest current asset to turn into cash"
 
-N015 · We take inventory out because stock takes time to sell and turn into cash.
+N016 · But debtors stay in. Those pumps are already sold; only the money has to come.
 
-> 1 C: "N: Inventory removed — slowest current asset to turn into cash"
+> 1 G: "Stock leaves Quick Assets · Debtors stay IN"
 
-N016 · Notice what stays inside Quick Assets: trade debtors stay in, because those goods are already sold and invoices are already raised.
+N018 · Sarang Pumps has one hundred eighty lakh rupees of stock in that four hundred.
 
-> 1 C: "G: Stock leaves Quick Assets · Debtors stay IN"
+> 1 B: "Sarang Pumps · CA ₹400 L − Stock ₹180 L = Quick Assets ₹220 L · CL ₹320 L"
 
-N017 · Hold that first memory line: stock leaves Quick Assets; debtors stay inside.
+N019 · Four hundred minus one hundred eighty is two hundred twenty.
 
-> 1 C: "N: Hook 1 · 'Stock leaves Quick Assets; debtors stay inside'"
+> 1 G: "Quick Assets = 400 − 180 = ₹220 L"
 
-N018 · On Sarang Pumps' board, Current Assets are four hundred lakh rupees, clean stock is one hundred eighty lakh rupees, and Current Liabilities are three hundred twenty lakh rupees.
+N020 · Divide by three hundred twenty, and you get zero point six nine.
 
-> 1 C: "B: Sarang Pumps · CA ₹400 L − Stock ₹180 L = Quick Assets ₹220 L · CL ₹320 L"
+> 1 G: "Quick Ratio = 220 ÷ 320 = 0.69"
 
-N019 · On your calculator, four hundred minus one hundred eighty leaves two hundred twenty lakh rupees of Quick Assets.
+N021 · That is thin. If one big dealer pays two weeks late, says Vaishali, you will have trouble with the wages.
 
-> 1 C: "G: Quick Assets = 400 − 180 = ₹220 L"
+> 1 S: "Vaishali questioning Tejal on thin daily cash (QR 0.69)"
 
-N020 · Now divide two hundred twenty by three hundred twenty, and your display shows zero point six nine.
+N022 · You try. A workshop has current assets of one hundred fifty lakh rupees, and sixty of that is stock. Its current liabilities are one hundred lakh. What are the current ratio and the quick ratio?
 
-> 1 C: "G: Quick Ratio = 220 ÷ 320 = 0.69"
+> 1 B: "Learner Sum 1 · CA ₹150 L (Inventory ₹60 L) · CL ₹100 L → Find CR & QR" · H: 20 s
 
-N021 · Vaishali looks up at Tejal and points out the risk: with a Quick Ratio of zero point six nine, if one large distributor delays payment by two weeks, wages and supplier cheques will feel the squeeze immediately.
+N023 · The current ratio is one point five.
 
-> 1 C: "S: Vaishali questioning Tejal on thin daily cash (QR 0.69)"
+> 1 G: "CR = 150 ÷ 100 = 1.50"
 
-N022 · Your turn on the basic calculator. A workshop has Current Assets of one hundred fifty lakh rupees, including sixty lakh rupees of inventory, and Current Liabilities of one hundred lakh rupees. Find both the Current Ratio and the Quick Ratio?
+N024 · Without the stock, ninety lakh is left.
 
-> 1 C: "B: Learner Sum 1 · CA ₹150 L (Inventory ₹60 L) · CL ₹100 L → Find CR & QR" · H: 10 s
+> 1 G: "Quick Assets = 150 − 60 = ₹90 L"
 
-N023 · Check your display. Current Ratio is one hundred fifty divided by one hundred, which equals one point five zero.
+N025 · So the quick ratio is zero point nine. The first one looked very comfortable. The second one shows how much of it was stock.
 
-> 1 C: "G: CR = 150 ÷ 100 = 1.50"
-
-N024 · For the Quick Ratio, subtract sixty from one hundred fifty to get ninety lakh rupees of Quick Assets.
-
-> 1 C: "G: Quick Assets = 150 − 60 = ₹90 L"
-
-N025 · Divide ninety by one hundred, and you get zero point nine zero. Even with a healthy Current Ratio, heavy stock pulls the Quick Ratio below one.
-
-> 1 C: "G: QR = 90 ÷ 100 = 0.90 (Check: 0.90 × 100 + 60 = 150)"
+> 1 G: "QR = 90 ÷ 100 = 0.90 (Check: 0.90 × 100 + 60 = 150)"
 
 ## Whose Money Is It: Debt-to-Equity and TOL to TNW
 
-N026 · Next, Vaishali turns to the funding side and asks Tejal the second question — whose money is actually running this factory, the family's or outsiders'.
+N026 · The second question: whose money is running this factory? Is it the family's, or other people's? Tejal is not sure.
 
-> 1 C: "S: Vaishali asking Tejal: 'Whose money is running Sarang Pumps?'"
+> 1 S: "Vaishali asking Tejal: 'Whose money is running Sarang Pumps?'"
 
-N027 · That brings us to Leverage Ratios. First is the Debt-to-Equity Ratio: Long-Term Debt divided by Tangible Net Worth.
+N027 · This is leverage. The debt-to-equity ratio is long-term debt divided by tangible net worth. Tangible net worth is the owners' capital and reserves, without things like goodwill that you cannot sell.
 
-> 1 C: "C: Debt-to-Equity = Long-Term Debt ÷ Tangible Net Worth (TNW)"
+> 1 C: "Debt-to-Equity = Long-Term Debt ÷ Tangible Net Worth (TNW)"
 
-N028 · A banker checks this because a promoter with strong own money inside the business stays committed when sales dip, while a heavily borrowed promoter has little left to lose.
+N028 · Why do we care? If the owner has put in a lot of his own money, he will fight to save the business. If it is mostly the bank's money, he has little to lose.
 
-> 1 C: "N: Own capital = promoter skin in the game & loss cushion"
+> 1 N: "Owner's own money in the business = he fights to save it"
 
-N029 · Sarang Pumps has a long-term loan of three hundred twenty lakh rupees and Tangible Net Worth of six hundred fifty lakh rupees.
+N029 · Sarang Pumps has three hundred twenty lakh rupees of long-term debt, and a tangible net worth of six hundred fifty.
 
-> 1 C: "B: Sarang Pumps · Long-Term Debt ₹320 L · TNW ₹650 L"
+> 1 B: "Sarang Pumps · Long-Term Debt ₹320 L · TNW ₹650 L"
 
-N030 · Divide three hundred twenty by six hundred fifty, and you get zero point four nine — less than half a rupee of long-term debt for every rupee of own capital.
+N030 · Three hundred twenty divided by six hundred fifty is zero point four nine. For every rupee of its own, about half a rupee of long-term debt.
 
-> 1 C: "G: D/E = 320 ÷ 650 = 0.49 (Check: 0.4923 × 650 = 320)"
+> 1 G: "D/E = 320 ÷ 650 = 0.49 (Check: 0.4923 × 650 = 320)"
 
-N031 · Indian banks also check a wider mirror called Total Outside Liabilities to Tangible Net Worth, or TOL to TNW.
+N031 · Indian banks look at one more. Total Outside Liabilities to Tangible Net Worth, TOL to TNW.
 
-> 1 C: "C: TOL / TNW = (Long-Term Debt + Current Liabilities) ÷ TNW"
+> 1 C: "TOL / TNW = (Long-Term Debt + Current Liabilities) ÷ TNW"
 
-N032 · We check TOL to TNW alongside Debt-to-Equity because some borrowers look low-debt on long-term loans while quietly piling up unpaid creditors and short-term bank limits.
+N032 · Some owners show a small term loan, but they owe a lot to suppliers and on cash credit. This ratio counts all of it.
 
-> 1 C: "N: TOL catches short-term bank debt & unpaid creditors missed by D/E"
+> 1 N: "TOL catches short-term bank debt & unpaid creditors missed by D/E"
 
-N033 · For Sarang Pumps, Total Outside Liabilities combine the three hundred twenty lakh long-term loan and three hundred twenty lakh current liabilities to reach six hundred forty lakh rupees.
+N033 · For Sarang Pumps, three hundred twenty of long-term debt and three hundred twenty of current liabilities. Together, six hundred forty.
 
-> 1 C: "B: TOL = ₹320 L + ₹320 L = ₹640 L · TNW = ₹650 L"
+> 1 B: "TOL = ₹320 L + ₹320 L = ₹640 L · TNW = ₹650 L"
 
-N034 · Divide six hundred forty by six hundred fifty, and TOL to TNW is zero point nine eight — under one to one. Tejal smiles: on debt, the company stands on solid ground.
+N034 · Divide by six hundred fifty: zero point nine eight. Outsiders have put in less than the family has. That is good.
 
-> 1 C: "G: TOL / TNW = 640 ÷ 650 = 0.98 (low leverage)"
+> 1 G: "TOL / TNW = 640 ÷ 650 = 0.98 (low leverage)"
 
-N035 · Your second calculator drill. Another borrower has long-term debt of two hundred lakh rupees, current liabilities of one hundred lakh rupees, and Tangible Net Worth of one hundred lakh rupees. Find Debt-to-Equity and TOL to TNW?
+N035 · Another borrower has long-term debt of two hundred lakh rupees, current liabilities of one hundred lakh, and a tangible net worth of one hundred lakh. Find both ratios.
 
-> 1 C: "B: Learner Sum 2 · LT Debt ₹200 L · CL ₹100 L · TNW ₹100 L → Find D/E & TOL/TNW" · H: 10 s
+> 1 B: "Learner Sum 2 · LT Debt ₹200 L · CL ₹100 L · TNW ₹100 L → Find D/E & TOL/TNW" · H: 20 s
 
-N036 · Check your display. Debt-to-Equity is two hundred divided by one hundred, which equals two point zero zero.
+N036 · Debt to equity is two.
 
-> 1 C: "G: D/E = 200 ÷ 100 = 2.00"
+> 1 G: "D/E = 200 ÷ 100 = 2.00"
 
-N037 · For TOL to TNW, add two hundred and one hundred to get three hundred lakh rupees of Total Outside Liabilities.
+N037 · For the other one, two hundred plus one hundred is three hundred.
 
-> 1 C: "G: TOL = 200 + 100 = ₹300 L"
+> 1 G: "TOL = 200 + 100 = ₹300 L"
 
-N038 · Divide three hundred by one hundred to reach three point zero zero — outsiders have put in three times the owner's capital.
+N038 · So TOL to TNW is three. Outsiders have three times the owner's money in this business.
 
-> 1 C: "G: TOL / TNW = 300 ÷ 100 = 3.00 (Check: 3 × 100 = 300)"
+> 1 G: "TOL / TNW = 300 ÷ 100 = 3.00 (Check: 3 × 100 = 300)"
 
 ## Can It Pay Us: Interest Cover and DSCR
 
-N039 · Low debt is comforting, Vaishali says, but balance sheets do not pay bank instalments — yearly earnings do. Her third question to Tejal is whether yearly earnings comfortably cover interest and principal.
+N039 · Sarang Pumps has little debt. But little debt also has to be paid, says Vaishali. So the third question is about paying it: the interest and the instalment, every year.
 
-> 1 C: "S: Vaishali asking Tejal: 'Can yearly earnings pay interest and principal?'"
+> 1 S: "Vaishali asking Tejal: 'Can yearly earnings pay interest and principal?'"
 
-N040 · Start with the Interest Coverage Ratio: earnings before interest and tax, divided by annual interest.
+N040 · These are coverage ratios. The first is interest coverage. Take the earnings before interest and tax, EBIT, and divide by the interest.
 
-> 1 C: "C: Interest Coverage Ratio (ICR) = EBIT ÷ Interest"
+> 1 C: "Interest Coverage Ratio (ICR) = EBIT ÷ Interest"
 
-N041 · Sarang Pumps earns two hundred seventy lakh rupees before interest and tax, against an annual interest bill of seventy lakh rupees.
+N041 · Sarang Pumps has an EBIT of two hundred seventy lakh rupees and pays seventy lakh of interest.
 
-> 1 C: "B: Sarang Pumps · EBIT ₹270 L · Interest ₹70 L"
+> 1 B: "Sarang Pumps · EBIT ₹270 L · Interest ₹70 L"
 
-N042 · Divide two hundred seventy by seventy: you get three point eight six times, meaning operating profit covers interest comfortably.
+N042 · Two hundred seventy divided by seventy is three point eight six. It can pay its interest almost four times over.
 
-> 1 C: "G: ICR = 270 ÷ 70 = 3.86 times"
+> 1 G: "ICR = 270 ÷ 70 = 3.86 times"
 
-N043 · Yet a term lender also needs the principal instalment back, not just interest. That is why bankers compute the Debt Service Coverage Ratio, or DSCR — our first look today, before later project classes work it across full schedules.
+N043 · But the bank wants its principal back too. So we have the Debt Service Coverage Ratio, DSCR. Debt service means interest and principal together.
 
-> 1 C: "C: DSCR = (PAT + Depreciation + Interest) ÷ (Interest + Term Loan Principal)"
+> 1 C: "DSCR = (PAT + Depreciation + Interest) ÷ (Interest + Term Loan Principal)"
 
-N044 · We add depreciation back to profit after tax because depreciation is a non-cash book entry; the cash never left the bank account.
+N044 · On top goes the cash that the company has for it: profit after tax, plus depreciation, plus the interest. Depreciation is added because that cash never went out.
 
-> 1 C: "N: Depreciation is non-cash — added back to find real cash available"
+> 1 N: "Depreciation is non-cash — added back to find real cash available"
 
-N045 · All four DSCR figures for Sarang Pumps stand on the board: profit after tax, depreciation, interest, and annual term-loan principal.
+N046 · For Sarang Pumps, one hundred fifty, plus eighty, plus seventy. Three hundred.
 
-> 1 C: "B: Sarang Pumps DSCR · Numerator: PAT ₹150 L + Dep ₹80 L + Int ₹70 L = ₹300 L · Denominator: Int ₹70 L + Principal ₹80 L = ₹150 L"
+> 1 G: "Cash available = 150 + 80 + 70 = ₹300 L"
 
-N046 · On top, adding profit after tax of one hundred fifty, depreciation of eighty, and interest of seventy gives three hundred lakh rupees of cash available.
+N047 · Below goes what it must pay: seventy of interest and eighty of principal. One hundred fifty.
 
-> 1 C: "G: Cash available = 150 + 80 + 70 = ₹300 L"
+> 1 G: "Total debt service = 70 + 80 = ₹150 L"
 
-N047 · Below, adding interest of seventy and principal of eighty gives one hundred fifty lakh rupees of debt service.
+N048 · Three hundred divided by one hundred fifty is two. It has two rupees for every rupee it must pay.
 
-> 1 C: "G: Total debt service = 70 + 80 = ₹150 L"
+> 1 G: "DSCR = 300 ÷ 150 = 2.00 times (Check: 2.00 × 150 = 300)"
 
-N048 · Three hundred divided by one hundred fifty gives a DSCR of two point zero zero — double the cash needed for bank repayments.
+N049 · A loan runs for many years, so there is a DSCR for each year. For the whole loan, do not take the average of these ratios. Add the cash of all the years, add the payments of all the years, and then divide.
 
-> 1 C: "G: DSCR = 300 ÷ 150 = 2.00 times (Check: 2.00 × 150 = 300)"
+> 1 C: "Whole-Loan Average DSCR = Sum of all years' cash ÷ Sum of all years' debt service · Note card: Debt-to-EBITDA (Debt Payback Ratio) = Long-Term Debt ÷ EBITDA"
 
-N049 · Past exams also ask one multi-year rule on DSCR: to find the average DSCR over the whole loan, add all cash available across every year first, then divide by all interest and principal across every year — never take a simple average of each year's ratio.
+N051 · In year one, a borrower has one hundred lakh rupees of cash and must pay one hundred. In year two, he has ninety and must pay thirty. The two ratios are one and three. What is the DSCR for the whole loan?
 
-> 1 C: "C: Whole-Loan Average DSCR = Sum of all years' cash ÷ Sum of all years' debt service · Note card: Debt-to-EBITDA (Debt Payback Ratio) = Long-Term Debt ÷ EBITDA"
+> 1 C: "Year 1: cash 100 ÷ payment 100 = 1 · Year 2: cash 90 ÷ payment 30 = 3 · Whole loan?" · H: 20 s
 
-N050 · Hold that third memory line: whole-loan DSCR adds all cash first, then divides by all debt service.
+N052 · One hundred ninety divided by one hundred thirty is one point four six. If you said two, you took the average of one and three. The first year is much bigger, so it must count more.
 
-> 1 C: "N: Hook 3 · 'Whole-loan DSCR adds all cash first, then divides by all debt service'"
-
-N051 · Quick check: a loan has different yearly DSCR figures — one point two, one point five, and two point one — with unequal repayments each year. Can you simply average those three numbers to get the whole-loan DSCR?
-
-> 1 C: "C: Quick Check · Yearly DSCRs: 1.2, 1.5, 2.1 (unequal repayments) → Simple average valid?" · H: 6 s
-
-N052 · No. Because the repayment denominator changes from year to year, a simple average distorts the truth — you must sum all cash inflows across every year and divide by the sum of all debt-service outflows.
-
-> 1 C: "G: No — must sum total cash ÷ total debt service across all years"
+> 1 G: "190 ÷ 130 = 1.46 · not (1 + 3) ÷ 2 = 2"
 
 ## How Fast Does It Move: Stock and Debtors Turnover
 
-N053 · Omkar looks puzzled — if Sarang Pumps has a DSCR of two and low debt, he asks why its Quick Ratio dropped to zero point six nine.
+N053 · Now Omkar is confused. The debt is small and the DSCR is two. Then the quick ratio should not be only zero point six nine.
 
-> 1 C: "S: Omkar puzzled — strong DSCR (2.00) vs thin Quick Ratio (0.69)"
+> 1 S: "Omkar puzzled — strong DSCR (2.00) vs thin Quick Ratio (0.69)"
 
-N054 · Vaishali smiles and asks Tejal her fourth question — how fast pumps move out of the factory, and how fast dealers send the money back.
+N054 · My fourth question will explain it, says Vaishali. How fast do your pumps leave the shed, and how fast do the dealers pay you? Tejal has never counted.
 
-> 1 C: "S: Vaishali asking Tejal: 'How fast do stock and debtors turn into cash?'"
+> 1 S: "Vaishali asking Tejal: 'How fast do stock and debtors turn into cash?'"
 
-N055 · That is Activity Ratios. First, Inventory Turnover: Cost of Goods Sold divided by Average Inventory.
+N055 · These are activity ratios. Stock first. Inventory turnover is the cost of goods sold divided by the average stock.
 
-> 1 C: "C: Inventory Turnover = Cost of Goods Sold (COGS) ÷ Average Inventory"
+> 1 C: "Inventory Turnover = Cost of Goods Sold (COGS) ÷ Average Inventory"
 
-N056 · We use Cost of Goods Sold and not sales on top because inventory sits on the balance sheet at cost, so comparing cost to cost keeps the measure honest.
+N056 · We take the cost, not the sales, because stock is also written at cost.
 
-> 1 C: "N: COGS (at cost) matches Inventory (valued at cost)"
+> 1 N: "COGS (at cost) matches Inventory (valued at cost)"
 
-N057 · Sarang Pumps' Cost of Goods Sold is one thousand four hundred lakh rupees, and its average inventory is one hundred seventy-five lakh rupees.
+N057 · The pumps sold in the year cost one thousand four hundred lakh rupees. The average stock is one hundred seventy-five.
 
-> 1 C: "B: Sarang Pumps · COGS ₹1,400 L · Avg Inventory ₹175 L (Opening ₹130 L, Closing ₹220 L)"
+> 1 B: "Sarang Pumps · COGS ₹1,400 L · Avg Inventory ₹175 L (Opening ₹130 L, Closing ₹220 L)"
 
-N058 · Divide one thousand four hundred by one hundred seventy-five, and stock turns eight times a year.
+N058 · Divide, and you get eight. The stock is sold and filled again eight times a year.
 
-> 1 C: "G: Stock Turnover = 1,400 ÷ 175 = 8.00 times"
+> 1 G: "Stock Turnover = 1,400 ÷ 175 = 8.00 times"
 
-N059 · Dividing a full year of three hundred sixty-five days by eight gives roughly forty-six days in the shed.
+N059 · Three hundred sixty-five days divided by eight is about forty-six days. That is how long a pump waits in the shed.
 
-> 1 C: "G: Stock Days = 365 ÷ 8 ≈ 46 days"
+> 1 G: "Stock Days = 365 ÷ 8 ≈ 46 days"
 
-N060 · Second is Debtors Turnover, also called Receivables Velocity: Net Credit Sales divided by Average Debtors. This ratio has come up often in past exams.
+N060 · Now the dealers. Debtors turnover is credit sales divided by average debtors. This one has come up often in past exams.
 
-> 1 C: "C: Debtors Turnover = Net Credit Sales ÷ Average Debtors"
+> 1 C: "Debtors Turnover = Net Credit Sales ÷ Average Debtors"
 
-N061 · Sarang Pumps' annual credit sales are two thousand lakh rupees, and average debtors are two hundred twenty-five lakh rupees.
+N061 · Credit sales are two thousand lakh rupees and average debtors are two hundred twenty-five.
 
-> 1 C: "B: Sarang Pumps · Credit Sales ₹2,000 L · Avg Debtors ₹225 L (Opening ₹190 L, Closing ₹260 L)"
+> 1 B: "Sarang Pumps · Credit Sales ₹2,000 L · Avg Debtors ₹225 L (Opening ₹190 L, Closing ₹260 L)"
 
-N062 · Divide two thousand by two hundred twenty-five: debtors turn eight point eight nine times a year.
+N062 · That is eight point eight nine times a year.
 
-> 1 C: "G: Debtors Turnover = 2,000 ÷ 225 = 8.89 times"
+> 1 G: "Debtors Turnover = 2,000 ÷ 225 = 8.89 times"
 
-N063 · Dividing three hundred sixty-five by eight point eight nine gives roughly forty-one days to collect cash.
+N063 · Three hundred sixty-five divided by eight point eight nine is about forty-one days.
 
-> 1 C: "G: Collection Days = 365 ÷ 8.89 ≈ 41 days"
+> 1 G: "Collection Days = 365 ÷ 8.89 ≈ 41 days"
 
-N064 · Now Omkar sees the whole mystery: money sits forty-six days in stock and another forty-one days with dealers — eighty-seven days in all — explaining why daily cash feels tight even when profits are strong.
+N064 · Forty-six days in the shed and forty-one with the dealers. For eighty-seven days, the money is outside. Now Omkar has his answer. The company earns well, but the cash comes late.
 
-> 1 C: "M: 46 days in stock + 41 days with dealers = 87-day cash wait (explains thin QR 0.69)"
+> 1 M: "46 days in stock + 41 days with dealers = 87-day cash wait (explains thin QR 0.69)"
 
-N065 · Quick check: if a borrower's Debtors Turnover Ratio rises from six times last year to nine times this year, did customer collection get faster or slower?
+N065 · A borrower's debtors turnover was six last year, and this year it is nine. Take three hundred sixty days in the year. How many days did his customers take then, and how many now?
 
-> 1 C: "C: Quick Check · Debtors Turnover rises from 6x to 9x → Faster or slower collection?" · H: 5 s
+> 1 C: "Debtors turnover: 6 → 9 · 360-day year · Days then? Days now?" · H: 12 s
 
-N066 · Faster. Higher turnover means cash returns more times a year, cutting the collection wait from sixty days down to forty days on a three hundred sixty-day year.
+N066 · Sixty days then, and forty now. A higher turnover means faster money. And look at the days in the year: some papers say three hundred sixty and some three hundred sixty-five. Use what the question gives.
 
-> 1 C: "G: Faster — higher turnover = fewer days waiting for cash"
+> 1 G: "360 ÷ 6 = 60 days · 360 ÷ 9 = 40 days"
 
 ## What Does It Earn: Margin, ROCE, ROE, and DuPont
 
-N067 · Finally, Vaishali asks Tejal the fifth question — after paying every supplier, worker, and bank charge, how well does this business reward the capital inside it.
+N067 · The fifth and last question: how much do you earn on the money inside this business? For this we need three small divisions.
 
-> 1 C: "S: Vaishali asking Tejal: 'How well does Sarang Pumps earn on its capital?'"
+> 1 S: "Vaishali asking Tejal: 'How well does Sarang Pumps earn on its capital?'"
 
-N068 · First is Net Profit Margin: profit after tax divided by net sales. For Sarang Pumps, one hundred fifty divided by two thousand gives seven point five per cent.
+N068 · These are profitability ratios. The net profit margin is profit after tax divided by sales. One hundred fifty divided by two thousand is seven point five per cent.
 
-> 1 C: "G: Net Profit Margin = (150 ÷ 2,000) × 100 = 7.50%"
+> 1 G: "Net Profit Margin = (150 ÷ 2,000) × 100 = 7.50%"
 
-N069 · Second is Return on Capital Employed, or ROCE: earnings before interest and tax divided by total long-term funds — Tangible Net Worth plus Long-Term Debt.
+N069 · Next is Return on Capital Employed, ROCE. It is EBIT divided by all the long-term money, the owners' and the lenders'.
 
-> 1 C: "C: ROCE = EBIT ÷ (TNW + Long-Term Debt) × 100"
+> 1 C: "ROCE = EBIT ÷ (TNW + Long-Term Debt) × 100"
 
-N070 · Adding Tangible Net Worth of six hundred fifty and long-term debt of three hundred twenty gives nine hundred seventy lakh rupees of capital employed.
+N070 · Six hundred fifty plus three hundred twenty is nine hundred seventy lakh rupees.
 
-> 1 C: "B: Capital Employed = ₹650 L + ₹320 L = ₹970 L · EBIT = ₹270 L"
+> 1 B: "Capital Employed = ₹650 L + ₹320 L = ₹970 L · EBIT = ₹270 L"
 
-N071 · Divide EBIT of two hundred seventy by nine hundred seventy, and ROCE is twenty-seven point eight four per cent.
+N071 · Two hundred seventy divided by nine hundred seventy is twenty-seven point eight four per cent.
 
-> 1 C: "G: ROCE = 270 ÷ 970 × 100 = 27.84% (Check: 970 × 0.27835 = 270)"
+> 1 G: "ROCE = 270 ÷ 970 × 100 = 27.84% (Check: 970 × 0.27835 = 270)"
 
-N072 · Third is Return on Equity, or ROE: profit after tax divided by Tangible Net Worth. One hundred fifty divided by six hundred fifty gives twenty-three point zero eight per cent.
+N072 · And Return on Equity, ROE, is only for the owners: profit after tax divided by their tangible net worth. One hundred fifty divided by six hundred fifty is twenty-three point zero eight per cent.
 
-> 1 C: "G: ROE = 150 ÷ 650 × 100 = 23.08%"
+> 1 G: "ROE = 150 ÷ 650 × 100 = 23.08%"
 
-N073 · Now watch the single picture that ties this whole class together — the DuPont analysis. DuPont splits Return on Equity into three gears multiplied together: profit margin, times asset speed, times borrowed weight.
+N073 · Is twenty-three per cent good? That depends on where it comes from. The DuPont analysis breaks it into three parts, and you multiply them.
 
-> 1 C: "M: DuPont 3-Gear Picture · ROE = Net Profit Margin × Asset Turnover (Sales ÷ Total Assets) × Equity Multiplier (Total Assets ÷ Equity)"
+> 1 M: "DuPont 3-Gear Picture · ROE = Net Profit Margin × Asset Turnover (Sales ÷ Total Assets) × Equity Multiplier (Total Assets ÷ Equity)"
 
-N074 · On Sarang Pumps' board, those three gears — margin, asset speed, and borrowed weight — multiply right back to its twenty-three point zero eight per cent ROE.
+N074 · One, the net profit margin. Two, asset turnover: sales divided by total assets, how hard the assets work. Three, the equity multiplier: total assets divided by equity, how much of it is borrowed.
 
-> 1 C: "G: Sarang Pumps DuPont: 7.50% × 1.5504 × 1.9846 = 23.08%"
+> 1 G: "Sarang Pumps DuPont: 7.50% × 1.5504 × 1.9846 = 23.08%"
 
-N075 · Hold that fourth memory line: DuPont splits ROE into margin, asset speed, and borrowed weight.
+N076 · Two companies can both have a return of twenty per cent. One earns it with a good margin. The other earns it with borrowed money. In a bad year, the second one falls first.
 
-> 1 C: "N: Hook 4 · 'DuPont splits ROE into margin, asset speed, and borrowed weight'"
+> 1 S: "Contrast card · Healthy ROE (strong margin) vs Risky ROE (thin margin + heavy debt)"
 
-N076 · A credit officer values DuPont because two companies can both flaunt a twenty per cent ROE — one powered by genuine profit margins, the other propped up dangerously by heavy debt.
+N077 · Now Tejal has her five answers. The debt is low and the earnings are strong, but the cash comes slowly. She does not need a bigger loan. She needs to collect faster.
 
-> 1 C: "S: Contrast card · Healthy ROE (strong margin) vs Risky ROE (thin margin + heavy debt)"
-
-N077 · Across the desk, Sarang Pumps' full story is now clear: safe on debt, strong on earnings, thin on daily cash — a healthy business that needs disciplined working-capital tracking, not a rejection.
-
-> 1 C: "C: Sarang Pumps Verdict · Safe on debt (D/E 0.49) · Strong earnings (DSCR 2.00, ROE 23.08%) · Thin daily cash (QR 0.69)"
+> 1 C: "Sarang Pumps Verdict · Safe on debt (D/E 0.49) · Strong earnings (DSCR 2.00, ROE 23.08%) · Thin daily cash (QR 0.69)"
 
 ## Case Study: Sina Bank, Barshi
 
-N078 · Now let us test these ratios at a fresh branch: Sina Bank in Barshi, where Branch Manager Rukmini and credit analyst Meghana are reviewing the annual renewal of Siddheshwar Gears Private Limited.
+N078 · Now to Barshi, to Sina Bank. Rukmini is the branch manager and Meghana is the credit analyst. Siddheshwar Gears has come for its yearly renewal.
 
-> 1 C: "S: Sina Bank, Barshi · Rukmini and Meghana reviewing Siddheshwar Gears Pvt. Ltd."
+> 1 S: "Sina Bank, Barshi · Rukmini and Meghana reviewing Siddheshwar Gears Pvt. Ltd."
 
-N079 · All the figures for Siddheshwar Gears stand on the board. Pause the video whenever you want an extra moment on a calculation.
+N080 · Question one: the company has current assets of two hundred lakh rupees and current liabilities of one hundred. It pays twenty lakh to a supplier in cash. Does the current ratio go up or down? And what if the current assets were only eighty?
 
-> 1 C: "B: Siddheshwar Gears (₹ lakh) · CA 200 (Stock 80, Debtors 60, Cash 60) · CL 100 · LT Debt 240 · TNW 160 · Credit Sales 480 · Avg Debtors 60 · PAT 40 · Dep 20 · Int 20 · Principal 30 · Invoice terms: 30 days"
+> 1 C: "Case Q1 · CR = 200 ÷ 100 = 2.00 (pay ₹20 L cash) vs Weak firm CR = 80 ÷ 100 = 0.80 (pay ₹20 L cash)" · H: 20 s
 
-N080 · Question one: Siddheshwar Gears starts with a Current Ratio of two point zero zero. If it pays twenty lakh rupees to a creditor out of cash, does the ratio rise or fall — and what happens if a weaker firm starting at zero point eight zero makes the same payment?
+N081 · With two hundred, it becomes one hundred eighty divided by eighty. From two, it goes up to two point two five.
 
-> 1 C: "C: Case Q1 · CR = 200 ÷ 100 = 2.00 (pay ₹20 L cash) vs Weak firm CR = 80 ÷ 100 = 0.80 (pay ₹20 L cash)" · H: 10 s
+> 1 G: "Q1 Part A: (200 − 20) ÷ (100 − 20) = 180 ÷ 80 = 2.25 (RISES)"
 
-N081 · When the ratio starts above one, paying a creditor from cash makes it rise: one hundred eighty divided by eighty climbs to two point two five.
+N082 · With eighty, it becomes sixty divided by eighty. From zero point eight, it goes down to zero point seven five. So paying a supplier helps the ratio only when it is already above one.
 
-> 1 C: "G: Q1 Part A: (200 − 20) ÷ (100 − 20) = 180 ÷ 80 = 2.25 (RISES)"
+> 1 G: "Q1 Part B: (80 − 20) ÷ (100 − 20) = 60 ÷ 80 = 0.75 (FALLS)"
 
-N082 · When the ratio starts below one, the same payment makes it fall: sixty divided by eighty drops to zero point seven five. Many students mistakenly assume paying off a creditor always improves the Current Ratio.
+N083 · Question two: its profit after tax is forty lakh rupees, depreciation twenty, interest twenty, and the principal to be paid is thirty. What is the DSCR?
 
-> 1 C: "G: Q1 Part B: (80 − 20) ÷ (100 − 20) = 60 ÷ 80 = 0.75 (FALLS)"
+> 1 B: "Case Q2 · PAT ₹40 L · Dep ₹20 L · Int ₹20 L · Principal ₹30 L → Find DSCR" · H: 20 s
 
-N083 · Question two, on your calculator: Siddheshwar Gears' profit after tax, depreciation, interest, and term-loan principal all stand on the board. Calculate its Gross DSCR?
+N084 · Forty, twenty and twenty make eighty.
 
-> 1 C: "B: Case Q2 · PAT ₹40 L · Dep ₹20 L · Int ₹20 L · Principal ₹30 L → Find DSCR" · H: 15 s
+> 1 G: "Q2 Step 1: Cash = 40 + 20 + 20 = ₹80 L"
 
-N084 · Check your display. Adding profit after tax of forty, depreciation of twenty, and interest of twenty gives eighty lakh rupees of cash available.
+N085 · Twenty of interest and thirty of principal make fifty.
 
-> 1 C: "G: Q2 Step 1: Cash = 40 + 20 + 20 = ₹80 L"
+> 1 G: "Q2 Step 2: Debt Service = 20 + 30 = ₹50 L"
 
-N085 · Adding interest of twenty and principal of thirty gives fifty lakh rupees of debt service.
+N086 · Eighty divided by fifty is one point six. If you got one point two, you forgot the depreciation.
 
-> 1 C: "G: Q2 Step 2: Debt Service = 20 + 30 = ₹50 L"
+> 1 G: "Q2 Answer: DSCR = 80 ÷ 50 = 1.60 times (Check: 1.60 × 50 = 80)"
 
-N086 · Eighty divided by fifty equals one point six zero. Do not mix it up by leaving depreciation out on top, which would falsely drag the ratio down to one point two zero.
+N087 · Question three: two workshops have the same return on equity, twenty per cent, and their assets work equally hard. The first has a margin of ten per cent. The second has a margin of only four per cent. Where does the second one get its twenty per cent from? And which one is riskier?
 
-> 1 C: "G: Q2 Answer: DSCR = 80 ÷ 50 = 1.60 times (Check: 1.60 × 50 = 80)"
+> 1 C: "Case Q3 · Both ROE 20%, Asset Turnover 1.0 · Firm Alpha (10% margin, 2x leverage) vs Firm Beta (4% margin, 5x leverage)" · H: 15 s
 
-N087 · Question three: Rukmini compares two workshops on the board that both report a twenty per cent Return on Equity and the same asset speed. Firm Alpha earns a ten per cent margin with low borrowing, while Firm Beta leans on a four per cent margin with heavy borrowing. Which firm carries more risk?
+N088 · From borrowed money. So the second one is riskier. With a margin of four per cent, one small fall in sales can wipe out the profit.
 
-> 1 C: "C: Case Q3 · Both ROE 20%, Asset Turnover 1.0 · Firm Alpha (10% margin, 2x leverage) vs Firm Beta (4% margin, 5x leverage)" · H: 8 s
+> 1 G: "Q3 Answer: Firm Beta — thin 4% margin propped up by heavy 5x leverage"
 
-N088 · Firm Beta carries far more risk. Its twenty per cent ROE is manufactured by five-times leverage on a thin four per cent margin, so even a small dip in sales wipes out its cushion.
+N089 · Question four: Siddheshwar Gears has credit sales of four hundred eighty lakh rupees and average debtors of sixty. It gives its customers thirty days. Take three hundred sixty days in a year. How many days do they really take?
 
-> 1 C: "G: Q3 Answer: Firm Beta — thin 4% margin propped up by heavy 5x leverage"
+> 1 B: "Case Q4 · Credit Sales ₹480 L · Avg Debtors ₹60 L · 360-day year · Invoice terms: 30 days" · H: 15 s
 
-N089 · Question four: Siddheshwar Gears' credit sales are four hundred eighty lakh rupees and average debtors are sixty lakh rupees, against thirty-day invoice terms on a standard banking year. How many collection days is it taking, and what does that tell Meghana?
+N090 · Four hundred eighty divided by sixty is eight.
 
-> 1 C: "B: Case Q4 · Credit Sales ₹480 L · Avg Debtors ₹60 L · 360-day year · Invoice terms: 30 days" · H: 10 s
+> 1 G: "Q4 Step 1: Debtors Turnover = 480 ÷ 60 = 8 times"
 
-N090 · Four hundred eighty divided by sixty gives a Debtors Turnover of eight times.
+N091 · Three hundred sixty divided by eight is forty-five days. They pay fifteen days late, and Meghana must ask why.
 
-> 1 C: "G: Q4 Step 1: Debtors Turnover = 480 ÷ 60 = 8 times"
+> 1 G: "Q4 Answer: 360 ÷ 8 = 45 days (15 days beyond 30-day terms)"
 
-N091 · Three hundred sixty divided by eight equals forty-five days — fifteen days slower than its printed invoice terms, signalling weak collection or disputed bills.
+N092 · Question five: suppose that next year its current ratio is one point four, its margin is nine per cent, its debt to equity is one point two, and its DSCR is zero point eight five. Which one should stop Rukmini?
 
-> 1 C: "G: Q4 Answer: 360 ÷ 8 = 45 days (15 days beyond 30-day terms)"
+> 1 C: "Case Q5 · CR 1.40 · NPM 9% · D/E 1.20 · DSCR 0.85 → Which ratio stops renewal?" · H: 6 s
 
-N092 · Question five: imagine next year Siddheshwar Gears keeps healthy liquidity, margin, and Debt-to-Equity on the board, while its DSCR drops to zero point eight five. Which single ratio would stop Rukmini from renewing the term facility?
+N093 · The DSCR. It has only eighty-five paise for every rupee it must pay the bank. The other three cannot make up for that.
 
-> 1 C: "C: Case Q5 · CR 1.40 · NPM 9% · D/E 1.20 · DSCR 0.85 → Which ratio stops renewal?" · H: 6 s
-
-N093 · The DSCR of zero point eight five. A ratio below one means the business generates only eighty-five paise of cash for every rupee of interest and principal due — it cannot service the loan from operations without borrowing more.
-
-> 1 C: "G: Q5 Answer: DSCR = 0.85 (< 1.00 means cash cannot cover debt service)"
+> 1 G: "Q5 Answer: DSCR = 0.85 (< 1.00 means cash cannot cover debt service)"
 
 ## Closing Recall & Homework
 
-N094 · Before we close the file, pause for a moment and recall our four memory hooks from today's class.
+N094 · Without your notes now. Which goes out of quick assets, stock or debtors? Is one point three three a law? What do we put on top in the DSCR? And what are the three parts of DuPont?
 
-> 1 C: "C: Closing Recall · 4 Memory Hooks" · H: 8 s
+> 1 C: "Closing Recall · 4 Memory Hooks" · H: 20 s
 
-N095 · Stock leaves Quick Assets while debtors stay inside. One point three three is a working-capital yardstick, not a law. Whole-loan DSCR adds all cash first, then divides by all debt service. And DuPont splits ROE into margin, asset speed, and borrowed weight.
+N095 · Stock goes out, and debtors stay. It is only a yardstick. Profit after tax, depreciation and interest go on top. And the three parts are the margin, the asset turnover and the equity multiplier.
 
-> 1 C: "C: 1. Stock out, debtors in · 2. 1.33 = yardstick, not law · 3. Sum all cash ÷ sum all debt service · 4. DuPont = Margin × Speed × Leverage"
+> 1 G: "1. Stock out, debtors in · 2. 1.33 = yardstick, not law · 3. PAT + depreciation + interest · 4. Margin × Asset turnover × Equity multiplier"
 
-N096 · Next time you open a borrower's annual report at your branch, pick just two numbers — Quick Assets and Current Liabilities — and test in ten seconds whether the firm can meet its short-term dues if stock stops moving.
+N097 · One doubt before we stop. All these ratios come from the borrower's own balance sheet. What if he has dressed it up for thirty-first March? Keep that doubt with you.
 
-> 1 C: "N: Action: Check Quick Ratio on one live borrower file at your branch"
+> 1 S: "Bridge to next class · Window dressing & related-party red flags"
 
-N097 · Carry one sharper question into our next class — what if a borrower's ratios look spotless only because he window-dressed his Balance Sheet on thirty-first March or routed fake sales through sister concerns.
+N098 · Tejal takes a photo of the ratio sheet for her father. Next time, a file comes in where the ratios look too good.
 
-> 1 C: "S: Bridge to next class · Window dressing & related-party red flags"
-
-N098 · Keep Sarang Pumps' ratio sheet tucked beside your calculator, and next time we will learn how a sharp banker spots the tricks hidden behind tidy numbers.
-
-> 1 C: "S: End card · Bhima Bank, Kolhapur · Sarang Pumps ratio sheet closed · Part 2 proof follows"
+> 1 S: "End card · Bhima Bank, Kolhapur · Sarang Pumps ratio sheet closed"
