@@ -18,10 +18,18 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 ("Power", "Rail"), read them with their unit's name.
 
 ## Wanted in shared files
-- (none yet)
+- `tools/gemini/handoff.py pull`: saves only the newest `from_gemini*` part of a split answer and falls back to `research/bfm/inbox`.
 
 ## Sources
 Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, ambitiousbaba, learningsessions, one page at a time (no refusals on 2026-12-23).
 Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
 **Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
+
+## Gemini answers checked
+| Job | Rows | Check |
+|---|---|---|
+| RBWM_PAPERS r1 | 1,057 (2023-05 272, 2023-11 264, 2024-05 180, 2024-11 208, 2026-05 133) | 0 broken, 4 rows loosely worded, 1 practice-only file rightly skipped; answers are leads only (NIM formula and "D1 25 %" keys are wrong) |
+
+Collect with `python3 research/jaiib/tasks/collect.py <PAPER> <PAPERS|PAGES> <folder with the input files>` (joins all parts; `handoff.py pull` keeps only the last one).
+Raw rows stay in Drive `JAIIB/<PAPER>/research/`: some follow the sites' own wording, and this repo is public. Git gets our own-worded bank only.
