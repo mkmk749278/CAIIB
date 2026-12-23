@@ -1,6 +1,6 @@
 # ABM · D13 · Fraud and Forgery: Definitions, Penalties and Where They Happen
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D13_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D7.1, D7.2, D7.3 fraud and forgery: what they are, the punishments, and where they happen in a bank. Facts with opened sources: `gemini_ABM_SCRIPT_D13_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chenab Bank, Jammu (private): Farida, Rajinder; illustrative companies.
@@ -78,7 +78,7 @@ N016 · Below the line, and no harm to the public, it is softer. Up to five year
 
 > 1 C: "Below the line, no public interest: up to 5 years, or fine up to ₹50 lakh, or both"
 
-N017 · Let us use it. A company sells for eight crore rupees a year. Its cashier has stolen nine lakh, with false bills. Big or small? Find the line first.
+N017 · Let us use it. A company has a turnover of eight crore rupees a year. Its cashier has stolen nine lakh, with false bills. Big or small? Find the line first.
 
 > 1 C: "Turnover ₹8 crore · fraud ₹9 lakh · no public interest · The line?" · H: 15 s
 
@@ -140,7 +140,7 @@ N031 · Seven, because he wanted to cheat the bank.
 
 > 1 C: "For the purpose of cheating: up to 7 years"
 
-N032 · But the cheque is worse. A cheque is an order to pay money, just like a will or a share paper is something of great value. For false papers of this kind there is another section, three hundred and thirty-eight. It goes up to ten years, or even prison for life.
+N032 · But the cheque is worse. A cheque is an order to pay money, and, just like a will or a share certificate, a paper of great value. For false papers of this kind there is another section, three hundred and thirty-eight. It goes up to ten years, or even prison for life.
 
 > 1 C: "Valuable security, will, authority to receive money: BNS Section 338: up to 10 years or life + fine"
 
@@ -158,11 +158,11 @@ N035 · Four sixty-three, and three thirty-six.
 
 ## Where it happens
 
-N036 · Tenzin asks, where in our branch would you steal? Sunanda says, come, I show you. They walk past the counters like two thieves.
+N036 · Tenzin asks, where in our branch would you steal? Sunanda says, come, I will show you. They walk past the counters like two thieves.
 
 > 1 C: "A walk past the counters"
 
-N037 · First the deposits. The best account for a thief is a sleeping one. Nobody looks at it, and the owner is far away or dead.
+N037 · First the deposits. The best account for a thief is a sleeping one, a dormant account. Nobody looks at it, and the owner is far away or dead.
 
 > 1 C: "Deposits: inoperative accounts, false KYC, false deposit receipts"
 
@@ -224,7 +224,7 @@ N051 · From three. It was the money of the public.
 
 > 1 C: "At least 3 years"
 
-N052 · And for the false letter, which section, and up to how many years?
+N052 · And for the false letter, which section of the new law, and up to how many years?
 
 > 1 C: "False electronic record, for cheating: section? · years?" · H: 8 s
 
