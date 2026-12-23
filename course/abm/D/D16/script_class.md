@@ -149,7 +149,7 @@ N042z · A complaint reaches the vigilance officer today. In how many months mus
 
 > 1 C: "Investigation report = ? months" · H: 4 s
 
-N042za · Three.
+N042t · Three.
 
 > 1 C: "3 months"
 
