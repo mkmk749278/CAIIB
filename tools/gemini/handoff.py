@@ -258,23 +258,38 @@ def pull(lid, ver):
         print(f"no reply in CAIIB/{folder}/ newer than the request ({since or 'no request'}); "
               "also search Gmail for [GEMINI-RESULT]", file=sys.stderr)
         sys.exit(4)
-    f = cands[-1]
+    # A long answer comes as several files ("..._part2"); keep them all (2026-12-23: only the newest was fetched before).
+    part = lambda f: (re.search(r"_part(\d+)", f["Name"], re.I) or [None, "1"])[1]
+    here = [f for f in cands if re.search(rf"_{re.escape(ver)}(?![0-9])", f["Name"])] or cands[-1:]
+    files = {part(f): f for f in here}  # the newest of each part
+    f = files.get("1") or files[min(files, key=int)]
+    texts = {}
     with tempfile.TemporaryDirectory() as t:
-        drive("rclone", "copy", "--drive-export-formats", "md,txt", "--include", f"{Path(f['Path']).stem}*",
-              "--max-age", "30d", f"gd:{folder}", t)
-        got = list(Path(t).iterdir())
-        if not got:
-            sys.exit(f"could not download {f['Path']}")
-        text = got[0].read_text(encoding="utf-8", errors="replace").lstrip("﻿")
-    if f.get("Size", 0) < 0 or got[0].suffix in (".md", ".txt") and f["Name"] == "from_gemini":  # Google Doc export
-        text = "\n".join(re.sub(r"\\([-\\`*_{}\[\]()#+.!|>~=<])", r"\1", l).rstrip() for l in text.splitlines()) + "\n"
+        for n, x in files.items():
+            sub = Path(t) / n
+            sub.mkdir()
+            drive("rclone", "copy", "--drive-export-formats", "md,txt", "--include", f"{Path(x['Path']).stem}*",
+                  "--max-age", "30d", f"gd:{folder}", str(sub))
+            got = sorted(sub.iterdir(), key=lambda q: (len(q.name), q.name))
+            if not got:
+                sys.exit(f"could not download {x['Path']}")
+            tx = got[0].read_text(encoding="utf-8", errors="replace").lstrip("\ufeff")
+            if x["Name"].endswith(".docx") or x.get("Size", 0) < 0 or x["Name"] == "from_gemini":  # Google Doc export
+                tx = "\n".join(re.sub(r"\\([-\\`*_{}\[\]()#+.!|>~=<:&])", r"\1", l).rstrip() for l in tx.splitlines()) + "\n"
+            texts[n] = tx
+    text = texts.get("1") or texts[min(texts, key=int)]
     try:
         out = lesson_dir(lid) / f"gemini_listener_{ver}.md"
     except SystemExit:  # a research task, not a lesson
         subj = lid.split("_")[0].lower()  # ABM_RECALLS -> research/abm/inbox (a second subject, 2026-12-21)
         box = ROOT / f"research/{subj}/inbox"
         out = (box if box.is_dir() else ROOT / "research/bfm/inbox") / f"gemini_{lid}_{ver}.md"
-    out.write_text(text, encoding="utf-8")
+    if "1" not in texts:
+        print(f"WARNING: only part(s) {', '.join(sorted(texts))} are there; the first part is missing", file=sys.stderr)
+    for n, tx in sorted(texts.items()):
+        (out if n == "1" else out.with_name(f"{out.stem}_part{n}.md")).write_text(tx, encoding="utf-8")
+    if len(texts) > 1:
+        print(f"{len(texts)} parts saved: {', '.join(sorted(texts))}")
     fm = {}
     for line in text.splitlines()[:25]:
         m = re.match(r"^[\s*•-]*\**(\w+)\**:\**\s*(.+?)\s*$", line)
