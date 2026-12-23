@@ -1,6 +1,6 @@
 # C24 · "Protection Without Selling: Credit Derivatives and Credit Information Companies" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C24_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: C7.1 credit derivatives; C7.2 credit information companies, CRILC, LEI. Facts with opened sources: `gemini_ABM_SCRIPT_C24_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Yeldari Mercantile Bank, Parli: Vedanti, Prasanna; Digambar Agro Mills.
@@ -98,7 +98,7 @@ N030 · And if many contracts are open on the same company, one auction can fix 
 
 N034 · Now you. Another bank has bonds of eighty crore rupees. The premium is one point five per cent a year, paid quarterly. The company fails, and the bond is worth thirty-five out of a hundred. How much is the premium for a quarter? And how much does the seller pay?
 
-> 1 C: "₹80 crore · 1.50 % a year · recovery 35 % · Quarterly premium? · Cash payout?" · H: 45 s
+> 1 C: "₹80 crore · 1.50 % a year · recovery 35 % · Quarterly premium? · Cash payout?" · H: 30 s
 
 N035 · Eight thousand lakh at one point five per cent is one hundred twenty lakh a year. So thirty lakh a quarter. The loss is sixty-five per cent, and on eighty crore that is fifty-two crore rupees.
 
@@ -112,7 +112,7 @@ N037 · On what? Rupee corporate bonds that have a rating, and short-term money 
 
 > 1 C: "Allowed on: rated rupee corporate bonds · money market papers · unrated bonds of infrastructure SPVs only"
 
-N038 · Who can sell and quote prices as a market-maker? Commercial banks, primary dealers, the bigger finance companies, and institutions such as NABARD. Small finance banks, payments banks, local area banks and regional rural banks cannot.
+N038 · Who can sell and quote prices as a market-maker? Commercial banks, primary dealers, the bigger finance companies, and institutions such as NABARD. The small, special kinds of banks cannot: small finance banks, payments banks, local area banks and regional rural banks.
 
 > 1 C: "Market-makers: commercial banks, primary dealers, upper / middle layer NBFCs, AIFIs · not SFBs, payments banks, LABs, RRBs"
 
@@ -171,7 +171,7 @@ N050 · Most of us say CIBIL and stop there. But a bank must be a member of all 
 
 > 1 C: "A bank must join ALL FOUR"
 
-N051 · The fees are kept low. Joining cannot cost more than ten thousand rupees at each bureau, and the yearly fee not more than five thousand. And because the law itself allows this sharing, the bank does not need a separate consent from the customer.
+N051 · The fees are kept low. The bank's joining fee cannot be more than ten thousand rupees at each bureau, and its yearly fee not more than five thousand. And because the law itself allows this sharing, the bank does not need a separate consent from the customer.
 
 > 1 C: "Joining fee up to ₹10,000 each · yearly up to ₹5,000 each · no consent clause needed"
 
@@ -199,7 +199,7 @@ N057 · Sometimes the record is wrong. You paid, and the bureau still shows a de
 
 > 1 C: "Wrong record → complaint → how long?"
 
-N058 · Thirty days in all, from the day you first complained. The bank has twenty-one days to send the correction. The bureau gets the rest.
+N058 · Thirty days in all, from the day you first complained. The bank has twenty-one days to send the correction. The other nine are for the bureau.
 
 > 1 C: "30 calendar days in all · bank: 21 days · bureau: the rest"
 
@@ -269,7 +269,7 @@ N076 · It also has a borrower, Digambar Agro Mills Private Limited. The loan li
 
 N077 · Question one: how much premium does the bank pay every quarter?
 
-> 1 C: "Q1: Premium per quarter?" · H: 25 s
+> 1 C: "Q1: Premium per quarter?" · H: 18 s
 
 N078 · One point six per cent of four thousand lakh is sixty-four lakh a year. So sixteen lakh rupees a quarter.
 
@@ -277,7 +277,7 @@ N078 · One point six per cent of four thousand lakh is sixty-four lakh a year. 
 
 N079 · Question two: the bond company fails, and the bond is worth thirty out of a hundred. How much will the seller pay in cash?
 
-> 1 C: "Q2: Recovery 30 % · Cash payout?" · H: 20 s
+> 1 C: "Q2: Recovery 30 % · Cash payout?" · H: 14 s
 
 N080 · Seventy per cent is lost. On forty crore, that is twenty-eight crore rupees.
 

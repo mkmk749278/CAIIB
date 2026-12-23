@@ -1,6 +1,6 @@
 # C26 · "Can Pay, Will Not Pay: Wilful Defaulters, Large Defaulters, and Borrowers Who Do Not Cooperate" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C26_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C26_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: C8.2–C8.3 wilful defaulters, large defaulters, non-cooperative borrowers. Facts with opened sources: `gemini_ABM_SCRIPT_C26_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Panchaganga Bank, Sangli: Yashoda, Shreyas; Dattaram Cold Storage.
@@ -26,11 +26,11 @@ N004 · The first is Tukaram. He took a loan to buy yarn. He bought two flats in
 
 
 > 1 C: "Tukaram: loan for yarn → two flats in Pune · Sadanand: grain shop → lost in the flood"
-N005 · Omkar says, both owe a big amount, so I will declare both of them wilful defaulters today. There are two mistakes in that sentence. Can you find them?
+N005 · Omkar says, both owe a big amount, so I will declare both of them wilful defaulters today. One of the two does not belong there. Who, and why?
 
 
-> 1 C: "Omkar: 'I will declare both of them wilful defaulters today.' · Find two mistakes" · H: 8 s
-N006 · The first is Sadanand. He did nothing wrong. A flood is not a wilful default, however big the loan is. The second is the word I. No branch officer can declare anybody a wilful defaulter, not even Tukaram. Two committees do that, and only after they hear him.
+> 1 C: "Omkar: 'I will declare both of them wilful defaulters today.' · Who does not belong?" · H: 8 s
+N006 · Sadanand. He did nothing wrong. A flood is not a wilful default, however big the loan is. And there is one more mistake, the word I. No branch officer can declare anybody a wilful defaulter, not even Tukaram. Two committees do that, and only after they hear him.
 
 
 > 1 C: "1. A flood is not wilful · 2. The branch cannot declare: two committees do, after hearing him"
@@ -52,7 +52,7 @@ N010 · Two: he has diverted the money. The loan was for stock, and he used it t
 
 
 > 1 C: "Act 2 · Diversion of funds"
-N011 · Diversion has a few more forms. He sends the money to his sister company without asking us. He buys shares of another company with it. Or he passes his sales through some other bank without our written permission. The full list is on the card.
+N011 · Diversion has a few more forms. He sends the money to his sister company without asking us. He buys shares of another company with it. Or he passes his sales through some other bank without our written permission. But the idea is always the same: our money went where we did not allow it.
 
 
 > 1 C: "Diversion: short-term money for long-term use · assets not sanctioned · to group companies without approval · shares of others without approval · through another bank without written permission · money not accounted for"
@@ -200,7 +200,7 @@ N048 · It was a borrower with five crore rupees or more who would not cooperate
 
 
 > 1 C: "Old rule: ₹5 crore and above · refuses information, inspection or security"
-N049 · Banks reported these names to CRILC every quarter, and a new loan to such a person needed a higher provision.
+N049 · Banks reported these names to CRILC, RBI's list of large loans, every quarter, and a new loan to such a person needed a higher provision.
 
 
 > 1 C: "Old rule: reported to CRILC every quarter · higher provision on new loans"
@@ -225,7 +225,7 @@ N053 · On twentieth October, Yashoda writes to a credit information company her
 N054 · Question one: is the amount enough? And which of the five acts is this?
 
 
-> 1 C: "Q1: Is ₹68 lakh enough? Which act?" · H: 6 s
+> 1 C: "Q1: Is ₹68 lakh enough? Which act?" · H: 9 s
 N055 · Yes, it is above twenty-five lakh. And the act is selling the security without the bank's approval.
 
 
