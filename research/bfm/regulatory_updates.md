@@ -173,3 +173,5 @@ Quick way to repeat this: `https://www.rbi.org.in/notifications_rss.xml` lists t
 **Year-end check (1 to 3 Jan 2027):** everything RBI issues from 22 to 31 Dec 2026, then stamp the lessons. Rules issued after 31 Dec 2026 are outside the May / June 2027 exam.
 
 **Loans against shares (in force 1 Jul 2026, Credit Facilities Directions paras 219A–219ZB):** taught in ABM C03b; searched all BFM scripts on 23 Dec 2026: no BFM class teaches the old limits. The same for MSME collateral and CGTMSE limits (ABM C03d).
+
+**Governance, Second Amendment Directions, 22 Dec 2026 (RBI Id 13795, in force 1 Apr 2027; issued, coming):** CRO, CCO and Head of Internal Audit: functional reporting to the Board / its committee, administrative to MD & CEO; tenure at least 3 years; pay not linked to any business area or to the bank's financial performance; CRO only an adviser in sanction, no vote; not outsourced. Taught in BFM B02 (N064s–t), ABM D02 (N076a on) and D05 (N034s). BFM B10 N030 gives the rule in force today. At the July 2027 check the new rule becomes the main one.

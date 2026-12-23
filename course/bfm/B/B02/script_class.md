@@ -269,6 +269,15 @@ N063 · Yes, in one of two roles fixed in advance: either a full member with a v
 N064 · And where the bank doesn't sanction big loans by committee, the CRO can only be an adviser, with no sanctioning power at all.
 > 1 S: a third tag "no committee approach → adviser only, no sanction power" [F16]
 
+N064s · Now one new rule that RBI issued on the twenty-second of December, twenty twenty-six. It starts only on the first of April, twenty twenty-seven, so read the date in the question.
+> 1 C: "RBI, 22 December 2026 · in force from 1 April 2027"
+
+N064r · Three things change for the CRO. First, no more choice about the boss. For his work he reports to the Board or its committee, and only for office matters to the MD and CEO.
+> 1 C: "From 1 April 2027: CRO reports functionally → Board / RMCB · administratively → MD & CEO"
+
+N064t · Second, he no longer has a vote on any loan. He can sit there, but only as an adviser. And third, the fixed tenure must be at least three years. The heads of compliance and of internal audit get the same boss and the same three years.
+> 1 C: "From 1 April 2027: CRO = adviser only, no vote · tenure not less than 3 years · same reporting and tenure for the Chief Compliance Officer and the Head of Internal Audit"
+
 N065 · Let's test the family tree. Who heads ALCO?
 > 1 C: check card "Chapter 2 · 3 questions" · 2 S: Q1 · H: 4 s
 
