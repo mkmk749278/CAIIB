@@ -9,7 +9,7 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
 | 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
 | 2c Papers with Gemini (`JAIIB_<PAPER>_PAPERS` r1, Drive `JAIIB/<PAPER>/_downloads/web_recalls/papers`) | 10 files | 12 files | 8 files | 9 files |
-| 2c Web pages (`JAIIB_<PAPER>_PAGES` r1) | fetching | fetching | fetching | fetching |
+| 2c Web pages with Gemini (`JAIIB_<PAPER>_PAGES` r1, same place, `pages`) | 34 | 37 | 33 | 29 |
 | 2d Question bank closed | no | no | no | no |
 
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
