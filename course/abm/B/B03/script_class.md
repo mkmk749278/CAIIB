@@ -268,6 +268,22 @@ N085 · The second is away from the counter, somewhere safe. That is off-the-job
 N086 · And the third is a screen, at your own pace: E-learning. A bank can reach thousands of officers at a low cost, all with the same content, and see who has finished. So Imran learns the rules on the screen first, and the days in Chennai are kept for practice with people.
 > 1 C: card "E-Learning: Self-Paced · Scalable · Consistent · Cost-Effective"
 
+N086a · It has a weak side too. You sit alone, and nobody laughs with you when you get it wrong. Books call it a sense of isolation. And the first cost is high, because somebody must make the course.
+
+> 1 S: scale: "own pace · low cost for many" against "alone · costly to make"
+
+N086b · People also do not take in things the same way. An old trio is called VAK. Visual, those who want to see it. Auditory, those who want to hear it. Kinaesthetic, those who must do it with their hands.
+
+> 1 C: "VAK: Visual sees · Auditory hears · Kinaesthetic does"
+
+N086c · Imran forgets every slide, and remembers the note-counting machine after using it once. Which of the three is he?
+
+> 1 C: "Learns by doing = ?" · H: 4 s
+
+N086d · Kinaesthetic.
+
+> 1 C: "Kinaesthetic"
+
 N087 · Two checks on this part. First: a senior officer joins a leadership programme. He sets his own pace, works on a real problem of his branch, and a veteran banker guides him. Is this pedagogy or andragogy, and what is the veteran's guidance called?
 > 1 C: scenario prompt "Self-paced + real challenges + veteran guide" · H: 7 s
 

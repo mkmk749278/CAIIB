@@ -365,6 +365,10 @@ N113 · And FIRO-B measures each of those three needs in two directions: Express
 N114 · Now leave the group and come down to one person. Self-development works at what the books call the individual level: one officer, looking honestly at himself or herself.
 > 1 S: the group fades, one officer and a mirror remain · N: "Self-development = individual level"
 
+N114a · Then come three wider circles around that person: between two people, inside a group, and in the whole organisation.
+
+> 1 S: four rings growing outwards "Individual · Interpersonal · Group · Organisation"
+
 N115 · Two quick tools help an officer examine that individual self. First, a personal SWOT analysis, short for Strengths, Weaknesses, Opportunities, and Threats. Strengths and Weaknesses are internal to you, like Karthik's credit skill and his short temper; Opportunities and Threats are external, like a new digital credit role opening up or faster competitors.
 > 1 S: 2×2 personal SWOT card · top row "Internal: Strengths · Weaknesses" · bottom row "External: Opportunities · Threats" [F11]
 

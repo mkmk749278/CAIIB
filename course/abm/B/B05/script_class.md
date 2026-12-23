@@ -302,6 +302,10 @@ N100 · You know this from cricket. The substitute who runs on when a fielder tw
 N101 · And there is something no chart can hold. The treasury head knows which dealer to call when the market freezes, and it is written nowhere. Saving that knowledge before he retires is Knowledge Management, and it needs people, process and structure working together.
 > 1 N: "Knowledge Management: people, process & structure preserving retiring know-how"
 
+N101a · Some books make the list longer, five parts. They add the technology that stores the knowledge, and a culture in which people like to share it.
+
+> 1 C: "Knowledge Management: people · process · structure · technology · culture of sharing"
+
 N102 · So Raghavan calls a zonal meeting and announces a change. From now on, officers can grow on two ladders: the branch management ladder, or a specialist ladder for treasury and credit. And for the top posts, seniority alone will not be enough.
 > 1 S: Zonal meeting room · several senior managers frown and murmur against changing the old seniority rule
 
