@@ -78,24 +78,32 @@ def main():
                     f'(BFM/{nxt}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
         print(f'{nxt}: stage audio missing; Claude told on the tracking PR')
         return
+    room = ids.index(nxt) >= ids.index('AR')  # the refined A05 look (owner, 2026-12-23)
+    look = ('''- Look: **the room look** (skill v3, section "Which look?"): you are the director. Shared parts are in
+  `video/stage/_shared/room/`, the reference clip in Drive `CAIIB/_gemini/stage_kit/reference/`. Not the old A00 look.
+  Check the owner's four fixes before you zip: people and varied bright places, no half-empty screen, a calculator
+  that shows one number at a time, no small labels.
+  The end: the class mind map, then your picture to remember, then the OfficerOS end card on the last spoken line.'''
+            if room else '''- Look and kit: the finished `video/stage/A00/` and `video/stage/_shared/` (same frame, chapter header, caption bar,
+  OfficerOS opening and end card; the last spoken line is the OfficerOS closing line: make it the end card).''')
     ist = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime('%Y-%m-%d %H:%M IST')
     why = (f'{a.done} is finished (1080p master rendered, `_gemini/stage_reports/{a.done}/DONE.md`).' if a.done
            else 'Other lessons are in work beside this one; build only this one.')
     req = f"""# [GEMINI-HANDOFF] {REPO} STAGE {nxt} r1: new lesson · from GitHub, {ist}
 
 {why} Start the lesson **{nxt}**,
-by the skill `caiib-class-visual-direction`.
+by the skill `caiib-class-visual-direction`. Read it fresh first: Drive
+`CAIIB/_gemini/stage_kit/SKILL_class_visual_direction.md` (v3; it wins over any copy saved in your account).
 
 ## Inputs
 - Spoken script with its cue sheet: GitHub `mkmk749278/CAIIB`, `{script_of(nxt)}` (the board follows the cues).
 - Enhanced voice master and word timings: Drive `CAIIB/BFM/{nxt}/stage/master.wav` and `words.json`
   (lines, holds, words with times). Every beat lands on its spoken word; a pause shows the question, never the answer.
-- Look and kit: the finished `video/stage/A00/` and `video/stage/_shared/` (same frame, chapter header, caption bar,
-  OfficerOS opening and end card; the last spoken line is the OfficerOS closing line: make it the end card).
+{look}
   The end card never shows our lesson codes (no "A01"): say "See you in the next class".
 
 ## Steps
-1. Build `video/stage/{nxt}/` (stage.json with `"id": "{nxt}"`, `"audio": "BFM/{nxt}/stage/master.wav"`, the script path).
+1. Build `video/stage/{nxt}/` (stage.json with `"id": "{nxt}"`,{' `"look": "room"`,' if room else ''} `"audio": "BFM/{nxt}/stage/master.wav"`, the script path).
 2. Run the preflight kit (`CAIIB/_gemini/stage_kit/`, README_PREFLIGHT.md) until PASS; put preflight.json in the bundle.
 3. Zip as `{nxt}_r1.zip` into `CAIIB/_gemini/stage_outbox/`. The bridge renders it and the report wakes you.
 4. At PASS, watch the cut through its public link as the blind viewer; at 8+ with no open point upload

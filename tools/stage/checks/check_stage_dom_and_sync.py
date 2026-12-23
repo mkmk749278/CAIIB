@@ -15,6 +15,46 @@ def fmt_ts(sec: float) -> str:
     return f"{m}:{s:04.1f}"
 
 
+def calc_expected(typed: str):
+    """What a basic 12-digit calculator shows after these keys: one number at a time, worked left to right.
+    Returns the set of right displays (after an operator the last number and the running result are both right)."""
+    toks = re.findall(r'\d*\.?\d+|\d+\.|[+\-−×x*÷/=]', typed.replace(' ', '').replace(',', ''))
+    ops = {'+': lambda a, b: a + b, '-': lambda a, b: a - b, '*': lambda a, b: a * b, '/': lambda a, b: a / b}
+    same = {'−': '-', '×': '*', 'x': '*', '÷': '/'}
+    acc = op = last = None
+    shown = {''}
+    for k in toks:
+        k = same.get(k, k)
+        if k in '+-*/=':
+            if last is not None:
+                acc = float(last) if op is None else ops[op](acc, float(last))
+            shown = {acc} if k == '=' or last is None else {acc, last}
+            op, last = (None if k == '=' else k), None
+            if k == '=':
+                last = repr(acc)
+        else:
+            last = k
+            shown = {k}
+    return shown
+
+
+def calc_display_ok(display: str, typed: str) -> bool:
+    d = display.replace(',', '').strip()
+    for e in calc_expected(typed):
+        if isinstance(e, str):
+            if d == e or (e == '' and d in ('', '0')):
+                return True
+        elif e is not None:
+            try:
+                dec = len(d.split('.')[1]) if '.' in d else 0
+                cut = int(e * 10 ** dec) / 10 ** dec  # a basic calculator cuts, a card may round
+                if abs(float(d) - e) < 1e-9 or dec >= 4 and (abs(float(d) - round(e, dec)) < 1e-9 or abs(float(d) - cut) < 1e-9):
+                    return True
+            except ValueError:
+                pass
+    return False
+
+
 def find_browser() -> str:
     env_bin = os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH') or os.environ.get('CHROME_BIN')
     if env_bin and os.path.exists(env_bin):
@@ -61,7 +101,7 @@ DOM_AUDIT_JS = r"""
   const hdrEl = document.querySelector('#band1, .band-header, #hdr-tag, header');
   const inCaption = (el) => capEl ? (capEl === el || capEl.contains(el)) : (el.getBoundingClientRect().top >= 615);
   const inHeader = (el) => hdrEl ? (hdrEl === el || hdrEl.contains(el)) : ((el.getBoundingClientRect().top + el.getBoundingClientRect().height / 2) < 54);
-  const inWordSkip = (el) => Boolean(el.closest('[data-calc-key], [data-calc-display], [data-icon]'));
+  const inWordSkip = (el) => Boolean(el.closest('[data-calc-key], [data-calc-display], [data-icon], [data-scenery]'));
 
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   let tn;
@@ -85,6 +125,9 @@ DOM_AUDIT_JS = r"""
       isCaption: inCaption(el),
       isHeader: inHeader(el),
       skipWordCount: inWordSkip(el),
+      isCalcKey: Boolean(el.closest('[data-calc-key]')),
+      isStamp: Boolean(el.closest('[data-stamp]')),
+      isScenery: Boolean(el.closest('[data-scenery]')),
       inBand3: (r.top + r.height / 2) >= 118 && (r.top + r.height / 2) <= 532,
       tag: el.tagName.toLowerCase(),
     });
@@ -206,7 +249,7 @@ DOM_AUDIT_JS = r"""
     const keys = Array.from(document.querySelectorAll('[data-calc-key]'))
       .filter(k => visible(k) && (k.getAttribute('data-pressed') === 'true' || k.getAttribute('data-lit') === 'true'))
       .map(k => k.getAttribute('data-calc-key'));
-    calc.explicit = { display: (expDisp.textContent || '').trim(), litKeys: keys };
+    calc.explicit = { display: (expDisp.textContent || '').trim(), litKeys: keys, typed: expDisp.getAttribute('data-typed') };
   } else {
     for (const svg of document.querySelectorAll('svg')) {
       if (!visible(svg)) continue;
@@ -249,6 +292,7 @@ BAND_CLIPS = {
     2: {'x': 0, 'y': 54,  'width': 1280, 'height': 66,  'scale': 0.25},
     3: {'x': 0, 'y': 120, 'width': 1280, 'height': 410, 'scale': 0.25},
     4: {'x': 0, 'y': 530, 'width': 1280, 'height': 90,  'scale': 0.25},
+    'all': {'x': 0, 'y': 0, 'width': 1280, 'height': 720, 'scale': 0.25},
     '234': {'x': 0, 'y': 54, 'width': 1280, 'height': 566, 'scale': 0.25},
 }
 
@@ -276,6 +320,10 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
     stage_meta = json.load(open(os.path.join(bundle_dir, 'stage.json'), encoding='utf-8'))
     entry_html = os.path.abspath(os.path.join(bundle_dir, stage_meta.get('entry', 'index.html')))
     duration = float(stage_meta['duration'])
+    # The room look (owner, 2026-12-23: AR and Module B on): whole-frame scenes, no five bands. Same strictness on
+    # facts, sync, size and pauses; only the rules that describe the old layout change.
+    room = stage_meta.get('look') == 'room'
+    max_words = 24 if room else 12  # a pause must show the whole question and every option as a phrase
 
     words_files = sorted(glob.glob(os.path.join(bundle_dir, 'data', '*_words.json')))
     beats_files = sorted(glob.glob(os.path.join(bundle_dir, 'data', '*_beats.json')))
@@ -398,6 +446,8 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         non_cap_words += len(re.findall(r"[A-Za-z]{2,}", tx['text']))
                     fs = tx['fontSize']
                     fam = tx['fontFamily']
+                    if tx['isScenery'] or (room and tx['isCalcKey'] and fs >= 21.5):
+                        continue  # lettering that is part of the room; calculator keys
                     if 'caveat' in fam and fs < 53.5:
                         k = (tx['text'], round(fs))
                         if k not in seen_font_fail:
@@ -415,13 +465,13 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                                 'detail': f"DM Sans text {tx['text']!r} is {fs:.1f}px (< 32px)"
                             })
 
-                if non_cap_words > 12:
+                if non_cap_words > max_words:
                     bucket = int(t // 5)
                     if bucket not in seen_word_fail:
                         seen_word_fail.add(bucket)
                         failures.append({
                             'check': 'word_count', 'time': round(t, 2), 'ts': fmt_ts(t),
-                            'detail': f"{non_cap_words} visible words outside header/caption (> 12)"
+                            'detail': f"{non_cap_words} visible words outside header/caption (> {max_words})"
                         })
 
                 # 1b. Overlaps between visible non-caption texts
@@ -431,7 +481,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         b = non_cap_texts[j]
                         ox = min(a['x'] + a['w'], b['x'] + b['w']) - max(a['x'], b['x'])
                         oy = min(a['y'] + a['h'], b['y'] + b['h']) - max(a['y'], b['y'])
-                        if ox > 6 and oy > 6:
+                        if ox > 6 and oy > 6 and not (room and (a['isStamp'] or b['isStamp'])):
                             k = tuple(sorted([a['text'], b['text']]))
                             if k not in seen_overlap_fail:
                                 seen_overlap_fail.add(k)
@@ -459,6 +509,8 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 #      unmarked bundles with no [data-card] yet, large cards >= 415x215 with no body text/graphic).
                 active_empty_keys = set()
                 for bx in boxes:
+                    if room and not bx['isCard']:
+                        continue  # a window or a wall is not an empty box; cards carry data-card
                     totally_empty = (bx['textCount'] == 0 and not bx['hasAnyGraphic'])
                     check_card_body = bx['isCard'] if has_explicit_cards else (bx['kind'] == 'svg-rect' and bx['w'] >= 415 and bx['h'] >= 215)
                     empty_card_body = check_card_body and (bx['bodyTextCount'] == 0 and not bx['hasBodyGraphic'])
@@ -505,7 +557,18 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 if exp_c:
                     disp = exp_c['display']
                     expected_digits = ''.join(exp_c['litKeys'])
-                    if disp and disp != expected_digits:
+                    if exp_c.get('typed') is not None:
+                        if not calc_display_ok(disp, exp_c['typed']):
+                            failures.append({
+                                'check': 'calculator_display', 'time': round(t, 2), 'ts': fmt_ts(t),
+                                'detail': f"display {disp!r} is not what a basic calculator shows after {exp_c['typed']!r}: one number at a time"
+                            })
+                    elif room:
+                        failures.append({
+                            'check': 'calculator_display', 'time': round(t, 2), 'ts': fmt_ts(t),
+                            'detail': 'data-calc-display needs data-typed="…" (every key pressed so far)'
+                        })
+                    elif disp and disp != expected_digits:
                         failures.append({
                             'check': 'calculator_display',
                             'time': round(t, 2),
@@ -546,6 +609,10 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         'detail': f"Calculator display stays fixed on {dval!r} while different keypad keys light up ({len(lit_sets)} distinct key states)"
                     })
 
+            if room:  # captions may stand anywhere, so they never count as a change of the picture
+                await call('Runtime.evaluate', {'expression': "(() => { const s = document.createElement('style'); "
+                           "s.textContent = '#cap-pill,#caption-pill,.caption-pill{visibility:hidden !important}'; document.head.appendChild(s); })()"})
+
             # ---- PASS 2: Screen-Measured Sync (pixel diff around beats & sentences) ----
             async def grab_band(sec: float, band=3) -> np.ndarray:
                 await call('Runtime.evaluate', {'expression': f'window.renderAt({sec:.4f});'})
@@ -562,6 +629,8 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 band = int(b.get('band', 3))
                 if band not in (2, 3, 4):
                     band = 3
+                if room:
+                    band = 'all'
                 t_pre = max(0.0, bt - 0.15)
                 t_post = min(duration - 0.05, bt + 0.25)
                 img_a = await grab_band(t_pre, band)
@@ -576,7 +645,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                             'check': 'screen_sync_beat',
                             'time': round(bt, 2),
                             'ts': fmt_ts(bt),
-                            'detail': f"Beat {b.get('what', '')!r} ({b.get('line_id', '')}) produced no visible Band {band} pixel change within 0.25s (MAD={mad:.3f})"
+                            'detail': f"Beat {b.get('what', '')!r} ({b.get('line_id', '')}) produced no visible band {band} pixel change within 0.25s (MAD={mad:.3f})"
                         })
 
             # Check every spoken sentence across active lesson area (Bands 2+3+4)
@@ -598,9 +667,9 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 sentences.append((cur_s, cur_e, ' '.join(cur_words[:6])))
 
             for s_start, s_end, preview in sentences:
-                img_s = await grab_band(max(0.0, s_start - 0.1), '234')
-                img_m = await grab_band((s_start + s_end) / 2.0, '234')
-                img_e = await grab_band(min(duration - 0.05, s_end + 0.1), '234')
+                img_s = await grab_band(max(0.0, s_start - 0.1), 'all' if room else '234')
+                img_m = await grab_band((s_start + s_end) / 2.0, 'all' if room else '234')
+                img_e = await grab_band(min(duration - 0.05, s_end + 0.1), 'all' if room else '234')
                 mad = max(float(np.mean(np.abs(img_m - img_s))), float(np.mean(np.abs(img_e - img_s))))
                 metrics['sentences_checked'] += 1
                 if mad < 0.08:

@@ -7,6 +7,7 @@ on:
       - 'tools/stage/checks/**'
       - 'tools/stage/preflight/**'
       - 'video/stage/_shared/**'
+      - 'tools/gemini/skills/caiib-class-visual-direction/**'
       - '.github/workflows/stage-kit.yml'
   workflow_dispatch:
 jobs:
@@ -20,6 +21,7 @@ jobs:
         run: |
           mkdir -p out
           cp tools/stage/preflight/README_PREFLIGHT.md out/
+          cp tools/gemini/skills/caiib-class-visual-direction/SKILL.md out/SKILL_class_visual_direction.md
           zip -qr out/stage_kit.zip tools/stage/checks video/stage/_shared tools/stage/preflight -x '*__pycache__*'
           ls -l out
-          tools/drive/drive.sh push _gemini/stage_kit out/stage_kit.zip out/README_PREFLIGHT.md
+          tools/drive/drive.sh push _gemini/stage_kit out/stage_kit.zip out/README_PREFLIGHT.md out/SKILL_class_visual_direction.md
