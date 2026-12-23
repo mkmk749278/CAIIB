@@ -8,12 +8,12 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 1 Official syllabus (units / sub-topics) | 45 / 380 done | 55 / 417 done | 35 / 291 done | 30 / 278 done |
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
 | 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
-| 2c Papers and web pages (rows, raw) | 2,973 | 2,854 | 2,366 | 1,849 |
-| 2c Late papers with Gemini (files) | 4 | 2 | 4 | 3 |
+| 2c Papers and web pages (rows, raw; all collected 2026-12-24) | 3,339 | 3,014 | 2,682 | 2,048 |
+| 2c2 One clean list (`JAIIB_PPB_BANK_1`-`8`, no row lost: machine count) | no | with Gemini | no | no |
 | 2d Question bank closed | no | no | no | no |
-| 4 Fact sources asked from Gemini | no | A, B (`JAIIB_PPB_SOURCES_A1`-`A4`, `B1`, `B2`); C, D next | no | no |
+| 4 Fact rows (quotes checked by machine) | no | A, B: 1,261 rows in `ppb/facts/`; C, D with Gemini | no | no |
 
-**First paper: PPB**: most sub-topics (417), 2,854 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
+**First paper: PPB**: most sub-topics (417), 3,014 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
 Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 2026: 1, 22, 28, 29 Nov).
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
@@ -28,6 +28,11 @@ Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
 **Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
 
+## PPB facts, state (2026-12-24, 1:45 AM IST)
+`tasks/check_sources.py` looks for every quote in the official text (Acts in Drive `BRBL/_law`, RBI texts in Drive `ABM/_downloads/rbi_text` and `JAIIB/PPB/_downloads/rbi_text`, fetched from rbi.org.in).
+Column `check`: **ok** = quote stands in the text; **web** = we could not open the page ourselves yet: do not teach before it is checked; **concept** / **no quote** = textbook idea without a law, check for sense.
+One invented quote was found (Internal Ombudsman "30 days") and dropped. Next: a second round for sub-topics that the clean question list shows as unanswered, and the rows whose figure is not in the quote.
+
 ## Gemini answers checked (2026-12-24, 12:30 AM IST)
 | Paper | PAPERS r1 | PAGES r1 | Rows so far | Modules A / B / C / D |
 |---|---|---|---|---|
@@ -40,7 +45,7 @@ Rows are raw: repeats across sites are still in, many are topic names only. No b
 short forms or use Gemini's own words (looked at 2026-12-24). Files that gave no rows are link pages, practice questions, or a page that says itself it is not confirmed.
 **The sites' answers are leads only**: some keys are wrong (NIM formula, "sub-standard = D1, 25 %").
 Oliveboard's "PPB May 2023" paper is really AFM: it is in `JAIIB_AFM_LATE`.
-Third set `JAIIB_<PAPER>_LATE` r1 (Drive `web_recalls/late`): Ambitious Baba's 2023 papers and the papers Physics Wallah links openly (2024, 2025). Files behind a login are left out.
+Third set `JAIIB_<PAPER>_LATE` r1 (done: IE & IFS 366, PPB 160, AFM 316, RBWM 199 rows) (Drive `web_recalls/late`): Ambitious Baba's 2023 papers and the papers Physics Wallah links openly (2024, 2025). Files behind a login are left out.
 
 Collect with `python3 research/jaiib/tasks/collect.py <PAPER> <PAPERS|PAGES> <folder with the input files>` (joins all parts; `handoff.py pull` keeps only the last one).
 Fact-source requests: `tasks/make_sources.py` (template beside it); each quote is then checked by machine against the text before it enters a fact sheet.
