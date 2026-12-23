@@ -159,7 +159,7 @@ N022 · The third file is Purandar Alloys. When many banks have lent to one comp
 
 > 1 C: "Resolution of Stressed Assets Directions, 2025 · from the framework of 7 June 2019"
 
-N022a · Old names still sit in the options: CDR, SDR, S4A, and the five by twenty-five scheme. Those were earlier schemes for big loans. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
+N022a · Old names still sit in the options: CDR, SDR, S four A, and the five by twenty-five scheme. Those were earlier schemes for big loans. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
 
 
 > 1 N: "CDR · SDR · S4A · 5/25 ✗ old schemes" · 2 C: "Today: Resolution of Stressed Assets"
