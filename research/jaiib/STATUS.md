@@ -13,7 +13,7 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 2d Question bank closed | no | no | no | no |
 | 4 Fact rows (quotes checked by machine) | no | A, B: 1,261 rows in `ppb/facts/`; C, D with Gemini | no | no |
 
-**First paper: PPB**: most sub-topics (417), 2,854 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
+**First paper: PPB**: most sub-topics (417), 3,014 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
 Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 2026: 1, 22, 28, 29 Nov).
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
@@ -28,7 +28,7 @@ Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
 **Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
 
-## PPB facts, state (2026-12-24, 2:15 AM IST)
+## PPB facts, state (2026-12-24, 1:45 AM IST)
 `tasks/check_sources.py` looks for every quote in the official text (Acts in Drive `BRBL/_law`, RBI texts in Drive `ABM/_downloads/rbi_text` and `JAIIB/PPB/_downloads/rbi_text`, fetched from rbi.org.in).
 Column `check`: **ok** = quote stands in the text; **web** = we could not open the page ourselves yet: do not teach before it is checked; **concept** / **no quote** = textbook idea without a law, check for sense.
 One invented quote was found (Internal Ombudsman "30 days") and dropped. Next: a second round for sub-topics that the clean question list shows as unanswered, and the rows whose figure is not in the quote.
