@@ -389,6 +389,10 @@ N061 · A cover, called ECIB. Old books call it a guarantee. The policy protects
 
 > 1 C: "Old vs New (15) · ECGC for banks = Cover (ECIB) · Surety Cover & EF Cover (old: EPG & EFG) · Small exporter WT: 90%"
 
+N061t · Very large exporters have their own policy, the Export Turnover Policy. Who can take it? One who pays a premium of twenty lakh rupees or more in a year. An older paper had ten lakh. Today it is twenty.
+
+> 1 C: "Export Turnover Policy: premium ≥ ₹20 lakh a year · old answer ₹10 lakh ✗"
+
 N061a · ECGC also covers exporters who sell IT services, not goods. There are two policies. One for a specific customer, one for many customers. The papers call them SITES and MITES. S for single, M for multi.
 
 

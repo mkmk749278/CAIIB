@@ -113,6 +113,10 @@ N024 · For a group of connected counterparties, RBI caps total exposure at twen
 
 > 1 C: "Group of connected counterparties cap = 25% of Tier 1 (no +5% extra)"
 
+N024x · Older papers give fifteen per cent for one borrower and forty for a group. That was the rule before. Now it is twenty and twenty-five, and it is counted on Tier One alone.
+
+> 1 C: "Old: 15 % single · 40 % group ✗ → today: 20 % (+5 % Board) · 25 % of Tier One"
+
 N025 · On Bhima Bank's eight thousand crore rupees of Tier One capital, type eight thousand, multiply by twenty-five, press per cent: the group ceiling is two thousand crore rupees.
 
 > 1 C: "Calc: 8000 × 25 % = ₹2,000 cr (Group cap)"

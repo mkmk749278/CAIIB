@@ -116,6 +116,9 @@ N019 · Notice what they are accredited for: capital adequacy, meaning their rat
 N020 · In July twenty twenty-four, the paper asked which agency was not an Indian one, hiding Standard and Poor's among CRISIL, CARE, and ICRA.
 > 1 C: past-exam tag "Jul 2024 · not domestic: S&P"
 
+N020b · And one older paper asked which Indian agency RBI does not accept. The answer then was Brickwork. That was only for a time. Today it is back on the list.
+> 1 C: "Brickwork: not accepted for a time (asked December 2023) → today on the list ✓"
+
 N021 · Quick check before we move on. An unrated company owes the banking system two hundred and fifty crore. What is its risk weight?
 > 1 S: question card "unrated · ₹250 cr from banks · RW?" · H: 4 s
 

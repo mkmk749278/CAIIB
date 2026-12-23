@@ -327,6 +327,10 @@ N068 · Five more limits come up in past papers. Omkar writes them on the inside
 
 > 1 C: "Renewable energy: ₹35 crore per borrower · households ₹10 lakh · old ₹30 crore ✗"
 
+N068s · In older papers the first figure is thirty crore. Today it is thirty-five.
+
+> 1 C: "₹30 crore ✗ → ₹35 crore ✓"
+
 N068a · Then the young companies. A loan to a start-up counts up to fifty crore.
 
 > 1 C: "Start-ups: up to ₹50 crore"

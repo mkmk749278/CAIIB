@@ -255,6 +255,10 @@ N058 · When the project opens, the bank takes this extra part back.
 
 > 1 C: "G: 'Hook 3: Three for roads, two for the rest — add three-seven-five or five-six-two-five each quarter'"
 
+N058a · And the old flat five per cent for a moved date? You may still see it among the options. It has gone.
+
+> 1 C: "Flat 5 % for DCCO extension ✗ · now 0.375 % / 0.5625 % per quarter"
+
 N060 · Now Tamhini Expressway. The outstanding is four hundred crore rupees. The banks move the date by fifteen months, that is, five quarters.
 
 > 1 C: "C: 'Teacher Sum: Infra Highway · Funded O/S = ₹400 cr · DCCO deferred = 5 quarters (15 months for 14-month delay)'"
