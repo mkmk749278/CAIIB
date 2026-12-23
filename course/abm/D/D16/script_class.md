@@ -1,6 +1,6 @@
 # D16 · Who watches the watchers? The vigilance function
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D16_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 9 / 8, fixed; r2 asked
 - Syllabus: D7.6 vigilance in public sector banks (CVC, CVO), D7.7 vigilance in private and foreign banks (CIV). Facts with opened sources: `gemini_ABM_SCRIPT_D16_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Kolleru Bank, Machilipatnam (public sector): Yamini, Mathew.
@@ -28,7 +28,7 @@ N006 · Vigilance looks for one thing, and that is corruption. So the first ques
 
 > 1 C: "The vigilance angle: is there corruption?"
 
-N008 · RBI names five signs. He took a bribe. He got a valuable thing from a customer, for nothing or too cheap. He used his chair to win something for himself or a friend.
+N008 · RBI names five signs. He took a bribe. He got a valuable thing from a customer, for nothing or too cheap. He misused his position to get an advantage for himself or a friend.
 
 > 1 C: "1. Bribe · 2. Valuable thing free or too cheap · 3. Abuse of position"
 
@@ -84,7 +84,7 @@ N021 · Preventive. Punitive. And detective.
 
 ## In a public sector bank
 
-N023 · Now two worlds, and you must not mix them. In a bank of the Government, the work goes up to Delhi. There sits the Central Vigilance Commission, the CVC. You know it already from the letter without a name.
+N023 · Who watches over this work from above? Here there are two worlds, and you must not mix them. In a public sector bank, the road goes up to Delhi. There sits the Central Vigilance Commission, the CVC. You know it already from the letter without a name.
 
 > 1 C: "Public sector: Central Vigilance Commission (CVC), New Delhi"
 
@@ -112,7 +112,7 @@ N033 · Does the CVC look at every clerk in the country? No, only at the senior 
 
 > 1 C: "CVC's advice in public sector banks: officers of Scale V and above"
 
-N034 · And inside each public sector bank there is a Chief Vigilance Officer, the CVO. Can the bank take somebody from its own house for this?
+N034 · And inside each public sector bank there is a Chief Vigilance Officer, the CVO. Can the bank take one of its own officers for this?
 
 > 1 C: "Inside the bank: Chief Vigilance Officer (CVO) · One of its own people?" · H: 5 s
 
@@ -134,7 +134,7 @@ N043 · Teesta Bank is private. No CVC, no CVO. But RBI wants the same work here
 
 > 1 C: "Private and foreign banks: Chief of Internal Vigilance (CIV)"
 
-N046 · She advises the head of the bank, and she speaks with the police. But she must stay away from the daily business. She does not give loans and does not buy computers. Why not?
+N046 · She advises the head of the bank, and she speaks with the police. But she must stay away from the daily business. She does not sanction loans, and she does not buy things for the bank. Why not?
 
 > 1 C: "Adviser to the CEO, contact to the police · No part in sensitive decisions · Why?" · H: 6 s
 
@@ -142,7 +142,7 @@ N047 · Because then one day she would have to investigate herself.
 
 > 1 C: "She would investigate herself"
 
-N049 · How long does she stay? Also three years, and up to two more. If she moves to another bank before that time is over, all together six years at most.
+N049 · How long does she stay? Also three years, and up to two more, so five in one bank. If she goes to another private bank with the same job, all her years together may not be more than six.
 
 > 1 C: "CIV: 3 years + up to 2 · with a change of bank: 6 years overall"
 
@@ -154,13 +154,13 @@ N056 · The police are different in the two worlds as well. From last time, a pr
 
 > 1 C: "Private bank · fraud ₹1 crore or more · Who?" · H: 7 s
 
-N057 · The state police and the SFIO. And the C-B-I, that was for public sector banks, from six crore.
+N057 · The state police, and the SFIO, the Serious Fraud Investigation Office. And the C-B-I, that was for public sector banks, from six crore.
 
 > 1 C: "State police + SFIO · (Public sector: CBI from ₹6 crore)"
 
 ## Yamini by the sea
 
-N060 · Yamini works for Kolleru Bank in Machilipatnam. It is a public sector bank. She has just started in the vigilance department, and her boss, Mathew, gives her four files.
+N060 · Now you get a file yourself, four of them. We go to Machilipatnam, to Kolleru Bank, a public sector bank. Yamini works there. She has just started in the vigilance department, and her boss, Mathew, puts them on her table.
 
 > 1 C: "Kolleru Bank (public sector), Machilipatnam · Yamini · Mathew"
 
@@ -172,7 +172,7 @@ N063 · The branch head. From Scale Five up.
 
 > 1 C: "Scale V"
 
-N065 · File three. A manager in our own bank wants to become our new CVO. He is honest, and everybody likes him.
+N065 · File three. A manager in our own bank wants to become our new CVO. He is honest, and everybody likes him. Can he?
 
 > 1 C: "2. Our own manager as our CVO?" · H: 5 s
 
@@ -190,7 +190,7 @@ N069 · Yes. Assets that the known income can't explain.
 
 ## The young man again
 
-N071 · Three weeks later the young man gets his answer. The woman has gone through his accounts and all the papers, and has talked to the people at the mill. He took nothing. So it is no vigilance case.
+N071 · And the officer with the cap in his hands? Three weeks later he sits in front of Sunanda again, and gets his answer. The woman has gone through his accounts and all the papers, and has talked to the people at the mill. He took nothing. So it is no vigilance case.
 
 > 1 C: "Accounts, papers, the mill: nothing · No vigilance angle"
 
@@ -218,6 +218,6 @@ N079 · The young man still works at Teesta Bank. They say that now he opens eve
 
 > 1 C: "He opens every sack now"
 
-N080 · Tenzin goes back to his table. Not so long ago he came up from the branches and did not know what a compliance officer does all day. Now a girl from a branch is standing at his table, and she asks him exactly this. He pulls out a chair for her. Sleep well, and thank you for walking this whole road with us.
+N080 · Tenzin has heard all this, and goes back to his table. Not so long ago he came up from the branches and did not know what a compliance officer does all day. Now a girl from a branch is standing at his table, and she asks him exactly this. He pulls out a chair for her. Sleep well, and thank you for walking this whole road with us.
 
 > 1 C: "The end of Module D"

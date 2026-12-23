@@ -1,6 +1,6 @@
 # ABM · Module D · Lesson D15 · Reporting a Fraud: Red Flags, Days and Provision
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D15_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: D7.5 fraud: early warning, red flag, natural justice, reporting to police, RBI and DAKSH, provisions, after a fraud. Facts with opened sources: `gemini_ABM_SCRIPT_D15_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chilika Bank, Gopalpur (private): Manjari, Ratna.
@@ -14,7 +14,7 @@ N001 · Zubin puts a small bag of rice on Sunanda's table. She takes a handful, 
 
 > 1 C: "Rice mill · loan ₹4 crore · sacks full of husk"
 
-N005 · You thought about this one: the money is gone, so who must be told, and how fast? Today we take this rice mill and walk the whole road with it, from the first bad smell to the last rupee.
+N005 · You thought about this one: the money is gone, so who must be told, and how fast? Today we take this rice mill and walk the whole road with it, from the first warning to the last rupee.
 
 > 1 C: "Who must be told, and how fast?"
 
@@ -98,7 +98,7 @@ N038 · Ten million is one crore. So it is six crore, and the C-B-I gets it.
 
 > 1 C: "60 million = ₹6 crore → CBI"
 
-N039 · The second door is RBI. There is an online form, the Fraud Monitoring Return, FMR. It goes in for every fraud, even for five hundred rupees, within fourteen days.
+N039 · The second door is RBI. There is an online form, the Fraud Monitoring Return, FMR. It goes in for every fraud, even for five hundred rupees, within fourteen days from that date of classification.
 
 > 1 C: "FMR (Fraud Monitoring Return): every amount · within 14 days of classification"
 
@@ -188,7 +188,7 @@ N051 · Who watches all this from above? The special committee of the Board for 
 
 ## Gopalpur, Chilika Bank
 
-N074 · By the sea in Gopalpur there is a branch of Chilika Bank, a private bank. Manjari is new in the fraud department, and Ratna, her boss, asks her five things.
+N074 · Now take the road alone, with another bank. By the sea in Gopalpur there is a branch of Chilika Bank, a private bank. Manjari is new in the fraud department, and Ratna, her boss, asks her five things.
 
 > 1 C: "Chilika Bank (private), Gopalpur · Manjari · Ratna"
 
@@ -246,6 +246,6 @@ N087 · The young officer who wrote rice is sitting outside Sunanda's door. He s
 
 > 1 C: "A mistake or misconduct? Who decides?" · H: 4 s
 
-N088 · The husk from the rice mill still lies in a glass on Sunanda's window. She keeps it there so that everybody asks what it is. Go and rest now, it was a long road.
+N088 · The husk from the rice mill still lies in a glass on Sunanda's window sill. She keeps it there so that everybody asks what it is. Go and rest now, it was a long road.
 
 > 1 C: "Next: vigilance"
