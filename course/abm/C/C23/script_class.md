@@ -162,6 +162,21 @@ N038a · Before we leave the rating sheet, two famous scoring models. One is for
 
 > 1 N: "Altman Z-score: < 1.81 Distress · 1.81–2.99 Grey · > 2.99 Safe" [F14]
 
+N038c · One paper gave the five ratios and the five weights, and asked for the score. Multiply each pair and add. Working capital to total assets has one point two. Retained earnings, one point four. Earnings before interest and tax, three point three. Market value of equity to liabilities, zero point six. And sales, one.
+
+
+> 1 B: "Z = 1.2 × WC/TA + 1.4 × RE/TA + 3.3 × EBIT/TA + 0.6 × equity value/liabilities + 1.0 × sales/TA"
+
+N038d · Say the ratios are zero point two, zero point one, zero point one, zero point five and one. What is the score, and in which zone?
+
+
+> 1 B: "0.2 · 0.1 · 0.1 · 0.5 · 1.0 → Z = ? · zone = ?" · H: 14 s
+
+N038e · Zero point two four, zero point one four, zero point three three, zero point three zero, and one. Together, two point zero one. The grey zone.
+
+
+> 1 B: "0.24 + 0.14 + 0.33 + 0.30 + 1.00 = 2.01 → grey"
+
 N038b · The second is CAMELS. This is not for borrowers. It is how a bank itself is rated by its supervisor. The letters are capital adequacy, asset quality, management, earnings, liquidity, and in India the S is systems and controls.
 
 > 1 N: "India's CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems & controls" [F14]

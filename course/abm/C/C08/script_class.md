@@ -104,6 +104,26 @@ N025 · So the quick ratio is zero point nine. The first one looked very comfort
 
 > 1 G: "QR = 90 ÷ 100 = 0.90 (Check: 0.90 × 100 + 60 = 150)"
 
+N025a · Now a favourite sum, with borrowing in it. A firm has current assets of five thousand rupees and current liabilities of three thousand. It takes a short-term loan and buys a machine. The current ratio must not go below one point two five. How much can it borrow?
+
+
+> 1 C: "CA 5,000 · CL 3,000 · short-term loan, spent on a machine · ratio not below 1.25 · loan = ?" · H: 12 s
+
+N025b · The money has gone into a machine, so current assets stay at five thousand. Divide by one point two five: current liabilities can be four thousand. So one thousand more.
+
+
+> 1 B: calculator "5,000 ÷ 1.25 = 4,000 · 4,000 − 3,000 = 1,000"
+
+N025c · But if the loan buys stock, both sides grow. Take two hundred of current assets and one hundred of current liabilities, and add fifty to both. The ratio falls from two to one point six seven.
+
+
+> 1 B: "200 ÷ 100 = 2 · 250 ÷ 150 = 1.67"
+
+N025d · Remember it like this. When the ratio is above one, adding the same amount to both sides pulls it down, and taking the same amount away pushes it up. Below one, it is the opposite.
+
+
+> 1 C: "Ratio above 1: add to both ↓ · take from both ↑ · below 1: the opposite"
+
 ## Whose Money Is It: Debt-to-Equity and TOL to TNW
 
 N026 · The second question: whose money is running this factory? Is it the family's, or other people's? Tejal is not sure.
@@ -300,9 +320,34 @@ N074 · One, the net profit margin. Two, asset turnover: sales divided by total 
 
 > 1 G: "Sarang Pumps DuPont: 7.50% × 1.5504 × 1.9846 = 23.08%"
 
+N074a · Some papers call asset turnover the project turnover ratio. It is the same sum.
+
+
+> 1 C: "Project turnover ratio = sales ÷ total assets"
+
 N076 · Two companies can both have a return of twenty per cent. One earns it with a good margin. The other earns it with borrowed money. In a bad year, the second one falls first.
 
 > 1 S: "Contrast card · Healthy ROE (strong margin) vs Risky ROE (thin margin + heavy debt)"
+
+N076a · For a company with shares there are two more. Earnings per share, EPS, is the profit after tax, minus the preference dividend, divided by the number of equity shares. And the price of one share divided by its EPS is the P E ratio, the profit multiple.
+
+
+> 1 C: "EPS = (PAT − preference dividend) ÷ equity shares · P/E = share price ÷ EPS"
+
+N076b · Profit after tax is fifty lakh rupees, the preference dividend is ten lakh, and there are eight lakh equity shares. One share sells at sixty rupees. Find the EPS and the P E ratio.
+
+
+> 1 C: "PAT 50 lakh · preference dividend 10 lakh · 8 lakh shares · price ₹60 · EPS = ? · P/E = ?" · H: 10 s
+
+N076c · Forty lakh divided by eight lakh, five rupees a share. Sixty divided by five is twelve times.
+
+
+> 1 B: "40 ÷ 8 = ₹5 · 60 ÷ 5 = 12 times"
+
+N076d · Three more ratios come in the project class: break-even, margin of safety, and the one with the strange name, the Vanquish Ratio, long-term debt divided by EBITDA.
+
+
+> 1 C: "Later: break-even · margin of safety · Vanquish ratio = long-term debt ÷ EBITDA"
 
 N077 · Now Tejal has her five answers. The debt is low and the earnings are strong, but the cash comes slowly. She does not need a bigger loan. She needs to collect faster.
 

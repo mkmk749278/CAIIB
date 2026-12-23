@@ -112,6 +112,21 @@ N025 · Three cuts make four slices — three quartiles divide a dataset into fo
 
 > 25 N: "Three cuts make four slices → 3 quartiles"
 
+N025a · When the data is a plain list, not a table, count a position. Arrange it from small to large, and the first quartile stands at the place n plus one, divided by four. The third quartile is at three times that place.
+
+
+> 1 C: "Plain list: Q1 at (n + 1) ÷ 4 · Q3 at 3(n + 1) ÷ 4"
+
+N025b · Eleven customers waited two, three, five, six, eight, nine, ten, twelve, fifteen, eighteen and twenty minutes. What are the first and the third quartiles?
+
+
+> 1 B: "2, 3, 5, 6, 8, 9, 10, 12, 15, 18, 20 · n = 11 · Q1 = ? · Q3 = ?" · H: 10 s
+
+N025c · Eleven plus one is twelve, and a quarter of that is three. The third value is five minutes. The ninth value is fifteen.
+
+
+> 1 B: "(11 + 1) ÷ 4 = 3rd → 5 · 9th → 15" · 2 G: 5 and 15 in the list
+
 N026 · Farooq then asks a third practical question from the counter: forget the middle for a moment — which single loan amount or product did customers ask for most often this week?
 
 > 26 S: Farooq holding counter tally sheet

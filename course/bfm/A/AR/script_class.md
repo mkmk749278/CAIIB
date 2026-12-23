@@ -145,6 +145,26 @@ N031 · And it is not a cost. He gets it back against his income tax.
 
 > 1 G: "TCS = Rs 16,000 (2% on Rs 8 lakh excess only)"
 
+N031a · Not every bill abroad is LRS. A company pays a foreign consultant. Without asking RBI, it can pay up to ten million dollars for an infrastructure project, and one million for any other. LRS is only for persons.
+
+
+> 1 C: "Company, consultancy from abroad: USD 10 million per infrastructure project · USD 1 million others"
+
+N031b · Two payments. A daughter travels with her father for his operation abroad, and needs money for her stay. And a businessman wants to pay the first costs of opening his company's branch abroad. Which one fits under LRS?
+
+
+> 1 C: "Daughter with a patient · costs of a new branch abroad · which is LRS?" · H: 6 s
+
+N031c · The daughter's. The branch is the company's own business.
+
+
+> 1 C: "Attendant of a patient ✓ · company's branch costs ✗"
+
+N031d · And if a man invests abroad under LRS, and the income lies there unused? He can invest it again. If he does not, he must bring it back within one hundred eighty days.
+
+
+> 1 C: "LRS income not reinvested: bring it back in 180 days" [LRS Master Direction para 17]
+
 ## Branch Three (Two O'Clock) · People Abroad
 
 N032 · Two o'clock is people abroad. Meera works as a nurse in Dubai and gets rent from her flat in Kochi. Where does the rent go: her NRE account or her NRO account?
@@ -197,6 +217,21 @@ N044 · Three numbers from the same class. The bank gets five banking days to ch
 
 > 1 N: "Revisit the class on UCP 600 checking and dates for full calendar drills"
 
+N044a · The bill of lading comes back in paper after paper, for its three jobs. It is a receipt: the goods are on the ship. It shows the contract of carriage. And it is a document of title: whoever holds it can claim the goods.
+
+
+> 1 C: "Bill of lading: receipt for the goods · evidence of the contract of carriage · document of title"
+
+N044b · Must its date and the date of shipment be the same?
+
+
+> 1 C: "Bill of lading date = shipment date, always?" · H: 5 s
+
+N044c · Not always. If there is a separate on-board note with its own date, that date is the shipment date.
+
+
+> 1 C: "Dated on-board note → that is the shipment date" [UCP 600, Article 20]
+
 ## Branch Five (Four to Six O'Clock) · Exporters and Importers
 
 N045 · Four, five and six o'clock belong together: exporters, importers, and the loan before the ship leaves. Meena ships to Hamburg on the twentieth of January, twenty twenty-seven. How many months does she have to bring the money in? And if the invoice is in rupees?
@@ -206,6 +241,11 @@ N045 · Four, five and six o'clock belong together: exporters, importers, and th
 N046 · Nine months from shipment. With a rupee invoice, twelve. The bank follows her bill in EDPMS. For an importer's payment it is IDPMS. E for export, I for import.
 
 > 1 C: "Pair 3 · EDPMS (exports) vs IDPMS (imports) · Realisation: 9 months normal, 12 months in INR"
+
+N046a · And when Meena's money has come, the bank sends an electronic certificate to the foreign trade office, DGFT. It is called e-BRC, the bank realisation certificate. She needs it for her export benefits.
+
+
+> 1 C: "e-BRC: electronic bank realisation certificate · bank → DGFT"
 
 N047 · October twenty twenty-six changed this branch the most. The old twenty-one days to give the export documents to the bank? Now each bank decides, in its own policy.
 

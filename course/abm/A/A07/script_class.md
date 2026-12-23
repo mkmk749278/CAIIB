@@ -220,6 +220,26 @@ N051 · Let us check. Drop the minus four completely because subtracting a const
 
 > 1 G: "Var(Y) = (5 × 5) × 7 = 25 × 7 = 175 · SD(Y) = √175 = 13.23 ✓"
 
+N051a · One more sum type before Alka's question. Two groups become one. What happens to the spread? It has two parts now: the spread inside each group, and the distance between the two groups.
+
+
+> 1 S: two small clouds of dots, arrows inside each "within the group", one long arrow between them "between the groups"
+
+N051b · Two teams have ten clerks each. Team one clears four files an hour on average, team two eight, and both have a standard deviation of three. What is the standard deviation of all twenty together?
+
+
+> 1 C: "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 12 s
+
+N051c · The combined mean is six. Inside the groups, three squared, nine. Between them, each team is two away from six, and two squared is four. Nine and four are thirteen, and the square root is three point six one.
+
+
+> 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
+
+N051d · The slip is to answer three, because both teams have three. The teams are different from each other, so together the spread is bigger.
+
+
+> 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
+
 ## Part 4: Coefficient of Variation — Comparing Steadiness Across Different Averages
 
 N052 · Now Alka turns back to Kalpana's opening question on the Lucknow desk. Lucknow averages forty lakh with a standard deviation of six lakh. Kanpur averages eighty lakh with a standard deviation of eight lakh. At first glance, six lakh is smaller than eight lakh — so is Lucknow steadier?

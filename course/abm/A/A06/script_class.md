@@ -328,6 +328,31 @@ N077 · The range, because it relies exclusively on the single highest and singl
 
 > 77 C: "Ans 1: Range (uses only L and S)"
 
+N077a · The papers have asked it another way too, with no range in the options. Then choose variance. It squares every distance, so one far value becomes very large.
+
+
+> 1 C: "Most affected by extremes: range · not in the options? → variance"
+
+N077b · And that far value has a name, outlier: one figure very different from all the others.
+
+
+> 1 S: dots together, one dot far away "outlier"
+
+N077c · There is a simple test. Take the interquartile range, third quartile minus first, times one point five. Go that far below the first quartile, and that far above the third. Anything outside is an outlier.
+
+
+> 1 C: "Outlier: below Q1 − 1.5 × IQR, or above Q3 + 1.5 × IQR"
+
+N077d · The first quartile is ten days, and the third is eighteen. One file took thirty-five days. Is it an outlier?
+
+
+> 1 C: "Q1 = 10 · Q3 = 18 · one file: 35 days · outlier?" · H: 9 s
+
+N077e · Eight times one point five is twelve. Eighteen plus twelve is thirty. Thirty-five is outside, so yes.
+
+
+> 1 B: "8 × 1.5 = 12 · 18 + 12 = 30 · 35 > 30 → outlier"
+
 N078 · Question two: in statistics, what is the exact name of the formula third quartile minus first quartile, without dividing by two?
 
 > 78 B: "Q2: What is (Q3 − Q1) called?" · H: 5 s

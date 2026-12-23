@@ -124,6 +124,12 @@ N027 · After this, his name goes on the List of Wilful Defaulters. The bank sen
 
 
 > 1 C: "List of Wilful Defaulters → all credit information companies, every month"
+
+N027a · There are two lists, one for cases where a suit is filed, and one where it is not. And before a new loan to a company, the bank checks its directors against them. Two people can have the same name, so it goes by their numbers, the DIN and the PAN.
+
+
+> 1 C: "Suit-filed list + non-suit-filed list · every month · to all credit information companies · directors checked by DIN and PAN"
+
 N028 · And if the dues later fall below twenty-five lakh rupees, the bank must tell them to remove the name within thirty days.
 
 
