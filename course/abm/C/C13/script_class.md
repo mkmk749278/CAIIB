@@ -88,7 +88,7 @@ N018a · One more thing about these bills. On which day does a usance bill end? 
 
 > 1 B: "120 days from 10 January 2027 = ?" · H: 8 s
 
-N018b · The first day does not count. January has twenty-one days left. With February, forty-nine. With March, eighty. With April, one hundred and ten. Ten more, so the tenth of May.
+N018b · The first day does not count, so January has twenty-one days left. Add twenty-eight days of February to reach forty-nine, thirty-one days of March to reach eighty, and thirty days of April to reach one hundred and ten. Ten more days take us to the tenth of May.
 
 > 1 B: "Jan 21 → + Feb 28 = 49 → + Mar 31 = 80 → + Apr 30 = 110 → + 10 = 10 May 2027 · days of grace, if the question asks, come after"
 
@@ -304,7 +304,7 @@ N065d · And forfaiting? Its cousin for exports. The bills are for a longer time
 
 > 1 C: "Factoring: short bills, mostly home trade, with or without recourse · Forfaiting: export bills, medium to long, always without recourse"
 
-N066 · Three quick two thousand twenty-six TReDS rules round out the syllabus: first, every TReDS operator must maintain a minimum net-worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
+N066 · Back on TReDS, three quick two thousand twenty-six rules round out the syllabus: first, every TReDS operator must maintain a minimum net-worth of twenty-five crore rupees on an ongoing basis, with existing operators given until thirty-first March, two thousand twenty-eight to comply.
 
 > 1 C: "N: '2026 Rule 1 (Paras 9–11): TReDS operator minimum net-worth = ₹25 crore (existing by 31 Mar 2028)'"
 
@@ -316,7 +316,7 @@ N068 · Third, if a financier buys credit insurance on TReDS, the insurance prem
 
 > 1 C: "N: '2026 Rule 3 (Para 21): Insurance premium NEVER on seller; NOT a Credit Risk Mitigant (CRM)'"
 
-N069 · One last pair of terms from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables — on TReDS always without recourse — whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
+N069 · To put that pair side by side from past papers so you never mix them up: Factoring finances short-term domestic or export trade receivables, on TReDS always without recourse, whereas Forfaiting finances medium-to-long-term export receivables for capital goods, always without recourse to the exporter.
 
 > 1 C: "N: 'Factoring (short-term receivables) vs. Forfaiting (medium/long-term export receivables, without recourse)'"
 

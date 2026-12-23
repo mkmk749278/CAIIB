@@ -178,7 +178,7 @@ N043 · From these duties, exams ask three figures most: five crore for the decl
 
 > 1 B: "Hook 2: Five crore asks (Annex I), quarterly shares (Annex II), professional certifies (Annex III)"
 
-N043a · There is one more way to hide things from your lenders: open a current account in some other bank, and let the sales money go there. RBI has rules for this, and they became new on the first of April, twenty twenty-six.
+N043a · Now let us unpack that current account rule we just touched on, because RBI updated it on the first of April, twenty twenty-six, to stop borrowers from hiding sales money in another bank.
 
 > 1 C: "Who may open a current account for a borrower? · CRM Directions, Chapter XIA · from 1 April 2026"
 

@@ -53,11 +53,11 @@ N015 · And the policy of the compliance department, how often is that looked at
 
 > 1 C: "The compliance policy: reviewed how often?" · H: 6 s
 
-N015a · You know the name for this programme from the first class. QAIP.
+N015a · Every year. And remember from the first class what that quality programme from a moment ago is called: QAIP.
 
 > 1 C: "QAIP: outside review, at least once in 3 years"
 
-N016 · Every year. So keep the two apart. The policy every year, and the stranger at least once in three years.
+N016 · So keep the two apart. The compliance policy is reviewed every year, and the stranger reviews that QAIP programme at least once in three years.
 
 > 1 C: "Policy: every year · outside review: at least once in 3 years"
 
@@ -207,7 +207,7 @@ N051c · Careful with the five crore. For the legal audit, RBI has fixed it. For
 
 > 1 C: "₹5 crore: RBI's own figure for the legal audit · credit audit: the bank's policy decides"
 
-N052 · Until when? Until the loan is fully repaid.
+N052 · And until when are those title deeds re-checked in the legal audit? Until the loan is fully repaid.
 
 > 1 C: "Periodic, till the loan is fully repaid"
 

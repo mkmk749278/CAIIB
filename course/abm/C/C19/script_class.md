@@ -84,7 +84,7 @@ N014c · So the bank lends against the receipt, and the grain stays in the wareh
 
 > 1 C: "e-NWR pledged to the bank -> warehouse gives the grain only when the bank releases it"
 
-N015 · Next, the factory shed and its plot. Land and buildings cannot be moved, so neither of those two will work.
+N015 · Next, the factory shed and its plot. Land and buildings cannot be moved, so neither pledge nor hypothecation will work.
 
 > 1 C: "S: Factory shed site plan and original sale deed on the table"
 

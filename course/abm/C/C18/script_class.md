@@ -76,12 +76,12 @@ N017 · The Letter of Continuity.
 
 > 1 G: "Letter of Continuity"
 
-N017a · And one short name from the papers, CTOD, a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
+N017a · Speaking of overdrafts, one short name from past papers is CTOD, a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
 
 
 > 1 C: "CTOD: clean temporary overdraft · short time · no security"
 
-N018 · Mr. Mohite picks up the pen. Vaishali stops him too: first she checks the stamp duty on every sheet.
+N018 · Back at the table, Mr. Mohite picks up the pen. Vaishali stops him too: first she checks the stamp duty on every sheet.
 
 > 1 S: Vaishali checking revenue stamps and non-judicial stamp paper before signature
 
@@ -116,7 +116,7 @@ N023c · A bank checked the papers of a six crore loan very well before it paid 
 
 > 1 C: "₹6 crore loan · checked once, before payment · enough?" · H: 5 s
 
-N023d · No. It is above five crore, so the check must come back, as often as the bank's Board has fixed.
+N023d · No. It is above five crore, so the legal audit must be repeated, as often as the bank's Board has fixed.
 
 
 > 1 C: "Not enough: repeat it, as the Board's policy says"

@@ -138,7 +138,7 @@ N026t · First take out the freight and the insurance, because they are not need
 
 > 1 B: "100 − 10 = 90 (FOB) · 90 − 9 = ₹81 lakh · repaid from the export bill"
 
-N027 · Keep one short line in your pocket for this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
+N027 · Now come back to the Loan System split and keep one short line in your pocket for this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
 
 > 1 N: "Hook: Exclude export & inland bills first → 60% loan, 40% CC"
 

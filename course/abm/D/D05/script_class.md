@@ -253,7 +253,7 @@ N068a · She has one question left for him. The Audit Committee met with four di
 
 > 1 C: "ACB meeting: 4 present, 2 independent → valid?" · H: 5 s
 
-N068b · No. Two thirds of four is more than two. She needed three.
+N068b · No. Two thirds of four is more than two, so the meeting needed three independent directors.
 
 > 1 C: "Two thirds of 4 = 2.67 → 3 needed"
 

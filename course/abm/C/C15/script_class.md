@@ -121,7 +121,7 @@ N026a · When must the promoter bring that money? Banks accept three ways. All o
 
 > 1 S: three timelines "all first" "40–50 % first, rest in stages" "side by side with the loan" 
 
-N026b · So if a paper asks which one banks use, and any of these is an option, that is the answer.
+N026b · So if an exam question asks which timing banks allow, and one option says any of these, pick that option.
 
 
 > 1 C: "Promoter's money: any of the three methods"
@@ -283,7 +283,7 @@ N060s · The numbers of PLI are asked too. It is for fourteen sectors of manufac
 
 > 1 C: "PLI: 14 sectors · about ₹1.97 lakh crore · reward on extra sales over a base year"
 
-N061 · Notice how examiners test those four pillars: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
+N061 · Coming back to those four pillars, notice how examiners test them: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"
 

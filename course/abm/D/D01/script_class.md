@@ -154,7 +154,7 @@ N036 · The senior management writes it. The Board reviews it at least once a ye
 
 > 1 C: "Senior management · at least once a year"
 
-N036a · And a branch in London, or in Dubai? It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when: five days after the month ends.
+N036a · One quick detail for an overseas branch, say in London or Dubai. It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when: five days after the month ends.
 
 > 1 C: "Branch abroad: host + home rules, the stricter wins · policy review yearly · testing quarterly · certificate within 5 days of month-end (recalled answer)"
 
@@ -192,7 +192,7 @@ N046b · It also sends round something less pleasant. From time to time, a list 
 
 > 1 C: "Compliance failures: circulated among staff, with preventive steps"
 
-N047 · So the operating manual of every desk must have a chapter on compliance. If it has none, the bank writes a separate compliance manual for that work, and the Chief Compliance Officer approves it.
+N047 · And for every desk, the operating manual must have a chapter on compliance. If it has none, the bank writes a separate compliance manual for that work, and the Chief Compliance Officer approves it.
 
 > 1 C: "No compliance chapter in the manual → separate function-wise manual, approved by the CCO"
 

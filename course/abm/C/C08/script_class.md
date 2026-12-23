@@ -345,12 +345,12 @@ N076 · Two companies can both have a return of twenty per cent. One earns it wi
 
 > 1 S: "Contrast card · Healthy ROE (strong margin) vs Risky ROE (thin margin + heavy debt)"
 
-N076a · For a company with shares there are two more. Earnings per share, EPS, is the profit after tax, minus the preference dividend, divided by the number of equity shares. And the price of one share divided by its EPS is the P E ratio, the profit multiple.
+N076a · For a company with shares there are two more. Earnings per share, EPS, is the profit after tax, minus the preference dividend, divided by the number of equity shares. And the price of one share divided by its EPS is the PE ratio, the profit multiple.
 
 
 > 1 C: "EPS = (PAT − preference dividend) ÷ equity shares · P/E = share price ÷ EPS"
 
-N076b · Profit after tax is fifty lakh rupees, the preference dividend is ten lakh, and there are eight lakh equity shares. One share sells at sixty rupees. Find the EPS and the P E ratio.
+N076b · Profit after tax is fifty lakh rupees, the preference dividend is ten lakh, and there are eight lakh equity shares. One share sells at sixty rupees. Find the EPS and the PE ratio.
 
 
 > 1 C: "PAT 50 lakh · preference dividend 10 lakh · 8 lakh shares · price ₹60 · EPS = ? · P/E = ?" · H: 10 s

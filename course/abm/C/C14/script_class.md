@@ -90,7 +90,7 @@ N012f · Now a sum. Milind's guarantee limit is one hundred lakh. Forty lakh is 
 
 > 1 S: Given box "Limit ₹100 lakh · in use ₹40 lakh · tender ₹500 lakh · PG 5 % · APG 10 %" · H: 15 s
 
-N012g · Twenty-five lakh and fifty lakh, that is seventy-five lakh of new guarantees. With the forty it makes one hundred and fifteen. So he is fifteen lakh short. The bid bond must not be counted any more.
+N012g · Five per cent of five hundred lakh is twenty-five lakh, and ten per cent is fifty lakh, making seventy-five lakh of new guarantees. Add the forty lakh already in use and you reach one hundred and fifteen lakh, so he is fifteen lakh short. The bid bond is back, so it is not counted any more.
 
 
 > 1 B: "25 + 50 = 75 · 40 + 75 = 115" · 2 C: "Short by ₹15 lakh" · 3 N: "Bid bond already returned: do not count it"
@@ -174,7 +174,7 @@ N028c · And inflation? If steel and labour cost more, Milind's next contract is
 
 > 1 C: "Inflation → bigger contract values → bigger guarantees → bigger limit"
 
-N028a · One permitted door has the name Partial Credit Enhancement, PCE. The bank stands behind a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
+N028a · Going back to corporate bonds, one permitted way a bank can support them is Partial Credit Enhancement, or PCE. Here the bank backs a company's bonds with a line of credit, not with a guarantee, and never for more than half of the bond issue. You will meet it again in the credit risk class.
 
 
 > 1 C: "PCE: a line of credit, not a guarantee · up to 50 % of the bond issue · all lenders together" [NFB Directions 2025 para 28]
@@ -281,7 +281,7 @@ N046t · In between come five that people mix up. FCA, the seller gives the good
 
 > 1 C: "FCA Free Carrier · CPT Carriage Paid To · CIP Carriage and Insurance Paid To · DAP Delivered at Place (buyer unloads) · DPU Delivered at Place Unloaded (seller unloads; was DAT)"
 
-N046c · One case. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
+N046c · Now one quick LC check. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
 
 > 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 4 s
 
@@ -297,7 +297,7 @@ N046f · The limit is fifty million dollars for one import. For oil, airlines an
 
 > 1 C: "Per import: USD 50 million · oil / gas, airlines, shipping: USD 150 million · LoU and LoC ✗ since March 2018"
 
-N047 · Now pause for a classic mistake that trips up counter staff and exam candidates alike. Omkar asks Vaishali whether Bhima Bank can refuse to pay the Jamshedpur mill if Faizan opens the steel bundles at Shiroli and finds rust.
+N047 · Coming back to our Jamshedpur steel LC, pause for a classic mistake that trips up counter staff and exam candidates alike. Omkar asks Vaishali whether Bhima Bank can refuse to pay the Jamshedpur mill if Faizan opens the steel bundles at Shiroli and finds rust.
 
 > 1 C: "S: Omkar imagining rusty steel sheets; Vaishali shaking her head"
 

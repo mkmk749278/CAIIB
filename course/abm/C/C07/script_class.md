@@ -69,7 +69,7 @@ N014 · That single shift in outlook explains everything Vaishali is about to do
 
 > 1 C: "S: Back to the Kolhapur credit desk"
 
-N014a · One more trick to compare two papers. Sarang Pumps sells for twenty crore, another pump maker for two hundred. Who controls his costs better? The rupees don't tell you.
+N014a · Before Vaishali tests Tejal's projection, one quick comparison trick from past papers. Sarang Pumps sells for twenty crore, another pump maker for two hundred. Who controls his costs better? The rupees do not tell you.
 
 > 1 S: two profit statements, very different sizes
 
@@ -97,7 +97,7 @@ N014e · And if you want to see one company over many years? Take the first year
 
 ## Testing the Projection Guess by Guess
 
-N015 · Let us take the first big guess on Sarang Pumps' sheet: sales jumping forty-five per cent in a single year.
+N015 · Now back to Tejal's projection: let us take the first big guess on Sarang Pumps' sheet, sales jumping forty-five per cent in a single year.
 
 > 1 C: "C: Sarang Pumps Guess 1 — Sales growth +45% · Checklist: Past growth? Installed capacity? Confirmed orders?"
 

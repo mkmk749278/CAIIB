@@ -189,7 +189,7 @@ N059b · And when may the bank close the file? When the court or the police have
 
 > 1 C: "Closing for statistics: up to ₹1 crore · staff side complete · more than 3 years with police or court"
 
-N060 · A sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
+N060 · Now back to spreading the loss — a quick sum. A fraud of sixteen crore, found in quarter three, October to December, and reported in time. We take four equal parts. How much is one part?
 
 > 1 C: "₹16 crore · found in Q3 · 4 equal quarters · One part?" · H: 7 s
 

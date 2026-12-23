@@ -118,7 +118,7 @@ N044 · Not allowed. The bank must do its own internal audit. But suppose nobody
 
 > 1 C: "Never outsource the function · experts on contract, if the skill is missing · report owned by regular audit staff"
 
-N044a · So who may touch the bank's papers from outside, and how? With a proper contract. The auditors of the bank stay in charge, the papers stay in the bank, and the expert keeps his mouth shut.
+N044a · So who may touch the bank's papers from outside, and how? With a proper contract. The auditors of the bank stay in charge, the papers stay in the bank, and the expert keeps every detail strictly confidential.
 
 > 1 C: "Expert on contract: missing skill only · ownership of the report stays with internal audit"
 

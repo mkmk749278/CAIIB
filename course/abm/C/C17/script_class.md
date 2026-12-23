@@ -68,7 +68,7 @@ N014a · And who may get a project loan? Only companies? No. Any business, a par
 
 > 1 C: "Project loan: any business entity, if viable"
 
-N014b · Is a road infrastructure because it costs more than one hundred crore? No. The cost does not decide. The Government has a list, the harmonised master list. What stands on it is infrastructure: roads, power, water, telecom.
+N014b · And what makes a project infrastructure? Is a road infrastructure because it costs more than one hundred crore? No. The cost does not decide. The Government has a list, the harmonised master list. What stands on it is infrastructure: roads, power, water, telecom.
 
 > 1 C: "Infrastructure = on the Government's Harmonised Master List · '₹100 crore construction cost' ✗"
 
@@ -205,7 +205,7 @@ N044 · A delay also costs money. The banks may give up to ten per cent of the o
 
 > 1 C: "C: 'Cost Overrun: Standby Credit Facility (SBCF) up to 10% of original project cost (in addition to IDC)'"
 
-N044a · And only if the project does not become weaker by it. The owners must put in their share too, so that debt to equity stays the same or gets better. The rating also must not fall. If there was no standby limit, the extra loan is dearer.
+N044a · And only if the project does not become weaker by it. The owners must put in their share too, so that debt to equity stays the same or gets better. The rating also must not fall. If there was no standby limit, the extra loan is costlier.
 
 > 1 C: "Cost overrun: ≤ 10 % of original cost + IDC · D/E and rating unchanged or better · no SBCF (infrastructure): extra risk premium"
 

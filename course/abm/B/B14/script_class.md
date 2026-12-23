@@ -98,7 +98,7 @@ N016 · Two practical habits made that meeting work. First, Sujata based her res
 
 > 1 N: "Core habits: respond on Facts · practise Active Listening"
 
-N017 · Past exams have also tested a short three-step sequence for resolving workplace conflict: Listen, Talk, Resolve, shortened to L T R. Keep that order: Listen first, then Talk, then Resolve.
+N017 · Past exams have also tested a short three-step sequence for resolving workplace conflict: Listen, Talk, Resolve, shortened to LTR. Keep that order: Listen first, then Talk, then Resolve.
 
 > 1 C: "LTR = Listen, Talk, Resolve (three-step sequence as asked in past exams; Dec 2025 & Jun 2026)"
 
@@ -322,7 +322,7 @@ N068 · Let us check on the basic calculator. Borrower's ceiling is nine crore r
 
 > 1 B: calc "9 − 7.5 = 1.5" → "ZOPA = ₹7.5 cr to ₹9.0 cr (width ₹1.5 cr)"
 
-N069 · Let us verify a second way: add the width back to the bank's floor. Seven point five, plus, one point five, equals nine crore rupees. Exact match. So a positive ZOPA exists from seven point five crore to nine crore rupees.
+N069 · Let us verify a second way by adding the width back to the bank's floor. Seven point five plus one point five equals nine crore rupees again. So a positive ZOPA exists from seven point five crore to nine crore rupees.
 
 > 1 B: check 2 "7.5 + 1.5 = 9.0 ✓ · Positive ZOPA exists"
 
@@ -334,7 +334,7 @@ N071 · Now flip the numbers for a moment. What if the bank's auction estimate w
 
 > 1 B: "No-ZOPA test: 9.0 − 9.5 = −0.5 cr → no overlap → walk away to BATNA"
 
-N072 · Lock in the three terms with one hook: BATNA is your exit door, Reservation Price is the last figure you will accept, and ZOPA is the shared room.
+N072 · Hold the three terms with one simple picture: BATNA is your exit door, Reservation Price is the last figure you will accept, and ZOPA is the shared room.
 
 > 1 C: hook "BATNA is your exit door, Reservation Price is your floor, ZOPA is the shared room"
 
@@ -422,7 +422,7 @@ N092 · Moderate assertiveness and moderate cooperativeness. It is right when eq
 
 > 1 G: "Moderate Assertive, Moderate Coop · Equal power + time pressure" [F2]
 
-N093 · Three: in workplace conflict resolution as asked in past exams, what is the full form and exact sequence of L T R?
+N093 · Three: in workplace conflict resolution as asked in past exams, what is the full form and exact sequence of LTR?
 
 > 1 C: "R3: Full form and exact order of LTR?" · 2 H: 5 s
 
@@ -452,7 +452,7 @@ N099 · Before we close, name the four big frameworks of today's class to yourse
 
 > 1 M: blank 4-block lesson map on screen · 2 H: 8 s
 
-N100 · Every block locks back in cleanly: Domination, Compromise, Integration plus L T R; Assertiveness and Cooperativeness across Competing, Avoiding, Accommodating, Compromising, and Collaborating; Production-first coordinates from one-one to nine-nine; and your BATNA exit door framing the shared ZOPA room.
+N100 · Every framework from today sits together on the card: Follett's three ways with LTR, Thomas–Kilmann's five modes across Assertiveness and Cooperativeness, Blake and Mouton's production-first coordinates from one-one to nine-nine, and your BATNA exit door framing the shared ZOPA room.
 
 > 1 M: all 4 blocks populate in full on screen
 

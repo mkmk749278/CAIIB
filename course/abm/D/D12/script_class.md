@@ -184,7 +184,7 @@ N040e · No. In December, yes, in May, no. So always look for the date in the qu
 
 ## Two doors
 
-N041 · Say the two doors once more. What may be shorter, what may be lower, and on which floors?
+N041 · Say the two doors once more, as they stand before April. What may be shorter, what may be lower, and on which floors?
 
 > 1 C: "Shorter? · Lower? · Which layers?" · H: 12 s
 

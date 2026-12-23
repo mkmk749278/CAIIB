@@ -60,7 +60,7 @@ N012s · The CEO has limits too. In a private bank nobody can be CEO after the a
 
 > 1 C: "Private bank MD & CEO: up to age 70 · at most 15 years · promoter or major shareholder 12 · then a gap of 3 years"
 
-N013 · There must be no vigilance case waiting against him, and nothing adverse from RBI.
+N013 · Back to the compliance officer: there must be no vigilance case waiting against him, and nothing adverse from RBI.
 
 > 1 C: "No pending vigilance case or adverse RBI observation"
 

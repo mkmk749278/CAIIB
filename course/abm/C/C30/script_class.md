@@ -306,7 +306,7 @@ N082b · Thirty-five per cent.
 
 > 1 B: "280 ÷ 800 × 100 = 35 %"
 
-N078 · For a supplier it is the opposite. He gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
+N078 · Now back to minimum payouts under a plan: for a supplier it is the opposite. He gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
 
 > 1 C: "Operational creditor: at least the HIGHER of the two"
 

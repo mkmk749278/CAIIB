@@ -171,7 +171,7 @@ N035 · Forty-five divided by thirty gives one point five zero, and checking bac
 
 > 35 N: "Answer: DSCR = 45 ÷ 30 = 1.50 (Check: 1.50 × 30 = 45)"
 
-N035a · In December twenty twenty-six, papers asked a ratio with a strange name, the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
+N035a · Before we leave DSCR, one close cousin came up in December twenty twenty-six — a ratio with a strange name, the Vanquish Ratio. It is the term loan divided by EBITDA, the profit before interest, tax, depreciation and amortisation.
 
 
 > 1 C: "Vanquish ratio = term loan ÷ EBITDA"
@@ -277,7 +277,7 @@ N055 · Subtract the initial outlay of one hundred twenty-five lakh rupees, and 
 
 > 55 N: "NPV @ 10% = 152.08 − 125.00 = +₹27.08 lakh (Accept: NPV > 0)"
 
-N055a · If the same amount comes every year, it has a name, an annuity. Then you need not multiply each year. Add the factors first. One lakh a year for three years at ten per cent: what is it worth today?
+N055a · If the same amount comes every year, it has a name, an annuity. Then you need not multiply each year. Add the factors of the three years first. One lakh a year for three years at ten per cent: what is it worth today?
 
 > 1 B: "Annuity ₹1 lakh × 3 years · 10 % → 0.9091 + 0.8264 + 0.7513 = ? → PV = ?" · H: 6 s
 
@@ -339,7 +339,7 @@ N068 · Finally, divide ten by the total swing of twelve point nine nine, multip
 
 > 68 N: "IRR = 10 + (10 ÷ 12.99) × 10 = 17.70% (Check: 10% < 17.70% < 20%)"
 
-N068a · The same method also gives you the NPV of a bond, and one paper in twenty twenty-six asked it. The cash that comes in is the interest, and at the end the face value.
+N068a · The same discounting method also gives you the NPV of a bond, and one paper in twenty twenty-six asked it. The cash that comes in is the interest, and at the end the face value.
 
 
 > 1 S: timeline of four small coins and one big note "bond: interest, then face value"
@@ -354,7 +354,7 @@ N068c · The four discount factors add up to three point five four six. The last
 
 > 1 C: "40 × 3.546 + 1,000 × 0.8227 = ? · NPV = ?" · H: 14 s
 
-N068d · One hundred forty-one point eight four, plus eight hundred twenty-two point seven. About nine hundred sixty-four rupees fifty-four. You pay nine hundred fifty, so the NPV is plus fourteen rupees fifty-four.
+N068d · Forty times three point five four six is one hundred forty-one point eight four, and one thousand times zero point eight two two seven is eight hundred twenty-two point seven. Together, about nine hundred sixty-four rupees fifty-four. You pay nine hundred fifty, so the NPV is plus fourteen rupees fifty-four.
 
 
 > 1 B: calculator "141.84 + 822.70 = 964.54 · − 950 = + ₹14.54"

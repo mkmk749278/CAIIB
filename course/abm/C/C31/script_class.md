@@ -204,7 +204,7 @@ N051 · All must be over in one hundred twenty days: ninety for the committee, a
 
 > 1 C: "120 days = 90 + 30, no extension"
 
-N051a · Be careful with two votes. To start, fifty-one per cent. But to accept the owner's plan at the end, the committee still needs sixty-six.
+N051a · Back to that fifty-one per cent vote for a moment — be careful with two different numbers. To start, fifty-one per cent. But to accept the owner's plan at the end, the committee still needs sixty-six.
 
 
 > 1 C: "Start the Pre-Pack: 51 % · approve the plan: 66 %" [IBC s. 54K(13)]

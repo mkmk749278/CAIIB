@@ -132,7 +132,7 @@ N026c · Thirty-five per cent, so seven lakh. And she brings five per cent, one 
 
 > 1 B: "35 % × 20 = ₹7 lakh · 5 % × 20 = ₹1 lakh"
 
-N027 · Think of the word village. A person in a village starts a small unit, and the Village Industries Commission stands behind it.
+N027 · And to remember who runs PMEGP, think of the word village. A person in a village starts a small unit, and the Khadi and Village Industries Commission stands behind it.
 
 > 1 N: "Village unit → Village Industries Commission"
 

@@ -137,11 +137,11 @@ N037a · How does RBI see this work in the public sector? Four times a year the 
 
 > 1 C: "Vigilance Monitoring Return (VMR-I): quarterly"
 
-N042x · The CVC also puts a clock on her desk. When the CVC sends a complaint, she has one month to look at it and decide what to do. If she must investigate, the report is due in three months.
+N042x · The CVC also puts a clock on the CVO's desk. When the CVC sends a complaint, the CVO has one month to look at it and decide what to do. If an investigation is needed, the report is due in three months.
 
 > 1 C: "CVO: decide on a complaint in 1 month · investigation report in 3 months"
 
-N042y · And every quarter she tells the CVC how the work is going. That is her Quarterly Performance Report, due by the tenth of the next month.
+N042y · And every quarter the CVO tells the CVC how the work is going. That is the Quarterly Performance Report, due by the tenth of the next month.
 
 > 1 C: "Quarterly Performance Report to the CVC: by the 10th of the month after the quarter"
 

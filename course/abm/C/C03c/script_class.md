@@ -54,7 +54,7 @@ N010 · The oldest was the Benchmark Prime Lending Rate. It ended in the middle 
 
 > 1 C: "BPLR: till 30 June 2010 · Base Rate: 1 July 2010 to 31 March 2016, reviewed every quarter"
 
-N010a · A question from twenty twenty-five asked what that oldest rate was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
+N010a · A question from twenty twenty-five asked what that oldest rate, the Benchmark Prime Lending Rate, was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
 
 > 1 C: "BPLR = actual cost of funds + operating expenses + minimum margin (provisions, capital charge, profit)"
 
@@ -172,7 +172,7 @@ N036 · But your loan does not move every month. In the contract stands a reset 
 
 > 1 C: "Reset under MCLR: once a year or more often · between two resets no change"
 
-N037 · Can you answer the sugar factory now? Its loan is linked to the one-year MCLR. The rates came down in May, and its reset date is in January.
+N037 · Can you answer the sugar factory now? Its loan is linked to the one-year MCLR. The rates came down in May, and its reset date is in January. When does its rate move?
 
 > 1 C: "Rates fell in May · reset in January → when does the sugar factory feel it?" · H: 5 s
 

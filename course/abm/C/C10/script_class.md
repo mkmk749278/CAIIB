@@ -196,7 +196,7 @@ N043b · Four hundred and one hundred are long-term, five hundred. Minus three h
 
 > 1 B: "(400 + 100) − 380 = ₹120 lakh · cash credit is NOT a long-term source"
 
-N044 · Divide that eighty lakh rupees of Net Working Capital by four hundred lakh rupees of Current Assets and multiply by one hundred: twenty per cent. That is Sarang Pumps' Net Working Capital ratio.
+N044 · Now come back to Sarang Pumps. Divide its eighty lakh rupees of Net Working Capital by its four hundred lakh rupees of Current Assets and multiply by one hundred: twenty per cent. That is Sarang Pumps' Net Working Capital ratio.
 
 > 1 C: "NWC Ratio = (80 ÷ 400) × 100 = 20%"
 

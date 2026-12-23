@@ -92,7 +92,7 @@ N014 · Why force half of total pay to be variable? So that an executive's walle
 
 > 1 N: "Why: links executive fortune to real bank performance"
 
-N015 · Siddharth laughs and flips the page: great, then give me a variable bonus equal to four hundred per cent of my fixed pay! Pause — does the Reserve Bank allow four hundred per cent?
+N015 · Siddharth laughs and flips the page: fine, then give me a variable bonus equal to four hundred per cent of my fixed pay. Pause — does the Reserve Bank allow four hundred per cent?
 
 > 1 N: "Siddharth proposes variable pay = 400% of fixed pay → allowed? What is the cap?" · H: 5 s
 
@@ -130,7 +130,7 @@ N023 · At least sixty-seven per cent — roughly two-thirds — must be non-cas
 
 > 1 G: tier 2 "Variable > 200% of fixed → at least 67% NON-CASH" · C: "Card note: Share-linked grants fair-valued on grant date using Black-Scholes model" [F8]
 
-N024 · Lock that step-up with one clear image: Two hundred is the bridge — half in shares below, two-thirds in shares above.
+N024 · Keep that step-up in one clear picture: Two hundred is the bridge — half in shares below, two-thirds in shares above.
 
 > 1 C: hook card 2 "Two hundred is the bridge: half in shares below, two-thirds in shares above"
 
@@ -194,7 +194,7 @@ N038 · Malus. Malus lets the bank prevent the vesting of all or part of deferre
 
 > 1 G: left card "Malus = prevents vesting of UNVESTED deferred pay" [F10]
 
-N039 · Watch one sharp regulatory trigger here: if the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported — an NPA or asset-classification divergence crossing the public disclosure threshold — the bank must invoke Malus and bar unvested variable pay for that assessment year.
+N039 · Watch one sharp regulatory trigger here. Suppose the Reserve Bank's inspection finds much higher bad loans or provisioning than the bank reported. When that NPA or asset-classification divergence crosses the public disclosure threshold, the bank must invoke Malus and bar unvested variable pay for that assessment year.
 
 > 1 B: trigger badge "NPA divergence > public disclosure threshold → Malus mandatory for that assessment year" [F10]
 
@@ -212,7 +212,7 @@ N042 · Hold the contrast in one line: Malus locks what is waiting, Clawback pul
 
 ## Chapter 6 · Who Is Kept Apart — Control Function Staff
 
-N043 · Sitting quietly at the far end of the boardroom is Rohit, Triveni's Chief Risk Officer. Siddharth waves at him: if I must take fifty per cent variable pay, surely Risk, Compliance, and Internal Audit should too!
+N043 · Sitting quietly at the far end of the boardroom is Rohit, Triveni's Chief Risk Officer. Siddharth waves at him: if I must take fifty per cent variable pay, surely Risk, Compliance, and Internal Audit should too.
 
 > 1 S: CRO Rohit at far end of boardroom table · "Control Function Staff: Risk · Compliance · Internal Audit"
 
@@ -264,7 +264,7 @@ N054 · Keep all three mandatory-leave rules in one line: Ten straight days, zer
 
 ## Case Study · Panchsheel Private Bank, Pune (Five-Mark Case)
 
-N055 · Now test the whole boardroom toolkit in a five-mark case at Panchsheel Private Bank in Pune. Keep your calculator ready.
+N055 · Now test the whole boardroom toolkit in a five-mark case at Panchsheel Private Bank in Pune. Keep your calculator beside you.
 
 > 1 S: case card "Panchsheel Private Bank · Pune · 5-Mark Case Study"
 

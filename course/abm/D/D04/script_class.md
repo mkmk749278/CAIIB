@@ -253,11 +253,11 @@ N069 · After the meeting, the results must be out in thirty minutes. If the mar
 
 > 1 C: "Regulation 30: results within 30 minutes · 3 hours if the meeting ends after trading hours"
 
-N069a · Where is the list of such news? In Schedule Three of the same SEBI rules. Paragraph A is always important: a merger, a fraud, a new managing director. Paragraph B is important only if it is big enough.
+N069a · Beside financial results, SEBI also lists other major news in Schedule Three of the same rules. Paragraph A is always important: a merger, a fraud, or a new managing director. Paragraph B is important only if it is big enough.
 
 > 1 C: "LODR Reg. 30 → Schedule III, Part A · Para A: always material · Para B: only above the materiality line"
 
-N070 · And within forty-eight hours comes the advertisement in the newspaper, with a QR code that opens the full results.
+N070 · Back to the financial results, within forty-eight hours comes the advertisement in the newspaper, with a QR code that opens the full results.
 
 > 1 C: "Regulation 47: newspaper within 48 hours, with a QR code"
 

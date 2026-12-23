@@ -44,7 +44,7 @@ N003 · At Narmada Bank's Bhopal branch, Scale Two credit officer Pranav walks t
 
 > 1 S: shared printer tray at Bhopal branch · Pranav picks up Ritu's salary slip by mistake
 
-N004 · Pranav folds it back at once without reading the deductions. Still, one figure stays in his head: Ritu sits in the exact same grade, yet her monthly pay is noticeably higher than his.
+N004 · Pranav folds it back at once without reading the deductions. Still, one figure stays in his head: Ritu sits in the same grade, yet her monthly pay is noticeably higher than his.
 
 > 1 N: "Pranav (Scale II Credit) & Ritu (Scale II Ops) · same grade, different monthly pay"
 
@@ -113,7 +113,7 @@ N018 · Now Lokesh turns to Pranav's real question: how does a bank decide what 
 
 > 1 S: banner "Job Evaluation = comparing jobs to find their relative worth"
 
-N019 · Remember one golden rule before we touch any method. Does job evaluation rate the person sitting in the chair, or the chair itself?
+N019 · Keep one simple rule in mind before we touch any method. Does job evaluation rate the person sitting in the chair, or the chair itself?
 
 > 1 N: "Golden rule: Job evaluation values the person or the seat?" · H: 5 s
 
@@ -207,7 +207,7 @@ N039 · Step up to Rung Two: the Need-Based Minimum Wage, defined by the fifteen
 
 > 1 G: rung 2 "2. Need-Based Minimum Wage (15th ILC, July 1957)" · C: "Norms: 3 consumption units · 2,700 calories/adult · 72 yards cloth/yr · subsidised housing · 20% fuel/lighting/misc" [F2]
 
-N040 · For one earning member, it counted the family — husband, wife and two children — as three consumption units, that is, three adult shares, with food calories, yearly cloth, subsidised housing rent, and twenty per cent extra for fuel, lighting, and miscellaneous needs. The exact household norms are listed beside us for revision.
+N040 · For one earning member, it counted the family as three consumption units, that is, three adult shares: husband, wife and two children. It priced their food by calories, their cloth by the year, and a subsidised house rent. Then it added twenty per cent for fuel, lighting and other small needs. The exact household norms are listed beside us for revision.
 
 > 1 N: "15th ILC (1957): quantifies minimum human needs for a 3-unit family" [F2]
 
@@ -219,7 +219,7 @@ N042 · Fair Wage sits between the Minimum Wage at the bottom and the Living Wag
 
 > 1 G: rung 3 "3. Fair Wage: Floor = Minimum Wage · Ceiling = Living Wage · upper limit set by capacity to pay" [F1]
 
-N043 · Finally, Rung Four at the top: Living Wage, set out as a constitutional ideal under Article forty-three. For our guard's family, a Living Wage buys not just essentials, but comfort, children's higher education, leisure, and security against old age or illness.
+N043 · Finally, Rung Four at the top: Living Wage, set out as a constitutional ideal under Article forty-three. For our guard's family, it buys more than the essentials. It buys comfort, leisure, and higher education for the children. And it gives security against old age and illness.
 
 > 1 G: rung 4 "4. Living Wage (Article 43 ideal): comfort, leisure, education & social security" [F1]
 
@@ -278,7 +278,7 @@ N053 · Third, add up Pranav's monthly salary, his leased quarters, medical cove
 
 > 1 G: card 3 "Remuneration: broad umbrella (pay + allowances + perks + benefits)"
 
-N054 · Lock those three words in one line: Wages count hours, Salary counts months, Remuneration counts everything.
+N054 · Keep those three words in one line: Wages count hours, Salary counts months, Remuneration counts everything.
 
 > 1 C: hook card 3 "Wages count hours, Salary counts months, Remuneration counts everything"
 
@@ -298,7 +298,7 @@ N058 · Performance-linked rewards improve motivation. Wages, salary, and remune
 
 > 1 N: "(B) Performance-linked rewards improve motivation ✓"
 
-N059 · Now Lokesh finally answers Pranav's printer-tray mystery: why does Ritu earn more inside the exact same Scale Two grade? HR measures where an officer sits inside a pay band using the Compa-Ratio.
+N059 · Now Lokesh finally answers Pranav's printer-tray mystery: why does Ritu earn more inside the same Scale Two grade? HR measures where an officer sits inside a pay band using the Compa-Ratio.
 
 > 1 S: Compa-Ratio formula card "Compa-Ratio = (Actual Salary ÷ Salary Range Midpoint) × 100" · N: "Class-note bands (for reference): 80–87 · 88–95 · 96–103 · 104–111 · 112–120" [F5]
 
@@ -390,7 +390,7 @@ N080 · Ten days. Twelve point five per cent sits in the above ten to fifteen pe
 
 > 1 N: "Case Q2: 3rd slab (>10% to 15%) → 10 days ✓ (Net Profit condition met)" [F6]
 
-N081 · Question three. Let us meet clerk Bharti first: Basic Pay thirty-six thousand rupees and DA nine thousand rupees. Taking a standard thirty-day month, what is Bharti's PLI payout in rupees? Pause and punch it in.
+N081 · Question three. Let us meet clerk Bharti first: Basic Pay thirty-six thousand rupees and DA nine thousand rupees. Taking a standard thirty-day month, what is Bharti's PLI payout in rupees? Pause and work it out.
 
 > 1 N: "Case Q3 (Bharti): Basic ₹36,000 + DA ₹9,000 · 10 days · 1 day = (Basic+DA) ÷ 30 → PLI (₹)?" · H: 10 s
 

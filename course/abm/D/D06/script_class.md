@@ -71,7 +71,7 @@ N026a · The same club has also written the Core Principles for good supervision
 
 > 1 C: "Basel Core Principles: 29 · for bank supervisors"
 
-N027 · The first is the people at the top. If the manager says, today we forget the rules, there is a queue, then the other four parts do not help you any more.
+N027 · Now the five parts at your branch. The first is the people at the top. If the manager says, today we forget the rules, there is a queue, then the other four parts do not help you any more.
 
 > 1 C: "1. Management oversight and control culture"
 

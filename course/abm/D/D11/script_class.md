@@ -77,7 +77,7 @@ N017a · Since when does this house stand? Since the first of October, twenty tw
 
 > 1 C: "Scale-based regulation: from 1 October 2022"
 
-N017b · And if one day RBI does send a company up there? Then it must hold more capital than all the others, and RBI tells it by letter how much.
+N017b · And if one day RBI does send a company to the Top Layer? Then it must hold more capital than all the others, and RBI tells it by letter how much.
 
 > 1 C: "Top Layer: higher capital charge, told to the company when it is placed there"
 
@@ -199,7 +199,7 @@ N044a · Will it always be one lakh crore? No. RBI looks at this number again ev
 
 > 1 N: "Upper Layer limit ₹1 lakh crore: reviewed every 3 years"
 
-N046 · From when do we count the twenty-four months? From the letter. The three months are inside.
+N046 · Now back to the Upper Layer timeline: from when do we count those twenty-four months? From the letter. The three months for the Board's plan are inside.
 
 > 1 C: "24 months from the letter; the 3 months are inside, not added"
 
@@ -241,7 +241,7 @@ N058c · When does a loan become bad on the ground floor? For years it could be 
 
 > 1 C: "NPA in the Base Layer: 180 → 150 (Mar 2024) → 120 (Mar 2025) → more than 90 days (31 March 2026)"
 
-N060 · The second one, do not put all your eggs into one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent.
+N060 · The second notebook rule is lending limits: do not put all your eggs into one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent.
 
 > 1 C: "Middle: single party 25 % · group 40 % of Tier 1"
 

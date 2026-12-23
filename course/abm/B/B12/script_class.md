@@ -128,7 +128,7 @@ N023 · Notice the exam trap here. If a question mentions Carl Rogers or asks wh
 
 > 1 B: "Trap watch: Rogers / no advice = Non-Directive · Eclectic / shared = Participative"
 
-N024 · Lock in our first memory line: Directive tells, Non-directive listens, Participative builds together.
+N024 · Keep our first memory line close: Directive tells, Non-directive listens, Participative builds together.
 
 > 1 C: Hook 1 · "Directive tells, Non-directive listens, Participative builds together"
 
@@ -150,7 +150,7 @@ N028 · Both officers know how to appraise a working-capital limit. Both know Re
 
 > 1 N: "Same credit knowledge · different leadership readiness"
 
-N029 · Stop right there. Those two words sound almost identical: competence and competency. Many students treat them as spelling variants. In Human Resources and in your exam, they are not the same thing.
+N029 · Pause here for a moment. Those two words sound almost identical: competence and competency. Many students treat them as spelling variants, yet in Human Resources and in your exam they are not the same thing.
 
 > 1 S: Split board: "Competence" vs "Competency"
 
@@ -194,7 +194,7 @@ N039 · Third, in nineteen ninety-three, Lyle Spencer and Signe Spencer publishe
 
 > 1 N: "1993 · Lyle & Signe Spencer · 'Competence at Work' (Iceberg Model)" [F5]
 
-N040 · Before we look at the iceberg, lock in our second memory line: Competence is the job's standard; Competency is the person's habit.
+N040 · Before we look at the iceberg, keep our second memory line close: Competence is the job's standard; Competency is the person's habit.
 
 > 1 C: Hook 2 · "Competence is the job's standard; Competency is the person's habit"
 
@@ -234,7 +234,7 @@ N049 · When a bank maps all the competencies required for a role like Regional 
 
 > 1 N: "Competency Mapping: identifying key role competencies & assessing people against them"
 
-N050 · Lock in our third memory line: Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives.
+N050 · Keep our third memory line close: Above the waterline sit Skills and Knowledge; below it sit Self-Concept, Traits, and Motives.
 
 > 1 C: Hook 3 · "Above the waterline: Skills and Knowledge; below it: Self-Concept, Traits, and Motives"
 
@@ -252,7 +252,7 @@ N053 · Now Jayanth faces the practical question: if Traits, Self-Concept, and M
 
 > 1 S: Ahmedabad Zonal Office conference wing · banner: "Two-Day Leadership Assessment Panel"
 
-N054 · The answer is an Assessment Centre. And stop right here for the single biggest exam trap in this entire chapter.
+N054 · The answer is an Assessment Centre, and here sits the single biggest exam trap in this entire chapter.
 
 > 1 C: "Warning: Assessment Centre ≠ a physical building!"
 
@@ -276,9 +276,9 @@ N059 · Let us walk through all five classic exercises inside Ahmedabad Zonal Of
 
 > 1 M: 5 tiles light up sequentially: "1. In-Basket · 2. LGD · 3. Role Play · 4. Business Game · 5. Case Analysis"
 
-N060 · Day One, nine in the morning. Nirav and Madhuri each walk into a quiet room. On the desk sits a thick tray of twenty-two urgent items: a customer fraud alert, an angry union email, a Reserve Bank of India inspection reminder, a staff leave request, and a large borrower asking for an immediate ad-hoc limit. They have ninety minutes to sort, prioritise, delegate, and write decisions.
+N060 · Day One at nine in the morning, Nirav and Madhuri each walk into a quiet room. On the desk sits a thick tray of twenty-two urgent branch items shown on the card, from a customer fraud alert to a staff leave request. They have ninety minutes to sort, prioritise, delegate, and write decisions.
 
-> 1 G: Tile 1 "In-Basket Exercise" glows · overflowing desk tray + 90-minute timer [F6]
+> 1 G: Tile 1 "In-Basket Exercise" glows · overflowing desk tray (fraud alert · union email · RBI inspection reminder · leave request · ad-hoc limit request) + 90-minute timer [F6]
 
 N061 · That is the In-Basket Exercise. It simulates a manager's real desk under time pressure, testing prioritisation, delegation, and administrative judgement. Madhuri flags the fraud alert and inspection first, delegates routine leave, and escalates the ad-hoc limit with clear conditions. Nirav tries to answer every routine mail himself and runs out of time on the fraud alert.
 
@@ -350,7 +350,7 @@ N077 · The core principle behind behavioural interviewing is simple: what a per
 
 > 1 N: "Core principle: past behaviour predicts future results [F7] · BEI linked to McClelland (seen in class notes)"
 
-N078 · Now, how do both the interviewer and the candidate keep a real past story crisp, complete, and evidence-based instead of a vague ramble? They use the STAR technique.
+N078 · Now, how do both the interviewer and the candidate keep a real past story clear, complete, and evidence-based instead of a vague ramble? They use the STAR technique.
 
 > 1 S: STAR 4-Block Card appears · "S · T · A · R" [F7]
 
@@ -382,11 +382,11 @@ N085 · Now catch the classic acronym trap before the exam sets it for you: STAR
 
 > 1 S: STAR vs SMART Split Card appears
 
-N086 · SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound. You use SMART when setting future goals in performance planning. STAR stands for Situation, Task, Action, and Result. You use STAR when unpacking real past behaviour in a Behavioural Event Interview.
+N086 · SMART stands for Specific and Measurable, Achievable and Relevant, and Time-bound. You use SMART when setting future goals in performance planning. STAR stands for Situation and Task, then Action and Result. You use STAR when unpacking real past behaviour in a Behavioural Event Interview.
 
 > 1 N: "SMART = future goal-setting (Specific, Measurable, Achievable, Relevant, Time-bound) · STAR = past-behaviour interview (Situation, Task, Action, Result)"
 
-N087 · Lock in our fourth and final memory line: STAR looks back at what you did; SMART looks ahead at what you will hit.
+N087 · Keep our fourth and final memory line close: STAR looks back at what you did; SMART looks ahead at what you will hit.
 
 > 1 C: Hook 4 · "STAR looks back at what you did; SMART looks ahead at what you will hit"
 
@@ -404,7 +404,7 @@ N090 · Let us put all four tools to work on a completely fresh bank and five ex
 
 > 1 S: Konark Bank, Bhubaneswar & Cuttack · cast card: "Subhash (BM) · Komal (Ops) · Ritika (Scale 3) · Tanmay (AGM) · Sabita (Assessor)"
 
-N091 · At the Cuttack branch, the manager, Subhash, notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully, shares his operational concerns, and together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at the regional office in Bhubaneswar, two assessors, Tanmay and Sabita, are running a two-day promotion exercise for Scale Three officer Ritika, including a group problem with no chairperson, a tense customer simulation, and a structured past-incident interview.
+N091 · At the Cuttack branch, the manager is Subhash. He notices that Komal, a reliable operations officer, has started arriving late and snapping at customers. In a closed-door talk, Subhash listens carefully and shares his operational concerns. Together they agree on a rotating counter schedule and a weekly check-in. Meanwhile, at the regional office in Bhubaneswar, two assessors, Tanmay and Sabita, run a two-day promotion exercise for Ritika, a Scale Three officer. She gets a group problem with no chairperson. Then a tense customer simulation. Then a structured interview on past incidents.
 
 > 1 C: "Konark Bank Case: Subhash + Komal (branch talk) · Tanmay + Sabita + Ritika (2-day panel + interview)"
 
@@ -520,7 +520,7 @@ N118 · Carry our four lines out of the room. Directive tells, Non-directive lis
 
 > 1 C: 4-hook summary card
 
-N119 · One small exercise before your next shift. Pick one tough moment you handled at your branch in the last six months and write it out in four crisp STAR lines — making sure Action is the longest line on the page.
+N119 · One small exercise before your next shift. Pick one tough moment you handled at your branch in the last six months and write it out in four clear STAR lines, making sure Action is the longest line on the page.
 
 > 1 C: homework card "Write 1 real branch incident in STAR (Situation, Task, Action, Result — make Action the longest)" · C: "You can now (B5.3–B5.6): Separate Directive, Non-Directive & Participative counselling · Distinguish Competence vs Competency & map the Iceberg · Identify all 5 Assessment Centre exercises · Structure a BEI with STAR without confusing it with SMART"
 

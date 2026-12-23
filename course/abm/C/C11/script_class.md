@@ -128,11 +128,11 @@ N029 · Let us check your keys: three hundred times twenty-five per cent gives s
 
 > 1 B: "300 × 25% = ₹75 lakh (Total WC)"
 
-N029a · Which current ratio is hidden in this method? The working capital is twenty-five parts, the bank gives twenty. Twenty-five by twenty is one point two five. So for the turnover method the papers say one point two five, and for the ideal one, one point three three.
+N029a · One quick side note: which current ratio is hidden in this method? The working capital is twenty-five parts and the bank gives twenty. Twenty-five divided by twenty is one point two five. So for the turnover method the papers say one point two five, and for the ideal one, one point three three.
 
 > 1 C: "Turnover method: current ratio 25 ÷ 20 = 1.25 · ideal (Method Two) = 1.33"
 
-N030 · Three hundred times twenty per cent gives sixty lakh rupees of minimum bank finance, and three hundred times five per cent gives fifteen lakh rupees of borrower margin. Check: sixty plus fifteen equals seventy-five lakh rupees.
+N030 · Back to our valve maker's remaining two numbers: three hundred times twenty per cent gives sixty lakh rupees of minimum bank finance, and three hundred times five per cent gives fifteen lakh rupees of borrower margin. Check: sixty plus fifteen equals seventy-five lakh rupees.
 
 > 1 B: "Bank = 300 × 20% = ₹60 lakh · Margin = 300 × 5% = ₹15 lakh · Check: 60 + 15 = 75"
 
