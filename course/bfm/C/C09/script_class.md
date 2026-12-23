@@ -179,6 +179,27 @@ N052 · Watch one trap: is an option premium calculated like a forward premium, 
 N053 · No. A forward premium is just the interest-rate gap; an option premium also prices strike, time and, above all, volatility.
 > 1 N: "Forward premium = interest differential only · Option premium = spot, strike, time, volatility, rates" [F14, F15]
 
+N053a · Old papers also ask for the five Greeks. They are only names for a question: if one thing moves, how much does the premium move?
+> 1 S: a premium in the middle, five arrows into it
+
+N053b · Delta: the share price moves by one rupee. Gamma: how fast delta itself changes. Theta: one day passes, and the option you bought loses a little value. Vega: volatility changes. Rho: the interest rate changes.
+> 1 C: "Delta: spot · Gamma: change in delta · Theta: time · Vega: volatility · Rho: interest rate"
+
+N053c · A call's delta is between zero and one, because a call gains when the price rises. A put's delta is between minus one and zero. Now, an option's delta is zero point six, and the share rises by five rupees. How much does the premium rise, roughly?
+> 1 C: "Delta 0.6 · share +₹5 · premium + ?" · H: 6 s
+
+N053d · Three rupees.
+> 1 C: "0.6 × 5 = ₹3"
+
+N053e · There is also a rule that ties a call and a put together, when they have the same strike and the same expiry date. It is called put-call parity. The call, plus today's value of the strike, equals the put, plus the share.
+> 1 C: "Call + present value of strike = Put + spot" (European, no dividend)
+
+N053f · Try it. The call costs seven rupees. The strike is one hundred and five, one year away, and interest is five percent. The share is at one hundred and two. What should the put cost?
+> 1 C: "Call 7 · strike 105, one year, 5 % · spot 102 · put = ?" · H: 14 s
+
+N053g · Today's value of the strike is one hundred. Seven plus one hundred is one hundred and seven. Take away one hundred and two, and the put is five rupees.
+> 1 B: calculator "105 ÷ 1.05 = 100 · 7 + 100 − 102 = ₹5"
+
 N054 · Quick check on moneyness. First: spot is four hundred eighty, strike five hundred. Is a put In-the-Money or Out-of-the-Money?
 > 1 S: pause-check banner "Ch 2 Check (1/2)" · H: 4 s
 
@@ -327,6 +348,9 @@ N099 · Now one regulatory line from RBI: plain-vanilla versus structured option
 N100 · Plain-vanilla European calls and puts, plus interest rate caps and floors, options paying when a floating rate goes above a ceiling or below a floor, are generic derivatives. Retail users may only buy options.
 > 1 N: "Generic: European FX & IR calls/puts, caps, floors (+ forwards, swaps, FRAs, CDS, bond forwards) · Retail: buy only (FX calls, puts, call/put spreads, RMIBD 2.2(ii); IR options, caps, floors; collars only with no net premium received, RIRD 5.3(i))" [F27, F28, F29] · C: card "Cap = series of IR call options (caplets) · Floor = series of IR puts · Collar = buy cap + sell floor · Swaption = option on an IRS (non-retail only) (RIRD 2.1(xi)–(xiii), (xvi), 5.3(ii))" [F29]
 
+N100a · With one exception, on interest rates. A retail user may buy a cap and sell a floor together. That pair is called a collar. The other way round is a reverse collar. It is allowed only if the user does not earn premium on the whole deal.
+> 1 S: a band between two lines "cap bought above · floor sold below = collar" · 2 C: "Retail: allowed, if not a net receiver of premium" [Rupee IRD Directions 5.3(i)]
+
 N101 · Anything else, like a barrier option that switches on or off at a set price, or a digital option that pays a fixed sum or nothing, is structured: allowed only for non-retail users, after deeper risk checks called enhanced due diligence.
 > 1 N: "Structured = any OTC derivative other than generic · enhanced due diligence first (MM-OTC 5.1.3(iv)) · non-retail only: RMIBD 2.2(iii), RIRD 5.3(ii) (incl. swaptions)" [F26, F27, F28]
 
@@ -342,7 +366,7 @@ N104 · It caps your upside at the strike price, while the premium only cushions
 N105 · Second: can a retail user write a covered dollar call option with an Indian bank?
 > 1 S: pause-check banner "Ch 4 Check (2/2)" · H: 4 s
 
-N106 · No. Writing covered options is for non-retail users only; a retail user may only buy options.
+N106 · No. Writing covered options is for non-retail users only. For dollars, a retail user may only buy options.
 > 1 N: "2. No: retail = buy only (RMIBD 2.2(ii)); covered call/put writing = non-retail (2.2(iii)) ✓" [F26, F28]
 
 ## Close

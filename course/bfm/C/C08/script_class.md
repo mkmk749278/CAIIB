@@ -395,6 +395,12 @@ N129 · On the future, each lot holds two thousand bonds of one hundred rupees, 
 N130 · Two thousand five hundred times five hundred lots: twelve lakh fifty thousand rupees gained. Loss and gain cancel.
 > 1 S: keys "2500 × 500 = 1250000" · 2 N: "Short IRF gain = +₹12,50,000.00 · Net = ₹0 ✓" [F28, F30] · 2 M: node "IRF" · H: 2 s
 
+N130a · Meera's five hundred lots worked because her bonds and the future moved by the same amount. Usually they do not. Say her ten crore of bonds has Modified Duration four point five, but the bond behind the future has seven point five. The future moves more. So does she need more lots, or fewer?
+> 1 S: two see-saws, small swing "4.5" and big swing "7.5" · 2 C: "More lots or fewer?" · H: 5 s
+
+N130b · Fewer. Multiply each side by its own duration. Ten crore times four point five, divided by two lakh times seven point five. Three hundred lots.
+> 1 B: calculator "10,00,00,000 × 4.5 = 45,00,00,000 · 2,00,000 × 7.5 = 15,00,000 · 45,00,00,000 ÷ 15,00,000 = 300 lots"
+
 N131 · That evening, a pension fund client calls Meera.
 
 N132 · It holds government bonds and wants to fix today the price at which it will sell them in three months.
@@ -485,6 +491,15 @@ N162 · Together, all Foreign Portfolio Investors may hold a net long position, 
 
 N163 · And each one may sell short only up to the bonds and bought futures it already holds.
 > 1 N: "All FPIs: net long ≤ ₹5,000 cr · each FPI: gross short ≤ long G-secs + long IRFs" [F29]
+
+N163h · Rule four, and it has come in more than one paper. A client's forward ends in the bank's favour, and the client does not pay. After how long is that money a bad debt?
+> 1 C: "Derivative money due, not paid · NPA after?" · H: 5 s
+
+N163i · Ninety days from the due date, the same as a loan. Two months late is not enough, and that is how the option tries to catch you.
+> 1 C: "Derivative receivable: NPA after 90 days · 2 months ✗" [IRACP Directions para 42(9)]
+
+N163j · And once that happens on a forward, a plain swap or an option, the client's loans at the same bank become bad loans too. The bank looks at the borrower, not at one account.
+> 1 S: one client, arrows from "forward" to "all funded loans", all turning red "borrower-wise" [para 52(1)]
 
 N163a · Before Farhan's evening audit, one case where you build each figure yourself. Coromandel Pharma, an exporter, expects seventy-five thousand dollars at month end. Today's spot rate is eighty-five forty. It sells month-end dollar-rupee futures at eighty-six ten.
 > 1 S: case board "Coromandel Pharma · exporter · $75,000 month-end · spot 85.40 · sells futures @ 86.10" [F22]

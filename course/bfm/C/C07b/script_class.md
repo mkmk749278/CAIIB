@@ -300,6 +300,21 @@ N099 · Quick check: today, must a Regional Rural Bank keep IFR, and must a larg
 N100 · The Regional Rural Bank, yes. The private bank, a commercial bank, no.
 > 1 N: "RRB keeps IFR ✓ · commercial bank no ✓" [F34] · 2 M: node "IFR removed"
 
+N100q · One last card, because bonds can go bad too, just like loans. If the interest or the repayment on a bond stays unpaid for more than ninety days, that bond is a Non-Performing Investment.
+> 1 C: "Unpaid more than 90 days = Non-Performing Investment (NPI)" [Investment Directions para 99(1)]
+
+N100r · South Bank has given a company a loan, and it also holds that company's bonds. The loan becomes a bad loan. The bonds are still paying. How are the bonds treated?
+> 1 C: "Loan: NPA · bonds: still paying · treated as?" · H: 6 s
+
+N100s · As non-performing too. And it works the other way round as well: a bad bond makes the loan bad. One exception. If only the company's preference shares have gone bad, the rest may stay good.
+> 1 S: loan and bond joined by a two-way arrow "one bad, both bad" · 2 C: "Exception: only preference shares bad" [para 99(4)]
+
+N100t · And a bad bond stands apart. The bank cannot set its fall against another bond's gain.
+> 1 C: "NPI: kept apart, no netting of gains and losses" [para 100]
+
+N100u · One more limit people forget. Bonds that are not listed on an exchange may be at most ten percent of the bank's non-SLR investments, counted on last thirty-first March.
+> 1 C: "Unlisted non-SLR: up to 10 % of total non-SLR, as on last 31 March" [para 90(2)]
+
 N100a · Now put the buckets to work on one case, with a distractor number you must ignore. South Bank opens the year with HTM bonds of fifteen thousand crore rupees, inside a total investment book of fifty thousand crore.
 > 1 S: case board "South Bank · opening HTM ₹15,000 cr · total book ₹50,000 cr" [F29]
 
