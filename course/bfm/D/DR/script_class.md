@@ -1,6 +1,6 @@
 # DR · "Module D in one sitting" · CLASS EDITION (revision, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the locked Module D classes · blind listening r1 asked
+- Status: **c1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the locked Module D classes · **LOCKED** · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: Module D, all of it (revision; no new facts).
 - Rule / Edition note (opening card): "CAIIB Bank Financial Management · Module D revision · May / June 2027".
 - Story: South Bank on 31 March 2027, the last closing before the Expected Credit Loss rules, with Mr. Venkat, Divya, Sahana and Prakash from the module (illustrative).
@@ -118,7 +118,7 @@ N025 · There the rule has two parts. Everything without security, one hundred p
 
 > 1 B: "Unsecured 100 % · secured 25 % · Total?" · H: 20 s
 
-N026 · Forty lakh have no security, so all forty. A quarter of sixty is fifteen. Together fifty-five lakh.
+N026 · Forty lakh is unsecured, so all forty. A quarter of sixty is fifteen. Together fifty-five lakh.
 
 > 1 B: "40 + 60 × 25 % = 40 + 15 = ₹55 lakh"
 
@@ -136,7 +136,7 @@ N029 · Very old. Seventy per cent was a goal for one single day, in September t
 
 > 1 N: "70 % coverage: one-time target, Sept 2010 · today no RBI minimum"
 
-N030 · Another folder says, the insolvency court has two hundred and seventy days. That is old too. How many are they today, at most?
+N030 · Another folder says, the insolvency court has two hundred and seventy days. That is old too. How many days is it today, at most?
 
 > 1 B: "Insolvency: old 270 days · today ?" · H: 6 s
 
@@ -158,7 +158,7 @@ N034 · Up the stairs now, to the treasury. This is Mister Venkat's own floor. O
 
 > 1 M: branch 6 "Gap and NIM" · 1 B: "Sum 2 · Assets ₹4,000 crore · Liabilities ₹5,000 crore · rates up?" · H: 8 s
 
-N035 · Bad. More deposits than loans get dearer. And how much do we lose in a year, if rates go up by one and a half per cent?
+N035 · Bad. More deposits than loans become costlier. And how much do we lose in a year, if rates go up by one and a half per cent?
 
 > 1 B: "Rates + 1.5 % · change in NII?" · H: 14 s
 
@@ -184,7 +184,7 @@ N040 · So far it was the profit of one year. But what happens to the value of t
 
 > 1 M: branch 7 "Duration gap" · 1 B: "Sum 3 · Assets ₹5,000 crore, MD 3 · Liabilities ₹4,000 crore, MD 1.5"
 
-N041 · You may not simply take one from the other. First you make the liabilities smaller, because they are only a part of the assets. What is the gap?
+N041 · You may not simply take one from the other. The liabilities are smaller than the assets, so their duration counts only in that proportion. Liabilities divided by assets, times their duration. What is the gap?
 
 > 1 B: "Gap = 3 − (4,000 ÷ 5,000) × 1.5 = ?" · H: 20 s
 
@@ -232,7 +232,7 @@ N051 · There is a newer version of this, with fifteen per cent of Tier One capi
 
 ## Branch Nine · Profit Planning and Capital
 
-N052 · The ninth table is almost empty. One man sits there with next year's plan, and he has a visitor, a friend from a small finance bank. How much of your loans must go to the priority sector, he asks him. The friend says, it used to be seventy-five per cent. And today?
+N052 · Down the stairs again. The ninth table is almost empty. One man sits there with next year's plan, and he has a visitor, a friend from a small finance bank. How much of your loans must go to the priority sector, he asks him. The friend says, it used to be seventy-five per cent. And today?
 
 > 1 M: branch 9 "Planning" · 1 B: "Small finance bank · priority sector: old 75 % · now ?" · H: 6 s
 
@@ -328,7 +328,7 @@ N074 · Five. The name of a borrower is on the list of wilful defaulters, and no
 
 > 1 N: "Q5 · Standard loan, repeat wilful defaulter" · H: 6 s
 
-N075 · Five per cent, twelve times as much as the usual.
+N075 · Five per cent, more than twelve times the usual.
 
 > 1 G: "5 %"
 
