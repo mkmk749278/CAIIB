@@ -1,6 +1,6 @@
 # AR · "Module A in one sitting" · CLASS EDITION (revision, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the 28 locked classes · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1, rewritten by Claude; every figure taken from the 28 locked classes · blind listening r1: 7 / 8 / 9 / 8, fixed; r2 asked
 - Syllabus: Module A, all of it (revision; no new facts).
 - Rule / Edition note (opening card): "CAIIB Bank Financial Management · Module A revision · May / June 2027".
 - Story: Meena's garment order and the people met at the counter in A00 to A22 (illustrative).
@@ -62,7 +62,7 @@ N012 · First sum. Meena's German buyer pays in euros, and your screen has no di
 
 N013 · Euro-dollar is one point zero nine two zero and one point zero nine two five. Dollar-rupee is eighty-six point two zero and eighty-six point two four. At what rate does the bank buy her euros?
 
-> 1 B: "EUR/USD 1.0920 / 1.0925 · USD/INR 86.2000 / 86.2400 · Interbank EUR/INR bid?" · H: 30 s
+> 1 B: "EUR/USD 1.0920 / 1.0925 · USD/INR 86.2000 / 86.2400 · Interbank EUR/INR bid?" · H: 25 s
 
 N014 · The bank buys, so take the lower rate from both pairs. One point zero nine two zero times eighty-six point two zero is ninety-four point one three zero four.
 
@@ -82,9 +82,9 @@ N018 · Second sum. Meena had sold sixty thousand dollars forward to the bank at
 
 N019 · That day, spot is eighty-six point four zero and eighty-six point four five, and the TT selling margin is zero point one zero per cent. At what rate does the bank cancel, and how much does Meena pay?
 
-> 1 B: "Spot 86.4000 / 86.4500 · TT selling margin 0.10% · Cancellation rate, payer, rupees?" · H: 40 s
+> 1 B: "Spot 86.4000 / 86.4500 · TT selling margin 0.10% · Cancellation rate, payer, rupees?" · H: 30 s
 
-N020 · The bank had bought dollars, so to cancel, it sells. Eighty-six point four five times one point zero zero one is eighty-six point five three six five.
+N020 · The bank had bought dollars, so to cancel, it sells. It adds its margin of zero point one zero per cent. On the calculator, that is eighty-six point four five times one point zero zero one, eighty-six point five three six five.
 
 > 1 B: "Step 1: 86.45 × 1.001 = 86.5365 (TT selling)"
 
@@ -96,7 +96,7 @@ N021 · Take away eighty-six point three zero. The gap is zero point two three s
 
 N023 · One o'clock is people who send money abroad. How much can one resident send in a year under the Liberalised Remittance Scheme, LRS for short? And if some of it comes back the same year, can he send that part again?
 
-> 1 M: Clock 1 highlighted — "People who send money" · H: 5 s
+> 1 M: Clock 1 highlighted — "People who send money" · H: 8 s
 
 N024 · Two lakh fifty thousand dollars in a financial year, for everything together. And no. Money that comes back does not refill the limit.
 
@@ -144,7 +144,7 @@ N034 · On NRO, the interest is taxed. Balances and sale money can go abroad up 
 
 > 1 C: "Pair 2 · NRO: Indian income, taxable, USD 1M cap on sales/balances (current income outside cap)"
 
-N035 · Two more accounts. FCNR B is a fixed deposit in foreign currency, for one to five years, and never a savings account. SNRR is a rupee account for any non-resident, and it pays no interest.
+N035 · Two more accounts. FCNR B is a fixed deposit in foreign currency, for one to five years, and never a savings account. The Special Non-Resident Rupee account, SNRR, is for any non-resident with business in India, and it pays no interest.
 
 > 1 C: "FCNR(B): foreign-currency FD only (1–5 yrs) · SNRR: rupees, freely repatriable, zero interest"
 
@@ -170,7 +170,7 @@ N041 · The buyer's. Under CIF, the risk passes when the goods are on board at C
 
 > 1 C: "CIF · Risk passes on board at port of shipment · Banks deal in documents, not goods (UCP 600 Art. 5)"
 
-N042 · Incoterms twenty twenty has eleven rules: seven for any transport, and four only for sea. The new name to know is DPU, which replaced DAT.
+N042 · Incoterms twenty twenty has eleven rules: seven for any transport, and four only for sea. The new name to know is DPU, Delivered at Place Unloaded. It replaced DAT.
 
 > 1 C: "Old vs New (7) · Incoterms 2020: 11 rules (7 any mode, 4 sea) · DPU replaces DAT"
 
@@ -182,11 +182,11 @@ N044 · Three numbers from the same class. The bank gets five banking days to ch
 
 > 1 N: "Revisit the class on UCP 600 checking and dates for full calendar drills"
 
-## Branch Five (Four and Five O'Clock) · Exporters and Importers
+## Branch Five (Four to Six O'Clock) · Exporters and Importers
 
-N045 · Four and five o'clock belong together: exporters and importers. Meena ships to Hamburg on the twentieth of January, twenty twenty-seven. How many months does she have to bring the money in? And if the invoice is in rupees?
+N045 · Four, five and six o'clock belong together: exporters, importers, and the loan before the ship leaves. Meena ships to Hamburg on the twentieth of January, twenty twenty-seven. How many months does she have to bring the money in? And if the invoice is in rupees?
 
-> 1 M: Clock 4–5 highlighted — "Exporters and Importers" · H: 7 s
+> 1 M: Clock 4–6 highlighted — "Exporters and Importers" · H: 7 s
 
 N046 · Nine months from shipment. With a rupee invoice, twelve. The bank follows her bill in EDPMS. For an importer's payment it is IDPMS. E for export, I for import.
 
@@ -214,7 +214,7 @@ N051 · The last sum. Meena has a new CIF order for ninety-five thousand dollars
 
 N052 · The rate is eighty-five rupees. Making the goods costs seventy-four lakh rupees, and the margin is ten per cent. How much packing credit can she get?
 
-> 1 B: "Rate Rs 85 · Domestic cost Rs 74L · Margin 10% · Packing credit limit?" · H: 40 s
+> 1 B: "Rate Rs 85 · Domestic cost Rs 74L · Margin 10% · Packing credit limit?" · H: 30 s
 
 N053 · Take out the freight and insurance: ninety thousand dollars FOB. Times eighty-five, that is seventy-six lakh fifty thousand rupees. Her cost is lower, seventy-four lakh, so we take the cost.
 
@@ -324,7 +324,7 @@ N076 · Tuesday. Two working days, and Saturday and Sunday do not count.
 
 > 1 G: "Tuesday (T+2 working days)"
 
-N077 · Three. Fedwire, CHIPS, CHAPS and T two. Which one is private, and settles net?
+N077 · Three. Fedwire, CHIPS, CHAPS and Europe's T two. Which one is private, and settles net?
 
 > 1 N: "Q3 · Fedwire, CHIPS, CHAPS, T2 · Which one is private and net?" · H: 5 s
 
@@ -402,6 +402,6 @@ N095 · Was one of them slow to come? Watch only that class again. You do not ne
 
 > 1 N: "Targeted replay: revisit only the single branch that felt slow"
 
-N096 · Module A is behind you now. Take a day of rest, and I will meet you in Module B, where OfficerOS takes up risk.
+N096 · Module A is behind you now. Take a day of rest, and I will meet you in Module B, where we take up risk.
 
 > 1 S: Module A clock mind map closing · bridge card "Next: Module B · Risk Management"
