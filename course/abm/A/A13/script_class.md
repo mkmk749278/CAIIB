@@ -243,6 +243,10 @@ N051a · What we did till now is only one way to find Value at Risk. It is calle
 
 > 1 S: three boxes "Parametric: bell curve" "Historical: past days" "Monte Carlo: computer paths"
 
+N051p · Some papers call it the correlation method. It takes how sensitive each part of the portfolio is, and joins them with volatilities and correlations. It needs a holding period and a confidence level. And no random scenarios are thrown; that is the Monte Carlo method.
+
+> 1 C: "Parametric = variance-covariance = correlation method · inputs: sensitivities, volatility, correlation, holding period, confidence · Monte Carlo = random scenarios"
+
 N051b · The second way is historical simulation. Take the last, say, five hundred days of real prices, line up the losses, and read the bad end. No bell curve is needed. The third is Monte Carlo simulation: the computer invents thousands of possible price paths and counts the bad ones.
 
 

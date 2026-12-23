@@ -385,6 +385,10 @@ N087d · So even the most likely number has only a four per cent chance. The opt
 
 > 1 N: "past option: 0.0398 · choose the nearest"
 
+N087e · And how far can the crowd go on a normal day? For a large lambda, use the bell curve. The standard deviation is the square root of lambda, so ten. Ninety-five per cent of days lie within one point nine six times ten: from about eighty to about one hundred twenty visitors.
+
+> 1 B: "95 % range for large λ: λ ± 1.96 × √λ = 100 ± 19.6 → 80.4 to 119.6"
+
 ## Part 4 · Shape Card: Skewness and Kurtosis of Binomial and Poisson
 
 N088 · Before we test everything in a branch audit, past exams also ask how these two curves are shaped. A Poisson curve is highest near its average, lambda. Two measures tell us more: skewness, how far a curve leans, and kurtosis, how sharp its peak is. Each curve has one short formula for each.

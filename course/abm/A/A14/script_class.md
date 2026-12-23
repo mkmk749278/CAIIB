@@ -332,6 +332,10 @@ N075 · For an infinite population—or when sampling with replacement from a la
 
 > 1 B: "Write: SE(x̄) = σ ÷ √n (or s ÷ √n when σ is unknown)"
 
+N075a · And if the population is small, and the sample is more than five per cent of it, the error becomes smaller. We multiply by a correction factor. You will do that sum in the next class. For now, remember only this: an infinite population needs no correction, a finite one may.
+
+> 1 C: "Infinite population: SE = σ ÷ √n · Finite (n above 5 % of N, no replacement): × √((N − n) ÷ (N − 1)), next class"
+
 N076 · Pause and nail the distinction between Standard Deviation and Standard Error, because this is where many candidates lose easy marks.
 
 > 1 C: "Comparison box: SD (σ) = spread of INDIVIDUAL files | SE (σ ÷ √n) = spread of SAMPLE MEANS (x̄)"

@@ -317,6 +317,14 @@ N058 · That is why the constant a vanishes completely from Variance and Standar
 
 > 1 C: "Spread Rules: SD(a + bX) = |b| · SD(X) · Var(a + bX) = b² · Var(X)"
 
+N058a · Books change the letters. One writes a times X plus b, another writes a plus b times X. So do not learn the letter. The number that is added disappears. The number that multiplies X stays, and in variance it is squared.
+
+> 1 C: "aX + b or a + bX: the ADDED number drops out · the MULTIPLIER stays (squared in variance)"
+
+N058b · And if you see such a table as a chart, the height of each bar is the probability of that value. All the heights together make one.
+
+> 1 C: "Probability chart: bar height = P(X = x) · heights add to 1"
+
 N059 · Keep our fourth memory hook close: Shift moves the mean alone; scale stretches the spread, and squares the variance.
 
 > 1 C: "Hook: Shift moves the mean alone; scale stretches the spread, and squares the variance"

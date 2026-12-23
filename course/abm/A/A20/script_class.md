@@ -346,6 +346,10 @@ N082 · Second, Percentage of Trend equals actual Y divided by trend value Y-c t
 
 > 1 G: Highlight both pocket cards briefly
 
+N082p · Take care, a similar name means another sum. A trend percentage against a base year has no trend line in it. Sales were two hundred crore in the base year, and now they are two hundred fifty. Fifty divided by two hundred, times one hundred: a rise of twenty-five per cent.
+
+> 1 B: "Trend % against a base year = (current − base) ÷ base × 100 = (250 − 200) ÷ 200 × 100 = 25 %"
+
 N082a · The same thing has a second name, with a small change. Take actual minus trend, and divide it by the trend. This is the relative cyclical residual.
 
 

@@ -240,6 +240,22 @@ N051d · The slip is to answer three, because both teams have three. The teams a
 
 > 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
 
+N051p · If the two groups are not equal in size, we do it with weights. Forty loans have an average of ten lakh and a standard deviation of three. Sixty loans have an average of fifteen and a standard deviation of four. First the combined mean: four hundred plus nine hundred, divided by one hundred, is thirteen.
+
+> 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
+
+N051q · Now each group has two parts. Its own variance, and the square of its distance from thirteen. Group one: nine, and three times three is nine, so eighteen. Group two: sixteen, and two times two is four, so twenty.
+
+> 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
+
+N051r · Forty times eighteen is seven hundred twenty. Sixty times twenty is one thousand two hundred. Together one thousand nine hundred twenty, divided by one hundred: nineteen point two. The square root is four point three eight.
+
+> 1 B: "Combined variance = (40 × 18 + 60 × 20) ÷ 100 = 19.2 · SD = √19.2 = 4.38"
+
+N051s · The two parts have names, and one paper asked them. The spread inside each group is the within-group variation. The distance between the group averages and the combined average is the between-group variation.
+
+> 1 C: "Within-group = spread inside each group · Between-group = distance of group means from the combined mean"
+
 ## Part 4: Coefficient of Variation — Comparing Steadiness Across Different Averages
 
 N052 · Now Alka turns back to Kalpana's opening question on the Lucknow desk. Lucknow averages forty lakh with a standard deviation of six lakh. Kanpur averages eighty lakh with a standard deviation of eight lakh. At first glance, six lakh is smaller than eight lakh — so is Lucknow steadier?

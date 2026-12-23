@@ -144,7 +144,7 @@ N032 · If the upper gap is wider than the lower gap, the curve stretches to the
 
 > 1 C: formula card "Bowley's Skewness: Sk_B = (Q₃ + Q₁ − 2Q₂) ÷ (Q₃ − Q₁) · Bounds: −1 to +1"
 
-N033 · Remember two useful facts about Bowley's measure: its value always sits strictly between minus one and plus one, and it works cleanly on open-ended tables or unequal class widths because it only looks at the middle fifty per cent of the data. Its trade-off is that it ignores the extreme twenty-five per cent at each end.
+N033 · Remember two useful facts about Bowley's measure: its value never goes below minus one or above plus one, and it works cleanly on open-ended tables or unequal class widths because it only looks at the middle fifty per cent of the data. Its trade-off is that it ignores the extreme twenty-five per cent at each end.
 
 > 1 C: properties strip "Bounds: −1 ≤ Sk_B ≤ +1 · Works on open-ended tables · Uses middle 50% only"
 
