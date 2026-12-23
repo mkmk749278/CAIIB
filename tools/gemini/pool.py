@@ -144,18 +144,19 @@ def decide(jobs, st, now):
         if len(tried) >= 4:
             if not tried[-1] == 'told': tried.append('told'); acts.append(('stuck', k, ''))
             continue
-        same = st['last'].get(k); first = same if same in G else j['home']
+        same = st['last'].get(k); first = same if j['stage'] and same in G else ''  # only a lesson goes back to its builder
+        turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
         can = [g for g in G if ready(g) and len(on(g)) < 2]
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried]: fresh = free  # back to one that left it only when nobody else is awake
         if first in fresh: g = first
         elif j['stage'] and same and ready(first) and now - j['asked'] < M['keep_with_same'] * 60: continue  # a lesson stays with its builder
-        elif fresh: g = min(fresh, key=lambda g: (G[g].get('jobs', 0), g))
-        elif [g for g in can if g not in tried]: g = min([g for g in can if g not in tried], key=lambda g: (g != first, g))
+        elif fresh: g = min(fresh, key=turn)
+        elif [g for g in can if g not in tried]: g = min([g for g in can if g not in tried], key=lambda g: (g != first, *turn(g)))
         else: continue
         # first time given but someone already saved a working note (a job from before the pool, or by hand): it counts as started
-        held[k] = dict(g=g, asked=j['asked'], given=min(now, j['working']) if j['working'] and not tried else now); acts.append(('give', k, g))
+        held[k] = dict(g=g, asked=j['asked'], given=min(now, j['working']) if j['working'] and not tried else now); G[g]['last_given'] = now; acts.append(('give', k, g))
     for k in [k for k in st['tried'] if k not in jobs or jobs[k]['answered'] > jobs[k]['asked']]: st['tried'].pop(k)
     return acts
 
