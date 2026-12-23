@@ -9,9 +9,10 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
 | 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
 | 2c Papers and web pages (rows, raw; all collected 2026-12-24) | 3,339 | 3,014 | 2,682 | 2,048 |
-| 2c2 One clean list (`JAIIB_PPB_BANK_1`-`8`, no row lost: machine count) | no | with Gemini | no | no |
+| 2c2 One clean list, no raw row lost (machine count) | no | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | no | no |
 | 2d Question bank closed | no | no | no | no |
-| 4 Fact rows (quotes checked by machine) | no | A, B: 1,261 rows in `ppb/facts/`; C, D with Gemini | no | no |
+| 4 Fact rows (quotes checked by machine) | no | all modules: 1,687 rows (`ppb/facts/facts_all.csv`) | no | no |
+| 4b Today's answer for every past question, gaps filled | no | with Gemini (`JAIIB_PPB_ANSWERS_1`-`8`) | no | no |
 
 **First paper: PPB**: most sub-topics (417), 3,014 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
@@ -28,10 +29,12 @@ Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
 **Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
 
-## PPB facts, state (2026-12-24, 1:45 AM IST)
+## PPB facts, state (2026-12-24, 3:05 AM IST)
 `tasks/check_sources.py` looks for every quote in the official text (Acts in Drive `BRBL/_law`, RBI texts in Drive `ABM/_downloads/rbi_text` and `JAIIB/PPB/_downloads/rbi_text`, fetched from rbi.org.in).
 Column `check`: **ok** = quote stands in the text; **web** = we could not open the page ourselves yet: do not teach before it is checked; **concept** / **no quote** = textbook idea without a law, check for sense.
-One invented quote was found (Internal Ombudsman "30 days") and dropped. Next: a second round for sub-topics that the clean question list shows as unanswered, and the rows whose figure is not in the quote.
+One invented quote was found (Internal Ombudsman "30 days") and dropped. Next: the ANSWERS round fills what the past questions need; then the rows whose figure is not in the quote.
+Order of tools for the next paper: `collect.py` → `make_bank.py` → `check_bank.py` → `make_sources.py` → `check_sources.py` → `make_answers.py` (the first and the third still hold PPB's unit groups: change them per paper).
+`ppb/recalls/bank_other.csv`: 58 recalls that belong to other papers or cannot be read; look at them again when those papers' lists are made.
 
 ## Gemini answers checked (2026-12-24, 12:30 AM IST)
 | Paper | PAPERS r1 | PAGES r1 | Rows so far | Modules A / B / C / D |

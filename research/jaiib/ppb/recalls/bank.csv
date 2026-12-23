@@ -1,0 +1,1170 @@
+qid,syllabus_id,form,question,numbers,cycles,times,answers_seen
+PPB-0001,A1.1,case,Case study on the statutory definition of banking.,,2026-05,1,
+PPB-0002,A1.1,case,Case study testing the legal definition of banking under Indian banking law.,,2026-05,1,
+PPB-0003,A1.1,incorrect-statement,"Evaluate which statements correctly reflect the statutory definition of banking, including whether a Nidhi company accepting deposits only from members qualifies as a bank.",,2025-11,1,Public deposits for lending/investment repayable on demand or otherwise are correct; a Nidhi company is not a bank
+PPB-0004,A1.1,define,"How is the term 'banking' defined under the Banking Regulation Act, 1949?",,2024-05,1,"Accepting deposits from public for lending or investment, repayable on demand or otherwise, withdrawable by cheque/draft/order/otherwise"
+PPB-0005,A1.1,who,Under which Indian statute are the terms 'bank' and 'banking' defined?,,2025-05,1,
+PPB-0006,A1.1,topic,Topic only: Banking Regulation Act Section 13(b) (as recalled),Section 13(b),2026-05,1,
+PPB-0007,A1.1,topic,Topic only: definition of a bank,,2022-11,2,
+PPB-0008,A1.1,topic,Topic only: Payment Banks.,,2026-05,2,
+PPB-0009,A1.1,topic,Topic only: permitted activities of banks,,2024-05,1,
+PPB-0010,A1.2,case,Case studies on identifying the nature of the banker-customer relationship across transactions.,2 case studies,2025-11,1,
+PPB-0011,A1.2,define,What is the legal relationship between the purchaser of a Demand Draft and the issuing bank?,,2024-05,1,"Creditor and Debtor (purchaser as creditor, bank as debtor)"
+PPB-0012,A1.2,define,What legal relationship arises between a bank and its customer when the customer deposits cash into an account?,,2026-05,1,
+PPB-0013,A1.2,topic,Topic only: banker-customer relationship.,,2024-05 | 2025-05 | 2025-11 | 2026-05,7,
+PPB-0014,A1.2,topic,Topic only: debtor-creditor and bailee-bailor banker-customer relationships.,,2025-05,1,
+PPB-0015,A1.2,topic,Topic only: debtor-creditor relationship between banker and customer.,,2025-05 | 2026-05,2,
+PPB-0016,A1.3,case,"A customer deposits Rs 2 lakh with explicit instructions to buy a specific company's shares, and the bank fails after buying Rs 80,000 worth. What is the bank's legal role and the customer's priority for the unutilised Rs 1.2 lakh?","Deposit Rs 2 lakh; utilised Rs 80,000; unutilised Rs 1.2 lakh",2025-11,1,Bank is trustee; customer gets preferential payment
+PPB-0017,A1.3,define,What is the meaning of trusteeship in banking?,,2026-11,1,
+PPB-0018,A1.3,define,What legal relationship exists between the payee of a Demand Draft and the bank when the payee presents the draft for credit to their account?,,2024-05,1,Beneficiary and Trustee
+PPB-0019,A1.4,topic,Topic only: bailment and bailor-bailee relationship in banking.,,2022-05 | 2024-05 | 2025-05,9,
+PPB-0020,A1.4,topic,Topic only: safe custody service.,2-mark combined question,2025-11,1,
+PPB-0021,A1.5,define,What is the primary duty of an agent in a principal-agent banking relationship?,,2023-05,1,Act on behalf of and in the best interest of the principal
+PPB-0022,A1.5,define,What legal relationship is created when a bank pays insurance premiums on behalf of a customer under standing instructions?,,2023-11,1,Principal-Agent
+PPB-0023,A1.5,who,Which section of the Indian Contract Act defines the principal-agent relationship?,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0024,A1.5,topic,Topic only: principal-agent relationship in banking.,,2023-05 | 2023-11 | 2024-11,5,
+PPB-0025,A1.8,define,What does the banking acronym CASA stand for?,,unknown,1,
+PPB-0026,A1.8,define,What is a Green Deposit?,,2024-05,1,Deposit used exclusively for environmentally beneficial projects
+PPB-0027,A1.8,figure,What is the minimum denomination for issuing a Certificate of Deposit (CD)?,,2024-05,1,Rs 5 lakh
+PPB-0028,A1.8,define,Which deposit product gives savings-account liquidity while automatically sweeping surplus balances into fixed deposits and reverse-sweeping when needed?,,2025-11,1,Flexi deposit
+PPB-0029,A1.8,topic,Topic only: Certificate of Deposit (CD).,,2023-05,3,
+PPB-0030,A1.8,topic,Topic only: green deposits,,2024-05,3,
+PPB-0031,A1.9,incorrect-statement,Identify which activity is not part of a bank's core custodial services.,,2023-11,1,Lending money to customers
+PPB-0032,A1.9,who,In what registered capacity does a bank operate when providing Demat account services?,,2024-05,1,Depository Participant
+PPB-0033,A2.1,order,What is the correct chronological order of the three stages of money laundering?,,2024-05,1,Placement -> Layering -> Integration
+PPB-0034,A2.1,topic,Topic only: stages of money laundering.,,2025-05 | 2025-11 | 2026-05,6,
+PPB-0035,A2.1,topic,Topic only: terrorist financing,,2024-05,3,
+PPB-0036,A2.2,who,Which agency is the prosecuting and investigating authority for money laundering offences under PMLA?,,2023-11,1,Enforcement Directorate (ED)
+PPB-0037,A2.2,topic,Topic only: Anti-Money Laundering (AML) framework.,,2026-11,1,
+PPB-0038,A2.2,topic,Topic only: Enforcement Directorate (ED) under AML/PMLA framework,,2026-05,1,
+PPB-0039,A2.2,topic,Topic only: Enforcement Directorate (ED) under PMLA.,,2026-05,1,
+PPB-0040,A2.3,incorrect-statement,"Evaluate KYC opening rules regarding refusal when Customer Due Diligence cannot be completed, mandatory sanctions-list screening, and avoiding denial of banking services to low-income individuals.",,2025-11,1,Claimed: Only statement 1 (account cannot be opened if CDD fails) — note statement 3 is also an RBI CAP principle
+PPB-0041,A2.3,define,"Which parties fall within the definition of 'Customer' under RBI KYC guidelines (account holder, beneficial owner, intermediary beneficiaries, and risk-posing connected persons)?",,2024-05,1,All of the above
+PPB-0042,A2.3,topic,Topic only: Customer Acceptance Policy.,,2025-05,1,
+PPB-0043,A2.3,topic,Topic only: Know Your Customer (KYC) policy and guidelines.,,2024-05 | 2025-11 | 2026-11,6,
+PPB-0044,A2.3,topic,Topic only: KYC policy table.,,2026-11,2,
+PPB-0045,A2.4,define,What are the responsibilities of a bank's Designated Director under the Prevention of Money Laundering Rules?,,2025-05,2,
+PPB-0046,A2.4,who,Which bank official is responsible under PMLA for reporting prescribed transactions and sharing information with FIU-IND?,,2024-05 | 2026-05,2,Principal Officer
+PPB-0047,A2.4,topic,Topic only: Financial Intelligence Unit – India (FIU-IND).,,2024-11,3,
+PPB-0048,A2.5,who,Who is defined as an 'authorised person' empowered to exercise powers and perform duties under the PMLA?,,2024-05,1,
+PPB-0049,A2.5,topic,"Topic only: Prevention of Money Laundering Act (PMLA), 2002.",,2024-05 | 2026-05,8,
+PPB-0050,A2.7,case,What action must a bank take if a customer is found to match a name on the UN Sanctions List?,,2025-11,1,Freeze account and inform MHA & FIU-IND
+PPB-0051,A2.11,case,An NGO receives Rs 6 lakh in cash on 5 June and Rs 5 lakh in cash on 28 June in the same month. Under which FIU-IND report must the bank report this?,Rs 6 lakh (5 June) + Rs 5 lakh (28 June) = Rs 11 lakh in one month,2025-11,1,Report as NTR/NPTR (Non-Profit Organisation Transaction Report)
+PPB-0052,A2.11,figure,What are the monetary thresholds and reporting rules for filing a Cash Transaction Report (CTR)?,,2026-11,1,
+PPB-0053,A2.11,topic,Topic only: Cash Transaction Report (CTR).,2-mark part in row 495,2025-05 | 2025-11 | 2026-11,8,
+PPB-0054,A2.11,topic,Topic only: Cross Border Wire Transfer Report (CBWTR).,,2025-11,1,
+PPB-0055,A2.11,topic,Topic only: FIU-IND reporting.,,2025-11,1,
+PPB-0056,A2.11,topic,Topic only: Suspicious Transaction Report (STR).,2-mark part in row 505,2025-11,3,
+PPB-0057,A2.11,topic,Topic only: Suspicious Transaction Reporting (STR) and Cash Transaction Reporting (CTR).,,2025-05,1,
+PPB-0058,A2.12,incorrect-statement,"Evaluate statements on punishment for money laundering under PMLA (minimum 3 years, maximum 7 years, enhanced term for narcotics offences, and whether fine is optional).",3 years min; 7 years max; 15 years claimed in option 3,2025-11,1,"Statements 1 and 2 only (3 to 7 years; narcotics max is 10 years, not 15, and fine is mandatory)"
+PPB-0059,A2.12,figure,What penalty per instance can be imposed when a bank fails to comply with CDD/KYC requirements under PMLA?,,2026-11,1,
+PPB-0060,A2.12,define,"What regulatory and penal consequences apply to banks failing to comply with PMLA obligations (RBI action, FIU-IND written warning, and monetary penalty range)?",,2024-05,1,RBI penal action and FIU Director warning (claimed 1 & 2)
+PPB-0061,A3.1,case,A labourer opens a Small Account without an OVD using a self-attested photograph and declaration; which operational limit violation occurs in the given 6-month transaction scenario?,,2025-11,1,Monthly withdrawal limit exceeded
+PPB-0062,A3.1,order,Arrange the five prescribed steps of the Video-based Customer Identification Process (V-CIP) in chronological order.,,2023-11,1,Obtain ID/current address -> confirm financial profile -> capture PAN image -> match photo/details -> concurrent audit before activation
+PPB-0063,A3.1,incorrect-statement,"Evaluate key features of Beneficial Ownership under KYC rules (whether BO may differ from account holder, must be a natural person, applies to legal entities, and whether mandatory).",,2025-11,1,Claimed: 1 and 3 only (note: BO must also be a natural person under PMLR)
+PPB-0064,A3.1,incorrect-statement,"Evaluate rules governing Aadhaar-based KYC (mandatory customer consent, storing only the last 4 digits/redaction, and whether biometric authentication is always compulsory).",,2025-11,1,Statements 1 and 2 only (consent mandatory and only last 4 digits stored; biometric not compulsory in all cases)
+PPB-0065,A3.1,who,"For a joint bank account, which joint account holders must undergo Customer Due Diligence (CDD)?",,2025-11,1,Claimed: First holder only (note: RBI KYC MD mandates CDD for ALL joint holders)
+PPB-0066,A3.1,case,How should a bank officer proceed when a customer presents an Aadhaar card as primary ID and address proof to open a savings account under RBI OVD rules?,,2023-05,1,Request additional documents/verification per bank's KYC policy
+PPB-0067,A3.1,incorrect-statement,"Identify which document among Passport, Aadhaar, PAN Card, and Library Membership Card is not accepted for KYC identification.",,2023-05,1,Library Membership Card
+PPB-0068,A3.1,case,"In a private limited company where shareholders hold 60%, 25%, and 15%, who qualifies as the Beneficial Owner under PMLR?","Shareholding: Mr. A 60%, Mr. B 25%, Mr. C 15%",2025-11,1,"Claimed: Mr. A only (based on old >25% rule) CHANGED? (since Mar 2023 PMLR threshold is >10%, so all three qualify)"
+PPB-0069,A3.1,compare,What are the key differences between a Basic Savings Bank Deposit Account (BSBDA) and a Small Account?,,2024-05 | 2024-11,2,
+PPB-0070,A3.1,figure,What are the ownership percentage thresholds for identifying a Beneficial Owner in a company versus other legal entities?,25% company; 15% other claimed,2024-11,1,"25% company, 15% other CHANGED? (company threshold lowered to 10% in Mar 2023 PMLR amendment)"
+PPB-0071,A3.1,time,"What is the mandatory periodicity for KYC updation for High-Risk, Medium-Risk, and Low-Risk customers?",,2025-11,1,High Risk: 2 years; Medium Risk: 8 years; Low Risk: 10 years
+PPB-0072,A3.1,figure,What is the ownership or interest percentage threshold for identifying a Beneficial Owner in a Trust?,15% claimed,2024-11,1,15% CHANGED? (Trust BO threshold lowered to 10% in Mar 2023 PMLR amendment)
+PPB-0073,A3.1,who,"When a firm authorises an employee to operate its bank account, who is legally treated as the beneficial owner?",,2025-11,1,not given (firm's partners / controlling natural persons)
+PPB-0074,A3.1,incorrect-statement,"Which document among Aadhaar Card, PAN Card, Voter ID Card, and Driving Licence is not an Officially Valid Document (OVD) for KYC/pre-disbursement identity verification?",,2023-11,1,PAN Card (not an OVD under PMLA/KYC rules)
+PPB-0075,A3.1,incorrect-statement,"Which document among Aadhaar, Voter ID, Passport, Driving Licence, NREGA Job Card, and PAN Card is NOT an Officially Valid Document (OVD) for KYC?",,2023-05 | 2023-11,7,PAN Card (not an OVD)
+PPB-0076,A3.1,time,Within how many days must a customer submit an updated OVD with current address if the OVD submitted at account opening did not contain the current address?,,2024-11,2,not given (3 months / 90 days under RBI KYC MD)
+PPB-0077,A3.1,topic,Topic only: Beneficial Owner (BO) guidelines under KYC.,,2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05,7,
+PPB-0078,A3.1,topic,Topic only: Customer Due Diligence (CDD).,,2024-05,4,
+PPB-0079,A3.1,topic,Topic only: e-KYC and KYC.,,2024-05,3,
+PPB-0080,A3.1,topic,Topic only: Officially Valid Document (OVD).,,2025-05,2,
+PPB-0081,A3.1,topic,Topic only: Small Account under RBI KYC norms.,,2025-05 | 2026-11,7,
+PPB-0082,A3.1,topic,Topic only: Unique Customer Identification Code (UCIC).,,2023-05,3,
+PPB-0083,A3.2,figure,Above what monetary threshold must domestic wire transfers initiated by a non-account-holder carry complete originator and beneficiary information?,,2025-11,1,"Rs 50,000 and above"
+PPB-0084,A3.4,time,What must a reporting entity do within 10 days of commencing an account-based relationship with a customer under the PML (Maintenance of Records) Rules?,10 days,2024-05,1,Upload the customer's KYC details electronically to the Central KYC Records Registry (CKYCR)
+PPB-0085,A3.4,time,Within how many days must banks upload KYC records to the Central KYC Records Registry (C-KYCR)?,,2024-05,3,
+PPB-0086,A3.4,topic,Topic only: Central KYC (CKYC),,2022-05 | 2022-11,2,
+PPB-0087,A4.1,define,Can a bank make payment of a bearer cheque to a minor?,,2025-05,1,
+PPB-0088,A4.1,who,Under which Indian Act is it defined that a minor attains majority upon completing 18 years of age?,,2025-05,1,"not given (Indian Majority Act, 1875)"
+PPB-0089,A4.1,define,What are the rules governing minor bank accounts and the validity of contracts entered into by a minor?,,2025-05,1,
+PPB-0090,A4.1,define,What customer details must a bank collect when opening a joint personal bank account?,,2025-11,1,
+PPB-0091,A4.1,define,What document should a bank obtain when an illiterate account holder wants to authorise a literate person to operate the account?,,2025-11,1,Authorisation-cum-indemnity letter
+PPB-0092,A4.1,figure,What is the minimum age at which a minor may independently open and operate a savings bank account?,,2026-05,1,not given (10 years under RBI guidelines)
+PPB-0093,A4.1,define,What is the proper account title when an executor opens a savings bank account to manage a deceased person's estate?,,2023-11,1,"Mr. X, Executor for the Estate of Mr. Y"
+PPB-0094,A4.1,who,"When a person dies without leaving a will (intestate), whom does the court appoint to manage the deceased's estate?",,2025-11,1,Administrator
+PPB-0095,A4.1,who,"Which categories of individuals (such as illiterate persons, blind persons, or pardanashin women) are restricted from opening a current account?",,2023-11,1,"Claimed: All of the above (illiterate, blind, pardanashin women — note RBI permits blind persons to open accounts with standard safeguards)"
+PPB-0096,A4.1,who,Who is legally permitted to open a bank account on behalf of an individual of unsound mind?,,2025-11,1,Court-appointed guardian only
+PPB-0097,A4.1,topic,Topic only: Indian Majority Act and minors.,,2025-11,2,
+PPB-0098,A4.1,topic,Topic only: minor bank accounts and operational rules.,,2022-05 | 2022-11 | 2025-05 | 2025-11 | 2026-05,13,
+PPB-0099,A4.2,incorrect-statement,"Evaluate statements about LLPs covering Designated Partners' resolution for opening a bank account, partner agency, minimum number of Designated Partners (2 vs 3), small LLP thresholds, and Designated Partner duties.",,2023-11,1,"Statements I, II, and V only (min Designated Partners is 2, not 3; small LLP limits are Rs 25 lakh contribution / Rs 40 lakh turnover)"
+PPB-0100,A4.2,incorrect-statement,"Evaluate statements on HUF rules covering the Karta's implied authority to borrow, whether a woman can act as Karta, and daughters' coparcenary rights.",,2024-05,1,Claimed: 1 and 3 (Karta's implied authority and daughters as coparceners)
+PPB-0101,A4.2,incorrect-statement,Evaluate statements on LLPs regarding the minimum requirement of two Designated Partners and the DPIN requirement.,,2024-05,1,Claimed: Only B (DPIN requirement)
+PPB-0102,A4.2,incorrect-statement,"Evaluate statements regarding HUF accounts (Karta as manager, whether only a male can be Karta, whether married daughters are coparceners, and whether all adult members sign the account opening form).",,2025-11,1,Statements 1 and 4 only (female/married daughters are coparceners and senior-most female can be Karta)
+PPB-0103,A4.2,case,"How is a deceased coparcener's share distributed in an HUF under the Hindu Succession Act, 1956?",,2026-11,2,
+PPB-0104,A4.2,figure,How many characters/digits are in a Limited Liability Partnership Identification Number (LLPIN)?,,2024-05 | 2024-11,3,not given (7-character alphanumeric LLPIN)
+PPB-0105,A4.2,incorrect-statement,"Identify the incorrect statements regarding deemed public subsidiaries, the shareholding threshold for a Government company (50% vs 51%), and whether a private company can invite the public to subscribe to securities.",,2025-11 | unknown,2,"Statements 2 and 3 are incorrect (Government company requires ≥51%, and private company cannot invite public subscription)"
+PPB-0106,A4.2,who,Under which law or mechanism is a Hindu Undivided Family (HUF) created?,,2024-11,2,
+PPB-0107,A4.2,define,What are the contents of a company's Memorandum of Association (MOA) and Articles of Association (AOA)?,,2026-11,1,
+PPB-0108,A4.2,define,What are the essential legal conditions for forming a partnership firm?,,2024-05 | 2024-11,3,
+PPB-0109,A4.2,compare,What are the key differences between a Memorandum of Association (MOA) and Articles of Association (AOA)?,,2026-05 | 2026-11,4,
+PPB-0110,A4.2,figure,What are the maximum contribution and turnover thresholds defining a 'small Limited Liability Partnership (LLP)'?,,2024-05,2,Contribution up to Rs 25 lakh (turnover up to Rs 40 lakh)
+PPB-0111,A4.2,define,What documents and procedures are required for opening a bank account of a Cooperative Society?,,2024-05,3,
+PPB-0112,A4.2,case,What happens to a partnership firm and its bank account upon the death of a partner?,,2022-05 | 2025-05,2,
+PPB-0113,A4.2,figure,What is the minimum (and maximum) number of members required in a public limited company?,Min 7; Max unlimited,2025-05 | 2026-05,4,7 (max unlimited)
+PPB-0114,A4.2,figure,"What is the minimum number of members required to form a private limited company under the Companies Act, 2013?",,2024-05,1,2
+PPB-0115,A4.2,define,What is the mode of operation of a Hindu Undivided Family (HUF) bank account?,,2024-05,4,
+PPB-0116,A4.2,incorrect-statement,"Which statements about operating a trust account are correct: it is operated as per the trust deed, a trustee may use funds personally, trustee insolvency does not affect the trust, and the bank may set off trust funds against the trustee's personal dues?",,2025-11,1,1 and 3 only (operated per trust deed; trustee insolvency does not affect the trust)
+PPB-0117,A4.2,time,Within how many days of incorporation must a company having share capital file a declaration with the Registrar that subscribers have paid for their shares before commencing business or borrowing?,,2025-11,1,180 days from incorporation
+PPB-0118,A4.2,topic,"Topic only: accounts of companies, partnership firms, and trusts.",,2025-05,1,
+PPB-0119,A4.2,topic,Topic only: company bank accounts.,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0120,A4.2,topic,Topic only: company share capital.,,2023-05,3,
+PPB-0121,A4.2,topic,Topic only: features of a public limited company.,,2026-05,1,
+PPB-0122,A4.2,topic,Topic only: Hindu Undivided Family (HUF) bank accounts.,,2022-05 | 2023-05 | 2025-05 | 2025-11 | 2026-05 | 2026-11,12,
+PPB-0123,A4.2,topic,Topic only: joint operation of a company bank account.,,2025-05,1,
+PPB-0124,A4.2,topic,Topic only: liability of partners in a partnership firm,,2023-05,3,
+PPB-0125,A4.2,topic,Topic only: Limited Liability Partnership (LLP) accounts and partners.,,2023-05 | 2024-05 | 2024-11,8,
+PPB-0126,A4.2,topic,Topic only: Memorandum of Association (MoA) and Articles of Association (AoA) for company accounts,,2024-05,3,
+PPB-0127,A4.2,topic,Topic only: partnership firm accounts and Partnership Act.,,2023-11 | 2024-05 | 2025-11 | 2026-05,12,
+PPB-0128,A4.2,topic,Topic only: partnership firm bank accounts,,2022-11 | 2023-05,6,
+PPB-0129,A4.2,topic,Topic only: partnership mandate letter for operating a firm's bank account.,,2026-05,1,
+PPB-0130,A4.2,topic,Topic only: private limited company accounts.,,2024-05 | 2024-11,4,
+PPB-0131,A4.2,topic,Topic only: role of a company as a partner in a partnership firm.,,2026-11,1,
+PPB-0132,A4.2,topic,Topic only: role of the Karta in an HUF account.,,2023-05,3,
+PPB-0133,A4.2,topic,Topic only: Trust bank accounts and trust beneficiaries.,,2024-05 | 2024-11 | 2025-11,4,
+PPB-0134,A4.3,case,"Under RBI current account discipline norms, if a borrower has aggregate banking system exposure of Rs 20 crore and one bank holds 40% exposure, which bank may maintain the current account?",Aggregate exposure Rs 20 crore; bank share 40%,2025-11,1,Any bank having at least 10% exposure in the banking system
+PPB-0135,A4.3,figure,"Under RBI current account discipline norms, what mechanism becomes mandatory when a borrower's total banking system exposure exceeds Rs. 50 crore?",Exposure exceeding Rs. 50 crore,2025-11,1,Escrow mechanism becomes mandatory
+PPB-0136,A4.4,topic,Topic only: savings account opening conditions and documentation.,,2023-11,3,
+PPB-0137,A4.5,figure,How many alphanumeric characters make up the Legal Entity Identifier (LEI) code used to uniquely identify parties to financial transactions worldwide?,,2023-11,1,20 characters
+PPB-0138,A4.5,figure,How many characters/digits are in a Legal Entity Identifier (LEI) code?,,2024-05,1,20 digits/characters
+PPB-0139,A4.5,time,What was the RBI deadline for non-individual borrowers with aggregate exposure of Rs 25 crore or more to obtain a Legal Entity Identifier (LEI)?,Exposure >= Rs 25 crore,2024-05,1,"April 30, 2023"
+PPB-0140,A4.5,define,"Which statements are correct regarding the Legal Entity Identifier (LEI) — its 20-character length, accreditation by GLEIF, issuance in India by LEIL, and mandatory exposure threshold?",Rs. 2 crore vs Rs. 5 crore exposure threshold; 20 vs 24 digits,2023-11,1,Obtained from GLEIF-accredited LOUs and LEIL in India (statements 2 and 3; LEI is 20-digit and threshold is Rs. 5 crore)
+PPB-0141,A4.5,define,"Which statements correctly describe the Legal Entity Identifier (LEI) code length, borrower exposure threshold, issuing authority, and RTGS/NEFT transaction threshold?",20-digit code; exposure >= Rs. 5 crore; RTGS/NEFT >= Rs. 50 crore,2025-11,1,"20-digit alphanumeric, mandatory for borrowers >= Rs. 5 crore and RTGS/NEFT >= Rs. 50 crore (statements 1, 2, and 4; issued by LEIL, not RBI)"
+PPB-0142,A4.5,topic,Topic only: Legal Entity Identifier (LEI),,2024-05,3,
+PPB-0143,A4.5,topic,Topic only: Legal Entity Identifier (LEI).,,2024-05 | 2026-05,3,
+PPB-0144,A5.1,define,How are fixed deposits of Rs. 2 crore and above categorized for scheduled commercial banks (other than RRBs)?,Rs. 2 crore and above,2023-11,1,Bulk Deposits (CHANGED? RBI raised the bulk deposit threshold for SCBs to Rs. 3 crore in June 2024)
+PPB-0145,A5.1,compare,How does a Basic Savings Bank Deposit Account (BSBDA) differ from a BSBDA Small Account?,,2024-11,1,
+PPB-0146,A5.1,define,What indemnity bond requirement applies when issuing a duplicate Fixed Deposit Receipt (FDR)?,,2026-05,1,
+PPB-0147,A5.1,define,What is a Green Deposit under the RBI framework?,,2024-05,2,
+PPB-0148,A5.1,figure,What is the Bulk Deposit threshold limit for Regional Rural Banks (RRBs)?,,2024-05,3,not given CHANGED? (RRB limit raised to Rs 1 crore in Jun 2024)
+PPB-0149,A5.1,figure,What is the maximum number or value of withdrawals and transactions permitted in a Basic Savings Bank Deposit Account (BSBDA)?,,2025-05,1,
+PPB-0150,A5.1,time,What is the minimum maturity period in days for a domestic term deposit?,,2025-05,1,
+PPB-0151,A5.1,figure,What is the minimum single rupee term deposit threshold to be classified as a bulk deposit in Regional Rural Banks (RRBs)?,Rs 1 crore and above,2025-11,1,Rs 1 crore and above
+PPB-0152,A5.1,case,"When a bank branch in a rural or semi-urban centre is taken over by another bank, what happens to the original contractual terms of existing deposit accounts?",,2025-11,1,The terms of the contract remain the same as agreed with the original branch
+PPB-0153,A5.1,who,Which institutions are eligible to issue Certificates of Deposit (CDs) in India?,,2025-11,1,
+PPB-0154,A5.1,topic,Topic only: Basic Savings Bank Deposit Account (BSBDA),,2025-05 | 2025-11,2,
+PPB-0155,A5.1,topic,Topic only: Bulk Deposit threshold rules.,,2024-11,2,not given CHANGED? (SCB/SFB limit raised to Rs 3 crore in Jun 2024)
+PPB-0156,A5.1,topic,Topic only: Certificate of Deposit (CD),,2025-11,1,
+PPB-0157,A5.1,topic,Topic only: Fixed Deposit Receipt (FDR) and its rules,,2025-11,2,
+PPB-0158,A5.1,topic,Topic only: flexi deposit account,,2026-05,1,
+PPB-0159,A5.1,topic,Topic only: IBA caution deposit / caution list norms.,,2024-05,3,
+PPB-0160,A5.1,topic,Topic only: premature withdrawal of a fixed deposit,,2025-05,1,
+PPB-0161,A5.1,topic,Topic only: savings bank account,,2026-05,1,
+PPB-0162,A5.1,topic,Topic only: Small Finance Bank (SFB) Bulk Deposit limit (recalled as 'SFM Bulk Deposit').,,2025-05,1,not given CHANGED? (SFB limit raised to Rs 3 crore in Jun 2024)
+PPB-0163,A5.1,topic,Topic only: term deposit,,2025-11,1,
+PPB-0164,A5.1,topic,Topic only: Time Deposits.,,2025-05,1,
+PPB-0165,A5.2,case,What interest rate on deposits is payable to a bank officer on deputation?,,2025-05,1,
+PPB-0166,A5.4,time,After how many years of remaining unclaimed must a bank transfer deposit balances to the Depositor Education and Awareness Fund (DEAF)?,10 years,2026-05,1,
+PPB-0167,A5.4,time,After how many years of remaining unclaimed past maturity is an inoperative foreign-currency-denominated deposit crystallised into Indian rupees?,3 years,2024-05 | 2026-05,3,3 years
+PPB-0168,A5.4,time,"After what period of no customer-induced transactions is a savings or current account classified as inoperative, and how does this apply to fixed deposits?",2 years,2026-05,1,
+PPB-0169,A5.4,figure,What rate of interest is payable by banks on unclaimed deposit claims refunded from the Depositor Education and Awareness Fund (DEAF)?,,2025-11,1,3% p.a. CHANGED? (RBI periodically revises DEAF interest rate)
+PPB-0170,A5.4,topic,Topic only: Depositor Education and Awareness Fund (DEAF).,,2022-05 | 2022-11,3,
+PPB-0171,A5.5,case,Case study on joint operation of a bank account.,,2026-05,1,
+PPB-0172,A5.5,who,"In a joint deposit account operated on an 'Either or Survivor' basis, can either account holder close the account individually, or must both holders sign the closure request?",,2025-05,1,
+PPB-0173,A5.5,case,Topic only: case studies on joint accounts,,2022-05 | 2023-11,4,
+PPB-0174,A5.5,incorrect-statement,"Which statements are true regarding 'Either or Survivor' operation, 'Jointly' operation, survivorship clauses, and whether a nominee becomes the legal owner of deposited funds?",,2025-11,1,"Either holder operates in E/S; all sign in Jointly; survivorship applies only if specified; nominee is trustee, not owner"
+PPB-0175,A5.5,topic,Topic only: Former or Survivor operational instruction in joint accounts,,2022-11,2,
+PPB-0176,A5.5,topic,Topic only: joint account operational mandates such as Either or Survivor and Former or Survivor,,2022-05 | 2022-11 | 2025-05 | 2026-05,9,
+PPB-0177,A5.6,figure,How many nominees can a customer appoint for a safe deposit locker?,,2025-11,1,More than one (claimed) CHANGED? (Banking Laws Amendment Act 2025 allows up to 4 successive nominees for lockers)
+PPB-0178,A5.6,incorrect-statement,Identify the correct statement regarding statutory provisions (Sections 45ZC–45ZF of the Banking Regulation Act) and rules for nomination facilities in safe deposit lockers.,,2023-11,1,Sections 45ZC to 45ZF of BR Act deal with locker/safe custody nomination CHANGED? (amended by Banking Laws Amendment Act 2025)
+PPB-0179,A5.6,case,Topic only: case study on nomination in a Fixed Deposit Receipt (FDR),,2024-05,4,
+PPB-0180,A5.6,topic,Topic only: death claim settlement in deposit accounts,,2025-05,1,
+PPB-0181,A5.6,topic,Topic only: nomination facility for pensioner accounts,,2024-05 | 2024-11,3,
+PPB-0182,A5.6,topic,Topic only: nomination facility in bank deposit accounts,,2023-11,3,
+PPB-0183,A5.6,topic,Topic only: nomination on fixed deposits,,2024-05,1,
+PPB-0184,A5.7,case,"When a rural or semi-urban bank branch is taken over by another bank, what happens to the existing contract terms governing a customer's savings deposit account?",,unknown,1,
+PPB-0185,A5.7,topic,Topic only: settlement of claims on the death of a bank customer,,2024-05,1,
+PPB-0186,A5.8,define,What is the primary purpose and effect of a court-issued attachment order served on a bank?,,2023-05,1,Freezing of a bank account or financial assets to recover dues
+PPB-0187,A5.8,topic,Topic only: garnishee order,,2025-05,1,
+PPB-0188,A5.8,topic,Topic only: Garnishee Order Nisi,,2026-05,1,
+PPB-0189,A5.9,define,"When a competent authority calls for account information in a dispute, what must the bank produce under the Bankers' Books Evidence Act?",,2023-11,1,Certified copies of entries in the bank's books
+PPB-0190,A6.1,figure,How many digits make up the MICR code printed on a cheque?,,2024-05,1,9 digits
+PPB-0191,A6.1,case,How must a CTS-enabled branch process a physical cheque deposited by a customer for clearing?,,2023-05,1,Scan the physical cheque and transmit the digital image through CTS
+PPB-0192,A6.1,case,"How should a teller handle an old, worn-out cheque with visible wear and tear presented under CTS if the account details remain legible?",,2023-05,1,Accept and process through CTS as long as account details are visible
+PPB-0193,A6.1,time,On what settlement cycle are cheques drawn on bank branches within a CTS grid jurisdiction cleared as local cheques?,,2023-11,1,T+1
+PPB-0194,A6.1,figure,What are the three images of a cheque captured for processing under the Cheque Truncation System (CTS)?,3 images,2026-11,1,
+PPB-0195,A6.1,time,What is the clearing cycle or time period for cheque clearance under the Cheque Truncation System (CTS)?,,2025-11,1,
+PPB-0196,A6.1,define,What medium is transmitted between banks for cheque clearance under the Cheque Truncation System (CTS)?,,2024-05,1,Electronic images
+PPB-0197,A6.1,define,What mode of inter-bank settlement is used for cheques cleared through the Cheque Truncation System (CTS)?,,2024-05,1,Net settlement
+PPB-0198,A6.1,define,"Which banking system ensures uniform common minimum security features in cheques printed, issued, and handled across banks in India?",,2025-11,1,Cheque Truncation System (CTS)
+PPB-0199,A6.1,incorrect-statement,Which security feature is not mandatory for cheques printed under the CTS-2010 standards?,,2023-11,2,Security thread
+PPB-0200,A6.1,topic,Topic only: Cheque Truncation System (CTS),,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2026-11,20,
+PPB-0201,A6.1,topic,Topic only: Cheque Truncation System (CTS) processing workflow,,2023-05 | 2023-11,3,
+PPB-0202,A6.1,topic,Topic only: clearing houses,,2026-11,1,
+PPB-0203,A6.1,topic,Topic only: elimination of physical movement of cheques in clearing,,2025-11,1,
+PPB-0204,A6.1,topic,Topic only: features of the Cheque Truncation System (CTS),,2026-11,4,
+PPB-0205,A6.1,topic,Topic only: membership in the Cheque Truncation System (CTS),,2023-05 | 2023-11,3,
+PPB-0206,A6.1,topic,Topic only: settlement under the Cheque Truncation System (CTS),,2024-05,3,
+PPB-0207,A6.2,figure,At what rate above the savings bank interest rate must a lodger's bank compensate the customer for delay in the collection of bills?,,2023-11,1,2% p.a.
+PPB-0208,A6.2,who,Which party bears liability when a cheque is lost in transit or during the clearing process?,,2024-05,1,Collecting bank
+PPB-0209,A6.3,who,Is prior permission from the Reserve Bank of India (RBI) required for a bank to install a Bulk Note Acceptor (BNA)?,,2025-11,1,
+PPB-0210,A6.3,figure,What are the RBI reporting rules and threshold number of counterfeit currency notes detected in a single transaction that trigger an immediate FIR versus a consolidated monthly report?,,2025-11,1,
+PPB-0211,A6.3,define,What is the proper security practice when remitting physical cash from one bank branch to another?,,2023-11,1,Securely chain the cash box and lock it to a staple or other fixed object in the van
+PPB-0212,A6.3,case,What is the required bank reporting procedure when two counterfeit currency notes are detected in a single cash collection transaction?,2 counterfeit notes,2024-05,1,Nodal Bank Officer sends a consolidated monthly statement with the counterfeit notes to the police
+PPB-0213,A6.3,define,What is the standard accounting and operational procedure for handling cash shortages and cash excesses at a bank branch?,,2025-11,1,Claimed: Shortages debited/recovered via Suspense Account and excesses credited to Sundry Deposit Account
+PPB-0214,A6.3,define,What is the standard accounting procedure for handling cash shortages and cash excesses detected in a bank branch's cash balance?,,unknown,1,
+PPB-0215,A6.3,topic,Topic only: Bulk Note Acceptor (BNA) / Bank Note Acceptor,,2025-11,3,
+PPB-0216,A6.3,topic,Topic only: counterfeit currency notes,,2022-11 | 2023-05 | 2023-11,5,
+PPB-0217,A6.3,topic,Topic only: currency chest,,2026-11,1,
+PPB-0218,A6.3,topic,Topic only: currency notes and cash handling,,2024-05,3,
+PPB-0219,A6.3,topic,Topic only: features of a Bulk Note Acceptor (BNA),,2025-11,1,
+PPB-0220,A7.1,compare,How does a mandate differ from a Power of Attorney (POA) in bank account operations?,,2025-05,1,
+PPB-0221,A7.1,compare,What are the key differences between a Power of Attorney (PoA) and a Mandate?,,2022-05,1,
+PPB-0222,A7.1,topic,Topic only: bank mandate / mandate letter,,2025-11 | 2026-05,2,
+PPB-0223,A7.1,topic,Topic only: Mandate in bank account operations.,,2022-05 | 2023-11 | 2026-05,5,
+PPB-0224,A7.2,topic,Topic only: Power of Attorney (POA),,2025-11,3,
+PPB-0225,A7.2,topic,Topic only: Power of Attorney (POA).,,2022-05 | 2023-11,4,
+PPB-0226,A7.3,case,"In which scenario does a bank properly exercise its right of general lien against a customer's clean overdraft: stolen goods delivered to the bank, valuable documents deposited for a specific purpose, a fixed deposit held with the bank, or articles left negligently on bank premises?",,2023-11,1,Only the fixed deposit held with the bank (statement III)
+PPB-0227,A7.3,define,"What is a banker's lien, and what right does it confer on a bank over a debtor's goods and securities?",,2024-05,2,Bank's right to retain possession of a debtor's goods and securities until the debt due is repaid
+PPB-0228,A7.3,topic,Topic only: banker's lien,,2025-11 | 2026-05,2,
+PPB-0229,A7.3,topic,Topic only: Banker's lien and definition of lien,,2024-05 | 2024-11 | 2026-05,4,
+PPB-0230,A7.3,topic,Topic only: negative lien,,2024-05 | 2025-11 | 2026-05,3,
+PPB-0231,A7.3,topic,Topic only: Negative lien,,2024-05 | 2026-05,4,
+PPB-0232,A7.4,order,"When both a court garnishee order and a bank's right of set-off apply to a debtor's account, which right takes priority?",,2024-05,1,Set-off
+PPB-0233,A7.4,topic,Topic only: right of set-off,,2025-11,2,
+PPB-0234,A7.5,order,"When a debtor owes multiple debts to a creditor and neither party specifies how a payment should be appropriated, how is the payment applied?",,2023-11,1,"In order of time, whether or not barred by the law of limitation"
+PPB-0235,A7.5,topic,Topic only: Clayton's Rule,,2022-11,2,
+PPB-0236,A7.5,topic,Topic only: right of appropriation,,2025-11,1,
+PPB-0237,A7.5,topic,Topic only: Right of Appropriation,,2024-05 | 2024-11,3,
+PPB-0238,A8.1,who,Which Government of India ministry administers the Foreign Exchange Management Act (FEMA)?,,2022-11,2,
+PPB-0239,A8.1,topic,Topic only: foreign exchange (Forex),,2025-11,1,
+PPB-0240,A8.1,topic,Topic only: Foreign Exchange Management Act (FEMA),,2024-05 | 2024-11 | 2026-05,12,
+PPB-0241,A8.2,define,What types of currencies and instruments are covered under the definition of currency in the Foreign Exchange Management Act (FEMA)?,,2026-11,1,
+PPB-0242,A8.2,define,Which transactions qualify as capital account transactions under FEMA (such as foreign securities investment and transfer of immovable property outside India) as opposed to current account transactions like foreign travel?,,2023-11,1,Investment in foreign securities and transfer of immovable property outside India (source option numbering garbled as I and III)
+PPB-0243,A8.2,topic,Topic only: foreign exchange (FOREX),,2023-11,3,
+PPB-0244,A8.3,who,To which authority is a Currency Declaration Form (CDF) submitted when bringing foreign exchange into India?,,2023-11,1,Customs Authorities
+PPB-0245,A8.3,topic,Topic only: Currency Declaration Form (CDF),,2023-05 | 2023-11,3,
+PPB-0246,A8.5,figure,What is the maximum amount a resident individual can remit in a financial year (April to March) under the Liberalised Remittance Scheme (LRS)?,,2023-11,1,"USD 250,000"
+PPB-0247,A8.5,figure,What is the maximum annual outward foreign currency remittance limit per resident individual under the Liberalised Remittance Scheme (LRS)?,"USD 2,50,000 per financial year",2024-11,1,"USD 2,50,000 per person"
+PPB-0248,A8.5,who,"Which entities are eligible to remit funds under the Liberalised Remittance Scheme (LRS) among a minor resident individual, a partnership firm, an adult resident individual, and a private limited company?",,2023-11,1,Minor resident individual and adult resident individual (I and III)
+PPB-0249,A8.5,incorrect-statement,"Which foreign exchange transactions are not permitted to be conducted by an Authorised Dealer Category I bank (such as call back services of telephones, dividend remittance subject to dividend balancing, and interest on Non-Resident Special Rupee Scheme funds)?",,2023-11,1,"II, IV, and V (call back services, dividend balancing remittance, interest on Non-Resident Special Rupee Scheme)"
+PPB-0250,A8.5,who,"Which ministry's prior approval is required under Schedule II of the FEM (Current Account Transactions) Rules, 2000 for outward remittance towards cultural tours?",,2024-05,1,Ministry of Education / HRD
+PPB-0251,A8.5,topic,Topic only: Foreign exchange remittance for cultural programmes abroad,,2024-05 | 2024-11,3,
+PPB-0252,A8.5,topic,Topic only: Forex remittance,,2025-05,1,
+PPB-0253,A8.5,topic,Topic only: Liberalised Remittance Scheme (LRS),,2025-05 | 2025-11,4,
+PPB-0254,A8.6,figure,How many cash remittances per year are permitted for walk-in customers or non-customers under the Indo-Nepal Remittance Scheme?,,2023-11,1,12
+PPB-0255,A8.6,topic,Topic only: Indo-Nepal Remittance Scheme / Facility,,2026-11,4,
+PPB-0256,A9.1,incorrect-statement,"Evaluate statements on Non-Resident External (NRE) accounts covering joint ownership rules, resident PoA transfer powers, and banks authorised by RBI to open NRE accounts.",,2025-11,1,Only statement III (NRE accounts may be opened with ADs and RBI-authorised banks including eligible cooperative banks)
+PPB-0257,A9.1,compare,"How do NRE and NRO accounts differ in terms of repatriability of funds, taxability, and permitted use?",,2023-05,1,"Funds in NRE accounts are freely repatriable, while funds in NRO accounts have restricted repatriability"
+PPB-0258,A9.1,who,Is a Person of Indian Origin (PIO) eligible to avail a loan from an Indian bank?,,2024-05,1,
+PPB-0259,A9.1,case,Topic only: NRO account case study,,2024-11,2,
+PPB-0260,A9.1,who,Under what relationship condition can a resident Indian hold a joint account with a Non-Resident Indian (NRI)?,,2025-11,1,Only if the NRI is a close relative of the resident account holder(s)
+PPB-0261,A9.1,case,"When an NRI avails a rupee loan against an NRE term deposit (e.g., Rs 5 lakh), which account can the loan proceeds be credited to and what conditions apply?",Rs 5 lakh,2024-05,6,
+PPB-0262,A9.1,time,When and how is an NRE account redesignated as a resident rupee account upon the account holder's return to India?,,2024-11,1,
+PPB-0263,A9.1,define,Which Officially Valid Documents (OVDs) are required to open a Non-Resident External (NRE) account?,,2025-05,1,
+PPB-0264,A9.1,define,Which RBI regulation governs interest rates on NRE savings and term deposits (such as quarterly or shorter interest credit and parity with domestic deposit rates)?,,2023-05 | 2023-11,4,Interest on savings deposits shall be credited at quarterly or shorter intervals
+PPB-0265,A9.1,topic,Topic only: conditions for granting loans to NRIs,,2023-05,3,
+PPB-0266,A9.1,topic,Topic only: FCNR / FCNR(B) account,,2023-11 | 2024-05 | 2025-05 | 2025-11 | 2026-05,11,
+PPB-0267,A9.1,topic,Topic only: interest rates on NRE fixed deposits,,2023-05 | 2023-11,3,
+PPB-0268,A9.1,topic,Topic only: Non-Resident External (NRE) account,,2024-11 | 2025-11 | 2026-11,5,
+PPB-0269,A9.1,topic,Topic only: Non-Resident Ordinary (NRO) account,,2024-11 | 2026-05,4,
+PPB-0270,A9.1,topic,Topic only: NRE and NRO accounts,,2022-11 | 2023-05 | 2023-11 | 2025-05 | 2025-11,11,
+PPB-0271,A9.1,topic,Topic only: Person of Indian Origin (PIO) in banking,,2024-05 | 2026-05,4,
+PPB-0272,A9.2,figure,"When a foreign student opens an NRO account in India using a passport, visa, and college admission letter pending local address proof, what is the maximum remittance allowed during the first 30 days?",30 days,2025-11,1,"USD 1,000"
+PPB-0273,A9.3,time,What is the maximum tenure or validity period permitted for a Special Non-Resident Rupee (SNRR) account?,7 years,2026-05,2,7 years CHANGED?
+PPB-0274,A9.3,topic,Topic only: Special Non-Resident Rupee (SNRR) account,,2023-05 | 2023-11,6,
+PPB-0275,A9.4,figure,What is the maximum amount an NRI or PIO may remit abroad per financial year out of balances held in an NRO account?,,2023-11 | 2026-11,2,USD 1 million per financial year
+PPB-0276,A9.8,incorrect-statement,Which sectors or activities are prohibited for investment by Non-Resident Indians (NRIs)?,,2023-05,3,
+PPB-0277,A10.1,case,"Is an employee of a ship-manning agency in India eligible to maintain a foreign currency account in India, and under what condition?",,2025-11,1,"Yes, only if the ship-manning agency operates internationally"
+PPB-0278,A10.1,topic,Topic only: Diamond Dollar Account (DDA),,2024-11,3,
+PPB-0279,A10.1,topic,Topic only: Exchange Earners' Foreign Currency (EEFC) account,,2024-11 | 2026-05,3,
+PPB-0280,A10.1,topic,Topic only: Exchange Earners' Foreign Currency (EEFC) account and Schedule I,,2026-05,1,
+PPB-0281,A10.1,topic,Topic only: foreign currency accounts for residents,,2024-11 | 2025-11 | 2026-11,4,
+PPB-0282,A10.1,topic,Topic only: foreign exchange (Forex) accounts,,2023-05,3,
+PPB-0283,A10.1,topic,Topic only: Resident Foreign Currency (Domestic) [RFC(D)] account,,2023-05 | 2023-11,3,
+PPB-0284,A10.1,topic,Topic only: Resident Foreign Currency (RFC) account,,2024-11,2,
+PPB-0285,A10.2,case,Case study on Exchange Earners' Foreign Currency (EEFC) / exporter earner account.,,2023-05 | 2023-11,3,
+PPB-0286,A10.2,incorrect-statement,"Identify the correct features of an Exchange Earners' Foreign Currency (EEFC) account (non-interest-bearing status, non-recreditability of rupee withdrawals, ECGC rupee claims, and credit facilities).",,2023-11,1,Statements I and II (rupee withdrawals cannot be re-credited; non-interest-bearing)
+PPB-0287,A10.2,topic,Topic only: Diamond Dollar Account (DDA),,2024-11,2,
+PPB-0288,A10.2,topic,Topic only: Exchange Earners' Foreign Currency (EEFC) Account,,2023-05 | 2023-11,3,
+PPB-0289,A10.2,topic,Topic only: Exchange Earners' Foreign Currency (EEFC) current account.,,2024-05 | 2024-11,2,
+PPB-0290,A10.3,define,For what permitted purpose may a resident Indian open a foreign currency account with a bank outside India?,,2023-11,1,Making remittances
+PPB-0291,A10.6,case,"Can the editor of a registered newspaper accept foreign sponsorship for an investigative journalism project under FCRA, 2010?",,2025-11,1,"No; FCRA prohibits owners, editors, and correspondents of registered newspapers from accepting foreign contributions"
+PPB-0292,A10.6,who,To which authority must a person receiving foreign contribution submit a bank-certified statement of foreign contribution received along with the required intimation?,,2023-11,1,Central Government
+PPB-0293,A10.6,topic,"Topic only: Foreign Contribution (Regulation) Act (FCRA), 2010",,2026-05,1,
+PPB-0294,A10.6,topic,"Topic only: Foreign Contribution (Regulation) Act (FCRA), 2010.",,2023-11,3,
+PPB-0295,A11.1,topic,Topic only: Cash Management Services (CMS),,2022-05 | 2025-11 | 2026-11,8,
+PPB-0296,A12.1,define,"How is a cheque defined under Section 6 of the Negotiable Instruments Act, 1881?",Section 6,2022-11 | 2025-05 | 2026-05,6,
+PPB-0297,A12.1,case,How should a bank respond under the Negotiable Instruments Act when a defaulting promissory-note borrower claims the note is void for lack of consideration?,,2023-05,1,Request the borrower to provide evidence regarding lack of consideration
+PPB-0298,A12.1,define,"Which instrument among a fixed deposit receipt, cheque, bank guarantee, and savings certificate is a negotiable instrument under the Negotiable Instruments Act, 1881?",,unknown,1,
+PPB-0299,A12.1,who,Who is considered a holder in due course of a negotiable instrument?,,2023-11,1,A person who acquires the bill/instrument for consideration
+PPB-0300,A12.1,topic,Topic only: Bill of Exchange,,2022-05 | 2022-11 | 2023-11 | 2026-05,8,
+PPB-0301,A12.1,topic,Topic only: Bill of Exchange case study,,2026-05,1,
+PPB-0302,A12.1,topic,Topic only: Holder in due course,,2025-05 | 2026-11,2,
+PPB-0303,A12.1,topic,Topic only: Holder recognition under the Negotiable Instruments Act,,2026-11,1,
+PPB-0304,A12.1,topic,Topic only: Interest on a Bill of Exchange,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0305,A12.1,topic,Topic only: Negotiable Instruments Act sections,,2025-11,1,
+PPB-0306,A12.1,topic,"Topic only: Negotiable Instruments Act, 1881",,2022-05 | 2022-11 | 2023-05 | 2023-11,7,
+PPB-0307,A12.1,topic,Topic only: Parties not part of a Bill of Exchange,,2023-05 | 2023-11,3,
+PPB-0308,A12.1,topic,Topic only: promissory note,,2022-11,2,
+PPB-0309,A12.1,topic,Topic only: Section 18 of the Negotiable Instruments Act (amount stated differently in words and figures),Section 18,2022-05 | 2025-11,3,
+PPB-0310,A12.2,topic,Topic only: Cheque payment concepts and case studies,,2025-05,3,
+PPB-0311,A12.2,topic,Topic only: Cheques and cheque rules,,2022-11 | 2025-11,5,
+PPB-0312,A12.2,topic,Topic only: drawee bank,,2022-05,1,
+PPB-0313,A12.2,topic,Topic only: Order cheque and bearer cheque,,2025-05,1,
+PPB-0314,A12.3,topic,Topic only: Section 10 of the Negotiable Instruments Act (Payment in Due Course),Section 10,2025-05,1,
+PPB-0315,A12.4,define,"Under Section 31 of the Negotiable Instruments Act, what conditions must be met for a drawee bank to be legally obliged to honour a customer's cheque?",Section 31,2023-11 | 2025-11,2,"Drawer has sufficient funds properly applicable to payment of the cheque, and the cheque is properly drawn and signed"
+PPB-0316,A12.4,topic,Topic only: Section 31 of the Negotiable Instruments Act (liability of paying banker),Section 31,2023-11 | 2024-05 | 2024-11 | 2026-05,8,
+PPB-0317,A12.6,topic,Topic only: Restrictive endorsement (e.g. 'Pay Harish only'),,2022-05,2,
+PPB-0318,A12.7,define,What type of crossing is created when the name of a specific banker is written across the face of a cheque?,,2024-05,1,Special crossing
+PPB-0319,A12.7,topic,Topic only: Crossing of cheques,,2022-05,2,
+PPB-0320,A12.9,time,How many days are allowed to the drawer to make payment after receiving a legal notice for cheque dishonour under Section 138 of the Negotiable Instruments Act?,,2025-05,1,
+PPB-0321,A12.9,topic,Topic only: Dishonour of cheques and Section 138 of the Negotiable Instruments Act,Section 138,2025-05 | 2026-11,8,
+PPB-0322,A12.10,who,Which party holds or retains the physical cheque during clearing?,,2024-11,2,
+PPB-0323,A13.1,topic,Topic only: Paying banker,,2026-05,1,
+PPB-0324,A13.1,topic,"Topic only: Section 85 of the Negotiable Instruments Act, 1881",Section 85,2025-11,2,
+PPB-0325,A13.3,define,What condition must a paying bank satisfy to claim statutory protection under Section 85 of the Negotiable Instruments Act?,Section 85,2025-11,1,"Payment must be made to the holder, his servant, or agent in due course"
+PPB-0326,A13.4,case,What action should a bank's clearing department take under the Negotiable Instruments Act when a cheque shows an altered payee name and amount even though the signature appears genuine?,,2023-05,1,Notify the account holder and seek clarification regarding the altered cheque
+PPB-0327,A13.4,define,What protection does Section 89 of the Negotiable Instruments Act give a paying banker for a materially altered cheque?,Section 89,2025-11,1,Protection if payment is made according to the apparent tenor at the time of payment and otherwise in due course
+PPB-0328,A14.1,case,"A customer deposits a generally crossed cheque with her bank for collection; the bank collects payment in good faith and without negligence, though the cheque later turns out to be fraudulent. Is the bank protected under Section 131 of the Negotiable Instruments Act?",Section 131,2025-11,1,"Yes, because the bank acted in good faith and received payment for a customer"
+PPB-0329,A14.1,who,"In a recalled question citing Section 131 of the Negotiable Instruments Act, 1881 regarding a banker's certificate on a promissory note, which entity was claimed to be authorized?",Section 131,2023-05,1,The court of law
+PPB-0330,A14.1,who,"Which bank is granted statutory protection under Section 131 of the Negotiable Instruments Act, 1881?",Section 131,2023-11,1,Collecting bank
+PPB-0331,A14.1,define,Which statutory provision grants protection to a collecting banker?,,2023-11,1,Section 131 of the Negotiable Instruments Act
+PPB-0332,A14.1,topic,Topic only: Collecting banker,,2026-05,1,
+PPB-0333,A14.1,topic,Topic only: Section 131 of the Negotiable Instruments Act (statutory protection to collecting banker),Section 131,2022-11 | 2023-05 | 2023-11 | 2025-11 | 2026-05 | 2026-11,12,
+PPB-0334,A14.1,topic,Topic only: Sections governing paying and collecting bankers,,2026-05,1,
+PPB-0335,A15.1,topic,Topic only: Remittance schemes,,2026-11,1,
+PPB-0336,A15.2,define,Is a Demand Draft a negotiable instrument?,,2023-11,3,
+PPB-0337,A15.2,time,What is RBI's directive regarding issuance of a duplicate demand draft within a fortnight and the interest payable to the customer for delays?,Within a fortnight (14 days),2023-05 | 2023-11,3,
+PPB-0338,A15.2,case,What step should a branch manager take when a customer loses a high-value Demand Draft and requests a duplicate?,,2023-05,1,Request the customer to file an FIR with the police and provide a copy to the bank
+PPB-0339,A15.2,time,Within how many days must a bank issue a duplicate Demand Draft after receiving the customer's request and completion of formalities under RBI guidelines?,,2023-05 | 2023-11,3,Within a fortnight / 14 days | Within 30 calendar days CONFLICT
+PPB-0340,A15.2,time,"Within what time limit must a bank issue a duplicate Demand Draft, and what interest compensation is payable for delay beyond that period?",Fortnight (14 days),2022-11 | 2023-05,3,Within a fortnight; FD interest rate of corresponding maturity for delay
+PPB-0341,A15.2,topic,Topic only: Banker's cheque,,2024-05 | 2024-11 | 2025-05,4,
+PPB-0342,A15.2,topic,Topic only: Banker-customer relationship for a Demand Draft,,2024-05 | 2024-11 | 2025-11,6,
+PPB-0343,A15.2,topic,Topic only: Demand Draft,2 marks,2024-05 | 2025-11,11,
+PPB-0344,A15.2,topic,Topic only: Demand Draft case study,,2026-05,2,
+PPB-0345,A15.2,topic,Topic only: Duplicate Demand Draft,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0346,A15.2,topic,Topic only: Issuance of a duplicate Demand Draft against an indemnity bond,14 days,2026-05,1,
+PPB-0347,A15.3,case,"Can a bank customer use a mail transfer service for an international remittance, or is it restricted to domestic transfers?",,2025-11,1,"Usable for both domestic and international remittances (claimed); note: traditionally MT was mainly inland, verify"
+PPB-0348,A15.5,topic,Topic only: Inter-bank money market transfer of funds,,2022-05,2,
+PPB-0349,A15.5,topic,Topic only: National Electronic Funds Transfer (NEFT),,2023-05 | 2023-11,3,
+PPB-0350,A15.5,topic,Topic only: NEFT (National Electronic Funds Transfer),,2026-11,1,
+PPB-0351,A15.5,topic,Topic only: NEFT and RTGS,,2026-05,1,
+PPB-0352,A15.5,topic,Topic only: NEFT and RTGS codes,,2026-05,1,
+PPB-0353,A15.5,topic,Topic only: NEFT as a one-way funds transfer system,,2026-11,2,
+PPB-0354,A15.5,topic,Topic only: NEFT Unique Transaction Reference (UTR) number,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0355,A15.5,topic,Topic only: NEFT/RTGS transaction code,,2026-05,1,
+PPB-0356,A15.5,topic,Topic only: UTR (Unique Transaction Reference) number,,2024-11,1,
+PPB-0357,A15.5,topic,Topic only: UTR (Unique Transaction Reference) number,,2023-05 | 2024-05 | 2024-11,5,
+PPB-0358,A15.6,figure,How many characters are in an RTGS Unique Transaction Reference (UTR) number?,22,2024-11,2,22
+PPB-0359,A15.6,define,Which international messaging standard is used by the RTGS system?,,2024-05,1,ISO-20022
+PPB-0360,A15.6,define,"Which ISO messaging standard is used by RTGS (ISO 20022, not ISO 27001)?",ISO 27001 (distractor),2024-05,6,
+PPB-0361,A15.6,define,Which statement about Real-Time Gross Settlement (RTGS) is true regarding how transactions are settled and what RTGS is used for?,,2023-05,1,"RTGS is primarily used for large-value, time-sensitive transactions"
+PPB-0362,A15.6,define,"Which statements are correct regarding RTGS (minimum amount Rs. 2 lakh, continuous processing, credit within 30 minutes, and credit based solely on beneficiary account number)?",Minimum Rs. 2 lakh (Rs. 1 lakh is false); credit within 30 minutes,2023-11,1,"Statements II, III, and IV (continuous processing, 30-minute credit, account-number-only credit; OCR wrote I, III, IV)"
+PPB-0363,A15.6,define,"Which statements regarding Next Generation RTGS (NG-RTGS) are correct (continuous real-time gross settlement without netting, settlement in RBI's books, 24x7 availability, and ISO 20022 messaging)?",ISO 20022 messaging standard,2025-11,1,Statements 1 and 4 only (continuous real-time gross settlement and ISO 20022)
+PPB-0364,A15.6,topic,Topic only: Real Time Gross Settlement (RTGS) and its features,,2023-05 | 2023-11,6,
+PPB-0365,A15.6,topic,Topic only: Real-Time Gross Settlement (RTGS),,2025-11 | 2026-11,4,
+PPB-0366,A15.6,topic,Topic only: RTGS Unique Transaction Reference (UTR) number,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0367,A15.6,topic,Topic only: UPI and RTGS transaction timings,,2026-11,1,
+PPB-0368,A15.6,topic,Topic only: UPI settlement cycle in RTGS,,2026-11,3,
+PPB-0369,A15.7,define,Under which structured banking model was the Direct Benefit Transfer (DBT) programme initially implemented to deliver subsidies directly to beneficiaries?,,2025-11,1,One District One Bank Model
+PPB-0370,A15.7,define,Which operational model does the Electronic Benefit Transfer (EBT) scheme follow?,,2025-11,1,One district - many banks - one leader bank model
+PPB-0371,A15.8,who,From which RBI department must banks obtain approval before offering mobile banking services?,,2024-05,1,Department of Payment and Settlement Systems (DPSS)
+PPB-0372,A15.8,figure,How many digits are in a Mobile Money Identifier (MMID)?,,2022-05 | 2024-05,5,7 digits
+PPB-0373,A15.8,define,What is a Mobile Money Identifier (MMID) in mobile banking?,7-digit unique number,2023-11,1,A seven-digit unique number that permits interbank transfers via mobile banking
+PPB-0374,A15.8,figure,What is the USSD short code used for mobile banking in India?,*99#,2026-05,1,
+PPB-0375,A15.8,incorrect-statement,"Which payment service among NACH, UPI, NEFT, and IMPS is not typically performed through retail mobile banking apps?",,2024-05,1,NACH
+PPB-0376,A15.8,define,"Which statements are correct regarding MMID (required for IMPS, stands for Mobile Money Identifier, and 7-digit rather than 5-digit code)?",5-digit (false) vs 7-digit,2023-11,1,Statements 1 and 2 only
+PPB-0377,A15.8,topic,Topic only: Mobile Money Identifier (MMID),,2022-05 | 2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05,11,
+PPB-0378,A15.9,figure,What is the maximum amount that can be loaded into Small Prepaid Payment Instruments (Small PPIs) in a month?,,2023-11,1,"Rs. 10,000"
+PPB-0379,A15.9,figure,What is the maximum balance/loading limit allowed for Small Prepaid Payment Instruments (Small PPIs)?,,2024-05,3,
+PPB-0380,A15.9,topic,Topic only: Small Prepaid Payment Instruments (Small PPIs),,2023-05 | 2023-11,3,
+PPB-0381,A15.10,case,Case study on bank safe deposit locker rules and lessor-lessee obligations.,,2023-11 | 2024-11 | 2025-05 | 2026-05,7,
+PPB-0382,A15.10,incorrect-statement,"Evaluate statements on a bank's lessor-lessee locker liability across natural calamities, burglary due to bank negligence, and employee fraud (100x annual rent).",100x annual rent,2025-11,1,Statements 2 and 3 only (liable for burglary from negligence and 100x rent for employee fraud; not liable for natural calamities)
+PPB-0383,A15.10,define,What is a bank's liability if the contents of a safe deposit locker are damaged or lost due to a natural calamity or Act of God?,,2023-11 | 2026-05,2,Bank is not liable for losses arising from natural calamities or Acts of God
+PPB-0384,A15.10,figure,"What is the ceiling on a bank's liability when locker contents are lost due to theft, burglary, robbery, or employee fraud attributable to bank negligence?",,2023-11,2,100 times the prevailing annual rent of the locker
+PPB-0385,A15.10,who,"Which category of customer among a minor, trust, partnership firm, and joint individuals is not eligible to hire a bank safe-deposit locker?",,2024-05,1,Minor
+PPB-0386,A15.10,time,Within how many days of receiving a claim must a bank settle deceased locker-hirer claims and release the locker contents?,,2023-11,1,15 days
+PPB-0387,A15.10,topic,Topic only: Digital Locker / DigiLocker.,,2024-11,2,
+PPB-0388,A15.10,topic,Topic only: Non-operation or non-use of a safe deposit locker,,2025-11,1,
+PPB-0389,A15.10,topic,Topic only: Safe deposit locker bank liability and compensation rules,,2025-05,1,
+PPB-0390,A15.10,topic,Topic only: Safe deposit locker case study,,2026-05,1,
+PPB-0391,A15.12,define,Which corporate activity can banks undertake only if registered with SEBI as Category I Merchant Bankers?,,2023-11,1,Issue of debt for corporate customers
+PPB-0392,A15.12,who,Which financial intermediaries help companies raise capital through IPOs and similar public issues?,,2024-05,1,Merchant Bankers
+PPB-0393,A15.12,topic,Topic only: Merchant banking,,2026-11,1,
+PPB-0394,A15.12,topic,Topic only: Merchant Banking.,,2024-05,3,
+PPB-0395,A15.13,figure,What are the guaranteed monthly pension amounts available under the Atal Pension Yojana (APY)?,,2025-11,1,
+PPB-0396,A15.13,figure,What is the maximum deposit limit allowed under the Senior Citizens Savings Scheme (SCSS)?,,2025-05,1,
+PPB-0397,A15.13,figure,What is the minimum entry age to subscribe to the Atal Pension Yojana (APY)?,,2026-05,1,
+PPB-0398,A15.13,topic,Topic only: Atal Pension Yojana (APY),,2025-11,2,
+PPB-0399,A15.13,topic,Topic only: Pradhan Mantri Bima Yojana,,2026-11,2,
+PPB-0400,A15.13,topic,Topic only: Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY),,2026-11,2,
+PPB-0401,A15.13,topic,Topic only: Pradhan Mantri Suraksha Bima Yojana (PMSBY),,2025-11 | 2026-11,3,
+PPB-0402,A15.13,topic,Topic only: Senior Citizens Savings Scheme (SCSS),,2025-05,2,
+PPB-0403,A16.1,define,Which banking services are available to customers under Kiosk Banking?,,2024-05,1,"All of the listed options (balance enquiry, cash deposit, cheque/CTS cheque deposit, opening no-frill accounts)"
+PPB-0404,A16.1,who,"Which entities among NGOs, post offices, and individual petrol pump owners can be appointed as Business Correspondents?",,2023-11,1,NGOs and individuals who own petrol pumps (I and III only)
+PPB-0405,A16.1,incorrect-statement,"Which features correctly describe a Basic Savings Bank Deposit Account (BSBDA) regarding the number of accounts per person, monthly withdrawal count, and monthly deposit cap?",Rs. 1 lakh,2023-11,1,Only statement I (a person can have only one BSBDA in the banking system)
+PPB-0406,A16.1,who,Which RBI committee examined comprehensive financial services for small businesses and low-income households (financial inclusion and digital banking)?,,2024-05,1,Nachiket Mor Committee
+PPB-0407,A16.1,incorrect-statement,Which service is not typically offered through Kiosk Banking?,,2024-05,1,Making loan applications
+PPB-0408,A16.1,define,Which statement about financial inclusion is most accurate regarding its scope and benefits to excluded segments and the formal financial system?,,2025-11,1,Expanding financial services to excluded segments benefits both the excluded and the formal financial system
+PPB-0409,A16.1,topic,Topic only: Basic Savings Bank Deposit Account (BSBDA),,2025-05,1,
+PPB-0410,A16.1,topic,Topic only: BSBDA customer liability,,2024-05 | 2024-11,2,
+PPB-0411,A16.1,topic,Topic only: Business Facilitator (BF) model,,2022-11,2,
+PPB-0412,A16.1,topic,Topic only: Eligibility criteria for Business Correspondents,,2026-11,1,
+PPB-0413,A16.1,topic,Topic only: Financial inclusion,,2026-05,2,
+PPB-0414,A16.1,topic,Topic only: Kiosk Banking,,2024-05,3,
+PPB-0415,A16.4,who,Under which Union Ministry do Rural Self Employment Training Institutes (RSETIs) operate?,,2022-11,2,
+PPB-0416,A17.1,topic,Topic only: Customer service in banks,,2026-05,1,
+PPB-0417,A17.7,incorrect-statement,"Which statements on RBI accessibility guidelines are correct: banks must provide ramps at ATMs and branches for wheelchair users, incapacitated non-pension account holders may operate accounts using a mark or toe impression, and banks are prohibited from offering cheque books to visually impaired persons?",,2025-11,1,Statements I and II only (ramps required; mark/toe impression allowed; visually impaired persons are not prohibited from cheque books)
+PPB-0418,A18.3,case,"If a bank mistakenly debits a customer's account by oversight after receiving a garnishee order, what is the bank's most appropriate corrective course of action?",,2025-11,1,Credit the customer's account with the debited amount and implement stricter controls
+PPB-0419,A18.3,define,What is the court-issued attachment order under Order 21 Rule 46 of the Civil Procedure Code that a judgment creditor obtains to attach a judgment debtor's funds held by a bank?,Rule 46,2023-11,1,Garnishee order
+PPB-0420,A18.3,define,What is the main objective of issuing an Order Nisi in a garnishee order proceeding?,,2024-05,1,To ask the bank to explain why the debtor's funds should not be attached
+PPB-0421,A18.3,who,Which authority is legally empowered to issue a Garnishee Order attaching a bank customer's funds?,,2024-05,1,Court
+PPB-0422,A18.3,topic,Topic only: Attachment Order,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0423,A18.3,topic,Topic only: Garnishee Order,,2024-05 | 2025-05 | 2025-11,11,
+PPB-0424,A18.3,topic,Topic only: Garnishee order case studies,,2025-05 | 2025-11,2,
+PPB-0425,A18.3,topic,Topic only: Garnishee Order — Order Nisi,,2024-05 | 2026-05,4,
+PPB-0426,A19.2,topic,Topic only: grievance redressal committee in banks,,2024-11,2,
+PPB-0427,A19.3,figure,What fee is charged to a customer for filing a complaint under the Banking Ombudsman Scheme?,,2024-05,1,No fee
+PPB-0428,A19.3,figure,What is the maximum compensation amount an RBI Ombudsman can award for consequential loss under the Integrated Ombudsman Scheme?,20 lacs,2025-11,2,20 lacs CHANGED?
+PPB-0429,A19.3,who,Who appoints the Banking Ombudsman?,,2022-11,2,
+PPB-0430,A19.3,topic,Topic only: Banking Ombudsman and RBI Integrated Ombudsman Scheme,,2022-05 | 2022-11 | 2023-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,14,
+PPB-0431,A20.1,topic,"Topic only: Consumer Protection Act, 2019 (COPRA)",,2023-05 | 2023-11 | 2024-05 | 2025-11 | 2026-05 | 2026-11,21,
+PPB-0432,A20.1,topic,"Topic only: Consumer Protection Act, 2019 case study",,2026-11,3,
+PPB-0433,A20.4,incorrect-statement,"Which statements about the Consumer Protection Act, 2019 are true: it widened scope to cover advertising claims and product liability, it protects against unfair trade practices and misleading advertisements, and it applies only to physical goods in traditional markets?",,2025-11,1,"Statements I and II are true, and statement III is false"
+PPB-0434,A20.5,case,"A buyer purchases a cake for person A, gifts it to person B who eats it with person C, and a nail is found inside. Who is eligible to file a complaint as a consumer or beneficiary under the Consumer Protection Act, 2019?",,2026-11,1,
+PPB-0435,A20.8,who,"Which statutory authority regulates and controls misleading advertisements under the Consumer Protection Act, 2019?",,2025-11,1,CCPA (Central Consumer Protection Authority)
+PPB-0436,A20.8,topic,Topic only: Central Consumer Protection Authority (CCPA),,2025-11,1,
+PPB-0437,A20.10,figure,"What is the pecuniary jurisdiction range (value of goods or services paid as consideration) of the State Consumer Disputes Redressal Commission under the Consumer Protection Act, 2019?",,2023-11,1,Rs 50 lakh to Rs 2 crore
+PPB-0438,A20.10,topic,"Topic only: Pecuniary and territorial jurisdiction under the Consumer Protection Act, 2019",,2026-05,1,
+PPB-0439,A20.11,topic,Topic only: Cases disposed of or handled by the District Consumer Disputes Redressal Commission,,2024-05,3,
+PPB-0440,A20.16,define,"Under the Consumer Protection Act, 2019, who is excluded from the definition of a 'product seller'?",,2023-11,1,A person who acts only in a financial capacity with respect to the sale of the product
+PPB-0441,A21.1,topic,"Topic only: Right to Information (RTI) Act, 2005",,2023-05 | 2023-11 | 2026-05 | 2026-11,16,
+PPB-0442,A21.2,define,"How is a 'public authority' defined under the Right to Information Act, 2005?",,2023-11 | 2026-05,2,"Any authority, body, or institution of self-government established or constituted by or under the Constitution, or by any law made by Parliament or a State Legislature"
+PPB-0443,A21.3,incorrect-statement,"Which categories of information among Cabinet papers, commercial confidence information, and information causing breach of privilege of a State Legislature are exempted from disclosure under the RTI Act, 2005?",,2023-11,1,"All three (I, II, and III)"
+PPB-0444,A21.3,topic,"Topic only: Eligibility to file an application under the RTI Act, 2005",,2026-05,1,
+PPB-0445,A21.5,define,"What is the full form of APIO under the Right to Information Act, 2005?",,2026-05,4,
+PPB-0446,A21.5,topic,Topic only: Public Information Officer (PIO) in a bank under the RTI Act,,2026-05,1,
+PPB-0447,A21.5,topic,Topic only: RTI officer posted in a bank and the office or level at which they are designated,,2026-05,1,
+PPB-0448,A21.7,time,"Under the Right to Information (RTI) Act, 2005, what is the maximum time limit for a Public Information Officer (PIO) to respond when the requested information concerns a person's life or liberty (such as urgent hospital treatment details)?",,2025-11,1,48 hours
+PPB-0449,A21.7,topic,Topic only: Timeline for disposing of an RTI request,,2026-11,1,
+PPB-0450,B1.1,define,Which 'C' of credit forms part of the cardinal principles of lending?,,2024-11,1,
+PPB-0451,B1.1,define,Which cardinal principle of lending focuses on ensuring that the funds lent by a bank will be repaid?,,2024-05,1,Safety
+PPB-0452,B1.1,topic,Topic only: cardinal principles of lending,,2025-05,2,
+PPB-0453,B1.1,topic,Topic only: cardinal principles of lending,,2024-05 | 2024-11 | 2025-05,4,
+PPB-0454,B1.1,topic,Topic only: types of banking and lending risk,,2024-05 | 2024-11,3,
+PPB-0455,B1.2,case,"If an LLP is a partner in a partnership firm, must the bank obtain a separate guarantee when lending to the firm?",,2026-11,1,
+PPB-0456,B1.3,compare,"How do term loans differ from working capital facilities in tenure, repayment structure, and renewability?",,2023-11,1,Term loans are medium/long-term with periodic instalments; working capital finance is typically 1-year and renewable
+PPB-0457,B1.3,topic,Topic only: features of term loans versus working capital facilities,,2023-11,3,
+PPB-0458,B1.3,topic,Topic only: loans to commercial banks,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0459,B1.4,case,Case study on an overdraft facility.,,2025-11,1,
+PPB-0460,B1.4,sum,Numerical calculation of a Cash Credit (CC) limit.,,2026-05,1,
+PPB-0461,B1.4,sum,Numerical problem on calculating a Cash Credit (CC) limit.,,2026-05,1,
+PPB-0462,B1.4,topic,Topic only: cash credit (CC) facility,,2022-11 | 2024-11 | 2026-11,5,
+PPB-0463,B1.4,topic,Topic only: Cash Credit (CC) limits,,2023-05 | 2023-11 | 2026-05,4,
+PPB-0464,B1.4,topic,Topic only: cash credit technical quotation,,2022-05,2,
+PPB-0465,B1.4,topic,Topic only: export packing credit,,2022-05,1,
+PPB-0466,B1.4,topic,Topic only: fund-based credit facilities,,2025-05,1,
+PPB-0467,B1.4,topic,Topic only: fund-based credit services,,2025-05,1,
+PPB-0468,B1.4,topic,Topic only: overdraft facility,,2025-11,1,
+PPB-0469,B1.5,topic,Topic only: term loan,2 marks,2025-11,1,
+PPB-0470,B1.7,case,Case study on lease financing.,,2025-05,1,
+PPB-0471,B1.7,define,How are lease payments recorded in the lessee's books of accounts under lease financing?,,2024-05,1,Revenue expenses
+PPB-0472,B1.7,define,What financing arrangement allows a business to use a capital asset without purchasing ownership of it?,,2024-05,1,Leasing
+PPB-0473,B1.7,topic,Topic only: factoring and forfaiting,,2022-05,2,
+PPB-0474,B1.7,topic,Topic only: factoring limit,,2024-05 | 2024-11,3,
+PPB-0475,B1.7,topic,Topic only: lease finance,0.5 marks,2025-11,1,
+PPB-0476,B2.1,topic,Topic only: loan appraisal,,2025-05,1,
+PPB-0477,B2.4,sum,Calculate Net Working Capital from a given company balance sheet listing current assets and current liabilities.,"Cash Rs. 50,000; AR Rs. 80,000; Inventory Rs. 1,20,000; Prepaid Rs. 5,000; AP Rs. 60,000; ST Loans Rs. 40,000; Accrued Exp Rs. 10,000",2023-11,1,"None of the above (Rs. 2,55,000 - Rs. 1,10,000 = Rs. 1,45,000)"
+PPB-0478,B2.4,sum,Calculate the borrower's working capital contribution under the Turnover Method given prior-year turnover and a projected growth rate.,FY 2023-24 turnover Rs. 120 lakh; 15% growth target for FY 2024-25,2024-05,1,Rs. 6.9 lakh
+PPB-0479,B2.4,sum,Calculate the Net Working Capital of a company from its current assets and current liabilities.,"Current assets Rs. 50,000; current liabilities Rs. 30,000",2023-05,1,"Rs. 20,000"
+PPB-0480,B2.4,sum,Calculate the working capital ratio (current ratio) from given current assets and current liabilities.,"Current assets Rs. 1,20,000; current liabilities Rs. 80,000",2023-05,1,1.5
+PPB-0481,B2.4,sum,Calculate the working capital requirement using annual operating expenses and the operating cycle length.,Operating expenses Rs. 50 lakh; operating cycle 75 days; 365-day year,2024-05,1,"Rs. 10.42 lakh (claimed; note 50*75/365 = 10.27 lakh, 50*75/360 = 10.42 lakh)"
+PPB-0482,B2.4,sum,Calculate working capital requirement given gross sales and the operating/working cycle period.,,2024-05,3,
+PPB-0483,B2.4,compare,Compare Method I and Method II of the Tandon Committee for calculating Maximum Permissible Bank Finance (MPBF).,Method I: 25% margin on Working Capital Gap; Method II: 25% margin on Total Current Assets,2026-05,2,
+PPB-0484,B2.4,case,Does a shorter or a longer operating cycle indicate a healthier business in working capital management?,,2025-05,1,
+PPB-0485,B2.4,compare,How does fixed capital differ from working capital for a new manufacturing project?,,2023-05,1,Fixed capital funds long-term productive assets; working capital covers short-term operational expenses
+PPB-0486,B2.4,sum,Numerical calculation of working capital requirement or finance.,,2024-05 | 2026-05,5,
+PPB-0487,B2.4,sum,Numerical calculation using the Turnover Method for working capital.,,2022-05 | 2023-05,5,
+PPB-0488,B2.4,sum,Numerical comparison or calculation involving working capital and fixed capital.,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0489,B2.4,sum,Numerical problem combining agricultural finance and working capital.,,2023-11,3,
+PPB-0490,B2.4,sum,Numerical problem on finished goods holding period in days.,,2025-11,1,
+PPB-0491,B2.4,sum,"Numerical problem on lower, normal, and higher credit flow / working capital levels.",,2023-05 | 2023-11,3,
+PPB-0492,B2.4,sum,Numerical problem on raw material holding/requirement in working capital.,,2025-05 | 2025-11,3,
+PPB-0493,B2.4,sum,Numerical problem on the working capital operating cycle.,,2024-05,1,
+PPB-0494,B2.4,sum,Numerical problem on Total Current Assets (TCA) of Rs. 28 lakh for working capital / MPBF assessment.,Total Current Assets Rs. 28 lakh,2026-11,3,
+PPB-0495,B2.4,sum,Numerical problem on working capital holding period.,,2025-11,1,
+PPB-0496,B2.4,figure,"Under the First Method of Lending (MPBF), what minimum percentage of the working capital gap must the borrower fund from long-term sources?",,2023-11,1,25%
+PPB-0497,B2.4,define,What does the margin of protection provided by Net Working Capital signify to short-term creditors?,,2024-05,1,The firm's liquidity and financial stability to cover short-term obligations
+PPB-0498,B2.4,define,What is the borrower's minimum long-term fund contribution under the Second Method of Lending of the MPBF framework?,,2024-05,1,At least 25% of total current assets from long-term funds
+PPB-0499,B2.4,define,What is the formula for Net Working Capital (NWC)?,,2023-11,1,Current Assets minus Current Liabilities
+PPB-0500,B2.4,who,When and why was the Tandon Committee formed for working capital assessment?,,2024-05,1,
+PPB-0501,B2.4,define,"Which day-to-day operational outlay (such as employee wages) is included in a manufacturing enterprise's working capital requirements, unlike machinery purchase or long-term debt repayment?",,2023-11,1,Payment of wages to employees
+PPB-0502,B2.4,define,"Which statements accurately describe working capital financing (inadequate finance disrupts production, excess finance risks diversion, and working capital is dynamic rather than static)?",,2024-05,1,Inadequate finance causes production issues and excess finance causes diversion (statements 1 and 2)
+PPB-0503,B2.4,figure,Which working capital assessment method is adopted when a borrower's working capital requirement is Rs. 3 crore?,Working capital requirement Rs. 3 crore,2026-05,1,
+PPB-0504,B2.4,define,Which working capital assessment method is specifically used for financing seasonal industries?,,2024-05,3,
+PPB-0505,B2.4,topic,Topic only: bank finance and borrower margin in working capital,,2026-05,1,
+PPB-0506,B2.4,topic,Topic only: Cash Budget Method of working capital assessment,,2023-05 | 2023-11,3,
+PPB-0507,B2.4,topic,Topic only: Maximum Permissible Bank Finance (MPBF),,2025-05 | 2026-05,2,
+PPB-0508,B2.4,topic,Topic only: Net Working Capital (NWC),,2025-05 | 2026-05,3,
+PPB-0509,B2.4,topic,Topic only: Net Working Capital and Working Capital Gap,,2023-05,3,
+PPB-0510,B2.4,topic,Topic only: operating cycles in working capital,,2025-05,1,
+PPB-0511,B2.4,topic,Topic only: raw material and finished goods holding period,,2025-11,1,
+PPB-0512,B2.4,topic,Topic only: raw material in working capital assessment,,2026-05,1,
+PPB-0513,B2.4,topic,Topic only: raw material in working capital assessment,,2026-05,1,
+PPB-0514,B2.4,topic,Topic only: Tandon Committee norms on working capital,,2023-05 | 2023-11 | 2024-05 | 2026-05,12,
+PPB-0515,B2.4,topic,Topic only: Tandon Committee Second Method of lending,,2025-05,1,
+PPB-0516,B2.4,topic,Topic only: Tandon Committee Second Method of lending,,2025-05,1,
+PPB-0517,B2.4,topic,Topic only: Turnover Method (Nayak Committee) for working capital assessment,,2025-05 | 2025-11 | 2026-05,9,
+PPB-0518,B2.4,topic,Topic only: usance period in working capital,,2026-11,3,
+PPB-0519,B2.4,topic,Topic only: working capital and working capital finance,,2022-11 | 2023-05 | 2024-05 | 2025-05 | 2025-11 | 2026-05,20,
+PPB-0520,B2.4,topic,Topic only: working capital formula,,2023-05 | 2023-11,3,
+PPB-0521,B2.4,topic,Topic only: working capital operating cycle,,2025-05,1,
+PPB-0522,B2.4,topic,Topic only: working capital requirement and limit calculation,,2025-05 | 2026-05,4,
+PPB-0523,B2.5,sum,Calculate total fixed capital investment from expenditure on machinery and a factory building.,"Machinery Rs. 5,00,000; factory building Rs. 3,00,000",2023-05,1,"Rs. 8,00,000"
+PPB-0524,B2.5,sum,What is the formula for Debt Service Coverage Ratio (DSCR) and how is it calculated?,,2026-05,2,
+PPB-0525,B2.5,topic,Topic only: Debt Service Coverage Ratio (DSCR),,2024-11 | 2025-11 | 2026-05,4,
+PPB-0526,B3.1,sum,Calculate the total annual simple interest on a bank loan given the principal and annual interest rate.,"Principal Rs. 1,00,000; rate 8% p.a.; period 1 year",2023-05,1,"Rs. 12,000 (claimed — site error; 8% of Rs. 1,00,000 is Rs. 8,000)"
+PPB-0527,B3.1,define,"Under which benchmark category is MCLR classified for floating-rate rupee loans sanctioned or renewed from April 1, 2016?","Effective date: April 1, 2016",2024-05,2,Internal benchmark
+PPB-0528,B3.1,define,What is the 'Spread' in the context of bank loan pricing?,,2025-11,2,The margin added by banks over the Benchmark Lending Rate to arrive at the final lending rate
+PPB-0529,B3.1,topic,Topic only: benchmark lending rate,,2025-11,1,
+PPB-0530,B3.1,topic,Topic only: benchmark lending rates of banks,,2023-05,3,
+PPB-0531,B3.1,topic,Topic only: housing loan interest rate,,2022-05 | 2022-11,3,
+PPB-0532,B3.1,topic,Topic only: Marginal Cost of Funds based Lending Rate (MCLR),,2024-05 | 2025-05,4,
+PPB-0533,B3.2,topic,Topic only: bank credit exposure norms,,2026-05 | 2026-11,3,
+PPB-0534,B3.4,sum,Calculate Drawing Power (DP) for a given stock value.,Stock Rs. 100 lakh,2026-05,1,
+PPB-0535,B3.4,sum,Calculate the Drawing Power (DP) limit given the Cash Credit limit and stock value.,CC limit Rs. 50 lakh; stock Rs. 100 lakh,2026-05,1,
+PPB-0536,B3.4,sum,Numerical problem on calculating Drawing Power (DP).,,2026-05,2,
+PPB-0537,B3.4,sum,Numerical problem on Cash Credit and margin calculation.,,2026-05,1,
+PPB-0538,B3.4,sum,Numerical problems based on general banking and loan concepts.,,2026-05,1,
+PPB-0539,B3.4,topic,Topic only: Drawing Power (DP),,2026-05,3,
+PPB-0540,B3.5,topic,Topic only: post-sanction and pre-disbursement requirements for loans,,2023-11,3,
+PPB-0541,B3.10,figure,Above what loan amount threshold is collateral security mandatory for an education loan?,,2026-05,1,
+PPB-0542,B3.10,define,For what geographical scope of studies is a Person of Indian Origin (PIO) eligible for an education loan in India?,,2024-05,1,Education in India only
+PPB-0543,B3.10,figure,What are the margin requirements for education loans?,,2026-11,2,
+PPB-0544,B3.10,topic,Topic only: education loan,,2024-05 | 2026-11,5,
+PPB-0545,B3.10,topic,Topic only: IBA Model Education Loan Scheme and hostel expenses,,2024-05,3,
+PPB-0546,B3.12,define,"Which requirements are mandated under RBI's Fair Practices Code for Lenders regarding loan application forms, acknowledgements, and all-in cost disclosure?",,2024-05,1,"Comprehensive loan application forms, acknowledgement of receipt, and all-in cost disclosure (all three)"
+PPB-0547,B4.1,topic,Topic only: collateral security,,2026-11,1,
+PPB-0548,B4.3,topic,Topic only: primary security versus collateral security,,2024-11,2,
+PPB-0549,B4.4,define,What is the most important advantage of accepting land and buildings as loan security?,,2023-11,1,Its value generally increases with time
+PPB-0550,B4.4,define,What type of security charge is created in a home loan?,,2026-05,1,
+PPB-0551,B4.4,topic,Topic only: real estate as loan security or lending sector,,2023-05,3,
+PPB-0552,B4.5,topic,Topic only: finished goods as collateral security,,2025-11,1,
+PPB-0553,B4.6,define,Against which grade of foodgrains are banks permitted to grant advances against Warehouse Receipts?,,2025-11,1,Grade I
+PPB-0554,B4.6,define,What operational check must a bank branch perform before granting an advance against Warehouse Receipts?,,2025-11,1,Inspect the stocks stored in the warehouse
+PPB-0555,B4.6,define,What primary role does a banker assume when a Goods Railway Receipt (GRR) is endorsed in favour of the bank?,,2023-05,2,Agent of the consignee
+PPB-0556,B4.6,incorrect-statement,"Which rules govern bank advances against Warehouse Receipts regarding approved warehouses, borrower-named receipts versus endorsed receipts, eligible foodgrain grades, negotiability, and RBI Selective Credit Control directives?",,2023-11 | 2025-11,3,"Only approved/govt warehouses, negotiable WRs in borrower's own name (avoid endorsed WRs), Grade I foodgrains only, follow RBI Selective Credit Control"
+PPB-0557,B4.6,define,Which type of Warehouse Receipt (negotiable or non-negotiable) is acceptable to banks for granting advances?,,2025-11,1,Only Negotiable Warehouse Receipt
+PPB-0558,B4.6,topic,Topic only: advances against warehouse receipts,,2025-11,3,
+PPB-0559,B4.6,topic,Topic only: advances against warehouse receipts,,2023-05 | 2023-11,3,
+PPB-0560,B4.6,topic,Topic only: documents of title to goods,,2022-11,2,
+PPB-0561,B4.6,topic,Topic only: warehouse committee,,2024-05,3,
+PPB-0562,B4.7,define,What are the key disadvantages to a bank of granting advances against life insurance policies?,,2024-05,1,Risk of policy lapse on unpaid premium and presence of special restrictive clauses (statements 1 and 3)
+PPB-0563,B4.7,define,"What key precautions must a bank verify when granting advances against a life insurance policy (in-force status, regular premium payment, absence of onerous clauses, and unsuitability of children's endowment policies)?",,2023-11,1,All four conditions apply
+PPB-0564,B4.7,topic,Topic only: advances against life insurance policies,,2026-05 | 2026-11,5,
+PPB-0565,B4.7,topic,Topic only: aspects to consider in advances against life insurance (LIC) policies,,2023-05 | 2023-11,3,
+PPB-0566,B4.7,topic,Topic only: loan against life insurance policy or term deposit,,2025-11,1,
+PPB-0567,B4.8,figure,What is the maximum RBI limit for a bank loan against shares held in dematerialised (Demat) form to an individual?,,2023-11,1,Rs. 20 lakh
+PPB-0568,B4.8,topic,Topic only: advances against dematerialised (Demat) shares,,2025-05,1,
+PPB-0569,B4.8,topic,Topic only: Loan Against Securities (LAS),,2026-11,1,
+PPB-0570,B4.11,case,"Can a bank charging 10% loan interest and paying 6% FD interest grant a Rs. 2,50,000 loan against a Rs. 5,00,000 fixed deposit?","Loan Rs. 2,50,000 at 10%; FD Rs. 5,00,000 at 6%",2024-05,1,"Yes, profitable due to positive interest spread and sufficient margin"
+PPB-0571,B4.11,topic,Topic only: granting a loan against another bank's term deposit.,,2024-05 | 2024-11,3,
+PPB-0572,B4.11,topic,Topic only: overdraft (OD) against bank deposit.,,2024-11,2,
+PPB-0573,B4.12,sum,Calculation problem on NBFC gold loans (LTV / eligible loan amount).,,2026-11,3,
+PPB-0574,B4.12,figure,What is the maximum gold loan amount permitted to be granted by Regional Rural Banks (RRBs)?,,2022-05,1,
+PPB-0575,B4.12,define,What type of security charge is created in a gold loan?,,2026-05,1,
+PPB-0576,B4.12,topic,Topic only: NBFC gold loans,,2026-11,3,
+PPB-0577,B4.14,define,What type of security charge is created in a car loan?,,2026-05,1,
+PPB-0578,B5.1,define,What are the essential elements required to form a valid contract under the Indian Contract Act?,,2024-05,1,"Enforceable agreement, free consent, lawful object, and proposal with acceptance (all four)"
+PPB-0579,B5.1,case,What is the legal validity of a loan application signed and submitted by a person under intoxication?,,2024-05,1,"Voidable (claimed); note: under Section 12 of Indian Contract Act, a contract by a person of unsound mind/intoxicated incapable of rational judgment is void"
+PPB-0580,B5.1,topic,"Topic only: Indian Contract Act, 1872",,2025-11 | 2026-05 | 2026-11,6,
+PPB-0581,B5.2,topic,Topic only: Contract of Agency,,2024-05,3,
+PPB-0582,B5.4,incorrect-statement,Are statements defining a pledge as a transfer of interest in immovable property with mortgagor/mortgagee parties correct or incorrect?,,2025-11,1,"Neither statement is correct (those describe mortgage, not pledge)"
+PPB-0583,B5.4,case,"If a borrower pledges artwork for a loan and separately leaves antique furniture for safekeeping without a formal pledge, what are the bank's recovery rights upon default?",,2025-11,1,The bank can sell the pledged artwork to recover the loan but has no right over the furniture held for safekeeping
+PPB-0584,B5.4,define,"In a contract of pledge, who retains ownership of the goods and who holds possession?",,2025-11,1,Ownership remains with the borrower while possession is with the bank
+PPB-0585,B5.4,define,In which lending scenario is hypothecation particularly suitable?,,2023-11,1,Loans against work-in-progress or goods in constant handling
+PPB-0586,B5.4,match,"Match common loan products with their appropriate security charges (gold loan–pledge, car loan–hypothecation, home loan–mortgage, third-party/policy–assignment).",,2026-05,1,Gold loan: Pledge; Car loan: Hypothecation; Home loan: Mortgage; Third-party/debt: Assignment
+PPB-0587,B5.4,match,Match the concepts of appropriation and pledge.,,2022-05,2,
+PPB-0588,B5.4,match,"Match the legal concepts of lien, pledge, and indemnity with their definitions or statutes.",,2026-05,1,
+PPB-0589,B5.4,compare,"Topic only: Differences between pledge, lien, and assignment",,2022-05,2,
+PPB-0590,B5.4,define,Under which Act is hypothecation defined in India?,,2026-11,2,
+PPB-0591,B5.4,define,Under which Act is the assignment of actionable claims defined and governed?,,2025-11 | 2026-11,5,"Transfer of Property Act, 1882 (Section 130)"
+PPB-0592,B5.4,define,Under which section and Act is 'hypothecation' legally defined?,,2022-05,2,"Section 2(n) of the SARFAESI Act, 2002"
+PPB-0593,B5.4,define,What is an essential condition for a valid transfer of property under the Transfer of Property Act?,,2023-05,1,Mutual consent of the parties
+PPB-0594,B5.4,compare,What type of charge (pledge or hypothecation) is created on stock/inventory?,,2026-05,1,
+PPB-0595,B5.4,match,"Which governing statutes apply to Pledge, Hypothecation, and Mortgage respectively?",,2022-11,2,
+PPB-0596,B5.4,define,Which Indian statute governs the transfer of goods?,,2022-05,2,"The Sale of Goods Act, 1930"
+PPB-0597,B5.4,define,Which mode of property transfer under the Transfer of Property Act requires a written and registered instrument?,,2023-05,1,Sale
+PPB-0598,B5.4,define,"Which modes of constructive delivery (handing over godown keys, attornment by warehouse keeper, transfer of document of title) validly create a pledge?",,2024-05,1,"All three modes (godown key, attornment, document of title)"
+PPB-0599,B5.4,define,Which security charge is defined as the bailment of goods as security for payment of a debt or performance of a promise?,,2024-05,1,Pledge
+PPB-0600,B5.4,incorrect-statement,"Which statements are correct regarding the assignment of actionable claims in banking (governing law under the Transfer of Property Act, 1882, notice to debtor, assignment for securitisation/recovery, and transfer of liabilities)?",,2025-11,1,"Governed by Transfer of Property Act, 1882; banks can assign debts for securitisation/recovery"
+PPB-0601,B5.4,define,"Which statements correctly describe a Simple Mortgage (no power of sale without court intervention, personal covenant to pay, mandatory registration for Rs. 100 and above, and no delivery of possession)?",Principal amount Rs. 100 and above,2023-11,1,All four statements are correct
+PPB-0602,B5.4,topic,Topic only: assignment (definition and assignment of debt),,2026-05 | 2026-11,5,
+PPB-0603,B5.4,topic,Topic only: creation of charge on securities,,2026-05,2,
+PPB-0604,B5.4,topic,Topic only: hypothecation,,2023-05 | 2023-11 | 2026-05 | 2026-11,8,
+PPB-0605,B5.4,topic,Topic only: mortgage and types of mortgage,,2025-11 | 2026-05 | 2026-11,6,
+PPB-0606,B5.4,topic,Topic only: mortgage by conditional sale (conditional mortgage),,2023-05,3,
+PPB-0607,B5.4,topic,Topic only: pawnor and pawnee in a contract of pledge,,2022-05,2,
+PPB-0608,B5.4,topic,Topic only: pledge (under Indian Contract Act),,2026-05,5,
+PPB-0609,B5.5,topic,Topic only: Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI),,2024-05,6,
+PPB-0610,B6.1,incorrect-statement,"Which statements about a Demand Promissory Note (DPN) are correct: bankers use it when repayment is for a predetermined period, its form must conform to the NI Act, it attracts stamp duty, and the borrower promises to repay on demand with agreed interest?",,2023-11,1,"II, III, and IV (must conform to NI Act, attracts stamp duty, borrower promises repayment on demand with agreed interest)"
+PPB-0611,B6.1,topic,Topic only: Demand Promissory Note (DPN),,2025-11,1,
+PPB-0612,B6.2,time,What is the time limit in days in India to get a loan document stamped after execution for legal validity?,,2023-05,1,"30 days (claimed; note: Indian Stamp Act requires stamping before or at execution for domestic instruments, 3 months for instruments executed outside India)"
+PPB-0613,B7.1,define,On what primary basis are bank loan assets categorised as Non-Performing Assets (NPAs)?,,2023-11,1,Overdue period of principal or interest payments
+PPB-0614,B7.1,sum,Topic only: numerical problem on Non-Performing Assets (NPA),,2026-05,1,
+PPB-0615,B7.1,define,When is an Overdraft (OD) account classified as a Non-Performing Asset (NPA)?,,2024-11,2,
+PPB-0616,B7.1,define,"Which credit facility (overdraft, term loan, etc.) can be classified as a Non-Performing Asset?",,2024-11,1,
+PPB-0617,B7.1,time,Within how many days does a Cash Credit (CC) account become an NPA if it is not reviewed or renewed?,,2025-11 | 2026-05,2,
+PPB-0618,B7.1,topic,Topic only: agricultural Non-Performing Assets (NPA),,2025-11,1,
+PPB-0619,B7.1,topic,Topic only: Non-Performing Asset (NPA) norms for overdraft (OD) accounts,,2024-05 | 2024-11,2,
+PPB-0620,B7.1,topic,Topic only: Non-Performing Assets (NPA),,2025-11 | 2026-11,5,
+PPB-0621,B7.1,topic,Topic only: Non-Performing Assets (NPA),,2023-05 | 2024-11,8,
+PPB-0622,B7.1,topic,Topic only: situations in which a loan account is classified as a Non-Performing Asset (NPA),,2024-11,2,
+PPB-0623,B7.2,define,"Under RBI income recognition norms, when should interest on Non-Performing Assets (NPAs) be recognised as income by a bank?",,2025-11,1,Only when actually received in cash
+PPB-0624,B7.3,topic,Topic only: Gross Advances,,2026-05,1,
+PPB-0625,B7.4,sum,Numerical problem on NPA calculations.,,2026-05,2,
+PPB-0626,B7.5,topic,Topic only: Net NPA,,2026-05,1,
+PPB-0627,B7.5,topic,Topic only: Net NPA and Gross Advances calculation,,2024-05 | 2026-05,4,
+PPB-0628,B7.6,case,Case study on Non-Performing Assets (NPA) classification.,,2025-11,2,
+PPB-0629,B7.6,case,"How should a bank classify an overdue Central Government-guaranteed term loan (8 months overdue, guarantee not invoked) versus a State Government-guaranteed working capital loan (overdue >90 days) for NPA purposes?",Central Govt loan 8 months overdue; State Govt loan >90 days overdue,2025-11,1,Central Govt-guaranteed loan stays Standard until guarantee is repudiated; State Govt-guaranteed loan becomes NPA after 90 days
+PPB-0630,B7.6,topic,Topic only: Special Mention Account (SMA),,2022-05,2,
+PPB-0631,B7.6,topic,Topic only: sub-standard assets,,2026-05,1,
+PPB-0632,B7.6,topic,Topic only: sub-standard assets,,2026-05,1,
+PPB-0633,B7.7,sum,Calculate the NPA provision required for an account classified as doubtful from 2021 to 2023 given the NPA amount and security value.,NPA amount Rs. 6 lakh; security value Rs. 3 lakh; doubtful period 2021 to 2023,2025-05,1,
+PPB-0634,B7.7,sum,Numerical problem on NPA provisioning.,,2026-05,1,
+PPB-0635,B7.7,figure,"What are the RBI provisioning rates for doubtful assets (D1, D2, and D3) on the secured and unsecured portions?","Secured: D1 25%, D2 40%, D3 100%; Unsecured: 100%",2025-05 | 2026-05,3,
+PPB-0636,B7.7,figure,"What are the RBI provisioning rates for sub-standard assets (secured, unsecured, and unsecured infrastructure)?",Secured 15%; unsecured 25%; unsecured infrastructure 20%,2025-05 | 2026-05,2,
+PPB-0637,B7.7,figure,What is the accelerated provisioning percentage for a secured sub-standard NPA (aged 6 months to 1 year) whose directors appear more than once on the wilful defaulters list?,Sub-standard NPA aged 6 months to 1 year,2024-05,1,25%
+PPB-0638,B7.7,figure,What is the general provisioning rate for standard assets on advances to the Commercial Real Estate (CRE) sector?,,2023-11,1,1%
+PPB-0639,B7.7,figure,What is the NPA provisioning requirement for sub-standard assets (less than 1 year in NPA category)?,< 1 year,2025-05 | 2026-05,2,
+PPB-0640,B7.7,figure,What is the RBI provisioning rate for loss assets?,100%,2026-05,1,
+PPB-0641,B7.7,figure,What percentage provision must banks maintain on sub-standard unsecured advances (other than infrastructure accounts with escrow safeguards)?,,2023-11,1,25%
+PPB-0642,B7.7,define,Why does RBI mandate adequate NPA provisioning by banks?,,2023-05,1,To maintain adequate provisioning for financial health and stability
+PPB-0643,B7.7,topic,Topic only: higher level of credit provisions,,2025-05,1,
+PPB-0644,B7.7,topic,Topic only: NPA and asset provisioning norms,,2025-05 | 2026-05 | 2026-11,8,
+PPB-0645,B7.7,topic,Topic only: NPA and asset provisioning norms,,2022-05 | 2022-11 | 2023-05 | 2023-11 | 2024-11 | 2025-05 | 2026-05,21,
+PPB-0646,B7.7,topic,Topic only: provisioning for standard assets,,2022-05,2,
+PPB-0647,B7.7,topic,Topic only: provisioning norms for agricultural advances,,2022-05,2,
+PPB-0648,B7.7,topic,Topic only: provisioning norms for medium enterprises,,2026-05,2,
+PPB-0649,B7.7,topic,Topic only: provisioning norms for real estate advances,,2023-05 | 2023-11,3,
+PPB-0650,B7.9,time,What is the submission frequency and reporting timeline for the CRILC Main Return?,,2026-11,3,
+PPB-0651,B7.9,define,"Which statements correctly describe CRILC reporting (its two components, monthly CRILC-Main, weekly Friday default report, and Rs. 50 million non-cooperative borrower cut-off)?",Rs. 50 million cut-off,2024-05,1,"Statements 1, 3, and 4"
+PPB-0652,B7.9,topic,Topic only: Central Repository of Information on Large Credits (CRILC),,2026-11,7,
+PPB-0653,B7.9,topic,Topic only: Return on Defaulted Borrowers (RDB),,2026-11,1,
+PPB-0654,B7.9,topic,Topic only: Special Mention Accounts (SMA),,2022-05,1,
+PPB-0655,B7.10,topic,Topic only: Asset Reconstruction Companies (ARCs) under the Companies Act,,2026-11,4,
+PPB-0656,B7.11,topic,"Topic only: Prudential Norms on income recognition, asset classification, and restructuring",,2024-05 | 2024-11,3,
+PPB-0657,B8.1,case,Case study on loan recovery.,,2025-11,2,
+PPB-0658,B8.1,figure,What is the maximum age limit for the Presiding Officer of a Debts Recovery Tribunal (DRT)?,,2023-11,3,
+PPB-0659,B8.1,define,What is the primary function of the Debts Recovery Tribunal (DRT) in India?,,2023-05,1,To expedite the recovery of debts due to banks and financial institutions
+PPB-0660,B8.1,topic,Topic only: Debts Recovery Tribunal (DRT),,2022-11 | 2023-05 | 2023-11,9,
+PPB-0661,B8.1,topic,Topic only: Debts Recovery Tribunal (DRT) and its procedures,,2025-11 | 2026-11,4,
+PPB-0662,B8.1,topic,Topic only: duties of the Recovery Officer (RO) under debt recovery laws,,2024-05,3,
+PPB-0663,B8.2,define,Under Section 20 of which Act was CERSAI established?,Section 20,2024-05,1,"SARFAESI Act, 2002"
+PPB-0664,B8.2,topic,"Topic only: SARFAESI Act, 2002",,2026-05 | 2026-11,5,
+PPB-0665,B8.2,topic,"Topic only: SARFAESI Act, 2002",,2026-05,1,
+PPB-0666,B8.2,topic,Topic only: Section 13(2) of the SARFAESI Act,Section 13(2),2026-05,1,
+PPB-0667,B8.3,define,On what ground can an appeal be filed against an order approving a resolution plan under the Insolvency and Bankruptcy Code (IBC)?,,2023-11,1,Material irregularity in the exercise of powers by the Resolution Professional during CIRP
+PPB-0668,B8.3,time,"What is the initial maximum resolution period under the Insolvency and Bankruptcy Code (IBC), 2016?",180 days,2025-05,3,180 days
+PPB-0669,B8.3,who,Which body acts as the Adjudicating Authority (AA) for insolvency matters relating to individuals under the IBC?,,2024-05,1,Debt Recovery Tribunal (DRT)
+PPB-0670,B8.3,time,Within how many days must an Insolvency and Bankruptcy Code (IBC) fresh start application be accepted or rejected?,,2025-05,2,14 days
+PPB-0671,B8.3,topic,Topic only: Insolvency and Bankruptcy Code (IBC),,2024-05,3,
+PPB-0672,B8.4,topic,Topic only: Lok Adalat,,2026-11,1,
+PPB-0673,B8.5,topic,Topic only: Limitation Act,,2026-11,4,
+PPB-0674,B9.1,define,What is the meaning of a contract of indemnity?,,2026-05,1,
+PPB-0675,B9.1,topic,Topic only: contract of indemnity,,2026-05 | 2026-11,8,
+PPB-0676,B9.1,topic,"Topic only: contract of indemnity (including features and Section 124 of the Indian Contract Act, 1872)",,2023-05 | 2024-11 | 2026-05,8,
+PPB-0677,B9.2,compare,How many parties are involved in a contract of indemnity compared to a contract of guarantee?,Indemnity: 2; Guarantee: 3,2026-05,1,Indemnity has 2 parties; Guarantee has 3 parties
+PPB-0678,B9.2,topic,Topic only: contract of indemnity and contract of guarantee,,2023-11,3,
+PPB-0679,B10.1,figure,How many parties are involved in a contract of guarantee?,,2026-05,1,
+PPB-0680,B10.1,topic,Topic only: contract of guarantee,,2024-05 | 2024-11 | 2026-05,6,
+PPB-0681,B10.3,case,"When A sells goods to B and later agrees to forbear from suing B for a year at C's request in return for C's promise to pay if B defaults, what constitutes the consideration for C's guarantee?",1 year forbearance,2023-11,1,Forbearance by A
+PPB-0682,B10.3,incorrect-statement,"Which statements are incorrect regarding consideration in a contract of guarantee under Section 127 of the Indian Contract Act, 1872?",,2024-05,1,Statement 2 only (source statements not reproduced)
+PPB-0683,B10.4,topic,Topic only: liability and role of the surety (guarantor) under a contract of guarantee,,2026-05 | 2026-11,4,
+PPB-0684,B10.17,compare,How does a Bank Guarantee (BG) differ from a Letter of Credit (LC)?,,2022-11 | 2023-11 | 2026-11,8,
+PPB-0685,B10.17,case,Topic only: Bank Guarantee case study,,2025-05,1,
+PPB-0686,B10.17,define,"When a bank issues a guarantee on behalf of a customer, what is the legal relationship between the bank and the customer (or beneficiary)?",,2024-05,3,
+PPB-0687,B10.17,topic,Topic only: Bank Guarantee (BG),,2024-11 | 2025-05 | 2025-11 | 2026-11,7,
+PPB-0688,B10.19,define,On what condition is a bank required to make payment under a bank guarantee?,,2023-11,1,Being sued by the beneficiary (claimed — site error; bank must pay merely on demand by the beneficiary)
+PPB-0689,B11.1,case,"Evaluate three scenarios on Letters of Credit (LCs) covering bank payment guarantee upon document presentation, whether an LC is transferable like a negotiable instrument, and strict compliance of documents with LC terms. Which statement is true?",,2025-11,1,The beneficiary receives payment only if all presented documents strictly comply with the LC terms (option C)
+PPB-0690,B11.1,sum,Topic only: numerical calculation on Letter of Credit (LC) / LC days calculation,,2022-05 | 2022-11,6,
+PPB-0691,B11.1,define,What key advantage does a seller (exporter) gain from using a Letter of Credit?,,2023-11,1,"Upon shipment, the seller can draw bills and negotiate them with a local bank to obtain immediate payment"
+PPB-0692,B11.1,topic,Topic only: credit period under a Letter of Credit (LC),,2022-05,2,
+PPB-0693,B11.1,topic,Topic only: Letter of Credit (LC),,2023-05 | 2023-11 | 2024-05 | 2025-05 | 2025-11 | 2026-05 | 2026-11,17,
+PPB-0694,B11.1,topic,Topic only: Letter of Credit (LC) limits,,2026-11,1,
+PPB-0695,B11.1,topic,Topic only: pre-shipment and post-shipment finance under a Letter of Credit (LC),,2026-05,1,
+PPB-0696,B11.2,define,What is the role of the negotiating bank in an international trade Letter of Credit transaction?,,2023-05,1,Receiving documents from the exporter and presenting them to the issuing bank for payment or acceptance
+PPB-0697,B11.3,define,Which type of Letter of Credit permits both a pre-shipment advance and an advance to the exporter to cover warehousing/storage costs at the port of shipment?,,2023-11,1,Green clause Letter of Credit
+PPB-0698,B11.3,topic,Topic only: Green Clause Letter of Credit,,2026-05 | 2026-11,4,
+PPB-0699,B11.3,topic,Topic only: Red Clause and Green Clause Letters of Credit,,2026-11,2,
+PPB-0700,B11.3,topic,Topic only: Red Clause Letter of Credit,,2026-11,2,
+PPB-0701,B11.3,topic,Topic only: types of Letters of Credit (LC),,2022-05,1,
+PPB-0702,B11.4,topic,Topic only: Bill of Lading,,2025-05,1,
+PPB-0703,B11.5,define,Which ICC rulebook governs banks issuing and handling documentary Letters of Credit in international trade?,,2024-05,5,UCPDC 600
+PPB-0704,B11.6,case,"In an import Letter of Credit transaction where the applicant (importer) defaults and a correspondent or reimbursing bank pays the overseas supplier, which bank is liable to pay or reimburse?",,2023-05,2,The issuing bank
+PPB-0705,B12.1,topic,Topic only: Deferred Payment Guarantee (DPG),,2024-11 | 2025-11 | 2026-05,4,
+PPB-0706,B13.1,case,Topic only: Bill of Exchange case study,,2026-05,1,
+PPB-0707,B13.1,define,What term is used in the recall for interest charged when a Bill of Exchange is not paid on its due date?,,2023-05,1,Discount Interest
+PPB-0708,B13.1,topic,Topic only: Bill of Exchange,,2025-05,2,
+PPB-0709,B13.2,match,"Match four types of bills (Inland Bill, Documentary Bill, Clean Bill, Usance Bill) with their definitions under the Negotiable Instruments Act.",,2023-11,1,"1-iii (Inland), 2-ii (Documentary), 3-i (Clean), 4-iv (Usance)"
+PPB-0710,B13.2,match,"Match four types of bills (Usance Bill, Inland Bill, Documentary Bill, Foreign Bill) with their distinguishing trade and payment features.",,2025-11,1,"1-D, 2-A, 3-C, 4-B"
+PPB-0711,B13.2,match,Topic only: Match the following — Sight bill,,2023-11,3,
+PPB-0712,B13.2,compare,"Which type of bill is payable on demand or on presentation, and which type is payable after a specified future period?",,2023-11,1,"Sight bill, usance bill"
+PPB-0713,B13.2,topic,Topic only: Acceptance bill,,2023-11,3,
+PPB-0714,B13.2,topic,Topic only: clean bills and documentary bills,,2025-11,1,
+PPB-0715,B13.2,topic,Topic only: Foreign bill,,2023-11,3,
+PPB-0716,B13.2,topic,Topic only: Inland bill,,2023-11 | 2026-05,4,
+PPB-0717,B13.2,topic,Topic only: inland bill,,2026-05,1,
+PPB-0718,B13.2,topic,Topic only: types of bills of exchange,,2025-11,1,
+PPB-0719,B13.2,topic,Topic only: usance bill,,2025-11,1,
+PPB-0720,B13.3,topic,Topic only: bill discounting,,2025-05,1,
+PPB-0721,B13.3,topic,Topic only: bill discounting,,2022-05,1,
+PPB-0722,B13.3,topic,Topic only: bill finance,,2025-11 | 2026-05 | 2026-11,3,
+PPB-0723,B14.1,who,"Which entities are authorised by RBI to issue credit cards in India, and what minimum net worth is required?",Minimum net worth Rs 100 crore,2023-11 | 2024-11 | 2025-11,4,"Scheduled Commercial Banks (including private banks, RRBs in collaboration) and NBFCs with RBI approval; minimum net worth Rs 100 crore"
+PPB-0724,B14.1,define,Which statement is true regarding co-branded credit cards?,,2023-11,1,"Co-branded cards usually earn merchandise discounts, points, or rewards with the sponsoring merchant"
+PPB-0725,B14.1,incorrect-statement,"Which statements about credit card payment options (full payment, partial minimum payment, EMI conversion, and service/finance charges on deferred balances) are false?",,unknown,1,Statements claiming no monthly installments are allowed and no service fee applies on deferred payments are false
+PPB-0726,B14.1,who,Who is eligible to issue credit cards in India under RBI guidelines?,,2024-05 | 2024-11,2,
+PPB-0727,B14.1,topic,Topic only: co-branded credit cards,,2025-11,1,
+PPB-0728,B14.1,topic,Topic only: co-branded credit cards,,2023-05 | 2024-05,6,
+PPB-0729,B14.1,topic,Topic only: credit cards,,2023-05,3,
+PPB-0730,B14.1,topic,Topic only: RBI rules on inactive credit cards,,2025-05,1,
+PPB-0731,B14.1,topic,Topic only: third-party / add-on credit cards,,2025-05,1,
+PPB-0732,B14.2,sum,Calculate the Loan-to-Value (LTV) ratio for a housing loan of Rs 21 lakh against a property valued at Rs 23 lakh.,Loan Rs 21 lakh; property value Rs 23 lakh,2026-05,1,
+PPB-0733,B14.2,figure,What is the maximum Loan-to-Value (LTV) ratio (and minimum margin) permitted by RBI for individual housing loans up to Rs 30 lakh?,Loan up to Rs 30 lakh; LTV 90%; margin 10%,2026-05,2,
+PPB-0734,B14.2,topic,Topic only: housing loan / home loan limits,,2025-11 | 2026-11,2,
+PPB-0735,B14.2,topic,Topic only: Loan-to-Value (LTV) ratio for housing loans,,2026-05,1,
+PPB-0736,B14.3,topic,Topic only: education loan,,2026-11,1,
+PPB-0737,B14.3,topic,Topic only: personal loan,,2026-11,1,
+PPB-0738,B15.1,topic,Topic only: Priority Sector Lending (PSL),,2022-05 | 2022-11 | 2023-05 | 2025-05,10,
+PPB-0739,B15.1,topic,Topic only: Priority Sector Lending (PSL) / Priority Sector Credit (PSC),,2025-05 | 2025-11 | 2026-05 | 2026-11,9,
+PPB-0740,B15.2,compare,"Among Scheduled Commercial Banks, Regional Rural Banks (RRBs), and Small Finance Banks, which category is required to lend the highest percentage of ANBC to the priority sector?",,2023-05,1,RRBs (75% of ANBC; SFB target reduced from 75% to 60% in 2025) CHANGED?
+PPB-0741,B15.2,sum,Numerical calculation of Adjusted Net Bank Credit (ANBC).,,2023-05 | 2023-11 | 2025-05,4,
+PPB-0742,B15.2,figure,"What are the overall Priority Sector Lending (PSL) target percentages of ANBC for Commercial Banks, Regional Rural Banks (RRBs), Small Finance Banks (SFBs), and NBFCs?",Commercial Banks 40%; RRBs 75%; SFBs 60%,2023-05 | 2026-05,3,"Commercial Banks 40%, RRBs 75%, SFBs 60% vs SCBs 40%, RRBs 40%, SFBs 20% CONFLICT CHANGED?"
+PPB-0743,B15.2,figure,What is the overall Priority Sector Lending (PSL) target for Small Finance Banks (SFBs)?,,2025-11,1,CHANGED?
+PPB-0744,B15.2,figure,"What is the Priority Sector Lending (PSL) sub-target for Regional Rural Banks to lend to micro-enterprises as a percentage of ANBC or CEOBE, whichever is higher?",,2023-11,2,7.5%
+PPB-0745,B15.2,figure,What is the Priority Sector Lending (PSL) sub-target percentage of ANBC for Small and Marginal Farmers?,,2026-05 | 2026-11,2,
+PPB-0746,B15.2,figure,What is the Priority Sector Lending (PSL) sub-target percentage of ANBC for Weaker Sections (including ANBC calculation)?,,2024-11 | 2025-05 | 2026-05 | 2026-11,4,
+PPB-0747,B15.2,figure,What is the Priority Sector Lending (PSL) target for Micro and Small Enterprises (MSEs) / MSMEs?,,2024-11,2,
+PPB-0748,B15.2,figure,What is the Priority Sector Lending (PSL) target for MSMEs applicable to Urban Cooperative Banks (UCBs)?,,2024-11,1,
+PPB-0749,B15.2,figure,"What is the total Priority Sector Lending (PSL) target for Regional Rural Banks as a percentage of ANBC or CEOBE, whichever is higher?",,2023-11,1,75%
+PPB-0750,B15.2,topic,Topic only: Adjusted Net Bank Credit (ANBC),,2025-05 | 2025-11 | 2026-11,8,
+PPB-0751,B15.2,topic,Topic only: Adjusted Net Bank Credit (ANBC) for Scheduled Commercial Banks,,2022-05 | 2025-05,4,
+PPB-0752,B15.2,topic,Topic only: Priority Sector Lending (PSL) overall limit/target,,2026-05,1,
+PPB-0753,B15.2,topic,Topic only: Priority Sector Lending (PSL) target for MSME,,2024-05 | 2024-11,2,
+PPB-0754,B15.2,topic,"Topic only: Priority Sector Lending (PSL) targets, sub-sectors, limits, and rates",,2022-11 | 2023-05 | 2023-11 | 2024-11 | 2026-05,11,
+PPB-0755,B15.2,topic,Topic only: Priority Sector Lending MSE limit for Regional Rural Banks (RRBs),,2026-05,1,
+PPB-0756,B15.2,topic,Topic only: Regional Rural Banks (RRBs),,2026-05,1,
+PPB-0757,B15.2,topic,Topic only: Small and Marginal Farmers under Priority Sector Lending,,2025-05,1,
+PPB-0758,B15.3,figure,"Under the revised RBI Priority Sector Lending norms effective April 1, 2025, what is the maximum individual housing loan limit that qualifies for priority sector classification in centres with population of 50 lakh and above?","Effective April 1, 2025; population 50 lakh and above",2025-11,1,Rs. 50 lakh
+PPB-0759,B15.3,define,"Under the revised RBI Priority Sector Lending norms effective April 1, 2025, which housing loan limits by population centre qualify as priority sector (Rs. 50 lakh for 50 lakh+, Rs. 45 lakh for 10–50 lakh, Rs. 35 lakh below 10 lakh, excluding loans to banks' own employees)?","Effective April 1, 2025; Rs. 50 lakh / Rs. 45 lakh / Rs. 35 lakh",2025-11,1,"Statements 1, 2, and 4 only (loans to own employees are excluded)"
+PPB-0760,B15.3,figure,What are the Priority Sector Lending (PSL) housing loan limits based on city/centre population categories?,,2025-11,3,Amount depends on city population CHANGED?
+PPB-0761,B15.3,figure,What is the maximum sanctioned loan limit per borrower from the banking system for agriculture infrastructure under Priority Sector Lending?,,2023-05 | 2023-11,4,Rs. 100 crore
+PPB-0762,B15.3,define,Which categories of borrowers and advances qualify under the Weaker Sections sub-category of Priority Sector Loans?,Women beneficiaries up to Rs. 1 lakh vs Rs. 2 lakh; artisans limit Rs. 2.4 lakh,2023-11,1,"SHGs, individual women up to Rs. 1 lakh, distressed farmers, Govt-sponsored scheme beneficiaries, and DRI beneficiaries (CHANGED? Verify 2025 PSL revisions)"
+PPB-0763,B15.3,topic,Topic only: Priority Sector Lending for MSMEs,,2026-11,1,
+PPB-0764,B15.3,topic,Topic only: Priority Sector Lending in urban areas,,2026-11,1,
+PPB-0765,B15.3,topic,Topic only: Weaker Sections under Priority Sector Lending (PSL),,2025-05 | 2026-05,2,
+PPB-0766,B15.4,topic,Topic only: Rural Infrastructure Development Fund (RIDF),,2026-05,1,
+PPB-0767,B16.1,topic,Topic only: agricultural finance / agriculture loans,,2025-11 | 2026-11,4,
+PPB-0768,B16.3,sum,Numerical problem on agricultural loans.,,2023-05,3,
+PPB-0769,B16.3,figure,What is the maximum short-term crop loan / KCC principal amount eligible for the Interest Subvention Scheme (at 7% effective rate before prompt repayment incentive)?,7% interest rate,2023-11 | 2026-05,2,Rs 3 lakh (raised to Rs 5 lakh in Union Budget 2025) CHANGED?
+PPB-0770,B16.3,topic,Topic only: Interest Subvention Scheme for short-term crop loans,,2025-05 | 2026-05,3,
+PPB-0771,B16.4,sum,"Calculate the 5th-year Kisan Credit Card (KCC) limit for a farmer cultivating 1.5 acres of paddy (scale of finance Rs 11,000/acre) and 1.5 acres of sugarcane (scale of finance Rs 22,000/acre) on 3 acres of land.","3 acres total; 1.5 ac paddy @ Rs 11,000; 1.5 ac sugarcane @ Rs 22,000",2026-11,1,
+PPB-0772,B16.4,sum,Topic only: calculation-based numerical questions on Kisan Credit Card (KCC) limits (including 5th-year maximum permissible finance),,2026-05 | 2026-11,3,
+PPB-0773,B16.4,define,What is the formula to calculate the first-year short-term credit limit under the Kisan Credit Card (KCC) scheme for farmers other than marginal farmers?,10% post-harvest/household; 20% repairs & maintenance,2023-05 | 2023-11,5,Scale of finance (DLTC) x Area cultivated + 10% post-harvest/household + 20% repairs & maintenance + crop/accident insurance
+PPB-0774,B16.4,topic,Topic only: District Level Technical Committee (DLTC) in Kisan Credit Card (KCC) scale of finance,,2026-05,4,
+PPB-0775,B16.4,topic,Topic only: Kisan Credit Card (KCC),,2026-05 | 2026-11,3,
+PPB-0776,B16.4,topic,Topic only: Kisan Credit Card (KCC) limit and composite limit,,2023-05 | 2023-11 | 2026-05,11,
+PPB-0777,B16.5,topic,Topic only: drip irrigation under agricultural finance,,2026-05,1,
+PPB-0778,B16.5,topic,Topic only: drip irrigation under agricultural financing,,2026-05,1,
+PPB-0779,B16.7,figure,"How many components does Pradhan Mantri Fasal Bima Yojana (PMFBY) have, and which risks (such as war, nuclear risk, or pest attack) are excluded from coverage?",,2023-05,2,3 components; pest attack vs 3 components; excludes nuclear risk but not war risk CONFLICT
+PPB-0780,B16.7,figure,What are the uniform maximum farmer premium rates under Pradhan Mantri Fasal Bima Yojana (PMFBY) for Kharif crops and Rabi crops?,,2023-11 | 2026-05,3,"2% for Kharif crops, 1.5% for Rabi crops"
+PPB-0781,B16.7,incorrect-statement,"Which crop losses are covered versus excluded under Pradhan Mantri Fasal Bima Yojana (PMFBY) (such as localised risks versus war, nuclear risks, and wild animal attacks)?",,2023-11,1,Covers localised risks (and wild animal add-on where notified); excludes war and nuclear risks
+PPB-0782,B16.7,incorrect-statement,"Which statements about Pradhan Mantri Fasal Bima Yojana (PMFBY) enrolment (voluntary vs mandatory), covered/excluded risks, and Aadhaar requirement are incorrect?",,2025-11,1,"All three statements (mandatory for all, covers war/malicious destruction, Aadhaar optional) are incorrect"
+PPB-0783,B16.7,topic,Topic only: Pradhan Mantri Fasal Bima Yojana (PMFBY),,2022-11 | 2023-05 | 2023-11 | 2024-11 | 2026-05 | 2026-11,14,
+PPB-0784,B16.7,topic,Topic only: short-term crop insurance,,2026-05,1,
+PPB-0785,B17.1,define,Why do NBFCs hold a competitive edge over traditional banks in certain segments?,,2023-11,1,Superior understanding of regional dynamics
+PPB-0786,B17.1,topic,Topic only: Non-Banking Financial Companies (NBFCs),,2024-11,1,
+PPB-0787,B17.1,topic,Topic only: Non-Banking Financial Companies (NBFCs).,,2023-05 | 2024-05 | 2024-11,5,
+PPB-0788,B17.3,sum,Topic only: bank lending guidelines and exposure calculations for NBFCs,,2026-05 | 2026-11,6,
+PPB-0789,B17.3,incorrect-statement,"What are the eligibility norms for banks extending financial assistance to Factoring Companies (security on receivables, minimum income share, and receivables asset share)?",75% income; 50% assets,2023-11,1,Statements I and III (hypothecation/assignment of receivables and at least 50% assets as receivables)
+PPB-0790,B17.3,topic,Topic only: bank lending to NBFCs / NBFC lending norms.,,2026-05,1,
+PPB-0791,B17.3,topic,Topic only: NBFC-related payment systems,,2026-11,1,
+PPB-0792,B17.5,figure,What are the minimum Net Owned Funds (NOF) and minimum qualifying-assets share criteria defining an NBFC-MFI?,NOF Rs 5 cr (Rs 2 cr NER) vs Rs 10 cr; qualifying assets 75% vs 85%,2025-11,2,"Rs 5 cr NOF (Rs 2 cr NER) and >=75% qualifying assets (row 566 rejects Rs 10 cr / 85%) CHANGED? (SBR glide path raises NOF to Rs 7 cr by Mar 2025 / Rs 10 cr by Mar 2027, and qualifying assets lowered to 60% in Jun 2025)"
+PPB-0793,B17.5,define,Which statement is true regarding the regulation and functioning of NBFC-MFIs in India?,,2023-05,1,NBFC-MFIs are required to adhere to regulatory pricing/margin guidelines CHANGED?
+PPB-0794,B17.5,topic,Topic only: Non-Banking Financial Company – Microfinance Institution (NBFC-MFI).,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0795,B17.7,topic,Topic only: co-lending by banks and NBFCs,,2023-05,3,
+PPB-0796,B18.1,topic,"Topic only: Micro, Small and Medium Enterprises (MSMEs)",,2023-05 | 2025-11 | 2026-05 | 2026-11,11,
+PPB-0797,B18.1,topic,"Topic only: Micro, Small and Medium Enterprises (MSMEs)",,2026-05,1,
+PPB-0798,B18.2,figure,What is the maximum annual turnover limit for an enterprise to be classified as a Small Enterprise under MSME norms?,Not exceeding Rs 100 crore,2026-05,1,Not exceeding Rs 100 crore (revised from Rs 50 crore in Union Budget 2025) CHANGED?
+PPB-0799,B18.2,topic,Topic only: MSME definition and composite investment/turnover classification limits (including Micro and Small Enterprises),,2026-05 | 2026-11,8,CHANGED?
+PPB-0800,B18.4,time,"In working capital assessment of MSME borrowers, what is the maximum age of sundry debtors eligible for bank finance?",,2025-11,1,180 days
+PPB-0801,B18.8,topic,Topic only: delayed payments to MSMEs,,2026-05,1,
+PPB-0802,B18.9,define,"Which statements are correct regarding the purpose, eligible sellers (MSMEs), buyers (corporates, PSUs, government departments), and participants on the TReDS electronic platform?",,2025-11,1,"Statements 1 & 3 (source also lists sellers, buyers, financiers as participants)"
+PPB-0803,B18.9,who,Who can initiate or create a Factoring Unit (FU) on the Trade Receivables Discounting System (TReDS) platform?,,2023-11,1,Both MSME seller and corporate/MSME buyer
+PPB-0804,B18.9,topic,Topic only: Trade Receivables Discounting System (TReDS) for MSMEs,,2022-05 | 2025-05 | 2026-05,6,
+PPB-0805,B18.11,topic,Topic only: Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE),,2022-05 | 2022-11 | 2025-11 | 2026-11,10,
+PPB-0806,B19.1,case,Topic only: case study on DAY-NRLM,,2025-11,1,
+PPB-0807,B19.1,define,Which earlier rural self-employment scheme was replaced by Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM)?,,2025-11,2,Swarnjayanti Gram Swarozgar Yojana (SGSY)
+PPB-0808,B19.1,incorrect-statement,Which statement about the objectives and functioning of the National Rural Livelihoods Mission (DAY-NRLM) is incorrect?,,2025-11,1,False that NRLM gives unconditional direct cash benefits to all registered rural households
+PPB-0809,B19.1,topic,Topic only: Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM),,2024-11 | 2025-11 | 2026-11,5,
+PPB-0810,B19.2,figure,"Under DAY-NULM, what is the maximum project cost / loan limit for an individual micro-enterprise (SEP-I)?",,2025-11,1,"Rs 2,00,000"
+PPB-0811,B19.2,figure,What allocation or special benefit is reserved for SC/ST beneficiaries under DAY-NULM?,,2025-11,1,
+PPB-0812,B19.2,define,What is the minimum educational qualification requirement for beneficiaries under DAY-NULM?,,2025-05,1,
+PPB-0813,B19.2,incorrect-statement,"Which statements are correct regarding DAY-NULM SEP-I and SEP-G loans (maximum project cost Rs 2 lakh individual / Rs 10 lakh group, margin money norms, and 5–7 year repayment after 6–18 months moratorium)?",SEP-I Rs 2 lakh; SEP-G Rs 2 lakh/member or Rs 10 lakh max; repayment 5–7 yrs; moratorium 6–18 mos,2025-11,1,"Statements 1, 2 and 4 are correct (20% mandatory margin on all SEP-I loans is incorrect)"
+PPB-0814,B19.2,topic,Topic only: Deendayal Antyodaya Yojana – National Urban Livelihoods Mission (DAY-NULM),,2025-11,1,
+PPB-0815,B19.3,figure,What is the maximum guaranteed monthly pension available to a subscriber at age 60 under the Atal Pension Yojana (APY)?,,2025-11,1,"Rs 5,000 per month"
+PPB-0816,B19.3,incorrect-statement,"Which statements about Atal Pension Yojana (APY) — PFRDA administration, 18–40 age group, exclusion of income-tax payers from 1 October 2022, pension slabs, and spouse continuation on premature death — are correct?",Age 18–40; tax-payer bar from 1 Oct 2022; age 60 pension,2025-11,1,"Statements 1, 2 and 4 are correct (guaranteed pension has 5 slabs from Rs 1,000 to Rs 5,000, not Rs 2,000 only)"
+PPB-0817,B19.3,topic,Topic only: Atal Pension Yojana (APY),,2022-11 | 2026-05,3,
+PPB-0818,B19.3,topic,Topic only: Pradhan Mantri Jan Dhan Yojana (PMJDY),,2026-11,4,
+PPB-0819,B19.3,topic,Topic only: Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY),,2026-05 | 2026-11,4,
+PPB-0820,B19.3,topic,Topic only: Pradhan Mantri Suraksha Bima Yojana (PMSBY),,2026-05 | 2026-11,3,
+PPB-0821,B19.5,figure,What is the margin money (capital subsidy) percentage for a new micro-enterprise unit under PMEGP for a general category beneficiary in a rural area?,,2025-11,1,15% of project cost (note: official PMEGP rural general subsidy is 25%; urban general is 15%)
+PPB-0822,B19.5,incorrect-statement,"Which eligibility criteria apply for the second loan (upgradation/modernisation) of existing PMEGP, REGP, or MUDRA units?",3-year margin money lock-in,2025-11,1,"Margin money adjusted after 3-year lock-in, first loan repaid on time, unit profit-making with projected growth"
+PPB-0823,B19.5,incorrect-statement,"Which statement about the launch (2008 merger of PMRY and REGP), KVIC nodal agency, objectives, and beneficiary selection/training under PMEGP is incorrect?",Launched 2008,2025-11,1,Statement 4 is incorrect (beneficiaries are selected by Task Force Committee and undergo mandatory EDP training)
+PPB-0824,B19.5,topic,Topic only: Khadi and Village Industries Commission (KVIC),,2022-11,2,
+PPB-0825,B19.5,topic,Topic only: Prime Minister's Employment Generation Programme (PMEGP) and KVIC,,2025-11,5,
+PPB-0826,B20.1,case,Topic only: case study on Self-Help Groups (SHGs),,2025-11,1,
+PPB-0827,B20.1,topic,Topic only: Self-Help Groups (SHGs) and their functions,,2022-05 | 2023-05 | 2025-11 | 2026-05 | 2026-11,14,
+PPB-0828,B20.3,incorrect-statement,"What are the guidelines on APL and BPL membership, office bearers, subsidy eligibility, and mandatory registration in forming Self-Help Groups (SHGs)?",,2022-11 | 2023-11,3,APL members cannot be office bearers; only BPL members eligible for subsidy (source option numbering garbled)
+PPB-0829,B20.3,figure,What is the typical and maximum number of members permitted in an unregistered Self-Help Group (SHG)?,10–20 members,2022-11 | 2023-05 | 2023-11 | 2026-05 | 2026-11,13,10 to 20 members (max 20)
+PPB-0830,B20.4,figure,What is the effective annual interest rate for women SHG borrowers on loans up to Rs 3 lakh under the DAY-NRLM interest subvention scheme?,7% p.a.,2025-11,1,7% p.a.
+PPB-0831,B20.4,figure,What is the Revolving Fund (RF) amount provided per eligible Self-Help Group (SHG) under DAY-NRLM?,"Rs 10,000 to Rs 15,000 (revised up to Rs 20,000–30,000)",2024-11 | 2025-11 | 2026-05 | 2026-11,9,"Rs 10,000 to Rs 15,000 per SHG CHANGED?"
+PPB-0832,B20.4,incorrect-statement,Which statements about DAY-NRLM Revolving Fund and interest subvention on women SHG loans up to Rs 3 lakh (7% p.a. vs 5% p.a.) are correct?,"RF Rs 10,000–15,000; credit up to Rs 3 lakh",2025-11,1,"Statement 1 only (interest subvention reduces rate to 7% p.a., not 5% p.a.)"
+PPB-0833,B20.5,figure,"Under NABARD guidelines, what is the maximum number of Self-Help Groups (SHGs) that can form a cluster?",,2023-05,1,10
+PPB-0834,B20.5,figure,"Under the SHG–Bank Linkage Programme, what is the normal savings-to-loan ratio for bank credit to SHGs?",,2025-11,1,1:1 to 1:4
+PPB-0835,B20.5,incorrect-statement,Which listed conditions are not eligibility norms for Self-Help Groups (SHGs) to receive bank loans?,6 months active existence,2023-11,1,"Statements II and III (claimed — verify OCR options I, II, III)"
+PPB-0836,B20.5,incorrect-statement,"Which statements are correct regarding the SHG–Bank Linkage Programme (eligibility of unregistered SHGs to open savings accounts, savings-linked loan ratios of 1:1 to 1:4, and interest/service charge freedom)?",Ratio 1:1 to 1:4,2025-11,1,Statements 1 and 2 are correct (banks are not required to charge compulsory service charges or uniform rates)
+PPB-0837,B20.5,topic,Topic only: default by a Self-Help Group (SHG),,2026-05,2,
+PPB-0838,B20.5,topic,Topic only: Self-Help Group (SHG) finance and loan limits,,2024-05 | 2024-11,5,
+PPB-0839,C1.1,who,When and why was the Rangarajan Committee on bank computerisation formed?,,2024-05,1,
+PPB-0840,C1.1,time,"Which statements accurately describe the timeline of bank computerisation in India (1980-81 start, 1983 committee, First and Second Rangarajan Committees)?",1980-81; 1983; 1985,unknown,1,Statements 1 and 2 only (First Rangarajan report was 1984; Second Rangarajan committee was 1988)
+PPB-0841,C1.2,compare,"How does a Router differ from a Hub in computer networking (scope, OSI layer, packet forwarding vs broadcasting)?",,2022-11 | 2023-05 | 2023-11 | 2024-05 | 2026-05,18,Hub connects devices in a single LAN and broadcasts data; router forwards packets across networks to specific destinations
+PPB-0842,C1.2,define,In which network topology does a central master node connect to every other node via a separate dedicated medium?,,2023-11,2,Star Topology
+PPB-0843,C1.2,define,In which network topology is a token-passing mechanism used?,,2025-05,1,
+PPB-0844,C1.2,define,What is the definition of a Hub in computer networking?,,2024-05,1,A hardware device that connects multiple devices in a single LAN and links LAN segments
+PPB-0845,C1.2,define,What is the primary function of a Router in a computer network?,,2023-05,2,Determining the path for data packets to reach their destination across multiple networks
+PPB-0846,C1.2,define,Which computer network topology is most commonly used by banks for data communication systems?,,2023-05,1,Star Topology
+PPB-0847,C1.2,define,Which network topology is the least fault-tolerant?,,2024-11,2,
+PPB-0848,C1.2,define,Which networking technology is used to connect devices within a LAN or WAN?,,2023-11,1,Ethernet
+PPB-0849,C1.2,incorrect-statement,"Which statement about Local Area Networks (LANs) is incorrect (localized area, network adapters, medium-dependent limits, vs Cat5e extending beyond 100 m)?",100 m limit for Cat5e,unknown,1,"Statement 4 only (Cat5e cable standard limit is 100 m, not beyond)"
+PPB-0850,C1.2,incorrect-statement,"Which statement about Ring Topology is incorrect (closed loop, sequential node transfer, simultaneous bidirectional flow, single-node failure impact)?",,2024-05,1,Data can flow in both directions simultaneously
+PPB-0851,C1.2,incorrect-statement,"Which statement comparing a Router and a Hub is incorrect regarding OSI layer, signal/packet form, duplex mode, and LAN/MAN usage?",,2023-11,1,Router provides half-duplex and Hub provides full-duplex (incorrect; it is the reverse)
+PPB-0852,C1.2,topic,Topic only: advantages of a Local Area Network (LAN),,2026-05,2,
+PPB-0853,C1.2,topic,Topic only: Bus Topology,,2024-11,2,
+PPB-0854,C1.2,topic,Topic only: Internet Protocol (IP),,2024-05,3,
+PPB-0855,C1.2,topic,Topic only: Local Area Network (LAN) concepts and characteristics,3 to 5 questions reported,2022-11 | 2023-05 | 2023-11 | 2025-05 | 2026-05,18,
+PPB-0856,C1.2,topic,Topic only: Mesh Topology (every node connected to every other node),,2024-05 | 2024-11 | 2026-05,9,
+PPB-0857,C1.2,topic,Topic only: network bridge,,2026-05,1,
+PPB-0858,C1.2,topic,Topic only: network hub,,2025-11 | 2026-05,2,
+PPB-0859,C1.2,topic,Topic only: network hub and switch,,2024-05 | 2024-11,4,
+PPB-0860,C1.2,topic,Topic only: Network Interface Card (NIC),,2026-05,1,
+PPB-0861,C1.2,topic,Topic only: network repeater,,2026-05,1,
+PPB-0862,C1.2,topic,Topic only: network router,,2026-05,1,
+PPB-0863,C1.2,topic,Topic only: network switch,,2026-05,1,
+PPB-0864,C1.2,topic,Topic only: network topology and its definition,,2023-05 | 2024-05 | 2024-11 | 2025-05,11,
+PPB-0865,C1.2,topic,Topic only: network used by banks,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0866,C1.2,topic,Topic only: networking hardware and devices used to connect in a LAN,,2023-11 | 2024-05 | 2024-11,6,
+PPB-0867,C1.2,topic,Topic only: Ring Topology and its definition,,2024-05 | 2025-05,4,
+PPB-0868,C1.2,topic,Topic only: Star Topology,,2022-11 | 2023-05 | 2023-11 | 2024-11 | 2026-05,11,
+PPB-0869,C1.2,topic,Topic only: Tree Topology,,2025-05,2,
+PPB-0870,C1.2,topic,Topic only: Wide Area Network (WAN),,2022-11 | 2023-05 | 2023-11,6,
+PPB-0871,C1.3,topic,Topic only: Uninterrupted Power Supply (UPS) in banks,,2024-11,2,
+PPB-0872,C1.4,define,"What are the major advantages of adopting a Core Banking System (centralised recovery, data warehousing/mining, customer-centric services, scalable infrastructure)?",,2025-11,1,All of the above
+PPB-0873,C1.4,incorrect-statement,"Which statement about a Core Banking System (CBS) is false (branches interconnected only to share customer data vs transacting from any branch, disaster recovery, multi-channel access)?",,2025-11,1,Branches are interconnected only to share customer data among them
+PPB-0874,C1.4,topic,Topic only: banking software and Core Banking Solution (CBS),,2023-05 | 2023-11,3,
+PPB-0875,C1.4,topic,Topic only: Core Banking Solution (CBS),,2022-11 | 2024-11,7,
+PPB-0876,C1.4,topic,Topic only: Database Management System (DBMS) process in Core Banking,,2025-05,1,
+PPB-0877,C1.5,define,Which data architecture allows an organisation to store large volumes of both structured and unstructured data for real-time analytics?,,2023-11,1,Data lake (not given in raw)
+PPB-0878,C1.5,incorrect-statement,Which statement about Data Warehousing versus Core Banking Systems (OLTP vs OLAP) is incorrect?,,2024-05,1,Data warehouses are designed for OLTP environments (incorrect; they are designed for OLAP)
+PPB-0879,C1.5,define,Which type of data processing is best suited for banks' data warehouses?,,2023-11,1,OLAP (Online Analytical Processing)
+PPB-0880,C1.5,topic,Topic only: Data Mining,,2025-05 | 2026-11,4,
+PPB-0881,C1.5,topic,Topic only: Data Warehousing,,2023-05 | 2023-11 | 2024-11,7,
+PPB-0882,C1.5,topic,"Topic only: Extract, Transform, Load (ETL) in data warehousing",,2024-05 | 2024-11,2,
+PPB-0883,C1.5,topic,"Topic only: Extract, Transform, Load (ETL) process in data warehousing",,2024-11,2,
+PPB-0884,C2.1,incorrect-statement,Which item or module is not a part of Core Banking Solution (CBS)?,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0885,C2.1,incorrect-statement,"Which listed function (customer accounts, office accounts, loan disbursal, Email Management Statement, or multi-currency BS/P&L reports) is not performed by a Core Banking Solution (CBS)?",,unknown,1,Email Management Statement (statement 4 only)
+PPB-0886,C2.8,compare,How does authentication differ from authorization in CBS logical access control?,,2026-05,2,
+PPB-0887,C2.8,define,"Which statements about Logical Access Control in CBS (OS security policy, encrypted password file, normal user file maintenance, periodic auditor review, CISO responsibility) are true?",,unknown,1,"OS security policy, encrypted password file, and CISO responsibility (i, ii, and v)"
+PPB-0888,C3.1,define,"Which banking services can customers avail through Telebanking (such as cheque stop-payment, self-account fund transfer, ATM PIN generation, interest certificates, and mobile/email updates)?",,2024-05,1,"All of the above (stop payment, self-account transfer, ATM PIN, interest certificates, mobile/email update)"
+PPB-0889,C3.1,topic,Topic only: Point of Sale (POS).,,2025-11,1,
+PPB-0890,C3.2,incorrect-statement,"Evaluate statements on Bulk Note Acceptors (BNAs) regarding instant bulk cash sorting/crediting, BNA recyclers, and RBI's urban vs semi-urban deployment subsidy percentages.",75% vs 50% urban/semi-urban subsidy,2025-11,1,"Statement 1 only (RBI subsidy is up to 50% urban and 75% semi-urban, not the reverse)"
+PPB-0891,C3.2,define,"How is a Brown Label ATM defined in terms of ownership, operation, and cash management?",,2024-05,1,ATM owned by a third-party service provider but operated and cash-managed by a bank
+PPB-0892,C3.2,incorrect-statement,"Identify the features of a Cash Recycler Machine (deposit/withdrawal capability, cardless deposit limit of Rs 20,000 per day, and debit-card cash deposit).","Cardless limit Rs 20,000/day",2023-11,1,"Statements II and III (allows cardless deposit up to Rs 20,000/day and debit-card deposit; it both accepts and dispenses cash)"
+PPB-0893,C3.2,incorrect-statement,"Identify the incorrect statement about the National Financial Switch (NFS) covering its launch by IDRBT (2004), takeover by NPCI (Dec 2009), basic ATM services, and whether value-added services work only at the issuing bank.",IDRBT 2004; NPCI 14 Dec 2009,2025-11,1,"Statement D is incorrect (NFS value-added services are interoperable across member banks, not restricted to the issuing bank)"
+PPB-0894,C3.2,figure,"Under RBI's ATM cash-out penalty scheme, beyond how many hours of cash-out in a month is a flat penalty levied, and what is the penalty amount per ATM?",More than 10 hours in a month,2023-11 | 2025-11,2,"10 hours; Rs. 10,000 per ATM"
+PPB-0895,C3.2,define,"What are ATMs that are set up, owned, and operated by non-bank entities called?",,2022-05 | 2023-11,3,White Label ATMs
+PPB-0896,C3.2,define,What are Yellow Label ATMs used for?,,2023-11,1,E-commerce transactions
+PPB-0897,C3.2,figure,What is the daily cash withdrawal limit at a Point of Sale (POS) terminal in Tier III and IV centres?,Tier III and IV centres,2023-11,1,"Rs. 2,000"
+PPB-0898,C3.2,figure,What is the maximum number of mixed currency notes that a Bulk Note Acceptor (BNA) machine can accept in a single transaction?,,2025-11,1,200 notes
+PPB-0899,C3.2,define,What is the primary function of a White Label ATM (WLA) in the banking system?,,2023-05,1,Dispensing cash and providing banking services to customers of multiple banks
+PPB-0900,C3.2,define,"Which banking services (such as cash withdrawal, cheque book request, balance enquiry, fund transfer, statement, utility bills, and deposits) can customers avail at ATMs?",,unknown,1,All of the listed services
+PPB-0901,C3.2,define,"Which services among utility bill payment, cheque book request, insurance premium payment, term deposit opening, user details updation, and Aadhaar updation are provided through ATMs?",,2023-11,1,"All listed services (1, 2, 3, 4, 5, 6, and 7)"
+PPB-0902,C3.2,incorrect-statement,"Which statement about Brown Label ATMs is incorrect regarding sponsor bank branding, cash management, network connectivity, and hardware maintenance?",,2023-11,1,The sponsor bank takes care of hardware maintenance and connectivity (incorrect; the service provider owns/maintains hardware)
+PPB-0903,C3.2,who,"Which type of entity sets up, owns, and operates White Label ATMs (WLAs) in India?",,2024-11,1,Non-bank entity
+PPB-0904,C3.2,define,"Which value-added services are offered on the National Financial Switch (NFS) network (ICD, Aadhaar Number Seeding, Card-to-Card transfer, Statement Request)?",,2023-11,1,"All four (ICD, ANS, C2C, and Statement Request)"
+PPB-0905,C3.2,topic,Topic only: Automated Teller Machines (ATMs),,2024-05,3,
+PPB-0906,C3.2,topic,Topic only: Automated Teller Machines (ATMs).,,2026-11,1,
+PPB-0907,C3.2,topic,Topic only: Brown Label ATMs,,2022-05 | 2023-05 | 2023-11 | 2024-05 | 2024-11,9,
+PPB-0908,C3.2,topic,Topic only: charges for ATM cash withdrawals,,2023-11,3,
+PPB-0909,C3.2,topic,Topic only: communication network used for ATMs,,2024-11,2,
+PPB-0910,C3.2,topic,Topic only: Merchant Discount Rate (MDR) / charges for POS merchant transactions,,2023-11,3,
+PPB-0911,C3.2,topic,Topic only: Point of Sale (POS) machine transaction and cash withdrawal limits,,2022-11 | 2023-05 | 2023-11,6,
+PPB-0912,C3.2,topic,Topic only: White Label ATMs (WLAs),,2022-11 | 2023-05 | 2023-11 | 2024-11 | 2025-05,12,
+PPB-0913,C3.2,topic,Topic only: White Label ATMs (WLAs).,,2024-11 | 2025-05 | 2026-05,5,
+PPB-0914,C3.2,topic,Topic only: Yellow Label ATMs,,2023-05 | 2023-11,3,
+PPB-0915,C3.3,case,Can a prepaid payment card bought by one person be gifted to and used by a third person at merchant stores?,"Prepaid card value Rs. 20,000",2025-11,1,May be used by third persons
+PPB-0916,C3.3,compare,How do Point of Sale (POS) cash-withdrawal limits compare between Tier 1/2 cities and smaller centres in India?,,2023-05,1,"Claimed: POS limit is higher in Tier 2 cities than Tier 1 cities (CHANGED? RBI harmonised cash-at-POS limit to Rs 2,000 per day across all centres from Jan 2020)"
+PPB-0917,C3.3,define,Which features accurately describe a Charge Card (interest-free full settlement on statement date and an annual fee)?,,2024-05,1,Interest-free full payment on statement date and annual fee apply
+PPB-0918,C3.3,incorrect-statement,"Which item among a credit card, debit card, prepaid card, and cheque is not considered plastic money?",,2025-11,1,Cheque
+PPB-0919,C3.3,define,Which security standard governs the protection of payment card data?,,2023-11,1,PCI DSS (Payment Card Industry Data Security Standard)
+PPB-0920,C3.3,define,Which statement correctly describes how a charge card operates regarding bill repayment?,,2025-11,1,The cardholder must pay the full balance on receipt of the statement
+PPB-0921,C3.3,define,"Which statements about plastic money (charge card full repayment, credit card partial payment option, and prepaid card spending limit) are correct?",,2025-11,1,Statements 1 and 2 only (prepaid card cannot exceed loaded value)
+PPB-0922,C3.3,topic,Topic only: Cash deposit cards.,,2025-11,2,
+PPB-0923,C3.3,topic,Topic only: charge cards,,2024-05 | 2026-05,3,
+PPB-0924,C3.3,topic,Topic only: Charge cards.,,2026-05,1,
+PPB-0925,C3.3,topic,Topic only: plastic cards,,2023-05,3,
+PPB-0926,C3.3,topic,Topic only: RuPay card,,2023-05 | 2024-11,5,
+PPB-0927,C3.3,topic,Topic only: smart cards,,2022-05,2,
+PPB-0928,C3.3,topic,Topic only: smart cards,,2024-11,2,
+PPB-0929,C3.3,topic,Topic only: Smart cards.,,2025-11,1,
+PPB-0930,C3.4,figure,What are the loading and maximum balance limits prescribed for Prepaid Payment Instruments (PPIs)?,,2024-11,1,
+PPB-0931,C3.4,figure,What is the maximum balance amount allowed at any point of time in a Small PPI?,,2024-05,1,
+PPB-0932,C3.4,figure,What is the maximum monthly loading limit allowed for a Small PPI?,,2024-05,1,
+PPB-0933,C3.4,incorrect-statement,Which statement about Small Prepaid Payment Instruments (Minimum-KYC PPIs) is incorrect regarding their monthly and annual cash-loading limits?,"Rs 20,000 per month; Rs 2.4 lakh per year",2024-05,1,"Incorrect: allowing Rs 20,000/month and Rs 2.4 lakh/year via cash loading (actual limit is Rs 10,000/month and Rs 1.2 lakh/year)"
+PPB-0934,C3.4,define,Which statement accurately describes the online delivery of banking services through internet banking?,,unknown,1,Customers can perform routine banking transactions via internet banking
+PPB-0935,C3.4,topic,Topic only: Digital banking concepts.,,2025-05 | 2026-11,2,
+PPB-0936,C3.5,figure,What is the maximum customer liability limit for unauthorised electronic banking transactions in a Basic Savings Bank Deposit Account (BSBDA) when reported within 4 to 7 working days?,"Rs 5,000",2024-11,2,"Rs 5,000"
+PPB-0937,C4.1,compare,"Among twisted pair, shielded twisted pair, unshielded twisted pair, and coaxial cable, which transmission medium offers a better data transfer rate?",,2023-11,1,Coaxial cable
+PPB-0938,C4.1,define,What is the full form of MAC in networking/data communication?,,2022-05,2,
+PPB-0939,C4.1,define,What is the main role of a message switch in a bank's data communication network?,,2024-05,1,Store and forward data to multiple terminals over a single communication channel
+PPB-0940,C4.1,define,What key advantages characterise optical fibre cables as a data transmission medium?,,2024-05 | unknown,2,"Unaffected by electromagnetic interference (EMI); provides low-error, high-speed, high-quality transmission"
+PPB-0941,C4.1,define,Which data transmission medium is immune to electromagnetic interference?,,2023-11,1,Optical Fibre
+PPB-0942,C4.1,define,"Which statements accurately describe a microwave communication system (modulated radio waves, amplification and retransmission along the route, and relay to satellites)?",,2024-05,1,All three statements are correct
+PPB-0943,C4.1,define,Which statements correctly describe how a microwave communication system transmits and relays data?,,2025-11,1,"All of the above (modulated radio waves, antenna-to-antenna beams, amplification/retransmission, satellite relay)"
+PPB-0944,C4.1,define,Which transmission technology is typically used to achieve radio-signal connectivity in a Wide Area Network (WAN)?,,2023-05,1,Microwave
+PPB-0945,C4.1,define,Which type of communication cable is immune to electromagnetic interference?,,2023-11,3,
+PPB-0946,C4.1,topic,Topic only: duplex communication (half-duplex and full-duplex),,2022-05 | 2022-11,2,
+PPB-0947,C4.1,topic,Topic only: electromagnetic interference on different communication cables,,2023-05 | 2023-11,3,
+PPB-0948,C4.1,topic,Topic only: full-duplex communication mode,,2024-05,3,
+PPB-0949,C4.1,topic,Topic only: microwave transmission system,,2024-05 | 2024-11,3,
+PPB-0950,C4.1,topic,Topic only: Modem (including switch and multiplexer basics).,,2025-05 | 2026-05,4,
+PPB-0951,C4.1,topic,Topic only: Radio waves in data and electromagnetic communication.,,2024-11,2,Electromagnetic waves
+PPB-0952,C4.1,topic,Topic only: radio waves in data communication,,2024-05 | 2024-11,2,
+PPB-0953,C4.1,topic,Topic only: Wireless Application Protocol (WAP).,,2026-05,1,
+PPB-0954,C4.2,define,How is INFINET (Indian Financial Network) characterised as a communication network for financial institutions?,,2023-05,1,"Closed user group, secure network"
+PPB-0955,C4.2,who,In which city is the central hub of the Indian Financial Network (INFINET) located?,,2023-11,1,Hyderabad
+PPB-0956,C4.2,who,Which communication network is used to connect ATMs?,,2024-11,1,
+PPB-0957,C4.2,define,"Which membership-only Closed User Group (CUG) network connects the RBI, member banks, and financial institutions in India?",,2023-11,1,INFINET
+PPB-0958,C4.2,topic,Topic only: Indian Financial Network (INFINET),,2023-05 | 2023-11,6,
+PPB-0959,C4.4,define,How is Electronic Funds Transfer (EFT) defined under the Uniform Commercial Code (UCC) of the USA?,,unknown,1,Statement 1 only
+PPB-0960,C4.4,who,In which country does the CHAPS high-value electronic payment system operate?,,2024-05,2,UK
+PPB-0961,C4.4,define,"Which domestic clearing and settlement systems act as facilitators of Electronic Funds Transfer (EFT) in India (NEFT, RTGS, CTS)?",,2024-05,1,"NEFT, RTGS, and CTS (all of the above)"
+PPB-0962,C4.4,incorrect-statement,Which statement about the CHAPS payment system is incorrect?,,2024-05,1,CHAPS payments are guaranteed upon receipt and cannot be recalled
+PPB-0963,C4.4,incorrect-statement,"Which system among NEFT, RTGS, CTS, and National Settlement Service is not a facilitator of Electronic Funds Transfer (EFT) in India?",,2023-11,1,National Settlement Service (claimed; note CTS is cheque clearing while NSS is RBI settlement)
+PPB-0964,C4.4,topic,Topic only: CHAPS payment system.,,2024-05,1,
+PPB-0965,C4.4,topic,Topic only: CHIPS and CHATS international payment systems.,,2026-11,1,
+PPB-0966,C4.5,figure,How many characters are in a full SWIFT / BIC code?,11 characters,2026-05,1,11 digits/characters
+PPB-0967,C4.5,define,What is the full form of SWIFT?,,2026-05,1,
+PPB-0968,C4.5,define,"Which statements about SWIFT (ownership, whether it settles funds, operating hours, and standardised messaging) are correct?",,2025-11,1,"None of the above (SWIFT is a non-profit member cooperative, only sends messages without settling funds, operates 24x7, and uses standardised formats)"
+PPB-0969,C4.5,topic,Topic only: Features and functions of SWIFT.,,2026-11,4,
+PPB-0970,C4.5,topic,Topic only: SWIFT full form and BIC/code structure.,,2025-05 | 2026-05,5,
+PPB-0971,C4.5,topic,Topic only: SWIFT messaging network,,2025-05 | 2026-05,2,
+PPB-0972,C4.5,topic,Topic only: SWIFT.,,2025-11 | 2026-11,3,
+PPB-0973,C4.6,topic,Topic only: CHAPS (Clearing House Automated Payment System),,2024-05,3,
+PPB-0974,C4.6,topic,Topic only: Electronic Data Interchange (EDI),,2024-05,3,
+PPB-0975,C4.6,topic,Topic only: MICR (Magnetic Ink Character Recognition),,2024-05,3,
+PPB-0976,C4.8,incorrect-statement,"Among NEFT, CTS, Fedwire, and IMPS, which system is NOT a facilitator of Electronic Funds Transfer (EFT) in India?",,unknown,1,Fedwire (US system)
+PPB-0977,C4.8,define,Which statement accurately describes the core components of an electronic payment (e-payment) system?,,2025-11,1,An e-payment system involves both a messaging system and a settlement system
+PPB-0978,C5.1,define,"Among ECS, RTGS, IMPS, and UPI, which electronic system was identified as providing instant 24x7 interbank fund transfer?",,unknown,1,IMPS (CHANGED? RTGS became 24x7 in Dec 2020 and UPI is also 24x7 instant)
+PPB-0979,C5.1,define,What does NACH stand for and what type of clearing transfers and direct debits does it process?,,2023-05,1,National Automated Clearing House; electronic transfers and direct debits
+PPB-0980,C5.1,topic,Topic only: National Automated Clearing House (NACH),,2023-05 | 2023-11 | 2024-11,8,
+PPB-0981,C5.2,compare,Evaluate the assertion and reason comparing IMPS and NEFT transaction limits and typical value tiers.,,2023-05,1,"Both true, but reason is not the correct explanation"
+PPB-0982,C5.2,compare,Evaluate the assertion and reason on IMPS: whether IMPS can only be initiated via mobile banking apps and relies on mobile devices for two-factor authentication.,,2023-05,1,Claimed: Both true and reason correctly explains assertion
+PPB-0983,C5.2,compare,Evaluate the assertion and reason on IMPS: whether IMPS enables instant interbank transfers and whether it operates only during banking hours.,,2023-05,1,"Claimed: Both true, reason not correct explanation (Note: IMPS operates 24x7, not only during banking hours)"
+PPB-0984,C5.2,figure,How many digits does a Mobile Money Identifier (MMID) used in IMPS have?,7 digits,2024-05 | 2024-11 | 2025-05,4,7
+PPB-0985,C5.2,case,"In a UPI transaction where the transfer succeeds with confirmation but the debit does not yet appear on the customer's statement later that day, what is the likely reason?",,2023-05,1,Technical glitch in the UPI system
+PPB-0986,C5.2,define,What is a special distinguishing feature of Unified Payments Interface (UPI)?,,2024-11,1,
+PPB-0987,C5.2,figure,What is the daily transaction limit for UPI?,,2024-05 | 2024-11,2,
+PPB-0988,C5.2,figure,What is the maximum daily transaction limit allowed under the Immediate Payment Service (IMPS)?,,2023-11 | 2024-05 | 2024-11,3,Rs. 5 lakh
+PPB-0989,C5.2,figure,What is the per-day transaction limit for Unified Payments Interface (UPI)?,Rs 2 lakh,2024-11,2,Rs 2 lakh (CHANGED? Standard UPI limit is Rs 1 lakh; select categories like capital markets/insurance/tax/hospitals/education allow Rs 2 lakh or Rs 5 lakh)
+PPB-0990,C5.2,figure,What is the per-transaction limit for Immediate Payment Service (IMPS)?,,2024-11,1,
+PPB-0991,C5.2,define,What is the purpose of the 'Signed Intent & QR' feature introduced in UPI 2.0?,,2023-11,1,Provides additional security during payment by verifying the merchant
+PPB-0992,C5.2,time,What is the settlement cycle for Unified Payments Interface (UPI) transactions?,,2023-05 | 2023-11,4,T+1 (claimed; note NPCI operates multiple intraday settlement cycles on T+0/T+1)
+PPB-0993,C5.2,define,What type of payment transaction is Bharat QR primarily designed for?,,2023-11,1,Person to Merchant (P2M) transactions
+PPB-0994,C5.2,who,Which authority regulates USSD-based mobile payment services (*99#) in India?,,2024-05 | 2024-11,3,
+PPB-0995,C5.2,define,Which beneficiary details are required to initiate an IMPS fund transfer using an MMID?,,2024-11,1,
+PPB-0996,C5.2,who,Which network connects ATMs across India under NPCI?,,2024-11,1,NFS (National Financial Switch) operated by NPCI
+PPB-0997,C5.2,incorrect-statement,"Which service among Interoperable Cash Deposit, Mobile Banking Registration, Card-to-Card Transfer, and Personal Loan Disbursement is not a value-added service offered on NFS ATMs?",,2025-11,1,Personal Loan Disbursement
+PPB-0998,C5.2,define,"Which value-added services (such as interoperable cash deposit, card-to-card fund transfer, mobile banking registration, statement request, and Aadhaar seeding) are provided through the National Financial Switch (NFS)?",,2024-05,2,All of the listed services
+PPB-0999,C5.2,define,Why was the National Financial Switch (NFS) created?,,2025-11,1,To facilitate interoperability among bank ATM networks at the national level
+PPB-1000,C5.2,topic,Topic only: Bharat Bill Payment System (BBPS),,2023-05,3,
+PPB-1001,C5.2,topic,Topic only: Bharat QR,,2023-05 | 2023-11,6,
+PPB-1002,C5.2,topic,Topic only: Immediate Payment Service (IMPS),3-4 questions reported,2022-11 | 2023-05 | 2023-11 | 2024-05 | 2024-11,20,
+PPB-1003,C5.2,topic,Topic only: Immediate Payment Service (IMPS).,,2026-11,1,
+PPB-1004,C5.2,topic,Topic only: Mobile Money Identifier (MMID).,,2024-05 | 2024-11 | 2025-05,4,
+PPB-1005,C5.2,topic,Topic only: National Financial Switch (NFS) for ATMs.,,2024-11 | 2025-11,4,
+PPB-1006,C5.2,topic,Topic only: National Financial Switch (NFS) services,,2024-05,3,
+PPB-1007,C5.2,topic,Topic only: National Payments Corporation of India (NPCI).,,2026-05 | 2026-11,4,
+PPB-1008,C5.2,topic,Topic only: Unified Payments Interface (UPI) and its special features,,2023-05 | 2024-11,5,
+PPB-1009,C5.2,topic,Topic only: Unified Payments Interface (UPI) settlement cycle,,2023-05 | 2023-11,6,
+PPB-1010,C5.2,topic,Topic only: UPI 2.0 features,,2023-11 | 2024-11,5,
+PPB-1011,C5.2,topic,Topic only: UPI settlement and transaction cycle.,,2026-11,3,
+PPB-1012,C5.3,figure,What is the USSD short code used for basic feature-phone banking under NUUP in India?,*99#,2026-05,1,not given (*99#)
+PPB-1013,C5.3,topic,Topic only: RBI digital app,,2022-11,2,
+PPB-1014,C6.1,define,Which statements accurately describe technology developments in banking (digital investment and affordable broadband enabling mobile and internet banking)?,,unknown,1,Statements 1 and 2 only
+PPB-1015,C6.2,define,"Evaluate statements on the role of Information Technology in banking, including whether IT is optional, whether incompatible IT frameworks create challenges in bank mergers, and whether IT is limited to communication.",,2025-11,1,Only the statement on bank-merger IT incompatibility is true (raw OCR misprinted II as I)
+PPB-1016,C6.4,topic,Topic only: Business Process Reengineering (BPR) in banking,,2025-05,1,
+PPB-1017,C6.5,incorrect-statement,"Among chatbots, predictive analysis, cryptocurrency, and natural language processing, which technology does NOT directly make use of Artificial Intelligence (AI)?",,2024-05,1,Cryptocurrency
+PPB-1018,C6.5,define,"What category of technology do Alexa, Siri, and Cortana belong to?",,2023-11,1,Virtual Assistant
+PPB-1019,C6.5,define,What is a digital currency issued and guaranteed by a central bank for digital payments called?,,2023-11,1,CBDC (Central Bank Digital Currency)
+PPB-1020,C6.5,define,What is a key characteristic of a central bank digital currency (digital currency)?,,2023-05,1,It is issued and regulated by central banks
+PPB-1021,C6.5,define,What is a key common use of smartwatches as wearable technology?,,2024-05,1,Recording and tracking information for health and fitness
+PPB-1022,C6.5,incorrect-statement,"Which digital currencies among Ripple, e-Rupee, and Litecoin are not Central Bank Digital Currencies (CBDCs)?",,2023-05 | 2023-11,4,Ripple and Litecoin (I and III)
+PPB-1023,C6.5,define,Which emerging technology enables banking services through smart watches?,,2023-11,1,Wearable technology
+PPB-1024,C6.5,incorrect-statement,"Which of the listed items (machine learning, computer vision, natural language processing, remote learning) is NOT a key component of Artificial Intelligence (AI)?",,2024-05,1,Remote learning
+PPB-1025,C6.5,incorrect-statement,"Which of the listed options (Google Glass, smartwatches, CommBadge) is NOT an example of wearable technology?",,2024-05,1,Claimed: All of the above (all listed items are examples of wearable technology)
+PPB-1026,C6.5,define,Which of the listed voice/virtual assistants (such as Siri or Alexa) is classified as a chatbot?,,2024-11,1,
+PPB-1027,C6.5,define,"Which technologies (Natural Language Processing, voice recognition, artificial intelligence) are used to build banking chatbots?",,2023-11,1,"All of the above (NLP, voice recognition, and AI)"
+PPB-1028,C6.5,define,Which technology is used in smart watches for banking and contactless payments?,,2024-05 | 2024-11,3,
+PPB-1029,C6.5,topic,Topic only: Artificial Intelligence (AI) in banking.,,2022-05 | 2023-05,5,
+PPB-1030,C6.5,topic,Topic only: Banking on smartwatches.,,2024-05,1,
+PPB-1031,C6.5,topic,Topic only: Bitcoin,,2023-05 | 2023-11,3,
+PPB-1032,C6.5,topic,Topic only: Blockchain in banking.,,2023-05,3,
+PPB-1033,C6.5,topic,Topic only: Central Bank Digital Currency (CBDC),,2024-05,2,
+PPB-1034,C6.5,topic,Topic only: chatbot technology in banking,,2023-11,2,
+PPB-1035,C6.5,topic,Topic only: Chatbots in banking.,,2024-11 | 2026-11,6,
+PPB-1036,C6.5,topic,Topic only: Cloud computing in banking.,,2025-11,1,
+PPB-1037,C6.5,topic,Topic only: digital currency and cryptocurrency,,2022-11 | 2023-05 | 2023-11 | 2024-11,11,
+PPB-1038,C6.5,topic,Topic only: e-Rupee and Central Bank Digital Currency (CBDC),,2024-05,6,
+PPB-1039,C6.5,topic,Topic only: examples of digital currency,,2023-05 | 2023-11,3,
+PPB-1040,C6.5,topic,Topic only: robotics technology in the banking sector,,2023-05 | 2023-11,3,
+PPB-1041,C6.5,topic,Topic only: smart watch / wearable technology in banking,,2023-11 | 2024-05,6,
+PPB-1042,C7.1,define,"Which risks (investment loss, reputational damage, critical data loss, customer compensation) can arise from cyberattacks on banks?",,2023-11,1,All four risks apply
+PPB-1043,C7.1,define,"Which statements accurately highlight the importance of data and software controls in a bank (impact on decision-making, havoc from erroneous data, and fraud enabled by weak controls)?",,unknown,1,All of the above
+PPB-1044,C7.1,define,"Which types of business and financial risks do banks face as a result of cyber-attacks (such as loss of productivity, business disruption, investigation costs, customer compensation, reputational loss, and regulatory penalties)?",,2024-05 | unknown,2,"Productivity loss, business disruption, investigation costs, customer compensation, reputational loss, regulatory penalties"
+PPB-1045,C7.2,incorrect-statement,"Among vishing, mishing, phishing, and whaling, which term is NOT a recognised cyberattack?",,2024-05,1,Mishing
+PPB-1046,C7.2,define,What is phishing in the context of banking cybercrime?,,2023-11,1,Sending spoofed emails to extract confidential customer details
+PPB-1047,C7.2,define,What is the main effect of a Distributed Denial of Service (DDoS) attack on a target banking system?,,2024-05,1,"Disruption of services, making them unavailable to legitimate users"
+PPB-1048,C7.2,define,"Which control weaknesses facilitate computer fraud in banks (inadequate control over data/media, easy access mechanisms, and inadequate control over outputs)?",,unknown,1,All of the above
+PPB-1049,C7.2,incorrect-statement,Which statement about a Distributed Denial of Service (DDoS) attack is incorrect?,,2024-05,1,
+PPB-1050,C7.2,incorrect-statement,"Which statement regarding fraudulent transactions in computerised banking systems (utility programs bypassing validation, unauthorised file manipulation, unauthorised post-entry amendments) is NOT true?",,unknown,1,Only statement iii
+PPB-1051,C7.2,define,Which type of cyberattack uses a botnet of compromised systems to flood a single target and disrupt service?,,2024-05,1,DDoS (Distributed Denial of Service)
+PPB-1052,C7.2,topic,Topic only: Distributed Denial of Service (DDoS) attack.,,2024-05,1,
+PPB-1053,C7.2,topic,Topic only: Phishing attacks.,,2023-05 | 2023-11 | 2026-05 | 2026-11,8,
+PPB-1054,C7.2,topic,Topic only: Smishing (SMS phishing).,,2023-05 | 2023-11 | 2024-05 | 2025-11,9,
+PPB-1055,C7.2,topic,Topic only: Social engineering in cybersecurity.,,2023-05,3,
+PPB-1056,C7.2,topic,Topic only: Vishing (voice phishing).,,2023-11 | 2025-11,4,
+PPB-1057,C7.3,define,"Which administrative controls apply to computerised customer accounting in banks (policies and responsibilities, limit/balance validation, stop-payment/PDC/stale cheque validation, and sensitive parameter validation)?",,unknown,1,All of the above
+PPB-1058,C7.3,topic,Topic only: Firewall in bank network security.,,2026-05,1,
+PPB-1059,C7.4,topic,Topic only: Letter of audit.,,2026-05,1,
+PPB-1060,C7.5,topic,Topic only: Information System (IS) Audit and audit trails.,,2025-05 | 2025-11,3,
+PPB-1061,C7.6,define,"Which security measures should a bank enforce to protect computer resources, systems, and data integrity (least-privilege access, periodic modem password changes, restricted maintenance, periodic internal audit review of access, and CISO oversight)?",,2023-11,1,"All five measures (I, II, III, IV, V)"
+PPB-1062,C7.6,topic,Topic only: Biometric security features.,,2024-11,2,
+PPB-1063,C7.6,topic,Topic only: data masking,,2024-05,1,
+PPB-1064,C7.6,topic,Topic only: Honeypot in cybersecurity.,,2023-05 | 2023-11,3,
+PPB-1065,C7.6,topic,Topic only: IT security and security systems in banks,,2023-05 | 2023-11,6,
+PPB-1066,C7.6,topic,Topic only: private keys in cryptography/IS security,,2022-05 | 2022-11,2,
+PPB-1067,C7.7,define,"In a smishing/vishing fraud where a victim calls back a phone number given in a fraudulent text, what response system is typically heard?",,2023-11,1,Automated voice response system
+PPB-1068,C7.7,define,What is a Smishing attack in cybersecurity?,,2024-05,1,Fraudulent SMS messages used to trick users into revealing personal details
+PPB-1069,C7.7,define,Why is it important for bank IT employees to be aware of common patterns of IT attacks?,,2025-11,1,To familiarize themselves with attacker profiles
+PPB-1070,C7.7,topic,Topic only: Cyber frauds in banking.,,2024-05,1,
+PPB-1071,C7.9,compare,What is the difference between Recovery Point Objective (RPO) and Recovery Time Objective (RTO) in disaster recovery?,,2026-11,3,
+PPB-1072,C7.10,topic,Topic only: Digital Signature.,,2022-05 | 2022-11,2,
+PPB-1073,C7.11,define,What were the key recommendations of the G. Gopalakrishna Committee (2010) on Information Security and Cyber Fraud in banks?,,2024-05,1,"Separate information security group, enterprise-wide classification scheme, Board-approved IT policies"
+PPB-1074,C7.11,incorrect-statement,"Which item is NOT a guideline issued by RBI in its 'Guidelines on Information Security, Electronic Banking, Technology Risk Management and Cyber Frauds' to commercial banks?",,2025-11,1,Allowing unrestricted access to media without any security controls
+PPB-1075,C7.12,define,What does the cybersecurity platform acronym SIEM stand for?,,2023-11,1,Security Information and Event Management
+PPB-1076,C8.1,topic,Topic only: Cybercrime and technology-related frauds.,,2024-05,3,
+PPB-1077,C9.1,define,"Does redeeming an e-RUPI e-voucher require digital payment apps, internet banking, or cards?",,2023-11,1,"None of the above (e-RUPI can be redeemed without a card, digital payment app, or internet banking)"
+PPB-1078,C9.1,incorrect-statement,"Does redeeming an e-RUPI prepaid voucher require internet banking, a credit/debit card, or a mobile banking app?",,2024-05,1,"None of these are required (redeemed via SMS/QR code without card, app, or internet banking)"
+PPB-1079,C9.1,topic,Topic only: e-RUPI digital payment voucher,,2023-05 | 2023-11,3,
+PPB-1080,C9.1,topic,Topic only: e-RUPI digital voucher.,,2024-05 | 2026-05,3,
+PPB-1081,C9.2,incorrect-statement,Evaluate statements distinguishing FinTech from RegTech and the benefits of bank-FinTech collaboration.,,2025-11,1,Only statement III is true (statements I and II swapped FinTech and RegTech definitions)
+PPB-1082,C9.5,define,How does data sharing take place between banks and financial institutions under the Account Aggregator framework?,,2026-05,1,
+PPB-1083,C9.5,define,How does the customer consent mechanism work under the Account Aggregator (AA) framework?,,2026-05,1,
+PPB-1084,C9.5,incorrect-statement,"Identify the incorrect statements about Account Aggregators (NBFC-AA regulated by RBI, explicit customer consent, retrieving data from FIPs, and prohibition on storing customer data).",,2023-11,1,"Statements II, III, and VI are incorrect (AAs are RBI-regulated, cannot share without consent, and cannot store data)"
+PPB-1085,C9.5,define,What is the role of an Account Aggregator (AA)?,,2026-05,1,
+PPB-1086,C9.5,topic,Topic only: Account Aggregator (AA) framework.,,2026-05,1,
+PPB-1087,D1.1,define,"Which ethical principle requires treating all people with equal respect regardless of gender, race, or origin?",,2024-05,1,Dignity
+PPB-1088,D1.1,define,"Which statements accurately define the term 'Ethics' (moral standards acceptable in society guiding human behaviour, moral duties, and principles of conduct—not solely legal compliance)?",,2023-11 | 2025-11,2,Discipline of good/bad and moral duties; principles of conduct and society's moral standards guiding human behaviour
+PPB-1089,D1.1,topic,Topic only: Bank Ethics Committee.,,2024-05 | 2024-11,4,
+PPB-1090,D1.1,topic,Topic only: Ethics and values.,,2023-05 | 2025-05,4,
+PPB-1091,D1.1,topic,Topic only: Ethics in banks and financial institutions (general / mixed questions).,,2022-05 | 2022-11 | 2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,24,
+PPB-1092,D1.1,topic,Topic only: Internal and external dimensions of ethics.,,2023-05 | 2023-11,3,
+PPB-1093,D1.2,define,What is business value in the context of banking ethics?,,2024-05 | 2024-11,2,
+PPB-1094,D1.2,compare,What is the difference between business ethics and business values?,,2024-05,1,"Business ethics determines what is morally correct, whereas business values determine what an organisation wants to do or achieve"
+PPB-1095,D1.2,define,Which core values are emphasised by business ethics?,,2023-05,1,Honesty and integrity
+PPB-1096,D1.2,topic,Topic only: Business values in ethics.,,2024-11,2,
+PPB-1097,D1.3,define,"Evaluate statements on the evolution of business ethics and corporate governance in India (1980s corrupt practices, formal accountability/oversight systems, and impact of SEBI 1992 and Clause 49 in 2005).",1980s; 1992; Clause 49; 2005,2025-11,1,"Statements I and II are correct (SEBI and Clause 49 strengthened, not decreased, business ethics)"
+PPB-1098,D1.3,incorrect-statement,"Which item among honesty/integrity, profit maximisation, fairness/transparency, and social responsibility is NOT typically considered a component of business ethics?",,2023-05,1,Profit maximisation
+PPB-1099,D1.3,define,Which statement accurately describes the scope of business ethics?,,2024-05,1,Business ethics encompasses controversial subjects and concerns in business practices
+PPB-1100,D1.3,define,"Which statements accurately describe the principles of business ethics (dignity as treating all with respect, honesty as truthfulness building trust, vs fairness wrongly defined as giving everyone what they desire)?",,2025-11,1,Statements I (Dignity) and III (Honesty) only
+PPB-1101,D1.3,topic,Topic only: Business ethics and values.,,2022-05 | 2023-11,4,
+PPB-1102,D1.3,topic,Topic only: Code of conduct in business ethics.,,2026-11,1,
+PPB-1103,D1.3,topic,Topic only: Ethical business and business ethics.,,2022-11 | 2023-05 | 2024-05 | 2024-11 | 2026-11,10,
+PPB-1104,D1.4,case,What ethical action should a bank's marketing team take if promotional material exaggerates product benefits and downplays risks?,,2023-05,1,Revise the promotional materials to accurately reflect the product's benefits and risks
+PPB-1105,D1.4,topic,Topic only: Principles of ethics.,,2026-11,1,
+PPB-1106,D1.5,define,How is the claim that 'Business Ethics is all about good people giving sermons to bad people' classified in business ethics?,,2024-05,1,A myth
+PPB-1107,D1.6,topic,Topic only: Ethics in banking and customer relationships.,,2022-11 | 2026-05,3,
+PPB-1108,D1.8,topic,Topic only: Enron case study in business ethics.,,2024-05,3,
+PPB-1109,D1.9,incorrect-statement,Which listed factor did NOT contribute to the 2007–08 Global Financial Crisis?,2007-08,2024-05,1,Prudent risk practices adopted by Fannie Mae and Freddie Mac
+PPB-1110,D1.10,define,What are the key learnings from the Satyam corporate fraud case regarding industry impact and crisis management?,,2024-05,1,"Industry reputation was damaged, and post-crisis handling was extremely important"
+PPB-1111,D1.10,define,What lesson does the Satyam case study provide regarding the effectiveness of external auditors in detecting fraudulent practices?,,2023-11,1,Auditors with strong audit skills may still be ineffective or complicit
+PPB-1112,D1.10,topic,Topic only: Satyam Computer Services corporate fraud case study and lessons.,,2023-05 | 2023-11 | 2024-05 | 2026-05,12,
+PPB-1113,D2.1,define,"As standards considered desirable by all, how are values characterised in terms of number and stability?",,2023-11,1,Relatively few
+PPB-1114,D2.1,define,"Evaluate statements describing values (internalised standards for evaluating what is desirable, subjectivity of true values, and early learning from family/society).",,2025-11,1,Only statement I (internalised standards evaluating what is desirable)
+PPB-1115,D2.1,order,"In the hierarchy of life purpose taught in banking ethics, which stage forms the initial starting point (Self, Family, Society, or Religion)?",,2025-11,1,Self
+PPB-1116,D2.1,define,Which statement accurately describes the nature and scope of values?,,2024-05,1,"Values can be personal, cultural, or corporate"
+PPB-1117,D2.1,topic,Topic only: Code of Conduct.,,2022-05 | 2022-11,2,
+PPB-1118,D2.2,define,Which statement accurately describes social and organisational norms?,,2024-05,1,Norms are inconsistent and vary across different social groups
+PPB-1119,D2.3,define,How are beliefs defined in relation to human thought and behaviour?,,2024-05,1,Standards of thought that may influence behaviour but lack a clear definition
+PPB-1120,D2.3,define,"Which statements accurately describe beliefs (thoughts considered true by an individual that form a fundamental part of personality and identity, not easily changed superficial opinions)?",,2025-11,1,Statements I and III (thoughts considered true; fundamental part of personality and identity)
+PPB-1121,D2.4,define,Which statement accurately describes core values?,,2024-05,1,Core values guide behaviour and serve as fundamental beliefs
+PPB-1122,D2.4,topic,Topic only: Classification of values in ethics.,,2025-05 | 2026-11,2,
+PPB-1123,D2.4,topic,Topic only: Instrumental values in ethics.,,2026-11,1,
+PPB-1124,D2.4,topic,Topic only: Terminal values in ethics.,,2026-11,3,
+PPB-1125,D2.5,define,Which statement accurately describes morals?,,2024-05,1,Morals are internalised principles that shape our responses to situations
+PPB-1126,D2.5,topic,Topic only: Lawrence Kohlberg's stages of moral development.,,2024-05,3,
+PPB-1127,D2.5,topic,Topic only: Moral Judgement Theory.,,2022-11,2,
+PPB-1128,D2.6,define,How does the uniqueness of individual values operate within an organisation?,,2024-05,1,Individual values vary from person to person and can lead to different interpretations and actions
+PPB-1129,D2.7,define,What does individual responsibility encompass in workplace ethics?,,2024-05,1,"Moral, legal, and mental accountability"
+PPB-1130,D2.7,define,Which statement best explains the meaning of responsibility?,,2024-05,1,It makes an individual accountable for their actions
+PPB-1131,D2.7,define,Which term refers to the philosophy governing an individual's personal beliefs about morality and right or wrong behaviour?,,2023-11 | 2024-05,2,Personal ethics
+PPB-1132,D2.7,topic,Topic only: Personal ethics.,,2022-05 | 2023-05 | 2023-11,7,
+PPB-1133,D2.8,topic,Topic only: Golden Rule of ethics.,,2022-05,1,
+PPB-1134,D2.11,case,"In a case where a supervisor asks a bank employee to approve an ineligible loan for a close friend, which statements capture the ethical dilemma (financial hardship to the friend vs breach of lending policy)?",,2023-05,1,Statements II and III
+PPB-1135,D2.11,case,"In a case where a wealthy client offers a bribe to a bank manager to alter financial records for tax evasion while superiors want to keep the account, which statements represent the ethical dilemma?",,2023-05,1,Statements I and III
+PPB-1136,D2.11,define,Which three classic thinking approaches are used to resolve ethical dilemmas?,,2024-05,1,"End-result, rule-based, and care-based thinking"
+PPB-1137,D2.11,topic,Topic only: Case study questions on banking ethics.,,2024-05 | 2026-11,5,
+PPB-1138,D2.11,topic,Topic only: Ethical dilemmas.,,2023-05,3,
+PPB-1139,D2.12,define,"In ethical decision-making, whose interests must be balanced beyond solely financial gains for shareholders?",,2023-05,1,Broader stakeholders beyond shareholders and financial gains
+PPB-1140,D3.1,case,"In a banking scenario, when is insider trading most likely to occur?",,2023-11,1,When employees knowingly sell a borrower company's stock just before its bank account becomes an NPA
+PPB-1141,D3.1,define,"What is the buying or selling of a publicly traded company's securities by someone possessing material, non-public information called?",,2023-05 | 2023-11,2,Insider trading
+PPB-1142,D3.1,topic,Topic only: Insider trading.,,2022-11 | 2023-05 | 2023-11 | 2026-11,8,
+PPB-1143,D3.2,define,Which term refers to information relating to a company's intellectual property rights and trade secrets?,,2025-11,1,Proprietary data
+PPB-1144,D3.7,who,"Between which pairs of parties can conflicts of interest arise in banking (bank and clients, among employees, or between an employee and a client)?",,2024-05,1,All of the above
+PPB-1145,D3.7,case,"How should bank decision-makers act when a senior executive pushes a personally connected technology vendor despite better, cheaper alternatives?",,2023-05,1,"Follow a transparent vendor selection process considering cost, quality, and personal relationships"
+PPB-1146,D3.7,case,What is the ethical course of action when a bank manager's close relative applies for a large business loan?,,2023-05,1,Disclose the conflict of interest to the bank's ethics committee and recuse themselves from the decision
+PPB-1147,D3.7,topic,Topic only: Conflict of interest in banking ethics.,,2024-05 | 2025-11,4,
+PPB-1148,D3.8,topic,Topic only: Accounting Standard 18 (AS 18 — Related Party Disclosures),AS 18,2022-05 | 2022-11,3,
+PPB-1149,D3.8,topic,Topic only: Accounting Standard AS 18 (Related Party Disclosures).,,2022-05,2,
+PPB-1150,D4.1,define,What positive outcomes does strong work ethics help achieve in an organisation?,,2025-05,1,
+PPB-1151,D4.1,topic,Topic only: Work ethics and ethics at the workplace.,,2022-05 | 2022-11 | 2024-05 | 2025-05,6,
+PPB-1152,D4.5,define,"What are the major causes of unethical behaviour at the workplace (lack of a code of ethics manual, lack of fear of action, and unrealistic targets)?",,2023-11,1,All of the above
+PPB-1153,D4.5,case,What ethical step should a bank take when employees remain unaware of a new code of ethics and continue unethical behaviour?,,2023-05,1,Conduct mandatory ethics training sessions for all employees to familiarise them with the code
+PPB-1154,D4.5,define,What is the likely ethical consequence when employees focus solely on achieving quantitative targets?,,2025-11,1,Encouragement of unethical means to achieve short-term gains
+PPB-1155,D4.8,define,What is the recommended approach to handling ethical lapses within an organisation's culture?,,2025-11,1,Segregate unethical practices by severity and implement proportionate measures while restoring employee confidence and support
+PPB-1156,D4.9,define,Which managerial instructions is a bank employee ethically obligated to follow?,,2024-05,1,Only legal instructions should be followed
+PPB-1157,D4.10,case,What ethical step should a bank employee take after discovering senior executives involved in embezzlement and fraud while fearing retaliation?,,2023-05,1,"Share the evidence anonymously with regulatory authorities (Note: RBI's Protected Disclosures Scheme does not entertain anonymous complaints, though it keeps complainant identity confidential)"
+PPB-1158,D4.10,define,Which workplace ethics concept addresses a bank employee who discovers a colleague's fraud but hesitates to report it out of fear of retaliation?,,2023-05,1,Whistleblower protection
+PPB-1159,D5.1,define,"Evaluate statements on ethics in banking technology (importance of IT team ethics for sensitive customer data, need for periodic employee ethics training, and relevance of IPR).",,2025-11,1,Only statement I is true (IT team ethical conduct is crucial because they handle sensitive customer information)
+PPB-1160,D5.1,define,"Evaluate statements on the ethical responsibilities of IT professionals in banking (hardware/software maintenance only, limiting ethics training to IT staff, and staying aware of prevalent cybercrimes and attack patterns).",,2025-11,1,Only statement III is true (IT professionals must stay aware of prevalent cybercrimes and attack patterns)
+PPB-1161,D5.2,topic,Topic only: data leak and data privacy,,2023-05 | 2023-11,3,
+PPB-1162,D5.2,topic,Topic only: Justice B.N. Srikrishna Committee on data protection.,,2024-05,3,
+PPB-1163,D5.3,incorrect-statement,"Which statements regarding Intellectual Property Rights (IPRs) in technology — intangibility of IP, 20-year patent term, and copyright coverage of software — are true?",20 years patent term,2025-11,1,Only statement II (patents give exclusive rights for around 20 years) is true (source numbering garbled as I)
+PPB-1164,D5.3,topic,Topic only: Patent and Intellectual Property Rights (IPR).,,2026-11,2,
+PPB-1165,D5.4,time,What is the statutory duration of patent protection in India?,,2024-11,2,
+PPB-1166,D5.4,time,What is the validity period (term) of a patent in India?,20 years,2024-11,2,20 years
+PPB-1167,D5.4,topic,Topic only: Patents.,,2025-11,1,
+PPB-1168,D5.5,define,"Which aspects are relevant to ethics in information security (familiarising employees with attacker profiles, advising on prevalent cybercrime types, and identifying potential cyber threats)?",,2023-11,1,"All three aspects (I, II, III)"
+PPB-1169,D5.5,topic,Topic only: Information security ethics.,,2023-05 | 2023-11,3,
