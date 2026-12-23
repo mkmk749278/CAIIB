@@ -1,6 +1,6 @@
 # C08 · "The Ratios a Banker Looks At" · CLASS EDITION (c1, rewritten for the ear, with cue sheet)
 
-- Status: **c2 (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2 asked
+- Status: **c2.1 LOCKED (23 Dec 2026)** · from Gemini r2 (`research/abm/inbox/gemini_ABM_SCRIPT_C08_r2.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 7.5, rewritten in plain words; r2: 8 / 9 / 9 / 9, fixed
 - Syllabus: C2.4, C2.5 (ratio analysis, DuPont). Facts with opened sources: `gemini_ABM_SCRIPT_C08_r2_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Sina Commercial Bank, Barshi: Rukmini, Meghana; Siddheshwar Gears.
@@ -52,7 +52,7 @@ N011 · Are they breaking a rule, asks Omkar. It is below one point three three.
 
 > 1 S: "Omkar pointing at 1.25 vs 1.33 on the sheet"
 
-N012 · No. One point three three comes from the Second Method of Lending, where one quarter of the current assets must be paid from long-term money. It is a yardstick, not a law.
+N012 · No. One point three three comes from the Second Method of Lending, where one quarter of the current assets must be paid from long-term money. Three quarters are left for the current liabilities, and four divided by three is one point three three. It is a yardstick, not a law.
 
 > 1 C: "1.33 Current Ratio = Second Method of Lending yardstick (25% NWC), NOT a law"
 
@@ -184,7 +184,7 @@ N044 · On top goes the cash that the company has for it: profit after tax, plus
 
 > 1 N: "Depreciation is non-cash — added back to find real cash available"
 
-N046 · For Sarang Pumps, one hundred fifty, plus eighty, plus seventy. Three hundred.
+N046 · For Sarang Pumps, profit after tax is one hundred fifty, depreciation eighty, and interest seventy. Together, three hundred lakh rupees.
 
 > 1 G: "Cash available = 150 + 80 + 70 = ₹300 L"
 
@@ -260,7 +260,7 @@ N064 · Forty-six days in the shed and forty-one with the dealers. For eighty-se
 
 N065 · A borrower's debtors turnover was six last year, and this year it is nine. Take three hundred sixty days in the year. How many days did his customers take then, and how many now?
 
-> 1 C: "Debtors turnover: 6 → 9 · 360-day year · Days then? Days now?" · H: 12 s
+> 1 C: "Debtors turnover: 6 → 9 · 360-day year · Days then? Days now?" · H: 15 s
 
 N066 · Sixty days then, and forty now. A higher turnover means faster money. And look at the days in the year: some papers say three hundred sixty and some three hundred sixty-five. Use what the question gives.
 
@@ -268,7 +268,7 @@ N066 · Sixty days then, and forty now. A higher turnover means faster money. An
 
 ## What Does It Earn: Margin, ROCE, ROE, and DuPont
 
-N067 · The fifth and last question: how much do you earn on the money inside this business? For this we need three small divisions.
+N067 · The fifth and last question: how much do you earn on the money inside this business? We find out in three steps.
 
 > 1 S: "Vaishali asking Tejal: 'How well does Sarang Pumps earn on its capital?'"
 
@@ -280,7 +280,7 @@ N069 · Next is Return on Capital Employed, ROCE. It is EBIT divided by all the 
 
 > 1 C: "ROCE = EBIT ÷ (TNW + Long-Term Debt) × 100"
 
-N070 · Six hundred fifty plus three hundred twenty is nine hundred seventy lakh rupees.
+N070 · The net worth is six hundred fifty, and the long-term debt three hundred twenty. Together, nine hundred seventy lakh rupees.
 
 > 1 B: "Capital Employed = ₹650 L + ₹320 L = ₹970 L · EBIT = ₹270 L"
 
@@ -316,7 +316,7 @@ N078 · Now to Barshi, to Sina Bank. Rukmini is the branch manager and Meghana i
 
 N080 · Question one: the company has current assets of two hundred lakh rupees and current liabilities of one hundred. It pays twenty lakh to a supplier in cash. Does the current ratio go up or down? And what if the current assets were only eighty?
 
-> 1 C: "Case Q1 · CR = 200 ÷ 100 = 2.00 (pay ₹20 L cash) vs Weak firm CR = 80 ÷ 100 = 0.80 (pay ₹20 L cash)" · H: 20 s
+> 1 C: "Case Q1 · CR = 200 ÷ 100 = 2.00 (pay ₹20 L cash) vs Weak firm CR = 80 ÷ 100 = 0.80 (pay ₹20 L cash)" · H: 26 s
 
 N081 · With two hundred, it becomes one hundred eighty divided by eighty. From two, it goes up to two point two five.
 

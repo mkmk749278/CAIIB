@@ -1,0 +1,150 @@
+<title>C20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Chapter 1 · Disbursal of Loans and End-Use Controls + Chapter 2 · Consortium Lending and Multiple Banking Arrangements + Chapter 3 · Loan Syndication + Chapter 4 · Straight-Through Loan Processing and Credit Underwriting Engines (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "Sarang Pumps' loan is approved, signed and registered. Mr. Mohite walks in smiling, with one small request. Please put the one crore rupees into the company's current account today, he says. I will pay the machine supplier myself. The papers are in order and the charges are with the Registrar of Companies and with CERSAI. So can Omkar press the button? He does not. He closes the payment screen and takes out one sheet of paper, his checklist before payment. A good sanction can still turn into a bad loan in the five minutes it takes to pay. Today we follow the money. First, how one branch pays it out. Then what changes when many banks share one borrower, when an arranger builds a big loan, when a computer decides, and when a bank and a finance company lend together. Five things must be ready before Omkar pays. One, the borrower and the guarantors accept the sanction letter in full. They sign the copy, and they add no conditions of their own. Two, the loan and security papers are signed and stamped, and the charge is registered. We did both in the last two classes. Three, the owner's own money, the margin. The winding machine costs one crore twenty-five lakh rupees, and the bank gives one crore. Mr. Mohite must bring his twenty-five lakh first, or at least side by side with the bank's money. Why first? Suppose the bank pays, and next week he has no cash. The machine is half paid, and the bank's money is stuck in it. Four, insurance on the machine, with the bank's name in the policy. And five, the permissions: factory licence, pollution consent, whatever the unit needs to run. All five are ready. So why does Omkar still refuse to put the money into the current account? Because in the current account, it mixes with everything else. It can go to an old debt, a family expense, or a sister company, and the bank will not see it. So the bank pays the supplier directly, against the invoice, after checking the supplier's bank details. It can go by RTGS, by NEFT, or by an account payee demand draft. What if the loan is for a building that takes nine months? Then the bank does not pay everything on day one. It pays in stages. Before each stage, Omkar takes two certificates. A Chartered Accountant says how much has been spent so far. A Chartered Engineer says how much has been built. And the work does not end with the payment. A few days later, Omkar goes to Shiroli to see the machine. He matches the serial number on the machine with the invoice. He checks that it is installed and running, and that the bank's name board is there. At another branch, the manager puts an equipment loan of thirty lakh rupees into a good customer's current account. The customer has promised to pay the supplier that evening. Is this all right? No. Even with a good customer, the bank pays the seller. Until now it was one bank and one loan. Now a bigger file comes from the regional office. Shivneri Steels needs eighty crore rupees for working capital. For one bank, that is too much risk on a single borrower. So several banks lend to it. They can do this in two ways: as a Consortium, or as Multiple Banking. In a consortium, the banks form one group. One of them leads, and it is usually the bank with the biggest share. They judge the borrower together, sign joint papers, and meet regularly. They share the security pari passu. That means equal footing: each bank gets its part according to its share of the loan. In multiple banking, every bank works alone. It makes its own appraisal, signs its own agreement and takes its own security. Suppose four banks have given limits to the same company. Is it a consortium? Not from this alone. Without a formal agreement, a lead bank and joint papers, it is multiple banking. This is where trouble hides. If the banks do not talk to each other, a clever borrower can show the same stock to two of them, or hide his overdue bills from the third. So RBI makes them talk. These duties are for both, consortium and multiple banking. First, a declaration. The borrower writes down every loan he has from every other lender. When? Before any new facility. And from an existing borrower too, when his limits are five crore rupees or more, or when the bank knows that he borrows elsewhere. Five crore is also the amount from which banks report a borrower to CRILC, RBI's database of large loans. Second, the banks tell each other how the account is running, at least once in every quarter. Third, a certificate from a professional, preferably a Company Secretary, a Cost Accountant or a Chartered Accountant. It says that the borrower follows the laws and rules that apply to him. And fourth, the bank must use the reports of the credit information companies, not only what the borrower tells it. One more duty. The borrower has loans in dollars, and nothing protects him if the rupee falls. Somebody must watch this risk for all the banks. In a consortium, the leader does it. In multiple banking, the bank with the largest exposure. From these duties, exams ask three figures most: five crore for the declaration, every quarter for the exchange, and a professional for the certificate. Now a different need. Shivneri Steels wants a new plant, and one term loan of six hundred crore rupees for it. Here the usual way is Loan Syndication. The borrower gives the job to one institution, the Mandated Lead Arranger. It plans the loan, fixes the price, and invites other lenders to take a part. To invite them, it prepares a confidential book on the borrower: the accounts, the project, the risks and the security. This book is called the Information Memorandum. When the lenders agree, all of them sign one common loan agreement. The arranger earns a fee for bringing them together. There are three kinds of syndication. In each one, ask who suffers if not enough lenders come. In Underwritten syndication, the arranger promises the full amount. If the lenders bring only four hundred eighty crore out of six hundred, the arranger must lend the missing one hundred twenty crore itself. In Best-Efforts syndication, the arranger only promises to try. If four hundred eighty crore comes, that is all the borrower gets. In a Club Deal, three to five banks that know the borrower well share the loan among themselves. The parts are nearly equal, and so are the fees. How is this different from a consortium? A consortium usually looks after a running business, year after year, under a lead bank. A syndication is mostly one large term loan, built once by an arranger. One RBI rule has a surprise here. When a bank sells a loan to another lender, it must normally first keep it in its own books for some time. This is the Minimum Holding Period. In a syndication, the arranging bank passes parts of the loan to the other lenders. This rule does not apply to that. From six hundred crore, come down to five lakh. A shop owner wants to add a second counter. If Omkar spent five days on every such file, the branch would do nothing else. So for small, similar loans, banks use Straight-Through Processing, STP for short. The computer takes the application from start to finish, with little or no work by hand. It suits MUDRA loans, personal loans and small working capital loans. Every applicant is judged by the same rules, and it does not matter which town he applies from. Behind it is a Credit Underwriting Engine. Let us watch it decide one loan. First it collects the facts from their source: the identity check, the bank statements with the customer's consent, the GST returns, the income tax returns, and the credit score. Then come the rules. Age, minimum score, blacklist, policy limits. If one fails, the application stops there. This part is called the Business Rules Engine. Next comes the Scorecard. It weighs the cash flow and the repayment record, and it gives the amount and the interest rate. If the loan is approved, the customer gets a Key Facts Statement with the interest, the fees and the yearly cost. He signs online and sets up his repayment. This is a small working capital loan, not a machine loan with a seller to pay, so the money can go straight to his own account. An STP engine approves a loan in eight minutes. A student says the bank must have skipped the identity and credit checks. Is he right? No. Every check was done. The computer did them, instead of a clerk with paper. A good bank also watches the machine. It tests the model from time to time, it can explain why someone was refused, and it sends doubtful cases to an officer."}]}, {"file": "part_2.mp3", "section": "Chapter 5 · Co-Lending Arrangements under RBI's Two Thousand Twenty-Six Rules + Chapter 6 · Case Study: Bhandara Commercial Bank + Closing & Homework (N067–N105)", "turns": [{"speaker": "Teacher", "first": "N067", "last": "N105", "text": "The last way of sharing is new, and the exam likes new things. It is co-lending: two lenders give one loan together, each from its own money. RBI's present rules came into force on the first of January, two thousand twenty-six. Who can join? Three groups. Commercial banks, but not Small Finance Banks, Local Area Banks or Regional Rural Banks. Then the All-India financial institutions. And the non-banking finance companies, NBFCs for short, with housing finance companies among them. Do these rules also cover a consortium, multiple banking or a syndication? No. RBI keeps all three outside. Now the rules, first three with a number. Each lender must keep at least ten per cent of every loan in its own books. One of the two gives the loan first. The other has already promised to take its share. That share must be in its books within fifteen calendar days of the payment to the borrower. The lender that starts the loan may promise to cover some of its partner's losses. This is a Default Loss Guarantee, and it cannot cross five per cent of the loans outstanding. All the money, going out and coming back, moves through one escrow account with a bank. An escrow account is a separate account that can be used only for this purpose. If one lender marks the borrower as overdue or as a bad loan, the other must do the same. And it must be told by the end of the next working day. And the borrower sees only one interest rate. It is the blended rate: each lender's rate, counted according to its share of the money. Let us work one. A bank gives eighty per cent of the loan at nine per cent interest. Its partner NBFC gives twenty per cent at fourteen. What does the borrower pay? The bank's part: zero point eight times nine is seven point two. The partner's part: zero point two times fourteen is two point eight. Add them: ten per cent. Now you. The bank gives seventy-five per cent at ten. The NBFC gives twenty-five per cent at sixteen. What is the blended rate? Zero point seven five times ten is seven point five. Zero point two five times sixteen is four. Together, eleven point five per cent. Now all of it in one file. At Bhandara Commercial Bank, Chief Manager Ramling and Credit Officer Manjula have a busy customer. His name is Kailash, and he runs Kailash Cold Chain. We take his requests one at a time. First, he wants a loan of sixty lakh rupees for a compressor, paid into his current account, so that he can bargain with the supplier. Question one: should Manjula put the sixty lakh into his current account? No. He brings his margin, and the bank pays the supplier directly. After that, someone goes and sees the compressor. Second, three banks have each given him four crore rupees for working capital, on separate papers and without a lead bank. Question two: are these three banks a consortium? And how often must they tell each other about his account? They have no lead bank and no common agreement, so it is multiple banking. They must exchange information at least once a quarter. Third, he has asked a large bank to arrange a term loan of five hundred crore rupees on a best-efforts basis. Question three: lenders bring only four hundred crore out of the five hundred. Must the arranger give the rest? No. Best efforts means he only had to try. In an underwritten deal, he would pay the hundred crore. And the bank has its own plan: co-lending with an NBFC. The bank gives ninety per cent at nine per cent interest, and the NBFC ten per cent at fifteen. The NBFC starts the loan. It offers to cover eight per cent of the losses, and it will pass on the bank's share on day twenty. So, question four. Bank ninety per cent at nine, NBFC ten per cent at fifteen, loss cover eight per cent, and the share moves on day twenty. What is the blended rate? And which two RBI rules does this plan break? Zero point nine times nine is eight point one. Zero point one times fifteen is one point five. So the rate is nine point six per cent. The ten per cent share is fine. But eight per cent of loss cover is above five. And day twenty is later than day fifteen. Four things from memory. Whom does the bank pay for a machine? What makes a group of banks a consortium? Who fills the gap in an underwritten syndication? And in co-lending, how much must each lender keep, and by which day must the share move? The seller, directly. A formal agreement, a lead bank and joint papers. The arranger. And each lender keeps ten per cent, and the share moves within fifteen days. The money is out now. How will the branch know, month after month, that the loan is still healthy? Omkar clips the payment slip into the file. Next time we follow Sarang Pumps through the months after the money goes out."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
 # C25 · "Evening of the Thirty-First: Warning Buckets, NPA Classes, and Provisions" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C25_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 8.5 / 9 / 9 / 9, fixed
 - Syllabus: C8.1 SMA, NPA, asset classes, provisioning. Facts with opened sources: `gemini_ABM_SCRIPT_C25_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Dudhganga Commercial Bank, Balapur: Sulochana, Bajirao; Gajanan Spinning Mills.
@@ -40,7 +40,7 @@ N018 · Late up to thirty days, it is SMA zero. More than thirty and up to sixty
 
 > 1 C: "SMA-0: up to 30 days · SMA-1: over 30, up to 60 · SMA-2: over 60, up to 90"
 
-N010 · Now count with Faizan. Thirty days from thirty-first March is thirtieth April. That night the loan becomes SMA one.
+N010 · Now count with Faizan. The thirty-first of March is day one. So the thirtieth of April is day thirty-one. That night the loan becomes SMA one.
 
 > 1 C: "31 March + 30 days = 30 April → SMA-1"
 
@@ -123,7 +123,7 @@ N035 · Now the calculator. For every loan, the bank must keep some of its profi
 
 > 1 C: "Provision: even standard loans need a little"
 
-N036 · On farm loans, home loans to individuals, and loans to micro and small units, it is zero point two five per cent. On commercial real estate it is one per cent, and on its housing part zero point seven five. On nearly everything else, zero point four zero.
+N036 · On farm loans, home loans to individuals, and loans to micro and small units, it is zero point two five per cent. On commercial real estate it is one per cent, and if the project is residential housing, zero point seven five. On nearly everything else, zero point four zero.
 
 > 1 C: "Standard: farm, individual housing, micro and small 0.25 % · CRE 1.00 % · CRE-RH 0.75 % · others (medium too) 0.40 %"
 
@@ -201,7 +201,7 @@ N056 · Forty per cent of fifty is twenty. The uncovered thirty is taken in full
 
 ## When somebody has insured the loan
 
-N057 · Some loans have one more protection. An export loan may be covered by ECGC, and a small unit's loan by CGTMSE. If the borrower fails, they pay the bank a part.
+N057 · Some loans have one more protection. An export loan may be covered by the Export Credit Guarantee Corporation, ECGC. And a small unit's loan by a credit guarantee trust, CGTMSE. If the borrower fails, they pay the bank a part.
 
 > 1 C: "ECGC (export credit) · CGTMSE (micro and small units): pay a part of the loss"
 

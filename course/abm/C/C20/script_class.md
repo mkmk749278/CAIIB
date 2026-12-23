@@ -1,6 +1,6 @@
 # C20 · "Paying Out the Loan: Consortium, Syndication, Straight-Through Lending, and Co-Lending" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2 asked
+- Status: **c1.2 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C20_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8.5 / 8, fixed; r2: 9 / 9 / 9 / 9
 - Syllabus: C5.3 disbursal, consortium, syndication, straight-through processing and co-lending. Facts with opened sources: `gemini_ABM_SCRIPT_C20_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Bhandara Commercial Bank, Bhandara: Ramling, Manjula; borrower Kailash.
@@ -264,7 +264,7 @@ N068 · RBI's present rules came into force on the first of January, two thousan
 
 > 1 N: "Effective date: January 1, 2026 (12888 para 2; 13151 para 2)" [F10]
 
-N069 · Who can join? Commercial banks, but not Small Finance Banks, Local Area Banks or Regional Rural Banks. All-India financial institutions. And non-banking finance companies, NBFCs for short, with housing finance companies among them.
+N069 · Who can join? Three groups. Commercial banks, but not Small Finance Banks, Local Area Banks or Regional Rural Banks. Then the All-India financial institutions. And the non-banking finance companies, NBFCs for short, with housing finance companies among them.
 
 > 1 N: "Eligible REs: Commercial Banks (excl. SFB, LAB, RRB), AIFIs, NBFCs (incl. HFCs)" [F10]
 
@@ -276,7 +276,7 @@ N071 · No. RBI keeps all three outside.
 
 > 1 G: "Explicit exclusion: CLA rules do NOT apply to MBA, Consortium, or Syndication" [F10]
 
-N072 · Now the rules. Each lender must keep at least ten per cent of every loan in its own books.
+N072 · Now the rules, first three with a number. Each lender must keep at least ten per cent of every loan in its own books.
 
 > 1 N: "Rule 1: Minimum 10% retention by EACH RE on individual loans (12888 para 10 / 13151 para 101)" [F11]
 
