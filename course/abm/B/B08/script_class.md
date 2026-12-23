@@ -69,6 +69,18 @@ N010 · Before we look at modern need theories, glance back at two names we alre
 N011 · Remember Taylor's scientific management from nineteen eleven. Taylor believed you measure the best way to do a job, build in proper rest periods so the worker does not burn out, and pay higher wages for higher output. In his view, clear tasks and a bigger pay packet were the main levers.
 > 1 N: "Taylor (1911): scientific task + planned rest + higher pay for higher output" [F1]
 
+N011a · His tool was the time and motion study. Somebody stands beside the worker with a stopwatch and counts every movement. Now, what does such a study never see?
+
+> 1 S: man with a stopwatch beside a worker "time and motion study" · H: 5 s
+
+N011b · It never sees the person. It counts only the work. That he is tired, or that he works better beside his friend, is not on that paper. Past exams ask exactly this weakness.
+
+> 1 C: "Time and motion study: only work activities · misses fatigue and informal relations"
+
+N011c · One more old name stands beside Taylor: Henri Fayol. Taylor looked at the worker and his job. Fayol looked at the manager. He gave five functions, plan, organise, command, coordinate and control, and fourteen principles, such as unity of command: one person, one boss.
+
+> 1 C: "Fayol: 5 functions of a manager · 14 principles · unity of command"
+
 N012 · Then came Elton Mayo and the Hawthorne studies, which showed that people at work are not machines reacting only to lighting or wage rates. Being listened to, feeling noticed, and belonging to a work group lifted output even when physical conditions changed.
 > 1 N: "Mayo (Hawthorne): social belonging, attention & informal groups lift output" [F2]
 
@@ -116,6 +128,14 @@ N026 · Treat a capable officer like a Theory X shirker, and she soon acts like 
 
 N027 · Notice also that Theory X leans on tight external control and lower-level rewards like pay and job safety, while Theory Y taps higher-level drives like pride, creativity, and growth.
 > 1 N: "Theory X → external control · Theory Y → self-control & higher needs"
+
+N027a · Do not mix up motivation and morale. Motivation is inside one person: why I want to do this work. Morale is the mood of the whole team.
+
+> 1 C: "Motivation: one person's drive · Morale: the mood of the team"
+
+N027b · Four things lift morale, and a past paper gave all four. Tell people the goal. Take their ideas seriously. Notice it when they reach a milestone. And care for their health, and let them take part. All four are correct.
+
+> 1 C: "Morale: share goals · value ideas · recognise milestones · wellness and participation"
 
 N028 · Lock in our first memory line: **X watches the clock, Y trusts the mind.**
 > 1 C: Hook 1 — "X watches the clock, Y trusts the mind"

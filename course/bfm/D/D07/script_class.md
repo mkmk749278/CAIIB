@@ -142,6 +142,14 @@ N029 · Old and new figures sit side by side in the options. Seventy-five is the
 N030 · And at least half its loan book must be loans of up to twenty-five lakh per borrower.
 > 1 N: "≥ 50 % of loans: up to ₹25 lakh per borrower" [F15]
 
+N030a · Can a small finance bank become a universal bank? Yes, if it applies. RBI wrote the conditions again on the third of December, twenty twenty-six.
+> 1 C: "SFB → universal bank: voluntary, by application · 3 Dec 2026"
+
+N030b · Five good years as a scheduled bank. Profit in the last two years. In both of them, gross NPA not above three per cent, and net NPA not above one. Its shares are listed.
+> 1 C: "5 years scheduled, good record · net profit 2 years · GNPA ≤ 3 % · NNPA ≤ 1 % · listed" [Universal Banks Licensing Amendment 2026, para 56]
+
+N030c · And size: a net worth of one thousand crore, and average total assets of fifty thousand crore over the last four quarters.
+> 1 C: "Net worth ≥ ₹1,000 crore · average total assets ≥ ₹50,000 crore (last 4 quarters)" [para 56(2)]
 
 N031 · A payments bank needs one hundred crore of equity, a fifteen per cent capital ratio, and a leverage ratio, Tier one capital over total exposure, of at least three per cent.
 > 1 C: card "Payments bank: ₹100 cr equity · CRAR 15 % · leverage ≥ 3 %" [F16]
@@ -236,6 +244,14 @@ N052 · Economic capital is the bank's own estimate of what it needs to absorb u
 N053 · Return on assets, ROA, and return on equity, ROE, ignore this link between risk and capital.
 > 1 N: "ROA, ROE: no risk adjustment" [F35]
 
+N053a · Both are quick sums. Net profit fifteen crore, total assets fifteen hundred, equity one hundred fifty. What are ROA and ROE?
+> 1 C: "Net profit 15 · average assets 1,500 · equity 150 · ROA = ? · ROE = ?" · H: 8 s
+
+N053b · Fifteen by fifteen hundred is one per cent. Fifteen by one hundred fifty is ten per cent.
+> 1 B: calculator "15 ÷ 1,500 = 1 % · 15 ÷ 150 = 10 %"
+
+N053c · Assets are ten times equity here, so ROE is ten times ROA. That is leverage at work.
+> 1 C: "ROE = ROA × (assets ÷ equity)"
 
 N054 · That is why banks use RAROC, risk-adjusted return on capital: a return measured against the capital that the risk needs.
 > 1 C: names-first card "RAROC = Risk-Adjusted Return on Capital" [F33]

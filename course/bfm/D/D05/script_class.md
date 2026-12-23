@@ -307,6 +307,11 @@ N058a · Flip it for a negative gap: rates up, NII falls; rates down, NII rises.
 N058b · In exam words, a positive gap is asset-sensitive: assets reprice first. A negative gap is liability-sensitive: deposits and borrowings reprice first.
 > 1 N: "+Gap = asset-sensitive · −Gap = liability-sensitive" [F17]
 
+N058c · Sometimes a paper gives this as a ratio, the gap ratio: RSA divided by RSL. RSA eight hundred, RSL one thousand. What is the ratio, and which kind of bank is it?
+> 1 C: "RSA 800 · RSL 1,000 · gap ratio = ? · asset- or liability-sensitive?" · H: 6 s
+
+N058d · Zero point eight zero. It is below one, so it is liability-sensitive: when rates rise, its income falls. Above one, it is asset-sensitive.
+> 1 B: board "800 ÷ 1,000 = 0.80 · below 1: liability-sensitive · above 1: asset-sensitive"
 
 N059 · So the opening puzzle: South Bank ran a positive gap and gained; Coastal Bank ran a negative gap and lost.
 > 1 S: back to the two logos; "+Gap ✓ gained" under South Bank, "−Gap ✗ lost" under Coastal Bank [F18]

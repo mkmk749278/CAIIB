@@ -93,6 +93,10 @@ N018 · Now keep Padma's skill at zero point eight and her desire at plus eight,
 N019 · And what if the reward for top performance is a sudden transfer she dreads — Valence of minus five? Zero point eight times zero point nine times minus five gives **minus three point six**. Instead of working harder, a rational officer slows down to avoid the unwanted outcome.
 > 1 N: "Negative Valence: 0.8 × 0.9 × (−5) = −3.6 (effort moves backward)"
 
+N019a · Our scale went from minus ten to plus ten, only to make the sum easy. The books use a smaller one. Expectancy and instrumentality go from zero to one. Valence goes from minus one to plus one.
+
+> 1 C: "Expectancy 0 to 1 · Instrumentality 0 to 1 · Valence −1 to +1"
+
 N020 · Past exams test Vroom's VIE model heavily — both the three definitions and the multiplication rule. Lock in our first memory line: **Can I do it, will it pay, do I want it — multiply V, I, and E.**
 > 1 C: Hook 1 — "Can I do it, will it pay, do I want it — multiply V, I, and E"
 

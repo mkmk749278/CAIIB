@@ -175,6 +175,22 @@ N046 · Every year, the committee submits an annual report of cases to the emplo
 N047 · What if an employer ignores all this, or never forms an Internal Committee? Section twenty-six: a fine of up to fifty thousand rupees the first time.
 > 1 B: "s. 26: 1st offence fine up to ₹50,000" [F10]
 
+N047a · Papers also ask some sections of this Act only by number. Four are enough. Section eight is about grants: the Government pays the fees of the Local Committee. Section fifteen is how the compensation is decided.
+
+> 1 C: "POSH Act: s. 8 grants for the Local Committee · s. 15 compensation"
+
+N047b · Section seventeen is the penalty for telling the names, and section nineteen is the list of the employer's duties.
+
+> 1 C: "s. 17 penalty for breaking confidentiality · s. 19 employer's duties"
+
+N047c · The rule that keeps the names secret, and the penalty for breaking it. Which two sections?
+
+> 1 C: "secret = s. ? · penalty = s. ?" · H: 5 s
+
+N047d · Sixteen, then seventeen. The penalty comes right after the rule.
+
+> 1 C: "16 secret · 17 penalty"
+
 N048 · Do it again, and the punishment doubles. The business can even lose its licence.
 > 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
 

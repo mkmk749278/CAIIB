@@ -145,6 +145,10 @@ N039 · Fifth is Referent power — influence earned through genuine respect, wa
 N040 · Some papers use one more label, outside French and Raven's five: Reflected power. It is borrowed. A person has no rank of his own, but he stands close to somebody who has.
 > 1 N: "Exam-paper extra term: Reflected Power = informal clout borrowed via proximity to a senior executive" [F20]
 
+N040a · Raven himself later added a sixth one, Informational power. You hold a fact or an argument that others need. And if a paper says emotional power, that is not one of the five. It is only a loose name for moving people by their feelings.
+
+> 1 C: "Raven's later sixth: Informational power · 'emotional power' is not in the five"
+
 N041 · Lock French and Raven's five in one rhythm: Title gives Legitimate, Prizes give Reward, Fear gives Coercive, Skill gives Expert, Respect gives Referent.
 > 1 C: "Memory hook: Title = Legitimate · Prizes = Reward · Fear = Coercive · Skill = Expert · Respect = Referent"
 

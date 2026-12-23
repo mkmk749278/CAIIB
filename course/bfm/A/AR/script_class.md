@@ -68,6 +68,21 @@ N014 · The bank buys, so take the lower rate from both pairs. One point zero ni
 
 > 1 B: "Method 1: 1.0920 × 86.20 = 94.1304"
 
+N014a · Keep these two pairs in mind for one more kind of sum, a profit from three currencies. A dealer starts with ninety-three lakh fifty thousand rupees. The market gives him one dollar for eighty-five rupees, one euro for one point one dollars, and ninety-four rupees for one euro.
+
+
+> 1 S: triangle "rupee → dollar → euro → rupee" · 2 C: "₹93,50,000 · USD/INR 85 · EUR/USD 1.10 · EUR/INR 94"
+
+N014b · He goes round once: rupee, dollar, euro, and back to rupee. How much more does he have?
+
+
+> 1 C: "Round the triangle: profit = ?" · H: 12 s
+
+N014c · Divide by eighty-five: one lakh ten thousand dollars. Divide by one point one: one lakh euros. Times ninety-four: ninety-four lakh rupees. He gains fifty thousand. It is compound arbitrage, because three currencies are in it.
+
+
+> 1 B: calculator "93,50,000 ÷ 85 ÷ 1.10 × 94 = 94,00,000 · profit ₹50,000"
+
 N016 · Now forwards. Until October twenty twenty-six, a customer could cancel a forward contract and book it again. Since the tenth of October, a cancelled rupee forward cannot be booked again, with any bank.
 
 > 1 C: "Old vs New (1) · Oct 2026: Cancelled rupee forward CANNOT be rebooked"
