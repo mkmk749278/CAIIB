@@ -35,3 +35,13 @@ Three classes read against the plans; every time mark exists. Its 24 additions b
 - **C04 split (23 Dec 2026)**: C04 = set of accounts, concepts, stock valuation; **C04b = opinions, CARO, standards, Ind AS, books, tax audit**. C05 opens on C04b's homework (= the plan's C04 homework).
 
 - **C09 (23 Dec 2026)**: a brother-in-law is not a "relative" (s. 2(77), Rule 4 of the Definitions Rules 2014: closed list), and the voting bar in the second proviso to s. 188(1) does not apply to private companies (G.S.R. 464(E), 5 June 2015, with the filing condition of 13 June 2017); read in ca2013.com's text, 23 Dec 2026: compare with India Code before the lock. A common director: not related under Ind AS 24 para 11, but related under s. 2(76)(iv) if the other is a private company.
+
+## Law checks for C18, C19, C20 (23 Dec 2026)
+India Code refused the container; texts read elsewhere:
+- **SARFAESI Act** (legitquest, text as amended to 2021): 13(2) 60 days; 13(3A) 15 days; 13(9) 60 %; 14: 30 days, 60 in all; 17: 45 days; 18: 50 %, not below 25 %; 26D; 26E with the IBC explanation; 31(h) ₹1 lakh, (i) farm land, (j) 20 % of principal and interest. All as taught.
+- **Security Interest (Enforcement) Rules 8, 9**, quoted in the Supreme Court judgment of 22 Sep 2025 (M. Rajendran v. KPK Oils): 7 days, two newspapers; 30 days for the first sale, 15 for the next. As taught.
+- **Companies Act ss. 77, 78** (ca2013.com, valid as on 29/07/2026): 30 days, 60 days from creation, then 60 more on ad valorem fees; s. 78 = the Registrar decides **within 14 days after giving notice** (C19 N039 reworded).
+- **Limitation Act** (Tripura High Court copy): Arts. 35 (3 years, from the date of the note), 62 (12 years, when the money becomes due), ss. 18, 19. **Contract Act** (same site): ss. 25(3), 137. As taught.
+- **RBI 13 Sep 2023** (Id 12535): 30 days, ₹5,000 a day, 60 days when papers are lost. **Transfer and Distribution of Credit Risk Directions 2025 para 122**: loss guarantee up to 5 % of loans outstanding; para 105: KFS.
+- **CRILC ₹5 crore**: Resolution of Stressed Assets Directions 2025 (Id 13145) paras 17, 18.
+- Still from knowledge: NBFC ₹20 lakh line (S.O. of Feb 2021); Stamp Act s. 35 proviso (a) (no penalty route for a promissory note).

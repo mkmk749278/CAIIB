@@ -166,9 +166,9 @@ N038 · Why so strict? If the company is wound up, the liquidator can ignore a c
 
 > 1 C: "B: 's. 77(3): Unregistered company charge = VOID against liquidator & other creditors'"
 
-N039 · And if the company does nothing, the bank can apply itself. The Registrar gives the company fourteen days' notice, and the bank can recover the fees. The same rules hold when a charge is changed.
+N039 · And if the company does nothing, the bank can apply itself. The Registrar first informs the company and then decides within fourteen days. The bank can recover the fees from the company. The same rules hold when a charge is changed.
 
-> 1 C: "C: 's. 78: Bank may apply directly (14-day notice to company, recover fees) · s. 79: Applies to acquisitions & modifications'"
+> 1 C: "C: 's. 78: Bank may apply directly (company informed, decision within 14 days, fees recovered) · s. 79: Applies to acquisitions & modifications'"
 
 N040 · The second office is for every borrower, a person or a company. It is the central registry called CERSAI, set up under the SARFAESI Act.
 
