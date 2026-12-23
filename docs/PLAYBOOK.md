@@ -866,6 +866,8 @@ are OFL; ElevenLabs takes only from the paid plan; nothing copied from coaching 
 - *Finding the lessons*: `python3 tools/check/rule_index.py --find <RBI id or words>` lists every lesson that cites a rule and marks the uploaded ones; the full list is `research/bfm/rule_index.md` (run it with no option after a fact sheet changes). A lead, not proof: also search the key figure.
 
 ## 8. Drive: where media lives (2026-11-19)
+
+**2026-12-23, public folder closed.** Gemini 1 refused to save its answers: "a safety check against creating publicly accessible files". The CAIIB folder had an "anyone with the link" share since 19 December, put there so that Gemini could fetch whole videos (its Drive connector stops at 10 MB). Now the folder is Restricted, and only the one review cut is public, through its own link (tested on A22: opens within seconds of `share`, closed within 30 s of `unshare`).
 - **Why**: git is for text that changes and gets reviewed. Audio, renders and PDFs are big, binary and replaced
   whole; in git they bloat every clone forever. Cloud containers are wiped, so media must live somewhere durable that
   opens on the owner's phone: Drive.
