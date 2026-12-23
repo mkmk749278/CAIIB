@@ -51,3 +51,5 @@ India Code refused the container; texts read elsewhere:
 - C21: 13145 paras 16–18 (CRILC), 13641 para 22 (RFA ₹3 crore, 7 days), Id 85 (Loan Review Mechanism).
 - C22: PCE 12889 (50 % of issue, 20 % of Tier 1, BBB−, two ECAIs, never a guarantee, 30 + 90 days); 13153 (two valuations at ₹50 crore, country risk 1 %); 13152 (LEF, NBFC 20 %, gold-loan NBFC 7.5 / 12.5 %).
 - C26: 13144 read in full; the 2014 non-cooperative borrower circular was repealed by 12713 para 2(5) (30 July 2024), so it is taught only as an old rule.
+- C25: 13146 paras 80–90, 110, 120–122 read (rates, ECGC order, no PCR minimum). C27: 13145 Ch VI-A (calamity relief, 2026) added. C28: 13151 paras 56–93 read. C24: 13154, 13552, 13145 paras 17–18, 13153 paras 63–65.
+- C29: the IBC (Amendment) Act, 2026 (Act 6 of 2026, gazette 6 Apr 2026) read on ibbi.gov.in (`legalframwork/2026-04-07-115842-…pdf`): ss. 4 (IU record sufficient), 8 (new 12A), 39 (fast track omitted), 43 (NCLAT 3 months), 51 / 55 (no interim moratorium), 52 (21 days); commencement S.O. 2625(E): 26 May 2026. Use the same text for C30, C31.
