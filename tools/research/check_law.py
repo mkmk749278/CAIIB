@@ -19,7 +19,7 @@ for p in a[1:]:
         if H and len(r) == len(H) and re.match(r"[A-D]\d", r[0]): rows.append(dict(zip(H, r)))
     ok = miss = web = 0; bad = []
     for r in rows:
-        q = n(r["quote"]); d = r["document"].lower()
+        q = n(r["quote"]); d = (r.get("document") or r.get("source", "")).lower()
         parts = [x for x in (n(y) for y in re.split(r"…|\.\.\.|\[[^\]]*\]", r["quote"])) if x]
         if q and any(all(x in t for x in parts) for t in law.values()): ok += 1; continue
         k = next((v for w, v in KEY.items() if w in d and "rules" not in d and "regulation," not in d and "directions" not in d and "amendment" not in d), None)
@@ -27,4 +27,4 @@ for p in a[1:]:
         else: web += 1
     print(f"{p.split('/')[-1]}: {len(rows)} rows, in our Act text {ok}, not found {miss}, elsewhere {web}; sub-topics {len({r['syllabus_id'] for r in rows})}")
     if "-v" in sys.argv:
-        for r in bad: print("  ", r["syllabus_id"], "|", r["document"][:40], "|", r.get("section", "")[:30], "|", r["quote"][:120])
+        for r in bad: print("  ", r["syllabus_id"], "|", (r.get("document") or r.get("source", ""))[:40], "|", r.get("section", "")[:30], "|", r["quote"][:120])
