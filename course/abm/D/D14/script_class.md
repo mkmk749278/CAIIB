@@ -1,6 +1,6 @@
 # ABM · D14 · Banking and Cyber Frauds
 
-- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2 asked
+- Status: **c1.2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3 asked
 - Syllabus: D7.4 banking and cyber frauds: attacks on people, on the way and on machines; what bank and customer do. Facts with opened sources: `gemini_ABM_SCRIPT_D14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Dhansiri Bank, Silchar (private): Tripti, Partha.
@@ -44,11 +44,11 @@ N008 · The same trick as an SMS is smishing. And as a call, with a friendly voi
 
 > 1 C: "Smishing: SMS · Vishing: voice call"
 
-N009 · Now the thief puts the net down and takes a spear. He writes only to Tenzin. He knows his name, his branch, and even his boss. What do we call that?
+N009 · With a net you catch anybody. But this thief wants only one person, and he takes his time. He writes to Tenzin. He knows his name, his branch, and even his boss. What do we call that?
 
 > 1 C: "One person, by name, with details?" · H: 5 s
 
-N010 · Spear phishing. And if he hunts the very big fish, the head of the bank, it is whaling.
+N010 · Spear phishing. One spear, for one fish. And if he hunts the very big fish, the head of the bank, it is whaling.
 
 > 1 C: "Spear phishing: one chosen person · Whaling: top executives"
 
@@ -110,7 +110,7 @@ N024 · And at the airport there is a free charging point. You plug in your phon
 
 > 1 C: "Juice jacking: tampered public USB charging port"
 
-N025 · Then there is one who does not want to come in at all. He sends thousands of computers to the bank's website at the same moment, until it falls down, and no customer gets through. Its name is long, Distributed Denial of Service, DDoS.
+N025 · Then there is one who does not want to come in at all. He sends thousands of computers to the bank's website at the same moment, until the site crashes, and no customer gets through. Its name is long, Distributed Denial of Service, DDoS.
 
 > 1 C: "DDoS: many machines flood a server until it stops"
 
@@ -120,15 +120,15 @@ N026 · Come with me to the server room. It is cold here, and it hums. The peopl
 
 > 1 C: "Malware: ask only what it does"
 
-N027 · The first one brings a present. A nice free game, or a tool. Inside sits something else, and it opens the back door. It has the name of a wooden horse.
+N027 · The first one brings a present. A nice free game, or a tool. Inside sits something else, and it opens the back door. In an old story, soldiers came into a city in this way. What is it called?
 
-> 1 C: "A gift with something inside" · H: 3 s
+> 1 C: "A gift with something inside" · H: 5 s
 
-N028 · The Trojan. It does not copy itself from computer to computer, that is a worm. A Trojan waits until you invite it in.
+N028 · The Trojan, like the wooden horse of Troy. It does not copy itself from computer to computer, that is a worm. A Trojan waits until you invite it in.
 
 > 1 C: "Trojan: pretends to be useful software · Worm: spreads by itself"
 
-N029 · The second one does nothing. It only watches, and writes down every key that you press. Spyware.
+N029 · The second one breaks nothing. It only watches, and writes down every key that you press. Spyware.
 
 > 1 C: "Spyware: watches secretly · keylogger"
 
@@ -136,7 +136,7 @@ N030 · The third one locks all your files, and then a letter comes. Pay, and yo
 
 > 1 C: "Ransomware: locks (encrypts) files, demands money"
 
-N031 · What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. And one thing never helps. A past question hid it in a list. To click on the link in a strange email, just to test it.
+N031 · What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. And one thing never helps, and a past question had it in the list. Clicking on the link in a strange email, just to test it.
 
 > 1 C: "Helps: separate, tested backups · timely patches · Never: click a link in an unsolicited email"
 
@@ -152,7 +152,7 @@ N034 · False. It is persistent, it stays. The noisy one is the DDoS.
 
 > 1 C: "APT: quiet and long · DDoS: loud and at once"
 
-N035 · Four names that come only now and then, so once is enough. Pharming, you type the right address and still land on a false page. Malvertising, the poison is in an advertisement. Sniffing, somebody reads the data while it travels. And zero-day, a hole in a program that even its maker does not know yet.
+N035 · All three doors are full now. In the exam you may still meet four rare names, and it is enough to hear them once. Pharming, you type the right address and still land on a false page. Malvertising, the poison is in an advertisement. Sniffing, somebody reads the data while it travels. And zero-day, a hole in a program that even its maker does not know yet.
 
 > 1 C: "Pharming · Malvertising · Sniffing · Zero-day"
 
@@ -166,15 +166,15 @@ N037 · It begins at the top. The Board has a committee for IT, and an independe
 
 > 1 C: "IT Strategy Committee of the Board: independent director in the chair · at least quarterly"
 
-N038 · Then there is one person who guards everything, the Chief Information Security Officer, the CISO. Now think of Sunanda. What do you think, may this person have sales targets? And may this person report to the head of IT?
+N038 · Then there is one person who guards everything, the Chief Information Security Officer, the CISO. In an earlier class we saw the compliance officer, who must be free of the business. Now guess. Can the CISO have sales targets? And can the CISO report to the head of IT?
 
-> 1 C: "CISO: business targets? · reports to the head of IT?" · H: 6 s
+> 1 C: "CISO: business targets? · reports to the head of IT?" · H: 9 s
 
 N039 · No, and no. It is the same idea as in compliance. Who guards must not sell, and must not work for the one that he guards.
 
 > 1 C: "CISO: no business targets · no direct reporting to the head of IT"
 
-N040 · The bank also attacks itself. Every six months it looks for holes in its most important systems. And once a year friendly hackers really try to get in.
+N040 · The bank also attacks itself. Every six months it looks for holes in its most important systems, this is the vulnerability assessment. And once a year friendly hackers really try to get in, this is the penetration test.
 
 > 1 C: "Critical systems: vulnerability assessment every 6 months · penetration test every 12 months"
 
@@ -182,17 +182,17 @@ N041 · And if it still happens, one night, at two? Then a very short clock runs
 
 > 1 C: "Cyber incident: report to RBI on DAKSH within 6 hours of detection · notify CERT-In"
 
-N042 · And you, the customer? No link from a stranger. No OTP and no PIN to anybody. And if your money goes, block the card and call nineteen thirty. The faster you call, the better the chance that the money can still be stopped.
+N042 · So much for the bank. And what about you, when you are the customer? No link from a stranger. No OTP and no PIN to anybody. And if your money goes, block the card and call nineteen thirty. The faster you call, the better the chance that the money can still be stopped.
 
 > 1 C: "Customer: block the card · call 1930 or cybercrime.gov.in at once"
 
-N043 · One more warning, for your children too. Somebody offers you a small commission, if money may pass through your account. Say no. You would be a money mule, and the police come to you first.
+N043 · One more warning, for your children too. Somebody offers you a small commission for letting his money pass through your account. Say no. You would be a money mule, and the police come to you first.
 
 > 1 C: "Money mule: lends an account for stolen money"
 
-N044 · Quickly. How often does the bank look for holes in its most important systems? And how many hours does it have after an attack?
+N044 · Two numbers, quickly. How often is the vulnerability assessment? And after an attack, how many hours does the bank have to tell RBI?
 
-> 1 C: "Every ? months · within ? hours" · H: 6 s
+> 1 C: "Every ? months · within ? hours" · H: 9 s
 
 N045 · Six months, and six hours.
 
@@ -230,7 +230,7 @@ N052 · No, a DDoS. An APT would not make a sound.
 
 N053 · In the back office Partha opens an email. New salary list. He clicks on it, and all files are locked. On his screen there is a price. And this one?
 
-> 1 C: "4. Files locked, a price on the screen" · H: 4 s
+> 1 C: "4. Files locked, a price on the screen" · H: 6 s
 
 N054 · Ransomware.
 
@@ -242,11 +242,11 @@ N055 · Close the three doors with me. Who comes through the person? Who waits o
 
 > 1 C: "Person: ? · Way: ? · Machine: ?" · H: 20 s
 
-N056 · Through the person come the false email, the SMS, the call, and the spear. On the way wait the mask, the stolen session, the second SIM, the copied card, and the flood.
+N056 · Through the person come phishing, smishing, vishing, and the spear. On the way wait spoofing, session hijacking, SIM swapping, skimming, and the DDoS.
 
 > 1 C: "Person: phishing, smishing, vishing, spear phishing, whaling · Way: spoofing, session hijacking, SIM swap, skimming, DDoS"
 
-N056b · And in the machine sit the wooden horse, the spy, the one with the lock, and the quiet guest. If you found more than ten names, you are ready for this topic.
+N056b · And in the machine sit the Trojan, spyware, ransomware, and the quiet APT. If you found more than ten, you are ready for this topic.
 
 > 1 C: "Machine: Trojan · spyware · ransomware · APT"
 

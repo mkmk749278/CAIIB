@@ -1,6 +1,6 @@
 # D11 · "Three Small Finance Companies, One Big Layer: NBFC Scale-Based Regulation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3 asked
+- Status: **c1.3 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D11_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 7 / 8 / 8, fixed; r2: 8 / 7.5 / 8.5 / 8.5, fixed; r3: 9 / 9 / 9 / 9
 - Syllabus: D2.1, D2.3 finance companies: scale based regulation, layers, group test, 50-50 test, NOF, limits. Facts with opened sources: `gemini_ABM_SCRIPT_D11_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Chaliyar Group, Kannur: Hemalatha, Srivatsa.
@@ -140,7 +140,7 @@ N038 · The test is passed, but the company still gets no licence. It also needs
 
 > 1 C: "Net Owned Fund (NOF): ₹2 crore · ₹10 crore · ₹300 crore"
 
-N039 · Two crore for the platforms and the aggregators. Ten crore for the normal companies, that is loans, microfinance and factoring. Three hundred crore for infrastructure finance.
+N039 · Two crore for the platforms and the aggregators. Ten crore for the normal companies, that is loans, microfinance and factoring, which means buying the unpaid bills of a business. Three hundred crore for infrastructure finance.
 
 > 1 C: "₹2 crore: P2P, AA, Type I · ₹10 crore: ICC, MFI, Factor · ₹300 crore: IFC, IDF"
 
@@ -148,7 +148,7 @@ N040 · Many old companies started with much less than ten crore. They have time
 
 > 1 C: "Existing ICC / MFI / Factor: ₹10 crore by 31 March 2027, else no registration"
 
-N041 · And RBI wants to know who stands behind the company, and first, where the owners come from. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
+N041 · And RBI wants to know who stands behind the company, beginning with the country of the owners. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before.
 
 > 1 C: "New investors from FATF non-compliant countries: together below 20 % of voting power"
 

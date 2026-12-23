@@ -1,0 +1,150 @@
+<title>D11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/D/D11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + A house with four floors + Three small ones + Who may call himself a finance company? + The big ones + Four numbers for the notebook + Kannur, the Chaliyar Group + Back down the stairs (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Tenzin has packed his tea cup and crossed the street. For one month he works at Mechi Finance Limited, a finance company. No counter, no cash, no cheque book. He looks around and asks, is this a bank or not? It is not. It gives loans like a bank. But it has no banking licence, and nobody can keep money there and pay with a cheque. It is a Non-Banking Financial Company, NBFC. We simply say finance company. So far everything in this module was about banks. Now you see what RBI wants from the houses across the street. On his first morning the finance head shows him three companies. They all belong to the same owners. One has four hundred crore rupees of assets, one three hundred and eighty, and one three hundred and fifty. The strict rules begin at one thousand crore, says the finance head. We are three small ones, so they are not for us. Do you believe him? We will see. First you must know the house that RBI has built for these companies. There are thousands of finance companies. One lends money for scooters in a small town, and another is nearly as big as a bank. The same rules for both would be silly. So RBI put them on four floors. The higher you live, the stricter it gets. The ground floor is the Base Layer. Here are the companies that take no deposits and have less than one thousand crore rupees. One floor up is the Middle Layer. Here are those with one thousand crore and more. And every company that may take fixed deposits from the public, even if it is tiny. A company in a small town takes deposits. Its assets are only two hundred and fifty crore. Which floor? The Middle Layer. When it is people's savings, size does not matter. One more floor up is the Upper Layer. Until June twenty twenty-six RBI used a complicated score for it. Now it is one number. One lakh crore rupees or more. And right under the roof, the Top Layer? Go up and look. It is empty. RBI wants it empty. Only a company that becomes really dangerous for the whole system would be sent there. Some companies always live on the same floor, however big they are. The lending platforms where people lend to people, P-two-P, and the account aggregators, who only carry your bank data to a lender when you say yes, always stay in the Base Layer. Others can never live on the ground floor, for example housing finance and infrastructure finance companies. They begin in the Middle Layer. Back to the three small companies. RBI has seen this trick before. You cut a big company into three pieces, and every piece is small. So for the Middle Layer RBI adds up all finance companies of one group. Four hundred plus three hundred and eighty plus three hundred and fifty. How much is it together? One thousand one hundred and thirty crore. Together they are over the line. So all three go up to the Middle Layer. The finance head puts down his cup. And you may say now that you did not believe him. Now yours. A group has a loan company with four hundred and fifty crore, a microfinance company with three hundred and ninety, and a P-two-P platform with two hundred and ten. Which floor for each? Together one thousand and fifty crore, so the line is crossed. The loan company and the microfinance company go up to the Middle Layer. And the platform? Its assets were counted, but it stays where it is, on the ground floor. P-two-P always lives there. This adding up is only for the Middle Layer. For the Upper Layer, RBI looks at each company alone. But how do we know that a company is a finance company at all? Take a shoe factory that also has some money in shares. RBI has a simple test with two halves. More than half of the assets must be financial assets. And more than half of the income must come from them. Both. A trading company has sixty per cent financial assets. But only forty per cent of its income comes from them. Finance company or not? No. One half is not enough. There is one trap in the sum. Things that you cannot touch, like goodwill, must first be taken out of the total assets. Try it. Total assets, two hundred and forty crore, and twenty of these are goodwill. Financial assets, one hundred and fifteen crore. Is it more than half? Two hundred and forty minus twenty is two hundred and twenty. One hundred and fifteen divided by that is a little more than fifty-two per cent. Passed. If you forgot the goodwill, you got less than forty-eight, and the wrong answer. The test is passed, but the company still gets no licence. It also needs money of its own. This is the Net Owned Fund, the owners' own money after losses and goodwill are taken out. Remember three numbers, two, ten and three hundred crore. Two crore for the platforms and the aggregators. Ten crore for the normal companies, that is loans, microfinance and factoring, which means buying the unpaid bills of a business. Three hundred crore for infrastructure finance. Many old companies started with much less than ten crore. They have time until the thirty-first of March, twenty twenty-seven. After that they lose their registration. And RBI wants to know who stands behind the company, beginning with the country of the owners. There is a list of countries that do too little against dirty money. New investors from there must stay below twenty per cent of the votes, all of them together. And at the Board's table, on every floor, at least one director must have worked in a bank or a finance company before. Back to our house with the four floors. A company has grown to one lakh crore, and a letter from RBI arrives. Welcome to the Upper Layer. Within three months the Board must have a plan for all the stricter rules. Within twenty-four months the company must follow every one of them. From when do we count the twenty-four months? From the letter. The three months are inside. And within three years it must be listed on a stock exchange, unless it belongs fully to the Government. Now think of a company up there. In its second year it has heavy losses, and shrinks far below one lakh crore. Can it go down now and have easier rules? No. Who comes up stays up, for at least five years. A sick patient does not get less care. It may leave early only if it is healthy, and has decided by itself to become smaller. Tenzin opens his notebook. There are four rules in this house that come with a number, and he writes them down one by one. Capital first. A bank needs nine per cent plus a buffer. A finance company from the Middle Layer upwards needs fifteen, and ten of it must be the best kind, Tier One. In the Upper Layer, at least nine per cent must be pure share capital and reserves, CET One. And on the ground floor? There RBI only says, do not borrow more than seven times your own money. The second one, do not put all your eggs into one basket. In the Middle Layer one borrower may get at most twenty-five per cent of the Tier One capital, and one group forty per cent. In the Upper Layer it is tighter. Twenty per cent for one borrower, twenty-five for a group. With a good reason the Board may allow twenty-five for one borrower too. Third, somebody wants a loan to buy new shares, an IPO. No finance company may give him more than one crore rupees. The fourth rule is about the software. A company in the Middle or Upper Layer with ten or more branches needs one central system for all of them, like the core banking of a bank. Offices that never see a customer do not count as branches. One borrower. How much of the Tier One capital in the Middle Layer, and how much in the Upper Layer? Twenty-five, and twenty. Tenzin has understood the house. Have you? By the sea in Kannur, the Chaliyar Group has three finance companies. A loan company with six hundred and forty crore, a factoring company with three hundred and ninety, and an account aggregator with thirty. Hemalatha, the compliance officer, has to put them on their floors. Help her. Together one thousand and sixty crore. Loans and factoring go to the Middle Layer. The aggregator stays in the Base Layer, as always. The loan company has eight branches, and three back offices where no customer ever comes. Must it have the central computer system? No. Only the eight count, and the line is ten. Srivatsa, one of the owners, is looking for new directors. All his candidates are shoe makers and doctors. Is one thing missing? Yes, somebody who has worked in a bank or in a finance company. One is enough. Last one. A very big company in Mumbai got RBI's letter for the Upper Layer on the first of October, twenty twenty-six. When must the plan be ready, and when must everything be done? The plan by the first of January, twenty twenty-seven. Everything by the first of October, twenty twenty-eight. Walk down the house once more, without looking. Which floor is empty? Where does the Upper Layer begin? Where does the Middle Layer begin? And who always lives on the ground floor? The Top Layer is empty. The Upper begins at one lakh crore, the Middle at one thousand crore. And P-two-P platforms and account aggregators always live downstairs. On the way out Tenzin looks for the compliance officer of Mechi Finance, somebody like Sunanda. He finds an empty chair. Think about it. Must every finance company have such a person, or only the big ones? Mechi Finance locks its door at six, and Tenzin walks back across the street with his tea cup. Four floors, and one group that thought it was small. Good night from Siliguri."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
