@@ -264,6 +264,10 @@ N063 · The fourth is to spread. Lend to different industries and places, and sh
 
 > 1 N: "4. Diversification & Syndication: spread across sectors, geographies, and multiple lenders"
 
+N063s · For this a bank writes limits for itself. So much for steel at the most, so much for real estate. It looks at risk on two levels, the single loan, that is micro, and the whole book of loans together, that is macro. A past paper said macro looks only at single loans. That was the wrong statement.
+
+> 1 C: "Own limits for each sector · Micro: one loan · Macro: the whole portfolio"
+
 N063a · For the bank's own investments it is the same. Some in Government bonds, some in company bonds, a little in shares. When one falls, another may stand. The papers call it diversification.
 
 > 1 C: "Government bonds + corporate bonds + shares: diversify the portfolio"

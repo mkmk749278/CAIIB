@@ -165,6 +165,10 @@ N046 · Fifty crore rupees. If you got forty, you stopped at the Act.
 
 > 1 C: "200 × 25 % = ₹50 crore (not 40)"
 
+N046s · Can the bank later use this reserve, for example for a big loss? RBI wants to be asked first. And Section seventeen says the bank must report it to RBI within twenty-one days.
+
+> 1 C: "Taking money out of the Statutory Reserve: RBI's approval first · report within 21 days, s. 17(2)"
+
 ## When the usual rule does not fit a bank
 
 N047 · Now the auditor's own list. All companies in India follow the Accounting Standards. But a bank is a special animal, so for some of them RBI has said how a bank should read them. You need only a few.

@@ -69,6 +69,10 @@ N013g · Five. With a chairperson from outside it would be one third of ten, and
 
 > 1 C: "Half of 10 = 5 · one third of 10 = 3.33 → 4"
 
+N013s · That is the rule of the stock market, for every listed company. For a private sector bank RBI goes further. The chairperson must be an independent director. And of the directors who sit in the meeting, at least half must be independent.
+
+> 1 C: "Listed company (SEBI): one third or half · Private sector bank (RBI, 2021): independent chair · at least half of those attending"
+
 ## The table inside the table
 
 N013h · The Audit Committee is the smaller table. Nobody who runs the bank may sit there, only non-executive directors. Even the chairperson of the Board has to stay outside.
@@ -163,6 +167,10 @@ N034 · B.
 
 > 1 C: "Bonus B"
 
+N034s · Be careful with the date here. From the first of April, twenty twenty-seven, this door closes too. RBI's new letter says the pay of these people must not hang on the bank's profit at all.
+
+> 1 C: "From 1 April 2027: pay of control functions not linked to any business area or to the bank's financial performance (RBI, 22 Dec 2026)"
+
 ## Two bosses
 
 N040 · Some compliance people sit inside a business department. In the morning their boss there tells them what to do. May they have such a boss?
@@ -237,9 +245,9 @@ N067 · Four: all compliance people get a small bonus if the whole bank makes a 
 
 > 1 C: "4. Bonus from the profit of the whole bank?" · H: 6 s
 
-N068 · That is fine. And Cynthia puts her first tick on the list.
+N068 · Today that is fine, until the end of March, twenty twenty-seven. And Cynthia puts her first tick on the list.
 
-> 1 C: "Allowed"
+> 1 C: "Allowed today · not from 1 April 2027"
 
 N068a · She has one question left for him. The Audit Committee met with four directors, and two of them were independent. Was that a good meeting?
 

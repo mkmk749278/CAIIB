@@ -209,6 +209,10 @@ N044a · And only if the project does not become weaker by it. The owners must p
 
 > 1 C: "Cost overrun: ≤ 10 % of original cost + IDC · D/E and rating unchanged or better · no SBCF (infrastructure): extra risk premium"
 
+N044s · And when does the bank pay it out? Not in one go. The owners bring in their part first, and then the bank's money comes in step with the work.
+
+> 1 C: "Overrun money: after the promoters' share · in step with the progress of the work"
+
 N045 · And if the government now says, make it six lanes, not four? If the cost goes up by twenty-five per cent or more, the date can be fixed again, and the loan stays standard. But a project gets this only once in its life.
 
 > 1 C: "C: 'Scope & Size Change: Cost rise >= 25% of original outlay · Permitted ONLY ONCE in project lifetime'"

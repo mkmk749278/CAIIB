@@ -49,6 +49,10 @@ N012 · Public Interest Disclosure and Protection of Informers. Past exams want 
 
 > 1 C: "PIDPI = Public Interest Disclosure and Protection of Informers · 21 April 2004, amended 2013"
 
+N012s · Why do we have it? It makes an office transparent, and it builds a culture of accountability. A past paper left exactly this word out, and you had to fill it in.
+
+> 1 C: "Whistleblower policy: transparency and a culture of ACCOUNTABILITY"
+
 N013 · Anybody may write, an officer, a customer, or an organisation. About corruption, or about somebody who misuses his post.
 
 > 1 C: "Who: any person or public servant or NGO (not the forces under Article 33) · about: corruption, misuse of office"

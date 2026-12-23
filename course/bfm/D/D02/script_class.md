@@ -181,6 +181,8 @@ N035 · Next: a loan against gold ornaments is ninety-five days overdue, with pl
 N036 · No. Gold is not on the list; only deposits, those certificates and insurance policies are.
 > 1 N: "NPA (gold ornaments not exempt)" [F10]
 
+N036s · And a forward or another derivative? If the customer owes the bank money on it, and doesn't pay for ninety days after the due date, that is an NPA too. Two months is not enough. A paper asked exactly that.
+> 1 C: "Derivative: positive mark-to-market value unpaid for 90 days from the due date → NPA · 2 months ✗"
 
 N037 · Hold the first rule in one line: repayment record decides, borrower by borrower, and an NPA's interest counts only in cash.
 > 1 G: chapter 1 summary glows [F8, F9, F12]

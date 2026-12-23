@@ -111,6 +111,10 @@ N027d · And liquidity risk is the simplest. The bank is healthy, but today it h
 
 > 1 C: "Liquidity risk: cannot pay when the money is due"
 
+N027s · How does a bank see it coming? In two ways. It puts all the money that comes in and goes out on a calendar, day by day. That is the flow way. Or it takes the balance sheet and checks a few ratios, the stock way. And it has a written plan for the day when the money runs short.
+
+> 1 C: "Liquidity risk · flow approach: cash in and out by time bands · stock approach: ratios · stress test + contingency funding plan"
+
 N027e · And one risk comes through the cable. RBI wants every bank to have a cyber security policy of its own, not hidden inside the IT policy. The Board approves it.
 
 > 1 C: "Cyber security policy: Board-approved, separate from the IT policy (RBI, 2 June 2016)"

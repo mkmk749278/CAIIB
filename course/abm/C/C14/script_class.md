@@ -273,6 +273,10 @@ N046i · The buyer's. The risk passed when the pump was on board. But the seller
 
 > 1 C: "CIF: risk passes on board at the port of shipment · seller pays freight + insurance"
 
+N046s · There are eleven terms in all. Four are only for ships: FAS, FOB, CFR and CIF. The other seven go with any transport, a truck, a train or a plane. The seller does the least under EXW, and the most under DDP, where he pays even the customs duty in the buyer's country.
+
+> 1 C: "11 terms · ships only: FAS FOB CFR CIF · any transport: EXW FCA CPT CIP DAP DPU DDP · least for the seller: EXW · most: DDP"
+
 N046c · One case. The seller's bank buys his papers without recourse. Then the issuing bank fails and does not pay. Can the seller's bank take the money back from the seller?
 
 > 1 C: "Bought WITHOUT recourse · issuing bank does not pay · back to the seller?" · H: 4 s
@@ -501,6 +505,10 @@ N092c · Two times twelve hundred times three hundred is seven lakh twenty thous
 
 
 > 1 B: calculator "2 × 1,200 × 300 = 7,20,000 · ÷ 20 = 36,000 · √ = 189.7"
+
+N092s · Sometimes the cost of keeping is given in per cent. Then take it from the price. A bag costs four hundred rupees, and keeping costs five per cent. So one bag costs twenty rupees a year, and the sum goes on as before.
+
+> 1 B: "Carrying cost 5 % · price ₹400 → 400 × 5 % = ₹20 a unit a year"
 
 N093 · Question two: since one thirty-lakh-rupee LC is opened every month and each LC stays alive for three months, what total LC limit in lakh rupees should Thenmozhi assess?
 

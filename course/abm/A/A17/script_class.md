@@ -295,6 +295,10 @@ N064 · Multiply zero point zero two four by one point nine six to get a Margin 
 
 > 1 G: "95% CI = [59.30%, 68.70%]"
 
+N064s · An older paper used a small sample. Forty files, and fifteen per cent of them were bad. It asked for two spreads. The spread of the share, the Standard Error, is zero point zero five six five. The spread of the count, how many bad files out of forty, is forty times that, about two point two six files.
+
+> 1 B: "n = 40 · p = 0.15 · SE of the share = √(0.15 × 0.85 ÷ 40) = 0.0565 · SD of the count = √(40 × 0.15 × 0.85) = 2.26"
+
 ## Part 5 · Finding the Minimum Sample Size Needed
 
 N065 · Kalpana's final question is one that appears frequently in bank audits and in the exam: before we even draw next quarter's sample, how many files must we inspect to guarantee that our Margin of Error stays within a chosen cap?

@@ -130,6 +130,14 @@ N026c · A good old exporter gets it even before the order has come. This is a r
 
 > 1 C: "Running account: no prior order or LC, good track record, first in first out · PCFC = Pre-shipment Credit in Foreign Currency"
 
+N026s · How big can the loan be? An exporter has an order for one hundred lakh, and that price includes ten lakh of sea freight and insurance. The bank keeps a margin of ten per cent. What is the packing credit?
+
+> 1 B: "Order (CIF) ₹100 lakh · freight + insurance ₹10 lakh · margin 10 % → packing credit = ?" · H: 6 s
+
+N026t · First take out the freight and the insurance, because they are not needed to make the goods. Ninety is left. Minus ten per cent of ninety, it is eighty-one lakh. And when the goods have gone, the export bill pays this loan back.
+
+> 1 B: "100 − 10 = 90 (FOB) · 90 − 9 = ₹81 lakh · repaid from the export bill"
+
 N027 · Keep one short line in your pocket for this whole chapter: exclude export and inland bills first, then sixty loan, forty cash credit.
 
 > 1 N: "Hook: Exclude export & inland bills first → 60% loan, 40% CC"

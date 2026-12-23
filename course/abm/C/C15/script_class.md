@@ -279,6 +279,10 @@ N060b · The Government can help too. There is a scheme called Production Linked
 
 > 1 C: "PLI = Production Linked Incentive: % of incremental sales, chosen sectors · (HR: Performance Linked Incentive)"
 
+N060s · The numbers of PLI are asked too. It is for fourteen sectors of manufacturing, and the Government has set aside about one point nine seven lakh crore rupees.
+
+> 1 C: "PLI: 14 sectors · about ₹1.97 lakh crore · reward on extra sales over a base year"
+
 N061 · Notice how examiners test those four pillars: break-even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"

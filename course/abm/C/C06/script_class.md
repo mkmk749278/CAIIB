@@ -356,6 +356,10 @@ N080c · And how does a good company manage its cash? It plans the money for the
 
 > 1 C: "Fund management: cash budget · collect fast · pay on the due date · invest idle money short-term"
 
+N080s · Papers call these the techniques of fund management. Two more names belong here. Baumol's model finds the best amount of cash to keep when the need is steady. The Miller-Orr model is for a need that jumps up and down, so it sets an upper and a lower limit.
+
+> 1 C: "Cash budget · fast collection · pay on the due date · park idle money · Baumol: steady need · Miller–Orr: upper and lower limit"
+
 N081 · Omkar closes last year's accounts. Next time we open a sheet about the year that has not come yet.
 
 > 1 C: "END CARD: Next class — ABM C07"

@@ -152,6 +152,10 @@ N021r · Some customers also have an insurance for the loan. If they die, or los
 
 > 1 C: "Loan payment protection insurance: pays instalments on death, disability or job loss · optional, never forced"
 
+N021s · It does not pay for everything. The policy names the events, and often there is a waiting time at the start, and a highest amount. An illness that he hid is usually not covered. And the bank may offer this insurance, but it cannot force it on him.
+
+> 1 C: "Loan payment protection: death, disability, job loss · waiting period, limit, exclusions · voluntary, never forced with the loan"
+
 N021f · When does it become good again? For a small firm like his, with loans below twenty-five crore rupees, after one year of clean payment, counted from the first instalment. He must never be late by more than thirty days.
 > 1 C: "MSME below ₹25 crore: 1 year of satisfactory performance from the first payment due · never more than 30 days late"
 

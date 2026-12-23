@@ -56,6 +56,10 @@ N012a · Do not mix him up with the CEO. For the CEO the Board's yes is not enou
 
 > 1 C: "MD & CEO: prior approval of RBI, s. 35B BR Act · CCO: Board decides, RBI (Department of Supervision) is informed"
 
+N012s · The CEO has limits too. In a private bank nobody can be CEO after the age of seventy, or for more than fifteen years. If he is also a promoter or a big owner, twelve years. After fifteen years he must stay away for three years, and then he can come back.
+
+> 1 C: "Private bank MD & CEO: up to age 70 · at most 15 years · promoter or major shareholder 12 · then a gap of 3 years"
+
 N013 · There must be no vigilance case waiting against him, and nothing adverse from RBI.
 
 > 1 C: "No pending vigilance case or adverse RBI observation"
