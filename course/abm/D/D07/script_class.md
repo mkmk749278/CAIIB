@@ -1,6 +1,6 @@
 # D07 · "Ten Deals, Nine Unchecked Months: Compliance Risk, Inherent Risk, and Control Risk" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D07_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 8 / 7.5 / 8.5, fixed; r2 asked
 - Syllabus: D4.1 compliance issues, D4.2 compliance risk, D4.3 inherent risk, control risk and scoring. Facts with opened sources: `gemini_ABM_SCRIPT_D07_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Netravati Commercial Bank, Mangaluru: Soumya, Madhumita.
@@ -14,7 +14,7 @@ N001 · Tenzin is in a very good mood. On his table lies the file of a forex des
 
 > 1 C: "The file of the forex desk · 'Low risk'"
 
-N002 · Last time you had two checks. One stops the wrong voucher before it is posted. The other finds a wrong entry in the evening. Which one is preventive, and which one is detective?
+N002 · But before he may show it, one question from last time. You had two checks. One stops the wrong voucher before it is posted. The other finds a wrong entry in the evening. Which one is preventive, and which one is detective?
 
 > 1 C: "Before posting? · After posting?" · H: 6 s
 
@@ -48,7 +48,7 @@ N012 · The second way costs real money. The bank must pay back customers, or it
 
 > 1 C: "2. Material financial loss · 3. Loss to reputation"
 
-N015 · Now you have RBI's definition of compliance risk, almost word by word. Sanctions, a big financial loss, or a loss of the good name, because the bank did not follow the rules.
+N015 · Now you have RBI's definition of compliance risk, almost word by word. Sanctions, a big financial loss, or a loss of reputation, the good name of the bank, because the bank did not follow the rules.
 
 > 1 C: "Compliance risk = risk of legal or regulatory sanctions, material financial loss, or loss to reputation, from not complying"
 
@@ -56,7 +56,7 @@ N016 · The rules are not only the laws and RBI's circulars. An association that
 
 > 1 C: "Laws, regulations, rules, codes of conduct, and standards of self-regulatory organisations"
 
-N020 · And how does it begin? Never with a big bang. A return goes out late. A KYC paper is missing. A customer signs something that nobody explained to her. An old audit point sleeps in a drawer.
+N020 · And how does such a trouble begin? Never with a big bang. A return goes out late. A KYC paper is missing. A customer signs something that nobody explained to her. An old audit point sleeps in a drawer.
 
 > 1 C: "Late return · missing KYC · unclear sale · old audit point"
 
@@ -116,27 +116,27 @@ N007b · Now judge the forex desk. The road is a village lane. And there are no 
 
 > 1 C: "Inherent risk: low · control risk: high · Rating?" · H: 7 s
 
-N008 · High risk. Not low, and also not medium, as many people think. On RBI's matrix this is box I. Without brakes you can have an accident in a village lane too.
+N008 · High risk. Not low, and also not medium, as many people think. Without brakes you can have an accident in a village lane too.
 
-> 1 C: "Cell I: HIGH Risk"
+> 1 C: "Low road + no brakes = HIGH risk"
 
 ## You cannot take the middle
 
-N048 · There is a second box where people take the middle, and it is wrong. A digital loan desk gives out a thousand loans a day, and its checks are excellent. A mountain road with very good brakes.
+N048 · RBI puts this into a square with nine boxes, with the letters A to I. The three rows are the road, with the mountain on top and the village lane at the bottom. The three columns are the brakes, good, medium and bad. So the village lane without brakes sits in the last corner, box I.
 
-> 1 C: "High inherent risk + low control risk"
+> 1 C: "3 × 3: rows = inherent risk, high to low · columns = control risk, low to high · A B C / D E F / G H I"
 
-N053 · It is still high risk. That is box A. Good brakes do not make the mountain flat.
+N053 · Now the first corner, box A. A digital loan desk gives out a thousand loans a day, and its checks are excellent. A mountain road with very good brakes. Is this only medium?
 
-> 1 C: "Cell A: HIGH Risk"
+> 1 C: "Box A: high inherent risk + low control risk = ?" · H: 6 s
 
-N045 · Only if both are low is the risk low. That is box G. And only if both are high is it extremely high. That one you know from Zubin, box C, where he checks every transaction.
+N045 · No, it is high risk. Good brakes do not make the mountain flat. And when the brakes get worse on this road, you move along the top row. Box B is very high risk, and box C, without brakes, is extremely high. There Zubin checks every transaction.
 
-> 1 C: "Both low: G, Low Risk · both high: C, Extremely High Risk, 100 % testing"
+> 1 C: "Top row: A High · B Very High · C Extremely High (100 % testing)"
 
-N050 · And he always writes one more word beside the box. Is it getting better, is it getting worse, or does it stay as it is?
+N050 · Only if both are low is the risk low, that is box G. And beside the box Zubin always writes one more word, better, worse, or the same. If a box is already very high, and it says worse, he does not wait for his next turn. He goes there at once.
 
-> 1 C: "Trend: increasing · stable · decreasing"
+> 1 C: "G: Low Risk · Very High (B or F) + increasing trend → immediate audit attention"
 
 ## Two small multiplications
 
@@ -152,7 +152,7 @@ N057 · Then the brakes. Inherent risk times control risk is the residual risk.
 
 > 1 C: "Residual risk = inherent risk × control risk"
 
-N059 · Tenzin tries it with the locker room. He gives the threat a four, and the vulnerability a three. For the brakes he takes zero point four.
+N059 · Tenzin tries it with the locker room. He gives the threat a four, and the vulnerability a three. For the brakes he takes a number between zero and one, and small is good. He takes zero point four.
 
 > 1 C: "Threat 4 · vulnerability 3 · control risk 0.40"
 
@@ -230,11 +230,11 @@ N087 · Above seven. It needs significant improvement.
 
 > 1 C: "7.1–10 → needs significant improvement"
 
-N081 · Question four: next month one person of the checking team at desk one leaves. The brakes are now only medium, and it is getting worse. Which box, and how soon does Madhumita go there?
+N081 · Question four: next month one person of the checking team at desk one leaves. The brakes are now only medium, and it is getting worse. Into which box does the desk move, and when does Madhumita go there?
 
-> 1 C: "4. Desk 1: control risk now medium, trend increasing · Box? · Audit when?" · H: 10 s
+> 1 C: "4. Desk 1: control risk now medium, trend increasing · Box? · Audit when?" · H: 14 s
 
-N082 · Box B, very high risk. And because it is getting worse, she goes at once, as if it were box C.
+N082 · Box B, very high risk. And because it is getting worse, she goes at once.
 
 > 1 C: "Cell B, Very High Risk + increasing trend → immediate audit attention"
 
