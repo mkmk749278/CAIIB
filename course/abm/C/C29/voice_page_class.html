@@ -1,0 +1,150 @@
+<title>C29 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C29 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From .cache/wtabm/course/abm/C/C29/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + Three words + Who comes under the Code + Who does what + The days for an appeal + Who sits in the owner’s chair + Practice case: Penganga Commercial Bank, Nanded + Closing recall (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "Vasantrao puts a thick valuation report on Vaishali's table, and his voice is loud. Look at this, madam. My factory is worth twenty crore rupees. How can you say that I am bankrupt? Nobody said bankrupt, says Vaishali. The word is insolvent. This was our question from the last class: are these two words the same? He runs Ichalkaranji Spinning Mills, a private company. It has missed two and a half crore rupees of our instalments. And he has given his own guarantee for the loan, with his bungalow behind it. So today we look at both, the company and the man. There are three words here, and people mix them every day. His mill has a big factory. But the bank account is empty, and it could not pay its instalments. That is insolvency. You cannot pay your debts on the day they are due. You may own a lot and still be insolvent. Bankruptcy is for a person or a partnership firm. A tribunal declares that he cannot pay, and then his property is sold to pay the people he owes. And liquidation is for a company. If nobody can save it, it is closed, everything is sold, and the money is shared. A company has land worth thirty crore rupees. Its buyers have not paid, so it misses an instalment of two crore. Which of the three words fits? Insolvent. The land does not matter; it could not pay on time. And a company is never called bankrupt under our law. One law in India handles all this, the Insolvency and Bankruptcy Code of twenty sixteen. We say IBC. It covers companies and Limited Liability Partnerships. It also covers partnership firms, individuals, and people like Vasantrao, who have given a personal guarantee for a company. But one kind of company is outside. Can a bank itself be taken to this tribunal in the ordinary way? No. Banks, insurance companies and finance companies are kept out, unless the Government notifies them specially. Now the amount. How big must the default of a company be, before a bank can go there? One crore rupees. At first it was only one lakh. The Government raised it in March twenty twenty, so that small quarrels do not fill the tribunal. And what if another law says something different, for example a tax law of a state? Then the Code wins. It says so itself. A private company has defaulted on seventy-five lakh rupees. Can Bhima Bank start an insolvency case against it? No, it is below one crore. The bank has its other ways, the DRT and SARFAESI. Suppose our bank files a case against the mill. Let us see who comes on the stage, one after the other. First, the witness. It is called an Information Utility. India has one, National E-Governance Services Limited, NeSL in short. It keeps electronic records of loans and defaults. So nobody can say in court, I never took this loan. Since the change of law in May twenty twenty-six, a bank's record there is enough proof of the default. Then the judge. The Code calls him the Adjudicating Authority. For companies and LLPs, it is the National Company Law Tribunal, NCLT. For individuals and partnership firms, it is the Debts Recovery Tribunal, DRT. Third, the man who goes to the factory and runs the case, the Insolvency Professional. He has a licence for this work. He is a member of an agency that watches his work. And in the case, you will hear him called the Resolution Professional. What if Vasantrao does not accept the order of the NCLT? He goes one step up, to the National Company Law Appellate Tribunal, NCLAT. After that there is only the Supreme Court, and only on a question of law. Above all of them sits the regulator, the Insolvency and Bankruptcy Board of India, IBBI. It has ten members. It makes the rules, and it can punish a professional who breaks them. Look at the two short names again. NCLT is the first judge. NCLAT has one more letter, an A, for appeal. To go to the NCLAT, he has thirty days. If he has a good reason for being late, the tribunal may give him fifteen more. After forty-five days, the door is closed. The new law also hurries the judges. The NCLAT must finish the appeal within three months from the day it received it. Let us count. The NCLT gives its order on tenth June. Twenty days are left in June, and we need ten more. So he can appeal until tenth July. And with fifteen more, the last possible day is twenty-fifth July. To go from the NCLAT to the Supreme Court, the time is longer: forty-five days, and again fifteen more for a good reason. Now you. The NCLAT gives its order on first August. August has thirty-one days. What is the normal last date for the Supreme Court, and what is the last possible one? Thirty days are left in August, and fifteen in September make forty-five. So fifteenth September. Fifteen more, and it is thirtieth September. Vasantrao is not afraid yet. Let it go to the tribunal, he says. I am the managing director, and I will run my mill as before. Before twenty sixteen, he was right. The owner stayed in his chair for years, and the machines slowly disappeared. Not now. On the day the NCLT admits the case, the board of directors is suspended. The Insolvency Professional runs the mill. And the big decisions are made by the lenders, sitting in a Committee of Creditors. Books call this creditor in control. The old way was debtor in possession. That was the company. Now the man, and his bungalow. Here the law changed in May twenty twenty-six, so older notes are wrong. First, where does his case go? He is an individual, so you may say the DRT. But he guaranteed a company, and its case is in the NCLT. So his case goes to the same NCLT. Second, the old trick. A guarantor filed his own insolvency case, and from that day everything stopped by itself. The bank could not touch his house. This stop is called an interim moratorium. The new law has removed it. When a case is filed about a guarantor of a company, there is no automatic stop. Third, the professional who examines his case used to have ten days for his report. Now he has twenty-one. Suppose Vasantrao files his own insolvency case tomorrow morning. Must Bhima Bank stop its action on the bungalow? No. The old automatic stop is gone. The same new law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet. Now to Nanded, to Penganga Commercial Bank. Chandrakant is the branch manager and Lalita is the credit officer. Their borrower is Nanded Dal and Oil Mills Private Limited. It defaulted on one and a half crore rupees, and the NCLT admitted the case on fifth October. Tryambak is its managing director, and he has given a personal guarantee. At once he files his own insolvency case in the DRT. He says, now you cannot touch my house. Five questions. Question one: has he gone to the right tribunal? No. His company's case is in the NCLT, so his must be there too. Question two: can Chandrakant go on with the bank's action on the house? Yes. The automatic stop no longer applies to him. Question three: the company had defaulted on one and a half crore. Suppose it was only ninety lakh. Could the case start at all? No. The minimum is one crore rupees. Question four: he wants to appeal against the order of fifth October. October has thirty-one days. What is the normal last date? Twenty-six days are left in October, and four more make thirty. Fourth November. Question five: on the next day, Tryambak signs a cheque of the mill as managing director. Is it valid? No. From the day of admission, the board is suspended. Only the professional can sign. Now from memory. What is the difference between bankruptcy and liquidation? Which tribunal hears a company's case, and which hears the appeal? And in how many days must one appeal? Bankruptcy is for a person or a firm, and liquidation is for a company. The NCLT, and then the NCLAT. Thirty days, and fifteen more for a good reason. Now think of the mill. The case is admitted, and the professional has the keys. Who will decide its future? How many days do they have? And what about a bank that does not agree? Vasantrao picks up his valuation report. His voice is not loud any more. Next time we go with his company into the tribunal, and count the days."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

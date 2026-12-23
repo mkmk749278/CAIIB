@@ -1,6 +1,6 @@
 # C29 · "Who Sits in the Chair? The Insolvency Code, Its People, and the 2026 Law" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C29_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_C29_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 8 / 9 / 9, fixed
 - Syllabus: C8.6 insolvency and bankruptcy: meaning, institutions, appeals, 2026 amendments. Facts with opened sources: `gemini_ABM_SCRIPT_C29_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module C · May / June 2027".
 - Story: Bhima Bank, Kolhapur (illustrative), see story_C.md; case: Penganga Commercial Bank, Nanded: Chandrakant, Lalita; Nanded Dal and Oil Mills, Tryambak.
@@ -100,7 +100,7 @@ N024 · Suppose our bank files a case against the mill. Let us see who comes on 
 
 > 1 C: "Who comes on the stage?"
 
-N025 · First, the witness. It is called an Information Utility. India has one, NeSL.
+N025 · First, the witness. It is called an Information Utility. India has one, National E-Governance Services Limited, NeSL in short.
 
 > 1 C: "Information Utility (IU): NeSL"
 
@@ -215,17 +215,17 @@ N055 · Third, the professional who examines his case used to have ten days for 
 
 > 1 C: "Report of the Resolution Professional: 21 days (earlier 10)"
 
-N056 · The same law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
-
-> 1 C: "Fast-track process: removed · group, cross-border and creditor-initiated insolvency: passed, not yet in force (December 2026)"
-
-N057 · So, suppose Vasantrao files his own insolvency case tomorrow morning. Must Bhima Bank stop its action on the bungalow?
+N057 · Suppose Vasantrao files his own insolvency case tomorrow morning. Must Bhima Bank stop its action on the bungalow?
 
 > 1 C: "Vasantrao files tomorrow · Must the bank stop on the bungalow?" · H: 6 s
 
 N058 · No. The old automatic stop is gone.
 
 > 1 C: "No interim moratorium"
+
+N056 · The same new law closed the fast-track process for small companies. It also brings some new things, such as cases for a whole group of companies and for assets abroad. But those parts have not started yet.
+
+> 1 C: "Fast-track process: removed · group, cross-border and creditor-initiated insolvency: passed, not yet in force (December 2026)"
 
 ## Practice case: Penganga Commercial Bank, Nanded
 

@@ -1,6 +1,6 @@
 # Lesson D04 — What a Bank Must Disclose, Accounting Standards and Listing Rules
 
-- Status: **c1 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1 asked
+- Status: **c1.1 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D04_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 9 / 9 / 9 / 9, fixed
 - Syllabus: D2.3 disclosures, D2.4 accounting standards in banks. Facts with opened sources: `gemini_ABM_SCRIPT_D04_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Subansiri Commercial Bank, Kakinada: Vasanthi, Debajit.
@@ -190,15 +190,11 @@ N057 · Now a delicate one, Accounting Standard eighteen: business with people a
 
 > 1 C: "AS 18, related parties: shown by category"
 
-N079 · What does the bank print then?
-
-> 1 C: "Only ONE entity in the category: what to disclose?" · H: 5 s
-
-N080 · Only the relationship, and no amounts. The secrecy of the customer is stronger.
+N080 · Then the bank prints only the relationship, and no amounts. The secrecy of the customer is stronger.
 
 > 1 C: "Only the relationship, no amounts"
 
-N058 · And many banks have a Regional Rural Bank under their wing. In the group accounts it is an associate, not a joint venture.
+N058 · And many banks have a Regional Rural Bank under their wing. In the group accounts, by Accounting Standard twenty-three, it is an associate, not a joint venture.
 
 > 1 C: "AS 23: a sponsored Regional Rural Bank = associate, not joint venture"
 
@@ -224,7 +220,7 @@ N069 · After the meeting, the results must be out in thirty minutes. If the mar
 
 > 1 C: "Regulation 30: results within 30 minutes · 3 hours if the meeting ends after trading hours"
 
-N070 · And within forty-eight hours comes the advertisement in the newspaper, with a small square code that opens the full results.
+N070 · And within forty-eight hours comes the advertisement in the newspaper, with a QR code that opens the full results.
 
 > 1 C: "Regulation 47: newspaper within 48 hours, with a QR code"
 
