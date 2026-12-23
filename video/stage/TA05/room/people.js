@@ -234,15 +234,18 @@
 
     // Hair with volume & subtle rim sheen
     const hairBack = p.gender === 'f'
-      ? `<circle cx="-23" cy="-136" r="14" fill="${p.hair}"/>
-         <path d="M-29 -150 Q0 -186 29 -150 L28 -122 Q0 -114 -28 -122 Z" fill="${p.hair}"/>`
-      : `<path d="M-27 -146 Q0 -182 27 -146 L25 -134 Q0 -144 -25 -134 Z" fill="${p.hair}"/>`;
+      ? `<path d="M-29 -150 Q-31 -180 0 -181 Q31 -180 29 -150 L28 -118 Q18 -108 14 -112 L-14 -112 Q-18 -108 -28 -118 Z" fill="${p.hair}"/>
+         <circle cx="0" cy="-184" r="11" fill="${p.hair}"/>
+         <path d="M-7 -188 Q0 -194 7 -188" fill="none" stroke="${p.hairSheen}" stroke-width="2" stroke-linecap="round"/>`
+      : `<path d="M-27 -134 L-28 -150 Q-29 -176 0 -177 Q29 -176 28 -150 L27 -134 Z" fill="${p.hair}"/>`;
 
+    // The cap of hair lies over the top of the face, so nobody looks bald.
     const hairFront = p.gender === 'f'
-      ? `<path d="M-26 -144 Q-6 -169 26 -146 Q10 -158 -26 -144 Z" fill="${p.hair}"/>
-         <path d="M-16 -160 Q0 -168 14 -158" fill="none" stroke="${p.hairSheen}" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>`
-      : `<path d="M-26 -146 Q0 -170 26 -146 Q10 -156 -26 -146 Z" fill="${p.hair}"/>
-         <path d="M-14 -160 Q2 -166 16 -156" fill="none" stroke="${p.hairSheen}" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>`;
+      ? `<path d="M-27 -130 Q-32 -178 0 -179 Q32 -178 27 -130 Q25 -152 2 -165 Q-22 -154 -27 -130 Z" fill="${p.hair}"/>
+         <path d="M2 -165 L1 -178" stroke="${p.hairSheen}" stroke-width="1.6"/>
+         <path d="M-19 -164 Q-12 -173 -4 -174 M10 -173 Q18 -170 22 -160" fill="none" stroke="${p.hairSheen}" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>`
+      : `<path d="M-27 -138 Q-32 -176 0 -177 Q32 -176 27 -138 L23 -140 Q24 -154 12 -158 Q-6 -153 -20 -158 Q-23 -150 -23 -140 Z" fill="${p.hair}"/>
+         <path d="M-14 -169 Q2 -175 17 -166" fill="none" stroke="${p.hairSheen}" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>`;
 
     const glassesSvg = p.glasses
       ? `<g stroke="#241C16" stroke-width="2.1" fill="rgba(255,255,255,0.14)">
@@ -253,13 +256,13 @@
       : '';
 
     const bindiSvg = p.bindi
-      ? `<circle cx="0" cy="-148.5" r="2.2" fill="#D43F3F"/>`
+      ? `<circle cx="0" cy="-150" r="2.2" fill="#D43F3F"/>`
       : '';
 
     // Clothing folds & structured collar / dupatta / tie
     const outfitDetails = role === 'officer'
-      ? `<path d="M-26 -102 Q-12 -52 14 -6" fill="none" stroke="${p.accent}" stroke-width="9" opacity="0.88" stroke-linecap="round"/>
-         <path d="M-28 -102 Q-14 -52 10 -6" fill="none" stroke="${p.accentLight}" stroke-width="2" opacity="0.65"/>
+      ? `<path d="M-34 -90 Q-31 -106 -14 -107 Q-20 -60 -16 -2 L-35 -2 Q-37 -50 -34 -90 Z" fill="${p.accent}" opacity="0.92"/>
+         <path d="M-26 -103 Q-29 -56 -26 -3 M-20 -105 Q-24 -56 -21 -3" fill="none" stroke="#B98228" stroke-width="1.5" opacity="0.7"/>
          <path d="M-12 -103 L0 -70 L12 -103" fill="none" stroke="${p.accentLight}" stroke-width="2.6"/>
          <rect x="-6.5" y="-70" width="13" height="16" rx="2.5" fill="${PALETTE.paper}" stroke="${p.accent}" stroke-width="1.5"/>`
       : role === 'manager'
@@ -308,8 +311,8 @@
             ${hairFront}
 
             <!-- Eyebrows -->
-            <path d="M-16 ${(-147 + browDy).toFixed(1)} Q-11 ${(-150 + browDy * 0.4).toFixed(1)} -5 ${(-147 - browDy * 0.3).toFixed(1)}" fill="none" stroke="#1B1410" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M5 ${(-147 - browDy * 0.3).toFixed(1)} Q11 ${(-150 + browDy * 0.4).toFixed(1)} 16 ${(-147 + browDy).toFixed(1)}" fill="none" stroke="#1B1410" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M-16 ${(-147 + browDy).toFixed(1)} Q-11 ${(-150 + browDy * 0.4).toFixed(1)} -5 ${(-147 + (browDy < 0 ? browDy : -browDy * 0.3)).toFixed(1)}" fill="none" stroke="#1B1410" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M5 ${(-147 + (browDy < 0 ? browDy : -browDy * 0.3)).toFixed(1)} Q11 ${(-150 + browDy * 0.4).toFixed(1)} 16 ${(-147 + browDy).toFixed(1)}" fill="none" stroke="#1B1410" stroke-width="2.5" stroke-linecap="round"/>
 
             <!-- Eyes with sclera, iris & white catchlight -->
             <ellipse cx="-10" cy="-139.5" rx="4.2" ry="3.2" fill="#FAF5EB"/>

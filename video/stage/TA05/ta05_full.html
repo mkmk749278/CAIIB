@@ -282,7 +282,7 @@
       out += RoomProps.splitBar({
         x: 96, y: 176, w: 1088, h: 56, splitProgress: 0,
         parts: [
-          { frac: fillU, label: '1 Year = 12 Months', fill: 'url(#rkCardGold)', stroke: PALETTE.gold, textColor: PALETTE.goldBright },
+          { frac: fillU, label: fillU > 0.45 ? '1 Year = 12 Months' : '', fill: 'url(#rkCardGold)', stroke: PALETTE.gold, textColor: PALETTE.goldBright },
           { frac: 1 - fillU, label: '', fill: 'url(#rkCardDark)', stroke: PALETTE.brassDark },
         ],
       });
