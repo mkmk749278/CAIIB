@@ -177,7 +177,7 @@ N038a · A past question calls this first level Transactional e-HRM. It is the s
 
 > 1 N: "Operational = Transactional e-HRM in some papers"
 
-N039 · Screen Two — online recruitment and interviews, e-learning, e-appraisal, and reward communication — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships, communication, and service quality between employees, managers, and HR.
+N039 · Screen Two — covering online recruitment, e-learning and e-appraisal — is Relational e-HRM. Its focus is supporting HR business processes and strengthening virtual relationships and service quality between employees, managers and HR.
 
 > 1 N: "Middle tier highlighted — Relational e-HRM: e-Recruitment, e-Learning, e-Appraisal, Rewards → Supporting HR interactions & virtual relationships"
 
@@ -185,7 +185,7 @@ N040 · Now the trap of this chapter. When an exam asks about Relational e-HRM, 
 
 > 1 N: "Warning banner — TRAP ALERT: 'Relational e-HRM' ≠ Relational SQL Database!"
 
-N041 · That is wrong. Here, relational comes from relationships, not from database tables: connecting applicants, employees, line managers, and HR through digital workflows like e-recruitment, e-training, and online appraisals.
+N041 · That is wrong. Here relational comes from relationships, not from database tables: connecting applicants, employees and managers with HR through digital workflows like e-recruitment and online appraisals.
 
 > 1 N: "Memory hook — Relational e-HRM = Relationships & Interactions (hiring, training, appraisal, team collaboration), NOT SQL tables"
 

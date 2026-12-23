@@ -119,7 +119,7 @@ N026 · Let us warm up on the cube root of twenty-seven, where we already know t
 
 > 1 C: Teacher Sum T2a "Warm-up check: Find 27^(1/3) using the 12-press method"
 
-N027 · Type twenty-seven. Now press the square-root key twelve times, counting steadily: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve. Your screen shows roughly one point zero zero zero eight zero five.
+N027 · Type twenty-seven. Now press the square-root key twelve times, counting steadily from one up to twelve as shown on the card. Your screen shows roughly one point zero zero zero eight zero five.
 
 > 1 B: "27 → √ (12 times) → 1.000805"
 
@@ -139,9 +139,9 @@ N031 · Now let us use the twelve-press method on a real three-year CAGR from Lu
 
 > 1 C: Teacher Sum T2b "3-Year Housing-Loan Growth: +10%, +20%, +15% → Find CAGR"
 
-N032 · First build the product of growth factors: one point one zero times one point two zero times one point one five equals one point five one eight. Now run the five steps for n equals three: type one point five one eight, press square root twelve times, minus one, divide by three, plus one, and press multiply-equals twelve times. Your screen lands on one point one four nine two eight — drop one and multiply by one hundred, giving fourteen point nine three per cent, which matches the exact cube root to two decimal places.
+N032 · First build the product of growth factors: one point one zero times one point two zero times one point one five equals one point five one eight. Now run the five calculator steps shown on the card for n equals three, starting with twelve square roots and ending with twelve multiply-equals presses. Your screen lands on one point one four nine two eight. Drop one and multiply by one hundred to get fourteen point nine three per cent, which matches the true cube root to two decimal places.
 
-> 1 B: "1.10 × 1.20 × 1.15 = 1.518 → 12-press (n=3) → 1.14928 → CAGR = 14.93% (exact 14.93%) ✓"
+> 1 B: "1.10 × 1.20 × 1.15 = 1.518 → √ ×12 → − 1 → ÷ 3 → + 1 → ×= ×12 → 1.14928 → CAGR = 14.93% (exact 14.93%) ✓"
 
 N033 · Keep this second memory line in rhythm: twelve roots, minus one, divide by n, add one, twelve squares.
 
@@ -151,7 +151,7 @@ N034 · Your turn to run the twelve-press method by hand. Find the geometric mea
 
 > 1 C: Learner Sum L2 "Find GM of 3, 9, 27 using 12-press method (n = 3)" · H: 15 s
 
-N035 · Let us check. Three times nine times twenty-seven equals seven hundred twenty-nine. Run twelve square roots on seven hundred twenty-nine, minus one, divide by three, plus one, and twelve multiply-equals presses: your screen lands at nine point zero one, pointing straight to nine. Check it the other way: nine times nine is eighty-one, times nine is seven hundred twenty-nine — exact match.
+N035 · Let us check. Three times nine times twenty-seven equals seven hundred twenty-nine. Run the twelve-press steps on seven hundred twenty-nine for n equals three. Your screen lands at nine point zero one, pointing straight to nine. Check it the other way: nine times nine is eighty-one, and eighty-one times nine is seven hundred twenty-nine.
 
 > 1 G: "3 × 9 × 27 = 729 → 12-press (n=3) → 9.01 → 9 · Check: 9 × 9 × 9 = 729 ✓"
 
@@ -191,7 +191,7 @@ N042a · And if the table has classes, ten to twenty and so on? Then the midpoin
 
 
 
-N042b · If a paper gives you logarithms, it wants the other road. Multiply every log by its frequency, add, divide by the total, and take the antilog.
+N042b · And if a question prints logarithm values for you, use the log method we noted earlier. Multiply every log by its frequency, add them up, divide by the total frequency, and take the antilog.
 
 > 1 C: "GM = antilog ( sum of f × log x ÷ N )"
 
@@ -225,7 +225,7 @@ N049 · When the NAV was twenty-five, ten thousand rupees bought four hundred un
 
 > 1 B: "Units bought: 400 + 250 + 200 + 100 = 950 units"
 
-N050 · The customer spent forty thousand rupees in total across four months and owns nine hundred fifty units. Divide forty thousand by nine hundred fifty on your calculator: the true average cost per unit is forty-two rupees eleven paise — more than eleven rupees lower than the arithmetic mean!
+N050 · The customer spent forty thousand rupees in total across four months and owns nine hundred fifty units. Divide forty thousand by nine hundred fifty on your calculator. The true average cost per unit is forty-two rupees eleven paise, which is more than eleven rupees lower than the arithmetic mean.
 
 > 1 G: "True avg cost = ₹40,000 ÷ 950 = ₹42.11 per unit"
 
@@ -245,11 +245,11 @@ N054 · Add the four reciprocals: zero point zero four plus zero point zero two 
 
 > 1 G: "HM = 4 ÷ 0.095 = ₹42.11 ✓ (matches ₹40,000 ÷ 950)"
 
-N055 · Now the mirror image, and here many go wrong. What if the customer did not invest a fixed ten thousand rupees each month, but instead bought a fixed two hundred units every month at those same NAVs? Then every NAV carries the exact same weight of two hundred units, so the average cost per unit flips straight back to the arithmetic mean of fifty-three rupees seventy-five paise.
+N055 · Now look at the mirror image, because many students trip here. What if the customer did not invest a fixed ten thousand rupees each month, and instead bought a fixed two hundred units every month at those same NAVs? Then every NAV carries an equal weight of two hundred units, so the average cost per unit goes right back to the arithmetic mean of fifty-three rupees seventy-five paise.
 
 > 1 C: decision split "Equal RUPEES each month (SIP) → Harmonic Mean · Equal UNITS each month → Arithmetic Mean"
 
-N056 · The exact same split governs speed, distance, and time. Suppose Gomti Bank's cash van drives from Lucknow to Barabanki and returns along the exact same road — equal distance each way — going out at one speed and coming back at another. Because the van spends more hours crawling at the slower speed, the true average speed is the harmonic mean.
+N056 · This same split applies to speed, distance, and time. Suppose Gomti Bank's cash van drives from Lucknow to Barabanki and returns along the same road, covering an equal distance each way, going out at one speed and coming back at another. Because the van spends more hours at the slower speed, the true average speed is the harmonic mean.
 
 > 1 S: Lucknow–Barabanki cash-van loop — equal distance out and back
 
@@ -269,19 +269,19 @@ N060 · Match your screen with mine. Two times forty times sixty is four thousan
 
 > 1 G: "HM = (2 × 40 × 60) ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h ✓"
 
-N060a · But careful. This short way works only when both distances are the same. The van drives one hundred twenty kilometres at forty, and then one hundred eighty at sixty.
+N060a · Be careful here. That shortcut works only when both distances are equal. Suppose instead the van drives one hundred twenty kilometres at forty kilometres per hour, and then one hundred eighty kilometres at sixty.
 
 > 1 S: road with two unequal parts · B: "120 km at 40 · 180 km at 60"
 
 
 
-N060b · Go back to what speed really is. The whole way, divided by the whole time. Three hours, and again three hours. So three hundred by six.
+N060b · Go back to what average speed really is: total distance divided by total time. The first leg takes three hours, the second leg takes three hours, and the total distance is three hundred kilometres. So divide three hundred by six.
 
 > 1 B: "300 km ÷ (3 h + 3 h) = 50 km/h"
 
 
 
-N060c · Fifty. The short way would have given forty-eight. Books call it the weighted harmonic mean, but it is only the whole way by the whole time.
+N060c · That gives fifty kilometres per hour, whereas the shortcut would have given forty-eight. Books call this the weighted harmonic mean, though it is simply total distance divided by total time.
 
 > 1 C: "Weighted HM = sum of weights ÷ sum of (weight ÷ x) · short way 48 ✗"
 
@@ -323,13 +323,13 @@ N068a · What if one of the numbers was copied wrongly, and you find out later? 
 
 
 
-N068b · Go back one step, to the sum of the reciprocals. Four by twenty is zero point two. Take away one by forty, and add one by ten.
+N068b · Go back one step to the sum of the reciprocals. Four divided by twenty is zero point two. Subtract the wrong reciprocal, one by forty, and add the right one, one by ten, to get zero point two seven five.
 
 > 1 B: "4 ÷ 20 = 0.200 · − 0.025 · + 0.100 = 0.275"
 
 
 
-N068c · Four by zero point two seven five is about fourteen point five five. The way is the same as with the ordinary mean. Repair the sum, then divide again.
+N068c · Now divide four by zero point two seven five, which gives about fourteen point five five. The idea is the same as with the ordinary mean: repair the sum first, then divide again.
 
 > 1 B: "4 ÷ 0.275 = 14.55"
 
@@ -345,7 +345,7 @@ N069 · Alka puts all three averages from Lucknow's sheets side by side on the w
 
 > 1 S: Three-Mean Ladder — Top: AM · Middle: GM · Base: HM ("AM ≥ GM ≥ HM")
 
-N070 · Look back at the numbers we just calculated and see the ladder hold every single time. On the four-year NRI growth factors, arithmetic mean was above geometric mean. On the SIP NAVs of twenty-five, forty, fifty, and one hundred, arithmetic mean was fifty-three point seven five, geometric mean works out to forty-seven point two nine, and harmonic mean was forty-two point one one.
+N070 · Look back at the numbers we just worked out and see the ladder hold every time. On the four-year NRI growth factors, the arithmetic mean sat above the geometric mean. On the four SIP NAVs shown on the card, the arithmetic mean was fifty-three point seven five, the geometric mean is forty-seven point two nine, and the harmonic mean was forty-two point one one.
 
 > 1 B: "SIP NAVs (25, 40, 50, 100): AM 53.75 > GM 47.29 > HM 42.11 ✓"
 
@@ -353,7 +353,7 @@ N071 · Notice the greater-than-or-equal-to sign on the ladder. When do all thre
 
 > 1 N: "When does AM = GM = HM?" · H: 5 s
 
-N072 · Only when every single observation in the dataset is identical. If four months all have the exact same NAV of fifty, the arithmetic mean is fifty, the geometric mean is fifty, and the harmonic mean is fifty. The moment even two observations differ, the strict inequality kicks in: arithmetic mean is strictly greater than geometric mean, which is strictly greater than harmonic mean.
+N072 · Only when every observation in the dataset is identical. If all four months share the same NAV of fifty, then the arithmetic mean is fifty, the geometric mean is fifty, and the harmonic mean is fifty. The moment even two values differ, the strict order takes over: arithmetic mean is strictly greater than geometric mean, which is strictly greater than harmonic mean.
 
 > 1 G: "All values identical → AM = GM = HM · Any spread → AM > GM > HM"
 
@@ -419,7 +419,7 @@ N087 · Equal rupees each month means harmonic mean. Compute the three reciproca
 
 > 1 G: "HM = 3 ÷ (1/30 + 1/40 + 1/120) = ₹45.00 · Check: ₹36,000 ÷ 800 units = ₹45.00 ✓"
 
-N088 · Question three is Jitendra's twist on the exact same three NAVs — thirty, forty, and one hundred twenty rupees. Suppose a second Dehradun client instead buys a fixed two hundred units every month regardless of price. What is this second client's average cost per unit?
+N088 · Question three is Jitendra's twist on those same three NAVs: thirty, forty, and one hundred twenty rupees. Suppose a second Dehradun client instead buys a fixed two hundred units every month regardless of price. What is this second client's average cost per unit?
 
 > 1 C: Case Q3 "Same NAVs (₹30, ₹40, ₹120), but fixed 200 units/month → Find avg cost per unit" · H: 10 s
 
@@ -485,7 +485,7 @@ N103 · Question five — a quick sanity check that saves marks in multiple-choi
 
 > 1 C: Exam Q5 "Data: 12, 16, 20, 24 · Student claims HM = 25 → Why impossible?" · H: 5 s
 
-N104 · Two reasons. First, every average must lie inside the range of the data, and twenty-five sits above the maximum value of twenty-four. Second, the arithmetic mean of twelve, sixteen, twenty, and twenty-four is eighteen, and harmonic mean can never exceed the arithmetic mean. The true harmonic mean is sixteen point eight four.
+N104 · Two reasons. First, every average must lie inside the data range, and twenty-five sits above the highest value of twenty-four. Second, the arithmetic mean of the four numbers on the card is eighteen, and the harmonic mean can never exceed the arithmetic mean. The true harmonic mean is sixteen point eight four.
 
 > 1 G: "Impossible: HM must lie within [12, 24] and HM ≤ AM (18) · True HM = 16.84 ✓"
 
@@ -495,7 +495,7 @@ N105 · Before we close the Lucknow desk, four big tools carried this whole clas
 
 > 1 S: 4-branch Mind Map with "GM & HM" at centre · H: 8 s
 
-N106 · First, geometric mean and CAGR for compounding growth over years, plus grouped geometric mean with frequencies. Second, the twelve-press basic-calculator method for finding any nth root without a log table. Third, harmonic mean for fixed-rupee purchases and equal-distance speeds, plus grouped harmonic mean. Fourth, the three-mean ladder arithmetic mean greater than or equal to geometric mean greater than or equal to harmonic mean, and geometric mean squared equals arithmetic mean times harmonic mean for two positive numbers.
+N106 · All four tools from today sit together on the card. You now have the geometric mean with CAGR and the twelve-press root method for compounding growth. You also have the harmonic mean for fixed-rupee purchases and equal-distance speeds, plus the three-mean ladder and its two-number square identity.
 
 > 1 M: reveal 4 nodes "GM & CAGR" · "12-Press Any Root" · "Harmonic Mean" · "AM ≥ GM ≥ HM & GM² = AM × HM"
 

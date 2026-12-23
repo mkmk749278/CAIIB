@@ -26,7 +26,7 @@ N004 · Raghuveer can walk onto a farm, listen to a borrower for ten minutes, an
 
 > 1 N: "Story hook — 32 years of rural credit intuition walking out the gate on retirement day"
 
-N005 · Up at Jaipur Zonal Office, Meenal, the Zonal HR Head, and Devansh, her Analytics and Learning Lead, face four linked questions: how to audit HR practices, how to capture Raghuveer's wisdom before he leaves, how to deliver modern digital training, and how to turn staff numbers into clear decisions.
+N005 · Up at Jaipur Zonal Office, Zonal HR Head Meenal and her Analytics and Learning Lead Devansh face four linked questions shown on the card: auditing HR practices, capturing Raghuveer's wisdom before he leaves, delivering digital training and turning staff numbers into clear decisions.
 
 > 1 N: "Lesson roadmap — 1. HR Research & HR Audit | 2. Knowledge Management & SECI | 3. Tech in Training (LMS vs Content) | 4. Four Tiers of HR Analytics + 2 Sums | 5. Module B 16-Class Arc"
 
@@ -123,7 +123,7 @@ N026 · Move Three — Combination (Explicit to Explicit). Back in Jaipur, Meena
 
 > 1 N: "C — Combination (Explicit → Explicit): Merging checklist + RBI circulars + policy into one digital handbook"
 
-N027 · Move Four — Internalisation (Explicit to Tacit). Over the next six months, Lakshya reads that digital handbook and applies it across fifty live farm loans. Through practice and learning-by-doing, those written rules sink in and become Lakshya's own automatic credit instinct — completing the spiral and starting the next turn!
+N027 · Move Four — Internalisation, from explicit to tacit. Over the next six months, Lakshya reads that digital handbook and applies it across fifty live farm loans. Through practice and learning-by-doing, those written rules sink in and become Lakshya's own automatic credit instinct — completing the spiral and starting the next turn.
 
 > 1 N: "I — Internalisation (Explicit → Tacit): Lakshya applies the handbook on 50 loans until it becomes personal instinct"
 
@@ -216,7 +216,7 @@ N047 · Sum One — Annual Attrition Rate on Average Strength. Jaipur zone opene
 
 > 1 N: "Sum 1 — Opening = 480 | Closing = 520 | Voluntary Exits = 45 → Find Average Strength & Attrition Rate %" · H: 10 s
 
-N048 · Let us punch it in step by step. Opening four hundred eighty plus closing five hundred twenty equals one thousand. Divide by two, and average strength is five hundred. Now divide forty-five exits by five hundred and multiply by one hundred: forty-five divided by five hundred is zero point zero nine, times one hundred equals nine per cent. Double-check backwards: nine per cent of five hundred is exactly forty-five.
+N048 · Let us work it out step by step. Opening four hundred eighty plus closing five hundred twenty equals one thousand. Divide by two, and average strength is five hundred. Now divide forty-five exits by five hundred and multiply by one hundred: forty-five divided by five hundred is zero point zero nine, times one hundred equals nine per cent. Double-check backwards: nine per cent of five hundred is exactly forty-five.
 
 > 1 N: "Sum 1 Solution — Avg Strength = (480 + 520) / 2 = 500 | Attrition Rate = (45 / 500) × 100 = 9.0% | Check: 9% × 500 = 45"
 
@@ -266,7 +266,7 @@ N059 · Output B explains why resignations happened, so it is Diagnostic Analyti
 
 > 1 N: "Case A4 — Output B: Diagnostic Analytics | Output D: Prescriptive Analytics"
 
-N060 · Question Five — calculator ready. Bilaspur cluster opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
+N060 · Question Five is a short sum. Bilaspur cluster opened the year with one hundred eighty officers, closed with two hundred twenty officers, and recorded sixteen voluntary exits during the year. Calculate Bilaspur's average strength and annual attrition percentage.
 
 > 1 N: "Case Q5 — Opening = 180 | Closing = 220 | Exits = 16 → Find Average Strength & Attrition Rate %" · H: 10 s
 

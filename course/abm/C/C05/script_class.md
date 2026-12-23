@@ -365,7 +365,7 @@ N083c · In the first, one lakh fifty thousand. Eight and a half lakh is left. S
 
 > 1 B: "10,00,000 × 15 % = 1,50,000 · 8,50,000 × 15 % = 1,27,500"
 
-N084 · That two hundred seventy lakh is EBIT — Earnings Before Interest and Taxes — also called operating profit, because it shows what the business earned before paying lenders or the government.
+N084 · Back to our main sum: that two hundred seventy lakh is EBIT — Earnings Before Interest and Taxes — also called operating profit, because it shows what the business earned before paying lenders or the government.
 
 > 84 N: "EBIT = ₹270L · Operating Profit before lenders & tax"
 

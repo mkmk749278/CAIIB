@@ -66,7 +66,7 @@ N018 · HRD is a developmental subsystem inside HRM. And recruitment, selection,
 
 ## Chapter 2 · Human Capital and the Four Waves of HR
 
-N019 · Mid-morning, Joseph walks past the regional server room and sees rows of identical computers. He asks Shanthi why two banks running the exact same core banking software can still deliver wildly different service quality.
+N019 · Mid-morning, Joseph walks past the regional server room and sees rows of identical computers. He asks Shanthi why two banks running the very same core banking software can still deliver wildly different service quality.
 > 1 S: Joseph and Shanthi passing the Bengaluru regional server room
 
 N020 · Shanthi points through the glass toward the branch officers working on the floor. In the old agrarian era, land was the primary source of wealth creation. In the industrial era, machines and factories led the way.
@@ -81,7 +81,7 @@ N021a · One short form from this knowledge era has been asked directly: ITES. I
 N022 · That shift in how banks value people did not happen in one leap. Management scholar Dave Ulrich and his co-authors mapped the evolution of human resources across four clear waves. To feel the difference instead of mugging up labels, let us put one single branch headache into all four waves: long customer wait times at the branch loan desk.
 > 1 M: 4-step staircase appearing beside a card "Shared Problem: Slow Branch Loan Desk"
 
-N023 · Start on step one, Wave One: Administrative and Compliance. Here HR focuses on rules, payroll, attendance, and labour law compliance. Facing our slow loan desk, a Wave One HR team checks attendance logs, verifies overtime rules, and makes sure branch clerks are clocking in on time.
+N023 · Start on step one, Wave One: Administrative and Compliance. Here HR focuses on rules, payroll and labour law compliance. Facing our slow loan desk, a Wave One HR team checks attendance logs and makes sure branch clerks sign in on time.
 > 1 G: Step 1 "Wave 1: Admin & Compliance" · action "Check attendance & overtime rules"
 
 N024 · Climb to step two, Wave Two: HR Practices. Here HR builds professional internal systems for hiring, training, appraisal, and rewards. Facing the same slow loan desk, a Wave Two HR team sharpens its recruitment test for loan officers and runs a structured credit-processing workshop.
@@ -128,7 +128,7 @@ N035a · If a question uses the word turmoil, it wants this letter. Turmoil is V
 N036 · U stands for Uncertainty. It means lack of predictability about what will happen next, like waiting in thick fog for a pending regulatory decision or a competitor's next move. Even if you know the past, the future outcome is not yet visible.
 > 1 G: quadrant U "Uncertainty = Fog / Unpredictable Future"
 
-N037 · C stands for Complexity. It means many interconnected moving parts, rules, systems, and teams tangled together at once, where pulling one wire shakes five others. Go slowly here, because the letter C has come up in past exams many times. C is always Complexity, never Change, never Crisis, and never Competition.
+N037 · C stands for Complexity. It means many tangled rules, systems and teams where pulling one wire shakes five others. Go slowly here, because past exams test the letter C often. C is always Complexity — never Change, Crisis or Competition.
 > 1 G: quadrant C "Complexity = Many Tangled Parts" · B: red cross over "Change / Crisis"
 
 N038 · A stands for Ambiguity. It means hazy reality with no historical precedent and no clear cause-and-effect rulebook. You have no map because nobody has walked this exact road before.
@@ -137,7 +137,7 @@ N038 · A stands for Ambiguity. It means hazy reality with no historical precede
 N038a · What does all this do to a plan? You get less time. Lead time is the gap between deciding something and having it ready. When a rule changes in a month, a training plan that needs a year is already late. So plan in short steps, and keep checking.
 > 1 C: "VUCA → shorter lead time: plan in short steps, review often"
 
-N039 · Before she wipes the board, Shanthi adds a younger cousin of VUCA: BANI. Brittle, Anxious, Nonlinear, Incomprehensible. It has come up only a few times, so keep just the four words, and that the last letter, I, is Incomprehensible.
+N039 · Before she wipes the board, Shanthi adds a younger cousin of VUCA called BANI: Brittle, Anxious, Nonlinear and Incomprehensible. It has come up only a few times, so remember those four words and that the last letter I stands for Incomprehensible.
 > 1 N: side badge "BANI: Brittle · Anxious · Nonlinear · Incomprehensible (I)"
 
 N040 · Quick check on VUCA. First, what does the letter C stand for in VUCA? Second, which institution introduced the term VUCA in its nineteen eighty-seven curriculum?
@@ -163,7 +163,7 @@ N045 · Taylor did not invent every piece alone. Decades earlier, Charles Babbag
 N045a · One more idea from this family. The supervisor does not check every voucher. She looks only when something is far away from the standard. This is management by exception: routine work goes on without the boss, and only the unusual case comes to her.
 > 1 C: "Management by exception: routine runs alone · only big deviations go up to the manager"
 
-N046 · Next, Joseph and Shanthi pass the reception lounge where a wealthy local builder is pressing a clerk to put his nephew straight onto a counter post without sitting the written exam. Shanthi steps in politely, opens the bank's recruitment rulebook, and explains that every candidate must clear the exact same merit test.
+N046 · Next, Joseph and Shanthi pass the reception lounge where a wealthy local builder is pressing a clerk to put his nephew straight onto a counter post without sitting the written exam. Shanthi steps in politely, opens the bank's recruitment rulebook and explains that every candidate must clear the same merit test.
 > 1 S: Shanthi politely showing the written recruitment rulebook to a visitor at reception
 
 N047 · As they walk away, Shanthi names the thinker behind that rulebook: German sociologist Max Weber. Weber championed formal Bureaucracy built on clear written rules, a defined chain of authority, and hiring strictly by merit rather than family favours or personal whims.
@@ -172,7 +172,7 @@ N047 · As they walk away, Shanthi names the thinker behind that rulebook: Germa
 N048 · Just past reception, Joseph peeks into the bright staff lunchroom and the clean first-aid room. Shanthi mentions Robert Owen, the nineteenth-century British reformer who proved at his New Lanark textile mills that investing in decent worker housing, education, and welfare lifts both dignity and commercial results.
 > 1 N: side card "Robert Owen · New Lanark Mills & Worker Welfare"
 
-N049 · Their third stop is the cheque clearing bay, and something looks odd. Four veteran clerks who used to clear batches faster than anyone in the zone were split across two separate floors last week. Even with the exact same machines and pay, their speed has dropped by a third.
+N049 · Their third stop is the cheque clearing bay, and something looks odd. Four veteran clerks who used to clear batches faster than anyone in the zone were split across two separate floors last week. Even with the same machines and pay, their speed has dropped by a third.
 > 1 S: clearing bay showing two split desks and slower batch trays
 
 N050 · This is the exact lesson of the famous Hawthorne Studies, led by Elton Mayo and his team in the nineteen twenties and thirties, which launched the Human Relations movement. Researchers expected lighting and pay alone to explain factory output, yet they discovered that social bonds, group belonging, supervisor attention, and employee attitudes shape productivity powerfully.
@@ -193,7 +193,7 @@ N051 · Mayo also pushed back against an old cynical view called the Rabble Hypo
 N052 · Back near her room, a young officer is building a sheet that spots risky loans. He lifts nothing and carries nothing; he is paid for what he knows. Peter Drucker had a name for him already in nineteen fifty-nine, in his book The Landmarks of Tomorrow: the knowledge worker.
 > 1 C: thinker card "Peter Drucker (1959) · The Landmarks of Tomorrow · knowledge worker"
 
-N053 · And Joseph notices one more thing. Junior officers here always study a senior's face before they speak, and no rule book asks them to. Shanthi credits Edgar Schein, who showed that culture has three layers. On top are artefacts, the things you can see, like the dress and the seating. Then the stated values, what the bank says it believes. And deepest, the unspoken assumptions, like this one: do not speak before the senior does.
+N053 · And Joseph notices one more thing: junior officers always study a senior's face before they speak, though no rule book asks them to. Shanthi credits Edgar Schein, who showed that culture has three layers. On top are artefacts you can see, like dress and seating. Next are stated values that the bank says it believes. Deepest are unspoken assumptions like not speaking before the senior does.
 > 1 C: thinker card "Edgar Schein (1985) · 3 Layers of Organisational Culture"
 
 N054 · Quick check on Joseph's floor walk. When that tight-knit clearing team slowed down purely because their social group was split apart, which classic management study and thinker explained why social relationships and supervisor attention drive productivity?
@@ -216,7 +216,7 @@ N057a · And where do you look for that person? Inside the bank, or outside? Pro
 N057b · A second one from the papers. People keep leaving a bank, one after another. Which HR function should work on it first? Not recruitment. Employee relations: listening to people, settling their grievances, making them want to stay.
 > 1 C: "High turnover → Employee Relations (listen, settle grievances, retain)"
 
-N058 · That disciplined process is Human Resource Planning, or HR Planning. Its goal is simple and vital: having the right number of people, with the right skills, in the right branches, at the right time.
+N058 · Now come back to Shanthi's three questions before hiring. That disciplined process is Human Resource Planning, or HR Planning. Its goal is simple and vital: having the right number of people, with the right skills, in the right branches, at the right time.
 > 1 C: definition card "HR Planning: Right Number · Right Skills · Right Place · Right Time"
 
 N059 · Let us work through Bengaluru zone's real numbers for the coming twelve months right on Shanthi's whiteboard. Step one is the Supply Forecast. You take an inventory of current employees and adjust for expected exits such as retirements, resignations, transfers out, and promotions.
@@ -225,7 +225,7 @@ N059 · Let us work through Bengaluru zone's real numbers for the coming twelve 
 N060 · Suppose Bengaluru zone has one hundred twenty branch officers on its rolls today. Over the next twelve months, eight officers will retire and four officers will move up on promotion to the regional credit office. Subtract eight and four from one hundred twenty, and your internal Supply Forecast is one hundred eight available officers.
 > 1 B: Supply calculation "120 current − 8 retirements − 4 promotions = 108 internal supply"
 
-N061 · Step two is the Demand Forecast. You look at new branches, new products and the workload, to predict how many officers the zone will need. How do managers predict it? By their own judgement, by past workload, by timing the tasks, which is called work study, or by asking a group of experts in several rounds until they agree, which is the Delphi technique.
+N061 · Step two is the Demand Forecast: looking at new branches, new products and workload to predict how many officers the zone will need. Managers predict it using their own judgement, past workload, timing tasks through work study or asking experts in rounds until they agree under the Delphi technique.
 > 1 M: Demand box appearing on the right of Shanthi's whiteboard
 
 N062 · In Bengaluru zone, Narmada Bank is keeping all one hundred twenty existing branch seats active and opening three new suburban branches that need fifteen additional officers. Add fifteen to one hundred twenty, and your total Demand Forecast is one hundred thirty-five officers.

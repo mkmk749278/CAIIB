@@ -17,7 +17,7 @@
 
 ## Warm-up
 
-N001 · At Narmada Bank's learning centre in Chennai, Lakshmi sits over a stack of bright green feedback sheets from last quarter's two-day Know Your Customer workshop. Every participant rated the trainer four point eight out of five, yet the latest branch audit shows the exact same Know Your Customer errors sitting on the counters three months later.
+N001 · At Narmada Bank's learning centre in Chennai, Lakshmi sits over a stack of bright green feedback sheets from last quarter's two-day Know Your Customer workshop. Every participant rated the trainer four point eight out of five, yet the latest branch audit shows the very same Know Your Customer errors sitting on the counters three months later.
 > 0 C: edition card "CAIIB ABM · HRD Subsystems, Learning & Development · May / June 2027" · 1 S: Narmada Bank Chennai learning centre; Lakshmi holding 4.8/5 feedback sheets beside an audit report
 
 N002 · A soft knock brings in Imran, a young Scale One officer sent to Chennai after a rocky first year at his branch counter. He knows the circulars by heart, yet his queues move slowly and one tough customer question makes him freeze.
@@ -64,7 +64,7 @@ N017 · Two cards about where he goes next. Card five is Career Planning, his pa
 N018 · The last four are about the bank around him. Card seven is Organisational Development, or OD, a planned change across the bank so that teams work better together. Card eight is Rewards, fair recognition for good work, and not only for years of service.
 > 1 C: cards 7–8 "Organisational Development (OD)" & "Rewards"
 
-N019 · Card nine is Quality of Work Life, or QWL, work that is safe, respectful, and leaves him some energy for home. And card ten is the Human Resource Information System, or HRIS, the record of everybody's skills, postings, appraisals and training.
+N019 · Card nine is Quality of Work Life, or QWL — safe and respectful work that leaves energy for home. Card ten is the Human Resource Information System, or HRIS — the central record of every employee's skills, postings and training.
 > 1 C: cards 9–10 "Quality of Work Life (QWL)" & "HRIS"
 
 N020 · Now see these cards at work in Imran's own career. He was recruited last year. This year he is being developed, here in Chennai. In March his work will be appraised. And one day, a promotion.
@@ -84,7 +84,7 @@ N028 · Potential Appraisal. Performance appraisal looks backward at the year go
 N029 · Imran looks at the ten cards and sighs. Ma'am, my branch has appraisal forms and job rotation on paper, yet nobody tells me when I am making a mistake until the quarterly audit lands. Why do the same subsystems work in one branch and fail in another?
 > 1 S: Imran tapping the appraisal card on Lakshmi's desk
 
-N030 · That question, says Lakshmi, takes us from systems to culture. Udai Pareek saw three layers. The deepest is ethos, the values a bank really lives by, such as honesty even when it costs something. Above it is climate, the way people find things done here every day, such as whether you may speak up in a meeting. And on top is atmosphere, the mood you feel when you walk in.
+N030 · That question takes us from systems to culture. Udai Pareek saw three layers shown on the card. Deepest is ethos, the values a bank truly lives by such as honesty. Above it is climate, the way things are done every day such as speaking up in meetings. On top is atmosphere, the mood you feel when you walk in.
 > 1 M: three concentric layers "Ethos (Values) → Climate → Atmosphere"
 
 N031 · To make these subsystems actually work, Pareek and Rao mapped eight values under one famous eight-letter word: OCTAPACE. One of its letters hides a trap, so listen for it.
@@ -105,7 +105,7 @@ N035 · Now the second half of the wheel. P is Pro-action — taking initiative 
 N036 · The second C is Collaboration — working together as a team and valuing each other's help. And E is Experimentation — encouraging fresh, innovative ways to solve recurring branch problems.
 > 1 G: spokes C "Collaboration" and E "Experimentation" lighting up
 
-N037 · Hear all eight once together: Openness, Confrontation, Trust, Authenticity, Pro-action, Autonomy, Collaboration, Experimentation. Notice how not one of those eight words is about bossing people around.
+N037 · All eight OCTAPACE values stand together on the card, from Openness and Trust to Collaboration and Experimentation. Notice that not one of those eight words is about bossing people around.
 > 1 M: full OCTAPACE wheel complete and glowing
 
 N038 · Those eight are the deep values. But how does a bank find out what its branches are really like, day after day? It asks its people, through an Organisational Climate Survey. Lakshmi goes to the whiteboard on the wall.
@@ -126,7 +126,7 @@ N042 · Group two is the Three Fuels of the People: Reward, Risk, and Conflict. 
 N043 · Group three is the Three Bonds of the Team: Warmth, Support, and Identity. Warmth is genuine friendliness and good fellowship across the branch; Support is knowing seniors and peers will back you up when the counter gets tough; Identity is the sense of pride and belonging to the bank.
 > 1 G: row 3 "Bonds of the Team: Warmth · Support · Identity"
 
-N044 · Say the hook once in rhythm: Three Rules of the Desk — Structure, Responsibility, Standards. Three Fuels of the People — Reward, Risk, Conflict. Three Bonds of the Team — Warmth, Support, Identity. All nine dimensions, with Risk sitting safely right in the middle.
+N044 · Keep the three groups on the card together: Three Rules of the Desk, Three Fuels of the People and Three Bonds of the Team. All nine dimensions sit there, with Risk right in the middle.
 > 1 M: complete 3x3 grid pulsing row by row
 
 N045 · Climate surveys have come up in past exams as an odd-one-out. Which of these is not part of an organisational climate survey: Structure, Support, Standards, or Financial Audit?
@@ -158,7 +158,7 @@ N052 · Lakshmi picks up two markers. First, separate Training from Learning —
 N053 · Giving information or knowledge through speech, written manuals, or live demonstration is Training. Absorbing that knowledge and internalising it so your actual skill or ability increases is Learning.
 > 1 C: fill-in-the-blank card "Giving via speech/written/demo = Training · Absorbing to raise skill = Learning"
 
-N054 · That explains why a trainer can deliver ten hours of crisp Training and still leave zero Learning behind if the listener never absorbs it. Keep that exact pair sharp — giving is Training, absorbing is Learning.
+N054 · That explains why a trainer can deliver ten hours of polished Training and still leave zero Learning behind if the listener never absorbs it. Keep that pair sharp — giving is Training, absorbing is Learning.
 > 1 G: arrows showing Training flowing out of trainer, Learning sticking inside officer
 
 N067 · Tell me which is which. The trainer explains for an hour. And a week later, the officer does it alone at the counter, without help. Which of the two shows Training, and which shows Learning?
@@ -238,7 +238,7 @@ N076b · Andragogy. He is not asking for the next page of a syllabus. He starts 
 N077 · But adults also carry beliefs, and some of them are wrong. Imran came with one: a good officer never asks a question in front of a customer. Then he sits for some days beside a veteran manager, and he sees that a good officer asks, and asks early. When an adult looks hard at an old belief and changes it, that is Transformational Learning. And the veteran who guides him, sharing judgement and not just rules, is giving Mentorship.
 > 1 C: twin cards "Transformational Learning: an old belief changes" & "Mentorship: a veteran shares judgement"
 
-N078 · So far we asked how adults learn. The older question is how anybody learns, and there are three classic answers. Watch three trainers teach one topic, spotting a doubtful document, and you will see all three. The first makes the class repeat the steps, praises every right answer and marks every wrong one. That is the Behaviouristic theory, also called Mechanistic, because it treats the learner almost like a machine: something goes in from outside, and a response comes out. The learner is passive.
+N078 · So far we asked how adults learn. The older question is how anybody learns, and there are three classic answers. Watch three trainers teach how to spot a doubtful document. The first makes the class repeat the steps, praises right answers and marks wrong ones. That is the Behaviouristic or Mechanistic theory: something goes in from outside and a response comes out, leaving the learner passive.
 > 1 S: three trainers, one document; first: repeat, praise, mark · N: "Behaviouristic = Mechanistic: passive learner, outside control"
 
 N079 · The second puts the document on the table and says, you tell me what is wrong here. That is the Cognitive theory: the learner is active, and works it out with memory, reasoning and critical thinking.
@@ -259,7 +259,7 @@ N082 · Step one, Training Needs Analysis. She does not ask what Imran would lik
 N082p · While we look at Imran's work, three words can be confused. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular chair must do: this officer, at this branch.
 > 1 C: "Company function = an area of the bank · Job function = a kind of work · Position function = the duties of one chair"
 
-N083 · Step three, Delivery, the training itself. Step four, Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
+N083 · Back to the four-step training loop. Step three is Delivery, the training itself. Step four is Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
 > 1 G: steps 3–4 "Delivery" & "Evaluation" closing the loop
 
 N084 · Delivery can happen in three places. The first is the real desk, with real customers. That is on-the-job training: coaching, mentorship, apprenticeship, job rotation.

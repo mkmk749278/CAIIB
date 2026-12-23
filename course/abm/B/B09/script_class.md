@@ -138,7 +138,7 @@ N037 · In step two, Nandita writes on a board what she believes her prescribed 
 N038 · In step three, expectations go both ways. Nandita states what she needs from Smita, Ajay, and Prabhakar to succeed, and they state what they expect from her, hashing out overlaps until there is consensus.
 > 1 N: Step 3: Mutual expectations — what Nandita expects from them, and what they expect from her
 
-N039 · In step four, the agreed purpose, activities, and mutual expectations are written down as a crisp role profile that the whole team owns and uses.
+N039 · In step four, the agreed purpose, activities, and mutual expectations are written down as a clear role profile that the whole team owns and uses.
 > 1 N: Step 4: Written Role Profile — shared, living reference for the team
 
 N040 · Notice RAT's real payoff: instead of a top-down manual nobody reads, RAT clarifies expectations and obligations face to face, strengthening communication, collaboration, and team effectiveness.

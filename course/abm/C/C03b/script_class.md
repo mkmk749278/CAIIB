@@ -299,7 +299,7 @@ N050 · Section twenty, sub-section one, clause b of the Banking Regulation Act 
 
 > 1 C: "BR Act s. 20(1)(b): Ban on loans/commitments to bank directors or firms/companies where director is interested"
 
-N051 · The same ban covers companies where a bank director is a director or holds a substantial interest, that is, a big share in it, unless that company is a subsidiary of the bank, a not-for-profit Section Eight company, or a government company. Own shares, own directors, never on the bank's own risk.
+N051 · The same ban covers companies where a bank director is a director or holds a substantial interest — that is, a big share in it — unless that company is a subsidiary of the bank, a not-for-profit Section Eight company, or a government company. Own shares, own directors — never on the bank's own risk.
 
 > 1 N: "Hook: 'Own shares, own directors, never on the bank's own risk'"
 

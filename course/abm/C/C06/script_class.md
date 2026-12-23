@@ -210,7 +210,7 @@ N043d · No. Debtors go down by two, cash goes up by two. Both are current asset
 
 > 1 C: "Current ↔ current: no change"
 
-N044 · The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation.
+N044 · Now back to the two lists of sources and uses of funds. The first list is long-term money that came in: new shares, a new term loan, and the sale of a fixed asset. It also has cash accruals, that is, net profit after tax plus depreciation.
 
 > 1 C: "LONG-TERM SOURCES: Fresh Equity · New Term Loans · Cash Accruals (PAT + Dep) · Sale of Fixed Assets"
 

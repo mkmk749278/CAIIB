@@ -185,7 +185,7 @@ N035 · Weaker Sections is an overlapping umbrella. It covers Small and Marginal
 
 > 1 C: "Weaker Sections (Para 17 — overlapping 12% for SCBs/SFBs/UCBs, 15% for RRBs): SMFs · Artisans/village/cottage ≤₹2 lakh · SC/ST · NRLM/SRMS/DRI · SHGs/JLGs · Microfinance loans · Individual women ≤₹2 lakh (no ₹2L cap for UCBs) · Distressed farmers · Other distressed persons ≤₹1 lakh · Persons with disabilities (no minimum loan threshold) · Transgenders · Notified minorities · PMJDY overdrafts." [F5]
 
-N035a · And the village industries, the Khadi people? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises. The size of the unit does not matter.
+N035a · Two quick priority-sector extras before we return to Weaker Sections. First, what about village industries and the Khadi people? All loans to a unit in the Khadi and Village Industries sector count as loans to micro enterprises — the size of the unit does not matter.
 
 > 1 C: "Khadi & Village Industries units: ALL loans = Micro Enterprises (PSL)"
 
@@ -193,7 +193,7 @@ N035b · Can Bhima Bank also reach a farmer through a finance company, an NBFC? 
 
 > 1 C: "Through an NBFC (on-lending): agriculture term loan ₹10 lakh · MSE ₹20 lakh per borrower · overall cap 5 % of total PSL"
 
-N036 · Notice that persons with disabilities qualify under Weaker Sections with no minimum loan threshold. And notice what just happened to Bhausaheb Patil's single three lakh rupee crop loan.
+N036 · Now back to Weaker Sections: notice that persons with disabilities qualify with no minimum loan threshold. And notice what just happened to Bhausaheb Patil's single three lakh rupee crop loan.
 
 > 1 N: "Persons with disabilities → Weaker Sections (no minimum threshold)" [F5]
 

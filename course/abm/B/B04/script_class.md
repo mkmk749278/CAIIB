@@ -75,7 +75,7 @@ N014 · First corner, A for Affective. Affective means feelings or emotions. Kar
 N015 · Second corner, B for Behavioural. Behavioural means the tendency to act in a certain way. Karthik avoids logging into the portal and asks Ananya to key in the entries instead.
 > 1 G: corner B glows · N: "B · Behavioural = action tendency" [F1]
 
-N016 · Third corner, C for Cognitive. Cognitive means beliefs, thoughts, and information. Karthik believes the portal misses subtle red flags that a paper file catches. In exam options, Cognitive is also called the informational component. Feel, Act, Think. A, B, C.
+N016 · Third corner is C for Cognitive. Cognitive means beliefs, thoughts, and information. Karthik believes the portal misses subtle red flags that a paper file catches. In exam options Cognitive is also called the informational component. Feel — Act — Think: that is ABC.
 > 1 G: corner C glows · N: "C · Cognitive = beliefs (informational)" · B: hook "Feel · Act · Think = A · B · C" [F1]
 
 N017 · Listen carefully to this one, because this exact question has come up in past exams across several cycles. The paper gives you four words and asks which one is not a component of attitude.
@@ -205,7 +205,7 @@ N059 · Yes and yes: I know it, and others know it. This is the Open area, also 
 N060 · I do not know it, but others do. This is the Blind area, or Blind Spot. Everyone at the branch sees that Karthik snaps and talks over juniors when stressed. Only Karthik does not see it; he thinks he is merely being strict.
 > 1 G: top-right pane lights up amber · N: "Blind (Blind Spot): Not Known to Self + Known to Others" [F5]
 
-N061 · Now turn it around. I know it, but others do not. This is the Hidden area, also called the Facade, or in some exam questions, the Closed area. Karthik knows he is nervous about the new digital portal, and Ananya knows she feels intimidated by him, yet neither of them says a word. They wear a mask, a facade.
+N061 · Now turn it around: I know it, but others do not. This is the Hidden area — also called the Facade, or in some exam questions the Closed area. Karthik knows he is nervous about the new digital portal and Ananya knows she feels intimidated by him, yet neither says a word. They wear a mask — a facade.
 > 1 G: bottom-left pane lights up blue · N: "Hidden (Facade / Closed): Known to Self + Not Known to Others" [F5]
 
 N062 · And no and no: neither I nor anybody else knows it. This is the Unknown area, also called the Dark area. Neither Ananya nor Salim yet knows that she has a rare calm talent for handling corporate restructurings, because she has never faced one.
@@ -214,7 +214,7 @@ N062 · And no and no: neither I nor anybody else knows it. This is the Unknown 
 N063 · Now, here is the single point where bank officers lose the easiest marks in the exam. The goal of self-development is to make the Open Arena bigger, and it can only grow if the other panes shrink. Two actions make the Open Arena bigger: Feedback from others, and Self-disclosure by you. Which one shrinks the Blind pane, and which one the Hidden pane? Decide in your head before I draw the arrows.
 > 1 S: 2×2 window with two blank arrows pushing out from Open · question "Which action shrinks Blind? Which shrinks Hidden?" · H: 5 s
 
-N064 · Think about it cleanly. You cannot disclose something you do not know about yourself! So the Blind pane shrinks through Feedback from others. And the Hidden pane shrinks through Self-disclosure, when you yourself speak up. Others tell you your Blind spot; you open your own Hidden door.
+N064 · Think about it cleanly. You cannot disclose something you do not know about yourself. So the Blind pane shrinks through Feedback from others, and the Hidden pane shrinks through Self-disclosure when you yourself speak up. Others tell you your Blind spot; you open your own Hidden door.
 > 1 S: vertical wall slides right with arrow "Feedback → shrinks Blind" · horizontal wall slides down with arrow "Self-disclosure ↓ shrinks Hidden" · Open pane expands [F5]
 
 N065 · Watch that window change live at Narmada Bank. When Salim gently gives Karthik specific feedback about interrupting juniors, Karthik's Blind pane shrinks and his Open Arena grows.
@@ -267,10 +267,10 @@ N080 · Top circle, P for Parent. The Parent ego state replays the rules, judgem
 N081 · Middle circle, A for Adult. The Adult ego state is our calm, rational, objective side. It looks at today's facts, weighs options, and solves problems without lecturing or sulking.
 > 1 G: middle circle A glows · N: "Adult: rational, objective, fact-based" [F6]
 
-N082 · Bottom circle, C for Child. The Child ego state carries our raw feelings, curiosity, and early coping habits. It also has two sides: the Free or Natural Child, who is playful, curious, and enjoys the moment, and the Adapted Child, who either obeys meekly to avoid trouble or rebels and sulks when pushed.
+N082 · Bottom circle is C for Child. The Child ego state carries our raw feelings, curiosity, and early coping habits. It also has two sides: the Free or Natural Child — playful, curious, and enjoying the moment — and the Adapted Child, who either obeys meekly to avoid trouble or rebels and sulks when pushed.
 > 1 G: bottom circle C glows · N: "Child: Free/Natural (curious, spontaneous) · Adapted (compliant or rebellious)" [F6]
 
-N082a · Some books add a third child, the Little Professor. Give a small boy a locked box. Nobody has taught him, but he looks, he guesses, he tries, and he opens it. That is the clever, curious part of the Child, the one that works things out by feeling.
+N082a · Some books add a third child called the Little Professor. Give a small boy a locked box. Nobody has taught him — yet he looks, guesses, tries, and opens it. That is the clever and curious part of the Child that works things out by feeling.
 > 1 C: "Child: Natural (plays) · Adapted (obeys or rebels) · Little Professor (curious, intuitive, works it out)"
 
 N083 · One caution here. If you have heard of Sigmund Freud's Id, Ego and Superego, that is a different set of three. We meet it properly in a later class.
@@ -282,7 +282,7 @@ N084 · Freud was describing forces inside the mind, mostly unconscious. Berne's
 N085 · Now watch what happens when two stacks of circles talk to each other. Berne classified transactions into three kinds.
 > 1 S: two P-A-C stacks facing each other (Karthik left, Ananya right)
 
-N086 · First, a Complementary transaction. The arrows run parallel: the reply comes from the exact ego state the sender aimed at. Ananya asks from Adult, what time is the sanction committee meeting? Karthik replies from Adult, at four o'clock. Smooth, parallel, and Adult-to-Adult is the healthiest form at work. Remember the line: Parent judges, Child reacts, Adult checks the facts.
+N086 · First is a Complementary transaction. The arrows run parallel: the reply comes from the exact ego state the sender aimed at. Ananya asks from Adult what time the sanction committee meeting is, and Karthik replies from Adult: at four o'clock. Smooth and parallel — and Adult-to-Adult is the healthiest form at work. Remember the line: Parent judges, Child reacts, Adult checks the facts.
 > 1 S: parallel arrows A → A and A ← A · B: hook "Parent judges · Child reacts · Adult checks the facts" [F7]
 
 N087 · Notice a subtle point: even Critical Parent scolding an Adapted Child who apologises meekly is still structurally complementary, because the arrows stay parallel. It keeps going, even though it is unhealthy.
@@ -297,10 +297,10 @@ N089 · Third, an Ulterior transaction. Here, two messages travel at the same ti
 N090 · Underneath every transaction sits a deeper stance toward yourself and others, called a Life Position, set out by Berne and popularised by Thomas Harris in nineteen sixty-nine in his book, I am OK, You are OK.
 > 1 S: 2×2 life-position grid appears · N: "Four Life Positions · Berne / Thomas Harris (1969)" [F8]
 
-N091 · There are four life positions. First, I am OK, You are OK: mutual respect, trust, and calm problem-solving, which is the healthy goal position. Second, I am OK, You are not OK: superior, blaming, and looking down on colleagues.
+N091 · There are four life positions. First is I am OK and You are OK: mutual respect, trust, and calm problem-solving — the healthy goal position. Second is I am OK and You are not OK: superior, blaming, and looking down on colleagues.
 > 1 N: "1. I'm OK – You're OK (healthy goal) · 2. I'm OK – You're not OK (blaming)" [F8]
 
-N091a · Third, I am not OK, You are OK: self-doubting, withdrawing, and letting others walk over you. Fourth, I am not OK, You are not OK: hopeless and cynical, giving up on both yourself and the team.
+N091a · Third is I am not OK and You are OK: self-doubting, withdrawing, and letting others walk over you. Fourth is I am not OK and You are not OK: hopeless and cynical, giving up on both yourself and the team.
 > 1 N: "3. I'm not OK – You're OK (withdrawing) · 4. I'm not OK – You're not OK (hopeless)" [F8]
 
 N092 · Look at Narmada Bank before Salim stepped in. Karthik was sliding into I am OK, You are not OK, while Ananya was shrinking into I am not OK, You are OK. Salim's coaching pulled both of them back to I am OK, You are OK.
@@ -353,7 +353,7 @@ N107 · Three, Motivation: an inner drive to work for reasons beyond money or st
 N108 · Now the two with others. Four, Empathy: understanding the emotional makeup of other people and treating them according to their emotional reactions. Karthik finally sensing why Ananya stayed silent is empathy.
 > 1 G: bar 4 glows · N: "4. Empathy (sense & understand others' feelings)" [F9]
 
-N109 · Five, Social skill: proficiency in managing relationships, building networks, and finding common ground to move a team forward. Three inside you, two with others: Self-awareness, Self-regulation, Motivation, Empathy, and Social skill.
+N109 · Five is Social skill: proficiency in managing relationships, building networks, and finding common ground to move a team forward. All five stand on the card — three inside you and two with others: Self-awareness, Self-regulation, and Motivation inside; Empathy and Social skill with others.
 > 1 G: bar 5 glows · N: "5. Social skill (manage relationships & build rapport)" [F9]
 
 N110 · Karthik is calmer now. But calm alone does not make him easy to work with. Why does he always want to lead, while Ananya only wants to be asked?
@@ -375,7 +375,7 @@ N114a · Then come three wider circles around that person: between two people, i
 
 > 1 S: four rings growing outwards "Individual · Interpersonal · Group · Organisation"
 
-N115 · Two quick tools help an officer examine that individual self. First, a personal SWOT analysis, short for Strengths, Weaknesses, Opportunities, and Threats. Strengths and Weaknesses are internal to you, like Karthik's credit skill and his short temper; Opportunities and Threats are external, like a new digital credit role opening up or faster competitors.
+N115 · Two quick tools help an officer examine that individual self. First is a personal SWOT analysis — short for Strengths, Weaknesses, Opportunities, and Threats. Strengths and Weaknesses are internal to you like Karthik's credit skill and short temper; Opportunities and Threats are external like a new digital credit role opening up or faster competitors.
 > 1 S: 2×2 personal SWOT card · top row "Internal: Strengths · Weaknesses" · bottom row "External: Opportunities · Threats" [F11]
 
 N116 · Second, your two selves. The Patent Self is the one open to view, the face the branch sees. The Inner Self holds your values, feelings and motives. Karthik's Patent Self was the strict expert; his Inner Self was a man afraid of a new screen. Self-awareness means looking at both.
@@ -401,7 +401,7 @@ N121 · Now let us put everything together in a five-mark exam-style case, then 
 N122 · Listen to the case. Nandini is a Scale Two credit officer at a busy urban branch. Privately, she worries that she does not understand currency derivatives well, so she never mentions it to anyone. At the same time, during weekly sanction meetings, she constantly interrupts junior officers without realising how much it annoys the team.
 > 1 S: case card "Nandini (Scale II): hides derivatives worry · interrupts juniors unknowingly"
 
-N123 · One afternoon, a junior colleague gently mentions the interruptions after the meeting. Nandini immediately snaps back, you juniors never let seniors finish a sentence! Five questions follow, one mark each.
+N123 · One afternoon, a junior colleague gently mentions the interruptions after the meeting. Nandini immediately snaps back: you juniors never let seniors finish a sentence. Five questions follow, one mark each.
 > 1 S: dialogue card "Colleague gives feedback → Nandini snaps: 'You juniors never let seniors finish!'"
 
 N124 · Question one: in the Johari Window, which quadrant holds Nandini's private worry about derivatives?
@@ -478,7 +478,7 @@ N150 · T for Threat. It comes from outside you, so it cannot be a weakness, and
 N151 · Let us pull the whole branch day together from Narmada Bank. Five big blocks built this board. Name all five to yourself before I uncover them.
 > 1 S: blank Mind Map with Narmada Bank at centre and 5 empty branches · H: 8 s
 
-N152 · First, the ABC attitude parts and cognitive dissonance; second, Katz's four attitude functions; third, the four-pane Johari Window; fourth, Berne's Transactional Analysis and four life positions; fifth, Goleman's five Emotional Intelligence parts, Schutz's FIRO-B, and personal self-awareness tools.
+N152 · First is the ABC attitude parts and cognitive dissonance. Second is Katz's four attitude functions. Third is the four-pane Johari Window. Fourth is Berne's Transactional Analysis and four life positions. Fifth is Goleman's five Emotional Intelligence parts, Schutz's FIRO-B, and personal self-awareness tools.
 > 1 M: reveal all 5 nodes "ABC & Dissonance" · "Katz's 4 Functions" · "Johari Window" · "TA & Life Positions" · "EI, FIRO-B & Tools"
 
 N153 · Four short lines to carry out of this room: Feel, Act, Think for ABC. Others tell you your Blind spot; you open your own Hidden door. Parent judges, Child reacts, Adult checks the facts. And for Goleman's five, three inside you, two with others.

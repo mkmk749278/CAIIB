@@ -26,7 +26,7 @@ N004 · When Farooq ran the plain arithmetic mean across all eleven accounts, th
 
 > 4 B: Highlight "Mean = ₹56L" beside the ten typical ₹18L–₹28L loans
 
-N005 · Remember that single corporate trust account in our very first class that pulled the branch savings average sky-high? The exact same distortion has struck Alka's home-loan desk today.
+N005 · Remember that single corporate trust account in our very first class that pulled the branch savings average sky-high? That same distortion has hit Alka's home-loan desk today.
 
 > 5 G: Link arrow from ₹4 crore bungalow loan to the inflated ₹56L mean
 
@@ -104,7 +104,7 @@ N023 · Picture slicing a loaf of bread into four equal pieces: you do not make 
 
 > 23 G: Three vertical cut flags on the ladder — Q1 (25%), Q2 (50%), Q3 (75%)
 
-N024 · In the exact same way, there are three quartiles: the first quartile marks the twenty-fifth percentile, the second quartile marks the fiftieth percentile and is always equal to the median, and the third quartile marks the seventy-fifth percentile.
+N024 · In the same way, there are three quartiles. The first quartile marks the twenty-fifth percentile, the second quartile marks the fiftieth percentile and always equals the median, and the third quartile marks the seventy-fifth percentile.
 
 > 24 C: "3 Quartiles → 4 Equal Parts · Q1 = 25th %ile · Q2 = Median (50th %ile) · Q3 = 75th %ile"
 
@@ -117,12 +117,12 @@ N025a · When the data is a plain list, not a table, count a position. Arrange i
 
 > 1 C: "Plain list: Q1 at (n + 1) ÷ 4 · Q3 at 3(n + 1) ÷ 4"
 
-N025b · Eleven customers waited two, three, five, six, eight, nine, ten, twelve, fifteen, eighteen and twenty minutes. What are the first and the third quartiles?
+N025b · Look at the eleven customer waiting times sorted on the card, running from two minutes up to twenty minutes. What are the first and third quartiles?
 
 
 > 1 B: "2, 3, 5, 6, 8, 9, 10, 12, 15, 18, 20 · n = 11 · Q1 = ? · Q3 = ?" · H: 10 s
 
-N025c · Eleven plus one is twelve, and a quarter of that is three. The third value is five minutes. The ninth value is fifteen.
+N025c · Eleven plus one is twelve, and a quarter of that is three, so the third value is five minutes. Three times three is nine, so the ninth value is fifteen minutes.
 
 
 > 1 B: "(11 + 1) ÷ 4 = 3rd → 5 · 9th → 15" · 2 G: 5 and 15 in the list
@@ -193,7 +193,7 @@ N041 · Let us punch the clean numbers on a basic calculator: forty minus eighte
 
 > 41 C: "Calc: 40 − 18 = ÷ 27 = × 10 = + 20 = 28.1481 → ₹28.15L"
 
-N042 · Let us double-check from the top of the twenty to thirty bracket: forty-five minus forty leaves five loans above the median inside that bracket, so five divided by twenty-seven times ten is one point eight five, and thirty minus one point eight five is twenty-eight point one five — an exact match. Remember: preceding cumulative frequency sits one rung below the median class.
+N042 · Let us double-check from the top of the twenty to thirty bracket. Forty-five minus forty leaves five loans above the median inside that bracket. Five divided by twenty-seven times ten is one point eight five, and thirty minus one point eight five gives twenty-eight point one five again. Remember, preceding cumulative frequency sits one rung below the median class.
 
 > 42 B: Top-down check "30 − (5 ÷ 27) × 10 = 28.15" · C: "Preceding cumulative frequency sits one rung below the median class"
 
@@ -205,7 +205,7 @@ N044 · If an exam gives inclusive brackets with a gap — say eleven to twenty,
 
 > 44 C: "Inclusive (11–20, 21–30) → True boundaries 10.5–20.5, 20.5–30.5 → L = 20.5, h = 10"
 
-N045 · Now Dheeraj finds the first quartile on the exact same eighty-loan Lucknow table: simply replace total divided by two with total divided by four.
+N045 · Now Dheeraj finds the first quartile on that same eighty-loan Lucknow table. Simply replace total divided by two with total divided by four.
 
 > 45 C: "Q1 = L + [(N/4 − cf) ÷ f] × h · N/4 = 80 ÷ 4 = 20"
 
@@ -275,7 +275,7 @@ N061 · On the basic calculator: fourteen, divide by twenty-one, equals zero poi
 
 > 61 C: "Calc: 14 ÷ 21 = × 10 = + 20 = 26.6667 → ₹26.67L"
 
-N062 · Double-check using the two step-downs from the peak: step-down to the preceding class is twenty-seven minus thirteen equals fourteen, and step-down to the next class is twenty-seven minus twenty equals seven; fourteen divided by fourteen plus seven is fourteen over twenty-one, times ten plus twenty gives twenty-six point six seven lakh — exact match.
+N062 · Double-check using the two step-downs from the peak. The drop to the preceding class is twenty-seven minus thirteen, which is fourteen, and the drop to the next class is twenty-seven minus twenty, which is seven. Fourteen divided by fourteen plus seven is fourteen over twenty-one; multiply by ten and add twenty to get twenty-six point six seven lakh again.
 
 > 62 N: "Delta check: Δ1 = 14, Δ2 = 7 → 20 + (14 ÷ 21) × 10 = 26.67"
 
@@ -303,7 +303,7 @@ N068 · Now move the plain numbers to one side and the f-one terms to the other:
 
 > 68 B: "16.8 − 12 = 1.2 f1 − f1 → 4.8 = 0.2 f1"
 
-N069 · On the basic calculator: four point eight, divide by zero point two, equals twenty-four. Let us plug twenty-four back in as our second check: numerator twenty-four minus twelve is twelve; denominator forty-eight minus twenty-eight is twenty; twelve divided by twenty is zero point six, times ten is six, plus one hundred ten equals one hundred sixteen — exact match.
+N069 · On the basic calculator, four point eight divided by zero point two equals twenty-four. Plug twenty-four back in to check: the numerator twenty-four minus twelve is twelve, and the denominator forty-eight minus twenty-eight is twenty. Twelve divided by twenty is zero point six, times ten is six, and plus one hundred ten gives one hundred sixteen again.
 
 > 69 C: "Calc: 4.8 ÷ 0.2 = 24 · Verify: 110 + (12 ÷ 20) × 10 = 116"
 
@@ -331,7 +331,7 @@ N075 · What if the rain smudge hits a median table instead of a mode table? Sup
 
 > 75 B: "N = 60 (N/2 = 30) · Median = 26 · Class 20–30 (L = 20, h = 10) · cf = 18 · Find f"
 
-N076 · Use the exact same peel-off habit: twenty-six minus twenty is six; total divided by two is thirty, minus eighteen is twelve; twelve times width ten is one hundred twenty, divided by six gives a median class frequency of twenty.
+N076 · Use that same peel-off habit. Twenty-six minus twenty is six. Total divided by two is thirty, minus eighteen is twelve. Twelve times width ten is one hundred twenty, and dividing by six gives a median class frequency of twenty.
 
 > 76 C: "Calc: 30 − 18 = × 10 = ÷ 6 = 20 · Verify: 20 + (12 ÷ 20) × 10 = 26"
 
@@ -395,7 +395,7 @@ N090 · Let us leave Lucknow for a five-question branch case at Chambal Bank's K
 
 > 90 S: Chambal Bank, Kota branch — Sangeeta, Pankaj, and Manish around an audit table
 
-N091 · Kota's five-row overdraft table stands on the board in inclusive lakh brackets: one to ten has four accounts, eleven to twenty has twelve, twenty-one to thirty has twenty, thirty-one to forty has eighteen, and forty-one to fifty has six — sixty accounts in total, with cumulative frequencies four, sixteen, thirty-six, fifty-four, and sixty.
+N091 · Kota's five-row overdraft table stands on the card in inclusive lakh brackets, running from one to ten up to forty-one to fifty, with sixty accounts in total. The middle bracket of twenty-one to thirty holds twenty accounts, and the cumulative column climbs from four up to sixty.
 
 > 91 B: "Kota Inclusive Table (N=60): 1–10: 4 (4) | 11–20: 12 (16) | 21–30: 20 (36) | 31–40: 18 (54) | 41–50: 6 (60)"
 
@@ -415,7 +415,7 @@ N095 · Thirty minus preceding cumulative frequency sixteen equals fourteen; fou
 
 > 95 C: "Q2 Ans: 20.5 + (14 ÷ 20) × 10 = ₹27.5L"
 
-N096 · Question three: on the exact same Kota table standing on the board, the twenty-one to thirty bracket also holds the highest count of twenty accounts. Find the grouped mode in lakh rupees.
+N096 · Question three: on that same Kota table standing on the board, the twenty-one to thirty bracket also holds the highest count of twenty accounts. Find the grouped mode in lakh rupees.
 
 > 96 B: "Q3: Modal class 21–30 (L = 20.5, f1 = 20, f0 = 12, f2 = 18, h = 10) → Find Mode" · H: 15 s
 
@@ -507,6 +507,6 @@ N117 · One quick homework sum for your own notebook before next class: in a mod
 
 > 117 N: "Homework: Mean = ₹42,000, Median = ₹39,000 → Estimate Mode"
 
-N118 · Next time, two branches post the exact same average loan size, and yet one branch stays steady while the other swings wildly from month to month — so we turn to dispersion. Fold away Lucknow's loan ladder, and I will meet you back at the desk when we measure spread.
+N118 · Next time, two branches post the same average loan size, yet one branch stays steady while the other swings wildly from month to month, so we turn to dispersion. Fold away Lucknow's loan ladder, and I will meet you back at the desk when we measure spread.
 
 > 118 S: Alka folds the Lucknow sanction sheet; next class preview on spread

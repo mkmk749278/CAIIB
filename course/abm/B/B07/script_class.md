@@ -264,7 +264,7 @@ N074 · Chitra, a senior officer there, tells head office to simply hire more wo
 N075 · Meanwhile, Meghna, the management trainee, faces repeated unwelcome remarks from Branch Manager Sandeep inside a bank-hired cab returning from a borrower visit.
 > 1 N: "Meghna (trainee) · Sandeep (Branch Manager) · remarks inside bank-hired cab"
 
-N076 · Because the district headquarters is far away, Meghna hands her written complaint to the block Nodal Officer. Four crisp questions now.
+N076 · Because the district headquarters is far away, Meghna hands her written complaint to the block Nodal Officer. Four quick questions now.
 > 1 N: "Meghna files with block Nodal Officer"
 
 N077 · Question one. Which diversity approach is Chitra proposing, and why is it not enough on its own?

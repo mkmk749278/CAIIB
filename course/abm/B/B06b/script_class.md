@@ -34,10 +34,10 @@ N004 · Four troubles: blame, silence, power, and no team. We will take them one
 N005 · Watch how Prashant and Revathi react when Monday's sanction report arrives two hours late. Prashant throws his hands up and says, the head office server always hangs and branch clerks never send clean scans — nothing we do here will change it.
 > 1 M: Davanagere Team Map · Node 1 appears: "Locus of Control vs Self-Efficacy" [F14]
 
-N006 · Revathi looks at the exact same delay and says, if we send branches a one-page pre-check sheet by ten in the morning, we can cut half these missing scans ourselves.
+N006 · Revathi looks at the same delay and says, if we send branches a one-page pre-check sheet by ten in the morning, we can cut half these missing scans ourselves.
 > 1 N: "Prashant: blames outside forces · Revathi: looks at what she can control" [F14]
 
-N007 · In nineteen sixty-six, Julian Rotter gave that contrast a crisp name: Locus of Control — where you believe the steering wheel of your outcomes sits.
+N007 · In nineteen sixty-six, Julian Rotter gave that contrast a plain name: Locus of Control — where you believe the steering wheel of your outcomes sits.
 > 1 N: "Julian Rotter (1966): Locus of Control (where outcomes come from)" [F14]
 
 N008 · An officer with an Internal Locus of Control believes results come mainly from their own effort, preparation, and choices — like Revathi rewriting the pre-check sheet. An officer with an External Locus of Control believes outcomes are controlled by luck, fate, unfair bosses, or outside systems — like Prashant blaming the server for everything.
@@ -145,15 +145,15 @@ N039 · Fifth is Referent power — influence earned through genuine respect, wa
 N040 · Some papers use one more label, outside French and Raven's five: Reflected power. It is borrowed. A person has no rank of his own, but he stands close to somebody who has.
 > 1 N: "Exam-paper extra term: Reflected Power = informal clout borrowed via proximity to a senior executive" [F20]
 
-N040a · Raven himself later added a sixth one, Informational power. You hold a fact or an argument that others need. And if a paper says emotional power, that is not one of the five. It is only a loose name for moving people by their feelings.
+N040a · Raven himself later added a sixth one, Informational power. You hold a fact or an argument that others need. Outside French and Raven's five, recent papers also use four looser names.
 
 > 1 C: "Raven's later sixth: Informational power · 'emotional power' is not in the five"
 
-N040b · In recent papers there are four more such names, so let us take each one through a person. Knowledge power: Revathi knows how the model works, and others have to come to her. It is close to expert power. Charismatic power: a leader walks in, speaks for two minutes, and people want to follow. It is close to referent power.
+N040b · Let us take each of those four through a person. Knowledge power: Revathi knows how the model works, and others have to come to her. It is close to expert power. Charismatic power: a leader walks in, speaks for two minutes, and people want to follow. It is close to referent power.
 
 > 1 C: "Knowledge power ≈ Expert (you know it) · Charismatic power ≈ Referent (your personality pulls people)"
 
-N040c · Emotional power: he reads how people feel, he stays calm himself, and he moves them by that. And collaborative power is not held over anybody. It grows between people, when they put their strengths together.
+N040c · Emotional power is not one of the five — it is a loose name for reading how people feel, staying calm yourself, and moving them by their feelings. And collaborative power is not held over anybody. It grows between people when they put their strengths together.
 
 > 1 C: "Emotional power = moving people through feelings · Collaborative power = power WITH others, not over them"
 
@@ -180,7 +180,7 @@ N041i · There is one older list, and it asks a different question. Who decides 
 
 > 1 C: "Who decides? Autocratic: the boss alone · Democratic / participative: boss with the team · Laissez-faire (free rein): the team"
 
-N041c · Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
+N041c · Now test transactional and transformational on our floor. Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
 
 > 1 B: "Girish: 40 files → early Saturday · Harish: the desk no customer has to chase" · H: 6 s
 
@@ -188,7 +188,7 @@ N041d · Girish is transactional there, and Harish transformational. A good bran
 
 > 1 G: "Girish = transactional · Harish = transformational"
 
-N042 · Quick check. First: branch officers willingly adopt Harish's new audit routine simply because they deeply admire his integrity and want to work like him. Second: a manager warns clerks that anyone leaving before seven in the evening will get an adverse remark in their file. Name each base of power.
+N042 · Now a quick check back on French and Raven's bases of power. First: branch officers willingly adopt Harish's new audit routine simply because they deeply admire his integrity and want to work like him. Second: a manager warns clerks that anyone leaving before seven in the evening will get an adverse remark in their file. Name each base of power.
 > 1 N: "Check: (1) followed out of admiration for Harish · (2) threat of adverse file remark" · H: 6 s
 
 N043 · Following Harish out of admiration is Referent power. Threatening an adverse remark is Coercive power.
@@ -220,7 +220,7 @@ N050 · Stage four is Performing. By week three, the team runs like clockwork. T
 N051 · And stage five is Adjourning, added by Tuckman in nineteen seventy-seven. The backlog is cleared, the task force wraps up its final report, celebrates the win, and the four officers disband back to their regular desks.
 > 1 G: "5. Adjourning (1977): task complete, wrap-up, celebration & disbanding" [F17]
 
-N052 · Meet, clash, agree, deliver, part. Forming, Storming, Norming, Performing, Adjourning.
+N052 · Read the five stages on the card as one arc: meet is Forming; clash is Storming; agree is Norming; deliver is Performing; and part is Adjourning.
 > 1 C: "Memory hook: Meet (Forming) · Clash (Storming) · Agree (Norming) · Deliver (Performing) · Part (Adjourning)"
 
 N053 · Quick check on Tuckman. First: during week one, two officers argue loudly over who controls the sanction checklist and refuse to compromise. Second: after hitting every target, the temporary project committee hands over its playbook and formally dissolves. Name both stages.
@@ -281,7 +281,7 @@ N066 · Norming — setting shared ground rules, clarifying roles, and building 
 
 ## Quick Round · Six Past-Exam Style Questions
 
-N067 · Six quick questions to lock in the remaining points. One. Whose Law of Effect states that behaviour followed by a satisfying consequence tends to be repeated?
+N067 · Six quick questions to check the remaining points. One. Whose Law of Effect states that behaviour followed by a satisfying consequence tends to be repeated?
 > 1 N: "R1: Law of Effect (satisfying result repeats behaviour) → who?" · H: 4 s
 
 N068 · Edward Thorndike.

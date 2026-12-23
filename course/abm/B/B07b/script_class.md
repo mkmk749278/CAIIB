@@ -191,7 +191,7 @@ N047d · Sixteen, then seventeen. The penalty comes right after the rule.
 
 > 1 C: "16 secret · 17 penalty"
 
-N048 · Do it again, and the punishment doubles. The business can even lose its licence.
+N048 · Now back to section twenty-six for an employer who breaks the law a second time: the punishment doubles, and the business can even lose its licence.
 > 1 N: "s. 26(2): Repeat = 2× punishment + licence/registration cancellation · s. 27: non-cognizable" [F10]
 
 N049 · This workplace law walks beside the criminal law. And here past exams ask one thing again and again: the section number.

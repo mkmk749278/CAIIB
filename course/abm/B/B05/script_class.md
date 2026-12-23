@@ -333,7 +333,7 @@ N109 · Three steps, then: that is Lewin. If a question speaks of eight steps, i
 N110 · Our last memory line: Unfreeze the old, Move to the new, Refreeze to make it stay.
 > 1 C: hook card 4 "Unfreeze the old, Move to the new, Refreeze to make it stay"
 
-N111 · Back in Mysuru, a second email arrives. Karthik's transfer is cancelled. He joins the pool for the treasury post, with the retiring head as his mentor for two years. And Ananya gets three years of planned postings, credit, operations, then retail, on her way to a branch of her own. Two officers, two different ladders.
+N111 · Back in Mysuru, a second email arrives. Karthik's transfer is cancelled, and he joins the pool for the treasury post with the retiring head as his mentor for two years. Ananya gets three years of planned postings — credit, operations, and retail — on her way to a branch of her own. Two officers, two different ladders.
 > 1 S: Karthik closes his resume draft and opens the treasury succession brief; Ananya marks her three-year plan
 
 N113 · Check this one. A bank picks six officers for one future post. For three years it gives them special postings and a guide. Then the general manager retires early, and on that same day a name is taken from a chart, for four weeks. Which part is succession planning, and which part is replacement planning?
@@ -438,7 +438,7 @@ N143 · Exploration, Establishment, Maintenance, Disengagement.
 N144 · Before we close, go back over it yourself. Five big parts, from the stages of a career to a block of ice. Try to name them before I do.
 > 1 M: empty map, five branches · H: 10 s
 
-N145 · One, the stages, and Driver's four pictures of a career. Two, Schein's anchors, and the promise nobody wrote down. Three, the four roles, from Apprentice to Sponsor. Four, talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. And five, succession, replacement, and Lewin's block of ice.
+N145 · One is the stages and Driver's four pictures of a career. Two is Schein's anchors and the promise nobody wrote down. Three is the four roles from Apprentice to Sponsor. Four is talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. Five is succession, replacement, and Lewin's block of ice.
 > 1 M: reveal all 5 nodes "Career Stages & Driver" · "Schein Anchors & Contract" · "4 Career Roles" · "Talent, Kahn & Both 3 Cs" · "Succession & Lewin"
 
 N146 · Take the four lines with you. Explore, Establish, Maintain, Disengage, four chapters of a working life. Apprentice learns, Colleague stands alone, Mentor lifts juniors, Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution, multiply, never add. Unfreeze the old, Move to the new, Refreeze to make it stay.

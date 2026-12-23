@@ -53,7 +53,7 @@ N010 · Why does age matter so much? Because the law protects people who cannot 
 
 > 1 C: "C: Indian Contract Act, 1872 (s. 11) · Adult + Sound mind + Not disqualified"
 
-N010a · Papers like to ask for the year too. The Contract Act is the grandfather, eighteen seventy-two. Partnership, nineteen thirty-two. The LLP, two thousand eight. And the Companies Act of today, two thousand thirteen.
+N010a · Quick sidebar on the four laws we will use today, since papers like to ask their years: the Contract Act is eighteen seventy-two, Partnership is nineteen thirty-two, the LLP Act is two thousand eight, and the Companies Act is two thousand thirteen. Now back to age.
 
 > 1 C: "Contract Act 1872 · Partnership Act 1932 · LLP Act 2008 · Companies Act 2013"
 

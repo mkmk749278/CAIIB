@@ -41,7 +41,7 @@ N007 · The arithmetic mean of ungrouped numbers is simply the sum of all observ
 
 > 1 C: "Simple Arithmetic Mean: x̄ = Σx ÷ n · Sample mean = x̄ · Population mean = μ" [F1] [F2]
 
-N008 · Let us press Alka's four files on the basic calculator. Press one two, plus, one eight, equals — running figure thirty. Plus, two four, equals — fifty-four. Plus, two six, equals — eighty.
+N008 · Let us press Alka's four files on the basic calculator. Press one two plus one eight equals — running figure thirty. Plus two four equals — fifty-four. Plus two six equals — eighty.
 
 > 1 B: "Calc: 12 + 18 = 30 → + 24 = 54 → + 26 = 80"
 
@@ -85,7 +85,7 @@ N014 · Your turn on the basic calculator. Over four mornings, Farooq counts fif
 
 > 1 N: "Your turn: Tokens = 15, 21, 27, 33 → Arithmetic Mean?" · H: 10 s
 
-N015 · Press one five, plus, two one, equals — thirty-six. Plus, two seven, equals — sixty-three. Plus, three three, equals — ninety-six. Divide, four, equals — twenty-four tokens. Checking a second way: the numbers rise evenly by six, so the midpoint between fifteen and thirty-three is fifteen plus thirty-three, forty-eight, divided by two, twenty-four.
+N015 · Press one five plus two one equals — thirty-six. Plus two seven equals — sixty-three. Plus three three equals — ninety-six. Divide four equals — twenty-four tokens. Checking a second way: the numbers rise evenly by six, so fifteen plus thirty-three is forty-eight, divided by two gives twenty-four.
 
 > 1 B: "Calc: 15 + 21 + 27 + 33 = 96 → ÷ 4 = 24 ✓ · Check: (15 + 33) ÷ 2 = 24 ✓"
 
@@ -105,7 +105,7 @@ N019 · Next, Kalpana asks a quick policy question about Alka's original four lo
 
 > 1 S: Each of 12, 18, 24, 26 rises by +2 → 14, 20, 26, 28
 
-N020 · Every loan moves up by two lakh — fourteen, twenty, twenty-six, twenty-eight — whose sum is eighty-eight, divided by four is twenty-two lakh. The mean rose by the exact same two lakh.
+N020 · Every loan moves up by two lakh — fourteen, twenty, twenty-six, twenty-eight — whose sum is eighty-eight. Divided by four, that is twenty-two lakh. The mean rose by the same two lakh.
 
 > 1 B: "Change of origin (+2 to each): new mean = 20 + 2 = ₹22 lakh ✓" [F6]
 
@@ -121,7 +121,7 @@ N023 · Quick check before we move to grouped tables. The arithmetic mean of six
 
 > 1 N: "Check: Mean of 6 fees = ₹32,000 · Each raised by +₹3,000 → New mean?" · H: 5 s
 
-N024 · Thirty-five thousand rupees. Adding three thousand to every observation is a change of origin, so the mean rises by the exact same three thousand: thirty-two plus three equals thirty-five thousand.
+N024 · Thirty-five thousand rupees. Adding three thousand to every observation is a change of origin, so the mean rises by the same three thousand: thirty-two plus three equals thirty-five thousand.
 
 > 1 G: "New mean = 32,000 + 3,000 = ₹35,000 ✓ (Change of origin)" [F6]
 
@@ -163,7 +163,7 @@ N032 · Fourteen times thirty-five equals four hundred and ninety. Ten times for
 
 > 1 B: "f×m: 14×35 = 490 · 10×45 = 450 · 4×55 = 220"
 
-N033 · Now add all five products on the basic calculator. Press six zero, plus, two zero zero, equals — two hundred and sixty. Plus, four nine zero, equals — seven hundred and fifty. Plus, four five zero, equals — one thousand two hundred. Plus, two two zero, equals — one thousand four hundred and twenty.
+N033 · Now add all five products on the basic calculator. Press six zero plus two zero zero equals — two hundred and sixty. Plus four nine zero equals — seven hundred and fifty. Plus four five zero equals — one thousand two hundred. Plus two two zero equals — one thousand four hundred and twenty.
 
 > 1 B: "Σfm: 60 + 200 + 490 + 450 + 220 = 1,420"
 
@@ -183,7 +183,7 @@ N037 · Now suppose the midpoints in an exam table are huge numbers — say four
 
 > 1 C: "Short-Cut / Step-Deviation Card · x̄ = A + (Σfd ÷ N) × i · where d = (m − A) ÷ i" [F2] [F4]
 
-N038 · Look at how it works as our second check on the exact same NEFT table. Pick the middle midpoint thirty-five as your assumed mean, call it A. Since every class width is ten, call that common width i.
+N038 · Look at how it works as our second check on that same NEFT table. Pick the middle midpoint thirty-five as your assumed mean, and call it A. Since every class width is ten, call that common width i.
 
 > 1 B: "Step-Deviation Check: A = 35, i = 10 · d = (m − 35) ÷ 10 → −2, −1, 0, +1, +2"
 
@@ -195,7 +195,7 @@ N040 · Multiply each frequency on the board by its tiny step d: four times minu
 
 > 1 B: "Calc: 2 ÷ 40 = 0.05 → × 10 = 0.50 → + 35 = ₹35.50 lakh ✓"
 
-N041 · Now press the basic calculator in strict order: two, divide, four zero, equals — zero point zero five. Multiply by the class width ten: times, one zero, equals — zero point five. Add the assumed mean thirty-five: plus, three five, equals — thirty-five point five lakh. Exact match.
+N041 · Now press the basic calculator in strict order: two divide four zero equals — zero point zero five. Multiply by the class width ten: times one zero equals — zero point five. Add the assumed mean thirty-five: plus three five equals — thirty-five point five lakh. Both methods match.
 
 > 1 G: "Direct = ₹35.50L · Step-Deviation = ₹35.50L ✓ (Both match!)"
 
@@ -215,11 +215,11 @@ N045 · Let us check together. Midpoints are fifteen, twenty-five, and thirty-fi
 
 > 1 B: "f×m: 4×15 = 60 · 10×25 = 250 · 6×35 = 210"
 
-N046 · Add them on the basic calculator: six zero, plus, two five zero, equals — three hundred and ten. Plus, two one zero, equals — five hundred and twenty. Divide, two zero, equals — twenty-six lakh rupees.
+N046 · Add them on the basic calculator: six zero plus two five zero equals — three hundred and ten. Plus two one zero equals — five hundred and twenty. Divide two zero equals — twenty-six lakh rupees.
 
 > 1 B: "Calc: 60 + 250 + 210 = 520 → ÷ 20 = ₹26 lakh ✓"
 
-N047 · Second check by step-deviation with assumed mean twenty-five and width ten: steps are minus one, zero, plus one; products are minus four, zero, plus six, summing to plus two. Two divided by twenty is zero point one, times ten is one, plus twenty-five gives twenty-six lakh.
+N047 · Second check by step-deviation with assumed mean twenty-five and width ten: steps are minus one, zero, and plus one. Products are minus four, zero, and plus six, summing to plus two. Two divided by twenty is zero point one; times ten is one; plus twenty-five gives twenty-six lakh.
 
 > 1 G: "Step-Deviation Check: 25 + (2 ÷ 20) × 10 = 25 + 1 = ₹26 lakh ✓"
 
@@ -229,7 +229,7 @@ N048 · Just as Dheeraj finishes, Farooq walks in with a smudged printout of a r
 
 > 1 S: Farooq holding smudged 4-row table; row 20–30 shows ink blot "x"; bottom line reads "Mean = ₹30 lakh"
 
-N049 · Missing-frequency sums have come up repeatedly in past exams, and they look harder than they are. Every missing-frequency sum uses the exact same formula you already know: mean equals sum of f times m, divided by sum of f.
+N049 · Missing-frequency sums have come up repeatedly in past exams, and they look harder than they are. Every missing-frequency sum uses the same formula you already know: mean equals sum of f times m divided by sum of f.
 
 > 1 C: "Missing Frequency Rule: Put x in the blank row · Write Σf and Σfm in terms of x · Solve Mean × Σf = Σfm" [F2]
 
@@ -261,7 +261,7 @@ N056 · Thirty minus twenty-five is five x. Six hundred and seventy minus six hu
 
 > 1 G: "Calc: 70 ÷ 5 = 14 accounts ✓"
 
-N057 · Always verify by plugging fourteen back in. Total accounts become twenty plus fourteen, thirty-four. Total value becomes six hundred and seventy plus fourteen times twenty-five, which is three hundred and fifty, giving one thousand and twenty. Press one zero two zero, divide, three four, equals — thirty. Exact match.
+N057 · Always verify by plugging fourteen back in. Total accounts become twenty plus fourteen, thirty-four. Total value becomes six hundred and seventy plus fourteen times twenty-five, which is three hundred and fifty, giving one thousand and twenty. Press one zero two zero divide three four equals — thirty. Both sides match.
 
 > 1 B: "Check 2 (Plug x=14): (670 + 14×25) ÷ (20 + 14) = 1,020 ÷ 34 = 30 ✓"
 
@@ -353,7 +353,7 @@ N068 · Your turn on the basic calculator. The mean of twenty deposit accounts i
 
 > 1 N: "Your turn: N = 20 · Wrong mean = ₹50k · ₹72k misread as ₹32k → Corrected mean?" · H: 10 s
 
-N069 · Press two zero, times, five zero, equals — one thousand, the wrong total. Subtract the wrong entry: minus, three two, equals — nine hundred and sixty-eight. Add the right entry: plus, seven two, equals — one thousand and forty. Divide, two zero, equals — fifty-two thousand rupees.
+N069 · Press two zero times five zero equals — one thousand, the wrong total. Subtract the wrong entry: minus three two equals — nine hundred and sixty-eight. Add the right entry: plus seven two equals — one thousand and forty. Divide two zero equals — fifty-two thousand rupees.
 
 > 1 B: "Calc: 20 × 50 = 1,000 → − 32 = 968 → + 72 = 1,040 → ÷ 20 = ₹52k ✓"
 
@@ -375,7 +375,7 @@ N073 · A junior clerk adds forty, sixty, and ninety to get one hundred and nine
 
 > 1 N: "Clerk's slip: (40 + 60 + 90) ÷ 3 = 63.33k ✗ (ignored unequal headcounts!)"
 
-N074 · Because the three groups do not have the same number of people. Think of a see-saw balance beam: a heavier stack of thirty-five clerks pulls the balance point much harder than a smaller stack of twenty managers. You cannot average averages unless every group has the exact same size.
+N074 · Because the three groups do not have the same number of people. Think of a see-saw balance beam: a heavier stack of thirty-five clerks pulls the balance point much harder than a smaller stack of twenty managers. You cannot average averages unless every group has the same size.
 
 > 1 C: "Combined Arithmetic Mean: x̄c = (N₁x̄₁ + N₂x̄₂ + …) ÷ (N₁ + N₂ + …)" [F4] [F6]
 
@@ -383,11 +383,11 @@ N075 · Instead, find each group's total first — headcount times its own mean 
 
 > 1 N: "Rule: Group Total = N × x̄ · Sum all totals ÷ Sum all counts" [F4]
 
-N076 · Let us work Kalpana's three staff grades standing on the board — twenty-five at forty, thirty-five at sixty, twenty at ninety — on the basic calculator. Press two five, times, four zero, equals — one thousand. Press three five, times, six zero, equals — two thousand one hundred. Press two zero, times, nine zero, equals — one thousand eight hundred.
+N076 · Let us work Kalpana's three staff grades standing on the board — twenty-five at forty, thirty-five at sixty, and twenty at ninety — on the basic calculator. Press two five times four zero equals — one thousand. Press three five times six zero equals — two thousand one hundred. Press two zero times nine zero equals — one thousand eight hundred.
 
 > 1 B: "Group totals (₹k): 25×40 = 1,000 · 35×60 = 2,100 · 20×90 = 1,800"
 
-N077 · Add the three totals: one zero zero zero, plus, two one zero zero, equals — three thousand one hundred; plus, one eight zero zero, equals — four thousand nine hundred. Add the headcounts: twenty-five plus thirty-five plus twenty equals eighty staff. Press four nine zero zero, divide, eight zero, equals — sixty-one point two five thousand, or sixty-one thousand two hundred and fifty rupees. Hold this rule close: total first, count next — never average two averages unless the headcounts match.
+N077 · Add the three totals: one zero zero zero plus two one zero zero equals — three thousand one hundred. Plus one eight zero zero equals — four thousand nine hundred. Add the headcounts: twenty-five plus thirty-five plus twenty equals eighty staff. Press four nine zero zero divide eight zero equals — sixty-one point two five thousand, or sixty-one thousand two hundred and fifty rupees. Remember the rule: total first, count next — never average two averages unless the headcounts match.
 
 > 1 C: "Hook 4 · Total first, count next — never average two averages unless the headcounts match · Calc: 4,900 ÷ 80 = ₹61.25k (₹61,250) ✓"
 
@@ -395,7 +395,7 @@ N078 · Second check using deviations from sixty thousand: officers sit twenty b
 
 > 1 B: "Check 2 (Deviations from 60): (−500 + 0 + 600) ÷ 80 = +1.25 → 60 + 1.25 = ₹61.25k ✓"
 
-N078a · You have just weighted a mean. Each branch mean counted as heavily as its number of accounts. Books call this the weighted arithmetic mean, and the weights can also be something else, like marks or importance.
+N078a · You have just weighted a mean. Each group mean counted as heavily as its headcount. Books call this the weighted arithmetic mean, and the weights can also be something else, like marks or importance.
 
 > 1 C: "Weighted mean = sum of (weight × value) ÷ sum of weights"
 
@@ -411,7 +411,7 @@ N078c · One hundred eighty, and one hundred fifty, and ninety. Together four hu
 
 > 1 B: "(180 + 150 + 90) ÷ 6 = 70"
 
-N079 · Before we move on, watch a trap that catches many officers on salary questions: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the exact same unit first, all in thousands or all in rupees, before multiplying.
+N079 · Before we move on, watch a trap that catches many officers on salary questions: mixed units. If one staff group is given in rupees lakh — say seven lakh — and another group is given in rupees thousand — say fifty thousand — never plug seven and fifty into the same formula. Convert every group to the same unit first, all in thousands or all in rupees, before multiplying.
 
 > 1 C: "Mixed-Units Trap: Convert ALL groups to one unit (all ₹k or all ₹ lakh) BEFORE multiplying!"
 
@@ -431,11 +431,11 @@ N083 · Line two, find the known group's total: press three zero, times, two six
 
 > 1 B: "Step 2 · Known Group Total: 30 × 26 = 780"
 
-N084 · Line three, subtract both the totals and the counts. Leftover total: press one five zero zero, minus, seven eight zero, equals — seven hundred and twenty. Leftover count: fifty minus thirty equals twenty. Now press seven two zero, divide, two zero, equals — thirty-six lakh rupees.
+N084 · Line three: subtract both the totals and the counts. Leftover total: press one five zero zero minus seven eight zero equals — seven hundred and twenty. Leftover count: fifty minus thirty equals twenty. Now press seven two zero divide two zero equals — thirty-six lakh rupees.
 
 > 1 B: "Step 3 · Leftover Total = 1,500 − 780 = 720 · Leftover Count = 50 − 30 = 20 · Mean = 720 ÷ 20 = ₹36 lakh ✓"
 
-N085 · Verify by rebuilding the combined mean: thirty times twenty-six is seven hundred and eighty; twenty times thirty-six is seven hundred and twenty; seven hundred and eighty plus seven hundred and twenty is one thousand five hundred, divided by fifty gives thirty lakh. Exact match.
+N085 · Verify by rebuilding the combined mean: thirty times twenty-six is seven hundred and eighty; twenty times thirty-six is seven hundred and twenty. Seven hundred and eighty plus seven hundred and twenty is one thousand five hundred, divided by fifty gives thirty lakh. That matches.
 
 > 1 G: "Check 2: (30×26 + 20×36) ÷ 50 = 1,500 ÷ 50 = ₹30 lakh ✓"
 
@@ -447,7 +447,7 @@ N087 · Your turn on the basic calculator. Over a week, Farooq's team makes fort
 
 > 1 N: "Your turn: 40 calls avg ₹15k · First 25 calls avg ₹12k → Remaining 15 calls avg?" · H: 15 s
 
-N088 · Press four zero, times, one five, equals — six hundred, the grand total. Press two five, times, one two, equals — three hundred, the first group's total. Subtract: six zero zero, minus, three zero zero, equals — three hundred leftover. Leftover count is forty minus twenty-five, fifteen. Press three zero zero, divide, one five, equals — twenty thousand rupees.
+N088 · Press four zero times one five equals — six hundred, the grand total. Press two five times one two equals — three hundred, the first group's total. Subtract: six zero zero minus three zero zero equals — three hundred leftover. Leftover count is forty minus twenty-five, fifteen. Press three zero zero divide one five equals — twenty thousand rupees.
 
 > 1 B: "Calc: 40×15 = 600 · 25×12 = 300 · Leftover: (600 − 300) ÷ (40 − 25) = 300 ÷ 15 = ₹20k ✓"
 
@@ -473,7 +473,7 @@ N093 · Question two. Zafar asks Hemant: suppose Surat had forty clerks at forty
 
 > 1 N: "Case Q2: 40 clerks @ ₹45k and 40 officers @ ₹105k → Does plain average work now, and what is it?" · H: 7 s
 
-N094 · Yes, and the combined mean is seventy-five thousand rupees. Do not mix this up with unequal groups: the simple average of two group means equals the combined mean only when both groups have the exact same headcount.
+N094 · Yes, and the combined mean is seventy-five thousand rupees. Do not mix this up with unequal groups: the simple average of two group means equals the combined mean only when both groups have the same headcount.
 
 > 1 G: "Case Q2: Yes, ₹75k ✓ (Only because N₁ = N₂ = 40; (45 + 105) ÷ 2 = 75)"
 
@@ -519,7 +519,7 @@ N104 · Question two. The arithmetic mean of eight daily ATM — Automated Telle
 
 > 1 N: "Q2: Mean of 8 ATM loads = ₹15L · Each multiplied by 2 → New mean?" · H: 5 s
 
-N105 · Thirty lakh rupees. Multiplying every value by a constant is a change of scale, and the arithmetic mean is multiplied by that exact same constant.
+N105 · Thirty lakh rupees. Multiplying every value by a constant is a change of scale, and the arithmetic mean is multiplied by that same constant.
 
 > 1 G: "Q2: 15 × 2 = ₹30 lakh ✓ (Change of scale)" [F6]
 
@@ -557,7 +557,7 @@ N113 · First, simple and grouped arithmetic mean using class marks and the step
 
 > 1 M: reveal 4 nodes "Simple & Grouped Mean" · "Missing Frequency" · "Corrected Mean" · "Combined & Reverse Mean"
 
-N114 · Keep our four memory lines handy. Add all, divide by count — and deviations around the mean always cancel to zero. Midpoint times frequency, sum, then divide by total count. Multiply wrong mean by count, drop the wrong figure, add the right one, divide again. Total first, count next — never average two averages unless the headcounts match.
+N114 · Keep our four rules handy. Add all and divide by count — deviations around the mean always cancel to zero. Multiply midpoint by frequency and divide the sum by total count. For a wrong entry: multiply the wrong mean by count, drop the wrong figure, add the right one, and divide again. For combined mean: find total first and count next — never average two averages unless the headcounts match.
 
 > 1 C: 4-hook summary card
 

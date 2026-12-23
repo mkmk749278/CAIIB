@@ -15,11 +15,11 @@ N001 · Welcome to Advanced Bank Management, ABM for short. This is our first cl
 
 > 1 N: "Title card — 'ABM · Module A · Lesson A01: What statistics is for, and where it misleads' | Subtitle: 'Four modules · Plain 12-digit calculator · Starting from zero'"
 
-N002 · The ABM paper has four modules. Module A is Statistics, Module B is Human Resource Management, Module C is Credit Management, and Module D is Compliance and Corporate Governance. In recent exams, Credit Management and Human Resource Management have carried the largest shares of recalled questions, Statistics sits right beside them with steady numerical caselets, and Compliance rounds out the paper. In Module A, a calm method earns the marks.
+N002 · The ABM paper has four modules: Statistics in Module A and Human Resource Management in Module B, followed by Credit Management in Module C and Compliance and Corporate Governance in Module D. Credit Management and Human Resource Management carry the largest shares of recent recalled questions. Statistics sits right beside them with steady numerical caselets, and Compliance rounds out the paper. In Module A, a calm method earns the marks.
 
 > 1 N: "4-row table — ABM Paper Map | Module A: Statistics (heavy numerical caselets) | Module B: Human Resource Management | Module C: Credit Management | Module D: Compliance & Corporate Governance"
 
-N003 · Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve in this course uses only the plain twelve-digit exam calculator — plus, minus, multiply, divide, per cent, and square root. No brackets, no square key. Whenever we pick up the calculator, I will call out every key in the exact order you press it, one step to a line.
+N003 · Here is our promise for Module A. We start from zero. Even if you have not touched mathematics since school, you will not be left behind. Every sum we solve uses only the six basic keys on the plain twelve-digit exam calculator — such as plus, divide, and square root — with no brackets and no square key. Whenever we pick up the calculator, I will call out every key in order, one step to a line.
 
 > 1 N: "Calculator card — Basic 12-digit calculator keys highlighted: + − × ÷ % √ | No brackets · No x² key"
 
@@ -41,7 +41,7 @@ N006a · The word has two meanings, and exams use both. Statistics can mean the 
 
 > 1 C: "Statistics (plural) = the figures · Statistics (singular) = the method: collect → organise → present → analyse → interpret · always about a group"
 
-N007 · That fourth job splits statistics into two halves you will meet throughout Module A. When you organise and summarise the data already on your desk — through tables, charts, or averages — you are doing descriptive statistics. When you inspect fifty loan files out of five thousand and use them to judge the health of the whole branch book, you are doing inferential statistics.
+N007 · Now come back to Alka's fourth job: guiding branch policy under uncertainty. That job splits statistics into two halves you will meet throughout Module A. When you organise and summarise the data already on your desk — through tables, charts, or averages — you are doing descriptive statistics. When you inspect fifty loan files out of five thousand and use them to judge the health of the whole branch book, you are doing inferential statistics.
 
 > 1 N: "Split card — Descriptive vs Inferential Statistics | Descriptive: summarises the data you have (tables, averages, charts) | Inferential: uses a sample to draw careful conclusions about the whole population"
 
@@ -61,7 +61,7 @@ N010 · Now Alka turns the page over and shows the five actual accounts. Four or
 
 > 1 N: "Table — 5 New Savings Accounts (Gomti Bank, Lucknow) | Acct 1: ₹20,000 | Acct 2: ₹25,000 | Acct 3: ₹22,000 | Acct 4: ₹28,000 | Acct 5 (Temple Trust): ₹9,05,000 | Mean = ₹2,00,000"
 
-N011 · Check the arithmetic on your basic calculator. Key in twenty thousand, plus twenty-five thousand, plus twenty-two thousand, plus twenty-eight thousand, plus nine lakh five thousand, press equals — you see ten lakh. Now press divide, five, equals — you get two lakh rupees. Farooq's arithmetic was completely right, yet the average told a misleading story because one extreme figure pulled the entire mean upward.
+N011 · Check the arithmetic on your basic calculator. Key in twenty thousand plus twenty-five thousand plus twenty-two thousand plus twenty-eight thousand plus nine lakh five thousand and press equals — you see ten lakh. Now press divide five equals — you get two lakh rupees. Farooq's arithmetic was completely right, yet the average told a misleading story because one extreme figure pulled the entire mean upward.
 
 > 1 N: "Calculator tape — Mean of 5 accounts | 20000 + 25000 + 22000 + 28000 + 905000 = 1000000 | ÷ 5 = 200000"
 
@@ -71,7 +71,7 @@ N012 · In statistics, that extreme value sitting far away from the rest of the 
 
 ### Trap Two — The percentage without its base
 
-N013 · Now Dheeraj reads the second headline. Our gold-loan sanctions jumped one hundred per cent this week! If you heard that in a regional review meeting, what would you assume?
+N013 · Now Dheeraj reads the second headline. Our gold-loan sanctions jumped one hundred per cent this week. If you heard that in a regional review meeting, what would you assume?
 
 > 1 N: "Headline card — Dheeraj's report: 'Gold-loan sanctions jumped 100% this week!' | Question: Should the branch hire an extra gold appraiser?" · H: 6 s
 
@@ -81,7 +81,7 @@ N014 · Alka asks one quiet question: one hundred per cent of what? Dheeraj flip
 
 ### Trap Three — A sample of the wrong people
 
-N015 · Here is the third headline. Farooq stood near the cash counter between ten and eleven in the morning, asked thirty walk-in customers whether they wanted mobile banking, and twenty-four said no. Eighty per cent against mobile banking! Should Alka cancel the digital helpdesk?
+N015 · Here is the third headline. Farooq stood near the cash counter between ten and eleven in the morning, asked thirty walk-in customers whether they wanted mobile banking, and twenty-four said no. Eighty per cent against mobile banking. Should Alka cancel the digital helpdesk?
 
 > 1 N: "Headline card — Farooq's survey: '80% of 30 customers do not want mobile banking' | Surveyed: walk-ins between 10 AM and 11 AM" · H: 6 s
 
@@ -137,7 +137,7 @@ N027 · Second pair: primary and secondary data. When Dheeraj and his field offi
 
 > 1 N: "Split card — Primary vs Secondary Data | Primary: collected fresh at first hand (field officers interviewing 40 borrowers) | Secondary: already collected & published by others (RBI bulletin, Census)"
 
-N028 · Third pair, which past papers have asked directly: attribute versus variate. A non-numerical characteristic that varies from individual to individual — such as a customer's occupation, gender, loan category, or district — is called an attribute. When a characteristic is expressed as a number — such as account balance, age, or number of visits — it is called a variate, or quantitative variable.
+N028 · Third pair, which past papers have asked directly: attribute versus variate. A non-numerical characteristic that varies from individual to individual — such as a customer's occupation, gender, or district — is called an attribute. When a characteristic is expressed as a number — such as account balance, age, or number of visits — it is called a variate or quantitative variable.
 
 > 1 N: "Split card — Attribute (Qualitative) vs Variate (Quantitative) | Attribute: non-numerical trait that varies across individuals (occupation, gender, district, NPA status) | Variate: numerical variable"
 
@@ -146,7 +146,7 @@ N028a · Some old papers left out the word non-numerical. They only asked: what 
 
 > 1 C: "Varies from person to person = ? · no 'variable' in the options → attribute"
 
-N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values: the number of customers entering Gomti Bank today, the number of cheques bounced this month, or the number of doctors among one hundred students. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval: percentage of marks, income, expenditure, time taken to finish a test, height, or weight.
+N029 · Now split that numerical variate into two kinds. A discrete variable takes countable whole-number jumps with gaps between values — like the number of customers entering Gomti Bank today, cheques bounced this month, or doctors among one hundred students. You cannot have three point four customers walk through the door. A continuous variable is measured on a scale and can take any whole or fractional value within an interval — such as percentage of marks, income, or time taken to finish a test.
 
 > 1 N: "Split card — Discrete vs Continuous Variates | Discrete (counted in whole jumps): daily branch visitors, bounced cheques, doctors among 100 students | Continuous (measured; takes any decimal/fraction in a range): income, expenditure, % marks, time, height, weight"
 

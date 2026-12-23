@@ -92,7 +92,7 @@ N020 · Square each raw number by pressing multiply and the number again. Square
 
 > 1 B: "Σx² = 196 + 324 + 484 + 676 + 900 = 2,580"
 
-N021 · Now compute n times mean times mean on your calculator: five times twenty-two equals one hundred ten, times twenty-two equals two thousand four hundred twenty. Subtract: two thousand five hundred eighty minus two thousand four hundred twenty equals one hundred sixty — exact match with our deviation table.
+N021 · Now compute n times mean times mean on your calculator: five times twenty-two equals one hundred ten, times twenty-two equals two thousand four hundred twenty. Subtract: two thousand five hundred eighty minus two thousand four hundred twenty equals one hundred sixty — matching our deviation table.
 
 > 1 G: "n·x̄² = 5 × 22 × 22 = 2,420 · SS = 2,580 − 2,420 = 160 ✓"
 
@@ -134,7 +134,7 @@ N030 · Almost nothing changes at all. Each class midpoint m stands in for every
 
 > 1 C: formula card "Grouped Population SD: σ = √[ Σ f·(m − x̄)² ÷ N ], where N = Σf"
 
-N031 · Let us work a clean four-row grouped table together. Lucknow groups ten branch loan turnaround times into four classes with midpoints ten, twenty, thirty, and forty hours, and frequencies two, three, three, and two. Find the population standard deviation.
+N031 · Let us work a four-row grouped table on the board. Lucknow groups ten branch loan turnaround times into four classes: midpoint ten with frequency two; twenty with three; thirty with three; and forty with two. Find the population standard deviation.
 
 > 1 C: Teacher Sum T2 table "Midpoint m: 10, 20, 30, 40 | Frequency f: 2, 3, 3, 2 · Find Population SD"
 
@@ -230,7 +230,7 @@ N051b · Two teams have ten clerks each. Team one clears four files an hour on a
 
 > 1 C: "10 clerks, mean 4, SD 3 · 10 clerks, mean 8, SD 3 · together SD = ?" · H: 12 s
 
-N051c · The combined mean is six. Inside the groups, three squared, nine. Between them, each team is two away from six, and two squared is four. Nine and four are thirteen, and the square root is three point six one.
+N051c · Since both teams have the same size, the combined mean is six. Inside each team, the variance is three squared, which is nine. Between each team and the combined mean, the gap is two, and two squared is four. Add nine and four to get thirteen, and take the square root: three point six one.
 
 
 > 1 B: calculator "within 9 + between 4 = 13 · √13 = 3.61"
@@ -240,11 +240,11 @@ N051d · The slip is to answer three, because both teams have three. The teams a
 
 > 1 N: "SD 3 and 3 → together 3 ✗ · 3.61 ✓"
 
-N051p · If the two groups are not equal in size, we do it with weights. Forty loans have an average of ten lakh and a standard deviation of three. Sixty loans have an average of fifteen and a standard deviation of four. First the combined mean: four hundred plus nine hundred, divided by one hundred, is thirteen.
+N051p · If the two groups are not equal in size, we weight each group by its count. Forty loans average ten lakh with a standard deviation of three, and sixty loans average fifteen lakh with a standard deviation of four. First find the combined mean: forty times ten is four hundred, sixty times fifteen is nine hundred, and their sum divided by one hundred is thirteen.
 
 > 1 B: "Group 1: n 40, mean 10, SD 3 · Group 2: n 60, mean 15, SD 4 · combined mean = 1300 ÷ 100 = 13"
 
-N051q · Now each group has two parts. Its own variance, and the square of its distance from thirteen. Group one: nine, and three times three is nine, so eighteen. Group two: sixteen, and two times two is four, so twenty.
+N051q · Now find two parts for each group: its own variance plus the square of its gap from thirteen. Group one has variance three squared, nine, plus gap three squared, nine, making eighteen. Group two has variance four squared, sixteen, plus gap two squared, four, making twenty.
 
 > 1 B: "Group 1: 3² + (10 − 13)² = 9 + 9 = 18 · Group 2: 4² + (15 − 13)² = 16 + 4 = 20"
 
@@ -294,7 +294,7 @@ N059 · Let us work one together so you never fall into the dropped-hundred trap
 
 > 1 C: Teacher Sum T4 "SD = ₹12L · CV = 25% → Find Arithmetic Mean"
 
-N059a · Often the same question asks for one more number, the standard error. Its own class comes later, but the sum is short: standard deviation divided by the square root of the number of values. Variance one point zero six, forty values. What are the two answers?
+N059a · Before we key that mean into the calculator, note that past papers often ask for one more number alongside it: the standard error. Its own class comes later, but the sum is short: standard deviation divided by the square root of the number of values. Try a quick side check: variance one point zero six and forty values. What are the standard deviation and the standard error?
 
 > 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 8 s
 
@@ -302,7 +302,7 @@ N059b · The root of one point zero six is one point zero three. The root of for
 
 > 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
 
-N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent .
+N060 · Now back to our twelve-lakh credit portfolio with twenty-five per cent CV. Press twelve divided by twenty-five equals zero point four eight. Do not stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent.
 
 > 1 G: "Mean = (12 ÷ 25) × 100 = 0.48 × 100 = ₹48L · Check: (12 ÷ 48) × 100 = 25% ✓"
 

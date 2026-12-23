@@ -377,11 +377,11 @@ N087 · Second, the tax audit. Why do bankers insist on a tax audit report even 
 
 > 87 N: "Why tax audit matters: Independent CA verification for non-corporate borrowers too"
 
-N088 · Watch the law transition carefully for your exam: under the older Income-tax Act of nineteen sixty-one, tax audit sat under Section forty-four A B.
+N088 · Watch the law transition carefully for your exam: under the older Income-tax Act of nineteen sixty-one, tax audit sat under Section forty-four AB.
 
 > 88 C: "Old Law (IT Act, 1961): Section 44AB"
 
-N089 · Those older tax audits were filed in Forms three C A, three C B, and three C D, which you will still spot on older borrower files.
+N089 · Those older tax audits were filed in Forms three CA, three CB, and three CD, which you will still spot on older borrower files.
 
 > 89 N: "Old forms: 3CA / 3CB / 3CD"
 
@@ -569,7 +569,7 @@ N134 · Third: under the new Income-tax Act of two thousand twenty-five, what is
 
 > 134 C: "QF3: Section 63 (IT Act, 2025, from TY 2026–27) → prescribed Form number?" · H: 5 s
 
-N135 · Form Number twenty-six, replacing the older trio of Forms three C A, three C B, and three C D.
+N135 · Form Number twenty-six, replacing the older trio of Forms three CA, three CB, and three CD.
 
 > 135 G: Answer — "Form No. 26"
 

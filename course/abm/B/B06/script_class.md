@@ -44,7 +44,7 @@ N007 · What is that small f doing there? It does not mean multiply. It means de
 N008 · Change the environment — say Girish removes the noon deadline — and Prashant softens. Keep the same noon deadline and put Harish in that chair, and the room stays calm. Neither the person nor the setting works alone.
 > 1 N: "Change P or change E → behaviour B shifts" [F1]
 
-N009 · And look at those four a little longer. Clyde Kluckhohn, an anthropologist, and Henry Murray, a psychologist, left us a line that textbooks still quote: every person is, in some ways, like all other people, in some ways like some other people, and in some ways like no other person.
+N009 · Look at those four a little longer. Anthropologist Clyde Kluckhohn and psychologist Henry Murray left us a line that textbooks still quote: every person is in some ways like all other people, in some ways like some other people, and in some ways like no other person.
 > 1 C: "Kluckhohn & Murray: Like ALL · Like SOME · Like NO OTHER" [F18]
 
 N010 · All four want respect. In that they are like everybody. Prashant and Revathi both love clean numbers. In that they are like some people. But nobody else in Davanagere has Neha's mix of humour and impatience.
@@ -78,7 +78,7 @@ N017 · How a manager treats that whole person creates four classic models of or
 N018 · First, the Autocratic model: do what I say, because I hold the chair. It rests on power and authority, expects obedience, and meets only basic survival needs.
 > 1 G: "Autocratic: Power → Authority → Obedience → Minimal effort" [F19]
 
-N019 · Second, the Custodial model: stay loyal and we will look after your salary, pension, and medical bills. It rests on economic resources and money, buys security, and produces quiet, passive cooperation — people stay comfortable, not excited.
+N019 · Second is the Custodial model: stay loyal and we will look after your salary, pension, and medical bills. It rests on economic resources and money — buying security and producing quiet passive cooperation where people stay comfortable rather than excited.
 > 1 G: "Custodial: Money → Security & benefits → Passive cooperation" [F19]
 
 N020 · Third, the Supportive model: tell me what is blocking your desk and I will help you clear it. It rests on leadership and support, meets status and recognition needs, and awakens real drive.
@@ -98,7 +98,7 @@ N024 · Custodial. Money and security keep people dependent and comfortable, whi
 
 ## Chapter 2 · Brain Hemispheres and Type A vs Type B
 
-N025 · Back in Davanagere, Girish watches Revathi and Neha work on the exact same home-loan bottleneck. Revathi breaks the file into twelve timed steps and checks each calculation in sequence. Neha sketches a single visual customer journey on the whiteboard and talks about how anxious a first-time buyer feels.
+N025 · Back in Davanagere, Girish watches Revathi and Neha work on the same home-loan bottleneck. Revathi breaks the file into twelve timed steps and checks each calculation in sequence. Neha sketches a single visual customer journey on the whiteboard and talks about how anxious a first-time buyer feels.
 > 1 S: split view · Revathi writing numbered formula steps · Neha sketching customer emotions on board
 
 N026 · Same problem, two very different heads. There is a classic picture for this, and past papers like it: the left and the right side of the brain.
@@ -331,7 +331,7 @@ N076 · E is Enterprising — persuasive, ambitious leaders who enjoy influencin
 N077 · And C is Conventional — structured, rule-following people who thrive on clean ledgers, compliance, and orderly records. Picture Sunita, the clearing and reconciliation officer whose books tally to the last paisa every evening.
 > 1 G: "C · Conventional (orderly, rules, records) → Sunita" [F13]
 
-N078 · Lock all six in one rhythm: Hands fix, Minds probe, Art creates, Hearts help, Leaders sell, Clerks order — Realistic, Investigative, Artistic, Social, Enterprising, Conventional.
+N078 · Say all six in one rhythm: Hands fix, Minds probe, Art creates, Hearts help, Leaders sell, Clerks order — Realistic, Investigative, Artistic, Social, Enterprising, Conventional.
 > 1 C: "Memory hook: Hands fix (R) · Minds probe (I) · Art creates (A) · Hearts help (S) · Leaders sell (E) · Clerks order (C)"
 
 N079 · Mixed check on Holland. One officer loves troubleshooting branch server racks and backup power panels, while his colleague prefers designing fresh visual posters and customer onboarding stories. Name each one's Holland type.
@@ -392,7 +392,7 @@ N092 · Carl Rogers's Self-Concept theory — the gap between his real self and 
 
 ## Quick Round · Six Past-Exam Style Questions
 
-N093 · Six crisp questions now on points the case did not touch. One. In Kurt Lewin's formula B equals f of P and E, what does the letter f stand for?
+N093 · Six short questions now on points the case did not touch. One: in Kurt Lewin's formula B equals f of P and E, what does the letter f stand for?
 > 1 N: "R1: In B = f(P, E), what does f mean?" · H: 4 s
 
 N094 · A function of — meaning behaviour depends on both the person and the environment, not simple multiplication.
@@ -433,7 +433,7 @@ N104 · Investigative.
 N105 · That brings us to the end of week one in Davanagere. We covered four big parts today. Before I say them, try to name them.
 > 1 S: Davanagere conference room · 4 officers looking calmer across the table · H: 8 s
 
-N106 · Why people behave as they do: the person, the setting, and the boss's way of treating them. Then the two sides of the brain, and the two kinds of clock, Type A and Type B. Then traits, from Allport to OCEAN, with MBTI beside them. And last, what grows inside us and which job fits us: Freud, Erikson, Rogers and Holland.
+N106 · First is why people behave as they do: the person, the setting, and the boss's way of treating them. Second is the two sides of the brain and Type A versus Type B. Third is traits from Allport to OCEAN with MBTI beside them. Last is what grows inside us and which job fits us — Freud, Erikson, Rogers, and Holland.
 > 1 M: complete Davanagere Personality Map reveals all 4 nodes
 
 N107 · By Friday evening the four of them finally understand why the others are like that. Do the loans move faster? Not one of them. Understanding each other is not yet working together.

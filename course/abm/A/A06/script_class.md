@@ -18,7 +18,7 @@ N002 · Open a fresh page beside Dheeraj today — we have spent three classes f
 
 > 2 C: "CAIIB Advanced Bank Management · Module A · Range, Quartile Deviation & Mean Deviation (IGNOU Unit 2 & Unit 14) · May / June 2027"
 
-N003 · Regional Credit Head Kalpana sends Alka a two-line branch comparison: Lucknow Main and Kanpur Road both report the exact same average small-business loan of twenty-five lakh rupees.
+N003 · Regional Credit Head Kalpana sends Alka a two-line branch comparison: Lucknow Main and Kanpur Road both report the same average small-business loan of twenty-five lakh rupees.
 
 > 3 S: Alka reading Kalpana's two-branch memo · B: "Lucknow Main Mean = ₹25L · Kanpur Road Mean = ₹25L"
 
@@ -80,7 +80,7 @@ N017 · First find the sum on your calculator: sixty-eight plus twelve equals ei
 
 > 17 N: "Calc: 68 + 12 = 80 · 56 ÷ 80 = 0.70"
 
-N018 · Let us double-check that by halving both numbers: half the range is twenty-eight and the mid-range is forty, and twenty-eight divided by forty is still zero point seven zero — exact match.
+N018 · Let us double-check that by halving both numbers. Half the range is twenty-eight and the mid-range is forty, and twenty-eight divided by forty gives zero point seven zero again.
 
 > 18 B: Check — "Half-range 28 ÷ Mid-range 40 = 0.70"
 
@@ -208,7 +208,7 @@ N048 · Now compute the unit-free coefficient of mean deviation: divide the mean
 
 > 48 C: "Coeff. of MD (from Mean) = MD ÷ Mean · 4.8 ÷ 16 = 0.30"
 
-N049 · Now watch one property that has come up in past exams: what happens if we measure mean deviation of the exact same five numbers from their median instead of their mean?
+N049 · Now watch one property that has come up in past exams. What happens if we measure the mean deviation of those same five numbers from their median instead of their mean?
 
 > 49 G: Switch reference point from Mean (16) to Median (14) on "10, 12, [14], 18, 26"
 
@@ -236,7 +236,7 @@ N055 · Now take the positive gaps from twenty: eight, four, zero, and twelve. A
 
 > 55 C: "Calc: |x − 20| = 8, 4, 0, 12 → Sum = 24 ÷ 4 = 6 (MD) · 6 ÷ 20 = 0.30"
 
-N056 · Balance check on your answer: twelve and sixteen sit twelve units below twenty, while thirty-two sits twelve units above twenty; twelve plus twelve equals twenty-four, divided by four is six — exact match.
+N056 · Balance check on your answer: twelve and sixteen sit twelve units below twenty, while thirty-two sits twelve units above twenty. Twelve plus twelve equals twenty-four, and divided by four that gives six again.
 
 > 56 N: "Balance check: 12 below + 12 above = 24 ÷ 4 = 6"
 
@@ -338,7 +338,7 @@ N077b · And that far value has a name, outlier: one figure very different from 
 
 > 1 S: dots together, one dot far away "outlier"
 
-N077c · There is a simple test. Take the interquartile range, third quartile minus first, times one point five. Go that far below the first quartile, and that far above the third. Anything outside is an outlier.
+N077c · There is a simple rule to spot one. Take the gap from the first quartile to the third quartile, and multiply it by one point five. Go that far below the first quartile, and that far above the third. Anything outside those fences is an outlier.
 
 
 > 1 C: "Outlier: below Q1 − 1.5 × IQR, or above Q3 + 1.5 × IQR"
@@ -348,7 +348,7 @@ N077d · The first quartile is ten days, and the third is eighteen. One file too
 
 > 1 C: "Q1 = 10 · Q3 = 18 · one file: 35 days · outlier?" · H: 9 s
 
-N077e · Eight times one point five is twelve. Eighteen plus twelve is thirty. Thirty-five is outside, so yes.
+N077e · Eighteen minus ten is eight, and eight times one point five is twelve. Eighteen plus twelve gives an upper fence of thirty. Thirty-five sits outside thirty, so yes, it is an outlier.
 
 
 > 1 B: "8 × 1.5 = 12 · 18 + 12 = 30 · 35 > 30 → outlier"

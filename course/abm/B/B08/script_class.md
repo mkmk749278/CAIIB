@@ -77,7 +77,7 @@ N011b · It never sees the person. It counts only the work. That he is tired, or
 
 > 1 C: "Time and motion study: only work activities · misses fatigue and informal relations"
 
-N011c · One more old name stands beside Taylor: Henri Fayol. Taylor looked at the worker and his job. Fayol looked at the manager. He gave five functions, plan, organise, command, coordinate and control, and fourteen principles, such as unity of command: one person, one boss.
+N011c · One more old name stands beside Taylor: Henri Fayol. Taylor looked at the worker and his job, while Fayol looked at the manager. He gave five functions — plan, organise, command, coordinate, and control — along with fourteen principles such as unity of command: one person, one boss.
 
 > 1 C: "Fayol: 5 functions of a manager · 14 principles · unity of command"
 
@@ -108,7 +108,7 @@ N019 · Pause and think about Ramesh in his cabin. Notice how a manager's *belie
 N020 · McGregor noticed that managers look at their staff through two very different lenses. He called them **Theory X** and **Theory Y**.
 > 1 C: "Douglas McGregor (1960): Theory X vs Theory Y" [F3]
 
-N021 · Under **Theory X**, the manager assumes the average person dislikes work and will avoid it whenever possible. Therefore, people have little ambition, avoid responsibility, prefer to be told what to do, and must be controlled, directed, or threatened with punishment to meet targets.
+N021 · Under Theory X, the manager assumes the average person dislikes work and will avoid it whenever possible. Therefore people have little ambition and avoid responsibility; they prefer to be told what to do and must be controlled, directed, or threatened with punishment to meet targets.
 > 1 N: "Theory X assumptions: dislikes work · avoids responsibility · needs tight control & threat" [F3]
 
 N022 · Imagine Ramesh wearing Theory X glasses. He walks out every hour to check Vinod's screen, demands hourly tally sheets, and threatens memos for every delay.
@@ -141,7 +141,7 @@ N027c · A paper put the same thing in other words: individual level and organis
 
 > 1 C: "Individual level: one person's needs · Organisation level: rewards, culture, shared goal for all"
 
-N028 · Lock in our first memory line: **X watches the clock, Y trusts the mind.**
+N028 · Keep our first memory line: X watches the clock, Y trusts the mind.
 > 1 C: Hook 1 — "X watches the clock, Y trusts the mind"
 
 N029 · Quick check before we move on. Manoj, a branch head, believes his clerks will slack off unless he locks the attendance register at nine-thirty sharp and signs off every voucher himself. Which of McGregor's theories matches Manoj's belief?
@@ -209,7 +209,7 @@ N048 · **Growth** combines internal self-esteem and Self-actualisation — deve
 N049 · Now pay close attention to the **two big differences** between Alderfer and the standard textbook Maslow ladder, because past exams test both of them.
 > 1 B: "2 Big ERG Differences: (1) Simultaneous needs · (2) Frustration-Regression"
 
-N050 · First, **simultaneous activation**: in ERG theory, more than one need level can operate at the exact same time. Padma can want higher pay for her family's Existence, warm teamwork for Relatedness, and challenging credit work for Growth — all on the same Monday morning.
+N050 · First is simultaneous activation: in ERG theory, more than one need level can operate at the same time. Padma can want higher pay for her family's Existence, warm teamwork for Relatedness, and challenging credit work for Growth — all on the same Monday morning.
 > 1 N: "Difference 1: More than one need can operate at the same time" [F5]
 
 N051 · Second, **frustration-regression**: if a higher-level need is repeatedly blocked, the employee does not just sit stuck; she slides backward and puts extra energy into a lower, more concrete need that she *can* satisfy.
@@ -230,7 +230,7 @@ N056 · Quick check. Tarun, a branch officer, is denied a chance to lead a new d
 N057 · **Alderfer's.** Maslow's ladder has no road down. Blocked at Growth, Tarun slid back to Existence, the allowances, and Relatedness, the tea breaks: **frustration-regression**.
 > 1 N: "Check 2 Answer: Alderfer's ERG · Frustration-Regression ✓" [F5]
 
-N055 · Lock in our third memory line: **Blocked at Growth, slide back down. That is Alderfer's frustration-regression.**
+N055 · Keep our third memory line: Blocked at Growth, slide back down — that is Alderfer's frustration-regression.
 > 1 C: Hook 3 — "Blocked at Growth, slide back down: Alderfer's frustration-regression"
 
 ## Chapter 3 · Herzberg's Two Scales, McClelland's Three Drives, and Content vs Process
@@ -265,7 +265,7 @@ N066 · When motivators are missing, employees feel neutral — no strong satisf
 N067 · That is why Padma is smiling at six-thirty. Ramesh gave her responsibility, challenging work itself, and a clear sense of achievement. He touched her **motivators**, not her hygiene.
 > 1 S: Padma's desk glowing with "Responsibility · Achievement · Work Itself"
 
-N068 · Watch the favourite exam trick on Herzberg: questions often list four items — say Achievement, Recognition, Responsibility, and **Job Security** or **Salary** — and ask which one is *not* a motivator. Both **job security** and **salary** are **hygiene factors**, never motivators under Herzberg!
+N068 · Watch the favourite exam trick on Herzberg: questions often list four items — say Achievement, Recognition, Responsibility, and Job Security or Salary — and ask which one is not a motivator. Both job security and salary are hygiene factors, never motivators under Herzberg.
 > 1 G: highlight "Job Security & Salary = Hygiene Factors (NOT Motivators)" [F6]
 
 N069 · One honest real-world note before we leave Herzberg: later researchers pointed out that in lower-income settings or among blue-collar workers still struggling to cover basic bills, pay can feel like a stronger pull than Herzberg's white-collar sample suggested. Still, for exam questions, keep Herzberg's clean two-factor split crystal clear.
@@ -274,16 +274,16 @@ N069 · One honest real-world note before we leave Herzberg: later researchers p
 N070 · And note one bridge forward: Herzberg's research directly inspired **job enrichment** — redesigning a role to add motivators — which we will build step by step in our next class.
 > 1 N: "Herzberg's direct legacy → Job Enrichment (taught in B08b)" [F6]
 
-N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of **satisfaction** is **no satisfaction**, not dissatisfaction. And the opposite of **dissatisfaction** is **no dissatisfaction**, not satisfaction. Two separate scales!
+N071 · Before we move to our next thinker, one Herzberg rule trips up many candidates. In his model, the opposite of satisfaction is no satisfaction, not dissatisfaction. And the opposite of dissatisfaction is no dissatisfaction, not satisfaction — two separate scales.
 > 1 B: "Satisfaction ↔ No Satisfaction · Dissatisfaction ↔ No Dissatisfaction"
 
 N071i · One more name from past papers, Chris Argyris. A child waits, and thinks only of today. A grown person acts on her own and plans far ahead. Argyris said many offices treat grown people like children, with tight rules, and then wonder why they lose interest.
 > 1 C: "Chris Argyris: Immaturity–Maturity theory · passive → active · dependent → independent · short view → long view"
 
-N071k · So is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. And it has two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
+N071k · One question from past papers. Is motivation the same as performance appraisal? No. Motivation is the wish to work. Appraisal looks at what came out of it. And motivation has two levels. One is inside the person, her own needs and goals. The other is what the bank builds around her, like fair rewards, good leaders and a job worth doing.
 > 1 C: "Motivation = the wish to work · Appraisal = measuring the result · Individual level: needs, goals · Organisation level: rewards, leadership, job design"
 
-N072 · Lock in our fourth memory line: **Hygiene stops the ache, Motivators light the spark.**
+N072 · Keep our fourth memory line for Herzberg: Hygiene stops the ache, Motivators light the spark.
 > 1 C: Hook 4 — "Hygiene stops the ache, Motivators light the spark"
 
 N073 · Now Ramesh looks across the Coimbatore hall at three different officers: Padma, Shalini, and Karim. All three work under the same manager and the same rules, yet each one lights up for a completely different reason.
@@ -387,7 +387,7 @@ N104 · **McGregor's Theory X.** Assuming staff will shirk work unless closely c
 N105 · Question five. If Alok wants to genuinely lift Swati's and Nitin's motivation using Herzberg's motivators rather than hygiene fixes, name any two motivators he should build into their work.
 > 1 N: "Case Q5: Name 2 Herzberg Motivators Alok can build into their jobs" · H: 5 s
 
-N106 · Any two of **achievement, recognition, responsibility, the work itself, advancement, or growth** — for example, giving Nitin real responsibility on complex loan appraisals and visible recognition for clean turnarounds. Watch that you do not pick job security or better supervision here; both belong on the hygiene side, not the motivator side.
+N106 · Any two of achievement, recognition, responsibility, the work itself, advancement, or growth — for example, giving Nitin real responsibility on complex loan appraisals and visible recognition for clean turnarounds. Watch that you do not pick job security or better supervision here; both belong on the hygiene side, not the motivator side.
 > 1 N: "Q5 Answer: Any 2 of Achievement · Recognition · Responsibility · Work itself · Advancement · Growth ✓" [F6]
 
 ## Quick Round

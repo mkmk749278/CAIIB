@@ -72,7 +72,7 @@ N011 · Notice the difference. Expectancy is about **your own ability** to hit t
 N012 · Check number three is **Valence** — the **value** the employee personally places on that reward. Padma asks: *"Do I actually want the reward they are offering?"*
 > 1 M: Link 3 on chain — "Reward → Personal Value = Valence (V)" [F9]
 
-N013 · Unlike probability, Valence can be **positive**, **zero**, or **negative**. A credit-desk posting that Padma dreams of has a high positive valence. A certificate she does not care about has zero valence. And a transfer to a distant city she dreads has a **negative** valence — she will actively avoid the effort that triggers it!
+N013 · Unlike probability, Valence can be positive, zero, or negative. A credit-desk posting that Padma dreams of has a high positive valence. A certificate she does not care about has zero valence. And a transfer to a distant city she dreads has a negative valence — she will actively avoid the effort that triggers it.
 > 1 N: "Valence (V): Positive (wanted) · Zero (indifferent) · Negative (avoided)" [F9]
 
 N014 · Vroom combined all three links by **multiplication**, never addition: **Motivational Force equals Valence times Instrumentality times Expectancy.**
@@ -84,10 +84,10 @@ N015 · Let us picture how that multiplication behaves with a quick illustration
 N016 · Suppose Padma is confident her effort will deliver a clean audit, so we picture her Expectancy at zero point eight. She strongly trusts that a clean audit leads to the credit-desk role, so Instrumentality is zero point nine. And she values that role at plus eight on a minus-ten to plus-ten scale.
 > 1 N: "Padma: E = 0.8 · I = 0.9 · V = +8"
 
-N017 · Multiply them on a basic calculator: zero point eight times zero point nine gives zero point seven two; times eight gives **five point seven six**. Strong positive pull!
+N017 · Multiply them on a basic calculator: zero point eight times zero point nine gives zero point seven two; times eight gives five point seven six — a strong positive pull.
 > 1 N: "0.8 × 0.9 × 8 = 5.76 (strong positive motivational force)"
 
-N018 · Now keep Padma's skill at zero point eight and her desire at plus eight, but change just one thing: suppose the branch has a rumour that postings go only by seniority, never performance. Instrumentality drops to **zero**. Zero point eight times zero times eight equals **zero**. The entire chain collapses!
+N018 · Now keep Padma's skill at zero point eight and her desire at plus eight, but change just one thing: suppose the branch has a rumour that postings go only by seniority, never performance. Instrumentality drops to zero. Zero point eight times zero times eight equals zero — the entire chain collapses.
 > 1 B: "Zero-Collapse Rule: 0.8 × 0 × 8 = 0 · If ANY one link is zero, motivation = zero!"
 
 N019 · And what if the reward for top performance is a sudden transfer she dreads — Valence of minus five? Zero point eight times zero point nine times minus five gives **minus three point six**. Instead of working harder, a rational officer slows down to avoid the unwanted outcome.
@@ -97,7 +97,7 @@ N019a · Our scale went from minus ten to plus ten, only to make the sum easy. T
 
 > 1 C: "Expectancy 0 to 1 · Instrumentality 0 to 1 · Valence −1 to +1"
 
-N020 · Past exams test Vroom's VIE model heavily — both the three definitions and the multiplication rule. Lock in our first memory line: **Can I do it, will it pay, do I want it — multiply V, I, and E.**
+N020 · Past exams test Vroom's VIE model heavily — both the three definitions and the multiplication rule. Keep our first memory line: Can I do it, will it pay, do I want it — multiply V, I, and E.
 > 1 C: Hook 1 — "Can I do it, will it pay, do I want it — multiply V, I, and E"
 
 N021 · Quick check. Asha, a branch officer, knows she can easily meet her retail-deposit target, and she badly wants the annual performance bonus. Yet last year three top performers received nothing because of a freeze, so Asha believes hitting the target will not lead to any bonus. Which exact link in Vroom's model has broken for Asha?
@@ -114,8 +114,8 @@ N023 · Now step away from Padma's desk and listen to a quiet conversation in th
 N024 · In the nineteen sixties, **J. Stacy Adams** captured this in **Equity Theory**. Adams showed that employees do not judge their pay or rewards in isolation — they compare their own ratio of **Outcomes to Inputs** against the ratio of a colleague they view as a fair comparison.
 > 1 C: "J. Stacy Adams (1963/1965): Equity Theory · Compare (My Outcomes ÷ My Inputs) vs (Peer's Outcomes ÷ Peer's Inputs)" [F10]
 
-N025 · **Inputs** are what you bring to the desk: hours worked, effort, education, experience, and loyalty. **Outcomes** are what you get back: salary, bonus, recognition, learning, and respect.
-> 1 N: "Inputs (effort, hours, skill) vs Outcomes (pay, bonus, praise, status)" [F10]
+N025 · Inputs are what you bring to the desk — like hours worked, effort, and experience. Outcomes are what you get back — like salary, bonus, and recognition — with all five of each shown on the card.
+> 1 N: "Inputs: hours, effort, education, experience, loyalty · Outcomes: salary, bonus, recognition, learning, respect" [F10]
 
 N026 · Let us run one clean number example so you can feel how Adams' scale tips. Picture two officers at the same grade, Kiran and Nikhil. Both earn sixty thousand rupees a month.
 > 1 M: Adams Two-Pan Equity Scale — Left pan: Kiran · Right pan: Nikhil
@@ -123,10 +123,10 @@ N026 · Let us run one clean number example so you can feel how Adams' scale tip
 N027 · Kiran works forty hours a week. To compare the two cleanly, divide his sixty thousand of monthly pay by his forty weekly hours: that gives an index of **one thousand five hundred** rupees per weekly hour of effort.
 > 1 N: "Kiran: 60,000 ÷ 40 = 1,500 per weekly hour (check: 1,500 × 40 = 60,000)"
 
-N028 · Nikhil earns the exact same sixty thousand, yet because his desk is overloaded, he puts in fifty hours every week. Divide sixty thousand by fifty: **one thousand two hundred** rupees per weekly hour. Check backward: one thousand two hundred times fifty gives sixty thousand.
+N028 · Nikhil earns the same sixty thousand, yet because his desk is overloaded, he puts in fifty hours every week. Divide sixty thousand by fifty: one thousand two hundred rupees per weekly hour. Check backward: one thousand two hundred times fifty gives sixty thousand.
 > 1 N: "Nikhil: 60,000 ÷ 50 = 1,200 per weekly hour (check: 1,200 × 50 = 60,000)"
 
-N029 · Look at the two ratios: one thousand five hundred versus one thousand two hundred. Even though both pay slips say sixty thousand, Nikhil feels **under-reward inequity** — anger and unfairness!
+N029 · Look at the two ratios: one thousand five hundred versus one thousand two hundred. Even though both pay slips say sixty thousand, Nikhil feels under-reward inequity — anger and unfairness.
 > 1 B: "1,200 < 1,500 → Under-Reward Inequity (anger & tension)" [F10]
 
 N030 · How would Ramesh restore exact numerical equity on paper? Either raise Nikhil's pay to one thousand five hundred times fifty — **seventy-five thousand** rupees — or trim Nikhil's workload back to forty hours so his ratio climbs back to one thousand five hundred.
@@ -138,7 +138,7 @@ N031 · And what if Nikhil cannot change his pay? Adams showed that people act t
 N032 · Note one subtle exam point: Adams also described **over-reward inequity** — when your ratio is noticeably *higher* than a peer's, which creates discomfort or guilt and can push a person to work harder or justify why they deserve more.
 > 1 N: "Over-reward inequity (ratio > peer's) → guilt/discomfort → raise inputs or rationalise" [F10]
 
-N033 · Lock in our second memory line: **Outcome over Input, my ratio against yours — that is Adams' scale.**
+N033 · Keep our second memory line: Outcome over Input, my ratio against yours — that is Adams' scale.
 > 1 C: Hook 2 — "Outcome over Input, my ratio against yours — that is Adams' scale"
 
 N034 · Now connect Vroom and Adams together. Four years after Vroom, in nineteen sixty-eight, **Lyman Porter and Edward Lawler** looked at real managers and spotted two missing bridges in Vroom's chain.
@@ -147,13 +147,13 @@ N034 · Now connect Vroom and Adams together. Four years after Vroom, in ninetee
 N035 · First, **effort does not automatically produce performance**. Padma can stay at her desk for twelve hours, yet if she lacks the technical **abilities and traits**, or if she has the wrong **role perception** — meaning she is working hard on the wrong tasks because nobody defined her job clearly — her performance will still be poor.
 > 1 M: Porter & Lawler flow — Effort + Abilities + Role Perception → Performance [F11]
 
-N036 · Second, Porter and Lawler flipped an old assumption about happiness at work. People used to say a happy worker performs better. Porter and Lawler showed the reverse chain: **performance leads to rewards** — both **extrinsic rewards** like pay and promotion from outside, and **intrinsic rewards** like pride and mastery from inside — and **those rewards lead to satisfaction**, *provided* the employee perceives them as **equitable**!
+N036 · Second, Porter and Lawler flipped an old assumption about happiness at work. People used to say a happy worker performs better. Porter and Lawler showed the reverse chain: performance leads to rewards — both extrinsic rewards like pay and promotion from outside, and intrinsic rewards like pride and mastery from inside — and those rewards lead to satisfaction, provided the employee perceives them as equitable.
 > 1 M: Performance → Intrinsic & Extrinsic Rewards → Perceived Equitable Rewards → Satisfaction (loops back to Value) [F11]
 
-N037 · That satisfaction then loops back to shape how strongly the officer values future rewards. Notice how Porter and Lawler knitted Vroom's expectancy, Herzberg's intrinsic versus extrinsic rewards, and Adams' equity into one complete loop!
+N037 · That satisfaction then loops back to shape how strongly the officer values future rewards. Notice how Porter and Lawler knitted Vroom's expectancy, Herzberg's intrinsic versus extrinsic rewards, and Adams' equity into one complete loop.
 > 1 N: "Porter-Lawler integrates Vroom + Intrinsic/Extrinsic Rewards + Adams' Equity" [F11]
 
-N038 · Lock in our third memory line: **Effort needs skill and clear role before performance pays.**
+N038 · Keep our third memory line: Effort needs skill and clear role before performance pays.
 > 1 C: Hook 3 — "Effort needs skill and clear role before performance pays"
 
 N039 · Before we walk over to Vinod's desk, two more ideas about how effort is shaped on the branch floor.
@@ -176,7 +176,7 @@ N043 · Now comes the practical heart of today's class — and one of the most h
 N044 · Look at Vinod sitting at Counter Three. Right now, all day long, he only receives cash deposit slips, stamps them, and keys the amount into the terminal. By noon, his eyes are glazing over.
 > 1 N: "Starting job: Vinod at Counter 3 — cash deposit slips only"
 
-N045 · How can Ramesh redesign that single counter job? Management gives us **four classic job design techniques**: **Job Simplification**, **Job Rotation**, **Job Enlargement**, and **Job Enrichment**. Let us watch Vinod's exact same desk change four different ways.
+N045 · How can Ramesh redesign that single counter job? Management gives us four classic job design techniques: Job Simplification, Job Rotation, Job Enlargement, and Job Enrichment. Let us watch Vinod's desk change four different ways.
 > 1 M: Four-Way Teller Desk Transformation board (4 panels) [F14]
 
 N046 · Way number one: **Job Simplification** — also called **Job Specialisation**, rooted straight in Taylor's scientific management. Here, management breaks work down into its smallest, simplest, most repetitive slice so anyone can learn it fast.
@@ -185,7 +185,7 @@ N046 · Way number one: **Job Simplification** — also called **Job Specialisat
 N047 · On Vinod's desk, simplification is what he already suffers from: one narrow step — stamping and posting cash slips — repeated hundreds of times a day. It is easy to train and fast to standardise, yet it breeds boredom, fatigue, and absenteeism.
 > 1 S: Panel 1 — Vinod repeating one stamp-and-enter loop all day
 
-N048 · Way number two: **Job Rotation**. Instead of changing the desk, Ramesh **periodically shifts Vinod across different desks at the exact same level**.
+N048 · Way number two: Job Rotation. Instead of changing the desk, Ramesh periodically shifts Vinod across different desks at the same level.
 > 1 N: "2. Job Rotation: periodic shift across different jobs at the SAME level" [F14]
 
 N049 · This quarter Vinod handles the cash counter; next quarter he shifts to cheque clearing; the quarter after that he handles locker operations. Notice: his authority level has not moved up, yet monotony drops, stress eases, and Vinod picks up cross-training across branch functions.
@@ -203,13 +203,13 @@ N052 · Way number four: **Job Enrichment** — **vertical expansion**, or **ver
 N053 · Watch what Vinod's counter looks like when enriched. Vinod now owns his cluster of small retail customers end to end: he verifies their documents, approves routine account modifications within a delegated limit, resolves discrepancies directly with the customer, and tracks his own turnaround time.
 > 1 S: Panel 4 — Vinod's desk lifted vertically: Autonomy + Approval Limit + End-to-End Resolution + Feedback
 
-N054 · Stop and guard against one huge exam trap here. **Job enrichment is vertical loading within the employee's existing job — it is NOT a promotion and does NOT change the employee's hierarchical grade!** Vinod is still a senior clerk at Counter Three; what grew vertically is the depth of responsibility and control inside his role.
+N054 · Guard against one huge exam trap here. Job enrichment is vertical loading within the employee's existing job — it is NOT a promotion and does NOT change the employee's hierarchical grade. Vinod is still a senior clerk at Counter Three; what grew vertically is the depth of responsibility and control inside his role.
 > 1 B: "TRAP: Job Enrichment adds vertical autonomy/control INSIDE the job — NOT a promotion or grade change!"
 
 N055 · Now connect these four designs straight back to **Herzberg's Two-Factor Theory**, because past exams test this bridge regularly. Which of the four actually motivates according to Herzberg?
 > 1 S: arrow connecting Panel 4 (Job Enrichment) to Herzberg's Motivators card
 
-N056 · **Job Enrichment.** Simplification strips meaning away. Rotation moves you from one routine chair to another. Enlargement adds more same-level tasks, and Herzberg said the arithmetic there is adding zero to zero. Only **job enrichment** builds his true **motivators** directly into the job: responsibility, achievement, meaningful work, and growth!
+N056 · Job Enrichment. Simplification strips meaning away. Rotation moves you from one routine chair to another. Enlargement adds more same-level tasks, and Herzberg said the arithmetic there is adding zero to zero. Only job enrichment builds his true motivators directly into the job: responsibility, achievement, meaningful work, and growth.
 > 1 G: highlight "Job Enrichment = Herzberg's Motivators built into the job" [F6] [F14]
 
 N057 · One quick note from standard management textbooks to complete the picture: in the nineteen seventies, **Hackman and Oldham** turned job enrichment into a five-part checklist called the **Job Characteristics Model**.
@@ -221,7 +221,7 @@ N058 · They said a job motivates naturally when it scores well on five traits: 
 N059 · One honest caveat too: job enrichment is not magic for everyone. Researchers noted that if an employee does not want extra autonomy, or feels handed heavier responsibility with zero fair recognition, enrichment can actually cause frustration.
 > 1 N: "Caveat: enrichment works best when employee wants growth & perceives fair support" [F14]
 
-N060 · Lock in our fourth memory line: **Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power.**
+N060 · Keep our fourth memory line: Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power.
 > 1 C: Hook 4 — "Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power"
 
 N061 · Quick check. Gopal has spent four years doing only cheque-clearing entries at his branch. To reduce monotony, his manager keeps him at the same desk and adds debit card issuance and passbook printing — both at the same clerical level, with no change in approval authority. Which job design technique is this?
@@ -282,7 +282,7 @@ N078 · **Accurate role perception.** Porter and Lawler showed that effort alone
 
 ## Quick Round
 
-N079 · Six fast recall questions to lock in part two — every one fresh. Answer out loud before I confirm.
+N079 · Six fast recall questions to review part two — every one fresh. Answer out loud before I confirm.
 > 1 S: title card "Quick Round · 6 Questions"
 
 N080 · One. In Vroom's formula, if Expectancy is zero point nine, Valence is plus ten, and Instrumentality is zero, what is the motivational force?
@@ -326,7 +326,7 @@ N091 · **Job Enrichment.**
 N092 · Pause and picture our empty map: Coimbatore in the centre, and four arms waiting for your voice. Call them out first.
 > 1 S: blank Mind Map with "Coimbatore · How Effort Starts & How Jobs Are Built" at centre and 4 empty branches · H: 13 s
 
-N093 · First, Vroom's three-link VIE chain and its zero-collapse multiplication. Second, Adams' two-pan equity scale comparing Outcomes over Inputs. Third, Porter and Lawler's complete loop — plus Skinner's reinforcement and the Pygmalion effect. Fourth, one counter job changed four ways: Simplification, Rotation, Enlargement, and Enrichment.
+N093 · First is Vroom's three-link VIE chain and its zero-collapse multiplication. Second is Adams' two-pan equity scale comparing Outcomes over Inputs. Third is Porter and Lawler's complete loop — plus Skinner's reinforcement and the Pygmalion effect. Fourth is one counter job changed four ways: Simplification, Rotation, Enlargement, and Enrichment.
 > 1 M: reveal all 4 nodes "Vroom VIE (V×I×E)" · "Adams Equity (O/I)" · "Porter-Lawler, Skinner & Pygmalion" · "Job Design (4 Ways & Herzberg)"
 
 N094 · Keep our four short lines ready for exam day. Can I do it, will it pay, do I want it — multiply V, I, and E. Outcome over Input, my ratio against yours — that is Adams' scale. Effort needs skill and clear role before performance pays. Rotate shifts seats, Enlarge widens the desk, Enrich deepens the power.

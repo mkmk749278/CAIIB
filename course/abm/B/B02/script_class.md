@@ -82,7 +82,7 @@ N023c · Joseph runs a survey to find out why so many clerks fall sick in March.
 N023d · System development and research. He is looking for the cause.
 > 1 C: "System development and research"
 
-N021 · Now a second set of names. Indian banking study material also gives HR work four role titles: the Core role, the People role, the Organisational Value role, also called the Value-Added role, and the Business Transformation role. They describe much the same work, in simpler words.
+N021 · Now one more set of names. Indian banking study material also gives HR work four role titles: the Core role, the People role, the Organisational Value role — also called the Value-Added role — and the Business Transformation role. They describe much the same work in simpler words.
 > 1 C: 4-row parallel table "Core role · People role · Value-Added / Org Value role · Business Transformation role"
 
 N022 · Hear each one on Shanthi's desk. Core is the daily foundation: hiring, pay, compliance. People is support, morale and capability. Organisational Value is work that raises productivity and shows in the results. Business Transformation carries the bank through a big change. So when an option says role titles like Core or People, use this set; when it says infrastructure or contribution, it is Ulrich.
@@ -145,7 +145,7 @@ N040 · Personality attributes cover the inner human qualities of the HR profess
 N040a · One more from a past matching question. When the team wins, he shares the credit. When it fails, he does not point at others.
 > 1 C: "Shares credit · accepts the team's failure"
 
-N041 · Stay on that phrase, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
+N041 · Stay on that earlier phrase, concern for excellence, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
 > 1 B: circle around "Concern for excellence → Personality (NOT Managerial)"
 
 N042 · Now two people. Officer one listens to both sides and never plays favourites. Officer two can build a good appraisal system from a blank page. Which bucket is each one showing?
@@ -316,7 +316,7 @@ N088 · Third, and go slowly here, because this one is easy to get half right. W
 N089 · Under the old Factories Act of nineteen forty-eight, a factory needed a Welfare Officer at five hundred or more workers. Under the OSHWC Code of two thousand and twenty and Rule fifty-seven of the OSHWC Central Rules of two thousand and twenty-six — notified on the eighth of May, two thousand and twenty-six — that headcount threshold was lowered to two hundred and fifty or more workers.
 > 1 C: comparison card "Old (Factories Act 1948, s. 49): Factory ≥ 500 workers → New (OSHWC Central Rules 2026, Rule 57): Factory, Mine, or Plantation ≥ 250 workers" [F4, F7]
 
-N090 · Wait — do not stop at the number two hundred and fifty! Listen to the three words right before it in Rule fifty-seven: the employer of every factory, mine, and plantation ordinarily employing two hundred and fifty or more workers must appoint a Welfare Officer.
+N090 · Wait — do not stop at the number two hundred and fifty. Listen to the three words right before it in Rule fifty-seven: the employer of every factory, mine and plantation ordinarily employing two hundred and fifty or more workers must appoint a Welfare Officer.
 > 1 G: three words glowing bright "FACTORY · MINE · PLANTATION" [F7]
 
 N091 · Try it on Shanthi's neighbour. A carton factory down the road has two hundred and eighty workers. Did it need a Welfare Officer under the old Act, and does it need one now?
@@ -343,7 +343,7 @@ N097 · Remember the old nineteen fifty-nine Employment Exchanges Act we pinned 
 N098 · And remember the Apprentices Act of nineteen sixty-one? Section two, clause twenty-six of the Code on Social Security explicitly carves out apprentices engaged under the Apprentices Act of nineteen sixty-one from the definition of employee — confirming that the nineteen sixty-one Act still stands on its own.
 > 1 N: "s. 2(26): carves out Apprentices Act, 1961 (still in force)" [F8]
 
-N099 · Next, three headline changes under the Code on Social Security. First, Fixed-Term Employees, or FTEs, hired for a fixed period. For regular staff, gratuity normally needs five years of service. Under Section fifty-three, that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service. So for the exam: one year, not five, and the amount is pro rata, in proportion to the time worked.
+N099 · Next come three headline changes under the Code on Social Security. First is Fixed-Term Employees, or FTEs. Regular staff normally need five years of service for gratuity, but under Section fifty-three that five-year rule is not needed when a fixed term ends. The Labour Ministry puts the line at one year of service, and the amount is paid pro rata for the time worked.
 > 1 C: card "s. 53 · fixed term ends: five-year rule not needed, gratuity pro rata · Labour Ministry: eligible after 1 year" [F8, F9]
 
 N099a · How is gratuity counted? For every completed year of service, fifteen days' wages. And a month is taken as twenty-six working days. So the last monthly wage, times fifteen, divided by twenty-six, times the years.
@@ -464,7 +464,7 @@ N130 · No. A Welfare Officer may not appear for the management against workers,
 N131 · Let us pull the day at Shanthi's office together. It had five big parts. Say as many of them as you can before I do.
 > 1 S: blank Mind Map with "Narmada Bank · Regional HR, Bengaluru" at centre and 5 empty branches · H: 12 s
 
-N132 · First, HR roles — Ulrich's four chairs, the four parallel banking-exam labels, HR as an enabler, and line versus staff. Second, Pareek and Rao's Technical, Managerial, and Personality attributes. Third, Strategic HRM — Ulrich and Lake's triangle, Technical versus Strategic HRM and HPWS, vertical versus horizontal fit, and HR climate surveys. Fourth, India's HR journey from nineteen twenty-three through nineteen seventy-five at Larsen and Toubro and State Bank of India. And fifth, the Four Labour Codes effective twenty-first November two thousand and twenty-five — especially the OSHWC Welfare Officer trap and Social Security Code rules for Fixed-Term Employees and gig workers.
+N132 · All five parts stand on the summary card: HR roles including Ulrich's four chairs and line versus staff, Pareek and Rao's three HRD attributes, Strategic HRM with vertical and horizontal fit, India's HR journey from nineteen twenty-three to nineteen seventy-five and the Four Labour Codes effective twenty-first November two thousand and twenty-five.
 > 1 M: reveal all 5 nodes "HR Roles & Enabler" · "Pareek & Rao Attributes" · "SHRM & Fit" · "India HR Timeline" · "Four Labour Codes (2025/2026)"
 
 N133 · Four short lines to keep sharp before exam day. Strategy, Systems, People, Change: Ulrich's four chairs. HR builds the road; line managers drive the car. Vertical aims up at business goals; horizontal links practices side by side. And two fifty, only in a factory, a mine or a plantation.
