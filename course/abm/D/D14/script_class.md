@@ -1,6 +1,6 @@
 # ABM · D14 · Banking and Cyber Frauds
 
-- Status: **c1.2 (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3 asked
+- Status: **c1.3 LOCKED (23 Dec 2026)** · from Gemini r1 (`research/abm/inbox/gemini_ABM_SCRIPT_D14_r1.md`), corrected by Claude; sums and rules checked · blind listening r1: 7 / 9 / 9 / 9, fixed; r2: 7 / 8 / 7 / 8, fixed; r3: 9 / 9 / 9 / 9
 - Syllabus: D7.4 banking and cyber frauds: attacks on people, on the way and on machines; what bank and customer do. Facts with opened sources: `gemini_ABM_SCRIPT_D14_r1_part2.md`.
 - Rule / Edition note (opening card): "CAIIB Advanced Bank Management · Module D · May / June 2027".
 - Story: see story_D.md; case: Dhansiri Bank, Silchar (private): Tripti, Partha.
@@ -136,7 +136,7 @@ N030 · The third one locks all your files, and then a letter comes. Pay, and yo
 
 > 1 C: "Ransomware: locks (encrypts) files, demands money"
 
-N031 · What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. And one thing never helps, and a past question had it in the list. Clicking on the link in a strange email, just to test it.
+N031 · What helps against ransomware? Copies of all your data, kept somewhere else, and tested. Updates on time. One thing never helps, and a past question had it in the list. Clicking on the link in a strange email, just to test it.
 
 > 1 C: "Helps: separate, tested backups · timely patches · Never: click a link in an unsolicited email"
 
@@ -242,7 +242,7 @@ N055 · Close the three doors with me. Who comes through the person? Who waits o
 
 > 1 C: "Person: ? · Way: ? · Machine: ?" · H: 20 s
 
-N056 · Through the person come phishing, smishing, vishing, and the spear. On the way wait spoofing, session hijacking, SIM swapping, skimming, and the DDoS.
+N056 · Through the person come phishing, smishing, vishing and spear phishing. On the way wait spoofing, session hijacking, SIM swapping, skimming and DDoS.
 
 > 1 C: "Person: phishing, smishing, vishing, spear phishing, whaling · Way: spoofing, session hijacking, SIM swap, skimming, DDoS"
 
