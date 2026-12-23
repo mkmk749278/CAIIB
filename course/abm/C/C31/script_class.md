@@ -204,6 +204,21 @@ N051 · All must be over in one hundred twenty days: ninety for the committee, a
 
 > 1 C: "120 days = 90 + 30, no extension"
 
+N051a · Be careful with two votes. To start, fifty-one per cent. But to accept the owner's plan at the end, the committee still needs sixty-six.
+
+
+> 1 C: "Start the Pre-Pack: 51 % · approve the plan: 66 %" [IBC s. 54K(13)]
+
+N051b · And if somebody has already filed an ordinary insolvency case against the same company? If the Pre-Pack comes within fourteen days after that, the tribunal looks at the Pre-Pack first. After fourteen days, the ordinary case goes first.
+
+
+> 1 S: line with "ordinary case filed", then "within 14 days: Pre-Pack first", "after 14 days: ordinary case first" [IBC s. 11A]
+
+N051c · Why do some notes say, up to one crore rupees? Because from one crore, the ordinary process is open. A Pre-Pack can start from ten lakh, so it helps those below one crore. But nothing in this rule stops a bigger default.
+
+
+> 1 N: "Pre-Pack: from ₹10 lakh · ordinary case: from ₹1 crore"
+
 N052 · And the owner stays in his chair. The professional only watches. This is the big difference from the normal process.
 
 > 1 C: "Board keeps running the company (debtor in possession) · professional oversees"

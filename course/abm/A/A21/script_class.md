@@ -114,6 +114,26 @@ N024 · That last step is needed in every method. Four quarterly indices must ad
 
 > 1 C: normalization rule "Adjusted SI = Raw SI × (400 ÷ Sum of Raw SIs) · Monthly: use 1,200"
 
+N024a · Papers also say, find the modified mean. Some call it the revised mean. You have several ratios for the same quarter, one from each year. Before you take their average, you throw out the highest and the lowest, because one strange year can pull the average away.
+
+
+> 1 S: five ratios in a row, the smallest and the largest crossed out "modified (revised) mean"
+
+N024b · For the first quarter, the ratios are eighty-two, eighty-six, eighty-eight, ninety, and one hundred fourteen. What is the modified mean?
+
+
+> 1 C: "82 · 86 · 88 · 90 · 114 → modified mean = ?" · H: 9 s
+
+N024c · Throw out eighty-two and one hundred fourteen. The other three add up to two hundred sixty-four, and divided by three, that is eighty-eight. The ordinary average would say ninety-two, only because of that one strange year.
+
+
+> 1 B: "(86 + 88 + 90) ÷ 3 = 88 · ordinary mean 92"
+
+N024d · Then you do the same last step as before: make the four quarters add up to four hundred.
+
+
+> 1 C: "Modified means → adjust to total 400"
+
 N025 · Keep this first pocket line steady: four quarters total four hundred, twelve months total twelve hundred.
 
 > 1 C: memory hook 1 "Four quarters total four hundred, twelve months total twelve hundred"
@@ -399,6 +419,46 @@ N092 · For Model A: four squared is sixteen, minus four squared is sixteen; six
 N093 · The common slip here is assuming equal MAD means equal MSE — squaring errors means one big miss of seven hurts Model B far more than two moderate misses of four hurt Model A.
 
 > 1 C: Q5 trap note "MSE squares errors, penalising one large miss far more heavily than MAD"
+
+N093a · Before we close Ranchi's file, one name that came again and again in twenty twenty-six: ARMA. It sounds hard, but you already know both halves of it.
+
+
+> 1 C: "ARMA = AR + MA"
+
+N093b · AR is autoregressive. Today's figure is guessed from its own past figures. Those past figures are called lags. Last month is lag one, the month before is lag two.
+
+
+> 1 S: a row of months, arrows from the past two months to today "lags = past values" · 2 C: "AR: autoregressive"
+
+N093c · MA is moving average, but not the moving average that we drew before. Here it means the past mistakes of the forecast. What we missed last month helps us to correct this month. Those mistakes are called residuals.
+
+
+> 1 S: small gaps between forecast and actual, arrows to today "residuals = past errors" · 2 C: "MA: moving average of past errors"
+
+N093d · Let us use it once. The model starts with twenty. It adds zero point seven times last month's figure, and zero point four times last month's error. Last month was one hundred crore, and the real figure was five crore above the forecast. What is this month's forecast?
+
+
+> 1 C: "20 + 0.7 × last figure + 0.4 × last error · last figure 100 · last error +5 · forecast = ?" · H: 12 s
+
+N093e · Twenty plus seventy plus two. Ninety-two crore.
+
+
+> 1 B: "20 + 0.7 × 100 + 0.4 × 5 = 20 + 70 + 2 = 92"
+
+N093f · ARMA works only when the series is steady, with no climb and no fall in the long run. The word for that is stationary. If the figures keep climbing, we first take the differences from month to month, and then the name gets one more letter: ARIMA.
+
+
+> 1 C: "Stationary series: ARMA · climbing series: take differences first, ARIMA"
+
+N093g · So in ARMA, which word means the past values, and which word means the past errors?
+
+
+> 1 C: "Past values = ? · past errors = ?" · H: 5 s
+
+N093h · Lags are the past values. Residuals are the past errors.
+
+
+> 1 C: "Lags: past values · Residuals: past errors"
 
 N094 · Manoj signs the plan for the ATM cash.
 

@@ -132,6 +132,11 @@ N028d · Maturity ladder and cash-flow bucket problems have featured in past exa
 N029 · Two slotting rules apply on every ladder: items with no fixed maturity, like savings and current accounts, sit by behavioural studies, and liquid securities enter the buckets only after applicable RBI haircuts, meaning the safety discount deducted from a bond's value in case prices dip during a quick sale.
 > [S | Behavioural slotting & Haircuts rule | F8]
 
+N029a · An older RBI note gave ready figures, and one paper asked for them. Savings accounts: ten percent may leave soon, ninety percent stays. Current accounts: fifteen percent may leave soon, eighty-five percent stays. The part that may leave sat within the first fourteen days, and the part that stays, in one to three years.
+> 1 S: two bars "Savings 10 | 90" "Current 15 | 85" with arrows "first 14 days" and "1–3 years" · 2 C: "Older default figures"
+
+N029b · Today every bank must study its own customers. Use the old figures only if the question gives them, or asks for them.
+> 1 C: "Today: the bank's own behavioural study"
 
 N030 · Across the first four short-term buckets, RBI caps the net cumulative negative mismatch as a percentage of cumulative cash outflows.
 > [S | Tolerance Ruler: Next day 5%, 2–7d 10%, 8–14d 15%, 15–30d 20% | F9]

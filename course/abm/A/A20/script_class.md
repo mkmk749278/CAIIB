@@ -346,6 +346,51 @@ N082 · Second, Percentage of Trend equals actual Y divided by trend value Y-c t
 
 > 1 G: Highlight both pocket cards briefly
 
+N082a · The same thing has a second name, with a small change. Take actual minus trend, and divide it by the trend. This is the relative cyclical residual.
+
+
+> 1 C: "Relative cyclical residual = (Actual − Trend) ÷ Trend × 100"
+
+N082b · Another branch has two hundred twenty-five crore, against a trend of two hundred fifty. What is its percentage of trend, and what is its relative cyclical residual?
+
+
+> 1 C: "Actual 225 · Trend 250 · % of trend = ? · residual = ?" · H: 8 s
+
+N082c · Ninety per cent of trend. And the residual is minus ten per cent, because the branch is ten per cent below its trend. The two always differ by one hundred.
+
+
+> 1 B: "225 ÷ 250 = 90 % · 90 − 100 = −10 %"
+
+N082d · These two figures also show you an outlier, a figure that lies far away from all the others. If most years are within five per cent of trend, and one year is forty per cent above, look at that year first.
+
+
+> 1 S: small bars near a line, one bar far above, circled "outlier"
+
+N082e · Now back to the curve for a moment. Its middle number, b, was easy. To find a and c, the paper gives two equations.
+
+
+> 1 C: "ΣY = n·a + c·ΣX² · ΣX²Y = a·ΣX² + c·ΣX⁴"
+
+N082f · Five years: ten, thirteen, eighteen, twenty-five, thirty-four. The sum of Y is one hundred. The sum of X squared times Y is two hundred fourteen. X squared adds to ten, and X to the power four adds to thirty-four.
+
+
+> 1 B: table "X: −2 −1 0 1 2 · Y: 10 13 18 25 34 · ΣY 100 · ΣX²Y 214 · ΣX² 10 · ΣX⁴ 34"
+
+N082g · So one hundred is five a plus ten c. And two hundred fourteen is ten a plus thirty-four c. Double the first one and take it away from the second. What is left?
+
+
+> 1 C: "100 = 5a + 10c · 214 = 10a + 34c · c = ? · a = ?" · H: 15 s
+
+N082h · Fourteen is fourteen c. So c is one. Put it back in the first equation: five a is ninety, and a is eighteen.
+
+
+> 1 B: "214 − 200 = 14 · 34c − 20c = 14c · c = 1 · a = (100 − 10) ÷ 5 = 18"
+
+N082i · And look at the table. Eighteen is exactly the middle year, where X is zero.
+
+
+> 1 G: circle Y = 18 at X = 0
+
 ## Summary Board Before the Case Study
 
 N083 · The four forces, the two models and the four ways to find a trend: that is the whole class.

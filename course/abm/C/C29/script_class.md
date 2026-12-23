@@ -58,6 +58,21 @@ N014 · One law in India handles all this, the Insolvency and Bankruptcy Code of
 
 > 1 C: "Insolvency and Bankruptcy Code, 2016 (IBC)"
 
+N014a · Why did we need a new law? Before it, there were many laws, and each had its own court. The Code put them together. It wants the work to finish in time, so that the business does not lose its value. It wants to help new business and easy credit, and to be fair to everybody. And it set up a Board to watch over it.
+
+
+> 1 S: six small cards "one law · in time · best value · entrepreneurship and credit · balance all interests · set up IBBI" [IBC long title]
+
+N014b · Now, one paper asked what was not a purpose of the Code. To promote entrepreneurship, or to increase the recovery of bank NPAs?
+
+
+> 1 C: "Not a purpose: promote entrepreneurship, or recover bank NPAs?" · H: 6 s
+
+N014c · To recover NPAs. It sounds right to a banker, but the law does not say it. Entrepreneurship is there in its opening words. Some old answer keys have it the wrong way.
+
+
+> 1 N: "Recovery of bank NPAs: not in the law's opening words ✗"
+
 N015 · It covers companies and Limited Liability Partnerships. It also covers partnership firms, individuals, and people like Vasantrao, who have given a personal guarantee for a company.
 
 > 1 C: "Companies, LLPs · partnership firms · individuals · personal guarantors"
@@ -123,6 +138,11 @@ N029 · Third, the man who goes to the factory and runs the case, the Insolvency
 N030 · He is a member of an agency that watches his work. And in the case, you will hear him called the Resolution Professional.
 
 > 1 C: "Insolvency Professional Agency (IPA) · in the case: Resolution Professional (RP)"
+
+N030a · There are three such agencies. Each one belongs to an institute: the Chartered Accountants, the Company Secretaries, and the Cost Accountants.
+
+
+> 1 C: "Three agencies: IIIP of ICAI · ICSI IIP · IPA of ICMAI" [IBBI register]
 
 N031 · What if Vasantrao does not accept the order of the NCLT? He goes one step up, to the National Company Law Appellate Tribunal, NCLAT.
 

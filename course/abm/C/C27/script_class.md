@@ -51,6 +51,26 @@ N009 · If somebody is not happy with the DRT's order, he appeals to the Appella
 
 > 1 C: "Appeal: Debts Recovery Appellate Tribunal (DRAT), within 30 days"
 
+N009a · And an appeal is not free. The borrower must first deposit half of the money that the DRT says he owes. The appellate tribunal can bring it down, but never below one fourth.
+
+
+> 1 C: "Deposit before appeal: 50 % of the debt · can be reduced, not below 25 %" [RDB Act s. 21]
+
+N009b · The law also gives them a clock. The DRT should finish a case in one hundred eighty days, and the DRAT an appeal in six months. Real cases often take longer, but the paper asks what the law says.
+
+
+> 1 C: "DRT: 180 days · DRAT: 6 months" [RDB Act ss. 19(24), 20(6)]
+
+N009c · The DRT has said that a company owes two crore rupees. The company wants to appeal. How much does it deposit, and what is the least it could be?
+
+
+> 1 C: "Debt ₹2 crore · deposit = ? · lowest = ?" · H: 7 s
+
+N009d · One crore. And if the tribunal agrees, down to fifty lakh.
+
+
+> 1 C: "50 % = ₹1 crore · 25 % = ₹50 lakh"
+
 N010 · For Sadanand, the amount is big enough for the DRT. And because his shop is mortgaged, the bank also has the SARFAESI Act. It can take the shop and sell it without going to court.
 
 > 1 C: "Sadanand: DRT possible · SARFAESI possible (mortgaged shop)"
@@ -118,6 +138,18 @@ N021f · When does it become good again? For a small firm like his, with loans b
 N021g · A bigger borrower must also repay at least ten per cent of the loan, and one year must have passed.
 > 1 C: "Others: at least 10 % of principal repaid, and not before 1 year"
 
+N021i · And if all the lenders together have one hundred crore rupees or more in it, a rating agency must also say that the loan is good again, triple B minus or better. From five hundred crore, two agencies.
+
+> 1 C: "₹100 crore and above: rating BBB− or better · ₹500 crore and above: two ratings" [Stressed Assets Directions para 60]
+
+N021j · Can everybody get a restructuring? No. Two people walk into the bank. One has made false bills and taken the money out. The other could pay, and does not. Which of them can ask for it?
+
+> 1 S: two chairs "fraud" and "wilful defaulter" · 2 C: "Restructuring for whom?" · H: 5 s
+
+N021k · Neither. Fraud and wilful default are shut out. There is one door: if the old owners go completely, and new owners come, the bank may look at the business again. And the case against the old owners goes on.
+
+> 1 C: "Fraud, wilful default: no restructuring · exception: complete change of owners" [paras 84–85]
+
 N021h · Small firms have their own scheme, of seventeenth March twenty sixteen. In it, a committee looks at each sick firm with loans up to twenty-five crore, and decides: correct it, restructure it, or recover the money.
 > 1 C: "MSME revival framework (17 March 2016): loans up to ₹25 crore · committee · rectification, restructuring, recovery"
 
@@ -126,6 +158,11 @@ N021h · Small firms have their own scheme, of seventeenth March twenty sixteen.
 N022 · The third file is Purandar Alloys. When many banks have lent to one company, each may pull in its own direction. So RBI has a calendar for them. It began with the famous rules of seventh June twenty nineteen, and today it is in the Directions of twenty twenty-five.
 
 > 1 C: "Resolution of Stressed Assets Directions, 2025 · from the framework of 7 June 2019"
+
+N022a · Old names still sit in the options: CDR, SDR, S4A, and the five by twenty-five scheme. Those were earlier schemes for big loans. The rules of June twenty nineteen work in their place, so do not choose them as today's rule.
+
+
+> 1 N: "CDR · SDR · S4A · 5/25 ✗ old schemes" · 2 C: "Today: Resolution of Stressed Assets"
 
 N023 · It starts on the day the company first defaults with any of these lenders. From that day they have thirty days to look at the account and choose a way. This is the Review Period.
 

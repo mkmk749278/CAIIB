@@ -108,6 +108,26 @@ N029 · The professional now gives a notice in the newspapers and calls everybod
 
 > 1 C: "Public announcement → claims checked → Committee of Creditors (CoC)"
 
+N029a · This has a clock. The notice must come within three days of his appointment. And the last date to send a claim is the fourteenth day, also counted from his appointment.
+
+
+> 1 S: line from "appointed" to "3 days: notice" to "14 days: last date for claims" [CIRP Regulations, reg. 6]
+
+N029b · How do we send our claim? A bank is a financial creditor, and it must send it electronically. The cotton supplier is an operational creditor. He may go himself, post it, or send it electronically.
+
+
+> 1 C: "Financial creditor: electronic only · Operational creditor: in person, by post, or electronic" [regs. 7, 8]
+
+N029c · The professional was appointed on the first of June. Our officer sends the bank's claim by courier on the tenth. What is wrong?
+
+
+> 1 C: "Appointed 1 June · bank's claim by courier, 10 June · what is wrong?" · H: 6 s
+
+N029d · Not the date, the way. A bank's claim must be electronic.
+
+
+> 1 C: "In time ✓ · by courier ✗"
+
 N032 · Who has a vote? The financial creditors, the lenders. A bigger loan has a bigger vote.
 
 > 1 C: "Vote: financial creditors, in proportion to their debt"
@@ -275,6 +295,16 @@ N081 · Under the plan: twenty-six minus two is twenty-four, and one fourth is s
 N082 · The lower one is four. So Venna Bank must get at least four crore rupees.
 
 > 1 C: "Minimum = ₹4 crore"
+
+N082a · Papers also ask for the recovery rate. It is one small division: the money that came, divided by the claims that were admitted. In another case the claims are eight hundred crore rupees, and two hundred eighty came back. What is the rate?
+
+
+> 1 C: "Recovery ÷ admitted claims × 100 = ?" · H: 7 s
+
+N082b · Thirty-five per cent.
+
+
+> 1 B: "280 ÷ 800 × 100 = 35 %"
 
 N078 · For a supplier it is the opposite. He gets at least the higher of his two amounts. So remember: a lender who said no, the lower. A supplier, the higher.
 

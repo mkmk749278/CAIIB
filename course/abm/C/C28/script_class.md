@@ -36,6 +36,16 @@ N008 · The best known buyer is an Asset Reconstruction Company, an ARC. RBI giv
 
 > 1 C: "Asset Reconstruction Company (ARC): registered with RBI, buys and recovers bad loans"
 
+N008a · RBI also wants it to be strong. Its own funds must be at least three hundred crore rupees, and its capital at least fifteen per cent of its risk weighted assets.
+
+
+> 1 C: "ARC: net owned fund ₹300 crore · capital adequacy 15 %" [ARC Directions paras 14, 93]
+
+N008b · If it wants to buy a whole company in an insolvency case, as a resolution applicant, it needs one thousand crore.
+
+
+> 1 C: "As resolution applicant under IBC: net owned fund ₹1,000 crore" [para 18]
+
 N009 · Another bank can also buy, or a finance company, or an institution such as NABARD. But the old owner cannot come back through another door. Those whom the insolvency law bars, under section twenty-nine A, cannot buy.
 
 > 1 C: "Also: banks, small finance banks, AIFIs, NBFCs, HFCs · NOT: persons barred by Section 29A of the insolvency code"
@@ -89,6 +99,11 @@ N021 · What is a Security Receipt? The ARC puts the loan in a trust, and gives 
 N022 · The paper says: when I recover money from this factory, I will pay you. If nothing is recovered, nothing is paid.
 
 > 1 C: "Pays only when, and if, the ARC recovers"
+
+N022a · And the ARC must put its own money into these papers too, so that it also loses if it does a bad job. It takes fifteen per cent of what the sellers hold, or two and a half per cent of all the receipts, whichever is higher.
+
+
+> 1 C: "ARC's own share: 15 % of sellers' holding or 2.5 % of all SRs, whichever is higher" [para 81]
 
 N023 · So the bank must not value it too high. In our books it is the lower of two figures: what the ARC says it is worth today, or the book value of the loan on the day we sold it.
 

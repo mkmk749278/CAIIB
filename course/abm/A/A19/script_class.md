@@ -371,6 +371,21 @@ N089 · So Alka tells Kalpana that the forecast of thirty-one point two zero cro
 
 > 89 N: "Typical miss ≈ ±₹1.21 crore around the line"
 
+N089a · Kalpana wants more than "usually". She wants a band that is right nineteen times out of twenty. With many branches in the data, we take one point nine six standard errors on each side.
+
+
+> 1 S: the regression line with a shaded band on both sides "forecast ± 1.96 × standard error · 95 %"
+
+N089b · So if a forecast is fifty crore, and the standard error is three crore, what is the band for ninety-five per cent?
+
+
+> 1 C: "50 ± 1.96 × 3 = ? to ?" · H: 8 s
+
+N089c · Five point eight eight on each side. From forty-four point one two to fifty-five point eight eight crore.
+
+
+> 1 B: calculator "1.96 × 3 = 5.88 · 50 − 5.88 = 44.12 · 50 + 5.88 = 55.88"
+
 N090 · Try one yourself: a branch analyst fits a simple linear regression across six branches and gets a sum of squared errors equal to sixteen — what is the standard error of estimate?
 
 > 90 C: "n = 6 · SSE = 16 → Find Standard Error of Estimate" · H: 10 s
@@ -394,6 +409,26 @@ N094 · Alka shuts that idea down right away: Lucknow's line was built only on s
 N095 · Plugging in fifty lakh is dangerous extrapolation far outside the observed data, because once spend climbs that high, the local market saturates and the straight-line pattern bends or breaks down completely.
 
 > 95 N: "Extrapolation far outside observed X is a risky guess, not a forecast"
+
+N095a · One more thing. Sometimes the paper does not give you the gaps from the mean. It gives only plain totals. Then the slope has its own formula: n times the sum of XY, minus sum of X times sum of Y. All that, divided by n times the sum of X squared, minus sum of X, squared.
+
+
+> 1 C: "b = (n × ΣXY − ΣX × ΣY) ÷ (n × ΣX² − (ΣX)²)"
+
+N095b · Try it. Five branches. Sum of X is fifteen, sum of Y is forty, sum of XY is one hundred forty, and sum of X squared is fifty-five. What is the slope?
+
+
+> 1 C: "n 5 · ΣX 15 · ΣY 40 · ΣXY 140 · ΣX² 55 · b = ?" · H: 14 s
+
+N095c · On top, seven hundred minus six hundred is one hundred. Below, two hundred seventy-five minus two hundred twenty-five is fifty. The slope is two.
+
+
+> 1 B: calculator "5 × 140 − 15 × 40 = 100 · 5 × 55 − 15 × 15 = 50 · 100 ÷ 50 = 2"
+
+N095d · And the intercept, as always: mean of Y minus slope times mean of X. Eight minus two times three is two.
+
+
+> 1 B: "a = 8 − 2 × 3 = 2 · line: Y = 2 + 2X"
 
 ## Case Study: Indravati Bank, Jagdalpur
 
