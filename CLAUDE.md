@@ -141,11 +141,11 @@ Never a new loose doc.
   in `video/stage/ORDER.txt` with Gemini (brief + email); if that lesson's stage audio is missing it says so on #244
   and Claude builds it (`tools/stage/stage_audio.py` + the OfficerOS closing clip). Claude sends the owner the master
   link; the owner uploads to YouTube.
-- **New look for AR and Module B on (owner, 2026-12-23: "make Module B videos in the refined A05 style even with AR"):** the room look:
-  Gemini directs freely inside five fixed rules (facts, readable, with the voice, no answer early, our own work), skill v3
-  section "Which look?", `"look": "room"` in `stage.json`, shared parts `video/stage/_shared/room/`. Four fixes in every class:
-  bright varied places with people, no half-empty screen, a calculator that shows one number at a time, no small labels.
-  Module A videos stay as they are. AR, BR, CR, DR are now in `ORDER.txt`. PLAYBOOK §7b point 13.
+- **Look for AR and Module B on: the clean look of the FIRST A05 cut (owner, 2026-12-23 evening: "This is not a movie… animated characters also
+  not good, keep simple things on screen, they have to understand concept… first cut is better").** Plain dark background, one idea at a time, large
+  cards, balance, arrows and sums that build with the voice. No people, rooms, decoration or caption strip. Skill v3 section "Which look?"; reference
+  `TA05_r1` in Drive `_gemini/stage_kit/reference/`; `"look": "room"` in `stage.json` is only the check mode's name. Any review of a cut asks first: does
+  each picture make the concept clear? Do not add richness round by round. Module A videos stay as they are. AR, BR, CR, DR are in `ORDER.txt`. PLAYBOOK §7b point 13.
 - **ABM (CAIIB Paper 1, our second subject): all 93 class scripts LOCKED (2026-12-23)**: A 24, B 20, C 33, D 16, in `course/abm/<module>/<ID>/`; plans, facts, bank of 3,918 recalled questions
   in `research/abm/` (`plans/*_status.md` win over the plans). Listening 8+ on every class. Private voice page (all 93): https://claude.ai/artifact/5LKfeuCjvswX8LRTmYaDPz. Next: owner records into Drive
   `ABM/<ID>/voice/part_N.mp3`, then enhance → stage video (give ABM its own id prefix, e.g. `ABM_A01`, before the first build). Scripts stay in this repo (owner, 2026-12-23: "keep them no problem"); paid test questions still never.

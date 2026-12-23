@@ -98,7 +98,7 @@
   }
 
   /**
-   * Shared rich SVG <defs> used across all OfficerOS Room places, people, and props.
+   * Shared rich SVG <defs> used across all OfficerOS Room props.
    * Include once at the start of every rendered SVG frame.
    */
   function defsSvg() {
