@@ -1,6 +1,6 @@
 # CR · "Module C in one sitting" · CLASS EDITION (revision, with cue sheet)
 
-- Status: **c1 (23 Dec 2026)** · written by Claude on Gemini r1's fact list (part 2; its script file never reached Drive); every figure taken from the locked Module C classes · blind listening r1 asked
+- Status: **c1.1 (23 Dec 2026)** · written by Claude on Gemini r1's fact list (part 2; its script file never reached Drive); every figure taken from the locked Module C classes · blind listening r1: 7 / 8 / 7.5 / 8, fixed; r2 asked
 - Syllabus: Module C, all of it (revision; no new facts).
 - Rule / Edition note (opening card): "CAIIB Bank Financial Management · Module C revision · May / June 2027".
 - Story: South Bank treasury, Meera's last day; Nisha takes over; Farhan and Mr. Thomas from the module (illustrative).
@@ -24,11 +24,11 @@ N003 · I have one day, says Meera, and there are ten things. When the market cl
 
 ## Branch One · The Floor
 
-N004 · Nine o'clock. A dealer, says Meera, makes a deal, and then takes the hands off it. Somebody else confirms it, and somebody else pays. Which office is that?
+N004 · Nine o'clock. A dealer, says Meera, makes a deal, and then takes her hands off it. Somebody else confirms it, and somebody else pays. Which office is that?
 
 > 1 M: branch 1 "The floor" · 1 B: "Who confirms and pays?" · H: 5 s
 
-N005 · The Back Office. We in front trade. And between us sits Farhan, in the Mid-Office. He watches our limits, and he looks every day at what our deals are worth.
+N005 · The Back Office. We trade, in the Front Office. And between us sits Farhan, in the Mid-Office. He watches our limits, and he looks every day at what our deals are worth.
 
 > 1 N: "Front: deals · Mid: limits, daily valuation · Back: confirmation, settlement"
 
@@ -66,11 +66,11 @@ N013 · Nisha has an old book in her bag. It says, a bank may borrow at most one
 
 > 1 N: "Old: 100 % / 125 % · Today: Board-approved limits"
 
-N014 · The call rate moves between two walls. The repo rate is in the middle, six per cent. What are the names of the two walls, and how high are they?
+N014 · The call rate moves inside a corridor. The repo rate is in the middle, six per cent. Below is a floor, and above is a ceiling. What are the two called, and what are their rates?
 
-> 1 B: "Repo 6.00 % · floor ? · ceiling ?" · H: 9 s
+> 1 B: "Repo 6.00 % · floor ? · ceiling ?" · H: 12 s
 
-N015 · Below is the SDF, five seventy-five. There RBI takes our money, and gives no security for it. Above is the MSF, six twenty-five. There we may go even with a part of our SLR bonds, up to two per cent of our deposits base, the NDTL.
+N015 · The floor is the Standing Deposit Facility, the SDF, at five point seven five per cent. There RBI takes our money, and gives no security for it. The ceiling is the Marginal Standing Facility, the MSF, at six point two five per cent. There we may go even with a part of our SLR bonds, up to two per cent of our deposits base, the NDTL.
 
 > 1 N: "SDF 5.75 %, no collateral · MSF 6.25 %, SLR dip up to 2 % of NDTL"
 
@@ -84,7 +84,7 @@ N017 · His own. This is a Multiple Price auction. For all bonds and bills of th
 
 > 1 N: "Multiple Price: Government of India borrowing since 1 April 2024"
 
-N018 · A bill brings no interest. We buy it cheaper, and get the full hundred later. So here is one. Ninety-one days, price ninety-eight rupees fifty. What does it bring in a year, in per cent?
+N018 · A bill brings no interest. We buy it cheaper, and get the full hundred later. So here is one. Ninety-one days, price ninety-eight rupees fifty. What is the yield for a year, in per cent?
 
 > 1 B: "Sum 1 · 91-day T-Bill at ₹98.50 · yield?" · H: 35 s
 
@@ -110,7 +110,7 @@ N023 · Eleven o'clock. Farhan comes over. Are we safe with RBI today? He means 
 
 > 1 M: branch 4 "CRR and SLR" · 1 B: "CRR ? · on every day at least ?" · H: 7 s
 
-N024 · Three per cent of the NDTL, as an average over the fortnight. And on each day at least ninety per cent of that. For a few weeks in autumn it was ninety-nine, but since the first of December it is ninety again.
+N024 · Three per cent of the NDTL, as an average over the fortnight. And on each day at least ninety per cent of that. From the middle of October to the end of November it was ninety-nine, but since the first of December it is ninety again.
 
 > 1 N: "CRR 3 % · daily minimum 90 % from 1 Dec 2026 (99 % from 16 Oct)"
 
@@ -118,15 +118,15 @@ N025 · A sum. The NDTL is seventy thousand crore. This morning only one thousan
 
 > 1 B: "Sum 2 · NDTL ₹70,000 crore · with RBI ₹1,817 crore · short by?" · H: 28 s
 
-N026 · Three per cent is two thousand one hundred. Ninety per cent of that, eighteen ninety. So seventy-three crore are missing.
+N026 · Three per cent is two thousand one hundred. Ninety per cent of that, eighteen ninety. So the shortfall is seventy-three crore.
 
 > 1 B: "2,100 × 90 % = 1,890 · 1,890 − 1,817 = ₹73 crore"
 
-N027 · RBI now takes a penalty. It is the Bank Rate plus three per cent, that is nine point two five. What does this one day cost us?
+N027 · RBI now takes a penalty. It is the Bank Rate plus three per cent, that is nine point two five. What does this one day cost us? Count a year as three hundred and sixty-five days.
 
-> 1 B: "₹73 crore × 9.25 % ÷ 365" · H: 25 s
+> 1 B: "₹73 crore × 9.25 % ÷ 365" · H: 30 s
 
-N028 · One lakh eighty-five thousand rupees. And if it happens again tomorrow, it is plus five per cent. Never use the repo rate here, take the Bank Rate.
+N028 · Seventy-three crore, times nine point two five per cent, divided by three hundred and sixty-five. That is one lakh eighty-five thousand rupees. And if it happens again tomorrow, it is plus five per cent. Never use the repo rate here, take the Bank Rate.
 
 > 1 B: "= ₹1,85,000 · next day: Bank Rate + 5 % = 11.25 %"
 
@@ -152,7 +152,7 @@ N033 · Delivery versus Payment.
 
 > 1 N: "DvP through CCIL · T + 1"
 
-N034 · And how do you send money? Think of a taxi and a bus. The taxi goes at once, for one person, but it costs at least two lakh to get in. The bus leaves every half hour and takes everybody together. Which one is RTGS?
+N034 · That was the bond. And if we only want to send rupees to another bank? Think of a taxi and a bus. The taxi goes at once, for one person, but it costs at least two lakh to get in. The bus leaves every half hour and takes everybody together. Which one is RTGS?
 
 > 1 B: "Taxi or bus: RTGS? NEFT?" · H: 6 s
 
@@ -160,7 +160,7 @@ N035 · RTGS is the taxi, NEFT is the bus. Both run day and night.
 
 > 1 N: "RTGS: one by one, from ₹2 lakh · NEFT: 48 half-hourly batches, no minimum · both 24 × 7"
 
-N036 · And SWIFT? It is only the letter. It carries the message, and never the money.
+N036 · And SWIFT, for our partners abroad? It is only the letter. It carries the message, and never the money.
 
 > 1 N: "SWIFT, SFMS: messages only"
 
@@ -198,7 +198,7 @@ N043 · Two o'clock. Meera's voice is quiet now. This one can hurt you, she says
 
 N044 · First, the modified duration. Be careful, it pays twice a year.
 
-> 1 B: "4.68 ÷ (1 + ?) = ?" · H: 18 s
+> 1 B: "4.68 ÷ (1 + ?) = ?" · H: 22 s
 
 N045 · So we take only half of the yield, four per cent. Four point six eight divided by one point zero four is four and a half.
 
@@ -208,7 +208,7 @@ N046 · Now one basis point, a hundredth of one per cent. How many rupees does i
 
 > 1 B: "₹2 crore × 4.50 × 0.0001 = ?" · H: 18 s
 
-N047 · Nine thousand. This is the BPV. And if rates jump by twenty points, one lakh eighty thousand are gone.
+N047 · Two crore, times four and a half, times zero point zero zero zero one. Nine thousand rupees. This is the basis point value, the BPV. And if rates jump by twenty points, one lakh eighty thousand are gone.
 
 > 1 B: "BPV ₹9,000 · 20 basis points → ₹1,80,000"
 
@@ -242,7 +242,7 @@ N054 · Almost never. The Board must agree, and RBI must agree before you do it.
 
 > 1 N: "Reclassification: Board + prior RBI approval · HTM sales: 5 % of opening value a year"
 
-N055 · And here is your own limit. Farhan stops you when you have lost two crore. One basis point costs you five lakh. After how many points does his phone ring?
+N055 · So much for one bond. Now all your bonds together. On them one basis point costs five lakh, and Farhan stops you when you have lost two crore. After how many points does his phone ring?
 
 > 1 B: "Stop-loss ₹2 crore · BPV ₹5 lakh · how many basis points?" · H: 14 s
 
@@ -268,19 +268,19 @@ N060 · We pay fixed, and get the floating rate. If rates rise, the swap brings 
 
 > 1 N: "Pay fixed, receive floating"
 
-N061 · The last sum of the day, and the longest. We fear that money will be dear in three months, so we have bought a forward rate agreement. Twenty-five crore, for ninety-one days, at six point three. Now the day has come, and the market says seven point three. Who pays whom?
+N061 · The last sum of the day, and the longest. We feared that rates would rise, so we have bought a forward rate agreement. Twenty-five crore, for ninety-one days, at six point three. Now the day has come, and the market says seven point three. Who pays whom?
 
 > 1 B: "Sum 4 · FRA ₹25 crore · 91 days · fixed 6.30 % · reference 7.30 % · who pays?" · H: 7 s
 
 N062 · The seller pays us, because the rate is higher than the one that we have agreed. First the plain difference. One per cent of twenty-five crore, for ninety-one days.
 
-> 1 B: "25,00,00,000 × 1 % × 91 ÷ 365" · H: 20 s
+> 1 B: "25,00,00,000 × 1 % × 91 ÷ 365" · H: 25 s
 
-N063 · About six lakh twenty-three thousand rupees. But we get it today, and not in three months. So we must make it a little smaller. By which rate?
+N063 · Twenty-five lakh, times ninety-one, divided by three hundred and sixty-five. About six lakh twenty-three thousand rupees. But we get it today, and not in three months, so we must discount it. By which rate?
 
 > 1 B: "= ₹6,23,288 · paid at the start, so discounted by ?" · H: 6 s
 
-N064 · By the market rate, seven point three. For ninety-one days that is one point zero one eight two. We divide, and get about six lakh twelve thousand.
+N064 · By the market rate, seven point three per cent. For ninety-one days of the year that makes one point eight two per cent. So we divide by one point zero one eight two, and get about six lakh twelve thousand.
 
 > 1 B: "÷ (1 + 7.30 % × 91 ÷ 365) = ÷ 1.0182 → ₹6,12,147"
 
@@ -294,15 +294,15 @@ N066 · Only the premium, the price of the option.
 
 > 1 N: "Buyer: right, loses at most the premium · Seller: obligation, earns at most the premium"
 
-N067 · An option to buy dollars at eighty-six, and the dollar stands at eighty-eight. The option costs three rupees. How much of that is real value, and how much is only time?
+N067 · An option to buy dollars at eighty-six, and the dollar stands at eighty-eight. The option costs three rupees. How much of that is intrinsic value, and how much is time value?
 
 > 1 B: "Call 86 · spot 88 · premium 3 · intrinsic? · time?" · H: 12 s
 
-N068 · Two rupees are real, and one is time.
+N068 · If you use it now, you gain two rupees. That is the intrinsic value. The third rupee is time value.
 
 > 1 B: "Intrinsic 2 · time value 1"
 
-N069 · Then Mister Thomas is on the phone. In November he cancelled his forward, and now the rate is nice again, and he would like the same one back. What does Nisha say?
+N069 · And now the rules. Mister Thomas is on the phone. In November he cancelled his forward, and now the rate is nice again, and he would like the same one back. What does Nisha say?
 
 > 1 B: "Cancelled forward: book it again?" · H: 5 s
 
@@ -330,7 +330,7 @@ N074 · The market closes in half an hour. Farhan brings tea, and a list. Before
 
 N075 · One. For how many days does Notice Money run?
 
-> 1 N: "Q1 · Notice Money" · H: 4 s
+> 1 N: "Q1 · Notice Money" · H: 5 s
 
 N076 · Two to fourteen.
 
@@ -338,7 +338,7 @@ N076 · Two to fourteen.
 
 N077 · Two. May a bank lend money against a certificate of deposit?
 
-> 1 N: "Q2 · Loan against a CD?" · H: 4 s
+> 1 N: "Q2 · Loan against a CD?" · H: 5 s
 
 N078 · No, only if RBI has allowed it.
 
@@ -360,9 +360,9 @@ N082 · The IDRBT, in Hyderabad.
 
 > 1 G: "IDRBT (operated by IFTAS)"
 
-N083 · Five. Does the money amount of an interest rate swap ever change hands?
+N083 · Five. Does the notional principal of an interest rate swap ever change hands?
 
-> 1 N: "Q5 · Notional of an IRS: exchanged?" · H: 4 s
+> 1 N: "Q5 · Notional of an IRS: exchanged?" · H: 5 s
 
 N084 · Never. Only the difference in interest does.
 
@@ -410,7 +410,7 @@ N094 · No. A referee does not play.
 
 ## Close
 
-N095 · Five o'clock. The screens stop. Now you, before Nisha. Ten branches, from the floor in the morning to the phone call of Mister Thomas. Say them.
+N095 · Five o'clock. The screens stop. Now you, before Nisha. Ten branches, from the floor in the morning to Mister Thomas and his phone call. Say them.
 
 > 1 M: ten empty branches · H: 30 s
 
