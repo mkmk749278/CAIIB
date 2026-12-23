@@ -196,6 +196,14 @@ N071 · When the manager is part of it.
 
 > 1 C: "Except when the Branch Manager is involved"
 
+N071a · And sometimes the letter goes the other way. RBI writes to the Head Office: this went wrong, show cause why we should not punish you. Who writes the answer?
+
+> 1 C: "Show-cause notice from RBI: who answers?" · H: 4 s
+
+N071b · Not one person. The department where it happened answers point by point, and its head signs. Then Legal and Compliance read it. Only then does it go to RBI, before the last date.
+
+> 1 C: "Department's point-by-point reply, signed by its head → Legal + Compliance check → RBI, in time"
+
 ## RBI is waiting for the numbers
 
 N073 · The last stop is not a branch. In Siliguri a young officer sits in front of a screen and sends the bank's numbers to RBI. Such reports are called supervisory returns.

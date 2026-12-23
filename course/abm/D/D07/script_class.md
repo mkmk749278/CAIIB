@@ -111,6 +111,14 @@ N027d · And liquidity risk is the simplest. The bank is healthy, but today it h
 
 > 1 C: "Liquidity risk: cannot pay when the money is due"
 
+N027e · And one risk comes through the cable. RBI wants every bank to have a cyber security policy of its own, not hidden inside the IT policy. The Board approves it.
+
+> 1 C: "Cyber security policy: Board-approved, separate from the IT policy (RBI, 2 June 2016)"
+
+N027f · Somebody watches the network day and night, in the Security Operations Centre. And there is a plan for the bad day. It has four steps: find the attack, answer it, get back to work, and keep it from spreading.
+
+> 1 C: "SOC: 24 × 7 watch · Cyber Crisis Management Plan: detection · response · recovery · containment"
+
 ## The road and the brakes
 
 N033 · Back to Tenzin's file. Zubin asks him, do you drive in the hills? Then you know two questions that have nothing to do with each other. How dangerous is the road? And how good are my brakes?

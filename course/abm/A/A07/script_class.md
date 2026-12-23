@@ -278,6 +278,10 @@ N056 · Remember what CV measures: it measures variation, or wobble. So a lower 
 
 > 1 G: "Lower CV = more consistent → Kanpur (10%) is steadier than Lucknow (15%) ✓"
 
+N056a · Some papers do not say per cent. They say coefficient of standard deviation. It is the same division, without the hundred. For Lucknow it is zero point one five.
+
+> 1 B: "Coefficient of SD = SD ÷ mean = 0.15 · CV = 0.15 × 100 = 15 %"
+
 N057 · Note one quick domain boundary on CV: because Mean sits in the denominator, Coefficient of Variation requires a strictly positive mean. If the mean is zero, dividing by zero is undefined, and if values cross from negative to positive around a near-zero mean, CV explodes and becomes meaningless.
 
 > 1 N: "CV requires Mean > 0 (undefined when Mean = 0)"
@@ -289,6 +293,14 @@ N058 · Now watch the question turned round, as past papers have asked it: the e
 N059 · Let us work one together so you never fall into the dropped-hundred trap. Suppose a credit portfolio has a standard deviation of twelve lakh and a coefficient of variation of twenty-five per cent. Find the arithmetic mean.
 
 > 1 C: Teacher Sum T4 "SD = ₹12L · CV = 25% → Find Arithmetic Mean"
+
+N059a · Often the same question asks for one more number, the standard error. Its own class comes later, but the sum is short: standard deviation divided by the square root of the number of values. Variance one point zero six, forty values. What are the two answers?
+
+> 1 B: "SE = SD ÷ √n · variance 1.06 · n = 40 → SD = ? SE = ?" · H: 8 s
+
+N059b · The root of one point zero six is one point zero three. The root of forty is six point three two. Divide, and you have zero point one six. Many divide by forty itself. That is the slip.
+
+> 1 B: "SD = √1.06 = 1.03 · √40 = 6.32 · SE = 1.03 ÷ 6.32 = 0.16 · not ÷ 40"
 
 N060 · Press twelve divided by twenty-five equals zero point four eight. Now do NOT stop there — multiply by one hundred. Zero point four eight times one hundred equals forty-eight lakh. Quick check: twelve divided by forty-eight is zero point two five, times one hundred equals twenty-five per cent .
 

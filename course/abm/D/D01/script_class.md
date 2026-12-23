@@ -154,6 +154,10 @@ N036 · The senior management writes it. The Board reviews it at least once a ye
 
 > 1 C: "Senior management · at least once a year"
 
+N036a · And a branch in London, or in Dubai? It has two rulers, the country where it stands and RBI. Where their rules differ, it follows the stricter one. Its people test the rules every quarter, and send a certificate to the head office. One paper asked by when: five days after the month ends.
+
+> 1 C: "Branch abroad: host + home rules, the stricter wins · policy review yearly · testing quarterly · certificate within 5 days of month-end (recalled answer)"
+
 ## One paper from the regional office
 
 N040 · Back to the gold loan. There are really two papers in that envelope. One is the new product. The other is a letter to all branches that explains it, a circular.

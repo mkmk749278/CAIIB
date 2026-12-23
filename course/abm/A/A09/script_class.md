@@ -273,6 +273,14 @@ N062 · Press eighteen, divided by, eighty, equals zero point two two five, or t
 
 > 1 B: "P(Overdue | Self-Employed) = 18 ÷ 80 = 0.225 (22.5%)"
 
+N062a · As a formula it is short. Both together, divided by the condition. Eighteen by two hundred, divided by eighty by two hundred.
+
+> 1 B: "P(B|A) = P(A and B) ÷ P(A) = 0.09 ÷ 0.40 = 0.225"
+
+N062b · Turn it round, and you have the multiplication rule for two events that depend on each other: the chance of A, times the chance of B when A has already happened. Zero point four times zero point two two five is zero point zero nine.
+
+> 1 B: "P(A and B) = P(A) × P(B|A) = 0.40 × 0.225 = 0.09"
+
 N063 · Now watch the reverse question, and do not flip the given! The table is still on the board. Out of the thirty overdue loans in total, twelve are salaried and eighteen are self-employed. Given that a loan is already overdue, what is the probability it belongs to a salaried borrower?
 
 > 1 C: "Board table: 30 Overdue total (12 Salaried, 18 Self-Employed) · Find P(Salaried | Overdue)" · H: 10 s

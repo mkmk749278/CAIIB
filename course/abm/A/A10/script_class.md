@@ -278,6 +278,10 @@ N053 · Finally, press the square-root key on one point four eight seven five: y
 
 > 1 B: "SD(X) = √1.4875 ≈ 1.22 outages"
 
+N053x · And if the paper gives you forty days and asks for the standard error too? Divide by the root of forty. One point two one nine six by six point three two four six is zero point one nine two eight.
+
+> 1 B: "n = 40: SE = 1.2196 ÷ √40 = 1.2196 ÷ 6.3246 = 0.1928 · (÷ 40 ✗)"
+
 N053a · Before we convert Lucknow's ATM outages into rupees, one small two-row table that past papers ask: a single trial with only two results, yes or no. Say a customer renews a deposit with probability zero point eight zero, and does not with probability zero point two zero. Write one for yes and zero for no.
 
 > 1 B: "Yes = 1 · p = 0.80 | No = 0 · q = 0.20"

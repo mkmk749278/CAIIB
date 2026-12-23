@@ -81,6 +81,10 @@ N017b · And if one day RBI does send a company up there? Then it must hold more
 
 > 1 C: "Top Layer: higher capital charge, told to the company when it is placed there"
 
+N017c · Does the Top Layer also need a bigger Net Owned Fund? There is no separate number for it. That money depends on what the company does, not on its floor. You will see the numbers in a minute.
+
+> 1 C: "NOF goes by the kind of NBFC, not by the layer · Top Layer: extra capital, no separate NOF"
+
 N014 · Some companies always live on the same floor, however big they are. The lending platforms where people lend to people, P-two-P, and the account aggregators, who only carry your bank data to a lender when you say yes, always stay in the Base Layer.
 
 > 1 C: "Always Base: P2P · Account Aggregator · NOFHC · Type I NBFC"
@@ -164,6 +168,10 @@ N038 · The test is passed, but the company still gets no licence. It also needs
 N039 · Two crore for the platforms and the aggregators. Ten crore for the normal companies, that is loans, microfinance and factoring, which means buying the unpaid bills of a business. Three hundred crore for infrastructure finance.
 
 > 1 C: "₹2 crore: P2P, AA, Type I · ₹10 crore: ICC, MFI, Factor · ₹300 crore: IFC, IDF"
+
+N039x · The normal loan company has a name in the papers, Investment and Credit Company, ICC. So for ICC, MFI and factor it is ten.
+
+> 1 C: "NBFC-ICC · NBFC-MFI · NBFC-Factor: ₹10 crore · P2P, Account Aggregator: ₹2 crore"
 
 N040 · Many old companies started with much less than ten crore. They have time until the thirty-first of March, twenty twenty-seven. After that they lose their registration.
 

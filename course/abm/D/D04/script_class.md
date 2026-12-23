@@ -241,9 +241,17 @@ N068c · Not on it. For that you need no letter two days before.
 
 > 1 C: "Registered office: NOT on the list"
 
+N068d · Older papers say five days for the results, and eleven for some other things. Since twenty twenty-four it is two working days for all of them.
+
+> 1 C: "Old: 5 days / 11 days ✗ → 2 working days ✓ (Reg. 29)"
+
 N069 · After the meeting, the results must be out in thirty minutes. If the market has already closed for the day, there are three hours.
 
 > 1 C: "Regulation 30: results within 30 minutes · 3 hours if the meeting ends after trading hours"
+
+N069a · Where is the list of such news? In Schedule Three of the same SEBI rules. Paragraph A is always important: a merger, a fraud, a new managing director. Paragraph B is important only if it is big enough.
+
+> 1 C: "LODR Reg. 30 → Schedule III, Part A · Para A: always material · Para B: only above the materiality line"
 
 N070 · And within forty-eight hours comes the advertisement in the newspaper, with a QR code that opens the full results.
 

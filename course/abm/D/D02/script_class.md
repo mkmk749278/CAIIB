@@ -52,6 +52,10 @@ N012 · But the committee only recommends. The Board decides.
 
 > 1 C: "Committee recommends · BOARD decides"
 
+N012a · Do not mix him up with the CEO. For the CEO the Board's yes is not enough. RBI must approve him before he starts, by section thirty-five B of the Banking Regulation Act. For the compliance officer, the bank only tells RBI's Department of Supervision.
+
+> 1 C: "MD & CEO: prior approval of RBI, s. 35B BR Act · CCO: Board decides, RBI (Department of Supervision) is informed"
+
 N013 · There must be no vigilance case waiting against him, and nothing adverse from RBI.
 
 > 1 C: "No pending vigilance case or adverse RBI observation"

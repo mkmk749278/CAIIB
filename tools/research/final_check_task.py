@@ -129,11 +129,13 @@ def rows_of(j, sub, A):
     rows = {n: (v.strip(' *'), a, q) for n, v, a, q in re.findall(r'(?m)^\|\s*\**(\d+)\**\s*\|([^|]*)\|(.*)\|([^|]*)\|\s*$', t)}
     for n, q in Q.items():
         v, a, w = rows.get(n, ('', '', ''))
-        parts = [norm(x) for x in re.findall(r'["“]([^"”]+)["”]', w) or [w]]
+        parts = [norm(x) for x in re.findall(r'["“]([^"”]+)["”]', w) or re.findall(r'["“]([^"”]+)["”]', a + '|' + w) or [w]]  # a P(B|A) splits the table row
         bits = [x for x in parts if len(x.split()) > 3]
         fine = v == 'YES' or v == 'CHANGED' and re.search(r'(?i)warn|trap|old|earlier|previous', a) and not re.search(r'(?i)(not|no|without)( explicitly)? (warn|mention)', a)
         ok = fine and bits and all(b in A or all(norm(z) in A for z in re.split(r'\.\.\.|…', b)) for b in bits)
         yield n, q, ok, v, a + ' ' + w
+
+MOVES = json.load(open('tools/research/final_moves.json'))
 
 def left(N, jobs):
     by = collections.defaultdict(list)
@@ -144,9 +146,11 @@ def left(N, jobs):
             for n, q, ok, v, note in rows_of(j, sub, A):
                 c[v + ('' if ok else ', not proven')] += 1
                 if ok: continue
+                mv = MOVES.get(f'{j}:{n}', '')  # read by hand: the class that teaches it, MULTI (a list of topics) or UNCLEAR (the recall is garbled)
+                if mv[:5] in ('MULTI', 'UNCLE'): c['by hand: ' + mv.split()[0]] += 1; continue
                 m = re.match(r'\[(\w+)\] (.*?)(?: \| numbers: (.*?))? \| recalled answer: (.*?) \| exams: (.*)$', q)
                 named = [x for x in re.findall(r'\b([ABCD]\d\d[a-d]?|[ABCD]R|00)\b', note) if x in L] if v == 'ELSEWHERE' else []
-                k = named[0] if named else m[1]
+                k = mv or (named[0] if named else m[1])
                 Q[k].append(dict(question=m[2], numbers_given=m[3] or '', claimed_answer=m[4], cycles=m[5]))
         ids = [i for i in L if Q[i]]; print(sub, dict(c), 'left', sum(map(len, Q.values())), 'in', len(ids), 'classes')
         G, w, k = [[]], 0, 0

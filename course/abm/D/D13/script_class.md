@@ -64,6 +64,10 @@ N010 · No. The law says, whether or not anybody has won or lost. The lie is eno
 
 > 1 C: "Whether or not there is any wrongful gain or wrongful loss"
 
+N010a · And is this law only for government companies? No, for every company, private too. Only the vigilance people of the CVC look at the public sector alone.
+
+> 1 C: "s. 447: private and public companies · CVC: public sector only"
+
 ## The price of the lie
 
 N011 · And what does it cost him? For this the law first asks, is it a big fraud or a small one? The line is ten lakh rupees, or one per cent of the company's turnover. Whichever is lower.

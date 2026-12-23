@@ -131,9 +131,29 @@ N043 · Now another kind. A customer calls, somebody has paid with my card. That
 
 > 1 C: "Payment fraud: DAKSH, within 7 calendar days · any amount · attempted ones too"
 
+N043c · DAKSH is quite young. It took this job on the first of January twenty twenty-three. Before that it was a portal called EDSP.
+
+> 1 C: "Payment frauds: EDSP → DAKSH from 1 Jan 2023"
+
 N043a · Such cases also have a list of their own, the Central Payments Fraud Information Registry, CPFIR. The card fraud goes there. The rice mill goes into the other one.
 
 > 1 C: "CPFIR: payment frauds · CFR: frauds reported in the FMR"
+
+N043d · One card case can end up in both. If it turns out that the bank itself was cheated, it goes into the FMR too.
+
+> 1 C: "Payment fraud later found to be a fraud on the bank → also FMR → Central Fraud Registry"
+
+N043e · Now a trick. Somebody brings false papers for a loan of one and a half crore. The bank notices it in time, and no money goes out. Must RBI be told?
+
+> 1 C: "Attempted loan fraud, ₹1.5 crore, stopped in time. Report to RBI?" · H: 5 s
+
+N043f · No. Since fifteenth November twenty twelve, such a failed attempt is not reported to RBI. From one crore rupees it goes to the Audit Committee of the bank's own Board. There they read how he tried, and what stopped him. Some old answers say yes. They are wrong.
+
+> 1 C: "Attempted fraud ≥ ₹1 crore: Audit Committee of the Board, not RBI (circular of 15 Nov 2012) · attempted PAYMENT fraud: DAKSH, any amount"
+
+N043g · And the frauds that did happen? The seniors bring a regular review of them to the Board or its Audit Committee. Why all this trouble? Because people trust us with their money, and that trust needs the highest ethical standards.
+
+> 1 C: "Periodic fraud review → Board / ACB · purpose: public trust, highest ethical standards"
 
 N043b · And if somebody comes with a real gun, and not with a computer? A robbery or a theft goes to RBI within seven days too, even if they ran away with nothing. And after every quarter there is a list of all of them, within fifteen days.
 
