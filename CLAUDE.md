@@ -468,6 +468,8 @@ a large bank; few questions repeat. So content is built in layers, each checked 
 
 11. **No script locks before its past-question check (owner, 2026-12-23: "how you accepted without checking?").** Right facts and a good listening score are not enough: `tools/research/abm_depth_task.py <module>` sends every
     recalled question, syllabus point, today's question forms, learning steps and a mind map to Gemini against the spoken words; Claude verifies and fills every gap; each class has a mind map. ABM A–D: check running, results in `research/abm/plans/*_gaps_*.md`; ABM is not final and not to be recorded until those lists are closed.
+    **Pass mark (owner, 2026-12-23: "we should not miss a single question asked in previous questions… able to answer every question after watching our classes"): zero misses, both subjects.** After the fixes every bank
+    question is checked again against the final spoken words; each must be COVERED with a quote (a changed rule: today's rule plus the old figure as a trap; a bare topic name: taught well enough for a case). Report the count honestly. A public BFM video cannot be changed: its gap goes into a later class, the revision class or an extra class.
 
 ## Teaching method (owner, 2026-11-21: "injecting the concept into the brain is important… students should satisfy")
 Every script follows `research/pedagogy/teaching_method.md` (deep research on learning science, video evidence and master

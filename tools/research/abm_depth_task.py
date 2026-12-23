@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Depth check of locked ABM classes: every past question, syllabus point, today's question forms, learning and mind map, against the spoken words.
+"""Depth check of locked classes: every past question, syllabus point, today's question forms, learning and mind map, against the spoken words.
 abm_depth_task.py A B C  -> research/abm/tasks/task_ABM_<M>CHECK<n>_r1.md (owner, 2026-12-23: facts right + pleasant to hear is not enough to lock)"""
 import csv, glob, json, os, re, sys
 ROWS, WORDS = 170, 21000
-bank = [r for r in csv.DictReader(open('research/abm/recalls/bank.csv'))]
-cov = list(csv.reader(open('research/abm/coverage.csv')))
+BFM = sys.argv[1] == 'bfm'          # abm_depth_task.py bfm A B C D  -> research/bfm/recalls/task_BFM_<M>CHECK<n>_r1.md
+SUB, NAME = ('bfm', 'Bank Financial Management') if BFM else ('abm', 'Advanced Bank Management')
+if BFM:
+    bank = [dict(r, syllabus_id='', cycles=r['cycle']) for r in csv.DictReader(open('research/bfm/recalls/bank_mapped.csv'))]
+else:
+    bank = list(csv.DictReader(open('research/abm/recalls/bank.csv')))
+cov = list(csv.reader(open(f'research/{SUB}/coverage.csv')))
 
 def spoken(p):
     v = open(p + '/voice_page_class.html').read()
@@ -13,8 +18,8 @@ def spoken(p):
 def title(p):
     return re.sub(r'^#\s*', '', open(p + '/script_class.md').readline().strip())
 
-for m in sys.argv[1:]:
-    L = [(os.path.basename(p), p, spoken(p)) for p in sorted(glob.glob(f'course/abm/{m}/*')) if os.path.exists(p + '/voice_page_class.html')]
+for m in sys.argv[1 + BFM:]:
+    L = [({'A1': 'A01', 'A9_incoterms': 'A07'}.get(os.path.basename(p), os.path.basename(p)), p, spoken(p)) for p in sorted(glob.glob(f'course/{SUB}/{m}/*')) if os.path.exists(p + '/voice_page_class.html')]
     groups, q, w = [[]], 0, 0
     for x in L:
         n, k = sum(r['lesson'] == x[0] for r in bank), len(x[2].split())
@@ -28,10 +33,10 @@ for m in sys.argv[1:]:
         T = '\n'.join(f"{n}. [{r['lesson']} {r['syllabus_id']}] {r['question']}" + (f" | numbers: {r['numbers_given']}" if r['numbers_given'] else '')
                       + f" | answer as recalled: {r['claimed_answer']} | exams: {r['cycles'] or 'not known'}" for n, r in enumerate(Q, 1))
         S = '\n'.join(f'- {r[0]} {r[1]} (class {r[2]})' for r in cov if len(r) > 2 and r[2] in ids)
-        out = f'research/abm/tasks/task_ABM_{m}CHECK{g}_r1.md'
-        open(out, 'w').write(f'''# Full check: CAIIB ABM Module {m}, classes {", ".join(ids)}
+        out = f'research/bfm/recalls/task_BFM_{m}CHECK{g}_r1.md' if BFM else f'research/abm/tasks/task_ABM_{m}CHECK{g}_r1.md'
+        open(out, 'w').write(f'''# Full check: CAIIB {SUB.upper()} Module {m}, classes {", ".join(ids)}
 
-Sent {{now}}. A student will sit the CAIIB Advanced Bank Management exam having heard ONLY our classes. Find what that student could not answer or did not understand. Be strict: a topic that is named but not explained is not covered.
+Sent {{now}}. A student will sit the CAIIB {NAME} exam having heard ONLY our classes. Find what that student could not answer or did not understand. Be strict: a topic that is named but not explained is not covered.
 
 ## Part 1: every past question
 One row per question below, in order, none skipped:

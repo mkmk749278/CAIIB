@@ -87,6 +87,10 @@ A phone held sideways shows the frame about 69 mm tall: small type is unreadable
    "2/3 Share", "+4m", "+1m"). "Which is not true" questions use `UI.svgFourOptions` (A15b `shared.js`): four boards in one
    colour, each lit as the voice reads it. Before zipping, look at a frame inside every long pause and ask: could I answer
    from this screen alone?
+   **The student must be able to answer from the screen alone** (student review of public videos, 2026-12-23): during the
+   whole pause show the full question in plain words, **every option or statement as a readable phrase** ("NRO interest is
+   tax-free", never "NRO · Int."), and **every figure and rate the sum needs**. Use the empty lower half for it. In a case of
+   several steps a small "Given" box keeps all the case figures on screen until the last step.
 5. **Traps:** write the wrong belief, then strike it in coral on the exact word that corrects it.
 6. Each concept ends on a clean 2–4-word anchor held 2–3 s.
 7. Numericals: direction first (should the number go up or down?), then one line per spoken step, earlier lines dimmed;
