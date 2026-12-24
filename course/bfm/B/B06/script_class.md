@@ -263,17 +263,17 @@ N065 · One more test on eligibility. A company pledges its own bonds as securit
 N066 · No. If the company defaults, its own bonds lose value at the exact same moment. Any collateral whose value moves with the borrower's own credit health is ineligible.
 > 1 C: rule card "collateral tied to the borrower (own or group securities) → not eligible" [F26] · 2 B: circle "moves with the borrower"
 
-N067 · Now the comprehensive formula, in plain words first. The net exposure left after mitigation, called E star, is your loan adjusted up for any exposure haircut, minus your collateral trimmed down by its own haircut and any currency haircut. In symbols, E star equals the exposure times one plus its haircut, minus the collateral times one minus its haircut minus the currency haircut, and if that comes out negative, it is zero.
+N067 · Now the full formula, in plain words. What we want is the loan amount left open after the security, and Basel calls it E star. Start with the loan. If the loan itself has a haircut, add it. Then take the security, and cut it down: first by its own haircut, then by the currency haircut, if there is one. Loan, minus the cut-down security. If the answer is below zero, take zero.
 > 1 C: formula card "E* = max { 0, E × (1 + He) − C × (1 − Hc − Hfx) }" [F28]
 
 N068 · Unpack the three haircuts simply. On an ordinary loan, the exposure haircut is zero, because a loan is not re-priced in the market every day like a traded bond. The collateral haircut cushions a drop in the security's price. And the currency haircut is eight percent whenever the loan and the collateral are in different currencies.
 > 1 C: card "He = 0 for loans · Hc: collateral's price risk · Hfx = 8 % if currencies differ" [F28, F29]
 
-N069 · Hear the supervisory collateral haircuts as one easy pattern. First, the two flat ones: cash and own deposits take zero percent, and gold takes fifteen percent. Second, bonds follow three maturity bands, up to one year, one to five years, and above five years: Government securities take zero point five, two, and four percent.
+N069 · How big is each haircut? Watch the table fill, one row at a time. Two flat ones first. Cash and the bank's own deposits lose nothing. Gold loses fifteen percent. Bonds are different, because a longer bond can fall more. So they get three maturity bands: up to one year, one to five years, and above five years. Now the Government securities row. Half a percent, then two percent, then four percent.
 > 1 S: a haircut table "Govt 0.5 / 2 / 4 · AAA–AA 1 / 4 / 8 · A–BBB 2 / 6 / 12 · cash 0 · gold 15" [F29]
 
-N069a · Corporate bonds simply step up from that Government line on the same three maturity bands: top-rated triple A and double A bonds double it to one, four, and eight percent, and single A to triple B bonds move to two, six, and twelve percent.
-> 1 N: "Corporate bonds simply step up"
+N069a · Corporate bonds use the same three bands, and you can build their rows from the Government one. For triple A and double A, just double it: one, four, and eight percent. For single A down to triple B, it is two, six, and twelve percent.
+> 1 N: "Corporate bonds: same three bands"
 
 N069b · And four kinds of security lose nothing at all: the bank's own deposits, National Savings Certificates, Kisan Vikas Patras, and the surrender value of a life policy.
 > 1 C: haircut table adds a row "0 %: own deposits · NSC · KVP · policy surrender value" [F29]
@@ -302,7 +302,10 @@ N076 · Split the loan into two slices. The guaranteed thirty crore takes the St
 N077 · Two guarantee rules the exam checks often: the guarantee must be direct, explicit, irrevocable, and unconditional, and once the loan becomes an NPA, the guarantee stops counting as mitigation. Keep one plain line for this third tray: eligible collateral cuts exposure after its haircut, plus eight percent for a currency mismatch; a guarantee simply swaps the weight.
 > 1 C: card "direct · explicit · irrevocable · unconditional · loan turns N-P-A → no more relief" [F31]
 
-N078 · One last mitigation detail is maturity mismatch, when the security or guarantee expires before the loan does. If the protection had an original maturity under one year, or has three months or less left today, it does not count at all. Otherwise, scale the protection down by the share of the loan's remaining life it covers, after shaving three months, or zero point two five years, off both maturities. In symbols, adjusted protection P a equals protection P, times small t minus zero point two five, divided by capital T minus zero point two five, with the loan's maturity capital T capped at five years.
+N078 · One last thing. What if the guarantee ends before the loan does? This is called a maturity mismatch. First, two cases where the protection does not count at all: its original maturity was under one year, or it has three months or less left today.
+> 1 C: card "protection ends before the loan = maturity mismatch · original maturity < 1 year → ignored · ≤ 3 months left → ignored" [F32]
+
+N078a · In every other case, it counts in part. Three steps. Step one, take the years left on the guarantee, and take away zero point two five, which is three months. Step two, do the same with the years left on the loan, but never count the loan as more than five years. Step three, divide the first by the second, and multiply by the guarantee amount. That is the protection you may use.
 > 1 C: formula card "maturity mismatch · ≤ 3 months left → ignored · original maturity < 1 year → ignored · Pa = P × (t − 0.25) ÷ (T − 0.25) · T ≤ 5" [F32]
 
 N079 · Run one quick number on your calculator: a forty-crore guarantee with two years left, covering a loan with four years left. Shave zero point two five off both: two becomes one point seven five, and four becomes three point seven five. Multiply forty by one point seven five to get seventy, then divide seventy by three point seven five: about eighteen point six seven crore of protection counts.
