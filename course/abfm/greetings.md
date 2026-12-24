@@ -53,3 +53,7 @@
 | C05 | Rohini tips the teapot, the first cup goes to Akash. | "What are four rupees a year worth?" The lid on the pot. | Kudla Foods, Mangaluru; Bisle Umbrellas: Vaidehi, Rustom |
 | B08b | A monsoon calendar, June black with orders, minus three in red. | Dattatreya laughs so loudly that somebody looks in. | Varada Tools, Haveri; Gudibande Stoves: Yashoda, Hanif |
 | B09b | Shailaja before two rows of numbers, the light not on yet. | "This rate is what my boss always asks for." | Varada Tools, Haveri; Kaivara Silks, Chintamani: Saraswati, Dilip |
+| A21 | The bill for a tent at the market. | "And fourteen if I am right." | Mandovi Bank, Hubballi; Mullayanagiri, Birur: Pramila, Nagesh |
+| C12b | Six old rice bills in a row. | "Why do you want it at all?" It gets very quiet. | Kudla Foods, Mangaluru; Mallige Holdings, Udupi: Jenifer, Althaf |
+| C13 | Nazeer straightens his tie; the aunt and the man from Karkala. | "...somebody who can subtract." Nazeer raises his hand. | Kudla Foods, Mangaluru; Nishani Dairy, Kodagu: Agnes, Rahim |
+| C07 | Padmini counts twenty-one, twenty-two, twenty-three. | "There must be something that jumps less." | Kudla Foods, Mangaluru; Gajanur Pressure Cookers, Shivamogga: Suguna, Ignatius |

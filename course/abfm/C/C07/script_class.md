@@ -1,6 +1,6 @@
-# C07 · "The Price in Three Seconds" · CLASS EDITION (r1, with cue sheet)
+# C07 · "The Price in Three Seconds" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4; steps 5 to 7 are C07b)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9.5 (r2), their points mended
 - Syllabus: C3.1, C3.2 — Relative valuation: comparable firms, consistency, median; earnings per share, price-to-earnings, justified P/E, PEG.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -15,7 +15,7 @@
 N001 · Twenty-one, twenty-two, twenty-three. Padmini counts aloud, and Nazeer types. Then he holds his phone up. Eighty-four, he calls. Eighty-four rupees a share, eighty-four crore for the firm. And I've looked at nobody's books.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · What did he do? He looked up what firms like Kudla cost on the exchange. On average sixteen times their profit. And Kudla earns five twenty-five a share.
+N002 · What did he do? He looked up what firms like Kudla cost on the exchange. On average sixteen times their profit. And Kudla earns five rupees twenty-five paise a share.
 > 1 C: "16 × 5.25 = ₹84"
 
 N003 · In our bank of old questions, this road has over a hundred. It's the easiest road in the whole module, and the one with the most holes. So today, first the road, then the holes.
@@ -72,7 +72,7 @@ N017 · But take care. If the exam says, take the average of the four, then take
 N018 · The professor behind this is Damodaran, and he has four steps for it. Define it the same way everywhere. Describe how the numbers are spread. Ask what drives them. And only then apply it.
 > 3 C: "DAMODARAN: DEFINE consistently → DESCRIBE the distribution → ANALYSE the drivers → APPLY"
 
-N019 · What does the same way everywhere mean? What stands above and below must belong to the same people. The price of a share, that belongs to the owner. Under it, may one put EBITDA, the cash profit before interest?
+N019 · What does the same way everywhere mean? The numerator and denominator must belong to the same group of claimholders. The price of a share, that belongs to the owner. Under it, may one put EBITDA, the cash profit before interest?
 > 3 C: "PRICE ÷ EBITDA → OK?" · H: 6 s
 
 N020 · No. The bank still wants its interest out of that. It's not all hers.
@@ -90,7 +90,7 @@ N023 · But sales, don't they belong to everybody too? Strictly speaking, yes. B
 N024 · And each ratio has a friend that explains why it's high. Price to earnings has growth. Price to book has the return on equity. Price to sales has the margin. And the one with EBITDA has the return on invested capital.
 > 3 C: "P/E ↔ GROWTH · P/B ↔ RETURN ON EQUITY · P/S ↔ NET MARGIN · EV/EBITDA ↔ RETURN ON INVESTED CAPITAL"
 
-N025 · If somebody asks you why this one is dearer than that one, which friend goes with price to sales?
+N025 · If somebody asks you why one firm is costlier than another, which key driver goes with price to sales?
 > 3 C: "P/S → companion?" · H: 5 s
 
 N026 · The net profit margin.
@@ -159,7 +159,7 @@ N044 · Twelve crore by sixty lakh, twenty rupees. And three hundred by twenty, 
 N045 · Whose profit goes in there, though? Last year's, or next year's? With last year's it's called trailing. And with the expected one, forward or backward?
 > 5 C: "Past 12 months' EPS = TRAILING · next 12 months' = ?" · H: 5 s
 
-N046 · Forward. It's also called leading. And one never puts one beside the other. Which of the two is smaller, if profits are growing?
+N046 · Forward. It's also called leading. And one never compares a trailing ratio with a forward one. Which of the two is smaller, if profits are growing?
 > 5 C: "Profits growing: which P/E is SMALLER?" · H: 6 s
 
 N047 · The forward one. The same price, and a bigger profit below it.
@@ -177,20 +177,20 @@ N050 · And hole number two, debt. With borrowed money one can push up the profi
 
 ## What does she deserve?
 
-N051 · Kudla, sixteen times, says Nazeer. Padmini takes out the dividend sentence from the pot class once more. Do you remember it? Price is next dividend, by return less growth. Now divide both sides by the profit.
+N051 · Kudla, sixteen times, says Nazeer. Padmini pulls out the dividend growth formula from the earlier class once more. Do you remember it? Price is next dividend, by return less growth. Now divide both sides by the profit.
 > 6 C: "PRICE = NEXT DIVIDEND ÷ ( k − g ) → ÷ EARNINGS"
 
-N052 · Then above the line stands only the part of the profit that's paid out. The payout ratio. With this one has the ratio that a firm deserves, all by itself.
+N052 · Then in the numerator, you're left with only the part of the profit that's paid out. The payout ratio. With this one has the ratio that a firm deserves, all by itself.
 > 6 C: "JUSTIFIED LEADING P/E = PAYOUT RATIO ÷ ( REQUIRED RETURN − GROWTH )"
 
-N053 · Kudla would pay out forty per cent. One wants thirteen and a half, and Padmini counts on five and a half of growth. So which ratio does she deserve?
+N053 · Kudla would pay out forty per cent. The required return is thirteen and a half per cent, and Padmini expects five and a half per cent growth. So which ratio does she deserve?
 > 6 C: "0.40 ÷ ( 0.135 − 0.055 ) = ?" · H: 11 s
 
 N054 · Five. Not sixteen.
 > 6 B: "0.40 ÷ 0.08 = 5 times"
 
 N055 · That was the leading one, on next year's profit. For the trailing one, on last year's, one multiplies by one plus growth. Five, times one point zero five five. Take the calculator. How much is it then?
-> 6 C: "JUSTIFIED TRAILING P/E = 5 × 1.055 = ?" · H: 7 s
+> 6 C: "JUSTIFIED TRAILING P/E = 5 × 1.055 = ?" · H: 12 s
 
 N056 · Five point two seven five.
 > 6 B: "PAYOUT × ( 1 + g ) ÷ ( k − g ) = 5.275"
@@ -204,13 +204,13 @@ N058 · Often the exam doesn't give you the growth, but only what stays in the f
 N059 · Twelve per cent.
 > 6 B: "g = 12%"
 
-N060 · And one wants sixteen. The justified leading ratio? Careful, what goes above the line, sixty or forty?
+N060 · And the required return is sixteen per cent. What's the justified leading ratio? Careful, what goes in the numerator, sixty or forty?
 > 6 C: "? ÷ ( 0.16 − 0.12 ) = ?" · H: 11 s
 
 N061 · Forty, that's paid out. Ten times.
 > 6 B: "0.40 ÷ 0.04 = 10 times"
 
-N062 · Retained goes into the growth, paid out goes above the line. That's the trap in all of these questions. One more, all by yourself. Return on equity eighteen per cent, half is kept, and one wants fourteen. The justified leading ratio?
+N062 · Retained goes into the growth, paid out goes above the line. That's the trap in all of these questions. One more, all by yourself. Return on equity eighteen per cent, half is kept, and required return is fourteen per cent. The justified leading ratio?
 > 6 C: "ROE 18% · retention 50% · required 14% → leading P/E?" · H: 16 s
 
 N063 · Growth nine. One half by five per cent. Ten times.
@@ -234,8 +234,8 @@ N067 · Price-earnings twenty-one, growth fourteen per cent. The P-E-G?
 N068 · One and a half. Fourteen goes in as fourteen. Not as zero point one four.
 > 7 B: "PEG = 1.5 · ✗ 21 ÷ 0.14 = 150"
 
-N069 · Above one, one looks at it as rather dear for its growth. Below one, as rather cheap. What do you say about a share at two hundred forty, with a profit of twenty, that grows by sixteen per cent?
-> 7 C: "Price 240 · EPS 20 · growth 16% → PEG? cheap or costly?" · H: 11 s
+N069 · Above one, the share looks expensive for its growth. Below one, as rather cheap. What do you say about a share at two hundred forty, with a profit of twenty, that grows by sixteen per cent?
+> 7 C: "Price 240 · EPS 20 · growth 16% → PEG? cheap or costly?" · H: 15 s
 
 N070 · Twelve times. By sixteen, zero point seven five. Rather cheap.
 > 7 B: "12 ÷ 16 = 0.75 → below 1: may be UNDERVALUED"
@@ -267,7 +267,7 @@ N077 · Question three. What price comes out with the median of the neighbours?
 N078 · Thirteen times eight, one hundred four.
 > 8 B: "₹104"
 
-N079 · Question four. Suguna pays out half, and grows eight per cent. One wants thirteen. Which leading ratio does she deserve?
+N079 · Question four. Suguna pays out half and grows at eight per cent, with a required return of thirteen per cent. Which leading ratio does she deserve?
 > 8 C: "4. 0.50 ÷ ( 0.13 − 0.08 ) = ?" · H: 10 s
 
 N080 · Ten.

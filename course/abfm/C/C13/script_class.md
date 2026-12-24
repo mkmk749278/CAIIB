@@ -1,6 +1,6 @@
-# C13 · "Why Do You Want Me?" · CLASS EDITION (r1, with cue sheet)
+# C13 · "Why Do You Want Me?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9.5 (r1), their points mended
 - Syllabus: C5.1, C5.2 — Mergers and acquisitions: types of transactions; reasons for mergers and acquisitions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -15,7 +15,7 @@
 N001 · Why do you want me, Rohini asks again? Nazeer straightens his tie. Because we belong together. She laughs. My aunt said that too, about a man from Karkala with three lorries.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · This class begins a stretch that brought ten questions in some papers, mergers. Today only two things. In how many ways can companies marry? And why do they do it, the real reasons, and the ones one invents afterwards?
+N002 · This class begins a stretch that brought ten questions in some papers, mergers. Today only two things. In how many ways can companies marry? And why do they do it, both the real reasons and the excuses one invents afterwards?
 > 1 C: "MERGERS AND ACQUISITIONS: TYPES · REASONS"
 
 
@@ -81,7 +81,7 @@ N020 · And now Malnad and Kudla. One's got groceries, the other one snacks. Not
 N021 · Congeneric, or concentric. A bank and a life insurer, the same thing.
 > 3 C: "CONGENERIC ( CONCENTRIC ) MERGER: related, but not rivals, not supplier and buyer"
 
-N022 · The last one stands on its head. A big firm that isn't listed merges into a small listed one, that hardly does anything any more. Afterwards the big one's owners are in charge. And they have something that they didn't have before. What?
+N022 · The last one turns the whole idea upside down. A big firm that isn't listed merges into a small listed one, that hardly does anything any more. Afterwards the big one's owners are in charge. And they have something that they didn't have before. What?
 > 3 C: "Big UNLISTED into small LISTED → gains ?" · H: 6 s
 
 N023 · A listing, without the long way through a public issue. Sometimes also old losses, for the tax. This is the reverse merger.
@@ -153,7 +153,7 @@ N042 · One lorry instead of two, this is saving. The other thing is selling mor
 N043 · Operating synergy.
 > 5 C: "OPERATING SYNERGY"
 
-N044 · And saving comes in two sorts, which came in one case as a trap. The two firms need only one lawyer now, and one head of accounts. Really less work for each bag. The other one, they buy sugar for both together, and get twenty per cent off. For which one does one really use less?
+N044 · And saving comes in two sorts, which came in one case as a trap. The two firms need only one lawyer now, and one head of accounts. Really less work for each bag. The other one, they buy sugar for both together, and get twenty per cent off. Which one actually uses fewer resources?
 > 5 C: "ONE legal team for two · 20% BULK DISCOUNT → which one uses fewer inputs?" · H: 7 s
 
 N045 · For the lawyer. That's real economy of scale. The discount only makes the price smaller, not the sugar. This is called pecuniary.
@@ -183,7 +183,7 @@ N051 · And here's the question that came more often than any other in this clas
 N052 · Tax evasion. A tax benefit that the law allows is a good reason. Cheating the tax is a crime.
 > 6 C: "✗ TAX EVASION · ✓ lawful tax benefits"
 
-N053 · One paper offered diversification, tax benefits, and more financial strength. And then, none of these. Which one do you tick?
+N053 · In another paper, the question was the same, which one is not a reason. It offered diversification, tax benefits, more financial strength, and none of these. Which one do you tick?
 > 6 C: "Not a reason: (a) diversification (b) tax benefits (c) financial capacity (d) none of the above" · H: 6 s
 
 N054 · None of these. All three were real reasons. Read whether it says benefits or evasion.
@@ -198,7 +198,7 @@ N056 · Differential efficiency.
 
 ## The reasons one doesn't say
 
-N057 · Rohini smiles. And the reasons that aren't in the letter? Padmini counts three. First, the boss thinks he sees more than everybody else, and so he pays too much. Hubris. Second, a bigger firm means a bigger car. Whose interest is that, the owners', or the boss's?
+N057 · Rohini smiles. And what about the motives managers never put in the official letter to shareholders? Padmini counts three. First, the boss thinks he sees more than everybody else, and so he pays too much. Hubris. Second, a bigger firm means a bigger car. Whose interest is that, the owners', or the boss's?
 > 7 C: "HUBRIS ( Roll 1986 ) · bigger firm, bigger car → for whom?" · H: 5 s
 
 N058 · The boss's. Empire building.
@@ -219,7 +219,7 @@ N062 · Eleven rupees sixty-seven, instead of ten. Did anybody roast one nut mor
 N063 · No. A costly share bought a cheap one, and that's all. It's called the bootstrap effect.
 > 7 C: "BOOTSTRAP EFFECT: high P/E buys low P/E with shares → EPS rises, NO value created"
 
-N064 · And diversification, only so that it's spread? The shareholder can do that himself, with two purchases on his phone. So?
+N064 · And diversification, only to spread the risk? The books list it as a motive. But the shareholder can do that himself, with two purchases on his phone. So how much extra value does it add?
 > 7 C: "Diversification ALONE → value for shareholders?" · H: 5 s
 
 N065 · None. It must bring something that he can't do himself.

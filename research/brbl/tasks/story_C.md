@@ -18,3 +18,8 @@
 - Any sum (interest on delayed payment, deposit before an appeal, days of notice, last date of limitation): a pause, the calculator keys or the calendar, the answer, a second check.
 - Nobody is shamed: no threats, no insults, no jokes about debt.
 - The 5-mark case at the end has another bank, another town, other people, and its own troubles. Real companies and real cases only where the facts name them.
+
+## Numbers fixed while writing (25 Dec 2026; they win over the plans)
+- Krishna Rice Mills: machines ₹15 crore, sales ₹80 crore (small enterprise today). Loan at Kumaradhara Bank **₹4 crore**, secured (land and mill at the edge of Raichur, machines, stock). N-P-A on the **first of April** (no year spoken).
+- Rukmini: machines ₹12 lakh, sales ₹48 lakh, limit ₹9.60 lakh; the bag bill of ₹2 lakh was settled before the council in two parts; paying her made the mill miss the bank's instalment.
+- Shivappa's buyer has owed him money for eleven months (C04).

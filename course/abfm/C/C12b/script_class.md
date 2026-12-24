@@ -1,6 +1,6 @@
-# C12b · "The Year the Rice Was Costly" · CLASS EDITION (r1, with cue sheet)
+# C12b · "The Year the Rice Was Costly" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 8)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 8.5 / 9 (r1), their points mended
 - Syllabus: C4.10, C4.11, C4.12 — Special cases of valuation: cyclical and non-cyclical companies, holding companies, e-commerce firms.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -48,7 +48,7 @@ N010 · Four.
 N011 · Next year steel falls, and the share falls too, to one hundred twenty. It only earns four a share now. The price-earnings?
 > 2 C: "Trough: 120 ÷ 4 = ? times" · H: 6 s
 
-N012 · Thirty. So the ratio is low when everything's at the top, and high when everything lies on the ground. Exactly the wrong way round.
+N012 · Thirty. So the ratio looks low at the peak, and high when profits are on the floor. Exactly the wrong way round.
 > 2 B: "P/E at the TROUGH = 30 · CYCLICAL P/E PARADOX"
 
 N013 · Somebody says, steel at four times, that's a gift. What do you ask him first?
@@ -78,8 +78,8 @@ N019 · Let's do it with an alloy firm. Sales two hundred crore today. Over eigh
 N020 · Twenty crore. The State takes a quarter, that leaves fifteen. Four tenths of it, it must put back into the business. What's free?
 > 3 C: "15 − 40% = ?" · H: 7 s
 
-N021 · Nine crore. It grows by four per cent, and one wants ten. What's the firm worth?
-> 3 C: "9 ÷ ( 0.10 − 0.04 ) = ?" · H: 8 s
+N021 · Nine crore. It grows by four per cent a year, and one wants ten per cent. What's the firm worth?
+> 3 C: "9 ÷ ( 0.10 − 0.04 ) = ?" · H: 13 s
 
 N022 · One hundred fifty crore. In a normal year.
 > 3 B: "₹150 crore, once normal"
@@ -93,7 +93,7 @@ N024 · Bring it back two years. About one hundred twenty-four crore.
 N025 · The book does it with Volvo, the year nineteen ninety-two. A margin of four point one per cent, on eighty-three thousand million kronor of sales, two years till recovery. The same thing exactly.
 > 3 C: "Book example: VOLVO 1992 · 4.1% × 83,002 million kronor = 3,403 million · ÷ 1.0736²"
 
-N026 · Why is that? If you only look at the last two years, and the tide takes seven to go up and down?
+N026 · The cycle takes seven years to go up and down. If you only look at the last two, what goes wrong?
 > 3 C: "Only 2 years of a 7-year cycle → ?" · H: 5 s
 
 N027 · Then you've only seen one side of it.
@@ -111,7 +111,7 @@ N029 · From when on is another firm its subsidiary, by the Companies Act? Exact
 N030 · More than half. Exactly fifty isn't enough. And there's a second way in. It decides who sits on the board.
 > 4 C: "COMPANIES ACT 2013, s. 2(87): MORE THAN ONE-HALF of voting power · or controls COMPOSITION OF THE BOARD"
 
-N031 · What stands in its own books as income? Only the dividends that the subsidiaries send. If they earn a lot, and send nothing?
+N031 · What appears on its own books as income? Only the dividends that the subsidiaries send. If they earn a lot, and send nothing?
 > 4 C: "Holding company's own profit = ?" · H: 5 s
 
 N032 · Then it looks poor, although it's rich. So its own price-earnings ratio leads you astray.
@@ -135,13 +135,13 @@ N037 · Which of the four do most people forget?
 N038 · The head office. And if a child isn't listed, one values it on its own, by its cash or by its neighbours. Never by what was once paid in.
 > 4 C: "UNLISTED subsidiary → own DCF or peer multiples · ✗ paid-up capital"
 
-N039 · Now the odd thing. On the exchange such a mother mostly costs less than her pieces. Fifteen to forty per cent less. With twenty per cent off, what would she cost?
-> 4 C: "570 × 0.80 = ?" · H: 8 s
+N039 · Now the odd thing. On the exchange, a holding company usually trades below the sum of its pieces, a holding company discount of fifteen to forty per cent. With twenty per cent off, what would she cost?
+> 4 C: "570 × 0.80 = ?" · H: 13 s
 
 N040 · Four hundred fifty-six crore.
 > 4 B: "HOLDING COMPANY DISCOUNT 15–40% → ₹456 crore"
 
-N041 · Why do people pay less for the same thing? If she sells a piece, she pays tax. One can't get at the cash of the children. The staircase. And nobody looks through it any more. How can she make the discount smaller?
+N041 · Why do people pay less for the same thing? If she sells a piece, she pays tax. Investors can't easily access the subsidiaries' cash, there's the marble staircase cost, and the structure gets too complex for anyone to see through. How can she make the discount smaller?
 > 4 C: "Discount for: TAX on exit · no direct CONTROL of cash · OVERHEAD · COMPLEXITY → smaller if ?" · H: 6 s
 
 N042 · By keeping it simple, and showing everything openly.
@@ -163,15 +163,15 @@ N046 · Eighty crore.
 > 5 B: "NET REVENUE = ₹80 crore"
 
 N047 · A normal snack shop is valued at one and a half times its sales. Somebody takes one and a half times a thousand. By how much is he wrong?
-> 5 C: "1.5 × 1,000 vs 1.5 × 80 = ? vs ?" · H: 8 s
+> 5 C: "1.5 × 1,000 vs 1.5 × 80 = ? vs ?" · H: 15 s
 
 N048 · Fifteen hundred instead of one hundred twenty. More than twelve times.
 > 5 C: "✗ never a sales multiple on GMV"
 
-N049 · Why does such a firm nearly always make losses at first? For each new customer it pays, advertising, vouchers, a free delivery. This is the cost of winning a customer. And it all goes into the costs straight away.
+N049 · Why does such a firm nearly always make losses at first? For each new customer it pays, advertising, vouchers, a free delivery. This is the customer acquisition cost, C-A-C, the cost of winning a customer. And it all goes into the costs straight away.
 > 5 C: "CUSTOMER ACQUISITION COST ( CAC ): expensed at once → early losses → ✗ P/E"
 
-N050 · Then the customer stays for years, and brings a bit each time. This is his lifetime value. Winning one costs four hundred rupees. He brings a hundred fifty each year, for four years, all in all six hundred. Without interest, worth it?
+N050 · Then the customer stays for years, and brings a bit each time. This is his lifetime value, or L-T-V. Winning one costs four hundred rupees. He brings a hundred fifty each year, for four years, all in all six hundred. Without interest, worth it?
 > 5 C: "CUSTOMER LIFETIME VALUE 600 vs CAC 400 → worth it?" · H: 6 s
 
 N051 · Yes. Two hundred remain.
@@ -183,7 +183,7 @@ N052 · And if winning one costs seven hundred?
 N053 · Then the firm loses more with each new customer. The faster it grows, the poorer it gets.
 > 5 C: "CLV < CAC → growth DESTROYS value"
 
-N054 · Then why do they all fight so hard for being first? Buyers go where most of the sellers are. And the sellers?
+N054 · Then why do they all fight so hard to be first? Buyers go where most of the sellers are. And the sellers?
 > 5 C: "Buyers → sellers → buyers = ?" · H: 5 s
 
 N055 · Where most of the buyers are. A network effect. In the end one or two are left.

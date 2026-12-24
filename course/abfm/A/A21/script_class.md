@@ -1,6 +1,6 @@
-# A21 · "What Does One Account Cost? The Money Tools of Control" · CLASS EDITION (r1, with cue sheet)
+# A21 · "What Does One Account Cost? The Money Tools of Control" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
 - Syllabus: A6.8 (part 1) — Techniques of controlling: traditional and modern; break-even, budgets, ratios, EVA, responsibility accounting.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Ganapati); see `story_A.md`. Case: Mullayanagiri Commercial Bank, Birur (Pramila, Nagesh).
@@ -20,7 +20,7 @@ N002 · But the accounts are coming, he says. Yes. But is it worth it? How many 
 N003 · He doesn't know. After this class he will. And you will, too. We take the tools which measure in money.
 > 1 B: "How many accounts before we earn ₹1?"
 
-N004 · There are old ones and newer ones, and the exam likes to mix them up. Four are called traditional. You go there and look yourself, personal observation. You read numbers, statistical reports. You ask from when it pays, break-even analysis. And you compare with a budget, budgetary control.
+N004 · There are old ones and newer ones, and the exam likes to mix them up. Four are called traditional. You go there and look yourself, personal observation. You read numbers, statistical reports. You ask how many units it takes to break even, break-even analysis. And you compare with a budget, budgetary control.
 > 1 C: "TRADITIONAL: 1. PERSONAL OBSERVATION · 2. STATISTICAL REPORTS · 3. BREAK-EVEN ANALYSIS · 4. BUDGETARY CONTROL"
 
 N005 · Everything else counts as modern. Return on investment, ratio analysis, responsibility accounting, management audit, PERT for projects, which comes next time, and the balanced scorecard.
@@ -53,13 +53,13 @@ N012 · And now, how many times three hundred do we need for sixty thousand? Six
 N013 · The usual slip is to divide by five hundred, the income. That gives a hundred and twenty, and Harsha would celebrate too early.
 > 2 B: "✗ 60,000 ÷ 500 = 120"
 
-N014 · You can say it in rupees too. Out of every five hundred, three hundred remain, which is sixty per cent. The books call it the P-V ratio. Sixty thousand divided by sixty per cent is one lakh.
+N014 · You can say it in rupees too. Out of every five hundred, three hundred remain, which is sixty per cent. The books call it the profit-volume ratio, or P-V ratio. Sixty thousand divided by sixty per cent is one lakh rupees of revenue.
 > 2 B: "P/V ratio = 300 ÷ 500 = 60% · break-even SALES = 60,000 ÷ 0.60 = ₹1,00,000"
 
 N015 · And if two hundred and forty come? Then we are forty above the line. So much could still go wrong before we lose money. This is the margin of safety.
 > 2 B: "MARGIN OF SAFETY = actual − break-even = 240 − 200 = 40"
 
-N016 · Now you. Another tent costs ninety thousand. Each account brings eight hundred and costs three hundred and fifty. From how many does it pay?
+N016 · Now you. Another tent costs ninety thousand. Each account brings eight hundred and costs three hundred and fifty. How many accounts does it need to break even?
 > 2 C: "Fixed ₹90,000 · income ₹800 · variable ₹350 → break-even?" · H: 14 s
 
 N017 · Four hundred and fifty remain of each one. Ninety thousand divided by four hundred and fifty. Two hundred accounts again.
@@ -68,7 +68,7 @@ N017 · Four hundred and fifty remain of each one. Ninety thousand divided by fo
 
 ## How lean are we?
 
-N018 · Two short measures, both from recent papers. First, how much of the plan did we do? Forty-eight thousand five hundred forms were done, and fifty thousand were planned.
+N018 · Before we move to budgets, here are two short branch measures from recent papers. First, how much of the plan did we do? Forty-eight thousand five hundred forms were done, and fifty thousand were planned.
 > 3 B: "Actual 48,500 · standard 50,000"
 
 N019 · Actual divided by standard, times a hundred. Ninety-seven per cent. Fifteen hundred forms are missing.
@@ -80,13 +80,13 @@ N020 · One old exam guide made fifteen hundred forms into one lakh fifty thousa
 N021 · Second, a measure which every bank loves. What do we spend, to earn a hundred rupees? The cost-to-income ratio, or efficiency ratio.
 > 3 C: "COST-TO-INCOME (EFFICIENCY) RATIO = operating expenses ÷ (net interest income + other income) × 100"
 
-N022 · Our salaries, rent and lamps cost forty-five crore. The net interest income is seventy, and fees bring twenty. Forty-five of ninety. That is fifty per cent.
+N022 · Our salaries, rent, and electricity cost forty-five crore. The net interest income is seventy, and fees bring twenty. Forty-five of ninety. That is fifty per cent.
 > 3 B: "45 ÷ (70 + 20) = 45 ÷ 90 = 50%"
 
 N023 · And here less is better. It isn't like marks in school. And the interest that we pay on deposits isn't among the costs up there, because it has already been taken off in the net interest income.
 > 3 C: "LOWER is better · do NOT add deposit interest to the expenses"
 
-N024 · And if it is too high? Then somebody says, everybody saves ten per cent. The good branch and the bad one, the tent and the tea. It is called the bludgeon approach. A bludgeon is a thick club. It was asked in one paper. Better is a small knife, and to look at where you cut.
+N024 · And if it is too high? Then somebody says, everybody saves ten per cent. The good branch and the bad one, the tent and the tea. It is called the bludgeon approach. A bludgeon is a thick club. It was asked in one paper. It's better to use a small knife and look closely at where you cut.
 > 3 C: "BLUDGEON approach: SAME percentage cut for every unit · opposite: SELECTIVE, targeted cut"
 
 
@@ -167,13 +167,13 @@ N045 · For this, you cut the bank into four kinds of centres. The kitchen of th
 N046 · A team that only sells insurance policies is a revenue centre. A branch has both, income and costs, so it is a profit centre.
 > 7 C: "2. REVENUE CENTRE: controls income · 3. PROFIT CENTRE: income AND costs"
 
-N047 · And if the boss also decides into what the money is put, a new building or new machines, it is an investment centre. There you measure the return on investment.
+N047 · And if the boss also decides where the money is invested, a new building or new machines, it is an investment centre. There you measure the return on investment.
 > 7 C: "4. INVESTMENT CENTRE: income, costs AND capital → measured by ROI"
 
 N048 · In the exam, a fifth one is always sitting there with a false beard. Once it was a loss centre, once a data centre. Neither exists.
 > 7 C: "✗ LOSS centre ✗ DATA centre"
 
-N049 · A branch manager decides on income and costs. He may not buy a building. Which centre does he lead?
+N049 · A branch manager decides on income and costs. He can't buy a building. Which centre does he lead?
 > 7 C: "Income and costs, but no capital → which centre?" · H: 6 s
 
 N050 · A profit centre.
