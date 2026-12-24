@@ -1,0 +1,150 @@
+<title>A20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The man with the green folder + Why there are such banks at all + Fifty, fifteen, thirty-five + How large may it be? + What the sponsor does + Who sits at the table? + The tax, the books, and fewer names + Case: Sonda Grameen Bank, near Sirsi + Five for the bus ride + The folder is closed (N001–N071)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N071", "text": "Three letterheads lie in the green folder. One is from the Central Government, one from the State Government, and one from a big bank in the city. And all three write to me as if I belonged to them, says the man. He is called Thippeswamy, and he manages a branch of the Grameen Bank, a regional rural bank. Mubina gives him a chair, and Vikrant tea. And who is right of the three? All of them, says Mubina. By the end of this class you'll know how much of you belongs to whom. That is the sum that the exam has asked most about these banks. In the nineteen seventies there was a bank in every city. But if somebody in a village needed five hundred rupees for seed, he went to the moneylender. A cooperative bank knew the village, but it had little money. A big bank had money, but it didn't know the village. So a committee led by Narasimham said, let us build something in between. On the second of October nineteen seventy-five, the first ones opened. The Act is a little younger, from nineteen seventy-six, but it counts from the twenty-sixth of September nineteen seventy-five. Before it, there was an ordinance, a quick law of the Government. And whom are they for? The small farmer, the farm worker, the potter, the small shop. Of every hundred rupees of loans, seventy-five must go to the priority sector. With a normal bank it's forty. And of course they take deposits from everybody. Once a paper had the sentence, they can't accept deposits from the public. That was the wrong one. Now to the three letters. Whoever wants to found such a bank needs a big one behind it, the sponsor bank. It asks the Central Government. And under section three of the Regional Rural Banks Act, the Government sets it up with a notice in the Gazette. Not the RBI, and not the State. And because an Act made it, it is a statutory body, and not a company. And the licence? Here two questions from old papers pull in different directions. Section twenty-two, the licensing section of the Banking Regulation Act, doesn't apply to these banks. They live from the notice in the Gazette. But if a question only wants to know who gives licences to banks, and the choices are the sponsor bank, NABARD and the RBI, then tick the RBI, as the old answer key does. Never the sponsor. And who gives the money? Of every hundred rupees of capital, the Central Government gives fifty. The sponsor bank thirty-five. The State Government fifteen. You can keep it like this. The Centre has half. Then the sponsor bank, because banks have money. And the State takes the small rest. The RBI and NABARD have nothing in it. In a Union territory there is no State. There the Central Government takes its place. So look at your folder, says Mubina. Half of you belongs to Delhi. Thippeswamy sits up a little straighter. In which order do they stand, Central Government, State Government, sponsor bank? Fifty, fifteen, thirty-five. And one hundred and twenty crore of new capital is needed. How much does the sponsor bank pay? Thirty-five per cent of it. Forty-two crore. The authorised capital today is two thousand crore rupees, in shares of ten rupees, all fully paid. Before twenty fifteen it was five crore, and old books still print it. And what is really issued must be at least one crore. The old number there was twenty-five lakh. Can it bring in outsiders? Yes, since twenty fifteen. But the Central Government and the sponsor bank together must never go below fifty-one per cent. A sponsor doesn't only pay. It trains the people, and it helps with advice, with money and with the computer system. It may send its own officers, if the rural bank asks for them. And it looks over its shoulder. It watches how things go, inspects and audits. But this doesn't replace the inspection of the RBI. And it chooses the chairman. This is asked, and many people tick the Government. The sponsor bank appoints him, for up to five years. If he is one of its own officers, it asks NABARD first. If he comes from outside, the Central Government must agree first. Four sentences. The sponsor bank holds thirty-five per cent. It trains the staff. It owns the majority. It gives the licence. Which are wrong? The last two. Now, who sits on the board of directors? The chairman first. Then always two by two. Two whom the Central Government names, and who aren't officials. Two from the State Government. Two from the sponsor bank. And one each from the RBI and NABARD. They hold no shares, but they have a chair. If there are outside shareholders, they elect one to three more. Altogether at most fifteen. The two from the Central Government sit for three years, and at most for six all together. And nobody may sit in two rural banks at once. You know this from the other banks. If someone is absent without leave more than three meetings in a row, he is out. And decisions are taken by majority. And because the exam likes to turn these two round, once more. Rules are made by the Central Government. Regulations by the Board, when the Government has agreed, and after a talk with NABARD and the sponsor. How many people does the RBI send to this Board? And how much of the capital does it hold? One. And nothing. Something odd now. For income tax, a rural bank counts as a cooperative society. It isn't one. But the law says, treat it so. Its books are closed on the thirty-first of March. Within three months the shareholders get the papers, and the RBI can give three months more. The Central Government must agree to the auditors. And can such a bank be closed? Only by an order of the Central Government, as with the State Bank. Or it is put together with another one. That has happened a lot. One state, one rural bank, was the idea. On the first of May twenty twenty-five, twenty-six banks were merged into eleven. Before that there were forty-three. And now there are twenty-eight. And if a clerk doesn't want to come along to the new bank? He has three months to say it in writing. How many are there today? And for the tax office, a rural bank is what? Twenty-eight. And a cooperative society. Five marks from the areca gardens. Suppose the Netrani Commercial Bank asks for a rural bank for two districts. The Central Government sets it up, and it is called the Sonda Grameen Bank. Lakshmi Hegde is to be the chairperson. She is an officer of the Netrani bank. The first capital is forty crore rupees. Moinuddin keeps the papers. Question one. Which section of the Regional Rural Banks Act, and which bank is the sponsor? Section three of the Regional Rural Banks Act. The Netrani bank. Question two. How much does each of the three pay? The Centre twenty crore. The State six. The sponsor fourteen. Question three. Who appoints Lakshmi Hegde, and who must be asked before? The Netrani bank. And it asks NABARD, because she is its own officer. Question four. Moinuddin thinks he needs a licence from the RBI under section twenty-two. Is he right? No. The Gazette notice is enough. Question five. After some years, the sponsor wants to close the bank because it makes losses. Can it? No. Only the Central Government can. The bus back to the village goes in ten minutes. So five short ones for Thippeswamy. One. The share of the State Government? Fifteen per cent. Two. The authorised capital? Two thousand crore. Three. The largest number of directors? Fifteen. Four. The priority sector target? Seventy-five per cent. Five. When did the first ones open? On the second of October, nineteen seventy-five. Now everything from your head. Three owners with their shares, and who chooses the chairman? Central Government fifty, sponsor bank thirty-five, State fifteen. And the sponsor chooses the chairman. Which rural bank works in your district? Find out who its sponsor is. So I am half Delhi, says Thippeswamy, a good third the city, and a little Bengaluru. And the farmers, he asks, whose are they? He ties the folder with a string and runs, because the bus is already moving. Half Delhi, says Anasuya, and she looks after him until he's gone. And my cousin wrote yesterday that the Government is selling some of its banks. Can one just sell half of Delhi?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -78,7 +78,7 @@ N019 · What does the same way everywhere mean? What stands above and below must
 N020 · No. The bank still wants its interest out of that. It's not all hers.
 > 3 C: "✗ equity on top, whole firm below"
 
-N021 · So which of these four is no equity multiple? Price to earnings, price to book, price to sales, or price to EBIT?
+N021 · So which of these four is not an equity multiple? Price to earnings, price to book, price to sales, or price to EBIT?
 > 3 C: "P/E · P/B · P/S · P/EBIT → which is NOT an equity multiple?" · H: 6 s
 
 N022 · Price to EBIT. This was asked in exactly this way.
@@ -102,7 +102,7 @@ N027 · Whoever has many firms can also let the computer draw a line through all
 
 ## How much of it is mine?
 
-N028 · Before price comes profit, per share. Earnings per share, E-P-S. The profit after tax, by the number of shares. Kudla?
+N028 · Before price comes profit, per share. Earnings per share, E-P-S. The profit after tax, by the number of shares. What was it for Kudla? You've heard it already.
 > 4 C: "5.25 crore ÷ 1 crore shares = ?" · H: 5 s
 
 N029 · Five twenty-five.
@@ -156,10 +156,10 @@ N043 · Next, all steps in one. Profit after tax fourteen crore, two of it for t
 N044 · Twelve crore by sixty lakh, twenty rupees. And three hundred by twenty, fifteen times.
 > 5 B: "EPS ₹20 · P/E 15"
 
-N045 · Whose profit goes in there, though? Last year's, or next year's? With last year's it's called trailing. And with the expected one?
+N045 · Whose profit goes in there, though? Last year's, or next year's? With last year's it's called trailing. And with the expected one, forward or backward?
 > 5 C: "Past 12 months' EPS = TRAILING · next 12 months' = ?" · H: 5 s
 
-N046 · Forward, or leading. And one never puts one beside the other. Which of the two is smaller, if profits are growing?
+N046 · Forward. It's also called leading. And one never puts one beside the other. Which of the two is smaller, if profits are growing?
 > 5 C: "Profits growing: which P/E is SMALLER?" · H: 6 s
 
 N047 · The forward one. The same price, and a bigger profit below it.
@@ -177,7 +177,7 @@ N050 · And hole number two, debt. With borrowed money one can push up the profi
 
 ## What does she deserve?
 
-N051 · Kudla, sixteen times, says Nazeer. Padmini lays down four coins. Do you remember them? Price is next dividend, by return less growth. Now divide both sides by the profit.
+N051 · Kudla, sixteen times, says Nazeer. Padmini takes out the dividend sentence from the pot class once more. Do you remember it? Price is next dividend, by return less growth. Now divide both sides by the profit.
 > 6 C: "PRICE = NEXT DIVIDEND ÷ ( k − g ) → ÷ EARNINGS"
 
 N052 · Then above the line stands only the part of the profit that's paid out. The payout ratio. With this one has the ratio that a firm deserves, all by itself.
@@ -189,7 +189,7 @@ N053 · Kudla would pay out forty per cent. One wants thirteen and a half, and P
 N054 · Five. Not sixteen.
 > 6 B: "0.40 ÷ 0.08 = 5 times"
 
-N055 · That was the leading one, on next year's profit. For the trailing one, on last year's, there comes one plus growth above the line. How much is it then?
+N055 · That was the leading one, on next year's profit. For the trailing one, on last year's, one multiplies by one plus growth. Five, times one point zero five five. Take the calculator. How much is it then?
 > 6 C: "JUSTIFIED TRAILING P/E = 5 × 1.055 = ?" · H: 7 s
 
 N056 · Five point two seven five.

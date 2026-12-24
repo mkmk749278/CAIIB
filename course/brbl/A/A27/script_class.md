@@ -1,6 +1,6 @@
-# A27 · "One Table for All: The Council of the Regulators" · CLASS EDITION (r1, with cue sheet)
+# A27 · "One Table for All: The Council of the Regulators" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 (r2), their points mended
 - Syllabus: A7.6 to A7.8 — Financial Stability and Development Council; its functions; its sub-committee. Closes Module A.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija, Seetharam); last class of the story; see `story_A.md`. Case: the Tungabhadra Gorge group, Sringeri (Shanta, Irfan).
@@ -29,7 +29,7 @@ N004 · For this there is a council. The Financial Stability and Development Cou
 N005 · In two thousand eight a committee under Raghuram Rajan wrote a report about how finance in India should be reformed. One of its ideas was this council.
 > 2 C: "Idea: RAGHURAM RAJAN Committee, 2008"
 
-N006 · The Government did it in December twenty ten. Before that there was an older body, with a very long name, the High Level Coordination Committee. The council took its place.
+N006 · The Government set it up in December twenty ten. Before that there was an older body, with a very long name, the High Level Coordination Committee. The council took its place.
 > 2 C: "Set up: 30 DECEMBER 2010 · replaced the HIGH LEVEL COORDINATION COMMITTEE on Financial Markets (HLCCFM)"
 
 N007 · Now the most important trap. Did Parliament make a law for it? No. The Government set it up by a simple notification. So the council isn't a statutory body. Three times a paper asked which sentence was wrong, and this was the one.
@@ -80,7 +80,7 @@ N020 · One old answer key said that financial stability wasn't its work. But it
 
 ## The smaller table
 
-N021 · A minister can't come every few weeks. So there is a smaller table for the real work, the sub-committee. And here somebody else sits in the chair, the Governor of the RBI.
+N021 · And between the meetings? A minister can't come every few weeks. So there is a smaller table for the real work, the sub-committee. And here somebody else sits in the chair, the Governor of the RBI.
 > 4 C: "FSDC SUB-COMMITTEE: chair GOVERNOR OF THE RBI"
 
 N022 · Big table, the minister. Small table, the Governor. If you take only one sentence from today, take this one.
@@ -107,7 +107,7 @@ N027 · The Governor. And a deputy governor.
 N028 · Now a case that really happened once. Somebody invents a product, half insurance and half fund. SEBI says, that's mine. The insurance people say, no, ours.
 > 5 S: two hands pulling at one paper
 
-N029 · Then it goes to a joint committee. And this one stands in a law, in the RBI Act, section forty-five Y. So here you have the opposite of the council.
+N029 · Then it goes to a joint committee. And this one is created by a law, in the RBI Act, section forty-five Y. So here you have the opposite of the council.
 > 5 C: "JOINT COMMITTEE, s. 45Y, RBI ACT: STATUTORY · for HYBRID products (part RBI, SEBI, IRDAI or PFRDA)"
 
 N030 · Seven people sit in it. The Finance Minister is in the chair, and the Governor is the vice-chairperson. The Secretary for Financial Services calls it together.
@@ -116,7 +116,7 @@ N030 · Seven people sit in it. The Finance Minister is in the chair, and the Go
 N031 · Within three months it must decide. And then all four regulators must follow it.
 > 5 C: "Decision in 3 MONTHS · BINDING on all four regulators"
 
-N032 · The council and the joint committee. Which one stands in a law, and whose word is binding?
+N032 · The council and the joint committee. Which one is created by a law, and whose word is binding?
 > 5 C: "FSDC or Joint Committee: statutory? · binding?" · H: 7 s
 
 N033 · Both times the joint committee.
@@ -149,7 +149,7 @@ N040 · Question three. SEBI and the insurance regulator both want the new produ
 N041 · The joint committee under section forty-five Y, in three months.
 > 6 C: "Joint Committee, s. 45Y · 3 months"
 
-N042 · Question four. Irfan writes, the council is a statutory body, chaired by the RBI Governor. Find two mistakes.
+N042 · Question four. Irfan writes, the council is a statutory body, chaired by the RBI Governor. Which two mistakes are in it?
 > 6 C: "4. 'FSDC is a statutory body, chaired by the RBI Governor' → 2 mistakes?" · H: 9 s
 
 N043 · It isn't statutory. And the Finance Minister is in the chair.

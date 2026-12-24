@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Four men with one cheque each + When must I pay at all? + The words that save you + And where it rains in + Two lines across + The picture travels + Case: Belthangady Valley Bank + Six in the queue + Front or back? (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "At ten past ten there are four people in the queue, and each has a cheque in his hand. Four names, four faces, and Nikhil knows not one of them. If I pay the wrong one, he whispers, do I have to pay twice? It depends, whispers Leelavathi back, on which signature was false. This one little sentence answers about thirty old questions. What was false? The signature of the customer? Or the signature on the back? Keep it in mind. First the duty. A cheque is in order if it is properly written, signed by the customer, not too old, and the money is there. Then you must pay. Does he need an identity card for it, whoever gets the money? The Negotiable Instruments Act doesn't ask for that. For large sums, the rules against money laundering do. And if in one minute three cheques come in, and the money is enough for only two? Which goes first? The biggest? The Act says nothing about it. Usually one takes them as they came, and in such a way that as few as possible are returned. And a girl of fourteen with a cheque in her name? She may. But if it says five crore, one asks questions first. Whose is it, and what for? You learnt that at the beginning. Payment in due course. You know the four parts of it from section ten. As the paper looks, in good faith, not carelessly, to the one who holds it and gives no reason for doubt. If you have paid like that, the Act holds an umbrella over you. Four times. First umbrella, section eighty-five. An order cheque, and the signature on the back is false. You can't know how each payee in the world signs. You're protected. Second. A bearer cheque. Whatever somebody has scribbled on the back of it, it stays a bearer cheque for you. Once a bearer, always a bearer. Third, section eighty-five A. A draft, from one branch of your bank to another, with a false signature on the back. And the fourth you know already, section eighty-nine. The change that nobody could see. But one thing no umbrella covers. If the signature of your own customer is false. His you know. It lies in your computer. For then it was never an order from him. You paid with your own money. So, false at the back, protected. False at the front, not protected. A cheque is stolen from a drawer. It is a bearer cheque, and the customer had really signed it. The thief cashes it, before anybody reports it. Is the bank protected? The bank is protected, if it was careful. And now a thief steals an empty cheque leaf and signs it himself. And now? No. However well he does it. A cheque was paid at eleven. At two the customer calls and wants to stop it. Too late? Too late. The bank paid in due course, before it knew of it. Three of these sections protect the bank that pays, and one protects the bank that collects. Eighty-five, eighty-five A, eighty-nine, one hundred thirty-one. Which one doesn't belong? One hundred thirty-one. That's for the bank that collects. The second man in the queue has a cheque with two slanting lines across it. He wants cash. Nikhil shakes his head. Two parallel lines. That's a general crossing. It says, not in cash, only through a bank. If the name of a bank is written across it, it's a special crossing. Then only this bank may collect the money. And for this one doesn't even need the lines. And if the names of two different banks are written on it? Then you refuse it. Unless the second only collects for the first. And if you pay a crossed cheque in cash after all, you're liable to the true owner. Section one hundred twenty-nine. If you pay it properly, it counts as if the true owner had got the money. Section one hundred twenty-eight. Sometimes it says in between, not negotiable. Many think, then nobody may pass it on. That's wrong. It can be passed on. But the next one never gets a better right than the one before him. And, account payee only. This isn't in the Act at all. Which bank is meant by it? To the bank that collects. Put it only into the account of the one whose name is written there. Cheques from other banks no longer travel today. Only their image does. The Cheque Truncation System, CTS. Formerly it took until the next day. Since the fourth of October twenty twenty-five, it runs the whole day through. Continuous clearing. Pictures may be sent in from nine to three. The paying bank must answer by seven in the evening, yes or no. And if it says nothing at all? Then it counts as a yes. And the customer gets his money within an hour after the settlement. A second step was planned, with only three hours for the answer. It was put off, and no new date has been given. And once it has said yes, and it has been settled? Can it change its mind tomorrow? No. Finished is finished. Where does the paper stay? With the bank that collected it. But if the image smells of tampering, the paying bank may ask for the cheque itself, and keep it once it has paid. And the colours again, for it came four more times here. A cheque is written in three different inks. Is it returned for that? No. Only corrections are not allowed. Best take ink that doesn't fade. Five marks from the green side of the hills. Yashwanti is the manager, Cyril the cashier. Five cheques in one morning, all handled in good faith. Question one. An order cheque. The signature of the payee on the back was false. Protected? Protected. Question two. The signature of the customer was false, but very well done. Protected? Not protected. Question three. The amount had been changed, so that nobody could see it. Protected? Protected. Question four. Cyril paid a cheque with two lines in cash to an old gentleman. It turns out that he had found it. Protected? The bank is liable to the true owner. Question five. A cheque came as a picture at two in the afternoon. Until seven, nobody in the bank had looked at it. What does that count as? It counts as approved. The queue is getting shorter. One. Payment in due course. Section? Ten. Two. Two parallel lines. What kind of crossing? General. Three. Not negotiable. May one still pass it on? Yes. Four. A false signature on the back of a draft? Protected, eighty-five A. Five. Is there protection for the false signature of a customer? Never. Six. Since when does the clearing run the whole day? Since the fourth of October twenty twenty-five. Tell it now to somebody who wasn't here. Four umbrellas over the paying bank. Say what each is for. False signature on the back of an order cheque. Bearer stays bearer. The draft. And the hidden change. Look at a cheque in your own bag. What would you have to write on it, so that a thief gets as little as possible out of it? The queue is gone. Only the third man is still standing there. His cheque was fine, the name, the date, the signature. Only the account has eleven rupees in it. And now, he asks? He asks it quite softly. He has worked on a boat for two months for this cheque."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

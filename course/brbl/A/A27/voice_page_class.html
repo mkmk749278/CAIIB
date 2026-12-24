@@ -1,0 +1,150 @@
+<title>A27 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A27 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A27/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "If all the houses burn at once + Who set the table? + What do they do there? + The smaller table + And if two regulators want the same thing? + Case: one name on four doors, Sringeri + Five over the kettle + Two tables and one court (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "On the edge of an old newspaper there is a question from Seetharam. If there's a fire in all the houses at once, who talks to whom? Anasuya has cut it out and pinned it over the kettle. Think of our lion, Simha Finance. Suppose he also had an insurance company, a mutual fund, and a pension business. Then the RBI sees one quarter of him. SEBI sees one, the insurance regulator one, the pension regulator one. Each of them says, my part looks healthy. And all together he is sick. Who sees the whole lion? For this there is a council. The Financial Stability and Development Council, FSDC. It is a short class today, and the last one of this module. In two thousand eight a committee under Raghuram Rajan wrote a report about how finance in India should be reformed. One of its ideas was this council. The Government set it up in December twenty ten. Before that there was an older body, with a very long name, the High Level Coordination Committee. The council took its place. Now the most important trap. Did Parliament make a law for it? No. The Government set it up by a simple notification. So the council isn't a statutory body. Three times a paper asked which sentence was wrong, and this was the one. And who is its promoter? A strange word for a council, but it was asked twice. The Government of India. Not the RBI. At the head of the table sits the Finance Minister of the Union. Around the table sit the heads of the regulators, and the secretaries of the ministries. Who is the promoter, and who is in the chair? The Government of India. And the Finance Minister. They look at the whole house, and not at one room. Is something growing too fast? Is there a large group that would pull others down? This is called macro-prudential supervision. They keep an eye on the very large groups, such as our lion with four businesses. The word for it is financial conglomerate. They see to it that the regulators don't work against each other. And because the name also says development, they should make finance grow, so that more people have an account, and more people understand what they sign. And now comes what they don't do. Here the points are lost. They don't set the repo rate. That's for the six people of the Monetary Policy Committee. They don't manage the liquidity, they don't bring money into the market or take it out. That's for the RBI, each day. And they don't inspect a single bank. That's for the RBI's own Board for Financial Supervision. Four things. Bring the regulators together. Watch the large groups. Manage the liquidity in the market. Strengthen stability. Which is not the council's work? Managing the liquidity. One old answer key said that financial stability wasn't its work. But it is in the name. Don't let that confuse you. And between the meetings? A minister can't come every few weeks. So there is a smaller table for the real work, the sub-committee. And here somebody else sits in the chair, the Governor of the RBI. Big table, the minister. Small table, the Governor. If you take only one sentence from today, take this one. Who else sits there? The heads of SEBI, of insurance, of pensions. The head of the insolvency board, and of the authority for GIFT City. And several secretaries of the Government, with its chief economic adviser. And who writes the papers? This is the secretariat. For the small table, a department of the RBI. For the big one, the Department of Economic Affairs, in the Ministry of Finance. Under the small table there are working groups. One helps the regulators with technical questions. One is for financial inclusion and literacy, and a deputy governor leads it. And one looks only at the large groups. Who leads the sub-committee, and who leads the group for financial literacy? The Governor. And a deputy governor. Now a case that really happened once. Somebody invents a product, half insurance and half fund. SEBI says, that's mine. The insurance people say, no, ours. Then it goes to a joint committee. And this one is created by a law, in the RBI Act, section forty-five Y. So here you have the opposite of the council. Seven people sit in it. The Finance Minister is in the chair, and the Governor is the vice-chairperson. The Secretary for Financial Services calls it together. Within three months it must decide. And then all four regulators must follow it. The council and the joint committee. Which one is created by a law, and whose word is binding? Both times the joint committee. Five marks from Sringeri, on the river. Shanta has built up a group there. A housing finance company, a life insurance company, a mutual fund, and a pension fund business. On all four doors stands the same name. Now she has a new product. Half savings plan, half fund, with an insurance on top. Her adviser Irfan must answer five questions. Question one. Which forum looks at her group as a whole? The FSDC, with its group for conglomerates. Question two. A housing finance company is a finance company that lends for homes. Who watches over it alone? The RBI. Question three. SEBI and the insurance regulator both want the new product. Who decides, and in what time? The joint committee under section forty-five Y, in three months. Question four. Irfan writes, the council is a statutory body, chaired by the RBI Governor. Which two mistakes are in it? It isn't statutory. And the Finance Minister is in the chair. Question five. Shanta wants the council to lower the repo rate, for her housing loans. Can it? Wrong door. The Monetary Policy Committee decides that. The water isn't boiling yet, so five short ones. One. The council was set up in which year? Twenty ten. Two. By whose idea? The Raghuram Rajan Committee. Three. What did it replace? The High Level Coordination Committee. Four. Which department is its secretariat? Economic Affairs, in the Ministry of Finance. Five. Who calls the joint committee together? The Secretary for Financial Services. Keep your eyes off the board. The big table, the small table, and the one in the law. Who is in the chair at each? The minister, the Governor, and again the minister. And three things that the council never does? The repo rate, the liquidity, and inspecting a single bank. And now something larger. You have finished the first module. The RBI and its powers, licence and owners, deposits and accounts, control and mergers, the State Bank and the small ones, finance companies and reforms. Take a sheet tonight and write down what you still know of each. In Puttur they are standing in the kitchen, all of them. Girija has brought a garland, though nobody has a birthday. A year ago we wanted to know what a bank is, says Anasuya. And now? Vikrant thinks for a long time. A place where everybody is allowed to ask, he says. Mubina is already putting on her helmet. The new branch opens at the fishing harbour in Malpe, and somebody has to bring the rule book there. It is raining, of course."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
