@@ -1,6 +1,6 @@
-# A03 · "The Banking Regulation Act, the Twenty Twenty-Five Amendments, and SLR" · CLASS EDITION (r2, with cue sheet)
+# A03 · "The Banking Regulation Act, the Twenty Twenty-Five Amendments, and SLR" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
+- Status: **LOCKED c4 (24 Dec 2026)**: third listen 8.5 / 8 / 9 / 9, points applied
 - Syllabus: A1.4 — Banking Regulation Act, 1949 (birth, scope, s. 2, s. 5A), Banking Laws (Amendment) Act, 2025 (substantial interest, 4 nominees, IEPF, PSB auditor pay), charges & NOCs (ss. 14, 14A, 49B, 49C, 50), and SLR (s. 24 ceiling, exclusions, default penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka (Anasuya, Mubina, Vikrant); see `story.md`. Case: Netravathi Mercantile Bank Limited, Thrissur (Salma, Ramnath, Irshad).
@@ -18,7 +18,7 @@ N002 · So it is, says Mubina. It is the Banking Regulation Act, and it goes int
 
 > 1 C: "Banking Regulation Act, 1949 · Anasuya's three plans"
 
-N003 · One, a clause in our own Articles, the rulebook of the company, so that we can go round a rule when it is too tight. Two, a loan against the share money that our owners have not yet paid. And three, a better name for the bank, next month.
+N003 · One, a clause in our own Articles, the rulebook of the company, so that we can get around a rule when it is too tight. Two, a loan against the share money that our owners have not yet paid. And three, a better name for the bank, next month.
 
 > 1 C: "1. Our own clause · 2. Loan on unpaid share capital · 3. New name"
 
@@ -40,7 +40,7 @@ N007 · But Kumaradhara is a company, says Anasuya. So do I follow the Companies
 
 > 1 C: "s. 2: applies IN ADDITION TO (not replacing) the Companies Act"
 
-N008 · And when a bank's own paper says one thing and this Act says another? Then the paper loses. The Memorandum, the Articles, an agreement, a resolution of the Board: whatever in them goes against this Act has no effect. That is section five A. So plan one is dead, and Anasuya strikes out the clause.
+N008 · And when a bank's own paper says one thing and this Act says another? Then the paper loses. The Memorandum, which is the founding paper of the bank, the Articles, an agreement, a resolution of the Board: whatever in them goes against this Act has no effect. That is section five A. So plan one is dead, and Anasuya strikes out the clause.
 
 > 1 C: "s. 5A: BR Act overrides conflicting MoA, AoA, agreements, Board & general meeting resolutions"
 
@@ -56,7 +56,7 @@ N011 · Why so much noise about a cheque, asks Vikrant? Because an account with 
 
 > 1 C: "BR Act s. 49A: Cheque deposits only by bank, RBI, SBI, or notified body (except Govt savings bank schemes)"
 
-N012 · Before we look at your next plan, says Mubina, take two words from this Act with you. You will need them at the end of this class. The first is approved securities. These are the bonds of the Central Government, the bonds of a State, and anything else that the RBI adds to the list.
+N012 · Before we look at your next plan, says Mubina, take two words from this Act with you. The first one comes back at the end of this class. The first is approved securities. These are the bonds of the Central Government, the bonds of a State, and anything else that the RBI adds to the list.
 
 > 1 C: "BR Act s. 5(a) Approved securities: Central Govt, State Govt, or RBI-specified securities"
 
@@ -78,7 +78,7 @@ N016 · So to the second plan. Our owners have promised one hundred crore, she s
 
 > 1 C: "Promised ₹100 cr · paid ₹60 cr · unpaid ₹40 cr → a loan against the ₹40 cr?"
 
-N017 · And if we fail next year, asks Mubina, who gets the forty? The other bank, and not our depositors. That money is the last bucket of water when the house burns. So section fourteen says no, without any exception. A charge on unpaid capital is invalid. The RBI itself cannot allow it.
+N017 · And if we fail next year, asks Mubina, who gets the forty? The other bank, and not our depositors. That money is the last bucket of water when the house burns. Such a right over the bank's property is called a charge. And here section fourteen says no, without any exception. A charge on unpaid capital is invalid. The RBI itself cannot allow it.
 
 > 1 C: "s. 14: ABSOLUTE bar on charging unpaid capital (invalid; even RBI cannot certify)"
 
@@ -86,7 +86,7 @@ N018 · Then on something else, says Anasuya. On everything that the bank owns, 
 
 > 1 C: "s. 14A(1): Floating charge needs PRIOR written RBI certificate (not detrimental to depositors)"
 
-N019 · And if the RBI says no? Then you have ninety days to appeal to the Central Government, and its word is the last one.
+N019 · And if the RBI says no? Then you have ninety days to appeal to the Central Government, and its decision is final.
 
 > 1 C: "s. 14A(3)-(4): Appeal against refusal to Central Govt within 90 days (not 30); decision final"
 
@@ -130,7 +130,7 @@ N028 · If your notes say five lakh, that is the figure of nineteen sixty-eight.
 
 N029 · Mister Nair is on a bank's Board, and a company with fifteen crore of paid-up capital wants a loan. He owns shares of one crore and ten lakh. His wife has fifty lakh, and his minor daughter has twenty lakh. What do they hold together?
 
-> 1 C: "Company: paid-up ₹15 cr · Nair ₹1.10 cr · wife ₹0.50 cr · minor daughter ₹0.20 cr → together?" · H: 7 s
+> 1 C: "Company: paid-up ₹15 cr · Nair ₹1.10 cr · wife ₹0.50 cr · minor daughter ₹0.20 cr → together?" · H: 9 s
 
 N030 · One crore and eighty lakh. Vikrant is relieved. That is below two crore, he says, so Mister Nair may stay in the room.
 
@@ -170,7 +170,7 @@ N038 · And their auditor? Earlier the RBI fixed his fee, after talking to the G
 
 N039 · Now two short stories. A partner has put eleven lakh into a firm whose partners together put in one crore. And a widow comes with a locker form that says, my two sons, half and half. What do you say to each?
 
-> 1 C: "Partner: ₹11 lakh of ₹1 crore: substantial interest? · Locker: two sons, half and half: valid?" · H: 10 s
+> 1 C: "Partner: ₹11 lakh of ₹1 crore: substantial interest? · Locker: two sons, half and half: valid?" · H: 13 s
 
 N040 · The partner has a substantial interest, because eleven per cent is more than ten. And the widow must fill the form again: for a locker, first one son, then the other.
 
@@ -198,11 +198,11 @@ N045 · The RBI sends a demand notice, and the bank has fourteen days to pay. If
 
 > 1 C: "s. 24(6) Pay within 14 days (Civil Court decree) · s. 24(8) RBI may waive on written application for sufficient cause"
 
-N046 · And when it is short a third time in a row, it becomes personal. A director, a manager or a secretary who knew it and let it happen on purpose is fined. It is only five hundred rupees, and five hundred more for every further fortnight. The money is small, but the name on the paper is yours.
+N046 · And when it is short a third time in a row, it becomes personal. A director, a manager or a secretary who knew it and let it happen on purpose is fined. It is only five hundred rupees, and five hundred more for every fortnight after that. The money is small, but the name on the paper is yours.
 
 > 1 C: "s. 24(7) 3rd consecutive fortnight-end: wilful director/manager/secretary fined up to ₹500 + ₹500 per subsequent fortnight-end"
 
-N047 · Now the sum that I promised. A bank was short by thirty crore rupees. It is the second fortnight in a row, and it has fifteen days. The Bank Rate is six point two five per cent. Which yearly rate does it pay?
+N047 · Now the sum that I promised. A bank was short by thirty crore rupees. It is the second fortnight in a row, and by the new calendar it has fifteen days. The Bank Rate is six point two five per cent. Which yearly rate does it pay?
 
 > 1 C: "SLR shortfall ₹30 cr · 15 days · 2nd consecutive fortnight · Bank Rate 6.25% · Penal rate = ?" · H: 6 s
 
@@ -316,7 +316,7 @@ N073 · Forty per cent, and there is no lowest figure.
 
 N074 · Fifth. A shop in the market offers its customers an account with a cheque book. A post office has offered one for years. Why is one allowed, and not the other?
 
-> 1 C: "Q5. Cheque account: post office yes, shop no. Why?" · H: 7 s
+> 1 C: "Q5. Cheque account: post office yes, shop no. Why?" · H: 10 s
 
 N075 · The savings scheme of the Government is an exception in the law. The shop is neither a bank, nor named by the Government.
 
@@ -328,7 +328,7 @@ N076 · Now close the red book in your mind too. When does a director have a sub
 
 > 1 C: "Substantial interest in a company = ?" · H: 9 s
 
-N077 · When he, his wife and his minor child together own more than two crore, or more than ten per cent, whichever is less.
+N077 · When he, his wife or her husband, and a minor child together own more than two crore, or more than ten per cent, whichever is less.
 
 > 1 C: "Company: more than ₹2 crore or more than 10%, whichever is less (own + wife/husband + minor child)"
 

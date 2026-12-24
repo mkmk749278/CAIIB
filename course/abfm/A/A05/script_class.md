@@ -1,6 +1,6 @@
-# A05 · "Ninety Pages Thick: Planning Fundamentals, Steps, Importance, Strong and Weak Sides" · CLASS EDITION (r2, with cue sheet)
+# A05 · "Ninety Pages Thick: Planning Fundamentals, Steps, Importance, Strong and Weak Sides" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 9 / 9 / 9
 - Syllabus: A2.1, A2.2, A2.3, A2.4 — planning fundamentals, scholar definitions, levels and time frames, cross-functional premises, seven-step planning process, importance and advantages, internal and external limitations, and four named pitfalls including death by plan.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Hemavathi Commercial Bank, Chikkamagaluru (Suhasini, Dhananjay, Rizwan).
@@ -106,7 +106,7 @@ N023 · Step one, set the objective. A wedding in May, for four hundred guests. 
 
 > 1 C: "Step 1. Setting Objectives: clear, measurable, percolate down · (Koontz & O'Donnell: Being Aware of Opportunity comes before)"
 
-N024 · Step two is developing premises. What do we all assume? That it will not rain in May. That gold does not get much dearer. A premise is an assumption about the future, and everybody must have the same one. That is what Credit and IT did not have.
+N024 · Step two is developing premises. What do we all assume? That it will not rain in May. That gold does not get much costlier. A premise is an assumption about the future, and everybody must have the same one. That is what Credit and IT did not have.
 
 > 1 C: "Step 2. Developing Premises = the same assumptions about the future for everybody"
 
@@ -114,11 +114,11 @@ N025 · Step three, look for the alternatives. The big hall, the temple, or the 
 
 > 1 C: "Step 3. Identifying Alternatives"
 
-N026 · Step four, weigh them. What does each cost? Can it be done, and in time? How much risk, for how much gain? Does it bring us to the goal? And when a listed company chooses, it also looks at how much profit is left for each share.
+N026 · Step four, weigh them. What does each cost? Can it be done, and in time? How much risk, for how much gain? Does it bring us to the goal? And when a listed company chooses, it also looks at its earnings per share. That is how much profit is left for each share.
 
 > 1 C: "Step 4: Evaluating Alternatives (feasibility, cost, timing, risk-return, goal alignment; financial: EPS, interest, tax, dividends)"
 
-N027 · There the paper likes to push in a foreign word, strengths. Strengths belong to SWOT, the sheet with strong and weak, chance and danger. They do not belong on this pair of scales.
+N027 · There the paper likes to push in a foreign word, strengths. Strengths belong to SWOT, the sheet with strong and weak, chance and danger. They do not belong here, where we weigh one way against another.
 
 > 1 C: "Criteria: feasibility · cost · timing · risk and return · fit with the goal (EPS for financial plans) · NOT: Strengths (SWOT)"
 
@@ -152,7 +152,7 @@ N034 · All right, says Harsha. But the RBI still changed the rate this morning.
 
 > 1 C: "If rates can still shift, what real value does planning give?"
 
-N035 · If it rains in May, who is lost, asks Ketan? The family with the list, or the one without? The first good of a plan is direction. Everybody pulls the same way.
+N035 · If it rains in May, who is lost, asks Ketan? The family with the list, or the one without? The first benefit of a plan is direction. Everybody pulls the same way.
 
 > 1 C: "Advantage 1: direction and coordination"
 
@@ -210,7 +210,7 @@ N048 · And then this lovely line in the letter. As our last plan was a success,
 
 > 1 C: "Limit 6: false sense of security · Limit 7: uncertainty, lack of trustworthy data"
 
-N049 · So if an option says that a plan always gives you data that you can trust, asks Harsha? Then it is false. And if an option says that a plan lowers the spirits of the staff, and calls that an advantage, it is false too. Read such lines twice.
+N049 · So if an option says that a plan always gives you data that you can trust, it is false. And if an option says that a plan lowers the spirits of the staff, and calls that an advantage, it is false too. Read such lines twice.
 
 > 1 C: "False as an advantage: 'always results in trustworthy data' ✗ · 'reduces motivation' ✗"
 

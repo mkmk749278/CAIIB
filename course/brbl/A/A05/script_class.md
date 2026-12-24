@@ -1,6 +1,6 @@
-# A05 · "The Licence: Who May Open a Bank" · CLASS EDITION (r2, with cue sheet)
+# A05 · "The Licence: Who May Open a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 9 / 9 / 9
 - Syllabus: A2.1 — Licensing of banks, cancellation and appeal, Universal and Small Finance Banks, branches and Business Correspondents, foreign banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kurnool, Kabini Finserve (Deepika) and Tamirabarani Commercial Bank (Sanjay).
@@ -172,7 +172,7 @@ N047 · And a Regional Rural Bank sends its application through NABARD, which ad
 > 6 C: "s. 23(4A) RRB branch application: To RBI through NABARD + advance copy directly to RBI"
 
 N048 · One branch in four in a village, says Anasuya. That is expensive. Then I put an ATM there, or a van that comes on Mondays. Does that count?
-> 1 C: "An ATM or a van on Mondays: does it count as a banking outlet?" · H: 4 s
+> 1 C: "An ATM or a van on Mondays: does it count as a banking outlet?" · H: 2 s
 
 N049 · No. Not the ATM, not the machine that takes cash, and not the van. A banking outlet is a fixed place that is open for at least four hours a day, on five days a week. If it is open for less, it is only a part-time outlet.
 > 6 C: "Part-time Banking Outlet: < 4 hrs/day or < 5 days/week · ATMs/CDMs/e-kiosks/mobile branches are NOT BOs"

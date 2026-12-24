@@ -1,0 +1,150 @@
+<title>A16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "New locks + Twice is enough + The appointed day + How much is a bank worth? + A quarter, and a quarter + Case: Biligiri Commercial Bank, Yelandur + Five on the bridge + From memory (N001–N069)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N069", "text": "On the other side of the river, a man is changing the locks. Payaswini Bank, sixty years old. The old chairman stands on the pavement with a plant in his arms. It is the only thing that belongs to him. Anasuya has seen it from the bridge, and now she is cold, although it is April. Can they simply do that, she asks? Take away a whole bank? Not simply, says Mubina. But yes, they can. When may the Government do it? What happens to the deposits, and to the people who work there? And what do the owners get? Let us go through it, step by step. The section is thirty-six AE of the Banking Regulation Act. If they give you amalgamation, moratorium and merger next to it, then this one is the acquisition of a bank by the Government. Undertaking, that means the whole business, with everything in it. The branches, the loans, the deposits, the debts. Who begins? The RBI. It writes a report to the Government. And in this report, there must be one of two things. Either the bank has not obeyed the RBI's orders, and not only once. More than once. Or it is run in a way that hurts the depositors. And even then, the bank may speak first. Why should we not do it, tell us. Only after that comes the order. A bank has once, one single time, sent a paper too late. Can the Government take it for that? No. Once is not enough. There is one day on which everything changes hands. The law calls it the appointed day. In the morning the bank belongs to its shareholders, and in the evening to the Government. Or it goes to another bank at once, if the Government says so. In a real question, the Government did not want to keep the bank and gave it straight to a public sector bank. Is this allowed? Yes. This one is then called the transferee bank. Seethamma's cousin has a deposit there. Will she get her money? Yes. Every contract lives on, as if nothing had happened. Only another name stands on the door. And a customer had gone to court against Payaswini Bank. Does the case die? No. It goes on, now against the new owner. And the people? They keep their jobs, and their pensions too. The Government may leave out some officers, but only by name, and never a workman. How all of this goes is written down in a plan, the scheme. The Government makes it, after it has asked the RBI. It is printed in the Gazette, and Parliament gets to see it. What stops on the appointed day? The loan contracts, the court cases, or the rights of the old owners? Only the third. The bank is no longer theirs. For this, they get money. And how much money? The old chairman says, we built it in sixty years, it is priceless. The law has a sober list. It stands at the end of the Act, in the Fifth Schedule. You know the Third Schedule, that was the balance sheet. The Fifth is for the price. What the bank has, minus what it owes. On which day do we count? On the day before the appointed day. Not on the day of the letter, and not on the day when they pay. Now we walk through the strong room and put a price on each thing. The loans first. Only what will probably come back. A loan of a hundred crore of which sixty will return is worth sixty. Government paper. If it ends within five years, you take the face value or the market value, whichever is higher. The law is friendly here. Dollar notes, at the market rate of the day. The chairs and tables, what they are still worth. And for shares without a market price, one looks at the company and what it has paid in the last five years. And for one thing, there is nothing at all. Old expenses that stand on the sheet like a treasure. The preliminary expenses, so what it cost to found the bank. Commissions, and losses. They look like assets, but they are only smoke. On the other side stand all the debts. Also the guarantees, if the bank will probably have to pay for them. And for a foreign bank, we count only its branches in India. Now do it yourself. Loans of five hundred crore, of which four hundred and thirty will come back. Government paper with a face value of a hundred crore, the market gives ninety-six, and it ends in three years. Founding costs of fifteen. And debts of four hundred and eighty in all. What is the bank worth? Four hundred and thirty, plus one hundred, plus nothing. That is five hundred and thirty. Minus four hundred and eighty. Fifty crore. And it is shared among the shareholders, in proportion to their paid-up capital. If you own two per cent of it, you get one crore. And there is no extra for the dividend that you had hoped for. The amount is first set by the Government, or by the new bank, together with the RBI. And if the owners say, that is a joke? Then there is a tribunal. But not for each one who shouts. At least a quarter of the shareholders must ask for it. And they must own at least a quarter of the capital. Both together. Payaswini Bank has eight thousand shareholders. Two thousand four hundred have signed. But they are all small ones, and together they own a fifth of the capital. Does it go to the tribunal? No. By number they are enough, thirty per cent. But by value, it needs twenty-five, and they have only twenty. With a foreign bank it is simpler. There the bank itself may ask. Three people sit in this tribunal. In the middle a judge, from a High Court or the Supreme Court, still in office or already retired. Then somebody who knows banking. And a chartered accountant. They may call experts, and they may also meet behind closed doors. What they say is final. And if nobody asks in time, then the first offer is final. Who are the three in the tribunal? A judge, a banker, and a chartered accountant. Five marks from Yelandur. The Biligiri Commercial Bank did not obey the RBI three times. It was heard, and it had no good answer. The Government hands its business directly to a public sector bank. Chandrasekhar owns one per cent of the capital. In the books there are twelve crore of founding costs. And Devaki, a cashier, is afraid for her job. At this time a customer has a case against the bank in Mysuru. Question one. Under which section did the Government act? Thirty-six AE. Question two. How much do the founding costs add to the price? Nothing. Question three. What happens to Devaki, and to the case in Mysuru? She keeps her job. And the case goes on, against the new bank. Question four. The price is two hundred crore. How much is it for Chandrasekhar? Two crore. Question five. He finds it too little. Can he go to the tribunal alone? No. It needs a quarter of the shareholders, with a quarter of the capital. Vikrant leans on the bridge and looks into the water. Five short ones. One. Compensation. Which schedule? The fifth. Two. Government paper that ends in two years. Face value or market value? The higher one of the two. Three. Who makes the scheme, and whom must it consult? The Central Government. And it asks the RBI. Four. Who writes the report with which it all begins? The RBI. Five. The day of the valuation? The day before the appointed day. Look away from the screen. For what two reasons can the Government take a bank? It disobeyed the RBI more than once. Or it is run to the harm of its depositors. And the two quarters? A quarter of the shareholders, and a quarter of the capital. Most of our big public sector banks once came to the Government on one single day. Find out which day that was for a bank in your street. The uncle from Mangaluru calls. He has already heard it. Do you see, he says, this is how it ends if one is alone. We should look for a partner in time, like in a good family. Anasuya holds the receiver a little away from her ear. A marriage, she asks? With whom?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
