@@ -30,10 +30,10 @@ N004 · Of the creditors. So Akash's bank has a voice.
 N005 · Door two. Everybody who might have a say is told. The tax office, the RBI, SEBI, and a few more. They have thirty days. And if somebody says nothing?
 > 2 C: "2 NOTICE to regulators: 30 DAYS → silence = ?" · H: 5 s
 
-N006 · Then one takes it that he's got nothing against it.
+N006 · Then it's assumed they have no objection.
 > 2 C: "= NO OBJECTION presumed"
 
-N007 · Door three, objections. Can somebody with a single share hold up the whole marriage? No. One needs a tenth of the shares. And a lender, one twentieth of all debts. So who may object, a shareholder with six per cent, or a lender with six per cent?
+N007 · Door three, objections. Can somebody with a single share hold up the whole marriage? No. A shareholder needs ten per cent of the shares. And a lender, five per cent of all debts. So who may object, a shareholder with six per cent, or a lender with six per cent?
 > 2 C: "3 OBJECTIONS: ≥ 10% of SHARES or ≥ 5% of total DEBT · 6% shareholder or 6% lender?" · H: 7 s
 
 N008 · Only the lender.
@@ -96,7 +96,7 @@ N024 · What would it be if there were only one single firm?
 N025 · A hundred times a hundred. Ten thousand, more isn't possible.
 > 4 B: "MONOPOLY = 10,000"
 
-N026 · From when on does one say, highly concentrated? The American guidelines, which everybody quotes, say since twenty twenty-three, over eighteen hundred. But the book still has the old border. And that's mostly the one in the options.
+N026 · From when on does one say, highly concentrated? The American guidelines, which everybody quotes, say since twenty twenty-three, over eighteen hundred. But the book still has the old border, twenty-five hundred for highly concentrated. And that's mostly the one in the options.
 > 4 C: "HIGHLY CONCENTRATED: > 1,800 ( 2023 ) · old textbook figures ( 2010 ): < 1,500 low · 1,500–2,500 moderate · > 2,500 high"
 
 N027 · So if there's a two thousand in the question, and the options come from the old book?
@@ -172,12 +172,12 @@ N047 · Not quite twenty-six per cent.
 > 7 B: "0.70 ÷ 2.70 = 25.93%"
 
 N048 · But of what? Of the whole new firm, of two hundred eighty. What's her piece worth?
-> 7 C: "25.93% × 280 = ?" · H: 12 s
+> 7 C: "25.93% × 280 = ?" · H: 17 s
 
 N049 · Seventy-two crore sixty, and not seventy. She gets a bite of the synergy too. So what does it cost Nazeer in truth?
 > 7 C: "72.59 − 60 = ?" · H: 7 s
 
-N050 · Twelve and a half crore, a little more. Not ten.
+N050 · Twelve crore sixty. Not ten.
 > 7 B: "COST ( shares ) = PART × COMBINED VALUE − TARGET'S VALUE = ₹12.59 crore"
 
 N051 · So what's left for his people, of the twenty?
@@ -210,13 +210,13 @@ N058 · Two more small sums, both asked in the last two years. The first. Kudla'
 N059 · Seventy-six. Above that, he should get up and leave.
 > 8 B: "MAXIMUM PRICE = STAND-ALONE VALUE + PV OF SYNERGY − ONE-TIME COSTS = ₹76 crore"
 
-N060 · Now with a wish in it. The firm is worth eighty, the synergy is twenty-five, and the buyer wants to keep at least ten of it for himself. What may he offer at most?
+N060 · Now suppose the buyer wants to keep a minimum gain for himself. The firm is worth eighty, the synergy is twenty-five, and the buyer wants to keep at least ten of it for himself. What may he offer at most?
 > 8 C: "80 + 25 − 10 = ?" · H: 8 s
 
 N061 · Ninety-five.
 > 8 B: "₹95 crore"
 
-N062 · And the second. A firm that's worth twenty-six hundred crore restructures, and from now on saves ninety crore each year. One counts with a multiple of five. How much more is it worth?
+N062 · And the second. A firm that's worth twenty-six hundred crore restructures, and from now on saves ninety crore each year. Using a multiple of five. How much more is it worth?
 > 8 C: "90 × 5 = ? · existing value 2,600" · H: 7 s
 
 N063 · Four hundred fifty. The increase was asked, so the twenty-six hundred stays out.
