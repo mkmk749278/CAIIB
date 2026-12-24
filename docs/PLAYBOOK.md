@@ -164,6 +164,9 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   Second round (24 Dec, 738 different questions): ABFM A 122 / 132, D 125 / 153; BRBL A 125 / 150, C2 147 / 168, but BRBL D2 only 95 / 171: whole
   sections of the Companies, LLP, Property, RTI and IT Acts had no fact, and random questions find such holes only by luck. So the
   Acts are now read **section by section** against our facts (`BRBL_SWEEP_*`); do this for every law-heavy unit before the question test.
+  First eight sweeps (24 Dec 2026): 616 new facts, 583 quotes exact, 30 older facts corrected. **Laws to watch before the freeze:** the Corporate Laws (Amendment) Bill, 2026
+  (Companies Act and LLP Act: penalties, small-company limits, CSR) is listed for the session of 21 to 30 Dec 2026; if it becomes an Act by 31 Dec, re-check every penalty in BRBL
+  D15 to D23 and teach it as "issued, coming" until notified. The Jan Vishwas Act 2026 (No. 8 of 2026) changes only one point for banks: RBI Act s. 58B(4AA), the auditor's fine, goes.
 - **Why layers**: the owner cannot judge the subject, there is no human beta group, and the official courseware is not
   available; so no single source can be trusted to decide the course. Each layer catches what the one before misses:
   the syllabus gives the scope; the **source documents** give the depth (IIBF's question writers and its book both
