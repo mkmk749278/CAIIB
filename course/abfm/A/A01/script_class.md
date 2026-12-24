@@ -1,6 +1,6 @@
 # A01 · "Two Chairs and Forty Branches: What Management Is, the Functions, and Why It Matters" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 draft, not locked** (24 Dec 2026) · from Gemini r1 (`research/abfm/inbox/gemini_ABFM_SCRIPT_A01_r1.md`), heavy lines mended by Claude · fresh blind listening running
+- Status: **c3 LOCKED (24 Dec 2026)** · from Gemini r1, heavy lines mended by Claude · three fresh blind listens: 7 / 7, 7 / 7, then **8 / 8 / exam 9** (r3), its last points fixed · 10 of 10 past questions and 38 of 38 facts placed · year-end check: s. 197, BR Act s. 35B
 - Syllabus: A1.1, A1.2, A1.3, A1.4 — what management is, the process, the functions, why it matters.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Sharavathi Commercial Bank, Hassan (Devayani, Sridhar, Afsana).
@@ -40,7 +40,7 @@ N007 · Textbooks put it in one line: management is the process of planning, org
 
 > 1 C: "Process: Plan · Organise · Direct · Control → Organisational goals"
 
-N008 · Three scholars said the same thing, each in his or her own way. Past papers have asked who said which line, so let us meet them one by one.
+N008 · Three classic definitions say this, each in its own way. Past papers quote the line and ask whose line it is, so let us meet them one by one.
 
 > 1 C: "Three classic definitions to keep apart"
 
@@ -48,7 +48,7 @@ N009 · First, Frederick Winslow Taylor. He stood on factory floors, and waste m
 
 > 1 C: "F. W. Taylor: 'best and cheapest way'"
 
-N010 · Ketan smiles at the word cheapest. If you only watch the rupee, he says, nobody will stay in this office. Ranjani agrees. That brings us to the second scholar, Mary Parker Follett.
+N010 · Ketan smiles at the word cheapest. If you only watch the rupee, he says, nobody will stay in this office. Ranjani agrees. That brings us to the second definition, from Mary Parker Follett.
 
 > 1 C: "Not just cost — people matter too"
 
@@ -56,7 +56,7 @@ N011 · Mary Parker Follett put people at the centre. She defined management as 
 
 > 1 C: "Mary Parker Follett: 'getting things done through people'"
 
-N012 · And third, Harold Koontz and Heinz Weihrich. They thought of a manager like the person who sets up the room so others can work well. They defined management as designing and maintaining an environment in which individuals working together efficiently accomplish selected aims.
+N012 · The third one was written by two people together, Harold Koontz and Heinz Weihrich. They thought of a manager like the person who sets up the room so that others can work well. They defined management as designing and maintaining an environment in which individuals working together efficiently accomplish selected aims.
 
 > 1 C: "Koontz & Weihrich: 'designing and maintaining an environment'"
 
@@ -76,7 +76,7 @@ N016 · So finishing on time at double the cost is effective, because the goal w
 
 > 1 C: "Goal met + double cost = effective, inefficient · Low cost + goal missed = efficient, ineffective"
 
-N017 · Let us pause and check the scholars before we move on. Which scholar defined management as the art of knowing what you want to do and seeing that it is done in the best and cheapest way?
+N017 · Before we move on, let us see if the names have stayed. Who defined management as the art of knowing what you want to do and seeing that it is done in the best and cheapest way?
 
 > 1 C: "'Best and cheapest way' — which scholar?" · H: 5 s
 
@@ -110,33 +110,33 @@ N024 · Management has none of these. Nobody needs a licence to be a manager. Th
 
 > 1 C: "Not a full profession: no mandatory degree, no statutory body, AIMA code is voluntary"
 
-N025 · So it is part art, part science. But how do you recognise management when you see it? The books list some features, and the exam also calls them the nature of management. It is goal-oriented: it always aims at something. And it is all-pervasive: you find it in a bank, in a hospital, in a school, in a charity.
+N025 · So it is part art, part science. But how do you recognise management when you see it? The books give seven features, and the exam also calls them the nature of management. We take them two or three at a time. The first two. It is goal-oriented: it always aims at something. And it is all-pervasive: you find it in a bank, in a hospital, in a school, in a charity.
 
-> 1 C: "Features: Goal-oriented · All-pervasive · Multidimensional · Continuous · Group · Dynamic · Intangible"
+> 1 C: "7 features (nature of management) · 1 Goal-oriented · 2 All-pervasive"
 
-N026 · It is multidimensional, a big word for three sides. Ranjani manages the work. She manages the people. And she manages the operations: a loan form goes in at one end, and a sanctioned loan comes out at the other.
+N026 · The third is a big word, multidimensional. It only means that management has three sides. Ranjani manages the work. She manages the people. And she manages the operations: a loan form goes in at one end, and a sanctioned loan comes out at the other.
 
-> 1 C: "Three sides: Work · People · Operations (inputs → service)"
+> 1 C: "3 Multidimensional: Work · People · Operations (inputs → service)"
 
-N027 · It is continuous, because on Monday the round starts again. It is a group activity; nobody manages alone. And it is intangible. You cannot touch it. You feel it when the work goes well and the staff are calm.
+N027 · Three more. It is continuous, because on Monday the round starts again. It is a group activity; nobody manages alone. And it is intangible. You cannot touch it. You feel it when the work goes well and the staff are calm.
 
-> 1 C: "Continuous cycle · Group activity · Intangible force (felt, not touched)"
+> 1 C: "4 Continuous · 5 Group activity · 6 Intangible (felt, not touched)"
 
-N028 · The last feature is the one that was asked: management is dynamic. The world outside does not stand still, so the way you manage cannot stand still either.
+N028 · And the seventh is the one that was asked in the exam: management is dynamic. The world outside does not stand still, so the way you manage cannot stand still either.
 
-> 1 C: "Dynamic: adapts products, processes and people to changing external conditions"
+> 1 C: "7 Dynamic: adapts products, processes and people to changing external conditions"
 
-N029 · Try this. The traders near a branch stop bringing cash and pay by phone. The bank changes its counters. Next year they want something else, and the bank changes again. Which feature of management do we see here?
+N029 · Now two small pictures; name the feature in each. One: the same kind of planning and organising goes on in a temple trust, in an army camp and in our bank. Two: customers stop bringing cash and pay by phone, so the bank changes its counters, and next year it changes them again.
 
-> 1 C: "Customers change → the bank changes, again and again. Which feature?" · H: 6 s
+> 1 C: "1. Temple trust, army camp, bank: same work → ? · 2. Customers change, the bank changes again and again → ?" · H: 11 s
 
-N030 · Dynamic. It adapts, again and again, so that it still reaches its goal.
+N030 · The first is all-pervasive: it is needed everywhere. The second is dynamic: it adapts, again and again, so that it still reaches its goal.
 
-> 1 C: "Dynamic: adapts to a changing world to reach its goal"
+> 1 C: "1. All-pervasive · 2. Dynamic"
 
 ## Three levels and three skills
 
-N031 · Before lunch, a call comes from Panaji. The Managing Director has approved the broad five-year vision for Karnataka. Ranjani will translate that into regional targets for forty branches. Down in each branch, the operations officer will guide counter clerks through daily transactions.
+N031 · So we know what management looks like. Now, who does it? Not only the person in the biggest cabin. Before lunch a call comes from Panaji: the Managing Director has approved the five-year vision. Ranjani will turn it into targets for her forty branches. And in each branch, the operations officer will guide the counter clerks through the day.
 
 > 1 C: "Top (Panaji MD) → Middle (Ranjani, Regional Head) → First-line (Branch supervisory officer)"
 
@@ -144,17 +144,17 @@ N032 · Those are the three levels of management. The top sets the direction. Th
 
 > 1 C: "Top: strategy · Middle: departments/regions · First-line (Supervisory/Operational): direct workers"
 
-N033 · Now a question that a management scholar, Robert Katz, asked. Do all three levels need the same skill? No, he said. At the first line the technical skill matters most, how to really do the job. If a counter clerk is stuck, the officer next to him must know the screen.
+N033 · Now a question that a management scholar, Robert Katz, asked. Do all three levels need the same skill? No, he said. At the first line, technical skill matters most, knowing how to actually do the job. If a counter clerk is stuck, the officer next to him must know the screen.
 
 > 1 C: "Katz's Skills · Technical: most critical at First-line"
 
-N034 · At the top, another skill matters most, the conceptual skill: to see the whole bank, and how the pieces fit. And the human skill, working with people? That one matters equally at all three levels.
+N034 · At the top, it is conceptual skill: to see the whole bank, and how the pieces fit. The third is human skill, which is working well with people, and that matters equally at all three levels.
 
 > 1 C: "Conceptual: most critical at Top · Human relations: equally vital at ALL three levels"
 
 ## What a manager does every week: functions and roles
 
-N035 · Now Ranjani spreads a blank sheet across the second plastic chair. Forty branches are shifting their reporting and core processes to Hubballi over six months. Let us walk through what she actually does, in order.
+N035 · We know who manages. Now let us watch what a manager does. Ranjani spreads a blank sheet across the second plastic chair. Forty branches are shifting their reporting and core processes to Hubballi over six months. We go through her work in order.
 
 > 1 C: "Forty branches moving to Hubballi · The cycle of work"
 
@@ -198,7 +198,7 @@ N045 · First, Henri Fayol in nineteen sixteen. He gave five managerial elements
 
 > 1 C: "Fayol (1916): POCCC (5 elements) · Commanding → modern Directing / Leading"
 
-N046 · Fayol also sorted all the work of a company into six groups. Managing is only one of the six. The other five stand on your screen, one look is enough.
+N046 · Fayol also sorted all the work of a company into six groups. Technical is making the thing. Commercial is buying and selling. Financial is finding the money and using it well. Security means guarding people and property, not a loan security. Then comes accounting. And the sixth is managing itself. His five words, POCCC, sit inside that sixth group.
 
 > 1 C: "Fayol's 6 industrial groups: Technical · Commercial · Financial · Security · Accounting · Managerial"
 
@@ -206,7 +206,7 @@ N047 · Second, POLC. The modern textbooks made Fayol's list shorter, four funct
 
 > 1 C: "POLC (4 functions, modern adaptation): Planning · Organising · Leading · Controlling (folds Staffing into Organising)"
 
-N048 · Now a small knot. If a question asks which thinker belongs to POLC, choose Henri Fayol. He really gave five words, and the books cut them to four. But the idea of functions is his.
+N048 · There is one exam trap here. If a question shows you POLC and asks for the thinker, still choose Henri Fayol. He gave five words, and the books cut them to four, but the idea of functions is his.
 
 > 1 C: "Exam nuance: POLC linked to Henri Fayol (originally 5 elements POCCC; POLC is 4-function modern form)"
 
@@ -214,13 +214,13 @@ N049 · Third, Luther Gulick in nineteen thirty-seven expanded the list to seven
 
 > 1 C: "Gulick (1937): POSDCORB (7 elements)"
 
-N050 · Those last two letters are R for Reporting and B for Budgeting, splitting out what other models tuck inside Controlling. And watch the C in POSDCORB: it stands for Coordinating, not Controlling.
+N050 · Those last two letters are R for Reporting and B for Budgeting, splitting out what other models tuck inside Controlling. And watch the C and O in the middle, they go together: C-O stands for Coordinating, not Controlling.
 
 > 1 C: "POSDCORB · C = Coordinating (not Controlling) · R = Reporting · B = Budgeting"
 
 N051 · Harsha finds a printed list in the old cupboard. It has only four words, and Staffing is not one of them. Which list is it? And which thinker do we connect with it?
 
-> 1 C: "4 functions (Staffing folded in) = ? · Closest theorist (originally 5 elements) = ?" · H: 7 s
+> 1 C: "4 functions (Staffing folded in) = ? · Closest theorist (originally 5 elements) = ?" · H: 9 s
 
 N052 · It is POLC, and the thinker is Henri Fayol. His own list had five.
 
@@ -242,25 +242,25 @@ N056 · The second bucket is about information. She reads the branch reports, an
 
 > 1 C: "Informational (3): Monitor · Disseminator · Spokesperson"
 
-N056a · So, inside or outside? Harsha comes back from a meeting and tells the team what head office has decided. Which role did he play just now?
-
-> 1 C: "Harsha tells his own team the news: which role?" · H: 5 s
-
-N056b · Disseminator, because he told his own people. The same words to a newspaper, and he is the Spokesperson.
-
-> 1 C: "Inside = Disseminator · Outside = Spokesperson"
-
 N057 · The third bucket is about decisions. One of them you have seen already: when she settled the generator fight, she was the Disturbance Handler. When she decides which branch gets two more clerks, she is the Resource Allocator.
 
 > 1 C: "Decisional: Disturbance Handler · Resource Allocator"
 
-N057a · Two are left. She starts something that was not there before: the Entrepreneur. And she sits with the landlord and brings the rent down: the Negotiator. That makes ten roles.
+N057a · Two are left. When she launches something new, say, a weekend loan camp that the region never had, she is the Entrepreneur. And when she sits with the landlord and brings the rent down, she is the Negotiator. That makes ten roles.
 
 > 1 C: "Decisional (4): Disturbance Handler · Resource Allocator · Entrepreneur · Negotiator"
 
+N057b · Now all ten are on the table, one check. Harsha comes back from a meeting and tells the team what head office has decided. Which role did he play just now?
+
+> 1 C: "Harsha tells his own team the news: which role?" · H: 5 s
+
+N057c · Disseminator, because he told his own people. The same words to a newspaper, and he is the Spokesperson.
+
+> 1 C: "Inside = Disseminator · Outside = Spokesperson"
+
 ## Why management matters: three sets of objectives
 
-N058 · By Friday evening the Hubballi office finally has desks, power, and its first ten branches onboarded. Harsha asks why the head office cares so much about management theory when deposits and loans bring in the money.
+N058 · So a manager has five functions and ten roles. That is a lot of effort, and Harsha asks the natural question. It is Friday evening, the office finally has desks, power, and its first ten branches. Deposits and loans bring in the money, he says, so why does the head office care so much about management?
 
 > 1 C: "Why does management matter?"
 
@@ -282,15 +282,15 @@ N062 · So why does management matter? It pulls many people towards one goal. It
 
 ## When the Board sets the boss's pay: statutory caps
 
-N063 · There is one more paper on the chair, and it is about managers too. What may a company pay the person at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
+N063 · So good managers matter, and good managers cost money. That brings the last topic of this unit, one that the exam asks with numbers: how much may a company pay the people at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
 
 > 1 C: "Board reviewing MD's pay · Can a board pay whatever it wants?" · H: 3 s
 
-N064 · He cannot, says Ketan. The people at the top handle other people's money, so the law puts a ceiling on what they may take home. Past papers have asked for this ceiling, so we climb slowly.
+N064 · He cannot, says Ketan. The people at the top handle other people's money, so the law puts a ceiling on what they may take home. We will take it in two steps: first one big limit for everybody together, and then the smaller limits inside it.
 
-> 1 C: "Who limits the pay at the top?"
+> 1 C: "Step 1: one big limit for all · Step 2: smaller limits inside it"
 
-N065 · The law is the Companies Act, Section one hundred ninety-seven, and it speaks about public companies. Take all the directors and the manager together. Their pay may not be more than eleven per cent of the net profit.
+N065 · Step one, the big limit. The law is the Companies Act, Section one hundred ninety-seven, and it speaks about public companies. Take all the directors and the manager together. Their pay may not be more than eleven per cent of the net profit.
 
 > 1 C: "Companies Act, 2013 · s. 197(1) · all together: 11% of net profits (counted under s. 198)"
 
@@ -302,23 +302,31 @@ N067 · Before, the Central Government also had to say yes. That is gone since S
 
 > 1 C: "Central Govt approval omitted w.e.f. 12 Sep 2018 (Companies Amendment Act, 2017)"
 
-N068 · Now look inside the eleven. First the people who work there full time: a Managing Director, a Whole-Time Director, or a Manager. If there is one such person, five per cent. If there are more, ten per cent for all of them together.
+N068 · Step two, the smaller limits inside the eleven. First the people who run the company full time: a Managing Director, a Whole-Time Director, or a Manager. This Manager is not a branch manager; the Act means the one person who runs the whole company. If there is one such person, five per cent. If there are more, ten per cent for all of them together.
 
 > 1 C: "Full time (MD / Whole-Time Director / Manager): one = 5% · more than one = 10% together"
 
-N069 · Then the people who only come for the meetings, the Non-Executive Directors. All of them together get one per cent. But if the company has no full-time head at all, they carry more, and the limit is three.
+N069 · Then the people who only come for the meetings, the Non-Executive Directors. All of them together get one per cent. But if the company has no full-time head at all, they carry more, and the limit is three per cent.
 
 > 1 C: "Non-Executive Directors, together: 1% · 3% if there is no MD / WTD / Manager"
 
-N069a · And to go above one of these smaller limits, the shareholders must pass a special resolution. That means, for every vote against, at least three votes in favour.
+N069a · And to cross one of these smaller limits? Here a simple yes in the meeting is not enough. The shareholders must pass a special resolution. That means, for every vote against, at least three votes in favour.
 
-> 1 C: "Above 5 / 10 / 1 / 3%: special resolution (votes for ≥ 3 × votes against)"
+> 1 C: "Cross the big 11%: general meeting + Schedule V · Cross a small limit (5 / 10 / 1 / 3%): special resolution (votes for ≥ 3 × against)"
 
-N070 · One thing for us as lenders. The company has not paid its loan, and now it wants to pay its directors more. Then the bank must agree first, before the shareholders vote.
+N069b · Let us see if the two steps are clear. A company has one Managing Director, and it wants to pay him six per cent of the net profit. Everybody together still stays within eleven. What does it need?
+
+> 1 C: "One MD: 6% · all together: within 11% → what is needed?" · H: 7 s
+
+N069c · A special resolution. The big limit is safe, but his own limit, five per cent, is crossed.
+
+> 1 C: "6% > 5% (one full-time head) → special resolution"
+
+N070 · There is one rule here that protects us as lenders. Suppose the company has defaulted on its loan, and still it wants to cross these limits for its directors. Then it must first get the approval of the bank that gave the loan, and only after that can it go to its shareholders.
 
 > 1 C: "Default on bank / PFI / NCD / secured creditor dues → prior creditor approval before general meeting"
 
-N071 · Mandovi is a bank, so there is a second law, the Banking Regulation Act of nineteen forty-nine, Section thirty-five B. A bank needs RBI's approval before it appoints its Managing Director or Chief Executive, before it removes them, and before it fixes their pay.
+N071 · That was for companies in general. Mandovi is a bank, so there is a second law, the Banking Regulation Act of nineteen forty-nine, Section thirty-five B. A bank needs RBI's approval before it appoints its Managing Director or Chief Executive, before it removes them, and before it fixes their pay.
 
 > 1 C: "BR Act, 1949 s. 35B: prior RBI approval · chairman, MD, director, manager, CEO: appointment, re-appointment, termination, remuneration · also changes in the maximum number of directors"
 
@@ -326,7 +334,7 @@ N072 · Careful with that section number. Section thirty-five B is for leadershi
 
 > 1 C: "Section 35B = RBI approval for pay/appointment · Section 35 = Inspection"
 
-N073 · Let us use it once. A public company has a net profit of four hundred crore rupees. It has two Whole-Time Directors and four Non-Executive Directors. First, what is the limit for everybody together?
+N073 · Now back to the first law, Section one hundred ninety-seven, with real numbers. A public company has a net profit of four hundred crore rupees. It has two Whole-Time Directors and four Non-Executive Directors. First, what is the limit for everybody together?
 
 > 1 B: "Net profit ₹400 cr · 2 Whole-Time · 4 Non-Executive" · C: "(a) Everybody: ?" · H: 8 s
 
@@ -426,7 +434,7 @@ N095 · Question four. According to Robert Katz, which of the three managerial s
 
 > 1 C: "Q4. Katz's skill equally important at all 3 levels?" · H: 5 s
 
-N096 · Human relations, or people skills.
+N096 · Human skill, also called human relations or people skill.
 
 > 1 C: "Q4. Human relations (people) skills"
 
@@ -450,13 +458,13 @@ N100 · Three per cent for the Non-Executive Directors, instead of one per cent.
 
 N101 · Now without looking. Say the five functions in their order. Then the three buckets of Mintzberg.
 
-> 1 C: "5 functions in order · Mintzberg's 3 buckets" · H: 12 s
+> 1 C: "5 functions in order · Mintzberg's 3 buckets" · H: 15 s
 
 N102 · Planning, Organising, Staffing, Directing, Controlling. And the buckets: Interpersonal, Informational, Decisional.
 
 > 1 C: "POSDC · Interpersonal, Informational, Decisional · s. 197: 11% · s. 35B: RBI"
 
-N103 · Now see the whole class as one picture. Six things hang on it. Who defined management, and how. What it is, from effective to dynamic. The three levels and their skills. The four lists of functions, and Mintzberg's ten roles. The three kinds of objectives. And last, the limits on the pay at the top. If you can say two things about each, you have it.
+N103 · Now see the whole class as one picture, in six parts. Who defined management, and how. What it is, from effective to dynamic. The three levels and their skills. The functions, and the ten roles. The three kinds of objectives. And last, the limits on the pay at the top. If you can say two things about each, you have it.
 
 > 1 M: centre "Management Fundamentals" · "Definitions: Taylor (cheapest), Follett (people), Koontz (environment)" · "Aim & Nature: Effective vs Efficient · Art, soft science, not full profession · Dynamic, intangible" · "Levels & Katz: Top (Conceptual), Middle, First-line (Technical) · Human = all" · "Functions & Roles: POSDC (5), POCCC (5), POSDCORB (7), POLC (4) · Coordination = essence · Mintzberg 10 (3-3-4)" · "Objectives: Org (Survival→Profit→Growth), Personal, Social" · "Pay Caps: Companies Act s.197 (11%, 5/10%, 1/3%, no CG post-2018) · BR Act s.35B (RBI)"
 
