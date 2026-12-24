@@ -16,3 +16,5 @@
 | A16 | New locks at the bank across the river. | A marriage, she asks? With whom? | Kumaradhara Bank, Puttur; case: Biligiri, Yelandur: Devaki, Chandrasekhar |
 | A17 | Mubina once locked up a bank, twenty-one keys on one ring. | The director's new car, in his wife's name. | Kumaradhara Bank, Puttur; case: Talacauvery Commercial Bank, Madikeri: Kusuma, Poovaiah |
 | A08 | A cat has made itself comfortable on the red cushion; an advertisement for a Managing Director. | An old lady with a tin box; everybody looks at Mubina. | Kumaradhara Bank, Puttur; case: Pinakini Commercial Bank, Nellore: Jayaram, Bhavani |
+| A09 | Seethamma opens her biscuit tin on the counter. | The line for the nominee is still empty. | Kumaradhara Bank, Puttur; case: Hagari Commercial Bank, Ballari: Manjula, Rafiq |
+| A11 | A photograph of a red truck. | The flower seller asks if one can pay her by phone. | Kumaradhara Bank, Puttur; case: Arkavathi, Ramanagara |

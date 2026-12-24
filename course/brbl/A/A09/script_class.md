@@ -1,6 +1,6 @@
-# A09 · "The Tin Box: Who May Take Deposits, and What Happens to the Forgotten Ones" · CLASS EDITION (r1, with cue sheet)
+# A09 · "The Tin Box: Who May Take Deposits, and What Happens to the Forgotten Ones" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r2 8.5 / 8.5 / 9.5 / 9, fixes applied
 - Syllabus: A3.1, A3.2 — RBI's power to give directions; acceptance of deposits.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), and Seethamma with her tin box; see `story_A.md`. Case: Hagari Commercial Bank, Ballari (Manjula, Rafiq).
@@ -17,7 +17,7 @@ N001 · Seethamma is seventy-four, and she has walked up the stairs without help
 N002 · In my town a man takes money too, she says. He has a shop beside the temple, and he pays fifteen per cent. My sister gave him everything. Vikrant swallows. And you, he asks? I came to look at your faces first.
 > 1 S: Seethamma looks at the three of them
 
-N003 · A clever woman. That is the question for today. Who may take money from the public at all? What must a bank keep to when it takes it? And what happens to money which everybody forgets?
+N003 · A clever woman. That is the question for today. Who may take money from the public at all? What rules must a bank follow when it takes deposits? And what happens to money which everybody forgets?
 > 1 C: "Who may take deposits? · what are the rules? · what about forgotten deposits?"
 
 
@@ -44,7 +44,7 @@ N009 · An investment firm, XYZ Capital, opens accounts for its customers and gi
 N010 · No. Only if the Central Government had named it for that. This was a whole case in the exam.
 > 2 C: "s. 49A: not unless notified by the Central Government"
 
-N011 · And what if a finance company which may take deposits does not pay back at the end? There is a tribunal for company matters, the NCLT. It can order the company to pay, even if nobody has complained.
+N011 · And what if a finance company which may take deposits does not pay back at the end? There is a tribunal for company matters, the National Company Law Tribunal, or NCLT. It can order the company to pay, even if nobody has complained.
 > 2 C: "s. 45QA: NBFC does not repay a matured deposit → NCLT orders repayment, on application or on its own"
 
 N012 · And whoever does not obey this order pays at least five thousand rupees for every day, and can go to prison for up to three years. In older books you find fifty rupees a day there.
@@ -125,7 +125,7 @@ N033 · Only for very big single deposits may a bank set its own price. They are
 N034 · And these prices must be open to everybody. On every working day, the rates must be on the website by ten in the morning, or ten past ten at the latest. That is new, since the first of October twenty twenty-six.
 > 5 C: "Bulk rates on the website: 10:00 AM every business day, latest 10:10 (since 1 Oct 2026)"
 
-N035 · On a current account she gets nothing. There is one sad exception. If a person dies and his shop account lies there until the family gets it, the bank pays the savings rate for this time.
+N035 · On a current account she gets nothing. There is one sad exception. If a sole trader dies and his current account lies there until the family gets it, the bank pays the savings rate for this time.
 > 5 C: "CURRENT account: NO interest · exception: deceased individual or sole proprietor: savings rate"
 
 N036 · Can she break her fixed deposit before the time? For amounts up to one crore, the bank must allow it to every person. Above that it may say, this one you cannot break. The old line was fifteen lakh.
@@ -197,7 +197,7 @@ N055 · The two in the middle are true.
 N056 · Vikrant writes all these numbers down, and then he stops. Who has decided all this? Three crore, ten o'clock, two hundred and fifty rupees. I do not find it in the Act.
 > 7 S: Vikrant turns the pages of the red book
 
-N057 · You will not find it. The Act only says, the RBI may give directions. The rest comes in the RBI's directions. And a direction is not advice. The bank must obey. The strongest one is section thirty-five A.
+N057 · You will not find it. The Banking Regulation Act only says that the RBI may give directions. The rest comes in the RBI's directions. And a direction is not advice. The bank must obey. The strongest one is section thirty-five A.
 > 7 C: "s. 35A, BR Act: RBI may issue DIRECTIONS to banks, binding"
 
 N058 · When may it do that? In the interest of the public, or of banking policy. Or to stop a bank from working against its depositors, or against itself. And so that a bank is properly managed.
@@ -215,7 +215,7 @@ N061 · Once there was a long list, food grains, oil seeds, cotton, sugar. Most 
 N062 · And two newer sections stand beside it, and they look like twins. A big borrower does not pay for years. Can the RBI tell the bank, take him to the insolvency court? Yes, but only if the Central Government has given it the power. Thirty-five double A.
 > 7 C: "s. 35AA: Central Government AUTHORISES RBI → direct banks to start INSOLVENCY (IBC) against a defaulter"
 
-N063 · And for bad loans in general it can write its letters by itself, without asking anybody. It can also name a committee which advises the banks. Thirty-five AB.
+N063 · And for bad loans in general it can issue directions on its own, without asking anybody. It can also name a committee which advises the banks. Thirty-five AB.
 > 7 C: "s. 35AB: RBI ON ITS OWN: directions on STRESSED ASSETS, advisory committees"
 
 N064 · The RBI wants a bank to open an insolvency case against a steel company. Which of the two sections, and whom does it need for that?
@@ -278,7 +278,7 @@ N080 · One. Who may ask the court for a search at the man beside the temple? On
 N081 · Both.
 > 9 C: "Authorised officer of RBI or of the State Government"
 
-N082 · Two. Money in a safe deposit locker. What is the bank there?
+N082 · Two. Gold in a safe deposit locker. What is the bank there?
 > 9 C: "Q2. Locker → the bank is …?" · H: 5 s
 
 N083 · The lessor.

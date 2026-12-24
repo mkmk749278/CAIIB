@@ -1,6 +1,6 @@
-# A11 · "A Truck for the Brother-in-Law: Loans, and What They May Cost" · CLASS EDITION (r1, with cue sheet)
+# A11 · "A Truck for the Brother-in-Law: Loans, and What They May Cost" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r2 8.5 / 9 / 9.5 / 9, fixes applied
 - Syllabus: A3.4, A3.5 — Loans and advances; regulation of interest rates.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Arkavathi Commercial Bank, Ramanagara (Pallavi, Nagesh).
@@ -143,7 +143,7 @@ N039 · There is a second word beside it, large defaulter. That begins at one cr
 N040 · You do not simply write somebody on such a list. He gets a letter, and he has twenty-one days to answer. One committee looks at it. If it says yes, he can write to a second committee, within fifteen days. And all this must be over six months after the loan has gone bad.
 > 5 C: "Show cause: 21 DAYS → IDENTIFICATION committee → representation 15 DAYS → REVIEW committee · within 6 MONTHS of becoming NPA"
 
-N041 · And if he is on it? No bank gives him anything more. Not even in the first year after his name has been taken off. And for a new business he waits five years.
+N041 · And if he is on it? No bank gives him anything more. Not even for one year after his name is removed from the list. And for a new business he waits five years.
 > 5 C: "While listed and 1 YEAR after removal: no additional credit · new ventures: 5 YEARS after removal"
 
 N042 · Somebody has a debt of forty lakh, and he has bought a flat with the money for his machine. Which one is he, wilful or large?
@@ -182,7 +182,7 @@ N051 · The bank looks at it every month. For you it changes at the next reset, 
 N052 · But people saw something. When the RBI raised its rate, their loans went up at once. When it fell, nothing happened for a long time. So for many loans there is a ruler from outside now, which the bank cannot bend. The external benchmark, and the rate is called EBLR.
 > 6 C: "EXTERNAL BENCHMARK (EBLR): a rate the bank cannot influence"
 
-N053 · The repo rate of the RBI, for example. Or the yield of Treasury Bills for three or six months. Or another one that FBIL publishes. For one kind of loan, the bank must take the same ruler for all.
+N053 · The repo rate of the RBI, for example. Or the yield of Treasury Bills for three or six months. Or another benchmark that FBIL, Financial Benchmarks India Limited, publishes. For one kind of loan, the bank must take the same ruler for all.
 > 6 C: "RBI REPO rate · 3-month or 6-month T-BILL yield · another FBIL benchmark · ONE benchmark for one loan category"
 
 N054 · For which loans is it a must? For people, so home and car loans with a floating rate, and for small firms, since October twenty nineteen. For medium firms since April twenty twenty. And it moves at least every three months. Not once a year, that was the other one.
@@ -191,7 +191,7 @@ N054 · For which loans is it a must? For people, so home and car loans with a f
 N055 · On top of the ruler comes the spread. The risk part of it may only change if the customer himself has clearly changed. The rest once in three years. But the bank can always come down earlier, if it treats everybody alike.
 > 6 C: "SPREAD: credit risk premium: only if credit assessment changes substantially · other parts: once in 3 YEARS · reduction may come EARLIER"
 
-N056 · Two home loans. One hangs on the repo rate, and one on the MCLR. The RBI goes down today. How long can it take at most, until each of them feels it?
+N056 · Two home loans. One is linked to the repo rate, and one to the MCLR. The RBI cuts its rate today. How long can it take at most before each borrower feels it?
 > 6 C: "Repo falls today · loan A on the repo rate · loan B on the MCLR → feels it at the latest after?" · H: 9 s
 
 N057 · Three months for the first. For the second one, up to a year.
@@ -248,7 +248,7 @@ N070 · No. For small firms it must be an external benchmark.
 N071 · Dinesh has come himself, with the garland. Five short ones, says Mubina, and then I will talk to him.
 > 9 S: Dinesh with the garland
 
-N072 · One. Eight per cent of what is in the MCLR?
+N072 · One. What makes up the eight per cent share in the MCLR?
 > 9 C: "Q1. Marginal cost of funds: 92% borrowings + 8% of ?" · H: 5 s
 
 N073 · The return on the net worth.
@@ -287,13 +287,13 @@ N082 · Look away from the screen. To whom can we not lend, and against what?
 N083 · Not to directors and their firms, and not to people for whom they sign. Not against our own shares.
 > 10 C: "s. 20"
 
-N084 · And the two rulers for the interest. How often does each of them move at the latest?
+N084 · And the two benchmarks for the interest. How often must each of them reset at the latest?
 > 10 C: "EBLR ? · MCLR ?" · H: 6 s
 
 N085 · Three months, and a year.
 > 10 M: "s. 20: directors, own shares | s. 20A: RBI for remission | related parties 5 / 10 / 25 | exposure 20%, group 25% | DP or limit, the lower | wilful ₹25 lakh | s. 21A, Gowda | MCLR 4 parts, 1 year | external: 3 months"
 
-N086 · Take your own home loan, or that of a friend. Look in the letter. On which ruler does it hang?
+N086 · Take your own home loan, or that of a friend. Look at the sanction letter. Which benchmark is it linked to?
 > 10 C: "Your task: one home loan: repo rate, T-Bill or MCLR?"
 
 N087 · In the end Dinesh gets his truck, but from another bank, and without the signature of Anasuya. He sends a photograph of it. Now it is blue.
