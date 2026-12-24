@@ -7,7 +7,7 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 |---|---|---|---|---|
 | 1 Official syllabus (units / sub-topics) | 45 / 380 done | 55 / 417 done | 35 / 291 done | 30 / 278 done |
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
-| 2b Captions (Drive `JAIIB/<PAPER>/_downloads/captions`; about one video a minute) | queued 4th | arriving since 11:27 AM IST, 24 Dec; `tasks/make_captions.py PPB <next batch no> <work dir>` sends the new ones to Gemini; batches 1-4 (19 videos + 2 twins) sent | queued 3rd | queued 2nd |
+| 2b Captions (Drive `JAIIB/<PAPER>/_downloads/captions`; about one video a minute) | queued 4th | arriving since 11:27 AM IST, 24 Dec; `tasks/make_captions.py PPB <next batch no> <work dir>` sends the new ones to Gemini; batches 1-9, 11, 12 read: 2,366 rows, every time mark checked; 13-26 are being read; then `make_new.py` / `join_new.py` join them to the bank | queued 3rd | queued 2nd |
 | 2c Papers and web pages (rows, raw; all collected 2026-12-24) | 3,339 | 3,014 | 2,682 | 2,048 |
 | 2c2 One clean list, no raw row lost (machine count) | 1,356 lines, every raw row counted | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | 1,346 lines, every raw row counted | 1,055 questions, every raw row counted |
 | 2d Question bank closed | no | no | no | no |
