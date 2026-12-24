@@ -3,6 +3,8 @@
 # Two lanes run side by side: "quick" (messages, workflow starts, ping) and "heavy" (one download at a time; caption lists give way to everything else).
 # A job is claimed by moving it pending/ -> running/, then done/ or failed/. Projects and their Drive places: ~/.studio_worker/routes.tsv (private, from Drive).
 # Install or update: tools/phone/install_worker.sh. Commands: studio start | status | retry | stop | restart
+# Any project's session can see the phone without asking the owner: Drive Studio-Queue/worker/status.txt, new every 2 minutes (old time = phone offline
+# or stopped), and can free a stuck download lane with a job {"action":"restart_heavy"} (2026-12-24).
 set -uo pipefail
 
 GH_OWNER="mkmk749278"
@@ -122,7 +124,7 @@ safe_urls() {  # fills SAFE_URLS or rejects the job
 
 run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back to pending/)
   STATUS=done
-  if [[ "$ACTION" != ping ]]; then
+  if [[ "$ACTION" != ping && "$ACTION" != restart_heavy ]]; then
     known_repo "$REPO" || { reject "unknown repo '$REPO'"; return; }
     [[ "$ACTION" == gh_workflow || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
   fi
@@ -136,6 +138,9 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
         echo "TERMUX_API=$(command -v termux-notification >/dev/null 2>&1 && echo OK || echo MISSING)"
         df -h "$HOME" | tail -n 1
       } | tee -a "$LOG_FILE" ;;
+
+    restart_heavy)  # a session frees a stuck download lane; its job goes back to the queue
+      revive_heavy now 2>&1 | tee -a "$LOG_FILE" ;;
 
     fetch_media)
       local script target tmp; script=$(route "$REPO" 5); target=$(route "$REPO" 3); tmp="$WORK/fetch_${REPO}.sh"
@@ -234,7 +239,7 @@ finish() {  # log up, job out of running/
 }
 
 one_job() {
-  if [ "$LANE" = heavy ]; then touch "$WORK/beat_heavy" "$WORK/busy_heavy"; fi
+  if [ "$LANE" = heavy ]; then touch "$WORK/beat_heavy"; echo "$ACTION" > "$WORK/busy_heavy"; echo "$LOG_FILE" > "$WORK/busy_log"; fi
   run_action; finish
   if [ "$LANE" = heavy ]; then rm -f "$WORK/busy_heavy"; touch "$WORK/beat_heavy"; fi
 }
@@ -301,17 +306,41 @@ wake_pool() {
 # The heavy lane touches beat_heavy every round and keeps busy_heavy while a job runs. Dead, or no beat for 20 minutes (4 hours inside a job): start it again.
 # 9>&- : the new lane must not inherit this lane's lock.
 revive_heavy() {
-  local limit=$HEAVY_QUIET age why=stopped
+  local limit=$HEAVY_QUIET age why=stopped; [ "${1:-}" = now ] && limit=0
   if alive heavy; then
-    [ -f "$WORK/busy_heavy" ] && limit=$HEAVY_JOB_MAX
+    [ -f "$WORK/busy_heavy" ] && [ "$limit" -gt 0 ] && limit=$HEAVY_JOB_MAX
     age=$(( $(date +%s) - $(stat -c %Y "$WORK/beat_heavy" 2>/dev/null || date +%s) ))
+    # a caption list writes a line at least every 20 minutes; silent for 45 = stuck (2026-12-24: it waited on a sign-in page)
+    if [ "$limit" -gt 0 ] && [ "$(cat "$WORK/busy_heavy" 2>/dev/null)" = fetch_captions ]; then
+      limit=${CAPS_QUIET:-2700}; age=$(( $(date +%s) - $(stat -c %Y "$(cat "$WORK/busy_log")" 2>/dev/null || date +%s) ))
+    fi
     [ "$age" -lt "$limit" ] && return 0
-    why="frozen for $((age / 60)) minutes"
+    why="frozen for $((age / 60)) minutes"; [ "$limit" -eq 0 ] && why="stopped by a restart_heavy job"
     kill -TERM -- "-$(cat "$WORK/heavy.pid")" 2>/dev/null; sleep 3; kill -KILL -- "-$(cat "$WORK/heavy.pid")" 2>/dev/null; sleep 1
   fi
   say "Lane heavy was $why; starting it again"
   touch "$WORK/beat_heavy"
   setsid nohup bash "$0" _loop heavy </dev/null >> "$DAEMON_LOG" 2>&1 9>&- &
+}
+
+# The phone's own status, for the sessions that cannot see it. Sign-in links, tokens and mail addresses never leave the phone.
+clean() { sed -E 's#https?://127\.0\.0\.1[^ ]*#(sign-in link)#g; s#([?&](state|code|key|token|sig)=)[^ &"]+#\1***#g; s#(ya29\.|gh[pousr]_|github_pat_|GOCSPX-|AIza|1//)[A-Za-z0-9_.-]+#***#g; s#[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z.]+#(mail)#g'; }
+post_status() {
+  local now f j; now=$(date +%s)
+  [ $((now - ${STATUS_LAST:-0})) -ge "${STATUS_SEC:-120}" ] || return 0
+  STATUS_LAST=$now; f="$WORK/status.txt"
+  {
+    echo "Phone status, $(TZ=IST-5:30 date '+%d %b %Y %I:%M:%S %p') IST. Written every 2 minutes; if this time is old, the phone is offline or the worker stopped."
+    for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
+    if [ -f "$WORK/busy_heavy" ]; then echo "Download lane: in a job, last sign of life $(( now - $(stat -c %Y "$WORK/beat_heavy" 2>/dev/null || echo "$now") )) s ago"; fi
+    if command -v termux-battery-status >/dev/null; then echo "Battery: $(timeout 5 termux-battery-status 2>/dev/null | jq -r '"\(.percentage)% \(.status)"' 2>/dev/null)"; fi
+    echo "Free space: $(df -h "$HOME" | awk 'END {print $4}')"
+    echo "Now: $(timeout 60 rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
+    echo "Waiting: $(timeout 60 rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
+    echo "--- Worker log ---"; tail -n 40 "$DAEMON_LOG" 2>/dev/null
+    j=$(ls -t "$WORK/logs"/*.log 2>/dev/null | head -1); [ -n "$j" ] && { echo "--- Newest job log: $(basename "$j") ---"; tail -n 25 "$j"; }
+  } 2>/dev/null | clean > "$f.new" && mv "$f.new" "$f"
+  timeout 90 rclone copyto "$f" "${QUEUE}worker/status.txt" --retries 1 --contimeout 20s </dev/null 2>/dev/null || true
 }
 
 # running = its lock is held (a saved process number can belong to something else after the phone restarts)
@@ -339,7 +368,7 @@ case "${1:-start}" in
     [ "$LANE" = quick ] && every=$QUICK_SEC || every=$HEAVY_SEC
     while true; do
       [ "$LANE" = heavy ] && touch "$WORK/beat_heavy"
-      if check_drive; then round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; }; sleep "$every"; else sleep "$DOWN_SEC"; fi
+      if check_drive; then round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; post_status; }; sleep "$every"; else sleep "$DOWN_SEC"; fi
     done ;;
   status)
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done

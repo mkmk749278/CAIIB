@@ -960,6 +960,10 @@ clip the owner already likes gets repairs, not new ideas. `people.js` and `place
   frozen, not dead. Now the queue's Drive calls have time limits, and the quick lane restarts a heavy lane that has stopped or shows no sign of life for 20 minutes (4 hours inside a job). The same day 176 notices for finished ABM work sat in `pending/`, sent one every 5 minutes: moved to `done/`; listening, batch and research requests
   no longer ask Gemini for a notice (Claude reads the answer in Drive), only visuals rounds do.
   Not taken from Gemini's proposal: a separate uploader (each project's script uploads its own), tmux windows, Wi-Fi rules.
+- **Live phone status (2026-12-24).** A job's log reached Drive only when the job ended, so a caption job waiting on a sign-in page was invisible
+  and the owner had to send screenshots. The quick lane now posts `Studio-Queue/worker/status.txt` every 2 minutes (sign-in links, tokens and mail
+  addresses removed), a `restart_heavy` job frees the download lane, and a caption job silent for 45 minutes is restarted (before: 4 hours).
+  Cause of the hang: a second rclone remote ("bob", a line Claude gave the night before) broke the script's `listremotes | grep -q` check.
 - **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
   phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub
   secrets are only listed (some of their workflows read the token without a key). Delete the old key only after every place is checked. Reason: the environment held a key and a token that did not match.
