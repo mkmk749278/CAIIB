@@ -1,0 +1,1301 @@
+qid,syllabus_id,form,question,numbers,cycles,times,answers_seen
+IEIFS-0001,A1.1,define,How is Purchasing Power Parity (PPP) calculated?,,2026-11,1,
+IEIFS-0002,A1.1,define,How is Purchasing Power Parity (PPP) calculated?,,2026-11,1,
+IEIFS-0003,A1.1,figure,What is India's global ranking in Purchasing Power Parity (PPP) terms?,,2026-11,1,
+IEIFS-0004,A1.1,define,Which policy focus did the Raj Krishna Committee recommend to boost employment and economic growth?,,2023-05,1,Focus on labour-intensive sectors
+IEIFS-0005,A1.1,who,Who coined the phrase 'Hindu rate of growth' to describe India's slow pre-1991 GDP growth?,,2023-05,2,Raj Krishna (one source says Raj Krishna Committee)
+IEIFS-0006,A1.1,define,Why does India rank much higher in GDP by Purchasing Power Parity (PPP) than in per capita income?,,2026-11,1,
+IEIFS-0007,A1.1,compare,Why does India rank much higher in PPP terms while having a comparatively lower per capita income?,,2026-11,1,
+IEIFS-0008,A1.1,topic,Topic only: phases of the Indian economy.,,2025-05,2,
+IEIFS-0009,A1.1,topic,Topic only: Purchasing Power Parity (PPP).,,2025-05,2,
+IEIFS-0010,A1.2,incorrect-statement,Which listed factor is NOT a primary driver affecting the Indian economy?,,2023-11,1,"None of these (inflation, population growth, and trade balance all affect it)"
+IEIFS-0011,A1.3,topic,Topic only: Angus Maddison economic history database.,,2026-11,1,
+IEIFS-0012,A2.1,topic,Topic only: economic planning and government initiatives.,,2026-05,1,
+IEIFS-0013,A2.2,who,What institution did NITI Aayog replace to promote cooperative federalism?,,2023-05,2,Planning Commission of India
+IEIFS-0014,A2.2,define,What is the full form of NITI Aayog?,,2025-05,2,
+IEIFS-0015,A2.2,define,What planning framework chiefly steered post-independence economic development in India?,,2023-11,1,Five-Year Plans
+IEIFS-0016,A2.2,incorrect-statement,Which listed task is NOT carried out by NITI Aayog?,,2025-05,1,Allocating financial resources to the states
+IEIFS-0017,A2.2,define,"Which mandates reflect NITI Aayog's core functions (shared national vision with states, cooperative federalism, village-level planning, national security integration, and focus on vulnerable groups)?",,2024-11,1,All five mandates
+IEIFS-0018,A2.2,who,Who serves as the ex-officio Chairperson of NITI Aayog?,,2024-11,1,Prime Minister
+IEIFS-0019,A2.2,topic,Topic only: features and functions of NITI Aayog.,2 marks,2024-11 | 2025-05,4,
+IEIFS-0020,A2.2,topic,"Topic only: Five-Year Plans, their important plans, objectives, and features.",,2026-11,5,
+IEIFS-0021,A2.2,topic,Topic only: NITI Aayog 2022-23 framework.,2022-23,2023-05,2,
+IEIFS-0022,A2.2,topic,Topic only: NITI Aayog and Planning Commission.,,2023-05 | 2024-11 | 2025-11,7,
+IEIFS-0023,A2.2,topic,Topic only: NITI Aayog schemes.,,2025-11,1,
+IEIFS-0024,A2.2,topic,Topic only: pillars of NITI Aayog.,,2025-05,1,
+IEIFS-0025,A2.2,topic,Topic only: sources of economic planning.,,2024-05 | unknown,3,
+IEIFS-0026,A2.3,case,How can banks support NITI Aayog's agenda to promote digital payments and reduce cash transactions?,2022-23,2023-05,1,Launch awareness campaigns on digital payment methods
+IEIFS-0027,A2.3,define,What is the central goal of NITI Aayog's Strategy for New India @75?,75th anniversary,2023-05,1,Marking the 75th anniversary of Indian independence
+IEIFS-0028,A2.3,define,"Which objectives are part of India's economic planning (raising growth, reducing poverty, generating employment)?",,2025-05,1,All three objectives
+IEIFS-0029,A3.1,define,Which economic activity belongs to the primary sector?,,2025-05,1,Agriculture and allied sectors
+IEIFS-0030,A3.1,topic,Topic only: primary sector.,,2025-11,1,
+IEIFS-0031,A3.1,topic,Topic only: sectors of the Indian economy.,,2025-05 | 2026-11,4,
+IEIFS-0032,A3.3,define,To which sector of the economy does banking belong?,,2023-05 | 2024-11,3,Tertiary / service-based sector
+IEIFS-0033,A3.4,define,Which broader sector is the quaternary sector a sub-sector of?,,2023-11,3,Tertiary sector
+IEIFS-0034,A3.4,define,Which economic sector comprises top-level decision-makers across government and corporate enterprises?,,2024-11,1,Quinary sector
+IEIFS-0035,A3.4,incorrect-statement,Which statement about the quaternary and quinary sub-sectors of the tertiary sector is NOT true?,,2023-11,1,All statements are correct (none is false)
+IEIFS-0036,A3.4,define,Which wider economic sector encompasses the quinary sector?,,2024-11,1,Tertiary sector
+IEIFS-0037,A3.4,topic,"Topic only: quinary sector, its meaning, brain-based economy role, and high-level decision-making activities.",,2024-05 | 2026-05 | 2026-11 | unknown,13,
+IEIFS-0038,A3.5,define,What is the Evergreen Revolution in Indian agriculture?,,2026-11,2,
+IEIFS-0039,A3.5,define,Which sector or product is associated with the Pink Revolution in India?,,2024-11,2,Pharmaceuticals (also onion/prawns/meat)
+IEIFS-0040,A3.5,who,Who is widely known as the Father of India's Pink Revolution?,,2024-11,1,Durgesh Patel
+IEIFS-0041,A3.5,topic,Topic only: Brown Revolution.,,2026-05,1,
+IEIFS-0042,A3.5,topic,"Topic only: Golden Revolution (meaning, period, and areas covered).",,2026-11,4,
+IEIFS-0043,A3.6,topic,"Topic only: classification of the industrial, agricultural, and service sectors.",,2025-05,1,
+IEIFS-0044,A3.7,define,Which sector of the Indian economy provides the highest share of employment while contributing the lowest share to GDP?,,2025-05,1,
+IEIFS-0045,A3.7,topic,Topic only: GDP contribution of manufacturing activities.,,2026-11,1,
+IEIFS-0046,A3.8,case,How can banks support NITI Aayog's goal of sustainable agriculture and higher farmer incomes?,2022-23,2023-05,1,Offer specialised loans for sustainable agriculture
+IEIFS-0047,A3.8,define,Which economic sector is Channarayapatna predominantly known for in the recalled question?,,2023-11,1,Agricultural products
+IEIFS-0048,A3.8,define,Why is agriculture classified under the primary sector of the economy?,,2026-11,8,
+IEIFS-0049,A3.12,define,What is meant by a 'sunrise sector' in economics?,,2023-05 | 2024-11 | 2026-05,10,Industries witnessing rapid early-stage growth
+IEIFS-0050,A3.12,define,"Which attributes characterise a sunrise sector (early stage with strong growth prospects, high innovation, public awareness, and investor interest)?",,2024-11,2,All listed features apply
+IEIFS-0051,A3.12,topic,Topic only: sunrise sector of the Indian economy.,,2025-11,1,
+IEIFS-0052,A4.1,define,What is the core objective of Priority Sector Lending (PSL) in Indian banking?,,2023-05,1,Channelling timely and adequate credit to underserved economic sectors
+IEIFS-0053,A4.1,define,What is the main objective of requiring Small Finance Banks to meet Priority Sector Lending targets?,,2023-05,1,Promote balanced regional growth and financial inclusion
+IEIFS-0054,A4.2,define,Which categories are covered under Priority Sector Lending (PSL)?,,2026-11,2,
+IEIFS-0055,A4.2,incorrect-statement,Which sector is excluded from India's Priority Sector Lending (PSL) framework?,,2023-05,1,Large corporations
+IEIFS-0056,A4.3,define,"Evaluate statements on Priority Sector Lending regarding bank allocation to priority sectors, RBI target-setting, and whether NBFCs are subject to PSL targets.",,2023-05,1,"Statements I and II true, III false (CONFLICT: RBI PSL targets apply to banks, not directly to NBFCs)"
+IEIFS-0057,A4.3,define,From which banks can a bank falling short of its PSL target purchase Priority Sector Lending Certificates (PSLCs)?,,2023-05,1,Banks exceeding PSL regulatory compliance
+IEIFS-0058,A4.3,case,How can a Regional Rural Bank effectively reach weaker sections to meet PSL targets and improve financial inclusion?,,2023-05,1,Run targeted financial literacy programmes for weaker sections
+IEIFS-0059,A4.3,case,Under which PSL category does a Small Finance Bank's loan to farmers for modern agricultural equipment qualify?,,2023-05,1,Agriculture and allied activities
+IEIFS-0060,A4.3,figure,What is the aggregate Priority Sector Lending (PSL) target percentage of ANBC or CEOBE mandated for Small Finance Banks?,75%; 60%,2023-05 | 2023-11 | 2024-11 | 2026-05,8,75% of ANBC/CEOBE; 60% of ANBC (CONFLICT; CHANGED?: RBI cut SFB PSL target from 75% to 60% from FY 2025-26)
+IEIFS-0061,A4.3,figure,What is the loan-size limit recalled for Small Finance Banks' PSL lending (more than Rs 25 lakh up to Rs 5 crore)?,Rs 25 lakh to Rs 5 crore,2023-11,1,More than Rs 25 lakh up to Rs 5 crore
+IEIFS-0062,A4.3,define,"What is the main function of Priority Sector Lending Certificates (PSLCs), and what requirement do banks meet by trading them?",,2023-05,2,"Attaining PSL targets; Capital adequacy (CONFLICT: PSLCs help meet PSL targets, not capital adequacy)"
+IEIFS-0063,A4.3,figure,What is the maximum Priority Sector Lending loan limit for an education loan?,Rs 20 lakh,2023-11,2,Rs 20 lakh (CHANGED?: raised to Rs 25 lakh under RBI PSL Master Directions 2025)
+IEIFS-0064,A4.3,figure,What is the maximum Priority Sector Lending loan limit per borrower for renewable energy projects?,Rs 15 crore,2025-05,1,Rs 15 crore (CHANGED?: raised to Rs 30 crore in 2020 and Rs 35 crore in 2025)
+IEIFS-0065,A4.3,figure,What is the Priority Sector Lending sub-target for Small Finance Banks toward micro enterprises?,7.5%,2023-11,1,7.5%
+IEIFS-0066,A4.3,figure,What is the Priority Sector Lending sub-target for Weaker Sections for domestic scheduled commercial banks?,10%; 12%,2026-05,1,10% of ANBC (CHANGED?: raised to 12% of ANBC for domestic SCBs)
+IEIFS-0067,A4.3,define,What supervisory action can RBI take if a Small Finance Bank fails to meet its prescribed PSL target?,,2023-05,1,Impose a penalty
+IEIFS-0068,A4.3,case,Which initiative helps a bank effectively increase agricultural lending to achieve PSL targets?,,2023-05,1,Partner with local farmer cooperatives to disburse loans
+IEIFS-0069,A4.3,case,Which strategy helps a private sector bank achieve its MSME Priority Sector Lending targets?,,2023-05,1,Design specialised financial products tailored to MSMEs
+IEIFS-0070,A4.3,topic,Topic only: adjusted PSL target percentages for Small Finance Banks (SFBs) and Urban Co-operative Banks (UCBs).,,2026-11,1,
+IEIFS-0071,A4.3,topic,Topic only: overall Priority Sector Lending target of 40%.,40%,2026-11,1,
+IEIFS-0072,A4.3,topic,"Topic only: Priority Sector Lending (PSL) norms, compliance, and bank-wise targets.",3-5 questions; 5 marks,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-11 | 2026-05 | 2026-11 | unknown,23,
+IEIFS-0073,A4.3,topic,Topic only: Priority Sector Lending Certificates (PSLCs).,,2023-05,2,
+IEIFS-0074,A4.3,topic,Topic only: Priority Sector Lending guidelines and 18% sub-target for agriculture.,18%,2026-11,3,
+IEIFS-0075,A4.3,topic,Topic only: Priority Sector Lending norms and ANBC-based limits for Small Finance Banks (SFBs).,,2023-05 | 2023-11,7,
+IEIFS-0076,A4.3,topic,Topic only: Priority Sector Lending renewable energy target.,,2024-05 | unknown,3,
+IEIFS-0077,A4.3,topic,Topic only: Priority Sector Lending targets and limits for Weaker Sections in SFBs and SCBs.,,2026-11,4,
+IEIFS-0078,A4.3,topic,Topic only: Urban Co-operative Banks (UCBs) Priority Sector Lending norms and 60% target.,60%,2026-11,4,
+IEIFS-0079,A4.4,figure,What is the annual turnover ceiling for classifying a micro enterprise under India's MSME norms?,Rs 5 crore; Rs 10 crore (Budget 2025),2026-05,1,Up to Rs 5 crore (CHANGED?: Budget 2025 raised micro turnover limit to Rs 10 crore w.e.f. 1 Apr 2025)
+IEIFS-0080,A4.4,figure,What is the investment ceiling for classifying a medium enterprise under India's MSME criteria?,Rs 50 crore; Rs 125 crore (Budget 2025),2026-05,1,Up to Rs 50 crore (CHANGED?: Budget 2025 raised medium investment limit to Rs 125 crore w.e.f. 1 Apr 2025)
+IEIFS-0081,A4.4,figure,What is the ratio of the annual turnover threshold of a micro enterprise to that of a small enterprise under the revised MSME definition?,Rs 5 crore : Rs 50 crore (1:10),2024-11 | 2025-11,3,"1 : 10 (CHANGED?: Budget 2025 raised caps to Rs 10 crore : Rs 100 crore, ratio remains 1 : 10)"
+IEIFS-0082,A4.4,topic,Topic only: investment and annual turnover classification criteria for micro and small enterprises.,,2026-11,4,
+IEIFS-0083,A4.4,topic,Topic only: investment and annual turnover criteria for classifying medium enterprises.,,2026-11,5,
+IEIFS-0084,A4.4,topic,"Topic only: Micro, Small and Medium Enterprises (MSMEs).",,2026-05,1,
+IEIFS-0085,A4.4,topic,"Topic only: MSME Act, regulations, definition, and classification criteria.",,2023-11 | 2024-05 | 2024-11 | 2025-11 | 2026-11 | unknown,17,
+IEIFS-0086,A4.4,topic,Topic only: turnover ratio of small and medium enterprises.,,2025-11,1,
+IEIFS-0087,A4.5,define,"In what ways does the MSME sector contribute to India's economy (export earnings, modest capital needs, import substitution, domestic and global competitiveness)?",,2025-05,2,All four contributions
+IEIFS-0088,A4.5,incorrect-statement,Which option is NOT a rationale for promoting small and medium enterprises (SMEs)?,,2023-11,1,Centralising economic power
+IEIFS-0089,A4.7,define,What are the objectives and key features of the GST Sahay invoice-financing platform for MSMEs?,,2026-11,4,
+IEIFS-0090,A4.7,define,"What are the objectives, eligibility criteria, and financial assistance limits under the SMILE scheme?",,2026-11,4,
+IEIFS-0091,A4.7,define,What does the abbreviation ISEC stand for in MSME/KVIC financing?,,2024-11,1,
+IEIFS-0092,A4.7,incorrect-statement,Which enterprise category is NOT eligible for collateral-free credit guarantee cover under CGTMSE?,,2023-11,1,Medium Enterprises
+IEIFS-0093,A4.7,define,"Which industries among mobile manufacturing, medical devices, and automobiles are covered under the Production Linked Incentive (PLI) scheme?",,2024-11,1,All three industries
+IEIFS-0094,A4.7,case,Which objective of the SFURTI scheme directly supports traditional rural handicraft artisans facing modernisation pressures?,,2023-05,1,Enhancing competitiveness of traditional industries in clusters
+IEIFS-0095,A4.7,who,Which platform was launched by SIDBI to help MSMEs obtain easier credit access and advisory support?,,2024-11,1,Udyami Mitra Portal
+IEIFS-0096,A4.7,define,Which sector is the SFURTI scheme primarily associated with?,,2023-05,1,Development of MSMEs (traditional industries)
+IEIFS-0097,A4.7,topic,Topic only: CGTMSE credit guarantee scheme.,,2023-11,2,
+IEIFS-0098,A4.7,topic,Topic only: Emergency Credit Line Guarantee Scheme (ECLGS).,,2024-05 | unknown,4,
+IEIFS-0099,A4.7,topic,Topic only: government schemes such as Viksit Bharat and PM Vishwakarma.,,2025-05,1,
+IEIFS-0100,A4.7,topic,Topic only: government-sponsored schemes.,,2023-11,1,
+IEIFS-0101,A4.7,topic,Topic only: GST Sahay platform objectives and features.,,2026-11,1,
+IEIFS-0102,A4.7,topic,Topic only: MSME and government-sponsored schemes (general).,,2023-11 | 2025-11,2,
+IEIFS-0103,A4.7,topic,"Topic only: MUDRA Yojana categories (Shishu, Kishore, Tarun).",,2026-11,1,
+IEIFS-0104,A4.7,topic,Topic only: PM SVANidhi scheme.,,2026-11,3,
+IEIFS-0105,A4.7,topic,Topic only: PM Vishwakarma scheme and its maximum loan amount.,,2025-11,2,
+IEIFS-0106,A4.7,topic,"Topic only: SFURTI scheme full form, objectives, and benefits.",,2024-05 | 2026-05 | 2026-11,6,
+IEIFS-0107,A4.7,topic,"Topic only: SMILE Scheme (objectives, eligibility, and financial assistance limits).",,2024-05 | 2026-11 | unknown,3,
+IEIFS-0108,A4.7,topic,Topic only: SMILE scheme.,,2024-05,1,
+IEIFS-0109,A4.7,topic,Topic only: Udyami Mitra Portal and SIDBI MSME app.,,2023-11 | 2024-05 | 2024-11 | 2025-11 | 2026-11 | unknown,10,
+IEIFS-0110,A4.7,topic,Topic only: Udyami Mitra Scheme.,,2026-11,2,
+IEIFS-0111,A4.9,define,"Which four pillars form the foundation of the Make in India campaign (New Processes, New Infrastructure, New Sectors, New Mind-set)?",,2025-05,1,All four pillars
+IEIFS-0112,A4.9,topic,Topic only: concept and pillars of the Make in India initiative.,,2025-05 | 2025-11,4,
+IEIFS-0113,A4.10,define,What is the core objective of the Startup India programme?,,2025-05,1,"Build a strong ecosystem for innovation, sustainable economic growth, and large-scale employment"
+IEIFS-0114,A4.11,topic,Topic only: Stand-Up India scheme.,,2024-05 | 2026-11 | unknown,4,
+IEIFS-0115,A5.1,define,Are pension funds permitted to be used for infrastructure financing?,,2026-11,2,
+IEIFS-0116,A5.1,case,How is NITI Aayog's focus on better rural infrastructure and connectivity expected to affect banks?,2022-23,2023-05,1,Expansion of banking services into rural areas
+IEIFS-0117,A5.1,define,What is brownfield infrastructure development?,,2026-11,2,
+IEIFS-0118,A5.1,incorrect-statement,"What is hard infrastructure, and which option is NOT an example of hard infrastructure?",,2024-05 | 2025-11 | 2026-11 | unknown,5,
+IEIFS-0119,A5.1,define,"What is the core purpose of the Government of India's Tarang Sanchar Portal, and which department operates it?",,2024-11,3,Web portal sharing mobile tower and EMF emission compliance info; Department of Telecommunications (DoT)
+IEIFS-0120,A5.1,define,"Which four economic traits are typical of infrastructure projects (heavy capital outlay, long gestation period, economies of scale, and spillover externalities)?",,2024-11,1,All four traits
+IEIFS-0121,A5.1,who,Who are the major participants and funding channels in infrastructure financing?,,2025-11 | 2026-11,3,
+IEIFS-0122,A5.1,topic,Topic only: communication infrastructure.,,2024-05,1,
+IEIFS-0123,A5.1,topic,Topic only: government infrastructure schemes.,,2026-11,1,
+IEIFS-0124,A5.1,topic,Topic only: PM Gati Shakti Scheme.,,2026-11,1,
+IEIFS-0125,A5.2,figure,Where does India rank globally in solar power generation capacity?,,2024-11,1,5th (CHANGED?: India moved up to 3rd globally)
+IEIFS-0126,A5.2,topic,Topic only: One Sun One World One Grid (OSOWOG) initiative and its purpose.,,2023-05 | 2023-11 | 2024-05,4,
+IEIFS-0127,A5.4,define,What is the primary focus and sector of the PM Gati Shakti National Master Plan?,,2023-05,2,Enhancing multimodal infrastructure connectivity / Transportation
+IEIFS-0128,A5.4,incorrect-statement,Which transport mode was marked as NOT covered under the PM Gati Shakti scheme in the recalled paper?,,2023-05,1,Airports (CONFLICT: airports are actually one of the 7 engines of PM Gati Shakti)
+IEIFS-0129,A5.4,define,"Which Union Budget 2022-23 transport announcements were accurate (PM Gati Shakti launch, 2,000 km Kavach rail network, 400 Vande Bharat trains over 3 years)?","2022-23; 2,000 km; 400 trains; 3 years",2023-11,1,All three statements are correct
+IEIFS-0130,A5.4,topic,Topic only: Parvatmala Pariyojana (national ropeways development) objectives and key features.,,2024-05 | 2026-05 | 2026-11 | unknown,9,
+IEIFS-0131,A5.4,topic,Topic only: PM Gati Shakti / Multimodal Connectivity Plan / Gati Model.,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2026-11 | unknown,22,
+IEIFS-0132,A5.6,topic,Topic only: Bharatmala Pariyojana objectives for road and highway infrastructure development.,,2024-05 | 2026-05 | 2026-11 | unknown,14,
+IEIFS-0133,A5.8,define,What is the main aim of the Government of India's AMRUT mission?,,2024-11,3,Transform urban living conditions through basic civic infrastructure upgradation
+IEIFS-0134,A5.8,define,Which of the listed items is an example of soft (social) infrastructure?,,2024-11,1,"Healthcare vs Airports (CONFLICT: text solution says Healthcare, key printed D)"
+IEIFS-0135,A5.9,topic,Topic only: Ayushman Bharat healthcare scheme.,,2025-11,2,
+IEIFS-0136,A5.10,define,Which area is the PM eVidya initiative focused on?,,2023-11,1,Online / digital education
+IEIFS-0137,A5.10,who,Which reform area is the Radhakrishnan Committee associated with?,,2023-11,1,Educational reforms
+IEIFS-0138,A6.1,topic,Topic only: globalisation.,,2026-11,3,
+IEIFS-0139,A6.2,time,In which year was globalisation formally introduced in India through economic reforms?,,2023-05,1,1991
+IEIFS-0140,A6.3,define,"Which elements among economic development, liberalisation, social development, environmental conservation, privatisation, and inclusion are recognised aspects of fair globalisation?",,2024-11,1,"Economic development, liberalisation, social development, environmental conservation, and inclusion (excluding privatisation)"
+IEIFS-0141,A6.4,incorrect-statement,Which listed measure is NOT treated as a protectionist trade instrument?,,2024-11,1,Goods and Services Tax (GST)
+IEIFS-0142,A6.4,topic,Topic only: protectionist trade measures.,,2023-11 | 2024-05 | unknown,8,
+IEIFS-0143,A7.1,incorrect-statement,Which structural weaknesses of India's pre-1991 economy were identified by economist Jagdish Bhagwati?,,2025-05,1,"Extensive bureaucratic controls, inward-looking protectionist trade/FDI rules, and poorly performing PSUs"
+IEIFS-0144,A7.3,define,What target for public sector enterprises (PSEs) was set under the Investment Objective Standard (IOS) / New PSE Policy 2021?,2021,2023-11,1,Disinvest in non-core sectors
+IEIFS-0145,A7.4,topic,Topic only: banking sector reforms in India.,,2024-05 | 2025-11,2,
+IEIFS-0146,A7.5,who,Who chaired the High-Level Committee on Balance of Payments constituted in India?,,2023-05,1,
+IEIFS-0147,A7.5,who,Who chaired the Reserve Bank of India's High-Level Committee on Balance of Payments (1991–1993)?,,2023-05 | 2024-05 | 2025-05,3,Dr. C. Rangarajan
+IEIFS-0148,A7.5,topic,Topic only: Balance of Payments (BoP) concepts.,,2026-11,1,
+IEIFS-0149,A7.6,incorrect-statement,"Which of the given objectives—faster economic growth, higher inflation, or reducing the current account deficit—were intended goals of India's 1991 economic reforms?",1991,2024-11,1,Faster economic growth and shrinking the current account deficit
+IEIFS-0150,A7.6,topic,Topic only: 1991 economic reforms in India and the post-reform era.,1991,2023-11 | 2024-11 | 2026-05,9,
+IEIFS-0151,A7.6,topic,Topic only: economic reforms introduced in 1992.,1992,2023-05,2,
+IEIFS-0152,A7.6,topic,"Topic only: factors and reasons that led to India's 1991 LPG (Liberalisation, Privatisation, Globalisation) economic reforms.",1991,2024-05 | 2024-11 | 2025-05 | 2026-05 | unknown,7,
+IEIFS-0153,A7.6,topic,Topic only: liberalisation reforms in India.,,2025-05,1,
+IEIFS-0154,A7.6,topic,"Topic only: Liberalisation, Privatisation, and Globalisation (LPG) economic reforms of 1991.",1991,2026-11,1,
+IEIFS-0155,A7.6,topic,Topic only: second phase (second generation) of economic reforms in India.,,2024-05,1,
+IEIFS-0156,A7.6,topic,"Topic only: sectors (primary, secondary, or tertiary) covered under economic reforms in 1997.",1997,2023-05,2,
+IEIFS-0157,A8.1,topic,Topic only: foreign trade and foreign investment overview.,,2026-11,2,
+IEIFS-0158,A8.2,who,Which ministry and directorate oversee and regulate India's Foreign Trade Policy (FTP)?,,2024-11,3,Ministry of Commerce & Industry (MoC&I); DGFT
+IEIFS-0159,A8.2,topic,Topic only: India's Foreign Trade Policy (FTP).,,2025-11,1,
+IEIFS-0160,A8.2,topic,Topic only: Niryat Bandhu Scheme for mentoring new exporters under Foreign Trade Policy.,,2024-05 | unknown,4,
+IEIFS-0161,A8.3,incorrect-statement,"Which of the listed items—incentive to remission, export promotion through collaboration, ease of doing business, and e-commerce/districts as export hubs—are pillars of India's Foreign Trade Policy 2023?",2023,2024-11,1,"2, 3 and 4 only (note: all four are pillars of FTP 2023)"
+IEIFS-0162,A8.4,compare,What is a key advantage of brownfield investment over greenfield investment in the banking sector?,,2023-05,1,Faster market entry compared to greenfield investment
+IEIFS-0163,A8.4,define,"What is Brownfield Foreign Direct Investment (FDI), where a foreign investor acquires an equity stake in an existing domestic enterprise or bank?",,2023-05 | 2024-11 | 2026-05,6,Brownfield FDI / acquiring an existing bank or enterprise
+IEIFS-0164,A8.4,define,"What is Greenfield Foreign Direct Investment (FDI), where a foreign parent builds a new subsidiary or facility from scratch?",,2024-11 | 2026-05,3,Greenfield FDI
+IEIFS-0165,A8.4,figure,What is the maximum Foreign Direct Investment (FDI) limit permitted in India's telecommunications services sector?,,2024-11 | 2026-05,3,100%
+IEIFS-0166,A8.4,figure,What is the maximum Foreign Direct Investment (FDI) limit permitted in Indian private sector banks (including automatic vs government route thresholds)?,,2024-05 | 2025-11 | 2026-05 | 2026-11 | unknown,13,"74% (note: up to 49% automatic route, beyond 49% up to 74% government route)"
+IEIFS-0167,A8.4,figure,What is the permissible Foreign Direct Investment (FDI) ceiling in Indian FM radio broadcasting?,,2026-05,1,49%
+IEIFS-0168,A8.4,incorrect-statement,"Which sector and FDI limit/route pairing among plantation, defence manufacturing, petroleum, and print media is incorrect?",,2023-11,3,"Defence manufacturing: 100% automatic (incorrect; 74% automatic, above 74% government route)"
+IEIFS-0169,A8.4,incorrect-statement,Which sector is NOT eligible for Foreign Direct Investment (FDI) under the automatic route (or falls under prohibited FDI sectors)?,,2025-11 | 2026-05,2,
+IEIFS-0170,A8.4,topic,Topic only: Foreign Direct Investment (FDI) overview and limits.,,2024-11 | 2026-05 | 2026-11,5,
+IEIFS-0171,A8.4,topic,Topic only: Greenfield and Brownfield foreign direct investment.,,2025-11,1,
+IEIFS-0172,A8.4,topic,Topic only: Joint Ventures (3–4 questions recalled).,3–4 questions,2023-05,1,
+IEIFS-0173,A8.4,topic,"Topic only: sector-wise FDI limits and approval routes (plantation, defence manufacturing, petroleum, print media).",,2023-11,1,
+IEIFS-0174,A8.4,topic,Topic only: sectors allowing 100% Foreign Direct Investment (FDI) and FDI via the automatic route.,100%,2023-11 | 2025-11,3,
+IEIFS-0175,A8.4,topic,"Topic only: types of foreign direct investment — greenfield, brownfield, and joint venture investments.",,2023-05 | 2024-11 | 2025-05 | 2025-11 | 2026-11,5,
+IEIFS-0176,A8.5,compare,"How does Foreign Direct Investment (FDI) differ from Foreign Institutional Investment (FII) / Foreign Portfolio Investment (FPI), including the hot-money nature of FII?",,2025-05 | 2026-11,6,
+IEIFS-0177,A8.5,incorrect-statement,"Which statements accurately describe Foreign Institutional Investors (FIIs)—such as investing in financial markets, short-term volatile capital (""hot money""), and hedge-fund participation—versus which statement does NOT apply?",,2023-11 | 2024-11 | 2025-05,6,Short-term volatile capital in financial markets/hedge funds (NOT long-term direct production capital)
+IEIFS-0178,A8.5,topic,Topic only: Foreign Institutional Investment (FII) / Foreign Portfolio Investment (FPI) overview and factors.,,2024-11 | 2025-11 | 2026-11,5,
+IEIFS-0179,A8.5,topic,Topic only: hot money (short-term foreign portfolio flows).,,2025-05,3,
+IEIFS-0180,A8.6,compare,How do economic growth and economic development differ in scope and sequence?,,2024-11,3,Growth is expansion in real national income/output; development is multidimensional (income plus living standards); development does not precede growth
+IEIFS-0181,A8.6,define,"Which factor among airways, highways, banks, and capital formation is treated as vital for achieving economic growth?",,2025-05,1,Capital formation
+IEIFS-0182,A8.6,topic,Topic only: economic growth and economic development.,,2024-11 | 2026-11,5,
+IEIFS-0183,A8.6,topic,Topic only: indicators of economic development and developing countries.,,2024-05 | unknown,4,
+IEIFS-0184,A9.1,incorrect-statement,"How does the World Bank classify countries by per capita income, and do its income thresholds remain fixed every year?",,2023-05,4,"Uses monetary per capita income thresholds (high, upper-middle, lower-middle, low income); thresholds are updated annually; Affluent/Median wealth/Impoverished claimed in one recall"
+IEIFS-0185,A9.1,who,"The World Bank and IMF (""Bretton Woods twins"") emerged from which international conference?",,2025-05,2,Bretton Woods Conference
+IEIFS-0186,A9.1,define,"What are the core functions of the International Monetary Fund (IMF), and how does its balance-of-payments focus differ from long-term development lending?",,2025-05 | 2025-11 | 2026-11,9,Focuses primarily on balance-of-payments stability (not long-term development loans)
+IEIFS-0187,A9.1,define,"What are the major features, role, and functions of the World Bank?",,2023-11 | 2024-05 | 2026-11 | unknown,10,
+IEIFS-0188,A9.1,define,What was the primary goal of creating international economic organizations?,,2023-05,1,Improve standard of living
+IEIFS-0189,A9.1,incorrect-statement,"Which of the five World Bank Group institutions (IBRD, IDA, IFC, MIGA, ICSID) count India as a member?",5 institutions,2024-05 | 2024-11,4,"IBRD, IDA, IFC, and MIGA only (India is not a member of ICSID)"
+IEIFS-0190,A9.1,topic,Topic only: International Monetary Fund (IMF) and the global financial structure.,,2024-05 | 2024-11 | 2025-05 | unknown,6,
+IEIFS-0191,A9.1,topic,Topic only: Soft Loan Window (IDA) of the World Bank Group.,,2023-11,4,
+IEIFS-0192,A9.1,topic,Topic only: Special Drawing Rights (SDR) issued by the International Monetary Fund (IMF).,,2024-05 | unknown,4,
+IEIFS-0193,A9.2,who,Where was the 2015 World Trade Organization (WTO) Ministerial Conference held?,2015,2023-05,1,Nairobi
+IEIFS-0194,A9.3,time,"When was India's ""Act East"" foreign policy formally adopted?",,2023-05,1,15 November 2014
+IEIFS-0195,A9.3,topic,Topic only: Asian Clearing Union (ACU) and its member countries.,,2025-05,3,
+IEIFS-0196,A9.3,topic,Topic only: BRICS statement-based question.,,2025-11,1,
+IEIFS-0197,A10.1,define,"What does the letter ""G"" stand for in the acronym ESG (Environmental, Social, and Governance), and what are ESG's core features?",,2023-11 | 2024-05 | 2025-11 | unknown,9,Governance (claimed answer not given on one row)
+IEIFS-0198,A10.1,define,Which factor is a major source of groundwater contamination in India?,,2023-05,1,Untreated sewage waste
+IEIFS-0199,A10.2,figure,"How many Sustainable Development Goals (SDGs) and targets were adopted by the United Nations in 2015 for the 2030 Agenda, and which organization issued them?",17 goals; 169 targets; 2015–2030,2023-05 | 2024-11 | 2025-11 | 2026-05 | 2026-11,11,United Nations; adopted in 2015; 17 SDGs and 169 targets
+IEIFS-0200,A10.2,define,"Under COP26 goals, which sector primarily targets net-zero emissions by mid-century?",,2023-05,1,Energy
+IEIFS-0201,A10.2,define,What does the acronym OSOWOG stand for?,,2023-05 | 2023-11 | 2024-05 | 2025-11 | 2026-05 | unknown,8,One Sun One World One Grid
+IEIFS-0202,A10.2,define,"What is the central goal, global scope, and solar-energy ecosystem envisioned under India's One Sun, One World, One Grid (OSOWOG) initiative?",,2023-05 | 2024-11 | 2026-11,6,Global ecosystem/transmission framework to harness solar energy and transmit electricity where needed most
+IEIFS-0203,A10.2,define,What is the focus of the 17th UN Sustainable Development Goal (SDG 17)?,SDG 17,2023-11 | 2026-11,6,Partnerships for the goals
+IEIFS-0204,A10.2,define,What was the main objective of India's Plastic Hackathon 2021 introduced at COP26?,2021; 2022,2024-11,1,Ensure India is free of single-use plastic by 2022
+IEIFS-0205,A10.2,define,"What were the main goals adopted at COP26 (2021), including carbon neutrality by 2050?",2050,2023-05 | 2026-11,5,"Carbon neutrality by 2050, reductive measures, financial mechanisms, cooperative approaches, and forward vision"
+IEIFS-0206,A10.2,define,Which climate change impact (such as more frequent and severe hurricanes) does COP26 aim to build community resilience against?,,2023-05,1,More frequent and severe hurricanes
+IEIFS-0207,A10.2,define,Which UN Sustainable Development Goal (SDG) focuses specifically on Climate Action?,SDG 13,2023-11 | 2024-11 | 2025-05 | 2026-05 | 2026-11,9,SDG 13: Climate Action
+IEIFS-0208,A10.2,topic,Topic only: climate change and climate action.,,2024-05 | 2024-11 | unknown,5,
+IEIFS-0209,A10.2,topic,Topic only: Millennium Development Goals (MDGs — 8 goals for 2000–2015).,8 goals; 2000–2015,2024-11,2,8 goals (2000–2015)
+IEIFS-0210,A10.2,topic,"Topic only: Sustainable Development Goals (SDGs), their categories, and goals NOT included under the SDGs.",,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2026-11 | unknown,13,
+IEIFS-0211,A10.2,topic,Topic only: the 17 United Nations Sustainable Development Goals (SDGs 1 to 17).,17 SDGs,2023-11,1,
+IEIFS-0212,A10.3,figure,Financial inclusion particularly supports which UN Sustainable Development Goal (SDG) aimed at ending poverty everywhere?,,2023-05,1,Goal 1 (No Poverty)
+IEIFS-0213,A10.3,define,"In sustainable finance in India, what does the acronym CCFU stand for?",,2023-11,1,Climate Change Finance Unit
+IEIFS-0214,A10.3,define,What is the primary role of the Sustainable Finance Group (SFG) within RBI's Department of Regulation?,,2024-11,1,Suggest strategies to propagate sustainable finance practices
+IEIFS-0215,A10.3,who,Which body coordinates and oversees the implementation of Sustainable Development Goals (SDGs) in India and introduced the SDG India Index?,,2024-11,2,NITI Aayog
+IEIFS-0216,A10.3,incorrect-statement,"Which pledges belong to India's five ""Panchamrit"" climate commitments announced at COP26 (2021)?",500 GW; 50% renewables; 1 billion tonnes; 45% intensity by 2030; net-zero by 2070,2024-11 | 2026-11,2,"500 GW non-fossil, 50% renewables, 1B tonnes cut, >45% intensity cut by 2030 (net-zero is 2070, not 2050)"
+IEIFS-0217,A10.3,incorrect-statement,"Which statements accurately describe Green Bonds in India (issuers, purpose, tenors, World Bank support, and start year of issuance), and which statement is incorrect?",2015; 5–10 year tenors,2023-11 | 2024-11 | 2026-05 | 2026-11,8,"Issued by sovereigns, intergovernmental groups, and corporates for sustainable projects; India began issuing green bonds in 2015 (statement saying 2017 is incorrect)"
+IEIFS-0218,A10.3,define,Why did the Government of India launch the FAME (Faster Adoption and Manufacturing of Electric Vehicles) scheme?,,2023-05,1,Reduce the initial cost of electric and hybrid vehicles for consumers
+IEIFS-0219,A10.3,topic,Topic only: SDG India Index introduced by NITI Aayog.,,2024-11,1,
+IEIFS-0220,A10.4,sum,"Given three years of net profits (in Rs. lakhs) for Companies A, B, C, and D, compute each company's mandatory 2% CSR liability under the Companies Act, 2013.","A: 100, -100, 300; B: 200, 250, 275; C: 250, 275, 300; D: 500, -400, -100 (Rs. lakhs)",2024-11,1,"A = Rs. 2 lakhs, B = Rs. 4.83 lakhs, C = Rs. 5.5 lakhs, D = Nil"
+IEIFS-0221,A10.4,sum,"Given three years of net profits and FY 2021–22 CSR spending for Alpha Corp, Beta Inc, and Gamma Ltd, determine which companies met the mandatory 2% CSR target.","Alpha: -3, 12, 11 cr (CSR 0.30 cr); Beta: 0, 8, 7 cr (CSR 0.18 cr); Gamma: 5, 6, 5.5 cr (CSR 0.14 cr)",2023-11,1,"All three (Alpha, Beta, and Gamma)"
+IEIFS-0222,A10.4,compare,"How does ESG (Environmental, Social, and Governance) compare with Corporate Social Responsibility (CSR)?",,2024-11 | 2025-11,3,
+IEIFS-0223,A10.4,define,How is CSR expenditure exceeding the mandatory 2% threshold in a financial year treated under Indian rules?,,2023-11,1,"Claimed: tax-deductible expense (note: under Companies Act CSR Rules 2021, excess CSR spend can be set off over the next 3 financial years; CSR is not tax-deductible under s. 37 Income-tax Act)"
+IEIFS-0224,A10.4,define,To which specified fund under Schedule VII can unspent or excess CSR funds be transferred?,,2023-11,1,Prime Minister's National Relief Fund
+IEIFS-0225,A10.4,figure,"Under Section 135 of the Companies Act, 2013, what minimum percentage of average net profits—and averaged over how many preceding financial years—must eligible companies spend on CSR?",2%; 3 years,2024-11 | 2026-05,3,2% of average net profits of the 3 preceding financial years
+IEIFS-0226,A10.4,figure,"What penalties apply under Section 135(7) of the Companies Act, 2013 to a company and its defaulting officer for non-compliance with CSR transfer rules?",Rs. 1 crore; Rs. 2 lakhs,2024-05 | 2024-11 | 2025-11 | 2026-05 | 2026-11 | unknown,9,Up to Rs. 1 crore (company) and Rs. 2 lakhs (defaulting officer)
+IEIFS-0227,A10.4,topic,Topic only: Corporate Social Responsibility (CSR) numerical calculation.,,2023-11 | 2024-11,4,
+IEIFS-0228,A10.4,topic,Topic only: Corporate Social Responsibility (CSR) rules and Schedule VII eligible activities.,,2023-11 | 2024-05 | 2024-11 | 2026-05 | 2026-11 | unknown,14,
+IEIFS-0229,A11.1,incorrect-statement,"Which major structural challenges—poverty alleviation, jobless growth, rising inequalities, and migration straining resources—confront the Indian economy?",,2025-05,1,"All four challenges (1, 2, 3 and 4)"
+IEIFS-0230,A11.2,define,Which sector of the Indian economy contributes heavily to disguised unemployment relative to its share in GDP?,,2025-05,1,
+IEIFS-0231,A11.2,topic,Topic only: jobless growth in the Indian economy.,,2025-05,2,
+IEIFS-0232,A11.4,topic,Topic only: calculation of population density.,,2023-11,1,
+IEIFS-0233,A11.4,topic,Topic only: causes and factors driving migration in India.,,2026-11,4,
+IEIFS-0234,A11.5,define,What are the policy remedies to reduce unemployment in India?,,2026-11,2,
+IEIFS-0235,B1.1,compare,Compare the welfare definition of economics with the scarcity (means and ends) definition.,,2025-05,1,
+IEIFS-0236,B1.1,define,"In economics, what is meant by the fundamental problem of scarcity?",,2023-05 | 2024-05 | 2026-05 | unknown,5,Limited resources are insufficient to satisfy all human wants
+IEIFS-0237,B1.1,match,"Match Adam Smith, Alfred Marshall, and Lionel Robbins with their respective definitions of economics (wealth, welfare, and scarcity/means-ends).",,2023-11 | 2025-05,2,Adam Smith = wealth; Alfred Marshall = welfare; Lionel Robbins = scarce means and ends
+IEIFS-0238,B1.1,define,Topic only: Lionel Robbins' scarcity definition of economics.,,2025-05,1,
+IEIFS-0239,B1.1,define,Topic only: welfare definition of economics.,,2025-05,1,
+IEIFS-0240,B1.1,who,Which economist formulated the scarcity (means-and-ends) definition of economics?,,2023-05 | 2024-05 | 2025-05 | 2026-05 | unknown,8,Lionel Robbins
+IEIFS-0241,B1.1,who,Which economist formulated the welfare-based definition of economics?,,2023-11 | 2025-05,3,Alfred Marshall
+IEIFS-0242,B1.1,topic,Topic only: basic definition and explanation of economics.,,2024-05 | 2025-05 | unknown,4,
+IEIFS-0243,B1.1,topic,Topic only: economic theories.,,2026-05,1,
+IEIFS-0244,B1.1,topic,"Topic only: factors of production and their factor incomes (rent, wages, interest, profit).",,2024-05 | unknown,6,
+IEIFS-0245,B1.2,define,"What branch of economics studies aggregate national indicators such as GDP, unemployment, and inflation?",,2025-05,3,Macroeconomics
+IEIFS-0246,B1.2,who,Who is regarded as the father of microeconomics?,,2023-11,2,Adam Smith
+IEIFS-0247,B1.2,topic,Topic only: limitations of microeconomics.,,2023-11 | 2025-11,2,
+IEIFS-0248,B1.2,topic,Topic only: microeconomics and macroeconomics overview.,,2023-11 | 2026-11,4,
+IEIFS-0249,B1.2,topic,Topic only: microeconomics.,,2025-05,2,
+IEIFS-0250,B1.3,topic,"Topic only: types of economic systems (market, command, and mixed economies).",,2025-05,1,
+IEIFS-0251,B1.4,define,"What does a ""Laissez-faire"" economic system signify regarding government intervention?",,2023-11 | 2026-11,5,Minimal or total absence of government interference
+IEIFS-0252,B1.4,define,What type of economy places primary production and consumption decisions in the hands of private individuals and firms?,,2025-05,1,Claimed: Command Economy (note: private individuals/firms make decisions in a Market Economy)
+IEIFS-0253,B1.4,topic,Topic only: market economy.,,2025-11,1,
+IEIFS-0254,B1.5,define,"What does a ""fair economy"" emphasize in economic systems?",,2023-11,1,Equitable distribution of wealth and resources
+IEIFS-0255,B1.5,topic,Topic only: command / socialistic economy.,,2023-11 | 2024-11,4,
+IEIFS-0256,B2.1,define,"Under the law of demand, holding other factors constant, what happens to quantity demanded when a good's price increases?",,2026-05,1,Demand decreases
+IEIFS-0257,B2.1,define,What does a demand schedule show in economics?,,2023-11,1,Table showing quantities demanded at different prices
+IEIFS-0258,B2.1,incorrect-statement,Which statement about a typical demand curve is incorrect?,,2024-11,1,It is an upward-sloping curve
+IEIFS-0259,B2.1,topic,Topic only: Axes (X-axis and Y-axis) of a demand curve graph,,2023-05,2,
+IEIFS-0260,B2.1,topic,Topic only: Demand schedule,,2024-05 | unknown,3,
+IEIFS-0261,B2.1,topic,Topic only: Law of demand,,2025-05,1,
+IEIFS-0262,B2.2,sum,Calculate the price elasticity of demand from the given percentage changes in price and quantity demanded.,Price: +10%; Quantity demanded: -20%,2026-05,1,2.0 (Elastic)
+IEIFS-0263,B2.2,define,"Under the substitution effect, how do consumers typically react when a product becomes more expensive?",,2026-05,1,Substitute it with a relatively cheaper alternative good
+IEIFS-0264,B2.2,define,What happens to the demand for an inferior good when a consumer's income increases?,,2026-05,1,Decreases
+IEIFS-0265,B2.2,define,What is the defining price-demand characteristic of Giffen goods?,,2026-05,1,Demand rises as price rises and falls as price falls
+IEIFS-0266,B2.2,define,Which economic law are Giffen goods an exception to?,,2024-05 | unknown,3,
+IEIFS-0267,B2.2,define,Which of the given statements correctly express the law of diminishing marginal utility?,,2025-05,1,Both: extra units yield progressively smaller added satisfaction and less marginal utility than the prior unit
+IEIFS-0268,B2.2,define,Which statement accurately describes Veblen goods?,,2025-05,1,Demand rises as price rises due to prestige
+IEIFS-0269,B2.2,topic,Topic only: Exceptions to the law of demand,,2025-11,2,
+IEIFS-0270,B2.2,topic,Topic only: Law of Diminishing Marginal Utility and demand concepts (including Giffen goods).,,2025-05 | 2026-05,4,
+IEIFS-0271,B2.2,topic,Topic only: Price sensitivity theory,,2024-05 | unknown,2,
+IEIFS-0272,B2.2,topic,Topic only: Veblen goods,,2024-05 | unknown,3,
+IEIFS-0273,B2.4,define,"Under the law of supply, holding other factors constant, how does quantity supplied respond when a good's price rises?",,2026-05,1,Supply increases
+IEIFS-0274,B2.4,topic,Topic only: Producer supply curve,,2025-11,1,
+IEIFS-0275,B2.6,define,"In supply-and-demand terms, what government action is cited as a possible driver of rising rice prices in India?",,2023-05,1,Government imposing export restrictions on rice
+IEIFS-0276,B2.7,sum,Calculate the equilibrium quantity from the given linear demand and supply equations.,Demand = 100 - 4P; Supply = 28 + 2P,2025-05,1,52
+IEIFS-0277,B2.7,define,What is the core principle of a standard supply and demand curve when prices rise?,,2023-05,1,Quantity demanded falls while quantity supplied rises
+IEIFS-0278,B2.7,define,What is the price at which the demand and supply curves intersect called?,,2026-05,1,Market clearing price / equilibrium price
+IEIFS-0279,B2.7,topic,Topic only: Demand and supply,,2024-05 | 2024-11 | 2025-05 | 2026-05,6,
+IEIFS-0280,B2.7,topic,Topic only: Demand and supply curve,,2024-05 | 2024-11 | unknown,6,
+IEIFS-0281,B3.1,define,What does the term 'chartering of currency' mean in monetary finance?,,2023-05,1,Legal sanction for issuing and circulating money
+IEIFS-0282,B3.1,figure,"What is the highest Indian rupee banknote denomination legally permitted to be issued (note: historical/legal ceiling, not currently in circulation)?",,2024-11,2,"Rs. 10,000"
+IEIFS-0283,B3.1,figure,What is the maximum legal tender limit for coins in a single transaction in India?,,2023-11,1,"Rs. 1,000"
+IEIFS-0284,B3.1,define,Which property of currency ensures the public and authorities can easily recognize and verify notes as genuine?,,2023-05,1,Identifiability
+IEIFS-0285,B3.1,topic,Topic only: Characteristics of currency,,2023-05,1,
+IEIFS-0286,B3.1,topic,Topic only: Currency note,,2023-11,1,
+IEIFS-0287,B3.1,topic,Topic only: Currency with RBI,,2024-05 | unknown,2,
+IEIFS-0288,B3.2,sum,Calculate Broad Money (M3) from the given monetary aggregates.,"Demand deposits with banking system = 10,000 cr; Post office savings bank deposits = 8,000 cr; Currency in circulation = 12,000 cr; Currency with public = 10,000 cr; Other deposits with RBI = 5,000 cr; Total deposits with banking system = 18,000 cr",2023-11,1,"33,000 cr"
+IEIFS-0289,B3.2,sum,"Holding other factors constant, what happens to the money supply if a bank lowers its reserve ratio from 12% to 8%?",Reserve ratio: 12% to 8%,2023-05,1,Money supply increases
+IEIFS-0290,B3.2,define,How is the money multiplier defined in this recalled banking question?,,2023-05,1,Ratio of reserves held by banks to their total deposits (note: source key confuses money multiplier with reserve ratio; see row 884) CONFLICT
+IEIFS-0291,B3.2,define,"In monetary economics, what do M1 and M2 represent?",,2023-05,1,Distinct categorizations of the money stock
+IEIFS-0292,B3.2,define,What additional component is added to M3 to form India's M4 money supply aggregate?,,2026-05,1,Deposits with post office savings banks
+IEIFS-0293,B3.2,define,What does the term 'money multiplier' mean in economics?,,2023-05,1,Volume of money produced by the banking system per unit of reserves
+IEIFS-0294,B3.2,sum,What happens to the money supply if the central bank cuts the reserve requirement from 15% to 10% and banks lend out excess reserves?,Reserve requirement: 15% to 10%,2023-05,1,Money supply increases
+IEIFS-0295,B3.2,define,What is the alternate name for the M3 monetary aggregate in India?,,2026-05,1,Broad Money
+IEIFS-0296,B3.2,define,What is the formula for the velocity of money?,,2024-11,2,Nominal GDP / Broad Money
+IEIFS-0297,B3.2,define,Which formula defines India's M3 (Broad Money) measure?,,2026-05,1,M1 + Time Deposits with Banks
+IEIFS-0298,B3.2,define,Which monetary aggregate is called Narrow Money in India?,,2026-05,1,M1
+IEIFS-0299,B3.2,define,Which money supply aggregate is referred to as Base Money?,,2025-05,1,M0
+IEIFS-0300,B3.2,topic,Topic only: Base money (M0),,2025-05,2,
+IEIFS-0301,B3.2,topic,"Topic only: Calculation of money supply (M1, M2, M3, and M4)","M1, M2, M3 & M4",2024-11,2,
+IEIFS-0302,B3.2,topic,Topic only: currency with the public and monetary aggregates.,,2025-11,1,
+IEIFS-0303,B3.2,topic,Topic only: Definition of narrow money (M1 and M2),,2026-05,1,
+IEIFS-0304,B3.2,topic,"Topic only: Different measures of money supply, including M1 and M3",,2026-11,3,
+IEIFS-0305,B3.2,topic,Topic only: Formula for calculating money supply from the sources side of the RBI balance sheet,,2024-11,1,
+IEIFS-0306,B3.2,topic,Topic only: M1 and M2 money supply,,2026-11,3,
+IEIFS-0307,B3.2,topic,Topic only: M1 and M3 money supply,,2026-11,1,
+IEIFS-0308,B3.2,topic,Topic only: M1 and M3 money supply formulas,,2026-11,2,
+IEIFS-0309,B3.2,topic,Topic only: M1 calculation,,2025-05,2,
+IEIFS-0310,B3.2,topic,"Topic only: M1, M2, and M3 money supply",,2023-11,1,
+IEIFS-0311,B3.2,topic,Topic only: M3 = M1 + term deposits with banks,,2026-05,1,
+IEIFS-0312,B3.2,topic,Topic only: M3 formula and relationship between M1 and time deposits with banks,,2026-11,3,
+IEIFS-0313,B3.2,topic,Topic only: M4 money supply aggregate,,2026-11,1,
+IEIFS-0314,B3.2,topic,Topic only: Monetary policy basics including base money (M0),,2025-05,1,
+IEIFS-0315,B3.2,topic,Topic only: Money multiplier,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-11 | unknown,10,
+IEIFS-0316,B3.2,topic,Topic only: Money multiplier formula,,2023-11,2,
+IEIFS-0317,B3.2,topic,Topic only: Money supply,,2026-05,2,
+IEIFS-0318,B3.2,topic,Topic only: Money supply (M1 and M2),"M1, M2",2023-05,2,
+IEIFS-0319,B3.2,topic,"Topic only: Money supply aggregates (M1, M3 components) and velocity of money",,2026-11,1,
+IEIFS-0320,B3.2,topic,Topic only: Narrow money,,2025-11,1,
+IEIFS-0321,B3.2,topic,Topic only: Narrow money (M1) versus broad money (M3),,2026-11,1,
+IEIFS-0322,B3.2,topic,Topic only: reserve money (M0).,,2025-05,2,
+IEIFS-0323,B3.2,topic,Topic only: Velocity of money,,2025-05 | 2026-11,4,
+IEIFS-0324,B3.2,topic,"Topic only: Velocity of money — meaning, formula, and related concepts",,2026-11,3,
+IEIFS-0325,B3.2,topic,Topic only: velocity of money.,,2024-11,1,
+IEIFS-0326,B3.3,define,What is the effect of an increase in the price of essential commodities?,,2024-11,1,
+IEIFS-0327,B3.3,topic,Topic only: Central bank (RBI) and inflation,,2025-05,1,
+IEIFS-0328,B3.3,topic,Topic only: Inflation,,2024-05 | 2024-11 | 2026-11 | unknown,6,
+IEIFS-0329,B3.3,topic,Topic only: Positive effects of inflation,,2025-11,1,
+IEIFS-0330,B3.4,define,What primarily drives demand-pull inflation?,,2026-05,1,Excess demand relative to supply in the economy
+IEIFS-0331,B3.4,define,"Which of the given statements accurately explain demand-pull inflation, money supply effects, and cost-push inflation?",,2025-05,1,Statements 2 and 3 only (higher money supply lifts aggregate demand; cost-push stems from sharp rises in essential input costs)
+IEIFS-0332,B3.4,define,Which type of inflation is caused by higher input and production costs such as wages or raw materials?,,2026-05,1,Cost-push inflation
+IEIFS-0333,B3.4,topic,Topic only: Cost-push and demand-pull inflation,,2026-11,2,
+IEIFS-0334,B3.4,topic,Topic only: Demand-pull and cost-push inflation,,2023-11,2,
+IEIFS-0335,B3.4,topic,Topic only: Demand-pull inflation,,2025-05,2,
+IEIFS-0336,B3.4,topic,Topic only: Difference between demand-pull and cost-push inflation,,2026-11,1,
+IEIFS-0337,B3.5,sum,Calculate the inflation rate for 2021 from the given Consumer Price Index values.,CPI end-2020 = 118; CPI 2021 = 124.6,2023-11,1,"5.93% (note: exact math (124.6-118)/118 = 5.59%, approx 5.6%)"
+IEIFS-0338,B3.5,time,How frequently are the Consumer Price Index (CPI) and Wholesale Price Index (WPI) released in India?,,2024-11,3,Monthly
+IEIFS-0339,B3.5,sum,What does a GDP deflator of 110 indicate about the overall price level?,GDP deflator = 110,2023-05,1,Inflation: prices increased by 10%
+IEIFS-0340,B3.5,time,What is the CPI base year reported in this recalled exam item?,2016,2024-11,2,"2016 (note: CPI Combined base was 2012, revised to 2024=100 in 2026; 2016 was CPI-IW) CHANGED?"
+IEIFS-0341,B3.5,who,Which organization compiles and publishes India's Consumer Price Index (CPI)?,,2026-05 | 2026-11,3,National Statistical Office (NSO)
+IEIFS-0342,B3.5,topic,Topic only: Comparison of CPI and WPI inflation metrics,,2026-11,1,
+IEIFS-0343,B3.5,topic,Topic only: Consumer Price Index (CPI),,2026-11,1,
+IEIFS-0344,B3.5,topic,Topic only: Consumer Price Index (CPI) compiled by NSO,,2025-11,1,
+IEIFS-0345,B3.5,topic,Topic only: Consumer Price Index (CPI) data and inflation measurement.,,2025-05,2,
+IEIFS-0346,B3.5,topic,Topic only: CPI (inflation index),,2026-05,1,
+IEIFS-0347,B3.5,topic,"Topic only: CPI and WPI — meaning, differences, and measurement of inflation",,2026-11,3,
+IEIFS-0348,B3.5,topic,Topic only: GDP and inflation,,2026-05,1,
+IEIFS-0349,B3.5,topic,Topic only: GDP deflator,,2023-05 | 2024-05 | 2026-05,3,
+IEIFS-0350,B3.5,topic,Topic only: Inflation indices and metrics (CPI and WPI),,2026-11,2,
+IEIFS-0351,B3.5,topic,Topic only: Numerical calculation of inflation,,2023-11,2,
+IEIFS-0352,B3.5,topic,Topic only: Wholesale Price Index (WPI),,2026-11,1,
+IEIFS-0353,B4.1,define,Which key assumption is the main point of criticism against the classical theory of employment?,,2025-05,1,Full Employment
+IEIFS-0354,B4.1,topic,Topic only: Classical theory of rate of interest,,2024-11,2,
+IEIFS-0355,B4.1,topic,Topic only: Criticism of the classical theory of rate of interest,,2024-05 | unknown,3,
+IEIFS-0356,B4.1,topic,Topic only: interest rate and saving.,,2024-11,1,
+IEIFS-0357,B4.1,topic,Topic only: Theories of interest,6 marks,2024-11,2,
+IEIFS-0358,B4.1,topic,Topic only: Theory of interest,,2024-11,1,
+IEIFS-0359,B4.2,who,"Who authored The General Theory of Employment, Interest and Money?",,2024-11,2,
+IEIFS-0360,B4.2,who,Who is the founding proponent of Keynesian economic theory?,,2023-05,3,John Maynard Keynes
+IEIFS-0361,B4.2,topic,Topic only: Keynes' liquidity preference theory,,2024-05 | unknown,3,
+IEIFS-0362,B4.2,topic,Topic only: Keynesian economic / interest-rate theory.,,2024-11,1,
+IEIFS-0363,B4.2,topic,Topic only: Keynesian liquidity preference theory (supply and demand for money),,2026-05,1,
+IEIFS-0364,B4.2,topic,Topic only: Keynesian theory,3 questions,2024-11,1,
+IEIFS-0365,B4.2,topic,Topic only: Liquidity Preference Theory (LPT) full form and concept,,2026-11,1,
+IEIFS-0366,B4.3,topic,Topic only: Money demand curve,,2025-11,1,
+IEIFS-0367,B4.7,define,"In the IS-LM model, how does higher government spending under expansionary fiscal policy shift the IS curve?",,2026-05,1,Shift rightward
+IEIFS-0368,B4.7,order,In what order are eight steps (I-VIII) followed to reach goods and money market equilibrium using IS-LM curve analysis?,I: plot IS; II: shift IS for fiscal policy; III: plot LM; IV: identify intersection; V: adjust LM for money supply; VI: analyze monetary policy impact; VII: consider external shocks; VIII: determine combined policy equilibrium,2023-11,1,I-III-II-V-VI-VII-IV-VIII
+IEIFS-0369,B4.7,order,What are the steps in the Hicks-Hansen IS-LM synthesis?,,2023-11,3,
+IEIFS-0370,B4.7,order,What are the steps involved in the Hicks curve (IS-LM) model?,,2026-11,2,
+IEIFS-0371,B4.7,define,"What does the IS-LM curve represent, particularly in relation to interest rates?",,2026-11,2,
+IEIFS-0372,B4.7,define,Which market is in equilibrium along the IS curve in the IS-LM model?,,2026-05,1,Goods and services market
+IEIFS-0373,B4.7,incorrect-statement,"Which of three given statements about saving, investment demand, and the slope of the IS curve align with Hansen's IS-LM theory?",1: in classical theory rising income shifts saving curve right at constant interest rate; 2: investment demand rises when interest rate rises; 3: IS curve slopes downward as higher income pairs with lower interest rates,2023-11,1,1 and 3 correct
+IEIFS-0374,B4.7,incorrect-statement,"Which statements about monetary control of inflation using OMOs, CRR, and the LM curve are correct or incorrect?","I: OMO cuts money supply to tighten liquidity; II: raising CRR lowers reserves and contracts credit and money supply; III: lower money supply shifts LM right, raising interest rates and reducing income; IV: higher interest rates curb investment and consumer demand",2023-11,1,"I, II and IV correct; III incorrect"
+IEIFS-0375,B4.7,who,Who merged Keynes' liquidity preference theory and the classical theory of interest?,,2023-05,2,
+IEIFS-0376,B4.7,topic,Topic only: Conceptual questions on the IS-LM model,,2026-11,3,
+IEIFS-0377,B4.7,topic,Topic only: Hicks-Hansen IS-LM synthesis,,2026-11,1,
+IEIFS-0378,B4.7,topic,Topic only: IS curve,,2026-05,1,
+IEIFS-0379,B4.7,topic,Topic only: IS-LM curve,,2023-11 | 2025-05 | 2025-11,4,
+IEIFS-0380,B4.7,topic,Topic only: IS-LM graph,,2026-11,1,
+IEIFS-0381,B4.7,topic,Topic only: IS-LM model,,2024-11 | 2026-11,3,
+IEIFS-0382,B4.7,topic,Topic only: IS-LM model and graph,,2026-11,1,
+IEIFS-0383,B4.7,topic,Topic only: LM curve,,2024-05 | unknown,3,
+IEIFS-0384,B5.1,incorrect-statement,Which of three given statements about business cycles and fiscal policy are true or false?,"I: business cycles alternate expansion and contraction; II: GDP, employment, and spending rise in expansion; III: fiscal policy means central bank control of money supply and interest rates",2023-05,1,I and II true; III false
+IEIFS-0385,B5.1,topic,Topic only: Business cycle,2 questions,2023-11,2,
+IEIFS-0386,B5.1,topic,Topic only: Business cycles,,2025-05 | 2025-11 | 2026-11,6,
+IEIFS-0387,B5.2,define,During which phase of the business cycle do prices typically stay low as money supply and demand balance out?,,2023-11,1,Trough
+IEIFS-0388,B5.2,define,Which business cycle stage features sharply depressed aggregate demand slowing activity alongside relatively low inflation?,,2024-11,1,Depression phase
+IEIFS-0389,B5.2,define,"Which business cycle stage is marked by severely depressed demand, minimal prices, heavy unemployment, and broad stagnation?",,2025-05,1,Depression phase
+IEIFS-0390,B5.2,incorrect-statement,Which given item is not a phase of the business cycle?,,2026-11,2,
+IEIFS-0391,B5.2,define,Which given statements accurately describe a V-shaped economic recovery?,1: output rebounds quickly after a sharp drop; 2: downturn lasts a brief period compared with other shapes; 3: sudden steep decline followed by swift return to prior levels,2025-05,1,"1, 2 and 3"
+IEIFS-0392,B5.2,order,Which phase of the business cycle follows the recovery phase?,,2024-05 | unknown,3,
+IEIFS-0393,B5.2,case,"Which phase of the business cycle is indicated when GDP rises for three years, unemployment falls, spending and profits grow, and inflation begins rising?",GDP rising for 3 years,2023-05,1,Expansion
+IEIFS-0394,B5.2,order,Which sequence correctly lists the phases of a business cycle?,,2023-05,1,"Growth, Apex, Downturn, and Revival"
+IEIFS-0395,B5.2,topic,"Topic only: Business cycle phase sequence (expansion, peak, contraction, trough, and recovery)",,2026-11,1,
+IEIFS-0396,B5.2,topic,Topic only: Characteristics of a boom economy in the business cycle,,2023-05,2,
+IEIFS-0397,B5.2,topic,Topic only: Depression phase of the business cycle,,2024-11,2,
+IEIFS-0398,B5.2,topic,Topic only: Features of a recession in the business cycle,,2024-11,2,
+IEIFS-0399,B5.2,topic,Topic only: Recovery phase of the business cycle,,2024-05,1,
+IEIFS-0400,B5.2,topic,"Topic only: V-shaped economic recovery (""V Type Economy"").",,2025-05,2,
+IEIFS-0401,B6.1,define,Do banks receive interest on their Cash Reserve Ratio (CRR) balances maintained with the RBI?,,2023-11,1,"(C) No, banks do not earn any interest on CRR"
+IEIFS-0402,B6.1,define,Evaluate whether a ceiling rate is the central bank's upper limit on certain financial parameters and whether it helps sustain financial stability and control inflation.,,2023-05,1,"(a) Both A and R are true, and R is the correct explanation of A."
+IEIFS-0403,B6.1,compare,Evaluate whether SLR and CRR ceiling rates depend solely on economic growth and whether the government sets them for equal fund distribution across banks.,,2023-05,1,"(c) A is true, but R is false."
+IEIFS-0404,B6.1,define,How does the Reserve Bank of India's Marginal Standing Facility (MSF) operate?,,2023-05,1,(b) Allows banks to borrow overnight from RBI against government securities
+IEIFS-0405,B6.1,figure,"How many meetings is the Monetary Policy Committee (MPC) required to hold annually, and how many are generally held each year?",,2026-11,1,Minimum 4 required; 6 generally held
+IEIFS-0406,B6.1,figure,How many members are on the RBI Monetary Policy Committee (MPC)?,,2023-11,1,6
+IEIFS-0407,B6.1,define,In what form must banks hold their Statutory Liquidity Ratio (SLR) relative to Net Demand and Time Liabilities (NDTL)?,,2026-05,1,"B (Gold, cash, and approved government securities)"
+IEIFS-0408,B6.1,match,Topic only: Match the following on SLR and CLR,,2024-11,2,
+IEIFS-0409,B6.1,who,"Under India's inflation-targeting regime, who decides the inflation target?",,2025-05,1,(A) Government of India in consultation with RBI
+IEIFS-0410,B6.1,figure,"Under the RBI Act and Banking Regulation Act, what are the statutory minimum and maximum bounds on CRR and SLR as a share of NDTL?",,2024-11,1,"(A) CRR: No lower limit, No higher limit; SLR: No lower limit, 40%"
+IEIFS-0411,B6.1,define,"Under which section of the Banking Regulation Act, 1949 is the Statutory Liquidity Ratio (SLR) prescribed?",,2026-05,1,Section 24
+IEIFS-0412,B6.1,define,Under which statutory sections are the Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR) mandated?,u/s 42(1); u/s 24,2024-11,1,CRR: Section 42(1) RBI Act; SLR: Section 24 Banking Regulation Act
+IEIFS-0413,B6.1,figure,What are the maximum statutory limits stated for SLR and CRR in the recalled exam question?,,2023-05,1,"(A) SLR: 35%, CRR: 18%"
+IEIFS-0414,B6.1,define,What defines the Liquidity Adjustment Facility (LAF) corridor in RBI policy rates?,,2023-11,1,(B) Difference between repo rate and reverse repo rate
+IEIFS-0415,B6.1,define,What does the abbreviation CRR stand for in banking?,,unknown,1,
+IEIFS-0416,B6.1,define,What is the main purpose of banks maintaining the Cash Reserve Ratio (CRR) with the RBI?,,2023-11,1,(B) Ensure liquidity in the banking system
+IEIFS-0417,B6.1,define,What is the main purpose of the Marginal Standing Facility (MSF)?,,2023-05,1,(A) Banks can secure funds from RBI during exigencies using government bonds as collateral
+IEIFS-0418,B6.1,define,What is the primary objective of monetary policy in India?,,unknown,1,
+IEIFS-0419,B6.1,define,What is the primary role of Market Stabilization Scheme (MSS) Bonds?,,2023-11,1,(C) Absorbing excess liquidity from the banking system
+IEIFS-0420,B6.1,define,What is the purpose of requiring banks to hold a Cash Reserve Ratio (CRR)?,,2025-05,1,(A) For ensuring safety and liquidity of deposits.
+IEIFS-0421,B6.1,define,What is the Variable Rate Reverse Repo (VRRR)?,,2026-11,1,
+IEIFS-0422,B6.1,figure,What was the RBI-mandated Cash Reserve Ratio (CRR) as of June 2025?,,2024-11,1,(A) 3% CHANGED?
+IEIFS-0423,B6.1,case,"When GDP growth slows for two quarters and unemployment rises, which RBI monetary policy move is most suitable to stimulate economic activity?",,2023-05,1,(b) Lower benchmark interest rates
+IEIFS-0424,B6.1,define,Which action is labeled as a contractionary monetary policy tool in the recalled source paper?,,2023-05,1,(b) Purchasing government securities from the open market
+IEIFS-0425,B6.1,who,Which category of banks is listed as eligible to borrow from the RBI at the Bank Rate?,,2023-05,1,(B) Non-scheduled banks
+IEIFS-0426,B6.1,incorrect-statement,"Which comparisons between CRR and SLR regarding asset form, interest earned, and monetary stability are incorrect?",,2025-05,1,(A) 1 and 2 only
+IEIFS-0427,B6.1,define,Which elements are included when calculating the Marginal Cost of Funds Based Lending Rate (MCLR)?,,2024-11,1,"(D) 1, 2, 3 and 4 all (marginal cost of funds, negative carry on CRR, operating costs, tenor premium)"
+IEIFS-0428,B6.1,define,Which factor has made the Bank Rate largely less effective or less relevant in India?,,2023-11,1,(B) Underdeveloped bill market in India
+IEIFS-0429,B6.1,incorrect-statement,Which item is NOT an essential factor in the concept or origin of the Bank Rate?,,2023-11,1,(B) Interest on savings accounts in commercial banks
+IEIFS-0430,B6.1,incorrect-statement,Which listed item is NOT a monetary policy instrument?,,2023-05,1,(D) Income tax rates
+IEIFS-0431,B6.1,incorrect-statement,Which rates are not included among monetary policy rates?,,2024-11,2,
+IEIFS-0432,B6.1,incorrect-statement,Which statement about the Monetary Policy Committee (MPC) is NOT true?,,2023-11,1,(c) Required to meet at least 6 times a year
+IEIFS-0433,B6.1,define,Which statement correctly describes the Statutory Liquidity Ratio (SLR) in terms of its asset form and calculation base?,,2024-11,1,(B) It is determined as a percentage of total demand and time liabilities (DTL) of the bank
+IEIFS-0434,B6.1,incorrect-statement,Which statements about the Reverse Repo Rate regarding its level relative to the repo and MSF rates and whether market forces set it are false?,,2025-05,1,(B) 2 and 3 only
+IEIFS-0435,B6.1,define,Which statements accurately describe Variable Reverse Repo Rate (VRRR) auctions and how their rate compares with the fixed reverse repo rate?,,2024-11,1,"(D) 1, 2 and 3 all"
+IEIFS-0436,B6.1,define,Which statements correctly describe how RBI Open Market Operations (OMO) work through secondary-market bond transactions and repo agreements?,,2025-05,1,"(D) 1, 2, 3 and 4"
+IEIFS-0437,B6.1,define,Which tool is a primary aggregate monetary policy instrument of central banks?,,2023-11,1,(A) Open market operations
+IEIFS-0438,B6.1,define,Which transaction defines the Repo Rate in Indian monetary policy?,,2026-05,1,B (RBI lends short-term funds to commercial banks against eligible securities)
+IEIFS-0439,B6.1,who,Who decides the inflation target in India—the Government or the RBI?,,2025-05,1,
+IEIFS-0440,B6.1,define,"Why were Call Money, Repo Rate, and Reverse Repo Rate introduced?",,2025-11,1,
+IEIFS-0441,B6.1,topic,Topic only: Act governing CRR,,2024-05 | unknown,4,
+IEIFS-0442,B6.1,topic,Topic only: Act governing SLR,,2023-11,1,
+IEIFS-0443,B6.1,topic,Topic only: Bank Rate,,2023-11 | 2026-11,5,
+IEIFS-0444,B6.1,topic,Topic only: Bank Rate related theory,,2023-11,2,
+IEIFS-0445,B6.1,topic,Topic only: CRR and SLR,,2024-11 | 2025-05,4,
+IEIFS-0446,B6.1,topic,Topic only: CRR and SLR concepts,,2025-05,1,
+IEIFS-0447,B6.1,topic,Topic only: CRR statutory limit,,2023-05,2,
+IEIFS-0448,B6.1,topic,Topic only: Fixed repo and reverse repo rates,,2026-11,3,
+IEIFS-0449,B6.1,topic,Topic only: Hawkish monetary policy,,2024-11,2,
+IEIFS-0450,B6.1,topic,Topic only: Inflation control mechanisms,,2026-11,1,
+IEIFS-0451,B6.1,topic,Topic only: LAF corridor,,2023-11,1,
+IEIFS-0452,B6.1,topic,"Topic only: LAF corridor (repo, SDF, and MSF rates)",,2023-11,1,
+IEIFS-0453,B6.1,topic,Topic only: Liquidity Adjustment Facility (LAF),,2024-11 | 2026-11,2,
+IEIFS-0454,B6.1,topic,Topic only: Liquidity Adjustment Facility (LAF),,2024-11,1,
+IEIFS-0455,B6.1,topic,Topic only: liquidity management tools.,,2026-11,1,
+IEIFS-0456,B6.1,topic,Topic only: Marginal Cost of Funds Based Lending Rate (MCLR),,2024-05 | 2024-11 | unknown,5,
+IEIFS-0457,B6.1,topic,Topic only: Marginal Standing Facility (MSF),,2024-05 | 2025-05 | 2025-11 | 2026-11 | unknown,8,
+IEIFS-0458,B6.1,topic,Topic only: Market Stabilization Scheme (MSS),,2024-11,2,
+IEIFS-0459,B6.1,topic,Topic only: MCLR and MSF,,2024-11,1,
+IEIFS-0460,B6.1,topic,Topic only: Members of the Monetary Policy Committee (MPC),,2024-05 | 2024-11,3,
+IEIFS-0461,B6.1,topic,Topic only: Monetary policy,,2023-11 | 2025-05 | 2026-11,6,
+IEIFS-0462,B6.1,topic,Topic only: Monetary policy and MPC,,2026-05,1,
+IEIFS-0463,B6.1,topic,Topic only: Monetary Policy Committee (ex-officio member),,2025-11,1,
+IEIFS-0464,B6.1,topic,Topic only: Monetary Policy Committee (MPC),,2025-11,1,
+IEIFS-0465,B6.1,topic,Topic only: Monetary Policy Committee member,,2024-05 | unknown,3,
+IEIFS-0466,B6.1,topic,Topic only: Monetary Policy Committee member discussion,,2024-05 | unknown,3,
+IEIFS-0467,B6.1,topic,"Topic only: Monetary policy rates (CRR, SLR, BR, RR, RRR, MSF, SDF)",,2024-11,2,
+IEIFS-0468,B6.1,topic,Topic only: Monetary policy tools,,2023-05 | 2026-11,3,
+IEIFS-0469,B6.1,topic,Topic only: MPC and monetary policy tools,,2025-05,1,
+IEIFS-0470,B6.1,topic,Topic only: MSF rate,,2023-05,2,
+IEIFS-0471,B6.1,topic,Topic only: Odd one out among policy rates,,2024-11,2,
+IEIFS-0472,B6.1,topic,Topic only: Open Market Operations (OMO),,2024-11 | 2026-11,3,
+IEIFS-0473,B6.1,topic,Topic only: RBI monetary policy framework,,2026-11,1,
+IEIFS-0474,B6.1,topic,"Topic only: RBI monetary policy tools (Repo, Reverse Repo, CRR, SLR)",,2026-11,1,
+IEIFS-0475,B6.1,topic,Topic only: Repo,,2025-11,1,
+IEIFS-0476,B6.1,topic,Topic only: Repo Rate,,2026-11,2,
+IEIFS-0477,B6.1,topic,Topic only: Repo vs reverse repo concepts,,2025-05,1,
+IEIFS-0478,B6.1,topic,Topic only: Reverse Repo Rate (RRR),,2023-11,2,
+IEIFS-0479,B6.1,topic,Topic only: SLR maximum statutory limit,,2023-11,2,
+IEIFS-0480,B6.1,topic,Topic only: Statutory Liquidity Ratio (SLR),,2023-05 | 2025-11,3,
+IEIFS-0481,B6.1,topic,Topic only: Statutory sections governing CRR and SLR,,2024-11 | 2025-05,2,
+IEIFS-0482,B6.1,topic,Topic only: Variable Rate Reverse Repo (VRRR),,2024-05 | 2026-11 | unknown,3,
+IEIFS-0483,B6.1,topic,Topic only: Variable Rate Reverse Repo (VRRR),,2024-05,1,
+IEIFS-0484,B6.3,define,"According to Keynesian economics, which fiscal policy action helps boost aggregate demand and reduce unemployment during a recession?",,2023-05,1,(b) Implementing tax cuts to raise disposable income
+IEIFS-0485,B6.3,case,"During a prolonged slowdown with falling revenue and rising healthcare and welfare spending widening the fiscal deficit, which measure can increase government revenue?",,2023-05,1,(c) Implementing a progressive income tax structure
+IEIFS-0486,B6.3,incorrect-statement,Which option is NOT an objective of fiscal policy?,,2023-11,1,(C) Regulating the stock market
+IEIFS-0487,B6.3,topic,Topic only: Fiscal policy,,2024-05 | unknown,3,
+IEIFS-0488,B6.3,topic,Topic only: Fiscal policy measures,,2026-11,1,
+IEIFS-0489,B6.4,define,Which goals belong to the Fiscal Responsibility and Budget Management (FRBM) Act?,,2024-11,1,(D) All of the above
+IEIFS-0490,B6.4,define,"Which proposals came from the N.K. Singh Committee reviewing the FRBM Act regarding a debt-to-GDP anchor, an independent Fiscal Council, and escape-clause deviations?",,2024-11,1,"(D) 1, 2 and 3 all"
+IEIFS-0491,B6.4,incorrect-statement,Which statement is NOT a limitation of the FRBM Act?,,2023-11,1,(C) Promotes fiscal transparency
+IEIFS-0492,B6.4,topic,Topic only: FRBM Act,,2024-05 | 2026-11 | unknown,5,
+IEIFS-0493,B6.4,topic,Topic only: FRBM Act and its objectives,,2026-11,2,
+IEIFS-0494,B6.4,topic,Topic only: FRBM Act objectives and provisions,,2026-11,1,
+IEIFS-0495,B6.4,topic,"Topic only: FRBM Act, 2003",2003,2024-11,2,
+IEIFS-0496,B7.1,sum,"Calculate Gross Domestic Product (GDP) using the expenditure formula GDP = C + I + G + (X - M) from the given household, firm, government, export, and import figures.",C = Rs. 100 cr; I = Rs. 100 cr; G = Rs. 200 cr; X = Rs. 100 cr; M = Rs. 100 cr,2024-11,1,Rs. 400 crores
+IEIFS-0497,B7.1,sum,Calculate Gross Domestic Product (GDP) using the expenditure method from the given figures in the exam table (source table omitted in extract).,Answer key: 21200 (input table missing),2023-11,1,21200
+IEIFS-0498,B7.1,sum,Calculate the GDP deflator given nominal GDP and real GDP.,Nominal GDP = Rs. 600 cr; Real GDP = Rs. 300 cr,2024-11,1,200%
+IEIFS-0499,B7.1,define,How does the Production (Value Added) Method measure National Income?,,2023-11,3,Sums value added by each firm during production
+IEIFS-0500,B7.1,incorrect-statement,Identify the incorrect statement regarding Gross Value Added (GVA) and GVA at basic prices.,,2023-11,1,GVA at basic prices = GVA at factor cost + product taxes - product subsidies (incorrect; uses production taxes/subsidies)
+IEIFS-0501,B7.1,incorrect-statement,"Identify the incorrect statement regarding the product method of measuring GDP, Real GDP, Nominal GDP, and National Income.",,2023-11,1,National Income = GDPmp - Depreciation + NFIA + Indirect Taxes + Govt. Subsidies (incorrect sign on indirect taxes)
+IEIFS-0502,B7.1,case,"In a case study of a rapidly growing developing economy investing in infrastructure and education while facing pollution and resource depletion, which factor positively affects Net National Product (NNP)?",,2023-05,1,Higher investment in education and skill development
+IEIFS-0503,B7.1,case,Topic only: Case-based calculations of GDP at base year prices,,2026-11,3,
+IEIFS-0504,B7.1,sum,Topic only: National Income numerical calculations,2 marks,2024-05 | 2024-11 | unknown,5,
+IEIFS-0505,B7.1,sum,Topic only: Numerical calculation based on the GNP formula,,2025-05,1,
+IEIFS-0506,B7.1,sum,Topic only: Numerical calculation of NNP involving investment and subsidy,,2023-05,1,
+IEIFS-0507,B7.1,sum,Topic only: Numerical calculations of GDP and NNP,,2023-05 | 2025-11 | 2026-05 | 2026-11,4,
+IEIFS-0508,B7.1,define,What does the acronym NNP stand for in economics?,,2023-05,1,Net National Product
+IEIFS-0509,B7.1,define,"What does the GDP deflator measure in economics, and what is its formula?",,2023-05 | 2024-05 | 2025-11 | 2026-11 | unknown,9,Converts nominal GDP to real GDP (Nominal GDP / Real GDP x 100)
+IEIFS-0510,B7.1,define,What is the formula for Net Domestic Product at Factor Cost (NDPfc)?,,2023-11 | 2025-05,4,NDP at Market Price - Indirect Taxes + Subsidies
+IEIFS-0511,B7.1,define,What is the meaning and formula of Net National Product (NNP)?,,2023-05 | 2024-05 | 2024-11 | 2026-11 | unknown,17,NNP = GNP - Depreciation
+IEIFS-0512,B7.1,time,Which base year is used for India's Gross Domestic Product (GDP) calculation series?,Base year,2024-05 | 2024-11 | 2026-11 | unknown,8,2011-12; CHANGED?
+IEIFS-0513,B7.1,define,Which formula represents the computation of Personal Income?,,2023-11,1,Gross Income - Deductions
+IEIFS-0514,B7.1,topic,Topic only: Factor cost and market price relationship and formula,,2025-05 | 2026-11,3,
+IEIFS-0515,B7.1,topic,"Topic only: GDP calculation and measurement methods (income, expenditure, and output approaches)",,2023-11 | 2024-05 | 2026-05 | 2026-11 | unknown,16,
+IEIFS-0516,B7.1,topic,Topic only: GDP deflator and money-related concepts,,2025-11,1,
+IEIFS-0517,B7.1,topic,Topic only: GDP deflator and per capita income,,2023-05,1,
+IEIFS-0518,B7.1,topic,Topic only: GNP at factor cost,,2025-05,1,
+IEIFS-0519,B7.1,topic,Topic only: Gross Domestic Product (GDP) basic concepts and theory,,2023-11 | 2026-11,9,
+IEIFS-0520,B7.1,topic,Topic only: Gross National Product (GNP) and its relationship with GDP,,2026-11,3,
+IEIFS-0521,B7.1,topic,Topic only: Gross Value Added (GVA) at basic prices,,2023-11,3,
+IEIFS-0522,B7.1,topic,Topic only: Gross Value Added (GVA) concepts and calculation,,2023-11 | 2024-11 | 2025-05 | 2025-11,8,
+IEIFS-0523,B7.1,topic,Topic only: National Income accounting,,2026-11,1,
+IEIFS-0524,B7.1,topic,Topic only: NNP at factor cost,,2025-05,1,
+IEIFS-0525,B7.1,topic,Topic only: production (value-added) method of measuring national income.,,2023-11,1,
+IEIFS-0526,B7.1,topic,Topic only: Real GDP,,2024-05 | 2024-11 | unknown,5,
+IEIFS-0527,B7.2,match,"Match macroeconomic indicators (Savings/GFCF, GFCF/GDP, GDP Growth Rate, Operating Surplus/GVA) with what each indicator measures.",,2024-11,1,Savings/GFCF = domestic funding of investment; GFCF/GDP = share of investment in capital goods; GDP Growth Rate = economic performance; Operating Surplus/GVA = income share of capital
+IEIFS-0528,B8.1,time,On what date is India's annual Union Budget normally presented to Parliament?,,2023-05 | 2024-05 | 2024-11 | unknown,10,1 February
+IEIFS-0529,B8.1,incorrect-statement,Which item is NOT a source of revenue for the Central Government (being a source of revenue for State Governments instead)?,,2023-11,1,GST compensation (State Government revenue)
+IEIFS-0530,B8.1,define,Which of the listed Union Government receipts qualify as non-debt capital receipts?,,2024-11,1,Recoveries of loans and advances; disinvestment receipts
+IEIFS-0531,B8.4,sum,"Calculate the government's implied borrowings given total expenditure, total revenue, and fiscal deficit.",Total Expenditure = Rs. 100 cr; Total Revenue = Rs. 50 cr; Fiscal Deficit = Rs. 70 cr,2024-11,1,Rs. 20 crores
+IEIFS-0532,B8.4,define,How is Primary Deficit defined and calculated in Indian fiscal policy?,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2026-11 | unknown,21,Fiscal Deficit - Interest Payments
+IEIFS-0533,B8.4,case,"In a macroeconomic slowdown case study, what economic impact can a high fiscal deficit cause?",,2023-05,1,Higher interest rates and inflation
+IEIFS-0534,B8.4,sum,Topic only: Budget deficit numerical calculations,,2026-11,2,
+IEIFS-0535,B8.4,sum,Topic only: Fiscal Deficit and Revenue Deficit formula application and calculations,,2026-11,2,
+IEIFS-0536,B8.4,sum,Topic only: Numerical questions on Fiscal Deficit,,2025-11,2,
+IEIFS-0537,B8.4,sum,Topic only: Numerical questions on Revenue Deficit calculation,,2026-11,5,
+IEIFS-0538,B8.4,define,What are the sources of deficit financing used by the government?,,2023-11 | 2026-05,5,"Borrowing from public/foreign governments, borrowing from RBI, and drawing down RBI cash balances"
+IEIFS-0539,B8.4,case,What can be inferred when a bank's primary deficit remains consistently negative over several years (as framed in the exam case study)?,,2023-05,1,Significant interest expenses
+IEIFS-0540,B8.4,case,What does it indicate when an entity's fiscal deficit declines over time while its primary deficit increases?,,2023-05,1,Interest payments are rising faster than the reduction in fiscal deficit
+IEIFS-0541,B8.4,define,What formula represents the financing of Fiscal Deficit?,,2023-11,2,Debt receipts + drawdown of cash balance
+IEIFS-0542,B8.4,define,What is the definition and formula of Fiscal Deficit in public finance?,,2023-05 | 2023-11 | 2026-11,13,Total expenditure minus total receipts excluding borrowings (note: row 1327 key reversed subtraction order) CONFLICT
+IEIFS-0543,B8.4,define,What is the definition and formula of Revenue Deficit?,,2026-11,3,Revenue Expenditure - Revenue Receipts
+IEIFS-0544,B8.4,compare,What is the difference between Gross Fiscal Deficit and Net Fiscal Deficit?,,2026-11,2,
+IEIFS-0545,B8.4,define,"What is the relationship between Fiscal Deficit, Budget Deficit, and government borrowings?",,2026-05,1,Fiscal Deficit = Budget Deficit + Borrowings (note: row 1287 recall wrote minus sign)
+IEIFS-0546,B8.4,define,Which deficit metric equals Revenue Deficit minus grants-in-aid provided for the creation of capital assets?,,2023-11 | 2025-05 | 2026-11,10,Effective Revenue Deficit
+IEIFS-0547,B8.4,case,Which factor can contribute to a bank recording a primary deficit in its financial statement (as framed in the exam case study)?,,2023-05,1,Increase in provisioning for bad loans
+IEIFS-0548,C1.1,match,"Match financial system categories (Regulatory Bodies, Non-Intermediary Institutions, Informal Financial System, Formal Financial System) with their descriptions.",,2025-05,1,Regulatory Bodies = regulate markets; Non-Intermediary = aid corporates; Informal = unstructured/low transaction cost; Formal = organized/regulated
+IEIFS-0549,C1.1,define,Which components belong to the formal financial system (as opposed to informal participants like moneylenders and chit funds)?,,2023-11 | 2025-05,2,"Financial institutions, financial markets, regulatory authorities, and non-intermediary institutions"
+IEIFS-0550,C1.1,topic,Topic only: categories of the formal financial system.,,2023-11,1,
+IEIFS-0551,C1.1,topic,Topic only: Financial inclusion and flagship schemes such as PMJDY and Atal Pension Yojana (APY),,2026-05 | 2026-11,3,
+IEIFS-0552,C1.2,compare,Compare the pre-independence and post-independence phases of the Indian financial system.,,2025-05,1,
+IEIFS-0553,C1.2,time,Which era marked the initial development phase (Phase I) of India's financial system?,,2025-05,1,Pre-independence
+IEIFS-0554,C1.4,incorrect-statement,Identify the incorrect phase-to-period pairing in the evolution of India's financial system (including the post-Global Financial Crisis phase).,,2025-05,2,Phase III - Post-independence (incorrect; Phase III is Post-Liberalisation)
+IEIFS-0555,C1.5,time,"In which years were Narasimham Committees I and II constituted/submitted, and what were their primary mandates?",1991; 1998,2023-05 | 2024-11,4,1991 (banking/financial sector reforms) and 1998 (banking sector reforms); raw keys claimed 1993 & 1998 and 'financial inclusion' CONFLICT
+IEIFS-0556,C1.5,match,"Match key Indian financial-sector committees (Chakravarti 1985, Narasimham I 1991, Padmanabhan 1996, R.H. Khan 1998) with their primary mandates.",1985; 1991; 1996; 1998,2024-11,3,Chakravarti = Monetary Policy; Narasimham I = Financial Sector Reforms; Padmanabhan = Bank Supervision; R.H. Khan = Harmonisation of FIs and Banks
+IEIFS-0557,C1.5,match,Match the listed banking and financial sector reform committees with their focus areas.,,2024-11,1,
+IEIFS-0558,C1.5,figure,To what minimum level did the Narasimham Committee propose lowering government equity ownership in public sector banks?,1991,2026-05,1,51% (claimed for Committee I; note Committee II proposed 33%)
+IEIFS-0559,C1.5,figure,To what percentage did the Narasimham Committee I (1991) recommend reducing government shareholding in public sector banks?,1991,unknown,1,
+IEIFS-0560,C1.5,define,What key banking-sector reform areas did the Narasimham Committee focus on and recommend?,,2023-05,2,"Credit risk and recovery management; loan disbursement overhaul, prudential norms, and stronger supervision"
+IEIFS-0561,C1.5,define,"Which proposals were recommended by Narasimham Committee I (gradual SLR reduction, phased 8% CAR target, ending branch licensing)?",CAR target: 8%; report: 1991/1992,2025-05,1,"All three (SLR cut, 8% CAR, ending branch licensing)"
+IEIFS-0562,C1.5,who,Who headed the Government of India's Committee on Financial System (CFS)?,,2025-05,1,M. Narasimham
+IEIFS-0563,C1.5,topic,Topic only: Narasimham Committee I (1991) and II (1998) overview and recommendations,,2023-05 | 2023-11 | 2024-05 | unknown,11,
+IEIFS-0564,C1.5,topic,Topic only: Narasimham Committee I (1991).,,2023-11,1,
+IEIFS-0565,C1.5,topic,Topic only: Narasimham Committee on banking sector reforms.,,2024-11 | 2025-05,2,
+IEIFS-0566,C1.6,order,Topic only: Chronological sequence of formation years of Indian financial institutions or committees,,2024-05,1,
+IEIFS-0567,C1.6,case,"Under the CAMELS rating framework, steadily rising non-performing assets (NPAs) primarily indicate weakness in which component?",,2023-05,1,Asset Quality
+IEIFS-0568,C1.6,define,What are the components of the CAMELS bank rating framework?,,2023-05,3,"Capital adequacy, Asset quality, Management, Earnings, Liquidity (and Systems/Sensitivity)"
+IEIFS-0569,C1.6,figure,What minimum Capital Adequacy Ratio (CAR) did Narasimham Committee II (1998) recommend for Indian banks?,1998,2026-05,1,10%
+IEIFS-0570,C1.6,figure,What minimum Capital Adequacy Ratio (CAR) was recommended by the Narasimham Committee II (1998)?,1998,unknown,1,
+IEIFS-0571,C1.6,define,What was the primary mandate of the Padmanabhan Committee?,,2025-05,1,Review of Bank Supervision
+IEIFS-0572,C1.6,who,Which committee proposed establishing Asset Reconstruction Companies (ARCs) in India to address bank NPAs?,,2026-05,1,Narasimham Committee II
+IEIFS-0573,C1.6,topic,Topic only: Banking sector reforms in India,,2024-05 | 2024-11 | unknown,3,
+IEIFS-0574,C1.6,topic,Topic only: Bhatt Committee recommendations,,2024-11,1,
+IEIFS-0575,C1.6,topic,Topic only: Expert Committee on Regulatory Framework,,2024-05 | unknown,3,
+IEIFS-0576,C1.6,topic,Topic only: P.J. Nayak Committee on governance of boards of banks in India,,2024-05,1,
+IEIFS-0577,C1.6,topic,Topic only: Padmanabhan Committee (CAMELS framework for bank supervision),,2025-05,1,
+IEIFS-0578,C1.6,topic,Topic only: Prof. Raj Krishna Committee,,2023-05,2,
+IEIFS-0579,C1.6,topic,Topic only: prudential norms in banking.,,2025-11,1,
+IEIFS-0580,C1.6,topic,Topic only: reforms in the Indian banking sector,,2024-11,1,
+IEIFS-0581,C1.7,define,Which option is identified in the exam as the best example of a fintech company?,,2024-11,1,Techfin Company
+IEIFS-0582,C1.7,topic,Topic only: EASE 7.0 banking reforms and Viksit Bharat 2047 objectives.,2047,2025-11 | 2026-11,5,
+IEIFS-0583,C1.7,topic,Topic only: Fintech and Tech-Fin concepts in the Indian financial system,,2024-05 | 2026-05 | unknown,4,
+IEIFS-0584,C2.2,case,How is a career move from Allahabad Bank (joined 1960) to Andhra Bank (moved 1975) classified between public and private sector banks?,1960; 1975,2024-11,1,Public Bank to Public Bank (claimed; note Andhra Bank was nationalised in 1980 so was private in 1975) CONFLICT
+IEIFS-0585,C2.2,figure,How many commercial banks were nationalised in India's second round of bank nationalisation in 1980?,1980,2026-05,1,6
+IEIFS-0586,C2.2,time,"In which year did the first wave of bank nationalisation covering 14 major commercial banks take place, and why is 1969 a milestone in Indian banking?",14 banks; 1969,2023-05 | 2026-05,2,1969; state ownership/nationalisation of 14 major private commercial banks
+IEIFS-0587,C2.2,match,Match banks with their respective years of nationalisation.,,2023-11,2,
+IEIFS-0588,C2.2,figure,What was the minimum deposit threshold for the 14 commercial banks nationalised in July 1969?,14 banks; 1969,2023-05 | 2025-05,3,Rs. 50 crores
+IEIFS-0589,C2.2,who,Which bank was the first nationalised bank merged into Punjab National Bank (New Bank of India with PNB in 1993)?,,2025-05,2,New Bank of India merged with PNB
+IEIFS-0590,C2.2,define,Which of the listed commercial banks was nationalised in the first wave in July 1969?,July 1969,2025-05,4,Dena Bank
+IEIFS-0591,C2.2,incorrect-statement,Which public sector bank was NOT part of the April 2019 three-way merger with Bank of Baroda?,April 2019,2026-05 | unknown,2,Corporation Bank
+IEIFS-0592,C2.2,who,Which public sector banks were amalgamated with Bank of Baroda in April 2019?,April 2019,2023-11 | 2025-05 | 2026-05,10,Dena Bank and Vijaya Bank
+IEIFS-0593,C2.2,who,Which two public sector banks were merged into Punjab National Bank during the 2020 PSU bank consolidation?,2020,2026-05 | unknown,2,Oriental Bank of Commerce and United Bank of India
+IEIFS-0594,C2.2,topic,Topic only: Nationalisation of commercial banks in India (1969 and 1980 waves),1969; 1980,2024-05 | 2024-11 | 2025-05 | 2026-05 | 2026-11 | unknown,11,
+IEIFS-0595,C2.3,figure,Topic only: Minimum paid-up capital requirement for a bank / scheduled bank,,2024-05 | 2025-11 | unknown,4,
+IEIFS-0596,C2.3,define,What is meant by 'Market Bankers' in banking terminology?,,2023-05,1,Banks actively engaged in securities trading and investment banking
+IEIFS-0597,C2.3,figure,What is the minimum paid-up equity capital required for universal bank applicants in India?,,2023-11 | 2024-11,2,"Rs. 500 crore (Rs. 1,000 crore net worth for SFB-to-Universal transition)"
+IEIFS-0598,C2.3,who,Where is the head office of UCO Bank located?,,2026-05,1,Kolkata
+IEIFS-0599,C2.3,define,"Which statements correctly describe non-scheduled banks under the RBI Act, 1934?","Section 42(6) of RBI Act, 1934",2025-05,1,Barred from regular RBI borrowing and ineligible for clearing-house membership
+IEIFS-0600,C2.3,topic,Topic only: foreign banks in India.,,2024-11 | 2026-11,4,
+IEIFS-0601,C2.3,topic,Topic only: Foreign banks operating in India,,2024-11,2,
+IEIFS-0602,C2.4,figure,Topic only: Local Area Banks (LABs) and their minimum capital requirements,,2026-11,4,
+IEIFS-0603,C2.5,figure,"What is the capital shareholding ratio among the Central Government, State Government, and Sponsor Bank in a Regional Rural Bank (RRB)?",50:15:35,2023-05 | 2025-05 | 2026-05 | 2026-11,8,"Central Govt 50%, State Govt 15%, Sponsor Bank 35%"
+IEIFS-0604,C2.5,figure,What is the sponsor bank's shareholding percentage in a Regional Rural Bank (RRB)?,35%,2025-05,2,35%
+IEIFS-0605,C2.5,figure,What percentage of capital does the sponsor bank contribute in a Regional Rural Bank (RRB)?,,2023-05 | 2025-05 | 2026-05,5,35%
+IEIFS-0606,C2.6,figure,Topic only: Prudential exposure or money-market limits for cooperative banks,,2025-05,2,
+IEIFS-0607,C2.6,define,Which statements accurately describe the business scope and limitations of Urban Cooperative Banks (UCBs)?,,2024-11,1,Most cannot undertake forex dealings due to high risk; limited presence in non-fund-based services and wholesale banking
+IEIFS-0608,C2.6,incorrect-statement,"Who supervises the banking operations of Multi-State Urban Cooperative Banks, and which authority is NOT a supervisory body for their banking operations?",,2024-11 | 2026-11,3,
+IEIFS-0609,C2.6,topic,Topic only: co-operative banks.,,2026-05,1,
+IEIFS-0610,C2.6,topic,Topic only: Urban Co-operative Banks (UCBs) and their regulation,,2024-05 | 2024-11 | unknown,6,
+IEIFS-0611,C2.6,topic,Topic only: Urban Co-operative Banks (UCBs).,,2024-11,1,
+IEIFS-0612,C2.7,define,"Evaluate the RBI regulatory norms for Small Finance Banks regarding Priority Sector Lending (75% of ANBC/CEOBE), small-ticket loans (50% up to Rs. 25 lakh), and single/group borrower exposure limits.",75% ANBC/CEOBE; 50% loans <= Rs. 25 lakh; 5%/10% exposure distractors,2023-11 | 2024-11,2,75% PSL and 50% <= Rs. 25 lakh true; 5%/10% exposure limits false (actual 10%/15%); CHANGED? (PSL cut to 60% in 2025)
+IEIFS-0613,C2.7,topic,Topic only: minimum capital requirements for Payments Banks,,2026-11,2,
+IEIFS-0614,C2.7,topic,Topic only: Payments Banks.,,2026-11,1,
+IEIFS-0615,C2.7,topic,Topic only: Small Finance Banks (SFBs),,2026-05,1,
+IEIFS-0616,C2.9,define,How is a temporary bank outlet opened at a trade fair or exhibition for less than 30 days (1 month) classified under RBI branch guidelines?,Less than 30 days / 1 month,2024-05 | 2025-05 | unknown,4,Extension Counter (temporary branch)
+IEIFS-0617,C2.9,topic,Topic only: Basel III capital adequacy and CRAR requirements,,2026-11,2,
+IEIFS-0618,C2.9,topic,Topic only: Eligibility criteria and RBI rules for appointing Full-Time Directors in banks,,2026-05 | 2026-11,2,
+IEIFS-0619,C2.9,topic,Topic only: RBI prudential limits.,,2026-05,1,
+IEIFS-0620,C3.1,define,"Which legislation governed banking companies in India prior to the enactment of the Banking Regulation Act, 1949?",,2026-11,1,
+IEIFS-0621,C3.1,who,"Which statute governed banking companies in India before the Banking Regulation Act, 1949 was enacted?",,2026-11,1,
+IEIFS-0622,C3.2,define,"Are the following statements about the RBI Act, 1934 true: it authorizes monetary policy, provides provisions establishing the Banking Regulation Act, and designates RBI as the government's agent and public debt manager?",,2023-05,1,All three statements true
+IEIFS-0623,C3.2,figure,"How many chapters and schedules make up the Reserve Bank of India Act, 1934?",,2024-11,2,5 chapters and 2 schedules
+IEIFS-0624,C3.2,figure,How many local boards does the Reserve Bank of India have?,,2023-11,3,4
+IEIFS-0625,C3.2,case,"If the RBI Governor disagrees with a Central Government directive issued under Section 7 of the RBI Act, 1934, what legal recourse is available?",Section 7,2026-05,1,Must comply but may choose to resign
+IEIFS-0626,C3.2,define,"Under the exam's framing of RBI Section 17 for opening a new rural branch, what condition must a bank satisfy?",Section 17,2023-05,1,Demonstrating economic viability of the new branch
+IEIFS-0627,C3.2,define,"Under which section of the RBI Act, 1934 is a Scheduled Bank defined?",,2024-11,1,
+IEIFS-0628,C3.2,define,"Under which section of the RBI Act, 1934 is the RBI granted the exclusive right to issue banknotes in India, and what does Section 22 confer?",Section 22,2023-05 | 2025-11 | 2026-11,10,Section 22; sole issuer of banknotes in India
+IEIFS-0629,C3.2,figure,"What is the highest denomination currency note that the Reserve Bank of India is statutorily permitted to issue under the RBI Act, 1934?",,2024-11,1,
+IEIFS-0630,C3.2,figure,"What is the maximum denomination of banknote permitted under Section 24 of the RBI Act, 1934?",Section 24,2024-05 | 2024-11 | unknown,4,"Rs 10,000"
+IEIFS-0631,C3.2,figure,What is the maximum deposit or legal-tender limit for coins?,,2026-05,1,
+IEIFS-0632,C3.2,figure,"What is the maximum number of Deputy Governors permitted at the Reserve Bank of India under the RBI Act, 1934?",,2023-11,2,
+IEIFS-0633,C3.2,figure,What is the minimum number of meetings that the RBI Central Board is required to hold each year?,,2026-11,2,
+IEIFS-0634,C3.2,figure,What is the paid-up capital of the Reserve Bank of India?,,2023-05 | 2024-11 | 2026-05,8,Rs 5 crore | Rs 600 crore | Rs 1000 crore CONFLICT
+IEIFS-0635,C3.2,figure,"What is the total strength and composition of the RBI Central Board of Directors, including the Governor, Deputy Governors, government nominees, and local board representatives?",,2023-11 | 2026-05 | 2026-11,8,
+IEIFS-0636,C3.2,define,"What subject matter is covered by Section 17 of the Reserve Bank of India Act, 1934?",Section 17,2023-05 | 2024-11,4,Business permitted to be conducted by RBI | Policy related to Bank Rate CONFLICT
+IEIFS-0637,C3.2,define,What voting rights does the RBI Governor exercise?,,2024-05,1,
+IEIFS-0638,C3.2,figure,"What was the initial share capital of the Reserve Bank of India under the RBI Act, 1934?",Rs 5 crore,2024-11,1,Rs 5 crore
+IEIFS-0639,C3.2,define,"Which business activity is prohibited for the Reserve Bank of India under the RBI Act, 1934?",,2023-11,3,Drawing or accepting bills payable otherwise than on demand
+IEIFS-0640,C3.2,who,Which committee recommended the establishment of the Reserve Bank of India?,,2024-05 | unknown,3,Hilton Young Committee
+IEIFS-0641,C3.2,incorrect-statement,Which listed responsibility is not traditionally performed by an RBI Deputy Governor?,,2023-11,1,Heading the Monetary Policy Committee
+IEIFS-0642,C3.2,define,"Which of these activities may the RBI undertake under the RBI Act, 1934: accepting non-interest-bearing deposits from governments, banks, and local authorities; trading forex or securities, rediscounting bills, and lending to banks; and accepting interest-bearing deposits under the Standing Deposit Facility Scheme?",,2024-11,1,Statements 2 and 3 only
+IEIFS-0643,C3.2,define,"Which of these statements about the RBI Act, 1934 are true: RBI has the sole authority to issue currency notes, the Act empowers direct regulation of commercial bank loan and deposit rates, and it establishes the Monetary Policy Committee framework?",,2023-05,1,Statements I and III true; II false
+IEIFS-0644,C3.2,define,"Which section of the RBI Act, 1934 sets out the powers and duties of auditors of NBFCs?",,2023-11,1,Section 45MA
+IEIFS-0645,C3.2,define,"Which section of the Reserve Bank of India Act, 1934 governs the Cash Reserve Ratio (CRR)?",,2024-11,1,Section 42
+IEIFS-0646,C3.2,define,"Which statutory sections govern the Cash Reserve Ratio (CRR) under the RBI Act, 1934 and the Statutory Liquidity Ratio (SLR) under the Banking Regulation Act, 1949?",,2024-11,1,CRR u/s 42(1) RBI Act; SLR u/s 24 Banking Regulation Act
+IEIFS-0647,C3.2,who,"Who is empowered under Section 7 of the RBI Act, 1934 to issue directions to the RBI in the public interest?",Section 7,2026-05,1,Central Government
+IEIFS-0648,C3.2,topic,Topic only: characteristics of currency.,,2023-05,1,
+IEIFS-0649,C3.2,topic,Topic only: currency held with the RBI.,,2024-05,1,
+IEIFS-0650,C3.2,topic,Topic only: currency notes.,,2023-11,1,
+IEIFS-0651,C3.2,topic,Topic only: Deputy Governors of the Reserve Bank of India.,,2026-11,2,
+IEIFS-0652,C3.2,topic,Topic only: establishment of the Reserve Bank of India.,,2024-11,2,
+IEIFS-0653,C3.2,topic,Topic only: functions of the Reserve Bank of India (including its role vs formation of Foreign Trade Policy).,,2023-11,2,
+IEIFS-0654,C3.2,topic,"Topic only: prohibited acts of RBI and Section 45MBA of the RBI Act, 1934.",Section 45MBA,2023-11,1,
+IEIFS-0655,C3.2,topic,"Topic only: Reserve Bank of India Act, 1934 and its major provisions.",,2023-05 | 2026-05 | 2026-11,8,
+IEIFS-0656,C3.3,incorrect-statement,Which listed condition is not a criterion for Scheduled Bank status in India?,,2023-11,1,Annual income must exceed annual expenditures
+IEIFS-0657,C3.4,define,"What is the primary scope of the Banking Regulation Act, 1949, and which legislation grants the RBI its main regulatory and supervisory powers over Indian commercial banks?",,2023-05 | 2026-05,3,"Banking Regulation Act, 1949; regulation and supervision of banking business in India"
+IEIFS-0658,C3.4,topic,"Topic only: Banking Regulation Act, 1949 and its important provisions.",,2023-05 | 2023-11 | 2024-11 | 2026-05 | 2026-11,15,
+IEIFS-0659,C3.4,topic,"Topic only: RBI Act, 1934 and Banking Regulation Act, 1949.",,2025-11,1,
+IEIFS-0660,C3.5,define,"To which entities does the Banking Regulation Act, 1949 not apply?",,2025-11,1,
+IEIFS-0661,C3.5,define,"Under Section 17 of the Banking Regulation Act, 1949, what is the reserve fund called into which banks must transfer at least 20% of annual profits before declaring dividends?",20% of annual profits before dividends; Section 17,2025-05,1,Statutory Reserve Fund
+IEIFS-0662,C3.5,time,"Under Section 26 of the Banking Regulation Act, 1949, after how many years of inactivity is a deposit treated as unclaimed, and within how many days after the close of the calendar year must banks submit annual returns?",Section 26; 10 years; 30 days,2026-11,1,10 years inactive; annual returns within 30 days
+IEIFS-0663,C3.5,define,"Under the Banking Regulation Act, 1949, which prudential standards work alongside asset classification and provisioning to safeguard bank stability and depositors?",,2023-05,1,Capital Adequacy Norms
+IEIFS-0664,C3.5,figure,Up to what percentage of share capital is a bank permitted to invest in a subsidiary?,,2023-05,2,
+IEIFS-0665,C3.5,define,"What are the statutory grounds for cancellation of a bank's licence under the Banking Regulation Act, 1949?",,2026-11,2,
+IEIFS-0666,C3.5,define,"What bank licensing requirements and conditions are laid down under Section 22 and Section 22(3) of the Banking Regulation Act, 1949?",Section 22; Section 22(3),2025-05 | 2026-11,5,
+IEIFS-0667,C3.5,figure,"What minimum percentage of a banking company's Board of Directors must possess specialised knowledge or practical experience under the Banking Regulation Act, 1949?",,2025-05,1,
+IEIFS-0668,C3.5,define,"Which activities are banks legally permitted to conduct under Section 6 of the Banking Regulation Act, 1949: borrowing or raising money, lending with or without security, and issuing letters of credit, travellers' cheques, and notes?",Section 6,2024-11,1,All three activities permitted
+IEIFS-0669,C3.5,define,"Which section of the Banking Regulation Act, 1949 forbids a bank from employing or being managed by a managing agent?",,2025-05,1,Section 10
+IEIFS-0670,C3.5,define,Which statutory act and section mandate the Statutory Liquidity Ratio (SLR) for banks in India?,,2023-11 | 2024-05 | 2024-11 | 2025-11 | unknown,6,"Section 24 of Banking Regulation Act, 1949"
+IEIFS-0671,C3.5,topic,Topic only: appointment rules for full-time bank directors.,,2026-11,1,
+IEIFS-0672,C4.1,order,"Arrange IDBI, IFCI, SIDBI, and EXIM Bank in chronological order of their establishment.",,2023-11,2,
+IEIFS-0673,C4.1,order,Arrange major Development Financial Institutions in India in chronological order of their year of establishment.,,2023-11 | 2024-05 | unknown,4,
+IEIFS-0674,C4.1,topic,Topic only: Development Financial Institutions (DFIs).,,2023-11 | 2024-05 | 2025-05 | 2025-11 | 2026-11 | unknown,15,
+IEIFS-0675,C4.2,topic,Topic only: post-independence financial system.,,2025-11,1,
+IEIFS-0676,C4.3,define,"Which sources supply long-term funding to Development Financial Institutions in India: direct government capital, market borrowings, and loans or grants from multilateral agencies such as World Bank, ADB, and IFC?",,2025-05,1,All three sources
+IEIFS-0677,C4.3,topic,Topic only: need for Development Financial Institutions.,,2026-11,1,
+IEIFS-0678,C4.4,define,Which listed organization qualifies as a Development Financial Institution (DFI)?,,2025-05,1,SIDBI
+IEIFS-0679,C4.5,topic,Topic only: Refinance facilities provided by Development Financial Institutions,,2024-05 | unknown,2,
+IEIFS-0680,C4.5,topic,Topic only: refinance role of Development Financial Institutions.,,2024-05,1,
+IEIFS-0681,C4.6,define,"Among ICICI Ltd., NaBFID, and IDBI, which Indian DFIs later converted into banks?",,2024-11,1,ICICI Ltd. and IDBI only
+IEIFS-0682,C4.6,who,Which committee recommended the concept of universal banks in India?,,2023-11,1,Raghuram Rajan Committee
+IEIFS-0683,C4.6,who,Which Indian Development Financial Institution was the first to convert into a universal bank?,,2024-05 | 2024-11 | unknown,4,ICICI
+IEIFS-0684,C4.6,topic,Topic only: universal banking.,,2024-11,1,
+IEIFS-0685,C4.7,time,"In which year was the Industrial Finance Corporation of India (IFCI) established, and what was its main purpose?",,2026-05 | 2026-11,6,1948
+IEIFS-0686,C4.7,who,Which institution was the first Development Financial Institution established in India?,1948,2024-05 | 2024-11 | 2026-05 | unknown,6,IFCI
+IEIFS-0687,C4.7,incorrect-statement,Which listed Development Financial Institution was not established by the Reserve Bank of India?,,2023-11 | 2025-05,2,IFCI
+IEIFS-0688,C4.7,define,"Which of the listed institutions (MDI, ICRA, TFCI, and RGVN) were established by the Industrial Finance Corporation of India (IFCI)?",,2024-11,1,"All four: MDI, ICRA, TFCI, and RGVN"
+IEIFS-0689,C4.7,define,Why was the Industrial Finance Corporation of India (IFCI) converted from a statutory corporation into a company under the Companies Act?,,2023-05,1,To facilitate raising funds directly from capital markets
+IEIFS-0690,C4.8,who,"Among RBI, the World Bank, and the IMF, which body drove the creation of ICICI?",,2024-11,1,World Bank only
+IEIFS-0691,C4.8,topic,Topic only: Industrial Credit and Investment Corporation of India (ICICI) as a DFI.,,2024-11,2,
+IEIFS-0692,C4.9,define,"Which roles describe the purpose and functions of IDBI: coordinating other DFIs as an apex body, refinancing financial institutions for medium- and long-term loans, refinancing scheduled banks, and providing technical and administrative aid for industrial growth?",,2024-11,4,All four functions
+IEIFS-0693,C4.10,define,What are the primary functions of the Small Industries Development Bank of India (SIDBI)?,,2024-11 | 2026-11,3,
+IEIFS-0694,C4.10,topic,Topic only: Small Industries Development Bank of India (SIDBI).,,2025-11 | 2026-11,5,
+IEIFS-0695,C4.11,figure,Up to what monetary limit can EXIM Bank approve project export proposals?,,2023-11,1,Rs 200 crore
+IEIFS-0696,C4.11,define,"Which activities are carried out by EXIM Bank: financing Indian exports and imports of goods and services, financing trade between third countries, financing machinery trade on lease or hire purchase, and refinancing banks and FIs for foreign trade credit?",,2024-11,4,All four activities
+IEIFS-0697,C4.11,topic,Topic only: Export-Import Bank of India (EXIM Bank) and its lending/operational limits.,,2023-11 | 2026-11,2,
+IEIFS-0698,C4.11,topic,Topic only: Export-Import Bank of India (EXIM Bank).,,2024-05 | unknown,4,
+IEIFS-0699,C4.12,define,What is the expanded full form of NABARD?,,2026-05,1,National Bank for Agriculture and Rural Development
+IEIFS-0700,C4.12,topic,Topic only: National Bank for Agriculture and Rural Development (NABARD).,,2026-11,1,
+IEIFS-0701,C4.12,topic,Topic only: rural credit delivery mechanisms.,,2026-11,1,
+IEIFS-0702,C4.13,define,What primary gap did the Sub-Group on Housing Finance identify during the Seventh Five Year Plan?,,2023-05,1,Unavailability of long-term finance for individual households
+IEIFS-0703,C4.13,topic,Topic only: National Housing Bank (NHB).,,2026-11,1,
+IEIFS-0704,C4.14,define,How is NaBFID's board structured and how does the RBI regulate NaBFID?,,2026-11,1,
+IEIFS-0705,C4.14,figure,What is the authorised share capital of NaBFID?,,2024-11 | 2026-05,3,"Rs 1,00,000 crore"
+IEIFS-0706,C4.14,figure,"What is the board composition, total member strength, and director appointment process of NaBFID?",,2024-05 | 2026-11 | unknown,11,
+IEIFS-0707,C4.14,figure,What is the Central Government's shareholding in NaBFID and how does it relate to board composition?,,2026-11,2,
+IEIFS-0708,C4.14,define,"Which entities may hold equity shares in NaBFID among the Central Government, multilateral institutions, and sovereign wealth funds?",,2024-11,1,"All three: Central Government, multilateral institutions, and sovereign wealth funds"
+IEIFS-0709,C4.14,define,Which statements and guidelines accurately apply to NaBFID?,,2023-05 | 2025-05,4,
+IEIFS-0710,C4.14,topic,Topic only: Central Government shareholding and board governance in the National Bank for Financing Infrastructure and Development (NaBFID).,,2026-11,3,
+IEIFS-0711,C4.14,topic,Topic only: National Bank for Financing Infrastructure and Development (NaBFID).,,2023-05 | 2024-05 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,13,
+IEIFS-0712,C4.14,topic,Topic only: NBFC structure and NaBFID.,,2025-05,1,
+IEIFS-0713,C5.1,define,"Evaluate the assertion that MFIs serve low-income groups lacking traditional banking and the reason that small loans, savings, and insurance drive financial inclusion and poverty reduction.",,2023-05,1,Both A and R true; R explains A
+IEIFS-0714,C5.1,define,Which statement best defines microfinance?,,2023-05,1,Offering modest loans and financial services to economically challenged individuals excluded from conventional banking
+IEIFS-0715,C5.1,topic,Topic only: for-profit Microfinance Institutions.,,2024-05,1,
+IEIFS-0716,C5.1,topic,"Topic only: meaning, functions, and regulations of Microfinance Institutions (MFIs).",,2026-11,6,
+IEIFS-0717,C5.1,topic,Topic only: microfinance and Microfinance Institutions (MFIs).,,2023-05 | 2023-11 | 2024-11 | 2025-11 | 2026-11,14,
+IEIFS-0718,C5.1,topic,Topic only: NBFCs and microfinance.,,2026-05,1,
+IEIFS-0719,C5.1,topic,Topic only: types of Microfinance Institutions.,,2024-05 | unknown,3,
+IEIFS-0720,C5.2,who,Who is regarded as the father of microfinance?,,2023-11 | 2024-11,4,Muhammad Yunus
+IEIFS-0721,C5.4,define,"Under RBI guidelines, what Customer Due Diligence (CDD) rule applies when opening a savings account for a Self-Help Group (SHG)?",,2023-05 | 2024-05,2,The SHG as a whole entity must undergo CDD
+IEIFS-0722,C5.4,define,What documents are required to open a bank account for a Self-Help Group (SHG)?,,2024-11,2,
+IEIFS-0723,C5.4,figure,"What is the minimum number of members required to form a Self-Help Group (SHG) in hilly, tribal, or North-Eastern regions?",,2024-11 | 2026-11,4,5 members
+IEIFS-0724,C5.4,topic,Topic only: Self-Help Groups (SHGs) in the North-Eastern Region.,,2026-11,1,
+IEIFS-0725,C5.4,topic,Topic only: Self-Help Groups (SHGs).,,2023-05 | 2024-05 | 2024-11 | 2025-11 | 2026-11 | unknown,9,
+IEIFS-0726,C5.4,topic,Topic only: SHG Panchamrit / Panchasutra principles.,,2024-11,2,
+IEIFS-0727,C5.6,define,"In light of the Malegam Committee recommendations cited, how should a cooperative bank calculate loan loss provisions?",,2023-05,1,Proactively assessing potential credit risks and building provisions
+IEIFS-0728,C5.6,define,"Under the Malegam Committee guidance cited in the exam, what key factor should a loan manager check before approving a small business loan?",,2023-05,1,Customer's credit score from a leading credit bureau
+IEIFS-0729,C5.6,who,"Which RBI committee was appointed to recommend reforms for India's microfinance sector, and what was the Malegam Committee's primary mandate?",,2023-05 | 2024-11 | 2026-05,5,Y. H. Malegam Committee; microfinance institutions and their regulations
+IEIFS-0730,C5.6,topic,Topic only: NBFC-MFIs.,,2023-11 | 2024-05 | 2025-11 | unknown,6,
+IEIFS-0731,C5.7,topic,Topic only: Priority Sector Lending norms for Self Help Groups (SHGs).,,2025-11,1,
+IEIFS-0732,C5.8,figure,What is the revised maximum cap on microfinance loans as a share of total assets for NBFCs other than NBFC-MFIs?,,2023-11,4,25%
+IEIFS-0733,C5.8,figure,What maximum annual household income qualifies a family for a microfinance loan?,,2023-05 | 2023-11 | 2025-11,8,"Rs 1,25,000 rural / Rs 2,00,000 urban CHANGED?"
+IEIFS-0734,C5.8,figure,What minimum proportion of total assets must NBFC-MFIs maintain in microfinance loans?,,2023-11,1,75%
+IEIFS-0735,C5.8,topic,Topic only: microfinance loans.,,2024-05 | unknown,3,
+IEIFS-0736,C6.1,compare,How does borrowing from an NBFC compare with borrowing from a traditional bank for a small business?,,2023-05,1,More flexible lending criteria but narrower range of financial products and services
+IEIFS-0737,C6.1,define,What is the most prominent financial activity carried out by Non-Banking Financial Companies (NBFCs)?,,2023-05,1,Granting loans and advances
+IEIFS-0738,C6.1,define,"Which statements accurately describe shadow banking linked to NBFCs: credit intermediation outside regular banking channels, non-bank funding tools like securitization, securities lending, and repos, and participants such as money market funds, credit investment funds, and hedge funds?",,2024-11,1,All three statements correct
+IEIFS-0739,C6.1,define,"Which statements reflect the definition of NBFCs introduced by the 1997 amendment to the RBI Act, 1934: financial institutions structured as companies, entities accepting deposits or lending under schemes, and other non-banking institutions notified by RBI with Central Government approval?",1997 amendment,2024-11,1,All three statements correct
+IEIFS-0740,C6.1,topic,Topic only: Non-Banking Financial Companies (NBFCs).,,2023-05 | 2023-11 | 2024-05 | 2025-05 | 2026-11 | unknown,10,
+IEIFS-0741,C6.1,topic,Topic only: shadow banking system.,,2025-11,1,
+IEIFS-0742,C6.2,topic,Topic only: A.C. Shah Committee on NBFCs.,,2024-11,2,
+IEIFS-0743,C6.4,who,Which authority regulates Housing Finance Companies (HFCs) in India?,,2023-11,5,RBI
+IEIFS-0744,C6.4,topic,Topic only: chit funds and their regulation.,,2023-11 | 2024-11,5,
+IEIFS-0745,C6.5,compare,Compare deposit-taking and non-deposit-taking NBFC structures.,,2025-05,1,
+IEIFS-0746,C6.5,figure,What asset-size threshold classifies a non-deposit-taking NBFC as Systemically Important (NBFC-ND-SI)?,,2025-11,1,
+IEIFS-0747,C6.5,incorrect-statement,Which listed statement about Indian financial institutions and NBFCs is incorrect?,,2023-11,1,IFC (International Finance Corporation) is an RBI subsidiary
+IEIFS-0748,C6.5,topic,Topic only: deposit-taking NBFCs (NBFC-D).,,2024-11,2,
+IEIFS-0749,C6.6,time,What is the maximum tenure for which an NBFC may accept or renew public deposits?,,2025-11,1,
+IEIFS-0750,C6.6,who,Which authority issues a Certificate of Registration (CoR) to an NBFC?,,2026-05,1,Reserve Bank of India
+IEIFS-0751,C6.6,define,"Which deposit rules apply to deposit-taking NBFCs: public deposits accepted or renewed for 12 to 60 months, demand-repayable deposits permitted, and interest paid or compounded no more frequently than monthly?",12 to 60 months,2025-05,1,Statements 1 and 3 only
+IEIFS-0752,C6.6,define,"Which RBI rules govern NBFCs: obtaining a Certificate of Registration, maintaining liquid assets, and adhering to prescribed policies?",,2024-11,1,All three rules apply
+IEIFS-0753,C6.6,define,"Which statements hold true for deposit-taking NBFCs (NBFC-D): public deposits permitted for 12 to 60 months with no demand deposits, prohibited from offering gifts or extra incentives to depositors, and deposits covered by deposit insurance?",12 to 60 months,2024-11,1,Statements 1 and 2 only
+IEIFS-0754,C6.6,define,"Which statutory provisions were introduced by the 1997 amendment to Chapter III-B of the RBI Act, 1934 granting RBI comprehensive oversight over NBFCs: mandatory CoR and minimum NOF, liquid asset maintenance in approved unencumbered securities for deposit-taking NBFCs, and a compulsory reserve fund receiving at least 20% of annual profits?",1997 amendment; Chapter III-B; 20% annual profit to reserve fund,2023-11 | 2025-05,2,All three provisions apply
+IEIFS-0755,C6.6,topic,Topic only: RBI regulatory norms and oversight of NBFCs.,,2023-11 | 2024-11 | 2025-11 | 2026-11,6,
+IEIFS-0756,C6.7,incorrect-statement,Which listed option is not an NBFC type operating in India?,,2023-11,1,Wholesale Deposit-taking NBFC (NBFC-WD)
+IEIFS-0757,C6.7,define,Which NBFC category supports developmental and infrastructure works as a hosting agency?,,2023-11,1,Infrastructure Finance Company (IFC)
+IEIFS-0758,C6.7,topic,Topic only: NBFC-Factor.,,2023-11,1,
+IEIFS-0759,C6.7,topic,Topic only: NBFC-Factor.,,2023-11,1,
+IEIFS-0760,C6.7,topic,Topic only: types of NBFCs.,,2025-11,1,
+IEIFS-0761,C6.8,figure,"Under RBI guidelines, what is the minimum Net Owned Fund (NOF) required for an NBFC-MFI?",,2023-05,1,Rs 5 crore CHANGED?
+IEIFS-0762,C6.8,figure,"Under revised RBI norms, what minimum Net Owned Fund (NOF) must an NBFC hold to register with the RBI?",,2026-05,1,Rs 10 crore
+IEIFS-0763,C6.9,define,For which activities or criteria are banks barred from extending finance to NBFCs?,,2024-05 | unknown,3,
+IEIFS-0764,C6.9,case,What prudent action is recommended for a renewable-energy NBFC facing downturn pressure and rising defaults?,,2023-05,1,Collaborate with local banks to co-lend for larger projects
+IEIFS-0765,C6.9,topic,Topic only: bank finance to NBFCs.,,2025-11,1,
+IEIFS-0766,C6.11,incorrect-statement,Which NBFCs are excluded from coverage under the RBI Integrated Ombudsman Scheme?,,2025-11,1,
+IEIFS-0767,C7.1,define,What role did LIC play in the Indian financial market during the 2008 Global Financial Crisis?,,2023-11,1,Played a stabilizing role in the Indian equity market
+IEIFS-0768,C7.1,who,Which company established in Calcutta in 1850 marked the beginning of general insurance in India?,1850,2023-05,1,Triton General Insurance Pvt. Ltd.
+IEIFS-0769,C7.1,define,"Which recommendations were made by the R.N. Malhotra Committee on insurance reforms (such as government stake reduction to 50%, permitting Postal Life Insurance in rural areas, and capping GIC/subsidiary equity holding in a single company at 5%)?",50% govt stake (question tested 80% as false); 5% GIC single-company cap,2025-05,1,"Postal Life Insurance in rural areas and 5% GIC single-company cap are correct (govt stake cap was 50%, not 80%)"
+IEIFS-0770,C7.1,incorrect-statement,"Which statements regarding the R.N. Malhotra Committee (1993) — its establishment year, 50% government stake recommendation, minimum private insurer capital requirement, and GIC equity-holding cap — are false?",1993; 50% govt stake; ₹200 crore capital (tested as false; actual ₹100 crore); 10% GIC cap (tested as false; actual 5%),2023-11,1,Minimum capital ₹200 crore and 10% GIC cap are false (actual recommendations: ₹100 crore and 5%)
+IEIFS-0771,C7.1,topic,Topic only: LIC establishment year and initial capital,,2024-05 | unknown,3,
+IEIFS-0772,C7.1,topic,Topic only: Life Insurance Corporation of India (LIC) — key concepts and facts,,2026-11,3,
+IEIFS-0773,C7.1,topic,Topic only: Life Insurance Corporation of India (LIC).,,2026-11,1,
+IEIFS-0774,C7.1,topic,Topic only: Malhotra Committee recommendations on insurance sector reforms.,2 marks,2023-11,1,
+IEIFS-0775,C7.1,topic,Topic only: R.N. Malhotra Committee on insurance reforms,,2024-11,2,Malhotra Committee
+IEIFS-0776,C7.2,figure,What is the maximum FDI limit permitted in India's insurance sector (raised from 74% to 100% in Union Budget 2025)?,Budget 2025,2023-11 | 2026-05,2,"74% (2023-11); 100% (2026-05, Budget 2025) CHANGED?"
+IEIFS-0777,C7.2,topic,Topic only: FDI limit in insurance intermediaries,,2023-11,2,
+IEIFS-0778,C7.2,topic,Topic only: foreign direct investment (FDI) in insurance and venture capital.,,2025-11,1,
+IEIFS-0779,C7.2,topic,Topic only: Foreign Direct Investment (FDI) limit in the insurance sector,,2024-05 | unknown,3,
+IEIFS-0780,C7.3,time,By which target year does IRDAI aim to achieve its 'Insurance for All' vision across India?,,2025-05,1,2047
+IEIFS-0781,C7.3,incorrect-statement,Which policy measure is least likely to be an objective of IRDAI's 'Insurance for All by 2047' vision?,2047,2023-11,1,Deregulating to allow 100% FDI without conditions
+IEIFS-0782,C7.3,topic,Topic only: IRDAI Vision 2024,2024,2023-11,2,
+IEIFS-0783,C7.4,sum,Calculate Insurance Density from given total insurance premium and total population (ignoring GDP and GVA).,GDP ₹500 trillion; GVA ₹400 trillion; Population 100 million; Total Insurance Premium ₹2 trillion,2023-11,1,"₹20,000"
+IEIFS-0784,C7.4,sum,Topic only: calculating insurance penetration (numerical).,,2023-11,2,
+IEIFS-0785,C7.4,define,What formula defines Insurance Penetration?,,2023-11,2,Insurance premium as a percentage of GDP
+IEIFS-0786,C7.4,topic,Topic only: Insurance density calculation numerical,,2023-11,1,
+IEIFS-0787,C7.4,topic,Topic only: Insurance penetration numerical calculation,,2023-11,2,
+IEIFS-0788,C7.6,topic,Topic only: insurance regulatory guidelines and IRDAI concepts.,,2025-11 | 2026-11,2,
+IEIFS-0789,C7.7,define,Are insurance brokers permitted under IRDAI rules to offer a premium discount or rebate to policyholders?,,2026-05,1,"No, a broker cannot offer any discount/rebate"
+IEIFS-0790,C7.7,figure,How many insurance companies may an insurance broker represent under IRDAI regulations?,,2026-05,1,Multiple insurance companies
+IEIFS-0791,C7.7,define,"Under IRDAI regulations, how many insurance companies can an insurance broker represent?",,unknown,1,
+IEIFS-0792,C7.7,define,"Under IRDAI rules, is an insurance broker permitted to offer a discount on the insurance premium to a client?",,unknown,1,
+IEIFS-0793,C7.7,topic,Topic only: insurance intermediaries.,,2025-11,1,
+IEIFS-0794,C7.8,define,How is India's reinsurance market structured with respect to the national reinsurer and foreign reinsurance branches?,,2023-05,1,One dominant national reinsurer (GIC Re) and foreign reinsurers (site cited 10 foreign reinsurers)
+IEIFS-0795,C7.8,define,What is the primary purpose for which insurance companies purchase reinsurance?,,2025-05,1,To transfer underwriting risk
+IEIFS-0796,C7.8,topic,Topic only: Reinsurance,,2024-05 | unknown,3,
+IEIFS-0797,C7.8,topic,Topic only: reinsurance companies.,,2025-05,2,
+IEIFS-0798,C7.9,define,Which statements accurately describe India's Insurance Repository system (including its launch by IRDAI on 16 September 2013 and its role in holding e-Insurance accounts for policies)?,16 Sep 2013,2024-11,1,Launched by IRDA on 16 Sep 2013 and holds e-insurance accounts for policies
+IEIFS-0799,C7.9,topic,Topic only: e-Insurance Account (Insurance Repository),,2024-05 | unknown,4,
+IEIFS-0800,C8.2,define,"Under which RBI policy were Rs 2,000 denomination banknotes withdrawn from circulation?","Rs 2,000 banknotes",2023-11,1,Clean Note Policy
+IEIFS-0801,C8.2,define,What does the Reserve Bank of India's function as 'lender of last resort' mean?,,2023-05,1,Providing short-term financial assistance to commercial banks facing liquidity crises
+IEIFS-0802,C8.2,define,What is the name of the Reserve Bank of India's Core Banking Solution (CBS)?,,2023-11 | 2025-11,5,e-Kuber
+IEIFS-0803,C8.2,incorrect-statement,"Which activity is NOT a function of the Reserve Bank of India (among issuing currency, supervising NBFCs, setting fiscal policy, and managing foreign exchange)?",,unknown,1,
+IEIFS-0804,C8.2,who,Which committee recommended the establishment of the Reserve Bank of India (RBI)?,,2024-05,1,
+IEIFS-0805,C8.2,incorrect-statement,"Which financial institution (such as Mutual Funds) falls outside the Reserve Bank of India's regulatory ambit compared with SCBs, NBFCs, and Primary Dealers?",,2026-05,1,Mutual Funds (regulated by SEBI)
+IEIFS-0806,C8.2,topic,Topic only: Functions of RBI (including distinguishing non-RBI functions such as Foreign Trade Policy),,2023-11,1,
+IEIFS-0807,C8.2,topic,Topic only: RBI Governor,,2025-11,1,
+IEIFS-0808,C8.2,topic,Topic only: RBI Integrated Ombudsman Scheme guidelines and ₹20 lakh compensation limit,₹20 lakh,2026-05 | 2026-11,2,
+IEIFS-0809,C8.2,topic,Topic only: Reserve Bank of India (RBI) — general regulatory questions,4-5 questions,2023-05,2,
+IEIFS-0810,C8.2,topic,Topic only: subsidiaries of the Reserve Bank of India.,,2025-05,1,
+IEIFS-0811,C8.3,define,What is the primary statutory objective of the Securities and Exchange Board of India (SEBI)?,,2023-05,1,To safeguard the rights and interests of securities investors
+IEIFS-0812,C8.3,topic,Topic only: Securities and Exchange Board of India (SEBI),,2024-11 | 2025-05,3,
+IEIFS-0813,C8.4,figure,"Under Section 4 of the IRDA Act, 1999, how many full-time members (and/or Chairperson) and part-time members constitute the IRDAI Board?","Section 4, IRDA Act 1999",2024-11,1,"Five full-time, four part-time (plus Chairperson = 10 total)"
+IEIFS-0814,C8.4,who,Which committee recommended the establishment of the Insurance Regulatory and Development Authority of India (IRDAI)?,,2024-11 | 2026-05,2,Malhotra Committee
+IEIFS-0815,C8.4,topic,Topic only: IRDAI Board composition and members,,2024-05 | 2024-11 | 2025-11 | unknown,7,
+IEIFS-0816,C8.5,define,What is the regulatory role and mandate of PFRDA?,,2026-11,2,
+IEIFS-0817,C8.5,who,Which Government department administers pension-related matters in India?,,2026-11,1,
+IEIFS-0818,C8.5,topic,Topic only: Pension Fund Regulatory and Development Authority (PFRDA),,2025-05 | 2026-11,6,
+IEIFS-0819,C9.1,figure,"Under NARCL's stressed-asset acquisition structure, what split is paid in upfront cash versus Security Receipts (SRs), and what is the Government guarantee amount?","15% cash; 85% Security Receipts; ₹30,600 crore govt guarantee",2024-11 | 2026-11,2,"15% cash and 85% Security Receipts (backed by ₹30,600 crore government guarantee)"
+IEIFS-0820,C9.1,who,What entity holds the majority equity stake (51%) in NARCL?,51%,2023-05 | 2026-05,2,Public Sector Banks (51%)
+IEIFS-0821,C9.1,define,What is the main objective of establishing India's Bad Bank (NARCL)?,,2023-05,2,Resolving non-performing assets (NPAs) in the Indian banking sector
+IEIFS-0822,C9.1,who,Which committee recommended the establishment of Asset Reconstruction Companies (ARCs) in India?,,unknown,1,
+IEIFS-0823,C9.1,topic,Topic only: Bad Banks and National Asset Reconstruction Company Limited (NARCL),,2023-05 | 2024-05 | 2026-05 | 2026-11 | unknown,7,
+IEIFS-0824,C9.1,topic,Topic only: bond structure and process of transferring bad loans to a Bad Bank,,2026-11,1,
+IEIFS-0825,C9.1,topic,Topic only: India Debt Resolution Company Limited (IDRCL) and its shareholding structure,,2024-05 | unknown,4,
+IEIFS-0826,C9.1,topic,Topic only: NARCL bond/resolution structure and process of transferring bad loans,,2026-05 | 2026-11,4,
+IEIFS-0827,C9.2,who,In which city is India's first International Financial Services Centre (GIFT City IFSC) located?,,2023-11,1,Gandhinagar
+IEIFS-0828,C9.2,define,What does the abbreviation 'IDF' stand for in infrastructure financing (such as Trust-based IDF)?,,2023-11,1,Infrastructure Debt Fund
+IEIFS-0829,C9.2,define,What is the primary purpose of Infrastructure Debt Funds (IDFs)?,,2023-11,1,Funding large-scale infrastructure projects
+IEIFS-0830,C9.5,define,What is the core focus of EASE 4.0 for public sector banks?,EASE 4.0,2023-11,1,Digital and contactless banking in the post-pandemic era
+IEIFS-0831,C9.5,define,What is the full form of EASE in the public sector banking reform agenda (and its core objectives)?,,2026-05 | 2026-11,6,Enhanced Access and Service Excellence
+IEIFS-0832,C9.5,define,Which two banking themes does the EASE Agenda aim to institutionalize across Public Sector Banks?,120+ metrics,2024-11,1,CLEAN and SMART banking
+IEIFS-0833,C9.5,topic,Topic only: EASE 4.0 reforms,EASE 4.0,2023-11,3,
+IEIFS-0834,C9.5,topic,Topic only: EASE 7.0 reforms and objectives linked to Viksit Bharat 2047,EASE 7.0; 2047,2026-11,2,
+IEIFS-0835,C9.5,topic,Topic only: EASE Reforms for Public Sector Banks (general overview and EASE 1.0 to 5.0),EASE 1.0 to 5.0,2024-11 | 2025-11 | 2026-05 | 2026-11,6,
+IEIFS-0836,D1.1,incorrect-statement,Which element (such as a physical location) is NOT strictly required for a financial market transaction to occur?,,2025-05,1,Location (physical venue not required)
+IEIFS-0837,D1.1,define,Which market or institution qualifies as a financial market?,,2024-05 | unknown,3,
+IEIFS-0838,D1.1,define,"Which statements accurately characterize financial markets (no physical venue required, involve buying/selling and price discovery, and serve as a platform for exchanging money, commodities, and securities)?",,2025-05,1,All three statements are correct
+IEIFS-0839,D1.1,topic,Topic only: Financial instruments,,2024-05 | unknown,3,
+IEIFS-0840,D1.1,topic,Topic only: Financial markets (meaning and overview),,2024-11,3,
+IEIFS-0841,D1.2,topic,Topic only: Phases of evolution and development of financial markets,,2025-05,1,
+IEIFS-0842,D1.3,define,"To which financial market segment do Treasury Bills, Commercial Papers, and Certificates of Deposit belong?",,2023-05,1,Money Market Instruments
+IEIFS-0843,D1.3,time,What maturity horizon of funds is traded in the money market?,,2023-05,1,Short-term funds maturing within one year
+IEIFS-0844,D1.3,incorrect-statement,"Which instrument among Commercial Paper, State Development Loan (SDL), Certificate of Deposit, and Treasury Bills is NOT a money market instrument?",,2025-05,1,State Development Loan (SDL)
+IEIFS-0845,D1.3,topic,"Topic only: Money market and its key instruments (Call Money, Notice Money, T-Bills, CDs, Commercial Paper)",,2023-05 | 2025-05 | 2026-11,7,
+IEIFS-0846,D1.4,define,Who are 'market makers' in financial markets?,,2023-05,1,Entities continuously quoting buy/sell prices to maintain market liquidity
+IEIFS-0847,D2.1,time,What is the lending/borrowing duration of Call Money?,1 day,2026-05,1,1 day (overnight)
+IEIFS-0848,D2.1,figure,"What is the prudential borrowing cap for cooperative banks in the call, notice, and term money market?",,2025-05,1,2.0% of aggregate deposits as at the end of the previous financial year
+IEIFS-0849,D2.1,topic,Topic only: Call Money and Notice Money,,2025-11,1,
+IEIFS-0850,D2.1,topic,Topic only: Call Money Market,,2025-05 | 2025-11,3,
+IEIFS-0851,D2.1,topic,"Topic only: Prudential limits in Call, Notice, and Term Money markets (for SCBs and cooperative banks)",,2024-05 | 2025-05 | unknown,4,
+IEIFS-0852,D2.2,time,What is the borrowing/lending duration of Notice Money in the inter-bank money market?,2 to 14 days,2024-05 | 2025-05 | 2026-05 | unknown,10,2 to 14 days (row 2176 option gave 2-7 days — CONFLICT)
+IEIFS-0853,D2.2,time,What is the maximum maturity duration allowed for Notice Money?,,2023-05 | 2025-05,2,14 days
+IEIFS-0854,D2.2,time,What maturity period defines Term Money in the inter-bank money market?,,2023-11 | 2026-05,3,More than 14 days (15 days to 1 year)
+IEIFS-0855,D2.2,topic,Topic only: Notice Money and its features,,2023-05 | 2023-11 | 2024-05 | 2026-11,6,
+IEIFS-0856,D2.2,topic,Topic only: Prudential/percentage limit in Term Money,,2025-05,1,
+IEIFS-0857,D2.3,time,"Under the T+1 settlement cycle, on what date will a Treasury Bill purchased on December 22, 2024 settle?",Purchase date: 22 Dec 2024; T+1,2025-05,1,23 December 2024
+IEIFS-0858,D2.3,time,What are the standard maturity tenures for Government of India Treasury Bills?,"91, 182, 364 days",2023-05 | 2023-11 | 2026-05,7,"91 days, 182 days, and 364 days"
+IEIFS-0859,D2.3,define,"Which financial market instrument is used by the Government of India for short-term borrowing and is considered among the safest, most liquid instruments for parking excess bank funds?",,2023-05 | unknown,3,Treasury Bills
+IEIFS-0860,D2.3,incorrect-statement,"Which instrument among infrastructure bonds, corporate bonds, municipal bonds, and Treasury bills is NOT a long-term debt instrument?",,2023-11,1,Treasury bills
+IEIFS-0861,D2.3,incorrect-statement,"Which maturity tenure (such as 270, 271, or 273 days) is NOT an issued tenure for Indian Government Treasury Bills?","91, 182, 364 days vs 270/271/273 days",2023-11 | 2025-05 | 2026-05,3,"270 / 271 / 273 days (only 91, 182, and 364 days are issued)"
+IEIFS-0862,D2.3,define,Which Treasury Bill tenure best matches a bank's shortest-term liquidity horizon?,91-day T-Bill,2023-05,1,91-day Treasury Bill
+IEIFS-0863,D2.3,topic,Topic only: Minimum investment amount for Treasury Bills,,2025-11,1,
+IEIFS-0864,D2.3,topic,Topic only: Treasury Bill numerical calculations (yield/price),,2025-05,1,
+IEIFS-0865,D2.3,topic,Topic only: Treasury Bills (T-Bills),,2024-05 | 2025-05 | 2026-05 | unknown,6,
+IEIFS-0866,D2.4,figure,What is the minimum denomination / subscription amount for a Certificate of Deposit (CD)?,₹5 lakh,2023-11 | 2025-05 | 2026-05,4,₹5 lakh
+IEIFS-0867,D2.4,figure,What is the minimum denomination for issuing a Certificate of Deposit (CD)?,Rs 5 lakh,2025-05,2,Rs 5 lakh
+IEIFS-0868,D2.4,time,What is the permissible maturity duration of a Certificate of Deposit (CD)?,7 days to 1 year,2023-11,1,7 days to 1 year (for banks)
+IEIFS-0869,D2.4,define,Which fixed-rate negotiable money market instrument is issued by banks and eligible financial institutions for a specified tenure to raise short-term funds?,,2023-05,1,Certificate of Deposit (CD)
+IEIFS-0870,D2.4,define,"Which key features correctly describe Certificates of Deposit (issued at a discount and redeemed at face value, 7 days to 1 year tenure, ₹5 lakh minimum denomination, and eligibility of RRBs/SFBs)?",7 days to 1 year; ₹5 lakh,2023-11 | 2025-05,2,"Issued at discount, 7 days to 1 year tenure, ₹5 lakh minimum; RRBs/SFBs CAN issue CDs (2021 RBI Directions)"
+IEIFS-0871,D2.4,incorrect-statement,Which type of institution (such as Cooperative Banks) is NOT permitted to issue Certificates of Deposit (CDs)?,,2025-05,1,Cooperative Banks
+IEIFS-0872,D2.4,topic,Topic only: Certificate of Deposit (CD),,2023-11 | 2024-05 | 2025-11 | unknown,6,
+IEIFS-0873,D2.5,define,"Assess statements comparing money market instruments (short-term debt, trading of Treasury Bills, and whether corporate Commercial Papers have longer maturities than Certificates of Deposit).",,2023-05,1,Money market handles short-term debt and T-Bills; CPs do NOT have longer maturities than CDs (both up to 1 year)
+IEIFS-0874,D2.5,define,"What is the minimum credit rating required for issuing Commercial Paper (CP), and when are ratings from two CRAs required?","₹1,000 crore annual issuance",2023-11 | 2025-05,3,"Minimum rating A3 (statement citing A2 was false); two CRA ratings required for annual issuance >=₹1,000 crore"
+IEIFS-0875,D2.5,figure,What is the minimum denomination and multiple for issuing Commercial Paper (CP) in India?,₹5 lakh,2023-11 | 2025-05,3,₹5 lakh
+IEIFS-0876,D2.5,figure,What is the minimum net worth required for a company to be eligible to issue Commercial Paper (CP) under RBI guidelines?,,2023-11,3,₹100 crore (note: RBI 2024 CP Directions base eligibility on credit rating & standard asset status — CHANGED?)
+IEIFS-0877,D2.5,time,What is the minimum permissible maturity tenure for Commercial Paper (CP)?,,2026-05,1,7 days
+IEIFS-0878,D2.5,define,"Which private non-bank, unsecured money market instrument is issued by corporates to raise short-term funds quickly?",,2023-05 | 2026-11,4,Commercial Paper (CP)
+IEIFS-0879,D2.5,topic,Topic only: Commercial Paper (CP),,2025-05 | 2025-11,2,
+IEIFS-0880,D2.6,define,"Assess statements on Repo transactions (short-term sale of securities with agreement to repurchase at a higher price, distinct from an outright permanent sale, and money market mutual funds' holdings).",,2023-05 | 2025-05,2,Repo is a short-term contract with agreement to repurchase (not an outright permanent sale); money market mutual funds buy short-term instruments
+IEIFS-0881,D2.7,define,"What duties are performed by a Tri-Party Agent in a Tri-Party Repo (collateral selection, payment and settlement, and custody/management)?",,2025-05 | 2026-05,2,"Collateral selection, payment and settlement, and custody/management"
+IEIFS-0882,D2.7,define,What is a Tri-Party Repo?,,2023-05,1,A repurchase agreement facilitated by a third-party agent/custodian
+IEIFS-0883,D2.7,topic,Topic only: Tri-Party Repo,,2025-05 | 2025-11,3,
+IEIFS-0884,D2.7,topic,Topic only: Tri-Party Repo,,2024-05 | unknown,4,
+IEIFS-0885,D2.7,topic,Topic only: Tri-Party Repo eligibility criteria,,2023-11,2,
+IEIFS-0886,D2.8,time,What is the permissible tenure of bills rediscounted under the Bill Rediscounting Scheme (BRDS)?,,2025-11,1,
+IEIFS-0887,D2.8,define,"Which statements accurately describe the Bill Rediscounting Scheme (rediscounting trade bills already discounted by a bank, issuing a Derivative Usance Promissory Note with certificate, and minimum/maximum tenor)?",15 to 60 days tested as false (actual 15 to 90 days),2023-11,1,Rediscounting eligible trade bills and issuing DUPN are correct; tenor 15-60 days is incorrect (actual 15-90 days)
+IEIFS-0888,D2.8,topic,Topic only: Bill Rediscounting Scheme (BRDS),,2023-11 | 2025-11,4,
+IEIFS-0889,D2.9,define,"What is the primary purpose of RBI's Long-Term Repo Operations (LTRO), and how do they work as a liquidity tool?",,2023-05,2,Monetary liquidity tool providing fixed-term funds against securities to enhance long-term credit accessibility and lower funding costs
+IEIFS-0890,D2.9,time,What were the maturities of term repos offered by RBI under Targeted Long-Term Repo Operations (TLTRO)?,,2024-11,1,1-year and 3-year
+IEIFS-0891,D2.9,topic,Topic only: Long-Term Repo Operations (LTRO),,2023-05 | 2024-05 | unknown,6,
+IEIFS-0892,D3.1,time,How frequently are coupon interest payments made on State Development Loans (SDLs)?,,2025-05,1,Half-yearly
+IEIFS-0893,D3.1,define,How is a 3-year Government of India security issued in 2030 with a 7.25% coupon conventionally named?,Issue year 2030; maturity 3 years (2033); coupon 7.25%,2024-11,1,7.25% GOI 2033
+IEIFS-0894,D3.1,time,"When a Government Security coupon payment date falls on a holiday, on which day is the coupon paid?",,2023-11,2,
+IEIFS-0895,D3.1,who,Which institution operates the Negotiated Dealing System – Order Matching (NDS-OM) platform?,,2023-11,1,Reserve Bank of India
+IEIFS-0896,D3.1,topic,Topic only: Dated Government Securities.,,2025-05,2,
+IEIFS-0897,D3.1,topic,Topic only: debt market securities,,2024-05 | 2026-11 | unknown,4,
+IEIFS-0898,D3.1,topic,Topic only: Government Securities (G-Secs),,2025-11 | 2026-11,2,
+IEIFS-0899,D3.1,topic,Topic only: Government Securities (G-Secs) and coupon rates,,2026-11,4,
+IEIFS-0900,D3.1,topic,Topic only: Government Securities (G-Secs).,,2025-11,1,
+IEIFS-0901,D3.1,topic,Topic only: NDS-OM (Negotiated Dealing System – Order Matching) platform,,2024-05 | unknown,3,
+IEIFS-0902,D3.1,topic,Topic only: nomenclature of dated Government Securities,,2024-11,2,
+IEIFS-0903,D3.2,compare,"Between two otherwise identical bonds, does the bond with the longer maturity show greater price sensitivity to yield changes?",,2025-05,1,Bond with longer maturity (Bond 1)
+IEIFS-0904,D3.2,define,What relationship is explained by the four bond theorems in fixed-income securities?,,2026-05,1,"Relationship between bond price, yield, coupon, and maturity"
+IEIFS-0905,D3.2,define,Which numbered bond theorem states that a longer maturity leads to greater bond price sensitivity?,,2023-05,1,Theorem 3
+IEIFS-0906,D3.2,topic,Topic only: bond theorems,,2024-05 | 2024-11 | 2025-05 | 2026-05 | unknown,11,
+IEIFS-0907,D3.2,topic,Topic only: bond valuation methods and calculations,,2026-11,5,
+IEIFS-0908,D3.2,topic,Topic only: bonds,,2024-11,2,
+IEIFS-0909,D3.3,define,What is the name of the Reserve Bank of India's core banking and centralised database portal used for government security auctions and financial transactions?,,2023-11,1,e-Kuber
+IEIFS-0910,D3.4,figure,"On average during a reporting fortnight, up to what percentage of prior end-March Net Owned Funds (NOF) may Primary Dealers borrow in the call/notice money market?",,2023-11,1,225%
+IEIFS-0911,D3.4,case,Topic only: case study on whether Primary Dealers can invest in the corporate bond market,,2025-11,1,
+IEIFS-0912,D3.4,incorrect-statement,Which banking activity is NOT permitted for RBI-registered Primary Dealers in India?,,2026-05,1,Accepting retail deposits from the public
+IEIFS-0913,D3.4,topic,Topic only: Primary Dealer borrowing limits in call and notice money,,2023-11 | 2025-11,3,
+IEIFS-0914,D3.4,topic,Topic only: Primary Dealers (PDs),,2025-05,2,
+IEIFS-0915,D3.4,topic,Topic only: Primary Dealers and their functions,,2023-11 | 2024-05 | 2024-11 | unknown,7,
+IEIFS-0916,D3.5,time,In which year (or on what date) was the Fixed Income Money Market and Derivatives Association of India (FIMMDA) established?,,2023-11,4,"1997 | May 4, 1998 CONFLICT"
+IEIFS-0917,D3.5,time,When was the Fixed Income Money Market and Derivatives Association of India (FIMMDA) established?,"May 4, 1998",2023-11,1,"May 4, 1998"
+IEIFS-0918,D3.6,who,"Which investor categories (resident retail individuals, non-resident retail investors, corporate entities) are eligible to invest in Government Securities through the RBI Retail Direct Scheme?",,2025-05,1,"Resident retail individuals, non-resident retail investors, and corporate entities"
+IEIFS-0919,D3.6,define,"Which prerequisites (Indian mobile number, rupee savings bank account in India, PAN) are mandatory for an individual to register under the RBI Retail Direct Scheme?",,2024-11,1,Rupee savings bank account in India and PAN only
+IEIFS-0920,D3.6,topic,Topic only: e-Gilt (Retail Direct Gilt) account,,2023-11,2,
+IEIFS-0921,D3.6,topic,Topic only: RBI Retail Direct Scheme (RDS),,2025-05 | 2025-11,2,
+IEIFS-0922,D3.6,topic,Topic only: RBI Retail Direct Scheme (RDS),,2025-05,1,
+IEIFS-0923,D3.7,define,Is there a positive correlation between corporate bond yields/returns and government bond yields/returns in India?,,2023-05,1,Yes
+IEIFS-0924,D3.7,topic,"Topic only: Green Bonds (meaning, purpose, and features)",,2023-11 | 2024-05 | 2024-11 | 2026-05 | 2026-11 | unknown,10,
+IEIFS-0925,D3.8,topic,Topic only: Inter-Corporate Deposits (ICDs),,2025-11,1,
+IEIFS-0926,D4.1,define,"Which statements accurately describe the structure and scope of capital markets (primary and secondary segments, debt vs equity, private placements and stock exchanges)?",,2025-05,1,Composed of primary and secondary segments; covers private placements and organised stock exchanges (not restricted solely to debt)
+IEIFS-0927,D4.1,topic,Topic only: capital market and its characteristics,,2023-05 | 2024-05 | unknown,5,
+IEIFS-0928,D4.2,order,Arrange major Indian stock exchanges in chronological order of their establishment.,1875: BSE Ltd; 1908: Calcutta SE; 1990: OTCEI; 1992: NSE; 2012: Metro SE; 2016: NSE IFSC Ltd; 2017: India INX,2026-05,1,
+IEIFS-0929,D4.2,order,"Arrange the establishment of major Indian stock exchanges (BSE, OTCEI, NSE, Metropolitan Stock Exchange of India) in chronological order from oldest to newest.",,2025-05 | 2026-05 | unknown,3,BSE -> OTCEI -> NSE -> MSE
+IEIFS-0930,D4.2,define,How does a stock exchange operate in the secondary segment of the capital market?,,2024-05 | unknown,3,
+IEIFS-0931,D4.2,figure,Topic only: Minimum paid-up capital requirement for membership or investment in NSE,,2025-11,1,
+IEIFS-0932,D4.2,who,Which category of issuers was the Over-the-Counter Exchange of India (OTCEI) primarily established to serve?,,2026-05 | unknown,2,Small and medium-sized companies
+IEIFS-0933,D4.2,who,Which institutions promoted the National Securities Depository Limited (NSDL)?,,2023-11,1,"IDBI, BSE, and NSE"
+IEIFS-0934,D4.2,topic,Topic only: auction market in stock exchanges,,2024-05 | unknown,3,
+IEIFS-0935,D4.2,topic,Topic only: Capital market and secondary market operations,,2025-11 | 2026-11,2,
+IEIFS-0936,D4.2,topic,"Topic only: chronological establishment years of Indian stock exchanges (BSE, CSE, OTCEI, NSE, MSE, NSE IFSC, India INX)",BSE 1875; CSE 1908; OTCEI 1990; NSE 1992; MSE 2012; NSE IFSC 2016; India INX 2017,2025-05 | 2026-05 | 2026-11,8,"BSE 1875, CSE 1908, OTCEI 1990, NSE 1992, MSE 2012, NSE IFSC 2016, India INX 2017"
+IEIFS-0937,D4.2,topic,Topic only: GIFT City and India INX stock exchange,,2024-05 | unknown,4,
+IEIFS-0938,D4.2,topic,Topic only: London Stock Exchange,,2026-11,2,
+IEIFS-0939,D4.2,topic,Topic only: National Securities Depository Limited (NSDL),,2024-05 | unknown,3,
+IEIFS-0940,D4.3,define,"Evaluate three statements on equity shares (fractional ownership and risk), rights issues (proportionate offer to existing shareholders), and cumulative preference shares (accumulation of unpaid dividends).",,2023-11,1,All three statements are true
+IEIFS-0941,D4.3,topic,"Topic only: debentures, equity shares, and preference shares",,2023-11,3,
+IEIFS-0942,D4.3,topic,Topic only: financial markets and instruments,,2026-05,1,
+IEIFS-0943,D4.4,define,"Under SEBI rules, in what situation is bilateral netting permitted in securities trading?",,2023-11,1,Allowed only between two institutional trades
+IEIFS-0944,D4.5,define,What does Securities Transaction Tax (STT) refer to in Indian capital markets?,,2023-05,1,Tax imposed on trading activities on stock exchanges
+IEIFS-0945,D4.5,define,What is meant by 'Spot Price' in financial markets?,,2023-11,1,Current market price for immediate delivery and settlement
+IEIFS-0946,D4.5,define,What is the name of the over-allotment mechanism that permits extra shares to be allotted beyond the public offer size to stabilise post-listing prices?,,2025-05,1,Green Shoe Option
+IEIFS-0947,D4.5,topic,Topic only: Arbitrage,,2026-11,3,
+IEIFS-0948,D4.5,topic,Topic only: compound annual growth rate (CAGR) of share value.,,2025-11,1,
+IEIFS-0949,D4.5,topic,Topic only: Green Shoe Option (meaning and purpose),,2026-05 | 2026-11,9,
+IEIFS-0950,D4.5,topic,Topic only: green shoe option in capital market issues.,,2025-05,1,
+IEIFS-0951,D4.6,define,How are bonus shares issued to a company's existing shareholders?,,2026-05,1,Free of cost by capitalising reserves
+IEIFS-0952,D4.6,who,To whom does a company offer rights shares in a rights issue?,,2026-05,1,Existing shareholders in proportion to their current holdings
+IEIFS-0953,D4.6,define,What characterises an Initial Public Offering (IPO)?,,2023-11,1,A company's first sale of stock to the public
+IEIFS-0954,D4.6,define,"What detail does a Red Herring Prospectus (RHP) omit, and whose response does it help gauge before finalising the issue price?",,2023-11,1,Price; Investor
+IEIFS-0955,D4.6,define,What is meant by preferential allotment of shares?,,2026-05,1,Issue of shares or convertible securities to a select group of persons at a preferential price
+IEIFS-0956,D4.6,figure,What is the maximum IPO application amount for a Retail Individual Investor (RII) in India?,,2023-11,1,₹2 lakh
+IEIFS-0957,D4.6,define,"Which disclosures (business description, financials, risk factors, use of proceeds, industry overview) are included in a Red Herring Prospectus (RHP)?",,2025-05,1,All five items
+IEIFS-0958,D4.6,define,Which statement accurately describes a Red Herring Prospectus (RHP) regarding its price band and timing?,,2025-05,1,Contains price band
+IEIFS-0959,D4.6,define,"Which statements accurately describe a Red Herring Prospectus (RHP) in a book-built public issue (omission of final price/issue size, price band notification for FPOs, and price discovery through bidding)?",,2023-11,1,All three statements are correct
+IEIFS-0960,D4.6,topic,Topic only: minimum IPO application amount,,2026-11,2,
+IEIFS-0961,D4.6,topic,Topic only: Red Herring Prospectus (RHP),,2023-11 | 2024-05 | 2025-05 | unknown,12,
+IEIFS-0962,D4.6,topic,Topic only: retail investor limit in capital market / IPO issues,,2023-11,2,
+IEIFS-0963,D4.6,topic,Topic only: rights issue and bonus shares,,2026-05,1,
+IEIFS-0964,D4.6,topic,Topic only: voluntary book-built issue contribution / allocation,,2023-11,2,
+IEIFS-0965,D4.7,incorrect-statement,"In a 100% net public offer through voluntary book building, which allocation rule for RIIs (min 35%), NIIs (min 15%), and QIBs (max 50%) is incorrect?",RII min 35%; NII min 15%; QIB max 50%,2024-11,1,None of the above (all three are correct)
+IEIFS-0966,D4.9,define,"Under the ASBA facility for public issues, what happens to the applicant's subscription money until allotment?",,2026-05,1,Remains blocked in the investor's bank account until allotment
+IEIFS-0967,D4.9,who,Which category of investors is eligible to participate in a Qualified Institutional Placement (QIP)?,,2025-05,1,Qualified Institutional Buyers (QIBs)
+IEIFS-0968,D4.9,define,Why did SEBI introduce Qualified Institutional Placements (QIPs) in India in 2006?,Year 2006,2025-05,1,To enable listed companies to raise funds from domestic markets quickly
+IEIFS-0969,D4.9,topic,Topic only: Applications Supported by Blocked Amount (ASBA),,2025-05,2,
+IEIFS-0970,D5.1,define,"By daily turnover, which is the largest financial market in the world?",,2026-05,1,Foreign Exchange Market
+IEIFS-0971,D5.1,sum,Topic only: basic numericals on forex and derivatives,,2025-05,1,
+IEIFS-0972,D5.1,topic,Topic only: Foreign Exchange (Forex) market,,2025-05 | 2026-11,4,
+IEIFS-0973,D5.2,topic,Topic only: Liberalised Exchange Rate Management System (LERMS),,2024-05 | unknown,4,
+IEIFS-0974,D5.3,sum,Calculate the inverse USD/INR quote when 1 USD = 75.00 INR (INR/USD quote is 75.00).,INR/USD = 75.00,2023-11,1,0.0133 USD/INR
+IEIFS-0975,D5.3,define,"Which attributes (liquidity, promptness, availability) characterise the foreign exchange market?",,2025-05,1,"All three: liquidity, promptness, and availability"
+IEIFS-0976,D5.3,define,Which market structure (over-the-counter vs exchange-traded) makes up the foreign exchange market?,,2023-05,1,Both exchange-traded and over-the-counter
+IEIFS-0977,D5.3,define,Which quotation convention (direct or indirect) is used for the USD/INR exchange rate in India?,,2026-05,1,Direct quote
+IEIFS-0978,D5.3,topic,Topic only: foreign exchange rate,,2023-11,2,
+IEIFS-0979,D5.3,topic,Topic only: Spot Date in foreign exchange transactions,,2023-11,2,
+IEIFS-0980,D5.5,who,"SONIA, an Alternative Reference Rate replacing LIBOR, belongs to which country?",,2025-05,1,UK
+IEIFS-0981,D5.5,who,Which country uses SONIA (Sterling Overnight Index Average) as its Alternative Reference Rate?,,2025-05 | 2026-05 | 2026-11,5,United Kingdom (UK)
+IEIFS-0982,D5.5,define,Which legacy interest rate benchmark were Alternative Reference Rates (ARRs) introduced to replace?,,2026-05,1,LIBOR
+IEIFS-0983,D5.5,who,Which organisation manages money market benchmark rates in India (FBIL)?,,2026-11,3,Financial Benchmarks India Private Limited (FBIL)
+IEIFS-0984,D5.5,define,Which US-based Alternative Reference Rate replaced USD LIBOR?,,2023-11,2,
+IEIFS-0985,D5.5,topic,Topic only: Alternate Reference Rates (ARRs),,2025-05,2,
+IEIFS-0986,D5.5,topic,Topic only: Alternative Reference Rates (ARRs) and their purpose after LIBOR transition,,2025-05 | 2025-11 | 2026-11,6,
+IEIFS-0987,D5.5,topic,Topic only: LIBOR (London Interbank Offered Rate),,2026-05,1,
+IEIFS-0988,D5.5,topic,Topic only: SOFR (Secured Overnight Financing Rate) and SONIA (Sterling Overnight Index Average),,2024-05 | 2026-05 | 2026-11 | unknown,6,SOFR: Secured Overnight Financing Rate; SONIA: Sterling Overnight Index Average
+IEIFS-0989,D5.5,topic,Topic only: SOFR (Secured Overnight Financing Rate) and SONIA (Sterling Overnight Index Average) benchmark rates,,2026-11,3,
+IEIFS-0990,D5.6,define,"Which functions (framing forex operational rules, training bank staff in forex, accrediting forex brokers) are performed by FEDAI?",,2025-05,1,All three functions
+IEIFS-0991,D5.6,topic,Topic only: Foreign Exchange Dealers' Association of India (FEDAI),,2024-05 | unknown,7,
+IEIFS-0992,D5.7,define,"Under FEMA, how is an Indian resident permitted to invest in foreign securities?",,2023-05,1,Up to the prescribed limit under the Liberalised Remittance Scheme (LRS)
+IEIFS-0993,D5.7,define,"What is the full form of FEMA, and which authority administers/regulates foreign exchange under FEMA, 1999?",,2025-05 | 2026-05,2,Foreign Exchange Management Act; Reserve Bank of India (RBI)
+IEIFS-0994,D5.7,who,Which authority primarily regulates bank guarantees connected with Foreign Direct Investment (FDI) in India?,,2023-11,1,Reserve Bank of India (RBI)
+IEIFS-0995,D5.7,who,Which authority regulates and administers foreign exchange and FEMA in India?,,2023-05 | 2023-11,4,
+IEIFS-0996,D5.7,incorrect-statement,Which document is NOT required from a customer making an outward remittance above the threshold under FEMA?,,2023-05,1,Foreign Inward Remittance Certificate (FIRC)
+IEIFS-0997,D5.7,define,Which Indian statute governs and regulates foreign exchange transactions in India?,,2023-05,1,"Foreign Exchange Management Act, 1999"
+IEIFS-0998,D5.7,define,Which payment instrument complies with FEMA when an Indian company imports raw materials from an overseas supplier?,,2023-05,1,Letter of Credit (LC)
+IEIFS-0999,D5.7,topic,"Topic only: Foreign Exchange Management Act (FEMA), 1999 and regulation of foreign exchange",,2024-05 | 2025-05 | unknown,5,
+IEIFS-1000,D5.8,figure,What is the maximum limit per individual transaction on the FX-Retail platform?,,2026-05 | unknown,2,USD 5 million
+IEIFS-1001,D5.8,define,What is the primary objective of the FX-Retail platform in India?,,2023-11,1,Providing an electronic platform for retail participation in the forex market
+IEIFS-1002,D5.8,who,Which organisation operates the FX-Retail platform for retail foreign exchange transactions in India?,,2026-05 | unknown,2,Clearing Corporation of India Ltd (CCIL)
+IEIFS-1003,D5.8,topic,Topic only: FX-Retail platform,,2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-11 | unknown,19,
+IEIFS-1004,D5.9,figure,Against how many foreign currencies does the US Dollar Index (USDX) measure the value of the US dollar?,,2023-11,1,6
+IEIFS-1005,D5.9,define,Which currency has the largest weight (maximum contribution) in the US Dollar Index (USDX) basket?,,2024-05 | unknown,3,
+IEIFS-1006,D5.9,define,Which six currencies make up the basket of the US Dollar Index (USDX)?,6 currencies,2023-11 | 2026-11,3,"Euro, Yen, GBP, CAD, SEK, CHF"
+IEIFS-1007,D5.9,topic,Topic only: currencies in the 6-currency basket of the US Dollar Index (USDX),6 currencies,2023-11,2,
+IEIFS-1008,D5.9,topic,Topic only: US Dollar Index (USDX),,2023-11 | 2024-05 | 2026-11 | unknown,8,
+IEIFS-1009,D5.10,define,What best defines an American Depository Receipt (ADR)?,,2023-05,1,A certificate issued by a US financial institution representing shares in a foreign company
+IEIFS-1010,D6.1,topic,Topic only: interconnectedness of financial markets,,2024-05 | 2025-05 | unknown,5,
+IEIFS-1011,D6.7,define,How does the Asian Clearing Union (ACU) facilitate cross-border trade payments among its member countries?,,2023-05,1,Enables member countries to settle trade payments among themselves using domestic currencies
+IEIFS-1012,D6.7,incorrect-statement,"Which country (among India, Nepal, Bangladesh, Iran, Japan, Afghanistan) is NOT a member of the Asian Clearing Union (ACU)?",,2023-05 | 2023-11 | 2025-05,3,Japan | Afghanistan
+IEIFS-1013,D6.7,topic,Topic only: Asian Clearing Union (ACU) and its member countries,,2023-05 | 2023-11,4,
+IEIFS-1014,D6.8,define,"Which of the following represent costs or downsides of interconnected global financial markets (expanding trade, market volatility, cross-border spread of economic crises)?",,2025-05,1,Market volatility and cross-border spread of economic crises
+IEIFS-1015,D7.1,topic,Topic only: Merchant Banking,,2023-05 | 2024-05 | 2024-11 | 2025-11 | 2026-11 | unknown,21,
+IEIFS-1016,D7.1,topic,Topic only: merchant banks.,,2024-11,1,
+IEIFS-1017,D7.3,who,Which bank received the RBI licence in 1967 that formally introduced merchant banking in India?,Year 1967,2025-05,1,Grindlays Bank Plc
+IEIFS-1018,D7.4,compare,Topic only: differences between Merchant Banking and Commercial Banking,,2025-05 | 2025-11,5,
+IEIFS-1019,D7.4,incorrect-statement,Which category is NOT a recognised type of merchant banker in India?,,2023-11,1,Savings bankers
+IEIFS-1020,D7.4,compare,"Which statements correctly contrast merchant banking with commercial banking (SEBI vs RBI regulation, equity vs debt focus, management-oriented vs asset-oriented)?",,2025-05,1,SEBI vs RBI regulation and management-oriented vs asset-oriented are correct
+IEIFS-1021,D7.5,figure,What is the minimum net worth (capital) requirement for a Category I Merchant Banker under SEBI regulations?,,2023-11,1,
+IEIFS-1022,D7.5,figure,What is the minimum net worth requirement for an applicant seeking a Category I Merchant Banker licence from SEBI?,,2023-11,1,Rs. 5 crore CHANGED?
+IEIFS-1023,D7.5,topic,Topic only: Category I Merchant Banker,,2023-11 | 2024-05 | 2025-11 | unknown,6,
+IEIFS-1024,D7.5,topic,Topic only: Category IV Merchant Banker,,2025-11,1,
+IEIFS-1025,D7.6,who,Which regulatory authority registers and supervises merchant bankers in India?,,2026-05,2,SEBI
+IEIFS-1026,D7.6,topic,Topic only: regulation of Merchant Banks,,2023-11,2,
+IEIFS-1027,D7.6,topic,Topic only: Regulation of Merchant Banks by SEBI,,2025-05,2,
+IEIFS-1028,D7.7,define,What is a core function performed by a merchant bank in India?,,2026-05,2,Managing Initial Public Offerings (IPOs) / issue management and underwriting
+IEIFS-1029,D7.7,define,"Which factors (project feasibility, geographical location, prevailing government regulations and policies) must be evaluated during underwriting by a merchant bank?",,2023-05,1,All three factors
+IEIFS-1030,D7.7,who,Which financial institution assists a company in issuing shares to the public for a commission or fee?,,2023-11,1,Merchant Bank
+IEIFS-1031,D7.7,topic,Topic only: merchant banking activities,,2024-05,1,
+IEIFS-1032,D8.1,case,Topic only: case-based questions on derivative products,,2026-11,4,
+IEIFS-1033,D8.1,define,"Under RBI guidelines, which characteristics define a derivative (value tied to an underlying variable, little/no initial net investment, settled at a future date)?",,2025-05,1,Value changes with an underlying variable and settled at a future date (not a large initial net investment)
+IEIFS-1034,D8.1,topic,Topic only: derivatives and features of derivatives,,2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,16,
+IEIFS-1035,D8.1,topic,Topic only: derivatives and government securities,,2026-05,1,
+IEIFS-1036,D8.2,time,When did derivatives trading commence in India?,,2023-05,1,June 2001
+IEIFS-1037,D8.2,who,Which country is credited with originating the earliest formal derivatives trading?,,2025-05,2,Italy
+IEIFS-1038,D8.4,define,"Which underlying assets (agricultural commodities, precious metals like gold and silver, bonds) can a derivative contract derive its value from?",,2025-05,1,"All three: agricultural commodities, precious metals, and bonds"
+IEIFS-1039,D8.4,topic,Topic only: derivatives and underlying assets (including commodities such as gold and oil),,2025-05 | 2026-05,2,
+IEIFS-1040,D8.5,topic,Topic only: exchange-traded derivatives,,2024-11,2,
+IEIFS-1041,D8.6,topic,Topic only: participants in the derivatives market,,2024-11,2,
+IEIFS-1042,D8.7,define,Which of the following is a disadvantage of derivatives markets?,,2025-05,1,High level of speculation involved in the market
+IEIFS-1043,D8.8,topic,"Topic only: types of derivative products (forwards, futures, options, swaps)",,2023-05 | 2026-11,7,
+IEIFS-1044,D8.9,define,A corporate plans to borrow for 6 months starting 3 months from today; which Forward Rate Agreement (FRA) notation represents this?,6-month borrowing starting 3 months from today,2025-05 | 2026-05,2,3 x 9
+IEIFS-1045,D8.9,define,What do the numbers in a '3x6' Forward Rate Agreement (FRA) represent?,3x6 FRA,2026-05,1,Starts in 3 months and ends in 6 months from today
+IEIFS-1046,D8.9,time,What is the maximum maturity for which an importer or exporter in India can book a forward hedging contract?,,2026-05,1,12 months
+IEIFS-1047,D8.9,topic,Topic only: Forward Rate Agreement (FRA),,2023-11 | 2025-05,6,
+IEIFS-1048,D8.10,compare,Topic only: difference between futures and forward contracts,,2025-11,1,
+IEIFS-1049,D8.10,define,Which statement correctly describes a key feature of futures contracts?,,2025-05,1,Futures deal with standardised contract amounts
+IEIFS-1050,D8.11,sum,Calculate the intrinsic value at expiry of a call option with a Rs. 500 strike price when the underlying stock trades at Rs. 650.,Strike price Rs. 500; market price Rs. 650,2026-05,1,Rs. 150
+IEIFS-1051,D8.11,sum,"Calculate the profit or loss on a derivative contract of 100 units bought at Rs 1,800 per unit with a premium/charge of Rs 100 per unit and sold at Rs 2,150 per unit.","100 units; buy Rs 1,800; premium/charges Rs 100; sell Rs 2,150",2025-05,2,
+IEIFS-1052,D8.11,compare,How does a European option differ from an American option in terms of exercise timing?,,2024-05 | 2026-05 | unknown,4,European options can be exercised only on expiry; American options can be exercised on or before expiry
+IEIFS-1053,D8.11,define,Identify the correct statement regarding the rights and obligations in call and put options.,,2023-11,1,Call option gives obligation to sell at a specific price
+IEIFS-1054,D8.11,define,What right does the holder of a put option acquire?,,2026-05,1,Right to sell an asset at the strike price on or before expiry
+IEIFS-1055,D8.11,define,Which statement accurately describes an options contract?,,2023-11,1,"Grants the buyer the right, without obligation, to buy or sell an underlying asset at a strike price on or before expiry"
+IEIFS-1056,D8.11,topic,Topic only: call and put options,,2023-11 | 2024-05 | unknown,5,
+IEIFS-1057,D8.12,topic,Topic only: Interest Rate Swap (IRS),,2026-05,1,
+IEIFS-1058,D8.13,topic,Topic only: Credit Default Swap (CDS) and credit protection,,2024-05 | 2025-11 | 2026-05 | unknown,7,
+IEIFS-1059,D8.15,define,What is the role of the Schedule (annexure) to an ISDA derivatives master agreement?,,2023-05,1,"Document detailing modifications, elections, and additions to the standard master agreement"
+IEIFS-1060,D9.1,define,What correctly defines factoring for a manufacturer facing delayed customer payments?,,2023-05,1,Selling accounts receivable to a factor at a discount
+IEIFS-1061,D9.1,topic,Topic only: factoring and lease finance schemes.,,2024-11,1,
+IEIFS-1062,D9.1,topic,Topic only: factoring.,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-11 | 2026-05 | 2026-11 | unknown,20,
+IEIFS-1063,D9.1,topic,"Topic only: meaning, types, and process of factoring.",,2026-11,3,
+IEIFS-1064,D9.1,topic,"Topic only: meaning, types, process, and factoring units in factoring.",,2026-11,1,
+IEIFS-1065,D9.3,incorrect-statement,"Which statement about factoring (covering non-recourse, single-factor, and full-service factoring) is incorrect?",,2023-11 | 2025-11,2,"In non-recourse factoring, the factor recovers the advance from the seller upon buyer default (false)"
+IEIFS-1066,D9.3,incorrect-statement,Which statement about reverse factoring is false?,,2023-11,1,"Institutional scheme financing MSME trade receivables from corporates, government departments, and PSUs via multiple financiers (describes TReDS, not reverse factoring)"
+IEIFS-1067,D9.3,define,Which type of factoring best suits a small business that wants to minimise interference with its customer relationships?,,2023-05,1,Non-recourse factoring
+IEIFS-1068,D9.3,case,Which type of factoring gives a textile firm with seasonal demand the greatest flexibility across peak and off-peak periods?,,2023-05,1,Spot factoring
+IEIFS-1069,D9.5,who,"In international import factoring, what is the intermediary located in the importer's country called?",,2026-05,1,Import Factor
+IEIFS-1070,D9.5,topic,Topic only: dual factoring (export factor and import factor).,,2026-05,1,
+IEIFS-1071,D9.5,topic,Topic only: meaning of single factoring and international factoring.,,2026-05 | 2026-11,5,
+IEIFS-1072,D9.6,compare,What is the key distinction between bills discounting and factoring?,,2023-05,1,"Bills discounting is only a financing mode, whereas factoring includes complete receivables management"
+IEIFS-1073,D9.6,topic,Topic only: bill discounting.,,2023-11,1,
+IEIFS-1074,D9.6,topic,Topic only: bill discounting.,,2023-11 | 2024-05 | unknown,5,
+IEIFS-1075,D9.6,topic,Topic only: differences between factoring and bill discounting.,,2024-05 | unknown,3,
+IEIFS-1076,D9.6,topic,Topic only: factoring and bill discounting.,,2023-11,2,
+IEIFS-1077,D9.9,define,What is the core mechanism of forfaiting in export finance?,,2026-05,1,Purchase of medium- to long-term export receivables on a without-recourse basis
+IEIFS-1078,D9.9,define,"Which statements accurately describe forfaiting: export receivables backed by bills or promissory notes, short-term tenure, and without-recourse purchase?",,2025-05,1,Statements 1 and 3 only (export receivables backed by bills/promissory notes; without recourse; not short-term)
+IEIFS-1079,D9.9,topic,Topic only: characteristics of forfaiting.,,2025-05,1,
+IEIFS-1080,D9.9,topic,Topic only: forfaiting.,,2024-05 | 2024-11 | 2025-05 | unknown,7,
+IEIFS-1081,D9.9,topic,Topic only: two-factor forfaiting.,,2024-11,2,
+IEIFS-1082,D9.13,match,"Match factoring, forfaiting, TReDS, and bill discounting with their respective definitions.",,2023-11,4,Factoring = selling receivables at discount; Forfaiting = buying importer debt owed to exporters; TReDS = online MSME receivables financing; Bill Discounting = buying bills before due date below face value
+IEIFS-1083,D9.13,topic,Topic only: differences between factoring and forfaiting.,,2025-05,1,
+IEIFS-1084,D9.14,define,What does the acronym TReDS stand for in Indian financial markets?,,2026-05 | unknown,2,Trade Receivables Discounting System
+IEIFS-1085,D9.14,topic,"Topic only: FEMA, factoring, and Trade Receivables Discounting System (TReDS).",,2026-05,1,
+IEIFS-1086,D9.14,topic,Topic only: Trade Receivables Discounting System (TReDS).,,2024-05 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,13,
+IEIFS-1087,D9.14,topic,Topic only: TReDS as reverse factoring.,,2023-11,1,
+IEIFS-1088,D9.15,who,Which institutions jointly promoted the TReDS platform Receivables Exchange of India Ltd (RXIL)?,,2026-05 | unknown,2,SIDBI and NSE
+IEIFS-1089,D9.15,topic,"Topic only: TReDS participants (MSME suppliers, corporate/PSU/government buyers, and financiers).",,2026-11,1,
+IEIFS-1090,D9.16,topic,Topic only: meaning and role of Factoring Units (FUs) on TReDS.,,2026-11,3,
+IEIFS-1091,D9.16,topic,"Topic only: meaning, process flow, and working mechanism of TReDS.",,2026-11,7,
+IEIFS-1092,D9.17,figure,What is the minimum paid-up equity capital required to set up and operate a Trade Receivables Discounting System (TReDS) platform?,Rs. 25 crore,2026-05,1,Rs. 25 crore
+IEIFS-1093,D10.1,incorrect-statement,Topic only: identifying an incorrect statement about venture capital.,,2025-11,1,
+IEIFS-1094,D10.1,define,What best defines venture capital?,,2023-05,1,"Funding provided to nascent, high-potential, expanding startup firms"
+IEIFS-1095,D10.1,topic,Topic only: venture capital.,,2023-05 | 2023-11 | 2024-05 | 2024-11 | unknown,12,
+IEIFS-1096,D10.2,who,Which committee is associated with the development of venture capital financing in India?,,2024-11,2,Bhatt Committee
+IEIFS-1097,D10.2,topic,Topic only: Bhatt Committee on Venture Capital in India,,2024-11,1,
+IEIFS-1098,D10.2,topic,Topic only: Technology Development and Information Company of India (TDICI).,,2024-05,1,
+IEIFS-1099,D10.5,case,"When a venture capital firm evaluates two startups (one in tech and one in sustainable energy), which factor is treated as most crucial?",,2023-05,1,Historical financial performance
+IEIFS-1100,D10.5,define,Which method is commonly used for deal origination in venture capital financing?,,2023-05,1,Referral system
+IEIFS-1101,D10.6,figure,Topic only: minimum investment or corpus amount for venture capital funds.,,2024-05 | unknown,3,
+IEIFS-1102,D10.6,who,Which body regulates Venture Capital Funds in India?,,2023-11 | 2024-05,4,SEBI
+IEIFS-1103,D10.6,who,Which regulatory body regulates Venture Capital Funds in India?,,2023-11 | 2026-05,3,SEBI
+IEIFS-1104,D11.1,case,Topic only: case study on leasing.,,2024-05 | unknown,3,
+IEIFS-1105,D11.1,topic,Topic only: leasing and lease finance.,,2023-11 | 2024-05 | 2026-11 | unknown,12,
+IEIFS-1106,D11.3,case,An Indian firm leases an aircraft to a UAE company on a short-term basis; which lease type fits best?,,2025-05,1,Operating Lease
+IEIFS-1107,D11.3,case,Topic only: case study on operating lease.,,2025-05,2,
+IEIFS-1108,D11.3,define,Which lease categories are most commonly used in India's aviation industry?,,2023-05,1,Operating lease and finance lease
+IEIFS-1109,D11.3,case,Which statement accurately describes an operating lease when a bank leases out a fleet of vehicles?,,2023-05,1,The lessor (bank) bears the risk of obsolescence and residual value fluctuations
+IEIFS-1110,D11.3,topic,Topic only: characteristics of an operating lease (short-term and cancellable).,,2026-05,1,
+IEIFS-1111,D11.3,topic,Topic only: finance lease and operating lease.,,2026-11,2,
+IEIFS-1112,D11.3,topic,Topic only: finance lease.,,2026-11,1,
+IEIFS-1113,D11.3,topic,Topic only: leveraged lease (including infrastructure financing).,,2024-05 | unknown,3,
+IEIFS-1114,D11.3,topic,Topic only: operating lease.,,2023-05 | 2024-05 | 2025-05 | 2026-05 | 2026-11 | unknown,8,
+IEIFS-1115,D11.5,define,"According to an IFC report, which asset classes qualify for leasing in India?",,2023-05,1,"Medical equipment, solar equipment, ATMs, business jets, plant and machinery, IT equipment, and construction equipment"
+IEIFS-1116,D11.6,case,Between two IT firms needing machinery—Company A borrowing money to buy it and Company B acquiring it under a lease—which shows a better debt-to-equity ratio?,Company A borrows Rs. 1 lakh; Company B leases machinery,2024-11,1,Company B
+IEIFS-1117,D11.9,case,A retailer sells a TV on hire purchase with ownership passing after the final payment; which revenue recognition treatment is selected?,"Cash price Rs. 50,000; down payment Rs. 10,000; 12 equal monthly installments",2023-05,1,Defer revenue recognition until all installments are received
+IEIFS-1118,D11.9,define,"In a hire purchase contract, the buyer takes immediate possession and gains ownership after completing all what type of payments?",,2023-05,1,Periodic payments
+IEIFS-1119,D11.9,incorrect-statement,Which statement is NOT a true characteristic of a hire purchase contract?,,2023-05,1,An extensive initial payment is mandatory to initiate the contract
+IEIFS-1120,D11.9,topic,Topic only: characteristics of a hire purchase agreement.,,2023-05,2,
+IEIFS-1121,D11.9,topic,Topic only: hire purchase and hire purchase contracts.,,2023-11 | 2024-05 | 2025-11 | 2026-11 | unknown,18,
+IEIFS-1122,D11.12,topic,Topic only: role of the hirer in a hire purchase contract.,,2023-05,2,
+IEIFS-1123,D11.13,compare,Which statement accurately compares hire purchase and leasing?,,2023-11,1,Lease agreements typically keep maintenance responsibility with the lessor
+IEIFS-1124,D11.13,topic,Topic only: differences between leasing and hire purchase.,,2025-11 | 2026-05 | 2026-11,7,
+IEIFS-1125,D11.13,topic,Topic only: leasing versus hire purchase in an aircraft financing context.,,2025-05,1,
+IEIFS-1126,D12.1,define,Which type of issuer/entity is evaluated by credit rating agencies for default likelihood?,,2023-05,1,Sovereign
+IEIFS-1127,D12.2,incorrect-statement,Identify which entity is NOT a SEBI-registered Credit Rating Agency.,,2025-05,2,
+IEIFS-1128,D12.2,who,Which listed credit rating agency is registered with SEBI in India?,,2024-11,1,Credit Rating Information Services of India Limited (CRISIL)
+IEIFS-1129,D12.2,topic,Topic only: Credit Rating Agencies (CRAs).,,2024-11 | 2026-05,3,
+IEIFS-1130,D12.2,topic,Topic only: names of Credit Rating Agencies in India.,,2025-11,1,
+IEIFS-1131,D12.6,define,What is a benefit of credit rating from the perspective of investors and financial markets?,,2026-11,2,
+IEIFS-1132,D12.7,topic,Topic only: factors considered in credit rating.,,2024-05 | unknown,3,
+IEIFS-1133,D12.9,match,"Match credit rating symbols (AAA, A, BBB, C) with their corresponding safety or risk descriptions.",,2023-11,1,"1-B, 2-A, 3-C, 4-D (per source recall)"
+IEIFS-1134,D12.9,topic,Topic only: credit rating scale basics.,,2025-05,1,
+IEIFS-1135,D12.11,who,With which regulatory body are Credit Rating Agencies in India registered?,,2025-11,1,
+IEIFS-1136,D12.13,define,What information is typically evaluated during the credit scoring process?,,2023-05,1,Both financial and personal information
+IEIFS-1137,D12.13,define,What is the main objective of credit scoring?,,2023-05,1,Evaluating an individual's creditworthiness for lending purposes
+IEIFS-1138,D12.13,define,What is the process of assigning a numerical score to an individual's or entity's creditworthiness based on financial history and credit behaviour called?,,2023-05,1,Credit Scoring
+IEIFS-1139,D12.14,define,What type of credit information reports does Experian prepare in India?,,2023-05,1,Reports for both individuals and corporations
+IEIFS-1140,D12.14,incorrect-statement,"Which listed body is NOT a Credit Information Company (CIC) in India (comparing SEBI against CIBIL, Equifax, and CRIF)?",,2023-11,1,SEBI
+IEIFS-1141,D12.14,incorrect-statement,"Which listed entity is NOT a Credit Information Company (CIC) in India (comparing ICRA against TransUnion CIBIL, Experian, and CRIF High Mark)?",,2023-11,3,ICRA
+IEIFS-1142,D12.14,incorrect-statement,Which listed organization is not a Credit Information Company (CIC) in India?,,2023-11 | 2025-11,3,
+IEIFS-1143,D12.14,incorrect-statement,"Which statement about TransUnion CIBIL (incorporation on Siddiqui Committee recommendations, individual/corporate reports, and score range) is false?",,2023-11,1,CIBIL score ranges from 100 to 900 (false; range is 300 to 900)
+IEIFS-1144,D12.14,define,"Which statements accurately describe CIBIL in India: earliest CIC in India, compiles reports for individuals and companies, and has over 500 members including 200+ cooperative banks?",Over 500 members; 200+ cooperative banks,2024-11,1,"All three statements (1, 2, and 3)"
+IEIFS-1145,D12.14,topic,Topic only: Credit Information Companies (CICs).,,2023-11 | 2024-05 | 2026-05 | unknown,8,
+IEIFS-1146,D12.14,topic,Topic only: role of Credit Information Companies (CICs).,,2026-11,2,
+IEIFS-1147,D12.15,define,What key recommendation did the Aditya Puri Committee make regarding Credit Information Companies (CICs)?,,2024-11,2,All credit institutions must become members of all CICs
+IEIFS-1148,D12.15,who,Which committee recommended that every credit institution in India become a member of all Credit Information Companies?,,2024-11,1,Aditya Puri Committee
+IEIFS-1149,D12.15,topic,Topic only: membership of credit institutions to Credit Information Companies (CICs).,,2024-05 | unknown,3,
+IEIFS-1150,D12.16,topic,Topic only: UCRF (Uniform Credit Reporting Format) and related banking concepts,,2026-11,5,
+IEIFS-1151,D12.17,figure,What is the numerical range of a CIBIL credit score?,,2024-05 | 2025-05 | unknown,5,300 to 900
+IEIFS-1152,D12.17,topic,Topic only: credit score and CIBIL score.,,2023-11 | 2024-05 | unknown,7,
+IEIFS-1153,D12.18,topic,Topic only: credit rating versus credit scoring.,,2023-05,2,
+IEIFS-1154,D13.1,topic,Topic only: mutual funds.,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2026-11 | unknown,14,
+IEIFS-1155,D13.2,who,Which body within a mutual fund structure holds the scheme's assets in trust for unit holders?,,2026-05,1,Trustee Company / Board of Trustees
+IEIFS-1156,D13.2,who,Who is chiefly responsible for operating in the market and managing a mutual fund's corpus?,,2023-05,1,Fund Manager
+IEIFS-1157,D13.2,topic,Topic only: Asset Management Company (AMC) and mutual fund composition.,,2025-11 | 2026-11,4,
+IEIFS-1158,D13.2,topic,"Topic only: three-tier structure of a mutual fund (sponsor, trustee, and asset management company/manager).",,2023-11,1,
+IEIFS-1159,D13.3,who,Which organisation was established specifically to foster and develop India's mutual fund industry?,,2023-11 | 2025-05,3,Association of Mutual Funds of India (AMFI)
+IEIFS-1160,D13.4,match,"Match Index Fund, Fund of Funds, ELSS, and Liquidity Fund with their defining features.",Index Fund min 95% assets; Fund of Funds min 95% assets; ELSS Section 80C,2023-11,1,Index Fund = tracks index (min 95%); Fund of Funds = invests in underlying fund (min 95%); ELSS = Section 80C tax benefit; Liquidity Fund = low-maturity high-credit-quality liquidity
+IEIFS-1161,D13.4,figure,Topic only: debt mutual fund / index fund ratio.,,2023-11,2,20%
+IEIFS-1162,D13.4,define,What defines a Floater Mutual Fund?,,2023-05,2,Invests primarily in floating-rate debt securities whose variable interest rates reset periodically against a benchmark
+IEIFS-1163,D13.4,define,What does a Commodity Fund primarily invest in?,,2023-11,1,Physical commodities or commodity futures
+IEIFS-1164,D13.4,define,"Which open-ended equity mutual fund category invests across large-, mid-, and small-cap stocks (recalled with a 65% minimum equity threshold)?","Minimum 65% equity across large-, mid-, and small-cap stocks",2024-11,3,Multicap Mutual Funds; CHANGED? (SEBI raised Multi-Cap minimum equity to 75% with 25% each in large/mid/small-cap; 65% applies to Flexi-Cap)
+IEIFS-1165,D13.4,topic,Topic only: large-cap mutual funds.,,2025-11,1,
+IEIFS-1166,D13.4,topic,Topic only: mutual fund categories.,,2026-11,1,
+IEIFS-1167,D13.6,who,Topic only: regulator of mutual funds in India.,,2024-05 | unknown,3,
+IEIFS-1168,D13.6,who,Which body serves as the Self-Regulatory Organisation (SRO) for India's mutual fund industry?,,2023-11,1,AMFI
+IEIFS-1169,D13.6,topic,Topic only: AMFI and mutual fund supervision.,,2024-05 | 2025-05,2,
+IEIFS-1170,D13.6,topic,Topic only: Mutual Funds regulator (SEBI),,2026-05,1,
+IEIFS-1171,D13.8,topic,Topic only: risks associated with mutual funds.,,2023-11,2,
+IEIFS-1172,D13.9,match,"Match the six SEBI Risk-o-Meter levels (Low, Moderately Low, Moderate, Moderately High, High, Very High) with their risk and volatility descriptions.",6 risk levels,2023-11,1,"Low = lowest risk fixed income; Moderately Low = lower than average, higher than low; Moderate = low to moderate volatility; Moderately High = slightly higher than moderate; High = high volatility/returns/losses; Very High = very high volatility"
+IEIFS-1173,D13.9,define,"Which statements about SEBI's mutual fund Riskometer are correct: originally five risk levels, expanded to six on MFAC recommendation, and visually depicts risk to principal?",5 original levels; 6 current levels,2023-11,1,All three statements are correct
+IEIFS-1174,D13.9,topic,Topic only: mutual fund Risk-o-Meter.,,2023-11 | 2024-05 | 2025-05 | unknown,8,
+IEIFS-1175,D13.9,topic,Topic only: Mutual Fund Riskometer,,2023-11,1,
+IEIFS-1176,D13.10,sum,Topic only: numerical calculation of Net Asset Value (NAV).,,2024-11,2,
+IEIFS-1177,D13.10,topic,Topic only: Net Asset Value (NAV) of a mutual fund.,,2023-11,2,
+IEIFS-1178,D13.13,sum,Topic only: calculating Compound Annual Growth Rate (CAGR) for mutual fund returns.,,2025-11 | 2026-05,2,
+IEIFS-1179,D13.13,define,Which factors encourage investors to choose mutual fund SIPs over bank deposits?,,2026-11,2,"Technology awareness, ease of investment, and higher returns"
+IEIFS-1180,D13.13,topic,Topic only: mutual fund investment strategies.,,2024-05 | unknown,3,
+IEIFS-1181,D13.13,topic,Topic only: Systematic Investment Plan (SIP) in mutual funds.,,2026-11,3,
+IEIFS-1182,D13.13,topic,Topic only: Systematic Transfer Plan (STP) in mutual funds.,,2026-11,3,
+IEIFS-1183,D13.14,topic,Topic only: role of mutual funds in capital markets and the secondary market.,,2024-05 | 2025-05,2,
+IEIFS-1184,D14.1,case,Topic only: case study on insurance.,,2023-05,2,
+IEIFS-1185,D14.1,topic,Topic only: insurance and pension products.,,2026-05,1,
+IEIFS-1186,D14.1,topic,Topic only: insurance basics and fundamentals.,,2023-11 | 2025-05 | 2026-05 | 2026-11,9,
+IEIFS-1187,D14.1,topic,Topic only: Insurance basics — core rules and coverage concepts,,2026-11,1,
+IEIFS-1188,D14.1,topic,Topic only: nomination under an insurance policy.,,2023-11,2,
+IEIFS-1189,D14.2,sum,Goods worth Rs. 60 lakh are insured for Rs. 45 lakh and completely destroyed by fire; what claim payout applies?,Goods value: Rs. 60 lakh; Sum insured: Rs. 45 lakh; Total loss by fire,2023-05,1,Rs. 45 lakh
+IEIFS-1190,D14.2,sum,"If stock worth ₹50 lakh is insured for ₹40 lakh and completely destroyed by fire, how much compensation will the insurer pay under the principle of indemnity?",Stock value ₹50 lakh; Sum insured ₹40 lakh; Total loss by fire,2026-11,1,
+IEIFS-1191,D14.2,sum,Stock worth Rs. 50 lakh is insured for Rs. 40 lakh and is completely destroyed by fire; how much compensation will the insurer pay?,Stock value: Rs. 50 lakh; Sum insured: Rs. 40 lakh; Total loss by fire,2026-11,1,
+IEIFS-1192,D14.2,sum,Topic only: insurance claim amount calculation.,,2025-11,2,
+IEIFS-1193,D14.2,topic,Topic only: Principle of Subrogation in insurance,,2026-11,3,
+IEIFS-1194,D14.2,topic,Topic only: principles of insurance.,,2025-11,1,
+IEIFS-1195,D14.3,topic,"Topic only: endowment insurance (meaning, features, and benefits).",,2026-11,5,
+IEIFS-1196,D14.3,topic,Topic only: types of insurance.,,2025-11,1,
+IEIFS-1197,D14.4,define,What is the primary purpose of health insurance?,,2023-05,1,Fund the treatment of life-endangering ailments
+IEIFS-1198,D14.4,topic,Topic only: health insurance.,,2023-05,2,
+IEIFS-1199,D14.5,case,Topic only: case study on group insurance.,,2025-11,1,
+IEIFS-1200,D14.5,topic,Topic only: group health insurance.,,2025-11,1,
+IEIFS-1201,D14.8,who,In which country did bancassurance first originate?,,2026-05,1,France
+IEIFS-1202,D14.8,define,What does the arm's length principle mean in bancassurance?,,2026-11,1,
+IEIFS-1203,D14.8,define,What is the meaning of the arm's length principle in bancassurance?,,2026-11,1,
+IEIFS-1204,D14.8,topic,Topic only: bancassurance.,,2024-05 | unknown,7,
+IEIFS-1205,D14.9,time,After how many days without a satisfactory insurer reply can a policyholder approach the Insurance Ombudsman?,,2025-11,1,
+IEIFS-1206,D14.9,figure,What is the maximum compensation claim limit that the Insurance Ombudsman can award in India?,,2023-11 | 2026-05,3,"Rs. 30 lakh; Rs. 50 lakh; CONFLICT; CHANGED? (limit raised from Rs. 30 lakh to Rs. 50 lakh under Insurance Ombudsman Amendment Rules, 2023)"
+IEIFS-1207,D14.9,topic,Topic only: conditions for filing a complaint with the Insurance Ombudsman.,,2024-05 | unknown,3,
+IEIFS-1208,D14.9,topic,"Topic only: Insurance Ombudsman (role, functions, responsibilities, and jurisdiction).",,2023-11 | 2026-05 | 2026-11,7,
+IEIFS-1209,D14.10,figure,Topic only: annual premium amount under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY).,,2024-05 | unknown,3,
+IEIFS-1210,D14.10,figure,"What are the eligible entry age limit (including maximum age), annual premium, and accidental cover under Pradhan Mantri Suraksha Bima Yojana (PMSBY)?","Age: 18-70 years; Premium: Rs. 20/year; Cover: Rs. 2 lakh (death/full disability), Rs. 1 lakh (partial)",2023-11 | 2026-05 | 2026-11 | unknown,4,18-70 years (max 70); Rs. 20 p.a.; Rs. 2 lakh / Rs. 1 lakh
+IEIFS-1211,D14.10,figure,"What are the eligible entry age limit, annual premium, and life cover under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",Age: 18-50 years; Premium: Rs. 436/year; Cover: Rs. 2 lakh,2023-11 | 2026-05 | 2026-11,3,18-50 years; Rs. 436 p.a.; Rs. 2 lakh cover
+IEIFS-1212,D14.10,figure,What benefit does Pradhan Mantri Suraksha Bima Yojana (PMSBY) provide for accidental death or permanent total disability?,,2023-11 | 2025-05,4,Rs. 2 lakh
+IEIFS-1213,D14.10,figure,What insurance payout does Pradhan Mantri Suraksha Bima Yojana (PMSBY) provide for permanent partial disability?,,2026-05 | unknown,2,Rs. 1 lakh
+IEIFS-1214,D14.10,figure,What is the eligible age limit / upper age limit for subscribing to Pradhan Mantri Suraksha Bima Yojana (PMSBY)?,,2023-11 | 2024-05 | 2026-05 | unknown,9,70 years (18 to 70 years)
+IEIFS-1215,D14.10,figure,What is the eligible entry age band for joining Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?,,2023-11 | 2024-05 | 2025-05 | unknown,6,18 to 50 years
+IEIFS-1216,D14.10,figure,What life insurance sum assured / death benefit is provided under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?,,2023-05 | 2023-11 | 2026-05 | unknown,14,Rs. 2 lakh; Rs. 2.5 lakh; CONFLICT
+IEIFS-1217,D14.10,define,"Which statements about PMJJBY are true: ages 18–50 eligible, Rs. 2 lakh life cover, Rs. 436 annual premium, and cover up to age 60?",Ages 18–50; Rs. 2 lakh cover; Rs. 436 annual premium; age 60 vs 55,2023-11,1,"Statements 1, 2, and 3 are true (cover ends at age 55, not 60)"
+IEIFS-1218,D14.10,incorrect-statement,"Which statements about PMSBY are false: covers ages 18–70, Rs. 2 lakh death/full disability and Rs. 1.5 lakh partial disability, excludes suicide/alcohol/drugs, and Rs. 50 annual premium?",Ages 18–70; Rs. 2 lakh vs Rs. 1.5 lakh partial; Rs. 50 annual premium,2023-11,1,Statements 2 and 4 are false (partial disability is Rs. 1 lakh; annual premium is Rs. 20)
+IEIFS-1219,D14.10,topic,Topic only: PMJJBY and PMSBY social security insurance schemes.,,2026-05,1,
+IEIFS-1220,D14.10,topic,"Topic only: Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) — eligibility, premium, and benefits.",,2024-11 | 2026-11,5,
+IEIFS-1221,D14.10,topic,"Topic only: Pradhan Mantri Suraksha Bima Yojana (PMSBY) — eligibility, coverage, and benefits.",,2024-05 | 2026-11,4,
+IEIFS-1222,D14.10,topic,"Topic only: Social security insurance and pension schemes — PMJJBY, PMSBY, and APY",,2025-05,2,
+IEIFS-1223,D15.1,who,Which government department administers pension-related matters in India?,,2026-11,1,
+IEIFS-1224,D15.3,topic,Topic only: Pension schemes (general overview),,2023-11,1,
+IEIFS-1225,D15.3,topic,Topic only: social security and pension schemes.,,2023-11 | 2026-11,2,
+IEIFS-1226,D15.4,figure,How many digits make up a Universal Account Number (UAN) under EPF?,,2023-11 | 2025-05,4,12 digits
+IEIFS-1227,D15.4,figure,"Under the EPF Act, employees earning a monthly basic salary up to what statutory wage ceiling are mandatorily eligible for Provident Fund?",,2023-11,1,"Rs. 15,000"
+IEIFS-1228,D15.4,figure,"Under the EPF scheme, how is the employer's 12% contribution split between the EPF account and the Employees' Pension Scheme (EPS)?",,2023-11,1,3.67% to EPF and 8.33% to EPS
+IEIFS-1229,D15.4,figure,What is the statutory wage ceiling (minimum salary limit) for mandatory Employees' Provident Fund (EPF) coverage?,"Rs 15,000",2023-11,1,"Rs 15,000"
+IEIFS-1230,D15.4,figure,What percentage of salary is the employer's contribution to the Employees' Deposit Linked Insurance (EDLI) scheme?,,2023-05,1,0.5% of salary
+IEIFS-1231,D15.4,who,Which is the nodal ministry for the Employees' Provident Fund Organisation (EPFO)?,,2026-11,2,
+IEIFS-1232,D15.4,who,Which organisation issues the Universal Account Number (UAN) under the Employees' Provident Fund?,,2026-05,1,Employees' Provident Fund Organisation (EPFO)
+IEIFS-1233,D15.4,incorrect-statement,Which statement regarding EPF and EPS contributions (12% each; employer's 12% split 8.33% to EPF and 3.67% to EPS) is incorrect?,12% contribution; 8.33% vs 3.67% split,2023-11,1,Employer's share is split 8.33% to EPF and 3.67% to EPS (false; 8.33% goes to EPS and 3.67% to EPF)
+IEIFS-1234,D15.4,topic,Topic only: Employees' Provident Fund Organisation (EPFO) and EPFO Board,,2023-11 | 2025-05 | 2026-11,6,
+IEIFS-1235,D15.4,topic,Topic only: Employees' Provident Fund Organisation (EPFO).,,2023-11,2,
+IEIFS-1236,D15.4,topic,Topic only: EPFO contribution rates,,2023-11,1,
+IEIFS-1237,D15.4,topic,Topic only: Universal Account Number (UAN) under EPF.,,2023-11,1,
+IEIFS-1238,D15.4,topic,Topic only: Universal Account Number (UAN) under EPFO,,2023-11 | 2026-11,2,
+IEIFS-1239,D15.5,time,What is the lock-in / maturity period of a Public Provident Fund (PPF) account?,,2023-05 | 2024-05 | 2024-11 | 2026-11 | unknown,15,15 years; 5 years; CONFLICT (official maturity is 15 years)
+IEIFS-1240,D15.7,define,Are Non-Resident Indians (NRIs) eligible to subscribe to the National Pension System (NPS)?,,2025-05,2,
+IEIFS-1241,D15.7,match,Topic only: Central Recordkeeping Agency (CRA) matching under NPS.,,2025-05,1,
+IEIFS-1242,D15.7,compare,Topic only: differences between NPS Tier I and Tier II accounts.,,2025-05,1,
+IEIFS-1243,D15.7,define,Which National Pension System (NPS) account tier is voluntary?,,2025-05,2,Tier II
+IEIFS-1244,D15.7,define,Which National Pension System (NPS) account tier restricts withdrawals prior to age 60?,Age 60,2026-05,1,Tier I only
+IEIFS-1245,D15.7,topic,Topic only: 12-digit Permanent Retirement Account Number (PRAN) under NPS.,,2024-05 | 2026-11 | unknown,3,
+IEIFS-1246,D15.7,topic,Topic only: Central Recordkeeping Agency (CRA) under NPS.,,2025-05,1,
+IEIFS-1247,D15.7,topic,Topic only: eligibility criteria for the National Pension System (NPS).,,2025-11,1,
+IEIFS-1248,D15.7,topic,Topic only: National Pension System (NPS).,,2025-05,2,
+IEIFS-1249,D15.7,topic,Topic only: Permanent Retirement Account Number (PRAN) under NPS / PFRDA,,2024-05,2,
+IEIFS-1250,D15.7,topic,Topic only: PRAN (NPS) and UAN (EPF).,,2026-05,1,
+IEIFS-1251,D15.8,case,Can a 45-year-old Indian citizen living in London (NRI) enroll in the Atal Pension Yojana (APY)?,Age 45; NRI living in London,2025-05,1,Cannot join
+IEIFS-1252,D15.8,define,How can a married couple enroll in the Atal Pension Yojana (APY)?,,2023-05,1,Both spouses can enroll separately with individual accounts
+IEIFS-1253,D15.8,define,How does an Atal Pension Yojana (APY) subscriber receive the monthly pension after turning 60?,Age 60,2023-05,1,Automatically credited to the registered bank account
+IEIFS-1254,D15.8,sum,"If a 35-year-old joins the Atal Pension Yojana (APY) to receive a pension from age 60, what is the required contribution period?","Entry age 35; pension starts at age 60 (source states Rs. 10,000/month)",2023-05,1,25 years
+IEIFS-1255,D15.8,define,Is submitting an Aadhaar number mandatory to enroll in the Atal Pension Yojana (APY)?,,2023-05,1,"Yes, under the Aadhaar Act, 2016"
+IEIFS-1256,D15.8,figure,"Topic only: APY entry age limit (18 to 40 years) and monthly pension slabs (Rs. 1,000 to Rs. 5,000).","Age 18–40; pension slabs Rs. 1,000 to Rs. 5,000",2023-11 | 2026-05,2,"18 to 40 years; Rs. 1,000 to Rs. 5,000 per month"
+IEIFS-1257,D15.8,figure,Topic only: eligible age limit for joining Atal Pension Yojana (APY).,,2023-11 | 2025-05,4,18 to 40 years
+IEIFS-1258,D15.8,figure,Topic only: guaranteed monthly pension amounts under Atal Pension Yojana (APY).,,2023-11,1,
+IEIFS-1259,D15.8,case,What can a self-employed APY subscriber do after missing contributions for a year?,1 year of missed contributions,2023-05,1,Restart contributions without penalty within a grace period (per source)
+IEIFS-1260,D15.8,define,What is the Atal Pension Yojana (APY) and which segment does it target?,,2023-05 | 2026-11,2,A voluntary pension scheme for unorganised sector workers
+IEIFS-1261,D15.8,figure,What is the maximum guaranteed monthly pension available under the Atal Pension Yojana (APY)?,,2023-05,1,"Rs. 5,000 per month"
+IEIFS-1262,D15.8,figure,What is the minimum eligible entry age to join the Atal Pension Yojana (APY)?,,2026-05,1,18 years
+IEIFS-1263,D15.8,figure,What is the minimum guaranteed monthly pension tier offered under the Atal Pension Yojana (APY)?,,2026-05 | unknown,2,"Rs. 1,000 per month"
+IEIFS-1264,D15.8,define,Which factors determine the pension amount received by a subscriber under the Atal Pension Yojana (APY)?,,2023-05,1,Age of entry and contribution amount
+IEIFS-1265,D15.8,who,Which regulatory body oversees the Atal Pension Yojana (APY)?,,2023-11,1,PFRDA
+IEIFS-1266,D15.8,define,"Which statements about APY are correct: targets unorganised workers, guaranteed pensions of Rs. 500–5,000, open to Indian citizens except NRIs, and age 18–40?","Rs. 500 to 5,000; ages 18 to 40",2023-11,1,Statements 1 and 3 (per source; note statement 4 is also true while Rs. 500 in statement 2 is false)
+IEIFS-1267,D15.8,topic,"Topic only: Atal Pension Yojana (APY) — eligibility age (18-40 years), monthly pension (₹1,000-₹5,000), and PFRDA regulation","Age 18-40 years; Pension ₹1,000 to ₹5,000",2026-11,1,
+IEIFS-1268,D15.8,topic,"Topic only: Atal Pension Yojana (APY) — eligibility, contribution, and pension benefits.",,2023-05 | 2023-11 | 2025-05 | 2026-05 | 2026-11,13,
+IEIFS-1269,D15.8,topic,Topic only: NRI eligibility under Atal Pension Yojana (APY).,,2025-05,1,
+IEIFS-1270,D16.1,define,Para-banking covers financial activities conducted by banks outside of which core banking functions?,,2025-05,1,Lending and deposits
+IEIFS-1271,D16.1,topic,Topic only: Credit card related concepts,,2026-05,1,
+IEIFS-1272,D16.1,topic,Topic only: para-banking services.,,2024-05 | 2025-11 | unknown,4,
+IEIFS-1273,D16.2,define,What are Wholly Owned Subsidiaries (WOS) of banks?,,2023-11,1,Entities where the bank owns 100% of the shares
+IEIFS-1274,D16.2,topic,Topic only: joint ventures in para-banking.,,2023-05,1,
+IEIFS-1275,D16.3,figure,What is the minimum net worth required for a bank to set up a subsidiary or joint venture for insurance business with risk participation?,,2026-11,2,
+IEIFS-1276,D17.1,topic,Topic only: Real Estate Investment Trusts (REITs).,,2024-05 | 2026-05 | 2026-11,3,
+IEIFS-1277,D17.3,topic,"Topic only: REIT structure and roles of Sponsor, Trustee, and Special Purpose Vehicle (SPV).",,2026-05 | 2026-11,5,
+IEIFS-1278,D17.4,incorrect-statement,Topic only: types of REITs — odd one out.,,2023-05,2,
+IEIFS-1279,D17.4,define,What are the primary categories of REITs?,,2023-05,1,"Equity REITs, Mortgage REITs, and Combined (Hybrid) REITs"
+IEIFS-1280,D17.4,incorrect-statement,"When REITs are classified by operating sector (retail, residential, healthcare, office, mortgage), which option is NOT a sector-based REIT type?",,2023-11,2,Equity REITs
+IEIFS-1281,D17.4,case,Which type of REIT best suits an investor seeking rental income from owning and operating residential apartments?,,2023-05,1,Equity REIT
+IEIFS-1282,D17.4,topic,Topic only: types of Real Estate Investment Trusts (REITs).,,2023-05 | 2023-11 | 2024-05 | unknown,9,
+IEIFS-1283,D17.4,topic,"Topic only: types of REITs based on funding (Equity REITs, Mortgage REITs, Hybrid REITs)",,2023-11,1,
+IEIFS-1284,D17.6,incorrect-statement,Which statement is NOT a characteristic of Annual Percentage Rate (APR) in the context of REITs?,,2023-11,1,It is the same as the repo rate set by the central bank
+IEIFS-1285,D17.8,define,Which statements accurately describe capital gains taxation on REITs (holding period of 6 months and STCG/LTCG tax rates of 15% and 10% above Rs. 1 lakh)?,6 months holding; 15% STCG; 10% LTCG over Rs. 1 lakh,2023-11,1,"Statements 2 and 4; CHANGED? (Finance (No. 2) Act, 2024 changed listed REIT/InvIT LTCG holding period to >12 months, STCG to 20%, and LTCG to 12.5% above Rs. 1.25 lakh)"
+IEIFS-1286,D17.9,compare,What are the similarities between InvITs and REITs?,,2026-11,2,
+IEIFS-1287,D17.9,compare,What is the key difference between Infrastructure Investment Trusts (InvITs) and Real Estate Investment Trusts (REITs)?,,2026-05 | unknown,2,InvITs invest in infrastructure assets while REITs invest in real estate assets
+IEIFS-1288,D17.9,figure,What minimum percentage of net distributable cash flows must a REIT distribute to its investors?,,2026-05 | unknown,2,90%
+IEIFS-1289,D17.9,incorrect-statement,Which entities are NOT required to distribute at least 90% of cash flows to investors?,90% distribution threshold,2023-11,1,NBFCs
+IEIFS-1290,D17.9,who,Which regulatory authority regulates Infrastructure Investment Trusts (InvITs) in India?,,unknown,1,
+IEIFS-1291,D17.9,who,Which regulatory body oversees Infrastructure Investment Trusts (InvITs) in India?,,2026-05,1,SEBI
+IEIFS-1292,D17.9,topic,Topic only: Infrastructure Investment Trusts (InvITs) and Real Estate Investment Trusts (REITs).,,2026-11,1,
+IEIFS-1293,D17.9,topic,Topic only: Infrastructure Investment Trusts (InvITs).,,2024-05 | 2025-11 | 2026-05,3,
+IEIFS-1294,D17.9,topic,"Topic only: REITs and InvITs — SEBI regulation and sponsor stake requirements (REITs 25%, InvITs 15%)",REITs 25%; InvITs 15%,2026-05,1,
+IEIFS-1295,D17.10,figure,"Under SEBI regulations, what is the minimum post-issue stake and lock-in period that a sponsor must maintain in an InvIT?",,2023-11,5,Minimum 15% stake for at least 3 years
+IEIFS-1296,D17.10,who,Who are the sponsors of Infrastructure Investment Trusts (InvITs)?,,2026-11,2,
+IEIFS-1297,D17.10,who,Who handles day-to-day fund management and investment decisions within an InvIT or REIT structure?,,2026-05,1,Investment Manager
+IEIFS-1298,D17.12,figure,"According to a cited government report, what are the Assets Under Management (AUM) of active InvITs in India?",,2023-05,1,Rs. 1.4 lakh crore
+IEIFS-1299,D17.13,define,"Which categories are recognised types of InvITs among Public InvITs, Private InvITs, and Hybrid InvITs?",,2025-05,1,Public InvITs and Private InvITs (1 and 2 only)
+IEIFS-1300,D17.13,topic,Topic only: types of Infrastructure Investment Trusts (InvITs).,,2024-05 | unknown,3,
