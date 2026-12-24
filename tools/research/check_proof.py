@@ -1,6 +1,6 @@
 """Check Gemini's proof answers against the bank and the facts: python3 -I tools/research/check_proof.py abfm|brbl [-g gaps] [-s N random rows]"""
 import csv, glob, io, re, sys, collections, random
-S = sys.argv[1]; R = f'research/{S}/'; B = {r['qid']: r for r in csv.DictReader(open(R + 'recalls/bank_v1.csv', encoding='utf-8'))}
+S = sys.argv[1]; R = f'research/{S}/'; B = {r['qid']: r for r in csv.DictReader(open(R + 'recalls/bank.csv', encoding='utf-8'))}
 F = {r['fid']: r for r in csv.DictReader(open(R + 'facts_all.csv', encoding='utf-8'))}; A = {}; dup = []; new = []; odd = []
 for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_PROOF_*')) + sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_GAPS_*'), key=lambda f: re.search(r'_r(\d+)', f)[1]):
     H = None

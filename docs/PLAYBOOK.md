@@ -153,6 +153,7 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
 
 ## 4c. The content method in layers (2026-11-20)
 - **Proof before plans (2026-12-24, ABFM / BRBL).** Every distinct past question is answered from the numbered facts (`facts_all.csv`, a fact keeps its number for ever), gaps are filled and proved again (`tools/research/check_proof.py`), then every fact is read again for clashes, old rules and claims its quote does not support; Claude's corrections go into `fact_fixes.csv`. Lessons: (1) Gemini sees only the first part of a big Drive file (it missed 35 rows at the end of a 166 KB table and never knew): give files under about 90 KB, name the first and last row and ask it to confirm them; (2) a keyword-filled answer table looks perfect: read a random sample; (3) the Gemini that writes a fact also marks it, so a second check by another job is needed.
+- **Questions that arrive late are proven too (2026-12-24).** The exam-review captions gave 2,014 more distinct ABFM questions and 1,589 BRBL ones after the first proof test. `check_recalls.py` tests every time mark, `bank.py` keeps old question numbers for ever and adds the new ones (`batch` column), `proof_jobs.py <subject> "<name>"` sends only the unproven ones to Gemini with the facts of the same sub-topics. A bank closes when `check_proof.py` shows every question answered.
 - **New questions too (2026-12-24, ABFM / BRBL).** Old questions rarely repeat, so after the proof Gemini writes new
   hard questions for every sub-topic, never-asked ones included, in the forms the examiner uses now (`*_NEWQ_*` tasks),
   and answers them only from our facts; each gap gets a sourced fact. The questions stay in Drive, not in this public repo.
@@ -984,6 +985,16 @@ clip the owner already likes gets repairs, not new ideas. `people.js` and `place
   Cause of the hang: a second rclone remote ("bob", a line Claude gave the night before) broke the script's `listremotes | grep -q` check.
   An unfinished `rclone config create` also wipes the login from the lane's settings copy, and the lane then waited in silence: it now takes the
   main copy again and says so. `tools/phone/status.sh update` puts the worker from main on the phone, so fixes need no line from the owner.
+- **Worker v3.1 (2026-12-24, owner: "refine or upgrade our studio set-up").** Looked at all 50 failed jobs first. 40 were Gemini wake-ups refused for a slip in the
+  job file (`app_review`, `type` for `action`, `owner/CAIIB`), so finished work waited unseen: `tidy_job` now repairs the form and 36 of them would pass; a job
+  that names no project is still refused, never guessed. A YouTube "Too Many Requests" was asked again after 15 seconds: now a failed download comes back by itself after 20, 60 and
+  180 minutes. Caption jobs of all subjects shared one phone folder ("captions"), which put 460 ABM, ABFM and BRBL files in JAIIB PPB: one folder per Drive folder now.
+  Transcripts ask only for the original Hindi or English track. `status.txt` shows the list's progress, jobs coming back and the last failures with their reason, and
+  `tools/phone/status.sh` says "PHONE OFFLINE" when nothing was heard for 10 minutes.
+- **A silent Gemini is shown on the owner's phone (2026-12-24, owner: "if we don't click allow nothing happens").** Google's "Let Gemini share info?" box is its own safety check: we do
+  not switch it off or write requests that talk it round. What we change is the waiting. Measured on 703 jobs: median 8 minutes, 9 of 10 done in 21, but the pool moved a silent job
+  only after 90. Now: a note "Gemini 3 is waiting" on the phone after 15 minutes without a start or 30 without an answer (7 AM to 11 PM; it goes away with the answer), the job moves
+  on after 30 / 55 minutes (lessons 120), and a silent Gemini rests 30 minutes, not 120. Fewer boxes: the pool writes the wake-up file for Claude itself, so a film job saves two files, not three.
 - **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
   phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub
   secrets are only listed (some of their workflows read the token without a key). Delete the old key only after every place is checked. Reason: the environment held a key and a token that did not match.

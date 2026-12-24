@@ -20,8 +20,11 @@ set -uo pipefail
 DEST="${1:?usage: termux_fetch_to_drive.sh <folder under CAIIB> URL [URL ...]}"; shift
 [[ $# -ge 1 ]] || { echo "give at least one URL" >&2; exit 2; }
 CAIIB_FOLDER_ID=1Yw1b2rwppOtup_eCRE5fLP0zLM9qAIXe   # Drive folder CAIIB/ (same id as tools/drive/drive.sh)
-OUT="$HOME/caiib_fetch/$(basename "$DEST")"
+# One folder per Drive folder. It was only the last part of the name ("captions"), so every subject shared it, and each subject's Drive folder
+# got all the others' files too (2026-12-24: 460 ABM, ABFM and BRBL videos in JAIIB PPB).
+OUT="$HOME/caiib_fetch/${DEST//\//_}"; OLD="$HOME/caiib_fetch/$(basename "$DEST")"
 mkdir -p "$OUT" && cd "$OUT" || exit 1
+[[ -f nocap.txt || ! -f "$OLD/nocap.txt" ]] || cp "$OLD/nocap.txt" nocap.txt
 
 command -v rclone >/dev/null && command -v node >/dev/null && command -v python3 >/dev/null \
   || pkg install -y python nodejs rclone

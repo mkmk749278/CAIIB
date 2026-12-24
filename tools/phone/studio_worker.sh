@@ -56,6 +56,7 @@ run_with_retry() {
       return 0
     fi
     echo "[$(date '+%H:%M:%S')] [WARN] Attempt $attempt failed (network/upload hiccup)."
+    if tail -n 12 "${LOG_FILE:-/dev/null}" 2>/dev/null | grep -q "Too Many Requests"; then echo "YouTube is busy; asking again now makes it worse."; return 1; fi
     if [ "$attempt" -lt "$max_attempts" ]; then
       local wait_s=$((attempt * RETRY_STEP))
       echo "[$(date '+%H:%M:%S')] [WAIT] Retrying in ${wait_s}s..."
@@ -80,6 +81,29 @@ fetch_repo_script() {
 # route <repo> <column>: 2 results folder, 3 fetch_media target prefix, 4 voice folder, 5 the project's fetch script. "-" = not offered. {} = the job's slug.
 route() { awk -F'\t' -v r="$1" -v c="$2" -v s="$SLUG" '$1==r {v=$c; gsub(/[{][}]/, s, v); if (v!="-") print v; exit}' "$ROUTES"; }
 known_repo() { awk -F'\t' -v r="$1" '$1==r {f=1} END {exit !f}' "$ROUTES"; }
+
+# Gemini writes the wake-ups by hand, and 35 of the first 50 failed jobs were good news thrown away for a spelling slip ("app_review", "type" for
+# "action", "mkmk749278/CAIIB"). So a job is tidied first (2026-12-24). The checks after it stay as strict as before: a job that names no project is still
+# refused, never guessed (one project's text must not land in another), and a download keeps its slug as written, because that names a folder.
+tidy_job() {
+  jq --arg file "$(basename "$1")" '
+    def first_text(ks): . as $o | [ks[] | $o[.] | select(type=="string" and . != "")][0];
+    def known: ["ping","restart_heavy","update_worker","fetch_media","fetch_captions","fetch_transcript","fetch_clip","upload_vo","notify_claude","gh_workflow","gemini_alert"];
+    (([.action, .type, .job_type, .job] | map(select(type=="string" and (. as $x | known | index($x))))[0])
+      // (if .action == "comment" then "notify_claude" else null end)
+      // (if .action == null then (known | map(select(. as $k | $file | endswith("_" + $k + ".json"))) | .[0]) else null end)
+      // .action // "") as $a
+    | .action = $a
+    | .repo = ((first_text(["repo","project"]) // "") | sub("^.*/"; ""))
+    | if $a == "notify_claude" then
+        .slug = ((first_text(["slug","name","job"]) // ($file | sub("^[0-9]{8}_[0-9]{4}_"; "") | sub("(_notify_claude)?\\.json$"; ""))) | ascii_downcase | gsub("[^a-z0-9]+"; "-") | gsub("^-|-$"; ""))
+        | .issue = ((.issue // "") | tostring | gsub("[^0-9]"; ""))
+        | .task_type = (first_text(["task_type","task"]) // "review")
+        | .verdict = (first_text(["verdict","status"]) // "DONE")
+        | .doc_url = (first_text(["doc_url","from_gemini_url","from_gemini_doc","report_url","handoff_doc"]) // (if (.doc_id|type)=="string" then "https://docs.google.com/document/d/" + .doc_id else "" end))
+        | .summary = (first_text(["summary","notes","note","message","body"]) // "")
+      else . end' "$1" > "$1.new" 2>/dev/null && [ -s "$1.new" ] && mv "$1.new" "$1" || rm -f "$1.new"
+}
 
 lane_of() { case "$1" in fetch_*|upload_vo) echo heavy;; *) echo quick;; esac; }
 
@@ -132,18 +156,26 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
   STATUS=done
   if [[ "$ACTION" != ping && "$ACTION" != restart_heavy && "$ACTION" != update_worker ]]; then
     known_repo "$REPO" || { reject "unknown repo '$REPO'"; return; }
-    [[ "$ACTION" == gh_workflow || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
+    [[ "$ACTION" == gh_workflow || "$ACTION" == gemini_alert || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
   fi
   case "$ACTION" in
     ping)
       {
-        echo "STATUS=ONLINE"; echo "VERSION=v3"
+        echo "STATUS=ONLINE"; echo "VERSION=v3.1"
         echo "REMOTES=$(rclone listremotes </dev/null | tr '\n' ' ')"
         echo "YT_DLP=$(yt-dlp --version 2>/dev/null || echo missing)"
         echo "GH_AUTH=$(gh auth status >/dev/null 2>&1 && echo OK || echo NOT_LOGGED_IN)"
         echo "TERMUX_API=$(command -v termux-notification >/dev/null 2>&1 && echo OK || echo MISSING)"
         df -h "$HOME" | tail -n 1
       } | tee -a "$LOG_FILE" ;;
+
+    gemini_alert)  # the pool: a Gemini is silent, often because its screen waits for the owner's "Allow". Only numbers and a known project from the job.
+      local g mins; g=$(field '.gemini // ""'); mins=$(field '.minutes // 0')
+      [[ "$g" =~ ^[1-9]$ && "$mins" =~ ^[0-9]{1,4}$ ]] || { reject "gemini alert"; return; }
+      if [ "$mins" = 0 ]; then timeout 5 termux-notification-remove "gemini-$g" >/dev/null 2>&1; echo "Gemini $g answered." | tee -a "$LOG_FILE"
+      else echo "Gemini $g silent for $mins minutes." | tee -a "$LOG_FILE"
+        timeout 5 termux-notification --id "gemini-$g" --title "Gemini $g is waiting" --content "$REPO: no answer for $mins minutes. Open Gemini $g and check if it asks for Allow." \
+          --priority high --action "am start -a android.intent.action.VIEW -d https://gemini.google.com/app" >/dev/null 2>&1; fi; true ;;
 
     restart_heavy)  # a session frees a stuck download lane; its job goes back to the queue
       revive_heavy now 2>&1 | tee -a "$LOG_FILE" ;;
@@ -172,7 +204,7 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
       local dir dest; dir=$(mktemp -d "$WORK/tmp_subs.XXXXXX") || { STATUS=failed; return; }; dest="$(route "$REPO" 2)/transcripts/"
       safe_urls || return
       do_subs() {
-        logged yt-dlp --skip-download --write-subs --write-auto-subs --sub-lang "en.*,en" --convert-subs srt --no-playlist --no-progress \
+        logged yt-dlp --skip-download --write-subs --write-auto-subs --sub-langs "en-orig,en,hi-orig" --sleep-subtitles 5 --convert-subs srt --no-playlist --no-progress \
           -o "$dir/%(id)s_%(title).60B.%(ext)s" "${SAFE_URLS[@]}" || return 1
         logged rclone copy "$dir" "$dest" "${RCLONE_FLAGS[@]}" --include "*.srt" --include "*.vtt"
       }
@@ -238,13 +270,30 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
   esac
 }
 
+# A download that failed without being rejected comes back by itself, 20, 60 and 180 minutes later; after that it is really failed (2026-12-24).
+come_back() {
+  local n waits=(${BACK_MIN:-20 60 180}); [[ $STATUS == failed && $ACTION == fetch_* ]] || return 0
+  grep -q "^REJECTED" "$LOG_FILE" && return 0
+  mkdir -p "$WORK/later"; n=$(sed -n 1p "$WORK/later/$JOB" 2>/dev/null || echo 0); n=${n:-0}
+  if [ "$n" -ge "${#waits[@]}" ]; then rm -f "$WORK/later/$JOB"; return 0; fi
+  printf '%s\n%s\n' $((n + 1)) $(( $(date +%s) + waits[n] * 60 )) > "$WORK/later/$JOB"
+  echo "Trying this job again in ${waits[n]} minutes (time $((n + 1)) of ${#waits[@]})." | tee -a "$LOG_FILE"; STATUS=again
+}
+waiting() { [ -f "$WORK/later/$1" ] && [ "$(date +%s)" -lt "$(sed -n 2p "$WORK/later/$1")" ]; }
+
 finish() {  # log up, job out of running/
+  come_back
+  [ "$STATUS" = done ] && rm -f "$WORK/later/$JOB"
+  if [ "$STATUS" = failed ]; then
+    echo "$(TZ=IST-5:30 date '+%d %b %I:%M %p') IST  $JOB: $(grep -E 'REJECTED|ERROR|rror:|HTTP [45]' "$LOG_FILE" | tail -1 | cut -c1-170)" >> "$WORK/failures.txt"
+    tail -n 30 "$WORK/failures.txt" > "$WORK/failures.new" && mv "$WORK/failures.new" "$WORK/failures.txt"
+  fi
   wait_for_net
   timeout 600 rclone copyto "$LOG_FILE" "${QUEUE}logs/${JOB%.json}.log" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null
   local to=$STATUS; [ "$STATUS" = again ] && to=pending
   timeout 600 rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || say "could not move $JOB to $to/"
   say "Finished $JOB -> $STATUS"
-  case $STATUS in
+  [ "$ACTION" = gemini_alert ] || case $STATUS in
     done) notify_phone "Studio OK: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB} finished cleanly." "studio-$JOB" ;;
     failed) notify_phone "Studio FAILED: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB}: tap Termux or check Drive logs." "studio-$JOB" ;;
   esac
@@ -261,6 +310,7 @@ round() {  # one look at the queue: this lane's jobs, oldest first, caption list
   timeout 300 rclone copy "${QUEUE}pending" "$in" --include "*.json" --max-depth 1 --retries 2 </dev/null 2>/dev/null
   for f in "$in"/*.json; do
     [ -f "$f" ] || continue
+    tidy_job "$f"; waiting "$(basename "$f")" && continue
     ACTION=$(jq -r '.action // ""' "$f" 2>/dev/null); [ "$(lane_of "$ACTION")" = "$LANE" ] || continue
     if [ "$ACTION" = fetch_captions ]; then late+=("$f"); else mine+=("$f"); fi
   done
@@ -344,12 +394,14 @@ post_status() {
   {
     echo "Phone status, $(TZ=IST-5:30 date '+%d %b %Y %I:%M:%S %p') IST. Written every 2 minutes; if this time is old, the phone is offline or the worker stopped."
     for l in quick heavy; do alive $l && echo "Lane $l: RUNNING" || echo "Lane $l: STOPPED"; done
-    if [ -f "$WORK/busy_heavy" ]; then echo "Download lane: in a job, last sign of life $(( now - $(stat -c %Y "$WORK/beat_heavy" 2>/dev/null || echo "$now") )) s ago"; fi
+    if [ -f "$WORK/busy_heavy" ]; then j=$(cat "$WORK/busy_log" 2>/dev/null); echo "Download lane: in a job, last line $(( (now - $(stat -c %Y "$j" 2>/dev/null || echo "$now")) / 60 )) min ago: $(grep -h '^List: ' "$j" 2>/dev/null | tail -1), $(grep -hc '^== [0-9]' "$j" 2>/dev/null) asked in this round"; fi
     if command -v termux-battery-status >/dev/null; then echo "Battery: $(timeout 5 termux-battery-status 2>/dev/null | jq -r '"\(.percentage)% \(.status)"' 2>/dev/null)"; fi
     echo "Free space: $(df -h "$HOME" | awk 'END {print $4}')"
     echo "Now: $(timeout 60 rclone lsf "${QUEUE}running" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
     echo "Waiting: $(timeout 60 rclone lsf "${QUEUE}pending" --files-only </dev/null 2>/dev/null | tr '\n' ' ')"
-    echo "--- Worker log ---"; tail -n 40 "$DAEMON_LOG" 2>/dev/null
+    j=$(for x in "$WORK"/later/*; do [ -f "$x" ] && echo "$(basename "$x") at $(TZ=IST-5:30 date -d "@$(sed -n 2p "$x")" '+%I:%M %p') IST"; done | tr '\n' ' '); [ -n "$j" ] && echo "Coming back: $j"
+    [ -s "$WORK/failures.txt" ] && { echo "--- Last failures ---"; tail -n 6 "$WORK/failures.txt"; }
+    echo "--- Worker log ---"; tail -n 25 "$DAEMON_LOG" 2>/dev/null
     j=$(ls -t "$WORK/logs"/*.log 2>/dev/null | head -1); [ -n "$j" ] && { echo "--- Newest job log: $(basename "$j") ---"; tail -n 25 "$j"; }
   } 2>/dev/null | clean > "$f.new" && mv "$f.new" "$f"
   timeout 90 rclone copyto "$f" "${QUEUE}worker/status.txt" --retries 1 --contimeout 20s </dev/null 2>/dev/null || true
