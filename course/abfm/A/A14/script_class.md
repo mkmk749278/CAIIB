@@ -47,7 +47,7 @@ N009 · Akash learned at the real counter, with real money, while the customers 
 N010 · There are four kinds that they ask about. An apprentice stands beside a master for a fixed time, as with an electrician. That is one.
 > 3 C: "1. APPRENTICESHIP: with a master worker, prescribed period, skilled trades"
 
-N011 · In coaching, your own senior sits down with you. You agree on goals, and he looks how far you are. Often he already sees you on his own chair later.
+N011 · In coaching, your own senior sits down with you. You agree on goals, and he checks how far you have reached. Often he already sees you on his own chair later.
 > 3 C: "2. COACHING: a senior manager sets agreed goals, reviews, grooms a successor"
 
 N012 · With the internship, a college and a firm do it together. In the morning theory, in the afternoon the office.
@@ -95,7 +95,7 @@ N024 · The second and the third are mixed up most. In the test he had full mark
 N025 · The second. Learned, but not done.
 > 4 C: "Level 2: learning"
 
-N026 · Another man, Phillips, set one more step on top, in rupees. What comes back for each rupee? You take the benefit, and first you take the cost away from it.
+N026 · Another man, Phillips, added a fifth step, in rupees. Return on investment, R-O-I. What comes back for each rupee? You take the benefit, and first you take the cost away from it.
 > 4 C: "PHILLIPS, Level 5: ROI = (BENEFIT − COST) ÷ COST × 100"
 
 N027 · A course costs forty thousand, and it brings one lakh. So sixty thousand is left. Sixty by forty, that is one hundred and fifty per cent.
@@ -119,7 +119,7 @@ N032 · Forty came on the first day. Ten of them are missing on the second. So t
 
 ## Why do they stay?
 
-N033 · Mahesh went away for more money, says Harsha. Ranjani has another opinion. With more money you hold somebody for a year. If he sees no way up, he goes all the same.
+N033 · But all this training is wasted if people leave. Mahesh went away for more money, says Harsha. Ranjani has another opinion. With more money you hold somebody for a year. If he sees no way up, he goes all the same.
 > 5 C: "Pay rise alone = short-term · learning + career path = stays"
 
 N034 · If a new one comes, give her somebody from the first day on. Not her boss, but an experienced colleague whom she can ask everything, for a long time. That is a mentor. A coach works on one goal. A mentor looks at the whole person.
@@ -131,7 +131,7 @@ N035 · Tell people where the bank will grow, so that they can prepare. If they 
 N036 · And everybody should be welcome, also in the third week. If you hire five women and nobody talks to them at lunch, then they are gone in a year.
 > 5 C: "Diversity needs an INCLUSIVE climate → lower turnover"
 
-N037 · The pay itself must be fair inside the bank, and it must keep to the law. You can pay for time, or for what somebody achieves, or mix the two.
+N037 · The pay itself must be fair inside the bank, and it must follow the law. You can pay for time, or for what somebody achieves, or mix the two.
 > 5 C: "Pay: time-based · performance-based · hybrid · internal equity, unions, minimum wage law"
 
 N038 · Now one sentence of Ranjani which many bosses should hang on the wall. A bonus is for what you did last year. A promotion is for what you will be able to do.
@@ -140,13 +140,13 @@ N038 · Now one sentence of Ranjani which many bosses should hang on the wall. A
 N039 · The best seller becomes the boss of the sellers. And what have you got? You have lost a good seller, and you have a bad boss.
 > 5 S: an empty chair at the counter, a sad boss upstairs
 
-N040 · And ask in time. Most people ask only when somebody has already resigned, why are you going? That is the exit interview. But you can ask the good ones today, why are you still here, and what could drive you away?
+N040 · And ask in time. Most people ask only when somebody has already resigned, why are you going? That is the exit interview. But you can ask the good ones today, why are you still here, and what could drive you away? That is a stay interview.
 > 5 C: "EXIT interview: after resignation · STAY interview: good people, now, before it happens"
 
 N041 · Ranjani also has a list in her drawer. Next to each key chair there are two names, who could do it now, and who could in two years.
 > 5 C: "SUCCESSION PLANNING: key roles + readiness of (mainly internal) candidates"
 
-N042 · And if you must let people go? You know outplacement. They help with the letter and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent house.
+N042 · And if you must let people go, there is something called outplacement. They help with the letter and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent organisation.
 > 5 C: "OUTPLACEMENT: coaching for the CV, interview, networking · NOT a recruiter · protects reputation, morale of those who stay"
 
 N043 · How do you know at all whether you lose too many? You compare. With yourself, last year or with Gadag, this is internal benchmarking. With the bank across the street, external.
@@ -182,7 +182,7 @@ N051 · Third. Harsha takes this sheet and two others from other branches, and m
 N052 · And fourth. Akash reads the book and practises, until he no longer needs it. It has gone in, into his thumb. Internalisation.
 > 6 C: "I · INTERNALISATION: explicit → tacit (practise until it is yours)"
 
-N053 · Then it begins again from the front, but one floor higher. Hold on to the prefix. Ex, it comes out. In, it goes in.
+N053 · Then the cycle begins again, but one level higher. Hold on to the prefix. Ex, it comes out. In, it goes in.
 > 6 C: "EXternalisation: comes OUT · INternalisation: goes IN"
 
 N054 · A senior officer writes down for the first time how he smells a false balance sheet. And a trainee reads this until he does it alone. Which steps are they?
@@ -194,10 +194,10 @@ N055 · Externalisation, and then internalisation.
 N056 · If a bank does this with a system, one calls it knowledge management. Collect it, share it, use it again. A loan officer looks up how a similar case ended, and decides in one day instead of five.
 > 6 C: "KNOWLEDGE MANAGEMENT: create, collect, share, reuse · direct benefit: faster decisions from past cases"
 
-N057 · And knowledge has one thing which no machine has. If you share it, you have not less of it. But a computer programme alone does not do it. People must also want to share.
+N057 · And knowledge has one thing which no machine has. If you share it, you don't have any less of it. But a computer programme alone does not do it. People must also want to share.
 > 6 C: "Not used up by sharing (no diminishing returns) · needs CULTURE, not only IT"
 
-N058 · How much a house can take in depends on two things. What it knows already, and how hard it tries.
+N058 · How much an organisation can absorb depends on two things. What it knows already, and how hard it tries.
 > 6 C: "ABSORPTIVE CAPACITY = prior knowledge + intensity of effort"
 
 
@@ -212,7 +212,7 @@ N060 · Five disciplines. Each one wants to become better for himself. That is p
 N061 · You want the same thing together, shared vision. You think together, team learning. And the fifth holds all the others together. You see how your work touches the next room. Systems thinking.
 > 7 C: "… 3. SHARED VISION · 4. TEAM LEARNING · 5. SYSTEMS THINKING (the fifth, joins the others)"
 
-N062 · They like to tell you of a sick house, and you should find what is missing. Marketing blames production, production blames finance, and everybody sees only his own room.
+N062 · They like to describe a bank in trouble, and ask you what is missing. Marketing blames production, production blames finance, and everybody sees only his own room.
 > 7 C: "Departments blame each other, nobody sees the whole → missing discipline?" · H: 7 s
 
 N063 · Systems thinking.
@@ -309,7 +309,7 @@ N090 · Akash counts, and we do five short ones, quietly.
 > 10 S: Akash counts a bundle
 
 N091 · One. Who gave us the SECI model?
-> 10 C: "Q1. SECI model by?" · H: 4 s
+> 10 C: "Q1. SECI model by?" · H: 6 s
 
 N092 · Nonaka and Takeuchi.
 > 10 C: "Nonaka and Takeuchi"
@@ -332,7 +332,7 @@ N097 · Four. Which discipline did Senge call the fifth one?
 N098 · Systems thinking.
 > 10 C: "Systems thinking"
 
-N099 · Five. For what is a promotion, for the past or for the potential?
+N099 · Five. What is a promotion for, the past or the potential?
 > 10 C: "Q5. Promotion → past performance or potential?" · H: 5 s
 
 N100 · For the potential.
