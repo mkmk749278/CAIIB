@@ -1,6 +1,6 @@
-# A04 · "The others above a bank: Government, SEBI, IRDAI and co-operative control" · CLASS EDITION (r2, with cue sheet)
+# A04 · "The others above a bank: Government, SEBI, IRDAI and co-operative control" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 8 / 9 / 9
 - Syllabus: A1.6, A1.7, A1.8, A4.3 — Central Government powers under the RBI Act and BR Act, co-operative bank dual control and 2020/2025 amendments, sectoral regulators (SEBI, IRDAI, PFRDA, NABARD, IFSCA), and Competition Commission of India (CCI).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -42,7 +42,7 @@ N007 · Many people in town say that, and it is wrong. To own a bank is one thin
 
 N008 · But there is one letter that even the RBI has to open. Suppose that many finance companies have run dry. The Government thinks that the RBI should give them money at once, and the RBI is not so sure. Can Delhi order it?
 
-> 1 C: "Can the Central Government give the RBI an order?" · H: 4 s
+> 1 C: "Can the Central Government give the RBI an order?" · H: 2 s
 
 N009 · It can. Section seven of the RBI Act allows directions to the RBI, in the public interest. But look at the door before it. First the Government must consult the Governor.
 
@@ -66,7 +66,7 @@ N013 · One thing nobody can do. No creditor can go to a High Court and have the
 
 N014 · Vikrant holds up one letter that does not belong here at all. A policeman has arrested a man without a warrant, and his brother has gone to the court. How long may they keep him before a magistrate sees him?
 
-> 1 C: "Arrested without a warrant: how soon before the nearest magistrate?" · H: 5 s
+> 1 C: "Arrested without a warrant: how soon before the nearest magistrate?" · H: 2 s
 
 N015 · What does that have to do with banks, asks Vikrant? Very little. But it came in this very paper, so take the mark. Twenty-four hours, says the Constitution, in Article twenty-two. And the time for the journey is not counted.
 
@@ -94,7 +94,7 @@ N020 · You remember the big loan that nobody pays back. The RBI can tell a bank
 
 > 1 C: "BR Act s. 35AA: RBI directs IBC resolution ONLY after CG authorisation order"
 
-N021 · And when it sends the whole Board of a bank home, it consults the Central Government as well. You know that clock already. Six months at first, and twelve months in all.
+N021 · And when it sends the whole Board of a bank home, it consults the Central Government as well. You know that clock for a bank without its Board already. Six months at first, and twelve months in all.
 
 > 1 C: "BR Act s. 36ACA(1): RBI supersedes Bank Board (in consultation with CG) · 6 months, max 12 months · Administrator"
 
@@ -238,7 +238,7 @@ N055 · How often? Every quarter. In the old days it stood in clause forty-one o
 
 > 1 C: "Quarterly filing · Historically Clause 41 of Listing Agreement (SEBI Act 1992 has NO Section 41)"
 
-N056 · The SEBI Act has no section forty-one at all. Today the quarterly results stand in Regulation thirty-three of SEBI's listing regulations, LODR for short. If you see the old clause in an option, you know now what it means.
+N056 · The SEBI Act has no section forty-one at all. Today the quarterly results stand in Regulation thirty-three of SEBI's Listing Obligations and Disclosure Requirements, LODR for short. If you see the old clause in an option, you know now what it means.
 
 > 1 C: "Now governed by Regulation 33 of SEBI (LODR) Regulations, 2015 · Quarterly"
 
@@ -286,7 +286,7 @@ N066 · The other is in Bhimavaram in Andhra. Gosthani Commercial Bank is a priv
 
 > 1 C: "Case · Gosthani Commercial Bank (Bhimavaram, AP): Vasanti · bancassurance, NPS PoP, GIFT City IFSC"
 
-N067 · This week her bank wants to buy a payments firm for two thousand four hundred crore. And the same evening, the news says that the Government may order the RBI to help some finance companies.
+N067 · This week her bank wants to buy a payments firm for two thousand four hundred crore. And the same evening, the news says that the Government may give the RBI an order about loans to exporters.
 
 > 1 C: "Gosthani buys a payments firm: ₹2,400 cr · news: Government may direct the RBI"
 

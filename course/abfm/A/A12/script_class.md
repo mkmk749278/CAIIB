@@ -104,7 +104,7 @@ N026 · At the beginning there is always the plan, how many and what kind. Then 
 N027 · Then comes the first morning. You bring her to her chair. Here, this is yours. Placement. And then you take her around. This is Harsha, there is the water, and this is how we answer the telephone. Orientation, or induction.
 > 5 C: "4. PLACEMENT: puts the person on the post · 5. ORIENTATION / INDUCTION: introduces people, rules, workplace"
 
-N028 · And then you teach her the work itself. Training. If the paper wants only three phases, then they are recruitment, selection and training. If it writes, recruit, select, place, train, that is in order as well.
+N028 · And then you teach her the work itself. Training. If the paper wants only three phases, then they are recruitment, selection and training. And if it adds the chair before the training, that is in order as well.
 > 5 C: "6. TRAINING and development · 3 phases: RECRUITMENT → SELECTION → TRAINING · 4 steps: recruit → select → place → train"
 
 N029 · Placement and orientation are often exchanged. The one is the chair. The other is the walk through the house.

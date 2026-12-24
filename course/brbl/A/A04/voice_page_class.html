@@ -1,0 +1,150 @@
+<title>A04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + When the Central Government steps above the RBI + Where the Central Government steps inside the Banking Regulation Act + Co-operative banks and dual control (N001–N050)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N050", "text": "This morning the postman needed two hands in Puttur. Vikrant has put the letters on Mubina's table in a row, and he has noticed something. Only half of them come from the RBI. I thought that a bank has one boss, he says. But here is a ministry. Here is SEBI. Here is somebody with the word insurance in his name. And our own bank is not even open. They are only copies, says Mubina, from a cousin of mine in an old bank. But one day they will come to us too. Anasuya, you want to sell insurance at the counter. You want pension accounts, and shares on the stock exchange, and a branch in GIFT City. Every one of these wishes brings another sender. So let us open the letters one by one, and ask each time: who is this, and what may he tell a bank? That is our whole work today. And we begin with your question from last time, Anasuya, whether there is anybody above the RBI. The Government, says Anasuya at once. It owns the RBI, and it owns the big banks too. So the Government must be the main regulator of banks. Many people in town say that, and it is wrong. To own a bank is one thing, and to regulate it is another. The primary regulator of the banks is the RBI, for the Government's own banks as well. But there is one letter that even the RBI has to open. Suppose that many finance companies have run dry. The Government thinks that the RBI should give them money at once, and the RBI is not so sure. Can Delhi order it? It can. Section seven of the RBI Act allows directions to the RBI, in the public interest. But look at the door before it. First the Government must consult the Governor. He must be asked. He need not agree. Without that talk, there is no direction. In all other things the RBI is run by its own Board, and between two meetings by the Governor. And if the RBI does not do what the law asks of it? Then the Government can go very far. It can take the place of the Central Board itself. But within three months it must tell Parliament everything about it, in a full report. When the RBI's Board writes its own regulations, it needs the prior approval of the Government, and then they are printed in the Official Gazette. One thing nobody can do. No creditor can go to a High Court and have the RBI wound up like a company. The Companies Act stops at its door. Only the Central Government could close it, by its own order. Vikrant holds up one letter that does not belong here at all. A policeman has arrested a man without a warrant, and his brother has gone to the court. How long may they keep him before a magistrate sees him? What does that have to do with banks, asks Vikrant? Very little. But it came in this very paper, so take the mark. Twenty-four hours, says the Constitution, in Article twenty-two. And the time for the journey is not counted. There are two exceptions, an enemy alien, and somebody under a law of preventive detention. And now this letter goes back to the postman. Now a minister wants the RBI to help some finance companies, today. He signs the direction in the morning, and he tells the newspapers: we are, after all, the primary regulator of banks. Where did he go wrong, and how often? Twice. He did not consult the Governor first. And the primary regulator is the RBI. So much for the RBI and Delhi, says Mubina. But Delhi also has its hand in the Banking Regulation Act, our red book. In some places the RBI cannot move alone. You remember the big loan that nobody pays back. The RBI can tell a bank, take this borrower to the insolvency court. But it can do so only when the Central Government has authorised it by an order. And when it sends the whole Board of a bank home, it consults the Central Government as well. You know that clock for a bank without its Board already. Six months at first, and twelve months in all. Who writes the rules under this Act? Here the Government holds the pen, and it consults the RBI. Each rule then lies before Parliament for thirty days. Put the two side by side, because they are easy to exchange. In the RBI Act, the RBI writes the regulations, and the Government must approve them first. In the Banking Regulation Act, the Government writes the rules, after it has consulted the RBI. Now Anasuya's favourite word, an exemption. Can the RBI let one bank out of a rule of this Act? Not by itself. It recommends, and the Government grants. That is section fifty-three. For a bank or a branch in a Special Economic Zone, even the draft of such an exemption has to lie before Parliament for thirty days. And on the very worst day, the Act itself can be suspended. All of it, or a part. The RBI asks for it, and the Government does it, for up to sixty days. And if it is Sunday night, and Delhi does not pick up the phone? Then the Governor can do it alone, or a Deputy Governor whom he has named. But only for thirty days, and he must tell the Government at once. If it takes longer, the Government can add sixty days, and again sixty days, but never more than one year in all. And Parliament gets to see every extension. The last one is a shield. An officer of the RBI closes a branch because he honestly believes that it is right, and it was a mistake. Can he be sued? No. Whoever acts in good faith under this Act is protected, and so is the Government, and so is the RBI. It is Sunday night. A terrible flood, all lines are dead, and the Governor suspends the Act himself. Until when can that last? And with every extension that the law allows, what is the very last limit? Thirty days for the Governor alone. And one year is the end, whoever began it. Vikrant looks out of the window. Over there is the co-operative bank, he says. The manager is a friend of my father. He says that he has two mothers-in-law, the RBI and the Registrar. He must be joking. He is not, says Mubina, only the books say it more politely. They call it dual control. And of all the letters today, this is the one that the paper opens most often. Think of a child who goes to school. The parents gave it a name, and they decide where it lives. The teacher decides what it learns. For a co-operative bank, the Registrar is the parent: birth, name, management, and the end. The RBI is the teacher, and it looks after the banking. And which parent? That depends on how far it goes from home. If it works in one State only, it is registered under the co-operative law of that State, and the State's Registrar looks after it. If it works in more than one State, no single State can be its parent. Then a Central law takes it, the Multi-State Co-operative Societies Act of two thousand two, with a Central Registrar. The teacher is the same for both, the RBI. So look at this sentence from an old paper. The State Government has no control over co-operative banks. False. And its neighbour, the RBI alone regulates everything that a bank does. False too, and we come to that one soon. Anasuya thinks of the small village society behind the temple, that gives money for seeds. It must be the same there, she says. No, you met it with the red book. The Act does not touch it, and it does not touch the societies for long farm loans either. The price was that they do not call themselves a bank, and that nobody draws a cheque on them. But the city co-operative bank, the district one, and the State one, they are all in the red book, with a few changes that section fifty-six makes for them. In twenty twenty the teacher got a longer stick. Some co-operative banks had failed, and people stood in front of closed doors for months. Now the RBI can join a sick co-operative bank with a healthy one, and it need not freeze the accounts first. And a co-operative bank may not simply hang out a new name either. First the RBI changes the licence. In August twenty twenty-five something changed for the directors. A director of a co-operative bank may now sit for ten years without a break. Before, it was eight. This is not for the chairman, and not for a whole-time director. And for a bank like ours, asks Anasuya? For you it stays at eight. So ten for the co-operative bank, eight for the other one. The option will have both. Normally nobody may sit on the Boards of two banks. But a district co-operative bank sends one of its directors to the State co-operative bank above it. For him the law now makes an exception. And after the ten years? Can he go out for one week and come back? In a city co-operative bank, no. He has to stay away for three full years. A shorter break does not count, as if he had never left. That is the RBI's rule since May twenty twenty-six. And when nothing helps any more, there is the insurance of the deposits. The RBI can ask for the winding up of an insured co-operative bank. For example, it has lost its capital, or it cannot pay its debts, or it does harm to its depositors. And here is a quiet condition. Such a bank gets that insurance only if the law of its State lets the RBI put the management aside, for up to five years. So the parent must give the teacher some room. A co-operative bank from Belgaum opens its first branch in Goa. Its chairman says, nothing changes, we stay with our Registrar in Bengaluru. What do you tell him? And does the RBI go away now? He has crossed a border, so he comes under the Multi-State Act and the Central Registrar. And the RBI stays, for the banking."}]}, {"file": "part_2.mp3", "section": "SEBI, IRDAI, PFRDA, NABARD, and IFSCA + The Competition Commission of India + Case study: Margao and Bhimavaram + Five quick exam checks + Closing (N051–N092)", "turns": [{"speaker": "Teacher", "first": "N051", "last": "N092", "text": "Now your own wishes, Anasuya. The remaining letters. In all of them it is the same thing. The RBI watches the bank as a bank. But when the bank goes into another trade, it meets the watchman of that trade. You bring out the shares of a company, or you keep people's shares for them. That is the capital market, and there SEBI is the watchman. You sell life insurance at the counter, and the letter comes from IRDAI. You open pension accounts, the National Pension System. Then PFRDA writes to you. And who lets you buy and sell dollars? Many people tick SEBI there. It is the RBI, under FEMA, the law on foreign exchange. And on the day when Kumaradhara itself is on the stock exchange? Then you must show your figures to the public, even before the auditor has finished with them. How often? Every quarter. In the old days it stood in clause forty-one of the listing agreement. Past papers print it as section forty-one of SEBI, and that is a slip. The SEBI Act has no section forty-one at all. Today the quarterly results stand in Regulation thirty-three of SEBI's Listing Obligations and Disclosure Requirements, LODR for short. If you see the old clause in an option, you know now what it means. Here is one with a tractor on the stamp, says Vikrant. NABARD, the bank behind the farm loans. I suppose the RBI puts the Chairman there. The Central Government appoints him, says Mubina, and the Managing Director too. It consults the RBI, but the RBI does not appoint. And the last wish, GIFT City, says Anasuya. That is in Gujarat, so it is in India. So at least there it is the RBI again. On the map, yes. For the regulators, it is a place of its own. Inside an International Financial Services Centre, the RBI hands over its powers. There one single office watches banks, shares and insurance together, the International Financial Services Centres Authority. IFSCA. One envelope is left. It is still far away for you, says Mubina. Say that in ten years you are big, and you buy another firm that runs half of the payments in the country. Somebody has to ask whether that is good for everybody else. The Competition Commission of India, CCI. Its law is of two thousand two. But a law on paper is not yet a law in force. The part against secret agreements and against bullies in the market started only in May two thousand nine. In it sit a Chairperson and at least two other members, and six at the most. The Central Government appoints them. And when must you ask it? Since September twenty twenty-four, there is a simple mark. If you pay more than two thousand crore for a firm that has a real business in India, you must tell the CCI, even if the firm itself is still small. Now a five-mark case, with two boardrooms. One is in Margao. Chapora Co-operative Bank works in Goa and in Maharashtra, and its chairman Dattatreya says, for us there is only the RBI. Mohan has sat on that Board for ten years, until June twenty twenty-six. He wants to come back after one year. The other is in Bhimavaram in Andhra. Gosthani Commercial Bank is a private bank on the stock exchange. It sells life insurance, it opens pension accounts, and soon it will have a unit in GIFT City. Vasanti looks after the rules there. This week her bank wants to buy a payments firm for two thousand four hundred crore. And the same evening, the news says that the Government may give the RBI an order about loans to exporters. Question one. Dattatreya says, only the RBI. What has he forgotten, and which law is it? Dual control. His bank works in two States. So for registration and management it is under the Multi-State Co-operative Societies Act and the Central Registrar. The RBI has only the banking. Question two. Can Mohan come back after one year? No, he must stay away for three. One year counts as no break at all. Question three. Insurance, pension, GIFT City. Give Vasanti the three senders. IRDAI for the insurance, PFRDA for the pension, and IFSCA for GIFT City. Question four. The payments firm costs two thousand four hundred crore, and it has a big business in India. Is there one more letter to write? Yes, to the Competition Commission. The deal is above two thousand crore. Question five. The news at night. What must the Government do before it may give such an order? Consult the Governor. The table in Puttur is nearly empty, and Mubina asks five quick ones. First. How often does a listed bank give its unaudited results, and which regulation says so today? Every quarter, by Regulation thirty-three of SEBI's listing regulations. Clause forty-one was the old one. Second. A friend says, the RBI picks the Chairman of NABARD. Is he right? No. The Central Government picks him, and it only consults the RBI. Third. A village society gives seed loans. When does it stay out of the Banking Regulation Act? When it does not call itself a bank, and nobody can draw a cheque on it. Fourth. The Government has taken over the place of the RBI's Central Board. How soon must Parliament get the report? Within three months. And a court cannot wind up the RBI, only the Government can. And the fifth, the one from the wrong envelope. Arrested without a warrant. How many hours until the magistrate, and does the road count? Twenty-four hours, and the road does not count. So look at the table once more. In the middle lies the RBI, the primary regulator. Above it is a thin line to Delhi, which may direct it, but only after a talk with the Governor. On the left is the co-operative bank, with a parent and a teacher. And on the right lie the letters for everything that is not banking. SEBI for shares and IRDAI for insurance. PFRDA for pensions. IFSCA for GIFT City, and the Competition Commission when you grow too big. At your own counter there is something that is not a bank product. Take the form in your hand, and turn it over. Which watchman's name is on it? Anasuya counts the envelopes and sighs. All these people can write to me, she says, and I do not even have a bank yet. That is true, says Mubina. And there is only one letter that can change it. She takes an empty form from the drawer, and on top it says, application for a licence. Next time we fill it in."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
