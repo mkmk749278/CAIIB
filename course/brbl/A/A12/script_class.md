@@ -3,7 +3,7 @@
 - Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan; the fraud rules read in RBI/2026-27/167 (24 June 2026, for transactions from 1 January 2027), the Internal Ombudsman rules in the Directions of 14 January 2026
 - Syllabus: A3.6, A3.7, A3.9 — Payment and settlement systems; internet banking; Banking Ombudsman.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
-- Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), the flower seller Girija; see `story_A.md`. Case: Nagavali Commercial Bank, Srikakulam (Usha, Naresh).
+- Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), the flower seller Girija; see `story_A.md`. Case: Mahendragiri Commercial Bank, Srikakulam (Usha, Naresh).
 - Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
@@ -198,10 +198,10 @@ N057 · The second one.
 > 6 C: "Refusal of a loan = commercial decision · no reply after 30 days = maintainable"
 
 
-## Case: Nagavali Commercial Bank, Srikakulam
+## Case: Mahendragiri Commercial Bank, Srikakulam
 
-N058 · Now for five marks to Srikakulam. The Nagavali Commercial Bank has forty outlets. Usha works in customer service, and today is a day in February twenty twenty-seven.
-> 7 C: "Case · Nagavali Commercial Bank, Srikakulam · 40 outlets · Usha · February 2027"
+N058 · Now for five marks to Srikakulam. The Mahendragiri Commercial Bank has forty outlets. Usha works in customer service, and today is a day in February twenty twenty-seven.
+> 7 C: "Case · Mahendragiri Commercial Bank, Srikakulam · 40 outlets · Usha · February 2027"
 
 N059 · Naresh, a teacher, sees that twelve thousand rupees are missing. There was a break-in at a payment company. He did nothing wrong, and the bank did nothing wrong. He reports it on the fourth day.
 > 7 C: "Naresh: ₹12,000 lost · breach at a payment company · reported on day 4"
@@ -290,7 +290,7 @@ N084 · And the way of a complaint. Where first, how long do you wait, and how l
 N085 · To the bank. Thirty days. And then ninety.
 > 9 M: "PSS Act: RBI authorises, final, s. 25 | PRB | view-only tell, transactional ask | bank / third party 5 days / customer until report | 85%, max ₹25,000 | IO: 10+ outlets | RB-IOS 2026: 30, 90, ₹30 lakh, ₹3 lakh"
 
-N086 · Save one number in your phone tonight, and in your mother's phone too. One nine three zero.
+N086 · Save one number in your phone today, and in your mother's phone too. One nine three zero.
 > 9 C: "Your task: save 1930"
 
 N087 · Vikrant has the application for the app ready. Under it he writes a sentence of his own. We never ask for a number on the phone. Girija reads it, letter by letter, and nods.

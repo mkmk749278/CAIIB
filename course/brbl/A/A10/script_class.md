@@ -239,7 +239,7 @@ N067 · And which things allow only the queue?
 N068 · Safe custody and the locker.
 > 9 M: "Nominee receives, heirs keep rights | individuals, minor + appointee | 4 since 1 Nov 2025 | deposits: simultaneous (100%) or successive | custody, locker: successive, inventory | only a court order stops the bank | NBFC: 1"
 
-N069 · This evening, look into your own accounts. Is there a name on the line? And is this person still the right one? Many people find an old name there.
+N069 · After this class, look into your own accounts. Is there a name on the line? And is this person still the right one? Many people find an old name there.
 > 9 C: "Your task: check the nominee in your own accounts"
 
 N070 · Seethamma writes slowly. Vanaja, sixty. Venkatesh, forty. Then she gives the pen back and says, she cooks, and he telephones. That is fair.
