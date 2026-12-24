@@ -32,7 +32,7 @@ N005 · A bailment only means, I give you a thing, and you'll give it back to me
 N006 · Must the bank carry forty tons of fish to the counter for that?
 > 2 C: "Goods must be carried to the bank?" · H: 4 s
 
-N007 · No. The key is enough. Whoever has the key of the store has the goods. That is constructive possession.
+N007 · No. The key is enough. Whoever has the key of the store has the goods. That is called constructive possession.
 > 2 C: "ACTUAL or CONSTRUCTIVE possession: KEY of the godown · WAREHOUSE RECEIPT"
 
 N008 · A borrower gives the bank the key of his godown. What has come about?
@@ -80,7 +80,7 @@ N020 · Not without an agreement. And for a new loan, which she takes afterwards
 N021 · For that, yes. It is presumed that both meant it so.
 > 3 C: "✓ SUBSEQUENT advances: PRESUMED"
 
-N022 · Older, no. Later, yes. Unless the contract says something else.
+N022 · Older, no. Later, yes. Unless the contract says something else. That is the rule for everybody who takes a pledge. Bankers have one right more, the lien, and it gets a class of its own.
 > 3 C: "PRIOR debt ✗ · LATER advance ✓"
 
 N023 · And if some of the fish goes bad in the bank's hands? Must the bank pay for it?
@@ -212,7 +212,7 @@ N059 · Question four. The auction is on Friday at eleven. On Friday at ten, Gil
 N060 · No. He gets his ropes.
 > 8 C: "✓ before ACTUAL SALE"
 
-N061 · Question five. He still owes the bank three lakh from an older loan, and nothing was agreed on that. May Zohra keep the ropes for it?
+N061 · Question five. He still owes the bank three lakh from an older loan, and nothing was agreed on that. By the law of pledge alone, may Zohra keep the ropes for it?
 > 8 C: "5. Older loan of ₹3 lakh, no agreement → retain?" · H: 6 s
 
 N062 · No.
