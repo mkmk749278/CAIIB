@@ -33,7 +33,7 @@ N005 · A bank's owed ninety lakh, and fifteen lakh interest on top. Does the in
 N006 · One crore five lakh. Yes, it counts.
 > 2 B: "₹1.05 crore ≥ 1 ✓ · principal + interest"
 
-N007 · For small firms there's an easier way of its own, the pre-packaged one. For that it's ten lakh. We'll come to it next time. So for the big door it's how much?
+N007 · For small firms there's an easier way of its own, the pre-packaged one. For that it's ten lakh. It gets a class of its own soon. So for the big door it's how much?
 > 2 C: "PRE-PACKAGED, MSME: ₹10 lakh · CIRP: ₹ ?" · H: 4 s
 
 N008 · One crore.
