@@ -21,10 +21,12 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
 ("Power", "Rail"), read them with their unit's name.
 
-## Where the scripts stand (24 Dec 2026, 11:15 PM IST)
-- PPB LOCKED: A01, A01b, A02. A03, A03b, A04: one of two final listens in (9 / 9 / 9.5 / 9; 8.5 / 9 / 9 / 9; 8 / 8.5 / 9 / 8.5), its fixes made; lock when the other one is 8+.
-- Second pass ("bring to life") with Gemini: A04b, A05, A05b, A06, A06b, A07, A08, A08b, A09, A09b, A10. First drafts waiting in the queue: A11, A11b, A12, A12b, A13. Then A14 to A24b, B, C, D.
+## Where the scripts stand (25 Dec 2026, 12:01 AM IST)
+- PPB LOCKED: A01, A01b, A02, A03b, A04. A03: one of two final listens in (9 / 9 / 9.5 / 9); lock when r2b is 8+.
+- Rewritten live by Claude (c2), first two listens asked: A04b, A05, A06. How: `tasks/clean_cues.py`, then a line file for `tasks/edit_lines.py`, then `tasks/own_pass.sh` (checks, withdraws Gemini's second-pass job, queues the listeners). Then `take_fixes.py`, second listens, `lock.py`.
+- Drafts that still need the live rewrite (asked from Gemini, slow; Claude does the next one by hand if no answer): A05b, A06b, A07, A08, A08b, A09, A09b, A10. First drafts asked: A11; waiting: A11b, A12, A12b, A13. Then A14 to A24b, B, C, D.
 - To lock a class: `tasks/lock_check.py` (every past question against the final words), `script_check.py`, two fresh listeners at 8+, `tasks/lock.py` (status line and greetings row).
+- Open proof: A06, 50 partners (Companies (Miscellaneous) Rules 2014, Rule 10): official text not seen yet.
 - IE & IFS captions: all videos are down from the phone. Batches 1 to 8, 11, 13, 14 in and checked (3,292 rows, no wrong marks); 9, 10, 12, 15, 16, 17 with Gemini; 18 to 24 waiting.
 - AFM captions: the phone is still fetching.
 - RBWM: bank closed; pattern and proof 9 to 11 open; then the class plans.

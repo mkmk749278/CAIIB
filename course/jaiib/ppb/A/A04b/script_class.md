@@ -1,411 +1,411 @@
 # A04b · "KYC: video onboarding, the central registry, watching the account" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 (24 Dec 2026)** · Gemini 3 draft · 11 of 11 past questions, 24 of 24 facts · `script_check.py` PASS
+- Status: **c2, live rewrite by Claude on a Gemini draft**
 - Syllabus: A3.1–A3.5 (Steps 4–8 of A04: V-CIP, periodic KYC updation & PEPs, wire transfers, stale instruments, DD cash rule, PAN & UCIC, CKYCR, transaction monitoring, MLM accounts, Highly Suspicious Account SOP).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Savithri (software engineer from Hosapete working in Bengaluru), Nagaraj (local hardware shop owner). Case: Netravati Commercial Bank, Mangaluru: Pradeep (officer), Hema, Firoz, Sudhakar.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Savithri (software engineer from Hosapete working in Bengaluru), Veeresh (local hardware shop owner). Case: Netravati Commercial Bank, Mangaluru: Rohan (officer), Hema, Firoz, Sudhakar.
 - Greeting / goodbye: fresh for A04b (not in greetings.md).
 
 ---
 
 ## Warm-up
 
-N001 · Good to have you back at Kadamba Bank in Hosapete. In the previous class on Know Your Customer, or KYC, Keerthana sorted out the six officially valid documents, the beneficial owners, and the caps on small accounts and one-time password Aadhaar accounts.
+N001 · It is ten in the morning at Kadamba Bank in Hosapete, and today our first customer is not even in the town. Good to see you again.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · This morning, Keerthana's phone rings at the desk. It is Savithri, a schoolteacher's daughter from Hosapete who now works in Bengaluru.
+N002 · Keerthana's phone rings. It is Savithri. She grew up two streets from the branch, and now she writes software in Bengaluru.
 
 > 1 C: "Kadamba Bank, Hosapete · Savithri calls from Bengaluru"
 
-N003 · Savithri opened a deposit account with us last year using only a one-time password on Aadhaar. Now her balance is touching one lakh rupees, and she cannot take leave to travel to Hosapete for full verification.
+N003 · Last year she opened an account with us from her phone, with only an OTP on her Aadhaar. You remember the two limits of such an account: one lakh rupees, and one year. Her balance is already close to one lakh, and she gets no leave to come home.
 
 > 1 C: "OTP Aadhaar e-KYC: Rs 1 lakh cap · Savithri cannot visit Hosapete"
 
-N004 · Keerthana looks at Gowri, the branch manager. Do we have to freeze her account, she asks. Gowri shakes her head. We bring the counter to her phone, over a live video call.
+N004 · Must we stop her account, asks Keerthana. No, says Gowri. If she cannot come to the counter, the counter goes to her. How would you check a person whom you see only on a phone screen?
 
 > 1 C: "How to complete full KYC without visiting the branch?" · H: 3 s
 
 ## Video-Based Customer Identification Process
 
-N005 · That video call has an official name: the Video-Based Customer Identification Process, or V-CIP. The Reserve Bank of India treats a completed V-CIP at par with face-to-face customer verification.
+N005 · That call has a long name: the Video-based Customer Identification Process, V-CIP. And RBI gives it full value. A V-CIP done properly is as good as standing in front of us.
 
 > 1 C: "V-CIP = Video-Based Customer Identification Process · at par with face-to-face KYC"
 
-N006 · Because the officer cannot touch the paper or see the room, every step is tightly guarded. A specially trained bank official runs the call on a live, encrypted audio-video link with a check that the person is genuinely present.
+N006 · But think of what we lose on a video. We cannot touch her card, and we cannot see who else is in the room. So the call is guarded. Only a specially trained officer of the bank may do it. The line is live and encrypted. And the system checks that a living person sits there, not a photograph.
 
 > 1 C: "Specially trained official · live encrypted video · liveness check"
 
-N007 · Banks use V-CIP for three jobs. First, onboarding new customers such as individuals, proprietors, or authorised signatories and beneficial owners of companies and firms. Second, converting one-time password Aadhaar accounts like Savithri's. Third, periodic KYC updation.
+N007 · What may we use it for? For a new customer, and that can also be the person who signs for a company or a firm. For Savithri's case, when an OTP account must become a full one. And for the KYC update that every customer needs from time to time.
 
 > 1 C: "Three uses: 1. New onboarding · 2. Converting OTP e-KYC · 3. Periodic re-KYC"
 
-N008 · Now follow the five steps of Savithri's call in order, because the sequence itself has come up in past exams.
+N008 · Now Gowri starts the call, and we go with her. Five steps, always in this order. The order itself has come up in past exams.
 
 > 1 C: "Five steps of V-CIP in order"
 
-N009 · Step one: the bank obtains the customer's identity document or offline Aadhaar XML file or quick-response, or QR, code, along with her current address. An XML file is simply a digitally signed computer file downloaded from the Aadhaar website.
+N009 · Before anything else, the papers. Savithri sends an identity document, or her offline Aadhaar, and tells her present address. Offline Aadhaar is a small signed file that she downloads herself. They call it the XML file, or there is a QR code.
 
 > 1 C: "Step 1: Obtain OVD or offline Aadhaar XML/QR + current address"
 
-N010 · Why is there a freshness limit on that Aadhaar file? Because an old download could hide a changed address or a tampered file. So the offline Aadhaar XML or QR code must not be older than three working days.
+N010 · When did you download this file, asks Gowri. Last month, says Savithri. Then please do it once more. The file may not be older than three working days, because in a month an address can change.
 
 > 1 C: "Offline Aadhaar XML/QR: not older than 3 working days"
 
-N011 · Step two: during the live audio-visual call, the officer confirms Savithri's financial and KYC profile. Step three: Savithri holds up her Permanent Account Number card, or PAN card, to the camera, and the bank captures a clear image of it.
+N011 · Second step, they talk. What work do you do, how will you use the account? Gowri confirms her profile, live on the call. Third step: please hold your PAN card up to the camera. And the bank takes a clear picture of it.
 
 > 1 C: "Step 2: Confirm profile live · Step 3: Capture clear PAN image"
 
-N012 · What if Savithri has an electronic PAN, called e-PAN? Then she need not hold up a physical card, and the bank verifies the e-PAN directly from the issuing authority's database or DigiLocker. But a printed paper copy of an e-PAN or any electronic document is never valid.
+N012 · Savithri has no card, she has an e-PAN on her phone. That is fine, the bank checks it in the database of the office that issued it. Then she says, wait, I will print it for you. No, says Gowri. A printout of an electronic document is not accepted on a video call. Anybody can edit a file and print it.
 
 > 1 C: "e-PAN verified from issuing database/DigiLocker · printed copy of e-PAN is INVALID"
 
-N013 · Step four: the officer matches Savithri's live photograph and spoken details against her Aadhaar or identity record. Step five: before Savithri's account becomes operational, the completed video file goes through concurrent audit, which is an independent check done right away by another auditor.
+N013 · Fourth step: Gowri compares the face on the screen with the photograph in the Aadhaar record, and the details with what Savithri has said. And the fifth step does not belong to Gowri at all. The recording goes to an auditor. That is the concurrent audit.
 
 > 1 C: "Step 4: Match live photo & details · Step 5: Concurrent audit BEFORE account turns operational"
 
-N014 · Keerthana asks why the bank cannot let Savithri use the account right after the call. Because if a fake video slipped past one tired officer, money would vanish before anyone noticed. Concurrent audit is the second pair of eyes.
+N014 · Is my account ready now, asks Savithri. Not yet. It becomes operational only after the concurrent audit. Why wait, asks Keerthana. Because one tired officer can be fooled. For two pairs of eyes it is much harder.
 
 > 1 C: "Account operational ONLY after concurrent audit"
 
-N015 · Three more guardrails protect the video call under the RBI Commercial Banks Know Your Customer Directions of twenty twenty-five. First, Savithri must be physically located inside India, verified by live Global Positioning System, or GPS, location tagging and an Indian internet protocol address.
+N015 · So those are the steps. And what can spoil the call? First, the place. Savithri must sit in India. The live location on her phone must show it, and the internet address of her phone must be an Indian one.
 
 > 1 C: "Customer must be physically in India (live GPS + Indian IP)"
 
-N016 · Any connection coming from an internet address outside India, or from a spoofed address hiding the real location, must be blocked at once.
+N016 · What if the address is from abroad, or if somebody hides the true address behind a false one? Then the system must block the call.
 
 > 1 C: "Foreign IP or spoofed IP = BLOCK immediately"
 
-N017 · Second, if the officer notices anyone prompting Savithri off camera, the bank must reject the account opening right away. Prompting often means someone else is coaching a dummy account holder.
+N017 · Second, a whisper. Suppose Gowri asks, what is your date of birth, and a voice behind the camera gives the answer. That is prompting. The bank must reject the account, because somebody else may be running it.
 
 > 1 C: "Any prompting at customer end = REJECT account opening"
 
-N018 · Third, all V-CIP data and video recordings must be stored exclusively in India, and preserved for five years after the business relationship ends. And whenever Aadhaar authentication is not required for a paper copy, the Aadhaar number must be blacked out, or redacted.
+N018 · And third, the recording. It stays in India, on servers in India, and it is kept for five years after the customer has left the bank. One thing more, for paper copies: if Aadhaar is not being authenticated, the number on the copy must be blacked out.
 
 > 1 C: "V-CIP recordings: stored in India · kept 5 years after relationship ends · redact Aadhaar when auth not needed"
 
-N019 · Let us check this right away. An Indian citizen working in Dubai joins a V-CIP call using a virtual private network that shows a Mumbai internet address, and holds up a printed sheet of his e-PAN. Can the bank open the account?
+N019 · Try one. An Indian working in Dubai joins the call. His VPN shows an address in Mumbai, and he holds a printed sheet of his e-PAN up to the camera. What is wrong here?
 
-> 1 C: "Check: Customer in Dubai on VPN + printed e-PAN · Can bank open?" · H: 6 s
+> 1 C: "Caller in Dubai · VPN shows Mumbai · printed e-PAN: what is wrong?" · H: 8 s
 
-N020 · No, for two separate reasons. First, the customer is outside India on a spoofed internet address, which the system must block. Second, a printed copy of an e-PAN is invalid in V-CIP.
+N020 · Two things. He is not in India, and his address is a false one, so the call must be blocked. And a printed e-PAN is not accepted on a video call.
 
 > 1 C: "No: 1. Outside India / spoofed IP blocked · 2. Printed e-PAN is invalid"
 
 ## Keeping KYC fresh and spotting foreign political risk
 
-N021 · Savithri's account is now fully verified. Keerthana closes the folder and says, good, we never have to check her papers again. Thimmaiah laughs from the next chair. People move houses, change jobs, and change risk levels, he says.
+N021 · Two days later the audit is over, and Savithri's account is a full one. Good, says Keerthana, so we never have to ask her again. Thimmaiah laughs. And if she marries, moves to Pune, and starts exporting software?
 
 > 1 C: "Why KYC cannot be a one-time check"
 
-N022 · That is why banks must do periodic KYC updation. How often depends on the risk group the customer sits in, and there are three groups.
+N022 · People change, so the bank must check again. That is called periodic updation of KYC. How often? That depends on the risk.
 
 > 1 C: "Periodic KYC updation: 3 risk groups"
 
-N023 · First, high-risk customers must be updated at least once every two years. Second, medium-risk customers once every eight years. Third, low-risk customers once every ten years.
+N023 · The higher the risk, the sooner we ask. High risk, at least once in two years. Medium risk, once in eight years. Low risk, once in ten. Two, eight, ten.
 
 > 1 C: "Re-KYC: High risk = 2 yrs · Medium = 8 yrs · Low = 10 yrs"
 
-N024 · Keerthana asks what happens if a customer simply forgets her due date. A bank cannot freeze an account out of the blue. Before the due date, the bank must send at least three advance intimations, and at least one of those three must be by letter.
+N024 · And we must tell the customer before the date, not after it. At least three times. And one of the three must be a letter on paper, because not everybody reads a message on the phone.
 
 > 1 C: "Before due date: at least 3 advance intimations · at least 1 by letter"
 
-N025 · Speaking of high risk, Gowri points to one special group called Politically Exposed Persons, or PEPs. Under RBI KYC rules, a PEP is a person entrusted with prominent public functions by a foreign country.
+N025 · Some people are watched more closely for another reason. Think of a minister of a foreign country who wants an account with us. He is a Politically Exposed Person, a PEP: somebody to whom a foreign country has given an important public office.
 
 > 1 C: "PEP = prominent public functions in a FOREIGN country (not domestic)"
 
-N026 · Notice that word: foreign. Domestic Indian politicians are not PEPs under RBI's KYC Directions. Because foreign public office carries higher corruption and cross-border money-laundering risk, opening or continuing a PEP account needs senior management approval and ongoing enhanced monitoring.
+N026 · Did you hear the word foreign? In RBI's KYC rules our own ministers are not PEPs. And why such care? Because a high office abroad can bring bribe money across the border. So senior management must approve the account, and the bank keeps watching it.
 
 > 1 C: "PEP account: senior management approval + ongoing enhanced monitoring"
 
-N027 · Try two quick questions on this. A State legislator in Karnataka walks into Kadamba Bank to open a savings account. Is he a PEP under RBI KYC rules? And for a low-risk schoolteacher, how many years before her periodic KYC falls due?
+N027 · Two questions for you. A member of the Karnataka legislature opens a savings account here. Is he a PEP under RBI's rules? And a schoolteacher, low risk, gave her KYC in twenty twenty. By which year must it be updated?
 
-> 1 C: "Check: 1. Karnataka MLA = PEP? · 2. Low-risk re-KYC period?" · H: 8 s
+> 1 C: "Karnataka MLA: a PEP? · Low-risk teacher, KYC in 2020: next by?" · H: 8 s
 
-N028 · First, no: under RBI KYC Directions, PEP covers foreign public officials, not domestic politicians. Second, ten years for a low-risk customer.
+N028 · He is not a PEP, because his office is Indian, not foreign. And the teacher has time till twenty thirty, ten years.
 
-> 1 C: "1. No (foreign officials only) · 2. Every 10 years"
+> 1 C: "Not a PEP (foreign office only) · Low risk: 10 years → 2030"
 
 ## Wire transfers, stale cheques, cash drafts, PAN and UCIC
 
-N029 · Just before lunch, Nagaraj, who runs a hardware shop near the market, walks up to Keerthana's window. He has four errands today, and each one triggers a daily counter rule.
+N029 · Just before lunch Veeresh comes in. He has a hardware shop near the market, he has four errands, and he is in a hurry.
 
-> 1 C: "Nagaraj (hardware shop owner): 4 errands at the counter"
+> 1 C: "Veeresh (hardware shop owner): 4 errands at the counter"
 
-N030 · First, Nagaraj wants to send money electronically for a cousin who has no account with Kadamba Bank. An electronic transfer carried out on behalf of a sender, called the originator, through a financial institution to put funds with a receiver, called the beneficiary, is a wire transfer.
+N030 · Send thirty thousand rupees to my cousin's landlord, he says. My cousin has no account with you, but here is his cash. Now, any electronic payment that a bank sends on behalf of one person to another is a wire transfer. The person who sends is the originator, and the person who receives is the beneficiary.
 
 > 1 C: "Wire transfer = electronic transfer from originator to beneficiary via a financial institution"
 
-N031 · Why does RBI care who sent a wire transfer? Because criminals love moving cash through walk-in transfers without leaving a name. So full originator and beneficiary information is compulsory in three situations.
+N031 · Must the two names travel with the money? Often yes, because a thief loves a payment without a name.
 
 > 1 C: "Full originator + beneficiary info required in 3 cases"
 
-N032 · First, all cross-border wire transfers, regardless of the rupee amount. Second, all domestic wire transfers made by existing account holders. Third, walk-in or non-account-holder domestic wire transfers of fifty thousand rupees and above.
+N032 · If the money crosses the border, always, even for one rupee. If the sender has an account with us, also always. And if he has no account, like the cousin, and the money stays in India, then from fifty thousand rupees upwards.
 
 > 1 C: "1. ALL cross-border · 2. ALL account-holder domestic · 3. Walk-in domestic >= Rs 50,000"
 
-N033 · Hear that threshold clearly, because a common wrong option claims it is five lakh rupees. The rule is fifty thousand rupees, and deliberately splitting a larger transfer into smaller pieces below fifty thousand rupees to dodge the rule, called structuring, is strictly banned.
+N033 · In the exam they put five lakh there. It is fifty thousand. And nobody may cut one big payment into small pieces to stay below the line. That is called structuring, and it is prohibited.
 
 > 1 C: "Threshold = Rs 50,000 (NOT Rs 5 lakh) · structuring below Rs 50,000 is prohibited"
 
-N034 · What if a walk-in domestic transfer below fifty thousand rupees does not carry full originator data and another bank or authority asks for it? The bank must make that information available within three working days of receiving the request.
+N034 · So the cousin's thirty thousand may go without the full details on it. But if the other bank or an authority asks for them, we must give them within three working days.
 
 > 1 C: "Walk-in domestic without full data attached: furnish within 3 working days of request"
 
-N035 · And in a cross-border wire transfer, if technical limits stop the originator details from staying attached to a linked domestic transfer, the intermediary bank must preserve those records for at least five years.
+N035 · There is one more case, between two countries. The money arrives from abroad with all the names, but the old system inside India cannot carry them further. Then the bank in the middle must keep those details itself, for at least five years.
 
 > 1 C: "Intermediary bank (technical limit on cross-border info): keep records >= 5 years"
 
-N036 · Let us check Nagaraj's cousin right away. A walk-in customer with no account asks to send thirty thousand rupees by National Electronic Funds Transfer, or NEFT, in the morning and another thirty thousand rupees that afternoon to the very same person, saying each slip is below fifty thousand. Must the bank collect full originator details?
+N036 · In the afternoon the cousin is back. Another thirty thousand to the same landlord, please. Each slip is below fifty thousand, he says. Does Keerthana need the full details now?
 
-> 1 C: "Check: Walk-in sends Rs 30,000 + Rs 30,000 same day to same person · Full originator info?" · H: 5 s
+> 1 C: "Walk-in · ₹30,000 in the morning + ₹30,000 in the afternoon, same receiver · full details?" · H: 6 s
 
-N037 · Yes. The two transfers are structured to total sixty thousand rupees, which crosses fifty thousand, so full originator and beneficiary information is mandatory.
+N037 · Yes. It is one payment in two pieces, sixty thousand together, and that is over the line.
 
 > 1 C: "Yes: structured transfers totalling Rs 60,000 >= Rs 50,000"
 
-N038 · Now Nagaraj's second errand. He pulls a folded cheque out of his pocket dated four months ago and asks for cash. Thimmaiah hands it right back.
+N038 · Second errand. Veeresh finds a cheque in his shirt pocket. It is four months old. Can I still get the money, he asks. Thimmaiah gives it back to him.
 
-> 1 C: "Nagaraj's 4-month-old cheque"
+> 1 C: "Veeresh's 4-month-old cheque"
 
-N039 · Banks must not pay cheques, demand drafts, pay orders, or banker's cheques presented more than three months after the date written on the instrument. An old book says six months; that changed in April twenty twelve.
+N039 · A cheque lives for three months from the date written on it. The same goes for a demand draft, a pay order and a banker's cheque. After that the bank must not pay. An old book says six months. That was changed in April twenty twelve.
 
 > 1 C: "Stale after 3 months (cheque, DD, PO, BC) · old rule: 6 months prior to Apr 2012"
 
-N040 · Nagaraj also hands over an account payee cheque drawn in his brother's name and asks Keerthana to put it into Nagaraj's own account. No, says Gowri. A bank must never collect an account payee cheque for anyone other than the named payee.
+N040 · He tries another one. This cheque is for my brother, and it is crossed account payee. Put it into my account, we are one family. No, says Gowri. Account payee means only the person named on the cheque.
 
 > 1 C: "Account payee cheque: collect ONLY for the named payee"
 
-N041 · There is just one narrow exception. A bank may collect an account payee cheque up to fifty thousand rupees for a co-operative credit society that holds an account with the bank, when the society's own members are the payees.
+N041 · Is there no exception at all? One, and it is small. Some people have an account only in a co-operative credit society. If the cheque is for such a member, the society's bank may collect it for the society, up to fifty thousand rupees.
 
 > 1 C: "Sole exception: up to Rs 50,000 for co-operative credit society customers (constituents = payees)"
 
-N042 · Third errand. Nagaraj places sixty thousand rupees in cash on the counter to buy a demand draft for a cement supplier. Keerthana stops him.
+N042 · Third errand. He puts sixty thousand rupees in cash on the glass. A demand draft for my cement supplier, please.
 
 > 1 C: "Rs 60,000 cash for a demand draft?"
 
-N043 · Any remittance of fifty thousand rupees and above must be paid by debiting a bank account or by cheque, never in cash. This covers demand drafts, mail or telegraphic transfers, NEFT, Immediate Payment Service or IMPS, and traveller's cheques.
+N043 · Take the cash back, says Keerthana, and pay from your account. From fifty thousand rupees upwards, a draft may not be bought with cash. An NEFT, an IMPS and a traveller's cheque also may not. The money must come from an account or by a cheque, so that it leaves a trail.
 
 > 1 C: "DD / MT / TT / NEFT / IMPS / TC >= Rs 50,000: account debit or cheque ONLY (no cash)"
 
-N043a · And whenever a bank issues a demand draft, pay order, or banker's cheque, the purchaser's name must appear on the face of the instrument.
+N043a · And my supplier will not know that it came from me, says Veeresh. He will. The name of the person who buys the draft must stand on its face. On a pay order and a banker's cheque too.
 
 > 1 C: "Purchaser's name MUST appear on the face of DD / PO / BC"
 
-N044 · For tax tracking at account opening and specified transactions under Income Tax Rule one hundred fourteen B, the bank must obtain and verify the customer's PAN or equivalent electronic PAN. If the customer has no PAN, the bank takes Form sixty.
+N044 · For the income tax there is one more paper. Rule one hundred and fourteen B lists when a bank must take the PAN and verify it, and opening an account is on that list. And if a customer has no PAN? Then he signs Form sixty.
 
 > 1 C: "Income Tax Rule 114B: verify PAN / e-PAN (or Form 60 if no PAN)"
 
-N045 · Fourth errand. Nagaraj already has a savings account at Kadamba Bank and now wants to open a recurring deposit. Keerthana reaches for a fresh KYC bundle, and Thimmaiah taps her screen. Look at his customer number first, he says.
+N045 · Last errand. Veeresh wants a recurring deposit. Keerthana takes a new KYC form from the drawer. Thimmaiah says, first look at his customer number.
 
 > 1 C: "Existing customer opening a second account: fresh KYC needed?"
 
-N046 · Every bank must allot a Unique Customer Identification Code, or UCIC, to all new and existing individual and legal-entity customers. This topic has come up several times in past exams.
+N046 · Every customer gets one number in the whole bank, new or old, a person or a company. That is the Unique Customer Identification Code, the UCIC. It has come up several times in past exams.
 
 > 1 C: "UCIC = Unique Customer Identification Code · allotted to all new & existing customers"
 
-N047 · Why does one code matter? First, customer due diligence applies at the UCIC level, so an existing KYC-compliant customer like Nagaraj needs no fresh identity verification to open another account with the same bank. Second, UCIC pulls all of a customer's accounts and transactions across branches into one view for monitoring and risk rating.
+N047 · What is it good for? The bank has checked the man, not the account. So if his KYC is in order, he can open the next account without a new identity check. And there is a second use. All his accounts in all branches stand under one number, so nobody can hide by spreading his money over five branches.
 
 > 1 C: "UCIC: 1. No fresh ID CDD for new account in same bank · 2. Consolidates all accounts across branches for AML monitoring"
 
 ## The Central KYC Records Registry
 
-N048 · Nagaraj smiles and asks a smart question. Fine, Kadamba Bank knows me through my UCIC, he says. Why do I still have to carry my papers when I open a demat account or a mutual fund with another company?
+N048 · Veeresh is pleased. So you know me, he says. But tomorrow I go to another company for a mutual fund, and there I start again with all my papers. Why?
 
 > 1 C: "Why repeat KYC at every new bank or financial company?"
 
-N049 · Gowri says, you should not have to, and that is why India built the Central KYC Records Registry, called CKYCR. The Government of India authorised CERSAI to act as and operate this central registry.
+N049 · You should not have to, says Gowri. The papers of all customers go to one central place, the Central KYC Records Registry. In short, CKYCR. And who runs it? CERSAI. The Government of India has authorised it.
 
 > 1 C: "CKYCR = Central KYC Records Registry · operated by CERSAI (authorised by GoI)"
 
-N050 · CERSAI stands for the Central Registry of Securitisation Asset Reconstruction and Security Interest of India. Keep the short name CERSAI clearly in mind, because both the operator and the upload deadline have come up repeatedly in past exams.
+N050 · CERSAI is really the register for loans against property. Its full name is on the board. You need only remember that the KYC registry is run by CERSAI, not by RBI. Past exams have asked for this name again and again.
 
-> 1 C: "Operator of CKYCR = CERSAI"
+> 1 C: "Operator of CKYCR = CERSAI · Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
-N051 · Under Prevention of Money Laundering Rule nine, sub-rule one A, whenever a bank begins an account-based relationship with a customer, it must capture and upload the customer's electronic KYC records to CKYCR within ten days.
+N051 · So when we open an account, we send the KYC record there. We have ten days. This too has come up again and again. It stands in the money laundering rules, rule nine, one A.
 
 > 1 C: "PML Rule 9(1A): upload new KYC records to CKYCR within 10 days"
 
-N052 · From when did this upload become mandatory for scheduled commercial banks? Two dates stand side by side. For all new individual accounts, from first January twenty seventeen. For all legal entity accounts, from first April twenty twenty-one.
+N052 · When did this start for banks like ours? For people, with accounts opened from first January twenty seventeen. For companies and other legal entities, four years later, from first April twenty twenty-one.
 
 > 1 C: "Mandatory CKYCR upload: Individuals from 1 Jan 2017 · Legal Entities from 1 Apr 2021"
 
-N053 · Now watch the second deadline, which officers often mix up with the first. Whenever a bank receives updated KYC information from an existing customer, it must upload that updated data to CKYCR within seven days.
+N053 · And if Veeresh moves to a new house and gives us the new address? Then the registry must hear of it, and faster this time. Within seven days. Ten days for a new record, seven for a change.
 
 > 1 C: "New account upload = 10 days · Updated KYC upload = 7 days"
 
-N054 · Once the file sits in CKYCR, the customer gets a KYC Identifier. When another bank downloads current compliant KYC records from CKYCR using that KYC Identifier, it does not need to re-verify the customer's identity or address, unless details have changed or are outdated.
+N054 · Now look what Veeresh gains. The registry gives him a number, his KYC Identifier. He tells that number to the mutual fund, and the fund downloads his record. If the record is current and complete, it need not check his identity and address again.
 
 > 1 C: "Download compliant KYC via KYC Identifier → no need to re-verify identity/address"
 
-N055 · And who carries the legal responsibility for that identity and address check? Under the rule added from twenty-ninth December twenty twenty-five, the last regulated entity that uploaded the record bears that responsibility.
+N055 · And if there was a mistake in the record, who answers for it? Not the one who downloaded it. The one who uploaded it last. That is new, from the end of December twenty twenty-five.
 
 > 1 C: "Responsibility for ID/address check = last uploading RE (w.e.f. 29 Dec 2025)"
 
-N056 · Quick check on those two timelines. On Monday, Kadamba Bank opens a brand-new savings account for a college student. On Tuesday, an existing customer walks in to update her residential address. Within how many days must each record be uploaded to CKYCR?
+N056 · Let us test it. On Monday a college student opens her first account with us. On Tuesday an old customer gives us a new address. How many days do we have for each, to send it to the registry?
 
 > 1 C: "Check: New account opened Monday · Address updated Tuesday · CKYCR deadlines?" · H: 6 s
 
-N057 · Ten days for the new savings account under PML Rule nine, sub-rule one A, and seven days for the updated address of the existing customer.
+N057 · Ten days for the student, because her record is new. Seven days for the old customer, because it is only a change.
 
 > 1 C: "New account = 10 days · Updated KYC = 7 days"
 
 ## Watching the account after it opens
 
-N058 · Afternoon settles over Hosapete. Keerthana thinks the KYC work is over once the CKYCR upload succeeds. Gowri turns her monitor toward Keerthana and opens the daily alert screen. Opening the door cleanly is only half the job, she says. Watching what moves through the account is the other half.
+N058 · It is afternoon, and the hall is quiet. All papers are clean, says Keerthana, so our work is done. Gowri turns her screen around. The papers tell us who came in. This screen tells us what he does afterwards.
 
 > 1 C: "Opening the account cleanly is half the job · ongoing monitoring is the other half"
 
-N059 · Four kinds of patterns must draw immediate attention at the branch. First, large or complex transactions, including high-value Real Time Gross Settlement, or RTGS, transfers. Second, repeated threshold breaches.
+N059 · What would make you look twice? A very big payment, or one so complicated that nobody can explain it. RTGS payments belong here too. Then, an account that crosses the limits the bank has set for it.
 
 > 1 C: "Watch: 1. Large/complex transactions (incl. RTGS) · 2. Threshold breaches"
 
-N060 · Third, very high turnover that does not match the small balance sitting in the account. Fourth, third-party cheques deposited into an account and quickly followed by large cash withdrawals.
+N060 · And here is one. The balance is four thousand rupees, but forty lakh went in and out this month. And another: somebody deposits cheques of other people, and next morning takes out everything in cash. All four must be watched closely.
 
 > 1 C: "Watch: 3. High turnover vs low balance · 4. Third-party cheques → large cash withdrawals"
 
-N061 · Gowri clicks on one alert flagged as a Multi-level Marketing company, or MLM, where members recruit other members in layers. Banks must watch MLM company accounts closely.
+N061 · Gowri clicks on the next name. This company sells face cream, but its members earn mostly by bringing in new members. That is multi-level marketing, MLM. Banks must watch such accounts very closely.
 
 > 1 C: "MLM (Multi-level Marketing) company accounts: close monitoring"
 
-N062 · If an MLM account shows multiple small cash deposits arriving from across the country, or bulk cheques of similar amounts pouring in, the bank must report it immediately to two bodies: the Reserve Bank of India and the Financial Intelligence Unit – India, or FIU-IND.
+N062 · What are the signs? Small amounts of cash from many towns across the country. Or a bundle of cheques, all for nearly the same amount. Then we do not wait. We report at once, and to two places: to RBI, and to the Financial Intelligence Unit, FIU-IND.
 
 > 1 C: "MLM red flags (small nationwide cash deposits / bulk similar cheques) → report immediately to RBI AND FIU-IND"
 
-N063 · Finally, Gowri mentions a brand-new Standard Operating Procedure for Highly Suspicious Accounts, aimed at suspected money mule accounts where criminals rent ordinary people's accounts to hide stolen funds. RBI inserted this procedure in November twenty twenty-six, and it takes effect from first July twenty twenty-seven, or earlier if a bank adopts it.
+N063 · And the last alert is a student's account. Somebody pays him two thousand rupees a month to use it. He is a money mule: stolen money rides through his account. For such accounts RBI wrote a new procedure in November twenty twenty-six. It starts on first July twenty twenty-seven, and a bank may start earlier.
 
 > 1 C: "Highly Suspicious Account / Money Mule SOP (inserted Nov 2026 · eff. 1 Jul 2027 or earlier adoption)"
 
-N064 · Two calendar-day timelines sit inside this new procedure. First, once the bank receives the customer's explanation on a flagged account, it must decide on that explanation within seven calendar days from receipt.
+N064 · The bank asks the student, please explain. From the day his answer comes, the bank has seven calendar days to decide.
 
 > 1 C: "SOP Timeline 1: decide on customer's explanation within 7 calendar days"
 
-N065 · Second, if the bank places a debit hold on the account and no police or competent authority direction arrives within thirty calendar days to keep it, the bank must lift the hold on the thirty-first day if satisfied after enhanced due diligence.
+N065 · Meanwhile the bank may have put a hold, so that no money goes out. For how long? If neither the police nor another authority has asked to continue it within thirty days, and the bank's own closer check finds nothing wrong, the hold must go on the thirty-first day.
 
 > 1 C: "No authority direction in 30 calendar days → lift debit hold on 31st day (if EDD ok)"
 
-N065a · And any customer grievance raised under this suspicious-account procedure must be resolved within thirty calendar days.
+N065a · And if the student complains about all this, his complaint must also be settled within thirty days.
 
 > 1 C: "SOP customer grievances: resolve within 30 calendar days"
 
 ## Mangaluru, Netravati Commercial Bank
 
-N066 · Now let us put these rules to work at another branch, Netravati Commercial Bank in Mangaluru. Officer Pradeep faces five situations before closing time. Answer each one before Pradeep does.
+N066 · Now we go down to the coast, to Netravati Commercial Bank in Mangaluru. Rohan has a full day, and you are quicker than he is.
 
-> 1 C: "Case: Netravati Commercial Bank, Mangaluru · Officer Pradeep · 5 questions"
+> 1 C: "Case: Netravati Commercial Bank, Mangaluru · Officer Rohan · 5 questions"
 
-N067 · First. Hema joins a V-CIP call from Mangaluru using an offline Aadhaar XML file she downloaded five working days ago. Everything looks clear, so Pradeep wants to activate her account right after hanging up, before concurrent audit. Which two V-CIP rules would Pradeep break?
+N067 · Hema is on a video call. Her offline Aadhaar file is five working days old. Everything else is perfect, so Rohan wants to open the account for use right after the call. He is making two mistakes. Which ones?
 
 > 1 C: "1. Aadhaar XML 5 working days old + activate before concurrent audit · 2 breaches?" · H: 8 s
 
-N068 · Two breaches. First, the offline Aadhaar XML must not be older than three working days, so five working days is stale. Second, a V-CIP account becomes operational only after concurrent audit is completed.
+N068 · The file is too old, three working days is the limit. And the account cannot be used before the concurrent audit.
 
 > 1 C: "Breach 1: XML > 3 working days · Breach 2: activation before concurrent audit"
 
-N069 · Second. Firoz already holds a fully KYC-compliant savings account at Mangaluru and wants to open a fixed deposit at the Udupi branch of Netravati Commercial Bank. A clerk asks him for a fresh set of identity papers. Is the clerk right, and why?
+N069 · Next comes Firoz. He has a savings account here with full KYC, and he wants a fixed deposit at the Udupi branch of the same bank. The clerk in Udupi asks for all his papers again. Is she right?
 
 > 1 C: "2. Existing KYC-compliant customer opens FD at Udupi branch of same bank · fresh ID CDD?" · H: 6 s
 
-N070 · The clerk is wrong. Because customer due diligence applies at the Unique Customer Identification Code level, an existing KYC-compliant customer needs no fresh identification check to open another account with the same bank.
+N070 · No. Firoz has one UCIC for the whole bank. His identity has been checked for that number, and Udupi is the same bank.
 
 > 1 C: "No fresh ID CDD needed: CDD applies at UCIC level across branches of same bank"
 
-N071 · Third. Sudhakar brings fifty-five thousand rupees in cash to buy a demand draft for a timber merchant. May Pradeep take the cash, and whose name must appear on the face of the demand draft?
+N071 · Sudhakar wants a demand draft for a timber merchant, and he has fifty-five thousand rupees in cash. Can Rohan take it? And whose name must stand on the draft, besides the merchant's?
 
 > 1 C: "3. Rs 55,000 cash for a DD · allowed? Whose name on face?" · H: 6 s
 
-N072 · Pradeep must refuse cash. Any demand draft of fifty thousand rupees and above must be paid by account debit or cheque. And the purchaser's name, Sudhakar's name, must appear on the face of the demand draft.
+N072 · Not in cash, because it is over the line of fifty thousand. He pays from his account or by cheque. And Sudhakar's own name must be on the face of the draft.
 
 > 1 C: "No cash (>= Rs 50,000 = account debit or cheque) · purchaser's name on face of DD"
 
-N073 · Fourth. A local co-operative credit society that banks with Pradeep presents an account payee cheque of forty-five thousand rupees made payable to one of its members. May Pradeep collect it into the society's account?
+N073 · A co-operative credit society banks with Rohan. It brings two account payee cheques in favour of its own members, one for forty-five thousand rupees and one for seventy thousand. Which of them may Rohan collect for the society?
 
-> 1 C: "4. Account payee cheque of Rs 45,000 for co-op credit society member · allowed?" · H: 6 s
+> 1 C: "Co-op credit society · members' a/c payee cheques: ₹45,000 and ₹70,000 · collect which?" · H: 7 s
 
-N074 · Yes. While banks cannot collect account payee cheques for third parties in general, there is an exception up to fifty thousand rupees for co-operative credit society customers whose constituents are the payees. Forty-five thousand is within that limit.
+N074 · Only the first one. The exception for such societies ends at fifty thousand rupees.
 
-> 1 C: "Yes: co-op credit society exception up to Rs 50,000"
+> 1 C: "₹45,000: yes · ₹70,000: no (limit ₹50,000)"
 
-N075 · Fifth. Pradeep's alert screen shows an MLM company account receiving hundreds of small cash deposits from twenty towns and bulk cheques of identical amounts. Which two authorities must the bank report this to immediately?
+N075 · And before he goes home, an alert. A marketing company, hundreds of small cash deposits from twenty towns. Rohan writes a report to FIU-IND and shuts his computer. Is he finished?
 
-> 1 C: "5. MLM account with nationwide small cash deposits + bulk similar cheques · report to whom?" · H: 6 s
+> 1 C: "MLM account · small cash from 20 towns · reported to FIU-IND only: enough?" · H: 6 s
 
-N076 · Both the Reserve Bank of India and FIU-IND. Reporting to only one of them is incomplete.
+N076 · Not yet. RBI must get the report too, and at once.
 
 > 1 C: "Report immediately to BOTH RBI and FIU-IND"
 
 ## Five questions, the way they come in the paper
 
-N077 · Now five short questions, the way they appear in the paper, on points we have not yet tested. One. Where must a bank store V-CIP video recordings, and for how long must it preserve them?
+N077 · Here are five in the style of the paper. One. A bank wants to keep its V-CIP recordings on a cheap server in Singapore, for three years. What is wrong with this plan?
 
-> 1 C: "1. V-CIP recordings: where stored, and preserved how long?" · H: 6 s
+> 1 C: "1. V-CIP recordings in Singapore, for 3 years: what is wrong?" · H: 8 s
 
-N078 · Stored exclusively in India, and preserved for five years after the termination of the business relationship. Cloud storage outside India is not allowed.
+N078 · Both things. The recordings must stay in India, and they are kept for five years after the business relationship has ended.
 
 > 1 C: "Exclusively in India · 5 years after termination of relationship"
 
-N079 · Two. How often must periodic KYC updation be carried out for a high-risk customer and a medium-risk customer, and at least how many advance intimations must the bank give before the due date?
+N079 · Two. Before the KYC of a customer falls due, how many times must the bank remind him, and in what form at least once?
 
-> 1 C: "2. Re-KYC: High-risk & Medium-risk periodicity · min advance intimations?" · H: 8 s
+> 1 C: "2. Reminders before re-KYC: how many, and which form?" · H: 6 s
 
-N080 · Every two years for high-risk, and every eight years for medium-risk. Before the due date, the bank must send at least three advance intimations, including at least one by letter.
+N080 · At least three times, and at least one of them by letter.
 
-> 1 C: "High = 2 yrs · Medium = 8 yrs · >= 3 advance intimations (>= 1 by letter)"
+> 1 C: "≥ 3 advance intimations · ≥ 1 by letter"
 
-N081 · Three. A statement says that intentionally structured domestic wire transfers require full originator information only when they reach five lakh rupees. Is that true or false? And if technical limits stop cross-border originator data from staying with a linked domestic transfer, how many years must the intermediary bank keep the record?
+N081 · Three. Which statement is wrong? A: every payment across the border carries the sender's details. B: a payment inside India by somebody without an account needs them from fifty thousand rupees. C: if a payment was split on purpose, it needs them only from five lakh rupees.
 
-> 1 C: "3. Structured domestic wire = Rs 5 lakh (T/F)? · Intermediary bank retention years?" · H: 8 s
+> 1 C: "3. Which is wrong? A: cross-border, always · B: walk-in, from ₹50,000 · C: split on purpose, only from ₹5 lakh" · H: 8 s
 
-N082 · The statement is false: the walk-in domestic threshold, including structured transfers, is fifty thousand rupees, not five lakh. And the intermediary bank must keep those cross-border records for at least five years.
+N082 · C is wrong. Splitting does not raise the line. It stays at fifty thousand rupees.
 
-> 1 C: "False (Rs 50,000, not Rs 5 lakh) · Intermediary retention: >= 5 years"
+> 1 C: "C is wrong: ₹50,000, not ₹5 lakh"
 
-N083 · Four. A cheque dated first March is presented for payment on tenth June. May the bank pay it?
+N083 · Four. A pay order is dated first March. Somebody brings it on tenth June. May the bank pay?
 
-> 1 C: "4. Cheque dated 1 March presented on 10 June · pay?" · H: 5 s
+> 1 C: "4. Pay order dated 1 March, brought on 10 June: pay?" · H: 5 s
 
-N084 · No. Cheques, drafts, pay orders, and banker's cheques cannot be paid beyond three months from the date of the instrument. First March to tenth June is over three months, so the cheque is stale.
+N084 · No. Three months were over on first June. A pay order is no better than a cheque here.
 
-> 1 C: "No: stale beyond 3 months (1 Mar → 10 Jun)"
+> 1 C: "No: more than 3 months"
 
-N085 · Five. Which body operates CKYCR, from what date did CKYCR upload become mandatory for legal entities, and when a bank downloads current compliant KYC using a KYC Identifier, who bears responsibility for verifying identity and address?
+N085 · Five. From which date must banks upload the records of legal entities to the registry? And when another bank downloads a record, who answers for the identity check?
 
-> 1 C: "5. CKYCR operator · Legal Entity start date · who bears ID/address responsibility?" · H: 8 s
+> 1 C: "5. Legal entities: upload from? · Who answers for the ID check?" · H: 8 s
 
-N086 · CERSAI operates CKYCR. Upload became mandatory for legal entities from first April twenty twenty-one. And the last uploading regulated entity bears responsibility for verifying identity and address.
+N086 · From first April twenty twenty-one. And the one who uploaded the record last answers for it.
 
-> 1 C: "CERSAI · Legal Entities: 1 Apr 2021 · Responsibility: last uploading RE"
+> 1 C: "Legal entities: 1 Apr 2021 · the last uploading entity"
 
 ## From memory
 
-N087 · Pen down now, and four quick figures from memory. First: what is the maximum age of an offline Aadhaar XML or QR code used in V-CIP?
+N087 · Now close your notebook, four from memory. The five steps of the video call: which one comes last?
 
-> 1 C: "1. V-CIP offline Aadhaar XML/QR max age?" · H: 4 s
+> 1 C: "1. The last step of V-CIP?" · H: 4 s
 
-N088 · Three working days. Second: state the periodic KYC updation cycle for high-risk, medium-risk, and low-risk customers.
+N088 · The concurrent audit. Second: high, medium and low risk. After how many years is the KYC updated?
 
 > 1 C: "3 working days · 2. Re-KYC: High / Medium / Low?" · H: 5 s
 
-N089 · Two years, eight years, and ten years. Third: above what rupee threshold must a walk-in domestic wire transfer carry full originator and beneficiary information?
+N089 · Two, eight and ten. Third: who must approve the account of a Politically Exposed Person?
 
-> 1 C: "2 / 8 / 10 years · 3. Walk-in domestic wire threshold?" · H: 4 s
+> 1 C: "2 / 8 / 10 years · 3. PEP account: whose approval?" · H: 4 s
 
-N090 · Fifty thousand rupees. Fourth: within how many days must a bank upload a new account's KYC to CKYCR, and within how many days an update?
+N090 · Senior management. And the last: who runs the central KYC registry, and how many days does a bank have for a new record?
 
-> 1 C: "Rs 50,000 · 4. CKYCR: new upload vs update?" · H: 5 s
+> 1 C: "Senior management · 4. CKYCR: run by? New record: days?" · H: 5 s
 
-N091 · Ten days for a new account, and seven days for updated KYC.
+N091 · CERSAI, and ten days.
 
-> 1 C: "10 days (new) · 7 days (update)"
+> 1 C: "CERSAI · 10 days"
 
-N092 · Today you followed Savithri through a live video onboarding call, kept her record fresh across risk cycles, enforced wire-transfer and cheque safeguards with Nagaraj, shared clean files through CKYCR, and spotted red flags on the live monitoring screen.
+N092 · Look at the map once more. In the middle is one customer. We checked her on a video call, and we check her again every few years. We know who sends money and who buys a draft. One number for her in our bank, one record for the whole country. And then we watch.
 
 > 1 M: centre "A04b: KYC in Action" · "V-CIP: par with F2F; XML <=3 working days; PAN/e-PAN (no print); Indian IP/GPS; no prompting; concurrent audit; store in India 5 yrs" · "Ongoing & PEPs: Re-KYC 2/8/10 yrs; >=3 intimations (>=1 letter); PEP = foreign official + senior mgmt approval" · "Wires & Counter: Wire >=Rs 50k walk-in (all cross-border/a/c holder); 3 workdays info; 5 yr intermediary; stale 3 mo; a/c payee Rs 50k co-op; DD >=Rs 50k no cash; Rule 114B PAN/Form 60; UCIC" · "CKYCR & Monitoring: CERSAI; 10d new / 7d update; Ind 1 Jan 2017 / LE 1 Apr 2021; last uploading RE liable; MLM → RBI+FIU-IND; Mule SOP (Jul 2027): 7d decision, 31st day lift hold, 30d grievance"
 
-N093 · One small question before we meet next. Tomorrow morning at Kadamba Bank, a thirteen-year-old schoolgirl comes in with her mother to open a savings account and asks for a two thousand rupee overdraft. Gowri says yes to the account and no to the overdraft. Find out why, and what changes at eighteen.
+N093 · Something to think about till we meet again. A girl of thirteen comes in with her mother. She wants a savings account, and she also asks for an overdraft of two thousand rupees. Gowri says yes to one and no to the other. Which, and why?
 
 > 1 C: "Homework: 13-year-old SB account (yes) vs Rs 2,000 overdraft (no) · what changes at 18?"
 
-N094 · Savithri's video call ends with a clear green tick on Gowri's monitor, and Keerthana locks her KYC register for the evening. Next class, we open accounts for minors, special customers, and joint holders.
+N094 · At five o'clock a message comes from Bengaluru. Account working, thank you, and greetings to my old street. Keerthana reads it out to everybody.
 
 > 1 C: "Next: Opening accounts (minors, special customers, CA discipline, LEI & joint accounts)"

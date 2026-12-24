@@ -1,376 +1,380 @@
 # A05 · "Opening Accounts for People" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · 34 of 34 past questions, 27 of 27 facts · Split per `status.md`: Steps 1–5 only (Competency/Minors/Special Customers, Current Account Discipline, Photographs/Digital KYC, LEI; full Joint Accounts survivorship/nomination stand in A05b)
+- Status: **c2, live rewrite by Claude on a Gemini draft**
 - Syllabus: A4.1 (Competency, Minors, Special Customers, Executors/Administrators), A4.3 (Current Account & OD Discipline eff. Apr 1, 2026), A4.4 (Photographs & Digital KYC), A4.5 (Legal Entity Identifier — LEI).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Asha & 13-year-old Meghna (minor SB), Girish (executor), Bharati (visually impaired teacher), Venkatesh (bedridden pensioner), Daniel (foreign student NRO), Sandeep (steel-rolling mill, CA discipline & LEI). Case: Godavari Commercial Bank, Vijayawada: Naveen, Sujatha & 12-year-old Padma, Raghavendra, Kiran (PSU CFO).
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Asha & 13-year-old Meghna (minor SB), Girish (executor), Bharati (visually impaired teacher), Venkatesh (bedridden pensioner), Daniel (foreign student NRO), Sandeep (steel-rolling mill, CA discipline & LEI). Case: Godavari Commercial Bank, Vijayawada: Naveen, Sujatha & 12-year-old Padma, Narasimha, Kiran (PSU CFO).
 
 ---
 
 ## Opening and Homework from A04
 
-N001 · Welcome back to Kadamba Bank in Hosapete. Early sunlight hits the brass counter grille, and our first visitors are already answering last class's homework.
+N001 · It is Thursday at Kadamba Bank in Hosapete, and school has a holiday. You can hear it: the hall is full of children.
 
-> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027" · H: 2 s
+> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Thirteen-year-old Meghna walks in with her mother Asha, asking Keerthana for a savings account in Meghna's name and a small two thousand rupee overdraft for school books.
+N002 · One of them comes straight to Keerthana. This is Meghna, thirteen years old, with her mother Asha. She wants a savings account of her own, and she wants an overdraft of two thousand rupees for books. You had time to think about it. What may Gowri give her?
 
-> 1 C: "A04 homework: 13-year-old Meghna + mother Asha — SB account & ₹2,000 OD?" · H: 3 s
+> 1 C: "Meghna, 13: savings account? · overdraft of ₹2,000?" · H: 4 s
 
-N003 · Gowri steps up and splits the answer cleanly. Effective from the first of July twenty twenty five, a minor of any age can open a savings or term deposit account through a natural or legal guardian, or through the mother even while the father is alive.
+N003 · The account, yes. Since first July twenty twenty-five, a child of any age can have a savings account or a term deposit through a guardian. And the guardian may be the mother, even while the father is alive.
 
-> 1 C: "Eff. 1 Jul 2025: Minors of ANY age via natural/legal guardian or mother" · H: 4 s
+> 1 C: "Eff. 1 Jul 2025: Minors of ANY age via natural/legal guardian or mother"
 
-N004 · Even better, a minor aged ten years and above may open and independently operate a savings or term deposit account. So Meghna gets her savings account, yet Gowri firmly refuses the two thousand rupee overdraft because a minor's account can never be overdrawn.
+N004 · And Meghna is over ten. From ten years a child may even open the account alone and run it alone. But no overdraft, says Gowri. The account of a minor may never go below zero.
 
-> 1 C: "Age 10+: independent SB/TD operation | Minor account can NEVER be overdrawn" · H: 4 s
+> 1 C: "Age 10+: independent SB/TD operation · Minor account can NEVER be overdrawn"
 
-## Step 1: Competency to Contract, Majority, and Executors
+## Competency to Contract, Majority, and Executors
 
-N005 · Why can Kadamba Bank accept Meghna's savings deposit yet never lend her a single rupee? Because opening an account is a legal contract, and the law checks who is competent to contract.
+N005 · Why not, asks Meghna. I always give back what I borrow. Gowri believes her. But a loan is a contract, and the law asks first: who can make a contract at all?
 
-> 1 C: "Step 1: Who is competent to contract?" · H: 2 s
+> 1 C: "Who is competent to contract?"
 
-N006 · Under Section Eleven of the Indian Contract Act of eighteen seventy two, every person who has reached the age of majority, is of sound mind, and is not disqualified by law is competent to contract.
+N006 · The Indian Contract Act of eighteen seventy-two answers in Section eleven. Three things. You are an adult. You are of sound mind. And no other law forbids you.
 
-> 1 C: "Indian Contract Act, 1872 s.11: Age of majority · sound mind · not disqualified" · H: 4 s
+> 1 C: "Indian Contract Act, 1872 s.11: Age of majority · sound mind · not disqualified"
 
-N007 · Under Section Twelve of the same Act, a person is of sound mind if, at the time of making the contract, he can understand it and form a rational judgment of its effect on his interests.
+N007 · Sound mind does not mean clever. Section twelve says it simply. At the time of signing, the person can understand the contract, and can judge whether it is good or bad for him.
 
-> 1 C: "Contract Act s.12: Sound mind = understand contract + form rational judgment" · H: 4 s
+> 1 C: "Contract Act s.12: Sound mind = understand contract + form rational judgment"
 
-N008 · Which Act defines when a person attains majority in India? Not the Contract Act — it is Section Three Sub-section One of the Indian Majority Act of eighteen seventy five, which fixes majority uniformly at eighteen completed years, even where a court appoints a guardian.
+N008 · And when is one an adult? For that we need another Act, the Indian Majority Act of eighteen seventy-five. Eighteen years completed, for everybody. An old book gives twenty-one if a court has appointed a guardian. That is gone since nineteen ninety-nine. The name of this Act is a favourite in past exams.
 
-> 1 C: "Indian Majority Act, 1875 s.3(1): Uniformly 18 years (even with court guardian)" · H: 4 s
+> 1 C: "Indian Majority Act, 1875 s.3(1): Uniformly 18 years (even with court guardian)"
 
-N009 · Because a minor is incompetent to contract under the Indian Contract Act, any contract with a minor is void from the very beginning. A bank cannot recover a loan from a minor or appropriate a minor's pledged assets.
+N009 · So what if some bank does lend money to Meghna? Her contract is void from the first day, as if it had never been written. The bank cannot recover the loan. And if she had pledged a gold chain for it, the bank could not keep the chain either.
 
-> 1 C: "Minor's contract = void ab initio | Cannot lend or appropriate minor's pledged assets" · H: 4 s
+> 1 C: "Minor's contract = void ab initio · Cannot lend or appropriate minor's pledged assets"
 
-N010 · There is one narrow exception for life's essentials. Under Section Sixty Eight of the Indian Contract Act, a supplier of necessaries suited to a minor's condition in life can recover payment only from the minor's estate or property, never from the minor personally.
+N010 · But a child must eat, says Asha. If a shopkeeper gives an orphan boy rice and clothes, does he lose his money? No, for such necessaries there is Section sixty-eight. He is paid out of the boy's property, if there is any. The boy himself never owes him anything.
 
-> 1 C: "Contract Act s.68: Necessaries reimbursed ONLY from minor's estate, never personally" · H: 4 s
+> 1 C: "Contract Act s.68: Necessaries reimbursed ONLY from minor's estate, never personally"
 
-N011 · What if Meghna walks up with a bearer cheque payable to her? Under Section Twenty Six of the Negotiable Instruments Act of eighteen eighty one, a minor may draw and endorse or negotiate a cheque or bill to bind all other parties except herself. Paying her therefore gives the bank valid discharge.
+N011 · Now Meghna puts a cheque on the glass. Her uncle has sent it for her birthday, payable to bearer. Can we pay a child? We can. Section twenty-six of the Negotiable Instruments Act lets a minor pass on a cheque. It binds everybody else, but not her. So the bank has paid the right person, and it is safe.
 
-> 1 C: "NI Act s.26: Minor can negotiate cheque binding others (not self) -> valid discharge" · H: 4 s
+> 1 C: "NI Act s.26: Minor can negotiate cheque binding others (not self) -> valid discharge"
 
-N012 · Next at the desk is Girish, who brings his late uncle's Will naming him as executor and wants to open an estate savings account. Gowri tells Keerthana to title the account carefully: Girish, Executor for the Estate of his late uncle.
+N012 · While Meghna counts her money, an elderly man sits down. Girish's uncle has died, and in his will he named Girish to settle his affairs. Such a person is an executor. He needs an account for his uncle's money. And what name do we write on it? Not simply Girish. We write: Girish, Executor for the Estate of his uncle.
 
-> 1 C: "Executor account title: 'Mr. X, Executor for the Estate of Mr. Y' (fiduciary capacity)" · H: 4 s
+> 1 C: "Executor account title: 'Mr. X, Executor for the Estate of Mr. Y' (fiduciary capacity)"
 
-N013 · Showing that fiduciary capacity in the title stops the bank from ever setting off estate funds against Girish's personal debts.
+N013 · Is that not too much for a passbook, asks Keerthana. Gowri says, suppose Girish has a loan with us and does not pay. If the account carries only his name, somebody may take his uncle's money for that loan. The long name protects it.
 
-> 1 C: "Fiduciary title prevents personal set-off" · H: 3 s
+> 1 C: "Fiduciary title prevents personal set-off"
 
-N014 · Keep the two estate roles distinct: an executor is named in a Will and gets Probate, whereas when someone dies intestate without a Will, the court appoints an administrator under Section Two Clause a of the Indian Succession Act of nineteen twenty five via Letters of Administration.
+N014 · And if the uncle had left no will? Then nobody was chosen, so the court chooses. That person is an administrator, and his paper is called Letters of Administration. The executor with a will gets a paper too, and that one is called Probate.
 
-> 1 C: "Executor = Will (Probate) | Administrator = court-appointed when intestate (Letters of Administration)" · H: 4 s
+> 1 C: "Executor = Will (Probate) · Administrator = court-appointed when intestate (Letters of Administration)"
 
-N015 · Pause and test those distinctions. Which Indian Act defines the age of majority at eighteen, and can Kadamba Bank safely pay a bearer cheque presented by a fourteen-year-old?
+N015 · Two questions before we go on. Which Act says that we are adults at eighteen? And a boy of fourteen brings a bearer cheque. Is the bank safe if it pays him?
 
-> Q: "Act defining majority + paying bearer cheque to a 14-year-old" · H: 7 s
+> 1 C: "Which Act: adult at 18? · Bearer cheque, boy of 14: safe to pay?" · H: 7 s
 
-N016 · The Indian Majority Act of eighteen seventy five defines majority at eighteen. And yes, the bank gets a valid discharge paying a bearer cheque to a minor under Section Twenty Six of the Negotiable Instruments Act.
+N016 · The Indian Majority Act of eighteen seventy-five, not the Contract Act. And yes, the bank is safe.
 
-> A: "Indian Majority Act, 1875 | Yes, valid discharge under NI Act s.26" · H: 4 s
+> 1 C: "Indian Majority Act, 1875 · Yes, NI Act s.26"
 
-## Step 2: Minors, Special Customers, and Foreign Students
+## Minors, Special Customers, and Foreign Students
 
-N017 · Returning to Meghna's file, Keerthana asks whose KYC papers she should collect. Gowri explains: when a minor aged ten or above opens an independent self-operated account, collect KYC of the minor; when a guardian opens and operates for a minor below ten, collect KYC of the guardian.
+N017 · Back to Meghna. Whose papers does Keerthana need, the girl's or the mother's? Ask yourself who will run the account. Meghna will run it alone, so we take Meghna's own KYC. Her little brother is six, and Asha will run his account. So for him we take Asha's KYC, and a proof of his age.
 
-> 1 C: "Minor >=10 self-operated: minor's KYC | Minor <10 guardian-operated: guardian's KYC" · H: 4 s
+> 1 C: "Minor >=10 self-operated: minor's KYC · Minor <10 guardian-operated: guardian's KYC"
 
-N018 · Under Section Six of the Hindu Minority and Guardianship Act of nineteen fifty six, the natural guardian of a Hindu minor is the father, and after him the mother — though Reserve Bank rules let the mother open a credit-only deposit account even while the father is alive.
+N018 · Who is the guardian by law? For a Hindu child, the Hindu Minority and Guardianship Act of nineteen fifty-six says: the father, and after him the mother. You heard already that RBI is more generous. In a bank the mother can open the account at any time, as long as it stays in credit.
 
-> 1 C: "Hindu Minority & Guardianship Act, 1956 s.6: father, then mother | RBI allows mother anytime" · H: 4 s
+> 1 C: "Hindu Minority & Guardianship Act, 1956 s.6: father, then mother · RBI allows mother anytime"
 
-N019 · If a minor's deposit is operated by the father and the father dies, the mother becomes the next natural guardian entitled to operate and receive proceeds; if neither parent survives, the court-appointed legal guardian steps in.
+N019 · And if the father runs a child's deposit, and he dies? Then the mother takes his place. If she is not alive either, it needs a guardian appointed by the court. Not the grandfather, not the uncle. The exam likes to offer you the grandfather.
 
-> 1 C: "If father dies: mother takes over as natural guardian (else legal guardian)" · H: 4 s
+> 1 C: "If father dies: mother takes over as natural guardian (else legal guardian)"
 
-N020 · Can Meghna and her fifteen-year-old cousin open a joint savings account together? No — two minors cannot open a joint deposit account with each other, because neither can grant a valid joint contract mandate.
+N020 · Meghna's cousin is fifteen. Can we two have one account together, she asks. Good idea, but no. Each of them can have an account alone. Two minors together in one account, that is not possible.
 
-> 1 C: "Two minors CANNOT open a joint deposit account together" · H: 3 s
+> 1 C: "Two minors CANNOT open a joint deposit account together"
 
-N021 · And what must Kadamba Bank do on the day Meghna turns eighteen? Obtain fresh operating instructions, her specimen signature, a fresh photograph, and if a guardian operated the account, a written balance confirmation from Meghna.
+N021 · And in five years, on her eighteenth birthday? Then everything is taken fresh: new operating instructions, a new signature, a new photograph. And if a guardian has run the account until then, the young person also confirms the balance in writing.
 
-> 1 C: "Minor turning 18: fresh instructions · specimen signature · fresh photo · balance confirmation" · H: 4 s
+> 1 C: "Minor turning 18: fresh instructions · specimen signature · fresh photo · balance confirmation"
 
-N022 · For ordinary personal accounts, banks collect one of the six Officially Valid Documents along with a photograph and PAN or Form Sixty. Banks are strictly barred from demanding an introduction from an existing account holder.
+N022 · For a grown-up it is what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. Must an old customer introduce him, as in our grandfather's time? No. RBI does not allow a bank to ask for that.
 
-> 1 C: "Personal KYC: 1 of 6 OVDs + photo + PAN/Form 60 | No introduction required" · H: 4 s
+> 1 C: "Personal KYC: 1 of 6 OVDs + photo + PAN/Form 60 · No introduction required"
 
-N023 · When opening a joint personal account, the bank collects full KYC and specimen signatures from all joint holders along with an operating mandate such as Either or Survivor. Senior citizens receive no KYC relaxation.
+N023 · And if a husband and wife open one account together? Then both give full KYC and both sign. They also tell us how they are related, and who may operate it. If one of them is seventy, is her KYC lighter? No, age does not make it lighter. And may a joint holder be an NRI? Yes, he may.
 
-> 1 C: "Joint account: full KYC + specimen signatures for ALL holders + mandate | No senior-citizen KYC relaxation" · H: 4 s
+> 1 C: "Joint account: full KYC + specimen signatures for ALL holders + mandate · No senior-citizen KYC relaxation"
 
-N024 · Now three special customers arrive together: Bharati, a visually impaired music teacher; Venkatesh, a bedridden elderly pensioner; and a local insolvent trader. Keerthana asks whom the bank may legally refuse.
+N024 · Around eleven, Keerthana has three forms on her table. A music teacher who cannot see. A pensioner who cannot leave his bed. And a trader whom the court has declared insolvent. One of these three we may refuse. Which one?
 
-> 1 C: "Visually impaired · bedridden pensioner · insolvent — whom can bank reject?" · H: 3 s
+> 1 C: "Visually impaired · bedridden pensioner · insolvent — whom can bank reject?"
 
-N025 · Only the undischarged insolvent, because insolvency legally disqualifies a person from contracting and vests their property in the Official Assignee. A bank can never reject a savings account because a customer is disabled, bedridden, visually impaired, or has a low credit score.
+N025 · The insolvent trader. The law does not let him contract, and what he owns now belongs to an officer of the court. The other two, never. Nor may we refuse somebody because he is paralysed, or because his credit score is low. A savings account is not a loan.
 
-> 1 C: "Reject ONLY undischarged insolvent | NEVER reject disabled, bedridden, visually impaired, or low credit score" · H: 4 s
+> 1 C: "Reject ONLY undischarged insolvent · NEVER reject disabled, bedridden, visually impaired, or low credit score"
 
-N026 · Visually impaired customers like Bharati must be offered all banking facilities, including cheque books, ATM cards, net banking, and current accounts, without any discrimination.
+N026 · So Bharati, the music teacher, gets everything. A cheque book, an ATM card, net banking, a locker, a current account if she needs one. She must not be treated differently from anybody else.
 
-> 1 C: "Visually impaired: ALL banking facilities without discrimination" · H: 3 s
+> 1 C: "Visually impaired: ALL banking facilities without discrimination"
 
-N027 · For an old, sick, or incapacitated customer like Venkatesh who cannot sign, or cannot even give a thumb impression, the bank obtains his toe impression or any physical mark on the withdrawal form, identified by two independent witnesses including a responsible bank official.
+N027 · Venkatesh, the pensioner, needs money for medicine, but his hands do not obey him any more. He cannot sign, so a thumb or a toe impression will do. And if even that is not possible, any mark that he can make. But two independent witnesses must identify it. And one of them must be a responsible officer of the bank.
 
-> 1 C: "Old/sick/incapacitated: thumb/toe impression or physical mark + 2 independent witnesses (incl. bank official)" · H: 4 s
+> 1 C: "Old/sick/incapacitated: thumb/toe impression or physical mark + 2 independent witnesses (incl. bank official)"
 
-N028 · What if an illiterate account holder wants to authorise a literate relative to operate her account? The bank obtains a witnessed authorisation-cum-indemnity mandate, while keeping in mind that illiterate customers are generally not given cheque-book current accounts and pardanashin women require independent witness verification.
+N028 · Then there is old Hanumavva, who never learned to write. Her nephew can, and she wants him to operate the account for her. The bank takes one letter from her, an authorisation with an indemnity in it. Her thumb impression goes on it, and an independent witness signs beside it.
 
-> 1 C: "Illiterate authorising literate operator: witnessed authorisation-cum-indemnity mandate" · H: 4 s
+> 1 C: "Illiterate authorising literate operator: witnessed authorisation-cum-indemnity mandate"
 
-N029 · What about a person of unsound mind or specified disability? Under the National Trust Act of nineteen ninety nine, banks accept guardianship certificates issued by Local Level Committees, or a court-appointed guardian — but remember, a legal guardian cannot appoint a nominee for such an account.
+N028a · To somebody who cannot read, banks usually do not give a cheque book, because others could misuse it. The same care is taken with a pardanashin woman. She lives behind the veil, so the officer cannot see who is signing.
 
-> 1 C: "National Trust Act, 1999: Local Level Committee guardian accepted | Guardian CANNOT appoint nominee" · H: 4 s
+> 1 C: "Cannot read: usually no cheque book · pardanashin woman: same care, independent witness"
 
-N030 · Right behind Venkatesh is Daniel, an engineering student from Kenya, opening an NRO account while waiting for his hostel address proof. Pending local address verification, a foreign student's NRO account is capped at one thousand US dollars for foreign remittance and fifty thousand rupees for withdrawals.
+N029 · And if a man's mind is ill, so that he cannot understand a contract? Then only a guardian can act for him. Either the court appoints one, or, for some disabilities, a Local Level Committee under the National Trust Act of nineteen ninety-nine. That guardian may open the account and run it. But he may not name a nominee for it.
 
-> 1 C: "Foreign student NRO (pending address proof): max USD 1,000 remittance | max ₹50,000 withdrawal" · H: 4 s
+> 1 C: "National Trust Act, 1999: Local Level Committee guardian accepted · Guardian CANNOT appoint nominee"
 
-N031 · Quick check on special customers. Can a bank reject a savings account application from a paralyzed customer with a low credit score, and can a Local Level Committee guardian name a nominee on the disabled ward's account?
+N030 · The last one in this row is Daniel. He comes from Kenya, he will study engineering here, and he does not yet have an address in Hosapete. Must he wait? No. We open an NRO account for him now. Until his address is verified, he may receive up to one thousand US dollars from abroad, and take out up to fifty thousand rupees.
 
-> Q: "Paralyzed customer with low credit score + LLC guardian naming nominee" · H: 7 s
+> 1 C: "Foreign student NRO (pending address proof): max USD 1,000 remittance · max ₹50,000 withdrawal"
 
-N032 · No to both. A paralyzed customer cannot be denied a savings account, and a legal guardian under the National Trust Act cannot appoint a nominee on the account.
+N031 · Your turn. A paralysed man with a poor credit score wants a savings account. May the bank refuse? And a guardian from the Local Level Committee wants to name his own son as nominee. May he?
 
-> A: "No to both — cannot reject paralyzed/low-score customer; LLC guardian cannot nominate" · H: 4 s
+> 1 C: "Paralysed, low credit score: refuse? · Committee guardian names a nominee?" · H: 7 s
 
-## Step 3: Current Account and Overdraft Discipline
+N032 · No, and no. The man gets his account. And the guardian cannot name any nominee at all.
 
-N033 · Now the counter shifts from personal accounts to corporate borrowers. Sandeep, finance director of a local steel-rolling mill, wants to open a fresh current account at Kadamba Bank even though his mill already borrows twenty crore rupees from three other banks.
+> 1 C: "Cannot refuse · guardian cannot nominate"
 
-> 1 C: "Step 3: Current Account & OD Discipline (eff. 1 Apr 2026)" · H: 3 s
+## Current Account and Overdraft Discipline
 
-N034 · A current account is a non-interest bearing demand deposit with unlimited withdrawals — and remember from our deposit rules that government departments, municipal bodies, political parties, and trading concerns cannot open savings accounts, so businesses use current accounts.
+N033 · After lunch the children are gone, and Sandeep comes in with his files. He looks after the money of a steel-rolling mill. Three banks have lent twenty crore rupees to the mill. And today he wants a current account with us, a bank that has lent only a little.
 
-> 1 C: "Current Account: 0% interest, unlimited withdrawals | Businesses cannot open SB" · H: 4 s
+> 1 C: "Current Account & OD Discipline (eff. 1 Apr 2026)"
 
-N035 · To prevent borrowers from routing sales outside their lending banks, Reserve Bank enforces Current Account and Overdraft discipline, updated from the first of April twenty twenty six. First, Cash Credit accounts face no restriction at all.
+N034 · You remember the two accounts. A trading firm cannot have a savings account, and neither can a political party or a municipal body. For them there is the current account: no interest, but as many withdrawals as they like. So why does Gowri not say yes at once?
 
-> 1 C: "Eff. 1 Apr 2026: Cash Credit (CC) accounts = NO restriction" · H: 4 s
+> 1 C: "Current Account: 0% interest, unlimited withdrawals · Businesses cannot open SB"
 
-N036 · Second, where a borrower's aggregate banking system exposure is less than ten crore rupees, any bank may freely open and maintain Current or Overdraft accounts. An old book says five crore rupees; that limit was raised to ten crore rupees from April twenty twenty six, and the separate fifty crore mandatory escrow rule was removed.
+N035 · Think like the three banks. They have lent the money, and they watch the mill's sales come into their accounts. If the sales suddenly go to a fourth bank, they see nothing any more. Therefore RBI decides who may keep the current account of a borrower. The new rules are in force since first April twenty twenty-six. One account stays outside: a cash credit account has no restriction.
 
-> 1 C: "Exposure < ₹10 cr (old ₹5 cr): any bank freely maintains CA/OD | Old ₹50 cr escrow rule REMOVED" · H: 4 s
+> 1 C: "Eff. 1 Apr 2026: Cash Credit (CC) accounts = NO restriction"
 
-N037 · Third, where aggregate banking system exposure is ten crore rupees or more, a bank may maintain Current or Overdraft accounts only if it holds at least ten percent share in aggregate exposure, or at least ten percent share in aggregate fund-based exposure.
+N036 · The first question is, how much has he borrowed from all banks together? That sum is his exposure. Below ten crore rupees, any bank may open a current account or an overdraft account. In an old book you will find five crore. And you will find an escrow account that was compulsory from fifty crore. That one has been removed.
 
-> 1 C: "Exposure >= ₹10 cr: bank needs >= 10% aggregate exposure OR >= 10% fund-based exposure" · H: 4 s
+> 1 C: "Exposure < ₹10 cr (old ₹5 cr): any bank freely maintains CA/OD · Old ₹50 cr escrow rule REMOVED"
 
-N038 · What if no bank, or only one bank, reaches that ten percent share? Then the top two banks with the highest exposure may maintain the borrower's Current or Overdraft accounts.
+N037 · From ten crore upwards it becomes strict. Then the bank must itself have lent at least ten per cent. Ten per cent of the total exposure, or ten per cent of the part that is given in money, the fund-based part. One of the two is enough.
 
-> 1 C: "Fallback: if 0 or 1 bank meets 10%, top 2 exposure banks may maintain CA/OD" · H: 3 s
+> 1 C: "Exposure >= ₹10 cr: bank needs >= 10% aggregate exposure OR >= 10% fund-based exposure"
 
-N039 · What may an ineligible bank hold for Sandeep's mill? Only a collection account, and every rupee credited into that collection account must be remitted within two working days to the borrower's designated Cash Credit, Current, or Overdraft account.
+N038 · But imagine a borrower with twenty small lenders. Nobody reaches ten per cent, or only one of them does. Where does he keep his account? With the two banks that have lent him the most.
 
-> 1 C: "Ineligible bank: collection account ONLY | Remit funds within 2 working days" · H: 4 s
+> 1 C: "Fallback: if 0 or 1 bank meets 10%, top 2 exposure banks may maintain CA/OD"
 
-N040 · Banks must monitor compliance at least once every half-year. If a bank becomes ineligible, it must notify the customer within one month and complete conversion or closure of the account within three months.
+N039 · And a bank that does not qualify, can it do nothing for him? It can collect. It may open a collection account, where his customers pay in. But the money may not rest there. Within two working days it must go to his cash credit, current or overdraft account.
 
-> 1 C: "Monitor half-yearly | Notify customer in 1 month | Convert/close in 3 months" · H: 4 s
+> 1 C: "Ineligible bank: collection account ONLY · Remit funds within 2 working days"
 
-N041 · Certain accounts are exempt from these caps, including FEMA accounts, statutory or regulator-mandated accounts, and accounts of regulated financial entities. Finally, banks must never allow current accounts to be used as pass-through channels for third-party transactions.
+N040 · Lending changes, so the bank must look again, at least once in every half-year. Suppose we fall under the line. Then we tell the customer within one month. And within three months the account is closed, or turned into a collection account.
 
-> 1 C: "Exempt: FEMA, statutory/regulator-mandated, regulated entities | No pass-through channels" · H: 4 s
+> 1 C: "Monitor half-yearly · Notify customer in 1 month · Convert/close in 3 months"
 
-N042 · Test Sandeep's case right away. His mill has twenty crore rupees of total banking exposure, and Bank A holds forty percent of that exposure while Kadamba Bank holds five percent. Can Kadamba Bank maintain his regular current account, and if it opens a collection account, within how many working days must funds move out?
+N041 · Some accounts are free from all this: accounts under FEMA, accounts that a law or a regulator demands, and accounts of regulated financial companies. And one thing is forbidden to everybody. A current account may not become a pipe, through which other people's money runs.
 
-> Q: "₹20 cr exposure: Bank A 40%, Kadamba 5% — CA eligibility & collection remit days?" · H: 7 s
+> 1 C: "Exempt: FEMA, statutory/regulator-mandated, regulated entities · No pass-through channels"
 
-N043 · Kadamba Bank cannot maintain his regular current account because its five percent share is below the ten percent floor, whereas Bank A at forty percent can. If Kadamba Bank holds a collection account, it must remit funds within two working days.
+N042 · So now decide for Gowri. The mill has borrowed twenty crore rupees. Bank A has forty per cent of it, and we have five. May Bank A keep the current account? May we?
 
-> A: "Bank A qualifies (40% >= 10%); Kadamba ineligible (5%) | Collection remit: 2 working days" · H: 4 s
+> 1 C: "Exposure ₹20 crore · Bank A 40 % · Kadamba 5 % · who may keep the current account?" · H: 7 s
 
-## Step 4: Photographs and Digital KYC Capture
+N043 · Bank A may, with its forty per cent. We may not, because five is below ten. We can offer Sandeep a collection account, and pass the money on within two working days.
 
-N044 · Whether opening Meghna's savings account or Sandeep's corporate account, the bank must record compliant photographs. Where Digital KYC is not used and no equivalent e-document is given, banks take a certified copy of an Officially Valid Document or Aadhaar proof plus a recent photograph.
+> 1 C: "Bank A: yes (≥ 10 %) · Kadamba: collection account only, 2 working days"
 
-> 1 C: "Step 4: Non-digital fallback = certified OVD/Aadhaar + recent photograph" · H: 4 s
+## Photographs and Digital KYC Capture
 
-N045 · When an authorised officer conducts Digital KYC, she must capture a live photograph of the customer against a white background — never a printed photo or a video playback — stamped with watermarked GPS coordinates, Customer Application Form number, employee code, date, and time.
+N044 · Sandeep must be photographed too, like everybody today. On paper it is easy. The bank takes a certified copy of the officially valid document, and a recent photograph.
 
-> 1 C: "Digital KYC: live photo on WHITE background | Watermark: GPS, CAF no., emp code, date & time" · H: 4 s
+> 1 C: "Non-digital fallback = certified OVD/Aadhaar + recent photograph"
 
-N046 · Keep three more photograph rules handy: Small Accounts require a self-attested photograph; minor accounts require a fresh photograph upon turning major; and safe deposit lockers require recent passport-size photographs of both locker hirers and authorised operators preserved in branch records.
+N045 · But today Gowri does it on her tablet. That is called digital KYC, and it is stricter. She takes the picture herself, live, against a white background. An old photograph held up to the camera is no good, and a video is no good either.
 
-> 1 C: "Small a/c: self-attested photo | Minor->Major: fresh photo | Locker: passport photos of hirers & operators" · H: 4 s
+> 1 C: "Digital KYC: live photo on WHITE background · Watermark: GPS, CAF no., emp code, date & time"
 
-## Step 5: Legal Entity Identifier (LEI)
+N045a · Then the tablet writes on the picture where and when it was taken: the GPS position, the date and the time. It also writes who took it and for what, so the officer's code and the number of the application form.
 
-N047 · Photographs identify human beings at the counter. For large business borrowers like Sandeep's steel mill, global finance uses a unique corporate code instead: the Legal Entity Identifier, or LEI.
+> 1 C: "Watermark: GPS · date · time · employee code · application form number"
 
-> 1 C: "Step 5: Legal Entity Identifier (LEI)" · H: 2 s
+N046 · Other photographs have their own small rule. On a small account the customer signs his own photograph. Meghna will bring a new one at eighteen. And for a locker, the bank keeps passport photographs of everybody who hires it, and of everybody who is allowed to open it.
 
-N048 · An LEI is a twenty-character alphanumeric code that uniquely identifies legal entities participating in financial transactions worldwide on a globally accessible database.
+> 1 C: "Small a/c: self-attested photo · Minor->Major: fresh photo · Locker: passport photos of hirers & operators"
 
-> 1 C: "LEI = 20-character alphanumeric global unique identifier" · H: 4 s
+## Legal Entity Identifier (LEI)
 
-N049 · Who issues LEI codes in India? Not the Reserve Bank directly — it is issued by Legal Entity Identifier India Limited, known as LEIL, which is a Local Operating Unit accredited by the Global Legal Entity Identifier Foundation, or GLEIF.
+N047 · One thing is still missing in Sandeep's file. A person has a face, but what does a company have? There may be five companies with almost the same name. So the whole world gives each of them one code, the Legal Entity Identifier, the LEI.
 
-> 1 C: "Issued in India by LEIL (accredited LOU under GLEIF — NOT directly by RBI)" · H: 4 s
+> 1 C: "Legal Entity Identifier (LEI)"
 
-N050 · Two thresholds trigger mandatory LEI for non-individuals, while individuals are completely exempt. First, for payment systems, all non-individual RTGS and NEFT transactions of fifty crore rupees and above must carry both the remitter's and beneficiary's LEI.
+N048 · It has twenty characters, letters and figures mixed. Anybody in the world can look it up in one open database. Twenty: this number has come up very often in past exams.
 
-> 1 C: "RTGS/NEFT >= ₹50 crore (non-individuals): remitter & beneficiary LEI mandatory | Individuals exempt" · H: 4 s
+> 1 C: "LEI = 20-character alphanumeric global unique identifier"
 
-N051 · Second, for credit, every non-individual borrower with aggregate fund-based and non-fund-based exposure of five crore rupees and above from banks and financial institutions must obtain an LEI, reckoned on the higher of sanctioned limit or outstanding balance.
+N049 · Who gives it to a company in India? Many say RBI, and that is the trap. It is a company called LEIL, Legal Entity Identifier India Limited. It is accredited by the world body, GLEIF.
 
-> 1 C: "Non-individual borrowers >= ₹5 crore aggregate exposure (higher of limit/outstanding) need LEI" · H: 4 s
+> 1 C: "Issued in India by LEIL (accredited LOU under GLEIF — NOT directly by RBI)"
 
-N052 · Past papers still ask about the phased rollout deadlines that brought us to five crore rupees: above twenty five crore by the thirtieth of April twenty twenty three, above ten to twenty five crore by April thirtieth twenty twenty four, and five to ten crore by April thirtieth twenty twenty five.
+N050 · When is it compulsory? Once when a company pays. If the payment by RTGS or NEFT is fifty crore rupees or more, the LEI of the sender and the LEI of the receiver must both go with it. For a person like you and me, never.
 
-> 1 C: "Phased deadlines (now elapsed): >₹25cr 30 Apr 2023 | >₹10-25cr 30 Apr 2024 | ₹5-10cr 30 Apr 2025" · H: 4 s
+> 1 C: "RTGS/NEFT >= ₹50 crore (non-individuals): remitter & beneficiary LEI mandatory · Individuals exempt"
 
-N053 · What happens if a borrower fails to obtain an LEI? Banks cannot sanction new exposure or grant renewal or enhancement. Central and State Government departments are exempt from LEI, but Public Sector Undertakings and government corporations are not exempt.
+N051 · And once when a company borrows. From five crore rupees of exposure, from all banks together, it needs an LEI. We count what the banks have given in money, and also guarantees. And we take the higher figure: the limit that was sanctioned, or the amount that is outstanding.
 
-> 1 C: "No LEI -> no new/renewed/enhanced credit | Govt depts exempt, PSUs NOT exempt" · H: 4 s
+> 1 C: "Non-individual borrowers >= ₹5 crore aggregate exposure (higher of limit/outstanding) need LEI"
 
-N054 · Quick check on LEI. How many characters make up an LEI code, who issues it in India, and is a Public Sector Undertaking with eight crore rupees of bank exposure exempt from obtaining one?
+N052 · It did not start with five crore. The biggest came first. Above twenty-five crore, by thirtieth April twenty twenty-three. Above ten crore, one year later. From five crore, again one year later, by thirtieth April twenty twenty-five. The dates are over now, but the first of them has been asked.
 
-> Q: "LEI length, Indian issuer, and ₹8 cr PSU exemption?" · H: 7 s
+> 1 C: "Phased deadlines (now elapsed): >₹25cr 30 Apr 2023 · >₹10-25cr 30 Apr 2024 · ₹5-10cr 30 Apr 2025"
 
-N055 · It is a twenty-character alphanumeric code issued in India by LEIL under GLEIF. And no, a Public Sector Undertaking with eight crore rupees of exposure is not exempt, because only government departments are exempt and eight crore exceeds the five crore floor.
+N053 · And if Sandeep says, I will do it next year? Then no new loan, no renewal, and no higher limit. Is anybody excused? Government departments are, of the Centre and of the States. But a public sector company is not excused. It is a company like any other.
 
-> A: "20-character alphanumeric | LEIL (under GLEIF) | PSU is NOT exempt (>= ₹5 cr)" · H: 4 s
+> 1 C: "No LEI -> no new/renewed/enhanced credit · Govt depts exempt, PSUs NOT exempt"
+
+N054 · Let us see. A public sector company has borrowed eight crore rupees. Its officer says, we belong to the government, we need no LEI. Is he right? And whom do we send him to?
+
+> 1 C: "Public sector company, ₹8 crore borrowed: LEI needed? · From whom?" · H: 7 s
+
+N055 · He is not right. Only departments are excused, and eight crore is above five. He gets his twenty characters from LEIL.
+
+> 1 C: "LEI needed (≥ ₹5 crore, PSU not exempt) · from LEIL"
 
 ## Five-Mark Case Study: Godavari Commercial Bank, Vijayawada
 
-N056 · Now let us travel to Vijayawada for a five-mark case study at Godavari Commercial Bank. Branch officer Naveen faces four customer requests before lunch.
+N056 · Now come with me to Vijayawada, to Godavari Commercial Bank. Naveen has been an officer for three weeks, and today the manager is on leave.
 
-> 1 C: "5-Mark Case: Godavari Commercial Bank, Vijayawada — officer Naveen" · H: 2 s
+> 1 C: "5-Mark Case: Godavari Commercial Bank, Vijayawada — officer Naveen"
 
-N057 · First, Sujatha brings her twelve-year-old daughter Padma to open an independent savings account in Padma's name, and asks if Padma can also open a joint account with her fourteen-year-old brother.
+N057 · Sujatha brings her daughter Padma, who is twelve. Padma wants an account that she runs alone. And she wants another one together with her brother, who is fourteen.
 
-> B: "Case 1: 12-year-old Padma — independent SB + joint a/c with 14-year-old brother?" · H: 3 s
+> 1 C: "1: 12-year-old Padma — independent SB + joint a/c with 14-year-old brother?"
 
-N058 · Second, Raghavendra, a bedridden pensioner who cannot sign or even press a thumb impression, sends a withdrawal request marked with his toe impression.
+N058 · Then a neighbour brings a withdrawal form from Narasimha, a pensioner who has been in bed for a year. Where the signature should be, there is the print of a toe.
 
-> B: "Case 2: Bedridden pensioner Raghavendra — toe impression withdrawal" · H: 3 s
+> 1 C: "2: Bedridden pensioner Narasimha — toe impression withdrawal"
 
-N059 · Third, Kiran, the finance chief of a State Public Sector Undertaking with thirty crore rupees of total bank exposure, wants a current account at Godavari Commercial Bank, which holds twelve percent of its fund-based exposure, and insists his PSU is exempt from LEI.
+N059 · And at noon, Kiran. He is the finance head of a company owned by the State. The company has borrowed thirty crore rupees, and twelve per cent of the money lent came from Naveen's bank. He wants a current account here. And an LEI, he says, is not for us.
 
-> B: "Case 3: PSU (₹30 cr exposure, Godavari holds 12% fund-based) — CA eligibility & LEI?" · H: 4 s
+> 1 C: "3: PSU (₹30 cr exposure, Godavari holds 12% fund-based) — CA eligibility & LEI?"
 
-N060 · First two marks on Padma. Can twelve-year-old Padma independently open a savings account, and can she open a joint account with her fourteen-year-old brother?
+N060 · First Padma. Which of her two wishes can Naveen fulfil?
 
-> Q: "Case Q1 & Q2: 12-yr independent SB + joint a/c between two minors" · H: 7 s
+> 1 C: "Padma, 12: account alone? · joint with her brother, 14?" · H: 6 s
 
-N061 · Yes, Padma can independently open and operate a savings account because she is aged ten or above. No, she cannot open a joint deposit account with her fourteen-year-old brother, because two minors cannot hold a joint account together.
+N061 · The first. She is over ten, so she can run her own account. But not one with her brother, because both of them are minors.
 
-> A: "Q1: Yes (age 10+) | Q2: No (two minors cannot open joint a/c)" · H: 4 s
+> 1 C: "Alone: yes (10+) · Two minors jointly: no"
 
-N062 · Third mark on Raghavendra. How can Naveen validly process his toe-impression withdrawal?
+N062 · Now the form with the toe print. Naveen has never seen one, and he wants to send it back. What should he do instead?
 
-> Q: "Case Q3: Validating Raghavendra's toe impression" · H: 6 s
+> 1 C: "A toe impression on the form: what makes it valid?" · H: 6 s
 
-N063 · Naveen can honour it once the toe impression or physical mark is identified by two independent witnesses, including a responsible bank official.
+N063 · Accept it, if two independent witnesses identify it. And one of the two must be a responsible officer of the bank, so somebody has to go to Narasimha's house.
 
-> A: "Q3: Identified by 2 independent witnesses including a responsible bank official" · H: 3 s
+> 1 C: "2 independent witnesses · one a responsible bank officer"
 
-N064 · Final two marks on Kiran's PSU. May Godavari Commercial Bank maintain the PSU's current account, and is Kiran right that his PSU is exempt from LEI?
+N064 · And Kiran? He asks for one thing and refuses another. Can he have the current account? And can he go without the LEI?
 
-> Q: "Case Q4 & Q5: 12% fund-based share CA eligibility + PSU LEI exemption" · H: 8 s
+> 1 C: "Exposure ₹30 crore · 12 % fund-based share: current account? · State company: LEI?" · H: 8 s
 
-N065 · Yes, Godavari Commercial Bank may maintain the current account because its twelve percent fund-based share meets the ten percent floor for exposures of ten crore and above. And no, Kiran is wrong: PSUs are not exempt from LEI, and with thirty crore exposure, LEI is mandatory.
+N065 · He can have the account, because twelve per cent is more than ten. But he needs the LEI. Thirty crore is far above five, and a company of the State is not a department.
 
-> A: "Q4: Yes (12% >= 10% fund-based) | Q5: No, PSUs are NOT exempt from LEI" · H: 4 s
+> 1 C: "Account: yes (12 % ≥ 10 %) · LEI: needed"
 
 ## Five Past-Exam Style Questions
 
-N066 · Let us finish with five quick exam-style questions on points we have not quizzed yet. Answer each one aloud.
+N066 · Five short ones now, as you may meet them in the paper.
 
-> B: "5 quick questions — pause and answer aloud" · H: 2 s
+> 1 C: "5 quick questions — pause and answer aloud"
 
-N067 · Question one. When a person dies without leaving a Will, whom does the court appoint to manage the deceased's estate, and through what court order?
+N067 · One. A man dies without a will. Whom does the court appoint: an executor or an administrator? And what is the paper called?
 
-> Q: "Q1: Court appointee on intestate death & document" · H: 6 s
+> 1 C: "1. No will: executor or administrator? · Which paper?" · H: 6 s
 
-N068 · An Administrator, appointed by the court through Letters of Administration under Section Two Clause a of the Indian Succession Act of nineteen twenty five.
+N068 · An administrator, with Letters of Administration.
 
-> A: "Administrator via Letters of Administration (Indian Succession Act s.2(a))" · H: 3 s
+> 1 C: "Administrator · Letters of Administration"
 
-N069 · Question two. Under Section Sixty Eight of the Indian Contract Act, if a grocer supplies basic food and clothing to a minor, can he sue the minor personally or only recover from the minor's property?
+N069 · Two. A tailor makes school uniforms for a boy without parents. The boy owns a small house. Can the tailor sue the boy, or does he have another way?
 
-> Q: "Q2: Recovery for necessaries supplied to a minor" · H: 6 s
+> 1 C: "2. Necessaries supplied to a minor: who pays?" · H: 6 s
 
-N070 · He can recover reimbursement only from the minor's estate or property, never from the minor personally.
+N070 · He cannot hold the boy liable. He is paid out of the boy's property.
 
-> A: "Only from the minor's estate/property — never personally (Contract Act s.68)" · H: 3 s
+> 1 C: "Only from the minor's property (Contract Act s.68)"
 
-N071 · Question three. What are the two caps on a foreign student's NRO account while local address verification is still pending?
+N071 · Three. A student from abroad has an NRO account, and his address is not yet verified. How much may he receive, and how much may he withdraw?
 
-> Q: "Q3: Foreign student NRO caps pending address proof" · H: 6 s
+> 1 C: "3. Foreign student, address pending: receive? · withdraw?" · H: 6 s
 
-N072 · One thousand US dollars for foreign remittance and fifty thousand rupees for withdrawals.
+N072 · One thousand US dollars in, and fifty thousand rupees out.
 
-> A: "USD 1,000 remittance | ₹50,000 withdrawal" · H: 3 s
+> 1 C: "USD 1,000 · ₹50,000"
 
-N073 · Question four. In Digital KYC, what background colour is required for the live photograph, and what happens if a bank discovers a current account has become ineligible during its half-yearly review?
+N073 · Four. A bank finds that it may no longer keep a borrower's current account. How long does it have to tell him, and how long to close it or to convert it?
 
-> Q: "Q4: Digital KYC background + CA ineligibility notify & close timelines" · H: 7 s
+> 1 C: "4. No longer eligible: tell within? · close or convert within?" · H: 6 s
 
-N074 · A white background for the live Digital KYC photograph. On observing current account ineligibility, the bank must notify the customer within one month and complete conversion or closure within three months.
+N074 · One month to tell him, and three months to finish it.
 
-> A: "White background | Notify in 1 month, convert/close in 3 months" · H: 4 s
+> 1 C: "Tell: 1 month · close or convert: 3 months"
 
-N075 · Question five. What was the Reserve Bank deadline for non-individual borrowers with aggregate exposure above twenty five crore rupees to obtain an LEI, and what is the RTGS or NEFT payment threshold for mandatory LEI?
+N075 · Five. Which borrowers had to get their LEI first, and by which date? And from what amount must an RTGS payment of a company carry it?
 
-> Q: "Q5: >₹25 cr LEI deadline + RTGS/NEFT LEI threshold" · H: 7 s
+> 1 C: "5. LEI: first group and date? · RTGS from what amount?" · H: 7 s
 
-N076 · The thirtieth of April twenty twenty three for borrowers above twenty five crore rupees, and fifty crore rupees and above for non-individual RTGS and NEFT transactions.
+N076 · Those above twenty-five crore rupees, by thirtieth April twenty twenty-three. And a payment of fifty crore rupees or more.
 
-> A: "30 Apr 2023 (>₹25 cr) | ₹50 crore and above for non-individual RTGS/NEFT" · H: 3 s
+> 1 C: "> ₹25 crore: 30 Apr 2023 · RTGS / NEFT ≥ ₹50 crore"
 
 ## From Memory
 
-N077 · Close your eyes for sixty seconds and pull four anchors from memory, one at a time.
+N077 · Put your pen down. Before I show you the map, four things from memory.
 
-> M: "Full class mind map: Competency (Contract Act s.11/12/68, Majority Act 1875 18 yrs, NI Act s.26 bearer cheque, Executor vs Administrator) · Minors & Special (any age via guardian/mother, 10+ self, never OD, 2 minors no joint, turning 18 fresh docs; visually impaired all facilities; incapacitated toe/mark + 2 witnesses; National Trust LLC no nominee; foreign student NRO $1,000/₹50k) · CA Discipline Apr 2026 (CC free, <₹10cr free, >=₹10cr needs >=10% share or top 2, collection 2 working days, half-yearly/1m/3m) · Photos (Digital KYC white bg + watermark, Small self-attested, Locker passport) · LEI (20-char, LEIL/GLEIF, RTGS/NEFT >=₹50cr, Borrowers >=₹5cr, PSUs NOT exempt)" · H: 2 s
+> 1 C: "Four from memory"
 
-N078 · First: from what age may a minor independently open and operate a savings account, and which Act defines eighteen years as the age of majority?
+N078 · From what age can a child run an account alone?
 
-> M: "1. Minor independent age + Majority Act?" · H: 6 s
+> 1 C: "1. Runs an account alone from age?" · H: 4 s
 
-N079 · Ten years and above for independent operation, and the Indian Majority Act of eighteen seventy five defines majority at eighteen.
+N079 · Ten. And who is the guardian after the father, under the Hindu Minority and Guardianship Act?
 
-> M: "10+ years | Indian Majority Act, 1875" · H: 3 s
+> 1 C: "10 years · 2. After the father: who?" · H: 4 s
 
-N080 · Second: under the April twenty twenty six current account rules, below what aggregate exposure may any bank freely maintain a Current or Overdraft account, and what minimum share is needed at or above that mark?
+N080 · The mother. Now the borrower. Below which exposure may any bank keep his current account? And what share must a bank have above it?
 
-> M: "2. CA/OD free threshold + minimum exposure share?" · H: 6 s
+> 1 C: "The mother · 3. Current account: free below? · share above?" · H: 5 s
 
-N081 · Below ten crore rupees freely, and at least ten percent aggregate or fund-based exposure share at ten crore rupees and above.
+N081 · Ten crore rupees, and ten per cent.
 
-> M: "< ₹10 crore free | >= 10% share at >= ₹10 crore" · H: 3 s
+> 1 C: "< ₹10 crore free · >= 10% share at >= ₹10 crore"
 
-N082 · Third: what are the two monetary thresholds for mandatory LEI — one for non-individual borrowers and one for non-individual RTGS or NEFT payments?
+N082 · And the LEI: how many characters, and from what borrowing?
 
-> M: "3. LEI thresholds: borrowers vs RTGS/NEFT?" · H: 6 s
+> 1 C: "₹10 crore · 10 % · 4. LEI: characters? · from what borrowing?" · H: 5 s
 
-N083 · Five crore rupees and above for non-individual borrowers, and fifty crore rupees and above for non-individual RTGS and NEFT transactions.
+N083 · Twenty characters, and five crore rupees.
 
-> M: "Borrowers >= ₹5 crore | RTGS/NEFT >= ₹50 crore" · H: 3 s
+> 1 C: "20 characters · ₹5 crore"
 
-N084 · Fourth: in Digital KYC, what five items are watermarked onto the live white-background photograph?
+N085 · And here is the whole day on one map. In the middle stands one question: who is allowed to open which account? Meghna and the uncle are on the left, Bharati and Daniel below, and the steel mill on the right.
 
-> M: "4. Five watermark items on Digital KYC photo?" · H: 6 s
-
-N085 · GPS coordinates, Customer Application Form number, employee code, date, and time.
-
-> M: "GPS coordinates · CAF number · employee code · date · time" · H: 3 s
+> 1 M: centre "A05: who may open which account" · "Contract: Contract Act s.11, 12, 68 · Majority Act 1875: 18 years · NI Act s.26: bearer cheque to a minor · executor (will, Probate) / administrator (Letters of Administration)" · "Minors: any age with guardian or mother · alone from 10 · never overdrawn · two minors: no joint account · at 18 everything fresh" · "Special customers: blind: all facilities · mark + 2 witnesses · insolvent may be refused · Local Level Committee guardian: no nominee · foreign student NRO USD 1,000 / ₹50,000" · "Current account (1 Apr 2026): < ₹10 crore any bank · ≥ ₹10 crore 10 % share or top two · collection account 2 working days · half-yearly, 1 month, 3 months" · "LEI: 20 characters · LEIL, GLEIF · borrowers ≥ ₹5 crore · RTGS / NEFT ≥ ₹50 crore · departments exempt, PSUs not"
 
 ## Closing and Homework for A05b
 
-N086 · Back in Hosapete, Keerthana stamps the last folder as the tea tray arrives. Right before closing, a couple steps up with a joint fixed deposit marked Former or Survivor, asking whether the wife can break it alone while her husband is alive, and who gets the money on his death if a separate nominee is named.
+N086 · The hall is empty at last. Then an old couple comes in with a fixed deposit receipt, and on it stands: Former or Survivor. The wife wants to break it today, and her husband knows nothing about it. May she do it alone? Take that question home with you.
 
-> 1 C: "Homework for A05b: Former or Survivor joint FD — premature closure & survivor vs nominee" · H: 3 s
+> 1 C: "Former or Survivor FD: may the wife break it alone?"
 
-N087 · Carry those two joint-account questions into our next session, when we unpack every survivorship clause and nomination rule right here at Kadamba Bank.
+N087 · And Meghna? She stands outside at the bus stop, and shows her passbook to everybody who wants to see it. And also to those who do not.
 
-> 1 C: "Next class (A05b): Joint Accounts, Survivorship & Nomination" · H: 3 s
+> 1 C: "Next: joint accounts, survivorship, nomination"

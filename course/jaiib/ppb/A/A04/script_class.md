@@ -1,6 +1,6 @@
 # A04 · "KYC: the papers, and who is checked" · CLASS EDITION (livened r1, with cue sheet)
 
-- Status: **livened r1 (24 Dec 2026)** · Gemini 2 livened edit · 33 of 33 past questions, 19 of 19 facts · `script_check.py` PASS
+- Status: **c2.1 LOCKED (24 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A3.1 (Steps 1–3 of A04: Six OVDs, deemed OVDs, Aadhaar redaction, no introductions, CDD scope, walk-ins, joint holders, NRIs/PIOs/FPIs, Beneficial Owners, Small Accounts, OTP Aadhaar e-KYC vs BSBDA).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Mallappa (daily-wage mason), Revathi (spice-packing firm partner). Case: Kaveri Commercial Bank, Hubballi: Vinay (officer), Shobha, Gopal, Nandi Agro Products Private Limited.
@@ -118,7 +118,7 @@ N026 · Next, Revathi wants a joint savings account with her husband, where only
 
 > 1 C: "Joint account: CDD mandatory for ALL joint holders (never just the first)"
 
-N027 · Then Revathi asks about her brother in Muscat, a Non-Resident Indian holding only an Indian passport and no other OVD. Does he need a second OVD? No.
+N027 · Then Revathi asks about her brother in Muscat, a Non-Resident Indian, or NRI, holding only an Indian passport and no other OVD. Does he need a second OVD? No.
 
 > 1 C: "NRI with Indian passport only: no second OVD required"
 

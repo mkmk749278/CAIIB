@@ -1,434 +1,434 @@
 # A06 · "Accounts of Firms, LLPs and Families (HUF)" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · 34 of 34 past questions, 17 of 17 facts · Split per `status.md`: Steps 1–4 only (Sole Proprietorships & SHGs, Partnership Firms, LLPs, HUFs; Companies, Trusts & Societies stand in A06b)
+- Status: **c2, live rewrite by Claude on a Gemini draft**
 - Syllabus: A4.2 Non-individual customer accounts — Sole Proprietorships, Self Help Groups (SHGs), Partnership Firms, Limited Liability Partnerships (LLPs), and Hindu Undivided Families (HUFs).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Raghav (grain merchant, sole proprietor), Savitha (women's SHG secretary), Mahesh, Dinesh, Deepak & minor Arjun (Tungabhadra Dal Mill partnership), Nikhil & Priya (solar-pump LLP), Kavya & Rohan (HUF). Case: Kaveri Commercial Bank, Mysuru: Suresh, Prasad, Vinay, Mohan, Ananya, Meenakshi.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Chandrappa (grain merchant, sole proprietor), Renuka (women's SHG secretary), Lingaraj, Basappa, Siddesh & minor Tejas (Tungabhadra Dal Mill partnership), Nikhil & Priya (solar-pump LLP), Kavya & Kartik (HUF). Case: Penna Commercial Bank, Anantapur: Harsha, Prasad, Eswar, Mohan, Ananya, Meenakshi.
 
 ---
 
 ## Opening
 
-N001 · Welcome back to Kadamba Bank in Hosapete. It is mid-morning, the shutters across the market lane are up, and four business groups are waiting at Keerthana's desk to open accounts.
+N001 · Friday is business day at Kadamba Bank in Hosapete. The market is open, the lorries are unloading, and nobody at Keerthana's desk wants a savings account today.
 
-> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027" · H: 2 s
+> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Waiting in line are Raghav a grain merchant, three partners from a dal mill, two founders of a Limited Liability Partnership, and a young woman representing her joint family business.
+N002 · Four parties are waiting. A grain merchant. Three men from a dal mill. Two young people with a company for solar pumps. And a young woman in white, who has lost her father.
 
-> 1 C: "Sole prop · Partnership · LLP · HUF at Kadamba Bank" · H: 2 s
+> 1 C: "Sole prop · Partnership · LLP · HUF at Kadamba Bank"
 
-N003 · Keerthana pulls out one stack of account-opening forms and asks Thimmaiah whether she can use the same checklist for all of them.
+N003 · Keerthana takes one kind of form from the drawer, four copies. They are all businesses, she says. Is one form not enough?
 
-> 1 C: "Same form for every business account?" · H: 2 s
+> 1 C: "Four businesses, one form?"
 
-N004 · Branch manager Gowri steps over and shakes her head. Each one is a different legal body, she says. Before you open any business account, ask two questions: who is legally liable for debts, and who has authority to sign?
+N004 · Gowri takes three of them back. In the eyes of the law, these are four quite different things, she says. So with every business account, ask yourself two questions. Who may sign? And if the money is lost, who must pay?
 
 > 1 C: "Two questions first: Who is liable? Who can sign?" · H: 3 s
 
-## Step 1: Sole Proprietorships and Self Help Groups
+## Sole Proprietorships and Self Help Groups
 
-N005 · We start with the simplest business account at the desk. Raghav owns a grain shop all by himself, trading under the name Raghav Grain House, and wants a current account.
+N005 · The grain merchant is the easy one. Chandrappa owns his shop alone. He calls it Chandrappa Grain House, and he wants a current account in that name.
 
-> 1 C: "Step 1: Sole Proprietorship — Raghav Grain House" · H: 2 s
+> 1 C: "Sole Proprietorship — Chandrappa Grain House"
 
-N006 · Gowri explains that a sole proprietorship is not a separate legal entity. In the eyes of the law, Raghav and Raghav Grain House are one and the same person, so his personal liability is unlimited and nomination is allowed just like an individual account.
+N006 · Is the shop somebody else than Chandrappa? No. A sole proprietorship is only a man with a signboard. If the shop owes money, he owes it, with his house and with everything else he has. And because he is one person, he can also name a nominee, as in a personal account.
 
-> 1 C: "Sole prop = NOT a separate legal entity | Same person in law | Nomination allowed" · H: 4 s
+> 1 C: "Sole prop = NOT a separate legal entity · Same person in law · Nomination allowed"
 
-N007 · To open the account, Keerthana checks Raghav's individual identity papers first, plus any two listed business activity proofs such as his GST registration or municipal shop licence.
+N007 · So first we do Chandrappa's own KYC. Then we want to see that the shop is real. He must bring two proofs of the business from RBI's list. He has his GST registration and his shop licence.
 
-> 1 C: "Sole prop KYC: Individual CDD + any 2 business proofs (or 1 proof + contact point verification)" · H: 4 s
+> 1 C: "Sole prop KYC: Individual CDD + any 2 business proofs (or 1 proof + contact point verification)"
 
-N008 · What if a tiny shop has only one business proof? Where the bank is satisfied, it may accept one proof at its discretion, provided an officer carries out contact point verification at the shop.
+N008 · And a small tailor who has only one paper? The bank may accept one, if it is satisfied. But then an officer goes to the shop and looks. That is contact point verification.
 
-> 1 C: "1 proof allowed at bank's discretion WITH contact point verification" · H: 3 s
+> 1 C: "1 proof allowed at bank's discretion WITH contact point verification"
 
-N009 · And what happens if a sole proprietor passes away? Account operations stop immediately upon notice of death, and the credit balance in the current account earns savings bank interest from the date of death until repayment to the legal heirs.
+N009 · What if Chandrappa dies one day? When the bank hears of it, nobody may operate the account any more. And here is something surprising. A current account earns no interest, but now it does. From the day of his death until the heirs are paid, the bank pays the savings rate.
 
-> 1 C: "Sole prop death: stop operations | Current a/c earns SB interest from death till repayment" · H: 4 s
+> 1 C: "Sole prop death: stop operations · Current a/c earns SB interest from death till repayment"
 
-N010 · Right beside Raghav waits Savitha, the secretary of a twelve-woman Self Help Group, wanting to open a group savings account. Keerthana asks whether all twelve women must bring their identity papers today.
+N010 · Behind him stands Renuka. She is not one of our four, she has come for her Self Help Group. Twelve women save together, and they want a savings account. Must all twelve come here with their papers?
 
-> 1 C: "Savitha's 12-member SHG — do all 12 need KYC today?" · H: 3 s
+> 1 C: "Renuka's 12-member SHG — do all 12 need KYC today?"
 
-N011 · No, says Gowri. To open a Self Help Group savings account, customer due diligence of all office bearers alone is enough. Full due diligence of every member is needed only later, at the time of credit linking.
+N011 · No, only the office bearers, says Gowri. Their KYC is enough to open it. The other members can follow later, when the group takes a loan from us.
 
-> 1 C: "SHG SB opening: CDD of office bearers ONLY | All-member CDD at credit linking" · H: 4 s
+> 1 C: "SHG SB opening: CDD of office bearers ONLY · All-member CDD at credit linking"
 
-N012 · Quick check before the next customer steps up. A ten-member women's Self Help Group wants to open a savings account with zero loan request today, and a solo tailor wants to open a proprietorship account with one municipal licence. What must Keerthana verify for each?
+N012 · Now you sit at the desk. A group of ten women wants a savings account and no loan. And a tailor wants an account for his shop, and he has one licence only. Whom and what do you check?
 
-> Q: "SHG savings opening + solo tailor with 1 business proof" · H: 7 s
+> 1 C: "SHG of 10, no loan: whose KYC? · Tailor, one licence: enough?" · H: 7 s
 
-N013 · For the Self Help Group savings account, she verifies only the office bearers, not all ten members. For the tailor, she verifies his individual KYC plus the single licence, backed by contact point verification at his shop.
+N013 · For the group, only the office bearers. For the tailor, his own KYC and his one licence. And somebody must visit the shop.
 
-> A: "SHG: office bearers only | Tailor: individual CDD + 1 proof + contact point verification" · H: 4 s
+> 1 C: "SHG: office bearers only · Tailor: individual CDD + 1 proof + contact point verification"
 
-## Step 2: Partnership Firms
+## Partnership Firms
 
-N014 · Next up are Mahesh, Dinesh, and Deepak, who run Tungabhadra Dal Mill together. Because two or more people are joining by contract, the rules on authority and liability change sharply.
+N014 · Now the three men from Tungabhadra Dal Mill: Lingaraj, Basappa and Siddesh. They are cousins, and they began with one machine.
 
-> 1 C: "Step 2: Partnership Firm — Tungabhadra Dal Mill" · H: 2 s
+> 1 C: "Partnership Firm — Tungabhadra Dal Mill"
 
-N015 · Under Section Four of the Indian Partnership Act of nineteen thirty two, a partnership is the relation between persons who have agreed to share the profits of a business carried on by all, or any of them acting for all.
+N015 · What makes them a partnership? Not the machine. They have agreed to share the profits of a business. And it may be run by all of them, or by one of them for all. That is Section four of the Indian Partnership Act of nineteen thirty-two.
 
-> 1 C: "Partnership Act, 1932 s.4: agreement + lawful business + share profits + mutual agency" · H: 4 s
+> 1 C: "Partnership Act, 1932 s.4: agreement + lawful business + share profits + mutual agency"
 
-N016 · Hear the four legal pillars inside that line: an express or implied agreement between two or more persons, a lawful business, sharing of profits and losses, and mutual agency where one partner's act binds the others.
+N016 · Listen once more, there are four things in it. They have agreed, in writing or only in words. The business is lawful. They share the profit. And each of them acts for the others: if Lingaraj buys dal for the mill, all three have bought it.
 
-> 1 C: "4 pillars: agreement · lawful business · profit sharing · mutual agency" · H: 4 s
+> 1 C: "4 pillars: agreement · lawful business · profit sharing · mutual agency"
 
-N017 · Because a partnership firm is not a separate legal person, two partnership firms cannot form a partnership with each other. Nor is a Hindu Undivided Family, a social club, or a registered society a partnership firm.
+N017 · So what is not a partnership? A Hindu family business, because the family was born and did not agree. A club or a society, because nobody shares a profit. And two firms cannot be partners of each other, because a firm is not a person in law.
 
-> 1 C: "Not a separate entity: 2 firms cannot partner | HUF, club, society ≠ partnership" · H: 4 s
+> 1 C: "Not a separate entity: 2 firms cannot partner · HUF, club, society ≠ partnership"
 
-N018 · How many partners can a firm have? Thimmaiah remembers an old figure of ten for banking and twenty for other businesses, but Gowri corrects him: that old nineteen fifty six rule is gone.
+N018 · How many partners may a firm have? Thimmaiah answers from memory: ten in banking, twenty in any other business. That was the law of nineteen fifty-six, says Gowri. It is gone.
 
-> 1 C: "Old 1956 rule (10 banking / 20 other) is OBSOLETE" · H: 3 s
+> 1 C: "Old 1956 rule (10 banking / 20 other) is OBSOLETE"
 
-N019 · Under Section Four Hundred and Sixty Four of the Companies Act of twenty thirteen read with Rule Ten of the Companies Miscellaneous Rules of twenty fourteen, the maximum number of partners is uniformly fifty, within a statutory ceiling of one hundred.
+N019 · Today it is fifty, for every kind of business. The Companies Act of twenty thirteen allows the government to go up to one hundred, but the rule under it says fifty. So if you see both numbers in the options, take fifty.
 
-> 1 C: "Max partners = 50 uniformly (Companies Act 2013 s.464 r/w Rule 10; statutory ceiling 100)" · H: 4 s
+> 1 C: "Max partners = 50 uniformly (Companies Act 2013 s.464 r/w Rule 10; statutory ceiling 100)"
 
-N020 · And for Know Your Customer checks on a partnership firm, any natural person owning or entitled to more than ten percent of the capital or profits is identified as a beneficial owner.
+N020 · In KYC we also look for the person behind the firm. You remember him, the beneficial owner. In a partnership, that is anybody with more than ten per cent of the capital or of the profits.
 
-> 1 C: "Partnership Beneficial Owner threshold: > 10% of capital or profits" · H: 3 s
+> 1 C: "Partnership Beneficial Owner threshold: > 10% of capital or profits"
 
-N021 · Now comes the heaviest word in partnership law: liability. Under Section Twenty Five of the Partnership Act, every partner is liable jointly with all other partners and also severally, with unlimited personal liability for acts of the firm.
+N021 · And now the second question of Gowri: if the mill cannot pay, who must? All three together. But also each of them alone, for the whole amount. That is joint and several liability, and it has no limit. Lingaraj looks at Siddesh. So they can take my house for his mistake? Yes, they can.
 
-> 1 C: "Partnership Act s.25: Joint AND several unlimited personal liability" · H: 4 s
+> 1 C: "Partnership Act s.25: Joint AND several unlimited personal liability"
 
-N022 · That unlimited liability creates a classic set-off rule for banks. A bank can set off a partner's personal credit balance against the firm's debt, because the partner owes the firm's debt personally.
+N022 · This helps the bank in one direction. The mill owes us two lakh rupees, and Lingaraj has two lakh in his own savings account. May we take it? Yes, because the debt of the firm is also his debt.
 
-> 1 C: "Set-off: Partner's personal credit -> firm's debt = ALLOWED" · H: 4 s
+> 1 C: "Set-off: Partner's personal credit -> firm's debt = ALLOWED"
 
-N023 · The reverse is forbidden: a bank cannot set off the firm's credit balance against a partner's personal loan, because the other partners do not owe his private debt.
+N023 · And the other way round? Siddesh does not pay his car loan, and the mill has money in its account. Hands off. That money belongs to the others too, and they never bought his car.
 
-> 1 C: "Set-off: Firm's credit -> partner's personal debt = NOT allowed" · H: 3 s
+> 1 C: "Set-off: Firm's credit -> partner's personal debt = NOT allowed"
 
-N024 · Mahesh asks how the firm's bank account will be operated. Gowri hands him a partnership mandate letter, which must be signed by all partners to state who may sign cheques and borrow.
+N024 · Then who may sign for the mill? For that we take a letter, the partnership mandate. It says who signs the cheques and who may borrow. And it must be signed by all the partners.
 
-> 1 C: "Partnership mandate letter: signed by ALL partners" · H: 3 s
+> 1 C: "Partnership mandate letter: signed by ALL partners"
 
-N025 · What if the partnership deed and mandate stay silent on who operates the account? Then all partners acting jointly must operate the account.
+N025 · If nothing is said about it, not in the letter and not in the deed? Then we cannot guess. All partners must sign together.
 
-> 1 C: "No operator named -> ALL partners operate jointly" · H: 3 s
+> 1 C: "No operator named -> ALL partners operate jointly"
 
-N026 · Under Section Nineteen Sub-section One of the Partnership Act, a partner's act done in the usual course of the firm's business binds the firm. That power is called implied authority.
+N026 · Does Basappa need a letter for every small thing? No. If he buys sacks for the mill, or endorses a cheque in the usual course of its business, the firm is bound. Nobody has said it aloud, but everybody may expect it. That is implied authority, Section nineteen one.
 
-> 1 C: "Section 19(1): Implied authority binds firm for usual business acts" · H: 4 s
+> 1 C: "Section 19(1): Implied authority binds firm for usual business acts"
 
-N027 · Yet implied authority has sharp limits under Section Nineteen Sub-section Two. Without express authority from all partners, a single partner cannot open a bank account in his own individual name, submit a dispute to arbitration, or transfer immovable property.
+N027 · But it does not reach everywhere. Without the clear consent of the others he may not open an account for the firm in his own name. He may not take a dispute to an arbitrator. And he may not sell the firm's land.
 
-> 1 C: "Section 19(2): NO implied authority to open a/c in own name, arbitrate, or transfer immovable property" · H: 4 s
+> 1 C: "Section 19(2): NO implied authority to open a/c in own name, arbitrate, or transfer immovable property"
 
-N028 · Nor may a bank ever credit a cheque payable to the partnership firm into a single partner's personal account, as that amounts to wrongful conversion and negligence.
+N028 · And there is one mistake a banker never makes. A cheque comes in the name of Tungabhadra Dal Mill, and Basappa says, put it into my own account, I will settle it with them. Never. If you do it, the bank may have to pay it again.
 
-> 1 C: "Never credit firm's cheque into a partner's personal account" · H: 3 s
+> 1 C: "Never credit firm's cheque into a partner's personal account"
 
-N029 · Now suppose Deepak is a sleeping partner who never signs cheques, and a quarrel breaks out. Deepak phones the branch to stop payment on a cheque signed by Mahesh. Must Kadamba Bank obey him?
+N029 · Siddesh is the quiet one. He gave money, but he never comes to the mill and he signs nothing. Such a man is a sleeping partner. One day he phones: do not pay the cheque that Lingaraj signed yesterday. Must we listen to a man who may not even sign?
 
 > 1 C: "Sleeping partner gives stop-payment — obey or ignore?" · H: 3 s
 
-N030 · Yes, immediately. Any single partner, even a sleeping partner who is not authorised to draw cheques, can give a valid stop-payment instruction or a dispute notice, after which operations are allowed only jointly by all partners.
+N030 · Yes, and at once. Any partner can stop a cheque, also a sleeping one. And if a partner writes to us that they are fighting, then from that day all of them must sign together.
 
-> 1 C: "Stop-payment by ANY single/sleeping partner = VALID | Dispute -> joint operation only" · H: 4 s
+> 1 C: "Stop-payment by ANY single/sleeping partner = VALID · Dispute -> joint operation only"
 
-N031 · And who can revoke that stop-payment instruction once Deepak changes his mind? Not Deepak alone: all partners, or the authorised signatories acting jointly under the mandate, must sign to lift a stop-payment.
+N031 · A week later the cousins have made peace, and Siddesh phones again: now you may pay. Is that enough? No. To stop, one is enough. To release it again, all partners must sign, or those who sign jointly under the mandate.
 
-> 1 C: "Revoking stop-payment: requires ALL partners / joint authorised signatories" · H: 4 s
+> 1 C: "Revoking stop-payment: requires ALL partners / joint authorised signatories"
 
-N032 · Quick check on partnership authority. If a partnership account has no written operating mandate, who must sign cheques, and can a single partner open a firm bank account in his own name using implied authority?
+N032 · Two for you. A firm has never told the bank who signs. Who must sign the cheque? And a partner wants to open an account for the firm, but in his own name. Can he say, I have implied authority?
 
-> Q: "Silent mandate + opening account in partner's own name" · H: 7 s
+> 1 C: "No mandate: who signs? · Account for the firm in his own name: implied authority?" · H: 7 s
 
-N033 · When no mandate names operators, all partners must sign jointly. And no, Section Nineteen Sub-section Two bars a partner from opening a bank account in his own name without express authority.
+N033 · All partners sign. And no, implied authority ends exactly there.
 
-> A: "All partners jointly | No, s.19(2) bars opening a/c in own name" · H: 4 s
+> 1 C: "All partners jointly · No, s.19(2)"
 
-N034 · Next, Mahesh brings in his seventeen-year-old nephew Arjun and asks to make him a fourth partner. Gowri stops him right there.
+N034 · Lingaraj has brought his nephew Tejas. He is seventeen, he is good with computers, and Lingaraj wants to make him the fourth partner.
 
-> 1 C: "Can 17-year-old Arjun become a full partner?" · H: 2 s
+> 1 C: "Tejas, 17: a fourth partner?"
 
-N035 · Under Section Thirty Sub-section One of the Partnership Act, a minor cannot be a full partner. However, with the consent of all partners, a minor may be admitted to the benefits of partnership without personal liability.
+N035 · He cannot be a partner, because a partnership is a contract, and he is a minor. But the law leaves a small door open. If all partners agree, he may be admitted to the benefits. So he gets a share of the profit, and he is not personally liable.
 
-> 1 C: "Section 30(1): Minor CANNOT be full partner | Admitted to benefits with ALL partners' consent" · H: 4 s
+> 1 C: "Section 30(1): Minor CANNOT be full partner · Admitted to benefits with ALL partners' consent"
 
-N036 · What happens when Arjun turns eighteen? Under Section Thirty Sub-section Five, he has six months from attaining majority, or from learning of his admission, whichever is later, to give public notice electing whether to become a partner or leave.
+N036 · And when he turns eighteen? Then he must choose: in or out. He has six months to say it by public notice. The six months run from his birthday. If he learned only later that he had been admitted, they run from that day.
 
-> 1 C: "Section 30(5): 6 months from majority (or knowledge, later) to give public notice" · H: 4 s
+> 1 C: "Section 30(5): 6 months from majority (or knowledge, later) to give public notice"
 
-N037 · If Arjun stays silent beyond those six months, the law automatically makes him a full partner, with unlimited personal liability reaching back to the day he was admitted to benefits.
+N037 · And what if he simply forgets? Then the law chooses for him, and it chooses in. He is a full partner. And he is liable not only from today, but from the day he was first admitted.
 
-> 1 C: "Silence beyond 6 months -> full partner personally liable from date of admission" · H: 4 s
+> 1 C: "Silence beyond 6 months -> full partner personally liable from date of admission"
 
-N038 · Now ask the hardest question on any partnership account: what happens if one partner dies? Under Section Forty Two Clause c of the Partnership Act, a partner's death dissolves the firm unless the partnership deed provides otherwise.
+N038 · There is a harder question, and Lingaraj asks it quietly. If one of us dies, what happens to the mill? The law says that the firm is dissolved. But not if your deed says that the others carry on.
 
-> 1 C: "Section 42(c): Death of a partner dissolves firm (unless deed provides otherwise)" · H: 4 s
+> 1 C: "Section 42(c): Death of a partner dissolves firm (unless deed provides otherwise)"
 
-N039 · Upon notice of death, the bank stops operations in the firm's account, especially if it is overdrawn or a cash credit account, so the deceased partner's estate liability is fixed under Clayton's Rule.
+N039 · And what does the bank do? Suppose the mill has an overdraft. When we hear of the death, we stop the account. Why so quickly? Because every deposit that comes in later pays off the oldest debt first. That is Clayton's rule. In a few weeks the dead partner's share of the debt would be paid away, and his estate would owe us nothing.
 
-> 1 C: "On death: stop debit/CC account to fix estate liability (Clayton's Rule)" · H: 4 s
+> 1 C: "On death: stop debit/CC account to fix estate liability (Clayton's Rule)"
 
-N040 · If the account has a credit balance, surviving partners may wind up affairs, or open a fresh account if the deed allows the firm to continue.
+N040 · If the account has money in it, it is easier. The two others may settle the affairs of the firm. Or, if the deed lets them go on, they open a new account.
 
-> 1 C: "Credit balance: surviving partners wind up or open new account if continuing" · H: 3 s
+> 1 C: "Credit balance: surviving partners wind up or open new account if continuing"
 
-N041 · One last question from Mahesh: Tungabhadra Dal Mill has a partnership deed, yet they never registered the firm with the Registrar of Firms. Is the firm illegal?
+N041 · And then Siddesh says something for the first time today. We never registered the firm. Is that a crime?
 
 > 1 C: "Unregistered partnership firm — illegal or legal?" · H: 2 s
 
-N042 · No, says Gowri. Registration of a partnership firm is optional, so the business remains completely legal and banks can still open its account after taking the partnership deed, plus the registration certificate if it is registered.
+N042 · No, says Gowri. Registration is optional, and your mill is quite legal. We can open the account. We take your partnership deed, and if there were a registration certificate, we would take that too.
 
-> 1 C: "Registration is OPTIONAL | Firm remains legal" · H: 4 s
+> 1 C: "Registration is OPTIONAL · Firm remains legal"
 
-N043 · The real sting sits in Section Sixty Nine Sub-sections One and Two of the Partnership Act: an unregistered firm or its partners cannot file a court suit against a third party to enforce a contractual or statutory right, although third parties remain free to sue the firm.
+N043 · But one day it can hurt you. A buyer takes your dal and does not pay. An unregistered firm cannot go to court against him. And the partners cannot sue each other over the firm either. But the buyer, if he has a claim, may sue you.
 
-> 1 C: "Section 69(1) & (2): Unregistered firm CANNOT sue third parties | Third parties CAN sue firm" · H: 4 s
+> 1 C: "Section 69(1) & (2): Unregistered firm CANNOT sue third parties · Third parties CAN sue firm"
 
-N044 · Check both rules right now. Arjun turns eighteen in January and gives no public notice by August. Separately, an unregistered firm's buyer refuses to pay for delivered grain. What is Arjun's status, and can the firm sue that buyer in court?
+N044 · Try these. Tejas becomes eighteen in January, he knows that he was admitted, and in August he still has said nothing. What is he now? And a firm without registration delivers grain, and the buyer does not pay. Can the firm sue him?
 
-> Q: "Minor silent after 6 months + unregistered firm suing buyer" · H: 7 s
+> 1 C: "Tejas silent from January to August: what is he? · Unregistered firm: can it sue the buyer?" · H: 8 s
 
-N045 · Because six months passed with no public notice, Arjun automatically became a full partner with personal liability from his admission date. And under Section Sixty Nine, the unregistered firm cannot sue the buyer in court to enforce the contract.
+N045 · He is a partner with full liability, and that goes back to the day of his admission. And the firm cannot sue.
 
-> A: "Arjun = full partner (liable from admission) | Firm barred from suing under s.69" · H: 4 s
+> 1 C: "Full partner, liable from admission · No suit (s.69)"
 
-## Step 3: Limited Liability Partnerships (LLPs)
+## Limited Liability Partnerships (LLPs)
 
-N046 · Watching Mahesh worry about unlimited personal liability and dissolution on death, the next visitors step forward. Nikhil and Priya have just formed a solar-pump Limited Liability Partnership and want to open its current account.
+N046 · Nikhil and Priya have heard all this, and they are glad. A house gone for a cousin's mistake? They sell solar pumps, and they have chosen another form, a Limited Liability Partnership, an LLP.
 
-> 1 C: "Step 3: LLP — Nikhil & Priya's solar-pump business" · H: 2 s
+> 1 C: "LLP — Nikhil & Priya's solar-pump business"
 
-N047 · Why did they choose an LLP instead of an ordinary firm? Because under Section Three Sub-section One of the Limited Liability Partnership Act of two thousand and eight, an LLP is a body corporate with a separate legal entity and perpetual succession.
+N047 · What is the difference? Our dal mill is three men. The LLP is a person of its own. It is a body corporate, under an Act of two thousand and eight. It can own a pump, it can sue, and it can owe money, in its own name.
 
-> 1 C: "LLP Act, 2008 s.3(1): Body corporate · separate legal entity · perpetual succession" · H: 4 s
+> 1 C: "LLP Act, 2008 s.3(1): Body corporate · separate legal entity · perpetual succession"
 
-N048 · Perpetual succession simply means the legal entity continues uninterrupted regardless of any partner's death, insolvency, retirement, or change of partners. Unlike an ordinary firm, a partner's death does not dissolve an LLP.
+N048 · And it does not die with anybody. If Priya leaves, or if Nikhil dies, the LLP goes on. The law calls this perpetual succession. A company has it too.
 
-> 1 C: "Perpetual succession: LLP continues despite death, insolvency, or exit of a partner" · H: 4 s
+> 1 C: "Perpetual succession: LLP continues despite death, insolvency, or exit of a partner"
 
-N049 · When the Ministry of Corporate Affairs registers an LLP, it allots a Limited Liability Partnership Identification Number, a seven-character alphanumeric code made of three letters followed by four digits.
+N049 · When the government registers an LLP, it gives it a number, the LLPIN. It has seven characters, first three letters and then four digits. Past exams have asked for exactly that.
 
-> 1 C: "LLPIN: 7-character alphanumeric code (3 letters + 4 digits)" · H: 4 s
+> 1 C: "LLPIN: 7-character alphanumeric code (3 letters + 4 digits)"
 
-N050 · Under Sections Six and Seven of the LLP Act, every LLP must have at least two partners and at least two individual Designated Partners, with at least one of them resident in India.
+N050 · How many people does it need? At least two partners. And at least two of them must be designated partners. Those are real persons, and one of them must live in India.
 
-> 1 C: "Min 2 partners + min 2 individual Designated Partners (at least 1 resident in India)" · H: 4 s
+> 1 C: "Min 2 partners + min 2 individual Designated Partners (at least 1 resident in India)"
 
-N051 · Under Section Seven Sub-section Six, every Designated Partner must obtain a Designated Partner Identification Number from the Central Government, and they are responsible for statutory compliance and signing the resolution to open the bank account.
+N051 · They are the ones who answer to the law. Each of them has his own number, the DPIN, from the Central Government. And when an LLP opens a bank account, we ask for their resolution.
 
-> 1 C: "Every Designated Partner needs DPIN | DPs pass resolution to open bank account" · H: 4 s
+> 1 C: "Every Designated Partner needs DPIN · DPs pass resolution to open bank account"
 
-N052 · Notice two massive differences from an ordinary partnership. Under Section Twenty Six of the LLP Act, every partner is an agent of the LLP only, never an agent of the other partners.
+N052 · You remember that Lingaraj acts for his cousins too. In an LLP it is different. Priya acts for the LLP, but she does not act for Nikhil.
 
-> 1 C: "LLP Act s.26: Partner is agent of LLP ONLY — NOT of other partners" · H: 4 s
+> 1 C: "LLP Act s.26: Partner is agent of LLP ONLY — NOT of other partners"
 
-N053 · And under Section Twenty Eight Sub-section One, a partner's liability is strictly limited to their agreed contribution, so an innocent partner is not personally liable for the LLP's debts or another partner's misconduct, except for their own wrongful act or fraud.
+N053 · And Gowri's second question, who pays? The LLP pays. Priya can lose only what she agreed to bring in. If Nikhil cheats somebody, he answers for it himself, with everything he has. She does not.
 
-> 1 C: "LLP Act s.28(1): Liability limited to agreed contribution (except own wrongful act/fraud)" · H: 4 s
+> 1 C: "LLP Act s.28(1): Liability limited to agreed contribution (except own wrongful act/fraud)"
 
-N054 · That exact shield explains why banks ask for personal or corporate guarantees when lending to an LLP or when an LLP is a borrower: without a guarantee, the bank cannot reach the partners' private assets.
+N054 · That is good for Priya, and not so good for the bank. If the LLP cannot repay a loan, we cannot reach her house. So what does a careful bank ask for, before it lends to an LLP? A guarantee. And it does the same when an LLP is itself a partner somewhere.
 
-> 1 C: "Why banks seek guarantees for LLP loans: partner liability stops at agreed contribution" · H: 4 s
+> 1 C: "Why banks seek guarantees for LLP loans: partner liability stops at agreed contribution"
 
-N055 · Nikhil asks whether their young venture qualifies as a Small LLP for lighter compliance. Under Section Two Sub-section One Clause ta of the LLP Act, two tests must both be satisfied.
+N055 · We are very small, says Nikhil. Is it true that a small LLP has less paperwork? It is true. But small has a fixed meaning in the Act, and it has two tests. You must pass both.
 
-> 1 C: "Small LLP — LLP Act s.2(1)(ta): BOTH limits must be met" · H: 3 s
+> 1 C: "Small LLP — LLP Act s.2(1)(ta): BOTH limits must be met"
 
-N056 · First, the LLP's contribution must not exceed twenty five lakh rupees, or a higher prescribed limit not exceeding five crore rupees. Second, its turnover in the preceding financial year, per its Statement of Accounts and Solvency, must not exceed forty lakh rupees.
+N056 · What the partners brought in may not be more than twenty-five lakh rupees. And the turnover of last year may not be more than forty lakh. The government may raise these limits. Today it is twenty-five and forty.
 
-> 1 C: "Small LLP: Contribution <= ₹25 lakh AND preceding FY turnover <= ₹40 lakh" · H: 4 s
+> 1 C: "Small LLP: Contribution <= ₹25 lakh AND preceding FY turnover <= ₹40 lakh"
 
-N057 · Test both LLP rules right now. An LLP has contribution of twenty lakh rupees and preceding-year turnover of forty five lakh rupees. Does it qualify as a Small LLP, and if one partner dies, does the LLP dissolve?
+N057 · So test this one. The partners brought in twenty lakh, and last year the turnover was forty-five lakh. Is it a small LLP? And if one of the partners dies, is the LLP dissolved?
 
-> Q: "₹20L contribution + ₹45L turnover Small LLP? + death of LLP partner" · H: 7 s
+> 1 C: "Contribution ₹20 lakh, turnover ₹45 lakh: small LLP? · A partner dies: dissolved?" · H: 8 s
 
-N058 · No, it is not a Small LLP, because turnover exceeded forty lakh rupees and both limits must be met together. And no, a partner's death does not dissolve the LLP, because it enjoys perpetual succession.
+N058 · It is not small. The first test is passed, but the second is not. And it is not dissolved, it goes on.
 
-> A: "Not a Small LLP (turnover > ₹40L) | Does NOT dissolve (perpetual succession)" · H: 4 s
+> 1 C: "Not small (turnover > ₹40 lakh) · goes on: perpetual succession"
 
-## Step 4: Hindu Undivided Family (HUF)
+## Hindu Undivided Family (HUF)
 
-N059 · Finally, a young woman named Kavya steps up to Keerthana's desk. Her father, who was the Karta of their Hindu Undivided Family textile business, passed away last month, leaving Kavya's mother, her fourteen-year-old brother Rohan, and twenty-two-year-old Kavya herself.
+N059 · The young woman has waited all morning. Kavya is twenty-two. Her family sells saris, and her father ran the business as the head of the family. He died last month. At home there are her mother, and her brother Kartik, who is fourteen.
 
-> 1 C: "Step 4: HUF — Kavya (22), brother Rohan (14), mother" · H: 3 s
+> 1 C: "HUF — Kavya (22), brother Kartik (14), mother"
 
-N060 · Unlike a partnership created by contract or an LLP created by registration, a Hindu Undivided Family is created purely by status under Hindu law, through birth in a Hindu, Buddhist, Jain, or Sikh family.
+N060 · This is a Hindu Undivided Family, an HUF. Nobody signed a contract for it, and nobody registered it. You are born into it. Hindus can have one, and Buddhists, Jains and Sikhs too.
 
-> 1 C: "HUF created by STATUS (Hindu, Buddhist, Jain, Sikh) — NOT by contract" · H: 4 s
+> 1 C: "HUF created by STATUS (Hindu, Buddhist, Jain, Sikh) — NOT by contract"
 
-N061 · Thimmaiah hesitates when Kavya asks to sign as the new Karta, wondering whether only a male can be Karta or whether they must wait for fourteen-year-old Rohan to turn eighteen.
+N061 · The head of the family is the Karta. Now Kavya wants to sign as the Karta. Thimmaiah is not sure. A daughter? Must we not wait till the boy is eighteen? What would you say?
 
-> 1 C: "Can 22-year-old daughter Kavya become Karta?" · H: 3 s
+> 1 C: "Can 22-year-old daughter Kavya become Karta?"
 
-N062 · Gowri sets Thimmaiah right. Under Section Six Sub-section One Clause a of the Hindu Succession Act of nineteen fifty six, as amended in two thousand and five, a daughter in a Mitakshara Joint Hindu Family becomes a coparcener by birth in her own right, exactly like a son.
+N062 · Gowri shakes her head. Since two thousand and five a daughter is a coparcener by birth, just like a son. A coparcener is a member who has his own share in the family property from birth.
 
-> 1 C: "Hindu Succession Act s.6(1)(a): Daughter (married or unmarried) = coparcener by birth" · H: 4 s
+> 1 C: "Hindu Succession Act s.6(1)(a): Daughter (married or unmarried) = coparcener by birth"
 
-N063 · That right holds whether the daughter is married or unmarried. Because the Karta is simply the senior-most adult coparcener, a woman can be Karta — so twenty-two-year-old Kavya becomes the new Karta, while her mother is a member rather than a coparcener and Rohan is still a minor.
+N063 · It does not matter whether she is married. And the Karta is the eldest coparcener who is an adult. The mother is a member of the family, but she is not a coparcener. Kartik is still a child. So who is left? Kavya. She is the new Karta.
 
-> 1 C: "Senior-most adult coparcener = Karta (woman/daughter CAN be Karta) -> Kavya (22)" · H: 4 s
+> 1 C: "Senior-most adult coparcener = Karta (woman/daughter CAN be Karta) -> Kavya (22)"
 
-N064 · Between two adult coparcener sons aged thirty six and thirty, the elder thirty-six-year-old would be Karta. And remember: the death or withdrawal of one coparcener never puts the HUF's existence in jeopardy; the family entity continues.
+N064 · And if there were two grown-up sons, of thirty-six and of thirty? Then the elder. And did the family end when the father died? No. One coparcener may die or leave, and the HUF remains.
 
-> 1 C: "Death/exit of a coparcener does NOT dissolve the HUF" · H: 4 s
+> 1 C: "Death/exit of a coparcener does NOT dissolve the HUF"
 
-N065 · What happens to the deceased father's own share in the HUF property? Under Section Six Sub-section Three of the Hindu Succession Act, survivorship is abolished: his notional share passes by Will, or if there is no Will, by intestate succession equally to Class One heirs.
+N065 · And the father's own share, who gets it? In the old days it simply went to the other coparceners. That is over. If he left a will, the will decides. If not, it goes to his nearest heirs, whom the law calls Class One. Here it is Kavya, her brother and their mother.
 
-> 1 C: "Section 6(3): Survivorship abolished | Notional share passes by Will or intestate to Class I heirs" · H: 4 s
+> 1 C: "Section 6(3): Survivorship abolished · Notional share passes by Will or intestate to Class I heirs"
 
-N066 · How is an HUF bank account opened and operated? All adult coparceners sign the HUF declaration and mandate form, and the Karta operates the account with implied authority to borrow for family business or legal necessity.
+N066 · For the account, all adult coparceners sign the declaration. After that Kavya operates it. May she also borrow? Yes, for the family business or for a real need of the family. She has implied authority for that.
 
-> 1 C: "HUF account: all adult coparceners sign mandate | Karta operates & has implied borrowing authority" · H: 4 s
+> 1 C: "HUF account: all adult coparceners sign mandate · Karta operates & has implied borrowing authority"
 
-N067 · Kavya also brings an account payee cheque drawn in her own name as Karta and asks if it can be collected into the HUF account. Gowri checks the rule: yes, collecting account payee cheques drawn in the Karta's name into the HUF account is permitted with a proper HUF mandate and due precaution.
+N067 · She has a cheque with her. It is crossed account payee, and it is made out to her, not to the HUF. Can it go into the HUF account? You learned that such a cheque goes only to the payee. But the Karta and her family are a special case. With the mandate of the HUF, and with due care, the bank may do it.
 
-> 1 C: "A/c payee cheque in Karta's name -> HUF account ALLOWED with mandate & precaution" · H: 4 s
+> 1 C: "A/c payee cheque in Karta's name -> HUF account ALLOWED with mandate & precaution"
 
-N068 · One crucial contrast before we close the HUF file: financial liability. The Karta carries unlimited personal liability for HUF debts, whereas all other coparceners carry limited liability restricted strictly to their share in the HUF property.
+N068 · And who must pay, if the sari business fails? The Karta, without any limit, even with her own money. Her brother can lose only his share in the family property.
 
-> 1 C: "HUF liability: Karta = UNLIMITED personal | Other coparceners = LIMITED to HUF share" · H: 4 s
+> 1 C: "HUF liability: Karta = UNLIMITED personal · Other coparceners = LIMITED to HUF share"
 
-N069 · Quick check on HUF rules. In a Joint Hindu Family, a married eldest daughter takes over as Karta after her father dies, leaving a twenty-five-year-old younger brother. Who is Karta, and whose personal assets are at unlimited risk if the HUF defaults on a bank loan?
+N069 · Here is another family. The father dies. The eldest child is a daughter, and she is married. Her brother is twenty-five. Who becomes the Karta? And if the HUF cannot repay its loan, whose own savings are in danger?
 
-> Q: "Married eldest daughter vs younger brother (25) + Karta liability" · H: 7 s
+> 1 C: "Married eldest daughter · brother, 25: who is Karta? · whose own savings are in danger?" · H: 7 s
 
-N070 · The married eldest daughter is Karta because marriage does not take away her coparcenary seniority by birth. And only she, as Karta, carries unlimited personal liability; her brother's liability is limited to his share in the HUF property.
+N070 · The daughter, because she is the eldest, and marriage changes nothing. And only her own savings, because she is the Karta.
 
-> A: "Married eldest daughter = Karta (unlimited liability) | Brother = limited to HUF share" · H: 4 s
+> 1 C: "The daughter · only the Karta: unlimited"
 
-## Five-Mark Case Study: Kaveri Commercial Bank, Mysuru
+## Five-Mark Case Study: Penna Commercial Bank, Anantapur
 
-N071 · Let us leave Hosapete for a five-mark case study in Mysuru, at Kaveri Commercial Bank. Branch officer Suresh handles four tricky account files in one afternoon.
+N071 · Come with me across the border to Anantapur, to Penna Commercial Bank. Harsha has three files on his desk, and he wants to be at his son's cricket match by five.
 
-> 1 C: "5-Mark Case: Kaveri Commercial Bank, Mysuru — officer Suresh" · H: 2 s
+> 1 C: "5-Mark Case: Penna Commercial Bank, Anantapur — officer Harsha"
 
-N072 · File one is an unregistered spice-trading partnership run by Prasad and Vinay, with Mohan as a sleeping partner. Mohan sends a written notice stopping payment on a cheque signed by Prasad, and the next week Prasad wants to revoke that stop-payment alone.
+N072 · The first file is a spice firm, not registered: Prasad, Eswar, and Mohan, who sleeps. But today Mohan is wide awake. He writes, stop the cheque that Prasad signed. A week later Prasad comes alone, and wants that cheque paid.
 
-> B: "File 1: Unregistered firm (Prasad, Vinay, sleeping partner Mohan) — stop-payment & revocation" · H: 4 s
+> 1 C: "Unregistered firm (Prasad, Eswar, sleeping partner Mohan) — stop-payment & revocation"
 
-N073 · File two is a working-capital loan request from Ananya, a Designated Partner of a three-partner LLP with contribution of thirty lakh rupees and last year's turnover of twenty lakh rupees.
+N073 · The second is an LLP with three partners, and Ananya is one of the designated partners. They brought in thirty lakh rupees, and last year they sold for twenty lakh. They need a loan.
 
-> B: "File 2: Ananya's LLP — ₹30L contribution, ₹20L turnover, loan guarantee" · H: 3 s
+> 1 C: "Ananya's LLP — ₹30L contribution, ₹20L turnover, loan guarantee"
 
-N074 · File three is an HUF account where the Karta died leaving his wife, a thirty-year-old married daughter Meenakshi, and a twenty-six-year-old son.
+N074 · The third is an HUF. The Karta has died. He leaves his wife, a married daughter Meenakshi, who is thirty, and a son of twenty-six.
 
-> B: "File 3: HUF — wife, married daughter Meenakshi (30), son (26)" · H: 3 s
+> 1 C: "HUF — wife, married daughter Meenakshi (30), son (26)"
 
-N075 · First two marks on the partnership. Must Suresh honour sleeping partner Mohan's stop-payment order, and can Prasad lift it by himself?
+N075 · Take the spice firm. Must Harsha stop the cheque because of Mohan's letter? And can Prasad release it alone?
 
-> Q: "Case Q1 & Q2: Sleeping partner stop-payment + sole revocation" · H: 8 s
+> 1 C: "Sleeping partner stops a cheque: obey? · Prasad alone releases it?" · H: 7 s
 
-N076 · Yes, Suresh must honour a stop-payment from any single partner, including a sleeping partner. And no, Prasad cannot revoke it alone: revoking a stop-payment requires all partners or the joint authorised signatories.
+N076 · He must stop it. And Prasad alone cannot release it. For that, all of them must sign, or the joint signatories.
 
-> A: "Q1: Yes (any partner can stop) | Q2: No (all partners / joint signatories to revoke)" · H: 4 s
+> 1 C: "Stop: any partner · Release: all, or the joint signatories"
 
-N077 · Third and fourth marks on Ananya's LLP. Does her LLP qualify as a Small LLP, and why does Suresh ask for the partners' personal guarantees on the loan?
+N077 · Now Ananya. She tells Harsha, we are a small LLP. Is that right? And Harsha asks the partners for a personal guarantee. She is offended. What is his reason?
 
-> Q: "Case Q3 & Q4: Small LLP (₹30L / ₹20L) + why personal guarantee?" · H: 8 s
+> 1 C: "₹30 lakh brought in, ₹20 lakh turnover: small LLP? · Why a guarantee?" · H: 8 s
 
-N078 · No, it is not a Small LLP, because its contribution of thirty lakh rupees crosses the twenty five lakh ceiling even though turnover is below forty lakh. Suresh asks for personal guarantees because an LLP partner's liability is limited to their agreed contribution under Section Twenty Eight.
+N078 · It is not small, because thirty lakh is over twenty-five. And his reason is not mistrust. Without a guarantee, the partners can lose only what they agreed to bring in.
 
-> A: "Q3: No (contribution > ₹25L) | Q4: Partner liability limited to agreed contribution (s.28)" · H: 4 s
+> 1 C: "Not small (contribution > ₹25 lakh) · liability limited to contribution"
 
-N079 · Fifth mark on the HUF. Who becomes the new Karta of Meenakshi's family account, and does the father's death end the HUF?
+N079 · And the last file. Who signs for the family now, and is there still a family to sign for?
 
-> Q: "Case Q5: New Karta + does HUF continue?" · H: 6 s
+> 1 C: "New Karta? · Does the HUF continue?" · H: 6 s
 
-N080 · Thirty-year-old married daughter Meenakshi becomes the new Karta as the senior-most adult coparcener, and the father's death does not end the HUF.
+N080 · Meenakshi signs, she is the eldest. And the HUF goes on. Harsha sees the last ten overs.
 
-> A: "Q5: Meenakshi (30) is new Karta | HUF continues" · H: 3 s
+> 1 C: "Meenakshi, 30 · HUF continues"
 
 ## Five Past-Exam Style Questions
 
-N081 · Before we wrap up, try five quick exam-style questions covering points we have not quizzed yet. Answer each one aloud.
+N081 · Five more, short, as the paper asks them.
 
-> B: "5 quick questions — pause and answer aloud" · H: 2 s
+> 1 C: "5 quick questions — pause and answer aloud"
 
-N082 · Question one. Can a bank set off a partnership firm's credit balance against one partner's personal loan, or set off a partner's personal credit balance against the firm's overdraft?
+N082 · One. A firm has an overdraft, and a partner has a fixed deposit of his own with the same bank. Another partner has a personal loan, and the firm has money. In which of the two cases can the bank set off?
 
-> Q: "Q1: Direction of set-off between firm and partner" · H: 7 s
+> 1 C: "1. Partner's deposit → firm's overdraft? · Firm's money → partner's loan?" · H: 8 s
 
-N083 · A bank can set off a partner's personal credit balance against the firm's overdraft, because partners are jointly and severally liable. It cannot set off the firm's credit against a partner's personal loan.
+N083 · Only in the first. The partner is liable for the firm. The firm is not liable for the partner.
 
-> A: "Partner's credit -> firm's debt ALLOWED | Firm's credit -> partner's debt BARRED" · H: 4 s
+> 1 C: "Partner's money → firm's debt: yes · Firm's money → partner's debt: no"
 
-N084 · Question two. How many characters make up a Limited Liability Partnership Identification Number allotted by the Ministry of Corporate Affairs?
+N084 · Two. Which of these is an LLPIN? A: three letters and four digits. B: twenty characters. C: ten characters, like a PAN.
 
-> Q: "Q2: Length and format of LLPIN" · H: 6 s
+> 1 C: "2. LLPIN? A: 3 letters + 4 digits · B: 20 characters · C: 10 characters" · H: 5 s
 
-N085 · Seven characters: an alphanumeric code of three letters followed by four digits.
+N085 · A, seven in all. The twenty characters belong to the LEI.
 
-> A: "7-character alphanumeric code (3 letters + 4 digits)" · H: 3 s
+> 1 C: "A: 7 characters · (20 = LEI)"
 
-N086 · Question three. In an LLP, what is the minimum number of Designated Partners, and what identification number must each of them obtain from the Central Government?
+N086 · Three. Somebody says, an LLP needs three designated partners, and all must live in India. What is wrong?
 
-> Q: "Q3: Min Designated Partners & required ID" · H: 6 s
+> 1 C: "3. \"3 designated partners, all resident in India\": what is wrong?" · H: 6 s
 
-N087 · At least two individual Designated Partners, with at least one resident in India, and each must obtain a Designated Partner Identification Number, or DPIN.
+N087 · Both. Two are enough, and one of the two must be resident in India.
 
-> A: "Min 2 individual DPs (1 resident in India) + DPIN" · H: 3 s
+> 1 C: "Minimum 2 · at least 1 resident in India"
 
-N088 · Question four. What is the maximum number of partners permitted in an ordinary partnership firm today, and what percentage of capital or profits defines a beneficial owner?
+N088 · Four. How many partners may an ordinary firm have at the most? And from what share is a partner a beneficial owner?
 
-> Q: "Q4: Max partners + BO threshold for partnership" · H: 7 s
+> 1 C: "4. Most partners in a firm? · Beneficial owner from?" · H: 6 s
 
-N089 · Fifty partners uniformly, replacing the old ten and twenty limits, and a natural person owning or entitled to more than ten percent of capital or profits is a beneficial owner.
+N089 · Fifty. And more than ten per cent of the capital or the profits.
 
-> A: "Max 50 partners | Beneficial Owner > 10% capital or profits" · H: 4 s
+> 1 C: "50 · > 10 % of capital or profits"
 
-N090 · Question five. Under Section Six Sub-section Three of the Hindu Succession Act, how does a deceased coparcener's share in an HUF devolve today?
+N090 · Five. A coparcener dies and leaves a will. Does his share go to the other coparceners, or to the person named in the will?
 
-> Q: "Q5: Devolution of deceased coparcener's HUF share" · H: 6 s
+> 1 C: "5. Coparcener dies with a will: share goes to?" · H: 6 s
 
-N091 · Survivorship is abolished: the deceased coparcener's notional share passes by Will, or by intestate succession equally to Class One heirs.
+N091 · To the person in the will. The old rule, that the survivors take it, is abolished.
 
-> A: "No survivorship | Passes by Will or intestate succession to Class I heirs" · H: 3 s
+> 1 C: "By the will · survivorship abolished, s.6(3)"
 
 ## From Memory
 
-N092 · Close your eyes for a minute and pull four anchors of today's class straight from memory, one at a time.
+N092 · Now without your notes. Think of our four parties, one after the other.
 
-> M: "Full class mind map: Sole Prop (1 person, 2 proofs/1+CPV) · SHG (office bearers KYC) · Partnership (s.4, max 50, s.25 joint & several, s.19(2) bars, s.30 minor 6m, s.42(c) death/Clayton, s.69 no suit) · LLP (body corp, perpetual, 7-char LLPIN, 2 DPs+DPIN, s.26 agent of LLP only, s.28 limited, Small LLP <=25L & <=40L) · HUF (status, daughter coparcener s.6(1)(a), woman Karta, Karta unlimited vs coparceners limited)" · H: 2 s
+> 1 C: "Four parties, from memory"
 
-N093 · First: how many business proofs are needed for a sole proprietorship account, and whose KYC suffices to open a Self Help Group savings account?
+N093 · Chandrappa's shop: how many proofs of the business, and what if he has only one?
 
-> M: "1. Sole prop business proofs & SHG SB opening KYC?" · H: 6 s
+> 1 C: "1. Proofs of the business? · only one?" · H: 4 s
 
-N094 · Two business proofs, or one with contact point verification, for a sole proprietorship; and office bearers only for opening an SHG savings account.
+N094 · Two, or one with a visit to the shop.
 
-> M: "2 proofs (or 1 + CPV) | SHG: office bearers only" · H: 3 s
+> 1 C: "2 proofs (or 1 + CPV) · SHG: office bearers only"
 
-N095 · Second: what is the maximum partner limit in a partnership firm, and within how many months of turning eighteen must a minor admitted to benefits give public notice?
+N095 · The dal mill: how long does the boy have to choose, once he is eighteen?
 
-> M: "2. Max partners + minor election window?" · H: 6 s
+> 1 C: "2. Minor turns 18: how long to choose?" · H: 4 s
 
-N096 · Fifty partners, and six months from majority or knowledge of admission.
+N096 · Six months.
 
-> M: "50 partners | 6 months" · H: 3 s
+> 1 C: "50 partners · 6 months"
 
-N097 · Third: what are both ceilings for a Small LLP — contribution and preceding-year turnover?
+N097 · The LLP: what are the two limits for a small one?
 
-> M: "3. Small LLP contribution & turnover limits?" · H: 6 s
+> 1 C: "3. Small LLP: two limits?" · H: 4 s
 
-N098 · Contribution up to twenty five lakh rupees, and preceding financial year turnover up to forty lakh rupees.
+N098 · Twenty-five lakh brought in, and forty lakh of turnover.
 
-> M: "Contribution <= ₹25 lakh | Turnover <= ₹40 lakh" · H: 3 s
+> 1 C: "Contribution <= ₹25 lakh · Turnover <= ₹40 lakh"
 
-N099 · Fourth: in a Hindu Undivided Family, how does the Karta's liability differ from that of other coparceners?
+N099 · And the family: who is liable without limit?
 
-> M: "4. HUF liability: Karta vs coparceners?" · H: 6 s
+> 1 C: "4. HUF: unlimited liability?" · H: 4 s
 
-N100 · The Karta has unlimited personal liability, while other coparceners have limited liability restricted to their share in the HUF property.
+N100 · Only the Karta. And here they are together on one map: the man with a signboard, the cousins, the LLP, and the family. Under each of them you see who signs and who pays.
 
-> M: "Karta = unlimited personal | Coparceners = limited to HUF share" · H: 3 s
+> 1 M: centre "A06: who signs, who pays" · "Sole proprietor: he is the firm · 2 proofs, or 1 + visit · SHG: office bearers' KYC" · "Partnership (1932): agreement, lawful business, profit, agency · max 50 · joint and several · all sign the mandate · any partner stops, all release · minor: benefits only, 6 months · death dissolves unless the deed says otherwise · unregistered: cannot sue" · "LLP (2008): separate person, perpetual · LLPIN 7 characters · 2 designated partners, 1 resident, DPIN · liability = contribution · small: ≤ ₹25 lakh and ≤ ₹40 lakh" · "HUF: by birth · eldest adult coparcener = Karta, daughter too · Karta unlimited, others their share · share by will or to Class I heirs"
 
 ## Closing and Homework for A06b
 
-N101 · Back in Hosapete, Keerthana stacks all four account files neatly as the lunch bell rings. Right at the door stand two more applicants: the sole founder of a newly registered One Person Company asking whether he must name a nominee, and one trustee out of three from an old temple trust asking to sign cheques alone.
+N101 · Kavya takes her new cheque book and thanks everybody. At the door she meets two men. One has founded a company all alone, and he wants to know why he must name a nominee for it. The other is one of three trustees of a temple, and he would like to sign alone. What would you tell them?
 
-> 1 C: "Homework for A06b: One Person Company nominee + 1 of 3 trustees signing alone" · H: 3 s
+> 1 C: "Homework for A06b: One Person Company nominee + 1 of 3 trustees signing alone"
 
-N102 · Hold those two puzzles until our next session, when we open accounts for companies, trusts, and societies right here at Kadamba Bank.
+N102 · Gowri asks them to come tomorrow, after ten. And bring the other two trustees, she calls after them.
 
-> 1 C: "Next class (A06b): Companies, Trusts, and Societies" · H: 3 s
+> 1 C: "Next: companies, trusts and societies"
