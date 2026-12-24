@@ -260,8 +260,8 @@ N074 · Only on the interest of the debenture.
 N075 · Do it once with your own numbers. A thousand, nine per cent, two years, and people want ten.
 > 9 C: "Your task: coupon ₹90, 2 years, 10%: factors 1.736 and 0.826"
 
-N076 · Dattatreya lays the old paper back into the drawer. The steel plant doesn't exist any more. But my father got every stamp, he says. Shailaja has written three numbers on the edge of the newspaper. Eight point two, nine, and fourteen.
-> 9 S: three numbers on a newspaper margin
+N076 · Dattatreya lays the old paper back into the drawer. The steel plant doesn't exist any more. But my father got every stamp, he says. Shailaja has written three numbers on the back of an envelope. Eight point two, nine, and fourteen.
+> 9 S: three numbers on the back of an envelope
 
 N077 · And if somebody wanted interest now and a piece of the company later, she asks? For that there's also a paper, says Tejas. Today there is one for almost everything.
 > 9 C: "Next time: newer ways of financing"

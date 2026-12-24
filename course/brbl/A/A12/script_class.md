@@ -41,7 +41,7 @@ N008 · And if the answer is no? The company can appeal, within thirty days. Not
 N009 · One small figure for retail clearing houses. If several banks run one together as a company, at least fifty-one per cent must belong to public sector banks.
 > 2 C: "Retail clearing house company: public sector banks hold at least 51%"
 
-N010 · Within the RBI, who looks after this? For many years it was a board with a long name, the BPSS. Since May twenty twenty-five it is the Payments Regulatory Board. Half of it is new, because the Government sends three people.
+N010 · Within the RBI, who looks after this? For many years it was the BPSS, the Board for Regulation and Supervision of Payment and Settlement Systems. Since May twenty twenty-five it is the Payments Regulatory Board. Half of it is new, because the Government sends three people.
 > 2 C: "PAYMENTS REGULATORY BOARD (from 20 May 2025, replaced BPSS): Governor (chair) · Deputy Governor and Executive Director for payments · 3 CENTRAL GOVERNMENT nominees"
 
 N011 · The RBI can set the standards, how the message looks, at what time it goes, and who may take part. It can also give orders to the operator, and he must follow them at once and report back.
@@ -65,7 +65,7 @@ N015 · In the evening the banks count up what they owe each other. Suppose that
 N016 · No. Once it is settled, it is final. Without this rule, one falling bank would pull all the others down with it.
 > 3 C: "SETTLEMENT FINALITY: final and irrevocable, even if a participant becomes insolvent · netting recognised"
 
-N017 · And another thing. You know the cheque that comes back because there is no money. That can end before a judge. What about an instalment that is taken from the account electronically, and there is no money in it?
+N017 · Now suppose that Girija pays her loan by electronic instalments, and there is no money in her account. You know the cheque that comes back because there is no money. That can end before a judge. What about an instalment that is taken from the account electronically, and there is no money in it?
 > 3 S: a returned cheque beside a phone
 
 N018 · Exactly the same. Up to two years in prison, or a fine of up to twice the amount, or both. The section is twenty-five of this Act, and it is the twin of section one hundred and thirty-eight for cheques.
@@ -77,7 +77,7 @@ N019 · But as with the cheque, there must be a real debt, and the demand notice
 
 ## Before we go online
 
-N020 · Now to our own app. The old books know three levels of internet banking. On the first level, the bank only shows something, its rates and its branches. On the second you can write to it and ask for your balance. And on the third, money really moves.
+N020 · Now to our own app. The old books know three levels of internet banking. The first level is only for information. The bank shows its rates and its branches. On the second you can write to it and ask for your balance. And on the third, money really moves.
 > 4 C: "3 LEVELS: 1. INFORMATION only · 2. COMMUNICATIVE (electronic information transfer) · 3. TRANSACTIONAL"
 
 N021 · The new rules, in force since the first of January twenty twenty-six, know only two. She can look, or she can do something. View-only, and transactional.
@@ -86,7 +86,7 @@ N021 · The new rules, in force since the first of January twenty twenty-six, kn
 N022 · For looking, no permission is needed. The bank tells the RBI, within thirty days. But if money can move, the RBI must agree before.
 > 4 C: "VIEW-ONLY: intimation to RBI within 30 DAYS (PRAVAAH portal) · TRANSACTIONAL: PRIOR APPROVAL of RBI"
 
-N023 · And for this, it wants to see a clean report on your computers, for the last two years, from an auditor whom CERT-In has on its list.
+N023 · And for this, it wants a clean audit report on your computer security, for the last two years, from an auditor on the list of CERT-In, the country's cyber security agency.
 > 4 C: "Transactional: clean IS AUDIT, last 2 financial years, by a CERT-In empanelled auditor"
 
 N024 · These rules are for the ordinary commercial banks. Small finance banks, payments banks and local area banks are not in this one, they have their own.
@@ -95,7 +95,7 @@ N024 · These rules are for the ordinary commercial banks. Small finance banks, 
 N025 · A co-operative bank can do it as well, also with approval. It needs core banking, enough capital for its rules, and a net worth of fifty crore. If its licence asks for more than fifty, then that.
 > 4 C: "CO-OPERATIVE BANK, transactional: prior approval · core banking, IPv6-ready · minimum CRAR · net worth: ₹50 CRORE or the licence requirement, the HIGHER (31 March)"
 
-N026 · In old papers, the bank also had to have ten per cent CRAR, and bad loans under seven per cent. This was the old list. If only those options are there, you know them.
+N026 · In old papers, the bank also had to have a capital ratio of ten per cent, and bad loans under seven per cent. This was the old list. If only those options are there, you know them.
 > 4 C: "Older list: CRAR ≥ 10% · net worth ₹50 crore · gross NPA < 7%, net NPA ≤ 3% · profit last year and in 3 of the last 4"
 
 N027 · Vikrant would like to make it easy. Whoever opens an account gets the app at once, whether she wants it or not. May he do it?
@@ -125,23 +125,23 @@ N033 · And the third, with the customer herself. She gave away the number. Then
 N034 · So report it, at once. To the bank, and to the number one nine three zero. That is the helpline for cyber crime. And who must prove that the customer was careless? The bank.
 > 5 C: "Report: bank + 1930 / cyber crime portal · BURDEN OF PROOF: on the BANK"
 
-N035 · At ten Girija loses eighteen thousand, by her own mistake. At eleven she calls the bank. At twelve another six thousand go off. Who bears what?
+N035 · At ten Girija loses eighteen thousand, by her own mistake. At eleven she calls the bank. At twelve another six thousand rupees goes out. Who bears what?
 > 5 C: "10:00 lost ₹18,000 (own mistake) · 11:00 reported · 12:00 lost ₹6,000 → who bears what?" · H: 9 s
 
 N036 · She bears the eighteen, and the bank bears the six.
 > 5 C: "Before reporting: customer · after reporting: bank"
 
-N037 · But for small people there is something new. If somebody loses up to fifty thousand like this, he gets eighty-five per cent back, and at most twenty-five thousand. Once in his life. And only if he reports it within five days, to the bank and to one nine three zero.
+N037 · But for small frauds there is something new. If somebody loses up to fifty thousand like this, he gets eighty-five per cent back, and at most twenty-five thousand. Once in his life. And only if he reports it within five days, to the bank and to one nine three zero.
 > 5 C: "SMALL-VALUE COMPENSATION: loss up to ₹50,000 · 85% of the net loss, max ₹25,000 · ONCE in a lifetime · reported within 5 days · for the first year"
 
 N038 · So how much does Girija get for her eighteen thousand? Take eighty-five per cent.
-> 5 C: "₹18,000 × 85% = ?" · H: 10 s
+> 5 C: "₹18,000 × 85% = ?" · H: 15 s
 
 N039 · Fifteen thousand three hundred.
 > 5 C: "18,000 × 0.85 = ₹15,300 (< ₹25,000)"
 
 N040 · And her cousin, who has lost forty thousand?
-> 5 C: "₹40,000 × 85% = ₹34,000 → he gets?" · H: 7 s
+> 5 C: "₹40,000 × 85% = ₹34,000 → he gets?" · H: 10 s
 
 N041 · Twenty-five thousand. More is not possible.
 > 5 C: "Cap: ₹25,000"
@@ -158,16 +158,16 @@ N044 · Three working days, the old one. Five calendar days, the new one. Look a
 
 ## The house and the ombudsman
 
-N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. Who is there for her? First somebody in the bank itself. And that is not a clerk of the bank, but a stranger.
+N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. Who is there for her? First the internal ombudsman, inside the bank itself. He is not a clerk of the bank, but a stranger.
 > 6 C: "INTERNAL OMBUDSMAN (IO): inside the bank, but independent"
 
-N046 · He was a general manager in another house, and he has never worked here. He stays at least three years and at most five. Every commercial bank with ten or more banking outlets must have one. In the older scheme it said, more than ten.
+N046 · He was a general manager in another bank, and he has never worked here. He stays at least three years and at most five. Every commercial bank with ten or more banking outlets must have one. In the older scheme it said, more than ten.
 > 6 C: "IO: commercial banks with 10 OR MORE banking outlets (2026) · 2018 scheme: more than 10, RRBs excluded · GM rank from outside · 3 to 5 years"
 
 N047 · Girija cannot write to him. If the bank wants to reject a complaint, or gives her only a half of it, the case goes to him by itself. He looks at it before the answer goes out.
 > 6 C: "No direct complaints · every REJECTED or PARTLY resolved complaint goes to the IO automatically (within 20 days)"
 
-N048 · Can the bank throw out his decision? Only one person can, the director in charge of customer service. And there is no appeal against him. One paper asked just that. But the customer must be told that she can go on, to the RBI.
+N048 · Can the bank overrule his decision? Only one person can, the director in charge of customer service. And there is no appeal against him. One paper asked just that. But the customer must be told that she can go on, to the RBI.
 > 6 C: "IO overruled only by the COMPETENT AUTHORITY (director in charge of customer service) · NO appeal against the IO · customer told: RBI Ombudsman"
 
 N049 · And this is the second door, the ombudsman of the RBI. It costs nothing. The scheme is new, since the first of July twenty twenty-six. Older complaints still go by the one from twenty twenty-one.
@@ -224,11 +224,11 @@ N064 · Then the old rule. At most ten thousand.
 N065 · Question three. The new app. Is a letter to the RBI enough?
 > 7 C: "3. Transactional app → intimation enough?" · H: 5 s
 
-N066 · No, it needs the approval before.
+N066 · No, it needs the prior approval of the RBI.
 > 7 C: "Prior approval of RBI"
 
 N067 · Question four. The bank rejects another complaint. Who must see this before the customer gets the letter?
-> 7 C: "4. Complaint to be rejected → who reviews it first?" · H: 5 s
+> 7 C: "4. Complaint to be rejected → who reviews it first?" · H: 7 s
 
 N068 · The internal ombudsman.
 > 7 C: "Internal Ombudsman"
@@ -258,7 +258,7 @@ N075 · Two years.
 > 8 C: "s. 25: 2 years, or twice the amount"
 
 N076 · Three. Can a customer appeal against the internal ombudsman?
-> 8 C: "Q3. Appeal against the Internal Ombudsman?" · H: 4 s
+> 8 C: "Q3. Appeal against the Internal Ombudsman?" · H: 6 s
 
 N077 · No. He goes to the RBI ombudsman.
 > 8 C: "No appeal → RBI Ombudsman"
