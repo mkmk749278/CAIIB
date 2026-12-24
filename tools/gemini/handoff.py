@@ -267,7 +267,8 @@ def pull(lid, ver):
         sys.exit(4)
     # A long answer comes as several files ("..._part2"); keep them all (2026-12-23: only the newest was fetched before).
     part = lambda f: (re.search(r"_part(\d+)", f["Name"], re.I) or [None, "1"])[1]
-    here = [f for f in cands if re.search(rf"_{re.escape(ver)}(?![0-9])", f["Name"])] or cands[-1:]
+    here = [f for f in cands if re.search(rf"_{re.escape(ver)}(?![0-9])", f["Name"])] \
+        or [f for f in cands if re.match(r"from_gemini(_part\d+)?(\.|$)", f["Name"], re.I)] or cands[-1:]  # no round in the names: every part (2026-12-24)
     files = {part(f): f for f in here}  # the newest of each part
     f = files.get("1") or files[min(files, key=int)]
     texts = {}
