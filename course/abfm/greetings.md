@@ -12,3 +12,4 @@
 | A09 | Harsha's chart on the wall, forty boxes; Ganapati brings tea and asks where he is on it. | You may, she says. And you will also answer for it. | Mandovi Bank, Hubballi; case: Ghataprabha Commercial Bank, Bagalkot: Nirmala, Prashant, Shabana |
 | A05 | The string is off, and the parcel from Panaji lies open: a blue binder of ninety pages. | Who decided this; that is where we begin next time. | Mandovi Bank, Hubballi; case: Hemavathi Commercial Bank, Chikkamagaluru: Suhasini, Dhananjay, Rizwan |
 | A08 | A blue van stands in the yard at Hubballi and nobody may fill the tank. | Then draw it, he says, so that it stays. | Mandovi Bank, Hubballi; case: Malaprabha Commercial Bank, Gokak: Rukmini, Arvind, Zubeda |
+| A11 | The door that bangs: Savita and Mahesh have not spoken for three weeks. | Four chairs are empty. | Mandovi Bank, Hubballi; case: Haridra Commercial Bank, Ranebennur: Sunanda, Basappa, Imran |

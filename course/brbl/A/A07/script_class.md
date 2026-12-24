@@ -1,6 +1,6 @@
-# A07 · "A Chair for Life: the Board, the Chairman and Who May Not Work in a Bank" · CLASS EDITION (r1, with cue sheet)
+# A07 · "A Chair for Life: the Board, the Chairman and Who May Not Work in a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 9 / 9 / 9
 - Syllabus: A2.5 to A2.8 — Board of Directors; Chairman and Managing Director; additional directors; restrictions on employment.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Papagni Commercial Bank, Kadiri (Lavanya, Raghunath, Sirisha).
@@ -53,7 +53,7 @@ N012 · A company has thirty crore of share capital. Somebody holds shares for t
 N013 · Yes. Ten per cent would be three crore, and he is below that. But two crore is the smaller limit, and he is over it.
 > 2 C: "10% = ₹3 crore · limit = ₹2 crore (the less) · 2.5 > 2 → yes"
 
-N014 · A board of twelve people. Fifty-one per cent of twelve is a little more than six, so seven of them need the special knowledge. How many of these seven must come at least from farming, co-operation or small industry?
+N014 · A board of twelve people. Fifty-one per cent of twelve is a little more than six, so seven of them need the special knowledge. At least how many of these seven must come from farming, co-operation or small industry?
 > 2 C: "Board of 12: 51% = 6.12 → 7 · village side: at least?" · H: 6 s
 
 N015 · Two. It is always two, and never a percentage.
@@ -128,7 +128,7 @@ N034 · Who is a Managing Director? The one in whose hands the whole business li
 N035 · Can the tile seller do it? The law wants somebody who has worked in a bank or a financial institution and knows how it goes, or somebody who has managed money, economy or a business on a large scale.
 > 5 C: "Needs special knowledge AND practical experience of: working of a bank or financial institution, or financial, economic, business administration"
 
-N036 · Then the cousin says, I do it beside my shop. No. A whole-time chairman or Managing Director cannot be a director of another company, or a partner in a firm, or have a big piece in one. Only the bank's own subsidiary, or a charity company, is allowed.
+N036 · Then the cousin says, I will do it along with my shop. No. A whole-time chairman or Managing Director cannot be a director of another company, or a partner in a firm, or have a big piece in one. Only the bank's own subsidiary, or a charity company, is allowed.
 > 5 C: "Not: director of another company, partner in a firm, substantial interest · allowed: the bank's SUBSIDIARY, a section 8 company"
 
 N037 · And if he wants to teach at an evening school, without pay? He may ask the RBI for that. Not the Board, the RBI.
@@ -155,7 +155,7 @@ N042 · The RBI's prior approval is missing. And a whole-time Managing Director 
 N043 · Suppose the cousin is there after all, and he gives loans to everybody who buys tiles from him. The RBI thinks he is not fit. Can it send him home tomorrow?
 > 6 C: "Chairman or MD not fit and proper → what may the RBI do?"
 
-N044 · Not tomorrow. First it must listen to him, and also to the bank. That is the point which the paper asks. What must the RBI always do before it? Give a chance to be heard.
+N044 · Not tomorrow. First it must listen to him, and also to the bank. That is the point which the paper asks. What must the RBI always do before it removes somebody? Give a chance to be heard.
 > 6 C: "s. 10B(6): first a REASONABLE OPPORTUNITY OF BEING HEARD, to the person and the bank"
 
 N045 · Then it writes to the bank, take another one. The bank has two months. If it does not do it, the RBI removes him and puts somebody else there.
@@ -221,7 +221,7 @@ N062 · And somebody who is paid by a share of the profit or by commission. Why?
 N063 · Besides these three, a bank may also not employ somebody whose pay is far too high. Who says what is too high? The RBI, and its word is final. It looks at salary, fees and everything else that he gets. But if he is given back the taxi money which he really spent, that is not counted.
 > 8 C: "… pay EXCESSIVE in the opinion of the RBI (final) · pay = salary, fees, perquisites, not refund of actual expenses"
 
-N064 · The one who manages the bank has three more fences. He is no director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
+N064 · The one who manages the bank has three more fences. He cannot be a director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
 > 8 C: "Person managing the bank: no other company directorship · no other business · 5 years at a time, renewal not sanctioned over 2 YEARS early"
 
 N065 · And if on his first day he still sits on the Board of another company? He gets some time to finish it. Three months, and the RBI can add up to nine.
@@ -308,7 +308,7 @@ N089 · Four. The Managing Director dies suddenly. How long may somebody stand i
 N090 · Up to four months, and the RBI must agree.
 > 10 C: "4 months, RBI approval"
 
-N091 · Five. A contract of a Managing Director ends in December, three years from now. May the Board renew it today?
+N091 · Five. A Managing Director's contract ends in December, three years from now. May the Board renew it today?
 > 10 C: "Q5. Contract ends in 3 years → renew today?" · H: 6 s
 
 N092 · No. Not earlier than two years before.
@@ -332,7 +332,7 @@ N096 · Eight, five, three.
 N097 · Open the website of your own bank, and look at the photographs of the Board. Can you find the two from the village side?
 > 11 C: "Your task: your bank's Board: which two know agriculture, co-operation or small industry?"
 
-N098 · Anasuya telephones for a long time. When she comes back, she takes the red cushion off the chair and gives it to the cat. The cousin will go on selling tiles, she says. And the uncle still gives us his twenty crore.
+N098 · Anasuya is on the phone for a long time. When she comes back, she takes the red cushion off the chair and gives it to the cat. The cousin will go on selling tiles, she says. And the uncle still gives us his twenty crore.
 > 11 S: the cat on the red cushion
 
 N099 · Good, says Mubina. Now we will have a Board that understands something. And who watches the Board? Vikrant looks up. Is that not the RBI again? Not only, she says, and that is for next time.

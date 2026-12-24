@@ -1,6 +1,6 @@
-# A11 · "Two Teams and One Door: Culture, Change and Conflict" · CLASS EDITION (r1, with cue sheet)
+# A11 · "Two Teams and One Door: Culture, Change and Conflict" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED c4 (24 Dec 2026)**: first listen 8.5 / 9.5 / 9 / 9.5, points applied
 - Syllabus: A3.9, A3.12, A3.13 — Organisation culture; change; conflict.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan; Savita of credit, Mahesh of marketing); see `story_A.md`. Case: Haridra Commercial Bank, Ranebennur (Sunanda, Basappa, Imran).
@@ -26,7 +26,7 @@ N003 · What do you do with these two? Before you can answer, you must see why e
 N004 · Go into Savita's room. It is quiet, everything lies straight, and people whisper. In Mahesh's room there is music. Nobody has ordered it. A new person comes, looks around for two days, and does the same. That is culture.
 > 2 C: "ORGANISATIONAL CULTURE (Edgar SCHEIN): pattern of shared TACIT assumptions, learned by a group"
 
-N005 · Tacit means that nobody says it. Schein thought of three layers, like an onion. On the outside is what you see and hear. The desks, the clothes, the music. He calls them artifacts.
+N005 · Most of it is tacit. Tacit means that nobody says it aloud. Schein thought of three layers, like an onion. On the outside is what you see and hear. The desks, the clothes, the music. He calls them artifacts.
 > 2 C: "Layer 1: ARTIFACTS: what you see (dress, layout, rituals)"
 
 N006 · Under it is what people say about themselves. We put the customer first, stands on the poster. Those are the espoused values. Perhaps it is true, and perhaps not.
@@ -41,7 +41,7 @@ N008 · Whom do people copy? The boss. If Ranjani comes late, soon everybody com
 N009 · When do we call a culture strong? When all of them find the same things important, and find them really important. Both of it. But strong does not mean good. A strong house can be strongly wrong.
 > 2 C: "STRONG culture = high AGREEMENT + high INTENSITY about values"
 
-N010 · And some things people bring from home. Who has learned as a child that you never contradict your father does not contradict his manager either. So a boss who hears no objection should not feel too safe.
+N010 · And some things people bring from home. Somebody who has learned as a child that you never contradict your father does not contradict his manager either. So a boss who hears no objection should not feel too safe.
 > 2 C: "Acceptance of hierarchy: learned early, in family and school"
 
 N011 · A bank writes on every wall, tell us your mistakes openly. But whoever tells one is laughed at. Which layer stands on the wall, and which layer is laughing?
@@ -152,10 +152,10 @@ N041 · Savita has written a letter with nine reasons why it will not work. Is s
 N042 · A bank changes who reports to whom in its branches, and the staff block it. What kind of problem is that, asks a paper? Not technology, and not finance. It is change management.
 > 6 C: "New reporting lines, staff resist → issue of ORGANISATIONAL CHANGE MANAGEMENT"
 
-N043 · What helps? Kotter and Schlesinger put six ways in a row, from soft to hard. Explain it. Let them join in. Help those who are afraid.
+N043 · What helps? Kotter and Schlesinger put six ways in a row, from soft to hard. Explain it. Let them join in, that is participation. Help those who are afraid.
 > 6 C: "KOTTER and SCHLESINGER, 6 ways: 1. EDUCATION, communication · 2. PARTICIPATION, involvement · 3. FACILITATION, support …"
 
-N044 · Then, make a deal, you do this, and you get that. The fifth is not so nice any more. You win a leader over with a post, so that he keeps quiet. And the last is force. Do it, or go. It is quick, and it leaves scars.
+N044 · Then negotiate. You do this, and you get that. The fifth is not so nice any more. You win a leader over with a post, so that he keeps quiet. This is co-optation. And the last is coercion, force. Do it, or go. It is quick, and it leaves scars.
 > 6 C: "… 4. NEGOTIATION, agreement · 5. MANIPULATION, co-optation · 6. COERCION (last resort, risky)"
 
 N045 · Ranjani invites Savita to write the rules for the visits herself. Which of the six is that?
@@ -191,7 +191,7 @@ N053 · Relationship, task, process.
 
 ## Five ways to behave in a quarrel
 
-N054 · How do you behave when somebody wants something else than you? Two men, Thomas and Kilmann, asked only two things. How strongly do I stand up for myself? And how much do I care for the other one?
+N054 · How do you behave when somebody wants something different from you? Two men, Thomas and Kilmann, asked only two things. How strongly do I stand up for myself? And how much do I care for the other one?
 > 8 C: "THOMAS-KILMANN (1974): ASSERTIVENESS (my concerns) × COOPERATIVENESS (the other's concerns)"
 
 N055 · Take one orange and two children. The first one grabs it. I win, you lose. Competing. Much for myself, nothing for you.
@@ -218,13 +218,13 @@ N061 · The boss says, we stop talking about it now, perhaps next month. And a c
 N062 · Avoiding, and accommodating.
 > 8 C: "Avoiding · accommodating"
 
-N063 · When you bargain, you have the same two roads again. A carpet in the bazaar. Every rupee that he gets is missing in my pocket. That is distributive. The cake has a fixed size. Nobody shows his cards.
+N063 · When you bargain, you have the same two roads again. A carpet in the bazaar. Every rupee that he gets comes out of my pocket. That is distributive. The cake has a fixed size. Nobody shows his cards.
 > 8 C: "DISTRIBUTIVE bargaining: fixed cake, zero-sum, win-lose · positions · little information shared · short term"
 
 N064 · Or you look for more cake. You say openly what you need, because you will meet again next year. That is integrative.
 > 8 C: "INTEGRATIVE bargaining: win-win · interests · open information · long term"
 
-N065 · And before you go into any bargaining, know what you will do if it fails. You want to sell your scooter, and a friend has already offered forty thousand. Then for thirty-eight you simply go home. This other way out has a name, BATNA.
+N065 · And before you go into any bargaining, know what you will do if it fails. You want to sell your scooter, and a friend has already offered forty thousand. Then for thirty-eight you simply go home. This other way out has a name, BATNA, the best alternative to a negotiated agreement.
 > 8 C: "BATNA: Best Alternative To a Negotiated Agreement (FISHER and URY) → accept or walk away"
 
 N066 · A bank wants to rent a shop. The owner asks for sixty thousand. Across the road an equally good one costs fifty-two. What is the BATNA of the bank?
@@ -320,8 +320,8 @@ N092 · Look away from the screen, and think of the ice. The three steps?
 N093 · Unfreeze, change, refreeze.
 > 11 C: "Unfreeze → change → refreeze"
 
-N094 · And the orange. How many ways could the children behave?
-> 11 C: "The orange: 5 ways?" · H: 11 s
+N094 · And the orange. What were the five ways in which the children could behave?
+> 11 C: "The orange: 5 ways?" · H: 13 s
 
 N095 · Grab it, or give it away. Leave it, or cut it. And ask, what do you want it for?
 > 11 M: "Culture: 3 layers, strong = agreement + intensity | Clan, adhocracy, hierarchy, market | Change: Lewin 3, Kotter 8, Bridges 3 | Resistance: 6 ways | Conflict: task, process, relationship | 5 modes | BATNA"

@@ -35,7 +35,7 @@ N006 · Think about it for a moment. If the bank does badly, its shares fall. Ex
 N007 · The second thing is the directors. No loan to them. And not to a firm in which one of them is a partner, a manager or an employee, or for which he has given a guarantee. And not to a company in which he has a big interest. You know the limit, two crore or ten per cent.
 > 2 C: "NO loan to: a DIRECTOR · a firm where a director is partner, manager, employee, guarantor · a company where he holds SUBSTANTIAL INTEREST (₹2 crore or 10%, the less)"
 
-N008 · And a person for whom the director signs? That one too. So Dinesh with Anasuya's signature is out. And if the clever one takes the mother company or the daughter company instead? The law has seen this as well.
+N008 · And a person for whom the director signs? That one too. So Dinesh with Anasuya's signature is out. And if the clever one takes the holding company or the subsidiary company instead? The law has seen this as well.
 > 2 C: "… an individual for whom a director is PARTNER or GUARANTOR · the subsidiary or holding company of such a company"
 
 N009 · Who is a director here? Not only the nine at the big table. Also somebody who sits in a local board or a committee that helps to run the bank.
@@ -68,7 +68,7 @@ N017 · The limit depends on how big the bank is. Below one lakh crore of assets
 N018 · A bank with four lakh crore of assets wants to lend twelve crore to the wife of its finance chief. What do you say?
 > 2 C: "Assets ₹4 lakh crore · loan ₹12 crore to the CFO's spouse → ?" · H: 9 s
 
-N019 · The limit is ten crore, so twelve is above it. It is possible, but only with the yes of the Board or its committee.
+N019 · The limit is ten crore, so twelve is above it. It is possible, but only with the approval of the Board or its committee.
 > 2 C: "Limit ₹10 crore · 12 > 10 → Board / committee approval"
 
 
@@ -164,7 +164,7 @@ N045 · No. A court may not open a bank loan again only because the interest is 
 N046 · But there is a famous case, Corporation Bank against Gowda, from nineteen ninety-four. The bank had charged farmers interest on interest every quarter, against the rules of the RBI. There the court said, section twenty-one A protects only those who keep to the rules.
 > 6 C: "CORPORATION BANK v. D. S. GOWDA (1994): courts may step in if the bank breaks RBI's directives (farm loans, quarterly compounding)"
 
-N047 · And how does a bank get to its price? Since April twenty sixteen it had to calculate what new money costs it today. Not the old deposits from five years ago. This is the MCLR.
+N047 · And how does a bank get to its price? Since April twenty sixteen it had to calculate what new money costs it today. Not the old deposits from five years ago. This is the MCLR, the marginal cost of funds based lending rate.
 > 6 C: "MCLR: Marginal Cost of funds based Lending Rate, since 1 APRIL 2016"
 
 N048 · It has four parts, and one paper asked which one does not belong there. What the new money costs. What the bank loses because it must leave cash with the RBI. What the bank itself costs to run. And a bit more for a longer time.
@@ -173,13 +173,13 @@ N048 · It has four parts, and one paper asked which one does not belong there. 
 N049 · And what is not in it? The risk of the customer himself. That comes on top, in the spread. So your neighbour with nine per cent is simply the smaller risk.
 > 6 C: "NOT in MCLR: credit risk premium, business strategy (they are in the SPREAD)"
 
-N050 · How is the first part made? Ninety-two per cent is the cost of borrowed money, deposits too. And eight per cent is what the owners want to earn.
+N050 · How is the first part made? Ninety-two per cent is the cost of borrowed money, deposits too. And eight per cent is the return on net worth, what the owners want to earn.
 > 6 C: "Marginal cost of funds = 92% cost of borrowings + 8% return on net worth"
 
 N051 · The bank looks at it every month. For you it changes at the next reset, at the latest after one year. And below its own MCLR, a bank normally does not lend.
 > 6 C: "Reviewed MONTHLY · reset at least once a YEAR · no lending below MCLR (few exceptions)"
 
-N052 · But people saw something. When the RBI raised its rate, their loans went up at once. When it fell, nothing happened for a long time. So for many loans there is a ruler from outside now, which the bank cannot bend.
+N052 · But people saw something. When the RBI raised its rate, their loans went up at once. When it fell, nothing happened for a long time. So for many loans there is a ruler from outside now, which the bank cannot bend. The external benchmark, and the rate is called EBLR.
 > 6 C: "EXTERNAL BENCHMARK (EBLR): a rate the bank cannot influence"
 
 N053 · The repo rate of the RBI, for example. Or the yield of Treasury Bills for three or six months. Or another one that FBIL publishes. For one kind of loan, the bank must take the same ruler for all.
@@ -200,7 +200,7 @@ N057 · Three months for the first. For the second one, up to a year.
 
 ## And what do we pay ourselves?
 
-N058 · One last look to the other side, to the savers. A bank may choose the rate on savings accounts freely. Only up to one lakh it must be the same for everybody. Above that, it can make steps, and within a step all are equal.
+N058 · One last look at the other side, the depositors. A bank may choose the rate on savings accounts freely. Only up to one lakh it must be the same for everybody. Above that, it can make steps, and within a step all are equal.
 > 7 C: "SAVINGS interest: free, but UNIFORM up to ₹1 LAKH · above: slabs, same for all in a slab"
 
 N059 · And the bulk deposits, you remember, from three crore. That is so for the normal banks and also for the small finance banks. But for the regional rural banks and the local area banks, big begins at one crore.
@@ -218,13 +218,13 @@ N061 · The first file. Silk House, a firm. Nagesh is a partner in it, and he is
 N062 · Not possible. Section twenty.
 > 8 C: "s. 20: director is a partner → barred"
 
-N063 · The second file. An old debt of this same firm, four lakh. The Board has written on it, forgiven. The RBI knows nothing.
+N063 · The second file. An old debt of this same firm, four lakh. The Board has written on it, forgiven. The RBI knows nothing. Is it valid?
 > 8 C: "2. Debt of ₹4 lakh forgiven by the Board · RBI not asked → ?" · H: 6 s
 
 N064 · Void. The debt is still there.
 > 8 C: "s. 20A: void without RBI's prior approval"
 
-N065 · The third one is a trader. His drawing power is seventy lakh, his limit is eighty, and he has taken out seventy-six.
+N065 · The third one is a trader. His drawing power is seventy lakh, his limit is eighty, and he has taken out seventy-six. By how much is he over?
 > 8 C: "3. DP ₹70 lakh · limit ₹80 lakh · outstanding ₹76 lakh → irregular by?" · H: 9 s
 
 N066 · Six lakh. This time the drawing power is the lower one.
@@ -239,7 +239,7 @@ N068 · No. Section twenty-one A.
 N069 · And the fifth. A small baker with a floating loan. The bank has linked it to its MCLR in twenty twenty-five. Is that in order?
 > 8 C: "5. New floating loan to a small enterprise, 2025, linked to MCLR → in order?" · H: 7 s
 
-N070 · No. For small firms it must be a ruler from outside.
+N070 · No. For small firms it must be an external benchmark.
 > 8 C: "Micro and small: external benchmark"
 
 

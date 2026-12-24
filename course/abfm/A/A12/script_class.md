@@ -35,7 +35,7 @@ N006 · And whose work is that? The people from personnel, says everybody. That 
 N007 · And the second trap. In a new company, you do it at the beginning, and then you are finished? Somebody marries, somebody retires, a new branch opens. It never ends.
 > 2 C: "✗ one-time task · ✓ CONTINUOUS: people leave, retire, are promoted, new jobs come"
 
-N008 · Where does it stand in the row of functions? You need the plan first, and then the boxes on the chart. Only after that do you know whom you are looking for. So it comes third. And then you must lead the people, and look whether it works.
+N008 · Where does it stand in the row of functions? You need planning first, and then organising, the boxes on the chart. Only after that do you know whom you are looking for. So staffing comes third. And then you must lead the people, that is directing, and see whether it works, that is controlling.
 > 2 C: "PLANNING → ORGANISING → STAFFING → DIRECTING → CONTROLLING"
 
 N009 · It is about people, and not about machines. A machine is not offended. And it always looks ahead, to the people whom you will need in three years.
@@ -83,7 +83,7 @@ N020 · The first paper describes the chair. He visits five customers a day, he 
 N021 · The second one describes the person who can sit on it. A degree, three years of experience, speaks Kannada, does not get angry quickly. That is the job specification.
 > 4 C: "JOB SPECIFICATION: about the PERSON: qualification, experience, skills, traits"
 
-N022 · Description, the job. Specification, the person. And you should read the first paper twice. If you find, he shall lift heavy boxes, or simply always he, then you have already sent half of the good people home.
+N022 · Description, the job. Specification, the person. And you should read the first paper twice. If it says that he must lift heavy boxes, or if it always says he, then you have already sent half of the good people home.
 > 4 C: "Check for BIAS: gendered or needless words shrink the number of good candidates"
 
 N023 · Must be able to drive a scooter. Collects the cheques from three shops every morning. Which paper is each of them from?
@@ -107,8 +107,8 @@ N027 · Then comes the first morning. You bring her to her chair. Here, this is 
 N028 · And then you teach her the work itself. Training. If the paper wants only three phases, then they are recruitment, selection and training. And if it adds the chair before the training, that is in order as well.
 > 5 C: "6. TRAINING and development · 3 phases: RECRUITMENT → SELECTION → TRAINING · 4 steps: recruit → select → place → train"
 
-N029 · Placement and orientation are often exchanged. The one is the chair. The other is the walk through the house.
-> 5 C: "Placement = the chair · orientation = the walk through the house"
+N029 · Placement and orientation are often mixed up. Placement is giving her the chair, the right job. Orientation is the walk through the branch, to meet the people.
+> 5 C: "Placement = the chair · orientation = the walk through the branch"
 
 N030 · And after this? You look how she does it, that is appraisal. You pay her. And perhaps she goes up, that is a promotion, with more duties and usually more money. If she only goes to another town in the same rank, that is a transfer.
 > 5 C: "APPRAISAL · COMPENSATION · PROMOTION: higher post, more responsibility, usually more pay · TRANSFER: same level"
@@ -116,16 +116,16 @@ N030 · And after this? You look how she does it, that is appraisal. You pay her
 N031 · Is compensation only the salary? No, it is everything. The direct part, salary, bonus and incentives. And the indirect part, like the insurance and the paid holidays.
 > 5 C: "COMPENSATION = DIRECT (wages, salary, bonus, incentives) + INDIRECT (insurance, paid leave)"
 
-N032 · Six cards have fallen on the floor, they are on the screen. Put them into order.
+N032 · Six cards have fallen on the floor. Training, selection, planning, orientation, recruitment, placement. Put them in order.
 > 5 C: "Order? training · selection · planning · induction · recruitment · placement" · H: 15 s
 
-N033 · First the plan. Then call them and choose. Then the chair and the walk. And training at the end.
+N033 · First planning. Then recruitment, you call them, and selection, you choose. Then placement and orientation, the chair and the walk. And training at the end.
 > 5 C: "Planning → recruitment → selection → placement → induction → training"
 
 
 ## Why did they go?
 
-N034 · But Ketan still has his question. In a bus, if water runs out at the bottom, you don't only pour in more at the top. How many leave us every year?
+N034 · But Ketan still has his question. If a bucket has a hole, you don't only pour in more water at the top. How many leave us every year?
 > 6 C: "Before you hire: how many leave?"
 
 N035 · For this there is a small sum, and it comes from the old Hubballi list. On the first of January the region had four hundred and eighty people. In the year sixty new ones came. On the last day of December there were five hundred and twenty.
@@ -149,13 +149,13 @@ N040 · And in per cent?
 N041 · Ten per cent. Twenty out of two hundred. So Gadag loses people more than twice as fast as the whole region. There you must go, says Ketan, before you advertise.
 > 6 C: "Average (190 + 210) ÷ 2 = 200 · 20 ÷ 200 = 10%"
 
-N042 · And it is expensive. You pay for the search, and you pay for the training. And for half a year the new one is slower than the old one was. This part stands in no bill.
+N042 · And it is expensive. You pay for the search, and you pay for the training. And for half a year the new one is slower than the old one was. This part you will not find on any bill.
 > 6 C: "Cost of turnover: hiring, training + lost productivity while the new one learns"
 
 
 ## What do we want with it?
 
-N043 · The aim fits into one sentence, and in the exam they give it to you in many clothes. The right person, on the right chair, at the right time. And the right number of them.
+N043 · Now the aim of staffing. It fits into one sentence, and the exam words it in many ways. The right person, on the right chair, at the right time. And the right number of them.
 > 7 C: "OBJECTIVE: right person · right job · right time · right number"
 
 N044 · You also want that they are happy, and that they are good. Both. One who is happy but cannot do it is of no use to you. And one who can do it but is not happy will be in Pune next year.
@@ -173,7 +173,7 @@ N047 · And one day Ranjani will retire. Who will sit on her chair then? If you 
 N048 · Why do people talk so much about it today? Another bank can buy the same computers, and it can rent the shop next door. But not your people. That is why they call it human capital, and it is hard to copy.
 > 7 C: "SIGNIFICANCE: HUMAN CAPITAL = competitive advantage, hard to imitate"
 
-N049 · And the machines do not make it smaller. The more technology, the bigger the house, the more you need people who really can do something.
+N049 · And the machines do not make it smaller. The more technology there is, and the bigger the organisation, the more you need people who really can do something.
 > 7 C: "More important because of: new technology · larger organisations · complex human behaviour"
 
 N050 · A bank has no plan for who comes after its treasury head. One day he has a heart attack, and for four weeks nobody may sign. What was missing here?
@@ -188,16 +188,16 @@ N051 · Succession planning.
 N052 · In the end Ranjani pins both sheets to the wall, next to the chart. And she draws arrows between them. Two scholars, Koontz and Weihrich, did the same, and they called it the systems approach.
 > 8 C: "SYSTEMS APPROACH to staffing (KOONTZ and WEIHRICH)"
 
-N053 · It begins with what the bank wants, and with the chart. From this you see how many managers you need and what kind. Then you look at whom you already have in the house. That is the managerial inventory. The difference is what you go out and look for.
+N053 · It begins with what the bank wants, and with the chart. From this you see how many managers you need and what kind. Then you look at whom you already have in the organisation. That is the managerial inventory. The difference is what you go out and look for.
 > 8 C: "Enterprise plans → organisation plans → managers needed · compare with MANAGERIAL INVENTORY → surplus or shortage"
 
 N054 · Many forget the step in the middle. They put an advertisement in the paper, and the right woman has been sitting in the next room for five years.
 > 8 C: "First look INSIDE, then outside"
 
-N055 · And the house has windows. What happens outside comes in. How many people look for work, what the law says, what machines there are. So it is an open system.
+N055 · And the organisation has windows, it is an open system. What happens outside comes in. How many people look for work, what the law says, what machines there are. So it is an open system.
 > 8 C: "OPEN SYSTEM: labour market, unemployment, law, politics, technology influence it"
 
-N056 · And inside, one part must talk with the other. The appraisal says, she is weak in Excel. Then the training must hear of it. If the paper only lies in a drawer, you could have saved yourself the work. This is the feedback.
+N056 · And inside, one part must talk with the other. The appraisal says, she is weak in Excel. Then the training must hear of it. If the appraisal only lies in a drawer, you could have saved yourself the work. This is the feedback.
 > 8 C: "FEEDBACK: appraisal → training, career planning, rewards, redesign of work · no part works alone"
 
 N057 · And it must fit with the money too. You cannot plan for ten new officers, if the budget pays for six.
@@ -212,7 +212,7 @@ N059 · The feedback is missing. The one part does not know what the other has f
 
 ## Case: Markandeya Commercial Bank, Khanapur
 
-N060 · Now for five marks to Khanapur. The Markandeya Commercial Bank opens three new branches. Vidya, the regional head, says to Sameer from personnel, that is your business, get me thirty people.
+N060 · Now a case for five marks, from Khanapur. The Markandeya Commercial Bank opens three new branches. Vidya, the regional head, says to Sameer from personnel, that is your business, get me thirty people.
 > 9 C: "Case · Markandeya Commercial Bank, Khanapur · 3 new branches · Vidya → Sameer (HR): 'Get me 30 people'"
 
 N061 · Sameer puts in an advertisement, bank staff wanted. Eight hundred letters come. He takes thirty. On the first day they stand in the branch, and nobody tells them where to sit or who is who.
@@ -240,7 +240,7 @@ N068 · Placement and orientation.
 > 9 C: "Placement · orientation (induction)"
 
 N069 · Question four. How many people have left in the year?
-> 9 C: "4. 270 + 30 − 280 = ?" · H: 7 s
+> 9 C: "4. 270 + 30 − 280 = ?" · H: 10 s
 
 N070 · Twenty.
 > 9 C: "20 separations"
@@ -254,7 +254,7 @@ N072 · The average is two hundred and seventy-five. So a little more than seven
 
 ## Five on four chairs
 
-N073 · Ketan has put two of the empty chairs together and laid his legs on them. Five short ones, he says, I sit well here.
+N073 · Ketan has put two of the empty chairs together and put his legs up. Five short ones, he says, I'm comfortable here.
 > 10 S: Ketan with his legs on an empty chair
 
 N074 · One. How many people do we have today, and of what kind? Workload or workforce analysis?
@@ -276,7 +276,7 @@ N079 · Indirect.
 > 10 C: "Indirect compensation"
 
 N080 · Four. Which function of management comes before staffing, and which one after it?
-> 10 C: "Q4. ? → staffing → ?" · H: 5 s
+> 10 C: "Q4. ? → staffing → ?" · H: 7 s
 
 N081 · Before it organising, and after it directing.
 > 10 C: "Organising → STAFFING → directing"
@@ -290,10 +290,10 @@ N083 · Transfer.
 
 ## In the empty room
 
-N084 · Look away from the screen, and think of the first morning of a new colleague. Which way has she come, and which one is still in front of her?
+N084 · Look away from the screen, and think of the first morning of a new colleague. Which three steps of staffing has she behind her, and which three are still to come?
 > 11 C: "The 6 steps?" · H: 12 s
 
-N085 · The plan, the call, the choice. Then the chair, the walk through the house, and the training.
+N085 · Behind her are planning, recruitment and selection. Still to come are placement, orientation and training.
 > 11 C: "Planning → recruitment → selection → placement → induction → training"
 
 N086 · And the two papers. Which one is about the chair, and which one about the person?

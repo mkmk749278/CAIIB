@@ -11,7 +11,7 @@
 
 ## An advertisement in the paper
 
-N001 · The cat still sleeps on the red cushion, and Anasuya is reading the newspaper aloud. Kumaradhara Bank, Puttur, looks for a Managing Director. She has written the advertisement herself. He starts on the first of March, she says. Good salary, a car, and a house for the time after.
+N001 · The cat still sleeps on the red cushion, and Anasuya is reading the newspaper aloud. Kumaradhara Bank, Puttur, looks for a Managing Director. She has written the advertisement herself. He starts on the first of March, she says. Good salary, a car, and a house after retirement.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Vikrant likes the house. Mubina takes the paper and strikes out the first of March, with a red pen. And then she strikes out the house too. Whom have you asked, she says?
@@ -23,13 +23,13 @@ N003 · Last time we saw who may sit at the table. Now we want to know who watch
 
 ## Ask before, not after
 
-N004 · Who runs a bank holds the money of thousands of people in his hands. So the RBI does not want to hear about him afterwards. When a chairman, a Managing Director, another whole-time director or a chief executive is appointed, it must say yes before. The same if he gets a second term, and also if you want to get rid of him.
+N004 · Whoever runs a bank holds the money of thousands of people in his hands. So the RBI does not want to hear about him afterwards. When a chairman, a Managing Director, another whole-time director or a chief executive is appointed, it must say yes before. The same if he gets a second term, and also if you want to get rid of him.
 > 2 C: "s. 35B: PREVIOUS APPROVAL of RBI for appointment, re-appointment, TERMINATION of chairman, MD, whole-time director, manager, CEO"
 
 N005 · And his salary? That as well. Every change in what he gets, and in how many directors the bank may have at most. The shareholders can vote for it with a big majority. Without the RBI it does not count.
 > 2 C: "Also: change in REMUNERATION · change in the MAXIMUM NUMBER of directors (articles, memorandum, agreement, resolution)"
 
-N006 · That is why the house was struck out, says Mubina. You wanted to give it to him for the time after. But a gift is also pay, says the law, even if he gets it only when he has gone.
+N006 · That is why the house was struck out, says Mubina. You wanted to give it to him after his retirement. But a gift is also pay, says the law, even if he gets it only when he has gone.
 > 2 C: "Benefit, amenity, perquisite, during or AFTER office = remuneration → RBI approval"
 
 N007 · And if somebody was appointed wrongly, and nobody noticed it? He has signed two hundred papers. They stay good. But only until the mistake is shown to the bank. From this day on his signature is worth nothing.
@@ -68,7 +68,7 @@ N016 · He can appeal, and you know to whom and until when from the last class. 
 N017 · And after that he is out. How long? For up to five years, he may not take part in the management of any bank. In one key you find three years. That is wrong.
 > 3 C: "Barred from the management of ANY banking company: up to 5 YEARS (key with 3 ✗)"
 
-N018 · If he comes anyway, he pays up to two hundred and fifty rupees a day. And money for the lost job there is none, whatever his contract says.
+N018 · If he comes anyway, he pays up to two hundred and fifty rupees a day. And there is no compensation for the lost job, whatever his contract says.
 > 3 C: "Contravention: fine up to ₹250 a day · no compensation · overrides contract and other laws"
 
 N019 · So where does the three in that key come from? It belongs to the other person, the one who comes in his place. The RBI can put somebody there for up to three years, and then again.
@@ -89,7 +89,7 @@ N022 · The Central Government, thirty days, up to five years.
 N023 · And the third step. Not one person is the trouble, it is the whole Board. Then the RBI talks with the Central Government, and it sends all of them home. This is called supersession. Section thirty-six ACA.
 > 4 C: "s. 36ACA: SUPERSESSION of the whole Board · RBI in consultation with the Central Government"
 
-N024 · Please look at this number for a moment. Not thirty-six, that was only the talk. And above all not section thirty-six of the RBI Act. It is the Banking Regulation Act. Two printed keys have it wrong.
+N024 · Please look at this number for a moment. Not thirty-six, that was only the talk. And above all not section thirty-six of the RBI Act. It is the Banking Regulation Act. Two printed answer keys have it wrong.
 > 4 C: "✗ s. 36 BR Act · ✗ s. 36 RBI Act · ✓ s. 36ACA of the BANKING REGULATION ACT"
 
 N025 · For how long can a bank live without a Board? Six months, and it can be made longer. But together never more than twelve.
@@ -113,7 +113,7 @@ N030 · Now without me. A bank gives too many loans to one builder, and the RBI 
 N031 · Thirty-six for the first. Thirty-six double A for the second. Thirty-six ACA for the third.
 > 4 C: "s. 36 · s. 36AA · s. 36ACA"
 
-N032 · And one section has nothing to do with the Board, but it stands right beside it. It is about the street. People stand in front of the branch and let nobody in. Or they shout inside and break something. Or somebody spreads something so that the depositors lose their trust.
+N032 · And one section has nothing to do with the Board. It is section thirty-six A-D. It is about the street. People stand in front of the branch and let nobody in. Or they shout inside and break something. Or somebody spreads something so that the depositors lose their trust.
 > 4 C: "s. 36AD: nobody shall obstruct entry or work · hold violent demonstrations inside · act to undermine DEPOSITORS' CONFIDENCE"
 
 N033 · For this you can go to prison for up to six months, or pay up to one thousand rupees, or both. And it protects not only private banks. The State Bank and the rural banks are in it, and also NABARD.
@@ -128,7 +128,7 @@ N034 · The RBI cannot sit in every room. So the bank must also watch itself. Ho
 N035 · For whom? In a tile shop, for the owner. In a bank, nearly all the money belongs to other people. So it is for the depositors too, for the staff and for the customers. If the options offer only shareholders, that is too little.
 > 5 C: "Interests of ALL stakeholders: shareholders, depositors, employees, customers"
 
-N036 · It stands on three legs. Treat everybody fairly. Answer for what you do. And let people see it.
+N036 · It stands on three legs. Fairness, you treat everybody alike. Accountability, you answer for what you do. And transparency, you let people see it.
 > 5 C: "FAIRNESS · ACCOUNTABILITY · TRANSPARENCY"
 
 N037 · And then there are three names which are asked as one-liners. The first is Dr. Patil. His group advised the RBI on corporate governance in two thousand one.
@@ -170,7 +170,7 @@ N047 · Why less for the founder? Because the bank is already nearly his, and no
 N048 · And after the fifteen years? He may come back, but only after three years. And in these three years he must really be away. No adviser, no small post in the group, nothing.
 > 6 C: "COOLING-OFF: 3 YEARS · no association with the bank or its group, direct or indirect, not even as adviser"
 
-N049 · For the people who do not work there, the non-executive directors, it is eight years in all, and then also three years away. For their time they get a fixed amount, thirty lakh a year at the most. It was twenty before. This limit is not for the chair.
+N049 · For the people who do not work there, the non-executive directors, it is eight years in all, and then also three years away. For their time they get a fixed amount, thirty lakh a year at the most. It was twenty before. This limit is not for the part-time chairman.
 > 6 C: "NON-EXECUTIVE directors: 8 YEARS in all, 3-year gap · fixed pay up to ₹30 LAKH a year (earlier ₹20 lakh), not for the Chair"
 
 N050 · Now a case that has really come. A Managing Director, who is not a founder, has been in office for thirteen years. How many more may he stay? And after that, they want him as an adviser. May he?
@@ -191,16 +191,16 @@ N053 · Then he should have gone a year ago. Twelve.
 N054 · A big table cannot look into everything. So the Board has small ones, three of them, and there the real watching is done.
 > 7 C: "Committees of the Board: AUDIT · RISK MANAGEMENT · NOMINATION AND REMUNERATION"
 
-N055 · The first looks at the accounts and at the auditors. Who should sit there? Certainly nobody who has made the accounts. So only people who do not work in the bank. And the chairman of the bank stays outside as well.
+N055 · The first is the audit committee. It looks at the accounts and at the auditors. Who should sit there? Certainly nobody who has made the accounts. So only people who do not work in the bank. And the chairman of the bank stays outside as well.
 > 7 C: "AUDIT COMMITTEE (ACB): only NON-EXECUTIVE directors · Chair of the Board NOT a member"
 
 N056 · For a meeting, at least three of them must be there. And two out of three must be independent.
 > 7 C: "ACB quorum: 3 members, at least 2/3 of those present independent directors"
 
-N057 · The second one asks, what can hurt us? It meets at least every three months. Here somebody from the management may sit too, but most of them come from outside.
+N057 · The second is the risk management committee. It asks, what can hurt us? It meets at least every three months. Here somebody from the management may sit too, but most of them come from outside.
 > 7 C: "RISK MANAGEMENT COMMITTEE (RMCB): majority non-executive · at least once in each QUARTER"
 
-N058 · And the third one looks for people and says what they earn. Only non-executive directors again. The chairman of the bank may sit there, but he may not lead it.
+N058 · And the third is the nomination and remuneration committee. It looks for people, and says what they earn. Only non-executive directors again. The chairman of the bank may sit there, but he may not lead it.
 > 7 C: "NOMINATION AND REMUNERATION (NRC): only NON-EXECUTIVE directors · Chair of the Board may not chair it"
 
 N059 · This one also looks whether a new director is fit and proper, honest, able, and without debts. If the shareholders have elected him, he signs a promise to the bank. It is called a deed of covenant.
@@ -257,7 +257,7 @@ N073 · One year. As a promoter he has twelve in all. By his age it would have b
 N074 · Question two. The shareholders have voted for the higher salary. Is that enough?
 > 9 C: "2. Higher salary, voted by shareholders → effective?" · H: 6 s
 
-N075 · No. Without the RBI's yes before it, it has no effect.
+N075 · No. Without the prior approval of the RBI, it has no effect.
 > 9 C: "s. 35B: previous approval of RBI"
 
 N076 · Question three. What is wrong with the audit committee?
@@ -324,7 +324,7 @@ N094 · A warning. Then one person goes. And then the whole Board.
 > 11 C: "Caution, prohibit · remove a person · supersede the Board"
 
 N095 · And the numbers for a Managing Director. How old, how long, how long away?
-> 11 C: "MD: age ? · years in all ? · promoter ? · cooling-off ?" · H: 10 s
+> 11 C: "MD: age ? · years in all ? · promoter ? · cooling-off ?" · H: 13 s
 
 N096 · Seventy, fifteen, for the founder twelve, and three years away.
 > 11 M: "RBI: s. 35B yes before | s. 36 warn | s. 36AA remove: 30 days, 5 years | s. 36ACA supersede: 6 to 12 months, administrator ‖ Governance: Patil, Ganguly, OECD | 70 / 75 | 15 / 12 / 8 / 3 | Audit, Risk, NRC"

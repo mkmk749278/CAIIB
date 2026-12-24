@@ -35,7 +35,7 @@ N006 · And is it Vanaja's own money now? Not just because of that. If Venkatesh
 N007 · And whom may you write there? Only a person of flesh and blood. Not a temple, not a trust, and not a company.
 > 2 C: "Only INDIVIDUALS can be nominees (✗ company, trust, society)"
 
-N008 · Seethamma has a third idea. My little granddaughter is six, can I write her? Yes. But if something happens while she is still a child, who should take the money in his hand? So you name a grown-up person for this time.
+N008 · Seethamma has a third idea. My little granddaughter is six, can I write her? Yes. But if something happens while she is still a child, who will receive the money for her? So you also name an adult, who receives it until she is grown up.
 > 2 C: "A MINOR can be a nominee · then appoint a person to receive the money during the minority"
 
 N009 · A depositor has named his brother. After his death, the brother gets the money, and he says to the widow, it is mine now, the bank gave it to me. Is he right?
@@ -53,13 +53,13 @@ N011 · For many years there was exactly one line, and one name. Venkatesh or Va
 N012 · That is asked in nearly every exam now, simply as a number. Four. And if an old key says one, you know from when it is.
 > 3 C: "Maximum number of nominees: 4 (old key: 1)"
 
-N013 · The other parts of this Act began on another day, on the first of August. And the nomination began on the first of November. They like to exchange the two.
+N013 · The other parts of the amending Act of twenty twenty-five began on another day, on the first of August. And the nomination began on the first of November. They like to exchange the two.
 > 3 C: "1 August 2025: other parts (directors, substantial interest) · 1 November 2025: NOMINATION"
 
-N014 · Now how do you put four names on it? There are two ways, and the whole class hangs on them. The first way, all at the same time. Vanaja gets sixty per cent, and Venkatesh forty.
+N014 · Now how do you put four names on it? There are two ways, and the whole class hangs on them. The first way is called simultaneous, all at the same time. Vanaja gets sixty per cent, and Venkatesh forty.
 > 3 C: "SIMULTANEOUS: all at the same time, each with a stated SHARE"
 
-N015 · And together it must be a hundred. Not ninety, and not simply half of it, you will see. If somebody writes four names and no shares, the form goes back.
+N015 · And together it must be a hundred. Not ninety, and not left empty, as if everybody then gets the same. If somebody writes four names and no shares, the form goes back.
 > 3 C: "Shares must add up to 100%"
 
 N016 · The second way is one after the other, like a queue. First Vanaja. Only if she is no longer alive, it is Venkatesh's turn. If he is not there either, the third one. This is called successive.
@@ -137,7 +137,7 @@ N036 · Only for the court order.
 N037 · Seethamma's other sister has a deposit with a finance company which is allowed to take deposits. Can she also write four names there?
 > 6 S: a deposit receipt of a finance company
 
-N038 · No. This stands in another law, the RBI Act, and that one was not changed here. So with a finance company it is still one person. Section forty-five QB. For the rest it is the same. A child can be named with somebody for him, and the payment frees the company.
+N038 · No. This stands in another law, the RBI Act, and that one was not changed here. So with a finance company it is still one person. Section forty-five QB. For the rest it is the same. A child can be named, with an adult who receives it. And when the nominee is paid, the company is discharged.
 > 6 C: "NBFC deposits: s. 45QB, RBI Act: ONE nominee (not changed in 2025) · BANK deposits: up to 4"
 
 N039 · One savings account in a bank, one deposit in a finance company. How many names at most, in each?
@@ -158,7 +158,7 @@ N042 · A fixed deposit of eight lakh. Three nominees at the same time. His wife
 N043 · A locker, with the queue, first the wife, and then the son. And a parcel in safe custody. For this he had named his niece, who is nine, and an uncle who receives it for her.
 > 7 C: "Locker: successive: wife → son · Safe custody: niece, 9; uncle appointed to receive"
 
-N044 · Question one. How much does the friend get into his hand?
+N044 · Question one. How much does the friend receive?
 > 7 C: "1. Friend: 20% of ₹8,00,000 = ?" · H: 7 s
 
 N045 · One lakh sixty thousand.

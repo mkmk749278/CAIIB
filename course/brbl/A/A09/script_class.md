@@ -23,7 +23,7 @@ N003 · A clever woman. That is the question for today. Who may take money from 
 
 ## The man beside the temple
 
-N004 · He is one single man with a shop. He is no company, he is just himself. And his main business is to take money and lend it. For such people, the RBI Act has a hard sentence. They may not take deposits from the public. Section forty-five S.
+N004 · He is one single man with a shop. He is no company, he is just himself. And his main business is to take money and lend it. For such people, the RBI Act has a strict rule. They may not take deposits from the public. Section forty-five S.
 > 2 C: "s. 45S, RBI Act: UNINCORPORATED bodies (individual, firm, association) in financial business must NOT take deposits from the public"
 
 N005 · From his own relatives he may borrow, and from a bank. But not from Seethamma's sister. For that he can go to prison for up to two years, and pay a fine up to twice the money that he took.
@@ -32,7 +32,7 @@ N005 · From his own relatives he may borrow, and from a bank. But not from Seet
 N006 · And if he hides his books under the bed? Then a court can let the police search for them. Who asks the court for it? An officer of the RBI, or an officer of the state. Both of them may.
 > 2 C: "s. 45T: search warrant · asked for by an authorised officer of RBI or of the STATE GOVERNMENT"
 
-N007 · Then there are the finance companies. You know some of them who may take deposits, with a permission. But one thing they can never give you, a cheque book for it. Money that you take out by cheque, that is for banks.
+N007 · Then there are the finance companies. Some of them, you know, may take deposits, if they have permission. But one thing they can never give you, a cheque book for it. Money that you take out by cheque, that is for banks.
 > 2 C: "s. 49A, BR Act: deposits WITHDRAWABLE BY CHEQUE: only …"
 
 N008 · Who else may do it? The RBI itself and the State Bank, and somebody whom the Central Government has named for it. The savings schemes of the government too, like the one at the post office.
@@ -59,10 +59,10 @@ N013 · So Seethamma counts the notes on the table, fourteen thousand. Now, who 
 N014 · So we are the debtor, and she is the creditor. And when she takes a loan one day, it turns around. Then we are the creditor.
 > 3 C: "DEPOSIT: bank = DEBTOR, customer = CREDITOR · LOAN: bank = creditor, customer = debtor"
 
-N015 · She takes a gold chain from her neck. Can you keep that for me as well? Now it is not money any more. We do not owe her a chain, we keep her chain, exactly this one, and we give it back. Then we are the bailee, and she is the bailor. One old key says trustee. That is wrong.
+N015 · She takes a gold chain from her neck. Can you keep that for me as well? Now it is not money any more. We do not owe her a chain, we keep her chain, exactly this one, and we give it back. Then we are the bailee, and she is the bailor. One old answer key says trustee. That is wrong.
 > 3 C: "SAFE CUSTODY: bank = BAILEE, customer = BAILOR (Contract Act, s. 148) · ✗ trustee"
 
-N016 · And if she rents a locker, she puts the things in by herself. It is like a room which you rent. Lessor and lessee.
+N016 · And if she rents a locker, she puts the things in by herself. It is like a room which you rent. We are the lessor, the one who gives it on rent. She is the lessee.
 > 3 C: "LOCKER: bank = LESSOR, customer = LESSEE (hirer)"
 
 N017 · Three customers. One puts a sealed box with papers into our strong room, and we sign for it. One takes a loan for a scooter. And one opens a savings account. What is the bank each time?
@@ -122,7 +122,7 @@ N032 · And now Seethamma wants to know what everybody wants to know. How much i
 N033 · Only for very big single deposits may a bank set its own price. They are called bulk deposits. And big means three crore rupees or more, in one single term deposit. An older book says two crore.
 > 5 C: "BULK DEPOSIT: single rupee term deposit of ₹3 CRORE and above (older: ₹2 crore)"
 
-N034 · And these prices must be open to everybody. Every working day at ten in the morning they stand on the website. Ten minutes later at the most. That is new, since the first of October twenty twenty-six.
+N034 · And these prices must be open to everybody. On every working day, the rates must be on the website by ten in the morning, or ten past ten at the latest. That is new, since the first of October twenty twenty-six.
 > 5 C: "Bulk rates on the website: 10:00 AM every business day, latest 10:10 (since 1 Oct 2026)"
 
 N035 · On a current account she gets nothing. There is one sad exception. If a person dies and his shop account lies there until the family gets it, the bank pays the savings rate for this time.
@@ -131,7 +131,7 @@ N035 · On a current account she gets nothing. There is one sad exception. If a 
 N036 · Can she break her fixed deposit before the time? For amounts up to one crore, the bank must allow it to every person. Above that it may say, this one you cannot break. The old line was fifteen lakh.
 > 5 C: "Individuals, term deposit up to ₹1 CRORE: premature withdrawal must be possible (older: ₹15 lakh)"
 
-N037 · And two small ones. The bank's own staff may get one per cent more. And as a gift for a new customer, nothing that costs more than two hundred and fifty rupees. A bag, but not a mixer.
+N037 · And two small rules about deposits. The bank's own staff may get one per cent more. And as a gift for a new customer, nothing that costs more than two hundred and fifty rupees. A bag, but not a mixer.
 > 5 C: "Staff: up to 1% extra interest · gifts: not above ₹250"
 
 N038 · One single deposit of two crore eighty lakh. Is it a bulk deposit?
@@ -167,26 +167,26 @@ N046 · And then the bank has three months at most to send it off. That is what 
 N047 · Can Seethamma still get it? Yes, also after twelve years, also after twenty. She goes to the bank in Mangaluru, not to the RBI. The bank pays her, and then it asks the fund to give it back. It may do that once a month, in the first ten working days.
 > 6 C: "Claim: ANY TIME, through the BANK · bank's refund claim: once a month, first 10 WORKING DAYS"
 
-N048 · And does it grow there? A little. Three per cent, simple interest. Before that it was three and a half, and at the beginning four. If they offer you SEBI as the manager of the fund, no. It belongs to the RBI's house, and a committee named by the RBI looks after it.
+N048 · And does it grow there? A little. Three per cent, simple interest. Before that it was three and a half, and at the beginning four. If they offer you SEBI as the manager of the fund, no. The RBI keeps it, and a committee named by the RBI looks after it.
 > 6 C: "Interest from the Fund: 3% SIMPLE (since 11 May 2021; earlier 3.5%, 4%) · run by RBI and its committee, not SEBI"
 
-N049 · And what is it used for? The name says it, for the good of the depositors, so that they learn and wake up.
+N049 · And what is it used for? The name says it, for the good of the depositors, so that they are educated and aware.
 > 6 C: "Used to promote DEPOSITORS' interests"
 
 N050 · Now the questions with foreign money. Somebody has forgotten a dollar account. Does it travel in dollars? No. On the day when it goes, it is changed into rupees at the rate of that day. And if he comes later, the fund gives rupees back.
 > 6 C: "Foreign currency: converted to RUPEES at the rate on the DATE OF TRANSFER · refund by the Fund in rupees only"
 
-N051 · And travellers cheques, which nobody has ever used? They stay with the bank, since such a cheque has no last day. Some keys say yes here, and they are wrong. But what is left on a prepaid card of the bank, that goes.
+N051 · And travellers cheques, which nobody has ever used? They stay with the bank, since such a cheque has no expiry date. Some old answer keys say yes here, and they are wrong. But what is left on a prepaid card of the bank, that goes.
 > 6 C: "TRAVELLERS CHEQUES: NOT transferred (no maturity) · balance on a bank's PREPAID CARD: transferred"
 
-N052 · Two things must not be mixed with it. An account is called inoperative after only two years, but its money stays in the bank. And once a year, within thirty days after December, every bank sends the RBI a list of all accounts which have slept for ten years. That is section twenty-six. The fund is twenty-six A.
+N052 · Two things must not be mixed with it. An account is called inoperative after only two years, but its money stays in the bank. And once a year, within thirty days after December, every bank sends the RBI a list of all accounts which have slept for ten years. That is section twenty-six of the Banking Regulation Act. The fund is in twenty-six A.
 > 6 C: "2 years: account INOPERATIVE · s. 26: yearly RETURN of 10-year accounts, within 30 days after 31 December · s. 26A: the FUND"
 
-N053 · And there is another fund for other things. If a company, or a bank, has dividends or shares which nobody takes, after seven years they go to the IEPF. Since twenty twenty-five, the public sector banks do it too.
+N053 · And there is another fund for other things. If a company, or a bank, has dividends or shares which nobody takes, after seven years they go to the IEPF, the Investor Education and Protection Fund. Since twenty twenty-five, the public sector banks do it too.
 > 6 C: "IEPF: unclaimed DIVIDENDS, SHARES, bonds: 7 YEARS · DEAF: unclaimed DEPOSITS: 10 YEARS · public sector banks → IEPF: Banking Laws (Amendment) Act, 2025"
 
-N054 · A customer comes after twelve years. What of this is true? His money is lost. It is in the fund. He can claim it through his bank. SEBI looks after it.
-> 6 C: "After 12 years: lost? · in the DEA Fund? · claim through the bank? · SEBI manages it?" · H: 9 s
+N054 · A customer comes after twelve years. Which of these are true? His money is lost. It is in the fund. He can claim it through his bank. SEBI looks after it.
+> 6 C: "After 12 years: lost? · in the DEA Fund? · claim through the bank? · SEBI manages it?" · H: 13 s
 
 N055 · The two in the middle are true.
 > 6 C: "In the Fund ✓ · claim through the bank ✓"
@@ -197,7 +197,7 @@ N055 · The two in the middle are true.
 N056 · Vikrant writes all these numbers down, and then he stops. Who has decided all this? Three crore, ten o'clock, two hundred and fifty rupees. I do not find it in the Act.
 > 7 S: Vikrant turns the pages of the red book
 
-N057 · You will not find it. The Act only says, the RBI may give directions. The rest comes by letter. And such a letter is not advice. The bank must obey. The strongest one is section thirty-five A.
+N057 · You will not find it. The Act only says, the RBI may give directions. The rest comes in the RBI's directions. And a direction is not advice. The bank must obey. The strongest one is section thirty-five A.
 > 7 C: "s. 35A, BR Act: RBI may issue DIRECTIONS to banks, binding"
 
 N058 · When may it do that? In the interest of the public, or of banking policy. Or to stop a bank from working against its depositors, or against itself. And so that a bank is properly managed.
@@ -206,13 +206,13 @@ N058 · When may it do that? In the interest of the public, or of banking policy
 N059 · And it can change such a letter or take it back, when somebody asks for it, or by itself. For loans there is a section of its own, twenty-one. For what, up to how much, with which margin, at what interest.
 > 7 C: "s. 21: policy on ADVANCES: purposes, margins, limits, guarantees, interest rates · binding on every bank"
 
-N060 · With this it can also turn off the tap for single goods. Suppose that traders borrow money, buy up all the sugar, lock it in and wait until it is dear. Then the RBI says, for sugar you lend less. This is selective credit control.
+N060 · With this it can also turn off the tap for single goods. Suppose that traders borrow money, buy up all the sugar, hoard it, and wait until the price goes up. Then the RBI says, for sugar you lend less. This is selective credit control.
 > 7 C: "SELECTIVE CREDIT CONTROL (s. 21, 35A): limits advances against sensitive goods → stops hoarding and price rise"
 
-N061 · Once there was a long list, food grains, oil seeds, cotton, sugar. Most of it went away in the nineties. Today only sugar is left, and only that which the mills must hold back.
+N061 · Once there was a long list, food grains, oil seeds, cotton, sugar. Most of it went away in the nineties. Today only sugar is left. And only the buffer stock and the unreleased stock, which the mills must hold back.
 > 7 C: "Earlier: foodgrains, oilseeds, cotton, sugar … · today: only BUFFER STOCK and UNRELEASED stock of sugar with sugar mills"
 
-N062 · And two young sections stand beside it, and they look like twins. A big borrower does not pay for years. Can the RBI tell the bank, take him to the insolvency court? Yes, but only if the Central Government has given it the power. Thirty-five double A.
+N062 · And two newer sections stand beside it, and they look like twins. A big borrower does not pay for years. Can the RBI tell the bank, take him to the insolvency court? Yes, but only if the Central Government has given it the power. Thirty-five double A.
 > 7 C: "s. 35AA: Central Government AUTHORISES RBI → direct banks to start INSOLVENCY (IBC) against a defaulter"
 
 N063 · And for bad loans in general it can write its letters by itself, without asking anybody. It can also name a committee which advises the banks. Thirty-five AB.
@@ -254,8 +254,8 @@ N073 · Question three. The goldsmith says, so I am not your customer any more. 
 N074 · No. The money of today is frozen, and that is all.
 > 8 C: "Frozen, not ended"
 
-N075 · Question four. And the girl?
-> 8 C: "4. Girl of 15 → current account?" · H: 5 s
+N075 · Question four. And the girl of fifteen, who wants a current account?
+> 8 C: "4. Girl of 15 → current account?" · H: 7 s
 
 N076 · No current account. A savings account, yes, she can run it alone.
 > 8 C: "Minor: savings or term deposit only"
@@ -291,7 +291,7 @@ N085 · IEPF, after seven.
 > 9 C: "IEPF · 7 years"
 
 N086 · Four. A garnishee order and an attachment by the income tax come together. Which one first?
-> 9 C: "Q4. Garnishee + income tax together → first?" · H: 4 s
+> 9 C: "Q4. Garnishee + income tax together → first?" · H: 6 s
 
 N087 · The income tax.
 > 9 C: "Income-tax attachment"
@@ -320,7 +320,7 @@ N093 · Debtor, bailee, lessor.
 N094 · On its website, every bank has a page to search for unclaimed deposits. Look there once for the name of your grandfather. Really.
 > 10 C: "Your task: search the unclaimed deposits page for a family name"
 
-N095 · Seethamma ties her scarf and closes the empty box. The notes stay here. The first account of the Kumaradhara Bank has fourteen thousand rupees, and Anasuya has written the number down with her own hand.
+N095 · Seethamma ties her scarf and closes the empty box. The notes stay here. The first account of the Kumaradhara Bank has fourteen thousand rupees, and Anasuya, who runs this bank, has written the number down with her own hand.
 > 10 S: account number one
 
 N096 · On the stairs she turns around once more. And if I die, says Seethamma, who gets it? My son in Dubai, or my daughter who cooks for me? Vikrant looks at the form. There is a line for that, and it is empty.
