@@ -44,10 +44,10 @@ N008 · The older one of the two sits down and asks for the loan file of the flo
 N009 · Must he give them? Yes. Every director, every officer, every employee must show the books and answer.
 > 3 C: "s. 35(2): every DIRECTOR, OFFICER, EMPLOYEE must produce books and give information"
 
-N010 · They can even let him swear an oath, like in a court. If he keeps quiet or hides something, there is a punishment.
+N010 · They can even put him on oath, like in a court. If he keeps quiet or hides something, there is a punishment.
 > 3 C: "s. 35(3): may examine ON OATH · refusal is punishable"
 
-N011 · And if the bank has a branch in Singapore, or a daughter bank there? They may look into this as well. And with a foreign bank, into all its branches in India.
+N011 · And if the bank has a branch in Singapore, or a subsidiary bank there? They may look into this as well. And with a foreign bank, into all its branches in India.
 > 3 C: "INDIAN bank: branches abroad + foreign banking subsidiaries · FOREIGN bank: all branches in India"
 
 N012 · What about a sister company, an insurance company for example? It has its own guardian. So the RBI goes there together with this guardian, and not alone.
@@ -131,7 +131,7 @@ N033 · One answer key says that it belongs to the state of Assam. There is a po
 N034 · And how do they give marks to a bank? The old way is a word like the animal. CAMELS. Capital, asset quality, management, earnings, liquidity, and systems.
 > 7 C: "CAMELS: Capital · Asset quality · Management · Earnings · Liquidity · Systems and control"
 
-N035 · Then they changed their view. They no longer ask only, what went wrong last year? They ask, where can it go wrong next year? This is supervision by risk, and its programme is called SPARC.
+N035 · Then they changed their view. They no longer ask only, what went wrong last year? They ask, where can it go wrong next year? This is supervision by risk, and its programme is called SPARC, Supervisory Programme for Assessment of Risk and Capital.
 > 7 C: "SPARC: SUPERVISORY PROGRAMME FOR ASSESSMENT OF RISK AND CAPITAL · Risk Based Supervision"
 
 N036 · The A stands for assessment. Not for audit, and not for analysis.
@@ -143,7 +143,7 @@ N036 · The A stands for assessment. Not for audit, and not for analysis.
 N037 · Vikrant has got his colour back. And who is your boss, he asks? The younger one laughs. The Department of Supervision.
 > 8 S: a letterhead, Department of Supervision
 
-N038 · Until two thousand nineteen there were three departments. One for banks, one for co-operative banks, one for finance companies. Today there is only one.
+N038 · Until November two thousand nineteen there were three departments. One for banks, one for co-operative banks, one for finance companies. Today there is only one.
 > 8 C: "DEPARTMENT OF SUPERVISION (DoS): since 1 NOVEMBER 2019 · merged DBS + DCBS + DNBS"
 
 N039 · And above it sits a board. The Board for Financial Supervision, B-F-S. It has been there since November nineteen ninety-four, and it usually meets once a month.
@@ -179,7 +179,7 @@ N047 · No. He must answer, even on oath.
 N048 · Question two. Is the chairman right?
 > 9 C: "2. Copy of a scrutiny report by right?" · H: 6 s
 
-N049 · Not on his own. But the bank can ask for it, and then it gets it.
+N049 · Not automatically. But the bank can ask for it, and then it gets it.
 > 9 C: "On request, or if adverse action is contemplated"
 
 N050 · Question three. Suppose that it had been an inspection. What would be different?
@@ -188,7 +188,7 @@ N050 · Question three. Suppose that it had been an inspection. What would be di
 N051 · Then the RBI must send a copy, without being asked.
 > 9 C: "Copy always"
 
-N052 · Question four. The bank has a daughter bank in Mauritius. May the RBI look into its books?
+N052 · Question four. The bank has a subsidiary bank in Mauritius. May the RBI look into its books?
 > 9 C: "4. Banking subsidiary in Mauritius → may RBI inspect?" · H: 5 s
 
 N053 · Yes.

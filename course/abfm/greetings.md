@@ -14,3 +14,4 @@
 | A08 | A blue van stands in the yard at Hubballi and nobody may fill the tank. | Then draw it, he says, so that it stays. | Mandovi Bank, Hubballi; case: Malaprabha Commercial Bank, Gokak: Rukmini, Arvind, Zubeda |
 | A11 | The door that bangs: Savita and Mahesh have not spoken for three weeks. | Four chairs are empty. | Mandovi Bank, Hubballi; case: Haridra Commercial Bank, Ranebennur: Sunanda, Basappa, Imran |
 | A10 | Harsha's letter in the drawer: he may decide on loans up to five lakh. | Two doors bang; that is work for next time. | Mandovi Bank, Hubballi; case: Bennihalla Commercial Bank, Gadag: Umesh, Geeta, Farooq |
+| A17 | "Please bring the file to Navalgund by noon", said to three people. | Perhaps you should ask why he comes at all. | Mandovi Bank, Hubballi; case: Kemmangundi, Tarikere: Girish, Nandini |

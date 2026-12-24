@@ -62,7 +62,7 @@ N014 · How do you move on these stairs? Step by step, from the bottom up. And o
 N015 · And does it end one day? With a single step, yes. When it is full, it doesn't push any more. But the last one is never full. Whoever learns to sing wants to sing better. So as a whole, the needs of people never end.
 > 3 C: "One satisfied lower need stops motivating · self-actualisation is NEVER fully satisfied → human needs never end"
 
-N016 · The first four fill a hole, one feels something is missing. The fifth is growth.
+N016 · The first four fill a gap, because you feel that something is missing. The fifth is growth.
 > 3 C: "1 to 4: DEFICIENCY needs · 5: GROWTH (being) need"
 
 N017 · A clerk has a safe job and good friends in the branch. Now he does a course, because he wants people to respect his knowledge. On which step is he? And which one comes after it?
@@ -89,7 +89,7 @@ N022 · And G is growth. To learn something, to create, to get ahead.
 N023 · Two things are different from Maslow. You can have all three needs at the same time. A poor painter is hungry, and he paints.
 > 4 C: "ERG: several needs AT THE SAME TIME (Maslow: one after another)"
 
-N024 · And you can go down again. Remember this one. Shilpa applies for the promotion, three times, and three times she is told no. Now she no longer talks about learning. She talks about more salary, and she wants a better chair.
+N024 · And you can go down again. This is called frustration and regression. Remember this one. Shilpa applies for the promotion, three times, and three times she is told no. Now she no longer talks about learning. She talks about more salary, and she wants a better chair.
 > 4 C: "FRUSTRATION-REGRESSION: a blocked higher need → stronger demand for a lower one"
 
 N025 · So if good people suddenly quarrel about small money, perhaps it isn't the money. Perhaps something is closed at the top.
@@ -209,7 +209,7 @@ N058 · A hygiene factor.
 N059 · Question two. So what did the ten per cent do to Somesh?
 > 8 C: "2. Effect on Somesh?" · H: 6 s
 
-N060 · They took away his dissatisfaction. They did not motivate him.
+N060 · It took away his dissatisfaction. It did not motivate him.
 > 8 C: "No dissatisfaction ≠ motivation"
 
 N061 · Question three. What happened to Yamini? Which theory, and which word?

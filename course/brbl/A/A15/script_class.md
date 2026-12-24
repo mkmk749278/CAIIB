@@ -1,6 +1,6 @@
-# A15 · "The List That Nobody Had: Returns and Records" · CLASS EDITION (r1, with cue sheet)
+# A15 · "The List That Nobody Had: Returns and Records" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 5)
+- Status: **c4 LOCKED (24 Dec 2026)** · listener r1 9 / 9 / 9 / 9, all fixes applied
 - Syllabus: A4.3, A4.4 — Submission of returns; preservation of records.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Tarun); see `story_A.md`. Case: Papikonda Commercial Bank, Devipatnam (Sarojini, Murali).
@@ -53,7 +53,7 @@ N011 · And the second is only for small banks which are not in the RBI's schedu
 N012 · If this small bank has too little, it pays interest as a punishment. Three per cent above the Bank Rate for the first day. And for every day after that, five.
 > 3 C: "Shortfall: BANK RATE + 3% for the day · + 5% for each next day"
 
-N013 · And if a scheduled bank forgets its return? That is a hundred rupees for each day. It is a small sum, and an old one. And when the RBI asks for a penalty in this section, the bank has fourteen days to pay it.
+N013 · And if a scheduled bank forgets its return? That is a hundred rupees for each day. It is a small sum, and an old one. And when the RBI asks for a penalty under this rule, the bank has fourteen days to pay it.
 > 3 C: "Scheduled bank, s. 42: return not sent: ₹100 a DAY · payable within 14 DAYS of the notice"
 
 N014 · From all these papers the RBI adds up the whole country, and publishes the total, once a fortnight.
@@ -77,7 +77,7 @@ N018 · What belongs to the assets in India? Some things may even lie abroad, if
 N019 · A bank owes twelve thousand crore in India, and it has eight thousand four hundred crore of assets here. Is this enough? And if not, how much is missing?
 > 4 C: "Liabilities in India ₹12,000 crore · assets in India ₹8,400 crore → 75%? · missing?" · H: 12 s
 
-N020 · It needs nine thousand. So six hundred crore are missing.
+N020 · It needs nine thousand. So six hundred crore is missing.
 > 4 C: "12,000 × 75% = 9,000 · 9,000 − 8,400 = ₹600 crore short"
 
 
@@ -164,7 +164,7 @@ N043 · Until two thousand thirteen that was ten years. So ten is an old answer.
 N044 · And if a customer wants his paid cheque back, before the time is over? He may have it. But first, we make an exact copy and keep it. And he pays for the copy. This holds for a Government office too.
 > 8 C: "s. 45Z: return of a PAID INSTRUMENT: true copy kept · cost from the customer (Government department included)"
 
-N045 · A customer closed his account in March twenty twenty-three. How long do we keep his identity papers? And what about the ledger in which his loan stood?
+N045 · A customer closed his account in March twenty twenty-three. How long do we keep his identity papers? And what about the ledger of his loan?
 > 8 C: "Account closed March 2023 → identity papers until? · loan ledger: ? years" · H: 9 s
 
 N046 · The identity papers until March twenty twenty-eight. The ledger for eight years.

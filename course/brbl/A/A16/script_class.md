@@ -1,6 +1,6 @@
-# A16 · "All the Chairs: When the Government Takes Over a Bank" · CLASS EDITION (r1, with cue sheet)
+# A16 · "All the Chairs: When the Government Takes Over a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 3)
+- Status: **c4 LOCKED (24 Dec 2026)** · listener r1 8.5 / 9 / 9 / 9, all fixes applied
 - Syllabus: A4.8 — Acquisition of undertakings of banking companies.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the uncle) and the neighbour, Payaswini Bank; see `story_A.md`. Case: Biligiri Commercial Bank, Yelandur (Devaki, Chandrasekhar).
@@ -23,7 +23,7 @@ N003 · When may the Government do it? What happens to the deposits, and to the 
 
 ## Twice is enough
 
-N004 · The section is thirty-six A-E of the Banking Regulation Act. If they give you amalgamation, moratorium and merger next to it, then this one is the acquiring of a bank by the Government.
+N004 · The section is thirty-six A-E of the Banking Regulation Act. If they give you amalgamation, moratorium and merger next to it, then this one is the acquisition of a bank by the Government.
 > 2 C: "s. 36AE, BR ACT: ACQUISITION of a bank's undertaking by the CENTRAL GOVERNMENT (✗ amalgamation ✗ moratorium)"
 
 N005 · Undertaking, that means the whole business, with everything in it. The branches, the loans, the deposits, the debts.
@@ -59,7 +59,7 @@ N013 · Seethamma's cousin has a deposit there. Will she get her money? Yes. Eve
 N014 · And a customer had gone to court against Payaswini Bank. Does the case die? No. It goes on, now against the new owner.
 > 3 C: "Pending SUITS do NOT end; they continue against the new owner"
 
-N015 · And the people? They keep their jobs, and their pensions too. The Government may leave out some, but only by name, and no workmen.
+N015 · And the people? They keep their jobs, and their pensions too. The Government may leave out some officers, but only by name, and never a workman.
 > 3 C: "EMPLOYEES continue, pension too · exception: persons NAMED in the scheme, not workmen"
 
 N016 · How all of this goes is written down in a plan, the scheme. The Government makes it, after it has asked the RBI. It is printed in the Gazette, and Parliament gets to see it.
@@ -92,13 +92,13 @@ N023 · Government paper. If it ends within five years, you take the face value 
 N024 · Dollar notes, at the market rate of the day. The chairs and tables, what they are still worth. And for shares without a market price, one looks at the company and what it has paid in the last five years.
 > 4 C: "FOREIGN CURRENCY: market rate · FURNITURE: written down or realisable value · unquoted shares: issuer's position + dividends of 5 years"
 
-N025 · And for one thing, there is nothing at all. Old expenses that stand on the sheet like a treasure. What it cost to found the bank, commissions, losses. They look like assets, but they are only smoke.
+N025 · And for one thing, there is nothing at all. Old expenses that stand on the sheet like a treasure. The preliminary expenses, so what it cost to found the bank. Commissions, and losses. They look like assets, but they are only smoke.
 > 4 C: "✗ NO value: capitalised expenses, preliminary expenses, share commission, losses"
 
-N026 · On the other side stand all the debts. Also the guarantees, if it is likely that one must pay for them.
+N026 · On the other side stand all the debts. Also the guarantees, if the bank will probably have to pay for them.
 > 4 C: "LIABILITIES: all outside debts + CONTINGENT liabilities likely to be met"
 
-N027 · And if the bank comes from abroad, we count only its offices in India.
+N027 · And for a foreign bank, we count only its branches in India.
 > 4 C: "FOREIGN bank: only its offices IN INDIA"
 
 N028 · Now do it yourself. Loans of five hundred crore, of which four hundred and thirty will come back. Government paper with a face value of a hundred crore, the market gives ninety-six, and it ends in three years. Founding costs of fifteen. And debts of four hundred and eighty in all. What is the bank worth?
@@ -107,7 +107,7 @@ N028 · Now do it yourself. Loans of five hundred crore, of which four hundred a
 N029 · Four hundred and thirty, plus one hundred, plus nothing. That is five hundred and thirty. Minus four hundred and eighty. Fifty crore.
 > 4 C: "430 + 100 + 0 − 480 = ₹50 crore"
 
-N030 · And it is shared by the paid-up capital. If you own two per cent of it, you get one crore. And there is no extra for the dividend that you had hoped for.
+N030 · And it is shared among the shareholders, in proportion to their paid-up capital. If you own two per cent of it, you get one crore. And there is no extra for the dividend that you had hoped for.
 > 4 C: "Shared by PAID-UP CAPITAL · 2% → ₹1 crore · ✗ no extra for undeclared dividend"
 
 
@@ -120,7 +120,7 @@ N032 · At least a quarter of the shareholders must ask for it. And they must ow
 > 5 C: "TRIBUNAL if asked by ≥ 1/4 IN NUMBER, holding ≥ 1/4 IN VALUE of paid-up capital"
 
 N033 · Payaswini Bank has eight thousand shareholders. Two thousand four hundred have signed. But they are all small ones, and together they own a fifth of the capital. Does it go to the tribunal?
-> 5 C: "8,000 shareholders · 2,400 signed · they hold 20% of capital → tribunal?" · H: 8 s
+> 5 C: "8,000 shareholders · 2,400 signed · they hold 20% of capital → tribunal?" · H: 11 s
 
 N034 · No. By number they are enough, thirty per cent. But by value, it needs twenty-five, and they have only twenty.
 > 5 C: "30% ✓ · 20% < 25% ✗"
@@ -150,7 +150,7 @@ N041 · Chandrasekhar owns one per cent of the capital. In the books there are t
 > 6 C: "Chandrasekhar: 1% of capital · founding costs ₹12 crore · Devaki, cashier · a customer's suit in Mysuru"
 
 N042 · Question one. Under which section did the Government act?
-> 6 C: "1. Section?" · H: 4 s
+> 6 C: "1. Section?" · H: 6 s
 
 N043 · Thirty-six A-E.
 > 6 C: "s. 36AE"
@@ -197,8 +197,8 @@ N055 · Two. Government paper that ends in two years. Face value or market value
 N056 · The higher one of the two.
 > 7 C: "Whichever is higher"
 
-N057 · Three. Who makes the scheme, and whom does he ask?
-> 7 C: "Q3. Scheme by? after consulting?" · H: 5 s
+N057 · Three. Who makes the scheme, and whom must it consult?
+> 7 C: "Q3. Scheme by? after consulting?" · H: 7 s
 
 N058 · The Central Government. And it asks the RBI.
 > 7 C: "Central Government, consulting RBI"

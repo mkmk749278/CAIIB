@@ -26,7 +26,7 @@ N003 · Who may be the auditor of a bank? Who chooses her, and for how long? And
 N004 · First the simple thing. She must be somebody who may also audit a company, so a chartered accountant. It stands in section thirty of the Banking Regulation Act. And it happens once a year.
 > 2 C: "s. 30, BR ACT: audited every year by a person qualified to audit COMPANIES"
 
-N005 · But a bank cannot simply say, we take my neighbour. Before it appoints her, it must ask the RBI. And before it appoints her again, it asks again. And here comes the trap. Also if it wants to get rid of her.
+N005 · But a bank cannot simply say, we will take my neighbour. Before it appoints her, it must ask the RBI. And before it appoints her again, it asks again. And here comes the trap. Also if it wants to get rid of her.
 > 2 C: "s. 30(1A): PRIOR APPROVAL OF RBI to APPOINT, RE-APPOINT or REMOVE an auditor"
 
 N006 · Why also for sending her away? Because the first auditor that a bad bank wants to get rid of is the honest one.
@@ -77,25 +77,25 @@ N018 · Now the part that brings the marks. Suppose that an auditor has looked a
 N019 · The first door is the RBI. It can keep a firm away from the banks, for three years at the most. And then for three more, if it must be.
 > 4 C: "RBI: up to 3 YEARS at a time"
 
-N020 · For finance companies this stands in the RBI Act itself, in section forty-five M double A. The auditor does not do what the RBI told him, and then he is out for up to three years. And out everywhere, with every house that the RBI looks after.
+N020 · For finance companies this stands in the RBI Act itself, in section forty-five M double A. The auditor does not do what the RBI told him, and then he is out for up to three years. And out everywhere, with every institution that the RBI looks after.
 > 4 C: "s. 45MAA, RBI ACT (since 2019): auditor of an NBFC → debarred up to 3 YEARS, from ALL RBI-regulated entities"
 
-N021 · Two keys say that this section is for the auditors of banks. That is not exact. It is for finance companies. For banks, the RBI has its own framework, and the number is the same. Three.
+N021 · Two old answer keys say that this section is for the auditors of banks. That is not exact. It is for finance companies. For banks, the RBI has its own framework, and the number is the same. Three.
 > 4 C: "s. 45MAA = NBFC auditors · banks: RBI's enforcement framework · both: max 3 years"
 
 N022 · The second door is the tribunal, the N-C-L-T. It is about fraud. If the auditor took part in it, or helped, the tribunal can order the company to change him. And after a final order, he may not audit any company for five years.
 > 4 C: "NCLT, s. 140(5) COMPANIES ACT: FRAUD → 5 YEARS, any company · + s. 447"
 
-N023 · If the Government itself goes to the tribunal, then it must act quickly, within fifteen days.
+N023 · If the Government itself goes to the tribunal, the tribunal must act quickly, within fifteen days.
 > 4 C: "Application by the Central Government: order within 15 DAYS"
 
-N024 · And the third door is the youngest one. The National Financial Reporting Authority, NFRA. It sits in New Delhi. It looks after the rules for accounts and audit, and it wants the reports of companies to be better.
+N024 · And the third door is the youngest one. The National Financial Reporting Authority, NFRA. It comes from section one hundred and thirty-two of the Companies Act. It sits in New Delhi. It looks after the rules for accounts and audit, and it wants the reports of companies to be better.
 > 4 C: "NFRA: NATIONAL FINANCIAL REPORTING AUTHORITY · s. 132, Companies Act, 2013 · New Delhi · better corporate financial reporting"
 
 N025 · It proposes the standards, it checks whether people keep to them, and it can punish. There it is not one number, but a range. From six months up to ten years.
 > 4 C: "NFRA: standards, compliance, quality of service · professional misconduct → 6 MONTHS to 10 YEARS"
 
-N026 · And money, at least one lakh for a person, and up to five times his fee. For a firm at least five lakh, and up to ten times. Until two thousand eighteen it was ten lakh, and some old notes still say so.
+N026 · And money, at least one lakh for a person, and up to five times his fee. For a firm at least five lakh, and up to ten times. Until two thousand eighteen the minimum for a firm was ten lakh, and some old notes still say so.
 > 4 C: "Penalty: individual ₹1 LAKH to 5 × fees · firm ₹5 LAKH to 10 × fees (old: ₹10 lakh)"
 
 N027 · How do you keep this in your head? The RBI, three. The tribunal, five. NFRA, up to ten. The higher the door, the longer it is closed.
@@ -128,7 +128,7 @@ N033 · And the auditor of a finance company must do one thing without being ask
 N034 · A normal audit comes once a year. But sometimes the RBI smells something. A single big loan, or three strange weeks in August. Then it doesn't want to wait until March.
 > 6 S: three weeks in August, marked in red
 
-N035 · It orders a special audit. Only the RBI can do that. It can take in one single deal, or a certain time. And it can send a new auditor, or tell the bank's own auditor to do it.
+N035 · It orders a special audit. Only the RBI can do that. It can cover one single deal, or a certain period. And it can send a new auditor, or tell the bank's own auditor to do it.
 > 6 C: "SPECIAL AUDIT, s. 30(1B): ordered by RBI · public interest, the bank or its depositors · a transaction, a class of transactions or a period"
 
 N036 · The bank can't say no, and neither can the auditor. And who gets the report? The RBI. The bank gets a copy.
@@ -152,7 +152,7 @@ N040 · Now five marks from Somwarpet. The Pushpagiri Commercial Bank is a priva
 N041 · He wants to keep it for two years more. Chandrika, the company secretary, is not so sure. And then a letter comes. The RBI wants a special audit, about six loans to one hotel.
 > 7 C: "Lokesh: '2 more years' · Chandrika doubts · RBI: special audit of 6 loans to one hotel"
 
-N042 · Lokesh writes back. We gladly agree, please send us the bill of the auditor, so that you can pay it. And we would like to see the report first.
+N042 · Lokesh writes back. We gladly agree, we will send you the bill of the auditor, so that you can pay it. And we would like to see the report first.
 > 7 C: "Lokesh: 'RBI pays, and we see the report first'"
 
 N043 · Question one. How many firms does this bank need?

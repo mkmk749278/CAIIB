@@ -17,13 +17,13 @@ N001 · The uncle has come himself, with a box of mangoes and a brochure. He lay
 N002 · Anasuya turns the pages. And whom does one have to ask, she says? The parents? Everybody, says Mubina. The directors, the shareholders, and at the end the RBI.
 > 1 S: a brochure and a box of mangoes
 
-N003 · There are two ways for two banks to become one. In the one, both want it, a marriage. In the other, one of them is so ill that somebody else has to decide. Today we do both, and you will keep them apart easily.
+N003 · There are two ways for two banks to become one. In the first one both want it, a voluntary amalgamation, like a marriage. In the other, one of them is so ill that somebody else has to decide. Today we do both, and you will keep them apart easily.
 > 1 C: "VOLUNTARY: s. 44A · COMPULSORY: s. 45"
 
 
 ## Both must say yes
 
-N004 · The marriage is in section forty-four A. First the directors of both banks decide. And here a number is waiting which most people get wrong. Two-thirds of the directors must say yes. But two-thirds of whom?
+N004 · The marriage is in section forty-four A of the Banking Regulation Act. First the directors of both banks decide. And here a number is waiting which most people get wrong. Two-thirds of the directors must say yes. But two-thirds of whom?
 > 2 C: "s. 44A, step 1: BOARD of each bank: 2/3 of … ?"
 
 N005 · Of all of them. Not only of those who came to the meeting.
@@ -50,10 +50,10 @@ N011 · And only now the RBI. The papers go to its portal, PRAVAAH. The RBI look
 N012 · But if it says yes, then both banks and all the shareholders are bound by it. Everything passes over by itself. And the RBI can dissolve the old bank and have its name struck off. No court is needed for that.
 > 2 C: "Sanction binds all · assets and liabilities vest automatically · RBI may DISSOLVE the merged bank, Registrar strikes off the name"
 
-N013 · For whom do these rules of twenty twenty-five hold? For the normal commercial banks. A foreign bank isn't among them.
+N013 · Who must follow these rules of twenty twenty-five? The normal commercial banks. A foreign bank isn't among them.
 > 2 C: "RBI Directions 2025: commercial banks (✗ foreign banks); partner may be SFB, LAB, payments bank or NBFC"
 
-N014 · And if a finance company wants to marry a bank? Then the tribunal for companies, the N-C-L-T, decides. But first they need a paper from the RBI that it has nothing against it.
+N014 · And if a finance company wants to marry a bank? Then the tribunal for companies, the N-C-L-T, decides. But first they need a no-objection letter from the RBI.
 > 2 C: "NBFC + bank: RBI's NO-OBJECTION first → then NCLT (ss. 230 to 234, Companies Act)"
 
 
@@ -65,7 +65,7 @@ N015 · In every family there is one who is against it. He owns three hundred sh
 N016 · No. He may take his money and go. But he must have said it. Either he voted against it. Or he wrote it down, before the meeting or during the meeting. If you just stay at home and grumble, you have no right.
 > 3 C: "DISSENTING shareholder: voted AGAINST, or WRITTEN notice at or before the meeting"
 
-N017 · Then he has three months from the RBI's approval. And how much does he get? The RBI decides that, and nobody can dispute it.
+N017 · Then he has three months from the RBI's approval. And how much does he get? The RBI decides the value, and nobody can challenge it.
 > 3 C: "Claim within 3 MONTHS of sanction · value fixed by RBI, FINAL"
 
 N018 · Another shareholder did not come and did not write. Now he wants his money. Does he get it?
@@ -80,13 +80,13 @@ N020 · And there is a side door through the High Court. A bank that can no long
 
 ## When the bank is in a coma
 
-N021 · Now to the other way. On a Monday, a bank opens, and before the door stand six hundred people. They all want their money. By the evening it will be empty. There is no time here for three weeks of newspapers.
+N021 · Now to the other way, compulsory amalgamation, section forty-five. On a Monday, a bank opens, and before the door stand six hundred people. They all want their money. By the evening it will be empty. There is no time here for three weeks of newspapers.
 > 4 S: a long queue in front of a door
 
 N022 · The RBI goes to the Central Government and says, please stop everything. And the Government orders a moratorium. Moratorium means, for a time nobody may do anything against the bank.
 > 4 C: "s. 45: RBI APPLIES → CENTRAL GOVERNMENT orders a MORATORIUM: all actions and proceedings stayed"
 
-N023 · How long? They asked exactly this, with three, six, nine and twelve months. Six. And with all extensions.
+N023 · How long? They asked exactly this, with three, six, nine and twelve months. Six months at the most, with all extensions.
 > 4 C: "Maximum 6 MONTHS in TOTAL, including extensions"
 
 N024 · And what may the bank do during this time? Nearly nothing. It may not pay its depositors, it may not give loans, it may not buy anything, unless the Government allows it. Often it allows a small sum for each customer.
@@ -119,7 +119,7 @@ N031 · For the staff there are two numbers. Suppose you come from the small ban
 N032 · And if you don't want to go along? Then you must say so in writing, within one month. You get your compensation and your pension.
 > 5 C: "Not willing: written notice within 1 MONTH · compensation + retirement benefits"
 
-N033 · Parliament gets to see the plan as well. And if the big bank must depart from its own law because of the marriage, the Government may allow it. For seven years at the most.
+N033 · Parliament gets to see the plan as well. And if the big bank needs an exemption from the banking law because of the merger, the Government may allow it. For seven years at the most.
 > 5 C: "Scheme laid before BOTH HOUSES · exemptions for the new bank: maximum 7 YEARS"
 
 N034 · One month, three years, seven years. Which number belongs to what?
@@ -131,7 +131,7 @@ N035 · One month to say no. Three years until the pay is equal. And seven years
 
 ## Case: Talakona Commercial Bank, Tirupati
 
-N036 · Five marks from Tirupati. The Talakona Commercial Bank wants to join a bigger bank, and both want it. It has twelve directors. Nine of them come to the meeting, and seven say yes.
+N036 · Now a case for five marks, from Tirupati. The Talakona Commercial Bank wants to join a bigger bank, and both want it. It has twelve directors. Nine of them come to the meeting, and seven say yes.
 > 6 C: "Case · Talakona Commercial Bank, Tirupati · voluntary merger · 12 directors · 9 present · 7 in favour"
 
 N037 · At the meeting of the shareholders, Mohan votes against it. His sister Hamsa is against it too, but she was on a journey and wrote to nobody.
@@ -149,14 +149,14 @@ N040 · They vote again, now with nine. Question two. Who gives the final yes in
 N041 · The RBI.
 > 6 C: "RBI"
 
-N042 · Question three. Who can ask for money for his shares, Mohan or Hamsa?
+N042 · Question three. Who can ask for money for their shares, Mohan or Hamsa?
 > 6 C: "3. Mohan? · Hamsa?" · H: 5 s
 
 N043 · Mohan. He voted against it.
 > 6 C: "Mohan only"
 
 N044 · Question four. How long does he have, and who decides on the price?
-> 6 C: "4. Time? · price by?" · H: 5 s
+> 6 C: "4. Time? · price by?" · H: 7 s
 
 N045 · Three months. And the RBI decides.
 > 6 C: "3 months from sanction · RBI, final"
@@ -180,7 +180,7 @@ N050 · Six months.
 > 7 C: "6 months, total"
 
 N051 · Two. Who prepares the scheme under section forty-five?
-> 7 C: "Q2. s. 45 scheme prepared by?" · H: 4 s
+> 7 C: "Q2. s. 45 scheme prepared by?" · H: 5 s
 
 N052 · The RBI.
 > 7 C: "RBI"

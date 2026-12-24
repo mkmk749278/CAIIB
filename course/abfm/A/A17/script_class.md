@@ -1,6 +1,6 @@
-# A17 · "One Boss, Three Officers: Leadership" · CLASS EDITION (r1, with cue sheet)
+# A17 · "One Boss, Three Officers: Leadership" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (24 Dec 2026)** · listener r1 8 / 9 / 9 / 9, all fixes applied
 - Syllabus: A5.4 — Leadership.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Shilpa, Desai, Akash, Ketan, Harsha); see `story_A.md`. Case: Kemmangundi Commercial Bank, Tarikere (Girish, Nandini).
@@ -59,7 +59,7 @@ N013 · A manager wants to change the way customers are served at the counter. S
 N014 · Democratic, or participative. Many take the third one, but she has not given the decision away.
 > 3 C: "Democratic / participative (✗ laissez-faire)"
 
-N015 · And now it is burning in the server room. Will you hold a meeting?
+N015 · And now there is a fire in the server room. Will you hold a meeting?
 > 3 C: "Fire in the server room → style?" · H: 4 s
 
 N016 · No. Now one person gives orders. In an emergency, the autocratic style is right.
@@ -80,10 +80,10 @@ N019 · In Michigan they found nearly the same and gave it other names. Producti
 N020 · Are these two ends of one rope? No. You can have a lot of both, or of neither.
 > 4 C: "Two INDEPENDENT dimensions, not two ends of one scale"
 
-N021 · And from this Blake and Mouton made a board, like a chess board with nine fields on each side. To the right goes the work. Upwards go the people.
+N021 · And from this Blake and Mouton made a grid, like a chess board with nine squares on each side. To the right goes the work. Upwards go the people.
 > 4 B: a board, 9 by 9: production to the right, people upwards
 
-N022 · Now you need only five fields. And remember, the first number is always the work. Nine for the work and one for people, that is the slave driver. Produce or perish.
+N022 · Now you need only five places on this grid. And remember, the first number is always the work. Nine for the work and one for people, that is the slave driver. Produce or perish.
 > 4 C: "Managerial Grid, BLAKE and MOUTON: (production, people) · 9,1 PRODUCE OR PERISH"
 
 N023 · One for the work and nine for people. Everybody is happy, there is cake, and nothing gets done. The country club.
@@ -92,7 +92,7 @@ N023 · One for the work and nine for people. Everybody is happy, there is cake,
 N024 · One and one, he only waits for his pension. Impoverished. Five and five, a bit of each. The middle of the road. And nine and nine, both in full. Team.
 > 4 C: "1,1 IMPOVERISHED · 5,5 MIDDLE OF THE ROAD · 9,9 TEAM"
 
-N025 · In a branch everybody loves the manager. Birthdays are celebrated. The targets have been missed for two years. Which field?
+N025 · In a branch everybody loves the manager. Birthdays are celebrated. The targets have been missed for two years. Which place on the grid?
 > 4 C: "Loved by all · targets missed for 2 years → ?, ?" · H: 6 s
 
 N026 · One, nine. The country club.
@@ -173,10 +173,10 @@ N047 · The first one says, fifty accounts, and you get the bonus. Under thirty,
 N048 · The second one says, imagine a town in which no farmer goes to a moneylender any more. And we did that. People work until eight, and nobody has offered them anything. Transformational.
 > 7 C: "TRANSFORMATIONAL: vision, inspiration, change · followers go beyond self-interest"
 
-N049 · The first one keeps the office running. The second one changes it.
+N049 · The first one keeps the bank running. The second one changes it.
 > 7 C: "Keeps the routine · changes the organisation"
 
-N050 · Bass gave the second one four marks, and all begin with an I. He is a model himself. He gives them hope. He lets them think in new ways. And he looks at each one separately.
+N050 · Bass named four signs for the second one, and all begin with an I. He is a model himself, idealised influence. He gives them hope, inspirational motivation. He lets them think in new ways, intellectual stimulation. And he looks at each one separately, individualised consideration.
 > 7 C: "BASS, 4 I's: IDEALIZED INFLUENCE · INSPIRATIONAL MOTIVATION · INTELLECTUAL STIMULATION · INDIVIDUALIZED CONSIDERATION"
 
 N051 · A bank head wants to go digital. She paints a clear picture of it, she takes away the fear, and she praises whoever tries something new. Which one is she?
