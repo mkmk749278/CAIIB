@@ -17,7 +17,8 @@ for a in A:
 new = {a['qid'].strip(): a for a in late}
 def root(q, seen=()):
     s = new[q]['same_as'].strip() if q in new else ''
-    return home.get(q, q) if not s or s in seen or s == q or (s not in new and s not in home) else root(s, (*seen, q))
+    if s in seen: return min(q, *seen[seen.index(s):])  # two lines that point at each other
+    return home.get(q, q) if not s or s == q or (s not in new and s not in home) else root(s, (*seen, q))
 for q, a in new.items():
     if root(q) == q: O[q] = {h: '' for h in H} | {h: B[q].get(h, '') for h in H if h in B[q]} | {h: a[h] for h in ('state', 'answer', 'fids', 'site_answer')} | {'also': ''}; n['new: ' + a['state']] += 1
 for q in new:

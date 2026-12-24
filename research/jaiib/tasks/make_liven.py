@@ -23,8 +23,9 @@ The draft has every fact and every past question in its place, and it is still a
 4. A fact that nobody asked and that does not help to understand another one goes to the card only. A shorter class is better than a full one: aim at 2,300 to 2,900 spoken words.
 5. The case and the exam round ask things in a **new** situation, never the example that was just taught, and never the same rule twice in both. Sentences there are as short as at the counter.
 6. Between two topics, one line that says why the next one comes now.
-7. Keep the line format (`N001 · text`, blank line, `> 1 C: "..." · H: 6 s`), keep line numbers where the line keeps its job, new lines as `N014a`. Run `python3 script_check.py <file>`: it must print PASS.
-8. Then read the whole class aloud once more as the tired officer. Where you would look at another app, mend it. Do this twice.
+7. **A pause (`H:`) only after a real question to the listener.** Many drafts have one after every line: take those out.
+8. Keep the line format (`N001 · text`, blank line, `> 1 C: "..." · H: 6 s`), keep line numbers where the line keeps its job, new lines as `N014a`. Run `python3 script_check.py <file>`: it must print PASS.
+9. Then read the whole class aloud once more as the tired officer. Where you would look at another app, mend it. Do this twice.
 
 ## Save, in this folder's twin `_gemini/handoff/{name}/`
 1. `from_gemini_{name}_{r}.md`: the whole script with its header.
