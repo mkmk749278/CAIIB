@@ -149,7 +149,8 @@ def decide(jobs, st, now):
     todo = [k for k, j in jobs.items() if k not in held and not j['answered'] > j['asked']]
     while todo:
         busy = {x.split('|')[0] for x in held}
-        k = min(todo, key=lambda k: (k.split('|')[0] in busy, jobs[k]['asked'])); todo.remove(k)
+        # a class in the making (script, listener, stage video) goes ahead of plans and research (24 Dec 2026: 20 plan jobs)
+        k = min(todo, key=lambda k: (k.split('|')[0] in busy, not re.search(r'_(SCRIPT|LISTEN)_|^STAGE_', jobs[k]['slug']), jobs[k]['asked'])); todo.remove(k)
         j = jobs[k]; hello = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
         if hello:
             if hello[1] in G: held[k] = dict(g=hello[1], asked=j['asked'], given=now); acts.append(('give', k, hello[1]))
