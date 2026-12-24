@@ -59,3 +59,5 @@
 | C07 | Padmini counts twenty-one, twenty-two, twenty-three. | "There must be something that jumps less." | Kudla Foods, Mangaluru; Gajanur Pressure Cookers, Shivamogga: Suguna, Ignatius |
 | C07b | The brown flood line on the hall wall. | "You will need the price of the whole firm." | Kudla Foods, Mangaluru; Urdigere Lamps, Tumakuru: Benedicta, Nanjappa |
 | C08 | Two yellow autorickshaws, one with a loan. | "...a firm, a bank or a dream." | Kudla Foods, Mangaluru; Handigodu Brushes, Sagara: Fiona, Narendra |
+| C11 | Umbrellas on a phone call. | A slip of paper from the wallet: "Akash, what was that worth?" | Kudla Foods, Mangaluru; Kuntala Creek Ventures, Bhatkal: Devika, Stanley |
+| B02 | An uncle in Dharwad with money and no opinion. | "But that is possible as well." | Varada Tools, Haveri; Vanivilasa Castings, Hiriyur: Geetha, Salim |

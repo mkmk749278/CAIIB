@@ -1,6 +1,6 @@
-# C11 · "Forty Crore, Then the Chairs" · CLASS EDITION (r1, with cue sheet)
+# C11 · "Forty Crore, Then the Chairs" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C4.4, C4.5, C4.6, C4.7 — Special cases of valuation: start-up firms, firms with negative earnings, financial service companies, distressed firms.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he) and his first firm; Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -165,7 +165,7 @@ N046 · And if the bank earns only twelve, exactly what the owners want?
 N047 · Then it's worth its book value, and not a rupee more.
 > 5 C: "= BOOK VALUE"
 
-N048 · Which ratio do most people take for banks? That was asked, and you've known it since the spoons. Which one?
+N048 · Which ratio do most people take for banks? That was asked in the exam, and you already know it from our earlier class. Which one?
 > 5 C: "Most used multiple for BANKS and financial institutions = ?" · H: 4 s
 
 N049 · Price to book.
@@ -216,7 +216,7 @@ N062 · And one trap. Ten per cent of such firms fail each year. How many are st
 N063 · Eighty-one of a hundred. So the chance of dying is nineteen, and not ten.
 > 6 B: "Survival = ( 1 − p )ⁿ = 81% · cumulative distress 19%"
 
-N064 · What about the beta? The one from the last five years still comes from healthy days. So one takes that of the neighbours, and puts today's debts on it. And without the tax advantage. Why without?
+N064 · What about the beta? The one from the last five years still comes from healthy days. So you take the beta of comparable peers, and put today's debts on it. And without the tax advantage. Why without?
 > 6 C: "BETA = UNLEVERED INDUSTRY BETA × ( 1 + DEBT ÷ EQUITY ) → why no tax term?" · H: 6 s
 
 N065 · A firm that earns nothing pays no tax. So there's nothing to save.
@@ -324,7 +324,7 @@ N095 · A call option.
 
 ## Four patients
 
-N096 · Think of a doctor's waiting room, and four patients in it. The child, the one with a fever, the bank clerk, and the very old one. What does each of them get?
+N096 · Think of a doctor's waiting room, and four patients in it. The child, the one with a fever, the bank clerk, and the one in critical danger. What does each of them get?
 > 10 C: "Start-up · loss-maker · bank · distressed → how to value?" · H: 16 s
 
 N097 · The child, back from the exit, or with the chance of surviving. The one with the fever, first the cause. The clerk only his equity, by the book. And the old one gets two worlds, each with its chance.

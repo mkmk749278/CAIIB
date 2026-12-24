@@ -96,7 +96,7 @@ N023 · So that one doesn't fight about it afterwards. Both know from the start 
 N024 · It works like this. Rohini declares, there's no court case that I haven't told you about. And if one does turn up, I pay for it. The first is a warranty. The second?
 > 5 C: "'Nothing is hidden' = WARRANTY · 'if it is, I pay' = ?" · H: 5 s
 
-N025 · Indemnity. And so that the money's there, a part of the price lies in a blocked account for a year or two.
+N025 · Indemnity. And so that the money's there, a part of the price sits in a blocked escrow account for a year or two.
 > 5 C: "INDEMNITY · part of the price in ESCROW · liability usually capped"
 
 N026 · She told him about the leaking roof beforehand, in writing. Can he claim money for it later?
@@ -120,13 +120,13 @@ N030 · Now the two are really pulling in different directions. Rohini wants to 
 N031 · In the share sale. The firm stays the same, it only gets another owner.
 > 6 C: "SHARE SALE: company unchanged, liabilities travel along"
 
-N032 · So why does he want the things? He pays sixty for them, and in the books they stand at forty. His higher cost he can write off, and that saves tax. And who pays for this?
+N032 · So why does he want the things? He pays sixty for them, and in the books they stand at forty. He can write off that higher cost through depreciation, and that saves tax. And who pays for this?
 > 6 C: "ASSET SALE: price 60, books 40 → gain 20 taxed at 25% = ?" · H: 7 s
 
 N033 · Kudla. Twenty of gain, a quarter of it. Five crore today.
 > 6 B: "TAX PAID BY KUDLA = ₹5 crore"
 
-N034 · And what does Nazeer save? He writes off fifteen per cent of the rest each year, and money costs ten. The five crore of tax, times fifteen by twenty-five. How much is it worth today?
+N034 · And what does Nazeer save? He writes off fifteen per cent of the rest each year, and money costs ten. The five crore of tax, times fifteen divided by twenty-five. That's his fifteen, plus the ten for the money. How much is it worth today?
 > 6 C: "Saving: 20 × 25% × 0.15 ÷ ( 0.15 + 0.10 ) = 5 × 0.6 = ?" · H: 11 s
 
 N035 · Three crore. So she pays five, and he saves only three.
@@ -153,7 +153,7 @@ N040 · Three cases put the same question. What's mostly best for the seller, wh
 N041 · A part in cash, a part in shares.
 > 7 C: "PART CASH + PART SHARES"
 
-N042 · And now a small trap. They've agreed on zero point seven of his shares for each of hers. That's fixed. Three months later his share falls from a hundred to eighty. Who's got the damage?
+N042 · And now a small trap. They've agreed on zero point seven of his shares for each of hers. That's fixed. Three months later his share falls from a hundred to eighty. Who takes the hit?
 > 7 C: "FIXED RATIO 0.7 · buyer's share 100 → 80 → who loses?" · H: 7 s
 
 N043 · She has. Seven tenths of eighty, that's fifty-six instead of seventy.
@@ -177,25 +177,25 @@ N047 · The Companies Act. Its tribunal, the N-C-L-T, sanctions the scheme. Then
 N048 · But if the question says, in the securities market? Then the answer changes. Which Act is it then?
 > 8 C: "'… in the SECURITIES MARKET' → which Act?" · H: 6 s
 
-N049 · The SEBI Act of nineteen ninety-two. The takeover regulations hang on it. Read these three words twice.
+N049 · The SEBI Act of nineteen ninety-two. The takeover regulations hang on it. In the exam, watch for the words, in the securities market.
 > 8 C: "SEBI ACT, 1992"
 
 N050 · A listed firm like Malnad would like to go to the tribunal with its scheme. Where must it knock before?
 > 8 C: "LISTED company: before the NCLT → letter from ?" · H: 6 s
 
-N051 · At the stock exchange. It gives a letter without objections, and only then does the tribunal door open.
+N051 · At the stock exchange. It gives a no-objection letter, and only then does the tribunal door open.
 > 8 C: "STOCK EXCHANGE: OBSERVATION / NO-OBJECTION LETTER first"
 
 N052 · Then the Competition Commission. May one marry first, and tell it afterwards?
 > 8 C: "CCI: before / after closing?" · H: 5 s
 
-N053 · Before. Whoever's too fast pays a penalty, gun-jumping.
+N053 · No, before. Whoever's too fast pays a penalty, gun-jumping.
 > 8 C: "BEFORE closing · GUN-JUMPING is penalised"
 
 N054 · Small targets are free of it. Assets up to four hundred fifty crore, or sales up to one thousand two hundred fifty. Now careful. The target has only three hundred crore of assets. But the deal is worth two thousand four hundred crore, and it does big business in India. Must one ask?
 > 8 C: "Small target exempt: assets ≤ ₹450 crore or turnover ≤ ₹1,250 crore · but DEAL VALUE ₹2,400 crore → notify?" · H: 9 s
 
-N055 · Yes. Over two thousand crore, the deal itself counts.
+N055 · Yes. Over two thousand crore, the deal value itself counts. That's called the deal value threshold.
 > 8 C: "✓ DEAL VALUE > ₹2,000 crore"
 
 N056 · The Commission had two hundred ten days in the old book. Today?

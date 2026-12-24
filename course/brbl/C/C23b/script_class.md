@@ -1,0 +1,250 @@
+# C23b · "Eight Steps for the Water" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: C16.15–C16.17 — the order of payment, dissolution, fast track and the new process, voluntary liquidation.
+- Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
+- Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice; its rescue failed with 65 of the 66 per cent needed; two banks have lent it ₹40 crore, their security is worth ₹14 crore; see `story_C.md` and `C_status.md`.
+- Figures: 17 − 1 = 16; workmen 2 + security 14 = 16; rest 0. Case: Yelburga Oil Seeds Limited (Kaveramma, Samson): sale 14 − 2 = 12; workmen 3 + secured 21 = 24; 12 ÷ 24 = 0.50 → 1.50 and 10.50.
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## The stairs by the river
+
+N001 · Down by the river Krishna, broad stone stairs lead to the water. When it rains, the water runs over them from the top. First the uppermost step gets wet, then the second, then the third. If it's only a short rain, the lowest ones stay dry. Fathima's stopped at the top with Shivappa. That's the whole law, she says.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
+
+N002 · The paper calls it a waterfall. It's come fifteen times. The money runs from step to step, and only if one's full does it run on. There are eight steps. We'll go down them slowly, and then we'll see where Shivappa's standing.
+> 1 C: "WATERFALL, s. 53: 8 steps · a step must be FULL before the next one gets anything"
+
+
+## The first two steps
+
+N003 · On the uppermost step stand those without whom nothing would've worked. The woman with the folder, the auction, the fresh money. What's this step called?
+> 2 C: "STEP 1 = ?" · H: 5 s
+
+N004 · The costs of the process and of the liquidation.
+> 2 C: "1 PROCESS and LIQUIDATION COSTS"
+
+N005 · On the second one, two stand side by side. The one kind worked with their hands. They get their wages for a certain time before. How many months?
+> 2 C: "STEP 2: WORKMEN'S dues for ? months, and beside them ?" · H: 5 s
+
+N006 · Twenty-four. And beside them stand the banks that gave up their security. They share this step. What if the water isn't enough for both? Does the bank get everything first?
+> 2 C: "24 MONTHS + SECURED CREDITORS who gave up the security · not enough → ?" · H: 6 s
+
+N007 · No. Both get the same share of what they're owed.
+> 2 C: "EQUAL PROPORTION within a step"
+
+N008 · But since May twenty twenty-six, there's a limit for the banks. The security was worth fourteen crore, the loan was forty. With how much does the bank stand on this good step?
+> 2 C: "Loan ₹40 crore, security worth ₹14 crore → on STEP 2 with ₹ ? crore" · H: 7 s
+
+N009 · With fourteen. Only as much as the security was worth. The other twenty-six go further down.
+> 2 B: "up to the VALUE OF THE SECURITY: 14 · rest 40 − 14 = 26 → unsecured"
+
+
+## The third to the fifth step
+
+N010 · On the third step stand the people from the office. They aren't workmen, they're the other employees. It's fewer months for them. How many?
+> 3 C: "STEP 3 = other EMPLOYEES: ? months" · H: 5 s
+
+N011 · Twelve. On the fourth, those who lent money without any security. The twenty-six crore stand here too.
+> 3 C: "12 MONTHS · 4 UNSECURED FINANCIAL CREDITORS"
+
+N012 · And only now, on the fifth step, somebody comes who usually likes to be right at the front. Who?
+> 3 C: "STEP 5 = ? for 2 years" · H: 5 s
+
+N013 · The State, with its taxes. For the last two years. So does the tax stand before or after somebody who lent money without any security?
+> 3 C: "GOVERNMENT DUES, 2 years · before or after UNSECURED FINANCIAL CREDITORS?" · H: 6 s
+
+N014 · After them. That's the favourite trap. And one that you know stands on the fifth step too. The bank that sold its warehouse by itself, and got too little.
+> 3 C: "AFTER · step 5 also: SHORTFALL of a bank that sold by itself"
+
+N015 · In an older judgment, the State had said, by our law we have a charge, so we belong on the second step. Is that still right?
+> 3 C: "State's CHARGE by law → step 2?" · H: 5 s
+
+N016 · No. Since May twenty twenty-six, that's settled. It stays on the fifth.
+> 3 C: "✗ Rainbow Papers ( 2022 ) overcome · step 5"
+
+
+## The last three
+
+N017 · The sixth step's broad and usually dry. All the rest stand here. Older taxes. And those who delivered something. Shivappa looks down. There?
+> 4 C: "STEP 6 = all REMAINING debts · suppliers"
+
+N018 · Yes, there. Below him, there are only two more steps. The owners. First those with preference shares. And right at the bottom, whose feet are nearly in the river?
+> 4 C: "STEP 7 = PREFERENCE SHAREHOLDERS · STEP 8 = ?" · H: 5 s
+
+N019 · The ordinary shareholders. The equity.
+> 4 C: "EQUITY SHAREHOLDERS"
+
+N020 · Now say all eight from the top. I'll give you the first letters. Costs. Workmen and secured. Then?
+> 4 C: "1 COSTS · 2 WORKMEN + SECURED · 3 ? · 4 ? · 5 ? · 6 ? · 7 ? · 8 ?" · H: 18 s
+
+N021 · Employees. Unsecured lenders. Government. The rest. Preference. Equity.
+> 4 C: "3 EMPLOYEES · 4 UNSECURED LENDERS · 5 GOVERNMENT · 6 REST · 7 PREFERENCE · 8 EQUITY"
+
+
+## The rain at Golden Grain
+
+N022 · Everything together, Golden Grain was sold for seventeen crore. The costs were one crore. How much runs on to the second step?
+> 5 C: "17 − 1 = ? crore" · H: 6 s
+
+N023 · Sixteen.
+> 5 B: "₹16 crore"
+
+N024 · There stand the workmen with two crore, and the banks with fourteen, the value of their security. How much is left after this step?
+> 5 C: "16 − ( 2 + 14 ) = ? crore" · H: 8 s
+
+N025 · Nothing. Two and fourteen are sixteen. The third step's dry already.
+> 5 B: "16 − 16 = 0"
+
+N026 · How much does Shivappa get, on the sixth step?
+> 5 C: "Shivappa: ₹ ?" · H: 5 s
+
+N027 · Nothing at all. He's quiet for a while. Then he says, at least now I know why. Nobody'd ever told me that before.
+> 5 C: "₹0"
+
+N028 · If you deliver to a firm on credit, you're standing on the sixth step. That's why you ask for payment in advance, or for a guarantee from a bank. It isn't unfriendly.
+> 5 C: "Supplier's protection: ADVANCE · BANK GUARANTEE · LETTER OF CREDIT"
+
+
+## The firm is gone
+
+N029 · If everything's been sold and shared out, the firm's still there on paper. The tribunal has to end it. What's this last order called?
+> 6 C: "All assets sold → order of ?" · H: 5 s
+
+N030 · Dissolution. The order goes to the Registrar of Companies. Within how many days?
+> 6 C: "DISSOLUTION · copy to the REGISTRAR within ? days" · H: 5 s
+
+N031 · Seven.
+> 6 C: "7 DAYS"
+
+N032 · Now a word about a road that's been closed. In old books there's a fast track. Ninety days for small companies, forty-five more at most. If the question is, does it still exist?
+> 6 C: "FAST TRACK process, 90 + 45 days → today ?" · H: 5 s
+
+N033 · No. It's been gone since the twenty-sixth of May twenty twenty-six. Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. Is it in force already?
+> 6 C: "✗ omitted 26 MAY 2026 · new CREDITOR-INITIATED process: 150 + 45 days → in force at 31 December 2026?" · H: 6 s
+
+N034 · Not yet.
+> 6 C: "✗ enacted, not notified"
+
+
+## Closing the shop with paid bills
+
+N035 · Somebody can also close his firm without being broke. He's old, his children live in Pune, and all the bills are paid. That's called voluntary liquidation. What mustn't have happened there?
+> 7 C: "VOLUNTARY LIQUIDATION only if there was no ?" · H: 5 s
+
+N036 · A default. The directors declare that the firm can pay everybody. How many of them must sign that?
+> 7 C: "no DEFAULT · DECLARATION OF SOLVENCY by ? of the directors" · H: 5 s
+
+N037 · The majority. Within four weeks, the shareholders decide it with a special resolution. And if there are still debts, the creditors must agree too, by value. This was asked. What share of them must agree?
+> 7 C: "MAJORITY · special resolution within 4 WEEKS · CREDITORS: ? by value" · H: 6 s
+
+N038 · Two thirds. And within seven days.
+> 7 C: "2/3 by value, within 7 DAYS"
+
+N039 · Then the Registrar and the Board are told, again within seven days. Since May, the whole thing must be done in how long at most?
+> 7 C: "REGISTRAR and IBBI told in 7 DAYS · finished within ?" · H: 5 s
+
+N040 · One year. And they can change their mind now, with the same majorities. At the end there's the dissolution here too. But for taking the order to the Registrar, there's more time than before. Not seven days, but?
+> 7 C: "1 YEAR · dissolution order to the REGISTRAR: ? days" · H: 5 s
+
+N041 · Fourteen.
+> 7 C: "14 DAYS"
+
+
+## Case: Yelburga Oil Seeds
+
+N042 · Five marks from Yelburga. Yelburga Oil Seeds Limited's been sold for fourteen crore. The costs were two crore. The workmen are owed three crore for the last two years. Kaveramma's bank gave up its security, and is owed twenty-one crore. The security was worth at least that much. The State wants four crore tax for the last two years. Samson lent the firm one crore without any security.
+> 8 C: "Case · Yelburga Oil Seeds Limited · sale ₹14 crore · costs ₹2 crore · workmen ₹3 crore · Kaveramma's bank ₹21 crore, security given up, worth ≥ 21 · State ₹4 crore · Samson ₹1 crore unsecured"
+
+N043 · Question one. How much is left after the costs?
+> 8 C: "1. 14 − 2 = ? crore" · H: 6 s
+
+N044 · Twelve crore.
+> 8 B: "₹12 crore"
+
+N045 · Question two. How much is owed on the second step altogether?
+> 8 C: "2. 3 + 21 = ? crore" · H: 6 s
+
+N046 · Twenty-four crore.
+> 8 B: "₹24 crore"
+
+N047 · Question three. So how much of every rupee is paid there, and how much do the workmen get?
+> 8 C: "3. 12 ÷ 24 = ? · 3 × ? = ? crore" · H: 14 s
+
+N048 · Half. The workmen get one crore fifty lakh.
+> 8 B: "0.50 · 3 × 0.50 = ₹1.50 crore"
+
+N049 · Question four. And Kaveramma's bank?
+> 8 C: "4. 21 × 0.50 = ? crore" · H: 8 s
+
+N050 · Ten crore fifty lakh.
+> 8 B: "₹10.50 crore · 1.50 + 10.50 = 12 ✓"
+
+N051 · Question five. Samson, or the State, who'd have been next, if there'd been something left?
+> 8 C: "5. Unsecured LENDER / STATE → first?" · H: 5 s
+
+N052 · Samson. The fourth step comes before the fifth.
+> 8 C: "UNSECURED LENDER ( 4 ) before GOVERNMENT ( 5 )"
+
+
+## Six stones
+
+N053 · Pick up six stones and put each one on its step.
+> 9 S: six pebbles on stone steps
+
+N054 · One. The auctioneer's bill. Which step?
+> 9 C: "Q1. AUCTION costs = step ?" · H: 4 s
+
+N055 · The first.
+> 9 C: "1"
+
+N056 · Two. A bookkeeper's salary of the last six months. Which step?
+> 9 C: "Q2. Bookkeeper = step ?" · H: 5 s
+
+N057 · The third.
+> 9 C: "3"
+
+N058 · Three. Sales tax from last year. Which step?
+> 9 C: "Q3. TAX, last year = step ?" · H: 4 s
+
+N059 · The fifth.
+> 9 C: "5"
+
+N060 · Four. Workmen, for how many months?
+> 9 C: "Q4. WORKMEN: ? months" · H: 4 s
+
+N061 · Twenty-four.
+> 9 C: "24"
+
+N062 · Five. The creditors' share for a voluntary liquidation?
+> 9 C: "Q5. ? by value" · H: 4 s
+
+N063 · Two thirds.
+> 9 C: "2/3"
+
+N064 · Six. Preference or ordinary shares, which come first?
+> 9 C: "Q6. PREFERENCE / EQUITY → first?" · H: 4 s
+
+N065 · Preference.
+> 9 C: "PREFERENCE"
+
+
+## Down the stairs
+
+N066 · Walk down the stairs. What stands on each of the eight steps?
+> 10 C: "STEPS 1 to 8 = ?" · H: 22 s
+
+N067 · Costs. Workmen for twenty-four months, with the banks that gave up their security. Employees for twelve months. Lenders without security. The State for two years, with the banks that fell short. All the rest. Preference shares. Ordinary shares.
+> 10 M: "s. 53 WATERFALL: 1 COSTS · 2 WORKMEN 24 months + SECURED who gave up security ( to its value, 26 May 2026 ) · 3 EMPLOYEES 12 months · 4 UNSECURED LENDERS · 5 GOVERNMENT 2 years + shortfall of banks that sold by themselves · 6 REST, suppliers · 7 PREFERENCE · 8 EQUITY | equal proportion within a step | DISSOLUTION → REGISTRAR 7 days | FAST TRACK 90 + 45 omitted · CREDITOR-INITIATED 150 + 45 not yet in force | VOLUNTARY: no default · majority of directors · 4 weeks · 2/3 creditors 7 days · 1 year · 14 days"
+
+N068 · Draw eight steps on a slip of paper, and put it into your book. Tomorrow you fill them in without looking.
+> 10 C: "Your task: 8 empty steps, tomorrow from memory"
+
+N069 · Shivappa sits down on the sixth step. It's dry and warm from the sun. I've got four hundred bags, he says, and next week I'm paying your bank its next instalment.
+> 10 S: a man sitting on stone steps by a river
+
+N070 · Imran's phone rings. It's Rukmini. She's been standing at another bank's counter since nine, and nobody believes that she paid something in.
+> 10 C: "Next time: what counts as proof"
