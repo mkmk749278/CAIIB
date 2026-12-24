@@ -40,7 +40,7 @@ N007 · Under RBI's Know Your Customer rules, anyone doing a financial transacti
 
 > 1 C: "RBI KYC Directions 2025: any financial transaction, incl. on another's behalf & walk-in customer"
 
-N008 · This tie lives at the branch counter, from the moment an account opens or a transaction starts. A regional or zonal office supervises branches and clears big loans; it does not take daily cash or cheques from the public.
+N008 · This relationship lives at the branch counter, from the moment an account opens or a transaction starts. A regional or zonal office supervises branches and clears big loans; it does not take daily cash or cheques from the public.
 
 > 1 C: "Branch = public counter · Regional / Zonal office = supervision, NOT daily retail counter"
 
@@ -48,7 +48,7 @@ N009 · The tie can end too. Either side may close it with reasonable notice, or
 
 > 1 C: "Ends by: mutual closure · contract completion · death · unsound mind · insolvency"
 
-N010 · A court order freezing the balance, called a garnishee order, also stops operations on the account. So if an option claims the tie can be ended only by the bank or only by the customer, leave it.
+N010 · A court order freezing the balance, called a garnishee order, also stops operations on the account. So if an option claims the relationship can be ended only by the bank or only by the customer, rule it out.
 
 > 1 C: "Garnishee order freezes/suspends · NEVER 'only by bank' or 'only by customer'"
 
@@ -74,7 +74,7 @@ N015 · A bank never chases Raghavendra down the market to return his cash. The 
 
 > 1 C: "Customer demands during business hours · bank honours cheques & keeps secrecy"
 
-N016 · The bank may lend that money freely. Because the customer decides when to withdraw, the legal time limit to claim a demand deposit runs from the day of demand, not the day of deposit.
+N016 · The bank may lend that money freely. Because the customer decides when to withdraw, the legal time limit to go to court for a demand deposit runs from the day of demand, not the day of deposit.
 
 > 1 C: "Bank uses funds freely · limitation runs from date of DEMAND, not deposit"
 
@@ -108,7 +108,7 @@ N023 · What is a trustee, asks Keerthana? Someone holding another's money or pr
 
 > 1 C: "Trustee = holds strictly for a purpose/person · Beneficiary = person benefited"
 
-N024 · The law lets banks run trusts and handle estates as executor or trustee. In daily branch work, the trustee hat lands on our head in three common moments.
+N024 · The law lets banks run trusts and manage a deceased person's estate as executor or trustee. In daily branch work, the trustee hat lands on our head in three common moments.
 
 > 1 C: "BR Act s. 6(1)(h)-(i): banks may execute trusts & administer estates"
 
@@ -116,11 +116,11 @@ N025 · One: cash or securities handed over for a specific job not yet done, lik
 
 > 1 C: "Bank = Trustee: 1. specific-purpose funds · 2. articles left by mistake"
 
-N026 · Three: when a customer relies completely on the bank's advice in a fiduciary tie of full trust. And if a grandparent puts property in trust for a child, the minor is the beneficiary and the grandparent is the author.
+N026 · Three: when a customer relies completely on the bank's advice in a fiduciary tie of full trust. And in a family trust, if a grandparent puts property in trust for a child, the minor is the beneficiary and the grandparent who creates it is called the author.
 
 > 1 C: "3. fiduciary trust · Minor trust: minor = Beneficiary, transferor = Author"
 
-N027 · Why does trustee matter? Trust money cannot be mixed with bank cash, and no general lien or set-off applies for an old loan. If the bank fails, the beneficiary gets preferential payment ahead of unsecured creditors.
+N027 · Why does trustee matter? Trust money cannot be mixed with bank cash, and the bank cannot hold it back under a general lien or adjust it by set-off against an old loan. If the bank fails, the beneficiary gets preferential payment ahead of unsecured creditors.
 
 > 1 C: "Trust funds: NO general lien / set-off · PREFERENTIAL claim if bank fails"
 
@@ -146,7 +146,7 @@ N032 · Section one hundred and forty-eight of the Contract Act calls this bailm
 
 > 1 C: "Contract Act s. 148: Bailment · Bailor (gives) · Bailee (holds)"
 
-N033 · So for safe custody of valuables or property papers, Raghavendra is bailor and Kadamba Bank is bailee. Because the box is held for one purpose, general lien does not apply.
+N033 · So for safe custody of valuables or property papers, Raghavendra is bailor and Kadamba Bank is bailee. Because the box is held for one specific purpose, general lien does not apply, so the bank cannot hold it back for an unpaid loan.
 
 > 1 C: "SAFE CUSTODY: Customer = Bailor · Bank = Bailee · NO general lien"
 
@@ -158,7 +158,7 @@ N035 · And if the bank took that reasonable care and a sudden flood or earthqua
 
 > 1 C: "Safe custody + natural calamity: NOT liable if reasonable care taken"
 
-N036 · Wait, says Keerthana, what if a book calls a forgotten item bailment? In past exams, trustee and beneficiary is the standard answer for goods left behind by mistake, though some books compare a finder to a bailee.
+N036 · Wait, says Keerthana, and the bag that somebody forgets on our bench? Is that not bailment too? In past exams the answer for a forgotten thing is trustee and beneficiary. Some books call the finder a bailee, but go with trustee.
 
 > 1 C: "Article left by mistake → Trustee–Beneficiary (standard exam answer)"
 
@@ -166,7 +166,7 @@ N037 · Now what if goods are handed over not for safe keeping, but as security 
 
 > 1 C: "PLEDGE (Contract Act s. 172): Customer = Pawnor · Bank = Pawnee"
 
-N038 · Keep two other security pairs beside pledge. Under hypothecation, where the borrower keeps stock or a vehicle, the bank is hypothecatee and the customer hypothecator. For a mortgage of land or a house, the bank is mortgagee and the customer mortgagor.
+N038 · Two more pairs, and a small help: the customer's name ends in o-r, the bank's in double e. If the borrower keeps the stock or the car, it is hypothecation: hypothecator and hypothecatee. If it is land or a house, it is a mortgage: mortgagor and mortgagee.
 
 > 1 C: "Hypothecation: Bank = Hypothecatee · Mortgage: Bank = Mortgagee"
 
@@ -192,7 +192,7 @@ N043 · Banks may act as agents for people and governments. Running standing ins
 
 > 1 C: "BR Act s. 6 · Bank = Agent, Customer = Principal: standing instructions · cheques · insurance · attorney"
 
-N044 · When a goods railway receipt is endorsed to a bank to collect goods for a buyer, the bank is agent of the consignee, not owner of the goods or custodian for the railway.
+N044 · Goods come by train, and the buyer must show a paper to collect them, the railway receipt. He signs it over to us and says, please collect my goods. Now the bank is the agent of the consignee, that is, of the buyer. We do not own the goods, and we do not keep them for the railway.
 
 > 1 C: "Goods Railway Receipt endorsed to bank → Agent of the consignee"
 
@@ -234,7 +234,7 @@ N053 · Even though we do not know what Savithramma keeps inside, the bank still
 
 > 1 C: "Duty of care · Allotment: duly stamped locker agreement + signed duplicate copy to hirer (RBI)"
 
-N054 · So what if contents are lost because the vault fails? For fire or building collapse, for theft or burglary, for robbery or dacoity, or for employee fraud, RBI fixes bank liability at one hundred times the prevailing annual rent.
+N054 · So what if our own vault fails her? RBI names the cases: a fire or a fallen building, a theft or a robbery, a fraud by our own staff. For each of them the bank is liable up to one hundred times the yearly rent.
 
 > 1 C: "Fire / collapse / theft / burglary / robbery / dacoity / employee fraud → 100× prevailing annual rent"
 
@@ -242,13 +242,13 @@ N055 · And what if nature strikes? The bank is not liable for locker loss cause
 
 > 1 C: "NOT liable: natural calamities (earthquake, flood, lightning, thunderstorm) or sole customer negligence"
 
-N056 · Savithramma pays one thousand five hundred rupees a year for her locker. A sudden flood enters the town and damages the vault even though Kadamba Bank followed every safeguard. How much must the bank pay her?
+N056 · Savithramma pays one thousand five hundred rupees a year for her locker. Think of two bad days. On one, a flood enters the vault, though the bank had done everything right. On the other, a fire breaks out in the branch. What does the bank pay her each time?
 
-> 1 C: "Locker rent ₹1,500 · flood damages vault despite due care · bank liability?" · H: 5 s
+> 1 C: "Rent ₹1,500 a year · a flood, bank was careful · a fire in the branch · the bank pays?" · H: 12 s
 
-N057 · Nothing. A bank is not liable for locker damage from natural calamities like floods when it has exercised due diligence.
+N057 · For the flood, nothing, because nature did it and the bank was careful. For the fire, up to one hundred times the rent. That is one lakh fifty thousand rupees.
 
-> 1 C: "Zero: natural calamity (flood) is excluded"
+> 1 C: "Flood: nil · Fire: 100 × ₹1,500 = ₹1,50,000"
 
 ## Indemnity: saving the bank from loss
 
@@ -264,13 +264,13 @@ N060 · Do not mix indemnity up with a guarantee. An indemnity has only two part
 
 > 1 C: "Indemnity = 2 parties · Guarantee = 3 parties"
 
-N061 · Because waiting for non-payment advice on a small draft slows the customer down, RBI lets a bank issue a duplicate demand draft up to and including five thousand rupees on adequate indemnity right away.
+N061 · Must he wait till the other branch confirms that the lost draft was not paid? That confirmation is called non-payment advice, and it takes time. So for a small draft, up to five thousand rupees, RBI lets the bank give a duplicate at once, against his indemnity.
 
 > 1 C: "Duplicate DD ≤ ₹5,000: on indemnity without non-payment advice · Deceased claim w/o nominee: Annex VII Bond"
 
 ## Mysuru, Cauvery Bank
 
-N062 · Now let us step into another branch and put these seven hats to work. Vani, a college lecturer in Mysuru, visits Cauvery Bank for five errands.
+N062 · Now let us step into another branch and put all these hats to work. Vani, a college lecturer in Mysuru, visits Cauvery Bank for five errands.
 
 > 1 C: "Case: Cauvery Bank, Mysuru · Vani (college lecturer) · 5 questions"
 
@@ -290,13 +290,13 @@ N066 · Not liable for a natural calamity after taking reasonable care. As baile
 
 > 1 C: "NOT liable · Care of a person of ordinary prudence (similar bulk, quality, value)"
 
-N067 · Third. Vani rents a locker at Cauvery Bank for two thousand rupees a year. A burglar breaks into the vault and steals her jewellery. What is Cauvery Bank's maximum liability?
+N067 · Third. Vani rents a locker at Cauvery Bank for two thousand rupees a year. An employee of the bank steals her jewellery, and she says it was worth five lakh. How much is the bank bound to pay at most?
 
-> 1 C: "3. Locker rent ₹2,000/yr · burglary · max bank liability?" · H: 12 s
+> 1 C: "3. Locker rent ₹2,000 a year · staff fraud · she claims ₹5 lakh · bank's maximum?" · H: 12 s
 
-N068 · Two lakh rupees. For burglary, bank liability is one hundred times the prevailing annual rent, so one hundred times two thousand rupees equals two lakh rupees.
+N068 · Two lakh rupees. It is one hundred times the yearly rent, whatever she says was inside. One hundred times two thousand is two lakh.
 
-> 1 C: "100 × ₹2,000 = ₹2,00,000"
+> 1 C: "100 × ₹2,000 = ₹2 lakh, whatever the claim"
 
 N069 · Fourth. Vani's father passes away leaving her as nominee on his fixed deposit, and Cauvery Bank pays the balance to her. Does Vani become the sole owner against her sister?
 
@@ -328,7 +328,7 @@ N075 · Two. Which Act and which section define agent and principal?
 
 > 1 C: "2. Act and section for Agent–Principal?" · H: 5 s
 
-N076 · The Indian Contract Act of eighteen seventy-two, Section one hundred and eighty-two. Leave the Negotiable Instruments Act.
+N076 · The Indian Contract Act of eighteen seventy-two, Section one hundred and eighty-two. If the Negotiable Instruments Act stands there too, do not pick it.
 
 > 1 C: "Indian Contract Act, 1872 · Section 182"
 
@@ -358,25 +358,25 @@ N082 · The nature of the service.
 
 ## From memory
 
-N083 · Pen down now, and four things from memory. When a customer deposits cash in an account, who is the debtor?
+N083 · Now four things from memory. When a customer deposits cash in an account, who is the debtor?
 
 > 1 C: "1. Deposit: who is Debtor?" · H: 4 s
 
-N084 · The bank. Next, which section of the Contract Act defines agent and principal?
+N084 · The bank. Next, a box is left with us for safe custody. What do we call the bank?
 
-> 1 C: "Bank · 2. Contract Act section for Agent–Principal?" · H: 4 s
+> 1 C: "2. Safe custody: the bank is the …?" · H: 5 s
 
-N085 · Section one hundred and eighty-two. Third, in a safe deposit locker, who is the lessor and who is the lessee?
+N085 · The bailee. Third, in a safe deposit locker, who is the lessor and who is the lessee?
 
 > 1 C: "s. 182 · 3. Locker: Lessor and Lessee?" · H: 5 s
 
-N086 · The bank is the lessor and the customer is the lessee. And last: what is the bank's liability cap if locker contents are lost to burglary or employee fraud?
+N086 · The bank is the lessor and the customer is the lessee. And last: goods are handed over as security for a loan. What is the customer called?
 
-> 1 C: "Bank = Lessor, Customer = Lessee · 4. Locker burglary liability?" · H: 5 s
+> 1 C: "4. Goods as loan security: the customer is the …?" · H: 5 s
 
-N087 · One hundred times the prevailing annual rent.
+N087 · The pawnor.
 
-> 1 C: "100× prevailing annual rent"
+> 1 C: "Pawnor"
 
 N088 · That is every hat a branch wears in a day. Debtor on deposits and creditor on loans. Trustee for specific jobs and nominees. Bailee for safe custody and pawnee for pledge. Agent for instructions. Lessor for lockers. And indemnified on a duplicate draft.
 

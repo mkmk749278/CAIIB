@@ -21,6 +21,13 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
 ("Power", "Rail"), read them with their unit's name.
 
+## Where the scripts stand (24 Dec 2026, 10:00 PM IST)
+- PPB A01 LOCKED. A02, A03, A04: heard once (clarity 7, flow 8 to 9, exam 9), all faults fixed, second listen r2 queued. A01b, A03b: first listen open.
+- Second pass ("bring to life") with Gemini: A04b, A05, A06, A07; A06b queued. First drafts open: A05b, A08, A08b, A09, A09b, A10. Then A11 to A24b, B, C, D.
+- IE & IFS captions: batches 1 to 8, 11, 14 in and checked (3,247 rows, no wrong marks); 9, 10, 12, 13, 15, 16, 17 open.
+- RBWM: bank closed; pattern and proof 9 to 11 open; then the class plans.
+- Tools: `tasks/take_fixes.py` (listener's OLD / NEW fixes by number), `tasks/edit_lines.py` (own line edits).
+
 ## Wanted in shared files
 - `tools/gemini/handoff.py pull`: saves only the newest `from_gemini*` part of a split answer and falls back to `research/bfm/inbox`.
 
