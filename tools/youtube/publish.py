@@ -139,7 +139,7 @@ def thumb(ID, m, out_jpg):
     page = open(os.path.join(ROOT, 'video/thumbs/lesson.html')).read()
     for k, v in {'KICK': e(t['kick']), 'BIG': big, 'HAND': e(t.get('hand', '')), 'ART': e(t['art']),
                  'ARTSUB': e(t.get('artsub', '')), 'BIGSIZE': str(118 if longest <= 9 else 96 if longest <= 12 else 80),
-                 'ARTSIZE': str(150 if len(t['art']) <= 4 else 110 if len(t['art']) <= 7 else 80),
+                 'ARTSIZE': str(150 if len(t['art']) < 4 or ('%' in t['art'] or 'I' in t['art']) and len(t['art']) == 4 else 124 if len(t['art']) == 4 else 110 if len(t['art']) <= 7 else 80),
                  'PILLS': ''.join(f'<div class="pill{" s" if i == 0 else ""}">{e(p)}</div>'
                                   for i, p in enumerate(t.get('pills', [])))}.items():
         page = page.replace('{{' + k + '}}', v)

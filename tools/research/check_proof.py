@@ -2,7 +2,7 @@
 import csv, glob, io, re, sys, collections, random
 S = sys.argv[1]; R = f'research/{S}/'; B = {r['qid']: r for r in csv.DictReader(open(R + 'recalls/bank.csv', encoding='utf-8'))}
 F = {r['fid']: r for r in csv.DictReader(open(R + 'facts_all.csv', encoding='utf-8'))}; A = {}; dup = []; new = []; odd = []
-for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_PROOF_*')) + sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_GAPS_*'), key=lambda f: re.search(r'_r(\d+)', f)[1]):
+for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_PROOF_*')) + sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_GAPS_*'), key=lambda f: (bool(re.search(r'_GAPS_[A-D]\d', f)), re.search(r'_r(\d+)', f)[1])):
     H = None
     for l in open(f, encoding='utf-8').read().replace('\r', '').split('\n'):
         l = l.strip()
