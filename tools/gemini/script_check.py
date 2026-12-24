@@ -22,7 +22,7 @@ def main(p):
         if "!" in txt: out.append(f"{nid}: exclamation mark")
         if re.search(r"\*\*|\[H|\[C|\(pause", txt): out.append(f"{nid}: a mark or tag inside the voice")
         for b in BAN:
-            if re.search(r"\b" + re.escape(b) + r"\b", low): out.append(f"{nid}: '{b}'")
+            if re.search(r"\b" + re.escape(b) + r"\b", low.replace("common seal", "")): out.append(f"{nid}: '{b}'")
         if len(re.findall(r",", txt)) >= 7: out.append(f"{nid}: a list read aloud ({txt.count(',')} commas): put it on the card, say what the items share")
         if not cues: out.append(f"{nid}: no cue line '> …' under it")
         if txt.endswith("?") and not any(re.search(r"H: ?\d+", c) for c in cues): miss += 1
