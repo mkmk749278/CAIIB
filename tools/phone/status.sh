@@ -11,4 +11,7 @@ if [[ $a == *_* ]]; then
   "$D" rclone copyto "$t/$f" "gd:Studio-Queue/pending/$f" && echo "asked: $f"; rm -r "${t:?}"; exit
 fi
 echo "Now: $(TZ=IST-5:30 date '+%d %b %Y %I:%M:%S %p') IST"
-"$D" rclone cat gd:Studio-Queue/worker/status.txt 2>/dev/null || echo "No status file yet: the phone still has the old worker."
+t=$("$D" rclone cat gd:Studio-Queue/worker/status.txt 2>/dev/null) || { echo "No status file yet: the phone still has the old worker."; exit 1; }
+at=$(sed -nE '1s/^Phone status, (.*) IST\..*/\1/p' <<<"$t"); age=$(( ($(date +%s) - $(TZ=IST-5:30 date -d "$at" +%s)) / 60 ))
+[[ $age -le 10 ]] || echo "PHONE OFFLINE OR WORKER STOPPED: nothing heard for $age minutes. Ask the owner to open Termux and type: studio start"
+echo "$t"
