@@ -1,5 +1,7 @@
 # CAIIB ABFM — Class A02
 
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1, r2 7 / 7 / exam 8, r3 **8 / 9 / exam 9 / keep watching 9**, its last points fixed · every past question and fact of its plan steps placed
+
 # Title: Two bosses: the stopwatch and the family
 
 # Module A · Unit 1 · Part 1 of 2 (Classical & Neoclassical Schools)
@@ -38,7 +40,7 @@ N007 · Harsha grins and guesses that all this timing was only to catch lazy cle
 
 > 1 C: "Why time every movement?" · H: 5 s
 
-N008 · More output from the same effort, by finding the best way to do each task. This is Scientific Management, first set out by Frederick Winslow Taylor in nineteen eleven, and often called Taylorism.
+N008 · More output from the same effort, by finding the best way to do each task. This is Scientific Management, first set out by Frederick Winslow Taylor in nineteen eleven, in his book Principles of Scientific Management. Many people simply call it Taylorism.
 
 > 1 C: "Scientific Management · Taylor (1911) · Taylorism"
 
@@ -110,7 +112,7 @@ N025 · Note the level difference. Taylor focused on frontline shop-floor manage
 
 > 1 C: "Taylor: frontline · Fayol: top managers"
 
-N026 · Harsha writes in his notebook: nineteen eleven, the book for top managers. Look at that line again. What has he mixed up?
+N026 · Harsha writes in his notebook: nineteen eleven, the book for top managers. Listen to that line again. What has he mixed up?
 
 > 1 C: "1911 · the book for top managers: what is mixed up?" · H: 7 s
 
@@ -122,7 +124,7 @@ N028 · One busy Friday in Dharwad, Ketan got opposite orders from two senior of
 
 > 1 C: "2 bosses, opposite orders at same desk"
 
-N029 · Mr. Kulkarni stopped both seniors and opened the blue book. Fayol's list starts with division of work, so that each person becomes good at one job. Next come authority to give orders, and discipline in following them. The fourth and the fifth rule settled Ketan's trouble.
+N029 · Mr. Kulkarni stopped both seniors and opened the blue book. Fayol's list starts with division of work, so that each person becomes good at one job. Next come authority to give orders, and discipline in following them. The fourth rule settled Ketan's trouble, and the fifth sits right beside it.
 
 > 1 C: "Fayol 1–5: division of work · authority · discipline · unity of command · unity of direction"
 
@@ -170,7 +172,7 @@ N040 · Before we leave this school, Ranjani wants Harsha to see where its neat 
 
 > 1 C: "Hubballi · sort 40 branches"
 
-N041 · Harsha tries. By the kind of work, home loans here and crop loans there: that is purpose. By the skill or the machine: process. By the customer: persons. By the district: place.
+N041 · Harsha tries. By the kind of work, home loans here and crop loans there: that is purpose. By the skill or the machine, like one centre that does all the clearing: that is process. By the customer, like farmers in one and pensioners in another: that is persons. And by the district: that is place.
 
 > 1 C: "Gulick's 4Ps: Purpose | Process | Persons | Place"
 
@@ -198,7 +200,7 @@ N047 · Two clerks there fought over the heavy pension counter on the first of t
 
 > 1 C: "Pension counter quarrel"
 
-N048 · Instead, Mrs. Kamat asked why each one disliked that desk. One had to drop a child at school. The other could not read the small print any more. So one now opens the counter late, the other gives out the tokens, and both are happy.
+N048 · Instead, Mrs. Kamat asked why each one disliked that desk. One had to drop a child at school. The other could not read the small print any more. So one now gives out the tokens from early morning, the other takes the counter after the school run, and both are happy.
 
 > 1 C: "Creative win-win roster"
 
@@ -206,11 +208,11 @@ N049 · That quiet wisdom echoes Mary Parker Follett, who applied human relation
 
 > 1 C: "Mary Parker Follett · 3 conflict options"
 
-N050 · Dominance lets one side dictate terms, which rarely lasts. Compromise forces both to give up something, while integration creates a win-win where both sides win.
+N050 · Dominance lets one side dictate terms, which rarely lasts. Compromise forces both to give up something, while integration finds a new way, where both sides get what they need.
 
 > 1 C: "Dominance | Compromise | Integration (win-win)"
 
-N051 · Harsha asks whether any factory ever proved that attention and tea could rival wages. Ranjani tells the story of a giant Western Electric plant with twenty-five thousand workers near Chicago.
+N051 · Harsha asks whether any factory ever proved that attention and tea could rival wages. Ranjani tells the story of a giant Western Electric plant at Hawthorne, near Chicago, with twenty-five thousand workers.
 
 > 1 C: "Hawthorne plant · 25,000 workers"
 
@@ -252,7 +254,7 @@ N059 · Before that, let us see whether you can tell the clock from the family. 
 
 N060 · Case question one. Padmaja times Shashank's note counting to drop three extra gestures and cuts cash tally mistakes. Which classical thinker does that match, and why not Fayol?
 
-> 1 C: "Case Q1: Taylor vs Fayol" · H: 7 s
+> 1 C: "Case Q1: Taylor vs Fayol" · H: 9 s
 
 N061 · That matches Frederick Winslow Taylor and scientific management, because it studies frontline hand motions and tasks. Fayol focused on top-level administration instead.
 
@@ -260,7 +262,7 @@ N061 · That matches Frederick Winslow Taylor and scientific management, because
 
 N062 · Case question two. Vasanti receives opposite recovery targets from two regional deputies on the same Monday morning. Which principle is broken, and why not unity of direction?
 
-> 1 C: "Case Q2: Command vs Direction" · H: 7 s
+> 1 C: "Case Q2: Command vs Direction" · H: 9 s
 
 N063 · Unity of command is broken, because one employee is getting orders from two bosses. Unity of direction is about one head and one plan for shared activities.
 

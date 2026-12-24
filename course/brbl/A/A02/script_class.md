@@ -30,19 +30,19 @@ N004 · Mubina opens the brown book flat on the table. Neither guess is quite ri
 
 N005 · Vikrant leans forward. Start at the very beginning, he asks. If the RBI is neither a ministry desk nor an ordinary company under the Companies Act, then what is it in law?
 
-> 1 C: "Not a ministry · Not a Companies Act company · Then what?" · H: 4 s
+> 1 C: "Not a ministry · Not a Companies Act company · Then what?"
 
-N006 · Mubina taps section three. Parliament itself created the Reserve Bank, so it is a statutory body corporate. It has a legal life of its own. Officers come and go and the bank goes on, which the law calls perpetual succession. And it signs with a common seal.
+N006 · Mubina taps section three. Parliament itself created the Reserve Bank, so it is a statutory body corporate. It has a legal life of its own. Officers come and go and the bank goes on, which the law calls perpetual succession. And it signs its papers with its own official stamp, the common seal.
 
 > 1 C: "s. 3 RBI Act: statutory body corporate · perpetual succession · common seal"
 
-N007 · So section three does one thing: it establishes the RBI, to manage the currency and to carry on the business of banking. The Monetary Policy Committee, which you see on the news, came much later and has its own chapter.
+N007 · What is it for? Section three gives two purposes: to manage the currency, and to carry on the business of banking. You will not find the Monetary Policy Committee there. Parliament added it much later, in a chapter of its own.
 
 > 1 C: "s. 3 = establishment & incorporation (MPC is later, Chapter IIIF)"
 
 N008 · Anasuya taps her pen. Fine, a statutory body corporate, she says. Then who put up the money to start it, and who owns the shares today?
 
-> 1 C: "Who owns RBI's capital?" · H: 4 s
+> 1 C: "Who owns RBI's capital?"
 
 N009 · The capital of the Reserve Bank is five crore rupees, and every rupee of it belongs to the Central Government. No public shareholder has a part in it, and no other bank.
 
@@ -54,13 +54,13 @@ N010 · It did not begin that way, Mubina adds. When the RBI opened its doors on
 
 N011 · Vikrant blinks at the figure. Only five crore rupees of capital, for the central bank of all of India, he says. Yet it earns huge surpluses every year. Where does that money go, and does the RBI pay income tax on it?
 
-> 1 C: "What happens to RBI's surplus? Does RBI pay income tax?" · H: 4 s
+> 1 C: "What happens to RBI's surplus? Does RBI pay income tax?"
 
 N012 · Mubina turns to the back of the Act. First the RBI sets money aside, for bad debts, for depreciation, and for its staff funds. After that, whatever is left goes to the Central Government.
 
 > 1 C: "s. 47: after provisions (bad debts, depreciation, staff funds), entire net surplus → Central Govt"
 
-N013 · And tax? None, says Mubina. No income tax and no super-tax on its income, its profits, or its gains. The balance goes to the Government anyway, so a tax would only move money from one pocket to the other.
+N013 · And tax? None, says Mubina. No income tax on its income, its profits, or its gains. And no super-tax either, an old extra tax on high incomes that the Act still names. The balance goes to the Government anyway, so a tax would only move money from one pocket to the other.
 
 > 1 C: "s. 48: exempt from income-tax and super-tax"
 
@@ -80,7 +80,7 @@ N017 · So keep two dates apart, Mubina tells Vikrant. The purpose for which the
 
 > 1 C: "1934 original = first 3 · 2016 addition = price stability keeping growth in mind"
 
-N018 · Vikrant has a list of his own. Does the RBI not also license the insurance companies and watch the stock market? No, says Mubina. Insurance is with IRDAI, and the stock market is with SEBI.
+N018 · And the other things we hear about every day, asks Vikrant? Insurance companies, and the stock market? They have referees of their own, says Mubina. Insurance is with IRDAI, and the stock market is with SEBI.
 
 > 1 C: "NOT RBI: insurance licensing (IRDAI) · stock markets (SEBI)"
 
@@ -102,11 +102,11 @@ N022 · Anasuya leans back. Alright, she says, the Central Government owns the R
 
 > 1 C: "Who runs the RBI? Section 8: Central Board"
 
-N023 · There is a proper board, says Mubina, the Central Board of Directors. The chairs around that table belong to two families: Official Directors and Non-Official Directors.
+N023 · There is a proper board, says Mubina, the Central Board of Directors. The chairs around that table are of two kinds: Official Directors and Non-Official Directors.
 
 > 1 C: "s. 8 Central Board = Official Directors + Non-Official Directors"
 
-N024 · And statutory directors, asks Vikrant? My old notes have that word. Then your old notes are wrong, says Mubina. There are only these two families.
+N024 · And statutory directors, asks Vikrant? My old notes have that word. Then your old notes are wrong, says Mubina. There are only these two kinds.
 
 > 1 C: "Official & Non-Official Directors ONLY · NEVER 'statutory directors'"
 
@@ -134,7 +134,7 @@ N030 · The two Government officials have no such clock. They stay as long as th
 
 > 1 C: "s. 8(1)(d) 2 Govt officials: during pleasure of Central Govt"
 
-N031 · Anasuya counts the chairs. One, and four, and ten, and four, and two: twenty-one people around one table. When a difficult motion comes up, do all twenty-one vote?
+N031 · Anasuya counts the chairs. One Governor, up to four deputies, then ten, and four, and two. So at the most twenty-one people around one table. When a difficult motion comes up, do all of them vote?
 
 > 1 C: "Central Board voting (s. 8(3)): can everyone vote?" · H: 5 s
 
@@ -150,11 +150,11 @@ N034 · Vikrant flips one page ahead. You mentioned four Local Boards just now, 
 
 > 1 C: "s. 9: 4 Local Boards"
 
-N035 · They are for the four areas of the country, west, east, north and south. Each Local Board has five members. The Central Government appoints them for four years, and here too the limit is two terms, eight years.
+N035 · One for each area of the country, says Mubina. The western one is in Mumbai, the eastern in Kolkata, the northern in New Delhi, and the southern in Chennai. Each Local Board has five members. The Central Government appoints them for four years, and here too the limit is two terms, eight years.
 
 > 1 C: "4 Local Boards (W, E, N, S — Mumbai, Kolkata, New Delhi, Chennai) · 5 members each · 4 yrs, max 2 terms (8 yrs)"
 
-N036 · They advise the Central Board on local matters, and they speak for the interests of their region, for the cooperative banks and the indigenous bankers. And who picks their Chairman? Not the Government. The five members elect one of themselves.
+N036 · They advise the Central Board on local matters, and they speak for the interests of their region, for the cooperative banks and for the indigenous bankers, the old family bankers of the bazaar. And who picks their Chairman? Not the Government. The five members elect one of themselves.
 
 > 1 C: "Local Board advises Central Board · members elect their OWN Chairman"
 
@@ -190,6 +190,14 @@ N044 · The chair is safe, because the three must come one after another. And fo
 
 > 1 C: "3 consecutive needed → chair safe · any 4 Directors can requisition"
 
+N044a · So much for the RBI's own board, says Vikrant. Can it also touch the board of somebody else? Can it appoint the chairman of a bank, or send home the board of a finance company that is in trouble?
+
+> 1 C: "Quick check: bank chairmen? · NBFC boards?"
+
+N044b · Two questions, two answers. For the chairman of a bank you must open the other book, the Banking Regulation Act. But the board of a troubled finance company, yes. Since twenty nineteen, this Act lets the RBI replace it.
+
+> 1 C: "Scheduled bank chairman → BR Act (NOT RBI Act) · NBFC board supersession → s. 45-IE RBI Act (2019)"
+
 ## Step three: what the RBI may do, may not do, and banker to Governments
 
 N045 · Anasuya taps her coffee cup back to her favourite question. Suppose Kumaradhara Bank opens next year and parks spare cash with the RBI. Can the RBI pay us interest on a current account, and could my sister's textile firm in Mangaluru borrow directly from the RBI?
@@ -200,7 +208,7 @@ N046 · Mubina lays two fingers on the open book. Section seventeen is the green
 
 > 1 C: "s. 17 = permitted business (green) · s. 19 = prohibited business (red)"
 
-N047 · On the green list you find what a bank for banks needs. It takes deposits from governments and banks, without interest. It buys and rediscounts bills. It deals in foreign exchange. And it gives short loans to banks and governments.
+N047 · On the green list you find what a bank for banks needs. It takes deposits from governments and banks, without interest. It buys bills that a bank has already bought from its own customer, and that is called rediscounting. It deals in foreign exchange. And it gives short loans to banks and governments.
 
 > 1 C: "s. 17 permitted: non-interest deposits, bill rediscounting, forex, eligible lending"
 
@@ -216,7 +224,7 @@ N050 · Land and buildings are on the red list too. The RBI may not lend on a mo
 
 > 1 C: "s. 19(3): no mortgage lending · no owning immovable property except own offices & staff quarters"
 
-N051 · And interest on your parked cash? That is also on the red list. As a rule, the RBI pays no interest on deposits or current accounts, except where section seventeen allows it.
+N051 · And interest on your parked cash? You saw that the green list says deposits without interest. The red list says it once more: the RBI pays no interest on a deposit or a current account, except where section seventeen allows it.
 
 > 1 C: "s. 19(6): NO interest on deposits or current accounts (except where s. 17 allows)"
 
@@ -236,7 +244,7 @@ N055 · Who else keeps an account with the RBI, asks Vikrant? The biggest custom
 
 > 1 C: "Banker to Governments: Central (ss. 20–21) vs. State (s. 21A)"
 
-N056 · For the Central Government, the RBI must be the banker. It is its duty, and also its right. It receives the Government's money, makes its payments, sends its remittances, and manages the public debt.
+N056 · For the Central Government, the RBI must be the banker. The law calls this both a duty and a right. It receives the Government's money, makes its payments, sends its remittances, and manages the public debt.
 
 > 1 C: "ss. 20–21: Central Government = MANDATORY by statute (cash, payments, remittance, public debt)"
 
@@ -256,17 +264,9 @@ N060 · One more term from the green side: the Bank Rate. The RBI must publish i
 
 > 1 C: "s. 49: Bank Rate = standard rate to buy or rediscount eligible bills / commercial paper"
 
-N061 · Is that the repo rate, asks Vikrant? No, says Mubina. The repo rate is the policy rate, and the Monetary Policy Committee decides it. The Bank Rate comes from this Act. You will meet it again when a bank falls short of its cash reserve and has to pay a penalty.
+N061 · Is that the repo rate, asks Vikrant? No, says Mubina. The repo rate is what a bank pays when it borrows from the RBI for a short time against Government securities, and the Monetary Policy Committee decides it. The Bank Rate comes from this Act. You will meet it again when a bank falls short of its cash reserve and has to pay a penalty.
 
 > 1 C: "Bank Rate (s. 49 statutory rediscount rate) ≠ Repo Rate (MPC policy rate)"
-
-N062 · Vikrant has one last question. Does this Act also let the RBI appoint the chairman of every bank? And can it send home the board of a finance company that is in trouble?
-
-> 1 C: "Quick check: bank chairmen? · NBFC boards?"
-
-N063 · Two questions, two answers. For the chairman of a bank you must open the other book, the Banking Regulation Act. But the board of a troubled finance company, yes. Since twenty nineteen, this Act lets the RBI replace it.
-
-> 1 C: "Scheduled bank chairman → BR Act (NOT RBI Act) · NBFC board supersession → s. 45-IE RBI Act (2019)"
 
 ## Case study: Kapila Commercial Bank, Karkala
 
@@ -316,7 +316,7 @@ N074 · Not without an agreement. For the Central Government the law itself is e
 
 ## Quick exam-style check
 
-N075 · Now five quick questions in the exam's own style. First: for which of these was the RBI not created in nineteen thirty-four? Regulating bank notes, licensing insurance companies, or running the currency and credit system?
+N075 · The note is ready, and Srinath makes tea. One last round, he says, five quick ones in the style of the exam. First: for which of these was the RBI not created in nineteen thirty-four? Regulating bank notes, licensing insurance companies, or running the currency and credit system?
 
 > 1 C: "Q1. NOT in 1934 Preamble? Notes · Reserves · Insurance licensing · Currency & credit" · H: 6 s
 
@@ -340,13 +340,13 @@ N080 · Five members, and they elect the Chairman from among themselves.
 
 > 1 C: "4 Local Boards · 5 members each · elect their OWN Chairman"
 
-N081 · Fourth: how often must the Central Board meet, and how much income tax does the RBI pay on its surplus?
+N081 · Fourth: how often must the Central Board meet?
 
-> 1 C: "Q4. Central Board: meetings a year? · Income tax on surplus?" · H: 8 s
+> 1 C: "Q4. Central Board: at least how many meetings a year, and in a quarter?" · H: 6 s
 
-N082 · At least six times a year, and at least once in a quarter. And no income tax at all.
+N082 · At least six times a year, and at least once in a quarter.
 
-> 1 C: "6/yr & 1/quarter · 4 Directors requisition · s. 47 surplus → Govt · s. 48 tax exempt"
+> 1 C: "6 a year · at least 1 a quarter [s. 13]"
 
 N083 · Fifth: two statements. One, this Act lets the RBI replace the board of a finance company. Two, this Act lets the RBI appoint the chairman of every bank. Which one is true?
 
@@ -362,10 +362,10 @@ N085 · Put the pen down and picture the whole class on one page. In the centre 
 
 > 1 M: centre "RBI Act, 1934 (Part 1)" · "Birth: s.3 body corp, ₹5Cr Govt, Preamble + 2016, s.47/48" · "Board: Official 1+4, Non-Off 10+4+2, no vote DGs/Govt, 4 LBs, 6/yr, 3 absences" · "Business: s.17 (+SDF, 3m WMA) vs s.19, Central ss.20-21 vs State s.21A, s.49 Bank Rate"
 
-N086 · One small task before we meet again. Write down the difference between a Governor's term and a nominated Director's term, and between Central and State Government banking. Then ask yourself why a one-rupee note carries the Finance Secretary's signature instead of the Governor's, and how much cash a scheduled bank must keep idle with the RBI?
+N086 · One small task before we meet again. On one page, write how long a Governor stays and how long a nominated Director stays. Below that, write how the RBI becomes the banker of the Centre, and how it becomes the banker of a State.
 
-> 1 C: "Your task: Gov vs Director term · Central vs State banker · Next: ₹1 note signature & CRR" · H: 3 s
+> 1 C: "Your task: Gov vs Director term · Central vs State banker"
 
-N087 · The rain outside Puttur has eased to a drizzle, and Anasuya has quietly crossed out interest on current account from her rough budget sheet. Next time Mubina turns to the second half of the RBI Act, where bank notes are printed, gold sits in the vault, and the cash reserve clock begins to tick.
+N087 · The rain over Puttur is only a drizzle now, and Anasuya has quietly crossed out one line in her budget, interest on the current account. Then she takes a one-rupee note from her purse and holds it to the light. Why is the Governor's signature not on this one? Mubina closes the brown book. That, she says, is where we begin next time.
 
 > 1 C: "Next (A02b): Bank notes, Minimum Reserve, Scheduled Banks & CRR"

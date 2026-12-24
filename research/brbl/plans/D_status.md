@@ -1,6 +1,6 @@
 # BRBL Module D (Contract, sale of goods, partnership, company, LLP, property, RTI, IT Act, anti-corruption) plans (24 Dec 2026)
 
-`../inbox/gemini_BRBL_PLAN_D1..D16_r1*.md`. **This file wins over the plans.** Accepted: D03 to D22, D25 to D27, D30 to D36. Still to come: packs D1 (D01, D02), D10 (D23, D24), D12 (D28, D29).
+`../inbox/gemini_BRBL_PLAN_D1..D16_r1*.md`. **This file wins over the plans.** All 36 plans accepted. Machine check: all 2,306 facts and past questions have their class, none lost or doubled.
 
 ## Splits (rows are in `../course_plan.csv`)
 | Class | Steps | What each half is |
@@ -12,6 +12,11 @@
 | D15 / D15b | 1-4 / 5-8 | Closing a firm / registering a firm, section 69 |
 | D17 / D17b | 1-4 / 5-8 | Kinds by birth and liability / one-person, small, government, holding |
 | D18 / D18b | 1-4 / 5-6 | The memorandum / the articles |
+| D01 / D01b | 1-3 / 4-7 | Offer, acceptance, the four pillars / who can sign, free consent, consideration, unlawful aims |
+| D02 / D02b | 1-3 / 4-6 | Guarantee period, frustration, joint borrowers / which debt is paid first, the minor, damages |
+| D23 / D23b | 1-4 / 5-8 | How many directors, women and independent ones / age, election, rotation |
+| D24 / D24b | 1-4 / 5-8 | Coming on the board, the managing director / pay, limits, leaving it |
+| D29 / D29b | 1-4 / 5-8 | Sale, what a mortgage is, redemption / priority, possession, contribution |
 | D22 / D22b | 1-4 / 5-7 | The prospectus / untrue words in it |
 | D26 / D26b | 1-4 / 5-6 | What an LLP is, its partners / their duties, penalties, closing |
 | D31 / D31b | 1-2 / 3-5 | Enforcing a mortgage / leases and actionable claims |
@@ -21,7 +26,7 @@
 | D35 / D35b | 1-3 / 4-8 | Compensation and appeal / offences, protected systems, the cheque image |
 | D36 / D36b | 1-4 / 5-8 | The offences / court, approval, bankers' books, appeals |
 
-**One class each, short, plain sections on cards** (many facts, but almost no past question in any cycle): D13 (28 facts once the repeats are out), D16 (36), D21 (38 facts, 2 questions), D25 (39 facts, 6 questions).
+**One class each, short, plain sections on cards** (many facts, but almost no past question in any cycle): D28 (55 facts, 1 question: agency, fraud and the audit line in full, all else on cards), D13 (28 facts once the repeats are out), D16 (36), D21 (38 facts, 2 questions), D25 (39 facts, 6 questions).
 
 ## Corrections for the scripts
 1. **D03:** "Canara Valley Bank" is too close to a real bank: another name.
@@ -34,6 +39,10 @@
 8. **D34:** a demand promissory note or a bill of exchange in favour of an RBI-regulated lender may be electronic since the 2022 change to the First Schedule; a cheque is on paper or an image. Keep the exceptions exact.
 9. **D36:** the person forced to pay has seven days to report. The story shows the wrong thing refused; nobody at Kumaradhara Bank takes the envelope.
 10. Case banks and towns: Malabar, Konkan, Malnad, Coastal, Kalinga and Amaravathi are used again and again in the plans. Every script gets names that are not in `course/brbl/greetings.md`.
+
+11. **D01:** Mohori Bibee and the legal persons are asked most: the slowest step of D01b. **D02:** the claim period of a guarantee is at least one year (section 28, exception 3); D01's homework asks it, D02 answers it.
+12. **D23b:** the woman director's chair is filled by the next Board meeting or within three months, whichever is later. **D24b:** absent from every meeting for twelve months empties the chair, with or without leave.
+13. **D29b:** a registered deed works from the day it was signed (Registration Act, section 47): one small scene of two banks, done twice.
 
 ## Rows
 MOVE: D26.1-2 to D33. SAME rows as listed in each plan (D06, D12, D13, D18, D19, D25, D26): said once.
