@@ -78,11 +78,11 @@ N016 · And two strict fences guard that partnership. First, no shell banks. A s
 
 > 1 C: "No shell banks (no physical presence / unaffiliated) · Local agent ≠ physical presence"
 
-N017 · Also, for payable-through accounts, where the partner bank lets its own outside customers transact directly through that correspondent account, the correspondent bank must be sure the respondent bank has done customer due diligence and ongoing checks on those third parties.
+N017 · Also, watch out for payable-through accounts, where the respondent bank lets its own outside customers transact directly through that correspondent account. In such cases, the correspondent bank must be sure the respondent bank has done customer due diligence and ongoing checks on those third parties.
 
 > 1 C: "Payable-through accounts -> Verify respondent bank did CDD & ongoing due diligence"
 
-N018 · One more duty comes with customers from abroad, and it is about tax. FATCA is a law of the United States. Under it, banks report the accounts of US taxpayers and of companies they own. CRS, the Common Reporting Standards, does the same among many countries: they share tax data with each other automatically.
+N018 · One more duty comes with customers from abroad, and it is about tax. FATCA, the Foreign Account Tax Compliance Act, is a law of the United States. Under it, banks report the accounts of US taxpayers and of companies they own. CRS, the Common Reporting Standards, does the same among many countries: they share tax data with each other automatically.
 
 > 1 C: "FATCA (US taxpayers) · CRS (multilateral auto-exchange of tax info)"
 
@@ -174,7 +174,7 @@ N040 · Third, a bank must not freeze or restrict an account merely because an S
 
 > 1 C: "STR filing alone does NOT freeze or restrict the account"
 
-N041 · On May two, a customer splits an odd cash deposit. After checking the file, the Principal Officer concludes on May ten that it is suspicious. From which date do the seven working days run? And must the bank freeze his account right away?
+N041 · On the second of May, a customer splits an odd cash deposit. After checking the file, the Principal Officer concludes on the tenth of May that it is suspicious. From which date do the seven working days run? And must the bank freeze his account right away?
 
 > 1 C: "Check: Txn May 2 · Suspicion confirmed May 10 -> deadline & account status?" · H: 8 s
 
@@ -214,9 +214,9 @@ N049 · Thimmaiah smiles and asks Keerthana, what if an angry customer sues you 
 
 > 1 C: "PMLA s. 14 Safe Harbour: No civil or criminal liability for good-faith FIU-IND reporting"
 
-N050 · A branch skips required KYC checks on ten accounts. What statutory monetary penalty range may the Director of FIU-IND impose for each failure?
+N050 · A branch skips required KYC checks on ten accounts. What penalty range can the Director of FIU-IND impose for each failure?
 
-> 1 C: "Check: FIU-IND penalty per failure?" · H: 4 s
+> 1 C: "Check: FIU-IND penalty per failure?" · H: 6 s
 
 N051 · Not less than ten thousand rupees and up to one lakh rupees for each failure, alongside written warnings or compliance directions.
 
@@ -254,7 +254,7 @@ N057 · One final lock stays on that file. Every record the bank keeps, checks, 
 
 ## Case Study: Deccan Heritage Bank, Belagavi
 
-N058 · Now step into another branch. At Deccan Heritage Bank in Belagavi, a local charity trust deposits six lakh rupees in cash on June five and five lakh rupees in cash on June twenty-eight. The same day, teller Shilpa catches one fake two-hundred-rupee note, and a garment exporter receives an inward wire of eight lakh rupees from Dubai.
+N058 · Now step into another branch. At Deccan Heritage Bank in Belagavi, a local charity trust deposits six lakh rupees in cash on the fifth of June and five lakh rupees in cash on the twenty-eighth of June. The same day, teller Shilpa catches one fake two-hundred-rupee note, and a garment exporter receives an inward wire of eight lakh rupees from Dubai.
 
 > 1 C: "Case: Deccan Heritage Bank, Belagavi · NGO ₹6L+₹5L cash · 1 fake ₹200 note · ₹8L inward wire"
 
@@ -378,6 +378,6 @@ N086 · One small thought before tomorrow. A daily-wage labourer walks up to Kee
 
 > 1 C: "Homework: Labourer with no OVD -> can we open a Small Account?"
 
-N087 · Back in Hosapete, Gowri locks the four folders in her steel cabinet and hands Keerthana a blank account-opening kit for tomorrow morning's first walk-in customer.
+N087 · The wall clock says six. Gowri locks the four folders in her steel cabinet, and leaves a blank account-opening kit on Keerthana's table. It is for the first customer of tomorrow.
 
 > 1 C: "Next: KYC papers and who is checked"

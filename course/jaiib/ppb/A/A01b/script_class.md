@@ -1,9 +1,9 @@
 # A01b · "What a Bank Offers: Deposits, Certificates, Services" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 (24 Dec 2026)** · Livened edition · 13 of 13 past questions, 13 of 13 facts · `script_check.py` PASS
+- Status: **c2.1 LOCKED (24 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.8 Deposits (CASA, Flexi, Term, Reinvestment, Notice, Bulk, Green), Certificates of Deposit; A1.9 Ancillary services, doorstep banking, third-party distribution, custodial and Demat services.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Suresh (groundnut oil mill owner), Lakshmi (retired school headmistress, age 74). Case: Hemavathi Commercial Bank, Hassan: Raghavendra, Padma, Arjun.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Suresh (groundnut oil mill owner), Lakshmi (retired school headmistress, age 74). Case: Hemavathi Commercial Bank, Hassan: Ponnappa, Padma, Arjun.
 - Greeting / goodbye: see greetings.md.
 
 ---
@@ -22,7 +22,7 @@ N003 · Two customers step up together. Suresh runs a groundnut oil mill near th
 
 > 1 C: "Suresh (oil mill): deposit slips + ₹10 lakh cheque"
 
-N004 · Behind him is Lakshmi, a seventy-four-year-old retired school headmistress walking with a cane. In her lap sits a cloth bundle of land deeds and old share papers.
+N004 · Behind him is Lakshmi, a seventy-four-year-old retired school headmistress walking with a cane. In her other hand she carries a cloth bundle of land deeds and old share papers.
 
 > 1 C: "Lakshmi (retired headmistress, age 74): deeds, shares, insurance, home service"
 
@@ -126,7 +126,7 @@ N027 · And how do I know the bank truly funded green work, asks Suresh. RBI doe
 
 N028 · Check this before Suresh moves on. A dairy owner wants a three lakh rupee green deposit with a cheque book so he can pay milk suppliers every Friday. Can the branch open it, and who checks how the money is used?
 
-> 1 C: "Dairy owner: ₹3 lakh Green Deposit with cheque book -> allowed? Who verifies?" · H: 6 s
+> 1 C: "Dairy owner: ₹3 lakh Green Deposit with cheque book -> allowed? Who verifies?" · H: 8 s
 
 N029 · No. A green deposit must be a fixed-period interest-bearing deposit, never a demand deposit. Independent third-party verification and impact assessment check how the proceeds are used.
 
@@ -174,7 +174,7 @@ N039 · Without quarterly interest, how do I earn anything, asks Suresh. A CD is
 
 > 1 C: "CD pricing: issued at discount to face value (or floating rate) · redeemed at face value"
 
-N040 · So remember the issue basis: discount to face value. Two other words may stand among the options. At par means sold for the full printed amount, and that is not how a CD is normally issued. Yield is how traders quote the return later in the market.
+N040 · So remember the issue basis: discount to face value. Two other words often appear in the exam options. At par means sold for the full printed amount, and that is not how a CD is normally issued. Yield is how traders quote the return later in the market.
 
 > 1 C: "Issue basis = Discount to face value (not par value; yield basis = secondary quote)"
 
@@ -278,11 +278,11 @@ N064 · No. Safe custody articles are left for a specific purpose, so the banker
 
 ## Hemavathi Commercial Bank, Hassan
 
-N065 · Now let us use these rules at another counter, Hemavathi Commercial Bank in Hassan. Officer Arjun handles five requests from coffee planter Raghavendra and his seventy-two-year-old mother Padma. Answer before Arjun does.
+N065 · Now let us use these rules at another counter, Hemavathi Commercial Bank in Hassan. Officer Arjun handles five requests from coffee planter Ponnappa and his seventy-two-year-old mother Padma. Answer before Arjun does.
 
-> 1 C: "Case: Hemavathi Commercial Bank, Hassan (Arjun, Raghavendra, Padma) · 5 questions"
+> 1 C: "Case: Hemavathi Commercial Bank, Hassan (Arjun, Ponnappa, Padma) · 5 questions"
 
-N066 · One. Raghavendra puts two crore fifty lakh rupees in a single fixed deposit and asks for a bulk deposit rate. Is he right?
+N066 · One. Ponnappa puts two crore fifty lakh rupees in a single fixed deposit and asks for a bulk deposit rate. Is he right?
 
 > 1 C: "1. ₹2.5 crore single Rupee FD -> Bulk Deposit?" · H: 6 s
 
@@ -306,7 +306,7 @@ N071 · No. The bar starts at fifty thousand rupees. For forty-five thousand, ca
 
 > 1 C: "₹45,000: cash allowed · ₹50,000 and above: account debit or cheque + PAN"
 
-N072 · Four. A Regional Rural Bank offers Raghavendra a Certificate of Deposit of ten lakh rupees for two years. Two things to judge. May such a bank issue a CD at all? And is two years all right?
+N072 · Four. A Regional Rural Bank offers Ponnappa a Certificate of Deposit of ten lakh rupees for two years. Two things to judge. May such a bank issue a CD at all? And is two years all right?
 
 > 1 C: "4. Regional Rural Bank · CD ₹10 lakh · 2 years" · H: 10 s
 
@@ -350,7 +350,7 @@ N081 · Local Area Banks. And if they ask how a CD is normally issued, it is at 
 
 N082 · Four. After how many minimum days from issue may a bank buy back its own Certificate of Deposit, and to whom must the offer go?
 
-> 1 C: "4. Minimum days before bank CD buyback? Offered to whom?" · H: 6 s
+> 1 C: "4. Minimum days before bank CD buyback? Offered to whom?" · H: 8 s
 
 N083 · After a minimum of seven days from issuance, offered to all investors equally.
 

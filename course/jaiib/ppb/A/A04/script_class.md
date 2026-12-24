@@ -72,7 +72,7 @@ N015 · Revathi pauses before handing over her Aadhaar. Is Aadhaar compulsory fo
 
 > 1 C: "Aadhaar is voluntary (compulsory only for Section 7 government subsidies / DBT)"
 
-N016 · If Revathi chooses Aadhaar electronic KYC, or e-KYC, her explicit consent is mandatory. The bank takes the Aadhaar number, runs biometric or one-time password authentication with UIDAI, and receives encrypted e-KYC data straight from UIDAI.
+N016 · If Revathi chooses Aadhaar electronic KYC, or e-KYC, her explicit consent is mandatory. The bank takes the Aadhaar number, runs biometric or one-time password authentication with UIDAI, the Aadhaar authority, and receives encrypted e-KYC data straight from UIDAI.
 
 > 1 C: "Compliant Aadhaar e-KYC: explicit consent + biometric or OTP auth with UIDAI + encrypted data"
 
@@ -102,11 +102,11 @@ N022 · Checking a customer means Customer Due Diligence, or CDD: verifying the 
 
 > 1 C: "CDD = identify & verify customer + BO · understand purpose · ongoing monitoring"
 
-N023 · If a bank cannot finish CDD, it must refuse the account, or close an existing one and consider a Suspicious Transaction Report. Once done, CDD is linked to the customer ID, so a KYC-compliant customer needs no fresh check to open another account or send an NEFT from her own account.
+N023 · If a bank cannot finish CDD, it must refuse the account, or close an existing one, and think of filing a Suspicious Transaction Report. Once CDD is done, it is linked to the customer ID. So a customer whose KYC is complete needs no fresh check to open another account, or to send an NEFT from her own account.
 
 > 1 C: "CDD fails → refuse/close & consider STR · existing KYC customer: CDD at UCIC level"
 
-N024 · What about a walk-in who holds no account at Kadamba Bank? Full Customer Due Diligence, or CDD, including Customer Identification Procedure, is mandatory in three situations: opening an account, any domestic walk-in transaction of fifty thousand rupees and above, and any international money transfer of any rupee amount.
+N024 · What about a walk-in who holds no account at Kadamba Bank? Full CDD, including the Customer Identification Procedure of verifying who the person is, is mandatory in three situations: opening an account, any domestic walk-in transaction of fifty thousand rupees and above, and any international money transfer of any rupee amount.
 
 > 1 C: "Mandatory CDD: 1. Account opening · 2. Walk-in domestic >= Rs 50,000 · 3. ANY international transfer"
 
@@ -122,11 +122,11 @@ N027 · Then Revathi asks about her brother in Muscat, a Non-Resident Indian hol
 
 > 1 C: "NRI with Indian passport only: no second OVD required"
 
-N028 · He is an NRI, a Non-Resident Indian. For him, and for Persons of Indian Origin, the bank may take a copy of the passport or OVD, if the right person has certified it. With it go a photograph and PAN or Form sixty.
+N028 · For an NRI, and for Persons of Indian Origin, the bank may take a copy of the passport or OVD, if the right person has certified it. Along with it, he submits a photograph and PAN or Form sixty.
 
 > 1 C: "NRIs, PIOs & FPIs (added Sep 2026): certified copy of OVD/passport + photo + PAN/Form 60"
 
-N028a · Since September twenty twenty-six the same door is open for Foreign Portfolio Investors. These are funds from abroad that invest in India.
+N028a · And from September twenty twenty-six, the same door is open for Foreign Portfolio Investors. These are funds from abroad that invest in India.
 
 > 1 C: "From Sept 2026: also Foreign Portfolio Investors (FPIs)"
 
@@ -220,7 +220,7 @@ N048 · Across all deposit accounts of the customer, the aggregate balance canno
 
 > 1 C: "OTP e-KYC: Balance <= Rs 1 lakh · Annual credits <= Rs 2 lakh (double the Small Account)"
 
-N049 · What if that customer asks for credit? Under OTP-based Aadhaar e-KYC, the bank may sanction only term loans, up to sixty thousand rupees in a year. No working-capital cash credit or overdraft is allowed.
+N049 · What if that customer asks for credit? Under OTP-based Aadhaar e-KYC, the bank may sanction only fixed-repayment term loans, up to sixty thousand rupees in a year. No running working-capital limits like cash credit or overdraft are allowed.
 
 > 1 C: "OTP e-KYC borrowal: ONLY term loans up to Rs 60,000/year (no CC/OD)"
 
@@ -294,7 +294,7 @@ N065 · A single unconnected domestic walk-in below fifty thousand needs no full
 
 N066 · Now five short questions, the way they come in the paper, on points we have not yet tested. One. Is biometric authentication always compulsory for Aadhaar KYC, and what must a bank do with a physical Aadhaar copy when authentication is not needed?
 
-> 1 C: "1. Aadhaar biometric always compulsory? · Physical Aadhaar copy without auth?" · H: 6 s
+> 1 C: "1. Aadhaar biometric always compulsory? · Physical Aadhaar copy without auth?" · H: 8 s
 
 N067 · Biometric authentication is not always compulsory, because offline verification or other OVDs are allowed, though customer consent is mandatory. Without authentication, the bank must ensure the first eight digits are redacted, leaving only the last four.
 
@@ -310,7 +310,7 @@ N069 · No second OVD is needed if he gives an original certified passport copy 
 
 N070 · Three. What is the Beneficial Owner threshold for an unincorporated association or body of individuals, and which companies are exempt from BO identification?
 
-> 1 C: "3. Unincorporated assoc/BOI BO threshold? · Which companies are exempt?" · H: 6 s
+> 1 C: "3. Unincorporated assoc/BOI BO threshold? · Which companies are exempt?" · H: 8 s
 
 N071 · More than fifteen per cent of property, capital, or profits for an unincorporated association or body of individuals. Companies listed on an Indian or notified foreign stock exchange and their subsidiaries are exempt.
 
@@ -326,7 +326,7 @@ N073 · One lakh rupees annual credits, fifty thousand rupees balance excluding 
 
 N074 · Five. How does a BSBDA differ from a Small Account on KYC and balance caps, and what is the annual credit cap on an OTP Aadhaar e-KYC deposit account?
 
-> 1 C: "5. BSBDA vs Small Account (KYC & caps) · OTP e-KYC annual credit cap?" · H: 8 s
+> 1 C: "5. BSBDA vs Small Account (KYC & caps) · OTP e-KYC annual credit cap?" · H: 12 s
 
 N075 · A BSBDA needs full KYC with zero minimum balance and no balance or credit cap; a Small Account needs no OVD but caps balance at fifty thousand and annual credits at one lakh. An OTP Aadhaar e-KYC account caps annual credits at two lakh.
 
@@ -340,7 +340,7 @@ N076 · Now four quick things from memory. First: is a PAN card one of the six O
 
 N077 · No, PAN is for tax compliance, not an OVD. Second: give the updated Beneficial Owner thresholds for an unlisted company, a partnership firm, and a trust.
 
-> 1 C: "No · 2. BO thresholds: Company / Partnership / Trust?" · H: 6 s
+> 1 C: "No · 2. BO thresholds: Company / Partnership / Trust?" · H: 8 s
 
 N078 · More than ten per cent for a company, more than ten per cent for a partnership firm, and ten per cent or more for a trust. Third: how much may Mallappa take out of his Small Account in one month?
 
