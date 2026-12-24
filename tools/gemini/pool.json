@@ -15,5 +15,5 @@
   {"repo": "lumin-studio", "root": "Lumin-Studio/episodes", "glob": "/*/handoff/*", "home": "2", "rules": "the request itself"},
   {"repo": "The-Mechanical-Paradox", "root": "The-Mechanical-Paradox", "glob": "/*/handoff/*", "home": "2", "rules": "the request itself"}
  ],
- "minutes": {"start": 35, "work": 90, "work_stage": 150, "rest": 120, "keep_with_same": 30}
+ "minutes": {"tell_start": 15, "tell_work": 30, "tell_stage": 60, "start": 30, "work": 55, "work_stage": 120, "rest": 30, "keep_with_same": 30}
 }

@@ -88,7 +88,7 @@ known_repo() { awk -F'\t' -v r="$1" '$1==r {f=1} END {exit !f}' "$ROUTES"; }
 tidy_job() {
   jq --arg file "$(basename "$1")" '
     def first_text(ks): . as $o | [ks[] | $o[.] | select(type=="string" and . != "")][0];
-    def known: ["ping","restart_heavy","update_worker","fetch_media","fetch_captions","fetch_transcript","fetch_clip","upload_vo","notify_claude","gh_workflow"];
+    def known: ["ping","restart_heavy","update_worker","fetch_media","fetch_captions","fetch_transcript","fetch_clip","upload_vo","notify_claude","gh_workflow","gemini_alert"];
     (([.action, .type, .job_type, .job] | map(select(type=="string" and (. as $x | known | index($x))))[0])
       // (if .action == "comment" then "notify_claude" else null end)
       // (if .action == null then (known | map(select(. as $k | $file | endswith("_" + $k + ".json"))) | .[0]) else null end)
@@ -156,7 +156,7 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
   STATUS=done
   if [[ "$ACTION" != ping && "$ACTION" != restart_heavy && "$ACTION" != update_worker ]]; then
     known_repo "$REPO" || { reject "unknown repo '$REPO'"; return; }
-    [[ "$ACTION" == gh_workflow || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
+    [[ "$ACTION" == gh_workflow || "$ACTION" == gemini_alert || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
   fi
   case "$ACTION" in
     ping)
@@ -168,6 +168,14 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
         echo "TERMUX_API=$(command -v termux-notification >/dev/null 2>&1 && echo OK || echo MISSING)"
         df -h "$HOME" | tail -n 1
       } | tee -a "$LOG_FILE" ;;
+
+    gemini_alert)  # the pool: a Gemini is silent, often because its screen waits for the owner's "Allow". Only numbers and a known project from the job.
+      local g mins; g=$(field '.gemini // ""'); mins=$(field '.minutes // 0')
+      [[ "$g" =~ ^[1-9]$ && "$mins" =~ ^[0-9]{1,4}$ ]] || { reject "gemini alert"; return; }
+      if [ "$mins" = 0 ]; then timeout 5 termux-notification-remove "gemini-$g" >/dev/null 2>&1; echo "Gemini $g answered." | tee -a "$LOG_FILE"
+      else echo "Gemini $g silent for $mins minutes." | tee -a "$LOG_FILE"
+        timeout 5 termux-notification --id "gemini-$g" --title "Gemini $g is waiting" --content "$REPO: no answer for $mins minutes. Open Gemini $g and check if it asks for Allow." \
+          --priority high --action "am start -a android.intent.action.VIEW -d https://gemini.google.com/app" >/dev/null 2>&1; fi; true ;;
 
     restart_heavy)  # a session frees a stuck download lane; its job goes back to the queue
       revive_heavy now 2>&1 | tee -a "$LOG_FILE" ;;
@@ -285,7 +293,7 @@ finish() {  # log up, job out of running/
   local to=$STATUS; [ "$STATUS" = again ] && to=pending
   timeout 600 rclone moveto "${QUEUE}running/$JOB" "${QUEUE}$to/$JOB" "${RCLONE_FLAGS[@]}" </dev/null 2>/dev/null || say "could not move $JOB to $to/"
   say "Finished $JOB -> $STATUS"
-  case $STATUS in
+  [ "$ACTION" = gemini_alert ] || case $STATUS in
     done) notify_phone "Studio OK: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB} finished cleanly." "studio-$JOB" ;;
     failed) notify_phone "Studio FAILED: $ACTION" "${REPO:+$REPO }${SLUG:-$JOB}: tap Termux or check Drive logs." "studio-$JOB" ;;
   esac

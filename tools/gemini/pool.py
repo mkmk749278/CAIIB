@@ -95,7 +95,8 @@ def scan(days=2):
 
 # ---------- who does what (no Drive, no mail: tested by tools/gemini/test_pool.py)
 def decide(jobs, st, now):
-    """Changes st; returns [(kind, job key, gemini)]: 'give' = wake this Gemini, 'done' = answered, 'stuck' = tell Claude."""
+    """Changes st; returns [(kind, job key, gemini)]: 'give' = wake this Gemini, 'done' = answered, 'stuck' = tell Claude,
+    'tell' = the owner's phone shows that this Gemini is silent (often it waits for a tap on "Allow"), 'calm' = take that note away."""
     acts, G, held = [], st['geminis'], st['held']
     for j in jobs.values():  # a sign-in answered before its list existed counts too (2026-12-23: Gemini 4 and 5)
         h = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
@@ -107,18 +108,21 @@ def decide(jobs, st, now):
             held.pop(k); G[h['g']]['rest'] = 0; G[h['g']]['free_at'] = now  # an answer shows it is awake: no more rest
             G[h['g']]['jobs'] = G[h['g']].get('jobs', 0) + 1; st['last'][k] = h['g']
             G[h['g']]['done_given'] = max(G[h['g']].get('done_given', 0), h['given'])
-            acts.append(('done', k, h['g'])); continue
+            acts.append(('done', k, h['g']))
+            if G[h['g']].pop('told', None): acts.append(('calm', k, h['g']))
+            continue
         if j['asked'] > h['asked']:  # a new round of the same request: same Gemini, clock starts again
-            h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
+            h.pop('told', None); h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
     started = lambda k: jobs[k]['working'] >= held[k]['given'] - 60
     on = lambda g: [k for k in held if held[k]['g'] == g]
+    before = lambda o, k: (held[o]['given'], o) < (held[k]['given'], k)  # two jobs given in one round: one is first (24 Dec 2026: each waited for the other, for ever)
     for k in sorted(held, key=lambda k: held[k]['given']):
         h, j = held[k], jobs[k]; g = h['g']; late = None
         if j['slug'].startswith('POOL_HELLO_G'): continue  # it waits until the owner has set that Gemini up
         if started(k):
             if now - j['working'] > (M['work_stage'] if j['stage'] else M['work']) * 60: late = 'stopped midway'
         else:
-            others = [o for o in on(g) if o != k and held[o]['given'] <= h['given']]
+            others = [o for o in on(g) if before(o, k)]
             since = max(h['given'], G[g].get('free_at', 0))
             if not others and now - since > M['start'] * 60: late = 'did not start'
             # it answered a job given later and left this one (2026-12-23: A15 and A21 waited over an hour): pass it on, no rest
@@ -127,11 +131,18 @@ def decide(jobs, st, now):
         if late:
             G[g]['rest'] = now + M['rest'] * 60; G[g]['why'] = f"{late}: {j['slug']}"
             st['tried'].setdefault(k, []).append(g); held.pop(k)
+    # The owner sees it on the phone long before the job moves on: 9 of 10 jobs are done in 21 minutes (703 jobs, 23-24 Dec 2026). Never at night.
+    if 7 <= dt.datetime.fromtimestamp(now, IST).hour < 23:
+        for k, h in held.items():
+            j = jobs[k]; g = h['g']
+            if h.get('told') or j['slug'].startswith('POOL_HELLO_G') or any(before(o, k) for o in on(g)): continue
+            if now - max(h['given'], G[g].get('free_at', 0)) > (M['tell_stage'] if j['stage'] else M['tell_work'] if started(k) else M['tell_start']) * 60:
+                h['told'] = now; G[g]['told'] = True; acts.append(('tell', k, g))
     ready = lambda g: G[g].get('signed_in') and G[g].get('rest', 0) <= now
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
-        if not started(k) and any(o != k and held[o]['given'] <= held[k]['given'] for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
+        if not started(k) and any(before(o, k) for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
             held.pop(k)
     # oldest first, but a project that has no job with any Gemini goes ahead of one that has (2026-12-22: five ABM
     # orders at once kept a film job waiting); checked again after every job given
@@ -186,6 +197,8 @@ Only these jobs are yours. Do them from the top, one at a time.
 4. A job listed here is open, also if you paused it or could not save it earlier: the CAIIB folder is private since
    23 Dec 07:01 AM IST, so that block is gone. Try it again now. If a save is refused, wait a minute and try once more.
 5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here.
+6. Save as few files as you can: `working_G{g}.md` once, then the finished answer. The wake-up file in `Studio-Queue/pending/`
+   that some requests ask for is now written by the dispatcher itself within two minutes of your answer: do not save it.
 
 """
     return head + ('\n'.join(line(n, k, jobs[k], st['held'][k]) for n, k in enumerate(mine, 1)) or 'Nothing now. Wait for the next email.\n')
@@ -227,7 +240,10 @@ def wake_claude(j):
     m = re.search(r'```json\s*(\{"action": "notify_claude".*?\})\s*```', text, re.S)
     if not m: return print(f"  {j['slug']}: the request asks for no wake-up")
     job = json.loads(m[1]); slug = job['slug'] = re.sub(r'[^a-z0-9]+', '-', str(job.get('slug', '')).lower()).strip('-')  # the phone refuses an underscore
-    if any(slug and f'_{slug}_notify' in f['Name'] and f['t'] >= j['answered'] - 120 for x in ('pending', 'running', 'done') for f in ls(f'{QUEUE}/{x}', '--max-age', '3h')): return
+    for x in ('pending', 'running', 'done'):
+        for f in ls(f'{QUEUE}/{x}', '--max-age', '3h'):
+            # the same film can get two answers within two minutes, each needs its own wake-up: so compare the task too
+            if slug and f'_{slug}_notify' in f['Name'] and f['t'] >= j['answered'] - 120 and f"\"{job.get('task_type', '')}\"" in rc('cat', f"gd:{QUEUE}/{x}/{f['Name']}", check=False): return
     left = parts_left(j)
     if left and time.time() - j['answered'] < 45 * 60: print(f"  {j['slug']}: part {left} still to come, waiting"); return 'later'
     add = f"{j['name'][:-3]}_add1.md"
@@ -238,6 +254,12 @@ def wake_claude(j):
     job.update(verdict='DONE', doc_url=view(j['answer_id']), summary='Answer saved in Drive (wake-up sent by the pool).' + (f' Part {left} is still missing after a second request.' if left else ''))
     put(f"{QUEUE}/pending/{dt.datetime.now(IST):%Y%m%d_%H%M}_{slug}_notify_claude.json", json.dumps(job))
     print(f"  {j['slug']}: wake-up for Claude queued")
+
+
+def tell_owner(g, k, j, now, calm=False):
+    """A note on the owner's phone (the studio worker shows it): the worker writes the words itself, this only names the Gemini and the project."""
+    put(f"{QUEUE}/pending/{dt.datetime.now(IST):%Y%m%d_%H%M%S}_g{g}_gemini_alert.json",
+        json.dumps(dict(action='gemini_alert', gemini=g, repo=j['repo'], minutes=0 if calm else int((now - j['given']) / 60))))
 
 
 def tell_claude(text):
@@ -317,6 +339,7 @@ def round_(dry=False):
         ids = {f['Name']: f['ID'] for f in ls(POOL)}
         for kind, k, g in acts:
             if kind == 'give': mail(g, jobs[k], view(ids.get(f'jobs_G{g}.md', '')))
+            if kind in ('tell', 'calm'): tell_owner(g, k, dict(jobs[k], given=st['held'].get(k, {}).get('given', now)), now, kind == 'calm')
             if kind == 'stuck': tell_claude(f"[GEMINI-POOL] {jobs[k]['repo']} {jobs[k]['slug']}: four tries, no answer. Claude: look at it.")
     if any('/' not in f['Path'] and re.search(r'\.zip$|_READY\.md', f['Path']) and f['t'] < now - 300 for f in ls('CAIIB/_gemini/stage_outbox', '--max-age', '1d')):
         workflow('stage-bridge.yml', {'watch': 'true'})  # a lesson waits and nobody picks it up
@@ -324,7 +347,7 @@ def round_(dry=False):
     if due:
         for k in due:
             st['notify'].pop(k)
-            if k in jobs and wake_claude(jobs[k]) == 'later': st['notify'][k] = now + 240
+            if k in jobs and wake_claude(jobs[k]) == 'later': st['notify'][k] = now + 45
         put(f'{POOL}/state.json', json.dumps(st, indent=1))
     return len(open_) + len(st['notify'])
 
