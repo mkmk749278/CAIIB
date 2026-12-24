@@ -18,3 +18,4 @@
 | A08 | A cat has made itself comfortable on the red cushion; an advertisement for a Managing Director. | An old lady with a tin box; everybody looks at Mubina. | Kumaradhara Bank, Puttur; case: Pinakini Commercial Bank, Nellore: Jayaram, Bhavani |
 | A09 | Seethamma opens her biscuit tin on the counter. | The line for the nominee is still empty. | Kumaradhara Bank, Puttur; case: Hagari Commercial Bank, Ballari: Manjula, Rafiq |
 | A11 | A photograph of a red truck. | The flower seller asks if one can pay her by phone. | Kumaradhara Bank, Puttur; case: Arkavathi, Ramanagara |
+| A19 | The blue sign across the road is lit before ours, every morning. | A man with a green folder from the Grameen Bank: "Whose are we, really?" | Kumaradhara Bank; Netrani Commercial Bank, Shirali: Kaumudi, Achyuta |

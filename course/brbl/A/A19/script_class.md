@@ -1,6 +1,6 @@
-# A19 · "The Blue Sign Across the Road: State Bank of India" · CLASS EDITION (r1, with cue sheet)
+# A19 · "The Blue Sign Across the Road: State Bank of India" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet and the plan (no recalled question in the bank; facts from the SBI Act, 1955)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r1 clarity 8.5, flow 9, exam 9; every point fixed
 - Syllabus: A5.1 — State Bank of India.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Tarun, Seethamma); see `story_A.md`. Case: Netrani Commercial Bank, Shirali (Kaumudi, Achyuta).
@@ -29,7 +29,7 @@ N004 · We went to the Registrar of Companies, do you remember, with papers and 
 N005 · It took over everything from the Imperial Bank. It is a person in law. It can own things, it can go to court, and it doesn't die when its people change.
 > 2 C: "Took over the IMPERIAL BANK · body corporate, common seal, can sue and be sued"
 
-N006 · And how do you close it? Remember, for us it was the High Court. For the State Bank, the law on closing companies doesn't hold at all. Only an order of the Central Government can do it.
+N006 · And how do you close it? Remember, for us it was the High Court. For the State Bank, the law on closing companies doesn't apply at all. Only an order of the Central Government can do it.
 > 2 C: "Liquidation ONLY by order of the CENTRAL GOVERNMENT (✗ High Court ✗ NCLT)"
 
 N007 · Its head office is in Mumbai. Below it there are local head offices, in Mumbai, Kolkata, Chennai and other places. And a branch from the old Imperial days may only be closed if the RBI agrees.
@@ -65,7 +65,7 @@ N015 · Who is the exception? The Central Government itself. And whoever has pre
 N016 · Tarun asks, what happens to my twenty shares if a truck hits me? You can write in one person, as with an account. A nominee. And his word counts more than a will.
 > 3 C: "Shareholder may NOMINATE one person · overrides other laws and a will"
 
-N017 · And if a shareholder doesn't collect his dividend? After seven years it goes to the fund for investors, the IEPF. Since the change of twenty twenty-five, this holds also for the shares themselves, and for the interest and the money from bonds.
+N017 · And if a shareholder doesn't collect his dividend? After seven years it goes to the Investor Education and Protection Fund, the IEPF. Since the change of twenty twenty-five, this is also so for the shares themselves, and for the interest and the money from bonds.
 > 3 C: "Unclaimed 7 YEARS → IEPF (Investor Education and Protection Fund): DIVIDEND · since 2025 also SHARES, bond INTEREST and REDEMPTION money"
 
 N018 · A foreign fund holds twelve per cent of the State Bank. The Government holds more than half. With how much may each of them vote?
@@ -77,7 +77,7 @@ N019 · The fund with ten. The Government with everything that it has.
 
 ## The people at the top
 
-N020 · On our table there are nine chairs. On theirs one chair for the chairman, and next to it up to four managing directors. The Central Government chooses them, after asking the RBI.
+N020 · On our table there are nine chairs. Theirs is called the Central Board. There's one chair for the chairman, and next to it up to four managing directors. The Central Government chooses them, after asking the RBI.
 > 4 C: "CENTRAL BOARD: CHAIRMAN + up to 4 MANAGING DIRECTORS, appointed by Central Government in consultation with RBI"
 
 N021 · An old book also has a vice-chairman. He has been gone since twenty ten.
@@ -89,7 +89,7 @@ N022 · For how long? Up to five years at a time, and it can be renewed. If they
 N023 · The shareholders may send some people too. How many depends on how much of the bank isn't in Government hands. Up to ten per cent, two. Up to twenty-five, three. Above that, four.
 > 4 C: "ELECTED directors: outside holding up to 10% → 2 · 10 to 25% → 3 · above 25% → 4"
 
-N024 · Such a person must own shares of at least five thousand rupees, counted by the ten rupees printed on them, not by the price on the market.
+N024 · Such a person must own shares of at least five thousand rupees, counted by the ten rupees printed on them, the nominal value, not by the price on the market.
 > 4 C: "Elected director: shares of ₹5,000 NOMINAL value (✗ market value) · fit and proper"
 
 N025 · He sits for three years, and at most six years without a break. A member of Parliament may not sit there. And if somebody misses more than three meetings in a row without leave, his chair is empty.
@@ -102,7 +102,7 @@ N027 · And if it goes completely wrong? Then the Government can send the whole 
 > 4 C: "SUPERSESSION: Central Government on RBI's recommendation · 6 months, max 12 in total · Administrator: not a Government officer"
 
 N028 · How many managing directors can there be at the most? And who appoints them?
-> 4 C: "Managing Directors: maximum? · appointed by?" · H: 6 s
+> 4 C: "Managing Directors: maximum? · appointed by?" · H: 8 s
 
 N029 · Four. By the Central Government, after consulting the RBI.
 > 4 C: "4 · Central Government, consulting RBI"
@@ -110,7 +110,7 @@ N029 · Four. By the Central Government, after consulting the RBI.
 
 ## What it may do
 
-N030 · Business is business. It takes deposits and gives loans as we do. And with houses it is as strict as with us. It may only own them to work in, or for its staff to live in. If a floor is empty, it can be let.
+N030 · Business is business. It takes deposits and gives loans as we do. And with property it is as strict as with us. It may only own buildings to work in, or for its staff to live in. If a floor is empty, it can be rented out.
 > 5 C: "Business: as in ss. 5(b), 6(1) BR Act · PROPERTY: only for offices and staff homes, spare space may be LET"
 
 N031 · It can swallow other banks too. It may talk about that with another bank, if the Central Government allows it. And if the Government orders it, then it must.
@@ -119,7 +119,7 @@ N031 · It can swallow other banks too. It may talk about that with another bank
 N032 · It can pay in cash, or with its own shares, or both. And employees who sign and come along don't get compensation for losing their job, because they haven't lost it.
 > 5 C: "Paid in CASH, SHARES or both · staff who accept the new job: no retrenchment compensation"
 
-N033 · And if the State Bank lends to a company and sends its own man to that Board? He needs no shares there, and he doesn't retire by turns. He stays as long as the bank wishes.
+N033 · And if the State Bank lends to a company and sends its own man to that Board? He needs no qualification shares there, and he doesn't retire by rotation. He stays as long as the bank wishes.
 > 5 C: "SBI NOMINEE DIRECTOR on a borrower's Board: no qualification shares, no rotation"
 
 
@@ -143,7 +143,7 @@ N038 · And who decides on the dividend? With us, it's the shareholders in the m
 N039 · But since twenty ten the shareholders may do more than talk about the accounts. They adopt them. And the meeting must be held within six weeks, after the papers went out.
 > 6 C: "AGM: within 6 WEEKS of sending the accounts · shareholders discuss AND ADOPT"
 
-N040 · And whoever works there signs a paper on the first day, to keep silent about the customers. It stands in the second schedule.
+N040 · And whoever works there signs a declaration of fidelity and secrecy on the first day, to keep silent about the customers. It stands in the second schedule.
 > 6 C: "SECRECY: s. 44, declaration in the SECOND SCHEDULE · exception: credit information companies"
 
 N041 · One last pair that is easily turned round. Rules, regulations. The Central Government makes the rules. The Central Board makes the regulations, if the Government has agreed.
@@ -173,7 +173,7 @@ N047 · Question two. Kaumudi says, you can only pay us in cash. Is that right?
 N048 · No. In shares too, or both.
 > 7 C: "Cash, SBI shares, or both"
 
-N049 · Question three. Achyuta signs the new contract, and then he wants compensation because his old bank is gone.
+N049 · Question three. Achyuta signs the new contract, and then he wants compensation because his old bank is gone. Does he get it?
 > 7 C: "3. Signed the new job, wants compensation → ?" · H: 6 s
 
 N050 · He gets none. He accepted the new job in writing.
@@ -210,7 +210,7 @@ N059 · Ten per cent.
 > 8 C: "10%"
 
 N060 · Three. Who makes the regulations?
-> 8 C: "Q3. Regulations made by?" · H: 5 s
+> 8 C: "Q3. Regulations made by?" · H: 7 s
 
 N061 · The Central Board, with the sanction of the Government.
 > 8 C: "Central Board"
@@ -233,7 +233,7 @@ N065 · The Central Board.
 N066 · Look away from the screen. Our bank and theirs, three differences. What made it? Who can close it? Who decides on the dividend?
 > 9 C: "Kumaradhara Bank or SBI: made by? · closed by? · dividend?" · H: 13 s
 
-N067 · We were made by registration as a company, they by an Act. Us the High Court closes, them only the Government. With us the shareholders' meeting decides, with them the Central Board.
+N067 · We were made by registration as a company, they by an Act. Ours can be closed by the High Court, theirs only by the Government. With us the shareholders' meeting decides, with them the Central Board.
 > 9 M: "SBI Act 1955: statutory corporation, from the Imperial Bank | liquidation: Central Government | ₹5,000 crore, votes 10% | Chairman + 4 MDs, 5 years | elected 2, 3, 4 | agent of RBI | accounts 31 March, 3 months | auditors: SBI + RBI | rules: Government, regulations: Board"
 
 N068 · If you like, look at the last annual report of the State Bank, at the first pages. Count the managing directors.
