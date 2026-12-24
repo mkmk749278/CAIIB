@@ -1,0 +1,20 @@
+# The story of Module C (Laws of complaint, recovery and rights), the same in every class C01 to C31
+
+- **The place** (illustrative): the **Raichur** office of Kumaradhara Bank, between two rivers, in rice country. None of the people of Modules A and B appears.
+- **Savitri**, head of recovery. Patient and exact. She has sat on the bench outside many courts. Her line: "First be fair, then be quick." She teaches with the file open. ("she")
+- **Imran**, new officer in her team. He thinks recovery means pressure, and learns that it means notice, dates and papers. His questions and mistakes are the learner's. ("he")
+- **Shivappa**, owner of Krishna Rice Mills. An honest man in trouble: two bad seasons and one buyer who never paid. He argues, he uses his rights, he sometimes wins. Never a villain. ("he")
+- **Rukmini**, who stitches the mill's jute bags in a shed with nine women. A micro enterprise; the mill owes her money. ("she")
+- **Fathima**, the bank's lawyer, who comes when a file goes to a tribunal or a court. ("she")
+- The road: a complaint against the bank itself (C01, C02) · Rukmini's unpaid bills (C03, C04) · the mill's loan goes bad and the bank takes the security (C05 to C07) · the loan is sold to a reconstruction company (C08, C09) · the register, the penalties, the limits of the Act (C10 to C12) · the tribunal (C13 to C17) · insolvency (C18 to C23) · the bank's books in court, the people's court, the consumer (C24 to C27) · time runs out (C28, C29) · tax (C30, C31).
+
+## Rules
+- What has happened in the file today, then "what may the bank do now, and what may the borrower do?", then the rule. Both sides always have a voice.
+- A process with steps (notice, possession, sale; application, reply, order) is one road with dates on a calendar, told through Shivappa's file. Never a list of sections.
+- Definitions (SARFAESI has 27): a word comes only when the story needs it, two or three in a scene, always with the thing in somebody's hand.
+- Similar bodies and numbers (DRT, DRAT, NCLT, NCLAT, Ombudsman, commissions; 25 %, 50 %, 75 %): always side by side in one table that the learner fills from memory.
+- Only the section numbers that past questions ask for are spoken. The rest stand on the card.
+- Today's law; an old figure only as a trap, marked as old. A draft, or a point that we could not read at the source, is left out.
+- Any sum (interest on delayed payment, deposit before an appeal, days of notice, last date of limitation): a pause, the calculator keys or the calendar, the answer, a second check.
+- Nobody is shamed: no threats, no insults, no jokes about debt.
+- The 5-mark case at the end has another bank, another town, other people, and its own troubles. Real companies and real cases only where the facts name them.

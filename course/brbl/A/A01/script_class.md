@@ -1,6 +1,6 @@
 # A01 · "What a bank may do, and what makes a company a bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 draft (24 Dec 2026): Gemini r1, mended by Claude; blind listen r1 7 / 7 / exam 8 / 7, all points taken; s. 7(1) and 7(2) read in the Act** · past-question check: 37/37 covered · full mind map · machine check: PASS (full proof, `script_check.py` output, and `qid,line` / `fid,line` tables follow in `from_gemini_BRBL_SCRIPT_A01_r1_part2.md`).
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude against the Act itself (ss. 3, 5 to 9) · three fresh blind listens: 7 / 8 / exam 9, 7 / 8 / 9, then **9 / 8.5 / exam 9** (r3), its last points fixed · every past question and fact of the plan placed
 - Syllabus: A1.1, A1.2, A1.4 — statutory definition of banking, counter roles, permitted and prohibited businesses, name restriction, non-banking immovable property, and legal forms of Indian banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -95,7 +95,7 @@ N020 · Next, safe custody. Suppose a customer hands over share certificates or 
 
 > 1 C: "Safe custody: Bank = Bailee · Customer = Bailor (s. 148, Indian Contract Act, 1872)"
 
-N021 · And where valuables are entrusted under a specific trust, the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. Pawnee, pledger and mortgagee belong to loans, not to safe custody.
+N021 · Now suppose the customer hands it over with an instruction: hold these certificates for my granddaughter until she turns twenty-one. That is a specific trust, and the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. If a question leaves out bailee, trustee is the word it wants. Pawnee, pledger and mortgagee belong to loans.
 
 > 1 C: "Safe custody: Bailee (or Trustee if entrusted under a trust) · Never pawnee, pledger, or mortgagee"
 
@@ -103,7 +103,7 @@ N022 · Do not mix safe custody up with two neighbours at the counter. When the 
 
 > 1 C: "Locker: Lessor–Lessee · Pledge: Pawnor–Pawnee · Safe custody: Bailor–Bailee"
 
-N023 · One thing about these depositors still puzzles Vikrant. Every new customer at his old branch had to go through Know Your Customer, KYC for short, and Customer Due Diligence, CDD. A neighbour told him it is there so that the government can open zero-balance accounts.
+N023 · Before Vikrant leaves the deposit counter, one rule there still puzzles him. Why did every new depositor at his old branch have to go through Know Your Customer, KYC for short, and Customer Due Diligence, CDD? One customer told him it is only there so that the government can open zero-balance accounts.
 
 > 1 C: "Why does KYC / CDD exist?"
 
@@ -111,7 +111,7 @@ N024 · Not at all, says Mubina. KYC and CDD norms exist to stop banks from bein
 
 > 1 C: "KYC / CDD = prevent Money Laundering & Terrorist Financing · Zero-balance = BSBDA"
 
-N025 · Now Vikrant is back at his counter. A customer deposits fifty thousand rupees into a savings account. Who is the debtor and who is the creditor?
+N025 · Still at that counter, a customer deposits fifty thousand rupees into a savings account. Who is the debtor and who is the creditor?
 
 > 1 C: "Rs 50,000 savings deposit: who is debtor, who is creditor?" · H: 5 s
 
@@ -149,17 +149,17 @@ N033 · Then comes the hard fence in section six two. A banking company can carr
 
 > 1 C: "s. 6(2): ONLY s. 6(1) businesses, and NOTHING else"
 
-N034 · Even inside agency business under section six one b, where a bank may clear and forward goods or act as attorney for customers, there is one strict bar. A bank is expressly prohibited from acting as a managing agent, or as a secretary and treasurer, of any company.
+N034 · Even inside agency business, where a bank may clear and forward goods or act as attorney for customers, there is one strict bar. In the old days one firm could be hired to run another company from top to bottom. The law called such a firm the managing agent, or the secretary and treasurer. A bank may never take that job.
 
-> 1 C: "Agency allowed, EXCEPT: never Managing Agent, never Secretary and Treasurer (s. 6(1)(b))"
+> 1 C: "s. 6(1)(b): agency allowed · NOT managing agent, NOT secretary and treasurer of a company"
 
-N035 · Two ideas from Anasuya's list. A small chain of hotels, and a desk that advises two companies on how to merge, for a fee. Which one may the bank take up?
+N035 · Two more ideas from Anasuya's list. She wants to buy a flour mill and run it for profit, because the price is good. And she wants to collect insurance premiums for an insurer, as its agent, for a commission. Which one can the bank take up?
 
-> 1 C: "Hotels? Merger advice for a fee? Which may the bank do?" · H: 7 s
+> 1 C: "Run a flour mill? · Act as an insurer's agent?" · H: 8 s
 
-N036 · The merger advice, because the Central Government has notified it. The hotels are not on the list, and what is not on the list is closed to a bank.
+N036 · The insurance work. Doing business as somebody's agent is on the list, in clause b of section six one. Running a flour mill is not on the list, and what is not on the list is closed to a bank, however good the price.
 
-> 1 C: "Merger advice ✓ notified, s. 6(1)(o) · Hotels ✗ not on the list, s. 6(2)"
+> 1 C: "Agency for an insurer ✓ s. 6(1)(b) · Flour mill ✗ not on the list, s. 6(2)"
 
 ## The word bank on the signboard
 
@@ -175,13 +175,13 @@ N039 · First, the positive duty under section seven one. Every company carrying
 
 > 1 C: "s. 7(1) Positive duty: banking company MUST use 'bank', 'banker', or 'banking'"
 
-N040 · Then comes the ban, and it has two halves. No other company may use bank, banker or banking in its name. And under section seven two, no firm, no single person and no group of persons may use bank, banking or banking company. Her brother's Puttur Banking House is a firm, so that board has to come down.
+N040 · Then comes the ban, and it has two halves. No other company may use bank, banker or banking in its name. For everybody else, section seven two has its own three words: no firm, no single person and no group of persons may use bank, banking or banking company. Her brother's Puttur Banking House is a firm, so that board has to come down.
 
 > 1 C: "Not a bank? Then not the word. Other companies: s. 7(1), bank · banker · banking. Firms, persons, groups: s. 7(2), bank · banking · banking company"
 
-N041 · What about the small village credit societies? Section three keeps some co-operative societies outside this Act. They too must stay away from these words. And no cheque may be drawn on them; in the language of the law, they cannot be the drawee of a cheque.
+N041 · What about the small village credit societies? Section three keeps them outside this Act, but on two conditions. They must not use these words. And no cheque may be drawn on them, or, as the law says it, they must not act as the drawee of cheques.
 
-> 1 C: "s. 3 exempted co-op societies: no 'bank' words · cannot act as cheque drawee"
+> 1 C: "s. 3: societies outside the Act IF: no 'bank' words · not the drawee of cheques"
 
 N042 · Are there any exceptions to this name ban? Yes, exactly two, laid down in section seven three. First, a subsidiary of a banking company formed under section nineteen one may use the word if its name clearly shows it is a subsidiary of that bank.
 
@@ -229,7 +229,7 @@ N052 · Now slowly, because here the law surprises almost everyone. What does th
 
 > 1 C: "Careful here: what counts as 'goods' under s. 8?"
 
-N053 · Under the explanation to section eight, goods means every kind of movable property except seven excluded items. Four of them are claims on paper: stocks, shares, bills and similar instruments that a bank deals in every day, and actionable claims, which means a right to recover money from somebody.
+N053 · Under the explanation to section eight, goods means every kind of movable property except seven excluded items. Count four of them as claims on paper. One, stocks. Two, shares. Three, the bills and similar papers a bank deals in every day. And four, actionable claims, which means a right to recover money from somebody.
 
 > 1 C: "NOT 'goods' (s. 8 Explanation, 1–4): actionable claims · stocks · shares · s. 6(1)(a) instruments"
 
@@ -279,7 +279,7 @@ N063 · Now a harder one. A borrower gives up his rice mill building to Kumaradh
 
 > 1 C: "Taken from a borrower, now our own branch. Sell in 7 years?" · H: 7 s
 
-N064 · No. How the bank got the building does not matter. What matters is that the bank now needs it for its own use, and own use is outside the seven years.
+N064 · No. How the bank got the building does not matter. What matters is that the bank now needs it for its own use, and property for its own use is outside the seven-year limit.
 
 > 1 C: "No: needed for the bank's own use (s. 9)"
 
@@ -293,7 +293,7 @@ N066 · Not the same way at all, says Mubina. Every bank in India is born in one
 
 > 1 C: "Three legal forms of banks in India"
 
-N067 · First bucket: statutory bodies corporate. These banks are created directly by a special Act of Parliament. Each goes on living whoever comes and goes, which the law calls perpetual succession, and each has its own common seal, its official stamp. None of them is registered under the Companies Act.
+N067 · First bucket: statutory bodies corporate. These banks are created directly by a special Act of Parliament. Each one carries on even when all its directors and owners change, which the law calls perpetual succession. And each has its own common seal, its official stamp. None of them is registered under the Companies Act.
 
 > 1 C: "Bucket 1: Statutory bodies corporate · special Act · perpetual succession & common seal · NOT Companies Act"
 
@@ -383,13 +383,13 @@ N086 · Hemavathi is a private banking company, incorporated under the Companies
 
 N087 · Now five rapid exam-style questions on points the case did not touch. First: section five b or five c, which one defines a banking company? And must a deposit always be repayable on demand?
 
-> 1 C: "Q1. Section for banking? For banking company? Repayable only on demand?" · H: 8 s
+> 1 C: "Q1. Section for banking? For banking company? Repayable only on demand?" · H: 10 s
 
 N088 · Five c defines the company, and five b defines banking. And no, a deposit may be repayable on demand or otherwise. It only has to be money, not valuables.
 
 > 1 C: "s. 5(b) banking · s. 5(c) banking company · on demand OR otherwise · money only"
 
-N089 · Second: a customer hands sealed share certificates to a bank for safe custody. What is the bank's primary legal position, and which alternative word should you pick if bailee is not among the choices?
+N089 · Second: a customer hands sealed share certificates to a bank for safe custody. What is the bank's first legal position, and which second word do you choose when the first is not among the options?
 
 > 1 C: "Q2. Safe custody of share certificates: primary role, and fallback if 'bailee' is absent?" · H: 8 s
 
@@ -399,7 +399,7 @@ N090 · Primarily bailee under section one hundred forty-eight of the Indian Con
 
 N091 · Third: which two laws govern the business of banking in India? And what are the KYC norms really for?
 
-> 1 C: "Q3. Two primary banking laws? Why not SARFAESI? KYC vs zero-balance accounts?" · H: 9 s
+> 1 C: "Q3. Two primary banking laws? Why not SARFAESI? KYC vs zero-balance accounts?" · H: 12 s
 
 N092 · The Banking Regulation Act of nineteen forty-nine and the Reserve Bank of India Act of nineteen thirty-four. SARFAESI is only for recovery. And KYC is there to keep out money laundering and terrorist financing, not to open zero-balance accounts.
 
@@ -423,15 +423,7 @@ N096 · One, a subsidiary of a banking company formed under section nineteen one
 
 ## From memory
 
-N097 · Put the pen down and answer three quick points from memory. Which section bans trading in goods? What is the holding limit and RBI extension for non-banking immovable property? And which institution did State Bank of India take over in nineteen fifty-five?
-
-> 1 C: "1. Trading ban section? · 2. Property limit + extension? · 3. SBI took over which bank?" · H: 15 s
-
-N098 · Section eight bans trading in goods. Seven years plus up to five years by RBI under section nine. And State Bank of India took over the Imperial Bank of India.
-
-> 1 C: "s. 8 · 7 + 5 years (s. 9) · Imperial Bank of India"
-
-N099 · Now picture the whole class on one page, with five branches. First, what makes a business banking. Second, who owes whom at the counter. Third, what else a bank may do. The fourth branch holds three limits: the name on the board, the ban on trading, and seven years for a building. The fifth holds the three ways a bank is born.
+N099 · Now put the pen down and picture the whole class on one page, in five parts. First, what makes a business banking. Second, who owes whom at the counter. Third, what else a bank may do. The fourth holds three limits: the name on the board, the ban on trading, and seven years for a building. The fifth holds the three ways a bank is born.
 
 > 1 M: centre "Banking & Bank Forms" · "1. Core Definition: s.5(b) public money, lending/investment, demand or otherwise; s.5(c) excludes own-trade" · "2. Counter Roles: deposit debtor, loan creditor, safe custody bailee/trustee, KYC AML/CFT, BSBDA" · "3. Permitted Business: BR & RBI Acts, s.6(1) M&A allowed, s.6(2) fence, no managing agent/sec-treasurer" · "4. Name & Bars: s.7 'bank' + 2 exemptions, s.8 no goods (shares/bullion out), s.9 property 7+5 yrs (own use out)" · "5. Legal Forms: SBI 1955 (Imperial Bank), 1970/1980 Acts, RRB 1976, 1959 repealed 2018, Companies Act, Co-ops"
 

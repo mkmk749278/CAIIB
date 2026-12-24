@@ -1,6 +1,6 @@
 # ABFM Module C (Valuation, Mergers and Acquisitions) plans (24 Dec 2026)
 
-`../inbox/gemini_ABFM_PLAN_C1..C6_r1*.md`. **This file wins over the plans.** C04 to C16 accepted (plans C2 to C5); C01 to C03 (C1) and C17 to C20 (C6) are still being written.
+`../inbox/gemini_ABFM_PLAN_C1..C6_r1*.md`. **This file wins over the plans.** C01 to C20 accepted. C1 and C6 came last: see the last section.
 
 ## Splits
 - **C04** = steps 1 and 2 (operating profit, ROIC), then **C04b** = steps 3 to 8 (what money costs, WACC, growth).
@@ -27,3 +27,12 @@
 ## CHECK rows
 C2.1-5, C3.2-5/22/45/69/74/80/81/84, C3.3-10/13/46/55, C3.4-3, C3.5-2: the recalled key or data is wrong; our answers stand and the slip goes in as a trap.
 MOVE: B2.1-32 stays in C07; D6.1-19 in C08; C5.1-44 to C14; C5.3-6/7/9 to C19; C2.4-69 and C2.4-75 to C04b.
+
+## C1 and C6 (accepted 24 Dec 2026, evening)
+- Every question of the module now has its class (B2.1-32 stands under C2 in our bank: the plan C3 teaches relative P/E, B2 teaches interest cover).
+- **C01** = steps 1 to 4 (what value means, the three roads), **C01b** = steps 5 to 8 (road one: assets). **C19** = steps 1 to 4 (the table, price, payment, permissions), **C19b** = steps 5 to 8 (Income-tax Act, 2025). C02, C03, C17, C18, C20 stay single.
+- Kudla in C01 to C03: the plan has book equity ₹22 crore. **Use the one set above in every class**: recompute C01's net asset value and EVA before the script (C01 sums: 32 + 6 + 4 - 2 = ₹40 crore, ₹40 a share; EVA = 6 - 40 x 12 % = ₹1.20 crore).
+- **C20 and C19's homework**: the plan's "RBI bars banks from funding share buyouts" is the old rule. Akash's answer: "Since 2026 a bank may, but the buyer needs a net worth of ₹500 crore. Malnad has ₹200 crore. So not us." Step 3, trap 4 and step 6's link follow this. The old ban is taught as the old answer.
+- C03's three-year figures and C05's must agree; Periyar is used in BRBL too: new name. IRAC-type tax sections (52, 70, 73, 77, 90, 112, 116, 117 of the 2025 Act): number on the card, only the exam's ones in the voice.
+- C18: buy-back through the open market (SEBI, August 2026) and C19: CCI deal value line ₹2,000 crore: check at the source at year end.
+

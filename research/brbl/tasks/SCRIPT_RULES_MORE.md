@@ -17,3 +17,8 @@
 15. **A check is never the example just taught.** Not the same thing with the question mark added, and not a rule spoken one line before. Give a new small case in which the learner has to use the rule. (A listener found four such "echo" checks in one class.)
 16. **Section and clause numbers**: say one only when the exam asks for that number, one in a sentence. All the others stand on the card. Every law word (specie, drawee, actionable claim) gets its plain meaning the first time.
 17. **Never write notes for test makers into the voice**: "near miss", "never pick", "wrong key", "bogus swap". Say what people mix up and how to tell the two apart.
+18. **Ask only what an ear can hold.** One question asks for one or two things. Never "match these four with those four" aloud: ask one pair, and let the answer name the rest. A question on two things gets 8 seconds or more, on three things 10 or more.
+19. **Never ask for a name that has not been taught.** And never put the answer inside the question ("which word if bailee is not among the choices?").
+20. **Say every short form in full the first time, with what it is** (MRP is a price to an Indian ear until you say Material Requirements Planning, the software that tells a factory what to order).
+21. **The case has its own troubles.** Not the story's scenes with new names: other people, another place, and different events that need the same rule.
+22. **The last third needs the story too.** When many small topics come at the end, one person must need each of them. No row of headings, and no list of more than four spoken in one breath.

@@ -26,7 +26,7 @@ N004 · Harsha leans across the desk and guesses that Mr. Deshmukh kept a thicke
 
 > 1 C: "Harsha's guess: a thicker rulebook"
 
-N005 · Not a chance, says Ketan. The first boss loved stopwatches, the second loved team chats, and the third looked straight out of the window.
+N005 · Not a chance, says Ketan. The first kind loved stopwatches, the second loved team chats, and this one looked straight out of the window.
 
 > 1 C: "Boss 1: stopwatch · Boss 2: team chats · Boss 3: window"
 
@@ -34,13 +34,13 @@ N006 · Start with that salary-day queue at Belgaum, Ketan says. Mr. Deshmukh sa
 
 > 1 C: "Mr. Deshmukh timing arrivals on a squared sheet · Belgaum"
 
-N007 · That habit of solving decisions with numbers grew out of World War Two, when planners needed to move supplies and ships under tight limits. Scholars call it the Quantitative School, or Management Science.
+N007 · That habit of solving decisions with numbers grew out of World War Two, when planners needed to move supplies and ships under tight limits. Scholars call it the Quantitative School. Many books call the whole school Management Science too.
 
 > 1 C: "Quantitative School (Management Science) · World War II origin"
 
-N008 · Harsha asks what sits under that label. Ketan taps the first box on his notepad: Operations Research, or Management Science, which uses linear programming, queuing models, and simulation to find the best mathematical choice.
+N008 · Harsha asks what sits under that label. Ketan taps the first box on his notepad: Operations Research. It uses linear programming, which finds the best mix when money and staff are limited. It uses queuing models for waiting lines, and simulation, which is a trial run on the computer.
 
-> 1 C: "Branch 1: Management Science / Operations Research (LP, queuing, simulation)"
+> 1 C: "Branch 1: Operations Research / Management Science (linear programming, queuing, simulation)"
 
 N009 · Then Ketan taps the second box: Operations Management, which focuses on turning raw inputs like cash, forms, and staff hours into smooth goods and services for customers.
 
@@ -50,7 +50,7 @@ N010 · Ranjani points to the blinking screen beside Harsha and names the third 
 
 > 1 C: "Branch 3: MIS (live dashboards & decision alerts)"
 
-N011 · Every one of those three branches runs the same engine, Ketan adds. It builds mathematical and statistical models, tests hypotheses, and runs controlled experiments before committing the bank's money.
+N011 · All three boxes run on the same engine, Ketan adds: a model built with mathematics and statistics. Mr. Deshmukh would say, I think a second counter cuts the queue by half. That guess is a hypothesis. Then he opened the second counter on Mondays only and compared the days. That is a controlled experiment.
 
 > 1 C: "Engine: math/statistical models · hypotheses · controlled experiments"
 
@@ -82,7 +82,7 @@ N018 · Meanwhile, Mr. Deshmukh treated Belgaum as an open system, pulling in fr
 
 > 1 C: "Open system · Katz & Kahn (1966) building on Ludwig von Bertalanffy"
 
-N019 · Watch the loop they traced: inputs like people, money, and information enter the bank, move through interdependent throughput processes, leave as outputs, and return as feedback that adjusts the next round.
+N019 · Watch the loop they traced. Inputs come in: people, money, information. The branch works on them, and because each desk depends on the next, the books call this the interdependent throughput process. Services go out as outputs. And what customers say comes back as feedback for the next round.
 
 > 1 C: "Open-system loop: inputs → throughput → outputs → feedback"
 
@@ -122,47 +122,55 @@ N028 · Ketan writes two contemporary ideas beside Systems and Contingency. Firs
 
 > 1 C: "Contemporary: TQM (continuous process-wide quality improvement)"
 
-N029 · Next comes Peter Senge's Learning Organization, where teams practise continuous adaptive and generative learning across five disciplines: Personal Mastery, Mental Models, Shared Vision, Team Learning, and Systems Thinking. Never file TQM or Senge under the Classical School.
+N029 · Next comes Peter Senge's Learning Organization. Its teams correct their mistakes, which is adaptive learning, and they also invent new ways to work, which is generative learning.
 
-> 1 C: "Peter Senge · Learning Organization (5 disciplines) · Contemporary, not Classical"
+> 1 C: "Peter Senge · Learning Organization · adaptive (correct) + generative (create)"
 
-N030 · Ketan wipes the whiteboard clean and hands Harsha a marker. Time for a quick timeline game: put eight famous milestones in exact order of publication.
+N029a · Senge asks for five habits, Ketan says. Personal Mastery means each one keeps improving. Mental Models means questioning our old beliefs. Shared Vision is one goal that everybody wants. Team Learning is thinking together. And Systems Thinking joins them all, because it sees the whole branch and not one desk.
+
+> 1 C: "5 disciplines: Personal Mastery · Mental Models · Shared Vision · Team Learning · Systems Thinking"
+
+N029b · TQM and Senge came long after Taylor and Fayol, Ketan says, so the books keep them apart, as contemporary ideas.
+
+> 1 C: "TQM · Senge = Contemporary, not Classical"
+
+N030 · You have now met all three kinds of boss, Ketan says, so let us put both classes on one line. He wipes the whiteboard clean and hands Harsha a marker.
 
 > 1 C: "Timeline game: 8 milestones in chronological order"
 
-N031 · Harsha starts confidently with the early trio: Frederick Winslow Taylor in nineteen eleven with Principles of Scientific Management, Henri Fayol in nineteen sixteen as founder of modern management methods, and Max Weber in nineteen twenty-two on Bureaucracy.
+N031 · Harsha starts with the three from the clock side. Taylor in nineteen eleven. Fayol in nineteen sixteen. Weber in nineteen twenty-two.
 
 > 1 C: "1911 Taylor · 1916 Fayol · 1922 Weber"
 
-N032 · Next on the line, Ketan adds Elton Mayo and the Hawthorne Studies, running from nineteen twenty-four to nineteen thirty-two. Notice how Taylor wrote Principles of Scientific Management, not Fayol.
+N032 · Next to them goes the family side, says Ketan: the Hawthorne Studies, from nineteen twenty-four to nineteen thirty-two, with Elton Mayo.
 
-> 1 C: "1924–1932 Elton Mayo / Hawthorne Studies · Taylor ≠ Fayol"
+> 1 C: "1924–1932 Hawthorne Studies · Elton Mayo (from 1927)"
 
-N033 · Then Harsha pauses and accidentally writes Frederick Herzberg before Abraham Maslow. Ketan chuckles and flips the two arrows with a red stroke.
+N033 · Then come four names about people and their goals. You will study them properly later in this module; today only their order matters. Harsha writes Herzberg first. Ketan chuckles and puts Maslow ahead of him.
 
-> 1 C: "Harsha swaps Herzberg before Maslow · Ketan corrects"
+> 1 C: "Order: Maslow → Drucker → Herzberg → McGregor"
 
-N034 · Maslow comes first in nineteen forty-three with the Hierarchy of Needs, Ketan says. Then Peter Drucker brings Management by Objectives in nineteen fifty-four.
+N034 · Maslow comes first, in nineteen forty-three, with the Hierarchy of Needs. Eleven years later, in nineteen fifty-four, Peter Drucker gives us Management by Objectives: the boss and the officer set the goals together.
 
 > 1 C: "1943 Maslow · 1954 Peter Drucker (MBO)"
 
-N035 · Only after Drucker do we reach Frederick Herzberg's Two-Factor Theory in nineteen fifty-nine, popularised later in nineteen sixty-eight, followed by Douglas McGregor's Theory X and Theory Y in nineteen sixty.
+N035 · Then two books in two years. Frederick Herzberg has his Two-Factor Theory in nineteen fifty-nine. Douglas McGregor follows in nineteen sixty, with Theory X and Theory Y.
 
-> 1 C: "1959 Herzberg (popularised 1968) · 1960 McGregor Theory X & Y"
+> 1 C: "1959 Herzberg Two-Factor (popularised 1968) · 1960 McGregor Theory X & Y"
 
-N036 · Ranjani covers the board with a newspaper. Between Maslow's pyramid and Herzberg's two factors, she says, one more milestone was born. Whose was it, and in which year?
+N036 · Ranjani covers the board with a newspaper and makes two claims. One, Drucker wrote before Maslow. Two, McGregor wrote after Herzberg. Which claim is right?
 
-> 1 C: "Between Maslow (1943) and Herzberg (1959): who, when?" · H: 6 s
+> 1 C: "Drucker before Maslow? · McGregor after Herzberg?" · H: 11 s
 
-N037 · Yes, Peter Drucker in nineteen fifty-four. Now Ranjani pulls the Hubballi blinds all the way open so the team can stare straight at modern banking outside.
+N037 · Only the second. McGregor came in nineteen sixty, one year after Herzberg. Drucker, in nineteen fifty-four, came eleven years after Maslow. Now Ranjani pulls the blinds all the way open. Mr. Deshmukh always looked out of the window, she says. What would he see there today?
 
-> 1 C: "Answer: Peter Drucker (1954) · Opening the Hubballi blinds"
+> 1 C: "✗ Drucker (1954) after Maslow (1943) · ✓ McGregor (1960) after Herzberg (1959)"
 
-N038 · Four core modern forces press on every firm today: globalisation, rapid technological change, workforce diversity, and ethics with corporate social responsibility.
+N038 · Harsha looks out and names what he sees. Foreign banks: that is globalisation. Phones that change every year: technology. Customers and staff of every age and place: diversity. And people who ask whether we are honest: ethics, with corporate social responsibility. These are the four core forces.
 
 > 1 C: "4 core modern forces: globalisation · tech · diversity · ethics/CSR"
 
-N039 · In Indian banking, Ketan adds three daily pressures: digital disruption, regulatory compliance, and talent retention. Keep external macro forces like globalisation and regulation separate from internal ones like diversity and ethics.
+N039 · And which of them come from outside the bank? Globalisation and regulation, says Ketan. Diversity and ethics we can shape from the inside. Indian banks feel three more pressures every day: digital rivals, compliance, and good people leaving.
 
 > 1 C: "Indian banking: digital disruption · compliance · talent · macro vs internal"
 
@@ -170,7 +178,7 @@ N040 · Harsha watches two rate alerts pop up on his phone and mutters that bank
 
 > 1 C: "Harsha guesses Value/Automation · Ketan corrects with VUCA"
 
-N041 · Four words for a rough sea, says Ranjani: Volatility, Uncertainty, Complexity and Ambiguity. A bank in such a sea needs leaders who can turn quickly and still stay honest. And look closely at the letters. V is not Value and A is not Automation, though test papers offer both.
+N041 · Four words for a rough sea, says Ranjani: Volatility, Uncertainty, Complexity and Ambiguity. A bank in such a sea needs leaders who can turn quickly and still stay honest. So your V was wrong, Harsha, and so was your A.
 
 > 1 C: "VUCA: Volatility · Uncertainty · Complexity · Ambiguity"
 
@@ -178,27 +186,31 @@ N042 · When Ranjani sends an officer to coordinate with a partner desk in Singa
 
 > 1 C: "Global manager: hard skills + soft people skills + cross-cultural adaptability"
 
-N043 · Harsha drafts a quick cultural comparison sheet for the Singapore desk and accidentally slips Span of Control inside the table. Ketan crosses it out with a grin.
+N043 · What does cross-cultural mean in daily work? Ranjani gives him Geert Hofstede's list. In one country nobody questions the boss, and in another everybody does. That is Power Distance. In one place people say I, in another they say we: Individualism versus Collectivism.
 
-> 1 C: "Harsha slips Span of Control into cultural dimensions · Ketan flags"
+> 1 C: "Hofstede: Power Distance · Individualism vs Collectivism"
 
-N044 · Geert Hofstede's cultural framework uses four original dimensions: Power Distance, Individualism versus Collectivism, Uncertainty Avoidance, and Masculinity versus Femininity. Later scholars added Long-Term Orientation and Indulgence versus Restraint. Span of Control is an organising term, never a Hofstede dimension.
+N044 · Some teams want every rule written down before they start. That is Uncertainty Avoidance. Some prize winning, and some prize care: Masculinity versus Femininity. Those are the four original dimensions.
 
-> 1 C: "Hofstede: 4 original + 2 later dimensions · Span of Control excluded"
+> 1 C: "Hofstede: Uncertainty Avoidance · Masculinity vs Femininity = 4 original"
 
-N045 · Outside the window, technology keeps reshaping the bank. The Internet, automation, and MRP link global supply chains, empower informed customers, and force firms to analyse huge piles of business data.
+N044a · Two were added later. Does a team save for tomorrow or spend today? Long-Term Orientation. Does it enjoy itself freely or hold back? Indulgence versus Restraint. Harsha adds Span of Control to the list, and Ketan crosses it out. That is only how many people report to one manager.
 
-> 1 C: "Tech disruption: Internet, automation, MRP, big data"
+> 1 C: "+ Long-Term Orientation · Indulgence vs Restraint · ✗ Span of Control"
 
-N046 · Demographics shift just as fast. Ageing populations, urbanisation, and changing values open fresh markets and diversity challenges, just as declining millennial car ownership helped spark car-sharing businesses.
+N045 · Back at the window, Harsha points to a pump factory that borrows from us. Its computer tells it what to order and when. That software is Material Requirements Planning, MRP for short, and it is not the price on a packet. Add the Internet and automation, and one small factory is linked with suppliers across the world, and with huge piles of data.
+
+> 1 C: "Technology: Internet · automation · MRP = Material Requirements Planning · big data"
+
+N046 · Then look at the people on the street, Ranjani says. They grow older, move to cities, and want other things. Many young people no longer care to own a car, so car-sharing became a business. And what happens to our car loans then?
 
 > 1 C: "Sociocultural/demographic shifts · millennial car-sharing example"
 
-N047 · Then Ranjani turns to trust. Ethical standards draw heavily from Philosophy, govern human conduct, give a basis for legitimate authority, and link rewards fairly to performance.
+N047 · And would all these people trust us, asks Harsha, if we only chased profit? That is where ethics comes in, says Ranjani. It draws on Philosophy, the study of right and wrong. It guides how people behave, makes authority feel legitimate, and links rewards fairly to performance.
 
 > 1 C: "Ethics: Philosophy link · legitimate authority · fair reward-performance"
 
-N048 · On the planet side, sustainability moves firms away from volatile fossil fuels toward renewable energy, recycling, and lower carbon footprints. Look at LEGO investing in bio-based plastics to control long-term raw-material costs.
+N048 · The same street also has to stay fit to live in, says Ketan. Sustainability moves firms from fossil fuels to renewable energy, recycling, and a lower carbon footprint. It can be good business too. LEGO is investing in plastics made from plants, partly to control its long-term cost of raw material.
 
 > 1 C: "Sustainability: renewables, recycling, lower carbon · LEGO bio-based plastics"
 
@@ -206,19 +218,19 @@ N049 · That ties straight into the Triple Bottom Line, or TBL, which measures b
 
 > 1 C: "Triple Bottom Line (TBL/3BL): People, Planet, Profit"
 
-N050 · Finally, corporate social responsibility creates value for society through eco-friendly production, underprivileged employment, education, and community healthcare. Two classic Indian benchmarks are Tata Steel ISO fourteen thousand and one and ITC e-Choupal.
+N050 · And what a company gives back to society is corporate social responsibility: cleaner production, jobs for the underprivileged, education, and health care. Two Indian examples are worth remembering. Tata Steel follows ISO fourteen thousand and one, the world standard for managing the environment. ITC runs e-Choupal, where village farmers see prices on the Internet and sell directly.
 
 > 1 C: "CSR benchmarks: Tata Steel ISO 14001 · ITC e-Choupal"
 
-N051 · Let us test every idea in a fresh five-mark case. Picture Mahananda Commercial Bank in Malda, run by branch head Nitish, operations lead Subodh, and young officer Sanjana.
+N051 · The window has shown us a lot. Now let us see whether you can use it, in a fresh five-mark case. Come to Malda, to Mahananda Commercial Bank. Nitish is the branch head, Subodh runs operations, and Sanjana is the young officer.
 
 > 1 C: "5-Mark Case: Mahananda Commercial Bank, Malda · Nitish, Subodh, Sanjana"
 
-N052 · Salary-day queues double overnight, a rival launches a zero-fee app, an RBI digital circular lands, and Malda handles both a silk-town tech desk and a rural trader desk.
+N052 · It is mango season. Lorries block the road, traders want cash before sunrise, and a silk exporter wants everything done on his phone. A flood warning is on the radio too.
 
-> 1 C: "Case scene: queue surge · rival app · RBI circular · two desks"
+> 1 C: "Mango season · traders want cash early · silk exporter wants phone banking · flood warning"
 
-N053 · Case question one: Subodh builds a queuing simulation and runs controlled trials, yet a tired clerk keeps dropping speed all afternoon. Which core weakness of the Quantitative School just appeared?
+N053 · Case question one: Subodh's computer model tells him exactly how many cash vans to hire, and the number is right. Yet the vans leave late, because two cashiers have quarrelled and will not speak to each other. Which core weakness of the Quantitative School just appeared?
 
 > 1 C: "Case Q1 · pause for learner" · H: 5 s
 
@@ -226,7 +238,7 @@ N054 · It ignores non-quantifiable human and behavioural variables such as moti
 
 > 1 C: "Case Q1 answer: ignores human/behavioural variables"
 
-N055 · Case question two: Nitish refuses to keep the branch shut tight and actively imports customer feedback and digital tools to stop steady deposit outflow. Which Systems Theory term describes arresting decay this way?
+N055 · Case question two: every evening Nitish sits with the traders, takes in their complaints, and brings back new ideas and new tools, and deposits stop falling. Which Systems Theory term describes this way of stopping decay?
 
 > 1 C: "Case Q2 · pause for learner" · H: 5 s
 
@@ -234,7 +246,7 @@ N056 · That is negative entropy, or negentropy, inside an open system. Positive
 
 > 1 C: "Case Q2 answer: negative entropy (negentropy)"
 
-N057 · Case question three: Sanjana clears normal vouchers smoothly all morning, yet politely declines an irregular oral order to skip verification. Whose theory explains why her obedience stops there?
+N057 · Case question three: Sanjana readily stays late, sorts old files, and counts stamps when asked. But when a senior tells her to put yesterday's date on a receipt, she says no. Whose theory explains why her obedience stops there?
 
 > 1 C: "Case Q3 · pause for learner" · H: 5 s
 
@@ -242,7 +254,7 @@ N058 · Chester Barnard's Acceptance Theory of Authority and zone of indifferenc
 
 > 1 C: "Case Q3 answer: Chester Barnard / zone of indifference"
 
-N059 · Case question four: Nitish uses one deposit pitch for silk-town engineers and a completely different one for rural traders. Which school of management thought supports that choice?
+N059 · Case question four: Nitish opens a cash counter at five in the morning for the mango traders and gives the silk exporter a relationship officer on video call. Which school of management thought supports two such different answers?
 
 > 1 C: "Case Q4 · pause for learner" · H: 5 s
 
@@ -258,29 +270,29 @@ N062 · Triple Bottom Line, measuring People, Planet, and Profit together. Pure 
 
 > 1 C: "Case Q5 answer: Triple Bottom Line (People, Planet, Profit)"
 
-N063 · Back in Hubballi, Ketan taps the desk for six brisk past-paper style rounds on points neither the checks nor Malda touched.
+N063 · Back in Hubballi, Ketan taps the desk. Six quick questions, he says, and some of them reach back to the previous class.
 
 > 1 C: "6 quick questions · untouched A02b ground"
 
-N064 · Round one asks Ketan for a cross-school match: pair Classical and Neoclassical with Systems and Quantitative using production or informal groups or external environment or mathematical models.
+N064 · Round one, from Ranjani: which school looks at informal groups and motivation, and which one looks at the environment outside?
 
-> 1 C: "Q1 · cross-school match" · H: 8 s
+> 1 C: "Q1 · informal groups? · outside environment?" · H: 10 s
 
-N065 · Harsha answers briskly: Classical covers production and centralisation with error rectification. Neoclassical covers motivation and informal groups. Systems covers open external interaction. Quantitative uses mathematical and statistical models.
+N065 · Neoclassical for informal groups, Harsha answers, and Systems for the environment outside. And the other two? Classical looks at production and centralisation, and corrects errors. Quantitative works with mathematical and statistical models.
 
 > 1 C: "Q1 answer: Classical · Neoclassical · Systems · Quantitative"
 
-N066 · Round two from Ranjani matches thinkers to ideas: link Taylor and Fayol and Weber and Mayo with Follett and Barnard and Gulick and Simon.
+N066 · Round two, from the previous class and this one: who gave us integration, the win-win way out of a quarrel? And who gave us the zone of indifference?
 
-> 1 C: "Q2 · thinker-concept match" · H: 8 s
+> 1 C: "Q2 · integration? · zone of indifference?" · H: 8 s
 
-N067 · Ketan ticks them off: Taylor means Scientific Management and Fayol fourteen principles. Weber means bureaucracy and Mayo human relations. Follett covers conflict integration while Barnard covers zone of indifference. Gulick brings four Ps and Simon brings proverbs.
+N067 · Follett for integration, and Barnard for the zone of indifference. The other names of the previous class stand on the board. Stop the video for a moment and say one line for each of them.
 
-> 1 C: "Q2 answer: 8 thinker-concept pairs"
+> 1 C: "Taylor: Scientific Management · Fayol: 14 principles · Weber: bureaucracy · Mayo: human relations · Gulick: 4 Ps · Simon: proverbs"
 
 N068 · Round three from Harsha: who developed the Learning Organization framework, and which broad family holds both it and TQM?
 
-> 1 C: "Q3 · Learning Organization" · H: 5 s
+> 1 C: "Q3 · Learning Organization" · H: 7 s
 
 N069 · Ranjani smiles: Peter Senge developed the Learning Organization framework. Both it and TQM belong to Contemporary management approaches, never to the Classical School.
 
@@ -294,19 +306,19 @@ N071 · Focus on motivation does not belong inside the Quantitative School, Hars
 
 > 1 C: "Q4 answer: focus on motivation excluded"
 
-N072 · Round five from Ranjani: which two words are commonly slipped in as false choices for VUCA, and which organising term does not belong inside Hofstede's cultural dimensions?
+N072 · Round five, from Ranjani: in VUCA, what do the V and the A stand for? And is Span of Control one of Hofstede's cultural dimensions?
 
-> 1 C: "Q5 · VUCA & Hofstede distractors" · H: 5 s
+> 1 C: "Q5 · V? A? · Span of Control in Hofstede?" · H: 10 s
 
-N073 · Ketan nods: Value and Automation, sitting where Volatility and Ambiguity should be, and Span of Control is an organising term rather than a Hofstede cultural dimension.
+N073 · Volatility and Ambiguity, says Ketan, not value and automation. And no, Span of Control is an organising term: how many people report to one manager.
 
 > 1 C: "Q5 answer: Value/Automation · Span of Control"
 
-N074 · Round six from Harsha: who applied Bertalanffy's open-systems ideas in The Social Psychology of Organizations in nineteen sixty-six, and which two Indian CSR benchmarks belong in your notes?
+N074 · Round six, from Harsha: which two writers took the open-systems idea into their book of nineteen sixty-six, and which Indian company is known for e-Choupal?
 
-> 1 C: "Q6 · Katz & Kahn + Indian CSR" · H: 5 s
+> 1 C: "Q6 · Katz & Kahn + Indian CSR" · H: 11 s
 
-N075 · Daniel Katz and Robert Kahn in nineteen sixty-six, Ranjani answers, paired with Tata Steel ISO fourteen thousand and one and ITC e-Choupal as the two Indian CSR benchmarks.
+N075 · Daniel Katz and Robert Kahn, in The Social Psychology of Organizations, Ranjani answers. And e-Choupal belongs to ITC, while Tata Steel is the one known for ISO fourteen thousand and one.
 
 > 1 C: "Q6 answer: Katz & Kahn (1966) · Tata Steel · ITC e-Choupal"
 
