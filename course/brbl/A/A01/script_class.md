@@ -1,6 +1,6 @@
 # A01 · "What a bank may do, and what makes a company a bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 draft (24 Dec 2026): Gemini r1, some lines mended by Claude; blind listen r1 sent** · past-question check: 37/37 covered · full mind map · machine check: PASS (full proof, `script_check.py` output, and `qid,line` / `fid,line` tables follow in `from_gemini_BRBL_SCRIPT_A01_r1_part2.md`).
+- Status: **c2 draft (24 Dec 2026): Gemini r1, mended by Claude; blind listen r1 7 / 7 / exam 8 / 7, all points taken; s. 7(1) and 7(2) read in the Act** · past-question check: 37/37 covered · full mind map · machine check: PASS (full proof, `script_check.py` output, and `qid,line` / `fid,line` tables follow in `from_gemini_BRBL_SCRIPT_A01_r1_part2.md`).
 - Syllabus: A1.1, A1.2, A1.4 — statutory definition of banking, counter roles, permitted and prohibited businesses, name restriction, non-banking immovable property, and legal forms of Indian banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -69,13 +69,13 @@ N014 · Keep them apart with one plain hook: b for business, meaning banking, an
 
 > 1 C: "b = business (banking) · c = company (banking company) · not s. 2"
 
-N015 · Let us check that right away. A local arecanut merchant accepts cash deposits from neighbours every harvest solely to buy his own crop for resale. Is he carrying on banking?
+N015 · Here is one to think about. A jeweller in Puttur takes people's gold ornaments, keeps them for a year, and gives them back with a small gift. Is he accepting deposits as a bank does?
 
-> 1 C: "Merchant takes public deposits to buy his own crop. Banking?" · H: 5 s
+> 1 C: "A jeweller keeps gold ornaments for a year: banking?" · H: 6 s
 
-N016 · No. He is financing his own trade, not taking deposits for lending or investment, so the explanation to section five c keeps him outside banking.
+N016 · No. A deposit in this Act is a deposit of money. Ornaments are not money, so this is not banking, whatever else it may be.
 
-> 1 C: "No: financing own trade is excluded (s. 5(c) Explanation)"
+> 1 C: "No: only deposits of MONEY count"
 
 ## Who owes whom at the counter
 
@@ -95,7 +95,7 @@ N020 · Next, safe custody. Suppose a customer hands over share certificates or 
 
 > 1 C: "Safe custody: Bank = Bailee · Customer = Bailor (s. 148, Indian Contract Act, 1872)"
 
-N021 · And where valuables are entrusted under a specific trust, the bank acts as a trustee. So if a question on safe custody does not offer the word bailee, the answer is trustee, never pawnee, pledger or mortgagee.
+N021 · And where valuables are entrusted under a specific trust, the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. Pawnee, pledger and mortgagee belong to loans, not to safe custody.
 
 > 1 C: "Safe custody: Bailee (or Trustee if entrusted under a trust) · Never pawnee, pledger, or mortgagee"
 
@@ -103,7 +103,7 @@ N022 · Do not mix safe custody up with two neighbours at the counter. When the 
 
 > 1 C: "Locker: Lessor–Lessee · Pledge: Pawnor–Pawnee · Safe custody: Bailor–Bailee"
 
-N023 · Vikrant brings up one more counter puzzle. At his old branch, every new customer had to complete Know Your Customer, KYC for short, and Customer Due Diligence, CDD. A neighbour told him KYC exists so the government can open zero-balance accounts.
+N023 · One thing about these depositors still puzzles Vikrant. Every new customer at his old branch had to go through Know Your Customer, KYC for short, and Customer Due Diligence, CDD. A neighbour told him it is there so that the government can open zero-balance accounts.
 
 > 1 C: "Why does KYC / CDD exist?"
 
@@ -111,7 +111,7 @@ N024 · Not at all, says Mubina. KYC and CDD norms exist to stop banks from bein
 
 > 1 C: "KYC / CDD = prevent Money Laundering & Terrorist Financing · Zero-balance = BSBDA"
 
-N025 · Quick counter check before we move on. A customer walks into Vikrant's counter and deposits fifty thousand rupees into a savings account. Who is the debtor and who is the creditor?
+N025 · Now Vikrant is back at his counter. A customer deposits fifty thousand rupees into a savings account. Who is the debtor and who is the creditor?
 
 > 1 C: "Rs 50,000 savings deposit: who is debtor, who is creditor?" · H: 5 s
 
@@ -121,11 +121,11 @@ N026 · The bank is the debtor, because it owes the money back, and the customer
 
 ## What else a bank may do
 
-N027 · We now know what core banking is and what happens at the counter. Next, Anasuya wants to know what side services Kumaradhara Bank can earn fees from, and which main laws stand over banking business in India.
+N027 · Anasuya is already thinking of side income: guarantees, gold, advice for a fee. Mubina asks her to wait one minute. Before the side business, which laws stand over a bank at all?
 
-> 1 C: "Which main laws govern banking? What side businesses are allowed?"
+> 1 C: "Which laws stand over a bank?"
 
-N028 · First, the two primary laws that govern the business of banking in India are the Banking Regulation Act of nineteen forty-nine and the Reserve Bank of India Act of nineteen thirty-four.
+N028 · Two laws govern the business of banking in India: the Banking Regulation Act of nineteen forty-nine and the Reserve Bank of India Act of nineteen thirty-four.
 
 > 1 C: "Two primary laws: Banking Regulation Act, 1949 · RBI Act, 1934"
 
@@ -133,7 +133,7 @@ N029 · Vikrant wants to add a third, the SARFAESI Act of two thousand two. Mubi
 
 > 1 C: "SARFAESI Act, 2002 = security enforcement & recovery (not general banking governance)"
 
-N030 · Now for the side services. Under section six one of the Banking Regulation Act, a bank may carry on a specific list of permitted ancillary businesses alongside banking.
+N030 · Now to Anasuya's side income. Under section six one of the Banking Regulation Act, a bank may carry on a specific list of permitted ancillary businesses alongside banking.
 
 > 1 C: "s. 6(1) BR Act: listed ancillary businesses"
 
@@ -153,17 +153,17 @@ N034 · Even inside agency business under section six one b, where a bank may cl
 
 > 1 C: "Agency allowed, EXCEPT: never Managing Agent, never Secretary and Treasurer (s. 6(1)(b))"
 
-N035 · Test that fence for Anasuya. Can Kumaradhara Bank run a chain of hotels on the side, or accept appointment as secretary and treasurer of a sister company?
+N035 · Two ideas from Anasuya's list. A small chain of hotels, and a desk that advises two companies on how to merge, for a fee. Which one may the bank take up?
 
-> 1 C: "Run a hotel chain? Act as secretary and treasurer? Allowed?" · H: 6 s
+> 1 C: "Hotels? Merger advice for a fee? Which may the bank do?" · H: 7 s
 
-N036 · Neither. A hotel chain is outside the exhaustive list of section six one, so section six two bars it. And acting as secretary and treasurer is expressly barred under section six one b.
+N036 · The merger advice, because the Central Government has notified it. The hotels are not on the list, and what is not on the list is closed to a bank.
 
-> 1 C: "Neither: hotels barred by s. 6(2) · secretary & treasurer barred by s. 6(1)(b)"
+> 1 C: "Merger advice ✓ notified, s. 6(1)(o) · Hotels ✗ not on the list, s. 6(2)"
 
 ## The word bank on the signboard
 
-N037 · We have checked the business list; now Mubina points straight back at that blue wooden signboard leaning against the wall. Anasuya wants to hang Kumaradhara Bank outside today, and her brother already runs a partnership firm called Puttur Bankers down the street.
+N037 · We have checked the business list; now Mubina points straight back at that blue wooden signboard leaning against the wall. Anasuya wants to hang Kumaradhara Bank outside today, and her brother already runs a partnership firm called Puttur Banking House down the street.
 
 > 1 C: "The signboard rule: s. 7 of the BR Act"
 
@@ -175,11 +175,11 @@ N039 · First, the positive duty under section seven one. Every company carrying
 
 > 1 C: "s. 7(1) Positive duty: banking company MUST use 'bank', 'banker', or 'banking'"
 
-N040 · Second comes the ban under section seven two. No non-banking company and no firm or individual or group of individuals may use the words bank or banking or banking company in its name for carrying on any business. That stops Anasuya's brother's firm immediately.
+N040 · Then comes the ban, and it has two halves. No other company may use bank, banker or banking in its name. And under section seven two, no firm, no single person and no group of persons may use bank, banking or banking company. Her brother's Puttur Banking House is a firm, so that board has to come down.
 
-> 1 C: "s. 7(2) Ban: no non-banking company, firm, individual, or group may use 'bank', 'banking', or 'banking company'"
+> 1 C: "Not a bank? Then not the word. Other companies: s. 7(1), bank · banker · banking. Firms, persons, groups: s. 7(2), bank · banking · banking company"
 
-N041 · Likewise, co-operative societies that are exempted from the Act under section three must not use these words in their name, and they cannot act as the drawee of a cheque.
+N041 · What about the small village credit societies? Section three keeps some co-operative societies outside this Act. They too must stay away from these words. And no cheque may be drawn on them; in the language of the law, they cannot be the drawee of a cheque.
 
 > 1 C: "s. 3 exempted co-op societies: no 'bank' words · cannot act as cheque drawee"
 
@@ -187,17 +187,17 @@ N042 · Are there any exceptions to this name ban? Yes, exactly two, laid down i
 
 > 1 C: "s. 7(3) Exemption 1: a bank's s. 19(1) subsidiary whose name shows it is a subsidiary"
 
-N043 · Second, an association of banks formed to protect their mutual interests may use it, provided it is registered as a non-profit company under section twenty-five of the Companies Act of nineteen fifty-six, or section eight of the Companies Act of twenty thirteen.
+N043 · Second, an association that banks form to protect their common interests, if it is registered as a non-profit company. In the old Companies Act of nineteen fifty-six that was section twenty-five. In today's Act, of twenty thirteen, it is section eight.
 
 > 1 C: "s. 7(3) Exemption 2: non-profit association of banks (s. 25 Companies Act 1956 / s. 8 Companies Act 2013)"
 
-N044 · Check one sharp corner of section seven. A co-operative society exempted under section three wants to print the word banking on its board and pay cheques drawn on itself. Does the law allow that?
+N044 · Say Kumaradhara Bank later opens a small subsidiary to sell shares, and calls it Kumaradhara Bank Securities Limited. The subsidiary takes no deposits. May it carry the word bank?
 
-> 1 C: "s. 3 exempted co-op society: use 'banking' and act as cheque drawee?" · H: 5 s
+> 1 C: "Kumaradhara Bank Securities Ltd, no deposits. May it use the word?" · H: 6 s
 
-N045 · No. Exempted co-operative societies under section three are barred from using those words and cannot act as cheque drawees.
+N045 · Yes. It is a subsidiary of a bank, and its name shows whose subsidiary it is. That is the first of the two exceptions.
 
-> 1 C: "No: neither the word nor acting as cheque drawee"
+> 1 C: "Yes: s. 7(3), a bank's subsidiary whose name shows it"
 
 ## Why a bank cannot trade in goods
 
@@ -229,11 +229,11 @@ N052 · Now slowly, because here the law surprises almost everyone. What does th
 
 > 1 C: "Careful here: what counts as 'goods' under s. 8?"
 
-N053 · Under the explanation to section eight, goods means every kind of movable property except seven excluded items. Four of them are financial claims and securities: actionable claims, stocks, shares, and the instruments listed in section six one a.
+N053 · Under the explanation to section eight, goods means every kind of movable property except seven excluded items. Four of them are claims on paper: stocks, shares, bills and similar instruments that a bank deals in every day, and actionable claims, which means a right to recover money from somebody.
 
 > 1 C: "NOT 'goods' (s. 8 Explanation, 1–4): actionable claims · stocks · shares · s. 6(1)(a) instruments"
 
-N053a · The other three excluded items are money, bullion, and specie. Because all seven are excluded from goods, section eight does not stop a bank from dealing in them.
+N053a · The other three are money, bullion, and specie, which is money in coins. Because all seven are excluded from goods, section eight does not stop a bank from dealing in them.
 
 > 1 C: "NOT 'goods' (s. 8 Explanation, 5–7): money · bullion · specie"
 
@@ -275,13 +275,13 @@ N062 · Put sections eight and nine side by side once so you never mix them up. 
 
 > 1 C: "s. 8 = movable goods (trading ban) · s. 9 = immovable property (7 + 5 years; own use exempt)"
 
-N063 · Let us check that exemption. Kumaradhara Bank buys a two-storey building in Puttur to house its own head office. Must it sell that building within seven years?
+N063 · Now a harder one. A borrower gives up his rice mill building to Kumaradhara Bank. Two years later the bank moves its own branch into it. Must that building still be sold within seven years?
 
-> 1 C: "Building bought for the bank's own head office: 7-year limit?" · H: 5 s
+> 1 C: "Taken from a borrower, now our own branch. Sell in 7 years?" · H: 7 s
 
-N064 · No. Immovable property required for the bank's own use is exempt from the seven-year limit under section nine.
+N064 · No. How the bank got the building does not matter. What matters is that the bank now needs it for its own use, and own use is outside the seven years.
 
-> 1 C: "No: property for the bank's own use is exempt"
+> 1 C: "No: needed for the bank's own use (s. 9)"
 
 ## Three legal ways a bank is born
 
@@ -297,7 +297,7 @@ N067 · First bucket: statutory bodies corporate. These banks are created direct
 
 > 1 C: "Bucket 1: Statutory bodies corporate · special Act · perpetual succession & common seal · NOT Companies Act"
 
-N068 · Three families of banks sit in this first bucket. One: State Bank of India, SBI, constituted as a statutory body corporate under the State Bank of India Act of nineteen fifty-five, to carry on banking and take over the undertaking of the Imperial Bank of India. Never say it took over RBI.
+N068 · Three families of banks sit in this first bucket. One: State Bank of India, SBI, constituted as a statutory body corporate under the State Bank of India Act of nineteen fifty-five, to carry on banking and take over the undertaking of the Imperial Bank of India. Imperial Bank, not RBI; the two are easily mixed up.
 
 > 1 C: "1a. SBI · SBI Act, 1955 · took over Imperial Bank of India (not RBI)"
 
@@ -305,7 +305,7 @@ N069 · One short warning for older books: State Bank Associate or Subsidiary Ba
 
 > 1 C: "Old book trap: SBI (Subsidiary Banks) Act, 1959 was repealed in 2018 (Act 30 of 2018)"
 
-N070 · Two in this bucket: nationalised banks, legally called corresponding new banks. They were constituted directly on the commencement of the Banking Companies Acquisition and Transfer of Undertakings Acts of nineteen seventy and nineteen eighty, listed in the First Schedule, with no Memorandum of Association filed.
+N070 · Two in this bucket: nationalised banks, legally called corresponding new banks. An ordinary company begins with a paper that its founders sign and file, the Memorandum of Association. These banks have none. Two Acts created them, in nineteen seventy and nineteen eighty, and the list at the back of each Act, the First Schedule, names them.
 
 > 1 C: "1b. Nationalised banks (corresponding new banks) · 1970 & 1980 Acts · no Memorandum of Association"
 
@@ -317,7 +317,7 @@ N072 · Second bucket: banking companies. Private sector banks, foreign banks, S
 
 > 1 C: "Bucket 2: Private · Foreign · Small Finance · Payments · Local Area Banks"
 
-N072a · Every bank in this bucket is incorporated under the Companies Act and licensed by RBI under section twenty-two of the Banking Regulation Act. Never say a private bank is registered under the Banking Regulation Act; it is only licensed under it.
+N072a · Every bank in this bucket is incorporated under the Companies Act and licensed by RBI under section twenty-two of the Banking Regulation Act. So two laws, two jobs: registered under the Companies Act, licensed under the Banking Regulation Act.
 
 > 1 C: "Incorporated under Companies Act · licensed by RBI u/s 22 BR Act (not registered under BR Act)"
 
@@ -343,7 +343,7 @@ N077 · Proposal one, from Giridhar: buy and resell five hundred tonnes of cotto
 
 > 1 C: "1. Cotton bales vs gold bullion under s. 8?" · H: 8 s
 
-N078 · Reject the cotton bales, and allow the gold bullion. Cotton bales are movable goods, so trading in them is barred by section eight. Gold bullion is expressly excluded from goods under the explanation to section eight, and dealing in bullion is allowed under section six one. The near miss is treating both as barred goods.
+N078 · Reject the cotton bales, and allow the gold bullion. Cotton bales are movable goods, so trading in them is barred by section eight. Gold bullion is expressly excluded from goods under the explanation to section eight, and dealing in bullion is allowed under section six one. If you barred both, look again at the word goods.
 
 > 1 C: "Cotton bales: barred (goods) · Gold bullion: allowed (excluded from 'goods' in s. 8)"
 
@@ -363,9 +363,9 @@ N082 · Under section nine, the limit is seven years from acquisition. RBI may e
 
 > 1 C: "Limit: 7 years · RBI extension: up to 5 years · may deal to facilitate disposal"
 
-N083 · Proposal four: a relative of a promoter runs a partnership firm and wants to name it Hemavathi Bankers and Financers. Can the board allow that?
+N083 · Proposal four: a relative of a promoter runs a partnership firm and wants to name it Hemavathi Banking and Finance. Can the board allow that?
 
-> 1 C: "4. Relative's partnership firm named 'Hemavathi Bankers and Financers'. Allowed?" · H: 6 s
+> 1 C: "4. Relative's partnership firm named 'Hemavathi Banking and Finance'. Allowed?" · H: 6 s
 
 N084 · No. Under section seven two, no firm, individual, or group of individuals may use bank, banking, or banking company in its name, and a relative's firm fits neither of the two exemptions in section seven three. Do not confuse it with a bank's own section nineteen one subsidiary.
 
@@ -373,7 +373,7 @@ N084 · No. Under section seven two, no firm, individual, or group of individual
 
 N085 · Fifth question for the board's record: how was Hemavathi Commercial Bank Limited legally created, compared to a nationalised bank?
 
-> 1 C: "5. Private bank vs nationalised bank: how is each created?" · H: 8 s
+> 1 C: "5. Private bank vs nationalised bank: how is each created?" · H: 11 s
 
 N086 · Hemavathi is a private banking company, incorporated under the Companies Act and licensed by RBI under section twenty-two. A nationalised bank is a statutory body corporate created directly under the nineteen seventy or nineteen eighty Nationalisation Acts, with no Memorandum of Association. Do not say a private bank is registered under the Banking Regulation Act.
 
@@ -415,7 +415,7 @@ N094 · The nineteen fifty-nine Subsidiary Banks Act is outdated; it was repeale
 
 N095 · Fifth: name the two entities that are statutorily exempt from the section seven restriction on using the word bank.
 
-> 1 C: "Q5. Two entities exempt from the s. 7 name ban?" · H: 8 s
+> 1 C: "Q5. Two entities exempt from the s. 7 name ban?" · H: 12 s
 
 N096 · One, a subsidiary of a banking company formed under section nineteen one whose name shows it is a subsidiary of that bank. Two, an association of banks for mutual interest protection registered as a non-profit company under section twenty-five of the nineteen fifty-six Companies Act or section eight of the twenty thirteen Companies Act.
 
