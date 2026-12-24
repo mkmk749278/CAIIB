@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One bank of distinct recalled questions, and one table of all facts, for a subject: python3 -I tools/research/bank.py abfm|brbl
 Reads research/<s>/recalls/recalls_*.csv and the fact tables in research/<s>/inbox; writes recalls/bank.csv (qid, how many sources and exams) and facts_all.csv (fid)."""
-import csv, glob, io, re, sys, collections
+import csv, glob, os, io, re, sys, collections
 S = sys.argv[1]; R = f'research/{S}/'
 ids = dict(re.findall(r'(?m)^- ([A-D]\d+\.\d+)\s+(.*)', open(R + 'syllabus_official.md', encoding='utf-8').read()))
 key = lambda i: (i[0], *map(int, i[1:].split('.')))
@@ -62,5 +62,11 @@ try:   # corrections by Claude, with the reason: fid,first_words,point,other,tra
 except FileNotFoundError: X = {}
 for d in F:
     if d['fid'] in X: d.update({c: X[d['fid']][c] for c in ('point', 'other', 'trap')})
+# SOURCES: a better source and quote for a fact (fact_sources.csv); opened ones only replace
+sp = f'research/{S}/fact_sources.csv'
+if os.path.exists(sp):
+    G = {r['fid']: r for r in csv.DictReader(open(sp)) if r['check'] in ('library', 'page', 'not opened')}
+    for d in F:
+        if d.get('fid') in G: d['source'], d['quote'] = G[d['fid']]['source'], G[d['fid']]['quote']
 w = csv.DictWriter(open(R + 'facts_all.csv', 'w', encoding='utf-8'), fieldnames=['fid', 'syllabus_id', 'point', 'source', 'quote', 'other', 'trap', 'file']); w.writeheader(); w.writerows(F)
 print(S, len(rows), 'recalls ->', len(out), 'distinct', dict(sorted(collections.Counter(o['syllabus_id'][0] for o in out).items())), '| facts', len(F), dict(sorted(collections.Counter(d['syllabus_id'][0] for d in F).items())), '| no fact', [i for i in ids if not c[i]], '| fewer than 3 facts', sum(0 < c[i] < 3 for i in ids))
