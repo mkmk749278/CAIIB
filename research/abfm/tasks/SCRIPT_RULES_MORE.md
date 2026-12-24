@@ -9,3 +9,8 @@
 7. Law with several limits: first the one big limit, then the smaller ones inside it, then a check where the learner must tell the two approvals apart. Say "the bank that gave the loan", not "the bank".
 8. Pauses: one answer 5 s, two answers 8 to 9 s, a whole list 15 s, a sum 8 to 10 s.
 9. Teacher's words, not book idioms: no "a small knot", "belongs to POLC", "six things hang on it".
+10. **A thinker is met through what somebody does.** First the boss, the clerk or the customer does it, in one or two lines with a name and a place. Then "that is exactly what Taylor wrote in nineteen eleven". Never a paragraph that begins with a scholar and a book.
+11. **More than about eight new names in one class is two classes.** Say so and split.
+12. The words "exam", "examiner", "trap" and "remember" together not more than six times in a class. A trap is shown by a person who falls into it.
+13. No line that begins "First … Second … Third …" with three new terms in it: one term, one picture, one line.
+14. At least every fourth line somebody in the story speaks, asks, objects or does something.
