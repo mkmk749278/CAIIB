@@ -13,10 +13,13 @@ for paper in {r['paper'] for r in P}:
     for r in (x for x in P if x['paper'] == paper):
         o = by.get(r['fid'])
         if not o: c['no such fid'] += 1; continue
+        o['today'] = r['verdict'].strip() + (' ' + r['section'].strip() if r['section'].strip().startswith('COMING') else '')
+        if r['verdict'].strip() == 'SAME': c['SAME'] += 1; continue
+        if r['verdict'].strip() == 'NOTFOUND': c['NOTFOUND'] += 1; o['check'] = 'drop'; continue  # no official text says it: never taught
         q = norm(r['quote']); inact = len(q.split()) > 3 and q in ACT; page = len(q.split()) > 3 and any(q in t for t in PAGES)
         k = 'ok' if inact or page else 'web'; c[r['verdict'], k] += 1
         if k == 'web': lost.append((paper, r['fid'], r['verdict'], r['quote'][:70], r['source'][:60]))
         if not r['quote'].strip(): o['point'] = r['point']; continue  # a rule or form only: our old source stays
         o.update(document='income_tax_act_2025_full.txt' if inact else r['source'], section=r['section'], point=r['point'], quote=r['quote'], check=k)
-    w = csv.DictWriter(f.open('w', newline=''), list(F[0])); w.writeheader(); w.writerows(F)
+    w = csv.DictWriter(f.open('w', newline=''), list(F[0]) + ([] if 'today' in F[0] else ['today'])); w.writeheader(); w.writerows(F)
 print(dict(c)); [print(*x) for x in lost]
