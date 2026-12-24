@@ -1,6 +1,6 @@
-# B01 · "A Bag on the Counter: What Money Laundering Is" · CLASS EDITION (r1, with cue sheet)
+# B01 · "A Bag on the Counter: What Money Laundering Is" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 9 / 9 (r1); every point fixed
 - Syllabus: B1.1, B1.2 — Prevention of Money Laundering Act, 2002: offence, proceeds of crime, attachment, presumptions; punishment.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he); see `story_B.md`. Case: Maravanthe Commercial Bank, Kundapura (Shobha, Salman).
@@ -143,7 +143,7 @@ N038 · If papers are found with somebody, it is presumed that they are his and 
 N039 · And bail? The offence is cognizable and non-bailable. He only gets out if the public prosecutor was heard, and the court believes that he's probably not guilty and won't do it again.
 > 6 C: "COGNIZABLE, NON-BAILABLE · TWIN CONDITIONS for bail: prosecutor heard + court satisfied"
 
-N040 · The court can be milder with some. With a woman, somebody under sixteen, somebody ill. And if it's less than one crore.
+N040 · The court can be milder on bail with some. With a woman, somebody under sixteen, somebody ill. And if it's less than one crore.
 > 6 C: "Relaxation: under 16 · woman · sick or infirm · less than ₹1 CRORE"
 
 N041 · And can the policeman from the harbour station investigate it? No. Only if the Central Government has allowed it specially.
@@ -176,7 +176,7 @@ N048 · If they confirm it, the attachment goes on during the investigation, up 
 N049 · And the family that lives in the flat? Must they get out on the first day? No. As long as it is only provisional, they may go on living there.
 > 7 C: "Provisional attachment: the person may go on ENJOYING immovable property"
 
-N050 · One hundred and eighty, thirty, thirty, three hundred and sixty-five. Which number belongs to the complaint?
+N050 · One hundred and eighty, within thirty, at least thirty, and three hundred and sixty-five. Which one belongs to the complaint?
 > 7 C: "180 · 30 · 30 · 365 → complaint within?" · H: 5 s
 
 N051 · Thirty days.
@@ -194,7 +194,7 @@ N053 · The same for somebody who out of spite tells lies, so that another perso
 N054 · And if you're summoned, and don't come or don't answer? Five hundred to ten thousand rupees, each time.
 > 8 C: "s. 63(2): refusing to answer, disobeying summons → ₹500 to ₹10,000 per default"
 
-N055 · If a company does it, whoever was in charge is guilty as well, unless he knew nothing of it, or had taken all care.
+N055 · If a company commits the offence, whoever was in charge is guilty as well, unless he knew nothing of it, or had taken all care.
 > 8 C: "s. 70, COMPANY: the person in charge is deemed guilty, unless no knowledge or due diligence"
 
 N056 · And if another law says something different? This Act goes first. Section seventy-one.

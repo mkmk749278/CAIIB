@@ -1,6 +1,6 @@
-# B04 · "Is That Really Him? The Customer behind the Customer" · CLASS EDITION (r1, with cue sheet)
+# B04 · "Is That Really Him? The Customer behind the Customer" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: B1.11, B1.12 — PMLA: verification of the identity of clients; maintenance of identity records.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Yusuf (compliance, he); see `story_B.md`. Case: Mulki Merchants Bank, Mulki (Yamuna, Ronald).
@@ -14,7 +14,7 @@
 N001 · The man on the photo has a beard and thick glasses. The man at the counter has neither. It's me, he says, and laughs, I got married.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Nikhil compares ears. Leelavathi has once told him that ears don't change.
+N002 · Nikhil compares ears. Leelavathi once told him that ears don't change.
 > 1 S: an identity card and a face
 
 N003 · Is it him? With one man, that's soon done. But what if a company stands at the counter? A company has no ears. Then you must look for the human being behind it.
@@ -77,7 +77,7 @@ N019 · A son gets exactly ten per cent from a trust. An uncle owns exactly ten 
 N020 · The son. The uncle doesn't. Ten or more, against more than ten.
 > 3 C: "TRUST ≥ 10% ✓ · COMPANY > 10% ✗"
 
-N021 · And once it was asked which of these are right. Company more than ten. Partnership more than fifteen. Association more than fifteen. Trust ten or more.
+N021 · And once these four lines stood there. Which one is wrong? Company more than ten. Partnership more than fifteen. Association more than fifteen. Trust ten or more.
 > 3 C: "Which is wrong? company > 10 · partnership > 15 · association > 15 · trust ≥ 10" · H: 9 s
 
 N022 · The partnership. It is at ten since twenty twenty-three.
@@ -122,7 +122,7 @@ N032 · And somebody who sits on a ship and opens the account with an O-T-P on t
 N033 · Not more than one lakh in it. Not more than two lakh coming in within a year. Loans of sixty thousand a year. And after one year at the latest, he must be properly identified.
 > 5 C: "Balance ₹1 LAKH · credits ₹2 LAKH a year · term loans ₹60,000 a year · full CDD within 1 YEAR"
 
-N034 · Properly is possible by video too. The officer sees him live, on the screen. V-C-I-P.
+N034 · It can be done by video too, the video-based customer identification process. The officer sees him live, on the screen. V-C-I-P.
 > 5 C: "VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP): equal to face to face"
 
 N035 · His Aadhaar file for it may be at most three working days old. And the recordings stay in India.

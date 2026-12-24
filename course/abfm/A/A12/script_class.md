@@ -1,6 +1,6 @@
-# A12 · "Four Empty Chairs: What Staffing Really Is" · CLASS EDITION (r1, with cue sheet)
+# A12 · "Four Empty Chairs: What Staffing Really Is" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r2 clarity 8.5, flow 9, exam 9; every point fixed
 - Syllabus: A4.1 to A4.6 — Staffing: functions, objectives, nature, facets, significance, system approach.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan); see `story_A.md`. Case: Markandeya Commercial Bank, Khanapur (Vidya, Sameer).
@@ -41,7 +41,7 @@ N008 · Where does it stand in the row of functions? You need planning first, an
 N009 · It is about people, and not about machines. A machine is not offended. And it always looks ahead, to the people whom you will need in three years.
 > 2 C: "Nature: PEOPLE-CENTRED · pervasive · continuous · future-oriented …"
 
-N010 · And you cannot simply copy it from another town. It depends on how many people look for work there, on the law, on the technology and on your own good name. And you need a little of many sciences for it, how people think and what labour law says.
+N010 · And you cannot simply copy it from another town. It depends on how many people look for work there, on the law, on the technology and on your own good name. And you draw on several fields for it, like how people think and what labour law says.
 > 2 C: "… DYNAMIC, situational (labour market, law, technology, image) · MULTIDISCIPLINARY (psychology, sociology, economics, law)"
 
 N011 · Staffing is done by the HR department, once, when a company begins. How many mistakes are in this sentence?
@@ -56,13 +56,13 @@ N012 · Two. Every manager does it, and it never stops.
 N013 · Ranjani does not write an advertisement. She takes two sheets of paper. On the first one she writes the work. So many customers, so many loan files, so many hours. And from that, how many people this work needs, and what they must be able to do.
 > 3 C: "WORKLOAD analysis: how many, and what kind, we NEED (demand)"
 
-N014 · On the second one, she writes whom she has today. That is the other analysis, and the two names sound nearly the same. Work-load, what we need. Work-force, what we have.
+N014 · On the second one, she writes whom she has today. That is the other analysis, and the two names sound nearly the same. Workload analysis, what we need. Workforce analysis, what we have.
 > 3 C: "WORKFORCE analysis: how many, and what kind, we HAVE (supply)"
 
 N015 · Lay one over the other, and you see it. In her offices she has forty-one people, and the work needs forty-five. So four are missing. But not the same four. Nobody needs the clerk in Gadag any more, since they have the new software. Instead she needs a second loan officer.
 > 3 C: "Needs 45 · has 41 → short of 4 · but another KIND: no clerk, one more loan officer"
 
-N016 · That is a good reason for two sheets. Too few people, and the queue goes out into the street. But too many is bad as well. They cost money, and they get in each other's way.
+N016 · That is a good reason for two sheets. Too few people, understaffed, and the queue goes out into the street. But overstaffed is bad as well. They cost money, and they get in each other's way.
 > 3 C: "UNDERSTAFFING: work disturbed · OVERSTAFFING: high cost, idle people → aim: OPTIMUM use"
 
 N017 · Look at a branch. The work needs twelve people, and it has fifteen. Which analysis gave you the twelve? And what is this branch, over or under?
@@ -158,7 +158,7 @@ N042 · And it is expensive. You pay for the search, and you pay for the trainin
 N043 · Now the aim of staffing. It fits into one sentence, and the exam words it in many ways. The right person, on the right chair, at the right time. And the right number of them.
 > 7 C: "OBJECTIVE: right person · right job · right time · right number"
 
-N044 · You also want that they are happy, and that they are good. Both. One who is happy but cannot do it is of no use to you. And one who can do it but is not happy will be in Pune next year.
+N044 · You also want them to be happy, and good at their work. Both. One who is happy but cannot do it is of no use to you. And one who can do it but is not happy will be in Pune next year.
 > 7 C: "SATISFIED and SATISFACTORY workforce: motivated AND competent"
 
 N045 · How do you keep them happy? With fair judgement. Whoever works well should see that somebody noticed. If the favourite of the boss gets the bonus, all others stop trying, even with a good salary.
@@ -173,7 +173,7 @@ N047 · And one day Ranjani will retire. Who will sit on her chair then? If you 
 N048 · Why do people talk so much about it today? Another bank can buy the same computers, and it can rent the shop next door. But not your people. That is why they call it human capital, and it is hard to copy.
 > 7 C: "SIGNIFICANCE: HUMAN CAPITAL = competitive advantage, hard to imitate"
 
-N049 · And the machines do not make it smaller. The more technology there is, and the bigger the organisation, the more you need people who really can do something.
+N049 · And machines do not reduce its importance. The more technology there is, and the bigger the organisation, the more you need capable people.
 > 7 C: "More important because of: new technology · larger organisations · complex human behaviour"
 
 N050 · A bank has no plan for who comes after its treasury head. One day he has a heart attack, and for four weeks nobody may sign. What was missing here?
@@ -197,7 +197,7 @@ N054 · Many forget the step in the middle. They put an advertisement in the pap
 N055 · And the organisation has windows, it is an open system. What happens outside comes in. How many people look for work, what the law says, what machines there are. So it is an open system.
 > 8 C: "OPEN SYSTEM: labour market, unemployment, law, politics, technology influence it"
 
-N056 · And inside, one part must talk with the other. The appraisal says, she is weak in Excel. Then the training must hear of it. If the appraisal only lies in a drawer, you could have saved yourself the work. This is the feedback.
+N056 · And inside, one part must talk with the other. The appraisal says, she is weak in Excel. Then the training department must hear of it. If the appraisal only lies in a drawer, you could have saved yourself the work. This is the feedback.
 > 8 C: "FEEDBACK: appraisal → training, career planning, rewards, redesign of work · no part works alone"
 
 N057 · And it must fit with the money too. You cannot plan for ten new officers, if the budget pays for six.
@@ -206,7 +206,7 @@ N057 · And it must fit with the money too. You cannot plan for ten new officers
 N058 · A bank writes good appraisals every year, and puts them into a cupboard. The training department sends everybody to the same course. What would the systems approach say?
 > 8 C: "Appraisals in a cupboard · same course for everybody → what is missing?" · H: 7 s
 
-N059 · The feedback is missing. The one part does not know what the other has found out.
+N059 · The feedback is missing. One part does not know what the other has found out.
 > 8 C: "Feedback loop: appraisal → training"
 
 
@@ -290,7 +290,7 @@ N083 · Transfer.
 
 ## In the empty room
 
-N084 · Look away from the screen, and think of the first morning of a new colleague. Which three steps of staffing has she behind her, and which three are still to come?
+N084 · Look away from the screen, and think of the first morning of a new colleague. Which three steps of staffing are already behind her, and which three are still to come?
 > 11 C: "The 6 steps?" · H: 12 s
 
 N085 · Behind her are planning, recruitment and selection. Still to come are placement, orientation and training.

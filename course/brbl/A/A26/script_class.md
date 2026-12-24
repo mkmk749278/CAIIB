@@ -23,7 +23,7 @@ N003 · Of a hundred rupees that came in, we had to put away more than half. Int
 N004 · Then the country nearly ran out of foreign money. And after that everything was changed. Banks, loans, the interest of the RBI, the markets, and foreign exchange. These are our five stops today.
 > 1 C: "Reforms: 1. BANKS · 2. PRUDENTIAL rules and pricing · 3. MONETARY POLICY · 4. MARKETS · 5. FOREIGN EXCHANGE"
 
-N005 · In the exam somebody asked, which fields were reformed after nineteen ninety-one? The four stood there one by one. It is all of them.
+N005 · In the exam somebody asked, which fields were reformed after nineteen ninety-one? Four of these stood there as options, and the answer was all of them.
 > 1 C: "Monetary policy, banking, forex, capital market → ALL reformed"
 
 
@@ -74,10 +74,10 @@ N018 · Today, on top of the nine there is a cushion of two and a half. So eleve
 N019 · And what does a loan cost? Once the banks were free, each one named its best rate. But nobody could check it. So the measuring rod was changed four times. You must know the order.
 > 3 C: "Loan pricing: the benchmark changed 4 times"
 
-N020 · In two thousand three the prime lending rate. In twenty ten the base rate. In twenty sixteen the M-C-L-R, by what new money costs the bank. And in twenty nineteen the outside benchmark, mostly the repo rate.
+N020 · In two thousand three the prime lending rate. In twenty ten the base rate. In twenty sixteen the marginal cost of funds based lending rate, the M-C-L-R, by what new money costs the bank. And in twenty nineteen the outside benchmark, mostly the repo rate.
 > 3 C: "BPLR (2003) → BASE RATE (July 2010) → MCLR (April 2016) → EBLR, external benchmark (October 2019)"
 
-N021 · With each step the customer could see a bit more. That's the red thread.
+N021 · With each step the customer could see a bit more. That's the common thread.
 > 3 C: "Each step: more transparent"
 
 N022 · M-C-L-R, base rate, external benchmark, prime lending rate. Put them in order.
@@ -104,7 +104,7 @@ N028 · Justice Srikrishna.
 
 ## Six people decide about the interest
 
-N029 · In Seetharam's time, one man decided about the RBI's interest rate, the Governor. Today there are six. A committee under Urjit Patel had proposed it in twenty fourteen.
+N029 · In Seetharam's time, one man decided about the RBI's interest rate, the Governor. Today there are six. The Monetary Policy Committee, in short M-P-C. A committee under Urjit Patel had proposed it in twenty fourteen.
 > 4 C: "URJIT PATEL Committee, 2014 → inflation target + MONETARY POLICY COMMITTEE (MPC)"
 
 N030 · First they need an aim. Prices are to rise by four per cent a year. Two more or two less is still all right. So from two to six.
@@ -152,7 +152,7 @@ N042 · How did the Government get money in Seetharam's days, when it had none? 
 N043 · In nineteen ninety-seven that was stopped. Now there is only a small advance, for a short time and with a limit. Ways and means advances.
 > 5 C: "1997: AD HOC TREASURY BILLS ✗ → WAYS AND MEANS ADVANCES (WMA) with a limit"
 
-N044 · And since April two thousand six the RBI may no longer buy Government bonds directly when they come out. A law about saving forbids it, the F-R-B-M Act.
+N044 · And since April two thousand six the RBI may no longer buy Government bonds directly when they come out. A law about the Government's deficit forbids it, the Fiscal Responsibility and Budget Management Act, in short F-R-B-M.
 > 5 C: "FRBM Act, 2003: from 1 APRIL 2006 RBI does NOT buy in the PRIMARY auction of Government securities"
 
 N045 · After that, trade itself changed. Primary dealers since nineteen ninety-five. A screen on which nobody sees who is trading, N-D-S O-M. And the clearing house that stands between all of them, C-C-I-L.
@@ -182,7 +182,7 @@ N051 · Ways and means advances.
 N052 · On the last pages Seetharam becomes quieter. My cousin went to jail for a while, he says. Because of ninety dollars in a sock.
 > 6 S: a sock, some banknotes
 
-N053 · In those days, the law was called FERA, of nineteen seventy-three. Foreign money was rare, and whoever had some was half a thief.
+N053 · In those days, the law was called FERA, the Foreign Exchange Regulation Act of nineteen seventy-three. Foreign money was rare, and whoever had some was half a thief.
 > 6 C: "FERA, 1973: control, CRIMINAL offence"
 
 N054 · In four steps it became free. In March nineteen ninety-two there were two rates at once. Of a hundred dollars earned, forty at the RBI's rate, and sixty at the market's. It was called LERMS.
@@ -197,7 +197,7 @@ N056 · Four thousand times twenty-six, one lakh four thousand. Six thousand tim
 N057 · A year later there was one rate, from the market. And in August nineteen ninety-four trade, travel and studies became free. The current account.
 > 6 C: "MARCH 1993: one MARKET rate · AUGUST 1994: CURRENT ACCOUNT convertible (IMF Article VIII)"
 
-N058 · And the fourth step was the new law, FEMA. Made in nineteen ninety-nine, in force since the first of June two thousand. It doesn't want to guard dollars, but to make trade easier.
+N058 · And the fourth step was the new law, FEMA. Now with the word management in it, not regulation. Made in nineteen ninety-nine, in force since the first of June two thousand. It doesn't want to guard dollars, but to make trade easier.
 > 6 C: "FEMA, 1999: in force 1 JUNE 2000 · to FACILITATE trade and payments"
 
 N059 · And jail? A mistake with dollars is now a civil matter. You pay. At most three times the sum. If you can't say the sum, two lakh. And for each day that it goes on, five thousand.
@@ -278,7 +278,7 @@ N081 · Four. LERMS, how much at the RBI's rate?
 N082 · Forty per cent.
 > 8 C: "40%"
 
-N083 · Five. From when on was ninety days the rule for banks?
+N083 · Five. Since when was ninety days the rule for banks?
 > 8 C: "Q5. 90-day norm for banks from?" · H: 5 s
 
 N084 · March two thousand and four.

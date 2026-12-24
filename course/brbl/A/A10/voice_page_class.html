@@ -1,0 +1,150 @@
+<title>A10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Dubai, or the kitchen + The name on the line + Room for four + A chain cannot be cut + Before the locker is opened + And the finance company? + Case: Manjira Commercial Bank, Bidar + Five on the stairs + Without the form (N001–N071)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N071", "text": "Seethamma has sat down again on the stairs. Venkatesh is in Dubai, and he telephones on Sundays. Vanaja lives with me, she cooks, and she knows which tablet is for the morning. Whom do I write on the line? Leave it empty, says Anasuya, then the law will find somebody. Yes, says Mubina, it will. But it takes two years, and meanwhile they bring you papers with stamps, and Vanaja stands at our counter and cries. So why is there such a line at all? For how many people is there room? And does the money really belong to the one whose name stands there? That is our class, and it is a short one. Let us begin with the last question, because even good officers get it wrong. Seethamma writes Vanaja. One day she is gone. Vanaja comes with the death certificate, and we pay her fourteen thousand rupees, without a court and without a lawyer. Is the bank finished with it now? Yes. It has paid the right person, and nobody can ask for the money a second time. In the language of the law, the bank is discharged. And is it Vanaja's own money now? Not just because of that. If Venkatesh has a right to half of it as a son, he keeps this right. But he must talk to his sister about it, and not to us. So the nominee is a hand that receives. And whom may you write there? Only a person of flesh and blood. Not a temple, not a trust, and not a company. Seethamma has a third idea. My little granddaughter is six, can I write her? Yes. But if something happens while she is still a child, who will receive the money for her? So you also name an adult, who receives it until she is grown up. A depositor has named his brother. After his death, the brother gets the money, and he says to the widow, it is mine now, the bank gave it to me. Is he right? No. The bank is out of it, but the widow keeps her right against him. For many years there was exactly one line, and one name. Venkatesh or Vanaja, you had to decide, and there were families that did not speak with each other any more. That was changed. Since the first of November twenty twenty-five, there is room for four. That is asked in nearly every exam now, simply as a number. Four. And if an old key says one, you know from when it is. The other parts of the amending Act of twenty twenty-five began on another day, on the first of August. And the nomination began on the first of November. They like to mix up the two. Now how do you put four names on it? There are two ways, and the whole class hangs on them. The first way is called simultaneous, all at the same time. Vanaja gets sixty per cent, and Venkatesh forty. And together it must be a hundred. Not ninety, and not left empty, as if everybody then gets the same. If somebody writes four names and no shares, the form goes back. The second way is one after the other, like a queue. First Vanaja. Only if she is no longer alive, it is Venkatesh's turn. If he is not there either, the third one. This is called successive. So in the queue nobody shares. One gets everything, the first one who is still alive. A man writes, first my wife, then my son, then my daughter. When he dies, his wife is not alive any more. The son and the daughter are. Who gets what? The son gets everything. And another one writes, wife fifty, son thirty, daughter thirty. All at the same time. That makes a hundred and ten. It is not possible. We had two other things in the tin box. The gold chain, which we keep for her. And perhaps a locker one day. Can she say, forty per cent of the chain for Venkatesh? How would you do that, with a saw? You can divide money. A chain or a locker you cannot divide. So here there is only the queue, one after the other. Up to four names here too. This is the difference that brings the mark. Money, both ways. Things, only the queue. They also ask for the section numbers. For deposits it is forty-five ZA. For articles in safe custody, forty-five ZC. And for the locker, forty-five ZE. One paper asked for the number of nominees under section forty-five Z. That is not quite right. Forty-five Z is about giving back paid cheques. But they want to hear four. One customer has three wishes. Four people for his fixed deposit, with forty, thirty, twenty and ten. Four people at the same time for his locker. And his own private company for the things in safe custody. What do you accept? Only the first. The shares make a hundred. The locker allows only the queue. And a company is not a person of flesh and blood. Now the day has come, and the nominee stands in front of the locker with a bag. Do you give him the key and drink your coffee? What would you do, so that nobody says tomorrow, there were eleven bangles and not ten? You make a list of everything. Both of you look at it, he signs it, and he gets a copy. An inventory. It is the same with the things in safe custody. What if the locker belonged to two sisters, and both always had to sign? One dies. Then her nominee cannot come alone. He comes together with the sister who is alive. And if somebody says later that something is missing? If the bank has done it like this, nobody can sue it for giving access. Suddenly a cousin is there with a letter from his lawyer. Do not pay, half of it belongs to me. Vikrant would like to wait. Must he? No. The bank must not even take notice of such a letter. Only one thing stops it, a paper from a court. It is the same for the deposit, for the chain and for the locker. The brother of the dead man shouts at the counter. The neighbour writes a letter. And the third one brings a court order. For whom do you stop? Only for the court order. Seethamma's other sister has a deposit with a finance company which is allowed to take deposits. Can she also write four names there? No. This stands in another law, the RBI Act, and that one was not changed here. So with a finance company it is still one person. Section forty-five QB. For the rest it is the same. A child can be named, with an adult who receives it. And when the nominee is paid, the company is discharged. One savings account in a bank, one deposit in a finance company. How many names at most, in each? Four, and one. Five marks from Bidar. Sudhakar was a customer of the Manjira Commercial Bank, and he has died. Rekha, the officer, has three things of his. A fixed deposit of eight lakh. Three nominees at the same time. His wife fifty per cent, his mother thirty, a friend twenty. A locker, with the queue, first the wife, and then the son. And a parcel in safe custody. For this he had named his niece, who is nine, and an uncle who receives it for her. Question one. How much does the friend receive? One lakh sixty thousand. Question two. The son says, I am a son, the friend is nobody. Do not pay him. What does Rekha do? She pays, unless he brings an order from a court. But the son may still ask the friend for his share as an heir. Question three. The wife and the son both want to come to the locker together, as nominees. Who has the right? Only the wife. The son comes only if she is dead. Question four. What must Rekha do before the wife takes anything out? An inventory, signed, with a copy for her. Question five. Who gets the parcel today? The uncle, for her. Seethamma still has the pen in her hand, and she listens. Five short ones. One. From which day on are there four nominees? The first of November twenty twenty-five. Two. For a locker, simultaneous or successive? Only successive. Three. Can a temple trust be a nominee for a deposit? No. Only individuals. Four. Four names for a savings account, all at once, without percentage shares. Is the form in order? No. Each one needs a share, and together a hundred. Five. The bank has paid the nominee. Then an heir comes and wants the money from the bank. Must the bank pay again? No. It is discharged. Look away from the screen. How many, since when, and in which two ways? Four, since November twenty twenty-five. All together with shares, or one after the other. And which things allow only the queue? Safe custody and the locker. After this class, look into your own accounts. Is there a name on the line? And is this person still the right one? Many people find an old name there. Seethamma writes slowly. Vanaja, sixty. Venkatesh, forty. Then she gives the pen back and says, she cooks, and he telephones. That is fair. She has hardly gone when Anasuya rubs her hands. Fourteen thousand rupees, she says. Now we can lend it to somebody. And I already know to whom. My brother-in-law needs a truck. Mubina closes her eyes."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

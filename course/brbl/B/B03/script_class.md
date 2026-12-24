@@ -56,10 +56,10 @@ N012 · No. For associations that don't work for profit, every receipt above ten
 
 ## Pile three: one single note
 
-N013 · A fisherman paid in four thousand rupees. One five hundred note was false. Four thousand. Too small?
+N013 · A fisherman paid in four thousand rupees. One five hundred rupee note was false, a counterfeit. Four thousand. Too small?
 > 4 C: "One counterfeit ₹500 note in a deposit → report?" · H: 5 s
 
-N014 · It goes. For false notes, there's no lower limit. Nor for forged securities.
+N014 · It goes. For counterfeit notes, there's no lower limit. Nor for forged securities.
 > 4 C: "COUNTERFEIT notes or FORGED security used as genuine: ANY amount"
 
 
@@ -83,16 +83,16 @@ N018 · With houses, exactly counts as well. With cash it doesn't.
 
 ## Pile six: what smells
 
-N019 · And last, whatever is suspicious. In cash or not. However small it is. And even if it never happened at all.
+N019 · And last, whatever is suspicious. In cash or not. However small it is.
 > 7 C: "SUSPICIOUS transactions: ANY amount · cash or not · even ATTEMPTED"
 
 N020 · The smiling young man with his five crore. He took his cheque away again. Nothing was paid in. Does he still belong in the pile?
 > 7 C: "Attempted, not completed → record and report?" · H: 6 s
 
-N021 · Yes. The attempt is enough.
+N021 · Yes. The attempt is enough, even if nothing happened in the end.
 > 7 C: "✓ ATTEMPTED counts"
 
-N022 · So six piles. Ten, ten, nought, five, fifty, nought. Which number belongs to what?
+N022 · So six piles. Ten, ten, zero, five, fifty, zero. Which number belongs to what?
 > 7 C: "₹10 L · ₹10 L · any · ₹5 L · ₹50 L · any → which transactions?" · H: 16 s
 
 N023 · Cash. Non-profit. False notes. Border. Houses. Suspicion.
@@ -104,10 +104,10 @@ N023 · Cash. Non-profit. False notes. Border. Houses. Suspicion.
 N024 · One of the slips only says, cash, big amount. Leelavathi holds it up. Could you find out from this in four years what happened?
 > 8 S: a careless slip held against the light
 
-N025 · Rule four wants so much that you could build the transaction once more. What was it? How much, and in which currency? On which day? And who were the two sides?
+N025 · Rule four wants so much that one could build the transaction once more. What was it? How much, and in which currency? On which day? And who were the two sides?
 > 8 C: "RULE 4: NATURE · AMOUNT and CURRENCY · DATE · PARTIES"
 
-N026 · And it is kept on paper and in the computer, the way the regulator says.
+N026 · And it is kept on paper or in the computer, the way the regulator says.
 > 8 C: "Hard AND soft copy, as the regulator (RBI) specifies"
 
 
@@ -149,10 +149,10 @@ N036 · Houses go only every quarter. By the fifteenth of the month after the qu
 N037 · And suspicion waits for no fifteenth. Promptly. Many books still print seven working days, but that has been struck out since October twenty twenty-three.
 > 10 C: "SUSPICIOUS: PROMPTLY · ✗ 'within 7 working days' (removed 17 October 2023)"
 
-N038 · An old case asks, the report went after twenty-five days, by how many days was it late? The old answer key said, twenty-five minus seven, eighteen days. Today one would say, it wasn't prompt, and each day of delay counts for itself.
+N038 · An old case asks, the report went after twenty-five days, by how many days was it late? The old answer key said, twenty-five minus seven, eighteen days. Today one would say, it wasn't prompt, and each day of delay counts by itself.
 > 10 C: "Old: 25 − 7 = 18 days late · Today: not PROMPT · RULE 8(4): each day of delay = separate violation"
 
-N039 · Yusuf writes the short names on the piles. C-T-R for cash, N-T-R for the associations, C-C-R for false notes, S-T-R for suspicion. And the longest for the border, C-B-W-T-R.
+N039 · Yusuf writes the short names on the piles. C-T-R is the cash transaction report. N-T-R is for the non-profit organisations. C-C-R is for counterfeit currency. S-T-R is the suspicious transaction report. And the longest is for the border. C-B-W-T-R, cross-border wire transfers.
 > 10 C: "CTR cash · NTR non-profit · CCR counterfeit · CBWTR cross-border wire transfer · STR suspicious"
 
 N040 · A cash transaction of eleven lakh on the second of March. By when must it be in Delhi?
@@ -170,16 +170,16 @@ N043 · The quarter ends in March. So the same day, the fifteenth of April.
 
 ## Who sends, and who keeps quiet
 
-N044 · Nikhil has a suspicion. To whom does he go? To the police? To Delhi? To the designated director?
+N044 · Nikhil has a suspicion. Have a guess. To whom does he go, to the police, to Delhi, or to one officer in his own bank?
 > 11 C: "Branch officer has a suspicion → tells whom?" · H: 5 s
 
-N045 · To the principal officer. He alone sends it off, to the director of F-I-U.
+N045 · To the principal officer. He alone sends it off, to the director of the Financial Intelligence Unit, F-I-U.
 > 11 C: "BRANCH → PRINCIPAL OFFICER → DIRECTOR, FIU-IND"
 
 N046 · And F-I-U knows both of them, by name, post and address. The principal officer, and the designated director.
 > 11 C: "Name, designation, address of BOTH are communicated to FIU-IND"
 
-N047 · And all of this stays inside the bank. No word to the customer. Rule eight, six.
+N047 · And all of this stays inside the bank. No word to the customer, that would be tipping off. Rule eight, six.
 > 11 C: "RULE 8(6), s. 12(2): strict CONFIDENTIALITY · no TIPPING OFF"
 
 N048 · Which sentence is wrong? A suspicious transaction is reported at any amount. An attempt is reported too. The account must be frozen as soon as the report is sent.
@@ -191,7 +191,7 @@ N049 · The last one. An account isn't restricted only because of a report.
 
 ## If somebody comes and fetches the papers
 
-N050 · Sometimes an officer summons the bank and wants to see papers. Section fifty. It counts like a court proceeding. So nobody may lie there.
+N050 · Sometimes an officer summons the bank and wants to see records. Section fifty. It counts like a court proceeding. So nobody may lie there.
 > 12 C: "s. 50: SUMMONS, evidence · deemed a JUDICIAL PROCEEDING"
 
 N051 · He may also keep the papers. But he must write down why. And after three months he needs the approval of the joint director.
@@ -200,7 +200,7 @@ N051 · He may also keep the papers. But he must write down why. And after three
 
 ## Case: Saligrama Commercial Bank, Kota
 
-N052 · Five marks, five slips. They lie at the Saligrama Commercial Bank with Susheela, and Aslam has to sort them.
+N052 · Five marks, five slips, all from May. They lie at the Saligrama Commercial Bank with Susheela, and Aslam has to sort them.
 > 13 C: "Case · Saligrama Commercial Bank, Kota · Susheela, Aslam · slips of May"
 
 N053 · Slip one. Cash, nine lakh ninety, once in the whole month, from a well-known rice mill. Report?
@@ -279,7 +279,7 @@ N075 · There isn't any.
 ## Sort it in your head
 
 N076 · Look away from the screen. Say the six piles once more, with their limits and their day.
-> 15 C: "6 piles: limit + deadline?" · H: 20 s
+> 15 C: "6 piles: limit + deadline?" · H: 26 s
 
 N077 · Cash above ten lakh, associations above ten, false notes always, border above five. All by the fifteenth of the next month. Houses from fifty lakh, by the fifteenth after the quarter. Suspicion at once.
 > 15 M: "Rule 3: cash > 10 L (connected, monthly) · NPO receipts > 10 L · counterfeit any · cross-border > 5 L · property ≥ 50 L · suspicious any, attempted | Rule 4: nature, amount + currency, date, parties | 5 years: transaction date / end of relationship | 15th monthly · 15th after quarter · STR promptly | principal officer → FIU-IND | s. 50: 3 months, Joint Director"

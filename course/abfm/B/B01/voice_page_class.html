@@ -1,0 +1,150 @@
+<title>B01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A pump on the office table + Money that never has to go back + The number on the share + Four words that they like to mix up + Who may say something? + Who gets the new shares first? + What does it cost? + The money that is already there + Is it free? (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "In Haveri a water pump stands on the office table, painted green, and next to it there is a cup of cold tea. We can sell a thousand of these a month, says Shailaja. If I had the machines for it. For the machines, I need ten crore. Shailaja leads Varada Tools. Her father began with sickles and spades. Her finance man is Dattatreya, who does each sum twice. And opposite sits Tejas from the bank. He is new, and he came to talk about a loan. But Shailaja asks him something else. Where can money come from at all, she says? I want to see all the doors before I go through one. Dattatreya draws them. The owners' money, called equity. The profit that we keep. Preference shares. Loans and debentures. And some newer ways. Today we open the first two, both belong to the owners. If you give Varada money and get a share for it, you own a piece of the company. When do you get your money back? Never. Not from the company. You can only sell your share to somebody else. And each year, you may get something from the profit, the dividend. Or nothing. It isn't a duty. And if the company closes, first come the banks and the debenture holders, then the preference shareholders. And right at the end, the owners get what is left. The residual claim, it is called. Now think for a moment. Who carries the greatest risk here, the bank or the shareholder? The shareholder. He stands last in the queue. That is why he wants the highest return. This one question came again and again. And now turn the picture round. For Shailaja the same money is the safest of all. If a year is bad, she pays nothing, and nobody can close her company for it. So, equity has the lowest risk for the company, and it costs the most. An exam sentence says that equity is the cheapest money. It is the wrong one. A chemical company wants to grow. In the first years its income goes up and down. It wants no fixed payments, and it doesn't mind new owners. Which money fits? Equity. And because its own funds rise, banks will lend more to it later. Tejas holds an old share certificate of the company up to the light. It says ten rupees. But yesterday the share cost a hundred. What is this ten, then? That's the par value, or face value, the name that the share was given at birth. You get it by dividing the paid-up capital by the number of shares. Five crore, by fifty lakh shares. Ten rupees. If Varada sells a new share for a hundred, ten rupees goes into the share capital. And the other ninety are the premium. They go into an account of their own, the securities premium account. Section fifty-two of the Companies Act. May you pay a dividend from this account? No, never. Bonus shares, yes. Costs of the issue, yes. Buying back shares, yes. And can you sell a share for less than its ten rupees? No, section fifty-three forbids it. Such a share is void. The one exception is a share given to employees for their work, sweat equity. Your turn. Paid-up capital, eight crore. Forty lakh shares. Issued at one hundred and fifty rupees. What is the par value, and how much is the premium for each share? Twenty rupees par. And one hundred and thirty premium. In the founding paper of a company, the Memorandum of Association, there is a ceiling. Up to here, and not more, may we ever issue. It is the authorised capital. Of it, a part is offered to people. The issued capital. And what people really take of it is the subscribed capital. And what they have really paid is the paid-up capital. So it goes down like stairs, and each step is at most as high as the one before. And if somebody doesn't pay his instalment, his shares are taken away from him. They are forfeited. What people have agreed to take, but not yet paid. Which word is it? Subscribed. Tejas has never been to a shareholders' meeting. Does each one have one vote there, he asks? No. Whoever holds more has more votes. In proportion to the paid-up capital. The law knows only two kinds of share capital, equity and preference. Section forty-three. But within equity there can be shares with other rights, for example more dividend and fewer votes. Differential voting rights. All of these together may have at most seventy-four per cent of the votes. It was twenty-six once. This is where Shailaja frowns. If I sell new shares to strangers, she says, then I have less to say. Yes, says Dattatreya. That is dilution. And that's why the law has a rule for who is asked first. Section sixty-two. Remember this number, it came four times. If a company issues new shares, it must offer them first to those who are already in. Each one gets as many as fits his part. A rights issue. Or it gives them to its employees, as an option. An option means, you may buy later at a price fixed today, but you needn't. Or it gives them to certain chosen people. A preferential issue. For the last two, the Board alone isn't enough. The shareholders must agree by special resolution. And if the company is listed, the stock exchange must agree in principle too, before the issue. A rights offer stays open for at least fifteen days and at most thirty, says the Act. By the newer rule, seven days can be enough. Now a small sum for it. The share costs a hundred. For each four old ones, you may buy one new one for seventy-five. What will a share be worth afterwards? Four at a hundred, that's four hundred. Plus one at seventy-five, four seventy-five. And now you have five shares. Ninety-five rupees each. So, each old share lost five rupees. And exactly that is what the right on it is worth. If you don't want to buy, sell the right. Then you've lost nothing. Now you, slowly. The share costs sixty. For each three old ones, one new one at forty. Price afterwards, and value of the right? Three times sixty is one hundred and eighty, plus forty, two hundred and twenty. Divided by four, fifty-five. The right is worth five. Now Shailaja wants to know the exact number. If I needn't pay a dividend, what does this money cost me then? Dattatreya says, ask what your shareholders expect. Next year he expects six rupees dividend on a share of a hundred. That's six per cent. And he expects that this dividend grows by eight per cent each year. So together, fourteen. Careful with the dividend. You need the one of next year, not the one that was paid already. If the paper gives the last one, let it grow by one year first. And new shares cost still more. Printing, lawyers, the banks that sell them. Flotation cost. If four rupees of the hundred are lost, only ninety-six arrive. Six divided by ninety-six is six and a quarter. Plus eight, fourteen and a quarter. Now you. Next dividend nine rupees. Price one hundred. Growth five per cent. What does old equity cost? And what does new equity cost, if ten per cent is lost on the way? Nine plus five, fourteen. And nine by ninety is ten, plus five, fifteen per cent. And can the company also take shares back? Yes, a buy-back, section sixty-eight. From free reserves, from the premium account, or from the money of another kind of shares. Not from a fresh issue of the same kind. Dattatreya has been waiting for this. We've only spoken of strangers' money, he says. What about ours? Last year we earned six crore after tax. And three crore went out as dividend. So three crore stayed here, says Tejas. No, says Dattatreya, more. In our costs there was one crore of depreciation. The machine gets older, so we write it down. But nobody takes this money from the bank. So it is still there. Six plus one, minus three. Four crore. We call it internal accrual. Now you. Profit after tax nine crore, depreciation three and a half, dividend two and a half. What is the accrual? Ten crore. And what decides how high it is? This was asked three times. How well you earn. How you depreciate. The tax. How much dividend you pay. And sometimes the bank, if it forbids a dividend in the loan paper. This door has many good sides. No costs for selling shares, no new owners, no forms, no questions from strangers. But it has one danger, it is too comfortable. Nobody asks what you do with it. So it's easily wasted. And if you keep everything, the shareholders grumble. Must a company put a fixed part of its profit into reserves first? Not any more. It may decide freely. From free reserves you can also give bonus shares. But what are free reserves? Only those from which you could pay a dividend. If the land has become more valuable on paper, that doesn't count. Then our own four crore cost nothing, says Shailaja. And she says it quite happily. Dattatreya puts down his pen. That, he says, is the most expensive mistake in the book. Whose money is it? The shareholders'. If you had paid it out, they could have bought other shares with it, and earned fourteen per cent. Now they can't. So you must earn fourteen for them. So kept profit costs just as much as old equity, fourteen per cent. Only the flotation cost drops out. Kept profit fourteen, new shares fourteen and a quarter. In some papers one more thing is given, the shareholder's own tax. If he got the dividend, he'd have to pay thirty per cent tax on it. Then only seventy per cent counts. Fourteen times zero point seven, nine point eight. A company is always profitable. It wants no costs of issue, no new owners, and no fixed duty. Which money is it? And what does the exam warn of here? Internal accruals. And the warning is that one gets careless with it."}]}, {"file": "part_2.mp3", "section": "Case: Hemagiri Pipes, Krishnarajpet + Six turns at the pump + Both doors, without looking (N064–N095)", "turns": [{"speaker": "Teacher", "first": "N064", "last": "N095", "text": "Five marks from sugar cane country. Suma leads Hemagiri Pipes. Paid-up capital six crore, sixty lakh shares. The share costs eighty rupees, the next dividend is four rupees, and it grows by seven per cent. Profit after tax six crore, depreciation one crore, dividend two crore. Question one. What is the par value? Ten rupees. Question two. What does her equity cost? Four by eighty is five per cent, plus seven. Twelve. Question three. How much money of her own does she have for the new machine? Five crore. Question four. Her brother Iqbal of the sales office says, then take this first, it costs nothing. Wrong. It costs twelve per cent, like the equity. Question five. She'd like to give new shares to a friend of the family. What does she need? A special resolution, under section sixty-two. Shailaja pumps once for each question, though there is no water in it. One. Which section, for the premium account? Fifty-two. Two. New shares, offered to the old owners first. Section? Sixty-two. Three. Shares below par, may you? No, only as sweat equity. Four. The most that shares with other voting rights may have together? Seventy-four per cent. Five. Does depreciation take money out of the bank? No. Six. Kept profit is cheaper than new shares. Why? There is no flotation cost. Look away from the screen. Equity, three sentences about it. When does it go back, who stands last, and what does it cost? Never. The shareholder. And the most of all. And how do you work out what a company has from its own strength? Profit after tax, plus depreciation, minus dividend. Take any listed company from the newspaper. Look up its price and its last dividend, and work out what its equity costs, if it grows by eight per cent. Four crore we have ourselves, says Shailaja. Ten we need. And I don't want new owners in the workshop where my father hung up his first sickle. Tejas looks at the wall. It really hangs there. Then you need people who give money and keep quiet, he says. Is there such a thing? Dattatreya smiles for the first time today. There is, he says. They are called preference shareholders."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

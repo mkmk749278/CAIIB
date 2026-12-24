@@ -1,6 +1,6 @@
-# B08 · "Who Told You Eight Crore? Forecasts and Budgets" · CLASS EDITION (r1, with cue sheet)
+# B08 · "Who Told You Eight Crore? Forecasts and Budgets" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 8 / 8.5 (r1); every point fixed
 - Syllabus: B3.3, B3.4 — Forecasting and regulating capital requirements, short, medium and long term; styles of budgeting. (B08b: operating budgets, cash forecast, project cost.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Lakkavalli Cartons, Lakkavalli (Nirmala, Zubair).
@@ -15,7 +15,7 @@
 N001 · Eight crore, says Shailaja. I simply know it. Dattatreya takes a clean sheet, writes the eight on top, and next to it a very large question mark.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · All sums of the last class hang on this eight. If it's wrong, everything below it is wrong too. So today we learn how one guesses decently.
+N002 · All sums of the last class hang on this eight. If it's wrong, everything below it is wrong too. So today we learn how to forecast decently.
 > 1 C: "FINANCIAL FORECASTING: starts with the SALES FORECAST"
 
 N003 · And if you put next year's figures into a balance sheet and a profit and loss account, as if they had already happened, then it's called pro forma.
@@ -72,7 +72,7 @@ N017 · Whoever buys a machine with a loan for ninety days will get a phone call
 
 ## How does one guess?
 
-N018 · Dattatreya takes the last three months. Four hundred hand pumps, then four hundred and sixty, then five hundred and twenty. How many next month?
+N018 · Now, how do we forecast sales? Dattatreya takes the last three months. Four hundred hand pumps, then four hundred and sixty, then five hundred and twenty. How many next month?
 > 4 C: "Month 1: 400 · month 2: 460 · month 3: 520 → month 4?"
 
 N019 · The simplest way is the average. All three together by three. Four hundred and sixty.
@@ -114,7 +114,7 @@ N029 · A part of it her suppliers carry, for she pays them later. Ten paise per
 N030 · And a part she earns herself. Ten per cent of the new sales, six point eight. She keeps half of it, three point four.
 > 5 B: "Profit kept: 68 × 10% × 50% = ₹3.4 crore"
 
-N031 · So six, minus zero point eight, minus three point four. One point eight crore are missing. Additional funds needed, A-F-N.
+N031 · Now with eight crore more of sales. Times seventy-five paise is six. Times ten paise is zero point eight. So six, minus zero point eight, minus three point four. One point eight crore are missing. Additional funds needed, A-F-N.
 > 5 B: "ADDITIONAL FUNDS NEEDED (AFN) = 6.0 − 0.8 − 3.4 = ₹1.8 crore"
 
 N032 · Two traps. The profit is taken from the new sales, not from the old ones. And a bank loan doesn't belong to the suppliers' credit, for it doesn't grow by itself.
@@ -132,13 +132,13 @@ N035 · Growing too fast with too little money has a name of its own. Overtradin
 
 ## Who fills in the budget?
 
-N036 · Now the figures must go into a budget. In some companies the boss says, this much and no more, and it is passed down from step to step.
+N036 · Now the figures must go into a budget. The sales budget always comes first. In some companies it goes top-down. The boss says, this much and no more, and it is passed down from step to step.
 > 6 C: "TOP-DOWN: ceiling from the top, passed down"
 
 N037 · That keeps the total firmly in hand. But perhaps he doesn't know what a weld costs.
 > 6 C: "Top-down: strict ceiling · may miss real costs"
 
-N038 · The other way begins below. Each little job, how many hours, how much material, and then everything is added up. More accurate, but everybody hides a small cushion in it.
+N038 · The other way is bottom-up. It begins below. Each little job, how many hours, how much material, and then everything is added up. More accurate, but everybody hides a small cushion in it.
 > 6 C: "BOTTOM-UP: from the smallest task (man-hours, machine-hours) · accurate · risk: PADDING"
 
 N039 · And how do you begin each year? Most take last year, and put five per cent on top. An incremental budget. All old nonsense stays in it.
@@ -150,10 +150,10 @@ N040 · Or you begin at zero. Each department must explain each rupee as if ther
 N041 · And in the middle of the year, eleven hundred pumps are made instead of a thousand. Of course more steel is used. If you compare that with the old budget, it looks like waste.
 > 6 C: "STATIC budget: one level of activity"
 
-N042 · So one adapts the budget to the real number. The flexible budget. Only then can you see who really wasted something.
+N042 · So one adapts the budget to what was really made. The flexible budget. Only then can you see who really wasted something.
 > 6 C: "FLEXIBLE budget: variable costs adjusted to ACTUAL volume"
 
-N043 · Every rupee from nought, like the first time. Which budget?
+N043 · Every rupee from zero, like the first time. Which budget?
 > 6 C: "Justify everything from nought → ?" · H: 5 s
 
 N044 · Zero-based.
@@ -201,7 +201,7 @@ N056 · Five lakh.
 
 ## Six guesses that are none
 
-N057 · You needn't guess here, you know it.
+N057 · You don't need to guess here, you know it.
 > 8 S: a clean sheet with a large question mark
 
 N058 · One. Which budget comes first of all in a forecast?

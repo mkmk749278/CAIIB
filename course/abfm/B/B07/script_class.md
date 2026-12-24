@@ -1,6 +1,6 @@
-# B07 · "Cash, Not Profit: Before You Buy the Machine" · CLASS EDITION (r1, with cue sheet)
+# B07 · "Cash, Not Profit: Before You Buy the Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 9.5 / 9 (r1); every point fixed
 - Syllabus: B3.1, B3.2 — Capital investment decisions; investment proposals; project cash flows.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Antaragange Mills, Kolar (Asha, Mansoor).
@@ -39,10 +39,10 @@ N007 · And the pumps? That was Shailaja's own dream. Growing, or beginning some
 N008 · Now he sorts the pile. The lathe has nothing to do with the pumps. Take it or leave it, each by itself. That's an accept-reject decision.
 > 2 C: "INDEPENDENT projects → ACCEPT-REJECT decision"
 
-N009 · Two machines for the same place, one from Coimbatore, one from Rajkot. If you take one, the other is out.
+N009 · Two machines for the same place, one from Coimbatore, one from Rajkot. If you take one, the other is out. They are mutually exclusive.
 > 2 C: "MUTUALLY EXCLUSIVE: choose ONE"
 
-N010 · And the pumps need a stronger power line. Without the line no pumps. These belong together, so you must reckon them together.
+N010 · And the pumps need a stronger power line. Without the line no pumps. These belong together, they are contingent, so you must count them together.
 > 2 C: "CONTINGENT (dependent): evaluate as ONE package"
 
 N011 · And if you like five things, but the money is only enough for two? Capital rationing. Then you take those that bring the most for each rupee.
@@ -66,7 +66,7 @@ N015 · Third, does the technology work? Fourth, do the figures fit?
 N016 · Fifth, what does the society gain by it, jobs for instance? And sixth, what does it do to the river behind the workshop? If one door stays shut, the best figure is no use.
 > 3 C: "5 ECONOMIC (social) · 6 ECOLOGICAL"
 
-N017 · And Tejas goes through these doors with quite different eyes. She asks, does it make my company richer? He asks, do I get my money back?
+N017 · And Tejas goes through these doors with quite different eyes. This is investment appraisal, and she asks, does it make my company richer? His is loan appraisal, and he asks, do I get my money back?
 > 3 C: "INVESTMENT APPRAISAL (company): wealth, NPV, IRR"
 
 N018 · So he looks at how often she can pay the instalment, at her credit history, and at the security. This difference was asked.
@@ -147,7 +147,7 @@ N039 · Last year Shailaja paid six lakh for a study about pumps. Does it belong
 N040 · No. The money is gone, whether she buys or not. A sunk cost. It was asked by name.
 > 6 C: "✗ SUNK COST: already spent, cannot be changed"
 
-N041 · The new line will stand in the old shed. She rents this out now, for three lakh a year. Then the rent is lost. So it belongs in, though nobody sends a bill for it.
+N041 · The new line will stand in the old shed. She rents this out now, for three lakh a year. Then the rent is lost. That is the opportunity cost. It belongs in, though nobody sends a bill for it.
 > 6 C: "✓ OPPORTUNITY COST: the benefit given up"
 
 N042 · Some farmers will buy a pump now instead of the old hand pump. What the hand pump loses, the new one must carry.

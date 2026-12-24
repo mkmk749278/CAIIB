@@ -1,6 +1,6 @@
-# B04 · "The Long Handle: Operating Leverage" · CLASS EDITION (r1, with cue sheet)
+# B04 · "The Long Handle: Operating Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (54) and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
 - Syllabus: B2.3, B2.4 — Operating leverage; degree of operating leverage.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Manjarabad Spices and Manjarabad Coffee, Sakleshpur (Vimala, Joseph).
@@ -27,7 +27,7 @@ N003 · Yesterday Shailaja asked, if I sell ten per cent more pumps, does my pro
 N004 · Two kinds of costs, and you know both from home. The rent is the same, whether you cook or not. The gas is used only if you cook.
 > 2 S: a rent receipt and a gas cylinder
 
-N005 · At Varada the steel walks along. More pumps, more steel. That is a variable cost.
+N005 · At Varada, the steel walks along with the pumps. More pumps, more steel. That is a variable cost.
 > 2 C: "VARIABLE COST: changes with sales (material, piece wages, commission)"
 
 N006 · And the rent of the hall, the watchman, the salary of Dattatreya, and the depreciation of the machines stay the same. A fixed cost.
@@ -66,7 +66,7 @@ N015 · It falls by thirty per cent, to five point six.
 
 ## How long is the bar?
 
-N016 · You needn't work it all out each time. There's a short way. Contribution divided by E-B-I-T. Twenty-four by eight, three. The degree of operating leverage.
+N016 · You don't need to work it all out each time. There's a short way. Contribution divided by E-B-I-T. Twenty-four by eight, three. The degree of operating leverage.
 > 4 B: "DEGREE OF OPERATING LEVERAGE (DOL) = CONTRIBUTION ÷ EBIT = 24 ÷ 8 = 3"
 
 N017 · Three means, one per cent more sales brings three per cent more profit. And that's the second way to say it. The change of the profit in per cent, by the change of the sales in per cent.
@@ -102,7 +102,7 @@ N025 · Second, it hides the interest inside the fixed costs. Contribution fourt
 N026 · Take the interest out first. Seven is really fixed. Fourteen minus seven is seven. So two.
 > 5 B: "Fixed operating = 9 − 2 = 7 · EBIT = 14 − 7 = 7 · DOL = 14 ÷ 7 = 2"
 
-N027 · Third, it gives no variable costs at all, but a P-V ratio. How many of a hundred rupees sales remain as contribution? Varada keeps forty.
+N027 · Third, it gives no variable costs at all, only a Profit-Volume ratio, or P-V ratio. How many of a hundred rupees sales remain as contribution? Varada keeps forty.
 > 5 C: "P/V RATIO (profit-volume) = CONTRIBUTION ÷ SALES = 24 ÷ 60 = 40%"
 
 N028 · Sales two lakh, P-V ratio forty per cent, fixed costs thirty thousand.
@@ -177,7 +177,7 @@ N048 · High operating leverage.
 N049 · And on what does it depend? Three things. The fixed costs, the contribution, and how much you sell. Interest and tax have nothing to do with it.
 > 7 C: "DOL depends on: FIXED COST · CONTRIBUTION margin · VOLUME · ✗ interest ✗ tax"
 
-N050 · If the contribution is greater than the fixed costs, it is called favourable. If smaller, unfavourable.
+N050 · If the contribution is greater than the fixed costs, it is called favourable operating leverage. If smaller, unfavourable.
 > 7 C: "Contribution > fixed cost: FAVOURABLE · < fixed cost: UNFAVOURABLE"
 
 

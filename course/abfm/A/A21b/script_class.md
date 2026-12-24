@@ -1,6 +1,6 @@
-# A21b · "One Evening, Forty Branches: Projects, Quality, Scorecard and IT" · CLASS EDITION (r1, with cue sheet)
+# A21b · "One Evening, Forty Branches: Projects, Quality, Scorecard and IT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 8)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r1 clarity 8, flow 8.5, exam 8.5; every point fixed
 - Syllabus: A6.8 (part 2), A6.9 — PERT and CPM, TQM, balanced scorecard; controlling and information technology.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Noor, Deepa, Ganapati); see `story_A.md`. Case: Bababudan Commercial Bank, Kadur (Vanitha, Suresh).
@@ -29,10 +29,10 @@ N004 · For something that you do for the first time, nobody knows the time. So 
 N005 · You don't simply take the middle. The most likely one is counted four times. Four, plus four times six, plus fourteen. That is forty-two. Divided by six. Seven weeks.
 > 2 B: "EXPECTED TIME = (a + 4m + b) ÷ 6 = (4 + 24 + 14) ÷ 6 = 42 ÷ 6 = 7 weeks"
 
-N006 · And how shaky is this number? Take the worst minus the best, and divide by six. Fourteen less four is ten, divided by six. One point six seven weeks.
+N006 · And how shaky is this number, its standard deviation? Take the worst minus the best, and divide by six. Fourteen less four is ten, divided by six. One point six seven weeks.
 > 2 B: "STANDARD DEVIATION = (b − a) ÷ 6 = 10 ÷ 6 = 1.67 weeks"
 
-N007 · This is PERT. The American Navy made it in the nineteen fifties for a rocket, the Polaris. Nobody had built such a thing before. So PERT fits where the time is uncertain.
+N007 · This is PERT, the Program Evaluation and Review Technique. The American Navy made it in the nineteen fifties for a rocket, the Polaris. Nobody had built such a thing before. So PERT fits where the time is uncertain.
 > 2 C: "PERT (Program Evaluation and Review Technique): US NAVY, POLARIS · 3 TIME ESTIMATES · PROBABILISTIC → uncertain projects"
 
 N008 · The exam gave this as a pair of sentences. PERT suits uncertain projects. And, it uses three estimates of time. Both are true, and here the second one really is the reason.
@@ -98,13 +98,13 @@ N025 · Eight things belong to it. Let us walk through our change-over with them
 N026 · You go about it with a plan. You never stop getting better. You decide by facts. And you talk to each other.
 > 4 C: "5. STRATEGIC, SYSTEMATIC · 6. CONTINUAL IMPROVEMENT · 7. FACT-BASED DECISIONS · 8. COMMUNICATION"
 
-N027 · And what doesn't belong to it, though it sounds so good? Profitability. And customization, making everything different for everybody. Both were the wrong answer that was looked for.
+N027 · And what doesn't belong to it, though it sounds so good? Profitability. And customization, making everything different for everybody. In past exams, both were the odd one out.
 > 4 C: "✗ PROFITABILITY ✗ CUSTOMIZATION: not elements of TQM"
 
-N028 · Then Crosby. For him, quality is that a thing is as it was agreed. Right the first time. Zero defects.
+N028 · Then Crosby. For him, quality means conformance to requirements. You deliver exactly what was agreed. Right the first time. Zero defects.
 > 4 C: "CROSBY: ZERO DEFECTS · conformance to requirements · right the FIRST time"
 
-N029 · Six Sigma counts it. Three point four mistakes in a million chances. And it goes in five steps, define, measure, analyse, improve, control.
+N029 · Six Sigma counts it. Three point four mistakes in a million chances. And it goes in five steps, in short D-M-A-I-C. Define, measure, analyse, improve, control.
 > 4 C: "SIX SIGMA: 3.4 defects per million · DMAIC: DEFINE, MEASURE, ANALYSE, IMPROVE, CONTROL"
 
 N030 · And sometimes a little better isn't enough. The form has eleven signatures, says Deepa, because it always had eleven. Throw it away, and begin with an empty sheet. Business process reengineering.
@@ -161,7 +161,7 @@ N044 · And right at the top, the chief in Panaji sees one page with five lamps.
 N045 · And if all departments live in one single system, with one single memory, we call it E-R-P, enterprise resource planning.
 > 6 C: "ERP, ENTERPRISE RESOURCE PLANNING: all functions, ONE database (word coined by Gartner, 1990)"
 
-N046 · The computer is quick, and it rings the bell by itself. But it can also fall ill, or be broken into. If that happens, the country has one office for it, CERT-In.
+N046 · The computer is quick, and it rings the bell by itself. But it can also crash, or be broken into. If that happens, the country has one cyber security office for it, CERT-In.
 > 6 C: "IT in control: + real time, accurate, automatic alerts · − cyber attack, downtime, staff fear · CERT-In: national agency for incidents"
 
 N047 · So the computers themselves must be controlled. For this there is a framework, COBIT. The long name was asked, control objectives for information and related technologies. It comes from an association called ISACA.
@@ -192,7 +192,7 @@ N054 · At the same time the branches are being trained, for four weeks. Both ca
 > 7 C: "Training: 4 weeks, in parallel · then test: 2 weeks · Suresh: spend money on faster training"
 
 N055 · Question one. What time do we expect for the programming?
-> 7 C: "1. (3 + 4 × 5 + 13) ÷ 6 = ?" · H: 11 s
+> 7 C: "1. (3 + 4 × 5 + 13) ÷ 6 = ?" · H: 14 s
 
 N056 · Thirty-six divided by six. Six weeks.
 > 7 C: "36 ÷ 6 = 6 weeks"
@@ -215,7 +215,7 @@ N061 · Question four. Suresh also wants to check the whole app only on the last
 N062 · Deming. Don't depend on inspection at the end.
 > 7 C: "Deming: cease dependence on mass inspection"
 
-N063 · Question five. The board wants to see in one sheet the profit, the customers, the inner work and the learning. What should Vanitha give it?
+N063 · Question five. The board wants to see in one sheet the profit, the customers, the internal processes and the learning. What should Vanitha give it?
 > 7 C: "5. Profit, customers, processes, learning on one sheet → ?" · H: 5 s
 
 N064 · A balanced scorecard.

@@ -18,3 +18,16 @@
 | A08 | A cat has made itself comfortable on the red cushion; an advertisement for a Managing Director. | An old lady with a tin box; everybody looks at Mubina. | Kumaradhara Bank, Puttur; case: Pinakini Commercial Bank, Nellore: Jayaram, Bhavani |
 | A09 | Seethamma opens her biscuit tin on the counter. | The line for the nominee is still empty. | Kumaradhara Bank, Puttur; case: Hagari Commercial Bank, Ballari: Manjula, Rafiq |
 | A11 | A photograph of a red truck. | The flower seller asks if one can pay her by phone. | Kumaradhara Bank, Puttur; case: Arkavathi, Ramanagara |
+| A19 | The blue sign across the road is lit before ours, every morning. | A man with a green folder from the Grameen Bank: "Whose are we, really?" | Kumaradhara Bank; Netrani Commercial Bank, Shirali: Kaumudi, Achyuta |
+| A10 | Seethamma sits down again on the stairs. | A brother-in-law needs a truck. | Kumaradhara Bank, Puttur; Manjira, Bidar: Sudhakar, Rekha |
+| A12 | Girija lays jasmine on the keyboard. | "We are two crore short. Only for tonight." | Kumaradhara Bank, Puttur; Mahendragiri, Srikakulam |
+| A13 | "Eight in the evening in Puttur, and we are two crore short." | "And if they are not", asks Anasuya? | Kumaradhara Bank, Puttur; Jenukal, Arsikere |
+| A14 | Half past ten on 31 March, ₹400 difference. | A woman at the door with two bags and no smile. | Kumaradhara Bank, Puttur; Kudremukh, Mudigere: Padma, Ananth |
+| A15b | The wet letter. | "All the chairs." | Kumaradhara Bank, Puttur; Horsley, Madanapalle: Revathi, Prabhakar |
+| A16b | The uncle's brochure and mangoes. | "Then somebody has to close it. Properly." | Kumaradhara Bank, Puttur; Talakona, Tirupati: Hamsa, Mohan |
+| A18 | A page with many zeros. | The blue sign across the road. | Kumaradhara Bank, Puttur; Kundadri, Koppa: Ambika, Sudhakar |
+| A22 | Mrs. Pai brings curd in a steel pot. | "What kind of bank gives no loans?" | Kumaradhara Bank, Puttur; Gangavali Urban Co-operative Bank, Ankola: Nalini, Baburao |
+| B01 | A bag that smells of fish, ₹18 lakh. | "Show me where you've written down who he is." | Kumaradhara Bank, Malpe; Maravanthe Commercial Bank, Kundapura: Shobha, Salman |
+| B04 | The photo has a beard. | A man covers his face with a folder before a court. | Kumaradhara Bank, Malpe; Mulki Merchants Bank: Yamuna, Ronald |
+| B06 | Lobo's cheque under a cup. | "Five hundred rupees and a goat." | Kumaradhara Bank, Malpe; Hebri Hills Bank: Vimala, Harish |
+| B16 | A roll of paper with a red ribbon, twelve cents behind the church. | Forty tons at minus eighteen, Nikhil before a freezer with a key. | Kumaradhara Bank, Malpe; Amasebail Forest Bank: Ganga, Victor |

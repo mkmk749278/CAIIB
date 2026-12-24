@@ -1,6 +1,6 @@
-# A14 · "The White Sheet: The Balance Sheet of a Bank" · CLASS EDITION (r1, with cue sheet)
+# A14 · "The White Sheet: The Balance Sheet of a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8 / 9 (r2); every point fixed
 - Syllabus: A4.1 — Annual accounts and balance sheet.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kudremukh Commercial Bank, Mudigere (Padma, Ananth).
@@ -32,7 +32,7 @@ N005 · And the form is at the end of the Act, in the Third Schedule. Form A is 
 N006 · This is asked in nearly every exam, in many different ways. Which Act, which section, which schedule. Section twenty-nine, Third Schedule. Say it once aloud.
 > 2 C: "Section 29 · Third Schedule"
 
-N007 · To each form belong numbered pages, and these are called schedules too. Don't let that confuse you. From one to twelve they belong to the balance sheet. From thirteen to sixteen to the profit and loss account.
+N007 · Each form has numbered pages attached to it, and these are called schedules too. Don't let that confuse you. From one to twelve they belong to the balance sheet. From thirteen to sixteen to the profit and loss account.
 > 2 C: "Schedules 1 to 12 → Balance Sheet · 13 to 16 → Profit and Loss"
 
 N008 · Let us walk through the twelve once, with Vikrant's finger on the sheet. First, where does the money come from? The capital of the owners, the reserves, the deposits, what we borrowed, and other debts.
@@ -53,10 +53,10 @@ N012 · A bank has given a guarantee of fifty lakh for a builder. In which sched
 N013 · In the twelfth. And fourteen belongs to the profit and loss account, to form B.
 > 2 C: "Schedule 12 · Form B"
 
-N014 · The capital that the owners paid in, and the profit which was kept in the bank over the years, the retained earnings. Together, this is the shareholders' equity. That was a real question too.
+N014 · And one more name from the balance sheet. The capital that the owners paid in, and the profit which was kept in the bank over the years, the retained earnings. Together, this is the shareholders' equity. That was a real question too.
 > 2 C: "PAID-UP CAPITAL + RETAINED EARNINGS = SHAREHOLDERS' EQUITY (net worth)"
 
-N015 · And what belongs in which paper? In the balance sheet, there is what we have and what we owe. In the profit and loss account, what we earned and what we spent. If somebody says that the balance sheet shows only the assets, he has mixed them up.
+N015 · And what belongs in which statement? In the balance sheet, there is what we have and what we owe. In the profit and loss account, what we earned and what we spent. If somebody says that the balance sheet shows only the assets, he has mixed them up.
 > 2 C: "Balance sheet: assets, liabilities, reserves · P&L: income and expenditure"
 
 
@@ -77,25 +77,25 @@ N019 · Can the Government change this form? It can, but it must give notice, at
 
 ## Three names, and one more
 
-N020 · Now the sheet is right. Who signs it? In Puttur it is first of all the manager. And then the directors.
+N020 · Now the sheet is right. Who signs it? In Puttur it is first of all the manager, or whoever leads the bank, the managing director. And then the directors.
 > 4 S: a pen on the white sheet
 
 N021 · How many of them? At least three. If a bank has only three directors, or fewer, then all of them.
 > 4 C: "s. 29(2), INDIAN bank: MANAGER or principal officer + at least 3 DIRECTORS (all, if there are 3 or fewer)"
 
-N022 · Many keys simply say, three. That is half of it. The manager must sign too. If there is an option with the manager and three directors, then take this one.
+N022 · Many answer keys simply say, three. That is half of it. The manager must sign too. If there is an option with the manager and three directors, then take this one.
 > 4 C: "✗ '3 directors' alone · ✓ manager + 3 directors"
 
 N023 · And the bank from Singapore? Its directors are far away. There the manager of its main office in India signs.
 > 4 C: "FOREIGN bank: manager or agent of the PRINCIPAL OFFICE IN INDIA"
 
-N024 · But now a trap. If they ask you who signs the accounts of a company, not of a bank, it is another law. The Companies Act. There the chairperson signs, if the Board has allowed it, or two directors. And with them the C-E-O, the finance chief and the company secretary.
+N024 · But now a trap. If they ask you who signs the accounts of a company, not of a bank, it is another law. The Companies Act. There the chairperson signs, if the Board has allowed it, or two directors. And with them the C-E-O, the C-F-O and the company secretary.
 > 4 C: "COMPANY (Companies Act, s. 134): chairperson, if authorised, or 2 DIRECTORS (one the MD) + CEO, CFO, company secretary"
 
 N025 · A bank has nine directors. The managing director and two others have signed. Is this enough?
 > 4 C: "9 directors · signed: the MD, as manager, + 2 directors → enough?" · H: 8 s
 
-N026 · No. Beside the manager there must be three.
+N026 · No. Besides him there must be three directors.
 > 4 C: "Manager + at least 3"
 
 
@@ -131,13 +131,13 @@ N035 · If the RBI has a question about it, and the bank sends an answer, then t
 N036 · A regional rural bank sends one copy more, to NABARD.
 > 5 C: "Regional rural bank: a copy to NABARD too"
 
-N037 · Three sections stand in a row, and one paper wanted them sorted. Twenty-nine, you make the accounts. Thirty, somebody audits them. Thirty-one, you send them in.
+N037 · Three sections stand in a row, and one exam wanted them sorted. Twenty-nine, you make the accounts. Thirty, somebody audits them. Thirty-one, you send them in.
 > 5 C: "s. 29: ACCOUNTS · s. 30: AUDIT · s. 31: SUBMISSION"
 
 
 ## What the bank may keep to itself
 
-N038 · Everybody can read the balance sheet. But not everything stands in it. In Mangaluru, there is a dispute between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Must the bank do so?
+N038 · Everybody can read the balance sheet. But not everything stands in it. In Mangaluru, there is a dispute between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Have a guess. Must the bank do so?
 > 6 C: "Industrial dispute: 'Show us your secret reserves' → must the bank?" · H: 5 s
 
 N039 · No. If it is about hidden reserves, or about provisions for bad loans, it need not show them. The industrial tribunal can ask the RBI, and what the RBI writes is final.
@@ -152,7 +152,7 @@ N041 · On the other side, the RBI can look further than one bank. If a parent c
 
 ## May we give something away?
 
-N042 · Anasuya already has the next question on her tongue. You know from last time how the dividend is calculated. The adjusted profit, and the slabs of the capital ratio. But not every profit counts.
+N042 · The profit is there. Anasuya already has the next question on her tongue. You know from last time how the dividend is calculated. The adjusted profit, and the slabs of the capital ratio. But not every profit counts.
 > 7 C: "Dividend: adjusted PAT × CET1 step, max 75% of PAT"
 
 N043 · Suppose we sell the old building, once in fifty years, for a lot of money. This is an exceptional profit. From this you may pay nothing. The same with a gain that exists only on paper, for things which have no market price.
@@ -164,7 +164,7 @@ N044 · And before the first dividend at all, old costs that were put aside, lik
 N045 · And if a bank declares a dividend, it reports it to the RBI within a fortnight.
 > 7 C: "Report the dividend to RBI within a FORTNIGHT"
 
-N046 · A bank earned ninety crore from its work, and sixty crore from the sale of its head office. On which profit may it think of a dividend?
+N046 · A bank earned ninety crore from its regular business, and sixty crore from the sale of its head office. On which profit may it pay a dividend?
 > 7 C: "₹90 crore from banking · ₹60 crore from the sale of the head office → dividend from?" · H: 7 s
 
 N047 · Only on the ninety.

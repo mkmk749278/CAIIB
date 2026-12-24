@@ -1,0 +1,150 @@
+<title>A14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Thumb on the left + Three words that are not the same + At the counter, or away from it + Was it worth the money? + Why do they stay? + What sits in Shilpa's thumb (N001–N058)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N058", "text": "You hold it like a fish, says Shilpa. The new cashier is called Akash, and he turns red. She takes the bundle out of his hand, lays it in her palm, bends it a little, and the notes run. Thumb on the left. Now you. After ten minutes he can do it. After ten days he does it without looking. What happened there? He watched, he tried, and somebody stood next to him who could do it. Can one learn everything like this? What does it cost, and is it worth it? And what happens to all the things that Shilpa knows, if she goes to Pune tomorrow? Akash learns to count notes. That is training. It is short, and it is for this one job. At his college he learned why a bank needs money at all. That did not help him with the bundle. But it teaches him to think. That is education. And over the years a cashier becomes perhaps a branch manager, calm, with an eye for people. That is development. It is long, it is for the whole career, and training is one part of it. A two-day course for the new software. And a five-year programme for future regional heads. Which one is which? Training, and development. Akash learned at the real counter, with real money, while the customers were waiting. On the job. You learn while you do it. There are four kinds that they ask about. An apprentice stands beside a master for a fixed time, as with an electrician. That is one. In coaching, your own senior sits down with you. You agree on goals, and he checks how far you have reached. Often he already sees you on his own chair later. With the internship, a college and a firm do it together. In the morning theory, in the afternoon the office. And you can go around. Three months loans, three months cash, three months deposits. You don't become a master of any of them. But you understand the others, and you are ready for more. Job rotation. And then there is the other way. You learn first, and do it later, away from the work. Off the job. Lectures, films and seminars, you know them. A case study with a real problem of a real manager. A course on the computer, which you do in the evening, at your own speed, with small tests in it. And one has a strange name, and for this reason it is the favourite of the examiner. Vestibule. Imagine that Ranjani puts a real counter into a back room, with a real machine and real files, but without customers. There Akash may make mistakes. Real equipment, says everybody, so it is on the job. No. The room decides, not the machine. And in one, nobody teaches anything at all. Ten people sit in a circle and talk about how they affect each other. That is sensitivity training, or the T-group. A bank loses many new customer advisers. So for ninety days, the new ones go to customers together with an old hand. Once a week there is a workshop in a hotel. On the job, or off the job, each of them? The first on the job, the second off the job. Ketan was at a course in Goa. How was it? The food was wonderful, he says. You laugh, but this is really the first question. A man called Kirkpatrick made four steps out of it. First, did they like it? That is the reaction. Second, do they know something now that they did not know before? Learning. Third, do they also do it, back at the counter on Monday? Behaviour. And fourth, does the bank notice it, with fewer mistakes, or more customers? Results. The second and the third are mixed up most. In the test he had full marks. But at the counter he still holds the bundle like a fish. Which step did he reach? The second. Learned, but not done. Another man, Phillips, added a fifth step, in rupees. Return on investment, ROI. What comes back for each rupee? You take the benefit, and first you take the cost away from it. A course costs forty thousand, and it brings one lakh. So sixty thousand is left. Sixty by forty, that is one hundred and fifty per cent. There is a sister of this figure, and there you do not take the cost away. One lakh by forty thousand, two and a half. This is the benefit-cost ratio. Your turn. A course costs fifty thousand, and it brings one lakh twenty-five thousand. How much is the ROI? Seventy-five thousand by fifty. One hundred and fifty per cent. If you had two hundred and fifty, you forgot to take away the cost. And one quite simple sum has really been asked. Fifty people are invited. On the first day, twenty per cent are missing. Of those who were there, a quarter stays away on the second day. How many were there on both days? Forty came on the first day. Ten of them are missing on the second. So thirty. But all this training is wasted if people leave. Mahesh went away for more money, says Harsha. Ranjani has another opinion. With more money you hold somebody for a year. If he sees no way up, he goes all the same. If a new one comes, give her somebody from the first day on. Not her boss, but an experienced colleague whom she can ask everything, for a long time. That is a mentor. A coach works on one goal. A mentor looks at the whole person. Tell people where the bank will grow, so that they can prepare. If they only hear it in the lift, the best ones look elsewhere. And everybody should be welcome, also in the third week. If you hire five women and nobody talks to them at lunch, then they are gone in a year. The pay itself must be fair inside the bank, and it must follow the law. You can pay for time, or for what somebody achieves, or mix the two. Now one sentence of Ranjani which many bosses should hang on the wall. A bonus is for what you did last year. A promotion is for what you will be able to do. The best seller becomes the boss of the sellers. And what have you got? You have lost a good seller, and you have a bad boss. And ask in time. Most people ask only when somebody has already resigned, why are you going? That is the exit interview. But you can ask the good ones today, why are you still here, and what could drive you away? That is a stay interview. Ranjani also has a list in her drawer. Next to each key chair there are two names, who could do it now, and who could in two years. And if you must let people go, there is something called outplacement. They help with the letter and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent organisation. How do you know at all whether you lose too many? You compare. With yourself, last year or with Gadag, this is internal benchmarking. With the bank across the street, external. A bank compares its turnover rate with that of three other banks. Then it looks at its own rate over five years. Which one is internal, and which one external? The first external, the second internal. How do you know when a note is false, asks Akash? Shilpa thinks about it. I feel it, she says. She cannot explain it. But she is always right. There are two kinds of knowledge. One kind is written in a book, and everybody can read it. This is explicit. The other kind is in her fingers. This is tacit. And it goes home with her every evening. How does it get from her thumb into the whole bank? Two Japanese professors, Nonaka and Takeuchi, found four steps for it. From the first letters comes the word SECI. First. Akash stands beside her and watches and does it like her. No word is spoken. From tacit to tacit. Socialisation. Second. Ranjani sits down with her until she finds words for it. The paper sounds dull. So they write it down. It has come out. Externalisation. Third. Harsha takes this sheet and two others from other branches, and makes one small book of them. Paper and paper. Combination. And fourth. Akash reads the book and practises, until he no longer needs it. It has gone in, into his thumb. Internalisation. Then the cycle begins again, but one level higher. Hold on to the prefix. Ex, it comes out. In, it goes in. A senior officer writes down for the first time how he smells a false balance sheet. And a trainee reads this until he does it alone. Which steps are they? Externalisation, and then internalisation. If a bank does this with a system, one calls it knowledge management. Collect it, share it, use it again. A loan officer looks up how a similar case ended, and decides in one day instead of five. And knowledge has one thing which no machine has. If you share it, you don't have any less of it. But a computer programme alone does not do it. People must also want to share. How much an organisation can absorb depends on two things. What it knows already, and how hard it tries."}]}, {"file": "part_2.mp3", "section": "A bank that learns + The big roof + Case: Chikotra Commercial Bank, Chikkodi + Five, while Akash counts + With your own hands (N059–N107)", "turns": [{"speaker": "Teacher", "first": "N059", "last": "N107", "text": "There are organisations which make the same mistake every year. And others learn from it. Peter Senge wrote a book on this in nineteen ninety, the fifth discipline. He calls it the learning organisation. Five disciplines. Each one wants to become better for himself. That is personal mastery. You know which pictures you have in your head, and you allow them to be doubted. Mental models. You want the same thing together, shared vision. You think together, team learning. And the fifth holds all the others together. You see how your work touches the next room. Systems thinking. They like to describe a bank in trouble, and ask you what is missing. Marketing blames production, production blames finance, and everybody sees only his own room. Systems thinking. And in another one they all share one vision and work well in teams. But nobody does anything for himself, no course, no book. Personal mastery. You can also learn in two depths. The till is short, so you count more carefully next time. That is one loop. Or you ask, why do we still count by hand at all? That is the double loop. There you doubt the rule itself. And Senge has a pair as well. If you only follow a change, you learn in an adaptive way. If you create something new before it is needed, it is generative. In the same corner of the paper stands total quality management. All people, every day, a little better, and always from the customer's side. Does this make a bank slower? No. Fewer mistakes, lower costs, a better name. Over all this, over the training and the careers and the talks, there is one roof, and it is called human resource development, or HRD. Planned, and never finished. What is it for? The bank reaches its goals. The people can do more and are content. And the good ones stay. If the paper gives you all three and then, all of the above, take it. To this belongs a look forward. The performance appraisal says how good she is on her chair today. The potential appraisal says what is still hidden in her, for a higher chair. And what does this chair ask for at all? You take the job apart, piece by piece, and write down which abilities each piece needs. That is competency mapping. The idea came from David McClelland, in nineteen seventy-three. Marks and intelligence tests do not tell you who will do well in the job, he said. Let people tell you what they really did in a difficult hour. Life at work belongs to it too. Light and air, a decent meal, but also free hours and work which is not dull. The quality of work life. But all this lives only in a bank where people can speak openly and try new things. Otherwise it is only paper. And don't bring it into all branches on one morning. Some places first, some levels first, some departments first, and first the simple form. Now five marks from Chikkodi. At the Chikotra Commercial Bank, one in three new officers leaves in the first year. Asha, the head of personnel, wants to change it, together with Ravindra. Asha sets up a real loan desk in an empty room, with real files. The new ones practise there for two weeks. It costs eighty thousand rupees, and Ravindra works out a benefit of two lakh. And old Ismail, who has decided loans for thirty years, tells his cases to a colleague, and she writes them down. Question one. What is this practice room called? And is it on or off the job? Vestibule training, off the job. Question two. How much is the return in per cent? One lakh twenty thousand by eighty thousand. One hundred and fifty per cent. Question three. Ismail and the notebook. Which step of SECI is it? Externalisation. Question four. After three months, Asha goes to the branches and checks whether they really work the way they practised. Which level of Kirkpatrick? The third, behaviour. Question five. She sits down with ten good officers and asks, what keeps you here? A stay interview. Akash counts, and we do five short ones, quietly. One. Who gave us the SECI model? Nonaka and Takeuchi. Two. Harsha makes one handbook out of three. Which step? Combination. Three. Three months in every department. Which method? Job rotation. Four. Which discipline did Senge call the fifth one? Systems thinking. Five. What is a promotion for, the past or the potential? For the potential. Look away from the screen. The four letters of SECI, please, and for each one, from where to where. Tacit to tacit. Tacit to explicit. Explicit to explicit. And explicit back to tacit. And Kirkpatrick's four steps? They liked it, they know it, they do it, and the bank notices it. Ask the oldest colleague in your branch one thing this week. What do you know that is not written in any circular? And write it down. In the evening Akash comes to Ranjani's table. He holds a five-hundred-rupee note between two fingers. It sounds dull, he says. She takes it to the lamp. Then she looks at him, and nods. In March, says Harsha, I must write down for each one of them how good they are. With marks. He says it quietly. I have never done this. Ranjani pushes an old sheet across to him, it is from her own first year. Read, she says. I got a four."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# A13 · "Nine Hundred Letters: Recruitment and Selection" · CLASS EDITION (r1, with cue sheet)
+# A13 · "Nine Hundred Letters: Recruitment and Selection" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8 / 9 (r2); every point fixed
 - Syllabus: A4.7, A4.8 — Recruitment and selection.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Savita, Shilpa); see `story_A.md`. Case: Hiranyakeshi Commercial Bank, Nipani (Leela, Yusuf).
@@ -95,7 +95,7 @@ N024 · Internal, and a promotion.
 
 ## Who pays whom, and when?
 
-N025 · Now these words from America that they like so much here. Learn them with one question. Who pays whom, and when?
+N025 · Now, these recruiting terms from America that the exam likes so much. Learn them with one question. Who pays whom, and when?
 > 5 C: "The types of recruiting: WHO PAYS, and WHEN?"
 
 N026 · You look for a new finance chief. You go to a search firm, and it says, first some money on the table, and then we begin. That is retained recruiting. Together it is about a third of what he earns in the first year.
@@ -113,7 +113,7 @@ N029 · If you need somebody for three months, you take her from a staffing agen
 N030 · And now something strange, it also stands on the list, although nobody is hired. A bank closes a department. It does not simply send forty people home. It pays somebody who helps them to find new work. That is outplacement.
 > 5 C: "OUTPLACEMENT: the EMPLOYER pays for help to DEPARTING staff to find new work"
 
-N031 · And the last one stands everything on its head. Normally you apply to the bank. In reverse recruiting, the bank applies to you. Please come to us, look what we can offer you.
+N031 · And the last one turns everything on its head. Normally you apply to the bank. In reverse recruiting, the bank applies to you. Please come to us, look what we can offer you.
 > 5 C: "REVERSE recruiting: the EMPLOYER pitches the role and benefits to qualified people, without waiting for applications …"
 
 N032 · Some people use this word for something else. There, the one who looks for work pays somebody to look for him. If the paper asks, take the first meaning, but do not be surprised by the second one.
@@ -128,7 +128,7 @@ N034 · A bank offers thirty lakh a year for a treasury head. It pays the search
 N035 · Contingency. Seven and a half lakh.
 > 5 C: "Contingency · 30 × 25% = ₹7.5 lakh"
 
-N036 · A bank closes its printing press, and it pays an adviser who writes applications together with the printers.
+N036 · A bank closes its printing press, and it pays an adviser who writes applications together with the printers. Which type is this?
 > 5 C: "Printing press closed · adviser helps the printers find jobs · the bank pays → type?" · H: 6 s
 
 N037 · Outplacement.
@@ -140,7 +140,7 @@ N037 · Outplacement.
 N038 · Now Harsha closes the door, and we come to selection. It is a staircase, and on each step some must stay behind.
 > 6 B: a staircase with eight steps, drawn one by one
 
-N039 · The first step is only a sieve. No degree, no experience, wants to be a driver. After one evening, one hundred and fifty letters are left. Nobody is taken on this step. You only send home those who clearly do not fit.
+N039 · The first step is preliminary screening. It's only a sieve. No degree, no experience, wants to be a driver. After one evening, one hundred and fifty letters are left. Nobody is taken on this step. You only send home those who clearly do not fit.
 > 6 C: "1. PRELIMINARY SCREENING: removes the clearly unqualified · not the final choice"
 
 N040 · On the second step they write a test. There are five kinds, and two of them are always mixed up. Let us stay there a moment.
@@ -161,7 +161,7 @@ N044 · Aptitude.
 N045 · The third step is the interview. Harsha likes to talk about cricket with them. And in the end he takes those who like cricket. Ranjani puts a sheet in front of him. The same questions for everybody, taken from the job, and no helping. A structured interview.
 > 6 C: "3. EMPLOYMENT INTERVIEW · STRUCTURED: based on job analysis, SAME questions for all, limited prompting → less bias"
 
-N046 · Fourth, you telephone. With the old boss, or with a teacher. Is it true what she wrote?
+N046 · Fourth, the reference check. You telephone. With the old boss, or with a teacher. Is it true what she wrote?
 > 6 C: "4. REFERENCE and BACKGROUND checks"
 
 N047 · Fifth, you decide. And the one who will work with her every day should have a voice there.
@@ -200,10 +200,10 @@ N056 · The second and the third.
 
 ## Is the test any good?
 
-N057 · Ketan has a kitchen scale at home. Whatever he puts on it, it shows one hundred grams too much. Always the same, every day. Is it a good scale?
+N057 · Now, how do you know if a test is any good? Ketan has a kitchen scale at home. Whatever he puts on it, it shows one hundred grams too much. Always the same, every day. Is it a good scale?
 > 8 S: a kitchen scale
 
-N058 · It is reliable, because it always shows the same. But it is not right. And whether something measures what it should measure, that is called validity.
+N058 · It is reliable, because it always shows the same. This is called reliability. But it is not right. And whether something measures what it should measure, that is called validity.
 > 8 C: "RELIABILITY: consistent, same result each time · VALIDITY: measures what it is meant to measure"
 
 N059 · A test can be reliable and still worthless. If we measured how tall the cashiers are, we would get the same every day, and it would tell us nothing about counting.
@@ -257,7 +257,7 @@ N073 · Question three. Monday and Friday. What is wrong?
 N074 · The doctor comes before the offer.
 > 9 C: "Decision → medical → offer"
 
-N075 · Question four. Other questions for each one. What does he lose?
+N075 · Question four. Different questions for each candidate. What does he lose?
 > 9 C: "4. Different questions for each → what is lost?" · H: 6 s
 
 N076 · He cannot compare them fairly any more. He needs a structured interview.
@@ -323,7 +323,7 @@ N093 · Retained, before. Contingency, when it has worked. And outplacement, the
 N094 · How did you come to your bank? Which road was it, and on which step were you most afraid?
 > 11 C: "Your task: name your own source and your 8 steps"
 
-N095 · Friday evening, three names stand on the wall next to Savita's. Harsha looks at them for a long time. And the other eight hundred and ninety-seven, he asks? They all get a letter, says Ranjani. A friendly one.
+N095 · Friday evening, three names are up on the notice board next to Savita's. Harsha looks at them for a long time. And the other eight hundred and ninety-seven, he asks? They all get a letter, says Ranjani. A friendly one.
 > 11 S: four names on the wall
 
 N096 · On Monday the three stand there, in new shoes. One of them holds the cash bundle the wrong way round. Shilpa looks at Ranjani. Ranjani takes off her watch, and lays it on the table.

@@ -1,6 +1,6 @@
-# B06 · "Pay Lobo or Bearer: What Makes a Paper Worth Money" · CLASS EDITION (r1, with cue sheet)
+# B06 · "Pay Lobo or Bearer: What Makes a Paper Worth Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: B2.1 — Negotiable Instruments Act, 1881: meaning, negotiation, indorsement, presumptions.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he); see `story_B.md`. Case: Hebri Hills Bank, Hebri (Vimala, Harish).
@@ -77,7 +77,7 @@ N018 · And could the fish company simply print notes itself, pay the bearer a h
 N019 · A cheque says eleven thousand in words. And in figures, one thousand one hundred. What do you pay?
 > 4 C: "Words: eleven thousand · figures: 1,100 → ?" · H: 5 s
 
-N020 · What the words say. A figure is soon wrongly written, a word isn't. Section eighteen.
+N020 · What the words say. A figure is easily written wrong, a word isn't. Section eighteen.
 > 4 C: "s. 18: WORDS prevail"
 
 N021 · And sometimes one can't tell if a paper is a note or a bill. Then the holder may choose. And he must then stay with it. Section seventeen, ambiguous instruments.
@@ -110,7 +110,7 @@ N027 · Back to Lobo. If he gives his cheque to somebody so that this person bec
 N028 · How does one do that? With a bearer cheque it's easy. You hand it over. Finished.
 > 6 C: "BEARER: by DELIVERY"
 
-N029 · With an order cheque you must do two things. Sign it on the back, and hand it over.
+N029 · With an order cheque you must do two things. Sign it on the back, and hand it over, that is delivery.
 > 6 C: "ORDER: by INDORSEMENT + DELIVERY"
 
 N030 · This signature is called an indorsement. And whoever dies after signing, before he gave it away? Then his son can't just hand it over. Both parts must come from the same person.
@@ -131,13 +131,13 @@ N034 · A piece of paper that is attached to the instrument, for more indorsemen
 
 ## Six ways to sign
 
-N035 · How one signs on the back changes everything. Lobo writes only his name. Then the paper becomes a bearer one. Whoever finds it can use it.
+N035 · How one signs on the back changes everything. Lobo writes only his name. That is in blank. Then the paper becomes a bearer one. Whoever finds it can use it.
 > 7 C: "1 IN BLANK: only the name → payable to BEARER"
 
 N036 · He writes, pay Kamala, and his name. That's in full. Now only she can go on with it.
 > 7 C: "2 IN FULL: 'Pay Kamala' + signature"
 
-N037 · He writes, pay Kamala only. This word only stops the journey.
+N037 · He writes, pay Kamala only. That is restrictive. This word stops the journey. A restrictive indorsement.
 > 7 C: "3 RESTRICTIVE: 'Pay Kamala ONLY' → no further negotiation"
 
 N038 · He writes, without recourse. Then he says, if the paper isn't paid, don't come to me.
@@ -146,7 +146,7 @@ N038 · He writes, without recourse. Then he says, if the paper isn't paid, don'
 N039 · He writes, pay Kamala when her son is married. That is conditional.
 > 7 C: "5 CONDITIONAL: depends on an event"
 
-N040 · And he writes, pay Kamala half of it. That doesn't work. A paper can't be torn into two debts. Only if half has already been paid, and this is noted on it, then the rest may go on.
+N040 · And he writes, pay Kamala half of it. A partial indorsement. That doesn't work. A paper can't be torn into two debts. Only if half has already been paid, and this is noted on it, then the rest may go on.
 > 7 C: "6 PARTIAL: ✗ invalid · ✓ only if part was PAID and noted: the balance"
 
 N041 · Pay Kamala, without the word only. May she pass it on?
@@ -164,7 +164,7 @@ N044 · A bearer cheque.
 
 ## The boy, and what one believes
 
-N045 · A boy of sixteen has written a cheque and given it to Lobo. Is it worthless?
+N045 · A boy of sixteen has written a cheque and given it to Lobo. Have a guess. Is it worthless?
 > 8 C: "Drawn or indorsed by a MINOR → void?" · H: 5 s
 
 N046 · No. It binds all the others who signed. Only not the boy.
@@ -179,7 +179,7 @@ N048 · That there's enough money in the account, does the law believe that too?
 N049 · No. That isn't in the list.
 > 8 C: "✗ SUFFICIENT FUNDS is not presumed"
 
-N050 · And if it is proved that the paper was stolen, or got by fraud? Then everything turns. Now whoever holds it must prove that he was honest and paid for it.
+N050 · And if it is proved that the paper was stolen, or got by fraud? Then the burden of proof turns. Now whoever holds it must prove that he was honest and paid for it.
 > 8 C: "Lost, stolen, fraud → burden SHIFTS: the holder must prove he is a HOLDER IN DUE COURSE"
 
 

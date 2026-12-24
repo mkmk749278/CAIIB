@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A bet for a hundred rupees + How small is later money? + Payback + What payback doesn't see + The bank wants to see profit + What did it cost me? + Case: Nandidurga Grapes, Chikkaballapur + Six quick ones + Three bases, two blind eyes (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Tejas lays a hundred rupees on the table. Either this now, he says, or the same note in two years. Shailaja already has it in her hand. You see, says Dattatreya. You didn't have to do any sums for that. Everybody knows that later money is smaller money. And there are other questions which one asks before buying a machine. When do I get my money back? How much profit does it make? Today's methods answer these. More than seventy old questions came from this one hour. You remember the row of the pumps. Ten crore out, four times three back, and in the last year four. Put a hundred rupees into the bank at ten per cent. After a year one hundred and ten, after two years one hundred and twenty-one. That's the way forwards, compounding. Multiply by one plus the rate, once for each year. And now walk backwards. One hundred and twenty-one rupees in two years are worth a hundred today. So divide, once for each year. Discounting. On your calculator, press seventy-two point six, divided by one point one, and the equals key twice. Sixty. If a table is printed, somebody has already divided for you. At twelve per cent, a rupee in one year is worth eighty-nine paise. In five years, fifty-seven. If the same sum comes each year, add up the factors. That's the annuity factor you know from the loan. A small trap. Money comes at the end of the first year. What is it at the end of the third year? For how many years does it grow, three or two? Two. Count the steps, not the numbers. And if interest is added four times a year, take a quarter of the rate and four times the periods. Shailaja's first question needs none of this. When do I have my ten crore back? She adds up on her fingers. Three, six, nine. After three years nine crore are back, and one is missing. In the fourth year three come. So a third of this year. Three point three three years. If the same comes each year, it's even easier. Twelve lakh out, three each year. Four years. Now you, with uneven ones. Sixty lakh out. Then fifteen, twenty, twenty, and twenty-five. After three years fifty-five. Five are missing, of twenty-five. Three point two years. And point two years aren't two months. Times twelve, two point four months. The exam likes to give you profit instead of cash. A machine costs eight lakh. The profit is one lakh twenty thousand, after ten per cent straight-line depreciation, but before fifty per cent tax. What is the payback period? After tax sixty thousand. Plus depreciation of eighty thousand, one lakh forty thousand. Eight by one point four, five point seven years. Whoever divides by the profit gets more than thirteen years. First always turn profit into cash. The rule is simple. The shorter, the better. And many firms set a limit, for example seven years. Whatever takes longer is out. It shows how quickly the money is free again. So it's good for the liquidity, and for the fear that something changes. But it is blind in two eyes. It counts a rupee of the fourth year like one of the first. And what comes after the payback, it doesn't see at all. Two machines, both cost nine lakh and are back in three years. One then stops, the other runs for ten years more. Payback says, equally good. Which of these is not a feature of payback? It is simple. It takes the time value into account. It looks at the recovery of the money. The time value. This came at least five times. You can mend the first eye. First make each year small with its factor, and then count. The discounted payback. For the pumps at twelve per cent, two point six eight, two point three nine, two point one four, one point nine one. After four years nine point one one. The rest comes in the fifth year. Four point four years. Four point four instead of three point three. It is always longer. But the second eye remains blind. Tejas says, my office doesn't look at the cash box, but at the profit and loss account. For this there's a second method. The accounting rate of return. Here you do take the profit. Don't put the depreciation back in. It is the only method of the whole family that works with profit. The pumps bring one point two crore profit a year. And the machine costs nine and a half. Twelve point six per cent. That's the first way, on the initial investment. But the money isn't stuck in it for five years in full. It becomes less each year. On average, half of the beginning and the end together. And add the working capital, for that stays in the whole time. At the end the machine still brings half a crore, and half a crore of working capital stays in all the time. So nine and a half plus a half, by two, five. Plus a half, five and a half. And one point two by that, twenty-one point eight per cent. The same machine, and suddenly nearly twice as good. So read in the question on which basis. Now you. Cost twenty lakh, salvage four, working capital three. Average profit three lakh. Both ways. Three by twenty, fifteen per cent. The average is fifteen, so twenty per cent. The third way was the subject of a case that came thirty-one times. The annual basis. For each year, the profit of this year by the book value at its beginning. A machine for twelve lakh loses three lakh a year. In the first year it brings two point four lakh profit, in the second two point seven. What is the return in each year? First year, two point four by twelve, twenty per cent. In the second year, only nine lakh stand in the books. Thirty per cent. And its weakness is quickly said. It uses book profit, not cash. And it doesn't know the time value either. So two of the methods don't discount. Which two? The simple payback, and the accounting rate of return. There's still a small brother, the return on investment. What did it bring, divided by what did it cost? The exam turns it round. A fund brought thirty-six lakh profit. That was twelve per cent. What did it cost? Thirty-six by zero point one two. Three hundred lakh. And now with one other word. When it was sold, fifty-seven and a half lakh came in, all in all. The return was fifteen per cent. What did it cost? Fifty lakh. Here your own money is in it, so divide by one point one five. Yield is only the gain. Realisation is everything that comes back. On this one word hangs the mark. A company called DuPont took the return apart into two pieces. How much is left of each rupee of sales? And how often does the capital turn over? Varada, six crore profit on sixty, ten per cent. Sixty crore sales with fifty crore capital, one point two times. Together twelve per cent. And if you take the profit before interest and tax instead, that is the return on capital employed. Eight by fifty, sixteen. And one from the paper, with quite small steps. A thousand pieces at fifty rupees, thirty rupees variable costs each, eight thousand fixed. Sixty thousand invested. What is the return? Contribution twenty thousand, profit twelve. Twenty per cent. Five marks from the vineyards. Nagaveni wants a cold store for forty lakh, without salvage value. Cash flows of twelve, fourteen, sixteen and ten lakh. Her average profit after tax will be four lakh. Tabrez at the bank only takes projects under three years. Question one. The payback period? After two years twenty-six. Fourteen lakh are missing, of sixteen. Two point eight eight. Question two. Does she get through at Tabrez's? Yes. Question three. The accounting rate of return on the initial investment, and on the average one? Ten per cent, and twenty. Question four. What are the sixteen lakh of the third year worth today, with a factor of zero point seven five one? A little over twelve lakh. Question five. Which year does payback not see at all? The fourth. Tejas lays the note on the table again. Whoever has all six may keep it. One. Which method uses profit instead of cash? The accounting rate of return. Two. Simple or discounted payback, which is longer? The discounted one. Three. Thirty lakh out, six a year. Payback? Five years. Four. Cost plus salvage by two, plus what? Working capital. Five. Realisation fifty-five, return ten per cent. The cost? Fifty. Six. Profit margin times turnover, whose name does it carry? DuPont. Look away from the screen. The accounting rate of return has three bases. Which? Initial investment, average investment, and year by year on the opening book value. And the two blind eyes of payback? The time value, and everything afterwards. Take something you bought to save money, a pressure cooker perhaps. In how many months had you got your money back? Dattatreya has written five new numbers next to the old row. They're all a little smaller than those above them. If I add these up, says Shailaja, and take away the ten? Then, says Tejas, and he puts his note away, you finally ask the right question."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>A07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The road is gone + Plan B + What is coming? + When you have old figures + Now decide (N001–N046)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N046", "text": "Vaishali is still on the phone, and she has to shout. The bridge to Kundgol is under water. The school is closed. Nobody comes to the branch, and the cash van cannot come either. Two hundred and fifty accounts, she says. By when, please? Ranjani looks into the plan. There is nothing about water in it. Harsha looks too, as if a page might be missing. What do we do now, he asks? We begin to think, says Ketan. A bit late. That is our class today. What you prepare before the rain comes. How you guess what is coming. And how you decide, when you still do not know enough. No plan can stop the rain. So a good planner writes a second sheet beside the first. What if the road is gone? What if the RBI raises the rate? What if the staff go on strike? For each of these he decides now what he will do then. This is contingency planning. Notice that he does not prevent anything. He accepts that things go wrong. But on the bad morning, he does not sit there and discuss. He opens the drawer. What is on such a sheet? First the signal, and it must be sharp. Not, if it rains a lot. But, if the bridge is closed for two days. That is the trigger. Then what we do at once. The cash comes over Shiggaon, and Vaishali opens two hours a day in the panchayat hall. Then who has the authority to say, start now. And once a year you try it out, like a fire alarm. That is a lot of work for a sheet which mostly stays in the drawer, says Harsha. True. Most of these plans are never used. The people and the machines that stand ready cost money. So you must weigh it. For the bridge it pays. For snow in Hubballi it does not. And if many things may change at the same time? The rain, the rate, and a new bank across the road. Then one Plan B is not enough. You paint three or four pictures of the future, a good one, a bad one, a strange one. And you ask how we would live in each. That is scenario planning. It has another good side. When the whole room believes in only one future, nobody dares to doubt it. With four pictures on the wall, doubting is part of the work. Airlines, telephone companies, computer makers live like this all the time. Their world is complicated, and it never stands still. They must adapt again and again. And now a word that sounds the same and is something else. You remember Ketan's three old bosses. The third one always said, it depends. There is no one best way, it depends on the situation. That is the contingency approach, a way to manage. Contingency planning is a sheet in a drawer. A bank branch wants to grow its loans fast. Its manager writes down what he does if interest rates jump, or if business in the town goes down. And his friend says, every branch must be led in a different way. Which is which? The manager does contingency planning. His friend speaks for the contingency approach. The flood is over, and now Ranjani needs a figure for the next quarter. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly. How far ahead do you look? There are two rulers, and you should know both. In Indian banking books, short means up to one year. Medium is one to three years. Long is more than that, three to five and beyond. The books on operations use much shorter periods. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year. Now suppose that you have no old figures. A new product, for example. Then you can only ask people. The quickest way is to put the chiefs around a table, and each one says what he thinks. That is the jury of executive opinion. You know what happens at such a table. The biggest boss speaks first, and then everybody has the same opinion. So somebody had a clever idea. Ask the experts in writing, and without names. Collect the answers, show them around, and ask again. This is the Delphi technique. You can also ask those who sell. The field officers know their streets, only they are sometimes too cheerful. You can ask the buyers themselves what they want to buy. That works if there are only a few big ones. Or you ask a small part of all the people, a sample. Five economists get a letter with the same question. None of them knows who the others are. After a week they see all the answers, and they may change their own. What is this method called, and why is it better than a meeting? Delphi. Nobody is pushed by a loud voice or a big name. For home loans the region has old figures, month after month. Then you can let the past run on into the future. The books call it extrapolation. And what you use is a time series, simply figures in the order of time. In such a line of figures, four things are hidden. Every year it is a little more, that is the trend. Before Deepavali it always jumps, that is the season, or seasonality. In good years of the economy it swells, and in bad years it shrinks, over many years. That is the cycle. And then there was the week when the software was down. That comes from nowhere, and it does not come back. That is randomness. The books multiply all four together, and that gives the sales of the month. If you want to see the trend, you must smooth out the jumps. The simplest way is a moving average. You take the last few months and their average. Next month you drop the oldest and take the new one. May one hundred and five lakh, June one hundred and twenty, July one hundred and thirty-five. What does the three-month average say for August? One hundred and twenty lakh. But loans are growing, says Harsha, and July should count more than May. Then give each month a weight. This is the weighted moving average. May zero point two, June zero point three, July zero point five. Together they must be one. One hundred and five, one hundred and twenty, one hundred and thirty-five. Take each one times its weight, and add. One hundred and twenty-four and a half lakh. A little more than before, because July carries more weight now. The third way is called exponential smoothing, and it needs only two figures. What really happened last month, and what you had thought before. You mix the two. The share of the new figure is called alpha. For July we had thought one hundred and fifteen, and it was one hundred and thirty-five. Alpha is zero point four. So zero point four of the real figure, and zero point six of the old guess. That gives one hundred and twenty-three. The higher the alpha, the faster you believe the newest month. And at the end of August you look back. How wrong was I? If you take the average of the mistakes, ignoring plus and minus, that is the mean absolute error. If you first square them, then take the average, and take the root at the end, the big mistakes hurt more. That is the root mean square error. And as a percentage of what really came, it is called the mean absolute percentage error, MAPE. There is one catch. You divide by the real figure. If the real figure is zero in one month, you cannot do it. So Ranjani has a figure. But a figure decides nothing. The villages behind the bridge need a bank, even when it rains. Shall we buy a bank van with everything inside? Or rent a small counter on the other side of the river? Before that, two questions which they like. Deciding belongs to which function of management? To planning. When you plan, the moment when you choose one way is the heart of it. And there are two kinds of decisions. May this customer have his small overdraft on the salary account? There is a rule for it, and you do it twenty times a week. That is a programmed decision. The van is new. Nobody has a rule for it, and half of the facts are missing. That is a non-programmed one. Harsha is all for the van. I just feel it, he says. Ketan lifts three fingers. There are three old principles, and the paper is very fond of them. First, say what the problem really is. Is it the road, or is it that these villages never had a bank? This is the principle of definition. Second, I just feel it is not enough. Bring facts. Whoever decides by gut feeling, or because he wants to be a hero, breaks the principle of evidence. And the third has a strange name, so listen well. The principle of identity. The same rain is a problem for Vaishali, and a good season for the farmer. The same fact looks different to different people, and at different times. So look at it through more than one pair of eyes. A manager lends to a new kind of business. The data say no, but he trusts his luck. Another one listens only to his own view and calls it the truth. Which principle does each of them forget? The first one forgets evidence. The second forgets identity. How does a clean decision run? In six steps, and you do them every time when you buy a phone. First you notice that you need one. Then you collect a few. You compare them. You take one. You use it. And after a month you ask yourself, was that right? Some books cut it into seven or eight. The order stays. And it does not end with the choice. The last thing is always to look back. What do you compare them by? The money, of course. What does it cost, what does it bring, and when is the money back? Then the advantages and disadvantages. And how soon can we have it? All of these are right, so if the paper lists them, it is all of the above."}]}, {"file": "part_2.mp3", "section": "With numbers, and without + People decide, not calculators + Case: Aghanashini Commercial Bank, Kumta + Five before the sun comes out + In your head (N047–N098)", "turns": [{"speaker": "Teacher", "first": "N047", "last": "N098", "text": "Back to the van. It costs twenty lakh, and that money is gone. If the villages come to it, it brings sixty lakh. If they do not, only fifteen. Vaishali knows her people, and she says, six out of ten that they come. Now you do what every careful trader does. You weigh each result with its chance. Sixty times zero point six, fifteen times zero point four, and you add them. Then you take away what you paid at the beginning. That is the expected monetary value, EMV. What does the van come to? Twenty-two lakh. The small counter costs nothing at the beginning. It brings twenty lakh if many come, and ten if few come. That makes sixteen. So the van wins, twenty-two against sixteen. And if Harsha had forgotten the twenty lakh for buying it, he would have said forty-two. But what if nobody can tell you the chances? Then this sum does not work, and you need a rule. Put down what is left after the cost. The van leaves forty in the good case. In the bad case you lose five. The counter leaves twenty or ten. The cheerful one looks only at the best case. Forty is more than twenty, so he takes the van. The best of the best, maximax. The careful one looks only at the worst. Ten is better than minus five, so he takes the counter. The best of the worst, maximin. It comes from Wald. The third one asks, how much would I be sorry afterwards? With the van, if few come, he has minus five and could have had ten. From minus five up to ten the gap is fifteen, so his regret is fifteen. With the counter, if many come, he has twenty and could have had forty. His regret is twenty. He wants the smallest regret, and that is the van. This is minimax regret, by Savage. Two more by name. Hurwicz stands between the cheerful one and the careful one, and mixes them. And Laplace says, if I know nothing, then every case is equally likely. So maximin looks at the money which you get. Minimax regret looks at the money which you miss. And now you. A bank does not know the chances, and it wants to be safe even in the worst case. Which rule? Maximin. Ranjani could look at vans for a whole year. There are hundreds. But her head is only one head, and her day has only so many hours. Herbert Simon called this bounded rationality. We want to be reasonable, and we can be so only within limits. So what do we do? We take the first one that is good enough. Not the best in the world, just good enough. This is called satisficing. And it is not lazy. Often it is wise. Something else is not wise. Our branch in Panaji has an app which nobody uses. Fifty lakh is in it already, and it still does not work. So they put in another twenty, because otherwise the fifty would be lost. But that fifty is lost anyway. That is escalation of commitment. Would it help to decide in a group? Often yes. Five people know more than one, and they have more ideas. And whoever was part of it also helps to carry it out. But it takes time, and time is money. They may quarrel. One strong person may talk everybody down. If the paper lists the good sides of a group, and time and cost are among them, that one is wrong. And the most dangerous thing is a group that likes each other too much. Everybody has a doubt, and nobody says it, because it is so nice and peaceful. That is groupthink. There are two remedies. You ask one person to be against it, on purpose. He looks for every hole. He is the devil's advocate. Or you make two teams, with two opposite views, and you let them fight it out. That is dialectical inquiry. A committee looks for a printer. The third offer is fine, so they take it and go home. Another one keeps paying for a broken lift, since so much money is in it already. Give me the two names. Satisficing, and escalation of commitment. Now a case for five marks, from Kumta on the coast. Kalpana looks after the money market at the Aghanashini Commercial Bank. Her plan needs calm interest rates. So on a second sheet she has written, if the yield jumps by thirty points in a day, we go into short bills at once. She has also written to six experts, and none of them knows about the others. After the first round, she sends all the answers back to them, and asks again. Then her team meets. Vinayak wants a certain deal. Do not show me tables, he says, I have a nose for this. Young Trupti sees that something is wrong with it. But it is such a nice team, and she says nothing. Question one. What is the second sheet called? And what do you call the thirty points on it? Contingency planning. The thirty points are the trigger. Question two. The six letters. Which method is that? And would it still be the same if all six sat in one room? Delphi. In one room it would lose the point of it, because everybody would hear the strongest voice. Question three. Vinayak and his nose. Which principle? Evidence. Question four. And what is it that keeps Trupti quiet? Groupthink. Question five. Kalpana makes two teams. One must fight for the deal, and the other against it. What is this called, and what is it called with only one person? Dialectical inquiry. With one person it would be a devil's advocate. Outside, there is a first patch of blue sky over Hubballi. Five short ones. One. Sales of a shop. One hundred and twenty, one hundred and forty, one hundred and sixty. What is the three-month average? One hundred and forty. Two. Umbrellas sell well every June. Which of the four parts of a time series is that? Seasonality. It comes back every year. Three. A forecast for the next nine months. Short, medium or long, in an Indian banking book? Short. Up to one year. Four. Somebody opens a savings account by the checklist. Is that a programmed decision or not? Programmed. There is a rule for it. Five. More ideas, more team spirit, less time. Which of these is not a good side of deciding in a group? Less time. It takes more. Look away from the screen, and go back to the phone call. What four things should have been on the second sheet? A clear signal, what to do at once, and who may start it. And somebody has tried it before. And from the rain to the van. What were the six steps of a decision? Notice the problem, and collect the options. Compare them, and choose one. Do it, and look back. Is there a second sheet in your branch for a day without network? Ask who may start it. If three people give you three names, there is no plan. The van is ordered. It is blue. Harsha walks around it twice. And who drives it, he asks? Who counts the cash, and whom do they call when something breaks? Nobody has an answer, and all three of them look at each other. Then that is our work for next time, says Ranjani. Who does what."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

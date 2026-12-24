@@ -111,7 +111,7 @@ N029 · Depreciation.
 
 ## What does a factory cost?
 
-N030 · Tejas needs another paper. The whole cost of the pump line, not only the machine. There's a list for it, ten headings, from the first journey to the last rupee.
+N030 · Before he says yes, Tejas needs another paper. The whole cost of the pump line, not only the machine. There's a list for it, ten headings, from the first journey to the last rupee.
 > 5 C: "PROJECT COST: 10 HEADS"
 
 N031 · First, what you spend beforehand. Then the land. The buildings. The machine. And the small things around it, like pipes and power lines.
@@ -123,7 +123,7 @@ N032 · Then five you don't see. Know-how and patents. Costs before the start. O
 N033 · If a machine comes from abroad, it costs more than on the bill. Freight, insurance, customs, fitting. All that is the landed cost.
 > 5 C: "LANDED COST = CIF price + duty + spares, handling + erection"
 
-N034 · The last heading is the most important one, margin money. The pumps need four crore for stock and dealers. Suppliers carry two of them. So there's a gap of two.
+N034 · The last heading is the most important one, margin money. The pumps need four crore for stock and dealers. Suppliers carry two of them. So there's a working capital gap of two.
 > 5 B: "WORKING CAPITAL GAP = CURRENT ASSETS − CURRENT LIABILITIES (without bank) = 4 − 2 = ₹2 crore"
 
 N035 · The bank doesn't pay the whole gap. A quarter must come from Shailaja herself, from long money. Half a crore.
@@ -144,13 +144,13 @@ N038 · The gap is sixty. Fifteen, and forty-five.
 N039 · In the beginning you only have an idea. There the estimate may be off by thirty-five per cent, up or down. Order of magnitude, it's called.
 > 6 C: "ORDER OF MAGNITUDE: ± 35% · idea only"
 
-N040 · With first drawings it's fifteen. And with every screw on paper it's five.
+N040 · With first drawings it's fifteen. And with every screw on paper it's five. That's the definitive estimate.
 > 6 C: "APPROXIMATE: ± 15% · DEFINITIVE: ± 5% (detailed engineering)"
 
 N041 · Thirty-five, fifteen, five. The more you know, the narrower.
 > 6 C: "35 → 15 → 5"
 
-N042 · And when it's built, you ask, did we stay within it? What was allowed, by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
+N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What was allowed, by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
 > 6 B: "COST EFFICIENCY = ALLOWED ÷ ACTUAL × 100 = 63 ÷ 60 × 100 = 105% → under budget"
 
 N043 · And one last ratio, it was asked with a small hook. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
@@ -186,7 +186,7 @@ N051 · Question three. How much is in the box at the end?
 N052 · Four lakh.
 > 7 B: "10 + 54 − 60 = ₹4 L"
 
-N053 · Question four. Her accountant Hanif wants to take off depreciation of three lakh too.
+N053 · Question four. Her accountant Hanif wants to take off depreciation of three lakh too. Is he right?
 > 7 C: "4. Depreciation ₹3 L in the cash budget?" · H: 5 s
 
 N054 · No. No cash moves.

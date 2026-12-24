@@ -7,7 +7,7 @@ BAN = ["lock in", "lock down", "lock these", "trap number", "golden rule", "dead
        "calculator ready", "seal", "crisp", "sacred", "gold standard", "look at the card", "on your card", "option a", "option b", "option c", "option d",
        "lesson c zero", "lesson b zero", "lesson a zero", "chapter one", "chapter two", "punch it in", "exact match", "exact same", "biggest trap"]
 def main(p):
-    t = open(p, encoding="utf-8").read().replace("\\", "")
+    t = open(p, encoding="utf-8").read().replace("\\", "").replace("Kudla Crisp", "Kudla snacks")
     out = []; hints = []
     rows = re.split(r"(?m)^(?=N\d+\w* ·)", t)[1:]
     if not rows: print("FAIL: no line of the form 'N001 · text'"); return 1
@@ -27,6 +27,15 @@ def main(p):
         if not cues: out.append(f"{nid}: no cue line '> …' under it")
         if txt.endswith("?") and not any(re.search(r"H: ?\d+", c) for c in cues): miss += 1
         if re.search(r"\b[A-Z] [A-Z]\b(?! [a-z])", txt) and re.search(r"\b(?:[A-Z] ){2,}[A-Z]\b", txt): out.append(f"{nid}: letters spaced out: write the short form plain (EBITDA, CAIIB)")
+    # a listener has no screen: the figures of a case must be spoken, not only stand on its card (25 Dec 2026)
+    num = r"\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|\w+ty|hundred|thousand|lakh|crore|half|quarter)\b"
+    rows, said = open(p, encoding="utf-8").read().split("\n"), ""
+    for x in rows:
+        if x.startswith("##"): said = ""
+        elif re.match(r"[NRM]\d", x): said += " " + re.sub(r"(?i)five marks", "", x)
+        elif x.startswith(">") and '"Case ·' in x:
+            n = len(re.findall(r"\d[\d,.]*", x.split("Case ·")[1]))
+            if n >= 4 and len(re.findall(num, said, re.I)) < 0.6 * n: out.append(f"case card has {n} figures and the voice does not say them")
     if miss > 6: out.append(f"{miss} lines end with a question and have no pause '· H: 5 s' in their cue: a question to the learner needs one")
     words = sum(len(r.split("\n")[0].split()) - 2 for r in rows)
     print(f"{len(rows)} lines, {words} spoken words, average {words/len(rows):.0f} a line, {long} lines over {HINT} words")

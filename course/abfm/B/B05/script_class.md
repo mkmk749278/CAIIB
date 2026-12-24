@@ -42,7 +42,7 @@ N008 · The neighbour still pays his four crore interest, not a rupee more. Four
 N009 · There is the big car. The bank wants only its interest, and everything above it belongs to the owner.
 > 2 C: "FINANCIAL LEVERAGE = use of FIXED-CHARGE money (debt, preference) to magnify EPS"
 
-N010 · And in a bad year, ten per cent less? What happens to his twelve rupees and to his ten?
+N010 · And in a bad year, ten per cent less? What happens to her twelve rupees and to his ten?
 > 2 C: "EBIT −10% → Varada? Nagaraja?" · H: 8 s
 
 N011 · Shailaja loses ten per cent, and he loses twenty. There is the empty garage.
@@ -57,7 +57,7 @@ N012 · You can guess it. E-B-I-T, divided by what is left after interest. Eight
 N013 · E-B-T is only earnings before tax, so interest is off, tax not yet.
 > 3 C: "EBT = EARNINGS BEFORE TAX = EBIT − interest"
 
-N014 · Or in words. The change of the E-P-S in per cent, by the change of the E-B-I-T in per cent. This sentence alone came seven times.
+N014 · Or in words. The change of the E-P-S in per cent, divided by the change of the E-B-I-T in per cent. This sentence alone came seven times.
 > 3 C: "DFL = % change in EPS ÷ % change in EBIT"
 
 N015 · Put both bars side by side. The first goes from sales to E-B-I-T, the second from E-B-I-T to E-P-S. They meet in the middle.
@@ -132,7 +132,7 @@ N035 · Now an odd question from the paper, and it came at least four times. A b
 N036 · To financial leverage. For at the first break-even point E-B-I-T itself is zero. If it is still positive, only the interest can be to blame.
 > 5 C: "FINANCIAL leverage: below the FINANCIAL break-even"
 
-N037 · And if this point lies at nil? Then there's no fixed charge, so the leverage is one.
+N037 · And if the financial break-even point is zero? Then there's no fixed charge, so the leverage is one.
 > 5 C: "Financial break-even nil (no debt, no preference) → DFL = 1"
 
 N038 · So, more than one, what does it say? And below zero?
@@ -147,7 +147,7 @@ N039 · More than one, he stands above his break-even point, and profit and E-P-
 N040 · Should Shailaja borrow at all? There's one single comparison. What does her whole money earn, and what does the bank want?
 > 6 C: "RETURN ON INVESTMENT (ROI) ↔ COST OF DEBT, before tax"
 
-N041 · In her company work fifty crore, and they earn eight. That's sixteen per cent. Tejas wants twelve. So with each borrowed rupee she keeps four paise for herself.
+N041 · In her company fifty crore are at work, and they earn eight. That's sixteen per cent. Tejas wants twelve. So with each borrowed rupee she keeps four paise for herself.
 > 6 B: "ROI = 8 ÷ 50 = 16% > 12% → FAVOURABLE"
 
 N042 · This is called trading on equity. If the return were only ten, she'd pay two paise on top for each rupee. Unfavourable.
@@ -174,7 +174,7 @@ N047 · Tejas looks at the second bar from the other side. He asks, how often co
 N048 · At the neighbour, eight by four, twice. At Shailaja, eight by zero point six, more than thirteen times. There a banker sleeps well.
 > 7 B: "Nagaraja 8 ÷ 4 = 2 times · Varada 8 ÷ 0.60 = 13.3 times"
 
-N049 · It came nearly thirty times, and always from E-B-I-T. Not from the profit after tax, and not from the sales. Its other name is times interest earned.
+N049 · This is the interest coverage ratio. It came nearly thirty times, and always from E-B-I-T. Not from the profit after tax, and not from the sales. Its other name is times interest earned.
 > 7 C: "✓ EBIT · ✗ PAT · ✗ sales · also: TIMES INTEREST EARNED"
 
 N050 · Now you. Sales forty lakh, all operating costs thirty-one lakh. Interest three lakh.
@@ -183,7 +183,7 @@ N050 · Now you. Sales forty lakh, all operating costs thirty-one lakh. Interest
 N051 · Nine by three. Three times.
 > 7 B: "(40 − 31) ÷ 3 = 3 times"
 
-N052 · And he looks at three other small ratios. Debt by equity. How many rupees of others stand beside one of our own?
+N052 · And he looks at three other small ratios. Debt by equity. How many rupees of borrowed money stand beside one rupee of our own?
 > 7 C: "DEBT-EQUITY RATIO = DEBT ÷ SHAREHOLDERS' EQUITY"
 
 N053 · Then the whole assets by equity. The equity multiplier. If debt and equity are forty each, then eighty by forty, two. It is always one more than the ratio before.

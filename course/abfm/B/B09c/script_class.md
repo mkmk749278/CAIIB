@@ -1,6 +1,6 @@
-# B09c · "The Rate at Which Nothing Is Left: IRR and MIRR" · CLASS EDITION (r1, with cue sheet)
+# B09c · "The Rate at Which Nothing Is Left: IRR and MIRR" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 11 to 15)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 9 / 9 (r1); every point fixed
 - Syllabus: B3.9 — Investment appraisal techniques: internal rate of return, modified internal rate of return; choosing between methods.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Skandagiri Printers, Chikkaballapur road (Vasanthi, Peter).
@@ -102,7 +102,7 @@ N025 · The boss on the phone would shout, twenty. But count the rupees, at ten 
 N026 · The small one leaves zero point nine lakh over. The big one two point three.
 > 5 B: "12 ÷ 1.10 − 10 = 0.91 · 57.5 ÷ 1.10 − 50 = 2.27"
 
-N027 · Would you rather have twenty per cent of ten, or fifteen per cent of fifty? You can't spend per cent on the market.
+N027 · Would you rather have twenty per cent of ten, or fifteen per cent of fifty? You can't spend percentages in the market.
 > 5 C: "Conflict → choose the higher NPV: more WEALTH in rupees"
 
 N028 · Such a conflict only comes with projects that shut each other out. And for three reasons. Different size, different timing, or different life.
@@ -117,7 +117,7 @@ N030 · Net present value.
 
 ## What happens to the money in between?
 
-N031 · There's still a hidden sentence, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year?
+N031 · There's still a hidden sentence, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year? This is the question of reinvestment.
 > 6 S: a full cash box, four years to go
 
 N032 · N-P-V says, she puts them out again at her cost of capital. Twelve per cent. That can be done.
@@ -153,7 +153,7 @@ N041 · Root of one point eight five six, and once more the root. Sixteen point 
 N042 · The ordinary rate would be nearly twenty-two here. And the cost of capital was ten. The modified one lies in between. With a good project it always does.
 > 6 C: "COST OF CAPITAL 10% < MIRR 16.7% < IRR 21.9%"
 
-N043 · And it always gives one single answer, also for the quarry.
+N043 · And it always gives one single answer, even for the quarry.
 > 6 C: "MIRR: ONE answer, even with several sign changes"
 
 N044 · So why was the modified rate invented? Two faults of the old one. Which?
@@ -165,10 +165,10 @@ N045 · The unrealistic reinvestment, and several rates at once.
 
 ## The whole family
 
-N046 · Now they all sit at one table. Two are too comfortable to discount. Payback, and the accounting rate of return.
+N046 · Now they all sit at one table. Two don't discount at all. Payback, and the accounting rate of return.
 > 7 C: "NON-DISCOUNTED: PAYBACK · ARR"
 
-N047 · The others all discount. Net present value, the index, the internal rate, the modified one, and the discounted payback. It was asked, which list has only these?
+N047 · The others all discount. Net present value, the profitability index, the internal rate, the modified one, and the discounted payback. It was asked, which list has only these?
 > 7 C: "DISCOUNTED CASH FLOW: NPV · PI · IRR · MIRR · DISCOUNTED PAYBACK"
 
 N048 · In practice, nobody takes only one. Payback for the fear, the accounting rate for the bank, and N-P-V for the decision.

@@ -35,7 +35,7 @@ N006 · Did they strike the Act down, or leave it?
 N007 · They left it standing. The offence, the attachment, the arrest, the burden of proof, the hard bail, and the statements before the officer.
 > 2 C: "UPHELD: s. 3 offence · s. 5 attachment · s. 19 arrest · s. 24 burden of proof · s. 45 bail · s. 50 statements"
 
-N008 · But they said one sentence that helps the accused. Without the first crime there is no laundering. If he is finally acquitted of the cheating, then he can't be punished for having washed the money of the cheating.
+N008 · But they said one sentence that helps the accused. Without the first crime there is no laundering. If he is finally acquitted of the first crime, then he can't be punished for having washed its money.
 > 2 C: "Finally DISCHARGED or ACQUITTED of the SCHEDULED OFFENCE → no money laundering offence"
 
 N009 · A man is charged with cheating and with laundering. The cheating case ends for good with an acquittal. What becomes of the second?
@@ -59,7 +59,7 @@ N013 · Must they proceed like an ordinary civil court, with all its paper? No. 
 N014 · But they have the powers of such a court. They may summon somebody, put him on oath, and have papers brought.
 > 3 C: "s. 11: POWERS of a civil court (summon, oath, documents)"
 
-N015 · So not the procedure, but the powers. Which of the two binds them, and which do they own?
+N015 · So there are two things, the civil procedure and the powers of a civil court. Does the procedure bind them? And do they have the powers?
 > 3 C: "Civil procedure: bound? · civil court powers: yes or no?" · H: 7 s
 
 N016 · They're not bound by the procedure. But they have the powers.
@@ -83,7 +83,7 @@ N020 · Confirm, and confiscate. Who does which?
 N021 · The authority confirms. The Special Court confiscates.
 > 4 C: "ADJUDICATING AUTHORITY · SPECIAL COURT"
 
-N022 · From then on, the flat belongs to the Central Government, free from all burdens. That hurts a bank which has a mortgage on it. It must be heard before that.
+N022 · From then on, the flat belongs to the Central Government, free from all burdens. That hurts a bank which has a mortgage on this flat. The bank must be heard before the flat is taken.
 > 4 C: "s. 9: VESTS in the CENTRAL GOVERNMENT, free from encumbrances"
 
 N023 · An administrator looks after it and sells it. An officer, at least of the rank of joint secretary.
@@ -92,7 +92,7 @@ N023 · An administrator looks after it and sells it. An officer, at least of th
 
 ## The night of the arrest
 
-N024 · May the officer simply take him along? Not on a mere suspicion. He must have material, write down why he believes him guilty, and tell him the reasons.
+N024 · May the officer of the Directorate simply arrest him? Not on a mere suspicion. He must have material, write down why he believes him guilty, and tell him the reasons.
 > 5 C: "s. 19, ARREST: material + reasons to believe, in WRITING + GROUNDS told to the person"
 
 N025 · And then a clock runs. Within twenty-four hours, he must stand before a judge. The time on the road isn't counted.
@@ -107,7 +107,7 @@ N027 · Eleven at night on the next day.
 
 ## Door two: the Special Court
 
-N028 · For this Act there are courts of their own. They are Courts of Session which the Central Government has picked, after it has asked somebody. The Governor?
+N028 · For this Act there are courts of their own, the Special Courts. They are Courts of Session which the Central Government has picked, after it has asked somebody. The Governor?
 > 6 C: "SPECIAL COURT (s. 43): a COURT OF SESSION, designated by the Central Government in consultation with...?" · H: 5 s
 
 N029 · No. The Chief Justice of the High Court.
@@ -125,7 +125,7 @@ N031 · And whoever speaks there for the State as public prosecutor must have be
 N032 · He isn't satisfied with what the authority decided. A bank that got a penalty from F-I-U isn't either. Both go to the same door. The Appellate Tribunal. Within forty-five days.
 > 7 C: "APPELLATE TRIBUNAL (s. 26): appeal within 45 DAYS · from the Adjudicating Authority or the Director, FIU-IND"
 
-N033 · It is supposed to be done in six months. Supposed to.
+N033 · It should be done in six months. That is a goal, not a deadline.
 > 7 C: "Tribunal: endeavours to decide within 6 MONTHS"
 
 N034 · And whoever isn't content there either goes to the High Court. Sixty days. And if there's a good reason, sixty more.
@@ -134,7 +134,7 @@ N034 · And whoever isn't content there either goes to the High Court. Sixty day
 N035 · And here is the finest trap in this class. At the High Court, one may argue about the law, and also about the facts.
 > 7 C: "s. 42 PMLA: question of LAW OR FACT"
 
-N036 · In another Act, FEMA, about foreign money, it's only about the law. The two are set side by side with pleasure.
+N036 · In another Act, FEMA, about foreign money, it's only about the law. The exam likes to set the two side by side.
 > 7 C: "PMLA s. 42: LAW OR FACT · FEMA s. 35: LAW only"
 
 N037 · Forty-five, sixty, sixty. What is the forty-five?
@@ -152,7 +152,7 @@ N039 · If somebody dies in the middle of an appeal, his heirs may go on with it
 N040 · Nikhil has an idea. He could simply go to the civil court here in Udupi, and have the whole thing stopped.
 > 8 S: a small court building, a closed door
 
-N041 · He can't. For what the Act has given to its own offices, no civil court is responsible. It may not stop it either.
+N041 · He can't. In matters that the Act has given to its own offices, no civil court has jurisdiction. It may not stop them either.
 > 8 C: "s. 41: CIVIL COURT has NO jurisdiction · no INJUNCTION"
 
 N042 · But the High Court always stays open for a petition, if somebody's fundamental rights are hurt.
@@ -177,7 +177,7 @@ N047 · No civil court may deal with it.
 > 9 C: "✗ s. 41"
 
 N048 · Question two. Where to, then, and until when?
-> 9 C: "2. Where? By when?" · H: 9 s
+> 9 C: "2. Where? By when?" · H: 13 s
 
 N049 · To the Appellate Tribunal, by the fifteenth of April. Forty-five days.
 > 9 C: "APPELLATE TRIBUNAL · 1 March + 45 = 15 APRIL"
@@ -245,10 +245,10 @@ N068 · Law only.
 
 ## Five doors from memory
 
-N069 · Look away from the screen. Go up once. Who decides first, who judges, where does one appeal, and where after that? And the days with it.
+N069 · Look away from the screen. From the first door to the last. Who decides, and how many days are there for each appeal? Who decides first, who judges, where does one appeal, and where after that? And the days with it.
 > 11 C: "Who first? who tries? appeal 1? appeal 2? days?" · H: 16 s
 
-N070 · Adjudicating Authority. Special Court. Appellate Tribunal in forty-five days. High Court in sixty.
+N070 · The Adjudicating Authority confirms. The Special Court judges. Then the Appellate Tribunal, in forty-five days. The High Court, in sixty. And the fifth door is the Supreme Court.
 > 11 M: "Vijay Madanlal 2022: upheld; no predicate offence, no laundering | Authority: 1 + 2, 5 years / 65, natural justice, court powers, confirms | possession → Special Court confiscates → Central Government, Joint Secretary | arrest 24 h | prosecutor 7 years | Tribunal 45 days, 6 months | High Court 60 + 60, law or fact (FEMA: law) | civil court barred"
 
 N071 · Read one report about an attachment this week, and ask, at which door is he just now?

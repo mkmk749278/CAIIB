@@ -1,6 +1,6 @@
-# B01 · "The Owners' Money: Equity and Internal Accruals" · CLASS EDITION (r1, with cue sheet)
+# B01 · "The Owners' Money: Equity and Internal Accruals" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
 - Syllabus: B1.1, B1.2 — Sources of finance: equity capital; internal accruals.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Hemagiri Pipes, Krishnarajpet (Suma, Iqbal).
@@ -63,7 +63,7 @@ N014 · Tejas holds an old share certificate of the company up to the light. It 
 N015 · That's the par value, or face value, the name that the share was given at birth. You get it by dividing the paid-up capital by the number of shares. Five crore, by fifty lakh shares. Ten rupees.
 > 3 B: "PAR (FACE) VALUE = paid-up capital ÷ number of shares = ₹5,00,00,000 ÷ 50,00,000 = ₹10"
 
-N016 · If Varada sells a new share for a hundred, ten go into the share capital. And the other ninety are the premium. They go into an account of their own, the securities premium account. Section fifty-two of the Companies Act.
+N016 · If Varada sells a new share for a hundred, ten rupees goes into the share capital. And the other ninety are the premium. They go into an account of their own, the securities premium account. Section fifty-two of the Companies Act.
 > 3 C: "Issue price ₹100 = ₹10 par + ₹90 PREMIUM → SECURITIES PREMIUM ACCOUNT (s. 52)"
 
 N017 · May you pay a dividend from this account? No, never. Bonus shares, yes. Costs of the issue, yes. Buying back shares, yes.
@@ -81,7 +81,7 @@ N020 · Twenty rupees par. And one hundred and thirty premium.
 
 ## Four words that they like to mix up
 
-N021 · In the founding paper of a company there is a ceiling. Up to here, and not more, may we ever issue. It is the authorised capital.
+N021 · In the founding paper of a company, the Memorandum of Association, there is a ceiling. Up to here, and not more, may we ever issue. It is the authorised capital.
 > 4 C: "AUTHORISED capital: the MAXIMUM, in the Memorandum"
 
 N022 · Of it, a part is offered to people. The issued capital. And what people really take of it is the subscribed capital.
@@ -150,7 +150,7 @@ N040 · Three times sixty is one hundred and eighty, plus forty, two hundred and
 
 ## What does it cost?
 
-N041 · Now Shailaja wants to know it exactly. If I needn't pay a dividend, what does this money cost me then? Dattatreya says, ask what your shareholders expect.
+N041 · Now Shailaja wants to know the exact number. If I needn't pay a dividend, what does this money cost me then? Dattatreya says, ask what your shareholders expect.
 > 7 C: "COST OF EQUITY = the return shareholders expect"
 
 N042 · Next year he expects six rupees dividend on a share of a hundred. That's six per cent. And he expects that this dividend grows by eight per cent each year. So together, fourteen.

@@ -1,6 +1,6 @@
-# A15b · "Two Men Without an Umbrella: The Inspection" · CLASS EDITION (r1, with cue sheet)
+# A15b · "Two Men Without an Umbrella: The Inspection" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 6 and 7)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A4.6, A4.7 — Inspection and scrutiny; Board for Financial Supervision.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant) and two RBI officers; see `story_A.md`. Case: Horsley Commercial Bank, Madanapalle (Revathi, Prabhakar).
@@ -50,7 +50,7 @@ N010 · They can even put him on oath, like in a court. If he keeps quiet or hid
 N011 · And if the bank has a branch in Singapore, or a subsidiary bank there? They may look into this as well. And with a foreign bank, into all its branches in India.
 > 3 C: "INDIAN bank: branches abroad + foreign banking subsidiaries · FOREIGN bank: all branches in India"
 
-N012 · What about a sister company, an insurance company for example? It has its own guardian. So the RBI goes there together with this guardian, and not alone.
+N012 · What about a sister company, an insurance company for example? It has its own regulator. So the RBI goes there together with that regulator, and not alone.
 > 3 C: "ASSOCIATE ENTERPRISE: JOINT inspection with its own regulator (s. 29A)"
 
 N013 · A bank says, these mails are internal, you may not see them. Is this right?
@@ -104,7 +104,7 @@ N025 · The Central Government. And first the bank must be heard.
 N026 · Not every door is opened by the RBI. For regional rural banks, and for the co-operative banks of a state or a district, NABARD may do the visit. The RBI can still come too.
 > 6 C: "s. 35(6): NABARD inspects RRBs, STATE and CENTRAL CO-OPERATIVE BANKS · RBI keeps its power"
 
-N027 · SEBI looks after the stock market. For the books of a bank it has no key under this section.
+N027 · SEBI looks after the stock market. For the books of a bank it has no power under this section.
 > 6 C: "✗ SEBI: no inspection of banks under s. 35"
 
 N028 · And the company which insures the deposits, the D-I-C-G-C? It may look into papers. But if it wants a whole inspection, it asks the RBI, and the RBI sends it a copy.
@@ -230,7 +230,7 @@ N063 · Four. Under which law and section does the RBI inspect a finance company
 N064 · The RBI Act, section forty-five N.
 > 10 C: "RBI Act, s. 45N"
 
-N065 · Five. Since when is there only one Department of Supervision?
+N065 · Five. Since when has there been only one Department of Supervision?
 > 10 C: "Q5. Unified DoS since?" · H: 4 s
 
 N066 · Since November two thousand nineteen.

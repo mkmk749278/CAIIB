@@ -63,7 +63,7 @@ N014 · In a case, they hardly ever give you the cash flows. They give you profi
 N015 · Three places where marks are lost. Working capital out in year nought. In the last year, back again. And in the last year, also the salvage value.
 > 3 C: "Year 0: + working capital OUT · last year: working capital + salvage IN"
 
-N016 · And the money of the first year is made small once already. Only the money on the first day stays as it is.
+N016 · And the money of the first year is already discounted once. Only the money on the first day stays as it is.
 > 3 C: "Year 0: factor 1.000 · year 1: already discounted once"
 
 N017 · Two projects cost two hundred lakh each, and each brings two hundred and thirty after a year. But the first is calm and needs ten per cent, the second is risky and needs fifteen. Which ones do you take?
@@ -96,7 +96,7 @@ N024 · No. The hurdle is at fourteen.
 
 ## Two things N-P-V can do
 
-N025 · First, you may add it up. If the pumps bring one point three eight, and a new shed zero point four, both together bring one point seven eight.
+N025 · The net present value has two good habits. First, you may add it up. If the pumps bring one point three eight, and a new shed zero point four, both together bring one point seven eight.
 > 5 C: "VALUE ADDITIVITY: NPV (A + B) = NPV (A) + NPV (B)"
 
 N026 · This sounds natural. But with percentages it doesn't work. You can't add twelve per cent and fifteen per cent.
@@ -117,7 +117,7 @@ N029 · One point three eight crore. The value is there already, though not a si
 N030 · Now a thorn. One machine lives three years and has a net present value of six lakh. The other lives five years and has eight. Is eight better?
 > 6 C: "A: 3 years, NPV ₹6 L · B: 5 years, NPV ₹8 L"
 
-N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount. N-P-V by annuity factor.
+N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount, the equivalent annual annuity. N-P-V by annuity factor.
 > 6 C: "EQUIVALENT ANNUAL ANNUITY (EAA) = NPV ÷ ANNUITY FACTOR"
 
 N032 · Six by two point four eight seven, two point four a year. Eight by three point seven nine one, two point one. The short one wins.
@@ -129,7 +129,7 @@ N032 · Six by two point four eight seven, two point four a year. Eight by three
 N033 · N-P-V tells you how many rupees are left over. But if money is scarce, you want to know, how much do I get for each rupee that I put in?
 > 7 C: "PROFITABILITY INDEX (PI) = present value of inflows ÷ initial investment"
 
-N034 · Eleven point three eight by ten. One point one four. Each rupee becomes one rupee fourteen, in today's money. Its other name is benefit-cost ratio.
+N034 · Eleven point three eight by ten. One point one four. Each rupee becomes one rupee fourteen, in today's money. This is the profitability index. Its other name is benefit-cost ratio.
 > 7 B: "PI = 11.38 ÷ 10 = 1.14 = 1 + NPV ÷ OUTLAY · also: BENEFIT-COST RATIO"
 
 N035 · More than one, take it. Less than one, leave it. And exactly one is the same as zero with N-P-V.
@@ -162,7 +162,7 @@ N042 · B. It uses up all the money. B brings four and a half, C only three poin
 N043 · So by the index you sort, but in the end the N-P-V of the whole basket counts.
 > 8 C: "CAPITAL RATIONING: rank by PI · then the basket with the HIGHEST total NPV"
 
-N044 · And if the budget isn't scarce, and only one of two can stand there? Then the index can lead you astray, since it loves small projects. Then take the higher N-P-V.
+N044 · And if the budget isn't scarce, and the two projects are mutually exclusive? Then the index can lead you astray, since it loves small projects. Then take the higher N-P-V.
 > 8 C: "MUTUALLY EXCLUSIVE, no rationing: higher NPV (✗ higher PI)"
 
 N045 · Two projects, same price, same total inflow. The first brings the big money early, the second late. Which has the higher index?

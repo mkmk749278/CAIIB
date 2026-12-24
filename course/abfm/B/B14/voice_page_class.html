@@ -1,0 +1,150 @@
+<title>B14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Three swings + The money that never swings + The trap with one word + What the number says + Too cheap or too dear + Back to the pumps + What the model believes + Two prices for one thing + One wind or many + Case: Ballalarayana Springs + Six pushes + When the swing stands still (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "In the school yard behind the factory hang three swings. On the first one a small child sits and hardly moves. On the second one a girl swings with the wind. And on the third one hangs Tejas, and he's swinging so high that the chain creaks. How much would I have to pay you, calls Shailaja, to make you go on? Tejas doesn't answer. He's busy. That is the whole class. Whoever swings more wants more for it. How much more? For that somebody got a Nobel Prize, and forty-seven old questions ask for it. Nearly all can be done in four keystrokes. Lend money to the Government. You get six per cent, and sleep well. That is the risk-free rate. One takes the yield of treasury bills or government securities for it. All the shares of the market together bring fourteen. So for the shaking one gets eight per cent on top. This is the market risk premium. Now our own share. It shakes one point three times as much as the market. This number is called beta. So it must get one point three times the premium. Premium times beta, plus six. What comes out? Sixteen point four per cent. That's it already. The capital asset pricing model, CAPM. Safe rate, plus beta times the premium. In the nineteen sixties, three people found it, each for himself. Sharpe, Lintner and Mossin. Which risk does this model pay for? The systematic one, of the whole market? The unsystematic one, of a single firm? Or both? This came six times. Only the systematic risk, the risk of the whole market. Whoever holds just one share and trembles for it gets nothing for that. He could have bought more kinds. Now slowly. There are two ways to ask, and they sound alike. The market return is twelve. Or, the market risk premium is twelve. Safe rate six. Beta one point two. Market return twelve. Thirteen point two. And now. Safe rate six. Beta one point two. Market risk premium seven. Fourteen point four. This time there was nothing more to subtract. Read the word twice. Return, subtract. Premium, don't. They also ask it backwards. A share must bring eighteen. Safe rate six, market return fourteen. How big is its beta? One point five. For the exam these are the most certain marks of the whole module. Once forwards, once backwards. Beta one, that's the girl on the second swing. She goes exactly with the wind. A share with more than one is called aggressive, and with less than one, defensive. So a steel share with one point six is what? Aggressive. It swings higher than the market. And a firm that sells salt, which everybody buys even in bad years? Defensive. It's calmer. And zero? Then it gets just the safe rate. Where does the number come from? One looks at how the share moves together with the market, that's the covariance. And divides it by how much the market itself moves, its variance. Covariance two hundred and sixty, variance two hundred. Beta? One point three. There we are again. And if somebody has two shares? Sixty per cent of his money in one with one point five. Forty per cent in one with zero point eight. The beta of the whole bag? One point two two. Each with its weight. Draw a line. Below, beta, ever more to the right. On the side, the return, ever higher. All fair shares sit on this line. It's called the security market line. Now a share must bring sixteen by this line. And you expect twenty from it. It sits above the line. Buy or sell? Buy. It gives more than it must. So it's too cheap. And one below the line? Too expensive. Sell. There's a second line that sounds nearly the same. The capital market line. It has the whole shaking below, the standard deviation, and only the best portfolios sit on it. Security market line. Beta or standard deviation? Beta. Shailaja has sat down on the second swing. So what does all this do for my factory? The old business swings with the market, beta one. How much must it bring? Fourteen. That's the figure we have used for months for your own money. Now you know where it came from. But the solar pumps are something new. Beta one point three. So they don't need fourteen but sixteen point four. A project must be measured by its own risk, not by that of the old business. Paid only from her own money, does it still work out? The line brings seventeen point two. Yes. But only by a hair. Had one taken fourteen, one would have thought, plenty of room. Each model tells a little fairy tale. This one says, there are no taxes and no fees. Everybody thinks the same. Everybody looks exactly one year ahead. And everybody can borrow as cheaply as the Government. A man named Roll laughed at it in nineteen seventy-seven. The market, which one do you mean? The real one has every house and every field in the world in it. Nobody has ever seen that. And beta isn't fixed for ever either. Last year's swing isn't next year's. And then came Stephen Ross, in nineteen seventy-six, and asked, why only one wind? Prices, interest, growth, oil. A share stands in several winds. First the word arbitrage. The same share costs six hundred and forty in Mumbai, and six hundred and fifty-five in London, calculated in rupees. What do you do? Buy in Mumbai, and sell in London, at the same moment. How much is left per share? Fifteen rupees, without any risk. And since everybody does it, the two prices soon meet. The same thing, the same price. The law of one price. The whole theory stands on that. So each wind gets its own beta, and its own premium. Beta times premium, for each wind. All added up, and the safe rate on top. What does such a factor beta say? How strongly the share reacts to a surprise in this one factor. Now a sum, and it came three times in this form. Safe rate three. Growth, sensitivity zero point six, premium four. Inflation, zero point eight, premium two. Gold, minus zero point seven, premium five. The stock market, one point three, premium nine. All four numbers are there now. Multiply each pair, and add everything up. Fifteen point two per cent. Where was the trap? Gold had a minus. Whoever overlooks it gets twenty-two point two, and that's surely among the answers too. Side by side. How many factors has the CAPM? One. The market. And the arbitrage pricing theory, or APT? Several. But it doesn't say which ones, nor how many. This is its weakness. Does it need the great market portfolio that nobody has ever seen? No. Two people then said, all right, we'll name them. The market, the size of the firm, and whether it's cheap for its book value. Fama and French, three factors. And why do banks take the simple one all the same? Because it has one number, and one can find it in a newspaper. Five marks from the mountain. Malathi makes springs for lorries. Her share has a beta of one point six. The safe rate is six and a half, the market brings twelve and a half. Question one. What must the share bring? Sixteen point one. Question two. Yunus expects fifteen from it. Buy? No. It lies below the line. Question three. The market gets nervous, and the premium rises to seven. The new figure? Seventeen point seven. Question four. He holds half of his money in this share, and half in treasury bills. The beta of the whole? Zero point eight. Question five. The factory burns down, and only this one share falls. Which risk was that? Unsystematic. Nobody pays a premium for it. Six pushes for the swing. One. Safe rate five, beta two, premium six. Seventeen. Two. Safe rate five, beta two, market return ten. Fifteen. Three. Beta measures which risk? Systematic. Four. Above the security market line. Cheap or expensive? Cheap. Five. Who made the arbitrage pricing theory? Stephen Ross. Six. Beta is covariance divided by what? The variance of the market. Look away from the screen. The formula of the CAPM, and the trap with one word. Safe rate, plus beta, times market return minus safe rate. And if they give you the premium, don't subtract again. Take a share that you know. More than one, or less? Tejas has come down from the swing. He's a little green in the face. Sixteen point four, he says, is not enough. Shailaja laughs. Then she becomes quiet. And if the rate isn't the problem, but we sell only half the pumps? What then? Dattatreya takes his pencil and changes one single number."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# A12 · "The Flower Seller's Phone: Payments, Net Banking and the Ombudsman" · CLASS EDITION (r1, with cue sheet)
+# A12 · "The Flower Seller's Phone: Payments, Net Banking and the Ombudsman" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan; the fraud rules read in RBI/2026-27/167 (24 June 2026, for transactions from 1 January 2027), the Internal Ombudsman rules in the Directions of 14 January 2026
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
 - Syllabus: A3.6, A3.7, A3.9 — Payment and settlement systems; internet banking; Banking Ombudsman.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), the flower seller Girija; see `story_A.md`. Case: Mahendragiri Commercial Bank, Srikakulam (Usha, Naresh).
@@ -41,7 +41,7 @@ N008 · And if the answer is no? The company can appeal, within thirty days. Not
 N009 · One small figure for retail clearing houses. If several banks run one together as a company, at least fifty-one per cent must belong to public sector banks.
 > 2 C: "Retail clearing house company: public sector banks hold at least 51%"
 
-N010 · Within the RBI, who looks after this? For many years it was the BPSS, the Board for Regulation and Supervision of Payment and Settlement Systems. Since May twenty twenty-five it is the Payments Regulatory Board. Half of it is new, because the Government sends three people.
+N010 · Within the RBI, who looks after this? For many years it was the BPSS, the Board for Regulation and Supervision of Payment and Settlement Systems. Since May twenty twenty-five it is the Payments Regulatory Board. The committee has six members, and half of it is new, because the Government sends three people.
 > 2 C: "PAYMENTS REGULATORY BOARD (from 20 May 2025, replaced BPSS): Governor (chair) · Deputy Governor and Executive Director for payments · 3 CENTRAL GOVERNMENT nominees"
 
 N011 · The RBI can set the standards, how the message looks, at what time it goes, and who may take part. It can also give orders to the operator, and he must follow them at once and report back.
@@ -83,7 +83,7 @@ N020 · Now to our own app. The old books know three levels of internet banking.
 N021 · The new rules, in force since the first of January twenty twenty-six, know only two. She can look, or she can do something. View-only, and transactional.
 > 4 C: "DIGITAL BANKING CHANNELS rules (from 1 JANUARY 2026): VIEW-ONLY · TRANSACTIONAL"
 
-N022 · For looking, no permission is needed. The bank tells the RBI, within thirty days. But if money can move, the RBI must agree before.
+N022 · For looking, no permission is needed. The bank tells the RBI, within thirty days. But if money can move, the RBI must give its prior approval.
 > 4 C: "VIEW-ONLY: intimation to RBI within 30 DAYS (PRAVAAH portal) · TRANSACTIONAL: PRIOR APPROVAL of RBI"
 
 N023 · And for this, it wants a clean audit report on your computer security, for the last two years, from an auditor on the list of CERT-In, the country's cyber security agency.
@@ -95,7 +95,7 @@ N024 · These rules are for the ordinary commercial banks. Small finance banks, 
 N025 · A co-operative bank can do it as well, also with approval. It needs core banking, enough capital for its rules, and a net worth of fifty crore. If its licence asks for more than fifty, then that.
 > 4 C: "CO-OPERATIVE BANK, transactional: prior approval · core banking, IPv6-ready · minimum CRAR · net worth: ₹50 CRORE or the licence requirement, the HIGHER (31 March)"
 
-N026 · In old papers, the bank also had to have a capital ratio of ten per cent, and bad loans under seven per cent. This was the old list. If only those options are there, you know them.
+N026 · In old papers, the bank also had to have a capital ratio of ten per cent, and bad loans under seven per cent. This was the old list. If a question still has only the old figures, you know them.
 > 4 C: "Older list: CRAR ≥ 10% · net worth ₹50 crore · gross NPA < 7%, net NPA ≤ 3% · profit last year and in 3 of the last 4"
 
 N027 · Vikrant would like to make it easy. Whoever opens an account gets the app at once, whether she wants it or not. May he do it?
@@ -119,7 +119,7 @@ N031 · You ask only one thing. Where was the hole? There are three possible pla
 N032 · The second, somewhere in between, at a payment app or the telephone company. Neither she nor the bank did anything wrong. Then she pays nothing if she reports it within five days. After that, it depends on the policy of the bank.
 > 5 C: "2. THIRD-PARTY breach → ZERO liability if reported within 5 CALENDAR DAYS · later: bank's policy"
 
-N033 · And the third, with the customer herself. She gave away the number. Then she bears the loss, but only up to the moment when she reports it. What goes off after that, the bank pays.
+N033 · And the third, with the customer herself. She gave away the number. Then she bears the loss, but only up to the moment when she reports it. Whatever goes out after that, the bank pays.
 > 5 C: "3. CUSTOMER'S negligence → she bears the loss UNTIL she reports · every loss after reporting: the BANK"
 
 N034 · So report it, at once. To the bank, and to the number one nine three zero. That is the helpline for cyber crime. And who must prove that the customer was careless? The bank.
@@ -158,13 +158,13 @@ N044 · Three working days, the old one. Five calendar days, the new one. Look a
 
 ## The house and the ombudsman
 
-N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. Who is there for her? First the internal ombudsman, inside the bank itself. He is not a clerk of the bank, but a stranger.
+N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. Who is there for her? First the internal ombudsman, inside the bank itself. He is not on the bank's staff, but comes from outside.
 > 6 C: "INTERNAL OMBUDSMAN (IO): inside the bank, but independent"
 
 N046 · He was a general manager in another bank, and he has never worked here. He stays at least three years and at most five. Every commercial bank with ten or more banking outlets must have one. In the older scheme it said, more than ten.
 > 6 C: "IO: commercial banks with 10 OR MORE banking outlets (2026) · 2018 scheme: more than 10, RRBs excluded · GM rank from outside · 3 to 5 years"
 
-N047 · Girija cannot write to him. If the bank wants to reject a complaint, or gives her only a half of it, the case goes to him by itself. He looks at it before the answer goes out.
+N047 · Girija cannot write to him. If the bank wants to reject a complaint, or gives her only a half of it, the case goes to him automatically. He looks at it before the answer goes out.
 > 6 C: "No direct complaints · every REJECTED or PARTLY resolved complaint goes to the IO automatically (within 20 days)"
 
 N048 · Can the bank overrule his decision? Only one person can, the director in charge of customer service. And there is no appeal against him. One paper asked just that. But the customer must be told that she can go on, to the RBI.
@@ -176,7 +176,7 @@ N049 · And this is the second door, the ombudsman of the RBI. It costs nothing.
 N050 · First she writes to the bank. Then she waits thirty days. If there is no answer, or a bad one, she has ninety days for the ombudsman. In the old scheme it was a whole year.
 > 6 C: "Bank first → wait 30 DAYS → complain within 90 DAYS (2021 scheme: 1 year)"
 
-N051 · How much can he give her? The case can be as big as it likes. For the loss that followed from it, up to thirty lakh. And for her time and the trouble, up to three lakh.
+N051 · How much can he give her? The case can be as big as it likes. For the loss that followed from it, up to thirty lakh. And for her time, the trouble and the harassment, up to three lakh.
 > 6 C: "Dispute: no limit · CONSEQUENTIAL LOSS: up to ₹30 LAKH · time, expenses, harassment: up to ₹3 LAKH"
 
 N052 · In the older one it was twenty lakh, and one lakh. So this is again a pair where you look at the date.

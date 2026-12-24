@@ -32,7 +32,7 @@ N005 · What is good about it? They know their corner well. They can give very s
 N006 · Now the exam asks, which one isn't an advantage? The answer is always the same. That they offer all banking services to all. This is exactly what they don't do.
 > 2 C: "✗ NOT an advantage: 'ensures UNIVERSAL banking services'"
 
-N007 · A committee under Nachiket Mor drew two pictures for it, in twenty thirteen. In the horizontal one, the bank still does everything, but only for one region or one trade.
+N007 · A committee under Nachiket Mor drew two pictures for it, in twenty thirteen. In the horizontal one, a Horizontally Differentiated Banking System, in short H-D-B-S, the bank still does everything, but only for one region or one trade.
 > 2 C: "NACHIKET MOR Committee, 2013: HORIZONTAL (HDBS) = FULL-SERVICE bank, differs by size, region or sector"
 
 N008 · In the vertical one it takes only one or two pieces out. Only payments, for example.
@@ -83,7 +83,7 @@ N021 · Two numbers more. Capital against risks, fifteen per cent. And the lever
 N022 · Turn it round, and it means that it may owe at most thirty-three times what it owns. One answer key had the fraction upside down. Its own money stands on top.
 > 3 C: "→ outside liabilities at most 33.33 × net worth · ✗ liabilities ÷ net worth"
 
-N023 · And who may found one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean name for five years. And residents of India must own and control him.
+N023 · And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean name for five years. And residents of India must own and control him.
 > 3 C: "Who may apply: mobile company, supermarket chain, NBFC, wallet issuer, BC · 5-year clean record · owned and controlled by RESIDENTS"
 
 N024 · Three sentences. It takes deposits up to two lakh. It gives debit cards, and no credit cards. It gives loans like any other bank. Which are right?
@@ -119,7 +119,7 @@ N032 · Is there a minimum turnover? No. If ten crore of turnover stands in the 
 N033 · And if it grows up, can it become a bank like ours? Yes, it can apply. Then it must have been a good bank for five years, with a profit in the last two. Gross bad loans at most three per cent, and net at most one.
 > 4 C: "SFB → UNIVERSAL BANK: 5 YEARS' good record, scheduled, listed · PROFIT in last 2 years · gross NPA ≤ 3%, net NPA ≤ 1%"
 
-N034 · And it must be big enough. A net worth of one thousand crore. And since this December something new has been added, total assets of fifty thousand crore, on average over four quarters.
+N034 · And it must be big enough. A net worth of one thousand crore. And since December twenty twenty-six something new has been added, total assets of fifty thousand crore, on average over four quarters.
 > 4 C: "+ NET WORTH ₹1,000 crore + (new, December 2026) average TOTAL ASSETS ₹50,000 crore over 4 quarters"
 
 N035 · A payments bank and a small finance bank. How much capital does each need today?
@@ -158,7 +158,7 @@ N044 · A shareholder's votes end at twenty-six per cent, as everywhere. It must
 N045 · How many are there still? Two. Coastal in Vijayawada, and Krishna Bhima Samruddhi in Mahbubnagar. A third one, Subhadra in Kolhapur, lost its licence in December twenty twenty. That is why old answers say three.
 > 5 C: "Working today: 2: COASTAL (Vijayawada), KRISHNA BHIMA SAMRUDDHI (Mahbubnagar) · ✗ Subhadra (licence cancelled 24 December 2020)"
 
-N046 · So keep two threes and twos apart. Three districts. Two banks.
+N046 · So keep the three and the two apart. Three districts. Two banks.
 > 5 C: "3 districts · 2 banks"
 
 N047 · How much capital, how many districts, how many are working today?
@@ -230,19 +230,19 @@ N066 · Three. The founder's share in the first five years?
 N067 · Forty per cent.
 > 7 C: "40%"
 
-N068 · Four. The smallest capital for a small finance bank today?
+N068 · Four. The minimum capital for a small finance bank today?
 > 7 C: "Q4. SFB: minimum capital?" · H: 4 s
 
 N069 · Three hundred crore.
 > 7 C: "₹300 crore"
 
-N070 · Five. How large may its small loans be, of which half must consist?
+N070 · Five. At least half of its loans must be small ones. Up to what amount each?
 > 7 C: "Q5. SFB: 50% of loans up to?" · H: 5 s
 
 N071 · Twenty-five lakh.
 > 7 C: "₹25 lakh"
 
-N072 · Six. The smallest capital for a local area bank?
+N072 · Six. The minimum capital for a local area bank?
 > 7 C: "Q6. LAB: minimum capital?" · H: 4 s
 
 N073 · Five crore.

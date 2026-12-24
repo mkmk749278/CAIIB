@@ -1,6 +1,6 @@
-# A14 · "The Cash Bundle: Training, Knowledge and Keeping People" · CLASS EDITION (r1, with cue sheet)
+# A14 · "The Cash Bundle: Training, Knowledge and Keeping People" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 8.5 / 9 (r2); every point fixed
 - Syllabus: A4.9, A4.10, A4.11, A4.13 — Training and development; retention and succession; learning organisation and knowledge management; HRD.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Chikotra Commercial Bank, Chikkodi (Asha, Ravindra).
@@ -203,7 +203,7 @@ N058 · How much an organisation can absorb depends on two things. What it knows
 
 ## A bank that learns
 
-N059 · There are houses which make the same mistake every year. And others learn from it. Peter Senge wrote a book on this in nineteen ninety, the fifth discipline. He calls it the learning organisation.
+N059 · There are organisations which make the same mistake every year. And others learn from it. Peter Senge wrote a book on this in nineteen ninety, the fifth discipline. He calls it the learning organisation.
 > 7 C: "LEARNING ORGANISATION: PETER SENGE, 'The Fifth Discipline' (1990)"
 
 N060 · Five disciplines. Each one wants to become better for himself. That is personal mastery. You know which pictures you have in your head, and you allow them to be doubted. Mental models.
@@ -230,13 +230,13 @@ N066 · You can also learn in two depths. The till is short, so you count more c
 N067 · And Senge has a pair as well. If you only follow a change, you learn in an adaptive way. If you create something new before it is needed, it is generative.
 > 7 C: "SENGE: ADAPTIVE: copes with change · GENERATIVE: creates, anticipates"
 
-N068 · In the same corner of the paper stands total quality management. All people, every day, a little better, and always from the customer's side. Does this make a house slower? No. Fewer mistakes, lower costs, a better name.
+N068 · In the same corner of the paper stands total quality management. All people, every day, a little better, and always from the customer's side. Does this make a bank slower? No. Fewer mistakes, lower costs, a better name.
 > 7 C: "TQM: customer-focused, ALL employees, continual improvement → productivity ↑, defects ↓, cost ↓, image ↑"
 
 
 ## The big roof
 
-N069 · Over all this, over the training and the careers and the talks, there is one roof, and it is called HRD. The development of people, planned, and never finished.
+N069 · Over all this, over the training and the careers and the talks, there is one roof, and it is called human resource development, or HRD. Planned, and never finished.
 > 8 C: "HRD: Human Resource DEVELOPMENT: continuous, planned process · broader than training"
 
 N070 · What is it for? The bank reaches its goals. The people can do more and are content. And the good ones stay. If the paper gives you all three and then, all of the above, take it.
@@ -254,7 +254,7 @@ N073 · The idea came from David McClelland, in nineteen seventy-three. Marks an
 N074 · Life at work belongs to it too. Light and air, a decent meal, but also free hours and work which is not dull. The quality of work life.
 > 8 C: "QUALITY OF WORK LIFE: safety, light · food, recreation · flexible hours, autonomy, challenging work"
 
-N075 · But all this lives only in a house where one may say something openly, and may also try something. Otherwise it is only paper.
+N075 · But all this lives only in a bank where people can speak openly and try new things. Otherwise it is only paper.
 > 8 C: "ENABLING CULTURE: openness, trust, collaboration, initiative, risk-taking"
 
 N076 · And don't bring it into all branches on one morning. Some places first, some levels first, some departments first, and first the simple form.
@@ -290,7 +290,7 @@ N084 · Question three. Ismail and the notebook. Which step of SECI is it?
 N085 · Externalisation.
 > 9 C: "Tacit → explicit"
 
-N086 · Question four. After three months, Asha goes to the branches and looks whether they really work the way they practised. Which level of Kirkpatrick?
+N086 · Question four. After three months, Asha goes to the branches and checks whether they really work the way they practised. Which level of Kirkpatrick?
 > 9 C: "4. Do they do it at work? → Kirkpatrick level?" · H: 6 s
 
 N087 · The third, behaviour.
@@ -353,7 +353,7 @@ N103 · And Kirkpatrick's four steps?
 N104 · They liked it, they know it, they do it, and the bank notices it.
 > 11 M: "Training, education, development | on the job: apprentice, coach, intern, rotation | off: vestibule, case, CBT, T-group | Kirkpatrick 4, Phillips ROI | reward past, promote potential | stay interview | SECI | Senge 5 | HRD, competency mapping"
 
-N105 · Ask the oldest colleague in your branch one thing this week. What do you know that stands in no circular? And write it down.
+N105 · Ask the oldest colleague in your branch one thing this week. What do you know that is not written in any circular? And write it down.
 > 11 C: "Your task: one externalisation in your own branch"
 
 N106 · In the evening Akash comes to Ranjani's table. He holds a five-hundred-rupee note between two fingers. It sounds dull, he says. She takes it to the lamp. Then she looks at him, and nods.
