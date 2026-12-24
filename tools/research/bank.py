@@ -12,19 +12,32 @@ def same(a, b):
     na, nb = ({w for w in x if w[0].isdigit()} for x in (a, b)); k = len(a & b)
     if na and nb and na != nb and len(na & nb) < 3: return False
     return k / len(a | b) >= .6 or (len(na & nb) >= 3 and k / min(len(a), len(b)) >= .6)
-rows = [r for f in sorted(glob.glob(R + 'recalls/recalls_*.csv')) for r in csv.DictReader(open(f, encoding='utf-8'))]
-G = collections.defaultdict(list)
-for r in rows:
-    w = words(r['question'] + ' ' + r['numbers_given'])
-    for g in G[r['syllabus_id']]:
-        if any(same(w, x) for x in g['w']): break
-    else: g = {'w': [], 'r': []}; G[r['syllabus_id']].append(g)
-    g['w'].append(w); g['r'].append(r)
-out = []
+def load(f): return list(csv.DictReader(open(f, encoding='utf-8')))
+MON = dict(zip('jan feb mar apr may jun jul aug sep oct nov dec'.split(), range(1, 13)))
+def cyc(c):   # 'Dec 2025' and '2025-12' are one cycle
+    m = re.fullmatch(r'([A-Za-z]{3})[a-z]* (20\d\d)', c.strip()); return f'{m[2]}-{MON[m[1].lower()]:02d}' if m and m[1].lower() in MON else c.strip()
+# The web recalls are grouped first, then the captions: a question keeps its number (qid) for ever, because the proof answers use it.
+web = R + 'recalls/recalls_web.csv'; more = [f for f in sorted(glob.glob(R + 'recalls/recalls_*.csv')) if f != web]
+G = collections.defaultdict(list); out = []; rows = []
+num = lambda w: sum(x[0].isdigit() for x in w) >= 2
+def add(rs, batch):
+    for r in rs:
+        r['cycle'] = cyc(r['cycle']); r['batch'] = batch; w = words(r['question'] + ' ' + r['numbers_given']); rows.append(r)
+        for g in G[r['syllabus_id']]:
+            # a caption row that brings figures is a new question if the older ones had none
+            if any(same(w, x) for x in g['w']) and not (g['batch'] != batch and num(w) and not any(map(num, g['w']))): break
+        else: g = {'w': [], 'r': [], 'batch': batch}; G[r['syllabus_id']].append(g)
+        g['w'].append(w); g['r'].append(r)
+    for i in G:
+        n = max([g.get('n', 0) for g in G[i]] or [0])
+        for g in sorted((g for g in G[i] if 'n' not in g), key=lambda g: -len(g['r'])): n += 1; g['n'] = n
+add(load(web), 'web')
+for f in more: add(load(f), re.search(r'recalls_(.*)\.csv', f)[1])
 for i in sorted((x for x in G if x in ids), key=key) + sorted(x for x in G if x not in ids):
-    for n, g in enumerate(sorted(G[i], key=lambda g: -len(g['r'])), 1):
-        b = max(g['r'], key=lambda r: (bool(r['numbers_given']), len(r['question']))); cy = sorted({r['cycle'] for r in g['r']} - {'unknown'})
-        out.append(dict(qid=f'{i}-{n}', syllabus_id=i, question=b['question'], numbers_given=b['numbers_given'], printed_answers=' // '.join(sorted({r['claimed_answer'] for r in g['r']} - {'not given', ''})), times=len(g['r']), sources=len({r['source_url'] for r in g['r']}), cycles=' '.join(cy), source_url=b['source_url']))
+    for g in sorted(G[i], key=lambda g: g['n']):
+        W = g['r']
+        b = max([r for r in W if r['batch'] == g['batch']], key=lambda r: (bool(r['numbers_given']), len(r['question']))); cy = sorted({r['cycle'] for r in W} - {'unknown', ''})
+        out.append(dict(qid=f"{i}-{g['n']}", syllabus_id=i, question=b['question'], numbers_given=b['numbers_given'], printed_answers=' // '.join(sorted({r['claimed_answer'] for r in W} - {'not given', ''})), times=len(W), sources=len({r['source_url'] for r in W}), cycles=' '.join(c.replace(' ', '_') for c in cy), source_url=b['source_url'], batch=g['batch']))
 w = csv.DictWriter(open(R + 'recalls/bank.csv', 'w', encoding='utf-8'), fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
 F = []; seen = set()
 for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_*')):
