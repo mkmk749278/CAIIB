@@ -11,7 +11,7 @@
 
 ## The old sheet
 
-N001 · The sheet is yellow, and it has been folded many times. Ranjani, probationary officer. Five points for being punctual, and five for being friendly. For loan work, one. And all together, a four. Nobody ever told her about it. She found it by chance, eleven years later, in a file.
+N001 · The sheet is yellow and folded many times. On top it says, Ranjani, probationary officer. Five points for being friendly, and only one for loan work. All together that made a four. Nobody ever told her about it. She found it by chance, eleven years later, in a file.
 > 1 C: "CAIIB Advanced Business and Financial Management · Module A · May / June 2027 · performance appraisal"
 
 N002 · That one hurt, she says. Not because it was a one. Because I would have liked to learn it, and nobody told me that I could not do it.

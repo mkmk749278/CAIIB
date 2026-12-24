@@ -23,7 +23,7 @@ N003 · Now think as a depositor. Your savings are in this bank, and at this tab
 
 ## Who sits at the table?
 
-N004 · The first thing that you want is that they understand something. So at least fifty-one per cent of the directors must know a subject which helps a bank. They have studied it, or they have done it. Section ten A.
+N004 · The first thing that you want is that they understand something. So at least fifty-one per cent of the directors must know a subject which helps a bank. They have studied it, or they have done it. That is section ten A of the Banking Regulation Act.
 > 2 C: "s. 10A, BR Act: at least 51% of the directors with SPECIAL KNOWLEDGE or PRACTICAL EXPERIENCE"
 
 N005 · Which subjects? Think of what comes over the counter. Accounts, law, economics, finance, and banking itself. That is the town.
@@ -38,10 +38,10 @@ N007 · And now the part that they ask. The lawyers and accountants would fill t
 N008 · The second thing that you want is that they do not sit there for their own shop. Somebody who has a big piece of a trading company, or works for one, would soon lend to it. So at least fifty-one per cent must be free of such ties.
 > 2 C: "Also at least 51%: no substantial interest in, not employee or manager of, not proprietor of a trading, commercial or industrial concern"
 
-N009 · Two kinds of business do not disturb. A small-scale industry, and a company that works for charity and not for profit. So the owner of a small workshop is not shut out. That was a question once, who is not disqualified?
+N009 · Two kinds of business are exempt from this. A small-scale industry, and a company that works for charity and not for profit. So the owner of a small workshop is not shut out. That was a question once, who is not disqualified?
 > 2 C: "Exempt: SMALL-SCALE industrial concern · section 8 (old: section 25) non-profit company"
 
-N010 · And what is a big piece? The law calls it substantial interest. In a company, more than two crore rupees of its shares, or more than ten per cent of them. The smaller one of the two counts. And you add what the wife or husband and the small children hold.
+N010 · And what is a big piece? The law calls it substantial interest. In a company, more than two crore rupees of its shares, or more than ten per cent of them. The smaller one of the two counts. And you add what the wife or husband and the minor children hold.
 > 2 C: "SUBSTANTIAL INTEREST, company: over ₹2 crore or over 10% of paid-up capital, WHICHEVER IS LESS (self + spouse + minor child)"
 
 N011 · If it is a partnership firm, more than ten per cent of the capital. And in old papers you will find five lakh rupees instead of two crore. That was the figure from nineteen sixty-eight until the end of July twenty twenty-five.
@@ -65,7 +65,7 @@ N015 · Two. It is always two, and never a percentage.
 N016 · The uncle has a good idea on the telephone. His friend already sits on the Board of another bank. So he knows how it is done. Could he not come to us too?
 > 3 S: the uncle's voice from the loudspeaker
 
-N017 · No. He would know the secrets of both. Nobody may be a director of two banking companies at the same time. Section sixteen. Only in the co-operative world is there an exception. Who was elected from a central co-operative bank to the state co-operative bank may sit in both.
+N017 · No. He would know the secrets of both. Nobody may be a director of two banking companies at the same time. Section sixteen. Only in the co-operative world is there an exception. Somebody who was elected from a central co-operative bank to the state co-operative bank may sit in both.
 > 3 C: "s. 16: no common directors between two banking companies · exception since 1 Aug 2025: central co-operative bank → elected to the state co-operative bank"
 
 N018 · The uncle is not a man who gives up. Then I will send four people, from my four companies. Together these companies have twenty-five per cent of the votes in the bank.
@@ -80,7 +80,7 @@ N020 · And how long may somebody sit on a plastic chair? If you sit for twenty 
 N021 · In a co-operative bank it is ten years, since the first of August twenty twenty-five. Before that, eight stood there too. And the eight years are not for the chairman and not for the whole-time directors. They have clocks of their own.
 > 3 C: "Co-operative bank: 10 years (since 1 Aug 2025; earlier 8) · chairman and whole-time directors: other rules"
 
-N022 · One key says, there is no limit, only after nine years he is not independent any more. That is wrong for a bank. For all other companies there is a law for the independent director, somebody who has no ties with the company. He may stay five years, and once more five. Then he must stay away for three.
+N022 · One old answer key says, there is no limit, only after nine years he is not independent any more. That is wrong for a bank. For all other companies there is a law for the independent director, somebody who has no ties with the company. He may stay five years, and once more five. Then he must stay away for three.
 > 3 C: "Companies Act s. 149: independent director 5 + 5 years, then 3 years away · bank director: 8 years"
 
 N023 · And who works there the whole day? Of the directors, a few are not only guests at the meeting. They run the bank every day, and these are the whole-time directors. A private bank needs at least two of them, and the Managing Director is one. In old keys you find one.
@@ -95,10 +95,10 @@ N025 · No. Eight, however good she is.
 
 ## And if the table is wrong?
 
-N026 · Suppose there are twelve at the table, and only four of them know something about it. What happens then? First the Board has to put it right by itself. It sends some people home. And who must go? Friends would never agree on that. So the lot decides.
+N026 · Suppose there are twelve at the table, and only four of them know something about it. What happens then? First the Board has to put it right by itself. It sends some people home. And who must go? Friends would never agree on that. So they draw lots.
 > 4 C: "Board does not fit s. 10A → retire some directors BY LOT, take suitable ones"
 
-N027 · If they do nothing, a letter comes from the RBI. Put your Board in order. You have two months. If nothing happens in these two months, the RBI draws the lot itself, and it sends its own choice.
+N027 · If they do nothing, a letter comes from the RBI. Put your Board in order. You have two months. If nothing happens in these two months, the RBI draws lots itself, and it sends its own choice.
 > 4 C: "RBI order to reconstitute → 2 months → RBI removes by lot and appoints"
 
 N028 · And the new one, does he begin his own full term? No, he sits only for the time that was left to the old one. And nobody can go to court about it.
@@ -107,7 +107,7 @@ N028 · And the new one, does he begin his own full term? No, he sits only for t
 N029 · But the loans which the wrong Board gave in all these months? Are they void? Imagine the mess. No, what was decided stays decided. A mistake in the Board does not make its decisions invalid.
 > 4 C: "Acts of the Board stay valid despite a defect in its composition"
 
-N030 · The RBI can also let the owners choose again. It orders a general meeting, and there new directors are elected. For this, the bank gets at least two months. So here it is not less than two months, and with the Board's own order it is within two.
+N030 · The RBI can also let the owners choose again. It orders a general meeting, and there new directors are elected. For this, the bank gets at least two months. So here it is not less than two months, and when the Board has to put itself in order, it is within two.
 > 4 C: "s. 12A: RBI orders a general meeting to elect fresh directors: NOT LESS than 2 months · s. 10A(5): WITHIN 2 months"
 
 N031 · A board has only thirty per cent of people with special knowledge. In March, it gave a loan. The borrower says, your Board was wrong, so I pay nothing back. What do you tell him?
@@ -146,7 +146,7 @@ N040 · When his time is over, does he take his umbrella and go? And who signs o
 N041 · A chairman of a bank comes twice a month. Nobody has asked the RBI about it. And there is no Managing Director, only a very good general manager. What are the two mistakes?
 > 5 C: "Part-time chairman · RBI not asked · no Managing Director → two mistakes?" · H: 9 s
 
-N042 · The yes of the RBI is missing. And a whole-time Managing Director is missing.
+N042 · The RBI's prior approval is missing. And a whole-time Managing Director is missing.
 > 5 C: "RBI approval missing · whole-time MD missing"
 
 
@@ -218,7 +218,7 @@ N061 · Many of them sucked the companies dry. So it is forbidden. And there are
 N062 · And somebody who is paid by a share of the profit or by commission. Why? He would sell anything to anybody. But the bonus of the staff is allowed. And the broker, or the auctioneer, who sells something for the bank by contract, may have his commission.
 > 8 C: "… paid by COMMISSION or SHARE IN PROFITS · allowed: bonus under a settlement or law, commission to a broker or auctioneer"
 
-N063 · And somebody whose pay is far too high. Who says what is too high? The RBI, and its word is final. It looks at salary, fees and everything else that he gets. But if he is given back the taxi money which he really spent, that is not counted.
+N063 · Besides these three, a bank may also not employ somebody whose pay is far too high. Who says what is too high? The RBI, and its word is final. It looks at salary, fees and everything else that he gets. But if he is given back the taxi money which he really spent, that is not counted.
 > 8 C: "… pay EXCESSIVE in the opinion of the RBI (final) · pay = salary, fees, perquisites, not refund of actual expenses"
 
 N064 · The one who manages the bank has three more fences. He is no director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
@@ -249,7 +249,7 @@ N071 · And Sirisha is a teacher of economics. The RBI sends her as an additiona
 > 9 C: "Sirisha: additional director from the RBI · Lavanya, company secretary"
 
 N072 · Question one. How many of the ten need special knowledge, and how many of them must be from farming, co-operation or small industry? So how many more does she need of each?
-> 9 C: "1. Of 10: special knowledge at least ? · village side at least ? · missing?" · H: 13 s
+> 9 C: "1. Of 10: special knowledge at least ? · village side at least ? · missing?" · H: 18 s
 
 N073 · Six, and two of them from the village side. So two more in all, and at least one of these two from the village side.
 > 9 C: "51% of 10 = 5.1 → 6 · has 4 → 2 more · village side: has 1 → 1 more"

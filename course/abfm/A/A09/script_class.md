@@ -1,6 +1,6 @@
-# A09 · "The Chart on the Wall: Types of Organisation, Structures, Charts and Manuals" · CLASS EDITION (r1, with cue sheet)
+# A09 · "The Chart on the Wall: Types of Organisation, Structures, Charts and Manuals" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED c4 (24 Dec 2026)**: first listen 8 / 9 / 9 / 9, points applied
 - Syllabus: A3.6 to A3.8 — Types of organisation; organisation structure; charts and manuals.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Ganapati the peon); see `story_A.md`. Case: Ghataprabha Commercial Bank, Bagalkot (Nirmala, Prashant, Shabana).
@@ -35,7 +35,7 @@ N006 · Its telephone is called the grapevine. News runs along it in all directi
 N007 · And who leads? On the sheet, the manager leads, because of his chair. At the tea corner it is somebody whom people like and trust. That can be the manager. It can also be Ganapati.
 > 2 C: "Leader: formal = the manager, by position · informal = chosen by the group, by personal qualities"
 
-N008 · So put them side by side, because the exam does it again and again. Where do they come from, how stiff are they, and what guides the people? In the first it is rules, and in the second it is the habits of the group.
+N008 · So put them side by side, because the exam does it again and again. Where do they come from, how stiff are they, and what guides the people? The first is planned and stiff, and rules guide it. The second grows by itself, it bends easily, and the habits of the group guide it.
 > 2 C: "FORMAL | made by rules · rigid · scalar chain · behaviour by rules ‖ INFORMAL | grows from contact · flexible · any direction · group norms"
 
 N009 · Why do we need the first one? Everybody knows his work, and nothing is done twice. If something goes wrong, you know whom to ask. Each one has one boss, and the house stands firmly, also when somebody leaves.
@@ -77,7 +77,7 @@ N019 · As the house grows, he does not know everything any more. So he takes pe
 N020 · And now the trap. The word staff here does not mean all employees. It means the advisers. The lawyer says to the branch manager, I would not sign that. May she forbid it? No. She advises, and he decides.
 > 3 C: "STAFF = advisers · advisory authority, NOT command over the line"
 
-N021 · One man wanted it differently, and you know him, with his stopwatch. Taylor said, let every specialist give orders in his field. So one worker has four bosses, one for speed, one for repair, and so on. That is a lot of knowledge. And it breaks unity of command.
+N021 · One man wanted it differently, and you know him, with his stopwatch. Taylor called it functional foremanship. Let every specialist give orders in his field. So one worker has four bosses, one for speed, one for repair, and so on. That is a lot of knowledge. And it breaks unity of command.
 > 3 C: "FUNCTIONAL organisation (F. W. TAYLOR): several specialist supervisors for one worker · expertise, but violates UNITY OF COMMAND"
 
 N022 · Some things you do not want to leave to one single person. A very big loan, for example. Then five of them sit down together and decide as a group. That is the committee. You see more sides. But it takes long, and one loud voice can win. And if it goes wrong, it was nobody.
@@ -110,7 +110,7 @@ N029 · And then a bank wants both. The deep knowledge of the trades, and the sp
 N030 · You keep the people that you have, and you can use them for many projects at the same time. Everybody talks across. That is the good side of it, and it is asked.
 > 4 C: "Matrix, benefit: several projects with existing resources, used flexibly · information flows across, coordination"
 
-N031 · But on Friday both of them want something from Deepa. Which one comes first? That is the price. Unity of command is gone, and if nobody has settled it, they fight on her back.
+N031 · But on Friday both of them want something from Deepa. Which one comes first? That is the price. Unity of command is gone, and if nobody has settled it, they pull her in two directions.
 > 4 C: "Matrix, price: dual reporting, confusion, conflict · violates unity of command"
 
 N032 · A person reports to the head of IT for the quality of his work, and to the director of a big project for the result. Which structure is that? And which old principle does it break?
@@ -170,7 +170,7 @@ N047 · Now we can read what Harsha has drawn. An organisation chart is a pictur
 N048 · And what is not on it? Ganapati and his tea corner. Whether a boss is a good boss. And how much each one may really decide. The chart is only the photo, and not the house.
 > 6 C: "Not shown: informal relations · quality of leadership · exact amount of authority"
 
-N049 · The lines have a language too. A full line is authority, this one gives orders to that one. A broken line, that is a staff position. And a dotted line leads to a committee which gives advice.
+N049 · The lines have a language too. A solid line is authority, this one gives orders to that one. A dashed line, that is a staff position. And a dotted line leads to a committee which gives advice.
 > 6 C: "—— authority · – – – staff position · ····· advisory committee"
 
 N050 · Harsha's chart goes from top to bottom like a pyramid. That is the vertical one, the one that you see most. At the top are those who think about the goals and look outside. In the middle are the people who turn that into plans, like a branch manager. And below are those who look after the daily work.
@@ -200,19 +200,19 @@ N056 · The one on the first ring. He is nearer to the centre.
 N057 · A box on the wall says, Loan Officer. But what may he do? Up to which amount? What does he do with a complaint? For that you need the book beside it, the organisation manual.
 > 7 C: "ORGANISATION MANUAL: written job descriptions, duties, authority limits, procedures, policies · completes the chart"
 
-N058 · So the sheet shows who, and the book says what and how. In a big firm it saves a thousand questions, above all for somebody who came yesterday.
+N058 · So the sheet shows who, and the book says what and how. In a big firm it saves a thousand questions, above all for somebody who joined yesterday.
 > 7 C: "Chart = who reports to whom (picture) · Manual = roles, responsibilities, procedures (words)"
 
 N059 · There are three kinds, and the difference is small. A policy manual shows the fence, how far you may go. An operations manual shows the way, how a job is done, step by step. And the organisation manual shows the duties of each department.
 > 7 C: "POLICY manual: broad limits · OPERATIONS manual: methods and standards · ORGANISATION manual: duties of departments"
 
-N060 · It costs money and months to write. When it is ready, half of it is old. And somebody who always looks into the book does not think himself any more.
+N060 · It costs money and months to write. When it is ready, half of it is old. And somebody who always looks into the book stops thinking for himself.
 > 7 C: "Limits: cost and time · rigid, needs updating · less initiative"
 
 N061 · And one thing no book can do. The book says, greet the customer. Whether anybody really looks up from the screen, that is the habit of the house. It is called culture. The book is the written part, and culture is the unwritten part. They need each other.
 > 7 C: "Manual = written roles and rules · CULTURE = unwritten, shared habits and beliefs → complement each other"
 
-N062 · A new cashier wants to know how to make a torn note good, step by step. In which of the three manuals does she look?
+N062 · A new cashier wants to know how to exchange a torn note, step by step. In which of the three manuals does she look?
 > 7 C: "'Torn note, step by step' → policy, operations or organisation manual?" · H: 6 s
 
 N063 · In the operations manual.
@@ -300,7 +300,7 @@ N087 · Nobody alone. That is just its weakness.
 ## From memory
 
 N088 · Look away from the screen, and draw it in your head. On the left the house, on the right the tea corner. Three differences?
-> 10 C: "Formal | informal: 3 differences?" · H: 11 s
+> 10 C: "Formal | informal: 3 differences?" · H: 14 s
 
 N089 · One is planned, and the other grows. One goes along the line, and the other in all directions. In one the chair leads, and in the other a person whom people trust.
 > 10 C: "Origin · communication · leadership"
