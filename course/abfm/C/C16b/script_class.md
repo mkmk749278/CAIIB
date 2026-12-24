@@ -24,13 +24,13 @@ N003 · That really exists, says Padmini. Today, how one buys with borrowed mone
 
 ## The firm pays for itself
 
-N004 · One buys a firm, sixty to eighty per cent of the price with debts. As a pledge serves what the firm owns. And the debts are paid out of whose cash, the buyer's or that of the firm that was bought?
+N004 · One buys a firm, sixty to eighty per cent of the price with debts. The firm's own assets serve as the pledge. And the debts are paid out of whose cash, the buyer's or that of the firm that was bought?
 > 2 C: "Debt 60% to 80% of the price · secured on the target's ASSETS · repaid from whose cash?" · H: 6 s
 
 N005 · That of the firm that was bought. That's a leveraged buyout, an L-B-O.
 > 2 C: "LEVERAGED BUYOUT ( LBO ) = mostly debt, repaid from the TARGET's cash flows"
 
-N006 · So Rohini's roaster would pay for Nazeer's purchase. In the paper there was a fund that buys mostly with debt, to be repaid from the future cash of the company. You've just heard its name. What was it?
+N006 · So Rohini's roaster would pay for Nazeer's purchase. In the paper there was a fund that buys mostly with debt, and the debt is repaid from the future cash of the company it bought. How would you name this deal in the options?
 > 2 C: "PE fund, mainly debt, repaid from the acquired company's cash = ?" · H: 5 s
 
 N007 · Leveraged buyout.
@@ -60,7 +60,7 @@ N013 · What else does one want? Machines and land for the pledge. And no new fa
 N014 · No. The interest doesn't wait for the good year.
 > 3 C: "✗ CYCLICAL, ✗ research-heavy, ✗ start-ups"
 
-N015 · And who gives the debts? There are floors in this house. At the bottom the bank, with the first claim on everything. At the top the owner's own money. In between there's one more floor. Is it cheaper or costlier than the bank?
+N015 · And who lends all this debt? There are floors in this house. At the bottom the bank, with the first claim on everything. At the top the owner's own money. In between there's one more floor. Is it cheaper or costlier than the bank?
 > 3 C: "SENIOR secured debt → ? → OWNER'S EQUITY ( 20% to 35% ) · middle floor: cheaper / costlier than the bank?" · H: 6 s
 
 N016 · Costlier, because it comes after the bank. It's called mezzanine. Really like the floor between two floors.
@@ -72,7 +72,7 @@ N017 · For the risk, it wants something extra. A right to buy shares later at a
 N018 · Warrant.
 > 3 C: "+ WARRANTS or conversion ( 'equity kicker' ) · repaid in one sum at the end"
 
-N019 · Bank, mezzanine, owner. The firm goes bankrupt. In what order do they get money?
+N019 · The firm goes bankrupt. There's the owner, there's the mezzanine lender, and there's the bank with the first pledge. In what order do they get money?
 > 3 C: "Order of payment: ?" · H: 6 s
 
 N020 · Bank, mezzanine, owner. Exactly from the bottom up.
@@ -81,7 +81,7 @@ N020 · Bank, mezzanine, owner. Exactly from the bottom up.
 
 ## Four times in five years
 
-N021 · Let's do the sum on Kudla. The whole firm with its old loan costs seventy crore, you've known that since the neighbours. Fifty of it is borrowed, twenty is the buyer's own. Five years later, the firm's worth a hundred. From its own cash it's paid back thirty of debt. How much debt is left?
+N021 · Let's do the sum on Kudla. The whole firm, with its old loan, costs seventy crore. We worked that out in the class with the neighbours. Fifty of it is borrowed, twenty is the buyer's own. Five years later, the firm's worth a hundred. From its own cash it's paid back thirty of debt. How much debt is left?
 > 4 C: "Price 70 = 50 debt + 20 own · repaid 30 → debt left = ?" · H: 7 s
 
 N022 · Twenty. So what belongs to the owner, when he sells for a hundred?
@@ -99,7 +99,7 @@ N025 · And the trap? Somebody divides a hundred by twenty, and writes five. Wha
 N026 · The remaining debts.
 > 4 C: "EXIT EQUITY = EXIT VALUE − DEBT LEFT"
 
-N027 · And per year? Four times in five years. Try thirty-two per cent. Take the calculator, one point three two, five times by itself. What do you get?
+N027 · And per year? Four times in five years. Try thirty-two per cent. Take the calculator, and multiply one point three two by itself, until it's there five times. What do you get?
 > 4 C: "1.32 × 1.32 × 1.32 × 1.32 × 1.32 = ?" · H: 20 s
 
 N028 · Four point zero one. So about thirty-two per cent a year.
@@ -108,7 +108,7 @@ N028 · Four point zero one. So about thirty-two per cent a year.
 N029 · Where did the profit come from? The firm's grown by thirty, and thirty of debt is gone. Together sixty. There are three such levers. Paying off debt, earning more operating profit, and which third one when selling?
 > 4 C: "THREE LEVERS: 1 pay down DEBT · 2 grow EBITDA · 3 sell at a ?" · H: 6 s
 
-N030 · A higher multiple. Bought at seven times, sold at eight.
+N030 · A higher multiple, bought at seven times its operating profit, and sold at eight.
 > 4 C: "3 HIGHER EXIT MULTIPLE"
 
 
@@ -120,7 +120,7 @@ N031 · Akash writes four times into his notebook, and underlines it. Then Padmi
 N032 · Ten. Out of twenty. Half is gone, though the firm lost only a seventh.
 > 5 B: "OWNER: 20 → 10 = −50% · firm: −14%"
 
-N033 · The debts have made his luck bigger, and his bad luck too. Has the cashew business itself become riskier through it?
+N033 · The debts have made his luck bigger, and his bad luck too. Rohini's business is still cashews. Has the cashew business itself become riskier through the debts?
 > 5 C: "More debt → BUSINESS risk up?" · H: 6 s
 
 N034 · No. The rain and the price of raw nuts are the same as before. What's risen is the other risk. Which one?
@@ -141,10 +141,10 @@ N037 · Now everybody looks at Akash. Two doors stand between him and the loan. 
 N038 · No. A private company may, under conditions.
 > 6 C: "✗ public company · private company: allowed on CONDITIONS"
 
-N039 · And the second door is the RBI's. For decades it said to banks, no loans for the purchase of shares in Indian companies. That's still in every old book. Since twenty twenty-six it's different. May they or may they not?
+N039 · And the second door is the RBI's. For decades it said to banks, no loans for the purchase of shares in Indian companies. That's still in every old book. And since twenty twenty-six, is it still a flat no?
 > 6 C: "OLD answer: banks ✗ lend for buying shares · RBI rules 2026 → ?" · H: 5 s
 
-N040 · They may. But only inside a fence.
+N040 · No. Now they may. But only inside a fence.
 > 6 C: "✓ ACQUISITION FINANCE, inside guardrails"
 
 N041 · First plank. The buyer is an Indian firm, not a finance company, and buys control. So may a private equity fund get such a loan?
@@ -174,7 +174,7 @@ N048 · A fifth.
 
 ## The whole menu
 
-N049 · So with what else can Nazeer pay? In four questions the right option was simply, all of it together. Cash of his own, new shares, loans, and mixtures. But one word was behind it which you should be able to explain. The deal has to be closed on Friday. The big loan only comes in nine months. What does one take for the gap?
+N049 · So with what else can Nazeer pay? In four past questions on how to pay for a takeover, the right option was simply all of it together. Cash of his own, new shares, loans, and mixtures. But one word was behind it which you should be able to explain. The deal has to be closed on Friday. The big loan only comes in nine months. What does one take for the gap?
 > 7 C: "FINANCING: own cash · shares · debt · hybrids · a COMBINATION | gap of a few months → ?" · H: 6 s
 
 N050 · A bridge loan. It lasts six to eighteen months, and its interest climbs, so that one gets off the bridge.
@@ -201,7 +201,7 @@ N056 · What does the seller show with that, that she's afraid, or that she beli
 N057 · That she believes in it.
 > 7 C: "CONFIDENCE in the target"
 
-N058 · And a loan from abroad, an E-C-B? In the old book there's, never for shares in India. Since February twenty twenty-six, a firm may use it to take over control, for a strategic purpose. And for buying shares to sell them quickly?
+N058 · And a loan from abroad, an E-C-B, an external commercial borrowing? The old book says, never for shares in India. Since February twenty twenty-six, a firm may use it to take over control, for a strategic purpose. And for buying shares to sell them quickly?
 > 7 C: "ECB, since 16 Feb 2026: ✓ strategic acquisition of CONTROL · quick gain on shares → ?" · H: 6 s
 
 N059 · That's still forbidden.

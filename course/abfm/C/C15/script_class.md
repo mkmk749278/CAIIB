@@ -21,7 +21,7 @@ N002 · Today it's about swapping. First whole firms, share against share. That'
 
 ## Hers by his
 
-N003 · The ratio says how many shares of the buyer you get for one of yours. So Rohini's value divided by Nazeer's. Many turn that round in the exam. Who's always divided, the one who's being bought, or the buyer?
+N003 · The ratio says how many shares of the buyer you get for one of yours. Many turn that round in the exam. So whose value goes on top, that of the firm being bought, or the buyer's?
 > 2 C: "EXCHANGE RATIO = shares of the BUYER for ONE share of the TARGET = ? ÷ ?" · H: 6 s
 
 N004 · The one who's being bought. Target by buyer. Hers by his.
@@ -93,8 +93,8 @@ N024 · So in what way does one swap, so that nobody's earnings per share move o
 N025 · By the earnings per share. At zero point six five six it stays exactly at eight for him, and at five twenty-five for her.
 > 3 C: "RATIO on EPS → EPS unchanged for both ( no synergy )"
 
-N026 · And why did his rise with zero point six? Look at the ratios. His share costs twelve and a half times its profit. Hers?
-> 3 C: "60 ÷ 5.25 = 11.4 times → buyer's P/E 12.5 is higher / lower?" · H: 6 s
+N026 · And why did his rise with zero point six? Look at the price-to-earnings ratios, the P-E. His share costs twelve and a half times its profit. Hers costs sixty rupees, on a profit of five rupees twenty-five. What's her P-E?
+> 3 C: "60 ÷ 5.25 = 11.4 times → buyer's P/E 12.5 is higher / lower?" · H: 12 s
 
 N027 · Only eleven point four. Whoever has the higher one buys the lower one, and his earnings per share go up. Did anybody get richer from it?
 > 3 C: "P/E paid < buyer's P/E → ACCRETIVE · P/E paid > buyer's P/E → DILUTIVE · value created?" · H: 5 s
@@ -114,7 +114,7 @@ N031 · Three rupees twenty-seven. Before, it was three.
 N032 · And a big one. A earns six hundred crore on fifteen crore shares. B earns two hundred, on ten crore shares. The ratio is zero point six. First the new shares, then the calculator. What does one share earn after the merger?
 > 3 C: "( 600 + 200 ) ÷ ( 15 + 10 × 0.6 ) = ? · EPS after the merger" · H: 20 s
 
-N033 · Six crore new ones, so twenty-one in all. Eight hundred by twenty-one, thirty-eight rupees ten.
+N033 · Six crore new ones, so twenty-one in all. Eight hundred by twenty-one, thirty-eight rupees ten. Before, A earned six hundred on fifteen crore shares, forty rupees.
 > 3 B: "800 ÷ 21 = ₹38.10 · before: A ₹40, B ₹20"
 
 N034 · From forty down to thirty-eight. What's that called for A?
@@ -138,7 +138,7 @@ N038 · Suppose the market also pays twelve and a half times for the profit of b
 N039 · Not quite sixty-six crore. By his price of a hundred, that's zero point six five six new shares for each of hers. That's his ceiling.
 > 4 B: "MAXIMUM RATIO = ( P/E × TOTAL PROFIT − VALUE OF A ) ÷ ( PRICE OF A × SHARES OF B ) = 0.656"
 
-N040 · And her floor? She must get at least sixty out of the two sixty-six. The formula gives zero point five eight four, it's on the board. So where do the two talk?
+N040 · And her floor? She must get at least sixty crore out of the two sixty-six. Each share of the new firm is worth a little more than a hundred, so she needs a little less than zero point six. The formula gives zero point five eight four. So where do the two talk?
 > 4 C: "MINIMUM RATIO = ( 60 × 2 ) ÷ ( 265.6 − 60 ) = 0.584 → room to negotiate = ?" · H: 7 s
 
 N041 · Between zero point five eight and zero point six five.
@@ -186,7 +186,7 @@ N053 · Then it isn't one any more.
 
 ## What the State wants
 
-N054 · Now Akash's four questions. First, the tax on the gain. In a slump sale one takes the net worth of the hall as its cost. Machines at their written-down value, eighteen crore. Land and stock at book value, twelve. And the debts that go along, six. The net worth?
+N054 · Now the slump sale, and Akash's four questions about it. First, the tax on the gain. In a slump sale one takes the net worth of the hall as its cost. Machines at their written-down value, eighteen crore. Land and stock at book value, twelve. And the debts that go along, six. The net worth?
 > 6 C: "NET WORTH = 18 + 12 − 6 = ?" · H: 8 s
 
 N055 · Twenty-four crore. Nazeer pays thirty-five. So the gain?
@@ -195,10 +195,10 @@ N055 · Twenty-four crore. Nazeer pays thirty-five. So the gain?
 N056 · Eleven crore.
 > 6 B: "CAPITAL GAIN = PRICE − NET WORTH = ₹11 crore · Income-tax Act 2025, s. 77 ( old s. 50B )"
 
-N057 · In the books somebody had once written the land up by five crore. Does this count towards the net worth?
+N057 · Suppose somebody had once written the land up by five crore in the books. Does this count towards the net worth?
 > 6 C: "REVALUATION + 5 crore → counts?" · H: 5 s
 
-N058 · No. And there's no indexation either.
+N058 · No, a revaluation is left out. And there's no indexation either, one can't raise the cost for inflation.
 > 6 C: "✗ ignore REVALUATION · ✗ no INDEXATION"
 
 N059 · Second, the G-S-T. For a running business as a whole, there's normally none. And the stamp duty on the land?
@@ -213,7 +213,7 @@ N061 · Third. May the board of a public company simply sell such a big piece? B
 N062 · A special resolution. Three quarters of the votes. An ordinary one isn't enough.
 > 6 C: "SPECIAL RESOLUTION: Companies Act s. 180(1)(a)"
 
-N063 · And fourth. What's the hall worth? One takes the cash that the hall alone will bring. And which rate? Malnad's, Kudla's, or the hall's own?
+N063 · And fourth. What's the hall worth? One takes the cash that the hall alone will bring, and discounts it to today. At which discount rate? Malnad's, Kudla's, or the hall's own?
 > 6 C: "Discount rate for a plant: buyer's / seller's / the PLANT's own?" · H: 6 s
 
 N064 · Its own. The rate always goes with the risk of what you're buying.
@@ -237,8 +237,8 @@ N068 · Question two. And by earnings per share?
 N069 · Six by eight. Zero point seven five.
 > 7 B: "0.75"
 
-N070 · Question three. They take one half. What does each share earn after the merger?
-> 7 C: "3. ( 40 + 12 ) ÷ ( 5 + 1 ) = ?" · H: 13 s
+N070 · Question three. They take one half, so one crore new shares. The profits are forty and twelve crore, and the buyer has five crore shares already. What does each share earn after the merger?
+> 7 C: "3. ( 40 + 12 ) ÷ ( 5 + 1 ) = ?" · H: 18 s
 
 N071 · Fifty-two by six. Eight rupees sixty-seven.
 > 7 B: "₹8.67"
@@ -306,7 +306,7 @@ N089 · Turn it over in your head. Four ways to a ratio. And then the two senten
 N090 · Price, earnings, book value, and future dividends. Always hers by his. And a slump sale is a running business for one single sum, with the net worth as its cost.
 > 9 M: "RATIO = target ÷ acquirer: price 0.60 · EPS 0.656 · book 0.32 · dividends; premium: offer ÷ price | EPS after = total profit ÷ (old + new shares); hers = × ratio; P/E paid < own P/E = accretive | LARSON-GONEDES: max buyer, min seller | valuer + fairness opinion | SLUMP SALE: lump sum, s. 77, net worth, no revaluation, GST ✗, stamp duty ✓, special resolution"
 
-N091 · Two friends with two shares, any two from the newspaper. Work out how many of the one you'd get for one of the other, by price and by earnings.
+N091 · Two friends with two shares, any two from the newspaper. Work out how many shares of the bigger firm you'd get for one of the smaller, by price and by earnings.
 > 9 C: "Your task: one exchange ratio, two ways"
 
 N092 · Rohini closes the door to the hall. No, she says. Not the hall, and not zero point six either. And not zero point seven. She says it in a very friendly way.

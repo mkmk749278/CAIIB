@@ -36,10 +36,10 @@ N006 · The proxy fight.
 
 ## Poison before the guest comes
 
-N007 · Now the defences. Some you build before anybody rings the bell. Somebody owns fifteen per cent, and at this moment all the others may buy new shares at half the price. All, only not he. What happens to his share?
+N007 · Now the defences. Some you build before anybody rings the bell. Somebody owns fifteen per cent, and at this moment all the others may buy new shares at half the price. All, except him. What happens to his share?
 > 3 C: "Raider crosses 10% to 20% → all OTHER shareholders buy cheap new shares → raider's stake ?" · H: 7 s
 
-N008 · It melts. That's the poison pill. It makes the raider thinner, and the purchase costlier.
+N008 · It melts. That's the poison pill. It makes the raider's share smaller, and the purchase costlier.
 > 3 C: "POISON PILL = shareholder rights plan → DILUTES the bidder"
 
 N009 · It comes in two kinds. Flip-in, the others buy cheap shares of their own firm. Flip-over, and what do they buy cheaply then?
@@ -51,7 +51,7 @@ N010 · Shares of the raider, after the takeover.
 N011 · Twitter did it that way in twenty twenty-two, with fifteen per cent, when Elon Musk came. In India it's hard to do, because the law has rules on the price of new shares.
 > 3 C: "Twitter 2022: 15% flip-in pill · INDIA: hard, pricing and preferential issue rules"
 
-N012 · The second poison hangs on the bonds. It says in the contract, if this firm gets a new master, I want my money back at once. Who says that, the shareholder or the bondholder?
+N012 · The second poison is in another contract. It says, if this firm gets a new master, I want my money back at once. Who says that, the shareholder or the bondholder?
 > 3 C: "POISON PUT: change of control → repay NOW → right of the ?" · H: 6 s
 
 N013 · The bondholder. That's the poison put. Suddenly the raider needs much more cash.
@@ -126,7 +126,7 @@ N034 · No. From then on it needs a special resolution of the shareholders. This
 
 ## Who profits by waiting
 
-N035 · There are people who like it when others quarrel. A firm's share costs four hundred seventy. The offer is five hundred, in cash, in three months. What does somebody earn who buys today and waits?
+N035 · And there's one more group that watches each of these fights, traders. They like it when others quarrel. A firm's share costs four hundred seventy. The offer is five hundred, in cash, in three months. What does somebody earn who buys today and waits?
 > 5 C: "Market ₹470 · cash offer ₹500 → ?" · H: 6 s
 
 N036 · Thirty rupees, if it works out. That's called risk arbitrage. Why risk?
@@ -135,7 +135,7 @@ N036 · Thirty rupees, if it works out. That's called risk arbitrage. Why risk?
 N037 · Because the deal may collapse. Then the share falls far below four seventy.
 > 5 C: "DEAL COLLAPSES → big loss"
 
-N038 · And if the buyer pays in his own shares? Then one buys the target's share, and sells the buyer's short. So long in the one, and short in the other.
+N038 · And if the buyer pays in his own shares? Then one buys the target's share, and at the same time sells the buyer's share short, that means borrowed, to make sure of the gap between the two. So long in the target, and short in the buyer.
 > 5 C: "SHARE deal: LONG the target · SHORT the acquirer"
 
 
@@ -147,7 +147,7 @@ N039 · Now for the listed ones, whether friendly or hostile. For a listed firm,
 N040 · SEBI. With the takeover regulations of twenty eleven. Kudla isn't listed, so Nazeer may drink tea as much as he likes. But if somebody came for Malnad, everything we do now would apply.
 > 6 C: "SEBI ( Substantial Acquisition of Shares and Takeovers ) Regulations, 2011"
 
-N041 · First, one has to say that one is there. From which share on? Two, five or ten per cent?
+N041 · First, one has to tell the market that one is there. From which share on? Two, five or ten per cent?
 > 6 C: "First DISCLOSURE at 2% / 5% / 10%?" · H: 5 s
 
 N042 · Five per cent. Within two working days. And after that, at every two per cent up or down.
@@ -156,7 +156,7 @@ N042 · Five per cent. Within two working days. And after that, at every two per
 N043 · Second, the big line. Whoever reaches it, he and his friends together, must make an offer to everybody. Which percentage?
 > 6 C: "Mandatory OPEN OFFER at ? % of votes ( with persons acting in concert )" · H: 6 s
 
-N044 · Twenty-five. In the old book there's still fifteen.
+N044 · Twenty-five. In the old rules of nineteen ninety-seven, and in some old books, it's still fifteen.
 > 6 C: "25% · old 1997 code: 15%"
 
 N045 · And for how much more must he make this offer, at least?
@@ -168,7 +168,7 @@ N046 · Twenty-six. Add it up. Twenty-five and twenty-six make?
 N047 · Fifty-one. That's no accident. If everybody sells to him, he's got the majority.
 > 6 B: "25% + 26% = 51% · old code: 20%"
 
-N048 · Somebody already has thirty per cent. Does he need an offer for each new share? No. A little each year is allowed, one creeps. How much in a financial year?
+N048 · Somebody already has thirty per cent. Does he need an offer for each new share? No. A little each year is allowed. That's called creeping acquisition. How much in a financial year?
 > 6 C: "CREEPING ACQUISITION, holders of 25% to 75%: up to ? % a year" · H: 5 s
 
 N049 · Five per cent.
@@ -189,7 +189,7 @@ N052 · Third, the price. The small shareholder shouldn't be paid worse than the
 N053 · The highest. Four hundred eighty.
 > 7 B: "MINIMUM OFFER PRICE = HIGHEST OF THE FOUR = ₹480"
 
-N054 · The averages here are weighted by volume. A simple one would be the trap.
+N054 · The averages here are weighted by the volume of trading. A simple one would be the trap.
 > 7 C: "VOLUME-WEIGHTED averages, not simple"
 
 N055 · Fourth, he has to show the money. It goes beforehand into a separate account, the escrow. A quarter of the first five hundred crore, and a tenth of the rest. The offer comes to seven hundred crore. First a quarter of five hundred. Then a tenth of what's left. How much has to go in altogether?
@@ -198,7 +198,7 @@ N055 · Fourth, he has to show the money. It goes beforehand into a separate acc
 N056 · One hundred twenty-five and twenty. One hundred forty-five crore.
 > 7 B: "125 + 20 = ₹145 crore · at least 2 working days before the detailed public statement"
 
-N057 · A quarter of everything would be one seventy-five. That option is always there.
+N057 · A quarter of everything would be one seventy-five. In the exam, that's the wrong option that's waiting for you.
 > 7 C: "✗ 25% of 700 = 175"
 
 N058 · And fifth, paying. The shareholders have ten working days to offer their shares. Then he has another ten to pay. And if he's late?

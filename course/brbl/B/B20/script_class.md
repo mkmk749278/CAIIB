@@ -1,6 +1,6 @@
-# B20 · "Tell the Registrar: A Charge on a Company" · CLASS EDITION (r1, with cue sheet)
+# B20 · "Tell the Registrar: A Charge on a Company" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 (r2), their points mended
 - Syllabus: B7.1 to B7.5 — Registration and satisfaction of charges: definition, procedure, effect, non-registration, provisions of law.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Lobo (net mender, he), Babanna (deck hand, he); see `story_B.md`. Case: Tonse River Bank, Kemmannu (Lydia, Mahabala).
@@ -77,7 +77,7 @@ N019 · A hundred and twenty. And then the door is shut.
 N020 · Formerly it was three hundred. In twenty eighteen they shortened it. If you see three hundred for creating a charge, that's the old answer.
 > 3 C: "✗ old: 300 days · since 2 NOVEMBER 2018: 120 days"
 
-N021 · What's this ad valorem? A fee that grows with the amount. For a small company, zero point zero two five per cent of the loan, and at most a lakh. For the others twice that, and at most five lakh.
+N021 · The exam calls such a fee ad valorem, a fee that grows with the amount. For a small company, zero point zero two five per cent of the loan, and at most a lakh. For the others twice that, and at most five lakh.
 > 3 C: "AD VALOREM: small company, OPC 0.025%, max ₹1 LAKH · others 0.05%, max ₹5 LAKH"
 
 N022 · Jacinta's company is small. Forty lakh, times zero point zero two five per cent. With a normal calculator?
@@ -215,7 +215,7 @@ N061 · No. Not even the Central Government can do that.
 
 ## Case: Tonse River Bank
 
-N062 · Five marks from the river. A small company of Mahabala signs a hypothecation with the Tonse River Bank on the first of June, for eighty lakh. Lydia looks after it.
+N062 · Now a case with five marks, from the river. A small company of Mahabala signs a hypothecation with the Tonse River Bank on the first of June, for eighty lakh. Lydia looks after it.
 > 8 C: "Case · Tonse River Bank · Lydia · Mahabala Crafts, small company · hypothecation 1 June · ₹80 lakh"
 
 N063 · Question one. The last day with the normal fee?

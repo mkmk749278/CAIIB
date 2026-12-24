@@ -21,7 +21,7 @@ N002 · A bus ticket that's worth more than the roasters. But how much? And what
 
 ## What can't be touched
 
-N003 · First a list, the way it was asked ten times. Software. A patent. A brand name. And insurance paid in advance. Which of them is no intangible asset?
+N003 · First a list, the way it was asked ten times. Software. A patent. A brand name. And insurance paid in advance. Which of them is not an intangible asset?
 > 2 C: "NOT an intangible asset? software · patent · brand · INSURANCE PAID" · H: 6 s
 
 N004 · The insurance. That's a prepaid expense, a current asset. One has paid, and still has something to get for it.
@@ -48,7 +48,7 @@ N010 · Now her brand. She built it up herself, over twenty years. May she write
 N011 · No. Not the brand, not the goodwill, and not her customer list either. If Nazeer buys Kudla, though, then he may write the brand into his. Bought, yes. Self-made, no.
 > 2 C: "INTERNALLY GENERATED brand, goodwill, customer lists: ✗ not recognised · ACQUIRED in a business combination: ✓ at fair value"
 
-N012 · And this has a strange effect. Everything Rohini spent on advertising went straight into costs. So her capital looks too small. What does Damodaran do with it?
+N012 · And this has a strange effect. Everything Rohini spent on advertising went straight into costs. So her capital looks too small. But good advertising brings something for years, like a roasting machine does. So does Damodaran treat it like a yearly cost, or like a machine?
 > 2 C: "Research and brand advertising EXPENSED → capital understated → Damodaran: ?" · H: 6 s
 
 N013 · He treats them like a machine. Put them on the asset side, and write them off over their life.
@@ -69,7 +69,7 @@ N016 · What was expensive needn't be worth anything. And nobody knows which par
 N017 · The second one, one compares. A bag with a name, and the same nuts in a bag without one. How much more do people pay for the name?
 > 3 C: "MARKET approach: BRANDED vs GENERIC"
 
-N018 · And the third is the one with the sum. Imagine the name didn't belong to Rohini. Then she'd have to pay for it, on each bag, four rupees of every hundred. A royalty. As it does belong to her, she saves that. So the name is worth what one doesn't have to pay.
+N018 · And the third is the one with the sum. Imagine the name didn't belong to Rohini. Then she'd have to pay for it, on each bag, four rupees of every hundred. A royalty. As it does belong to her, she saves that, the exam calls this relief from royalty. So the name is worth what one doesn't have to pay.
 > 3 C: "RELIEF-FROM-ROYALTY: brand value = PRESENT VALUE of royalties SAVED, after tax"
 
 N019 · Sales fifty crore, four per cent. How much does she save a year?
@@ -120,8 +120,8 @@ N031 · Karim is fifty-one, and hears when the nuts are done. What's he worth to
 N032 · The third way comes from Lev and Schwartz. Take everything he'll still earn until he retires, and bring it to today.
 > 5 C: "LEV and SCHWARTZ (1971): PRESENT VALUE of FUTURE EARNINGS until RETIREMENT"
 
-N033 · Say he earns six lakh next year and six the year after, and then he's retired. At ten per cent?
-> 5 C: "6 ÷ 1.10 + 6 ÷ 1.21 = ? ( ₹ lakh )" · H: 14 s
+N033 · Say he earns six lakh next year and six the year after, and then he's retired. Take the calculator. At ten per cent, what's he worth today?
+> 5 C: "6 ÷ 1.10 + 6 ÷ 1.21 = ? ( ₹ lakh )" · H: 22 s
 
 N034 · About ten point four lakh.
 > 5 B: "5.45 + 4.96 = ₹10.41 lakh"
@@ -249,7 +249,7 @@ N072 · From rent, real estate. Rebuild and sell, private equity.
 
 ## Case: Kuppalli Coffee
 
-N073 · Five marks from the hills where the poet Kuvempu was born. Leena sells coffee with her name on the packet, and Hanumanth from the bank should value it. Sales forty crore. A royalty for such a name would be five per cent, tax is twenty-five. No growth, and one wants twelve and a half. She also has a shop building, rent fifty lakh, a tenth of it vacant, and costs of nine lakh. The cap rate is nine per cent.
+N073 · Five marks, a case from the hills where the poet Kuvempu was born. Leena sells coffee with her name on the packet, and Hanumanth from the bank should value it. Sales forty crore. A royalty for such a name would be five per cent, tax is twenty-five. No growth, and one wants twelve and a half. She also has a shop building, rent fifty lakh, a tenth of it vacant, and costs of nine lakh. The cap rate is nine per cent.
 > 8 C: "Case · Kuppalli Coffee · Leena, Hanumanth · sales ₹40 crore · royalty 5% · tax 25% · rate 12.5%, no growth · building: rent ₹50 lakh · vacancy 10% · costs ₹9 lakh · cap rate 9%"
 
 N074 · Question one. The royalty saved a year, after tax?

@@ -23,3 +23,5 @@
 - Krishna Rice Mills: machines ₹15 crore, sales ₹80 crore (small enterprise today). Loan at Kumaradhara Bank **₹4 crore**, secured (land and mill at the edge of Raichur, machines, stock). N-P-A on the **first of April** (no year spoken).
 - Rukmini: machines ₹12 lakh, sales ₹48 lakh, limit ₹9.60 lakh; the bag bill of ₹2 lakh was settled before the council in two parts; paying her made the mill miss the bank's instalment.
 - Shivappa's buyer has owed him money for eleven months (C04).
+- After C07b: the tribunal found the first possession invalid (Kannada newspaper on day nine, not seven), ₹12,000 costs to Shivappa; the bank must repeat it properly.
+- C08–C09: Mr. Damle (he, thin, polite, tablet) of Sagarika Asset Reconstruction, Mumbai, offers to buy the ₹4 crore loan. All sums are "suppose"; the loan is NOT sold in the end (the bank goes to the tribunal itself from C13 on).
