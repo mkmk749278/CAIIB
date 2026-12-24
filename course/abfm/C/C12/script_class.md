@@ -21,10 +21,10 @@ N002 · And the shares then cost eight, says Nazeer. My wife wanted to light the
 
 ## The money in the drawer
 
-N003 · Before the slip, something simple. Kudla has two crore lying in the bank. We always added it at the end, on its own. Why not simply put it in with the rest? Does cash carry the same risk as a cashew factory?
+N003 · Before we value the slip, let's clear two quick adjustments between firm value and share value, cash, and stakes in other companies. Kudla has two crore lying in the bank. We always added it at the end, on its own. Why not simply put it in with the rest? Does cash carry the same risk as a cashew factory?
 > 2 C: "Cash: same risk as the business?" · H: 5 s
 
-N004 · No. Next to none, its beta is zero. If one discounted it with twelve per cent, it'd suddenly be worth less than what's printed on it.
+N004 · No. Next to none, its beta is zero. If you discounted it at twelve per cent, it would suddenly be worth less than its face value.
 > 2 C: "CASH: BETA = 0 → value it SEPARATELY, then ADD"
 
 N005 · But then something else has to go out of the cash flow. What does money in the bank bring?
@@ -45,7 +45,7 @@ N008 · With him, the market gives less for it. That's called wasting cash.
 N009 · Malnad also owns pieces of others. Of a rice mill, ten per cent. Of a transport firm, thirty. And of a spice firm, sixty. Three drawers, and in each one the books do something else.
 > 3 C: "CROSS HOLDINGS: < 20% MINORITY PASSIVE · 20–50% MINORITY ACTIVE · > 50% MAJORITY"
 
-N010 · With ten per cent, one sees only the dividend in the books. With thirty, a share of the profit. And with sixty, how much of the spice firm stands in Malnad's books?
+N010 · With ten per cent, one sees only the dividend in the books. With thirty, a share of the profit. And with sixty per cent, how much of the spice firm appears on Malnad's books?
 > 3 C: "Own 60% → how much of its sales is consolidated?" · H: 6 s
 
 N011 · All of it. The full hundred, although only sixty belong to it.
@@ -69,20 +69,20 @@ N015 · Twenty-five crore. The market value, not the ten.
 N016 · Back to the slip. What is it, actually? The right to buy new shares from the firm itself, at a fixed price. The name for that is warrant.
 > 4 C: "WARRANT: long-term right, issued by the COMPANY, to buy NEW shares at a fixed price"
 
-N017 · Somebody can also sell you such a right on the exchange, for old shares. What's different, if new ones come into the world?
+N017 · Somebody can also sell you such a right on the exchange, for old shares. What changes when brand-new shares are issued?
 > 4 C: "Warrant exercised → number of shares?" · H: 5 s
 
 N018 · There are more. Everybody's piece of the cake gets thinner. Dilution.
 > 4 C: "DILUTION"
 
-N019 · Now careful with the division. A firm's equity is worth a hundred crore, and there are one crore shares. So a hundred rupees each. But twenty lakh warrants are out there as well, at sixty rupees. What does the simple mind do? It divides by one crore twenty lakh. What did it forget?
+N019 · Now careful with the division. A firm's equity is worth a hundred crore, and there are one crore shares. So a hundred rupees each. But twenty lakh warrants are out there as well, at sixty rupees. What's the quick mistake people make first? It divides by one crore twenty lakh. What did it forget?
 > 4 C: "100 ÷ 1.20 = 83.33 ✗ → forgot what?" · H: 7 s
 
 N020 · That those people also bring money. Sixty rupees each.
 > 4 C: "Warrant holders PAY the exercise price"
 
-N021 · So the better way. How much do they bring? And then all the money by all the shares. What's one share worth?
-> 4 C: "20 lakh × 60 = 12 crore · ( 100 + 12 ) ÷ 1.20 = ? per share" · H: 15 s
+N021 · So here is the better way, called the treasury stock approach. Add the cash they bring, and divide all the money by all the shares. What's one share worth?
+> 4 C: "20 lakh × 60 = 12 crore · ( 100 + 12 ) ÷ 1.20 = ? per share" · H: 20 s
 
 N022 · Twelve crore. A hundred twelve by one point two, ninety-three rupees thirty-three.
 > 4 B: "TREASURY STOCK APPROACH = ( EQUITY + EXERCISE MONEY ) ÷ ( OLD + NEW SHARES ) = ₹93.33"
@@ -111,13 +111,13 @@ N028 · An ordinary bond, and a call option.
 N029 · On the exchange it costs one thousand and eighty. The same bond without the door would be worth nine hundred twenty. What does the door cost?
 > 5 C: "1,080 − 920 = ?" · H: 6 s
 
-N030 · One hundred sixty. The nine twenty belong to the debts, the one sixty to the equity.
+N030 · One hundred sixty. The nine hundred twenty belong to the debts, the one hundred sixty to the equity.
 > 5 B: "OPTION = CONVERTIBLE − STRAIGHT BOND = ₹160 · straight part → DEBT · option → EQUITY claims"
 
-N031 · And how does one get at the nine twenty? One brings its payments to today. The convertible pays only five per cent, because it has the door. An ordinary bond of the firm pays nine. Which rate does one take?
+N031 · And how does one get at the nine hundred twenty? One brings its payments to today. The convertible pays only five per cent, because it has the door. An ordinary bond of the firm pays nine. Which rate does one take?
 > 5 C: "Straight part: discount at 5% coupon or 9% market yield?" · H: 5 s
 
-N032 · With nine.
+N032 · At nine per cent.
 > 5 C: "→ yield of an ORDINARY bond of the same firm"
 
 N033 · For each bond you get ten shares. That's the conversion ratio. The share costs ninety-six. What would you have if you went through the door now?
@@ -192,7 +192,7 @@ N053 · What isn't in it? Whether you believe in the firm. That surprises many. 
 N054 · In words. The share times the first number. Minus the strike, brought to today, times the second one. The share costs a hundred, and the first number is zero point six four. The strike, brought to today, is ninety-five. And the second number is zero point five six. Take the calculator. What's the option worth?
 > 7 C: "100 × 0.64 − 95 × 0.56 = ?" · H: 25 s
 
-N055 · Sixty-four, less fifty-three twenty. Ten rupees eighty.
+N055 · Sixty-four minus fifty-three point two, ten rupees eighty paise.
 > 7 B: "64 − 53.20 = ₹10.80"
 
 N056 · A second one, with the calculator again. The share two hundred, the first number zero point seven. The strike, already brought to today, one hundred eighty, and the second number zero point six. The call?
@@ -201,16 +201,16 @@ N056 · A second one, with the calculator again. The share two hundred, the firs
 N057 · One hundred forty less one hundred eight. Thirty-two.
 > 7 B: "₹32"
 
-N058 · The formula only works under conditions. The share pays no dividend. Nothing changes in the interest rate and in the jumping. The price moves without sudden gaps. And one may use the option only on the last day. What's that kind called, European or American?
+N058 · The formula only works under conditions. The share pays no dividend. The interest rate and volatility don't change. The price moves without sudden gaps. And one may use the option only on the last day. What's that kind called, European or American?
 > 7 C: "Exercise only at the END → European / American?" · H: 5 s
 
 N059 · European. The American one may be used any time before.
 > 7 C: "ASSUMPTIONS: EUROPEAN · NO DIVIDEND · constant VOLATILITY and RATE · no price JUMPS"
 
-N060 · And what's it for, was asked too. To price options. And everything that behaves like one. You know three of these already. Which?
+N060 · And what is Black-Scholes used for? That was asked in the exam too. To price options. And everything that behaves like one. Warrants and convertibles were two of them today. Which kind of firm, from the class before, also behaves like one?
 > 7 C: "Black-Scholes also values → ?" · H: 9 s
 
-N061 · Warrants and convertibles. A patent in the drawer. And the share of a firm that's nearly under.
+N061 · The firm that's nearly under. Its share is like a call option. And a patent in the drawer behaves like one too.
 > 7 C: "→ WARRANTS, CONVERTIBLES · idle PATENTS · EQUITY of a distressed firm"
 
 N062 · With warrants, though, one has to correct for the new shares, and be careful, because they run so long. In ten years, no volatility stays the same.
@@ -234,7 +234,7 @@ N066 · Up. This one always surprises people. If it falls deep, you lose no more
 N067 · Up as well. And more time?
 > 8 C: "TIME ↑ → CALL ? PUT ?" · H: 5 s
 
-N068 · Usually both up. So jumping and time help both. Interest goes up?
+N068 · Usually both up. So higher volatility and more time help both calls and puts. Interest goes up?
 > 8 C: "INTEREST RATE ↑ → CALL ?" · H: 5 s
 
 N069 · The call up. You pay the strike only later, and later has become cheaper. The put goes down. And the last screw, the firm pays a big dividend. And the call?

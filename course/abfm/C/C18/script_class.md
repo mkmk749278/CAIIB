@@ -33,7 +33,7 @@ N005 · The stock exchange sees it, and gives such mixed firms a lower price. Wh
 N006 · Discount. So it can be worth more when you let go. The simplest way is to sell a part to a stranger, for cash. A sell-off, or a partial sell-off. Does that always mean the firm is in need?
 > 2 C: "DISCOUNT · PARTIAL SELL-OFF ( divestiture ): a unit sold to an outsider for CASH → always distress?" · H: 6 s
 
-N007 · No. Healthy firms do it too. So why would one sell a mill? Give me three reasons.
+N007 · No. Healthy firms do it too. So why would one sell a mill? Which three reasons can you find?
 > 2 C: "✗ · REASONS = ?" · H: 10 s
 
 N008 · It makes losses. One needs cash, for debts for example. Or it simply doesn't fit any more. And sometimes the competition office demands it.
