@@ -28,7 +28,12 @@ command -v rclone >/dev/null && command -v node >/dev/null && command -v python3
 # Always the newest yt-dlp: an old one is a common cause of YouTube errors.
 python3 -m pip install -q -U yt-dlp 2>/dev/null || python3 -m pip install -q yt-dlp
 
-if [[ -z "${NODRIVE:-}" ]] && ! rclone listremotes | grep -q "^creator:$"; then
+# Read the whole answer first: "rclone listremotes | grep -q" with pipefail says "no" as soon as a second remote stands behind
+# "creator" (grep stops early, rclone dies of a broken pipe), and the job then hung on a sign-in page (2026-12-24).
+remotes=$(rclone listremotes </dev/null 2>/dev/null)
+if [[ -z "${NODRIVE:-}" && $'\n'"$remotes"$'\n' != *$'\ncreator:\n'* ]]; then
+  # The worker (MAX set) runs without anyone at the screen: never wait for a sign-in there.
+  [[ -z "${MAX:-}" ]] || { echo "No Google Drive sign-in on this phone. Tell Claude." >&2; exit 3; }
   echo "One-time Google Drive sign-in: a browser opens; choose the account that owns the CAIIB folder and tap Allow."
   rclone config create creator drive scope=drive || { echo "rclone sign-in failed" >&2; exit 3; }
 fi
@@ -41,8 +46,10 @@ NODRIVE="${NODRIVE:-}"
 drive_ok() { rclone lsd "$REMOTE" --max-depth 1 </dev/null >/dev/null 2>&1; }
 if [[ -n "$NODRIVE" ]]; then echo "Saving on this phone only, no Drive sign-in."
 elif ! drive_ok; then
+  [[ -z "${MAX:-}" ]] || { sleep 60; drive_ok || { echo "Google Drive does not answer; the worker comes back for this job." >&2; exit 75; }; }
+  drive_ok || {
   echo "Google Drive sign-in is needed again: a browser opens; choose the account that owns the CAIIB folder and tap Allow."
-  rclone config reconnect creator: --auto-confirm </dev/null
+  rclone config reconnect creator: --auto-confirm </dev/null; }
   drive_ok || { echo "Google Drive still refuses. Nothing was fetched. Send Claude a screenshot of this." >&2; exit 3; }
 fi
 [[ -n "$NODRIVE" ]] || echo "Google Drive is connected."
