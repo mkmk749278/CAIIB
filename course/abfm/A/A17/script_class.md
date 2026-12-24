@@ -173,7 +173,7 @@ N047 · The first one says, fifty accounts, and you get the bonus. Under thirty,
 N048 · The second one says, imagine a town in which no farmer goes to a moneylender any more. And we did that. People work until eight, and nobody has offered them anything. Transformational.
 > 7 C: "TRANSFORMATIONAL: vision, inspiration, change · followers go beyond self-interest"
 
-N049 · The first one keeps the house running. The second one changes it.
+N049 · The first one keeps the office running. The second one changes it.
 > 7 C: "Keeps the routine · changes the organisation"
 
 N050 · Bass gave the second one four marks, and all begin with an I. He is a model himself. He gives them hope. He lets them think in new ways. And he looks at each one separately.

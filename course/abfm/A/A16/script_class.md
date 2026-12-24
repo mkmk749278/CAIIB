@@ -38,7 +38,7 @@ N007 · But be careful, it is more than giving orders. Harsha said on Monday, pl
 N008 · He did not look again. This is the follow-through. An order without it is only a wish.
 > 2 C: "FOLLOW-THROUGH: guide, check, help until it is done"
 
-N009 · What do you gain from good directing? Everybody pulls the same rope. People show what is really in them. When something new comes, they are less afraid of it. And the house stays calm, because its parts work with each other.
+N009 · What do you gain from good directing? Everybody pulls the same rope. People show what is really in them. When something new comes, they are less afraid of it. And the office stays calm, because its parts work with each other.
 > 2 C: "IMPORTANCE: integrates efforts · brings out potential · facilitates CHANGE · stability and balance"
 
 N010 · Two of its rules are asked by name. The first one, Shilpa wants a good salary, and the bank wants a good result. If you can show her that both grow together, you have harmony of objectives.
@@ -80,7 +80,7 @@ N019 · And each person needs something different. Akash needs somebody beside h
 N020 · The word supervisor has two meanings. Every manager supervises, so it is something that you do. And it is also a post, the one directly above the workers.
 > 4 C: "SUPERVISION: a FUNCTION of every manager · SUPERVISOR: a POST just above the operative staff"
 
-N021 · This post is a hard one, because he stands in the middle. From above come the rules, and he carries them down. From below come the complaints, and he carries them up. If he keeps quiet, the house is deaf.
+N021 · This post is a hard one, because he stands in the middle. From above come the rules, and he carries them down. From below come the complaints, and he carries them up. If he keeps quiet, the bank is deaf.
 > 4 C: "LINK between management and workers: policies DOWN, problems and grievances UP"
 
 N022 · A book calls him guide, friend and philosopher. He is with them every day. He trains them at their place. If two of them quarrel, he brings them together. And he tells them what was good, and what they can do better.
@@ -164,7 +164,7 @@ N044 · There are four walls where a sentence can stop. The first wall is made o
 N045 · The second one is in the head. She has already judged before you have finished. She is not listening. Or she does not trust you.
 > 7 C: "2. PSYCHOLOGICAL: premature evaluation, lack of attention, poor retention, DISTRUST"
 
-N046 · The third one is built by the house. Six floors, stiff rules, and a boss to whom one may not go. Nobody has a meeting, and there is no box for ideas.
+N046 · The third one is built by the organisation itself. Six floors, stiff rules, and a boss to whom one may not go. Nobody has a meeting, and there is no box for ideas.
 > 7 C: "3. ORGANISATIONAL: rigid rules, many levels, STATUS, no facilities (meetings, suggestion box)"
 
 N047 · And the fourth one sits in the person himself. He is afraid that he will lose his authority. So he keeps the bad news back.

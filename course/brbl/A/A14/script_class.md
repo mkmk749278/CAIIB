@@ -29,7 +29,7 @@ N004 · A shop may draw its balance sheet nearly as it likes. A bank may not. Th
 N005 · And the form is at the end of the Act, in the Third Schedule. Form A is the balance sheet. Form B is the profit and loss account.
 > 2 C: "THIRD SCHEDULE: FORM A = Balance Sheet · FORM B = Profit and Loss Account"
 
-N006 · This is asked in nearly every exam, in many dresses. Which Act, which section, which schedule. Section twenty-nine, Third Schedule. Say it once aloud.
+N006 · This is asked in nearly every exam, in many different ways. Which Act, which section, which schedule. Section twenty-nine, Third Schedule. Say it once aloud.
 > 2 C: "Section 29 · Third Schedule"
 
 N007 · To each form belong numbered pages, and these are called schedules too. Don't let that confuse you. From one to twelve they belong to the balance sheet. From thirteen to sixteen to the profit and loss account.
@@ -44,19 +44,19 @@ N009 · And where is it now? Some of it as cash and with the RBI, some with othe
 N010 · And the twelfth stands under the line. It is not a debt yet, but it can become one. We have given a guarantee for somebody. If he does not pay, we must pay. Contingent liabilities.
 > 2 C: "12 CONTINGENT LIABILITIES: guarantees, LCs, bills … (may become a debt)"
 
-N011 · The two that they like to exchange are the ninth and the twelfth. Loans, nine. Perhaps-debts, twelve.
+N011 · The two that they like to mix up are the ninth and the twelfth. Loans, or advances, nine. The contingent liabilities, which may become debts, twelve.
 > 2 C: "9 = advances · 12 = contingent liabilities"
 
-N012 · A bank has given a guarantee of fifty lakh for a builder. In which schedule is it? And on which form does schedule fourteen belong?
+N012 · A bank has given a guarantee of fifty lakh for a builder. In which schedule is it? And to which form does schedule fourteen belong?
 > 2 C: "Guarantee ₹50 lakh → schedule? · schedule 14 → Form A or B?" · H: 8 s
 
 N013 · In the twelfth. And fourteen belongs to the profit and loss account, to form B.
 > 2 C: "Schedule 12 · Form B"
 
-N014 · The capital that the owners paid in, and the profit which was kept in the house over the years. Together, this is the equity of the shareholders. That was a real question too.
+N014 · The capital that the owners paid in, and the profit which was kept in the bank over the years, the retained earnings. Together, this is the shareholders' equity. That was a real question too.
 > 2 C: "PAID-UP CAPITAL + RETAINED EARNINGS = SHAREHOLDERS' EQUITY (net worth)"
 
-N015 · And what belongs into which paper? In the balance sheet, there is what we have and what we owe. In the profit and loss account, what we earned and what we spent. If somebody says that it shows only the assets, he has mixed them up.
+N015 · And what belongs in which paper? In the balance sheet, there is what we have and what we owe. In the profit and loss account, what we earned and what we spent. If somebody says that the balance sheet shows only the assets, he has mixed them up.
 > 2 C: "Balance sheet: assets, liabilities, reserves · P&L: income and expenditure"
 
 
@@ -101,13 +101,13 @@ N026 · No. Beside the manager there must be three.
 
 ## Two clocks
 
-N027 · In April the sheet must leave the house. It is best to think of two clocks. The first one runs for three months.
+N027 · In April the balance sheet must leave the bank. It is best to think of two clocks. The first one runs for three months.
 > 5 B: two clocks, side by side
 
 N028 · Within three months the RBI gets three copies, and the report of the auditor with them. And on the same day three more go to the Registrar of Companies. Then the bank need not do it again under the company law.
 > 5 C: "CLOCK 1: 3 COPIES of accounts + auditor's report to RBI within 3 MONTHS (s. 31) · 3 copies to the REGISTRAR OF COMPANIES (s. 32)"
 
-N029 · If it does not work out, the RBI can give more time. But not more than another three months.
+N029 · If the bank can't finish in time, the RBI can give more time. But not more than another three months.
 > 5 C: "RBI may extend by up to 3 MONTHS more"
 
 N030 · And the second clock runs for six months. By then, the public must be able to read it. In a newspaper that people read in the town of the head office.
@@ -137,22 +137,22 @@ N037 · Three sections stand in a row, and one paper wanted them sorted. Twenty-
 
 ## What the bank may keep to itself
 
-N038 · Everybody can read the balance sheet. But not everything stands in it. In Mangaluru, there is a quarrel between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Must the bank do so?
+N038 · Everybody can read the balance sheet. But not everything stands in it. In Mangaluru, there is a dispute between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Must the bank do so?
 > 6 C: "Industrial dispute: 'Show us your secret reserves' → must the bank?" · H: 5 s
 
-N039 · No. If it is about hidden reserves, or about provisions for bad loans, it need not show them. The tribunal can ask the RBI, and what the RBI writes is final.
+N039 · No. If it is about hidden reserves, or about provisions for bad loans, it need not show them. The industrial tribunal can ask the RBI, and what the RBI writes is final.
 > 6 C: "s. 34A: CONFIDENTIAL: undisclosed reserves, provisions for bad debts · the tribunal may ask RBI → its certificate is FINAL"
 
 N040 · That holds not only for private banks. The State Bank has this protection too, and so do the public sector banks, the rural banks, NABARD and others.
 > 6 C: "Also: SBI, public sector banks, RRBs, RBI, NABARD, EXIM Bank, NHB, SIDBI, NaBFID"
 
-N041 · On the other side, the RBI can look further than one bank. If a mother company or a sister company stands behind it, it can ask for their papers as well. The law calls them associate enterprises.
+N041 · On the other side, the RBI can look further than one bank. If a parent company or a sister company stands behind the bank, the RBI can ask for their papers as well. The law calls them associate enterprises.
 > 6 C: "s. 29A: RBI may call for accounts of ASSOCIATE ENTERPRISES: holding company, subsidiary, joint venture, controller, significant influence"
 
 
 ## May we give something away?
 
-N042 · Anasuya already has the next question on her tongue. You know from last time how the dividend is calculated. The adjusted profit, and the stairs of the capital. But not every profit counts.
+N042 · Anasuya already has the next question on her tongue. You know from last time how the dividend is calculated. The adjusted profit, and the slabs of the capital ratio. But not every profit counts.
 > 7 C: "Dividend: adjusted PAT × CET1 step, max 75% of PAT"
 
 N043 · Suppose we sell the old building, once in fifty years, for a lot of money. This is an exceptional profit. From this you may pay nothing. The same with a gain that exists only on paper, for things which have no market price.
@@ -161,7 +161,7 @@ N043 · Suppose we sell the old building, once in fifty years, for a lot of mone
 N044 · And before the first dividend at all, old costs that were put aside, like those for the founding, must be written off completely.
 > 7 C: "s. 15(1): no dividend until CAPITALISED EXPENSES are completely written off"
 
-N045 · And if a bank pays something, it reports it to the RBI within a fortnight.
+N045 · And if a bank declares a dividend, it reports it to the RBI within a fortnight.
 > 7 C: "Report the dividend to RBI within a FORTNIGHT"
 
 N046 · A bank earned ninety crore from its work, and sixty crore from the sale of its head office. On which profit may it think of a dividend?
@@ -201,7 +201,7 @@ N056 · In the twelfth, contingent liabilities.
 > 8 C: "Schedule 12"
 
 N057 · Question four. What is wrong with the magazine?
-> 8 C: "4. Quarterly banking magazine → what is wrong?" · H: 6 s
+> 8 C: "4. Quarterly banking magazine → what is wrong?" · H: 8 s
 
 N058 · Banking is fine. But it must come out at least once a week, and people in Mudigere must be able to get it.
 > 8 C: "At least WEEKLY · circulating where the principal office is"
@@ -209,7 +209,7 @@ N058 · Banking is fine. But it must come out at least once a week, and people i
 N059 · Question five. The accounts are ready only in August. Is this still possible for the RBI?
 > 8 C: "5. To RBI in August → possible?" · H: 7 s
 
-N060 · Only if the RBI has given more time. Without this, the end was in June.
+N060 · Only if the RBI has given more time. Without this, the last day was the thirtieth of June.
 > 8 C: "3 months + extension up to 3 months"
 
 
@@ -219,7 +219,7 @@ N061 · It is five past twelve. The new year has begun, at least for bankers. Fi
 > 9 S: the clock at five past twelve
 
 N062 · One. In which schedule of the Banking Regulation Act are the two forms?
-> 9 C: "Q1. Forms A and B → which Schedule of the Act?" · H: 4 s
+> 9 C: "Q1. Forms A and B → which Schedule of the Act?" · H: 6 s
 
 N063 · In the third.
 > 9 C: "Third Schedule"
@@ -237,13 +237,13 @@ N067 · Three.
 > 9 C: "3 copies"
 
 N068 · Four. Schedule nine?
-> 9 C: "Q4. Schedule 9?" · H: 4 s
+> 9 C: "Q4. Schedule 9?" · H: 6 s
 
 N069 · Advances, the loans.
 > 9 C: "Advances"
 
 N070 · Five. Paid-up capital and retained earnings, together?
-> 9 C: "Q5. Paid-up capital + retained earnings = ?" · H: 4 s
+> 9 C: "Q5. Paid-up capital + retained earnings = ?" · H: 6 s
 
 N071 · The shareholders' equity.
 > 9 C: "Shareholders' equity"
@@ -252,7 +252,7 @@ N071 · The shareholders' equity.
 ## Fold the sheet
 
 N072 · Look away from the screen. The section, the schedule, and the two forms.
-> 10 C: "s. ? · Schedule ? · Form A ? · Form B ?" · H: 8 s
+> 10 C: "s. ? · Schedule ? · Form A ? · Form B ?" · H: 11 s
 
 N073 · Twenty-nine. The third. A is the balance sheet, and B the profit and loss account.
 > 10 C: "s. 29 · Third Schedule · A · B"

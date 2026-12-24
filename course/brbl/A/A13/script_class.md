@@ -29,7 +29,7 @@ N004 · This is the call money market. Banks lend to each other there without se
 N005 · Until tomorrow, that is call money. One day. From two to fourteen days, it is notice money. And from fifteen days up to one year, term money.
 > 2 C: "CALL: overnight, 1 day · NOTICE: 2 to 14 days · TERM: 15 days to 1 year"
 
-N006 · One old key says that call money is from one to fourteen days, and notice money from fifteen days. That is wrong. Call is one night.
+N006 · One old answer key says that call money is from one to fourteen days, and notice money from fifteen days. That is wrong. Call is one night.
 > 2 C: "✗ 'call = 1 to 14 days' · ✓ call = overnight"
 
 N007 · How much may a bank borrow there? The commercial banks set the limit in their own Board, since twenty twenty-three. The small finance banks may do this too now, but only since the thirtieth of November twenty twenty-six. All of it stays inside the RBI's ceiling for debts between banks.
@@ -101,7 +101,7 @@ N026 · And then there is a paper which has no value of its own. It looks at som
 N027 · Between two private people, such a contract can be a wager, and a court does not help you with a wager. So the RBI Act says, it is valid if at least one of the two is a bank or somebody else under the eye of the RBI.
 > 4 C: "s. 45V: valid if at least ONE party is RBI, a scheduled bank or an agency regulated by RBI"
 
-N028 · And who sets the rules for all this, for call money and C-D and derivatives? The RBI, by section forty-five W of the RBI Act. One key said, section forty-five M-A of the Banking Regulation Act. Don't believe it.
+N028 · And who sets the rules for all this, for call money and C-D and derivatives? The RBI, by section forty-five W of the RBI Act. One answer key said, section forty-five M-A of the Banking Regulation Act. Don't believe it.
 > 4 C: "s. 45W, RBI ACT: policy and directions on interest rates, money market, FX, derivatives · ✗ 's. 45MA, BR Act'"
 
 N029 · Only what is traded and settled on the stock exchange stays with SEBI.
@@ -110,7 +110,7 @@ N029 · Only what is traded and settled on the stock exchange stays with SEBI.
 
 ## And if a bank falls?
 
-N030 · The next morning the two crore have come, and we pay them back. But Seethamma has heard something at the temple. Child, if your bank closes, is my money gone?
+N030 · The next morning the two crore has come, and we pay it back. But Seethamma has heard something at the temple. Child, if your bank closes, is my money gone?
 > 5 S: Seethamma with her tin box at the counter
 
 N031 · No, says Vikrant, and he is happy to know it. There is an insurance for this. If your bank fails, you get up to five lakh back. And nobody asked you for a premium, the bank pays it.
@@ -122,7 +122,7 @@ N032 · Five lakh, together with the interest. Not five for the deposit and five
 N033 · But if she has one account for herself, and one as the guardian of her grandchild, these are two different hats. Then each of them has its own five lakh.
 > 5 C: "Different capacity (own name / guardian / partner) → separate ₹5 lakh"
 
-N034 · In the text of the law there is still a figure of one thousand five hundred rupees. That is from the nineteen sixties. The limit has been raised by notification. It needs the yes of the Central Government.
+N034 · In the text of the law there is still a figure of one thousand five hundred rupees. That is from the nineteen sixties. The limit has been raised by notification. It needs the approval of the Central Government.
 > 5 C: "Bare Act: ₹1,500 · raised with approval of the CENTRAL GOVERNMENT → ₹5 lakh today"
 
 N035 · Somebody has four lakh eighty thousand in a bank, and fifty thousand of interest on it. The bank closes. How much does he get from the insurance?
@@ -140,7 +140,7 @@ N038 · What is not insured? The money of governments, ours and foreign ones. Th
 
 ## Who stands behind it?
 
-N039 · So who is this DICGC? One paper asked who runs it, and offered the Finance Ministry and the insurance regulator. It is neither. All its shares belong to the RBI, and on the first chair of its Board sits the Governor or a Deputy Governor.
+N039 · So who is this DICGC, the Deposit Insurance and Credit Guarantee Corporation? One paper asked who runs it, and offered the Finance Ministry and the insurance regulator. It is neither. All its shares belong to the RBI, and on the first chair of its Board sits the Governor or a Deputy Governor.
 > 6 C: "DICGC: statutory corporation (DICGC Act, 1961) · 100% owned by RBI · chair: RBI Governor or a DEPUTY GOVERNOR"
 
 N040 · Its directors are chosen for three years, and for six at most. And it keeps three separate pots. One for the insurance, one for credit guarantees, and one general.
@@ -152,7 +152,7 @@ N041 · Every new bank must be registered there, and it is told within thirty da
 N042 · The premium can be fifteen paise a year for one hundred rupees, at most. And since April twenty twenty-six, not every bank pays the same. Whoever is safer pays less.
 > 6 C: "PREMIUM: ceiling 15 PAISE per ₹100 a year · RISK-BASED premium from 1 April 2026"
 
-N043 · Whoever pays late pays interest on it, eight per cent above the Bank Rate. And whoever does not pay three times in a row can be thrown out, after one month's notice. If there is a quarrel about it, the Central Government decides.
+N043 · Whoever pays late pays interest on it, eight per cent above the Bank Rate. And whoever does not pay three times in a row can be thrown out, after one month's notice. If there is a dispute about it, the Central Government decides.
 > 6 C: "Late premium: up to 8% ABOVE BANK RATE · 3 consecutive defaults + 1 month's notice → registration cancelled · dispute: Central Government"
 
 N044 · For false papers one can go to prison, up to three years. And for other breaches, since January twenty twenty-four, the corporation itself can take a penalty of up to one and a half lakh.
@@ -173,7 +173,7 @@ N047 · If the RBI is just trying to join the bank with a stronger one, it can t
 N048 · And if a bank is really closed, or is merged? Then it goes by months. Three months for the list, and two for the money.
 > 7 C: "WINDING UP or merger scheme: list within 3 MONTHS + payment within 2 MONTHS"
 
-N049 · The corporation gets this money back from the bank later. Whoever is late with it pays two per cent above the repo rate. So there are two, late with the premium, and late with giving back. Don't exchange them.
+N049 · The corporation gets this money back from the bank later. Whoever is late with it pays two per cent above the repo rate. So there are two, late with the premium, and late with giving back. Don't mix them up.
 > 7 C: "Late PREMIUM: 8% above BANK RATE · late REPAYMENT of claims: 2% above REPO RATE"
 
 N050 · The RBI stops all payments of a bank on the first of June. By which day in June or July must the bank have its list ready? Count forty-five days. And within how many days must the people have their money?
@@ -191,11 +191,11 @@ N052 · Seethamma has gone, and she is content. But Mubina is not. An insurance 
 N053 · You compare the best capital with everything that the bank has standing out, without any weighting for risk. This is the leverage ratio. In India, three and a half per cent is enough for a normal bank. For the biggest ones it is four.
 > 8 C: "LEVERAGE RATIO = TIER 1 capital ÷ total EXPOSURE · India: 3.5% · D-SIBs: 4% · (world minimum 3%)"
 
-N054 · A company man uses this word differently. He divides all assets by the own money, that is the equity multiplier. Or the debt by the own money. Look at what they give you in the question.
+N054 · A company man uses this word differently. He divides all assets by the owners' equity, that is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
 > 8 C: "Company accounts: EQUITY MULTIPLIER = assets ÷ equity · DEBT-EQUITY = debt ÷ equity · DEBT-ASSETS = debt ÷ assets"
 
 N055 · A normal bank has tier one capital of seven hundred crore, and everything it has out comes to seventeen thousand five hundred. Is it enough?
-> 8 C: "Tier 1 ₹700 crore · exposure ₹17,500 crore → ratio? enough?" · H: 12 s
+> 8 C: "Tier 1 ₹700 crore · exposure ₹17,500 crore → ratio? enough?" · H: 16 s
 
 N056 · Four per cent. That is enough.
 > 8 C: "700 ÷ 17,500 = 4% ≥ 3.5%"
@@ -215,7 +215,7 @@ N059 · At the end of the year Anasuya's fourteen friends will ask, and what do 
 N060 · First, the bank must have its capital in order, before the payment and after it. And then you do not take the whole profit. You take away half of the net bad loans. This is the adjusted profit.
 > 9 C: "1. Capital requirement met before AND after · 2. ADJUSTED PAT = PAT − 50% of net NPA, must be positive"
 
-N061 · And how much of it? It depends on the best capital, the C-E-T one. The stairs are on the screen. Up to eight per cent there is nothing. Up to ten, one fifth. And then each step brings ten per cent more, up to everything.
+N061 · And how much of it? It depends on the best capital, common equity Tier one, or C-E-T one. Up to eight per cent, nothing may be paid. Up to ten, twenty per cent. And from there it goes up by slabs, always ten more, up to a hundred.
 > 9 C: "CET1: ≤ 8%: 0 · to 10%: 20% · to 12%: 30% · to 14%: 40% · to 16%: 50% · to 17%: 60% · to 18%: 70% · to 19%: 80% · to 20%: 90% · above: 100% (D-SIB: + its buffer)"
 
 N062 · And over everything lies one lid. Never more than seventy-five per cent of the real profit.
@@ -230,11 +230,11 @@ N064 · How much may it pay at most?
 N065 · Three hundred and twenty crore. And that is under the lid.
 > 9 C: "₹320 crore < 75% × 1,000 = ₹750 crore"
 
-N066 · In many old papers you see something different. Nine per cent capital for two years and for this year too, and net bad loans under seven per cent. And at most forty per cent of the profit. This was the rule from two thousand and five. It ended in March twenty twenty-six.
+N066 · In many old papers you see something different. Nine per cent capital in the last two years and in this year too, and net bad loans under seven per cent. Or nine only this year, if the net bad loans are under five. And at most forty per cent of the profit. This was the rule from two thousand and five. It ended in March twenty twenty-six.
 > 9 C: "OLD (2005, ended 10 March 2026): CRAR ≥ 9% for 2 preceding years + this year · net NPA < 7% (< 5% if 9% only this year) · payout ≤ 40%"
 
 N067 · One bank there had eight point seven per cent in one year, and then nine point two and nine point three. Net bad loans of four point six. It wanted to pay forty-five per cent. By the old rule, may it?
-> 9 C: "CRAR 8.7%, 9.2%, 9.3% · net NPA 4.6% · wants 45% → old rule?" · H: 10 s
+> 9 C: "CRAR 8.7%, 9.2%, 9.3% · net NPA 4.6% · wants 45% → old rule?" · H: 12 s
 
 N068 · Not forty-five. It may pay something, because this year's nine is enough if the bad loans are under five. But the old lid was forty, and for such a bank much less.
 > 9 C: "9% only in part → NNPA < 5% route: dividend possible, but low (5%) · 45% never (cap 40%)"
@@ -321,9 +321,9 @@ N092 · Seventy-five.
 ## Before the lights go out
 
 N093 · Look away from the screen. Three words for borrowing between banks, and their days.
-> 12 C: "Call ? · notice ? · term ?" · H: 8 s
+> 12 C: "Call ? · notice ? · term ?" · H: 12 s
 
-N094 · One night. Two to fourteen days. Fifteen days to a year.
+N094 · Call money, one night. Notice money, two to fourteen days. Term money, fifteen days to a year.
 > 12 C: "1 · 2–14 · 15 days–1 year"
 
 N095 · And ninety days. From which three pieces?

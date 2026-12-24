@@ -80,7 +80,7 @@ N020 · Two. And fifteen.
 
 ## The same as across the road
 
-N021 · Much is as at the State Bank, so we go through it quickly. The bank itself decides now what the auditors are paid. The RBI must agree beforehand on who they are.
+N021 · Much is as at the State Bank, so we go through it quickly. The bank itself decides now what the auditors are paid. But the RBI must approve them first.
 > 4 C: "AUDITORS: RBI's prior approval · pay fixed by the BANK (since 2025)"
 
 N022 · Dividends which nobody collects go after seven years to the investors' fund, and now shares and bond money too.

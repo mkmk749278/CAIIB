@@ -41,7 +41,7 @@ N008 · And of course they take deposits from everybody. Once a paper had the se
 
 ## Fifty, fifteen, thirty-five
 
-N009 · Now to the three letters. Whoever wants to found such a bank needs a big one as a godfather, the sponsor bank. It asks the Central Government. And the Government sets it up, with a notice in the Gazette.
+N009 · Now to the three letters. Whoever wants to found such a bank needs a big one behind it, the sponsor bank. It asks the Central Government. And the Government sets it up, with a notice in the Gazette.
 > 3 C: "SPONSOR BANK requests → CENTRAL GOVERNMENT establishes by GAZETTE notification (s. 3)"
 
 N010 · Not the RBI, and not the State. And because an Act made it, it is a statutory body, and not a company.
@@ -90,7 +90,7 @@ N023 · Can it bring in outsiders? Yes, since twenty fifteen. But the Central Go
 > 4 C: "Outside capital possible · Centre + sponsor together: at least 51%"
 
 
-## What the godfather does
+## What the sponsor does
 
 N024 · A sponsor doesn't only pay. It trains the people, and it helps with advice, with money and with the computer system. It may send its own officers, if the rural bank asks for them.
 > 5 C: "SPONSOR BANK (s. 3(3)): subscribes CAPITAL · TRAINS staff · MANAGERIAL and FINANCIAL help · may depute officers"

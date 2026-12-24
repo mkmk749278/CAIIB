@@ -125,7 +125,7 @@ N031 · NABARD and the RBI. Not SEBI.
 N032 · In the afternoon the younger one opens his computer. Everything that Kumaradhara has to mend goes into a system, with a date behind it. It is called DAKSH.
 > 7 C: "DAKSH: RBI's Advanced SUPERVISORY MONITORING SYSTEM · web-based · launched 6 October 2022"
 
-N033 · One key says that it belongs to the state of Assam. There is a portal in Assam with this name, but it isn't meant here.
+N033 · One answer key says that it belongs to the state of Assam. There is a portal in Assam with this name, but it isn't meant here.
 > 7 C: "✗ Assam's skill portal"
 
 N034 · And how do they give marks to a bank? The old way is a word like the animal. CAMELS. Capital, asset quality, management, earnings, liquidity, and systems.
@@ -152,7 +152,7 @@ N039 · And above it sits a board. The Board for Financial Supervision, B-F-S. I
 N040 · In the chair is the Governor of the RBI. One Deputy Governor is his vice-chairman, and the other Deputy Governors sit there too. And then there are four directors from the RBI's Central Board, for two years.
 > 8 C: "Chair: RBI GOVERNOR · Vice-Chair: a Deputy Governor · other Deputy Governors · 4 DIRECTORS of the Central Board, 2 years"
 
-N041 · A printed key said three directors. It is four. And another trap puts the Finance Minister into the chair. He leads another council, about the whole financial system. Not this one.
+N041 · A printed answer key said three directors. It is four. And another trap puts the Finance Minister into the chair. He leads another council, about the whole financial system. Not this one.
 > 8 C: "✗ 3 directors ✗ Finance Minister (that is the FSDC)"
 
 N042 · Who leads the Board for Financial Supervision? How many directors from the Central Board sit in it?

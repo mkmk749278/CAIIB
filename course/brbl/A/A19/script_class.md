@@ -38,7 +38,7 @@ N007 · Its head office is in Mumbai. Below it there are local head offices, in 
 N008 · Now something practical. In a small town there is no office of the RBI. Who then keeps the Government's money there? The State Bank does the work of the RBI, as its agent.
 > 2 C: "AGENT OF RBI: where SBI has a branch and RBI has no banking office"
 
-N009 · And if they quarrel about it, the RBI and the State Bank? Then the Central Government decides, and that is final.
+N009 · And if the RBI and the State Bank have a dispute about it? Then the Central Government decides, and that is final.
 > 2 C: "Dispute with RBI about agency terms → CENTRAL GOVERNMENT, final"
 
 N010 · A customer owes our bank money, and the State Bank too. Somebody says, let us close the State Bank at the N-C-L-T. Who alone could order that?

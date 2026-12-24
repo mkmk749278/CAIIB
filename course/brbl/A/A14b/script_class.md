@@ -59,7 +59,7 @@ N013 · In the evening Mrs. D'Souza begins to write. An auditor of any company s
 N014 · Did I get everything that I asked for? Did the bank do only what it is allowed to do? Were the papers from the branches good enough? Is the profit a real profit? And is there anything else that the owners should know?
 > 3 C: "(a) information satisfactory · (b) transactions WITHIN POWERS · (c) BRANCH RETURNS adequate · (d) P&L shows a TRUE BALANCE · (e) any OTHER matter for shareholders"
 
-N015 · And there is a second report, a much longer one. There she writes in detail what is weak in the house. The long form audit report.
+N015 · And there is a second report, a much longer one. There she writes in detail what is weak in the bank. The long form audit report.
 > 3 C: "LFAR: Long Form Audit Report: detailed weaknesses"
 
 N016 · The Board reads it and says what it thinks about it. And within sixty days all of this goes to the RBI. The question is only, sixty days from when?

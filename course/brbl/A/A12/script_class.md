@@ -158,7 +158,7 @@ N044 · Three working days, the old one. Five calendar days, the new one. Look a
 
 ## The house and the ombudsman
 
-N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. Who is there for her? First somebody in the house itself. And that is not a clerk of the bank, but a stranger.
+N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. Who is there for her? First somebody in the bank itself. And that is not a clerk of the bank, but a stranger.
 > 6 C: "INTERNAL OMBUDSMAN (IO): inside the bank, but independent"
 
 N046 · He was a general manager in another house, and he has never worked here. He stays at least three years and at most five. Every commercial bank with ten or more banking outlets must have one. In the older scheme it said, more than ten.
@@ -185,7 +185,7 @@ N052 · In the older one it was twenty lakh, and one lakh. So this is again a pa
 N053 · Whom does it cover? The commercial banks, the regional rural banks and the big co-operatives. A small urban co-operative that is not scheduled comes in from fifty crore of deposits. And finance companies from one hundred crore of assets.
 > 6 C: "Commercial banks, RRBs, State and Central co-operative banks, scheduled UCBs · non-scheduled UCB: deposits ≥ ₹50 crore · covered NBFCs: assets ≥ ₹100 crore"
 
-N054 · And what does he not touch? Why did you not give me a loan? That is the business decision of the bank. A quarrel between the bank and the man who paints its walls. And everything that is already before a court.
+N054 · And what does he not touch? Why did you not give me a loan? That is the business decision of the bank. A dispute between the bank and the man who paints its walls. And everything that is already before a court.
 > 6 C: "NOT accepted: commercial judgement of the bank · vendor disputes · matter before a court, tribunal, arbitrator"
 
 N055 · Whoever is not happy with his decision can appeal within thirty days, to an executive director of the RBI. Not to the Governor.

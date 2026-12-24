@@ -65,7 +65,7 @@ N015 · In every family there is one who is against it. He owns three hundred sh
 N016 · No. He may take his money and go. But he must have said it. Either he voted against it. Or he wrote it down, before the meeting or during the meeting. If you just stay at home and grumble, you have no right.
 > 3 C: "DISSENTING shareholder: voted AGAINST, or WRITTEN notice at or before the meeting"
 
-N017 · Then he has three months from the RBI's yes. And how much does he get? The RBI decides that, and nobody can quarrel about it.
+N017 · Then he has three months from the RBI's approval. And how much does he get? The RBI decides that, and nobody can dispute it.
 > 3 C: "Claim within 3 MONTHS of sanction · value fixed by RBI, FINAL"
 
 N018 · Another shareholder did not come and did not write. Now he wants his money. Does he get it?

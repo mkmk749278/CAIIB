@@ -89,7 +89,7 @@ N022 · A man called Kirkpatrick made four steps out of it. First, did they like
 N023 · Second, do they know something now that they did not know before? Learning. Third, do they also do it, back at the counter on Monday? Behaviour. And fourth, does the bank notice it, with fewer mistakes, or more customers? Results.
 > 4 C: "Level 2 LEARNING: do they know it? · Level 3 BEHAVIOUR: do they do it at work? · Level 4 RESULTS: does the bank gain?"
 
-N024 · The second and the third are exchanged most. In the test he had full marks. But at the counter he still holds the bundle like a fish. Which step did he reach?
+N024 · The second and the third are mixed up most. In the test he had full marks. But at the counter he still holds the bundle like a fish. Which step did he reach?
 > 4 C: "Full marks in the test · nothing changed at the counter → which level reached?" · H: 6 s
 
 N025 · The second. Learned, but not done.
@@ -131,7 +131,7 @@ N035 · Tell people where the bank will grow, so that they can prepare. If they 
 N036 · And everybody should be welcome, also in the third week. If you hire five women and nobody talks to them at lunch, then they are gone in a year.
 > 5 C: "Diversity needs an INCLUSIVE climate → lower turnover"
 
-N037 · The pay itself must be fair in the house, and it must keep to the law. You can pay for time, or for what somebody achieves, or mix the two.
+N037 · The pay itself must be fair inside the bank, and it must keep to the law. You can pay for time, or for what somebody achieves, or mix the two.
 > 5 C: "Pay: time-based · performance-based · hybrid · internal equity, unions, minimum wage law"
 
 N038 · Now one sentence of Ranjani which many bosses should hang on the wall. A bonus is for what you did last year. A promotion is for what you will be able to do.

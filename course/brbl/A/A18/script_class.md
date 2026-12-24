@@ -38,7 +38,7 @@ N007 · On the second step is a bank which was told not to take any new deposits
 N008 · And it isn't only the bank that pays. Every director and officer counts as guilty, unless he can show that he knew nothing, or that he took all care.
 > 2 C: "Every DIRECTOR and OFFICER deemed guilty · defence: no knowledge, or all due diligence"
 
-N009 · The third step is for everything else that breaks this Act or a direction of the RBI. Up to one crore, or twice the sum it was about. Whichever is more. And one lakh for every further day.
+N009 · The third step is for everything else that breaks this Act or a direction of the RBI. Up to one crore, or twice the sum it was about. Whichever is more. And one lakh for every extra day.
 > 2 C: "s. 46(4): OTHER contraventions: ₹1 CRORE or TWICE the amount involved, whichever is MORE + ₹1 LAKH a DAY"
 
 N010 · And at the top stands the liar. If you write something false in a return or a balance sheet, and you know it. Or if you leave out something important, on purpose. There it is no longer only about money. Up to three years in prison, or one crore, or both.

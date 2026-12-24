@@ -71,7 +71,7 @@ N016 · The simplest is a sheet of paper at the gate. Workers wanted, today, for
 N017 · Then there are people who have written without being asked. You keep their letters, and when a chair becomes free, you look into the box first. These are the casual callers. It costs nearly nothing. But if the box is three years old, half of them have work already.
 > 4 C: "CASUAL CALLERS: unsolicited applications in a database · cheap · must be kept up to date"
 
-N018 · The state has its own office for it, the employment exchange. Mostly for simple and skilled work, and some employers must report their free jobs there by law.
+N018 · The state has its own office for it, the employment exchange. Mostly for simple and skilled work, and some employers must report their vacancies there by law.
 > 4 C: "EMPLOYMENT EXCHANGE: skilled and unskilled operative jobs · notifying vacancies compulsory in some cases"
 
 N019 · Then colleges, where they talk to the students before the last examination. The internet. And your own staff. I know somebody, says the clerk in Gadag. She is often good, for he knows both of you.
@@ -143,7 +143,7 @@ N038 · Now Harsha closes the door, and we come to selection. It is a staircase,
 N039 · The first step is only a sieve. No degree, no experience, wants to be a driver. After one evening, one hundred and fifty letters are left. Nobody is taken on this step. You only send home those who clearly do not fit.
 > 6 C: "1. PRELIMINARY SCREENING: removes the clearly unqualified · not the final choice"
 
-N040 · On the second step they write a test. There are five kinds, and two of them are always exchanged. Let us stay there a moment.
+N040 · On the second step they write a test. There are five kinds, and two of them are always mixed up. Let us stay there a moment.
 > 6 C: "2. SELECTION TESTS: 5 kinds"
 
 N041 · Can she already do it? Give her a cash bundle and let her count. That is the trade test, it shows the skill she has today. Or, could she learn it? That is the aptitude test. It looks at tomorrow.

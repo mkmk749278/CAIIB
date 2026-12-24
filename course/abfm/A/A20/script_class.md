@@ -107,7 +107,7 @@ N028 · A screen shows only those branches where a loan takes longer than allowe
 N029 · Management by exception.
 > 4 C: "Management by exception"
 
-N030 · Peter Drucker named eight such key areas. Two outside the house, how strong we are in the market and what we do for the public. Two about the new and the quick, innovation and productivity.
+N030 · Peter Drucker named eight such key areas. Two look outside, how strong we are in the market and what we do for the public. Two about the new and the quick, innovation and productivity.
 > 4 C: "DRUCKER, 8 KRAs: MARKET STANDING · PUBLIC RESPONSIBILITY · INNOVATION · PRODUCTIVITY …"
 
 N031 · Two about what we own, things and money. And then the profit, and how good the managers are. So it is not the profit alone.
@@ -152,10 +152,10 @@ N042 · American firms often write everything down. Japanese firms trust more in
 
 ## What it can do, and what it can't
 
-N043 · What is it good for? You reach the goal, and waste less. You notice if the plan itself was foolish. And there is order in the house, the fingers stay out of the cash box.
+N043 · What is it good for? You reach the goal, and waste less. You notice if the plan itself was foolish. And there is order and discipline, the fingers stay out of the cash box.
 > 6 C: "ADVANTAGES: goals reached · standards tested · resources used well · order and discipline · coordination"
 
-N044 · And it even gives people more joy, if it is fair. They know beforehand by what they will be measured. And a boss who sees the figures can let go more easily. So control helps delegation.
+N044 · And it even gives people more joy, if it is fair. They know in advance how they will be measured. And a boss who sees the figures can let go more easily. So control helps delegation.
 > 6 C: "+ MOTIVATION (known, fair standards) · supports DELEGATION and DECENTRALISATION"
 
 N045 · But it has its limits. How do you measure whether a team has good spirits? You can't, not with a number.
