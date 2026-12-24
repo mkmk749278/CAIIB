@@ -55,3 +55,21 @@ UNREADABLE,topic,Unreadable recall: simultation (garbled word with no context),,
 UNREADABLE,topic,UNREADABLE: Difference was one option said only financial inclusion user between 18-70,18-70,2024-11,1,
 UNREADABLE,topic,UNREADABLE: FRB Scenario (insufficient context to determine what 'FRB' refers to).,,2024-11,1,
 OTHER,topic,"Utility bill rules as deemed OVD under KYC norms (belongs to PPB, not RBWM).",,2026-11,1,
+OTHER,define,What is the formula for Gross National Product (GNP)? (Belongs to IE&IFS.),,2025-05,1,GDP + Net Income from Abroad
+OTHER,define,What is the formula for Working Capital? (Belongs to AFM.),,2025-05,1,Current Assets minus Current Liabilities
+OTHER,order,What is the correct sequence of the five core managerial functions? (Belongs to general management / CAIIB ABM.),5 functions,2026-11,2,"Planning, Organising, Staffing, Directing, Controlling"
+OTHER,time,At what periodicity is a bank's Capital to Risk-Weighted Assets Ratio (CRAR) evaluated? (Belongs to PPB/AFM; exact recalled stem fragmented.),11.5%; quarterly,2024-06,1,Every quarter
+UNREADABLE,topic,Unreadable recall mentioning '30 days' with garbled auto-caption ('Thar desert 30 days').,30 days,unknown,1,not given
+OTHER,figure,What are the Priority Sector Lending (PSL) per-borrower limits for bank loans to NBFCs for on-lending to Agriculture and MSEs?,Rs 10 lakh (Agri); Rs 20 lakh (MSE),2024-10,1,Rs 10 lakh per borrower for Agriculture; Rs 20 lakh per borrower for MSE
+OTHER,figure,What are the overall Priority Sector Lending (PSL) target and agriculture sub-target for domestic commercial banks (and DRI target)?,40% overall PSL; 18% agriculture; DRI 1% (speaker misstated 12.5%),2026-11,1,"40% overall PSL, 18% agriculture; CONFLICT on DRI (speaker said 12.5%, actual 1%)"
+OTHER,figure,"Under Section 19(2) of the Banking Regulation Act, 1949, what is the maximum percentage of shares a bank may hold in any company?",30%,unknown,1,"Not more than 30% of the company's paid-up share capital or 30% of the bank's own paid-up capital and reserves, whichever is less"
+OTHER,define,"Under Section 20(1) of the Banking Regulation Act, 1949, can a bank grant a loan against its own shares or to a company for buying back its own shares?",,unknown,1,No
+OTHER,figure,What are the RBI ceilings for a bank's aggregate Capital Market Exposure and direct Capital Market Exposure as a percentage of net worth?,Aggregate 40%; direct 20%,unknown,1,Aggregate 40% and direct 20% of net worth as on March 31
+OTHER,figure,What CRAR risk weight applies to a bank's Capital Market Exposure?,125%,unknown,1,125%
+OTHER,figure,"What total margin and cash margin must a bank maintain when issuing a Bank Guarantee on behalf of stock, commodity, or exchange brokers?",Total margin 50%; cash margin 25%,unknown,1,50% total margin including 25% cash margin
+OTHER,define,How is inflation measured and calculated in India using CPI (Consumer Price Index) and WPI (Wholesale Price Index)?,,2025-11,3,CPI (Consumer Price Index) and WPI (Wholesale Price Index)
+OTHER,topic,Topic only: inflation (Consumer Price Index and Wholesale Price Index; belongs to IE&IFS).,,unknown,1,
+OTHER,define,What are the main types of inflation indices in India (CPI and WPI)?,,unknown,1,CPI and WPI
+OTHER,topic,Topic only: inflation (including CPI and WPI; belongs to IE&IFS).,,2025-11 | 2026,5,CPI and WPI
+UNREADABLE,match,Unspecified match-the-following numerical-type question with no topic or figures recalled.,,2026-11,1,
+UNREADABLE,topic,Unreadable fragment on Reverse Mortgage Loan mentioning '60 days' with missing question context.,60 days,2026-11,1,60 days (context missing)

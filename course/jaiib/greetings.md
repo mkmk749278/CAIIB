@@ -5,3 +5,4 @@ Do not use the people and banks of our other courses: South Bank (Meera, Farhan,
 
 | Class | Greeting | Last line | Customers, case bank and town |
 |---|---|---|---|
+| A01 | Welcome to our first class on Principles and Practices of Banking. It is Monday morning at Kadamba Bank in Hosapete, right beside the market and the bus stand. | Back in Hosapete, Basavaraj leaves his cotton bales outside and walks up to Keerthana's desk holding a small stack of deposit slips. Next time, we sort every deposit and service Kadamba Bank can legally offer him. | Basavaraj (cotton), Rafiq (tea stall); Sharavathi Commercial Bank, Shivamogga: Manjunath, Devika |

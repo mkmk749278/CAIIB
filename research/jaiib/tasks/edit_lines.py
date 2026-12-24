@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""edit_lines.py <PAPER> <class> <edits.txt>: my own line edits. edits.txt: `N012 | new spoken text` or `N012 | new text | 1 C: "card" · H: 6 s`; `N012 - ` drops the line; `N012a + text | cue` puts a new line after N012 (the longest id before it); `s/old/new/` lines replace words everywhere in the script."""
+import re, sys
+from pathlib import Path
+P, c, e = sys.argv[1:4]; f = Path(__file__).resolve().parents[3] / f'course/jaiib/{P.lower()}/{c[0]}/{c}/script_class.md'; t = f.read_text()
+for l in Path(e).read_text().splitlines():
+    if not l.strip(): continue
+    if l.startswith('s/'): _, a, b, _ = l.split('/'); assert a in t, l; t = t.replace(a, b); continue
+    k, op, rest = re.match(r'(N\d+\w*) ([|+-]) ?(.*)', l).groups(); x = [y.strip() for y in rest.split(' | ')]
+    m = re.search(rf'(?m)^{k if op != "+" else k[:-1]} · .*\n\n> .*\n', t); assert m, l; cue = m[0].split('\n\n')[1].strip()
+    if op == '-': t = t[:m.start()] + t[m.end():].lstrip('\n'); continue
+    new = f'{k} · {x[0]}\n\n' + (f'> {x[1]}' if len(x) > 1 else cue) + '\n'
+    t = t[:m.start()] + new + t[m.end():] if op == '|' else t[:m.end()] + '\n' + new + t[m.end():]
+f.write_text(t)
