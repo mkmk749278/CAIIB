@@ -11,8 +11,8 @@ allrows = []
 for d in sorted(A.glob(f'{P}_*'), key=lambda d: int(re.search(r'_(\d+)$', d.name)[1])):
     k = d.name.split('_')[-1]
     if sys.argv[4:] and k not in sys.argv[4:]: continue
-    t = '\n'.join(f.read_text() for f in sorted(d.iterdir()))
-    if not re.search(r'(?m)^\s*```', t): t = re.sub(r'\\([^\w\s])', r'\1', t)
+    clean = lambda x: x if re.search(r'(?m)^\s*```', x) else re.sub(r'\\([^\w\s])', r'\1', x)  # each file by itself: Docs escapes some answers, not others
+    t = '\n'.join(clean(f.read_text()) for f in sorted(d.iterdir())).replace('watch?v=', '')
     t = t.replace('\\_', '_'); rows = []
     for part in re.split(r'cycle,exam_date,shift[^\n]*\n', t)[1:]:
         body = '\n'.join(l.strip() for l in re.split(r'(?m)^\s*```', part)[0].splitlines() if l.strip())
