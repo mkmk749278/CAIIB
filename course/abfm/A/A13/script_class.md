@@ -122,7 +122,7 @@ N032 · Some people use this word for something else. There, the one who looks f
 N033 · And if one question asks, which of these is a type of recruitment, retained, contingency, outplacement? The answer is all of them.
 > 5 C: "Retained · contingency · outplacement → ALL are types of recruitment"
 
-N034 · A firm takes thirty lakh a year for a treasury head. The bank pays the search firm nothing at first, and a quarter of the first year's pay when he begins. Which type is it, and how much is it?
+N034 · A bank offers thirty lakh a year for a treasury head. It pays the search firm nothing at first, and a quarter of the first year's pay when he begins. Which type is it, and how much is it?
 > 5 C: "First-year pay ₹30 lakh · 25%, only when he joins → type? · fee?" · H: 11 s
 
 N035 · Contingency. Seven and a half lakh.
@@ -158,7 +158,7 @@ N043 · A test shows that a young man who has never sat at a computer would lear
 N044 · Aptitude.
 > 6 C: "Aptitude = potential"
 
-N045 · The third step is the interview. Harsha likes to talk about cricket with them. And in the end he takes those who like cricket. Ranjani puts a sheet in front of him. The same questions for everybody, taken from the job, and no helping.
+N045 · The third step is the interview. Harsha likes to talk about cricket with them. And in the end he takes those who like cricket. Ranjani puts a sheet in front of him. The same questions for everybody, taken from the job, and no helping. A structured interview.
 > 6 C: "3. EMPLOYMENT INTERVIEW · STRUCTURED: based on job analysis, SAME questions for all, limited prompting → less bias"
 
 N046 · Fourth, you telephone. With the old boss, or with a teacher. Is it true what she wrote?
@@ -170,7 +170,7 @@ N047 · Fifth, you decide. And the one who will work with her every day should h
 N048 · Sixth, the doctor. And only then comes the letter, on the seventh step. This order is a trap. The decision, the doctor, and then the offer.
 > 6 C: "6. MEDICAL EXAMINATION → 7. JOB OFFER (letter with the reporting date)"
 
-N049 · And at the end both of them sign. Pay, hours, holidays, and how you can part again.
+N049 · And on the eighth step both of them sign the contract. Pay, hours, holidays, and how you can part again.
 > 6 C: "8. CONTRACT OF EMPLOYMENT: title, duties, pay, hours, leave, termination"
 
 N050 · One old case had another order at the beginning. A short talk first, then the form, then the test and the interview, and then the references and the doctor. If you see it, it is the same staircase. Only the first step was cut in two.
@@ -215,7 +215,7 @@ N060 · How do you show that a test is valid? You look, one year later, whether 
 N061 · Or you want to measure something that you cannot see, like honesty, and you show that you really hit it. That is the construct.
 > 8 C: "… CONSTRUCT: really measures the hidden trait"
 
-N062 · And even with the best test, two mistakes remain. You take one, and he is no good. Or you send one away, and she would have been wonderful.
+N062 · And even with the best test, two mistakes remain. You take one, and he is no good. This is the accept error. Or you send one away, and she would have been wonderful. The reject error.
 > 8 C: "ACCEPT error: hired, performs poorly · REJECT error: rejected, would have succeeded"
 
 N063 · The first one you see every morning in the office. The second you never see. She sits in the bank across the street, and is a star there.
@@ -233,10 +233,10 @@ N065 · A reject error.
 N066 · Now for five marks to Nipani. The Hiranyakeshi Commercial Bank wants to open twelve branches. Leela is the head of personnel there, and Yusuf is new in her team.
 > 9 C: "Case · Hiranyakeshi Commercial Bank, Nipani · 12 new branches · Leela (HR), Yusuf"
 
-N067 · Six of the managers come from their own house, they were officers before. For the head of the whole project, a search firm looks around, and it has already got two lakh rupees in advance.
+N067 · Six of the managers come from inside the bank, they were officers before. For the head of the whole project, a search firm looks around, and it has already got two lakh rupees in advance.
 > 9 C: "6 managers: own officers, moved up · project head: search firm, ₹2 lakh in advance"
 
-N068 · Yusuf wants to save time. He sends the offer letters on Monday, and the doctor comes on Friday. And every candidate gets other questions from him, so that it does not become boring.
+N068 · Yusuf wants to save time. He sends the offer letters on Monday, and the doctor comes on Friday. And every candidate gets different questions from him, so that it does not become boring.
 > 9 C: "Offer letters Monday · medical examination Friday · different questions for each candidate"
 
 N069 · Question one. The six managers. Which source is it, exactly?
@@ -293,8 +293,8 @@ N084 · Three. The same candidate gets seventy in the test today, and seventy ag
 N085 · Reliability.
 > 10 C: "Reliability = consistency"
 
-N086 · Four. An executive search. A third of the first-year pay of sixty lakh.
-> 10 C: "Q4. One-third of ₹60 lakh → fee?" · H: 5 s
+N086 · Four. An executive search. It takes a third of the first-year pay of sixty lakh. How much?
+> 10 C: "Q4. One-third of ₹60 lakh → fee?" · H: 7 s
 
 N087 · Twenty lakh.
 > 10 C: "60 ÷ 3 = ₹20 lakh"

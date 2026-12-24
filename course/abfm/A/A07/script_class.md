@@ -59,13 +59,13 @@ N014 · The manager does contingency planning. His friend speaks for the conting
 
 ## What is coming?
 
-N015 · Vaishali is dry again, and now Ranjani needs a figure. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly.
+N015 · The flood is over, and now Ranjani needs a figure for the next quarter. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly.
 > 3 S: Ranjani: "How many home loans next quarter?"
 
 N016 · How far ahead do you look? There are two rulers, and you should know both. In Indian banking books, short means up to one year. Medium is one to three years. Long is more than that, three to five and beyond.
 > 3 C: "Indian marketing books: SHORT 0-1 year · MEDIUM 1-3 years · LONG over 3-5 years"
 
-N017 · The books on operations count much tighter. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year.
+N017 · The books on operations use much shorter periods. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year.
 > 3 C: "Operations books: under 3 months · 3 months to 2 years · over 2 years"
 
 N018 · Now suppose that you have no old figures. A new product, for example. Then you can only ask people. The quickest way is to put the chiefs around a table, and each one says what he thinks. That is the jury of executive opinion.
@@ -110,7 +110,7 @@ N029 · But loans are growing, says Harsha, and July should count more than May.
 N030 · One hundred and five, one hundred and twenty, one hundred and thirty-five. Take each one times its weight, and add.
 > 4 C: "105 × 0.2 + 120 × 0.3 + 135 × 0.5 = ?" · H: 20 s
 
-N031 · One hundred and twenty-four and a half lakh. A little more than before, because July is louder now.
+N031 · One hundred and twenty-four and a half lakh. A little more than before, because July carries more weight now.
 > 4 C: "21 + 36 + 67.5 = ₹124.5 lakh"
 
 N032 · The third way is called exponential smoothing, and it needs only two figures. What really happened last month, and what you had thought before. You mix the two. The share of the new figure is called alpha. For July we had thought one hundred and fifteen, and it was one hundred and thirty-five. Alpha is zero point four.
@@ -119,7 +119,7 @@ N032 · The third way is called exponential smoothing, and it needs only two fig
 N033 · So zero point four of the real figure, and zero point six of the old guess. That gives one hundred and twenty-three. The higher the alpha, the faster you believe the newest month.
 > 4 C: "0.4 × 135 + 0.6 × 115 = 54 + 69 = ₹123 lakh"
 
-N034 · And at the end of August you look back. How wrong was I? If you take the average of the mistakes, without plus and minus, that is the mean absolute error. If you first square them, and take the root at the end, the big mistakes hurt more. That is the root mean square error.
+N034 · And at the end of August you look back. How wrong was I? If you take the average of the mistakes, ignoring plus and minus, that is the mean absolute error. If you first square them, then take the average, and take the root at the end, the big mistakes hurt more. That is the root mean square error.
 > 4 C: "MAE = average of |error| · RMSE = √(average of error²)"
 
 N035 · And as a percentage of what really came, it is called the mean absolute percentage error, MAPE. There is one catch. You divide by the real figure. If the real figure is zero in one month, you cannot do it.
@@ -158,7 +158,7 @@ N044 · How does a clean decision run? In six steps, and you do them every time 
 N045 · Some books cut it into seven or eight. The order stays. And it does not end with the choice. The last thing is always to look back.
 > 5 C: "7 or 8 steps in some books, same order · last step: evaluate, learn"
 
-N046 · What do you compare them by? The money, of course. What does it cost, what does it bring, and when is the money back? Then what speaks for it and against it. And how soon can we have it? They are all right, so if the paper lists them, it is all of the above.
+N046 · What do you compare them by? The money, of course. What does it cost, what does it bring, and when is the money back? Then the advantages and disadvantages. And how soon can we have it? All of these are right, so if the paper lists them, it is all of the above.
 > 5 C: "Criteria: cost, profitability, break-even point · strengths and weaknesses · timing"
 
 
@@ -171,7 +171,7 @@ N048 · Now you do what every careful trader does. You weigh each result with it
 > 6 C: "EMV = sum of (chance × result) − cost at the start · decision under RISK = chances known"
 
 N049 · What does the van come to?
-> 6 C: "0.6 × 60 + 0.4 × 15 − 20 = ?" · H: 14 s
+> 6 C: "0.6 × 60 + 0.4 × 15 − 20 = ?" · H: 18 s
 
 N050 · Twenty-two lakh.
 > 6 C: "36 + 6 = 42 · 42 − 20 = ₹22 lakh"
@@ -185,10 +185,10 @@ N052 · But what if nobody can tell you the chances? Then this sum does not work
 N053 · The cheerful one looks only at the best case. Forty is more than twenty, so he takes the van. The best of the best, maximax. The careful one looks only at the worst. Ten is better than minus five, so he takes the counter. The best of the worst, maximin. It comes from Wald.
 > 6 C: "MAXIMAX (optimist): best of the best → van 40 · MAXIMIN (Wald, pessimist): best of the worst → counter 10"
 
-N054 · The third one asks, how much would I be sorry afterwards? With the van, if few come, he has minus five and could have had ten. From minus five up to ten the gap is fifteen, so he is sorry for fifteen. With the counter, if many come, he has twenty and could have had forty. He is sorry for twenty.
+N054 · The third one asks, how much would I be sorry afterwards? With the van, if few come, he has minus five and could have had ten. From minus five up to ten the gap is fifteen, so his regret is fifteen. With the counter, if many come, he has twenty and could have had forty. His regret is twenty.
 > 6 C: "Regret: van, few come: 10 − (−5) = 15 · counter, many come: 40 − 20 = 20"
 
-N055 · He wants the smallest sorrow, and that is the van. This is minimax regret, by Savage.
+N055 · He wants the smallest regret, and that is the van. This is minimax regret, by Savage.
 > 6 C: "MINIMAX REGRET (Savage): the smallest of the largest regrets → van"
 
 N056 · Two more by name. Hurwicz stands between the cheerful one and the careful one, and mixes them. And Laplace says, if I know nothing, then every case is equally likely.
@@ -221,7 +221,7 @@ N063 · But it takes time, and time is money. They may quarrel. One strong perso
 N064 · And the most dangerous thing is a group that likes each other too much. Everybody has a doubt, and nobody says it, because it is so nice and peaceful. That is groupthink.
 > 7 C: "GROUPTHINK: members keep their doubts to themselves, to keep the peace"
 
-N065 · There are two medicines. You ask one person to be against it, on purpose. He looks for every hole. He is the devil's advocate. Or you make two teams, with two opposite views, and you let them fight it out. That is dialectical inquiry.
+N065 · There are two remedies. You ask one person to be against it, on purpose. He looks for every hole. He is the devil's advocate. Or you make two teams, with two opposite views, and you let them fight it out. That is dialectical inquiry.
 > 7 C: "DEVIL'S ADVOCATE: ONE critic · DIALECTICAL INQUIRY: TWO opposing sides debate"
 
 N066 · A committee looks for a printer. The third offer is fine, so they take it and go home. Another one keeps paying for a broken lift, since so much money is in it already. Give me the two names.
@@ -233,7 +233,7 @@ N067 · Satisficing, and escalation of commitment.
 
 ## Case: Aghanashini Commercial Bank, Kumta
 
-N068 · Now for five marks to the coast, to Kumta. Kalpana looks after the money market at the Aghanashini Commercial Bank. Her plan needs calm interest rates. So on a second sheet she has written, if the yield jumps by thirty points in a day, we go into short bills at once.
+N068 · Now a case for five marks, from Kumta on the coast. Kalpana looks after the money market at the Aghanashini Commercial Bank. Her plan needs calm interest rates. So on a second sheet she has written, if the yield jumps by thirty points in a day, we go into short bills at once.
 > 8 C: "Case · Aghanashini Commercial Bank, Kumta · Kalpana · second sheet: 'yield +0.30% in a day → short bills'"
 
 N069 · She has also written to six experts, and none of them knows about the others. After the first round, she sends all the answers back to them, and asks again.
@@ -297,7 +297,7 @@ N087 · Short. Up to one year.
 > 9 C: "0 to 1 year = short term"
 
 N088 · Four. Somebody opens a savings account by the checklist. Is that a programmed decision or not?
-> 9 C: "Q4. Savings account by the checklist → programmed?" · H: 4 s
+> 9 C: "Q4. Savings account by the checklist → programmed?" · H: 6 s
 
 N089 · Programmed. There is a rule for it.
 > 9 C: "Programmed: routine, SOP"
@@ -320,7 +320,7 @@ N093 · A clear signal, what to do at once, and who may start it. And somebody h
 N094 · And from the rain to the van. What were the six steps of a decision?
 > 10 C: "6 steps of a decision?" · H: 14 s
 
-N095 · Notice it, and collect the ways. Compare them, and choose one. Do it, and look back.
+N095 · Notice the problem, and collect the options. Compare them, and choose one. Do it, and look back.
 > 10 M: "Plan B: trigger, action, authority | Forecast: ask people (jury, Delphi) or old figures (SMA, WMA, smoothing) | Decide: 3 principles, 6 steps | EMV, maximin, regret | Traps: groupthink, escalation"
 
 N096 · Is there a second sheet in your branch for a day without network? Ask who may start it. If three people give you three names, there is no plan.
