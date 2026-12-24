@@ -68,7 +68,7 @@ N014 · Anasuya turns back to page one. Before we talk about boards and rules, s
 
 > 1 C: "Preamble of the RBI Act, 1934: why was RBI created?"
 
-N015 · Those are the two purposes of section three. But before the first section there is a Preamble, says Mubina, and it says it in more detail, as three original jobs. First, to regulate the issue of bank notes. Second, to keep reserves to secure monetary stability in India. Third, to operate the currency and credit system of the country to its advantage.
+N015 · The short answer was in section three, says Mubina. The longer one stands in the Preamble, right before section one, as three original jobs. First, to regulate the issue of bank notes. Second, to keep reserves to secure monetary stability in India. Third, to operate the currency and credit system of the country to its advantage.
 
 > 1 C: "Original 1934 Preamble: 1. Bank notes · 2. Reserves for monetary stability · 3. Currency & credit system"
 
@@ -98,11 +98,11 @@ N021 · There is nothing to buy. The Central Government has owned the whole capi
 
 ## Step two: who runs the RBI
 
-N022 · Anasuya leans back. Alright, she says, the Central Government owns the RBI and takes its surplus. So does a ministry clerk run it every day, or is there a proper Board? There is a Board, says Mubina.
+N022 · Anasuya leans back. Alright, she says, the Central Government owns the RBI and takes its surplus. Then somebody in the ministry runs it every day, I suppose.
 
 > 1 C: "Who runs the RBI? Section 8: Central Board"
 
-N023 · There is a proper board, says Mubina, the Central Board of Directors. The chairs around that table are of two kinds: Official Directors and Non-Official Directors.
+N023 · No, says Mubina, the RBI has a proper board of its own, the Central Board of Directors. The chairs around that table are of two kinds: Official Directors and Non-Official Directors.
 
 > 1 C: "s. 8 Central Board = Official Directors + Non-Official Directors"
 
@@ -150,7 +150,7 @@ N034 · Vikrant flips one page ahead. You mentioned four Local Boards just now, 
 
 > 1 C: "s. 9: 4 Local Boards"
 
-N035 · One for each area of the country, says Mubina. The western one is in Mumbai, the eastern in Kolkata, the northern in New Delhi, and the southern in Chennai. Each Local Board has five members. The Central Government appoints them for four years, and here too the limit is two terms, eight years.
+N035 · There is one for each area of the country. The western one is in Mumbai, the eastern in Kolkata, the northern in New Delhi, and the southern in Chennai. Each Local Board has five members. The Central Government appoints them for four years, and here too the limit is two terms, eight years.
 
 > 1 C: "4 Local Boards (W, E, N, S — Mumbai, Kolkata, New Delhi, Chennai) · 5 members each · 4 yrs, max 2 terms (8 yrs)"
 
@@ -158,11 +158,11 @@ N036 · They advise the Central Board on local matters, and they speak for the i
 
 > 1 C: "Local Board advises Central Board · members elect their OWN Chairman"
 
-N037 · And what if a Director stops coming, asks Anasuya? Or if the Government loses its trust in somebody on the Board? Then he goes, says Mubina, and the law says how.
+N037 · And what if a Director stops coming, asks Anasuya? Or if the Government loses its trust in somebody on the Board? Then that person must go, says Mubina, and the law says how.
 
 > 1 C: "Removal & absence: section 11"
 
-N038 · The Central Government can remove anybody at that table, says Mubina: the Governor, a Deputy Governor, a Director, or a member of a Local Board.
+N038 · The Central Government can remove anybody at that table: the Governor, a Deputy Governor, a Director, or a member of a Local Board.
 
 > 1 C: "s. 11(1): Central Govt may remove Gov, DG, Director, or Local Board member"
 
@@ -232,7 +232,7 @@ N052 · Vikrant catches the last four words. Except where section seventeen spec
 
 > 1 C: "Carve-out in s. 17: is there an interest-bearing deposit?"
 
-N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest, and here the RBI does not give it any bonds as security.
+N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest, and that is all. In other such deals the RBI hands over bonds as security. Here it does not.
 
 > 1 C: "s. 17(1A) (Finance Act, 2018): Standing Deposit Facility (SDF) · interest-bearing · no collateral"
 
@@ -254,7 +254,7 @@ N057 · For a State it is by agreement only. When a State signs one, the RBI kee
 
 N058 · Vikrant nods. What if the Central Government or a State Government runs short of cash for a few weeks between tax collections? Can the RBI give it a short bridge loan?
 
-> 1 C: "Short-term bridge loan to Governments: WMA" · H: 4 s
+> 1 C: "Short-term bridge loan to Governments: WMA" · H: 6 s
 
 N059 · Yes, Mubina says. These are called Ways and Means Advances, WMA for short. And they are really short. Each advance must be repaid within three months from the day it was given.
 
@@ -358,7 +358,7 @@ N084 · Only the first, since twenty nineteen. Bank chairmen belong to the Banki
 
 ## From memory
 
-N085 · Put the pen down and picture the whole class on one page. In the centre sits the RBI Act of nineteen thirty-four, part one. Three roads run out of it: birth and purpose, the Board, and business with Governments. If you can say three clear facts on each road, you hold this class steady.
+N085 · Put the pen down and picture the whole class on one page. In the centre sits the RBI Act of nineteen thirty-four, part one. Three roads run out of it: birth and purpose, the Board, and business with banks and Governments. If you can say three clear facts on each road, you hold this class steady.
 
 > 1 M: centre "RBI Act, 1934 (Part 1)" · "Birth: s.3 body corp, ₹5Cr Govt, Preamble + 2016, s.47/48" · "Board: Official 1+4, Non-Off 10+4+2, no vote DGs/Govt, 4 LBs, 6/yr, 3 absences" · "Business: s.17 (+SDF, 3m WMA) vs s.19, Central ss.20-21 vs State s.21A, s.49 Bank Rate"
 

@@ -1,6 +1,6 @@
-# A02b · "Bank notes, the reserves behind them, and the cash every bank must keep" · CLASS EDITION (r2, with cue sheet)
+# A02b · "Bank notes, the reserves behind them, and the cash every bank must keep" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r2 7/8/9/8.5, r3 9/9/9.5/9, last point fixed
 - Syllabus: A1.3 — RBI Act, 1934 (ss. 2(aiv), 22, 22A, 23–29, 31, 33–34, 37–39, 42(1), 42(1A), 42(2), 42(3), 42(6), Second Schedule).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -315,7 +315,7 @@ N072 · Fifth, one for the calculator. The NDTL is twenty-four thousand crore ru
 
 > 1 C: "Exam Q5: NDTL ₹24,000 cr · CRR 3% · Daily min 90%?" · H: 20 s
 
-N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. In November the daily floor was still ninety-nine per cent, and the answer would be another one. So always look at the date in the question.
+N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. In November the daily floor was still ninety-nine per cent, and the answer would be different. So always look at the date in the question.
 
 > 1 C: "CRR = ₹720 cr · Daily min (90%) = ₹648 cr"
 

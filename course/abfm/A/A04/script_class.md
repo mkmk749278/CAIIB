@@ -1,6 +1,6 @@
-# A04 · "Outside the Window: Business Environment Analysis" · CLASS EDITION (r2, with cue sheet)
+# A04 · "Outside the Window: Business Environment Analysis" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1 7/8/7/8, r2 9/9/9/9, last points fixed
 - Syllabus: A1.8 — Business Environment Analysis (4 steps, ETOP/SAP, PESTEL, Porter's Five Forces, Strategic Group Mapping, Internal Audit & VRIO, SWOT, TOWS).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Meenachil Commercial Bank, Kottayam (Parvathi, Gopinath, Faisal).
@@ -162,7 +162,7 @@ N037 · In the market behind the office, a trader in cooking oil tells two stori
 
 > 1 C: "Higher import duty · young families want cold-pressed oil → which two PESTEL boxes?" · H: 8 s
 
-N038 · The duty is Political, though it touches the Economic box too. And the cold-pressed oil is Sociocultural.
+N038 · The duty is Political, because the Government decides it, even if we all feel it in the prices. And the cold-pressed oil is Sociocultural.
 
 > 1 C: "Political (tariffs, overlaps Economic) · Sociocultural (health & lifestyle shift)"
 
@@ -234,7 +234,7 @@ N054 · And fifth, the buyers. If a customer can walk away in a minute, he tells
 
 > 1 C: "5. Bargaining Power of Buyers: countered by high financial or practical switching costs"
 
-N055 · There are many of us in this street, says Harsha. Do I have to watch all ten? No, says Ranjani, and there is a drawing for that. Take the price on one side, and how many products they offer on the other. Now put every bank on it as a dot.
+N055 · There are many of us in this street, says Harsha. Do I have to watch all ten? No, says Ranjani, and you can put that into a small chart. Take the price on one side, and how many products they offer on the other. Now put every bank on it as a dot.
 
 > 1 C: "Strategic Group Mapping: external industry-level competitor clustering"
 
@@ -292,7 +292,7 @@ N068 · And if you come down to the last step with four times yes, then it stays
 
 > 1 C: "Valuable + Rare + Inimitable + Organised (all 4 YES) = Sustained Competitive Advantage"
 
-N069 · For two years Mandovi Bank alone in this town had a machine that takes coins from the shopkeepers. They love it. Now any bank can order the same machine from the same firm. Which step gets the first no, and what do we have?
+N069 · For two years Mandovi Bank alone in this town had a machine that takes coins from the shopkeepers. They love it. Now any bank can order the same machine from the same firm. Which of the four steps gets the first no, and what kind of advantage do we have?
 
 > 1 C: "Coin machine: loved by shops · only we have it · anybody can order one → first no? result?" · H: 10 s
 

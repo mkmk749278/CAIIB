@@ -1,6 +1,6 @@
-# A03b · "Which Business Gets the Money: Portfolio Matrices, Porter, Seven-S, and Eleven Business Models" · CLASS EDITION (r2, with cue sheet)
+# A03b · "Which Business Gets the Money: Portfolio Matrices, Porter, Seven-S, and Eleven Business Models" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1 7/6/8/7, r2 8.5/8.5/9/8.5, last points fixed
 - Syllabus: A1.7 (steps 5 to 8) — portfolio matrices (BCG, GE-McKinsey), Porter's generic strategies and Value Chain, McKinsey 7-S Framework, and the 11 ABFM business models.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Kabini Commercial Bank, Tumakuru (Namrata, Mahesh, Farhana).
@@ -22,7 +22,7 @@ N003 · Harsha takes the marker. Forty crore, three units, he says. Thirteen, th
 
 > 1 C: "₹13 cr + ₹13 cr + ₹14 cr?"
 
-N004 · And you would pour a third of it into a leaking boat, says Ketan. He sets down the kettle. So tonight we do three things. We decide who gets the money. We see how a unit beats its rivals, and what must fit together inside for that. And we look at how different businesses really earn.
+N004 · And you would pour a third of it into a leaking boat, says Ketan. He sets down the kettle. So we do three things in this class. We decide who gets the money. We see how a unit beats its rivals, and what must fit together inside for that. And we look at how different businesses really earn.
 
 > 1 C: "1 Who gets the money · 2 How a unit beats rivals · 3 How a business earns"
 
@@ -84,7 +84,7 @@ N018 · It asks the same two questions, only wider. How attractive is this whole
 
 > 1 C: "GE-McKinsey: Industry Attractiveness (High/Med/Low) × Business Unit Strength (Strong/Avg/Weak)"
 
-N019 · The box where your unit lands gives you the advice. The best corner is high and strong, and it takes the two boxes that touch it along. There you invest and grow. The worst corner is low and weak, again with its two neighbours. There you harvest what is left, and leave. The three in between run right through the middle: be selective, and take your earnings.
+N019 · The box where your unit lands gives you the advice. The best corner is high and strong, and its two neighbours belong to it: high with average, and medium with strong. There you invest and grow. The worst corner is low and weak, again with its two neighbours. There you harvest what is left, and leave. The three in between run right through the middle: be selective, and take your earnings.
 
 > 1 B: 3 × 3 grid · green: High/Strong + High/Average + Medium/Strong = "Invest and grow" · diagonal = "Selective, earn" · red: Low/Weak + Low/Average + Medium/Weak = "Harvest, leave"
 
@@ -138,7 +138,7 @@ N031 · Now think of a small co-operative bank down the lane, says Ketan. It can
 
 > 1 C: "Serving one narrow customer group or area"
 
-N032 · That is Focus. You choose one narrow group or one place, and there you are either the cheapest or the best. So focus always goes together with one of the first two. The books have an example, Flux, a company that thinks about nothing but snowboard bindings.
+N032 · That is Focus. You choose one narrow group or one place, and there you are either the cheapest or the best. So focus always goes together with one of the first two. The books have an example, Flux, a small company that makes nothing but the straps for snowboards.
 
 > 1 C: "Porter Focus: Cost or Differentiation aimed at a narrow niche (e.g., Flux)"
 
@@ -166,7 +166,7 @@ N038 · There are four of them. The office that runs the whole firm, with its ma
 
 > 1 C: "Support (1–2 of 4): Firm Infrastructure · Human Resource Management"
 
-N039 · The people who build the machines and the software: Technology Development. And the man who buys, whether it is flour or furniture: Procurement.
+N039 · The people who build the machines and the software: Technology Development. And the people who buy everything, flour or furniture: that is Procurement.
 
 > 1 C: "Support (3–4 of 4): Technology Development · Procurement"
 
@@ -212,7 +212,7 @@ N049 · Now go back to Ketan's dead plan and look for the soft ones. The manager
 
 > 1 C: "4 Soft S (1–2): Style · Staff"
 
-N050 · What those people are able to do: Skills, and nobody had trained them. And under it all, what everybody in the branch believes in: Shared Values. In the picture of the seven it stands in the centre, and the other six are tied to it.
+N050 · What those people are able to do: Skills, and nobody had trained them. And under it all, what everybody in the branch believes in: Shared Values. It sits in the centre of the seven, and the other six are tied to it.
 
 > 1 C: "4 Soft S (3–4): Skills · Shared Values (at the centre)"
 

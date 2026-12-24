@@ -38,7 +38,7 @@ N007 · This is section twenty-two, and it stands in the red book, the Banking R
 N008 · And what does the RBI look for, when it reads our form? Think like a widow who wants to bring her savings to us. Her first question is, will I get it back? In full, and on the day when I ask for it. That is the RBI's first question too.
 > 1 C: "s. 22(3) check 1: able to pay present and future depositors in full as claims accrue"
 
-N009 · Then, who are these people, and will they do something with my money that hurts me? That is about the way the bank will work, and about its managers. And last, have they enough money of their own, and can they earn some? Now you have all four.
+N009 · The second is, will this bank work in a way that hurts me? The third, who are its managers, and can I trust them? And the fourth, have they enough money of their own, and can they earn some? Now you have all four.
 > 1 C: "Check 2: affairs not detrimental to depositors · Check 3: management not prejudicial · Check 4: adequate capital structure and earning prospects"
 
 N010 · All of it is about the depositor, says Vikrant. He turns the page. There is one more line for a bank from another country.
@@ -66,10 +66,10 @@ N015 · And if we only move our registered office from Karnataka to Kerala? No, 
 N016 · Before the RBI cancels for a broken condition, it gives the bank a fair chance to put it right. But suppose that every day costs the depositors money. Then it need not wait.
 > 3 C: "s. 22(4) Proviso: Cure opportunity required UNLESS delay harms depositors/public"
 
-N017 · And if it does cancel? Somebody must hear the bank, says Vikrant. Who, and until when?
-> 1 C: "Licence cancelled → appeal to whom? within how long?" · H: 5 s
+N017 · And if it does cancel, the bank may appeal, says Mubina. Not to the RBI again, because that would be like asking the same person twice.
+> 1 C: "Licence cancelled → appeal?"
 
-N018 · The Central Government, within thirty days from the day when the bank is told. And what it says is final.
+N018 · It goes to the Central Government, within thirty days from the day when it is told. And what it says is final.
 > 3 C: "s. 22(5): Appeal to Central Government within 30 days · decision is final"
 
 N019 · There is another one with the same clock, the company that buys up bad loans, an Asset Reconstruction Company. If it loses its registration, it also goes to the Central Government within thirty days. So the two help each other in your memory.
@@ -115,7 +115,7 @@ N030 · And you may not open only on the main roads. Of a new bank's branches, o
 N031 · And how long does all this take? First comes a yes in principle, and it is good for eighteen months. In that time you must get ready. And if it is a no? Then you may not ask again for three years. Or you appeal, within one month, to the RBI's own Central Board.
 > 1 C: "In-principle approval: 18 months · rejected: no new application for 3 years · appeal: RBI Central Board, 1 month"
 
-N032 · Wait, says Vikrant. A moment ago it was the Central Government. That is the trap, says Mubina. If they take the licence from a bank that is open, it goes to the Government. If the form is refused, and there is no bank yet, it stays inside the house, with the RBI's Board.
+N032 · Wait, says Vikrant. A moment ago it was the Central Government. That is the trap, says Mubina. If they take the licence from a bank that is open, it goes to the Government. If the form is refused, and there is no bank yet, the appeal stays with the RBI, at its own Central Board.
 > 1 C: "CANCELLED (bank exists) → Central Government, 30 days · REJECTED (application) → RBI Central Board, 1 month"
 
 N033 · A group in Udupi gets its form back with a no. The founder says, I write to Delhi today, and next year I try again. What is wrong?
@@ -134,11 +134,11 @@ N035 · One thousand crore is a mountain, says Anasuya, and she is quiet for a w
 N036 · There a finance company needs only five good years, and so does a microfinance company, or a local area bank. But a single person still needs his ten years high up in banking. In both forms, ten for the person.
 > 1 C: "SFB promoters: individuals 10 years' senior experience · companies, societies, NBFCs, MFIs, LABs 5 years' record"
 
-N037 · How did this begin? The rules for new full banks came in twenty thirteen, and those for the small ones a year later. In the beginning a small one needed one hundred crore, later two hundred. Since twenty sixteen for the full bank, and twenty nineteen for the small one, you may apply on any day. That is called on tap.
+N037 · How did this begin? The rules for new full banks came in twenty thirteen, and those for the small ones a year later. At first there was one last day, and after that the door was closed. Today you may apply on any day, for both. That is called on tap.
 > 1 C: "Universal: Feb 2013 → on tap Aug 2016 · SFB: Nov 2014 (₹100 cr) → on tap Dec 2019 (₹200 cr)"
 
-N038 · And today a small one needs three hundred crore. If a city co-operative bank wants to turn into one, it may start with one hundred and fifty. So the options may show you four figures, and only one is of today.
-> 1 C: "SFB today (Nov 2025): ₹300 crore · urban co-operative bank converting: ₹150 crore"
+N038 · Today a small one needs three hundred crore. A city co-operative bank that wants to turn into one may start with one hundred and fifty. In the old rules it was one hundred, and then two hundred. So if you see one of those two, leave it.
+> 1 C: "SFB today (Nov 2025): ₹300 crore · urban co-operative bank converting: ₹150 crore · old: ₹100 cr (2014), ₹200 cr (2019)"
 
 N039 · And can the small one grow up one day, asks Anasuya? Yes, into a full bank. It needs the one thousand crore, of course. And since the third of December twenty twenty-six something new, the size. On average, fifty thousand crore of total assets over the last four quarters.
 > 1 C: "SFB → Universal Bank (3 Dec 2026): net worth ₹1,000 cr + average total assets ₹50,000 cr over the previous 4 quarters"
@@ -159,7 +159,7 @@ N042 · Not yet. It needs fifty thousand crore of assets. Before December twenty
 N043 · Say that we have the licence, says Anasuya, and now the pen moves again. First Puttur, then Sullia and Madikeri. And one day a small office in Dubai, because half of Puttur works there. She hopes that one permission is enough for all of them.
 > 1 C: "New branches: Puttur · Sullia · Madikeri · Dubai → one permission for all?"
 
-N044 · No, says section twenty-three. You ask the RBI for every new place. And also when you move a branch to another town. It is no different abroad. For Dubai you also ask here first.
+N044 · No, says section twenty-three. You ask the RBI for every new place. And also when you move a branch to another town. It is no different abroad. For Dubai too, you need the RBI's permission first.
 > 6 C: "s. 23 BR Act: Prior RBI permission for new branch or shifting outside same city/town/village (India & overseas)"
 
 N045 · Two things you may do without asking. You may move a branch inside the same town or village. And at the time of the big temple festival, you may put up a counter for a month at the most.
@@ -168,7 +168,7 @@ N045 · Two things you may do without asking. You may move a branch inside the s
 N046 · A permission can come with conditions. If the bank does not keep them, the RBI can take it back in writing. But first it lets the bank explain itself.
 > 6 C: "s. 23(4): RBI may revoke branch permission in writing after show-cause opportunity"
 
-N047 · And a rural bank sends its wish through NABARD, which writes its opinion on it. At the same time, one copy goes straight to the RBI, so that nothing gets lost on the way.
+N047 · And a Regional Rural Bank sends its application through NABARD, which adds its opinion. At the same time, one copy goes straight to the RBI, so that nothing gets lost on the way.
 > 6 C: "s. 23(4A) RRB branch application: To RBI through NABARD + advance copy directly to RBI"
 
 N048 · One branch in four in a village, says Anasuya. That is expensive. Then I put an ATM there, or a van that comes on Mondays. Does that count?
@@ -177,7 +177,7 @@ N048 · One branch in four in a village, says Anasuya. That is expensive. Then I
 N049 · No. Not the ATM, not the machine that takes cash, and not the van. A banking outlet is a fixed place that is open for at least four hours a day, on five days a week. If it is open for less, it is only a part-time outlet.
 > 6 C: "Part-time Banking Outlet: < 4 hrs/day or < 5 days/week · ATMs/CDMs/e-kiosks/mobile branches are NOT BOs"
 
-N050 · And what is a village without a bank? There is a new wording from April twenty twenty-seven. No outlet of any commercial bank that is on core banking, and no branch of a co-operative bank either. Tier five or six, so really small.
+N050 · And what is a village without a bank? There is a new definition from April twenty twenty-seven. No outlet of any commercial bank that is on core banking, and no branch of a co-operative bank either. And it must be a small place, tier five or six, with fewer than ten thousand people.
 > 1 C: "Unbanked Rural Centre (wording from 1 Apr 2027): Tier 5-6, no CBS outlet of a commercial bank, no co-operative bank branch"
 
 N051 · Then I take the man from the grocery, says Anasuya. He has a shop, and everybody trusts him. Yes, as your Business Correspondent. A person or a company can do it, but not your own employee. And if he makes a mistake with the money, it is your mistake. The bank answers for everything.
@@ -279,14 +279,14 @@ N078 · One hundred and fifty crore, and three hundred crore.
 N079 · Five. The work of banking, the banking company, the licence. Give me the three sections of the Act.
 > 1 C: "Q5. Banking · banking company · licence → sections?" · H: 7 s
 
-N080 · Five b, five c, and twenty-two. And moving the registered office to another State does not cost you the licence.
+N080 · Five b, five c, and twenty-two, all in the Banking Regulation Act.
 > 9 A: "5) s. 5(b) banking · s. 5(c) banking company · State shift is NOT a cancellation ground"
 
 ---
 
 ## Chapter 10 · Memory picture, homework, and close
 
-N081 · Now without the form. Somebody loses a licence, and somebody is refused one. Where does each of them go, and how long has he got? And what does each kind of bank need to start?
+N081 · Now look away from the screen. Somebody loses a licence, and somebody is refused one. Where does each of them go, and how long has he got? And what does each kind of bank need to start?
 > 1 C: "Cancelled → ? · Refused → ? · Universal Bank ₹? · SFB ₹?" · H: 15 s
 
 N082 · Lost: to the Central Government, thirty days. Refused: to the RBI's Central Board, one month. And one thousand crore for the full bank, three hundred for the small one.

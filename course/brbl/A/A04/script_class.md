@@ -56,7 +56,7 @@ N011 · And if the RBI does not do what the law asks of it? Then the Government 
 
 > 1 C: "RBI Act s. 30: CG may supersede Central Board · full report to Parliament within 3 months"
 
-N012 · When the RBI's Board writes its own regulations, it also needs a yes from the Government before, and then they are printed in the Official Gazette.
+N012 · When the RBI's Board writes its own regulations, it needs the prior approval of the Government, and then they are printed in the Official Gazette.
 
 > 1 C: "RBI Act s. 58(1): Board regulations need PREVIOUS SANCTION of CG + Gazette"
 
@@ -64,7 +64,7 @@ N013 · One thing nobody can do. No creditor can go to a High Court and have the
 
 > 1 C: "RBI Act s. 57: Companies Act does not apply · liquidation only by order of the Central Government"
 
-N014 · Between the letters there is one that does not belong here at all. A policeman has arrested a man without a warrant, and his brother has gone to the court. How long may they keep him before a magistrate sees him?
+N014 · Vikrant holds up one letter that does not belong here at all. A policeman has arrested a man without a warrant, and his brother has gone to the court. How long may they keep him before a magistrate sees him?
 
 > 1 C: "Arrested without a warrant: how soon before the nearest magistrate?" · H: 5 s
 
@@ -86,7 +86,7 @@ N018 · Twice. He did not consult the Governor first. And the primary regulator 
 
 ## Where the Central Government steps inside the Banking Regulation Act
 
-N019 · So much for the RBI and Delhi, says Mubina. But Delhi also has its hand in our own red book. In some places the RBI cannot move alone.
+N019 · So much for the RBI and Delhi, says Mubina. But Delhi also has its hand in the Banking Regulation Act, our red book. In some places the RBI cannot move alone.
 
 > 1 C: "Central Government powers inside BR Act, 1949"
 
@@ -94,7 +94,7 @@ N020 · You remember the big loan that nobody pays back. The RBI can tell a bank
 
 > 1 C: "BR Act s. 35AA: RBI directs IBC resolution ONLY after CG authorisation order"
 
-N021 · And when it sends the whole Board of a bank home, it consults the Central Government as well. You know the clock already: six months, and twelve in all.
+N021 · And when it sends the whole Board of a bank home, it consults the Central Government as well. You know that clock already. Six months at first, and twelve months in all.
 
 > 1 C: "BR Act s. 36ACA(1): RBI supersedes Bank Board (in consultation with CG) · 6 months, max 12 months · Administrator"
 
@@ -102,7 +102,7 @@ N022 · Who writes the rules under this Act? Here the Government holds the pen, 
 
 > 1 C: "BR Act s. 52: CG makes rules (after RBI consultation) · alter 4th Schedule · 30 days before Parliament"
 
-N023 · Put the two side by side, because they are easy to exchange. In the RBI Act, the RBI writes, and the Government says yes before. In the Banking Regulation Act, the Government writes, and it asks the RBI before.
+N023 · Put the two side by side, because they are easy to exchange. In the RBI Act, the RBI writes the regulations, and the Government must approve them first. In the Banking Regulation Act, the Government writes the rules, after it has consulted the RBI.
 
 > 1 C: "RBI Act s. 58: RBI's Board writes, Government sanctions first · BR Act s. 52: Government writes, consults the RBI first"
 
@@ -114,7 +114,7 @@ N025 · For a bank or a branch in a Special Economic Zone, even the draft of suc
 
 > 1 C: "BR Act s. 53(2): draft SEZ exemption laid before each House of Parliament for 30 days"
 
-N026 · And on the very worst day, the Act itself can be put to sleep. All of it, or a part. The RBI asks for it, and the Government does it, for up to sixty days.
+N026 · And on the very worst day, the Act itself can be suspended. All of it, or a part. The RBI asks for it, and the Government does it, for up to sixty days.
 
 > 1 C: "BR Act s. 4(1): Central Government, on the RBI's representation → suspend the Act up to 60 days"
 
@@ -226,7 +226,7 @@ N052 · You bring out the shares of a company, or you keep people's shares for t
 
 > 1 C: "Capital markets (merchant banker/trustee/DP) = SEBI · Bancassurance agent = IRDAI"
 
-N053 · You open pension accounts, the National Pension System. Then PFRDA writes to you. And who lets you buy and sell dollars? Many people tick SEBI there. It is the RBI, under FEMA.
+N053 · You open pension accounts, the National Pension System. Then PFRDA writes to you. And who lets you buy and sell dollars? Many people tick SEBI there. It is the RBI, under FEMA, the law on foreign exchange.
 
 > 1 C: "NPS (Point of Presence) → PFRDA · foreign exchange licence → RBI under FEMA, NOT SEBI"
 
@@ -254,7 +254,7 @@ N059 · And the last wish, GIFT City, says Anasuya. That is in Gujarat, so it is
 
 > 1 C: "GIFT City (IFSC): does RBI regulate a bank unit there?"
 
-N060 · It is in India, and still it is not. Inside an International Financial Services Centre, the RBI hands over its powers. There one single office watches banks, shares and insurance together, the International Financial Services Centres Authority. IFSCA.
+N060 · On the map, yes. For the regulators, it is a place of its own. Inside an International Financial Services Centre, the RBI hands over its powers. There one single office watches banks, shares and insurance together, the International Financial Services Centres Authority. IFSCA.
 
 > 1 C: "GIFT City (IFSC): powers of the RBI not exercised there → IFSCA"
 
@@ -376,7 +376,7 @@ N087 · Twenty-four hours, and the road does not count.
 
 N088 · So look at the table once more. In the middle lies the RBI, the primary regulator. Above it is a thin line to Delhi, which may direct it, but only after a talk with the Governor. On the left is the co-operative bank, with a parent and a teacher.
 
-> 1 M: "Authorities Above Banks | Govt Over RBI: s.7 consult Governor, s.30 3-mo report, s.58 prior sanction, s.57 CG liquidation, Art.22(2) 24h excl journey | Govt in BR Act: s.35AA IBC order, s.36ACA 6-12mo board, s.52 rules 30d, s.53 exempt SEZ 30d, s.4 CG 60d / Gov 30d / max 1yr, s.54 immunity | Co-op Dual Control: RBI s.56 + State Act / MSCS 2002, PACS s.3, 2020 no moratorium, 2025 10-yr cap, UCB 3-yr cool-off, DICGC s.13D | Sectoral: SEBI LODR Reg 33 quarterly, IRDAI bancassurance, PFRDA NPS, NABARD CG+RBI, IFSCA GIFT City | CCI: 2002/2009, Chair+2-6, s.5(d) ₹2,000Cr" · H: 8 s
+> 1 M: "Authorities Above Banks | Govt Over RBI: s.7 consult Governor, s.30 3-mo report, s.58 prior sanction, s.57 CG liquidation, Art.22(2) 24h excl journey | Govt in BR Act: s.35AA IBC order, s.36ACA 6-12mo board, s.52 rules 30d, s.53 exempt SEZ 30d, s.4 CG 60d / Gov 30d / max 1yr, s.54 immunity | Co-op Dual Control: RBI s.56 + State Act / MSCS 2002, PACS s.3, 2020 no moratorium, 2025 10-yr cap, UCB 3-yr cool-off, DICGC s.13D | Sectoral: SEBI LODR Reg 33 quarterly, IRDAI bancassurance, PFRDA NPS, NABARD CG+RBI, IFSCA GIFT City | CCI: 2002/2009, Chair+2-6, s.5(d) ₹2,000Cr"
 
 N089 · And on the right lie the letters for everything that is not banking. SEBI for shares and IRDAI for insurance. PFRDA for pensions. IFSCA for GIFT City, and the Competition Commission when you grow too big.
 

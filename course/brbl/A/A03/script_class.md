@@ -18,7 +18,7 @@ N002 · So it is, says Mubina. It is the Banking Regulation Act, and it goes int
 
 > 1 C: "Banking Regulation Act, 1949 · Anasuya's three plans"
 
-N003 · One, a clause in our own Articles, so that we can go round a rule when it is too tight. Two, a loan against the share money that our owners have not yet paid. And three, a better name for the bank, next month.
+N003 · One, a clause in our own Articles, the rulebook of the company, so that we can go round a rule when it is too tight. Two, a loan against the share money that our owners have not yet paid. And three, a better name for the bank, next month.
 
 > 1 C: "1. Our own clause · 2. Loan on unpaid share capital · 3. New name"
 
@@ -48,7 +48,7 @@ N009 · She tries one more door. A small private company gets many reliefs under
 
 > 1 C: "BR Act s. 49: Companies Act private-company exemptions do NOT apply to a private banking company"
 
-N010 · Does anybody at all escape this book? Yes, the small village society, the Primary Agricultural Credit Society, and the old societies that gave long loans to farmers. But there is a price. They may not call themselves a bank, and nobody may draw a cheque on them.
+N010 · Does anybody at all escape this book? Yes, the small village society, the Primary Agricultural Credit Society, and the co-operative societies for long loans to farmers. But there is a price. They may not call themselves a bank, and nobody may draw a cheque on them.
 
 > 1 C: "BR Act s. 3: PACS & long-term agri co-ops excluded if no banking words & no cheque drawee role"
 
@@ -56,7 +56,7 @@ N011 · Why so much noise about a cheque, asks Vikrant? Because an account with 
 
 > 1 C: "BR Act s. 49A: Cheque deposits only by bank, RBI, SBI, or notified body (except Govt savings bank schemes)"
 
-N012 · Two small words before we go on, because they come back in every class. The first is approved securities. These are the bonds of the Central Government, the bonds of a State, and anything else that the RBI adds to the list.
+N012 · Before we look at your next plan, says Mubina, take two words from this Act with you. You will need them at the end of this class. The first is approved securities. These are the bonds of the Central Government, the bonds of a State, and anything else that the RBI adds to the list.
 
 > 1 C: "BR Act s. 5(a) Approved securities: Central Govt, State Govt, or RBI-specified securities"
 
@@ -136,7 +136,7 @@ N030 · One crore and eighty lakh. Vikrant is relieved. That is below two crore,
 
 > 1 C: "Aggregate: 1.10 + 0.50 + 0.20 = ₹1.80 cr · 10% of 15 = 15 × 10 ÷ 100 = ₹1.50 cr"
 
-N031 · Is Vikrant right? Work out the other half of the rule before you answer.
+N031 · Is Vikrant right? Or has he missed something?
 
 > 1 C: "₹1.80 cr < ₹2 cr → no substantial interest?" · H: 9 s
 
@@ -160,7 +160,7 @@ N036 · One after the other means that the second gets his turn only when the fi
 
 > 1 C: "s. 45ZG: Successive order — 2nd applies only after 1st dies · Missing order → list order governs"
 
-N037 · Two more changes touch only the public sector banks, State Bank and the nationalised ones. A dividend that nobody collected for seven years no longer sleeps in the bank. It goes to the Investor Education and Protection Fund, and so do shares and bond money after seven unclaimed years.
+N037 · That was for every bank. The same law of twenty twenty-five also changed two things for the public sector banks only, State Bank and the nationalised ones. A dividend that nobody collected for seven years no longer sleeps in the bank. It goes to the Investor Education and Protection Fund, and so do shares and bond money after seven unclaimed years.
 
 > 1 C: "w.e.f. 1 Aug 2025 (ss. 15, 18, 20): SBI & nationalised banks transfer unclaimed dividends, 7-yr shares & bonds to IEPF"
 
@@ -194,7 +194,7 @@ N044 · And if the bank is short? You know this ladder already. In the first for
 
 > 1 C: "s. 24(4): 1st fortnight = Bank Rate + 3% · Next fortnight-end (eff. 15 Dec 2025) = Bank Rate + 5%"
 
-N045 · The RBI sends a demand notice, and the bank has fourteen days to pay. If it does not, a civil court gives a certificate, and that works like a decree. But the law also has an ear. If the bank had a good reason and writes it down, the RBI may let the penalty go.
+N045 · The RBI sends a demand notice, and the bank has fourteen days to pay. If it does not, a civil court gives a certificate, and that works like the final order of a court, a decree. But the law also has an ear. If the bank had a good reason and writes it down, the RBI may let the penalty go.
 
 > 1 C: "s. 24(6) Pay within 14 days (Civil Court decree) · s. 24(8) RBI may waive on written application for sufficient cause"
 
@@ -210,9 +210,9 @@ N048 · Eleven point two five per cent, because the second fortnight adds five a
 
 > 1 C: "Penal rate = 6.25% + 5% = 11.25% p.a."
 
-N049 · And in rupees, for those fifteen days? Take your calculator.
+N049 · And in rupees, for those fifteen days out of three hundred and sixty-five? Take your calculator.
 
-> 1 C: "₹30 cr × 11.25% × 15 ÷ 365 = ?" · H: 20 s
+> 1 C: "₹30 cr × 11.25% × 15 ÷ 365 = ?" · H: 30 s
 
 N050 · Work in lakhs, it is easier. Thirty crore is three thousand lakh. Times eleven point two five, divided by one hundred, is three hundred and thirty-seven point five lakh for a whole year. Times fifteen, divided by three hundred and sixty-five, is thirteen point eight seven lakh. So nearly fourteen lakh rupees, for one careless fortnight.
 
@@ -242,7 +242,7 @@ N055 · The treasury was short of its SLR at the end of three fortnights, one af
 
 N056 · Question one. What does Irshad do with the two nomination forms?
 
-> 1 C: "1. Deposit: 40 / 35 / 25 · Locker: 40 / 35 / 25 → accept both?" · H: 8 s
+> 1 C: "1. Deposit: 40 / 35 / 25 · Locker: 40 / 35 / 25 → accept both?" · H: 11 s
 
 N057 · He takes the one for the deposit. Three names, and the shares make one hundred. The one for the locker goes back to her. There the three nephews can only stand in a line.
 
@@ -260,7 +260,7 @@ N060 · Question three. For the second and the third fortnight, what does the ba
 
 > 1 C: "3. Penalty over the Bank Rate from the 2nd fortnight? · After the 3rd: who can be fined?" · H: 10 s
 
-N061 · Five per cent over the Bank Rate, within fourteen days of the demand. And after the third, every director, manager or secretary who did it knowingly and wilfully.
+N061 · Five per cent over the Bank Rate. And after the third, every director, manager or secretary who knew it and did it on purpose. In the words of the law, knowingly and wilfully.
 
 > 1 C: "Q3. Bank Rate + 5% · Pay in 14 days · 3rd default: ₹500 + ₹500/fortnight-end for wilful officers"
 
@@ -308,7 +308,7 @@ N071 · The bank. The RBI did it until August twenty twenty-five.
 
 N072 · Fourth. What is the highest SLR that the law allows, and what is the lowest?
 
-> 1 C: "Q4. Statutory ceiling and statutory floor for SLR (s. 24)?" · H: 5 s
+> 1 C: "Q4. Statutory ceiling and statutory floor for SLR (s. 24)?" · H: 8 s
 
 N073 · Forty per cent, and there is no lowest figure.
 
@@ -324,15 +324,23 @@ N075 · The savings scheme of the Government is an exception in the law. The sho
 
 ## From memory
 
-N076 · Now close the red book in your mind too, and answer two things. When does a director have a substantial interest in a company? And how do the nominees of a deposit differ from those of a locker?
+N076 · Now close the red book in your mind too. When does a director have a substantial interest in a company?
 
-> 1 C: "Substantial interest (company) · Deposit vs locker nominations" · H: 16 s
+> 1 C: "Substantial interest in a company = ?" · H: 9 s
 
-N077 · When he, his wife and his minor child together own more than two crore, or more than ten per cent, whichever is less. And four names for both, but shares only for the deposit. For the locker, one after the other.
+N077 · When he, his wife and his minor child together own more than two crore, or more than ten per cent, whichever is less.
 
-> 1 C: "Company: >₹2 cr or 10% (whichever less) · Deposits: 4 sim/succ · Lockers: 4 successive only"
+> 1 C: "Company: more than ₹2 crore or more than 10%, whichever is less (own + wife/husband + minor child)"
 
-N078 · On the table lie three plans with a pencil line through them. Your own clause: the Act is stronger. The unpaid share money: never. The new name: first the RBI. Beside them, the changes of twenty twenty-five. And under all of it, what a bank must keep ready, up to forty per cent, and the price when it does not.
+N077a · And how do the nominees of a deposit differ from those of a locker?
+
+> 1 C: "Nominees: deposit or locker → what differs?" · H: 8 s
+
+N077b · Up to four names for both. But only the deposit has shares, side by side. In the locker, one comes after the other.
+
+> 1 C: "Deposit: up to 4, shares or one after another · Locker: up to 4, only one after another"
+
+N078 · On the table lie three plans with a pencil line through them. The Act is stronger than your own clause. The unpaid share money you can never pledge. And for the new name you ask the RBI first. Beside them, the changes of twenty twenty-five. And under all of it, what a bank must keep ready, up to forty per cent, and the price when it does not.
 
 > 1 M: centre "BR Act, 1949 (Core, 2025 & SLR)" · "Core & Scope: 16 Mar 1949 · Renamed 1 Mar 1966 (s.56) · s.2 with Companies Act · s.5A overrides MoA/AoA · PACS out · Approved securities (Govt/RBI) · Banking policy (RBI)" · "2025 Amendments: Assent 15 Apr 2025 (1 Aug/1 Nov/15 Dec) · s.5(ne) >₹2 Cr or 10% (less), firm >10% · Deposits: 4 sim/succ · Lockers: 4 successive only · IEPF 7 yrs · PSBs fix auditor pay" · "Charges & NOC: s.14 unpaid capital barred · s.14A floating needs RBI (90-day appeal) · s.49B name & s.49C MoA NOC · s.50 no compensation" · "SLR (s.24): 40% ceiling, no floor · DFI loans excluded · 1st: BR+3% · Next fortnight-end: BR+5% · Pay 14 days · 3rd: ₹500+₹500 · RBI waiver"
 

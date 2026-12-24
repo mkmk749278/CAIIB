@@ -1,6 +1,6 @@
-# A06 · "Who Decided This Target? The Parts of a Plan, and Management by Objectives" · CLASS EDITION (r2, with cue sheet)
+# A06 · "Who Decided This Target? The Parts of a Plan, and Management by Objectives" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, rewritten by Claude · fresh blind listens: r1 8/8.5/8.5/9, points fixed
 - Syllabus: A2.6, A2.5 — Components of planning; Management by Objectives, SMART goals.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan) and Kundgol branch (Vaishali); see `story_A.md`. Case: Vedavati Commercial Bank, Davangere (Pavithra, Lalitha).
@@ -43,8 +43,8 @@ N010 · Around it you find the values of the bank. You find a time schedule. And
 N011 · And the doing itself, asks Harsha? When I go out and open the accounts, that must be the most important part of the plan. It is the most important thing in the bank, says Ketan. But it is not part of the plan. A map does not walk.
 > 1 S: Harsha: "The doing itself must be part of the plan"
 
-N012 · Doing the plan comes afterwards. So when the question is, which of these is not a component of planning, look for the one where somebody already runs. And a forecast? That you make before, and it feeds the plan.
-> 1 C: "NOT a component of planning: executing the plan"
+N012 · Doing the plan comes afterwards. So when the question is, which of these is not a component of planning, look for the one where somebody already runs. And what about a forecast? You make it before you plan. It feeds the plan with its best guess, so it belongs to the planning side.
+> 1 C: "NOT a component of planning: executing the plan · Forecast: made before, feeds the plan"
 
 N013 · A bank writes on its wall: to be at the side of every farmer. Its neighbour writes: we give crop loans and tractor loans to small farmers in Bidar. Which is the vision and which is the mission? And how do you see it?
 > 1 C: "'At the side of every farmer' · 'Crop loans and tractor loans to small farmers in Bidar' → which is which?" · H: 9 s
@@ -59,10 +59,10 @@ N015 · Ketan now makes two heaps out of the binder. On the left he puts everyth
 
 ## Chapter 2 · Standing plans for work that repeats every week
 
-N016 · Take the left heap. He pulls out a page and reads. A good old customer has a cheque that comes back. The manager may drop the charge, if he thinks that it is right. Who decides here, Harsha?
-> 1 C: "'The manager may drop the charge if he finds it right' → who decides?" · H: 4 s
+N016 · Take the left heap. He pulls out a page and reads. A good old customer has a cheque that comes back. The manager may drop the charge, if he thinks that it is right. Now, Harsha, what kind of paper is this?
+> 1 N: "The manager may drop the charge, if he finds it right" · H: 4 s
 
-N017 · The manager, says Harsha. He has to think. Yes, and that is a policy. It shows you the direction and leaves you some room for your own judgement.
+N017 · One that lets him think for himself, says Harsha. Yes, and that is a policy. It shows you the direction and leaves you some room for your own judgement.
 > 1 C: "POLICY: guides thinking · allows discretion"
 
 N018 · The next page. Nobody opens the cash vault alone. Two people, two keys. And what if one of them is late, and the customers are waiting? Then the customers wait. That is a rule. There is nothing to think about.
@@ -71,7 +71,7 @@ N018 · The next page. Nobody opens the cash vault alone. Two people, two keys. 
 N019 · In the paper, these two change clothes with each other very often. Ask only one thing. May I use my head here? If yes, it is a policy. If not, it is a rule.
 > 1 C: "May I use my judgement? yes = POLICY · no = RULE"
 
-N020 · Between them lie two others. How does a home loan go through this house? First the papers of the customer, then the visit to the house, then the lawyer, then the sanction letter. One after the other, always the same. This chain is a procedure.
+N020 · Between them lie two others. How does a home loan go through our bank? First the papers of the customer, then the visit to the house, then the lawyer, then the sanction letter. One after the other, always the same. This chain is a procedure.
 > 1 C: "PROCEDURE: steps in a fixed order"
 
 N021 · And now look at only one link of the chain, the visit to the house. There is a printed sheet which says how you do it. Two photos from the street, one from the back, and measure the front room. One step, done in one standard way. That is a method.
@@ -93,7 +93,7 @@ N025 · Now the right heap, the things that live only once. There is a loan camp
 
 ## Chapter 3 · Single-use plans for one-time events
 
-N026 · If it is something big, with many tasks and many people and its own money, it is called a programme. Think of Kisan Credit Cards for the whole district. A smaller piece of it, with one clear end, is a project. The tent in Navalgund.
+N026 · If it is something big, with many tasks and many people and its own money, it is called a programme. Think of Kisan Credit Cards for the whole district. A smaller piece of it, with one clear end, is a project. The one camp in Navalgund, for example.
 > 1 C: "PROGRAMME: big, one-time, brings goals, tasks, people and money together · PROJECT: smaller, one clear end"
 
 N027 · And the third is the budget. That is the plan written in money. So much comes in, and so much goes out.
@@ -127,7 +127,7 @@ N034 · This is called Management by Objectives, or MBO. The one above and the o
 N035 · Is it a way to plan or a way to control? Both. But if you may tick only one main purpose, take the planning of goals.
 > 1 C: "Main purpose of MBO: setting goals, for planning and achievement"
 
-N036 · For Drucker it was even more than a tool. He called it a whole philosophy of managing. The top gives the direction, and the unit still decides something for itself. Later somebody else, Schleh, gave it another name, management by results.
+N036 · For Drucker it was even more than a tool. He called it a whole philosophy of managing. The top gives the direction, and the unit still decides something for itself. Later another writer, Edward Schleh, gave it another name, management by results.
 > 1 C: "Drucker: a PHILOSOPHY, not just a technique · Edward Schleh: 'Management by Results'"
 
 N037 · I like it, says Ranjani. No sheet goes out tomorrow. Tomorrow I drive to Kundgol instead, and Harsha comes with me.
@@ -185,7 +185,7 @@ N052 · Was two hundred and fifty a good goal? There is a small test for that wi
 N053 · Hold it against the paper from Kundgol. Savings accounts, and not simply more business. That is specific. Two hundred and fifty, you can count them. That is measurable. She can do it, because there is the school. That is achievable.
 > 1 G: "Specific" · "Measurable" · "Achievable" on the paper from Kundgol
 
-N054 · It fits to what the bank wants, the cheap money. That is relevant. And it has a date, the thirtieth of June. That is time-bound.
+N054 · It fits what the bank wants, the cheap money. That is relevant. And it has a date, the thirtieth of June. That is time-bound.
 > 1 C: "S Specific · M Measurable · A Achievable · R Relevant · T Time-bound"
 
 N055 · With two letters you must be generous. For R, your banking book writes realistic. For T, it writes timely. Both are right. And in Doran's own first paper, the A was assignable. That means, somebody's name stands next to it.
@@ -201,10 +201,10 @@ N056 · But S is always specific. They ask for this one letter again and again, 
 N057 · And the goal alone brings no children to the counter. They also needed a plan of action. How do we do it? Who does it? With what? And when? The way, the person, the means, the dates.
 > 1 C: "Action planning: choose strategies → assign responsibility → allocate resources → schedule activities"
 
-N058 · Somebody tells his team, we must improve the service. How would you make it SMART? Take half a minute, and do it with a number and a date.
-> 1 C: "'We must improve the service.' → make it SMART" · H: 12 s
+N058 · Somebody tells his team, we must improve the service. How would you make it SMART? Give it a number and a date.
+> 1 C: "'We must improve the service.' → make it SMART" · H: 15 s
 
-N059 · For example like this. Our customers give us seven point two out of ten today. In one year it shall be eight. And for the team it becomes something for every day: each letter of a customer gets an answer within two working days.
+N059 · For example like this. Our customers give us seven point two out of ten today. In one year we want eight. And for the team it becomes something for every day: each letter of a customer gets an answer within two working days.
 > 1 C: "Customer satisfaction 7.2 → 8.0 in one year · each query answered within 2 working days"
 
 N060 · And then somebody must look at it on the way. Every three months, or six, or twelve. Not to shout at people. To help early, and to see whether the goal itself still makes sense. If nobody ever looks, the best MBO dies in a drawer.
@@ -213,7 +213,7 @@ N060 · And then somebody must look at it on the way. Every three months, or six
 N061 · So everything is fine now, says Harsha. Ketan smiles into his tea. In June he went with Ranjani to another branch. The young manager there said yes to everything. Three hundred? Yes, madam. Four hundred? Yes, madam.
 > 1 S: another branch, a young manager who says yes to everything
 
-N062 · He was afraid, says Ketan. She is the regional head, and he has been a manager for five weeks. Between two such chairs, nobody speaks quite openly. That is the first weakness of MBO.
+N062 · He was afraid, says Ketan. She is the regional head, and he has been a manager for five weeks. When your chief sits in front of you, you do not speak quite openly. That is the first weakness of MBO.
 > 1 C: "Limit 1: unequal ranks → no frank talk"
 
 N063 · And how free is he really? The bank's own goal is already fixed above him. His must fit into it. If it is too high, people give up. If it is too low, they fall asleep.
@@ -279,7 +279,7 @@ N080 · Back in the regional office it is evening, and Ketan has five more befor
 > 1 S: evening in the regional office
 
 N081 · One. Who brought MBO into the world, with which book? And who called it management by results?
-> 1 C: "Q1. MBO: who, which book, which year? · 'Management by Results'?" · H: 7 s
+> 1 C: "Q1. MBO: who, which book, which year? · 'Management by Results'?" · H: 10 s
 
 N082 · Drucker, with The Practice of Management, in nineteen fifty-four. And Schleh.
 > 1 C: "Peter F. Drucker · The Practice of Management · 1954 · Schleh"
@@ -287,7 +287,7 @@ N082 · Drucker, with The Practice of Management, in nineteen fifty-four. And Sc
 N083 · Two. Somebody shows you a system and says that it is MBO. There are clear goals. They have a date. And people hear how they are doing. What is missing?
 > 1 C: "Q2. Clear goals · a time period · feedback · and?" · H: 6 s
 
-N084 · That they had a say, the participation. All four must be there.
+N084 · That they had a say, the participation. Without it, the clear goals, the date and the feedback are still not MBO.
 > 1 C: "4 elements of MBO: specific goals · participation · time period · feedback"
 
 N085 · Three. A plan says, give out nine hundred loans by December. What is this part of a plan called? And is giving out the loans also a part of the plan?
@@ -312,7 +312,7 @@ N089 · And five. You want to turn a goal into action. The way, the person, and 
 N090 · The means, and the dates.
 > 1 C: "Strategies · responsibility · RESOURCES · SCHEDULE"
 
-N091 · Now look away from the board and go once through the binder. What stands on the first pages? What lies in the left heap, and what in the right one?
+N091 · Now look away from the screen and go once through the binder. What stands on the first pages? What lies in the left heap, and what in the right one?
 > 1 C: "Top of the plan? · left heap? · right heap?" · H: 13 s
 
 N092 · A dream, a mission, and the objectives. On the left the policy, the procedure, the method and the rule. On the right the programme, the project and the budget.
@@ -321,7 +321,7 @@ N092 · A dream, a mission, and the objectives. On the left the policy, the proc
 N093 · And Kundgol, from the first tea to the end of June?
 > 1 C: "MBO in Kundgol: five steps?" · H: 9 s
 
-N094 · She had a goal, she told it, she asked for Vaishali's own. She called in May. And in June she said well done.
+N094 · She had a goal, she explained it, and she asked for Vaishali's own. She called in May. And in June she said well done.
 > 1 M: "Set goals | communicate | participation | monitor | evaluate and reward"
 
 N095 · Take any circular in your branch and read one sentence of it slowly. May you use your head there, or not? Then you know what it is.

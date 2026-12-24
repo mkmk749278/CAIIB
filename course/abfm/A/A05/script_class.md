@@ -114,11 +114,11 @@ N025 · Step three, look for the alternatives. The big hall, the temple, or the 
 
 > 1 C: "Step 3. Identifying Alternatives"
 
-N026 · Step four, weigh them. What does each cost? Can it be done, and in time? How much risk, for how much gain? Does it bring us to the goal? A company with shareholders also looks at what is left for each share.
+N026 · Step four, weigh them. What does each cost? Can it be done, and in time? How much risk, for how much gain? Does it bring us to the goal? And when a listed company chooses, it also looks at how much profit is left for each share.
 
 > 1 C: "Step 4: Evaluating Alternatives (feasibility, cost, timing, risk-return, goal alignment; financial: EPS, interest, tax, dividends)"
 
-N027 · There the paper likes to push in a foreign word, strengths. Strengths live in SWOT, and not on this pair of scales.
+N027 · There the paper likes to push in a foreign word, strengths. Strengths belong to SWOT, the sheet with strong and weak, chance and danger. They do not belong on this pair of scales.
 
 > 1 C: "Criteria: feasibility · cost · timing · risk and return · fit with the goal (EPS for financial plans) · NOT: Strengths (SWOT)"
 
@@ -126,7 +126,7 @@ N028 · Step five, choose one. This is the moment of the decision. Sometimes it 
 
 > 1 C: "Step 5. Selecting an Alternative = the real point of decision (sometimes a combination)"
 
-N029 · Step six, do it. Now people are hired, money goes out, the tent comes. The plan gives the stick to the next runner.
+N029 · Step six, do it. Now people are hired, money goes out, the tent comes. The planning is over, and the work begins.
 
 > 1 C: "Step 6: Implementing the Plan (activates organising, staffing, resources)"
 
@@ -176,7 +176,7 @@ N040 · And sixth, you can check. How do you know that you are late, if you neve
 
 > 1 C: "Advantage 6: sets standards for controlling · planning and controlling = inseparable twins"
 
-N041 · There are some small ones too. You use your money and your people better. People work gladly when they know the goal. And if you leave a little room in the plan, you can also turn.
+N041 · There are some small ones too. You use your money and your people better. People work gladly when they know the goal. And if you leave a little room in the plan, you can also change your way when something happens.
 
 > 1 C: "Also: resource optimisation · morale/inspiration · built-in adaptability · execution framework"
 
@@ -210,7 +210,7 @@ N048 · And then this lovely line in the letter. As our last plan was a success,
 
 > 1 C: "Limit 6: false sense of security · Limit 7: uncertainty, lack of trustworthy data"
 
-N049 · So if an option says that a plan always gives you data that you can trust, asks Harsha? Then it is false. Nor does it lower the spirits of the staff and call that an advantage. Read such lines twice.
+N049 · So if an option says that a plan always gives you data that you can trust, asks Harsha? Then it is false. And if an option says that a plan lowers the spirits of the staff, and calls that an advantage, it is false too. Read such lines twice.
 
 > 1 C: "False as an advantage: 'always results in trustworthy data' ✗ · 'reduces motivation' ✗"
 
@@ -298,7 +298,7 @@ N069 · The circular. It came from outside, and nobody in the bank could stop it
 
 N070 · Question five. After all this Rizwan says, so let us never plan for more than a month. What does Suhasini answer?
 
-> 1 C: "5. 'Never plan for more than a month' → your answer?" · H: 8 s
+> 1 C: "5. 'Never plan for more than a month' → your answer?" · H: 10 s
 
 N071 · That a long plan is good, if you look at it again at fixed times and leave room to change it. Without it, nobody in the bank knows the direction.
 
