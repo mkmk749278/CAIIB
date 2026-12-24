@@ -80,7 +80,7 @@ N020 · Now to customers who are nobody's cousin. A big company wants everything
 N021 · Because the wonderful companies fall as well. And if half of your money is there, you fall with them. So there is a ceiling. At most twenty per cent of the bank's best capital to one customer. We call it tier one.
 > 3 C: "LARGE EXPOSURES: ONE counterparty: up to 20% of eligible TIER 1 capital …"
 
-N022 · In a special case the Board can add five more. And if several companies belong together like one family, twenty-five per cent for all of them. That holds for banks. For finance companies, there are other figures.
+N022 · In a special case the Board can add five more. And if several companies belong together like one family, twenty-five per cent for all of them. These figures are for banks. Finance companies have their own.
 > 3 C: "… Board, exceptional: + 5% = 25% · GROUP of connected counterparties: 25%"
 
 N023 · A bank has a tier one capital of six thousand crore. How much may it lend to one company in the normal case? And how much to a whole family of companies?

@@ -23,7 +23,7 @@ N003 · Organising means that you take the work apart, give each part to somebod
 N004 · This one sentence brings marks in nearly every exam. They write, task management, reporting structure and decision making, which function of management is that? It sounds like planning. It is organising.
 > 1 C: "'Task management, reporting structure, decision making' = ORGANISING (not planning, not controlling)"
 
-N005 · Two writers have put it into definitions, and you should know them by their colour. Louis Allen has three pairs. Find the work and group it. Give out responsibility and authority. Make the relationships.
+N005 · Two writers have put it into definitions, and you should know them by their key words. Louis Allen has three parts. Find the work and group it. Give out responsibility and authority. Make the relationships.
 > 1 C: "Louis ALLEN: identify and group work · define and delegate responsibility and authority · establish relationships"
 
 N006 · Theo Haimann is shorter. He groups the activities of the enterprise, and then he sets up who has authority over whom.
@@ -53,7 +53,7 @@ N012 · The groups come before the names. And the reporting lines come at the en
 N013 · A great teacher whom you know asks three questions before he draws any box. Drucker. What is the one activity here on which everything else hangs? For the van it is the customer at its window.
 > 2 C: "Peter DRUCKER, 1. ACTIVITIES ANALYSIS: which activity is the key one, around which the others are built?"
 
-N014 · What must be decided, and how far down can somebody decide it? And with whom must each one work, upwards, sideways and across? The analysis of decisions, and the analysis of relations.
+N014 · What must be decided, and how far down can somebody decide it? And with whom must each one work, upwards, sideways and across? So he has three. The analysis of activities, the analysis of decisions, and the analysis of relations.
 > 2 C: "2. DECISION ANALYSIS: which decisions, at what level · 3. RELATIONS ANALYSIS: vertical, lateral, diagonal"
 
 
@@ -89,7 +89,7 @@ N022 · So a second bank cuts it by product. Here home loans, there gold loans, 
 N023 · But now each product needs its own marketing people and its own computer people. You pay for everything three times.
 > 4 C: "Product, price: duplication of staff, facilities, equipment → costs more"
 
-N024 · Put the two side by side, because they ask for it. By function it is cheap, and people become specialists of a job. By product it is dear, and people become specialists of a product. And a future general manager learns more there, because he has a whole small business in his hands.
+N024 · Put the two side by side, because they ask for it. By function it is cheap, and people become specialists of a job. By product it is costly, and people become specialists of a product. And a future general manager learns more there, because he has a whole small business in his hands.
 > 4 C: "Functional: cheap, one skill, managers develop slowly · Divisional: dearer, one product, managers develop faster, suits many products"
 
 N025 · The third cut is by place. The north, the coast, the hills. The people in Karwar know what a fisherman needs, and Hubballi does not.
@@ -179,7 +179,7 @@ N050 · Shilpa is told, you answer for the van. But she may not even buy diesel.
 N051 · Somebody calls Ranjani because the van needs a new light bulb. She should hear only of the strange things, the big ones. The rest is done below. That is the principle of exception.
 > 6 C: "PRINCIPLE OF EXCEPTION: only unusual, complex problems go to the top"
 
-N052 · And the last ones you can nearly guess. Every box in the drawing must serve the goal. It must do so with little waste. Each one does his special work. And no part may grow too big for the others.
+N052 · And the last ones you can nearly guess. Every box in the drawing must serve the goal, that is unity of objective. It must do so with little waste, efficiency. Each one does his special work. And no part may grow too big for the others, that is balance.
 > 6 C: "UNITY OF OBJECTIVE · EFFICIENCY · SPECIALISATION (division of work) · BALANCE"
 
 N053 · In a bank with a matrix, middle managers get orders from the head of the region and from the head of the product, and the two do not fit. Which principle is hurt?
@@ -200,28 +200,28 @@ N056 · See what it does to a house. If each boss has only three people, you nee
 N057 · And what is the right number? There is none for everybody. If the work is simple and always the same, take many. If the people are good, take many. If they sit in ten towns, or the work is new, take few.
 > 7 C: "Depends on: routine or complex work · skill of people and manager · distance · communication technology · planning and standards · workload"
 
-N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His formula stands on the screen.
+N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. Take one person less, and double that many times. Add the same number again. Then multiply it by all the people.
 > 7 C: "GRAICUNAS: R = n (2ⁿ⁻¹ + n − 1)"
 
 N059 · For four people, that is two times two times two, which makes eight. Add three. Eleven, times four.
 > 7 C: "n = 4: 4 × (8 + 3) = 44"
 
-N060 · Forty-four relations with four people. Now you try it with five. Two, four times multiplied with itself, is sixteen.
-> 7 C: "n = 5: 5 × (16 + 5 − 1) = ?" · H: 12 s
+N060 · Forty-four relations with four people. Now you try it with five. One less is four, and two doubled up four times is sixteen. Go on from there.
+> 7 C: "n = 5: 5 × (16 + 4) = ?" · H: 14 s
 
 N061 · One hundred. One more person, and more than double the talk.
 > 7 C: "5 × (16 + 4) = 100"
 
-N062 · Now a sum from a real paper. In a unit work one hundred and fifty-six people. Four supervisors have fifteen each. Five supervisors have twelve each. The last three share the rest. How many people do these three have?
+N062 · Now a sum from a real paper. A unit has one hundred and fifty-six people. Four supervisors have fifteen each. Five supervisors have twelve each. The last three share the rest. How many people do these three have?
 > 7 C: "156 people · 4 supervisors × 15 · 5 supervisors × 12 · 3 supervisors share the rest → how many?" · H: 18 s
 
 N063 · Sixty and sixty make one hundred and twenty. So thirty-six are left, twelve for each of the three.
 > 7 C: "4 × 15 + 5 × 12 = 120 · 156 − 120 = 36 · 36 ÷ 3 = 12 each"
 
 N064 · And one more, which looks harder than it is. To supervise forty-eight people, a manager needs six hours. Now he becomes twenty-five per cent more efficient. How long does he need?
-> 7 C: "48 people: 6 hours · efficiency +25% → hours?" · H: 14 s
+> 7 C: "48 people: 6 hours · efficiency +25% → hours?" · H: 18 s
 
-N065 · Four point eight hours, that is four hours and forty-eight minutes. Many people take a quarter away from six, and get four and a half. But if you are faster, you divide.
+N065 · Four point eight hours, that is four hours and forty-eight minutes. Many people take a quarter away from six, and get four and a half. But whoever is faster divides, six by one point two five.
 > 7 C: "6 ÷ 1.25 = 4.8 h = 4 h 48 min (trap: 4.5 h)"
 
 
@@ -278,7 +278,7 @@ N080 · One. Drucker, and the question at what level something is decided. Which
 N081 · The decision analysis.
 > 9 C: "Decision analysis"
 
-N082 · Two. Which writer said that marketing and research even think in different time?
+N082 · Two. Which two researchers said that marketing and research even think in different time frames?
 > 9 C: "Q2. Departments differ in time frame and attitude → who said it?" · H: 6 s
 
 N083 · Lawrence and Lorsch, and they call it differentiation.
@@ -290,7 +290,7 @@ N084 · Three. Each boss now gets twelve people instead of four. Does the house 
 N085 · Flatter. There are fewer levels.
 > 9 C: "Wider span = flatter"
 
-N086 · Four. Two clerks in two branches settle something urgent directly, and both bosses know. How did Fayol call this?
+N086 · Four. Two clerks in two branches settle something urgent directly, and both bosses know. What did Fayol call this?
 > 9 C: "Q4. Urgent, same level, direct, bosses informed → ?" · H: 5 s
 
 N087 · The gang plank.
@@ -306,13 +306,13 @@ N089 · By product.
 ## The chalk on the ground
 
 N090 · Now look away from the screen. The yard, and the chalk in Ranjani's hand. What were the four steps?
-> 10 C: "4 steps of organising?" · H: 9 s
+> 10 C: "4 steps of organising?" · H: 12 s
 
 N091 · She cut the work, and she drew the circles. She put in the names, and then the lines.
 > 10 C: "Divide · group · assign · reporting lines"
 
 N092 · And what can you give away, authority, responsibility, accountability?
-> 10 C: "Authority? · responsibility? · accountability?" · H: 7 s
+> 10 C: "Authority? · responsibility? · accountability?" · H: 10 s
 
 N093 · The first, yes. The second, never completely. The third, not at all.
 > 10 M: "Organising | 4 steps | cut by function, product, place, customer, process | authority down, responsibility and accountability up | principles | span: wide = flat"

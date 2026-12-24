@@ -122,7 +122,7 @@ N032 · And if somebody says later that something is missing? If the bank has do
 N033 · Suddenly a cousin is there with a letter from his lawyer. Do not pay, half of it belongs to me. Vikrant would like to wait. Must he?
 > 5 C: "Lawyer's letter from a cousin: 'Do not pay the nominee' → must the bank stop?"
 
-N034 · No. The bank must not even take notice of such a letter. Only one thing stops it, a paper from a court. That holds for the deposit, for the chain and for the locker.
+N034 · No. The bank must not even take notice of such a letter. Only one thing stops it, a paper from a court. It is the same for the deposit, for the chain and for the locker.
 > 5 C: "Third-party claims: NOT binding on the bank · exception: decree, order, certificate of a COURT (s. 45ZB, 45ZD, 45ZF)"
 
 N035 · The brother of the dead man shouts at the counter. The neighbour writes a letter. And the third one brings a court order. For whom do you stop?
