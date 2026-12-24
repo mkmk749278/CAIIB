@@ -147,7 +147,7 @@ N039 · Last year Shailaja paid six lakh for a study about pumps. Does it belong
 N040 · No. The money is gone, whether she buys or not. A sunk cost. It was asked by name.
 > 6 C: "✗ SUNK COST: already spent, cannot be changed"
 
-N041 · The new line will stand in the old shed. She rents this out now, for three lakh a year. Then the rent is lost. So it belongs in, though nobody sends a bill for it.
+N041 · The new line will stand in the old shed. She rents this out now, for three lakh a year. Then the rent is lost. That is the opportunity cost. It belongs in, though nobody sends a bill for it.
 > 6 C: "✓ OPPORTUNITY COST: the benefit given up"
 
 N042 · Some farmers will buy a pump now instead of the old hand pump. What the hand pump loses, the new one must carry.

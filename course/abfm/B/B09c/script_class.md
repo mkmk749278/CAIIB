@@ -117,7 +117,7 @@ N030 · Net present value.
 
 ## What happens to the money in between?
 
-N031 · There's still a hidden sentence, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year?
+N031 · There's still a hidden sentence, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year? This is the question of reinvestment.
 > 6 S: a full cash box, four years to go
 
 N032 · N-P-V says, she puts them out again at her cost of capital. Twelve per cent. That can be done.

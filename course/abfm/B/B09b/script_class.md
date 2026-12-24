@@ -117,7 +117,7 @@ N029 · One point three eight crore. The value is there already, though not a si
 N030 · Now a thorn. One machine lives three years and has a net present value of six lakh. The other lives five years and has eight. Is eight better?
 > 6 C: "A: 3 years, NPV ₹6 L · B: 5 years, NPV ₹8 L"
 
-N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount. N-P-V by annuity factor.
+N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount, the equivalent annual annuity. N-P-V by annuity factor.
 > 6 C: "EQUIVALENT ANNUAL ANNUITY (EAA) = NPV ÷ ANNUITY FACTOR"
 
 N032 · Six by two point four eight seven, two point four a year. Eight by three point seven nine one, two point one. The short one wins.

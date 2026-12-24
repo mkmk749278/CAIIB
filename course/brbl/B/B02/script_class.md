@@ -29,7 +29,7 @@ N004 · Whoever must look, write down and report is called a reporting entity. T
 N005 · Then financial institutions. Finance companies, chit funds, housing finance, payment companies. And the post office, which many forget.
 > 2 C: "2 FINANCIAL INSTITUTION: NBFC, chit fund, housing finance, payment system operator, authorised person, Department of POSTS"
 
-N006 · Then the people from the share market, brokers for example.
+N006 · Then the intermediaries of the share market, brokers for example.
 > 2 C: "3 INTERMEDIARY: securities market (SEBI registered)"
 
 N007 · And then somebody whom one doesn't expect. A casino. A dealer in gold. An estate agent. A designated business or profession.

@@ -137,7 +137,7 @@ N035 · How one signs on the back changes everything. Lobo writes only his name.
 N036 · He writes, pay Kamala, and his name. That's in full. Now only she can go on with it.
 > 7 C: "2 IN FULL: 'Pay Kamala' + signature"
 
-N037 · He writes, pay Kamala only. This word only stops the journey.
+N037 · He writes, pay Kamala only. This word only stops the journey. A restrictive indorsement.
 > 7 C: "3 RESTRICTIVE: 'Pay Kamala ONLY' → no further negotiation"
 
 N038 · He writes, without recourse. Then he says, if the paper isn't paid, don't come to me.
@@ -146,7 +146,7 @@ N038 · He writes, without recourse. Then he says, if the paper isn't paid, don'
 N039 · He writes, pay Kamala when her son is married. That is conditional.
 > 7 C: "5 CONDITIONAL: depends on an event"
 
-N040 · And he writes, pay Kamala half of it. That doesn't work. A paper can't be torn into two debts. Only if half has already been paid, and this is noted on it, then the rest may go on.
+N040 · And he writes, pay Kamala half of it. A partial indorsement. That doesn't work. A paper can't be torn into two debts. Only if half has already been paid, and this is noted on it, then the rest may go on.
 > 7 C: "6 PARTIAL: ✗ invalid · ✓ only if part was PAID and noted: the balance"
 
 N041 · Pay Kamala, without the word only. May she pass it on?

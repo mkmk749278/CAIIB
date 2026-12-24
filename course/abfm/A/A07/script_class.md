@@ -89,7 +89,7 @@ N022 · Delphi. Nobody is pushed by a loud voice or a big name.
 N023 · For home loans the region has old figures, month after month. Then you can let the past run on into the future. The books call it extrapolation. And what you use is a time series, simply figures in the order of time.
 > 4 C: "Quantitative: time series → EXTRAPOLATE the past (moving average, exponential smoothing, trend, regression)"
 
-N024 · In such a line of figures, four things are hidden. Every year it is a little more, that is the trend. Before Deepavali it always jumps, that is the season. In good years of the economy it swells, and in bad years it shrinks, over many years. That is the cycle.
+N024 · In such a line of figures, four things are hidden. Every year it is a little more, that is the trend. Before Deepavali it always jumps, that is the season, or seasonality. In good years of the economy it swells, and in bad years it shrinks, over many years. That is the cycle.
 > 4 C: "TREND (long direction) · SEASONALITY (every year at the same time) · CYCLE (ups and downs of business)"
 
 N025 · And then there was the week when the software was down. That comes from nowhere, and it does not come back. That is randomness. The books multiply all four together, and that gives the sales of the month.

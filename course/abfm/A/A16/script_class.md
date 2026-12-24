@@ -1,4 +1,4 @@
-# A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (r1, with cue sheet)
+# A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (r2, with cue sheet)
 
 - Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
 - Syllabus: A5.1, A5.2, A5.3, A5.6, A5.7 — Directing: nature, importance, elements; communication; supervision.
@@ -125,13 +125,13 @@ N033 · At the decoding.
 N034 · You can also sort it by how many people take part. First, you talk with yourself. Then with one other person, or a few. Then in a small group. Then in front of a hall. And the fifth, to thousands whom you never see, by newspaper or television or the internet.
 > 5 C: "5 LEVELS: INTRApersonal (with oneself) → INTERpersonal → SMALL GROUP → PUBLIC → MASS communication (media, large anonymous audience, delayed feedback)"
 
-N035 · Intra is inside you. Inter is between us. This pair is asked again and again.
+N035 · Intra is inside you, intrapersonal. Inter is between us, interpersonal. This pair is asked again and again.
 > 5 C: "INTRA = within one person · INTER = between persons"
 
 
 ## The official way, and the other one
 
-N036 · On the chart on Harsha's wall there are lines. What travels along them is formal. Orders go down. Reports go up. And from Shilpa to her colleague in Dharwad it goes sideways.
+N036 · On the chart on Harsha's wall there are lines. What travels along them is formal. Orders go down, downward communication. Reports go up, upward communication. And from Shilpa to her colleague in Dharwad it goes sideways.
 > 6 C: "FORMAL: DOWNWARD (orders) · UPWARD (reports, requests) · HORIZONTAL / LATERAL (same level)"
 
 N037 · There are five patterns for it. In the chain, each one tells the next. In the wheel, everything runs through the boss in the middle. In the circle, you may talk only to your two neighbours, and that takes long.
@@ -158,19 +158,19 @@ N043 · Cluster.
 
 ## Why it does not arrive
 
-N044 · There are four walls where a sentence can stop. The first wall is made of words. A technical word that she does not know, a bad translation, or simply the word soon.
+N044 · There are four walls where a sentence can stop. The first wall is made of words, a semantic barrier. A technical word that she does not know, a bad translation, or simply the word soon.
 > 7 C: "1. SEMANTIC barriers: words, symbols, jargon, faulty translation, unclear assumptions, body language that does not match"
 
-N045 · The second one is in the head. She has already judged before you have finished. She is not listening. Or she does not trust you.
+N045 · The second one is in the head, a psychological barrier. She has already judged before you have finished. She is not listening. Or she does not trust you.
 > 7 C: "2. PSYCHOLOGICAL: premature evaluation, lack of attention, poor retention, DISTRUST"
 
 N046 · The third one is built by the organisation itself. Six floors, stiff rules, and a boss to whom one may not go. Nobody has a meeting, and there is no box for ideas.
 > 7 C: "3. ORGANISATIONAL: rigid rules, many levels, STATUS, no facilities (meetings, suggestion box)"
 
-N047 · And the fourth one sits in the person himself. He is afraid that he will lose his authority. So he keeps the bad news back.
+N047 · And the fourth one sits in the person himself, a personal barrier. He is afraid that he will lose his authority. So he keeps the bad news back.
 > 7 C: "4. PERSONAL: fear of losing authority, no confidence in subordinates"
 
-N048 · How much gets lost on the way? Two well-known writers said, about thirty per cent at every step, if you only pass it on by mouth.
+N048 · How much gets lost on the way? Two well-known writers said, about thirty per cent is lost at every step, if you only pass it on by word of mouth.
 > 7 C: "KOONTZ and O'DONNELL: about 30% LOST at each oral transmission"
 
 N049 · So of one hundred parts, seventy arrive at the second person. And at the third one?
@@ -179,7 +179,7 @@ N049 · So of one hundred parts, seventy arrive at the second person. And at the
 N050 · Forty-nine. After two steps, half of it is gone. This is why the form was under the flower pot.
 > 7 C: "70 × 0.7 = 49"
 
-N051 · What helps? Think first, and only then speak. Speak so that he understands it, not so that you sound clever. Ask others before. And let him say it in his own words. Then look again. And listen, really listen.
+N051 · What helps? Think first, and only then speak. Speak so that he understands it, not so that you sound clever. Ask others before you speak. And let the listener say it in his own words. Then look again. And listen, really listen.
 > 7 C: "Remedies: clarify ideas · receiver's level · consult others · FEEDBACK · follow up · ATTENTIVE LISTENING"
 
 N052 · A circular is full of short forms, and the clerks do not understand it. A clerk does not believe the circular, because the last three were not true. Which walls are these?
@@ -191,7 +191,7 @@ N053 · The first is semantic, the second psychological.
 
 ## A window with four panes
 
-N054 · Ranjani never knew that she speaks very fast. Shilpa told her last week. Everybody had known it, only she did not. There is a drawing for this, a window with four panes. Joseph Luft and Harrington Ingham made it, and from Joe and Harry it got its name.
+N054 · Ranjani never knew that she speaks very fast. Shilpa told her last week. Everybody had known it, only she did not. There is a drawing for this, a window with four panes. Joseph Luft and Harrington Ingham made it, and from Joe and Harry it got its name, the Johari Window.
 > 8 C: "JOHARI WINDOW: Joseph LUFT + Harrington INGHAM"
 
 N055 · What both of us know about me, that is the open pane. What only the others know is my blind spot. What only I know, I hide. And what nobody knows is the unknown.

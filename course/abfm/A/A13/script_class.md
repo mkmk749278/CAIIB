@@ -203,7 +203,7 @@ N056 · The second and the third.
 N057 · Ketan has a kitchen scale at home. Whatever he puts on it, it shows one hundred grams too much. Always the same, every day. Is it a good scale?
 > 8 S: a kitchen scale
 
-N058 · It is reliable, because it always shows the same. But it is not right. And whether something measures what it should measure, that is called validity.
+N058 · It is reliable, because it always shows the same. This is called reliability. But it is not right. And whether something measures what it should measure, that is called validity.
 > 8 C: "RELIABILITY: consistent, same result each time · VALIDITY: measures what it is meant to measure"
 
 N059 · A test can be reliable and still worthless. If we measured how tall the cashiers are, we would get the same every day, and it would tell us nothing about counting.

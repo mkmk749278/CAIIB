@@ -56,13 +56,13 @@ N012 · Two. Every manager does it, and it never stops.
 N013 · Ranjani does not write an advertisement. She takes two sheets of paper. On the first one she writes the work. So many customers, so many loan files, so many hours. And from that, how many people this work needs, and what they must be able to do.
 > 3 C: "WORKLOAD analysis: how many, and what kind, we NEED (demand)"
 
-N014 · On the second one, she writes whom she has today. That is the other analysis, and the two names sound nearly the same. Work-load, what we need. Work-force, what we have.
+N014 · On the second one, she writes whom she has today. That is the other analysis, and the two names sound nearly the same. Workload analysis, what we need. Workforce analysis, what we have.
 > 3 C: "WORKFORCE analysis: how many, and what kind, we HAVE (supply)"
 
 N015 · Lay one over the other, and you see it. In her offices she has forty-one people, and the work needs forty-five. So four are missing. But not the same four. Nobody needs the clerk in Gadag any more, since they have the new software. Instead she needs a second loan officer.
 > 3 C: "Needs 45 · has 41 → short of 4 · but another KIND: no clerk, one more loan officer"
 
-N016 · That is a good reason for two sheets. Too few people, and the queue goes out into the street. But too many is bad as well. They cost money, and they get in each other's way.
+N016 · That is a good reason for two sheets. Too few people, understaffed, and the queue goes out into the street. But overstaffed is bad as well. They cost money, and they get in each other's way.
 > 3 C: "UNDERSTAFFING: work disturbed · OVERSTAFFING: high cost, idle people → aim: OPTIMUM use"
 
 N017 · Look at a branch. The work needs twelve people, and it has fifteen. Which analysis gave you the twelve? And what is this branch, over or under?

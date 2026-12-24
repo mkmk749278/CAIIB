@@ -158,7 +158,7 @@ N043 · No. Having it in the hand isn't enough. He has no right to it.
 N044 · Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course.
 > 6 C: "HOLDER IN DUE COURSE (s. 9)"
 
-N045 · Four things must come together. Something was given for it. He really got it, as the bearer or by a signature. Before the day on which it was due. And without a reason for suspicion.
+N045 · Four things must come together. Something was given for it, consideration. He really has possession of it, as the bearer, or by a signature as payee or indorsee. Before the day on which it was due, before maturity. And without a reason for suspicion, in good faith.
 > 6 C: "1 CONSIDERATION · 2 POSSESSOR, payee or indorsee · 3 BEFORE MATURITY · 4 GOOD FAITH: no cause to believe in a defect"
 
 N046 · What does he get for it? A clean title. Even if somebody before him got the cheque by fraud, he keeps his right.
@@ -176,7 +176,7 @@ N049 · Third journey. The bank collects the cheque, and lets her draw on it bef
 N050 · Now it isn't only a messenger any more. It has a right of its own on the cheque. You'll need that in the class about collecting.
 > 6 C: "→ more than an AGENT: may claim on the cheque in its own right"
 
-N051 · And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella.
+N051 · And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella. This is the shelter rule.
 > 6 C: "SHELTER RULE (s. 53): title derived from a holder in due course = the same rights (unless party to the fraud)"
 
 N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, a bill that was only written as a favour.
