@@ -6,7 +6,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; md = Path(sys.argv[1]).read_text()
 norm = lambda s: ' '.join(re.sub(r'[^a-z0-9%]+', ' ', s.lower().replace(',', '')).split())
 ACT = norm(next(Path(sys.argv[2]).rglob('income_tax_act_2025_full.txt')).read_text()); PAGES = [norm(p.read_text(errors='replace')) for p in Path(sys.argv[2]).rglob('*.txt')]
-body = re.search(r'```csv\n(.*?)```', md, re.S)[1]; P = list(csv.DictReader(io.StringIO(body))); print('rows', len(P), 'broken', sum(None in r or r['source'] is None for r in P))
+if not re.search(r'(?m)^\s*```', md): md = re.sub(r'\\([^\w\s])', r'\1', md).replace('\\_', '_')  # the Docs export escaped everything
+md = md.replace('\\_', '_') if '\\_' in md else md
+i = md.index('paper,fid,verdict'); body = '\n'.join(l.strip() for l in re.split(r'(?m)^\s*```\s*$', md[i:])[0].splitlines() if l.strip()); P = [r for r in csv.DictReader(io.StringIO(body)) if (r['fid'] or '').strip()]; P = [r for r in P if r['verdict']]
+print('rows', len(P), 'broken', sum(None in r or r['source'] is None for r in P))
 c = collections.Counter(); lost = []
 for paper in {r['paper'] for r in P}:
     f = ROOT / paper.lower() / 'facts/facts_all.csv'; F = list(csv.DictReader(f.open())); by = {r['fid']: r for r in F}
@@ -21,5 +24,6 @@ for paper in {r['paper'] for r in P}:
         if k == 'web': lost.append((paper, r['fid'], r['verdict'], r['quote'][:70], r['source'][:60]))
         if not r['quote'].strip(): o['point'] = r['point']; continue  # a rule or form only: our old source stays
         o.update(document='income_tax_act_2025_full.txt' if inact else r['source'], section=r['section'], point=r['point'], quote=r['quote'], check=k)
+    if '--dry' in sys.argv: continue
     w = csv.DictWriter(f.open('w', newline=''), list(F[0]) + ([] if 'today' in F[0] else ['today'])); w.writeheader(); w.writerows(F)
 print(dict(c)); [print(*x) for x in lost]
