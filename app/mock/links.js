@@ -94,6 +94,21 @@ const LINKS = {
   "v": "NnytaOUCUt0",
   "on": "2026-12-24T04:30:00Z",
   "t": "Class 23: Borrowing Abroad: the 2026 ECB Rules"
+ },
+ "A19b": {
+  "v": "m6gJFRKyeHQ",
+  "on": "2026-12-24T10:30:00Z",
+  "t": "Class 24: FDI or FPI? The 10% Rule"
+ },
+ "A20": {
+  "v": "kGerlii5zOo",
+  "on": "2026-12-24T16:00:00Z",
+  "t": "Class 26: GIFT City"
+ },
+ "A21": {
+  "v": "3tThPQArru4",
+  "on": "2026-12-25T01:30:00Z",
+  "t": "Class 27: FEMA"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763};
