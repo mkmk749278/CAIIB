@@ -157,6 +157,10 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   hard questions for every sub-topic, never-asked ones included, in the forms the examiner uses now (`*_NEWQ_*` tasks),
   and answers them only from our facts; each gap gets a sourced fact. The questions stay in Drive, not in this public repo.
   Better sources for weak facts sit in `research/<s>/fact_sources.csv` (`check` = library / page / not opened).
+  First round: 1,286 new questions so far, about four in five decided by our facts, 267 missing facts added. Weakest: BRBL Module A (half
+  decided), so a second round of different questions runs on the weak modules until the gaps close. **An exact quote does not prove
+  a current rule**: two quotes matched their page but came from replaced RBI rules (gold auction floor, loan spread). Every new
+  fact is checked against the newest Direction on the subject.
 - **Why layers**: the owner cannot judge the subject, there is no human beta group, and the official courseware is not
   available; so no single source can be trusted to decide the course. Each layer catches what the one before misses:
   the syllabus gives the scope; the **source documents** give the depth (IIBF's question writers and its book both
