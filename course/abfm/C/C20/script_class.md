@@ -30,7 +30,7 @@ N004 · One hundred three. Firms that aren't yet under the new standards take th
 N005 · Leases. So the key was wrong.
 > 2 C: "AS 19 = LEASES ✗"
 
-N006 · And who's under the new ones? All listed companies, other than on the small firms' exchange, and the big unlisted ones from two hundred fifty crore. And the banks, are they?
+N006 · And who's under the new ones? All listed companies, other than on the small firms' exchange, and big unlisted ones with a net worth of two hundred fifty crore or more. And the banks, are they?
 > 2 C: "Ind AS applies: listed companies · unlisted with net worth ≥ ₹250 crore · BANKS?" · H: 5 s
 
 N007 · Not yet. The RBI has put it off until further notice.
@@ -72,7 +72,7 @@ N017 · No. One can't sell them separately, so they're inside the goodwill. A li
 N018 · In the old days, one wrote off the goodwill in five years. And today?
 > 3 C: "GOODWILL under Ind AS 103: written off yearly / tested for IMPAIRMENT?" · H: 5 s
 
-N019 · Not written off any more. Each year, one tests whether it's still there.
+N019 · Not written off any more. Each year, you run an impairment test to check whether that value is still there.
 > 3 C: "TESTED EVERY YEAR for impairment, NOT amortised"
 
 N020 · Then there's the bill from the advisers. Two crore. Does that belong to the goodwill?
@@ -90,7 +90,7 @@ N023 · Twelve months. But only what was already so on that day. If the market f
 
 ## If one buys only a part
 
-N024 · Suppose it had been only eighty per cent, for sixty-four crore. All the net things are worth seventy. Then a fifth still belongs to strangers. What's a fifth of seventy?
+N024 · Suppose it had been only eighty per cent, for sixty-four crore. All the net assets are worth seventy. Then a fifth still belongs to strangers. What's a fifth of seventy?
 > 4 C: "Buys 80% for ₹64 crore · net assets 70 · outsiders 20% → 70 × 20% = ?" · H: 7 s
 
 N025 · Fourteen. So what was paid, plus the part of the outsiders, less everything that came in. The goodwill?
@@ -132,19 +132,19 @@ N035 · The net worth. Five hundred crore are needed, and Malnad has two hundred
 N036 · So the capital market. Bonds of the company which can't be turned into shares. Funds buy them. What are they called?
 > 5 C: "Bonds that never become shares = ?" · H: 5 s
 
-N037 · Non-convertible debentures. Or new shares, sold quickly to big investors only, without a long prospectus. Three letters, Q-I-P. Or a rights issue. If you take up your rights, does your part shrink?
+N037 · Non-convertible debentures. Or new shares, sold quickly to big investors only, without a long prospectus. Three letters, Q-I-P, Qualified Institutional Placement. Or a rights issue. If you take up your rights, does your part shrink?
 > 5 C: "NCD · QIP: only qualified institutions, fast · RIGHTS ISSUE: you subscribe fully → diluted?" · H: 6 s
 
 N038 · No.
 > 5 C: "✗"
 
-N039 · A paper that turns into a share some day. If a foreigner buys it, FEMA asks, must it turn, or may it? Which one counts as a share?
+N039 · What about a paper that turns into a share some day? It's either compulsorily convertible or optionally convertible. If a foreigner buys it, which one counts as a share for FEMA?
 > 5 C: "Foreign investor · MUST convert / MAY convert → treated as equity = ?" · H: 6 s
 
 N040 · Only the one that must. The one that may is a loan from abroad.
 > 5 C: "COMPULSORILY convertible = FDI equity · OPTIONALLY convertible = debt ( ECB rules )"
 
-N041 · And one with a funny name. At an auction, the seller's bank puts a ready loan beside the offer, for any buyer. As if it was stapled on. What kind of financing is that?
+N041 · And one with a funny name. At an auction, the seller's bank puts a ready loan beside the offer, for any buyer. What kind of financing is that?
 > 5 C: "Loan package prepared by the SELLER'S BANK for any bidder = ?" · H: 5 s
 
 N042 · Stapled financing. Must the buyer take it?
@@ -156,7 +156,7 @@ N043 · No.
 
 ## Across the border
 
-N044 · Unilever bought an Indian firm for food supplements, Wellbeing Nutrition. The question was asked from three chairs. From India's?
+N044 · Now what changes when the other firm is in another country? Unilever bought an Indian firm for food supplements, Wellbeing Nutrition. The question was asked from three chairs. From India's?
 > 6 C: "Unilever ( UK / Netherlands ) buys Wellbeing Nutrition ( India ) → seen from INDIA = ?" · H: 6 s
 
 N045 · Inbound, it's coming in. From the British chair, outbound. And from Singapore?
@@ -189,7 +189,7 @@ N053 · One hundred.
 N054 · And for a giant with a net worth without end there's one more fence. More than one billion dollars in a year, then ask the RBI after all.
 > 6 C: "> USD 1 BILLION in a year → prior RBI approval, even within 400%"
 
-N055 · And for that there are dates. A number for the investment before the first rupee goes. Proof within six months. Money that's due comes home in ninety days. And each year a report, by which day?
+N055 · And for that there are dates. A Unique Identification Number for the investment, before the first rupee goes. Proof within six months. Money that's due comes home in ninety days. And each year there's a report, the Annual Performance Report. By which day?
 > 6 C: "UIN before remitting · share certificate 6 months · dues home 90 days · sale reported 30 days · yearly REPORT by ?" · H: 6 s
 
 N056 · The thirty-first of December. Akash writes it in his calendar at once.
