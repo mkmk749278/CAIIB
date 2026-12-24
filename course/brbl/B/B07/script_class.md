@@ -26,7 +26,7 @@ N004 · So today it's about three papers and what each one needs. Then dates and
 
 ## I promise. You there, pay.
 
-N005 · A promissory note says, I promise. In writing, without an if, signed by the one who promises. Two people are enough, the one who writes, the maker, and the one who gets, the payee.
+N005 · A promissory note says, I promise. It is in writing, without an if, and signed. Two people are enough. The maker, who promises, and the payee, who gets.
 > 2 C: "PROMISSORY NOTE (s. 4): written, UNCONDITIONAL UNDERTAKING, signed by the MAKER, certain sum · MAKER + PAYEE"
 
 N006 · Your hundred rupee note also says, I promise to pay. But the Act takes bank notes out expressly.
@@ -132,7 +132,7 @@ N036 · And if a holiday falls on it? Most say, the next day. No. The business d
 > 5 C: "PUBLIC HOLIDAY: due on the preceding BUSINESS DAY (✗ not the next)"
 
 N037 · A bill of the twenty-ninth of June, three months. With the three days, it lands on the second of October.
-> 5 C: "29 June + 3 months + 3 days = 2 October, Gandhi Jayanti → due?" · H: 6 s
+> 5 C: "29 June, 3 months, then 3 days → 2 October, Gandhi Jayanti → due?" · H: 6 s
 
 N038 · So you pay on the first of October.
 > 5 C: "1 OCTOBER"
