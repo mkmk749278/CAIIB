@@ -274,7 +274,7 @@ N064 · And a label is never permanent. The bank must review the risk categorisa
 
 > 1 C: "Periodic review of account risk categorisation: at least once every 6 months"
 
-N065 · Meanwhile, the bank's broader institutional Money Laundering and Terrorist Financing risk assessment must be documented and reviewed at least once a year.
+N065 · Meanwhile, that broader bank-wide Money Laundering and Terrorist Financing risk assessment we mentioned earlier must be documented and reviewed at least once a year.
 
 > 1 C: "Institutional ML/TF risk assessment: documented & reviewed at least annually"
 
@@ -316,7 +316,7 @@ N074 · On NITI Aayog's DARPAN Portal, and the bank must keep those records for 
 
 > 1 C: "NITI Aayog's DARPAN Portal · retain 5 years post-closure"
 
-N075 · Five. After a review, the branch moves Imran's hardware account to high risk. Savitha calls him to explain why, thinking openness builds trust. Did Savitha follow the rule?
+N075 · Five. After a review, the branch moves a local trader's hardware account to high risk. Savitha calls him to explain why, thinking openness builds trust. Did Savitha follow the rule?
 
 > 1 C: "5. Officer tells customer why account is marked High Risk · Allowed?" · H: 6 s
 
@@ -382,7 +382,7 @@ N089 · Now four quick things from memory. First, which matters in terrorist fin
 
 N090 · Where it goes. Second, which agency investigates and prosecutes money laundering, and which one receives bank reports?
 
-> 1 C: "Placement → Layering → Integration · 2. Investigates vs receives reports?" · H: 6 s
+> 1 C: "Placement → Layering → Integration · 2. Investigates vs receives reports?" · H: 8 s
 
 N091 · The Enforcement Directorate investigates and prosecutes, while FIU-IND receives and analyses reports. Third, how long are transaction records kept under PMLA?
 
@@ -404,6 +404,6 @@ N095 · One small task before our next class. Look back at Nagaraj's eleven lakh
 
 > 1 C: "Homework: ₹11L trust cash · Which FIU-IND reports, due date, and STR working days?"
 
-N096 · Back in Hosapete, Gowri places Nagaraj's three deposit slips inside a closed folder on her desk and opens the FIU-IND reporting screen. Next time, we file every report, check the global sanctions lists, and see when a banker may legally break secrecy.
+N096 · Gowri puts Nagaraj's three deposit slips in a folder, and opens the FIU-IND reporting screen. There are five reports to file, and one hard question about secrecy. That is where we begin next time.
 
 > 1 C: "Next: Reports to FIU-IND, sanctions, penalties & secrecy"
