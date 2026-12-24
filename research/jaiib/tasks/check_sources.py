@@ -5,7 +5,7 @@ import csv, io, re, subprocess, sys, collections
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]; D = str(ROOT / 'tools/drive/drive.sh')
 H = 'syllabus_id,document,section,point,quote,kind,trap'.split(',')
-a = [x for x in sys.argv[1:] if x != '-v']; paper, k, folder = a[:3]; rnd = a[3] if len(a) > 3 else 'r*'
+a = [x for x in sys.argv[1:] if x != '-v']; paper, k, folder = a[:3]; rnd = '_' + a[3] if len(a) > 3 else ''
 box = ROOT / f'.cache/jaiib/{paper}_SOURCES_{k}'; box.mkdir(parents=True, exist_ok=True)
 subprocess.run([D, 'rclone', 'copy', f'gd:_gemini/handoff/JAIIB_{paper}_SOURCES_{k}', str(box), '--drive-export-formats', 'md,txt', '--include', 'from_gemini*'], check=True)
 norm = lambda s: ' '.join(re.sub(r'[^a-z0-9%₹.]+', ' ', re.sub(r'\[?\d*\[|\]', ' ', s.lower())).replace('. ', ' ').split()).strip('. ')
@@ -13,7 +13,7 @@ T = {f.name: norm(f.read_text(errors='replace')) for f in Path(folder).rglob('*.
 ID = {m[1]: n for n in T if (m := re.match(r'(1\d{4})_', n))}
 syl = re.findall(r'^- ([A-D]\d+\.\d+) ', (ROOT / f'research/jaiib/{paper.lower()}/syllabus_official.md').read_text(), re.M)
 rows, bad = [], []
-for f in sorted(box.glob(f'from_gemini*_{rnd}*')):
+for f in sorted(box.glob(f'from_gemini*{rnd}*')):
     t = f.read_text(encoding='utf-8-sig', errors='replace').replace('\r', '')
     t = re.sub(r'(?m) +$', '', re.sub(r'\\([-\\`*_{}\[\]()#+.!|>~=<:$&@%/"])', r'\1', t)); n = 0
     for block in re.split(r'(?m)^(?=syllabus_id,document)', t)[1:]:

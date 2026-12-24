@@ -5,7 +5,7 @@ for f in glob.glob(os.path.dirname(os.path.abspath(__file__))+'/../../../.cache/
     for r in csv.DictReader(open(f)):
         d=r['document']
         if r['check']=='web':
-            u=re.search(r'https?://.*',d); i=re.search(r'\((prid|[iI]d)=(\d+)\)',d)
+            u=re.search(r'https?://[^\]]*',d); i=re.search(r'\((prid|[iI]d)=(\d+)\)',d)
             if u: urls.add(re.sub(r'\)$','',u[0]).replace(' ','%20'))
             elif i: urls.add('https://www.rbi.org.in/Scripts/'+(f'BS_PressReleaseDisplay.aspx?prid={i[2]}' if i[1]=='prid' else f'NotificationUser.aspx?Id={i[2]}'))
 H=collections.defaultdict(list)

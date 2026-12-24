@@ -23,7 +23,7 @@ save(ROOT / f'research/jaiib/{low}/facts/facts_all.csv', FH, F)
 box = out / f'{low}_answers'; box.mkdir(parents=True, exist_ok=True); save(box / 'facts_all.csv', FH, F); T = (Path(__file__).parent / 'ANSWERS_r1_template.md').read_text(); n = math.ceil(len(Q) / jobs)
 for j in range(jobs):
     q = Q[j * n:(j + 1) * n]; save(box / f'questions_{j + 1}.csv', QH, q)
-    t = T
+    t = T.replace('_PPB_', f'_{paper}_').replace('/PPB/_answers', f'/{paper}/_answers')
     for a, b in {'{K}': str(j + 1), '{A}': q[0][0], '{B}': q[-1][0], '{N}': str(len(q))}.items(): t = t.replace(a, b)
-    (out / f'ANSWERS_{j + 1}.md').write_text(t); print(j + 1, q[0][:2], q[-1][:2], len(q))
+    (out / f'ANSWERS_{paper}_{j + 1}.md').write_text(t); print(j + 1, q[0][:2], q[-1][:2], len(q))
 subprocess.run([str(ROOT / 'tools/drive/drive.sh'), 'rclone', 'copy', str(box), f'gd:JAIIB/{paper}/_answers'], check=True); print('questions', len(Q), 'other', len(other), 'facts', len(F))
