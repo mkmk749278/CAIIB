@@ -107,7 +107,7 @@ N028 · Tejas wants to see that at once. He writes prices on small papers, and t
 N029 · A price, a number, a cost. From that he works out one result. He writes it down, puts the papers back, and draws again. After ten rounds he's tired. The computer isn't.
 > 4 C: "One TRIAL = one random value for EACH input → one NPV"
 
-N030 · Let's put his steps in order. One, build the model of how the profit comes about. Two, give each number its distribution, that is, how likely each value is. Three, draw at random. Four, calculate. And five, do it again and again, till one can draw a picture of all the results.
+N030 · Let's put his steps in order. First build the model of how the profit comes about. Second, give each number its distribution, so how likely each value is. Third, draw at random. Fourth, calculate. And fifth, do it all again thousands of times.
 > 4 C: "1 MODEL · 2 DISTRIBUTIONS and correlations · 3 RANDOM draw · 4 NPV of the trial · 5 REPEAT thousands of times"
 
 N031 · What comes straight after the model?
