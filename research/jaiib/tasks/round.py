@@ -17,9 +17,11 @@ def get(j):
             print('IN  ', j[0], len(F), 'file(s)', sum(f.stat().st_size for f in F), '' if len(F) == 1 else '<- LOOK: parts or copies?')
 def send(j):
     r = run('python3', str(ROOT / 'tools/gemini/handoff.py'), 'task', j[0], 'r1', '--file', j[1], '--pr', '490')
-    if r.returncode == 0: j[3] = 'open'
-    print('SENT' if r.returncode == 0 else 'FAIL', j[0], '' if r.returncode == 0 else r.stderr[-200:])
+    ok = r.returncode == 0; known = 'already has a request without an answer' in r.stderr  # sent by a run that was cut off
+    if ok or known: j[3] = 'open'
+    print('SENT' if ok else 'KNOWN' if known else 'FAIL', j[0], '' if ok or known else r.stderr[-200:])
+save = lambda: Q.write_text('\n'.join('\t'.join(j) for j in J) + '\n')
 with ThreadPoolExecutor(6) as ex:
-    list(ex.map(get, J)); n = sum(j[3] == 'open' for j in J); list(ex.map(send, [j for j in J if j[3] == 'wait'][:max(0, most - n)]))
+    list(ex.map(get, J)); save(); n = sum(j[3] == 'open' for j in J); list(ex.map(send, [j for j in J if j[3] == 'wait'][:max(0, most - n)]))
 Q.write_text('\n'.join('\t'.join(j) for j in J) + '\n')
 print({s: [j[0].replace('JAIIB_', '') for j in J if j[3] == s] for s in ('open', 'wait')})

@@ -15,13 +15,13 @@ if sys.argv[2] == '--check':
         ghost = [(i, at[i]) for i in ids if i in at for n in re.findall(r'\bN\d+\w?\b(?!-)', at[i]) if n not in lines]; out = [(i, at[i][:80]) for i in ids if re.search('left out|not answered', at.get(i, ''), re.I)]
         print(k, len(ids), 'missing', miss, 'no such line', ghost[:10], 'left out', out); bad += len(miss) + len(ghost)
     sys.exit(bool(bad))
-les, rnd = sys.argv[2:4]; steps = tuple(map(int, sys.argv[4].split('-'))) if len(sys.argv) > 4 else None; src = sys.argv[5] if len(sys.argv) > 5 else les
+les, rnd = sys.argv[2:4]; steps = [n for x in sys.argv[4].split(',') for n in range(int(x.split('-')[0]), int(x.split('-')[-1]) + 1)] if len(sys.argv) > 4 else None; src = sys.argv[5] if len(sys.argv) > 5 else les
 plan = '\n'.join(f.read_text() for f in sorted((D / 'plans').glob(f'PLAN_*.md'))); F = {r['fid']: r for r in rd(D / 'facts/facts_all.csv')}; Q = {r['qid']: r for r in rd(D / 'recalls/answers.csv')}; f, q = [], []
 for l in plan.splitlines():
     r = [c.strip() for c in l.strip().strip('`').replace('"', '').split(',')]
     if len(r) < 3 or r[0] != src: continue
     n = re.search(r'\d+', r[1]); n = int(n[0]) if n and r[1].upper() != 'MOVE' else 1
-    if r[1].upper() == 'MOVE' or not steps or steps[0] <= n <= steps[1]:
+    if r[1].upper() == 'MOVE' or not steps or n in steps:
         for i in ' '.join(r[2:]).split(): (f if i in F else q if i in Q else []).append(i)
 f = [i for i in dict.fromkeys(f) if F[i]['check'] != 'drop']; q = list(dict.fromkeys(q)); title = next((r['title'] for r in rd(D / 'course_plan.csv') if r['lesson'] == les), '?')
 name = f'JAIIB_{P}_SCRIPT_{les}'; d = ROOT / f'.cache/jaiib/scripts/{name}'; shutil.rmtree(d, ignore_errors=True); d.mkdir(parents=True)
@@ -35,6 +35,6 @@ story = (D / 'tasks_plan_extra.md').read_text()
 (d / 'story.md').write_text(story)
 for a, b in ((D / f'plans/{les[0]}_status.md', 'status.md'), (T / 'SCRIPT_RULES.md', 'SCRIPT_RULES.md'), (T / 'BEFORE_AFTER.md', 'BEFORE_AFTER.md'), (model, 'model_script.md'), (own if own.exists() else ROOT / 'course/abm/greetings.md', 'greetings.md'), (ROOT / 'tools/gemini/script_check.py', 'script_check.py')): shutil.copy(a, d / b)
 t = (ROOT / 'tools/research/script_task.md').read_text().replace(' Where it says ABM, read this paper; its Sarang Pumps and Vaishali belong to another module.', '')
-for a, b in dict(NAME=name, RND=rnd, LES=les, TITLE=title, PAPER=f'JAIIB {NAME}', NF=len(f), NQ=len(q), STEPS=f'**Only steps {steps[0]} to {steps[1]}**: the other steps are the neighbour class.' if steps else '').items(): t = t.replace('{' + a + '}', str(b))
+for a, b in dict(NAME=name, RND=rnd, LES=les, TITLE=title, PAPER=f'JAIIB {NAME}', NF=len(f), NQ=len(q), STEPS=f'**Only steps {', '.join(map(str, steps))}**: the other steps are the neighbour class.' if steps else '').items(): t = t.replace('{' + a + '}', str(b))
 (d.parent / f'{name}_{rnd}.md').write_text(t); subprocess.run([str(ROOT / 'tools/drive/drive.sh'), 'rclone', 'copy', str(d), f'gd:_gemini/handoff/{name}'], check=True) if '--dry' not in sys.argv else 0
 w = [i for i in f if F[i]['check'] == 'web']; print(name, len(f), 'facts', len(q), 'questions', 'plan', (d / 'plan.md').stat().st_size, 'unproved', w, re.findall(r'\{[A-Z]+\}', t))
