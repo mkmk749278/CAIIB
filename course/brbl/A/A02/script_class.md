@@ -1,9 +1,9 @@
-# A02 · "Who Is the RBI? Birth, Board, and Business" · CLASS EDITION (r1, with cue sheet)
+# A02 · "Who Is the RBI? Birth, Board, and Business" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
+- Status: **LOCKED c4 (24 Dec 2026)**: fourth listen 9 / 9 / 9 / 9
 - Syllabus: A1.3 Reserve Bank of India Act, 1934 (Steps 1–3: establishment, ownership, Preamble, surplus and tax, Central Board, Local Boards, meetings and removal, permitted and prohibited business, SDF, WMA, banker to Governments, Bank Rate).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
-- Story: Kumaradhara Bank (working name), Puttur, Karnataka: Anasuya, Mubina, Vikrant; case: Sharavathi Commercial Bank, Sagar: Kishore, Deepthi, Srinath.
+- Story: Kumaradhara Bank (working name), Puttur, Karnataka: Anasuya, Mubina, Vikrant; case: Kapila Commercial Bank, Karkala.
 - Greeting / goodbye: fresh (checked against greetings.md).
 
 ---
@@ -136,7 +136,7 @@ N030 · The two Government officials have no such clock. They stay as long as th
 
 N031 · Anasuya counts the chairs. One Governor, up to four deputies, then ten, and four, and two. So at the most twenty-one people around one table. When a difficult motion comes up, do all of them vote?
 
-> 1 C: "Central Board voting (s. 8(3)): can everyone vote?" · H: 5 s
+> 1 C: "Central Board voting (s. 8(3)): can everyone vote?" · H: 2 s
 
 N032 · No. The Deputy Governors and the two Government officials may come to every meeting and say what they think. But they have no vote.
 
@@ -172,7 +172,7 @@ N039 · And the one who simply does not come? If a nominated Director, or one fr
 
 N040 · Speaking of meetings, Vikrant asks, how often must this Central Board actually sit together?
 
-> 1 C: "s. 13: how often must the Central Board meet?" · H: 5 s
+> 1 C: "s. 13: how often must the Central Board meet?" · H: 2 s
 
 N041 · At least six times in a year, and at least once in every quarter. The Monetary Policy Committee has a lighter rule, at least four times a year, so keep the two apart.
 
@@ -202,7 +202,7 @@ N044b · Two questions, two answers. For the chairman of a bank you must open th
 
 N045 · Anasuya puts down her coffee cup. Now my favourite question, she says. Suppose Kumaradhara Bank opens next year and parks spare cash with the RBI. Can the RBI pay us interest on a current account, and could my sister's textile firm in Mangaluru borrow directly from the RBI?
 
-> 1 C: "Can RBI pay interest on deposits? · Can RBI lend to a private textile firm?" · H: 8 s
+> 1 C: "Can RBI pay interest on deposits? · Can RBI lend to a private textile firm?" · H: 3 s
 
 N046 · Mubina lays two fingers on the open book. Section seventeen is the green list, she says, the business that the RBI may do. Section nineteen is the red list, the business it may not do.
 
@@ -254,13 +254,13 @@ N057 · For a State it is by agreement only. When a State signs one, the RBI kee
 
 N058 · Vikrant nods. What if the Central Government or a State Government runs short of cash for a few weeks between tax collections? Can the RBI give it a short bridge loan?
 
-> 1 C: "Short-term bridge loan to Governments: WMA" · H: 6 s
+> 1 C: "A short bridge loan to a Government?" · H: 2 s
 
 N059 · Yes, Mubina says. These are called Ways and Means Advances, WMA for short. And they are really short. Each advance must be repaid within three months from the day it was given.
 
 > 1 C: "s. 17(5): Ways and Means Advances (WMA) to Central & State Govts · repayable max 3 months"
 
-N060 · So much for the Governments. Now back to the banks, for one more term from the green side: the Bank Rate. The RBI must publish it. It is the standard rate at which the RBI is ready to buy or rediscount good bills of exchange and other commercial paper.
+N060 · So much for the Governments. Now back to the banks, for one more term from the green side: the Bank Rate. The RBI must publish it. It is the standard rate at which the RBI is ready to buy or rediscount good bills of exchange and other short written promises to pay, called commercial paper.
 
 > 1 C: "s. 49: Bank Rate = standard rate to buy or rediscount eligible bills / commercial paper"
 

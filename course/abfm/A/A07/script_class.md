@@ -32,7 +32,7 @@ N005 · Notice that he does not prevent anything. He accepts that things go wron
 N006 · What is on such a sheet? First the signal, and it must be sharp. Not, if it rains a lot. But, if the bridge is closed for two days. That is the trigger.
 > 2 C: "Plan B needs 1. a TRIGGER: a clear signal (strike, boycott, natural disaster, rate shock)"
 
-N007 · Then what we do at once. The cash comes over Shiggaon, and Vaishali opens two hours a day in the panchayat hall. Then who may say, now. And once a year you try it out, like a fire alarm.
+N007 · Then what we do at once. The cash comes over Shiggaon, and Vaishali opens two hours a day in the panchayat hall. Then who has the authority to say, start now. And once a year you try it out, like a fire alarm.
 > 2 C: "2. immediate actions · 3. who has the authority to start it · 4. test and review"
 
 N008 · That is a lot of work for a sheet which mostly stays in the drawer, says Harsha. True. Most of these plans are never used. The people and the machines that stand ready cost money. So you must weigh it. For the bridge it pays. For snow in Hubballi it does not.
@@ -47,7 +47,7 @@ N010 · It has another good side. When the whole room believes in only one futur
 N011 · Airlines, telephone companies, computer makers live like this all the time. Their world is complicated, and it never stands still. They must adapt again and again.
 > 2 C: "Complex + unstable environment → adaptive, contingent responses"
 
-N012 · And now a word that sounds the same and is something else. Remember the third boss of Ketan, the one who said, it depends. There is no one best way, it depends on the situation. That is the contingency approach, a way to manage. Contingency planning is a sheet in a drawer.
+N012 · And now a word that sounds the same and is something else. You remember Ketan's three old bosses. The third one always said, it depends. There is no one best way, it depends on the situation. That is the contingency approach, a way to manage. Contingency planning is a sheet in a drawer.
 > 2 C: "Contingency APPROACH = theory: no universal rule, it depends · Contingency PLANNING = a ready Plan B"
 
 N013 · A bank branch wants to grow its loans fast. Its manager writes down what he does if interest rates jump, or if business in the town goes down. And his friend says, every branch must be led in another way. Which is which?
@@ -59,13 +59,13 @@ N014 · The manager does contingency planning. His friend speaks for the conting
 
 ## What is coming?
 
-N015 · Vaishali is dry again, and now Ranjani needs a figure. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly.
+N015 · The flood is over, and now Ranjani needs a figure for the next quarter. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly.
 > 3 S: Ranjani: "How many home loans next quarter?"
 
 N016 · How far ahead do you look? There are two rulers, and you should know both. In Indian banking books, short means up to one year. Medium is one to three years. Long is more than that, three to five and beyond.
 > 3 C: "Indian marketing books: SHORT 0-1 year · MEDIUM 1-3 years · LONG over 3-5 years"
 
-N017 · The books on operations count much tighter. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year.
+N017 · The books on operations use much shorter periods. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year.
 > 3 C: "Operations books: under 3 months · 3 months to 2 years · over 2 years"
 
 N018 · Now suppose that you have no old figures. A new product, for example. Then you can only ask people. The quickest way is to put the chiefs around a table, and each one says what he thinks. That is the jury of executive opinion.
@@ -77,7 +77,7 @@ N019 · You know what happens at such a table. The biggest boss speaks first, an
 N020 · You can also ask those who sell. The field officers know their streets, only they are sometimes too cheerful. You can ask the buyers themselves what they want to buy. That works if there are only a few big ones. Or you ask a small part of all the people, a sample.
 > 3 C: "Sales force opinion · buyers' intention survey · statistical sampling"
 
-N021 · Five economists get a letter with the same question. None of them knows who the others are. After a week they see all the answers, and they may change their own. How is this called, and why is it better than a meeting?
+N021 · Five economists get a letter with the same question. None of them knows who the others are. After a week they see all the answers, and they may change their own. What is this method called, and why is it better than a meeting?
 > 3 C: "5 economists, letters, no names, second round → method? · why better than a meeting?" · H: 9 s
 
 N022 · Delphi. Nobody is pushed by a loud voice or a big name.
@@ -92,7 +92,7 @@ N023 · For home loans the region has old figures, month after month. Then you c
 N024 · In such a line of figures, four things are hidden. Every year it is a little more, that is the trend. Before Deepavali it always jumps, that is the season. In good years of the economy it swells, and in bad years it shrinks, over many years. That is the cycle.
 > 4 C: "TREND (long direction) · SEASONALITY (every year at the same time) · CYCLE (ups and downs of business)"
 
-N025 · And then there was the week when the software was down. That comes from nowhere, and it does not come back. That is randomness. The books multiply the four with each other.
+N025 · And then there was the week when the software was down. That comes from nowhere, and it does not come back. That is randomness. The books multiply all four together, and that gives the sales of the month.
 > 4 C: "RANDOMNESS (chance) · model: T × S × C × R"
 
 N026 · If you want to see the trend, you must smooth out the jumps. The simplest way is a moving average. You take the last few months and their average. Next month you drop the oldest and take the new one.
@@ -104,25 +104,25 @@ N027 · May one hundred and five lakh, June one hundred and twenty, July one hun
 N028 · One hundred and twenty lakh.
 > 4 C: "(105 + 120 + 135) ÷ 3 = 360 ÷ 3 = ₹120 lakh"
 
-N029 · But loans are growing, says Harsha, and July should count more than May. Then give each month a weight. May two tenths, June three tenths, July five tenths. Together they must be one.
+N029 · But loans are growing, says Harsha, and July should count more than May. Then give each month a weight. This is the weighted moving average. May zero point two, June zero point three, July zero point five. Together they must be one.
 > 4 C: "WEIGHTED MOVING AVERAGE: weights add up to 1 · May 0.2, June 0.3, July 0.5"
 
-N030 · Do it, month by month, and add.
-> 4 C: "105 × 0.2 + 120 × 0.3 + 135 × 0.5 = ?" · H: 15 s
+N030 · One hundred and five, one hundred and twenty, one hundred and thirty-five. Take each one times its weight, and add.
+> 4 C: "105 × 0.2 + 120 × 0.3 + 135 × 0.5 = ?" · H: 20 s
 
-N031 · One hundred and twenty-four and a half lakh. A little more than before, because July is louder now.
+N031 · One hundred and twenty-four and a half lakh. A little more than before, because July carries more weight now.
 > 4 C: "21 + 36 + 67.5 = ₹124.5 lakh"
 
-N032 · The third way needs only two figures. What really happened last month, and what you had thought before. You mix the two. The share of the new figure is called alpha. For July we had thought one hundred and fifteen, and it was one hundred and thirty-five. Alpha is four tenths.
+N032 · The third way is called exponential smoothing, and it needs only two figures. What really happened last month, and what you had thought before. You mix the two. The share of the new figure is called alpha. For July we had thought one hundred and fifteen, and it was one hundred and thirty-five. Alpha is zero point four.
 > 4 C: "EXPONENTIAL SMOOTHING: new forecast = α × last actual + (1 − α) × last forecast · α = 0.4"
 
-N033 · So four tenths of the real one, and six tenths of the old guess. That gives one hundred and twenty-three. The higher the alpha, the faster you believe the newest month.
+N033 · So zero point four of the real figure, and zero point six of the old guess. That gives one hundred and twenty-three. The higher the alpha, the faster you believe the newest month.
 > 4 C: "0.4 × 135 + 0.6 × 115 = 54 + 69 = ₹123 lakh"
 
-N034 · And at the end of August you look back. How wrong was I? If you take the average of the mistakes, without plus and minus, that is the mean absolute error. If you first square them, and take the root at the end, the big mistakes hurt more. That is the root mean square error.
+N034 · And at the end of August you look back. How wrong was I? If you take the average of the mistakes, ignoring plus and minus, that is the mean absolute error. If you first square them, then take the average, and take the root at the end, the big mistakes hurt more. That is the root mean square error.
 > 4 C: "MAE = average of |error| · RMSE = √(average of error²)"
 
-N035 · And as a percentage of what really came, it is called MAPE. There is one catch. You divide by the real figure. If the real figure is zero in one month, you cannot do it.
+N035 · And as a percentage of what really came, it is called the mean absolute percentage error, MAPE. There is one catch. You divide by the real figure. If the real figure is zero in one month, you cannot do it.
 > 4 C: "MAPE = average of |error ÷ actual| · not when an actual value is zero (sMAPE: a variant, know the name)"
 
 
@@ -140,7 +140,7 @@ N038 · And there are two kinds of decisions. May this customer have his small o
 N039 · Harsha is all for the van. I just feel it, he says. Ketan lifts three fingers. There are three old principles, and the paper is very fond of them. First, say what the problem really is. Is it the road, or is it that these villages never had a bank? This is the principle of definition.
 > 5 C: "1. Principle of DEFINITION: first define the real problem correctly"
 
-N040 · Second, I just feel it is not enough. Bring facts. Who decides from the stomach, or because he wants to be a hero, breaks the principle of evidence.
+N040 · Second, I just feel it is not enough. Bring facts. Whoever decides by gut feeling, or because he wants to be a hero, breaks the principle of evidence.
 > 5 C: "2. Principle of EVIDENCE: decide on facts, not on intuition or heroism"
 
 N041 · And the third has a strange name, so listen well. The principle of identity. The same rain is a problem for Vaishali, and a good season for the farmer. The same fact looks different to different people, and at different times. So look at it through more than one pair of eyes.
@@ -158,7 +158,7 @@ N044 · How does a clean decision run? In six steps, and you do them every time 
 N045 · Some books cut it into seven or eight. The order stays. And it does not end with the choice. The last thing is always to look back.
 > 5 C: "7 or 8 steps in some books, same order · last step: evaluate, learn"
 
-N046 · What do you compare them by? The money, of course. What does it cost, what does it bring, and when is the money back? Then what speaks for it and against it. And how soon can we have it? If all of that stands in the options, take all of the above.
+N046 · What do you compare them by? The money, of course. What does it cost, what does it bring, and when is the money back? Then the advantages and disadvantages. And how soon can we have it? All of these are right, so if the paper lists them, it is all of the above.
 > 5 C: "Criteria: cost, profitability, break-even point · strengths and weaknesses · timing"
 
 
@@ -167,11 +167,11 @@ N046 · What do you compare them by? The money, of course. What does it cost, wh
 N047 · Back to the van. It costs twenty lakh, and that money is gone. If the villages come to it, it brings sixty lakh. If they do not, only fifteen. Vaishali knows her people, and she says, six out of ten that they come.
 > 6 C: "VAN: cost ₹20 lakh · many customers (0.6): ₹60 lakh · few (0.4): ₹15 lakh"
 
-N048 · Now you do what every careful trader does. You weigh each result with its chance. Sixty with six tenths, fifteen with four tenths, and you add them. Then you take away what you paid at the beginning. That is the expected monetary value, EMV.
+N048 · Now you do what every careful trader does. You weigh each result with its chance. Sixty times zero point six, fifteen times zero point four, and you add them. Then you take away what you paid at the beginning. That is the expected monetary value, EMV.
 > 6 C: "EMV = sum of (chance × result) − cost at the start · decision under RISK = chances known"
 
 N049 · What does the van come to?
-> 6 C: "0.6 × 60 + 0.4 × 15 − 20 = ?" · H: 14 s
+> 6 C: "0.6 × 60 + 0.4 × 15 − 20 = ?" · H: 18 s
 
 N050 · Twenty-two lakh.
 > 6 C: "36 + 6 = 42 · 42 − 20 = ₹22 lakh"
@@ -185,10 +185,10 @@ N052 · But what if nobody can tell you the chances? Then this sum does not work
 N053 · The cheerful one looks only at the best case. Forty is more than twenty, so he takes the van. The best of the best, maximax. The careful one looks only at the worst. Ten is better than minus five, so he takes the counter. The best of the worst, maximin. It comes from Wald.
 > 6 C: "MAXIMAX (optimist): best of the best → van 40 · MAXIMIN (Wald, pessimist): best of the worst → counter 10"
 
-N054 · The third one asks, how much would I be sorry afterwards? With the van, if few come, he has minus five and could have had ten. He is sorry for fifteen. With the counter, if many come, he has twenty and could have had forty. He is sorry for twenty.
+N054 · The third one asks, how much would I be sorry afterwards? With the van, if few come, he has minus five and could have had ten. From minus five up to ten the gap is fifteen, so his regret is fifteen. With the counter, if many come, he has twenty and could have had forty. His regret is twenty.
 > 6 C: "Regret: van, few come: 10 − (−5) = 15 · counter, many come: 40 − 20 = 20"
 
-N055 · He wants the smallest sorrow, and that is the van. This is minimax regret, by Savage.
+N055 · He wants the smallest regret, and that is the van. This is minimax regret, by Savage.
 > 6 C: "MINIMAX REGRET (Savage): the smallest of the largest regrets → van"
 
 N056 · Two more by name. Hurwicz stands between the cheerful one and the careful one, and mixes them. And Laplace says, if I know nothing, then every case is equally likely.
@@ -209,7 +209,7 @@ N059 · Ranjani could look at vans for a whole year. There are hundreds. But her
 N060 · So what do we do? We take the first one that is good enough. Not the best in the world, just good enough. This is called satisficing. And it is not lazy. Often it is wise.
 > 7 C: "SATISFICING: choose the FIRST acceptable solution, not the best possible"
 
-N061 · Something else is not wise. Panaji has an app which nobody uses. Fifty lakh are in it already, and it still does not work. So they put in another twenty, because otherwise the fifty would be lost. But the fifty are lost anyway. That is escalation of commitment.
+N061 · Something else is not wise. Our branch in Panaji has an app which nobody uses. Fifty lakh is in it already, and it still does not work. So they put in another twenty, because otherwise the fifty would be lost. But that fifty is lost anyway. That is escalation of commitment.
 > 7 C: "ESCALATION OF COMMITMENT: more money into a failing project, to justify money already spent"
 
 N062 · Would it help to decide in a group? Often yes. Five people know more than one, and they have more ideas. And whoever was part of it also helps to carry it out.
@@ -221,7 +221,7 @@ N063 · But it takes time, and time is money. They may quarrel. One strong perso
 N064 · And the most dangerous thing is a group that likes each other too much. Everybody has a doubt, and nobody says it, because it is so nice and peaceful. That is groupthink.
 > 7 C: "GROUPTHINK: members keep their doubts to themselves, to keep the peace"
 
-N065 · There are two medicines. You ask one person to be against it, on purpose. He looks for every hole. He is the devil's advocate. Or you make two teams, with two opposite views, and you let them fight it out. That is dialectical inquiry.
+N065 · There are two remedies. You ask one person to be against it, on purpose. He looks for every hole. He is the devil's advocate. Or you make two teams, with two opposite views, and you let them fight it out. That is dialectical inquiry.
 > 7 C: "DEVIL'S ADVOCATE: ONE critic · DIALECTICAL INQUIRY: TWO opposing sides debate"
 
 N066 · A committee looks for a printer. The third offer is fine, so they take it and go home. Another one keeps paying for a broken lift, since so much money is in it already. Give me the two names.
@@ -233,7 +233,7 @@ N067 · Satisficing, and escalation of commitment.
 
 ## Case: Aghanashini Commercial Bank, Kumta
 
-N068 · Now for five marks to the coast, to Kumta. Kalpana looks after the money market at the Aghanashini Commercial Bank. Her plan needs calm interest rates. So on a second sheet she has written, if the yield jumps by thirty points in a day, we go into short bills at once.
+N068 · Now a case for five marks, from Kumta on the coast. Kalpana looks after the money market at the Aghanashini Commercial Bank. Her plan needs calm interest rates. So on a second sheet she has written, if the yield jumps by thirty points in a day, we go into short bills at once.
 > 8 C: "Case · Aghanashini Commercial Bank, Kumta · Kalpana · second sheet: 'yield +0.30% in a day → short bills'"
 
 N069 · She has also written to six experts, and none of them knows about the others. After the first round, she sends all the answers back to them, and asks again.
@@ -266,7 +266,7 @@ N077 · Question four. And what is it that keeps Trupti quiet?
 N078 · Groupthink.
 > 8 C: "Groupthink"
 
-N079 · Question five. Kalpana makes two teams. One must fight for the deal, and the other against it. What is this, and how would it be called with only one person?
+N079 · Question five. Kalpana makes two teams. One must fight for the deal, and the other against it. What is this called, and what is it called with only one person?
 > 8 C: "5. Two teams, for and against = ? · one person against = ?" · H: 8 s
 
 N080 · Dialectical inquiry. With one person it would be a devil's advocate.
@@ -275,7 +275,7 @@ N080 · Dialectical inquiry. With one person it would be a devil's advocate.
 
 ## Five before the sun comes out
 
-N081 · Outside, the first blue can be seen over Hubballi. Five short ones.
+N081 · Outside, there is a first patch of blue sky over Hubballi. Five short ones.
 > 9 S: Hubballi, the rain gets thinner
 
 N082 · One. Sales of a shop. One hundred and twenty, one hundred and forty, one hundred and sixty. What is the three-month average?
@@ -290,14 +290,14 @@ N084 · Two. Umbrellas sell well every June. Which of the four parts of a time s
 N085 · Seasonality. It comes back every year.
 > 9 C: "S = Seasonality"
 
-N086 · Three. A forecast for the next nine months. Short, medium or long, in an Indian marketing book?
+N086 · Three. A forecast for the next nine months. Short, medium or long, in an Indian banking book?
 > 9 C: "Q3. 9 months → short, medium or long?" · H: 5 s
 
 N087 · Short. Up to one year.
 > 9 C: "0 to 1 year = short term"
 
 N088 · Four. Somebody opens a savings account by the checklist. Is that a programmed decision or not?
-> 9 C: "Q4. Savings account by the checklist → programmed?" · H: 4 s
+> 9 C: "Q4. Savings account by the checklist → programmed?" · H: 6 s
 
 N089 · Programmed. There is a rule for it.
 > 9 C: "Programmed: routine, SOP"
@@ -311,16 +311,16 @@ N091 · Less time. It takes more.
 
 ## In your head
 
-N092 · Look away from the screen, and go back to the phone call. What should have been on the second sheet?
-> 10 C: "Plan B: what stands on it?" · H: 8 s
+N092 · Look away from the screen, and go back to the phone call. What four things should have been on the second sheet?
+> 10 C: "Plan B: 4 things on it?" · H: 12 s
 
 N093 · A clear signal, what to do at once, and who may start it. And somebody has tried it before.
 > 10 C: "Trigger · actions · authority · testing"
 
-N094 · And from the rain to the van. The three principles, and the six steps?
-> 10 C: "3 principles? · 6 steps?" · H: 14 s
+N094 · And from the rain to the van. What were the six steps of a decision?
+> 10 C: "6 steps of a decision?" · H: 14 s
 
-N095 · Definition, evidence, identity. And the steps: notice it and collect the ways. Compare them and choose one. Do it, and look back.
+N095 · Notice the problem, and collect the options. Compare them, and choose one. Do it, and look back.
 > 10 M: "Plan B: trigger, action, authority | Forecast: ask people (jury, Delphi) or old figures (SMA, WMA, smoothing) | Decide: 3 principles, 6 steps | EMV, maximin, regret | Traps: groupthink, escalation"
 
 N096 · Is there a second sheet in your branch for a day without network? Ask who may start it. If three people give you three names, there is no plan.
