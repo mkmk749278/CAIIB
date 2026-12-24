@@ -1,367 +1,333 @@
-# A07 · "The Monsoon Nobody Planned For: Contingency Planning, Forecasting and Decision Making" · CLASS EDITION (r1, with cue sheet)
+# A07 · "The Monsoon That Nobody Planned For: Plan B, Forecasts and Decisions" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **r1 (24 Dec 2026)** · Gemini r1 · 21 of 21 past questions, 33 of 33 facts
-- Syllabus: A2.7 Contingency planning & scenario planning; A2.8 Forecasting (horizons, qualitative & quantitative methods, SMA/WMA/EMA, error metrics) and Decision making (types, IIBF principles, 6-step rational process, EMV & uncertainty criteria, bounded rationality, biases, groupthink & safeguards).
+- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Syllabus: A2.7, A2.8 — Contingency planning; forecasting and decision making.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
-- Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Kabini Commercial Bank, Udupi (Kalpana, Vinayak, Trupti).
+- Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and Kundgol branch (Vaishali); see `story_A.md`. Case: Aghanashini Commercial Bank, Kumta (Kalpana, Vinayak, Trupti).
 - Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
 
-## Warm-up
 
-N001 · Grey monsoon clouds hang low over Hubballi as Ranjani opens the regional credit target file at Mandovi Bank. The region has signed up for an aggressive retail and small-business loan growth target this quarter.
+## The road is gone
 
-> 1 C: "CAIIB ABFM · Module A · May / June 2027 · Mandovi Bank, Hubballi"
+N001 · Vaishali is still on the phone, and she has to shout. The bridge to Kundgol is under water. The school is closed. Nobody comes to the branch, and the cash van cannot come either. Two hundred and fifty accounts, she says. By when, please?
+> 1 C: "CAIIB Advanced Business and Financial Management · Module A · May / June 2027 · Kundgol: no road, no school, no cash van"
 
-N002 · Harsha taps his phone screen looking worried. What if the monsoon fails across our districts, he asks, or the RBI hikes the repo rate next month? Our entire lending target will collapse overnight.
+N002 · Ranjani looks into the plan. There is nothing about water in it. Harsha looks too, as if a page might be missing. What do we do now, he asks? We begin to think, says Ketan. A bit late.
+> 1 S: the regional plan open on the table: no page about water
 
-> 1 C: "Harsha's worry: What if monsoon fails or repo rate jumps mid-quarter?"
+N003 · That is our class today. What you prepare before the rain comes. How you guess what is coming. And how you decide, when you still do not know enough.
+> 1 C: "Plan B · forecasting · decision making"
 
-N003 · Ketan pours a cup of tea and smiles. Regular planning assumes calm weather, he says. Today we answer three questions: how do we build a ready Plan B before trouble strikes, how do we forecast next quarter's loan demand, and how do we choose wisely without letting senior voices silence the room?
 
-> 1 C: "Today: 1. Contingency & scenario plans · 2. Forecasting · 3. Decision making"
+## Plan B
 
----
+N004 · No plan can stop the rain. So a good planner writes a second sheet beside the first. What if the road is gone? What if the RBI raises the rate? What if the staff go on strike? For each of these he decides now what he will do then. This is contingency planning.
+> 2 C: "CONTINGENCY PLANNING ('what if', Plan B): other courses of action, prepared BEFORE the plan fails"
 
-## Contingency Planning and Scenario Planning
+N005 · Notice that he does not prevent anything. He accepts that things go wrong. But on the bad morning, he does not sit there and discuss. He opens the drawer.
+> 2 C: "Cannot prevent the event · makes the response fast"
 
-N004 · Start with Harsha's worry about a sudden interest-rate hike or monsoon shock. Because ordinary planning cannot prevent unexpected shocks, banks use contingency planning, often called what-if or fallback planning. It prepares alternative courses of action in advance, ready to fire if key assumptions break.
+N006 · What is on such a sheet? First the signal, and it must be sharp. Not, if it rains a lot. But, if the bridge is closed for two days. That is the trigger.
+> 2 C: "Plan B needs 1. a TRIGGER: a clear signal (strike, boycott, natural disaster, rate shock)"
 
-> 1 C: "Contingency planning ('what if' / Plan B): pre-planned fallbacks for shocks"
+N007 · Then what we do at once. The cash comes over Shiggaon, and Vaishali opens two hours a day in the panchayat hall. Then who may say, now. And once a year you try it out, like a fire alarm.
+> 2 C: "2. immediate actions · 3. who has the authority to start it · 4. test and review"
 
-N005 · What switches a contingency plan on? A trigger event such as a strike or boycott, a natural disaster, an interest-rate shift or a sudden regulatory change. Once the trigger fires, managers act immediately without wasting weeks debating from scratch.
+N008 · That is a lot of work for a sheet which mostly stays in the drawer, says Harsha. True. Most of these plans are never used. The people and the machines that stand ready cost money. So you must weigh it. For the bridge it pays. For snow in Hubballi it does not.
+> 2 C: "Limit: rarely used, standby resources cost money → weigh cost against benefit"
 
-> 1 C: "Trigger events -> immediate pre-planned action (rates, disasters, strikes, regulation)"
+N009 · And if many things may change at the same time? The rain, the rate, and a new bank across the road. Then one Plan B is not enough. You paint three or four pictures of the future, a good one, a bad one, a strange one. And you ask how we would live in each. That is scenario planning.
+> 2 C: "SCENARIO PLANNING: several possible futures · many uncertainties at once, or rare events with a big effect"
 
-N006 · Ketan raises a practical point about cost. Most contingency plans are never activated, so a bank must weigh readiness against the cost of keeping standby resources. Still, they are never useless overhead: every good fallback plan defines clear trigger thresholds, immediate actions, activation authority, and periodic drills so it deploys fast.
+N010 · It has another good side. When the whole room believes in only one future, nobody dares to doubt it. With four pictures on the wall, doubting is part of the work.
+> 2 C: "Also: less groupthink around one assumed future · more resilience"
 
-> 1 C: "Cost-benefit trade-off · Must define triggers, actions, authority & drills"
+N011 · Airlines, telephone companies, computer makers live like this all the time. Their world is complicated, and it never stands still. They must adapt again and again.
+> 2 C: "Complex + unstable environment → adaptive, contingent responses"
 
-N007 · What when a bank faces several tangled uncertainties at once, or a rare shock with massive impact? That is where scenario planning steps in. Instead of betting on one single forecast, managers build several plausible futures, which cuts groupthink and builds strategic resilience.
+N012 · And now a word that sounds the same and is something else. Remember the third boss of Ketan, the one who said, it depends. There is no one best way, it depends on the situation. That is the contingency approach, a way to manage. Contingency planning is a sheet in a drawer.
+> 2 C: "Contingency APPROACH = theory: no universal rule, it depends · Contingency PLANNING = a ready Plan B"
 
-> 1 C: "Scenario planning: multiple plausible futures · Cuts groupthink · Builds resilience"
+N013 · A bank branch wants to grow its loans fast. Its manager writes down what he does if interest rates jump, or if business in the town goes down. And his friend says, every branch must be led in another way. Which is which?
+> 2 C: "Steps ready for a jump in interest rates · 'every branch must be led differently' → which is which?" · H: 9 s
 
-N008 · Industries sitting in complex, fast-shifting environments — such as airlines, telecom, aerospace, and computers — rely heavily on these adaptive, contingent responses. Banking faces the same reality whenever rates or regulations swing sharply.
+N014 · The manager does contingency planning. His friend speaks for the contingency approach.
+> 2 C: "Ready steps = contingency planning · 'it depends' = contingency approach"
 
-> 1 C: "Complex-unstable environments: airlines, telecom, aerospace, computers, banking"
 
-N009 · Watch one favourite exam swap, says Ranjani. Do not confuse contingency planning with the contingency approach. Contingency planning is a backup Plan B with triggers. The contingency approach is a management theory saying there are no universal rules — every response depends on the unique situation.
+## What is coming?
 
-> 1 C: "Trap: Contingency PLANNING (Plan B) ≠ Contingency APPROACH (no universal rules)"
+N015 · Vaishali is dry again, and now Ranjani needs a figure. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly.
+> 3 S: Ranjani: "How many home loans next quarter?"
 
-N010 · Quick check at Ranjani's desk. A public sector bank branch designs an aggressive credit growth plan and prepares fallback steps in case interest rates or economic cycles shift sharply. Is that programmed decision-making, contingency approach, or contingency planning?
+N016 · How far ahead do you look? There are two rulers, and you should know both. In Indian banking books, short means up to one year. Medium is one to three years. Long is more than that, three to five and beyond.
+> 3 C: "Indian marketing books: SHORT 0-1 year · MEDIUM 1-3 years · LONG over 3-5 years"
 
-> 1 C: "Check: Fallback steps for rate/cycle shocks -> which planning?" · H: 5 s
+N017 · The books on operations count much tighter. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year.
+> 3 C: "Operations books: under 3 months · 3 months to 2 years · over 2 years"
 
-N011 · Contingency planning. It prepares pre-agreed fallback actions triggered by unexpected interest-rate or macro shocks.
+N018 · Now suppose that you have no old figures. A new product, for example. Then you can only ask people. The quickest way is to put the chiefs around a table, and each one says what he thinks. That is the jury of executive opinion.
+> 3 C: "Qualitative (judgement): JURY OF EXECUTIVE OPINION = the views of top executives together"
 
-> 1 C: "Contingency planning"
+N019 · You know what happens at such a table. The biggest boss speaks first, and then everybody has the same opinion. So somebody had a clever idea. Ask the experts in writing, and without names. Collect the answers, show them around, and ask again. This is the Delphi technique.
+> 3 C: "DELPHI: experts, ANONYMOUS, written answers, several rounds → no pressure from strong voices"
 
----
+N020 · You can also ask those who sell. The field officers know their streets, only they are sometimes too cheerful. You can ask the buyers themselves what they want to buy. That works if there are only a few big ones. Or you ask a small part of all the people, a sample.
+> 3 C: "Sales force opinion · buyers' intention survey · statistical sampling"
 
-## Forecasting Horizons and Qualitative Methods
+N021 · Five economists get a letter with the same question. None of them knows who the others are. After a week they see all the answers, and they may change their own. How is this called, and why is it better than a meeting?
+> 3 C: "5 economists, letters, no names, second round → method? · why better than a meeting?" · H: 9 s
 
-N012 · Before Hubballi can write Plan A or Plan B, Ranjani needs a forecast of next quarter's loan demand. First, check the time horizon, because exam questions draw from two textbook conventions and you must know both.
+N022 · Delphi. Nobody is pushed by a loud voice or a big name.
+> 3 C: "Delphi: anonymous, several rounds"
 
-> 1 C: "Two textbook forecasting horizon conventions"
 
-N013 · Under the operations and management convention, short-term forecasting is under three months, medium-term is three months to two years, and long-term is over two years. Under the Indian sales and marketing convention used in many banking exams, short-term is zero to one year, medium-term is one to three years, and long-term is over three to five years.
+## When you have old figures
 
-> 1 C: "Ops: <3m | 3m–2y | >2y · Indian/IIBF: 0–1y | 1–3y | >3–5y"
+N023 · For home loans the region has old figures, month after month. Then you can let the past run on into the future. The books call it extrapolation. And what you use is a time series, simply figures in the order of time.
+> 4 C: "Quantitative: time series → EXTRAPOLATE the past (moving average, exponential smoothing, trend, regression)"
 
-N014 · How do you forecast when past numbers are scarce, or when you are looking far ahead? You use qualitative methods built on human judgment. The quickest is the jury of executive opinion, which pools the views of top executives — fast and simple, though loud senior voices can dominate the room.
+N024 · In such a line of figures, four things are hidden. Every year it is a little more, that is the trend. Before Deepavali it always jumps, that is the season. In good years of the economy it swells, and in bad years it shrinks, over many years. That is the cycle.
+> 4 C: "TREND (long direction) · SEASONALITY (every year at the same time) · CYCLE (ups and downs of business)"
 
-> 1 C: "Qualitative: Jury of Executive Opinion (fast, but senior voices dominate)"
+N025 · And then there was the week when the software was down. That comes from nowhere, and it does not come back. That is randomness. The books multiply the four with each other.
+> 4 C: "RANDOMNESS (chance) · model: T × S × C × R"
 
-N015 · How do we stop senior voices from steamrolling everyone else? With the Delphi technique. Experts answer written questions anonymously across several rounds without sitting face to face, which wipes out bandwagon bias and group pressure.
+N026 · If you want to see the trend, you must smooth out the jumps. The simplest way is a moving average. You take the last few months and their average. Next month you drop the oldest and take the new one.
+> 4 C: "SIMPLE MOVING AVERAGE = sum of the last n values ÷ n · smooths season and chance"
 
-> 1 C: "Delphi Technique: anonymous written rounds · Eliminates bandwagon bias"
+N027 · May one hundred and five lakh, June one hundred and twenty, July one hundred and thirty-five. What does the three-month average say for August?
+> 4 C: "May 105 · June 120 · July 135 (₹ lakh) → 3-month SMA for August?" · H: 12 s
 
-N016 · Three other qualitative tools appear in the syllabus. Sales force opinion adds up field officers' estimates, though field staff can be overly optimistic or pessimistic. Buyer's survey intentions ask key customers directly, which works best when you serve only a few big clients. And statistical sampling polls a small representative slice.
+N028 · One hundred and twenty lakh.
+> 4 C: "(105 + 120 + 135) ÷ 3 = 360 ÷ 3 = ₹120 lakh"
 
-> 1 C: "Other qualitative: Sales force opinion · Buyer's survey · Statistical sampling"
+N029 · But loans are growing, says Harsha, and July should count more than May. Then give each month a weight. May two tenths, June three tenths, July five tenths. Together they must be one.
+> 4 C: "WEIGHTED MOVING AVERAGE: weights add up to 1 · May 0.2, June 0.3, July 0.5"
 
-N017 · Quick check on horizons. Under the Indian marketing convention commonly tested in banking exams, what period counts as short-term forecasting?
+N030 · Do it, month by month, and add.
+> 4 C: "105 × 0.2 + 120 × 0.3 + 135 × 0.5 = ?" · H: 15 s
 
-> 1 C: "Check: Short-term horizon (Indian/IIBF convention)?" · H: 4 s
+N031 · One hundred and twenty-four and a half lakh. A little more than before, because July is louder now.
+> 4 C: "21 + 36 + 67.5 = ₹124.5 lakh"
 
-N018 · Zero to one year, while the operations convention puts short-term at under three months.
+N032 · The third way needs only two figures. What really happened last month, and what you had thought before. You mix the two. The share of the new figure is called alpha. For July we had thought one hundred and fifteen, and it was one hundred and thirty-five. Alpha is four tenths.
+> 4 C: "EXPONENTIAL SMOOTHING: new forecast = α × last actual + (1 − α) × last forecast · α = 0.4"
 
-> 1 C: "0 to 1 year (Ops: < 3 months)"
+N033 · So four tenths of the real one, and six tenths of the old guess. That gives one hundred and twenty-three. The higher the alpha, the faster you believe the newest month.
+> 4 C: "0.4 × 135 + 0.6 × 115 = 54 + 69 = ₹123 lakh"
 
----
+N034 · And at the end of August you look back. How wrong was I? If you take the average of the mistakes, without plus and minus, that is the mean absolute error. If you first square them, and take the root at the end, the big mistakes hurt more. That is the root mean square error.
+> 4 C: "MAE = average of |error| · RMSE = √(average of error²)"
 
-## Quantitative Time-Series Forecasting and Error Metrics
+N035 · And as a percentage of what really came, it is called MAPE. There is one catch. You divide by the real figure. If the real figure is zero in one month, you cannot do it.
+> 4 C: "MAPE = average of |error ÷ actual| · not when an actual value is zero (sMAPE: a variant, know the name)"
 
-N019 · For next quarter's home loans, Hubballi has years of monthly data. When history exists, we use quantitative time-series extrapolation methods — such as moving averages, exponential smoothing, trend projection, and regression — to project past patterns forward.
 
-> 1 C: "Quantitative extrapolation: Moving average · Exponential smoothing · Regression"
+## Now decide
 
-N020 · Every historical time series breaks into four building blocks: Trend, Seasonality, Cycle, and Randomness. In practice, analysts usually combine them in the multiplicative model, multiplying Trend by Seasonality by Cycle by Randomness.
+N036 · So Ranjani has a figure. But a figure decides nothing. The villages behind the bridge need a bank, also when it rains. Shall we buy a bank van with everything inside? Or rent a small counter on the other side of the river?
+> 5 C: "Bank van or counter across the river?"
 
-> 1 C: "Time series: Trend (T) × Seasonality (S) × Cycle (C) × Randomness (R)"
+N037 · Before that, two questions which they like. Deciding belongs to which function of management? To planning. When you plan, the moment when you choose one way is the heart of it.
+> 5 C: "Decision making is part of PLANNING"
 
-N021 · To see the real trend underneath seasonal spikes and random noise, we smooth the series with a moving average. A Simple Moving Average, or SMA, is simply the arithmetic mean of the most recent actual values, giving equal weight inside the window and zero weight to older months.
+N038 · And there are two kinds of decisions. May this customer have his small overdraft on the salary account? There is a rule for it, and you do it twenty times a week. That is a programmed decision. The van is new. Nobody has a rule for it, and half of the facts are missing. That is a non-programmed one.
+> 5 C: "PROGRAMMED: routine, rule or SOP · NON-PROGRAMMED: new, unstructured, incomplete information, judgement"
 
-> 1 C: "Moving average smooths seasonal/random noise · SMA = equal-weight mean"
+N039 · Harsha is all for the van. I just feel it, he says. Ketan lifts three fingers. There are three old principles, and the paper is very fond of them. First, say what the problem really is. Is it the road, or is it that these villages never had a bank? This is the principle of definition.
+> 5 C: "1. Principle of DEFINITION: first define the real problem correctly"
 
-N022 · Let us work one on the desk right now. Mandovi Bank's home-loan sanctions were one hundred and five lakh in May, one hundred and twenty lakh in June, and one hundred and thirty-five lakh in July. What is the three-month Simple Moving Average forecast for August?
+N040 · Second, I just feel it is not enough. Bring facts. Who decides from the stomach, or because he wants to be a hero, breaks the principle of evidence.
+> 5 C: "2. Principle of EVIDENCE: decide on facts, not on intuition or heroism"
 
-> 1 C: "SMA sum: May 105 · Jun 120 · Jul 135 (₹ lakh) -> Aug?" · H: 6 s
+N041 · And the third has a strange name, so listen well. The principle of identity. The same rain is a problem for Vaishali, and a good season for the farmer. The same fact looks different to different people, and at different times. So look at it through more than one pair of eyes.
+> 5 C: "3. Principle of IDENTITY: the same fact looks different to different people and at different times → weigh many viewpoints"
 
-N023 · One hundred and twenty lakh rupees. Add one hundred and five, one hundred and twenty, and one hundred and thirty-five to get three hundred and sixty, then divide by three to get one hundred and twenty.
+N042 · A manager lends to a new kind of business. The data say no, but he trusts his luck. Another one listens only to his own view and calls it the truth. Which principle does each of them forget?
+> 5 C: "'I trust my luck' · 'There is only my view' → which principles?" · H: 9 s
 
-> 1 C: "(105 + 120 + 135) ÷ 3 = 360 ÷ 3 = ₹120.0 lakh"
+N043 · The first one forgets evidence. The second forgets identity.
+> 5 C: "Evidence · Identity"
 
-N024 · What if last month matters more than three months ago? A Weighted Moving Average, or WMA, gives unequal weights summing to one. Using weights of zero point two for May, zero point three for June, and zero point five for July gives twenty-one plus thirty-six plus sixty-seven point five, which equals one hundred and twenty-four point five lakh rupees.
+N044 · How does a clean decision run? In six steps, and you do them every time when you buy a phone. First you notice that you need one. Then you collect a few. You compare them. You take one. You use it. And after a month you ask yourself, was that right?
+> 5 C: "1 recognise the need · 2 generate alternatives · 3 analyse them · 4 select · 5 implement · 6 evaluate"
 
-> 1 C: "WMA (0.2, 0.3, 0.5): 21 + 36 + 67.5 = ₹124.5 lakh"
+N045 · Some books cut it into seven or eight. The order stays. And it does not end with the choice. The last thing is always to look back.
+> 5 C: "7 or 8 steps in some books, same order · last step: evaluate, learn"
 
-N025 · Exponential smoothing updates the prior forecast using a weight called alpha: alpha times the latest actual plus one minus alpha times the prior forecast. A higher alpha weighs the newest number more heavily. With alpha zero point four, actual July one hundred and thirty-five, and prior forecast one hundred and fifteen, August is one hundred and twenty-three lakh.
+N046 · What do you compare them by? The money, of course. What does it cost, what does it bring, and when is the money back? Then what speaks for it and against it. And how soon can we have it? If all of that stands in the options, take all of the above.
+> 5 C: "Criteria: cost, profitability, break-even point · strengths and weaknesses · timing"
 
-> 1 C: "EMA: α·Actual + (1−α)·Prior = 0.4(135) + 0.6(115) = 54 + 69 = ₹123.0 lakh"
 
-N026 · How do we check how accurate a forecast was? Three core error measures have formulas: Mean Absolute Error averages the unsigned errors, Root Mean Square Error takes the square root of the average squared errors, and Mean Absolute Percentage Error expresses error as a percentage of actuals. A fourth, symmetric MAPE, is known by name.
+## With numbers, and without
 
-> 1 C: "Errors: MAE = mean |e| · RMSE = √(mean e²) · MAPE = mean |e/x| · sMAPE (name)"
+N047 · Back to the van. It costs twenty lakh, and that money is gone. If the villages come to it, it brings sixty lakh. If they do not, only fifteen. Vaishali knows her people, and she says, six out of ten that they come.
+> 6 C: "VAN: cost ₹20 lakh · many customers (0.6): ₹60 lakh · few (0.4): ₹15 lakh"
 
-N027 · Watch one numerical trap on MAPE and symmetric MAPE. Because they divide by the actual value, never use them when actual values include zero or negative numbers, or the formula breaks.
+N048 · Now you do what every careful trader does. You weigh each result with its chance. Sixty with six tenths, fifteen with four tenths, and you add them. Then you take away what you paid at the beginning. That is the expected monetary value, EMV.
+> 6 C: "EMV = sum of (chance × result) − cost at the start · decision under RISK = chances known"
 
-> 1 C: "Trap: Never use MAPE/sMAPE when actual values are 0 or negative"
+N049 · What does the van come to?
+> 6 C: "0.6 × 60 + 0.4 × 15 − 20 = ?" · H: 14 s
 
----
+N050 · Twenty-two lakh.
+> 6 C: "36 + 6 = 42 · 42 − 20 = ₹22 lakh"
 
-## Decision Types and the Three Principles of Decision Making
+N051 · The small counter costs nothing at the beginning. It brings twenty lakh if many come, and ten if few come. That makes sixteen. So the van wins, twenty-two against sixteen. And if Harsha had forgotten the twenty lakh for buying it, he would have said forty-two.
+> 6 C: "COUNTER: 0.6 × 20 + 0.4 × 10 = 12 + 4 = ₹16 lakh · van ₹22 lakh → van"
 
-N028 · Forecasts give numbers, says Ranjani, not choices. Next, the Hubballi office must decide whether to upgrade its Loan Origination software or keep the old one. Remember this exam favourite first: decision making is a core part of the Planning function.
+N052 · But what if nobody can tell you the chances? Then this sum does not work, and you need a rule. Put down what is left after the cost. The van leaves forty in the good case. In the bad case you lose five. The counter leaves twenty or ten.
+> 6 C: "No chances known = UNCERTAINTY · Van: +40 / −5 · Counter: +20 / +10 (₹ lakh)"
 
-> 1 C: "Decision making = part of the PLANNING function"
+N053 · The cheerful one looks only at the best case. Forty is more than twenty, so he takes the van. The best of the best, maximax. The careful one looks only at the worst. Ten is better than minus five, so he takes the counter. The best of the worst, maximin. It comes from Wald.
+> 6 C: "MAXIMAX (optimist): best of the best → van 40 · MAXIMIN (Wald, pessimist): best of the worst → counter 10"
 
-N029 · Managerial decisions split into two types. Programmed decisions are routine and repetitive, settled by clear rules and standard operating procedures, like approving a standard salary-account overdraft. Nonprogrammed decisions are novel and unstructured, with incomplete information and unclear criteria, requiring real managerial judgment — like buying new lending software.
+N054 · The third one asks, how much would I be sorry afterwards? With the van, if few come, he has minus five and could have had ten. He is sorry for fifteen. With the counter, if many come, he has twenty and could have had forty. He is sorry for twenty.
+> 6 C: "Regret: van, few come: 10 − (−5) = 15 · counter, many come: 40 − 20 = 20"
 
-> 1 C: "Programmed (routine, SOP rules) vs Nonprogrammed (novel, unstructured, judgment)"
+N055 · He wants the smallest sorrow, and that is the van. This is minimax regret, by Savage.
+> 6 C: "MINIMAX REGRET (Savage): the smallest of the largest regrets → van"
 
-N030 · Before anyone votes on the software, Ketan writes three classic principles of decision making on the board. First is the Principle of Definition: you cannot make a logical decision until you define the real problem accurately.
+N056 · Two more by name. Hurwicz stands between the cheerful one and the careful one, and mixes them. And Laplace says, if I know nothing, then every case is equally likely.
+> 6 C: "HURWICZ: mix of best and worst (α = optimism) · LAPLACE: all cases equally likely"
 
-> 1 C: "1. Principle of Definition: define the real problem first"
+N057 · So maximin looks at the money which you get. Minimax regret looks at the money which you miss. And now you. A bank does not know the chances, and it wants to be safe even in the worst case. Which rule?
+> 6 C: "Chances unknown · wants the best result in the worst case → rule?" · H: 7 s
 
-N031 · Second is the Principle of Evidence: every sound decision must rest on verifiable facts and data, never on hasty intuition or personal heroism. If a manager rejects data and decides purely on gut feel, he violates the Principle of Evidence.
+N058 · Maximin.
+> 6 C: "Maximin (Wald)"
 
-> 1 C: "2. Principle of Evidence: verifiable facts & data (NOT gut feel or heroism)"
 
-N032 · Third — and tested repeatedly in past papers — is the Principle of Identity. Every person holds a different outlook and viewpoint on the same fact depending on their perspective and timing. So a manager must examine multiple viewpoints before deciding.
+## People decide, not calculators
 
-> 1 C: "3. Principle of Identity: same fact looks different by perspective & time"
+N059 · Ranjani could look at vans for a whole year. There are hundreds. But her head is only one head, and her day has only so many hours. Herbert Simon called this bounded rationality. We want to be reasonable, and we can be so only within limits.
+> 7 C: "BOUNDED RATIONALITY (Herbert Simon): limited mind, time and information"
 
-N033 · Quick check on those two principles. A branch head ignores historical default data and sanctions a risky scheme purely on personal confidence. Which principle did he break? And what does the Principle of Identity remind him to do?
+N060 · So what do we do? We take the first one that is good enough. Not the best in the world, just good enough. This is called satisficing. And it is not lazy. Often it is wise.
+> 7 C: "SATISFICING: choose the FIRST acceptable solution, not the best possible"
 
-> 1 C: "Check: Gut-feel decision violates which principle? · What is Identity?" · H: 6 s
+N061 · Something else is not wise. Panaji has an app which nobody uses. Fifty lakh are in it already, and it still does not work. So they put in another twenty, because otherwise the fifty would be lost. But the fifty are lost anyway. That is escalation of commitment.
+> 7 C: "ESCALATION OF COMMITMENT: more money into a failing project, to justify money already spent"
 
-N034 · Deciding on gut feel violates the Principle of Evidence. The Principle of Identity reminds him that different people see the same fact differently, so he must weigh diverse viewpoints.
+N062 · Would it help to decide in a group? Often yes. Five people know more than one, and they have more ideas. And whoever was part of it also helps to carry it out.
+> 7 C: "Group, advantages: more knowledge and views · more options (brainstorming) · less personal bias · commitment, team spirit"
 
-> 1 C: "Evidence (needs data) · Identity (weigh different viewpoints)"
+N063 · But it takes time, and time is money. They may quarrel. One strong person may talk everybody down. If the paper lists the good sides of a group, and time and cost are among them, that one is wrong.
+> 7 C: "Group, disadvantages: TIME and COST · conflict · dominant members · groupthink"
 
----
+N064 · And the most dangerous thing is a group that likes each other too much. Everybody has a doubt, and nobody says it, because it is so nice and peaceful. That is groupthink.
+> 7 C: "GROUPTHINK: members keep their doubts to themselves, to keep the peace"
 
-## The Six Rational Steps and Evaluation Criteria
+N065 · There are two medicines. You ask one person to be against it, on purpose. He looks for every hole. He is the devil's advocate. Or you make two teams, with two opposite views, and you let them fight it out. That is dialectical inquiry.
+> 7 C: "DEVIL'S ADVOCATE: ONE critic · DIALECTICAL INQUIRY: TWO opposing sides debate"
 
-N035 · Now Ranjani walks the team through the rational decision-making process in strict sequence. There are six core steps. Step one: recognise that a decision needs to be made. Step two: generate multiple alternatives. Step three: analyse and assess those alternatives.
+N066 · A committee looks for a printer. The third offer is fine, so they take it and go home. Another one keeps paying for a broken lift, since so much money is in it already. Give me the two names.
+> 7 C: "Third offer is fine, go home · broken lift, keep paying → names?" · H: 8 s
 
-> 1 C: "Rational steps 1–3: 1. Recognise need · 2. Generate alternatives · 3. Analyse"
+N067 · Satisficing, and escalation of commitment.
+> 7 C: "Satisficing · escalation of commitment"
 
-N036 · Step four: select the best alternative. Step five: implement the chosen alternative. And step six: evaluate its effectiveness through feedback. Note that some Indian textbooks split step one or step three to list seven or eight steps, but decision making never stops at selection — implementation and evaluation matter too.
 
-> 1 C: "Steps 4–6: 4. Select · 5. Implement · 6. Evaluate feedback (some texts: 7–8 steps)"
+## Case: Aghanashini Commercial Bank, Kumta
 
-N037 · When the team weighs alternatives at step three, what yardsticks do they use? Not just rupees. They check financial criteria like cost, profitability, break-even point, and the risk-return trade-off, alongside qualitative strengths and weaknesses, and timing or implementation horizon.
+N068 · Now for five marks to the coast, to Kumta. Kalpana looks after the money market at the Aghanashini Commercial Bank. Her plan needs calm interest rates. So on a second sheet she has written, if the yield jumps by thirty points in a day, we go into short bills at once.
+> 8 C: "Case · Aghanashini Commercial Bank, Kumta · Kalpana · second sheet: 'yield +0.30% in a day → short bills'"
 
-> 1 C: "Evaluation criteria: Financial (cost, profit, BEP, risk-return) · Pros/cons · Timing"
+N069 · She has also written to six experts, and none of them knows about the others. After the first round, she sends all the answers back to them, and asks again.
+> 8 C: "6 experts · in writing · no names · 2 rounds"
 
----
+N070 · Then her team meets. Vinayak wants a certain deal. Do not show me tables, he says, I have a nose for this. Young Trupti sees that something is wrong with it. But it is such a nice team, and she says nothing.
+> 8 C: "Vinayak: 'I have a nose for this' · Trupti: silent, to keep the peace"
 
-## Decisions Under Risk and Complete Uncertainty
+N071 · Question one. What is the second sheet called? And what do you call the thirty points on it?
+> 8 C: "1. Second sheet = ? · 30 points in a day = ?" · H: 7 s
 
-N038 · Because future loan demand is uncertain, Harsha puts numbers on the software upgrade using a decision tree. When probabilities are known, that is decision making under risk, and we compute Net Expected Monetary Value: multiply each payoff by its probability, add them up, and subtract any upfront non-refundable setup cost.
+N072 · Contingency planning. The thirty points are the trigger.
+> 8 C: "Contingency plan · trigger event"
 
-> 1 C: "Under Risk (probabilities known): Net EMV = Σ(p × Payoff) − upfront setup cost"
+N073 · Question two. The six letters. Which method is that? And would it still be the same if all six sat in one room?
+> 8 C: "2. Method? · all six in one room = ?" · H: 8 s
 
-N039 · Watch how that works for Hubballi's software upgrade. Upfront non-refundable cost is twenty lakh rupees. High demand at zero point six probability pays sixty lakh; low demand at zero point four pays fifteen lakh. Gross expected value is thirty-six plus six, or forty-two lakh; subtract twenty lakh cost to get a Net EMV of twenty-two lakh.
+N074 · Delphi. In one room it would lose the point of it, because everybody would hear the strongest voice.
+> 8 C: "Delphi: anonymity · face to face → close to a jury of opinion"
 
-> 1 C: "Upgrade LOS: (0.6×60 + 0.4×15) − 20 = 42 − 20 = ₹22.0 lakh Net EMV"
+N075 · Question three. Vinayak and his nose. Which principle?
+> 8 C: "3. Vinayak breaks the principle of …?" · H: 5 s
 
-N040 · Staying with the old system costs zero upfront and pays twenty-five lakh in high demand or ten lakh in low demand, giving fifteen plus four, or nineteen lakh Net EMV. Because twenty-two lakh beats nineteen lakh, Hubballi picks the upgrade. Never forget to subtract the upfront cost.
+N076 · Evidence.
+> 8 C: "Principle of Evidence"
 
-> 1 C: "Status quo: 0.6×25 + 0.4×10 = ₹19.0 lakh -> Choose Upgrade (₹22L > ₹19L)"
+N077 · Question four. And what is it that keeps Trupti quiet?
+> 8 C: "4. Trupti's silence = ?" · H: 5 s
 
-N041 · What if nobody knows the probabilities at all? That is complete uncertainty, and five classic rules apply. Maximax is the optimist's rule: pick the best of the best payoffs. Maximin, by Wald, is the pessimist's rule: pick the best of the worst payoffs.
+N078 · Groupthink.
+> 8 C: "Groupthink"
 
-> 1 C: "Uncertainty: Maximax (best of best) · Maximin/Wald (best of worst)"
+N079 · Question five. Kalpana makes two teams. One must fight for the deal, and the other against it. What is this, and how would it be called with only one person?
+> 8 C: "5. Two teams, for and against = ? · one person against = ?" · H: 8 s
 
-N042 · Third is Minimax Regret, by Savage: calculate your missed-opportunity loss in each state, then choose the option with the smallest worst regret. Fourth is Hurwicz, blending best and worst using an optimism weight alpha. Fifth is Laplace, giving every state equal probability.
+N080 · Dialectical inquiry. With one person it would be a devil's advocate.
+> 8 C: "Dialectical inquiry · devil's advocate"
 
-> 1 C: "Minimax Regret/Savage (lowest max regret) · Hurwicz (weighted α) · Laplace (equal prob)"
 
-N043 · Keep Maximin and Minimax Regret cleanly apart. Maximin looks directly at payoffs and picks the safest worst payoff. Minimax Regret looks at opportunity loss and minimises the worst regret.
+## Five before the sun comes out
 
-> 1 C: "Trap: Maximin = payoffs · Minimax Regret = opportunity loss"
+N081 · Outside, the first blue can be seen over Hubballi. Five short ones.
+> 9 S: Hubballi, the rain gets thinner
 
----
+N082 · One. Sales of a shop. One hundred and twenty, one hundred and forty, one hundred and sixty. What is the three-month average?
+> 9 C: "Q1. 120 · 140 · 160 → SMA?" · H: 9 s
 
-## Human Limits, Biases and Group Safeguards
+N083 · One hundred and forty.
+> 9 C: "420 ÷ 3 = 140"
 
-N044 · Even with clean math on the whiteboard, real bank committees stumble over human limits. Economist Herbert Simon called this bounded rationality: human minds and time are limited, so managers can never examine every possible option or consequence in a complex problem.
+N084 · Two. Umbrellas sell well every June. Which of the four parts of a time series is that?
+> 9 C: "Q2. Umbrellas every June → T, S, C or R?" · H: 5 s
 
-> 1 C: "Bounded rationality (Herbert Simon): cognitive & time limits"
+N085 · Seasonality. It comes back every year.
+> 9 C: "S = Seasonality"
 
-N045 · Because of bounded rationality, managers often practise satisficing — choosing the first acceptable, good-enough solution rather than spending extra effort chasing the absolute optimum. It is a practical shortcut under limits, not mere carelessness.
+N086 · Three. A forecast for the next nine months. Short, medium or long, in an Indian marketing book?
+> 9 C: "Q3. 9 months → short, medium or long?" · H: 5 s
 
-> 1 C: "Satisficing: picking the FIRST acceptable ('good enough') option"
+N087 · Short. Up to one year.
+> 9 C: "0 to 1 year = short term"
 
-N046 · Contrast satisficing with a dangerous opposite bias: Escalation of Commitment. While satisficing stops early, escalation of commitment refuses to quit — pouring more time and money into a failing project just to justify past sunk costs even as losses mount.
+N088 · Four. Somebody opens a savings account by the checklist. Is that a programmed decision or not?
+> 9 C: "Q4. Savings account by the checklist → programmed?" · H: 4 s
 
-> 1 C: "Escalation of Commitment: pouring more money into a failing project (sunk costs)"
+N089 · Programmed. There is a rule for it.
+> 9 C: "Programmed: routine, SOP"
 
-N047 · Now Ranjani calls all four department heads together to decide as a group. Group decision making brings real advantages: diverse views and unique knowledge, more options through brainstorming, lower individual bias, and stronger understanding and team spirit behind the final choice.
+N090 · Five. More ideas, more team spirit, less time. Which of these is not a good side of deciding in a group?
+> 9 C: "Q5. More ideas · team spirit · less time → which is false?" · H: 6 s
 
-> 1 C: "Group advantages: Diverse views · Brainstorming · Less bias · Commitment/team spirit"
+N091 · Less time. It takes more.
+> 9 C: "Time and cost = disadvantage"
 
-N048 · Yet group decisions carry clear disadvantages too. They take extra time and cost — a classic exam trap where examiners sneak time and cost into a list of advantages. Groups also risk getting stuck in conflict, letting dominant members silence others, and falling into groupthink.
 
-> 1 C: "Group disadvantages: Extra TIME & COST · Conflict · Dominant voices · Groupthink"
+## In your head
 
-N049 · What is groupthink? It happens when a tightly knit, low-diversity team suppresses doubts and objections just to keep the peace and avoid upsetting the group.
+N092 · Look away from the screen, and go back to the phone call. What should have been on the second sheet?
+> 10 C: "Plan B: what stands on it?" · H: 8 s
 
-> 1 C: "Groupthink: suppressing dissent to preserve harmony"
+N093 · A clear signal, what to do at once, and who may start it. And somebody has tried it before.
+> 10 C: "Trigger · actions · authority · testing"
 
-N050 · Two proven safeguards break groupthink. First, a Devil's Advocate is one assigned critic who deliberately challenges assumptions and exposes weak logic. Second, Dialectical Inquiry splits the room into two opposing camps that debate competing sets of assumptions and recommendations.
+N094 · And from the rain to the van. The three principles, and the six steps?
+> 10 C: "3 principles? · 6 steps?" · H: 14 s
 
-> 1 C: "Safeguards: Devil's Advocate (1 critic) vs Dialectical Inquiry (2 opposing camps)"
+N095 · Definition, evidence, identity. And the steps: notice it and collect the ways. Compare them and choose one. Do it, and look back.
+> 10 M: "Plan B: trigger, action, authority | Forecast: ask people (jury, Delphi) or old figures (SMA, WMA, smoothing) | Decide: 3 principles, 6 steps | EMV, maximin, regret | Traps: groupthink, escalation"
 
-N051 · Quick check before we leave Hubballi. A committee stops searching after finding the first acceptable vendor, while another committee keeps funding a broken app because it already spent fifty lakh on it. Name both behaviours.
+N096 · Is there a second sheet in your branch for a day without network? Ask who may start it. If three people give you three names, there is no plan.
+> 10 C: "Your task: no network for a day · who starts Plan B?"
 
-> 1 C: "Check: First acceptable vendor vs funding a broken app -> names?" · H: 5 s
+N097 · The van is ordered. It is blue. Harsha walks around it twice. And who drives it, he asks? Who counts the cash, and whom do they call when something breaks?
+> 10 S: the blue bank van in the yard
 
-N052 · Picking the first acceptable vendor is satisficing. Continuing to fund a broken app to justify sunk money is escalation of commitment.
-
-> 1 C: "Satisficing · Escalation of Commitment"
-
----
-
-## Case Study: Kabini Commercial Bank, Udupi
-
-N053 · Now a five-mark case from another bank. At Kabini Commercial Bank in Udupi, Treasury Head Kalpana sets a bold bond-trading target assuming steady interest rates. Because an unexpected RBI policy shift could move yields overnight, she prepares a pre-approved Plan B with exact yield triggers to shift quickly into short-term bills.
-
-> 1 C: "Case: Kabini Commercial Bank, Udupi · Kalpana: yield-triggered Plan B"
-
-N054 · Next, Kalpana asks five outside economists to send anonymous written rate forecasts across two rounds instead of sitting in one room. When picking a hedging tool, Chief Dealer Vinayak insists on trusting his gut feel over past data, while junior analyst Trupti stays silent to keep peace in the team. Answer five questions.
-
-> 1 C: "5 anonymous economists · Vinayak: gut feel · Trupti: stays quiet for peace"
-
-N055 · Question one. What type of planning is Kalpana's pre-approved Plan B with exact yield triggers?
-
-> 1 C: "Q1: Pre-approved Plan B with yield triggers -> what planning?" · H: 4 s
-
-N056 · Contingency planning, because it prepares fallback actions activated immediately by trigger events.
-
-> 1 C: "A1: Contingency planning"
-
-N057 · Question two. Which qualitative forecasting method did Kalpana use with the five economists, and why does it beat a Jury of Executive Opinion?
-
-> 1 C: "Q2: Anonymous written rounds -> which method & why better?" · H: 5 s
-
-N058 · The Delphi technique. Anonymous written rounds remove bandwagon bias and stop dominant senior voices from steering the group.
-
-> 1 C: "A2: Delphi technique (anonymity eliminates bandwagon bias)"
-
-N059 · Question three. Which decision-making principle did Chief Dealer Vinayak break by relying purely on gut feel instead of data?
-
-> 1 C: "Q3: Gut feel over data violates which principle?" · H: 4 s
-
-N060 · The Principle of Evidence, which requires decisions to rest on verifiable facts and data.
-
-> 1 C: "A3: Principle of Evidence"
-
-N061 · Question four. What group phenomenon explains why junior analyst Trupti kept quiet to avoid upsetting the desk?
-
-> 1 C: "Q4: Staying quiet to keep peace -> what phenomenon?" · H: 4 s
-
-N062 · Groupthink — suppressing genuine concerns to preserve harmony in a cohesive group.
-
-> 1 C: "A4: Groupthink"
-
-N063 · Question five. If Kalpana splits her desk into two opposing teams to debate rival assumptions before voting on the hedge, which safeguard is she using?
-
-> 1 C: "Q5: Two opposing camps debating assumptions -> which safeguard?" · H: 5 s
-
-N064 · Dialectical inquiry, which uses two opposing camps, unlike a single Devil's Advocate.
-
-> 1 C: "A5: Dialectical inquiry (2 opposing camps)"
-
----
-
-## Five Quick Exam Questions
-
-N065 · Five short questions now on points the Udupi case did not touch. One. Name the four components of a time series in quantitative forecasting.
-
-> 1 C: "1. Four components of a time series?" · H: 5 s
-
-N066 · Trend, Seasonality, Cycle, and Randomness, usually multiplied together as T times S times C times R.
-
-> 1 C: "Trend (T) · Seasonality (S) · Cycle (C) · Randomness (R)"
-
-N067 · Two. Decision making is part of which core management function?
-
-> 1 C: "2. Decision making belongs to which management function?" · H: 4 s
-
-N068 · Planning. Selecting an alternative is the real point of decision making inside the planning process.
-
-> 1 C: "Planning"
-
-N069 · Three. What does the Principle of Identity tell a manager to remember when taking a decision?
-
-> 1 C: "3. What is the Principle of Identity?" · H: 5 s
-
-N070 · That every person holds a different outlook and viewpoint on the same fact depending on perspective and time, so you must weigh multiple viewpoints.
-
-> 1 C: "Different people see the same fact differently -> weigh multiple viewpoints"
-
-N071 · Four. In a question on group decision making, is extra time and cost an advantage or a disadvantage?
-
-> 1 C: "4. Extra time & cost in group decisions: advantage or disadvantage?" · H: 4 s
-
-N072 · A disadvantage, alongside conflict, dominant voices, and groupthink.
-
-> 1 C: "Disadvantage"
-
-N073 · Five. Under complete uncertainty with no probabilities, which rule chooses the option with the best worst payoff, and which one minimises the worst opportunity loss?
-
-> 1 C: "5. Best worst payoff vs lowest max opportunity loss?" · H: 5 s
-
-N074 · Maximin by Wald picks the best worst payoff, while Minimax Regret by Savage minimises the maximum opportunity loss.
-
-> 1 C: "Maximin (Wald) = payoffs · Minimax Regret (Savage) = opportunity loss"
-
----
-
-## From memory
-
-N075 · Close your eyes for ten seconds and walk through the six sequential steps of rational decision making in order, from spotting the need to checking the result.
-
-> 1 C: "Six rational steps in order?" · H: 10 s
-
-N076 · Recognise the need, generate alternatives, analyse them, select one, implement it, and evaluate its effectiveness.
-
-> 1 C: "1. Recognise · 2. Generate · 3. Analyse · 4. Select · 5. Implement · 6. Evaluate"
-
-N077 · So now the monsoon clouds outside Hubballi look far less frightening. You have Plan B and scenarios ready before shocks hit. You can forecast with qualitative panels or moving averages and check accuracy. And you can make rational, data-backed decisions while guarding your committee against biases and groupthink.
-
-> 1 M: centre "Contingency, Forecasting & Decisions" · "Contingency & Scenarios: Trigger-activated Plan B; cost-benefit & drills; Scenario = multiple futures; Approach = no universal rules" · "Forecasting: Ops (<3m/3m–2y/>2y) vs Indian (0–1y/1–3y/>3–5y); Qualitative (Jury, Delphi anonymous, sales force, buyer survey); Quantitative (T×S×C×R, SMA, WMA, EMA); Errors (MAE, RMSE, MAPE, sMAPE)" · "Decision Basics: Part of Planning; Programmed vs Nonprogrammed; IIBF (Definition, Evidence, Identity); 6 steps; Financial/qualitative/timing criteria" · "Risk & Uncertainty: Net EMV minus upfront cost; Maximax, Maximin (Wald), Minimax Regret (Savage), Hurwicz, Laplace" · "Biases & Groups: Bounded rationality (Simon), Satisficing, Escalation of Commitment; Group pros vs time/cost & Groupthink; Devil's Advocate (1) vs Dialectical Inquiry (2)"
-
-N078 · One question to carry back to your branch before next class. Now that Hubballi has a forecast, a fallback Plan B, and a chosen lending upgrade, how should Ranjani split the work into tasks, group them into departments, assign duties, and draw clear reporting lines so the plan actually runs?
-
-> 1 C: "Homework: How to split tasks, group departments & set reporting lines?"
-
-N079 · Rain finally taps the glass in Hubballi as Ranjani pins the one-page contingency trigger sheet above her desk, ready to build the team structure that will carry it out next time.
-
-> 1 C: "Next: Organising — who does what (A08)"
+N098 · Nobody has an answer, and all three of them look at each other. Then that is our work for next time, says Ranjani. Who does what.
+> 10 C: "Next time: who does what"

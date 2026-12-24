@@ -1,449 +1,327 @@
-# A08 · "Organising: Meaning, Stages, Process and Principles" · CLASS EDITION (r1, with cue sheet)
+# A08 · "Who Does What: Organising, Departments, Authority and Span" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **r1 (24 Dec 2026)** · Full class covering A3.1–A3.5 · 23 of 23 past questions, 55 of 55 facts
-- Syllabus: A3.1–A3.5 Meaning and importance of organising, Allen and Haimann definitions, differentiation and integration, four sequential stages, Drucker's three analyses, departmentation bases and functional vs divisional structures, delegation vs decentralisation, core organising principles, span of control, and Graicunas's formula.
-- Rule / Edition note (opening card): "CAIIB Advanced Business & Financial Management · Module A · May / June 2027".
-- Story: Mandovi Bank, Hubballi Regional Office: Ranjani (regional head), Harsha (young officer), Ketan (senior officer). Case: Subarnarekha Commercial Bank, Jamshedpur: Mitali (operations head), Pranab (tech lead), Soumya (credit lead), Tapan (regional supervisor).
-- Greeting / goodbye: fresh for A08.
+- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Syllabus: A3.1 to A3.5 — Organising: meaning, importance, stages, departmentation, principles.
+- Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
+- Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and the bank van (Basavaraj, Shilpa); see `story_A.md`. Case: Malaprabha Commercial Bank, Gokak (Rukmini, Arvind, Zubeda).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
 
-## Warm-up
 
-N001 · Welcome back to the Hubballi Regional Office of Mandovi Bank. A fresh approval letter from Panaji sits on Ranjani's table: the digital-lending plan is cleared, and Hubballi must launch a brand-new Digital Lending Cell.
+## The blue van
 
-> 1 C: "CAIIB ABFM · Module A · May / June 2027 · Hubballi Regional Office"
+N001 · The van stands in the yard at Hubballi with a full tank, and it goes nowhere. Basavaraj, the driver, sits on the step and eats a banana. Shilpa has the keys of the cash box. Both of them wait for somebody to say something.
+> 1 C: "CAIIB Advanced Business and Financial Management · Module A · May / June 2027 · a van, a driver, a cash officer"
 
-N002 · Harsha pulls out a marker right away. Planning is done, he says, so let us just call five officers and start sanctioning loans today.
+N002 · We have a plan, says Harsha. We have money, a van and two good people. What is missing? Ketan looks at the banana. That somebody has put them together, he says. This is what we call organising.
+> 1 C: "People + money + things + plan … and nobody has put them together"
 
-> 1 C: "Harsha: 'Planning is over — let us just start!'"
+N003 · Organising means that you take the work apart, give each part to somebody, and tie the parts together again. In the end everybody knows what he does, whom he asks, and who decides.
+> 1 C: "ORGANISING: group the work, give out duties and authority, connect people → tasks, reporting lines, decisions"
 
-N003 · Ketan pours tea without looking up. And when two officers check the same borrower while nobody checks the security, who answers to Panaji?
+N004 · This one sentence brings marks in nearly every exam. They write, task management, reporting structure and decision making, which function of management is that? It sounds like planning. It is organising.
+> 1 C: "'Task management, reporting structure, decision making' = ORGANISING (not planning, not controlling)"
 
-> 1 C: "Ketan: 'Without structure, two check the same file and nobody checks the security'"
+N005 · Two writers have put it into definitions, and you should know them by their colour. Louis Allen has three pairs. Find the work and group it. Give out responsibility and authority. Make the relationships.
+> 1 C: "Louis ALLEN: identify and group work · define and delegate responsibility and authority · establish relationships"
 
-N004 · Ranjani smiles and lays a blank sheet on the table. That is the exact job between planning and action, she says. Today we turn a plan into a working structure: who does what, who reports to whom, and how many officers one supervisor can safely manage.
+N006 · Theo Haimann is shorter. He groups the activities of the enterprise, and then he sets up who has authority over whom.
+> 1 C: "Theo HAIMANN: define and group activities · establish authority relationships among them"
 
-> 1 C: "Today: Organising — tasks, teams, reporting lines, authority & span of control" · H: 3 s
 
-## What organising means, and why structure matters
+## Four steps in the yard
 
-N005 · Before drawing a single box on that sheet, Harsha asks what the word organising actually covers. In past exams, this very question has appeared again and again under different phrasing.
+N007 · Ranjani takes a piece of chalk and goes out to the van. So what must be done here on one day? She writes on the ground. Drive. Count the cash in the morning. Open accounts. Take loan papers. Wash the van. She does not ask who. She only cuts the work into pieces.
+> 2 C: "Step 1: IDENTIFY and DIVIDE the work"
 
-> 1 C: "What does Organising actually cover?"
+N008 · Then she draws circles. Counting and paying out belong together. Accounts and loan papers belong together. Driving and washing too. Things of one kind come into one group. That is departmentation.
+> 2 C: "Step 2: DEPARTMENTATION: group similar activities"
 
-N006 · Organising establishes an organisational structure: a system that groups, connects, and coordinates work activities, sets reporting lines, and fixes decision-making authority so goals get done.
+N009 · Now the names. Basavaraj can drive, and Shilpa is good with cash. Who is good with people? A young man from Kundgol, he speaks with everybody. Each one gets what he can do.
+> 2 C: "Step 3: ASSIGN DUTIES by skill and ability"
 
-> 1 C: "Organising = task management + reporting structure + decision-making authority"
+N010 · And last, a line. If the cash does not agree, whom does Shilpa call? Vaishali in Kundgol. And whom does Vaishali call? Ranjani. Now each of them knows who gives him orders, and to whom he answers.
+> 2 C: "Step 4: ESTABLISH REPORTING RELATIONSHIPS: who takes orders from whom"
 
-N007 · Notice the three phrases that point straight to Organising: task management, reporting structure, and decision-making authority. It is not Staffing, which fills seats with people; Organising designs the seats and integrates human effort with resources into one unified whole.
+N011 · Ten minutes and a piece of chalk, and the van drives out of the yard. In the exam they mix up the four. Which one comes before the names, and which one comes last?
+> 2 C: "Divide work → ? → assign duties → ?" · H: 7 s
 
-> 1 C: "Organising designs roles & integrates resources (not Staffing, which fills roles)"
+N012 · The groups come before the names. And the reporting lines come at the end.
+> 2 C: "1 divide · 2 departmentation · 3 assign duties · 4 reporting relationships"
 
-N008 · Two classic authors put this into slightly different words, and it helps to hold them side by side. First, Louis Allen defines organising as identifying and grouping work, defining and delegating responsibility and authority, and establishing relationships.
+N013 · A great teacher whom you know asks three questions before he draws any box. Drucker. What is the one activity here on which everything else hangs? For the van it is the customer at its window.
+> 2 C: "Peter DRUCKER, 1. ACTIVITIES ANALYSIS: which activity is the key one, around which the others are built?"
 
-> 1 C: "Louis Allen: identify & group work · define & delegate responsibility & authority · establish relationships"
+N014 · What must be decided, and how far down can somebody decide it? And with whom must each one work, upwards, sideways and across? The analysis of decisions, and the analysis of relations.
+> 2 C: "2. DECISION ANALYSIS: which decisions, at what level · 3. RELATIONS ANALYSIS: vertical, lateral, diagonal"
 
-N009 · Second, Theo Haimann gives a shorter line: defining and grouping enterprise activities and establishing authority relationships among them. Notice that Allen explicitly mentions delegating responsibility, while Haimann keeps it tighter.
 
-> 1 C: "Theo Haimann: define & group activities + establish authority relationships (shorter than Allen)"
+## What do we get for it?
 
-N010 · Now Ranjani looks at her Hubballi desk. Why not let every officer do every step of a loan from start to finish? Because splitting work into separate specialised tasks lets people build skill fast. That is division of labour, and it covers both technical and managerial work, not just factory floors.
+N015 · A week later Shilpa counts the cash in half the time. She has done it every day, and nothing else. That is the gift of the division of labour. You do one thing often, and you become good at it. When whole groups live from such knowledge, one for people, one for money, one for selling, we speak of specialisation.
+> 3 C: "DIVISION OF LABOUR: work cut into separate tasks → skill · SPECIALISATION: people in units by expertise (HR, finance, marketing)"
 
-> 1 C: "Division of labour: split technical & managerial work into specialised tasks"
+N016 · What else has the chalk brought? Nobody does the same thing twice. Nobody asks, whose job is this. The van, the money and the people are used well.
+> 3 C: "Benefits: specialisation · clear working relationships · no duplication, best use of resources · effective administration"
 
-N011 · When we group skilled people into dedicated subunits like credit or tech, we get specialisation. Repeating focused work builds speed and accuracy, though overdoing it brings monotony, boredom, and absenteeism.
+N017 · And if something new comes? Next month there will be a second van. We hang a new circle on the drawing, and it is done. A good organisation can change and can grow.
+> 3 C: "… adaptation to change · expansion and growth"
 
-> 1 C: "Specialisation: subunits by expertise · Watch pitfall: monotony, boredom & absenteeism"
+N018 · And the quietest gift is this. Since Vaishali decides about the van herself, Ranjani has an hour free to think. And Vaishali is learning to be a boss.
+> 3 C: "… development of people: delegation frees the manager and trains the subordinate"
 
-N012 · Ketan warns Ranjani about a hidden side effect of splitting teams. Credit officers think about risk over five years, while sales officers chase this month's target. Researchers Lawrence and Lorsch called this differentiation.
 
-> 1 C: "Lawrence & Lorsch — Differentiation: task split + differing attitudes, time frames & goals"
+## How do you cut the cake?
 
-N013 · Differentiation is not merely drawing boxes on a chart; it also includes differing attitudes, goal perspectives, time frames, and working styles across departments. And the higher the differentiation, the stronger the integration we need.
+N019 · Now Ranjani looks at her region of forty branches. By what do you put people together? There is more than one way, and every way has its price.
+> 4 C: "DEPARTMENTATION: by what do we group?"
 
-> 1 C: "Higher differentiation demands STRONGER integration (never less)"
+N020 · The most common one is by the kind of work. All credit people in one room, all marketing people in another, and finance in a third. They know their job better than anybody.
+> 4 C: "FUNCTIONAL: by the kind of work · expert knowledge, economical, no duplication"
 
-N014 · Integration, in Lawrence and Lorsch's words, is the quality of collaboration among interdependent units to achieve unity of effort. That brings us to a pair officers often mix up: coordination and cooperation.
+N021 · And what happens? Walls grow. Credit fights with marketing for the budget. Each one loves his own room and forgets the bank. If something goes wrong, it was always the other room.
+> 4 C: "Functional, price: 'walls' between departments, own goals first, fight for resources, hard to fix responsibility"
 
-> 1 C: "Integration = quality of collaboration · Coordination ↔ Cooperation"
+N022 · So a second bank cuts it by product. Here home loans, there gold loans, and there cards. You see at once who earns and who does not, and somebody answers for the whole product.
+> 4 C: "PRODUCT (divisional): by product line · performance easy to compare, one person answers for the result"
 
-N015 · Cooperation is voluntary goodwill, simply being willing to help. Coordination is the formal process of linking interdependent activities so the whole machine moves together.
+N023 · But now each product needs its own marketing people and its own computer people. You pay for everything three times.
+> 4 C: "Product, price: duplication of staff, facilities, equipment → costs more"
 
-> 1 C: "Cooperation = voluntary goodwill · Coordination = formal linking of interdependent work"
+N024 · Put the two side by side, because they ask for it. By function it is cheap, and people become specialists of a job. By product it is dear, and people become specialists of a product. And a future general manager learns more there, because he has a whole small business in his hands.
+> 4 C: "Functional: cheap, one skill, managers develop slowly · Divisional: dearer, one product, managers develop faster, suits many products"
 
-N016 · Check that difference right here in Hubballi. Two teams are friendly and gladly help when asked, yet loan files still stall between credit and compliance because no clear handoff links their work. Is the missing piece cooperation, or coordination?
+N025 · The third cut is by place. The north, the coast, the hills. The people in Karwar know what a fisherman needs, and Hubballi does not.
+> 4 C: "GEOGRAPHIC (territorial): by region · local needs, tastes, culture"
 
-> 1 C: "Friendly teams, but files stall with no handoff link · Cooperation or Coordination?" · H: 5 s
+N026 · The price is that every region does the same things again, that messages take long, and that decisions come slowly.
+> 4 C: "Geographic, price: duplication · poor communication · slow decisions"
 
-N017 · Coordination. Goodwill is already there, so cooperation is not the problem. What is missing is formal linking of interdependent work through clear roles, responsibilities, and communication protocols.
+N027 · The fourth is by customer. One desk for farmers, one for the rich, one for students. The customer feels at home. And on Tuesday the student desk has nothing to do.
+> 4 C: "CUSTOMER: by group of users · goodwill · price: duplication, facilities not fully used"
 
-> 1 C: "Coordination (closed by clear roles, responsibilities & communication protocols)"
+N028 · And the fifth is by process. In a cotton mill the big machine for cleaning stands in one hall, and the spinning in the next. Expensive machines are used well. But if the first hall stops, the second one waits, and the two quarrel.
+> 4 C: "PROCESS / EQUIPMENT: around costly machines or steps · efficient · price: one step waits for the other, conflict"
 
-N018 · Why spend a whole morning on this? Sound organising brings clear working relationships, specialisation, effective administration, and optimum use of material, financial, and human resources without overlap.
+N029 · And in real life? Most banks mix. Branches by region, and behind them the head office by function. This is called combined, or a matrix, if one person belongs to two sides at once. No single cut fits everywhere.
+> 4 C: "COMBINED (hybrid, matrix): two or more bases together, because no single one fits all"
 
-> 1 C: "Gains 1–4: specialisation · role clarity · optimum material/financial/human resources · effective administration"
+N030 · Give me the cut for each. A bank opens a desk only for exporters. Another has a head for Kerala and a head for Tamil Nadu. A third puts everybody who checks loan papers into one hall.
+> 4 C: "Desk for exporters · head for Kerala, head for Tamil Nadu · all loan checkers together → which basis?" · H: 11 s
 
-N018a · It also helps a bank adapt smoothly to change, develops staff through delegation, and makes room for expansion and growth.
+N031 · By customer, by place, and by function.
+> 4 C: "Customer · geographic · functional"
 
-> 1 C: "Gains 5–7: adaptation to change · personnel development (delegation) · expansion & growth"
+N032 · Now two long words for a simple thing. If you cut the work into many departments side by side, you differentiate horizontally. If you put many levels of bosses on top of each other, you differentiate vertically.
+> 4 C: "DIFFERENTIATION: horizontal = many departments side by side · vertical = many levels"
 
-N019 · Ketan adds a warning from management thinker Peter Drucker: the wrong structure does not just slow a growing business down, it can destroy it.
+N033 · Two researchers, Lawrence and Lorsch, looked closer. Departments do not only have other work, they said. They think differently. Marketing lives until Friday, and research lives until the year after next. They even talk to people in another way.
+> 4 C: "LAWRENCE and LORSCH: departments also differ in goals, time frame, attitudes, dealing with people"
 
-> 1 C: "Peter Drucker: the wrong structure can impair and destroy a growing business"
+N034 · So the more you cut, the more you must sew. How well the departments work together again, they call integration. And coordination is the daily sewing, linking the things that depend on each other.
+> 4 C: "INTEGRATION: quality of collaboration for unity of effort · COORDINATION: linking interdependent activities"
 
-## Four sequential stages and Drucker's three analyses
+N035 · In a bank that is being rebuilt, the credit team and the compliance team always miss each other. What helps the most? A party? More staff? Or a clear sheet of who does what and who tells whom?
+> 4 C: "Gap between credit and compliance → more staff, a party, or clear roles and communication rules?" · H: 6 s
 
-N020 · Now we know what organising means and why it matters. How does Ranjani actually build the Digital Lending Cell from scratch? By walking through four stages in strict order.
+N036 · The sheet. Clear roles, clear responsibilities, and rules for how they talk.
+> 4 C: "Define roles, responsibilities, communication protocols"
 
-> 1 C: "The organising process: 4 sequential stages"
 
-N021 · Stage one is Identification and division of work. Ranjani takes the approved plan and breaks it into manageable activities, from digital identity checks to loan disbursement, so no work is duplicated.
+## Give it away, and still have it
 
-> 1 C: "Stage 1: Identification & division of work (always first)"
+N037 · On Friday the van stands still again. Vaishali was at a wedding, and Shilpa did not dare to buy diesel without her. Who may decide that, asks Ranjani? Then I must give something away.
+> 5 S: the van without diesel, Shilpa on the phone
 
-N022 · Stage two is Departmentalisation. She groups similar and related activities together into departments, putting credit checks in one unit and software support in another to build specialisation.
+N038 · To delegate means that you pass authority down to the person below you. And with it come three things, which the paper loves to mix. Authority is the right to say, do it. It runs from above to below, and you can give it away. Shilpa may now spend two thousand rupees.
+> 5 C: "DELEGATION · AUTHORITY: right to command · flows DOWN · can be delegated"
 
-> 1 C: "Stage 2: Departmentalisation (grouping similar jobs)"
+N039 · Responsibility is the duty to do the thing. That looks upwards. You can hand over the work, but never the whole duty.
+> 5 C: "RESPONSIBILITY: duty to do the work · flows UP · cannot be delegated entirely"
 
-N023 · Stage three is Assignment of duties. She matches each defined job to officers based on their skills, competencies, and abilities, not merely by seniority or who happens to be free.
+N040 · And accountability is this. If the diesel money is gone, who stands before Ranjani and explains it? Vaishali. That you cannot give away at all.
+> 5 C: "ACCOUNTABILITY: to answer for the result · flows UP · cannot be delegated at all"
 
-> 1 C: "Stage 3: Assignment of duties (by skill & competence, not seniority)"
+N041 · There is a principle for that with a heavy name, the absoluteness of responsibility. No boss can say, that was not me, that was my officer.
+> 5 C: "ABSOLUTENESS OF RESPONSIBILITY: no superior escapes responsibility for delegated work"
 
-N024 · Stage four is Establishing authority and reporting relationships. Every officer learns who takes orders from whom and to whom each person is accountable. This final stage is what creates the reporting structure.
+N042 · And if you do not only do it with one person, but in the whole house, as a habit, then it is called decentralisation. Delegation is between two people. Decentralisation is the way of a whole organisation.
+> 5 C: "DECENTRALISATION: authority spread systematically through all levels · delegation: one superior → one subordinate"
 
-> 1 C: "Stage 4: Establishing authority & reporting relationships (always last)"
+N043 · A manager signs a wrong loan. He says, I had given the checking to Ramesh, so ask Ramesh. Which of the three did he think that he could give away?
+> 5 C: "'I gave the checking to Ramesh, ask him' → what can he NOT give away?" · H: 6 s
 
-N025 · Harsha asks how Ranjani decides what the core work is and how many layers of bosses to build. Ketan points to Peter Drucker's three analyses for designing a structure.
+N044 · Accountability. The checking he may give away, but the answer is his.
+> 5 C: "Accountability stays with the manager"
 
-> 1 C: "Peter Drucker's 3 analyses: Activities · Decision · Relations"
 
-N026 · First, Activities Analysis: find the primary, dominant activity around which everything else must be built, instead of blindly copying a rival bank's chart.
+## The rules of a good house
 
-> 1 C: "1. Activities Analysis: identify the primary / dominant activity"
+N045 · There are some old rules for all this. You know a few from Fayol. So we do not read them out, we break them, one after the other, and see what happens.
+> 6 C: "Principles of organising: what goes wrong without them?"
 
-N027 · Second, Decision Analysis: examine what decisions are needed and at what level they should be made, based on their impact and future reach. That is what sets the number of management layers, not headcount alone.
+N046 · Basavaraj gets a call from the credit department, drive to Dharwad. Five minutes later marketing calls, drive to Gadag. He stays where he is. One person, one boss. Unity of command.
+> 6 C: "UNITY OF COMMAND: orders from ONE superior only · often broken in a matrix"
 
-> 1 C: "2. Decision Analysis: what decisions at what level → sets hierarchy layers"
+N047 · Two teams bring the same loan to the same village, each with its own plan and its own poster. One goal needs one plan and one head. Unity of direction. So command is about the person, and direction is about the plan.
+> 6 C: "UNITY OF DIRECTION: one objective, one plan, for activities with the same objective · command = person, direction = plan"
 
-N028 · Third, Relations Analysis: map all three kinds of links across the office—vertical links between boss and subordinate, lateral links for advice at the same level, and diagonal links where a specialist works across another department.
+N048 · The chief in Panaji phones Shilpa directly, and Vaishali knows nothing of it. The line from the top to the bottom must not have a hole. That is the scalar chain.
+> 6 C: "SCALAR CHAIN: authority flows from top to bottom in one unbroken line"
 
-> 1 C: "3. Relations Analysis: vertical (boss-subordinate) · lateral (advisory) · diagonal (specialist across depts)"
+N049 · But must a clerk in Kundgol really go up to Ranjani and down again, only to ask a clerk in Dharwad something urgent? No. Fayol allowed a small bridge across, the gang plank. The two talk directly, and their bosses know about it.
+> 6 C: "GANG PLANK (Fayol): urgent matter → same level, direct contact · immediate superiors are informed"
 
-N029 · Quick check on Drucker. Ranjani wants to decide how many layers of managers the Hubballi cell needs, so she studies which loan decisions must go to the top and which can be cleared at the desk. Which of Drucker's three analyses is she using?
+N050 · Shilpa is told, you answer for the van. But she may not even buy diesel. That is cruel, and it does not work. Whoever carries the responsibility needs the authority for it. Parity.
+> 6 C: "PARITY of authority and responsibility: both of the same size"
 
-> 1 C: "Studying decision levels to set hierarchy layers · Which Drucker analysis?" · H: 5 s
+N051 · Somebody calls Ranjani because the van needs a new light bulb. She should hear only of the strange things, the big ones. The rest is done below. That is the principle of exception.
+> 6 C: "PRINCIPLE OF EXCEPTION: only unusual, complex problems go to the top"
 
-N030 · Decision Analysis. Activities Analysis finds the primary work, and Relations Analysis maps vertical, lateral, and diagonal links.
+N052 · And the last ones you can nearly guess. Every box in the drawing must serve the goal. It must do so with little waste. Each one does his special work. And no part may grow too big for the others.
+> 6 C: "UNITY OF OBJECTIVE · EFFICIENCY · SPECIALISATION (division of work) · BALANCE"
 
-> 1 C: "Decision Analysis"
+N053 · In a bank with a matrix, middle managers get orders from the head of the region and from the head of the product, and the two do not fit. Which principle is hurt?
+> 6 C: "Matrix: conflicting orders from two bosses → principle violated?" · H: 6 s
 
-## Bases of departmentation and a supervision-efficiency sum
+N054 · Unity of command.
+> 6 C: "Unity of command"
 
-N031 · Now step back into Stage two, Departmentalisation. Harsha holds up the marker: on what basis should we group the Digital Lending Cell's jobs? There are five classic bases, plus a combined hybrid option.
 
-> 1 C: "Stage 2 choices: 5 classic departmentation bases + hybrid"
+## How many can you look after?
 
-N032 · First is Functional departmentation: grouping similar jobs such as credit, marketing, and finance. It is economical and avoids duplicating staff, though its demerits are unhealthy resource competition, sub-goal loyalties, and departmental walls that block coordination.
+N055 · Ketan once had thirty people under him. I knew their names, he says, and that was all. How many people can one manager really guide? This number is the span of control, or the span of management.
+> 7 C: "SPAN OF CONTROL (span of management): number of direct subordinates a manager can effectively supervise"
 
-> 1 C: "1. Functional: similar jobs · economical, no duplication · demerit: silos, walls, sub-goal loyalties"
+N056 · See what it does to a house. If each boss has only three people, you need many bosses, and bosses for the bosses. The house becomes tall. If each has fifteen, two floors are enough, and it is flat.
+> 7 C: "NARROW span → TALL structure, many levels · WIDE span → FLAT structure, few levels"
 
-N033 · Second is Product departmentation: grouping by distinct product lines, such as home loans and vehicle loans. It makes performance comparison and profit accountability easy, but duplicates staff, facilities, and equipment across lines.
+N057 · And what is the right number? There is none for everybody. If the work is simple and always the same, take many. If the people are good, take many. If they sit in ten towns, or the work is new, take few.
+> 7 C: "Depends on: routine or complex work · skill of people and manager · distance · communication technology · planning and standards · workload"
 
-> 1 C: "2. Product (Divisional): by product line · clear profit accountability · demerit: costly duplication"
+N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His formula stands on the screen.
+> 7 C: "GRAICUNAS: R = n (2ⁿ⁻¹ + n − 1)"
 
-N034 · Notice the classic trade-off between Functional and Divisional structures. Functional saves cost by avoiding duplication, yet makes profit accountability and multi-product coordination harder. Divisional gives product specialisation and autonomy, at the price of duplicate overheads.
+N059 · For four people, that is two times two times two, which makes eight. Add three. Eleven, times four.
+> 7 C: "n = 4: 4 × (8 + 3) = 44"
 
-> 1 C: "Functional (low cost, no duplication) ↔ Divisional (profit centres, autonomy, costly duplication)"
+N060 · Forty-four relations with four people. Now you try it with five. Two, four times multiplied with itself, is sixteen.
+> 7 C: "n = 5: 5 × (16 + 5 − 1) = ?" · H: 12 s
 
-N035 · Third is Geographic or territorial departmentation, an extension of divisional design by region so each unit knows local tastes and needs. Its risks are duplicated work, poor communication, and slow decisions.
+N061 · One hundred. One more person, and more than double the talk.
+> 7 C: "5 × (16 + 4) = 100"
 
-> 1 C: "3. Geographic / territorial: local responsiveness · demerit: duplication, slow decisions"
+N062 · Now a sum from a real paper. In a unit work one hundred and fifty-six people. Four supervisors have fifteen each. Five supervisors have twelve each. The last three share the rest. How many people do these three have?
+> 7 C: "156 people · 4 supervisors × 15 · 5 supervisors × 12 · 3 supervisors share the rest → how many?" · H: 18 s
 
-N036 · Fourth is Customer departmentation: separate teams for retail, small business, and corporate clients. It builds goodwill, yet can duplicate and underutilise facilities.
+N063 · Sixty and sixty make one hundred and twenty. So thirty-six are left, twelve for each of the three.
+> 7 C: "4 × 15 + 5 × 12 = 120 · 156 − 120 = 36 · 36 ÷ 3 = 12 each"
 
-> 1 C: "4. Customer: tailored to user groups · demerit: duplication & underutilisation"
+N064 · And one more, which looks harder than it is. To supervise forty-eight people, a manager needs six hours. Now he becomes twenty-five per cent more efficient. How long does he need?
+> 7 C: "48 people: 6 hours · efficiency +25% → hours?" · H: 14 s
 
-N037 · Fifth is Process or equipment departmentation, built around heavy specialised equipment to boost efficiency, though handoffs between sequential stages can spark bottlenecks and conflict. And sixth, Combined or hybrid departmentation blends two or more bases when no single criterion fits everything.
+N065 · Four point eight hours, that is four hours and forty-eight minutes. Many people take a quarter away from six, and get four and a half. But if you are faster, you divide.
+> 7 C: "6 ÷ 1.25 = 4.8 h = 4 h 48 min (trap: 4.5 h)"
 
-> 1 C: "5. Process/equipment (sequential conflict) · 6. Combined / hybrid (blends bases)"
 
-N038 · Two quick structural terms sit right beside departmentation. Horizontal differentiation means dividing work into specialised departments at the same level, while vertical differentiation means the depth, or number of management layers.
+## Case: Malaprabha Commercial Bank, Gokak
 
-> 1 C: "Horizontal differentiation (departments at same level) · Vertical differentiation (hierarchy depth)"
+N066 · Now to Gokak, for five marks. The Malaprabha Commercial Bank opens a new loan centre. Rukmini leads it. She has written down all the tasks, and she has given each one to somebody. After a month, nobody knows whom to ask.
+> 8 C: "Case · Malaprabha Commercial Bank, Gokak · new loan centre · Rukmini · tasks listed, people chosen, chaos"
 
-N039 · Put all of this together and two broad shapes appear. A Mechanistic structure is rigid, centralised, and tall with a narrow span, suited to stable environments.
+N067 · Arvind checks loan papers. He gets orders from Rukmini, and also from the head of legal in Belagavi. Zubeda must bring forty loans a month, but she may not even promise a customer a date.
+> 8 C: "Arvind: orders from Rukmini AND from legal · Zubeda: target of 40 loans, no authority"
 
-> 1 C: "Mechanistic: rigid · centralised · high formalisation · tall / narrow span → stable environments"
+N068 · And when a file was lost, Rukmini wrote to head office, that was Arvind's job. I have nothing to do with it.
+> 8 C: "Lost file: 'That was Arvind's job'"
 
-N039a · An Organic structure is the opposite: flexible, decentralised, and flat with a wide span, suited to turbulent environments.
+N069 · Question one. She divided the work, and she gave out the duties. Which two of the four steps did she jump over?
+> 8 C: "1. Which two steps of organising are missing?" · H: 9 s
 
-> 1 C: "Organic: flexible · decentralised · low formalisation · flat / wide span → turbulent environments"
+N070 · Grouping the work, and the reporting lines.
+> 8 C: "Departmentation · reporting relationships"
 
-N040 · Better grouping speeds up supervision, which brings a favourite numerical from past exams. In Hubballi, a supervisor currently reviews sixty loan accounts in five hours. Better departmentation raises her supervision efficiency by twenty-five per cent. How many hours will she take for the same sixty accounts?
+N071 · Question two. What is wrong around Arvind?
+> 8 C: "2. Arvind → which principle?" · H: 5 s
 
-> 1 C: "60 accounts in 5 hours · Efficiency +25% · New time? (Work = Rate × Time)" · H: 10 s
+N072 · Two bosses. Unity of command.
+> 8 C: "Unity of command"
 
-N041 · Harsha jumps in: twenty-five per cent of five hours is one point two five, so three point seven five hours. Ketan shakes his head. Efficiency and time move in opposite directions, so you divide, not subtract.
+N073 · Question three. And around Zubeda?
+> 8 C: "3. Zubeda → which principle?" · H: 6 s
 
-> 1 C: "Harsha's mistake: 5 × 0.75 = 3.75 hrs is WRONG (inverse proportion!)"
+N074 · She carries responsibility without authority. The two are not equal, so it is parity.
+> 8 C: "Parity of authority and responsibility"
 
-N042 · Method one, the inverse formula: divide five hours by one point two five. On a basic calculator, press five, divide, one point two five, equals four hours. A twenty-five per cent efficiency jump saves twenty per cent of time, not twenty-five.
+N075 · Question four. Can Rukmini write that to head office?
+> 8 C: "4. 'I have nothing to do with it' → right?" · H: 6 s
 
-> 1 C: "Method 1: 5 ÷ 1.25 = 4.0 hours (time saved = 20%, not 25%)"
+N076 · No. She gave the work to Arvind, but she herself answers for it.
+> 8 C: "Accountability cannot be delegated · absoluteness of responsibility"
 
-N043 · Method two, check by work rate: sixty accounts divided by five hours is twelve accounts an hour. Raise twelve by twenty-five per cent: twelve times one point two five equals fifteen accounts an hour. Divide sixty by fifteen, and you again get four hours.
+N077 · Question five. The new centre has a counter for farmers, one for shops and one for salaried people. By what did she cut it, and what is the danger?
+> 8 C: "5. Counters for farmers, shops, salaried → basis? · danger?" · H: 9 s
 
-> 1 C: "Method 2 check: 60 ÷ 5 = 12/hr → × 1.25 = 15/hr → 60 ÷ 15 = 4.0 hours"
+N078 · By customer. The same work is done three times, and one counter may sit empty.
+> 8 C: "Customer departmentation · duplication, underused facilities"
 
-## Delegation versus decentralisation
 
-N044 · With departments grouped and duties assigned, Ranjani faces a practical wall: she cannot personally sign every single loan file in Hubballi. So she must delegate, and that brings three distinct elements.
+## Before the van comes back
 
-> 1 C: "Delegation: Authority · Responsibility · Accountability"
+N079 · In the evening they wait for the van in the yard, and Ketan has five for them.
+> 9 S: evening in the yard, waiting for the van
 
-N045 · First is Authority, the right to command and take decisions. Authority can be delegated, and it flows downward from superior to subordinate.
+N080 · One. Drucker, and the question at what level something is decided. Which of his three analyses is it?
+> 9 C: "Q1. At what level is it decided? → activities, decision or relations analysis?" · H: 5 s
 
-> 1 C: "1. Authority: right to command · CAN be delegated · flows DOWNWARD"
+N081 · The decision analysis.
+> 9 C: "Decision analysis"
 
-N046 · Second is Responsibility, the obligation to perform an assigned task. Responsibility flows upward toward the superior, and it cannot be entirely delegated away.
+N082 · Two. Which writer said that marketing and research even think in different time?
+> 9 C: "Q2. Departments differ in time frame and attitude → who said it?" · H: 6 s
 
-> 1 C: "2. Responsibility: obligation to perform · cannot be entirely delegated · flows UPWARD"
+N083 · Lawrence and Lorsch, and they call it differentiation.
+> 9 C: "Lawrence and Lorsch: differentiation"
 
-N047 · Third is Accountability, answerability for the final outcome. Accountability flows upward and can never be delegated at all. This is the Principle of Absoluteness of Responsibility: a superior can never escape accountability by passing authority down.
+N084 · Three. Each boss now gets twelve people instead of four. Does the house become taller or flatter?
+> 9 C: "Q3. Span from 4 to 12 → taller or flatter?" · H: 5 s
 
-> 1 C: "3. Accountability: answerability · NEVER delegated · flows UPWARD (Absoluteness of Responsibility)"
+N085 · Flatter. There are fewer levels.
+> 9 C: "Wider span = flatter"
 
-N048 · Now separate Delegation from Decentralisation. Delegation is compulsory because no manager can do every job alone, and it is narrow in scope, between one superior and an immediate subordinate. Decentralisation is an optional top-level policy that pushes decision-making authority across all levels of the bank.
+N086 · Four. Two clerks in two branches settle something urgent directly, and both bosses know. How did Fayol call this?
+> 9 C: "Q4. Urgent, same level, direct, bosses informed → ?" · H: 5 s
 
-> 1 C: "Delegation (compulsory, narrow: boss → subordinate) ↔ Decentralisation (optional wide policy)"
+N087 · The gang plank.
+> 9 C: "Gang plank"
 
-N049 · Test that distinction. A branch manager hands small loan renewals to her deputy because her own desk is full, while head office has no policy pushing sanction powers down to every branch. Is this delegation, or decentralisation?
+N088 · Five. A bank sells five very different products, and it wants somebody to answer for the profit of each. By function or by product?
+> 9 C: "Q5. 5 different products, profit responsibility for each → function or product?" · H: 6 s
 
-> 1 C: "Manager passes renewals to deputy · No bank-wide policy · Delegation or Decentralisation?" · H: 5 s
+N089 · By product.
+> 9 C: "Product (divisional)"
 
-N050 · Delegation. It is a necessary, narrow transfer between one manager and her immediate subordinate, not an optional bank-wide policy of decentralisation.
 
-> 1 C: "Delegation"
+## The chalk on the ground
 
-## Core principles of organising
+N090 · Now look away from the screen. The yard, and the chalk in Ranjani's hand. What were the four steps?
+> 10 C: "4 steps of organising?" · H: 9 s
 
-N051 · Now Harsha starts drawing arrows on the whiteboard, and Ranjani stops him. Before we draw reporting lines, she says, ten organising principles keep a branch from turning into chaos.
+N091 · She cut the work, and she drew the circles. She put in the names, and then the lines.
+> 10 C: "Divide · group · assign · reporting lines"
 
-> 1 C: "Core organising principles: keeping reporting lines clean"
+N092 · And what can you give away, authority, responsibility, accountability?
+> 10 C: "Authority? · responsibility? · accountability?" · H: 7 s
 
-N052 · First, four foundation rules. Unity of Objective says the structure must help every person contribute toward clear enterprise goals. Efficiency says we must reach those goals with minimum unsought costs or consequences.
+N093 · The first, yes. The second, never completely. The third, not at all.
+> 10 M: "Organising | 4 steps | cut by function, product, place, customer, process | authority down, responsibility and accountability up | principles | span: wide = flat"
 
-> 1 C: "1. Unity of Objective · 2. Efficiency (minimum unsought costs)"
+N094 · Tomorrow, count how many people report directly to your manager. And then ask yourself, does he get orders from one side or from two?
+> 10 C: "Your task: your manager's span · one boss or two?"
 
-N053 · Specialisation says precise division of work builds skill. And Parity of Authority and Responsibility says the authority you grant must match the responsibility you assign—never blame an officer who had no power to act.
+N095 · The van turns into the yard, blue and very dirty. Forty-one accounts, shouts Shilpa from the window. Overnight, the rain washes the chalk away.
+> 10 S: the van comes home; rain on the chalk
 
-> 1 C: "3. Specialisation · 4. Parity of Authority & Responsibility"
-
-N054 · Fifth is the Principle of Exception. Subordinates handle routine matters, and only exceptionally complex problems travel up to top executives, so senior leaders do not drown in daily paperwork.
-
-> 1 C: "5. Principle of Exception: routine at lower levels · only exceptions go to top"
-
-N055 · Next come two sound-alike principles that officers mix up constantly, so place them side by side: Unity of Command and Unity of Direction.
-
-> 1 C: "Look-alikes: Unity of Command ↔ Unity of Direction"
-
-N056 · Unity of Command says each employee should take orders from and answer to only one immediate boss, avoiding dual subordination. In a matrix structure, where an officer answers to both a functional boss and a project boss, Unity of Command is violated.
-
-> 1 C: "6. Unity of Command: ONE immediate boss per employee (violated in Matrix)"
-
-N057 · Unity of Direction says there must be one head and one plan for a group of activities having the same objective. One boss per person is Command; one plan per group is Direction.
-
-> 1 C: "7. Unity of Direction: ONE head and ONE plan per activity group"
-
-N058 · Check the pair right now. Two separate marketing teams launch contradictory discount plans for the very same home-loan product under two different heads. Which principle is broken: Unity of Command, or Unity of Direction?
-
-> 1 C: "Two heads, two contradictory plans for the same home-loan product · Command or Direction?" · H: 5 s
-
-N059 · Unity of Direction. Activities sharing one objective must follow one head and one plan. Unity of Command is about one person receiving orders from two bosses.
-
-> 1 C: "Unity of Direction"
-
-N060 · Eighth is the Scalar Principle, or Scalar Chain: authority and responsibility must flow downward from top management in a clear, unbroken chain of command.
-
-> 1 C: "8. Scalar Chain: unbroken vertical line of authority from top to bottom"
-
-N061 · Ketan raises an eyebrow. What if an urgent customer file is stuck between two middle-level officers in different chains? Must it climb all the way to Panaji and back down? No—that is Henri Fayol's Gang Plank exception.
-
-> 1 C: "Fayol's Gang Plank: urgent lateral shortcut across chains"
-
-N062 · Under a Gang Plank, two employees at the same hierarchical level in different chains may communicate directly in urgent matters to avoid delay, provided their immediate superiors are kept informed. It is a same-level side bridge, not top bosses bypassing middle managers.
-
-> 1 C: "Gang Plank: same-level lateral contact for urgent matters + inform immediate superiors"
-
-N063 · Ninth is the Principle of Balance: keeping a reasonable balance across department sizes, between centralisation and decentralisation, and between span of control and hierarchy layers.
-
-> 1 C: "9. Principle of Balance: dept sizes · centralisation vs decentralisation · span vs levels"
-
-## Span of control and Graicunas's formula
-
-N064 · That brings Ranjani to her tenth and last rule: how many direct subordinates should report to each supervisor in Hubballi? That count is called the Span of Control, or Span of Management.
-
-> 1 C: "10. Span of Control (Span of Management): direct subordinates per manager"
-
-N065 · Watch how Span of Control shapes the building. A wide span, where each boss manages many people, creates a flat structure with fewer levels. A narrow span, where each boss manages only a few, creates a tall structure with many levels.
-
-> 1 C: "Wide span = FLAT structure (fewer levels) · Narrow span = TALL structure (more levels)"
-
-N066 · Is there one magic number that fits every bank? No. The right span depends on task complexity and routineness, employee skill, managerial ability, geographic spread, communication technology, degree of standardisation, and workload. Routine work with skilled staff supports a wider span; complex or scattered work needs a narrower one.
-
-> 1 C: "No single fixed span: depends on task complexity, skill, dispersion, tech & standardisation"
-
-N067 · Let us work a real span-of-control numerical from past exams, one part at a time. Suppose Mandovi Bank's zone has one hundred and eighty loan officers across fifteen supervisors. Five supervisors handle fourteen officers each, and six supervisors handle eleven officers each. First, how many officers are left for the remaining supervisors?
-
-> 1 C: "180 officers, 15 supervisors · 5 handle 14 each, 6 handle 11 each · Remaining officers?" · H: 10 s
-
-N068 · Multiply and add what is accounted for: five times fourteen is seventy, and six times eleven is sixty-six. Seventy plus sixty-six is one hundred and thirty-six. Subtract that from one hundred and eighty, and forty-four officers remain.
-
-> 1 C: "(5 × 14) + (6 × 11) = 70 + 66 = 136 → 180 − 136 = 44 officers left"
-
-N069 · Part two: how many supervisors remain, and what is the average number of officers per remaining supervisor?
-
-> 1 C: "15 total − 5 − 6 = ? remaining supervisors · Average officers each?" · H: 8 s
-
-N070 · Fifteen minus five minus six leaves four supervisors. Divide forty-four officers by four, and each remaining supervisor handles eleven officers. Quick check: seventy plus sixty-six plus forty-four equals one hundred and eighty officers across five plus six plus four, which is fifteen supervisors.
-
-> 1 C: "4 supervisors · 44 ÷ 4 = 11 each · Check: 70 + 66 + 44 = 180"
-
-N071 · Why can a supervisor not simply keep adding one more direct report? Management thinker Graicunas proved that relationships explode faster than headcount, because a manager handles three kinds of links: direct single links, cross links between subordinates, and direct group links.
-
-> 1 C: "Graicunas: 3 links — direct single (n) · cross n(n−1) · direct group n(2^(n−1) − 1)"
-
-N072 · His formula for total relationships R with n direct reports is n multiplied by two to the power n minus one, plus n, minus one. With four reports, R is forty-four. With five reports, two to the power four is sixteen, plus four is twenty, times five gives one hundred relationships.
-
-> 1 C: "R = n(2^(n−1) + n − 1) · n=4 → 44 · n=5 → 5 × (16 + 4) = 100"
-
-N073 · Now Harsha wants to give that supervisor just one more officer, moving n from five to six. Use the formula on your calculator: two to the power five is thirty-two. What is the new total R?
-
-> 1 C: "n = 6 · 2⁵ = 32 · Calculate R = 6 × (32 + 6 − 1)" · H: 12 s
-
-N074 · Thirty-two plus six minus one is thirty-seven. Multiply six by thirty-seven, and you get two hundred and twenty-two relationships. Check by parts: six direct single, thirty cross, and one hundred and eighty-six direct group—six plus thirty plus one hundred and eighty-six equals two hundred and twenty-two. Adding one person jumped the load from one hundred to two hundred and twenty-two.
-
-> 1 C: "n=6: 6 × 37 = 222 (check: 6 + 30 + 186 = 222) · +1 person → +122 relationships"
-
-## Jamshedpur, Subarnarekha Commercial Bank
-
-N075 · Leave Hubballi for a few minutes and step into Subarnarekha Commercial Bank in Jamshedpur for a five-mark case. Operations head Mitali is launching a new retail lending unit with Pranab leading Tech, Soumya leading Credit, and Tapan supervising field officers. Answer before Mitali does.
-
-> 1 C: "Case: Subarnarekha Commercial Bank, Jamshedpur · 5 questions"
-
-N076 · First. Mitali lists every loan task from application to payout, groups them into Tech, Credit, and Collections, matches officers by skill, and finally draws who reports to whom. Which stage of the organising process is that final step?
-
-> 1 C: "1. Drawing who reports to whom · Which stage of organising?" · H: 6 s
-
-N077 · Stage four: Establishing authority and reporting relationships. Never mix it up with Stage one, Identification and division of work, which always comes first.
-
-> 1 C: "Stage 4: Establishing authority & reporting relationships (always last)"
-
-N078 · Second. To avoid hiring duplicate technology staff, Mitali chooses a functional structure instead of separate product divisions. What is one major drawback she must watch out for?
-
-> 1 C: "2. Chose Functional over Product division · Major drawback?" · H: 6 s
-
-N079 · Departmental walls, sub-goal loyalties, or unhealthy competition for resources between units. Costly duplication of staff and equipment is the drawback of a product or divisional structure, not a functional one.
-
-> 1 C: "Functional demerit: departmental walls, sub-goal loyalties, resource competition"
-
-N080 · Third. During a festive loan rush, Pranab in Tech urgently needs a clarification from Soumya, who sits at the same level in Credit under a different reporting chain. Which Fayol exception lets them speak directly, and what condition applies?
-
-> 1 C: "3. Urgent same-level contact across chains · Which exception & condition?" · H: 8 s
-
-N081 · Fayol's Gang Plank, provided their immediate superiors are kept informed. Remember, Gang Plank is same-level lateral communication for urgent work—it does not allow top management to routinely bypass middle managers.
-
-> 1 C: "Gang Plank · condition: keep immediate superiors informed"
-
-N082 · Fourth. During this restructuring, Credit and Compliance teams keep missing handoffs on new files. What is the single best measure Mitali can take to close those coordination gaps?
-
-> 1 C: "4. Credit & Compliance missing handoffs during restructuring · Best measure?" · H: 6 s
-
-N083 · Define clear roles, responsibilities, and communication protocols. That restores clarity in working relationships and provides the stronger integration needed across differentiated teams.
-
-> 1 C: "Define clear roles, responsibilities & communication protocols"
-
-N084 · Fifth. Mitali delegates authority to Soumya to waive small processing fees. If Soumya approves improper waivers, does Mitali escape accountability?
-
-> 1 C: "5. Delegated fee-waiver authority · Does Mitali lose accountability?" · H: 6 s
-
-N085 · No. Under the Principle of Absoluteness of Responsibility, authority can be delegated downward, but accountability can never be delegated at all.
-
-> 1 C: "No: Accountability cannot be delegated (Absoluteness of Responsibility)"
-
-## Five questions, the way they come in the paper
-
-N086 · Five short questions now, the way they come in the paper. One. How does Louis Allen's definition of organising differ from Theo Haimann's?
-
-> 1 C: "1. Louis Allen vs Theo Haimann definition of organising?" · H: 8 s
-
-N087 · Both cover defining and grouping activities and establishing authority relationships, but Louis Allen explicitly mentions delegating responsibility and establishing broader relationships.
-
-> 1 C: "Allen explicitly adds delegating responsibility & broader relationships"
-
-N088 · Two. Task management, reporting structure, and decision-making authority belong to which management function?
-
-> 1 C: "2. Task management + reporting structure + decision-making = which function?" · H: 5 s
-
-N089 · Organising. Do not confuse it with Planning, Staffing, or Controlling.
-
-> 1 C: "Organising"
-
-N090 · Three. Which structure is rigid, centralised, and tall with a narrow span, and which environment does it suit?
-
-> 1 C: "3. Rigid, centralised, tall, narrow span = which structure & environment?" · H: 8 s
-
-N091 · A Mechanistic structure, suited to stable environments. An Organic structure is flexible, decentralised, and flat with a wide span for turbulent environments.
-
-> 1 C: "Mechanistic (stable) ↔ Organic (turbulent)"
-
-N092 · Four. A middle manager in a matrix setup receives conflicting orders from a functional boss and a project boss. Which organising principle is violated?
-
-> 1 C: "4. Conflicting orders from two bosses in a matrix · Which principle violated?" · H: 5 s
-
-N093 · Unity of Command, which requires one immediate boss per subordinate.
-
-> 1 C: "Unity of Command"
-
-N094 · Five. A regional head lets branch managers approve all routine renewals and asks them to refer only cases above fifty lakh rupees to her desk. Which principle is she applying?
-
-> 1 C: "5. Subordinates handle routine, escalate only complex exceptions · Which principle?" · H: 5 s
-
-N095 · The Principle of Exception, reserving top executive attention for exceptionally complex problems.
-
-> 1 C: "Principle of Exception"
-
-## From memory
-
-N096 · Pen down now, and four things from memory. First, the four stages of the organising process in exact order?
-
-> 1 C: "1. Four stages of the organising process in order?" · H: 8 s
-
-N097 · Identification and division of work, Departmentalisation, Assignment of duties, and Establishing authority and reporting relationships. Second, name Peter Drucker's three analyses?
-
-> 1 C: "1. Identify/divide → 2. Departmentalise → 3. Assign → 4. Reporting · 2. Drucker's 3 analyses?" · H: 6 s
-
-N098 · Activities Analysis, Decision Analysis, and Relations Analysis. Third, does a wide span of control create a tall structure or a flat structure?
-
-> 1 C: "Activities · Decision · Relations · 3. Wide span = tall or flat?" · H: 4 s
-
-N099 · A flat structure, with fewer levels. And the last: when direct reports rise from five to six, total relationships under Graicunas jump from one hundred to what?
-
-> 1 C: "Wide span = FLAT · 4. Graicunas: n=5 (100) → n=6 = ?" · H: 5 s
-
-N100 · Two hundred and twenty-two.
-
-> 1 C: "222 relationships"
-
-N101 · So now you know what organising builds, its four stages and Drucker's three analyses, how departmentation trades cost against duplication, why accountability never leaves the boss's desk, and how principles and span of control keep a growing office from breaking down.
-
-> 1 M: centre "Organising Basics (A08)" · "Meaning & Value: tasks, reporting, decisions; Allen (delegating responsibility) vs Haimann; Lawrence & Lorsch differentiation → stronger integration; Coordination ≠ Cooperation; 7 gains" · "4 Stages & Drucker: 1. Identify/divide → 2. Departmentalise → 3. Assign by skill → 4. Reporting lines; Drucker: Activities, Decision, Relations (vertical/lateral/diagonal)" · "Departmentation & Efficiency: Functional (economical, walls) vs Product/Divisional (profit centres, duplication); Geographic, Customer, Process, Hybrid; Mechanistic (tall/stable) vs Organic (flat/turbulent); Time_new = Time_old ÷ (1 + p%)" · "Delegation & Principles: Authority ↓, Responsibility ↑, Accountability ↑ (never delegated); Decentralisation = optional policy; Unity of Command (1 boss) vs Direction (1 plan); Scalar Chain & Gang Plank; Parity, Exception, Balance" · "Span & Graicunas: direct reports per manager; Wide = Flat, Narrow = Tall; R = n(2^(n−1) + n − 1); n=4→44, n=5→100, n=6→222"
-
-N102 · One small task before our next class. Look at the new Digital Lending Cell you just designed. When Panaji asks whether to run it as a pure Line structure, a Line-and-Staff setup, or a Matrix team, and wants a single visual map showing who reports to whom, which structure should Hubballi pick and what documents record those reporting lines?
-
-> 1 C: "Homework: Line vs Line-and-Staff vs Matrix · What documents map reporting lines?"
-
-N103 · Back in Hubballi, Ranjani pins the rough boxes of the Digital Lending Cell onto the office board as Harsha reaches for a ruler. Next time, we turn those rough boxes into formal organisation charts, manuals, and structures.
-
-> 1 C: "Next: Organisation structures, charts & manuals"
+N096 · In the morning, Harsha stands in the empty yard. I had it all in my head, he says. Ketan gives him a ruler and a big sheet of paper. Then draw it, he says, so that it stays.
+> 10 C: "Next time: the chart on the wall"
