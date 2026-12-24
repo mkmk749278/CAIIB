@@ -9,10 +9,10 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
 | 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
 | 2c Papers and web pages (rows, raw; all collected 2026-12-24) | 3,339 | 3,014 | 2,682 | 2,048 |
-| 2c2 One clean list, no raw row lost (machine count) | 1-5 of 10 with Gemini; 6-10 cut, not sent | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | 1,346 lines, every raw row counted | 1,055 questions, every raw row counted |
+| 2c2 One clean list, no raw row lost (machine count) | 1-5 of 10 back and counted; 6-10 with Gemini | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | 1,346 lines, every raw row counted | 1,055 questions, every raw row counted |
 | 2d Question bank closed | no | no | no | no |
-| 4 Fact rows (quotes checked by machine) | no | 1,935 rows (`ppb/facts/facts_all.csv`): 1,311 quotes found, 251 not confirmed yet, 373 textbook ideas | 1-5 of 6 with Gemini (`JAIIB_AFM_SOURCES_*`) | 1,206 rows (`rbwm/facts/facts_all.csv`), 663 quotes found in our texts, others to re-check |
-| 4b Today's answer for every past question | no | done for the web list: 1,087 different questions (`ppb/recalls/answers.csv`) | no | jobs cut (`JAIIB_RBWM_ANSWERS_1`-`7`), next to send |
+| 4 Fact rows (quotes checked by machine) | `JAIIB_IEIFS_SOURCES_4` with Gemini; 1-3, 5-8 cut, not sent | 1,935 rows (`ppb/facts/facts_all.csv`): 1,311 quotes found, 251 not confirmed yet, 373 textbook ideas | 1,116 rows (`afm/facts/facts_all.csv`), most are textbook ideas and sums, **sums not yet solved again by us** | 1,206 rows (`rbwm/facts/facts_all.csv`), 663 quotes found in our texts, others to re-check |
+| 4b Today's answer for every past question | no | done for the web list: 1,087 different questions (`ppb/recalls/answers.csv`) | jobs cut (`JAIIB_AFM_ANSWERS_1`-`9`), inputs in Drive, not sent | `JAIIB_RBWM_ANSWERS_1`-`7` with Gemini: 2, 4, 5, 6 back |
 
 **First paper: PPB**: most sub-topics (417), 3,014 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
@@ -30,6 +30,10 @@ Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, 
 Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
 **Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
+
+## Rules for the facts (2026-12-24)
+- **An exact quote does not prove a current rule** (found by the CAIIB session: gold auction floor, loan spread). Before a script uses an RBI figure, open the newest Direction and its amendment notes.
+- Income-tax: the whole Act of 2025 as printed is in Drive `JAIIB/_law/income_tax_act_2025_full.txt` (without the Finance Act 2026). `JAIIB_TAXPROOF` proves our tax rows from it.
 
 ## PPB facts, state (2026-12-24, 4:20 AM IST)
 `tasks/check_sources.py` looks for every quote in the official text (Acts in Drive `BRBL/_law`, RBI texts in Drive `ABM/_downloads/rbi_text` and `JAIIB/PPB/_downloads/rbi_text`, fetched from rbi.org.in).

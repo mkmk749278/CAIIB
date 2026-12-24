@@ -1,0 +1,1307 @@
+qid,syllabus_id,form,question,numbers,cycles,times,answers_seen
+AFM-0001,A1.1,incorrect-statement,"Which of the listed objectives—ascertaining financial position, satisfying legal requirements, or ascertaining operational results—is not a function of accounting?",,2023-11,1,None (all listed statements are functions of accounting)
+AFM-0002,A1.1,topic,Topic only: Accounting methods.,,2026-05,1,
+AFM-0003,A1.1,topic,Topic only: Branches and types of accounting,,2025-05 | 2026-11,3,
+AFM-0004,A1.1,topic,Topic only: Features of accounting,,2025-05,1,
+AFM-0005,A1.1,topic,Topic only: Types of accounting.,,2023-11,2,
+AFM-0006,A1.2,topic,Topic only: Inflation accounting (price-level accounting),,2023-11,2,
+AFM-0007,A1.2,topic,Topic only: Stewardship accounting,,2024-05,1,
+AFM-0008,A1.4,define,"Evaluate three statements on whether AS 5 covers provisions and contingent liabilities, when provisions are recognized, and the definition of contingent liabilities.",,2023-05,1,Statements I and II are correct
+AFM-0009,A1.4,define,How can interest paid be classified in a Cash Flow Statement for a non-financial company under Ind AS 7?,,2026-05,1,Can be classified under Operating or Financing Activities
+AFM-0010,A1.4,define,How should a contingent liability be treated under Accounting Standard 29 (AS 29)?,,2026-05,1,Disclosed in notes when outflow is possible but not probable
+AFM-0011,A1.4,define,How should internally generated goodwill be treated under Accounting Standard 26 (AS 26)?,,2026-05,1,Not recognized as an asset
+AFM-0012,A1.4,incorrect-statement,"Identify the incorrect Accounting Standard title match among AS 2 (Valuation of Inventory), AS 4 (Contingencies and Events Occurring After the Balance Sheet Date), AS 15 (Employee Benefits), and AS 18 (Accounting for Government Grants).",,2023-11,1,AS 18 — Accounting for Government Grants (incorrect match)
+AFM-0013,A1.4,match,"Match AS 10 provisions covering PPE derecognition, PPE retired and held for disposal, site preparation costs, and deferred payment credit interest.",,2023-11,1,Carrying amount -> derecognised on disposal; Retired PPE -> lower of carrying amount and NRV; Site preparation -> directly attributable cost; Deferred payment -> difference recognised as interest over credit period
+AFM-0014,A1.4,define,On what basis does the three-stage Expected Credit Loss (ECL) model under IFRS 9 / Ind AS 109 classify financial assets?,,2026-05,1,Significant increase in credit risk since initial recognition
+AFM-0015,A1.4,case,Topic only: AS 16 — Borrowing Costs (case study),,2022-11,1,
+AFM-0016,A1.4,incorrect-statement,Topic only: Identifying the incorrect statement on Accounting Standards (AS),,2026-05,1,
+AFM-0017,A1.4,sum,Topic only: LIFO and FIFO inventory valuation numerical,,2025-11,1,
+AFM-0018,A1.4,match,Topic only: Match-the-following on Accounting Standards (AS),2 marks (reported in 2026-11),2024-05 | 2026-05 | 2026-11,5,
+AFM-0019,A1.4,define,"Under AS 5, in which situations is a company permitted to change its accounting policy?",,2025-05,1,"When mandated by law/statute, to comply with an accounting standard, or for a more appropriate presentation of financial statements"
+AFM-0020,A1.4,define,"Under Ind AS 109 / IFRS 9, what is Expected Credit Loss (ECL) provisioning for Stage 1 (performing) assets based on?",Stage 1 performing assets,2026-05,1,12-month ECL for credit risk not significantly increased
+AFM-0021,A1.4,define,Under which accounting standard in India is goodwill amortized over its useful life?,,2026-05,1,AS 26
+AFM-0022,A1.4,define,Under which accounting standard is the Expected Credit Loss (ECL) model prescribed?,,2026-05,1,Ind AS 109 / IFRS 9
+AFM-0023,A1.4,define,What disclosures are required under Ind AS 107?,,2026-05,1,"Significance of financial instruments for financial position and performance, and nature and extent of risks arising from them"
+AFM-0024,A1.4,define,What does Accounting Standard 1 (AS 1) define?,,2023-05 | unknown,2,Disclosure of accounting policies and practices
+AFM-0025,A1.4,define,What subject matter does Accounting Standard 19 (AS 19) deal with?,,2026-05,1,Leases
+AFM-0026,A1.4,define,What subject matter does Accounting Standard 4 (AS 4) deal with?,,2026-05,1,Contingencies and Events Occurring After the Balance Sheet Date
+AFM-0027,A1.4,define,Which Accounting Standard applies at the recording and reporting stage?,,2026-05,1,
+AFM-0028,A1.4,define,Which Accounting Standard deals with contingent liabilities and contingent assets?,,2026-05,1,AS 29
+AFM-0029,A1.4,define,Which Accounting Standard deals with valuation of inventories?,,2023-05,2,
+AFM-0030,A1.4,define,Which category of revenue is excluded from the scope of Accounting Standard 9 (AS 9)?,,2025-05,1,Revenue arising from construction contracts
+AFM-0031,A1.4,define,Which Indian Accounting Standard (AS) defines prior period items arising from errors or omissions in prior financial statements?,,2023-11,1,AS 5
+AFM-0032,A1.4,define,Which Indian Accounting Standard is claimed to deal with the computation and presentation of the Debt-Equity Ratio in financial statements?,,2023-05,1,AS 17 — Segment Reporting
+AFM-0033,A1.4,define,Which statement correctly reflects the disclosure requirement of AS 1 (Disclosure of Accounting Policies)?,,2025-05,1,All significant accounting policies used in preparing and presenting financial statements must be disclosed clearly as an integral part of the statements
+AFM-0034,A1.4,incorrect-statement,"Which statement is incorrect regarding AS 2 (Valuation of Inventories) on permitted cost formulas, exclusion of construction contract WIP, standard/retail cost techniques, and lower of cost or NRV?",,2023-11,1,LIFO method of inventory valuation is permitted for ordinarily interchangeable goods
+AFM-0035,A1.4,define,"Which statements about AS 1 are correct regarding disclosure of significant accounting policies, promoting better understanding of financial statements, and disclosing non-adherence to fundamental assumptions (going concern, consistency, accrual)?",,2023-05,2,"All four statements (I, II, III, and IV) are correct"
+AFM-0036,A1.4,define,"Which statements about AS 19 are correct regarding its effective date (1 April 2001), exclusion of pure service contracts, lease categories, dry leases, and finance lease terms?",Effective date: 1 April 2001,2023-11,1,Statements I and II only
+AFM-0037,A1.4,define,"Which statements are correct regarding AS 18 (related party reporting, disclosure of control relationships when transactions occur, and applicability to general-purpose and consolidated financial statements)?",,2023-11,1,Statements I and III only
+AFM-0038,A1.4,define,"Which statements are correct under AS 5 regarding separate disclosure of material ordinary items, separate disclosure of disposals of long-term investments, and the definition of prior period items?",,2023-05,2,Only I and II | Only II (CONFLICT)
+AFM-0039,A1.4,topic,Topic only: Accounting Standard applicable to depreciation.,,2023-05,2,
+AFM-0040,A1.4,topic,Topic only: Accounting standard for the reporting and recording stage,,2026-05,1,
+AFM-0041,A1.4,topic,Topic only: Accounting Standards (AS) in India,,2024-05 | 2025-11 | 2026-11,7,
+AFM-0042,A1.4,topic,"Topic only: Accounting Standards 18, 20, and 5",,2023-11,2,
+AFM-0043,A1.4,topic,Topic only: Accounting Standards 3 and 10,,2022-05,1,
+AFM-0044,A1.4,topic,Topic only: Accrual basis under Ind AS 1,,2024-05,1,
+AFM-0045,A1.4,topic,Topic only: AS 1 — Disclosure of Accounting Policies,,2023-05 | 2025-05 | 2025-11 | 2026-11,8,
+AFM-0046,A1.4,topic,"Topic only: AS 10 — Property, Plant and Equipment",,2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,13,
+AFM-0047,A1.4,topic,Topic only: AS 11 — The Effects of Changes in Foreign Exchange Rates,,2024-05,2,
+AFM-0048,A1.4,topic,Topic only: AS 12 — Accounting for Government Grants,,2026-05 | 2026-11,2,
+AFM-0049,A1.4,topic,Topic only: AS 14 — Accounting for Amalgamations,,2026-11,1,
+AFM-0050,A1.4,topic,Topic only: AS 16 — Borrowing Costs,,2024-11 | 2025-11,3,
+AFM-0051,A1.4,topic,Topic only: AS 18 — Related Party Disclosures,,2023-05 | 2026-05,3,
+AFM-0052,A1.4,topic,Topic only: AS 19 — Leases,,2024-05 | 2025-11,2,
+AFM-0053,A1.4,topic,Topic only: AS 2 inventory valuation using FIFO,,2024-11,1,
+AFM-0054,A1.4,topic,Topic only: AS 2 treatment of work-in-progress (WIP),,2024-05,1,
+AFM-0055,A1.4,topic,Topic only: AS 2 — Valuation of Inventories,,2022-11 | 2024-05 | 2025-05 | 2025-11 | 2026-11,9,
+AFM-0056,A1.4,topic,Topic only: AS 20 — Earnings Per Share,,2026-11,1,
+AFM-0057,A1.4,topic,Topic only: AS 21 — Consolidated Financial Statements,,2026-11,1,
+AFM-0058,A1.4,topic,Topic only: AS 22 — Accounting for Taxes on Income,,2022-11,1,
+AFM-0059,A1.4,topic,Topic only: AS 23 — Accounting for Investments in Associates,,2026-11,1,
+AFM-0060,A1.4,topic,Topic only: AS 24 — Discontinuing Operations,,2026-11,1,
+AFM-0061,A1.4,topic,Topic only: AS 25 — Interim Financial Reporting,,2026-11,1,
+AFM-0062,A1.4,topic,Topic only: AS 26 — Intangible Assets,,2026-05,1,
+AFM-0063,A1.4,topic,Topic only: AS 27 — Financial Reporting of Interests in Joint Ventures,,2026-11,1,
+AFM-0064,A1.4,topic,Topic only: AS 28 — Impairment of Assets,,2026-11,1,
+AFM-0065,A1.4,topic,"Topic only: AS 29 — Provisions, Contingent Liabilities and Contingent Assets",,2022-11 | 2024-11 | 2026-11,9,
+AFM-0066,A1.4,topic,Topic only: AS 3 — Cash Flow Statements,,2022-11 | 2024-11 | 2026-05,4,
+AFM-0067,A1.4,topic,Topic only: AS 4 — Contingencies and Events Occurring After the Balance Sheet Date,,2023-05 | 2024-05 | 2024-11 | 2026-05 | 2026-11 | unknown,10,
+AFM-0068,A1.4,topic,Topic only: AS 7 — Construction Contracts,,2022-11 | 2023-11 | 2025-05 | 2026-05 | 2026-11,6,
+AFM-0069,A1.4,topic,Topic only: AS 9 — Revenue Recognition,,2024-11 | 2025-11 | 2026-11,5,
+AFM-0070,A1.4,topic,Topic only: Cash inflows under AS 3,,2026-05,1,
+AFM-0071,A1.4,topic,"Topic only: Ind AS 1 and AS 10 (Property, Plant and Equipment)",,2024-05,1,
+AFM-0072,A1.4,topic,Topic only: Ind AS 107 — Financial Instruments: Disclosures,,2024-11,1,
+AFM-0073,A1.4,topic,Topic only: Ind AS 113 — Fair Value Measurement,,2024-11,1,
+AFM-0074,A1.4,topic,Topic only: Ind AS 116 — Leases,,2026-05,1,
+AFM-0075,A1.4,topic,Topic only: Ind AS 21 — The Effects of Changes in Foreign Exchange Rates,,2023-11,2,
+AFM-0076,A1.4,topic,Topic only: Indian Accounting Standards (Ind AS),,2023-11,2,
+AFM-0077,A1.4,topic,Topic only: Inventory valuation,,2025-05,1,
+AFM-0078,A1.4,topic,Topic only: LIFO and FIFO inventory valuation methods,,2025-05 | 2026-11,3,
+AFM-0079,A1.4,topic,Topic only: Statement-based question on AS 5,,unknown,1,
+AFM-0080,A1.5,topic,Topic only: Generally Accepted Accounting Principles (GAAP),,2025-05,1,
+AFM-0081,A1.7,compare,Topic only: Difference between US GAAP and IFRS,,2024-05,2,
+AFM-0082,A1.8,define,What is the definition of transfer pricing?,,2023-11,1,"Determining the costs of goods and services when different divisions of a multi-entity company transact with each other, especially in cross-border transactions"
+AFM-0083,A1.8,topic,Topic only: Inter-firm transactions and transfer pricing,,2024-05,1,
+AFM-0084,A1.8,topic,Topic only: Transfer pricing,,2023-11 | 2026-05 | 2026-11,8,
+AFM-0085,A1.8,topic,Topic only: Transfer pricing policy,,2026-05,1,
+AFM-0086,A1.8,topic,Topic only: Transfer pricing under the Adjusted Market Price method,,2026-11,1,
+AFM-0087,A2.1,case,A company acquires headquarters land for Rs. 2 million and records only its monetary cost while excluding its prestige and strategic value. Which accounting concept is applied?,Land value: Rs. 2 million,2023-11,1,Money Measurement Concept
+AFM-0088,A2.1,case,A company switches its depreciation method from straight-line to written down value and clearly discloses the financial impact in its annual statements. Which accounting principle or convention is inferred from this disclosure?,,2023-11,1,Consistency
+AFM-0089,A2.1,case,"A manufacturing company adjusts prepaid expenses, outstanding expenses, and deferred revenue expenditure when preparing its final accounts. Which accounting concept is being applied?",,2023-11,1,Matching Concept
+AFM-0090,A2.1,define,According to which accounting convention is the market value of investments shown as a footnote?,,2025-05,1,Disclosure
+AFM-0091,A2.1,define,How are non-monetary transactions treated in books of accounts?,,2025-05,1,Not recorded
+AFM-0092,A2.1,incorrect-statement,"Identify the incorrect statement regarding basic accounting effects of cash purchases, proprietor drawings, credit purchases, and commission received.",,2025-05,1,Liabilities decrease when goods are purchased on credit
+AFM-0093,A2.1,match,Topic only: Match-the-following on accounting concepts,,2022-05 | 2025-11,2,
+AFM-0094,A2.1,define,Under which accounting concept are human assets excluded from the balance sheet in their present form?,,2025-05,1,Money Measurement
+AFM-0095,A2.1,define,"When a low-value long-term asset such as a wall clock is written off as an expense in the same accounting period, which accounting concept is applied?",,2025-05,1,Materiality Concept
+AFM-0096,A2.1,define,Which accounting principle underlies allocating long-term expenses across multiple accounting periods and the related challenges?,,2025-05,1,Accounting Period Concept
+AFM-0097,A2.1,topic,Topic only: Accounting concepts and conventions,4 to 5 questions reported (2025-05),2022-11 | 2023-05 | 2023-11 | 2024-05 | 2025-05,11,
+AFM-0098,A2.1,topic,Topic only: Accounting conventions and concepts,,2022-05,1,
+AFM-0099,A2.1,topic,Topic only: Cost concept of accounting,,2024-05,4,
+AFM-0100,A2.1,topic,Topic only: Historical record concept,,2024-05,1,
+AFM-0101,A2.1,topic,Topic only: Matching concept,,2025-05 | 2026-11,2,
+AFM-0102,A2.1,topic,Topic only: Materiality concept,,2025-05,1,
+AFM-0103,A2.1,topic,Topic only: Money measurement concept,,2023-11 | 2025-05,5,
+AFM-0104,A2.2,case,"A bakery owner keeps personal and business finances separate by using a dedicated business bank account, distinct accounting records, and separate registration. Which accounting concept is applied?",,2023-11,1,Business Entity Concept
+AFM-0105,A2.2,match,Topic only: Match-the-following on business entity concept and going concern concept,,2025-05,1,
+AFM-0106,A2.2,define,Under which accounting concept is the owner or partner treated as a creditor of the business to the extent of their capital contribution?,,2023-11 | 2025-05,2,Business Entity Concept
+AFM-0107,A2.2,define,What does the Going Concern concept in accounting assume about a business?,,2023-05 | 2026-05,4,The business will continue operating for the foreseeable future / indefinitely | Guaranteed to be profitable in the future (CONFLICT)
+AFM-0108,A2.2,topic,Topic only: Business entity (separate entity) concept,,2023-11 | 2024-11 | 2026-05 | 2026-11,9,
+AFM-0109,A2.2,topic,Topic only: Going concern concept,,2023-05 | 2024-11 | 2026-11 | unknown,8,
+AFM-0110,A2.3,define,Topic only: Definition of the double entry system,,2022-11,1,
+AFM-0111,A2.3,topic,Topic only: Accounting entries,,2023-05,2,
+AFM-0112,A2.3,topic,Topic only: Accounting entry for arrears,,2026-05,1,
+AFM-0113,A2.3,topic,Topic only: Demerits of the double entry system,,2022-11,1,
+AFM-0114,A2.3,topic,Topic only: Single entry system of accounting,,2024-05,1,
+AFM-0115,A2.4,define,How should closing stock be valued according to accounting principles?,,2023-05 | 2025-05,3,Lower of cost or net realisable value / market value
+AFM-0116,A2.4,topic,Topic only: Principle of conservatism,,2023-11,2,
+AFM-0117,A2.5,define,Under which accounting concept must the earning process be complete or near completion for revenue to be recognized?,,2023-11,1,Realisation concept
+AFM-0118,A2.5,define,Which accounting concept determines when revenue is treated as realized or earned?,,2025-05,1,Revenue Recognition Concept
+AFM-0119,A2.5,topic,Topic only: Cost concept and revenue recognition / realisation concept,,2023-11 | 2024-05,3,
+AFM-0120,A2.5,topic,Topic only: Realisation concept,,2022-11 | 2024-05 | 2025-05,3,
+AFM-0121,A2.6,case,A company provides services to a client in December 2022 and receives payment in January 2023. When should it recognize the revenue under the accrual concept?,Service provided: Dec 2022; payment received: Jan 2023,2023-05,1,In December 2022
+AFM-0122,A2.6,compare,Topic only: Income recognition on standard assets (accrual basis) versus NPAs (cash basis),,2023-11,2,
+AFM-0123,A2.6,define,What does the accrual concept in accounting entail?,,2023-05,2,"Recognizing revenue and expenses when they are incurred, regardless of when cash is exchanged"
+AFM-0124,A2.6,topic,Topic only: Accrual basis and accrual concept of accounting,,2023-05 | 2024-05 | 2024-11 | unknown,8,
+AFM-0125,A3.1,define,What type of book of account is the Sales Book?,,2026-05,1,Subsidiary Book (Book of Original Entry)
+AFM-0126,A3.1,define,What type of purchases are recorded in the Purchase Book (Purchases Journal)?,,2023-05,2,Credit purchases of goods-in-trade | Both credit and cash purchases of goods-in-trade CONFLICT
+AFM-0127,A3.2,compare,"Identify the odd one out among Salary Outstanding, Rent Outstanding, and Carriage.",,2022-11,1,
+AFM-0128,A3.2,incorrect-statement,"Identify which accounts among Cash Account, Capital Account, and Salary Account are NOT Nominal Accounts.",,2023-11,1,Cash A/c and Capital A/c
+AFM-0129,A3.2,incorrect-statement,Identify which given account example is NOT a Real Account.,,2026-05,1,
+AFM-0130,A3.2,define,"In accounting, what is the term for a person who owes money to a business, and what is the term for a person to whom the business owes money?",,2023-05,1,Debtor; Creditor
+AFM-0131,A3.2,define,"In which account or financial statement is the purchase of machinery to expand manufacturing capacity recorded (Trading Account, Profit and Loss Account, or Ledger)?",,2023-05,1,Ledger Statement
+AFM-0132,A3.2,define,Under which category of accounts is a Patent classified?,,2022-11,1,Real Account (Intangible)
+AFM-0133,A3.2,define,"Under which category of accounts is Goodwill classified, and which golden rule applies to it?",,2026-05,1,"Intangible Real Account; Debit what comes in, Credit what goes out"
+AFM-0134,A3.2,define,Under which category of accounts is Rent Receivable classified?,,2025-11,2,Representative Personal Account | Nominal Account CONFLICT
+AFM-0135,A3.2,define,Which account types (Real and Personal accounts) are carried forward to the Balance Sheet?,,2026-05,1,
+AFM-0136,A3.2,incorrect-statement,"Which statements about balancing a ledger account (placement of 'By Balance c/d' when debit exceeds credit, and what a debit balance represents for assets, expenses, or personal accounts) are correct?",,2023-11,1,Statements II and III only
+AFM-0137,A3.2,topic,Topic only: cash and furniture accounts,,2024-05,1,
+AFM-0138,A3.2,topic,"Topic only: classification of Real, Personal, and Nominal accounts.",,2022-05 | 2023-05 | 2026-11,4,
+AFM-0139,A3.2,topic,Topic only: debtor and creditor concepts.,,2023-05 | unknown,3,
+AFM-0140,A3.2,topic,Topic only: deferred account (deferred revenue/expense).,,2026-05,1,
+AFM-0141,A3.2,topic,Topic only: furniture account classification,,2024-05,1,
+AFM-0142,A3.2,topic,Topic only: nominal accounts.,,2023-11 | 2025-11 | 2026-11,5,
+AFM-0143,A3.2,topic,Topic only: personal accounts.,,2024-05 | 2025-11 | 2026-11,3,
+AFM-0144,A3.2,topic,Topic only: real accounts.,,2023-11 | 2024-11 | 2026-11,4,
+AFM-0145,A3.2,topic,Topic only: real and nominal accounts.,,2022-05 | 2022-11 | 2024-05,3,
+AFM-0146,A3.3,define,"In bookkeeping, what does a debit entry represent on an account?",,2023-05,1,An entry on the left-hand side of an account
+AFM-0147,A3.3,define,"In bookkeeping, what does a debit represent?",,2023-05,1,An entry on the left-hand side of an account
+AFM-0148,A3.3,define,"Topic only: golden rules of accounting (Personal, Real, and Nominal accounts).",,2022-05 | 2023-05 | 2023-11 | 2024-05 | 2024-11 | 2026-05 | unknown,12,"Personal: Debit receiver, Credit giver; Real: Debit what comes in, Credit what goes out; Nominal: Debit expenses/losses, Credit profits/gains"
+AFM-0149,A3.3,define,"Under double-entry bookkeeping, which change (such as increase in assets or decrease in liabilities) is recorded as a debit entry?",,unknown,1,
+AFM-0150,A3.3,define,What is the golden rule of accounting for Nominal Accounts?,,2026-05,1,"Debit all expenses and losses, Credit all incomes and gains"
+AFM-0151,A3.3,define,What is the golden rule of accounting for Real Accounts?,,2023-05 | 2024-11 | 2026-05 | 2026-11,8,
+AFM-0152,A3.3,case,"When a customer deposits ₹10,000 into a savings account, whether the bank records a Debit or a Credit in the customer's account?","Deposit = ₹10,000",2023-05,1,Credit
+AFM-0153,A3.3,case,"When a customer withdraws ₹2,000 from a savings account, whether the bank records a Debit or a Credit in the customer's account?","Withdrawal = ₹2,000",2023-05,1,Debit
+AFM-0154,A3.3,define,Which golden rule of accounting applies to the Cash Account?,,2023-05,2,"Debit what comes in, credit what goes out | Debit all expenses and losses, credit all incomes and gains CONFLICT"
+AFM-0155,A3.3,topic,Topic only: Debtor and creditor concept,,2023-05,2,
+AFM-0156,A3.3,topic,Topic only: identifying which account is debited or credited in accounting entries.,,2023-05 | 2026-05 | 2026-11 | unknown,6,
+AFM-0157,A3.4,define,What is the name of a transaction recorded in the Cash Book that affects both cash and bank columns simultaneously (both debit and credit of cash and cash equivalents)?,,2023-05 | 2023-11,3,Contra entry
+AFM-0158,A3.4,topic,Topic only: petty cash book and its accounting treatment.,,2022-11 | 2026-11,4,
+AFM-0159,A3.4,topic,Topic only: types of petty cash books and systems (Simple and Imprest systems).,,2026-11,3,
+AFM-0160,A3.5,sum,"A seller receives ₹1,00,000 settlement from a debtor after allowing a 1% cash discount. What is the correct journal entry in the seller's books?","Receivable = ₹1,00,000; Cash discount = 1%",2025-05,1,"Cash A/c Dr. ₹99,000, Discount Allowed A/c Dr. ₹1,000 To Debtor A/c ₹1,00,000"
+AFM-0161,A3.5,define,A trader purchases goods for cash from a supplier. Which account is debited in the books of accounts?,,2023-05,1,Goods A/c
+AFM-0162,A3.5,incorrect-statement,Identify the false statement regarding the relationship and differences between a Journal and a Ledger.,,2023-11,1,Journal is analytical and ledger is chronological (false — reversed)
+AFM-0163,A3.5,match,"Match terms relating to ledger posting, narration, trial balance, and balancing of accounts.",,2025-11,2,
+AFM-0164,A3.5,define,What is the correct complete journal entry (including narration) for recording an accrued/payable expense?,,2025-05,1,Expense A/c Dr. To Expense Payable A/c (Being expense payable for the year)
+AFM-0165,A3.5,define,What is the definition of a ledger?,,2026-05,1,
+AFM-0166,A3.5,define,"When a business purchases goods for cash from a supplier, which account is debited?",,2023-05,1,Goods A/c
+AFM-0167,A3.5,define,"When a company receives cash from a customer, which account is debited and which account is credited?",,2023-05,2,Cash account debited; Sales account credited
+AFM-0168,A3.5,topic,Topic only: compound (double) journal entry.,,2023-11,2,
+AFM-0169,A3.5,topic,Topic only: journal and ledger definitions.,,2023-11,2,
+AFM-0170,A3.5,topic,Topic only: journal entries for expenses.,,2025-11,1,
+AFM-0171,A3.5,topic,Topic only: journal entries.,,2022-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-11,21,
+AFM-0172,A3.5,topic,Topic only: journal entry for discount.,,2024-11,1,
+AFM-0173,A3.5,topic,Topic only: ledger entry posting.,,2025-11,1,
+AFM-0174,A3.5,topic,Topic only: narration in journal entries,,2025-11,1,
+AFM-0175,A3.5,topic,Topic only: Rent paid through cheque,,2024-05,1,
+AFM-0176,A4.1,topic,Topic only: Cash Book and cash book transactions.,,2024-05 | 2024-11,2,
+AFM-0177,A4.1,topic,Topic only: Cash book entries,2 questions,2023-11,2,
+AFM-0178,A4.3,compare,"Compare the Cash Book and Bank Passbook, including how debit and credit sides correspond between them.",,2022-05 | 2023-05 | 2025-11 | 2026-05 | 2026-11,7,"Cash Book debit = receipts, credit = payments; Passbook debit = payments, credit = receipts"
+AFM-0179,A4.4,case,"Identify a possible cause of difference when the Cash Book balance is ₹55,000 and the Passbook balance is ₹67,000.","Cash book = ₹55,000; Passbook = ₹67,000",2025-05,1,
+AFM-0180,A4.4,incorrect-statement,"Which statements about a Bank Reconciliation Statement (Passbook as mirror image of Cash Book, three headings of causes of difference, standing-instruction collections, and bank entry on dishonour of deposited cheque) are correct?",,2023-11,1,Statements I and II only
+AFM-0181,A4.4,topic,Topic only: bank payment executed through a standing instruction (reconciliation effect),,2024-11,1,
+AFM-0182,A4.5,define,What is the meaning and definition of a Bank Reconciliation Statement (BRS)?,,unknown,1,
+AFM-0183,A4.6,sum,"A customer's bank statement shows ₹25,000 while his records show ₹30,000; outstanding cheques total ₹5,000 and an unrecorded bank service fee is ₹500. What is the corrected reconciled balance?","Bank statement = ₹25,000; Cash Book = ₹30,000; Outstanding cheques = ₹5,000; Bank fee = ₹500",2023-05,1,"₹34,500"
+AFM-0184,A4.6,sum,"Calculate the reconciled balance given Cash Book balance, dividend collected by bank, rent paid by bank, and cheques issued but not presented for payment.",,2023-11,2,
+AFM-0185,A4.6,sum,"Given a Cash Book balance of ₹15,000 on 31 August, outstanding cheques of ₹5,000, an unrecorded deposit of ₹2,000, and bank charges of ₹500 debited by the bank, calculate the Passbook balance.","Cash Book = ₹15,000; Outstanding cheques = ₹5,000; Unrecorded deposit = ₹2,000; Bank charges = ₹500",2023-05,1,"₹11,500"
+AFM-0186,A4.6,sum,"If the Passbook shows a credit balance of ₹25,000, cheques issued but not presented total ₹5,000, and cheques deposited but not credited total ₹3,000, what is the balance as per the Cash Book?","Passbook Cr = ₹25,000; Issued not presented = ₹5,000; Deposited not credited = ₹3,000",2026-05,1,"₹23,000"
+AFM-0187,A4.6,sum,"If the Passbook shows an overdraft balance of ₹10,000 and a cheque of ₹2,000 issued has not yet been presented for payment, what is the balance as per the Cash Book?","Passbook overdraft = ₹10,000; Unpresented cheque = ₹2,000",2026-05,1,"Overdraft of ₹8,000"
+AFM-0188,A4.6,sum,Topic only: numerical problem on Bank Reconciliation Statement (finding Passbook or Cash Book balance).,,2024-11 | 2025-11 | unknown,4,
+AFM-0189,A4.6,topic,Topic only: Bank Reconciliation Statement (BRS).,,2022-05 | 2022-11 | 2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,32,
+AFM-0190,A4.7,incorrect-statement,Evaluate three statements on Bank Reconciliation: (I) it identifies discrepancies between cash book and bank statement; (II) it helps detect fraudulent transactions; (III) it is a legal requirement for all businesses.,,2023-05,1,Statements I and II are correct
+AFM-0191,A4.7,incorrect-statement,"Which statements about a Bank Reconciliation Statement (identifying discrepancies, whether credit balance in bank statement means overdraft, adjusting bank charges/interest in company books, and relevance to small businesses) are correct?",,2023-05,2,"I and II | I, II, and III CONFLICT"
+AFM-0192,A4.7,who,Who prepares a Bank Reconciliation Statement (BRS) and for what purpose?,,2023-05,1,Prepared by the account holder to reconcile their books with the bank's records
+AFM-0193,A4.7,define,Why is a Bank Reconciliation Statement required?,,unknown,1,
+AFM-0194,A4.10,define,"Which statements list the advantages of preparing a Bank Reconciliation Statement (verifying cash book precision, management control, exposing fraud by cash/cheque staff, and enabling prompt error correction)?",,2023-05,2,"I, II, III, IV | I & II CONFLICT"
+AFM-0195,A5.1,define,"Which account balance among drawings, purchases, suppliers, and sales returns appears on the credit side of a Trial Balance?",,2023-11,1,Suppliers
+AFM-0196,A5.1,define,Which account balances are posted on the debit side of a Trial Balance?,,2023-11,2,
+AFM-0197,A5.1,topic,Topic only: Trial Balance.,,2022-05 | 2022-11 | 2024-05 | 2024-11 | 2025-05,6,
+AFM-0198,A5.3,define,What are the rules and facts governing the preparation of a Trial Balance?,,2026-05,1,
+AFM-0199,A5.4,sum,"A sum of ₹10,000 was wrongly debited to Repairs Account instead of Machinery Account, and the debit total of the Trial Balance is ₹1,99,000. What will the Trial Balance total be after rectification?","Wrong debit = ₹10,000; Trial Balance debit total = ₹1,99,000",2023-05,1,"₹1,99,000"
+AFM-0200,A5.4,incorrect-statement,"Which types of errors (among compensating errors, errors of commission, errors of complete omission, and errors of principle) do NOT affect the agreement of a Trial Balance?",,2023-11,1,"Compensating errors, errors of complete omission, and errors of principle (I, III, and IV)"
+AFM-0201,A5.5,define,Debiting wages paid for constructing a building to the Wages Account is an example of which type of accounting error?,,2023-11,1,Error of Principle
+AFM-0202,A5.5,define,What is an Error of Omission in accounting?,,2023-05 | 2026-05,3,Failing to record a transaction in the books of accounts
+AFM-0203,A5.5,define,When does an Error of Principle arise in accounting?,,2026-05,1,"When a transaction is recorded in the wrong class of account (e.g., capital vs revenue)"
+AFM-0204,A5.5,topic,Topic only: accounting errors and types of errors.,,2022-05 | 2022-11 | 2025-11 | 2026-11,7,
+AFM-0205,A5.5,topic,Topic only: clerical errors in accounting.,,2023-11,4,
+AFM-0206,A5.5,topic,Topic only: Error of Commission.,,2022-11 | 2024-05 | 2025-11 | 2026-11,6,
+AFM-0207,A5.5,topic,Topic only: Error of Principle.,,2025-11 | 2026-05,3,
+AFM-0208,A5.7,sum,"What journal entry rectifies a sale of ₹7,500 that was erroneously posted to Mohan's account instead of Sohan's account?","Sale = ₹7,500",2023-05,2,"Debit Mohan A/c and Credit Sohan A/c ₹7,500 | Debit Sales A/c and Credit Sohan A/c ₹15,000 CONFLICT"
+AFM-0209,A5.7,sum,"What journal entry rectifies credit sales of ₹7,000 to Mohan that were wrongly posted to Karan's account?","Credit sale = ₹7,000",2023-11,1,"Mohan A/c Dr. ₹7,000 To Karan A/c ₹7,000"
+AFM-0210,A5.7,sum,"What rectification entry corrects an overstatement of revenue by ₹10,000 in the books?","Revenue overstatement = ₹10,000",2023-05,1,"Debit Revenue ₹10,000; Credit Cash ₹10,000"
+AFM-0211,A5.7,topic,Topic only: rectification entry in Trial Balance for a sales value error.,,2025-05,1,
+AFM-0212,A5.7,topic,Topic only: rectification entry relating to Calls in Arrears.,,2023-11,2,
+AFM-0213,A5.7,topic,Topic only: rectification of accounting errors and rectification entries.,,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,16,
+AFM-0214,A5.7,topic,Topic only: rectification of an Error of Commission.,,2025-11,1,
+AFM-0215,A5.7,topic,Topic only: reversal entry.,,2025-11,1,
+AFM-0216,A5.8,sum,"Calculate the Suspense Account balance required to rectify: Sales Book undercast by ₹300, Purchases Book undercast by ₹400, Return Inwards Book undercast by ₹200, and Return Outwards Book undercast by ₹100.",Sales undercast ₹300; Purchases undercast ₹400; Return Inwards undercast ₹200; Return Outwards undercast ₹100,2023-11,1,Credit ₹200
+AFM-0217,A5.8,sum,Goods worth ₹820 sold to a customer were correctly entered in the Sales Book but posted to the customer's account as ₹280. What is the rectification entry?,Correct sale = ₹820; Posted = ₹280,2023-11,1,Debit Customer (XYZ) A/c ₹540; Credit Suspense A/c ₹540
+AFM-0218,A5.8,define,When and for what purpose is a Suspense Account opened?,,2023-05 | 2026-05,3,When the trial balance does not tally (due to a one-sided error) to temporarily hold the difference until errors are located and corrected
+AFM-0219,A5.8,topic,Topic only: Suspense Account.,,2023-05 | 2024-05 | 2024-11 | 2026-05 | 2026-11 | unknown,8,
+AFM-0220,A5.10,topic,Topic only: adjusting journal entries.,,2026-05,1,
+AFM-0221,A6.1,define,What accounting term describes allocating the cost of a tangible asset over its useful life?,,unknown,1,
+AFM-0222,A6.1,define,What is depreciation?,,2024-05,1,
+AFM-0223,A6.1,incorrect-statement,"Which statement about depreciation is incorrect with respect to book value, non-cash nature, cash profit, and revenue matching?",,2025-05,1,Depreciation increases the cash profit of a business
+AFM-0224,A6.1,topic,Topic only: What depreciation is charged against.,,2023-11,1,
+AFM-0225,A6.3,define,"Which listed purposes—ascertaining current market value, allocating asset cost over its useful life, establishing salvage value, or computing tax liability—are valid reasons for computing depreciation?",,2023-05,2,Only allocating cost over useful life | Allocating cost over useful life and establishing salvage value | CONFLICT
+AFM-0226,A6.4,incorrect-statement,Which factor is never used when calculating depreciation on a fixed asset?,,2025-05,1,Estimated replacement value
+AFM-0227,A6.4,topic,Topic only: Depreciable value of an asset.,,2024-05,2,
+AFM-0228,A6.4,topic,Topic only: Salvage value.,,2026-05,1,
+AFM-0229,A6.6,define,Which depreciation method reduces the book value of an asset to zero by the end of its useful life?,,2026-05,1,
+AFM-0230,A6.6,topic,Topic only: Depreciation and depreciation accounting.,,2022-05 | 2022-11 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,25,
+AFM-0231,A6.6,topic,Topic only: Depreciation computation comparing Straight Line and Written Down Value methods.,,2022-11 | 2023-05,5,
+AFM-0232,A6.6,topic,Topic only: Methods of depreciation and depreciation numerical calculations.,,2023-05 | 2025-11 | 2026-05 | 2026-11 | unknown,12,
+AFM-0233,A6.7,sum,Calculate the annual depreciation expense on a computer system using the Straight Line Method.,"Cost = Rs 80,000; useful life = 4 years; salvage value = Rs 10,000",2023-05,2,"None of the above (exact figure Rs 17,500)"
+AFM-0234,A6.7,sum,Calculate the annual depreciation expense on a machine using the Straight Line Method.,"Cost = Rs 50,000; useful life = 5 years; salvage value = Rs 5,000",2023-05,2,"Rs 9,000 | Rs 10,500 | CONFLICT"
+AFM-0235,A6.7,sum,Calculate the annual depreciation on machinery using the Straight Line Method.,"Cost = Rs 1,00,000; useful life = 5 years; salvage value = Rs 10,000",2023-05,1,"Rs 18,000"
+AFM-0236,A6.7,sum,Calculate the annual depreciation on machinery with no salvage value using the Straight Line Method.,"Cost = Rs 2,00,000; useful life = 5 years",2023-05,1,"Rs 40,000"
+AFM-0237,A6.7,sum,"Find the original cost of an asset depreciated under the Straight Line Method given its annual depreciation, useful life, and salvage value.","Annual depreciation = Rs 10,000; useful life = 5 years; salvage value = Rs 5,000",2025-05,1,"Rs 55,000"
+AFM-0238,A6.7,define,Which depreciation method charges the same amount of depreciation every year?,,2023-05,2,
+AFM-0239,A6.7,define,Which statement accurately describes the annual depreciation charge under the Straight Line Method?,,2023-05,2,The depreciation cost remains consistent over the asset's useful life
+AFM-0240,A6.7,incorrect-statement,Which statement is not a feature of the Straight Line Method of depreciation?,,2023-11,1,More relevant where the asset gives better performance in initial periods than later
+AFM-0241,A6.7,topic,Topic only: Straight Line Method (SLM) of depreciation and numericals.,,2022-11 | 2023-05 | 2024-05 | 2024-11 | 2025-11 | 2026-05 | 2026-11 | unknown,14,
+AFM-0242,A6.8,sum,Calculate depreciation on machinery under the Written Down Value method (incomplete recalled figures).,"Cost = Rs 20,000",2024-11,1,
+AFM-0243,A6.8,sum,Calculate depreciation under the Written Down Value method given purchase price and salvage value (incomplete recalled figures).,"Cost = Rs 3,00,000; salvage value = Rs 1,00,000",2026-05,1,
+AFM-0244,A6.8,sum,Calculate the 2nd-year depreciation charge on machinery using the Written Down Value method.,"Cost = Rs 5,00,000; salvage value = Rs 50,000; WDV rate = 20%",2026-05,1,"Rs 80,000"
+AFM-0245,A6.8,sum,Calculate the book value of a machine at the end of the 3rd year (and 2nd-year depreciation) using the reducing balance method.,"Cost = Rs 1,00,000; useful life = 5 years; salvage value = Rs 10,000; WDV rate = 20%",2023-05,2,"Rs 46,080 | Rs 86,400 | CONFLICT"
+AFM-0246,A6.8,sum,Calculate the depreciation for the year on a motor car under the Written Down Value method given its cost and opening accumulated depreciation.,"Cost = Rs 58,000; accumulated depreciation = Rs 11,600; WDV rate = 20% p.a.",2025-05,1,"Rs 9,280"
+AFM-0247,A6.8,sum,Calculate the total accumulated depreciation over 3 years on machinery using the diminishing balance method.,"Cost = Rs 1,00,000; WDV rate = 20% p.a.; period = 3 years",2023-05,1,"Rs 48,800"
+AFM-0248,A6.8,sum,Calculate the value of machinery at the beginning of the 3rd year under the diminishing balance method.,"Cost = Rs 4,00,000; scrap value = Rs 60,000; WDV rate = 15% p.a.",2023-05,1,"Rs 3,60,000"
+AFM-0249,A6.8,sum,Calculate the Year 2 depreciation on a machine with no residual value using the Written Down Value method.,"Cost = Rs 1,00,000; useful life = 5 years; salvage value = 0; WDV rate = 20%",2026-05,1,"Rs 16,000"
+AFM-0250,A6.8,sum,Find the book value of a car after 3 years under the Written Down Value method.,"Cost = Rs 3,00,000; WDV rate = 10% p.a.; period = 3 years",2025-05,1,"Rs 2,18,700"
+AFM-0251,A6.8,sum,Find the book value of equipment after 2 years under the Written Down Value method.,"Cost = Rs 8,20,000; useful life = 8 years; salvage value = Rs 65,000; WDV rate = 20%",2023-05,2,"Rs 4,83,200"
+AFM-0252,A6.8,define,On what base value is depreciation calculated each year under the Written Down Value (WDV) method?,,2026-05,2,Book value at the beginning of each year (previous year value x rate)
+AFM-0253,A6.8,define,Which depreciation method is also called the Reducing Balance Method?,,2023-05,1,Written Down Value (WDV) method
+AFM-0254,A6.8,define,"Which statements correctly describe the Written Down Value method regarding reducing asset value toward salvage value, higher early-year depreciation, and equivalence to the Straight Line Method?",,2023-05,1,Reduces value toward salvage value and gives higher depreciation in earlier years (not same as SLM)
+AFM-0255,A6.8,topic,Topic only: Written Down Value (WDV) method of depreciation and numericals.,,2022-11 | 2024-05 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,12,
+AFM-0256,A6.11,sum,Calculate the first-year depreciation on a machine using the Units of Production method.,"Cost = Rs 1,00,000; salvage value = Rs 10,000; total estimated output = 50,000 units; Year 1 output = 6,500 units",2023-11,1,"Rs 11,700"
+AFM-0257,A6.11,topic,Topic only: Units of Production method of depreciation.,,2023-11 | 2026-11,5,
+AFM-0258,A6.12,sum,Calculate the third-year depreciation on a vehicle using the Sum of the Years' Digits method.,"Cost = Rs 5,00,000; useful life = 8 years",2023-05,1,"Rs 31,250"
+AFM-0259,A6.12,topic,Topic only: Sum of the Years' Digits (SYD) method of depreciation.,,2025-05 | 2026-11,4,
+AFM-0260,A6.13,define,By what means is a sinking fund systematically accumulated to meet a specified future amount?,,2023-05,2,Equal periodic deposits
+AFM-0261,A6.13,topic,Topic only: earmarked investments (specific-purpose investments such as sinking fund investments),,2023-11,2,
+AFM-0262,A6.13,topic,Topic only: Sinking fund.,,2022-05 | 2022-11 | 2025-05 | 2025-11 | 2026-05,7,
+AFM-0263,A6.14,define,"Under AS 26, over what period should an intangible asset be amortized?",Rebuttable presumption ceiling: 10 years,2026-05,1,"Useful life, with a rebuttable presumption that it does not exceed 10 years"
+AFM-0264,A6.14,define,Under which head of a balance sheet are mining rights and computer software presented?,,2023-11,1,Intangible assets
+AFM-0265,A6.14,define,What does Accounting Standard 26 (AS 26) deal with?,,2026-05 | 2026-11,2,Accounting for Intangible Assets
+AFM-0266,A6.14,topic,Topic only: Copyright as an intangible asset.,,2022-11,1,
+AFM-0267,A6.14,topic,Topic only: Intangible assets.,,2025-05 | 2026-05 | 2026-11,4,
+AFM-0268,A7.2,compare,How does capital expenditure differ from revenue expenditure in terms of benefit period and accounting treatment?,,2026-05,2,Capital expenditure creates a long-term asset or benefits more than one accounting period and is capitalized
+AFM-0269,A7.2,define,How is expenditure on a major advertising campaign classified in accounting?,,2023-11,1,Deferred revenue expenditure
+AFM-0270,A7.2,define,How is freight expense incurred to transport newly acquired machinery classified?,,2023-11,1,Capital expenditure
+AFM-0271,A7.2,define,"If wages are paid for the installation of machinery, which account should be debited?",,2023-05 | 2024-11,3,Machinery Account
+AFM-0272,A7.2,define,What type of expenditure is the acquisition of machinery by a manufacturing firm?,,2023-05,2,Capital expenditure | Deferred revenue expenditure | CONFLICT
+AFM-0273,A7.2,define,Which account is debited when wages are paid for the installation of machinery?,,2024-11,1,
+AFM-0274,A7.2,incorrect-statement,Which of the listed characteristics is not a feature of capital expenditure?,,2023-11,1,Incurs regular and recurring costs
+AFM-0275,A7.2,topic,Topic only: Accounting treatment of research and development expenditure.,,2023-05 | 2024-11,4,
+AFM-0276,A7.2,topic,Topic only: Capital expenditure.,,2022-11 | 2025-11,2,
+AFM-0277,A7.2,topic,Topic only: Capital versus revenue treatment of machine construction cost.,,2025-11,1,
+AFM-0278,A7.2,topic,Topic only: Distinction between capital and revenue expenditure.,,2022-11 | 2025-05 | 2025-11 | 2026-11,8,
+AFM-0279,A7.2,topic,Topic only: Plant and machinery purchase,,2023-05,2,
+AFM-0280,A7.2,topic,Topic only: Research and development expenditure treated as capital expenditure.,,2026-11,2,
+AFM-0281,A7.2,topic,Topic only: Revenue expenditure.,,2023-11 | 2024-05 | 2025-11,6,
+AFM-0282,A7.3,define,Why is the amount raised from issuing debentures classified as a capital receipt rather than revenue?,,2024-05,1,
+AFM-0283,A7.3,topic,Topic only: Revenue receipts.,,2024-11,2,
+AFM-0284,A8.1,compare,How does a promissory note differ from a bill of exchange?,,2026-05,1,A promissory note is an unconditional promise by the maker to the payee and needs no acceptance
+AFM-0285,A8.1,compare,Topic only: Comparison between a Bill of Exchange and a Cheque.,,2024-05 | 2025-05,2,
+AFM-0286,A8.1,match,"Topic only: Match the following on Promissory Note, Bill of Exchange, and Cheque.",,2026-05 | 2026-11,2,
+AFM-0287,A8.1,time,When does a bill of exchange become a legally binding instrument?,,2023-11,1,Upon acceptance by the drawee
+AFM-0288,A8.1,incorrect-statement,Which financial instrument is not a negotiable instrument?,,unknown,1,Fixed deposit
+AFM-0289,A8.1,incorrect-statement,"Which statements about a bill of exchange are incorrect regarding who it may be drawn upon, stamping requirements, and days of grace?",,2023-11,1,Does not require stamping and allows two days of grace are both incorrect
+AFM-0290,A8.1,define,"Which statements about negotiable instruments are correct regarding promissory notes, bills of exchange, fixed deposits, and unconditional promises or orders to pay?",,2023-05,1,Promissory notes and bills of exchange are negotiable instruments and must contain an unconditional promise or order (fixed deposits are not)
+AFM-0291,A8.1,define,"Which statements correctly describe the features of a promissory note regarding who writes it, written form, number of parties, acceptance, and noting on dishonour?",,2023-11,1,"Written by debtor to creditor, involves two parties, and noting is not necessary on dishonour"
+AFM-0292,A8.1,topic,Topic only: Bill of exchange as an unconditional order to pay.,,2024-05 | 2025-11,2,
+AFM-0293,A8.1,topic,Topic only: Bills of Exchange.,,2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11,11,
+AFM-0294,A8.1,topic,Topic only: Bills Receivable.,,2024-05 | 2026-11,2,
+AFM-0295,A8.1,topic,Topic only: Promissory Note.,,2025-11,1,
+AFM-0296,A8.2,topic,Topic only: Grace period on bills of exchange.,,2026-05,2,
+AFM-0297,A8.2,topic,Topic only: Maturity date of a bill of exchange.,,2022-11,1,
+AFM-0298,A8.3,who,"When a supplier sells goods on credit and draws a bill of exchange on the buyer, what role does the supplier hold?",,2023-11,1,Drawer
+AFM-0299,A8.3,topic,Topic only: Bill collection terminology.,,2026-11,1,
+AFM-0300,A8.3,topic,"Topic only: Definitions of drawer, drawee, and payee of a bill.",,2026-11,2,
+AFM-0301,A8.3,topic,Topic only: Dishonour of a bill of exchange.,,2023-11 | 2026-11,3,
+AFM-0302,A8.3,topic,Topic only: Endorsement of a bill of exchange.,,2023-11 | 2024-11,4,
+AFM-0303,A8.3,topic,Topic only: Protest of a dishonoured bill.,,2024-05,1,
+AFM-0304,A8.4,sum,"A drawer creates a bill of exchange for ₹20,000 against a drawee and endorses it to a third party Z. What is the journal entry in the drawer's books?","Bill amount = ₹20,000",2023-11,1,Debit Z's A/c; Credit Bills Receivable A/c
+AFM-0305,A8.4,sum,Calculate the net amount credited to a customer's account when a bank discounts a bill of exchange.,"Bill amount = Rs 2,00,000; discount rate = 12% p.a.; period = 3 months",2026-05,1,"Rs 1,94,000"
+AFM-0306,A8.4,sum,"P accepts a bill of exchange of ₹5,000 drawn by Q. What is the correct journal entry in P's (the drawee's) books?","Bill amount = ₹5,000",2023-11,1,Debit Q's A/c; Credit Bills Payable A/c
+AFM-0307,A8.4,sum,Pass the journal entry in the drawer's books when a bill of exchange is discounted with a bank.,"Bill value = Rs 10,000; discounted proceeds = Rs 9,800",2026-11,1,
+AFM-0308,A8.4,define,What accounting entry does a bank pass when it discounts a bill of exchange for the drawer?,,2026-05,1,Dr Bills Purchased & Discounted A/c; Cr Customer's Current A/c (net) and Cr Discount/Interest A/c
+AFM-0309,A8.4,define,What is the correct journal entry in the drawer's books when a bill of exchange is honoured (paid) on maturity?,,2023-11,2,Debit Cash/Bank A/c; Credit Bills Receivable A/c
+AFM-0310,A8.4,define,What is the correct journal entry in the holder's books when endorsing a bill of exchange to party C?,,2023-11,1,C A/c Dr. To Bills Receivable A/c
+AFM-0311,A8.4,define,What is the correct journal entry when a bill of exchange is sent to a bank for collection?,,2025-05,1,Bill Sent for Collection A/c Dr. To Bills Receivable A/c
+AFM-0312,A8.4,define,What journal entry is passed in the drawee's books when the drawer discounts a bill of exchange with a bank?,,2023-11,1,No entry
+AFM-0313,A8.4,topic,Topic only: Accounting entry for honouring a bill in the books of the drawee.,,2024-11,1,
+AFM-0314,A8.4,topic,"Topic only: Bill discounting, adjustments, and related journal entries.",,2024-05 | 2024-11 | 2026-05 | 2026-11,9,
+AFM-0315,A8.4,topic,Topic only: Bills allotment numerical.,,2024-11,1,
+AFM-0316,A8.4,topic,Topic only: Debit entries for Bills Receivable and Bills Payable.,,2024-11,1,
+AFM-0317,A8.4,topic,Topic only: Journal entries for bills of exchange in the books of drawer and drawee.,,2025-11 | 2026-11,2,
+AFM-0318,A8.4,topic,Topic only: journal entry for discounting a bill of exchange.,,2026-05,1,
+AFM-0319,A8.4,topic,Topic only: journal entry for endorsement of a bill of exchange.,,2023-11,2,
+AFM-0320,A8.4,topic,Topic only: Journal entry on receipt of a bill for collection.,,2025-11,1,
+AFM-0321,A8.4,topic,Topic only: Rebate on bills discounted and related journal entries.,,2025-05 | 2026-11,3,
+AFM-0322,A8.5,define,What defines an accommodation bill?,,2026-05,2,No commercial transaction is involved; drawn to raise funds by mutual accommodation
+AFM-0323,A8.5,define,What is a bill that does not represent an actual sale of goods called?,,2026-05,2,Accommodation Bill
+AFM-0324,A8.5,incorrect-statement,"Which statement about an accommodation bill is incorrect regarding debtor-creditor relationship, remittance before due date, accounting treatment, and sharing of discount loss?",,2023-11,1,The accounting treatment of accommodation bills is different from normal trade bills
+AFM-0325,A8.5,topic,Topic only: Accommodation bills.,,2026-05,1,
+AFM-0326,A9.1,define,What type of voucher does a bank issue when it issues cheques or pay orders?,,2023-05,1,Composite voucher
+AFM-0327,A9.1,define,What type of voucher is prepared by a bank when it issues cheques or pay orders?,,2023-05,1,Debit voucher
+AFM-0328,A9.1,define,Which banking transaction document is classified as a composite voucher?,,2023-11,1,Letter of credit issued by the branch
+AFM-0329,A9.1,incorrect-statement,"Which statements about the accounting system of banks (emphasis on prime entry books, voucher posting straight to subsidiary ledgers, weekly general ledger trial balance, and three transaction types) are correct?",,2023-11,1,Voucher posting straight to individual accounts in subsidiary ledgers (Statement II only)
+AFM-0330,A9.1,topic,Topic only: Contra entries and accounting treatment of contra transactions in banks.,,2024-11 | 2025-11 | 2026-11,5,
+AFM-0331,A9.1,topic,Topic only: Debit vouchers issued by a bank.,,2024-05,2,
+AFM-0332,A9.1,topic,Topic only: Examples of credit vouchers in banks.,,2026-05,1,
+AFM-0333,A9.3,case,What accounting entry should a bank pass when a corporate borrower repays part of an outstanding loan?,"Repayment amount = Rs 2,50,000",2023-05,1,"Debit borrower's account Rs 2,50,000 and credit Loan A/c"
+AFM-0334,A9.3,case,What accounting entry should a bank pass when a customer prematurely closes a fixed deposit after six months?,"FD amount = Rs 1,00,000; tenure = 1 year; rate = 6% p.a.; closed after 6 months",2023-05,1,"Debit Interest A/c Rs 1,000 and credit customer's account Rs 99,000"
+AFM-0335,A10.1,topic,Topic only: Back office functions in banks.,,2023-11,4,
+AFM-0336,A11.1,define,What is the formula for Audit Risk?,,2026-05,1,Inherent Risk x Control Risk x Detection Risk
+AFM-0337,A11.1,define,What is the primary purpose of a forensic audit?,,2024-11 | 2026-05,4,Fraud and criminal investigation to gather evidence admissible in a court of law
+AFM-0338,A11.1,topic,Topic only: Bank audit and its types.,,2023-11 | 2026-11,3,
+AFM-0339,A11.1,topic,Topic only: Forensic audit.,,2024-05 | 2026-05 | 2026-11,6,
+AFM-0340,A11.1,topic,Topic only: Revenue audit in banks.,,2023-11,2,
+AFM-0341,A11.2,define,What is the primary focus of a Risk-Based Internal Audit (RBIA)?,,2026-05,1,Auditing high-risk areas with the greatest potential for loss or non-compliance
+AFM-0342,A11.2,topic,Topic only: Risk-based audit assessment.,,2024-11,2,
+AFM-0343,A11.3,topic,Topic only: Concurrent audit.,,2023-11,2,
+AFM-0344,A11.4,figure,Which ICAI standard sets procedures for conducting an internal audit in an information technology environment?,,2023-05,2,SA 13 | SA 14 | CONFLICT
+AFM-0345,A11.4,topic,Topic only: Internal audit.,,2024-05 | 2024-11 | 2025-05,4,
+AFM-0346,A11.5,figure,"Under which section of the Banking Regulation Act, 1949 is the RBI empowered to order a special audit of a banking company's accounts?",,2025-05,1,Section 30(1B)
+AFM-0347,A11.5,define,"Which statements on statutory audits are correct regarding regulatory compliance, applicability to publicly traded companies, and detecting fraud as primary objective?",,2023-05,1,Ensuring compliance and detecting fraud are correct (public companies do require statutory audits)
+AFM-0348,A11.5,define,"Which statements on statutory audits are true regarding independent external auditors, fraud detection as primary purpose, and the auditor's report giving an opinion on accuracy and compliance?",,2023-05,1,Conducted by independent external auditors and report gives an opinion on accuracy/compliance are true; primary purpose being fraud detection is false
+AFM-0349,A11.5,define,"Which statements on statutory audits are true regarding management setting audit frequency, auditors preparing financial statements, and scope covering internal controls and accounting standards?",,2023-05,1,Scope includes reviewing internal controls and compliance with accounting standards is true; the other two are false
+AFM-0350,A11.5,define,"Which statements on statutory audits are true regarding operational efficiency recommendations as primary objective, Chartered Accountant qualification, and the auditor's report being a public document?",,2023-05,1,Auditor's report is a public document is true; the other two statements are false
+AFM-0351,A11.5,who,Who appoints the statutory auditors of private sector banks?,,2023-11,1,Shareholders in the Annual General Meeting (AGM)
+AFM-0352,A11.5,topic,Topic only: Appointment of auditors in public and private sector banks and companies.,,2024-05 | 2024-11 | 2025-11,4,
+AFM-0353,A11.5,topic,Topic only: auditor panel requirements for public and private companies,,2025-11,1,
+AFM-0354,A11.5,topic,Topic only: Long Form Audit Report (LFAR).,,2023-11,4,
+AFM-0355,A11.5,topic,Topic only: Statutory audit and bank auditors.,,2024-05 | 2024-11 | unknown,4,
+AFM-0356,A11.6,define,What actions may the Central Government take if a banking company's affairs are being conducted to the detriment of depositors' interests?,,2025-05,1,Both prohibit receiving fresh deposits and direct RBI to apply for winding up under Section 38
+AFM-0357,A11.6,define,"What does Section 35 of the Banking Regulation Act, 1949 deal with?",,2025-05,1,Bank Inspection
+AFM-0358,A11.6,incorrect-statement,"Which statement about the Board for Financial Supervision (BFS) is incorrect regarding its establishing regulation year, Section 58 of the RBI Act, chairmanship by the RBI Governor, and monthly meetings?",,2025-05,1,Establishing regulation listed as 1949 instead of 1994 is incorrect
+AFM-0359,A11.6,who,Whose duty is it to scrutinize adherence to accounting policies and practices?,,2025-05,1,Bookkeeper
+AFM-0360,B1.1,define,In which financial statement is the extended accounting equation used?,,2025-05,1,Balance Sheet
+AFM-0361,B1.1,define,"What does a balance sheet represent in terms of assets, liabilities, and sources and applications of funds?",,2025-05,1,"Both assets and liabilities, and sources and application of funds"
+AFM-0362,B1.1,define,Which formulas can be used to calculate the net worth of a business?,,2023-05,2,"Total Assets minus Creditors, and Capital plus Reserves & Surplus"
+AFM-0363,B1.1,topic,Topic only: Balance sheet concepts.,,2022-05 | 2022-11,3,
+AFM-0364,B1.1,topic,Topic only: Balance sheet equation.,,2024-05 | 2025-05,2,
+AFM-0365,B1.1,topic,Topic only: Net worth and net worth numericals.,,2022-11 | 2023-05 | 2024-11,4,
+AFM-0366,B1.1,topic,Topic only: Profit and liability,,2026-05,1,
+AFM-0367,B1.1,topic,Topic only: Reserves and surplus on the balance sheet.,,2024-05,1,
+AFM-0368,B1.2,sum,"A company buys machinery worth Rs 50 lakh, paying 60% in cash and funding the remaining 40% via a bank loan. How does this transaction affect the company's assets and liabilities?",Machinery: Rs 50 lakh; cash paid: 60%; bank loan: 40%,2023-05,1,"Machinery increases by Rs 50 lakh, cash decreases by Rs 30 lakh, and liabilities increase by Rs 20 lakh"
+AFM-0369,B1.2,sum,Calculate a company's net worth from its total assets and total liabilities.,"Total assets = Rs 5,00,000; total liabilities = Rs 3,00,000",2023-05,2,"Rs 2,00,000"
+AFM-0370,B1.2,sum,Calculate a company's net worth given its total assets and total liabilities.,"Total assets = Rs 1,00,000; total liabilities = Rs 40,000",2023-05,1,"Rs 60,000"
+AFM-0371,B1.2,sum,Calculate a company's outside liabilities from its individual asset balances and owner's equity.,"Plant & Machinery = Rs 1,20,000; Debtors = Rs 35,000; Cash = Rs 45,000; Capital = Rs 65,500",2025-05,1,"Rs 1,34,500"
+AFM-0372,B1.2,sum,Calculate a company's outside liabilities from its total assets and owners' equity.,"Total assets = Rs 20,00,000; owners' equity = Rs 8,00,000",2023-05,1,"Rs 12,00,000"
+AFM-0373,B1.2,sum,Calculate the total assets of a business given its capital and liabilities.,"Capital = Rs 1,80,000; liabilities = Rs 1,00,000",2023-11,1,"Rs 2,80,000"
+AFM-0374,B1.2,sum,Calculate the total value of a company's assets from creditors' claims and owners' claims.,"Creditors' claims = Rs 50,000; owners' claims = Rs 1,50,000",2025-05,1,"Rs 2,00,000"
+AFM-0375,B1.2,sum,Determine the balance sheet impact when a company purchases machinery partly in cash and partly through a bank loan.,Machinery = Rs 50 lakh; cash paid = 60%; bank loan = 40%,2023-05,1,"Machinery increases by Rs 50 lakh, cash decreases by Rs 30 lakh, and liabilities increase by Rs 20 lakh"
+AFM-0376,B1.2,sum,"Find the closing capital and profit earned during the year given opening capital, closing assets, and closing liabilities.","Opening capital = Rs 30,000; closing assets = Rs 50,000; closing liabilities = Rs 10,000",2023-11,1,"Closing capital Rs 40,000 and profit Rs 10,000"
+AFM-0377,B1.2,sum,"Given a company's total assets and owners' equity, calculate its outside liabilities.","Total assets = ₹20,00,000; Owners' equity = ₹8,00,000",2023-05,1,"₹12,00,000"
+AFM-0378,B1.2,topic,Topic only: Impact of a transaction on net worth.,,2024-11,2,
+AFM-0379,B2.2,define,Can a limited company use the LIFO method for inventory valuation under Indian accounting norms?,,2024-11,1,
+AFM-0380,B2.2,define,How is unearned income received in advance recorded in the Balance Sheet?,,2026-05,1,As a liability under Current Liabilities (income received in advance)
+AFM-0381,B2.2,define,"Identify the true statement regarding FIFO, LIFO, and Weighted Average Cost methods of inventory valuation.",,2023-11,1,"Under Weighted Average Cost method, weighted average acquisition cost is applied to closing stock (note: FIFO and LIFO statements in options also accurately describe their assumptions)"
+AFM-0382,B2.2,define,What is the journal or adjustment entry for recording accrued income?,,2026-11,4,
+AFM-0383,B2.2,define,What is the nature and purpose of adjustment entries in final accounts?,,2022-05 | 2022-11 | 2026-11,3,
+AFM-0384,B2.2,topic,Topic only: accounting treatment of bad debts,,2024-05,1,
+AFM-0385,B2.2,topic,Topic only: accounting treatment of bad debts recovery,,2024-05,1,
+AFM-0386,B2.2,topic,Topic only: accounting treatment of outstanding rent,,2024-05,1,
+AFM-0387,B2.2,topic,Topic only: accounting treatment of outstanding salary,,2024-05,1,
+AFM-0388,B2.2,topic,Topic only: accounting treatment of rent receivable,,2024-05,1,
+AFM-0389,B2.2,topic,Topic only: FIFO and LIFO inventory valuation methods,,2022-05,1,
+AFM-0390,B2.2,topic,Topic only: Pre-paid expenses,,2024-05,1,
+AFM-0391,B2.2,topic,Topic only: prepaid expenses adjustment in final accounts,,2024-11 | 2025-11,3,
+AFM-0392,B2.3,sum,"A furniture store reports Sales of Rs 15,00,000, Sales Returns of Rs 20,000, COGS of Rs 6,00,000, Selling and Administrative Expenses of Rs 2,00,000, and Other Operating Expenses of Rs 30,000. Calculate the Net Profit.","Sales: Rs 15,00,000; sales returns: Rs 20,000; COGS: Rs 6,00,000; selling & admin expenses: Rs 2,00,000; other operating expenses: Rs 30,000",2023-11,1,"Rs 6,50,000"
+AFM-0393,B2.3,sum,"A retail company has opening stock of Rs 50,000, purchases of Rs 2,00,000, and closing stock of Rs 30,000 (sales figure omitted in source). Calculate its Gross Profit (or COGS).","Opening stock: Rs 50,000; purchases: Rs 2,00,000; closing stock: Rs 30,000",2023-05,1,"Rs 2,20,000 (note: Rs 2,20,000 is COGS, not Gross Profit)"
+AFM-0394,B2.3,case,A retail electronics store incurs electricity expenses for its shop. In which account should this expense be recorded?,,2023-05,1,Profit and Loss Account
+AFM-0395,B2.3,case,A retail electronics store purchases computer parts for resale. In which account should this transaction be recorded?,,2023-05,1,Trading Account
+AFM-0396,B2.3,sum,"A trader bought goods for Rs 50,000, sold goods for Rs 60,000, and incurred expenses of Rs 10,000. Calculate the gross profit and net profit.","Purchases: Rs 50,000; sales: Rs 60,000; expenses: Rs 10,000",2023-05,1,"Gross profit Rs 60,000 and Net profit Rs 10,000 (note: mathematically GP = Rs 10,000, NP = Rs 0)"
+AFM-0397,B2.3,sum,"A wholesale distributor has opening stock of Rs 1,20,000, purchases of Rs 5,00,000, and closing stock of Rs 2,00,000. Calculate the Cost of Goods Sold (COGS).","Opening stock: Rs 1,20,000; purchases: Rs 5,00,000; closing stock: Rs 2,00,000",2023-05,1,"Rs 4,20,000"
+AFM-0398,B2.3,sum,Calculate the Net Profit from the given financial data (source figures omitted in recall).,Claimed answer: 193000,2023-11,1,193000
+AFM-0399,B2.3,sum,"Given Opening Stock of Rs 40,000, Purchases of Rs 2,60,000, Direct Expenses of Rs 20,000, Closing Stock of Rs 50,000, and Sales of Rs 4,00,000, calculate the Gross Profit.","Opening stock: Rs 40,000; purchases: Rs 2,60,000; direct expenses: Rs 20,000; closing stock: Rs 50,000; sales: Rs 4,00,000",2026-05,1,"Rs 1,30,000"
+AFM-0400,B2.3,define,How are unexpected or extraordinary expenses treated in financial statements?,,2025-05,1,
+AFM-0401,B2.3,define,"Identify the correct statements describing the nature, contents, and purpose of a Trading Account.",,2023-05,2,"Calculates gross profit/loss by comparing COGS with sales, includes only direct costs, and is the first step in final accounts (II, III, IV)"
+AFM-0402,B2.3,define,In which financial statement is expenditure incurred on purchasing raw materials reflected?,,2023-05,2,Balance Sheet | Either Profit and Loss Statement or Trading Account CONFLICT
+AFM-0403,B2.3,define,On which side of the Trading Account does a given item appear?,,2025-11,1,
+AFM-0404,B2.3,define,"To which side of the Trading Account, Profit and Loss Account, or Ledger is a given transaction posted?",,unknown,1,
+AFM-0405,B2.3,sum,Topic only: finding closing stock in final accounts,,2026-05,1,
+AFM-0406,B2.3,sum,Topic only: numerical calculation of Cost of Goods Sold (COGS),,2023-05 | 2025-11,3,
+AFM-0407,B2.3,define,What formal accounting record maintains a business's income and expenditure for a period?,,2025-11,1,
+AFM-0408,B2.3,define,What is the formula for calculating Cost of Goods Sold (COGS)?,,2023-11 | 2026-05 | 2026-11,5,COGS = Opening Stock + Purchases + Direct Expenses - Closing Stock
+AFM-0409,B2.3,define,What is the formula for calculating Gross Profit in a Trading Account?,,2024-05 | 2026-05,2,Net Sales - Cost of Goods Sold (Opening Stock + Purchases - Closing Stock)
+AFM-0410,B2.3,define,Where is revenue generated from a business's core operations typically recorded?,,2023-05,2,Either Profit and Loss Statement or Trading Account
+AFM-0411,B2.3,define,"Which factors directly influence a business's profit among market demand, employee satisfaction, selling price, and Cost of Goods Sold?",,2023-05,1,"Market demand, selling price, and Cost of Goods Sold (I, III, IV)"
+AFM-0412,B2.3,define,Which item is entered on the credit side of the Profit and Loss Appropriation Account?,,2023-11,1,Amount withdrawn from a general reserve or any other reserve
+AFM-0413,B2.3,compare,Which types of accounts appear in the Balance Sheet versus the Profit and Loss Account?,,2026-05,1,Balance Sheet contains Real and Personal account balances; Nominal accounts close to the Profit and Loss Account
+AFM-0414,B2.3,topic,Topic only: accounting treatment of printing and stationery expenses,,2023-05,2,
+AFM-0415,B2.3,topic,Topic only: accounting treatment of profit and liability items,,2026-05,1,
+AFM-0416,B2.3,topic,Topic only: Cost of Goods Sold (COGS) concepts and theory,,2024-11 | 2025-05 | 2025-11 | 2026-11,6,
+AFM-0417,B2.3,topic,Topic only: Cost of Goods Sold (COGS) formula,,2023-11,2,
+AFM-0418,B2.3,topic,Topic only: expenses in the Profit and Loss Account,,2025-11,1,
+AFM-0419,B2.3,topic,Topic only: general expenses in final accounts,,2023-05,2,
+AFM-0420,B2.3,topic,Topic only: gross profit,,2023-05 | 2024-05 | 2024-11 | 2025-05,6,
+AFM-0421,B2.3,topic,Topic only: income credit and expenses accounting,,2025-11,2,
+AFM-0422,B2.3,topic,Topic only: practical questions on Trading Account and Profit & Loss Account,,2023-05 | unknown,4,
+AFM-0423,B2.3,topic,Topic only: preparation of financial statements,,2025-11,1,
+AFM-0424,B2.3,topic,Topic only: Profit and loss,,2022-05,1,
+AFM-0425,B2.3,topic,Topic only: Profit and Loss Appropriation Account,,2022-11 | 2024-05,2,
+AFM-0426,B2.3,topic,Topic only: Sales,,2024-05,1,
+AFM-0427,B2.3,topic,Topic only: stock and creditors in final accounts,,2022-11,1,
+AFM-0428,B2.3,topic,Topic only: Trading Account,,2024-05,1,
+AFM-0429,B2.3,topic,Topic only: Work in Progress (WIP) in final accounts,,2024-05,1,
+AFM-0430,B3.1,define,"Among public limited company, private company, partnership firm, and joint-stock company, what type of company was the British East India Company?",,2023-05,2,Public Limited Company | Joint Stock Company CONFLICT
+AFM-0431,B3.1,define,"Historically, what type of company was the East India Company where private individuals held shares and shared profits and losses?",,2023-05,1,Joint-stock company
+AFM-0432,B3.1,match,"Match the terms transferor, transferee, acquisition, and amalgamation with their definitions.",,2026-11,1,
+AFM-0433,B3.1,define,"Under the classification by mode of incorporation, what type of company was the East India Company?",,2023-05 | unknown,3,Chartered Company
+AFM-0434,B3.1,figure,What are the minimum and maximum member limits for a private company?,,2023-05 | 2025-05 | 2026-11,4,
+AFM-0435,B3.1,figure,What are the minimum and maximum number of members permitted in a public company?,,2026-11,1,
+AFM-0436,B3.1,figure,What is the maximum number of members allowed in a public company?,,2026-11,1,
+AFM-0437,B3.1,figure,What is the maximum number of members permitted in a private company?,,2024-11,1,
+AFM-0438,B3.1,figure,What is the minimum number of members required to form a private company?,,2024-11,2,
+AFM-0439,B3.1,define,What type of company or corporation is the Food Corporation of India (FCI)?,,2022-11,1,
+AFM-0440,B3.1,define,What type of company or corporation is the Life Insurance Corporation of India (LIC)?,,2024-05,1,
+AFM-0441,B3.1,define,Which form of business organisation has a separate legal identity distinct from its owners?,,2023-05,2,Company
+AFM-0442,B3.1,define,Which option represents a classification of a company on the basis of ownership or control?,,2023-11,1,Holding Company
+AFM-0443,B3.1,topic,"Topic only: acquisition, merger, and takeover of companies",,2026-11,1,
+AFM-0444,B3.1,topic,"Topic only: Companies Act, 2013",,2024-05,2,
+AFM-0445,B3.1,topic,Topic only: company accounts overview,,2022-05 | 2022-11 | 2026-05 | 2026-11,4,
+AFM-0446,B3.1,topic,Topic only: company as an artificial legal person,,2024-05,1,
+AFM-0447,B3.1,topic,Topic only: Dormant Company,,2025-11,1,
+AFM-0448,B3.1,topic,Topic only: features of a private company,,2024-05 | 2024-11,2,
+AFM-0449,B3.1,topic,Topic only: formation of a company,,2025-11,1,
+AFM-0450,B3.1,topic,"Topic only: provisions of the Companies Act, 2013",2-3 questions reported,2022-11,1,
+AFM-0451,B3.1,topic,Topic only: types of companies,,2022-11 | 2025-11 | 2026-11,3,
+AFM-0452,B3.2,topic,Topic only: Limited Liability Partnership (LLP) and limited liability company,,2023-05 | 2023-11 | 2025-11 | 2026-05,6,
+AFM-0453,B3.2,topic,Topic only: LLP registration and firm cashbook,,2024-11,1,
+AFM-0454,B3.2,topic,Topic only: partnership deed,,2022-11,1,
+AFM-0455,B3.2,topic,Topic only: partnership firm concepts,,2022-05 | 2023-11 | 2024-11,4,
+AFM-0456,B3.3,time,"For what maximum tenure can a company issue preference shares for infrastructure projects under the Companies Act, 2013?",,2023-11,1,Exceeding 20 years but not exceeding 30 years for infrastructure projects
+AFM-0457,B3.3,compare,How do cumulative preference shares treat unpaid dividends compared to non-cumulative preference shares?,,2026-05,2,Unpaid dividends on cumulative preference shares carry forward and must be paid before any equity dividend when profits suffice
+AFM-0458,B3.3,define,Under what head is Rs 5 lakh received from cumulative preference shares classified?,Amount: Rs 5 lakh,2026-05,1,
+AFM-0459,B3.3,define,"What does Section 43 of the Companies Act, 2013 deal with?",,2026-05,1,Kinds of share capital (equity share capital and preference share capital)
+AFM-0460,B3.3,define,What is meant by Reserve Capital of a company?,,2023-05,2,The portion of subscribed capital that has not yet been called up (reserved to be called only on winding up)
+AFM-0461,B3.3,topic,Topic only: called-up capital and paid-up capital,,2023-11,2,
+AFM-0462,B3.3,topic,Topic only: debentures,,2023-05,2,
+AFM-0463,B3.3,topic,Topic only: equity share capital,,2023-05 | 2024-05 | 2024-11,4,
+AFM-0464,B3.3,topic,"Topic only: issued, subscribed, and paid-up share capital",,2023-05,2,
+AFM-0465,B3.3,topic,Topic only: Paid-up capital,,2026-05,1,
+AFM-0466,B3.3,topic,Topic only: preference shares and preferential capital,,2022-11 | 2024-05 | 2024-11 | 2025-11 | 2026-05,6,
+AFM-0467,B3.3,topic,Topic only: shareholders,,2025-11,1,
+AFM-0468,B3.4,sum,"A company forfeited 20 shares of Rs 10 each (Rs 7 called up) on which Rs 5 per share had been paid, and reissued 15 of those shares as Rs 7 paid-up for Rs 8 per share. Calculate the amount transferred to Capital Reserve.",Forfeited: 20 shares; face value: Rs 10; called-up: Rs 7; paid: Rs 5; reissued: 15 shares at Rs 8 (Rs 7 paid-up),2023-11,1,Rs 75
+AFM-0469,B3.4,sum,"A company issued 15,000 shares of Rs 20 each with Rs 5 on application and Rs 8 on allotment. If 200 shares are forfeited for non-payment of allotment money, what is the balance in the Forfeited Shares Account?","Issued: 15,000 shares of Rs 20; application: Rs 5; allotment: Rs 8; forfeited: 200 shares",2023-05,2,"Rs 75,000 | Rs 1,000 CONFLICT"
+AFM-0470,B3.4,case,"A publicly listed company plans to issue bonus shares. Which statutory conditions under the Companies Act, 2013 are correct?",,2023-11,1,Cannot capitalise revaluation reserves and cannot issue bonus shares in lieu of dividends (I and IV only)
+AFM-0471,B3.4,define,Can bonus shares be issued in lieu of dividend?,,2026-05,2,
+AFM-0472,B3.4,incorrect-statement,"For which purpose can the amount in the Securities Premium Account NOT be utilised under Section 52 of the Companies Act, 2013?",,2023-11 | 2025-05 | 2026-05,5,Distribution of cash dividends to shareholders | Writing off preliminary expenses CONFLICT
+AFM-0473,B3.4,compare,"How do sweat equity shares, bonus shares, and Employee Stock Option Schemes (ESOS) differ from one another?",,2026-05,1,Sweat equity: non-cash to directors/employees; Bonus: free from profits to existing shareholders; ESOS: cash option to employees
+AFM-0474,B3.4,incorrect-statement,"Identify the false statement regarding the legal provisions for issuing bonus shares under the Companies Act, 2013.",,2023-11,1,"Defined in Section 64 of the Companies Act, 2013 (actually Section 63)"
+AFM-0475,B3.4,incorrect-statement,"Identify the two purposes for which the Share Premium Account cannot be utilised from a list including buyback, partly paid bonus shares, preliminary expenses, dividends, and redemption premium.",,2023-11,1,Issue of partly paid bonus shares and distribution of dividend (2 and 4)
+AFM-0476,B3.4,define,"Under the Companies Act, 2013, in which exception may a company issue equity shares at a discount?",,2025-05,1,"Claimed: To existing shareholders in a rights issue (note: under Section 53/54 Companies Act 2013, sweat equity shares are the exception)"
+AFM-0477,B3.4,define,What are the journal entries for the forfeiture and subsequent reissue of shares?,,2026-11,1,
+AFM-0478,B3.4,define,"What are the permitted uses and the dividend-distribution prohibition for the Securities Premium Reserve under Section 52 of the Companies Act, 2013?",,2026-05 | 2026-11,2,"Permitted for fully paid bonus shares, writing off preliminary/issue expenses, and redemption premium; prohibited for paying dividends"
+AFM-0479,B3.4,define,What does the term 'sweat equity' refer to in company accounts?,,2023-05,1,"Shares issued by a company to directors or employees for providing know-how, labour, or value-added services"
+AFM-0480,B3.4,define,What is a Rights Issue of shares?,,2026-05,2,Offer to existing shareholders to buy new shares in proportion to their current holdings
+AFM-0481,B3.4,define,What is the accounting journal entry for the forfeiture of shares?,,2025-05 | 2026-05,6,Debit Share Capital A/c; Credit Calls in Arrears A/c and Forfeited Shares A/c
+AFM-0482,B3.4,define,What is the journal entry passed by a company upon forfeiture of shares for non-payment of calls?,,2023-11,1,Share Capital A/c Dr. To Calls in Arrears A/c To Forfeited Shares A/c
+AFM-0483,B3.4,figure,What is the maximum discount a company is legally permitted to offer when issuing fresh equity shares?,,2023-05,2,1% of face value | Fresh shares cannot be issued at a discount CONFLICT
+AFM-0484,B3.4,define,"What subject matter does Section 63 of the Companies Act, 2013 deal with?",,2026-05,2,"Issue of bonus shares out of free reserves, securities premium, or capital redemption reserve"
+AFM-0485,B3.4,define,"When shares are forfeited for non-payment of calls, which accounts are credited?",,2023-11,1,Calls in Arrears A/c and Forfeited Shares A/c
+AFM-0486,B3.4,sum,"When shares of ₹10 each (₹7 called up) are forfeited for non-payment of a ₹2 final call, which account is debited and by what amount?",Face value = ₹10; Called up = ₹7; Unpaid final call = ₹2,2026-05,1,Share Capital A/c debited with ₹7
+AFM-0487,B3.4,who,Who approves the issue of shares at a premium?,,2025-11,1,
+AFM-0488,B3.4,topic,Topic only: bonus shares,,2022-05 | 2023-11 | 2024-05 | 2025-05 | 2026-05,9,
+AFM-0489,B3.4,topic,Topic only: buyback of shares,,2023-05,2,
+AFM-0490,B3.4,topic,Topic only: call notice on shares,,2025-05,1,
+AFM-0491,B3.4,topic,Topic only: calls in arrears,,2023-11 | 2025-05,3,
+AFM-0492,B3.4,topic,Topic only: dividend and dividend income,,2023-05 | 2024-05 | 2026-05,5,
+AFM-0493,B3.4,topic,Topic only: Employee Stock Option Plan (ESOP),,2026-05,2,
+AFM-0494,B3.4,topic,Topic only: forfeiture of shares,,2022-05 | 2022-11 | 2023-11 | 2025-05,5,
+AFM-0495,B3.4,topic,Topic only: issue of new equity shares,,2023-05,2,
+AFM-0496,B3.4,topic,Topic only: pro-rata allotment of shares,,2026-05,1,
+AFM-0497,B3.4,topic,Topic only: Securities Premium Account and its utilization,,2023-11 | 2024-05 | 2025-05 | 2025-11 | 2026-05,8,
+AFM-0498,B3.4,topic,Topic only: securities premium on issue of shares,,2022-11,1,
+AFM-0499,B3.4,topic,Topic only: share-related journal entries.,,2022-05,1,
+AFM-0500,B3.4,topic,Topic only: sweat equity shares,,2023-05 | 2023-11 | 2025-05 | 2026-05 | 2026-11 | unknown,9,
+AFM-0501,B3.5,define,What is a reserve specifically represented by earmarked investments called?,,2023-11,1,Fund
+AFM-0502,B3.6,figure,What is the maximum permissible limit for issuing non-voting equity shares as a percentage of total share capital?,,2025-11,1,25% CHANGED?
+AFM-0503,B3.6,topic,Topic only: non-voting equity shares,,2024-05 | 2025-05 | 2025-11,4,
+AFM-0504,B4.1,define,How does Schedule III of the Companies Act require assets to be classified in the Balance Sheet format?,,2026-05,1,"Non-current Assets, Current Assets, and Miscellaneous Expenditure"
+AFM-0505,B4.1,order,"In a company's vertical balance sheet under Schedule III, which category of assets is shown first?",,2025-05,1,Non-Current Assets
+AFM-0506,B4.1,define,"In what format must a company present its balance sheet under Schedule III of the Companies Act, 2013?",,2025-05,1,Vertical Form
+AFM-0507,B4.1,define,"Under Schedule III of the Companies Act, 2013, to what units may a company with turnover below Rs 100 crore round off its financial statement figures?",Turnover threshold: less than Rs 100 crore,2025-05,1,"Nearest hundreds, thousands, lakhs, or millions"
+AFM-0508,B4.1,define,"Under Schedule III of the Companies Act, 2013, under which heading is 'interest accrued and due on debentures' shown in a company's balance sheet?",,2025-05,1,Current Liabilities
+AFM-0509,B4.1,define,"Under Schedule III of the Companies Act, 2013, under which subhead are 'cheques and drafts in hand' shown in the balance sheet?",,2025-05,1,Cash and Cash Equivalents
+AFM-0510,B4.1,define,Under which balance sheet category is Capital Work in Progress (CWIP) classified?,,2025-05,1,Non-Current Asset
+AFM-0511,B4.1,define,Under which head does Securities Premium Reserve appear in a company's balance sheet?,,2025-05,1,Reserve & Surplus
+AFM-0512,B4.1,define,"What disclosure is required under Section 129(5) of the Companies Act, 2013 when a company's financial statements deviate from Accounting Standards?",,2023-05 | 2026-11,4,
+AFM-0513,B4.1,define,"Which assets among goodwill, patents, and vehicles appear under 'Non-Current Assets' in a company's balance sheet?",,2025-05,1,"All of the above (Goodwill, Patents, and Vehicles)"
+AFM-0514,B4.1,define,Which financial statement displays a company's assets and liabilities on a given date?,,unknown,1,
+AFM-0515,B4.1,define,Which of the given items is classified as a tangible asset?,,2024-11,1,
+AFM-0516,B4.1,define,"Which of the listed items—cash, machinery, goodwill, or furniture—is a tangible asset?",,2024-11,1,
+AFM-0517,B4.1,define,Which system of accounting are companies legally mandated to follow under the Companies Act?,,2025-05,1,Financial Accounting
+AFM-0518,B4.1,topic,Topic only: Classification of assets (fixed versus current assets).,,2022-05 | 2024-05 | 2025-05,4,
+AFM-0519,B4.1,topic,Topic only: company Balance Sheet,,2025-11,2,
+AFM-0520,B4.1,topic,Topic only: contingent liabilities,,2022-11,1,
+AFM-0521,B4.1,topic,Topic only: method of notes disclosure in company financial statements,,2025-05,1,
+AFM-0522,B4.1,topic,Topic only: partly paid investments,,2024-05,1,
+AFM-0523,B4.1,topic,Topic only: Tangible assets.,,2024-11,1,
+AFM-0524,B4.1,topic,Topic only: Vertical format of a balance sheet.,,2024-05,1,
+AFM-0525,B4.2,define,"Which qualitative characteristics make financial statements useful to users among voluminous, relevant, reliable, and comparable?",,2023-11,1,"Relevant, Reliable, and Comparable (II, III, IV)"
+AFM-0526,B4.2,topic,Topic only: Ind AS 1 (Presentation of Financial Statements),,2026-11,2,
+AFM-0527,B4.2,topic,Topic only: Ind AS 107 (Financial Instruments: Disclosures),,2024-11,1,
+AFM-0528,B4.2,topic,Topic only: Ind AS 110 (Consolidated Financial Statements),,2025-05,2,
+AFM-0529,B4.2,topic,Topic only: Ind AS 113 (Fair Value Measurement),,2024-11,1,
+AFM-0530,B4.2,topic,"Topic only: Ind AS 16 (Property, Plant and Equipment)",,2026-11,2,
+AFM-0531,B4.2,topic,Topic only: Ind AS 38 (Intangible Assets),,2026-11,1,
+AFM-0532,B4.2,topic,Topic only: Ind AS 40 (Investment Property),,2025-05,1,
+AFM-0533,B4.2,topic,Topic only: Indian Accounting Standards (Ind AS),,2025-05 | 2026-11,2,
+AFM-0534,B5.1,define,How is cash flow arising from trading securities classified in a Cash Flow Statement?,,2023-11,1,"Investing Cash Flow (note: under AS 3/Ind AS 7, dealing/trading securities are operating; site claims Investing)"
+AFM-0535,B5.1,topic,Topic only: cash flow and Cash Flow Statement,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | unknown,11,
+AFM-0536,B5.1,topic,Topic only: operating activities in a Cash Flow Statement,,2024-05,1,
+AFM-0537,B5.2,define,Identify the correct statements regarding the preparation and utility of a Funds Flow Statement.,,2023-11,1,Sources are decrease in assets/increase in liabilities and applications are the reverse; helps assess long-term financial strategy (I and IV only)
+AFM-0538,B5.2,define,What information does a Funds Flow Statement provide?,,2023-05,1,Changes in the financial position of a company over a specific period
+AFM-0539,B5.2,define,Which principles regarding sources and applications of funds are required for preparing a Funds Flow Statement?,,2023-11,1,All three principles are required (decrease in assets/increase in liabilities as sources; increase in assets/decrease in liabilities as applications; long-term and short-term classification in banks)
+AFM-0540,B5.2,topic,Topic only: Funds Flow Statement,,2023-05 | 2024-11 | unknown,5,
+AFM-0541,B5.3,compare,How are investing activities distinguished from financing activities in a Cash Flow Statement?,,2024-11,1,
+AFM-0542,B5.3,define,How is amortization of patents treated in a Cash Flow Statement prepared under the indirect method?,,2023-05,1,Added back to net income under Operating Activities
+AFM-0543,B5.3,define,How is interest paid by a financial institution (bank) classified in a Cash Flow Statement?,,2026-05,1,"Operating Activities, as it relates to the primary business"
+AFM-0544,B5.3,define,How is the amortization of patents treated in the Cash Flow Statement?,,2023-05,1,Added back to net income under Operating Activities
+AFM-0545,B5.3,define,Under which activity is a loss on the sale of equipment adjusted in a Cash Flow Statement?,,2023-05,1,Operating Activities
+AFM-0546,B5.3,define,Under which activity is cash paid for self-constructed property classified in a Cash Flow Statement?,,2023-11,1,Cash Flow from Investing Activities
+AFM-0547,B5.3,define,Under which activity is dividend paid classified in a Cash Flow Statement?,,2023-05,2,Financing activities | Investing activities CONFLICT
+AFM-0548,B5.3,define,Under which activity is the purchase of machinery classified in a Cash Flow Statement?,,2024-11,1,Investing activity
+AFM-0549,B5.3,define,Which conditions must an asset satisfy to be classified as a cash equivalent under accounting standards?,,2023-11,1,"Readily convertible into known cash amount and insignificant risk of value change (short maturity is typically 3 months or less, not 12 months)"
+AFM-0550,B5.3,incorrect-statement,Which financial statement is NOT prepared on the accrual basis of accounting?,,2025-05,1,Cash Flow Statement
+AFM-0551,B5.3,define,Which financial statement provides information about a company's cash inflows and outflows during a specific period?,,2023-05,2,Cash Flow Statement | Income Statement CONFLICT
+AFM-0552,B5.3,define,Which Indian Accounting Standard (AS) governs Cash Flow Statements?,,2024-11 | 2026-05 | 2026-11,7,
+AFM-0553,B5.3,who,"Which types of companies are exempted from preparing a Cash Flow Statement under the Companies Act, 2013?",,2023-11 | 2025-11,3,One Person Company
+AFM-0554,B5.3,who,Which types of companies are legally required to prepare a Cash Flow Statement?,,2025-11,1,
+AFM-0555,B5.3,topic,Topic only: Ind AS 7 (Statement of Cash Flows),,2025-11,1,
+AFM-0556,B5.4,case,A company reports a 10% year-on-year rise in profit while continuing to generate negative cash flow. How should this situation be assessed over the long term?,YoY profit growth: 10%; cash flow: negative,2023-05,2,Unfavourable
+AFM-0557,B6.2,figure,"How many copies of a banking company's balance sheet, profit and loss account, and auditor's report must be submitted to the RBI, and within what time limit?",,2023-11,2,Three copies within three months
+AFM-0558,B6.2,incorrect-statement,Identify the statement regarding the number of copies and time limit for a banking company to submit its balance sheet and profit and loss account to the RBI.,,2025-05,1,3 copies to RBI within 3 months (claimed answer; note the prompt asked for the incorrect statement while option B states the correct statutory rule)
+AFM-0559,B6.2,order,Topic only: sequencing of statutory compliance steps for banking companies,,2024-05,1,
+AFM-0560,B6.2,figure,"Under which section of the Banking Regulation Act, 1949 must a banking company submit a return of its liquid assets?",,2025-05,1,Section 24(3)
+AFM-0561,B6.2,figure,"Under which section of the Banking Regulation Act, 1949 must a banking company's balance sheet and profit and loss account be audited?",,2025-05,1,Section 30
+AFM-0562,B6.2,who,Under which statute are a banking company's annual profit and loss account and balance sheet required to be audited?,,2023-05,1,"RBI Act, 1934 (claimed by site; note Banking Regulation Act, 1949 s. 30 governs bank audit)"
+AFM-0563,B6.2,define,Under which statute are the annual Profit and Loss Account and Balance Sheet of banking companies required to be audited?,,2023-05,1,"Banking Regulation Act, 1949"
+AFM-0564,B6.2,time,"Within how many months from the end of the accounting period must a banking company publish its Section 29 accounts, balance sheet, and auditor's report in newspapers?",Section 29,2025-05,1,6 months
+AFM-0565,B6.2,topic,"Topic only: Banking Regulation Act, 1949",,2026-11,1,
+AFM-0566,B6.2,topic,"Topic only: Section 29 of the Banking Regulation Act, 1949 on bank accounts and balance sheet",Section 29,2025-05,2,
+AFM-0567,B6.2,topic,"Topic only: Section 31 of the Banking Regulation Act, 1949 on submission of bank accounts to RBI",Section 31,2024-05,2,
+AFM-0568,B6.3,case,Case study on types and handling of bank accounting vouchers.,,2025-05,1,
+AFM-0569,B6.3,topic,Topic only: cash book and slip system of posting in banks,,2025-11,2,
+AFM-0570,B6.3,topic,Topic only: composite voucher in bank accounting,,2025-05 | 2025-11 | 2026-11,6,
+AFM-0571,B6.3,topic,Topic only: debit vouchers in bank accounting,,2024-11 | 2025-05,2,
+AFM-0572,B6.4,incorrect-statement,Which of the given bank ledgers is not treated as a subsidiary book in a bank?,,2025-05,1,General Ledger
+AFM-0573,B6.4,topic,Topic only: General Ledger Balance (GLB) in banks,,2023-11,2,
+AFM-0574,B6.4,topic,Topic only: General Ledger in bank accounting records,,2022-11,1,
+AFM-0575,B6.5,define,How are bills discounted treated as contingent liabilities in a bank balance sheet?,,2026-11,1,
+AFM-0576,B6.5,define,How are gold and silver classified in a bank's balance sheet?,,2024-11 | 2025-05 | 2025-11,3,
+AFM-0577,B6.5,define,Under which balance sheet heads are gold and silver shown in a bank's balance sheet?,,2023-11,3,Gold under Investments; Silver under Other Assets
+AFM-0578,B6.5,define,"Under which head are acceptances, endorsements, and other obligations shown in a bank's balance sheet?",,2023-11,1,Contingent Liabilities
+AFM-0579,B6.5,define,Under which head is gold classified in a bank's balance sheet?,,2025-11,1,Investments
+AFM-0580,B6.5,define,Under which head is silver classified in a bank's balance sheet?,,2025-11,1,Other Assets
+AFM-0581,B6.5,define,What does the accounting term contingent liability mean?,,unknown,1,
+AFM-0582,B6.5,order,"What is the prescribed order of assets in a bank balance sheet (cash, investments, advances, fixed assets, other assets)?",,2026-11,2,
+AFM-0583,B6.5,topic,Topic only: bank balance sheet and bank financial accounts,,2023-11 | 2025-11 | 2026-05 | 2026-11,6,
+AFM-0584,B6.5,topic,Topic only: Banking company financial statement schedules,,2026-05,1,
+AFM-0585,B6.5,topic,Topic only: Classification of gold and silver in banking accounts.,,2022-11,1,
+AFM-0586,B6.5,topic,Topic only: classification of staff advances in a bank balance sheet,,2026-05,1,
+AFM-0587,B6.5,topic,Topic only: Form A (Balance Sheet) and Form B (Profit and Loss Account) of banking companies,,2024-05 | 2025-05,3,
+AFM-0588,B6.5,topic,Topic only: Other Assets in a bank balance sheet,,2025-11,1,
+AFM-0589,B6.5,topic,Topic only: Schedule 10 (Fixed Assets) of a bank balance sheet,Schedule 10,2025-11,3,
+AFM-0590,B6.5,topic,Topic only: Schedule 12 and contingent liabilities in a bank balance sheet,Schedule 12,2024-05 | 2026-11,4,
+AFM-0591,B6.5,topic,Topic only: Schedule 3 (Deposits) of a bank balance sheet,Schedule 3,2024-05 | 2025-11,2,
+AFM-0592,B6.5,topic,Topic only: Schedule 6 (Cash and Balances with RBI) of a bank balance sheet,Schedule 6,2024-05,2,
+AFM-0593,B6.5,topic,Topic only: schedule numbers and classification in bank financial statements under the Banking Regulation Act,,2026-11,5,
+AFM-0594,B6.5,topic,"Topic only: Schedules 4, 5, 8, and 10 of a bank balance sheet","Schedules 4, 5, 8, 10",2024-05,2,
+AFM-0595,B6.5,topic,Topic only: Schedules of a bank's balance sheet.,,2024-05,1,
+AFM-0596,B6.6,figure,"What are the RBI provisioning percentages for Substandard, Doubtful (D1, D2, D3), and Loss assets on secured and unsecured portions?",Substandard: 15% secured / 25% unsecured; D1: 25%/100%; D2: 40%/100%; D3: 100%/100%; Loss: 100%/100%,2026-05,1,15%/25% Substandard; 25%/40%/100% secured and 100% unsecured Doubtful; 100% Loss
+AFM-0597,B6.6,figure,What provisioning percentage is required for a sub-standard asset (up to 12 months after becoming an NPA) on secured and unsecured exposures?,Sub-standard asset <= 12 months as NPA,2026-05,1,10% secured and 25% unsecured (claimed in R1320) vs 15% secured and 25% unsecured (RBI standard norm in R1362) CONFLICT
+AFM-0598,B6.6,figure,Which category of bank assets requires a general provision of 15% on total outstanding?,,2023-11,1,Sub-Standard Asset
+AFM-0599,B6.6,topic,Topic only: asset classification and Non-Performing Assets (NPAs) in banks,,2023-11 | 2025-05 | 2025-11,4,
+AFM-0600,B6.6,topic,Topic only: interest account provisioning by banks as per RBI norms,,2023-11,2,
+AFM-0601,B6.6,topic,Topic only: Non-Performing Asset (NPA) provisioning norms,3 questions reported in 2026-05,2026-05 | 2026-11,2,
+AFM-0602,B6.6,topic,Topic only: NPA provisioning (recalled as NPS Provisioning),,2026-05,1,
+AFM-0603,B6.6,topic,Topic only: Sub-standard asset,,2024-11,1,
+AFM-0604,B6.6,topic,Topic only: sub-standard asset classification,,2024-11 | 2025-05,2,
+AFM-0605,B6.7,topic,Topic only: Bank Profit and Loss Account (Form B),,2026-11,1,
+AFM-0606,B6.7,topic,Topic only: Profit and Loss Appropriation Account in banks,,2023-11 | 2024-05,3,
+AFM-0607,B6.7,topic,Topic only: Schedule 13 (Interest Earned) of a bank Profit and Loss Account,Schedule 13,2026-05,1,
+AFM-0608,B6.7,topic,Topic only: Schedule 16 (Operating Expenses) of a bank Profit and Loss Account,Schedule 16,2026-05,1,
+AFM-0609,B6.9,define,"Which balance sheet item among Branch Adjustment Account, Lockers, Money at Call and Short Notice, and Acceptances/Endorsements relates to inter-bank transactions?",,2023-11,1,Money at Call and Short Notice
+AFM-0610,B6.9,topic,Topic only: accounting treatment and disclosure of gold and silver in a bank's financial statements.,,2024-11,1,
+AFM-0611,B6.9,topic,Topic only: Gold and silver,,2022-11,1,
+AFM-0612,B6.9,topic,Topic only: Schedule 18 (Notes to Accounts) of bank financial statements,Schedule 18,2025-11,2,
+AFM-0613,B7.1,topic,Topic only: computerised accounting environment in banks,3 questions reported,2022-11,1,
+AFM-0614,B7.1,topic,Topic only: computerised accounting.,,2022-05,1,
+AFM-0615,B7.3,topic,Topic only: analog computer,,2026-05,1,
+AFM-0616,B7.5,define,What type of errors can arise in computerised accounting if data entry is inaccurate and may not be immediately apparent?,,2023-05,1,Logical errors
+AFM-0617,B7.5,define,Which of the given statements is an advantage of a computerised accounting system?,,2025-05,1,Error-free processing and faster generation of financial statements
+AFM-0618,B7.5,define,Which of the listed statements describe disadvantages of a computerised accounting system?,,2023-05,2,Increased risk of security breaches and initial setup/training cost (R1372) vs Only increased risk of security breaches (R1384) CONFLICT
+AFM-0619,B7.5,topic,Topic only: disadvantages of computerised accounting,,unknown,1,
+AFM-0620,B7.8,incorrect-statement,Which statement does not represent a true benefit of Core Banking Systems (CBS) in banking operations?,,2025-05,1,Increasing bank profitability by mandatorily charging customers additional fees for every CBS transaction
+AFM-0621,B7.8,topic,"Topic only: core banking operating systems and platforms (UNIX, COBOL, DBMS)",,2026-11,1,
+AFM-0622,B7.8,topic,Topic only: Core Banking Solution (CBS),,2022-05 | 2022-11,4,
+AFM-0623,B7.8,topic,Topic only: LAN and WAN networking in banking IT,,2026-11,2,
+AFM-0624,B7.10,topic,Topic only: neo banking / neo banks,,2024-11 | 2026-05,3,
+AFM-0625,B7.10,topic,Topic only: omni-channel banking,,2024-11,2,
+AFM-0626,C1.1,topic,Topic only: Cooperative Society,,2024-11,1,
+AFM-0627,C1.1,topic,Topic only: cooperative society form of business organisation,,2024-11,1,
+AFM-0628,C1.1,topic,Topic only: Hindu Undivided Family (HUF) form of business organisation,,2025-05,1,
+AFM-0629,C1.1,topic,Topic only: Limited Liability Partnership (LLP),,2025-05,1,
+AFM-0630,C1.1,topic,Topic only: partnership form of business and its features,,2024-11 | 2026-11,2,
+AFM-0631,C1.2,topic,Topic only: decision-making authority in financial management,,2025-11,1,
+AFM-0632,C1.4,topic,Topic only: Time value of money,,2022-05,1,
+AFM-0633,C1.5,topic,Topic only: building blocks of modern finance / financial system,,2024-11,2,
+AFM-0634,C1.6,define,What does the financial management concept of risk-return trade-off imply?,,2023-11,1,Higher risk is associated with higher expected return
+AFM-0635,C1.6,incorrect-statement,Which factor does not contribute to an increase in risk and uncertainties in the banking sector?,,2023-05,1,Stringent regulatory policies
+AFM-0636,C1.6,topic,Topic only: risk-return trade-off,,2025-05,1,
+AFM-0637,C1.7,define,What does the concept of agency conflict refer to in corporate finance?,,2026-05,1,Conflict of interest between shareholders (principals) and managers (agents)
+AFM-0638,C1.7,define,Which steps help mitigate the agency problem in an organisation?,,2023-11,1,"Full operational transparency, restricting manager capabilities, linking CEO pay to stock performance, and aligning agent pay with principal gains (all four)"
+AFM-0639,C1.7,define,Which theory focuses on a company's relationship with its external constituencies and emphasises duties and responsibilities?,,2023-05,1,Agency Theory (claimed by site; note Stakeholder Theory covers external constituencies)
+AFM-0640,C1.7,topic,Topic only: agency problem in financial management,,2024-11,2,
+AFM-0641,C1.8,incorrect-statement,"Identify the incorrect statement regarding Corporate Social Responsibility (CSR) categories, Section 135 of the Companies Act, 2013, and Board report disclosures.",,2023-05,1,All statements are correct
+AFM-0642,C1.8,incorrect-statement,Identify the incorrect statement regarding Corporate Social Responsibility (CSR).,,unknown,1,
+AFM-0643,C1.8,figure,"Under Section 135 of the Companies Act, 2013, what minimum percentage of average net profits and over how many preceding financial years must eligible companies spend on CSR?",,2023-05 | 2026-05,2,2% of average net profits of the last 3 financial years
+AFM-0644,C1.8,figure,"Under Section 135 of the Companies Act, 2013, which financial thresholds trigger mandatory CSR committee constitution and CSR spending?",,2026-05,2,"Net worth >= Rs 500 crore, or turnover >= Rs 1,000 crore, or net profit >= Rs 5 crore"
+AFM-0645,C1.8,define,What does Corporate Social Responsibility (CSR) primarily focus on?,,2023-05,1,Ethical and philanthropic efforts beyond legal obligations
+AFM-0646,C1.8,figure,What minimum percentage of average net profits over how many preceding financial years must qualifying Indian companies spend on Corporate Social Responsibility (CSR) under Section 135?,2% of average net profits of preceding 3 years,2023-05 | 2026-05,2,2% of preceding 3 years (R1413) vs 3% of preceding 3 years (R1419) CONFLICT
+AFM-0647,C1.8,define,"Which activities are encompassed by Corporate Social Responsibility (environmental protection, social development, ethical business practices, philanthropic giving)?",,2023-05,1,Only environmental protection (claimed by site; note all four are standard CSR elements)
+AFM-0648,C1.8,define,Which business action is an example of Corporate Social Responsibility (CSR)?,,2023-05,1,Donating a portion of profits to a local charity
+AFM-0649,C1.8,define,Which corporate governance theory focuses on a company's duties and responsibilities toward all external constituencies?,,2023-05,1,Stakeholder Theory
+AFM-0650,C1.8,define,Which of the given business activities is an example of Corporate Social Responsibility (CSR)?,,2023-05,1,Offering discounts to loyal customers (claimed by site; note donating to charity is the standard CSR example)
+AFM-0651,C1.8,incorrect-statement,"Which of the given statements on CSR categories, Section 135 of the Companies Act 2013, and Board Report disclosure is incorrect?","Section 135 of Companies Act, 2013",2023-05,1,Only statement II (claimed by site; note all three statements are generally correct)
+AFM-0652,C1.8,define,"Which pillars are encompassed by Corporate Social Responsibility (CSR) among environmental protection, social development, ethical business practices, and philanthropic giving?",,2023-05,1,"All four (I, II, III, IV)"
+AFM-0653,C1.8,incorrect-statement,Which statement regarding corporate social responsibility is incorrect?,,2023-05,1,That social responsibility is not relevant to a company's image or reputation
+AFM-0654,C1.8,topic,Topic only: Corporate Social Responsibility (CSR),,2023-05 | 2026-05,3,
+AFM-0655,C1.8,topic,Topic only: Corporate Social Responsibility (CSR),,unknown,2,
+AFM-0656,C2.1,topic,Topic only: ratio analysis and accounting ratios,,2022-05 | 2024-05 | 2024-11 | 2025-05,7,
+AFM-0657,C2.2,compare,Classify given financial ratios between activity ratios and profitability ratios.,,2026-11,1,
+AFM-0658,C2.2,define,What are the different types of turnover ratios?,,2022-05,1,
+AFM-0659,C2.2,incorrect-statement,Which of the given categories is not a standard classification of accounting ratios?,,2025-05,1,Expenditure Ratios
+AFM-0660,C2.2,incorrect-statement,Which of the given ratios is not a long-term solvency ratio?,,2025-05,1,Quick Ratio
+AFM-0661,C2.2,incorrect-statement,Which of the given ratios is not a solvency ratio?,,2023-11,1,Stock turnover ratio
+AFM-0662,C2.2,define,"Which of the given ratios measure a company's liquidity (Inventory Turnover, Current Ratio, Quick Ratio, Operating Ratio)?",,2023-05,2,Current Ratio and Quick Ratio (R1433) vs Current Ratio and Operating Ratio (R1432) CONFLICT
+AFM-0663,C2.2,topic,Topic only: activity ratios,,2022-05 | 2026-11,3,
+AFM-0664,C2.2,topic,"Topic only: current, P/E, quick, leverage, and solvency ratios (theory and numericals)",3-4 questions reported,2023-05 | 2025-05 | unknown,4,
+AFM-0665,C2.4,define,What essential condition must be satisfied for a meaningful comparison of accounting ratios across companies or over time?,,2025-05,1,Companies should follow the same accounting policies
+AFM-0666,C2.5,sum,"A company earns PAT of Rs 10,00,000 and has 80,000 equity shares plus 20,000 preference shares carrying a dividend of Rs 2 per share. Calculate the Earnings Per Share (EPS).","PAT: Rs 10,00,000; equity shares: 80,000; preference shares: 20,000 at Rs 2 dividend/share",2026-05,1,Rs 12.00
+AFM-0667,C2.5,sum,"A company earns PAT of Rs 18,00,000 and has 1,00,000 equity shares of Rs 10 each plus 50,000 10% preference shares of Rs 100 each. Calculate the Earnings Per Share (EPS).","PAT: Rs 18,00,000; equity shares: 1,00,000 of Rs 10; 10% preference shares: 50,000 of Rs 100",2026-05,1,Rs 13.00
+AFM-0668,C2.5,sum,"A company has an average inventory of Rs 50,000 and Cost of Goods Sold of Rs 2,00,000. Calculate its stock turnover ratio.","Average inventory: Rs 50,000; COGS: Rs 2,00,000",2023-05,1,4 times
+AFM-0669,C2.5,sum,"Calculate a firm's Debt-Equity Ratio given total assets, current liabilities, and capital and reserves (equity).","Total Assets = Rs 10,00,000; Current Liabilities = Rs 5,00,000; Equity = Rs 2,00,000",2025-05,1,1.5:1
+AFM-0670,C2.5,sum,"Calculate Current Assets given the Current Ratio, Liquid Ratio, and Net Working Capital.","Current Ratio = 2.5; Liquid Ratio = 1.5; Net Working Capital = Rs 60,000",2024-11,2,
+AFM-0671,C2.5,sum,Calculate Current Assets given the Liquid Ratio and Current Ratio.,,2025-05,1,
+AFM-0672,C2.5,sum,"Calculate Current Assets given the Quick Ratio, Current Ratio, and a stated figure of 80,000.","Quick Ratio = 15:1 (as printed); Current Ratio = 2:1; Given figure = 80,000",2025-05,1,
+AFM-0673,C2.5,sum,"Calculate Current Liabilities and Current Assets given a Current Ratio of 3.5:1, Quick Ratio of 2:1, and inventories of Rs 24,000.","Current Ratio = 3.5:1; Quick Ratio = 2:1; Inventories = Rs 24,000",2023-05,1,"Current Liabilities = Rs 16,000; Current Assets = Rs 56,000"
+AFM-0674,C2.5,sum,"Calculate Earnings Per Share (EPS) from given PBIT, borrowing interest, tax rate, preference dividend, and total share count.","PBIT = Rs 5,00,000; Borrowing = Rs 1,00,000 at 20% p.a.; Tax = 20%; Preference Dividend = 10% on Rs 1,00,000; Shares including preference shares = 2,00,000",2023-11,1,3.74 (claimed; note check denominator for equity shares only)
+AFM-0675,C2.5,sum,"Calculate Net Working Capital (NWC) given a Current Ratio of 1.33:1 and current liabilities of Rs 15,000.","Current Ratio = 1.33:1; Current Liabilities = Rs 15,000",2025-05,1,"Rs 5,000"
+AFM-0676,C2.5,sum,Calculate the Average Collection Period in days (360-day year) given a Debtor Turnover Ratio of 6 times.,Debtor Turnover Ratio = 6 times; Year = 360 days,2026-05,1,60 days
+AFM-0677,C2.5,sum,Calculate the current market price of a share given a P/E Ratio of 15 and EPS of Rs 12.,P/E Ratio = 15; EPS = Rs 12,2026-05,1,Rs 180
+AFM-0678,C2.5,sum,Calculate the Current Ratio from the financial statement of a trading firm (source recall omitted the underlying balance-sheet figures).,Underlying balance-sheet table missing in recall,2023-05,1,1.21
+AFM-0679,C2.5,sum,"Calculate the Current Ratio given a Quick Ratio of 2:1 (printed as p/v ratio), current liabilities, and stock.","Quick Ratio = 2:1; Current Liabilities = Rs 1,00,000; Stock = Rs 40,000",unknown,1,
+AFM-0680,C2.5,sum,"Calculate the Current Ratio of a company given its current assets, current liabilities, and inventory.","Current Assets = Rs 1,50,000; Current Liabilities = Rs 75,000; Inventory = Rs 35,000",2023-11,1,2:1
+AFM-0681,C2.5,sum,"Calculate the Debt Service Coverage Ratio (DSCR) for a firm given its EBIT, depreciation, taxes, and annual EMI.","EBIT = Rs 12,00,000; depreciation = Rs 2,00,000; taxes = Rs 3,00,000; annual EMI = Rs 7,00,000",2026-05,1,1.57
+AFM-0682,C2.5,sum,Calculate the Debt-to-Assets Ratio given total liabilities and total assets.,"Total Liabilities = Rs 5,00,000; Total Assets = Rs 10,00,000",2023-05,1,1 (claimed by site; arithmetic gives 0.5)
+AFM-0683,C2.5,sum,Calculate the debt-to-assets ratio of a company from its total liabilities and total assets.,"Total liabilities = Rs 5,00,000; total assets = Rs 10,00,000",2023-05,1,0.5
+AFM-0684,C2.5,sum,"Calculate the Debtor Turnover Ratio and Average Collection Period (360-day year) given credit sales of Rs 36,00,000 and closing debtors of Rs 3,00,000.","Credit Sales = Rs 36,00,000; Debtors = Rs 3,00,000; Year = 360 days",2026-05,1,12 times; 30 days
+AFM-0685,C2.5,sum,"Calculate the Debtors Turnover Ratio given credit sales, debtors, and bills receivable.","Sales = Rs 1,20,000; Debtors = Rs 20,000; Bills Receivable = Rs 10,000",2025-11,2,
+AFM-0686,C2.5,sum,Calculate the Fixed Assets Ratio given fixed assets and long-term funds.,"Fixed Assets = Rs 4,00,000; Long-term Funds = Rs 6,00,000",2023-05,1,0.33 (claimed by site; arithmetic gives 0.67)
+AFM-0687,C2.5,sum,Calculate the fixed assets ratio of a company given its fixed assets and long-term funds.,"Fixed assets = Rs 4,00,000; long-term funds = Rs 6,00,000",2023-05,1,0.67
+AFM-0688,C2.5,sum,Calculate the Gross Profit Ratio given Cost of Goods Sold (COGS) and Sales.,"COGS = Rs 70,800; Sales = Rs 1,30,200",2025-05,1,45.62%
+AFM-0689,C2.5,sum,"Calculate the Liquidity (Quick) Ratio given current liabilities, current assets, inventories, advance tax, and prepaid expenses.","Current Liabilities = Rs 90,000; Current Assets = Rs 1,20,000; Inventories = Rs 20,000; Advance Tax = Rs 5,000; Prepaid Expenses = Rs 5,000",2023-05,1,1:1
+AFM-0690,C2.5,sum,Calculate the market price of a share given a P/E Ratio of 15 and EPS of Rs 20.,P/E Ratio = 15; EPS = Rs 20,2026-05,1,Rs 300
+AFM-0691,C2.5,sum,"Calculate the Net Profit Ratio given sales, gross profit, office expenses, selling expenses, debenture interest, accidental losses, and rent income.","Sales = Rs 3,00,000; Gross Profit = Rs 75,000; Office Expenses = Rs 15,000; Selling Expenses = Rs 26,000; Interest on Debentures = Rs 10,000; Accidental Losses = Rs 12,000; Rent Income = Rs 2,500",2023-11,1,4.8%
+AFM-0692,C2.5,sum,Calculate the Price-Earnings (P/E) Ratio given a market share price of Rs 70 and EPS of Rs 8.,Market Price = Rs 70; EPS = Rs 8,2023-05,1,8.75
+AFM-0693,C2.5,sum,Calculate the Price-Earnings (P/E) Ratio given a share price of Rs 50 and EPS of Rs 5.,Market Price = Rs 50; EPS = Rs 5,2023-05,2,10 (R1548) vs 50 (R1547) CONFLICT
+AFM-0694,C2.5,sum,"Calculate the Quick Ratio (Acid-Test Ratio) given current assets, inventory, prepaid expenses, and current liabilities.","Current Assets = Rs 2,50,000; Inventory = Rs 70,000; Prepaid Expenses = Rs 10,000; Current Liabilities = Rs 1,00,000",2025-05,1,1.7:1
+AFM-0695,C2.5,sum,"Calculate the Quick Ratio of a company with given current assets, inventory, and current liabilities.","Current Assets = Rs 1,50,000; Inventory = Rs 40,000; Current Liabilities = Rs 60,000",2023-05,2,1.833 (R1428) vs 2 (R1545) CONFLICT
+AFM-0696,C2.5,sum,"Calculate the Stock Turnover Ratio given average inventory of Rs 50,000 and Cost of Goods Sold of Rs 2,00,000.","Average Inventory = Rs 50,000; COGS = Rs 2,00,000",2023-05,1,6 times (claimed by site; arithmetic gives 4 times)
+AFM-0697,C2.5,sum,"Given a company's EBIT and annual loan repayment (principal plus interest), calculate the DSCR and state whether it is satisfactory.","EBIT = Rs 5,00,000; Annual loan repayment = Rs 4,00,000",2026-05,1,DSCR = 1.25; satisfactory as it is above 1
+AFM-0698,C2.5,sum,"Given Net Sales of Rs 15,00,000, Gross Profit Ratio of 20%, Opening Stock of Rs 1,20,000, and Closing Stock of Rs 1,80,000, calculate the Inventory Turnover Ratio.","Net sales: Rs 15,00,000; GP ratio: 20%; opening stock: Rs 1,20,000; closing stock: Rs 1,80,000",2026-05,1,8 times
+AFM-0699,C2.5,define,How are preference shares redeemable within 12 years treated when computing the Debt-Equity Ratio?,Redeemable within 12 years,2025-11,1,
+AFM-0700,C2.5,define,How can a firm improve its Current Ratio?,,2025-11 | 2026-11,4,
+AFM-0701,C2.5,define,How can a firm improve its Debt-to-Equity Ratio?,,2025-11,1,
+AFM-0702,C2.5,sum,How do you find inventory from the Quick Ratio and Current Ratio?,,2026-05,1,
+AFM-0703,C2.5,case,How does a given financial transaction affect a firm's Debt-to-Asset Ratio?,,unknown,1,
+AFM-0704,C2.5,case,How is the Debtors Turnover Ratio used for credit and receivables decision-making?,,2025-11,1,
+AFM-0705,C2.5,case,"If a company's Current Ratio stays at 3:1 with unchanged total current assets while its Quick Ratio drops from 2:1 to 1:1, what does this indicate?","Last year CR = 3:1, QR = 2:1; This year CR = 3:1, QR = 1:1",2025-05,1,An increase in inventory levels
+AFM-0706,C2.5,case,"If a company's fixed assets equal 120% of its long-term sources of funds, what is the most appropriate financial conclusion?",Fixed Assets = 120% of Long-Term Funds,2025-05,1,Negative tangible net worth (claimed by site; note Fixed Assets > Long-Term Funds implies negative Net Working Capital)
+AFM-0707,C2.5,sum,"If the Inventory Turnover Ratio is 4 times and Cost of Goods Sold is Rs 8,00,000, what is the Average Inventory?","Inventory Turnover Ratio: 4 times; COGS: Rs 8,00,000",2026-05,1,"Rs 2,00,000"
+AFM-0708,C2.5,define,What does a Current Ratio of 2:1 signify for a company?,Current Ratio = 2:1,2023-05,1,The company's current assets are double its current liabilities
+AFM-0709,C2.5,define,What does a high debt-to-equity ratio indicate about a company?,,2023-05,2,Higher level of financial leverage (R1426) vs Lower risk of default (R1539) CONFLICT
+AFM-0710,C2.5,define,What does a high Debtor Turnover Ratio indicate for a company?,,2025-05,1,Efficient management of receivables and faster collection
+AFM-0711,C2.5,define,What does Return on Investment (ROI) measure?,,2023-11,1,The profit earned on investing a unit of capital
+AFM-0712,C2.5,case,What impact does issuing bonus shares in the ratio of 2:1 have on a company's Debt-Equity Ratio?,Bonus issue ratio = 2:1,2025-05,1,Remains unaffected
+AFM-0713,C2.5,define,What is another name for the Acid-Test Ratio?,,2025-05,1,Quick Ratio
+AFM-0714,C2.5,define,What is the denominator in the Gross Profit Ratio formula?,,2025-11,1,
+AFM-0715,C2.5,define,What is the denominator in the Stock Turnover Ratio formula?,,2025-05,1,Average Inventory
+AFM-0716,C2.5,define,What is the formula for a Turnover Ratio?,,2025-05,2,
+AFM-0717,C2.5,define,What is the formula for calculating Dividend Yield?,,2026-05,1,
+AFM-0718,C2.5,define,What is the formula for calculating the Debt Service Coverage Ratio (DSCR)?,,2026-05,1,EBIT / (Principal Repayment + Interest)
+AFM-0719,C2.5,define,What is the formula for calculating the Inventory Turnover Ratio?,,2026-05,1,Cost of Goods Sold / Average Inventory
+AFM-0720,C2.5,define,What is the formula for calculating the Quick Ratio (Acid-Test Ratio)?,,2023-05 | 2025-05,4,(Current Assets - Inventory) / Current Liabilities
+AFM-0721,C2.5,define,What is the formula for Earnings Per Share (EPS)?,,2026-05,1,(Profit After Tax - Preference Dividend) / Number of Equity Shares
+AFM-0722,C2.5,define,What is the formula for Net Profit?,,2025-05 | 2026-05,3,
+AFM-0723,C2.5,define,What is the formula for the Current Ratio?,,2025-05,2,
+AFM-0724,C2.5,define,What is the formula for the Debt Collection Period?,,2024-05,1,
+AFM-0725,C2.5,define,What is the formula for the Debtors Turnover Ratio?,,2026-05,2,Net Credit Sales / Average Accounts Receivable (or Average Debtors)
+AFM-0726,C2.5,define,What is the formula for the Fixed Asset Ratio (FAR)?,,2025-05,2,
+AFM-0727,C2.5,define,What is the formula for the Gross Profit / Turnover Ratio?,,2025-11,1,
+AFM-0728,C2.5,define,What is the formula for the Net Profit Margin Ratio?,,2026-05,1,(Net Profit / Total Sales) x 100
+AFM-0729,C2.5,define,What is the formula used to compute Return on Equity (ROE)?,,unknown,1,
+AFM-0730,C2.5,define,What is the likely effect on a company if it increases its debt-to-asset ratio?,,2023-05,1,Increased financial leverage
+AFM-0731,C2.5,define,What is the numerator in the Debt Service Coverage Ratio (DSCR) formula?,,2025-05,1,Earnings After Tax (claimed; standard DSCR numerator is Cash Profit Available for Debt Servicing = PAT + Depreciation + Interest)
+AFM-0732,C2.5,define,What is the numerator in the Debtor Turnover Ratio formula?,,2025-05,1,Net Credit Sales
+AFM-0733,C2.5,define,Which balance-sheet component is included in the Quick Ratio (Acid-Test Ratio) to make it a stricter liquidity test than the Current Ratio?,,2023-05,1,Current Assets (claimed; note Quick Ratio uses liquid/quick current assets excluding inventory)
+AFM-0734,C2.5,define,Which ratio indicates whether a firm's inventories have been used efficiently?,,2025-05,1,Inventory Turnover Ratio
+AFM-0735,C2.5,define,Which two components are used to calculate the Price-Earnings (P/E) Ratio?,,2025-05,1,Market Price per Share and Earnings Per Share
+AFM-0736,C2.5,topic,Topic only: Average collection period,,2022-05,1,
+AFM-0737,C2.5,topic,Topic only: cost ratio analysis,,2025-05,1,
+AFM-0738,C2.5,topic,Topic only: Current Ratio,,2022-05 | 2022-11 | 2025-05 | 2025-11 | 2026-11 | unknown,9,
+AFM-0739,C2.5,topic,Topic only: Debt / Debtors Collection Period and Debtor Velocity,,2022-11 | 2025-05 | 2025-11 | 2026-11,8,
+AFM-0740,C2.5,topic,Topic only: Debt Ratio,,2022-05,1,
+AFM-0741,C2.5,topic,Topic only: Debt Service Coverage Ratio (DSCR),,2022-05 | 2025-05,2,
+AFM-0742,C2.5,topic,Topic only: Debt-Equity Ratio,,2023-05 | 2024-05 | 2024-11 | 2025-11 | 2026-05 | 2026-11 | unknown,12,
+AFM-0743,C2.5,topic,Topic only: Debt-to-equity ratio,,2022-11 | 2024-05,3,
+AFM-0744,C2.5,topic,Topic only: Debtors Turnover Ratio (DTR / DTRS),,2026-05,3,
+AFM-0745,C2.5,topic,Topic only: denominator of a financial ratio,,2025-05,1,
+AFM-0746,C2.5,topic,Topic only: Earnings Per Share (EPS),,2022-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,7,
+AFM-0747,C2.5,topic,Topic only: fixed volume ratio (recalled ratio name),,2024-05,2,
+AFM-0748,C2.5,topic,Topic only: Gross Profit Ratio,,2025-11,2,
+AFM-0749,C2.5,topic,Topic only: Inventory / Stock Turnover Ratio,,2022-05 | 2023-05 | 2024-11 | 2025-05 | 2026-05,11,
+AFM-0750,C2.5,topic,Topic only: leverage ratio,,2022-05,1,
+AFM-0751,C2.5,topic,Topic only: Liquidity Ratio,,2024-11 | 2025-05,2,
+AFM-0752,C2.5,topic,Topic only: Net Profit calculation and Net Profit Ratio,,2022-05 | 2022-11 | 2023-11 | 2025-05 | 2026-11,11,
+AFM-0753,C2.5,topic,Topic only: Net Worth and numerical calculation of Net Worth,,2024-11 | 2025-11 | unknown,3,
+AFM-0754,C2.5,topic,Topic only: Operating Profit and Operating Profit numericals,,2026-05,2,
+AFM-0755,C2.5,topic,Topic only: Operating Ratio,,2023-05,2,
+AFM-0756,C2.5,topic,Topic only: practical numericals on Liquidity Ratio and Current Ratio,2 numericals reported,2023-05 | unknown,3,
+AFM-0757,C2.5,topic,Topic only: Price-Earnings (P/E) Ratio,,2022-11 | 2025-05 | 2026-11,3,
+AFM-0758,C2.5,topic,Topic only: profitability ratio and overall profitability ratio,,2025-05 | 2026-05,2,
+AFM-0759,C2.5,topic,Topic only: Quick assets.,,2022-05,1,
+AFM-0760,C2.5,topic,Topic only: Quick Ratio (QR) and Current Ratio (CR),,2026-05,1,
+AFM-0761,C2.5,topic,Topic only: Quick Ratio / Acid-Test Ratio,,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | unknown,14,
+AFM-0762,C2.5,topic,Topic only: Return on Investment (ROI),,2025-05,1,
+AFM-0763,C2.5,topic,Topic only: Turnover Ratio,,2024-11,1,
+AFM-0764,C2.6,define,"When a company applies for a working capital loan, which ratio is most significant for a bank to evaluate short-term liquidity?",,2025-05,1,Current Ratio
+AFM-0765,C3.1,sum,Calculate the simple interest on a principal at a given annual rate for 30 months.,"Principal = Rs 1,60,000; Rate = 10% p.a.; Time = 30 months",2023-11,1,"Rs 40,000"
+AFM-0766,C3.1,sum,Calculate the total simple interest earned on a principal invested at a given annual rate for 3 years.,"Principal = Rs 57,000; Rate = 8% p.a.; Time = 3 years",2023-11,1,"Rs 13,680"
+AFM-0767,C3.1,sum,Direct formula-based numerical on simple interest (no figures recalled).,,2025-11 | 2026-11,2,
+AFM-0768,C3.1,define,What is the basic assumption underlying simple interest?,,2023-11,1,Interest is calculated only on the initial principal amount.
+AFM-0769,C3.1,topic,Topic only: differential interest calculation,,2026-11,1,
+AFM-0770,C3.1,topic,Topic only: formula of interest for 4 years,,2023-11,2,
+AFM-0771,C3.1,topic,Topic only: interest earning,,2022-05,1,
+AFM-0772,C3.1,topic,Topic only: numerical on rate of interest,,2024-11,1,
+AFM-0773,C3.1,topic,Topic only: simple interest,,2022-11 | 2023-11 | 2024-05 | 2025-11 | 2026-11,9,
+AFM-0774,C3.1,topic,Topic only: simple interest and compound interest,,2024-11 | 2026-11,2,
+AFM-0775,C3.2,sum,Calculate a city's population after 2 years given its current population and annual compound growth rate.,"Current population = 10,00,000; growth rate = 8% p.a. compounded; period = 2 years",2026-05,1,"11,66,400"
+AFM-0776,C3.2,sum,Calculate the compound amount after 7 years when interest is compounded half-yearly.,"Principal = Rs 5,000; Rate = 9% p.a.; Compounding = half-yearly; Time = 7 years",2026-11,1,
+AFM-0777,C3.2,sum,Calculate the future population after two years given an initial population and an annual compound growth rate.,"Initial population 10,00,000; compound growth rate 5% p.a.; period 2 years",2026-05,1,"11,02,500"
+AFM-0778,C3.2,sum,Calculate the population after 5 years when it grows at a constant annual compound rate (incomplete base figure).,Growth rate = 10% p.a.; period = 5 years,2026-05,1,
+AFM-0779,C3.2,sum,Estimate the population of an industrial town after 5 years given its present population and annual compound growth rate.,Present population = 1 million; Growth rate = 5% per year; Time = 5 years,2026-05,1,
+AFM-0780,C3.2,sum,"Find the present value of Rs 10,000 over three years at a 10% discount rate (recall does not clarify whether lump sum or annual annuity).","Amount Rs 10,000; period 3 years; rate 10%",2026-05,1,
+AFM-0781,C3.2,sum,Find the principal to invest under compound interest to match the maturity amount of a given sum invested under simple interest for 3 years.,"Principal = Rs 2,00,000; Simple interest rate = 6% p.a.; Period = 3 years",2026-11,2,
+AFM-0782,C3.2,define,What is the formula for the difference between simple interest and compound interest?,,2026-11,1,
+AFM-0783,C3.2,define,What is the formula for the Effective Annual Rate (EAR)?,,2025-05,2,
+AFM-0784,C3.2,define,What is the nominal rate of interest?,,2023-05,2,The interest rate before accounting for inflation | The interest rate adjusted for inflation CONFLICT
+AFM-0785,C3.2,define,Which formula gives the amount after one year when principal P is compounded quarterly at annual interest rate r?,,2023-11,1,P(1 + r/4)^4 (garbled OCR in source: (C) P 1 + 4 1 4 r r)
+AFM-0786,C3.2,define,Which statement correctly describes the nominal rate of interest?,,2023-05,1,Does not account for inflation
+AFM-0787,C3.2,topic,Topic only: compound interest,,2022-11 | 2024-11 | 2026-11,4,
+AFM-0788,C3.2,topic,Topic only: difference between simple interest and compound interest numerical,,2026-11,1,
+AFM-0789,C3.2,topic,Topic only: discounting factor,,2022-05,1,
+AFM-0790,C3.2,topic,Topic only: effective rate of interest,,2026-05,1,
+AFM-0791,C3.2,topic,Topic only: future value,,2022-05 | 2024-11 | 2026-05 | 2026-11,6,
+AFM-0792,C3.2,topic,Topic only: half-yearly compounding,,2026-11,3,
+AFM-0793,C3.2,topic,Topic only: nominal interest rate,,unknown,1,
+AFM-0794,C3.2,topic,Topic only: present value,,2025-05 | 2026-11,2,
+AFM-0795,C3.2,topic,Topic only: rule of 72,72,2024-11,2,
+AFM-0796,C3.2,topic,Topic only: time value of money,,2026-11,1,
+AFM-0797,C3.3,define,What is another term for variable interest rates?,,2023-11,1,Floating rates
+AFM-0798,C3.4,topic,Topic only: front-end and back-end interest rates,,2024-05 | 2025-11,3,
+AFM-0799,C3.6,incorrect-statement,Which concept typically does not involve numerical calculations related to annuities?,,2023-05,1,Accounting Rate of Return (ARR)
+AFM-0800,C3.6,define,"Which financial concept refers to regular, periodic payments of a fixed sum over time?",,2023-05,1,Annuity
+AFM-0801,C3.6,topic,Topic only: annuities,,2022-05 | 2024-05 | 2025-05 | 2025-11 | 2026-05,9,
+AFM-0802,C3.6,topic,Topic only: annuity and ordinary annuity,,2024-05,1,
+AFM-0803,C3.6,topic,Topic only: forward rates annuity,,2026-05,1,
+AFM-0804,C3.7,sum,Calculate the future value of an ordinary annuity invested at the end of every year for 10 years at 9% p.a.,"Annual deposit = Rs 2,00,000 (end of year); Period = 10 years; Rate = 9% p.a.",2025-11,1,
+AFM-0805,C3.7,define,What characterizes an ordinary annuity?,,2023-11,1,Payments are required at the end of each period.
+AFM-0806,C3.7,topic,Topic only: future value of an ordinary annuity,,2023-11 | 2025-11,6,
+AFM-0807,C3.7,topic,Topic only: ordinary annuity,,2022-11 | 2025-11 | 2026-11,7,
+AFM-0808,C3.7,topic,Topic only: sinking fund calculation for purchasing a car,,2025-05,1,
+AFM-0809,C3.8,sum,Calculate the present value of an ordinary annuity received annually for 3 years at a 10% discount rate.,"Annual payment = Rs 10,000; Period = 3 years; Discount rate = 10%; PVIFA = 2.4869",2026-05,1,"Rs 24,869"
+AFM-0810,C3.8,topic,Topic only: present value interest factor of an annuity (PVIFA),,2025-05,1,
+AFM-0811,C3.8,topic,Topic only: present value of ordinary annuity,,2026-05,1,
+AFM-0812,C3.9,compare,"For a 4-year loan repaid in equal quarterly instalments, which type of annuity yields a higher future value?",,2023-05,2,Annuity due
+AFM-0813,C3.9,topic,Topic only: annuity due,,2024-11 | 2025-05 | 2026-11,7,
+AFM-0814,C3.9,topic,Topic only: future value of an annuity due,,2026-11,1,
+AFM-0815,C3.11,sum,"Calculate the EMI to repay a bike loan of Rs 50,000 at 10% interest in 1 year.","Loan = Rs 50,000; Interest rate = 10%; Tenure = 1 year",2025-05,1,
+AFM-0816,C3.11,sum,"Calculate the monthly EMI on a loan of Rs 1,00,000 at 12% p.a. (1% per month) for 12 months using the given annuity factor.","Loan = Rs 1,00,000; Rate = 12% p.a. (1% per month); Tenure = 12 months; Annuity factor = 11.2551",2026-05,1,"Rs 8,885"
+AFM-0817,C3.11,sum,"Calculate the monthly EMI on a loan of Rs 1,00,000 at 8% p.a. for a tenure of 3 years.","Loan = Rs 1,00,000; Rate = 8% p.a.; Tenure = 3 years",2023-05,2,"Rs 3,134 | Rs 3,245 CONFLICT"
+AFM-0818,C3.11,define,What is the formula for calculating Equated Monthly Instalment (EMI)?,,2026-11,2,
+AFM-0819,C3.11,define,Which repayment approach involves paying the entire principal of a loan or bond in a single lump sum with no instalment payments?,,2023-05,1,Bullet Payment Budgeting
+AFM-0820,C3.11,define,Which statement accurately defines a bullet payment?,,2023-05,2,Only I | Either I or III CONFLICT
+AFM-0821,C3.11,topic,Topic only: balloon payment,,2024-05,2,
+AFM-0822,C3.11,topic,Topic only: bullet repayment,,2024-11,1,
+AFM-0823,C3.11,topic,Topic only: EMI calculation for a bike loan,,2025-05,1,
+AFM-0824,C3.11,topic,Topic only: equated monthly instalment (EMI),,2022-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,16,
+AFM-0825,C3.11,topic,Topic only: straight-line method and EMI calculation,,2025-05,1,
+AFM-0826,C4.2,topic,Topic only: Bonds,,2022-05 | 2022-11 | 2025-11 | 2026-11,5,
+AFM-0827,C4.3,topic,Topic only: Maturity (bond term),,2026-05,1,
+AFM-0828,C4.4,define,Which financial instrument is an example of a 'Plain Vanilla' instrument?,,2026-05,1,Standard fixed-rate bond with no embedded options
+AFM-0829,C4.4,topic,Topic only: Coupon bond,,2023-11,2,
+AFM-0830,C4.4,topic,Topic only: Perpetual bond,,2026-11,1,
+AFM-0831,C4.4,topic,Topic only: Plain vanilla bond,,2023-11,2,
+AFM-0832,C4.4,topic,Topic only: Sinking fund bond,,2024-05,1,
+AFM-0833,C4.4,topic,"Topic only: Types, classification, and features of bonds",,2026-11,2,
+AFM-0834,C4.5,define,What is a defining characteristic of a callable bond?,,2023-05,1,The issuer has the option to redeem it before maturity
+AFM-0835,C4.5,define,What is the defining feature of a callable bond?,,2023-05,1,The issuer has the option to redeem the bond before maturity
+AFM-0836,C4.5,topic,Topic only: Callable bonds,,2024-05,1,
+AFM-0837,C4.6,sum,"Calculate the approximate intrinsic value of a five-year annual-coupon bond given its face value, coupon rate, and required discount rate.","Face value Rs 1,000; coupon rate 12%; discount rate 10%; maturity 5 years",2026-05,1,"Rs 1,075.82"
+AFM-0838,C4.6,sum,Calculate the approximate present value of a zero-coupon bond maturing in 5 years at an 8% discount rate.,"Face value = Rs 10,000; Maturity = 5 years; Discount rate = 8%",2026-05,1,"Rs 6,806"
+AFM-0839,C4.6,sum,Calculate the intrinsic (present) value of a 6-year coupon-bearing bond at a required rate of return of 12%.,"Face value = Rs 1,000; Coupon = 10% p.a.; Maturity = 6 years; Required return = 12%; PVIFA = 4.111; PVF = 0.507",2026-05,1,Rs 917.80
+AFM-0840,C4.6,sum,"Calculate the value of a bond from its face value, coupon rate, maturity period, and required rate of return.",Coupon = 12%; face value = 100; maturity = 3 years; required rate = 10%,2025-05,1,
+AFM-0841,C4.6,sum,"Calculate the value of a bond given its par value, coupon rate, maturity period, and required rate of return.",Par value = 100; coupon rate = 8%; maturity = 3 years; required rate = 8%,2023-11,1,99.99
+AFM-0842,C4.6,topic,Topic only: Bond valuation concepts,,2025-05 | 2026-11,3,
+AFM-0843,C4.6,topic,Topic only: Bond valuation numerical,,2024-05 | 2026-05,3,
+AFM-0844,C4.6,topic,Topic only: Bond valuation using PVIF and PVIFA tables,,2026-05,1,
+AFM-0845,C4.6,topic,Topic only: Intrinsic value of a bond,,2025-05 | 2026-11,2,
+AFM-0846,C4.6,topic,Topic only: Numerical on intrinsic value of a bond,,2025-05,1,
+AFM-0847,C4.6,topic,Topic only: present value of bond,,2022-11,1,
+AFM-0848,C4.8,sum,"Calculate the current yield of a bond from its face value, coupon rate, and market price.",Face value = Rs. 100; coupon rate = 8%; market price = Rs. 80,2023-11,1,10%
+AFM-0849,C4.8,define,What is the formula for calculating the current yield on a bond?,,2026-05,1,Current Yield = (Annual Coupon Payment / Current Market Price) x 100
+AFM-0850,C4.8,topic,Topic only: Bond yield,,2023-11,2,
+AFM-0851,C4.8,topic,Topic only: Current yield on a bond,,2022-05 | 2022-11 | 2023-11 | 2024-05 | 2025-11,6,
+AFM-0852,C4.8,topic,Topic only: YTM and current yield,,2026-05,1,
+AFM-0853,C4.9,sum,Calculate the actual yield for a 7-year instrument at the given interest rate.,Period = 7 years; rate = 10%,2025-05,1,
+AFM-0854,C4.9,compare,"If the market interest rate remains constant, is the return on a bond calculated as simple interest or compound interest?",,2024-11,2,
+AFM-0855,C4.9,define,What is meant by the Yield to Maturity (YTM) of a bond?,,2026-05,1,Total return expected if the bond is held until maturity
+AFM-0856,C4.9,define,"What is the approximate formula for calculating the Yield to Maturity (YTM) of a bond or debenture given annual interest payment, maturity value M, market price P, and years to maturity n?","Variables: M (maturity value), P (market price), n (years to maturity)",2023-05,1,[Annual Interest + (M - P)/n] / (0.6*P + 0.4*M) (option text garbled in source)
+AFM-0857,C4.9,define,"What is the approximation formula for the Yield to Maturity (YTM) of a bond or debenture bought in the secondary market, using maturity value (M), market price (P), and years to maturity (n)?",,2023-05,1,(D) Annual Interest Payment + (M - P)/n (denominator truncated in recall)
+AFM-0858,C4.9,topic,Topic only: Definition of YTM,,2023-05,2,
+AFM-0859,C4.9,topic,Topic only: Properties of YTM,,2025-11,1,
+AFM-0860,C4.9,topic,Topic only: Yield to Maturity (YTM),,2022-05 | 2024-11 | 2025-05 | 2025-11 | 2026-11,13,
+AFM-0861,C4.9,topic,Topic only: YTM calculation / numerical,,2022-11 | 2025-05,3,
+AFM-0862,C4.10,define,How are a bond's market price and its yield to maturity (YTM) related?,,2023-05,2,Inversely proportional (row 1764) | Directly proportional (row 1799) CONFLICT
+AFM-0863,C4.10,define,How does a bond's price move when the required or expected rate of return (yield) increases?,,2023-05,1,Bond price decreases
+AFM-0864,C4.10,incorrect-statement,Identify the incorrect statement about Yield to Maturity (YTM) and bond value theorems.,,2026-05,1,
+AFM-0865,C4.10,define,What is the relationship between market interest rates and bond prices?,,2023-11,1,Inverse
+AFM-0866,C4.10,define,"Which statement(s) about bond value theorems—covering maturity, coupon rate, YTM level, and required return versus coupon rate—are correct?",,2023-11,1,II only (higher coupon bonds show smaller percentage price change for a given YTM change)
+AFM-0867,C4.10,topic,Topic only: Bond value theorems,,2023-11 | 2025-05 | 2025-11 | 2026-05,8,
+AFM-0868,C4.10,topic,Topic only: Effect of a change in expected rate of return on bond price,,unknown,1,
+AFM-0869,C4.10,topic,Topic only: Relationship between bond price and YTM,,2023-11,2,
+AFM-0870,C4.10,topic,Topic only: Relationship between coupon rate and YTM,,2024-11,2,
+AFM-0871,C4.10,topic,Topic only: Relationship between market interest rates and bond prices,,2026-11,1,
+AFM-0872,C4.10,topic,Topic only: YTM theorem,,2026-05,1,
+AFM-0873,C4.12,sum,Calculate the duration of a bond from the given coupon rate and YTM.,Coupon = 7%; YTM = 10%,2025-05,1,
+AFM-0874,C4.12,sum,"Calculate the duration of a bond using the given face value, coupon rate, maturity, and YTM.",Face value = 100; coupon = 12%; maturity = 6 years; YTM = 10%,2026-11,1,
+AFM-0875,C4.12,sum,"Calculate the modified duration of a bond given its Macaulay duration, YTM, and expected market rate.",Macaulay duration = 6.5 years; YTM = 4.2%; expected market rate = 15%,2023-11,1,6.24 years
+AFM-0876,C4.12,sum,"Calculate the modified duration of a semi-annual coupon bond using the given par value, price, coupon rate, YTM, and maturity.",Coupon = 8% (semi-annual); YTM = 8%; maturity = 2 years; face value = 1000; price = 1000,2023-11,1,1.811
+AFM-0877,C4.12,topic,Topic only: Bond duration,,2022-11 | 2024-05 | 2026-05 | 2026-11,5,
+AFM-0878,C4.12,topic,Topic only: Macaulay duration of a bond,,2026-11,4,
+AFM-0879,C4.12,topic,Topic only: Modified duration according to RBI,,2023-11,1,
+AFM-0880,C4.12,topic,Topic only: Modified duration of a bond,,2022-05 | 2023-11 | 2025-05,4,
+AFM-0881,C4.13,topic,Topic only: Features and properties of bond duration,,2026-11,1,
+AFM-0882,C4.14,sum,Calculate the bond's elasticity (recalled as income elasticity) from the given percentage changes in bond price and YTM.,% change in bond price = 4%; % change in YTM = 2%,2023-05,2,2 (row 1766) | 0.5 (row 1828) CONFLICT
+AFM-0883,C4.14,define,Which statement accurately explains bond price volatility and interest rate risk?,,2023-11,1,The extent of change in bond prices for a change in YTM measures interest rate risk
+AFM-0884,C4.14,topic,Topic only: Bond price volatility,,2023-11,2,
+AFM-0885,C4.14,topic,Topic only: interest rate elasticity,,2024-05,1,
+AFM-0886,C5.1,sum,"Given the INR borrowing rate, USD deposit rate, spot USD/INR rate, and 1-year forward rate, determine if an arbitrage opportunity exists and identify the strategy.",INR borrowing rate = 9% p.a.; USD deposit rate = 5% p.a.; Spot USD/INR = ₹82; 1-year forward rate = ₹86,2026-05,1,"Yes, borrow INR, convert to USD, deposit, and sell forward"
+AFM-0887,C5.1,sum,"In a forex arbitrage strategy, an investor borrows in one country and invests in another; what is the approximate net theoretical gain?",Borrowing rate = 5%; Investment rate = 9%,2026-05,1,4%
+AFM-0888,C5.1,define,"In foreign exchange trading, what does the TOM rate refer to and when is it settled?",,2023-05 | unknown,2,Spot rate settled on the next business day | TOM
+AFM-0889,C5.1,match,"Match the foreign exchange settlement rates (Cash, TOM, Spot, and Forward) with their settlement timelines.",,2026-11,3,
+AFM-0890,C5.1,topic,Topic only: Exchange rate,,2023-11 | 2025-11,4,
+AFM-0891,C5.1,topic,Topic only: Foreign exchange concepts and transactions,,2022-05 | 2022-11 | 2023-11 | 2025-11 | 2026-11 | unknown,9,
+AFM-0892,C5.1,topic,Topic only: Foreign exchange settlement and value date,,2025-11 | 2026-11,2,
+AFM-0893,C5.1,topic,Topic only: Spot and TOM forex settlement rates,,2026-11,5,
+AFM-0894,C5.1,topic,Topic only: Spot rate in foreign exchange,,2022-11 | 2024-05 | 2026-05 | 2026-11,4,
+AFM-0895,C5.2,define,What is the full form of LERMS in the Indian foreign exchange market?,,2023-11,2,
+AFM-0896,C5.2,define,What is the full form of LERMS?,,2023-11,1,Liberalised Exchange Rate Management System
+AFM-0897,C5.3,define,What is the home currency price of one unit of foreign currency called?,,2023-05,2,Direct rate | Indirect rate CONFLICT
+AFM-0898,C5.3,topic,Topic only: Direct and indirect exchange rate quotes,,2024-05 | 2025-11,5,
+AFM-0899,C5.4,sum,"An export customer holds a bill in euros; given Mumbai USD/INR rates and the London EUR/USD rate, calculate the EUR/INR rate.","Export bill = EUR 100,000; Mumbai USD/INR = 78.8450/545; London EUR/USD = 0.9927",2023-11,1,78.29
+AFM-0900,C5.4,topic,Topic only: Arbitrage,,2022-11,1,
+AFM-0901,C5.4,topic,Topic only: Buying rate for customer in foreign exchange,,2026-05,1,
+AFM-0902,C5.4,topic,Topic only: Chain rule in forex arithmetic,,2026-11,2,
+AFM-0903,C5.4,topic,Topic only: Cross rate in foreign exchange,,2025-11,1,
+AFM-0904,C5.4,topic,Topic only: foreign exchange cross rate calculation,,2022-11,1,
+AFM-0905,C5.4,topic,Topic only: Forex calculation,,2023-11,2,
+AFM-0906,C5.4,topic,Topic only: USD currency conversion,,2025-11,1,
+AFM-0907,C5.5,sum,Calculate the 3-month forward USD/INR rate given the spot rate and 3-month forward points (premium on USD).,Spot USD/INR = ₹83.00; 3-month forward points = +0.75 (premium on USD),2026-05,1,₹83.75
+AFM-0908,C5.5,sum,Calculate the 3-month forward USD/INR rate given the spot rate and 3-month forward points in paise.,Spot USD/INR = 82.50; 3-month forward points = 20/25 paise,2026-05,2,
+AFM-0909,C5.5,sum,"Calculate the annualised interest rate differential using the given forward points, spot rate, and forward period.",Forward points = 0.01650; Days in year = 365; Spot rate = 1.25; Forward period = 90 days,2023-05,2,5.35% | 5.90% CONFLICT
+AFM-0910,C5.5,sum,Calculate the forward USD/INR rate given the spot rate and forward points.,Spot rate = ₹82.50/$; Forward points = +0.75,2026-05,1,₹83.25/$
+AFM-0911,C5.5,define,How is the forward exchange rate calculated from the spot rate and forward points or premium?,,2022-05 | 2026-05 | 2026-11,3,Forward Rate = Spot Rate + Forward Point Premium
+AFM-0912,C5.5,define,"Under direct exchange rate quotes, if the forward rate exceeds the spot rate, what is the base currency said to be trading at?",,2023-05,2,"base currency, premium"
+AFM-0913,C5.5,define,What is the primary benefit of using a forward transaction to hedge foreign exchange risk?,,2026-05,1,"Locking in a fixed exchange rate today for a future transaction, eliminating exchange rate uncertainty"
+AFM-0914,C5.5,define,What is the purpose of forward points in a foreign exchange quote?,,2026-05,1,Adjust the spot rate to arrive at the forward exchange rate
+AFM-0915,C5.5,topic,Topic only: Forward contract in foreign exchange,,2025-11,1,
+AFM-0916,C5.5,topic,Topic only: Forward exchange rates,,2025-05 | 2026-11,2,
+AFM-0917,C5.5,topic,Topic only: forward market,,2023-05,2,
+AFM-0918,C5.5,topic,Topic only: Forward points in foreign exchange,,2024-05 | 2025-11 | 2026-11,5,
+AFM-0919,C5.5,topic,Topic only: Interest rate differential based on spot rate in forex,,2026-11,3,
+AFM-0920,C5.5,topic,Topic only: Variable rates,,2023-11,2,
+AFM-0921,C6.1,topic,Topic only: capital of a firm and types/structure of business capital,,2026-11,2,
+AFM-0922,C6.1,topic,Topic only: Capital structure,,2023-11 | 2026-11,4,
+AFM-0923,C6.2,define,What does low debt in a company's capital structure signify regarding financial leverage?,,2024-05,1,
+AFM-0924,C6.2,topic,Topic only: Leverage ratios,,2025-05 | 2026-11,4,
+AFM-0925,C6.3,define,"Which of the listed factors (market demand for the firm's products, cost of debt, and taxation) can influence a firm's capital structure?",,2023-05,2,Only II & III | Only III CONFLICT
+AFM-0926,C6.5,define,"According to the Net Income approach, how does increasing the proportion of debt affect the overall cost of capital?",,2023-11,1,Decrease
+AFM-0927,C6.5,topic,Topic only: Net Income Approach to capital structure,,2024-05,1,
+AFM-0928,C6.12,compare,"Among equity share capital, term loan, bonds, and preference shares, which source of finance generally carries the highest cost of capital?",,2024-11,1,
+AFM-0929,C6.12,sum,Calculate the required rate of return on equity capital given the present market value per share and expected EPS for next year.,Present market value = ₹150; Expected EPS next year = ₹10,2023-11,1,6.67%
+AFM-0930,C6.12,sum,"Calculate the required rate of return using the dividend growth model given market value, face value, expected first-year dividend, and growth rate.",Present market value = ₹98; Face value = ₹10; Expected dividend year 1 = 12%; Growth rate = 4%,2025-05,1,12%
+AFM-0931,C6.12,compare,Identify the odd one out related to cost of equity.,,2024-11,2,
+AFM-0932,C6.12,sum,"Under CAPM, calculate the expected return given the risk-free rate, market return, and beta.",Risk-free rate = 6%; Market return = 12%; Beta = 1.5,2026-05,1,15%
+AFM-0933,C6.12,sum,"Under CAPM, calculate the expected return of a stock given its beta, the risk-free rate, and the market return.",Beta = 1.4; Risk-free rate = 7%; Market return = 13%,2026-05,1,15.40%
+AFM-0934,C6.12,sum,"Under CAPM, calculate the required rate of return given the risk-free return, beta, and expected market portfolio return.",Risk-free return = 3%; Beta = 1.5; Expected market return = 10%,2023-11,1,13.5%
+AFM-0935,C6.12,sum,"Under the Gordon Growth Model, calculate the required rate of return given next year's dividend, current share price, and growth rate.",D1 = ₹5; P0 = ₹50; Growth rate = 4%,2026-05,1,14%
+AFM-0936,C6.12,sum,"Using CAPM, calculate the required rate of return on equity capital given the risk-free return, expected market return, and beta.",Risk-free return = 12% p.a.; Market return = 16%; Beta = 1.05,2026-05,1,
+AFM-0937,C6.12,sum,"Using the Gordon Growth Model, calculate the market price of a share if the expected dividend D1 is Rs 8, required return Ke is 14%, and growth rate g is 6%.",D1: Rs 8; Ke: 14%; g: 6%,2026-05,1,Rs 100
+AFM-0938,C6.12,topic,Topic only: Capital Asset Pricing Model (CAPM),,2024-05 | 2024-11 | 2026-05 | 2026-11,9,
+AFM-0939,C6.12,topic,Topic only: Equity capital,,2024-11,1,
+AFM-0940,C6.12,topic,Topic only: Risk-free rate of return,,2024-05,1,
+AFM-0941,C6.13,sum,A firm raises capital using equity and debt; determine the capital structure proportions.,Total capital = ₹2 crore; Equity capital = ₹1.2 crore; Debt capital = ₹80 lakh,2025-05,1,"Equity-60%, Debt-40%"
+AFM-0942,C6.14,sum,"Calculate the Weighted Average Cost of Capital (WACC) given the debt-equity mix, cost of debt, and cost of equity.",Debt = 30%; Equity = 70%; Cost of debt = 12%; Cost of equity = 20%,2025-05,1,17.6
+AFM-0943,C6.14,compare,"Which source of capital (equity share capital, term loan, bonds, or preference shares) has the highest cost of capital?",,2024-11 | 2026-11,2,
+AFM-0944,C6.14,topic,Topic only: Cost of capital,,2025-11 | 2026-11,2,
+AFM-0945,C6.14,topic,Topic only: Weighted Average Cost of Capital (WACC),,2024-05 | 2025-11 | 2026-11,7,
+AFM-0946,C6.19,sum,How is flotation cost incorporated into the cost of capital formula?,,2026-11,1,Cost / (1 - Flotation Cost)
+AFM-0947,C6.19,topic,Topic only: Flotation cost in cost of capital and WACC,,2026-11,2,
+AFM-0948,C7.1,case,"Between two mutually exclusive projects with positive NPVs of Rs 5,00,000 (Project A) and Rs 4,50,000 (Project B), which project should be selected?","Project A NPV = Rs 5,00,000; Project B NPV = Rs 4,50,000",2023-11,1,Project A should be chosen because it has a higher NPV.
+AFM-0949,C7.1,sum,Calculate the Accounting Rate of Return (ARR) for a five-year project with uniform annual net income and a given initial cost.,"Initial cost Rs 1,00,000; annual net income Rs 20,000; lifespan 5 years",2025-05,1,None of these (20% on initial investment or 40% on average investment)
+AFM-0950,C7.1,sum,Calculate the Net Present Value (NPV) of an investment project over 3 years at a 10% discount rate.,"Initial outflow = Rs 1,00,000; Inflows = Rs 30,000 (Y1), Rs 40,000 (Y2), Rs 50,000 (Y3); Discount rate = 10%; PVFs = 0.909, 0.826, 0.751",2023-11,1,-2140
+AFM-0951,C7.1,sum,Calculate the Return on Investment (ROI) of a one-year project given its initial capital outlay and net profit earned at year-end.,"Initial investment Rs 10,00,000; net profit after 1 year Rs 1,50,000",2025-05,1,15%
+AFM-0952,C7.1,sum,Compute the Accounting Rate of Return (ARR) for a five-year project given its initial outlay and five annual post-tax net incomes.,"Initial investment Rs 5,00,000; life 5 years; annual post-tax net income Yr1 Rs 50,000, Yr2 Rs 25,000, Yr3 Rs 44,000, Yr4 Rs 38,000, Yr5 Rs 46,000",2023-11,1,"16.24% (claimed; note average profit Rs 40,600 / average investment Rs 2,50,000 = 16.24%)"
+AFM-0953,C7.1,define,"In which area of financial management are Net Present Value (NPV), Internal Rate of Return (IRR), and Accounting Rate of Return (ARR) applied?",,2023-05,1,Equipment Leasing (claimed; note standard answer is Capital Investment Decisions)
+AFM-0954,C7.1,define,In which capital budgeting situations are Net Present Value (NPV) and Internal Rate of Return (IRR) applicable?,,unknown,1,
+AFM-0955,C7.1,define,"Under normal decision rules, what Net Present Value (NPV) condition justifies accepting a project?",,2025-05,1,Positive NPV
+AFM-0956,C7.1,define,What category of budget does capital budgeting belong to?,,2023-05,2,
+AFM-0957,C7.1,define,What does the payback period method of investment appraisal primarily measure?,,2025-05,1,Time required to recover the initial investment
+AFM-0958,C7.1,compare,What is a fundamental distinction between the Net Present Value (NPV) and Internal Rate of Return (IRR) appraisal methods?,,2023-05,1,"Site claims NPV assumes reinvestment at IRR and IRR at cost of capital (reversed; NPV gives absolute monetary value and assumes cost of capital, IRR gives a percentage)"
+AFM-0959,C7.1,compare,What is a key difference between the Net Present Value (NPV) and Internal Rate of Return (IRR) methods of investment appraisal?,,2023-05,1,"NPV provides the actual monetary gain or loss, while IRR expresses returns as a percentage."
+AFM-0960,C7.1,define,"What is the Internal Rate of Return (IRR), defined as the discount rate at which the present value of inflows equals the initial investment (making NPV zero)?",,2023-05 | 2025-05,2,Internal Rate of Return (IRR); discount rate that makes NPV zero
+AFM-0961,C7.1,define,Which budgeting approach evaluates project costs and benefits to choose the most financially viable investments and maximise return on investment?,,2023-05,1,Capital Budgeting
+AFM-0962,C7.1,define,Which capital budgeting techniques qualify as discounted cash flow (DCF) methods of investment appraisal?,,2023-05,2,NPV Method | Both IRR and NPV Methods CONFLICT
+AFM-0963,C7.1,define,"Which financial management area uses Net Present Value (NPV), Internal Rate of Return (IRR), and Accounting Rate of Return (ARR)?",,2023-05,1,Capital Investment Decisions
+AFM-0964,C7.1,define,Which investment appraisal technique is the most widely used method for evaluating capital investments?,,2025-05,1,Net present value
+AFM-0965,C7.1,incorrect-statement,Which statement about the Net Present Value (NPV) method and selecting between competing projects is incorrect?,,2025-05,1,"When choosing between two competing projects, the one with the lowest predicted NPV should be selected"
+AFM-0966,C7.1,incorrect-statement,Which statement about the Net Present Value (NPV) technique and its project acceptance rule is false?,,2023-11,1,A business can accept projects with both positive and negative NPV
+AFM-0967,C7.1,compare,Which statement accurately describes the relationship and reinvestment assumption of Net Present Value (NPV) and Internal Rate of Return (IRR)?,,2023-05,1,NPV measures present value minus investment cost while IRR assumes reinvestment at the IRR itself
+AFM-0968,C7.1,define,"Which statements about the Internal Rate of Return (IRR) decision rule, mutually exclusive projects, and usage compared to NPV are correct?",,2023-11,1,"I, II and III"
+AFM-0969,C7.1,define,"Which statements regarding the payback period method (units, industry variation, time value of money, profitability, and post-payback cash flows) are correct?",,2023-11,1,"I, II and IV only"
+AFM-0970,C7.1,topic,Topic only: Accounting Rate of Return (ARR),2 marks noted in one recall,2023-11 | 2024-05 | unknown,4,
+AFM-0971,C7.1,topic,Topic only: Accounting Rate of Return (ARR) and Net Present Value (NPV),,2022-05,1,
+AFM-0972,C7.1,topic,Topic only: capital budgeting,,2022-05 | 2024-11 | 2025-05,4,
+AFM-0973,C7.1,topic,Topic only: Internal Rate of Return (IRR),,2022-11 | 2023-11 | 2024-11 | 2026-11 | unknown,7,
+AFM-0974,C7.1,topic,Topic only: Internal Rate of Return (IRR) numerical calculation,,2026-11,2,
+AFM-0975,C7.1,topic,Topic only: investment appraisal,,2023-11,2,
+AFM-0976,C7.1,topic,Topic only: Net Present Value (NPV),3 questions noted in one recall,2022-11 | 2025-05 | 2025-11 | 2026-11 | unknown,8,
+AFM-0977,C7.1,topic,Topic only: Net Present Value (NPV) and Internal Rate of Return (IRR),,2022-05 | 2024-05,2,
+AFM-0978,C7.1,topic,Topic only: Net Present Value (NPV) numerical calculation,,2026-11,1,
+AFM-0979,C7.1,topic,"Topic only: NPV, IRR, and ARR concepts",,2023-05,2,
+AFM-0980,C7.1,topic,Topic only: payback period,,2023-11,4,
+AFM-0981,C7.2,define,For what primary purpose does a business raise long-term borrowings?,,2023-05,2,"Financing capital investments and expansion | All of the above (capital investments, fixed assets, and part of current assets) CONFLICT"
+AFM-0982,C7.2,define,"Which of the listed financing instruments (term loan, commercial paper, factoring, forfaiting) is a source of long-term funds?",,2023-11,1,Term Loan
+AFM-0983,C7.2,topic,Topic only: bill discounting and term loan facility,,2026-11,1,
+AFM-0984,C7.2,topic,Topic only: bullet and balloon loan repayment structures,,2025-11,1,
+AFM-0985,C7.2,topic,Topic only: bullet repayment structure of a term loan,,2024-11 | 2025-11 | unknown,3,
+AFM-0986,C7.2,topic,Topic only: long-term use of funds,,2023-11,2,
+AFM-0987,C7.2,topic,Topic only: term loan,,2023-11,2,
+AFM-0988,C7.3,define,Identify which banking credit facility is classified as a non-fund-based facility (such as a Deferred Payment Guarantee).,,2026-11,1,Deferred Payment Guarantee
+AFM-0989,C7.3,define,"What is a Deferred Payment Guarantee (DPG), where a bank or financial institution guarantees scheduled instalment payments in a deferred credit transaction?",,2025-05 | 2026-05,2,Deferred Payment Guarantee; guaranteeing payments as per a submitted schedule for deferred credit transactions
+AFM-0990,C7.3,topic,Topic only: Deferred Payment Guarantee (DPG),,2024-05 | 2026-11,4,
+AFM-0991,C7.4,define,What type of lender participation is involved in a syndicated loan?,,2025-05,1,One or more than one (claimed; note syndication specifically involves collaboration of multiple banks)
+AFM-0992,C7.4,topic,Topic only: infrastructure project financing,,2024-11,2,
+AFM-0993,C8.1,who,"In a lease agreement, who is referred to as the lessee?",,2023-11,1,The party receiving the leased asset
+AFM-0994,C8.1,topic,Topic only: equipment leasing and lease financing,5 questions noted in one recall,2023-05 | 2023-11 | 2024-05 | 2025-11,7,
+AFM-0995,C8.3,compare,What key criterion distinguishes a finance lease from an operating lease?,,2026-05,1,"In a finance lease, substantially all risks and rewards of ownership are transferred to the lessee"
+AFM-0996,C8.3,incorrect-statement,"Which statement about types of leases (leveraged lease, dry lease, sale-and-leaseback, finance lease) is incorrect?",,2023-11,1,Claiming that in a dry lease the lessor operates the equipment and handles insurance and maintenance (that describes a wet lease)
+AFM-0997,C8.3,topic,Topic only: dry lease and wet lease,,2024-05,1,
+AFM-0998,C8.3,topic,Topic only: financial lease versus operating lease,,2024-11,1,
+AFM-0999,C8.3,topic,Topic only: leveraged lease,,2024-05,1,
+AFM-1000,C8.3,topic,Topic only: types of leases under Accounting Standard 19 (AS 19),,2025-11,1,
+AFM-1001,C8.3,topic,Topic only: wet lease,,2024-05,1,
+AFM-1002,C8.6,topic,Topic only: impact of GST on finance and operating leases,,2024-05,2,
+AFM-1003,C8.7,topic,Topic only: financial lease,,2026-11,1,
+AFM-1004,C8.8,compare,"How does an operating lease differ from a finance lease in terms of risk, rewards, and lessee accounting?",,2026-05,1,"In an operating lease, the lessor retains substantially all risks and rewards and the lessee expenses lease rentals"
+AFM-1005,C8.8,topic,Topic only: operating lease,,2025-11 | 2026-11,2,
+AFM-1006,C8.9,define,"In a finance lease, in whose books is the leased asset recognized under accounting standards?",,2026-05,1,"Lessee, as substantially all risks and rewards are transferred"
+AFM-1007,C8.9,who,"In a lease transaction, which party is eligible to claim depreciation on the asset and in whose hands are lease rentals taxed as income?",,2023-11,1,Lessor for both depreciation and tax on lease rentals
+AFM-1008,C8.9,compare,"Which Indian Accounting Standard governs leases, and how do Accounting Standards (AS) issued by ICAI differ from Ind AS notified by MCA?",,2026-05,1,Ind AS 116 covers leases; AS are issued by ICAI while Ind AS are IFRS-converged standards notified by MCA
+AFM-1009,C8.9,define,Which statements are correct regarding lessee accounting for a lease at commencement and in the statement of profit and loss?,,2023-11,1,"All listed statements: recognise ROU asset and lease liability at commencement, measure ROU asset at cost, and present interest separately from depreciation"
+AFM-1010,C8.9,topic,Topic only: Accounting Standard 19 (AS 19) on leases,,2025-11 | 2026-11,4,
+AFM-1011,C8.9,topic,Topic only: accounting standard governing leases,,2025-11,1,
+AFM-1012,C8.9,topic,Topic only: Ind AS 116 on leases,,2025-05 | 2026-05,2,
+AFM-1013,C8.9,topic,Topic only: lease accounting in the books of the lessee,,2025-05,1,
+AFM-1014,C9.1,sum,Calculate a company's net working capital given its current assets and current liabilities.,"Current assets Rs 10,00,000; current liabilities Rs 5,00,000",2023-05,2,"Rs 5,00,000"
+AFM-1015,C9.1,define,How is Net Working Capital defined and calculated as a measure of short-term liquidity?,,2023-05,3,Current Assets minus Current Liabilities | All four formulas I-IV CONFLICT
+AFM-1016,C9.1,topic,Topic only: business operating cycle,,2024-05 | 2024-11,2,
+AFM-1017,C9.1,topic,Topic only: classification of working capital,,2024-11,1,
+AFM-1018,C9.1,topic,Topic only: net working capital,,2023-05 | 2023-11 | 2024-05 | unknown,6,
+AFM-1019,C9.1,topic,Topic only: Understock and overstock,,2024-05,1,
+AFM-1020,C9.1,topic,Topic only: working capital,,2024-05,2,
+AFM-1021,C9.5,time,For what normal tenure are bank working capital loans sanctioned while remaining payable on demand?,,2023-05,2,One year | Six months CONFLICT
+AFM-1022,C9.5,topic,Topic only: methods of working capital assessment,,2026-11,2,
+AFM-1023,C9.6,define,For which type of borrower or industry is the Cash Budget Method of lending used?,,2024-11,1,
+AFM-1024,C9.6,define,For which type of business activity is the cash budget method of working capital lending used?,,2024-11,1,
+AFM-1025,C9.7,topic,Topic only: Tandon Committee norms for working capital finance,,2025-11,1,
+AFM-1026,C9.12,topic,Topic only: Commercial Paper (features and uses),,2024-05 | 2026-11,3,
+AFM-1027,C9.13,define,What asset or activity does a factor deal with in a factoring arrangement?,,2024-11,1,
+AFM-1028,C9.13,topic,Topic only: conditions for factoring and forfaiting,,2024-05,1,
+AFM-1029,C9.13,topic,Topic only: factoring,,2024-05,2,
+AFM-1030,C9.13,topic,Topic only: Trade Receivables Discounting System (TReDS),,2025-05,1,
+AFM-1031,C10.1,define,What primarily determines the value of a derivative contract?,,2023-05,2,Expected future movements of the underlying asset | Current market conditions CONFLICT
+AFM-1032,C10.1,incorrect-statement,Which factor does not contribute to increasing risk and uncertainty in the banking sector?,,2023-05,1,Stringent regulatory policies
+AFM-1033,C10.1,topic,Topic only: characteristics of derivatives,,2023-11,2,
+AFM-1034,C10.1,topic,Topic only: derivatives,,2024-11 | 2025-11 | 2026-11,5,
+AFM-1035,C10.1,topic,Topic only: forward contracts (basics and applications),,2023-11 | 2024-05 | 2024-11 | 2026-11,8,
+AFM-1036,C10.3,compare,What are the differences between futures and forwards?,,2023-11,2,
+AFM-1037,C10.3,compare,"Which statement correctly compares forward contracts and futures contracts regarding counterparty risk, exchange trading, and standardisation?",,2023-11,1,Forward contracts carry high counterparty risk whereas futures contracts eliminate it via exchange clearing
+AFM-1038,C10.3,topic,Topic only: comparison of forward and futures contracts,,2023-11,2,
+AFM-1039,C10.3,topic,Topic only: futures contracts,,2023-05,2,
+AFM-1040,C10.4,topic,Topic only: Forward Rate Agreement (FRA),,2024-05,1,
+AFM-1041,C10.5,define,"In a currency swap agreement, what do the two parties exchange?",,2023-05,1,Currencies
+AFM-1042,C10.5,define,What is the name of a contract in which two parties agree to exchange streams of interest payments on a notional principal at pre-agreed intervals?,,2023-05,2,Interest Rate Swap | Mortgage Agreement CONFLICT
+AFM-1043,C10.5,incorrect-statement,"Which statement about swap agreements (bilateral customisation, no principal exchange in interest rate swaps, permissibility in India, ALM use) is incorrect?",,2023-05,2,Use of swaps is not allowed in India | A swap is a custom-tailored bilateral agreement on a notional principal CONFLICT
+AFM-1044,C10.5,topic,Topic only: Credit Default Swap (CDS),,2023-11,2,
+AFM-1045,C10.5,topic,Topic only: Currency swap,,2023-11,2,
+AFM-1046,C10.5,topic,Topic only: currency swap,,2026-11,2,
+AFM-1047,C10.5,topic,Topic only: swap agreements,,2024-11 | unknown,3,
+AFM-1048,C10.6,define,"Which statements accurately describe interest rate options (types such as cap and floor, off-balance-sheet nature, and asymmetric exposure of the option buyer)?",,2023-11,1,"Interest rate options are cap and floor, and allow the buyer to acquire or shed exposure without buying or selling the underlying asset"
+AFM-1049,C10.6,topic,Topic only: call and put options,,2023-11,2,
+AFM-1050,C10.6,topic,Topic only: options,,2024-05,1,
+AFM-1051,C10.6,topic,Topic only: options and futures,,2024-05,1,
+AFM-1052,C10.6,topic,Topic only: put option,,2024-11,2,
+AFM-1053,D1.1,define,"Under Section 10 of the Income Tax Act, what is the rule regarding insurance-related tax exemptions or deductions?",,2023-05,1,"Only for life insurance premiums (claimed; note Sec 10(10D) exempts life insurance maturity proceeds, whereas deductions for premiums fall under Sec 80C/80D)"
+AFM-1054,D1.1,case,Under which heads of income is a doctor's earnings classified when receiving a salary from a hospital while also running a private clinic?,,2026-05,1,
+AFM-1055,D1.1,define,Under which section of the Income Tax Act is a charitable trust exempted?,,2024-11,1,
+AFM-1056,D1.1,figure,What flat income tax rate applies to a Limited Liability Partnership (LLP) under the Income Tax Act?,Flat rate = 30%,2024-11,1,30%
+AFM-1057,D1.1,case,What is the income tax treatment for a doctor earning a salary of Rs 7 lakh from a hospital? (Incomplete recall),7 Lakhs,2026-05,1,
+AFM-1058,D1.1,define,What is the primary scope of Section 10 of the Income Tax Act regarding total income computation?,,2023-05 | 2023-11,3,Incomes exempt / not included in total income (Section 10) | Taxation of capital gains CONFLICT
+AFM-1059,D1.1,figure,What is the standard deduction available to salaried employees under the New Tax Regime of the Income Tax Act?,,2026-05,4,"Rs 75,000 CHANGED? (raised from Rs 50,000 in Budget 2024; old regime remains Rs 50,000)"
+AFM-1060,D1.1,define,What is the term for the income tax levied on the profits of domestic and foreign companies in India?,,2023-11,1,Corporate Income Tax (CIT)
+AFM-1061,D1.1,incorrect-statement,"Which of the listed statutes and instruments (Income Tax Act, Income Tax Rules, RBI Act, Finance Act/Budget) does not govern income tax in India?",,2023-11,1,"RBI Act, 1934 and Finance Budget (claimed; note Finance Act actually governs annual tax rates while RBI Act does not; CHANGED? Income-tax Act 2025 replaces 1961 Act from Apr 2026)"
+AFM-1062,D1.1,define,Which section of the Income Tax Act provides a deduction for interest paid on a housing loan?,,2023-05,1,Section 24(b)
+AFM-1063,D1.1,topic,Topic only: Accounting Standard 22 (AS 22) on Accounting for Taxes on Income,,2026-11,1,
+AFM-1064,D1.1,topic,Topic only: basic definitions under the Income Tax Act,,2026-05,1,
+AFM-1065,D1.1,topic,Topic only: Body of Individuals (BOI) under the Income Tax Act,,2025-05,1,
+AFM-1066,D1.1,topic,Topic only: deductions from salary income under the Income Tax Act,,2024-11,2,
+AFM-1067,D1.1,topic,Topic only: deferred tax,,2024-05 | 2024-11 | 2025-05 | 2026-11,6,
+AFM-1068,D1.1,topic,Topic only: definition of 'Person' under the Income Tax Act,,2026-05 | 2026-11,3,
+AFM-1069,D1.1,topic,Topic only: exempt interest income under the Income Tax Act,,2026-11,1,
+AFM-1070,D1.1,topic,Topic only: House Rent Allowance (HRA) or house rent deduction,,2024-11,2,
+AFM-1071,D1.1,topic,Topic only: income tax exemption for charitable trusts and donations to trusts,,2024-11 | 2026-05,2,
+AFM-1072,D1.1,topic,Topic only: income tax rebate and deduction numerical calculation,,2024-05,1,
+AFM-1073,D1.1,topic,Topic only: income tax treatment and exemption of religious charity,,2024-11,2,
+AFM-1074,D1.1,topic,Topic only: levy and charge of income tax,,2023-11,2,
+AFM-1075,D1.1,topic,Topic only: permanent differences in deferred tax accounting,,2025-05,1,
+AFM-1076,D1.1,topic,Topic only: salary income and computation of total income,,2024-05,1,
+AFM-1077,D1.1,topic,Topic only: Section 10 exempt incomes under the Income Tax Act,,2023-05 | 2023-11 | 2024-05 | 2026-05 | unknown,9,
+AFM-1078,D1.1,topic,Topic only: Section 115BAA concessional corporate tax regime for domestic companies,,2024-05,1,
+AFM-1079,D1.1,topic,Topic only: tax provisioning,,2026-05,1,
+AFM-1080,D1.1,topic,Topic only: timing differences in deferred tax accounting,,2024-05,1,
+AFM-1081,D1.2,sum,"Calculate a Section 80C investment deduction when 70% of eligible investments up to the Rs 1,50,000 limit is specified (incomplete numerical recall).","70%; limit Rs 1,50,000 (NPS, PPF, insurance premium)",2023-05,1,
+AFM-1082,D1.2,define,Under which section of the Income Tax Act can an individual claim a deduction for health insurance premiums?,,2023-05,2,Section 80D | Sections 80D and 80E CONFLICT
+AFM-1083,D1.2,define,What expenditure qualifies for a tax deduction under Section 80E of the Income Tax Act?,,2026-05,1,Interest paid on an education loan for higher studies
+AFM-1084,D1.2,figure,"What is the combined maximum deduction limit across Sections 80C, 80CCD, and 80D (note 80CCE caps 80C/80CCC/80CCD(1), while 80D is separate)?",,2023-05,2,
+AFM-1085,D1.2,figure,"What is the maximum annual deduction limit for eligible investments (such as PPF, NPS, and life insurance premiums) under Section 80C of the Income Tax Act?","Limit Rs 1,50,000",2023-05 | 2025-11,2,"Rs 1,50,000"
+AFM-1086,D1.2,define,"Which financial instrument, alongside PPF and NSC, qualifies for tax deduction under Section 80C of the Income Tax Act?",,2023-05,1,Life Insurance Premium
+AFM-1087,D1.2,define,"Which payments qualify for deduction under Section 80C of the Income Tax Act (life insurance premium, PPF contribution, home loan principal repayment, vs medical insurance premium)?",,2023-05,2,"Life insurance premiums, PPF, and home loan principal (II, III & IV) | Only II & III CONFLICT"
+AFM-1088,D1.2,define,Which section of the Income Tax Act provides a deduction for life insurance (LIC) premiums?,,2024-11 | unknown,4,
+AFM-1089,D1.2,topic,Topic only: Chapter VI-A Section 80 deductions,,2026-05,1,
+AFM-1090,D1.2,topic,Topic only: Income tax deduction on life insurance policy (u/s 80C),,2024-11,1,
+AFM-1091,D1.2,topic,Topic only: income tax deductions,,2023-11,2,
+AFM-1092,D1.2,topic,Topic only: income tax deductions or exemptions for charitable donations,,2022-11,2,
+AFM-1093,D1.2,topic,Topic only: Section 80C income tax deduction,,2023-05 | 2025-11 | unknown,4,
+AFM-1094,D1.2,topic,Topic only: Section 80D deduction for health insurance premiums,,2025-11,3,
+AFM-1095,D1.4,figure,What is the maximum deduction limit under Section 80TTB for senior citizens' interest income?,,2024-05,1,
+AFM-1096,D1.4,define,Which section of the Income Tax Act allows a deduction on interest earned from savings bank accounts (for non-senior citizens)?,,2023-11,1,Section 80TTA
+AFM-1097,D1.4,topic,Topic only: Section 80TTA deduction on savings bank interest,,2025-05,1,
+AFM-1098,D1.4,topic,Topic only: Section 80TTB deduction on interest income for senior citizens,,2023-11 | 2024-05 | 2025-05,4,
+AFM-1099,D1.4,topic,Topic only: Section 80U income tax deduction for persons with disability,,2023-05 | 2024-11 | 2025-05,7,
+AFM-1100,D1.5,define,On which transactions or goods is Tax Collected at Source (TCS) levied?,,2023-11,2,
+AFM-1101,D1.5,figure,"Under Section 194A of the Income Tax Act, what is the annual threshold limit for deducting TDS on bank interest paid to senior citizens?",,2026-05,2,"Rs 1,00,000 CHANGED? (raised from Rs 50,000 by Finance Act 2025 w.e.f. 1 Apr 2025)"
+AFM-1102,D1.5,define,Under which section of the Income Tax Act is a tax deductor exempted from obtaining a Tax Deduction Account Number (TAN)?,,2023-05,2,Section 194-IA
+AFM-1103,D1.5,define,"Which categories of buyers (public sector companies, state governments, embassies) are exempted from Tax Collected at Source (TCS) under Section 206C?",,2023-11,1,"All three: Public Sector Companies, State Governments, and Embassies"
+AFM-1104,D1.5,define,"Which statements accurately describe TCS under Section 206C (specified goods/rates, exempt buyers like PSUs/governments/embassies, 1% monthly interest on default, vs threshold under 206C(1H))?",1% per month interest; Rs 100 lakh stated in false statement 4 (statutory threshold was Rs 50 lakh),2023-11,1,"Statements 1, 2 & 3 CHANGED? (Section 206C(1H) omitted w.e.f. 1 Apr 2025 by Finance Act 2025)"
+AFM-1105,D1.5,define,"Which statements accurately describe TDS obligations (payer's duty to deduct above thresholds, TAN requirement except under Section 194-IA, and deductee's credit/refund)?",,2023-11,1,"Statements I, III & IV (deductor—not deductee—is responsible for deducting and depositing TDS)"
+AFM-1106,D1.5,who,"Who is responsible for calculating, deducting, and depositing Tax Deducted at Source (TDS)?",,2025-05,1,
+AFM-1107,D1.5,topic,Topic only: Tax Collected at Source (TCS),,2025-11 | 2026-05,2,
+AFM-1108,D1.5,topic,Topic only: Tax Deducted at Source (TDS),,2024-05 | 2025-11,3,
+AFM-1109,D1.5,topic,Topic only: Tax Deduction Account Number (TAN) for TDS,,2024-05,1,
+AFM-1110,D1.6,topic,Topic only: exemptions from mandatory e-filing of income tax returns,,2023-05,2,
+AFM-1111,D1.6,topic,Topic only: Income Tax Return (ITR) filing,,2024-05,1,
+AFM-1112,D1.6,topic,Topic only: ITR / STR theory,,2023-11,2,
+AFM-1113,D1.6,topic,Topic only: meaning of a specified Income Tax Return (ITR) section,,2024-11,2,
+AFM-1114,D1.6,topic,Topic only: types of Income Tax Return (ITR) forms and filings,,2024-11,2,
+AFM-1115,D2.1,define,Which category of tax is considered more growth-oriented because it discourages consumption and encourages savings?,,2023-05,2,Indirect tax | Sales tax CONFLICT
+AFM-1116,D2.1,topic,Topic only: direct and indirect taxation,,2026-11,1,
+AFM-1117,D2.2,case,"Under the CGST Act, when an invoice for goods is issued on 16 June 2024 and actual supply occurs on 13 July 2024, what is the due date for GST payment and GSTR-3B filing?",Invoice date 16 Jun 2024; supply completed 13 Jul 2024,2025-05,1,20 July 2024
+AFM-1118,D2.2,who,"Under the Reverse Charge Mechanism (RCM) in GST, who is liable to pay tax to the government when a registered buyer purchases from an unregistered supplier?",,2026-05,2,The registered recipient/buyer
+AFM-1119,D2.2,figure,What are the GST registration turnover threshold limits for suppliers of goods and services in general and special category states?,Goods Rs 40 lakh (Rs 20 lakh special states); Services Rs 20 lakh (Rs 10 lakh special states),2024-11 | 2026-05,6,Goods Rs 40L (Rs 20L special states); Services Rs 20L (Rs 10L special states)
+AFM-1120,D2.2,figure,What is the interest or penalty percentage rate prescribed for delayed payment of GST?,18%,2025-11 | 2026-11,2,18%
+AFM-1121,D2.2,time,When did the Goods and Services Tax (GST) take effect in India?,,2025-11,1,
+AFM-1122,D2.2,define,"Which banking transaction among actionable claims, pension fund services, and loan processing fees is exempt from GST?",,2023-11,1,Pension fund services
+AFM-1123,D2.2,who,Which constitutional authority governs and administers GST policy in India?,,2024-11,2,
+AFM-1124,D2.2,incorrect-statement,"Which of the listed indirect taxes (CGST, SGST, UTGST, Service Tax) is no longer levied in India after GST?",,2023-11,1,Service tax
+AFM-1125,D2.2,who,Who is liable to pay GST under normal and reverse-charge rules?,,2024-11,2,
+AFM-1126,D2.2,topic,Topic only: applicability of GST,,2023-11,2,
+AFM-1127,D2.2,topic,Topic only: applicability of GST on banking transactions,,2024-11,2,
+AFM-1128,D2.2,topic,Topic only: Goods and Services Tax (GST),,2024-05 | 2025-05 | 2025-11 | 2026-11,5,
+AFM-1129,D2.2,topic,Topic only: GST Council,,2024-11,1,
+AFM-1130,D2.2,topic,Topic only: GST penalty provisions and applicable rates,,2026-11,1,
+AFM-1131,D2.2,topic,Topic only: GST returns,,2023-11,2,
+AFM-1132,D2.2,topic,Topic only: GSTR-1 return,,2026-05,1,
+AFM-1133,D2.2,topic,Topic only: inter-state supply under GST,,2024-05,1,
+AFM-1134,D2.2,topic,Topic only: penalties under GST,,2024-05 | 2025-11,3,
+AFM-1135,D2.2,topic,Topic only: quarterly GST filing under the Composition Scheme,,2024-05,1,
+AFM-1136,D2.2,topic,"Topic only: types of GST (CGST, SGST, IGST, UTGST)",,2023-11 | 2026-05,3,
+AFM-1137,D3.2,define,Which statement best defines the term 'costing'?,,2023-05,2,Process of calculating overall expenses in manufacturing a product or delivering a service (Only I) | Analysing cost patterns and production levels (Only III) CONFLICT
+AFM-1138,D3.2,topic,Topic only: fundamentals of cost accounting and costing,2 questions noted in one recall,2024-05 | 2025-05 | unknown,3,
+AFM-1139,D3.3,define,What is the primary aim of cost accounting?,,2025-05,1,Ascertain cost
+AFM-1140,D3.3,incorrect-statement,Which item is not a primary objective of cost accounting?,,2025-05,1,Ensuring compliance with statutory financial reporting standards
+AFM-1141,D3.5,case,A manufacturer faces sharply rising raw material costs on a new product line; what cost-management advice should a bank analyst give?,,2023-05,1,Explore alternative suppliers for raw materials to reduce costs
+AFM-1142,D3.5,compare,"As production volume increases, how do fixed cost per unit and variable cost per unit behave?",,2025-11,1,
+AFM-1143,D3.5,define,How is Prime Cost calculated from cost elements?,,2026-05,1,Direct Material + Direct Labour + Direct Expenses
+AFM-1144,D3.5,define,What is the formula for calculating Prime Cost in cost accounting?,,2026-05,1,Direct Material + Direct Labour + Direct Expenses
+AFM-1145,D3.5,topic,Topic only: direct cost,,2025-11,1,
+AFM-1146,D3.5,topic,Topic only: Fixed and variable costs under costing,,2023-11,2,
+AFM-1147,D3.6,define,What is the definition and role of a cost centre in cost accounting?,,2026-11,1,Cost collection and analysis unit
+AFM-1148,D3.6,topic,Topic only: cost centre,,2024-05 | 2026-11,4,
+AFM-1149,D3.7,match,Match the costing methods with their appropriate industries or applications (recall notes match-the-following format).,,2025-11,1,
+AFM-1150,D3.7,define,On what basis does Activity-Based Costing (ABC) allocate costs to products or services?,,2025-05,1,Each activity's actual usage and cost driver consumption
+AFM-1151,D3.7,incorrect-statement,"Which of the following is not a recognised method of costing among unit, batch, contract, and manufacturing costing?",,2023-05,1,Manufacturing costing
+AFM-1152,D3.7,incorrect-statement,"Which of the listed terms (unit costing, batch costing, contract costing, manufacturing costing) is not a recognised method of costing?",,2023-05,1,Unit Costing (claimed; note Unit Costing is a valid method while 'Manufacturing costing' is not a standard method name)
+AFM-1153,D3.7,topic,Topic only: Activity-based costing,,2024-05,1,
+AFM-1154,D3.7,topic,Topic only: Activity-Based Costing (ABC),,2026-11,1,
+AFM-1155,D3.7,topic,Topic only: classification of costing methods including standard costing,,2026-11,1,
+AFM-1156,D3.7,topic,Topic only: company costing,,2025-05,1,
+AFM-1157,D3.7,topic,Topic only: Costing methods,,2024-05 | 2026-05,3,
+AFM-1158,D3.7,topic,Topic only: methods of costing,10 questions noted in one recall,2025-05 | 2026-11,5,
+AFM-1159,D3.7,topic,Topic only: revenue costing,2 marks noted in recall,2025-11,1,
+AFM-1160,D3.7,topic,Topic only: techniques used in cost accounting,,2026-11,1,
+AFM-1161,D3.10,topic,Topic only: management accounting,,2024-11,2,
+AFM-1162,D3.11,case,A custom furniture maker faces pressure to price competitively while staying profitable. Which cost management strategy should a bank analyst recommend?,,2023-05,1,Reduce the quality of materials used in furniture production
+AFM-1163,D3.11,define,What kind of tool is linear programming in management decision-making?,,2023-11,1,Mathematical optimization tool for decision-making
+AFM-1164,D3.11,define,Which branch of accounting uses financial planning as a core tool?,,2023-05,2,"Management Accounting | All of the above (Cost, Financial, Management Accounting) CONFLICT"
+AFM-1165,D3.11,incorrect-statement,Which function is not considered a primary objective of management accounting?,,2025-05,1,Ensuring compliance with legal financial reporting standards
+AFM-1166,D3.11,define,"Which listed functions (formulating strategy, planning and controlling activities, external disclosure to shareholders, safeguarding assets) represent objectives of management accounting?",,2023-11,1,"All of these (1, 2, 3 & 4)"
+AFM-1167,D3.11,define,"Which statements accurately describe objectives of management accounting (evaluating management performance, communicating plans across levels, developing feedback reports, vs recording product cost expenditures)?",,2023-11,1,"Statements II, III and IV only"
+AFM-1168,D3.11,topic,Topic only: Linear Programming,,2023-11,2,
+AFM-1169,D3.11,topic,Topic only: objectives of management accounting,,2023-11,2,
+AFM-1170,D3.12,compare,"Which statements correctly distinguish cost accounting from financial accounting in terms of purpose, reporting frequency, primary audience, and external regulatory standards?",,2023-11,1,"Statements I, II, and IV only"
+AFM-1171,D3.12,topic,Topic only: differences between cost accounting and financial accounting,,2025-05,2,
+AFM-1172,D3.13,topic,Topic only: financial accounting,,2025-05,1,
+AFM-1173,D4.1,define,Under which costing method is a cost sheet prepared?,,2024-05,1,
+AFM-1174,D4.1,topic,Topic only: cost sheet,,2024-05,1,
+AFM-1175,D4.1,topic,Topic only: Unit costing,,2025-11,1,
+AFM-1176,D4.2,define,"Evaluate the assertion that job costing suits industries with unique, custom-made outputs and the reason that it assigns costs to specific jobs to determine each job's profitability.",,2023-05,1,"Both Assertion and Reason are true, and Reason correctly explains Assertion"
+AFM-1177,D4.2,define,Which costing system is used by industries where each unit or batch of output differs from every other unit or batch?,,2023-11,1,Job costing
+AFM-1178,D4.2,topic,Topic only: Job costing,,2024-05 | 2025-11 | 2026-05,6,
+AFM-1179,D4.5,sum,"A tyre manufacturer receives an order for 50 identical tyres with estimated materials of Rs 75,000, labour of Rs 40,000, manufacturing overheads of Rs 15,000, and fixed overheads allocated at 15% of material cost. Calculate the cost per tyre.","Order: 50 tyres; materials: Rs 75,000; labour: Rs 40,000; manufacturing overheads: Rs 15,000; fixed overheads: 15% of material cost",2023-11,1,"Rs 2,825"
+AFM-1180,D4.5,topic,Topic only: Batch costing,,2024-05,1,
+AFM-1181,D4.6,topic,Topic only: Contract costing,,2024-05,1,
+AFM-1182,D4.6,topic,Topic only: Contract costing features,,2024-05,1,
+AFM-1183,D4.7,compare,Under what conditions is contract costing more useful than job costing?,,2025-05,1,"When the contract is large, site-specific, and spans a long duration"
+AFM-1184,D4.10,define,"In a long-term construction contract, what risk does an escalation clause primarily safeguard the contractor against?",,2023-11,1,Price changes of input costs
+AFM-1185,D4.10,define,What risk does an escalation clause in a contract protect the contractor against?,,2023-11 | 2025-05,3,Change in price of inputs such as materials and labour
+AFM-1186,D4.14,topic,Topic only: Supply or contract completion method,,2025-11,1,
+AFM-1187,D4.15,define,Which costing method is typically used when a business produces similar items in large quantities?,,2023-05,2,Process costing | Contract costing | CONFLICT
+AFM-1188,D4.15,topic,Topic only: Process costing,,2025-11,3,
+AFM-1189,D4.16,define,"Among oil refinery, chemical, paper, and retail industries, which is most likely to use process costing?",,2023-05,1,Oil refinery
+AFM-1190,D4.16,define,"Among oil refining, automobile manufacturing, chemical manufacturing, and fashion designing, which industries are most likely to use process costing?",,2023-05,2,Only oil refining and chemical manufacturing (I & III) | Only oil refining (I) | CONFLICT
+AFM-1191,D4.16,define,"Which industry among banking, transport, cement, and handmade paintings is most suited to process costing?",,2025-05,1,Cement industry
+AFM-1192,D4.16,topic,"Topic only: Industries where process costing applies (oil refinery, chemical, paper)",,unknown,1,
+AFM-1193,D4.17,define,What type of process loss is the evaporation of petroleum?,,2024-11,2,
+AFM-1194,D4.18,topic,Topic only: Accounting treatment of abnormal loss,,2026-11,1,
+AFM-1195,D4.18,topic,Topic only: Valuation of abnormal loss,,2026-11,2,
+AFM-1196,D4.19,incorrect-statement,Which method is generally not used to value work-in-progress (WIP) in process costing?,,2025-05,1,LIFO method
+AFM-1197,D4.19,topic,Topic only: Calculating the number of units,,2024-11,1,
+AFM-1198,D4.19,topic,Topic only: Equivalent units in process costing,,2024-11,2,
+AFM-1199,D4.23,topic,Topic only: Cost per kilometre in service costing,,2024-05,1,
+AFM-1200,D4.23,topic,Topic only: Service costing concept and formula,,2026-11,1,
+AFM-1201,D4.24,compare,How does multiple costing differ from unit costing?,,2026-05,1,Multiple costing applies to a single product passing through multiple production stages
+AFM-1202,D4.24,define,Which costs are included under multiple costing when applied to an assembly-type business?,,2026-05,1,Cost of individual components plus assembly costs
+AFM-1203,D4.24,topic,Topic only: Multiple costing,,2026-05,2,
+AFM-1204,D5.1,define,Which costing technique refers to the expected cost of producing goods or providing services under anticipated and prevailing market conditions?,,2023-11,1,Standard costing
+AFM-1205,D5.1,define,Which factor influences the determination of a standard price?,,2023-05,1,Historical costs
+AFM-1206,D5.1,define,Which statement about standard costing is true?,,2023-05,1,Standard costing involves comparing actual costs with predetermined standards
+AFM-1207,D5.1,define,"Which statements about standard costing are correct regarding predetermined costs, performance benchmarks, historical cost reporting, and variance insights?",,2023-05,1,"I, II & III"
+AFM-1208,D5.1,topic,Topic only: Standard costing,,2023-11 | 2024-05 | 2026-05 | unknown,5,
+AFM-1209,D5.2,define,"Which statements regarding standard costing are correct (predetermined cost levels, performance benchmark, historical cost reporting, and variance insights)?",,2023-05,1,"Statements I, II, and IV only"
+AFM-1210,D5.3,incorrect-statement,"Which of the following is not a category of standard used in standard costing among basic, ideal, currently attainable, and historical standards?",,2023-11,1,Historical standard
+AFM-1211,D5.3,incorrect-statement,"Which of the following is not a recognised type of standard among basic, ideal, practical, and normal standards?",,2025-05,1,Normal standard
+AFM-1212,D5.3,topic,Topic only: Fixed standard,,2024-05,1,
+AFM-1213,D5.4,order,Arrange the seven sequential steps of operating a standard costing system in chronological order.,"7 steps: standard costs, pricing/budget, actuals, variances, variance analysis, corrective action, readjusting standards/budget",2023-11,1,4 -> 2 -> 6 -> 5 -> 3 -> 1 -> 7
+AFM-1214,D5.6,topic,Topic only: Variance analysis numerical,,2024-11,1,
+AFM-1215,D5.7,topic,Topic only: Labour efficiency variance,,2026-11,1,
+AFM-1216,D5.8,define,Which factor influences the determination of a standard price in standard costing?,,2023-05,1,Historical costs
+AFM-1217,D5.8,topic,Topic only: Benchmarking,,2024-05,1,
+AFM-1218,D6.1,define,"According to CIMA (UK), what best describes marginal costing?",,2025-05,1,"A costing technique where only variable costs are considered in product costing, fixed costs are treated as period costs, and the effect of output changes on profit is examined"
+AFM-1219,D6.1,define,Evaluate the assertion that marginal costing treats fixed manufacturing overhead as a period cost and the reason that this helps assess how production volume changes affect profit.,,2023-05,1,"Both Assertion and Reason are true, and Reason correctly explains Assertion"
+AFM-1220,D6.1,define,How are fixed costs treated under marginal costing?,,2026-05,1,Treated as period cost and charged in full to the profit and loss account
+AFM-1221,D6.1,incorrect-statement,"Identify the incorrect statement about marginal costing concerning cost segregation, charging variable costs to period revenue, and marginal contribution.",,2023-11,1,Variable costs are not taken into account for calculating product cost and are charged to revenue of the period in which they are incurred
+AFM-1222,D6.1,incorrect-statement,"Identify the incorrect statement about marginal costing regarding short-term fixed costs, contribution margin, decision-making, and total variable costs.",,2023-05,1,Fixed costs are considered variable in the short term
+AFM-1223,D6.1,define,"In marginal costing, which term equals Profit plus Fixed Cost?",,2024-11,2,Contribution
+AFM-1224,D6.1,define,What is the formula for contribution in marginal costing?,,2024-11,2,
+AFM-1225,D6.1,incorrect-statement,"Which statements about marginal costing—writing off indirect costs, segregating fixed and variable costs, unrealistic inventory valuation, and constant selling price per unit—are incorrect?",,2023-05,2,Only II | All the statements are correct | CONFLICT
+AFM-1226,D6.1,topic,Topic only: Contribution,,2026-05,1,
+AFM-1227,D6.1,topic,Topic only: Incorrect statement about marginal costing,,unknown,1,
+AFM-1228,D6.1,topic,Topic only: Marginal costing,,2024-05 | 2025-05 | 2026-05,5,
+AFM-1229,D6.1,topic,Topic only: Marginal costing numericals,,2025-05,1,
+AFM-1230,D6.1,topic,Topic only: Standard costing and marginal costing,,2026-05,1,
+AFM-1231,D6.1,topic,Topic only: Variable costing,,2023-11,2,
+AFM-1232,D6.4,sum,"Calculate the break-even point in units and sales value from the given fixed factory and selling overheads, variable manufacturing and selling costs per unit, and selling price.","Fixed factory overheads = Rs. 10,000; Fixed selling overheads = Rs. 15,000; Variable manufacturing cost = Rs. 15/unit; Variable selling cost = Rs. 5/unit; Selling price = Rs. 25/unit",2023-11,1,"5,000 units"
+AFM-1233,D6.4,sum,"Calculate the break-even point in units from the given fixed costs, variable cost per unit, and selling price per unit.","Fixed costs = Rs. 50,000; Variable cost = Rs. 10/unit; Selling price = Rs. 20/unit",2023-05,1,"5,000 units"
+AFM-1234,D6.4,sum,"Calculate the break-even point in units given the Profit-Volume ratio, selling price per unit, and fixed costs.","P/V ratio = 30%; Selling price = Rs. 50/unit; Fixed costs = Rs. 60,000",2023-11,1,"4,000 units"
+AFM-1235,D6.4,define,In which branch of accounting is the break-even point concept primarily used?,,2023-05,1,Tax Accounting
+AFM-1236,D6.4,define,In which branch or technique of costing is the break-even point primarily used?,,2023-05,1,Marginal Costing
+AFM-1237,D6.4,sum,"Under marginal costing, calculate the break-even point in units from the given fixed cost, selling price per unit, and variable cost per unit.","Fixed cost = Rs. 50,000; Selling price = Rs. 30/unit; Variable cost = Rs. 20/unit",2026-05,1,"5,000 units"
+AFM-1238,D6.4,sum,"Under marginal costing, calculate the break-even point in units from the given fixed costs, selling price per unit, and variable cost per unit.","Fixed costs = Rs. 6,00,000; Selling price = Rs. 50/unit; Variable cost = Rs. 30/unit",2026-05,1,"30,000 units"
+AFM-1239,D6.4,define,Which statement accurately defines the break-even point?,,2023-05,2,The point at which a company covers all its costs and begins to generate profit | The point at which a company's revenue equals its total expenses | CONFLICT
+AFM-1240,D6.4,topic,Topic only: Break-even point,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-11 | unknown,10,
+AFM-1241,D6.4,topic,Topic only: Break-even point concepts and calculations,,2025-11,1,
+AFM-1242,D6.4,topic,Topic only: Break-even point theory,,2023-11,2,
+AFM-1243,D6.4,topic,Topic only: Break-even sales,,2024-11,2,
+AFM-1244,D6.4,topic,Topic only: Break-even volume,,2024-11,2,
+AFM-1245,D6.4,topic,Topic only: Fixed cost and sales numerical,,2024-11,1,
+AFM-1246,D6.4,topic,Topic only: Impact on break-even point,,2024-05,1,
+AFM-1247,D6.5,sum,"How many units must be sold to earn the target profit given the fixed overheads, variable costs per unit, and selling price per unit?","Target profit = Rs. 90,000; Fixed factory overheads = Rs. 10,000; Fixed selling overheads = Rs. 15,000; Variable manufacturing cost = Rs. 15/unit; Variable selling cost = Rs. 5/unit; Selling price = Rs. 25/unit",2023-11,1,"23,000 units"
+AFM-1248,D6.5,sum,"Using Cost-Volume-Profit analysis, calculate the annual profit of a TV manufacturer from the given fixed costs, variable cost per unit, selling price per unit, and units sold.","Fixed costs = Rs. 10,00,000; Variable cost = Rs. 20,000/unit; Selling price = Rs. 40,000/unit; Units sold = 500",2023-11,1,Rs. 90 lakh
+AFM-1249,D6.5,define,Which analytical technique is a part of Cost-Volume-Profit (CVP) analysis?,,2025-05,1,Break-even analysis
+AFM-1250,D6.5,define,"Which factors among market demand, employee satisfaction, selling price, and cost of goods sold directly influence profit?",,2023-05,1,"Market demand, employee satisfaction, and cost of goods sold (I, II & IV)"
+AFM-1251,D6.5,topic,"Topic only: Calculating net profit using sales, variable cost, and tax rate",,2026-11,2,
+AFM-1252,D6.5,topic,"Topic only: Calculating profit using fixed cost, variable cost, and sales",,2024-11,1,
+AFM-1253,D6.5,topic,"Topic only: calculation of profit using fixed cost, variable cost, and sales",,2024-11,1,
+AFM-1254,D6.5,topic,Topic only: Cost-Volume-Profit (CVP) analysis,,2025-05 | 2026-11,3,
+AFM-1255,D6.5,topic,Topic only: Profit formula,,2024-05,2,
+AFM-1256,D6.6,sum,"Calculate the Profit-Volume (P/V) ratio from the given fixed cost, selling price per unit, and variable cost per unit.","Fixed cost = Rs. 12,000; Selling price = Rs. 12/unit; Variable cost = Rs. 9/unit",2023-05,1,25%
+AFM-1257,D6.6,define,What is the primary significance of the Profit-Volume (P/V) ratio in financial analysis?,,2023-05,2,"Indicates profitability of each product | All of the above (product profitability, sales push decisions, and make-or-buy decisions) | CONFLICT"
+AFM-1258,D6.6,topic,Topic only: Profit-Volume (P/V) ratio,,2023-05 | 2024-11 | 2026-11,4,
+AFM-1259,D6.6,topic,Topic only: Profit-Volume (P/V) ratio numerical,,2023-05 | 2025-05,3,
+AFM-1260,D6.7,sum,Calculate the Margin of Safety given total sales and the break-even point.,Sales = 750; Break-even point = 500,2025-11,1,
+AFM-1261,D6.7,sum,Calculate the Margin of Safety percentage from the given estimated annual sales and break-even sales.,Estimated sales = Rs. 210 lakh; Break-even sales = Rs. 90 lakh,2023-11,1,57.14%
+AFM-1262,D6.7,define,What does the concept of 'Margin of Safety' represent in cost-volume-profit analysis?,,2023-05,1,The cushion or buffer between actual sales and the break-even point
+AFM-1263,D6.7,define,What does the term Margin of Safety represent in financial management?,,2023-05,1,The difference between estimated sales and break-even sales
+AFM-1264,D6.7,define,Which description best explains the business concept of Margin of Safety?,,2023-05,1,The cushion or buffer between actual sales and the break-even point
+AFM-1265,D6.7,define,Which formula accurately expresses the Margin of Safety?,,2023-05,2,(Estimated Sales - Break-even Sales) / Estimated Sales * 100 | Total Sales - (Variable Cost + Fixed Cost) | CONFLICT
+AFM-1266,D6.7,topic,Topic only: Calculating sales when Margin of Safety is given,,2023-11,2,
+AFM-1267,D6.7,topic,Topic only: Definition of Margin of Safety,,unknown,1,
+AFM-1268,D6.7,topic,Topic only: Margin of Safety,,2023-05 | 2023-11 | 2025-05 | 2025-11 | 2026-05 | unknown,9,
+AFM-1269,D6.7,topic,Topic only: Margin of Safety numerical,,2023-11,2,
+AFM-1270,D6.7,topic,Topic only: Margin of sales,,2023-05,2,
+AFM-1271,D6.7,topic,Topic only: Margin of sales and break-even point,,2023-05,2,
+AFM-1272,D6.8,sum,"Calculate the manufacturing cost per LED bulb under absorption costing from the given fixed overheads, direct input cost per bulb, variable overheads, and annual output.","Fixed overheads = Rs. 2,20,000; Direct inputs = Rs. 45/bulb; Variable overheads = Rs. 75,000; Output = 20,000 bulbs",2023-11,1,Rs. 59.75
+AFM-1273,D6.8,sum,"Calculate the manufacturing cost per radio under absorption costing from the given fixed overheads, direct input cost per radio, variable overheads, and annual output.","Fixed overheads = Rs. 2,00,000; Direct inputs = Rs. 80/radio; Variable overheads = Rs. 80,000; Output = 10,000 radios",2023-11,1,Rs. 108
+AFM-1274,D6.8,define,Evaluate the assertion that absorption costing includes both variable and fixed manufacturing costs in product cost and the reason that this is essential for accurate break-even calculation.,,2023-05,1,"Both Assertion and Reason are true, and Reason correctly explains Assertion"
+AFM-1275,D6.8,topic,Topic only: Absorption costing,,2024-05 | 2025-05 | 2025-11,5,
+AFM-1276,D6.8,topic,Topic only: Inventory valuation,,2023-11,2,
+AFM-1277,D6.9,topic,Topic only: Difference between marginal costing and absorption costing,,2023-11 | 2025-05 | 2026-05,4,
+AFM-1278,D6.10,compare,"Under Absorption Costing compared to Marginal Costing, when is reported profit higher?",,2026-05,1,When production exceeds sales (closing stock > opening stock)
+AFM-1279,D7.1,define,How is a budget typically expressed?,,2023-05,2,Solely in monetary terms | In both monetary terms and physical units | CONFLICT
+AFM-1280,D7.1,compare,"Which statements accurately distinguish a budget from a forecast regarding quantitative planning, target setting, update frequency, and desired versus expected outcomes?",,2025-05,1,"All four statements (A, B, C, and D)"
+AFM-1281,D7.1,topic,Topic only: Budgeting,,2023-11 | 2024-05 | 2025-11,5,
+AFM-1282,D7.2,define,Which document lists the functionaries responsible for accomplishing the distinct tasks specified in a budget?,,2025-05,1,Organisation chart
+AFM-1283,D7.3,sum,Calculate the sales revenue at 70% capacity given the sales revenue at 60% capacity.,"Sales at 60% capacity = Rs 45,000; target capacity = 70%",2023-05,2,
+AFM-1284,D7.3,compare,What is the main distinction between a fixed budget and a flexible (variable) budget?,,2025-05,1,"A fixed budget is designed for a specific planned output level, whereas a variable budget changes as output volume changes"
+AFM-1285,D7.3,define,Which type of budget is designed to change as the volume of output changes?,,2023-05,2,Flexible budget | Master budget | CONFLICT
+AFM-1286,D7.3,topic,Topic only: Difference between fixed budget and flexible budget,,2025-05,1,
+AFM-1287,D7.3,topic,Topic only: Fixed and flexible (floating) budget,,2025-05,1,
+AFM-1288,D7.4,define,"On what bases—scope, capacity, period, and conditions—can budgets be classified?",,2025-05,1,"Scope, capacity, period, and conditions (A, B, C, and D)"
+AFM-1289,D7.4,order,What is the correct sequence of the four steps in organisational budgeting?,,2025-05,1,"Preparation of budget estimates, approval of budgets, execution of budgets, comparison of actual performance with budgeted performance"
+AFM-1290,D7.4,define,What is the primary focus of a production budget?,,2023-05,2,Planning the resources needed for production activities | Calculating the cost of production | CONFLICT
+AFM-1291,D7.4,incorrect-statement,"When a local authority prepares a cash budget for its waste-handling department, which item among vehicle capital cost, machinery depreciation, worker wages, and fuel is excluded?",,2025-05,1,Machinery deterioration (depreciation)
+AFM-1292,D7.4,define,Which budget typically takes the form of a budgeted balance sheet and profit and loss account?,,2025-05,1,Master budget
+AFM-1293,D7.4,define,"Which budgeting approach focuses on the quantity and quality of output, sets production targets, evaluates performance against them, and commonly uses variance analysis?",,2023-05,1,Production budgeting
+AFM-1294,D7.4,define,Why is a cash budget prepared?,,2024-11,2,
+AFM-1295,D7.4,topic,Topic only: Cash budget,,2024-11,2,
+AFM-1296,D7.4,topic,Topic only: Identifying the type of budgeting from a given statement,,unknown,1,
+AFM-1297,D7.4,topic,Topic only: Types of budgets,,2023-11,2,
+AFM-1298,D7.5,incorrect-statement,Which of the following is not an advantage of a budgetary control system?,,2025-05,1,Budgetary control leads to centralisation of authority
+AFM-1299,D7.5,topic,Topic only: Budgetary control system,,2023-11 | 2024-05 | 2025-05,5,
+AFM-1300,D7.7,define,What is the fundamental principle behind Zero-Based Budgeting (ZBB)?,,2023-11,1,"Every expense must be justified from scratch starting from a zero base, regardless of historical spending"
+AFM-1301,D7.7,compare,What key feature distinguishes Zero Based Budgeting (ZBB) from traditional incremental budgeting?,,2026-05,2,Every expense or activity must be justified from scratch for each budget period
+AFM-1302,D7.7,topic,Topic only: Zero-Based Budgeting (ZBB),,2023-11 | 2025-11 | 2026-11,7,
+AFM-1303,D7.7,topic,Topic only: Zero-based budgeting and premium budget,,2024-11,2,
+AFM-1304,D7.8,case,A municipal head wants to improve the water quality and supply of a town. Which budgeting method should be recommended?,,2025-05,1,Performance budgeting
+AFM-1305,D7.8,define,What is performance budgeting primarily based on?,,2025-05,1,Objective of expenditure
+AFM-1306,D7.8,topic,Topic only: Programme budgeting,,2025-05,1,
