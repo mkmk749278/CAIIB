@@ -86,7 +86,7 @@ N019 · Watch the loop they traced. Inputs come in: people, money, information. 
 
 > 1 C: "Open-system loop: inputs → throughput → outputs → feedback"
 
-N020 · Ranjani notices the difference between the two branches. Because Belgaum keeps importing energy, resources, and feedback from outside to arrest decay and survive, it shows negative entropy, also called negentropy.
+N020 · Ranjani puts the two branches side by side. The shut one ran down like an old clock. Belgaum keeps bringing in something fresh, people, tools, and what customers say, and so it does not run down. Systems thinkers call that negative entropy, or negentropy.
 
 > 1 C: "Negative entropy (negentropy): import energy to prevent decay"
 
@@ -102,7 +102,7 @@ N023 · An order that people understand, that serves the bank, and that they are
 
 > 1 C: "Zone of indifference · contrast with Weber (bureaucracy) & Fayol (title)"
 
-N024 · Next week at Hubballi, Harsha asks if he can copy one deposit-pitch script for every single branch in the region. Ranjani shakes her head immediately.
+N024 · Harsha likes Belgaum. Then let us take Mr. Deshmukh's best deposit speech, he says, print it, and give it to every branch in the Hubballi region. Ranjani shakes her head immediately.
 
 > 1 C: "Harsha proposes one deposit script for every branch"
 
@@ -138,7 +138,39 @@ N029b · TQM and Senge came long after Taylor and Fayol, Ketan says, so the book
 
 > 1 C: "TQM · Senge = Contemporary, not Classical"
 
-N037b · So that was my third boss, says Ketan. Ranjani pulls the blinds all the way open. And if he stood here today, she asks, what would he see?
+N030 · So that was my third boss, says Ketan. Harsha looks at his notes from both classes. Three bosses, and so many names. Who came first? Ketan wipes the whiteboard clean and hands him a marker. Let us put them on one line.
+
+> 1 C: "Timeline game: 8 milestones in chronological order"
+
+N031 · Harsha starts with the three from the clock side. Taylor in nineteen eleven. Fayol in nineteen sixteen. Weber in nineteen twenty-two.
+
+> 1 C: "1911 Taylor · 1916 Fayol · 1922 Weber"
+
+N032 · Next to them goes the family side, says Ketan: the Hawthorne Studies, from nineteen twenty-four to nineteen thirty-two, with Elton Mayo.
+
+> 1 C: "1924–1932 Hawthorne Studies · Elton Mayo (from 1927)"
+
+N033 · Four more names belong on this line, says Ketan. Each of them gets his own class later in this module, so today take one word for each, and the order. Harsha writes Herzberg first. Ketan chuckles and puts Maslow ahead of him.
+
+> 1 C: "Order: Maslow → Drucker → Herzberg → McGregor"
+
+N034 · Maslow comes first, in nineteen forty-three, with the Hierarchy of Needs, a ladder that goes from bread to respect and higher. Eleven years later, in nineteen fifty-four, comes Peter Drucker with Management by Objectives: the boss and the officer set the goals together.
+
+> 1 C: "1943 Maslow · 1954 Peter Drucker (MBO)"
+
+N035 · Then two books in two years. Frederick Herzberg, in nineteen fifty-nine, has the Two-Factor Theory: what makes us unhappy at work, and what really drives us. And Douglas McGregor, in nineteen sixty, has Theory X and Theory Y: a worker is lazy, or a worker is willing.
+
+> 1 C: "1959 Herzberg Two-Factor (popularised 1968) · 1960 McGregor Theory X & Y"
+
+N036 · Ranjani covers the board with a newspaper and makes two claims. One, Drucker wrote before Maslow. Two, McGregor wrote after Herzberg. Which claim is right?
+
+> 1 C: "Drucker before Maslow? · McGregor after Herzberg?" · H: 11 s
+
+N037 · Only the second. McGregor came in nineteen sixty, one year after Herzberg. Drucker, in nineteen fifty-four, came eleven years after Maslow.
+
+> 1 C: "✗ Drucker (1954) after Maslow (1943) · ✓ McGregor (1960) after Herzberg (1959)"
+
+N037b · The line on the board ends in nineteen sixty, says Ranjani, and we do not. She pulls the blinds all the way open. If Mr. Deshmukh stood at this window today, what would he see?
 
 > 1 S: "Hubballi window, blinds fully open"
 
@@ -146,11 +178,7 @@ N038 · Harsha looks out and names what he sees. Foreign banks: that is globalis
 
 > 1 C: "4 core modern forces: globalisation · tech · diversity · ethics/CSR"
 
-N039 · Some of this we cannot choose, says Ketan. Globalisation comes to us from outside, and so does a new regulation. Diversity and ethics we can shape from the inside. And Indian banks feel three more pressures every day: digital rivals, compliance, and good people leaving.
-
-> 1 C: "Indian banking: digital disruption · compliance · talent · macro vs internal"
-
-N039a · Let us take the four one after another. The first is globalisation. And the world outside does not sit still.
+N039a · Let us take the four one after another. Globalisation first. A war far away, and by evening the price of oil has changed at our pump. The world outside does not sit still.
 
 > 1 C: "Force 1 of 4: Globalisation"
 
@@ -170,7 +198,7 @@ N043 · What does cross-cultural mean in daily work? Ranjani gives him Geert Hof
 
 > 1 C: "Hofstede: Power Distance · Individualism vs Collectivism"
 
-N044 · Some teams want every rule written down before they start. That is Uncertainty Avoidance. Some prize winning, and some prize care: Masculinity versus Femininity. Those are the four original dimensions.
+N044 · Some teams want every rule written down before they start. That is Uncertainty Avoidance. Some cultures prize winning, and others prize care. Hofstede named these two Masculinity and Femininity. Those are the four original dimensions.
 
 > 1 C: "Hofstede: Uncertainty Avoidance · Masculinity vs Femininity = 4 original"
 
@@ -182,11 +210,11 @@ N045 · That was the first force. For the second, technology, Harsha points to a
 
 > 1 C: "Technology: Internet · automation · MRP = Material Requirements Planning · big data"
 
-N045a · Add the Internet and automation, says Ketan. Now one small factory is linked with suppliers across the world, and with huge piles of data.
+N045a · Add the Internet and automation, says Ketan. Now that one small factory buys from suppliers across the world, and collects more data in a week than our branch did in a year.
 
 > 1 C: "Internet · automation · big data"
 
-N046 · The third force is diversity, and for that look at the people on the street, says Ranjani. They grow older, move to cities, and want other things. Many young people no longer care to own a car, so car-sharing became a business. And what happens to our car loans then?
+N046 · The third force is diversity: people who are not all alike, says Ranjani. Look at the street. Some grow old, some have just come from a village, and the young ones want other things than their fathers. Many no longer care to own a car. They share one. And a bank that lives on car loans must notice that.
 
 > 1 C: "Sociocultural/demographic shifts · millennial car-sharing example"
 
@@ -206,39 +234,15 @@ N050 · And what a company gives back to society is corporate social responsibil
 
 > 1 C: "CSR benchmarks: Tata Steel ISO 14001 · ITC e-Choupal"
 
-N050a · Harsha looks at his notes. Three kinds of boss, in two classes, and so many names. Which came first? Ketan wipes the whiteboard clean and hands him a marker. Let us put them all on one line.
+N050i · So those were the four, says Harsha, and we cannot stop any of them. Not quite, says Ketan. Globalisation and technology come to us from outside, just like a new regulation. But diversity and ethics we can shape, inside our own bank.
 
-> 1 C: "Timeline game: 8 milestones in chronological order"
+> 1 C: "From outside: globalisation · technology · regulation | We can shape: diversity · ethics"
 
-N050b · Harsha starts with the three from the clock side. Taylor in nineteen eleven. Fayol in nineteen sixteen. Weber in nineteen twenty-two.
+N050j · And our own Indian banks carry three more worries of their own, says Ranjani. The digital rivals. The compliance work that grows every month. And good people who leave us for a better offer.
 
-> 1 C: "1911 Taylor · 1916 Fayol · 1922 Weber"
+> 1 C: "Indian banks: digital disruption · compliance · talent"
 
-N050c · Next to them goes the family side, says Ketan: the Hawthorne Studies, from nineteen twenty-four to nineteen thirty-two, with Elton Mayo.
-
-> 1 C: "1924–1932 Hawthorne Studies · Elton Mayo (from 1927)"
-
-N050d · Then come four names about people and their goals. You will study them properly later in this module; today only their order matters. Harsha writes Herzberg first. Ketan chuckles and puts Maslow ahead of him.
-
-> 1 C: "Order: Maslow → Drucker → Herzberg → McGregor"
-
-N050e · Maslow comes first, in nineteen forty-three, with the Hierarchy of Needs. Eleven years later, in nineteen fifty-four, Peter Drucker gives us Management by Objectives: the boss and the officer set the goals together.
-
-> 1 C: "1943 Maslow · 1954 Peter Drucker (MBO)"
-
-N050f · Then two books in two years. Frederick Herzberg has his Two-Factor Theory in nineteen fifty-nine. Douglas McGregor follows in nineteen sixty, with Theory X and Theory Y.
-
-> 1 C: "1959 Herzberg Two-Factor (popularised 1968) · 1960 McGregor Theory X & Y"
-
-N050g · Ranjani covers the board with a newspaper and makes two claims. One, Drucker wrote before Maslow. Two, McGregor wrote after Herzberg. Which claim is right?
-
-> 1 C: "Drucker before Maslow? · McGregor after Herzberg?" · H: 11 s
-
-N050h · Only the second. McGregor came in nineteen sixty, one year after Herzberg. Drucker, in nineteen fifty-four, came eleven years after Maslow.
-
-> 1 C: "✗ Drucker (1954) after Maslow (1943) · ✓ McGregor (1960) after Herzberg (1959)"
-
-N051 · The names are in order. Now let us see whether you can use the ideas, in a fresh five-mark case. Come to Malda, to Mahananda Commercial Bank. Nitish is the branch head, Subodh runs operations, and Sanjana is the young officer.
+N051 · That is enough of looking out of the window. Now let us see whether you can use it all, in a fresh five-mark case. Come to Malda, to Mahananda Commercial Bank. Nitish is the branch head, Subodh runs operations, and Sanjana is the young officer.
 
 > 1 C: "5-Mark Case: Mahananda Commercial Bank, Malda · Nitish, Subodh, Sanjana"
 
@@ -256,7 +260,7 @@ N054 · It ignores the human side, which no number can catch. The model was righ
 
 N055 · Case question two: every evening Nitish sits with the traders, takes in their complaints, and brings back new ideas and new tools, and deposits stop falling. Which Systems Theory term describes this way of stopping decay?
 
-> 1 C: "Case Q2 · pause for learner" · H: 5 s
+> 1 C: "Case Q2 · pause for learner" · H: 8 s
 
 N056 · Negative entropy, or negentropy. Nitish keeps bringing in something new from outside, so his branch is an open system. Positive entropy is the slow decay of a branch that shuts its doors.
 
@@ -302,7 +306,7 @@ N066 · Round two, from the previous class and this one: who gave us integration
 
 > 1 C: "Q2 · integration? · zone of indifference?" · H: 8 s
 
-N067 · Follett for integration, and Barnard for the zone of indifference. The clock had Taylor, Fayol and Weber. The family had Mayo and Follett. Gulick gave the four Ps, and Simon called the old rules proverbs.
+N067 · Follett for integration, and Barnard for the zone of indifference. The clock had Taylor, Fayol and Weber. The family had Mayo and Follett. And you also met Gulick with his four Ps of organising, and Simon, who said that the old principles were only proverbs.
 
 > 1 C: "Taylor: Scientific Management · Fayol: 14 principles · Weber: bureaucracy · Mayo: human relations · Gulick: 4 Ps · Simon: proverbs"
 
@@ -314,11 +318,11 @@ N069 · Ranjani smiles: Peter Senge developed the Learning Organization framewor
 
 > 1 C: "Q3 answer: Peter Senge · Contemporary approaches"
 
-N070 · Round four from Ketan: which item does not represent a central component of the Quantitative School — linear programming, queuing theory, MIS, or focus on motivation?
+N070 · Round four, from Ketan. Linear programming, queuing theory, MIS, and motivation. Which one has no place in the Quantitative School?
 
 > 1 C: "Q4 · Quantitative School exclusion" · H: 5 s
 
-N071 · Focus on motivation does not belong inside the Quantitative School, Harsha calls out. Linear programming, queuing, simulation, Operations Management, and MIS are all part of it.
+N071 · Motivation, says Harsha. That is exactly its blind spot. Simulation and Operations Management belong to the school as well.
 
 > 1 C: "Q4 answer: focus on motivation excluded"
 

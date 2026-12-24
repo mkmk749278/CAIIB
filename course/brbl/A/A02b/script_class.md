@@ -49,7 +49,7 @@ N009 · Of course a digital note cannot be torn, and you cannot change it for co
 
 > 1 C: "s. 22A: digital bank notes exempt from ss. 24, 25, 27, 28, and 39"
 
-N010 · Anasuya has an idea. Our group has nine thousand members. Could we print our own slips, payable to whoever carries them, and use them like money? Mubina shakes her head. A paper that says, pay the bearer on demand, may come only from the RBI, or from the Central Government where the law allows it.
+N010 · Anasuya has an idea. Her finance group already has nine thousand customers. Could it print its own slips, she asks, payable to whoever carries them, and use them like money? Mubina shakes her head. A paper that says, pay the bearer on demand, may come only from the RBI, or from the Central Government where the law allows it.
 
 > 1 C: "s. 31: no private bearer demand notes or bills"
 
@@ -203,23 +203,27 @@ N046 · Nothing. Not one rupee. There was a small line in the Act that allowed i
 
 > 1 C: "Zero interest on mandatory CRR (s. 42(1B) omitted in 2006)"
 
-N047 · And if one fortnight we are short, asks Vikrant? Then the bank pays the RBI, says Mubina. And here the Bank Rate comes back, as I promised you last time. The penalty is counted from the Bank Rate, never from the repo rate.
+N047 · And if one fortnight we are short, asks Vikrant? Then the bank pays the RBI, says Mubina. And here the Bank Rate comes back, the rate at which the RBI is ready to buy good bills. The penalty is counted from it, and never from the repo rate.
 
 > 1 C: "s. 42(3): CRR shortfall penalty linked to Bank Rate (NOT repo rate)"
 
-N048 · In the first fortnight, it is the Bank Rate plus three per cent. If the bank is short in the next one as well, it is the Bank Rate plus five.
+N048 · In the first fortnight, it is the Bank Rate plus three per cent. If the bank is short in the next one as well, it is the Bank Rate plus five. These are yearly rates. So you pay only for the days of the fortnight, out of three hundred and sixty-five.
 
 > 1 C: "First fortnight: Bank Rate + 3% · Next succeeding fortnight: Bank Rate + 5%"
 
-N049 · Take a real figure. The Bank Rate today is six point two five per cent. A bank was short by fifty crore rupees, on average, in a fortnight of fifteen days. It is the first time. What does it pay?
+N049 · Let us do the first one together. The Bank Rate today is six point two five per cent. A bank was short by fifty crore rupees, on average, in a fortnight of fifteen days, for the first time.
 
-> 1 C: "Sum 2(a): Shortfall ₹50 cr · 15 days · Bank Rate 6.25% · 1st default?" · H: 15 s
+> 1 C: "Sum 2(a): Shortfall ₹50 cr · 15 days · Bank Rate 6.25% · 1st default?"
 
 N050 · First the rate: six point two five plus three is nine point two five per cent a year. Then fifty crore, times nine point two five, times fifteen days, divided by one hundred and by three hundred and sixty-five. That is about nineteen lakh rupees.
 
 > 1 C: "50 × 9.25 × 15 ÷ (100 × 365) = ₹19,00,684.93 ≈ ₹19.01 lakh"
 
-N051 · And if it is short again in the next fortnight, also of fifteen days? Now the rate is eleven point two five. The same sum gives about twenty-three lakh rupees. So the RBI pays nothing, and it charges a good deal.
+N051 · Now you. The same bank is short by the same fifty crore in the next fortnight too, again of fifteen days. Which rate, and about how much?
+
+> 1 C: "Next fortnight, short again by ₹50 cr, 15 days → rate? amount?" · H: 20 s
+
+N051a · The rate is now eleven point two five. The same sum gives about twenty-three lakh rupees. So the RBI pays nothing, and it charges a good deal.
 
 > 1 C: "Sum 2(b): 2nd fortnight = 11.25% → 50 × 11.25 × 15 ÷ (100 × 365) ≈ ₹23.12 lakh"
 
@@ -269,7 +273,7 @@ N062 · Question five. Tejas has to write on the bank's letterhead: listed in th
 
 > 1 C: "5. 'Listed in the First Schedule of the RBI Act': correct?" · H: 6 s
 
-N063 · Not with that number. Scheduled banks stand in the Second Schedule. The First Schedule is about the areas of the four Local Boards.
+N063 · Not with that number. Scheduled banks stand in the Second Schedule. The First Schedule only marks the four areas of the RBI's Local Boards.
 
 > 1 C: "Second Schedule = scheduled banks [s. 42(6)] · First Schedule = Local Board areas"
 
@@ -309,7 +313,7 @@ N071 · All of it, one thousand crore. The law stops at one hundred per cent of 
 
 N072 · Fifth, one for the calculator. The NDTL is twenty-four thousand crore rupees, and the month is December twenty twenty-six. What is the average, and what is the floor for a day?
 
-> 1 C: "Exam Q5: NDTL ₹24,000 cr · CRR 3% · Daily min 90%?" · H: 15 s
+> 1 C: "Exam Q5: NDTL ₹24,000 cr · CRR 3% · Daily min 90%?" · H: 20 s
 
 N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. With the ninety-nine per cent of November, you would have a different floor, so the date in the question decides.
 
@@ -317,7 +321,7 @@ N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of tha
 
 ## Close and mind map
 
-N074 · Now push the book away and look only at the table. There are two notes and one cash sheet, and each of them tells a third of this class.
+N074 · Now push the book away and look only at the table. There are two notes and one cash sheet, and the whole class sits on them.
 
 > 1 M: "RBI Act, 1934 (Part 2) | Currency Issue -> s.22 sole right; s.2(aiv) digital CBDC; s.23 Issue Dept; s.24 max ₹10,000; s.26(2) demonetisation; s.28 grace refund; s.31 no bearer notes; ss.38-39 coins | Minimum Reserve -> s.33 ₹200 cr total; ₹115 cr gold; 85% held in India; s.37 6+3m suspend | Scheduled & CRR -> 2nd Schedule ₹5L; s.42(1) no band; 3.00% Dec 2026; 90% daily min; 1-15 / 16-end; Form A 5 days; DFI loans excl.; 0% interest; BR+3% / BR+5%"
 
