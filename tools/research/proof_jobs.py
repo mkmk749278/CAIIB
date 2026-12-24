@@ -10,6 +10,7 @@ rd = lambda f: list(csv.DictReader(open(R + f, encoding='utf-8')))
 key = lambda i: (i[0], *map(int, i[1:].split('.')))
 P = {r['qid']: r for r in rd('recalls/proof.csv')}; done = {q for q, r in P.items() if not (AGAIN and r['verdict'] in ('PARTLY', 'NO'))}
 if AGAIN: done |= {r['qid'] for r in rd('recalls/bank.csv') if r['qid'] not in P}
+if not AGAIN: done |= {r['qid'] for f in glob.glob(f'.cache/proof_{S}/*_PROOF_*/questions_*.csv') for r in csv.DictReader(open(f, encoding='utf-8'))}  # last jobs, perhaps still open
 Q = [r for r in rd('recalls/bank.csv') if r['qid'] not in done and re.match(r'[A-D]\d', r['syllabus_id'])]
 for r in Q: r['missing_before'] = P[r['qid']]['missing'] if AGAIN else ''
 F = rd('facts_all.csv'); out = pathlib.Path(f'.cache/proof_{S}'); shutil.rmtree(out, ignore_errors=True)
