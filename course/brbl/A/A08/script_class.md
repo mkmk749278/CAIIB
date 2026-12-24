@@ -1,6 +1,6 @@
-# A08 · "Who Watches the Table? RBI's Control over Management, and Corporate Governance" · CLASS EDITION (r1, with cue sheet)
+# A08 · "Who Watches the Table? RBI's Control over Management, and Corporate Governance" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r2 8.5 / 8.5 / 9 / 9, fixes applied
 - Syllabus: A2.9 to A2.11 — Control over management; corporate governance; directors under the Companies Act.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Pinakini Commercial Bank, Nellore (Jayaram, Bhavani).
@@ -113,7 +113,7 @@ N030 · Now without me. A bank gives too many loans to one builder, and the RBI 
 N031 · Thirty-six for the first. Thirty-six double A for the second. Thirty-six ACA for the third.
 > 4 C: "s. 36 · s. 36AA · s. 36ACA"
 
-N032 · And one section has nothing to do with the Board. It is section thirty-six A-D. It is about the street. People stand in front of the branch and let nobody in. Or they shout inside and break something. Or somebody spreads something so that the depositors lose their trust.
+N032 · And one section has nothing to do with the Board. It is section thirty-six A-D. It is about the street. People stand in front of the branch and let nobody in. Or they shout inside and break something. Or somebody spreads talk so that depositors lose trust in the bank.
 > 4 C: "s. 36AD: nobody shall obstruct entry or work · hold violent demonstrations inside · act to undermine DEPOSITORS' CONFIDENCE"
 
 N033 · For this you can go to prison for up to six months, or pay up to one thousand rupees, or both. And it protects not only private banks. The State Bank and the rural banks are in it, and also NABARD.
@@ -149,7 +149,7 @@ N041 · Patil. And Ganguly.
 
 ## How old, how long?
 
-N042 · Now the part from which whole case studies are made. The big rules came in April twenty twenty-one, for the private banks. And they fit well to Anasuya's advertisement.
+N042 · Now the part from which whole case studies are made. The big rules came in April twenty twenty-one, for the private banks. And they fit Anasuya's advertisement well.
 > 6 C: "Private banks, small finance banks, Indian subsidiaries of foreign banks: RBI, 26 April 2021; now in the 2025 Directions"
 
 N043 · First the chairman. He is not the boss of the daily work. He comes part-time, and beside him there is a Managing Director, a different person. And the chairman must be an independent director.
@@ -170,7 +170,7 @@ N047 · Why less for the founder? Because the bank is already nearly his, and no
 N048 · And after the fifteen years? He may come back, but only after three years. And in these three years he must really be away. No adviser, no small post in the group, nothing.
 > 6 C: "COOLING-OFF: 3 YEARS · no association with the bank or its group, direct or indirect, not even as adviser"
 
-N049 · For the people who do not work there, the non-executive directors, it is eight years in all, and then also three years away. For their time they get a fixed amount, thirty lakh a year at the most. It was twenty before. This limit is not for the part-time chairman.
+N049 · For non-executive directors, it is eight years in all, followed by three years away. For their time they get a fixed amount, thirty lakh a year at the most. It was twenty before. This limit is not for the part-time chairman.
 > 6 C: "NON-EXECUTIVE directors: 8 YEARS in all, 3-year gap · fixed pay up to ₹30 LAKH a year (earlier ₹20 lakh), not for the Chair"
 
 N050 · Now a case that has really come. A Managing Director, who is not a founder, has been in office for thirteen years. How many more may he stay? And after that, they want him as an adviser. May he?
@@ -191,7 +191,7 @@ N053 · Then he should have gone a year ago. Twelve.
 N054 · A big table cannot look into everything. So the Board has small ones, three of them, and there the real watching is done.
 > 7 C: "Committees of the Board: AUDIT · RISK MANAGEMENT · NOMINATION AND REMUNERATION"
 
-N055 · The first is the audit committee. It looks at the accounts and at the auditors. Who should sit there? Certainly nobody who has made the accounts. So only people who do not work in the bank. And the chairman of the bank stays outside as well.
+N055 · The first is the audit committee. It looks at the accounts and at the auditors. Who should sit there? Certainly nobody who prepared the accounts. So only non-executive directors may sit there. And the chairman of the bank stays outside as well.
 > 7 C: "AUDIT COMMITTEE (ACB): only NON-EXECUTIVE directors · Chair of the Board NOT a member"
 
 N056 · For a meeting, at least three of them must be there. And two out of three must be independent.
@@ -203,7 +203,7 @@ N057 · The second is the risk management committee. It asks, what can hurt us? 
 N058 · And the third is the nomination and remuneration committee. It looks for people, and says what they earn. Only non-executive directors again. The chairman of the bank may sit there, but he may not lead it.
 > 7 C: "NOMINATION AND REMUNERATION (NRC): only NON-EXECUTIVE directors · Chair of the Board may not chair it"
 
-N059 · This one also looks whether a new director is fit and proper, honest, able, and without debts. If the shareholders have elected him, he signs a promise to the bank. It is called a deed of covenant.
+N059 · This one also checks whether a new director is fit and proper, honest, able, and without debts. If the shareholders have elected him, he signs a promise to the bank. It is called a deed of covenant.
 > 7 C: "FIT AND PROPER check by the NRC · elected directors sign a DEED OF COVENANT"
 
 N060 · In which one of the three may the chairman of the Board not sit at all? And which one must meet every quarter?
@@ -248,7 +248,7 @@ N070 · The Board wants to give him five more years. It has also decided to rais
 N071 · Bhavani, the company secretary, finds something else. He himself is the chairman of the audit committee. And in Hyderabad, loans were given to a firm of his brother.
 > 9 C: "Bhavani: MD chairs the audit committee · loans to his brother's firm"
 
-N072 · Question one. How long may he still stay in the normal case? Look at the years, and then at his age.
+N072 · Question one. Normally, how long may he still stay? Look at the years, and then at his age.
 > 9 C: "1. 11 years as promoter-MD, age 68 → how much longer?" · H: 11 s
 
 N073 · One year. As a promoter he has twelve in all. By his age it would have been two.
@@ -302,7 +302,7 @@ N087 · Three. Corporate governance stands on fairness, on accountability, or on
 N088 · On all three.
 > 10 C: "All of the above"
 
-N089 · Four. An officer of the state government shall be the administrator of a bank. Is that possible?
+N089 · Four. Can an officer of the state government be appointed as the administrator of a bank?
 > 10 C: "Q4. State Government officer as administrator?" · H: 5 s
 
 N090 · No.

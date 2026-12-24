@@ -15,3 +15,4 @@
 | A15 | Vikrant pulls an iron trunk out from under the stairs, and he sneezes four times. | Two men with a letter, and no umbrella. | Kumaradhara Bank, Puttur; case: Papikonda, Devipatnam: Sarojini, Murali |
 | A16 | New locks at the bank across the river. | A marriage, she asks? With whom? | Kumaradhara Bank, Puttur; case: Biligiri, Yelandur: Devaki, Chandrasekhar |
 | A17 | Mubina once locked up a bank, twenty-one keys on one ring. | The director's new car, in his wife's name. | Kumaradhara Bank, Puttur; case: Talacauvery Commercial Bank, Madikeri: Kusuma, Poovaiah |
+| A08 | A cat has made itself comfortable on the red cushion; an advertisement for a Managing Director. | An old lady with a tin box; everybody looks at Mubina. | Kumaradhara Bank, Puttur; case: Pinakini Commercial Bank, Nellore: Jayaram, Bhavani |

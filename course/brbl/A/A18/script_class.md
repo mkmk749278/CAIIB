@@ -1,4 +1,4 @@
-# A18 · "The Price List: Penalties under the Three Acts" · CLASS EDITION (r1, with cue sheet)
+# A18 · "The Price List: Penalties under the Three Acts" · CLASS EDITION (r2, with cue sheet)
 
 - Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
 - Syllabus: A4.11 — Penalties for offences.
@@ -29,7 +29,7 @@ N004 · Think of a staircase with four steps. The higher you stand, the more exp
 N005 · On the lowest step stands Vikrant. The RBI wants to see a book, and doesn't get it. Up to twenty lakh rupees. And if you go on refusing, fifty thousand more for every day.
 > 2 C: "s. 46(2): BOOK or information not produced: up to ₹20 LAKH per offence + ₹50,000 a DAY"
 
-N006 · Vikrant goes pale. Two thousand, he says, in my old question paper it said two thousand rupees, and no prison. Yes, once. That was changed in twenty thirteen. If you find only the old sums in the question, take the two thousand. If twenty lakh is there, take this one.
+N006 · Vikrant goes pale. Two thousand, he says, in my old question paper it said two thousand rupees, and no prison. Yes, once. That was changed in twenty thirteen. If you find only the old sums in the question, take the two thousand. If twenty lakh is there, pick twenty lakh.
 > 2 C: "Old paper: ₹2,000, no imprisonment → since 2013: ₹20 lakh + ₹50,000 a day"
 
 N007 · On the second step is a bank which was told not to take any new deposits, and took them all the same. The price is twice the deposits.
@@ -56,7 +56,7 @@ N013 · Eighty lakh.
 
 ## The sum with the days
 
-N014 · The third step likes to become a sum. Let us take one from a real paper. The sum in question was one crore and thirty lakh. And it went on for fourteen days.
+N014 · The third step often comes as a calculation. Let us take one from a real paper. The sum in question was one crore and thirty lakh. And it went on for fourteen days.
 > 3 B: "Amount: ₹1.30 crore · continuing: 14 days"
 
 N015 · First you take it twice. Two crore sixty. Compare that with one crore, and take the bigger one. Two crore sixty.
@@ -80,16 +80,16 @@ N019 · Twice thirty is sixty lakh. That is less than one crore, so we take the 
 N020 · There are two roads to a punishment, and you may walk only on one of them.
 > 4 S: two roads, one signpost: RBI / COURT
 
-N021 · On the first road, the RBI punishes by itself, without a court. Section forty-seven A. But it must first write to the bank, why should we not punish you, and listen to the answer.
+N021 · On the first road, the RBI punishes by itself, without a court. Section forty-seven A. But it must first send the bank a show cause notice, and listen to the answer.
 > 4 C: "Road 1, s. 47A: RBI imposes a MONETARY PENALTY · SHOW-CAUSE notice + hearing"
 
 N022 · Then the bank must pay within fourteen days. If it doesn't, the RBI goes to the civil court, and the penalty is collected like a judgment.
 > 4 C: "Pay within 14 DAYS of the demand notice · otherwise through the principal CIVIL COURT, like a decree"
 
-N023 · The other road goes to the criminal court. But who may walk there? Not a customer who is angry, and not the police. Only an officer whom the RBI has authorised, and in writing. For some banks, NABARD.
+N023 · The other road goes to the criminal court. But who may walk there? Not a customer who is angry, and not the police. Only an officer whom the RBI has authorised, and in writing. For some banks, NABARD has the same power.
 > 4 C: "Road 2, s. 47: COURT, only on WRITTEN COMPLAINT by an authorised officer of RBI (or NABARD)"
 
-N024 · And now the important thing. If the RBI has punished you, no court can punish you for the same thing any more. And if the complaint is already in court, the RBI must keep its hands off.
+N024 · And now the important thing. If the RBI has punished you, no court can punish you for the same thing any more. And if the complaint is already in court, the RBI can't impose a penalty itself.
 > 4 C: "s. 47A(4): RBI penalty → NO court complaint for the same contravention · and the other way round"
 
 N025 · In the exam there was a pair of sentences. One, after a penalty of the RBI there is no complaint in court. Two, a court acts only if an RBI officer complains. Are both true? And is the second the reason for the first?
@@ -119,8 +119,14 @@ N031 · First the Reserve Bank of India Act. Whoever lies here on purpose can al
 N032 · Whoever doesn't bring a book pays up to one lakh, and five thousand a day. So it is much less than twenty lakh.
 > 5 C: "s. 58B(2): BOOKS not produced: up to ₹1 LAKH + ₹5,000 a day"
 
-N033 · Whoever runs a finance company without being registered goes to prison for at least one year, and at most five. And he pays between one lakh and twenty-five.
+N033 · Whoever runs a finance company without being registered goes to prison for at least one year, and at most five. And he pays between one lakh and twenty-five lakh.
 > 5 C: "s. 58B(4A): NBFC WITHOUT REGISTRATION: 1 to 5 YEARS + ₹1 lakh to ₹25 lakh"
+
+N033a · That was much at once. So, a finance company without registration. The least, and the most, in years?
+> 5 C: "NBFC without registration: minimum? maximum?" · H: 7 s
+
+N033b · One year, and five.
+> 5 C: "1 to 5 YEARS"
 
 N034 · And if a finance company takes deposits that it isn't allowed to take? Three years, and up to twice the deposits.
 > 5 C: "s. 58B(5): unauthorised NBFC deposits: up to 3 YEARS + up to TWICE the deposit"
@@ -133,6 +139,12 @@ N036 · And the RBI can punish finance companies itself, under fifty-eight G. Fo
 
 N037 · Who keeps too little in his CRR account is not punished here, but in section forty-two itself. If it is the third fortnight in a row, a director who knew it pays five hundred rupees, and the RBI can forbid new deposits.
 > 5 C: "CRR default: own rule in s. 42 (s. 58D) · 3rd fortnight in a row: ₹500 per officer · RBI may BAN new deposits"
+
+N037a · Which section lets the RBI punish a finance company by itself? And which section says that the court needs a written complaint?
+> 5 C: "RBI Act: RBI's own penalty → s. ? · written complaint → s. ?" · H: 9 s
+
+N037b · Fifty-eight G, and fifty-eight E.
+> 5 C: "s. 58G · s. 58E"
 
 N038 · And the third list belongs to the deposit insurance. If a bank doesn't send its papers there, the D-I-C-G-C takes one and a half lakh, and seven and a half thousand a day.
 > 5 C: "DICGC ACT, s. 47: returns or books not given: ₹1,50,000 + ₹7,500 a DAY · pay in 14 days"
@@ -155,7 +167,7 @@ N043 · Fourteen, and thirty.
 
 ## Case: Kundadri Commercial Bank, Koppa
 
-N044 · Five marks from Koppa, in the coffee hills. In the Kundadri Commercial Bank, Sudhakar has made the bad loans look smaller in the balance sheet. He knew it.
+N044 · Now a case for five marks, from Koppa in the coffee hills. In the Kundadri Commercial Bank, Sudhakar has made the bad loans look smaller in the balance sheet. He knew it.
 > 6 C: "Case · Kundadri Commercial Bank, Koppa · Sudhakar, finance head: bad loans understated, knowingly"
 
 N045 · And the RBI has found something else. The bank broke a direction about gold loans, it was about seventy lakh, and it went on for ten days. Ambika is the law officer.
@@ -222,7 +234,7 @@ N064 · One to five years.
 > 7 C: "1 to 5 years"
 
 N065 · Five. The insurance corporation, for each day of delay?
-> 7 C: "Q5. DICGC: per day?" · H: 4 s
+> 7 C: "Q5. DICGC: per day?" · H: 6 s
 
 N066 · Seven thousand five hundred.
 > 7 C: "₹7,500"
@@ -242,5 +254,5 @@ N069 · When the next inspection comes to your branch, how long would it take yo
 N070 · And Vikrant's register? Girija had it. It was lying under the flowers at the counter, to keep them higher. It is at the RBI by four o'clock, with one round water mark on the cover.
 > 8 S: a register under a flower pot
 
-N071 · Three years, says Anasuya, and you wouldn't even have lied. She laughs for the first time this week. Then she looks out, at the big blue sign across the road. What about them, she asks, does all this hold for them as well?
+N071 · Twenty lakh, says Anasuya, for one missing register. She laughs for the first time this week. Then she looks out, at the big blue sign across the road. What about them, she asks, does all this hold for them as well?
 > 8 C: "Next time: the State Bank of India has its own Act"
