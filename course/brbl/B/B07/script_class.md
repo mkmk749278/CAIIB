@@ -173,8 +173,8 @@ N048 · Only a holder. She gave nothing for it.
 N049 · Third journey. The bank collects the cheque, and lets her draw on it before the money has come. Then it has given something of its own. A holder for value.
 > 6 C: "HOLDER FOR VALUE: the collecting bank that gave VALUE before realisation (drawings against an uncleared cheque)"
 
-N050 · But by this it loses its protection as a mere messenger. You'll need that in the class about collecting.
-> 6 C: "→ loses the collecting banker's protection (s. 131)"
+N050 · Now it isn't only a messenger any more. It has a right of its own on the cheque. You'll need that in the class about collecting.
+> 6 C: "→ more than an AGENT: may claim on the cheque in its own right"
 
 N051 · And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella.
 > 6 C: "SHELTER RULE (s. 53): title derived from a holder in due course = the same rights (unless party to the fraud)"
