@@ -1,0 +1,150 @@
+<title>A06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Forty per cent + How much may I own? + Before you buy, ask + How loud may I vote? + What may the bank own? (N001–N049)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N049", "text": "Mubina has drawn a round cake on the back of the notebook, and she has cut it. Anasuya's piece is four hundred crore out of a thousand. The rice mill has a thin one, six per cent. And twelve more are waiting for theirs. My piece is forty per cent, says Anasuya. It stays forty for ever. And at every meeting I vote with forty. Mubina puts a question mark behind each of the two sentences. Why does the law look at a cake at all? Because a bank works with the money of other people. If one hand holds too much of it, this hand also decides who gets the loans. So there are fences. How much you may own, who must ask before he buys, and how loud you may vote. Anasuya founds the bank, so she is the promoter. That is a word with a law behind it, and the paper has asked for it. A promoter is somebody who is named as one, in the prospectus or in the yearly return of the company. Or somebody who has the company in his hand, as a shareholder, or as a director, or in some other way. Or somebody who sits at home and has no title at all, but the Board always does what he says. And our lawyer, asks Vikrant? The Board always does what she says, too. She is not a promoter. She only does her job. Advice as a professional does not count. So how much must a promoter hold? At the beginning, not too little. The RBI wants to see that the founder has her own skin in it. At least forty per cent, and for five years she may not sell it. And then it turns around. Later it must not be too much. Within fifteen years, her piece must come down to twenty-six per cent. In an old book you read fifteen per cent here. That was the rule of twenty sixteen. So the number fifteen is right for the years, and wrong for the per cent. Take care there. Anasuya's first question mark is gone. Forty yes, for ever no. And the other twelve? Anybody who is not a promoter gets a smaller piece. A person, like the uncle, at most ten per cent. A company that is not in finance, like the rice mill, ten as well. Fifteen per cent for those who know the business or stand very strong. A financial institution, an international one like the World Bank's family, a public sector company, or a government. Three people want to buy. A doctor, twelve per cent. An insurance company, twelve per cent. And a textile firm, nine. Whose piece is too big? The doctor's. She may go up to ten. The insurance company is a financial institution, so it has fifteen. And nine is fine for the textile firm. But all of them must still ask somebody first. This is about the rice mill now. The owner has a cheque in his pocket, six per cent of the bank. Vikrant says, let us write him into the register today, and we tell the RBI next week. No. Whoever wants to have five per cent or more of a bank needs the prior approval of the RBI. Five per cent of the shares, or five per cent of the votes. Section twelve B. Exactly five is already inside. Many old answer keys print more than five, and one even printed ten. The words in the law are, five per cent or more. The rice miller thinks for a moment. Then I take three, he says, and my wife takes three. That is an old trick, and the law knows it. It puts everything together, his own, that of his relatives and his firms, and of everybody who acts with him. He sends his application. How long must he wait? The RBI has ninety days to decide. But if it asks him for a paper, and he needs three weeks to find it, these three weeks do not count. And we, as the bank, have to look before we write anybody into the register. Has the RBI said yes, and has it set a condition? Suppose that he does not ask, and his name is already in the register. Is it too late then? No. The RBI can tell the bank not to register him. And if he stands there already, he loses his vote. There is one more who does not sleep well. Somebody bought his shares properly, years ago, and now the RBI finds that he is not fit and proper any more. It hears him first. Then it can press his votes down to five per cent. Two cases for you. Mister Sharma buys six per cent of a private bank. And a company that has nine per cent wants to go up to twelve. What does each of them need? Mister Sharma needs the approval of the RBI before he buys. The company needs it too, and it runs into the next fence. If it is not in finance, it may not own more than ten. Now the second question mark, says Anasuya. In the first five years I must keep my forty. So I vote with forty. It is only fair. It would be, in a cloth shop. In a bank, nobody's voice counts for more than twenty-six per cent, however much he owns. Section twelve, second part. You own forty, and you vote with twenty-six. Here many books give ten per cent. Where does that come from? The Act itself starts with ten. But it lets the RBI go up to twenty-six. And in July twenty sixteen, the RBI did that, for everybody. So an old paper says, ten per cent without permission, and up to twenty-six with permission. It sounds clever, and it is over. You do not need a new permission to vote with your shares, once you had the right to buy them. Mister Mehta owns twenty-four per cent of a bank, and all approvals are there. And Anasuya owns forty. With how much does each of them vote? He votes with all of his twenty-four, and she with twenty-six. So keep the owning and the voting in two pockets. In the pocket for owning are ten and fifteen for the guests, and forty and then twenty-six for the founder. In the pocket for voting there is only one number. What about preference shares? You met them with the ladder. They get their dividend first, and normally they have no vote. In a usual company, they may vote after two years without a dividend. In a bank they may not, even then. Is there a separate cap of ten per cent for their votes? No. That is an invention of some answer keys. The cap looks at all the votes together. Two small rules are left at this table. Somebody goes to court and says, the shares in Vikrant's name are really mine. The court does not even listen. Whoever stands in the register is the owner. Only two may come. The one who has lawfully bought the shares from him. And somebody who speaks for a child, or for a person of unsound mind. And the chiefs of the bank have to show their cards. The Chairman, the Managing Director, the CEO. How many shares have they got, what are they worth, and what has changed? They tell the RBI, and the bank passes it on. Anasuya looks at the cake for a long time. Then she turns it around. And what may the bank itself eat, she asks? Can we have a company of our own, a subsidiary? For some things, yes. The first door is the easiest. Everything that a bank may do anyway, it may also do through a subsidiary. The list from our first class, section six. The second door is a bank abroad. For that you need the RBI's permission before, in writing. The third is a company for credit information, the kind that knows who has paid his loans. And the last is for things which nobody has thought of yet. Something that helps banking to spread, or is good for the public. Here even the RBI is not enough. It approves, and before that the Central Government must have agreed. But a bank may not trade, says Vikrant. That was in the red book. If our subsidiary does something else, do we not trade through the back door? No. The law says clearly, the subsidiary's business is not the bank's. And shares in a company that is not our subsidiary? Now there is a double fence. Not more than thirty per cent of that company. And not more than thirty per cent of what the bank itself has, its paid-up capital and reserves. The smaller one counts. And you count more than what you have bought. If somebody gives you shares as security for a loan, they count as well. Take the calculator. Our bank has two hundred crore of capital and reserves. The other company has a paid-up capital of eighty crore. How much of it may we hold at the most? Thirty per cent of two hundred is sixty. Thirty per cent of eighty is twenty-four. So twenty-four crore. That is the law. The RBI draws its own fence much closer. Ten per cent of the bank's own funds in one company, and twenty per cent in all of them together. Sometimes even one share is too much. If our Managing Director also has a hand in the management of that company, we may hold nothing in it. Otherwise he would buy with our money for his own friends. Only a permitted subsidiary is an exception. And there is one thing which a bank may not touch at all. Some funds bet with borrowed money, and SEBI calls them alternative investment funds, category three. The bank itself puts in zero. Only a subsidiary may, and only the minimum that SEBI asks for. Kumaradhara wants to open a bank in Dubai as a subsidiary. And it wants to begin something completely new, which is good for the villages. Whose approval does it need for each? For Dubai the RBI, before, and in writing. For the new thing the RBI, and before that the Central Government."}]}, {"file": "part_2.mp3", "section": "Case: Swarnamukhi Commercial Bank, Srikalahasti + Before the uncle comes + The cake, from memory (N050–N079)", "turns": [{"speaker": "Teacher", "first": "N050", "last": "N079", "text": "And now to Srikalahasti, for five marks. Swarnamukhi Commercial Bank is two years old. Vamsi has founded it, and he holds forty-two per cent. Hemalatha is a dentist, and she has nine per cent. Subramanyam has eight. And Srinath is the Managing Director. His brother runs a packaging company, and Srinath sits in its management too. Question one. How much of the vote does Vamsi have today? And where must his shares stand in fifteen years? Both times the answer is twenty-six per cent. Question two. Hemalatha wants to buy three per cent more. What do you tell her? Twelve is too much for a person. Ten is the end. And even for one per cent more she needs the RBI, because she is above five. Question three. The RBI has heard Subramanyam and does not think that he is fit and proper. What can it do with his votes? Press them down to five per cent. Question four. The bank wants to buy ten per cent of the packaging company. That is far below thirty. So it is fine? No, not one share. The Managing Director is in its management. Question five. The treasury wants to put two per cent into a category three fund. It is so little. May it? No. For the bank itself it is zero. The uncle from Mangaluru will be here at five, and Vikrant uses the time for five more. One. The accountant of a company gives advice, and the Board nearly always follows it. Is he a promoter? No. He speaks as a professional. Two. A man has three per cent of a bank, and now he buys two more in the name of his brother. Must he ask? Yes. Together it is five, and five is enough. Three. The Managing Director tells SEBI about his shares in the bank, and nobody else. Is that right? No. He must tell the RBI, through the bank. Four. The preference shareholders have seen no dividend for three years. Now they want to vote. In a bank? No, not in a bank. Five. A bank has five hundred crore of capital and reserves. The company has three hundred. What is the most by the Act? Ninety crore. The other side would be one hundred and fifty, and the smaller one counts. Now look away from the screen and see the cake again. The founder: how much at the start, for how long, and how much in the end? Forty per cent, five years. Then twenty-six, within fifteen years. And a buyer: from which piece on does he ask, and how long does the RBI have? And how loud may anybody vote? From five per cent on, ninety days, and twenty-six. Look up who owns your own bank. Every listed bank shows its shareholders on the internet. Find the largest one, and say with how much he may vote. The bell rings downstairs. Before I let him in, says Anasuya, there is something that I did not tell you. He gives us the twenty crore. But he wants my cousin to be the Chairman, and for life. Vikrant looks at Mubina. Mubina looks at the ceiling. Bring some more tea, she says. And next time we talk about chairs."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

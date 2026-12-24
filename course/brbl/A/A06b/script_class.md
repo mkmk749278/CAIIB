@@ -1,6 +1,6 @@
-# A06b · "Who May Own, and Who May Vote: Shareholding and Subsidiaries" · CLASS EDITION (r2, with cue sheet)
+# A06b · "Who May Own, and Who May Vote: Shareholding and Subsidiaries" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **LOCKED c4 (24 Dec 2026)**: first listen 9 / 9.5 / 9.5 / 9.5
 - Syllabus: A2.3, A2.4 — Shareholding and voting rights in banking companies (ss. 12, 12B), promoters, subsidiaries and holdings of a bank (s. 19).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Swarnamukhi Commercial Bank, Srikalahasti (Vamsi, Hemalatha, Subramanyam, Srinath).
@@ -41,7 +41,7 @@ N008 · And then it turns around. Later it must not be too much. Within fifteen 
 N009 · So the number fifteen is right for the years, and wrong for the per cent. Take care there. Anasuya's first question mark is gone. Forty yes, for ever no.
 > 2 C: "15 YEARS ✓ · 15 per cent ✗ → 26%"
 
-N010 · And the other twelve? Who is not a promoter gets a smaller piece. A person, like the uncle, at most ten per cent. A company that is not in finance, like the rice mill, ten as well.
+N010 · And the other twelve? Anybody who is not a promoter gets a smaller piece. A person, like the uncle, at most ten per cent. A company that is not in finance, like the rice mill, ten as well.
 > 2 C: "Non-promoter: natural persons and non-financial institutions ≤ 10%"
 
 N011 · Fifteen per cent for those who know the business or stand very strong. A financial institution, an international one like the World Bank's family, a public sector company, or a government.
@@ -59,10 +59,10 @@ N013 · The doctor's. She may go up to ten. The insurance company is a financial
 N014 · This is about the rice mill now. The owner has a cheque in his pocket, six per cent of the bank. Vikrant says, let us write him into the register today, and we tell the RBI next week.
 > 3 C: "6% today, tell the RBI next week?"
 
-N015 · No. Whoever wants to have five per cent or more of a bank needs the yes of the RBI before. Five per cent of the shares, or five per cent of the votes. Section twelve B.
+N015 · No. Whoever wants to have five per cent or more of a bank needs the prior approval of the RBI. Five per cent of the shares, or five per cent of the votes. Section twelve B.
 > 3 C: "s. 12B(1): 5% OR MORE of paid-up share capital or voting rights → PRIOR approval of RBI"
 
-N016 · Exactly five is already inside. Many keys print more than five, and one even printed ten. The words in the law are, five per cent or more.
+N016 · Exactly five is already inside. Many old answer keys print more than five, and one even printed ten. The words in the law are, five per cent or more.
 > 3 C: "Exactly 5% needs approval · keys that say 'more than 5%' or '10%' are wrong"
 
 N017 · The rice miller thinks for a moment. Then I take three, he says, and my wife takes three. That is an old trick, and the law knows it. It puts everything together, his own, that of his relatives and his firms, and of everybody who acts with him.
@@ -140,10 +140,10 @@ N038 · The second door is a bank abroad. For that you need the RBI's permission
 N039 · And the last is for things which nobody has thought of yet. Something that helps banking to spread, or is good for the public. Here even the RBI is not enough. It approves, and before that the Central Government must have agreed.
 > 5 C: "Door 4: useful for the spread of banking or in the public interest → RBI, with prior approval of the CENTRAL GOVERNMENT"
 
-N040 · But a bank may not trade, says Vikrant. That was in the red book. If our subsidiary does something else, do we not trade through the back door? No. The law says clearly, the daughter's business is not the mother's.
+N040 · But a bank may not trade, says Vikrant. That was in the red book. If our subsidiary does something else, do we not trade through the back door? No. The law says clearly, the subsidiary's business is not the bank's.
 > 5 C: "s. 19: having a subsidiary ≠ being indirectly engaged in its business (no breach of s. 8)"
 
-N041 · And shares in a company that is not our daughter? Now there is a double fence. Not more than thirty per cent of that company. And not more than thirty per cent of what the bank itself has, its paid-up capital and reserves. The smaller one counts.
+N041 · And shares in a company that is not our subsidiary? Now there is a double fence. Not more than thirty per cent of that company. And not more than thirty per cent of what the bank itself has, its paid-up capital and reserves. The smaller one counts.
 > 5 C: "s. 19(2), other companies: ≤ 30% of ITS paid-up share capital or ≤ 30% of the BANK'S paid-up capital + reserves, whichever is LESS"
 
 N042 · And you count more than what you have bought. If somebody gives you shares as security for a loan, they count as well.
@@ -164,7 +164,7 @@ N046 · Sometimes even one share is too much. If our Managing Director also has 
 N047 · And there is one thing which a bank may not touch at all. Some funds bet with borrowed money, and SEBI calls them alternative investment funds, category three. The bank itself puts in zero. Only a subsidiary may, and only the minimum that SEBI asks for.
 > 5 C: "Category III AIF: bank 0% · subsidiary only up to SEBI's regulatory minimum (RBI, Nov 2025)"
 
-N048 · Kumaradhara wants to open a bank in Dubai as a subsidiary. And it wants to begin something completely new, which is good for the villages. Whose yes does it need for each?
+N048 · Kumaradhara wants to open a bank in Dubai as a subsidiary. And it wants to begin something completely new, which is good for the villages. Whose approval does it need for each?
 > 5 C: "Banking subsidiary in Dubai · a new kind of business for villages → whose approval?" · H: 9 s
 
 N049 · For Dubai the RBI, before, and in writing. For the new thing the RBI, and before that the Central Government.
@@ -249,7 +249,7 @@ N072 · Ninety crore. The other side would be one hundred and fifty, and the sma
 ## The cake, from memory
 
 N073 · Now look away from the screen and see the cake again. The founder: how much at the start, for how long, and how much in the end?
-> 8 C: "Promoter: ?% · ? years · then ?% within ? years" · H: 10 s
+> 8 C: "Promoter: ?% · ? years · then ?% within ? years" · H: 13 s
 
 N074 · Forty per cent, five years. Then twenty-six, within fifteen years.
 > 8 C: "40% · 5 years · 26% within 15 years"

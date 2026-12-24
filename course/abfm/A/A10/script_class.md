@@ -1,6 +1,6 @@
-# A10 · "Up to Five Lakh: Authority, Power, Delegation and the Key Issues in a Structure" · CLASS EDITION (r1, with cue sheet)
+# A10 · "Up to Five Lakh: Authority, Power, Delegation and the Key Issues in a Structure" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED c4 (24 Dec 2026)**: second listen 8.5 / 8.5 / 9 / 9
 - Syllabus: A3.10, A3.11 — Authority and responsibility; key issues in organisation structures.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and Prema, who runs a pickle business; see `story_A.md`. Case: Bennihalla Commercial Bank, Gadag (Umesh, Geeta, Farooq).
@@ -32,10 +32,10 @@ N005 · And Ganapati, our peon? He has no letter at all. But when he says to the
 N006 · Where does authority really come from? There are three answers, and each has a name. The formal theory says, it comes from above, from the post. The acceptance theory turns it around. It comes from below, because the people accept it. If nobody follows, the finest letter is only paper.
 > 2 C: "1. FORMAL theory: from the position · 2. ACCEPTANCE theory: from the subordinates who accept it"
 
-N007 · And the third is the competence theory. It comes from what you know. If the server is down, everybody listens to the boy from IT, even the general manager.
+N007 · And the third is the competence theory. It comes from what you know. If the server is down, everybody listens to the officer from IT, even the general manager.
 > 2 C: "3. COMPETENCE theory: from knowledge and skill"
 
-N008 · Now the kinds, you have met them already on the chart. Line authority gives orders. Staff authority gives advice. And there is a third one, functional authority. The specialist may give orders after all, but only in his own small field. Safety rules for all computers, for example.
+N008 · Now the three kinds of authority, you have met them already on the chart. Line authority gives orders. Staff authority gives advice. And there is a third one, functional authority. The specialist may give orders after all, but only in his own small field. Safety rules for all computers, for example.
 > 2 C: "Types: LINE = command · STAFF = advice · FUNCTIONAL = specialist decides within his own field, also in other departments"
 
 N009 · A legal officer writes to a branch, I would not sign this. The head of IT security writes to all branches, from Monday, new passwords. And a branch manager says to his cashier, open the second counter. Which kind is each one?
@@ -74,7 +74,7 @@ N018 · Reward, expert, coercive.
 
 ## The letter in the drawer
 
-N019 · Back to the five lakh. When Ranjani wrote this letter, she did three things at the same time. She gave him a task, decide on small loans. She gave him the right for it. And she made him answer for it. Without all three it is not delegation.
+N019 · Back to the five lakh. When Ranjani wrote this letter, she did three things at the same time. She gave him a task, the small loans, that is responsibility. She gave him the right for it, authority. And she made him answer for it, accountability. Without all three it is not delegation.
 > 4 C: "DELEGATION, 3 elements: 1. assignment of duties · 2. granting of authority · 3. creation of accountability"
 
 N020 · The right went down to him. But the answer goes up. He answers to her for every loan, and she still answers for him to Panaji. If one of these loans goes bad, she cannot say, but he had the letter.
@@ -140,7 +140,7 @@ N037 · Why does it become too much so fast? Say Ranjani has only three officers
 N038 · For three people it goes like this. Three direct ones, six cross ones, and nine in groups. Together eighteen.
 > 6 C: "n = 3: 3 + 6 + 9 = 18 · all in one: R = n(2ⁿ⁻¹ + n − 1)"
 
-N039 · With five people it is one hundred. Now one more comes. Here is his formula, slowly. Take two, to the power of one less than your people. Add your people, less one. And multiply all of it by your people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
+N039 · With five people it is one hundred. Now one more comes. Here is his formula, slowly. Take one person less, and multiply two by itself that many times. Add the smaller number again. Then multiply all of it by the number of people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
 > 6 C: "n = 6: 6 × (32 + 6 − 1) = ?" · H: 16 s
 
 N040 · Two hundred and twenty-two. One person more to help you, and more than double the relations.
@@ -155,7 +155,7 @@ N042 · Sixty and thirty-six make ninety-six. So four hundred and sixty-four are
 
 ## What makes a house heavy
 
-N043 · In the afternoon Panaji calls. Decisions, levels, spans, all of this will be planned new for the bank. And they ask Ranjani, what usually goes wrong with a structure? She writes down four things.
+N043 · In the afternoon Panaji calls. Decisions, levels, spans, all of this will be redesigned for the bank. And they ask Ranjani, what usually goes wrong with a structure? She writes down four things.
 > 7 C: "Key issues in a structure"
 
 N044 · The first thing is how much is written down. In the army there is a rule for everything, even for your shoes. That is high formalisation. Do not mix it with centralisation. The one asks, is it written down? The other asks, who decides?
@@ -191,7 +191,7 @@ N052 · So his famous sentence is, structure follows strategy. A small bank with
 N053 · And a woman, Joan Woodward, looked at the machines. A tailor sews one dress for one bride, that is unit production. A factory makes a million soaps, mass production. And an oil refinery never stops, that is process production. Each of them needs a different structure.
 > 8 C: "Joan WOODWARD: structure depends on TECHNOLOGY: unit / small batch · mass production · continuous process"
 
-N054 · Then there is the size. And how restless it is outside. So the answer for Panaji has four words, and none of them is a number. Strategy, technology, size, surroundings.
+N054 · Then there is the size. And how quickly the environment changes, the world outside. So the answer for Panaji has four words, and none of them is a number. Strategy, technology, size, environment.
 > 8 C: "Structure depends on: STRATEGY · TECHNOLOGY · SIZE · ENVIRONMENT"
 
 N055 · A company has always made only pens. Now it wants to sell furniture and food as well. According to Chandler, what must follow, and which structure will it be?
@@ -272,7 +272,7 @@ N077 · Four. Fewer people for each boss. More levels or fewer levels?
 N078 · More. The organisation becomes tall.
 > 10 C: "Narrow = tall"
 
-N079 · Five. A bank wants the treasury to be decided in every branch, and the fifty rupees at Head Office. What do you say?
+N079 · Five. A bank wants the treasury to be decided in every branch, and a refund of fifty rupees at Head Office. What do you say?
 > 10 C: "Q5. Treasury in every branch, ₹50 refunds at Head Office → ?" · H: 6 s
 
 N080 · The other way around. The big risks at the top, the daily work below.
@@ -282,13 +282,13 @@ N080 · The other way around. The big risks at the top, the daily work below.
 ## Without the letter
 
 N081 · Look away from the screen. Ranjani writes the letter. Which three things does she do with it, and what does she keep?
-> 11 C: "3 elements of delegation? · what stays?" · H: 9 s
+> 11 C: "3 elements of delegation? · what stays?" · H: 12 s
 
 N082 · A task, a right, and somebody who answers for it. And in the end, she keeps the accountability.
 > 11 C: "Duty · authority · accountability created · final accountability stays"
 
 N083 · And the five powers?
-> 11 C: "5 powers?" · H: 10 s
+> 11 C: "5 powers?" · H: 13 s
 
 N084 · Reward, coercive, legitimate, expert and referent.
 > 11 M: "Authority (line, staff, functional) and power (reward, coercive, legitimate, expert, referent) | Delegation: 3 elements, parity, barriers | Centralised or decentralised | Span: Graicunas | Formalisation, complexity, inertia, conflict | Structure follows strategy"

@@ -11,3 +11,4 @@
 | A06 | Anasuya's school notebook with fourteen names and fourteen numbers. | Vikrant's five and a question about votes. | Kumaradhara Bank, Puttur; case: Varada Commercial Bank, Haveri: Chaitra, Dhanesh |
 | A03 | In Puttur, the brown book has gone back to the shelf. | A blue folder on top of the red book. | Kumaradhara Bank, Puttur; case: Netravathi Mercantile Bank, Thrissur: Salma, Ramnath, Irshad |
 | A07 | Nine chairs around a table, one with a red cushion. | Not only, she says, and that is for next time. | Kumaradhara Bank, Puttur; case: Papagni Commercial Bank, Kadiri: Lavanya, Raghunath, Sirisha |
+| A06b | Mubina brings a round cake and a knife. | And next time we talk about chairs. | Kumaradhara Bank, Puttur; case: Swarnamukhi Commercial Bank, Srikalahasti: Vamsi, Hemalatha, Subramanyam, Srinath |
