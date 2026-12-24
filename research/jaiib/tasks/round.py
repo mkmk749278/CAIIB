@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""round.py <queue.tsv> [max open, 11]: one pass over our Gemini jobs. queue.tsv lines: <task name>\\t<request file>\\t<answer folder>\\t<state: wait / open / in>.
+Collects every open job's answer (first from_gemini file -> <answer folder>/from_gemini_<task>.md) and sends waiting jobs, top first, while fewer than <max> are open. No email: the pool gives them out."""
+import subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[3]; Q = Path(sys.argv[1]); most = int(sys.argv[2]) if len(sys.argv) > 2 else 11
+J = [l.split('\t') for l in Q.read_text().splitlines() if l.strip()]
+run = lambda *a: subprocess.run(a, capture_output=True, text=True, timeout=115)
+def get(j):
+    if j[3] != 'open': return
+    with tempfile.TemporaryDirectory() as t:
+        run(str(ROOT / 'tools/drive/drive.sh'), 'rclone', 'copy', f'gd:_gemini/handoff/{j[0]}', t, '--include', 'from_gemini*', '--drive-export-formats', 'md')
+        F = sorted(Path(t).iterdir())
+        if F:
+            d = ROOT / j[2]; d.mkdir(parents=True, exist_ok=True); (d / f'from_gemini_{j[0]}.md').write_text('\n'.join(f.read_text() for f in F)); j[3] = 'in'
+            print('IN  ', j[0], len(F), 'file(s)', sum(f.stat().st_size for f in F), '' if len(F) == 1 else '<- LOOK: parts or copies?')
+def send(j):
+    r = run('python3', str(ROOT / 'tools/gemini/handoff.py'), 'task', j[0], 'r1', '--file', j[1], '--pr', '490')
+    if r.returncode == 0: j[3] = 'open'
+    print('SENT' if r.returncode == 0 else 'FAIL', j[0], '' if r.returncode == 0 else r.stderr[-200:])
+with ThreadPoolExecutor(6) as ex:
+    list(ex.map(get, J)); n = sum(j[3] == 'open' for j in J); list(ex.map(send, [j for j in J if j[3] == 'wait'][:max(0, most - n)]))
+Q.write_text('\n'.join('\t'.join(j) for j in J) + '\n')
+print({s: [j[0].replace('JAIIB_', '') for j in J if j[3] == s] for s in ('open', 'wait')})
