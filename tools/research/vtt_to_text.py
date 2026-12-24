@@ -22,7 +22,7 @@ n = words = 0
 for row in Path(a.tsv).read_text(encoding="utf-8").splitlines():
     if not row or row.startswith("#"):
         continue
-    vid, group, channel, secs, title = row.split("\t")
+    vid, group, channel, secs, title = row.split("\t")[:5]
     files = sorted((f for f in Path(a.vtt).iterdir() if f.name.startswith(vid) and f.suffix == ".vtt"), key=rank)
     if not files or vid in done or (a.group and group != a.group):
         continue
