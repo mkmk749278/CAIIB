@@ -1,6 +1,6 @@
-# C04 · "What Does the Factory Itself Earn?" · CLASS EDITION (r1, with cue sheet)
+# C04 · "What Does the Factory Itself Earn?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: C2.1 (first part) — Operating profit after tax (NOPAT, NOPLAT), invested capital, return on invested capital, free cash flow from the balance sheet.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -51,7 +51,7 @@ N011 · Can one also come there from the net profit? Five twenty-five. Then the 
 N012 · Seventy-five lakh, and there's the six again.
 > 2 B: "5.25 + 0.75 = 6.00 ✓"
 
-N013 · And a quick one. Operating profit one hundred fifty lakh, tax thirty per cent.
+N013 · And a quick one. Operating profit one hundred fifty lakh, tax thirty per cent. The NOPAT?
 > 2 C: "150 × 0.70 = ?" · H: 6 s
 
 N014 · One hundred five lakh.
@@ -60,7 +60,7 @@ N014 · One hundred five lakh.
 
 ## When the tax bill doesn't fit
 
-N015 · In real accounts the tax rarely fits so nicely. A firm that also gets rent or interest from papers pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name, for less. Net operating profit less adjusted taxes, NOPLAT.
+N015 · In real accounts the tax rarely fits so nicely. A firm that also earns rent or interest from investments pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name, for less. Net operating profit less adjusted taxes, NOPLAT.
 > 3 C: "NOPLAT = net operating profit less ADJUSTED TAXES"
 
 N016 · Let's clean one up. Profit before tax ninety crore. In it, fifteen of interest have been taken off. And twenty-five came in from securities, that have nothing to do with the business. What's the operating profit?
@@ -75,7 +75,7 @@ N018 · The firm paid twenty-eight crore in tax. Without a loan it would have ha
 N019 · Four and a half more.
 > 3 B: "+ 4.50 (INTEREST TAX SHIELD: add)"
 
-N020 · And without the securities it would have paid less.
+N020 · And without the securities it would have paid less. How much less?
 > 3 C: "Tax on other income: 25 × 30% = ?" · H: 7 s
 
 N021 · Seven and a half less.
@@ -87,7 +87,7 @@ N022 · So the tax on the business alone?
 N023 · Twenty-five. And what remains is fifty-five.
 > 3 B: "ADJUSTED TAXES = 25 · 80 − 25 = ₹55 crore"
 
-N024 · Many old notes write both with a plus. What would one get then, and why is it wrong?
+N024 · Many old notes write both with a plus. Why's that wrong?
 > 3 C: "28 + 4.50 + 7.50 = 40 → ✗ why?" · H: 7 s
 
 N025 · That tax belongs to the securities, not to the business. It comes off.
@@ -102,16 +102,16 @@ N027 · Add. Fifty-eight.
 
 ## What's stuck in it
 
-N028 · Now six crore are earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it.
+N028 · Now six crore is earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it.
 > 4 C: "₹6 crore: good or poor? → on how much CAPITAL?"
 
-N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work.
+N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work. How much works?
 > 4 C: "FINANCING side: debt 10 + equity 32 − cash 2 = ?" · H: 6 s
 
 N030 · Forty crore. The invested capital.
 > 4 B: "INVESTED CAPITAL = 10 + 32 − 2 = ₹40 crore"
 
-N031 · From the side of the things. All assets fifty. Off come the suppliers who are still waiting for their money, eight. They don't ask for interest. And the cash.
+N031 · From the side of the things. All assets fifty. Off come the suppliers who are still waiting for their money, eight. They don't ask for interest. And the cash. What's left?
 > 4 C: "OPERATING side: assets 50 − suppliers 8 − cash 2 = ?" · H: 6 s
 
 N032 · Also forty.
@@ -126,7 +126,7 @@ N034 · No. It costs interest. So it's capital like any other.
 
 ## Six from forty
 
-N035 · Six earned, forty stuck in it.
+N035 · Six earned, forty stuck in it. The return?
 > 5 C: "6 ÷ 40 = ?" · H: 5 s
 
 N036 · Fifteen per cent. This is the return on invested capital.
@@ -138,8 +138,8 @@ N037 · We've calculated with twelve per cent for what the money costs. So is th
 N038 · More. Each rupee stuck in it brings three paise more than it costs.
 > 5 C: "ROIC > COST OF CAPITAL → value is CREATED"
 
-N039 · Now with numbers as they come. Operating profit two lakh, tax thirty per cent. Debt three lakh, equity five, cash one.
-> 5 C: "EBIT 2 · tax 30% · debt 3 · equity 5 · cash 1 (₹ lakh) → ROIC?" · H: 15 s
+N039 · Now with numbers as they come. Operating profit two lakh, tax thirty per cent. Debt three lakh, equity five, cash one. The return on invested capital?
+> 5 C: "EBIT 2 · tax 30% · debt 3 · equity 5 · cash 1 (₹ lakh) → ROIC?" · H: 18 s
 
 N040 · One lakh forty from seven. Twenty per cent.
 > 5 B: "2 × 0.7 = 1.40 · 3 + 5 − 1 = 7 · 1.40 ÷ 7 = 20%"
@@ -150,7 +150,7 @@ N041 · But the capital changes during the year. Six hundred at the beginning, a
 N042 · Eight hundred on average. So fifteen per cent.
 > 5 B: "( 600 + 1,000 ) ÷ 2 = 800 · 120 ÷ 800 = 15%"
 
-N043 · And with the opening capital, it would be twenty. Both exist. So read which one they want. If they say nothing about average, and only give both sides of the balance sheet?
+N043 · And with the opening capital, it would be twenty. Both exist. So read which one they want. If they say nothing about average, and give the balance sheet of both years?
 > 5 C: "Nothing said → many teachers use?" · H: 5 s
 
 N044 · Usually the opening capital. Because with that the profit was earned.
@@ -162,25 +162,25 @@ N044 · Usually the opening capital. Because with that the profit was earned.
 N045 · So where are the two crore, that Akash is missing? He looks at Rohini. She points through the window. There stands the new roaster, still in its plastic.
 > 6 S: a new machine wrapped in plastic
 
-N046 · It cost three crore. But the old things lost two in value. And one crore more of cashews lie in the store.
+N046 · It cost three crore. But the old things lost two in value. And one crore more of cashews lie in the store. The net investment?
 > 6 C: "New machine 3 − depreciation 2 + extra stock 1 = ?" · H: 7 s
 
 N047 · Two crore more are stuck in the firm than a year ago. This is the net investment.
 > 6 B: "NET INVESTMENT = 3 − 2 + 1 = ₹2 crore"
 
-N048 · Six earned, two put back in.
+N048 · Six earned, two put back in. What's free?
 > 6 C: "6 − 2 = ?" · H: 4 s
 
 N049 · Four crore. There they are. This is the free cash flow.
 > 6 B: "FREE CASH FLOW = NOPAT − NET INVESTMENT = ₹4 crore"
 
-N050 · The exam gives it in a different way. From two balance sheets. At the beginning, machines one hundred twenty and working capital eighty. At the end, one hundred thirty-four and eighty-six.
+N050 · The exam gives it in a different way. From two balance sheets. At the beginning, machines one hundred twenty and working capital eighty. At the end, one hundred thirty-four and eighty-six. The net investment?
 > 6 C: "Net fixed assets 120 → 134 · net current assets 80 → 86 → net investment?" · H: 14 s
 
 N051 · Two hundred became two hundred twenty. So twenty.
 > 6 B: "220 − 200 = 20"
 
-N052 · And with fifty of operating profit after tax?
+N052 · And with fifty of operating profit after tax, on two hundred at the start, what's the free cash, and what's the return?
 > 6 C: "NOPAT 50 → free cash? · ROIC on opening capital?" · H: 13 s
 
 N053 · Thirty of free cash. And fifty from two hundred, twenty-five per cent.
@@ -217,9 +217,9 @@ N062 · Twenty per cent.
 > 7 B: "20%"
 
 N063 · Question four. How much value does she add in a year? You know it from the first class.
-> 7 C: "4. ECONOMIC VALUE ADDED = ( 20% − 13% ) × 75 = ?" · H: 9 s
+> 7 C: "4. ECONOMIC VALUE ADDED = ( 20% − 13% ) × 75 = ?" · H: 13 s
 
-N064 · Five crore twenty-five.
+N064 · Seven per cent on seventy-five crore. Five crore twenty-five.
 > 7 B: "7% × 75 = ₹5.25 crore"
 
 N065 · Question five. Next year she puts in six crore net. At the same profit, the free cash?
@@ -258,7 +258,7 @@ N074 · Four. Debt twenty, equity thirty, cash five. Invested capital?
 N075 · Forty-five.
 > 8 B: "45"
 
-N076 · Five. NOPAT twenty-four, average capital one hundred sixty.
+N076 · Five. NOPAT twenty-four, average capital one hundred sixty. The return on it?
 > 8 C: "Q5. 24 ÷ 160 = ?" · H: 6 s
 
 N077 · Fifteen per cent.

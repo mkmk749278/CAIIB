@@ -1,6 +1,6 @@
-# C02 · "The Second Road: What Does the Market Say?" · CLASS EDITION (r1, with cue sheet)
+# C02 · "The Second Road: What Does the Market Say?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: C1.3, C1.4 — Stock and debt approach; direct comparison approach.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md` (Malnad: 2 crore shares at ₹100).
@@ -12,7 +12,7 @@
 
 ## A price every minute
 
-N001 · One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his telephone against the sugar bowl so that everybody can watch. That's how it's done, he says. No beam, no goats. Two crore shares, a hundred rupees each, and the thing is finished.
+N001 · One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his telephone against the sugar bowl so that everybody can watch. That's how it's done, he says.  Two crore shares, a hundred rupees each, and the thing is finished.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Almost, says Padmini. You've left out half.
@@ -30,7 +30,7 @@ N004 · How much are all of Malnad's shares worth together, at this price?
 N005 · Two hundred crore. This is the market capitalisation. The market value of equity.
 > 2 B: "₹200 crore = MARKET CAPITALISATION"
 
-N006 · But the firm doesn't belong to the shareholders alone. Lenders have put money in as well. Malnad has debentures, forty crore face value. On the exchange they're traded at one hundred five per cent.
+N006 · But the firm doesn't belong to the shareholders alone. Lenders have put money in as well. Malnad has debentures, forty crore face value. On the exchange they're traded at one hundred five per cent. So what are they worth?
 > 2 C: "DEBENTURES: face value 40, trading at 105% → market value?" · H: 7 s
 
 N007 · Forty-two.
@@ -45,7 +45,7 @@ N009 · Two hundred fifty crore. That's what the whole firm is worth.
 N010 · So this approach adds up what all traded securities of a firm cost today. It has three names. Stock and debt. Market value of securities. And sometimes investor claim approach.
 > 2 C: "STOCK AND DEBT = MARKET VALUE OF SECURITIES = (at market prices) INVESTOR CLAIM approach"
 
-N011 · Of the money, ten crore lie in the bank as cash. Whoever buys the firm gets it with it. So how much does the business itself cost?
+N011 · Of the money, ten crore lie in the bank as cash. Whoever buys the firm gets this cash too. So how much does the business itself cost?
 > 2 C: "− CASH and marketable securities 10 = ?" · H: 6 s
 
 N012 · Two hundred forty. That is the enterprise value.
@@ -54,10 +54,10 @@ N012 · Two hundred forty. That is the enterprise value.
 
 ## The number that's there to lead you wrong
 
-N013 · Now the sum which came eight times, always with this trap. Ours has other figures. Twenty lakh shares, forty rupees each. The debt stands at twelve crore in the books. On the market it's worth eleven point six.
+N013 · Now the sum which came eight times, always with this trap. Ours has other figures. Twenty lakh shares, forty rupees each. The debt stands at twelve crore in the books. On the market it's worth eleven point six. What's the firm worth?
 > 3 C: "20 lakh shares × ₹40 · debt: BOOK ₹12 crore, MARKET ₹11.60 crore → firm value?" · H: 15 s
 
-N014 · First the shares, eight crore. And then not the twelve, but eleven sixty.
+N014 · First the shares, eight crore. And then not the twelve, but eleven sixty. Together nineteen crore sixty. Nineteen crore sixty.
 > 3 B: "8.00 + 11.60 = ₹19.60 crore"
 
 N015 · Whoever takes the book value gets twenty. And it's sure to be among the answers.
@@ -87,7 +87,7 @@ N021 · It pays ten per cent, and has three more years. In the meantime the mark
 N022 · Less. It pays too little.
 > 4 C: "BELOW ₹10 crore"
 
-N023 · How much too little? Each year twenty lakh, for three years. A rupee a year for three years is worth two point four zero two at twelve per cent.
+N023 · How much too little? Each year twenty lakh, for three years. A rupee a year for three years is worth two point four zero two at twelve per cent. What's that worth today?
 > 4 C: "Shortfall ₹0.20 crore a year × 2.402 = ?" · H: 10 s
 
 N024 · Forty-eight lakh. So the loan is worth nine crore fifty-two.
@@ -189,7 +189,7 @@ N051 · The snack firms on the exchange cost seven times their EBITDA. Kudla mak
 N052 · Seventy. Less eight of net debt, and sixty-two crore are left for Rohini.
 > 8 B: "70 − 8 = ₹62 crore · ₹62 a share"
 
-N053 · And when snack firms were bought whole, eight and a half times was paid.
+N053 · And when snack firms were bought whole, eight and a half times was paid. What does that make for Kudla?
 > 8 C: "8.5 × 10 − 8 = ?" · H: 8 s
 
 N054 · Seventy-seven.
@@ -198,13 +198,13 @@ N054 · Seventy-seven.
 N055 · Fifteen crore more, for the same firm. Why does somebody pay more who buys all of it?
 > 8 C: "Deal multiple > trading multiple → why?" · H: 7 s
 
-N056 · Because then they're the boss. And because they hope that one and one make three.
+N056 · Because then they're the boss. And because they hope that one and one make three. That's called synergy.
 > 8 C: "CONTROL PREMIUM + expected SYNERGIES"
 
 N057 · On the exchange one buys a small piece, with no say. This is a minority price. If somebody buys all of an unlisted firm, does one take something off for minority, or add something for control?
 > 8 C: "100% stake, from listed multiples → minority discount or control premium?" · H: 7 s
 
-N058 · Add for control. And because nobody can sell an unlisted firm in a day, one takes something off for this.
+N058 · Add for control. And because nobody can sell an unlisted firm in a day, one takes something off for this, the illiquidity discount.
 > 8 C: "+ CONTROL PREMIUM · ✗ no minority discount · − discount for LACK OF MARKETABILITY"
 
 
@@ -244,7 +244,7 @@ N068 · Seventy-five crore. Five times.
 > 10 B: "₹75 crore · 5 times"
 
 N069 · Question four. Similar listed firms cost six times. What would her shares be worth then?
-> 10 C: "4. 6 × 15 − net debt ( 19 − 4 ) = ?" · H: 10 s
+> 10 C: "4. 6 × 15 − net debt ( 19 − 4 ) = ?" · H: 14 s
 
 N070 · Seventy-five crore.
 > 10 B: "90 − 15 = ₹75 crore"
@@ -261,7 +261,7 @@ N072 · Control, and synergy.
 N073 · Six plots along one road.
 > 11 S: six small plots in a row
 
-N074 · One. Ten lakh shares at sixty, debt in the books ten crore, in the market nine forty.
+N074 · One. Ten lakh shares at sixty, debt in the books ten crore, in the market nine forty. What's the firm worth?
 > 11 C: "Q1. 6.00 + ? = ?" · H: 9 s
 
 N075 · Fifteen crore forty.
@@ -306,7 +306,7 @@ N086 · Look out of the window for a minute. Two ways to ask the market. What do
 N087 · The first needs a price for everything, and fails for a firm like Kudla. The second needs true neighbours, and fails when the whole street is mad.
 > 12 M: "stock and debt = market cap + market debt + preference; − cash = enterprise value; never book debt | untraded loan: synthetic bond; convertible: split | direct comparison: real estate, substitution; comparable companies; precedent deals | peers; matching multiples: EV ÷ EBITDA, equity ÷ profit | deals: control premium, synergy; unlisted: less marketability | bubble"
 
-N088 · Ask what the last flat in your house was sold for. And then per square foot.
+N088 · Ask what the last flat in your building was sold for. And then per square foot.
 > 12 C: "Your task: a multiple from your own street"
 
 N089 · Forty, sixty-two, seventy-seven. Akash has written the three numbers one below the other, and looks at them as at three clocks which all show a different time.

@@ -45,3 +45,8 @@
 | B18 | Tejas draws chalk lines on the hall floor. | "On paper each one costs me eight and a half. Do I say yes?" | Varada Tools, Haveri; Kigga Raincoats, Sringeri taluk: Zarina, Walter |
 | C01 | Nobody touches the bowl of cashews. | "The roof was built for me, not for bankers." | Kudla Foods, Mangaluru; Jamalabad Biscuits: Radhamani, Savio |
 | C01b | Akash hits his forehead on a beam. | "My firm gets a new value every minute… And you need a whole week for this hall?" | Kudla Foods, Mangaluru; Panemangalore Tiles: Sunanda, Elton |
+| C02 | Nazeer lays his phone with the share price against the sugar bowl. | "Then I'll have to tell you about next year… I've never told that to anybody." | Kudla Foods, Mangaluru; Puttige Tools, Moodbidri road: Sujatha, Clifford |
+| C03 | Rohini's pencil drawing on an envelope, two roasters and Hyderabad. | "The twelve per cent I haven't proved to anybody yet." | Kudla Foods, Mangaluru; Sita Spice Oils, Madikeri road: Merlin, Taufiq |
+| C04 | A pencil chewed down to the metal. | "One lends money, the other one trembles." | Kudla Foods, Mangaluru; Sathodi Motors, Yellapur: Rekha, Bosco |
+| C04b | "How do you sleep", asks Padmini. | "So that's what my bad nights are worth." | Kudla Foods, Mangaluru; Kalasa Tea Boxes: Vasudha, Morris |
+| C06 | Nazeer lays four coins on the teapot lid. | "In three seconds one can be wrong very quickly too… Come, show me." | Kudla Foods, Mangaluru; Kotebetta Cables, Somwarpet: Harini, Percy |

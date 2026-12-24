@@ -1,6 +1,6 @@
-# C06 · "Four Rupees a Year" · CLASS EDITION (r1, with cue sheet)
+# C06 · "Four Rupees a Year" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 (r1), their points mended
 - Syllabus: C2.4, C2.5 — Dividend discount models: zero growth, constant growth, two-stage, H-model, three-stage; when they fit.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -24,8 +24,8 @@ N003 · Somebody who holds ten shares of Malnad can't open the till, and can't s
 
 ## Always the same
 
-N004 · First the simplest one. The dividend never changes. Four rupees, for ever. Akash wants fourteen per cent for his fright. How much would he have to put in the bank at fourteen per cent, so that it gives four rupees a year?
-> 2 C: "4 ÷ 0.14 = ?" · H: 8 s
+N004 · First the simplest one. The dividend never changes. Four rupees, for ever. Akash wants fourteen per cent, for the risk. How much would he have to put in the bank at fourteen per cent, so that it gives four rupees a year?
+> 2 C: "4 ÷ 0.14 = ?" · H: 14 s
 
 N005 · Twenty-eight rupees fifty-seven.
 > 2 B: "ZERO-GROWTH MODEL: PRICE = DIVIDEND ÷ REQUIRED RETURN = ₹28.57"
@@ -48,7 +48,7 @@ N009 · Six rupees.
 N010 · Nazeer clears his throat. We pay more every year, he says. Six per cent more. So the second one, constant growth. It's also named after a man, Gordon.
 > 3 C: "CONSTANT-GROWTH MODEL = GORDON GROWTH MODEL"
 
-N011 · What stands above the line is always the dividend that comes next. Four rupees he has just paid. What comes next year?
+N011 · What one divides is always the dividend that comes next. Four rupees he has just paid. What comes next year?
 > 3 C: "Just paid 4 · growth 6% → next: 4 × 1.06 = ?" · H: 6 s
 
 N012 · Four twenty-four. And below the line, what one wants, less the growth. So what's one share worth?
@@ -75,7 +75,7 @@ N018 · And it has just paid ten. Growth eight per cent, one wants fourteen. Wha
 N019 · One hundred eighty.
 > 3 B: "10.80 ÷ 0.06 = ₹180"
 
-N020 · And if only a dividend of five stands there, and nobody says when? Look at the options first. Mostly they mean next year's. The other result is seldom among them.
+N020 · And if the question only says a dividend of five, and nobody says when? Look at the options first. Mostly they mean next year's. The other result is seldom among them.
 > 3 C: "'Dividend ₹5', no date → check the options, usually D₁"
 
 N021 · Turn it round. A share costs sixty rupees, next year's dividend is three, growth eight per cent. What return is hidden in this price?
@@ -90,10 +90,10 @@ N023 · And if somebody promises you more growth than you want as return? Fiftee
 N024 · Below the line there's a minus, and the price is nonsense. For ever, that doesn't exist.
 > 3 C: "Required return MUST be greater than growth"
 
-N025 · And one more thing with which one can frighten Padmini. Below the line only two per cent are left. Ten wanted, growth eight, and four rupees next year. And then somebody says, perhaps it's only seven and a half. What's the share worth before, and what after?
+N025 · And one more thing with which one can frighten Padmini. One divides by a very small number, only two per cent. Ten wanted, growth eight, and four rupees next year. And then somebody says, perhaps it's only seven and a half. What's the share worth before, and what after?
 > 3 C: "4 ÷ ( 0.10 − 0.08 ) = ? · 4 ÷ ( 0.10 − 0.075 ) = ?" · H: 12 s
 
-N026 · Two hundred, and then one hundred sixty. Half a per cent, and a fifth of the price is gone.
+N026 · Four by two per cent is two hundred. Four by two and a half, one hundred sixty. Half a per cent, and a fifth of the price is gone.
 > 3 B: "₹200 → ₹160 : −20%"
 
 
@@ -115,13 +115,13 @@ N031 · Six. Seven twenty.
 > 4 B: "D₁ = 6.00 · D₂ = 7.20"
 
 N032 · Step two, the share at the end of year two. For that one needs the dividend of year three, and this one grows only by six. What will the share cost then?
-> 4 C: "7.20 × 1.06 ÷ ( 0.16 − 0.06 ) = ?" · H: 12 s
+> 4 C: "7.20 × 1.06 ÷ ( 0.16 − 0.06 ) = ?" · H: 15 s
 
 N033 · Seventy-six rupees thirty-two.
 > 4 B: "7.632 ÷ 0.10 = ₹76.32"
 
 N034 · Step three, everything to today. Six by one point one six. And seven twenty with seventy-six thirty-two, by one point one six twice. What's it worth today?
-> 4 C: "6 ÷ 1.16 + 83.52 ÷ 1.3456 = ?" · H: 20 s
+> 4 C: "6 ÷ 1.16 + 83.52 ÷ 1.3456 = ?" · H: 30 s
 
 N035 · Five seventeen, and sixty-two zero seven. Together sixty-seven rupees twenty-four.
 > 4 B: "5.17 + 62.07 = ₹67.24"
@@ -156,13 +156,13 @@ N043 · And what's the H? It's half of the time that the braking takes. Eight ye
 N044 · Four. The half-life.
 > 5 B: "H = HALF of the transition period = 8 ÷ 2 = 4"
 
-N045 · Now Nazeer's four rupees. He thinks he grows eighteen per cent now, and in eight years only six. Akash wants fourteen. Above the line stand two pieces. The first, the dividend, as if it had always grown normally.
+N045 · Now Nazeer's four rupees. He thinks he grows eighteen per cent now, and in eight years only six. Akash wants fourteen. One adds two pieces, and divides them together. The first, the dividend, as if it had always grown normally.
 > 5 C: "Piece 1: 4 × 1.06 = 4.24"
 
-N046 · The second is the present for the fast years. The dividend, times H, times how much faster it runs today. Eighteen less six is twelve. How much is this second piece?
+N046 · The second is the bonus for the fast years. The dividend, times H, times how much faster it runs today. Eighteen less six is twelve. How much is this second piece?
 > 5 C: "Piece 2: 4 × 4 × 0.12 = ?" · H: 8 s
 
-N047 · One ninety-two. Both together, and below the line as always. What's one share worth?
+N047 · One ninety-two. Both together, and divided as always. What's one share worth?
 > 5 C: "( 4.24 + 1.92 ) ÷ ( 0.14 − 0.06 ) = ?" · H: 10 s
 
 N048 · Seventy-seven rupees.
@@ -183,7 +183,7 @@ N052 · Whoever takes ten for H gets eighty-five. And that's among the options, 
 N053 · One case asked for what the model takes for granted. The payout ratio stays the same all the time, and so does the return one wants. And the growth falls in a line. So does the model suit a firm that hardly pays a dividend?
 > 5 C: "H-model assumes: constant PAYOUT · constant COST OF EQUITY · linear decline → fits firms with little or no dividend?" · H: 8 s
 
-N054 · No. Three statements stood there, and this was the wrong one.
+N054 · No. Three statements were in the paper, and this was the wrong one.
 > 5 C: "✗ not for low- or zero-dividend firms"
 
 
@@ -285,7 +285,7 @@ N083 · No. He needs the free cash.
 
 ## Six coins
 
-N084 · Six coins, one after the other.
+N084 · Six coins, six quick questions.
 > 9 S: six coins falling into a jar
 
 N085 · One. Four rupees for ever, sixteen per cent. What's it worth?
@@ -330,7 +330,7 @@ N096 · The cost of equity.
 N097 · Lean back. No growth, steady growth, growth that brakes. What stands above the line each time, and what below?
 > 10 C: "Zero · constant · H-model → above? below?" · H: 16 s
 
-N098 · Without growth, the dividend by the return. With growth, the next dividend, by the return less growth. And when it brakes, a second piece above, the dividend times H times the difference.
+N098 · Without growth, the dividend by the return. With growth, the next dividend, by the return less growth. And when it brakes, one adds a second piece, the dividend times H times the difference.
 > 10 M: "zero: D ÷ r | Gordon: D₁ ÷ (r − g); r = D₁ ÷ P + g; r > g; sensitive | two-stage: each year + price at n, discount n | H: [D₀(1 + gs) + D₀ × H × (gh − gs)] ÷ (r − gs); H = half; linear; constant payout and r | three-stage: high, slowing, stable | fits: minority, steady payers, banks | not: control, no dividend, buybacks, erratic"
 
 N099 · Take a share that you or somebody you know holds. What did it last pay? And with which growth would today's price be right?
