@@ -4,7 +4,7 @@
 # A job is claimed by moving it pending/ -> running/, then done/ or failed/. Projects and their Drive places: ~/.studio_worker/routes.tsv (private, from Drive).
 # Install or update: tools/phone/install_worker.sh. Commands: studio start | status | retry | stop | restart
 # Any project's session can see the phone without asking the owner: Drive Studio-Queue/worker/status.txt, new every 2 minutes (old time = phone offline
-# or stopped), and can free a stuck download lane with a job {"action":"restart_heavy"} (2026-12-24).
+# or stopped), and can free a stuck download lane with a job {"action":"restart_heavy"}, or renew this worker from main with {"action":"update_worker"} (2026-12-24).
 set -uo pipefail
 
 GH_OWNER="mkmk749278"
@@ -101,6 +101,12 @@ check_drive() {
     return 0
   fi
   wait_for_net
+  # An unfinished sign-in wipes the login from this lane's copy of the settings while the main one is fine: take the main one again (2026-12-24).
+  local main; main=$(unset RCLONE_CONFIG; timeout 20 rclone config file </dev/null | tail -1)
+  if [ -s "$main" ] && ! cmp -s "$main" "$RCLONE_CONFIG"; then
+    (umask 077; cp "$main" "$RCLONE_CONFIG"); if drive_ok; then say "Drive login of this lane repaired from the main one."; return 0; fi
+  fi
+  say "Drive does not answer this lane; next try in $((DOWN_SEC / 60)) minutes. $(tail -c 160 "$WORK/drive_err_$LANE" | tr '\n' ' ')"
   if [ "$LANE" = quick ] && [ ! -f "$WORK/drive_down" ]; then
     # one failure can be the network: test again before calling the owner
     sleep "$RETRY_STEP"; drive_ok && return 0
@@ -124,7 +130,7 @@ safe_urls() {  # fills SAFE_URLS or rejects the job
 
 run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back to pending/)
   STATUS=done
-  if [[ "$ACTION" != ping && "$ACTION" != restart_heavy ]]; then
+  if [[ "$ACTION" != ping && "$ACTION" != restart_heavy && "$ACTION" != update_worker ]]; then
     known_repo "$REPO" || { reject "unknown repo '$REPO'"; return; }
     [[ "$ACTION" == gh_workflow || "$SLUG" =~ ^[a-z0-9-]+$ ]] || { reject "invalid slug '$SLUG'"; return; }
   fi
@@ -141,6 +147,12 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
 
     restart_heavy)  # a session frees a stuck download lane; its job goes back to the queue
       revive_heavy now 2>&1 | tee -a "$LOG_FILE" ;;
+
+    update_worker)  # this worker, new from CAIIB main (only main: no other place can be named); starts when this job is filed, in its own process group
+      fetch_repo_script CAIIB tools/phone/install_worker.sh "$WORK/install.sh" && bash -n "$WORK/install.sh" && grep -q "Install or update the studio worker" "$WORK/install.sh" \
+        || { reject "installer not readable"; return; }
+      (sleep "${UPDATE_WAIT:-30}"; exec setsid bash "$WORK/install.sh" main) </dev/null > "$WORK/update.log" 2>&1 9>&- &
+      disown; echo "Update starts in ${UPDATE_WAIT:-30} seconds." | tee -a "$LOG_FILE" ;;
 
     fetch_media)
       local script target tmp; script=$(route "$REPO" 5); target=$(route "$REPO" 3); tmp="$WORK/fetch_${REPO}.sh"
