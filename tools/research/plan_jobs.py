@@ -14,8 +14,9 @@ if sys.argv[2] == '--check':
     m = sys.argv[3]; want = {r['fid'] for r in F if r['fid'][0] == m} | {r['qid'] for r in B if live(r) and (home(r) or '?')[0] == m}
     known = {r['fid'] for r in F} | {r['qid'] for r in B}; got = collections.defaultdict(list); odd = []; kinds = collections.Counter()
     for f in sorted(glob.glob(R + f'inbox/gemini_{U}_PLAN_{m}*')):
-        for row in csv.reader(io.StringIO('\n'.join(l.strip().strip('`') for l in open(f, encoding='utf-8')))):
-            if len(row) < 3 or not re.fullmatch(r'[A-D]\d\d[a-z]?', row[0].strip()): continue
+        for l in open(f, encoding='utf-8'):  # line by line: a lone quote mark in the text must not swallow a table row
+            row = l.strip().strip('`').replace('"', '').split(',')
+            if len(row) < 3 or not re.fullmatch(r'[A-D]\d\d[a-z]?|[A-D]\d+\.\d+', row[0].strip()): continue
             step = row[1].strip().upper(); kinds[step if step in ('MOVE', 'SAME', 'CHECK') else 'taught'] += 1
             for i in ' '.join(row[2:]).split():
                 got[i].append((row[0].strip(), step)); i in known or odd.append(i)

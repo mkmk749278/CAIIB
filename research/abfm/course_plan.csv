@@ -1,7 +1,8 @@
 lesson,title,syllabus_ids
 A01,"What management is: the process, the functions, why it matters",A1.1 A1.2 A1.3 A1.4
 A02,"Management thoughts and approaches; challenges and opportunities",A1.5 A1.6
-A03,Strategic management,A1.7
+A03,"Strategic management: direction, process, levels, the big moves (plan steps 1 to 4)",A1.7
+A03b,"Strategic management: which business, how to compete, business models (plan steps 5 to 8)",A1.7
 A04,Business environment analysis,A1.8
 A05,"Planning: fundamentals, steps, importance, strong and weak sides",A2.1 A2.2 A2.3 A2.4
 A06,"The parts of a plan, and management by objectives",A2.6 A2.5
@@ -16,6 +17,8 @@ A14,"Training, retention, knowledge management and human resource development",A
 A15,Performance appraisal,A4.12
 A16,"Directing: characteristics, elements, supervision and communication",A5.1 A5.2 A5.3 A5.7 A5.6
 A17,Leadership,A5.4
-A18,"Motivation: needs and factors, and the process theories (two classes: split where the ideas divide)",A5.5
+A18,"Motivation: what people need (content theories)",A5.5
+A19,"Motivation: how people decide to work (process theories, incentives)",A5.5
 A20,"Controlling: basics, types, the control process, planning and control",A6.1 A6.2 A6.3 A6.4 A6.5 A6.6 A6.7
-A21,Control techniques and information technology,A6.8 A6.9
+A21,"Control techniques: the money tools (plan steps 1 to 4)",A6.8
+A21b,"Control techniques: projects, quality, scorecard and IT (plan steps 5 to 8)",A6.8 A6.9
