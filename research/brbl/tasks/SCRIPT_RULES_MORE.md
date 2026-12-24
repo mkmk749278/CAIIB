@@ -14,3 +14,6 @@
 12. The words "exam", "examiner", "trap" and "remember" together not more than six times in a class. A trap is shown by a person who falls into it.
 13. No line that begins "First … Second … Third …" with three new terms in it: one term, one picture, one line.
 14. At least every fourth line somebody in the story speaks, asks, objects or does something.
+15. **A check is never the example just taught.** Not the same thing with the question mark added, and not a rule spoken one line before. Give a new small case in which the learner has to use the rule. (A listener found four such "echo" checks in one class.)
+16. **Section and clause numbers**: say one only when the exam asks for that number, one in a sentence. All the others stand on the card. Every law word (specie, drawee, actionable claim) gets its plain meaning the first time.
+17. **Never write notes for test makers into the voice**: "near miss", "never pick", "wrong key", "bogus swap". Say what people mix up and how to tell the two apart.
