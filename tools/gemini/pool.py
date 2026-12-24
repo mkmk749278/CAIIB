@@ -115,13 +115,14 @@ def decide(jobs, st, now):
             h.pop('told', None); h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
     started = lambda k: jobs[k]['working'] >= held[k]['given'] - 60
     on = lambda g: [k for k in held if held[k]['g'] == g]
+    before = lambda o, k: (held[o]['given'], o) < (held[k]['given'], k)  # two jobs given in one round: one is first (24 Dec 2026: each waited for the other, for ever)
     for k in sorted(held, key=lambda k: held[k]['given']):
         h, j = held[k], jobs[k]; g = h['g']; late = None
         if j['slug'].startswith('POOL_HELLO_G'): continue  # it waits until the owner has set that Gemini up
         if started(k):
             if now - j['working'] > (M['work_stage'] if j['stage'] else M['work']) * 60: late = 'stopped midway'
         else:
-            others = [o for o in on(g) if o != k and held[o]['given'] <= h['given']]
+            others = [o for o in on(g) if before(o, k)]
             since = max(h['given'], G[g].get('free_at', 0))
             if not others and now - since > M['start'] * 60: late = 'did not start'
             # it answered a job given later and left this one (2026-12-23: A15 and A21 waited over an hour): pass it on, no rest
@@ -134,14 +135,14 @@ def decide(jobs, st, now):
     if 7 <= dt.datetime.fromtimestamp(now, IST).hour < 23:
         for k, h in held.items():
             j = jobs[k]; g = h['g']
-            if h.get('told') or j['slug'].startswith('POOL_HELLO_G') or any(o != k and held[o]['given'] <= h['given'] for o in on(g)): continue
+            if h.get('told') or j['slug'].startswith('POOL_HELLO_G') or any(before(o, k) for o in on(g)): continue
             if now - max(h['given'], G[g].get('free_at', 0)) > (M['tell_stage'] if j['stage'] else M['tell_work'] if started(k) else M['tell_start']) * 60:
                 h['told'] = now; G[g]['told'] = True; acts.append(('tell', k, g))
     ready = lambda g: G[g].get('signed_in') and G[g].get('rest', 0) <= now
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
-        if not started(k) and any(o != k and held[o]['given'] <= held[k]['given'] for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
+        if not started(k) and any(before(o, k) for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
             held.pop(k)
     # oldest first, but a project that has no job with any Gemini goes ahead of one that has (2026-12-22: five ABM
     # orders at once kept a film job waiting); checked again after every job given
