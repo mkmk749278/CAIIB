@@ -7,13 +7,13 @@ Folders: `research/jaiib/<paper>/`, later `course/jaiib/<paper>/`; Drive `CAIIB/
 |---|---|---|---|---|
 | 1 Official syllabus (units / sub-topics) | 45 / 380 done | 55 / 417 done | 35 / 291 done | 30 / 278 done |
 | 2a Video list (recall + previous-year classes) | 141 | 148 | 155 | 148 |
-| 2b Captions fetched (Drive `JAIIB/<PAPER>/_downloads/captions`) | 0 | queued first | 0 | 0 |
+| 2b Captions (Drive `JAIIB/<PAPER>/_downloads/captions`; about one video a minute) | queued 4th | arriving since 11:27 AM IST, 24 Dec; `tasks/make_captions.py PPB <next batch no> <work dir>` sends the new ones to Gemini; batches 1-4 (19 videos + 2 twins) sent | queued 3rd | queued 2nd |
 | 2c Papers and web pages (rows, raw; all collected 2026-12-24) | 3,339 | 3,014 | 2,682 | 2,048 |
 | 2c2 One clean list, no raw row lost (machine count) | 1,356 lines, every raw row counted | 1,169 questions (`ppb/recalls/bank.csv`); captions still to join | 1,346 lines, every raw row counted | 1,055 questions, every raw row counted |
 | 2d Question bank closed | no | no | no | no |
-| 4 Fact rows (quotes checked by machine; AFM sums worked out again) | 1,644 rows (`ieifs/facts/facts_all.csv`): 663 quotes found, 420 not confirmed yet, 561 textbook ideas | 1,935 rows (`ppb/facts/facts_all.csv`): 1,362 quotes found, 214 not confirmed yet, 359 textbook ideas | 1,229 rows (`afm/facts/facts_all.csv`): 295 quotes found, 98 not confirmed yet, 836 textbook ideas | 1,470 rows (`rbwm/facts/facts_all.csv`): 848 quotes found, 129 not confirmed yet, 493 textbook ideas |
+| 4 Fact rows (quotes checked by machine; AFM sums worked out again) | 1,644 rows (`ieifs/facts/facts_all.csv`): 828 quotes found, 255 not confirmed yet, 561 textbook ideas | 1,935 rows (`ppb/facts/facts_all.csv`): 1,425 quotes found, 151 not confirmed yet, 359 textbook ideas | 1,229 rows (`afm/facts/facts_all.csv`): 363 quotes found, 30 not confirmed yet, 836 textbook ideas | 1,470 rows (`rbwm/facts/facts_all.csv`): 876 quotes found, 101 not confirmed yet, 493 textbook ideas |
 | 4b Today's answer for every past question (web list; `<paper>/recalls/answers.csv`) | done: 1,199 questions | done: 1,087 | done: 1,227 | done: 979 |
-| 4c Proof of unconfirmed rows, and is each RBI figure still today's rule? | `JAIIB_PROOF_1`-`5` and `JAIIB_CURRENT_1`-`5` with Gemini (all four papers together; `tasks/make_proof.py`, merge with `tasks/apply_proof.py`; `check` = drop means never teach it) | same | same | same |
+| 4c Is each fact still today's rule? (2026-12-24) | done: column `today` in facts_all.csv (SAME / PROVED / CHANGED / REPLACED; COMING = date and new figure; LOOK AGAIN = official text still to open); answers that a change touched are corrected | same | same | same |
 
 **First paper: PPB**: most sub-topics (417), 3,014 raw recalled rows, and it shares lending, KYC and digital topics with RBWM.
 **Exam:** next cycle expected May 2027, so rules as at 31 Dec 2026 (dates for 2027 not yet on IIBF's page, 2026-12-23).
@@ -24,7 +24,7 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 ## Wanted in shared files
 - `tools/gemini/handoff.py pull`: saves only the newest `from_gemini*` part of a split answer and falls back to `research/bfm/inbox`.
 
-**Phone:** the caption jobs stand still since 12:06 AM IST, 24 Dec (ABFM job at 382 files; even the small notify jobs wait): the phone worker is off or asleep.
+**Phone:** `tools/phone/status.sh`. The PPB captions folder also holds some 460 videos of ABM, ABFM and BRBL (the phone saved what it had): `make_captions.py` takes only the ids in our `videos.tsv`.
 
 ## Sources
 Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, ambitiousbaba, learningsessions, one page at a time (no refusals on 2026-12-23).
