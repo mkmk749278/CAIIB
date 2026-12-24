@@ -89,3 +89,14 @@ OTHER,define,What is a financial derivative contract between two parties under w
 OTHER,define,Through which RBI electronic trading platform is dealing in the inter-bank call money market conducted (IE&IFS paper)?,,2020-11,1,Negotiated Dealing System - Call (NDS-Call) (caption gave Negotiated Trading System)
 UNREADABLE,topic,"Unreadable caption referring to a ""message feature"" with no question or context recalled.",,2025-11,1,not given
 UNREADABLE,topic,"Unreadable caption referring to ""Digital Wiz"" with no question or context recalled.",,2025-11,1,not given
+OTHER,topic,Topic only: Capital Conservation Buffer under Basel III (other JAIIB/CAIIB paper).,,unknown,1,not given
+OTHER,time,From which year were Basel III capital regulations implemented in India by RBI (other JAIIB/CAIIB paper)?,2013 (1 April 2013),2020-11,1,2013 (1 April 2013; caption misheard as 2030)
+OTHER,define,What are the three pillars of the Basel II framework (other JAIIB/CAIIB paper)?,3 pillars,2023-05 | unknown,2,Pillar 1: Minimum Capital Requirements; Pillar 2: Supervisory Review Process; Pillar 3: Market Discipline
+OTHER,topic,Topic only: Basel norms (other JAIIB/CAIIB paper).,,unknown,1,not given
+OTHER,figure,"Under Basel II, Tier 3 capital is limited to what percentage of a bank's Tier 1 capital required to support market risk (other JAIIB/CAIIB paper)?",250%,2020-11,1,250%
+OTHER,define,"Under Basel III, what capital buffer are banks required to build up during normal times to be drawn down during periods of stress (other JAIIB/CAIIB paper)?",,2020-11,1,Capital Conservation Buffer (CCB)
+OTHER,define,What is the full form of FRBM?,Options: Financial/Fiscal Responsibility and Budget Management/Maintenance,unknown,1,Fiscal Responsibility and Budget Management (Act)
+OTHER,define,"Which component of a Marketing Information System (MKIS) records sales turnover, costs, and accounts payable?",,2020-11,1,Internal records system
+OTHER,incorrect-statement,"Which of the following is NOT an advantage of a Marketing Information System (MKIS): specific-need information, integration from multiple sources, customer information sharing, or involvement of labour and capital?",,2020-11,1,Involvement of labour and capital
+UNREADABLE,topic,Garbled recall appearing to involve a large number of bank customer records/transactions and identifying risk or trends (question text unrecoverable from auto-caption).,,unknown,1,not given
+UNREADABLE,topic,"Unreadable garbled caption naming an unknown cyberattack ('stiching/sifing/supning' — possibly sniffing, smishing, or spoofing).",,2026-05,1,not given
