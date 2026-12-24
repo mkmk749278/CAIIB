@@ -1,6 +1,6 @@
 # ABFM Module D (New ways of money, start-ups, AI, green finance, SPAC) plans (24 Dec 2026)
 
-`../inbox/gemini_ABFM_PLAN_D1..D7_r1*.md`. **This file wins over the plans.** D01 to D15 and D19 to D26 accepted. D16 to D18 (D5) are still being written.
+`../inbox/gemini_ABFM_PLAN_D1..D7_r1*.md`. **This file wins over the plans.** D01 to D26 accepted; every fact and question has its class.
 
 ## Splits
 - **D04** = steps 1 to 4 (convertible debenture, rules, conversion sums), **D04b** = steps 5 to 8 (value, dollar bonds, SWAGAT-FI).
@@ -21,3 +21,9 @@
 
 ## CHECK rows
 D1.3-31/35, D1.4-12/20/26, D1.7-13, D1.8f7, D1.5-20, D2.1-24, D2.1-31, D6.2-29, D6.5-7: wrong or old recalled keys; our answers stand, the slip goes in as a trap. D2.2-16 and D2.2-21 go to D07; D2.1-15 stays there.
+
+## D5 (D16 to D18, accepted)
+- No split. D16's ten-mark question D5.1-3 is finished in D17 (time aggregation, Hadoop).
+- "JP Morgan cut fraud losses by 50 % in the first year" (D5.4f11): only a coaching claim. Not in the voice unless the bank's own text is found; say "banks use it to catch fraud within seconds".
+- D17 has many tool names (HDFS, YARN, Spark, NoSQL): each needs one plain picture from Thulir's dryers; the rest on the card. D18 step 4: the six advantages come out of Kabir's six decisions, not as a list.
+

@@ -22,7 +22,7 @@ N003 · Ranjani taps both folders and says it depends on the branch and its peop
 
 > 1 C: "Depends on branch + people"
 
-N004 · Ketan pours tea with a dry smile. In thirty years here I worked under three very different bosses, he says, and today you meet the first two, the stopwatch and the family.
+N004 · Ketan pours tea with a dry smile. In thirty years here I worked under three very different bosses, he says, and today you meet the first two. The first ran his branch like a clock. The second ran hers like a family.
 
 > 1 C: "Two bosses: stopwatch | family"
 
@@ -34,11 +34,11 @@ N006 · Mr. Pinto broke note-bundle tying into eleven small hand movements, cut 
 
 > 1 C: "11 movements · cut waste · 1 standard"
 
-N007 · Harsha grins and guesses that sounds like strict clock-watching. Ranjani asks which management approach times cash steps, removes waste, and standardizes tasks to raise output.
+N007 · Harsha grins and guesses that all this timing was only to catch lazy clerks. Think about it for a moment. Mr. Pinto trained every clerk himself. So what was he really after?
 
-> 1 C: "Check: time cash steps, cut waste?" · H: 5 s
+> 1 C: "Why time every movement?" · H: 5 s
 
-N008 · That is Scientific Management, first set out by Frederick Winslow Taylor in nineteen eleven, often called Taylorism.
+N008 · More output from the same effort, by finding the best way to do each task. This is Scientific Management, first set out by Frederick Winslow Taylor in nineteen eleven, and often called Taylorism.
 
 > 1 C: "Scientific Management · Taylor (1911) · Taylorism"
 
@@ -78,9 +78,9 @@ N017 · Ranjani checks it a second way on the pad. One hundred times four minus 
 
 > 1 C: "(100×4)−(5×4)=380 · (100×6)+(5×6)=630"
 
-N018 · Wait, says Harsha, if Mr. Pinto could split work among eight specialist foremen on the cash floor, did every boss believe in eight bosses for one clerk?
+N018 · Taylor went one step further, Ketan says. He wanted supervision itself split among up to eight specialist foremen, one for speed, one for repairs, and so on. Harsha blinks. Eight bosses for one clerk? Did every thinker agree to that?
 
-> 1 C: "Taylor: up to 8 functional foremen"
+> 1 C: "Taylor: up to 8 functional foremen (speed, repair …)"
 
 N019 · Ketan laughs and takes us to Dharwad, where Regional Chief Mr. Kulkarni sat on the sixth floor running the whole circle from a wide desk.
 
@@ -110,11 +110,11 @@ N025 · Note the level difference. Taylor focused on frontline shop-floor manage
 
 > 1 C: "Taylor: frontline · Fayol: top managers"
 
-N026 · Harsha frowns and asks which book Henri Fayol published in nineteen eleven.
+N026 · Harsha has a guess ready: so Fayol published his principles in nineteen eleven. Is he right?
 
-> 1 C: "Check: Fayol's 1911 book?" · H: 5 s
+> 1 C: "Fayol in 1911: right or wrong?" · H: 6 s
 
-N027 · None at all. Frederick Winslow Taylor published Principles of Scientific Management in nineteen eleven, while Fayol published General and Industrial Management in nineteen sixteen.
+N027 · Wrong. In nineteen eleven it was Taylor, with Principles of Scientific Management. Fayol's book, General and Industrial Management, came in nineteen sixteen.
 
 > 1 C: "Taylor = 1911 · Fayol = 1916 (never swap)"
 
@@ -122,11 +122,11 @@ N028 · One busy Friday in Dharwad, Ketan got opposite orders from two senior of
 
 > 1 C: "2 bosses, opposite orders at same desk"
 
-N029 · Mr. Kulkarni stopped both seniors and laid down two of Fayol's opening rules, starting with division of work, authority, discipline, unity of command, and unity of direction.
+N029 · Mr. Kulkarni stopped both seniors and opened the blue book. Fayol's list starts with division of work, so that each person becomes good at one job. Next come authority to give orders, and discipline in following them. The fourth and the fifth rule settled Ketan's trouble.
 
-> 1 C: "Opening 5 of Fayol's 14 principles"
+> 1 C: "Fayol 1–5: division of work · authority · discipline · unity of command · unity of direction"
 
-N030 · Unity of command means one boss per employee so nobody gets dual orders. Unity of direction means one head and one plan for activities sharing the same objective.
+N030 · The fourth is unity of command: one boss for each employee, so nobody gets two orders. The fifth is unity of direction: one head and one plan for all work with the same objective.
 
 > 1 C: "Command: 1 boss · Direction: 1 head, 1 plan"
 
@@ -142,7 +142,7 @@ N033 · Still in Dharwad, a local dignitary once walked in asking Mr. Kulkarni t
 
 > 1 C: "Written rule beats nephew's request"
 
-N034 · No favour, no mood, no family name could override the rulebook, the clear hierarchy, and merit-based selection.
+N034 · No favour, no mood, no family name could override the rulebook, the clear hierarchy, or promotion on merit. The rule looks at the case and never at the person. That is called impersonality.
 
 > 1 C: "Hierarchy · written rules · impersonality · merit"
 
@@ -158,15 +158,15 @@ N037 · Put Taylor, Fayol, and Weber together and you have the Classical School,
 
 > 1 C: "Classical = Taylor + Fayol + Weber"
 
-N038 · In banking books, Ranjani notes, this Classical or Traditional model stresses efficiency, technology, the accounting model, centralization, and error detection and rectification.
+N038 · Ranjani sums up what this Classical, or Traditional, model cares about in a bank. Efficiency and technology come first. Money is watched through strict accounts, decisions stay at the top, and errors are found and corrected.
 
-> 1 C: "Efficiency · tech · accounting · error rectification"
+> 1 C: "Classical / Traditional: efficiency · technology · accounting model · centralization · error detection & rectification"
 
 N039 · Its blind spot is equally clear, because it neglects motivation, leadership, and informal human communication.
 
 > 1 C: "Blind spot: motivation | leadership | informal talk"
 
-N040 · Back in Hubballi, Ranjani hands Harsha a list of forty branches and asks him to sort them into neat departments.
+N040 · Before we leave this school, Ranjani wants Harsha to see where its neat rules start to fight each other. She hands him a list of forty branches and asks him to sort them into departments.
 
 > 1 C: "Hubballi · sort 40 branches"
 
@@ -182,7 +182,7 @@ N043 · Ketan points out the same snag in the old rulebooks. One proverb urges s
 
 > 1 C: "Rules clash in pairs"
 
-N044 · That is Herbert Simon's famous criticism that classical principles read like ambiguous, mutually contradictory proverbs occurring in pairs.
+N044 · That was Herbert Simon's famous criticism. The classical principles, he said, are like proverbs: they come in pairs, and the two contradict each other.
 
 > 1 C: "Herbert Simon: contradictory proverbs"
 
@@ -214,9 +214,9 @@ N051 · Harsha asks whether any factory ever proved that attention and tea could
 
 > 1 C: "Hawthorne plant · 25,000 workers"
 
-N052 · Harsha interrupts and guesses Elton Mayo started those Hawthorne Studies in nineteen twenty-four. Ranjani pauses and asks who actually began them in nineteen twenty-four.
+N052 · Harsha is sure that Elton Mayo started these Hawthorne Studies in nineteen twenty-four. Many books put only Mayo's name on them. But did Mayo really start them?
 
-> 1 C: "Check: who started Hawthorne (1924)?" · H: 5 s
+> 1 C: "Did Mayo start Hawthorne in 1924?" · H: 5 s
 
 N053 · Not Mayo. Scholars from MIT began the Hawthorne Studies in nineteen twenty-four, and Elton Mayo joined in nineteen twenty-seven to study and later popularize the findings.
 
@@ -238,11 +238,15 @@ N057 · So the Hawthorne studies never claimed wages do not matter. They proved 
 
 > 1 C: "Money matters, not alone"
 
-N058 · Ranjani sums it up. The Neoclassical or Human Relations school centers on motivation, communication, and informal groups. Later the Quantitative school added statistical models, hypotheses, and controlled experiments.
+N058 · Ranjani sums it up. The Neoclassical, or Human Relations, school is about motivation, communication, and informal groups.
 
-> 1 C: "Neoclassical: people · Quantitative: math/stats"
+> 1 C: "Neoclassical / Human Relations: motivation · communication · informal groups"
 
-N059 · Let us test our eyes on a short five-question case from Gandak Commercial Bank in Kalaburagi. Padmaja runs the branch, Shashank handles cash, and Vasanti runs loans.
+N058a · And your third boss, asks Harsha, was he a clock or a family? Neither, says Ketan. He worked with numbers, models and experiments, which is the Quantitative school, and he kept looking out of the window. Him you meet in the next class.
+
+> 1 C: "Later: Quantitative school = statistical models · hypotheses · controlled experiments → A02b"
+
+N059 · Now use all of this in a short five-question case from Gandak Commercial Bank in Kalaburagi. Padmaja runs the branch, Shashank handles cash, and Vasanti runs loans.
 
 > 1 C: "Case: Gandak Bank, Kalaburagi"
 
@@ -286,7 +290,7 @@ N069 · That is impersonality under legal-rational authority, applying written r
 
 > 1 C: "Ans Q5: Impersonality / legal-rational"
 
-N070 · Back in Hubballi, Ketan pours one more round of tea for six quick questions on corners neither our checks nor Kalaburagi touched.
+N070 · Back in Hubballi, Ketan pours one more round of tea. Six quick questions, he says, and then you can go home.
 
 > 1 C: "6 quick questions · untouched A02 ground"
 
@@ -298,7 +302,7 @@ N072 · Luther Gulick's four Ps of departmentalisation, Ranjani replies: Purpose
 
 > 1 C: "Ans Q1: Gulick's 4Ps"
 
-N073 · Question two from Ketan: which scholar famously called classical management principles mutually contradictory proverbs occurring in pairs?
+N073 · Question two from Ketan: which scholar compared the classical principles to proverbs that contradict each other?
 
 > 1 C: "Q2: contradictory proverbs" · H: 5 s
 
@@ -308,7 +312,7 @@ N074 · Herbert Simon, Harsha answers cleanly, pointing to how specialization cl
 
 N075 · Question three from Ranjani: in which year did Henri Fayol's book appear in English, and did he treat his fourteen principles as rigid laws?
 
-> 1 C: "Q3: Fayol English year & nature" · H: 5 s
+> 1 C: "Q3: Fayol English year & nature" · H: 9 s
 
 N076 · Nineteen twenty-nine, Ketan says, and no, Fayol viewed them as flexible adaptable guides rather than rigid laws.
 
@@ -316,7 +320,7 @@ N076 · Nineteen twenty-nine, Ketan says, and no, Fayol viewed them as flexible 
 
 N077 · Question four from Harsha: which managerial level did Max Weber emphasise, and which two authority types sit outside his legal-rational model?
 
-> 1 C: "Q4: Weber level & authority contrast" · H: 5 s
+> 1 C: "Q4: Weber level & authority contrast" · H: 9 s
 
 N078 · Middle managers implementing strategy, Ranjani answers, contrasting legal-rational authority with traditional and charismatic authority.
 
@@ -338,7 +342,7 @@ N082 · Because worker output kept rising even when engineers dimmed the room li
 
 > 1 C: "Ans Q6: output rose even when lights dimmed"
 
-N083 · Harsha closes his notebook smiling. Look how clearly the stopwatch and the family sit side by side, he says.
+N083 · Harsha closes his notebook smiling. Look how clearly the clock and the family sit side by side, he says.
 
 > 1 C: "Mind map synthesis" 1 M: "A02 Mind Map · Classical (Taylor 1911: stopwatch, 11 moves, piece-rate | Fayol 1916/1929: 14 flexible rules, scalar chain, gang plank, command vs direction, Esprit de Corps | Weber 1922: legal-rational bureaucracy | Gulick 4Ps | Simon proverbs) · Neoclassical (Follett: dominance/compromise/integration | Hawthorne 1924–32: MIT 1924, Mayo 1927, Illumination, Relay, Bank Wiring 1931–32)"
 

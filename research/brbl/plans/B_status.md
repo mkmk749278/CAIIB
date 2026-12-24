@@ -1,6 +1,6 @@
 # BRBL Module B (Laws at the counter: PMLA, NI Act, FEMA, payments, security) plans (24 Dec 2026)
 
-`../inbox/gemini_BRBL_PLAN_B1..B7_r1*.md`. **This file wins over the plans.** B01 to B03 and B07 to B20 accepted. B04 to B06 (plan B2) are still being written.
+`../inbox/gemini_BRBL_PLAN_B1..B7_r1*.md`. **This file wins over the plans.** B01 to B20 accepted; every fact and question has its class.
 
 ## Splits
 - **B01** = steps 1 to 4 (the crime, the lists, attachment), **B01b** = steps 5 to 7 (punishment, bail, enforcement).
@@ -18,3 +18,9 @@
 
 ## Rows
 MOVE: B1.7-6 to B02b; B2.2-11 to B06; B3.5f7 and B3.5-1 to D28; B6.1-17 to B20.
+
+## B2 (B04 to B06, accepted)
+- No split. B05 (court cases, 24 facts) has not one past question: keep it short, told through one acquittal; section 42 (High Court appeal) against FEMA section 35 is the part to teach well.
+- B06: the allonge was asked nine times: teach it slowly, with the paper in Jacinta's hand. B05's case: a clock sum (24 hours plus the journey) is good; keep.
+- B04 case: 10 % line for the beneficial owner of a company and of a trust: check the present PMLA rule 9 text once more when the script is written.
+
