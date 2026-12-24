@@ -108,35 +108,50 @@ D01,When does a promise become a contract?,D1.1 D1.2
 D02,"Contracts at the bank: the customer, the minor, the breach",D1.3
 D03,"""I will make good your loss"": indemnity",D2.1 D2.2 D2.3
 D04,"""If he does not pay, I will"": guarantee",D3.1 D3.2 D3.3 D3.4 D3.5
-D05,"What sets a guarantor free, and what does not",D3.6 D3.7 D3.8 D3.9 D3.10 D3.11 D3.12 D3.13 D3.14 D3.15 D3.16
-D06,My goods in your hands: bailment,D4.1 D4.2 D4.3 D4.4 D4.5 D4.6 D4.7
+D05,"What sets a guarantor free, and what does not (plan steps 1 to 4)",D3.6 D3.7 D3.8 D3.9 D3.10 D3.11 D3.12 D3.13 D3.14 D3.15 D3.16
+D05b,"What sets a guarantor free, and what does not (plan steps 5 to 6)",D3.6 D3.7 D3.8 D3.9 D3.10 D3.11 D3.12 D3.13 D3.14 D3.15 D3.16
+D06,My goods in your hands: bailment (plan steps 1 to 4),D4.1 D4.2 D4.3 D4.4 D4.5 D4.6 D4.7
+D06b,My goods in your hands: bailment (plan steps 5 to 7),D4.1 D4.2 D4.3 D4.4 D4.5 D4.6 D4.7
 D07,Goods for a loan: the law of pledge,D5.1 D5.2 D5.3 D5.4
-D08,Acting for another: agency,D6.1 D6.2 D6.3 D6.4 D6.5 D6.6
-D09,"Sold, or only promised to be sold?",D7.1 D7.2 D7.3 D7.4 D7.5
+D08,Acting for another: agency (plan steps 1 to 4),D6.1 D6.2 D6.3 D6.4 D6.5 D6.6
+D08b,Acting for another: agency (plan steps 5 to 8),D6.1 D6.2 D6.3 D6.4 D6.5 D6.6
+D09,"Sold, or only promised to be sold? (plan steps 1 to 4)",D7.1 D7.2 D7.3 D7.4 D7.5
+D09b,"Sold, or only promised to be sold? (plan steps 5 to 8)",D7.1 D7.2 D7.3 D7.4 D7.5
 D10,"Condition, warranty, and the seller who was not paid",D8.1 D8.2 D9.1
 D11,Partners: what makes a firm,D10.1 D10.2 D10.3 D10.4
 D12,What partners owe each other,D11.1 D11.2 D11.3 D11.4 D11.5 D11.6 D11.7 D11.8
 D13,"One partner signs, all are bound",D12.1 D12.2 D12.3 D12.4 D12.5 D12.6 D12.7 D12.8 D12.9 D12.10
 D14,"The minor, the one who leaves, the one who fails",D13.1 D13.2 D13.3 D13.4
-D15,"The end of a firm, and why to register it",D14.1 D14.2 D14.3 D14.4 D14.5 D14.6 D15.1
+D15,"The end of a firm, and why to register it (plan steps 1 to 4)",D14.1 D14.2 D14.3 D14.4 D14.5 D14.6 D15.1
+D15b,"The end of a firm, and why to register it (plan steps 5 to 8)",D14.1 D14.2 D14.3 D14.4 D14.5 D14.6 D15.1
 D16,A company is a person: what that means,D16.1 D16.2 D16.3
-D17,"One person, private, public, government: the kinds of company",D17.1 D17.2 D17.3 D17.4
-D18,The two papers of a company: memorandum and articles,D18.1 D18.2 D18.3 D18.4
+D17,"One person, private, public, government: the kinds of company (plan steps 1 to 4)",D17.1 D17.2 D17.3 D17.4
+D17b,"One person, private, public, government: the kinds of company (plan steps 5 to 8)",D17.1 D17.2 D17.3 D17.4
+D18,The two papers of a company: memorandum and articles (plan steps 1 to 4),D18.1 D18.2 D18.3 D18.4
+D18b,The two papers of a company: memorandum and articles (plan steps 5 to 6),D18.1 D18.2 D18.3 D18.4
 D19,"Beyond its powers, and what an outsider may assume",D19.1 D19.2 D19.3 D19.4 D19.5
 D20,"Who is a member, and how one becomes or stops being one",D20.1 D20.2 D20.3 D20.4
 D21,"What a member may see, ask and do",D20.5 D20.6 D20.7
-D22,The invitation to the public: the prospectus,D21.1 D21.2
+D22,The invitation to the public: the prospectus (plan steps 1 to 4),D21.1 D21.2
+D22b,The invitation to the public: the prospectus (plan steps 5 to 7),D21.1 D21.2
 D23,"How many directors, and who goes by rotation",D22.1 D22.2 D22.3 D22.4
 D24,Coming on the board and leaving it,D22.5 D22.6 D22.7 D22.8 D22.9 D22.10 D22.11 D22.12 D22.17
 D25,What the board may not do alone,D22.13 D22.14 D22.15 D22.16 D22.18
-D26,The LLP: partners without unlimited risk,D23.1 D23.2 D23.3 D23.4
+D26,The LLP: partners without unlimited risk (plan steps 1 to 4),D23.1 D23.2 D23.3 D23.4
+D26b,The LLP: partners without unlimited risk (plan steps 5 to 6),D23.1 D23.2 D23.3 D23.4
 D27,"How an LLP is born, or converted",D23.5 D23.7
 D28,"Inside an LLP: rights, money, exit",D23.6
 D29,Selling land and mortgaging land,D24.1 D24.2
 D30,"Six mortgages, one plot",D24.3
-D31,"Enforcing a mortgage, leasing, and a debt as property",D24.4 D24.5 D24.6 D24.7
-D32,The right to ask a public office,D25.1 D25.2 D26.1 D26.2
-D33,"Thirty days to answer, and what happens after",D26.3 D26.4 D26.5 D26.6
-D34,Signing on a screen: the Information Technology Act,D27.1 D27.2 D27.3 D27.4
-D35,"Misuse, penalties, and the cheque that became a picture",D27.5 D27.6 D27.7 D27.8 D27.9
-D36,The envelope under the table: the law against corruption,D28.1 D28.2 D28.3 D28.4 D28.5 D28.6 D28.7
+D31,"Enforcing a mortgage, leasing, and a debt as property (plan steps 1 to 2)",D24.4 D24.5 D24.6 D24.7
+D31b,"Enforcing a mortgage, leasing, and a debt as property (plan steps 3 to 5)",D24.4 D24.5 D24.6 D24.7
+D32,The right to ask a public office (plan steps 1 to 4),D25.1 D25.2 D26.1 D26.2
+D32b,The right to ask a public office (plan steps 5 to 8),D25.1 D25.2 D26.1 D26.2
+D33,"Thirty days to answer, and what happens after (plan steps 1 to 4)",D26.3 D26.4 D26.5 D26.6
+D33b,"Thirty days to answer, and what happens after (plan steps 5 to 8)",D26.3 D26.4 D26.5 D26.6
+D34,Signing on a screen: the Information Technology Act (plan steps 1 to 4),D27.1 D27.2 D27.3 D27.4
+D34b,Signing on a screen: the Information Technology Act (plan steps 5 to 7),D27.1 D27.2 D27.3 D27.4
+D35,"Misuse, penalties, and the cheque that became a picture (plan steps 1 to 3)",D27.5 D27.6 D27.7 D27.8 D27.9
+D35b,"Misuse, penalties, and the cheque that became a picture (plan steps 4 to 8)",D27.5 D27.6 D27.7 D27.8 D27.9
+D36,The envelope under the table: the law against corruption (plan steps 1 to 4),D28.1 D28.2 D28.3 D28.4 D28.5 D28.6 D28.7
+D36b,The envelope under the table: the law against corruption (plan steps 5 to 8),D28.1 D28.2 D28.3 D28.4 D28.5 D28.6 D28.7
