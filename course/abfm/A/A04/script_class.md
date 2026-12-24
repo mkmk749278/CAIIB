@@ -1,6 +1,6 @@
 # A04 · "Outside the Window: Business Environment Analysis" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **r2, brought to life by Claude; with fresh listeners (24 Dec 2026)** · 72 of 72 past questions and every fact placed
+- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
 - Syllabus: A1.8 — Business Environment Analysis (4 steps, ETOP/SAP, PESTEL, Porter's Five Forces, Strategic Group Mapping, Internal Audit & VRIO, SWOT, TOWS).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Meenachil Commercial Bank, Kottayam (Parvathi, Gopinath, Faisal).
@@ -38,7 +38,7 @@ N006 · You look on purpose, says Ranjani, and in an order. And you look both wa
 
 N007 · It comes first, before we choose any strategy. You remember the four parts from last time. Harsha remembers, and he has brought something for it: last quarter's deposits, target and actual side by side. Can this go into the scanning file?
 
-> 1 C: "First element of strategic management · Harsha brings a deposit variance report" · H: 3 s
+> 1 C: "First element of strategic management · Harsha brings a deposit variance report"
 
 N008 · Ketan gives it back to him. That paper looks at our own old plan, he says, and asks whether we kept to it. It is a good paper, but it belongs at the other end, in evaluation and control. Scanning is what you do before you have a plan.
 
@@ -114,11 +114,11 @@ N025 · Which staff could have stopped that, asks Ranjani? Three clouds, and he 
 
 > 1 C: "What he neglected: PESTEL"
 
-N026 · T is Technological. New products, research, machines that work alone, the phone in every hand. A factory plans its raw material by software; you met that one already, MRP. We have UPI, and a loan that a machine approves in two minutes.
+N026 · T is Technological. New products, research, machines that work alone, the phone in every hand. A factory plans its raw material by software, and that is Material Requirements Planning, or MRP. It has nothing to do with the price on the packet. And we have UPI.
 
 > 1 C: "Tech in industry & banking: MRP, GPS, analytics · core banking, APIs, UPI rails, AI underwriting"
 
-N027 · Say the word properly, says Ranjani, because the paper likes to play with it. T is Technological. There is no Transformally and no Transformer. And it means the technology outside, in the world. Our own old server in the back room is not in PESTEL at all.
+N027 · Say the word properly, says Ranjani, because the paper likes to play with it. T is Technological. It is not Transformer, and not some other word that begins with transform. And it means the technology outside, in the world. Our own old server in the back room is not in PESTEL at all.
 
 > 1 C: "T = Technological ✓ · Transformally ✗ · Transformer ✗ · our own server ✗"
 
@@ -134,7 +134,7 @@ N030 · And L is Legal. But a law comes from the Government, says Harsha, so why
 
 > 1 C: "6. Legal (L): contracts, licensing, IP, patents, piracy, data privacy & protection laws"
 
-N031 · And there sits your loan app, Harsha. The law that wants the customer's consent, that wants you to report it when data is stolen, that asks where you send the data. You called it a software problem. In PESTEL it is Legal. Europe has such a law too, the GDPR.
+N031 · And there sits your loan app, Harsha. The law that wants the customer's consent, that wants you to report it when data is stolen, that asks where you send the data. You called it a software problem. In PESTEL it is Legal. Europe has such a law too, the General Data Protection Regulation, or GDPR.
 
 > 1 C: "Data privacy laws (DPDP Act 2023, GDPR) = PESTEL Legal, NOT Technological"
 
@@ -184,7 +184,7 @@ N042 · What do you not get? It is a photograph, and the clouds go on moving. Tw
 
 > 1 C: "Limits: a static snapshot · subjective · too much data · no certain forecast"
 
-N043 · And your slow clerk is not in the picture, because the camera looks outside. It brings no profit this month. And it does not replace your branch plan. It only makes it better.
+N043 · And your slow clerk is not in the picture, because the camera looks outside. And it does not replace your branch plan. It only makes it better.
 
 > 1 C: "NOT an advantage: immediate profit ✗ · no plan needed ✗ · audits our own staff ✗"
 
@@ -192,7 +192,7 @@ N044 · A paper gives you four advantages of this analysis, and one of them is f
 
 > 1 C: "Simple and cheap · early warning · quick money · helps with rules → which is NOT an advantage?" · H: 6 s
 
-N045 · The quick money. It is a good sheet of paper, and not a cash machine.
+N045 · The quick money. Not one rupee comes in this month because you looked out of the window.
 
 > 1 C: "NOT an advantage: immediate financial gain"
 
@@ -264,7 +264,7 @@ N061 · Our people, and what they can do. Our money. The building and the machin
 
 > 1 C: "Internal and controllable: people and skills · money · assets and machines · structure · culture · processes"
 
-N062 · So an employee can never sit in PESTEL. For the inside we have other tools, four of them. One is the Value Chain, the biscuits from last time. The others are Core Competencies, GAP analysis, and one that is new today, VRIO.
+N062 · So an employee can never sit in PESTEL. For the inside we have four other tools. The Value Chain you know, from the biscuits. Core Competencies are the few things that we do better than anybody. GAP analysis measures how far we are from where we want to be. And the fourth one is new today, VRIO.
 
 > 1 C: "INTERNAL tools: VRIO · Value Chain · Core Competencies · GAP analysis"
 
@@ -276,13 +276,13 @@ N064 · And VRIO, asks Harsha? Take something that we are proud of, says Ranjani
 
 > 1 C: "Jay Barney's VRIO: Value · Rarity · Imitability · Organisation"
 
-N065 · Is it of value to a customer? Is it rare? Is it hard to copy, or imitate? And are we organised to use it? Value, rare, imitate, organised. You go down like on a staircase, and where you stop, there is your answer.
+N065 · Is it of value to a customer? Is it rare? Is it hard to copy, or imitate? And are we organised to use it? Value, rare, imitate, organised. Think of four steps going down. At the first no, you stop, and that step tells you the answer.
 
 > 1 C: "V Value · R Rarity · I Imitability (costly to copy) · O Organisation (Jay Barney)"
 
-N066 · An ATM is of value. But every bank has one, so you stop at the second question. What does it give us? Nothing special, but without it we are out of the race. That is Competitive Parity.
+N066 · UPI payments are of value, and every customer wants them. But every bank has them, so you stop at the second step. What does that give us? Nothing special, but without it we are out of the race. That is Competitive Parity.
 
-> 1 C: "Valuable, not rare → Competitive Parity"
+> 1 C: "UPI: valuable, not rare → Competitive Parity"
 
 N067 · Now a new thing that is of value, and nobody else has it, but anybody can copy it by winter. Is it worth nothing, then? No. Until winter it is worth a lot. That is a Temporary Competitive Advantage.
 
@@ -292,13 +292,13 @@ N068 · And if you come down to the last step with four times yes, then it stays
 
 > 1 C: "Valuable + Rare + Inimitable + Organised (all 4 YES) = Sustained Competitive Advantage"
 
-N069 · Every bank in Hubballi lets you pay by UPI, and every customer wants it. Where on the staircase do you stop, and what do you get?
+N069 · For two years Mandovi Bank alone in this town had a machine that takes coins from the shopkeepers. They love it. Now any bank can order the same machine from the same firm. Which step gets the first no, and what do we have?
 
-> 1 C: "UPI payments: wanted by all, offered by all → VRIO result?" · H: 7 s
+> 1 C: "Coin machine: loved by shops · only we have it · anybody can order one → first no? result?" · H: 10 s
 
-N070 · At rare. So it is Competitive Parity. We must have it, but nobody comes to us for it.
+N070 · It is of value, and it is rare today. The third step says no, because it is easy to copy. So we have a Temporary Competitive Advantage, and the shopkeepers will not stay for the machine alone.
 
-> 1 C: "Competitive Parity (Valuable, Not Rare)"
+> 1 C: "Valuable ✓ Rare ✓ Costly to imitate ✗ → Temporary Competitive Advantage"
 
 ## Putting inside and outside together: SWOT and TOWS
 
@@ -318,7 +318,7 @@ N074 · Try it on us, says Ranjani. Cheap savings deposits, that is a strength. 
 
 > 1 C: "Bank SWOT: S = proprietary platform / low-cost deposits · W = legacy IT · O = rural digital · T = cyber/fintech"
 
-N075 · It works for any firm. Think of one that builds thinking machines. Its own clever program is a strength. It cannot find enough people who understand the thing, and that is a weakness. A new kind of computer is coming. If the firm can build something new on it, it is an opportunity. If it makes the old program useless, it is a threat.
+N075 · It is not only for banks. Take a firm that writes programs for artificial intelligence. Its own program is a strength. It cannot find enough good engineers, and that is a weakness. A new kind of computer is coming. If the firm can build something new on it, it is an opportunity. If it makes the old program useless, it is a threat.
 
 > 1 C: "Tech SWOT: S = proprietary AI · W = scarce talent · O = new quantum market · T = obsolescence risk"
 
@@ -360,37 +360,37 @@ N084 · Now a five-mark case, and a bus ride down to Kottayam in Kerala. Meenach
 
 > 1 C: "Case: Meenachil Commercial Bank, Kottayam (Parvathi, Gopinath, Faisal)"
 
-N085 · What do they have? Lots of savings and current accounts, the cheap money that every bank dreams of. Customers who have been there since their school days. And an app that needs a minute to open.
+N085 · What do they have? Eight field officers who know every rubber farmer by name, and the farmers wait for them. And three small branches up in the hills that have made a loss for five years.
 
-> 1 C: "Inside Meenachil Bank: strong low-cost CASA & loyal branches · outdated mobile app"
+> 1 C: "Inside: 8 field officers trusted by farmers · 3 loss-making hill branches"
 
-N086 · What is going on around them? Every rubber farmer has a smartphone now. New fintech lenders have come into small loans. And a law asks for a fresh consent from the customer for every digital loan. Faisal has also put last quarter's deposits on the table, target against actual.
+N086 · What is going on around them? City people come to the hills now, and many families want a loan to build a homestay. New fintech lenders have come into small loans. The young people leave the hill villages for good. And it has rained so long, three years in a row, that nobody could tap the rubber trees.
 
-> 1 C: "Outside: booming rural smartphones · fintech entrants · consent law · Table: deposit variance report"
+> 1 C: "Outside: demand for homestay loans · fintechs in small loans · hill villages emptying · 3 years of heavy rain, no rubber tapping"
 
-N087 · Question one. Parvathi draws the four boxes of SWOT. Where does she write the cheap deposits, and where the slow app?
+N087 · Question one. Parvathi draws the four boxes of SWOT. Where does she write the field officers, and where the many families who want a homestay loan?
 
-> 1 C: "1. SWOT: the cheap deposits? · the slow app?" · H: 8 s
+> 1 C: "1. SWOT: the field officers? · the demand for homestay loans?" · H: 8 s
 
-N088 · The deposits are a strength, and the app is a weakness. Both are inside the house. Many people write good deposits under opportunity, only because they sound so good.
+N088 · The officers are a strength. But the demand is an opportunity, and not a strength, however good it sounds. The bank did not make it. It grew outside.
 
-> 1 C: "Q1. (a) Internal Strength · (b) Internal Weakness (both controllable inside)"
+> 1 C: "Field officers = Strength (internal) · demand for homestay loans = Opportunity (external)"
 
-N089 · Question two. Gopinath wants money to repair the app, because of all those farmers with their phones. Which pair of TOWS is he asking for?
+N089 · Question two. The hill branches lose money, and the villages around them are getting empty. So Faisal wants to close two of them and move the people down to the town. Which pair of TOWS is that?
 
-> 1 C: "2. Repair the slow app for the farmers with smartphones → which TOWS pair?" · H: 7 s
+> 1 C: "2. Loss-making hill branches + emptying villages → close two: which TOWS pair?" · H: 8 s
 
-N090 · WO, Mini-Maxi. A weakness inside, and an opportunity outside.
+N090 · A weakness and a threat, so WT, Mini-Mini. You make yourself small on purpose.
 
-> 1 C: "Q2. WO (Mini-Maxi: overcome Weakness using Opportunity)"
+> 1 C: "WT (Mini-Mini): reduce the weakness, avoid the threat"
 
-N091 · Question three. The law about the consent for digital loans. Gopinath says, digital, so it is Technological. Do you agree?
+N091 · Question three. Because of the rain, the rubber farmers cannot pay their instalments. Gopinath writes: Economic factor. Do you agree?
 
-> 1 C: "3. Law on consent for digital loans: Technological?" · H: 6 s
+> 1 C: "3. Three years of heavy rain, no tapping, late instalments: Economic?" · H: 7 s
 
-N092 · No. It touches his computers, but it is a law. So it is Legal, just like Harsha's app.
+N092 · The damage is in money, but the cause is the weather. So it is Environmental, the second E.
 
-> 1 C: "Q3. Legal factor (statutory compliance, NOT Technological)"
+> 1 C: "Environmental (ecological): the CAUSE decides the box"
 
 N093 · Question four. The new fintech lenders give the same small loans as the bank does. Which of Porter's five forces do they bring first?
 
@@ -400,13 +400,13 @@ N094 · The threat of new entrants, and with it the rivalry gets harder. Substit
 
 > 1 C: "Q4. Threat of New Entrants (feeding Industry Rivalry; not Substitutes)"
 
-N095 · Question five. Faisal wants to put his deposit paper, target against actual, into the scanning file. What does Parvathi tell him?
+N095 · Question five. Since January, Gopinath has written down every month how many young people leave each village. He says, now I have finished the forecasting. Has he?
 
-> 1 C: "5. Target against actual: into the scanning file?" · H: 6 s
+> 1 C: "5. Monthly count of people leaving each village: forecasting?" · H: 7 s
 
-N096 · What Ketan told Harsha. That belongs to evaluation and control.
+N096 · No, he is still monitoring. Forecasting begins when he says how many will be gone in three years.
 
-> 1 C: "Q5. No — Evaluation & Control / administrative control"
+> 1 C: "Monitoring = tracking a trend · Forecasting = how strong, and when"
 
 ## Six quick questions on untouched points
 
@@ -418,13 +418,13 @@ N098 · VRIO. The other three stand at the window.
 
 > 1 C: "Q1. VRIO (strictly internal; Sensitivity Analysis is NOT an internal tool)"
 
-N099 · Second. We built a tool that finds good borrowers faster. No other bank has it. But our supplier will sell it to everybody by next year. What does VRIO call that?
+N099 · Second. An old co-operative bank has one thing that customers love, that nobody else has, and that nobody has managed to copy in thirty years. And it is well organised for it. What does VRIO call that?
 
-> 1 C: "Q2. Valuable, rare, but others can have it next year → VRIO result?" · H: 7 s
+> 1 C: "Q2. Four times yes → VRIO result?" · H: 7 s
 
-N100 · A Temporary Competitive Advantage. Use the year well.
+N100 · A Sustained Competitive Advantage. Four steps, and not one no.
 
-> 1 C: "Q2. Temporary Competitive Advantage"
+> 1 C: "Q2. Sustained (sustainable) Competitive Advantage"
 
 N101 · Third. Four words have fallen on the floor: assessing, forecasting, monitoring, scanning. Put them back in order.
 

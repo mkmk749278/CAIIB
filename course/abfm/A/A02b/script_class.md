@@ -206,7 +206,7 @@ N044a · Two were added later. Does a team save for tomorrow or spend today? Lon
 
 > 1 C: "+ Long-Term Orientation · Indulgence vs Restraint · ✗ Span of Control"
 
-N045 · That was the first force. For the second, technology, Harsha points to a pump factory across the road, which borrows from us. Its computer tells it what to order and when. That software is Material Requirements Planning. The short form is MRP, but it is not the price on a packet.
+N045 · That was the first force. For the second, technology, Harsha points across the road to a pump factory, one of our borrowers. Even a small firm like that has a computer now that tells it what to order and when. That software is Material Requirements Planning. The short form is MRP, but it is not the price on a packet.
 
 > 1 C: "Technology: Internet · automation · MRP = Material Requirements Planning · big data"
 
@@ -214,7 +214,7 @@ N045a · Add the Internet and automation, says Ketan. Now that one small factory
 
 > 1 C: "Internet · automation · big data"
 
-N046 · The third force is diversity: people who are not all alike, says Ranjani. Look at the street. Some grow old, some have just come from a village, and the young ones want other things than their fathers. Many no longer care to own a car. They share one. And a bank that lives on car loans must notice that.
+N046 · The third force is diversity: people who are not all alike, says Ranjani, and who change from year to year. Look at the street. Some grow old, some have just come from a village, and the young ones want other things than their fathers. Many no longer care to own a car. They share one. And a bank that lives on car loans must notice that.
 
 > 1 C: "Sociocultural/demographic shifts · millennial car-sharing example"
 
@@ -238,7 +238,7 @@ N050i · So those were the four, says Harsha, and we cannot stop any of them. No
 
 > 1 C: "From outside: globalisation · technology · regulation | We can shape: diversity · ethics"
 
-N050j · And our own Indian banks carry three more worries of their own, says Ranjani. The digital rivals. The compliance work that grows every month. And good people who leave us for a better offer.
+N050j · And Indian banks carry three more worries, says Ranjani. The digital rivals, the compliance work that grows every month, and the good people who leave us for a better offer.
 
 > 1 C: "Indian banks: digital disruption · compliance · talent"
 
@@ -304,7 +304,7 @@ N065 · Neoclassical for informal groups, Harsha answers, and Systems for the en
 
 N066 · Round two, from the previous class and this one: who gave us integration, the win-win way out of a quarrel? And who gave us the zone of indifference?
 
-> 1 C: "Q2 · integration? · zone of indifference?" · H: 8 s
+> 1 C: "Q2 · integration? · zone of indifference?" · H: 10 s
 
 N067 · Follett for integration, and Barnard for the zone of indifference. The clock had Taylor, Fayol and Weber. The family had Mayo and Follett. And you also met Gulick with his four Ps of organising, and Simon, who said that the old principles were only proverbs.
 

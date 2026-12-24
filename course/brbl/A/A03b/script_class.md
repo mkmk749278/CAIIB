@@ -1,6 +1,6 @@
-# A03b · "RBI over everyone: public banks, cooperatives, finance companies" · CLASS EDITION (r2, with cue sheet)
+# A03b · "RBI over everyone: public banks, cooperatives, finance companies" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2, brought to life by Claude; with fresh listeners (24 Dec 2026)** · every past question and fact placed
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, rewritten by Claude · fresh blind listen r1: clarity 8, flow 8.5, exam 9, keep watching 9, points fixed · every past question and fact placed
 - Syllabus: A1.5 — RBI as regulator of banks and NBFCs (what RBI does not do, Lender of Last Resort under s. 18, Trend and Progress report under BR Act s. 36(2), Chapter IIIB entry/reserves/directions, 2019 NBFC enforcement powers, and penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`), plus the group's existing finance company, Kumaradhara Finance.
@@ -15,7 +15,7 @@ N001 · The blue folder lies open in the Puttur office. Kumaradhara Finance, it 
 
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · the blue folder"
 
-N002 · That one is not a bank, she says again. So the red book does not touch it, and the RBI cannot tell us what to do. Mubina asks her to wait for ten minutes.
+N002 · That one is not a bank, she says again. So the red book, the Banking Regulation Act, does not touch it, and the RBI cannot tell us what to do. Mubina asks her to wait for ten minutes.
 
 > 1 C: "'Not a bank, so the RBI cannot touch it'?"
 
@@ -27,7 +27,7 @@ N004 · Two people, says Mubina, and both have the same question without knowing
 
 > 1 C: "Whom does the RBI deal with, and whom not?"
 
-N005 · So first the cousin. Then the finance company, from its birth to the day when somebody else sits in its chairs.
+N005 · So first the cousin. Then the finance company, from the day it opens to the day when the RBI sends its whole Board home.
 
 > 1 C: "1. The RBI and the public · 2. The RBI and the finance company"
 
@@ -141,11 +141,11 @@ N031 · And the big operation takes away the whole Board. An Administrator comes
 
 > 1 C: "Step 3 · s. 45-IE: supersede non-Govt NBFC board up to 5 years + Administrator"
 
-N032 · Five years, asks Vikrant? For a bank I have learnt six months, and twelve in all. Both are right. With a bank, it must go fast, because the whole town has its salary there. With a finance company, the law gives more time.
+N032 · Five years, asks Vikrant? For the Board of a bank I have learnt six months, and twelve months in all. Both are right. With a bank, it must go fast, because the whole town has its salary there. With a finance company, the law gives more time.
 
 > 1 C: "Compare: NBFC s. 45-IE = up to 5 yrs · Bank s. 36ACA = 6 months (max 12 months)"
 
-N033 · If you meet a size of five hundred crore rupees in such a question, leave it alone. That number comes from the insolvency law. The RBI can replace the Board of a small company as well.
+N033 · If you meet a size of five hundred crore rupees in such a question, do not fall for it. That number comes from the insolvency law. The RBI can replace the Board of a small company as well.
 
 > 1 C: "Note: ₹500 crore belongs to IBC NBFC notification, NOT s. 45-IE"
 
@@ -169,7 +169,7 @@ N038 · If your book says up to five lakh there, it is from before twenty ninete
 
 > 1 C: "Updated in 2019: fine ceiling raised from ₹5 lakh to ₹25 lakh"
 
-N039 · For the others, the RBI does not need a court. It can fine them itself. In a grave case it takes ten lakh rupees, or twice the amount of the wrong, whichever is more. And if they go on with it, up to one lakh more for every day.
+N039 · For other wrongs, the RBI does not need a court. It can fine them itself. In a grave case it takes ten lakh rupees, or twice the amount of the wrong, whichever is more. And if they go on with it, up to one lakh more for every day.
 
 > 1 C: "Step 5b · s. 58G(1)(b) graver default: ₹10 lakh or 2× amount + ₹1 lakh/day (old: ₹5L / ₹25k)"
 
@@ -289,15 +289,15 @@ N066 · One year, and twenty-five lakh rupees.
 
 N067 · Now without the folder. Start with the cousin. The RBI has accounts for Governments and banks, and none for him. It lends at the last door. And it writes one report a year, because the red book says so.
 
-> 1 C: "Recall 1: RBI role — no public retail · s. 18 LoLR · BR Act s. 36(2) report" · H: 5 s
+> 1 C: "Recall 1: RBI role — no public retail · s. 18 LoLR · BR Act s. 36(2) report"
 
 N068 · Then the finance company on a good day. A certificate, money of its own, twenty per cent into the reserve, and it reads its letters.
 
-> 1 C: "Recall 2: Ch. IIIB baseline — s. 45H · s. 45-IA · s. 45-IC (20%) · s. 45JA" · H: 5 s
+> 1 C: "Recall 2: Ch. IIIB baseline — s. 45H · s. 45-IA · s. 45-IC (20%) · s. 45JA"
 
 N069 · And on a bad day. Nothing leaves the house for six months. One director goes, and stays away for up to five years. Then the whole Board, also up to five years. Then the plan with the good and the bad part. And at the end the fine, or the prison.
 
-> 1 M: "RBI over Everyone | RBI Role: No public retail banking, s.18 Lender Last Resort, BR s.36(2) annual report | Ch. IIIB Baseline: s.45H banks excluded, s.45-IA CoR & NOF, 30-day Govt appeal, s.45-IC 20% reserve, s.45JA binding directions | NBFC Enforcement: s.45MB 6-mo freeze, s.45-ID 5-yr bar, s.45-IE 5-yr supersession, NBFC pays 3+ committee, s.45MBA Bridge Institutions, s.58B 1-5y & ₹25L, s.58G ₹10L/2x fine" · H: 8 s
+> 1 M: "RBI over Everyone | RBI Role: No public retail banking, s.18 Lender Last Resort, BR s.36(2) annual report | Ch. IIIB Baseline: s.45H banks excluded, s.45-IA CoR & NOF, 30-day Govt appeal, s.45-IC 20% reserve, s.45JA binding directions | NBFC Enforcement: s.45MB 6-mo freeze, s.45-ID 5-yr bar, s.45-IE 5-yr supersession, NBFC pays 3+ committee, s.45MBA Bridge Institutions, s.58B 1-5y & ₹25L, s.58G ₹10L/2x fine"
 
 ## Homework and close
 
@@ -305,6 +305,6 @@ N070 · One small task. Think of a finance company in your own town, the one wit
 
 > 1 C: "Your task: find the RBI certificate of registration on the wall of a finance company"
 
-N071 · Anasuya ties up the blue folder. Then the RBI is above everything, she says, above my bank and above my company. And who is above the RBI? Mubina smiles. And there are others who can write to you as well. Next time we open the rest of the post.
+N071 · Anasuya ties up the blue folder. Then the RBI is above everything, she says, above my bank and above my company. And who is above the RBI? Mubina smiles. And there are others who can write to you as well. Next time we see who else can send you a letter.
 
 > 1 C: "Next time: who is above the RBI, and who else can write to a bank?"

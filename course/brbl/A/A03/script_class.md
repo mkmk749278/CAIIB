@@ -1,6 +1,6 @@
 # A03 · "The Banking Regulation Act, the Twenty Twenty-Five Amendments, and SLR" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **r2, brought to life by Claude; with fresh listeners (24 Dec 2026)** · every past question and fact placed
+- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
 - Syllabus: A1.4 — Banking Regulation Act, 1949 (birth, scope, s. 2, s. 5A), Banking Laws (Amendment) Act, 2025 (substantial interest, 4 nominees, IEPF, PSB auditor pay), charges & NOCs (ss. 14, 14A, 49B, 49C, 50), and SLR (s. 24 ceiling, exclusions, default penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka (Anasuya, Mubina, Vikrant); see `story.md`. Case: Netravathi Mercantile Bank Limited, Thrissur (Salma, Ramnath, Irshad).
@@ -22,9 +22,9 @@ N003 · One, a clause in our own Articles, so that we can go round a rule when i
 
 > 1 C: "1. Our own clause · 2. Loan on unpaid share capital · 3. New name"
 
-N004 · And I still owe you an answer from last time, says Mubina. How much must a bank keep ready in its own hands, besides the money with the RBI? We do that at the end, with two sums.
+N004 · And I still owe you an answer from last time, says Mubina. How much must a bank keep ready in its own hands, besides the money with the RBI? We do that at the end, with a sum.
 
-> 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · at the end: SLR, two sums"
+> 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · at the end: SLR, with a sum"
 
 ## Birth, scope, and supremacy of the nineteen forty-nine Act
 
@@ -72,113 +72,113 @@ N015 · Two. State bonds are approved securities. And the banking policy comes f
 
 > 1 C: "Neither · Approved = Central, State or RBI-specified · Banking policy = RBI"
 
-## The twenty twenty-five amendments: substantial interest, four nominees, IEPF, and auditors
-
-N016 · Now look at the pencil notes in this red book, says Mubina. Somebody has crossed out many lines. In twenty twenty-five Parliament changed this Act, and in things that you do every day at the counter. Your old notes are wrong there, Vikrant.
-
-> 1 C: "Banking Laws (Amendment) Act, 2025 (Act 16 of 2025)"
-
-N017 · The changes did not come on one day. The first set came in August twenty twenty-five, the next in November, and the last in the middle of December. The December one you know already. It is the new fortnight.
-
-> 1 C: "Assent: 15 Apr 2025 · Staged start: 1 Aug 2025 · 1 Nov 2025 · 15 Dec 2025"
-
-N018 · August first. A director sits in the loan meeting, and the borrower is a company in which he owns shares. Is that a problem? If he has ten shares, no. If he owns a good part of it, yes. The law needs a line between the two, and it calls that line substantial interest.
-
-> 1 C: "s. 5(ne) Substantial interest (w.e.f. 1 Aug 2025): spotting close control"
-
-N019 · How do we count? His own shares, plus those of the wife or husband, plus those of a minor child. Together. And the line is two crore rupees, or ten per cent of the company's paid-up capital, whichever is less. Go above it, and he has a substantial interest.
-
-> 1 C: "Company: individual + spouse + minor child > ₹2 crore OR 10% of paid-up capital, WHICHEVER IS LESS"
-
-N020 · If your notes say five lakh, that is the figure of nineteen sixty-eight. It stood for fifty-seven years, until August twenty twenty-five. And for a partnership firm there is no rupee figure at all. There it is simply more than ten per cent of the partners' capital.
-
-> 1 C: "Old 1968 figure: ₹5 lakh (replaced by ₹2 cr on 1 Aug 2025) · Firm: > 10% of total partner capital"
-
-N021 · Mister Nair is on a bank's Board, and a company with fifteen crore of paid-up capital wants a loan. He owns shares of one crore and ten lakh. His wife has fifty lakh, and his minor daughter has twenty lakh. What do they hold together?
-
-> 1 C: "Company: paid-up ₹15 cr · Nair ₹1.10 cr · wife ₹0.50 cr · minor daughter ₹0.20 cr → together?" · H: 7 s
-
-N022 · One crore and eighty lakh. Vikrant is relieved. That is below two crore, he says, so Mister Nair may stay in the room.
-
-> 1 C: "Aggregate: 1.10 + 0.50 + 0.20 = ₹1.80 cr · 10% of 15 = 15 × 10 ÷ 100 = ₹1.50 cr"
-
-N023 · Is Vikrant right? Work out the other half of the rule before you answer.
-
-> 1 C: "₹1.80 cr < ₹2 cr → no substantial interest?" · H: 9 s
-
-N024 · He forgot the ten per cent. Ten per cent of fifteen crore is one and a half crore. That is less than two crore, so that is the line here, and one crore eighty is above it. In fact the family holds twelve per cent. Mister Nair has a substantial interest.
-
-> 1 C: "YES · Way 1: ₹1.80 cr > ₹1.50 cr (lower of ₹2 cr & 10%) · Way 2: 1.80 ÷ 15 × 100 = 12% > 10%"
-
-N025 · November next, and this one stands at your counter every day. Nomination. A father comes with three children. Earlier you had to tell him, choose one. Now he can name up to four people for his deposit.
-
-> 1 C: "BR Act s. 45ZA(1) (w.e.f. 1 Nov 2025): Deposits → up to 4 nominees, SIMULTANEOUSLY or SUCCESSIVELY"
-
-N026 · He can do it in two ways. All together, with a share for each, and the shares must make exactly one hundred per cent. Or one after the other, in a line. When they are named together and one of them dies before the father, only that one share fails. The rest stays good.
-
-> 1 C: "s. 45ZA(1B): Simultaneous shares must total 100% · If 1 dies, only that share becomes ineffective"
-
-N027 · Then he walks to the locker room and wants the same there. Forty per cent of a gold chain for the eldest, asks Vikrant? You see the trouble. Nobody can cut a locker into shares. So for a locker, and for things kept in safe custody, he may also name four, but only one after the other.
-
-> 1 C: "s. 45ZC / 45ZE: Safe custody & lockers → up to 4 nominees, SUCCESSIVELY ONLY (never simultaneously)"
-
-N028 · One after the other means that the second gets his turn only when the first is dead. And if the father forgot to number them? Then the order in which he wrote the names decides.
-
-> 1 C: "s. 45ZG: Successive order — 2nd applies only after 1st dies · Missing order → list order governs"
-
-N029 · Two more changes touch only the public sector banks, State Bank and the nationalised ones. A dividend that nobody collected for seven years no longer sleeps in the bank. It goes to the Investor Education and Protection Fund, and so do shares and bond money after seven unclaimed years.
-
-> 1 C: "w.e.f. 1 Aug 2025 (ss. 15, 18, 20): SBI & nationalised banks transfer unclaimed dividends, 7-yr shares & bonds to IEPF"
-
-N030 · And their auditor? Earlier the RBI fixed his fee, after talking to the Government. Since August twenty twenty-five, the bank fixes it itself.
-
-> 1 C: "w.e.f. 1 Aug 2025 (ss. 16, 17, 19): PSBs themselves fix statutory auditors' remuneration"
-
-N031 · Now two short stories. A partner has put eleven lakh into a firm whose partners together put in one crore. And a widow comes with a locker form that says, my two sons, half and half. What do you say to each?
-
-> 1 C: "Partner: ₹11 lakh of ₹1 crore: substantial interest? · Locker: two sons, half and half: valid?" · H: 10 s
-
-N032 · The partner has a substantial interest, because eleven per cent is more than ten. And the widow must fill the form again: for a locker, first one son, then the other.
-
-> 1 C: "Firm: 11% > 10% → yes · Locker: successive only"
-
 ## Charges on capital and assets, name and Memorandum NOCs, and the no-compensation shield
 
-N033 · Now Anasuya's second plan. Our owners have promised one hundred crore, she says. They have paid sixty. The other forty they will pay when we ask for it. So let us take a loan from another bank today, and give it a right over those forty.
+N016 · So to the second plan. Our owners have promised one hundred crore, she says. They have paid sixty. The other forty they will pay when we ask for it. So let us take a loan from another bank today, and give it a right over those forty.
 
 > 1 C: "Promised ₹100 cr · paid ₹60 cr · unpaid ₹40 cr → a loan against the ₹40 cr?"
 
-N034 · And if we fail next year, asks Mubina, who gets the forty? The other bank, and not our depositors. That money is the last bucket of water when the house burns. So section fourteen says no, without any exception. A charge on unpaid capital is invalid. The RBI itself cannot allow it.
+N017 · And if we fail next year, asks Mubina, who gets the forty? The other bank, and not our depositors. That money is the last bucket of water when the house burns. So section fourteen says no, without any exception. A charge on unpaid capital is invalid. The RBI itself cannot allow it.
 
 > 1 C: "s. 14: ABSOLUTE bar on charging unpaid capital (invalid; even RBI cannot certify)"
 
-N035 · Then on something else, says Anasuya. On everything that the bank owns, whatever it is on that day. That is called a floating charge. Here the law is a little softer. It is possible, but the RBI must first certify in writing that it does not hurt the depositors.
+N018 · Then on something else, says Anasuya. On everything that the bank owns, whatever it is on that day. That is called a floating charge. Here the law is a little softer. It is possible, but the RBI must first certify in writing that it does not hurt the depositors.
 
 > 1 C: "s. 14A(1): Floating charge needs PRIOR written RBI certificate (not detrimental to depositors)"
 
-N036 · And if the RBI says no? Then you have ninety days to appeal to the Central Government, and its word is the last one.
+N019 · And if the RBI says no? Then you have ninety days to appeal to the Central Government, and its word is the last one.
 
 > 1 C: "s. 14A(3)-(4): Appeal against refusal to Central Govt within 90 days (not 30); decision final"
 
-N037 · Her third plan, the new name. Can we just write to the Registrar, as any company does? A bank first needs a letter from the RBI that it has no objection. It is the same when you change the Memorandum of the bank. Without that letter, nobody will even take up your application.
+N020 · Her third plan, the new name. Can we just write to the Registrar, as any company does? A bank first needs a letter from the RBI that it has no objection. It is the same when you change the Memorandum of the bank. Without that letter, nobody will even take up your application.
 
 > 1 C: "s. 49B: Name change needs RBI written NOC · s. 49C: MoA alteration needs RBI written NOC"
 
-N038 · Vikrant thinks of something else. Suppose we have signed with a software firm, and the RBI orders us to stop. The firm loses money. Can it make us pay? No. When a bank obeys such an order, nobody can claim a loss from it. Section fifty protects the bank there.
+N021 · So the RBI can say no to many things, says Vikrant. Suppose we have already signed with a software firm, and the RBI orders us to stop. The firm loses money. Can it make us pay? No. When a bank obeys such an order, nobody can claim a loss from it. Section fifty protects the bank there.
 
 > 1 C: "s. 50: No right to compensation for compliance with statutory orders/directions (ss. 10, 12A, 16, 35A, 35B, 36, 43A, 45)"
 
-N039 · Let us sort Anasuya's papers. One loan is against the unpaid share money. The other is a floating charge over all assets. For which of them does it make sense to write to the RBI? And if the RBI refuses, how long is the door to the Government open?
+N022 · Let us sort Anasuya's papers. One loan is against the unpaid share money. The other is a floating charge over all assets. For which of them does it make sense to write to the RBI? And if the RBI refuses, how long is the door to the Government open?
 
 > 1 C: "Unpaid capital or floating charge: which one can the RBI certify? · Refused: days to appeal?" · H: 9 s
 
-N040 · Only for the floating charge. For the unpaid capital, a letter is a waste of paper. And the door stays open for ninety days.
+N023 · Only for the floating charge. For the unpaid capital, a letter is a waste of paper. And the door stays open for ninety days. So all three plans have a pencil line through them now, and Anasuya pours herself some water.
 
 > 1 C: "Only the floating charge (s. 14A) · 90 days to appeal"
 
+## The twenty twenty-five amendments: substantial interest, four nominees, IEPF, and auditors
+
+N024 · Do not be sad, says Mubina. This book also gives. Look, somebody has crossed out many lines here and written new ones. In twenty twenty-five Parliament changed this Act, and in things that you do every day at the counter. Your old notes are wrong there, Vikrant.
+
+> 1 C: "Banking Laws (Amendment) Act, 2025 (Act 16 of 2025)"
+
+N025 · The changes did not come on one day. The first set came in August twenty twenty-five, the next in November, and the last in the middle of December. The December one you know already: the new fortnight, which took the place of the alternate Fridays.
+
+> 1 C: "Assent: 15 Apr 2025 · Staged start: 1 Aug 2025 · 1 Nov 2025 · 15 Dec 2025"
+
+N026 · August first. A director sits in the loan meeting, and the borrower is a company in which he owns shares. Is that a problem? If he has ten shares, no. If he owns a good part of it, yes. The law needs a line between the two, and it calls that line substantial interest.
+
+> 1 C: "s. 5(ne) Substantial interest (w.e.f. 1 Aug 2025): spotting close control"
+
+N027 · How do we count? His own shares, plus those of the wife or husband, plus those of a minor child. Together. And the line is two crore rupees, or ten per cent of the company's paid-up capital, whichever is less. Go above it, and he has a substantial interest.
+
+> 1 C: "Company: individual + spouse + minor child > ₹2 crore OR 10% of paid-up capital, WHICHEVER IS LESS"
+
+N028 · If your notes say five lakh, that is the figure of nineteen sixty-eight. It stood for fifty-seven years, until August twenty twenty-five. And for a partnership firm there is no rupee figure at all. There it is simply more than ten per cent of the partners' capital.
+
+> 1 C: "Old 1968 figure: ₹5 lakh (replaced by ₹2 cr on 1 Aug 2025) · Firm: > 10% of total partner capital"
+
+N029 · Mister Nair is on a bank's Board, and a company with fifteen crore of paid-up capital wants a loan. He owns shares of one crore and ten lakh. His wife has fifty lakh, and his minor daughter has twenty lakh. What do they hold together?
+
+> 1 C: "Company: paid-up ₹15 cr · Nair ₹1.10 cr · wife ₹0.50 cr · minor daughter ₹0.20 cr → together?" · H: 7 s
+
+N030 · One crore and eighty lakh. Vikrant is relieved. That is below two crore, he says, so Mister Nair may stay in the room.
+
+> 1 C: "Aggregate: 1.10 + 0.50 + 0.20 = ₹1.80 cr · 10% of 15 = 15 × 10 ÷ 100 = ₹1.50 cr"
+
+N031 · Is Vikrant right? Work out the other half of the rule before you answer.
+
+> 1 C: "₹1.80 cr < ₹2 cr → no substantial interest?" · H: 9 s
+
+N032 · He forgot the ten per cent. Ten per cent of fifteen crore is one and a half crore. That is less than two crore, so that is the line here, and one crore eighty is above it. In fact the family holds twelve per cent. Mister Nair has a substantial interest.
+
+> 1 C: "YES · Way 1: ₹1.80 cr > ₹1.50 cr (lower of ₹2 cr & 10%) · Way 2: 1.80 ÷ 15 × 100 = 12% > 10%"
+
+N033 · November next, and this one stands at your counter every day. Nomination. A father comes with three children. Earlier you had to tell him, choose one. Now he can name up to four people for his deposit.
+
+> 1 C: "BR Act s. 45ZA(1) (w.e.f. 1 Nov 2025): Deposits → up to 4 nominees, SIMULTANEOUSLY or SUCCESSIVELY"
+
+N034 · He can do it in two ways. All together, with a share for each, and the shares must make exactly one hundred per cent. Or one after the other, in a line. When they are named together and one of them dies before the father, only that one share fails. The rest stays good.
+
+> 1 C: "s. 45ZA(1B): Simultaneous shares must total 100% · If 1 dies, only that share becomes ineffective"
+
+N035 · Then he walks to the locker room and wants the same there. Forty per cent of a gold chain for the eldest, asks Vikrant? You see the trouble. Nobody can cut a locker into shares. So for a locker, and for things kept in safe custody, he may also name four, but only one after the other.
+
+> 1 C: "s. 45ZC / 45ZE: Safe custody & lockers → up to 4 nominees, SUCCESSIVELY ONLY (never simultaneously)"
+
+N036 · One after the other means that the second gets his turn only when the first is dead. And if the father forgot to number them? Then the order in which he wrote the names decides.
+
+> 1 C: "s. 45ZG: Successive order — 2nd applies only after 1st dies · Missing order → list order governs"
+
+N037 · Two more changes touch only the public sector banks, State Bank and the nationalised ones. A dividend that nobody collected for seven years no longer sleeps in the bank. It goes to the Investor Education and Protection Fund, and so do shares and bond money after seven unclaimed years.
+
+> 1 C: "w.e.f. 1 Aug 2025 (ss. 15, 18, 20): SBI & nationalised banks transfer unclaimed dividends, 7-yr shares & bonds to IEPF"
+
+N038 · And their auditor? Earlier the RBI fixed his fee, after talking to the Government. Since August twenty twenty-five, the bank fixes it itself.
+
+> 1 C: "w.e.f. 1 Aug 2025 (ss. 16, 17, 19): PSBs themselves fix statutory auditors' remuneration"
+
+N039 · Now two short stories. A partner has put eleven lakh into a firm whose partners together put in one crore. And a widow comes with a locker form that says, my two sons, half and half. What do you say to each?
+
+> 1 C: "Partner: ₹11 lakh of ₹1 crore: substantial interest? · Locker: two sons, half and half: valid?" · H: 10 s
+
+N040 · The partner has a substantial interest, because eleven per cent is more than ten. And the widow must fill the form again: for a locker, first one son, then the other.
+
+> 1 C: "Firm: 11% > 10% → yes · Locker: successive only"
+
 ## Statutory Liquidity Ratio: ceiling, exclusions, and default penalties
 
-N041 · So two and a half of my plans are gone, says Anasuya. Then at least answer my old question. We keep three per cent with the RBI. How much more must lie ready, in our own hands?
+N041 · That was for the customers, says Anasuya. Now my old question, please. We keep three per cent with the RBI, the CRR. How much more must lie ready, in our own hands?
 
 > 1 C: "Statutory Liquidity Ratio (SLR) under BR Act s. 24"
 
@@ -198,7 +198,7 @@ N045 · The RBI sends a demand notice, and the bank has fourteen days to pay. If
 
 > 1 C: "s. 24(6) Pay within 14 days (Civil Court decree) · s. 24(8) RBI may waive on written application for sufficient cause"
 
-N046 · And when it is short a third time in a row, it becomes personal. A director, a manager or a secretary who knew it and wanted it so is fined. It is only five hundred rupees, and five hundred more for every further fortnight. The money is small, but the name on the paper is yours.
+N046 · And when it is short a third time in a row, it becomes personal. A director, a manager or a secretary who knew it and let it happen on purpose is fined. It is only five hundred rupees, and five hundred more for every further fortnight. The money is small, but the name on the paper is yours.
 
 > 1 C: "s. 24(7) 3rd consecutive fortnight-end: wilful director/manager/secretary fined up to ₹500 + ₹500 per subsequent fortnight-end"
 
@@ -260,7 +260,7 @@ N060 · Question three. For the second and the third fortnight, what does the ba
 
 > 1 C: "3. Penalty over the Bank Rate from the 2nd fortnight? · After the 3rd: who can be fined?" · H: 10 s
 
-N061 · Five per cent over the Bank Rate, within fourteen days of the demand. And after the third, every director, manager or secretary who knew it and wanted it so.
+N061 · Five per cent over the Bank Rate, within fourteen days of the demand. And after the third, every director, manager or secretary who did it knowingly and wilfully.
 
 > 1 C: "Q3. Bank Rate + 5% · Pay in 14 days · 3rd default: ₹500 + ₹500/fortnight-end for wilful officers"
 
@@ -326,7 +326,7 @@ N075 · The savings scheme of the Government is an exception in the law. The sho
 
 N076 · Now close the red book in your mind too, and answer two things. When does a director have a substantial interest in a company? And how do the nominees of a deposit differ from those of a locker?
 
-> 1 C: "Substantial interest (company) · Deposit vs locker nominations" · H: 12 s
+> 1 C: "Substantial interest (company) · Deposit vs locker nominations" · H: 16 s
 
 N077 · When he, his wife and his minor child together own more than two crore, or more than ten per cent, whichever is less. And four names for both, but shares only for the deposit. For the locker, one after the other.
 

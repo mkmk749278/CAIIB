@@ -1,6 +1,6 @@
 # A02b · "Bank notes, the reserves behind them, and the cash every bank must keep" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **r2, brought to life by Claude; with fresh listeners (24 Dec 2026)** · covers plan steps 4 to 7 (`A1.3` currency issue, minimum reserve system, Second Schedule, CRR rules/rates/2025–2026 calendar, zero interest, penal interest) · Bank Rate = **6.25%** (per `status.md` override, since 4 Dec 2026) · every past question (12/12) and fact (21/21) placed
+- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
 - Syllabus: A1.3 — RBI Act, 1934 (ss. 2(aiv), 22, 22A, 23–29, 31, 33–34, 37–39, 42(1), 42(1A), 42(2), 42(3), 42(6), Second Schedule).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -49,11 +49,11 @@ N009 · Of course a digital note cannot be torn, and you cannot change it for co
 
 > 1 C: "s. 22A: digital bank notes exempt from ss. 24, 25, 27, 28, and 39"
 
-N010 · Anasuya has an idea. Her finance group already has nine thousand customers. Could it print its own slips, she asks, payable to whoever carries them, and use them like money? Mubina shakes her head. A paper that says, pay the bearer on demand, may come only from the RBI, or from the Central Government where the law allows it.
+N010 · Anasuya has listened from the other side of the table, and now she has an idea. Her finance group already has nine thousand customers. Could it print its own slips, payable to whoever carries them, and use them like money? Mubina shakes her head. A paper that says, pay the bearer on demand, may come only from the RBI, or from the Central Government where the law allows it.
 
 > 1 C: "s. 31: no private bearer demand notes or bills"
 
-N011 · But my cheque also says pay to bearer, says Anasuya. Yes, and the law lets it live. Section thirty-one makes an exception for a cheque or a draft drawn on a banker.
+N011 · But my cheque also says pay to bearer, says Anasuya. Yes, and the law allows it. Section thirty-one makes an exception for a cheque or a draft drawn on a banker.
 
 > 1 C: "Proviso to s. 31(1): cheques and drafts on bankers are exempt"
 
@@ -167,7 +167,7 @@ N037 · Be careful with this one, says Mubina. For six weeks, from the middle of
 
 N038 · Let us put it on Anasuya's sheet, with a bigger bank. The NDTL is eighteen thousand crore rupees. How much must it keep on average, and how much at the least on any one day?
 
-> 1 C: "NDTL ₹18,000 cr · CRR 3% · daily minimum 90% → average? daily?" · H: 15 s
+> 1 C: "NDTL ₹18,000 cr · CRR 3% · daily minimum 90% → average? daily?" · H: 20 s
 
 N039 · Three per cent of eighteen thousand crore is five hundred and forty crore. That is the average. Ninety per cent of that is four hundred and eighty-six crore. That is the floor for each day.
 
@@ -203,7 +203,7 @@ N046 · Nothing. Not one rupee. There was a small line in the Act that allowed i
 
 > 1 C: "Zero interest on mandatory CRR (s. 42(1B) omitted in 2006)"
 
-N047 · And if one fortnight we are short, asks Vikrant? Then the bank pays the RBI, says Mubina. And here the Bank Rate comes back, the rate at which the RBI is ready to buy good bills. The penalty is counted from it, and never from the repo rate.
+N047 · And if one fortnight we are short, asks Vikrant? Then the bank pays the RBI, says Mubina. And here the Bank Rate comes back, the rate at which the RBI is ready to buy or rediscount the eligible bills of a bank. The penalty is counted from it, and never from the repo rate.
 
 > 1 C: "s. 42(3): CRR shortfall penalty linked to Bank Rate (NOT repo rate)"
 
@@ -219,9 +219,9 @@ N050 · First the rate: six point two five plus three is nine point two five per
 
 > 1 C: "50 × 9.25 × 15 ÷ (100 × 365) = ₹19,00,684.93 ≈ ₹19.01 lakh"
 
-N051 · Now you. The same bank is short by the same fifty crore in the next fortnight too, again of fifteen days. Which rate, and about how much?
+N051 · Now you, with your calculator. The same bank is short by the same fifty crore in the next fortnight too, again of fifteen days. Which rate, and about how much?
 
-> 1 C: "Next fortnight, short again by ₹50 cr, 15 days → rate? amount?" · H: 20 s
+> 1 C: "Next fortnight, short again by ₹50 cr, 15 days → rate? amount?" · H: 25 s
 
 N051a · The rate is now eleven point two five. The same sum gives about twenty-three lakh rupees. So the RBI pays nothing, and it charges a good deal.
 
@@ -255,13 +255,13 @@ N057 · Yes, for that day. Three per cent of ten thousand crore is three hundred
 
 N058 · Question three. Tejas asks for the provisional Form A, and by which date it must go. What do you tell him?
 
-> 1 C: "Q3: Form A filing deadline for 1st–15th January?" · H: 7 s
+> 1 C: "Q3: Form A filing deadline for 1st–15th January?" · H: 10 s
 
 N059 · There is no provisional form any more. There is one Form A, and it must go within five days after the fifteenth, so by the twentieth of January.
 
 > 1 C: "By 20 January (5 days after fortnight ends)"
 
-N060 · Question four. Raghavendra says, we were only short for one fortnight, so let the interest that the RBI pays us cover the penalty. What is wrong there, and what is the penalty rate?
+N060 · Question four. Raghavendra says, we were only short for one fortnight, so let the interest that the RBI pays us cover the penalty. The Bank Rate is still six point two five per cent. What is wrong there, and what is the penalty rate?
 
 > 1 C: "4. 'RBI's interest will cover it': wrong? · Penal rate, first fortnight, Bank Rate 6.25%?" · H: 10 s
 
@@ -279,7 +279,7 @@ N063 · Not with that number. Scheduled banks stand in the Second Schedule. The 
 
 ## Quick exam-style check
 
-N064 · Back in Puttur, the two notes are still on the table. Five quick ones before you go, says Mubina. First: who can end the life of a series of notes, and who must ask for it?
+N064 · Back in Puttur, the two notes are still on the table. Five quick ones before you go, says Mubina. First: who can say that a series of notes is no longer legal tender, and who must recommend it?
 
 > 1 C: "Q1. Ending the life of a note series: who declares · who recommends?" · H: 7 s
 
@@ -315,7 +315,7 @@ N072 · Fifth, one for the calculator. The NDTL is twenty-four thousand crore ru
 
 > 1 C: "Exam Q5: NDTL ₹24,000 cr · CRR 3% · Daily min 90%?" · H: 20 s
 
-N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. With the ninety-nine per cent of November, you would have a different floor, so the date in the question decides.
+N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. In November the daily floor was still ninety-nine per cent, and the answer would be another one. So always look at the date in the question.
 
 > 1 C: "CRR = ₹720 cr · Daily min (90%) = ₹648 cr"
 

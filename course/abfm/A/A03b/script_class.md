@@ -1,6 +1,6 @@
 # A03b · "Which Business Gets the Money: Portfolio Matrices, Porter, Seven-S, and Eleven Business Models" · CLASS EDITION (r2, with cue sheet)
 
-- Status: **r2, brought to life by Claude; with fresh listeners (24 Dec 2026)** · covers accepted plan steps 5 to 8 (`A03b`) · 10 of 10 past questions and 13 of 13 facts placed · `script_check.py`: PASS (proof and full mapping tables follow in `from_gemini_ABFM_SCRIPT_A03b_r1_part2.md`)
+- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
 - Syllabus: A1.7 (steps 5 to 8) — portfolio matrices (BCG, GE-McKinsey), Porter's generic strategies and Value Chain, McKinsey 7-S Framework, and the 11 ABFM business models.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Kabini Commercial Bank, Tumakuru (Namrata, Mahesh, Farhana).
@@ -22,7 +22,7 @@ N003 · Harsha takes the marker. Forty crore, three units, he says. Thirteen, th
 
 > 1 C: "₹13 cr + ₹13 cr + ₹14 cr?"
 
-N004 · And you would pour a third of it into a leaking boat, says Ketan. He sets down the kettle. So tonight we do three things. We decide who gets the money. We see how a unit beats its rivals. And we look at how different businesses really earn.
+N004 · And you would pour a third of it into a leaking boat, says Ketan. He sets down the kettle. So tonight we do three things. We decide who gets the money. We see how a unit beats its rivals, and what must fit together inside for that. And we look at how different businesses really earn.
 
 > 1 C: "1 Who gets the money · 2 How a unit beats rivals · 3 How a business earns"
 
@@ -52,7 +52,7 @@ N010 · Then it is a Cash Cow, says Ranjani. Low growth, high share. You do not 
 
 > 1 C: "Cash Cows: low growth, high share → generate income to fund other units"
 
-N011 · The box above it is empty for us: high growth and high share. That is a Star. It shines, but it also eats a lot of cash. When its market slows down one day, the Star becomes a Cash Cow.
+N011 · Now a box that is empty for us: high growth, and high share as well. That is a Star. It shines, but it also eats a lot of cash. When its market slows down one day, the Star becomes a Cash Cow.
 
 > 1 C: "Stars: high growth, high share → growth units funded by Cash Cows"
 
@@ -84,15 +84,15 @@ N018 · It asks the same two questions, only wider. How attractive is this whole
 
 > 1 C: "GE-McKinsey: Industry Attractiveness (High/Med/Low) × Business Unit Strength (Strong/Avg/Weak)"
 
-N019 · Where the unit lands, there you read the advice. In the good corner, invest and grow. In the middle, be selective and take your earnings. In the poor corner, harvest what is left, and leave.
+N019 · The box where your unit lands gives you the advice. The best corner is high and strong, and it takes the two boxes that touch it along. There you invest and grow. The worst corner is low and weak, again with its two neighbours. There you harvest what is left, and leave. The three in between run right through the middle: be selective, and take your earnings.
 
-> 1 C: "GE-McKinsey actions: Invest/Grow · Selectivity/Earnings · Harvest/Divest"
+> 1 B: 3 × 3 grid · green: High/Strong + High/Average + Medium/Strong = "Invest and grow" · diagonal = "Selective, earn" · red: Low/Weak + Low/Average + Medium/Weak = "Harvest, leave"
 
 N020 · Now you sit in the boardroom. The slide says: Wealth arm. Industry attractiveness, high. Business strength, average. Whose matrix is on the wall, and is the advice to grow or to leave?
 
 > 1 C: "Wealth arm: industry attractiveness HIGH · business strength AVERAGE → whose matrix? grow or leave?" · H: 9 s
 
-N021 · It is GE-McKinsey, because the words are attractiveness and strength. With growth rate and market share it would be BCG. And high with average still lies in the good corner, so invest and grow.
+N021 · It is GE-McKinsey, because the words are attractiveness and strength. With growth rate and market share it would be BCG. And high with average is one of the two neighbours of the best corner. So invest and grow.
 
 > 1 C: "GE-McKinsey (attractiveness × strength) · High + Average = Invest & Grow"
 
@@ -142,11 +142,11 @@ N032 · That is Focus. You choose one narrow group or one place, and there you a
 
 > 1 C: "Porter Focus: Cost or Differentiation aimed at a narrow niche (e.g., Flux)"
 
-N033 · Porter's Five Forces, the other famous drawing of his, looks at the whole industry. That one belongs to our next class. Today we use his third drawing, from nineteen eighty-five, and it looks inside the firm: the Value Chain.
+N033 · All three of these ways need one thing first, says Ranjani. You must know what each piece of your work costs, and what the customer gets from it. Porter has a tool for that too, from nineteen eighty-five. It looks inside the firm, and it is called the Value Chain.
 
 > 1 C: "Porter's Value Chain (1985) · (Five Forces covered in next class)"
 
-N034 · Why do we need it? Because Harsha still has to find where the cost hides. Porter cuts the work of a firm into nine pieces. Five of them touch the product. Four of them hold up those five.
+N034 · With it, Harsha can find where the cost hides. Porter cuts the work of a firm into nine pieces. Five of them touch the product. Four of them hold up those five.
 
 > 1 C: "Value Chain: 5 Primary Activities + 4 Support Activities → Margin"
 
@@ -154,7 +154,7 @@ N035 · Follow a packet of biscuits. Flour and sugar come in and are stored: Inb
 
 > 1 C: "Primary (1–2 of 5): Inbound Logistics · Operations"
 
-N036 · The packets go out to the shops: Outbound Logistics. Somebody makes you want them: Marketing and Sales. And when a packet is stale, somebody answers your call: Service. These five, in this order, are the Primary Activities.
+N036 · The packets go out to the shops: Outbound Logistics. Then comes the advertisement, and the man who takes the orders: Marketing and Sales. And when a packet is stale, somebody answers your call: Service. These five, in this order, are the Primary Activities.
 
 > 1 C: "Primary (3–5 of 5): Outbound Logistics · Marketing & Sales · After-Sales Service"
 
@@ -184,7 +184,7 @@ N042 · Only the cashier. That is Operations, the service itself. The printers a
 
 ## Checking the bank's internal wiring: McKinsey seven-S
 
-N043 · Ketan has gone quiet. I have seen this before, he says. In my second branch we had a lovely plan. New product, new posters, everything. But nobody had trained the staff, and the manager still shouted at anybody who tried something new. The plan was dead in three months.
+N043 · So we know our units and our costs, says Harsha. Then nothing can go wrong. Ketan has gone quiet. It can, he says. In my second branch we had a lovely plan. New product, new posters, everything. But nobody had trained the staff, and the manager still shouted at anybody who tried something new. The plan was dead in three months.
 
 > 1 C: "Good plan · untrained staff · shouting manager → plan dead in 3 months"
 
@@ -212,11 +212,11 @@ N049 · Now go back to Ketan's dead plan and look for the soft ones. The manager
 
 > 1 C: "4 Soft S (1–2): Style · Staff"
 
-N050 · What those people are able to do: Skills, and nobody had trained them. And under it all, what everybody in the branch believes in: Shared Values. In the drawing it stands in the centre, and the other six are tied to it.
+N050 · What those people are able to do: Skills, and nobody had trained them. And under it all, what everybody in the branch believes in: Shared Values. In the picture of the seven it stands in the centre, and the other six are tied to it.
 
 > 1 C: "4 Soft S (3–4): Skills · Shared Values (at the centre)"
 
-N051 · So the name McKinsey now stands on two drawings on this table. With nine cells, it tells us which unit gets the money. With seven S's, it tells us whether one firm fits together inside.
+N051 · So you have now met the name McKinsey twice. With nine cells, it tells us which unit gets the money. With seven S's, it tells us whether one firm fits together inside.
 
 > 1 C: "GE-McKinsey 9-Cell = SBU portfolio · McKinsey 7-S = internal alignment"
 
@@ -278,7 +278,7 @@ N065 · File seven bets. A medicine company tries a hundred molecules. Most of t
 
 > 1 C: "Model 7: Blockbuster (patents/copyrights, few star hits, e.g., pharma, films)"
 
-N066 · Four files are left. Ranjani puts two things on the table, a razor and a mug with a cartoon mouse on it.
+N066 · Four files are left, and Ranjani takes eight and nine together. She puts two things on the table, a razor and a mug with a cartoon mouse on it.
 
 > 1 C: "Files 8 to 11 · a razor · a cartoon mug"
 
@@ -290,15 +290,15 @@ N068 · And the mouse? One drawing, many years ago. The mouse alone may bring in
 
 > 1 C: "Model 9: Profit Multiplier (concept/IP synergy across lines, e.g., Walt Disney)"
 
-N069 · So look at what comes after the first sale, says Ketan. With the razor, it is always the same refill for the same handle. With the mouse, it is every time a new product.
+N069 · So look at what comes after the first sale, says Ketan. With the razor, it is always the same refill for the same handle. With the mouse, it is a new product every time.
 
 > 1 C: "Multi-component (hardware + refill) vs Profit Multiplier (IP synergy across lines)"
 
-N070 · File ten is a small firm that makes software for goldsmiths only. The giants looked at that market and found it too small. So it has the field for itself, and the field is growing. That is the Entrepreneurial Model.
+N070 · File ten is a small firm that makes software for goldsmiths only. The giants looked at that market and found it too small. So it has the field for itself, and the field is growing fast. That is the Entrepreneurial Model. With Porter, you chose a small group to beat your rivals there. Here, there are no big rivals yet.
 
 > 1 C: "Model 10: Entrepreneurial (specialized niche unattractive to large rivals)"
 
-N071 · And the last file gives its product away, or nearly so, until every office uses it and nobody can work without it. Now it is the standard. Then it earns, on the better version. That is the De Facto Industry Standard Model.
+N071 · And the last file gives its product away, or nearly so, until every office uses it and nobody can work without it. Now it is the standard. Then it earns, on the better version. That is the De Facto Industry Standard Model. De facto means that no law made it the standard. People simply use it.
 
 > 1 C: "Model 11: De Facto Industry Standard (free/cheap base → high-margin upgrades)"
 
@@ -346,7 +346,7 @@ N081 · For this desk, Farhana wants to train six officers, and Mahesh wants to 
 
 N082 · Question three. What is wrong with his remark? Name the two activities as Porter does.
 
-> 1 C: "3. Training officers · ordering software: 'primary'? Name both activities" · H: 8 s
+> 1 C: "3. Training officers · ordering software: 'primary'? Name both activities" · H: 12 s
 
 N083 · Neither is primary. The training is Human Resource Management. Ordering the software is Procurement. Both are support. The visit to the officer's house, that is the primary part.
 
@@ -378,7 +378,7 @@ N089 · The Efficiency Model. With the Time Model, it would have been there firs
 
 ## Six quick exam questions
 
-N090 · The kettle is empty, but Ranjani has six short ones left. First. A bank cuts its fees to the lowest in town, and its costs stay as they were. Is that cost leadership?
+N090 · Back to Hubballi. The kettle is empty, but Ranjani has six short ones left. First. A bank cuts its fees to the lowest in town, and its costs stay as they were. Is that cost leadership?
 
 > 1 C: "Q1. Lowest fees, same costs → cost leadership?" · H: 5 s
 
@@ -386,7 +386,7 @@ N091 · No, it is only a low price. Cost leadership begins with the cost.
 
 > 1 C: "Q1. Low price without low cost destroys margin"
 
-N092 · Second. A customer pays one hundred rupees for a thing, and it cost the firm seventy to make and to sell it. What does Porter call the thirty?
+N092 · Second. A customer pays one hundred rupees for a lamp. To make it and sell it, the firm spent seventy. What does Porter call the thirty?
 
 > 1 C: "Q2. Value ₹100 − cost ₹70 = ₹30 → Porter's word?" · H: 5 s
 
@@ -394,17 +394,17 @@ N093 · The Margin: the value created, minus the cost of creating it.
 
 > 1 C: "Q2. Margin = Value Created − Cost of Creating Value"
 
-N094 · Third. Strategy, Structure, Economy, Staff. Which one does not belong to the Seven-S Framework?
+N094 · Third. Structure, Style, Skills, Staff. Head office can change one of these four on paper tomorrow morning. Which one?
 
-> 1 C: "Q3. Strategy · Structure · Economy · Staff → which one is NOT in 7-S?" · H: 6 s
+> 1 C: "Q3. Structure · Style · Skills · Staff → which one is a hard S?" · H: 6 s
 
-N095 · Economy. It does not begin with S, and it is not inside the firm. Peters, Waterman and Phillips kept to what the firm can change itself.
+N095 · Structure. It is a hard S. The other three live in people, and they take time.
 
-> 1 C: "Q3. Peters, Waterman, Phillips · Strictly internal (no external PESTLE)"
+> 1 C: "Q3. Structure (hard) · Style, Skills, Staff (soft)"
 
 N096 · Fourth. A software for reading documents is free, and by now every office in the country uses it. The company earns on the version that can also edit. Which model?
 
-> 1 C: "Q4. Free reader used everywhere → earns on the paid version: which model?" · H: 6 s
+> 1 C: "Q4. Free reader used everywhere → earns on the paid version: which model?" · H: 9 s
 
 N097 · The De Facto Industry Standard Model.
 
@@ -436,14 +436,14 @@ N103 · Strategy, Structure, Systems. And the boxes: Star, Cash Cow, Question Ma
 
 > 1 C: "3 Hard S: Strategy, Structure, Systems · BCG: Stars, Cash Cows, Question Marks, Dogs"
 
-N104 · On Ranjani's sheet, the forty crore has found its way. The square said who gets it. Porter said how to fight, and where in the chain the cost hides. The seven S's said whether we are ready inside. And eleven loan files showed how money comes in.
+N104 · On Ranjani's sheet, the forty crore has found its way. The four boxes said who gets it. Porter said how to fight, and where in the chain the cost hides. The seven S's said whether we are ready inside. And eleven loan files showed how money comes in.
 
 > 1 M: centre "A03b: Strategy Execution & Business Models" · "Portfolio Matrices: BCG 4-Cell (Growth vs Share: Stars, Cash Cows, Question Marks, Dogs) · GE-McKinsey 9-Cell (Industry Attractiveness × Business Strength)" · "Porter Competition: Cost Leadership (Walmart), Differentiation (Starbucks), Focus (Flux), Stuck in the Middle · Value Chain (5 Primary + 4 Support, Margin = Value − Cost)" · "McKinsey 7-S (Internal): 3 Hard (Strategy, Structure, Systems) · 4 Soft (Style, Staff, Skills, Shared Values at centre)" · "11 Business Models: Solution Providing, Profit Pyramid, Switchboard, Advertisement · Time vs Efficiency · Blockbuster · Multi-component (Razor-Blade) vs Profit Multiplier (Disney) · Entrepreneurial · De Facto Standard"
 
-N105 · Take one shop that you pass every day. Which of the eleven models does it live on? A petrol pump, a mobile shop, a coaching centre. You will be surprised how many of them sell the razor cheap.
+N105 · Take one shop that you pass every day. Which of the eleven models does it live on? The mobile shop, the printer man, the coaching centre. You will be surprised how many of them sell the razor cheap.
 
 > 1 C: "Your task: one shop on your way → which of the 11 models?"
 
-N106 · Harsha folds the sheet, and then he stops. On his phone there is news: a new law on customer data, and our payments app needs a fresh consent from everybody. That was in none of our boxes, he says. No, says Ranjani, and opens the window. It comes from out there, and that is where we go next time.
+N106 · Harsha folds the sheet, and then he stops. On his phone there is news: a new law on customer data, and our loan app needs a fresh consent from everybody. That was in none of our boxes, he says. No, says Ranjani, and opens the window. It comes from out there, and that is where we go next time.
 
 > 1 C: "Next: Environmental Analysis (PESTEL & Porter's Five Forces)"
