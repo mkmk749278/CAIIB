@@ -40,7 +40,7 @@ for i in sorted((x for x in G if x in ids), key=key) + sorted(x for x in G if x 
         out.append(dict(qid=f"{i}-{g['n']}", syllabus_id=i, question=b['question'], numbers_given=b['numbers_given'], printed_answers=' // '.join(sorted({r['claimed_answer'] for r in W} - {'not given', ''})), times=len(W), sources=len({r['source_url'] for r in W}), cycles=' '.join(c.replace(' ', '_') for c in cy), source_url=b['source_url'], batch=g['batch']))
 w = csv.DictWriter(open(R + 'recalls/bank.csv', 'w', encoding='utf-8'), fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
 F = []; seen = set()
-for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_*')):
+for f in sorted(glob.glob(R + f'inbox/*_{S.upper()}_*')):
     if 'RECALLS' in f or 'LINKS' in f: continue
     H = None
     for l in open(f, encoding='utf-8').read().replace('\r', '').split('\n'):
@@ -53,7 +53,7 @@ for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_*')):
         d = dict(zip(H, r)); p = d.get('point') or d.get('formula_or_point') or ''; k = (m[1], re.sub(r'\W+', '', p.lower())[:90])
         if not p or k in seen: continue
         seen.add(k); src = ' '.join(x for x in (d.get('source') or d.get('source_url') or d.get('document') or '', d.get('section', '')) if x)
-        F.append(dict(syllabus_id=m[1], point=(d['name'] + ': ' if d.get('name') else '') + p, source=src, quote=d['quote'].strip('`"'), other=d.get('other_version', ''), trap=d.get('trap') or d.get('common_mistake') or '', file=f.split('gemini_')[1][:-3]))
+        F.append(dict(syllabus_id=m[1], point=(d['name'] + ': ' if d.get('name') else '') + p, source=src, quote=d['quote'].strip('`"'), other=d.get('other_version', ''), trap=d.get('trap') or d.get('common_mistake') or '', file=re.sub('^gemini_', '', os.path.basename(f))[:-3]))
 F.sort(key=lambda d: key(d['syllabus_id'])); c = collections.Counter(d['syllabus_id'] for d in F); k = lambda d: (d['syllabus_id'], re.sub(r'\W+', '', d['point'].lower())[:200])
 fix = {}
 try: fix = {r['fid']: r['first_words'] for r in csv.DictReader(open(R + 'fact_fixes.csv', encoding='utf-8'))}
