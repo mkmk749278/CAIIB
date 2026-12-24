@@ -1,16 +1,25 @@
 lesson,title,syllabus_ids
-A01,What makes a bank a bank; what it offers,A1.1 A1.8 A1.9
+A01,What makes a bank a bank,A1.1 A1.8 A1.9
+A01b,"What a bank offers: deposits, certificates, services",
 A02,Banker and customer: how many relationships in one passbook,A1.2 A1.3 A1.4 A1.5 A1.6 A1.7
-A03,"Dirty money: PMLA, FATF, FIU reports",A2.1 A2.2 A2.3 A2.4 A2.5 A2.6 A2.7 A2.8 A2.9 A2.10 A2.11 A2.12 A2.13
-A04,KYC: knowing who stands at the counter,A3.1 A3.2 A3.3 A3.4 A3.5
-A05,"Opening accounts for people; joint accounts; current accounts, LEI",A4.1 A4.3 A4.4 A4.5 A5.5
-A06,"Accounts of firms, companies, trusts, minors and others",A4.2
+A03,"Dirty money: the law, KYC policy, who is responsible",A2.1 A2.2 A2.3 A2.4 A2.5 A2.6 A2.7 A2.8 A2.9 A2.10 A2.11 A2.12 A2.13
+A03b,"Reports to the FIU, sanctions and secrecy",
+A04,"KYC: the papers, and who is checked",A3.1 A3.2 A3.3 A3.4 A3.5
+A04b,"KYC: small accounts, the central registry, watching the account",
+A05,Opening accounts for people,A4.1 A4.3 A4.4 A4.5 A5.5
+A05b,Joint accounts,
+A06,"Accounts of firms, LLPs and families (HUF)",A4.2
+A06b,"Accounts of companies, trusts and societies",
 A07,Deposits and the interest on them,A5.1 A5.2 A5.3 A5.7
-A08,"Nominee, sleeping accounts, and orders from outside (garnishee, attachment)",A5.4 A5.6 A5.8 A5.9 A18.3
-A09,"Cash, its safety, and service at the branch",A6.3 A6.4 A17.1 A17.2 A17.3 A17.4 A17.5 A17.6 A17.7 A17.8
+A08,Sleeping accounts and nominees,A5.4 A5.6 A5.8 A5.9 A18.3
+A08b,Court and tax orders on an account,
+A09,"Cash, fake notes and the vault",A6.3 A6.4 A17.1 A17.2 A17.3 A17.4 A17.5 A17.6 A17.7 A17.8
+A09b,Service at the branch,
 A10,"Mandate, power of attorney, lien, set-off, appropriation",A7.1 A7.2 A7.3 A7.4 A7.5 A18.4
-A11,FEMA: money in and out of India,A8.1 A8.2 A8.3 A8.4 A8.5 A8.6
-A12,Accounts and assets of NRIs,A9.1 A9.2 A9.3 A9.4 A9.5 A9.6 A9.7 A9.8
+A11,FEMA and travel money,A8.1 A8.2 A8.3 A8.4 A8.5 A8.6
+A11b,"Money in and money out: MTSS, LRS, Nepal",
+A12,Accounts of NRIs,A9.1 A9.2 A9.3 A9.4 A9.5 A9.6 A9.7 A9.8
+A12b,"What an NRI may send, buy and invest",
 A13,"Foreign currency accounts, property abroad, FCRA",A10.1 A10.2 A10.3 A10.4 A10.5 A10.6
 A14,"Negotiable instruments: note, bill, cheque, endorsement, crossing",A12.1 A12.3 A12.6 A12.7
 A15,"The paying banker: pay, refuse, dishonour, forgery",A12.2 A12.4 A12.8 A12.9 A13.1 A13.2 A13.3 A13.4 A13.5
@@ -22,7 +31,8 @@ A20,Financial inclusion: the bank goes to the village,A16.1 A16.2 A16.3 A16.4
 A21,"Secrecy, care, complaints and the Ombudsman",A18.1 A18.2 A18.5 A18.6 A18.7 A19.1 A19.2 A19.3 C7.13
 A22,"Consumer Protection Act: rights, councils, authority, commissions",A20.1 A20.2 A20.3 A20.4 A20.5 A20.6 A20.7 A20.8 A20.9 A20.10
 A23,"Consumer Protection Act: complaint, appeal, mediation, product liability",A20.11 A20.12 A20.13 A20.14 A20.15 A20.16 A20.17 A20.18
-A24,Right to Information,A21.1 A21.2 A21.3 A21.4 A21.5 A21.6 A21.7 A21.8 A21.9 A21.10 A21.11 A21.12 A21.13
+A24,"Right to Information: who may ask, and what",A21.1 A21.2 A21.3 A21.4 A21.5 A21.6 A21.7 A21.8 A21.9 A21.10 A21.11 A21.12 A21.13
+A24b,"Right to Information: time, appeal, commissions, penalty",
 B01,"Lending: principles, borrowers, kinds of credit",B1.1 B1.2 B1.3 B1.5 B1.6 B1.7
 B02,Appraisal; working capital facilities; term loans,B1.4 B2.1 B2.2 B2.3 B2.5
 B03,How much working capital: the sums,B2.4
