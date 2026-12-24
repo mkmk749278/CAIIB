@@ -1,0 +1,150 @@
+<title>A06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Chapter 1 · Vision, mission, and objectives at the top of the plan + Chapter 2 · Standing plans for work that repeats every week + Chapter 3 · Single-use plans for one-time events + Chapter 4 · Introducing Management by Objectives (N001–N046)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N046", "text": "Harsha has not slept well. The target sheet is still in front of him. New savings and current accounts this quarter, four hundred. He has never sold four hundred of anything in his life. Who decided this, he asks once more. Ranjani looks at the sheet. Somebody in Panaji, she says, who has never seen you. And honestly, I wanted to send the same kind of sheet to all my branches tomorrow. Forty of them. Ketan puts down his newspaper. Then let me first show you what this sheet is a part of, he says. You still have the binder from last time. Inside there are not ninety pages of one thing. There are different kinds of paper, and each does another job. He opens the first page. In big letters it says: the bank that every family in northern Karnataka trusts first. Harsha laughs. And how do I do that on Monday morning? You cannot do that on a Monday, says Ketan. It is a dream, one or two sentences long. Why are we here at all, and what do we want to be one day? There is no product in it and no number, and there need not be. This is the vision. Under it is a second sentence, and it is already closer to the ground. We serve families and small shops, with savings, with home loans, and with people who come to the door. Now you know who the customers are, and what we give them. This is the mission. Many big companies mix the two on their websites, he says. In the exam you keep them apart. If it only dreams, it is the vision. If you hear a product or a customer, it is the mission. And then comes the line that made you lose your sleep. Four hundred accounts by the thirty-first of March. It has a number and a date. That is an objective. So the whole binder wants to arrive there. The dream is turned into numbers, and every other paper only helps to reach them. If the paper asks for the core of a plan, the thing that all the rest wants to achieve, it is the objective. Around it you find the values of the bank. You find a time schedule. And you find the SWOT sheet, which you know from the third class, strong and weak, chance and danger. And the doing itself, asks Harsha? When I go out and open the accounts, that must be the most important part of the plan. It is the most important thing in the bank, says Ketan. But it is not part of the plan. A map does not walk. Doing the plan comes afterwards. So when the question is, which of these is not a component of planning, look for the one where somebody already runs. And what about a forecast? You make it before you plan. It feeds the plan with its best guess, so it belongs to the planning side. A bank writes on its wall: to be at the side of every farmer. Its neighbour writes: we give crop loans and tractor loans to small farmers in Bidar. Which is the vision and which is the mission? And how do you see it? The first is the vision. It only dreams. In the second you hear a product and a customer, so it is the mission. Ketan now makes two heaps out of the binder. On the left he puts everything that we use again and again. On the right he puts what we use once and then throw away. The books say standing plans and single-use plans. Take the left heap. He pulls out a page and reads. A good old customer has a cheque that comes back. The manager may drop the charge, if he thinks that it is right. Now, Harsha, what kind of paper is this? One that lets him think for himself, says Harsha. Yes, and that is a policy. It shows you the direction and leaves you some room for your own judgement. The next page. Nobody opens the cash vault alone. Two people, two keys. And what if one of them is late, and the customers are waiting? Then the customers wait. That is a rule. There is nothing to think about. In the paper, these two change clothes with each other very often. Ask only one thing. May I use my head here? If yes, it is a policy. If not, it is a rule. Between them lie two others. How does a home loan go through our bank? First the papers of the customer, then the visit to the house, then the lawyer, then the sanction letter. One after the other, always the same. This chain is a procedure. And now look at only one link of the chain, the visit to the house. There is a printed sheet which says how you do it. Two photos from the street, one from the back, and measure the front room. One step, done in one standard way. That is a method. So the procedure is the whole recipe, and the method is how you cut the onion. A new circular lies on the counter. In it are three sentences. Never tell anybody your password. To close an account, first check the form, then take back the cheque book, then pay out. Senior citizens may be served first, if the officer thinks it right. Name the three. A rule, a procedure, and a policy. Now the right heap, the things that live only once. There is a loan camp for farmers in Navalgund next month. When it is over, nobody opens this paper again. If it is something big, with many tasks and many people and its own money, it is called a programme. Think of Kisan Credit Cards for the whole district. A smaller piece of it, with one clear end, is a project. The one camp in Navalgund, for example. And the third is the budget. That is the plan written in money. So much comes in, and so much goes out. But we make a budget every year, says Harsha. So it belongs in the left heap. It sounds like that, says Ketan. But this year's budget is dead on the last day of March, and next year you write a new one. So it goes to the right. And it works twice. In April it tells you what you may spend. In October you put the bills next to it, and it tells you whether you have done it. So it is a plan and a control in one. Sort these for me, left or right. The rule about the two keys. The budget for this year. The steps for a home loan. The camp in Navalgund. The keys and the steps go to the left. The budget and the camp go to the right. Ketan closes the binder. So your four hundred is an objective, he says. And there is nothing wrong with that. But it came from above like rain, and you only got wet. There was once a professor who thought about exactly this. Peter Drucker, in nineteen fifty-four, in a book with the name The Practice of Management. He said, do not give people targets. Sit down with them, and agree on targets. This is called Management by Objectives, or MBO. The one above and the one below set clear goals together. Then they do the work. And later they look together at what has come of it, and they measure it with the same goals. Is it a way to plan or a way to control? Both. But if you may tick only one main purpose, take the planning of goals. For Drucker it was even more than a tool. He called it a whole philosophy of managing. The top gives the direction, and the unit still decides something for itself. Later another writer, Edward Schleh, gave it another name, management by results. I like it, says Ranjani. No sheet goes out tomorrow. Tomorrow I drive to Kundgol instead, and Harsha comes with me. In Kundgol the branch manager is Vaishali. She has already heard about the four hundred, and her tea is not very warm. Ranjani does not take out any sheet. She says, the bank wants more small savings this year, because they are cheap money. That is our goal, all of us. Then she explains what that means for a small branch, until Vaishali nods. And then she asks a question that nobody from the regional office has ever asked here. How many can you do? Vaishali thinks for a while. Two hundred and fifty, she says. The school here has six hundred children, and none of them has an account. But I need one more person at the counter in June. They write it down together. Two hundred and fifty, by the thirtieth of June, and one person more. In the middle of May, Ranjani calls. How many are there? Ninety. What is in the way? The headmaster. So they go to see him together, now, and not in July when it is too late. And at the end of June they sit down again, with the paper from the first day. Two hundred and sixty. Ranjani says well done in front of everybody, and it goes into Vaishali's yearly report as well. What you have just watched is the thing that the paper asks more than anything else in this class. The five steps of MBO, in the right order. Look back to Kundgol with me. First, the bank said what it wants. That is the goal of the organisation. Then Ranjani explained it to Vaishali. Then she asked, and Vaishali set her own goal. Telling comes first, and asking comes second. These are two steps, and people often forget one of them. Then the call in May, to watch the progress. And in the end, June, to judge it and to reward it. Some books cut the same cake in other places. They put the telling and the asking together, and they make the action plan a step of its own. It does not matter. Goals always stand at the beginning, and the reward always stands at the end."}]}, {"file": "part_2.mp3", "section": "Chapter 5 · The five-step MBO process in order + Chapter 6 · Action planning, SMART goals, and periodic reviews + Chapter 7 · Limitations of MBO in real banks + Chapter 8 · Case study: Vedavati Commercial Bank, Davangere + Chapter 9 · Five exam-style questions on points not yet checked (N047–N097)", "turns": [{"speaker": "Teacher", "first": "N047", "last": "N097", "text": "Another regional head does it like this. She sets the goals of the region. In the second week she begins to monitor everybody. What did she jump over? She told nobody, and she asked nobody. To communicate the goals, and to let the people take part. In the car back to Hubballi, Harsha has a question. What if Vaishali is transferred in May? Then the two hundred and fifty stay in Kundgol, says Ranjani. We did not write them for Vaishali. We wrote them for the chair of the branch manager. In MBO, a goal belongs to the position and not to the person. And you do not write a goal for every small thing. You choose the few areas in which this chair must bring a result. These are called Key Result Areas, KRA for short. In Kundgol, deposits and recovery. And what do I gain, asks Ranjani, half to herself? I drive around the whole day. You gain that forty people now decide for themselves what you decided for them before, says Harsha. And everybody knows what he answers for. That leaves you time for the big questions. Was two hundred and fifty a good goal? There is a small test for that with five letters. SMART. The word became known through George Doran in nineteen eighty-one. Hold it against the paper from Kundgol. Savings accounts, and not simply more business. That is specific. Two hundred and fifty, you can count them. That is measurable. She can do it, because there is the school. That is achievable. It fits what the bank wants, the cheap money. That is relevant. And it has a date, the thirtieth of June. That is time-bound. With two letters you must be generous. For R, your banking book writes realistic. For T, it writes timely. Both are right. And in Doran's own first paper, the A was assignable. That means, somebody's name stands next to it. But S is always specific. They ask for this one letter again and again, and it never changes. And the goal alone brings no children to the counter. They also needed a plan of action. How do we do it? Who does it? With what? And when? The way, the person, the means, the dates. Somebody tells his team, we must improve the service. How would you make it SMART? Give it a number and a date. For example like this. Our customers give us seven point two out of ten today. In one year we want eight. And for the team it becomes something for every day: each letter of a customer gets an answer within two working days. And then somebody must look at it on the way. Every three months, or six, or twelve. Not to shout at people. To help early, and to see whether the goal itself still makes sense. If nobody ever looks, the best MBO dies in a drawer. So everything is fine now, says Harsha. Ketan smiles into his tea. In June he went with Ranjani to another branch. The young manager there said yes to everything. Three hundred? Yes, madam. Four hundred? Yes, madam. He was afraid, says Ketan. She is the regional head, and he has been a manager for five weeks. When your chief sits in front of you, you do not speak quite openly. That is the first weakness of MBO. And how free is he really? The bank's own goal is already fixed above him. His must fit into it. If it is too high, people give up. If it is too low, they fall asleep. Then there is a danger that you know from the sales counter. What you can count wins. So everybody runs after the accounts of this quarter, and nobody asks whether the customers will still be here in five years. And it costs time, and a lot of paper. And for some people you do not find any number. What will you count for the lawyer in the head office? The letters that he writes? But if somebody says, a weakness of MBO is that the people below have no say, do not tick it. That they have a say is the whole idea. Now a five-mark case in Davangere, at the Vedavati Commercial Bank. Pavithra runs the branch, and Lalitha looks after the customers. Head office has just sent a sentence for the wall. The first friend of every small business in the middle of Karnataka. Three papers lie on Pavithra's table. One says that she may renew a small limit, if she finds the cash flow healthy. One is a checklist with seven steps for each loan file. And one says that nobody goes into the vault with only one key. Before Deepavali there will be a big drive for small shops, once, with its own money. And with Lalitha she has agreed on the deposits and the recovery for this quarter. In the middle of it they want to sit down again. Question one. The sentence for the wall. Vision or mission? A vision. There is no product in it, and no way how to do it. Question two. The renewal of the limit, and the vault. Which is the policy and which is the rule? The renewal is a policy, because Pavithra has to judge. The vault is a rule. Question three. In step three of the checklist, there is one fixed way to check who the customer is. What do you call this one fixed way? And what is the whole checklist? The one step is a method. All seven together are a procedure. Question four. The drive before Deepavali, and the money for it. In which heap, and what are their names? Single-use. The drive is a programme, and the money is a budget. Question five. What is it called, what Pavithra does with Lalitha? And why do they sit down in the middle of the quarter? Management by Objectives. And they meet so that they can still correct something, and see whether the goal still makes sense. Back in the regional office it is evening, and Ketan has five more before the bus goes. One. Who brought MBO into the world, with which book? And who called it management by results? Drucker, with The Practice of Management, in nineteen fifty-four. And Schleh. Two. Somebody shows you a system and says that it is MBO. There are clear goals. They have a date. And people hear how they are doing. What is missing? That they had a say, the participation. Without it, the clear goals, the date and the feedback are still not MBO. Three. A plan says, give out nine hundred loans by December. What is this part of a plan called? And is giving out the loans also a part of the plan? It is an objective. And giving them out is the doing, not the plan. Four. The S in SMART. Specific, simple, or strategic? Specific, whichever book you hold. And five. You want to turn a goal into action. The way, the person, and then two more. Which? The means, and the dates. Now look away from the screen and go once through the binder. What stands on the first pages? What lies in the left heap, and what in the right one? A dream, a mission, and the objectives. On the left the policy, the procedure, the method and the rule. On the right the programme, the project and the budget. And Kundgol, from the first tea to the end of June? She had a goal, she explained it, and she asked for Vaishali's own. She called in May. And in June she said well done. Take any circular in your branch and read one sentence of it slowly. May you use your head there, or not? Then you know what it is. Harsha tears up the sheet with the four hundred. Ranjani writes a new one with him, and this time he says the number. He is a little proud of it. Then the phone rings, and it is Vaishali, and behind her voice there is a noise like a river. It is raining here since the night, she says. The school is closed, and the road is gone. None of this was in our plan. And that is where we go on next time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

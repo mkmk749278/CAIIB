@@ -47,6 +47,7 @@ own = pathlib.Path(f'course/{S}/greetings.md'); first = pathlib.Path(f'course/{S
 if own.exists(): (d / 'greetings.md').open('a', encoding='utf-8').write('\n' + own.read_text(encoding='utf-8'))
 if first.exists() and 'LOCKED' in first.read_text(encoding='utf-8')[:900]: shutil.copy(first, d / 'model_script.md')
 if more.exists(): (d / 'SCRIPT_RULES.md').open('a', encoding='utf-8').write(more.read_text(encoding='utf-8'))
+if (ba := pathlib.Path(R + 'tasks/BEFORE_AFTER.md')).exists(): shutil.copy(ba, d / 'before_after.md')
 t = open('tools/research/script_task.md', encoding='utf-8').read()
 for a, b in dict(NAME=name, RND=rnd, LES=les, TITLE=title, PAPER=PAPER, NF=len(f), NQ=len(q), STEPS=f'**Only steps {steps[0]} to {steps[1]}**: the other steps are the neighbour class.' if steps else '').items(): t = t.replace('{' + a + '}', str(b))
 open(R + f'tasks/task_{name}_{rnd}.md', 'w', encoding='utf-8').write(t); print(name, len(f), 'facts', len(q), 'questions', 'plan', (d / 'plan.md').stat().st_size)

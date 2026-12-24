@@ -1,6 +1,6 @@
-# A03 · "Where Should This Region Be in Ten Years: Strategic Direction, Process, Levels, and Grand Moves" · CLASS EDITION (r1, with cue sheet)
+# A03 · "Where Should This Region Be in Ten Years: Strategic Direction, Process, Levels, and Grand Moves" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written to `SCRIPT_RULES.md`, `story.md`, `status.md`, and `plan.md` (Steps 1 to 4 only; Steps 5 to 8 belong to A03b) · 47 of 47 past questions and 18 of 18 Steps 1–4 facts placed in spoken lines (2 facts in `facts.csv`, `A1.6f9` and `A1.7f32`, belong to A03b and are noted in part 2) · part 2 (`from_gemini_ABFM_SCRIPT_A03_r1_part2.md`) follows.
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1 8/7/8.5/8, r2 8/8/9/9, last points fixed · every past question and fact of steps 1 to 4 placed
 - Syllabus: A1.7 — Strategic Management (direction, process, three levels, corporate grand strategies, and Ansoff's growth matrix).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Chitravati Commercial Bank, Anantapur (Sulochana, Maheshwar, Nalini).
@@ -14,7 +14,7 @@ N001 · A single printed slide from Panaji lies on Ranjani's desk in Hubballi. A
 
 > 1 C: "CAIIB ABFM · Module A · May / June 2027 · Mandovi Bank, Hubballi · Board Offsite Slide"
 
-N002 · Across the top of that slide sits one plain question. Where are we going in ten years, which units do we fund, and which do we sell? Harsha reads it over Ranjani's shoulder and grins. Why not just expand all three, he asks.
+N002 · Across the top of that slide stand three plain questions. Where are we going in ten years, which units do we fund, and which do we sell? Harsha reads it over Ranjani's shoulder and grins. Why not just expand all three, he asks.
 
 > 1 C: "MD's slide: Where in 10 years? Which units to fund? Which to sell?" · H: 3 s
 
@@ -48,7 +48,7 @@ N013 · So take your words one by one, Harsha. Before a bank chooses its moves, 
 
 > 1 C: "Vision statement: broad written picture of where the organisation is going and what it will become"
 
-N014 · A vision says why we exist and what we want to become, in one or two sentences, and it names hardly any product. Microsoft once wrote it like this: to empower people through great software, any time, any place, and on any device.
+N014 · A vision says why we exist and what we want to become, in one or two sentences, and it rarely names a product. Microsoft once wrote it like this: to empower people through great software, any time, any place, and on any device.
 
 > 1 C: "Vision: why we exist · long-run aspiration (e.g. Microsoft empowering people)"
 
@@ -176,7 +176,7 @@ N040 · Nowhere on this ladder, says Ranjani. Tactical and operational are level
 
 > 1 C: "NOT a strategy level: Social strategy · Tactical & Operational = planning levels, not strategy levels"
 
-N041 · One quick check before we climb back to the boardroom. In Mandovi Bank's retail arm, the operations head redesigns cash-van dispatch timings and cheque-book reorder lead times so branches never run dry. Which level of strategy is that?
+N041 · One quick check before we climb back to the boardroom. In Mandovi Bank's retail arm, the operations head changes the hours of the cash van, so that no ATM stands empty on a Monday morning. Which level of strategy is that?
 
 > 1 C: "Redesigning cash-van timings & cheque-book lead times → which strategy level?" · H: 5 s
 
@@ -194,7 +194,7 @@ N044 · All four are about the whole family of businesses. How one business figh
 
 > 1 C: "Corporate Grand Strategies = whole portfolio (distinct from single-SBU Porter strategies)"
 
-N045 · The retail arm is steady, so let us begin there. Stability means that we keep our size and run better. You can simply change nothing. You can pause after years of fast growth, and proceed with caution. Or, when a healthy business has one bad year, you can trim a few expenses to hold up the profit. That is called the profit strategy.
+N045 · The retail arm is steady, so let us begin there. Stability means that we keep our size and run better. You can simply change nothing. You can pause after years of fast growth, and proceed with caution. Or, when a healthy business has one bad year, you trim a few expenses to hold up the profit, and wait for the good year to come back. That is called the profit strategy.
 
 > 1 C: "1. Stability: No change · Pause / proceed with caution · Profit"
 
@@ -210,7 +210,7 @@ N048 · Let us walk through Ansoff's four boxes two at a time. First is Market P
 
 > 1 C: "Ansoff (1–2): Market Penetration (existing/existing) · Market Development (existing product → new market)"
 
-N049 · Third is Product Development: building a new product for an existing market, like offering a fresh travel-insurance card to our current Hubballi account holders. Fourth is Diversification: launching a new product in a new market, which carries the highest risk because both sides are unfamiliar.
+N049 · Third is Product Development: building a new product for an existing market, like offering a fresh travel-insurance card to our current Hubballi account holders. Fourth is Diversification: launching a new product in a new market, and it is the riskiest box, because both sides are new to you. It is the same word that you heard a minute ago for a new line of business.
 
 > 1 C: "Ansoff (3–4): Product Development (new product → existing market) · Diversification (new/new)"
 
@@ -230,7 +230,7 @@ N051 · First comes Turnaround. The unit is losing money, so you cut the waste a
 
 > 1 C: "Turnaround (reverse decline) · Divestment (sell one unit, parent lives; spin-off = separate new entity)"
 
-N052 · Third, and only when nothing else can help, comes Liquidation. The whole firm is closed and all its assets are sold. So if only the courier unit goes and Mandovi Bank lives on, which word is it? Divestment. Liquidation would be the end of Mandovi Bank itself.
+N052 · Third, and only when nothing else can help, comes Liquidation. The whole firm is closed and all its assets are sold. So if only the courier unit goes and Mandovi Bank lives on, that is Divestment. Liquidation would be the end of Mandovi Bank itself.
 
 > 1 C: "Liquidation = wind up ENTIRE firm (last resort) · Divestment = sell ONE unit"
 

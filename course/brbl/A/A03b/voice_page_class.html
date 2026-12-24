@@ -1,0 +1,150 @@
+<title>A03b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A03b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A03b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Warm-up + What RBI does, what it never does, and its annual report + RBI's baseline rules for finance companies under Chapter Three B + When an NBFC breaks the rules: RBI's enforcement ladder (N001–N042)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N042", "text": "The blue folder lies open in the Puttur office. Kumaradhara Finance, it says on the cover. For eleven years Anasuya's group has given loans for tractors and shops from it, and she is a little proud of it. That one is not a bank, she says again. So the red book, the Banking Regulation Act, does not touch it, and the RBI cannot tell us what to do. Mubina asks her to wait for ten minutes. Because Vikrant is on the phone. It is his cousin in Mangaluru. He has sold some land, and he wants to put the money where it is safest. So he asks, can I open a savings account with the RBI itself? Two people, says Mubina, and both have the same question without knowing it. Whom does the RBI deal with, and whom does it not? So first the cousin. Then the finance company, from the day it opens to the day when the RBI sends its whole Board home. Who has an account with the RBI? The Central Government. The State Governments that have signed with it. And the banks, because it is the bank of the banks. And a man with money from a piece of land? He has none, and he never will. No savings account, no home loan, no locker. The RBI does not do retail banking for the public. Go to a bank near your house, Vikrant tells his cousin. But the RBI can come very near to the public on a bad day, says Mubina. Think of a harvest that has come in, and no bank has money to lend against it. The traders cannot buy, and the farmers cannot sell. Who lends then, when nobody can? Then the RBI may lend directly, for trade and industry and agriculture. It does so only on such special occasions. That is why it is called the lender of last resort: the last door, when all the others are shut. The power is in section eighteen of the RBI Act. Do not take it for the ordinary lending that a bank gets every week. It is more like the glass on a fire alarm. You break it only when there is a fire. There is also a duty that comes every year, fire or no fire. The RBI writes to the Central Government how banking has grown in the country, and what could make it stronger. This is the report on the trend and progress of banking. Must it write that report, or does it only like to? It must. And now a surprise. The order is not in its own Act, but in the red book, the Banking Regulation Act, section thirty-six. The question papers like that surprise. Vikrant writes down four jobs of the RBI for his cousin. Banker to the States. Lender on a very bad day. The yearly report on banking. And a savings account for people who have sold their land. Which one does he strike out? The savings account. The other three are real. And the cousin has hung up in the meantime. Now your folder, Anasuya. You are right in one thing. The red book is for banks, and this is no bank. But go back to the brown one, to the RBI Act. There is a whole chapter in it that was written for you, Chapter Three B. For everybody who lends and is not a bank. The banks themselves are kept out of this chapter, because the red book already looks after them: State Bank, the commercial and the rural banks, the co-operative ones. So nobody falls between the two books. A finance company, NBFC for short, needs two things before it gives its first loan. A certificate of registration from the RBI. And enough money of its own, which is called the Net Owned Fund. How much is enough? You will find many figures, so look at whose figure it is. The Act itself says twenty-five lakh at the least. And it allows the RBI to ask for more, up to one hundred crore. That upper limit was two crore until twenty nineteen, and old books still print it. What the RBI really asks for today, from most of them, is ten crore. And if it refuses the certificate, or takes it back? Then the company may appeal to the Central Government within thirty days. We did well last year, says Anasuya, five crore of profit. I promised the family that all of it goes to them. Mubina only looks at her. First something stays in the house. Every year, at least twenty per cent of the net profit goes into a reserve fund, and only then comes the dividend. So one crore stays, and four may go. A bank has the same twenty per cent. And if the company takes money out of the fund later, it tells the RBI within twenty-one days. Can the RBI also give us orders, asks Anasuya, in the middle of the year? It can. To all finance companies together, or to yours alone. The law gives it that power in section forty-five JA. Vikrant knows this from the other side. In my bank it is always section thirty-five A, he says. The RBI writes, and we obey. That is the twin of it, says Mubina. Thirty-five A for a bank, forty-five JA for a finance company. A small company in the next town has six crore of profit. It put ninety lakh into its reserve fund and paid out the rest. Then the RBI took back its certificate, and forty days later the owner sat down to write his appeal. Find his two mistakes. Twenty per cent of six crore is one crore and twenty lakh, so ninety lakh was too little. And the door for the appeal closed after thirty days. All right, says Anasuya. They can write letters to us. And if somebody does not read the letters? What can they really do to him? It goes like a doctor, says Mubina. First a bandage, then a small operation, then a big one. Much of it is new since twenty nineteen, after some large finance companies had fallen. The bandage first. The RBI forbids the company to take any more deposits. And it can tell it, you do not sell, you do not mortgage, nothing goes out of this house without our written permission. That order can stand for six months at the most. Then the small operation. One director does the damage, so one director goes. The RBI removes him and can keep him away from every finance company, for up to five years at a time. In his chair it can put somebody else, for up to three years, and then again. He gets no compensation for the lost chair. And there is one company where the RBI cannot do this: the finance company that the Government owns. And the big operation takes away the whole Board. An Administrator comes and runs the company, for up to five years. Again, not in a Government company. Five years, asks Vikrant? For the Board of a bank I have learnt six months, and twelve months in all. Both are right. With a bank, it must go fast, because the whole town has its salary there. With a finance company, the law gives more time. If you meet a size of five hundred crore rupees in such a question, do not fall for it. That number comes from the insolvency law. The RBI can replace the Board of a small company as well. The Administrator is not left alone. The RBI can give him a committee of at least three people with experience. And who pays them all? Not the RBI. The company pays its own doctors. And if the company cannot be healed as it is? Then the RBI may draw up a plan for it, a scheme of resolution, to keep the damage away from everybody else. In that plan it can join the company with another one. It can put the good loans on one side and the bad ones on the other, and hold the good part in a Bridge Institution until a buyer comes. It can cut the pay of the top people and cancel their shares. And here too, nobody can ask for compensation. And then there is the punishment. The worst is for the man who never asked for a certificate at all, and simply opened his shop. He goes to prison for one year at the least and five at the most, and pays a fine from one lakh up to twenty-five lakh. If your book says up to five lakh there, it is from before twenty nineteen. For other wrongs, the RBI does not need a court. It can fine them itself. In a grave case it takes ten lakh rupees, or twice the amount of the wrong, whichever is more. And if they go on with it, up to one lakh more for every day. For a small slip, it is twenty-five thousand. They have thirty days to pay. But the RBI must choose its road. Once it has taken a fine for a wrong, nobody can go to a criminal court for the same wrong. Vikrant has two files from the newspaper. A co-operative bank, and a finance company that belongs to a family. In both the RBI has sent the Board home. How long can the new man stay in the finance company? And who pays the three advisers beside him? Up to five years, and the company pays."}]}, {"file": "part_2.mp3", "section": "Case study: Bharathapuzha FinServe Limited, Palakkad + Five quick exam-style questions + Picture of the whole class from memory + Homework and close (N043–N071)", "turns": [{"speaker": "Teacher", "first": "N043", "last": "N071", "text": "Anasuya wants to see such a file from inside. So come down to Palakkad in Kerala, to Bharathapuzha FinServe. It is a private company. Its Board has had two letters from the RBI, and both went into a drawer. Sreekumar, who has to look after the rules there, has found them. He puts everything on the table for his two colleagues, Yamuna and Jayasree. Last year the profit was fifty crore. The Board kept eight crore in the reserve and wants to pay out forty-two. There is an old building in the middle of the town, and the Board wants to sell it quickly, before the next letter comes. And one of the directors has given loans to his own brother. The RBI has also found a grave wrong with eight lakh rupees in it, and it wants a fine. This morning a third letter came, says Sreekumar, and this one is not for the drawer. Question one. Eight crore out of fifty in the reserve. By how much is it too little? Twenty per cent of fifty crore is ten crore. So two crore are missing, and the dividend must wait for them. Question two. The RBI forbids the sale of the building without its permission. The Board says, then we wait till the order ends. How long will it have to wait, at the most? Six months from the day of the order. By then, the RBI will have taken the next step. Question three. It removes the director with the brother. He says, my time runs for two more years, so pay me for them. And from next month I sit on the Board of another finance company. What will he get? Neither. There is no compensation, and the RBI can keep him out of every finance company for up to five years at a time. Question four. At last, the whole Board goes. Jayasree has heard that this is possible only for companies above five hundred crore. And Yamuna hopes that the RBI pays the Administrator. Is one of them right? No. There is no such size here, and Bharathapuzha pays for him itself, and for his advisers too. Question five. The grave wrong was of eight lakh rupees. How high can the fine be, without counting the days? And can somebody still file a criminal complaint for it afterwards? Twice eight is sixteen lakh, and that is more than ten. So sixteen lakh, to be paid within thirty days. And no, after the fine there is no complaint for the same wrong. Back in Puttur, Anasuya has become quiet. Five quick ones, says Mubina, and we start with my surprise. The report on the trend and progress of banking: which Act orders it? The Banking Regulation Act, and not the RBI Act. Second. What do we call the RBI, when it lends to trade and farming because nobody else can? The lender of last resort. Third. A rural bank, a co-operative bank, and a company that finances scooters. For which one was Chapter Three B of the RBI Act written? For the company that finances scooters. Fourth. A sick finance company is cut in two, and its good loans wait in a Bridge Institution. Is that an ordinary direction of the RBI, or a scheme of resolution? A scheme of resolution. It came in twenty nineteen. Fifth. A man lends to half a town from his shop, and he has no certificate. What is the shortest time in prison, and the highest fine? One year, and twenty-five lakh rupees. Now without the folder. Start with the cousin. The RBI has accounts for Governments and banks, and none for him. It lends at the last door. And it writes one report a year, because the red book says so. Then the finance company on a good day. A certificate, money of its own, twenty per cent into the reserve, and it reads its letters. And on a bad day. Nothing leaves the house for six months. One director goes, and stays away for up to five years. Then the whole Board, also up to five years. Then the plan with the good and the bad part. And at the end the fine, or the prison. One small task. Think of a finance company in your own town, the one with the big board. Whose certificate should hang on its wall? Go in and look for it. Anasuya ties up the blue folder. Then the RBI is above everything, she says, above my bank and above my company. And who is above the RBI? Mubina smiles. And there are others who can write to you as well. Next time we see who else can send you a letter."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

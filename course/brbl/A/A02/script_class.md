@@ -1,6 +1,6 @@
 # A02 · "Who Is the RBI? Birth, Board, and Business" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 draft (24 Dec 2026)** · Steps 1 to 3 only (Steps 4 to 7 move to A02b) · past-question check: 16/16 · fact check: 20/20 · script_check.py: PASS
+- Status: **mended after the first listens; with fresh listeners again (24 Dec 2026)** · every past question and fact placed
 - Syllabus: A1.3 Reserve Bank of India Act, 1934 (Steps 1–3: establishment, ownership, Preamble, surplus and tax, Central Board, Local Boards, meetings and removal, permitted and prohibited business, SDF, WMA, banker to Governments, Bank Rate).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank (working name), Puttur, Karnataka: Anasuya, Mubina, Vikrant; case: Sharavathi Commercial Bank, Sagar: Kishore, Deepthi, Srinath.
@@ -16,7 +16,7 @@ N001 · Morning rain is tapping on the glass at the Puttur office of Kumaradhara
 
 N002 · Vikrant sets his notebook down first. Last time we left you with two plain questions about the referee who licenses and watches every bank in India. Is it a government department or a company, and does it pay interest on the cash a bank parks with it?
 
-> 1 C: "Referee = RBI · Government department or company? · Interest on cash parked?" · H: 4 s
+> 1 C: "Referee = RBI · Government department or company? · Interest on cash parked?" · H: 7 s
 
 N003 · Vikrant looks at Mubina across the table. Everybody in my old branch called the RBI a government office, he says. And Anasuya is already hoping that once our bank opens, the cash we park with the RBI will earn us neat interest.
 
@@ -36,7 +36,7 @@ N006 · Mubina taps section three. Parliament itself created the Reserve Bank, s
 
 > 1 C: "s. 3 RBI Act: statutory body corporate · perpetual succession · common seal"
 
-N007 · What is it for? Section three gives two purposes: to manage the currency, and to carry on the business of banking. You will not find the Monetary Policy Committee there. Parliament added it much later, in a chapter of its own.
+N007 · What is it for? Section three gives two purposes: to manage the currency, and to carry on the business of banking. Do not look for the Monetary Policy Committee there, the six people who set the repo rate. Parliament added them much later, in a chapter of their own.
 
 > 1 C: "s. 3 = establishment & incorporation (MPC is later, Chapter IIIF)"
 
@@ -68,7 +68,7 @@ N014 · Anasuya turns back to page one. Before we talk about boards and rules, s
 
 > 1 C: "Preamble of the RBI Act, 1934: why was RBI created?"
 
-N015 · In nineteen thirty-four, the Preamble gave the RBI three original jobs, Mubina says. First, to regulate the issue of bank notes. Second, to keep reserves to secure monetary stability in India. Third, to operate the currency and credit system of the country to its advantage.
+N015 · The short answer was in section three, says Mubina. The longer one stands in the Preamble, right before section one, as three original jobs. First, to regulate the issue of bank notes. Second, to keep reserves to secure monetary stability in India. Third, to operate the currency and credit system of the country to its advantage.
 
 > 1 C: "Original 1934 Preamble: 1. Bank notes · 2. Reserves for monetary stability · 3. Currency & credit system"
 
@@ -98,11 +98,11 @@ N021 · There is nothing to buy. The Central Government has owned the whole capi
 
 ## Step two: who runs the RBI
 
-N022 · Anasuya leans back. Alright, she says, the Central Government owns the RBI and takes its surplus. Does a ministry clerk run it every day, or is there a proper Board, she asks.
+N022 · Anasuya leans back. Alright, she says, the Central Government owns the RBI and takes its surplus. Then somebody in the ministry runs it every day, I suppose.
 
 > 1 C: "Who runs the RBI? Section 8: Central Board"
 
-N023 · There is a proper board, says Mubina, the Central Board of Directors. The chairs around that table are of two kinds: Official Directors and Non-Official Directors.
+N023 · No, says Mubina, the RBI has a proper board of its own, the Central Board of Directors. The chairs around that table are of two kinds: Official Directors and Non-Official Directors.
 
 > 1 C: "s. 8 Central Board = Official Directors + Non-Official Directors"
 
@@ -126,7 +126,7 @@ N028 · The last of these three groups has changed, Mubina adds. At first there 
 
 > 1 C: "Govt officials on Central Board: raised from 1 to 2 in 2012"
 
-N029 · And how long do they stay? The Governor and the Deputy Governors, up to five years. The ten nominated Directors, four years, and at most two terms, so eight years in all.
+N029 · And how long do they stay? The Governor and the Deputy Governors, up to five years. The ten nominated Directors, four years, and at most two terms in a whole life, so eight years in all.
 
 > 1 C: "Gov / DG: up to 5 yrs · 10 nominated Directors [s. 8(1)(c)]: 4 yrs, max 2 terms (8 yrs, continuous or with a break)"
 
@@ -146,11 +146,11 @@ N033 · Then who votes when the Governor is ill, asks Vikrant? One Deputy Govern
 
 > 1 C: "s. 8(3) proviso: if Governor absent, 1 DG authorised in writing may vote · Govt officials never vote"
 
-N034 · Vikrant flips one page ahead. You mentioned four Local Boards just now, he says, and wants to know where they sit and what work they do.
+N034 · Vikrant flips one page ahead. You mentioned four Local Boards just now, he says. Where do they sit, and what do they do? Mubina turns the page back.
 
 > 1 C: "s. 9: 4 Local Boards"
 
-N035 · One for each area of the country, says Mubina. The western one is in Mumbai, the eastern in Kolkata, the northern in New Delhi, and the southern in Chennai. Each Local Board has five members. The Central Government appoints them for four years, and here too the limit is two terms, eight years.
+N035 · There is one for each area of the country. The western one is in Mumbai, the eastern in Kolkata, the northern in New Delhi, and the southern in Chennai. Each Local Board has five members. The Central Government appoints them for four years, and here too the limit is two terms, eight years.
 
 > 1 C: "4 Local Boards (W, E, N, S — Mumbai, Kolkata, New Delhi, Chennai) · 5 members each · 4 yrs, max 2 terms (8 yrs)"
 
@@ -158,11 +158,11 @@ N036 · They advise the Central Board on local matters, and they speak for the i
 
 > 1 C: "Local Board advises Central Board · members elect their OWN Chairman"
 
-N037 · Anasuya asks the next practical question. What happens if a Director stops showing up, or if the Government loses confidence in someone on the Board, she asks.
+N037 · And what if a Director stops coming, asks Anasuya? Or if the Government loses its trust in somebody on the Board? Then that person must go, says Mubina, and the law says how.
 
 > 1 C: "Removal & absence: section 11"
 
-N038 · The Central Government can remove anybody at that table, says Mubina: the Governor, a Deputy Governor, a Director, or a member of a Local Board.
+N038 · The Central Government can remove anybody at that table: the Governor, a Deputy Governor, a Director, or a member of a Local Board.
 
 > 1 C: "s. 11(1): Central Govt may remove Gov, DG, Director, or Local Board member"
 
@@ -200,9 +200,9 @@ N044b · Two questions, two answers. For the chairman of a bank you must open th
 
 ## Step three: what the RBI may do, may not do, and banker to Governments
 
-N045 · Anasuya taps her coffee cup back to her favourite question. Suppose Kumaradhara Bank opens next year and parks spare cash with the RBI. Can the RBI pay us interest on a current account, and could my sister's textile firm in Mangaluru borrow directly from the RBI?
+N045 · Anasuya puts down her coffee cup. Now my favourite question, she says. Suppose Kumaradhara Bank opens next year and parks spare cash with the RBI. Can the RBI pay us interest on a current account, and could my sister's textile firm in Mangaluru borrow directly from the RBI?
 
-> 1 C: "Can RBI pay interest on deposits? · Can RBI lend to a private textile firm?" · H: 5 s
+> 1 C: "Can RBI pay interest on deposits? · Can RBI lend to a private textile firm?" · H: 8 s
 
 N046 · Mubina lays two fingers on the open book. Section seventeen is the green list, she says, the business that the RBI may do. Section nineteen is the red list, the business it may not do.
 
@@ -232,7 +232,7 @@ N052 · Vikrant catches the last four words. Except where section seventeen spec
 
 > 1 C: "Carve-out in s. 17: is there an interest-bearing deposit?"
 
-N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest, and the RBI gives no security for it.
+N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest, and that is all. In other such deals the RBI hands over bonds as security. Here it does not.
 
 > 1 C: "s. 17(1A) (Finance Act, 2018): Standing Deposit Facility (SDF) · interest-bearing · no collateral"
 
@@ -254,13 +254,13 @@ N057 · For a State it is by agreement only. When a State signs one, the RBI kee
 
 N058 · Vikrant nods. What if the Central Government or a State Government runs short of cash for a few weeks between tax collections? Can the RBI give it a short bridge loan?
 
-> 1 C: "Short-term bridge loan to Governments: WMA" · H: 4 s
+> 1 C: "Short-term bridge loan to Governments: WMA" · H: 6 s
 
 N059 · Yes, Mubina says. These are called Ways and Means Advances, WMA for short. And they are really short. Each advance must be repaid within three months from the day it was given.
 
 > 1 C: "s. 17(5): Ways and Means Advances (WMA) to Central & State Govts · repayable max 3 months"
 
-N060 · One more term from the green side: the Bank Rate. The RBI must publish it. It is the standard rate at which the RBI is ready to buy or rediscount good bills of exchange and other commercial paper.
+N060 · So much for the Governments. Now back to the banks, for one more term from the green side: the Bank Rate. The RBI must publish it. It is the standard rate at which the RBI is ready to buy or rediscount good bills of exchange and other commercial paper.
 
 > 1 C: "s. 49: Bank Rate = standard rate to buy or rediscount eligible bills / commercial paper"
 
@@ -358,7 +358,7 @@ N084 · Only the first, since twenty nineteen. Bank chairmen belong to the Banki
 
 ## From memory
 
-N085 · Put the pen down and picture the whole class on one page. In the centre sits the RBI Act of nineteen thirty-four, part one. Three roads run out of it: birth and purpose, the Board, and business with Governments. If you can say three clear facts on each road, you hold this class steady.
+N085 · Put the pen down and picture the whole class on one page. In the centre sits the RBI Act of nineteen thirty-four, part one. Three roads run out of it: birth and purpose, the Board, and business with banks and Governments. If you can say three clear facts on each road, you hold this class steady.
 
 > 1 M: centre "RBI Act, 1934 (Part 1)" · "Birth: s.3 body corp, ₹5Cr Govt, Preamble + 2016, s.47/48" · "Board: Official 1+4, Non-Off 10+4+2, no vote DGs/Govt, 4 LBs, 6/yr, 3 absences" · "Business: s.17 (+SDF, 3m WMA) vs s.19, Central ss.20-21 vs State s.21A, s.49 Bank Rate"
 

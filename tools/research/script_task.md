@@ -4,6 +4,7 @@ One class, written to be heard. The plan is accepted: every past question alread
 
 ## Read, in this order (all in Drive `_gemini/handoff/{NAME}/`)
 1. `model_script.md`: a class that fresh listeners scored 9 for clarity, flow and wish to go on. **Copy its form and its feel**, never its sentences, people or story.
+   Then `before_after.md`: sixty lines of two drafts, and what they became. **The most useful file here.** Your first draft will sound like "before"; do that work on every line yourself, before you send it.
 2. `SCRIPT_RULES.md`: every rule in it was paid for with a class that came back. Where it says ABM, read this paper; its Sarang Pumps and Vaishali belong to another module.
 3. `story.md`: the one story of this module.
 4. `status.md`: our corrections. **It wins over the plan.**
