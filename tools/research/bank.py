@@ -53,7 +53,7 @@ for f in sorted(glob.glob(R + f'inbox/*_{S.upper()}_*')):
         d = dict(zip(H, r)); p = d.get('point') or d.get('formula_or_point') or ''; k = (m[1], re.sub(r'\W+', '', p.lower())[:90])
         if not p or k in seen: continue
         seen.add(k); src = ' '.join(x for x in (d.get('source') or d.get('source_url') or d.get('document') or '', d.get('section', '')) if x)
-        F.append(dict(syllabus_id=m[1], point=(d['name'] + ': ' if d.get('name') else '') + p, source=src, quote=d['quote'].strip('`"'), other=d.get('other_version', ''), trap=d.get('trap') or d.get('common_mistake') or '', file=f.split('gemini_')[1][:-3]))
+        F.append(dict(syllabus_id=m[1], point=(d['name'] + ': ' if d.get('name') else '') + p, source=src, quote=d['quote'].strip('`"'), other=d.get('other_version', ''), trap=d.get('trap') or d.get('common_mistake') or '', file=re.sub('^gemini_', '', os.path.basename(f))[:-3]))
 F.sort(key=lambda d: key(d['syllabus_id'])); c = collections.Counter(d['syllabus_id'] for d in F); k = lambda d: (d['syllabus_id'], re.sub(r'\W+', '', d['point'].lower())[:200])
 fix = {}
 try: fix = {r['fid']: r['first_words'] for r in csv.DictReader(open(R + 'fact_fixes.csv', encoding='utf-8'))}
