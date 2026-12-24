@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""make_proof.py <out dir>: two kinds of proof jobs over all four papers. PROOF = our unconfirmed fact rows; CURRENT = our RBI rows with a figure: is it still today's rule?"""
+"""make_proof.py <out dir> [papers, PPB,RBWM...] [regex on fid for the CURRENT rows] [first job no, 1] [rows per job, 90]: two kinds of proof jobs over all four papers. PROOF = our unconfirmed fact rows; CURRENT = our RBI rows with a figure: is it still today's rule?"""
 import csv, re, sys, math
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; out = Path(sys.argv[1]); box = out / 'proof'; box.mkdir(parents=True, exist_ok=True)
+arg = sys.argv[2:] + [None] * 4; papers = (arg[0] or 'PPB,RBWM,AFM,IEIFS').split(','); only = arg[1] or '.'; first = int(arg[2] or 1); per = int(arg[3] or 90)
 A = {'PROOF': [], 'CURRENT': []}; H = 'paper,fid,syllabus_id,document,section,point,quote,trap'.split(',')
-for p in ('PPB', 'RBWM', 'AFM', 'IEIFS'):
+for p in papers:
     for r in csv.DictReader((R / p.lower() / 'facts/facts_all.csv').open()):
-        k = 'PROOF' if r['check'] == 'web' else 'CURRENT' if r['check'] not in ('concept', 'no quote') and re.search(r'\d', r['point']) and re.search(r'^\d{4,5}_|rbi', r['document'], re.I) else ''
+        k = 'PROOF' if r['check'] == 'web' else 'CURRENT' if r['check'] not in ('concept', 'no quote') and re.search(r'\d', r['point']) and re.search(r'^\d{4,5}_|rbi', r['document'], re.I) and re.match(only, r['fid']) else ''
         if k: A[k].append([p] + [r[h] for h in H[1:]])
 A['PROOF'].sort(key=lambda r: (r[3][:40], r[0])); A['CURRENT'].sort(key=lambda r: (r[3][:40], r[4]))  # same document together: open it once
 TXT = {
@@ -45,9 +46,9 @@ One ```csv block: `paper,fid,verdict,section,point,quote,source` (quote every fi
 Then at most ten lines: the changes a student is most likely to get wrong.
 '''
 for k, X in A.items():
-    n = 5
+    n = max(1, math.ceil(len(X) / per)) if X else 0
     for j in range(n):
         x = X[j * len(X) // n:(j + 1) * len(X) // n]
-        with (box / f'{k}_{j + 1}.csv').open('w', newline='') as f: w = csv.writer(f); w.writerow(H); w.writerows(x)
-        (out / f'{k}_{j + 1}.md').write_text(TXT[k].format(j=j + 1, n=len(x), a=f'{x[0][0]} {x[0][1]}', b=f'{x[-1][0]} {x[-1][1]}') + END)
-        print(k, j + 1, len(x), (box / f'{k}_{j + 1}.csv').stat().st_size)
+        with (box / f'{k}_{first + j}.csv').open('w', newline='') as f: w = csv.writer(f); w.writerow(H); w.writerows(x)
+        (out / f'{k}_{first + j}.md').write_text(TXT[k].format(j=first + j, n=len(x), a=f'{x[0][0]} {x[0][1]}', b=f'{x[-1][0]} {x[-1][1]}') + END)
+        print(k, first + j, len(x), (box / f'{k}_{first + j}.csv').stat().st_size)
