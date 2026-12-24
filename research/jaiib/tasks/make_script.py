@@ -28,7 +28,7 @@ name = f'JAIIB_{P}_SCRIPT_{les}'; d = ROOT / f'.cache/jaiib/scripts/{name}'; shu
 def save(n, H, R):
     with (d / n).open('w', newline='') as o: w = csv.DictWriter(o, H, extrasaction='ignore'); w.writeheader(); w.writerows(R)
 save('facts.csv', 'fid,syllabus_id,point,document,section,trap,check,today'.split(','), [F[i] for i in f]); save('questions.csv', 'qid,form,question,numbers,times,cycles,answer,fids,extra'.split(','), [Q[i] for i in q])
-H = [m for m in re.finditer(r'(?m)^#{1,2} [^\n]*?\b([A-D]\d\d)\b[^\n]*$', plan) if not re.search(r'(?i)part \d|plan|csv|table|input|note|homework|coverage|summary|mind map|case|opening', m[0])]
+H = list(re.finditer(r'(?m)^#{1,2} (?:\W|Class|Plan)*([A-D]\d\d)\b[^\n]*$', plan))
 i = next(k for k, m in enumerate(H) if m[1] == src); j = next((m.start() for m in H[i + 1:] if m[1] != src), len(plan)); (d / 'plan.md').write_text(plan[H[i].start():j])
 model = ROOT / f'course/jaiib/{P.lower()}/A/A01/script_class.md'; model = model if model.exists() and les != 'A01' else ROOT / 'course/abm/D/D01/script_class.md'; own = ROOT / 'course/jaiib/greetings.md'
 story = (D / 'tasks_plan_extra.md').read_text()
