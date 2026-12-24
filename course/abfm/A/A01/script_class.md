@@ -106,33 +106,33 @@ N023 · Third, is management a full-fledged profession like law or chartered acc
 
 > 1 C: "Full profession needs: mandatory degree · statutory body · compulsory code"
 
-N024 · Management has none of those legal barriers. Anyone can be appointed a manager without a compulsory licence, and bodies like AIMA only have a voluntary code without statutory backing. So management is not a full-fledged profession.
+N024 · Management has none of these. Nobody needs a licence to be a manager. There is an association, the All India Management Association, and it has a code, but no law stands behind it. So management is not a full profession.
 
 > 1 C: "Not a full profession: no mandatory degree, no statutory body, AIMA code is voluntary"
 
-N025 · Now look at what makes management what it is. It always aims at a goal. And you find it everywhere: in banks, in hospitals, in schools, in charities. The books call that all-pervasive.
+N025 · So it is part art, part science. But how do you recognise management when you see it? The books list some features, and the exam also calls them the nature of management. It is goal-oriented: it always aims at something. And it is all-pervasive: you find it in a bank, in a hospital, in a school, in a charity.
 
 > 1 C: "Features: Goal-oriented · All-pervasive · Multidimensional · Continuous · Group · Dynamic · Intangible"
 
-N026 · It also has three sides. Ranjani must manage the work. She must manage the people. And she must manage the operations, that means, how papers and machines and money go in on one side, and a service comes out on the other.
+N026 · It is multidimensional, a big word for three sides. Ranjani manages the work. She manages the people. And she manages the operations: a loan form goes in at one end, and a sanctioned loan comes out at the other.
 
 > 1 C: "Three sides: Work · People · Operations (inputs → service)"
 
-N027 · It never finishes. The work goes round and round, week after week, and it is always done by a group. And you cannot touch it. You only feel it, when the targets are met and the staff are calm. The word for that is intangible.
+N027 · It is continuous, because on Monday the round starts again. It is a group activity; nobody manages alone. And it is intangible. You cannot touch it. You feel it when the work goes well and the staff are calm.
 
 > 1 C: "Continuous cycle · Group activity · Intangible force (felt, not touched)"
 
-N028 · One feature is tested often: management is dynamic. When customers shift from branch counters to mobile apps, or when regulations change, a firm cannot sit still. It adapts its products, processes, and people to shifting external conditions.
+N028 · The last feature is the one that was asked: management is dynamic. The world outside does not stand still, so the way you manage cannot stand still either.
 
 > 1 C: "Dynamic: adapts products, processes and people to changing external conditions"
 
-N029 · Try this quick check. A bank notices that local traders have moved from cash deposits to digital payments, so it continuously redesigns its branch processes and products to match. Which nature of management does this show?
+N029 · Try this. The traders near a branch stop bringing cash and pay by phone. The bank changes its counters. Next year they want something else, and the bank changes again. Which feature of management do we see here?
 
-> 1 C: "Continuously adapting products and processes to shifting customers → which feature?" · H: 5 s
+> 1 C: "Customers change → the bank changes, again and again. Which feature?" · H: 6 s
 
-N030 · Dynamic, and goal-oriented. Because the external world keeps moving, management must keep adjusting to stay on target.
+N030 · Dynamic. It adapts, again and again, so that it still reaches its goal.
 
-> 1 C: "Dynamic (and goal-oriented)"
+> 1 C: "Dynamic: adapts to a changing world to reach its goal"
 
 ## Three levels and three skills
 
@@ -144,7 +144,7 @@ N032 · Those are the three levels of management. The top sets the direction. Th
 
 > 1 C: "Top: strategy · Middle: departments/regions · First-line (Supervisory/Operational): direct workers"
 
-N033 · Robert Katz asked a simple question. Does each level need the same skill? No, he said. A technical skill, how to really do the job, matters most at the first line. If a counter clerk is stuck, the officer behind him must know the screen.
+N033 · Now a question that a management scholar, Robert Katz, asked. Do all three levels need the same skill? No, he said. At the first line the technical skill matters most, how to really do the job. If a counter clerk is stuck, the officer next to him must know the screen.
 
 > 1 C: "Katz's Skills · Technical: most critical at First-line"
 
@@ -198,15 +198,15 @@ N045 · First, Henri Fayol in nineteen sixteen. He gave five managerial elements
 
 > 1 C: "Fayol (1916): POCCC (5 elements) · Commanding → modern Directing / Leading"
 
-N046 · Remember one extra detail about Fayol. He grouped all industrial activities into six categories, and managerial work was only one of those six alongside technical, commercial, financial, security, and accounting activities.
+N046 · Fayol also sorted all the work of a company into six groups. Managing is only one of the six. The other five stand on your screen, one look is enough.
 
 > 1 C: "Fayol's 6 industrial groups: Technical · Commercial · Financial · Security · Accounting · Managerial"
 
-N047 · Second, modern textbooks such as OpenStax condense Fayol's functional view into four functions called POLC: Planning, Organising, Leading, and Controlling. They fold Staffing inside Organising.
+N047 · Second, POLC. The modern textbooks made Fayol's list shorter, four functions: Planning, Organising, Leading, Controlling. And where is Staffing? Inside Organising.
 
 > 1 C: "POLC (4 functions, modern adaptation): Planning · Organising · Leading · Controlling (folds Staffing into Organising)"
 
-N048 · This has come up in past exams. When a question asks which theorist gave functional management or POLC, Henri Fayol is the closest theorist linked to it, even though strictly he gave five elements, POCCC, and POLC is the modern four-function adaptation.
+N048 · Now a small knot. If a question asks which thinker belongs to POLC, choose Henri Fayol. He really gave five words, and the books cut them to four. But the idea of functions is his.
 
 > 1 C: "Exam nuance: POLC linked to Henri Fayol (originally 5 elements POCCC; POLC is 4-function modern form)"
 
@@ -218,11 +218,11 @@ N050 · Those last two letters are R for Reporting and B for Budgeting, splittin
 
 > 1 C: "POSDCORB · C = Coordinating (not Controlling) · R = Reporting · B = Budgeting"
 
-N051 · Let us check that right now. Which framework folds Staffing into Organising to leave four functions, and which theorist is most closely linked to that functional view even though he originally gave five elements?
+N051 · Harsha finds a printed list in the old cupboard. It has only four words, and Staffing is not one of them. Which list is it? And which thinker do we connect with it?
 
 > 1 C: "4 functions (Staffing folded in) = ? · Closest theorist (originally 5 elements) = ?" · H: 7 s
 
-N052 · POLC has the four functions, and Henri Fayol is the closest theorist, who originally gave the five elements POCCC.
+N052 · It is POLC, and the thinker is Henri Fayol. His own list had five.
 
 > 1 C: "POLC (4) · Henri Fayol (originally POCCC)"
 
@@ -234,17 +234,29 @@ N054 · Henry Mintzberg had the same doubt. So he watched real managers through 
 
 > 1 C: "Mintzberg's 10 Roles: 3 Interpersonal · 3 Informational · 4 Decisional"
 
-N055 · Interpersonal means people. Ranjani welcomes the trade body: she is the Figurehead. She guides her team: the Leader. She keeps contact with people outside her own office: the Liaison. Careful with Liaison. It sounds like information, but it belongs here, with people.
+N055 · The first bucket is about people. When Ranjani welcomes the trade body, she stands there for the bank, as the Figurehead. When she guides her own team, she is the Leader. And when she keeps in touch with people outside her office, she is the Liaison. Liaison sounds like information, but it belongs here.
 
 > 1 C: "Interpersonal (3): Figurehead · Leader · Liaison"
 
-N056 · Informational means news. She reads the branch reports: the Monitor. She passes the news on to her own team: the Disseminator. She speaks to the outside world for the bank: the Spokesperson.
+N056 · The second bucket is about information. She reads the branch reports, and in that hour she is the Monitor. If she passes the news on inside, to her own team, that is the Disseminator. If she speaks outside, for the bank, that is the Spokesperson.
 
 > 1 C: "Informational (3): Monitor · Disseminator · Spokesperson"
 
-N057 · Decisional means she must choose. She starts something new: the Entrepreneur. She settles the generator fight: the Disturbance Handler. She divides money and staff: the Resource Allocator. And she strikes a deal with the landlord: the Negotiator.
+N056a · So, inside or outside? Harsha comes back from a meeting and tells the team what head office has decided. Which role did he play just now?
 
-> 1 C: "Decisional (4): Entrepreneur · Disturbance Handler · Resource Allocator · Negotiator"
+> 1 C: "Harsha tells his own team the news: which role?" · H: 5 s
+
+N056b · Disseminator, because he told his own people. The same words to a newspaper, and he is the Spokesperson.
+
+> 1 C: "Inside = Disseminator · Outside = Spokesperson"
+
+N057 · The third bucket is about decisions. One of them you have seen already: when she settled the generator fight, she was the Disturbance Handler. When she decides which branch gets two more clerks, she is the Resource Allocator.
+
+> 1 C: "Decisional: Disturbance Handler · Resource Allocator"
+
+N057a · Two are left. She starts something that was not there before: the Entrepreneur. And she sits with the landlord and brings the rent down: the Negotiator. That makes ten roles.
+
+> 1 C: "Decisional (4): Disturbance Handler · Resource Allocator · Entrepreneur · Negotiator"
 
 ## Why management matters: three sets of objectives
 
@@ -270,35 +282,39 @@ N062 · So why does management matter? It pulls many people towards one goal. It
 
 ## When the Board sets the boss's pay: statutory caps
 
-N063 · Just before closing time, a board circular arrives from Panaji. With the Hubballi region opening, Mandovi Bank's Board is reviewing the Managing Director's remuneration package for the year. Harsha grins and says, nice work if you can write your own cheque.
+N063 · There is one more paper on the chair, and it is about managers too. What may a company pay the person at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
 
 > 1 C: "Board reviewing MD's pay · Can a board pay whatever it wants?" · H: 3 s
 
-N064 · Not in a public company, says Ketan, and certainly not in a bank. Two laws put a ceiling on this pay, and past papers have asked about both. One rule at a time.
+N064 · He cannot, says Ketan. The people at the top handle other people's money, so the law puts a ceiling on what they may take home. Past papers have asked for this ceiling, so we climb slowly.
 
-> 1 C: "Two laws cap managerial pay: Companies Act, 2013 (s. 197) · Banking Regulation Act, 1949 (s. 35B)"
+> 1 C: "Who limits the pay at the top?"
 
-N065 · First, for public companies in general, Section one hundred ninety-seven, sub-section one, of the Companies Act, twenty thirteen. Total managerial remuneration cannot exceed eleven per cent of net profits, with net profits calculated under Section one hundred ninety-eight.
+N065 · The law is the Companies Act, Section one hundred ninety-seven, and it speaks about public companies. Take all the directors and the manager together. Their pay may not be more than eleven per cent of the net profit.
 
-> 1 C: "Companies Act, 2013 s. 197(1): Total cap = 11% of net profits (s. 198)"
+> 1 C: "Companies Act, 2013 · s. 197(1) · all together: 11% of net profits (counted under s. 198)"
 
-N066 · Why is there a cap? Because directors manage other people's money, so shareholders need protection. To cross eleven per cent, a public company needs shareholder approval in a general meeting, subject to Schedule Five.
+N066 · May the company go higher? Yes, if the shareholders agree in a general meeting. Some conditions come with it, and they are written at the back of the Act, in Schedule Five.
 
 > 1 C: "Exceeding 11%: general meeting approval + Schedule V"
 
-N067 · Watch one important change in the law. Prior Central Government approval was removed with effect from the twelfth of September twenty eighteen by the Companies Amendment Act, twenty seventeen.
+N067 · Before, the Central Government also had to say yes. That is gone since September twenty eighteen. If an old book still asks for the Government's approval, the book is old.
 
 > 1 C: "Central Govt approval omitted w.e.f. 12 Sep 2018 (Companies Amendment Act, 2017)"
 
-N068 · Inside that eleven per cent, there are individual caps, which can only be crossed by a special resolution of seventy-five per cent. For a single Managing Director, Whole-Time Director, or Manager, the limit is five per cent. If there is more than one of them, their combined limit is ten per cent.
+N068 · Now look inside the eleven. First the people who work there full time: a Managing Director, a Whole-Time Director, or a Manager. If there is one such person, five per cent. If there are more, ten per cent for all of them together.
 
-> 1 C: "Individual caps (75% special resolution to exceed): 1 MD/WTD/Manager = 5% · More than 1 = 10%"
+> 1 C: "Full time (MD / Whole-Time Director / Manager): one = 5% · more than one = 10% together"
 
-N069 · Now watch the cap for Non-Executive Directors, the part-time board members. If the company already has a full-time managerial head, their combined limit is one per cent. If there is no Managing Director, Whole-Time Director, or Manager, their limit rises to three per cent.
+N069 · Then the people who only come for the meetings, the Non-Executive Directors. All of them together get one per cent. But if the company has no full-time head at all, they carry more, and the limit is three.
 
-> 1 C: "NEDs: 1% (with MD/WTD/Manager) · 3% (without MD/WTD/Manager)"
+> 1 C: "Non-Executive Directors, together: 1% · 3% if there is no MD / WTD / Manager"
 
-N070 · And what if the company has defaulted on dues to a bank, a public financial institution, a non-convertible debenture holder, or another secured creditor? Then it must obtain that creditor's prior approval before going to the general meeting.
+N069a · And to go above one of these smaller limits, the shareholders must pass a special resolution. That means, for every vote against, at least three votes in favour.
+
+> 1 C: "Above 5 / 10 / 1 / 3%: special resolution (votes for ≥ 3 × votes against)"
+
+N070 · One thing for us as lenders. The company has not paid its loan, and now it wants to pay its directors more. Then the bank must agree first, before the shareholders vote.
 
 > 1 C: "Default on bank / PFI / NCD / secured creditor dues → prior creditor approval before general meeting"
 
@@ -310,17 +326,21 @@ N072 · Careful with that section number. Section thirty-five B is for leadershi
 
 > 1 C: "Section 35B = RBI approval for pay/appointment · Section 35 = Inspection"
 
-N073 · One quick sum. A public company has a net profit of four hundred crore rupees. It has two Whole-Time Directors, and four Non-Executive Directors. There is no special resolution. Find three limits: for everybody together, for the two Whole-Time Directors, and for the four Non-Executive Directors.
+N073 · Let us use it once. A public company has a net profit of four hundred crore rupees. It has two Whole-Time Directors and four Non-Executive Directors. First, what is the limit for everybody together?
 
-> 1 C: "Net profit ₹400 cr · 2 WTDs + 4 NEDs · Find: (a) Total cap (b) 2 WTDs cap (c) 4 NEDs cap" · H: 15 s
+> 1 B: "Net profit ₹400 cr · 2 Whole-Time · 4 Non-Executive" · C: "(a) Everybody: ?" · H: 8 s
 
-N074 · Everybody together, eleven per cent. Four hundred into eleven, divided by hundred: forty-four crore. The two Whole-Time Directors, ten per cent: forty crore. The Non-Executive Directors get one per cent, because Whole-Time Directors are there: four crore.
+N074 · Eleven per cent of four hundred is forty-four crore. Now the two Whole-Time Directors. Is it five, or ten? And how much money?
 
-> 1 C: "Method 1: 400 × 11 ÷ 100 = ₹44 cr · 400 × 10 ÷ 100 = ₹40 cr · 400 × 1 ÷ 100 = ₹4 cr"
+> 1 C: "(a) 400 × 11 % = ₹44 cr · (b) 2 Whole-Time Directors: ?" · H: 10 s
 
-N075 · Now check it the other way. One per cent of four hundred crore is four crore. Eleven times four is forty-four. Ten times four is forty. And forty plus four is again forty-four. It fits.
+N074a · There are two of them, so ten per cent, forty crore. And the four Non-Executive Directors?
 
-> 1 C: "Method 2: 1% = 400 ÷ 100 = ₹4 cr · 11 × 4 = 44 · 10 × 4 = 40 · 1 × 4 = 4 (40 + 4 = 44 ✓)"
+> 1 C: "(b) 400 × 10 % = ₹40 cr · (c) 4 Non-Executive Directors: ?" · H: 8 s
+
+N075 · A full-time head is there, so only one per cent, four crore. Check it: forty and four make forty-four, the limit for everybody. It fits.
+
+> 1 C: "(c) 400 × 1 % = ₹4 cr · check: 40 + 4 = 44 ✓"
 
 ## Hassan, Sharavathi Commercial Bank
 
@@ -346,7 +366,7 @@ N080 · Organising. The near miss is Planning: setting the two-thousand-account 
 
 N081 · Question two. Why must selecting and training Sridhar, Afsana, and the other four officers happen after those desks are designed?
 
-> 1 C: "2. Why select and train officers AFTER designing the desks?" · H: 6 s
+> 1 C: "2. Why select and train officers AFTER designing the desks?" · H: 9 s
 
 N082 · Because in the five-function POSDC sequence, Staffing follows Organising: jobs and reporting lines are defined first, and people are chosen for them second. Do not mix this up with POLC, which folds staffing inside organising.
 
@@ -420,7 +440,7 @@ N098 · Section thirty-five B. Never pick Section thirty-five, which covers insp
 
 N099 · Question six. If a public company has no Managing Director, Whole-Time Director, or Manager, what is the remuneration cap for its Non-Executive Directors, and does exceeding eleven per cent still require Central Government approval?
 
-> 1 C: "Q6. NED cap without MD/WTD = ? · Exceeding 11% needs Central Govt approval?" · H: 7 s
+> 1 C: "Q6. NED cap without MD/WTD = ? · Exceeding 11% needs Central Govt approval?" · H: 11 s
 
 N100 · Three per cent for the Non-Executive Directors, instead of one per cent. And no, Central Government approval was omitted from September twenty eighteen; general meeting approval subject to Schedule Five is required instead.
 
@@ -436,7 +456,7 @@ N102 · Planning, Organising, Staffing, Directing, Controlling. And the buckets:
 
 > 1 C: "POSDC · Interpersonal, Informational, Decisional · s. 197: 11% · s. 35B: RBI"
 
-N103 · And now the whole class on one page from memory. In the middle sits Management Fundamentals, with six roads going out of it. The three classic definitions. Effectiveness versus efficiency and the nature of management. The three levels with Katz's skills. The function frameworks and Mintzberg's ten roles. The three sets of objectives. And the pay caps under the Companies Act and the Banking Regulation Act. If you can say two things on each road, you have it.
+N103 · Now see the whole class as one picture. Six things hang on it. Who defined management, and how. What it is, from effective to dynamic. The three levels and their skills. The four lists of functions, and Mintzberg's ten roles. The three kinds of objectives. And last, the limits on the pay at the top. If you can say two things about each, you have it.
 
 > 1 M: centre "Management Fundamentals" · "Definitions: Taylor (cheapest), Follett (people), Koontz (environment)" · "Aim & Nature: Effective vs Efficient · Art, soft science, not full profession · Dynamic, intangible" · "Levels & Katz: Top (Conceptual), Middle, First-line (Technical) · Human = all" · "Functions & Roles: POSDC (5), POCCC (5), POSDCORB (7), POLC (4) · Coordination = essence · Mintzberg 10 (3-3-4)" · "Objectives: Org (Survival→Profit→Growth), Personal, Social" · "Pay Caps: Companies Act s.197 (11%, 5/10%, 1/3%, no CG post-2018) · BR Act s.35B (RBI)"
 
