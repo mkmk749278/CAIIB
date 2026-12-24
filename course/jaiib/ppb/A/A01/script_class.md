@@ -1,6 +1,6 @@
 # A01 · "What Makes a Bank a Bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c3 (24 Dec 2026)** · Gemini r1, mended by Claude (echo checks, pace, two repeated case questions, the 75% rule proved in RBI's 2014 guidelines) · 16 of 16 past questions, 15 of 15 facts · two blind listens running
+- Status: **c3.1 LOCKED (24 Dec 2026)** · 16 of 16 past questions, 15 of 15 facts · three listening rounds with fresh listeners; last round 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.1 Definition of banking, banking company, licensing, permitted and prohibited business, statutory limits, Nidhi companies, Payments Banks.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Basavaraj (cotton merchant), Rafiq (bus-stand tea seller). Case: Sharavathi Commercial Bank, Shivamogga: Manjunath, Devika, Shankar.
@@ -40,7 +40,7 @@ N007 · Gowri takes two things from the counter, a passbook and a cheque leaf. L
 
 > 1 C: "Passbook + cheque leaf = the core of banking"
 
-N008 · The definition stands in the Banking Regulation Act of nineteen forty-nine. We will call it the BR Act. The RBI Act and the Negotiable Instruments Act will also stand among your options. Leave them.
+N008 · The definition stands in the Banking Regulation Act of nineteen forty-nine. We will call it the BR Act. The RBI Act and the Negotiable Instruments Act will also appear among your options in the exam. Leave them.
 
 > 1 C: "Defined in: Banking Regulation Act, 1949 (BR Act)"
 
@@ -122,7 +122,7 @@ N027 · So Section eight of the BR Act says no. A bank may not buy, sell or bart
 
 > 1 C: "Section 8: No buying, selling, or bartering goods · Exception: realising pledged/hypothecated security"
 
-N028 · A farmer has left twenty bags of groundnuts with Kadamba Bank for a loan, and he does not repay. Thimmaiah's young colleague says, we may not sell goods, so the bags must stay here for ever. Is he right?
+N028 · A farmer has left twenty bags of groundnuts with Kadamba Bank for a loan, and he does not repay. A junior clerk at the next desk says, we may not sell goods, so the bags must stay here for ever. Is he right?
 
 > 1 C: "Loan not repaid · 20 bags of groundnuts in the godown · may the bank sell?" · H: 5 s
 
@@ -184,7 +184,7 @@ N042 · Third, RBI. A new danger appears, say, a fraud that no Act has thought o
 
 > 1 C: "Section 35A(1): RBI power to issue binding directions in public interest / banking policy"
 
-N043 · Two other sections sound like this one, so keep them apart. Twenty-one is about advances, that means loans. Thirty-five is about the inspectors RBI sends. Thirty-five A is about directions. One small letter changes the answer.
+N043 · Two other sections often get mixed up with this one, so keep them apart. Twenty-one is about advances, that means loans. Thirty-five is about the inspectors RBI sends. Thirty-five A is about directions. One small letter changes the answer.
 
 > 1 C: "s. 21 = control advances · s. 35 = inspection · s. 35A = general binding directions"
 
@@ -226,7 +226,7 @@ N052 · Then what does it do with all the deposits, asks Keerthana. Most of it i
 
 > 1 C: "At least 75% of demand deposits: G-Secs / T-bills up to 1 year · at most 25%: deposits with other scheduled commercial banks"
 
-N053 · One more rule, and it is not about money but about places. At least one in four of its access points must be in rural centres. That is twenty-five per cent. An access point is any place where a customer is served, also the small shop that works for the bank as its business correspondent.
+N053 · One more rule, and it is not about money but about places. At least one in four of its access points must be in rural centres. That is twenty-five per cent. An access point is any place where a customer is served, including the small shop that works for the bank as its business correspondent.
 
 > 1 C: "At least 25% of physical access points (incl. business correspondents) in rural centres"
 
@@ -328,7 +328,7 @@ N077 · Buying sugar to sell it later. That is trading in goods, and Section eig
 
 ## From memory
 
-N078 · Pen down now, and four things from memory. Which section says what banking is?
+N078 · Now four things from memory. Which section says what banking is?
 
 > 1 C: "1. Section that defines banking?" · H: 4 s
 
@@ -338,7 +338,7 @@ N079 · Five b. And the broker's commission on a bank's own shares, how much at 
 
 N079a · Two and a half per cent of the issue price. Next, shares of another company?
 
-> 1 C: "2.5% of issue price · 3. Section 19(2) cap?" · H: 6 s
+> 1 C: "2.5% of issue price · 3. Section 19(2) cap?" · H: 8 s
 
 N079b · Thirty per cent, of that company's paid-up capital or of the bank's own capital and reserves, whichever is smaller. And the last: how much may lie in a Payments Bank at the end of the day?
 
@@ -348,7 +348,7 @@ N079c · Two lakh rupees.
 
 > 1 C: "₹2 lakh"
 
-N080 · So now you know what banking is, who may use the name, and why a bank never trades. You know what it may do inside its three fences. And you know why Rafiq's small bank takes his deposit but cannot lend him the boiler.
+N080 · So now you know what banking is, who may use the name, and why a bank never trades. You know what it may do inside its three fences. And you know why Rafiq's small bank takes his deposit but cannot lend him money for the boiler.
 
 > 1 M: centre "What Makes a Bank" · "Definition: s.5(b) money, public, lending/investment; s.5(c) company" · "Guardrails: s.22 RBI licence; s.7 name rule; s.8 no trading; Nidhi ≠ bank" · "Permitted & Limits: s.6(1) bills/lending; universal banking; s.13 2.5% issue price; s.19(2) 30%; s.35A directions" · "Payments Banks: Rs 2L EOD; demand only; no loans/credit cards; 25% rural"
 

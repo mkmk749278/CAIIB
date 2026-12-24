@@ -1,5 +1,7 @@
 # How to write a JAIIB class (every rule was paid for with a class that came back)
 
+**Read `BEFORE_AFTER.md` in this folder first, all pairs. Write the class like its "after" lines from the first word: our first six drafts had every fact and were still a textbook read aloud, and had to be written again. No name of a Direction or Circular in the voice.**
+
 The model is `model_script.md`: fresh listeners scored it 9 for clarity and flow. Copy its form and feel, never its sentences, people or story.
 Learner: a new bank officer, often from science or arts, tired, on a phone, first attempt. JAIIB is the first banking exam: **simpler than the model**. Plain warm Indian English.
 

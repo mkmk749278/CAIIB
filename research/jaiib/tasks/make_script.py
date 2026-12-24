@@ -33,7 +33,7 @@ i = next(k for k, m in enumerate(H) if m[1] == src); j = next((m.start() for m i
 model = ROOT / f'course/jaiib/{P.lower()}/A/A01/script_class.md'; model = model if model.exists() and les != 'A01' else ROOT / 'course/abm/D/D01/script_class.md'; own = ROOT / 'course/jaiib/greetings.md'
 story = (D / 'tasks_plan_extra.md').read_text()
 (d / 'story.md').write_text(story)
-for a, b in ((D / f'plans/{les[0]}_status.md', 'status.md'), (T / 'SCRIPT_RULES.md', 'SCRIPT_RULES.md'), (model, 'model_script.md'), (own if own.exists() else ROOT / 'course/abm/greetings.md', 'greetings.md'), (ROOT / 'tools/gemini/script_check.py', 'script_check.py')): shutil.copy(a, d / b)
+for a, b in ((D / f'plans/{les[0]}_status.md', 'status.md'), (T / 'SCRIPT_RULES.md', 'SCRIPT_RULES.md'), (T / 'BEFORE_AFTER.md', 'BEFORE_AFTER.md'), (model, 'model_script.md'), (own if own.exists() else ROOT / 'course/abm/greetings.md', 'greetings.md'), (ROOT / 'tools/gemini/script_check.py', 'script_check.py')): shutil.copy(a, d / b)
 t = (ROOT / 'tools/research/script_task.md').read_text().replace(' Where it says ABM, read this paper; its Sarang Pumps and Vaishali belong to another module.', '')
 for a, b in dict(NAME=name, RND=rnd, LES=les, TITLE=title, PAPER=f'JAIIB {NAME}', NF=len(f), NQ=len(q), STEPS=f'**Only steps {steps[0]} to {steps[1]}**: the other steps are the neighbour class.' if steps else '').items(): t = t.replace('{' + a + '}', str(b))
 (d.parent / f'{name}_{rnd}.md').write_text(t); subprocess.run([str(ROOT / 'tools/drive/drive.sh'), 'rclone', 'copy', str(d), f'gd:_gemini/handoff/{name}'], check=True) if '--dry' not in sys.argv else 0
