@@ -350,5 +350,5 @@ N101 · Watch yourself for one hour. Which activity of yours fills the pot?
 N102 · In the evening the bucket still stands next to the lathe. The new factory has a roof already. Shailaja signs the loan papers of Mandovi Bank, Tejas holds the paper so that the wind doesn't take it.
 > 12 S: a half-built factory in the evening light
 
-N103 · You always asked what everything costs, he says. And what is the whole firm worth? If somebody wanted to buy it? She looks up. Nobody is buying this one. But in Mangaluru there's an old lady with a cashew factory.
+N103 · You always asked what everything costs, he says. And what is the whole firm worth? If somebody wanted to buy it? She looks up. Nobody is buying this one. But in Mangaluru there's a lady with a cashew factory.
 > 12 C: "Module B is complete · next: Module C, what is a company worth?"

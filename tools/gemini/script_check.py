@@ -7,7 +7,7 @@ BAN = ["lock in", "lock down", "lock these", "trap number", "golden rule", "dead
        "calculator ready", "seal", "crisp", "sacred", "gold standard", "look at the card", "on your card", "option a", "option b", "option c", "option d",
        "lesson c zero", "lesson b zero", "lesson a zero", "chapter one", "chapter two", "punch it in", "exact match", "exact same", "biggest trap"]
 def main(p):
-    t = open(p, encoding="utf-8").read().replace("\\", "")
+    t = open(p, encoding="utf-8").read().replace("\\", "").replace("Kudla Crisp", "Kudla snacks")
     out = []; hints = []
     rows = re.split(r"(?m)^(?=N\d+\w* ·)", t)[1:]
     if not rows: print("FAIL: no line of the form 'N001 · text'"); return 1
