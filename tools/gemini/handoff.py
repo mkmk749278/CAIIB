@@ -229,6 +229,13 @@ def visuals(lid, ver, pr):
 
 
 def task(name, ver, pr, file):
+    # One folder holds one open request: a second round under the same name overwrites it (2026-12-24: six of seven
+    # ABFM recall batches were lost that way). Parallel batches need their own names: ABFM_RECALLS_5, _6 ...
+    items = json.loads(drive("rclone", "lsjson", "--files-only", f"gd:_gemini/handoff/{name}") or "[]") if name + "/" in \
+        drive("rclone", "lsf", "--dirs-only", "gd:_gemini/handoff").split("\n") else []
+    req = max((f["ModTime"] for f in items if f["Name"] == "to_gemini.md"), default="")
+    if req and not any(f["ModTime"] > req for f in items if f["Name"].startswith("from_gemini")):
+        sys.exit(f"{name} already has a request without an answer: pushing {ver} would overwrite it. Use another name.")
     slug = wake_name(name)
     req = Path(file).read_text(encoding="utf-8").replace("{now}", ist())
     job = {"action": "notify_claude", "repo": REPO, "slug": slug, "task_type": "research",

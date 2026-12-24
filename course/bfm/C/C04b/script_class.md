@@ -5,7 +5,7 @@
 * Plan: course/bfm/C/plans_C.md §C04b (v4 split from C04: C4.3 Payment and settlement systems; v3 additions (1)–(4)). Course order v4: C04 → C04b → C05.
 * Syllabus: C4.3 (Payment and settlement systems: RTGS vs NEFT, INFINET/SFMS/SWIFT, NDS/NDS-OM, CCIL, FX-CLEAR, TREPS, DvP, STP, depositories, PSS Act 2007 and Payments Regulatory Board).
 * Facts: `research/bfm/facts/C4.3_C04b.md`, rows cited as [F1]–[F36]. Sums: C04b_numericals. Practice: C04b_practice.
-* Rule version (opening card): "Payment and Settlement Systems Act, 2007 · Payments Regulatory Board Regulations, 2025 (PRB w.e.f. 9 May 2025) · RBI RTGS FAQs (14 Oct 2026) & NEFT FAQs (20 Nov 2026) · RBI LEI Circular (5 Jan 2021) · Master Direction – Access Criteria for NDS-OM Directions, 2025 (updated 27 Apr 2026) · Master Direction – Repo Directions, 2025 · Depositories Act, 1996 · RBI T+1 for outright G-sec trades (24 May 2005) · MPC resolution 4 Dec 2026 (repo 6.00 %) · as at 31 December 2026".
+* Rule version (opening card): "Payment and Settlement Systems Act, 2007 · Payments Regulatory Board Regulations, 2025 (PRB w.e.f. 9 May 2025) · RBI RTGS FAQs (14 Oct 2026) & NEFT FAQs (20 Nov 2026) · RBI LEI Circular (5 Jan 2021) · Master Direction – Access Criteria for NDS-OM Directions, 2025 (updated 27 Apr 2026) · Master Direction – Repo Directions, 2025 · Depositories Act, 1996 · Secondary Market Transactions in Government Securities Directions, 2026 (21 Dec 2026): outright G-sec T+1 · MPC resolution 4 Dec 2026 (repo 6.00 %) · as at 31 December 2026".
 * Greeting / goodbye (new, verified not in course/bfm/greetings.md):
    * Greeting: "Hello, everyone. Settle in with your notebook; tonight we trace the pipes that carry India's money and bonds."
    * Goodbye (c3): "Every rupee and every bond now has its pipe. Pour yourself some tea, and I'll catch you in the next class."
@@ -236,7 +236,7 @@ N067 · Since second April two thousand four, CCIL settles G-secs on DvP Three, 
 > 1 N: "DvP III extended to Gilt Account Holders: 6 Jul 2011" [F23]
 
 N067a · Outright G-sec trades settle on T plus one, so Meera's four fifty-five deal settles on the next working day.
-> 1 C: card "Outright G-sec: T+1 (RBI, eff. 24 May 2005) · FPI may be T+2" · G: glow "T+1" [F34]
+> 1 C: card "Outright G-sec: T+1 (since 24 May 2005; Directions 2026, para 16) · FPI may be T+2" · G: glow "T+1" [F34]
 
 N068 · Let us test DvP Three on Meera's desk. Bonds quote per hundred rupees of face value. She buys three hundred crore rupees at par, one hundred, and sells one hundred eighty crore at one hundred one.
 > 1 S: worked box "Buy ₹300 cr @ ₹100 · Sell ₹180 cr @ ₹101 (same G-sec, illustrative)" [F23]
