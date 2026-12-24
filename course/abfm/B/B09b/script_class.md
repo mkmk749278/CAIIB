@@ -1,6 +1,6 @@
-# B09b · "What Is Left Over: Net Present Value and the Index" · CLASS EDITION (r1, with cue sheet)
+# B09b · "What Is Left Over: Net Present Value and the Index" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 6 to 10)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9.5 (r2), their points mended
 - Syllabus: B3.9 — Investment appraisal techniques: net present value, hurdle rate, unequal lives, profitability index, capital rationing.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Kaivara Silks, Chintamani (Saraswati, Dilip).
@@ -27,7 +27,7 @@ N003 · It has a name. Net present value, N-P-V. And it carries more marks than 
 N004 · Let's do it slowly once. Each year's money times its factor. Three times point eight nine three, two point six eight.
 > 2 B: "Year 1: 3 × 0.893 = 2.679"
 
-N005 · The next three, two point three nine, two point one four, one point nine one.
+N005 · The next three years give two point three nine, two point one four, and one point nine one.
 > 2 B: "Year 2: 3 × 0.797 = 2.391 · year 3: 3 × 0.712 = 2.136 · year 4: 3 × 0.636 = 1.908"
 
 N006 · And the last one, four times point five six seven. Two point two seven.
@@ -39,7 +39,7 @@ N007 · All together eleven point three eight. Minus ten.
 N008 · Plus means, take it. She gets back her ten crore, and twelve per cent for each year on it, and then one point three eight on top.
 > 2 C: "NPV > 0: ACCEPT · NPV < 0: REJECT"
 
-N009 · And if exactly zero comes out? Then she earns just her twelve per cent, not a rupee more. She may, but she needn't.
+N009 · And if exactly zero comes out? Then she earns just her twelve per cent, not a rupee more. She can take it or leave it.
 > 2 C: "NPV = 0: earns exactly the cost of capital → INDIFFERENT"
 
 N010 · Now you. Fifty lakh out. Twenty-two, twenty-four, and twenty come back. Factors for ten per cent, point nine oh nine, point eight two six, point seven five one.
@@ -60,7 +60,7 @@ N013 · Seventy-five point nine minus seventy. Five point nine.
 N014 · In a case, they hardly ever give you the cash flows. They give you profit, depreciation, working capital and the scrap. That's why we had the class about cash.
 > 3 C: "First build the cash flows: PAT + DEPRECIATION"
 
-N015 · Three places where marks are lost. Working capital out in year nought. In the last year, back again. And in the last year, also the salvage value.
+N015 · Three places where marks are lost. Working capital goes out in year zero. In the last year, back again. And in the last year, also the salvage value.
 > 3 C: "Year 0: + working capital OUT · last year: working capital + salvage IN"
 
 N016 · And the money of the first year is already discounted once. Only the money on the first day stays as it is.
@@ -150,7 +150,7 @@ N039 · Between the present value of future cash inflows, and the initial invest
 
 ## Thirty lakh and four wishes
 
-N040 · Here the index shows what it can do. Money for thirty lakh, not more. Three projects. A costs twelve, index one point three. B eighteen, one point two five. C fifteen, also one point two five.
+N040 · Here the index shows what it can do. You have a budget of thirty lakh, not more. Three projects. A costs twelve, index one point three. B eighteen, one point two five. C fifteen, also one point two five.
 > 8 C: "Budget ₹30 L · A: 12, PI 1.30 · B: 18, PI 1.25 · C: 15, PI 1.25"
 
 N041 · A is first, that's clear. Eighteen are left. And now B and C are level. Which one do you take?
@@ -186,7 +186,7 @@ N049 · Question one. The cash flow each year?
 N050 · Depreciation nine, plus five. Fourteen lakh.
 > 9 B: "36 ÷ 4 = 9 · 5 + 9 = ₹14 L"
 
-N051 · Question two. The money of year nought?
+N051 · Question two. The outlay in year zero?
 > 9 C: "2. Year 0?" · H: 6 s
 
 N052 · Forty.

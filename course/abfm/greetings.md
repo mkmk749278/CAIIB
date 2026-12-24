@@ -52,3 +52,4 @@
 | C06 | Nazeer lays four coins on the teapot lid. | "In three seconds one can be wrong very quickly too… Come, show me." | Kudla Foods, Mangaluru; Kotebetta Cables, Somwarpet: Harini, Percy |
 | C05 | Rohini tips the teapot, the first cup goes to Akash. | "What are four rupees a year worth?" The lid on the pot. | Kudla Foods, Mangaluru; Bisle Umbrellas: Vaidehi, Rustom |
 | B08b | A monsoon calendar, June black with orders, minus three in red. | Dattatreya laughs so loudly that somebody looks in. | Varada Tools, Haveri; Gudibande Stoves: Yashoda, Hanif |
+| B09b | Shailaja before two rows of numbers, the light not on yet. | "This rate is what my boss always asks for." | Varada Tools, Haveri; Kaivara Silks, Chintamani: Saraswati, Dilip |
