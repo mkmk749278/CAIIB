@@ -15,3 +15,4 @@
 | A11 | The door that bangs: Savita and Mahesh have not spoken for three weeks. | Four chairs are empty. | Mandovi Bank, Hubballi; case: Haridra Commercial Bank, Ranebennur: Sunanda, Basappa, Imran |
 | A10 | Harsha's letter in the drawer: he may decide on loans up to five lakh. | Two doors bang; that is work for next time. | Mandovi Bank, Hubballi; case: Bennihalla Commercial Bank, Gadag: Umesh, Geeta, Farooq |
 | A17 | "Please bring the file to Navalgund by noon", said to three people. | Perhaps you should ask why he comes at all. | Mandovi Bank, Hubballi; case: Kemmangundi, Tarikere: Girish, Nandini |
+| A20 | Seventy-two, written very small on the board, and below it two hundred and forty. | What does it cost us, each account? | Mandovi Bank, Hubballi; case: Kodachadri Commercial Bank, Hosanagara: Sharada, Vittal |

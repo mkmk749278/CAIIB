@@ -17,7 +17,7 @@ N001 · It was a white car with leather seats, and the bank had been closed for 
 N002 · When a bank is dead, its money is usually not simply gone. It sits somewhere. With borrowers who now think they needn't pay any more. And sometimes with those who ran the bank.
 > 1 S: a white car passing a queue
 
-N003 · This part of the Act is asked less often than the last class, so we go quickly. There is a whole chapter for it, and it has just one purpose. Faster.
+N003 · This part of the Banking Regulation Act, part three A, is asked less often than the last class, so we go quickly. It was put into the Act later, and it has just one purpose. Faster.
 > 1 C: "PART IIIA, BR ACT (ss. 45A to 45X): SPEEDY disposal of winding-up proceedings"
 
 
@@ -32,7 +32,7 @@ N005 · So the law says, now there's only one court. The High Court which closes
 N006 · And if another law says something different? This chapter wins. Over the Companies Act, and over the rules for civil and criminal courts.
 > 2 C: "s. 45A: Part IIIA OVERRIDES the Companies Act, CPC, CrPC and other laws"
 
-N007 · The liquidator makes a list of all open cases, within three months. Then they can be brought here. Only what already lies with a High Court or the Supreme Court as an appeal stays there.
+N007 · The liquidator makes a list of all open cases, within three months of the winding-up order. Then they can be brought here. Only what already lies with a High Court or the Supreme Court as an appeal stays there.
 > 2 C: "s. 45C: list of pending proceedings within 3 MONTHS → transfer · ✗ appeals in a High Court or the Supreme Court"
 
 N008 · Somebody wants to sue the closed bank in his own town, in a civil court. Can he?
@@ -44,13 +44,13 @@ N009 · No. Only the High Court which is closing the bank.
 
 ## The list of the borrowers
 
-N010 · Mubina sat in a cellar for weeks and wrote lists. Whoever owes the bank something goes on it. For this there are six months.
+N010 · Mubina sat in a cellar for weeks and wrote lists. Whoever owes the bank something goes on it. For this there are six months, again from the winding-up order.
 > 3 C: "s. 45D: LISTS OF DEBTORS within 6 MONTHS of the winding-up order"
 
 N011 · So keep the two apart. The list of the court cases, three months. The list of the borrowers, six.
 > 3 C: "Pending cases: 3 months · debtors: 6 months"
 
-N012 · What must stand on it? Who he is and where he lives. How much he owes, and at what interest, up to which day. Which papers there are. And what we want from him. And she had to swear that it is true.
+N012 · What must stand on this list? The fourth schedule tells you. Who he is and where he lives. How much he owes, and at what interest, up to which day. Which papers there are. And what we want from him. And she had to swear that it is true.
 > 3 C: "FOURTH SCHEDULE: name, address · amount · interest rate and date · documents · relief claimed · verified by AFFIDAVIT"
 
 N013 · If there is a security, what it is worth. If there is a guarantor, his name too. And if the borrower has died, the names of his heirs.
@@ -98,7 +98,7 @@ N025 · And whoever isn't fit for such a post may be kept away from all companie
 N026 · But I left the bank two years ago, says one of them. That doesn't help him. The law means those of today, and also those of before.
 > 4 C: "s. 45V: directors, officers, auditors = PAST and PRESENT"
 
-N027 · All of them must help the liquidator, whether they like it or not. And what stands in the books of the bank counts against them, until they show the contrary.
+N027 · All of them must help the liquidator, whether they like it or not. And what stands in the books of the bank counts against them, until they prove the opposite.
 > 4 C: "s. 45I: duty to ASSIST · s. 45F: BOOKS OF ACCOUNT = prima facie evidence against directors, officers, employees"
 
 N028 · For small offences, the High Court can decide in a short trial. For larger ones another judge must sit there, not the one who is closing the bank. That is only fair.
@@ -119,13 +119,13 @@ N031 · Debts can grow too old, and then nobody can ask for them in court. Vikra
 N032 · The clock stops. From the day on which somebody asked the court to close the bank, the time isn't counted.
 > 5 C: "s. 45O: time from the PRESENTATION of the winding-up petition is EXCLUDED (✗ date of the order)"
 
-N033 · And against the directors, it is even sharper. For contracts, there is no end at all. For all other claims it is twelve years, or five years after the first liquidator came. Whichever is longer.
+N033 · And against the directors, it is even sharper. For contracts, there is no time limit at all. For all other claims it is twelve years, or five years after the first liquidator came. Whichever is longer.
 > 5 C: "Claims against DIRECTORS: contract, unpaid calls: NO limit · others: 12 YEARS or 5 YEARS from the first liquidator, whichever is LONGER"
 
-N034 · How does the money come in then? With leave of the High Court, like unpaid land tax. The liquidator sends a certificate to the Collector, and his people collect it.
+N034 · How does the money come in then? With the permission of the High Court, like unpaid land revenue. The liquidator sends a certificate to the Collector, and his people collect it.
 > 5 C: "s. 45T: recovered as ARREARS OF LAND REVENUE: certificate to the COLLECTOR, with leave of the High Court"
 
-N035 · And if somebody will not open the door? The Chief Judicial Magistrate helps, and in the big cities the Chief Metropolitan Magistrate.
+N035 · And if somebody doesn't hand over the things, or will not open the door? The Chief Judicial Magistrate helps, and in the big cities the Chief Metropolitan Magistrate.
 > 5 C: "s. 45S: CHIEF METROPOLITAN or CHIEF JUDICIAL MAGISTRATE takes possession of property and books"
 
 N036 · And the RBI keeps an eye on it all. It can ask for papers from the liquidator. If the Government or the court wishes it, it inspects the closed bank too, and both of them get the report.
@@ -143,7 +143,7 @@ N039 · From January.
 
 ## Case: Devarayanadurga Commercial Bank, Tumakuru
 
-N040 · Five marks from Tumakuru. The Devarayanadurga Commercial Bank is being closed. The petition came on the first of March, and the order on the first of June. Shailaja works for the liquidator.
+N040 · Now a case for five marks, from Tumakuru. The Devarayanadurga Commercial Bank is being closed. The petition came on the first of March, and the order on the first of June. Shailaja works for the liquidator.
 > 6 C: "Case · Devarayanadurga Commercial Bank, Tumakuru · petition 1 March · winding-up order 1 June · Shailaja"
 
 N041 · Gurumurthy was a director until last year. There is a farmhouse, bought in the name of his driver. The driver earns eighteen thousand rupees a month.
@@ -197,7 +197,7 @@ N055 · Two. Which part of the Act is it, and what is it for?
 N056 · Part three A. For speed.
 > 7 C: "Part IIIA: speedy disposal"
 
-N057 · Three. In which schedule does it say what stands on the list of the borrowers?
+N057 · Three. Which schedule says what must stand on the list of the borrowers?
 > 7 C: "Q3. List of debtors → Schedule?" · H: 5 s
 
 N058 · In the fourth.

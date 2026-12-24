@@ -1,6 +1,6 @@
-# A20 · "Seventy-Two Out of Two Hundred and Forty: Controlling" · CLASS EDITION (r1, with cue sheet)
+# A20 · "Seventy-Two Out of Two Hundred and Forty: Controlling" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r1 9 / 9 / 9 / 9, all points mended
 - Syllabus: A6.1 to A6.7 — Controlling: nature, importance, limitations, types, process; planning and controlling.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Kodachadri Commercial Bank, Hosanagara (Sharada, Vittal).
@@ -26,7 +26,7 @@ N003 · The plan was good. The people are good. And Ranjani had directed them we
 N004 · When people hear controlling, they think of a policeman. Somebody hides behind a tree and writes down your number. This is not meant here.
 > 2 S: a policeman behind a tree, crossed out
 
-N005 · Think of driving to Goa at night. You look at the road, you look at the board with the kilometres, and you turn the wheel a little. All the time. This is controlling. You measure, you compare with the plan, and you correct.
+N005 · Think of driving to Goa at night. You look at the road, you look at the milestones, and you turn the wheel a little. All the time. This is controlling. You measure, you compare with the plan, and you correct.
 > 2 C: "CONTROLLING: measure ACTUAL performance · COMPARE with the planned standard · CORRECT the deviation"
 
 N006 · Everybody does it, from the top to the cashier who counts his notes in the evening. It is not only for auditors. And not only for companies, hospitals and colleges need it too.
@@ -38,7 +38,7 @@ N007 · It goes on all the time. An audit at the end of the year does not replac
 N008 · And in which direction does it look? Back, because it checks what has happened. But also forward, because it wants the next month to be better. In the exam, only backward is wrong. Both.
 > 2 C: "BACKWARD-looking AND FORWARD-looking (✗ 'only backward')"
 
-N009 · And it ends with a deed. Whoever writes a beautiful report and then does nothing has reported. He has not controlled.
+N009 · And it must end in action. Whoever writes a beautiful report and then does nothing has reported. He has not controlled.
 > 2 C: "GOAL-oriented · ACTION-oriented: a report without correction is not control"
 
 N010 · Somebody watches the figures of the branches and compares them with what was planned. Is it planning, organising, directing or controlling?
@@ -89,7 +89,7 @@ N023 · Compare the results with what he wanted from it.
 
 ## Where to look, and when to call
 
-N024 · Step four has two tools, and they are mixed up with great pleasure. Ranjani cannot watch everything. If she did, she would sleep in the office.
+N024 · Step four has two tools, and in the exam people often mix them up. Ranjani cannot watch everything. If she did, she would sleep in the office.
 > 4 S: a manager with forty screens
 
 N025 · So first she chooses the few places that decide about life and death. New accounts, bad loans, cash. Everything else may run. This is critical point control. It says where to look.

@@ -1,0 +1,150 @@
+<title>A20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A number on the board + Not a policeman + Five steps for forty-eight accounts + Where to look, and when to call + Before, during, after + What it can do, and what it can't + Twins + Case: Kodachadri Commercial Bank, Hosanagara + Five at the board + Once more, in order (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "Seventy-two. Harsha writes it on the board, very small. Below it he writes the other one, two hundred and forty. That was his own number, for the whole quarter, and half of the quarter is over. So where should they be by now? Half the time, half the accounts. A hundred and twenty. Forty-eight are missing, and until this morning nobody knew it. The plan was good. The people are good. And Ranjani had directed them well. Still nobody looked at the road. The last function of management is missing, controlling. And at the end of this class, you will see why the word last is not quite right. When people hear controlling, they think of a policeman. Somebody hides behind a tree and writes down your number. This is not meant here. Think of driving to Goa at night. You look at the road, you look at the milestones, and you turn the wheel a little. All the time. This is controlling. You measure, you compare with the plan, and you correct. Everybody does it, from the top to the cashier who counts his notes in the evening. It is not only for auditors. And not only for companies, hospitals and colleges need it too. It goes on all the time. An audit at the end of the year does not replace it. And in which direction does it look? Back, because it checks what has happened. But also forward, because it wants the next month to be better. In the exam, only backward is wrong. Both. And it must end in action. Whoever writes a beautiful report and then does nothing has reported. He has not controlled. Somebody watches the figures of the branches and compares them with what was planned. Is it planning, organising, directing or controlling? Controlling. Now let us repair it, with Ranjani and Harsha. There are five steps, and the exam likes to throw them into the wrong order. So walk along with them. First you need something to compare with. Two hundred and forty in a quarter. This is the standard. Some can be counted, like accounts or rupees. Others can hardly be, like how friendly we are. Second, you measure. How many do we really have? Best while the work is going on, and in the same unit as the standard. If you have too much to count, you take a sample. Third, you put the two next to each other. A hundred and twenty should be there. Seventy-two are there. Fourth, and people like to jump over this one, you ask why. Harsha says, my people are lazy. Shilpa says, no, the tablet for the new accounts has been at the repair shop for three weeks. And only then the fifth. You do something about it. A new tablet, from Monday. What would have happened if Harsha had jumped from three to five? He would have shouted at his people. And the tablet would still be broken. And sometimes the people are not wrong at all, and not the tools. The number itself is wrong. Then you may change the standard. This also is a proper correction, and no defeat. A regional manager sees that his costs are eighteen per cent above the budget. He finds the reason and changes something. What was that? And what comes first in the whole process? It was controlling. And first, there is always the standard. One more from a paper. A manager compared three offers for a new software, and he bought the best one. What should he do next? Compare the results with what he wanted from it. Step four has two tools, and in the exam people often mix them up. Ranjani cannot watch everything. If she did, she would sleep in the office. So first she chooses the few places that decide about life and death. New accounts, bad loans, cash. Everything else may run. This is critical point control. It says where to look. And then she sets a border. Up to five per cent off the target, please don't call me. More than that, call me at once. This is management by exception. It says when to call. Careful, this holds for good surprises too. If a branch suddenly sells three times as much, I want to know it. Perhaps they are brilliant. Perhaps something is not in order. A screen shows only those branches where a loan takes longer than allowed. The regional manager goes only there. Which of the two is it? Management by exception. Peter Drucker named eight such key areas. Two look outside, how strong we are in the market and what we do for the public. Two about the new and the quick, innovation and productivity. Two about what we own, things and money. And then the profit, and how good the managers are. So it is not the profit alone. Now you can also ask, at what time do I look? Take a wedding kitchen. Before the cook begins, he smells the milk. If it is sour, it does not go into the pot. This is control before the work. Feedforward control. It looks at what goes in. In a bank, we check the papers of a customer before he gets the loan. While it is cooking, he tastes it and adds a little salt. That is control during the work, concurrent control. It has two children. In the first you turn the wheel a little while you drive, more salt, less fire. Steering. In the second there is a gate. Without a yes, you may not go on to the next step. Screening. And when the guests have gone, he asks how it was. For this wedding it is too late. But the next one gets better. Feedback control. In the exam a fourth word is put beside them, historical control. It doesn't exist by timing. A loan file may only go to the paying desk when the legal officer has written yes. Which kind of control is it, and which of the two children? Concurrent control, screening. There are a few more names, sorted not by time but by something else. Firm rules for everybody, as in two hundred branches. Bureaucratic control. Strategic control looks far ahead, and out of the window. Operational control looks at today, and at the desk. American firms often write everything down. Japanese firms trust more in habit and good will. Explicit, and implicit. What is it good for? You reach the goal, and waste less. You notice if the plan itself was foolish. And there is order and discipline, the fingers stay out of the cash box. And it even gives people more joy, if it is fair. They know in advance how they will be measured. And a boss who sees the figures can let go more easily. So control helps delegation. But it has its limits. How do you measure whether a team has good spirits? You can't, not with a number. You cannot control the Government, or a competitor who opens across the street. People don't like it. Hang a camera over the desk, and everybody feels like a thief. And it costs money. If the lock is more expensive than the box, leave it. So a good system is small, quick, and honest. It looks only at important things, and it can change if the world changes. Which one can the best control system not control? The waste of paper, the policy of the Government, or late files? The policy of the Government. And now, why last is not quite right. Planning gives you the number. Without it, what will you compare with? Controlling would be blind. And the other way round, a plan that nobody follows up is only paper. Like this one here on the board. It is without meaning. The books call them Siamese twins. And what you learn from controlling goes into the next plan. So it is not the end. It is a circle. Planning says what should be. It prescribes. Controlling says how it went. It evaluates. And both look back, and forward. Planning without controlling, and controlling without planning. Which one is blind? Controlling without planning. It has nothing to look for. Five marks from the hills above Kollur. The Kodachadri Commercial Bank wants to decide gold loans within thirty minutes. Sharada, the operations head, is shown only those branches which need more than forty. Hosanagara needs fifty-five. Vittal, the manager there, blames his appraiser. Sharada goes there and finds that the scale has to be carried over from another room, each time. Question one. What is the standard, and how large is the deviation? Thirty minutes. Twenty-five too many. Question two. She sees only branches above forty. The name for it? Management by exception. Question three. Which step had Vittal left out? The analysis. He had not asked why. Question four. From now on the purity of the gold is tested before the papers are filled in. Without a yes, nothing goes on. What kind of control? Screening, so concurrent control. Question five. At the end of the month they talk about what went wrong. Which kind by time? Feedback control. Harsha wipes the board clean. Five short ones for him, and for you. One. The five steps begin with what, and end with what? With standards. And with corrective action. Two. Where to look. Which tool? Critical point control. Three. The control which prevents, before the work begins? Feedforward. Four. Is controlling only backward-looking? No. Forward too. Five. Which control uses the same rules for all branches? Bureaucratic control. Look away from the screen. The five steps, with the tablet in your mind. Set the standard, measure, compare, ask why, and correct. And the three kinds by time? Feedforward, concurrent, feedback. Take one number that you want to reach this month. Where should it stand today, and where does it stand? On Monday the new tablet comes. On Friday Harsha writes a hundred and ten on the board, and this time it's large. Ranjani nods. And what does it cost us, she asks? Each account? Harsha opens his mouth, and closes it again. Nobody has asked him this before."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

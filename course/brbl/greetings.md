@@ -14,3 +14,4 @@
 | A06b | Mubina brings a round cake and a knife. | And next time we talk about chairs. | Kumaradhara Bank, Puttur; case: Swarnamukhi Commercial Bank, Srikalahasti: Vamsi, Hemalatha, Subramanyam, Srinath |
 | A15 | Vikrant pulls an iron trunk out from under the stairs, and he sneezes four times. | Two men with a letter, and no umbrella. | Kumaradhara Bank, Puttur; case: Papikonda, Devipatnam: Sarojini, Murali |
 | A16 | New locks at the bank across the river. | A marriage, she asks? With whom? | Kumaradhara Bank, Puttur; case: Biligiri, Yelandur: Devaki, Chandrasekhar |
+| A17 | Mubina once locked up a bank, twenty-one keys on one ring. | The director's new car, in his wife's name. | Kumaradhara Bank, Puttur; case: Talacauvery Commercial Bank, Madikeri: Kusuma, Poovaiah |

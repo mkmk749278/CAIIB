@@ -30,7 +30,7 @@ N005 · You put on one side what you get. Money, praise, a good chair. On the ot
 > 2 C: "OUTCOME / INPUT, mine vs the other person's OUTCOME / INPUT"
 
 N006 · Let us calculate it. Thirty thousand rupees for forty-eight hours a week. How much is that for each weekly hour? And for the friend, with forty hours?
-> 2 C: "Akash: 30,000 ÷ 48 = ? · friend: 30,000 ÷ 40 = ?" · H: 10 s
+> 2 C: "Akash: 30,000 ÷ 48 = ? · friend: 30,000 ÷ 40 = ?" · H: 15 s
 
 N007 · Six hundred and twenty-five for him. Seven hundred and fifty for his friend.
 > 2 C: "₹625 < ₹750 → UNDER-REWARD → anger"
@@ -47,7 +47,7 @@ N010 · With whom do we compare? There are four possibilities. With a colleague 
 N011 · And what does Akash do now? He may simply work less. He may ask for more. He may tell himself, I learn more here than my friend. He may drag the other one down. He may pick another person to look at. Or he leaves.
 > 2 C: "6 ways: change INPUT · change OUTCOME · distort own view · act on or distort the OTHER · change the REFERENT · LEAVE"
 
-N012 · Fairness has three faces, by the way. What I got. How it was decided. And how they spoke to me when they told me.
+N012 · Fairness has three faces, by the way. What I got, that is the distributive one. How it was decided, the procedural one. And how they spoke to me when they told me, the interactional one.
 > 2 C: "DISTRIBUTIVE justice: the result · PROCEDURAL: the process · INTERACTIONAL: how I was treated"
 
 N013 · Two clerks get the same bonus. But nobody knows by which rule it was given. Which of these three is missing?
@@ -128,7 +128,7 @@ N035 · Negative reinforcement. Something unpleasant goes away, and the good wor
 
 ## From inside, or from outside
 
-N036 · Harsha paints. On Sundays, for four hours, and nobody pays him for it. There are two main kinds of motivation, and here you see the first one. It comes from the thing itself. Intrinsic.
+N036 · Out of the office, to Harsha. He paints on Sundays, for four hours, and nobody pays him for it. There are two main kinds of motivation, and here you see the first one. It comes from the thing itself. Intrinsic.
 > 5 C: "INTRINSIC: joy, curiosity, mastery of the activity itself"
 
 N037 · The other kind comes from outside. Salary, a prize, or the fear of a letter from Panaji. Extrinsic. If they offer you a third kind, status motivation for example, it isn't a main kind.
@@ -137,10 +137,10 @@ N037 · The other kind comes from outside. Salary, a prize, or the fear of a let
 N038 · What happens if somebody pays Harsha for each picture? It may be that he soon paints only for the money. Paying can push out the joy.
 > 5 C: "OVERJUSTIFICATION effect: outside reward can weaken inner motivation"
 
-N039 · Deci and Ryan made a theory of it, the self-determination theory. Every human being needs three things. To decide by himself, to be good at something, and to be with others.
+N039 · Deci and Ryan made a theory of it, the self-determination theory. Every human being needs three things. Autonomy, so he decides by himself. Competence, he is good at something. And relatedness, he is together with others.
 > 5 C: "SELF-DETERMINATION THEORY · DECI and RYAN: AUTONOMY · COMPETENCE · RELATEDNESS"
 
-N040 · And between outside and inside, there are four steps. I do it for the prize. I do it because otherwise I feel ashamed. I do it because I find it important. And I do it because it is a part of me.
+N040 · And between outside and inside, there are four steps. External, I do it for the prize. Introjected, I do it because otherwise I feel ashamed. Identified, I do it because I find it important. And integrated, I do it because it is a part of me.
 > 5 C: "Amotivation → EXTERNAL → INTROJECTED (guilt) → IDENTIFIED (important to me) → INTEGRATED (part of me) → intrinsic"
 
 N041 · A trainee learns for this exam because he finds the knowledge important for his work. Not for fun, and not for the prize. Which of the four steps?
@@ -155,10 +155,10 @@ N042 · The third, identified. It still counts as extrinsic, although it comes f
 N043 · Two men, Hackman and Oldham, asked, can one build the work itself so that people like to do it? They found five things.
 > 6 B: five empty boxes
 
-N044 · Do you need different skills for it? Do you see it from the beginning to the end? Does it matter to somebody? May you decide? And do you see how good it was?
+N044 · Variety, do you need different skills for it? Identity, do you see it from the beginning to the end? Significance, does it matter to somebody? Autonomy, may you decide? And feedback, do you see how good it was?
 > 6 C: "JOB CHARACTERISTICS MODEL: SKILL VARIETY · TASK IDENTITY · TASK SIGNIFICANCE · AUTONOMY · FEEDBACK"
 
-N045 · And there is a formula for it. The first three are averaged. The last two are multiplied with it, so they weigh more.
+N045 · And there is a formula for it, the motivating potential score. The first three are averaged. The last two are multiplied with it, so they weigh more.
 > 6 C: "MPS = (variety + identity + significance) ÷ 3 × autonomy × feedback"
 
 N046 · Variety six, identity five, significance four. Autonomy six, feedback four. First the average of the first three, then times autonomy and times feedback.
@@ -173,7 +173,7 @@ N048 · At the end, what can a bank really give? Money in many clothes, bonus, a
 N049 · And without money. A career, a richer job, a thank you, safety, a seat at the table.
 > 6 C: "NON-FINANCIAL: career advancement, job enrichment, recognition, job security, participation, empowerment, status"
 
-N050 · And the room itself, the canteen, the light, the chairs. It is part of the surroundings. If shares of the company stand in this list, take them out. Shares are money.
+N050 · And the room itself, the canteen, the light, the chairs. It is part of the work environment. If shares of the company stand in this list, take them out. Shares are money.
 > 6 C: "ENVIRONMENT: office layout, cafeteria, ergonomics · ✗ stock options (financial)"
 
 
@@ -234,7 +234,7 @@ N067 · Between effort and performance.
 > 8 C: "Effort → performance"
 
 N068 · Three. The three needs of the self-determination theory?
-> 8 C: "Q3. SDT: 3 needs?" · H: 7 s
+> 8 C: "Q3. SDT: 3 needs?" · H: 8 s
 
 N069 · Autonomy, competence, relatedness.
 > 8 C: "Autonomy · competence · relatedness"

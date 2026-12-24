@@ -1,6 +1,6 @@
-# A17 · "Somebody Has to Close It: Moratorium and Winding Up" · CLASS EDITION (r1, with cue sheet)
+# A17 · "Somebody Has to Close It: Moratorium and Winding Up" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r1 8 / 8.5 / 8.5 / 9, all points mended
 - Syllabus: A4.10 (part 1) — Suspension of business and winding up of banking companies.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); Mubina's first job; see `story_A.md`. Case: Talacauvery Commercial Bank, Madikeri (Kusuma, Poovaiah).
@@ -71,7 +71,7 @@ N017 · On the second road the RBI comes to the court. Sometimes it must. If the
 N018 · And sometimes it may. If the bank doesn't have the minimum capital. If it has lost its licence. If it may take no new deposits. If its own papers show that it cannot pay. Or if it harms the depositors by going on.
 > 3 C: "MAY apply: capital short (s. 11) · licence problem (s. 22) · barred from deposits · compromise not workable · returns show inability · harmful to depositors"
 
-N019 · A question had the first three of these, and below them, any of the above. You can tick that with a quiet heart.
+N019 · A question had the first three of these, and below them, any of the above. You can tick that calmly.
 > 3 C: "s. 11 failure · s. 22 · deposits prohibited → 'ANY OF THE ABOVE' ✓"
 
 N020 · May the judge stop it again half way? Only if it is certain that every depositor gets everything.
@@ -95,7 +95,7 @@ N024 · And now Mubina comes in. The court needs somebody who gathers everything
 N025 · Who becomes this person? If the RBI has asked for the closing, then it is the RBI itself, or the State Bank, or another bank that the Government has named.
 > 4 C: "s. 39: OFFICIAL LIQUIDATOR on RBI's application: RBI, SBI, another NOTIFIED bank, or a named individual"
 
-N026 · And every High Court has a man for banks too, the court liquidator. The Central Government sends him.
+N026 · And every High Court has an officer for banks too, the court liquidator. The Central Government sends him.
 > 4 C: "s. 38A: COURT LIQUIDATOR attached to a High Court, appointed by the CENTRAL GOVERNMENT"
 
 N027 · His salary is paid from what the bank still has. So the longer it takes, the less there is for the others. That's why the law makes him hurry.
@@ -104,10 +104,10 @@ N027 · His salary is paid from what the bank still has. So the longer it takes,
 N028 · After two months, he must tell the judge how much cash there is, and how much will come soon.
 > 4 C: "Preliminary report to the High Court within 2 MONTHS (s. 41): cash in hand and expected"
 
-N029 · But before that, he writes letters. Within fifteen days, to everybody who has a special claim. The answer must come within one month.
+N029 · But before that, he writes letters. Within fifteen days, to everybody with a preferential claim. The answer must come within one month.
 > 4 C: "Within 15 DAYS: notice to preferential and secured creditors · they answer within 1 MONTH (s. 41A)"
 
-N030 · And if somebody sleeps over it? If he was in the first row, he now stands with all the others. He loses his place, but not his money.
+N030 · And if somebody misses it? Then he loses his place in the first row, and his claim becomes an ordinary debt. He loses his place, but not his money.
 > 4 C: "Late PREFERENTIAL claim → treated as an ORDINARY debt (✗ lost)"
 
 N031 · And if somebody has a house as security and does not say what it is worth, then the liquidator says it. And that holds.
@@ -140,10 +140,10 @@ N038 · Third, all other depositors, also up to two hundred and fifty. And if yo
 N039 · And what is left then is shared among all, each in proportion to his claim.
 > 5 C: "Then: remaining assets PRO RATA"
 
-N040 · But who can live on two hundred and fifty rupees, asks Vikrant? Nobody. And that is why this queue is hardly used today. Our deposits are insured, and for insured banks, these two hundred and fifty rupees do not hold at all. The insurance pays, much more, and then it takes its own share from what is left.
+N040 · But who can live on two hundred and fifty rupees, asks Vikrant? Nobody. And that is why this queue is hardly used today. Our deposits are insured, and for insured banks, the rule of two hundred and fifty rupees does not apply at all. The insurance pays, much more, and then it takes its own share from what is left.
 > 5 C: "Insured bank (DICGC liable): ₹250 rules do NOT apply · DICGC pays depositors, then recovers from the assets"
 
-N041 · In the exam they asked, savings depositors with up to two hundred and fifty rupees, which place in the queue have they?
+N041 · In the exam they asked, savings depositors with up to two hundred and fifty rupees, which place do they have in the queue?
 > 5 C: "Savings depositors, up to ₹250 → which preference?" · H: 6 s
 
 N042 · The second. After the preferential payments under company law.
@@ -155,10 +155,10 @@ N042 · The second. After the preferential payments under company law.
 N043 · Can a bank close itself, just because the owners are old and tired? Yes. But there's a lock on this door. The RBI must first confirm in writing that this bank can pay all its debts in full.
 > 6 C: "s. 44: VOLUNTARY winding up only with RBI's CERTIFICATE: able to pay ALL debts IN FULL"
 
-N044 · The court may watch over it. And if it turns out that the money isn't enough, then the court can take it over itself. If the RBI asks for this, the court has to.
+N044 · The court may watch over it. And if it turns out that the money isn't enough, then the court can take the winding up over itself. If the RBI asks for this, the court has to.
 > 6 C: "High Court: supervision, or compulsory winding up · MAY on its own · SHALL on RBI's application"
 
-N045 · Now two sentences. A bank may close itself only with a certificate of the RBI. And, the two hundred and fifty rupees hold for insured banks too. Which one is true?
+N045 · Now two sentences. A bank may close itself only with a certificate of the RBI. And, the rule of two hundred and fifty rupees applies to insured banks too. Which one is true?
 > 6 C: "1. Voluntary: needs RBI certificate · 2. ₹250 rule applies to insured banks → true?" · H: 8 s
 
 N046 · Only the first.
@@ -167,7 +167,7 @@ N046 · Only the first.
 
 ## Case: Talacauvery Commercial Bank, Madikeri
 
-N047 · Five marks from Madikeri. The registered office of the Talacauvery Commercial Bank is there, and there is no office of the RBI in the town. Poovaiah wants to take out his eight lakh on Monday, and he has the right to it.
+N047 · Now a case for five marks, from Madikeri. The registered office of the Talacauvery Commercial Bank is there, and there is no office of the RBI in the town. Poovaiah wants to take out his eight lakh on Monday, and he has the right to it.
 > 7 C: "Case · Talacauvery Commercial Bank, Madikeri · no RBI office there · Poovaiah: ₹8 lakh due, asks on Monday"
 
 N048 · On Thursday he still has nothing. He shouts, now you are finished. Kusuma, the manager, also hears that a creditor wants to go to the N-C-L-T.
@@ -222,7 +222,7 @@ N063 · Two.
 > 8 C: "2"
 
 N064 · Three. The first report of the liquidator, after how long?
-> 8 C: "Q3. Preliminary report within?" · H: 4 s
+> 8 C: "Q3. Preliminary report within?" · H: 6 s
 
 N065 · Two months.
 > 8 C: "2 months"
