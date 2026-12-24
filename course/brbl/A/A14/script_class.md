@@ -113,8 +113,8 @@ N029 · If it does not work out, the RBI can give more time. But not more than a
 N030 · And the second clock runs for six months. By then, the public must be able to read it. In a newspaper that people read in the town of the head office.
 > 5 C: "CLOCK 2: published in a NEWSPAPER within 6 MONTHS (Rule 15), circulating where the principal office is"
 
-N031 · Not in a trade magazine. A newspaper is something that comes out at least once a week, and that is not only for business people.
-> 5 C: "Newspaper = at least once a WEEK · ✗ banking, trade or economic journal"
+N031 · What counts as a newspaper here? It must come out at least once a week. A journal counts too, but only one for banking or business, and also every week. Not a film magazine, and not one that comes four times a year.
+> 5 C: "Newspaper or journal, at least once a WEEK · a journal only if banking, commercial, financial or economic"
 
 N032 · So three for the RBI. Six for the newspaper.
 > 5 C: "RBI: 3 months · newspaper: 6 months"
@@ -203,8 +203,8 @@ N056 · In the twelfth, contingent liabilities.
 N057 · Question four. What is wrong with the magazine?
 > 8 C: "4. Quarterly banking magazine → what is wrong?" · H: 6 s
 
-N058 · It must be a newspaper, one that appears at least once a week, and not a banking magazine.
-> 8 C: "Newspaper, weekly at least, local circulation"
+N058 · Banking is fine. But it must come out at least once a week, and people in Mudigere must be able to get it.
+> 8 C: "At least WEEKLY · circulating where the principal office is"
 
 N059 · Question five. The accounts are ready only in August. Is this still possible for the RBI?
 > 8 C: "5. To RBI in August → possible?" · H: 7 s

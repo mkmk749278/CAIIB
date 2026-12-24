@@ -26,13 +26,13 @@ N003 · Three things are lying on the table here, and people mix them up all the
 N004 · What stands in the letter is authority. It is the right to give orders and to decide, and others must follow. He has it because of his post, and not because he is a nice person. If he moves to another chair tomorrow, it stays here.
 > 2 C: "AUTHORITY: legitimate right of a POSITION to give orders and expect obedience"
 
-N005 · And Ganapati? He has no letter at all. But when he says to the drivers, come at seven, they come at seven. That is power. Power is simply that you can move other people, with or without a letter.
+N005 · And Ganapati, our peon? He has no letter at all. But when he says to the drivers, come at seven, they come at seven. That is power. Power is simply that you can move other people, with or without a letter.
 > 2 C: "POWER: ability to influence what others do · wider than authority, needs no post"
 
-N006 · Where does authority really come from? There are three answers. The first says, from above, from the post. The second turns it around. It comes from below, because the people accept it. If nobody follows, the finest letter is only paper.
+N006 · Where does authority really come from? There are three answers, and each has a name. The formal theory says, it comes from above, from the post. The acceptance theory turns it around. It comes from below, because the people accept it. If nobody follows, the finest letter is only paper.
 > 2 C: "1. FORMAL theory: from the position · 2. ACCEPTANCE theory: from the subordinates who accept it"
 
-N007 · And the third says, from what you know. If the server is down, everybody listens to the boy from IT, also the general manager. The competence theory.
+N007 · And the third is the competence theory. It comes from what you know. If the server is down, everybody listens to the boy from IT, even the general manager.
 > 2 C: "3. COMPETENCE theory: from knowledge and skill"
 
 N008 · Now the kinds, you have met them already on the chart. Line authority gives orders. Staff authority gives advice. And there is a third one, functional authority. The specialist may give orders after all, but only in his own small field. Safety rules for all computers, for example.
@@ -80,7 +80,7 @@ N019 · Back to the five lakh. When Ranjani wrote this letter, she did three thi
 N020 · The right went down to him. But the answer goes up. He answers to her for every loan, and she still answers for him to Panaji. If one of these loans goes bad, she cannot say, but he had the letter.
 > 4 C: "Authority flows DOWN · responsibility and accountability flow UP · accountability can NEVER be delegated"
 
-N021 · And the two must have the same size. Suppose she had written, you answer for all loans in the town, but you may sign only for ten thousand. Then she would have given him a stone, and no hammer. You know the word for it, parity.
+N021 · And the two must have the same size. Suppose she had written, you answer for all loans in the town, but you may sign only for ten thousand. Then she would have given him a stone, and no hammer. The books call this parity, authority and responsibility must be equal.
 > 4 C: "PARITY: authority commensurate with responsibility"
 
 N022 · If it is so good, why do so few people do it? Ranjani needed half a year for this letter. If he can do it, what do they need me for, she thought. That is the fear of losing power.
@@ -101,7 +101,7 @@ N025 · It asks the zonal manager. He has handed over the authority, and kept th
 N026 · One letter for one Harsha, that is delegation. Now think bigger. Panaji says, from the first of April, every trained branch manager in the whole bank may approve retail loans up to fifteen lakh, within the policy. What has changed?
 > 5 C: "Head Office → all trained branch managers: retail loans up to ₹15 lakh within policy"
 
-N027 · The whole house decides lower down now. That is decentralisation. If everything important is decided at the top, we call it centralisation. And in that case with the fifteen lakh, the answer is, more decentralisation. Panaji keeps the policy and the oversight.
+N027 · Many decisions have moved down, in the whole bank. That is decentralisation. If everything important is decided at the top, we call it centralisation. So with these fifteen lakh, the bank has become more decentralised. Panaji only keeps the policy, and an eye on it.
 > 5 C: "CENTRALISATION: decisions concentrated at the top · DECENTRALISATION: spread systematically to lower levels"
 
 N028 · Put the two words side by side, because they sound alike. Delegation is between you and the one below you, and no boss can live without it. Decentralisation is a policy for all levels, and the top may choose it or not.
@@ -113,40 +113,40 @@ N029 · And one mistake sits in many heads. We have two hundred branches, so we 
 N030 · What does a bank do in real life? It does both. A home loan is decided near the customer, because that is quick. But the treasury, the risk policy and the big questions about capital stay at the top. A mistake there would hit the whole bank.
 > 5 C: "Banks do both: routine branch credit → decentralised · treasury, risk policy, strategic capital → centralised"
 
-N031 · One old key says, formal organisations like banks are centralised, and informal ones decentralised. That mixes two different things. Leave it.
+N031 · Some old notes say, a formal organisation is always centralised, and an informal one is always decentralised. No. Formal means, it is planned and written down. Centralised means, the top decides. These are two different questions.
 > 5 C: "✗ 'formal = centralised, informal = decentralised'"
 
 N032 · The bank buys one software for all branches, chosen at the top. And every manager may give fifty rupees back to an angry customer without asking. Which one is centralised, and which one is decentralised?
 > 5 C: "One software, chosen at the top · ₹50 back to a customer, any manager → ?" · H: 7 s
 
-N033 · The software is centralised. The fifty rupees are decentralised.
+N033 · The choice of the software is centralised. The power to give back fifty rupees is decentralised.
 > 5 C: "Software: centralised · ₹50: decentralised"
 
 
 ## Too many people at the door
 
-N034 · At eleven, nine people stand at Ranjani's door, and all of them only want one minute. Remember the span of control. How many people can one manager really look after?
+N034 · If decisions move down, each manager gets more to do, and also more people. At eleven, nine of them stand at Ranjani's door, and all of them only want one minute. How many people can one manager really look after? This number is called the span of control.
 > 6 C: "SPAN OF CONTROL / SPAN OF MANAGEMENT: number of subordinates one manager can effectively supervise directly"
 
-N035 · Narrow means few people for each boss, and so you need more floors. The house is tall. Messages lose something on every staircase, and all these bosses cost salaries. Wide means many people for each, and a flat house.
+N035 · Narrow means few people for each boss, and so you need more floors. It becomes a tall organisation. Messages lose something on every floor, and all these bosses cost salaries. Wide means many people for each boss, and a flat organisation.
 > 6 C: "NARROW → tall, more levels, slower communication, higher payroll · WIDE → flat, fewer levels, lower cost"
 
 N036 · In some books you read, six is the right number. Do not believe it. It depends on how different the tasks are, how much time each person needs, and how good both sides are at their work.
 > 6 C: "No fixed number: nature and variety of work · time needed per person · ability of manager and subordinates"
 
-N037 · Why does it become too much so fast? Think of a wedding with three cousins. Ranjani talks with each of them. That is one kind. Each cousin talks about the other two, and she must know that too. And she talks with them in groups. Graicunas counted all of it.
+N037 · Why does it become too much so fast? Say Ranjani has only three officers. She talks with each of them alone. These are the direct relations. The officers also talk with each other, and that is her business too, the cross relations. And she talks with them in groups. A man called Graicunas counted all of it.
 > 6 C: "GRAICUNAS: direct single = n · cross = n(n − 1) · direct group = n(2ⁿ⁻¹ − 1)"
 
-N038 · For three people it goes like this. Three single ones, six across, and nine in groups. Together eighteen.
+N038 · For three people it goes like this. Three direct ones, six cross ones, and nine in groups. Together eighteen.
 > 6 C: "n = 3: 3 + 6 + 9 = 18 · all in one: R = n(2ⁿ⁻¹ + n − 1)"
 
-N039 · With five people, you remember, it was one hundred. Now one more comes. The formula is on the screen, and two to the power of five is thirty-two. What do you get for six?
-> 6 C: "n = 6: 6 × (32 + 6 − 1) = ?" · H: 12 s
+N039 · With five people it is one hundred. Now one more comes. Here is his formula, slowly. Take two, to the power of one less than your people. Add your people, less one. And multiply all of it by your people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
+> 6 C: "n = 6: 6 × (32 + 6 − 1) = ?" · H: 16 s
 
 N040 · Two hundred and twenty-two. One person more to help you, and more than double the relations.
 > 6 C: "6 × 37 = 222 (n = 5 → 100)"
 
-N041 · And a sum from the exam. Five hundred and sixty employees and sixteen supervisors. Four supervisors have fifteen each, and three have twelve each. The others share the rest equally. How many does each of them have?
+N041 · A sum from the exam asks for this span too, so take your calculator. Five hundred and sixty employees and sixteen supervisors. Four supervisors have fifteen each, and three have twelve each. The others share the rest equally. How many does each of them have?
 > 6 C: "560 employees · 16 supervisors · 4 × 15 · 3 × 12 · the others share the rest → each?" · H: 25 s
 
 N042 · Sixty and thirty-six make ninety-six. So four hundred and sixty-four are left, for nine supervisors. That is a little more than fifty-one each.
@@ -155,22 +155,22 @@ N042 · Sixty and thirty-six make ninety-six. So four hundred and sixty-four are
 
 ## What makes a house heavy
 
-N043 · In the afternoon Panaji calls. They want to rebuild the whole structure, and they ask Ranjani what one must think of. So she collects what hurts in such houses.
+N043 · In the afternoon Panaji calls. Decisions, levels, spans, all of this will be planned new for the bank. And they ask Ranjani, what usually goes wrong with a structure? She writes down four things.
 > 7 C: "Key issues in a structure"
 
 N044 · The first thing is how much is written down. In the army there is a rule for everything, even for your shoes. That is high formalisation. Do not mix it with centralisation. The one asks, is it written down? The other asks, who decides?
 > 7 C: "FORMALISATION: how far roles and rules are defined (army: high) · not the same as CENTRALISATION (who decides)"
 
-N045 · The second is that a bank becomes complicated by itself. Inside there are its products, its software and its many departments. Outside there are markets, customers and suppliers. So a small bank can be complicated too.
+N045 · The second is complexity. A bank becomes complicated by itself. Inside there are its products, its software and its many departments. Outside there are markets, customers and suppliers. So a small bank can be complicated too.
 > 7 C: "COMPLEXITY, internal: products, technology, HR, processes, structure · external: markets, suppliers, customers, stakeholders"
 
-N046 · The third is that a house does not like to be moved. You decide on it in January, and in December the old forms are still there. This is structural inertia. And while you rebuild for years, the business outside runs away.
+N046 · The third is that a big organisation does not like to move. You decide on it in January, and in December the old forms are still there. This is structural inertia. And while you rebuild for years, the business outside runs away.
 > 7 C: "STRUCTURAL INERTIA: the organisation resists change to its structure · long reorganisation = danger to survive"
 
-N047 · And the fourth is old quarrels which nobody has caused. The adviser says, they never listen to me. The branch manager says, she has the ideas, and I have the trouble. That is line against staff. It is not a bad character. It is built into the house.
+N047 · And the fourth is old quarrels which nobody has caused. The adviser says, they never listen to me. The branch manager says, she has the ideas, and I have the trouble. That is line against staff. Neither of them is a difficult person. It is built into the structure.
 > 7 C: "LINE vs STAFF conflict: different views, who has authority, who answers for the result"
 
-N048 · With two bosses in a matrix, it is the same. Two people pull at one Deepa. So whoever leads such a team must be able to settle quarrels.
+N048 · In a matrix it is the same. There one officer has two bosses, one for her department and one for her project, and both pull at her. So whoever leads such a team must be able to settle quarrels.
 > 7 C: "MATRIX conflict: two bosses → needs conflict handling, negotiation, people skills"
 
 N049 · In a bank everything stands in a rule book, but every branch decides for itself inside these rules. Is it highly formalised, highly centralised, or both?
@@ -182,13 +182,13 @@ N050 · Formalised, yes. Centralised, no.
 
 ## Which house for which bank?
 
-N051 · And now the big question from Panaji, which structure is the right one? A man called Alfred Chandler looked at large companies, and he found an order. First they changed what they wanted to do. And then, usually too late, they changed the house.
+N051 · And now the big question from Panaji, which structure is the right one? A man called Alfred Chandler looked at large companies, and he found an order. First they changed what they wanted to do. And then, usually too late, they changed the structure.
 > 8 C: "Alfred CHANDLER: STRUCTURE FOLLOWS STRATEGY"
 
-N052 · So the plan comes first and the walls come second. A small bank with one product lives well with departments by trade. Then it adds insurance, cards and mutual funds. The centre is choking, and the bank makes divisions out of it. If they turn the sentence around, it is wrong.
+N052 · So his famous sentence is, structure follows strategy. A small bank with one product lives well with a functional structure, with a credit department and an accounts department. Then it sells insurance and mutual funds as well. The centre is choking, and the bank changes to a divisional structure. Each business gets its own division. If an option says that strategy follows structure, it is wrong.
 > 8 C: "One product: functional, centralised → many products, markets: multi-divisional · ✗ 'strategy follows structure'"
 
-N053 · And a woman, Joan Woodward, looked at the machines. Somebody who sews one dress for one bride works in another house than somebody who makes a million soaps, or an oil refinery that never stops.
+N053 · And a woman, Joan Woodward, looked at the machines. A tailor sews one dress for one bride, that is unit production. A factory makes a million soaps, mass production. And an oil refinery never stops, that is process production. Each of them needs a different structure.
 > 8 C: "Joan WOODWARD: structure depends on TECHNOLOGY: unit / small batch · mass production · continuous process"
 
 N054 · Then there is the size. And how restless it is outside. So the answer for Panaji has four words, and none of them is a number. Strategy, technology, size, surroundings.
@@ -233,11 +233,11 @@ N065 · No. She answers to him, and he answers to Head Office.
 N066 · Question four. Next year, Head Office gives all branches of the bank this power. Is it still delegation only?
 > 9 C: "4. All branches get this power → called?" · H: 7 s
 
-N067 · It is now decentralisation, a policy for the whole house.
+N067 · It is now decentralisation, a policy for the whole bank.
 > 9 C: "Decentralisation"
 
-N068 · Question five. Geeta has four officers. By the formula, how many relations are that? Two to the power of three is eight.
-> 9 C: "5. n = 4: 4 × (8 + 4 − 1) = ?" · H: 9 s
+N068 · Question five. Geeta has four officers. How many relations are that, by the formula? Two to the power of three is eight. Add three, and then times four.
+> 9 C: "5. n = 4: 4 × (8 + 4 − 1) = ?" · H: 14 s
 
 N069 · Forty-four.
 > 9 C: "4 × 11 = 44"
@@ -269,7 +269,7 @@ N076 · Authority.
 N077 · Four. Fewer people for each boss. More levels or fewer levels?
 > 10 C: "Q4. Narrower span → more or fewer levels?" · H: 5 s
 
-N078 · More. The house becomes tall.
+N078 · More. The organisation becomes tall.
 > 10 C: "Narrow = tall"
 
 N079 · Five. A bank wants the treasury to be decided in every branch, and the fifty rupees at Head Office. What do you say?
@@ -290,7 +290,7 @@ N082 · A task, a right, and somebody who answers for it. And in the end, she ke
 N083 · And the five powers?
 > 11 C: "5 powers?" · H: 10 s
 
-N084 · Reward and fear. The chair and the knowledge. And the one whom you like.
+N084 · Reward, coercive, legitimate, expert and referent.
 > 11 M: "Authority (line, staff, functional) and power (reward, coercive, legitimate, expert, referent) | Delegation: 3 elements, parity, barriers | Centralised or decentralised | Span: Graicunas | Formalisation, complexity, inertia, conflict | Structure follows strategy"
 
 N085 · Think of one thing which your manager gave to you this month. Did you get the task, and the right too? Or only the task?
