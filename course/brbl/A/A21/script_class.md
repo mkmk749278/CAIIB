@@ -1,4 +1,4 @@
-# A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (r1, with cue sheet)
+# A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (r2, with cue sheet)
 
 - Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
 - Syllabus: A5.3, A5.4, A5.5 — Nationalised banks; how the Banking Regulation Act applies to them; disinvestment of the Government's shares.
@@ -32,7 +32,7 @@ N005 · The Supreme Court stopped it at first, and then came a new law, the Act 
 N006 · The law calls such a bank by a clumsy name, a corresponding new bank. It simply means, the new bank which corresponds to the old one. If you read this in the exam, think of a nationalised bank.
 > 2 C: "'CORRESPONDING NEW BANK' = NATIONALISED BANK"
 
-N007 · Its capital may go up to three thousand crore. At the State Bank it was five thousand. And who may close it? Again only the Central Government.
+N007 · Its authorised capital may go up to three thousand crore. At the State Bank it was five thousand, and at a rural bank two thousand. And who may close it? Again only the Central Government.
 > 2 C: "Authorised capital: ₹3,000 CRORE (SBI ₹5,000 crore) · liquidation only by CENTRAL GOVERNMENT"
 
 N008 · And for votes there is the same wall, ten per cent, except for the Government. Until twenty thirteen, it was only one per cent.
@@ -47,10 +47,10 @@ N010 · Fourteen, with fifty crore. And six, with two hundred.
 
 ## Who sits there, and who said yes?
 
-N011 · At the table are first the people who really run it, all day long. The whole-time directors, at most four. An old book says two.
+N011 · At the table are first the people who really run it, all day long. The whole-time directors, that is the managing director and the executive directors, at most four. An old book says two.
 > 3 C: "BOARD: WHOLE-TIME DIRECTORS: maximum 4 (old: 2, before 2006)"
 
-N012 · How does one become such a director? An office looks for good people and tests them, the F-S-I-B, the Financial Services Institutions Bureau. Then the RBI is asked. And the final yes comes from a committee of the Cabinet, the A-C-C.
+N012 · How does one become such a director? An office looks for good people and tests them, the F-S-I-B, the Financial Services Institutions Bureau. Then the RBI is asked. And the final yes comes from the Appointments Committee of the Cabinet, the A-C-C.
 > 3 C: "FSIB recommends → RBI consulted → final approval: ACC, APPOINTMENTS COMMITTEE OF THE CABINET"
 
 N013 · This was in the exam, twice, and one answer key says the RBI. That is wrong. The Government appoints. The RBI only gives its opinion.
@@ -80,16 +80,16 @@ N020 · Two. And fifteen.
 
 ## The same as across the road
 
-N021 · Much is as at the State Bank, so we go through it quickly. The bank itself decides now what the auditors are paid. But the RBI must approve them first.
+N021 · Much is as at the State Bank. So only three things, the auditors, the dividends, and a Board that fails. The bank itself decides now what the auditors are paid. But the RBI must approve them first.
 > 4 C: "AUDITORS: RBI's prior approval · pay fixed by the BANK (since 2025)"
 
-N022 · Dividends which nobody collects go after seven years to the investors' fund, and now shares and bond money too.
-> 4 C: "Unclaimed 7 years → IEPF: dividend, shares, bond interest and redemption"
+N022 · Then dividends that nobody collects. For these there are three clocks, one after the other. First, thirty days to collect it.
+> 4 C: "Declared → 30 DAYS to pay or claim"
 
-N023 · For the first step, there are two short clocks. Thirty days to collect it. Then within seven days it goes to the unpaid dividend account.
-> 4 C: "30 days to claim + 7 days → UNPAID DIVIDEND ACCOUNT → 7 years → IEPF"
+N023 · Then within seven days it goes to the unpaid dividend account. And after seven years to the investors' fund, and now shares and bond money go there too.
+> 4 C: "30 days to claim + 7 days → UNPAID DIVIDEND ACCOUNT → 7 years → IEPF (also shares, bond interest and redemption)"
 
-N024 · If the Board fails, the Government can send it home, on the advice of the RBI. Six months, twelve at most. The administrator mustn't be a Government officer.
+N024 · And if the Board fails, the Government can supersede it, on the advice of the RBI. First for six months, and altogether for twelve at most. The administrator mustn't be a Government officer.
 > 4 C: "SUPERSESSION: 6 months, max 12 · Administrator ✗ Central or State Government officer"
 
 N025 · And for income tax? The rural bank was a cooperative there, you remember. A nationalised bank counts as an Indian company.
@@ -176,7 +176,7 @@ N048 · Question two. Is it allowed?
 N049 · No. Below fifty-one.
 > 7 C: "✗ below 51%"
 
-N050 · Question three. Ravindra says, then we'll make it preference shares, and count them too. Does this save it?
+N050 · Question three. Ravindra says, then the Government buys preference shares as well, and we count these towards the fifty-one per cent. Does this save it?
 > 7 C: "3. Count preference shares in the 51%?" · H: 6 s
 
 N051 · No. The fifty-one per cent is measured on the equity only.
