@@ -1,6 +1,6 @@
-# C05 · "The Whole Pot or Only Her Cup?" · CLASS EDITION (r1, with cue sheet)
+# C05 · "The Whole Pot or Only Her Cup?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
 - Syllabus: C2.2, C2.3 — Discounted cash flow models: free cash flow to the firm and to equity, terminal value, multi-stage models, adjusted present value and economic profit.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -90,7 +90,7 @@ N023 · The bank's cup. The interest belongs to the whole pot too.
 N024 · One more little thing, for the first years. A firm still carries old losses of thirty crore. Now it earns twelve a year. How much tax does it pay in the first year?
 > 3 C: "Old losses 30 · EBIT 12, 12, 12 → tax in year 1?" · H: 6 s
 
-N025 · None. Nor in the second. Only in the third is it over the thirty, and then six are taxed.
+N025 · None. Nor in the second. Only in the third year is it over the thirty, and then six crore is taxed.
 > 3 C: "NET OPERATING LOSSES: tax 0 until used up · year 3: 36 − 30 = 6 taxable"
 
 
@@ -246,10 +246,10 @@ N071 · When does one like this way better than the mixed rate? If the debt alwa
 N072 · If it changes. For instance if somebody buys a firm with borrowed money.
 > 7 C: "CHANGING leverage, e.g. a leveraged buyout"
 
-N073 · Second, with economic value added. A hundred crore are stuck in a firm. It earns fifteen per cent and the money costs twelve. Always the same, without growth. How much is left over each year?
+N073 · Second, with economic value added. A hundred crore is stuck in a firm. It earns fifteen per cent and the money costs twelve. Always the same, without growth. How much is left over each year?
 > 7 C: "EVA = ( 15% − 12% ) × 100 = ?" · H: 6 s
 
-N074 · Three crore. For ever, at twelve per cent, that's twenty-five. And to that the hundred that are in it.
+N074 · Three crore. For ever, at twelve per cent, that's twenty-five. And to that, add the hundred crore already in it.
 > 7 B: "FIRM VALUE = INVESTED CAPITAL 100 + PV OF EVA ( 3 ÷ 0.12 = 25 ) = 125"
 
 N075 · Check with the cash. It earns fifteen each year, and needs nothing new. Fifteen by twelve per cent, what's that?

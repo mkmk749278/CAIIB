@@ -54,10 +54,10 @@ N012 · Can this number go below zero? A firm has shares worth two hundred, a lo
 N013 · Minus seventy. So this does exist. The market then thinks they'll burn up the cash.
 > 2 B: "NEGATIVE EV = −70: cash > market cap + debt"
 
-N014 · And why must the cash go, if one then divides by EBITDA? An exam wanted just this sentence. What was it?
+N014 · And why must the cash go, if one then divides by EBITDA? Think for a second. What does cash earn that isn't in the operating profit?
 > 2 C: "Why deduct cash in EV/EBITDA?" · H: 6 s
 
-N015 · Because the interest from it isn't in EBITDA. Leave it in, and the ratio gets too big.
+N015 · Interest. And the interest from it isn't in EBITDA. Leave it in, and the ratio gets too big.
 > 2 C: "Interest income on cash is NOT in EBITDA → else the multiple is OVERSTATED"
 
 N016 · And the other way with rented things. If the rent for the shop isn't in EBITDA any more, then what one owes for the lease must be counted as a loan.
@@ -181,7 +181,7 @@ N050 · If the reinvestment rate isn't given, you know the way. Growth by return
 > 7 C: "JUSTIFIED EV/EBITDA = ( 1 − D&A ÷ EBITDA ) × ( 1 − TAX ) × ( 1 − g ÷ ROIC ) ÷ ( WACC − g )"
 
 N051 · So zero point eight, times the seven point one four. What's that?
-> 7 C: "0.8 × 7.14 = ?" · H: 6 s
+> 7 C: "0.8 × 7.14 = ?" · H: 9 s
 
 N052 · Five point seven one. The neighbours stand at seven.
 > 7 B: "5.71 vs peers 7"
@@ -213,8 +213,8 @@ N059 · One point four. Why does one take the whole firm here, and not only the 
 N060 · Because sales belong to everybody, lenders and owners. Above and below, the same people.
 > 8 C: "SALES belong to ALL capital providers"
 
-N061 · Its friend is the operating margin after tax. With Kudla that's six out of fifty, twelve per cent. Two thirds of it come out. And here again one plus growth goes with it. What ratio comes out?
-> 8 C: "0.12 × 2/3 × 1.05 ÷ 0.07 = ?" · H: 14 s
+N061 · Its friend is the operating margin after tax. With Kudla that's six out of fifty, twelve per cent. Two thirds of it come out. Then times one point zero five for growth, and divided by twelve less five, seven per cent. What ratio comes out?
+> 8 C: "0.12 × 2/3 × 1.05 ÷ 0.07 = ?" · H: 20 s
 
 N062 · One point two. So on fifty of sales, sixty crore.
 > 8 B: "JUSTIFIED EV/SALES = AFTER-TAX OPERATING MARGIN × ( 1 − REINVESTMENT ) × ( 1 + g ) ÷ ( WACC − g ) = 1.2 → ₹60 crore"
@@ -234,7 +234,7 @@ N066 · Seventy by forty?
 N067 · One point seven five.
 > 8 B: "EV/BOOK VALUE OF CAPITAL = 1.75"
 
-N068 · A case of two cycles, a bit changed. The enterprise value is three hundred sixty. In the books stand two hundred fifty of capital, ten of it is cash. The ratio?
+N068 · An exam question from two cycles ago, slightly changed. The enterprise value is three hundred sixty. In the books stand two hundred fifty of capital, ten of it is cash. The ratio?
 > 8 C: "360 ÷ ( 250 − 10 ) = ?" · H: 9 s
 
 N069 · One and a half.

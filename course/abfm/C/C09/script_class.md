@@ -15,7 +15,7 @@
 N001 · In Rohini's kitchen there's a drawer, and in it lie eleven spoons. For the oil, for the salt, for tasting. Nazeer takes the biggest one, and stirs his tea with it. It works. But the tea is everywhere.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · We've got six ratios by now. Each one works somewhere. Today you learn which one goes with which firm, and what one does if they all say something different. The exam has a funny word for that, and it asked it nine times.
+N002 · We've got six ratios by now. Each one works somewhere. Today you'll learn which ratio fits which firm, what to do when they disagree, and then two quick non-multiple ways to value a firm, book value, and stock and debt. The exam has a funny word for that, and it asked it nine times.
 > 1 C: "CHOOSING THE RIGHT MULTIPLE · BLUDGEON VIEW · DUPONT · BOOK VALUE · STOCK AND DEBT"
 
 
@@ -24,7 +24,7 @@ N002 · We've got six ratios by now. Each one works somewhere. Today you learn w
 N003 · Four firms come through the door, one after another. First a telephone company. It has masts on every hill, and it writes off huge sums for them each year. Price to earnings, or EV to EBITDA?
 > 2 C: "TELECOM, airline, refinery: heavy assets, heavy depreciation → P/E or EV/EBITDA?" · H: 6 s
 
-N004 · EV to EBITDA. The depreciation squeezes the profit down, and so the price-earnings ratio looks crooked.
+N004 · EV to EBITDA. Heavy depreciation squeezes profit down, so the price-earnings ratio looks distorted.
 > 2 C: "CAPITAL-INTENSIVE → EV/EBITDA"
 
 N005 · Second, Akash's bank. Can one take EV to EBITDA there?
@@ -33,7 +33,7 @@ N005 · Second, Akash's bank. Can one take EV to EBITDA there?
 N006 · No. For a bank, interest isn't the cost of its loan, it's the business itself. What does one take then? What does a bank mostly consist of?
 > 2 C: "✗ interest is an OPERATING item for a bank → use ?" · H: 6 s
 
-N007 · Of money and loans, and these stand in its books nearly at what they're worth. So price to book. Price to earnings works as well.
+N007 · Of money and loans, and these stand in its books nearly at what they're worth. So price to book, and the same goes for insurance companies. Price to earnings works as well.
 > 2 C: "BANKS, INSURERS → P/B ( and P/E )"
 
 N008 · Third, two young people with a delivery app. Profit, minus nine crore. EBITDA, minus six.
@@ -72,7 +72,7 @@ N018 · Then not price to earnings. Rather sales, or EBITDA.
 
 ## Compare fairly
 
-N019 · Three little rules, so that one doesn't compare mangoes with stones. The neighbours have quite different debts. Do you take the ratios with the share price, or those with the enterprise value?
+N019 · Three quick rules, so that nobody compares mangoes with stones. The neighbours have quite different debts. Do you take the ratios with the share price, or those with the enterprise value?
 > 3 C: "Peers differ in LEVERAGE → P/… or EV/… ?" · H: 5 s
 
 N020 · Those with the enterprise value.
@@ -90,10 +90,10 @@ N023 · And the third rule. A steel firm costs only four times its profit. Never
 N024 · In the best. The profit is on the peak, and next year it falls. So one takes the profit of a normal, middling year.
 > 3 C: "CYCLICAL → NORMALISED ( mid-cycle ) EARNINGS · ✗ peak or trough"
 
-N025 · In one case, two firms stood beside one another. The first had a price-earnings of eighteen, a price to book of three point two, and twelve times EBITDA. The other one twenty-five, two point one, and ten. Is the second dearer, or cheaper?
+N025 · In one case, two firms stood beside one another. The first had a price-earnings of eighteen, a price to book of three point two, and twelve times EBITDA. The other one twenty-five, two point one, and ten. Is the second firm costlier, or cheaper?
 > 3 C: "X: P/E 18 · P/B 3.2 · EV/EBITDA 12 | Y: P/E 25 · P/B 2.1 · EV/EBITDA 10 → Y dearer?" · H: 9 s
 
-N026 · One can't say that. By one ratio dearer, by two cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax.
+N026 · One can't say that. By one ratio she's costlier, by two cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax.
 > 3 C: "MIXED signals → different DEBT, DEPRECIATION, TAX"
 
 N027 · And the printed answer said, a lower price to book means fewer machines. That's not right. What drives price to book?
@@ -105,20 +105,20 @@ N028 · The return on equity. It's precisely firms with few machines that mostly
 
 ## The club, the best, and the clever one
 
-N029 · On Nazeer's sheet there stand four values for one of Rohini's shares. Eighty-four from the profit. Eighty from the books. Eighty from the sales. And sixty-two from EBITDA. What does one do with four numbers? The professor, Damodaran, you know him, sees three ways.
+N029 · On Nazeer's sheet, there are four values for one of Rohini's shares. Eighty-four from the profit. Eighty from the books. Eighty from the sales. And sixty-two from EBITDA. What does one do with four numbers? The professor, Damodaran, you know him, sees three ways.
 > 4 C: "P/E 84 · P/B 80 · P/S 80 · EV/EBITDA 62 → three views"
 
 N030 · The first is called bludgeon. That's a club, a big heavy stick. One takes everything there is, a dozen ratios if one likes, and puts it all together. As a range, or as an average. So the range?
 > 4 C: "BLUDGEON VIEW: use MANY multiples, combine → RANGE · SIMPLE AVERAGE · WEIGHTED AVERAGE · range = ?" · H: 5 s
 
 N031 · From sixty-two to eighty-four. And the simple average of the four?
-> 4 C: "( 84 + 80 + 80 + 62 ) ÷ 4 = ?" · H: 12 s
+> 4 C: "( 84 + 80 + 80 + 62 ) ÷ 4 = ?" · H: 17 s
 
 N032 · Seventy-six and a half.
 > 4 B: "306 ÷ 4 = ₹76.50"
 
-N033 · But Kudla is a factory. So EBITDA should count more. Padmini gives it a half. The profit gets a fifth, books and sales the rest together, three tenths. What comes out?
-> 4 C: "62 × 0.50 + 84 × 0.20 + 80 × 0.30 = ?" · H: 18 s
+N033 · But Kudla is a factory. So EBITDA should count more. The sixty-two from EBITDA gets half the weight. The eighty-four from profit gets a fifth. Books and sales both say eighty, and they share the last three tenths. What weighted value comes out?
+> 4 C: "62 × 0.50 + 84 × 0.20 + 80 × 0.30 = ?" · H: 26 s
 
 N034 · Thirty-one, sixteen point eight, and twenty-four. Seventy-one rupees eighty.
 > 4 B: "31 + 16.8 + 24 = ₹71.80"
@@ -144,14 +144,14 @@ N040 · Put together the values from many methods. Not choose the best one.
 
 ## Where does the return come from?
 
-N041 · Price to book hangs on the return on equity, you know that. But two firms can both have twenty per cent, and one of them is standing on glass. For this one takes the return apart, in three parts. DuPont.
+N041 · One check on price to book before we go on. It hangs on the return on equity. But two firms can both show twenty per cent, and one of them is standing on glass. For this one takes the return apart, in three parts. DuPont.
 > 5 C: "DUPONT ANALYSIS: take RETURN ON EQUITY apart"
 
 N042 · What stays with each rupee of sales? How often does the firm turn over its assets? And how much of it is on borrowed money? Margin, times turnover, times the equity multiplier.
 > 5 C: "ROE = NET MARGIN × ASSET TURNOVER × EQUITY MULTIPLIER = ( profit ÷ sales ) × ( sales ÷ assets ) × ( assets ÷ equity )"
 
 N043 · Kudla earns five and a quarter crore on fifty of sales, that's ten and a half per cent. Its assets are fifty too, so it turns them over once. And fifty of assets stand on thirty-two of its own. One point five six two five. The return on equity?
-> 5 C: "10.5% × 1.0 × 1.5625 = ?" · H: 13 s
+> 5 C: "10.5% × 1.0 × 1.5625 = ?" · H: 20 s
 
 N044 · Sixteen point four per cent.
 > 5 B: "ROE = 16.4%"
@@ -165,13 +165,13 @@ N046 · No. A third of it is its own money, the rest is debt. Akash writes that 
 N047 · There's a long version too, with five parts. It takes only the margin apart further. What does the State leave? What does the bank leave? And what does the business itself bring?
 > 5 C: "5-STEP: TAX BURDEN ( net profit ÷ profit before tax ) × INTEREST BURDEN ( profit before tax ÷ EBIT ) × EBIT MARGIN × turnover × multiplier"
 
-N048 · An example. After tax three quarters are left. After interest, eight tenths. The operating margin is ten per cent. Which net margin does that make?
+N048 · An example. Multiply the three together: after tax, three quarters are left; after interest, eight tenths; and the operating margin is ten per cent. What net margin does that make?
 > 5 C: "0.75 × 0.80 × 10% = ?" · H: 9 s
 
 N049 · Six per cent. And then on with turnover and multiplier, as before.
 > 5 B: "= NET MARGIN 6%"
 
-N050 · And one single question was about a photocopier. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing?
+N050 · One quick exam warning before we leave multiples, it once came up as a question about a photocopier. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing?
 > 5 C: "XEROX PARC: great inventions, little money → what was missing?" · H: 7 s
 
 N051 · A business model to sell it. So beautiful inventions alone don't earn a neighbour's high ratio.
@@ -180,7 +180,7 @@ N051 · A business model to sell it. So beautiful inventions alone don't earn a 
 
 ## What stands in the books
 
-N052 · The second big way of today's, the book value approach. Everything the firm has, less everything it owes. You've seen it at Kudla already, on the first two days. Thirty-two in the books, forty if the land counts at today's price, fifteen if everything has to go in one night. What's this approach good for then?
+N052 · Now for our second big valuation approach today: the book value approach. Everything the firm has, less everything it owes. You've seen it at Kudla already, on the first two days. Thirty-two in the books, forty if the land counts at today's price, fifteen if everything has to go in one night. What's this approach good for then?
 > 6 C: "BOOK VALUE APPROACH: assets − liabilities · Kudla 32 → adjusted 40 → liquidation 15 · good as ?" · H: 6 s
 
 N053 · As a floor. Below this, hardly anyone sells. And for banks and firms that are being closed.
@@ -201,10 +201,10 @@ N057 · Eighteen. The tangible book value.
 N058 · What makes book values unfair? A medicine firm puts its research straight into costs, and a mill puts its machine on the balance sheet. Who looks poorer in the books, although both have spent the same?
 > 6 C: "Same spending: research EXPENSED vs machine CAPITALISED → who looks poorer?" · H: 6 s
 
-N059 · The medicine firm. It depends on how one depreciates, too, and how one counts the stock.
+N059 · The medicine firm. It also depends on the depreciation method and how the firm values its inventory.
 > 6 C: "Distorted by: DEPRECIATION · INVENTORY method · WRITE-DOWNS · R&D EXPENSED"
 
-N060 · And if one doesn't ask what it once cost, but what it'd cost to build today? That's the replacement value. The market pays a hundred twenty, and to build it new would cost eighty. Tobin's Q?
+N060 · And if one doesn't ask what it once cost, but what it'd cost to build today? That's the replacement value. Divide market value by replacement cost, that's Tobin's Q. Here the market pays a hundred twenty, and building it new would cost eighty. What's Tobin's Q?
 > 6 C: "TOBIN'S Q = MARKET VALUE ÷ REPLACEMENT VALUE = 120 ÷ 80 = ?" · H: 6 s
 
 N061 · One and a half. Above one, it means the firm is worth more than its walls and machines.
@@ -228,13 +228,13 @@ N065 · Do you take the debentures at what's printed on them, or at what they co
 N066 · At the market. And a bank loan isn't traded. So one pretends it's a debenture. Its payments, brought to today, at the rate one would have to pay now.
 > 7 C: "Unlisted LOAN: discount its payments at TODAY'S borrowing rate"
 
-N067 · A loan of a hundred crore at eight per cent, and it's due in a year. Today the firm would have to pay twelve and a half. What's this loan worth?
+N067 · Take a hundred-crore loan at eight per cent due in one year, so one hundred and eight crore is payable next year. Today the firm would have to pay twelve and a half per cent, so divide one hundred and eight by one point one two five. What's this loan worth?
 > 7 C: "108 ÷ 1.125 = ?" · H: 11 s
 
 N068 · Ninety-six.
 > 7 B: "₹96 crore, not 100"
 
-N069 · What's this way ahead of book value? Brand, skill, hope, it's all in there, if the market is right. And when is it useless?
+N069 · How is this approach better than book value? Brand, skill, hope, it's all in there, if the market is right. And when is it useless?
 > 7 C: "Advantage: captures INTANGIBLES and GROWTH · weak when?" · H: 7 s
 
 N070 · If the shares are hardly traded. And if there's already a rumour. Then the price has run ahead, and one takes the one from before the rumour.
@@ -330,7 +330,7 @@ N096 · Sales when it's young. P-E-G when it grows. Profit and EBITDA when it's 
 N097 · Find three firms near you, one young, one old, and one bank. Which spoon would you take for each?
 > 10 C: "Your task: three firms, three multiples"
 
-N098 · Seventy-one eighty, says Padmini, and lays the sheet on the table. Rohini looks at it for a long time. Then she goes to the window. Outside a lorry is being loaded, and on every carton stands the name she once thought up on a bus.
+N098 · Seventy-one rupees eighty paise, says Padmini, and lays the sheet on the table. Rohini looks at it for a long time. Then she goes to the window. Outside, a lorry is being loaded, and printed on every carton is the name she once thought up on a bus.
 > 10 S: cartons with a brand name on a lorry
 
 N099 · And where on your sheet is that, she asks? Akash looks. It isn't there.

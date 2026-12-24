@@ -12,7 +12,7 @@
 
 ## Nazeer's first firm
 
-N001 · Umbrellas by telephone, says Nazeer. You ring up, it rains, and in twenty minutes a boy stands there with an umbrella. I was twenty-six. A gentleman from Bengaluru came and said, that's worth forty crore.
+N001 · Umbrellas on a phone call, says Nazeer. You ring up, it rains, and in twenty minutes a boy stands there with an umbrella. I was twenty-six. A gentleman from Bengaluru came and said, that's worth forty crore.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · And did you earn anything, asks Akash? Nazeer laughs. I had to pay the boys, too. That's our class today, four firms where the normal ways break. One that's too young. One in the red. A bank. And one that's going under.
@@ -27,7 +27,7 @@ N003 · What makes a young firm so hard? No past, from which one could calculate
 N004 · No, it isn't listed. The share is illiquid.
 > 2 C: "ILLIQUID"
 
-N005 · A motorway company also makes losses in the first years. Is it the same, then?
+N005 · A highway toll company also makes losses in its first few years. Is it the same, then?
 > 2 C: "Infrastructure firm with early losses = start-up?" · H: 6 s
 
 N006 · No. It has a road, and one can walk on it. The money comes when it's built. The start-up has an idea, and nobody knows whether anybody wants it.
@@ -36,7 +36,7 @@ N006 · No. It has a road, and one can walk on it. The money comes when it's bui
 N007 · So how does one start, if there's no last year? From the other end. How many umbrellas do people need in all of Bengaluru? How many of those could come from Nazeer? What's left of each, once he's big? And what does he have to put in until then?
 > 2 C: "TOP-DOWN DCF: MARKET SIZE → MARKET SHARE → TARGET MARGIN → REINVESTMENT"
 
-N008 · Many forget the last one. They let sales grow tenfold, and nobody buys a single umbrella for it. What about the rate? The same one for ever?
+N008 · Many forget the last one. They let sales grow tenfold, and nobody buys a single umbrella for it. What about the discount rate? Does it stay the same forever?
 > 2 C: "Discount rate of a start-up: constant / falling with age?" · H: 6 s
 
 N009 · Falling. High at the beginning, and later like that of a normal firm in this trade.
@@ -58,7 +58,7 @@ N013 · He was from a venture capital fund, and they think simply. What can I se
 > 3 C: "VENTURE CAPITAL METHOD: EXIT VALUE → back to today at a TARGET RETURN ( often 30–60% )"
 
 N014 · In two years one could sell the firm for ninety crore. The gentleman wants fifty per cent a year. What's it worth today?
-> 3 C: "90 ÷ 1.5 ÷ 1.5 = ?" · H: 12 s
+> 3 C: "90 ÷ 1.5 ÷ 1.5 = ?" · H: 16 s
 
 N015 · Sixty, and then forty. Forty crore.
 > 3 B: "POST-MONEY VALUE = ₹40 crore"
@@ -96,7 +96,7 @@ N024 · The second case. A firm makes a loss. Before one calculates anything, on
 N025 · A steel firm, nine good years, and one bad one. Do you take the bad year's number?
 > 4 C: "CYCLICAL dip → use this year's loss?" · H: 5 s
 
-N026 · No, a middling one. Sales today, times the average margin of all the years. Sales two hundred crore, the average margin nine per cent. What's its normal operating profit?
+N026 · No, a normal, average year. Sales today, times the average margin of all the years. Sales two hundred crore, the average margin nine per cent. What's its normal operating profit?
 > 4 C: "NORMALISED EBIT = 200 × 9% = ?" · H: 7 s
 
 N027 · Eighteen crore.
@@ -105,7 +105,7 @@ N027 · Eighteen crore.
 N028 · A second one earns well with its business. But then comes the interest, and everything's gone. Is the firm sick, or its debts?
 > 4 C: "EBIT positive, net profit negative → cause?" · H: 5 s
 
-N029 · Its debts. So one values the whole firm, with the cash for all.
+N029 · Its debts. So you value the whole firm using free cash flow to the firm, the cash available to everyone.
 > 4 C: "TOO MUCH DEBT → value the FIRM ( FCFF, WACC or APV ), not the share directly"
 
 N030 · A third one is young. One lets its margin climb slowly, year by year, until it earns as much as others in the trade.
@@ -141,7 +141,7 @@ N038 · Akash asks the third one himself. And we? What are we worth? Padmini tur
 N039 · What do cashews mean to Rohini? Raw material. And what's the raw material of a bank?
 > 5 C: "Raw material of a bank = ?" · H: 5 s
 
-N040 · Money. Your deposits are cashews. So a bank's debt isn't financing, it belongs to the business. And that's why there's no weighted average, no enterprise value and no cash for all.
+N040 · Money. Your deposits are cashews. So a bank's debt isn't financing, it belongs to the business. And that's why for a bank there's no WACC, no enterprise value, and no free cash flow to the firm.
 > 5 C: "DEBT = RAW MATERIAL → ✗ WACC · ✗ EV/EBITDA · ✗ FCFF"
 
 N041 · And what are its machines? What's its working capital? One can't really say that. So how does one value a bank, all of it, or only the share of the owners?
@@ -171,7 +171,7 @@ N048 · Which ratio do most people take for banks? That was asked, and you've kn
 N049 · Price to book.
 > 5 C: "PRICE TO BOOK ( P/B ), read with ROE"
 
-N050 · And why can one trust a bank's book more than a factory's? Because loans and bonds stand there nearly at today's value. If they've been honest about the bad loans. The ratio it deserves, you know the sentence. Return less growth, divided by the cost less growth. Fifteen, twelve, and growth six. What price to book does it deserve?
+N050 · And why can one trust a bank's book more than a factory's? Because loans and bonds stand there nearly at today's value. If they've been honest about the bad loans. You already know the formula for justified price to book: ROE minus growth, divided by cost of equity minus growth. Take ROE fifteen per cent, cost of equity twelve, and growth six. What price to book does it deserve?
 > 5 C: "( 15 − 6 ) ÷ ( 12 − 6 ) = ? · deserved P/B?" · H: 11 s
 
 N051 · Nine by six. One and a half.
@@ -204,14 +204,14 @@ N058 · This is one of four ways that Damodaran names. The others. One lets the 
 N059 · But where does the forty per cent come from? One can look how many firms with such a bad rating failed in the past. Or one reads it from the price of its bonds. Or one takes a score.
 > 6 C: "PROBABILITY of distress: RATING default tables · BOND price · statistical SCORE ( ALTMAN Z, probit )"
 
-N060 · Altman made the best-known one, out of five ratios. Above two point nine nine, one is safe. Below one point eight one, in danger. What's two point four?
+N060 · Altman made the best-known one, the Z-score, out of five ratios. Above two point nine nine, one is safe. Below one point eight one, in danger. What's two point four?
 > 6 C: "ALTMAN Z: > 2.99 safe · < 1.81 distress · 2.4 = ?" · H: 5 s
 
 N061 · In between, grey.
 > 6 C: "1.81 – 2.99 GREY ZONE"
 
 N062 · And one trap. Ten per cent of such firms fail each year. How many are still alive after two years?
-> 6 C: "0.90 × 0.90 = ?" · H: 7 s
+> 6 C: "0.90 × 0.90 = ?" · H: 10 s
 
 N063 · Eighty-one of a hundred. So the chance of dying is nineteen, and not ten.
 > 6 B: "Survival = ( 1 − p )ⁿ = 81% · cumulative distress 19%"
@@ -219,19 +219,19 @@ N063 · Eighty-one of a hundred. So the chance of dying is nineteen, and not ten
 N064 · What about the beta? The one from the last five years still comes from healthy days. So one takes that of the neighbours, and puts today's debts on it. And without the tax advantage. Why without?
 > 6 C: "BETA = UNLEVERED INDUSTRY BETA × ( 1 + DEBT ÷ EQUITY ) → why no tax term?" · H: 6 s
 
-N065 · Who earns nothing pays no tax. So there's nothing to save.
+N065 · A firm that earns nothing pays no tax. So there's nothing to save.
 > 6 C: "No profit → no TAX SHIELD"
 
 
 ## A lottery ticket
 
-N066 · The firm's things are worth sixty crore. Its debts are eighty. What's the share worth?
+N066 · The firm's assets are worth sixty crore. Its debts are eighty. What's the share worth?
 > 7 C: "Assets 60 · debt 80 → share = 0?" · H: 6 s
 
 N067 · One would say, nothing. And still it cost four rupees on the exchange. Why does anybody pay for it?
 > 7 C: "Still trades above zero → why?" · H: 7 s
 
-N068 · Because it could turn out well after all. If the things are worth a hundred next year, the owners get twenty. And if they're worth thirty? Then the owners lose nothing more. That's how an option pays.
+N068 · Because it could turn out well after all. If the assets are worth a hundred next year, the owners get twenty. And if they're worth thirty? Then the owners lose nothing more. That's exactly how a call option pays off.
 > 7 C: "EQUITY of a distressed firm = CALL OPTION on its assets · strike = FACE VALUE OF DEBT ( Merton 1974 )"
 
 N069 · But if it's really closed, by the insolvency code, everybody queues up by section fifty-three. The cost of the proceedings first. Then workers' dues and the secured lenders. Later the State. At which place do the ordinary shareholders stand?
@@ -261,14 +261,14 @@ N075 · Question two. How long does its cash last?
 N076 · Twenty months.
 > 8 B: "RUNWAY 20 months"
 
-N077 · Question three. The price to book that the bank deserves?
-> 8 C: "3. ( 14 − 5 ) ÷ ( 11 − 5 ) = ?" · H: 10 s
+N077 · Question three. For the small bank, ROE fourteen, cost of equity eleven, growth five, what price to book does it deserve?
+> 8 C: "3. ( 14 − 5 ) ÷ ( 11 − 5 ) = ?" · H: 15 s
 
 N078 · One and a half.
 > 8 B: "9 ÷ 6 = 1.5"
 
-N079 · Question four. The forge's value?
-> 8 C: "4. 50 × 0.7 + 20 × 0.3 = ?" · H: 12 s
+N079 · Question four. For the forge, fifty crore if it lives, twenty if it dies, thirty per cent chance of dying, what's its value?
+> 8 C: "4. 50 × 0.7 + 20 × 0.3 = ?" · H: 16 s
 
 N080 · Thirty-five and six. Forty-one crore.
 > 8 B: "₹41 crore"

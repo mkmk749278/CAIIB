@@ -50,3 +50,5 @@
 | C04 | A pencil chewed down to the metal. | "One lends money, the other one trembles." | Kudla Foods, Mangaluru; Sathodi Motors, Yellapur: Rekha, Bosco |
 | C04b | "How do you sleep", asks Padmini. | "So that's what my bad nights are worth." | Kudla Foods, Mangaluru; Kalasa Tea Boxes: Vasudha, Morris |
 | C06 | Nazeer lays four coins on the teapot lid. | "In three seconds one can be wrong very quickly too… Come, show me." | Kudla Foods, Mangaluru; Kotebetta Cables, Somwarpet: Harini, Percy |
+| C05 | Rohini tips the teapot, the first cup goes to Akash. | "What are four rupees a year worth?" The lid on the pot. | Kudla Foods, Mangaluru; Bisle Umbrellas: Vaidehi, Rustom |
+| B08b | A monsoon calendar, June black with orders, minus three in red. | Dattatreya laughs so loudly that somebody looks in. | Varada Tools, Haveri; Gudibande Stoves: Yashoda, Hanif |

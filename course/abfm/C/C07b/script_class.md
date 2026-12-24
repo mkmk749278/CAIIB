@@ -12,7 +12,7 @@
 
 ## The wall with the brown line
 
-N001 · In the hall Rohini shows them a brown line on the wall, as high as her knee. Up to there stood the water. Seven years ago. That year we earned half of the usual. But the roasters stood here, the land lay here, and the cashews came back in October.
+N001 · In the hall Rohini shows them a brown line on the wall, as high as her knee. The water reached right up to there. Seven years ago. That year we earned half of the usual. But the roasters stood here, the land lay here, and the cashews came back in October.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · If you'd measured her by her profit in that year, you'd have sold her for half. So today, two ratios that don't tremble with every flood, one with the balance sheet, one with the sales. And at the end, why Nazeer can't simply take over the prices from the exchange.
@@ -27,7 +27,7 @@ N003 · Book value is what belongs to the shareholders on paper. Everything the 
 N004 · Thirty-two rupees. That's the book value per share.
 > 2 B: "BOOK VALUE PER SHARE = ₹32"
 
-N005 · And now the price above it. For price to book one divides the market price by the book value, both per share. A share costs ninety, and there are thirty-six in the books. The price-to-book ratio?
+N005 · And now the price above it. For price to book, you divide the market price per share by the book value per share. A share costs ninety, and there are thirty-six in the books. The price-to-book ratio?
 > 2 C: "90 ÷ 36 = ?" · H: 7 s
 
 N006 · Two and a half times.
@@ -69,37 +69,37 @@ N016 · Three.
 N017 · Now the ratio that a firm deserves. You know the way. Payout by return less growth, that was price-earnings. Times the return on equity, and it's done.
 > 3 C: "JUSTIFIED LEADING P/B = RETURN ON EQUITY × PAYOUT RATIO ÷ ( k − g )"
 
-N018 · Return on equity twenty per cent, half of it is paid out. One wants fifteen, growth is ten. The justified price to book?
-> 3 C: "0.20 × 0.50 ÷ ( 0.15 − 0.10 ) = ?" · H: 12 s
+N018 · Take return on equity at twenty per cent, half of it paid out, required return fifteen per cent, and growth ten per cent. The justified price to book?
+> 3 C: "0.20 × 0.50 ÷ ( 0.15 − 0.10 ) = ?" · H: 20 s
 
 N019 · Two times.
 > 3 B: "0.10 ÷ 0.05 = 2"
 
-N020 · There's also a short form of it. Return on equity less growth, by return less growth. The same firm. What does it give?
+N020 · There's also a short form of it. Return on equity minus growth, divided by required return minus growth. The same firm. What does it give?
 > 3 C: "( 0.20 − 0.10 ) ÷ ( 0.15 − 0.10 ) = ?" · H: 9 s
 
 N021 · Two again. And it fits because half of twenty is kept, and half of twenty is just ten, the growth.
 > 3 B: "( ROE − g ) ÷ ( k − g ) = 2 ✓ because g = 20% × 50%"
 
-N022 · But the exam likes numbers that don't fit. Return on equity twenty per cent, sixty per cent paid out, growth nine, and one wants fifteen. What growth should come from this, really?
-> 3 C: "ROE 20% × retained 40% = ? · question says g = 9%" · H: 7 s
+N022 · But the exam likes numbers that don't fit. Return on equity is twenty per cent, sixty per cent is paid out, so forty per cent is kept, growth is given as nine, and required return is fifteen. From that forty per cent kept, what growth should really come?
+> 3 C: "ROE 20% × retained 40% = ? · question says g = 9%" · H: 12 s
 
 N023 · Eight. But it says nine. Then the two formulas give two answers. Which one do they want?
 > 3 C: "g given ≠ ROE × retention → use which formula?" · H: 6 s
 
-N024 · The one with the payout. That's how it's been solved each time. So?
-> 3 C: "0.20 × 0.60 ÷ ( 0.15 − 0.09 ) = ?" · H: 11 s
+N024 · The one with the payout. That's how it's been solved each time, twenty per cent ROE, sixty per cent payout, required return fifteen, growth nine. So what do you get?
+> 3 C: "0.20 × 0.60 ÷ ( 0.15 − 0.09 ) = ?" · H: 17 s
 
 N025 · Two times. The short form would say one eighty-three, and probably that's among the options too.
 > 3 B: "0.12 ÷ 0.06 = 2 · ✗ 0.11 ÷ 0.06 = 1.83"
 
-N026 · And if they ask for the trailing one, on the last book value? Then it's once more one plus growth above the line. How much is that?
+N026 · And if they ask for the trailing one, on the last book value? Then you multiply the numerator by one plus growth, here, one point zero nine. How much is that?
 > 3 C: "TRAILING P/B = leading × ( 1 + g ) = 2 × 1.09 = ?" · H: 6 s
 
 N027 · Two point one eight.
 > 3 B: "2.18"
 
-N028 · And above the line there stands what's paid out. Not what's kept. One printed solution has it wrong.
+N028 · And in the numerator, always put the payout ratio, what's paid out. Not what's kept. One printed solution has it wrong.
 > 3 C: "✗ ROE × retention ÷ ( k − g )"
 
 
@@ -111,7 +111,7 @@ N029 · What's good about price to book? It hardly jumps. It's nearly never belo
 N030 · Now comes the question. Which of these is no advantage? It's steady. It works in a loss. It shows the brand and the skill of the people. Which one is wrong here?
 > 4 C: "NOT an advantage: stable · works with losses · reflects BRAND and HUMAN CAPITAL" · H: 7 s
 
-N031 · The last one. Rohini's name on the bag doesn't stand in any balance sheet, and neither does Karim, who hears by the sound when the nuts are done.
+N031 · The last one. Rohini's name on the bag doesn't appear on any balance sheet, and neither does Karim, who can tell by sound when the nuts are done.
 > 4 C: "LIMITATION: book value OMITS self-made brand, know-how, people"
 
 N032 · So for which firm is this ratio poor? For one that owns machines, or for one that owns ideas?
@@ -156,7 +156,7 @@ N043 · Of course not. Do you still remember the friend of price to sales?
 N044 · The net profit margin. It's the strongest number in the formula too.
 > 5 C: "NET PROFIT MARGIN dominates"
 
-N045 · And here it is. Margin, times payout, times one plus growth, by return less growth. Margin ten per cent, payout forty, growth five, and one wants twelve. The justified price to sales?
+N045 · And here it is. The deserved price to earnings, times the net margin. Written out, that's margin times payout times one plus growth. And all that divided by the required return less growth. The margin is ten per cent and the payout forty. Growth is five, and the required return twelve. What's the justified price to sales?
 > 5 C: "0.10 × 0.40 × 1.05 ÷ ( 0.12 − 0.05 ) = ?" · H: 16 s
 
 N046 · Zero point six.
@@ -165,13 +165,13 @@ N046 · Zero point six.
 N047 · Here one plus growth is always in it, in the exam. With the other two, only for trailing.
 > 5 C: "P/S in the exam: always × ( 1 + g )"
 
-N048 · All by yourself. Margin eight per cent, payout half, growth ten, and one wants fourteen. What comes out?
+N048 · Try one yourself: margin eight per cent, payout half, growth ten, and required return fourteen. What comes out?
 > 5 C: "0.08 × 0.50 × 1.10 ÷ ( 0.14 − 0.10 ) = ?" · H: 16 s
 
 N049 · One point one.
 > 5 B: "0.044 ÷ 0.04 = 1.1"
 
-N050 · And Kudla herself? Margin ten and a half, payout forty, growth five and a half, thirteen and a half wanted. That makes zero point five five four. On fifty rupees of sales, twenty-seven seventy. Where have you heard this number before?
+N050 · And Kudla herself? Margin ten and a half, payout forty, growth five and a half, thirteen and a half wanted. That makes zero point five five four. On fifty rupees of sales, that comes to twenty-seven rupees seventy paise. Where have you heard this number before?
 > 5 C: "0.105 × 0.40 × 1.055 ÷ 0.08 = 0.554 · × ₹50 = ₹27.7"
 
 N051 · With the price-earnings ratio, in the last class. It's the same thought, only begun one line higher up.
@@ -180,19 +180,19 @@ N051 · With the price-earnings ratio, in the last class. It's the same thought,
 
 ## Two small ones
 
-N052 · Two more, for the shelf. Price to cash flow. For the cash flow one takes the profit, plus the depreciation. Kudla, five twenty-five and two?
+N052 · Before we wrap up the ratios, two quick extras to keep handy. First, price to cash flow: you divide price by cash flow per share, where cash flow is profit plus depreciation, for Kudla, five rupees twenty-five paise plus two rupees?
 > 6 C: "Cash flow per share = 5.25 + 2 = ?" · H: 5 s
 
-N053 · Seven twenty-five. It helps if two firms depreciate quite differently. But it forgets the new machines and the stock.
+N053 · Seven rupees twenty-five paise, and then you divide the share price by that. It helps when two firms depreciate very differently, though it ignores money spent on new machines and inventory.
 > 6 C: "PRICE-TO-CASH-FLOW: evens out DEPRECIATION methods · ignores CAPEX and WORKING CAPITAL"
 
 N054 · And the dividend yield, dividend by price. Nazeer's four rupees, on a hundred?
 > 6 C: "4 ÷ 100 = ?" · H: 4 s
 
-N055 · Four per cent. And if one share suddenly shows fifteen per cent, is that a present?
+N055 · Four per cent. And if a share suddenly shows a fifteen per cent dividend yield, is that a gift?
 > 6 C: "Dividend yield 15% → safe?" · H: 6 s
 
-N056 · Mostly it only means that the price has fallen. And the dividend soon will.
+N056 · Mostly it only means that the price has fallen. And the dividend will probably be cut soon too.
 > 6 C: "High yield can signal a FALLING PRICE"
 
 
@@ -207,10 +207,10 @@ N058 · No. She has to look for a buyer for months. For this one takes something
 N059 · Let's say a quarter off, from eighty. What's left?
 > 7 C: "80 × 0.75 = ?" · H: 5 s
 
-N060 · Sixty. And if Nazeer buys all of it, and may decide everything, then comes something on top again.
+N060 · Sixty. And if Nazeer buys the whole company and gets full control over every decision, he has to pay extra on top.
 > 7 B: "₹60 · + CONTROL PREMIUM if you buy control"
 
-N061 · And one trap that's only a stroke on paper. P, stroke, E, that's our ratio. And P-E without the stroke?
+N061 · And watch out for one exam trap in private deals: P slash E, with a slash, is our ratio. What is P-E without the slash?
 > 7 C: "P/E = price to earnings · PE = ?" · H: 5 s
 
 N062 · Private equity. People who buy firms that aren't on the exchange, with exactly these ratios.
@@ -246,10 +246,10 @@ N070 · Question four. What return on equity does she have? Six on thirty. How m
 N071 · Twenty per cent. Check it, fifteen times twenty per cent is three.
 > 8 B: "20% · 15 × 20% = 3 ✓"
 
-N072 · Question five. She pays out forty per cent, grows by eleven, and one wants sixteen. Which leading price to book does she deserve, by the payout formula?
+N072 · Question five. With that twenty per cent ROE, she pays out forty per cent, grows at eleven, and required return is sixteen. What leading price to book does she deserve by the payout formula?
 > 8 C: "5. 0.20 × 0.40 ÷ ( 0.16 − 0.11 ) = ?" · H: 13 s
 
-N073 · One point six. And she costs three.
+N073 · One point six times, yet the market is charging three times.
 > 8 B: "0.08 ÷ 0.05 = 1.6"
 
 
@@ -282,7 +282,7 @@ N081 · Four. Return on equity is above what one wants. Price to book above one,
 N082 · Above.
 > 9 C: "ABOVE 1"
 
-N083 · Five. Does book value show the brand one has built up oneself?
+N083 · Five. Does book value include a brand the company built on its own?
 > 9 C: "Q5. Self-made brand in book value?" · H: 4 s
 
 N084 · No.
@@ -297,7 +297,7 @@ N086 · One point two.
 
 ## Three ratios, three friends
 
-N087 · Keep your eyes off the board. Profit, book value, sales. Which friend goes with each? And when does each of them leave you standing?
+N087 · Keep your eyes off the board. Profit, book value, sales. Which friend goes with each ratio? And when does each of them let you down?
 > 10 C: "P/E · P/B · P/S → driver? when does it fail?" · H: 16 s
 
 N088 · Profit has growth, and fails in a loss. Book value has the return on equity, and fails with ideas. Sales have the margin, and they fool you if the margin is thin.

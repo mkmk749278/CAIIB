@@ -1,6 +1,6 @@
-# B08b · "June: Full Order Book, Empty Cash Box" · CLASS EDITION (r1, with cue sheet)
+# B08b · "June: Full Order Book, Empty Cash Box" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 8)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r3), their points mended
 - Syllabus: B3.5 to B3.8 — Financial planning and budgeting; functional budgets; cash forecast; project cost analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Gudibande Stoves, Gudibande (Yashoda, Hanif).
@@ -117,7 +117,7 @@ N030 · Before he approves her new pump-line loan, Tejas needs another paper: th
 N031 · First, preliminary expenses, what you spend beforehand. Then the land. The buildings. The machine. And the small things around it, like pipes and power lines.
 > 5 C: "1 ADVANCE expenditure · 2 LAND, site · 3 BUILDINGS · 4 PLANT and machinery · 5 ANCILLARY assets"
 
-N032 · Then five you don't see. Know-how and patents. Costs before the start. Overheads. A reserve for rising prices. And the margin money.
+N032 · Then five you don't see. Know-how and patents. Pre-operative costs before production starts. Overheads. A reserve for rising prices. And the margin money.
 > 5 C: "6 INVISIBLE (patents, know-how) · 7 PRE-OPERATIVE · 8 OVERHEADS · 9 ESCALATION, CONTINGENCIES · 10 MARGIN MONEY"
 
 N033 · If a machine comes from abroad, it costs more than on the bill. Freight, insurance, customs, fitting. All that is the landed cost.
@@ -156,7 +156,7 @@ N042 · And when it's built, you ask, did we stay within it? This is cost effici
 N043 · And one last ratio, it was asked with a small hook. Gross profit is net sales less the cost of the goods, and one divides it by the net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
 > 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 22 s
 
-N044 · First take off the returns, eight lakh. Two lakh eighty thousand are left. Thirty-five per cent.
+N044 · First take off the returns, eight lakh. Two lakh eighty thousand is left. Thirty-five per cent.
 > 6 B: "NET SALES 8,00,000 − 5,20,000 = 2,80,000 · 2,80,000 ÷ 8,00,000 = 35%"
 
 
