@@ -62,7 +62,7 @@ N014 · Now to the bowl. Half past two. The machine has worked out who owes what
 N015 · Then comes the man who winds up the bank, the liquidator, and says, everything back, please. I want to look at each payment again. May he?
 > 3 C: "Liquidator wants to reopen the settlement → allowed?" · H: 6 s
 
-N016 · No. As soon as it's worked out, it is final. Nobody can take it back.
+N016 · No. As soon as it is determined, that is worked out, it is final. Nobody can take it back.
 > 3 C: "s. 23: settlement and netting are FINAL and IRREVOCABLE as soon as DETERMINED"
 
 N017 · Even if the Companies Act, the Banking Regulation Act or the insolvency law say something else? Even then.
@@ -156,7 +156,7 @@ N043 · The RBI has worked out eight lakh. The firm compounds, for the first tim
 > 6 C: "Penalty worked out ₹8 lakh · first compounding → ?" · H: 8 s
 
 N044 · Six lakh.
-> 6 B: "8 − 25% = ₹6 lakh"
+> 6 B: "8 − 2 (a quarter) = ₹6 lakh"
 
 N045 · And the one who lied, can he also buy himself free?
 > 6 C: "False statement: compoundable?" · H: 5 s
