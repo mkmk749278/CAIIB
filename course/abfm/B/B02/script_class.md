@@ -4,7 +4,7 @@
 - Syllabus: B1.3, B1.4 — Sources of finance: preference capital; term loans. (B1.5 debentures follows in B02b.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Vanivilasa Castings, Hiriyur (Geetha, Salim).
-- Varada needs ₹10 crore, has ₹4 crore internal accrual, so ₹6 crore is open; profit after tax ₹5 crore, depreciation ₹2 crore; tax 25%.
+- Varada needs ₹10 crore, has ₹4 crore internal accrual, so ₹6 crore is open; profit after tax ₹6 crore, depreciation ₹1 crore; tax 25%.
 - Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
@@ -147,8 +147,8 @@ N038 · Before Tejas says yes, he must look at four things. Does the technology 
 N039 · And for the figures there is one ratio that every credit officer dreams of at night. How often could she pay our instalment out of what comes in each year?
 > 7 C: "DEBT SERVICE COVERAGE RATIO (DSCR)"
 
-N040 · What comes in? Profit after tax, plus depreciation, plus the interest, for it was already taken off. Five, two, and zero point seven two. That is seven point seven two crore.
-> 7 B: "Loan ₹6 crore at 12% → interest ₹0.72 crore · 5 + 2 + 0.72 = ₹7.72 crore"
+N040 · What comes in? Profit after tax, plus depreciation, plus the interest, for it was already taken off. Six, one, and zero point seven two. That is seven point seven two crore.
+> 7 B: "Loan ₹6 crore at 12% → interest ₹0.72 crore · 6 + 1 + 0.72 = ₹7.72 crore"
 
 N041 · What must go out? The interest, and one fifth of the loan. Zero point seven two, and one point two. So it covers four times.
 > 7 B: "Interest 0.72 + principal 6 ÷ 5 = 1.20 → 1.92 · DSCR = 7.72 ÷ 1.92 = 4.0"

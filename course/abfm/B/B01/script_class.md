@@ -4,7 +4,7 @@
 - Syllabus: B1.1, B1.2 — Sources of finance: equity capital; internal accruals.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Hemagiri Pipes, Krishnarajpet (Suma, Iqbal).
-- Varada figures fixed here: 50 lakh shares of ₹10, paid-up ₹5 crore, price ₹100, next dividend ₹6, growth 8%, profit after tax ₹5 crore, depreciation ₹2 crore, dividend ₹3 crore.
+- Varada figures fixed here: 50 lakh shares of ₹10, paid-up ₹5 crore, price ₹100, next dividend ₹6, growth 8%, profit after tax ₹6 crore, depreciation ₹1 crore, dividend ₹3 crore, no loan so far.
 - Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
@@ -174,14 +174,14 @@ N047 · And can the company also take shares back? Yes, a buy-back, section sixt
 
 ## The money that is already there
 
-N048 · Dattatreya has been waiting for this. We've only spoken of strangers' money, he says. What about ours? Last year we earned five crore after tax. And three crore went out as dividend.
-> 8 C: "Varada: PROFIT AFTER TAX ₹5 crore · DIVIDEND ₹3 crore"
+N048 · Dattatreya has been waiting for this. We've only spoken of strangers' money, he says. What about ours? Last year we earned six crore after tax. And three crore went out as dividend.
+> 8 C: "Varada: PROFIT AFTER TAX ₹6 crore · DIVIDEND ₹3 crore"
 
-N049 · So two crore stayed here, says Tejas. No, says Dattatreya, more. In our costs there were two crore depreciation. The machine gets older, so we write it down. But nobody takes this money from the bank.
-> 8 C: "DEPRECIATION ₹2 crore: a cost WITHOUT cash going out"
+N049 · So three crore stayed here, says Tejas. No, says Dattatreya, more. In our costs there was one crore of depreciation. The machine gets older, so we write it down. But nobody takes this money from the bank.
+> 8 C: "DEPRECIATION ₹1 crore: a cost WITHOUT cash going out"
 
-N050 · So it is still there. Five plus two, minus three. Four crore. We call it internal accrual.
-> 8 B: "INTERNAL ACCRUAL = profit after tax + depreciation − dividend = 5 + 2 − 3 = ₹4 crore"
+N050 · So it is still there. Six plus one, minus three. Four crore. We call it internal accrual.
+> 8 B: "INTERNAL ACCRUAL = profit after tax + depreciation − dividend = 6 + 1 − 3 = ₹4 crore"
 
 N051 · Now you. Profit after tax nine crore, depreciation three and a half, dividend two and a half. What is the accrual?
 > 8 C: "PAT ₹9 cr · depreciation ₹3.5 cr · dividend ₹2.5 cr → internal accrual?" · H: 12 s
