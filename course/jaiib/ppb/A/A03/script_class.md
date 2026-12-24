@@ -18,7 +18,7 @@ N002 · A visitor named Nagaraj comes to Keerthana's window three times on the s
 
 > 1 C: "Nagaraj · 3 cash visits, same day · ₹4L + ₹4L + ₹3L = ₹11 lakh into a new trust"
 
-N003 · Keerthana counts the notes calmly. Each slip is below ten lakh rupees, she tells herself, so nothing is wrong.
+N003 · Keerthana counts the notes calmly. Each slip is below the ten lakh rupee cash reporting limit, she tells herself, so nothing is wrong.
 
 > 1 C: "Each slip < ₹10 lakh · Is everything fine?"
 
@@ -68,7 +68,7 @@ N014 · Hold the three in strict order: Placement, then Layering, then Integrati
 
 > 1 C: "Strict order: 1. Placement → 2. Layering → 3. Integration"
 
-N015 · Try a small case at the counter. A gang sells stolen copper wire for cash, deposits it in one branch, and then bounces the money through six accounts across three cities to hide its trail. Which stage of money laundering is that bouncing across accounts?
+N015 · Try a small case at the counter. A gang sells stolen copper wire for cash and deposits it in one branch. By the next evening it has gone through six accounts in three cities. Which stage of money laundering are those six accounts?
 
 > 1 C: "Moving funds through 6 accounts across 3 cities to hide the trail · Which stage?" · H: 5 s
 
@@ -180,7 +180,7 @@ N041 · Keerthana whispers to Gowri. That man wants one demand draft and holds n
 
 > 1 C: "Customer: includes account holders AND one-off walk-in transaction users"
 
-N042 · Customer also covers any beneficial owner, meaning the real owner behind an account or transaction, beneficiaries of transactions done through intermediaries, and connected persons who pose serious reputational or other risk.
+N042 · Customer also covers any beneficial owner, meaning the real owner behind an account or transaction, anyone who benefits from a transaction done through an intermediary, and connected persons who pose serious reputational or other risk.
 
 > 1 C: "Also Customer: beneficial owner · intermediary beneficiaries · connected persons posing risk"
 
@@ -192,11 +192,11 @@ N044 · Yet strict checks must never shut out financially or socially disadvanta
 
 > 1 C: "CAP: do NOT deny disadvantaged persons or Persons with Disabilities · record rejection reasons"
 
-N045 · Keerthana reaches for a fresh KYC form for Padmavathi's fixed deposit, and Thimmaiah stops her hand. Why ask her again? Customer Due Diligence applies at the Unique Customer Identification Code level, called UCIC, so an existing KYC-compliant customer needs no fresh identification for another account in the same bank.
+N045 · Keerthana reaches for a fresh KYC form for Padmavathi's fixed deposit, and Thimmaiah stops her hand. Why ask her again? One customer has one number in the whole bank, the Unique Customer Identification Code, called UCIC. The checking is done for that number, not for each account. So a customer whose KYC is complete needs no fresh identification for another account in the same bank.
 
 > 1 C: "CDD at UCIC level: existing KYC-compliant customer needs NO fresh ID for another account in same bank"
 
-N046 · Keerthana looks up at the wall. If our branch slips up on any of this, who inside the bank carries the legal duty? Two separate roles, says Gowri, and they must never sit on one chair.
+N046 · Keerthana looks up from her desk. If our branch slips up on any of this, who inside the bank carries the legal duty? Two separate roles, says Gowri, and they must never sit on one chair.
 
 > 1 C: "Two separate roles: Designated Director ≠ Principal Officer"
 
@@ -212,7 +212,7 @@ N049 · Why keep them apart? So the officer filing daily reports does not grade 
 
 > 1 C: "Rule: Principal Officer CANNOT be nominated as Designated Director"
 
-N050 · To verify that branches follow the binder, concurrent or internal audit checks KYC and anti-money laundering compliance and sends quarterly audit notes to the Audit Committee of the Board.
+N050 · To verify that branches follow the KYC policy, ongoing concurrent audit or internal audit checks KYC and anti-money laundering compliance and sends quarterly audit notes to the Audit Committee of the Board.
 
 > 1 C: "Concurrent / internal audit → quarterly notes & compliance to Audit Committee of the Board"
 
@@ -220,7 +220,7 @@ N051 · And one boundary never moves: a bank may never outsource the decision-ma
 
 > 1 C: "KYC compliance decision-making CANNOT be outsourced"
 
-N052 · Check that wall right now. A small bank wants to save a senior salary by naming its Principal Officer as its Designated Director too. Is that allowed?
+N052 · Quick check on those two roles. A small bank has a very able Principal Officer, and the Board wants to save one senior salary. Can one person do both jobs?
 
 > 1 C: "Can the Principal Officer also be appointed Designated Director?" · H: 5 s
 
@@ -274,7 +274,7 @@ N064 · And a label is never permanent. The bank must review the risk categorisa
 
 > 1 C: "Periodic review of account risk categorisation: at least once every 6 months"
 
-N065 · Meanwhile, the bank's broader institutional Money Laundering and Terrorist Financing risk assessment must be documented and reviewed at least once a year.
+N065 · Meanwhile, that broader bank-wide Money Laundering and Terrorist Financing risk assessment we mentioned earlier must be documented and reviewed at least once a year.
 
 > 1 C: "Institutional ML/TF risk assessment: documented & reviewed at least annually"
 
@@ -310,13 +310,13 @@ N072 · No. Banks must never outsource the decision-making function of determini
 
 N073 · Four. Yamuna is also a trustee of a charitable school opening an account at the branch. On which portal must the bank register this Non-Profit Organisation, and how long must it keep those records?
 
-> 1 C: "4. Charitable school (NPO) opens account · Which portal, and how long to keep records?" · H: 8 s
+> 1 C: "4. Charitable school (NPO) opens account · Which portal, and how long to keep records?" · H: 10 s
 
 N074 · On NITI Aayog's DARPAN Portal, and the bank must keep those records for five years after the relationship ends or the account closes.
 
 > 1 C: "NITI Aayog's DARPAN Portal · retain 5 years post-closure"
 
-N075 · Five. After a review, the branch moves Imran's hardware account to high risk. Savitha calls him to explain why, thinking openness builds trust. Did Savitha follow the rule?
+N075 · Five. After a review, the branch moves a local trader's hardware account to high risk. Savitha calls him to explain why, thinking openness builds trust. Did Savitha follow the rule?
 
 > 1 C: "5. Officer tells customer why account is marked High Risk · Allowed?" · H: 6 s
 
@@ -344,7 +344,7 @@ N080 · First July two thousand five. Enacted in two thousand two, enforced on f
 
 N081 · Three. Where does PMLA take its definition of an authorised person?
 
-> 1 C: "3. PMLA definition of 'authorised person' comes from which Act and section?" · H: 6 s
+> 1 C: "3. PMLA definition of 'authorised person' comes from which Act and section?" · H: 10 s
 
 N082 · From Section two c of the Foreign Exchange Management Act of nineteen ninety-nine.
 
@@ -382,7 +382,7 @@ N089 · Now four quick things from memory. First, which matters in terrorist fin
 
 N090 · Where it goes. Second, which agency investigates and prosecutes money laundering, and which one receives bank reports?
 
-> 1 C: "Placement → Layering → Integration · 2. Investigates vs receives reports?" · H: 6 s
+> 1 C: "Placement → Layering → Integration · 2. Investigates vs receives reports?" · H: 8 s
 
 N091 · The Enforcement Directorate investigates and prosecutes, while FIU-IND receives and analyses reports. Third, how long are transaction records kept under PMLA?
 
@@ -404,6 +404,6 @@ N095 · One small task before our next class. Look back at Nagaraj's eleven lakh
 
 > 1 C: "Homework: ₹11L trust cash · Which FIU-IND reports, due date, and STR working days?"
 
-N096 · Back in Hosapete, Gowri places Nagaraj's three deposit slips inside a closed folder on her desk and opens the FIU-IND reporting screen. Next time, we file every report, check the global sanctions lists, and see when a banker may legally break secrecy.
+N096 · Gowri puts Nagaraj's three deposit slips in a folder, and opens the FIU-IND reporting screen. There are five reports to file, and one hard question about secrecy. That is where we begin next time.
 
 > 1 C: "Next: Reports to FIU-IND, sanctions, penalties & secrecy"

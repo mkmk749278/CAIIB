@@ -1,6 +1,6 @@
 # A02 · "Banker and Customer: How Many Relationships in One Passbook" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **liven r1 (24 Dec 2026)** · Gemini 1 · 33 of 33 past questions, 26 of 26 facts · `script_check.py` PASS
+- Status: **c2.1 LOCKED (24 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.2–A1.7 Banker–customer relationship: definition & termination, debtor–creditor, trustee–beneficiary, bailment & pledge, principal–agent, safe deposit locker (lessor–lessee), indemnity.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Raghavendra (spice trader), Savithramma (retired headmistress). Case: Cauvery Bank, Mysuru: Vani (college lecturer).
@@ -108,7 +108,7 @@ N023 · What is a trustee, asks Keerthana? Someone holding another's money or pr
 
 > 1 C: "Trustee = holds strictly for a purpose/person · Beneficiary = person benefited"
 
-N024 · The law lets banks run trusts and manage a deceased person's estate as executor or trustee. In daily branch work, the trustee hat lands on our head in three common moments.
+N024 · The law lets banks run trusts and manage a deceased person's estate, carrying out a will as executor or acting as trustee. In daily branch work, the trustee hat lands on our head in three common moments.
 
 > 1 C: "BR Act s. 6(1)(h)-(i): banks may execute trusts & administer estates"
 
@@ -204,7 +204,7 @@ N046 · How does an agency end? When the principal cancels it, when the agent gi
 
 > 1 C: "Contract Act s. 201: ends by revocation · renunciation · completion · death · unsound mind"
 
-N047 · One exception: an agency coupled with interest, where the agent has its own financial stake in the property. Because cancelling would harm that stake, the principal cannot revoke it without an express contract.
+N047 · One exception: an agency coupled with interest, where the agent has its own financial stake in the property. Because cancelling would harm that stake, the principal cannot revoke it unless an express contract allows cancellation.
 
 > 1 C: "Contract Act s. 202: agency coupled with interest cannot be revoked to agent's prejudice"
 
@@ -284,7 +284,7 @@ N064 · Agent. In both selling an insurance policy and collecting goods under an
 
 N065 · Second. Vani leaves a sealed packet of silver coins in safe custody at Cauvery Bank. An earthquake cracks the wall despite full care by the bank. Is Cauvery Bank liable, and what standard of care did it owe?
 
-> 1 C: "2. Safe custody coins · earthquake despite due care · liable? Standard of care?" · H: 8 s
+> 1 C: "2. Safe custody coins · earthquake despite due care · liable? Standard of care?" · H: 10 s
 
 N066 · Not liable for a natural calamity after taking reasonable care. As bailee, it owed the care a person of ordinary prudence takes of their own goods of similar bulk, quality, and value.
 
@@ -308,7 +308,7 @@ N070 · No. A nominee who receives a deceased depositor's funds holds them only 
 
 N071 · Fifth. Vani loses a three-thousand-rupee demand draft she bought for a college seminar. May Cauvery Bank issue a duplicate without waiting for non-payment advice, and who is the indemnifier?
 
-> 1 C: "5. Lost ₹3,000 DD · duplicate without non-payment advice? Who is Indemnifier?" · H: 6 s
+> 1 C: "5. Lost ₹3,000 DD · duplicate without non-payment advice? Who is Indemnifier?" · H: 8 s
 
 N072 · Yes, because three thousand rupees is within the five-thousand-rupee limit for issuing a duplicate on adequate indemnity. Vani is the indemnifier and Cauvery Bank is the indemnified.
 
@@ -326,7 +326,7 @@ N074 · Trustee and beneficiary. For the buyer of a demand draft, the bank is de
 
 N075 · Two. Which Act and which section define agent and principal?
 
-> 1 C: "2. Act and section for Agent–Principal?" · H: 5 s
+> 1 C: "2. Act and section for Agent–Principal?" · H: 7 s
 
 N076 · The Indian Contract Act of eighteen seventy-two, Section one hundred and eighty-two. If the Negotiable Instruments Act stands there too, do not pick it.
 
@@ -386,6 +386,6 @@ N089 · One thought before tomorrow. A stranger brings four lakh rupees in cash 
 
 > 1 C: "Homework: ₹4L + ₹4L + ₹3L cash for an unregistered trust → ordinary deposit or dirty-money law?"
 
-N090 · Back in Hosapete, Keerthana closes her register with seven clean labels on the inside cover, ready for the stranger who will step up to her glass tomorrow morning.
+N090 · Back in Hosapete, Keerthana closes her register. Inside the cover she has written every hat of the bank in her own hand, ready for the stranger who will step up to her glass tomorrow morning.
 
 > 1 C: "Next: Dirty money — PMLA, KYC policy, and who is responsible"

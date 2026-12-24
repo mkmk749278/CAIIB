@@ -3,14 +3,14 @@
 - Status: **liven r1 (24 Dec 2026)** · Gemini 1 · 20 of 20 past questions, 32 of 32 facts · `script_check.py` PASS
 - Syllabus: A2.7–A2.13 UAPA/UNSC/WMD/DPRK sanctions, FATF EDD, correspondent banking & shell banks, FATCA/CRS & Form 61B, FIU-IND reports (CTR, NTR, CBWTR, CCR, STR), PMLA penalties & safe harbour, banker's duty of secrecy and four exceptions.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Suresh (welfare trust treasurer), Nandini (granite exporter). Case: Deccan Heritage Bank, Belagavi: Pradeep (branch manager), Lakshmi (teller).
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nagaraj (charitable trust treasurer), Nandini (granite exporter). Case: Deccan Heritage Bank, Belagavi: Pradeep (branch manager), Shilpa (teller).
 - Greeting / goodbye: see greetings.md.
 
 ---
 
 ## Warm-up
 
-N001 · Welcome back to Kadamba Bank in Hosapete. It is Wednesday afternoon, and Keerthana is still staring at the eleven lakh rupees in cash Suresh brought in across three visits this month for a new welfare trust.
+N001 · Welcome back to Kadamba Bank in Hosapete. The Wednesday crowd has gone home, and Keerthana is still staring at the eleven lakh rupees in cash that Nagaraj brought in three deposits today, for a new charitable trust.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -18,11 +18,11 @@ N002 · Beside those cash slips sits a foreign wire form from Nandini, a local g
 
 > 1 C: "Desk today: ₹11L trust cash · ₹6.5L foreign wire · 1 fake ₹500 note"
 
-N003 · Keerthana looks up at Gowri. Which of these must leave the branch as a report, she asks, and by when? And if we report Suresh or Nandini to the government, are we breaking customer secrecy?
+N003 · Keerthana looks up at Gowri. Which of these must leave the branch as a report, she asks, and by when? And if we report Nagaraj or Nandini to the government, are we breaking customer secrecy?
 
 > 1 C: "Two questions: What goes out and when? · Does reporting break secrecy?"
 
-N004 · Gowri pulls four folders onto her desk. We will walk through all four: global checks on foreign wires, the five reports to FIU-IND, the penalties when a bank slips, and the four lawful doors out of secrecy.
+N004 · Gowri pulls four folders onto her desk. We will walk through all four: global checks on foreign wires, the five reports to India's Financial Intelligence Unit or FIU-IND, the penalties when a bank slips, and the four lawful doors out of secrecy.
 
 > 1 C: "4 folders: Sanctions & global · 5 FIU-IND reports · Penalties · Secrecy"
 
@@ -42,7 +42,7 @@ N007 · Suppose a name matches a live UN Sanctions entry. Why can the branch not
 
 > 1 C: "UAPA Order (2 Feb 2021) · UNSC Match -> Freeze WITHOUT DELAY & WITHOUT PRIOR NOTICE · Inform MHA & FIU-IND"
 
-N008 · The same speed applies to weapons of mass destruction. Here the Director of FIU-India acts as the Central Nodal Officer. If someone applies to unfreeze assets, the bank must forward that application to the Central Nodal Officer within two working days.
+N008 · The same freeze applies to money for weapons of mass destruction. For that law, the Director of FIU-IND is the Central Nodal Officer, the one contact in the government. If somebody asks to unfreeze the assets, the bank must send that application to the Central Nodal Officer within two working days.
 
 > 1 C: "WMD Act 2005 s. 12A (Order 1 Sep 2023) · CNO = Director, FIU-India · Unfreeze request -> CNO in 2 working days"
 
@@ -70,23 +70,23 @@ N014 · To move Nandini's money abroad, Kadamba Bank uses a partner bank oversea
 
 > 1 C: "Correspondent banking: Correspondent (provider) -> Respondent (user)"
 
-N015 · Can a branch manager sign up a new foreign partner bank alone? Never. A new cross-border correspondent tie needs prior approval from senior management and post facto approval from the Board or an empowered committee.
+N015 · Can a branch manager sign up a new foreign partner bank alone? Never. A new cross-border correspondent relationship needs prior approval from senior management and post facto approval, meaning confirmation afterwards, from the Board or an empowered committee.
 
 > 1 C: "New cross-border correspondent: Prior senior mgmt approval + post facto Board/Committee"
 
-N016 · And two strict fences guard that partner tie. A bank must never deal with a shell bank, meaning a bank with no physical presence and unaffiliated with a regulated financial group, and must make sure partner banks bar shell banks too. A local agent or junior staff is not physical presence.
+N016 · And two strict fences guard that partnership. First, no shell banks. A shell bank has no real office anywhere, and it does not belong to a regulated financial group. A local agent or a junior clerk does not count as a real office. Second, our partner banks must also keep shell banks out.
 
 > 1 C: "No shell banks (no physical presence / unaffiliated) · Local agent ≠ physical presence"
 
-N017 · Also, for payable-through accounts, which are correspondent accounts used directly by third parties, the correspondent bank must be sure the respondent bank has done customer due diligence and ongoing checks on those third parties.
+N017 · Also, watch out for payable-through accounts, where the respondent bank lets its own outside customers transact directly through that correspondent account. In such cases, the correspondent bank must be sure the respondent bank has done customer due diligence and ongoing checks on those third parties.
 
 > 1 C: "Payable-through accounts -> Verify respondent bank did CDD & ongoing due diligence"
 
-N018 · One last cross-border check on Nandini's desk is tax reporting. FATCA is the United States Foreign Account Tax Compliance Act for reporting accounts of US taxpayers or US-owned entities. CRS, or Common Reporting Standards, handles multilateral automatic exchange of tax data across countries.
+N018 · One more duty comes with customers from abroad, and it is about tax. FATCA, the Foreign Account Tax Compliance Act, is a law of the United States. Under it, banks report the accounts of US taxpayers and of companies they own. CRS, the Common Reporting Standards, does the same among many countries: they share tax data with each other automatically.
 
 > 1 C: "FATCA (US taxpayers) · CRS (multilateral auto-exchange of tax info)"
 
-N019 · Indian reporting banks register on the Income Tax e-filing portal and submit Form sixty-one B, or a nil report, using the Designated Director's digital signature. Do not mix up Form sixty-one B with Form sixty.
+N019 · Indian reporting banks register on the Income Tax e-filing portal and submit Form sixty-one B, or a nil report, using the Designated Director's digital signature. Do not mix up Form sixty-one B with Form sixty, the no-PAN declaration customers sign.
 
 > 1 C: "IT Rules 114F-114H -> Form 61B (NOT Form 60) · Designated Director's DSC · FEDAI spot rates · High-Level Monitoring Committee"
 
@@ -94,11 +94,11 @@ N019 · Indian reporting banks register on the Income Tax e-filing portal and su
 
 ## The Five FIU-IND Reports
 
-N021 · Sanctions and foreign wires are clear, so Gowri lines up Suresh's three cash slips, Nandini's wire form, and the fake five-hundred-rupee note. Under the Prevention of Money-Laundering Act, banks send five prescribed transaction reports to the Director of FIU-IND through the Principal Officer on the FINnet portal.
+N021 · Sanctions and foreign wires are clear, so Gowri lines up Nagaraj's three cash slips, Nandini's wire form, and the fake five-hundred-rupee note. Under the Prevention of Money-Laundering Act, banks send five prescribed transaction reports to the Director of FIU-IND through the Principal Officer on the FINnet portal.
 
 > 1 C: "5 prescribed FIU-IND reports · Filed by Principal Officer via FINnet"
 
-N022 · Keep the five names together: Cash Transaction Report, Non-Profit Organisation Transaction Report, Cross-Border Wire Transfer Report, Counterfeit Currency Report, and Suspicious Transaction Report. Routine sanctions lists or ordinary KYC files are not FIU-IND reports.
+N022 · Keep the five names together. Cash, that is the Cash Transaction Report. A trust or a charity, the Non-Profit Organisation Transaction Report. Money across the border, the Cross-Border Wire Transfer Report. A fake note, the Counterfeit Currency Report. And anything suspicious, the Suspicious Transaction Report. Sanctions lists and ordinary KYC files are not among them.
 
 > 1 C: "CTR · NTR · CBWTR · CCR · STR (Routine sanctions/KYC ≠ FIU-IND reports)"
 
@@ -114,11 +114,11 @@ N025 · Notice the exact line: exceeding ten lakh rupees. If a customer puts in 
 
 > 1 C: "CTR: strictly > ₹10 lakh (exactly ₹10,00,000 does NOT trigger CTR)"
 
-N026 · Now add Suresh's three cash visits this month: four lakh, then three lakh, then four lakh. Each slip looks small, yet together they hit eleven lakh rupees. Because they are integrally connected cash deposits above ten lakh, Kadamba Bank reports them in the monthly CTR by the fifteenth of next month.
+N026 · Now add Nagaraj's three deposits: four lakh, again four lakh, then three lakh. Each slip looks small, but together they make eleven lakh rupees. They are connected cash deposits above ten lakh, so Kadamba Bank reports them in the CTR by the fifteenth of next month.
 
 > 1 C: "₹4L + ₹3L + ₹4L = ₹11L (> ₹10L in 1 month) -> CTR by 15th of next month"
 
-N027 · Because Suresh's account belongs to a welfare trust, a second report steps in: the Non-Profit Organisation Transaction Report, or NTR. Banks must report all receipts by non-profit organisations exceeding ten lakh rupees, or its foreign currency equivalent, in a month, by the fifteenth of next month.
+N027 · And his account belongs to a charitable trust, so a second report steps in: the Non-Profit Organisation Transaction Report, or NTR. If the receipts of a non-profit organisation cross ten lakh rupees in a month, or the same value in foreign currency, the bank reports them, again by the fifteenth.
 
 > 1 C: "NTR (Rule 3(1)(BA)): NPO receipts > ₹10 lakh/month -> 15th of next month"
 
@@ -162,7 +162,7 @@ N037 · And when does the STR clock start? The Principal Officer must file it wi
 
 > 1 C: "STR deadline: within 7 working days of SATISFACTION (not transaction date)"
 
-N038 · Why must the Principal Officer never sit on a late file? Because each day's delay in reporting or fixing a transaction to FIU-IND counts as a separate violation.
+N038 · Three strict rules guard every STR. First, the Principal Officer must never sit on a late file, because each day's delay in reporting or correcting a transaction with FIU-IND counts as a separate violation.
 
 > 1 C: "Each day's delay = a separate violation"
 
@@ -174,9 +174,9 @@ N040 · Third, a bank must not freeze or restrict an account merely because an S
 
 > 1 C: "STR filing alone does NOT freeze or restrict the account"
 
-N041 · On May two, Suresh splits an odd cash deposit. After checking the file, the Principal Officer concludes on May ten that it is suspicious. When is the STR due, and must Kadamba Bank freeze his account right away?
+N041 · On the second of May, a customer splits an odd cash deposit. After checking the file, the Principal Officer concludes on the tenth of May that it is suspicious. From which date do the seven working days run? And must the bank freeze his account right away?
 
-> 1 C: "Check: Txn May 2 · Suspicion confirmed May 10 -> deadline & account status?" · H: 5 s
+> 1 C: "Check: Txn May 2 · Suspicion confirmed May 10 -> deadline & account status?" · H: 8 s
 
 N042 · Within seven working days from May ten, the date of satisfaction, not May two. And no, the bank must not freeze his account merely for filing an STR, nor tip him off.
 
@@ -190,7 +190,7 @@ N043 · Keerthana lowers her voice. What happens if someone actually launders mo
 
 > 1 C: "Two tracks: Crime of money laundering (s. 4) vs Compliance failure (s. 13)"
 
-N044 · Under Section four of PMLA, money laundering carries rigorous imprisonment of three to seven years and a mandatory fine. For narcotics offences under the NDPS law, the prison term rises to ten years, not fifteen.
+N044 · Under Section four of PMLA, money laundering carries rigorous imprisonment of three to seven years and a mandatory fine. For narcotics offences under the Narcotic Drugs and Psychotropic Substances law, or NDPS, the prison term rises to ten years, not fifteen.
 
 > 1 C: "PMLA s. 4: 3–7 years RI + mandatory fine (up to 10 years for NDPS, NOT 15)"
 
@@ -202,7 +202,7 @@ N046 · Now what if a bank fails on KYC or reporting? Alongside RBI's own regula
 
 > 1 C: "PMLA s. 13(2): Warning · Directions · Periodic reports · Monetary penalty (+ RBI action)"
 
-N047 · What is that penalty range? Under Section thirteen of PMLA, not less than ten thousand rupees and up to one lakh rupees for each failure. Leave fake options like five hundred or five thousand rupees.
+N047 · What is that penalty range? Under Section thirteen of PMLA, not less than ten thousand rupees and up to one lakh rupees for each failure — never as low as five hundred or five thousand rupees.
 
 > 1 C: "Penalty per failure: ₹10,000 to ₹1,00,000 (NOT ₹500 or ₹5,000)"
 
@@ -214,9 +214,9 @@ N049 · Thimmaiah smiles and asks Keerthana, what if an angry customer sues you 
 
 > 1 C: "PMLA s. 14 Safe Harbour: No civil or criminal liability for good-faith FIU-IND reporting"
 
-N050 · A branch skips required KYC checks on ten accounts. What statutory monetary penalty range may the Director of FIU-IND impose for each failure?
+N050 · A branch skips required KYC checks on ten accounts. What penalty range can the Director of FIU-IND impose for each failure?
 
-> 1 C: "Check: FIU-IND penalty per failure?" · H: 4 s
+> 1 C: "Check: FIU-IND penalty per failure?" · H: 6 s
 
 N051 · Not less than ten thousand rupees and up to one lakh rupees for each failure, alongside written warnings or compliance directions.
 
@@ -226,7 +226,7 @@ N051 · Not less than ten thousand rupees and up to one lakh rupees for each fai
 
 ## Banker's Duty of Secrecy and Its Four Exceptions
 
-N052 · Now Gowri answers Keerthana's second question from the start of class. When we send Suresh's CTR or Nandini's CBWTR to FIU-IND, are we breaking our promise of customer secrecy?
+N052 · Now Gowri answers Keerthana's second question from the start of class. When we send Nagaraj's CTR or Nandini's CBWTR to FIU-IND, are we breaking our promise of customer secrecy?
 
 > 1 C: "Does PMLA reporting break banker's secrecy?"
 
@@ -234,7 +234,7 @@ N053 · Every bank owes a contractual duty of secrecy over customer details. We 
 
 > 1 C: "RBI KYC Directions: Contractual secrecy · No sharing for cross-selling without express permission"
 
-N054 · Yet secrecy has four recognised exceptions, drawn from the classic Tournier principles, where a bank may lawfully disclose account details.
+N054 · Yet secrecy has four recognised exceptions, drawn from the classic Tournier court case on banking secrecy, where a bank may lawfully disclose account details.
 
 > 1 C: "4 recognised exceptions (Tournier principles)"
 
@@ -246,7 +246,7 @@ N056 · Third, interest of the bank, such as suing a defaulting borrower in cour
 
 > 1 C: "3. Interest of the bank (recovery suit) · 4. Express or implied customer consent"
 
-N057 · One final lock stays on that file. Every record kept, furnished, or verified under PMLA must itself stay confidential unless the law says otherwise. So FIU-IND reporting is legal under compulsion of law and stays strictly confidential.
+N057 · One final lock stays on that file. Every record the bank keeps, checks, or submits under PMLA must itself stay confidential unless the law says otherwise. So FIU-IND reporting is legal under compulsion of law and stays strictly confidential.
 
 > 1 C: "PMLA s. 12(2): All PMLA-furnished info must itself remain confidential"
 
@@ -254,7 +254,7 @@ N057 · One final lock stays on that file. Every record kept, furnished, or veri
 
 ## Case Study: Deccan Heritage Bank, Belagavi
 
-N058 · Now step into another branch. At Deccan Heritage Bank in Belagavi, a local charity trust deposits six lakh rupees in cash on June five and five lakh rupees in cash on June twenty-eight. The same day, teller Lakshmi catches one fake two-hundred-rupee note, and a garment exporter receives an inward wire of eight lakh rupees from Dubai.
+N058 · Now step into another branch. At Deccan Heritage Bank in Belagavi, a local charity trust deposits six lakh rupees in cash on the fifth of June and five lakh rupees in cash on the twenty-eighth of June. The same day, teller Shilpa catches one fake two-hundred-rupee note, and a garment exporter receives an inward wire of eight lakh rupees from Dubai.
 
 > 1 C: "Case: Deccan Heritage Bank, Belagavi · NGO ₹6L+₹5L cash · 1 fake ₹200 note · ₹8L inward wire"
 
@@ -264,7 +264,7 @@ N059 · Meanwhile, branch manager Pradeep confirms on July two that a trader's t
 
 N060 · First. Which monthly FIU-IND reports are triggered by the charity trust's eleven lakh rupees in June cash deposits, and when are they due?
 
-> 1 C: "Q1: June ₹11L NGO cash -> which reports & due date?" · H: 5 s
+> 1 C: "Q1: June ₹11L NGO cash -> which reports & due date?" · H: 8 s
 
 N061 · Both NTR and CTR, because NPO receipts and cash deposits both exceeded ten lakh rupees in June. Both are due by July fifteenth on FINnet.
 
@@ -272,7 +272,7 @@ N061 · Both NTR and CTR, because NPO receipts and cash deposits both exceeded t
 
 N062 · Second. Does the garment exporter's eight-lakh rupee inward wire from Dubai trigger a CBWTR even though the money is coming into India, and when is it due?
 
-> 1 C: "Q2: ₹8L inward wire from Dubai -> CBWTR & due date?" · H: 4 s
+> 1 C: "Q2: ₹8L inward wire from Dubai -> CBWTR & due date?" · H: 7 s
 
 N063 · Yes. CBWTR covers cross-border wires above five lakh rupees where either origin or destination is in India, due by the fifteenth of next month.
 
@@ -288,13 +288,13 @@ N065 · Yes. CCR has no rupee limit and no minimum note count. Every counterfeit
 
 N066 · Fourth. Name the two compliance breaches committed by branch manager Pradeep.
 
-> 1 C: "Q4: Two breaches by Pradeep?" · H: 5 s
+> 1 C: "Q4: Two breaches by Pradeep?" · H: 8 s
 
 N067 · First, he tipped off the customer by revealing the flag. Second, he missed the STR deadline of seven working days from July two, the date he confirmed suspicion.
 
 > 1 C: "A4: 1. Tipping off · 2. Missed 7-working-day STR deadline from July 2"
 
-N068 · Fifth. The trader threatens to sue teller Lakshmi and the bank for filing an STR in good faith. Are they legally protected?
+N068 · Fifth. The trader threatens to sue teller Shilpa and the bank for filing an STR in good faith. Are they legally protected?
 
 > 1 C: "Q5: Can customer sue staff for good-faith FIU-IND report?" · H: 4 s
 
@@ -308,7 +308,7 @@ N069 · Yes. Section fourteen of PMLA protects reporting entities, their directo
 
 N070 · Five short questions on points not tested yet. One. Under Section four of PMLA, what is the prison term for money laundering, what is the higher term for narcotics offences, and is there a five-lakh-rupee cap on the fine?
 
-> 1 C: "1. PMLA s. 4 term, NDPS term, and ₹5L fine cap?" · H: 5 s
+> 1 C: "1. PMLA s. 4 term, NDPS term, and ₹5L fine cap?" · H: 10 s
 
 N071 · Rigorous imprisonment of three to seven years, rising to ten years for narcotics offences under NDPS, plus a mandatory fine with no five-lakh-rupee cap.
 
@@ -322,7 +322,7 @@ N073 · No. A CTR is triggered only when cash transactions strictly exceed ten l
 
 > 1 C: "No · Strictly > ₹10 lakh"
 
-N074 · Three. May an Indian bank open a correspondent account with a shell bank that keeps only a local agent in its home country?
+N074 · Three. A foreign bank has no office in its home country, only a local agent. May an Indian bank open a correspondent account with it?
 
 > 1 C: "3. Shell bank with local agent -> allowed?" · H: 4 s
 
@@ -332,7 +332,7 @@ N075 · No. Banks must never deal with shell banks, and a local agent or junior 
 
 N076 · Four. Under FATCA and CRS, which form do Indian reporting banks submit on the Income Tax portal, and whose digital signature goes on it?
 
-> 1 C: "4. FATCA/CRS form & digital signature?" · H: 4 s
+> 1 C: "4. FATCA/CRS form & digital signature?" · H: 7 s
 
 N077 · Form sixty-one B, or a nil report, signed with the Designated Director's digital signature.
 
@@ -340,7 +340,7 @@ N077 · Form sixty-one B, or a nil report, signed with the Designated Director's
 
 N078 · Five. Name the four recognised legal exceptions to a banker's duty of secrecy.
 
-> 1 C: "5. Four exceptions to banker's secrecy?" · H: 5 s
+> 1 C: "5. Four exceptions to banker's secrecy?" · H: 10 s
 
 N079 · Compulsion of law, duty to the public, interest of the bank, and express or implied consent of the customer.
 
@@ -350,25 +350,25 @@ N079 · Compulsion of law, duty to the public, interest of the bank, and express
 
 ## From memory
 
-N080 · Pen down now, and four things from memory. What are the rupee thresholds for CTR, NTR, and CBWTR?
+N080 · Now four things from memory. How often must a bank check its customers against the UN sanctions lists?
 
-> 1 C: "1. Thresholds: CTR, NTR, CBWTR?" · H: 4 s
+> 1 C: "1. UN sanctions lists: checked how often?" · H: 4 s
 
-N081 · Above ten lakh rupees for CTR and NTR, and above five lakh rupees for CBWTR. Next, by what date are monthly FIU-IND reports due?
+N081 · Every day. Next: somebody asks to unfreeze his assets. Within how many working days does the application go to the Central Nodal Officer?
 
-> 1 C: "> ₹10L (CTR/NTR) · > ₹5L (CBWTR) · 2. Monthly due date?" · H: 4 s
+> 1 C: "Daily · 2. Unfreeze application: how many working days?" · H: 5 s
 
-N082 · By the fifteenth day of the next month. Third, within how many working days of confirming suspicion must an STR be filed?
+N082 · Two working days. Third: one fake note, two reports. Which date is for RBI's Forged Note Vigilance Cell, and which for FIU-IND?
 
-> 1 C: "15th of next month · 3. STR deadline?" · H: 4 s
+> 1 C: "2 working days · 3. Fake note: RBI by? FIU-IND by?" · H: 6 s
 
-N083 · Within seven working days of arriving at satisfaction. And last: what is the Director of FIU-IND's monetary penalty range for each compliance failure?
+N083 · RBI by the seventh, FIU-IND by the fifteenth. And last: from what amount must a suspicious transaction be reported?
 
-> 1 C: "7 working days of satisfaction · 4. FIU-IND penalty range?" · H: 4 s
+> 1 C: "RBI 7th · FIU-IND 15th · 4. STR: from what amount?" · H: 4 s
 
-N084 · Ten thousand rupees to one lakh rupees for each failure.
+N084 · From any amount. There is no limit at all.
 
-> 1 C: "₹10,000 to ₹1,00,000 per failure"
+> 1 C: "STR: no minimum amount"
 
 N085 · That completes the dirty-money shield. Daily sanctions checks and no shell banks. Five FIU-IND reports with exact limits and clocks. Clear penalties with good-faith protection. And four lawful doors out of banker's secrecy.
 
@@ -378,6 +378,6 @@ N086 · One small thought before tomorrow. A daily-wage labourer walks up to Kee
 
 > 1 C: "Homework: Labourer with no OVD -> can we open a Small Account?"
 
-N087 · Back in Hosapete, Gowri locks the four folders in her steel cabinet and hands Keerthana a blank account-opening kit for tomorrow morning's first walk-in customer.
+N087 · The wall clock says six. Gowri locks the four folders in her steel cabinet, and leaves a blank account-opening kit on Keerthana's table. It is for the first customer of tomorrow.
 
 > 1 C: "Next: KYC papers and who is checked"

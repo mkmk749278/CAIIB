@@ -1,9 +1,9 @@
 # A01b · "What a Bank Offers: Deposits, Certificates, Services" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 (24 Dec 2026)** · Livened edition · 13 of 13 past questions, 13 of 13 facts · `script_check.py` PASS
+- Status: **c2.1 LOCKED (24 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.8 Deposits (CASA, Flexi, Term, Reinvestment, Notice, Bulk, Green), Certificates of Deposit; A1.9 Ancillary services, doorstep banking, third-party distribution, custodial and Demat services.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Suresh (groundnut oil mill owner), Lakshmi (retired school headmistress, age 74). Case: Hemavathi Commercial Bank, Hassan: Raghavendra, Padma, Arjun.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Suresh (groundnut oil mill owner), Lakshmi (retired school headmistress, age 74). Case: Hemavathi Commercial Bank, Hassan: Ponnappa, Padma, Arjun.
 - Greeting / goodbye: see greetings.md.
 
 ---
@@ -22,7 +22,7 @@ N003 · Two customers step up together. Suresh runs a groundnut oil mill near th
 
 > 1 C: "Suresh (oil mill): deposit slips + ₹10 lakh cheque"
 
-N004 · Behind him is Lakshmi, a seventy-four-year-old retired school headmistress walking with a cane. In her lap sits a cloth bundle of land deeds and old share papers.
+N004 · Behind him is Lakshmi, a seventy-four-year-old retired school headmistress walking with a cane. In her other hand she carries a cloth bundle of land deeds and old share papers.
 
 > 1 C: "Lakshmi (retired headmistress, age 74): deeds, shares, insurance, home service"
 
@@ -36,7 +36,7 @@ N006 · Suresh speaks first. I pay groundnut farmers at dawn and collect from gr
 
 > 1 C: "Daily business cash flow -> unrestricted withdrawals"
 
-N007 · Then you want a current account, says Thimmaiah, sliding a slip across. Withdraw as many times as you like, up to your balance or agreed limit.
+N007 · Then you want a current account, says Thimmaiah, sliding a slip across. Withdraw as many times as you like, up to your balance or an agreed borrowing limit.
 
 > 1 C: "Current Account (RBI Interest Rate on Deposits Directions, 2025): unlimited withdrawals up to balance/limit"
 
@@ -66,7 +66,7 @@ N013 · Thimmaiah offers a flexi deposit, also called an auto-sweep or Multi-Opt
 
 N014 · Try a small case here. A cloth merchant opens a savings account for his shop so he can earn interest, and tries twenty withdrawals in one week. Why does the counter stop him, and which CASA account fits him instead?
 
-> 1 C: "Cloth merchant: 20 withdrawals/week from savings -> why stopped? Which CASA account?" · H: 6 s
+> 1 C: "Cloth merchant: 20 withdrawals/week from savings -> why stopped? Which CASA account?" · H: 8 s
 
 N015 · A savings account earns interest, so it carries withdrawal restrictions. For unlimited withdrawals he needs a current account, which pays no interest.
 
@@ -126,7 +126,7 @@ N027 · And how do I know the bank truly funded green work, asks Suresh. RBI doe
 
 N028 · Check this before Suresh moves on. A dairy owner wants a three lakh rupee green deposit with a cheque book so he can pay milk suppliers every Friday. Can the branch open it, and who checks how the money is used?
 
-> 1 C: "Dairy owner: ₹3 lakh Green Deposit with cheque book -> allowed? Who verifies?" · H: 6 s
+> 1 C: "Dairy owner: ₹3 lakh Green Deposit with cheque book -> allowed? Who verifies?" · H: 8 s
 
 N029 · No. A green deposit must be a fixed-period interest-bearing deposit, never a demand deposit. Independent third-party verification and impact assessment check how the proceeds are used.
 
@@ -142,7 +142,7 @@ N031 · Gowri nods and names the Certificate of Deposit, or CD. It is a negotiab
 
 > 1 C: "Certificate of Deposit (CD): negotiable, transferable money-market instrument"
 
-N032 · Because CDs trade in the money market, RBI keeps the ticket size large. The minimum denomination is five lakh rupees, and every larger CD must be in multiples of five lakh.
+N032 · Because CDs trade in the short-term money market among large investors, RBI keeps the minimum size large. The minimum denomination is five lakh rupees, and every larger CD must be in multiples of five lakh.
 
 > 1 C: "CD denomination (RBI CD Directions, 2021): minimum ₹5 lakh and multiples of ₹5 lakh"
 
@@ -166,15 +166,15 @@ N037 · Almost, says Gowri. Scheduled Commercial Banks, Regional Rural Banks, Sm
 
 > 1 C: "Eligible issuers: SCBs, RRBs, SFBs, AIFIs · NOT Local Area Banks (LABs)"
 
-N038 · Regional Rural Banks were allowed in from June twenty twenty-one, so old notes still leave them out. And when an All-India Financial Institution issues a CD, its tenor runs from one year to three years.
+N038 · Regional Rural Banks were allowed in from June twenty twenty-one, so old notes still leave them out. One tenor difference to note: when an All-India Financial Institution, a national development lender, issues a CD, its tenor runs from one year to three years.
 
 > 1 C: "RRBs allowed since June 2021 · AIFIs tenor: 1 to 3 years"
 
-N039 · Without quarterly interest, how do I earn anything, asks Suresh. A CD is normally issued at a discount to its face value, or on a floating rate linked to a transparent benchmark. You pay less today and collect the full face value at maturity.
+N039 · Without quarterly interest, how do I earn anything, asks Suresh. A CD is normally issued at a discount to its face value, meaning you pay less today and collect the full printed amount at maturity, or on a floating rate that moves with a public benchmark.
 
 > 1 C: "CD pricing: issued at discount to face value (or floating rate) · redeemed at face value"
 
-N040 · So the issue basis is discount to face value. It is not issued at par like a coupon bond, and yield basis is only how traders quote it later in the market.
+N040 · So remember the issue basis: discount to face value. Two other words often appear in the exam options. At par means sold for the full printed amount, and that is not how a CD is normally issued. Yield is how traders quote the return later in the market.
 
 > 1 C: "Issue basis = Discount to face value (not par value; yield basis = secondary quote)"
 
@@ -196,7 +196,7 @@ N044 · And if Kadamba Bank itself wants to buy back a CD it issued, it may do s
 
 N045 · Test this before Suresh signs. A timber trader asks for a paper Certificate of Deposit of seven lakh rupees, for five days. Spot the three things wrong with that request.
 
-> 1 C: "Timber trader: ₹7 lakh paper CD for 5 days -> spot 3 errors" · H: 8 s
+> 1 C: "Timber trader: ₹7 lakh paper CD for 5 days -> spot 3 errors" · H: 10 s
 
 N046 · CDs are electronic only, never paper. They come in multiples of five lakh, so seven lakh is invalid. And the shortest tenor is seven days, so five days is too short.
 
@@ -208,7 +208,7 @@ N047 · Suresh leaves happy, and Lakshmi steps up with her cane and her cloth bu
 
 > 1 C: "Lakshmi (age 74) steps up -> bank services beyond deposits"
 
-N048 · Under the law, Thimmaiah tells Keerthana, a bank handles much more than deposits and loans, from foreign exchange and bullion to letters of credit and the services Lakshmi needs now.
+N048 · Thimmaiah tells Keerthana, the law allows a bank much more than deposits and loans. It may deal in foreign exchange, it may deal in bullion, that is gold and silver bars. It may promise a seller his payment, which is a letter of credit. And it may do the small services that Lakshmi needs now.
 
 > 1 C: "Permitted services (BR Act, s. 6(1)(a)): LCs, traveller's cheques, circular notes, bullion, forex, underwriting/dealing securities"
 
@@ -240,7 +240,7 @@ N055 · Now Lakshmi unties her cloth bundle: old land deeds and her late husband
 
 > 1 C: "Lakshmi's bundle: land deeds + share certificates -> Custodial services"
 
-N056 · Yes, says Gowri. A bank's custodial services cover four things: safe custody of articles and valuables, safekeeping of financial securities, holding important documents safely, and tracking corporate actions like dividends and interest along with trade settlement.
+N056 · Yes, says Gowri. These are custodial services, and there are four. We keep articles and valuables safe. We hold financial securities, like shares. We look after important papers. And we collect the dividends and interest on those shares, and settle the trades.
 
 > 1 C: "Custodial services: safe custody of articles · safekeeping securities · holding documents · corporate actions/reporting & settlement"
 
@@ -260,7 +260,7 @@ N060 · One last wish: Lakshmi wants her late husband's paper shares moved into 
 
 > 1 C: "Demat account: is the bank the Depository?"
 
-N061 · No, says Gowri. India's depositories, NSDL and CDSL, hold the electronic shares and appoint agents called Depository Participants, or DPs. Investors use Demat services through a participant.
+N061 · No, says Gowri. India's two electronic share vaults, the depositories NSDL and CDSL, hold the shares and appoint agents called Depository Participants, or DPs. Investors use Demat services through a participant.
 
 > 1 C: "Depositories Act, 1996: Depository (NSDL/CDSL) appoints Depository Participant (DP) as agent"
 
@@ -278,11 +278,11 @@ N064 · No. Safe custody articles are left for a specific purpose, so the banker
 
 ## Hemavathi Commercial Bank, Hassan
 
-N065 · Now let us use these rules at another counter, Hemavathi Commercial Bank in Hassan. Officer Arjun handles five requests from coffee planter Raghavendra and his seventy-two-year-old mother Padma. Answer before Arjun does.
+N065 · Now let us use these rules at another counter, Hemavathi Commercial Bank in Hassan. Officer Arjun handles five requests from coffee planter Ponnappa and his seventy-two-year-old mother Padma. Answer before Arjun does.
 
-> 1 C: "Case: Hemavathi Commercial Bank, Hassan (Arjun, Raghavendra, Padma) · 5 questions"
+> 1 C: "Case: Hemavathi Commercial Bank, Hassan (Arjun, Ponnappa, Padma) · 5 questions"
 
-N066 · One. Raghavendra puts two crore fifty lakh rupees in a single fixed deposit and asks for a bulk deposit rate. Is he right?
+N066 · One. Ponnappa puts two crore fifty lakh rupees in a single fixed deposit and asks for a bulk deposit rate. Is he right?
 
 > 1 C: "1. ₹2.5 crore single Rupee FD -> Bulk Deposit?" · H: 6 s
 
@@ -298,29 +298,29 @@ N069 · Neither clerk is right. The line is over seventy years, plus differently
 
 > 1 C: "Over 70 years -> Padma (72) qualifies"
 
-N070 · Three. Padma wants a fifty-five thousand rupee health policy sold by the bank as an agent, and puts fifty-five thousand in cash on the desk. Can Arjun take it?
+N070 · Three. Padma buys a forty-five thousand rupee health policy that the bank sells as an agent, and puts the cash on the desk. A clerk says cash is never allowed for insurance. Is the clerk right?
 
-> 1 C: "3. ₹55,000 third-party insurance in cash?" · H: 6 s
+> 1 C: "3. Policy ₹45,000 · cash · 'never allowed'?" · H: 8 s
 
-N071 · No. At fifty thousand rupees and above for third-party products, cash is barred. She must pay by account debit or cheque and show PAN.
+N071 · No. The bar starts at fifty thousand rupees. For forty-five thousand, cash is allowed. Five thousand more, and she must pay by account debit or cheque and show PAN.
 
-> 1 C: "No · >= ₹50,000 needs account debit/cheque + PAN (no cash)"
+> 1 C: "₹45,000: cash allowed · ₹50,000 and above: account debit or cheque + PAN"
 
-N072 · Four. Raghavendra holds a ten lakh rupee Certificate of Deposit from last month. His coffee pulper breaks, so he asks Arjun for a loan against it. Can Arjun lend, and what can Raghavendra do instead?
+N072 · Four. A Regional Rural Bank offers Ponnappa a Certificate of Deposit of ten lakh rupees for two years. Two things to judge. May such a bank issue a CD at all? And is two years all right?
 
-> 1 C: "4. ₹10 lakh CD -> bank loan? What can he do instead?" · H: 6 s
+> 1 C: "4. Regional Rural Bank · CD ₹10 lakh · 2 years" · H: 10 s
 
-N073 · No loan against a CD unless RBI permits it. Instead, Raghavendra can sell or transfer his electronic CD in the secondary market before maturity.
+N073 · A Regional Rural Bank may issue one, since June twenty twenty-one. But two years is too long, because a bank's CD runs for one year at the most. Only an All-India Financial Institution goes from one year to three.
 
-> 1 C: "No loan against CD · Sell/transfer in secondary market"
+> 1 C: "RRB: yes (since June 2021) · bank CD: 7 days to 1 year · AIFI: 1 to 3 years"
 
-N074 · Five. Raghavendra opens a Demat account at the branch and tells his neighbour that Hemavathi Commercial Bank is now his depository. Is he right?
+N074 · Five. Padma's shares are in a Demat account that she opened at Hemavathi Commercial Bank. One day the bank closes its Demat desk. Are her shares gone with it? Who was holding them?
 
-> 1 C: "5. Is the bank Raghavendra's Depository?" · H: 6 s
+> 1 C: "5. Bank closes its Demat desk · who holds the shares?" · H: 8 s
 
-N075 · No. The bank is a SEBI-registered Depository Participant, an agent of NSDL or CDSL, not the depository itself.
+N075 · Her shares are safe, because the depository holds them, NSDL or CDSL. The bank was only a Depository Participant, the agent at the counter.
 
-> 1 C: "No · SEBI-registered Depository Participant (DP)"
+> 1 C: "Depository (NSDL / CDSL) holds · bank = participant, an agent"
 
 ## Five questions, the way they come in the paper
 
@@ -340,17 +340,17 @@ N079 · At least one complete banking day's notice.
 
 > 1 C: "At least 1 complete banking day's notice"
 
-N080 · Three. Is a Certificate of Deposit normally issued at par value, yield basis, or discount to face value? And among Scheduled Commercial Banks, Regional Rural Banks, Small Finance Banks, and Local Area Banks, which one cannot issue a CD?
+N080 · Three. Among Scheduled Commercial Banks, Regional Rural Banks, Small Finance Banks and Local Area Banks, which one cannot issue a Certificate of Deposit?
 
 > 1 C: "3. CD issue pricing basis? Which bank CANNOT issue CDs?" · H: 8 s
 
-N081 · Discount to face value, or on a floating rate basis, redeemed at face value. Local Area Banks cannot issue CDs.
+N081 · Local Area Banks. And if they ask how a CD is normally issued, it is at a discount to its face value, or on a floating rate.
 
-> 1 C: "Discount to face value (or floating rate) · Local Area Banks cannot issue CDs"
+> 1 C: "Local Area Banks cannot · issue: discount to face value, or floating rate"
 
 N082 · Four. After how many minimum days from issue may a bank buy back its own Certificate of Deposit, and to whom must the offer go?
 
-> 1 C: "4. Minimum days before bank CD buyback? Offered to whom?" · H: 6 s
+> 1 C: "4. Minimum days before bank CD buyback? Offered to whom?" · H: 8 s
 
 N083 · After a minimum of seven days from issuance, offered to all investors equally.
 
@@ -358,7 +358,7 @@ N083 · After a minimum of seven days from issuance, offered to all investors eq
 
 N084 · Five. Among safekeeping of securities, collecting dividends, holding documents safely, and lending money to customers, which is not a custodial service? And in safe custody, what is the bank called in law?
 
-> 1 C: "5. Which is NOT custodial? Bank's legal role in safe custody?" · H: 6 s
+> 1 C: "5. Which is NOT custodial? Bank's legal role in safe custody?" · H: 10 s
 
 N085 · Lending money is not a custodial service. In safe custody, the bank is the bailee and the customer is the bailor.
 
@@ -366,25 +366,25 @@ N085 · Lending money is not a custodial service. In safe custody, the bank is t
 
 ## From memory
 
-N086 · Four quick things from memory. From what single deposit amount does a bulk deposit begin?
+N086 · Four quick things from memory. In which term deposit does the interest stay with the bank, and come with the principal at the end?
 
-> 1 C: "1. Bulk deposit starts at?" · H: 4 s
+> 1 C: "1. Interest paid only at maturity: which deposit?" · H: 5 s
 
-N086a · Three crore rupees. Next: what is the minimum denomination of a Certificate of Deposit?
+N086a · A reinvestment deposit. Next: what is the minimum denomination of a Certificate of Deposit?
 
 > 1 C: "₹3 crore · 2. Minimum CD denomination?" · H: 4 s
 
-N086b · Five lakh rupees, in multiples of five lakh. Next: above what age does a senior citizen qualify for doorstep banking?
+N086b · Five lakh rupees, in multiples of five lakh. Next: which two accounts make CASA?
 
-> 1 C: "₹5 lakh & multiples · 3. Doorstep banking age?" · H: 4 s
+> 1 C: "₹5 lakh, multiples of ₹5 lakh · 3. CASA = ?" · H: 5 s
 
-N086c · Over seventy years. Last: in what registered capacity does a bank open a Demat account?
+N086c · Current Account and Savings Account. Last: a green deposit in a savings account, yes or no?
 
-> 1 C: "Over 70 years · 4. Bank's Demat role?" · H: 4 s
+> 1 C: "Current + Savings · 4. Green deposit in a savings account?" · H: 4 s
 
-N086d · A SEBI-registered Depository Participant.
+N086d · No. Only for a fixed period.
 
-> 1 C: "SEBI-registered Depository Participant (DP)"
+> 1 C: "Fixed period only"
 
 N087 · So now you know why Suresh's daily cash earns nothing, why his green deposit needs outside verification, and why his electronic Certificate of Deposit moves by sale instead of a loan. You also know why Lakshmi gets doorstep care over seventy, pays by cheque with PAN at fifty thousand, and leaves her deeds free of general lien.
 
@@ -394,6 +394,6 @@ N088 · One small question before we meet again. When Suresh deposits fifty thou
 
 > 1 C: "Homework: Deposit vs loan vs locker — who owes whom?"
 
-N089 · Rest your eyes, close your notes, and we will meet back at Kadamba Bank's counter next time.
+N089 · The hall is empty now, and Thimmaiah pulls the shutter halfway down. We will be back at this counter for the next class.
 
 > 1 C: "Next: Banker-Customer Relationship"
