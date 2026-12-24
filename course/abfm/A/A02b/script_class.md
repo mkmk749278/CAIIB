@@ -190,7 +190,7 @@ N046 · The third force is diversity, and for that look at the people on the str
 
 > 1 C: "Sociocultural/demographic shifts · millennial car-sharing example"
 
-N047 · And would all these people trust us, asks Harsha, if we only chased profit? That is the fourth force, ethics, says Ranjani. It comes from Philosophy, the study of right and wrong. When a boss is fair, people accept his authority. When good work gets the reward, people go on working well.
+N047 · Harsha wonders whether all these people would trust us if we only chased profit. That is the fourth force, says Ranjani: ethics. It comes from Philosophy, the study of right and wrong. When a boss is fair, people accept his authority. When good work gets the reward, people go on working well.
 
 > 1 C: "Ethics: Philosophy link · legitimate authority · fair reward-performance"
 
