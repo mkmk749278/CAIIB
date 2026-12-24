@@ -75,4 +75,6 @@ ok('an older round does not count', pool.missing([A + '.md', 'from_gemini_ABM_PL
 s = state('1', '2'); J = {'a': job(T)}; pool.decide(J, s, T); J['c'] = job(T + 1); pool.decide(J, s, T + 2); s['held']['c']['g'] = '1'; J['c']['answered'] = T + 40 * MIN
 ok('a job left behind for a newer one goes to another Gemini', gives(pool.decide(J, s, T + 41 * MIN)), [('a', '2')])
 ok('and the one that left it does not rest', s['geminis']['1'].get('rest', 0), 0)
+s = state('1'); J = {'p': job(T), 'x': job(T + 5)}; J['p']['slug'] = 'ABFM_PLAN_C1'; J['x']['slug'] = 'ABFM_SCRIPT_A02'
+ok('a class script goes ahead of an older plan', gives(pool.decide(J, s, T + 9))[0], ('x', '1'))
 print(f'pool: {n} cases PASS')
