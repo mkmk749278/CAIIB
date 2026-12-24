@@ -161,6 +161,9 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   decided), so a second round of different questions runs on the weak modules until the gaps close. **An exact quote does not prove
   a current rule**: two quotes matched their page but came from replaced RBI rules (gold auction floor, loan spread). Every new
   fact is checked against the newest Direction on the subject.
+  Second round (24 Dec, 738 different questions): ABFM A 122 / 132, D 125 / 153; BRBL A 125 / 150, C2 147 / 168, but BRBL D2 only 95 / 171: whole
+  sections of the Companies, LLP, Property, RTI and IT Acts had no fact, and random questions find such holes only by luck. So the
+  Acts are now read **section by section** against our facts (`BRBL_SWEEP_*`); do this for every law-heavy unit before the question test.
 - **Why layers**: the owner cannot judge the subject, there is no human beta group, and the official courseware is not
   available; so no single source can be trusted to decide the course. Each layer catches what the one before misses:
   the syllabus gives the scope; the **source documents** give the depth (IIBF's question writers and its book both
