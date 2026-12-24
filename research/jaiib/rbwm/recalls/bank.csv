@@ -1,0 +1,1000 @@
+qid,syllabus_id,form,question,numbers,cycles,times,answers_seen
+RBWM-0001,A1.1,define,"Which statements accurately describe retail banking product offerings, customer focus, and physical plus electronic delivery channels?",,2025-05,1,Diverse service products for different customer categories; delivered via physical branches and electronic channels
+RBWM-0002,A1.1,topic,Topic only: customer-centric approach in retail banking.,,2024-11,1,
+RBWM-0003,A1.1,topic,Topic only: definition and meaning of a bank customer.,,2026-11,1,
+RBWM-0004,A1.1,topic,Topic only: features and characteristics of retail banking.,,2026-11,1,
+RBWM-0005,A1.1,topic,Topic only: personal banking.,,2023-11,2,
+RBWM-0006,A1.1,topic,Topic only: retail banking systems.,,2024-11,1,
+RBWM-0007,A1.1,topic,Topic only: retail banking.,,2026-11,1,
+RBWM-0008,A1.1,topic,"Topic only: types of retail banking customers (mass market, affluent, and HNI).",,2026-05,1,
+RBWM-0009,A1.2,define,"Which statements accurately describe the advantages of retail banking, including wide interest spreads, diversified credit risk, mass marketing, and customer loyalty?",,2025-05,1,"Wide spreads due to fragmented borrowers, diversified credit risk from small ticket sizes, and easier mass selling (customers are generally loyal, not quick to switch)"
+RBWM-0010,A1.2,topic,Topic only: objectives of retail banking.,,2023-05,2,
+RBWM-0011,A1.2,topic,Topic only: why foreign banks diversify into retail banking.,,2024-11,1,
+RBWM-0012,A1.5,topic,Topic only: reasons and prerequisites for the success of retail banking.,,2023-05,2,
+RBWM-0013,A1.6,who,"Which foreign banks entered retail banking in India and later exited after failing to meet their business objectives (considering BNP Paribas, Citibank, and ABN Amro/RBS)?",,2023-05,1,Citibank (claimed); note: BNP Paribas and ABN Amro/RBS also exited Indian retail banking — CHANGED?
+RBWM-0014,A1.6,define,"Which statements correctly describe the current challenges and strategic priorities for banks regarding resource efficiency, cost reduction, and capability building?",,2025-05,1,Maximise return per resource used and balance operating efficiency with capability building (sole cost-cutting is unsustainable)
+RBWM-0015,A2.1,match,"Match the retail banking business process models (horizontally organised, vertically organised, predominantly horizontally organised, and predominantly vertically organised) with their characteristics.",,2024-05,1,
+RBWM-0016,A2.1,match,"Match the three retail banking organisational approaches (SBU, Integrated, Departmental) with their defining operating principles (Management by Objective, Cohesive Unified Business through Scale, Manager and Chain of Command).",,2025-05,1,SBU = Management by Objective; Integrated = Cohesive Unified Business through Scale; Departmental = Through Manager and chain of command
+RBWM-0017,A2.1,define,What is the defining feature of a horizontally organised business process model in retail banking?,,2023-11,1,Uses different process models for different products
+RBWM-0018,A2.1,define,What is the primary purpose of establishing Strategic Business Units (SBUs) in a large bank?,,2023-05,2,Facilitate focused management and decision-making
+RBWM-0019,A2.1,define,Which features characterise retail banking functionality under the vertically organised business process model?,,2023-05,1,"All of the above (centralised customer database, end-to-end solutions, and scope for cross-selling)"
+RBWM-0020,A2.1,compare,Which statements accurately compare horizontally organised and vertically organised business process models in retail banking?,,2025-05,1,Horizontal uses separate end-to-end product models; vertical integrates across products via a centralised customer database; choice depends on unified customer data availability
+RBWM-0021,A2.1,define,"Which statements accurately explain the strategic rationales behind the segmented, unified, and hybrid business approaches adopted by public sector, old private, and new-generation private banks?",,2025-05,1,PSBs use segmented approach for branch categories; old private banks emphasise a unified retail strategy; new private banks use a hybrid segmentation-plus-classification model
+RBWM-0022,A2.1,topic,Topic only: departmental approach in retail banking.,,2024-11 | 2025-05,2,
+RBWM-0023,A2.1,topic,Topic only: horizontal and vertical business process models in retail banking.,,2023-05 | 2024-05 | 2024-11,4,
+RBWM-0024,A2.1,topic,Topic only: horizontal approach in retail banking.,,2024-05 | 2026-05,2,
+RBWM-0025,A2.1,topic,Topic only: strategic business models in retail banking.,,2023-05,2,
+RBWM-0026,A2.1,topic,Topic only: Strategic Business Unit (SBU) approach in retail banking.,,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,10,
+RBWM-0027,A2.1,topic,Topic only: value chain-oriented banks.,,2024-11,1,
+RBWM-0028,A3.1,topic,Topic only: factors determining the applicability of retail banking concepts.,,2023-05,2,
+RBWM-0029,A3.2,compare,"When explaining the main distinction between retail banking and corporate banking products to a new bank employee, what should be the primary focus?",,2023-05,2,Customer segmentation
+RBWM-0030,A3.2,incorrect-statement,"Which banking practice is NOT included in retail banking (among individual savings accounts, home mortgages, HNI wealth management, and corporate mergers and acquisitions)?",,2023-11,1,Offering wealth management services to HNI clients (claimed; note: managing corporate M&A is actually corporate/investment banking)
+RBWM-0031,A3.2,compare,"Which statements accurately compare risk concentration, risk dispersion, returns, and interest spreads between retail banking and corporate banking?",,2025-05,1,Corporate banking has concentrated risk from fewer large loans; retail banking has dispersed risk across a large customer base
+RBWM-0032,A3.2,topic,Topic only: comparison between retail loans and corporate loans.,,2024-11 | 2025-05,2,
+RBWM-0033,A3.2,topic,Topic only: distinction between retail banking and corporate banking,,2026-11,1,
+RBWM-0034,A3.2,topic,Topic only: distinction between retail banking and corporate/wholesale banking.,,2024-11 | 2026-05 | 2026-11,4,
+RBWM-0035,A3.2,topic,Topic only: retail loan versus corporate loan,,2025-11,1,
+RBWM-0036,A4.1,define,"Which risks are classified as major banking risks faced by commercial banks acting as financial intermediaries (considering credit, operational, market, liquidity, and volume risk)?",,2025-05,1,"Credit risk, operational risk, market risk, and liquidity risk"
+RBWM-0037,A4.2,figure,How many Indian commercial banks were nationalised in the second phase of nationalisation in 1980?,1980,2024-05,1,
+RBWM-0038,A4.2,time,In which year was the Reserve Bank of India nationalised (or early post-independence bank nationalisation enacted for rural financial oversight)?,,2025-05,1,1949
+RBWM-0039,A4.2,time,In which year were 14 major Indian commercial banks nationalised?,14 banks,2024-05,1,1969
+RBWM-0040,A4.2,define,Under which legislation are co-operative banks registered in India (while regulated by RBI)?,,2025-05,1,State Cooperative Societies Act
+RBWM-0041,A4.2,define,"What rule does Section 7 of the Banking Regulation Act, 1949 lay down regarding the use of the words 'bank', 'banker', or 'banking' in a company's name?",,2025-05,1,"Only banking companies can use the words 'bank', 'banker', or 'banking' in their names"
+RBWM-0042,A4.2,incorrect-statement,"Which activity is NOT directly listed as an authorised banking business under Section 6 of the Banking Regulation Act, 1949 (among accepting deposits, lending, issuing credit cards, and selling insurance)?",,2025-05,1,Selling insurance policies to customers
+RBWM-0043,A4.2,incorrect-statement,"Which entity is NOT permitted to use the words 'bank', 'banker', or 'banking' as part of its name under the Banking Regulation Act, 1949?",,2025-05,1,A non-banking company engaged in financial services
+RBWM-0044,A4.2,who,"Which financial institution among IDBI, NABARD, IFCI, and EXIM Bank was NOT established by the Reserve Bank of India?",,2025-05,1,Industrial Finance Corporation of India (IFCI)
+RBWM-0045,A4.2,incorrect-statement,Which listed period is NOT one of the three recognised phases of evolution of the Indian banking sector?,,2025-05,1,The Presidency phase (1870 to 1969)
+RBWM-0046,A4.2,who,Which was the first bank established in India during the pre-independence period?,,2025-05,1,Bank of Hindustan
+RBWM-0047,A4.2,who,Who chaired the committee formed to recommend Indian banking sector reforms aimed at improving the stability and profitability of public sector banks?,,2025-05,1,M. Narasimham
+RBWM-0048,A4.2,topic,Topic only: nationalisation of banks in India.,,2024-05,1,
+RBWM-0049,A4.2,topic,Topic only: Reserve Bank of India (RBI).,,2024-05,1,
+RBWM-0050,A4.3,define,"How is profitability defined in terms of an organisation's revenue, costs, profit, and operating efficiency?",,2025-05,1,"All of the above (ratio of revenue to costs, comparison of profit with revenue/costs, and measure of efficiency)"
+RBWM-0051,A4.3,define,What does profitability primarily measure for an organisation?,,2025-05,1,Efficiency and success
+RBWM-0052,A4.3,incorrect-statement,Which statement comparing profit and profitability (relative vs absolute concept) is incorrect?,,2025-05,1,Profit is a relative concept and profitability is an absolute amount (incorrect: profit is absolute and profitability is relative)
+RBWM-0053,A4.4,define,"Which of the following are standard terms used to measure profit (Gross Profit, Operating Profit, Net Profit, Netted Profit)?",,2025-05,1,"Gross Profit, Operating Profit, and Net Profit"
+RBWM-0054,A4.4,topic,"Topic only: types of profit and profit margins (gross, operating, and net).",,2026-05,1,
+RBWM-0055,A4.4,topic,Topic only: types of profit and their calculation.,,2026-05,2,
+RBWM-0056,A4.5,sum,"Calculate the Gross Profit Margin ratio for a company with sales of Rs 1,00,00,000 and Cost of Goods Sold (COGS) of Rs 60,00,000.","Sales = Rs 1,00,00,000; COGS = Rs 60,00,000",2023-11,2,40%
+RBWM-0057,A4.5,sum,"Given quarterly sales of Rs 1,50,00,000, COGS of Rs 90,00,000, and operating expenses of Rs 35,00,000, verify the Gross Profit, Gross Profit Margin, Operating Profit, and Operating Profit Margin.","Sales = Rs 1,50,00,000; COGS = Rs 90,00,000; Operating expenses = Rs 35,00,000",2025-05,1,"Gross Profit Rs 60,00,000 (40%); Operating Profit Rs 25,00,000 (16.67%)"
+RBWM-0058,A4.5,define,What is deducted from Net Sales to compute Gross Profit?,,2026-05,1,Cost of Goods Sold (COGS)
+RBWM-0059,A4.5,define,What is the formula for calculating Gross Profit?,,2023-11,1,Gross Profit = Total Sales - Cost of Goods Sold
+RBWM-0060,A4.5,define,Which measure of profit represents the first level of profitability?,,2025-05,1,Gross Profit
+RBWM-0061,A4.5,topic,Topic only: gross profit percentage.,,2023-11 | unknown,2,
+RBWM-0062,A4.5,topic,Topic only: gross profit.,,2023-11,2,
+RBWM-0063,A4.6,sum,"A company has an operating profit of Rs 5,00,000 and interest and taxes of Rs 1,00,000 (with revenue needed from context). Calculate its Net Profit Margin.","Operating profit = Rs 5,00,000; Interest and taxes = Rs 1,00,000",2023-11,1,20% (claimed; revenue missing in recall)
+RBWM-0064,A4.6,sum,"Calculate the Net Profit Margin for a business with revenue of Rs 50 lakh, COGS of Rs 20 lakh, interest paid of Rs 15 lakh, operating expenses of Rs 2 lakh, and tax paid of Rs 3 lakh.",Revenue = Rs 50 lakh; COGS = Rs 20 lakh; Interest = Rs 15 lakh; Operating expenses = Rs 2 lakh; Tax = Rs 3 lakh,2026-05,1,
+RBWM-0065,A4.6,sum,"Calculate the Operating Profit of a company with total revenue of Rs 5,00,000, COGS of Rs 2,00,000, operating expenses of Rs 1,50,000, and depreciation of Rs 30,000.","Revenue = Rs 5,00,000; COGS = Rs 2,00,000; Operating expenses = Rs 1,50,000; Depreciation = Rs 30,000",2023-11,1,"Rs 1,20,000"
+RBWM-0066,A4.6,define,What is the formula used to calculate Operating Profit?,,2023-05 | 2025-05,3,Operating Profit = Gross Profit - Operating Expenses (- Depreciation & Amortisation)
+RBWM-0067,A4.6,define,Which form of profitability refers to the earnings a business retains after accounting for all expenses including interest and taxes?,,2025-05,1,Bottom-line profitability
+RBWM-0068,A4.6,topic,Topic only: Net Profit Margin (NPM).,,2023-11 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | unknown,11,
+RBWM-0069,A4.6,topic,Topic only: numerical calculation of Net Profit Margin (NPM).,,2023-11 | 2026-05,4,
+RBWM-0070,A4.6,topic,Topic only: numerical calculation of Operating Profit.,,2023-11,2,
+RBWM-0071,A4.6,topic,Topic only: Operating Profit Margin.,,2023-05 | 2026-05,3,
+RBWM-0072,A4.7,define,What does a higher financial leverage ratio typically indicate about a business?,,2023-11,1,The business is using debt to fund its assets and operations
+RBWM-0073,A4.7,define,What does the Tier 1 Leverage Ratio for banks represent?,,2023-11,1,Tier 1 Capital divided by Total Assets (total exposure)
+RBWM-0074,A4.7,define,What is the formula for calculating Net Interest Margin (NIM)?,,2026-05,1,Net interest income / Interest income x 100 (claimed; note: standard NIM uses Average Earning Assets or Total Assets in denominator)
+RBWM-0075,A4.7,define,What is the major source of profit for commercial banks?,,2025-05,1,Interest earned on loans and advances
+RBWM-0076,A4.7,figure,What is the minimum Basel III leverage ratio that banks are expected to maintain?,,2023-11,1,3% (Basel III global minimum; RBI prescribes 4% for D-SIBs and 3.5% for other banks — CHANGED?)
+RBWM-0077,A4.7,define,"Which accounting equation expresses the relationship between a bank's assets, liabilities, and bank capital (owners' equity)?",,2025-05,1,Assets = Liabilities + Bank Capital
+RBWM-0078,A4.7,topic,Topic only: financial leverage in banking.,,2024-11,1,
+RBWM-0079,A4.7,topic,Topic only: leverage ratio numericals and concepts in banking.,,2023-05 | 2023-11,4,
+RBWM-0080,A4.7,topic,Topic only: Net Interest Margin (NIM).,,2024-11 | 2025-05 | 2025-11,3,
+RBWM-0081,A4.8,define,What are the two primary traditional measures of profitability for a business?,,2023-11,2,Return on Assets (ROA) and Return on Equity (ROE)
+RBWM-0082,A4.8,topic,Topic only: calculation of Return on Investment (RoI).,,2023-11,2,
+RBWM-0083,A4.9,sum,"Calculate a bank's Return on Assets (ROA) when Net Profit is Rs 50 lakh and Total Assets are Rs 1,000 lakh.","Net Profit = Rs 50 lakh; Total Assets = Rs 1,000 lakh",2026-05,1,0.5% (claimed; note: 50/1000 = 5%)
+RBWM-0084,A4.9,sum,"Calculate the Return on Assets (ROA) for a bank with Fee Income of Rs 40,00,000, Net Interest Income of Rs 10,00,000, Operating Costs of Rs 6,00,000, and Average Total Assets of Rs 1,50,00,000.","Fee Income = Rs 40,00,000; NII = Rs 10,00,000; Operating Costs = Rs 6,00,000; Avg Total Assets = Rs 1,50,00,000",2023-11,1,0.29
+RBWM-0085,A4.9,topic,Topic only: calculation of Return on Assets (ROA).,,2023-11,2,
+RBWM-0086,A4.9,topic,Topic only: Return on Assets (ROA).,,2023-05 | 2024-11,3,
+RBWM-0087,A4.10,sum,"Calculate Return on Equity (ROE) from given bank capital, profit, and interest figures.",,2023-11,1,
+RBWM-0088,A4.10,sum,"Calculate Return on Equity (ROE) given Net Assets of Rs 10 lakh, Liabilities of Rs 9 lakh, and Net Income of Rs 20,000.","Net Assets = Rs 10 lakh; Liabilities = Rs 9 lakh; Net Income = Rs 20,000",2024-11,1,
+RBWM-0089,A4.10,define,What is the formula for Return on Equity (ROE)?,,2024-05 | 2026-05,2,Net profit / Equity
+RBWM-0090,A4.10,topic,Topic only: Return on Equity (ROE) and Return on Assets (ROA) calculations.,,2023-11 | unknown,4,
+RBWM-0091,A4.10,topic,Topic only: Return on Equity (ROE) formula and concepts,,2026-11,1,
+RBWM-0092,A4.10,topic,Topic only: Return on Equity (ROE).,,2024-05 | 2026-11,2,
+RBWM-0093,A4.11,incorrect-statement,Which statement is NOT an advantage of a well-planned bank branch layout?,,2023-11,1,Increases costs due to facilities planned for maximising efficiencies
+RBWM-0094,A4.11,topic,Topic only: Total Cost of Ownership (TCO) in branch operations.,,2024-11,1,
+RBWM-0095,A4.13,topic,Topic only: macro-level and industry-level factors affecting bank profitability.,,2024-11,1,
+RBWM-0096,A4.14,topic,Topic only: branch profitability.,,2023-11 | 2024-05 | 2024-11 | 2025-05,7,
+RBWM-0097,A4.14,topic,Topic only: numerical questions on branch profitability.,,2023-05,2,
+RBWM-0098,A4.15,define,"Which statements accurately describe ways to boost employee productivity and branch profitability (process cost reduction, motivation/rewards, clear scorecards, and whether technology alone suffices)?",,2025-05,1,"Reducing process costs, improved motivation/rewards, and clearly defined expectations/scorecards (technology alone is not sufficient)"
+RBWM-0099,B1.1,case,"Evaluate statements mapping a salaried customer's banking products (core savings account, personal accident cover, recurring deposits, tax-saving mutual funds, car loan, professional development loan, and health insurance) to Maslow's need levels.",Age 30; 5 financial goals,2025-05,1,Core savings/PA cover = Physiological; RD/tax-saving products = Safety; Car loan = Social and Professional dev loan = Esteem
+RBWM-0100,B1.1,case,"Under Maslow's Hierarchy of Needs mapped to retail banking products, opening a recurring deposit and buying life insurance with maturity benefits primarily fulfills which need?",Age 32; recurring deposit and life insurance,2025-05,1,Security/Safety Needs
+RBWM-0101,B1.1,define,What are the five need levels in Abraham Maslow's Hierarchy of Needs theory of motivation?,,2024-05 | 2024-11,3,"Physiological, Safety, Love & Belonging (Social), Esteem, and Self-Actualization"
+RBWM-0102,B1.1,define,Which need level forms the base (bottom) of Maslow's Hierarchy of Needs pyramid?,,2024-05,1,
+RBWM-0103,B1.1,define,Which need sits at the apex (top) of Maslow's Hierarchy of Needs pyramid?,,2026-05,1,Self-Actualization
+RBWM-0104,B1.1,define,"Which needs belong to Maslow's Hierarchy of Needs (considering Physiological, Safety, Social, and Urgent needs)?",,2023-11,1,"Physiological, Safety, and Social needs (not Urgent needs)"
+RBWM-0105,B1.1,incorrect-statement,Which retail product is incorrectly mapped under Physiological Needs in Maslow's Hierarchy of Needs?,,2024-11,1,Luxury cars (belongs under Esteem needs)
+RBWM-0106,B1.1,topic,Topic only: Maslow's Hierarchy of Needs.,,2023-11 | 2024-05 | 2024-11 | 2026-05 | 2026-11 | unknown,14,
+RBWM-0107,B1.1,topic,Topic only: Physiological Needs in Maslow's Hierarchy.,,2023-05 | 2024-11,4,
+RBWM-0108,B1.1,topic,Topic only: safety needs in Maslow's hierarchy of needs,,2026-11,1,
+RBWM-0109,B1.1,topic,Topic only: Safety Needs in Maslow's Hierarchy.,,2026-11,1,
+RBWM-0110,B1.1,topic,Topic only: Self-Actualization Needs in Maslow's Hierarchy.,,2025-05,1,
+RBWM-0111,B1.1,topic,Topic only: social and physical (physiological) needs in Maslow's Hierarchy.,,2024-05,1,
+RBWM-0112,B1.2,define,Which SERVQUAL dimension of service quality is characterised by promptness and rapid resolution of customer complaints by bankers?,,2023-05,1,Responsiveness
+RBWM-0113,B1.2,topic,Topic only: increasing buyer's market in banking services.,,2024-11,1,
+RBWM-0114,B1.2,topic,Topic only: mystery shopping for evaluating bank service quality.,,2024-05,1,
+RBWM-0115,B2.1,define,How does Theodore Levitt define a product in marketing and banking?,,2025-05,1,A combination of tangible and intangible aspects
+RBWM-0116,B2.1,define,"In product-level concepts, what represents the core product component of a branded bath soap offered in the market?",,2023-05,1,The soap itself
+RBWM-0117,B2.1,case,"Standard features that savings account customers routinely expect—such as online banking, 24/7 ATM access, and SMS alerts—belong to which product level under Theodore Levitt's model?",,2025-05,1,Expected Product
+RBWM-0118,B2.1,topic,Topic only: augmented product in Levitt's product levels.,,2024-11 | 2025-05 | 2025-11,3,
+RBWM-0119,B2.1,topic,Topic only: core product in Levitt's product levels.,,2024-05,1,
+RBWM-0120,B2.1,topic,Topic only: difference between core product and augmented product.,,2024-05,2,
+RBWM-0121,B2.1,topic,Topic only: expected product in Levitt's product levels.,,2025-11,1,
+RBWM-0122,B2.1,topic,Topic only: generic product in Levitt's product levels.,,2025-05 | 2025-11,2,
+RBWM-0123,B2.2,case,"At launch, when a new product experiences low sales alongside heavy promotional and advertising expenditure, which stage of the Product Life Cycle (PLC) is it in?",,2025-05,1,Introduction Stage
+RBWM-0124,B2.2,define,At which stage of the Product Life Cycle (PLC) does a product achieve its highest profit?,,2026-05,1,Maturity
+RBWM-0125,B2.2,define,During which stage of the Product Life Cycle (PLC) does a product first reach its break-even point?,,2026-05,1,Growth stage
+RBWM-0126,B2.2,define,During which stage of the Product Life Cycle do sales reach their peak while competition intensifies and profit margins begin to decline?,,2023-11,1,Maturity
+RBWM-0127,B2.2,define,What typically happens to sales during the Maturity stage of the Product Life Cycle (PLC)?,,2026-05,1,Sales remain at peak but growth slows
+RBWM-0128,B2.2,topic,Topic only: break-even point (BEP) of a product.,,2026-05,2,
+RBWM-0129,B2.2,topic,Topic only: Product Life Cycle (PLC).,,2024-05 | 2024-11,2,
+RBWM-0130,B2.4,define,"Which retail banking product should a banker suggest to a customer seeking a safe, high-liquidity deposit alternative (among Fixed Deposit, Mutual Funds, Equity Shares, and Corporate Bonds)?",,2023-05,1,Fixed Deposit
+RBWM-0131,B2.4,topic,Topic only: retail deposit / liability products.,,2023-05 | 2024-11,3,
+RBWM-0132,B2.5,define,"Which of the following is an example of a retail asset product (among Fixed Deposit, Credit Card, and Recurring Deposit)?",,2023-05,2,Credit card vs All of the above — CONFLICT (only Credit card is an asset product; FD and RD are liability products)
+RBWM-0133,B2.5,topic,Topic only: retail assets valuation methods.,,2024-11,1,
+RBWM-0134,B2.5,topic,Topic only: retail liability and asset products.,,2023-05,2,
+RBWM-0135,B2.5,topic,Topic only: selection of retail asset products.,,2023-05,2,
+RBWM-0136,B2.6,figure,What is the maximum amount up to which banks may issue a Demand Draft (DD) against cash payment?,,2023-05,1,"Rs 50,000 (cash DD prohibited for Rs 50,000 and above)"
+RBWM-0137,B2.6,who,"When a bank locker hired jointly with joint-signature operating instructions has a nominee and one hirer dies, to whom does the bank grant access to remove the locker contents?",,2023-11,1,Jointly to the survivor(s) and the nominee(s)
+RBWM-0138,B2.7,topic,Topic only: para-banking and fee-based third-party distribution.,,2024-05 | 2024-11,2,
+RBWM-0139,B2.9,order,Topic only: sequence and stages of the new product development (NPD) process.,,2024-05 | 2026-05,2,
+RBWM-0140,B2.10,case,"When a financial institution launches a new investment product without adequate market research and suffers financial losses from poor customer adoption, which type of risk does this illustrate?",,2025-05,1,Business Risk
+RBWM-0141,B2.11,define,What is a key driver behind the pricing of banking products and services (considering Asset Liability Management)?,,2023-05,1,Asset Liability Management (ALM)
+RBWM-0142,B2.11,define,What is the primary duty of product management in retail banking?,,2023-05,1,Product Development
+RBWM-0143,B2.11,topic,Topic only: comparison of retail loan products.,,2025-05 | 2025-11,2,
+RBWM-0144,B3.1,figure,"In a 3-digit credit score scale (300 to 900), which score denotes the lowest creditworthiness?",,2023-05,1,300
+RBWM-0145,B3.1,define,What is the primary objective of checking a customer's CIBIL credit score during the loan approval process?,,2023-05,2,To assess the customer's creditworthiness
+RBWM-0146,B3.1,figure,What is the standard numerical range of credit scores (such as CIBIL scores) in India?,,2023-11 | 2024-05,2,300 to 900
+RBWM-0147,B3.1,topic,Topic only: CIBIL score range.,,2024-11,1,
+RBWM-0148,B3.1,topic,Topic only: CIBIL score.,,2024-05,1,
+RBWM-0149,B3.1,topic,Topic only: credit rating / credit scoring case study.,,2026-05,1,
+RBWM-0150,B3.1,topic,Topic only: credit score.,,2024-05,1,
+RBWM-0151,B3.1,topic,Topic only: purposes for which banks use credit scores.,,2023-11,2,
+RBWM-0152,B3.3,figure,Above what credit score threshold do banks generally consider a borrower's credit score to be good?,,2023-05,2,700
+RBWM-0153,B3.4,case,"When a branch manager evaluates a loan application favourably based on the customer's long-standing branch relationship and clean repayment track record rather than a centralised automated hub, which lending/credit evaluation model does this reflect?",,2025-05,1,Standalone Model
+RBWM-0154,B3.8,incorrect-statement,"Which entity among CIBIL, Experian, Equifax, and CRISIL is NOT an RBI-approved Credit Information Company (CIC) in India?",,2023-05 | 2023-11,3,"CRISIL (CRISIL is a SEBI-registered credit rating agency, not a CIC)"
+RBWM-0155,B3.8,incorrect-statement,"Which entity among CIBIL, ICRA, CARE Ratings, and CRISIL is NOT a credit rating agency operating in India?",,2026-05,1,"CIBIL (CIBIL is a Credit Information Company, not a credit rating agency)"
+RBWM-0156,B4.1,topic,Topic only: demand deposit,,2024-05,1,
+RBWM-0157,B4.3,compare,How does a Savings Bank Account differ from a Current Deposit Account?,,2024-05,1,
+RBWM-0158,B4.3,define,Is interest payable on balances held in a Current Deposit Account?,,2024-05,1,
+RBWM-0159,B4.3,define,Is interest payable on the balance in a Current Account after the death of the sole account holder?,,2024-11,1,
+RBWM-0160,B4.3,topic,Topic only: current account,,2024-05,1,
+RBWM-0161,B4.5,figure,How many Officially Valid Documents (OVDs) are recognised by RBI for KYC verification?,,2026-05,1,6
+RBWM-0162,B4.5,case,Topic only: full KYC and prepaid payment instrument (PPI) case study,,2026-05,1,
+RBWM-0163,B4.5,time,What is the maximum validity period (age) of a utility bill accepted as deemed OVD for address verification under KYC norms?,,2026-11,3,
+RBWM-0164,B4.5,define,What is the periodic KYC updation requirement for low-risk customers when there is no change in KYC status or address?,,2023-11,1,Certified copy of proof of address via mail/post if no change (note: self-declaration permitted under current RBI MD-KYC) CHANGED?
+RBWM-0165,B4.5,define,What obligation do Scheduled Commercial Banks have regarding uploading individual customer KYC data to CERSAI under CKYCR rules?,,2023-11,1,"Upload KYC data for all new individual accounts opened on or after Jan 1, 2017"
+RBWM-0166,B4.5,incorrect-statement,Which document among common identity proofs (such as PAN card or ration card) is NOT an Officially Valid Document (OVD) for KYC under RBI guidelines?,,2023-05 | 2026-05,3,"PAN Card; Ration Card; None of the above (when only Aadhaar, Passport, Voter ID are listed)"
+RBWM-0167,B4.5,who,Which entity has been designated to manage and operate the Central KYC Records Registry (CKYCR)?,,2024-11 | 2025-05,3,CERSAI
+RBWM-0168,B4.5,topic,Topic only: benefits of CKYC,,2024-11,1,
+RBWM-0169,B4.5,topic,Topic only: CKYC and CKYCR,,2024-05 | 2025-05 | 2025-11,4,
+RBWM-0170,B4.5,topic,Topic only: Customer Acceptance Policy,,2024-11,1,
+RBWM-0171,B4.5,topic,Topic only: Customer Due Diligence (CDD),,2024-05,1,
+RBWM-0172,B4.5,topic,Topic only: KYC accepted documents and periodic updation requirements,,2026-05,1,
+RBWM-0173,B4.5,topic,Topic only: KYC guidelines and norms,,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05,9,
+RBWM-0174,B4.5,topic,Topic only: KYC requirements for high-risk customers,,2026-11,1,
+RBWM-0175,B4.5,topic,Topic only: Officially Valid Documents (OVDs),,2023-05 | 2024-05 | 2024-11 | 2026-05,7,
+RBWM-0176,B4.6,figure,"Under RBI current account discipline norms, what restrictions apply to opening current accounts when aggregate banking exposure exceeds ₹5 crore?",Exposure > ₹5 crore,2024-05,1,
+RBWM-0177,B4.6,figure,"Under RBI current account discipline norms, what rule applies at the ₹10 crore aggregate exposure threshold?",Exposure ₹10 crore,2026-11,2,
+RBWM-0178,B4.6,define,"Under RBI current account discipline norms, what rule applies when a borrower's total credit exposure in the banking system is less than ₹5 crore?",Exposure < ₹5 crore,2025-05,1,May open current accounts freely but must inform bank(s) once exposure reaches ₹5 crore or more
+RBWM-0179,B4.6,topic,Topic only: opening a current account for a minor,,2026-11,1,
+RBWM-0180,B4.6,topic,Topic only: opening a current account for a visually impaired person,,2024-05,1,
+RBWM-0181,B4.6,topic,Topic only: opening and operating a current account in the name of a minor.,,2026-11,1,
+RBWM-0182,B4.9,time,After how many years of no customer-induced transactions are balances in savings or current accounts classified as Unclaimed Deposits (transferable to DEAF)?,,2023-11,1,10 years
+RBWM-0183,B4.9,time,After what period of inactivity is a savings or current account classified as an inoperative account?,,2024-11,1,
+RBWM-0184,B4.9,topic,Topic only: inoperative accounts,,2024-11 | 2025-05 | 2025-11 | 2026-11,5,
+RBWM-0185,B4.9,topic,Topic only: inoperative accounts.,,2026-11,1,
+RBWM-0186,B4.9,topic,Topic only: unclaimed deposits,,2024-05,1,
+RBWM-0187,B4.11,figure,"What are the aggregate balance, monthly withdrawal, and annual credit limits applicable to a Small Account under RBI KYC rules?","₹50,000 max balance; ₹10,000 monthly withdrawal; ₹1,00,000 annual credit",2026-11,1,
+RBWM-0188,B4.11,define,"What are the key RBI features of a Basic Savings Bank Deposit Account (BSBDA), including KYC/Small Account treatment, ATM-cum-debit card, zero minimum balance, and free activation of inoperative accounts?",,2023-11 | 2024-11 | 2025-05,4,Zero minimum balance; max 4 withdrawals/month; ATM-cum-debit card provided; no charge for activating inoperative BSBDA; simplified KYC treated as Small Account; replaced no-frills accounts
+RBWM-0189,B4.11,define,What is a distinctive feature of a Small Savings Account compared to a regular savings account?,,2023-05,2,Limited withdrawals
+RBWM-0190,B4.11,figure,What is the maximum monthly withdrawal/transfer limit in a Small Account (BSBDA-Small)?,,2026-05,1,"₹10,000"
+RBWM-0191,B4.11,figure,What is the maximum permissible balance at any point of time in a Small Account (BSBDA opened with simplified KYC)?,,2026-05,1,"₹1,00,000 (Note: RBI Small Account max balance is ₹50,000; ₹1,00,000 is annual credit cap — CONFLICT / site error)"
+RBWM-0192,B4.11,define,Which earlier RBI account category was replaced by the Basic Savings Bank Deposit Account (BSBDA) under RBI's August 2012 guidelines?,,2023-11,1,No-frills Savings Bank Account
+RBWM-0193,B4.11,define,Why are banks considered the safest institutions for holding people's savings?,,2023-05,1,Large resources and ability to allow customers to withdraw money on demand
+RBWM-0194,B4.11,topic,Topic only: Basic Savings Bank Deposit Account (BSBDA),,2024-05 | 2024-11 | 2026-05,4,
+RBWM-0195,B4.11,topic,Topic only: CASA ratio calculation and significance for banks,,2026-05,1,
+RBWM-0196,B4.11,topic,Topic only: core savings account,,2023-05,2,
+RBWM-0197,B4.11,topic,Topic only: Current Account and Savings Account (CASA) deposits,,2026-11,2,
+RBWM-0198,B4.11,topic,Topic only: financial inclusion products.,,2025-05 | 2025-11,2,
+RBWM-0199,B4.11,topic,"Topic only: Pradhan Mantri Jan Dhan Yojana (PMJDY) features, overdraft facility, and RuPay card",,2026-05,1,
+RBWM-0200,B4.11,topic,Topic only: Small Account rules,,2023-05 | 2026-11,5,
+RBWM-0201,B4.13,define,Can a cheque book be issued to an illiterate or blind (visually impaired) account holder?,,2024-11,1,
+RBWM-0202,B4.13,define,Is a witness required when opening and operating a savings bank account for a blind (visually impaired) person?,,2023-11,3,
+RBWM-0203,B4.13,define,Is an overdraft facility permitted in a minor's savings bank account?,,2023-05,6,
+RBWM-0204,B4.13,define,"Under RBI norms, what conditions govern the independent opening and operation of a savings bank account by a minor (age 10 years and above)?",Minimum age 10 years,2025-05,1,"Minor must be at least 10 years old, able to read/write and sign uniformly, with photograph and proper KYC (note: RBI April 2025 Directions updated minor account rules)"
+RBWM-0205,B4.13,define,"What banking facilities and instruments (such as ATM/debit card, internet banking, cheque book) can be issued in a minor's self-operated savings account?",,2023-05 | 2024-11,4,
+RBWM-0206,B4.13,define,What directive did the Chief Commissioner for Persons with Disabilities and RBI issue regarding banking facilities for visually impaired customers?,,2023-11,1,"All banking facilities including cheque book, ATM, and locker must be offered to visually impaired persons"
+RBWM-0207,B4.13,figure,What is the minimum age for a literate minor to open and operate a self-operated savings bank account independently?,,2024-11 | 2025-11,2,
+RBWM-0208,B4.13,define,What is the significance of the Supreme Court's 'Third Gender' judgment in Indian banking?,,2023-05,2,Recognition of transgender individuals as third gender in banking forms and documents
+RBWM-0209,B4.13,topic,Topic only: banking facilities for Persons with Disabilities (PwD),,2024-11,1,
+RBWM-0210,B4.13,topic,Topic only: blind person savings bank account and facilities,,2024-11 | 2025-05 | 2025-11,4,
+RBWM-0211,B4.13,topic,Topic only: minor's savings bank account and operations,,2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,8,
+RBWM-0212,B4.14,who,Who regulates or determines the interest rate payable on domestic savings bank deposit accounts after deregulation?,,2023-05,2,
+RBWM-0213,B4.14,topic,Topic only: savings bank account interest rates,,2024-05,1,
+RBWM-0214,B4.15,define,On what basis are banks required to calculate interest on savings bank deposit accounts under RBI guidelines?,,2025-05,1,Daily end-of-day (day-end) balances
+RBWM-0215,B4.16,case,"A customer opens a Small Account in January 2023 without an OVD and submits proof of OVD application in December 2023; if no OVD is submitted thereafter, until which month does the account remain operational?",Opened Jan 2023; OVD application proof Dec 2023,2025-05,1,December 2024 (24 months from opening is Jan 2025; site answered Dec 2024)
+RBWM-0216,B4.16,define,"After a Small Account opened without an OVD has been operational for 12 months, what must the holder submit to keep it active for a further 12 months?",12 months + 12 months,2025-05,1,Proof of having applied for an Officially Valid Document (OVD)
+RBWM-0217,B4.17,figure,"How many nomination forms (for making, cancelling, and varying nomination) are prescribed under the Banking Companies (Nomination) Rules, 1985?",,2023-11,1,3
+RBWM-0218,B4.17,case,Topic only: locker operation and revised nomination rules upon the death of a joint locker holder,,2024-05 | 2026-11,2,
+RBWM-0219,B4.17,figure,"Under the amended banking nomination rules (Banking Laws Amendment Act, 2025), what is the maximum number of nominees allowed in a bank deposit account?",,2026-05,2,4 (CHANGED? Old rule allowed 1 nominee)
+RBWM-0220,B4.17,time,Within how many days from receipt of required documents must a bank settle a deceased depositor's claim under RBI guidelines?,,2026-05,1,15 days
+RBWM-0221,B4.17,topic,Topic only: core banking accounts and value-added services.,,2026-11,1,
+RBWM-0222,B4.17,topic,Topic only: deceased depositor claims and settlement,,2024-05,1,
+RBWM-0223,B4.17,topic,Topic only: new nomination rules and changes,,2026-05,2,
+RBWM-0224,B4.17,topic,Topic only: nomination in deposit accounts,,2023-11 | 2024-05 | 2024-11 | unknown,7,
+RBWM-0225,B4.17,topic,Topic only: safe deposit locker facility,,2023-11 | 2024-05 | 2026-11 | unknown,6,
+RBWM-0226,B4.17,topic,Topic only: safe deposit locker nomination rules,,2026-05 | 2026-11,3,
+RBWM-0227,B4.17,topic,Topic only: successive nomination in bank accounts,,2026-05,4,
+RBWM-0228,B4.18,case,Which retail banking product should a bank recommend to a customer seeking a secure investment with predictable returns and liquidity?,,2023-05,1,Fixed Deposit
+RBWM-0229,B4.18,topic,Topic only: fixed deposit concepts,,2024-05 | 2024-11 | 2025-05 | 2025-11,5,
+RBWM-0230,B4.18,topic,Topic only: floating rate term deposits,,2024-11 | 2025-05 | 2025-11,3,
+RBWM-0231,B4.18,topic,Topic only: green deposits,,2024-05,1,
+RBWM-0232,B4.19,time,What are the minimum and maximum permissible tenures for a domestic Fixed Deposit?,,2023-05,2,
+RBWM-0233,B4.19,time,What is the maximum tenure (period) generally permitted for a term deposit (TDR/FD) in Indian banks?,,2023-05 | 2024-11 | 2025-11,4,10 years
+RBWM-0234,B4.20,define,How should banks settle a deceased depositor's account when there is no nomination and no survivorship clause ('Either or Survivor')?,,2023-11,1,Simplified procedure up to threshold limit without insisting on succession certificate/will (site wrote 'without any documentation')
+RBWM-0235,B4.20,case,Topic only: FDR nomination case study,,2024-05,1,
+RBWM-0236,B4.20,case,Topic only: joint fixed deposit and payment on death of one joint holder,,2023-05 | 2024-11 | 2026-11,5,
+RBWM-0237,B4.23,define,Can a joint fixed deposit be closed prematurely if one of the joint account holders has passed away?,,2023-05,2,"Yes, with the consent of the legal heir(s) of the deceased holder (unless specific 'Either or Survivor' premature mandate was signed)"
+RBWM-0238,B4.23,topic,Topic only: premature closure of fixed deposits by senior citizens,,2023-11 | unknown,2,
+RBWM-0239,B4.23,topic,Topic only: premature withdrawal rules for term deposits,,2023-11,2,
+RBWM-0240,B4.24,figure,"Under Section 269T of the Income Tax Act, at what aggregate deposit-plus-interest threshold must a bank repay a term deposit by account credit/account-payee cheque rather than cash?",,2023-11,1,"Rs. 20,000"
+RBWM-0241,B4.25,case,Topic only: loan against FDR by an NRI (including ₹5 lakh against NRE term deposit),₹5 lakh against NRE TD,2024-05,2,
+RBWM-0242,B4.25,define,"Which statements are correct regarding loans against Fixed Deposits (such as retaining margin to cover accruing interest, interest spread above FD rate, and special-case advances against minor's FDR jointly with guardian)?",,2023-11,1,Margin protects accruing interest until maturity; in special cases advances may be granted against minor's FDR jointly with guardian
+RBWM-0243,B4.25,topic,Topic only: loan against another bank's fixed deposit receipt,,2024-05,1,
+RBWM-0244,B4.27,define,"If a Fixed Deposit matures on a bank holiday/non-business working day, on what basis is interest paid for the intervening holiday period?",,2024-11,1,
+RBWM-0245,B4.27,define,"Under RBI's revised rule, what rate of interest is payable on a matured Fixed Deposit that remains unpaid and unclaimed with the bank?",,2023-11 | 2024-05 | 2026-05 | unknown,8,Lower of savings account interest rate or contracted FD interest rate (older/simplified site answer: savings account rate) CONFLICT
+RBWM-0246,B4.27,topic,Topic only: overdue fixed deposit,,2024-11,1,
+RBWM-0247,B4.28,case,A super senior citizen aged 81 earns ₹4.8 lakh annually as FD interest; is she eligible to submit Form 15H to avoid TDS deduction?,Age 81; FD interest ₹4.8 lakh/year,2025-05,1,"Yes, as total tax payable is nil (basic exemption for super senior citizens is ₹5 lakh under old regime / ₹4 lakh + rebate under new regime)"
+RBWM-0248,B4.28,topic,Topic only: Form 15G and Form 15H sections and TDS on FD,,2024-05,2,
+RBWM-0249,B4.29,figure,Above what annual interest threshold on time deposits must a bank deduct TDS for senior citizens and for depositors aged below 60 years under Section 194A?,,2023-05 | 2023-11 | 2024-05,4,"Rs. 50,000 for senior citizens and Rs. 40,000 for others CHANGED? (Budget 2025 raised to Rs. 1,00,000 and Rs. 50,000 from FY 2025-26)"
+RBWM-0250,B4.29,figure,What rate of TDS is deducted by a bank on interest income when the depositor furnishes a valid PAN?,,2024-11,2,
+RBWM-0251,B4.29,figure,What rate of TDS is deducted on bank interest income if the customer does not furnish or link a PAN card?,,2026-05,6,20%
+RBWM-0252,B4.29,topic,Topic only: mandatory PAN update requirements in bank accounts,,2025-05 | 2025-11 | 2026-05,3,
+RBWM-0253,B4.29,topic,Topic only: TDS certificate (Form 16A),,2023-05,2,
+RBWM-0254,B4.29,topic,Topic only: TDS on bank deposits,,2024-11,1,
+RBWM-0255,B4.29,topic,Topic only: TDS related to fire insurance,,2023-05,2,
+RBWM-0256,B5.1,figure,A borrower applies for a ₹25 lakh home loan; what minimum margin must the borrower contribute under RBI LTV guidelines?,Home loan ₹25 lakh,2026-05,1,10% margin
+RBWM-0257,B5.1,sum,A borrower takes a ₹15 lakh home loan at 8% p.a. with ₹6 lakh initially disbursed for construction; calculate the first month's pre-EMI interest.,Sanctioned ₹15 lakh; disbursed ₹6 lakh; interest 8% p.a.; 1 month,2023-11,1,"₹4,000"
+RBWM-0258,B5.1,case,Topic only: home loan case study,,2023-11 | 2026-05 | unknown,6,
+RBWM-0259,B5.1,define,What is the defining feature of the step-up pricing model commonly used in housing loans?,,2023-11,1,Gradual increase in the interest rate over the loan tenure
+RBWM-0260,B5.1,figure,"What is the maximum permissible Loan-to-Value (LTV) ratio under RBI norms for individual housing loans above ₹30 lakh and up to ₹75 lakh (e.g., ₹35–40 lakh)?",Home loan ₹35 lakh / ₹40 lakh (between ₹30 lakh and ₹75 lakh),2023-11 | 2026-05,2,80%
+RBWM-0261,B5.1,figure,"What is the maximum permissible Loan-to-Value (LTV) ratio under RBI norms for individual housing loans exceeding ₹75 lakh (e.g., ₹1 crore)?",Home loan > ₹75 lakh / ₹1 crore,2023-05 | 2026-05,5,75%
+RBWM-0262,B5.1,figure,What is the maximum permissible Loan-to-Value (LTV) ratio under RBI norms for individual housing loans up to ₹30 lakh?,Home loan <= ₹30 lakh,2023-11,1,90%
+RBWM-0263,B5.1,time,What is the maximum repayment tenure generally offered for long-term retail home loans?,,2023-11,1,30 years
+RBWM-0264,B5.1,figure,What is the RBI standard asset provisioning rate for individual residential housing loans?,,2026-05,2,0.75% (Note: RBI standard provisioning for individual housing loans is 0.25%; 0.75% is for CRE-RH — CONFLICT / site error)
+RBWM-0265,B5.1,time,"What is the typical moratorium period for a home construction loan (measured from first disbursement or completion of construction, whichever is earlier)?",,2023-11 | 2026-11,2,18 months from first disbursement or 2 years (note: standard is 18 months after first disbursement or 2 months after completion)
+RBWM-0266,B5.1,define,Which retail loan categories are typically disbursed in stages/tranches rather than a single lump sum?,,2023-05,1,House under construction loan and education loan
+RBWM-0267,B5.1,topic,Topic only: home loan disbursement process,,2026-11,2,
+RBWM-0268,B5.1,topic,Topic only: home loans,,2023-05 | 2024-05 | 2025-05 | 2025-11,6,
+RBWM-0269,B5.1,topic,Topic only: housing loans,,2026-11,1,
+RBWM-0270,B5.1,topic,Topic only: Loan-to-Value (LTV) ratio for home loans,,2024-11,2,
+RBWM-0271,B5.2,figure,"Under PMAY (CLSS), what is the maximum loan amount eligible for interest subsidy under the Middle Income Group-I (MIG-I) category?",,2023-11,1,Rs. 9 lakh
+RBWM-0272,B5.2,time,"Under PMAY (CLSS), what is the maximum loan tenure eligible for interest subsidy?",,2023-11 | 2025-05 | unknown,4,20 years
+RBWM-0273,B5.2,figure,What is the annual household income eligibility range for the Low Income Group (LIG) category under PMAY?,,2023-05,1,Rs. 3 lakh to Rs. 6 lakh
+RBWM-0274,B5.2,define,What is the primary objective of the Pradhan Mantri Awas Yojana – Gramin (PMAY-G) scheme?,,2023-05,2,Financial assistance for construction of pucca houses in rural areas
+RBWM-0275,B5.2,topic,Topic only: maximum loan amount eligible under PMAY,,2023-11 | 2024-05 | unknown,5,
+RBWM-0276,B5.2,topic,Topic only: PMAY EWS and LIG eligibility,,2024-11 | 2025-11,3,
+RBWM-0277,B5.2,topic,Topic only: PMAY interest subsidies,,2024-05 | 2024-11 | 2025-11,4,
+RBWM-0278,B5.2,topic,Topic only: PMAY-Gramin target and target year,,2023-05,4,
+RBWM-0279,B5.2,topic,Topic only: Pradhan Mantri Awas Yojana (PMAY),,2024-05 | 2024-11 | 2025-05 | 2025-11,6,
+RBWM-0280,B5.3,case,"Under RBI guidelines, what financing option should a bank offer when an existing home-loan borrower needs extra funds for structural modifications or repairs?",,2025-05,1,Supplementary finance for alterations/repairs within overall ceiling
+RBWM-0281,B5.5,compare,Compare the moratorium periods in an education loan versus a vehicle loan.,,2024-11,1,
+RBWM-0282,B5.5,compare,How do the loan conditions and benefits differ between financing a new car versus a used (old) car?,,2024-11,1,
+RBWM-0283,B5.5,time,What is the maximum repayment tenure generally permitted for four-wheeler auto/vehicle loans?,,2023-11,1,7 years
+RBWM-0284,B5.5,time,What is the moratorium period applicable to a retail vehicle/auto loan?,,2023-11 | 2026-11 | unknown,6,Nil / No moratorium period
+RBWM-0285,B5.5,define,Why do banks tie up with automobile dealers to source and finance car/auto loans?,,2024-11,1,
+RBWM-0286,B5.5,topic,Topic only: auto / vehicle loans,,2025-05 | 2025-11 | 2026-11,6,
+RBWM-0287,B5.5,topic,"Topic only: vehicle loans covering hypothecation, registration certificate (RC) book, and insurance requirements.",,2026-05,1,
+RBWM-0288,B5.6,topic,Topic only: personal loan unsecured nature and credit score dependency,,2026-05,1,
+RBWM-0289,B5.7,figure,In which education loan slab is a third-party guarantee required (and what collateral is required above ₹7.5 lakh)?,₹4.5 lakh–₹7.5 lakh; above ₹7.5 lakh,2024-11 | 2026-05,3,"Third-party guarantee between ₹4.5 lakh and ₹7.5 lakh (old rule, now CGFSEL); collateral and income proof above ₹7.5 lakh"
+RBWM-0290,B5.7,case,Topic only: education loan case study (including two loans of ₹4 lakh and ₹7.5 lakh),1st loan ₹4 lakh; 2nd loan ₹7.5 lakh,2025-05 | 2025-11 | 2026-05,4,
+RBWM-0291,B5.7,time,"Under the Central Sector Interest Subsidy (CSIS) scheme and IBA Model Education Loan Scheme, what is the moratorium period?",,2023-11 | 2025-05 | 2026-05,3,Course period plus 1 year (12 months)
+RBWM-0292,B5.7,figure,"Under the IBA Model Education Loan Scheme, what margin is required for loans above ₹4 lakh for studies in India and for studies abroad?",Loan > ₹4 lakh,2023-05 | 2023-11,3,5% for study in India; 15% for study abroad
+RBWM-0293,B5.7,figure,What is the maximum education loan amount for vocational education and training courses under IBA's Skill Loan / vocational scheme?,,2024-11,1,"₹10 lakh (Note: IBA Skill Loan Scheme limit was ₹1.5 lakh, raised to ₹7.5 lakh in Budget 2024)"
+RBWM-0294,B5.7,figure,What is the Priority Sector Lending (PSL) ceiling per individual borrower for education loans under RBI PSL Master Directions?,,2024-11 | 2026-05,5,CHANGED? (RBI PSL Master Directions 2025 raised limit from ₹20 lakh to ₹25 lakh)
+RBWM-0295,B5.7,figure,What margin requirement applies to higher-value education loans above ₹4 lakh (recall cited ₹4 lakh to ₹75 lakh)?,₹4 lakh to ₹75 lakh,2026-05,1,20% (Note: IBA Model Scheme prescribes 5% India / 15% abroad — CONFLICT / bank-specific)
+RBWM-0296,B5.7,define,Which retail loan product is designed to finance higher studies?,,2023-05,2,Education Loan
+RBWM-0297,B5.7,define,"Which statements accurately describe the Central Sector Interest Subsidy (CSIS) scheme for education loans, covering subsidy duration, eligible courses, and parental income limit?",Annual gross parental family income limit Rs. 4.5 lakh,2023-11,1,"All statements are true (NOTE: CSIS covers moratorium period only, not entire repayment period)"
+RBWM-0298,B5.7,define,Why is no tangible collateral security required for education loans up to ₹7.5 lakh under the Model Education Loan Scheme?,Up to ₹7.5 lakh,2023-11 | unknown,2,Covered under Credit Guarantee Fund Scheme for Education Loans (CGFSEL) / parent co-obligation
+RBWM-0299,B5.7,topic,Topic only: education loan interest subsidy,,2024-05,1,
+RBWM-0300,B5.7,topic,Topic only: education loan margin and security norms,,2023-11 | unknown,4,
+RBWM-0301,B5.7,topic,Topic only: education loans,,2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05,9,
+RBWM-0302,B5.7,topic,Topic only: education loans offered by NBFCs,,2024-11,1,NBFCs provide education loans
+RBWM-0303,B5.7,topic,Topic only: Vidya Lakshmi Portal and eligible education loan courses,,2024-05 | 2026-05,3,
+RBWM-0304,B5.8,define,"When a bank grants a loan against Sovereign Gold Bonds (SGBs), where and how is the lien marked?",,2023-05,2,
+RBWM-0305,B5.8,topic,Topic only: gold loan business,,2024-11,1,
+RBWM-0306,B5.8,topic,Topic only: Overdraft (OD) and Cash Credit (CC) facilities,,2024-05,1,
+RBWM-0307,B5.9,define,What are the mutual benefits for banks and NBFCs entering into a Co-Lending Model (CLM) partnership?,,2023-11,1,Banks reach untapped markets/customers while NBFCs gain access to lower-cost funds
+RBWM-0308,B5.9,define,What is an advantage of centralised liability/retail loan processing in banks?,,2024-11,1,
+RBWM-0309,B5.9,order,What is the chronological order of stages in processing a retail loan?,,2024-11,1,
+RBWM-0310,B5.9,define,What is the Debt Service Coverage Ratio (DSCR) and what range is generally considered ideal by lenders?,,2023-11,1,Measures ability to meet debt obligations; ideal ratio generally 1.5 to 2
+RBWM-0311,B5.9,define,What is the formula and calculation method for Fixed Obligation to Income Ratio (FOIR)?,,2024-11,2,
+RBWM-0312,B5.9,define,What is the full form of FOIR in retail credit appraisal?,,2023-05 | 2024-11,3,
+RBWM-0313,B5.9,define,What is the primary objective of RBI's Co-Lending Model (CLM) between banks and NBFCs?,,2023-11,1,Providing affordable credit to unserved and underserved priority sectors
+RBWM-0314,B5.9,define,What reference rate determines the interest rate on a floating-rate retail loan?,,2024-05,1,Benchmark Lending Rate
+RBWM-0315,B5.9,incorrect-statement,Which of the listed points is NOT an advantage of centralised retail loan processing?,,2023-11,2,
+RBWM-0316,B5.9,define,"Which statements are correct regarding RBI's Co-Lending Model (CLM) eligibility, priority sector classification, promoter-group restriction, and CDD responsibility?",,2023-11,1,All statements 1-5 (note: CLM applies to SCBs excl. RRBs/UCBs/SFBs/LABs with registered NBFCs/HFCs; RBI 2025 Co-Lending Directions broadened scope CHANGED?)
+RBWM-0317,B5.9,define,Why do banks commonly waive processing fees on retail loans during festive seasons?,,2023-05,2,
+RBWM-0318,B5.9,topic,Topic only: Co-Lending Model (CLM),,2023-11,2,
+RBWM-0319,B5.9,topic,Topic only: home loan and car loan processing,,2024-11 | 2025-05,2,
+RBWM-0320,B6.1,define,Can an Urban Co-operative Bank (UCB) issue credit cards?,,2023-11,1,
+RBWM-0321,B6.1,define,How does a credit card issuer typically allow a cardholder to repay the outstanding balance?,,2023-11,1,Allows cardholder to choose repayment amount subject to a minimum payment due
+RBWM-0322,B6.1,define,How does paying a credit card bill after the due date affect the interest-free credit period?,,2023-11 | unknown,4,
+RBWM-0323,B6.1,figure,How is the Minimum Amount Due (MAD) on a credit card bill typically calculated?,,2026-05,1,"5% of total outstanding or a fixed minimum amount, whichever is higher"
+RBWM-0324,B6.1,figure,How many parties are involved in a credit card transaction?,,2023-11 | 2026-05 | unknown,5,
+RBWM-0325,B6.1,case,Topic only: credit card case study.,,2025-05 | 2025-11,2,
+RBWM-0326,B6.1,sum,Topic only: numerical problem on credit cards.,,2026-05,1,
+RBWM-0327,B6.1,define,"Under RBI guidelines, what are banks and NBFCs prohibited from doing when levying charges on credit cards?",,2023-11,1,Cannot levy charges without the cardholder's consent
+RBWM-0328,B6.1,figure,"Under retail credit card billing terms, what repayment threshold or fee is set at Rs 250 or 5% of the outstanding balance, whichever is higher?","Rs 250 or 5% of outstanding balance, whichever is higher",2026-05,1,
+RBWM-0329,B6.1,define,What charges apply on a credit card after the payment due date?,,2026-11,1,
+RBWM-0330,B6.1,define,What is a credit card?,,2023-05,1,A means of payment backed by banks and financial institutions
+RBWM-0331,B6.1,define,What is the rule or condition governing the Minimum Amount Due (MAD) on a credit card bill?,,2024-11 | 2025-05 | 2025-11,3,
+RBWM-0332,B6.1,time,What is the turnaround time (TAT) for a card issuer to process a credit card closure request?,,2026-05,3,
+RBWM-0333,B6.1,time,What is the typical range of the maximum interest-free credit period offered on credit cards?,,2023-11,1,20 to 50 days depending on the card issuer
+RBWM-0334,B6.1,figure,What penalty applies when a credit card bill remains unpaid for 20 days past the due date?,20 days past due date,2026-05,1,
+RBWM-0335,B6.1,who,Which bank was the first to launch credit cards in India?,,2023-05 | 2024-05 | 2024-11,4,
+RBWM-0336,B6.1,incorrect-statement,"Which statements about credit card usage limits and ATM cash withdrawal charges are correct (fixed card limit, no extra charge on regular usage within limit, while cash withdrawals are not interest-free and finance charges depend on amount and duration rather than frequency)?",,2025-05,1,Fixed card limit and no extra charge on regular usage (except cash withdrawals)
+RBWM-0337,B6.1,topic,Topic only: ad hoc credit card limit or facility.,,2026-05,1,
+RBWM-0338,B6.1,topic,"Topic only: credit card billing cycle, minimum amount due, revolving credit, and interest calculation.",,2026-05,1,
+RBWM-0339,B6.1,topic,Topic only: credit card features.,,2025-05 | 2025-11,2,
+RBWM-0340,B6.1,topic,Topic only: credit card issued against a Fixed Deposit Receipt (FDR),,2023-11,2,
+RBWM-0341,B6.1,topic,Topic only: credit card number structure.,,2026-05,2,
+RBWM-0342,B6.1,topic,Topic only: credit card payment.,,2023-11 | unknown,4,
+RBWM-0343,B6.1,topic,Topic only: credit card repayment period,,2023-11 | unknown,2,
+RBWM-0344,B6.1,topic,Topic only: credit cards.,,2025-05 | 2026-05 | 2026-11,3,
+RBWM-0345,B6.1,topic,Topic only: debit cards and credit cards.,,2024-05,1,
+RBWM-0346,B6.1,topic,Topic only: statement-based questions on credit cards.,,2026-05,1,
+RBWM-0347,B6.1,topic,Topic only: virtual credit card.,,2026-11,1,
+RBWM-0348,B6.2,compare,What are the non-payment rules on a charge card due date and how does a charge card differ from a credit card?,,2026-11,1,
+RBWM-0349,B6.3,define,How is a Closed System Prepaid Payment Instrument (PPI) defined?,,2026-05,1,Usable only at the issuing entity's outlets
+RBWM-0350,B6.3,figure,How many parties are involved in a Prepaid Payment Instrument (PPI) transaction?,,2023-11,1,4
+RBWM-0351,B6.3,figure,To what limit did RBI increase the maximum amount outstanding in full-KYC Prepaid Payment Instruments (PPIs)?,,2023-11,1,₹1 lakh to ₹2 lakh
+RBWM-0352,B6.3,incorrect-statement,"Under RBI's PPI guidelines, identify the incorrect statement regarding fund transfer limits for pre-registered vs non-pre-registered beneficiaries, cash withdrawal on semi-closed PPIs, and minimum validity period.","Pre-registered limit ₹1,00,000/month; non-pre-registered ₹50,000/month; 1-year minimum validity",2025-05,1,"Fund transfer limit for non-pre-registered beneficiaries is ₹50,000/month (incorrect statement)"
+RBWM-0353,B6.3,figure,What are the per-transaction and per-month limits for cross-border outward transactions enabled on full-KYC PPIs on explicit customer request?,,2023-11,1,"₹10,000 per transaction and ₹50,000 per month"
+RBWM-0354,B6.3,define,What is the full form of PPI?,,2023-11,3,Prepaid Payment Instrument
+RBWM-0355,B6.3,figure,What is the maximum amount allowed in a Small PPI (minimum-detail PPI)?,,2024-05,1,
+RBWM-0356,B6.3,figure,What is the maximum amount outstanding allowed at any point in time in bank-issued Prepaid Payment Instruments (PPIs)?,,2023-11,1,"₹1,00,000 CHANGED?"
+RBWM-0357,B6.3,figure,What is the maximum per-transaction limit for cross-border transactions on a semi-closed PPI?,,2026-05,1,"₹10,000"
+RBWM-0358,B6.3,figure,What is the maximum value limit for a Gift Prepaid Payment Instrument (PPI)?,,2026-05,3,"₹10,000"
+RBWM-0359,B6.3,figure,"What is the ₹10,000 limit applicable to PPIs?",,2023-11 | unknown,2,"₹10,000"
+RBWM-0360,B6.3,define,Which type of Prepaid Payment Instrument (PPI) permits cash withdrawal?,,2026-05,1,Open system PPI
+RBWM-0361,B6.3,topic,Topic only: cross-border transactions on Prepaid Payment Instruments (PPIs).,,2026-11,2,
+RBWM-0362,B6.3,topic,Topic only: gift card (PPI).,,2026-11,1,
+RBWM-0363,B6.3,topic,Topic only: PPI limit.,,2023-11,2,
+RBWM-0364,B6.3,topic,Topic only: Prepaid Payment Instruments (PPIs).,,2024-05 | 2026-05,7,
+RBWM-0365,B6.4,case,"A debit cardholder with ₹15,000 in their savings account attempts a ₹20,000 purchase; what happens to the transaction?","Balance ₹15,000; Purchase ₹20,000",2026-05,1,Transaction is declined due to insufficient balance
+RBWM-0366,B6.4,compare,Compare debit cards and credit cards in terms of their features and customer liability in case of fraud.,,2026-05,1,
+RBWM-0367,B6.4,define,How do banks commonly issue debit cards to customers immediately upon account opening?,,2023-05,1,Generic card without name embossing is issued immediately
+RBWM-0368,B6.4,figure,What is the swipe/transaction limit on a debit card?,,2024-05,1,
+RBWM-0369,B6.4,who,Which organisation introduced the RuPay card in India?,,2023-05,2,
+RBWM-0370,B6.5,define,Can Urban Co-operative Banks (UCBs) issue co-branded credit cards?,,2023-11,1,No
+RBWM-0371,B6.5,incorrect-statement,Identify the incorrect statement regarding the benefits of co-branded cards.,,2025-05,1,Eliminates the need for partnerships with payment networks like Visa or MasterCard (incorrect)
+RBWM-0372,B6.5,define,"What is a key benefit for banks and service providers (such as hotels, oil companies, and airlines) collaborating to issue co-branded cards?",,2023-11,1,Brand recall and better utilization of tied-up company products
+RBWM-0373,B6.5,topic,Topic only: co-branded credit cards.,,2024-05,1,
+RBWM-0374,B6.6,compare,What is the difference between a virtual card and a contactless card?,,2023-11,2,
+RBWM-0375,B6.6,figure,What is the maximum per-transaction limit for contactless (NFC) card payments without entering a PIN?,,2023-11 | 2026-11,3,"₹5,000"
+RBWM-0376,B6.6,compare,"Which statements comparing contactless cards and virtual cards (usage at POS vs online, physical vs digital compromise risk, issuers, and temporary vs long-term validity) are true?",,2023-11,1,"Contactless cards are physical POS tap cards issued by banks long-term; virtual cards are digital/temporary for online use (statements 2, 3, 4, 5)"
+RBWM-0377,B6.6,define,Which technology enables customers to make contactless card payments by tapping or waving the card near a terminal?,,2023-11 | 2026-05,2,NFC
+RBWM-0378,B6.6,topic,Topic only: contactless cards.,,2023-11 | unknown,2,
+RBWM-0379,B6.6,topic,Topic only: Near Field Communication (NFC).,,2023-11,2,
+RBWM-0380,B7.1,case,Case-based scenario where a customer transfers money to another party and later claims a refund from the bank.,,2023-11 | unknown,2,
+RBWM-0381,B7.1,define,How do transactions using Bharat QR work?,,2023-05,1,None of the above (card/POS/IMPS-only options rejected)
+RBWM-0382,B7.1,define,How is a customer identified in a UPI transaction?,,2024-11,1,
+RBWM-0383,B7.1,figure,How many characters are in a SWIFT code?,,2026-05,2,8 or 11 characters | 11 digits
+RBWM-0384,B7.1,figure,How many characters does an Indian Financial System Code (IFSC) contain?,,2026-05,1,11 characters
+RBWM-0385,B7.1,figure,How many digits does a MICR code on a cheque contain?,,2026-05,1,9 digits
+RBWM-0386,B7.1,figure,How many digits does a Mobile Money Identifier (MMID) contain?,,2024-05,1,
+RBWM-0387,B7.1,figure,How many languages are supported on the BHIM app?,,2024-05,1,
+RBWM-0388,B7.1,who,How many or which parties are involved in a UPI transaction?,,2024-11,1,
+RBWM-0389,B7.1,time,In which year was the Cheque Truncation System (CTS) launched in India?,,2026-11,1,
+RBWM-0390,B7.1,case,Topic only: case study on IFSC.,,2024-05,1,
+RBWM-0391,B7.1,figure,What are the daily transaction count limit and daily maximum amount limit under UPI 123PAY?,,2023-11,1,"20 transactions, ₹5,000 CHANGED?"
+RBWM-0392,B7.1,define,What is the banker-customer relationship in the issue of a Demand Draft?,,2024-05,1,
+RBWM-0393,B7.1,define,What is the full form of SWIFT?,,2023-05 | 2024-11,4,Society for Worldwide Interbank Financial Telecommunication
+RBWM-0394,B7.1,figure,What is the maximum amount for which a bank can issue a Demand Draft (DD) against cash?,,2023-05,3,"₹50,000"
+RBWM-0395,B7.1,figure,What is the maximum per-transaction limit for general UPI / BHIM UPI transactions?,,2023-05 | 2023-11 | 2026-05 | unknown,6,"₹1,00,000 | ₹2,00,000 CONFLICT"
+RBWM-0396,B7.1,figure,What is the maximum per-transaction limit in UPI Lite?,,2023-11,1,₹500 CHANGED?
+RBWM-0397,B7.1,figure,What is the maximum per-transaction payment limit under the USSD (*99#) service?,,2024-11,2,"₹5,000"
+RBWM-0398,B7.1,figure,What is the maximum stored-value balance limit permitted in a UPI Lite wallet?,Single transactions below ₹200 (old limit),2023-11,1,"₹2,000 CHANGED?"
+RBWM-0399,B7.1,figure,What is the peer-to-peer (P2P) transaction limit under UPI?,,2026-05,1,
+RBWM-0400,B7.1,figure,What is the penalty payable by banks for delay in auto-reversal or settlement of a failed IMPS transaction?,,2024-05,1,
+RBWM-0401,B7.1,figure,What is the per-transaction limit in UPI 123PAY?,,2023-11,1,"₹5,000 CHANGED?"
+RBWM-0402,B7.1,figure,What is the transaction limit for IMPS?,,2026-11,2,
+RBWM-0403,B7.1,figure,What is the transaction limit for offline UPI payments (without internet)?,,2024-11 | 2025-05 | 2025-11,3,
+RBWM-0404,B7.1,incorrect-statement,"Which feature among standing instructions, real-time fund transfer, and bill payments is NOT offered by UPI?",,2023-05,2,All are true (offered) | Real-time fund transfer CONFLICT
+RBWM-0405,B7.1,define,Which mobile phone feature or type is supported by UPI 123PAY?,,2023-11 | unknown,4,
+RBWM-0406,B7.1,who,Which organisation developed or set up NPCI?,,2024-11,1,
+RBWM-0407,B7.1,who,Which organisation regulates or operates the USSD-based (*99#) payment service?,,2024-05,1,
+RBWM-0408,B7.1,define,Which payment facility allows users to make UPI payments without an internet connection?,,2023-11,1,UPI 123PAY
+RBWM-0409,B7.1,incorrect-statement,"Which service among Aadhaar verification, standing instructions, merchant payments, and IMPS is NOT offered by UPI?",,2023-05,1,Aadhaar verification only
+RBWM-0410,B7.1,incorrect-statement,"Which statements about IMPS (instant 24x7 interbank transfer via mobile/internet/ATM, operated by NPCI over NFS, requiring RBI mobile banking approval for participating banks) are correct?",,2023-11,1,All statements are correct
+RBWM-0411,B7.1,incorrect-statement,"Which statements about IMPS (MMID registration requirements, Aadhaar Based Remittance Service, 24x7 availability, and ATM/internet channel registration) are true?",,2025-05,1,ABRS allows IMPS via beneficiary Aadhaar and IMPS is 24x7x365 (statements 2 and 3)
+RBWM-0412,B7.1,incorrect-statement,"Which statements about UPI (mobile/web payments, payer- and payee-initiated, RBI-compliant security, multiple identifiers like VPA/Aadhaar/IFSC/MMID, and 1-click 2-factor/biometric authentication) are correct?",,2023-11,1,All 5 statements are correct
+RBWM-0413,B7.1,incorrect-statement,"Which statements regarding Aadhaar-Based Remittance Service (ABRS) and IMPS features (Aadhaar as financial address, EBT/DBT use, 24x7x365 availability, and whether mobile banking registration is mandatory for ATM/internet IMPS) are correct?",,2023-11,1,"Statements i, ii, iii, and iv are correct (mobile banking registration is not mandatory for ATM/internet IMPS)"
+RBWM-0414,B7.1,topic,Topic only: applying for an IPO using the BHIM app.,,2026-11,2,
+RBWM-0415,B7.1,topic,Topic only: BHIM app and its features.,,2023-05 | 2024-05 | 2026-11,5,
+RBWM-0416,B7.1,topic,Topic only: Cheque Truncation System (CTS).,,2024-05 | 2026-05,2,
+RBWM-0417,B7.1,topic,Topic only: Demand Draft.,,2024-05,2,
+RBWM-0418,B7.1,topic,Topic only: e-Rupee (Central Bank Digital Currency).,,2024-05,1,
+RBWM-0419,B7.1,topic,Topic only: features of Bharat QR code.,,2026-05,1,
+RBWM-0420,B7.1,topic,Topic only: IFSC code.,,2024-05,1,
+RBWM-0421,B7.1,topic,Topic only: Immediate Payment Service (IMPS).,,2024-05,1,
+RBWM-0422,B7.1,topic,Topic only: IMPS and Mobile Money Identifier (MMID).,,2024-11,1,
+RBWM-0423,B7.1,topic,Topic only: MICR code.,,2024-05,1,
+RBWM-0424,B7.1,topic,Topic only: MTS (Money Transfer Service),,2026-05,2,
+RBWM-0425,B7.1,topic,Topic only: National Payments Corporation of India (NPCI).,,2023-05 | 2026-11,3,
+RBWM-0426,B7.1,topic,Topic only: offline UPI payments.,,2024-11,1,
+RBWM-0427,B7.1,topic,Topic only: UPI 123PAY.,,2023-11,2,
+RBWM-0428,B7.1,topic,Topic only: UPI Lite.,,2023-11 | 2024-11,3,
+RBWM-0429,B7.1,topic,"Topic only: UPI transaction limits, NPCI regulations, and offline UPI limit.",,2026-05,1,
+RBWM-0430,B7.1,topic,Topic only: UPI-based payments.,,2023-05 | 2024-11,3,
+RBWM-0431,B7.2,figure,"Can funds be remitted to Nepal through NEFT, and what is the per-transaction limit?",,2026-05,1,"Yes, up to ₹50,000 CHANGED?"
+RBWM-0432,B7.2,figure,How many parties are involved in the NEFT transaction process flow?,,2023-11 | 2024-11 | unknown,6,Five
+RBWM-0433,B7.2,incorrect-statement,Identify the incorrect statement regarding customer and bank responsibilities and liability in an NEFT transaction.,,2023-11,1,Bank's liability for delay/error is unlimited with full compensation (incorrect)
+RBWM-0434,B7.2,figure,"If an NEFT transaction is not credited or returned within two hours of batch settlement, at what rate must the bank pay penal interest to the customer?",2 hours after batch settlement,2023-11,3,RBI LAF Repo Rate + 2%
+RBWM-0435,B7.2,define,On what settlement basis does NEFT operate?,,2024-11,1,
+RBWM-0436,B7.2,compare,"Topic only: comparison of IMPS, RTGS, NEFT, and UPI.",,2024-05,1,
+RBWM-0437,B7.2,compare,Topic only: statement-based comparison of NEFT and RTGS transactions.,,2023-05,2,
+RBWM-0438,B7.2,compare,What are the benefits of IMPS over NEFT and RTGS?,,2024-11,1,
+RBWM-0439,B7.2,define,What is the full form of NEFT and which institution operates it?,,2023-05,2,"National Electronic Funds Transfer, RBI"
+RBWM-0440,B7.2,define,What is the full form of NEFT?,,2023-05 | 2024-11,5,National Electronic Funds Transfer
+RBWM-0441,B7.2,define,Which electronic payment system powers the Indo-Nepal Remittance Facility Scheme?,,2023-11,1,NEFT
+RBWM-0442,B7.2,figure,"Which remittance facility can be used by a walk-in customer without a bank account, and what is the maximum amount per transaction?",,2023-11 | 2026-05,3,"NEFT up to ₹50,000"
+RBWM-0443,B7.2,topic,"Topic only: payment systems RTGS, NECS, and NEFT.",,2024-05,1,
+RBWM-0444,B7.3,compare,"Compare the timings and transaction limits of NEFT, RTGS, and IMPS.",,2026-05,1,
+RBWM-0445,B7.3,figure,How many characters are in the UTR number for an RTGS transaction and for an NEFT transaction?,,2024-05,1,"22 digits (RTGS), 16 digits (NEFT)"
+RBWM-0446,B7.3,figure,How many characters does the Unique Transaction Reference (UTR) number of an RTGS transaction contain?,,2024-05 | 2026-05 | 2026-11,4,22 digits
+RBWM-0447,B7.3,compare,"Topic only: comparison of IMPS, NEFT, and RTGS.",,2025-05 | 2025-11,2,
+RBWM-0448,B7.3,figure,Which ISO messaging standard is used by RTGS?,,2024-05,1,
+RBWM-0449,B7.3,topic,Topic only: Real Time Gross Settlement (RTGS).,,2025-05,1,
+RBWM-0450,B7.3,topic,Topic only: Unique Transaction Reference (UTR) number.,,2024-05,1,
+RBWM-0451,B7.4,figure,"Under RBI guidelines, what penal interest rate must a destination bank pay for delayed credit in an Electronic Clearing Service (ECS) transaction?",,2025-05,1,RBI LAF Repo Rate + 2%
+RBWM-0452,B7.5,topic,Topic only: National Automated Clearing House (NACH).,,2024-05 | 2024-11 | 2026-11,6,
+RBWM-0453,B7.8,time,What is the base period (base year) of the RBI Composite Digital Payments Index (RBI-DPI)?,,2024-05,1,
+RBWM-0454,B7.8,topic,Topic only: Clearing House Automated Payment System (CHAPS).,,2024-05,1,
+RBWM-0455,B7.8,topic,Topic only: Single Euro Payments Area (SEPA).,,2024-05,1,
+RBWM-0456,B8.1,define,Which technology is known for ensuring immutability and transparency of transaction records in banking?,,2023-05,2,Blockchain
+RBWM-0457,B8.1,define,Which technology is used in smart watches for banking or contactless payments?,,2024-05,1,
+RBWM-0458,B8.1,topic,Topic only: blockchain technology.,,2023-05 | 2024-11 | 2026-05,4,
+RBWM-0459,B8.1,topic,Topic only: data masking.,,2024-05,1,
+RBWM-0460,B8.1,topic,Topic only: digital banking and digital banking services.,,2023-11 | 2024-05 | 2025-05 | 2025-11 | unknown,6,
+RBWM-0461,B8.1,topic,Topic only: infrastructure cost in digital banking.,,2024-11,1,
+RBWM-0462,B8.2,incorrect-statement,Evaluate three statements on banking technology implementation: (I) implementation/installation is the first stage of evaluation; (II) feasibility study assesses potential benefits and viability; (III) user acceptance testing ensures the technology meets customer expectations.,,2023-05,2,II and III are true (I is false) | II and III NOT correct CONFLICT
+RBWM-0463,B8.2,order,"What is the first stage of evaluation when implementing retail banking technology such as credit cards, ATMs, internet banking, or mobile banking?",,2023-05,4,Feasibility Study
+RBWM-0464,B8.4,define,What input helps sharpen customer data for future planning to profitably target client segments?,,2023-05,1,Customer's feedback
+RBWM-0465,B8.4,define,What is the name of the centralised platform used by banks to store customer data?,,2024-11,1,
+RBWM-0466,B8.4,incorrect-statement,"Which stage among acquisition, development, retention, and termination is NOT part of the customer life cycle in customer analytics?",,2023-11,1,Termination
+RBWM-0467,B8.4,topic,Topic only: customer analytics.,,2024-11 | 2025-05,2,
+RBWM-0468,B8.5,define,Which banking technology systems were developed or created by IDRBT?,,2024-11,3,IT solutions for various banking systems (established by RBI)
+RBWM-0469,B8.5,who,"Which organisation is responsible for driving research, development, and innovation in banking technology in India?",,2023-05,2,IDRBT
+RBWM-0470,B8.5,topic,Topic only: IDRBT innovations.,,2023-05,2,
+RBWM-0471,B8.6,topic,Topic only: Indian Financial Network (INFINET).,,2026-05,1,
+RBWM-0472,B8.7,topic,Topic only: Structured Financial Messaging System (SFMS).,,2024-11 | 2025-05 | 2025-11,4,
+RBWM-0473,B8.8,define,Can a contactless card work without NFS?,,2023-11,1,
+RBWM-0474,B8.8,define,"Which ATM transactions (among cash withdrawal, balance enquiry, PIN change, and mobile recharge) attract an interchange fee under the NFS network?",,2025-05,1,Cash withdrawal and balance enquiry only
+RBWM-0475,B8.8,who,Which organisation manages and operates the National Financial Switch (NFS) in India?,,2023-11,1,National Payments Corporation of India (NPCI)
+RBWM-0476,B8.8,who,Which organisation manages the National Financial Switch (NFS) in India?,,2023-11 | 2026-05,4,NPCI
+RBWM-0477,B8.8,topic,Topic only: National Financial Switch (NFS) and its development by IDRBT.,,2026-11,2,
+RBWM-0478,B8.8,topic,Topic only: National Financial Switch (NFS).,,2024-11 | 2026-05,2,
+RBWM-0479,B8.9,topic,Topic only: cloud computing technology in banking.,,2024-11,1,
+RBWM-0480,B8.11,match,"Match FinTech definition and examples such as Paytm, Pine Labs, and PolicyBazaar.",,2026-11,1,
+RBWM-0481,B8.11,match,Match Peer-to-Peer (P2P) lending platforms in digital banking and FinTech.,,2026-11,1,
+RBWM-0482,B8.11,who,"Under RBI's digital lending framework, who is responsible for reporting loans sourced through Digital Lending Apps (DLAs) to Credit Information Companies (CICs)?",,2025-05,1,Regulated Entities (REs)
+RBWM-0483,B8.11,define,What is the main benefit of using the TReDS platform for medium-sized businesses managing working capital?,,2023-05,2,Lowering credit risk and enabling faster payments | Discounting trade receivables
+RBWM-0484,B8.11,define,Which RBI-regulated entity enables individuals to securely and digitally access and share financial information across regulated financial institutions?,,2023-11,1,Account Aggregators
+RBWM-0485,B8.11,define,"Which statement is true regarding how an Account Aggregator handles customer financial information (storage/retention, third-party outsourcing, credential access, and statement precedence)?",,2023-11,1,Statement generated by Account Aggregator takes precedence over FIP records (claimed)
+RBWM-0486,B8.11,topic,"Topic only: Account Aggregator framework, concept, and role.",,2023-11 | 2026-05 | unknown,7,
+RBWM-0487,B8.11,topic,Topic only: FinTech.,,2024-11 | 2026-11,2,
+RBWM-0488,B8.11,topic,Topic only: RBI guidelines on digital lending.,,2026-05,1,
+RBWM-0489,B8.11,topic,Topic only: Trade Receivables Discounting System (TReDS).,,2023-11,2,
+RBWM-0490,B9.10,match,Match Artificial Intelligence (AI) in digital banking and FinTech.,,2026-11,1,
+RBWM-0491,B9.10,define,What do SWWS and HWWS refer to in the context of Artificial Intelligence?,,2024-05,1,
+RBWM-0492,B9.10,define,What is the name of the AI-powered chatbot used by State Bank of India (SBI)?,,2024-05,1,
+RBWM-0493,B9.10,topic,Topic only: Artificial Intelligence (AI) and chatbots in banking.,,2026-11,1,
+RBWM-0494,B9.10,topic,Topic only: Artificial Intelligence (AI).,,2024-05,1,
+RBWM-0495,B9.10,topic,Topic only: Generative Artificial Intelligence.,,2024-05,1,
+RBWM-0496,B9.12,who,Who is credited with coining the term 'Artificial Intelligence' (AI) in 1955?,1955,2023-05 | 2024-05 | 2024-11 | 2025-05,9,John McCarthy
+RBWM-0497,B10.4,case,Topic only: case study on Non-Performing Assets (NPA),,2024-11,1,
+RBWM-0498,B10.4,define,What is meant by provisioning in banking?,,2023-11 | unknown,2,
+RBWM-0499,B10.4,compare,What is the difference between a technical write-off and an actual write-off of an NPA account?,,2026-05,1,
+RBWM-0500,B10.4,figure,What is the RBI-prescribed standard asset provisioning rate for a Commercial Real Estate (CRE) loan?,,2026-05,1,1%
+RBWM-0501,B10.4,time,What overdue period does an SMA-1 (Special Mention Account-1) classification indicate for a borrower's loan account?,,2023-05,2,Overdue 31 to 60 days
+RBWM-0502,B10.4,figure,What provisioning percentage applies to a Doubtful-1 (D1) / sub-standard NPA advance as asked in the exam?,,2026-05,1,25%
+RBWM-0503,B10.4,figure,What provisioning percentage is required for the secured portion of a Doubtful-2 (D2) NPA advance?,,2023-11 | 2026-05,2,40%
+RBWM-0504,B10.4,define,When is a bank loan classified as a loss asset under RBI asset classification norms?,,2023-05,1,Both stated conditions (recall options truncated)
+RBWM-0505,B10.4,compare,Which loan sectors attract the lowest standard asset provisioning rate under RBI norms?,,2023-11,2,
+RBWM-0506,B10.4,topic,Topic only: definition of a wilful defaulter,,2024-11,1,
+RBWM-0507,B10.4,topic,Topic only: diversion of funds by a borrower,,2023-05,2,
+RBWM-0508,B10.4,topic,Topic only: Non-Performing Assets (NPA),,2023-05,2,
+RBWM-0509,B10.4,topic,"Topic only: NPA classification into sub-standard, doubtful (D1, D2, D3), and loss assets",,2026-05,1,
+RBWM-0510,B10.4,topic,Topic only: NPA provisioning norms,,2023-11 | 2026-11 | unknown,6,
+RBWM-0511,B10.4,topic,Topic only: One Time Settlement (OTS) eligibility and process for NPA recovery,,2026-05,1,
+RBWM-0512,B10.4,topic,Topic only: provisioning norms for standard assets,,2026-05,2,
+RBWM-0513,B10.4,topic,Topic only: provisioning norms for sub-standard secured (15%) and unsecured (25%) advances,Secured 15%; unsecured 25%,2026-05,1,
+RBWM-0514,B10.4,topic,Topic only: siphoning of funds by a borrower,,2024-05,1,
+RBWM-0515,B10.4,topic,Topic only: SMA-1 account classification,,2024-11,1,
+RBWM-0516,B10.4,topic,Topic only: Special Mention Accounts (SMA) and NPA early warning,,2024-11 | 2025-05 | 2025-11,4,
+RBWM-0517,B10.4,topic,Topic only: wilful defaulter rules and framework,,2024-05 | 2026-11,3,
+RBWM-0518,B10.5,figure,What is the equity shareholding of Public Sector Banks (PSBs) in the National Asset Reconstruction Company Limited (NARCL)?,,2023-05,2,
+RBWM-0519,B10.5,figure,What is the minimum outstanding cut-off amount for invoking penal provisions against a wilful defaulter for siphoning or diversion of funds?,,2023-11,1,Rs. 25 lakh
+RBWM-0520,B10.5,define,"Which statements accurately define siphoning of funds, its impact on lender and borrower health, and whether a Rs. 50 lakh minimum threshold applies?",Rs. 50 lakh mentioned in false statement,2025-05,1,"Statements 1, 3, and 4 only (no Rs. 50 lakh minimum)"
+RBWM-0521,B10.5,topic,Topic only: National Asset Reconstruction Company Limited (NARCL),,2023-05 | 2024-05,3,
+RBWM-0522,B10.6,time,"How many days does a borrower get to pay the debt after receiving a demand notice under the SARFAESI Act, 2002?",,2023-05,2,60 days
+RBWM-0523,B10.6,case,"In a SARFAESI case where a defaulting housing-loan borrower disappears after selling the mortgaged house to a third party X, what lawful actions can the bank take (District Magistrate assistance, mortgaged right, notice and sale)?",,2023-11,1,"Statements 1, 4, and 5"
+RBWM-0524,B10.6,figure,"In consortium or multiple-lender advances, what minimum percentage of total outstanding dues must agree to initiate action under the SARFAESI Act, 2002?",,2023-11,1,60%
+RBWM-0525,B10.6,case,"Topic only: SARFAESI Act, 2002 case study",,2023-11 | unknown,4,
+RBWM-0526,B10.6,time,"Under Section 13(3A) of the SARFAESI Act, 2002, within how many days must the bank respond to a borrower's representation or objection to the demand notice?",,2026-05,1,15 days
+RBWM-0527,B10.6,time,"Under Section 17 of the SARFAESI Act, 2002, within how many days can an aggrieved borrower or tenant apply to the Debt Recovery Tribunal (DRT) against recovery measures?",,2023-11 | 2026-05,2,45 days
+RBWM-0528,B10.6,figure,"Under Section 18 of the SARFAESI Act, 2002, what percentage of the outstanding debt must be deposited to appeal a DRT order before the DRAT?",,2026-05,1,50% of outstanding amount
+RBWM-0529,B10.6,time,"Under the SARFAESI Act, 2002, within how many days can an aggrieved party file an appeal before the Debt Recovery Appellate Tribunal (DRAT)?",,2026-05,1,30 days
+RBWM-0530,B10.6,define,Under which Act is a statutory demand notice issued to a defaulting borrower for enforcing security?,,2024-11,1,
+RBWM-0531,B10.6,define,"Under which section of the SARFAESI Act, 2002 does a bank issue a demand notice to a defaulting NPA borrower?",,2026-05,1,Section 13(2)
+RBWM-0532,B10.6,time,"Under which section of the SARFAESI Act, 2002 does a secured creditor issue a demand notice to an NPA borrower, and how many days are given to discharge the dues?",,2023-11,1,"Section 13(2), 60 days"
+RBWM-0533,B10.6,define,What does enforcement of security interest without the intervention of a court refer to under Indian banking recovery law?,,2025-05,1,
+RBWM-0534,B10.6,figure,"What is the minimum outstanding loan amount (including accrued interest) required to initiate recovery action under the SARFAESI Act, 2002?",,2023-11 | 2026-05,2,"More than Rs. 1,00,000"
+RBWM-0535,B10.6,define,"Which assets or loans are excluded from the purview of the SARFAESI Act, 2002?",,2025-05,1,
+RBWM-0536,B10.6,define,"Which conditions must be satisfied before initiating recovery action under the SARFAESI Act, 2002 (including the 20% remaining principal-and-interest threshold)?",Minimum outstanding Rs. 1 lakh; 20% of principal and interest,2023-11,1,Outstanding dues must be at least 20% of principal and interest
+RBWM-0537,B10.6,define,"Which statements accurately describe a bank's rights and obligations during the valuation and sale of repossessed property, right of set-off/lien, and handling of sale surplus?",,2025-05,1,"Statements 1, 2, and 4 only (surplus is not retained by the bank)"
+RBWM-0538,B10.6,time,Within how many days of taking possession of secured assets under the SARFAESI Act must the possession notice be published in newspapers?,,2023-05 | 2024-11,3,
+RBWM-0539,B10.6,topic,Topic only: asset reconstruction companies under SARFAESI,,2025-05,1,
+RBWM-0540,B10.6,topic,"Topic only: purpose of the SARFAESI Act, 2002",,2025-11,1,
+RBWM-0541,B10.6,topic,"Topic only: SARFAESI Act, 2002",,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,15,
+RBWM-0542,B10.6,topic,"Topic only: SARFAESI Act, 2002 Section 13(2) demand notice and 60-day possession process",60-day notice period,2023-05 | 2026-05 | 2026-11,5,
+RBWM-0543,B10.6,topic,"Topic only: Section 18 of the SARFAESI Act, 2002 (appeal to DRAT)",,2026-05,1,
+RBWM-0544,B10.7,define,Can a Debt Recovery Tribunal (DRT) entertain a borrower's claim against a bank alleging deficiency of service or breach of contract?,,2025-05,1,"No, DRT cannot hear claims of deficiency of services or breach of contract"
+RBWM-0545,B10.7,figure,How many Debt Recovery Appellate Tribunals (DRATs) are functional in India?,,2026-05,1,5
+RBWM-0546,B10.7,compare,What is the difference between a Debt Recovery Tribunal (DRT) and a Debt Recovery Appellate Tribunal (DRAT)?,,2024-05,1,
+RBWM-0547,B10.7,figure,What is the minimum claim amount threshold for filing a recovery application before a Debt Recovery Tribunal (DRT)?,,2024-11 | 2026-05,3,Rs. 20 lakh
+RBWM-0548,B10.7,time,"Within how many days can a person aggrieved by a DRT order appeal to the DRAT, and what percentage of the debt must be deposited?",,2023-11,1,"30 days, 50%"
+RBWM-0549,B10.7,topic,Topic only: appeal process before the Debt Recovery Tribunal (DRT) / DRAT,,2026-05,1,
+RBWM-0550,B10.7,topic,Topic only: Debt Recovery Appellate Tribunal (DRAT),,2023-11 | 2026-05,4,
+RBWM-0551,B10.7,topic,Topic only: Debt Recovery Tribunal (DRT) and DRAT,,2023-11 | unknown,4,
+RBWM-0552,B10.8,who,An award passed by a Lok Adalat is deemed to be a decree of which court?,,2023-11 | unknown,3,Civil Court
+RBWM-0553,B10.8,define,At which administrative levels do Lok Adalats operate in India?,,2023-11 | unknown,2,"National, State, District, and Taluka"
+RBWM-0554,B10.8,define,Under which Act are Lok Adalats organized in India for NPA recovery and access to justice?,,2023-11,1,"The Legal Services Authorities Act, 1987"
+RBWM-0555,B10.8,figure,What is the maximum monetary limit for bank recovery cases that can be referred to a Lok Adalat?,,2023-11 | 2026-05 | 2026-11,4,Rs. 20 lakh
+RBWM-0556,B10.8,define,What is the primary objective of a Lok Adalat in the Indian legal system?,,2023-11,1,Settling disputes through conciliation and compromise
+RBWM-0557,B10.8,topic,Topic only: Lok Adalat,,2023-11,2,
+RBWM-0558,B10.9,define,What is the recommended code of conduct for bank recovery agents when contacting borrowers regarding overdue loans?,,2023-11,1,Refrain from calling borrowers during inappropriate hours
+RBWM-0559,B10.9,topic,Topic only: role of recovery agents,,2023-11 | 2024-05,3,
+RBWM-0560,B11.1,define,Which option represents one of the main elements of a Management Information System (MIS) serving multiple users?,,2023-11,1,Integration to provide service to many users
+RBWM-0561,B11.1,topic,Topic only: Management Information Systems (MIS),,2023-11 | 2024-11 | 2025-05,4,
+RBWM-0562,B11.2,who,Who benefits from a Management Information System (MIS) in a bank?,,2024-11,1,
+RBWM-0563,B11.3,define,Why is an effective Management Information System (MIS) important for managerial decision-making?,,2023-05,1,It offers a suitable setting for wise decision making
+RBWM-0564,B11.4,define,What is the purpose of the Index Monitoring System within a bank's Management Information System (MIS)?,,2023-11,1,To fulfill legal requirements such as CRR and SLR
+RBWM-0565,B11.6,define,Which humanistic factor influences the implementation of a Management Information System (MIS) in public organizations?,,2023-05,1,Lack of management and user involvement in system design
+RBWM-0566,B11.7,define,What corrective action should be taken if a bank's Management Information System (MIS) is not functioning properly?,,2024-11,1,
+RBWM-0567,B12.1,case,"In a case where a bank plans to securitize 50 agricultural loans of 18-month original maturity (Rs. 10 cr), 30 loans of 30-month maturity (Rs. 8 cr), and bullet-repayment loans (20-month tenor), what MRR percentage must be retained for the 18-month loans?","50 loans (18m, Rs. 10 cr); 30 loans (30m, Rs. 8 cr); bullet loans (20m)",2025-05,1,5%
+RBWM-0568,B12.1,order,"In the securitization process, what is the initial step taken by an originating lender before transferring loans to an SPV?",,2025-05,1,Segregating loans/leases/receivables into relatively homogenous pools
+RBWM-0569,B12.1,figure,"Under RBI Minimum Retention Requirement (MRR) norms, what percentage must a bank retain for residential mortgage-backed securities (RMBS) / housing mortgage loans?",,2023-05 | 2026-05,2,5%
+RBWM-0570,B12.1,figure,"Under RBI Minimum Retention Requirement (MRR) norms, what percentage must a bank retain when transferring or securitizing loans with original maturity exceeding 24 months (2 years)?",Original maturity > 2 years,2026-05,1,10%
+RBWM-0571,B12.1,figure,"Under RBI Securitisation Directions, what is the Minimum Retention Requirement (MRR) percentage for bullet repayment loans (such as gold loans) regardless of original maturity?",,2026-05,1,10%
+RBWM-0572,B12.1,figure,"Under RBI securitization guidelines, what is the Minimum Retention Requirement (MRR) as a percentage of book value for underlying loans with an original maturity of 24 months or less?",,2023-11 | 2024-05,2,5%
+RBWM-0573,B12.1,define,What are the main stages in the securitisation process of retail loans?,,2023-05,1,Sale of illiquid loan assets to a Special Purpose Vehicle (SPV) and issuance of securities bought by investors
+RBWM-0574,B12.1,define,What does MRR stand for in the context of securitization of financial assets?,,2023-05,2,Minimum Retention Requirements
+RBWM-0575,B12.1,define,What factor should a bank consider when determining the Minimum Retention Requirement (MRR) for securitizing a portfolio of mortgage-backed securities?,,2023-05,2,Type of mortgages included
+RBWM-0576,B12.1,topic,Topic only: Minimum Retention Requirement (MRR),,2023-05 | 2026-11,4,
+RBWM-0577,B12.1,topic,Topic only: Minimum Retention Requirement (MRR) on mortgage loans,,2024-11,1,
+RBWM-0578,B12.1,topic,Topic only: parties involved in securitization,,2026-05,1,
+RBWM-0579,B12.1,topic,Topic only: securitization of assets,,2024-05 | 2024-11 | 2025-05 | 2026-11,4,
+RBWM-0580,B12.1,topic,Topic only: securitization process,,2026-11,1,
+RBWM-0581,B12.1,topic,Topic only: Special Purpose Vehicle (SPV) in securitization,,2026-11,2,
+RBWM-0582,B12.1,topic,Topic only: types of loans eligible for securitization,,2024-11,1,
+RBWM-0583,C1.1,define,What crucial factor should a bank consider when creating a marketing strategy for a new credit card?,,2023-05,1,Customer demographics
+RBWM-0584,C1.1,define,What is a fundamental component of a successful retail banking marketing strategy?,,2023-05,1,Unified and centralized system
+RBWM-0585,C1.1,order,What is the correct sequence of stages in the retail banking marketing process?,,2023-11,1,"Marketing Analysis, Marketing Planning, Marketing Implementation, Marketing Control"
+RBWM-0586,C1.1,define,What is the key to enhanced marketing of retail banking products?,,2023-05,1,Continuous contact and understanding
+RBWM-0587,C1.1,define,"When planning a marketing campaign for a new retail credit card product, what key factor should a bank consider?",,2023-05,1,Customer demographics
+RBWM-0588,C1.1,define,"Which activities are core components of marketing management (identifying opportunities, understanding customer needs, and producing accordingly)?",,2023-05,1,All of the above
+RBWM-0589,C1.1,define,"Which marketing phase is most concerned with integrating people, culture, structure, decision-making, and reward systems?",,2023-05,1,Marketing Implementation
+RBWM-0590,C1.1,order,Which stage follows Analysis in the SWOT-based marketing strategy planning framework?,,2026-05,1,Planning stage
+RBWM-0591,C1.1,topic,Topic only: definition of customer in retail banking and marketing,,2026-11,1,
+RBWM-0592,C1.1,topic,Topic only: marketing in retail banking,2 marks recalled,2024-05 | 2026-11,3,
+RBWM-0593,C1.1,topic,Topic only: retail banking marketing process,,2025-05 | 2025-11,2,
+RBWM-0594,C1.1,topic,Topic only: three dimensions in retail banking and marketing concepts,,2026-11,1,
+RBWM-0595,C1.2,case,"In a case where a new retail bank defines savings-account features for young professionals and sets competitive interest rates, which two elements of the 4 Ps marketing mix is it focusing on?",,2025-05,1,Product and Price
+RBWM-0596,C1.2,define,What does 'Physical Evidence' represent in the 7 Ps services marketing mix?,,2026-05,1,The environment where service is delivered
+RBWM-0597,C1.2,incorrect-statement,Which element is NOT part of the traditional 4 Ps marketing mix?,,2026-05,1,People
+RBWM-0598,C1.2,incorrect-statement,Which option is NOT one of the fundamental 4 Ps ingredients of a retail banking marketing mix?,,2023-11,1,Participants
+RBWM-0599,C1.2,topic,Topic only: 4 Ps of marketing mix,,2024-11 | 2025-05 | 2025-11,4,
+RBWM-0600,C1.2,topic,"Topic only: 7 Ps of services marketing mix (Product, Price, Place, Promotion, People, Process, Physical Evidence)",,2024-11 | 2026-05,5,"Product, Price, Place, Promotion, People, Process, Physical Evidence"
+RBWM-0601,C1.2,topic,Topic only: marketing mix in retail banking,,2024-05 | 2026-05,3,
+RBWM-0602,C1.2,topic,"Topic only: People, Price, and Process in the marketing mix",2 questions recalled,2024-11,1,
+RBWM-0603,C1.2,topic,Topic only: pricing structure in retail banking,,2026-05,1,
+RBWM-0604,C2.1,define,What is the primary driver for banks to optimize their customer delivery channels?,,2023-05,1,Customer preferences and expectations
+RBWM-0605,C2.2,incorrect-statement,Which channel is NOT a physical delivery channel in retail banking?,,2023-11,1,Internet Banking
+RBWM-0606,C2.2,topic,Topic only: bank branch layout,,2026-11,1,
+RBWM-0607,C2.2,topic,Topic only: kiosk banking,,2024-05,1,
+RBWM-0608,C2.2,topic,Topic only: physical delivery channels,,2023-11,2,
+RBWM-0609,C2.3,define,How do cash withdrawal and deposit services at White Label ATMs affect customer convenience outside traditional branch areas?,,2023-05,2,Enhancing convenience
+RBWM-0610,C2.3,incorrect-statement,Topic only: incorrect statement about ATMs,,2023-11,2,
+RBWM-0611,C2.3,incorrect-statement,Topic only: incorrect statement about cardless ATM cash withdrawal,,2023-05,2,
+RBWM-0612,C2.3,compare,What is a key advantage of White Label ATMs compared to traditional bank ATMs?,,2023-11,1,Increased access to cash in underserved areas
+RBWM-0613,C2.3,define,"What is a White Label ATM (WLA) and who sets up, owns, and operates it?",,2023-05 | 2024-05 | 2025-05,3,"Set up, owned, and operated by non-bank entities permitted by RBI; bears no bank logo"
+RBWM-0614,C2.3,define,What is the objective of non-bank White Label ATMs in relation to traditional banking services?,,2023-05,2,Supplement banking services to a wider population
+RBWM-0615,C2.3,figure,What maximum fee can a bank charge a customer per ATM transaction beyond the monthly free transaction limit?,Rs. 20 or Rs. 21 recalled,2024-05,1,CHANGED? (was Rs. 21; RBI raised cap to Rs. 23 effective 1 May 2025)
+RBWM-0616,C2.3,figure,What penalty applies to an ATM complaint or failed ATM transaction delay under RBI norms?,"Rs. 10,000 recalled (note: failed-ATM delay compensation is Rs. 100/day)",2024-05,2,"Rs. 10,000 (CONFLICT / check Rs. 100/day vs cash-out penalty Rs. 10,000 per ATM)"
+RBWM-0617,C2.3,who,Where was the first ATM in India established?,,2024-05,1,
+RBWM-0618,C2.3,incorrect-statement,"Which statement regarding RBI's ATM free transaction limits, customer fee cap, and interchange fees is incorrect?",5 own-bank free; 3 metro / 5 non-metro other-bank; Rs. 17 financial / Rs. 6 non-financial interchange; Rs. 25 cap stated,2023-11,1,"Cap of Rs. 25 per transaction from Aug 2021 is incorrect (was Rs. 21, CHANGED? to Rs. 23 from May 2025)"
+RBWM-0619,C2.3,time,Within how many days must a failed ATM transaction be auto-reversed (or complaint addressed as recalled) under RBI's compensation framework?,,2023-11,1,T+5 days
+RBWM-0620,C2.3,topic,Topic only: ATM monitoring,,2024-05,1,
+RBWM-0621,C2.3,topic,Topic only: Automated Teller Machines (ATMs),,2024-05 | 2026-05,3,
+RBWM-0622,C2.3,topic,Topic only: cardless ATM cash withdrawal,,2023-05,2,
+RBWM-0623,C2.3,topic,Topic only: failed ATM transaction rules,,2024-11,1,
+RBWM-0624,C2.3,topic,Topic only: free ATM transaction limits,,2023-11,2,
+RBWM-0625,C2.3,topic,Topic only: off-site ATMs,,2024-05,2,
+RBWM-0626,C2.3,topic,Topic only: White Label ATMs (WLAs),,2023-05 | 2024-05 | 2024-11,4,
+RBWM-0627,C2.4,define,What is a mandatory requirement for merchants to be enrolled on an e-Gateway?,,2025-05,1,Successful KYC compliance verification process
+RBWM-0628,C2.4,topic,Topic only: cash withdrawal limit at Point of Sale (PoS) terminals,,2026-05,2,
+RBWM-0629,C2.5,match,Topic only: mobile banking (match the following),,2026-11,1,
+RBWM-0630,C2.5,topic,Topic only: features of a mobile banking application,,2024-11,1,
+RBWM-0631,C2.5,topic,Topic only: USSD code *99# for mobile banking and its usage,*99#,2026-05,1,
+RBWM-0632,C2.6,define,"What are the three levels of internet banking services offered online by banks (Basic Level, Simple Transactional, and Fully Transactional websites)?",,2023-05,1,All of the above
+RBWM-0633,C2.6,define,"Which statements accurately describe customer eligibility for internet banking accounts (networked branches, Corporate Banking module for firms/trusts, Single/Anyone-or-Survivor mode, and jointly operated accounts)?",,2025-05,1,Statements 2 and 3 are true
+RBWM-0634,C2.6,topic,Topic only: internet banking,,2023-11 | 2026-11 | unknown,5,
+RBWM-0635,C2.6,topic,Topic only: internet banking security features and two-factor authentication,,2026-05,1,
+RBWM-0636,C2.7,figure,"In a Basic Savings Bank Deposit Account (BSBDA), what is the customer's maximum limited liability in case of delayed reporting (4 to 7 working days) of an unauthorised third-party electronic transaction?",,2024-11 | 2026-05,2,"Rs. 5,000 (site on row 285 said Zero liability for timely reporting — CONFLICT)"
+RBWM-0637,C2.7,case,Topic only: case study on internet banking fraud and customer liability,,2024-11,3,Depends on case; banks liable if security inadequate
+RBWM-0638,C2.7,case,What action must a bank take in a case of a Rs. 70 lakh internet banking fraud?,Rs. 70 lakh fraud,2023-05,2,
+RBWM-0639,C2.7,define,What is the appropriate action for a bank when a customer accidentally withdraws money from the wrong account due to a careless error?,,2023-05,2,Inform the customer and ask for reimbursement
+RBWM-0640,C2.7,figure,What is the customer's liability if an unauthorized third-party electronic transaction is reported to the bank within 3 working days?,Within 3 working days,2026-05,1,Zero liability
+RBWM-0641,C2.7,figure,What is the maximum customer liability for delayed reporting of unauthorised fraud on a credit card with a limit exceeding ₹5 lakh?,Credit card limit > ₹5 lakh,2026-05,1,"₹25,000"
+RBWM-0642,C2.7,figure,What is the maximum limited customer liability for an Overdraft/Cash Credit (OD/CC) account holder reporting an unauthorized third-party electronic fraud within 4 to 7 working days (or after 3 days)?,,2026-05,1,"Rs. 10,000"
+RBWM-0643,C2.7,order,What should a bank's first step be upon receiving a customer complaint about an unauthorized electronic banking transaction (EBT)?,,2023-05,2,Block the customer's account
+RBWM-0644,C2.7,define,"When a customer successfully pays a dealer through a bank for goods and the dealer fails to deliver the goods, what is the bank's liability?",,2023-11,3,The bank is not liable; responsibility lies with the dealer
+RBWM-0645,C2.7,who,Which regulatory body oversees fraud transaction management in banking?,,2024-05,1,
+RBWM-0646,C2.7,topic,Topic only: Distributed Denial of Service (DDoS) attack,,2024-05,1,
+RBWM-0647,C2.7,topic,Topic only: Smishing (SMS phishing),,2024-05,1,
+RBWM-0648,C2.7,topic,Topic only: unauthorized electronic banking transactions,3 questions recalled,2024-11,2,
+RBWM-0649,C3.1,compare,"Which statements accurately distinguish Bank Business Correspondents (BCs) from Business Facilitators (BFs) regarding transaction authority, cost-effectiveness, and mandatory certification?",,2025-05,1,"Statements 1, 3, and 4 are true (BFs cannot conduct financial transactions)"
+RBWM-0650,C3.1,topic,Topic only: Business Correspondent (BC) and Business Facilitator (BF) programs,,2024-05,1,
+RBWM-0651,C3.2,match,Topic only: internal and external delivery sources (match the following),,2026-05,1,
+RBWM-0652,C3.4,define,How is the compensation of Direct Selling Agents (DSAs) primarily determined?,,2025-05,1,Depends on the volume of business sourced
+RBWM-0653,C3.4,who,"If a Direct Selling Agent (DSA) misuses a customer's cheque for an unauthorized withdrawal, who is liable to reimburse the customer?",,2023-05,2,Bank
+RBWM-0654,C3.4,define,What is the primary role of a Direct Selling Agent (DSA) engaged for retail loans and credit cards?,,2023-11,1,To find and generate leads for retail loans and credit cards
+RBWM-0655,C3.4,define,What is the primary role of Direct Selling Agents (DSAs) in the banking sector?,,2023-11,3,Marketing and selling banking products on behalf of banks
+RBWM-0656,C3.4,topic,Topic only: Direct Selling Agents (DSAs),,2024-11,1,
+RBWM-0657,C4.1,define,What is Net Promoter Score (NPS) and how is it calculated?,,2026-05,1,
+RBWM-0658,C4.1,define,What is the main operational objective of Customer Relationship Management (CRM) in retail banking regarding customer data?,,2023-05,1,360-degree view of the customer
+RBWM-0659,C4.1,define,What is the primary goal of implementing a CRM system in a retail bank to improve customer service?,,2023-05,2,Enhancing customer satisfaction
+RBWM-0660,C4.1,define,What is the primary long-term business goal of a bank in Customer Relationship Management (CRM)?,,2026-05,1,Build long-term profitable relationships with customers
+RBWM-0661,C4.1,topic,"Topic only: CRM lifecycle, cross-selling, and upselling",,2026-05,1,
+RBWM-0662,C4.1,topic,Topic only: Customer Life Cycle,,2023-11 | unknown,2,
+RBWM-0663,C4.1,topic,Topic only: Customer Lifetime Value (CLV) concept and formula,,2026-05,1,
+RBWM-0664,C4.1,topic,Topic only: Customer Relationship Management (CRM),2-3 questions recalled,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05,17,
+RBWM-0665,C4.1,topic,Topic only: dimensions of customer relationship,,2026-11,1,
+RBWM-0666,C4.1,topic,Topic only: main purpose of Customer Relationship Management (CRM),,2023-11,2,
+RBWM-0667,C4.1,topic,Topic only: MIS and CRM,,2026-05,1,
+RBWM-0668,C4.3,define,"Which aspect of CRM implementation involves analyzing existing information processes, integrating them into the CRM system, and restructuring them?",,2023-11,1,Information Processes
+RBWM-0669,C4.3,define,"Which features are common capabilities of CRM software (marketing automation, sales force automation, contact center automation, and geolocation services)?",,2023-11,1,"All four features (1, 2, 3, and 4)"
+RBWM-0670,C4.3,define,"Which statements accurately describe Data Mining and Data Warehouses in bank CRM (central repository, learning cycle, and sales/service enhancement)?",,2025-05,1,Statements 2 and 3 only (note: Statement 1 is also standard CRM practice; verify exact textbook wording)
+RBWM-0671,C4.4,topic,Topic only: implementation of CRM in banks,,2026-05,1,
+RBWM-0672,C5.1,define,What type of body was the Banking Codes and Standards Board of India (BCSBI) and what was the nature of its code?,,2023-05,3,Voluntary code of conduct of banks for compliance with promises to retail customers
+RBWM-0673,C5.3,topic,Topic only: Right to Privacy under banking customer service standards,,2023-05,2,
+RBWM-0674,C5.5,who,"After the Reserve Bank of India decided to dissolve the Banking Codes and Standards Board of India (BCSBI), which RBI department acts as the nodal department for BCSBI matters?",,2023-11,1,Consumer Education and Protection Department (CEPD)
+RBWM-0675,C5.5,who,"Following the winding up of BCSBI, which RBI department serves as the nodal department for matters previously handled by BCSBI?",,2025-05,1,Consumer Education and Protection Department (CEPD)
+RBWM-0676,C5.6,figure,"In the BCSBI Code Compliance Rating, what rating category corresponds to a bank score of 75 out of 100?",Score 75 out of 100,2025-05,1,Above average
+RBWM-0677,C5.7,time,After how many days of non-resolution of a complaint by a Regulated Entity (bank) can a customer lodge a complaint under the Reserve Bank – Integrated Ombudsman Scheme?,,2023-05 | 2023-11,2,30 days / after a month
+RBWM-0678,C5.7,define,Can a customer disagreement or dispute arise from both successful and unsuccessful banking transactions?,,2023-05,1,Both successful and unsuccessful transactions
+RBWM-0679,C5.7,define,"Under the Reserve Bank – Integrated Ombudsman Scheme (RB-IOS), 2021, when can a complainant approach the RBI Ombudsman directly (as framed in the recalled MCQ)?",15 days / 30 days in options,2023-11,1,When facing a new issue unrelated to original complaint (NOTE: under RB-IOS a complaint must first be lodged with the RE)
+RBWM-0680,C5.7,define,What is a major function of the RBI's Consumer Education and Protection Department (CEPD)?,,2023-11,1,Administering the Banking Ombudsman Scheme
+RBWM-0681,C5.7,define,What is the main objective of the Reserve Bank – Integrated Ombudsman Scheme introduced by the RBI?,,2023-05,1,To streamline the grievance redressal process
+RBWM-0682,C5.7,define,What is the primary objective of the Reserve Bank of India's Integrated Ombudsman Scheme?,,2023-05,1,To streamline the customer grievance redressal process
+RBWM-0683,C5.7,define,What is the primary role of a Banking Ombudsman in the financial sector?,,2023-11,1,Resolving customer complaints against banks
+RBWM-0684,C5.7,define,What is the role of the Integrated Ombudsman when resolving a customer's dispute with a bank?,,2023-05,2,Facilitate a fair and impartial resolution between the customer and the bank
+RBWM-0685,C5.7,define,What major reform did the Reserve Bank of India introduce in 2021 to strengthen its Ombudsman framework?,2021,2023-05,1,Integrating three erstwhile RBI Ombudsman schemes into the Integrated Ombudsman Scheme
+RBWM-0686,C5.7,incorrect-statement,Which forum does NOT directly redress individual customer grievances (recalled as CEPD)?,,2024-05,1,CEPD
+RBWM-0687,C5.7,define,"Which statements accurately describe customer redressal options under the Banking Ombudsman framework (30-day wait, bank duty to inform, and no unlimited delay)?",30 days,2025-05,1,Statements 1 and 2 only
+RBWM-0688,C5.7,define,"Which statements accurately describe the appellate process under the Integrated Ombudsman Scheme (deficiency in service, ED of CEPD as Appellate Authority, and bar on RE appeal for non-submission of information)?",,2025-05,1,"All three statements (I, II, and III)"
+RBWM-0689,C5.7,define,"Which three earlier RBI Ombudsman schemes (Banking 2006, NBFCs 2018, Digital Transactions 2019) were merged in 2021, and what is the combined scheme called?","2006, 2018, 2019 schemes merged in 2021",2023-05 | 2023-11,2,"Reserve Bank – Integrated Ombudsman Scheme, 2021 (CHANGED? updated to RB-IOS 2026)"
+RBWM-0690,C5.7,who,Who regulates the Reserve Bank – Integrated Ombudsman Scheme?,,2024-11,1,
+RBWM-0691,C5.7,topic,Topic only: Banking Ombudsman and Ombudsman Policy,,2023-05 | 2023-11 | 2024-11,5,
+RBWM-0692,C5.7,topic,Topic only: Consumer Education and Protection Department (CEPD),,2024-05 | 2024-11,2,
+RBWM-0693,C5.7,topic,Topic only: Consumer Protection Act,,2024-05,1,
+RBWM-0694,C5.7,topic,Topic only: RBI Internal Ombudsman Scheme,,2023-05,2,
+RBWM-0695,C5.7,topic,Topic only: Reserve Bank – Integrated Ombudsman Scheme (RB-IOS) 2021,4-5 questions recalled,2023-05 | 2024-05 | 2024-11,6,
+RBWM-0696,C5.7,topic,Topic only: time limit / duration for lodging a complaint with the Banking Ombudsman,,2023-11 | unknown,4,
+RBWM-0697,C6.1,define,How does a Marketing Information System (MKIS) primarily assist a bank?,,2026-05,1,"Collecting, analyzing, and disseminating marketing-related data for decision-making"
+RBWM-0698,C6.1,topic,Topic only: features of a Marketing Information System (MKIS),,2024-11,1,
+RBWM-0699,C6.1,topic,Topic only: Marketing Information System (MKIS) and MIS,,2023-05 | 2023-11 | 2026-05 | 2026-11,10,
+RBWM-0700,C6.2,define,"Which statements accurately describe the Marketing Intelligence System component of MKIS (external happenings, published media sources, and intermediaries/dealers)?",,2023-11,1,"Statements 1, 4, and 5"
+RBWM-0701,C6.9,define,What is a major disadvantage or limitation of employing a Marketing Information System (MKIS)?,,2023-05,1,Gives little emphasis on implementation and control
+RBWM-0702,C6.9,topic,Topic only: limitations of a Marketing Information System (MKIS),,2026-05,1,
+RBWM-0703,D1.1,case,Topic only: wealth management case study,,2025-05 | 2025-11,2,
+RBWM-0704,D1.1,define,What are the major objectives of asset management?,,2023-05,2,
+RBWM-0705,D1.1,define,What does tactical management mean in wealth management?,,2023-05,1,Selecting the appropriate ways to achieve financial strategies
+RBWM-0706,D1.1,define,What is the primary purpose of wealth management?,,2024-11,4,"To preserve, grow, and transfer wealth while achieving financial goals"
+RBWM-0707,D1.1,topic,Topic only: asset management,,2024-05,1,
+RBWM-0708,D1.1,topic,Topic only: wealth management basics and concepts,,2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,16,
+RBWM-0709,D1.3,order,What is the correct sequence of stages in the wealth management process?,,2023-11 | 2026-05,2,Assess current financial situation -> identify goals -> design customized solution -> implement strategies -> monitor results -> review plans
+RBWM-0710,D1.4,incorrect-statement,Which listed option is not a service provided by a wealth management firm?,,2023-05,1,Option D (missing in source)
+RBWM-0711,D1.4,incorrect-statement,Which service does not fall under the wealth management services offered by banks?,,2023-05,2,Retail banking
+RBWM-0712,D1.5,define,"In wealth management, which investment instrument (such as hedge funds) is classified as an Alternative Asset?",,2026-05,1,Hedge Funds
+RBWM-0713,D1.5,define,What is the main objective of issuing Sovereign Gold Bonds (SGBs) in India?,,2023-05,3,To reduce the import of physical gold
+RBWM-0714,D1.5,topic,Topic only: alternative assets,,2024-11,1,
+RBWM-0715,D1.5,topic,Topic only: fine art and wine valuation in wealth management,,2024-11 | 2025-11,3,
+RBWM-0716,D1.5,topic,Topic only: Sovereign Gold Bonds (SGBs),,2023-11,2,
+RBWM-0717,D1.6,define,Are government bonds tax-free or taxable?,,2023-05,2,
+RBWM-0718,D1.6,figure,How is the maturity amount of a sovereign bond determined?,,2024-11,1,
+RBWM-0719,D1.6,define,What action can bondholders take with convertible bonds to gain potential capital appreciation?,,2023-05,2,Convert them into a predetermined number of common shares of the issuing company
+RBWM-0720,D1.6,define,What is the primary purpose of issuing retail bonds?,,2023-05,1,To raise funds for financing general projects
+RBWM-0721,D1.6,compare,What key feature distinguishes convertible bonds from conventional bonds?,,2023-05,2,Convertible bonds can be converted into equity shares of the issuing company
+RBWM-0722,D1.6,topic,Topic only: convertible bonds,,2023-05 | 2024-11 | 2025-05,4,
+RBWM-0723,D1.6,topic,Topic only: Government Securities (G-Sec) bonds,,2024-11 | 2025-05 | 2025-11,4,
+RBWM-0724,D1.6,topic,Topic only: reverse convertible bonds,,2024-11,1,
+RBWM-0725,D1.6,topic,Topic only: zero coupon bonds,,2026-05,1,
+RBWM-0726,D1.7,case,An individual buys a life insurance policy that pays a fixed survival benefit every 5 years while guaranteeing the full sum assured to the family upon untimely death. Which type of insurance policy is this?,Periodic payout every 5 years; full sum assured on death,2025-05,1,Money Back Policy
+RBWM-0727,D1.7,define,Which LIC insurance scheme offers the lowest premium?,,2024-11,1,
+RBWM-0728,D1.7,topic,Topic only: event-based insurance,,2023-05 | 2024-11,3,
+RBWM-0729,D1.7,topic,Topic only: group insurance,,2026-05,1,
+RBWM-0730,D1.8,case,A customer wants a mutual fund that delivers regular income alongside moderate capital appreciation. Which category of mutual fund should be recommended?,,2023-05,2,Hybrid Mutual Fund
+RBWM-0731,D1.8,case,A mid-sized company has surplus working capital for two months and wants returns without sacrificing liquidity. What advantage does a Money Market Mutual Fund (MMMF) offer?,Investment horizon: 2 months,2025-05,1,Better returns than idle cash or a savings account with high liquidity
+RBWM-0732,D1.8,compare,What is the main difference between open-ended and closed-ended mutual funds?,,2023-05 | 2024-11,2,"Claimed: open-ended sold only on stock exchange and closed-ended via AMC (note: site answer appears inverted; actually open-ended via AMC, closed-ended listed on exchange)"
+RBWM-0733,D1.8,time,What is the statutory lock-in period for Equity Linked Savings Schemes (ELSS)?,,2023-11,1,3 years
+RBWM-0734,D1.8,define,Which mutual fund scheme has no lock-in period?,,2024-11,1,
+RBWM-0735,D1.8,compare,Why do investors frequently prefer mutual funds over directly trading individual stocks?,,2023-05,2,Lower risk through diversification in mutual funds
+RBWM-0736,D1.8,topic,Topic only: close-ended mutual fund schemes,,2023-11,2,
+RBWM-0737,D1.8,topic,Topic only: diversified portfolio mutual fund schemes,,2024-11,2,
+RBWM-0738,D1.8,topic,Topic only: Equity Linked Savings Scheme (ELSS),,2023-11 | 2026-05,3,
+RBWM-0739,D1.8,topic,Topic only: interval mutual funds,,2023-05,2,
+RBWM-0740,D1.8,topic,Topic only: mutual funds and mutual fund services,,2023-05 | 2023-11 | 2024-05 | 2024-11,10,
+RBWM-0741,D1.8,topic,Topic only: sectoral mutual funds,,2024-11,1,
+RBWM-0742,D1.8,topic,Topic only: Systematic Investment Plan (SIP),,2024-05,2,
+RBWM-0743,D1.9,compare,How do Real Estate Investment Trusts (REITs) differ from Real Estate Funds?,,2025-05,1,"Both invest in real estate, but REITs are entities that directly own and operate income-generating real estate for regular distribution"
+RBWM-0744,D1.12,who,"If an account holder has registered a nominee for a bank account but left no instructions for heirs in a Will, to whom does the bank pay the balance?",,2023-11,1,The nominee
+RBWM-0745,D1.12,define,What is the primary purpose of executing a Will?,,2023-11,1,To prevent conflicts within the family over asset distribution
+RBWM-0746,D1.12,topic,Topic only: Power of Attorney in estate and succession planning,,2026-05,1,
+RBWM-0747,D1.12,topic,"Topic only: succession planning covering nomination, Will, and Power of Attorney",,2026-05,1,
+RBWM-0748,D1.12,topic,Topic only: Will writing,,2023-11 | 2026-05,3,
+RBWM-0749,D1.14,sum,"Using the Rule of 115, how many years will it take for money to triple at an annual interest rate of 10%?",Rule of 115; rate: 10% p.a.,2026-05,1,11.5 years
+RBWM-0750,D1.14,sum,"Using the Rule of 115, how many years will it take for money to triple at an annual interest rate of 5%?",Rule of 115; rate: 5% p.a.,2026-05,1,23 years
+RBWM-0751,D1.14,sum,"Using the Rule of 144, at what annual interest rate will an investment quadruple in 12 years?",Rule of 144; multiplier: 4x; time: 12 years,2026-05,1,12%
+RBWM-0752,D1.14,sum,"Using the Rule of 72, approximately how many years will it take for money to double at an interest rate of 9% per annum?",Rule of 72; rate: 9% p.a.,2026-05,2,8 years
+RBWM-0753,D1.14,topic,Topic only: financial planning concepts,,2025-05 | 2025-11,2,
+RBWM-0754,D1.16,define,What term describes specialised retail banking focused on a niche segment of high-net-worth individuals (HNIs)?,,2023-11,1,Private banking
+RBWM-0755,D1.17,define,What is a key benefit of wealth management for individual investors?,,2023-05,1,Systematically creating and growing their financial corpus
+RBWM-0756,D2.1,define,What is the primary purpose of professional investment management?,,2023-11,1,To coordinate a client's investment portfolio with other assets and life goals
+RBWM-0757,D2.1,topic,Topic only: convertible shares,,2024-11,1,
+RBWM-0758,D2.1,topic,Topic only: investment management,,2023-11,2,
+RBWM-0759,D2.1,topic,Topic only: types of investment risk,,2026-05,1,
+RBWM-0760,D2.2,define,What does investment management primarily involve?,,2025-05,1,"Handling financial assets and other investments, including devising acquisition and disposal strategies"
+RBWM-0761,D2.2,topic,Topic only: investment planning,,2025-05 | 2025-11,2,
+RBWM-0762,D2.2,topic,Topic only: investment products,,2025-11,1,
+RBWM-0763,D2.2,topic,"Topic only: investor risk profiling (conservative, moderate, and aggressive investor types)",,2026-05,1,
+RBWM-0764,D2.2,topic,Topic only: risk versus return in investing,,2025-05 | 2025-11,2,
+RBWM-0765,D2.4,figure,"In a public issue underwriting arrangement, how many unsold shares is the underwriter required to subscribe to?",,2024-11,1,
+RBWM-0766,D2.4,figure,"What are the minimum listing requirements for new companies in terms of post-issue paid-up capital, issue size, and market capitalization?",,2023-11,1,"Rs 10 crore post-issue paid-up capital for IPOs (Rs 3 crore for FPOs), minimum issue size Rs 10 crore, minimum market capitalization Rs 25 crore"
+RBWM-0767,D2.4,topic,Topic only: investment banking,,2024-05 | 2024-11 | 2025-05,3,
+RBWM-0768,D2.4,topic,Topic only: merchant banking,,2024-05,1,
+RBWM-0769,D2.5,case,A corporation needs a substantial sum for a major expansion while minimizing the cost of capital and avoiding ownership dilution. Which financing option should its investment banker recommend?,,2023-05,2,Issuing convertible bonds | Taking a fixed-interest bank loan CONFLICT
+RBWM-0770,D2.5,who,Which entity facilitates mergers and acquisitions advisory for corporations?,,2024-11,1,Investment banking
+RBWM-0771,D2.6,topic,Topic only: middle office functions in an investment bank,,2023-11,2,
+RBWM-0772,D2.8,case,How should an investment manager construct a portfolio for a high-net-worth individual who prefers investments aligned with social and environmental values?,,2023-05,1,Invest in businesses with a proven track record of social and environmental responsibility
+RBWM-0773,D2.8,case,Topic only: portfolio management case study,,2026-05,1,
+RBWM-0774,D2.8,define,What does effective portfolio management primarily depend on regarding asset mix?,,2023-05,1,Long-term mix of assets
+RBWM-0775,D2.8,incorrect-statement,Which statement is not true regarding portfolio management?,,2024-05,1,
+RBWM-0776,D2.8,who,Who are the primary target clients for Portfolio Management Services (PMS)?,,2023-11,1,High Net-worth Individual (HNI) clients
+RBWM-0777,D2.8,topic,Topic only: portfolio management and Portfolio Management Services (PMS),,2023-11 | 2024-05 | 2024-11 | 2025-05 | 2026-05 | 2026-11 | unknown,13,Portfolio Management Services
+RBWM-0778,D2.9,define,"To build a balanced portfolio, what must investors strike between risk and reward, and how does higher risk relate to potential returns?",,2023-05,2,Trade-off; higher risk may yield higher potential returns
+RBWM-0779,D2.9,define,What is one of the ultimate goals of a portfolio manager?,,2023-11,1,Maximizing expected return within an appropriate level of risk exposure
+RBWM-0780,D2.9,define,What is the fundamental trade-off in portfolio management?,,2023-05,4,Risk vs. Reward
+RBWM-0781,D2.10,define,Evaluate the assertion that diversification reduces risk in portfolio management because it spreads investments across different asset classes.,,2023-05,2,"Both assertion and reason are true, and the reason correctly explains the assertion"
+RBWM-0782,D2.10,define,"Evaluate three statements on portfolio management: higher risk corresponds to higher potential returns, diversification reduces risk across varied assets, and the Sharpe ratio measures risk-adjusted return.",,2023-05,2,All three statements are correct
+RBWM-0783,D2.10,define,"In portfolio management, how does diversification reduce overall portfolio risk?",,2023-05,2,By spreading investments across different assets
+RBWM-0784,D2.10,incorrect-statement,Which listed item is not a key element of Portfolio Management Services (PMS)?,,2023-11,2,
+RBWM-0785,D2.10,define,Why is portfolio rebalancing carried out at regular intervals?,,2023-11,1,To reinstate the original asset mix when market movements alter it
+RBWM-0786,D2.10,topic,Topic only: key elements of portfolio management,,2026-05,1,
+RBWM-0787,D2.11,compare,How does portfolio management differ from investment banking?,,2024-05,2,
+RBWM-0788,D2.12,case,A high-net-worth client wants an ethical portfolio aligned with environmental and social values. How should the portfolio manager construct the portfolio?,,2023-05,1,Invest in companies with a strong track record of environmental and social responsibility
+RBWM-0789,D2.12,figure,What is the minimum net worth requirement mandated by SEBI for a portfolio manager?,,2023-11,1,Rs 5 crore
+RBWM-0790,D2.12,topic,Topic only: role of a portfolio manager,,2024-11,1,
+RBWM-0791,D2.13,define,Why is an exit load charged to investors in mutual funds and portfolio management services?,,2023-05,2,To discourage short-term redemptions or investments
+RBWM-0792,D2.14,topic,Topic only: discretionary power of an investment or portfolio manager,,2023-05,2,
+RBWM-0793,D2.14,topic,Topic only: non-discretionary portfolio management strategy,,2024-11,3,Compulsory investments such as retirement funds (note: site answer appears off-topic for non-discretionary PMS)
+RBWM-0794,D2.18,define,"Identify the correct statements regarding SEBI rules, fee structure, and target investors for Portfolio Management Services (PMS).",Minimum investment: Rs 50 lakh; management fee: 2% to 2.5%,2025-05,1,"Statements 1, 3, and 4 are correct (Rs 50 lakh minimum, 2%-2.5% management fee, optional performance-linked fee above hurdle rate)"
+RBWM-0795,D2.18,figure,What is the minimum investment corpus mandated by SEBI to avail Portfolio Management Services (PMS) in India?,,2023-11 | 2026-05,2,Rs 50 lakh
+RBWM-0796,D2.18,who,Which regulatory body governs Portfolio Management Services (PMS) in India?,,2026-05,1,SEBI
+RBWM-0797,D3.1,define,Which taxes in India were not subsumed or replaced by the Goods and Services Tax (GST)?,,2024-05,1,
+RBWM-0798,D3.1,topic,Topic only: basics of tax planning,,2024-05 | 2025-05 | 2025-11,3,
+RBWM-0799,D3.1,topic,Topic only: Goods and Services Tax (GST),,2026-05,1,
+RBWM-0800,D3.1,topic,Topic only: income tax overview,,2024-05,1,
+RBWM-0801,D3.3,define,Why does an Income Tax Return (ITR) form specify an Assessment Year rather than only the Financial Year?,,2023-11,2,
+RBWM-0802,D3.6,case,An Indian citizen stayed in India for 185 days during FY 2023-24 and for a total of 400 days across the preceding four financial years. What is his residential status for income tax purposes?,Current FY stay: 185 days; preceding 4 years stay: 400 days,2025-05,1,Resident but Not Ordinarily Resident (RNOR)
+RBWM-0803,D3.6,define,"How is income earned or accrued in India by a non-resident taxed under the Income-tax Act, 1961?",,2024-11,2,Section 5 applies; non-resident income earned or accrued in India is taxable in India
+RBWM-0804,D3.6,figure,What portion of salary income is non-taxable for a Non-Resident Indian (NRI)?,,2024-05,1,
+RBWM-0805,D3.6,topic,Topic only: Resident but Not Ordinarily Resident (RNOR) status under income tax,,2026-11,1,
+RBWM-0806,D3.7,define,"What are the different categories of 'Person' recognized under the Income-tax Act, 1961?",,2024-05,1,
+RBWM-0807,D3.7,define,What is the alphanumeric structure of a Tax Deduction and Collection Account Number (TAN)?,,2024-05,1,
+RBWM-0808,D3.7,define,"Which section of the Income-tax Act, 1961 defines 'Person' (including Individual, HUF, and Association of Persons)?",,2023-11 | 2024-05 | unknown,10,Section 2(31)
+RBWM-0809,D3.7,topic,"Topic only: Income-tax Act, 1961",,2024-11,1,
+RBWM-0810,D3.7,topic,Topic only: PAN and TAN cards,,2024-05,1,
+RBWM-0811,D3.8,case,A self-employed architect earned Rs 15 lakh from professional services and Rs 1 lakh as a partner's salary from a partnership firm. Under which head of income is this total income taxed?,Professional fees: Rs 15 lakh; partner's salary: Rs 1 lakh,2025-05,1,Profits and Gains from Business or Profession
+RBWM-0812,D3.8,define,Which section of the Income-tax Act governs the taxability of gifts received by an individual from a relative?,,2023-05,2,Section 56(2)(vii) CHANGED?
+RBWM-0813,D3.8,define,"Which section of the Income-tax Act, 1961 governs the head 'Income from Other Sources'?",,2024-05,2,Section 56
+RBWM-0814,D3.8,topic,Topic only: Children Education Allowance exemption under salary income,,2024-11,1,
+RBWM-0815,D3.8,topic,Topic only: income tax treatment of gifts received,,2023-05,2,
+RBWM-0816,D3.9,figure,How was the highest surcharge rate on total income of Rs 5 crore and above revised under the New Tax Regime?,Income threshold: Rs 5 crore and above,2023-11,1,Reduced from 37% to 25%
+RBWM-0817,D3.9,figure,What is the basic exemption limit (minimum taxable income) for individual residents below 60 years of age?,,2024-11,1,Rs 2.5 lakh (old regime) CHANGED?
+RBWM-0818,D3.9,topic,Topic only: categories of individual income taxpayers,,2024-05,1,
+RBWM-0819,D3.9,topic,Topic only: income tax slabs and rules for senior citizens,,2024-05 | 2024-11,2,
+RBWM-0820,D3.9,topic,Topic only: individual income tax,,2024-11,1,
+RBWM-0821,D3.10,define,Which deductions are permitted or disallowed under the New Tax Regime?,,2024-11,1,
+RBWM-0822,D3.10,topic,Topic only: New Tax Regime,,2026-05,1,
+RBWM-0823,D3.12,define,What is corporate tax?,,2023-05,1,A tax levied on the profits generated by corporations
+RBWM-0824,D3.12,figure,What is the income tax rate applicable to a foreign company in India?,,2024-11,1,CHANGED?
+RBWM-0825,D3.13,define,Under which section of the Income-tax Act do Equity Linked Savings Scheme (ELSS) mutual funds qualify for tax deduction?,,2026-05,1,Section 80C
+RBWM-0826,D3.13,figure,What is the maximum deduction allowed under Section 80C of the Income-tax Act?,,2026-05,2,"Rs 1,50,000"
+RBWM-0827,D3.13,figure,What is the maximum deduction limit for health insurance premium paid for self (non-senior citizen) under Section 80D of the Income-tax Act?,,2023-05 | 2024-11,3,"Rs 25,000"
+RBWM-0828,D3.13,figure,What is the maximum deduction limit for preventive health check-ups under Section 80D?,,2023-05,2,
+RBWM-0829,D3.13,figure,What is the maximum deduction limit for Unit Linked Insurance Plans (ULIPs) under Section 80C?,,2023-05,1,"Rs 1,50,000"
+RBWM-0830,D3.13,figure,What percentage of the Sukanya Samriddhi Yojana corpus may be withdrawn when the girl child turns 18 years old?,age 18 years,2026-05,1,50%
+RBWM-0831,D3.13,define,Which deduction is provided under Section 80E of the Income Tax Act?,,2026-05,1,Interest paid on an education loan
+RBWM-0832,D3.13,topic,Topic only: Section 80C deductions under the Income-tax Act,,2026-05,3,
+RBWM-0833,D3.13,topic,Topic only: Section 80D health insurance tax benefit,,2026-05,1,
+RBWM-0834,D3.13,topic,Topic only: Section 80TTB deduction for senior citizens,,2024-11,1,
+RBWM-0835,D3.13,topic,Topic only: tax planning deductions and limits under Sections 80C and 80D,,2026-05,1,
+RBWM-0836,D3.14,case,An individual creates a testamentary trust via a Will exclusively to support his disabled son. How is the income of this trust taxed?,,2025-05,1,Taxed at slab rates applicable to individuals
+RBWM-0837,D3.15,case,A taxpayer sold a residential property on 1 January 2024 for a long-term capital gain of Rs 40 lakh and reinvested the entire Rs 40 lakh in specified bonds on 25 April 2024. Is he eligible for exemption under Section 54EC?,Sale date: 1 Jan 2024; LTCG: Rs 40 lakh; bond investment: Rs 40 lakh on 25 Apr 2024,2025-05,1,"Yes, because the reinvestment was made within 6 months of transfer"
+RBWM-0838,D3.15,sum,"An assessee spent Rs 2,50,000 on improving a capital asset in FY 2015-16 and sold the asset in FY 2020-21. What is the approximate indexed cost of improvement?","Cost of improvement: Rs 2,50,000; improvement FY: 2015-16; sale FY: 2020-21",2025-05,1,"Rs 2,98,031"
+RBWM-0839,D3.15,sum,An investor bought shares for Rs 1 lakh and sold them after 2 years for Rs 3 lakh. Calculate the capital gain.,Purchase price: Rs 1 lakh; sale price: Rs 3 lakh; holding period: 2 years,2024-05,1,
+RBWM-0840,D3.15,define,How is the indexed cost of acquisition calculated for long-term capital gains?,,2024-11,1,
+RBWM-0841,D3.15,sum,Topic only: inflation-adjusted numerical problems in capital gains,,2026-05,1,
+RBWM-0842,D3.15,define,What are the long-term capital gain tax rules and theoretical concepts?,,2024-11,2,CHANGED?
+RBWM-0843,D3.15,define,What factors influence indexation in capital gains taxation?,,2026-11,2,
+RBWM-0844,D3.15,define,What is the formula for calculating Short-Term Capital Gain (STCG)?,,2023-05 | 2024-11,3,
+RBWM-0845,D3.15,figure,What is the Long-Term Capital Gains (LTCG) tax rate above the exemption threshold?,,2024-05,1,20% on gains exceeding Rs 1 lakh CHANGED?
+RBWM-0846,D3.15,figure,What is the Long-Term Capital Gains (LTCG) tax rate without indexation and what is the holding period threshold for Short-Term Capital Gains (STCG)?,,2026-11,1,CHANGED?
+RBWM-0847,D3.15,define,What is the role of the Cost Inflation Index (CII) when computing capital gains with indexation?,,2026-05,1,To adjust the purchase cost of the asset for inflation CHANGED?
+RBWM-0848,D3.15,define,What type of capital gain qualifies for exemption under Section 54EC of the Income-tax Act?,,2025-05,1,Long-term capital gain arising on transfer of any capital asset CHANGED?
+RBWM-0849,D3.15,topic,Topic only: capital gains exemption under Section 54,,2026-05,1,
+RBWM-0850,D3.15,topic,Topic only: capital gains exemption under Section 54B,,2026-11,2,
+RBWM-0851,D3.15,topic,Topic only: capital gains exemption under Section 54F,,2026-05,1,
+RBWM-0852,D3.15,topic,Topic only: capital gains tax and numericals,,2023-05 | 2023-11 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-11,12,
+RBWM-0853,D3.15,topic,Topic only: capital gains taxation of agricultural land.,,2026-11,2,
+RBWM-0854,D3.15,topic,Topic only: Cost Inflation Index (CII) and indexation in capital gains,,2024-11 | 2025-05 | 2026-05 | 2026-11,16,
+RBWM-0855,D3.15,topic,Topic only: long-term capital gain,,2024-11,1,
+RBWM-0856,D3.15,topic,Topic only: Long-Term Capital Gains (LTCG),,2023-05,2,
+RBWM-0857,D3.15,topic,Topic only: Long-Term Capital Gains (LTCG) on property value,,2026-05,2,
+RBWM-0858,D3.15,topic,Topic only: short-term capital gain calculation formula,,2024-11,1,
+RBWM-0859,D3.15,topic,Topic only: Short-Term Capital Gains (STCG),,2024-05 | 2026-11,4,
+RBWM-0860,D4.2,define,Which type of mutual fund invests across multiple asset classes?,,2024-11,2,Diversified Mutual Fund / Asset Allocation Fund
+RBWM-0861,D4.2,topic,Topic only: mutual fund distribution by banks.,,2025-05 | 2025-11,2,
+RBWM-0862,D4.2,topic,"Topic only: mutual fund NAV calculation, fund types (equity, debt, hybrid), and SIP versus lumpsum investing.",,2026-05,1,
+RBWM-0863,D4.2,topic,Topic only: mutual funds (overview and general concepts).,,2025-05 | 2025-11,7,
+RBWM-0864,D4.3,case,A customer wants health insurance for herself and her husband aged over 60 years; should she choose a family floater policy or an individual/general policy?,husband age > 60 years,2026-05,1,
+RBWM-0865,D4.3,time,Topic only: timeline for settling an insurance death claim.,,2026-05,1,
+RBWM-0866,D4.3,define,What type of insurance is general insurance classified as?,,2024-05,1,Event-based insurance
+RBWM-0867,D4.3,incorrect-statement,Which statements are true regarding RBI eligibility norms for banks conducting insurance business with risk participation through a subsidiary or joint venture?,"net worth Rs 1,000 crore; minimum investment Rs 500 crore; net NPA 5%",2025-05,1,"Must form a subsidiary/JV; bank net worth Rs 1,000 crore (note: RBI net NPA ceiling is <= 3%, not min 5%)"
+RBWM-0868,D4.3,who,Who is eligible to undertake insurance business and credit card business among banks?,,2023-11 | unknown,2,
+RBWM-0869,D4.3,topic,Topic only: group insurance (including case study).,,2026-05,2,
+RBWM-0870,D4.3,topic,Topic only: house building / home insurance.,,2026-11,2,
+RBWM-0871,D4.3,topic,Topic only: insurance and insurance products (general overview).,,2025-05 | 2026-05,2,
+RBWM-0872,D4.3,topic,Topic only: insurance business distributed by banks,,2023-11,2,
+RBWM-0873,D4.3,topic,Topic only: insurance death claim.,,2026-05,1,
+RBWM-0874,D4.3,topic,"Topic only: life insurance concepts including term versus endowment plans, ULIPs, and premium calculation.",,2026-05,1,
+RBWM-0875,D4.3,topic,Topic only: standard health insurance case study and medical/senior citizen insurance products.,,2025-11 | 2026-05,2,
+RBWM-0876,D4.3,topic,Topic only: term insurance.,,2026-11,1,
+RBWM-0877,D4.3,topic,Topic only: Unit Linked Insurance Plans (ULIPs).,,2025-05 | 2025-11,3,
+RBWM-0878,D4.4,case,"If a subscriber enrolls in PMJJBY on 1 May and dies of a natural cause (such as dengue) within 30 days on 23 May, is the death claim payable?",enrolled 1 May; died 23 May (within 30-day lien period),2024-11 | 2025-11,2,
+RBWM-0879,D4.4,define,Topic only: eligibility criteria under Pradhan Mantri Suraksha Bima Yojana (PMSBY).,,2024-11,1,
+RBWM-0880,D4.4,define,"What are the NRI eligibility rules under PMSBY and PMJJBY, and the guidelines regarding premium auto-debit without customer consent?",,2024-05 | 2026-11,2,
+RBWM-0881,D4.4,figure,What is the annual premium payable under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?,,2024-11 | 2026-05,2,Rs 436
+RBWM-0882,D4.4,figure,What is the approximate annual rate of return offered under the Pradhan Mantri Vaya Vandana Yojana (PMVVY)?,,2026-05,1,8.3% CHANGED? (scheme closed 31 Mar 2023; final rate was 7.40% p.a. payable monthly)
+RBWM-0883,D4.4,figure,What is the eligible entry age range for enrolling in Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?,,2026-05,1,18 to 50 years
+RBWM-0884,D4.4,define,What type of scheme is the Pradhan Mantri Suraksha Bima Yojana (PMSBY)?,,2023-05,1,An accident insurance scheme
+RBWM-0885,D4.4,who,Which regulatory authority regulates the Atal Pension Yojana (APY)?,,2024-11,1,
+RBWM-0886,D4.4,topic,Topic only: Atal Pension Yojana (APY).,,2023-05,2,
+RBWM-0887,D4.4,topic,Topic only: Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY).,,2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,13,
+RBWM-0888,D4.4,topic,Topic only: Pradhan Mantri Suraksha Bima Yojana (PMSBY).,,2023-05 | 2024-05 | 2025-05 | 2025-11 | 2026-11,7,
+RBWM-0889,D4.4,topic,Topic only: Pradhan Mantri Vaya Vandana Yojana (PMVVY).,,2026-05,3,
+RBWM-0890,D4.5,who,What role do internal customers (bank staff) play in the cross-selling process?,,2025-05,1,Selling and communicating product relevance to target customers
+RBWM-0891,D4.6,define,"Can a demat account be opened in the name of a minor, and what rules govern it?",,2023-11,2,
+RBWM-0892,D4.6,define,What is a minor's role in operating a Demat account?,,2023-11,1,Minor cannot operate it; operated solely by the guardian
+RBWM-0893,D4.7,who,Who are the primary clients targeted by Portfolio Management Services (PMS)?,,2023-11,1,High net worth individuals (HNIs) and institutional entities
+RBWM-0894,D4.8,figure,Topic only: factoring credit limit.,,2024-05,1,
+RBWM-0895,D4.8,define,What are the main objectives and advantages of the TReDS platform for MSME working capital management?,,2023-05 | 2025-05,3,"Discounting/promptly encashing trade receivables, reducing credit risk, quicker payments"
+RBWM-0896,D4.8,topic,Topic only: factoring.,,2026-05,1,
+RBWM-0897,D4.9,define,How is the issue/nominal value of a Sovereign Gold Bond (SGB) determined?,simple average closing price of 999 purity gold over last 3 working days,2025-05,1,"Simple average of closing price of gold three working days prior to issuance (note: 999 purity / 99.9%, not 99%)"
+RBWM-0898,D4.9,incorrect-statement,Identify which entity among the given options is NOT a financial intermediary.,,2023-11,2,
+RBWM-0899,D4.9,define,What is the main objective of issuing Sovereign Gold Bonds (SGBs) in India?,,2023-05,1,To reduce the import of physical gold
+RBWM-0900,D4.9,topic,Topic only: para-banking activities and non-banking financial services offered by banks.,,2024-11 | 2025-05 | 2026-05 | 2026-11,5,
+RBWM-0901,D5.1,define,What are the two core aspects around which the loan origination process revolves?,,2025-05,1,Critical appraisal of creditworthiness and analysis of risk in lending
+RBWM-0902,D5.2,define,What is the full form of PROPGATE?,,2026-05,1,
+RBWM-0903,D5.5,define,What applicant and property information must banks gather while appraising a housing loan against immovable property?,,2023-11,1,"Existing income & source, land/building details, expected income continuity, and existing/proposed repayment obligations"
+RBWM-0904,D5.5,figure,What is the maximum RBI-prescribed Loan-to-Value (LTV) ratio for a home loan above Rs 75 lakh?,home loan Rs 75 lakh,2024-11,1,
+RBWM-0905,D5.5,case,"When a borrower offers inherited land valued at Rs 1 crore with pending tax dues and preliminary checks show a discrepancy, what step must the bank take on the valuer's report?",claimed value Rs 1 crore,2025-05,1,Cross-check the valuation through independent inquiries
+RBWM-0906,D5.5,incorrect-statement,Which factor is NOT typically a parameter in an annual credit rating review of a borrower?,,2025-05,1,Borrower's age and marital status
+RBWM-0907,D5.5,topic,Topic only: credit appraisal process for retail loans.,,2026-11,2,
+RBWM-0908,D5.5,topic,Topic only: Fixed Obligation to Income Ratio (FOIR) in retail loan appraisal.,,2026-11,1,
+RBWM-0909,D5.5,topic,"Topic only: home loan appraisal covering LTV ratio, loan eligibility calculation, and floating versus fixed interest rates.",,2026-05,1,
+RBWM-0910,D5.5,topic,Topic only: home loan eligibility criteria,,2024-11 | 2026-05,2,
+RBWM-0911,D5.5,topic,Topic only: Loan-to-Value (LTV) ratio in retail and housing loans.,,2025-05 | 2025-11 | 2026-05 | 2026-11,6,
+RBWM-0912,D5.7,compare,What is the primary distinction between a Special Power of Attorney and a General Power of Attorney?,,2025-05,1,Special POA authorises a specific act/transaction; General POA authorises broad representation across multiple acts
+RBWM-0913,D5.7,topic,Topic only: home loan documentation,,2025-05 | 2025-11,2,
+RBWM-0914,D5.7,topic,Topic only: Power of Attorney (PoA) in housing loans,,2024-11,1,
+RBWM-0915,D5.8,time,What is the limitation period for filing a suit for foreclosure of a mortgage?,,2025-05,1,30 years from the day the mortgage money becomes due
+RBWM-0916,D5.8,define,Which two specific letters are required during appraisal/documentation for a housing loan secured by an equitable mortgage?,,2025-05,1,Equitable Mortgage intent letter and Equitable Mortgage confirmation letter
+RBWM-0917,D5.8,topic,Topic only: equitable mortgage (mortgage by deposit of title deeds).,,2024-11 | 2025-05 | 2026-05,5,
+RBWM-0918,D5.8,topic,Topic only: mortgages (general and deep concepts).,,2025-05 | 2026-05,3,
+RBWM-0919,D5.8,topic,Topic only: pari passu charge on mortgaged/charged assets.,,2026-11,2,
+RBWM-0920,D5.8,topic,Topic only: simple mortgage.,,2025-05,1,
+RBWM-0921,D5.9,time,Within how many months from its date of execution must a Deed of Simple or Registered Mortgage be presented for registration?,,2025-05,1,One month (claimed) CONFLICT/CHANGED? Registration Act s. 23 allows 4 months from execution
+RBWM-0922,D5.12,who,Under which statute has CERSAI been established?,,2025-05 | 2026-05,2,"SARFAESI Act, 2002"
+RBWM-0923,D5.12,define,What is the full form of CERSAI?,,2024-11 | 2025-11,2,
+RBWM-0924,D5.12,define,What is the process and fee rule for late registration of a security interest with CERSAI?,,2024-11 | 2025-11,2,
+RBWM-0925,D5.12,define,Which types of mortgages and security interests are registered with CERSAI?,,2024-11,1,
+RBWM-0926,D5.12,topic,Topic only: Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI).,,2024-05 | 2025-05 | 2025-11,4,
+RBWM-0927,D5.12,topic,Topic only: registration of receivable/factoring charges with CERSAI.,,2026-05,1,
+RBWM-0928,D6.1,define,What eligibility conditions must a taxpayer satisfy to claim the housing loan interest deduction under Section 80EE?,property value <= Rs 50 lakh; loan <= Rs 35 lakh,2025-05,1,Available only to first-time home buyers
+RBWM-0929,D6.1,figure,What happens to the Section 24(b) housing loan interest deduction if construction of the house is not completed within 5 years?,5 years construction limit,2026-05,1,
+RBWM-0930,D6.1,figure,What is the maximum annual deduction allowed for interest paid on a self-occupied home loan under Section 24(b) of the Income Tax Act?,,2023-11 | 2026-05,2,"Rs. 2,00,000"
+RBWM-0931,D6.1,define,"What rules govern the sharing of income tax benefits (Sections 80C, 24(b), and 80EE) among co-owners/co-applicants in a joint home loan?",₹1.50 lakh u/s 80C; ₹2 lakh u/s 24(b),2023-11,1,Distributed in proportion to ownership share; house must be jointly owned; each co-applicant can claim up to ₹1.50 lakh (80C) and ₹2 lakh (24)
+RBWM-0932,D6.1,topic,Topic only: Section 24 deduction for interest on housing loan.,,2024-11,1,
+RBWM-0933,D6.1,topic,Topic only: Section 80EE deduction on home loan interest.,,2026-05,1,
+RBWM-0934,D6.1,topic,Topic only: taxation of income from let-out house property and Section 80EE deduction.,,2026-11,1,
+RBWM-0935,D7.2,sum,"A borrower takes a Rs 25,000 loan at 8% p.a. and invests Rs 10,000 in a mutual fund at 5% p.a., both for 15 years; using Rules 72, 115, and 144, find the loan value and investment value after 15 years.","loan Rs 25,000 at 8%; MF Rs 10,000 at 5%; n = 15 years",2025-11,2,
+RBWM-0936,D7.2,sum,"A customer buys a home for Rs 45.60 lakh that can be sold for Rs 55 lakh after 1 year, while a mutual fund yields 8% p.a.; which investment option should be advised?",home buy Rs 45.60 lakh; 1-yr sell Rs 55 lakh; MF return 8%,2025-11,1,
+RBWM-0937,D7.2,sum,A person can sell property today for Rs 57.50 lakh or after 1 year for Rs 70 lakh versus investing the proceeds in a mutual fund; compare the returns.,current price Rs 57.50 lakh; 1-yr price Rs 70 lakh,2025-11,1,
+RBWM-0938,D7.2,sum,"A property owner can sell a property today for Rs 57.50 lakh and invest the proceeds in a mutual fund earning 8% per annum, or hold the property for one year when it is expected to be worth Rs 70 lakh. Which option yields the higher value after one year?",Current sale value: Rs 57.50 lakh; expected value after 1 year: Rs 70 lakh; MF return: 8% p.a.,2024-11,1,
+RBWM-0939,D7.2,sum,"Calculate the future value after 15 years of a Rs 25,000 loan compounding at 8% per annum and a Rs 10,000 mutual fund investment compounding at 5% per annum.","Loan: Rs 25,000 at 8% p.a. for 15 years; MF investment: Rs 10,000 at 5% p.a. for 15 years",2024-11,1,
+RBWM-0940,D7.2,sum,"Calculate the future value of Rs 10,000 invested at 10% per annum compound interest for 3 years.","P = Rs 10,000; r = 10% p.a.; n = 3 years",2026-05,1,"Rs 13,310"
+RBWM-0941,D7.2,sum,"Calculate the maturity amount for Rs 10,00,000 invested at 8% per annum compounded annually for 6 years.","P = Rs 10,00,000; r = 8% p.a.; n = 6 years",2023-11,1,"Rs 15,86,874.32"
+RBWM-0942,D7.2,sum,"Calculate the present value of Rs 1,21,000 receivable after 2 years discounted at 10% per annum.","FV = Rs 1,21,000; r = 10% p.a.; n = 2 years",2026-05,1,"Rs 1,00,000"
+RBWM-0943,D7.2,sum,"Calculate the present value of Rs 1,33,100 receivable after 3 years discounted at 10% per annum.","FV = Rs 1,33,100; r = 10% p.a.; n = 3 years",2026-05,1,"Rs 1,00,000"
+RBWM-0944,D7.2,sum,"Calculate the present value of Rs 1,50,000 to be accumulated in 5 years at an annual return of 10%.","FV = Rs 1,50,000; r = 10% p.a.; n = 5 years",2025-05,1,"Rs 93,167.70"
+RBWM-0945,D7.2,sum,"Calculate the time required for Rs 1,00,000 to grow to Rs 1,06,000 at 6% annual compound interest.","P = Rs 1,00,000; A = Rs 1,06,000; r = 6% p.a.",2026-11,1,
+RBWM-0946,D7.2,case,Topic only: compound interest on a Fixed Deposit (case study).,,2026-11,2,
+RBWM-0947,D7.2,figure,"Under the Rule of 144, an investment grows to how many times its original amount?",,2026-05,1,4 times
+RBWM-0948,D7.2,sum,"Using the Rule of 115 at an annual rate of return of 8%, in how many years will an investment triple (become 3 times)?",RoI = 8%; Rule of 115; target = 3 times,2024-11,1,
+RBWM-0949,D7.2,sum,"Using the Rule of 72 at an annual rate of return of 5%, in how many years will an investment double (become 2 times)?",RoI = 5%; Rule of 72; target = 2 times,2024-11,1,
+RBWM-0950,D7.2,define,"What underlying financial concept do the Rules of 72, 115, and 144 illustrate?",,2023-11,1,The power of compound interest
+RBWM-0951,D7.2,topic,Topic only: annual effective interest rate and annual rate yield formula.,,2023-11 | 2026-05 | unknown,3,
+RBWM-0952,D7.2,topic,Topic only: annuities and annuity calculation formulas.,,2024-11 | 2025-05 | 2026-05 | 2026-11,7,
+RBWM-0953,D7.2,topic,Topic only: annuity due.,,2026-11,2,
+RBWM-0954,D7.2,topic,Topic only: compound interest (general concept and 2-mark numericals).,,2023-11 | 2026-05 | 2026-11 | unknown,7,
+RBWM-0955,D7.2,topic,"Topic only: Future Value (FV), FV formula, and Future Value Factor.",,2023-11 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,10,
+RBWM-0956,D7.2,topic,Topic only: Net Present Value (NPV).,,2025-05 | 2025-11,2,
+RBWM-0957,D7.2,topic,Topic only: ordinary annuity and future value of an ordinary annuity.,,2025-05 | 2025-11 | 2026-05,4,
+RBWM-0958,D7.2,topic,"Topic only: Present Value (PV), discounting, and PV calculations.",,2026-05,6,
+RBWM-0959,D7.2,topic,Topic only: Present Value and Future Value formulas and numericals.,,2025-05 | 2026-05 | 2026-11,4,
+RBWM-0960,D7.2,topic,Topic only: present value of an annuity.,,2024-11 | 2025-05 | 2025-11,3,
+RBWM-0961,D7.2,topic,Topic only: Return on Investment (ROI) calculation on loans and investment products.,,2025-05 | 2025-11 | 2026-05,3,
+RBWM-0962,D7.2,topic,Topic only: Rule of 115.,,2026-11,1,
+RBWM-0963,D7.2,topic,Topic only: Rule of 144.,,2026-05 | 2026-11,3,
+RBWM-0964,D7.2,topic,Topic only: Rule of 72.,,2025-05 | 2026-05 | 2026-11,9,
+RBWM-0965,D7.2,topic,"Topic only: Rules of 72, 115, and 144.",,2023-11 | 2024-11 | 2026-05 | 2026-11,5,
+RBWM-0966,D7.2,topic,Topic only: simple interest.,,2025-05 | 2025-11,2,
+RBWM-0967,D7.2,topic,Topic only: Terminal Value.,,2024-05,1,
+RBWM-0968,D7.3,case,"If shares are purchased in FY 2020-21 and sold in FY 2023-24, what type of capital gains tax applies and how is it computed?",bought FY 2020-21; sold FY 2023-24,2024-05,1,CHANGED? (LTCG rate raised to 12.5% & exemption to Rs 1.25 lakh w.e.f. 23 Jul 2024)
+RBWM-0969,D7.3,topic,Topic only: index value / Cost Inflation Index (CII) in capital gains.,,2026-05,1,
+RBWM-0970,D7.4,sum,"Calculate the monthly EMI for a loan of Rs 1,00,000 at 12% per annum for 1 year (monthly rate 1%, n = 12).","P = Rs 1,00,000; r = 12% p.a. (1%/month); n = 12 months",2026-05,2,"Rs 8,885"
+RBWM-0971,D7.4,sum,"Calculate the monthly EMI for a loan of Rs 50,000 at 6% annual interest for 24 months.","P = Rs 50,000; r = 6% p.a.; n = 24 months",2025-05,1,"Rs 2,211 (exact Rs 2,216.03)"
+RBWM-0972,D7.4,define,"In the standard EMI formula [P x R x (1+R)^n] / [(1+R)^n - 1], what does 'n' represent?",,2026-05,1,Number of monthly installments
+RBWM-0973,D7.4,define,What is 'pre-EMI interest' in the context of a housing or term loan?,,2023-11,1,Monthly simple interest on the disbursed loan portion before EMI starts
+RBWM-0974,D7.4,topic,Topic only: calculating the principal loan amount when the EMI is given.,,2026-05 | 2026-11,2,
+RBWM-0975,D7.4,topic,Topic only: combined EMI and Future Value calculations.,,2026-11,2,
+RBWM-0976,D7.4,topic,"Topic only: Equated Monthly Installment (EMI) concepts, formula, and calculations.",,2023-11 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11 | unknown,21,
+RBWM-0977,D8.2,topic,Topic only: Belting Method of land valuation.,,2024-11 | 2025-05 | 2026-05,3,
+RBWM-0978,D8.2,topic,Topic only: valuation method for agricultural land.,,2026-05,1,
+RBWM-0979,D8.2,topic,Topic only: valuation of land and retail property valuation methods.,,2023-11 | 2024-11 | 2025-11,4,
+RBWM-0980,D8.3,sum,"A building costing Rs 20,00,000 has a 20-year useful life and Rs 4,00,000 salvage value; calculate annual depreciation under the Straight Line Method (SLM).","cost Rs 20,00,000; life 20 yrs; salvage Rs 4,00,000",2025-05,1,"Rs 80,000"
+RBWM-0981,D8.3,sum,"An asset costing Rs 5,00,000 has a 9-year useful life and Rs 50,000 salvage value; calculate annual depreciation under the Straight Line Method (SLM).","cost Rs 5,00,000; life 9 yrs; salvage Rs 50,000",2026-05,1,"Rs 50,000"
+RBWM-0982,D8.3,define,How do annual depreciation expense and book value behave each year under the Written Down Value (WDV) method?,,2023-11 | 2026-05,2,Depreciation amount and book value decrease each year by a fixed percentage of remaining book value
+RBWM-0983,D8.3,define,On what base amount is depreciation calculated under the Written Down Value (WDV) method?,,2026-05,1,Reducing book value
+RBWM-0984,D8.3,define,Which statement is true regarding annual depreciation under the Straight Line Method (SLM)?,,2026-05,1,Depreciation remains constant each year
+RBWM-0985,D8.3,topic,"Topic only: depreciation of buildings/assets (general, SLM, and WDV comparison).",,2026-05,2,
+RBWM-0986,D8.3,topic,Topic only: estimated lifetime / useful life of a building.,,2026-11,2,
+RBWM-0987,D8.3,topic,Topic only: Straight Line Method (SLM) of depreciation.,,2026-05,4,
+RBWM-0988,D8.3,topic,Topic only: Written Down Value (WDV) method of depreciation and WDV numericals.,,2023-11 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,13,
+RBWM-0989,D8.4,incorrect-statement,Identify which option is NOT an objective of a Sinking Fund.,,2023-11,2,
+RBWM-0990,D8.4,define,What is the main objective of creating a Sinking Fund for a property?,,2025-05,1,To recover the original capital invested in a property when it ceases to yield desired income
+RBWM-0991,D8.4,topic,Topic only: Sinking Fund (concept and formula).,,2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,9,
+RBWM-0992,D8.5,figure,What is the maximum loan amount cap under the Reverse Mortgage Loan scheme as per the lower-of-property-value rule?,,2026-05,1,"Rs 15 lakh CHANGED? (NHB guidelines leave cap to lender policy, typically up to Rs 1 crore)"
+RBWM-0993,D8.5,time,What is the maximum loan tenure permitted under the Reverse Mortgage Loan (RML) scheme?,,2026-05,2,20 years
+RBWM-0994,D8.5,time,What is the minimum residual life required for a residential property mortgaged under a Reverse Mortgage Loan?,,2026-05,1,20 years
+RBWM-0995,D8.5,figure,"Which population segment in India is the Reverse Mortgage Loan (RML) scheme primarily designed to assist, and what is the minimum age for the primary borrower?",,2025-05 | 2026-05,2,Senior Citizens aged 60 years and above
+RBWM-0996,D8.5,who,Which Primary Lending Institutions (PLIs) are authorized to offer Reverse Mortgage Loans (RMLs) in India?,,2025-05,1,Scheduled Banks and Housing Finance Companies (HFCs)
+RBWM-0997,D8.5,define,Which statement correctly describes repayment under a Reverse Mortgage Loan?,,2026-05,1,The borrower does not repay the loan during their lifetime
+RBWM-0998,D8.5,who,Who is eligible to apply for a Reverse Mortgage Loan in India?,,2026-05,1,Senior citizens aged 60 years and above
+RBWM-0999,D8.5,topic,Topic only: Reverse Mortgage Loan (RML) features and eligibility.,,2023-05 | 2024-05 | 2024-11 | 2025-05 | 2025-11 | 2026-05 | 2026-11,18,
