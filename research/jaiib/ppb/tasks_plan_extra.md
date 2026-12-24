@@ -12,3 +12,5 @@
 - `check` = web in a fact row: we are still proving it. Plan it as usual. If a figure was changed ("Old: ..."), today's figure is taught and the old one is one short trap line, because old options still come.
 - Look-alikes stand side by side once, with one question that only the difference can answer.
 - Many sub-topics were never asked: they still get their clear line, because the next paper can take them, but they must not push out the slow teaching of what comes every time.
+- `pattern.md` shows **how** he asks (its parts 4 and 5: sum types, case types, the forms of the next paper). Use it to choose each class's forms, sums and case. It is not a fact source: figures and answers in it were not checked; only the numbered facts count. If a fact and the pattern disagree, say it under CHECK.
+- Sums: teach the short recipe on the four-function calculator, once slowly and once fast, and always say what he leaves out of the question on purpose.
