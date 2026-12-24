@@ -1,10 +1,9 @@
-# ABFM_RECALLS r11: every recalled question in 15 video captions
+# ABFM_RECALLS_6 r1: every recalled question in 22 video captions
 
 Asked {now}. The large recall job for CAIIB ABFM (Advanced Business and Financial Management). Our students must be able to answer every question asked before, so complete extraction is all that counts here.
-**This folder is mostly previous-year question classes**: a teacher solves a paper of a named exam, often with the full options and figures. These rows are worth the most: take the whole case (all figures, the options, every sub-question as its own row) into `question` and `numbers_given`. If the teacher only says "practice question", skip it.
 
 ## Input
-- Drive folder `CAIIB/ABFM/_downloads/recall_captions_txt_7/`: 21 text files from 15 YouTube videos (a long video is cut into `_part1of3` ... files; read them in order). Auto-captions, mostly Hindi in Devanagari with English banking words, a `[m:ss]` time mark every ~30 s. Line 1 of each file = video id, link, channel, title. `_index.txt` lists all files with the first and last time mark of each.
+- Drive folder `CAIIB/ABFM/_downloads/recall_captions_txt_2/`: 27 text files from 22 YouTube videos (a long video is cut into `_part1of3` ... files; read them in order). Auto-captions, mostly Hindi in Devanagari with English banking words, a `[m:ss]` time mark every ~30 s. Line 1 of each file = video id, link, channel, title. `_index.txt` lists all files with the first and last time mark of each.
 - `research/abfm/syllabus_official.md` in the GitHub repository `mkmk749278/CAIIB` for the ids A1.1 onward.
 - Read each file **to its last time mark**. Work file by file and write its rows before you open the next, so nothing is lost in a long run.
 
@@ -27,4 +26,4 @@ Asked {now}. The large recall job for CAIIB ABFM (Advanced Business and Financia
 source_url = https://youtu.be/<id>; source_type = youtube; confidence = high (a clear question) / medium (topic with some detail) / low (topic name only). Quote every field that has a comma.
 
 ## Output
-First a table with one line for **each of the 21 files** (file, what kind of video, last time mark read, rows written, reason if 0), then all rows in one ```csv block. If too long, continue in `..._part2`, `..._part3` (each with its own ```csv block and header) and say so in the first file. The other folders are separate jobs: do only this one. Do not ask the owner anything; work to the end.
+First a table with one line for **each of the 27 files** (file, what kind of video, last time mark read, rows written, reason if 0), then all rows in one ```csv block. If too long, continue in `..._part2`, `..._part3` (each with its own ```csv block and header) and say so in the first file. The other folders are separate jobs: do only this one. Do not ask the owner anything; work to the end.

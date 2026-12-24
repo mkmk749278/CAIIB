@@ -1,4 +1,4 @@
-# ABFM_RECALLS r9: every recalled question in 10 video captions
+# ABFM_RECALLS_9 r1: every recalled question in 10 video captions
 
 Asked {now}. The large recall job for CAIIB ABFM (Advanced Business and Financial Management). Our students must be able to answer every question asked before, so complete extraction is all that counts here.
 **This folder is mostly previous-year question classes**: a teacher solves a paper of a named exam, often with the full options and figures. These rows are worth the most: take the whole case (all figures, the options, every sub-question as its own row) into `question` and `numbers_given`. If the teacher only says "practice question", skip it.

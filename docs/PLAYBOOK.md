@@ -167,6 +167,14 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   First eight sweeps (24 Dec 2026): 616 new facts, 583 quotes exact, 30 older facts corrected. **Laws to watch before the freeze:** the Corporate Laws (Amendment) Bill, 2026
   (Companies Act and LLP Act: penalties, small-company limits, CSR) is listed for the session of 21 to 30 Dec 2026; if it becomes an Act by 31 Dec, re-check every penalty in BRBL
   D15 to D23 and teach it as "issued, coming" until notified. The Jan Vishwas Act 2026 (No. 8 of 2026) changes only one point for banks: RBI Act s. 58B(4AA), the auditor's fine, goes.
+  Also watch: the Banking Corporate Governance Reforms Bill, 2026 (foreign holding in public sector banks 20 % to 49 %, SBI boards; not passed) and the
+  notification of MSMED Act ss. 18, 18A and 19 as changed by the 2026 Act (90-day mediation and award; not in force).
+  Last nine sweeps (24 Dec): 676 new points; round 3 of the new questions, BRBL A 142 / 150, D2 146 / 171, and the 36 gaps filled. **Three Acts changed in
+  2026 and most notes in the market are old:** Bankers' Books Evidence Act 2026 (from 1 Oct), MSMED (Amendment) Act 2026 (from 15 Oct and 15 Dec), IBC (Amendment)
+  Act 2026 (from 26 May). All three were read section by section and 84 facts corrected; old rules are kept as traps. Gemini's points on them had four
+  wrong section numbers and three replaced rules although it named the 2026 Acts, so **a law changed this year is always read in the Act itself.**
+  **Parallel batches need their own names (24 Dec):** one Drive folder holds one open request, so `ABFM_RECALLS` r5 to r11 overwrote each other and only one ran. Use
+  `ABFM_RECALLS_5 r1`, `_6 r1` and so on; `handoff.py task` now refuses to overwrite an unanswered request.
 - **Why layers**: the owner cannot judge the subject, there is no human beta group, and the official courseware is not
   available; so no single source can be trusted to decide the course. Each layer catches what the one before misses:
   the syllabus gives the scope; the **source documents** give the depth (IIBF's question writers and its book both
