@@ -1,0 +1,277 @@
+fid,mark,with,what_to_do
+A1.2f6,source,CAIIB/BRBL/_law/rrb_act_1976.txt (s. 3(2)),Support each legal form and the 2018 repeal with quotes from their respective statutes (or split/cross-reference A1.2f1–A1.2f5).
+A3.5f4,source,CAIIB/BRBL/_law/banking_regulation_act_1949.txt (s. 21A),Quote the Supreme Court judgment in Corporation Bank v. D.S. Gowda (1994) 5 SCC 213 directly to support the RBI-circular exception to s. 21A.
+A1.8f5,source,"National Bank for Agriculture and Rural Development Act, 1981, s. 6 (indiacode.nic.in)","Replace with the official NABARD Act, 1981 text on indiacode.nic.in or nabard.org."
+A3.8f2,same,A3.8f5,
+A3.8f1,same,A3.8f4,
+A3.4f1,same,A3.4f5,
+A3.4f2,same,A3.4f6,
+A2.6f2,same,A2.6f6,
+A1.3f1,same,"A4.3f1, A5.6f5",
+A1.4f2,same,A5.6f6,
+A1.4f3,same,"A3.2f2, A5.6f1",
+A1.4f4,same,"A3.3f2, A5.6f4",
+A1.7f1,same,A5.6f2,
+A1.7f2,same,A5.6f3,
+A2.2f2,same,A5.7f2,
+A2.3f1,same,A5.7f3,
+A3.4f7,same,A3.5f1,
+A5.2f1,same,A5.2f8,
+A5.9f5,same,"A5.9f1, A5.9f2",
+A6.3f1,same,A6.5f1,
+A6.7f1,same,A6.7f3,
+A6.8f1,same,A6.8f4,
+A1.4f10,same,"A5.1f8, A5.3f1, A5.3f3",
+B1.3f16,source,"PMLA, 2002 s. 12(2) (pmla_2002.txt)",Keep PMLA s. 12(2) strictly to confidentiality of maintained/furnished information and cite Rule 8(2) (prompt STR) and s. 12(3)-(4) (5-year retention) separately.
+B2.1f5,source,"NI Act, 1881 s. 13(1) (negotiable_instruments_act_1881.txt)","Ground negotiable vs non-negotiable classification in NI Act s. 13(1) and documents of title to goods in Sale of Goods Act, 1930 s. 2(4)."
+B2.2f11,source,"NI Act, 1881 s. 85(2) (negotiable_instruments_act_1881.txt)","Separate the s. 85(2) 'once a bearer, always a bearer' paying-bank discharge rule from material alteration/conversion rules under s. 87."
+B2.4f12,source,"NI Act, 1881 s. 129 (negotiable_instruments_act_1881.txt)","Limit s. 129 to liability for paying a crossed cheque out of due course, and cite Canara Bank v. Canara Sales Corpn. (1987 SC) / s. 85 separately for forged drawer's signature."
+B7.1f4,source,"Companies Act, 2013 s. 77(1) (companies_act_2013.txt)",Cite Companies Act s. 77(1) for the general duty to register charges and Rule 3(5) separately for the RBI s. 17(4)(d) banking-company exemption.
+B2.1f5,source,negotiable_instruments_act_1881.txt s. 13 & sale_of_goods_act_1930.txt s. 2(4),"Use Negotiable Instruments Act, 1881 s. 13(1) and Sale of Goods Act, 1930 s. 2(4) (both in CAIIB/BRBL/_law/)."
+B2.2f9,source,negotiable_instruments_act_1881.txt s. 131,"Use Negotiable Instruments Act, 1881 s. 131 (including Explanation I) and Capital & Counties Bank Ltd v. Gordon (1903 AC 240)."
+B2.4f14,source,"Negotiable Instruments Act, 1881 s. 143A(6) (indiacode.nic.in)","Use Negotiable Instruments (Amendment) Act, 2018 (Act 20 of 2018) s. 143A(6) on indiacode.nic.in."
+B2.7f5,source,negotiable_instruments_act_1881.txt s. 131,"Use Negotiable Instruments Act, 1881 s. 131 (in CAIIB/BRBL/_law/) and reported case law on conversion."
+B3.5f7,source,prevention_of_corruption_act_1988.txt s. 7,Use prevention_of_corruption_act_1988.txt s. 7 (as substituted by Act 16 of 2018) from CAIIB/BRBL/_law/.
+B3.7f4,source,fema_1999.txt s. 13(1B) & MoF Notification G.S.R. 701(E) (16 Sep 2015),Use Ministry of Finance Notification G.S.R. 701(E) dated 16 September 2015 under FEMA s. 37A(1) alongside fema_1999.txt s. 13(1B).
+B5.1f9,source,"Transfer of Property Act, 1882 s. 59 (indiacode.nic.in)","Use Transfer of Property Act, 1882 s. 59 on indiacode.nic.in."
+B5.1f10,source,"Transfer of Property Act, 1882 s. 59 (indiacode.nic.in)","Use Transfer of Property Act, 1882 s. 59 on indiacode.nic.in."
+B6.6f1,source,"Code of Civil Procedure, 1908 Order VIII Rule 6(1) (indiacode.nic.in)","Use Code of Civil Procedure, 1908 Order VIII Rule 6(1) on indiacode.nic.in."
+B6.6f2,source,"Code of Civil Procedure, 1908 Order VIII Rule 6(1) (indiacode.nic.in)","Use Code of Civil Procedure, 1908 Order VIII Rule 6(1) on indiacode.nic.in."
+B6.6f3,source,"Code of Civil Procedure, 1908 Order VIII Rule 6(1)-(2) (indiacode.nic.in)","Use Code of Civil Procedure, 1908 Order VIII Rule 6(1)-(2) on indiacode.nic.in."
+B6.6f4,source,"Code of Civil Procedure, 1908 Order VIII Rule 6 Ill. (c) & (h) (indiacode.nic.in)","Use Code of Civil Procedure, 1908 Order VIII Rule 6 Illustrations (c) and (h) on indiacode.nic.in."
+B1.8f1,same,B1.8f2,
+B2.6f4,same,B2.6f2,
+B4.5f3,same,B4.5f1,
+B6.4f2,same,B6.4f1,
+B7.2f10,same,B7.2f1,
+B7.5f5,same,B7.2f9,
+B7.5f4,same,B7.5f1,
+C1.1f4,source,"RBI Official FAQ on Reserve Bank - Integrated Ombudsman Scheme, 2026, Q16 (https://www.rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3407)",Cite RB-IOS 2026 Clause 16 directly for rejection of frivolous/vexatious complaints and RBI's RB-IOS 2021/2026 notifications for the historical merger of the three earlier schemes
+C1.4f4,source,"RBI Official FAQ on Reserve Bank - Integrated Ombudsman Scheme, 2026, Q24 (https://www.rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3407)",Quote RBI's RB-IOS 2026 FAQ Q24 directly to support initial maintainability screening and forwarding to the Regulated Entity for response
+C2.1f6,source,"RBI FAQs on MSME Sector, Q.7 (https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=966)","Limit the point to the Nayak Committee 20% bank finance + 5% borrower margin turnover norm up to Rs 5 crore (CR 1.25:1) or cite separate primary sources for Tandon Method II, DSCR, and TOL/TNW"
+C2.2f5,source,"MSMED Act, 2006, s. 18(3) (CAIIB/BRBL/_law/msmed_act_2006.txt)","Cite MSMED Act, 2006 Arrangement of Sections (CAIIB/BRBL/_law/msmed_act_2006.txt) with a quote from Chapter V / Chapter headings"
+C2.7f6,source,"MSMED Act, 2006, s. 18(3) (CAIIB/BRBL/_law/msmed_act_2006.txt)","Quote the second limb of MSMED Act s. 18(3) from the bare Act directly applying the Arbitration and Conciliation Act, 1996"
+C6.5f5,source,"SARFAESI Act, 2002, s. 17(2) (CAIIB/BRBL/_law/sarfaesi_act_2002.txt)","Replace the quote with the actual text of substituted SARFAESI Act, 2002 s. 17(2)"
+C16.17f3,source,"Insolvency and Bankruptcy Code, 2016, s. 59(3)(c) (CAIIB/BRBL/_law/ibc_2016.txt)","Replace the quote with the actual text of IBC, 2016 s. 59(3)(c) on the four-week special resolution deadline"
+C20.4f3,source,"Limitation Act, 1963, s. 20(2) (CAIIB/BRBL/_law/limitation_act_1963.txt)","Replace the quote with the actual text of Limitation Act, 1963 s. 20(2)"
+C21.1f7,source,"Income-tax Act, 2025, s. 393(1) Table Sl. No. 5(ii) (CAIIB/BRBL/_law/income_tax_act_2025_part.txt)","Remove this meta-note row (individual provisions are already covered in C21.1f1-C21.1f6 and C21.1f21-C21.1f22) or supply an actual primary quote from the Income-tax Act, 2025"
+C21.2f3,source,"Finance Act, 2013, s. 116(7)","Remove this meta-note row (CTT scope and rates are already covered with primary quotes in C21.2f1 and C21.2f2) or quote Finance Act, 2013 s. 116(7) / s. 117 directly"
+C1.1f4,source,"Reserve Bank - Integrated Ombudsman Scheme, 2026 (https://rbidocs.rbi.org.in/rdocs/content/pdfs/SCHEME16012026_A.pdf) and RBI FAQ Id=3407 (https://www.rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3407)","Use RBI's official Reserve Bank - Integrated Ombudsman Scheme, 2026 PDF and official RBI FAQs"
+C1.5f5,source,"Reserve Bank - Integrated Ombudsman Scheme, 2026, Clause 3(1)(a)-(b) (https://rbidocs.rbi.org.in/rdocs/content/pdfs/SCHEME16012026_A.pdf)","Use RBI's official Reserve Bank - Integrated Ombudsman Scheme, 2026 PDF on rbi.org.in"
+C1.5f6,source,"Reserve Bank - Integrated Ombudsman Scheme, 2026, Clause 3(1)(a) & Clause 17 (https://rbidocs.rbi.org.in/rdocs/content/pdfs/SCHEME16012026_A.pdf)","Use RBI's official Reserve Bank - Integrated Ombudsman Scheme, 2026 PDF on rbi.org.in"
+C2.7f6,source,"MSMED Act, 2006, s. 18(3) (CAIIB/BRBL/_law/msmed_act_2006.txt / IndiaCode)","Use the primary text of MSMED Act, 2006 s. 18(3)"
+C10.3f3,source,"Registration Act, 1908, s. 48 proviso (IndiaCode)","Use the primary text of the Registration Act, 1908 s. 48 proviso on IndiaCode / Official Gazette"
+C12.6f5,source,"Tribunals Reforms Act, 2026 (Official Gazette / legalaffairs.gov.in)","Use the primary Gazette text of the Tribunals Reforms Act, 2026 (Department of Legal Affairs / eGazette)"
+C12.6f6,source,"Madras Bar Association v. Union of India, 2025 INSC 1330 (sci.gov.in) & Tribunals Reforms Act, 2026 (eGazette)","Use the official Supreme Court judgment Madras Bar Association v. Union of India, 2025 INSC 1330 (sci.gov.in) and the Gazette text of Tribunals Reforms Act, 2026"
+C14.1f23,source,"Recovery of Debts and Bankruptcy Act, 1993, s. 19 (CAIIB/BRBL/_law/rdb_act_1993.txt / IndiaCode)","Use the primary text of the Recovery of Debts and Bankruptcy Act, 1993"
+C16.6f3,source,"Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026) & MCA S.O. 2625(E) (egazette.gov.in)","Use the Official Gazette text of the Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026) and MCA Notification S.O. 2625(E)"
+C16.9f3,source,MCA Notification S.O. 2625(E) dated 22 May 2026 (egazette.gov.in / mca.gov.in),Use MCA Notification S.O. 2625(E) dated 22 May 2026 from eGazette / mca.gov.in
+C16.9f4,source,"Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026), s. 12A (egazette.gov.in)","Use the Official Gazette text of the Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026), s. 12A"
+C16.9f5,source,"Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026), s. 33(1A) (egazette.gov.in)","Use the Official Gazette text of the Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026), s. 33(1A)"
+C16.16f2,source,"Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026) & S.O. 2625(E) (egazette.gov.in)","Use the Official Gazette text of IBC (Amendment) Act, 2026 (Act 6 of 2026) and MCA Notification S.O. 2625(E)"
+C21.1f8,source,"Income-tax Act, 2025, s. 156 & s. 202; Income Tax Department FAQs (https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-computation-of-tax)","Use Income-tax Act, 2025 s. 156 and s. 202 or official Income Tax Department FAQs on incometaxindia.gov.in"
+C21.1f14,source,"Income-tax Act, 2025, s. 19(1) Table Sl. No. 2(a) (egazette.gov.in / incometaxindia.gov.in)","Use the primary text of Income-tax Act, 2025 s. 19(1) Table Sl. No. 2(a) on incometaxindia.gov.in / eGazette"
+C21.3f8,source,"Finance Act, 2024 & Notification No. 16/2024-Central Tax (cbic-gst.gov.in / egazette.gov.in)","Use Finance Act, 2024 amending CGST Act, 2017 s. 2(61) and s. 20 and the CBIC commencement notification (Notification No. 16/2024-Central Tax)"
+C21.3f13,source,"Finance (No. 2) Act, 2024 (inserting CGST Act s. 74A) & CBIC Instruction (cbic-gst.gov.in)","Use Finance (No. 2) Act, 2024 inserting CGST Act s. 74A and official CBIC Instruction No. 02/2026-GST on cbic-gst.gov.in"
+C21.3f14,source,"CGST Act, 2017, s. 107 & s. 112; GSTAT official notifications (gstat.gov.in / cbic-gst.gov.in)","Use CGST Act, 2017 s. 107 & s. 112 (as amended) and official GSTAT / CBIC notifications on gstat.gov.in / cbic-gst.gov.in"
+C1.2f1,same,C1.2f4,
+C1.3f2,same,C1.4f1,
+C1.3f4,same,C1.5f1,
+C1.3f4,same,C1.5f2,
+C1.5f5,same,C1.5f6,
+C2.2f3,same,C2.8f2,
+C2.3f1,same,C2.3f2,
+C2.3f1,same,C2.3f4,
+C2.4f1,same,C2.4f3,
+C2.5f1,same,C2.5f2,
+C2.7f1,same,C2.7f3,
+C2.7f2,same,C2.7f4,
+C2.7f5,same,C2.8f1,
+C2.9f1,same,C2.9f4,
+C3.1f1,same,C3.1f2,
+C4.1f1,same,C4.1f3,
+C4.2f1,same,C4.9f1,
+C4.3f1,same,C4.27f1,
+C5.2f1,same,C5.2f3,
+C5.3f1,same,C5.3f3,
+C5.5f1,same,C5.5f4,
+C5.6f1,same,C5.6f2,
+C5.6f1,same,C5.6f3,
+C5.8f1,same,C5.8f2,
+C5.9f1,same,C5.9f2,
+C5.10f1,same,C5.10f4,
+C6.1f7,same,C6.1f8,
+C6.1f1,same,C6.1f3,
+C6.1f2,same,C6.1f4,
+C6.1f5,same,C6.2f1,
+C6.1f6,same,C6.2f2,
+C6.2f4,same,C6.3f1,
+C6.5f1,same,C6.5f2,
+C6.5f1,same,C6.5f4,
+C6.6f1,same,C6.6f3,
+C6.7f1,same,C6.7f2,
+C7.1f1,same,C7.8f1,
+C7.2f1,same,C7.8f2,
+C8.1f1,same,C8.1f3,
+C8.2f2,same,C8.4f1,
+C8.3f1,same,C8.3f2,
+C9.1f1,same,C9.1f3,
+C9.1f1,same,C9.1f4,
+C9.5f1,same,C9.5f2,
+C9.6f1,same,C9.7f1,
+C10.1f1,same,C10.4f1,
+C10.2f1,same,C10.4f2,
+C11.1f1,same,C11.3f3,
+C11.4f1,same,C11.4f5,
+C12.3f2,same,C12.3f3,
+C12.6f1,same,C12.6f2,
+C12.6f5,same,C12.6f6,
+C12.7f1,same,C12.7f3,
+C12.8f1,same,C12.8f2,
+C12.8f2,same,C12.8f3,
+C13.3f1,same,C13.3f2,
+C14.1f23,same,C14.4f7,
+C14.3f1,same,C14.3f3,
+C14.5f1,same,C14.5f2,
+C14.5f1,same,C14.5f3,
+C15.2f1,same,C15.2f3,
+C15.2f2,same,C15.2f4,
+C15.5f1,same,C15.5f3,
+C15.6f3,same,C15.7f1,
+C15.8f2,same,C15.8f3,
+C15.8f2,same,C15.9f1,
+C15.9f2,same,C15.10f1,
+C15.10f2,same,C15.10f3,
+C15.11f2,same,C15.11f3,
+C15.12f1,same,C15.12f3,
+C15.13f1,same,C15.13f3,
+C15.13f2,same,C15.13f4,
+C16.7f1,same,C16.7f4,
+C16.9f2,same,C16.9f4,
+C16.15f1,same,C16.15f2,
+C16.17f1,same,C16.17f4,
+C17.3f1,same,C17.3f3,
+C17.3f2,same,C17.3f4,
+C17.4f1,same,C17.4f2,
+C17.5f1,same,C17.5f4,
+C17.6f1,same,C17.6f3,
+C17.6f2,same,C17.6f4,
+C18.2f1,same,C18.2f2,
+C19.2f1,same,C19.2f3,
+C19.3f1,same,C19.3f2,
+C19.3f3,same,C19.3f4,
+C19.4f1,same,C19.4f3,
+C19.4f2,same,C19.4f4,
+C19.8f1,same,C19.9f1,
+C21.1f5,same,C21.1f21,
+C21.1f6,same,C21.1f22,
+C21.1f8,same,C21.1f12,
+C21.1f9,same,C21.1f17,
+C21.1f10,same,C21.1f23,
+C21.3f1,same,C21.3f7,
+D28.1f3,source,prevention_of_corruption_act_1988.txt Sec 2(d),"Replace quote with the verbatim text of Sec 2(d) PC Act, 1988 defining 'undue advantage'."
+D24.2f2,source,"Transfer of Property Act, 1882 Sec 59 (India Code)",Cite the complete India Code bare Act text of Sec 59 TPA 1882 supporting registration and attestation by at least two witnesses.
+D24.6f5,source,"Transfer of Property Act, 1882 Sec 107 (India Code)",Cite the complete India Code bare Act text of Sec 107 TPA 1882 supporting compulsory registration.
+D17.3f2,source,"Companies (Amendment) Act, 2015 Sec 2(i) (Act 21 of 2015)","Cite Companies (Amendment) Act, 2015 (Act 21 of 2015), Sec 2(i) omitting the words 'of one lakh rupees or such higher paid-up share capital' from Sec 2(68)."
+D16.2f5,source,"Salomon v. A Salomon & Co Ltd [1897] AC 22 (HL); Companies Act, 2013 Sec 9","Cite the official law report [1897] AC 22 (HL) / [1896] UKHL 1 directly alongside Companies Act, 2013 Sec 9."
+D17.3f8,source,"MCA Notification G.S.R. 880(E) dt 01.12.2025, Rule 2(1)(t) r/w Sec 2(85)","Cite Official Gazette Notification G.S.R. 880(E) dated 01.12.2025 (Companies (Specification of Definition Details) Amendment Rules, 2025, Rule 2(1)(t))."
+D17.3f9,source,"MCA Notification G.S.R. 91(E) dt 01.02.2021, Rule 6(1)","Cite Official Gazette Notification G.S.R. 91(E) dated 01.02.2021 (Companies (Incorporation) Second Amendment Rules, 2021, Rule 6(1))."
+D17.3f10,source,"MCA Notification G.S.R. 91(E) dt 01.02.2021, Rule 6(4)","Cite Official Gazette Notification G.S.R. 91(E) dated 01.02.2021 (Companies (Incorporation) Second Amendment Rules, 2021, Rule 6(4))."
+D20.4f4,source,"Companies Act, 2013 Sec 88(5) (as amended by Act 29 of 2020)","Cite Companies Act, 2013 Sec 88(5) as amended by Companies (Amendment) Act, 2020 (Act 29 of 2020)."
+D22.1f7,source,"Companies (Appointment and Qualification of Directors) Rules, 2014, Rule 3","Cite Companies (Appointment and Qualification of Directors) Rules, 2014, Rule 3 (MCA Official Gazette)."
+D22.11f3,source,"Companies Act, 2013 Sec 165(6) (as amended by Act 29 of 2020)","Cite Companies Act, 2013 Sec 165(6) as amended by Companies (Amendment) Act, 2020 (Act 29 of 2020)."
+D22.15f2,source,"Companies Act, 2013 Sec 185(2)–(4) (as amended by Act 1 of 2018)","Cite Companies Act, 2013 Sec 185(2)–(4) as substituted by Companies (Amendment) Act, 2017 (Act 1 of 2018)."
+D22.16f3,source,"Companies Act, 2013 Sec 184(4) (as amended by Act 29 of 2020)","Cite Companies Act, 2013 Sec 184(4) as amended by Companies (Amendment) Act, 2020 (Act 29 of 2020)."
+D22.16f5,source,"Companies Act, 2013 Sec 188(5) (as amended by Act 29 of 2020)","Cite Companies Act, 2013 Sec 188(5) as amended by Companies (Amendment) Act, 2020 (Act 29 of 2020)."
+D23.3f5,source,"LLP Act, 2008 Sec 5 & 7; FEMA (Non-Debt Instruments) Rules, 2019","Cite LLP Act, 2008 Sec 5 & Sec 7 read with FEMA (Non-Debt Instruments) Rules, 2019, Schedule I / Para 3.2."
+D24.3f8,source,"Transfer of Property Act, 1882 Sec 59 (India Code)","Cite Transfer of Property Act, 1882, Sec 59 directly from India Code."
+D26.3f8,source,"DPDP Act, 2023 Sec 44(3); Gazette Notification G.S.R. 843(E) dt 13.11.2025","Cite Digital Personal Data Protection Act, 2023 Sec 44(3) and Gazette Notification G.S.R. 843(E) dated 13.11.2025."
+D1.2f25,same,D6.1f3,
+D2.1f5,same,D3.1f5,
+D2.2f1,same,D3.14f1; D3.14f3,
+D3.6f1,same,D3.16f2,
+D3.9f3,same,D3.9f1,
+D3.10f3,same,D3.10f1,
+D3.10f4,same,D3.10f2,
+D3.11f3,same,D3.11f1,
+D3.11f4,same,D3.12f1,
+D3.11f5,same,D3.12f2,
+D3.14f4,same,D3.14f2,
+D4.3f3,same,D4.3f1,
+D4.3f4,same,D4.3f2,
+D10.2f6,same,D14.3f3; D14.3f1,
+D10.4f2,same,D23.2f1,
+D10.4f4,same,D23.3f1; D23.3f3; D23.3f4,
+D11.1f3,same,D11.1f1,
+D11.1f4,same,D11.1f2,
+D11.2f2,same,D11.2f1,
+D11.3f3,same,D11.3f1,
+D11.3f4,same,D11.3f2,
+D11.8f3,same,D11.4f2,
+D11.8f4,same,D11.5f2; D11.5f3; D11.5f4,
+D11.7f3,same,D11.7f1,
+D11.7f4,same,D11.7f2,
+D11.8f5,same,D11.8f1; D11.8f2,
+D12.1f3,same,D12.1f1,
+D12.3f3,same,D12.3f1,
+D12.4f2,same,D12.4f1,
+D12.5f2,same,D12.5f1,
+D12.6f3,same,D12.6f1,
+D12.7f2,same,D12.7f1,
+D12.8f3,same,D12.8f1,
+D12.8f4,same,D12.8f2,
+D12.9f3,same,D12.9f1,
+D12.9f5,same,D12.9f2,
+D12.9f6,same,D13.4f5,
+D12.10f3,same,D12.10f1,
+D12.10f5,same,D12.10f2,
+D13.4f3,same,D13.4f1,
+D13.4f4,same,D13.4f2,
+D14.2f2,same,D14.2f1,
+D14.3f4,same,D14.3f1,
+D14.4f2,same,D14.4f1,
+D16.3f1,same,D10.1f5; D10.1f9,
+D16.3f2,same,D10.1f6; D10.1f7,
+D17.3f8,same,D17.3f1,
+D17.4f4,same,D20.2f1; D20.2f4,
+D18.4f3,same,D18.2f1,
+D18.4f4,same,D18.2f3; D19.2f1,
+D19.3f3,same,D19.3f1; D19.4f2,
+D20.2f2,same,D20.1f1; D20.1f2,
+D20.3f2,same,D20.3f1,
+D20.4f2,same,D20.4f1,
+D20.5f3,same,D20.5f1,
+D20.5f4,same,D20.5f2,
+D21.1f5,same,D21.1f1,
+D21.2f3,same,D21.2f1,
+D22.4f2,same,D22.4f1,
+D22.5f2,same,D22.5f1,
+D22.6f2,same,D22.6f1,
+D22.8f2,same,D22.8f1,
+D22.9f2,same,D22.9f1,
+D22.9f4,same,D22.2f3,
+D22.10f2,same,D22.10f1,
+D22.11f2,same,D22.11f1,
+D22.13f2,same,D22.13f1,
+D22.14f3,same,D22.14f1,
+D22.14f4,same,D22.14f2,
+D22.17f2,same,D22.17f1,
+D22.18f5,same,D22.18f1,
+D22.18f3,same,D22.18f2; D22.18f4,
+D23.1f3,same,D23.1f1,
+D24.6f3,same,D24.6f1; D24.6f2,
+D24.7f5,same,D24.7f1,
+D26.1f4,same,D25.2f5,
+D26.1f2,same,D26.1f1,
+D26.1f6,same,D26.1f3,
+D26.2f3,same,D26.2f1,
+D26.2f4,same,D26.2f2,
+D26.3f5,same,D26.3f1; D26.3f2,
+D26.3f6,same,D26.3f3; D26.3f4,
+D26.5f1,same,D26.4f5,
+D26.5f3,same,D26.4f6,
+D26.6f2,same,D26.6f1,
+D27.6f1,same,D27.5f1; D27.5f2,
+D28.3f6,same,D28.3f1,
+D28.3f8,same,D28.3f2; D28.3f3,
+D28.4f2,same,D28.4f1,

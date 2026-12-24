@@ -1,0 +1,210 @@
+fid,mark,with,what_to_do
+A1.7f21,source,openstax_principles-management.txt,"Cite the actual primary source for the 11 business models (IIBF CAIIB ABFM Module A Unit 1 / Adrian Slywotzky, The Profit Zone) instead of OpenStax."
+A1.8f23,source,openstax_principles-management.txt,"Limit OpenStax-cited points to general macro-environment concepts or cite RBI/IIBF primary sources for Indian banking forces (NBFCs, UPI, NPAs, NIMs)."
+A3.3f1,source,openstax_principles-management.txt,Cite NCERT Business Studies Class XII Chapter 5 (https://ncert.nic.in/textbook/pdf/lebs105.pdf) for the 4-step organising process.
+A4.5f1,source,openstax_principles-management.txt,Cite NCERT Business Studies Class XII Chapter 6 (https://ncert.nic.in/textbook/pdf/lebs106.pdf) on importance of staffing or quote the matching OpenStax HRM text.
+A6.6f1,source,openstax_principles-management.txt,Quote OpenStax's actual 4-step control process text and cite NCERT Ch. 8 (lebs108.pdf) / eGyanKosh Unit-13 for Critical Point Control and Management by Exception.
+A1.5f24,source,openstax_principles-management.txt / IGNOU eGyanKosh,Replace with primary academic textbook: OpenStax Principles of Management or IGNOU eGyanKosh Management Science unit.
+A1.6f9,source,"IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 1)","Replace with IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 1) or Adrian Slywotzky, The Profit Zone."
+A1.7f16,source,openstax_principles-management.txt / IGNOU eGyanKosh,Replace with OpenStax Principles of Management (Ch. 8-9) or IGNOU eGyanKosh Strategic Management unit.
+A1.7f17,source,"IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 1)","Replace with IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 1) or Adrian Slywotzky, The Profit Zone."
+A1.7f19,source,"IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 1)","Replace with IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 1) or Adrian Slywotzky, The Profit Zone (and deduplicate with A1.6f9)."
+A1.8f19,source,openstax_principles-management.txt / https://ebooks.inflibnet.ac.in/mgmtp12/chapter/environment-analysis/,Replace with OpenStax Principles of Management (Section 8.3 PESTEL) or INFLIBNET e-PG Pathshala Environment Analysis.
+A1.8f20,source,openstax_principles-management.txt / INFLIBNET e-PG Pathshala,Replace with OpenStax Principles of Management (Chapter 8 SWOT) or INFLIBNET e-PG Pathshala.
+A2.8f15,source,"IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 2)","Cite only the primary IIBF CAIIB ABFM Macmillan textbook (Module A, Unit 2) or DDE GJUST textbook without Ambitious Baba."
+A4.7f12,source,https://ncert.nic.in/textbook/pdf/lebs106.pdf / IGNOU eGyanKosh,"Replace with NCERT Business Studies Class XII Ch. 6 (lebs106.pdf), IGNOU eGyanKosh HRM, or IIBF CAIIB ABFM textbook."
+A4.12f14,source,https://egyankosh.ac.in/bitstream/123456789/14919/1/Unit-9.pdf,Replace with IGNOU eGyanKosh Performance Appraisal (https://egyankosh.ac.in/bitstream/123456789/14919/1/Unit-9.pdf).
+A4.12f15,source,IGNOU eGyanKosh / IIBF CAIIB ABFM Macmillan textbook,Replace with IGNOU eGyanKosh Job Evaluation unit or IIBF CAIIB ABFM Macmillan textbook.
+A4.12f16,source,https://egyankosh.ac.in/bitstream/123456789/14919/1/Unit-9.pdf,Replace with IGNOU eGyanKosh Performance Appraisal (https://egyankosh.ac.in/bitstream/123456789/14919/1/Unit-9.pdf).
+A4.12f17,source,https://egyankosh.ac.in/bitstream/123456789/14919/1/Unit-9.pdf,Replace with IGNOU eGyanKosh Performance Appraisal (https://egyankosh.ac.in/bitstream/123456789/14919/1/Unit-9.pdf) and IIBF CAIIB ABFM textbook.
+A4.12f19,source,IGNOU eGyanKosh / IIBF CAIIB ABFM Macmillan textbook,Replace with IGNOU eGyanKosh Job Evaluation unit or IIBF CAIIB ABFM Macmillan textbook (and merge with A4.12f15).
+A5.6f14,source,https://egyankosh.ac.in/bitstream/123456789/12233/1/Unit-13.pdf,Replace with IGNOU eGyanKosh Communication unit (https://egyankosh.ac.in/bitstream/123456789/12233/1/Unit-13.pdf) or NCERT lebs107.pdf.
+A6.8f23,source,openstax_principles-finance.txt (Section 6.6 DuPont Method),Replace with OpenStax Principles of Finance (Section 6.6 DuPont Method) / CFA Institute corporate finance text.
+A1.3f9,same,A1.3f5,
+A1.5f19,same,A1.5f2,
+A1.5f20,same,A1.5f1,
+A1.7f19,same,A1.6f9,
+A1.7f15,same,A1.8f2,
+A1.8f17,same,A1.8f1,
+A1.8f18,same,A1.8f3,
+A3.5f13,same,A3.11f2,
+A3.12f13,same,A3.12f1,
+A3.12f14,same,A3.12f2,
+A4.11f5,same,A4.11f1,
+A4.11f12,same,A4.11f1,
+A4.12f15,same,A4.12f19,
+A5.3f2,same,A5.3f1,
+A5.4f16,same,A5.4f7,
+A5.4f17,same,A5.4f9,
+A5.4f18,same,A5.4f11,
+A5.5f24,same,A5.5f9,
+A5.5f25,same,A5.5f1,
+A5.5f26,same,A5.5f5,
+A5.5f27,same,A5.5f7,
+A5.5f28,same,A5.5f6,
+A5.6f3,same,A5.6f1,
+A6.2f5,same,A6.2f1,
+A6.8f19,same,A6.8f2,
+A6.8f20,same,A6.8f16,
+A6.8f23,same,A6.8f22,
+B1.2f9,source,openstax_principles-finance.txt (Ch. 4),Replace the quote with a primary passage on determinants of retained earnings / internal accruals.
+B1.5f9,source,openstax_principles-finance.txt (Ch. 10),Replace the quote with the bond pricing formula passage from OpenStax Principles of Finance Ch. 10.
+B1.5f11,source,companies_act_2013.txt (s. 71(2)-(3)),Cite a corporate finance or company law text covering registered/bearer and redeemable/irredeemable debentures.
+B3.1f1,source,openstax_principles-finance.txt (Ch. 16.5),Replace with an actual verbatim quote on capital budgeting / NPV wealth maximisation from OpenStax Ch. 16.
+B3.3f3,source,openstax_principles-finance.txt (Ch. 4),Replace with the verbatim CCC formula passage (Inventory Period + Receivables Period - Payables Period).
+B3.3f9,source,openstax_principles-finance.txt,Replace with a primary quote on short-term and medium-term financial forecasting horizons.
+B3.9f2,source,openstax_principles-finance.txt,Replace with an actual ARR quote from OpenStax Managerial Accounting Ch. 11 or IGNOU Unit-7.
+B4.1f1,source,openstax_principles-finance.txt (Ch. 16.5),Replace with a substantive quote from IGNOU Unit-11: International Capital Budgeting.
+B4.2f1,source,openstax_principles-finance.txt,Replace with an IRP forward-rate quote from an international finance textbook or IGNOU Unit-11.
+B4.2f10,source,openstax_principles-finance.txt,Replace with a primary quote on effective home-currency cost of foreign borrowing.
+B4.3f1,source,openstax_principles-finance.txt,Replace with a primary quote on the International Fisher Effect.
+B4.5f8,source,openstax_principles-finance.txt (Preface),Replace with a primary quote on mutual fund total return / NAV pricing.
+B4.10f1,source,openstax_principles-finance.txt (Ch. 16.5),Replace with a verbatim quote from IGNOU Unit-11: International Capital Budgeting.
+B4.11f1,source,openstax_principles-finance.txt (Ch. 16.5),Replace with a verbatim quote from IGNOU Unit-11: International Capital Budgeting.
+B4.13f1,source,openstax_principles-finance.txt (Ch. 16.5),Replace with a verbatim quote from FEMA Borrowing & Lending Regs 2(1)(b) or OECD Transfer Pricing Guidelines.
+B5.9f1,source,https://ub1.uvs.edu/site/local/ebooks/ER%20001014.pdf,Replace with a verbatim Certainty Equivalent quote from IGNOU Unit-7.
+B5.9f2,source,https://ub1.uvs.edu/site/local/ebooks/ER%20001014.pdf,Replace with a verbatim RADR definition quote from IGNOU Unit-7.
+B6.1f15,source,openstax_principles-finance.txt,Replace with a verbatim CVP contribution margin ratio quote from OpenStax Managerial Accounting Ch. 3.
+B1.4f9,source,RBI Master Direction on Housing Finance / OpenStax Principles of Finance,Replace with RBI Master Direction on Housing Finance or OpenStax Principles of Finance.
+B1.4f13,source,RBI Master Circular on Loans and Advances / Working Capital Finance,Replace with RBI Master Circular / Directions on Loans and Advances / Working Capital Finance.
+B3.9f22,source,OpenStax Principles of Finance Ch. 16-17 / IGNOU Unit-7,Replace with OpenStax Principles of Finance Ch. 16-17 or IGNOU Unit-7.
+B3.9f23,source,OpenStax Managerial Accounting Ch. 11 / IGNOU Unit-7,Replace with OpenStax Principles of Managerial Accounting Ch. 11 or IGNOU Unit-7.
+B4.1f8,source,UNCTAD World Investment Report / OECD Benchmark Definition of FDI,Replace with UNCTAD World Investment Report or OECD Benchmark Definition of FDI.
+B4.2f9,source,FEDAI Rules / Madura International Financial Management,Replace with FEDAI Rules or standard international finance textbook (Madura / Shapiro).
+B4.2f12,source,FEDAI Rules / Madura International Financial Management,Replace with FEDAI Rules or standard international finance textbook (Madura / Shapiro).
+B4.9f1,source,Ross (1976) Journal of Economic Theory / IGNOU Unit-20,"Replace with Stephen A. Ross (1976), Journal of Economic Theory, or IGNOU Unit-20."
+B6.3f12,source,OpenStax Managerial Accounting / ICMAI Cost Accounting Standards,Replace with OpenStax Managerial Accounting (Standard Costing / Variance Analysis) or ICMAI Cost Accounting Standards.
+B6.3f14,source,OpenStax Managerial Accounting / ICMAI Cost Accounting Standards,Replace with OpenStax Managerial Accounting (Standard Costing / Variance Analysis) or ICMAI Cost Accounting Standards.
+B6.4f8,source,Josephson Institute of Ethics (Making Ethical Decisions) / IIBF ABFM,Replace with Josephson Institute of Ethics primary publication (Making Ethical Decisions) or IIBF CAIIB ABFM textbook.
+B1.1f12,same,B1.1f15,
+B1.2f1,same,B1.2f2,
+B1.3f2,same,B1.3f4; B1.3f5; B1.3f6,
+B1.4f11,same,B1.4f15,
+B1.5f9,same,B1.5f13,
+B2.1f2,same,B2.1f7,
+B2.1f11,same,B2.2f1; B2.2f3,
+B2.2f2,same,B2.2f6; B2.2f7,
+B2.3f1,same,B2.3f2,
+B2.3f9,same,B2.4f1; B2.4f2,
+B2.5f1,same,B2.5f2; B2.5f9,
+B3.2f9,same,B3.2f11,
+B3.3f10,same,B3.3f12,
+B3.7f1,same,B3.7f2,
+B3.9f3,same,B3.9f16,
+B3.9f4,same,B3.9f17,
+B3.9f5,same,B3.9f14,
+B3.9f6,same,B3.9f18,
+B3.9f22,same,B3.9f24,
+B3.9f23,same,B3.9f28,
+B3.9f25,same,B3.9f27,
+B3.10f1,same,B3.10f2,
+B3.10f5,same,B3.10f9,
+B4.2f2,same,B4.2f5; B4.2f6,
+B4.2f9,same,B4.2f12,
+B4.3f1,same,B4.3f2,
+B4.7f1,same,B4.7f2,
+B4.8f1,same,B4.8f3; B4.8f9,
+B4.9f1,same,B4.9f2; B4.9f3,
+B5.1f1,same,B5.1f4,
+B5.2f1,same,B5.2f2,
+B5.3f1,same,B5.3f2,
+B5.4f1,same,B5.4f2,
+B5.5f1,same,B5.5f2; B5.5f8,
+B5.6f1,same,B5.6f2,
+B5.7f1,same,B5.7f2,
+B5.9f1,same,B5.9f3,
+B5.9f2,same,B5.9f5; B5.9f10,
+B5.10f1,same,B5.10f2,
+B6.1f2,same,B6.1f5; B6.1f12,
+B6.1f7,same,B6.1f13,
+B6.2f1,same,B6.2f3; B6.2f11,
+B6.3f1,same,B6.3f3; B6.3f11,
+B6.3f12,same,B6.3f14,
+B6.4f1,same,B6.4f2,
+C1.1f1,source,CAIIB/ABFM/_law/openstax_principles-finance.txt,"Cite IVSC International Valuation Standards (effective 31 January 2025, IVS 103 Valuation Approaches) for the Market, Income, and Cost approaches, not openstax_principles-finance.txt."
+C1.6f2,source,CAIIB/ABFM/_law/openstax_principles-finance.txt,"Use a verbatim quote from openstax_principles-finance.txt or cite a DCF valuation source (such as Damodaran) that explicitly covers Step 1 historical normalization of margins, reinvestment, and working capital."
+C4.12f4,source,CAIIB/ABFM/_law/cci_order_2026_dvt.txt,"Keep cci_order_2026_dvt.txt only for CCI's SBO GMV threshold, and cite an accounting/valuation source (e.g., Ind AS 115 principal-vs-agent revenue recognition or Damodaran) for GMV vs Net Revenue take-rate."
+C5.2f9,source,"Aswath Damodaran, NYU Stern, The Value of Synergy","Cite an official SBI or RBI publication on the 2017 associate-bank merger (e.g., RBI / SBI annual report) to support SBI-specific merger benefits rather than Damodaran's general synergy paper."
+C5.4f1,source,CAIIB/ABFM/_law/openstax_principles-management.txt,"Cite a corporate finance primary source (e.g., Damodaran or IGNOU eGyanKosh Unit-13 as in C5.4f8) that states the mathematical Synergy and Merger NPV formulas."
+C5.5f7,source,CAIIB/ABFM/_law/companies_act_2013.txt (s. 230(2)),"Cite SEBI Master Circular on Schemes of Arrangement by Listed Entities (read with SEBI LODR Regulations 11, 37, and 94) alongside Companies Act 2013 s. 230(2)/s. 247 for the merchant banker fairness opinion and Audit Committee/ID reports."
+C5.6f7,source,CAIIB/ABFM/_law/income_tax_act_2025_part.txt (s. 2),Cite CBIC Notification No. 12/2017-Central Tax (Rate) Entry 2 (transfer of a going concern) for the GST exemption and applicable State Stamp Act for stamp duty.
+C5.7f1,source,CAIIB/ABFM/_law/openstax_principles-finance.txt,"Cite IGNOU eGyanKosh Unit-13 (as in C5.7f4/C5.7f5) for takeover defences and SEBI (SAST) Regulations, 2011 for Indian open-offer triggers."
+C6.3f3,source,CAIIB/ABFM/_law/income_tax_act_2025_part.txt (s. 2),"Cite Section 70 of the Income-tax Act, 2025 directly for the capital gains exemptions on transfer of assets by the amalgamating company and share exchange by shareholders."
+C6.4f6,source,CAIIB/ABFM/_law/income_tax_act_2025_part.txt (s. 2),"Cite the depreciation apportionment and WDV continuity provisions of the Income-tax Act, 2025 (corresponding to old s. 32 sixth proviso and s. 43(6) Expl. 2), not Section 2 definitions."
+C6.7f8,source,CAIIB/ABFM/_law/fema_1999.txt (s. 6 and s. 8),"Note that 'Realisation and repatriation of foreign exchange' is Section 8 of FEMA, 1999 (Section 6 is 'Capital account transactions'), and cite international corporate finance / Income-tax Act 2025 DTAA and transfer-pricing provisions for those points."
+C1.1f11,source,IVSC (https://ivsc.org/new-edition-of-the-international-valuation-standards-ivs-published/),Replace with the primary IVSC source: https://ivsc.org/new-edition-of-the-international-valuation-standards-ivs-published/ and International Valuation Standards (effective 31 January 2025).
+C1.1f14,source,MCA / ICAI Ind AS 113 (Fair Value Measurement),"Replace with official MCA / ICAI Ind AS 113 (Fair Value Measurement) notified under Companies (Indian Accounting Standards) Rules, 2015."
+C1.2f8,source,"IVSC International Valuation Standards (effective 31 January 2025), IVS 103","Replace with primary IVSC International Valuation Standards (effective 31 January 2025), IVS 103 Valuation Approaches (Cost Approach Methods)."
+C1.2f9,source,"IVSC International Valuation Standards (effective 31 January 2025), IVS 103","Replace with primary IVSC International Valuation Standards (effective 31 January 2025), IVS 103 Valuation Approaches (Cost Approach Methods)."
+C1.2f10,source,"IVSC International Valuation Standards (effective 31 January 2025), IVS 103","Replace with primary IVSC International Valuation Standards (effective 31 January 2025), IVS 103 Valuation Approaches (Cost Approach Methods)."
+C1.2f11,source,"IVSC International Valuation Standards (effective 31 January 2025), IVS 103","Replace with primary IVSC International Valuation Standards (effective 31 January 2025), IVS 103 Valuation Approaches (Depreciation/Obsolescence)."
+C1.2f12,source,"IVSC International Valuation Standards (effective 31 January 2025), IVS 103","Replace with primary IVSC International Valuation Standards (effective 31 January 2025), IVS 103 Valuation Approaches (Cost Considerations)."
+C2.1f15,source,ICAI / IGNOU Financial Management (Cost of Capital),"Replace with an authoritative textbook or university source (e.g., IGNOU eGyanKosh Financial Management / ICAI Cost of Capital study material)."
+C2.1f24,source,McKinsey & Company Valuation / Aswath Damodaran (NYU Stern),"Replace with primary valuation literature (e.g., McKinsey & Company Valuation or Aswath Damodaran NYU Stern)."
+C3.2f11,source,Aswath Damodaran (NYU Stern) / IVSC IVS 200,"Replace with primary valuation literature (e.g., Aswath Damodaran Investment Valuation / IVSC IVS 200 Businesses and Business Interests)."
+C3.3f10,source,CAIIB/ABFM/_law/openstax_principles-finance.txt / Aswath Damodaran,"Replace with primary textbook/standards source (e.g., openstax_principles-finance.txt or Aswath Damodaran)."
+C5.2f8,source,CAIIB/ABFM/_law/income_tax_act_2025_part.txt (Section 116),Cite CAIIB/ABFM/_law/income_tax_act_2025_part.txt (Section 116) for lawful tax-loss carry-forward in amalgamations.
+C6.3f8,source,"Income-tax Act, 2025, Section 73 (incometaxindia.gov.in / indiacode.nic.in)","Replace with the official Income-tax Act, 2025 text on incometaxindia.gov.in or indiacode.nic.in."
+C6.3f9,source,"Income-tax Act, 2025, Section 90 (incometaxindia.gov.in / indiacode.nic.in)","Replace with the official Income-tax Act, 2025 text on incometaxindia.gov.in or indiacode.nic.in."
+C4.11f2,same,C5.13f2,
+C2.4f2,same,"C2.4f5, C2.4f11",
+C2.4f1,same,C2.4f4,
+C2.4f8,same,C2.4f12,
+C2.4f9,same,C2.4f13,
+C5.4f1,same,C5.4f8,
+C1.3f1,same,"C1.3f2, C3.6f1, C3.6f2",
+C3.3f1,same,C3.3f3,
+C3.3f2,same,C3.3f5,
+C2.1f2,same,C2.1f6,
+C2.1f3,same,C2.1f7,
+C3.2f2,same,C3.2f6,
+C3.2f3,same,C3.2f7,
+C4.1f9,same,C4.9f8,
+C4.6f1,same,C4.6f8,
+C5.14f1,same,C5.14f2,
+C6.3f1,same,C6.3f3,
+C6.5f1,same,C6.5f2,
+D1.1f2,source,"Damodaran (NYU Stern), Applied Corporate Finance Ch. 7 derivations (ch7deriv.html)","Pair Damodaran's 5-question test with a quote from the 5-question framework in Applied Corporate Finance Ch. 7 derivations covering all five tests (contractual claims, tax deductibility, priority in trouble, fixed life, and management control)."
+D1.3f7,source,"Indian Accounting Standard (Ind AS) 32, Paragraph 18(a)","Cite Ind AS 32 paragraph 18(a), which classifies a preference share providing for mandatory redemption at a fixed or determinable date as a financial liability."
+D1.4f8,source,"FEMA (Non-Debt Instruments) Rules, 2019 (updated 2 Sep 2026)","Quote the primary text directly (e.g., FEMA Non-Debt Instruments Rules, 2019 or Companies Act, 2013 s. 62) when defining share warrants."
+D1.12f5,source,"FEMA (Non-Debt Instruments) Rules, 2019 (updated 2 Sep 2026), Rule 2(vi)",Do not support SAFE/iSAFE with FEMA's convertible-note debt definition; cite an authoritative SAFE/iSAFE or Indian CCPS framework text instead.
+D2.5f3,source,OpenStax Principles of Finance (Ch. 1) — mismatched source on row D2.5f3,"Replace the mismatched preferred-stock source and quote with an authoritative entrepreneurship/VC market-sizing reference covering TAM, SAM, and SOM."
+D2.8f7,source,"SEBI (Alternative Investment Funds) Regulations, 2012 (amended 14 Jul 2026), Regulation 19A(2)",Quote the amended Regulation 19A(2) (w.e.f. 9 Sep 2025) defining an angel investor as an accredited investor or KMP of the angel fund/manager.
+D3.1f9,source,Self-quoted prose on row D3.1f9 (no primary source cited),"Replace the self-quote and generic label (""Industry Standard VC Hierarchy"") with an authoritative corporate-finance or VC governance reference."
+D3.2f6,source,"Reserve Bank of India (Investment in AIF) Directions, 2025 (effective 1 Jan 2026)","Cite RBI (Investment in AIF) Directions, 2025 (effective 1 January 2026) directly with its operative 10%/20%/5% investment and provisioning text."
+D3.8f4,source,"Companies Act, 2013, Section 68(2)(c)","Cite Companies Act, 2013, Section 68(2)(c) directly for the 25% paid-up capital and free reserves buyback ceiling."
+D4.2f4,source,Stanford Encyclopedia of Philosophy — Ethics of AI and Robotics (mismatched quote on D4.2f4),"Replace the mismatched Ethics of AI quote with a primary AI-applications reference covering autonomous vehicles, agriculture, and energy."
+D5.3f7,source,Self-quoted prose from D5.3f2 on row D5.3f7,Cite an authoritative analytics or time-series text directly supporting time aggregation rather than self-quoting D5.3f2.
+D6.1f5,source,ISO/TC 322 Official — ISO 14030 Series (mismatched quote on D6.1f5),Cite ISO 14100:2022 directly rather than quoting ISO 14030-4 verification-body requirements.
+D6.4f2,source,RBI Discussion Paper on Climate Risk & Sustainable Finance (Jul 2022) — mismatched quote on D6.4f2,Cite Government of India's Framework for Sovereign Green Bonds (Nov 2022) or RBI Sovereign Green Bond press release/auction notification.
+D1.10f2,source,"RBI FEMA (Borrowing and Lending) Regulations, 2018 (Amended up to February 16, 2026)","Use the primary RBI Notification No. FEMA.3(R)(5)/2026-RB amending FEMA (Borrowing and Lending) Regulations, 2018 (up to 16 Feb 2026)."
+D5.5f7,source,Google Analytics 4 Official Documentation (developers.google.com/analytics),Replace ingestlabs.com with primary documentation such as Google Analytics 4 (GA4) Official Documentation or Digital Analytics Association (DAA) definitions.
+D5.5f8,source,Google Analytics for Firebase Official Documentation (firebase.google.com/docs/analytics),Replace ingestlabs.com with primary documentation such as Google Analytics for Firebase Official Documentation.
+D6.3f5,source,Regulation (EU) 2020/852 (EU Taxonomy Regulation) & Regulation (EU) 2023/2631,Cite the primary EU legal texts: EU Taxonomy Regulation (EU) 2020/852 and EU Green Bond Standard Regulation (EU) 2023/2631.
+D6.3f6,source,UNFCCC Paris Agreement (2015),Cite the primary UNFCCC Paris Agreement (2015) text directly.
+D6.4f3,source,"Government of India NAPCC (2008) & India Updated First NDC (MoEFCC, Aug 2022)","Cite the primary Government of India NAPCC (2008) document and India's Updated First NDC (UNFCCC, Aug 2022)."
+D6.4f5,source,"MNRE National Green Hydrogen Mission (2023) & Energy Conservation (Amendment) Act, 2022","Cite the primary MNRE National Green Hydrogen Mission document and the Energy Conservation (Amendment) Act, 2022."
+D6.7f6,source,"Department of Economic Affairs, Ministry of Finance — Climate Finance Taxonomy Framework (Dec 2026)",Cite the primary Department of Economic Affairs (Ministry of Finance) Climate Finance Taxonomy Framework (Dec 2026) directly.
+D7.2f2,source,"US SEC Final Rules Release No. 33-11265 (Jan 2024, eff. 1 Jul 2024), 17 CFR 229.1603","Cite US SEC Final Rules Release No. 33-11265 (17 CFR 229.1603(b), Subpart 1600) directly."
+D7.3f6,source,"US SEC Final Rules Release No. 33-11265 & IFSCA (Listing) Regulations, 2024 Reg 56(4)","Cite US SEC Final Rules Release No. 33-11265 (17 CFR 229.1603) and IFSCA (Listing) Regulations, 2024 Reg 56(4) directly."
+D7.8f4,source,"US SEC Final Rules Release No. 33-11265 (Jan 2024, eff. 1 Jul 2024), 17 CFR 229.1603(a)",Cite US SEC Final Rules Release No. 33-11265 (17 CFR 229.1603(a)) directly.
+D7.11f3,source,"US SEC Final Rules Release No. 33-11265 (Jan 2024, eff. 1 Jul 2024), Subpart 1600","Cite US SEC Final Rules Release No. 33-11265 (17 CFR Part 229, Subpart 1600) directly."
+D7.11f6,source,"US SEC Final Rules Release No. 33-11265 (Jan 2024, eff. 1 Jul 2024), 17 CFR 229.1603(b)",Cite US SEC Final Rules Release No. 33-11265 (17 CFR 229.1603(b)) directly.
+D7.12f4,source,"US SEC Final Rules Release No. 33-11265 (Jan 2024, eff. 1 Jul 2024), 17 CFR 229.1603",Cite US SEC Final Rules Release No. 33-11265 (17 CFR 229.1603) directly.
+D1.11f1,same,D1.2f5,
+D2.1f6,same,D1.2f6,
+D1.6f1,same,D1.4f4,
+D1.8f7,same,D1.8f1,
+D4.1f7,same,D4.1f1,
+D4.1f8,same,D4.1f2,
+D4.6f7,same,D4.6f1,
+D4.7f7,same,D4.7f1,
+D4.10f7,same,D4.10f2,
+D5.2f7,same,D5.2f1,
+D5.2f8,same,D5.2f2,
+D5.2f9,same,D5.2f3,
+D5.2f10,same,D5.2f4,
+D5.4f8,same,D5.4f2,
+D5.5f7,same,D5.5f1,
+D5.5f8,same,D5.5f4,
+D7.12f7,same,D7.12f4,
