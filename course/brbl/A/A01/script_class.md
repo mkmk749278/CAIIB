@@ -1,6 +1,6 @@
 # A01 · "What a bank may do, and what makes a company a bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 draft (24 Dec 2026): Gemini r1, mended by Claude; blind listen r1 7 / 7 / exam 8 / 7, all points taken; s. 7(1) and 7(2) read in the Act** · past-question check: 37/37 covered · full mind map · machine check: PASS (full proof, `script_check.py` output, and `qid,line` / `fid,line` tables follow in `from_gemini_BRBL_SCRIPT_A01_r1_part2.md`).
+- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude against the Act itself (ss. 3, 5 to 9) · three fresh blind listens: 7 / 8 / exam 9, 7 / 8 / 9, then **9 / 8.5 / exam 9** (r3), its last points fixed · every past question and fact of the plan placed
 - Syllabus: A1.1, A1.2, A1.4 — statutory definition of banking, counter roles, permitted and prohibited businesses, name restriction, non-banking immovable property, and legal forms of Indian banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -95,7 +95,7 @@ N020 · Next, safe custody. Suppose a customer hands over share certificates or 
 
 > 1 C: "Safe custody: Bank = Bailee · Customer = Bailor (s. 148, Indian Contract Act, 1872)"
 
-N021 · Now suppose the customer hands it over with an instruction: hold these certificates for my granddaughter until she turns twenty-one. That is a specific trust, and the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. Pawnee, pledger and mortgagee belong to loans.
+N021 · Now suppose the customer hands it over with an instruction: hold these certificates for my granddaughter until she turns twenty-one. That is a specific trust, and the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. If a question leaves out bailee, trustee is the word it wants. Pawnee, pledger and mortgagee belong to loans.
 
 > 1 C: "Safe custody: Bailee (or Trustee if entrusted under a trust) · Never pawnee, pledger, or mortgagee"
 
@@ -103,7 +103,7 @@ N022 · Do not mix safe custody up with two neighbours at the counter. When the 
 
 > 1 C: "Locker: Lessor–Lessee · Pledge: Pawnor–Pawnee · Safe custody: Bailor–Bailee"
 
-N023 · Before Vikrant leaves the deposit counter, one rule there still puzzles him. Why did every new depositor at his old branch have to go through Know Your Customer, KYC for short, and Customer Due Diligence, CDD? A neighbour told him it is there so that the government can open zero-balance accounts.
+N023 · Before Vikrant leaves the deposit counter, one rule there still puzzles him. Why did every new depositor at his old branch have to go through Know Your Customer, KYC for short, and Customer Due Diligence, CDD? One customer told him it is only there so that the government can open zero-balance accounts.
 
 > 1 C: "Why does KYC / CDD exist?"
 
@@ -111,7 +111,7 @@ N024 · Not at all, says Mubina. KYC and CDD norms exist to stop banks from bein
 
 > 1 C: "KYC / CDD = prevent Money Laundering & Terrorist Financing · Zero-balance = BSBDA"
 
-N025 · Now Vikrant is back at his counter. A customer deposits fifty thousand rupees into a savings account. Who is the debtor and who is the creditor?
+N025 · Still at that counter, a customer deposits fifty thousand rupees into a savings account. Who is the debtor and who is the creditor?
 
 > 1 C: "Rs 50,000 savings deposit: who is debtor, who is creditor?" · H: 5 s
 
@@ -175,7 +175,7 @@ N039 · First, the positive duty under section seven one. Every company carrying
 
 > 1 C: "s. 7(1) Positive duty: banking company MUST use 'bank', 'banker', or 'banking'"
 
-N040 · Then comes the ban, and it has two halves. No other company may use bank, banker or banking in its name. And under section seven two, no firm, no single person and no group of persons may use bank, banking or banking company. Her brother's Puttur Banking House is a firm, so that board has to come down.
+N040 · Then comes the ban, and it has two halves. No other company may use bank, banker or banking in its name. For everybody else, section seven two has its own three words: no firm, no single person and no group of persons may use bank, banking or banking company. Her brother's Puttur Banking House is a firm, so that board has to come down.
 
 > 1 C: "Not a bank? Then not the word. Other companies: s. 7(1), bank · banker · banking. Firms, persons, groups: s. 7(2), bank · banking · banking company"
 
