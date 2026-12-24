@@ -24,7 +24,7 @@
 One class each although a little over 35 facts: C13 (38), C26 (36).
 
 ## Corrections for the scripts
-1. **C06 and C07:** the auction rows C6.4f1 to f3 belong to C06b. The "seven days" for the possession notice (C6.1f23): read rule 8(2) once more before it is spoken. "Within six months" (question C6.1-15) has no basis in the rules: teach it as a wrong option.
+1. **C06 and C07:** the auction rows C6.4f1 to f3 belong to C06b. The possession notice goes into two newspapers within seven days (rule 8(2), C6.1f24). "Within six months" (question C6.1-15) has no basis in the rules: teach it as a wrong option.
 2. **C12 case:** the borrower is a person (Gurpreet Singh Gill) in the loans and a company in the moratorium. Make it one of the two all through; a section 14 moratorium needs a company.
 3. **C14 case:** a Presiding Officer appointed under the Tribunals Reforms Act, 2026 can resign only after that Act came into force: check the date in the fact sheet first.
 4. **C04:** the council is chaired by an officer not below Joint Director since 15 Dec 2026; "State Director of Industries" is the old answer (C2.8-1, C2.8-5).
