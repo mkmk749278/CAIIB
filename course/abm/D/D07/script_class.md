@@ -241,9 +241,9 @@ N073b · And if something looks wrong, the amount does not matter at all. That i
 
 > 1 C: "STR: any amount · do not tip off the customer"
 
-N073c · How fast must it go? Within seven working days, once the bank has come to the view that the thing is suspicious.
+N073c · How fast must it go? Promptly, once the bank is satisfied that the thing is suspicious. Older books say within seven working days. That limit was taken out in October twenty twenty-three, so do not wait for a seventh day.
 
-> 1 C: "STR: within 7 working days of concluding that it is suspicious"
+> 1 C: "STR: promptly, once satisfied that it is suspicious · Old rule (till Oct 2023): within 7 working days"
 
 ## Mangaluru, Netravati Commercial Bank
 
