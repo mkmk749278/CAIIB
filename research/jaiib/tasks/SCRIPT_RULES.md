@@ -30,3 +30,15 @@ Learner: a new bank officer, often from science or arts, tired, on a phone, firs
 18. No exclamation marks, no "tonight" or "good evening", no lesson codes, no coaching name, no other channel, no human past for the teacher. No "lock in", "master the", "golden rule", "crisp", "seal", "near miss", "wrong key". Never make fun of older staff, women, a region or a community.
 19. Every spoken line is `N001 · text`, with one cue under it on its own line: `> 1 C: "a few words"`, the pause inside the cue (`· H: 5 s`). One simple large picture per idea. No tag, bold or bracket inside the voice.
 20. Before you save: `python3 script_check.py <your script>` must print PASS. Then read it aloud once as the tired officer, and mend every place where you had to hold four things in your head.
+
+## Learnt from the first blind listeners (24 Dec 2026): each of these cost A01 a point
+21. **No echo questions.** If the answer case is the same as the example just taught (a factory, then a rice mill), the listener is not thinking. Teach with one case, ask with a different one that needs the rule.
+22. **Ask right after teaching.** The small test of a rule comes directly after that rule, not after two more rules.
+23. **The clue comes before the pause.** Never ask about a thing (a Nidhi company) whose key fact comes only in the answer.
+24. **A commerce word gets a plain meaning the first time**, five to eight words: paid-up capital, reserves, face value, treasury bill, government security, draft, debtor.
+25. **Nobody is named before they walk in**, and no new officer appears without a word about who it is.
+26. **A bridge at every turn**: before a new topic, one line says why it comes now, out of what was just said. A sideways topic goes where the story needs it, not where the syllabus lists it.
+27. **Two equal figures close together** (25 % deposits, 25 % rural) are kept apart: say one of them in another way ("one in four") or put a scene between.
+28. **The section number is said the same way** in teaching, question and recall.
+29. **The last recall is one question at a time**, each with its own pause. A sum needs 15 to 20 seconds, a yes / no case 6 to 8.
+30. **The closing works without the picture**: whole sentences to a friend, not "one road says".

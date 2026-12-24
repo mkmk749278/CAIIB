@@ -1,6 +1,6 @@
 # A01 · "What Makes a Bank a Bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 (24 Dec 2026)** · Gemini r1, mended by Claude (echo checks, pace, two repeated case questions, the 75% rule proved in RBI's 2014 guidelines) · 16 of 16 past questions, 15 of 15 facts · two blind listens running
+- Status: **c3 (24 Dec 2026)** · Gemini r1, mended by Claude (echo checks, pace, two repeated case questions, the 75% rule proved in RBI's 2014 guidelines) · 16 of 16 past questions, 15 of 15 facts · two blind listens running
 - Syllabus: A1.1 Definition of banking, banking company, licensing, permitted and prohibited business, statutory limits, Nidhi companies, Payments Banks.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Basavaraj (cotton merchant), Rafiq (bus-stand tea seller). Case: Sharavathi Commercial Bank, Shivamogga: Manjunath, Devika, Shankar.
@@ -40,7 +40,7 @@ N007 · Gowri takes two things from the counter, a passbook and a cheque leaf. L
 
 > 1 C: "Passbook + cheque leaf = the core of banking"
 
-N008 · The definition stands in the Banking Regulation Act of nineteen forty-nine. We will call it the BR Act. Not the RBI Act, and not the Negotiable Instruments Act, though both names will be offered to you.
+N008 · The definition stands in the Banking Regulation Act of nineteen forty-nine. We will call it the BR Act. The RBI Act and the Negotiable Instruments Act will also stand among your options. Leave them.
 
 > 1 C: "Defined in: Banking Regulation Act, 1949 (BR Act)"
 
@@ -52,7 +52,7 @@ N010 · Hear the three parts in that line. Deposits of money, so not cotton and 
 
 > 1 C: "Three pillars: 1. Money (not goods) · 2. From the public · 3. For lending or investment"
 
-N011 · Why does the purpose matter, asks Keerthana. Think of a factory that collects money from townspeople only to buy its own raw material. It does not lend that money and does not invest it. So it is not doing banking.
+N011 · Why does the purpose matter, asks Keerthana. Because a bank does not keep your money in a box, and it does not spend it on itself. It passes the money on, as a loan or as an investment.
 
 > 1 C: "Deposits for own trading or manufacturing ≠ banking"
 
@@ -60,7 +60,7 @@ N012 · Now turn to the passbook. The customer must be able to get the money bac
 
 > 1 C: "Repayable on demand (savings) or otherwise (fixed deposit)"
 
-N013 · And now the cheque leaf. The money must be withdrawable by cheque, draft, order or otherwise. That last word is why a withdrawal slip and an ATM are also fine.
+N013 · And now the cheque leaf. The customer must be able to take the money out by cheque, by draft, by a written order, or otherwise. That last word is why a withdrawal slip and an ATM are also fine.
 
 > 1 C: "Withdrawable by cheque, draft, order, or otherwise (not cheques alone)"
 
@@ -68,7 +68,7 @@ N014 · The next clause, Section five c, gives us the banking company. It is sim
 
 > 1 C: "Section 5(c): Banking company = any company transacting banking in India"
 
-N015 · Just then an old man at the next window hands over his income tax challan. Keerthana asks Gowri, is that also banking? No, says Gowri. We collect tax for the government as its agent. It is a service, not our main business.
+N015 · Just then an old man at the next window hands over his income tax challan. We are taking his money too, says Keerthana. Is that banking? No, says Gowri. It is not his deposit. We only collect tax for the government, as its agent.
 
 > 1 C: "Tax collection = agency service, not the main business of a bank"
 
@@ -144,15 +144,7 @@ N032 · Discount bills, what is that? Basavaraj sells cotton to a mill, and the 
 
 > 1 C: "Bill: written order to pay later · discounting: the bank pays today, less a charge"
 
-N033 · Not every bank does everything on that list. Some do: small accounts, big companies, and investment business too, all in one bank. That is called universal banking.
-
-> 1 C: "Universal banking = full spectrum (retail, wholesale, investment) under one roof"
-
-N034 · The opposite is narrow banking. There the bank puts the deposits only into very safe things such as government securities. And two easy words in between: retail banking is for ordinary persons, like the owner of a tea stall. Wholesale banking is for big companies.
-
-> 1 C: "Retail = individuals · Wholesale = big firms · Narrow = risk-free govt securities · Universal = all"
-
-N035 · But permission is not freedom, says Gowri. Three more sections stand around the bank like a fence. One is about its own shares, one about other companies' shares, and one about RBI.
+N035 · But even these permitted things have limits, says Gowri. Three more sections stand around the bank like a fence. One is about its own shares, one about other companies' shares, and one about RBI.
 
 > 1 C: "Three fences: own shares (s. 13) · other companies' shares (s. 19) · RBI's directions (s. 35A)"
 
@@ -160,13 +152,21 @@ N036 · First, its own shares. Kadamba Bank wants more capital, so it sells new 
 
 > 1 C: "Fence 1: why cap share-issue commission?"
 
-N037 · So Section thirteen puts a limit. Commission, brokerage and discount together may not be more than two and a half per cent of the issue price, the price at which the share is sold.
+N037 · So Section thirteen puts a limit on this cost of selling shares. The commission, the brokerage and any price cut together may not be more than two and a half per cent of the issue price. The issue price is the price at which the share is sold.
 
 > 1 C: "Section 13: max 2.5% of ISSUE PRICE of shares"
 
 N038 · Old books say two and a half per cent of the paid-up value, that is, the part of the share money already paid in. That changed in twenty thirteen. Today it is the issue price. And if an option says Section thirteen b, leave it. There is no such clause.
 
 > 1 C: "Old: paid-up value · since 2013: issue price · s. 13 has no clause (b)"
+
+N044 · Try it. Kadamba Bank sells a share for one hundred rupees. The value printed on the share, called the face value, is only ten. The broker asks for three rupees on each share. May the bank pay it?
+
+> 1 C: "Sold at ₹100 · printed value ₹10 · broker ₹3 per share · allowed under s. 13?" · H: 10 s
+
+N045 · No. The share is sold at one hundred, so the limit is two rupees and fifty paise. Three rupees is too much.
+
+> 1 C: "No: 3% exceeds the 2.5% cap on issue price"
 
 N039 · Second, other companies' shares. Gowri points at the textile mill across the road. If our bank bought most of that mill, she says, and the mill failed, the bank would fall with it.
 
@@ -184,21 +184,21 @@ N042 · Third, RBI. A new danger appears, say, a fraud that no Act has thought o
 
 > 1 C: "Section 35A(1): RBI power to issue binding directions in public interest / banking policy"
 
-N043 · Two neighbours of this section confuse everybody. In Section twenty-one, RBI controls advances, that means loans. In Section thirty-five, RBI sends its inspectors. In thirty-five A, it gives directions. Loans, inspection, directions.
+N043 · Two other sections sound like this one, so keep them apart. Twenty-one is about advances, that means loans. Thirty-five is about the inspectors RBI sends. Thirty-five A is about directions. One small letter changes the answer.
 
 > 1 C: "s. 21 = control advances · s. 35 = inspection · s. 35A = general binding directions"
 
-N044 · Let us test the first fence. A bank sells a share for one hundred rupees, though the value printed on it, the face value, is only ten. The broker will get three rupees for each share. Is that allowed?
+## Kinds of banks, and Rafiq's Payments Bank
 
-> 1 C: "Issue price ₹100 · face value ₹10 · brokerage ₹3 per share · allowed under s. 13?" · H: 8 s
+N033 · So far we spoke of one bank. But banks are not all alike, says Gowri. By the work they do, one kind does nearly everything: small accounts, big companies, and even buying and selling investments for customers. That is universal banking. The opposite is narrow banking. It puts the deposits only into very safe things, such as government securities, which are loans to the government.
 
-N045 · No. Three rupees on an issue price of one hundred rupees is three per cent, which crosses the two and a half per cent ceiling of Section thirteen.
+> 1 C: "By work: universal (nearly everything) ↔ narrow (deposits only into very safe assets)"
 
-> 1 C: "No: 3% exceeds the 2.5% cap on issue price"
+N034 · There is also a second way to sort them, by the customer. Retail banking is for ordinary persons, like the owner of a tea stall. Wholesale banking is for big companies.
 
-## Payments Banks: small deposits, zero loans
+> 1 C: "By customer: retail (persons) · wholesale (big companies)"
 
-N046 · After lunch Rafiq, who runs the tea stall at the bus stand, comes in. He shows Keerthana a debit card and a phone app from a Payments Bank. Is this a real bank, he asks. Yes, says Gowri, with an RBI licence. But it may do only a part of what we do.
+N046 · And after lunch the owner of a tea stall really comes in. This is Rafiq, from the bus stand. He shows Keerthana a debit card and a phone app from a Payments Bank. Is this a real bank, he asks. Yes, says Gowri, with an RBI licence. But it is close to the narrow kind. It may do only a part of what we do.
 
 > 1 C: "Rafiq (tea seller) · Payments Bank debit card & app"
 
@@ -222,11 +222,11 @@ N051 · Rafiq has one more wish. He needs twenty thousand rupees for a new tea b
 
 > 1 C: "NO loans · NO credit cards · ATM and debit cards ONLY"
 
-N052 · Then what does it do with all the deposits, asks Keerthana. It puts them where they are safe. At least seventy-five per cent goes to the government, into its securities and treasury bills of up to one year. A treasury bill is simply a short loan to the government. At most twenty-five per cent stays as deposits with other banks.
+N052 · Then what does it do with all the deposits, asks Keerthana. Most of it is lent to the government, because that is safe. At least seventy-five per cent goes into government securities and treasury bills of up to one year. A treasury bill is simply a short loan to the government. The rest may lie as deposits with other banks.
 
 > 1 C: "At least 75% of demand deposits: G-Secs / T-bills up to 1 year · at most 25%: deposits with other scheduled commercial banks"
 
-N053 · And it must go where the need is. At least twenty-five per cent of its access points must be in rural centres. An access point is any place where a customer is served, also the small shop that works for the bank as its business correspondent.
+N053 · One more rule, and it is not about money but about places. At least one in four of its access points must be in rural centres. That is twenty-five per cent. An access point is any place where a customer is served, also the small shop that works for the bank as its business correspondent.
 
 > 1 C: "At least 25% of physical access points (incl. business correspondents) in rural centres"
 
@@ -240,9 +240,9 @@ N056 · No. Even though fifty thousand rupees is below two lakh, Payments Banks 
 
 ## Shivamogga, Sharavathi Commercial Bank
 
-N057 · Our second branch is in Shivamogga, Sharavathi Commercial Bank. Two officers sit there, Manjunath and Shankar, and in one afternoon five people bring them five questions. Answer before they do.
+N057 · These rules are easy to say and harder to use. So let us use them. Five people come with five questions to another branch, Sharavathi Commercial Bank in Shivamogga. Answer before the officers do.
 
-> 1 C: "Case: Sharavathi Commercial Bank, Shivamogga · Manjunath · 5 questions"
+> 1 C: "Case: Sharavathi Commercial Bank, Shivamogga · 5 questions"
 
 N058 · First. A new clerk says, our three-year deposit is not banking, because the customer cannot take the money on demand. Is the clerk right?
 
@@ -260,19 +260,19 @@ N061 · She may not. Lending alone does not make a bank. Without deposits from t
 
 > 1 C: "No: not a banking company, so no 'bank', 'banker', 'banking'"
 
-N062 · Third, a small sum. The bank has eighty crore rupees of paid-up capital and reserves. It wants shares of a textile company whose paid-up capital is one hundred crore. How much may it hold at most?
+N062 · Third, a small sum, so take your calculator. The bank has eighty crore rupees of paid-up capital and reserves. It wants shares of a textile company whose paid-up capital is one hundred crore. How much may it hold at most?
 
-> 1 C: "3. Bank: capital + reserves ₹80 cr · Company: paid-up capital ₹100 cr · maximum holding?" · H: 12 s
+> 1 C: "3. Bank: capital + reserves ₹80 cr · Company: paid-up capital ₹100 cr · maximum holding?" · H: 20 s
 
 N063 · Take thirty per cent of each. Of one hundred crore it is thirty crore. Of eighty crore it is twenty-four crore. The smaller one counts: twenty-four crore rupees.
 
 > 1 C: "100 × 30% = 30 · 80 × 30% = 24 → ₹24 crore"
 
-N064 · Fourth. RBI sees that many banks sell a risky product to old people, and it orders all of them to stop. Manjunath says, that is Section thirty-five. Shankar says, no, it is thirty-five A. Who is right?
+N064 · Fourth. RBI sees that many banks sell a risky product to old people, and it orders all of them to stop. Which section gives RBI this power: thirty-five, or thirty-five A?
 
-> 1 C: "4. RBI orders all banks to stop a product · s. 35 or s. 35A?" · H: 5 s
+> 1 C: "4. RBI orders all banks to stop a product · s. 35 or s. 35A?" · H: 6 s
 
-N065 · Shankar. An order to do or stop something is a direction, thirty-five A. Section thirty-five is the visit of the inspectors.
+N065 · Thirty-five A. An order to do or stop something is a direction. Section thirty-five is the visit of the inspectors.
 
 > 1 C: "s. 35A = directions · s. 35 = inspection"
 
@@ -294,13 +294,13 @@ N069 · The Banking Regulation Act of nineteen forty-nine. The others say nothin
 
 > 1 C: "Banking Regulation Act, 1949"
 
-N070 · Two. A company accepts grain from farmers, keeps it, and lends it out to others. Everybody in the village may come. Is this banking?
+N070 · Two. A company takes deposits of money from anybody and lends it out. But it gives no cheque book. Its customers take money out with a slip at the counter. It says, without cheques we are not banking, so we need no licence. Is that right?
 
-> 1 C: "2. Accepts grain from the public and lends it · banking?" · H: 5 s
+> 1 C: "2. Deposits from the public, lends, but only withdrawal slips, no cheques · banking?" · H: 6 s
 
-N071 · No. Banking means deposits of money, and grain is not money.
+N071 · It is wrong. The law says by cheque, draft, order or otherwise. The slip is the otherwise. So this is banking, and it needs RBI's licence.
 
-> 1 C: "No: deposits must be money"
+> 1 C: "Banking: 'or otherwise' → licence needed"
 
 N072 · Three. One bank has a counter for students, a desk for large factories, and an investment department. What do we call this kind of banking?
 
@@ -338,7 +338,7 @@ N079 · Five b. And the broker's commission on a bank's own shares, how much at 
 
 N079a · Two and a half per cent of the issue price. Next, shares of another company?
 
-> 1 C: "2.5% of issue price · 3. Section 19(2) cap?" · H: 4 s
+> 1 C: "2.5% of issue price · 3. Section 19(2) cap?" · H: 6 s
 
 N079b · Thirty per cent, of that company's paid-up capital or of the bank's own capital and reserves, whichever is smaller. And the last: how much may lie in a Payments Bank at the end of the day?
 
@@ -348,7 +348,7 @@ N079c · Two lakh rupees.
 
 > 1 C: "₹2 lakh"
 
-N080 · If you kept these, this class is yours. What banking is. Who may use the name, and why a bank never trades. What a bank may do, inside its three fences. And Rafiq's small bank, which takes deposits but gives no loans.
+N080 · So now you know what banking is, who may use the name, and why a bank never trades. You know what it may do inside its three fences. And you know why Rafiq's small bank takes his deposit but cannot lend him the boiler.
 
 > 1 M: centre "What Makes a Bank" · "Definition: s.5(b) money, public, lending/investment; s.5(c) company" · "Guardrails: s.22 RBI licence; s.7 name rule; s.8 no trading; Nidhi ≠ bank" · "Permitted & Limits: s.6(1) bills/lending; universal banking; s.13 2.5% issue price; s.19(2) 30%; s.35A directions" · "Payments Banks: Rs 2L EOD; demand only; no loans/credit cards; 25% rural"
 
