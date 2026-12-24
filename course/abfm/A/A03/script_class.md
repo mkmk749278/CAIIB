@@ -3,7 +3,7 @@
 - Status: **r1 DRAFT (24 Dec 2026)** · written to `SCRIPT_RULES.md`, `story.md`, `status.md`, and `plan.md` (Steps 1 to 4 only; Steps 5 to 8 belong to A03b) · 47 of 47 past questions and 18 of 18 Steps 1–4 facts placed in spoken lines (2 facts in `facts.csv`, `A1.6f9` and `A1.7f32`, belong to A03b and are noted in part 2) · part 2 (`from_gemini_ABFM_SCRIPT_A03_r1_part2.md`) follows.
 - Syllabus: A1.7 — Strategic Management (direction, process, three levels, corporate grand strategies, and Ansoff's growth matrix).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
-- Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Chitravati Commercial Bank, Anantapur (Padmaja, Maheshwar, Nalini).
+- Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Chitravati Commercial Bank, Anantapur (Sulochana, Maheshwar, Nalini).
 - Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
@@ -44,23 +44,7 @@ N008 · Ranjani has a textbook line for it too, from Mason Carpenter and Gerard 
 
 > 1 C: "Carpenter & Sanders: process of managing formulation and implementation of a strategy"
 
-N009 · Harsha points at a poster on the wall. Number One in Karnataka, it says. Is that a strategy? Ketan asks three things about it. What is the long-term objective? Which course of action have we chosen? And who has given us the people and the money for it?
-
-> 1 C: "3 dimensions of strategy (NCERT): long-term objectives · course of action · allocation of resources"
-
-N010 · The poster has no answer to any of the three, so it is only a wish. And even a real strategy, says Ranjani, needs five choices that fit together. Donald Hambrick and James Fredrickson drew them as a diamond. Let us draw it for the payments business.
-
-> 1 C: "Hambrick & Fredrickson: Strategy Diamond (5 interdependent elements)"
-
-N011 · Where shall we play? In small shops in Karnataka and Goa: that is Arenas. How do we get there? We buy a small payments company, or build our own app, or find a partner: that is Vehicles.
-
-> 1 C: "Strategy Diamond (1–2): Arenas (where active) · Vehicles (how to get there)"
-
-N012 · Why will a shopkeeper choose us? His money reaches him in one hour: that is Differentiators. What comes first, and how fast? Hubballi this year, Goa the next: that is Staging. And how will we earn from it? A small fee on each payment: that is Economic Logic. Take away one of the five, and the plan falls down.
-
-> 1 C: "Strategy Diamond (3–5): Differentiators · Staging (speed & sequence) · Economic Logic (returns)"
-
-N013 · Now to your question, Harsha. Before a bank chooses its moves, its leaders write down where the organisation is going, and what it will be when it gets there. That broad statement is the Vision.
+N013 · So take your words one by one, Harsha. Before a bank chooses its moves, its leaders write down where the organisation is going, and what it will be when it gets there. That broad statement is the Vision.
 
 > 1 C: "Vision statement: broad written picture of where the organisation is going and what it will become"
 
@@ -88,9 +72,25 @@ N019 · The first line is the Mission. It names the product and the people, and 
 
 > 1 C: "1. Mission (how: product + market) · 2. Strategic Objective (measurable target)"
 
+N019a · And the last of your big words, strategy? Harsha points at a poster on the wall. Number One in Karnataka, it says. Is that a strategy? Ketan asks three things about it. What is the long-term objective? Which course of action have we chosen? And who has given us the people and the money for it?
+
+> 1 C: "3 dimensions of strategy (NCERT): long-term objectives · course of action · allocation of resources"
+
+N019b · The poster answers none of the three, so it is only a wish. A real strategy, says Ranjani, is five choices that fit together. Donald Hambrick and James Fredrickson drew them as a diamond. Let us draw it for the payments business.
+
+> 1 C: "Hambrick & Fredrickson: Strategy Diamond (5 interdependent elements)"
+
+N019c · Where shall we play? In small shops in Karnataka and Goa: that is Arenas. How do we get there? We buy a small payments company, or build our own app, or find a partner: that is Vehicles.
+
+> 1 C: "Strategy Diamond (1–2): Arenas (where active) · Vehicles (how to get there)"
+
+N019d · Why will a shopkeeper choose us? His money reaches him in one hour: that is Differentiators. What comes first, and how fast? Hubballi this year, Goa the next: that is Staging. And how will we earn from it? A small fee on each payment: that is Economic Logic. Take away one of the five, and the plan falls down.
+
+> 1 C: "Strategy Diamond (3–5): Differentiators · Staging (speed & sequence) · Economic Logic (returns)"
+
 ## The four-step loop: Wheelen and Hunger's process
 
-N020 · We now know what a bank is aiming for. Next, how does Panaji turn a ten-year vision into real work without losing its way? Ranjani draws a four-part circle on the back of the slide. This is the strategic management process described by Thomas Wheelen and David Hunger.
+N020 · So all your big words have a place now, Harsha. Next, how does Panaji turn a ten-year vision into real work without losing its way? Ranjani draws a four-part circle on the back of the slide. This is the strategic management process described by Thomas Wheelen and David Hunger.
 
 > 1 C: "From destination to action · Wheelen & Hunger's 4 sequential elements"
 
@@ -134,21 +134,21 @@ N030 · Harsha looks at the four-step circle and frowns. Does a bank finish step
 
 > 1 C: "Drawn in sequence (1→2→3→4), executed simultaneously as a continuous cycle"
 
-N031 · One more author draws it a little differently. Fred David has three stages: formulation, implementation and evaluation. He does not count scanning as a stage of its own.
-
-> 1 C: "Fred David: 3-stage model (omits Environmental Scanning as a separate first stage)"
-
 N032 · Harsha closes his eyes and repeats the four steps. Scanning, foundation... No, says Ketan. There is no foundation in it. The second step is formulation, making the plan.
 
 > 1 C: "Scanning → Formulation → Implementation → Evaluation & Control · ✗ no 'Foundation'"
 
 N033 · Let us test the difference between stages three and four. Suppose Ranjani checks Hubballi's quarterly loan-turnaround report, sees that forty branches are two days behind target, and sends a training team to fix the gap. Which stage of Wheelen and Hunger's process is she carrying out?
 
-> 1 C: "Comparing actual turnaround vs target and fixing the gap → which stage?" · H: 5 s
+> 1 C: "Comparing actual turnaround vs target and fixing the gap → which stage?" · H: 8 s
 
 N034 · Strategy Evaluation and Control. She compared the result with the target and corrected the gap. If she were setting up the training budget and the procedures for a new plan, that would be Implementation.
 
 > 1 C: "Strategy Evaluation & Control (not Implementation: budgets & procedures)"
+
+N034a · Keep these four steps, says Ranjani, and one small warning with them. Another author, Fred David, counts only three stages: formulation, implementation and evaluation. For him, scanning is a part of formulation and not a stage of its own.
+
+> 1 C: "Fred David: 3 stages (formulation · implementation · evaluation) vs Wheelen & Hunger: 4"
 
 ## Three levels of strategy: who decides what
 
@@ -160,7 +160,7 @@ N036 · Level one is Corporate Strategy, prepared by top management for the whol
 
 > 1 C: "1. Corporate Strategy: top management · whole company portfolio (growth / stability / retrenchment)"
 
-N037 · Level two is Business-Level Strategy. Here we step inside one single business or Strategic Business Unit, called an SBU for short. Business-level strategy defines how that single unit organises its activities to compete against rivals in its own industry—through cost leadership, differentiation, or focus.
+N037 · Level two is Business-Level Strategy. Here we step inside one single business, called a Strategic Business Unit, or SBU for short, and ask how it competes with its rivals. It can be the cheapest, or be different in a way that customers value, or serve one small group very well. We open those three in the next class.
 
 > 1 C: "2. Business-Level Strategy: how one SBU competes against rivals (cost leadership, differentiation, focus)"
 
@@ -168,7 +168,7 @@ N038 · Level three is Functional Strategy. Each department, Human Resources, Fi
 
 > 1 C: "3. Functional Strategy: departmental execution (HR, finance, marketing, stocking, schedules)"
 
-N039 · Harsha writes the ladder from top to bottom: Corporate, Business, Functional. Then he looks at his old notes. Here somebody has written Social strategy, he says, and here Tactical and Operational. Where do I put them?
+N039 · Harsha writes the ladder from top to bottom: Corporate, Business, Functional. Then he looks at his old notes. I also have Social strategy here, he says, and Tactical, and Operational. Where do I put them?
 
 > 1 C: "Hierarchy: Corporate > Business > Functional · What about Social / Tactical?"
 
@@ -194,15 +194,15 @@ N044 · All four are about the whole family of businesses. How one business figh
 
 > 1 C: "Corporate Grand Strategies = whole portfolio (distinct from single-SBU Porter strategies)"
 
-N045 · The retail arm is steady, so let us begin there. Stability means that we keep our size and run better. You can simply change nothing. You can pause after years of fast growth, and proceed with caution. Or you can cut some costs to hold up the profit in a bad year, which is called the profit strategy.
+N045 · The retail arm is steady, so let us begin there. Stability means that we keep our size and run better. You can simply change nothing. You can pause after years of fast growth, and proceed with caution. Or, when a healthy business has one bad year, you can trim a few expenses to hold up the profit. That is called the profit strategy.
 
 > 1 C: "1. Stability: No change · Pause / proceed with caution · Profit"
 
-N046 · The payments business is running fast, so the second is Growth, or Expansion. A company can grow by Integration, when it buys its supplier or its rival. By Diversification, into a new line. By Cooperation, in an alliance. Or by Internationalisation, when it goes abroad.
+N046 · The payments business is running fast, so the second is Growth, or Expansion. There are four roads to it. Mandovi Bank can buy the company that makes its payment software, or a rival: that is Integration. It can enter a new line, say insurance: that is Diversification. It can join hands with a telephone company: that is Cooperation. Or it can open in Dubai: that is Internationalisation.
 
 > 1 C: "2. Growth / Expansion: Integration · Diversification · Cooperation · Internationalisation"
 
-N047 · Harsha raises a hand. What if a bank wants to grow simply by looking at its own products and markets? Ranjani draws a clean two-by-two box. That is Igor Ansoff's Product-Market Growth Matrix, which sorts growth into four clear moves based on whether the product and the market are existing or new.
+N047 · Harsha raises a hand. What if a bank wants to grow simply by looking at its own products and markets? Ranjani draws a clean two-by-two box. That is a second and simpler way to look at growth, she says, from Igor Ansoff: the Product-Market Growth Matrix. It asks only two things. Is the product old or new? And is the market old or new?
 
 > 1 C: "Ansoff's Product-Market Growth Matrix (4 intensive growth strategies)"
 
@@ -214,11 +214,19 @@ N049 · Third is Product Development: building a new product for an existing mar
 
 > 1 C: "Ansoff (3–4): Product Development (new product → existing market) · Diversification (new/new)"
 
+N049a · Your turn. Mandovi Bank designs a brand-new education loan only for the salaried customers who already bank with it in Hubballi. Which of Ansoff's four boxes is that?
+
+> 1 C: "New education loan for existing Hubballi customers → which Ansoff strategy?" · H: 8 s
+
+N049b · Product Development, because the product is new and the customers are old. Market Development is the other way round: an old product goes to a new place.
+
+> 1 C: "Product Development (new product + existing market)"
+
 N050 · Now the third grand strategy, for when a business is bleeding money: Defensive or Retrenchment strategy. Ketan points straight at Mandovi's tiny loss-making courier unit. When a unit struggles, he says, a board moves through three steps from gentlest to harshest.
 
 > 1 C: "3. Defensive / Retrenchment: Turnaround → Divestment → Liquidation"
 
-N051 · First comes Turnaround: cutting waste and fixing operations to reverse the decline and save the unit. Second, if turnaround fails, comes Divestment: selling off that one weak division while the parent company keeps running. Creating a separate new entity and giving its shares to parent shareholders is a spin-off divestment.
+N051 · First comes Turnaround. The unit is losing money, so you cut the waste and repair the work until the decline turns, and the unit is saved. Second, if turnaround fails, comes Divestment: selling off that one weak division while the parent company keeps running. Creating a separate new entity and giving its shares to parent shareholders is a spin-off divestment.
 
 > 1 C: "Turnaround (reverse decline) · Divestment (sell one unit, parent lives; spin-off = separate new entity)"
 
@@ -230,21 +238,13 @@ N053 · Fourth is Combination strategy. Mandovi Bank can hold its steady retail 
 
 > 1 C: "4. Combination: mixing Stability, Growth & Retrenchment (Simultaneous, Sequential, or both)"
 
-N054 · Let us check Ansoff's grid before we leave Hubballi. Suppose Mandovi Bank designs a brand-new education-loan product specifically for its existing salaried account holders in Hubballi. Which of Ansoff's four growth strategies is that?
-
-> 1 C: "New education loan for existing Hubballi customers → which Ansoff strategy?" · H: 5 s
-
-N055 · Product Development, because the product is new while the market is existing. Do not mix it up with Market Development, which takes an existing product into a brand-new market.
-
-> 1 C: "Product Development (new product + existing market)"
-
 ## Anantapur, Chitravati Commercial Bank
 
-N056 · Now let us step out of Hubballi and into a five-mark case at Chitravati Commercial Bank in Anantapur. Chief General Manager Padmaja is preparing for her bank's annual review alongside two officers, Maheshwar and Nalini.
+N056 · Now let us step out of Hubballi and into a five-mark case at Chitravati Commercial Bank in Anantapur. Chief General Manager Sulochana is preparing for her bank's annual review alongside two officers, Maheshwar and Nalini.
 
-> 1 C: "Chitravati Commercial Bank, Anantapur · Padmaja, Maheshwar, Nalini"
+> 1 C: "Chitravati Commercial Bank, Anantapur · Sulochana, Maheshwar, Nalini"
 
-N057 · Padmaja's note opens with one broad sentence: to be the most trusted financial companion of every farming household in Rayalaseema. The bank has three units. There is a crop-loan arm, a merchant-payments desk, and a mobile van that goes to the villages and loses money every month.
+N057 · Sulochana's note opens with one broad sentence: to be the most trusted financial companion of every farming household in Rayalaseema. The bank has three units. There is a crop-loan arm, a merchant-payments desk, and a mobile van that goes to the villages and loses money every month.
 
 > 1 C: "'Most trusted financial companion of every farming household' · crop loans · merchant desk · mobile van"
 
@@ -252,7 +252,7 @@ N058 · A new payments company has just begun free transfers across Anantapur, a
 
 > 1 C: "Free-transfer rival → under Weaknesses? · Van: new route, less fuel, now earns · Crop loan → 2 new districts"
 
-N059 · Question one. How should Nalini classify Padmaja's sentence—to be the most trusted financial companion for every farming household in Rayalaseema—as a Vision statement or a Mission statement?
+N059 · Question one. How should Nalini classify Sulochana's sentence—to be the most trusted financial companion for every farming household in Rayalaseema—as a Vision statement or a Mission statement?
 
 > 1 C: "1. 'Most trusted financial companion...' → Vision or Mission?" · H: 5 s
 
@@ -288,7 +288,7 @@ N067 · Question five. The head of the crop-loan arm wants to beat the cooperati
 
 > 1 C: "5. Crop-loan arm beats its rival with 2-day loans → which strategy level?" · H: 6 s
 
-N068 · The business level, because one business is fighting its own rivals. When Padmaja's board decides which of the three units should grow, that is the corporate level.
+N068 · The business level, because one business is fighting its own rivals. When Sulochana's board decides which of the three units should grow, that is the corporate level.
 
 > 1 C: "5. Business-level strategy (one unit vs its rivals) · Corporate = whole portfolio"
 
@@ -310,17 +310,17 @@ N072 · Social strategy. The three strategy levels from top to bottom are Corpor
 
 > 1 C: "Q2. Social strategy (3 levels: Corporate > Business > Functional)"
 
-N073 · Question three. Which pair of authors defined strategic management as the process by which a firm manages the formulation and implementation of a strategy?
+N073 · Question three. Which pair of authors defined strategic management as the process by which a firm manages the formulation and implementation of a strategy: Wheelen and Hunger, or Carpenter and Sanders?
 
-> 1 C: "Q3. Defined strategic management as managing formulation & implementation → which authors?" · H: 5 s
+> 1 C: "Q3. Defined strategic management as managing formulation & implementation → Wheelen & Hunger / Carpenter & Sanders?" · H: 6 s
 
-N074 · Carpenter and Sanders. Hambrick and Fredrickson are the two with the diamond.
+N074 · Carpenter and Sanders. Wheelen and Hunger are the two with the four steps.
 
 > 1 C: "Q3. Carpenter & Sanders"
 
 N075 · Question four. In Hambrick and Fredrickson's Strategy Diamond, which of the five elements deals with the speed and sequence of strategic moves?
 
-> 1 C: "Q4. Strategy Diamond element for speed and sequence of moves?" · H: 5 s
+> 1 C: "Q4. Strategy Diamond element for speed and sequence of moves?" · H: 8 s
 
 N076 · Staging. The other four elements are Arenas, Vehicles, Differentiators, and Economic Logic.
 
@@ -334,7 +334,7 @@ N078 · Incumbent inertia and status quo bias, also known as the Innovator's Dil
 
 > 1 C: "Q5. Incumbent inertia / status quo bias (Innovator's Dilemma)"
 
-N079 · Question six. A bank closes its weak branches for two years, and only after that it opens fifty new ones. Which grand strategy is that, and which kind of it?
+N079 · Question six. A bank closes its weak branches for two years, and after that it opens fifty new ones. Which grand strategy is that, and of which type?
 
 > 1 C: "Q6. First cut back for 2 years, then expand → which grand strategy, which kind?" · H: 8 s
 

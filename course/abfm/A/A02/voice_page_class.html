@@ -1,0 +1,150 @@
+<title>A02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening & Warm-Up (Hubballi Regional Office) (N001–N052)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N052", "text": "Morning sun slips through the Hubballi window as Ranjani lays two branch reports on the table. One is a busy cash hub, and the other is a quiet semi-urban branch. Harsha leans forward and asks whether Mandovi Bank should pick one universal best method for every branch across the region. Ranjani taps both folders and says it depends on the branch and its people, not a single mould. Ketan pours tea with a dry smile. In thirty years here I have worked under three kinds of boss, he says, and today you meet the first two kinds. One kind runs an office like a clock. The other runs it like a family. Let us start in Karwar, where Ketan spent his first posting. The cash section chief, Mr. Pinto, walked the floor with a brass stopwatch in his palm. Mr. Pinto broke note-bundle tying into eleven small hand movements, cut every wasted reach, and wrote down one standard way to tie a packet. Harsha grins and guesses that all this timing was only to catch lazy clerks. Think about it for a moment. Mr. Pinto trained every clerk himself. So what was he really after? More output from the same effort, by finding the best way to do each task. This is Scientific Management, first set out by Frederick Winslow Taylor in nineteen eleven, in his book Principles of Scientific Management. Many people simply call it Taylorism. Mr. Pinto replaced guesswork with measured steps, trained each clerk carefully, watched them follow the method, and kept planning at his desk while clerks executed at the counter. Now watch Mr. Pinto's pay slip rule for voucher sorting. The standard quota is one hundred slips in a shift. Below one hundred slips, a clerk earns four rupees per slip. At one hundred slips or more, every slip pays six rupees. That higher rate above quota is differential piece-rate pay, and modern sales commissions borrow the same idea. It is quite different from paying a flat daily wage regardless of output. Harsha picks up a scratch pad. Clerk A sorts ninety-five slips today, so how much does Clerk A earn in rupees? Ninety-five is below one hundred, so the rate is four rupees a slip, and ninety-five times four equals three hundred eighty rupees. Clerk B sorts one hundred five slips today, so how much does Clerk B take home in rupees? One hundred five meets and beats the quota, so the rate jumps to six rupees a slip, and one hundred five times six equals six hundred thirty rupees. Look at the two pay slips together, says Ranjani. Only ten more vouchers, and two hundred fifty rupees more. That jump is what makes a clerk reach for the quota. Taylor worked in factories, Ketan says, and there he went one step further. He wanted supervision itself split among up to eight specialist foremen, one for speed, one for repairing the machines, and so on. Harsha blinks. Eight bosses for one clerk? Did every thinker agree to that? Ketan laughs. My next boss was a clock too, he says, only much higher up. In Dharwad, Regional Chief Mr. Kulkarni ran the whole circle from a wide desk on the sixth floor. One morning a clerk ran a paper slip up six floors for permission to fix a minor clearing date, and ran it six floors back down. Mr. Kulkarni stepped out and told the two section heads at the same level to speak straight across the corridor for urgent clearing matters, and just copy him afterward. That long vertical line is the scalar chain, and Mr. Kulkarni's shortcut across peers is the gang plank. Mr. Kulkarni kept a worn blue book of fourteen adaptable rules on his shelf, written not as rigid laws but as flexible guides. That came from Henri Fayol's Administrative Theory in nineteen sixteen, translated into English in nineteen twenty-nine as General and Industrial Management. Note the level difference. Taylor focused on frontline shop-floor managers, whereas Fayol focused on top managers setting direction and is honoured as the founder of modern management methods. Harsha writes in his notebook: nineteen eleven, the book for top managers. Listen to that line again. What has he mixed up? Two men. Nineteen eleven is Taylor, with Principles of Scientific Management, written for the shop floor. The book for top managers is Fayol's General and Industrial Management, and it came in nineteen sixteen. One busy Friday in Dharwad, Ketan got opposite orders from two senior officers at the same desk and stood frozen with two ledgers in his hands. Mr. Kulkarni stopped both seniors and opened the blue book. Fayol's list starts with division of work, so that each person becomes good at one job. Next come authority to give orders, and discipline in following them. The fourth rule settled Ketan's trouble, and the fifth sits right beside it. The fourth is unity of command: one boss for each employee, so nobody gets two orders. The fifth is unity of direction: one head and one plan for all work with the same objective. Harsha nods. So unity of direction means that the whole team gets along well? No, says Ranjani. For that, Fayol has another rule among his fourteen. It is Esprit de Corps, French for team spirit. Keep the team together, let people trust each other, and never rule them by dividing them. Unity of direction is about the plan. Esprit de Corps is about the people. Still in Dharwad, a local dignitary once walked in asking Mr. Kulkarni to bend a transfer order for his nephew, and Mr. Kulkarni pointed to the written circular instead. No favour, no mood, no family name could override the rulebook, the clear hierarchy, or promotion on merit. The rule looks at the case and never at the person. That is called impersonality. That ideal belongs to Max Weber, in nineteen twenty-two. He called it legal-rational authority: people obey the office and the written rule. In his bureaucracy it is the middle managers who carry out the strategy, by law and by precedent. Weber set it against two older kinds of power, Ketan adds. In traditional authority you obey a man because his family has always ruled. In charismatic authority you obey him because he charms you. And bureaucracy did not mean red tape to Weber. It meant a fair office with no favourites. Put Taylor, Fayol, and Weber together and you have the Classical School, which treats the bank like a well-oiled machine and staff like machine parts. Ranjani sums up what this Classical, or Traditional, model cares about in a bank. Efficiency and technology come first. Money is watched through strict accounts, decisions stay at the top, and errors are found and corrected. Its blind spot is equally clear, because it neglects motivation, leadership, and informal human communication. Before we leave this school, Ranjani wants Harsha to see where its neat rules start to fight each other. She hands him a list of forty branches and asks him to sort them into departments. Harsha tries. By the kind of work, home loans here and crop loans there: that is purpose. By the skill or the machine, like one centre that does all the clearing: that is process. By the customer, like farmers in one and pensioners in another: that is persons. And by the district: that is place. Those are Luther Gulick's four Ps of departmentalisation. Then Ranjani holds up one card, the Hubballi home loan branch. Does it go under purpose, or under place? Both, says Harsha, and there is the trouble: the four Ps overlap. Ketan points out the same snag in the old rulebooks. One proverb urges specialization, yet another urges a single boss, and they collide in real corridors. That was Herbert Simon's famous criticism. The classical principles, he said, are like proverbs: they come in pairs, and the two contradict each other. Now Ketan sets down his cup and smiles. Time to meet the second kind of boss, he says, and we drive into the green hills of Sirsi. At the Sirsi semi-urban branch, manager Mrs. Kamat never started the morning with a stopwatch. She pulled up a chair, poured tea, and asked people how they were. Two clerks there fought over the heavy pension counter on the first of the month. Neither wanted it. One asked the boss to order somebody, and the other wanted to cut the shift in half. Instead, Mrs. Kamat asked why each one disliked that desk. One had to drop a child at school. The other could not read the small print any more. So one now gives out the tokens from early morning, the other takes the counter after the school run, and both are happy. That quiet wisdom echoes Mary Parker Follett, who applied human relations to fix the blind spots of scientific management through three conflict options. Dominance lets one side dictate terms, which rarely lasts. Compromise forces both to give up something, while integration finds a new way, where both sides get what they need. Harsha asks whether any factory ever proved that attention and tea could rival wages. Ranjani tells the story of a giant Western Electric plant at Hawthorne, near Chicago, with twenty-five thousand workers. Harsha is sure that Elton Mayo started these Hawthorne Studies. Many books put only Mayo's name on them. Ranjani shakes her head."}]}, {"file": "part_2.mp3", "section": "Opening & Warm-Up (Hubballi Regional Office) (N053–N086)", "turns": [{"speaker": "Teacher", "first": "N053", "last": "N086", "text": "Scholars from MIT began them in nineteen twenty-four. Elton Mayo joined in nineteen twenty-seven, studied the findings, and later made them famous. Ketan nods with a smile. Getting that three-year gap right keeps the whole story straight. In the Illumination study, output rose even when engineers dimmed the room lights, leaving the lighting test inconclusive. In the Relay Assembly Test Room, being watched and heard lifted morale. Then came the Bank Wiring Observation Room in nineteen thirty-one to nineteen thirty-two, where workers agreed informally to slow down together even when faster work paid extra money. So the Hawthorne studies never claimed wages do not matter. They proved that money still matters, yet informal groups and attitudes shape output alongside pay. Ranjani sums it up. The Neoclassical, or Human Relations, school is about motivation, communication, and informal groups. And your third kind of boss, asks Harsha, a clock or a family? Neither, says Ketan. He trusted numbers, models and experiments. The books call that the Quantitative school, and you will meet him in the next class. Before that, let us see whether you can tell the clock from the family. Here is a short five-question case from Gandak Commercial Bank in Kalaburagi. Padmaja runs the branch, Shashank handles cash, and Vasanti runs loans. Case question one. Padmaja times Shashank's note counting to drop three extra gestures and cuts cash tally mistakes. Which classical thinker does that match, and why not Fayol? That matches Frederick Winslow Taylor and scientific management, because it studies frontline hand motions and tasks. Fayol focused on top-level administration instead. Case question two. Vasanti receives opposite recovery targets from two regional deputies on the same Monday morning. Which principle is broken, and why not unity of direction? Unity of command is broken, because one employee is getting orders from two bosses. Unity of direction is about one head and one plan for shared activities. Case question three. When two clerks argue over evening vault closing, Padmaja invents an earlier cash-count slot so neither loses overtime or family time. Which Follett method is that? That is integration, a creative win-win. Dominance would force one clerk's way, and compromise would make both give up part of what they need. Case question four. Shashank sees a clerk team quietly capping daily cheque scanning despite a bonus slab. Which Hawthorne room mirrors that exact group behavior? The Bank Wiring Observation Room from nineteen thirty-one to nineteen thirty-two mirrors it, showing informal group norms restricting output despite pay incentives. Case question five. A Kalaburagi customer begs Padmaja to ignore a KYC circular because they attended the same college. Padmaja refuses politely, citing written rules. Which Weber feature is that? That is impersonality under legal-rational authority, applying written rules equally instead of personal ties or favour. Back in Hubballi, Ketan pours one more round of tea. Five quick questions, he says, and then you can go home. Question one from Harsha: a regional office groups branches by loan product and by district at the same time, causing clashes. Which classical framework shows that exact overlap? Luther Gulick's four Ps of departmentalisation: Purpose, Process, Persons, and Place. They often overlap. Question two from Ketan: which scholar compared the classical principles to proverbs that contradict each other? Herbert Simon. His favourite pair: one rule asks for many specialists, and the next asks for a single boss. Question three from Ranjani: in which year did Henri Fayol's book appear in English, and did he treat his fourteen principles as rigid laws? Nineteen twenty-nine. And no, to Fayol they were flexible guides, never rigid laws. Question four from Harsha: which managerial level did Max Weber emphasise, and which two authority types sit outside his legal-rational model? Middle managers, who carry out the strategy. And outside his model stand traditional authority and charismatic authority. Question five from Ranjani: why was the Illumination study at the Hawthorne plant judged inconclusive? Because the output kept rising even when the engineers dimmed the lights. Harsha closes his notebook smiling. Look how clearly the clock and the family sit side by side, he says. For one small thing to do today, sketch a two-column page contrasting Taylor and Fayol with one branch example under each, and notice one informal norm inside your own team. One kind of boss watched the clock, and the other listened to the people. Both looked only inside the four walls of the branch. When a sudden RBI circular, a rival bank's app, and a salary-day queue hit Hubballi at the same hour, what would the third kind of boss do? Take that question back to your desk, and we will open the door to the third kind of boss next time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
