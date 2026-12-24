@@ -39,7 +39,7 @@ J['a']['working'] = T + MIN; ok('the waiting job has no clock yet', gives(pool.d
 J['a']['answered'] = T + 52 * MIN; pool.decide(J, s, T + 62 * MIN)
 ok('its clock starts when the first is done', gives(pool.decide(J, s, T + 90 * MIN)), []); pool.decide(J, s, T + 93 * MIN); ok('then it runs out', 'b' in s['held'], False)
 s = state('1', '2'); k = 'q'; J = {k: job(T, slug='STAGE_A1')}; pool.decide(J, s, T); J[k]['answered'] = T + 9; pool.decide(J, s, T + 10)
-J = {k: job(T + 20, slug='STAGE_A1'), 'z': job(T + 11)}; s['held'] = {'z': dict(g='1', asked=T + 11, given=T + 11)}
+J = {k: job(T + 20, slug='STAGE_A1'), 'z': job(T + 11, working=T + 12)}; s['held'] = {'z': dict(g='1', asked=T + 11, given=T + 11)}
 ok('a lesson round waits for its own builder', gives(pool.decide(J, s, T + 60)), [])
 ok('but not for ever', gives(pool.decide(J, s, T + 31 * MIN)), [(k, '2')])
 s = state('1'); J = {'a': job(T)}; pool.decide(J, s, T); J['a']['asked'] = T + 100
