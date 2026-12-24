@@ -1,0 +1,5 @@
+# BRBL greetings, last lines and stories (one row per lesson; never repeat one)
+
+| Lesson | Greeting | Last line | Bank, place, people |
+|---|---|---|---|
+| A01 | Inside a rented room above the main road in Puttur, a fresh wooden signboard leans against the wall. | Next time we meet the referee standing above every Indian bank, and see what the Reserve Bank of India Act lets it do. | Kumaradhara Bank, Puttur: Anasuya, Mubina, Vikrant; case: Hemavathi Commercial Bank, Hassan: Shobhana, Giridhar, Natesh |
