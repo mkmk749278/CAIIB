@@ -1,6 +1,6 @@
 # A01 · "Two Chairs and Forty Branches: What Management Is, the Functions, and Why It Matters" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 draft, not locked** (24 Dec 2026) · from Gemini r1, heavy lines mended by Claude · blind listens r1 (7 / 7) and r2 (7 / 7) answered point by point · third fresh listen running
+- Status: **c3 LOCKED (24 Dec 2026)** · from Gemini r1, heavy lines mended by Claude · three fresh blind listens: 7 / 7, 7 / 7, then **8 / 8 / exam 9** (r3), its last points fixed · 10 of 10 past questions and 38 of 38 facts placed · year-end check: s. 197, BR Act s. 35B
 - Syllabus: A1.1, A1.2, A1.3, A1.4 — what management is, the process, the functions, why it matters.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Sharavathi Commercial Bank, Hassan (Devayani, Sridhar, Afsana).
@@ -128,7 +128,7 @@ N028 · And the seventh is the one that was asked in the exam: management is dyn
 
 N029 · Now two small pictures; name the feature in each. One: the same kind of planning and organising goes on in a temple trust, in an army camp and in our bank. Two: customers stop bringing cash and pay by phone, so the bank changes its counters, and next year it changes them again.
 
-> 1 C: "1. Temple trust, army camp, bank: same work → ? · 2. Customers change, the bank changes again and again → ?" · H: 8 s
+> 1 C: "1. Temple trust, army camp, bank: same work → ? · 2. Customers change, the bank changes again and again → ?" · H: 11 s
 
 N030 · The first is all-pervasive: it is needed everywhere. The second is dynamic: it adapts, again and again, so that it still reaches its goal.
 
@@ -144,11 +144,11 @@ N032 · Those are the three levels of management. The top sets the direction. Th
 
 > 1 C: "Top: strategy · Middle: departments/regions · First-line (Supervisory/Operational): direct workers"
 
-N033 · Now a question that a management scholar, Robert Katz, asked. Do all three levels need the same skill? No, he said. At the first line the technical skill matters most, how to really do the job. If a counter clerk is stuck, the officer next to him must know the screen.
+N033 · Now a question that a management scholar, Robert Katz, asked. Do all three levels need the same skill? No, he said. At the first line, technical skill matters most, knowing how to actually do the job. If a counter clerk is stuck, the officer next to him must know the screen.
 
 > 1 C: "Katz's Skills · Technical: most critical at First-line"
 
-N034 · At the top, another skill matters most, the conceptual skill: to see the whole bank, and how the pieces fit. The third is the human skill, which is working well with people, and that one matters equally at all three levels.
+N034 · At the top, it is conceptual skill: to see the whole bank, and how the pieces fit. The third is human skill, which is working well with people, and that matters equally at all three levels.
 
 > 1 C: "Conceptual: most critical at Top · Human relations: equally vital at ALL three levels"
 
@@ -198,7 +198,7 @@ N045 · First, Henri Fayol in nineteen sixteen. He gave five managerial elements
 
 > 1 C: "Fayol (1916): POCCC (5 elements) · Commanding → modern Directing / Leading"
 
-N046 · Fayol also sorted all the work of a company into six groups. Five of them are the work you can see: technical, commercial and financial, and then security and accounting. The sixth is managing itself. His five words, POCCC, sit inside that sixth group.
+N046 · Fayol also sorted all the work of a company into six groups. Technical is making the thing. Commercial is buying and selling. Financial is finding the money and using it well. Security means guarding people and property, not a loan security. Then comes accounting. And the sixth is managing itself. His five words, POCCC, sit inside that sixth group.
 
 > 1 C: "Fayol's 6 industrial groups: Technical · Commercial · Financial · Security · Accounting · Managerial"
 
@@ -214,7 +214,7 @@ N049 · Third, Luther Gulick in nineteen thirty-seven expanded the list to seven
 
 > 1 C: "Gulick (1937): POSDCORB (7 elements)"
 
-N050 · Those last two letters are R for Reporting and B for Budgeting, splitting out what other models tuck inside Controlling. And watch the C in POSDCORB: it stands for Coordinating, not Controlling.
+N050 · Those last two letters are R for Reporting and B for Budgeting, splitting out what other models tuck inside Controlling. And watch the C and O in the middle, they go together: C-O stands for Coordinating, not Controlling.
 
 > 1 C: "POSDCORB · C = Coordinating (not Controlling) · R = Reporting · B = Budgeting"
 
@@ -242,14 +242,6 @@ N056 · The second bucket is about information. She reads the branch reports, an
 
 > 1 C: "Informational (3): Monitor · Disseminator · Spokesperson"
 
-N056a · So, inside or outside? Harsha comes back from a meeting and tells the team what head office has decided. Which role did he play just now?
-
-> 1 C: "Harsha tells his own team the news: which role?" · H: 5 s
-
-N056b · Disseminator, because he told his own people. The same words to a newspaper, and he is the Spokesperson.
-
-> 1 C: "Inside = Disseminator · Outside = Spokesperson"
-
 N057 · The third bucket is about decisions. One of them you have seen already: when she settled the generator fight, she was the Disturbance Handler. When she decides which branch gets two more clerks, she is the Resource Allocator.
 
 > 1 C: "Decisional: Disturbance Handler · Resource Allocator"
@@ -257,6 +249,14 @@ N057 · The third bucket is about decisions. One of them you have seen already: 
 N057a · Two are left. When she launches something new, say, a weekend loan camp that the region never had, she is the Entrepreneur. And when she sits with the landlord and brings the rent down, she is the Negotiator. That makes ten roles.
 
 > 1 C: "Decisional (4): Disturbance Handler · Resource Allocator · Entrepreneur · Negotiator"
+
+N057b · Now all ten are on the table, one check. Harsha comes back from a meeting and tells the team what head office has decided. Which role did he play just now?
+
+> 1 C: "Harsha tells his own team the news: which role?" · H: 5 s
+
+N057c · Disseminator, because he told his own people. The same words to a newspaper, and he is the Spokesperson.
+
+> 1 C: "Inside = Disseminator · Outside = Spokesperson"
 
 ## Why management matters: three sets of objectives
 
@@ -302,11 +302,11 @@ N067 · Before, the Central Government also had to say yes. That is gone since S
 
 > 1 C: "Central Govt approval omitted w.e.f. 12 Sep 2018 (Companies Amendment Act, 2017)"
 
-N068 · Step two, the smaller limits inside the eleven. First the people who work there full time: a Managing Director, a Whole-Time Director, or a Manager. If there is one such person, five per cent. If there are more, ten per cent for all of them together.
+N068 · Step two, the smaller limits inside the eleven. First the people who run the company full time: a Managing Director, a Whole-Time Director, or a Manager. This Manager is not a branch manager; the Act means the one person who runs the whole company. If there is one such person, five per cent. If there are more, ten per cent for all of them together.
 
 > 1 C: "Full time (MD / Whole-Time Director / Manager): one = 5% · more than one = 10% together"
 
-N069 · Then the people who only come for the meetings, the Non-Executive Directors. All of them together get one per cent. But if the company has no full-time head at all, they carry more, and the limit is three.
+N069 · Then the people who only come for the meetings, the Non-Executive Directors. All of them together get one per cent. But if the company has no full-time head at all, they carry more, and the limit is three per cent.
 
 > 1 C: "Non-Executive Directors, together: 1% · 3% if there is no MD / WTD / Manager"
 
@@ -334,7 +334,7 @@ N072 · Careful with that section number. Section thirty-five B is for leadershi
 
 > 1 C: "Section 35B = RBI approval for pay/appointment · Section 35 = Inspection"
 
-N073 · Let us use it once. A public company has a net profit of four hundred crore rupees. It has two Whole-Time Directors and four Non-Executive Directors. First, what is the limit for everybody together?
+N073 · Now back to the first law, Section one hundred ninety-seven, with real numbers. A public company has a net profit of four hundred crore rupees. It has two Whole-Time Directors and four Non-Executive Directors. First, what is the limit for everybody together?
 
 > 1 B: "Net profit ₹400 cr · 2 Whole-Time · 4 Non-Executive" · C: "(a) Everybody: ?" · H: 8 s
 
@@ -434,7 +434,7 @@ N095 · Question four. According to Robert Katz, which of the three managerial s
 
 > 1 C: "Q4. Katz's skill equally important at all 3 levels?" · H: 5 s
 
-N096 · Human relations, or people skills.
+N096 · Human skill, also called human relations or people skill.
 
 > 1 C: "Q4. Human relations (people) skills"
 

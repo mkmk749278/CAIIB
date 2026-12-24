@@ -19,7 +19,7 @@ def ev(s):
 n = bad = 0
 for f in sys.argv[1:]:
     for k, raw in enumerate(open(f, encoding='utf-8'), 1):
-        l = clean(raw)
+        l = clean(re.sub(r"^\s*[-*] ", "", raw))
         for part in re.split(r'[|;→]|, (?=[A-Za-z])', l):
             sides = re.split(r'\s*(?:=|≈)\s*', part)
             for a, b in zip(sides, sides[1:]):
