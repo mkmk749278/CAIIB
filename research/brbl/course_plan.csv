@@ -1,10 +1,13 @@
 lesson,title,syllabus_ids
 A01,"What a bank may do, and what makes a company a bank",A1.1 A1.2
-A02,The Reserve Bank of India Act: who is the RBI?,A1.3
-A03,"The Banking Regulation Act, and RBI as the regulator of all",A1.4 A1.5
+A02,The Reserve Bank of India Act: who is the RBI? (plan steps 1 to 3),A1.3
+A02b,"Bank notes, the reserves behind them, and the cash every bank must keep (plan steps 4 to 7)",A1.3
+A03,"The Banking Regulation Act, and RBI as the regulator of all (plan steps 1 to 4)",A1.4 A1.5
+A03b,"RBI over everyone: public banks, cooperatives, finance companies (plan steps 5 to 7)",A1.4 A1.5
 A04,"The others above a bank: Government, SEBI, IRDAI and co-operative control",A1.6 A1.7 A1.8
 A05,The licence: who gets to open a bank,A2.1
-A06,"The owners' money: capital, reserves, shareholding, subsidiaries",A2.2 A2.3 A2.4
+A06,"The owners' money: capital, reserves, shareholding, subsidiaries (plan steps 1 to 4)",A2.2 A2.3 A2.4
+A06b,"The owners' money: capital, reserves, shareholding, subsidiaries (plan steps 5 to 8)",A2.2 A2.3 A2.4
 A07,"The board, the chairman and who may not be employed",A2.5 A2.6 A2.7 A2.8
 A08,Controls over management and corporate governance,A2.9 A2.10 A2.11
 A09,The first deposit: RBI's directions and the rules on deposits,A3.1 A3.2
@@ -12,10 +15,14 @@ A10,Nomination: who gets the money,A3.3
 A11,The first loan: loans and interest rates,A3.4 A3.5
 A12,"Payments, internet banking and the ombudsman",A3.6 A3.7 A3.9
 A13,Money for a night and the safety nets of the system,A3.8 A3.10
-A14,"The first balance sheet: accounts, audit, special audit",A4.1 A4.2 A4.5
-A15,"Returns, records and the inspector",A4.3 A4.4 A4.6 A4.7
-A16,"When a bank is taken over, and when two become one",A4.8 A4.9
-A17,When a bank closes: moratorium and winding up,A4.10
+A14,"The first balance sheet: accounts, audit, special audit (plan steps 1 to 4)",A4.1 A4.2 A4.5
+A14b,"The first balance sheet: accounts, audit, special audit (plan steps 5 to 7)",A4.1 A4.2 A4.5
+A15,"Returns, records and the inspector (plan steps 1 to 5)",A4.3 A4.4 A4.6 A4.7
+A15b,"Returns, records and the inspector (plan steps 6 to 7)",A4.3 A4.4 A4.6 A4.7
+A16,"When a bank is taken over, and when two become one (plan steps 1 to 3)",A4.8 A4.9
+A16b,"When a bank is taken over, and when two become one (plan steps 4 to 7)",A4.8 A4.9
+A17,When a bank closes: moratorium and winding up (plan steps 1 to 4),A4.10
+A17b,When a bank closes: moratorium and winding up (plan steps 5 to 8),A4.10
 A18,What it costs to break the law: penalties,A4.11
 A19,State Bank of India,A5.1
 A20,Regional Rural Banks,A5.2
@@ -23,22 +30,27 @@ A21,"Public sector banks, the law for them, and selling the Government's shares"
 A22,Co-operative banks and private sector banks,A5.6 A5.7
 A23,"Payments banks, small finance banks, local area banks",A5.8 A5.9
 A24,"Finance companies: who regulates them, registration, the four layers",A6.1 A6.2 A6.3 A6.4 A6.5
-A25,"Finance companies: capital, limits, fair practice, lending together with banks",A6.6 A6.7 A6.8 A6.9 A6.10 A6.11
+A25,"Finance companies: capital, limits, fair practice, lending together with banks (plan steps 1 to 5)",A6.6 A6.7 A6.8 A6.9 A6.10 A6.11
+A25b,"Finance companies: capital, limits, fair practice, lending together with banks (plan steps 6 to 7)",A6.6 A6.7 A6.8 A6.9 A6.10 A6.11
 A26,How we got here: the reforms,A7.1 A7.2 A7.3 A7.4 A7.5
 A27,The council that watches everything: FSDC,A7.6 A7.7 A7.8
-B01,"Dirty money: what laundering is, and what it costs the one who helps",B1.1 B1.2
-B02,What the law wants from the bank,B1.3 B1.4 B1.5 B1.6
+B01,"Dirty money: what laundering is, and what it costs the one who helps (plan steps 1 to 4)",B1.1 B1.2
+B01b,"Dirty money: what laundering is, and what it costs the one who helps (plan steps 5 to 7)",B1.1 B1.2
+B02,What the law wants from the bank (plan steps 1 to 4),B1.3 B1.4 B1.5 B1.6
+B02b,What the law wants from the bank (plan steps 5 to 8),B1.3 B1.4 B1.5 B1.6
 B03,"Records and reports: what to keep, for how long, what to send and by when",B1.7 B1.8 B1.9 B1.10
 B04,Who is the customer really? Identity and its records,B1.11 B1.12
 B05,The courts and money laundering: the cases,B1.13
 B06,What makes a paper worth money: the negotiable instrument,B2.1
 B07,"Note, bill, cheque: the kinds and their marks",B2.2
 B08,"Who is bound by a signature, and what a change on the paper does",B2.3 B2.5 B2.6
-B09,"Paying a cheque safely, and when it bounces",B2.4
+B09,"Paying a cheque safely, and when it bounces (plan steps 1 to 3)",B2.4
+B09b,"Paying a cheque safely, and when it bounces (plan steps 4 to 6)",B2.4
 B10,Collecting a cheque for a customer: when the bank is protected,B2.7
 B11,Foreign exchange law: the words that decide everything,B3.1
 B12,"What is free, what needs leave, and the authorised person",B3.2 B3.3
-B13,"Breaking the foreign exchange law: penalty, appeal, the Enforcement Directorate",B3.4 B3.5 B3.6 B3.7
+B13,"Breaking the foreign exchange law: penalty, appeal, the Enforcement Directorate (plan steps 1 to 4)",B3.4 B3.5 B3.6 B3.7
+B13b,"Breaking the foreign exchange law: penalty, appeal, the Enforcement Directorate (plan steps 5 to 7)",B3.4 B3.5 B3.6 B3.7
 B14,"The payment law: its words, and who may run a payment system",B4.1 B4.2
 B15,"The RBI over payment systems: control, netting, penalties",B4.3 B4.4 B4.5
 B16,Land as security: the mortgage and the title deeds,B5.1 B5.2 B5.3
@@ -48,34 +60,49 @@ B19,The bank's own right to hold and to adjust: lien and set-off,B6.5 B6.6
 B20,"A charge on a company: thirty days, registration, satisfaction",B7.1 B7.2 B7.3 B7.4 B7.5
 C01,When the customer complains about the bank: the RBI's Ombudsman,C1.1 C1.2 C1.3
 C02,"From complaint to award, and the way to appeal",C1.4 C1.5 C1.6
-C03,"Who is a micro, small or medium enterprise?",C2.1 C2.2 C2.5
-C04,The bill that was not paid in forty-five days,C2.3 C2.4 C2.6 C2.7 C2.8 C2.9
-C05,"Taking the security without a court: why, by whom, and when",C3.1 C4.1 C4.4 C4.9 C4.10 C4.12 C4.14 C4.24
-C06,"Notice, possession, sale: how the bank takes the security",C4.6 C4.13 C4.17 C4.21 C4.22 C4.23 C4.25 C6.1 C6.2
-C07,The borrower's side: when he can fight back,C4.2 C4.8 C6.3 C6.4 C6.5 C6.6 C6.7
-C08,The company that buys bad loans,C4.3 C4.5 C4.11 C4.15 C4.16 C4.18 C4.19 C4.20 C4.26 C4.27 C5.1 C5.2
+C03,"Who is a micro, small or medium enterprise? (plan steps 1 to 4)",C2.1 C2.2 C2.5
+C03b,"Who is a micro, small or medium enterprise? (plan steps 5 to 7)",C2.1 C2.2 C2.5
+C04,The bill that was not paid in forty-five days (plan steps 1 to 4),C2.3 C2.4 C2.6 C2.7 C2.8 C2.9
+C04b,The bill that was not paid in forty-five days (plan steps 5 to 8),C2.3 C2.4 C2.6 C2.7 C2.8 C2.9
+C05,"Taking the security without a court: why, by whom, and when (plan steps 1 to 4)",C3.1 C4.1 C4.4 C4.9 C4.10 C4.12 C4.14 C4.24
+C05b,"Taking the security without a court: why, by whom, and when (plan steps 5 to 7)",C3.1 C4.1 C4.4 C4.9 C4.10 C4.12 C4.14 C4.24
+C06,"Notice, possession, sale: how the bank takes the security (plan steps 1 to 4)",C4.6 C4.13 C4.17 C4.21 C4.22 C4.23 C4.25 C6.1 C6.2
+C06b,"Notice, possession, sale: how the bank takes the security (plan steps 5 to 8)",C4.6 C4.13 C4.17 C4.21 C4.22 C4.23 C4.25 C6.1 C6.2
+C07,The borrower's side: when he can fight back (plan steps 1 to 4),C4.2 C4.8 C6.3 C6.4 C6.5 C6.6 C6.7
+C07b,The borrower's side: when he can fight back (plan steps 5 to 8),C4.2 C4.8 C6.3 C6.4 C6.5 C6.6 C6.7
+C08,The company that buys bad loans (plan steps 1 to 3),C4.3 C4.5 C4.11 C4.15 C4.16 C4.18 C4.19 C4.20 C4.26 C4.27 C5.1 C5.2
+C08b,The company that buys bad loans (plan steps 4 to 7),C4.3 C4.5 C4.11 C4.15 C4.16 C4.18 C4.19 C4.20 C4.26 C4.27 C5.1 C5.2
 C09,What a reconstruction company does with a bad loan,C5.3 C5.4 C5.5 C5.6 C5.7 C5.8 C5.9 C5.10
-C10,One register for every security in the country,C4.7 C7.1 C7.2 C7.3 C7.4 C7.5 C7.6 C7.7 C7.8 C7.9 C7.10 C10.1 C10.2 C10.3 C10.4
+C10,One register for every security in the country (plan steps 1 to 4),C4.7 C7.1 C7.2 C7.3 C7.4 C7.5 C7.6 C7.7 C7.8 C7.9 C7.10 C10.1 C10.2 C10.3 C10.4
+C10b,One register for every security in the country (plan steps 5 to 8),C4.7 C7.1 C7.2 C7.3 C7.4 C7.5 C7.6 C7.7 C7.8 C7.9 C7.10 C10.1 C10.2 C10.3 C10.4
 C11,Penalties under the Act,C8.1 C8.2 C8.3 C8.4 C8.5 C9.4
 C12,Where the Act does not reach,C9.1 C9.2 C9.3 C9.5 C9.6 C9.7 C9.8 C9.9
 C13,A court only for bank debts: the DRT and its limits,C11.1 C11.2 C11.3 C11.4 C13.1 C13.3
-C14,Who sits in the tribunal,C12.1 C12.2 C12.3 C12.4 C12.5 C12.6 C12.7 C12.8 C15.9 C15.10
-C15,The application: how a case runs before the DRT,C13.2 C14.1
+C14,Who sits in the tribunal (plan steps 1 to 3),C12.1 C12.2 C12.3 C12.4 C12.5 C12.6 C12.7 C12.8 C15.9 C15.10
+C14b,Who sits in the tribunal (plan steps 4 to 7),C12.1 C12.2 C12.3 C12.4 C12.5 C12.6 C12.7 C12.8 C15.9 C15.10
+C15,The application: how a case runs before the DRT (plan steps 1 to 4),C13.2 C14.1
+C15b,The application: how a case runs before the DRT (plan steps 5 to 7),C13.2 C14.1
 C16,"The appeal, and the money to deposit first",C14.2 C14.3 C14.4 C14.5
-C17,The recovery officer at work,C15.1 C15.2 C15.3 C15.4 C15.5 C15.6 C15.7 C15.8 C15.11 C15.12 C15.13
-C18,A new way for failing companies: the insolvency code and its words,C16.1 C16.2
+C17,The recovery officer at work (plan steps 1 to 4),C15.1 C15.2 C15.3 C15.4 C15.5 C15.6 C15.7 C15.8 C15.11 C15.12 C15.13
+C17b,The recovery officer at work (plan steps 5 to 7),C15.1 C15.2 C15.3 C15.4 C15.5 C15.6 C15.7 C15.8 C15.11 C15.12 C15.13
+C18,A new way for failing companies: the insolvency code and its words (plan steps 1 to 4),C16.1 C16.2
+C18b,A new way for failing companies: the insolvency code and its words (plan steps 5 to 7),C16.1 C16.2
 C19,The pillars that hold the code,C16.3
 C20,"Who may knock at the door, and who may not",C16.4 C16.6 C16.7 C16.8
-C21,The race against the clock: the resolution process,C16.5 C16.9
+C21,The race against the clock: the resolution process (plan steps 1 to 6),C16.5 C16.9
+C21b,The race against the clock: the resolution process (plan steps 7 to 8),C16.5 C16.9
 C22,The calm period and the committee that decides,C16.10 C16.11 C16.12 C16.13
 C23,"When rescue fails: liquidation, and who is paid first",C16.14 C16.15 C16.16 C16.17
 C24,The bank's own books in court,C17.1 C17.2 C17.3 C17.4 C17.5 C17.6
 C25,The people's court: Lok Adalat,C18.1 C18.2 C18.3 C18.4 C18.5
 C26,The consumer and the protectors,C19.1 C19.2 C19.3 C19.4 C19.5
-C27,"Three commissions: how much, how long, where to appeal",C19.6 C19.7 C19.8 C19.9 C19.10 C19.11
-C28,When the claim is too old,C20.1 C20.2 C20.3 C20.4
+C27,"Three commissions: how much, how long, where to appeal (plan steps 1 to 3)",C19.6 C19.7 C19.8 C19.9 C19.10 C19.11
+C27b,"Three commissions: how much, how long, where to appeal (plan steps 4 to 6)",C19.6 C19.7 C19.8 C19.9 C19.10 C19.11
+C28,When the claim is too old (plan steps 1 to 4),C20.1 C20.2 C20.3 C20.4
+C28b,When the claim is too old (plan steps 5 to 7),C20.1 C20.2 C20.3 C20.4
 C29,"Three years, twelve years, thirty years: the table of limitation",C20.5
-C30,Tax at the bank's counter,C21.1
+C30,Tax at the bank's counter (plan steps 1 to 4),C21.1
+C30b,Tax at the bank's counter (plan steps 5 to 7),C21.1
 C31,Commodity tax and GST for the banker,C21.2 C21.3
 D01,When does a promise become a contract?,D1.1 D1.2
 D02,"Contracts at the bank: the customer, the minor, the breach",D1.3
