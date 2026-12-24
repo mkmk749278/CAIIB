@@ -12,10 +12,10 @@
 
 ## Monsoon in the order book
 
-N001 · When the first rain falls, every farmer wants a pump on the same day. On the wall in Haveri hangs a calendar, and June is quite black with orders. And below June, Dattatreya has written a small red number.
+N001 · When the first rain falls, every farmer wants a pump on the same day. On the wall in Haveri hangs a calendar, and June is black with orders, not a free day in it. And below June, Dattatreya has written a small red number.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Minus three, says Shailaja. How can I have the most work and the least money? Today we'll walk there, budget by budget, from the order to the cash box.
+N002 · Minus three lakh, says Shailaja. How can I have the most work and the least money? Today we'll walk there, budget by budget, from the order to the cash box.
 > 1 S: a wall calendar, June full of orders, a small red minus three
 
 
@@ -30,10 +30,10 @@ N004 · How many must be made? She wants to sell nine hundred pumps in June. At 
 N005 · Nine hundred, plus one hundred and twenty, minus eighty. Nine hundred and forty.
 > 2 B: "PRODUCTION = SALES + CLOSING STOCK − OPENING STOCK = 900 + 120 − 80 = 940"
 
-N006 · Many turn the two round. Think of your kitchen. What you want to have left over, you must buy in addition. What is there already, you needn't.
+N006 · Many students mix the two up. Think of your kitchen. What you want to have left over, you must buy in addition. What is already there, you don't need to buy.
 > 2 C: "+ closing · − opening (✗ the other way)"
 
-N007 · And now the steel. Six kilos for each pump. Five thousand six hundred and forty. At the end six hundred should lie there, four hundred and forty are there.
+N007 · And now the steel. Six kilos for each pump. Five thousand six hundred and forty. At the end six hundred kilos should be left, and four hundred and forty are there already. So she must buy five thousand eight hundred kilos.
 > 2 B: "940 × 6 = 5,640 · 5,640 + 600 − 440 = 5,800 kg to BUY"
 
 N008 · The same thought, only one step lower. That's the materials budget. Beside it stand the budget for wages, and the one for the factory costs.
@@ -54,7 +54,7 @@ N011 · Four hundred and eighty.
 N012 · Everything together is called the master budget. And it has two families. The operating budgets are those we just had, up to the profit.
 > 3 C: "MASTER BUDGET = OPERATING budgets + FINANCIAL budgets"
 
-N013 · The financial budgets are three. The one for machines, the cash budget, and the budgeted balance sheet.
+N013 · The financial budgets are three. The capital expenditure budget for machines, the cash budget, and the budgeted balance sheet.
 > 3 C: "FINANCIAL: CAPITAL budget · CASH budget · budgeted BALANCE SHEET"
 
 N014 · Here lies the trap. The cash budget sounds like daily work. But it belongs to the financial family.
@@ -93,28 +93,28 @@ N023 · Fifteen were in the box. Plus one hundred and twenty, minus one hundred 
 N024 · But Dattatreya never wants to go below ten. That's his minimum. So three are missing. There is the red number.
 > 4 B: "MINIMUM ₹10 L − ₹7 L = borrow ₹3 L"
 
-N025 · And because he knows it already in March, he calls Tejas in March. Not on the thirtieth of June.
+N025 · And because he knows it already in March, he calls his banker Tejas in March. Not on the thirtieth of June.
 > 4 C: "Deficit seen early → credit line in time · surplus → invest or repay"
 
-N026 · What may never stand in a cash budget? Depreciation. Nobody ever gets it paid out. The same holds for debts which a dealer will never pay.
+N026 · What may never stand in a cash budget? Depreciation. Nobody ever gets it paid out. The same with bad debts, money that a dealer will never pay.
 > 4 C: "✗ DEPRECIATION, amortisation · ✗ bad debts · ✗ accrued but unpaid expenses"
 
 N027 · But the new machine is in it, in the month in which it is paid. So are taxes and dividends.
 > 4 C: "✓ machine, tax, dividend: in the month cash is PAID"
 
-N028 · Wages, depreciation, steel paid in cash, dividend. Which one is out?
-> 4 C: "Wages · depreciation · steel · dividend → not in the cash budget?" · H: 5 s
+N028 · Wages, bad debts written off, steel paid in cash, dividend. Which one is out of the cash budget?
+> 4 C: "Wages · bad debts written off · steel · dividend → not in the cash budget?" · H: 5 s
 
-N029 · Depreciation.
-> 4 C: "DEPRECIATION"
+N029 · The bad debts. Nobody pays anything there.
+> 4 C: "BAD DEBTS written off: non-cash"
 
 
 ## What does a factory cost?
 
-N030 · Before he says yes, Tejas needs another paper. The whole cost of the pump line, not only the machine. There's a list for it, ten headings, from the first journey to the last rupee.
+N030 · Before he approves her new pump-line loan, Tejas needs another paper: the whole project cost of the pump line, not only the machine. There's a list for it, ten headings, from the first journey to the last rupee.
 > 5 C: "PROJECT COST: 10 HEADS"
 
-N031 · First, what you spend beforehand. Then the land. The buildings. The machine. And the small things around it, like pipes and power lines.
+N031 · First, preliminary expenses, what you spend beforehand. Then the land. The buildings. The machine. And the small things around it, like pipes and power lines.
 > 5 C: "1 ADVANCE expenditure · 2 LAND, site · 3 BUILDINGS · 4 PLANT and machinery · 5 ANCILLARY assets"
 
 N032 · Then five you don't see. Know-how and patents. Costs before the start. Overheads. A reserve for rising prices. And the margin money.
@@ -126,10 +126,10 @@ N033 · If a machine comes from abroad, it costs more than on the bill. Freight,
 N034 · The last heading is the most important one, margin money. The pumps need four crore for stock and dealers. Suppliers carry two of them. So there's a working capital gap of two.
 > 5 B: "WORKING CAPITAL GAP = CURRENT ASSETS − CURRENT LIABILITIES (without bank) = 4 − 2 = ₹2 crore"
 
-N035 · The bank doesn't pay the whole gap. A quarter must come from Shailaja herself, from long money. Half a crore.
+N035 · The bank doesn't pay the whole gap. A quarter must come from Shailaja herself, from long-term funds. Half a crore.
 > 5 B: "MARGIN MONEY = 25% × 2 = ₹0.50 crore · bank finance = ₹1.50 crore"
 
-N036 · And now you know where the half crore in our row of numbers came from.
+N036 · This half crore is called the margin money for working capital. It's the last of the ten items in the project cost.
 > 5 C: "= the ₹0.50 crore working capital in year 0"
 
 N037 · Now you. Current assets ninety lakh, suppliers thirty. How much is margin, and how much does the bank give?
@@ -153,7 +153,7 @@ N041 · Thirty-five, fifteen, five. The more you know, the narrower.
 N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What was allowed, by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
 > 6 B: "COST EFFICIENCY = ALLOWED ÷ ACTUAL × 100 = 63 ÷ 60 × 100 = 105% → under budget"
 
-N043 · And one last ratio, it was asked with a small hook. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
+N043 · And one last ratio, it was asked with a small hook. Gross profit is net sales less the cost of the goods, and one divides it by the net sales. Sales eight lakh forty thousand. Forty thousand came back. The goods cost five lakh twenty thousand. The gross profit ratio?
 > 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 22 s
 
 N044 · First take off the returns, eight lakh. Two lakh eighty thousand are left. Thirty-five per cent.
@@ -174,13 +174,13 @@ N047 · Question one. How many stoves must she build?
 N048 · Two hundred and eighty.
 > 7 B: "300 + 25 − 45 = 280"
 
-N049 · Question two. How much money comes in July?
+N049 · Question two. With fifty lakh in June, sixty in July, and forty per cent paying at once, how much money comes in July?
 > 7 C: "2. Receipts in July?" · H: 16 s
 
 N050 · Twenty-four and thirty. Fifty-four lakh.
 > 7 B: "40% × 60 + 60% × 50 = 24 + 30 = ₹54 L"
 
-N051 · Question three. How much is in the box at the end?
+N051 · Question three. Ten lakh were in the box and sixty lakh go out; how much is in the box at the end?
 > 7 C: "3. Closing cash?" · H: 8 s
 
 N052 · Four lakh.

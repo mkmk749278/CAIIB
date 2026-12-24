@@ -17,19 +17,19 @@ N001 · On Shailaja's telephone there's a green number, and it hops. Two shares,
 N002 · Dattatreya puts on his glasses. Yes, about one screw of it. The left one.
 > 1 S: a phone with a hopping green number
 
-N003 · Until now we built factories in foreign countries. Today we only buy paper there. It's easier. One click, and one is in. And one can get a nasty surprise all the same. At the end of the year there's a plus on her telephone, and in her purse there's a minus. How does that happen?
+N003 · Until now we built factories in foreign countries. Today we only buy paper there. It's easier. One click, and you're in. And you can get a nasty surprise all the same. At the end of the year there's a plus on her telephone, and in her purse there's a minus. How does that happen?
 > 1 C: "INTERNATIONAL PORTFOLIO INVESTMENT · channels · currency risk · country risk · the real return in rupees"
 
 
 ## A bit of everything, everywhere
 
-N004 · Foreign treasury bills. Foreign shares. Foreign mutual funds. Buying these without wanting to have a say in the firm. This was asked twice, just for its name.
+N004 · Foreign treasury bills. Foreign shares. Foreign mutual funds. Buying these without wanting to have a say in the firm. Is that a direct investment abroad, or a portfolio investment? This was asked twice.
 > 2 C: "Foreign T-BILLS, SHARES, MUTUAL FUNDS, no control → ?" · H: 5 s
 
 N005 · International portfolio investment.
 > 2 C: "INTERNATIONAL PORTFOLIO INVESTMENT"
 
-N006 · Why does anyone do that? When it rains here, it perhaps doesn't rain there. When India has a bad year, Brazil may have a good one. The two don't move in step.
+N006 · Why does anyone do that? When it rains here, maybe it doesn't rain there. When India has a bad year, Brazil may have a good one. The two don't move in step.
 > 2 C: "WHY: returns of countries are IMPERFECTLY CORRELATED → lower total risk"
 
 N007 · You remember two kinds of risk. One that hits just one firm, and one that hits the whole market. The first one you get rid of by buying many shares at home. And the second?
@@ -62,7 +62,7 @@ N014 · The other direction is there as well. A pension fund from Canada buys sh
 N015 · Below ten per cent. From ten on, it's direct investment.
 > 3 C: "FPI: BELOW 10% of paid-up capital · FDI: 10% or more"
 
-N016 · Governments love the second more than the first. A factory stays. A factory stays. The other money packs its bag in one night. So which of the two do people call hot money?
+N016 · Governments love the second more than the first. A factory stays. The other money packs its bag in one night. So which of the two do people call hot money?
 > 3 C: "HOT MONEY = direct or portfolio?" · H: 5 s
 
 N017 · Portfolio money.
@@ -104,7 +104,7 @@ N027 · A fund that you can buy and sell on the exchange all day long like a sha
 N028 · And if I simply buy shares of an Indian firm that sells all over the world? Does this spread the risk just as well?
 > 4 C: "Shares of a home MULTINATIONAL = same diversification?" · H: 5 s
 
-N029 · Less good. Its share price still dances to the tune of the exchange at home.
+N029 · Not as well. Its share price still dances to the tune of the exchange at home.
 > 4 C: "WEAKER: still moves with the HOME market"
 
 
@@ -128,7 +128,7 @@ N034 · Ten per cent.
 N035 · Where do people slip? They forget the dividend. Or they divide by the end instead of the beginning.
 > 5 C: "✗ dividend forgotten → 8% · ✗ ÷ 54"
 
-N036 · And what return may one expect, if nobody knows how the year will turn out? Think of three kinds of weather. In good weather plus twenty, and that has one chance in four. In normal weather plus ten, two chances in four. In bad weather minus eight, one in four. Multiply each by its chance, and add.
+N036 · And what return can you expect, when nobody knows how the year will turn out? Think of three kinds of weather. In good weather plus twenty, and that has one chance in four. In normal weather plus ten, two chances in four. In bad weather minus eight, one in four. A quarter of twenty, half of ten, a quarter of minus eight. Add them up.
 > 5 C: "0.25: +20% · 0.50: +10% · 0.25: −8% → EXPECTED return?" · H: 18 s
 
 N037 · Eight per cent.
@@ -185,7 +185,7 @@ N051 · Micro.
 N052 · What can one do? Insure oneself. With the World Bank group there's an agency for that, called MIGA, and here the E-C-G-C. Borrow the money in that country itself. Or take a partner from there.
 > 7 C: "MITIGATE: political risk INSURANCE (MIGA, ECGC) · LOCAL loans · local JOINT VENTURE"
 
-N053 · Whoever wants a price for the risk of a country takes two steps. How much more interest does this State pay than a safe one? Say two per cent. And how much more do its shares shake than its bonds? Twenty-four to sixteen. Multiply the two.
+N053 · Whoever wants a price for the risk of a country takes two steps. How much more interest does this State pay than a safe one? Say two per cent. And how much more do its shares shake than its bonds? Twenty-four by sixteen, that's one and a half times. Multiply that by the two per cent.
 > 7 C: "COUNTRY RISK PREMIUM = DEFAULT SPREAD × ( σ equity ÷ σ bond )"
 
 N054 · So how high is the country risk premium?
@@ -194,7 +194,7 @@ N054 · So how high is the country risk premium?
 N055 · Three per cent.
 > 7 B: "2 × 24 ÷ 16 = 3%"
 
-N056 · And only once. Either in the rate, or in the cash. Both together would be punishing the same country twice.
+N056 · And only once. Either in the discount rate, or in the cash flows. Both together would be punishing the same country twice.
 > 7 C: "✗ do not count it in the CASH FLOWS and in the RATE"
 
 

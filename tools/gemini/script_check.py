@@ -29,8 +29,8 @@ def main(p):
         if re.search(r"\b[A-Z] [A-Z]\b(?! [a-z])", txt) and re.search(r"\b(?:[A-Z] ){2,}[A-Z]\b", txt): out.append(f"{nid}: letters spaced out: write the short form plain (EBITDA, CAIIB)")
     # a listener has no screen: the figures of a case must be spoken, not only stand on its card (25 Dec 2026)
     num = r"\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|\w+ty|hundred|thousand|lakh|crore|half|quarter)\b"
-    rows, said = open(p, encoding="utf-8").read().split("\n"), ""
-    for x in rows:
+    raw, said = open(p, encoding="utf-8").read().split("\n"), ""
+    for x in raw:
         if x.startswith("##"): said = ""
         elif re.match(r"[NRM]\d", x): said += " " + re.sub(r"(?i)five marks", "", x)
         elif x.startswith(">") and '"Case ·' in x:
