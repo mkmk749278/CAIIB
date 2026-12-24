@@ -263,7 +263,7 @@ N076 · Yes.
 
 ## The way of a bounced cheque
 
-N077 · Look away from the screen. Go the whole way once. From the slip of the bank to the court.
+N077 · Shut the notebook. Go the whole way once. From the slip of the bank to the court.
 > 9 C: "Memo → ? → ? → ? → court" · H: 14 s
 
 N078 · Notice in thirty days. Payment in fifteen from its receipt. Cause of action on the sixteenth. Complaint within one month.

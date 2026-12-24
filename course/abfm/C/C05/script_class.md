@@ -42,7 +42,7 @@ N008 · If one has the pot, one gets to the cup by taking off the debts and addi
 N009 · No. The bank has already drunk.
 > 2 C: "✗ debt already served"
 
-N010 · And what is the opposite of all this? If one simply looks at what neighbours cost, or what stands in the books. These are the ways without discounting. They're quick, but they catch every fever of the market.
+N010 · And what is the opposite of all this? If one simply looks at what similar firms cost, or what stands in the balance sheet. These are the ways without discounting. They're quick, but they catch every fever of the market.
 > 2 C: "NON-DCF: multiples, book value, stock and debt · quick, but follow the market's mood"
 
 
@@ -51,16 +51,16 @@ N010 · And what is the opposite of all this? If one simply looks at what neighb
 N011 · Now fill the pot for Kudla. We begin with what we have, operating profit after tax. Six crore. In it, two crore of depreciation were taken off. Did anybody pay this money to somebody?
 > 3 C: "Depreciation 2: did CASH leave?" · H: 5 s
 
-N012 · No. So back in. But Rohini bought a roaster for three, and put one more crore into cashews.
+N012 · No. So back in. But Rohini bought a roaster for three crore, and put one more crore into cashew stock. So how much free cash is left in the pot?
 > 3 C: "6 + 2 − 3 − 1 = ?" · H: 6 s
 
 N013 · Four.
 > 3 B: "FCFF = EBIT × ( 1 − T ) + DEPRECIATION − CAPITAL EXPENDITURE − INCREASE IN WORKING CAPITAL = ₹4 crore"
 
-N014 · Four numbers, two with plus, two with minus. Do the next one yourself. Operating profit one hundred sixty, tax twenty-five per cent. Depreciation thirty, capital expenditure sixty, and working capital goes up by twenty-five.
-> 3 C: "EBIT 160 · tax 25% · depreciation 30 · capex 60 · working capital +25 (₹ crore) → FCFF?" · H: 16 s
+N014 · Four numbers, two with plus, two with minus. Do the next one yourself. Operating profit one hundred sixty, tax twenty-five per cent. Depreciation thirty, capital expenditure sixty, and working capital goes up by twenty-five. The free cash to the firm?
+> 3 C: "EBIT 160 · tax 25% · depreciation 30 · capex 60 · working capital +25 (₹ crore) → FCFF?" · H: 20 s
 
-N015 · Sixty-five.
+N015 · One hundred twenty after tax, plus thirty, minus sixty, minus twenty-five. Sixty-five.
 > 3 B: "120 + 30 − 60 − 25 = ₹65 crore"
 
 N016 · In this sum people lose the mark in two places. They take the depreciation off once more. Or they add the working capital. And there's a third one. Is the bank loan for three months part of this working capital, or the money in the till?
@@ -69,14 +69,14 @@ N016 · In this sum people lose the mark in two places. They take the depreciati
 N017 · Neither. Only stock and customers, less suppliers.
 > 3 C: "NON-CASH working capital: ✗ cash ✗ bank borrowings"
 
-N018 · Sometimes the question starts at the other end, with the net profit. Then the interest must go back in, after tax. Kudla, five twenty-five. Interest one crore, tax twenty-five per cent.
-> 3 C: "5.25 + 2 + 1 × 0.75 − 3 − 1 = ?" · H: 10 s
+N018 · Sometimes the question starts at the other end, with the net profit. Then the interest must go back in, after tax. Kudla has a net profit of five twenty-five. Interest is one crore, tax twenty-five per cent. The rest as before, depreciation two, roaster three, cashews one. The free cash to the firm?
+> 3 C: "5.25 + 2 + 1 × 0.75 − 3 − 1 = ?" · H: 15 s
 
 N019 · Four again.
 > 3 B: "from NET INCOME: 5.25 + 2 + 0.75 − 4 = 4 ✓"
 
-N020 · And sometimes it gives you the cash flow from operations. There depreciation and working capital are in it already. Ninety crore. Interest was twenty, tax twenty-five per cent, capital expenditure forty-five.
-> 3 C: "Operating cash flow 90 · interest 20 · tax 25% · capex 45 → 90 + 15 − 45 = ?" · H: 12 s
+N020 · And sometimes it gives you the cash flow from operations. There depreciation and working capital are in it already. Say this cash flow is ninety crore. Interest was twenty, tax twenty-five per cent, capital expenditure forty-five. The free cash to the firm?
+> 3 C: "Operating cash flow 90 · interest 20 · tax 25% · capex 45 → 90 + 15 − 45 = ?" · H: 16 s
 
 N021 · Sixty.
 > 3 B: "FCFF = OPERATING CASH FLOW + INTEREST × ( 1 − T ) − CAPEX = ₹60 crore"
@@ -87,7 +87,7 @@ N022 · An old answer sheet had only, cash flow less capital expenditure. It wou
 N023 · The bank's cup. The interest belongs to the whole pot too.
 > 3 C: "add back INTEREST × ( 1 − T )"
 
-N024 · One more little thing. A firm still carries old losses of thirty crore. Now it earns twelve a year. Tax in the first year?
+N024 · One more little thing, for the first years. A firm still carries old losses of thirty crore. Now it earns twelve a year. How much tax does it pay in the first year?
 > 3 C: "Old losses 30 · EBIT 12, 12, 12 → tax in year 1?" · H: 6 s
 
 N025 · None. Nor in the second. Only in the third is it over the thirty, and then six are taxed.
@@ -96,7 +96,7 @@ N025 · None. Nor in the second. Only in the third is it over the thirty, and th
 
 ## Only her cup
 
-N026 · From the pot to the cup. Four crore. The bank gets its interest, seventy-five lakh after tax.
+N026 · From the pot to the cup. Four crore. The bank gets its interest, seventy-five lakh after tax. What's left for Rohini?
 > 4 C: "4.00 − 0.75 = ?" · H: 5 s
 
 N027 · Three crore twenty-five.
@@ -111,13 +111,13 @@ N029 · It lands in her cup. Four crore seventy-five. This is the net borrowing,
 N030 · There's a short cut for firms that always pay the same part of everything new with debt. Say forty per cent. Then the owner carries only sixty.
 > 4 C: "DEBT RATIO 40% → owners fund 60% of new investment"
 
-N031 · Per share. Earnings twenty rupees. New machines twelve, depreciation seven, working capital five.
+N031 · Per share. Earnings twenty rupees. New machines twelve, depreciation seven, working capital five. Her free cash per share?
 > 4 C: "EPS 20 − ( 1 − 0.40 ) × ( 12 − 7 + 5 ) = ?" · H: 14 s
 
-N032 · Ten net, six of it hers. Fourteen rupees.
+N032 · Twelve less seven plus five, that's ten of new investment. Sixty per cent of it is hers, six. So fourteen rupees.
 > 4 B: "20 − 0.60 × 10 = ₹14 = FCFE per share"
 
-N033 · And if this grows five per cent for ever, and she wants twelve?
+N033 · This year's fourteen rupees grow five per cent for ever, and she wants twelve. Next year's cash, by return less growth. What's one share worth?
 > 4 C: "14 × 1.05 ÷ ( 0.12 − 0.05 ) = ?" · H: 12 s
 
 N034 · Two hundred ten rupees a share.
@@ -138,7 +138,7 @@ N037 · You know this from the third class. After a few years one stops counting
 N038 · The cash of the next year, divided by rate less growth.
 > 5 B: "TERMINAL VALUE = NEXT year's FCFF ÷ ( WACC − g )"
 
-N039 · Next year fourteen crore. Twelve per cent, growth five.
+N039 · Next year's cash is fourteen crore. The money costs twelve per cent, growth is five. The terminal value?
 > 5 C: "14 ÷ ( 0.12 − 0.05 ) = ?" · H: 7 s
 
 N040 · Two hundred.
@@ -150,8 +150,8 @@ N041 · Careful, the exam has two sentences for this. Next year's cash is fourte
 N042 · Only with this year's.
 > 5 C: "THIS year → × ( 1 + g ) first · NEXT year → already done"
 
-N043 · A lump at the end of year four, two hundred ninety-two crore eighty-two. Ten per cent. What's it worth today?
-> 5 C: "292.82 ÷ 1.10 ÷ 1.10 ÷ 1.10 ÷ 1.10 = ?" · H: 12 s
+N043 · A lump at the end of year four, two hundred ninety-two crore eighty-two. Ten per cent. Take your calculator, and divide by one point one, again and again. What's it worth today?
+> 5 C: "292.82 ÷ 1.10 ÷ 1.10 ÷ 1.10 ÷ 1.10 = ?" · H: 20 s
 
 N044 · Two hundred. Four times, not five. Though the cash in it comes from year five.
 > 5 B: "292.82 ÷ 1.4641 = ₹200 crore · n = 4, ✗ not 5"
@@ -162,7 +162,7 @@ N045 · There's a second way to the lump, with a multiple. Kudla's EBITDA will b
 N046 · Seventy-two sixty. The same number as in the third class, from another side.
 > 5 B: "₹72.60 crore"
 
-N047 · Two sentences now, an assertion and a reason. The terminal value is often the largest part of the value. Because it holds all the cash after the years that one has counted singly.
+N047 · Two sentences now, an assertion and a reason. The terminal value is often the largest part of the value. Because it holds all the cash after the years that one has counted singly. Are both true?
 > 5 C: "ASSERTION: terminal value is a major part · REASON: it captures cash beyond the forecast period" · H: 8 s
 
 N048 · Both true, and the reason explains it. Often it's sixty to eighty per cent.
@@ -201,14 +201,14 @@ N057 · None. One writes down each year by itself, and discounts each by itself.
 N058 · Like this one, it's the longest of today. Fifty-five, then seventy-two point six, then sixty-six point five five. After this, five per cent of growth for ever. The rate is ten.
 > 6 C: "Cash: 55 · 72.60 · 66.55 · then g = 5% · WACC 10% (₹ crore)"
 
-N059 · First the three years, brought to today.
-> 6 C: "55 ÷ 1.10 + 72.60 ÷ 1.21 + 66.55 ÷ 1.331 = ?" · H: 18 s
+N059 · Take the calculator again. First the three years. The first by one point one, the second by one point two one, the third by one point three three one. What do they come to together?
+> 6 C: "55 ÷ 1.10 + 72.60 ÷ 1.21 + 66.55 ÷ 1.331 = ?" · H: 28 s
 
 N060 · Fifty, sixty, fifty. One hundred sixty.
 > 6 B: "50 + 60 + 50 = 160"
 
-N061 · Now the lump at the end of year three.
-> 6 C: "66.55 × 1.05 ÷ 0.05 = ?" · H: 11 s
+N061 · Now the lump at the end of year three. The last cash times one point zero five, by ten less five per cent. How much?
+> 6 C: "66.55 × 1.05 ÷ 0.05 = ?" · H: 15 s
 
 N062 · One thousand three hundred ninety-seven and a half, roughly. Brought back three years, one thousand and fifty.
 > 6 B: "1,397.55 ÷ 1.331 = 1,050"
@@ -225,16 +225,16 @@ N065 · And one habit. If your cash has inflation in it, your rate must have it 
 
 ## Three other pairs of eyes
 
-N066 · First, brick upon brick. You know it from the pump factory in Nairobi, adjusted present value. A firm as if it had no loan, one hundred crore. At which rate was that worked out?
+N066 · Three other ways to value a firm still turn up in the exam. First, brick upon brick. You know it from the pump factory in Nairobi, adjusted present value. A firm as if it had no loan, one hundred crore. At which rate was that worked out?
 > 7 C: "ADJUSTED PRESENT VALUE (Myers, 1974), step 1 → rate?" · H: 6 s
 
 N067 · At the cost of equity without debt. Never at the mixed rate, for there the tax is in already.
 > 7 C: "UNLEVERED COST OF EQUITY · ✗ not WACC"
 
-N068 · Now there comes a loan of forty that stays for ever. Tax twenty-five per cent. What does the State give each year, put into one number?
+N068 · Now there comes a loan of forty crore that stays for ever. Tax twenty-five per cent. For such a loan, the present value of all the tax saved is simply tax rate times loan. How much?
 > 7 C: "Step 2: TAX SHIELD = T × DEBT = 25% × 40 = ?" · H: 6 s
 
-N069 · Ten. But with the loan comes the fear of going broke. One chance in ten, and it would cost thirty.
+N069 · Ten. But with the loan comes the fear of going broke. One chance in ten, and it would cost thirty. What's one tenth of thirty, and what's the firm worth now?
 > 7 C: "Step 3: 10% × 30 = ? · 100 + 10 − ?" · H: 7 s
 
 N070 · Three. So one hundred seven.
@@ -252,7 +252,7 @@ N073 · Second, with economic value added. A hundred crore are stuck in a firm. 
 N074 · Three crore. For ever, at twelve per cent, that's twenty-five. And to that the hundred that are in it.
 > 7 B: "FIRM VALUE = INVESTED CAPITAL 100 + PV OF EVA ( 3 ÷ 0.12 = 25 ) = 125"
 
-N075 · Check with the cash. It earns fifteen each year, and needs nothing new.
+N075 · Check with the cash. It earns fifteen each year, and needs nothing new. Fifteen by twelve per cent, what's that?
 > 7 C: "15 ÷ 0.12 = ?" · H: 6 s
 
 N076 · One hundred twenty-five. The same. But only with economic value added do you add the hundred. With free cash, never.
@@ -261,7 +261,7 @@ N076 · One hundred twenty-five. The same. But only with economic value added do
 N077 · And third, the forty rupees for sure instead of a hundred perhaps. The certainty equivalent. In it the danger is out of the cash already. So which rate goes with it?
 > 7 C: "CERTAINTY EQUIVALENT cash → rate?" · H: 5 s
 
-N078 · The safe one. Otherwise the danger would be counted twice.
+N078 · The risk-free rate. Otherwise the danger would be counted twice.
 > 7 C: "RISK-FREE rate · ✗ not WACC"
 
 
@@ -276,19 +276,19 @@ N080 · Question one. The free cash to the firm?
 N081 · Twenty.
 > 8 B: "₹20 crore"
 
-N082 · Question two. And to the owner? Interest after tax off, net loan on.
+N082 · Question two. And to the owner? Interest after tax off, net loan on. What's left?
 > 8 C: "2. 20 − 6 + 3 = ?" · H: 10 s
 
 N083 · Seventeen.
 > 8 B: "₹17 crore"
 
-N084 · Question three. This year's twenty grow three per cent for ever. The value of the firm?
+N084 · Question three. This year's twenty crore grow three per cent for ever. What's the value of the firm?
 > 8 C: "3. 20 × 1.03 ÷ ( 0.13 − 0.03 ) = ?" · H: 11 s
 
-N085 · Two hundred six.
+N085 · Twenty point six next year, by thirteen less three, ten per cent. Two hundred six.
 > 8 B: "20.60 ÷ 0.10 = ₹206 crore"
 
-N086 · Question four. She owes fifty, and ten lie in the bank. The shares?
+N086 · Question four. She owes fifty crore, and ten lie in the bank. What are the shares worth?
 > 8 C: "4. 206 − 50 + 10 = ?" · H: 7 s
 
 N087 · One hundred sixty-six.
@@ -303,7 +303,7 @@ N089 · Her cup with the pot's rate. For her cash he needs the cost of equity.
 
 ## Six drops
 
-N090 · Six drops from Rustom's umbrella.
+N090 · Six drops from Rustom's umbrella, six quick questions.
 > 9 S: drops from an umbrella on the floor
 
 N091 · One. Which model uses the weighted average cost of capital, the enterprise model or the equity model?
@@ -312,7 +312,7 @@ N091 · One. Which model uses the weighted average cost of capital, the enterpri
 N092 · The enterprise model.
 > 9 C: "ENTERPRISE DCF"
 
-N093 · Two. Operating profit eighty, tax twenty-five per cent. Depreciation ten, machines twenty, working capital five.
+N093 · Two. Operating profit eighty, tax twenty-five per cent. Depreciation ten, machines twenty, working capital up by five. The free cash to the firm?
 > 9 C: "Q2. 60 + 10 − 20 − 5 = ?" · H: 10 s
 
 N094 · Forty-five.
@@ -330,7 +330,7 @@ N097 · Four. Next year eighteen, rate twelve, growth three. The terminal value?
 N098 · Two hundred.
 > 9 B: "200"
 
-N099 · Five. The lump stands at the end of year three. Discount how many times?
+N099 · Five. The terminal value stands at the end of year three. Discount how many times?
 > 9 C: "Q5. Terminal value at end of year 3 → discount?" · H: 4 s
 
 N100 · Three.
@@ -345,7 +345,7 @@ N102 · The owner's.
 
 ## Two plus, two minus
 
-N103 · Look away from the screen. The pot has two with plus and two with minus. Which? And how does one get from it to her cup?
+N103 · Shut the notebook. The pot has two with plus and two with minus. Which? And how does one get from it to her cup?
 > 10 C: "Pot: + + − − ? · pot → cup?" · H: 14 s
 
 N104 · Plus the profit after tax and the depreciation. Minus the machines and the working capital. Then the interest off, after tax, and the net loan on.

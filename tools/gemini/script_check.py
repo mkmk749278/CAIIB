@@ -11,7 +11,7 @@ def main(p):
     out = []; hints = []
     rows = re.split(r"(?m)^(?=N\d+\w* ·)", t)[1:]
     if not rows: print("FAIL: no line of the form 'N001 · text'"); return 1
-    long = 0; miss = 0; prev = 0
+    long = 0; miss = 0; prev = 0; quiet = []
     for r in rows:
         head, *rest = r.split("\n")
         nid, txt = head.split(" ·", 1); txt = txt.strip(); low = txt.lower()
@@ -26,6 +26,7 @@ def main(p):
         if len(re.findall(r",", txt)) >= 7: out.append(f"{nid}: a list read aloud ({txt.count(',')} commas): put it on the card, say what the items share")
         if not cues: out.append(f"{nid}: no cue line '> …' under it")
         if txt.endswith("?") and not any(re.search(r"H: ?\d+", c) for c in cues): miss += 1
+        if any(re.search(r"· H: ?\d+", c) for c in cues) and not txt.endswith("?"): quiet.append(nid)
         if re.search(r"\b[A-Z] [A-Z]\b(?! [a-z])", txt) and re.search(r"\b(?:[A-Z] ){2,}[A-Z]\b", txt): out.append(f"{nid}: letters spaced out: write the short form plain (EBITDA, CAIIB)")
     # a listener has no screen: the figures of a case must be spoken, not only stand on its card (25 Dec 2026)
     num = r"\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|\w+ty|hundred|thousand|lakh|crore|half|quarter)\b"
@@ -40,6 +41,7 @@ def main(p):
     words = sum(len(r.split("\n")[0].split()) - 2 for r in rows)
     print(f"{len(rows)} lines, {words} spoken words, average {words/len(rows):.0f} a line, {long} lines over {HINT} words")
     if hints: print("Hint, not a fault: long lines, read them aloud once: " + ", ".join(hints))
+    if quiet: print("Hint: a pause after a line that asks nothing (say what to find, the listener only hears): " + ", ".join(quiet))
     if out: print(f"FAIL: {len(out)} faults"); print("\n".join(out)); return 1
     print("PASS"); return 0
 sys.exit(main(sys.argv[1]))

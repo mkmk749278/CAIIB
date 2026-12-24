@@ -287,7 +287,7 @@ N082 · Placement, layering, integration.
 
 ## In, round, back
 
-N083 · Look away from the screen. The numbers of this Act. Prison, drugs, attachment, complaint, notice, investigation.
+N083 · Close your eyes for a moment. The numbers of this Act. Prison, drugs, attachment, complaint, notice, investigation.
 > 11 C: "Prison · drugs · attachment · complaint · notice · investigation → numbers?" · H: 14 s
 
 N084 · Three to seven. Ten. One hundred and eighty days. Thirty. At least thirty. Three hundred and sixty-five.

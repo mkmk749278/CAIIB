@@ -306,7 +306,7 @@ N089 · Donald Lessard.
 
 ## A hundred rupees go home
 
-N090 · Look away from the screen. A hundred rupees set out from Nairobi. Who takes something from them on the way?
+N090 · Shut the notebook. A hundred rupees set out from Nairobi. Who takes something from them on the way?
 > 10 C: "₹100 from Nairobi → what is taken off?" · H: 12 s
 
 N091 · The tax there, the fence, the withholding tax, and at the end the lost exports.

@@ -233,7 +233,7 @@ N068 · Twelve per cent.
 
 ## To him or with him
 
-N069 · Look away from the screen. If we lend to him, what are the things that we never finance?
+N069 · Lean back. If we lend to him, what are the things that we never finance?
 > 7 C: "Lending TO an NBFC: never?" · H: 11 s
 
 N070 · Loans for an I-P-O, buying shares, bridge loans, unsecured money for other companies. And no shares as security.

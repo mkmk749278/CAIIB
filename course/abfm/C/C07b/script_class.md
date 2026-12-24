@@ -27,7 +27,7 @@ N003 · Book value is what belongs to the shareholders on paper. Everything the 
 N004 · Thirty-two rupees. That's the book value per share.
 > 2 B: "BOOK VALUE PER SHARE = ₹32"
 
-N005 · And now the price above it. For price to book one divides the market price by the book value, both per share. A share costs ninety, and there are thirty-six in the books.
+N005 · And now the price above it. For price to book one divides the market price by the book value, both per share. A share costs ninety, and there are thirty-six in the books. The price-to-book ratio?
 > 2 C: "90 ÷ 36 = ?" · H: 7 s
 
 N006 · Two and a half times.
@@ -57,7 +57,7 @@ N013 · And for the second, less. So if a bank's share costs less than what's in
 N014 · Perhaps. Or it simply earns less than its owners want. Look at the return on equity first.
 > 2 C: "ROE < COST OF EQUITY → P/B below 1 is DESERVED"
 
-N015 · There's a bridge between the two ratios. Price-earnings, times return on equity, gives price to book. Fifteen times, and a return of twenty per cent.
+N015 · There's a bridge between the two ratios. Price-earnings, times return on equity, gives price to book. Fifteen times, and a return of twenty per cent. What's price to book then?
 > 2 C: "P/E 15 × ROE 20% = ?" · H: 6 s
 
 N016 · Three.
@@ -69,13 +69,13 @@ N016 · Three.
 N017 · Now the ratio that a firm deserves. You know the way. Payout by return less growth, that was price-earnings. Times the return on equity, and it's done.
 > 3 C: "JUSTIFIED LEADING P/B = RETURN ON EQUITY × PAYOUT RATIO ÷ ( k − g )"
 
-N018 · Return on equity twenty per cent, half of it is paid out. One wants fifteen, growth is ten.
+N018 · Return on equity twenty per cent, half of it is paid out. One wants fifteen, growth is ten. The justified price to book?
 > 3 C: "0.20 × 0.50 ÷ ( 0.15 − 0.10 ) = ?" · H: 12 s
 
 N019 · Two times.
 > 3 B: "0.10 ÷ 0.05 = 2"
 
-N020 · There's also a short form of it. Return on equity less growth, by return less growth. The same firm.
+N020 · There's also a short form of it. Return on equity less growth, by return less growth. The same firm. What does it give?
 > 3 C: "( 0.20 − 0.10 ) ÷ ( 0.15 − 0.10 ) = ?" · H: 9 s
 
 N021 · Two again. And it fits because half of twenty is kept, and half of twenty is just ten, the growth.
@@ -93,7 +93,7 @@ N024 · The one with the payout. That's how it's been solved each time. So?
 N025 · Two times. The short form would say one eighty-three, and probably that's among the options too.
 > 3 B: "0.12 ÷ 0.06 = 2 · ✗ 0.11 ÷ 0.06 = 1.83"
 
-N026 · And if they ask for the trailing one, on the last book value? Then it's once more one plus growth above the line.
+N026 · And if they ask for the trailing one, on the last book value? Then it's once more one plus growth above the line. How much is that?
 > 3 C: "TRAILING P/B = leading × ( 1 + g ) = 2 × 1.09 = ?" · H: 6 s
 
 N027 · Two point one eight.
@@ -108,7 +108,7 @@ N028 · And above the line there stands what's paid out. Not what's kept. One pr
 N029 · What's good about price to book? It hardly jumps. It's nearly never below zero, so it works in a year of loss too. And two researchers, Fama and French, saw that shares with a low one have brought more over the long run.
 > 4 C: "ADVANTAGES: STABLE · usable when earnings are NEGATIVE · low P/B stocks earned more ( FAMA and FRENCH )"
 
-N030 · Now comes the question. Which of these is no advantage? It's steady. It works in a loss. It shows the brand and the skill of the people.
+N030 · Now comes the question. Which of these is no advantage? It's steady. It works in a loss. It shows the brand and the skill of the people. Which one is wrong here?
 > 4 C: "NOT an advantage: stable · works with losses · reflects BRAND and HUMAN CAPITAL" · H: 7 s
 
 N031 · The last one. Rohini's name on the bag doesn't stand in any balance sheet, and neither does Karim, who hears by the sound when the nuts are done.
@@ -129,7 +129,7 @@ N034 · And if a firm has a loss, and little in the books as well? A young one, 
 N035 · Sales. Price to sales is the ratio for young firms, for firms with losses, and for those that go up and down. And sales are harder to dress up than profits.
 > 5 C: "PRICE-TO-SALES ( P/S ): START-UPS · LOSS-MAKING · CYCLICAL firms"
 
-N036 · One divides the market value of all the shares by the sales. A case that ran for three cycles. A hundred lakh shares at a hundred rupees, and sales of five hundred crore.
+N036 · One divides the market value of all the shares by the sales. A case that ran for three cycles. A hundred lakh shares at a hundred rupees, and sales of five hundred crore. What's price to sales?
 > 5 C: "100 lakh × ₹100 = ₹100 crore · ÷ sales ₹500 crore = ?" · H: 11 s
 
 N037 · Zero point two.
@@ -141,7 +141,7 @@ N038 · Per share it works as well. Price sixty, sales a share forty?
 N039 · One and a half.
 > 5 B: "PRICE ÷ SALES PER SHARE = 1.5"
 
-N040 · Kudla sells fifty rupees a share. The neighbours stand at one point six.
+N040 · Kudla sells fifty rupees a share. The neighbours stand at one point six. What would one share be worth?
 > 5 C: "1.6 × 50 = ?" · H: 5 s
 
 N041 · Eighty again.
@@ -156,7 +156,7 @@ N043 · Of course not. Do you still remember the friend of price to sales?
 N044 · The net profit margin. It's the strongest number in the formula too.
 > 5 C: "NET PROFIT MARGIN dominates"
 
-N045 · And here it is. Margin, times payout, times one plus growth, by return less growth. Margin ten per cent, payout forty, growth five, and one wants twelve.
+N045 · And here it is. Margin, times payout, times one plus growth, by return less growth. Margin ten per cent, payout forty, growth five, and one wants twelve. The justified price to sales?
 > 5 C: "0.10 × 0.40 × 1.05 ÷ ( 0.12 − 0.05 ) = ?" · H: 16 s
 
 N046 · Zero point six.
@@ -165,7 +165,7 @@ N046 · Zero point six.
 N047 · Here one plus growth is always in it, in the exam. With the other two, only for trailing.
 > 5 C: "P/S in the exam: always × ( 1 + g )"
 
-N048 · All by yourself. Margin eight per cent, payout half, growth ten, and one wants fourteen.
+N048 · All by yourself. Margin eight per cent, payout half, growth ten, and one wants fourteen. What comes out?
 > 5 C: "0.08 × 0.50 × 1.10 ÷ ( 0.14 − 0.10 ) = ?" · H: 16 s
 
 N049 · One point one.
@@ -204,7 +204,7 @@ N057 · Eighty from the books, eighty from the sales, eighty-four from the profi
 N058 · No. She has to look for a buyer for months. For this one takes something off, the discount because it's hard to sell. And often another bit because she's small.
 > 7 C: "UNLISTED firm: − ILLIQUIDITY ( MARKETABILITY ) DISCOUNT · size"
 
-N059 · Let's say a quarter off, from eighty.
+N059 · Let's say a quarter off, from eighty. What's left?
 > 7 C: "80 × 0.75 = ?" · H: 5 s
 
 N060 · Sixty. And if Nazeer buys all of it, and may decide everything, then comes something on top again.
@@ -240,7 +240,7 @@ N068 · Question three. Price to sales?
 N069 · Zero point seven five.
 > 8 B: "0.75 times"
 
-N070 · Question four. What return on equity does she have? Six on thirty.
+N070 · Question four. What return on equity does she have? Six on thirty. How many per cent?
 > 8 C: "4. 6 ÷ 30 = ?" · H: 6 s
 
 N071 · Twenty per cent. Check it, fifteen times twenty per cent is three.
@@ -258,7 +258,7 @@ N073 · One point six. And she costs three.
 N074 · Six more lines on Rohini's wall, and then we're out of the wet.
 > 9 S: six chalk lines on a wall
 
-N075 · One. Price forty-eight, book value sixteen.
+N075 · One. Price forty-eight, book value sixteen. Price to book?
 > 9 C: "Q1. P/B = ?" · H: 5 s
 
 N076 · Three.
@@ -270,7 +270,7 @@ N077 · Two. A young firm with losses. Which ratio?
 N078 · Price to sales.
 > 9 C: "P/S"
 
-N079 · Three. Market value two hundred crore, sales four hundred.
+N079 · Three. Market value two hundred crore, sales four hundred. Price to sales?
 > 9 C: "Q3. 200 ÷ 400 = ?" · H: 5 s
 
 N080 · A half.
@@ -297,7 +297,7 @@ N086 · One point two.
 
 ## Three ratios, three friends
 
-N087 · Look away from the screen. Profit, book value, sales. Which friend goes with each? And when does each of them leave you standing?
+N087 · Keep your eyes off the board. Profit, book value, sales. Which friend goes with each? And when does each of them leave you standing?
 > 10 C: "P/E · P/B · P/S → driver? when does it fail?" · H: 16 s
 
 N088 · Profit has growth, and fails in a loss. Book value has the return on equity, and fails with ideas. Sales have the margin, and they fool you if the margin is thin.

@@ -30,7 +30,7 @@ N004 · First the simplest one. The dividend never changes. Four rupees, for eve
 N005 · Twenty-eight rupees fifty-seven.
 > 2 B: "ZERO-GROWTH MODEL: PRICE = DIVIDEND ÷ REQUIRED RETURN = ₹28.57"
 
-N006 · Preference shares are valued the same way, those that are never paid back. The next one is for you. Six rupees, always the same, and one wants twelve per cent.
+N006 · Preference shares are valued the same way, those that are never paid back. The next one is for you. Six rupees, always the same, and one wants twelve per cent. What's the share worth?
 > 2 C: "6 ÷ 0.12 = ?" · H: 6 s
 
 N007 · Fifty.
@@ -51,7 +51,7 @@ N010 · Nazeer clears his throat. We pay more every year, he says. Six per cent 
 N011 · What stands above the line is always the dividend that comes next. Four rupees he has just paid. What comes next year?
 > 3 C: "Just paid 4 · growth 6% → next: 4 × 1.06 = ?" · H: 6 s
 
-N012 · Four twenty-four. And below the line, what one wants, less the growth.
+N012 · Four twenty-four. And below the line, what one wants, less the growth. So what's one share worth?
 > 3 C: "4.24 ÷ ( 0.14 − 0.06 ) = ?" · H: 8 s
 
 N013 · Fifty-three rupees.
@@ -63,13 +63,13 @@ N014 · Six per cent of growth, and the share is worth nearly twice as much. Now
 N015 · Only in the second.
 > 3 C: "D₀ = just paid → × ( 1 + g ) · D₁ = next year → use as it is"
 
-N016 · So. It will pay nine next year, growth four per cent, one wants thirteen.
+N016 · So. It will pay nine next year, growth four per cent, one wants thirteen. What's it worth?
 > 3 C: "9 ÷ ( 0.13 − 0.04 ) = ?" · H: 8 s
 
 N017 · One hundred.
 > 3 B: "₹100"
 
-N018 · And it has just paid ten. Growth eight per cent, one wants fourteen.
+N018 · And it has just paid ten. Growth eight per cent, one wants fourteen. What's it worth?
 > 3 C: "10 × 1.08 ÷ ( 0.14 − 0.08 ) = ?" · H: 11 s
 
 N019 · One hundred eighty.
@@ -84,13 +84,13 @@ N021 · Turn it round. A share costs sixty rupees, next year's dividend is three
 N022 · Thirteen. Five from the dividend, and eight because the price rises.
 > 3 B: "IMPLIED COST OF EQUITY = DIVIDEND YIELD 5% + GROWTH 8% = 13%"
 
-N023 · And if somebody promises you more growth than you want as return? Fifteen per cent of growth, for ever, and you want fourteen.
+N023 · And if somebody promises you more growth than you want as return? Fifteen per cent of growth, for ever, and you want fourteen. What comes out?
 > 3 C: "g 15% > required 14% → price = ?" · H: 6 s
 
 N024 · Below the line there's a minus, and the price is nonsense. For ever, that doesn't exist.
 > 3 C: "Required return MUST be greater than growth"
 
-N025 · And one more thing with which one can frighten Padmini. Below the line only two per cent are left. Ten wanted, growth eight, and four rupees next year. And then somebody says, perhaps it's only seven and a half.
+N025 · And one more thing with which one can frighten Padmini. Below the line only two per cent are left. Ten wanted, growth eight, and four rupees next year. And then somebody says, perhaps it's only seven and a half. What's the share worth before, and what after?
 > 3 C: "4 ÷ ( 0.10 − 0.08 ) = ? · 4 ÷ ( 0.10 − 0.075 ) = ?" · H: 12 s
 
 N026 · Two hundred, and then one hundred sixty. Half a per cent, and a fifth of the price is gone.
@@ -108,19 +108,19 @@ N028 · Twenty per cent of growth, and one wants only sixteen. Doesn't the model
 N029 · No. Two years aren't for ever. Only the last growth must stay below.
 > 4 C: "Only the STABLE growth must be < required return"
 
-N030 · Step one, the two dividends.
+N030 · Step one, the two dividends. How much are they?
 > 4 C: "5 × 1.20 = ? · × 1.20 = ?" · H: 9 s
 
 N031 · Six. Seven twenty.
 > 4 B: "D₁ = 6.00 · D₂ = 7.20"
 
-N032 · Step two, the share at the end of year two. For that one needs the dividend of year three, and this one grows only by six.
+N032 · Step two, the share at the end of year two. For that one needs the dividend of year three, and this one grows only by six. What will the share cost then?
 > 4 C: "7.20 × 1.06 ÷ ( 0.16 − 0.06 ) = ?" · H: 12 s
 
 N033 · Seventy-six rupees thirty-two.
 > 4 B: "7.632 ÷ 0.10 = ₹76.32"
 
-N034 · Step three, everything to today. Six by one point one six. And seven twenty with seventy-six thirty-two, by one point one six twice.
+N034 · Step three, everything to today. Six by one point one six. And seven twenty with seventy-six thirty-two, by one point one six twice. What's it worth today?
 > 4 C: "6 ÷ 1.16 + 83.52 ÷ 1.3456 = ?" · H: 20 s
 
 N035 · Five seventeen, and sixty-two zero seven. Together sixty-seven rupees twenty-four.
@@ -144,7 +144,7 @@ N039 · More than thirty questions on this one alone. Half of them want only one
 N040 · In a straight line. Linearly.
 > 5 C: "LINEARLY"
 
-N041 · A cement firm grows less every year, by the same bit, and then steadily. Which model? This was asked four times.
+N041 · A cement firm grows less every year, by the same bit, and then steadily. This was asked four times. Which model?
 > 5 C: "Cement firm: linear decline, then stable → ?" · H: 5 s
 
 N042 · The H-model.
@@ -159,10 +159,10 @@ N044 · Four. The half-life.
 N045 · Now Nazeer's four rupees. He thinks he grows eighteen per cent now, and in eight years only six. Akash wants fourteen. Above the line stand two pieces. The first, the dividend, as if it had always grown normally.
 > 5 C: "Piece 1: 4 × 1.06 = 4.24"
 
-N046 · The second is the present for the fast years. The dividend, times H, times how much faster it runs today. Eighteen less six is twelve.
+N046 · The second is the present for the fast years. The dividend, times H, times how much faster it runs today. Eighteen less six is twelve. How much is this second piece?
 > 5 C: "Piece 2: 4 × 4 × 0.12 = ?" · H: 8 s
 
-N047 · One ninety-two. Both together, and below the line as always.
+N047 · One ninety-two. Both together, and below the line as always. What's one share worth?
 > 5 C: "( 4.24 + 1.92 ) ÷ ( 0.14 − 0.06 ) = ?" · H: 10 s
 
 N048 · Seventy-seven rupees.
@@ -171,7 +171,7 @@ N048 · Seventy-seven rupees.
 N049 · Fifty-three without the fast years, seventy-seven with them. And the exchange asks for a hundred. Nazeer, what do people pay for beyond the dividend? He puts one coin back in his pocket. For me, he says.
 > 5 C: "28.57 · 53 · 77 · market 100 → the market pays for more than dividends"
 
-N050 · Now one all by yourself, with all the steps. Just paid three rupees. Twenty per cent of growth, and over ten years it falls in a straight line to five. One wants fourteen.
+N050 · Now one all by yourself, with all the steps. Just paid three rupees. Twenty per cent of growth, and over ten years it falls in a straight line to five. One wants fourteen. What's the share worth?
 > 5 C: "D₀ 3 · 20% → 5% over 10 years · required 14% → price?" · H: 30 s
 
 N051 · H is five. Three fifteen, and three times five times fifteen per cent, two twenty-five. Five forty by nine per cent. Sixty rupees.
@@ -213,13 +213,13 @@ N061 · That it has arrived. In the others, it's still running.
 
 ## For whom the coins are enough
 
-N062 · When does one count coins, and when does one count the pot? Five short people. Say coins, or pot. Someone with ten shares of Malnad.
+N062 · When does one count coins, and when does one count the pot? I name five people, and you say, coins or pot. First, someone with ten shares of Malnad. Coins or pot?
 > 7 C: "Minority shareholder → DIVIDENDS or FREE CASH?" · H: 5 s
 
 N063 · Coins. He can't change anything about the dividend.
 > 7 C: "DIVIDENDS: a MINORITY holder cannot change the payout"
 
-N064 · Nazeer, who buys all of Kudla.
+N064 · Nazeer, who buys all of Kudla. Coins or pot?
 > 7 C: "Buyer of CONTROL → ?" · H: 4 s
 
 N065 · The pot. He decides himself how much is paid out.
@@ -231,13 +231,13 @@ N066 · A young firm that has never paid a dividend. Is it worth nothing then?
 N067 · Of course not. So the pot.
 > 7 C: "✗ not zero: use free cash"
 
-N068 · A firm that likes to buy back its own shares instead.
+N068 · A firm that likes to buy back its own shares instead. Coins or pot?
 > 7 C: "BUYBACKS instead of dividends → ?" · H: 4 s
 
 N069 · The pot too. The dividend shows only a part.
 > 7 C: "FREE CASH FLOW TO EQUITY"
 
-N070 · And Akash's bank? For a bank, borrowed money isn't financing, it's the raw material. Free cash to the firm means nothing there.
+N070 · And Akash's bank? For a bank, borrowed money isn't financing, it's the raw material. Free cash to the firm means nothing there. So coins, or pot?
 > 7 C: "BANK or INSURER → ?" · H: 5 s
 
 N071 · Coins. What a bank may pay out also depends on its capital.
@@ -258,13 +258,13 @@ N074 · Question one. The dividend never grows. The share?
 N075 · Fifty-three rupees thirty-three.
 > 8 B: "₹53.33"
 
-N076 · Question two. It grows by five per cent, always.
+N076 · Question two. It grows by five per cent, always. What's it worth now?
 > 8 C: "2. 8 × 1.05 ÷ ( 0.15 − 0.05 ) = ?" · H: 10 s
 
 N077 · Eighty-four.
 > 8 B: "8.40 ÷ 0.10 = ₹84"
 
-N078 · Question three. The growth is seventeen per cent today, and falls in a straight line over ten years to five.
+N078 · Question three. The growth is seventeen per cent today, and falls in a straight line over ten years to five. And now?
 > 8 C: "3. ( 8.40 + 8 × 5 × 0.12 ) ÷ 0.10 = ?" · H: 20 s
 
 N079 · One hundred thirty-two.
@@ -288,13 +288,13 @@ N083 · No. He needs the free cash.
 N084 · Six coins, one after the other.
 > 9 S: six coins falling into a jar
 
-N085 · One. Four rupees for ever, sixteen per cent.
+N085 · One. Four rupees for ever, sixteen per cent. What's it worth?
 > 9 C: "Q1. 4 ÷ 0.16 = ?" · H: 6 s
 
 N086 · Twenty-five.
 > 9 B: "₹25"
 
-N087 · Two. Next year seven rupees twenty, growth three per cent, one wants twelve.
+N087 · Two. Next year seven rupees twenty, growth three per cent, one wants twelve. The price?
 > 9 C: "Q2. 7.20 ÷ 0.09 = ?" · H: 7 s
 
 N088 · Eighty.
@@ -327,7 +327,7 @@ N096 · The cost of equity.
 
 ## Three lines
 
-N097 · Look away from the screen. No growth, steady growth, growth that brakes. What stands above the line each time, and what below?
+N097 · Lean back. No growth, steady growth, growth that brakes. What stands above the line each time, and what below?
 > 10 C: "Zero · constant · H-model → above? below?" · H: 16 s
 
 N098 · Without growth, the dividend by the return. With growth, the next dividend, by the return less growth. And when it brakes, a second piece above, the dividend times H times the difference.

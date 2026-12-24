@@ -299,7 +299,7 @@ N086 · Demand deposits.
 
 ## The house, without the picture
 
-N087 · Look away from the screen. The four floors, from below. Who lives where?
+N087 · Tell it now to somebody who wasn't here. The four floors, from below. Who lives where?
 > 11 C: "4 layers: names? sizes?" · H: 14 s
 
 N088 · Base, below one thousand crore and no deposits. Middle, from one thousand crore, and everybody with deposits. Upper, from one lakh crore. And the top is empty.

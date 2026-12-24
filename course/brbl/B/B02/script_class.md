@@ -257,7 +257,7 @@ N072 · Fourteen.
 
 ## Fill it in
 
-N073 · Look away from the screen. The four kinds of reporting entities, and the four legs of the policy.
+N073 · Now without the board. The four kinds of reporting entities, and the four legs of the policy.
 > 11 C: "4 reporting entities? 4 KYC elements?" · H: 16 s
 
 N074 · Banking company, financial institution, intermediary, designated business. And acceptance, risk, identification, monitoring.

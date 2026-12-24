@@ -251,7 +251,7 @@ N072 · Of law.
 
 ## Bill, handshake, ladder
 
-N073 · Look away from the screen. The bill has three numbers. The handshake has three. The ladder has three.
+N073 · Close your eyes for a moment. The bill has three numbers. The handshake has three. The ladder has three.
 > 9 C: "PENALTY: 3 numbers · COMPOUNDING: 180, ?, ? · APPEAL: ?, ?, ?" · H: 16 s
 
 N074 · Three times, two lakh, five thousand. A hundred eighty days, fifteen days, three years. Forty-five, forty-five, sixty.

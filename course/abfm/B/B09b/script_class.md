@@ -255,7 +255,7 @@ N071 · The higher N-P-V.
 
 ## What is left over
 
-N072 · Look away from the screen. Say the rule for N-P-V and for the index, each with all three cases.
+N072 · Look out of the window for a minute. Say the rule for N-P-V and for the index, each with all three cases.
 > 11 C: "NPV rule? PI rule?" · H: 10 s
 
 N073 · Above zero or above one, take it. Below, leave it. Exactly on it, it's all the same.

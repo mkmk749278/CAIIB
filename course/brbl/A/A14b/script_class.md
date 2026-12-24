@@ -224,7 +224,7 @@ N063 · Five.
 
 ## Without the notes
 
-N064 · Look away from the screen. RBI, tribunal, NFRA. The three numbers, please.
+N064 · Shut the notebook. RBI, tribunal, NFRA. The three numbers, please.
 > 9 C: "RBI ? · NCLT ? · NFRA ?" · H: 8 s
 
 N065 · Three years, five years, and from six months to ten years.

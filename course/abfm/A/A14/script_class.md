@@ -341,7 +341,7 @@ N100 · For the potential.
 
 ## With your own hands
 
-N101 · Look away from the screen. The four letters of SECI, please, and for each one, from where to where.
+N101 · Now without the board. The four letters of SECI, please, and for each one, from where to where.
 > 11 C: "S ? · E ? · C ? · I ?" · H: 14 s
 
 N102 · Tacit to tacit. Tacit to explicit. Explicit to explicit. And explicit back to tacit.

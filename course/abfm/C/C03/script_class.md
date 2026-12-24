@@ -267,7 +267,7 @@ N076 · Discounted cash flow.
 
 ## Six steps, from memory
 
-N077 · Look away from the screen. Start with the old lorry, and end with a price per share.
+N077 · Suppose the light goes out, and the screen is black. Start with the old lorry, and end with a price per share.
 > 10 C: "6 steps = ?" · H: 15 s
 
 N078 · Look back. Forecast. Rate. Terminal value. Present value. Bridge.

@@ -300,7 +300,7 @@ N085 · Market prices.
 
 ## What the street says
 
-N086 · Look away from the screen. Two ways to ask the market. What does each one need, and when does it fail?
+N086 · Look out of the window for a minute. Two ways to ask the market. What does each one need, and when does it fail?
 > 12 C: "Stock and debt: needs ? fails ? · comparison: needs ? fails ?" · H: 13 s
 
 N087 · The first needs a price for everything, and fails for a firm like Kudla. The second needs true neighbours, and fails when the whole street is mad.

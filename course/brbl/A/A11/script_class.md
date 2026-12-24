@@ -281,7 +281,7 @@ N081 · Twenty-five lakh.
 
 ## The truck, from memory
 
-N082 · Look away from the screen. To whom can we not lend, and against what?
+N082 · Suppose the light goes out, and the screen is black. To whom can we not lend, and against what?
 > 10 C: "Section 20: not to ? · not against ?" · H: 8 s
 
 N083 · Not to directors and their firms, and not to people for whom they sign. Not against our own shares.

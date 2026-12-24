@@ -248,7 +248,7 @@ N069 · Section twenty-six.
 
 ## From your own head
 
-N070 · Look away from the screen. Twenty-five, twenty-six, twenty-seven. What is each one, and how often?
+N070 · Lean back. Twenty-five, twenty-six, twenty-seven. What is each one, and how often?
 > 11 C: "s. 25? · s. 26? · s. 27?" · H: 11 s
 
 N071 · Assets in India, each quarter. Accounts untouched for ten years, once a year. And assets and liabilities, each month.

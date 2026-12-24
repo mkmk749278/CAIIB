@@ -272,7 +272,7 @@ N079 · Order eight, Rule six.
 
 ## Where is the border?
 
-N080 · Look away from the screen. The things that no bank may keep. How many can you find?
+N080 · Suppose the light goes out, and the screen is black. The things that no bank may keep. How many can you find?
 > 9 C: "NO LIEN on → ?" · H: 12 s
 
 N081 · Safe custody and lockers. What was forgotten. Money for a special purpose. Trust money. And whatever the contract forbids.

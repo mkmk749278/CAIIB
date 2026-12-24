@@ -293,7 +293,7 @@ N085 · Crystallisation.
 
 ## The numbers without a calendar
 
-N086 · Look away from the screen. Creating a charge, three stages. Then satisfaction, two numbers.
+N086 · Cover up your notes. Creating a charge, three stages. Then satisfaction, two numbers.
 > 10 C: "CREATE: ? + ? + ? · SATISFY: ? , ?" · H: 12 s
 
 N087 · Thirty, thirty, sixty. And then thirty, and at most three hundred.

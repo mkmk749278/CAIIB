@@ -275,7 +275,7 @@ N079 · Bureaucratic control.
 
 ## Once more, in order
 
-N080 · Look away from the screen. The five steps, with the tablet in your mind.
+N080 · Look out of the window for a minute. The five steps, with the tablet in your mind.
 > 10 C: "5 steps?" · H: 11 s
 
 N081 · Set the standard, measure, compare, ask why, and correct.

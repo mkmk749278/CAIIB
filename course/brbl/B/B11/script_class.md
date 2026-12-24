@@ -275,7 +275,7 @@ N079 · An authorised person.
 
 ## Two questions for each customer
 
-N080 · Look away from the screen. Two questions, and how do you answer them?
+N080 · Nothing in front of you now. Two questions, and how do you answer them?
 > 10 C: "WHO? → ? · WHAT? → ?" · H: 12 s
 
 N081 · Who, by days in the preceding year, and by intention. What, by whether an asset or a debt stays behind.

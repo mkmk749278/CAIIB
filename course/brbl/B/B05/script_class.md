@@ -245,7 +245,7 @@ N068 · Law only.
 
 ## Five doors from memory
 
-N069 · Look away from the screen. From the first door to the last. Who decides, and how many days are there for each appeal? Who decides first, who judges, where does one appeal, and where after that? And the days with it.
+N069 · Now everything from your head. From the first door to the last. Who decides, and how many days are there for each appeal? Who decides first, who judges, where does one appeal, and where after that? And the days with it.
 > 11 C: "Who first? who tries? appeal 1? appeal 2? days?" · H: 16 s
 
 N070 · The Adjudicating Authority confirms. The Special Court judges. Then the Appellate Tribunal, in forty-five days. The High Court, in sixty. And the fifth door is the Supreme Court.

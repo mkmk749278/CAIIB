@@ -38,3 +38,10 @@
 | B14 | Three swings behind the factory. | Dattatreya changes one single number. | Varada Tools, Haveri; Ballalarayana Springs, Mudigere: Malathi, Yunus |
 | B16 | A finger on 0.2546 in the table. | A coin on the table, forty at once for sure. "Then she holds out her hand." | Varada Tools, Haveri; Meruthi Mills, Balehonnur: Shabnam, Edwin |
 | B19 | A hand over the telephone, the dealer from Belagavi hums. | "Who actually says that this is right?" | Varada Tools, Haveri; Sirimane Fans, Sringeri taluk: Renuka, Ashfaq |
+| B05 | The neighbour with the big car, Nagaraja Tools. | "That's a long story… But he brings him a chair." | Varada Tools, Haveri; Kollur Paper, Byndoor: Anitha, Stephen |
+| B15 | Dattatreya rubs out one number, eight becomes 7.2. | The last page of an old book, a table of tiny figures. | Varada Tools, Haveri; Ettinabhuja Lamps, Mudigere: Nagma, Cyrus |
+| B17 | Forty rupees in Shailaja's palm, "On average, I don't eat lunch." | "How many do you have to sell each year, so that you lose nothing?" | Varada Tools, Haveri; Ballupet Timber Works: Shobhana, Derek |
+| B20 | Dattatreya on an upturned bucket with a stopwatch. | "In Mangaluru there's a lady with a cashew factory." | Varada Tools, Haveri; Hulikal Locks, Hosanagara: Savitha, Elvis |
+| B18 | Tejas draws chalk lines on the hall floor. | "On paper each one costs me eight and a half. Do I say yes?" | Varada Tools, Haveri; Kigga Raincoats, Sringeri taluk: Zarina, Walter |
+| C01 | Nobody touches the bowl of cashews. | "The roof was built for me, not for bankers." | Kudla Foods, Mangaluru; Jamalabad Biscuits: Radhamani, Savio |
+| C01b | Akash hits his forehead on a beam. | "My firm gets a new value every minute… And you need a whole week for this hall?" | Kudla Foods, Mangaluru; Panemangalore Tiles: Sunanda, Elton |

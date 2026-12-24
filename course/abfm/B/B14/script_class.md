@@ -320,7 +320,7 @@ N092 · The variance of the market.
 
 ## When the swing stands still
 
-N093 · Look away from the screen. The formula of the C-A-P-M, and the trap with one word.
+N093 · Nothing in front of you now. The formula of the C-A-P-M, and the trap with one word.
 > 12 C: "CAPM = ? · trap = ?" · H: 11 s
 
 N094 · Safe rate, plus beta, times market return minus safe rate. And if they give you the premium, don't subtract again.

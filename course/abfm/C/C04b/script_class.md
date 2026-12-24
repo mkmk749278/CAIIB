@@ -327,7 +327,7 @@ N096 · Nine.
 
 ## Twelve
 
-N097 · Look away from the screen. Where does the twelve come from? Begin with Akash's ten.
+N097 · Tell it now to somebody who wasn't here. Where does the twelve come from? Begin with Akash's ten.
 > 10 C: "10 → ? · 7.5 + ? → ? · mix → 12" · H: 13 s
 
 N098 · Ten less tax, seven and a half. The safe rate and six more, thirteen and a half. One quarter, three quarters. Twelve.

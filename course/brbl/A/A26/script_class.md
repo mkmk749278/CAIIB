@@ -293,7 +293,7 @@ N086 · FEMA.
 
 ## The five stops, with eyes closed
 
-N087 · Look away from the screen. Five stops, what were they?
+N087 · Nothing in front of you now. Five stops, what were they?
 > 9 C: "5 fields of reform?" · H: 9 s
 
 N088 · The banks, the strict figures, the interest rate, the markets, and foreign exchange.

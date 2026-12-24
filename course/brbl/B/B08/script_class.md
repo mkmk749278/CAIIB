@@ -275,7 +275,7 @@ N077 · Eighty-nine.
 
 ## Who promised what
 
-N078 · Look away from the screen. Which changes does the Act allow by itself? Four of them.
+N078 · Cover up your notes. Which changes does the Act allow by itself? Four of them.
 > 12 C: "Allowed changes: 4?" · H: 11 s
 
 N079 · Crossing. Making the crossing stricter. Blank into full. And filling in a stamped, empty paper.

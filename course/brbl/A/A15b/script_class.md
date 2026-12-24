@@ -239,7 +239,7 @@ N066 · Since November two thousand nineteen.
 
 ## Say it without looking
 
-N067 · Look away from the screen. Inspection and scrutiny. When does the bank get a copy?
+N067 · Nothing in front of you now. Inspection and scrutiny. When does the bank get a copy?
 > 11 C: "Copy: inspection? · scrutiny?" · H: 8 s
 
 N068 · After an inspection, always. After a scrutiny, only if it asks, or if something will be done against it.

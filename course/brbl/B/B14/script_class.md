@@ -260,7 +260,7 @@ N075 · No.
 
 ## From one phone to the other
 
-N076 · Look away from the screen. What are the four words with money in the middle? One by one, pot, the man between, the notebook.
+N076 · Turn the phone face down. What are the four words with money in the middle? One by one, pot, the man between, the notebook.
 > 9 C: "One by one · pot · in the middle · notebook = ?" · H: 12 s
 
 N077 · Gross settlement, netting, central counterparty, trade repository.

@@ -269,7 +269,7 @@ N077 · Process.
 
 ## Climb the stairs yourself
 
-N078 · Look away from the screen. The five steps, from the bottom.
+N078 · Lay your pen down. The five steps, from the bottom.
 > 10 C: "Maslow, bottom to top?" · H: 11 s
 
 N079 · Physiological, safety, social, esteem, self-actualisation.

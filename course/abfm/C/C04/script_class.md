@@ -273,7 +273,7 @@ N079 · Free cash flow.
 
 ## Eight, six, four
 
-N080 · Look away from the screen. Eight, six, four. What does each of these numbers mean at Kudla?
+N080 · Cover up your notes. Eight, six, four. What does each of these numbers mean at Kudla?
 > 9 C: "8 → 6 → 4 = ?" · H: 10 s
 
 N081 · Eight from the business. Six after tax. Four after the roasters.

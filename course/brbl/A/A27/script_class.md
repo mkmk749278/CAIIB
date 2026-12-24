@@ -200,7 +200,7 @@ N056 · The Secretary for Financial Services.
 
 ## Two tables and one court
 
-N057 · Look away from the screen. The big table, the small table, and the one in the law. Who is in the chair at each?
+N057 · Keep your eyes off the board. The big table, the small table, and the one in the law. Who is in the chair at each?
 > 8 C: "3 bodies: who chairs each?" · H: 10 s
 
 N058 · The minister, the Governor, and again the minister.

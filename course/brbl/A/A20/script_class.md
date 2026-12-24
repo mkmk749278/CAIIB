@@ -236,7 +236,7 @@ N066 · On the second of October, nineteen seventy-five.
 
 ## The folder is closed
 
-N067 · Look away from the screen. Three owners with their shares, and who chooses the chairman?
+N067 · Now everything from your head. Three owners with their shares, and who chooses the chairman?
 > 10 C: "3 owners, 3 shares · chairman by?" · H: 11 s
 
 N068 · Central Government fifty, sponsor bank thirty-five, State fifteen. And the sponsor chooses the chairman.

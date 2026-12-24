@@ -297,7 +297,7 @@ N084 · Sixty-two, sub-section three.
 
 ## The quiet one and the strict one
 
-N085 · Look away from the screen. The uncle and the bank. Four differences between a preference share and a term loan?
+N085 · Shut the notebook. The uncle and the bank. Four differences between a preference share and a term loan?
 > 12 C: "Preference share or term loan: 4 differences?" · H: 14 s
 
 N086 · The dividend only if there is profit, the interest always. The dividend saves no tax, the interest does. No security, and security. Twenty years, and usually five to seven.

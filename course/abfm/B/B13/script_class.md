@@ -317,7 +317,7 @@ N092 · Two hundred and fifty thousand dollars.
 
 ## Without the telephone
 
-N093 · Look away from the screen. The three exposures, and how one gets from the dollar return to the rupee return.
+N093 · Lean back. The three exposures, and how one gets from the dollar return to the rupee return.
 > 11 C: "3 exposures? · formula?" · H: 12 s
 
 N094 · Transaction, translation, economic. And multiply, one plus the share, times one plus the currency.

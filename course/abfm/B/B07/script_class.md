@@ -273,7 +273,7 @@ N078 · Loan appraisal.
 
 ## A row of six numbers
 
-N079 · Look away from the screen. How do you get from sales to the cash flow? Five steps.
+N079 · Turn the phone face down. How do you get from sales to the cash flow? Five steps.
 > 10 C: "Sales → CFAT: steps?" · H: 14 s
 
 N080 · Sales, minus cash costs, minus depreciation, minus tax. And the depreciation back again.

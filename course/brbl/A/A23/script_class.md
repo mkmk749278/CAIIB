@@ -257,7 +257,7 @@ N075 · The RBI.
 
 ## The three pages, from memory
 
-N076 · Look away from the screen. Payments, small finance, local area. First the capital of each.
+N076 · Cover up your notes. Payments, small finance, local area. First the capital of each.
 > 8 C: "Capital: 3 banks?" · H: 9 s
 
 N077 · One hundred crore, three hundred crore, five crore.

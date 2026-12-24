@@ -260,7 +260,7 @@ N074 · The investment centre.
 
 ## Without the bill in your hand
 
-N075 · Look away from the screen. The four old tools?
+N075 · Suppose the light goes out, and the screen is black. The four old tools?
 > 10 C: "4 traditional tools?" · H: 9 s
 
 N076 · Personal observation, statistical reports, break-even analysis, budgetary control.

@@ -245,7 +245,7 @@ N070 · Since the fourth of October twenty twenty-five.
 
 ## Front or back?
 
-N071 · Look away from the screen. Four umbrellas over the paying bank. Say what each is for.
+N071 · Tell it now to somebody who wasn't here. Four umbrellas over the paying bank. Say what each is for.
 > 9 C: "4 protections of the paying banker?" · H: 20 s
 
 N072 · False signature on the back of an order cheque. Bearer stays bearer. The draft. And the hidden change.

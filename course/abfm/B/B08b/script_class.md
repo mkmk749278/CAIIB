@@ -243,7 +243,7 @@ N069 · Eighty per cent. Over budget.
 
 ## From the order to the rupee
 
-N070 · Look away from the screen. The way from sales to the cash box. Which budgets follow each other?
+N070 · Lay your pen down. The way from sales to the cash box. Which budgets follow each other?
 > 9 C: "Sales → ... → cash: order?" · H: 13 s
 
 N071 · Sales, production, material and wages and factory costs, selling costs, profit. And then cash and balance sheet.

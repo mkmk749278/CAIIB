@@ -239,7 +239,7 @@ N067 · From the first of July twenty twenty-seven.
 
 ## One answer for five cases
 
-N068 · Look away from the screen. A customer won't say where the money comes from. Which question do you ask yourself first, and what then?
+N068 · Turn the phone face down. A customer won't say where the money comes from. Which question do you ask yourself first, and what then?
 > 10 C: "No source explained → first question? then?" · H: 14 s
 
 N069 · Is it a specified transaction? If yes, it isn't carried out. If no, I write it down, give it to the principal officer, and say nothing.

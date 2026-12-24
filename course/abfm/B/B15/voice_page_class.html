@@ -1,0 +1,150 @@
+<title>B15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The rubber on the pencil + The sheet without a doubt + How wide does it spread? + With one finger + How much can it stand? + Where one finger isn't enough + Now with chances + Case: Ettinabhuja Lamps + Six what-ifs + Finger and hand (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Dattatreya turns his pencil round and rubs out one single number. Eight. He writes seven point two over it. And under it, right at the bottom of the sheet, the profit of one crore thirty-eight lakh turns into a loss. Shailaja stares at the paper. It was only ten per cent. That's how thin the ice is, on which some big decisions stand. Today we knock on it. First with one finger at a time, then with the whole hand. Till now we did as if we knew the future. Eight crore of sales, every year. But a big factory gets ready two years late. The steel becomes costlier. A rival opens next door. Some of it comes from outside, and one can do little about it. A new fashion, a new tax, cheap imports. And some of it comes from inside. The machine breaks. The best fitter resigns. Which of the two can Shailaja do something about? The inside. Now a pair of words that's asked again and again. You throw a die. You don't know what comes, but you know the chances. That is risk. And if you don't even know the chances? Is that still risk, or uncertainty? Uncertainty. Risk means that what comes may be far away from what one expected. How far, that is measured by the standard deviation. Two projects. The first brings fifty lakh on average, and it swings by twenty. The second brings two hundred, and it swings by sixty. Which one is riskier? Don't say sixty too fast. The first. Twenty of fifty is zero point four. Sixty of two hundred is only zero point three. Swing per rupee that one expects. That is the coefficient of variation. One needs it whenever two projects are of different size. And one can look at the same risk through three windows. The project by itself, that is stand-alone risk. Then what it does to the whole firm, corporate risk. And what it does to a shareholder who has fifty other shares as well, that is market risk. Which window counts for the shareholder with fifty shares? The third. Market risk. Now to the sheet. Dattatreya changes one number, and leaves all the others alone. What happens if the price falls by ten per cent? This is sensitivity analysis. It has a second name, and one paper wanted only that. Have a guess. Does one also call it what-if analysis, or break-even analysis? What-if analysis. Let's do it with the pumps. Eight crore sales. Of the costs, four crore move with the pumps, steel and wages. The rest is fixed. Tax a quarter. One rupee a year for five years is worth three point six today. First finger, the price. Ten per cent less, so eighty lakh a year are missing. After tax, sixty. Over five years, two crore sixteen. What becomes of the one crore thirty-eight? Minus seventy-eight lakh. Second finger, the number of pumps. Ten per cent fewer. But then one needs less steel as well. So only forty lakh are missing, after tax thirty. Over five years, one crore eight. What is left of the one crore thirty-eight? Plus thirty lakh. It still stands. Third finger. The machine costs ten per cent more, that's another ninety-five lakh. What's left now? Plus forty-three lakh. The one that hurts most is called the critical variable. Which of the three is it? The price. If it slips by a little, everything slips. That one Shailaja must watch most. And one can also draw it, each number as a line. Then it looks like a spider. The steepest line is the most dangerous one. Now turn the question round. How much may the price fall until nothing is left? Take what the project earns, one point three eight. And divide it by what the whole sales are worth today, after tax. Eight, times zero point seven five, times three point six zero five. That is twenty-one point six three. How many per cent is that? Six point four per cent. That's all. With the number of pumps it's twelve point eight. A small percentage, does that mean safe or dangerous? Dangerous. The smaller the number, the sooner it breaks. One can also do it without present values. In the daily business. Sales a hundred, variable costs sixty, fixed twenty-five. The profit is fifteen. And now ten per cent more is sold. What is the new profit? Nineteen. A hundred and ten, minus sixty-six, minus twenty-five. The fixed costs don't move. Tejas has a doubt. If the price falls, don't they usually sell fewer as well, because times are bad? That's the weak point. In life the numbers move together. And sensitivity analysis also doesn't say how probable something is. And not whether one should do it or leave it. So one takes the whole hand. A bad year, in which the price falls, and also the number of pumps. And a good year in which both rise. This is scenario analysis. Three pictures are usual. The good one, the normal one, the bad one. Dattatreya has worked them out already. In the good picture price and number go up by ten per cent, four crore eighty. In the normal one, one crore forty. And in the bad one, both down by ten, minus one crore sixty. All important numbers move at the same time, in the same direction. Which method? Scenario. Only the price moves, everything else stands still? Sensitivity. Give each picture its chance. Good, one in four. Normal, two in four. Bad, one in four. All together must be one. Multiply and add. What can Shailaja expect? One crore fifty lakh. And how much does it swing? How far is each picture away from one point five? Three point three. Then zero point one. And three point one. Each multiplied by itself, then by its chance, then added. That's the variance, five point one three. And now take the square root. Two point two six. More than what one expects. Swing divided by expectation, how much is it? One and a half. That is a lot. And there's one question that no formula answers for her. If the bad picture comes, will the firm survive it? Is a scenario then the whole truth? Only three pictures, and the chances were guessed. The next step is to let a machine throw the dice ten thousand times. That comes in the next class. Five marks from the hills. Nagma wants to build solar lamps. The project shows sixty lakh of net present value. Cyrus has worked out what the parts are worth today. The sales six hundred lakh, the material three hundred. Question one. By how many per cent may the price fall? Ten. Question two. How much costlier may the material become? Twenty per cent. Question three. The machine may rise by fifteen per cent. Which of the three is the critical one? The price. Question four. Good, three chances in ten, plus one hundred and fifty. Normal, five in ten, plus sixty. Bad, two in ten, minus one hundred. The expected value? Fifty-five lakh. Question five. Nagma changed price, quantity and cost at the same time. Was that a sensitivity analysis? No. A scenario. Six short ones, with the rubber in your hand. One. Another name for sensitivity analysis? What-if. Two. How many variables does it change at a time? One. Three. Known chances. Risk or uncertainty? Risk. Four. Projects of different size. Which measure? The coefficient of variation. Five. Three per cent or thirty per cent until zero. Which number is the critical one? The three. Six. Best, base and worst? Scenario analysis. Keep your eyes off the board. Two methods. What does each do, and what can each not do? One finger. It shows the critical number, but it knows no chances. The whole hand. It takes everything together, but only in three pictures. Take your own monthly budget. Which one number cannot afford to go wrong? Shailaja takes the pencil from Dattatreya, writes the eight back in, and draws a ring around it. That's my job then, she says. Nobody touches this price. And how sure are you, she asks? How big is the chance that I lose money? Not good, not bad. A number, please. Dattatreya opens the last page of an old book, with a table full of tiny figures."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

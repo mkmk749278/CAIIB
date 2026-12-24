@@ -258,7 +258,7 @@ N073 · After.
 
 ## Menu and bill, by heart
 
-N074 · Look away from the screen. Name six ways of financing which were not on the old list.
+N074 · Nothing in front of you now. Name six ways of financing which were not on the old list.
 > 10 C: "6 alternative ways?" · H: 14 s
 
 N075 · Convertible bonds, mezzanine, securitisation, leasing, venture capital, trusts for buildings and roads. And money from abroad.

@@ -233,7 +233,7 @@ N066 · Conversion.
 
 ## Four ribs, three holes
 
-N067 · Look away from the screen. First the four ribs, then the three holes.
+N067 · Lean back. First the four ribs, then the three holes.
 > 9 C: "4 conditions? 3 ways to lose protection?" · H: 15 s
 
 N068 · Crossed, for a customer, good faith, no negligence. And the holes, a carelessly opened account, account payee into the wrong account, and a cheque nobody looked at.

@@ -108,13 +108,13 @@ N028 · Before price comes profit, per share. Earnings per share, E-P-S. The pro
 N029 · Five twenty-five.
 > 4 B: "EARNINGS PER SHARE = ₹5.25"
 
-N030 · Two traps are built into this small sum. The first, the preference shareholders. Their dividend goes off before. Profit twenty-one lakh, preference dividend one lakh, and four lakh shares.
+N030 · Two traps are built into this small sum. The first, the preference shareholders. Their dividend goes off before. Profit twenty-one lakh, preference dividend one lakh, and four lakh shares. The earnings per share?
 > 4 C: "( 21 − 1 ) ÷ 4 = ?" · H: 7 s
 
 N031 · Five rupees.
 > 4 B: "EPS = ( PROFIT AFTER TAX − PREFERENCE DIVIDEND ) ÷ EQUITY SHARES = ₹5"
 
-N032 · The second. The number of shares isn't given. All it says is, share capital three crore, face value ten rupees. The profit is six crore.
+N032 · The second. The number of shares isn't given. All it says is, share capital three crore, face value ten rupees. The profit is six crore. The earnings per share?
 > 4 C: "Shares = 3 crore ÷ 10 = 30 lakh · 6 crore ÷ 30 lakh = ?" · H: 12 s
 
 N033 · Twenty rupees.
@@ -126,7 +126,7 @@ N034 · And if new shares were issued in the middle of the year? Then one counts
 
 ## What does one rupee of profit cost?
 
-N035 · Now Nazeer's own firm. The share costs a hundred, and each one earns eight.
+N035 · Now Nazeer's own firm. The share costs a hundred, and each one earns eight. How many times its profit does it cost?
 > 5 C: "100 ÷ 8 = ?" · H: 6 s
 
 N036 · Twelve and a half times.
@@ -144,7 +144,7 @@ N039 · A share costs a hundred and forty, and earns seven. An old answer sheet 
 N040 · The rupees. It's twenty times.
 > 5 C: "P/E has NO unit: 20 TIMES"
 
-N041 · Now from the other side. Neighbours cost eighteen times, and yours earns eleven a share.
+N041 · Now from the other side. Neighbours cost eighteen times, and yours earns eleven a share. What should your share cost?
 > 5 C: "18 × 11 = ?" · H: 6 s
 
 N042 · One hundred ninety-eight.
@@ -183,13 +183,13 @@ N051 · Kudla, sixteen times, says Nazeer. Padmini lays down four coins. Do you 
 N052 · Then above the line stands only the part of the profit that's paid out. The payout ratio. With this one has the ratio that a firm deserves, all by itself.
 > 6 C: "JUSTIFIED LEADING P/E = PAYOUT RATIO ÷ ( REQUIRED RETURN − GROWTH )"
 
-N053 · Kudla would pay out forty per cent. One wants thirteen and a half, and Padmini counts on five and a half of growth.
+N053 · Kudla would pay out forty per cent. One wants thirteen and a half, and Padmini counts on five and a half of growth. So which ratio does she deserve?
 > 6 C: "0.40 ÷ ( 0.135 − 0.055 ) = ?" · H: 11 s
 
 N054 · Five. Not sixteen.
 > 6 B: "0.40 ÷ 0.08 = 5 times"
 
-N055 · That was the leading one, on next year's profit. For the trailing one, on last year's, there comes one plus growth above the line.
+N055 · That was the leading one, on next year's profit. For the trailing one, on last year's, there comes one plus growth above the line. How much is it then?
 > 6 C: "JUSTIFIED TRAILING P/E = 5 × 1.055 = ?" · H: 7 s
 
 N056 · Five point two seven five.
@@ -198,7 +198,7 @@ N056 · Five point two seven five.
 N057 · Times five twenty-five, not quite twenty-eight rupees. And Nazeer has eighty-four on his phone. Who's lying? Nobody. The neighbours at sixteen grow much faster. Whoever pays Kudla sixteen, pays for a growth she doesn't have.
 > 6 C: "5.275 × 5.25 = ₹27.7 vs ₹84 → peers are priced for FASTER GROWTH"
 
-N058 · Often the exam doesn't give you the growth, but only what stays in the firm. Do you remember? Return on equity times the part that's kept. Here twenty per cent, and sixty per cent is kept.
+N058 · Often the exam doesn't give you the growth, but only what stays in the firm. Do you remember? Return on equity times the part that's kept. Here twenty per cent, and sixty per cent is kept. The growth?
 > 6 C: "g = RETURN ON EQUITY × RETENTION RATIO = 20% × 60% = ?" · H: 6 s
 
 N059 · Twelve per cent.
@@ -210,7 +210,7 @@ N060 · And one wants sixteen. The justified leading ratio? Careful, what goes a
 N061 · Forty, that's paid out. Ten times.
 > 6 B: "0.40 ÷ 0.04 = 10 times"
 
-N062 · Retained goes into the growth, paid out goes above the line. That's the trap in all of these questions. One more, all by yourself. Return on equity eighteen per cent, half is kept, and one wants fourteen.
+N062 · Retained goes into the growth, paid out goes above the line. That's the trap in all of these questions. One more, all by yourself. Return on equity eighteen per cent, half is kept, and one wants fourteen. The justified leading ratio?
 > 6 C: "ROE 18% · retention 50% · required 14% → leading P/E?" · H: 16 s
 
 N063 · Growth nine. One half by five per cent. Ten times.
@@ -228,7 +228,7 @@ N065 · Not necessarily. Perhaps she grows faster, or pays out more, or is safer
 N066 · Nazeer doesn't give up. Then let's put the growth into it, he says, and be done. There's something for that. The P-E-G, price-earnings to growth.
 > 7 C: "PEG RATIO = ( P/E ) ÷ EXPECTED ANNUAL EARNINGS GROWTH ( in % )"
 
-N067 · Price-earnings twenty-one, growth fourteen per cent.
+N067 · Price-earnings twenty-one, growth fourteen per cent. The P-E-G?
 > 7 C: "21 ÷ 14 = ?" · H: 6 s
 
 N068 · One and a half. Fourteen goes in as fourteen. Not as zero point one four.
@@ -285,7 +285,7 @@ N082 · One and a half.
 N083 · Six quick ones. For each you get three seconds, like Nazeer. Well, four.
 > 9 S: a stopwatch
 
-N084 · One. Price one hundred fifty, profit ten a share.
+N084 · One. Price one hundred fifty, profit ten a share. The price-earnings ratio?
 > 9 C: "Q1. P/E = ?" · H: 4 s
 
 N085 · Fifteen.
@@ -324,7 +324,7 @@ N095 · Two.
 
 ## Why so dear?
 
-N096 · Look away from the screen. Your sister wants to buy a share, because it costs only seven times its profit. Which four things do you ask her?
+N096 · Nothing in front of you now. Your sister wants to buy a share, because it costs only seven times its profit. Which four things do you ask her?
 > 10 C: "'Only 7 times' → four questions" · H: 14 s
 
 N097 · With whom do you compare it? Last year's profit or next year's? How fast does it grow? And how risky is it?

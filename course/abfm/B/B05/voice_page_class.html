@@ -1,0 +1,150 @@
+<title>B05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The neighbour with the big car + Same profit, other pockets + How long is the second bar? + The uncle must come in too + Earning, and yet nothing + When is it worth it? + How does the bank sleep? + Case: Kollur Paper, Byndoor + Six questions in the garage + Two firms from memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "In Hubballi there's a firm called Nagaraja Tools. It makes the same hammers, sells for the same sixty crore, and also earns eight crore. But its owner drives a much larger car. Shailaja has wondered about this for years. This year he sold the car, says Dattatreya. And that's also part of the answer. Yesterday we had the first bar, the fixed costs in the workshop. Today comes the second, the interest. This was asked ninety times, so we'll take our time. Both firms earn eight crore before interest and tax. Shailaja has no loan. So out of eight crore, a quarter goes as tax, and six crore are left. For fifty lakh shares, that's twelve rupees a share. The neighbour borrowed a great deal. Four crore interest each year. So eight minus four is four, after tax three. And he has only thirty lakh shares. Ten rupees each. These rupees per share are called EPS, earnings per share. And now a good year comes. Both earn ten per cent more, eight point eight. Shailaja's share rises to thirteen twenty. Ten per cent. The neighbour still pays his four crore interest, not a rupee more. Four point eight crore are left, and after tax, three point six. Twelve rupees a share. That's twenty per cent more. There is the big car. The bank wants only its interest, and everything above it belongs to the owner. And in a bad year, ten per cent less? What happens to her twelve rupees and to his ten? Shailaja loses ten per cent, and he loses twenty. There is the empty garage. You can guess it. EBIT, divided by what is left after interest. Eight by four, two. The degree of financial leverage. EBT is only earnings before tax, so interest is off, tax not yet. Or in words. The change of the EPS in per cent, divided by the change of the EBIT in per cent. This sentence alone came seven times. Put both bars side by side. The first goes from sales to EBIT, the second from EBIT to EPS. They meet in the middle. And Shailaja without any loan? Eight by eight. One. Now you try. EBIT is forty-five lakh, interest is fifteen lakh. What is the financial leverage? Forty-five by thirty. One and a half. Now the other way round. EBIT rises by ten per cent, and EPS rises by twenty-five per cent. What is the degree of financial leverage? Two and a half. Usually the exam makes you walk a longer way. Sales thirty lakh, PV ratio fifty per cent, fixed costs nine lakh. Loan twenty lakh, at ten per cent. What's the financial leverage? Contribution fifteen. Minus nine, EBIT is six. Interest two. Six by four. One and a half. The uncle in Dharwad has the preference shares, and he also gets something fixed, his preference dividend. So he belongs to the second bar as well. But he makes the sum a bit more difficult. Interest you pay before tax. The uncle you pay after tax. To give him seventy-five rupees, the company must first earn a hundred. So first divide his dividend by one minus the tax rate. Then take it off with the interest. Try it. EBIT twenty lakh, interest four, preference dividend four and a half, tax twenty-five per cent. What's the financial leverage? Four and a half by zero point seven five is six. Twenty, minus four, minus six, is ten. So two. Whoever takes off only four and a half gets a leverage that is too small, and that number is among the options. And the EPS with an uncle? First the interest off, then the tax, then the uncle, and what remains by the number of shares. EBIT twelve lakh, interest two, tax thirty per cent, preference dividend one lakh, sixty thousand shares. Ten, after tax seven, minus one is six lakh. By sixty thousand. Ten rupees. Suppose the neighbour's eight crore shrinks to four. His workshop still earns something. But the interest eats it all up. This is the financial break-even point. There the leverage is undefined, for you'd divide by zero again. You know this from the first bar. And if he earns only three crore? Then the workshop works, and the owner still makes a loss. Three divided by minus one, minus three. A negative leverage. Now an odd question from the paper, and it came at least four times. A business is below break-even, but its EBIT is positive. To what does this belong? To financial leverage. For at the first break-even point EBIT itself is zero. If it is still positive, only the interest can be to blame. And if the financial break-even point is zero? Then there's no fixed charge, so the leverage is one. So if the financial leverage is more than one, what does that say? And below zero? More than one, he stands above his break-even point, and profit and EPS move the same way. Below zero, the interest is greater than what he earns. Should Shailaja borrow at all? There's one single comparison. What does her whole money earn, and what does the bank want? In her company fifty crore are at work, and they earn eight. That's sixteen per cent. Tejas from the bank wants twelve. So with each borrowed rupee she keeps four paise for herself. This is called trading on equity. If the return were only ten, she'd pay two paise on top for each rupee. Unfavourable. So why does somebody use this bar at all? Among the options stood less risk, steadier cash, and less working capital. All wrong. He wants to increase the profit of the owners. And with Tejas's five crore? Sixty lakh interest, that's zero point six crore. So eight divided by seven point four. A very short bar. One more sentence that was asked. A firm takes debentures, and pays thirty-two thousand rupees more interest each year. Which leverage rises, the financial or the operating one? Only the financial one. In the workshop nothing has changed. Tejas looks at the second bar from the other side. He asks, how often could they pay my interest from what they earn? At the neighbour, eight by four, twice. At Shailaja, eight by zero point six, more than thirteen times. There a banker sleeps well. This is the interest coverage ratio. It came nearly thirty times, and always from EBIT. Not from the profit after tax, and not from the sales. Its other name is times interest earned. Now you try. Sales forty lakh, all operating costs thirty-one lakh, and interest three lakh. What is the interest coverage ratio? Nine by three. Three times. And he looks at three other small ratios. Debt by equity. How many rupees of borrowed money stand beside one rupee of our own? Then the whole assets by equity. The equity multiplier. If debt and equity are forty each, then eighty by forty, two. It is always one more than the ratio before. And you meet it again in the DuPont formula, as the last of the three parts of the return on equity. And if you don't want to trust old books, take today's market values. Debt by debt plus equity. Then it is called leverage based on present value. Five marks from the coast. Anitha leads Kollur Paper. Her EBIT is thirty-six lakh. Assets two hundred and forty lakh, half of them from a loan at ten per cent, half from the owners. No preference shares. Stephen, the credit officer, has five questions. Question one. The interest coverage? Interest is twelve. Thirty-six by twelve, three times. Question two. The financial leverage? Thirty-six by twenty-four. One and a half. Question three. If EBIT falls by twenty per cent, what does the EPS do? It falls by thirty. Question four. Is the loan favourable for her? Yes. Thirty-six by two hundred and forty is fifteen per cent, and the loan costs ten. Question five. The equity multiplier? Two. The garage in Hubballi is empty, so we have room for six quick questions. One. Change of EPS by change of EBIT. What is it called? Degree of financial leverage. Two. No loan, no preference shares. How large is it? One. Three. In interest coverage, what goes on top of the fraction? EBIT. Four. Return nine per cent, loan at eleven. Favourable? No. Five. Preference dividend three lakh, tax twenty-five per cent. How much must be earned before tax for it? Four lakh. Six. Debt by equity is one and a half. The equity multiplier? Two and a half. Close your eyes for a moment. The same eight crore, once with no interest and once with four. How large are the two leverages, and why did he sell the car? One, and two. In the bad year, his loss was twice as large as hers. And when does a second bar help the owner? If the company earns more on its money than the loan costs. Take any firm out of the newspaper and look only for two lines, operating profit and interest. Divide them. That is enough to see how a banker sleeps. The man from Hubballi comes by bus nowadays. He greets Shailaja, looks at the stone behind her workshop, and asks what the two iron bars are for. That's a long story, says Dattatreya. But he brings him a chair."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

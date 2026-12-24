@@ -254,7 +254,7 @@ N073 · Locke.
 
 ## In your own words
 
-N074 · Look away from the screen. The three questions of Vroom, with their names.
+N074 · Now everything from your head. The three questions of Vroom, with their names.
 > 9 C: "Vroom: 3 factors?" · H: 9 s
 
 N075 · Can I do it, expectancy. Will I get it, instrumentality. Do I want it, valence.

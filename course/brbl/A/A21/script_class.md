@@ -233,7 +233,7 @@ N066 · Section fifty-one.
 
 ## Three banks, one table
 
-N067 · Look away from the screen. State Bank, nationalised bank, rural bank. What is the authorised capital of each?
+N067 · Look out of the window for a minute. State Bank, nationalised bank, rural bank. What is the authorised capital of each?
 > 9 C: "Authorised capital: SBI? · nationalised? · RRB?" · H: 9 s
 
 N068 · Five thousand crore, three thousand, and two thousand.

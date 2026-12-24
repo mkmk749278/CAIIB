@@ -1,6 +1,6 @@
-# B18 · "Five Hundred Pumps: Where the Loss Stops" · CLASS EDITION (r1, with cue sheet)
+# B18 · "Five Hundred Pumps: Where the Loss Stops" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8 / 8 (r2), their points mended
 - Syllabus: B6.1 — Cost-volume-profit analysis: contribution, P/V ratio, break-even point, margin of safety, target profit, decisions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. One model only, the solar pump for small wells: price ₹10,000, variable ₹6,000, fixed ₹20 lakh a year, 800 pumps. Case: Kigga Raincoats, Sringeri taluk (Zarina, Walter).
@@ -41,7 +41,7 @@ N008 · It falls. And the variable cost per pump stays as it is.
 N009 · That's why a new product looks so costly at the beginning. Few pieces carry the whole rent. And still one keeps the price low, so that people try it at all.
 > 2 C: "LAUNCH: low volume → HIGH cost per unit, price kept affordable"
 
-N010 · How much of each rupee is left, as a percentage? Four thousand of ten thousand.
+N010 · How much of each rupee is left, as a percentage? Four thousand of ten thousand. So how many per cent?
 > 2 C: "CONTRIBUTION ÷ SALES = ?" · H: 5 s
 
 N011 · Forty per cent. This is called the P-V ratio, profit volume ratio.
@@ -71,7 +71,7 @@ N017 · Forty per cent. Eight more profit from twenty more sales. For the fixed 
 N018 · There's a cousin that looks similar. The gross profit ratio. There one takes away what the sold goods cost, and in that there's also a part of the factory's rent.
 > 3 C: "GROSS PROFIT RATIO = ( NET SALES − COST OF GOODS SOLD ) ÷ NET SALES · ≠ P/V ratio"
 
-N019 · A shop sells for eight lakh. Goods for fifty thousand come back. What it sold had cost four and a half lakh. Careful, first the goods that came back.
+N019 · A shop sells for eight lakh. Goods for fifty thousand come back. What it sold had cost four and a half lakh. Careful, first take off the goods that came back. The gross profit ratio?
 > 3 C: "Sales 8,00,000 · returns 50,000 · cost of goods sold 4,50,000 → ratio?" · H: 17 s
 
 N020 · Forty per cent.
@@ -92,7 +92,7 @@ N023 · So now Tejas's lines. Each pump brings four thousand. The hall costs twe
 N024 · Five hundred. That is the break-even point. No profit, and no loss.
 > 4 B: "20,00,000 ÷ 4,000 = 500 pumps = BREAK-EVEN POINT"
 
-N025 · And in rupees? Either five hundred times ten thousand. Or fixed cost divided by the P-V ratio.
+N025 · And in rupees? Either five hundred times ten thousand. Or fixed cost divided by the P-V ratio. How many rupees?
 > 4 C: "In RUPEES: 20,00,000 ÷ 40% = ?" · H: 9 s
 
 N026 · Fifty lakh.
@@ -110,20 +110,20 @@ N029 · What's the whole contribution at this point?
 N030 · Exactly as high as the fixed cost. And the profit is zero.
 > 4 C: "CONTRIBUTION = FIXED COST · profit = 0 · total revenue = total cost"
 
-N031 · Three sums from the papers, one after the other. Fixed ten thousand. Price twenty-five, variable fifteen.
+N031 · Three sums from the papers, one after the other, always the break-even point in units. Fixed ten thousand. Price twenty-five, variable fifteen. How many?
 > 4 C: "Fixed 10,000 · price 25 · variable 15 → ?" · H: 9 s
 
 N032 · A thousand pieces.
 > 4 B: "10,000 ÷ 10 = 1,000 units"
 
-N033 · Fixed twelve lakh. Price eight hundred, variable five hundred.
+N033 · Fixed twelve lakh. Price eight hundred, variable five hundred. The break-even point in units?
 > 4 C: "Fixed 12,00,000 · price 800 · variable 500 → ?" · H: 11 s
 
 N034 · Four thousand.
 > 4 B: "12,00,000 ÷ 300 = 4,000 units"
 
-N035 · A cycle firm. Price one thousand two hundred fifty, variable seven hundred fifty. Fixed eighteen lakh. They say it expects to sell five thousand two hundred cycles.
-> 4 C: "Price 1,250 · variable 750 · fixed 18,00,000 · expected sales 5,200 → break-even?" · H: 13 s
+N035 · A cycle firm. Price one thousand two hundred fifty, variable seven hundred fifty. Fixed eighteen lakh. They say it expects to sell five thousand two hundred cycles. Where's the break-even point?
+> 4 C: "Price 1,250 · variable 750 · fixed 18,00,000 · expected sales 5,200 → break-even?" · H: 16 s
 
 N036 · Three thousand six hundred. And the five thousand two hundred? That was only there to confuse you.
 > 4 B: "18,00,000 ÷ 500 = 3,600 cycles"
@@ -152,7 +152,7 @@ N042 · Up.
 N043 · And now a mean one. She sells a hundred pumps more than last year. Price and costs as before. Where does the point go?
 > 5 C: "Only VOLUME sold rises → break-even point?" · H: 6 s
 
-N044 · Nowhere. It stays at five hundred. Only the profit rises, and the distance.
+N044 · Nowhere. It stays at five hundred. Only the profit rises, and the cushion above this point.
 > 5 C: "UNCHANGED · profit ↑ · margin of safety ↑"
 
 N045 · Another one that came twice. You change price, cost or quantity. Four things are named. The break-even point, the payback period, the decision to invest, and the quality of the pump. Which one stays as it was?
@@ -164,7 +164,7 @@ N046 · The quality.
 
 ## Now something should be left over
 
-N047 · Nobody works for zero. Shailaja wants twelve lakh profit, before tax. So the pumps must pay for the hall, and for her twelve as well.
+N047 · Nobody works for zero. Shailaja wants twelve lakh profit, before tax. So the pumps must pay for the hall, and for her twelve as well. How many pumps?
 > 6 C: "TARGET PROFIT: ( FIXED + PROFIT ) ÷ CONTRIBUTION · ( 20 + 12 ) lakh ÷ 4,000 = ?" · H: 11 s
 
 N048 · Eight hundred pumps.
@@ -173,13 +173,13 @@ N048 · Eight hundred pumps.
 N049 · And if she wants the twelve after tax? Tax is twenty-five per cent. May one simply put in twelve?
 > 6 C: "₹12 lakh AFTER tax at 25% → use 12?" · H: 5 s
 
-N050 · No. First bring it back to before tax. Twelve divided by zero point seven five.
+N050 · No. First bring it back to before tax. Twelve divided by zero point seven five. How much is that?
 > 6 C: "12 ÷ 0.75 = ? · then ( 20 + ? ) ÷ 4,000" · H: 15 s
 
 N051 · Sixteen. And that makes nine hundred pumps.
 > 6 B: "12 ÷ 0.75 = 16 · 36,00,000 ÷ 4,000 = 900 pumps"
 
-N052 · They also ask it the other way round. Two thousand lamps, variable cost three hundred each. Fixed cost three lakh. The firm wants to earn one lakh. What must a lamp cost?
+N052 · They also ask it the other way round. Two thousand lamps, variable cost three hundred each. Fixed cost three lakh. The firm wants to earn one lakh. What must the selling price of a lamp be?
 > 6 C: "2,000 units · variable 300 · fixed 3 lakh · profit 1 lakh → PRICE?" · H: 17 s
 
 N053 · Five hundred. Each lamp must carry two hundred of the four lakh, and its own three hundred.
@@ -197,7 +197,7 @@ N055 · Three hundred pumps, thirty lakh. That's the margin of safety.
 N056 · In per cent, of what she sells. Three hundred of eight hundred?
 > 7 C: "300 ÷ 800 = ?" · H: 7 s
 
-N057 · Thirty-seven and a half. If a bad monsoon takes away a third of the customers, she still stands.
+N057 · Thirty-seven and a half. If a bad monsoon takes away a third of the customers, she still makes no loss.
 > 7 B: "37.5%"
 
 N058 · And now the check with the profit. The margin of safety in rupees, times the P-V ratio. Thirty lakh, times forty per cent?
@@ -212,7 +212,7 @@ N060 · From the paper. Sales twenty lakh, break-even at fourteen. In per cent?
 N061 · Thirty.
 > 7 B: "( 20 − 14 ) ÷ 20 = 30% · ✗ ÷ 14"
 
-N062 · And turned upside down, one gets something you know from the lever class, the operating leverage. One divided by zero point three seven five.
+N062 · And one divided by the margin of safety ratio gives you something you know from the lever class: operating leverage. Here, one divided by zero point three seven five, which is two point six seven.
 > 7 C: "1 ÷ 0.375 = 2.67 = degree of OPERATING LEVERAGE"
 
 N063 · A small margin of safety, a big lever. And a big risk.
@@ -228,7 +228,7 @@ N065 · Thirty. If the fixed cost is twenty-four lakh, the point is at eighty la
 > 8 B: "24 ÷ 30% = ₹80 lakh"
 
 N066 · If people suddenly buy more hand pumps and fewer solar pumps, the same sales, what happens to the point?
-> 8 C: "SALES MIX shifts to the LOW-margin product → break-even?" · H: 6 s
+> 8 C: "SALES MIX shifts to the LOW-margin product → break-even?" · H: 9 s
 
 N067 · It rises. Though the sales are the same.
 > 8 C: "↑"
@@ -236,7 +236,7 @@ N067 · It rises. Though the sales are the same.
 N068 · A bad season. Only a hundred and fifty pumps. Shut the hall for the season? If it's shut, one saves eight of the twenty lakh. The rest runs on. Each pump brings four thousand. How many pumps bring as much as shutting saves?
 > 8 C: "AVOIDABLE fixed cost ₹8 lakh → SHUT-DOWN POINT = 8,00,000 ÷ 4,000 = ?" · H: 9 s
 
-N069 · Two hundred pumps. Below that, shutting is cheaper. With a hundred and fifty, shut it.
+N069 · Two hundred pumps. That's the shut-down point. Below that, shutting is cheaper. With a hundred and fifty, shut it.
 > 8 B: "8,00,000 ÷ 4,000 = 200 pumps · below → close"
 
 N070 · With three hundred pumps one makes a loss as well. Shut it then too?
@@ -248,7 +248,7 @@ N071 · No. No. Together they still bring more than what closing would save.
 N072 · And a new machine? It costs twelve lakh more a year. But then each pump costs fifteen hundred less. From how many pumps on is it worth it?
 > 8 C: "Extra fixed 12,00,000 ÷ saving per pump 1,500 = ?" · H: 10 s
 
-N073 · From eight hundred on. That is the point where both are equal.
+N073 · From eight hundred on. That's the cost indifference point, there both cost the same.
 > 8 B: "12,00,000 ÷ 1,500 = 800 pumps = INDIFFERENCE POINT"
 
 N074 · All this holds only as long as the hall is big enough. If she needs a second one, the rent makes a jump. The stretch where the numbers are true is called the relevant range.
@@ -296,7 +296,7 @@ N085 · Two thousand eight hundred.
 N086 · Six chalk lines, as short as possible.
 > 10 S: six short chalk lines
 
-N087 · One. Price fifty, variable thirty, fixed two lakh.
+N087 · One. Price fifty, variable thirty, fixed two lakh. The break-even point in units?
 > 10 C: "Q1. 2,00,000 ÷ ( 50 − 30 ) = ?" · H: 9 s
 
 N088 · Ten thousand.
@@ -335,7 +335,7 @@ N098 · Twenty.
 
 ## From one pump to the whole year
 
-N099 · Look away from the screen. Five formulas in the order in which one needs them.
+N099 · Turn the phone face down. Five formulas in the order in which one needs them.
 > 11 C: "Contribution · P/V ratio · break-even · target · margin of safety" · H: 15 s
 
 N100 · Price minus variable. Contribution by sales. Fixed by contribution. Fixed plus profit, by contribution. And sales minus the point.

@@ -272,7 +272,7 @@ N078 · The Insurance Act, section thirty-eight.
 
 ## Three in a queue
 
-N079 · Look away from the screen. The three in the queue, and then the two things that make an assignment safe.
+N079 · Look out of the window for a minute. The three in the queue, and then the two things that make an assignment safe.
 > 10 C: "Queue of 3 · assignment: 2 things" · H: 12 s
 
 N080 · Debtor, creditor, calendar. A signed paper, and a letter to the one who must pay.
