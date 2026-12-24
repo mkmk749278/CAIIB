@@ -13,7 +13,9 @@ T = {f.name: norm(f.read_text(errors='replace')) for f in Path(folder).rglob('*.
 ID = {m[1]: n for n in T if (m := re.match(r'(1\d{4})_', n))}
 syl = re.findall(r'^- ([A-D]\d+\.\d+) ', (ROOT / f'research/jaiib/{paper.lower()}/syllabus_official.md').read_text(), re.M)
 rows, bad = [], []
-for f in sorted(box.glob(f'from_gemini*{rnd}*')):
+files = sorted(box.glob(f'from_gemini*{rnd}*'))
+if any('part1' in f.name for f in files): files = [f for f in files if 'part' in f.name]  # a first save that part1 repeats
+for f in files:
     t = f.read_text(encoding='utf-8-sig', errors='replace').replace('\r', '')
     t = re.sub(r'(?m) +$', '', re.sub(r'\\([-\\`*_{}\[\]()#+.!|>~=<:$&@%/"])', r'\1', t)); n = 0
     for block in re.split(r'(?m)^(?=syllabus_id,document)', t)[1:]:
@@ -24,7 +26,7 @@ for f in sorted(box.glob(f'from_gemini*{rnd}*')):
 for r in rows:
     q = norm(r['quote']); d = r['document'].strip(); m = re.search(r'\b1\d{4}\b', d)
     name = next((n for n in T if n[:-4] in d), None) or (m and ID.get(m[0]))
-    if not q: r['check'] = 'concept' if r['kind'].strip() == 'concept' else 'no quote'
+    if not q: r['check'] = 'concept' if r['kind'].strip() == 'concept' or r['document'].strip().lower() in ('none', '') else 'no quote'
     elif name and q in T[name]: r['check'] = 'ok'
     elif o := [n for n in T if len(q.split()) > 4 and q in T[n]]: r['check'] = 'other:' + o[0]
     else: r['check'] = 'missing' if name else 'web'
