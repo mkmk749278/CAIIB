@@ -143,7 +143,7 @@ N038 · Both stay with the borrower.
 N039 · And where does it stand? In the Contract Act you'll look for it in vain. The only definition is in the SARFAESI Act, section two, one, n.
 > 6 C: "Defined ONLY in SARFAESI ACT, 2002, s. 2(1)(n) · ✗ not in the Contract Act"
 
-N040 · The fish of today isn't the fish of next week. So the charge floats over the whole store, like fog. And on the day when Jacinta doesn't pay, it sinks and settles on what's there.
+N040 · The fish of today isn't the fish of next week. So the charge floats over the whole store, like fog. And on the day when Jacinta doesn't pay, it sinks and settles on what's there. This settling is called crystallisation.
 > 6 C: "FLOATING CHARGE → CRYSTALLISES into a FIXED charge on default"
 
 N041 · A rice mill. Half the rice is already husked, the other half is still running. Work in progress. How does one take this as security? This question came five times.
