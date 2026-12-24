@@ -1,6 +1,6 @@
 # A03b · "Reports to the FIU, Sanctions and Secrecy" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **liven r1 (24 Dec 2026)** · Gemini 1 · 20 of 20 past questions, 32 of 32 facts · `script_check.py` PASS
+- Status: **c2.1 LOCKED (24 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8.5 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A2.7–A2.13 UAPA/UNSC/WMD/DPRK sanctions, FATF EDD, correspondent banking & shell banks, FATCA/CRS & Form 61B, FIU-IND reports (CTR, NTR, CBWTR, CCR, STR), PMLA penalties & safe harbour, banker's duty of secrecy and four exceptions.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nagaraj (charitable trust treasurer), Nandini (granite exporter). Case: Deccan Heritage Bank, Belagavi: Pradeep (branch manager), Shilpa (teller).
@@ -94,7 +94,7 @@ N019 · Indian reporting banks register on the Income Tax e-filing portal and su
 
 ## The Five FIU-IND Reports
 
-N021 · Sanctions and foreign wires are clear, so Gowri lines up Nagaraj's three cash slips, Nandini's wire form, and the fake five-hundred-rupee note. Under the Prevention of Money-Laundering Act, banks send five prescribed transaction reports to the Director of FIU-IND through the Principal Officer on the FINnet portal.
+N021 · Sanctions and foreign wires are clear, so Gowri lines up Nagaraj's three cash slips, Nandini's wire form, and the fake five-hundred-rupee note. Under the Prevention of Money-Laundering Act, banks send five prescribed transaction reports to the Director of FIU-IND through the Principal Officer on the online FINnet portal.
 
 > 1 C: "5 prescribed FIU-IND reports · Filed by Principal Officer via FINnet"
 
