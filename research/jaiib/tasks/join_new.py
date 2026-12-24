@@ -8,7 +8,7 @@ rd = lambda p: list(csv.DictReader(p.open())); old = {b['qid']: b for b in rd(D 
 for d in sorted(A.glob(f'{P}_*'), key=lambda d: int(d.name.split('_')[-1])):
     k = d.name.split('_')[-1]; t = '\n'.join(f.read_text() for f in sorted(d.iterdir()))
     if not re.search(r'(?m)^\s*```', t): t = re.sub(r'\\([^\w\s])', r'\1', t)
-    t = t.replace('\\_', '_'); j, n = [], []
+    t = t.replace('\\_', '_').replace('\\|', '|'); j, n = [], []
     for m in re.finditer(r'(?m)^\s*(qid,rows,cycles,extra|new,question,numbers,form,syllabus_id,cycles,answers_seen,rows)\s*$', t):
         body = re.split(r'(?m)^\s*(?:```|qid,rows,cycles|new,question)', t[m.end():].lstrip('\n'))[0]
         x = list(csv.DictReader(io.StringIO(m[1] + '\n' + '\n'.join(l.strip() for l in body.splitlines() if l.strip()))))
