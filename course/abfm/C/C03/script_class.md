@@ -12,7 +12,7 @@
 
 ## Next year, on the back of an envelope
 
-N001 · Rohini has drawn it herself. On the back of an envelope, with a pencil, because she doesn't trust computers. A roaster. A second one beside it. An arrow. And under it stands, Hyderabad.
+N001 · Rohini has drawn it herself. On the back of an envelope, with a pencil, because she doesn't trust computers. A roaster. A second one beside it. An arrow. And under it is written, Hyderabad.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · She pushes it over to Padmini. That's what I'd do, she says, if I were twenty years younger.
@@ -96,10 +96,10 @@ N024 · By four hundred to five hundred crore.
 
 ## Six steps with Rohini
 
-N025 · But Rohini's drawing doesn't grow evenly. First quickly, then calmly. For that one needs the long way. Six steps, and Padmini lets nobody jump over any.
+N025 · But Rohini's drawing doesn't grow evenly. First quickly, then calmly. For that one needs the long way, the discounted cash flow. Six steps, and Padmini lets nobody jump over any.
 > 5 C: "MULTI-YEAR DCF"
 
-N026 · One. Look back. What did the firm really earn all these years? In one year Rohini sold an old lorry well. Does that belong into the plan?
+N026 · One. Look back. What did the firm really earn all these years? In one year Rohini sold an old lorry well. Does that belong in the plan?
 > 5 C: "1 LOOK BACK: past sales, margins, investment · one-off gain → include?" · H: 5 s
 
 N027 · No. That won't come again.
@@ -129,14 +129,14 @@ N034 · Seventy-two crore sixty.
 N035 · Two mistakes live here. The first is forgetting the one point zero five. Or one takes another way, and multiplies by what neighbours cost at that time. The exit multiple.
 > 5 C: "✗ do not forget × ( 1 + GROWTH ) · other way: EXIT MULTIPLE"
 
-N036 · Five. Everything back to today. The seventy-two sixty stand at the end of year two. By how many years does one bring them back?
+N036 · Five. Everything back to today. The seventy-two sixty stands at the end of year two. By how many years does one bring them back?
 > 5 C: "5 PRESENT VALUE: terminal value at the end of year 2 → discount for ? years" · H: 7 s
 
 N037 · Two. Not three. That's the second mistake, and half the class makes it.
 > 5 C: "2 years · ✗ not 3"
 
 N038 · So for year one, four forty divided by one point one two. For year two, four eighty-four and seventy-two sixty together, divided by it twice. The sum?
-> 5 C: "4.40 ÷ 1.12 + 77.44 ÷ 1.12 ÷ 1.12 = ?" · H: 18 s
+> 5 C: "4.40 ÷ 1.12 + 77.44 ÷ 1.12 ÷ 1.12 = ?" · H: 24 s
 
 N039 · Three crore ninety-three, and sixty-one crore seventy-three.
 > 5 B: "3.93 + 61.73 = ₹65.66 crore = ENTERPRISE VALUE"
@@ -159,7 +159,7 @@ N044 · Terminal value first. Then back to today.
 
 ## The tail wags the dog
 
-N045 · Look closer at the sixty-five crore sixty-six. How much of it comes from the terminal value? Seventy-two sixty, brought to today, are fifty-seven eighty-eight.
+N045 · Look closer at the sixty-five crore sixty-six. How much of it comes from the terminal value? Seventy-two sixty, brought to today, is fifty-seven eighty-eight.
 > 6 C: "57.88 ÷ 65.66 = ?" · H: 8 s
 
 N046 · Eighty-eight per cent. From everything that comes after the second year.
@@ -189,7 +189,7 @@ N052 · One and two. The exchange notices it as well, and the price falls.
 
 ## Case: Sita Spice Oils
 
-N053 · Five marks from the pepper hills. Merlin makes oil from pepper and ginger. Taufiq, the banker, calculates. All numbers in crore.
+N053 · Five marks from the pepper hills. Merlin makes oil from pepper and ginger. Taufiq, the banker, calculates. All numbers in crore. Free cash of eleven in the first year, and twelve point one in the second. After that, growth of five per cent for ever. The money costs ten. Debt is forty, and cash six.
 > 8 C: "Case · Sita Spice Oils · Merlin, Taufiq (₹ crore) · free cash to the firm: year 1: 11, year 2: 12.1 · growth after that 5% · cost of capital 10% · debt 40 · cash 6"
 
 N054 · Question one. The terminal value at the end of year two?
@@ -279,5 +279,5 @@ N079 · Take something that brings you money each year, a rented room, a coconut
 N080 · Forty, sixty-two, seventy-seven, fifty-eight. Rohini folds the envelope and puts it back into her bag.
 > 10 C: "KUDLA (₹ crore): assets 40 · market 62 to 77 · cash flow 57.66"
 
-N081 · You believed my drawing, she says to Padmini, surprised. I believed your roasters, she answers. The twelve per cent I haven't proved to anybody yet. And Akash has been biting his pencil for five minutes because of exactly these.
+N081 · You believed my drawing, she says to Padmini, surprised. I believed your roasters, she answers. The twelve per cent I haven't proved to anybody yet. And Akash has been biting his pencil for five minutes because of exactly that.
 > 10 C: "Next time: where do the inputs come from?"

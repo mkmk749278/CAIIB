@@ -1,0 +1,150 @@
+<title>A15b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A15b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A15b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A wet letter + The number to remember + What they may ask for + Inspection, or scrutiny? + When it ends badly + Who else knocks? + Letters on a screen + Who stands behind the two men? + Case: Horsley Commercial Bank, Madanapalle + Five while the rain stops + Say it without looking (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "The letter is wet at one corner, but one can read it. Reserve Bank of India, Department of Supervision. Anasuya reads it twice. Then she says, please come in, you are dripping. Vikrant has gone pale. What have we done, he whispers? Nothing, says Mubina. They are allowed to come at any time. They need no reason. What may they look at? Must we answer everything? And will we ever read what they write about us? Nineteen past questions are about this visit. So let us watch it closely. The visit has one section, and it is thirty-five. Section thirty-five of the Banking Regulation Act. Most questions want nothing more than this number. There are two reasons for a visit. Either the RBI wants it. Then it may come, whenever it likes. Or the Central Government tells it to go. And then it must go. In the exam you also read about the annual financial inspection. It is done under this section too. But careful, the law doesn't say anywhere that it must be each year. And one question asked in which schedule of the Act the inspection stands. In none of them. The Third Schedule is for the balance sheet. The older one of the two sits down and asks for the loan file of the flour mill. Vikrant brings it. Then he asks for the letters about it, also the ones on which somebody has written, please don't show. Must he give them? Yes. Every director, every officer, every employee must show the books and answer. They can even put him on oath, like in a court. If he keeps quiet or hides something, there is a punishment. And if the bank has a branch in Singapore, or a subsidiary bank there? They may look into this as well. And with a foreign bank, into all its branches in India. What about a sister company, an insurance company for example? It has its own regulator. So the RBI goes there together with that regulator, and not alone. A bank says, these mails are internal, you may not see them. Is this right? No. They may ask for them too. Now comes the finest point of this class. There are two kinds of visit, and they sound nearly the same. An inspection looks at the bank and its books. A scrutiny looks at the affairs of the bank, often only at one thing. The difference that they ask is the report. After an inspection the bank gets a copy. Always. The RBI must send it. After a scrutiny, there is a copy only in two cases. The bank asks for it. Or the RBI wants to do something against the bank. Then it must know why. Now one of three sentences is wrong. A scrutiny is done under section thirty-five. The bank gets a copy if it asks. The RBI must send a copy in every case. Which one? The third one. In every case, that is only true for the inspection. Usually, a list of things to mend comes out of it. But what if it is really bad? Then the RBI's report goes to the Central Government. And the Government first lets the bank speak. Then it can do two things. It can forbid the bank to take any new deposits. Or it can tell the RBI to ask the court to close it. Look who does it. This order comes from the Government, not from the RBI. The report can also be printed for everybody to read. Again the Government does that, and it has to tell the bank before. The report on a bank is terrible. Who can forbid it to take new deposits under this section? And what must the bank get first? The Central Government. And first the bank must be heard. Not every door is opened by the RBI. For regional rural banks, and for the co-operative banks of a state or a district, NABARD may do the visit. The RBI can still come too. SEBI looks after the stock market. For the books of a bank it has no power under this section. And the company which insures the deposits, the DICGC? It may look into papers. But if it wants a whole inspection, it asks the RBI, and the RBI sends it a copy. For finance companies it is another law, the RBI Act, section forty-five N. And since two thousand nineteen the RBI may also ask about the other companies of the group. So with a rural bank in the hills, who may come? NABARD and the RBI. Not SEBI. In the afternoon the younger one opens his computer. Everything that Kumaradhara has to mend goes into a system, with a date behind it. It is called DAKSH. One answer key says that it belongs to the state of Assam. There is a portal in Assam with this name, but it isn't meant here. And how do they give marks to a bank? The old way is a word like the animal. CAMELS. Capital, asset quality, management, earnings, liquidity, and systems. Then they changed their view. They no longer ask only, what went wrong last year? They ask, where can it go wrong next year? This is supervision by risk, and its programme is called SPARC, Supervisory Programme for Assessment of Risk and Capital. The A stands for assessment. Not for audit, and not for analysis. Vikrant has got his colour back. And who is your boss, he asks? The younger one laughs. The Department of Supervision. Until November two thousand nineteen there were three departments. One for banks, one for co-operative banks, one for finance companies. Today there is only one. And above it sits a board. The Board for Financial Supervision, BFS. It has been there since November nineteen ninety-four, and it usually meets once a month. In the chair is the Governor of the RBI. One Deputy Governor is his vice-chairman, and the other Deputy Governors sit there too. And then there are four directors from the RBI's Central Board, for two years. A printed answer key said three directors. It is four. And another trap puts the Finance Minister into the chair. He leads another council, about the whole financial system. Not this one. Who leads the Board for Financial Supervision? How many directors from the Central Board sit in it? The Governor. And four. Now the five marks. In Madanapalle, the Horsley Commercial Bank has had a visit from the RBI, a scrutiny of its gold loans. Revathi showed everything. But Prabhakar, a manager, said, I would rather not answer this question. Weeks go by. No report comes. The chairman is angry and says, the RBI must send it to us, it is our right. Question one. May Prabhakar keep quiet? No. He must answer, even on oath. Question two. Is the chairman right? Not automatically. But the bank can ask for it, and then it gets it. Question three. Suppose that it had been an inspection. What would be different? Then the RBI must send a copy, without being asked. Question four. The bank has a subsidiary bank in Mauritius. May the RBI look into its books? Yes. Question five. At the end, new deposits are forbidden after this report. Whose signature is on the order? The Central Government's. Outside it is getting brighter. Five short ones. One. Under which Act may the RBI inspect a bank? Under the Banking Regulation Act, nineteen forty-nine. Two. SPARC. What does it stand for? Supervisory Programme for Assessment of Risk and Capital. Three. The L in CAMELS? Liquidity. Four. Under which law and section does the RBI inspect a finance company? The RBI Act, section forty-five N. Five. Since when has there been only one Department of Supervision? Since November two thousand nineteen. Look away from the screen. Inspection and scrutiny. When does the bank get a copy? After an inspection, always. After a scrutiny, only if it asks, or if something will be done against it. And after a very bad report, what two things can the Government do? Stop new deposits. Or let the RBI ask for the closing of the bank. Ask an older colleague about the last inspection in your branch. You will hear a good story. The two men pack up. Eleven things to mend, says the older one, nothing terrible. Anasuya gives them an umbrella for the way. You will bring it back, she says. At the door he turns round once more. You know the bank on the other side of the river, he asks? Since this morning, other people sit in the chairs there. All the chairs."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

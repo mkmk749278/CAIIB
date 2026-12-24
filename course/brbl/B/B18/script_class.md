@@ -86,7 +86,7 @@ N021 · In England there was a case about it, more than two hundred years ago, a
 N022 · Where does one need that every day? In a cash credit account. In the morning a sum goes out, at noon one comes in, and so on for years.
 > 4 C: "RUNNING ACCOUNT: cash credit, overdraft · first credit pays the EARLIEST debit"
 
-N023 · We calculate one. On Monday ten thousand goes out. On Tuesday twenty thousand. On Wednesday eight thousand. On Thursday twenty thousand comes in. What does it pay?
+N023 · Let's work one out. On Monday ten thousand goes out. On Tuesday twenty thousand. On Wednesday eight thousand. On Thursday twenty thousand comes in. What does it pay?
 > 4 C: "Debits: 10,000 · 20,000 · 8,000 → credit 20,000 → what is cleared?" · H: 14 s
 
 N024 · Monday completely, that's ten. And ten from Tuesday.
@@ -116,13 +116,13 @@ N031 · Jacinta makes it short. For the boxes, she says. And don't argue in fron
 
 ## A debt is also worth something
 
-N032 · Now to the second thing. Lobo comes in. A hotel owes him sixty thousand for nets, and he would like a loan. Can he give us this debt as security?
+N032 · Now to the second thing, a debt given as security. Lobo comes in. A hotel owes him sixty thousand for nets, and he would like a loan. Can he give us this debt as security?
 > 5 C: "Lobo: the hotel owes him ₹60,000 → can this debt be SECURITY?"
 
-N033 · One can't lock it up. It's only a right to demand something. The Act calls it an actionable claim.
+N033 · One can't lock it up. It's only a right to demand something. The Transfer of Property Act calls it an actionable claim.
 > 5 C: "ACTIONABLE CLAIM, s. 3 TRANSFER OF PROPERTY ACT: claim to an UNSECURED debt · or a beneficial interest in movables not in one's possession"
 
-N034 · Attention, unsecured. If the debt is secured by a mortgage or a pledge, does it still count as an actionable claim?
+N034 · If the debt is secured by a mortgage or a pledge, does it still count as an actionable claim?
 > 5 C: "Debt secured by MORTGAGE, PLEDGE or HYPOTHECATION → actionable claim?" · H: 6 s
 
 N035 · No.
@@ -137,7 +137,7 @@ N037 · No, and it's a favourite trap. A deposit isn't a thing. It's a debt that
 
 ## To make it over
 
-N038 · To make over such a claim to somebody else is to assign it. How? With a handshake?
+N038 · To make over such a claim to somebody else is to assign it. Section one hundred thirty. How? With a handshake?
 > 6 C: "ASSIGNMENT, s. 130 TRANSFER OF PROPERTY ACT: how?" · H: 5 s
 
 N039 · No. In writing, and signed by the one who gives it.
@@ -146,7 +146,7 @@ N039 · No. In writing, and signed by the one who gives it.
 N040 · Whether he gets something for it doesn't matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
 > 6 C: "Debtor not told, pays the OLD creditor → valid?" · H: 6 s
 
-N041 · Then it has paid. The bank gets nothing more from it. So the bank writes to the hotel at once.
+N041 · Then it has paid, and is free. The bank can't ask the hotel for the money again. So the bank writes to the hotel at once.
 > 6 C: "✓ valid until the debtor gets EXPRESS written NOTICE"
 
 N042 · Is the assignment between Lobo and the bank invalid without this letter?
@@ -197,13 +197,13 @@ N054 · No. Here it isn't.
 N055 · Five marks from the toll gate. Rafiq has a tea stall and three loans with the Shiroor Toll Bank. January, eight thousand. March, twelve thousand. June, thirty thousand. All are due.
 > 8 C: "Case · Shiroor Toll Bank · Rafiq: January 8,000 · March 12,000 · June 30,000, all due · Kusuma at the counter"
 
-N056 · Question one. He pays thirty thousand, exactly, and says nothing.
+N056 · Question one. He pays thirty thousand, exactly, and says nothing. To which loan does it go?
 > 8 C: "1. Pays exactly 30,000, silent → ?" · H: 7 s
 
 N057 · The June loan. The amount points to it.
 > 8 C: "JUNE LOAN, s. 59 implied"
 
-N058 · Question two. He pays fifteen thousand without a word, and Kusuma puts it to the June loan. May she?
+N058 · Question two. He pays fifteen thousand without a word, and Kusuma, the officer of the bank, puts it to the June loan. May she?
 > 8 C: "2. Pays 15,000, silent · bank chooses June → allowed?" · H: 6 s
 
 N059 · Yes. It was her choice.
@@ -215,13 +215,13 @@ N060 · Question three. Suppose she had chosen nothing either. Where do the fift
 N061 · January completely, eight. And seven to March.
 > 8 B: "8,000 (January) + 7,000 (March) = 15,000"
 
-N062 · Question four. He gives the bank his claim against a bus company, by word of mouth.
+N062 · Question four. He gives the bank his claim against a bus company, by word of mouth. Is that valid?
 > 8 C: "4. Oral assignment of a claim?" · H: 4 s
 
 N063 · Invalid. In writing, and signed.
 > 8 C: "✗ s. 130"
 
-N064 · Question five. In writing now, but the bus company was told nothing, and has paid Rafiq.
+N064 · Question five. In writing now, but the bus company was told nothing, and has paid Rafiq. Can the bank still ask the bus company for the money?
 > 8 C: "5. No notice, debtor paid Rafiq → must pay again?" · H: 5 s
 
 N065 · No.

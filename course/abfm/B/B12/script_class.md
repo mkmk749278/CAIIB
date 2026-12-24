@@ -27,37 +27,37 @@ N003 · We'll come to this price in the second half. First Tejas needs something
 N004 · A hundred lakh. First the State over there takes its tax. In our example thirty per cent. Seventy are left.
 > 2 B: "Nairobi earns ₹100 lakh − 30 tax = 70"
 
-N005 · Then the fence that we know. Only sixty per cent may leave.
+N005 · Then the fence that we know. Only sixty per cent may leave. That makes forty-two.
 > 2 B: "70 × 60% = 42"
 
-N006 · At the border there's a tax on what goes out, ten per cent. It's called withholding tax.
+N006 · At the border there's a tax on what goes out, ten per cent. It's called withholding tax. Thirty-seven point eight is what comes through.
 > 2 B: "42 − 10% WITHHOLDING TAX (4.2) = 37.8"
 
 N007 · And now something that nobody in Nairobi sees. Until now Shailaja sold pumps to a dealer there, from Haveri. He won't buy those any more. On them she earned ten lakh. The books call this cannibalisation, the new child eats what the mother earned.
 > 2 C: "CANNIBALISATION: lost EXPORTS of the parent, contribution ₹10 lakh"
 
-N008 · So what's left for Haveri?
+N008 · Thirty-seven point eight, less these ten. So what's left for Haveri?
 > 2 C: "37.8 − 10 = ?" · H: 6 s
 
 N009 · Twenty-seven point eight. From a hundred.
 > 2 B: "₹27.8 lakh"
 
-N010 · But careful with these ten lakh. Suppose another firm would have taken the dealer away from her anyway, next year. Do they still belong in?
+N010 · But careful with these ten lakh. Suppose another firm would have taken the dealer away from her anyway, next year. Should one still take off these ten lakh?
 > 2 C: "A competitor would have taken those sales anyway → subtract them?" · H: 6 s
 
 N011 · No. Then they aren't the fault of the factory.
 > 2 C: "✗ not INCREMENTAL"
 
-N012 · Two small things that surprise. For the first five years Kenya promises no tax. Is that a big present?
+N012 · Two small things that surprise. For the first five years Kenya promises no tax. A factory usually starts with losses. Is that a big present, then?
 > 2 C: "TAX HOLIDAY in the first years: worth much?" · H: 6 s
 
-N013 · Often not. At the beginning a factory has hardly any profit, and without profit there's no tax to save.
+N013 · Often not. Without profit there's no tax to save.
 > 2 C: "Little value if early years bring LOSSES"
 
-N014 · And there's a side door in the fence. A fee for the know-how, a royalty. The daughter pays it to the mother, may take it off her tax, and it usually leaves the country more easily than a dividend.
+N014 · And there's a side door in the fence. A fee for the know-how, a royalty. The subsidiary pays it to the parent company, can deduct it from its tax, and it usually leaves the country more easily than a dividend.
 > 2 C: "ROYALTY, KNOW-HOW, MANAGEMENT FEES: cost for the subsidiary (tax-deductible), income for the parent"
 
-N015 · Do you remember the money behind the fence? If one builds something new with it over there, it's suddenly useful. Ten lakh were locked in, and otherwise worth only six. The project gets four as a present.
+N015 · Do you remember the money behind the fence? If one builds something new with it over there, it's suddenly useful. Ten lakh were locked in. If they had to wait for years, they'd be worth only six today. So the project may count a benefit of four.
 > 2 C: "BLOCKED FUNDS used in a new local project: benefit = 10 − 6 = ₹4 lakh, lower OUTLAY"
 
 
@@ -72,13 +72,13 @@ N017 · Second stage, one looks from Haveri. What really arrives, after both tax
 N018 · Third stage, one looks from high above, at the whole family. Lost exports, or more sales of spare parts.
 > 3 C: "STAGE 3: the WHOLE GROUP, worldwide · with the project minus without it"
 
-N019 · Seventy, thirty-seven point eight, twenty-seven point eight. Which stage does the last number belong to?
-> 3 C: "70 · 37.8 · 27.8 → 27.8 = stage?" · H: 5 s
+N019 · Twenty-seven point eight, seventy, thirty-seven point eight. I've mixed them up. Which stage does the first number belong to?
+> 3 C: "27.8 · 70 · 37.8 → 27.8 = stage?" · H: 6 s
 
 N020 · The third, the whole group.
 > 3 C: "STAGE 3"
 
-N021 · And whose glasses decide? The mother's. For she pays the dividend to her own shareholders.
+N021 · And whose glasses decide? The parent company's. For she pays the dividend to her own shareholders.
 > 3 C: "Decision: the PARENT'S perspective"
 
 N022 · And how should one not do it? Two old habits. Just add something to the rate. Or just say, it must be back in two years instead of four.
@@ -93,10 +93,10 @@ N024 · The risks are spread. Exchange rate, interest and politics. And whoever 
 
 ## Bricks, one by one
 
-N025 · Tejas has a trouble. Kenya gives a cheap loan, India lets us write off, there's money behind the fence. How do I press all that into one single rate?
+N025 · Tejas has a problem. Kenya gives a cheap loan, India lets us write off, there's money behind the fence. How do I press all that into one single rate?
 > 4 C: "One WACC for everything?"
 
-N026 · You don't. You take it apart, and lay brick upon brick. That is called adjusted present value, A-P-V.
+N026 · You don't. You take it apart, and add the financing side effects one by one. That is called adjusted present value, A-P-V.
 > 4 C: "ADJUSTED PRESENT VALUE (APV) = BASE-CASE NPV + PV of FINANCING SIDE EFFECTS"
 
 N027 · The first brick is the naked business. As if Shailaja had no debts at all. Here it comes out at minus twenty lakh.
@@ -168,19 +168,19 @@ N046 · In the new income tax Act it stands from section one hundred sixty-one o
 N047 · How does one find it? The most direct way. One looks at what a stranger really pays for the same motor. Comparable uncontrolled price, C-U-P.
 > 6 C: "1 COMPARABLE UNCONTROLLED PRICE (CUP): a stranger's price, adjusted · most DIRECT"
 
-N048 · The second way goes backwards. Nairobi sells the finished thing for two thousand, and a dealer usually keeps a quarter of it.
+N048 · The second way goes backwards, from the resale price. Nairobi sells the finished pump for two thousand, and a dealer usually keeps a quarter of it. So what may Haveri ask?
 > 6 C: "2 RESALE PRICE METHOD: 2,000 − 25% = ?" · H: 7 s
 
 N049 · Fifteen hundred.
 > 6 B: "2,000 − 500 = ₹1,500"
 
-N050 · The third goes forwards. Haveri has costs of a thousand, and a usual profit of twenty per cent on top.
+N050 · The third goes forwards, cost plus. Haveri has costs of a thousand, and a usual profit of twenty per cent on top. What price?
 > 6 C: "3 COST PLUS METHOD: 1,000 + 20% = ?" · H: 6 s
 
 N051 · Twelve hundred.
 > 6 B: "₹1,200"
 
-N052 · Resale price minus the dealer's share. Which way was that?
+N052 · One goes backwards, from what the last customer pays. Which method was that?
 > 6 C: "Resale price less margin → ?" · H: 5 s
 
 N053 · The resale price method.
@@ -192,7 +192,7 @@ N053 · The resale price method.
 N054 · Now without any border. Haveri has a motor shop and a pump shop, each with a boss. A good price must do five things.
 > 7 C: "5 AIMS of a good transfer price"
 
-N055 · It shows who works well. It gives both a wish to work. It leaves both their freedom. It curbs tricks with tax.
+N055 · It shows who works well. It makes both want to work. It leaves both their freedom. It curbs tricks with tax.
 > 7 C: "PERFORMANCE measured fairly · MOTIVATION · AUTONOMY · no TAX MANIPULATION"
 
 N056 · And the most important. What's good for one boss must be good for the whole firm as well. Goal congruence.
@@ -225,7 +225,7 @@ N064 · So that nobody pays for the waste of the other.
 
 ## Case: Kumaraparvatha Filters
 
-N065 · Five marks from the foot of the mountain. Usha makes filters. Her daughter company in Oman earns two hundred lakh a year.
+N065 · Five marks from the foot of the mountain. Usha makes filters. Her subsidiary in Oman earns two hundred lakh a year.
 > 8 C: "Case · Kumaraparvatha Filters, Subrahmanya · Usha, Naushad · subsidiary profit ₹200 lakh"
 
 N066 · There the tax is ten per cent. Three quarters may leave. The withholding tax is four per cent. Figures of the example.
@@ -252,7 +252,7 @@ N072 · Twenty-six lakh.
 N073 · Question four. A stranger pays five hundred for the filter. Usha charges her daughter in Oman three hundred. What will the Indian tax officer say?
 > 8 C: "4. Strangers pay ₹500, affiliate pays ₹300 → ?" · H: 7 s
 
-N074 · Not at arm's length. He counts with five hundred.
+N074 · Not at arm's length. He will calculate tax using five hundred.
 > 8 C: "Income computed at the ARM'S LENGTH PRICE, ₹500"
 
 N075 · Question five. By which method did he find this?

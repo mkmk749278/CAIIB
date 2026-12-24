@@ -1,6 +1,6 @@
-# A18 · "The Price List: Penalties under the Three Acts" · CLASS EDITION (r2, with cue sheet)
+# A18 · "The Price List: Penalties under the Three Acts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A4.11 — Penalties for offences.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Kundadri Commercial Bank, Koppa (Ambika, Sudhakar).
@@ -122,7 +122,7 @@ N032 · Whoever doesn't bring a book pays up to one lakh, and five thousand a da
 N033 · Whoever runs a finance company without being registered goes to prison for at least one year, and at most five. And he pays between one lakh and twenty-five lakh.
 > 5 C: "s. 58B(4A): NBFC WITHOUT REGISTRATION: 1 to 5 YEARS + ₹1 lakh to ₹25 lakh"
 
-N033a · That was much at once. So, a finance company without registration. The least, and the most, in years?
+N033a · That was a lot of numbers at once. So, a finance company without registration. The least, and the most, in years?
 > 5 C: "NBFC without registration: minimum? maximum?" · H: 7 s
 
 N033b · One year, and five.
@@ -137,7 +137,7 @@ N035 · Here too, a court begins only when an RBI officer complains in writing. 
 N036 · And the RBI can punish finance companies itself, under fifty-eight G. For small things twenty-five thousand. For large things ten lakh, or twice the sum. And here they have thirty days to pay, not fourteen.
 > 5 C: "s. 58G: RBI penalty on NBFC: ₹25,000 · or ₹10 LAKH / TWICE the amount + ₹1 lakh a day · pay in 30 DAYS"
 
-N037 · Who keeps too little in his CRR account is not punished here, but in section forty-two itself. If it is the third fortnight in a row, a director who knew it pays five hundred rupees, and the RBI can forbid new deposits.
+N037 · Whoever keeps too little in their CRR account is not punished here, but in section forty-two itself. If it is the third fortnight in a row, a director who knew it pays five hundred rupees, and the RBI can forbid new deposits.
 > 5 C: "CRR default: own rule in s. 42 (s. 58D) · 3rd fortnight in a row: ₹500 per officer · RBI may BAN new deposits"
 
 N037a · Which section lets the RBI punish a finance company by itself? And which section says that the court needs a written complaint?

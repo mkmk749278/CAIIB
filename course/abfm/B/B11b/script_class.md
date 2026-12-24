@@ -18,7 +18,7 @@ N001 · Red for dollars, blue for rupees. Dattatreya has sharpened both, and lai
 N002 · The house is one single number. What is the factory in Kenya worth today, in rupees?
 > 1 S: a sheet of paper with one house and two roads
 
-N003 · On the left a blue road, on the right a red one. And in the middle there's a swamp. Whoever changes roads halfway sinks in it. Nearly all wrong answers come from there.
+N003 · On the left a blue road, the home currency approach. On the right a red one, the foreign currency approach. And in the middle there's a swamp. Whoever changes roads halfway sinks in it. Nearly all wrong answers come from there.
 > 1 C: "HOME currency road · FOREIGN currency road · ✗ never MIX"
 
 
@@ -27,7 +27,7 @@ N003 · On the left a blue road, on the right a red one. And in the middle there
 N004 · The factory costs one million dollars. In the first year it brings back six hundred thousand. In the second, with the sale of the machines, six hundred fifty thousand.
 > 2 C: "KENYA: out USD 10 lakh · year 1: + 6 lakh · year 2: + 6.5 lakh"
 
-N005 · From the last class we have the prices of the dollar. Ninety today. Ninety-three forty-six after one year. Ninety-seven nought six after two.
+N005 · From the last class we have the prices of the dollar. Ninety today. Ninety-three forty-six after one year. Ninety-seven point zero six after two.
 > 2 C: "₹ per $: today 90 · year 1: 93.46 · year 2: 97.06"
 
 N006 · And Shailaja wants at least twelve per cent, in rupees.
@@ -51,10 +51,10 @@ N010 · Five point six one crore. And in the second year six point three one.
 N011 · Now everything is blue. Divide by one point one two, and the second one twice.
 > 3 B: "5.608 ÷ 1.12 = 5.007 · 6.309 ÷ 1.12 ÷ 1.12 = 5.029"
 
-N012 · Together ten point nought three six. Less nine. What's left?
+N012 · Together ten point zero three six. Less nine. What's left?
 > 3 C: "5.007 + 5.029 − 9 = ?" · H: 8 s
 
-N013 · One point nought three six crore. The house has a number.
+N013 · One point zero three six crore. The house has a number.
 > 3 B: "NPV = ₹1.036 crore"
 
 N014 · And how long until the nine crore are back? This was asked along with it. After one year five point six one are here. Three point three nine are still missing, of six point three one.
@@ -72,22 +72,22 @@ N016 · Now the red pencil. Everything stays in dollars, and we discount in doll
 N017 · But which rate? Not the twelve per cent. That's a blue number. We need its red twin.
 > 4 C: "Home 12% → dollar rate = ?"
 
-N018 · The bridge is again one plus over one plus. The dollar has four per cent where the rupee has eight. So one point one two, times one point nought four, divided by one point nought eight.
+N018 · The bridge is again one plus over one plus. The dollar has four per cent where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. One point zero seven eight five.
 > 4 B: "1.12 × 1.04 ÷ 1.08 = 1.0785 → 7.85%"
 
 N019 · This bridge has a name. The international Fisher effect. One may take interest rates for it, or inflation.
 > 4 C: "INTERNATIONAL FISHER EFFECT: (1 + r foreign) = (1 + r home) × (1 + i foreign) ÷ (1 + i home)"
 
-N020 · Now six hundred thousand by one point nought seven eight five. Six hundred fifty thousand by the same, twice.
+N020 · Now six hundred thousand by one point zero seven eight five. Six hundred fifty thousand by the same, twice.
 > 4 B: "6 ÷ 1.0785 = 5.563 · 6.5 ÷ 1.0785 ÷ 1.0785 = 5.588 (lakh dollars)"
 
-N021 · Eleven lakh fifteen thousand dollars. Less a million. One lakh fifteen thousand are left.
+N021 · One million one hundred and fifteen thousand dollars. Less one million. One hundred and fifteen thousand dollars are left.
 > 4 B: "5.563 + 5.588 − 10 = USD 1.151 lakh"
 
 N022 · Times ninety. And?
 > 4 C: "1.151 lakh × 90 = ?" · H: 8 s
 
-N023 · One point nought three six crore. The same house.
+N023 · One point zero three six crore. The same house.
 > 4 B: "1.151 × 90 = ₹103.6 lakh = ₹1.036 crore ✓"
 
 N024 · So blue is, convert, then discount at home. And red?
@@ -111,7 +111,7 @@ N028 · And the two roads only meet if the parity really holds. In real life the
 
 ## A project in Indonesia
 
-N029 · Now you with a calculator, for this sum was in the paper. The currency there is small. One rupiah is half a paisa, nought point nought nought five rupees. And it loses five per cent of its value every year.
+N029 · Now you with a calculator, for this sum was in the paper. The currency there is small. One rupiah is half a paisa, zero point zero zero five rupees. And it loses five per cent of its value every year.
 > 6 C: "INDONESIA · today ₹0.005 per rupiah · falls 5% a year · home rate 12%"
 
 N030 · Five thousand million go out today. In the first year two thousand million come back, then two and a half thousand, then three thousand.
@@ -126,19 +126,19 @@ N032 · Twenty-five.
 N033 · And what is one rupiah worth after the first year?
 > 6 C: "0.005 × 0.95 = ?" · H: 8 s
 
-N034 · Nought point nought nought four seven five. So the first payment is nine and a half million rupees.
+N034 · Zero point zero zero four seven five. So the first payment is nine and a half million rupees. The next two go the same way, eleven point two eight and twelve point eight six.
 > 6 B: "Year 1: 0.00475 × 2,000 = ₹9.5 million"
 
 N035 · The next two on the card.
 > 6 B: "Year 2: 0.0045125 × 2,500 = 11.28 · Year 3: 0.004286875 × 3,000 = 12.86"
 
-N036 · Discounted at twelve per cent, together twenty-six point six three. The net present value?
+N036 · Discounted at twelve per cent, all three together are twenty-six point six three. The net present value?
 > 6 C: "8.48 + 8.99 + 9.15 = 26.63 · less 25 = ?" · H: 6 s
 
 N037 · One point six three million rupees. Take it.
 > 6 B: "NPV = +₹1.63 million"
 
-N038 · An old answer key says three point nought three. There somebody forgot that the currency falls in the very first year already.
+N038 · An old answer key says three point zero three. There somebody forgot that the currency falls in the very first year already.
 > 6 C: "Trap: the FIRST year's rate has already fallen"
 
 
@@ -147,7 +147,7 @@ N038 · An old answer key says three point nought three. There somebody forgot t
 N039 · Now the letter once more. Shailaja has found a sentence quite far down. Sixty per cent of the profit may leave Kenya each year. Forty per cent stay in the country until the end.
 > 7 C: "BLOCKED FUNDS: 60% may leave each year · 40% stay until the end of year 4"
 
-N040 · Is money that one may not touch worth just as much? No. It counts only in the year in which it's set free. And if it earns nothing meanwhile, it only gets thinner.
+N040 · Is money that one may not touch worth just as much? No. It counts only in the year in which it's set free. And if it earns nothing meanwhile, it loses value every year.
 > 7 C: "Discount from the year of RELEASE, not the year it was earned"
 
 N041 · The sum from the paper. Five lakh a year, four years, ten per cent. Three lakh are free every year. The factor for four years is three point one seven.
@@ -159,11 +159,11 @@ N042 · The free part first?
 N043 · Nine lakh fifty-one thousand.
 > 7 B: "3 × 3.1699 = ₹9.51 lakh"
 
-N044 · And behind the fence lie two lakh each year. After four years eight lakh. Divided by one point one, four times.
+N044 · And behind the fence lie two lakh each year. After four years eight lakh. Divided by one point one, four times, that is five lakh forty-six thousand today.
 > 7 B: "2 × 4 = 8 lakh · 8 ÷ 1.4641 = ₹5.46 lakh"
 
-N045 · Together?
-> 7 C: "9.51 + 5.46 = ?" · H: 6 s
+N045 · And the other money was worth nine lakh fifty-one. Together?
+> 7 C: "9.51 + 5.46 = ?" · H: 9 s
 
 N046 · Fourteen lakh ninety-seven thousand.
 > 7 B: "PV = ₹14.97 lakh"
@@ -171,7 +171,7 @@ N046 · Fourteen lakh ninety-seven thousand.
 N047 · Without the fence it would have been fifteen eighty-five. So the fence costs nearly ninety thousand.
 > 7 B: "5 × 3.1699 = 15.85 → the fence costs ₹0.88 lakh"
 
-N048 · A project can be good over there, and bad for the mother at home. What counts is the money that arrives at the mother.
+N048 · A project can be good for the subsidiary over there, and bad for the parent company at home. What counts is the money that arrives at the parent.
 > 7 C: "Judge from the PARENT: cash that can be REPATRIATED"
 
 
@@ -183,7 +183,7 @@ N049 · One last kind of sum, and it came more than ten times. An investment in 
 N050 · In America there are five per cent without risk. The fear is the same. How much must it bring there?
 > 8 C: "USA: risk-free 5% · same risk premium → required = ?"
 
-N051 · First, fetch the premium. One point one two, by one point nought seven. Then put it on top of the American rate, times one point nought five.
+N051 · First, find the risk premium. One point one two, by one point zero seven. Then put it on top of the American rate, times one point zero five.
 > 8 B: "1.12 ÷ 1.07 × 1.05 = 1.0991"
 
 N052 · Nine point nine one per cent. If somebody simply adds, he gets seven to twelve, five, and five and five is ten. If the options only have ten, that's the one.
@@ -216,10 +216,10 @@ N059 · Thirteen.
 N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes a face. That is guessing. It is better to put the risk into the payments themselves, an insurance, or a probability.
 > 9 C: "✗ arbitrary extra points on the WACC · ✓ adjust the CASH FLOWS"
 
-N061 · And each stream has its own rate. The money from the business, at the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
+N061 · This is called adjusted present value, A-P-V. Each stream has its own rate. The money from the business, at the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
 > 9 C: "OPERATING flows: ALL-EQUITY rate · TAX SHIELDS (depreciation, interest): before-tax BORROWING rate"
 
-N062 · A cheap loan which the State over there gives only for this factory belongs into its sum. If one would get it anyway, not.
+N062 · A cheap loan which the State over there gives only for this factory belongs into the value of the project. If one would get it anyway, not.
 > 9 C: "Subsidised loan: count it only if TIED to the project"
 
 
@@ -228,7 +228,7 @@ N062 · A cheap loan which the State over there gives only for this factory belo
 N063 · Five marks from where it rains most. Meghana wants to build in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
 > 10 C: "Case · Agumbe Rain Instruments · outlay USD 20 lakh · spot ₹80 · Meghana, Oscar"
 
-N064 · Question one. In dollars, the net present value is one lakh fifty thousand. In rupees?
+N064 · Question one. In dollars, the net present value is one hundred and fifty thousand. In rupees?
 > 10 C: "1. NPV USD 1.5 lakh → ₹ ?" · H: 8 s
 
 N065 · One crore twenty lakh. At today's rate.

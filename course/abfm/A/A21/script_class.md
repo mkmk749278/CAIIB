@@ -23,7 +23,7 @@ N003 · He doesn't know. After this class he will. And you will, too. We take th
 N004 · There are old ones and newer ones, and the exam likes to mix them up. Four are called traditional. You go there and look yourself, personal observation. You read numbers, statistical reports. You ask from when it pays, break-even analysis. And you compare with a budget, budgetary control.
 > 1 C: "TRADITIONAL: 1. PERSONAL OBSERVATION · 2. STATISTICAL REPORTS · 3. BREAK-EVEN ANALYSIS · 4. BUDGETARY CONTROL"
 
-N005 · Everything else counts as modern. Return on investment, ratio analysis, responsibility accounting, management audit, PERT, and the balanced scorecard.
+N005 · Everything else counts as modern. Return on investment, ratio analysis, responsibility accounting, management audit, PERT for projects, which comes next time, and the balanced scorecard.
 > 1 C: "MODERN: ROI · ratio analysis · responsibility accounting · management audit · PERT / CPM · MIS · balanced scorecard"
 
 N006 · Then one about the reports. What is data, and what is only a picture of it? An average, a percentage, a ratio, this is data. A line chart or a pie only shows it nicely. If the exam asks what gives you quantitative data, then leave the pictures out.
@@ -71,10 +71,10 @@ N017 · Four hundred and fifty remain of each one. Ninety thousand divided by fo
 N018 · Two short measures, both from recent papers. First, how much of the plan did we do? Forty-eight thousand five hundred forms were done, and fifty thousand were planned.
 > 3 B: "Actual 48,500 · standard 50,000"
 
-N019 · Actual divided by standard, times a hundred. Ninety-seven per cent. Fifteen hundred are missing.
+N019 · Actual divided by standard, times a hundred. Ninety-seven per cent. Fifteen hundred forms are missing.
 > 3 B: "EFFICIENCY = 48,500 ÷ 50,000 × 100 = 97% · shortfall 1,500 units"
 
-N020 · One printed answer made fifteen hundred forms into one lakh fifty thousand rupees. That works only if somebody tells you that a form costs a hundred rupees. Units first, and rupees only with a price.
+N020 · One old exam guide made fifteen hundred forms into one lakh fifty thousand rupees. That works only if somebody tells you that a form costs a hundred rupees. Units first, and rupees only with a price.
 > 3 C: "1,500 units × ₹100 = ₹1,50,000: only if the price per unit is GIVEN"
 
 N021 · Second, a measure which every bank loves. What do we spend, to earn a hundred rupees? The cost-to-income ratio, or efficiency ratio.
@@ -92,7 +92,7 @@ N024 · And if it is too high? Then somebody says, everybody saves ten per cent.
 
 ## Starting from zero
 
-N025 · Every year Ketan's budget looks like the year before, plus five per cent. Why, asks Ranjani? Because it was always so.
+N025 · The same lazy habit sits in budgets too. Every year Ketan's budget looks like the year before, plus five per cent. Why, asks Ranjani? Because it was always so.
 > 4 C: "Incremental budget: last year + a little"
 
 N026 · There is a harder way. You begin with an empty sheet. Every rupee must explain itself again, as if there had been no last year. Zero-based budgeting. It came up in the nineteen seventies.
@@ -119,7 +119,7 @@ N031 · First, what is left of every hundred rupees of sales? The net profit mar
 N032 · Eight per cent margin, one and a half times turned over, and the multiplier is two. Eight times one and a half is twelve. Times two is twenty-four. So twenty-four per cent.
 > 5 B: "8% × 1.5 × 2 = 24%"
 
-N033 · And why take it apart? Because now you see what it comes from. If it only comes from the third one, from the borrowing, then sleep a little less well.
+N033 · And why take it apart? Because now you see what it comes from. If it only comes from the third one, from the borrowing, then be careful.
 > 5 C: "Same ROE, different reasons: earning, speed or BORROWING"
 
 N034 · There is a version with five parts too. It cuts the margin again, into operating margin, interest and tax. So if operating margin is offered in the version with three, it's wrong. There it is the net margin.
@@ -137,19 +137,19 @@ N036 · Thirty per cent.
 N037 · And one last question, the meanest one. You made a profit, fine. But was it more than what the money itself costs?
 > 6 C: "ECONOMIC VALUE ADDED (EVA)"
 
-N038 · A division earns eighty crore before interest and tax. Tax takes a quarter, and sixty are left. This is called NOPAT, the net operating profit after tax.
+N038 · A division earns eighty crore before interest and tax. Tax takes a quarter, and sixty crore is left. This is called NOPAT, the net operating profit after tax.
 > 6 B: "NOPAT = EBIT × (1 − tax) = 80 × 0.75 = ₹60 crore"
 
 N039 · It works with five hundred crore. Half of it belongs to the owners, and they want fourteen per cent. The other half is borrowed at eight.
 > 6 B: "Capital ₹500 crore · half equity at 14% · half debt at 8%"
 
-N040 · But interest saves tax. So of the eight per cent, again only three quarters count, which is six. Half of fourteen is seven, half of six is three. The money costs us ten per cent, on average. The books say WACC, the weighted average cost of capital.
+N040 · But interest saves tax. Tax takes a quarter, so only three quarters of the eight count, which is six. Half of fourteen is seven, half of six is three. The money costs us ten per cent, on average. The books say WACC, the weighted average cost of capital.
 > 6 B: "Debt after tax: 8% × 0.75 = 6% · WACC = 7% + 3% = 10%"
 
-N041 · Ten per cent of five hundred is fifty. We earned sixty. Ten crore are truly new value.
+N041 · Ten per cent of five hundred is fifty. We earned sixty. Ten crore is truly new value, and this is called economic value added, or E-V-A.
 > 6 B: "EVA = NOPAT − WACC × capital = 60 − 50 = +₹10 crore"
 
-N042 · Another division has a NOPAT of thirty crore. It uses four hundred crore, and the money costs ten per cent. How large is the E-V-A?
+N042 · Another division has a NOPAT of thirty crore. It uses four hundred crore, and the money costs ten per cent. What is the E-V-A?
 > 6 C: "NOPAT ₹30 crore · capital ₹400 crore · WACC 10% → EVA?" · H: 10 s
 
 N043 · Thirty less forty. Minus ten crore. A profit, and still value was destroyed.
@@ -158,7 +158,7 @@ N043 · Thirty less forty. Minus ten crore. A profit, and still value was destro
 
 ## Whom may you blame?
 
-N044 · Head office says, Harsha, your costs have gone up. But it was head office that raised the software fee for all branches. Is that fair? No. You may ask a man only about what he can change himself. Responsibility accounting.
+N044 · Now see what happens when head office blames a branch. Harsha, they say, your costs have gone up. But it was head office that raised the software fee for all branches. Is that fair? No. You may ask a man only about what he can change himself. Responsibility accounting.
 > 7 C: "RESPONSIBILITY ACCOUNTING: judged only on what the manager can CONTROL"
 
 N045 · For this, you cut the bank into four kinds of centres. The kitchen of the training college only spends money. A cost centre, or expense centre.
@@ -197,7 +197,7 @@ N054 · Question one. From how many loans does the van pay?
 N055 · Six hundred remain of each. Two hundred loans.
 > 8 C: "1,20,000 ÷ 600 = 200"
 
-N056 · Question two. With two hundred and thirty loans, how large is the margin of safety, and how much is the profit?
+N056 · Question two. With two hundred and thirty loans, what is the margin of safety, and how much is the profit?
 > 8 C: "2. 230 loans → margin of safety? · profit?" · H: 12 s
 
 N057 · Thirty loans. Thirty times six hundred, eighteen thousand rupees.

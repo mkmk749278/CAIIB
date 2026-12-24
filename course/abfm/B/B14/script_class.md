@@ -1,6 +1,6 @@
-# B14 · "How Much Must It Bring? Beta, CAPM and APT" · CLASS EDITION (r1, with cue sheet)
+# B14 · "How Much Must It Bring? Beta, CAPM and APT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
 - Syllabus: B4.8, B4.9 — Capital asset pricing model; arbitrage pricing theory.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md` (safe 6 %, market 14 %; old business beta 1.0 → 14 %; pump line beta 1.3 → 16.4 %, IRR 17.2 %). Case: Ballalarayana Springs, Mudigere (Malathi, Yunus).
@@ -155,7 +155,7 @@ N042 · The old business swings with the market, beta one. How much must it brin
 N043 · Fourteen. That's the figure we have used for months for your own money. Now you know where it came from.
 > 6 B: "6 + 1.0 × 8 = 14%"
 
-N044 · But the solar pumps are something new. Beta one point three. So they don't need fourteen but sixteen point four. A project must be measured by its own risk, not by that of the old house.
+N044 · But the solar pumps are something new. Beta one point three. So they don't need fourteen but sixteen point four. A project must be measured by its own risk, not by that of the old business.
 > 6 C: "PROJECT'S own beta → RISK-ADJUSTED DISCOUNT RATE: 16.4% · ✗ the firm's average rate"
 
 N045 · Paid only from her own money, does it still work out? The line brings seventeen point two.
@@ -204,12 +204,12 @@ N057 · Now a sum, and it came three times in this form. Safe rate three. Growth
 > 8 B: "Rf 3 · growth 0.6 × 4 = 2.4 · inflation 0.8 × 2 = 1.6"
 
 N058 · Gold, minus zero point seven, premium five. The stock market, one point three, premium nine. All four numbers are there now. Multiply each pair, and add everything up.
-> 8 C: "Gold −0.7 × 5 · market 1.3 × 9 → total with 3 + 2.4 + 1.6?" · H: 22 s
+> 8 C: "Gold −0.7 × 5 · market 1.3 × 9 → total with 3 + 2.4 + 1.6?" · H: 26 s
 
 N059 · Fifteen point two per cent.
 > 8 B: "3 + 2.4 + 1.6 − 3.5 + 11.7 = 15.2%"
 
-N060 · Where was the trap? Gold had a minus. Who overlooks it gets twenty-two point two, and that's surely among the answers too.
+N060 · Where was the trap? Gold had a minus. Whoever overlooks it gets twenty-two point two, and that's surely among the answers too.
 > 8 C: "✗ sign missed: 22.2%"
 
 
@@ -221,7 +221,7 @@ N061 · Side by side. How many factors has the C-A-P-M?
 N062 · One. The market.
 > 9 C: "ONE: the market"
 
-N063 · And the arbitrage pricing theory?
+N063 · And the arbitrage pricing theory, or A-P-T?
 > 9 C: "APT: factors? which?" · H: 6 s
 
 N064 · Several. But it doesn't say which ones, nor how many. This is its weakness.

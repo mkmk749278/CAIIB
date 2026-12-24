@@ -1,6 +1,6 @@
-# B16 · "How Likely Is a Loss? Hillier, Simulation, Decision Tree" · CLASS EDITION (r1, with cue sheet)
+# B16 · "How Likely Is a Loss? Hillier, Simulation, Decision Tree" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 8 (r1); every point fixed
 - Syllabus: B5.4 to B5.6 — Hillier's model; simulation; decision tree.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. From B15: expected NPV ₹1.5 crore, standard deviation ₹2.26 crore. Case: Meruthi Mills, Balehonnur (Shabnam, Edwin).
@@ -44,7 +44,7 @@ N009 · Less. With minus two, zero is far away from the middle. Only two chances
 
 ## Hillier's short cut
 
-N010 · The swing we got from three pictures. But a project runs for years, and each year swings by itself. In nineteen sixty-three, Frederick Hillier thought about how to add these swings up.
+N010 · Earlier we got that swing from three scenarios. But a project runs for years, and each year swings by itself. In nineteen sixty-three, Frederick Hillier thought about how to add these swings up.
 > 3 C: "FREDERICK S. HILLIER, 1963: expected NPV and its SD from each YEAR's mean and SD"
 
 N011 · First question. At what rate does he discount? With the high one, that has the risk in it already?
@@ -74,7 +74,7 @@ N018 · If the years know nothing of each other, a bad first year may be followe
 N019 · One point four one.
 > 3 B: "√2 = 1.41"
 
-N020 · But if the second year always does what the first one did? A bad one, and then surely a bad one again. Nothing cancels out.
+N020 · But what if they are perfectly correlated, and the second year always does what the first one did? A bad one, and then surely a bad one again. Nothing cancels out. What do two swings of one make then?
 > 3 C: "PERFECTLY CORRELATED years: 1 + 1 = ?" · H: 5 s
 
 N021 · Two. One simply adds.
@@ -143,7 +143,7 @@ N039 · The scenario has three pictures. The simulation has thousands. Does Hill
 N040 · No. He has a formula. He calculates it directly.
 > 5 C: "✗ ANALYTICAL"
 
-N041 · One year's numbers, or all of them at once and without gaps? If the exam says, thousands of random trials, which one is it?
+N041 · And if the exam says, thousands of random trials, which one is it?
 > 5 C: "Thousands of RANDOM trials → ?" · H: 4 s
 
 N042 · Simulation.
@@ -209,7 +209,7 @@ N059 · And after a bad trial, minus three or zero?
 N060 · Stop.
 > 7 C: "STOP ✓"
 
-N061 · Now back to the first circle. Six tenths of six point four, four tenths of nothing, and off with the trial for one crore.
+N061 · Now back to the first circle. Six tenths of six point four, four tenths of nothing, and off with the trial for one crore. How much is that?
 > 7 C: "0.6 × 6.4 + 0.4 × 0 − 1 = ?" · H: 13 s
 
 N062 · Two crore eighty-four lakh.
@@ -230,7 +230,7 @@ N066 · One crore twenty less. That's what the freedom to change one's mind is w
 N067 · A usual net present value doesn't see that. It does as if she had to march to the end with closed eyes.
 > 7 C: "Static NPV ignores flexibility"
 
-N068 · And the weakness of the tree? Too many branches. After five years with three weathers each it's a bush.
+N068 · And the weakness of the tree? Too many branches. After five years with three pictures each it's a bush.
 > 7 C: "WEAKNESS: a BUSHY MESS · subjective probabilities"
 
 

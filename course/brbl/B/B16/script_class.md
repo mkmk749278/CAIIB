@@ -1,6 +1,6 @@
-# B16 · "My Mother's Land: The Mortgage" · CLASS EDITION (r1, with cue sheet)
+# B16 · "My Mother's Land: The Mortgage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 9 / 9 (r1); every point fixed
 - Syllabus: B5.1 to B5.3 — Transfer of Property Act: mortgage; equitable mortgage; documents of title.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Amasebail Forest Bank, Amasebail (Ganga, Victor).
@@ -23,7 +23,7 @@ N003 · How does one hold land in one's hand? There are six ways to do it. The b
 
 ## A part, not the whole
 
-N004 · In the Transfer of Property Act it stands in section fifty-eight. A mortgage is the transfer of an interest in a certain piece of land, so that a debt is safe.
+N004 · Section fifty-eight of the Transfer of Property Act defines it. A mortgage is the transfer of an interest in a certain piece of land, so that a debt is safe.
 > 2 C: "s. 58, TRANSFER OF PROPERTY ACT: transfer of an INTEREST in SPECIFIC IMMOVEABLE property, to SECURE a debt"
 
 N005 · Listen to it. An interest. Not the whole ownership. It was asked twice, and each time that was the trap.
@@ -89,7 +89,7 @@ N022 · That's why the banks love number five. No registry, little stamp duty, a
 N023 · And under a hundred rupees? There one could also simply hand over the land. Only the simple mortgage must be registered even then. Because with it nothing is handed over.
 > 4 C: "Below ₹100: registered, OR delivery of the property · SIMPLE mortgage: always registered"
 
-N024 · If somebody doesn't pay, what may the lender ask the court for? Two words. Sale, the land is sold. Foreclosure, the owner loses his right to fetch it back.
+N024 · If somebody doesn't pay, what may the lender ask the court for? Two words. Sale, the land is sold. Foreclosure, the owner loses his right to redeem it.
 > 4 C: "SALE: property sold · FORECLOSURE: right to redeem is barred for ever"
 
 N025 · Simple, English and deposit of title deeds, sale. Conditional sale, foreclosure. And the one who already sits in the house with the coconuts gets neither of them.
@@ -107,7 +107,7 @@ N028 · Conditional sale?
 N029 · Foreclosure.
 > 4 C: "FORECLOSURE"
 
-N030 · And selling without a court? Under this Act only seldom. For instance if the lender is the Government, or if the land lies in one of the big old cities, and it stands in the deed.
+N030 · And selling without a court? Under this Act only seldom. For instance if the lender is the Government, or if the land lies in Kolkata, Chennai or Mumbai, and it stands in the deed.
 > 4 C: "s. 69, sale WITHOUT court: English mortgage (certain communities) · Government lender · property in Calcutta, Madras, Bombay or a notified town"
 
 N031 · First written notice, and three months without payment. Or five hundred rupees of interest that are three months old. The banks today have another Act for this, SARFAESI. That comes later.
@@ -122,7 +122,7 @@ N032 · Now to number five, slowly. In nineteen sixty-five the Supreme Court sai
 N033 · A debt. The land papers are handed over. And the third?
 > 5 C: "1 DEBT · 2 DEPOSIT of title deeds · 3 ?" · H: 6 s
 
-N034 · The intention. The papers shall be the security. If somebody only leaves them with you so that they don't get wet, there's no mortgage.
+N034 · The intention. The papers are to be the security. If somebody only leaves them with you so that they don't get wet, there's no mortgage.
 > 5 C: "3 INTENTION that the deeds shall be SECURITY"
 
 N035 · Where may the papers be handed over? Not everywhere. In Calcutta, Madras and Bombay. And in each town that the State Government has named.
@@ -134,7 +134,7 @@ N036 · The land lies in a village. The papers are handed over in a notified tow
 N037 · Yes. The place of handing over counts, not the place of the land.
 > 5 C: "✓ place of DEPOSIT, ✗ place of the land"
 
-N038 · And if the papers have lain with us for years, for an old loan, must Jacinta fetch them and give them again?
+N038 · And if the papers have lain with us for years, for an old loan, must Jacinta take them back and give them again?
 > 5 C: "Deeds already with the bank for an old loan → hand them back and again?" · H: 6 s
 
 N039 · No. It's enough if both agree that they're now for the new loan too.
@@ -149,7 +149,7 @@ N041 · Not under the central Act, as long as it only tells what has happened. I
 
 ## Which paper is a title deed?
 
-N042 · In Jacinta's roll lie five papers. A gift deed from her mother. A tax receipt. A paper from the village officer. An extract that says there are no debts on it. And the copy of a sale deed.
+N042 · In Jacinta's roll lie five papers. A gift deed from her mother. A tax receipt. A paper from the village officer. An encumbrance certificate, an extract that says there are no debts on it. And the copy of a sale deed.
 > 6 S: five papers side by side
 
 N043 · A title deed shows that the land has become somebody's. Which of the first four is one?
@@ -185,13 +185,13 @@ N051 · Bank A gets the papers handed over on the twenty-ninth of January. Bank 
 N052 · Bank A. A registered paper doesn't beat an older deposit.
 > 7 C: "BANK A · registration does NOT beat an EARLIER deposit of deeds"
 
-N053 · And now it becomes nasty. Bank B signs its deed on the twenty-eighth of January. Bank A gets the papers on the first of February. And only on the eleventh of February B goes to the registry.
+N053 · And now it becomes nasty. Bank B signs its deed on the twenty-eighth of January. Bank A gets the papers on the first of February. And only on the eleventh of February B goes to the registry. Who comes first?
 > 7 C: "B: SIGNED 28 January, REGISTERED 11 February · A: deposit 1 February → first?" · H: 10 s
 
 N054 · Bank B. A registered paper counts from the day on which it was signed, not from the day at the registry.
 > 7 C: "BANK B · REGISTRATION ACT, s. 47: works from the date of EXECUTION"
 
-N055 · And when does the older bank lose its place all the same? If it has cheated, or been grossly careless. If it gave the papers back to the customer, for example, and so he could fool the next one.
+N055 · And when does the older bank lose its place all the same? If it has committed fraud, or been grossly negligent. If it gave the papers back to the customer, for example, and so he could fool the next one.
 > 7 C: "s. 78: earlier lender POSTPONED for FRAUD, MISREPRESENTATION or GROSS NEGLECT"
 
 
@@ -276,7 +276,7 @@ N079 · The day it was signed.
 ## Six ways again
 
 N080 · Look away from the screen. The six kinds of mortgage?
-> 10 C: "6 kinds?" · H: 13 s
+> 10 C: "6 kinds?" · H: 18 s
 
 N081 · Simple. Conditional sale. Usufructuary. English. Deposit of title deeds. Anomalous.
 > 10 M: "s. 58 interest, specific land, existing or future debt | s. 60 redemption | simple, English, equitable → sale; conditional sale → foreclosure; usufructuary → neither | s. 59: ₹100+, registered, 2 witnesses, not equitable | Nathan: debt, deposit, intention; notified town; MOE | title deed ≠ tax receipt, EC; copy: lost, co-owner, court | s. 48 first in time; s. 47 execution date; s. 78"

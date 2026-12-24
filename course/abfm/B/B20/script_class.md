@@ -107,7 +107,7 @@ N029 · One of these doesn't belong. Activity. Cost pool. Cost driver. Cost bene
 N030 · Cost benefit.
 > 3 C: "✗ COST BENEFIT"
 
-N031 · And two kinds of drivers. One says how much an activity eats, rent, power, wages. That's the resource driver. The other says how much a product needs of the activity.
+N031 · And two kinds of drivers. One says how much an activity eats, rent, power, wages. That's the resource driver. The other says how much a product needs of the activity. That's the activity driver.
 > 3 C: "RESOURCE cost driver: resources → activity · ACTIVITY cost driver: activity → product"
 
 
@@ -128,13 +128,13 @@ N035 · The pots.
 
 ## Four floors
 
-N036 · Not every cost depends on the piece. Imagine a house with four floors. On the ground floor, what each piece costs. Steel, wages.
+N036 · Not every cost depends on the piece. Imagine a house with four floors. On the ground floor, what each piece costs, the unit level. Steel, wages.
 > 5 C: "UNIT level: each piece · material, direct labour"
 
-N037 · One higher, what each lot costs, no matter how many pieces are in it. The changing over.
+N037 · One higher, what each lot costs, no matter how many pieces are in it. That's the batch level. The changing over, for example.
 > 5 C: "BATCH level: each lot · SET-UP, purchase order"
 
-N038 · Again one higher, what a kind of product costs. The drawing, the testing. And right at the top, what the house itself costs. The rent.
+N038 · Again one higher, what a kind of product costs, the product level. The drawing, the testing. And right at the top, what the house itself costs, the facility level. The rent.
 > 5 C: "PRODUCT level: design, testing · FACILITY level: RENT, plant manager"
 
 N039 · On which floor does the changing over live?
@@ -149,13 +149,13 @@ N041 · And the watchman at the gate?
 N042 · Facility.
 > 5 C: "FACILITY level"
 
-N043 · From this they make a sum that came five times. A firm makes six thousand lamps a month, always in lots of fifty. Each set-up costs five hundred.
+N043 · From this they make a sum that came five times. A firm makes six thousand lamps a month, always in lots of fifty. Each set-up costs five hundred. How much do the set-ups cost in a month?
 > 5 C: "Strategy A: 6,000 lamps ÷ 50 per lot × ₹500 = ?" · H: 13 s
 
 N044 · A hundred and twenty lots. Sixty thousand.
 > 5 B: "120 × 500 = ₹60,000"
 
-N045 · Or it makes all of them at one go, and must rent a store for it. Twelve thousand a month. Then it has one set-up and the rent.
+N045 · Or it makes all of them at one go, and must rent a store for it. Twelve thousand a month. Then it has one set-up and the rent. What does it cost?
 > 5 C: "Strategy B: 1 set-up 500 + store rent 12,000 = ? · better by?" · H: 10 s
 
 N046 · Twelve thousand five hundred. So it's better by forty-seven and a half thousand.
@@ -173,7 +173,7 @@ N048 · May one put the figures into the annual accounts?
 N049 · No. It's a tool for the inside. Outside one still uses the old way.
 > 6 C: "✗ not accepted for EXTERNAL reporting · INTERNAL tool · costly to run"
 
-N050 · One small percentage besides. The department was given forty-eight and a half lakh. It spent fifty. How good was it?
+N050 · One small percentage besides, the cost efficiency. What was allowed, by what was spent. The department was given forty-eight and a half lakh. It spent fifty. How good was it?
 > 6 C: "COST EFFICIENCY = ALLOCATED ÷ ACTUAL × 100 = 48.5 ÷ 50 = ?" · H: 9 s
 
 N051 · Ninety-seven per cent. It has spent too much.
@@ -254,7 +254,7 @@ N072 · How many pillars, how many steps?
 N073 · Six and seven.
 > 9 C: "6 · 7"
 
-N074 · And the accountants have four duties of their own. Be able to do it. Keep silent. Be honest. And be believable.
+N074 · And the accountants have four duties of their own. Competence, be able to do it. Confidentiality, keep silent. Integrity, be honest. And credibility, be believable.
 > 9 C: "MANAGEMENT ACCOUNTANTS (IMA): COMPETENCE · CONFIDENTIALITY · INTEGRITY · CREDIBILITY"
 
 

@@ -62,13 +62,13 @@ N014 · The other direction is there as well. A pension fund from Canada buys sh
 N015 · Below ten per cent. From ten on, it's direct investment.
 > 3 C: "FPI: BELOW 10% of paid-up capital · FDI: 10% or more"
 
-N016 · Governments love the second more than the first. A factory stays. Portfolio money is hot money, it packs its bag in one night. So which of the two is the hot one?
+N016 · Governments love the second more than the first. A factory stays. A factory stays. The other money packs its bag in one night. So which of the two do people call hot money?
 > 3 C: "HOT MONEY = direct or portfolio?" · H: 5 s
 
 N017 · Portfolio money.
 > 3 C: "PORTFOLIO investment = HOT MONEY"
 
-N018 · And what stands in the way? Limits for foreigners. Tax that is kept back on the dividend. Exchange controls. Different accounts. Shares that one can't get rid of quickly.
+N018 · And what stands in the way? Limits for foreigners. Withholding tax on the dividend. Exchange controls. Different accounts. Shares that one can't get rid of quickly.
 > 3 C: "CONSTRAINTS: ownership CAPS · WITHHOLDING TAX (treaties reduce it) · EXCHANGE CONTROLS · accounting differences · low LIQUIDITY"
 
 N019 · Exchange control means, the government says how much money may go out or in.
@@ -101,7 +101,7 @@ N026 · Indian depositary receipts, I-D-R.
 N027 · A fund that you can buy and sell on the exchange all day long like a share, and that only follows an index, is an exchange-traded fund. It's cheaper, because nobody has to think.
 > 4 C: "ETF: traded all day on the exchange · follows an INDEX · LOWER cost than an active fund"
 
-N028 · And if I simply buy shares of an Indian firm that sells all over the world? Is this just as good a spread?
+N028 · And if I simply buy shares of an Indian firm that sells all over the world? Does this spread the risk just as well?
 > 4 C: "Shares of a home MULTINATIONAL = same diversification?" · H: 5 s
 
 N029 · Less good. Its share price still dances to the tune of the exchange at home.
@@ -128,7 +128,7 @@ N034 · Ten per cent.
 N035 · Where do people slip? They forget the dividend. Or they divide by the end instead of the beginning.
 > 5 C: "✗ dividend forgotten → 8% · ✗ ÷ 54"
 
-N036 · And what return may one expect, if nobody knows how the year will turn out? Think of three weathers. In good weather plus twenty, and that has one chance in four. In normal weather plus ten, two chances in four. In bad weather minus eight, one in four. Multiply each by its chance, and add.
+N036 · And what return may one expect, if nobody knows how the year will turn out? Think of three kinds of weather. In good weather plus twenty, and that has one chance in four. In normal weather plus ten, two chances in four. In bad weather minus eight, one in four. Multiply each by its chance, and add.
 > 5 C: "0.25: +20% · 0.50: +10% · 0.25: −8% → EXPECTED return?" · H: 18 s
 
 N037 · Eight per cent.
@@ -137,13 +137,13 @@ N037 · Eight per cent.
 
 ## Three faces of one fear
 
-N038 · Now Tejas has a customer who can't sleep. He has bought machines in Japan. A hundred million yen, payable in ninety days. And if the yen goes up? This one question was asked three times.
+N038 · And now to the currency. Tejas has a customer who can't sleep. He has bought machines in Japan. A hundred million yen, payable in ninety days. And if the yen goes up? This one question was asked three times.
 > 6 C: "Payable JPY 100 MILLION in 90 DAYS · fear: the yen rises"
 
 N039 · There are three sorts of this fear. The first. A contract is signed, a sum is fixed, and until payment the rate can move. That is transaction exposure.
 > 6 C: "TRANSACTION exposure: a CONTRACTED amount, until it is SETTLED"
 
-N040 · The second. One has a daughter company abroad, and once a year its books must be converted into rupees. On paper something becomes bigger or smaller. No money flows. Translation exposure.
+N040 · The second. One has a subsidiary abroad, and once a year its books must be converted into rupees. On paper something becomes bigger or smaller. No money flows. Translation exposure.
 > 6 C: "TRANSLATION exposure: converting a foreign subsidiary's BOOKS · accounting, no cash"
 
 N041 · The third is slow and deep. If the yuan gets cheap for years, a firm in Rajkot loses its customers, even if it has never exported anything. Economic exposure.
@@ -155,7 +155,7 @@ N042 · So which one is it that keeps the man with the yen awake?
 N043 · Transaction.
 > 6 C: "TRANSACTION exposure"
 
-N044 · The balance sheet of the daughter in Kenya?
+N044 · Converting the balance sheet of the subsidiary in Kenya?
 > 6 C: "Kenyan subsidiary's balance sheet in rupees → ?" · H: 5 s
 
 N045 · Translation.
@@ -185,10 +185,10 @@ N051 · Micro.
 N052 · What can one do? Insure oneself. With the World Bank group there's an agency for that, called MIGA, and here the E-C-G-C. Borrow the money in that country itself. Or take a partner from there.
 > 7 C: "MITIGATE: political risk INSURANCE (MIGA, ECGC) · LOCAL loans · local JOINT VENTURE"
 
-N053 · Whoever wants a price for the risk of a country takes two steps. How much more interest does this State pay than a safe one? Say two per cent. And how much more do its shares shake than its bonds? Twenty-four to sixteen.
+N053 · Whoever wants a price for the risk of a country takes two steps. How much more interest does this State pay than a safe one? Say two per cent. And how much more do its shares shake than its bonds? Twenty-four to sixteen. Multiply the two.
 > 7 C: "COUNTRY RISK PREMIUM = DEFAULT SPREAD × ( σ equity ÷ σ bond )"
 
-N054 · So how high is the premium?
+N054 · So how high is the country risk premium?
 > 7 C: "Spread 2% · σ equity 24 · σ bond 16 → premium?" · H: 11 s
 
 N055 · Three per cent.
@@ -227,7 +227,7 @@ N064 · The half is the small piece that one forgets when one only adds.
 N065 · So a foreign share shakes twice. Once by itself, and once through the currency. Is it always more dangerous for that?
 > 8 C: "VAR (home) ≈ VAR (share) + VAR (currency) + 2 × COVARIANCE"
 
-N066 · Look. The share alone, four hundred. The currency, one hundred. And they pull against each other, the covariance is minus sixty.
+N066 · Now the risk of the two together. One adds the two variances, and then twice the covariance. The share has a variance of four hundred, the currency one hundred. And they pull against each other, the covariance is minus sixty. What is the variance of both together?
 > 8 C: "400 + 100 + 2 × ( −60 ) = ?" · H: 11 s
 
 N067 · Three hundred and eighty. Less than the share alone.
@@ -260,7 +260,7 @@ N074 · Question three. Her firm must pay fifty thousand euros in sixty days. Wh
 N075 · Transaction.
 > 9 C: "TRANSACTION"
 
-N076 · Question four. Basil fears that the government there will stop all transfers to foreign countries.
+N076 · Question four. Basil fears that the government there will stop all transfers to foreign countries. Which risk is that?
 > 9 C: "4. Transfers abroad may be frozen → which risk?" · H: 5 s
 
 N077 · Country risk.

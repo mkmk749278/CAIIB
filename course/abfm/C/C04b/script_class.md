@@ -27,7 +27,7 @@ N003 · What does money cost? The lender's, the owner's, and the two mixed. This
 N004 · Why does anyone want more back than they gave? First, for waiting, and because prices rise. That's the safe rate. Second, because it can go wrong.
 > 2 C: "DISCOUNT RATE = RISK-FREE rate (time + inflation) + RISK PREMIUM"
 
-N005 · What must a paper be like so that one may call it risk-free? Two things. The one who owes pays with certainty. And there's no coupon that one must put somewhere again in between.
+N005 · What must a paper be like so that one may call it risk-free? Two things. The one who owes pays with certainty. And no coupon comes in between, that one would have to invest again.
 > 2 C: "RISK-FREE: ZERO DEFAULT risk + ZERO REINVESTMENT risk"
 
 N006 · And it must have the same currency as the cash. Rupee cash, with an American safe rate?
@@ -75,8 +75,8 @@ N018 · Above, the interest after tax, that's nine. And the four rupees that are
 N019 · Ten.
 > 3 B: "9 + 1 = 10"
 
-N020 · Below, the middle between a hundred and ninety-six.
-> 3 C: "10 ÷ 98 = ?" · H: 8 s
+N020 · Below, the average of a hundred and ninety-six, that's ninety-eight. Ten by ninety-eight?
+> 3 C: "10 ÷ 98 = ?" · H: 10 s
 
 N021 · Ten point two per cent.
 > 3 B: "10 ÷ 98 = 10.20%"
@@ -117,7 +117,7 @@ N030 · And if the question had said market premium eight? Would one have to tak
 N031 · No. In the premium it's off already.
 > 5 C: "✗ PREMIUM = already market − safe"
 
-N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, and puts Kudla's debt back on. Without debt zero point eight. Debt to equity one to three. Tax twenty-five.
+N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. For that, times one plus the debt to equity after tax. Without debt zero point eight. Debt to equity one to three. After tax only three quarters of it count, so a quarter. What does the beta become?
 > 5 C: "Neighbours' beta WITHOUT debt 0.8 · × ( 1 + 0.75 × 1 ÷ 3 ) = ?" · H: 12 s
 
 N033 · One. That's where it came from.
@@ -129,7 +129,7 @@ N034 · More debt, does the beta go up or down?
 N035 · Up. The owner sleeps even worse.
 > 5 C: "↑"
 
-N036 · One can also get at it from the dividend. Next year six rupees, the share costs seventy-five, growth seven per cent.
+N036 · One can also get at it from the dividend. Next year's dividend by the price, plus the growth. Next year six rupees, the share costs seventy-five, growth seven per cent.
 > 5 C: "DIVIDEND way: 6 ÷ 75 + 7% = ?" · H: 8 s
 
 N037 · Eight plus seven. Fifteen.
@@ -168,7 +168,7 @@ N046 · How much of each there is. The weights.
 N047 · Rohini wants to keep a mix of one quarter loan, three quarters her own money. So?
 > 6 C: "0.25 × 7.5 + 0.75 × 13.5 = ?" · H: 12 s
 
-N048 · One eighty-seven and a half, and ten twelve and a half. Twelve per cent. There it is.
+N048 · One point eight seven five, and ten point one two five. Twelve per cent. There it is.
 > 6 B: "1.875 + 10.125 = 12% = WEIGHTED AVERAGE COST OF CAPITAL (WACC)"
 
 N049 · Weights from the books or from the market?
@@ -204,7 +204,7 @@ N058 · And whose tax is it? The firm's, or that of the person who holds the deb
 N059 · The firm's. The investor's own tax has no place in it.
 > 6 C: "CORPORATE tax rate · ✗ PERSONAL tax of investors"
 
-N060 · Then the case with the idle cash. A firm has seven hundred of debt at ten per cent, and fifteen hundred of equity at fourteen. It pays back two hundred. No tax here. What does the money cost now?
+N060 · Then the case with the idle cash. A firm has seven hundred of debt at ten per cent, and fifteen hundred of equity at fourteen. It takes idle cash and pays back two hundred of debt. No tax here. What does the money cost now?
 > 6 C: "Debt 700 − 200 at 10% · equity 1,500 at 14% → new average?" · H: 18 s
 
 N061 · First the new total, two thousand. Then two and a half, and ten and a half. Thirteen.
@@ -219,7 +219,7 @@ N063 · Two and three.
 
 ## And how fast does it grow?
 
-N064 · Five per cent for ever, we said. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
+N064 · Kudla grows five per cent for ever, we said. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
 > 7 C: "GROWTH from: 1 HISTORICAL · 2 ANALYST forecasts · 3 FUNDAMENTALS"
 
 N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it.
@@ -249,7 +249,7 @@ N072 · Less dividend. More growth.
 
 ## Case: Kalasa Tea Boxes
 
-N073 · Five marks from the tea road. Vasudha needs fifty crore for a new hall. Morris is supposed to say what the money costs. Forty per cent debt, sixty per cent equity. Tax thirty per cent.
+N073 · Five marks from the tea road. Vasudha needs fifty crore for a new hall. Morris is supposed to say what the money costs. Forty per cent debt, sixty per cent equity. Tax thirty per cent. For the debt, the first eight crore cost nine per cent, and the rest eleven and a half. The next dividend is eight rupees, the share costs a hundred, and the dividend grows ten per cent.
 > 8 C: "Case · Kalasa Tea Boxes · Vasudha, Morris (₹ crore) · raise 50, debt 40%, equity 60% · debt: first 8 at 9%, the rest at 11.5% · tax 30% · next dividend ₹8, share ₹100, growth 10%"
 
 N074 · Question one. How much of it is debt?
@@ -259,13 +259,13 @@ N075 · Twenty crore.
 > 8 B: "₹20 crore"
 
 N076 · Question two. The interest in a year?
-> 8 C: "2. 8 × 9% + 12 × 11.5% = ?" · H: 14 s
+> 8 C: "2. 8 × 9% + 12 × 11.5% = ?" · H: 18 s
 
 N077 · Two crore ten.
 > 8 B: "0.72 + 1.38 = ₹2.10 crore"
 
 N078 · Question three. The cost of debt after tax?
-> 8 C: "3. 2.10 ÷ 20 × 0.70 = ?" · H: 11 s
+> 8 C: "3. 2.10 ÷ 20 × 0.70 = ?" · H: 14 s
 
 N079 · Seven point three five per cent.
 > 8 B: "10.5% × 0.70 = 7.35%"
@@ -312,10 +312,10 @@ N091 · Four. Half debt at eight after tax, half equity at sixteen.
 N092 · Twelve.
 > 9 B: "12%"
 
-N093 · Five. What does beta measure? All risk, or only the risk of the whole market?
+N093 · Five. What does beta measure? All risk, or only the systematic one?
 > 9 C: "Q5. BETA measures?" · H: 5 s
 
-N094 · Only the one that one can't spread away. Systematic risk.
+N094 · Only the market's risk, which nobody can spread away. Systematic risk.
 > 9 C: "SYSTEMATIC risk"
 
 N095 · Six. Reinvest half, earn eighteen per cent. Growth?

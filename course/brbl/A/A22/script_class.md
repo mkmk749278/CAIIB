@@ -1,6 +1,6 @@
-# A22 · "Two Masters: Co-operative Banks and Private Banks" · CLASS EDITION (r1, with cue sheet)
+# A22 · "Two Masters: Co-operative Banks and Private Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: A5.6, A5.7 — Co-operative banks; private sector banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Mrs. Pai of the milk cooperative); see `story_A.md`. Case: Gangavali Urban Co-operative Bank, Ankola (Nalini, Baburao).
@@ -14,7 +14,7 @@
 N001 · Mrs. Pai has brought curd, in a steel pot, because she doesn't like to come with empty hands. She runs the milk cooperative in the next village, and it has a small bank, with four hundred members and one steel cupboard.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · My brother-in-law says the RBI has nothing to look for with us, she says. We're a society. We belong to the State. Is it true?
+N002 · My brother-in-law says the RBI has nothing to do with us, she says. We're a society. We belong to the State. Is it true?
 > 1 S: a steel pot of curd on a bank counter
 
 N003 · Half true, says Mubina. You have two masters. Today we look at both of them, and at which one may do what. And at the end we hold your bank next to ours, because we are a private bank, and that is on the syllabus too.
@@ -59,7 +59,7 @@ N013 · One lakh, says Vikrant, that's a motorcycle. Yes, and that is why the RB
 N014 · So look at what the question asks. The Act, one lakh. The RBI, two or five crore.
 > 3 C: "'Under the ACT' → ₹1 lakh · 'RBI framework' → ₹2 / ₹5 crore"
 
-N015 · The RBI has put these banks into four boxes, by their deposits. Up to one hundred crore is the first. Up to one thousand is the second. Up to ten thousand the third, and above it the fourth. Each time one zero more.
+N015 · The RBI has put these banks into four tiers, like four boxes, by their deposits. Up to one hundred crore is the first. Up to one thousand is the second. Up to ten thousand the third, and above it the fourth. Each time one zero more.
 > 3 C: "TIERS by deposits: 1: up to ₹100 cr · 2: to ₹1,000 cr · 3: to ₹10,000 cr · 4: above"
 
 N016 · The first box needs nine per cent capital against its risks. The other three need twelve.
@@ -110,7 +110,7 @@ N028 · If the Board fails, the RBI can send it home. At a bank registered under
 N029 · And its balance sheet? In the form of the third schedule of the Banking Regulation Act. Just like ours. There is also a Schedule Three in the Companies Act, and it's waiting for you in the options.
 > 5 C: "Accounts: THIRD SCHEDULE, BR ACT (s. 29 + s. 56) · ✗ Schedule III, Companies Act"
 
-N030 · Even the old book of eighteen ninety-one holds for them. A certified copy from the ledger counts in court.
+N030 · Even the Bankers' Books Evidence Act of eighteen ninety-one applies to them. A certified copy from the ledger counts in court.
 > 5 C: "BANKERS' BOOKS EVIDENCE ACT, 1891 applies too"
 
 N031 · It can give out shares too, or bonds for at least ten years, if the RBI agrees. But no member can simply bring back his share and take the money.
@@ -134,7 +134,7 @@ N035 · And now our own bank next to it, says Anasuya. We are a private sector b
 N036 · What is a banking company at all? A company that does banking in India. But if a cement factory takes deposits only to pay for its own cement, it isn't one.
 > 6 C: "NOT a banking company: manufacturer or trader taking deposits only to finance its OWN business"
 
-N037 · Without a licence, nothing goes. And if it's taken away, we have thirty days to complain, to the Central Government.
+N037 · Without a licence, nothing goes. And if it's taken away, we have thirty days to appeal, to the Central Government.
 > 6 C: "Licence cancelled → appeal to CENTRAL GOVERNMENT within 30 DAYS"
 
 N038 · The Act wants only five lakh of capital, or ten lakh if we were in Mumbai or Kolkata. The RBI wants many hundred crore for a licence. It is the same trick as with Mrs. Pai.
@@ -146,7 +146,7 @@ N039 · Our shares stand in a row, four to two to one. If we may issue four, two
 N040 · A vote ends at a limit which the RBI may raise up to twenty-six per cent.
 > 6 C: "Voting cap: 10% in the section, RBI may raise it to 26%"
 
-N041 · And from abroad may come up to seventy-four per cent. Up to forty-nine without asking, above that the Government must agree.
+N041 · And from abroad may come up to seventy-four per cent. In a public sector bank only twenty. Up to forty-nine without asking, above that the Government must agree.
 > 6 C: "FOREIGN investment: up to 74% · 49% AUTOMATIC route · above 49% to 74%: GOVERNMENT route"
 
 N042 · Of a hundred rupees of loans, forty go to the priority sector.

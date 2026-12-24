@@ -60,7 +60,7 @@ N014 · One hundred five lakh.
 
 ## When the tax bill doesn't fit
 
-N015 · In real accounts the tax rarely fits so nicely. A firm that also gets rent or interest from papers pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name. NOPLAT.
+N015 · In real accounts the tax rarely fits so nicely. A firm that also gets rent or interest from papers pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name, for less. Net operating profit less adjusted taxes, NOPLAT.
 > 3 C: "NOPLAT = net operating profit less ADJUSTED TAXES"
 
 N016 · Let's clean one up. Profit before tax ninety crore. In it, fifteen of interest have been taken off. And twenty-five came in from securities, that have nothing to do with the business. What's the operating profit?
@@ -195,7 +195,7 @@ N055 · No. In the net value it's off already.
 
 ## Case: Sathodi Motors
 
-N056 · Five marks from the waterfall road. Rekha makes small motors, and Bosco from the bank wants to know if it's worth it.
+N056 · Five marks from the waterfall road. Rekha makes small motors, and Bosco from the bank wants to know if it's worth it. All numbers in crore. Operating profit twenty, tax twenty-five per cent. Debt forty, equity fifty, cash fifteen. And the money costs thirteen per cent.
 > 7 C: "Case · Sathodi Motors, Yellapur · Rekha, Bosco (₹ crore) · EBIT 20 · tax 25% · debt 40 · equity 50 · cash 15 · cost of capital 13%"
 
 N057 · Question one. The net operating profit after tax?
@@ -205,7 +205,7 @@ N058 · Fifteen.
 > 7 B: "₹15 crore"
 
 N059 · Question two. The invested capital?
-> 7 C: "2. 40 + 50 − 15 = ?" · H: 6 s
+> 7 C: "2. 40 + 50 − 15 = ?" · H: 8 s
 
 N060 · Seventy-five.
 > 7 B: "₹75 crore"
@@ -240,13 +240,13 @@ N068 · One. NOPAT. Operating profit times what?
 N069 · One minus the tax rate.
 > 8 C: "( 1 − T )"
 
-N070 · Two. The tax on other income. Add, or take off?
+N070 · Two. Adjusted taxes. What about the tax on other income? Add, or take off?
 > 8 C: "Q2. Adjusted taxes: tax on non-operating income?" · H: 5 s
 
 N071 · Take off.
 > 8 C: "SUBTRACT"
 
-N072 · Three. The tax saved by interest?
+N072 · Three. Again adjusted taxes. The tax that interest saved?
 > 8 C: "Q3. Interest tax shield?" · H: 4 s
 
 N073 · Add.

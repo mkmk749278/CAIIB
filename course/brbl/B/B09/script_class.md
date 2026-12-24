@@ -14,7 +14,7 @@
 N001 · At ten past ten there are four people in the queue, and each has a cheque in his hand. Four names, four faces, and Nikhil knows not one of them.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · If I pay the wrong one, he whispers, do I have to pay twice? It depends, whispers Leelavathi back, on what was false.
+N002 · If I pay the wrong one, he whispers, do I have to pay twice? It depends, whispers Leelavathi back, on which signature was false.
 > 1 S: four people in a queue at a counter
 
 N003 · This one little sentence answers about thirty old questions. What was false? The signature of the customer? Or the signature on the back? Keep it in mind.
@@ -26,7 +26,7 @@ N003 · This one little sentence answers about thirty old questions. What was fa
 N004 · First the duty. A cheque is in order if it is properly written, signed by the customer, not too old, and the money is there. Then you must pay.
 > 2 C: "s. 31, MUST pay if: properly DRAWN · SIGNED by the drawer · within VALIDITY · SUFFICIENT FUNDS properly applicable"
 
-N005 · Does he need an identity card for it, whoever gets the money? The Act doesn't ask for that. For large sums, the rules against dirty money do.
+N005 · Does he need an identity card for it, whoever gets the money? The Act doesn't ask for that. For large sums, the rules against money laundering do.
 > 2 C: "✗ payee's identity card is NOT a condition of s. 31"
 
 N006 · And if in one minute three cheques come in, and the money is enough for only two? Which goes first? The biggest?
@@ -50,16 +50,16 @@ N010 · Payment in due course. You know the four parts of it from section ten. A
 N011 · If you have paid like that, the Act holds an umbrella over you. Four times.
 > 3 S: an umbrella over a counter
 
-N012 · First umbrella. An order cheque, and the signature on the back is false. You can't know how each payee in the world signs. You're protected.
+N012 · First umbrella, section eighty-five. An order cheque, and the signature on the back is false. You can't know how each payee in the world signs. You're protected.
 > 3 C: "1 ORDER CHEQUE, FORGED INDORSEMENT: protected, s. 85(1)"
 
 N013 · Second. A bearer cheque. Whatever somebody has scribbled on the back of it, it stays a bearer cheque for you. Once a bearer, always a bearer.
 > 3 C: "2 BEARER CHEQUE: 'once a bearer, always a bearer', s. 85(2)"
 
-N014 · Third. A draft, from one branch of your bank to another, with a false signature on the back.
+N014 · Third, section eighty-five A. A draft, from one branch of your bank to another, with a false signature on the back.
 > 3 C: "3 BANK DRAFT, forged indorsement: s. 85A"
 
-N015 · And the fourth you know already. The change that nobody could see.
+N015 · And the fourth you know already, section eighty-nine. The change that nobody could see.
 > 3 C: "4 HIDDEN material alteration: s. 89"
 
 
@@ -92,7 +92,7 @@ N023 · A cheque was paid at eleven. At two the customer calls and wants to stop
 N024 · Too late. The bank paid in due course, before it knew of it.
 > 4 C: "✗ protected: paid before notice"
 
-N025 · Three of these protect the bank that pays, one doesn't. Eighty-five, eighty-nine, one hundred twenty-eight, one hundred thirty-one. Which is the stranger?
+N025 · Three of these sections protect the bank that pays, and one protects the bank that collects. Eighty-five, eighty-nine, one hundred twenty-eight, one hundred thirty-one. Which one doesn't belong?
 > 4 C: "Odd one out: s. 85 · s. 89 · s. 128 · s. 131?" · H: 8 s
 
 N026 · One hundred thirty-one. That's for the bank that collects.
@@ -107,7 +107,7 @@ N027 · The second man in the queue has a cheque with two slanting lines across 
 N028 · Two parallel lines. That's a general crossing. It says, not in cash, only through a bank.
 > 5 C: "GENERAL CROSSING (s. 123): TWO PARALLEL TRANSVERSE LINES → pay only to a BANKER"
 
-N029 · If the name of a bank stands across it, it's a special crossing. Then only this bank may fetch the money. And for this one doesn't even need the lines.
+N029 · If the name of a bank stands across it, it's a special crossing. Then only this bank may collect the money. And for this one doesn't even need the lines.
 > 5 C: "SPECIAL CROSSING (s. 124): NAME OF A BANKER across the face (lines not needed) → pay only to THAT banker or its agent"
 
 N030 · And if two different banks stand on it?
@@ -125,7 +125,7 @@ N033 · If you pay it properly, it counts as if the true owner had got the money
 N034 · Sometimes it says in between, not negotiable. Many think, then nobody may pass it on. That's wrong. It can be passed on. But the next one never gets a better right than the one before him.
 > 5 C: "'NOT NEGOTIABLE' (s. 130): still transferable, but NO BETTER TITLE than the transferor"
 
-N035 · And, account payee only. This isn't in the Act at all. To whom does it speak?
+N035 · And, account payee only. This isn't in the Act at all. Which bank is meant by it?
 > 5 C: "'ACCOUNT PAYEE' → instruction to whom?" · H: 6 s
 
 N036 · To the bank that collects. Put it only into the account of the one whose name stands there.
@@ -134,7 +134,7 @@ N036 · To the bank that collects. Put it only into the account of the one whose
 
 ## The picture travels
 
-N037 · Cheques from other banks no longer travel today. Only their picture does. The Cheque Truncation System, C-T-S.
+N037 · Cheques from other banks no longer travel today. Only their image does. The Cheque Truncation System, C-T-S.
 > 6 C: "CHEQUE TRUNCATION SYSTEM (CTS): electronic image instead of paper"
 
 N038 · Formerly it took until the next day. Since the fourth of October twenty twenty-five, it runs the whole day through. Continuous clearing.
@@ -155,10 +155,10 @@ N042 · And once it has said yes, and it has been settled? Can it change its min
 N043 · No. Finished is finished.
 > 6 C: "✗ FINAL"
 
-N044 · Where does the paper stay? With the bank that collected it. But if the picture smells of tampering, the paying bank may ask for the paper itself, and keep it once it has paid.
+N044 · Where does the paper stay? With the bank that collected it. But if the image smells of tampering, the paying bank may ask for the cheque itself, and keep it once it has paid.
 > 6 C: "Paper stays with the COLLECTING bank · suspicion → paying bank may demand the cheque (s. 64(2))"
 
-N045 · And the colours again, for it came four more times here. Three inks. Is it returned for that?
+N045 · And the colours again, for it came four more times here. A cheque is written in three different inks. Is it returned for that?
 > 6 C: "3 inks → dishonoured under CTS?" · H: 4 s
 
 N046 · No. Only corrections are not allowed. Best take ink that doesn't fade.
@@ -176,7 +176,7 @@ N048 · Question one. An order cheque. The signature of the payee on the back wa
 N049 · Protected.
 > 7 C: "✓ s. 85(1)"
 
-N050 · Question two. The signature of the customer was false, but masterly.
+N050 · Question two. The signature of the customer was false, but very well done.
 > 7 C: "2. Forged DRAWER'S signature, very well done?" · H: 5 s
 
 N051 · Not protected.
@@ -246,7 +246,7 @@ N070 · Since the fourth of October twenty twenty-five.
 ## Front or back?
 
 N071 · Look away from the screen. Four umbrellas over the paying bank. Say what each is for.
-> 9 C: "4 protections of the paying banker?" · H: 13 s
+> 9 C: "4 protections of the paying banker?" · H: 20 s
 
 N072 · False signature on the back of an order cheque. Bearer stays bearer. The draft. And the hidden change.
 > 9 M: "Must pay: s. 31 | due course: s. 10 | ✓ 85(1) forged indorsement · 85(2) bearer · 85A draft · 89 hidden alteration · 128 crossed | ✗ forged drawer's signature | crossing: 123 general, 124 special, 127 two banks refuse, 129 liable, 130 not negotiable | account payee → collecting bank | CTS: 9-3, 9-7, deemed approved, final"

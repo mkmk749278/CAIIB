@@ -1,6 +1,6 @@
-# A15 · "I Got a Four: Performance Appraisal" · CLASS EDITION (r1, with cue sheet)
+# A15 · "I Got a Four: Performance Appraisal" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 8 / 9 (r2); every point fixed
 - Syllabus: A4.12 — Performance appraisal: process, traditional and modern methods, errors.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Akash); see `story_A.md`. Case: Tadiandamol Commercial Bank, Virajpet (Kaveri, Bopanna).
@@ -35,7 +35,7 @@ N006 · Then you look at what she really did, and you compare it with the standa
 N007 · And then, please, you talk to her. That was the second hole in the old sheet. And last you do something about it, a training course, a pay rise, or a different post.
 > 2 C: "5. DISCUSS the result: feedback · 6. ACTION: training, reward, transfer, promotion"
 
-N008 · So what is an appraisal? You judge a person's work with a system, at regular times, and without favour. How she does her present job, and what else is in her.
+N008 · So what is an appraisal? You judge a person's work with a system, at regular times, and without favour. How she does her present job, and what future potential she has.
 > 2 C: "FLIPPO: systematic, periodic, impartial rating of excellence in the PRESENT job and POTENTIAL for a better one"
 
 N009 · Mind the word, her work. Not whether you like her.
@@ -155,13 +155,13 @@ N042 · And if you do it twice? Once now, then you help her for half a year, and
 N043 · It is very good for learning. It is dangerous for the pay. If my bonus hangs on your marks, and yours on mine, we will be very polite with each other.
 > 6 C: "Best for DEVELOPMENT · for pay or promotion: controversial (tactical marks, role conflict, inflated self-rating, anonymity)"
 
-N044 · The assessment centre you know already, two days, several assessors, a basket full of letters. And there is the psychological appraisal, where a psychologist talks to her and gives her tests. He does not ask what she did. He asks what she could become.
+N044 · The assessment centre you know already. For two days several assessors watch people at pretend office work, like a basket full of letters. And there is the psychological appraisal, where a psychologist talks to her and gives her tests. He does not ask what she did. He asks what she could become.
 > 6 C: "ASSESSMENT CENTRE: several assessors, in-basket, role plays · PSYCHOLOGICAL APPRAISAL: by psychologists → both look at FUTURE POTENTIAL"
 
-N045 · One can even do sums with people. What does she cost us, with the search and the training? And what does she bring us? This is human resource accounting.
+N045 · You can even measure employees in money terms. What does she cost us, with the search and the training? And what does she bring us? This is human resource accounting.
 > 6 C: "HUMAN RESOURCE ACCOUNTING: COST of an employee vs her CONTRIBUTION in money"
 
-N046 · And the balanced scorecard looks at the whole house. Not only the profit, but also the customers, the work inside, and whether people learn. Kaplan and Norton.
+N046 · And the balanced scorecard looks at the whole organisation. Not only the profit, but also the customers, the work inside, and whether people learn. Kaplan and Norton.
 > 6 C: "BALANCED SCORECARD (KAPLAN and NORTON): financial + customer, internal process, learning measures"
 
 N047 · And now one that does not exist. Again and again they put it between the others. Self-evaluation, assessment by colleagues, three hundred and sixty degrees, proactive appraisal. Which one is no method?
@@ -203,7 +203,7 @@ N057 · The halo effect.
 
 ## One more sum, about the chair
 
-N058 · There is a sum which often stands next to appraisal in the paper. And now something that is often mixed up with appraisal, job evaluation. It is not about the person. It is about the job. What is this job worth?
+N058 · Now something that often stands next to appraisal in the paper, and gets mixed up with it. Job evaluation. It also brings a sum. It is not about the person. It is about the job. What is this job worth?
 > 8 C: "JOB EVALUATION: values the JOB, not the person"
 
 N059 · In factor comparison, you take the job apart into five parts. The skill, the mental effort and the physical effort, the responsibility, and the working conditions, so heat and dust. Each part gets a price in rupees. And then you simply add.

@@ -1,6 +1,6 @@
-# A10 · "The Empty Line: Nomination, and Who Gets the Money" · CLASS EDITION (r1, with cue sheet)
+# A10 · "The Empty Line: Nomination, and Who Gets the Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r2 clarity 9, flow 9, exam 9; every point fixed
 - Syllabus: A3.3 — Nomination.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), and Seethamma; see `story_A.md`. Case: Manjira Commercial Bank, Bidar (Rekha, Sudhakar).
@@ -53,7 +53,7 @@ N011 · For many years there was exactly one line, and one name. Venkatesh or Va
 N012 · That is asked in nearly every exam now, simply as a number. Four. And if an old key says one, you know from when it is.
 > 3 C: "Maximum number of nominees: 4 (old key: 1)"
 
-N013 · The other parts of the amending Act of twenty twenty-five began on another day, on the first of August. And the nomination began on the first of November. They like to exchange the two.
+N013 · The other parts of the amending Act of twenty twenty-five began on another day, on the first of August. And the nomination began on the first of November. They like to mix up the two.
 > 3 C: "1 August 2025: other parts (directors, substantial interest) · 1 November 2025: NOMINATION"
 
 N014 · Now how do you put four names on it? There are two ways, and the whole class hangs on them. The first way is called simultaneous, all at the same time. Vanaja gets sixty per cent, and Venkatesh forty.
@@ -159,7 +159,7 @@ N043 · A locker, with the queue, first the wife, and then the son. And a parcel
 > 7 C: "Locker: successive: wife → son · Safe custody: niece, 9; uncle appointed to receive"
 
 N044 · Question one. How much does the friend receive?
-> 7 C: "1. Friend: 20% of ₹8,00,000 = ?" · H: 7 s
+> 7 C: "1. Friend: 20% of ₹8,00,000 = ?" · H: 9 s
 
 N045 · One lakh sixty thousand.
 > 7 C: "8,00,000 × 20% = ₹1,60,000"
@@ -212,7 +212,7 @@ N059 · Three. Can a temple trust be a nominee for a deposit?
 N060 · No. Only individuals.
 > 8 C: "Individuals only"
 
-N061 · Four. Four names for a savings account, all at once, but without per cent. Is the form in order?
+N061 · Four. Four names for a savings account, all at once, without percentage shares. Is the form in order?
 > 8 C: "Q4. 4 names, simultaneous, no shares → in order?" · H: 5 s
 
 N062 · No. Each one needs a share, and together a hundred.

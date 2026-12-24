@@ -35,7 +35,7 @@ N006 · Shailaja sells tools. They go well when it rains. If she now builds some
 N007 · It gets smaller. Even if the project alone is rather wild.
 > 2 C: "↓ NATURAL HEDGE: negative or low correlation"
 
-N008 · And if everything rises and falls together, plus one?
+N008 · And if everything rises and falls together, plus one? How much of the swing goes away?
 > 2 C: "Correlation +1 → benefit of diversification?" · H: 5 s
 
 N009 · None at all.
@@ -59,10 +59,10 @@ N013 · Yes. More.
 N014 · Now to what one can do. Avoid all risk? Then one would also have no profit. But one can give parts of it to others.
 > 3 C: "MANAGE risk: reduce, TRANSFER, SHARE, hedge · ✗ not eliminate all"
 
-N015 · The builder of the hall might ask for more later. So one signs a price that doesn't change.
+N015 · The builder of the hall might ask for more later, a cost overrun. So one signs a price that doesn't change.
 > 3 C: "FIXED-PRICE (turnkey) contract → cost overrun goes to the CONTRACTOR"
 
-N016 · The copper gets dear, the dollar rises. Against that there are forwards, futures, options and swaps.
+N016 · The copper gets costlier, the dollar rises. Against that there are forwards, futures, options and swaps.
 > 3 C: "HEDGING: FORWARDS, FUTURES, OPTIONS, SWAPS → exchange rate, interest, commodity price"
 
 N017 · A forward fixes both sides, also the good one. And which one leaves you the good side?
@@ -104,11 +104,11 @@ N027 · Can the third piece also be negative?
 N028 · Yes. If the project is safer than the firm itself.
 > 4 C: "✓ project SAFER than the firm"
 
-N029 · Now one from the exam. The safe rate is seven, the premium five. A thousand lakh go out, three hundred fifty come in each year, four years. What's the rate?
+N029 · Now one from the exam. The safe rate is seven, the premium five. A thousand lakh goes out, and three hundred fifty comes in each year, for four years. What's the rate?
 > 4 C: "Rf 7% + premium 5% = ? · outlay 1,000 · 350 a year × 4" · H: 5 s
 
 N030 · Twelve. One rupee a year for four years is worth three point zero three seven three at twelve per cent. So?
-> 4 C: "350 × 3.0373 − 1,000 = ?" · H: 12 s
+> 4 C: "350 × 3.0373 − 1,000 = ?" · H: 16 s
 
 N031 · Sixty-three. Take it.
 > 4 B: "1,063.06 − 1,000 = +₹63.06 lakh"
@@ -156,9 +156,9 @@ N044 · So let's calculate. A hundred each year, for three years. Coefficients z
 > 5 C: "100 × 0.9 · × 0.8 · × 0.7 → 90, 80, 70 · at 10%"
 
 N045 · Ninety divided by one point one. Eighty by one point two one. Seventy by one point three three one. Together?
-> 5 C: "90 ÷ 1.1 + 80 ÷ 1.21 + 70 ÷ 1.331 = ?" · H: 20 s
+> 5 C: "90 ÷ 1.1 + 80 ÷ 1.21 + 70 ÷ 1.331 = ?" · H: 28 s
 
-N046 · Two hundred and point five. If it costs a hundred and eighty, twenty are left.
+N046 · Two hundred point five. If it costs a hundred and eighty, twenty are left.
 > 5 B: "81.82 + 66.12 + 52.59 = 200.53 · − 180 = +20.53"
 
 N047 · If a question says, you are now one hundred per cent sure of what you get, which method is meant?
@@ -185,8 +185,8 @@ N052 · Which one is finer in theory?
 N053 · The certainty equivalent. It keeps time and risk apart. But who can say whether it's zero point eight or zero point seven? That's why in practice most people take the rate.
 > 6 C: "CERTAINTY EQUIVALENT: time (Rf) separate from risk (α) · weakness: α is SUBJECTIVE → RADR more used"
 
-N054 · Both can even come out the same. Safe rate five, high rate twenty. What coefficient fits for the first year?
-> 6 C: "α = ( 1.05 ÷ 1.20 ) = ?" · H: 8 s
+N054 · Both can even come out the same. One divides one plus the safe rate by one plus the high rate. Safe rate five, high rate twenty. What coefficient fits for the first year?
+> 6 C: "α = ( 1.05 ÷ 1.20 ) = ?" · H: 11 s
 
 N055 · Zero point eight seven five. For the second year one multiplies it by itself.
 > 6 B: "1.05 ÷ 1.20 = 0.875 · year 2: 0.875² = 0.766"
@@ -194,7 +194,7 @@ N055 · Zero point eight seven five. For the second year one multiplies it by it
 
 ## What firms really do
 
-N056 · Now look into the real offices. Hillier? Ten thousand dice? Seldom. They want their money back fast. They guess a bit low. They look at what happens if the price falls.
+N056 · Now look into the real offices. Hillier's formula? Ten thousand trials on a computer? Seldom. They want their money back fast. They guess a bit low. They look at what happens if the price falls.
 > 7 C: "PRACTICE: short PAYBACK · CONSERVATIVE estimates · SENSITIVITY · RADR"
 
 N057 · A new drill for twenty thousand rupees. What do they look at?

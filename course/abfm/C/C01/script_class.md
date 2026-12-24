@@ -69,7 +69,7 @@ N016 · One. A valuation made with numbers is objective.
 N017 · No. Behind each number stands somebody who guessed it. And he often knows already what should come out.
 > 3 C: "✗ inputs are SUBJECTIVE, the analyst has a BIAS"
 
-N018 · Two. A good valuation from the spring still holds in winter.
+N018 · Two. A good valuation from six months ago still holds today.
 > 3 C: "2. A good valuation is timeless?" · H: 5 s
 
 N019 · No. A new competitor, higher interest rates, and it's old.
@@ -159,13 +159,13 @@ N043 · To anybody. Two who don't know each other, both willing, nobody in a hur
 N044 · Between exactly these two, you and Rohini, with what each of you has from it. That's the equitable value.
 > 6 C: "EQUITABLE VALUE: between two IDENTIFIED parties"
 
-N045 · Only to you, Nazeer, with your plans. How is that called?
+N045 · Only to you, Nazeer, with your plans. Have a guess. What is that called?
 > 6 C: "Value to ONE particular owner → ?" · H: 5 s
 
 N046 · Investment value. Or simply worth.
 > 6 C: "INVESTMENT VALUE ('worth')"
 
-N047 · And if your lorries and her nuts together bring more than each alone? Then something extra comes into being. Synergistic value.
+N047 · And if your lorries and her nuts together bring more than each alone? Then there's something extra. Synergistic value.
 > 6 C: "SYNERGISTIC VALUE: together more than the sum"
 
 N048 · And if everything has to be sold off piece by piece?
@@ -174,10 +174,10 @@ N048 · And if everything has to be sold off piece by piece?
 N049 · Liquidation value.
 > 6 C: "LIQUIDATION VALUE"
 
-N050 · Then there's a word that means two different things. Fair value. In the Indian accounting standard one hundred thirteen it's the price one would get for a thing today, in an orderly sale in the market.
+N050 · Then there's a word that means two different things. Fair value. In the Indian accounting standard, Ind A-S one hundred thirteen, it's the price one would get for a thing today, in an orderly sale in the market.
 > 6 C: "FAIR VALUE (Ind AS 113): EXIT PRICE in an ORDERLY transaction between MARKET PARTICIPANTS"
 
-N051 · There are three levels for how good the proof is. A price from the exchange for exactly this thing. Then something similar that one can observe. And then?
+N051 · There are three levels for how good the proof is. A price from the exchange for exactly this thing. Then something similar that one can observe. Have a guess. What is left for the third level?
 > 6 C: "LEVEL 1 quoted price · LEVEL 2 observable inputs · LEVEL 3 → ?" · H: 5 s
 
 N052 · Own estimates, which nobody can observe.
@@ -195,7 +195,7 @@ N055 · Fifty.
 
 ## One company, three numbers
 
-N056 · Before Padmini shows what she has for Kudla, let's take a firm out of the exercise book. We walk all three roads.
+N056 · Before Padmini shows what she has for Rohini, let's take a firm out of the exercise book. We walk all three roads.
 > 7 C: "Exercise firm (₹ crore): assets 800 · liabilities 300 · EBITDA 100 · net debt 200"
 
 N057 · First cost. Assets eight hundred, liabilities three hundred.
@@ -210,8 +210,8 @@ N059 · Then the market. Similar firms are sold at eight times their operating p
 N060 · Six hundred for the owners.
 > 7 B: "800 − 200 = 600"
 
-N061 · Then income. Next year seventy-two of cash, growing four per cent for ever. One wants twelve per cent.
-> 7 C: "INCOME: 72 ÷ ( 12% − 4% ) − net debt 200 = ?" · H: 14 s
+N061 · Then income. Next year seventy-two of cash for the whole firm, growing four per cent for ever. One wants twelve per cent. And from the result the same two hundred of debt come off.
+> 7 C: "INCOME: 72 ÷ ( 12% − 4% ) − net debt 200 = ?" · H: 18 s
 
 N062 · Seven hundred.
 > 7 B: "72 ÷ 0.08 = 900 · − 200 = 700"
@@ -228,19 +228,19 @@ N065 · And what does one tell the client? Not one number, but a range. One lays
 
 ## Two sides of one sheet
 
-N066 · Another sum comes from the balance sheet, and it's easy marks. One firm, three ways. Total assets six hundred. Current liabilities one hundred.
+N066 · Another sum comes from the balance sheet, and it's easy marks. One firm, three ways. First the asset-liability approach. Total assets six hundred. Current liabilities one hundred.
 > 8 C: "ASSET-LIABILITY approach: 600 − 100 = ? (₹ crore)" · H: 5 s
 
 N067 · Five hundred.
 > 8 B: "500"
 
-N068 · Now from the other side. Who has a claim on it? Share capital fifty. Reserves one hundred fifty. Secured loans two hundred. Unsecured one hundred.
+N068 · Now from the other side, the investor claim approach. Who has a claim on it? Share capital fifty. Reserves one hundred fifty. Secured loans two hundred. Unsecured one hundred.
 > 8 C: "INVESTOR CLAIM approach: 50 + 150 + 200 + 100 = ?" · H: 8 s
 
 N069 · Again five hundred. That's no accident. A balance sheet always has two equal sides.
 > 8 B: "500 = 500 ✓ both from the BOOKS"
 
-N070 · And the third one takes prices from the market. All shares together three hundred eighty, the debt two hundred ninety.
+N070 · And the third one, the stock and debt approach, takes prices from the market. All shares together three hundred eighty, the debt two hundred ninety.
 > 8 C: "STOCK AND DEBT approach: 380 + 290 = ?" · H: 6 s
 
 N071 · Six hundred seventy.
@@ -294,7 +294,7 @@ N085 · What the owners' own money costs.
 
 ## Case: Jamalabad Biscuits
 
-N086 · Five marks from below the rock. Radhamani wants to sell her biscuit factory. Savio, her son-in-law, thinks he can calculate. All numbers in crore.
+N086 · Five marks from below the rock. Radhamani wants to sell her biscuit factory. Savio, her son-in-law, thinks he can calculate. All numbers in crore. Total assets ninety, current liabilities fifteen. Share capital ten, reserves twenty-five. And two loans, thirty secured and ten unsecured.
 > 10 C: "Case · Jamalabad Biscuits · Radhamani, Savio (₹ crore) · total assets 90 · current liabilities 15 · share capital 10 · reserves 25 · secured loans 30 · unsecured loans 10"
 
 N087 · Question one. The asset-liability approach?
@@ -304,7 +304,7 @@ N088 · Seventy-five.
 > 10 B: "75"
 
 N089 · Question two. The investor claim approach?
-> 10 C: "2. 10 + 25 + 30 + 10 = ?" · H: 7 s
+> 10 C: "2. 10 + 25 + 30 + 10 = ?" · H: 9 s
 
 N090 · Also seventy-five.
 > 10 B: "75 ✓"

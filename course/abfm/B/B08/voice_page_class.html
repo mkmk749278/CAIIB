@@ -1,0 +1,150 @@
+<title>B08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Where does this number come from? + Tomorrow, some years, and far away + Fifty days without money + How does one guess? + Can growth make you poor? + Who fills in the budget? + Case: Lakkavalli Cartons + Six guesses that are none + The question mark (N001–N074)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N074", "text": "Eight crore, says Shailaja. I simply know it. Dattatreya takes a clean sheet, writes the eight on top, and next to it a very large question mark. All sums of the last class hang on this eight. If it's wrong, everything below it is wrong too. So today we learn how to forecast decently. And if you put next year's figures into a balance sheet and a profit and loss account, as if they had already happened, then it's called pro forma. For how far ahead does one look? Up to one year, that's short. One to five years, medium. More than five, long. What can the short look do that the others can't? It is the most accurate. You see early when the cash gets low, and you can go to the bank before it burns. The medium look was asked too. Its advantage? Machines and loan instalments run over some years, so you can lay them side by side. And it is still fairly reliable. The long one is for new factories and for the big question where the company wants to go. But it is the most uncertain. A list of money coming in and going out, for the next ninety days. What is it good for, a new factory or this quarter's liquidity? Liquidity. It shows how much money is missing in the short term. In the short term, everything is about one question. How long is Shailaja's money on its way? She buys steel, and it lies in the store for forty days. Then she sells the tools, and the dealer pays after thirty-five days. But she herself pays the steel dealer only after twenty-five. So forty, plus thirty-five, minus twenty-five. Fifty days. For fifty days her own money is out. The cash conversion cycle. The shorter, the less she must borrow. Now you. Stock sixty days, customers thirty, suppliers forty-five. Forty-five days. And from which money does she pay for all this? There's a simple rule, like with shoes and a house. What you need for a season, you pay with short money. What stays for years, with long money. The matching principle, or hedging. Whoever buys a machine with a loan for ninety days will get a phone call on day ninety. Now, how do we forecast sales? Dattatreya takes the last three months. Four hundred hand pumps, then four hundred and sixty, then five hundred and twenty. How many next month? The simplest way is the average. All three together by three. Four hundred and sixty. Why moving? Because next month the oldest one drops out, and the newest comes in. But look at the row. It climbs. Isn't the last month more important than the first? Then give it more weight. A half to the last, three tenths to the middle one, two tenths to the oldest. Two hundred and sixty, plus one hundred and thirty-eight, plus eighty. Four hundred and seventy-eight. Now you, both of them. Two hundred, two hundred and sixty, two hundred and ninety. The same weights. The average is two hundred and fifty. With weights, two hundred and sixty-three. What does the average do well? It smooths out the chance ups and downs. And what does it do badly? If sales climb, it always limps behind. There are two other tools. Regression draws a line through the points. And the percentage of sales says, if sales grow by a tenth, stock and dealers' debts grow by a tenth as well. Now something that surprises Shailaja. She wants to grow from sixty to sixty-eight crore. And precisely because of this she'll be short of money, even without the machine. More pumps, more steel in the store, more dealers who pay later. Of sixty crore, forty-five are always stuck in such things. That's seventy-five paise for each rupee of sales. A part of it her suppliers carry, for she pays them later. Ten paise per rupee. And a part she earns herself. Ten per cent of the new sales, six point eight. She keeps half of it, three point four. Now with eight crore more of sales. Times seventy-five paise is six. Times ten paise is zero point eight. So six, minus zero point eight, minus three point four. One point eight crore are missing. Additional funds needed, AFN. Two traps. The profit is taken from the new sales, not from the old ones. And a bank loan doesn't belong to the suppliers' credit, for it doesn't grow by itself. Now you. Sales rise from two hundred to two hundred and forty lakh. Assets are half of the sales, suppliers fifteen per cent. Margin five per cent, and sixty per cent of it is kept. Twenty, minus six, minus seven point two. Six point eight lakh. Growing too fast with too little money has a name of its own. Overtrading. The profit is there, and the cash box is empty. Now the figures must go into a budget. The sales budget always comes first. In some companies it goes top-down. The boss says, this much and no more, and it is passed down from step to step. That keeps the total firmly in hand. But perhaps he doesn't know what a weld costs. The other way is bottom-up. It begins below. Each little job, how many hours, how much material, and then everything is added up. More accurate, but everybody hides a small cushion in it. And how do you begin each year? Most take last year, and put five per cent on top. An incremental budget. All old nonsense stays in it. Or you begin at zero. Each department must explain each rupee as if there had never been a last year. Zero-based budgeting. And in the middle of the year, eleven hundred pumps are made instead of a thousand. Of course more steel is used. If you compare that with the old budget, it looks like waste. So one adapts the budget to what was really made. The flexible budget. Only then can you see who really wasted something. Every rupee from zero, like the first time. Which budget? Zero-based. Five marks from below the Bhadra dam. Nirmala makes cardboard boxes. Zubair from the bank sits beside her. In the last three months she sold ninety, one hundred and twenty, and one hundred and fifty thousand boxes. Her stock lies for fifty days, customers pay after forty, and she pays after thirty. Question one. The simple moving average? A hundred and twenty thousand. Question two. With weights, five tenths for the newest, three, and two? Seventy-five, thirty-six, eighteen. One hundred and twenty-nine thousand. Question three. The cash conversion cycle? Sixty days. Question four. For the festival season she needs double the stock for two months. From short money or from long money? Short. The matching principle. Question five. Next year she needs twelve lakh more assets. Suppliers carry three, and she keeps four from the profit. What is missing? Five lakh. You don't need to guess here, you know it. One. Which budget comes first of all in a forecast? Sales. Two. Medium term, how many years? One to five. Three. Which month gets the highest weight? The newest. Four. Stock plus customers minus suppliers, in days? The cash conversion cycle. Five. Who puts padding into the budget, those above or those below? Those below. Six. Profitable, growing fast, and no cash. What's this? Overtrading. Look away from the screen. Growth costs money. Which three things stand in the sum of the additional funds? The new assets, minus what the suppliers carry, minus the profit that is kept. Take your own electricity bill of three months, and guess the next one twice. Once simply, and once with weights. Dattatreya has rubbed out the question mark. In its place stands a seven, a point, and a nine. So I was nearly right, says Shailaja. Nearly, he says. And now I'd like to know how much steel you need in June. June, she asks? The day when you have the most orders and the least money."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

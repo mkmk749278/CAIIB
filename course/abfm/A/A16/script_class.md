@@ -1,6 +1,6 @@
-# A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (r2, with cue sheet)
+# A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A5.1, A5.2, A5.3, A5.6, A5.7 — Directing: nature, importance, elements; communication; supervision.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Brahmagiri Commercial Bank, Ponnampet (Lalitha, Thimmaiah).
@@ -134,7 +134,7 @@ N035 · Intra is inside you, intrapersonal. Inter is between us, interpersonal. 
 N036 · On the chart on Harsha's wall there are lines. What travels along them is formal. Orders go down, downward communication. Reports go up, upward communication. And from Shilpa to her colleague in Dharwad it goes sideways.
 > 6 C: "FORMAL: DOWNWARD (orders) · UPWARD (reports, requests) · HORIZONTAL / LATERAL (same level)"
 
-N037 · There are five patterns for it. In the chain, each one tells the next. In the wheel, everything runs through the boss in the middle. In the circle, you may talk only to your two neighbours, and that takes long.
+N037 · There are five patterns for it. In the chain, each one tells the next. In the wheel, everything runs through the boss in the middle. In the circle, you may talk only to your two neighbours, and that takes a long time.
 > 6 C: "5 FORMAL NETWORKS: SINGLE CHAIN · WHEEL (all through the superior) · CIRCULAR (only neighbours, slow) …"
 
 N038 · In the free flow everybody talks with everybody. And in the last one, the inverted V, you may also go to the boss of your boss, for certain things.
@@ -143,7 +143,7 @@ N038 · In the free flow everybody talks with everybody. And in the last one, th
 N039 · And the other way runs past the tea corner. No line, very fast, in all directions. The grapevine. Half of it is wrong. But a clever manager listens, because he hears there what people are afraid of.
 > 6 C: "INFORMAL: GRAPEVINE · fast, all directions · rumours + useful signals"
 
-N040 · This one has four patterns too. One tells the next, like a string. Or one tells everybody, that is gossip. Or somebody tells whoever comes by, by chance.
+N040 · This one has four patterns too. One tells the next, like a single strand. Or one tells everybody, that is gossip. Or somebody tells whoever comes by, by chance, and that is probability.
 > 6 C: "4 GRAPEVINE NETWORKS: SINGLE STRAND · GOSSIP (one tells all) · PROBABILITY (random) …"
 
 N041 · And the fourth is the most common one. You tell two people whom you trust. And each of them has two more. Cluster.
@@ -209,7 +209,7 @@ N058 · In the hidden one.
 
 ## Case: Brahmagiri Commercial Bank, Ponnampet
 
-N059 · Now five marks from Ponnampet. The Brahmagiri Commercial Bank wants all branches to open at nine from Monday on. Lalitha, the general manager, tells it to her deputy by phone. He tells the regional head, and he tells Thimmaiah, the manager in Ponnampet.
+N059 · Now five marks from Ponnampet. The Brahmagiri Commercial Bank wants all branches to open at nine from Monday onwards. Lalitha, the general manager, tells it to her deputy by phone. He tells the regional head, and he tells Thimmaiah, the manager in Ponnampet.
 > 9 C: "Case · Brahmagiri Commercial Bank, Ponnampet · 'Open at 9 from Monday' · Lalitha → deputy → regional head → Thimmaiah · by phone"
 
 N060 · Thimmaiah has understood, from next month. On Monday, customers stand before a closed door. But the driver of the cash van had known the right day all along, from two friends.

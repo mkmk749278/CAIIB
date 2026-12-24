@@ -38,7 +38,7 @@ N007 · The fixed cost altogether stays the same. But per pump? If more pumps ar
 N008 · It falls. And the variable cost per pump stays as it is.
 > 2 C: "fixed per unit ↓ · variable per unit CONSTANT"
 
-N009 · That's why a new product looks so dear at the beginning. Few pieces carry the whole rent. And still one keeps the price low, so that people try it at all.
+N009 · That's why a new product looks so costly at the beginning. Few pieces carry the whole rent. And still one keeps the price low, so that people try it at all.
 > 2 C: "LAUNCH: low volume → HIGH cost per unit, price kept affordable"
 
 N010 · How much of each rupee is left, as a percentage? Four thousand of ten thousand.
@@ -134,10 +134,10 @@ N036 · Three thousand six hundred. And the five thousand two hundred? That was 
 N037 · Shailaja wants to play. I'll take eleven thousand for it. Where's the point then?
 > 5 C: "Price 11,000 → contribution 5,000 → 20,00,000 ÷ 5,000 = ?" · H: 9 s
 
-N038 · At four hundred. Dearer pump, earlier safe. If anybody still buys it.
+N038 · At four hundred. Costlier pump, earlier safe. If anybody still buys it.
 > 5 B: "400 pumps · price ↑ → break-even ↓"
 
-N039 · And if the steel rises, so that one pump costs seven and a half thousand?
+N039 · Back to ten thousand rupees. And if the steel rises, so that one pump costs seven and a half thousand?
 > 5 C: "Variable 7,500 → contribution 2,500 → ?" · H: 9 s
 
 N040 · Eight hundred.
@@ -173,7 +173,7 @@ N048 · Eight hundred pumps.
 N049 · And if she wants the twelve after tax? Tax is twenty-five per cent. May one simply put in twelve?
 > 6 C: "₹12 lakh AFTER tax at 25% → use 12?" · H: 5 s
 
-N050 · No. First back to the time before the tax. Twelve divided by zero point seven five.
+N050 · No. First bring it back to before tax. Twelve divided by zero point seven five.
 > 6 C: "12 ÷ 0.75 = ? · then ( 20 + ? ) ÷ 4,000" · H: 15 s
 
 N051 · Sixteen. And that makes nine hundred pumps.
@@ -212,7 +212,7 @@ N060 · From the paper. Sales twenty lakh, break-even at fourteen. In per cent?
 N061 · Thirty.
 > 7 B: "( 20 − 14 ) ÷ 20 = 30% · ✗ ÷ 14"
 
-N062 · And turned upside down, one gets something you know from the lever class. One divided by zero point three seven five.
+N062 · And turned upside down, one gets something you know from the lever class, the operating leverage. One divided by zero point three seven five.
 > 7 C: "1 ÷ 0.375 = 2.67 = degree of OPERATING LEVERAGE"
 
 N063 · A small margin of safety, a big lever. And a big risk.
@@ -233,7 +233,7 @@ N066 · If people suddenly buy more hand pumps and fewer solar pumps, the same s
 N067 · It rises. Though the sales are the same.
 > 8 C: "↑"
 
-N068 · A bad season. Only a hundred and fifty pumps. Shut the hall for the season? If it's shut, one saves eight of the twenty lakh. The rest runs on.
+N068 · A bad season. Only a hundred and fifty pumps. Shut the hall for the season? If it's shut, one saves eight of the twenty lakh. The rest runs on. Each pump brings four thousand. How many pumps bring as much as shutting saves?
 > 8 C: "AVOIDABLE fixed cost ₹8 lakh → SHUT-DOWN POINT = 8,00,000 ÷ 4,000 = ?" · H: 9 s
 
 N069 · Two hundred pumps. Below that, shutting is cheaper. With a hundred and fifty, shut it.
@@ -242,7 +242,7 @@ N069 · Two hundred pumps. Below that, shutting is cheaper. With a hundred and f
 N070 · With three hundred pumps one makes a loss as well. Shut it then too?
 > 8 C: "300 pumps: below break-even, above shut-down → close?" · H: 6 s
 
-N071 · No. Every pump still brings more than what closing would save.
+N071 · No. No. Together they still bring more than what closing would save.
 > 8 C: "✗ keep running: contribution > avoidable fixed cost"
 
 N072 · And a new machine? It costs twelve lakh more a year. But then each pump costs fifteen hundred less. From how many pumps on is it worth it?

@@ -1,6 +1,6 @@
-# B03 · "One Price for All the Money: Newer Ways and the WACC" · CLASS EDITION (r1, with cue sheet)
+# B03 · "One Price for All the Money: Newer Ways and the WACC" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8 / 9 (r1); every point fixed
 - Syllabus: B1.6 — Sources of finance: other methods of financing and alternative financing strategies; weighted average cost of capital.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Hoysala Coir, Tiptur (Bharati, Samuel).
@@ -18,7 +18,7 @@ N001 · Shailaja has invited them to lunch, and in the little hotel by the bus s
 N002 · We have had shares, our own profit, preference shares, loans and debentures. Those are the five dishes everybody knows. But below them there are others, and the exam asks for their names.
 > 1 C: "Known: equity · internal accruals · preference · term loan · debentures · today: ALTERNATIVE FINANCING"
 
-N003 · And at the end comes the bill. If you take from everything a little, what does all this money cost together? That's the W-A-C-C, and it came six times.
+N003 · And at the end comes the bill. If you take a little from each, what does all this money cost together? That's the W-A-C-C, and it came six times.
 > 1 C: "+ WACC: one price for all the money together"
 
 
@@ -36,7 +36,7 @@ N006 · Something between loan and share is mezzanine finance. Mezzanine is the 
 N007 · If a company has a poor rating, its bonds must pay a lot. High-yield bonds. Some say junk.
 > 2 C: "HIGH-YIELD ('JUNK') BONDS: rating below investment grade → HIGHER coupon"
 
-N008 · Has Shailaja customers who pay by instalments? Then she can bundle these claims and sell them. She gets the money today. Securitisation.
+N008 · Does Shailaja have customers who pay by instalments? Then she can bundle these claims and sell them. She gets the money today. Securitisation.
 > 2 C: "SECURITISATION: future receipts bundled and sold today"
 
 N009 · She needn't buy a machine at all, she can rent it. Leasing. And there is money from people who take a share of a young company and help run it. Venture capital. If the company is already grown up, private equity.
@@ -81,7 +81,7 @@ N019 · For how long? Three years on average at least. A manufacturer like Varad
 N020 · And there are things for which it's forbidden. Chit funds, Nidhi companies, dealing in land, farmhouses.
 > 4 C: "✗ chit funds · ✗ Nidhi · ✗ real estate business, farmhouses · ✗ repaying a bad rupee loan"
 
-N021 · But if the rupee falls, Shailaja must pay back more. That doesn't happen if the bond is in rupees and is only sold abroad. Then the foreigner carries the risk. This is a masala bond.
+N021 · But if the rupee falls, Varada must pay back more. That doesn't happen if the bond is in rupees and is only sold abroad. Then the foreigner carries the risk. This is a masala bond.
 > 4 C: "MASALA BOND: issued OVERSEAS, in RUPEES → currency risk with the INVESTOR"
 
 N022 · An Indian company sells bonds in London, and pays back in rupees. What is that called? Euro-dollar bond, or masala bond?
@@ -126,7 +126,7 @@ N032 · Together eleven point one per cent. This is the weighted average cost of
 N033 · Two mistakes are waiting here. Take the loan after tax, not before. And if both are given, weigh with the market values and not with the values in the books.
 > 6 C: "WACC = (E ÷ V) Ke + (P ÷ V) Kp + (D ÷ V) Kd (1 − t) · weights: MARKET values"
 
-N034 · Now you. Equity is half, at sixteen per cent. Preference is ten per cent, at eleven. Debt is forty per cent, at ten before tax. Tax thirty.
+N034 · Now you. Equity is half, at sixteen per cent. Preference is ten per cent, at eleven. Debt is forty per cent, at ten before tax, and tax is thirty per cent. What is the W-A-C-C?
 > 6 C: "E 50% at 16% · P 10% at 11% · D 40% at 10%, tax 30% → WACC?" · H: 26 s
 
 N035 · Eight, plus one point one, plus forty per cent of seven, two point eight. Eleven point nine per cent.
@@ -135,10 +135,10 @@ N035 · Eight, plus one point one, plus forty per cent of seven, two point eight
 N036 · Sometimes the cost of equity isn't given, but a beta. How strongly does this share swing with the market? Then you begin with safe Government paper, and add beta times the extra that the market pays.
 > 6 C: "CAPM: Ke = risk-free rate + BETA × (market return − risk-free rate)"
 
-N037 · Safe, six per cent. The market gives twelve. Beta one and a half. So six, plus one and a half times six. Fifteen per cent.
+N037 · Safe paper gives six per cent. The market gives twelve, so six more than that. Beta one and a half. So the safe six, plus one and a half times the extra six. Fifteen per cent. This method is the capital asset pricing model, in short CAPM.
 > 6 B: "6 + 1.5 × (12 − 6) = 6 + 9 = 15%"
 
-N038 · Then you go on as before. Sixty per cent equity at fifteen, forty per cent debt at nine before tax, tax thirty. What comes out?
+N038 · Then you go on as before. Sixty per cent equity at fifteen, forty per cent debt at nine before tax, tax thirty. What is the W-A-C-C?
 > 6 C: "E 60% at 15% · D 40% at 9%, tax 30% → WACC?" · H: 24 s
 
 N039 · Nine, plus forty per cent of six point three. Eleven point five two.
@@ -168,7 +168,7 @@ N045 · By this, one would have to borrow without end. But real companies can br
 N046 · So you weigh one against the other, the tax you save, and the fear you buy. Up to a point more debt is good, and from there on it is harmful. That is the trade-off theory.
 > 7 C: "TRADE-OFF THEORY: tax shield ↔ distress costs · OPTIMUM: where the next rupee of debt brings as much harm as gain"
 
-N047 · A car maker already has high loans. The finance chief sees that the danger now grows faster than the tax benefit. What should he do?
+N047 · A car maker already has high loans. The C-F-O sees that the danger now grows faster than the tax benefit. What should he do?
 > 7 C: "Distress cost now > tax benefit → ?" · H: 7 s
 
 N048 · Stop borrowing more.

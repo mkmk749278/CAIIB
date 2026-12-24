@@ -33,7 +33,7 @@ N005 · In which way is it like a loan? The fixed rate. And in which way like a 
 N006 · One more thing is like a share, and it costs money. The dividend comes out of the profit after tax. It doesn't save any tax, as interest does.
 > 2 C: "Preference dividend: paid AFTER tax · ✗ NOT tax-deductible"
 
-N007 · Fixed return, comes before equity, needn't be paid without a profit, and nobody new may vote. Which money is it?
+N007 · Fixed return, comes before equity, does not have to be paid if there is no profit, and nobody new gets a vote. Which money is it?
 > 2 C: "Fixed return · priority · no profit, no payment · no dilution → ?" · H: 6 s
 
 N008 · Preference shares.
@@ -63,7 +63,7 @@ N014 · Cumulative.
 
 ## He wants it back, one day
 
-N015 · And here is the big difference to equity. This money must go back. A preference share without an end is forbidden in India. Section fifty-five.
+N015 · And here is the big difference from equity. This money must go back. A preference share without an end is forbidden in India. Section fifty-five.
 > 4 C: "s. 55: IRREDEEMABLE preference shares are PROHIBITED"
 
 N016 · At the latest after twenty years. For roads, ports and power up to thirty, but then from the twenty-first year on, ten per cent must go back each year.
@@ -117,7 +117,7 @@ N029 · Tejas has waited long enough. Here I come in, he says, and opens his bag
 N030 · What do you want for it, asks Shailaja? The machine as security. And perhaps your land in addition. One thing for which we lend, one thing beside it.
 > 6 C: "Security: PRIMARY (the asset financed) + COLLATERAL (something more)"
 
-N031 · In the first year the pumps don't bring in anything yet. So she needn't pay back any principal then. A moratorium, one or two years. But the interest goes on.
+N031 · In the first year the pumps don't bring in anything yet. So she does not have to pay back any principal during that time. A moratorium, one or two years. But the interest goes on.
 > 6 C: "MORATORIUM: principal waits, INTEREST runs"
 
 N032 · And until the plant works, this interest is counted into the cost of the project. Only from then on does it stand in the profit and loss account.
@@ -129,13 +129,13 @@ N033 · And then there are our rules, says Tejas, and he becomes a little shorte
 N034 · And if Shailaja pays twelve per cent interest? Interest counts as a cost, so it saves tax. At twenty-five per cent tax, the loan really costs her nine.
 > 6 B: "After-tax cost of the loan = 12% × (1 − 0.25) = 9%"
 
-N035 · Compare it. New shares fourteen and a quarter, preference shares ten point six, and the loan nine. So why doesn't everybody borrow everything?
+N035 · Compare the three. New equity shares from earlier cost fourteen and a quarter, preference shares cost ten point six, and the loan costs nine. So why doesn't everybody borrow everything?
 > 6 C: "New equity 14.25% · preference 10.6% · term loan 9%"
 
-N036 · Because the bank wants its money also in a bad year. In a good one, a loan makes the profit per share jump. In a bad one it breaks the company's neck.
+N036 · Because the bank wants its money even in a bad year. In a good one, a loan makes the profit per share jump. In a bad one it breaks the company's neck.
 > 6 C: "Return on assets > interest → EPS rises · bad year → risk of BANKRUPTCY"
 
-N037 · In the paper stood four benefits of a term loan, and one was false. A company with heavy loans is always valued higher than one with few. You already hear it, the word always.
+N037 · In the exam, a question listed four benefits of a term loan, and one was false. A company with heavy loans is always valued higher than one with few. You already hear it, the word always.
 > 6 C: "✗ 'High borrowing is always rated better'"
 
 
@@ -144,10 +144,10 @@ N037 · In the paper stood four benefits of a term loan, and one was false. A co
 N038 · Before Tejas says yes, he must look at four things. Does the technology work? Will anybody buy the pumps? Do the figures fit? And can these people do it?
 > 7 C: "APPRAISAL: TECHNICAL · COMMERCIAL · FINANCIAL · MANAGERIAL"
 
-N039 · And for the figures there is one ratio that every credit officer dreams of at night. How often could she pay our instalment out of what comes in each year?
+N039 · And for the figures there is one ratio that every credit officer dreams of at night. The debt service coverage ratio, in short D-S-C-R. How often could she pay our instalment out of what comes in each year?
 > 7 C: "DEBT SERVICE COVERAGE RATIO (DSCR)"
 
-N040 · What comes in? Profit after tax, plus depreciation, plus the interest, for it was already taken off. Six, one, and zero point seven two. That is seven point seven two crore.
+N040 · What comes in? Profit after tax, plus depreciation, plus the interest, for it was already taken off. Together, seven point seven two crore.
 > 7 B: "Loan ₹6 crore at 12% → interest ₹0.72 crore · 6 + 1 + 0.72 = ₹7.72 crore"
 
 N041 · What must go out? The interest, and one fifth of the loan. Zero point seven two, and one point two. So it covers four times.
@@ -162,16 +162,16 @@ N043 · Seven by three and a half. Two.
 N044 · And don't confuse it with interest cover. There one only looks at the interest, and here also at the principal.
 > 7 C: "INTEREST COVER = EBIT ÷ interest · DSCR also counts PRINCIPAL"
 
-N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must hang on something outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
+N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must be linked to a benchmark outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
 > 7 C: "FLOATING loans to MICRO, SMALL, MEDIUM firms and retail: EXTERNAL BENCHMARK (repo...) · others: may be MCLR"
 
-N046 · A word from home loans came twice as well. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
+N046 · One word from home loans came twice as well. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
 > 7 C: "PRIME MORTGAGE: high credit score, strong history, low risk · ✗ subprime"
 
 
 ## The same instalment each month
 
-N047 · If she pays the same sum each month, we call it E-M-I. What is it? A loan of ten lakh, for one year, at twelve per cent.
+N047 · Now back to Shailaja. If she pays the same sum each month, we call it E-M-I. What is it? A loan of ten lakh, for one year, at twelve per cent.
 > 8 C: "EMI = P × r × (1 + r)ⁿ ÷ [(1 + r)ⁿ − 1]"
 
 N048 · Twelve per cent a year is one per cent a month. This is where most mistakes happen. First make months out of years.
@@ -180,14 +180,14 @@ N048 · Twelve per cent a year is one per cent a month. This is where most mista
 N049 · One point zero one, multiplied by itself for twelve months, is one point one two six eight. On the calculator, type it, press times, and then eleven times equals.
 > 8 B: "1.01 × then = 11 times → 1.126825"
 
-N050 · Ten lakh times one per cent is ten thousand. Times one point one two six eight, divided by zero point one two six eight. Eighty-eight thousand eight hundred and forty-nine rupees.
+N050 · Ten lakh times one per cent is ten thousand. Times one point one two six eight, and then divided by the same number less one, by zero point one two six eight. Eighty-eight thousand eight hundred and forty-nine rupees.
 > 8 B: "10,000 × 1.126825 ÷ 0.126825 = ₹88,849"
 
 N051 · And the other way round, what is a loan worth today, if you know the instalments? Then you multiply the instalment by the annuity factor. The paper mostly gives it to you.
 > 8 C: "VALUE OF A LOAN = instalment × annuity factor (present value)"
 
 N052 · Fifty thousand a year for three years. The factor for ten per cent is two point four eight seven. What is it worth today?
-> 8 C: "₹50,000 × 3 years · 10% · factor 2.487 → value today?" · H: 14 s
+> 8 C: "₹50,000 × 3 years · 10% · factor 2.487 → value today?" · H: 18 s
 
 N053 · One lakh twenty-four thousand three hundred and fifty.
 > 8 B: "50,000 × 2.487 = ₹1,24,350"
@@ -195,7 +195,7 @@ N053 · One lakh twenty-four thousand three hundred and fifty.
 
 ## When a loan changes its clothes
 
-N054 · Two things can become of a loan. First, it can become shares. If a company can no longer pay, the bank says, then I'll take a piece of you.
+N054 · Two other things can happen to a loan. First, it can become shares. If a company can no longer pay, the bank says, then I'll take a piece of you.
 > 9 C: "1. TERM LOAN → EQUITY SHARES"
 
 N055 · Is that allowed without asking the old shareholders first? Yes, if they agreed to it by special resolution when the loan was taken. Section sixty-two, sub-section three.
@@ -204,10 +204,10 @@ N055 · Is that allowed without asking the old shareholders first? Yes, if they 
 N056 · Second. A trader has a cash credit account. Year after year it is overdrawn, and the lower part never comes back. Then one cuts this part out and makes a loan with instalments of it. A working capital term loan.
 > 9 C: "2. WORKING CAPITAL TERM LOAN (WCTL): the irregular part of the CASH CREDIT → a loan with fixed instalments"
 
-N057 · Old notes write that it must be done within ninety days. This comes from circulars that no longer hold.
+N057 · Old notes write that it must be done within ninety days. This comes from older circulars that no longer apply.
 > 9 C: "✗ '90 days': old restructuring circulars"
 
-N058 · And what holds today, if a big company doesn't pay? The banks look at it together for thirty days. Whoever has three quarters of the money and sixty per cent of the lenders decides for all.
+N058 · And what applies today, if a big company doesn't pay? The banks look at it together for thirty days. Whoever has three quarters of the money and sixty per cent of the lenders decides for all.
 > 9 C: "STRESSED ASSETS Directions, 2025: REVIEW PERIOD 30 days · agreement binds all: 75% by VALUE + 60% by NUMBER"
 
 N059 · From fifteen hundred crore on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. And after a year, another fifteen.
@@ -235,7 +235,7 @@ N065 · Yes, on everything. Two years are full.
 > 10 C: "✓ s. 47(2), all resolutions"
 
 N066 · Question three. What does the loan cost after tax?
-> 10 C: "3. 11% · tax 25% → after tax?" · H: 9 s
+> 10 C: "3. 11% · tax 25% → after tax?" · H: 12 s
 
 N067 · Eight and a quarter per cent.
 > 10 B: "11 × 0.75 = 8.25%"
@@ -247,7 +247,7 @@ N069 · Wrong. There is no tax to save on the dividend.
 > 10 C: "✗ dividend is not tax-deductible"
 
 N070 · Question five. When must she pay the ten crore back at the latest?
-> 10 C: "5. Redemption at the latest?" · H: 6 s
+> 10 C: "5. Redemption at the latest?" · H: 9 s
 
 N071 · Twenty years after the issue. So in twelve years from now.
 > 10 B: "20 − 8 = 12 years"
@@ -282,7 +282,7 @@ N079 · Four. During the moratorium, what must be paid?
 N080 · The interest, not the principal.
 > 11 C: "Interest runs"
 
-N081 · Five. In the debt service ratio, what stands below the line?
+N081 · Five. In the debt service coverage ratio, what stands below the line?
 > 11 C: "Q5. DSCR denominator?" · H: 6 s
 
 N082 · Interest and principal.
@@ -300,8 +300,8 @@ N084 · Sixty-two, sub-section three.
 N085 · Look away from the screen. The uncle and the bank. Four differences between a preference share and a term loan?
 > 12 C: "Preference share or term loan: 4 differences?" · H: 14 s
 
-N086 · The dividend only if there is profit, the interest always. The dividend saves no tax, the interest does. No security, and security. Twenty years, and three to ten.
-> 12 C: "Paid from profit / always · no tax shield / tax shield · unsecured / secured · ≤ 20 years / 3-10 years"
+N086 · The dividend only if there is profit, the interest always. The dividend saves no tax, the interest does. No security, and security. Twenty years, and usually five to seven.
+> 12 C: "Paid from profit / always · no tax shield / tax shield · unsecured / secured · ≤ 20 years / usually 5-7 years"
 
 N087 · And two sums that you should be able to do half asleep?
 > 12 C: "2 sums?" · H: 7 s

@@ -23,7 +23,7 @@ N003 · That's how thin the ice is, on which some big decisions stand. Today we 
 
 ## The sheet without a doubt
 
-N004 · Till now we did as if we knew the future. Eight crore of sales, every year. But a big factory gets ready two years late. The steel becomes dearer. A rival opens next door.
+N004 · Till now we did as if we knew the future. Eight crore of sales, every year. But a big factory gets ready two years late. The steel becomes costlier. A rival opens next door.
 > 2 C: "Usual capital budgeting: cash flows assumed CERTAIN · reality: delays, cost overruns, demand shocks"
 
 N005 · Some of it comes from outside, and one can do little about it. A new fashion, a new tax, cheap imports. And some of it comes from inside. The machine breaks. The best fitter runs away. Which of the two can Shailaja do something about?
@@ -32,7 +32,7 @@ N005 · Some of it comes from outside, and one can do little about it. A new fas
 N006 · The inside.
 > 2 C: "INTERNAL"
 
-N007 · Now a pair of words that's asked with pleasure. You throw a die. You don't know what comes, but you know the chances. That is risk. And if you don't even know the chances? Is that still risk, or uncertainty?
+N007 · Now a pair of words that's asked again and again. You throw a die. You don't know what comes, but you know the chances. That is risk. And if you don't even know the chances? Is that still risk, or uncertainty?
 > 2 C: "Chances KNOWN: RISK · chances UNKNOWN → ?" · H: 5 s
 
 N008 · Uncertainty.
@@ -53,7 +53,7 @@ N011 · The first. Twenty of fifty is zero point four. Sixty of two hundred is o
 N012 · Swing per rupee that one expects. That is the coefficient of variation. One needs it whenever two projects are of different size.
 > 3 C: "COEFFICIENT OF VARIATION = SD ÷ EXPECTED value · for projects of DIFFERENT size · lower = less risk"
 
-N013 · And one can look at the same risk through three windows. The project by itself. Then what it does to the whole firm. And what it does to a shareholder who has fifty other shares as well.
+N013 · And one can look at the same risk through three windows. The project by itself, that is stand-alone risk. Then what it does to the whole firm, corporate risk. And what it does to a shareholder who has fifty other shares as well, that is market risk.
 > 3 C: "STAND-ALONE risk · CORPORATE (within-firm) risk · MARKET (beta) risk"
 
 N014 · Which window counts for the shareholder with fifty shares?
@@ -68,7 +68,7 @@ N015 · The third. Market risk.
 N016 · Now to the sheet. Dattatreya changes one number, and leaves all the others alone. What happens if the price falls by ten per cent? This is sensitivity analysis. It has a second name, and one paper wanted only that.
 > 4 C: "SENSITIVITY ANALYSIS: ONE variable changes, all others CONSTANT · also called: WHAT-IF analysis"
 
-N017 · So what do some people call it?
+N017 · Have a guess. What do some people call it?
 > 4 C: "Another name?" · H: 4 s
 
 N018 · What-if analysis.
@@ -89,7 +89,7 @@ N022 · Second finger, the number of pumps. Ten per cent fewer. But then one nee
 N023 · Plus thirty lakh. It still stands.
 > 4 B: "1.38 − 1.08 = +₹0.30 crore"
 
-N024 · Third finger. The machine costs ten per cent more, ninety-five lakh.
+N024 · Third finger. The machine costs ten per cent more, that is ninety-five lakh.
 > 4 C: "Machine +10%: 0.95 more (tax saving left out) → NPV = ?" · H: 8 s
 
 N025 · Plus forty-three lakh.
@@ -110,7 +110,7 @@ N028 · And one can also draw it, each number as a line. Then it looks like a sp
 N029 · Now turn the question round. How much may the price fall until nothing is left?
 > 5 C: "Maximum fall until NPV = 0?"
 
-N030 · Take what the project earns, one point three eight. And divide it by what the whole sales are worth today, after tax. Eight, times zero point seven five, times three point six. That is twenty-one point six three.
+N030 · Take what the project earns, one point three eight. And divide it by what the whole sales are worth today, after tax. Eight, times zero point seven five, times three point six zero five. That is twenty-one point six three.
 > 5 C: "SENSITIVITY % = NPV ÷ PRESENT VALUE of that variable · 8 × 0.75 × 3.605 = 21.63"
 
 N031 · How many per cent is that?
@@ -197,7 +197,7 @@ N055 · Is a scenario then the whole truth? Only three pictures, and the chances
 
 ## Case: Ettinabhuja Lamps
 
-N056 · Five marks from the hills. Nagma wants to build solar lamps. The project shows sixty lakh of net present value. Cyrus has worked out what the parts are worth today.
+N056 · Five marks from the hills. Nagma wants to build solar lamps. The project shows sixty lakh of net present value. Cyrus has worked out what the parts are worth today. The sales six hundred lakh, the material three hundred.
 > 8 C: "Case · Ettinabhuja Lamps · Nagma, Cyrus · NPV ₹60 lakh · present values: sales 600 · material 300 · machine 400 (₹ lakh)"
 
 N057 · Question one. By how many per cent may the price fall?
@@ -206,13 +206,13 @@ N057 · Question one. By how many per cent may the price fall?
 N058 · Ten.
 > 8 B: "60 ÷ 600 = 10%"
 
-N059 · Question two. How much dearer may the material become?
+N059 · Question two. How much costlier may the material become?
 > 8 C: "2. 60 ÷ 300 = ?" · H: 6 s
 
 N060 · Twenty per cent.
 > 8 B: "60 ÷ 300 = 20%"
 
-N061 · Question three. The machine would stand fifteen. Which of the three is the critical one?
+N061 · Question three. The machine may rise by fifteen per cent. Which of the three is the critical one?
 > 8 C: "3. 10% · 20% · 15% → critical?" · H: 5 s
 
 N062 · The price.
@@ -281,7 +281,7 @@ N080 · Look away from the screen. Two methods. What does each do, and what can 
 N081 · One finger. It shows the critical number, but it knows no chances. The whole hand. It takes everything together, but only in three pictures.
 > 10 M: "risk (known chances) / uncertainty | SD; CV = SD ÷ mean | stand-alone, corporate, market | sensitivity = what-if: one at a time; critical variable; % = NPV ÷ PV of variable, smaller = more sensitive; ✗ correlation, probability, rule | scenario: best, base, worst together; E(NPV), SD; ✗ few states, guessed chances"
 
-N082 · Take your own monthly budget. Which one number may not go wrong?
+N082 · Take your own monthly budget. Which one number cannot afford to go wrong?
 > 10 C: "Your task: your own critical variable"
 
 N083 · Shailaja takes the pencil from Dattatreya, writes the eight back in, and draws a ring around it. That's my job then, she says. Nobody touches this price.

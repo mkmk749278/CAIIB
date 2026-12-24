@@ -1,6 +1,6 @@
-# B06 · "Two Bars Under One Stone: Combined Leverage" · CLASS EDITION (r1, with cue sheet)
+# B06 · "Two Bars Under One Stone: Combined Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (85) and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: B2.5 — Combined (total) leverage; the three leverages together.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya), Tejas of Mandovi Bank, and the man from Hubballi (Nagaraja); see `story_B.md`. Case: Amrutheshwara Textiles, Tarikere (Kumari, Joel).
@@ -47,7 +47,7 @@ N010 · Minus sixty per cent. And his sales had only dropped by one tenth.
 
 ## The short way across
 
-N011 · You needn't work out both bars separately. Look at what stands there. Contribution by E-B-I-T, times E-B-I-T by E-B-T. The E-B-I-T stands once below and once above. It drops out.
+N011 · You don't need to work out both bars separately. Look at what stands there. Contribution by E-B-I-T, times E-B-I-T by E-B-T. The E-B-I-T stands once below and once above. It drops out.
 > 3 B: "(CONTRIBUTION ÷ EBIT) × (EBIT ÷ EBT) = CONTRIBUTION ÷ EBT"
 
 N012 · So contribution, divided by what is left after interest. Twenty-four by four. Six.
@@ -98,7 +98,7 @@ N025 · And a third one hides the E-B-I-T. Contribution twelve lakh, operating l
 N026 · Twelve by three, so E-B-I-T is four. Minus one is three. Twelve by three, four.
 > 4 B: "EBIT = 12 ÷ 3 = 4 · EBT = 4 − 1 = 3 · DCL = 12 ÷ 3 = 4"
 
-N027 · And the uncle with his preference shares? He comes in just as last time, divided by one minus the tax rate.
+N027 · And the uncle with his preference shares? You divide his dividend by one minus the tax rate, and take it off the E-B-I-T together with the interest, just as last time.
 > 4 C: "DCL = CONTRIBUTION ÷ [EBIT − I − PD ÷ (1 − t)]"
 
 N028 · Contribution forty lakh, fixed costs twenty, interest five, preference dividend three point seven five, tax twenty-five per cent.
@@ -158,10 +158,10 @@ N043 · And what do both leverages serve for? Better customer service, training,
 N044 · Profitability.
 > 6 C: "Enhancing business PROFITABILITY"
 
-N045 · One more, with two words in the answer. A firm has two long bars. With what do you measure its total risk? And what do you call the lowest return that a venture capitalist demands?
-> 6 C: "Total risk = ? · minimum return for a venture capitalist = ?" · H: 9 s
+N045 · One more. A firm has two long bars. With what do you measure its total risk?
+> 6 C: "Total risk = ? · minimum return for a venture capitalist = ?" · H: 5 s
 
-N046 · The combined leverage. And the second is the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
+N046 · The combined leverage. In the same old question stood another word. The lowest return that a venture capitalist demands is the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
 > 6 C: "DCL · HURDLE RATE = minimum acceptable IRR"
 
 
@@ -170,7 +170,7 @@ N046 · The combined leverage. And the second is the hurdle rate. Like the hurdl
 N047 · Five marks from the railway town. Kumari leads Amrutheshwara Textiles. Sales eighty lakh, variable costs forty-eight, fixed costs sixteen, interest eight. Tax twenty-five per cent, sixty thousand shares.
 > 7 C: "Case · Amrutheshwara Textiles, Tarikere · Kumari · sales 80 · variable 48 · fixed 16 · interest 8 (₹ lakh) · tax 25% · 60,000 shares"
 
-N048 · Joel writes along at the bank.
+N048 · Joel works through the numbers at the bank.
 > 7 C: "Joel's table: C = ? · EBIT = ? · EBT = ?"
 
 N049 · First of all, his three lines. Contribution, E-B-I-T, E-B-T.

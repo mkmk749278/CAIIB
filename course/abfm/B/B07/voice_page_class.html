@@ -1,0 +1,150 @@
+<title>B07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A machine under a blue cover + Where do such ideas come from? + Six doors + What does it cost, and how does it age? + The money that wasn't spent + What goes into the table, and what doesn't? + The first day and the last + Case: Antaragange Mills, Kolar + Six wishes from the pile + A row of six numbers (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "In Coimbatore stands a machine under a blue plastic cover, and it could belong to Shailaja. The salesman has sent a photograph. He has also sent a date. By Saturday, please, or somebody else gets it. Shailaja holds the photograph for a long time. If I buy steel for a month and it was wrong, I sell it again, she says. And this? This stands there for years, says Dattatreya. You can't send it back. Three things make it so heavy. A lot of money at once. For many years. And you can hardly take it back. This is why it has its own name, capital budgeting. And what is it meant to bring? Not simply a high profit. The company should be worth more to its owners afterwards than before. Wealth, not profit. On Dattatreya's table lies a whole pile of wishes. A new lathe instead of the old one, somebody from the workshop asked for that. Replacing and saving usually comes from below. And the pumps? That was Shailaja's own dream. Growing, or beginning something quite new, comes from the top. Now he sorts the pile. The lathe has nothing to do with the pumps. Take it or leave it, each by itself. That's an accept-reject decision. Two machines for the same place, one from Coimbatore, one from Rajkot. If you take one, the other is out. They are mutually exclusive. And the pumps need a stronger power line. Without the line no pumps. These belong together, they are contingent, so you must count them together. And if you like five things, but the money is only enough for two? Capital rationing. Then you take those that bring the most for each rupee. A power plant only for a new aluminium works. Independent, mutually exclusive, or contingent? Contingent. One hangs on the other. Before a single rupee goes out, she must get through six doors. The first, what is this business at all? Then, does anybody buy it? Third, does the technology work? Fourth, do the figures fit? Fifth, what does the society gain by it, jobs for instance? And sixth, what does it do to the river behind the workshop? If one door stays shut, the best figure is no use. And Tejas goes through these doors with quite different eyes. This is investment appraisal, and she asks, does it make my company richer? His is loan appraisal, and he asks, do I get my money back? So he looks at how often she can pay the instalment, at her credit history, and at the security. This difference was asked. The net present value of a project. Which of the two asks for it first? The company. Investment appraisal. Nine crore for the machine. Then the lorry and the fitters, half a crore more. Does this belong to the price? Yes, everything until it runs. Nine and a half. After five years somebody will pay half a crore for it. So it loses nine crore, in five years. And if you spread it evenly, that's one crore eighty lakh a year. The straight-line method. Two things people forget. The freight at the beginning, and the salvage value at the end. Now you. A machine for twelve lakh, installation one lakh. After six years it still brings one lakh. How much a year, and what stands in the books after two years? Twelve by six, two lakh a year. And thirteen minus four is nine. Now the most important sentence of today. Depreciation is a cost, but nobody gets any money. The machine was paid for in the first year. After that you only write. So profit isn't the same as money in the cash box. And for a project, only money counts. Do it with the pumps. Eight crore more sales a year. Steel, wages and power, four crore sixty. Three crore forty are left. Minus one eighty depreciation, one sixty. A quarter of it is tax, forty lakh. So one crore twenty profit after tax. And now give back what never went out. One twenty, plus one eighty. Three crore. So the books say one point two, and in the cash box there are three. This three is what we need. But why did we take off the depreciation first, if we put it back again? Because of the tax. It makes the taxable profit smaller. This saving is called the tax shield. There's a second way, and it must bring the same. The three crore forty after tax, plus the tax shield. Now you. A loom brings ninety lakh more sales. Cash costs fifty, depreciation sixteen. Tax twenty-five per cent. Ninety, minus fifty, minus sixteen, twenty-four. After tax eighteen. Plus sixteen, thirty-four lakh. Some papers write OCF, operating cash flow. EBIT after tax plus depreciation. That's the same way. There is one single question for it. Does this money flow only because of the pumps? If yes, in with it. If it would flow anyway, out. Last year Shailaja paid six lakh for a study about pumps. Does it belong in? No. The money is gone, whether she buys or not. A sunk cost. It was asked by name. The new line will stand in the old shed. She rents this out now, for three lakh a year. Then the rent is lost. That is the opportunity cost. It belongs in, though nobody sends a bill for it. Some farmers will buy a pump now instead of the old hand pump. What the hand pump loses, the new one must carry. The salary of the watchman stays the same as before. Out. And the interest for Tejas? Here nearly everybody stumbles. Out. It is already in the cost of capital, the eleven point one per cent. Otherwise you'd count it twice. Four things. An old study, lost rent, interest, and lost sales of the hand pump. Which two belong in? The lost rent, and the lost hand pumps. On the first day it isn't only the machine. There must be steel in the store, and the first customers pay later. Half a crore of working capital. So ten crore in all. But this half crore isn't eaten up. In the last year the store is emptied, and the customers pay. It comes back. And the old machine is sold for half a crore. So the last year is richer. Three, plus half, plus half. Four crore. A small thorn with the salvage. It stands in the books with half a crore, and brings half a crore. No gain, no tax. But if it brings more, the tax office wants its part of the gain. It brings ninety lakh, and stands in the books with fifty. Tax twenty-five per cent. What is left? Gain forty, tax ten. Eighty lakh. There it is, the whole row of the pumps. Ten out. Then four times three. And at last four. Five marks from the town with the spring in the hill. Asha leads Antaragange Mills and wants a new oil press. Price thirty lakh, installation two. After four years it still brings four lakh. Working capital three lakh. Each year twenty-five lakh more sales and ten more cash costs. Tax twenty-five per cent. And Mansoor, her accountant, has put the interest of two lakh among the costs too. Question one. How much money goes out at the beginning? Thirty-five lakh. Question two. The depreciation a year? Seven lakh. Question three. What do you say to Mansoor about the interest? Take it out. It's already in the cost of capital. Question four. The cash flow after tax each year? Fifteen minus seven is eight. After tax six. Plus seven, thirteen lakh. Question five. And in the last year? Thirteen, plus four, plus three. Twenty lakh. The pile on the table is almost gone. Six are still there. One. Money already spent which can't come back. The name? Sunk cost. Two. Profit after tax is five, depreciation two. The cash flow? Seven. Three. Our own land, nobody pays anything for it. In or out? In. Opportunity cost. Four. When does the working capital come back? In the last year. Five. Money for two out of five good projects. What is this situation called? Capital rationing. Six. Who asks for the collateral, investment appraisal or loan appraisal? Loan appraisal. Look away from the screen. How do you get from sales to the cash flow? Five steps. Sales, minus cash costs, minus depreciation, minus tax. And the depreciation back again. And three things that must stay out? Sunk cost, interest, and costs that would come anyway. Keep the row of the pumps, we need it four times more. Ten out, four times three, and four at last. Write it on a small piece of paper. Shailaja adds it up. Twelve and four is sixteen. Ten out, sixteen back. That's good, isn't it? On Saturday the salesman calls. Dattatreya puts his hand on the receiver. Eight crore more sales every year, he says. Who told you that?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

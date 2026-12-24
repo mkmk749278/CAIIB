@@ -1,0 +1,150 @@
+<title>B09c Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09c voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B09c/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The boss on the telephone + Between plus and minus + Searching without a special key + When the rate lies + The small one and the big one + What happens to the money in between? + The whole family + Case: Skandagiri Printers + Six for the voice on the phone + Say it without the phone (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "What's the percentage, asks the voice from the phone, before Tejas has even said good morning. One point three eight crore, says Tejas. That's not a percentage, says the voice. Many people think that way. They want one number, and then a per cent sign behind it. For them there's the I-R-R. Today you learn how to find it, when it lies, and what repairs it. At twelve per cent, the pumps had something left over. At twenty, something was missing. So in between lies one rate at which exactly nothing is left. That's the internal rate of return. Or in the words of the paper, where the present value of all inflows is as large as the investment. Why internal? Because it lies only in the cash flows themselves. How much, and when, and how long. What the bank wants has nothing to do with it. Only afterwards do you hold it against the hurdle. If the project brings more than the money costs, take it. A project brings thirteen point one per cent, the hurdle is at twelve. Take it? Yes. Your exam calculator has no key for it. So you look for it, like for a radio station. Try one rate. If something is still left over, go higher. At sixteen per cent, the pumps are worth ten point three crore. Thirty lakh over. Higher. At eighteen they're worth nine point eight two. Eighteen lakh too little. So it lies between sixteen and eighteen, and a little nearer to eighteen. How far exactly? From plus thirty to minus eighteen it is forty-eight in all. Thirty of them to zero. So thirty forty-eighths of the way of two per cent. Sixteen plus one point two five. A little over seventeen per cent. This is called interpolation. Mind the minus. If you take off a negative number, it is added. So add the two sizes. Now you. At twelve per cent plus six lakh, at fourteen per cent minus four. Six by ten, times two, one point two. Thirteen point two per cent. With the pumps, money goes out once and then only comes in. There the rate is honest. One change from minus to plus. But think of a quarry. First you pay. Then it earns. And in the end you must fill up the hole again, and pay once more. Minus, plus, minus. Two changes. Then there can be two rates at once which both give zero. Eight per cent and thirty, for example. Which is right? Nobody can say. And turn it round completely. First the money comes in, and later you pay. Like a loan. What does a high rate mean then? Bad. For a loan, you want a low rate. Shailaja has one free corner in the hall. A small project costs ten lakh and brings twelve after a year. That's twenty per cent. A big one costs fifty and brings fifty-seven and a half. Fifteen per cent. The boss on the phone would shout, twenty. But count the rupees, at ten per cent. The small one leaves zero point nine lakh over. The big one two point three. Would you rather have twenty per cent of ten, or fifteen per cent of fifty? You can't spend percentages in the market. Such a conflict only comes with projects that shut each other out. And for three reasons. Different size, different timing, or different life. Among NPV, I-R-R, the modified one, and the accounting rate, which is the best in theory? It was asked twice. Net present value. There's still a hidden sentence, and the exam loves it. In the first year, the pumps bring three crore. What does Shailaja do with them until the fifth year? This is the question of reinvestment. NPV says, she puts them out again at her cost of capital. Twelve per cent. That can be done. The I-R-R quietly says, at its own rate. At seventeen per cent, year after year. And where does one get that? So somebody repaired it. Let all the money in between grow only at the cost of capital. Then ask, what is the rate of the whole? The modified internal rate of return. It works in three steps. All inflows are pushed forward to the last year. All payments are brought back to today. And between these two numbers you look for the rate. A project of two years. One hundred out, sixty after the first, seventy after the second. At ten per cent. The sixty still grow for one year, sixty-six. Plus seventy, one hundred and thirty-six. One hundred and thirty-six by one hundred is one point three six. Two years, so press the root key once. One point one six six. Sixteen point six per cent. With four years you press the root twice. So the exam mostly takes two or four. Now you. One hundred out, then forty each year, four times. At the end they've grown to one hundred and eighty-five point six. What is the rate? Root of one point eight five six, and once more the root. Sixteen point seven per cent. The ordinary rate would be nearly twenty-two here. And the cost of capital was ten. The modified one lies in between. With a good project it always does. And it always gives one single answer, even for the quarry. So why was the modified rate invented? Two faults of the old one. Which? The unrealistic reinvestment, and several rates at once. Now they all sit at one table. Two don't discount at all. Payback, and the accounting rate of return. The others all discount. Net present value, the profitability index, the internal rate, the modified one, and the discounted payback. It was asked, which list has only these? In practice, nobody takes only one. Payback for the fear, the accounting rate for the bank, and NPV for the decision. Five marks from the road to the cloudy hill. Vasanthi can buy only one of two presses. Her cost of capital is ten per cent. Press A costs twenty lakh and has an NPV of three and an I-R-R of twenty-two per cent. Press B costs sixty, NPV six, I-R-R sixteen. Question one. Are both good enough by themselves? Yes. Both NPVs are above zero, both rates above ten. Question two. Peter says, A, because of the twenty-two per cent. What do you say? B. It makes her richer by six lakh. Question three. Why do the two methods argue here? The size is different. Question four. For a third press, at ten per cent plus eight lakh are left, at fourteen minus two. Its I-R-R? Eight tenths of four, three point two. Thirteen point two per cent. Question five. At which rate does Peter's I-R-R put the money out again in between? At the I-R-R itself, twenty-two per cent. The phone rings again. This time Tejas is ready. One. The rate at which NPV is zero? The internal rate of return. Two. I-R-R nine, cost of capital eleven? Reject. Three. Minus, plus, plus, minus. How many rates at most? Two. Four. Which two put the money out again at the cost of capital? NPV, and the modified rate. Five. Does the I-R-R depend on the bank's rate? No. Six. One point four four, two years. The modified rate? Twenty per cent. Look away from the screen. Three weaknesses of the internal rate? It can have several answers. It puts the money out again at its own rate. And it prefers small projects, so it argues with NPV. And how do you explain to somebody with a phone in his hand why twenty per cent can be less than fifteen? Two lakh are less than seven and a half. Do the pumps once yourself, between fifteen and twenty per cent. You'll land near seventeen again. Seventeen, says Tejas into the phone. The voice is quiet for a moment. And what does the town get out of it, it asks? Nobody at the table has an answer. Seventeen per cent, for whom?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

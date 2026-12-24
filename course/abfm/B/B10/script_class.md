@@ -1,6 +1,6 @@
-# B10 · "Seventeen Per Cent for Whom? Social Cost Benefit Analysis" · CLASS EDITION (r1, with cue sheet)
+# B10 · "Seventeen Per Cent for Whom? Social Cost Benefit Analysis" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r1); every point fixed
 - Syllabus: B3.10 — Social cost benefit analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Avalabetta Stone Works, Gauribidanur (Rohini, Elias).
@@ -36,7 +36,7 @@ N006 · But for this, the prices on the bill are no good. A wage may be too high
 N007 · A man without work gets four hundred rupees a day from Shailaja. If he hadn't come, he'd have earned a hundred and fifty on a field. What does his work cost the country?
 > 2 C: "Wage ₹400 · otherwise he earns ₹150 → shadow wage?" · H: 7 s
 
-N008 · A hundred and fifty. More the country hasn't lost.
+N008 · A hundred and fifty. That is all the country has lost.
 > 2 C: "SHADOW WAGE = ₹150"
 
 N009 · And the question from the paper. What is the aim of the social analysis? The highest profit for the owner? Or the total costs and benefits for society?
@@ -54,7 +54,7 @@ N011 · Among Shailaja's costs is a tax, sixty lakh a year. For her, the money i
 N012 · No. It only moves from one pocket to another. Nothing was used up. It is a transfer. So take it out.
 > 3 C: "✗ TRANSFER PAYMENT → DEDUCT it from the costs"
 
-N013 · And turned round. The power for the machine is cheap, because the State pays thirty lakh of it. For her a present. And for the country?
+N013 · Now turn it round. The power for the machine is cheap, because the State pays thirty lakh of it. For her a present. And for the country?
 > 3 C: "SUBSIDY received ₹30 lakh → for society?" · H: 6 s
 
 N014 · A cost. The coal was burnt all the same. So add it.
@@ -111,7 +111,7 @@ N028 · Fourth, who gets it? A rupee for a poor district may count more than one
 N029 · And fifth, is the thing itself good or bad? Medicine counts for more, cigarettes for less.
 > 5 C: "5 MERIT goods (+) and DEMERIT goods (−)"
 
-N030 · Profit, shadow, savings, distribution, merit. Which one comes last?
+N030 · Five rungs in order. Which one comes last?
 > 5 C: "Market profit → shadow prices → savings → distribution → ?" · H: 5 s
 
 N031 · Merit and demerit goods.
@@ -153,7 +153,7 @@ N040 · And the effective rate of protection asks how much customs duties prop t
 N041 · And the rate with which one discounts isn't Shailaja's. It's the rate of society, how much today is worth to us more than tomorrow.
 > 7 C: "SOCIAL DISCOUNT RATE: time preference + opportunity cost of capital of SOCIETY"
 
-N042 · And now it may happen that the two pairs of eyes don't agree. A tannery earns wonderfully and poisons the river.
+N042 · And now it may happen that the two pairs of eyes don't agree. A tannery earns wonderfully and poisons the river. What do the two pairs of eyes say?
 > 7 C: "High private profit + heavy pollution → firm? society?" · H: 5 s
 
 N043 · The firm says yes, society no.

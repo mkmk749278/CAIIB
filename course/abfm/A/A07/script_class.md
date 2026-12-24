@@ -1,6 +1,6 @@
-# A07 · "The Monsoon That Nobody Planned For: Plan B, Forecasts and Decisions" · CLASS EDITION (r2, with cue sheet)
+# A07 · "The Monsoon That Nobody Planned For: Plan B, Forecasts and Decisions" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r3); every point fixed
 - Syllabus: A2.7, A2.8 — Contingency planning; forecasting and decision making.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and Kundgol branch (Vaishali); see `story_A.md`. Case: Aghanashini Commercial Bank, Kumta (Kalpana, Vinayak, Trupti).
@@ -50,7 +50,7 @@ N011 · Airlines, telephone companies, computer makers live like this all the ti
 N012 · And now a word that sounds the same and is something else. You remember Ketan's three old bosses. The third one always said, it depends. There is no one best way, it depends on the situation. That is the contingency approach, a way to manage. Contingency planning is a sheet in a drawer.
 > 2 C: "Contingency APPROACH = theory: no universal rule, it depends · Contingency PLANNING = a ready Plan B"
 
-N013 · A bank branch wants to grow its loans fast. Its manager writes down what he does if interest rates jump, or if business in the town goes down. And his friend says, every branch must be led in another way. Which is which?
+N013 · A bank branch wants to grow its loans fast. Its manager writes down what he does if interest rates jump, or if business in the town goes down. And his friend says, every branch must be led in a different way. Which is which?
 > 2 C: "Steps ready for a jump in interest rates · 'every branch must be led differently' → which is which?" · H: 9 s
 
 N014 · The manager does contingency planning. His friend speaks for the contingency approach.
@@ -128,7 +128,7 @@ N035 · And as a percentage of what really came, it is called the mean absolute 
 
 ## Now decide
 
-N036 · So Ranjani has a figure. But a figure decides nothing. The villages behind the bridge need a bank, also when it rains. Shall we buy a bank van with everything inside? Or rent a small counter on the other side of the river?
+N036 · So Ranjani has a figure. But a figure decides nothing. The villages behind the bridge need a bank, even when it rains. Shall we buy a bank van with everything inside? Or rent a small counter on the other side of the river?
 > 5 C: "Bank van or counter across the river?"
 
 N037 · Before that, two questions which they like. Deciding belongs to which function of management? To planning. When you plan, the moment when you choose one way is the heart of it.

@@ -41,13 +41,13 @@ N008 · And of course they take deposits from everybody. Once a paper had the se
 
 ## Fifty, fifteen, thirty-five
 
-N009 · Now to the three letters. Whoever wants to found such a bank needs a big one behind it, the sponsor bank. It asks the Central Government. And the Government sets it up, with a notice in the Gazette.
+N009 · Now to the three letters. Whoever wants to found such a bank needs a big one behind it, the sponsor bank. It asks the Central Government. And under section three of the Regional Rural Banks Act, the Government sets it up with a notice in the Gazette.
 > 3 C: "SPONSOR BANK requests → CENTRAL GOVERNMENT establishes by GAZETTE notification (s. 3)"
 
 N010 · Not the RBI, and not the State. And because an Act made it, it is a statutory body, and not a company.
 > 3 C: "✗ RBI ✗ State Government · body corporate under a SPECIAL ACT (✗ company)"
 
-N011 · And the licence? Here two questions from old papers pull in different directions. The licensing section of the Banking Regulation Act doesn't hold for these banks. They live from the notice in the Gazette.
+N011 · And the licence? Here two questions from old papers pull in different directions. Section twenty-two, the licensing section of the Banking Regulation Act, doesn't apply to these banks. They live from the notice in the Gazette.
 > 3 C: "s. 22 licence does NOT apply to RRBs (s. 51 BR Act) → the GAZETTE notification establishes them"
 
 N012 · But if a question only wants to know who gives licences to banks, and the choices are the sponsor bank, NABARD and the RBI, then tick the RBI, as the old answer key does. Never the sponsor.
@@ -56,10 +56,10 @@ N012 · But if a question only wants to know who gives licences to banks, and th
 N013 · And who gives the money? Of every hundred rupees of capital, the Central Government gives fifty. The sponsor bank thirty-five. The State Government fifteen.
 > 3 C: "CAPITAL: CENTRAL GOVERNMENT 50% · SPONSOR BANK 35% · STATE GOVERNMENT 15%"
 
-N014 · You can keep it like this. The farther away, the more it pays? No, better so. The Centre half. Then the bank, because banks have money. And the State takes the small rest. The RBI and NABARD have nothing in it.
+N014 · You can keep it like this. The Centre has half. Then the sponsor bank, because banks have money. And the State takes the small rest. The RBI and NABARD have nothing in it.
 > 3 C: "50 : 35 : 15 · ✗ RBI ✗ NABARD are not shareholders"
 
-N015 · In a Union territory there is no State. There the Central Government stands in its place too.
+N015 · In a Union territory there is no State. There the Central Government takes its place.
 > 3 C: "Union territory: 'State Government' = CENTRAL GOVERNMENT"
 
 N016 · So look at your folder, says Mubina. Half of you belongs to Delhi. Thippeswamy sits up a little straighter.
@@ -113,7 +113,7 @@ N029 · The last two.
 
 ## Who sits at the table?
 
-N030 · The chairman first. Then always two by two. Two whom the Central Government names, and who aren't officials. Two from the State Government. Two from the sponsor bank.
+N030 · Now, who sits on the board of directors? The chairman first. Then always two by two. Two whom the Central Government names, and who aren't officials. Two from the State Government. Two from the sponsor bank.
 > 6 C: "BOARD: CHAIRMAN + 2 (Central Government, non-official) + 2 STATE officers + 2 SPONSOR BANK officers"
 
 N031 · And one each from the RBI and NABARD. They hold no shares, but they have a chair. If there are outside shareholders, they elect one to three more. Fifteen at the most.
@@ -125,7 +125,7 @@ N032 · The two from the Central Government sit for three years, and at most for
 N033 · You know this from the other banks. If someone is absent without leave more than three meetings in a row, he is out. And decisions are taken by majority.
 > 6 C: "Absent without leave from MORE THAN 3 consecutive meetings → seat vacant"
 
-N034 · And because the exam likes to turn it round, once more. Rules are made by the Central Government. Regulations by the Board, when the Government has agreed, and after a talk with NABARD and the sponsor.
+N034 · And because the exam likes to turn these two round, once more. Rules are made by the Central Government. Regulations by the Board, when the Government has agreed, and after a talk with NABARD and the sponsor.
 > 6 C: "RULES: Central Government (s. 29) · REGULATIONS: the BOARD, with Central Government's previous sanction (s. 30)"
 
 N035 · How many people does the RBI send to this Board? And how much of the capital does it hold?
@@ -167,7 +167,7 @@ N044 · Five marks from the areca gardens. Suppose the Netrani Commercial Bank a
 N045 · Lakshmi Hegde is to be the chairperson. She is an officer of the Netrani bank. The first capital is forty crore rupees. Moinuddin keeps the papers.
 > 8 C: "Lakshmi Hegde, officer of Netrani: Chairperson · first capital: ₹40 crore · Moinuddin"
 
-N046 · Question one. Which section, and which bank is the sponsor?
+N046 · Question one. Which section of the Regional Rural Banks Act, and which bank is the sponsor?
 > 8 C: "1. Established under section? · sponsor?" · H: 7 s
 
 N047 · Section three of the Regional Rural Banks Act. The Netrani bank.

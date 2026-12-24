@@ -45,7 +45,7 @@ N009 · Two hundred fifty crore. That's what the whole firm is worth.
 N010 · So this approach adds up what all traded securities of a firm cost today. It has three names. Stock and debt. Market value of securities. And sometimes investor claim approach.
 > 2 C: "STOCK AND DEBT = MARKET VALUE OF SECURITIES = (at market prices) INVESTOR CLAIM approach"
 
-N011 · Of the money ten crore lie in the bank, as cash. Whoever buys the firm gets it with it. So how much does the business itself cost?
+N011 · Of the money, ten crore lie in the bank as cash. Whoever buys the firm gets it with it. So how much does the business itself cost?
 > 2 C: "− CASH and marketable securities 10 = ?" · H: 6 s
 
 N012 · Two hundred forty. That is the enterprise value.
@@ -96,7 +96,7 @@ N024 · Forty-eight lakh. So the loan is worth nine crore fifty-two.
 N025 · In an exam it was a whole bank's loan book. Let's do one like this. Loans of ten thousand crore, interest one thousand one hundred a year, four years. The market asks ten per cent.
 > 4 C: "Loans 10,000 · interest 1,100 a year · 4 years · market 10% · PV of ₹1 a year: 3.1699 (₹ crore)"
 
-N026 · What would be normal at ten per cent? A thousand. So it pays a hundred too much each year.
+N026 · What would be normal at ten per cent? A thousand. So it pays a hundred too much each year. One rupee a year for four years is worth three point one seven today. How much is that too much worth?
 > 4 C: "Excess: 1,100 − 1,000 = 100 → 100 × 3.1699 = ? · total?" · H: 12 s
 
 N027 · Three hundred seventeen on top. Ten thousand three hundred seventeen crore.
@@ -156,7 +156,7 @@ N042 · You'll remember that in the valuation standard substitution belongs to c
 N043 · With companies it goes in two ways. Either I look at firms that are on the exchange, and what one pays for their shares. That's comparable company analysis.
 > 6 C: "1 COMPARABLE COMPANY analysis: LISTED peers, trading multiples"
 
-N044 · Or I look at whole firms that were bought lately, and for how much.
+N044 · Or I look at whole firms that were bought lately, and for how much. That is precedent transaction analysis.
 > 6 C: "2 PRECEDENT TRANSACTION analysis: past MERGERS and ACQUISITIONS, deal multiples"
 
 N045 · A team values a finance company by what was paid in the latest takeovers of similar ones. Which approach is that?
@@ -213,7 +213,7 @@ N058 · Add for control. And because nobody can sell an unlisted firm in a day, 
 N059 · Seventy-seven, says Rohini. Yesterday it was forty. Her hands lie quite still on the table.
 > 9 S: two hands on a table
 
-N060 · And Padmini? She isn't happy yet. What if all snack firms are too dear just now? Then the neighbours are too dear, and Kudla with them. What can one never prove with neighbours alone?
+N060 · And Padmini? She isn't happy yet. What if all snack firms are too costly just now? Then the neighbours are too costly, and Kudla with them. What can one never prove with neighbours alone?
 > 9 C: "Whole sector OVERPRICED → relative value?" · H: 7 s
 
 N061 · That something is really cheap. One copies the mistake of the whole street.
@@ -222,7 +222,7 @@ N061 · That something is really cheap. One copies the mistake of the whole stre
 
 ## Case: Puttige Tools
 
-N062 · Five marks from the Moodbidri road. Sujatha runs a listed firm for garden tools, and Clifford wants to know what it's worth.
+N062 · Five marks from the Moodbidri road. Sujatha runs a listed firm for garden tools, and Clifford wants to know what it's worth. She has forty lakh shares, at one hundred fifty rupees. Debentures of twenty crore in the books, trading at ninety-five per cent. Four crore of cash. And EBITDA is fifteen crore.
 > 10 C: "Case · Puttige Tools · Sujatha, Clifford · 40 lakh shares at ₹150 · debentures: book ₹20 crore, trading at 95% · cash ₹4 crore · EBITDA ₹15 crore"
 
 N063 · Question one. The market value of the shares?
@@ -232,7 +232,7 @@ N064 · Sixty crore.
 > 10 B: "₹60 crore"
 
 N065 · Question two. The firm by stock and debt?
-> 10 C: "2. 60 + 20 × 95% = ?" · H: 8 s
+> 10 C: "2. 60 + 20 × 95% = ?" · H: 10 s
 
 N066 · Seventy-nine.
 > 10 B: "60 + 19 = ₹79 crore"

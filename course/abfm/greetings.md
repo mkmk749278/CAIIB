@@ -16,3 +16,25 @@
 | A10 | Harsha's letter in the drawer: he may decide on loans up to five lakh. | Two doors bang; that is work for next time. | Mandovi Bank, Hubballi; case: Bennihalla Commercial Bank, Gadag: Umesh, Geeta, Farooq |
 | A17 | "Please bring the file to Navalgund by noon", said to three people. | Perhaps you should ask why he comes at all. | Mandovi Bank, Hubballi; case: Kemmangundi, Tarikere: Girish, Nandini |
 | A20 | Seventy-two, written very small on the board, and below it two hundred and forty. | What does it cost us, each account? | Mandovi Bank, Hubballi; case: Kodachadri Commercial Bank, Hosanagara: Sharada, Vittal |
+| A12 | Mahesh's radio plays in an empty room. | "For four chairs? Bring a big bag", she says. | Mandovi Bank, Hubballi; Markandeya Commercial Bank, Khanapur: Vidya, Sameer |
+| A21b | A calendar with a red ring round 1 April. | Ketan's last day; "where does it come from?" | Mandovi Bank, Hubballi; Bababudan Commercial Bank, Kadur: Vanitha, Suresh |
+| A07 | Vaishali on the phone, the bridge is under water. | "That is our work for next time", says Ranjani. "Who does what." | Mandovi Bank, Hubballi; Aghanashini, Kumta: Kalpana, Vinayak, Trupti |
+| A13 | The postman's sack bursts on the stairs. | Ranjani takes off her watch. | Mandovi Bank, Hubballi; Hiranyakeshi, Nipani |
+| A14 | "You hold it like a fish", says Shilpa. | "Read", she says. "I got a four." | Mandovi Bank, Hubballi; Chikotra, Chikkodi |
+| A15 | The old yellow sheet. | Ketan: "That is in the walls." | Mandovi Bank, Hubballi; Tadiandamol, Virajpet: Kaveri, Bopanna |
+| A16 | A loan form, found under a flower pot. | "Yes", says Ranjani. "And perhaps that is the mistake." | Mandovi Bank, Hubballi; Brahmagiri, Ponnampet: Lalitha, Thimmaiah |
+| A18 | The ₹500 voucher on the table. | Akash holds two pay slips. | Mandovi Bank, Hubballi; Araku, Paderu: Lavanya, Somesh, Yamini |
+| A19 | Two pay slips side by side. | "How many do we have", she asks. It becomes very quiet. | Mandovi Bank, Hubballi; Kavaledurga, Thirthahalli: Sumathi, Ganesh, Noor |
+| B01 | A green water pump on the office table. | "They are called preference shareholders." | Varada Tools, Haveri; Hemagiri Pipes, Krishnarajpet: Suma, Iqbal |
+| B03 | Sixteen dishes on the hotel menu. | Dattatreya shakes his head and pays for lunch. | Varada Tools, Haveri; Hoysala Coir, Tiptur: Bharati, Samuel |
+| B04 | Tejas moves a stone with an iron bar. | "Then one must press very gently", he says. | Varada Tools, Haveri; Manjarabad Spices, Sakleshpur: Vimala, Joseph |
+| B06 | Nagaraja presses with one finger, the stone rolls. | "Then ask", she says. | Varada Tools, Haveri; Amrutheshwara Textiles, Tarikere: Kumari, Joel |
+| B07 | A machine under a blue cover in Coimbatore. | "Eight crore more sales every year? Who told you that?" | Varada Tools, Haveri; Antaragange Mills, Kolar: Asha, Mansoor |
+| B08 | Eight crore and a large question mark. | "The day when you have the most orders and the least money." | Varada Tools, Haveri; Lakkavalli Cartons: Nirmala, Zubair |
+| B09 | Tejas lays a hundred rupee note on the table. | "You finally ask the right question." | Varada Tools, Haveri; Nandidurga Grapes, Chikkaballapur: Nagaveni, Tabrez |
+| B09c | The boss on the telephone, "What's the percentage?" | "Seventeen per cent, for whom?" | Varada Tools, Haveri; Skandagiri Printers: Vasanthi, Peter |
+| B10 | From the window, eleven brass pots at the well. | "They don't pay in rupees there." | Varada Tools, Haveri; Avalabetta Stone Works, Gauribidanur: Rohini, Elias |
+| B11 | A letter from Nakuru, a lion on the stamp. | "Both lead to the same house, if one doesn't get lost." | Varada Tools, Haveri; Charmadi Pumps: Radhika, Kevin |
+| B14 | Three swings behind the factory. | Dattatreya changes one single number. | Varada Tools, Haveri; Ballalarayana Springs, Mudigere: Malathi, Yunus |
+| B16 | A finger on 0.2546 in the table. | A coin on the table, forty at once for sure. "Then she holds out her hand." | Varada Tools, Haveri; Meruthi Mills, Balehonnur: Shabnam, Edwin |
+| B19 | A hand over the telephone, the dealer from Belagavi hums. | "Who actually says that this is right?" | Varada Tools, Haveri; Sirimane Fans, Sringeri taluk: Renuka, Ashfaq |

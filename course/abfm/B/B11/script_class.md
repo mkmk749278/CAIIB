@@ -1,6 +1,6 @@
-# B11 · "What Will a Dollar Cost in Two Years?" · CLASS EDITION (r1, with cue sheet)
+# B11 · "What Will a Dollar Cost in Two Years?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 3)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
 - Syllabus: B4.1, B4.2 — International projects: foreign direct investment; spot and forward rates; cross rates; borrowing abroad.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Charmadi Pumps, Mudigere road (Radhika, Kevin).
@@ -90,7 +90,7 @@ N023 · Ninety-three rupees forty-six.
 N024 · This is called interest rate parity. The spot rate, times one plus the rate at home, divided by one plus the rate over there.
 > 3 C: "INTEREST RATE PARITY: F = SPOT × (1 + HOME) ÷ (1 + FOREIGN)"
 
-N025 · Home on top. If you write the rate as rupees for a dollar, then the rupee stands on top. Two rupee words, both on top.
+N025 · Home on top. If you write the rate as rupees for a dollar, then the rupee stands on top. Rupees per dollar, so both rupee words stand on top.
 > 3 C: "₹ per $ → ₹ interest ON TOP"
 
 N026 · And for two years? The same step twice.
@@ -126,7 +126,7 @@ N034 · It gets weaker. The one with the higher interest stands at a discount in
 
 ## The price of tea
 
-N035 · There's a second way to look ahead. Not by interest, but by prices. If tea here gets dearer by five per cent a year, and over there by three, then the rupee loses its power faster.
+N035 · There's a second way to look ahead. Not by interest, but by prices. If tea here gets costlier by five per cent a year, and over there by three, then the rupee loses its power faster.
 > 5 C: "Inflation: India 5%, USA 3%"
 
 N036 · The same formula, only with inflation in the place of interest. Purchasing power parity.
@@ -147,10 +147,10 @@ N039 · Interest gives the forward rate. Prices give the spot rate that one expe
 N040 · The machines for Kenya come from Germany, and cost euros. The bank only knows two prices. A dollar is ninety rupees. A euro is one dollar ten. So what's a euro in rupees?
 > 6 C: "USD 1 = ₹90 · EUR 1 = USD 1.10 → EUR 1 = ₹ ?" · H: 10 s
 
-N041 · Ninety-nine. One goes over the dollar like over a bridge. This is a cross rate.
+N041 · Ninety-nine. One goes over the dollar, as if over a bridge. This is a cross rate.
 > 6 B: "90 × 1.10 = ₹99 · CROSS RATE through the dollar"
 
-N042 · And if the bank gives two prices, one at which it buys and one at which it sells? Then small times small, and large times large.
+N042 · And if the bank gives two prices, a bid rate at which it buys and an ask rate at which it sells? Then small times small, and large times large.
 > 6 C: "BID × BID · ASK × ASK"
 
 N043 · Eighty-four, and eighty-four twenty, for the dollar. The euro, one point nought eight, and one point nought eight two. The two prices for the euro in rupees?

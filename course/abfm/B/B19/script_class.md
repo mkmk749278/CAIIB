@@ -1,6 +1,6 @@
-# B19 · "Two Hundred Pumps at Seven Thousand: Which Cost Counts?" · CLASS EDITION (r1, with cue sheet)
+# B19 · "Two Hundred Pumps at Seven Thousand: Which Cost Counts?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
 - Syllabus: B6.2 — Relevant cost; sunk, avoidable and opportunity cost; special order, make or buy, product mix, keep or drop.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md` and `B_status.md` 6 and 7 (pump 10,000 / 6,000; fixed share 2,500; dealer 7,000 for 200; special cost ₹1,00,000; casing 420 outside, 460 on our sheet). Case: Sirimane Fans, Sringeri taluk (Renuka, Ashfaq).
@@ -140,7 +140,7 @@ N038 · Slowly. What is in the four hundred sixty? Three hundred eighty for mate
 N039 · Make it. Three hundred eighty against four hundred twenty.
 > 5 B: "380 < 420 → MAKE · saves ₹40 each"
 
-N040 · And if one could let the corner where the casings are made? Forty thousand a year. For eight hundred casings, how much is that per piece?
+N040 · And if one could rent out the corner where the casings are made? Forty thousand a year. For eight hundred casings, how much is that per piece?
 > 5 C: "Rent lost 40,000 ÷ 800 = ?" · H: 7 s
 
 N041 · Fifty. Now our own casing costs four hundred thirty. And Tejas is right after all.
@@ -158,7 +158,7 @@ N043 · The big lathe runs only so many hours. The solar pump leaves four thousa
 N044 · The hand pump. A thousand an hour, against eight hundred.
 > 6 B: "4,000 ÷ 5 = 800 an hour · 1,000 ÷ 1 = 1,000 an hour"
 
-N045 · So not the contribution per piece counts, but per unit of what is scarce. Hours, steel, sheets.
+N045 · So what counts is not the contribution per piece, but the contribution per unit of what is scarce. Hours, steel, sheets.
 > 6 C: "LIMITING (KEY) FACTOR: rank by CONTRIBUTION per unit of the LIMITING FACTOR · ✗ per product"
 
 N046 · A rough spade can be sold for three hundred. Polished, it brings four hundred. Polishing costs sixty. Polish it?
@@ -173,7 +173,7 @@ N047 · Yes, forty more. What the spade had cost up to that point doesn't matter
 N048 · The shop in Gadag has made a loss of two lakh. On paper. Shailaja wants to shut it.
 > 7 C: "Gadag shop: contribution 5 · own rent 3 · share of head office 4 → −2 (₹ lakh)"
 
-N049 · What goes away if it's shut? Five lakh of contribution. Three of rent. And the share of the head office? Dattatreya's salary runs on.
+N049 · What goes away if it's shut? Five lakh of contribution. Three of rent. And the share of the head office? Dattatreya's salary runs on. How does it end for the firm, if she shuts?
 > 7 C: "Closing: loses 5 · saves 3 · head office 4 stays → effect?" · H: 9 s
 
 N050 · The firm would be two lakh poorer. So the shop stays.
@@ -212,7 +212,7 @@ N059 · Question two. And if she had to turn away a hundred normal customers for
 N060 · Eighty thousand are lost. Still ten thousand more.
 > 8 B: "90,000 − 100 × 800 = +₹10,000"
 
-N061 · Question three. She has already paid thirty thousand for the drawing. Does this belong into the sum?
+N061 · Question three. She has already paid thirty thousand for the drawing. Does this go into the sum?
 > 8 C: "3. Drawing, ₹30,000 already paid → ?" · H: 5 s
 
 N062 · No. Sunk.
@@ -224,7 +224,7 @@ N063 · Question four. The fan blades. Own variable cost ninety, share of fixed 
 N064 · Make them.
 > 8 B: "90 < 105 → MAKE"
 
-N065 · Question five. Ashfaq could let the unused store for five thousand a month, but he keeps his old bicycles in it. What kind of cost is that?
+N065 · Question five. Ashfaq could rent out the unused store for five thousand a month, but he keeps his old bicycles in it. What kind of cost is that?
 > 8 C: "5. Rent he could get, but doesn't → ?" · H: 5 s
 
 N066 · Opportunity cost.

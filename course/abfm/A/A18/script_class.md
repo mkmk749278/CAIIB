@@ -1,6 +1,6 @@
-# A18 · "The Voucher That Came Back: What People Need" · CLASS EDITION (r1, with cue sheet)
+# A18 · "The Voucher That Came Back: What People Need" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A5.5 (part 1) — Motivation: content theories.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Desai, Shilpa, Akash, Ketan, Harsha, Ganapati); see `story_A.md`. Case: Araku Commercial Bank, Paderu (Lavanya, Somesh, Yamini).
@@ -17,7 +17,7 @@ N001 · The voucher is still lying on Ranjani's table. Five hundred rupees, for 
 N002 · She goes to him, and for once she doesn't ask about a file. Why do you come here every morning, Desai? He thinks for a long time. Because in the villages they wait for me, he says. They call me the bank.
 > 1 S: an old man on a motorcycle, children waving
 
-N003 · Then she asks Akash. For the salary, madam, I have a sister to marry. And Shilpa says, because here I can become somebody. Three people, three answers. Motivation is what makes a person want to do it. And today we look at what this can be.
+N003 · Then she asks Akash. For the salary, madam, I have a sister to marry. And Shilpa says, because here I can become somebody. Three people, three answers. Motivation is what makes a person want to put in effort. And today we look at what this can be.
 > 1 C: "MOTIVATION: what makes a person WANT to act"
 
 
@@ -131,7 +131,7 @@ N035 · A second pair is just as nasty. Status, the big car, is hygiene. Recogni
 N036 · The theory has several names, and they were asked four times. Two-factor theory. Motivation-hygiene theory. And also, satisfier and dissatisfier theory. It is always Herzberg.
 > 5 C: "TWO-FACTOR = MOTIVATION-HYGIENE = SATISFIER-DISSATISFIER theory"
 
-N037 · What does Ranjani do with this? First she has the fan repaired. And then she gives people work which is bigger, not just more. Ten files instead of five, that is only enlargement. But if Shilpa may decide on them herself, that is enrichment.
+N037 · What does Ranjani do with this? First she has the fan repaired. And then she gives people work which is bigger, not just more. Ten files instead of five, that is only job enlargement. But if Shilpa may decide on them herself, that is job enrichment.
 > 5 C: "1. fix hygiene · 2. add motivators: JOB ENRICHMENT (more responsibility) ✗ job enlargement (more of the same)"
 
 N038 · Which one is not a hygiene factor? Job security, status, responsibility, or the salary?
@@ -194,7 +194,7 @@ N054 · Theory Y. She trusts them, and she lets them do it.
 
 ## Case: Araku Commercial Bank, Paderu
 
-N055 · Five marks from the coffee hills. The Araku Commercial Bank in Paderu has raised all salaries by ten per cent. Lavanya, the manager, expected that everybody would now fly. But nothing happened.
+N055 · Now a five-mark case study from the coffee hills. The Araku Commercial Bank in Paderu has raised all salaries by ten per cent. Lavanya, the manager, expected that everybody would now fly. But nothing happened.
 > 8 C: "Case · Araku Commercial Bank, Paderu · Lavanya · salaries +10% · work: no change"
 
 N056 · Somesh, a clerk, says honestly, before, I was angry. Now I am not angry any more. That is all. And Yamini wanted to lead the new coffee loan desk. She was refused twice. Since then, she only asks about the canteen and her allowance.

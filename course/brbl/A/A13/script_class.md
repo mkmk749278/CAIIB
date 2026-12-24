@@ -1,6 +1,6 @@
-# A13 · "Money for One Night: Money Market, Deposit Insurance and the Dividend" · CLASS EDITION (r1, with cue sheet)
+# A13 · "Money for One Night: Money Market, Deposit Insurance and the Dividend" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 8.5 / 9.5 (r3); every point fixed
 - Syllabus: A3.8, A3.10 — Money market instruments and derivatives; deposit insurance, leverage, dividend.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Seethamma); see `story_A.md`. Case: Jenukal Commercial Bank, Arsikere (Vimala, Suresh).
@@ -146,7 +146,7 @@ N039 · So who is this DICGC, the Deposit Insurance and Credit Guarantee Corpora
 N040 · Its directors are chosen for three years, and for six at most. And it keeps three separate pots. One for the insurance, one for credit guarantees, and one general.
 > 6 C: "Nominated directors: 3 years, max 6 · 3 FUNDS: Deposit Insurance, Credit Guarantee, General · RBI may advance up to ₹5 crore"
 
-N041 · Now to the banks in it. Every new bank must be registered there, and within thirty days it is told that it is. If a bank may not take deposits any more, or loses its licence, the registration ends by itself.
+N041 · Now to the banks in it. Every new bank must be registered there, and within thirty days it gets the confirmation. If a bank may not take deposits any more, or loses its licence, the registration ends by itself.
 > 6 C: "Registration compulsory · intimation within 30 days · ends automatically: deposits prohibited, licence cancelled, wound up, merged"
 
 N042 · The premium can be fifteen paise a year for one hundred rupees, at most. And since April twenty twenty-six, not every bank pays the same. Whoever is safer pays less.
@@ -191,7 +191,7 @@ N052 · Seethamma has gone, and she is content. But Mubina is not. An insurance 
 N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. In India, three and a half per cent is enough for a normal bank. For the biggest ones it is four.
 > 8 C: "LEVERAGE RATIO = TIER 1 capital ÷ total EXPOSURE · India: 3.5% · D-SIBs: 4% · (world minimum 3%)"
 
-N054 · In the finance of companies, the word leverage means something else. He divides all assets by the owners' equity, that is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
+N054 · In corporate finance, the word leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
 > 8 C: "Company accounts: EQUITY MULTIPLIER = assets ÷ equity · DEBT-EQUITY = debt ÷ equity · DEBT-ASSETS = debt ÷ assets"
 
 N055 · A normal bank has tier one capital of seven hundred crore, and a total exposure of seventeen thousand five hundred. Is it enough?

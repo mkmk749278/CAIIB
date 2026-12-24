@@ -1,6 +1,6 @@
-# A19 · "Two Pay Slips: How People Decide to Work" · CLASS EDITION (r1, with cue sheet)
+# A19 · "Two Pay Slips: How People Decide to Work" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
 - Syllabus: A5.5 (part 2) — Motivation: process theories and incentives.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Akash, Shilpa, Ketan, Harsha); see `story_A.md`. Case: Kavaledurga Commercial Bank, Thirthahalli (Sumathi, Ganesh, Noor).
@@ -26,7 +26,7 @@ N003 · What people need, we saw last time, with the stairs and the fan. Today w
 N004 · What Akash is doing was described by John Stacy Adams. The equity theory. And please keep the year, because they have really asked only for that. Nineteen sixty-three.
 > 2 C: "EQUITY THEORY · J. STACY ADAMS · 1963 · a PROCESS theory"
 
-N005 · You put on one side what you get. Money, praise, a good chair. On the other side what you give. Time, effort, what you have learned. And then you don't look at the sum. You look at the ratio, and you compare it with somebody else.
+N005 · You put on one side what you get, the outcome. Money and praise. On the other side what you give, the input. Time, effort, what you have learned. And then you don't look at the sum. You look at the ratio, and you compare it with somebody else.
 > 2 C: "OUTCOME / INPUT, mine vs the other person's OUTCOME / INPUT"
 
 N006 · Let us calculate it. Thirty thousand rupees for forty-eight hours a week. How much is that for each weekly hour? And for the friend, with forty hours?
@@ -74,7 +74,7 @@ N018 · And at last, do I want to go to Kerala at all? This is valence, the valu
 N019 · The first two are mixed up again and again. The belief that good work will lead to a reward. Which one is that?
 > 3 C: "'Good performance will lead to a reward' = ?" · H: 6 s
 
-N020 · Instrumentality. Between the effort and the work, there is expectancy. Between the work and the reward, there is instrumentality.
+N020 · Instrumentality. Between effort and performance, there is expectancy. Between performance and reward, there is instrumentality.
 > 3 C: "Effort —E→ performance —I→ reward (V)"
 
 N021 · And then the three are multiplied. Not added. This is the heart of it. If only one of them is zero, then everything is zero.
@@ -90,7 +90,7 @@ N024 · Now with numbers, so take your calculator. Shilpa believes with zero poi
 > 3 C: "E = 0.8 · bonus: V 0.9, I 0.9 · promotion: V 0.7, I 0.5"
 
 N025 · And her colleagues will be jealous. That has a value of minus zero point four, and it is zero point three sure. For each of the three, multiply the value by how sure it is. Then add up. And what comes out, times zero point eight.
-> 3 C: "Jealousy: V −0.4, I 0.3 · F = E × Σ(V × I) = ?" · H: 22 s
+> 3 C: "Jealousy: V −0.4, I 0.3 · F = E × Σ(V × I) = ?" · H: 28 s
 
 N026 · Zero point eight one, plus zero point three five, minus zero point one two. That is one point zero four. Times zero point eight, it is about zero point eight three.
 > 3 C: "0.81 + 0.35 − 0.12 = 1.04 · 0.8 × 1.04 = 0.832"
@@ -110,7 +110,7 @@ N029 · Harsha writes a mail to the team. This month, please do your best. Ketan
 N030 · A goal should be clear, and it should be hard, but still possible. People must agree to it. And they must hear on the way how they are doing. Twelve house loans by the thirtieth, and we look at it every Friday. This works better than, do your best.
 > 4 C: "GOAL-SETTING THEORY · EDWIN LOCKE: SPECIFIC + DIFFICULT but attainable + ACCEPTED + FEEDBACK > 'do your best'"
 
-N031 · And Skinner says, look at what comes after the deed. If something good comes, people do it again. Praise for a clean cash book. Positive reinforcement.
+N031 · And Skinner says, look at what comes after the action. If something good comes, people do it again. Praise for a clean cash book. Positive reinforcement.
 > 4 C: "REINFORCEMENT THEORY · B. F. SKINNER · POSITIVE: add something good → behaviour INCREASES"
 
 N032 · And if something bad goes away, they do it again as well. Whoever files his report on time need not come to the Saturday meeting any more. This is negative reinforcement, and here most people make a mistake. It is not a punishment.
@@ -167,10 +167,10 @@ N046 · Variety six, identity five, significance four. Autonomy six, feedback fo
 N047 · Five, times six, times four. One hundred and twenty.
 > 6 C: "MPS = 120"
 
-N048 · At the end, what can a bank really give? Money in many clothes, bonus, a share in the profit, shares of the company, a pension, a house. These are the financial incentives.
+N048 · At the end, what can a bank really give? Money in many forms, bonus, a share in the profit, shares of the company, a pension, a house. These are the financial incentives.
 > 6 C: "FINANCIAL: pay, bonus, productivity-linked wage, profit sharing, ESOP, retirement benefits, perquisites"
 
-N049 · And without money. A career, a richer job, a thank you, safety, a seat at the table.
+N049 · And without money. A career, a richer job, a thank you, job security, a seat at the table.
 > 6 C: "NON-FINANCIAL: career advancement, job enrichment, recognition, job security, participation, empowerment, status"
 
 N050 · And the room itself, the canteen, the light, the chairs. It is part of the work environment. If shares of the company stand in this list, take them out. Shares are money.

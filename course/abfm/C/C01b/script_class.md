@@ -93,7 +93,7 @@ N023 · For an old roaster like this, which one makes sense?
 N024 · Replacement. Reproduction one takes only for things where it has to be exactly this one. A temple door, for example.
 > 4 C: "✓ REPLACEMENT · reproduction only if a replica is really needed"
 
-N025 · And the third way is for a company that only holds other companies. One values each by itself, and adds up.
+N025 · And the third way, the summation method, is for a company that only holds other companies. One values each by itself, and adds up.
 > 4 C: "SUMMATION (underlying asset) METHOD: value each part, ADD · holding companies"
 
 N026 · A question says, the cost approach is based above all on what? On sales? On share prices? Or on the cost of making or replacing the assets again?
@@ -117,7 +117,7 @@ N030 · But ours isn't new. What comes off? First it's worn. Three crore.
 N031 · Second, it's old-fashioned. It needs twice as much gas as a new one. That's functional obsolescence. One and a half.
 > 5 C: "− FUNCTIONAL obsolescence 1.5: outdated design"
 
-N032 · Third, there's something outside that the machine can do nothing about. Lorries have to go a long way round since the new road was built. How do you call this one?
+N032 · Third, there's something outside that the machine can do nothing about. Lorries have to go a long way round since the new road was built. It costs another half a crore. What do you call this one?
 > 5 C: "− cause OUTSIDE the asset 0.5 → ? obsolescence" · H: 6 s
 
 N033 · External. Or economic obsolescence.
@@ -162,7 +162,7 @@ N044 · And if one has a few months' time? That's an orderly liquidation, and br
 
 ## The people who stand in front
 
-N045 · Now the sum from the exam. A bank is being closed down. Its things bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares. What's left belongs to the ordinary shareholders. But who stands in front of them?
+N045 · Now the sum from the exam. A bank is being closed down. Its things bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares for sixty crore, at ten per cent. What's left belongs to the ordinary shareholders. But who stands in front of them?
 > 7 C: "Bank being wound up (₹ crore): assets 425 · outside liabilities 180 · preference capital 60, 10% cumulative, dividend unpaid 2 years · equity shares 10 crore"
 
 N046 · The preference shareholders. And they get something else too. For two years they got no dividend, and theirs is cumulative. How much is that?
@@ -171,7 +171,7 @@ N046 · The preference shareholders. And they get something else too. For two ye
 N047 · Twelve crore.
 > 7 B: "₹12 crore"
 
-N048 · So all of it now. And per share?
+N048 · So all of it now. Four hundred twenty-five, less the debts, less the sixty, less the twelve. And per share, with ten crore shares?
 > 7 C: "425 − 180 − 60 − 12 = ? · ÷ 10" · H: 15 s
 
 N049 · One hundred seventy-three crore. Seventeen rupees thirty.
@@ -180,7 +180,7 @@ N049 · One hundred seventy-three crore. Seventeen rupees thirty.
 N050 · If you forget the arrears, you get eighteen fifty. You can be sure that this stands among the answers.
 > 7 C: "✗ ₹18.50: arrears forgotten"
 
-N051 · And one that looks strange. Net value one thousand two hundred crore. To that comes interest, and they only say, between forty and sixty. Which number does one take?
+N051 · And one that looks strange. Net value one thousand two hundred crore. On top comes interest, and they only say, between forty and sixty. Which number does one take?
 > 7 C: "Interest 'between 40 and 60' → take?" · H: 5 s
 
 N052 · The middle. Fifty.
@@ -195,7 +195,7 @@ N054 · Sixty-two fifty.
 
 ## Case: Panemangalore Tiles
 
-N055 · Five marks from the river bank. Sunanda inherited a tile factory, and Elton wants to restructure it for her. All numbers in crore.
+N055 · Five marks from the river bank. Sunanda inherited a tile factory, and Elton wants to restructure it for her. All numbers in crore. The assets are worth one hundred. Outside debts thirty-eight. Preference shares twenty, at eight per cent, cumulative, and one year unpaid. A penalty of two point four is probable. And there are two crore ordinary shares.
 > 8 C: "Case · Panemangalore Tiles · Sunanda, Elton (₹ crore) · fair value of assets 100, incl. unused store 8 · outside liabilities 38 · 8% cumulative preference 20, 1 year unpaid · probable penalty 2.4 · 2 crore equity shares"
 
 N056 · Question one. The arrears on the preference shares?
@@ -205,7 +205,7 @@ N057 · One point six.
 > 8 B: "₹1.60 crore"
 
 N058 · Question two. The net asset value for the ordinary shareholders?
-> 8 C: "2. 100 − 38 − 20 − 1.6 − 2.4 = ?" · H: 13 s
+> 8 C: "2. 100 − 38 − 20 − 1.6 − 2.4 = ?" · H: 16 s
 
 N059 · Thirty-eight.
 > 8 B: "₹38 crore"
@@ -222,7 +222,7 @@ N062 · Question four. Elton wants to add the unused store once more, eight cror
 N063 · No. It's already in the hundred.
 > 8 C: "✗ DOUBLE COUNTING"
 
-N064 · Question five. Going by the earnings, a share would be worth thirty-one. The textbook fair value?
+N064 · Question five. Going by the earnings, a share would be worth thirty-one. The textbook fair value is the average of the two. How much?
 > 8 C: "5. ( 19 + 31 ) ÷ 2 = ?" · H: 6 s
 
 N065 · Twenty-five.

@@ -1,6 +1,6 @@
-# B09 · "When Do I Get My Money Back? Payback, ARR and ROI" · CLASS EDITION (r1, with cue sheet)
+# B09 · "When Do I Get My Money Back? Payback, ARR and ROI" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (154 for B09, B09b, B09c) and the plan (steps 1 to 5)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: B3.9 — Investment appraisal techniques: time value of money, payback, discounted payback, accounting rate of return, return on investment. (B09b: NPV, profitability index. B09c: IRR, MIRR.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Nandidurga Grapes, Chikkaballapur (Nagaveni, Tabrez).
@@ -33,7 +33,7 @@ N005 · Put a hundred rupees into the bank at ten per cent. After a year one hun
 N006 · That's the way forwards, compounding. Multiply by one plus the rate, once for each year.
 > 2 C: "FUTURE VALUE: FV = PV × (1 + r)ⁿ"
 
-N007 · And now walk backwards. One hundred and twenty-one in two years are worth a hundred today. So divide, once for each year. Discounting.
+N007 · And now walk backwards. One hundred and twenty-one rupees in two years are worth a hundred today. So divide, once for each year. Discounting.
 > 2 C: "PRESENT VALUE: PV = FV ÷ (1 + r)ⁿ"
 
 N008 · On your calculator, press seventy-two point six, divided by one point one, and the equals key twice.
@@ -60,7 +60,7 @@ N014 · And if interest is added four times a year, take a quarter of the rate a
 
 ## Payback
 
-N015 · Shailaja's first question needs none of this. When have I got my ten crore back? She adds up on her fingers. Three, six, nine.
+N015 · Shailaja's first question needs none of this. When do I have my ten crore back? She adds up on her fingers. Three, six, nine.
 > 3 C: "PAYBACK PERIOD: time to recover the initial investment"
 
 N016 · After three years nine crore are back, and one is missing. In the fourth year three come. So a third of this year. Three point three three years.
@@ -78,7 +78,7 @@ N019 · After three years fifty-five. Five are missing, of twenty-five. Three po
 N020 · And point two years aren't two months. Times twelve, two point four months.
 > 3 C: "0.2 year = 0.2 × 12 = 2.4 months"
 
-N021 · The exam likes to give you profit instead of cash. A machine costs eight lakh. The profit is one lakh twenty thousand, after ten per cent straight-line depreciation, but before fifty per cent tax.
+N021 · The exam likes to give you profit instead of cash. A machine costs eight lakh. The profit is one lakh twenty thousand, after ten per cent straight-line depreciation, but before fifty per cent tax. What is the payback period?
 > 3 C: "Cost ₹8 L · profit ₹1.2 L after 10% depreciation, before 50% tax → payback?" · H: 26 s
 
 N022 · After tax sixty thousand. Plus depreciation of eighty thousand, one lakh forty thousand. Eight by one point four, five point seven years.
@@ -132,7 +132,7 @@ N035 · The pumps bring one point two crore profit a year. And the machine costs
 N036 · But the money isn't stuck in it for five years in full. It becomes less each year. On average, half of the beginning and the end together. And add the working capital, for that stays in the whole time.
 > 5 C: "AVERAGE INVESTMENT = (COST + SALVAGE) ÷ 2 + WORKING CAPITAL"
 
-N037 · Nine and a half plus a half, by two, five. Plus a half, five and a half. And one point two by that, twenty-one point eight per cent.
+N037 · At the end the machine still brings half a crore, and half a crore of working capital stays in all the time. So nine and a half plus a half, by two, five. Plus a half, five and a half. And one point two by that, twenty-one point eight per cent.
 > 5 B: "2. AVERAGE basis: (9.5 + 0.5) ÷ 2 + 0.5 = 5.5 · 1.20 ÷ 5.5 = 21.8%"
 
 N038 · The same machine, and suddenly nearly twice as good. So read in the question on which basis.
@@ -147,10 +147,10 @@ N040 · Three by twenty, fifteen per cent. The average is fifteen, so twenty per
 N041 · The third way was the subject of a case that came thirty-one times. The annual basis. For each year, the profit of this year by the book value at its beginning.
 > 5 C: "3. ANNUAL basis: PAT of the year ÷ OPENING BOOK VALUE of that year"
 
-N042 · A machine for twelve lakh loses three lakh a year. In the first year it brings two point four profit, in the second two point seven.
+N042 · A machine for twelve lakh loses three lakh a year. In the first year it brings two point four lakh profit, in the second two point seven. What is the return in each year?
 > 5 C: "Cost ₹12 L · depreciation ₹3 L · PAT year 1 ₹2.4 L, year 2 ₹2.7 L → ARR each year?" · H: 22 s
 
-N043 · First year, two point four by twelve, twenty per cent. In the second, only nine stand in the books. Thirty per cent.
+N043 · First year, two point four by twelve, twenty per cent. In the second year, only nine lakh stand in the books. Thirty per cent.
 > 5 B: "2.4 ÷ 12 = 20% · 2.7 ÷ (12 − 3) = 2.7 ÷ 9 = 30%"
 
 N044 · And its weakness is quickly said. It uses book profit, not cash. And it doesn't know the time value either.
@@ -192,7 +192,7 @@ N054 · Varada, six crore profit on sixty, ten per cent. Sixty crore sales with 
 N055 · And if you take the profit before interest and tax instead, that is the return on capital employed. Eight by fifty, sixteen.
 > 6 B: "ROCE = EBIT ÷ CAPITAL EMPLOYED = 8 ÷ 50 = 16%"
 
-N056 · And one from the paper, with quite small steps. A thousand pieces at fifty rupees, thirty rupees variable costs each, eight thousand fixed. Sixty thousand invested.
+N056 · And one from the paper, with quite small steps. A thousand pieces at fifty rupees, thirty rupees variable costs each, eight thousand fixed. Sixty thousand invested. What is the return?
 > 6 C: "1,000 × ₹50 · variable ₹30 each · fixed ₹8,000 · invested ₹60,000 → ROI?" · H: 20 s
 
 N057 · Contribution twenty thousand, profit twelve. Twenty per cent.
@@ -210,7 +210,7 @@ N059 · Tabrez at the bank only takes projects under three years.
 N060 · Question one. The payback period?
 > 7 C: "1. Payback?" · H: 16 s
 
-N061 · After two years twenty-six. Fourteen are missing, of sixteen. Two point eight eight.
+N061 · After two years twenty-six. Fourteen lakh are missing, of sixteen. Two point eight eight.
 > 7 B: "2 + 14 ÷ 16 = 2.875 years"
 
 N062 · Question two. Does she get through at Tabrez's?

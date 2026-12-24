@@ -1,6 +1,6 @@
-# A16b · "The Uncle Finds a Match: When Two Banks Become One" · CLASS EDITION (r1, with cue sheet)
+# A16b · "The Uncle Finds a Match: When Two Banks Become One" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 4 to 7)
+- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A4.9 — Amalgamation of banking companies; moratorium.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the uncle, Seethamma); see `story_A.md`. Case: Talakona Commercial Bank, Tirupati (Hamsa, Mohan).
@@ -14,7 +14,7 @@
 N001 · The uncle has come himself, with a box of mangoes and a brochure. He lays the brochure on the table like the photograph of a bride. A bank in Udupi. Healthy, modest, forty branches.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Anasuya turns the pages. And whom does one have to ask, she says? The parents? Everybody, says Mubina. The directors, the shareholders, and at the end the RBI.
+N002 · Anasuya turns the pages. And whom do we have to ask, she says? The parents? Everybody, says Mubina. The directors, the shareholders, and at the end the RBI.
 > 1 S: a brochure and a box of mangoes
 
 N003 · There are two ways for two banks to become one. In the first one both want it, a voluntary amalgamation, like a marriage. In the other, one of them is so ill that somebody else has to decide. Today we do both, and you will keep them apart easily.
@@ -50,7 +50,7 @@ N011 · And only now the RBI. The papers go to its portal, PRAVAAH. The RBI look
 N012 · But if it says yes, then both banks and all the shareholders are bound by it. Everything passes over by itself. And the RBI can dissolve the old bank and have its name struck off. No court is needed for that.
 > 2 C: "Sanction binds all · assets and liabilities vest automatically · RBI may DISSOLVE the merged bank, Registrar strikes off the name"
 
-N013 · Who must follow these rules of twenty twenty-five? The normal commercial banks. A foreign bank isn't among them.
+N013 · Who must follow the RBI's amalgamation rules of twenty twenty-five? The normal commercial banks. A foreign bank isn't among them.
 > 2 C: "RBI Directions 2025: commercial banks (✗ foreign banks); partner may be SFB, LAB, payments bank or NBFC"
 
 N014 · And if a finance company wants to marry a bank? Then the tribunal for companies, the N-C-L-T, decides. But first they need a no-objection letter from the RBI.
@@ -74,7 +74,7 @@ N018 · Another shareholder did not come and did not write. Now he wants his mon
 N019 · No. He never said no.
 > 3 C: "✗ not a dissenting shareholder"
 
-N020 · And there is a side door through the High Court. A bank that can no longer pay may try to come to an agreement with those who lent it money. But the court may only say yes if the RBI writes, first, this can work. And second, it does not harm the depositors.
+N020 · And there is a side door through the High Court, an arrangement with the creditors. A bank that can no longer pay may try to come to an agreement with those who lent it money. But the court may only say yes if the RBI writes, first, this can work. And second, it does not harm the depositors.
 > 3 C: "s. 44B: HIGH COURT may sanction a compromise only if RBI CERTIFIES: workable + not detrimental to depositors"
 
 
@@ -218,7 +218,7 @@ N061 · And the shareholders, what majority?
 N062 · More than half in number, and two-thirds in value.
 > 8 M: "44A: Board 2/3 of total | notice 3 weeks, 2 papers | shareholders: majority + 2/3 value | RBI sanction, PRAVAAH | dissenter 3 months, RBI price | 45: moratorium ≤ 6 months, RBI drafts, Government sanctions | staff: 1 month, 3 years | 7 years"
 
-N063 · Think of two banks that became one in the last years. Which way was it, the marriage or the emergency?
+N063 · Think of two banks that became one in recent years. Which way was it, the marriage or the emergency?
 > 8 C: "Your task: one bank merger: s. 44A or s. 45?"
 
 N064 · Anasuya closes the brochure and gives it back. A fine bank, uncle. But we are still very young. We must learn to walk first. He is a little offended, and he eats the mango alone.

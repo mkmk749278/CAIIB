@@ -1,0 +1,150 @@
+<title>A16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Follow the form + The function that starts the bus + Four parts, and not five + The one in the middle + What did she hear? + The official way, and the other one + Why it does not arrive + A window with four panes (N001–N058)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N058", "text": "Ketan has an idea. He takes one single loan form and walks behind it, like a detective. On Monday it lies on Shilpa's table. On Tuesday with Prema. On Wednesday nobody knows. On Friday Ganapati finds it under a flower pot. The plan is good. The chart hangs on the wall. All chairs are taken, and by good people. And still, nothing moves. What is missing here? Think of a bus. The route is planned, the seats are in, the driver is hired. But somebody must say, now we go. That is the next function of management, and it is called directing. Directing means that you tell people what to do, and you show them how. You encourage them, and you stay beside them until it is done. The first three functions only prepare the work. This one sets it in motion. So if the paper asks which function starts the action, it is not planning, although planning comes first. It is directing. The books call it the heart of management. Who does it? Everybody who has at least one person under him, from Ranjani down to the head cashier. It never stops. And it goes from the top to the bottom. But be careful, it is more than giving orders. Harsha said on Monday, please hurry with the forms. And then he went to a meeting for four days. What did he forget? He did not look again. This is the follow-through. An order without it is only a wish. What do you gain from good directing? Everybody pulls the same rope. People show what is really in them. When something new comes, they are less afraid of it. And the office stays calm, because its parts work with each other. Two of its rules are asked by name. The first one, Shilpa wants a good salary, and the bank wants a good result. If you can show her that both grow together, you have harmony of objectives. And the second one you know from the van. One person, one boss. Unity of command. Directing has four parts. Look at one morning of Ranjani, and you see all of them. At nine she stands beside Akash and shows him how to close the cash bag. That is supervision. At ten she tells Prema that her file saved the bank two lakh, and Prema works with new energy until the evening. Motivation. At eleven she says that we will be the first region without paper, and people want to come along. She has not ordered it. Leadership. And in all of this she talks, and she listens. Communication. Without it, the other three do not reach anybody. The paper likes to put a fifth one beside them. Which of these is not a part of directing? Supervision, motivation, controlling, leadership. Controlling. It is a function of its own. The same holds for staffing. And each person needs something different. Akash needs somebody beside him. With Prema this would be an insult. So you choose the way which fits. The word supervisor has two meanings. Every manager supervises, so it is something that you do. And it is also a post, the one directly above the workers. This post is a hard one, because he stands in the middle. From above come the rules, and he carries them down. From below come the complaints, and he carries them up. If he keeps quiet, the bank is deaf. A book calls him guide, friend and philosopher. He is with them every day. He trains them at their place. If two of them quarrel, he brings them together. And he tells them what was good, and what they can do better. Is that the same as controlling? No. He helps while the work is going on. Controlling measures afterwards whether the target was reached. The clerks think that the new software is too slow. The head office knows nothing about it. Whose job was it to say so? The supervisor's. Back to the form under the flower pot. Harsha had said to Prema, please look at it soon. For him soon meant today. For Prema it meant this week. Both are honest people. The word communication comes from a Latin word for common. It is finished only when both have the same picture in the head. Sending is not enough. Let us walk with the sentence. Harsha has a thought, he is the sender. He puts it into words, that is encoding. The words are the message. It goes over the telephone, the channel. Prema gets it, the receiver. She makes a thought out of the words again, that is decoding. And here soon became this week. If she had said, so by Friday, he would have noticed it. This is feedback. And what disturbs it is called noise. It can be a drill in the street. But it can also be her worry about her child. It can come in at every point. Encoding, the sender does it. Decoding, the receiver. And because there is an answer, it is always a two-way street. Also, what you have said, you cannot take back. The books say, it is irreversible. A manager reads a mail and thinks, he wants to get rid of me. But nobody meant that. At which point did it go wrong? At the decoding. You can also sort it by how many people take part. First, you talk with yourself. Then with one other person, or a few. Then in a small group. Then in front of a hall. And the fifth, to thousands whom you never see, by newspaper or television or the internet. Intra is inside you, intrapersonal. Inter is between us, interpersonal. This pair is asked again and again. On the chart on Harsha's wall there are lines. What travels along them is formal. Orders go down, downward communication. Reports go up, upward communication. And from Shilpa to her colleague in Dharwad it goes sideways. There are five patterns for it. In the chain, each one tells the next. In the wheel, everything runs through the boss in the middle. In the circle, you may talk only to your two neighbours, and that takes a long time. In the free flow everybody talks with everybody. And in the last one, the inverted V, you may also go to the boss of your boss, for certain things. And the other way runs past the tea corner. No line, very fast, in all directions. The grapevine. Half of it is wrong. But a clever manager listens, because he hears there what people are afraid of. This one has four patterns too. One tells the next, like a single strand. Or one tells everybody, that is gossip. Or somebody tells whoever comes by, by chance, and that is probability. And the fourth is the most common one. You tell two people whom you trust. And each of them has two more. Cluster. Savita has heard that the branch in Gadag will close. She tells it to two friends, only to them. Which network? Cluster. There are four walls where a sentence can stop. The first wall is made of words, a semantic barrier. A technical word that she does not know, a bad translation, or simply the word soon. The second one is in the head, a psychological barrier. She has already judged before you have finished. She is not listening. Or she does not trust you. The third one is built by the organisation itself. Six floors, stiff rules, and a boss to whom one may not go. Nobody has a meeting, and there is no box for ideas. And the fourth one sits in the person himself, a personal barrier. He is afraid that he will lose his authority. So he keeps the bad news back. How much gets lost on the way? Two well-known writers said, about thirty per cent is lost at every step, if you only pass it on by word of mouth. So of one hundred parts, seventy arrive at the second person. And at the third one? Forty-nine. After two steps, half of it is gone. This is why the form was under the flower pot. What helps? Think first, and only then speak. Speak so that he understands it, not so that you sound clever. Ask others before you speak. And let the listener say it in his own words. Then look again. And listen, really listen. A circular is full of short forms, and the clerks do not understand it. A clerk does not believe the circular, because the last three were not true. Which walls are these? The first is semantic, the second psychological. Ranjani never knew that she speaks very fast. Shilpa told her last week. Everybody had known it, only she did not. There is a drawing for this, a window with four panes. Joseph Luft and Harrington Ingham made it, and from Joe and Harry it got its name, the Johari Window. What both of us know about me, that is the open pane. What only the others know is my blind spot. What only I know, I hide. And what nobody knows is the unknown. How does the open pane become bigger? If you let others tell you something, the blind spot shrinks. If you tell something about yourself, the hidden one shrinks. Harsha is afraid of speaking in front of people, and he has told nobody. In which pane is this? In the hidden one."}]}, {"file": "part_2.mp3", "section": "Case: Brahmagiri Commercial Bank, Ponnampet + Five at the flower pot + Say it back (N059–N088)", "turns": [{"speaker": "Teacher", "first": "N059", "last": "N088", "text": "Now five marks from Ponnampet. The Brahmagiri Commercial Bank wants all branches to open at nine from Monday onwards. Lalitha, the general manager, tells it to her deputy by phone. He tells the regional head, and he tells Thimmaiah, the manager in Ponnampet. Thimmaiah has understood, from next month. On Monday, customers stand before a closed door. But the driver of the cash van had known the right day all along, from two friends. Question one. Lalitha's message goes from the top to the bottom, one after the other. Which direction, and which network? Downward, and the single chain. Question two. How much of a message is still there after three such steps, if thirty per cent is lost each time? A little over a third. Thirty-four point three per cent. Question three. What should Lalitha have asked for at the end? Feedback. Tell me, from when do you open? Question four. From whom did the driver know it? What is this way called? The grapevine. And as it went through trusted friends, it was a cluster. Question five. Planning, organising, staffing, all of this was done. Which function failed here? Directing. Five short ones, and then we put the flower pot somewhere else. One. Which function initiates the action? Directing. Two. You talk with yourself on the way home. Which level? Intrapersonal. Three. Who does the encoding? The sender. Four. Everything runs through one boss in the middle. Which formal network? The wheel. Five. The others know it, and you do not. Which pane? The blind spot. Look away from the screen. That is feedback now, you to me. The four parts of directing? Supervision, motivation, leadership and communication. And what lies between the sender and the receiver? Encoding, the message and the channel. Then she decodes it, and gives feedback. Give one instruction tomorrow, and then ask, please tell me what you will do now. You will be surprised. By Thursday the form needs only two tables. Ketan has walked behind it again, and this time he had to run. Ranjani laughs. But he does not laugh. I noticed something, he says. When you ask Shilpa, she runs. When you ask old Desai, he does it on Saturday. And when you ask Akash, he asks ten times. You are the same person. Yes, says Ranjani. And perhaps that is the mistake."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

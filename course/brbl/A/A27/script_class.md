@@ -29,7 +29,7 @@ N004 · For this there is a council. The Financial Stability and Development Cou
 N005 · In two thousand eight a committee under Raghuram Rajan wrote a report about how finance in India should be reformed. One of its ideas was this council.
 > 2 C: "Idea: RAGHURAM RAJAN Committee, 2008"
 
-N006 · The Government did it in December twenty ten. Before that there was another round, with a very long name, the High Level Coordination Committee. The council took its place.
+N006 · The Government did it in December twenty ten. Before that there was an older body, with a very long name, the High Level Coordination Committee. The council took its place.
 > 2 C: "Set up: 30 DECEMBER 2010 · replaced the HIGH LEVEL COORDINATION COMMITTEE on Financial Markets (HLCCFM)"
 
 N007 · Now the most important trap. Did Parliament make a law for it? No. The Government set it up by a simple notification. So the council isn't a statutory body. Three times a paper asked which sentence was wrong, and this was the one.
@@ -65,7 +65,7 @@ N015 · And because the name also says development, they should make finance gro
 N016 · And now comes what they don't do. Here the points are lost. They don't set the repo rate. That's for the six people of the Monetary Policy Committee.
 > 3 C: "✗ REPO RATE, monetary policy → RBI / MPC"
 
-N017 · They don't bring money into the market or take it out. That's for the RBI, each day. And they don't inspect a single bank. That's for the RBI's own Board for Financial Supervision.
+N017 · They don't manage the liquidity, they don't bring money into the market or take it out. That's for the RBI, each day. And they don't inspect a single bank. That's for the RBI's own Board for Financial Supervision.
 > 3 C: "✗ managing LIQUIDITY → RBI · ✗ inspecting one bank → RBI (BFS)"
 
 N018 · Four things. Bring the regulators together. Watch the large groups. Manage the liquidity in the market. Strengthen stability. Which is not the council's work?
@@ -89,7 +89,7 @@ N022 · Big table, the minister. Small table, the Governor. If you take only one
 N023 · Who else sits there? The heads of SEBI, of insurance, of pensions. The head of the insolvency board, and of the authority for GIFT City. And several secretaries of the Government, with its chief economic adviser.
 > 4 C: "Members: heads of SEBI, IRDAI, PFRDA, IBBI, IFSCA · secretaries (Finance, DEA, DFS, Revenue, MCA, MeitY) · CHIEF ECONOMIC ADVISER"
 
-N024 · And who writes the papers? For the small table, a department of the RBI. For the big one, the Ministry of Finance.
+N024 · And who writes the papers? This is the secretariat. For the small table, a department of the RBI. For the big one, the Department of Economic Affairs, in the Ministry of Finance.
 > 4 C: "SECRETARIAT: big table = Ministry of Finance (DEA) · small table = RBI, Financial Stability Department"
 
 N025 · Under the small table there are working groups. One helps the regulators with technical questions. One is for financial inclusion and literacy, and a deputy governor leads it. And one looks only at the large groups.
@@ -107,13 +107,13 @@ N027 · The Governor. And a deputy governor.
 N028 · Now a case that really happened once. Somebody invents a product, half insurance and half fund. SEBI says, that's mine. The insurance people say, no, ours.
 > 5 S: two hands pulling at one paper
 
-N029 · Then it goes to a joint committee. And this one does stand in a law, in the RBI Act, section forty-five Y. So here you have the opposite of the council.
+N029 · Then it goes to a joint committee. And this one stands in a law, in the RBI Act, section forty-five Y. So here you have the opposite of the council.
 > 5 C: "JOINT COMMITTEE, s. 45Y, RBI ACT: STATUTORY · for HYBRID products (part RBI, SEBI, IRDAI or PFRDA)"
 
 N030 · Seven people sit in it. The Finance Minister is in the chair, and the Governor is the vice-chairperson. The Secretary for Financial Services calls it together.
 > 5 C: "7 MEMBERS: chair FINANCE MINISTER · vice-chair RBI GOVERNOR · convener: Secretary, FINANCIAL SERVICES"
 
-N031 · Within three months it must decide. And then all four must follow it.
+N031 · Within three months it must decide. And then all four regulators must follow it.
 > 5 C: "Decision in 3 MONTHS · BINDING on all four regulators"
 
 N032 · The council and the joint committee. Which one stands in a law, and whose word is binding?
@@ -137,7 +137,7 @@ N036 · Question one. Which forum looks at her group as a whole?
 N037 · The F-S-D-C, with its group for conglomerates.
 > 6 C: "FSDC · IRF-FC"
 
-N038 · Question two. Who watches over the housing finance company alone?
+N038 · Question two. A housing finance company is a finance company that lends for homes. Who watches over it alone?
 > 6 C: "2. Housing finance company → regulator?" · H: 5 s
 
 N039 · The RBI.
@@ -155,7 +155,7 @@ N042 · Question four. Irfan writes, the council is a statutory body, chaired by
 N043 · It isn't statutory. And the Finance Minister is in the chair.
 > 6 C: "✗ statutory · ✗ Governor (he chairs the Sub-Committee)"
 
-N044 · Question five. Shanta wants the council to lower the repo rate, for her housing loans.
+N044 · Question five. Shanta wants the council to lower the repo rate, for her housing loans. Can it?
 > 6 C: "5. Ask FSDC to cut the repo rate?" · H: 5 s
 
 N045 · Wrong door. The Monetary Policy Committee decides that.

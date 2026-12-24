@@ -1,0 +1,150 @@
+<title>A22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A bank that smells of milk + Society, and bank + One lakh, and two crore + How much to one person? + The chairs, and the paper + And us? + Case: Gangavali Urban Co-operative Bank, Ankola + Five spoons + Two masters, once more (N001–N074)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N074", "text": "Mrs. Pai has brought curd, in a steel pot, because she doesn't like to come with empty hands. She runs the milk cooperative in the next village, and it has a small bank, with four hundred members and one steel cupboard. My brother-in-law says the RBI has nothing to do with us, she says. We're a society. We belong to the State. Is it true? Half true, says Mubina. You have two masters. Today we look at both of them, and at which one may do what. And at the end we hold your bank next to ours, because we are a private bank, and that is on the syllabus too. We are a company, with shareholders. A cooperative bank isn't a company, it is a cooperative society. In the exam they ask it just like that, what kind of organisation is it? And where does it get its birth certificate? If it works in one state only, from the State, under the State's own law. If it works in more than one, then under the Multi-State Co-operative Societies Act of two thousand two. This master is the registrar. In one state the registrar of the State, and for the larger ones the Central Registrar. He looks at the society, the members, the elections. And everything that has to do with banking is under the second master, the RBI. The Banking Regulation Act holds for them too. But it goes through a side door, section fifty-six. There it says which sections are read a little differently. Together one calls this dual control. So the RBI may come, Mrs. Pai. She sets down the pot. Only some very small ones stay outside. The village credit societies, the PACS. But only if they fulfil two things. They don't call themselves a bank, and nobody can draw cheques on them. A cooperative bank has branches in Karnataka and Goa. Under which Act is it registered? And who watches over its banking? Under the Multi-State Co-operative Societies Act. And the RBI. How much capital must such a bank have, as the Act says? One lakh rupees, capital and reserves together. This was asked twice. One lakh, says Vikrant, that's a motorcycle. Yes, and that is why the RBI has set its own line for the banks in towns. We call them urban cooperative banks, UCB. At least two crore if it is small and sits in one district. Five crore for all others. So look at what the question asks. The Act, one lakh. The RBI, two or five crore. The RBI has put these banks into four tiers, like four boxes, by their deposits. Up to one hundred crore is the first. Up to one thousand is the second. Up to ten thousand the third, and above it the fourth. Each time one zero more. The first box needs nine per cent capital against its risks. The other three need twelve. Such a bank has deposits of six hundred crore. Which box, and how much capital in per cent? The second. Twelve per cent. In a village everybody knows everybody, and so a big loan goes quickly to the brother of the president. So there is a wall. To one borrower at most fifteen per cent of the Tier one capital. To a group which belongs together, twenty-five. This came as a sum. Paid-up capital eighteen hundred and fifty. Retained earnings three hundred and seventy-five. Reserves one hundred and seventy-five. Together two thousand four hundred. That is the Tier one capital. Fifteen per cent of it is three hundred and sixty. Now a new one. Capital nine hundred, retained earnings four hundred, reserves three hundred. How much for one borrower, and how much for a group? Sixteen hundred. Two hundred and forty for one, four hundred for a group. On the Board of an urban cooperative bank, at least two people must know their trade. They must have worked in a bank at a higher level, or know law, accounts or finance. There's one exception, the bank of salary earners, for example of a factory's workers. And how long may somebody sit? In our bank eight years. In a cooperative bank it used to be eight too, but since twenty twenty-five it's ten. And sitting on two chairs is not allowed. With one exception, and it is new as well. A director of the district bank who was elected into the Board of the State's cooperative bank may keep both. If the Board fails, the RBI can send it home. At a bank registered under the law of one State, it talks to the State Government first. And its balance sheet? In the form of the third schedule of the Banking Regulation Act. Just like ours. There is also a Schedule Three in the Companies Act, and it's waiting for you in the options. Even the Bankers' Books Evidence Act of eighteen ninety-one applies to them. A certified copy from the ledger counts in court. It can give out shares too, or bonds for at least ten years, if the RBI agrees. But no member can simply bring back his share and take the money. Everything else from this year's reform holds for them as for us. Up to four nominees. And the fortnight which ends on the fifteenth, and on the last day of the month. A cooperative bank has nine directors, and one of them is a retired bank manager. The others are farmers. What is missing? And how many years may one of them stay at the most? A second professional. And ten years. And now our own bank next to it, says Anasuya. We are a private sector bank. You know most of it already from the last classes, so let's put it on one page. What is a banking company at all? A company that does banking in India. But if a cement factory takes deposits only to pay for its own cement, it isn't one. Without a licence, nothing goes. And if it's taken away, we have thirty days to appeal, to the Central Government. The Act wants only five lakh of capital, or ten lakh if we were in Mumbai or Kolkata. The RBI wants many hundred crore for a licence. It is the same trick as with Mrs. Pai. Our shares stand in a row, four to two to one. If we may issue four, two must be sold, and one must be paid. A vote ends at a limit which the RBI may raise up to twenty-six per cent. And from abroad may come up to seventy-four per cent. In a public sector bank only twenty. Up to forty-nine without asking, above that the Government must agree. Of a hundred rupees of loans, forty go to the priority sector. Our authorised capital is eight hundred crore. How much must be subscribed at least, and how much must be paid of that? Four hundred. And two hundred. A foreign bank wants sixty per cent of a private bank. Which way must it go? Through the Government. Five marks from Ankola, on the coast road. The Gangavali Urban Co-operative Bank works in Karnataka only, and its deposits are eighty crore, all from one district. Nalini is the manager. Its Tier one capital is six crore rupees. Baburao, the brother of the president, wants a loan of one crore. Question one. Which box is the bank in, and how high must its capital ratio be? The first. Nine per cent. Question two. What is the lowest net worth that the RBI wants to see here? Two crore. It is a small one, in one district. Question three. Can Baburao have his crore? Fifteen per cent of six crore is ninety lakh. So one crore is too much. Question four. The president says, only the Registrar may inspect us. Is he right? No. For banking there is the RBI. Question five. The bank wants to open a branch in Goa. Which law must it change over to? To the Multi-State Co-operative Societies Act. There is curd for everybody, in small cups. One question for each spoon. One. The capital of a cooperative bank, by the Act? One lakh. Two. The balance sheet goes by which schedule, of which Act? The third, of the Banking Regulation Act. Three. How many professionals on the Board of an urban cooperative bank? Two. Four. Foreign money in a private bank, up to how much? Seventy-four per cent. Five. And in a public sector bank? Twenty. Look away from the screen. The two masters of Mrs. Pai. Who are they, and what does each look after? The registrar looks after the society and its elections. The RBI looks after the banking. Is there an urban cooperative bank in your town? Find its deposits, and put it into the right box. Mrs. Pai rinses her pot at the tap. Two masters, she says, I had that at home too. My husband and his mother. Vikrant laughs so much that he spills his curd on the red book. He wipes it with his sleeve. Then he holds up his phone. Here is an advertisement for a payments bank, he says. No loans, it says there. What kind of bank gives no loans?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
