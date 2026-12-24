@@ -1,0 +1,241 @@
+# C13 · "How Long Does a Judge Take?" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: C11.1–C11.4, C13.1, C13.3 — the RDB Act 1993, the DRT, its limit, who may go, what is a debt.
+- Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
+- Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Town Co-operative Bank has the second mortgage; see `story_C.md` and `C_status.md`.
+- Figures: loan 15 + interest 6 = 21 lakh ✓ ≥ 20; consortium 8 + 7 + 6 = 21 ✓. Case: Sirwar Canal Bank (Chandramma, Rehman): 17 + 4.50 = 21.50 lakh ✓; second loan 12 lakh ✗.
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## A line on the calendar
+
+N001 · How long does it take there? Savitri doesn't answer at once. She takes the calendar off the nail and turns back the pages. My first case at an ordinary court began in the year when my daughter was born, she says. When we got the judgment, she could drive. Shivappa laughs, and then he doesn't laugh any more.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
+
+N002 · That's exactly why a court was invented that does nothing but bank debts. The Debts Recovery Tribunal. We'll look at who may go there, from what amount, and with what kind of debt. The amount alone was asked seventeen times.
+> 1 C: "THE DEBTS RECOVERY TRIBUNAL: why · from what amount · who · which debt"
+
+
+## Two committees and a renamed Act
+
+N003 · In the eighties, bank cases were piled up in the courts to the ceiling. Two committees said, we need our own tribunals. The first was called Tiwari, in nineteen eighty-one. The second one, ten years later, you know from other classes. Whose was it?
+> 2 C: "SPECIAL TRIBUNALS recommended by: TIWARI, 1981 · ?, 1991" · H: 5 s
+
+N004 · Narasimham. And two years after him, the Act came. So which year is it?
+> 2 C: "NARASIMHAM, 1991 · the Act = ?" · H: 5 s
+
+N005 · Nineteen ninety-three. It counts from the twenty-fifth of June of that year, although it was signed only in August.
+> 2 C: "Act 51 of 1993 · in force from 25 JUNE 1993"
+
+N006 · And its name? When it was born, it was called Recovery of Debts Due to Banks and Financial Institutions. In twenty sixteen, another law gave it a shorter one. Recovery of Debts, and?
+> 2 C: "Old: RDDBFI ACT · today: RECOVERY OF DEBTS AND ? ACT, 1993" · H: 6 s
+
+N007 · Bankruptcy. The insolvency code renamed it. The year behind the name stayed.
+> 2 C: "RECOVERY OF DEBTS AND BANKRUPTCY ACT, 1993 ( RDB ACT ) · renamed by the Insolvency Code, 2016"
+
+N008 · In the beginning it nearly went wrong. The Delhi High Court struck it down. The borrower couldn't even hold up his own claim against the bank. Parliament repaired it in two thousand. And what did the Supreme Court say in the end, valid or not?
+> 2 C: "DELHI HIGH COURT 1995: struck down · amended 2000 · SUPREME COURT 2002 = ?" · H: 5 s
+
+N009 · Valid. It's stood since then.
+> 2 C: "VALID"
+
+
+## The number
+
+N010 · And now the number. There are two of them in the options, an old and a new one. From how many lakh may a bank go to the tribunal?
+> 3 C: "DRT: debt of ₹ ? lakh or more" · H: 6 s
+
+N011 · Twenty lakh. That's been so since September twenty eighteen. Before that it was ten.
+> 3 C: "₹20 LAKH or more · since 6 September 2018 · old: ₹10 lakh"
+
+N012 · In the printed Act you still find the ten. The Government may change the number by a notification, but not below one lakh. If somebody owes nineteen lakh, where does the bank go?
+> 3 C: "Debt ₹19 lakh → ?" · H: 5 s
+
+N013 · To the ordinary civil court.
+> 3 C: "CIVIL COURT"
+
+N014 · And what goes into these twenty lakh? Only the loan, or the interest too?
+> 3 C: "₹20 lakh = PRINCIPAL only / PRINCIPAL + INTEREST?" · H: 5 s
+
+N015 · Both together. This case came in the exam. A bank gave fifteen lakh. Today there's six lakh of interest on it as well. May it go to the tribunal?
+> 3 C: "15 + 6 = ? lakh ≥ 20?" · H: 7 s
+
+N016 · Twenty-one lakh. Yes.
+> 3 B: "21 ≥ 20 ✓"
+
+N017 · And three banks that have lent together, a consortium? Eight lakh, seven lakh, six lakh. None of them gets to twenty by itself. May they?
+> 3 C: "CONSORTIUM: 8 + 7 + 6 = ? lakh" · H: 8 s
+
+N018 · Yes. One adds them up. Twenty-one.
+> 3 B: "21 ≥ 20 ✓ · counted together"
+
+N019 · Careful, here's the trap. With the glue, it was above one lakh. With the tribunal, it's from twenty lakh. And if a borrower complains to the tribunal about the glue, does he need the twenty lakh?
+> 3 C: "Borrower's complaint under SARFAESI s. 17 → ₹20 lakh needed?" · H: 6 s
+
+N020 · No. This limit is only for the bank that wants its money.
+> 3 C: "✗ only for a bank's recovery application"
+
+
+## Who has a key?
+
+N021 · Not everybody may go there. The nationalised banks, the private ones, State Bank, the Regional Rural Banks, all of them can. And a co-operative bank? That depends on something. On what?
+> 4 C: "CO-OPERATIVE BANK → DRT: depends on ?" · H: 6 s
+
+N022 · On whether it works in several States. Only the multi-State one may go to the tribunal. That's been so since twenty thirteen.
+> 4 C: "MULTI-STATE co-operative bank ✓ · other co-operative banks ✗"
+
+N023 · The manager of the Town Co-operative Bank only works in Raichur. So he can't come along, and he has to go his own way, under the co-operative law.
+> 4 S: a man with a thin file on a bench
+
+N024 · And apart from banks, the financial institutions. You've met two of them. The one who buys loans. And the one who looks after the holders of bonds. What are they called?
+> 4 C: "FINANCIAL INSTITUTION: public institutions + ? + ?" · H: 8 s
+
+N025 · The asset reconstruction company, and the debenture trustee.
+> 4 C: "ASSET RECONSTRUCTION COMPANY · DEBENTURE TRUSTEE registered with SEBI"
+
+
+## What is a debt?
+
+N026 · What may one ask for there? Every debt from banking business. Does it need a security?
+> 5 C: "DEBT: must it be secured?" · H: 5 s
+
+N027 · No. That's a big difference from the glue. The tribunal takes debts without security too.
+> 5 C: "✗ SECURED or UNSECURED"
+
+N028 · And with bonds that aren't paid, the trustee has to send a notice first. It isn't sixty days here. How many is it?
+> 5 C: "DEBT SECURITIES, listed: unpaid ? days after the trustee's notice" · H: 5 s
+
+N029 · Ninety.
+> 5 C: "90 DAYS"
+
+N030 · Two things must be true on the day when the bank files. The debt must still exist. And it must still be something the law allows one to recover. So what mustn't have happened to it?
+> 5 C: "On the filing date: still existing · not ?" · H: 6 s
+
+N031 · It mustn't be time-barred. Too late is too late here as well.
+> 5 C: "TIME-BARRED"
+
+N032 · And what can be taken for it? More than you'd think. Houses, machines, money that other people still owe him in the future. Even a trade mark.
+> 5 C: "PROPERTY: immovable, movable, receivables, PATENTS, TRADEMARKS"
+
+
+## Two hats
+
+N033 · The tribunal wears two hats. The first one you know now, the bank's debts. The second one it got in twenty sixteen. If a person can't pay any more, not a company but a human being, or a partnership firm. Who decides about their insolvency?
+> 6 C: "Insolvency of INDIVIDUALS, PARTNERSHIP FIRMS → ?" · H: 6 s
+
+N034 · The Debts Recovery Tribunal. For companies it's another one, the National Company Law Tribunal. So that such people don't have to travel far, the tribunal comes to them, to every district headquarters.
+> 6 C: "DRT · companies: NCLT · CIRCUIT SITTINGS at district headquarters"
+
+N035 · And above it sits the appellate tribunal, the D-R-A-T. How do you get there? With an appeal against an order of the first one.
+> 6 C: "DRAT: appeals against orders of the DRT"
+
+N036 · And the civil courts? If the thing belongs to the tribunal, they're out. Only two kinds of court still have a say. Which ones?
+> 6 C: "Bar on courts, except ? and ?" · H: 6 s
+
+N037 · The Supreme Court, and the High Courts.
+> 6 C: "SUPREME COURT · HIGH COURTS ( Art. 226, 227 )"
+
+N038 · One word more, because it was asked. The Act speaks of the appointed day. Is that the twenty-fifth of June, or the day on which this one tribunal was opened?
+> 6 C: "APPOINTED DAY = 25 JUNE 1993 / the day this tribunal was set up?" · H: 6 s
+
+N039 · The day when this tribunal was set up. So every tribunal has its own.
+> 6 C: "the day this DRT or DRAT was ESTABLISHED"
+
+
+## Case: Sirwar Canal Bank
+
+N040 · Five marks from Sirwar. Sirwar Canal Bank, a private bank, lent seventeen lakh to Rehman for a tractor workshop. With interest of four and a half lakh, he hasn't paid. His brother owes the same bank twelve lakh for another loan, also with interest. Chandramma in the legal department is to decide where to go.
+> 7 C: "Case · Sirwar Canal Bank · Rehman: ₹17 lakh + interest ₹4.50 lakh · his brother, separate loan: ₹12 lakh with interest · Chandramma"
+
+N041 · Question one. How much does Rehman owe, and may the bank go to the tribunal with it?
+> 7 C: "1. 17 + 4.50 = ? lakh ≥ 20?" · H: 9 s
+
+N042 · Twenty-one and a half lakh. Yes.
+> 7 B: "21.50 ≥ 20 ✓"
+
+N043 · Question two. The brother's loan. Can she add it on?
+> 7 C: "2. Brother's ₹12 lakh → add?" · H: 6 s
+
+N044 · No. That's another borrower. She has to go to the civil court for it.
+> 7 C: "✗ another debtor → CIVIL COURT"
+
+N045 · Question three. Rehman says, I gave no security, so this tribunal has nothing to do with me. Right or wrong?
+> 7 C: "3. No security → DRT not competent?" · H: 5 s
+
+N046 · Wrong. It takes unsecured debts too.
+> 7 C: "✗ wrong"
+
+N047 · Question four. Chandramma's chief says, the limit's ten lakh, take the brother along. What does she tell him?
+> 7 C: "4. ₹10 lakh limit → ?" · H: 6 s
+
+N048 · That was before September twenty eighteen. Now it's twenty.
+> 7 C: "old · now ₹20 LAKH"
+
+N049 · Question five. Rehman can't pay anybody any more, and wants to go into insolvency as a person. Before whom?
+> 7 C: "5. INDIVIDUAL insolvency before ?" · H: 5 s
+
+N050 · Before the same tribunal.
+> 7 C: "DRT"
+
+
+## Six leaves of the calendar
+
+N051 · Savitri holds six old calendar leaves in her hand. A question on each.
+> 8 S: six calendar leaves
+
+N052 · One. In what year was the tribunal's Act made?
+> 8 C: "Q1. RDB ACT = ?" · H: 4 s
+
+N053 · Nineteen ninety-three.
+> 8 C: "1993"
+
+N054 · Two. From how many lakh?
+> 8 C: "Q2. DRT ≥ ₹ ? lakh" · H: 4 s
+
+N055 · Twenty.
+> 8 C: "20"
+
+N056 · Three. Loan alone, or with interest?
+> 8 C: "Q3. PRINCIPAL / + INTEREST" · H: 4 s
+
+N057 · With interest.
+> 8 C: "PRINCIPAL + INTEREST"
+
+N058 · Four. May a co-operative bank that works in only one State go there?
+> 8 C: "Q4. Single-State co-operative bank?" · H: 4 s
+
+N059 · No.
+> 8 C: "✗"
+
+N060 · Five. Who recommended such tribunals first?
+> 8 C: "Q5. First committee = ?" · H: 4 s
+
+N061 · Tiwari.
+> 8 C: "TIWARI, 1981"
+
+N062 · Six. The insolvency of a company. Is it for the D-R-T?
+> 8 C: "Q6. COMPANY insolvency → DRT?" · H: 4 s
+
+N063 · No, for the company law tribunal.
+> 8 C: "✗ NCLT"
+
+
+## A court in four words
+
+N064 · Why, how much, who, and what. Four words, and you can tell the whole tribunal. What do you say to each?
+> 9 C: "WHY · HOW MUCH · WHO · WHAT → ?" · H: 20 s
+
+N065 · Because the courts were full, and two committees wanted it. From twenty lakh with interest. For banks, multi-State co-operative ones, reconstruction companies, and debenture trustees. And for debts with and without security, so long as it isn't too late.
+> 9 M: "WHY: TIWARI 1981, NARASIMHAM 1991 → RDB ACT 1993 ( old RDDBFI ), in force 25 June 1993 · valid, Supreme Court 2002 | HOW MUCH: ₹20 LAKH + ( since 6 September 2018, old 10 ) · principal + interest · consortium together · below: civil court | WHO: banks, RRB, multi-State co-operative, ARC, debenture trustee | WHAT: secured or unsecured, not time-barred · bonds after 90 days | SECOND HAT: insolvency of individuals and firms · companies NCLT | ABOVE: DRAT · Supreme Court, High Courts | APPOINTED DAY: each tribunal's own"
+
+N066 · Look at one old loan in your branch. Loan and interest together, does it get to twenty? You'll learn the number that way without trying.
+> 9 C: "Your task: one account, principal + interest ≥ 20 lakh?"
+
+N067 · Savitri hangs the calendar back on its nail. Four crore forty, she says, that's more than twenty lakh. In the law it says that they should finish within half a year.
+> 9 C: "The law's aim: 180 days"
+
+N068 · And do they, asks Shivappa. That depends, she says, on who's sitting up there.
+> 9 C: "Next time: who sits in the tribunal"
