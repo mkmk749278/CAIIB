@@ -1,0 +1,150 @@
+<title>A23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Girija's three advertisements + Not everything for everybody + The payments bank + The small finance bank + The local area bank + Case: three visitors from Bhadravathi + Seven flowers + The three pages, from memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "Girija wraps her jasmine in old newspapers, and today she has kept three pages. On each there is a bank with an odd name. A payments bank. A small finance bank. A local area bank. Are these real banks, she asks? Yes, all three have a licence from the RBI. But each can only do a part, or only for certain people, or only in a small place. From this one class came seventy of the old questions that we have collected. Nearly all of them ask the same few numbers. So today we go slowly, and we say each number twice. Our bank does everything. Deposits, loans, transfers. That is a universal bank. The three on the newspaper are differentiated banks. They picked a corner for themselves. What is good about it? They know their corner well. They can give very small loans without security, or very large ones for roads and power stations, and the RBI can regulate each kind according to its risk. Now the exam asks, which one isn't an advantage? The answer is always the same. That they offer all banking services to all. This is exactly what they don't do. A committee under Nachiket Mor drew two pictures for it, in twenty thirteen. In the horizontal one, a Horizontally Differentiated Banking System, in short HDBS, the bank still does everything, but only for one region or one trade. In the vertical one it takes only one or two pieces out. Only payments, for example. HDBS. Is it a full-service bank, or a bank for one piece only? A full-service bank. Now the first page. A payments bank is for people who earn their money far from home and want to send it to their mother. It takes deposits and sends money. And one thing it never does. It gives no loans. How much money must somebody have to open one? One hundred crore. One hundred crore, for the payments bank. And the founder must hold at least forty per cent of it, for the first five years. After that, must he go down to twenty-six? No. That was only in the draft. Many answers still print it. How much may one customer keep there, at the end of a day? Two lakh rupees. Until April twenty twenty-one, it was one lakh. Two lakh today. Now the cards. A debit card costs the bank nothing but your own money. That may be given out. A credit card is a loan in plastic. And loans are forbidden. So, debit card yes, credit card no. It can sell insurance and mutual funds of others, and it can work as an agent for another bank. But deposits from Indians abroad, from NRIs, it may not take. And what does it do with the deposits, if it doesn't lend them? It puts at least seventy-five per cent into Government paper, for up to one year. And at most twenty-five per cent into other banks. In the exam, the bank had deposits of four hundred crore. Seventy-five per cent, so three hundred crore at least into Government paper. Now you. Two hundred and forty crore. How much into Government paper at least, and how much into other banks at most? One hundred and eighty. And sixty. Two numbers more. Capital against risks, fifteen per cent. And the leverage ratio, three per cent. That is its own capital against all that it owes others. Turn it round, and it means that it may owe at most thirty-three times what it owns. One answer key had the fraction upside down. Its own money stands on top. And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean record for five years. And residents of India must own and control him. Three sentences. It takes deposits up to two lakh. It gives debit cards, and no credit cards. It gives loans like any other bank. Which are right? The first two. The second page. This one gives loans, and that's what it is made for. The vegetable seller, the small farmer, the woman with two sewing machines. At least half of its loans must be small ones, up to twenty-five lakh each. And sixty per cent must go to the priority sector. Until twenty twenty-five it was seventy-five, so be careful with old books. How much capital? This number has moved twice, and you'll meet all three. In twenty fourteen one hundred crore. Then in twenty nineteen two hundred. And since November twenty twenty-five, three hundred crore. Three hundred is right today. If an urban cooperative bank turns into one, it can begin with one hundred and fifty crore. And then it has five years to come to three hundred. In which form? This too has come again and again. A public limited company, under the Companies Act of twenty thirteen. And the licence comes under section twenty-two of the Banking Regulation Act. It may not have any subsidiaries. Is there a minimum turnover? No. If ten crore of turnover stands in the option, somebody made it up. And if it grows up, can it become a bank like ours? Yes, it can apply. Then it must have been a good bank for five years, with a profit in the last two. Gross bad loans at most three per cent, and net at most one. And it must be big enough. A net worth of one thousand crore. And since December twenty twenty-six something new has been added, total assets of fifty thousand crore, on average over four quarters. A payments bank and a small finance bank. How much capital does each need today? One hundred crore. And three hundred crore. And under which Act is the small finance bank registered as a company, and under which is it licensed? The Companies Act. And section twenty-two of the Banking Regulation Act. The third page is the smallest, and the oldest. Nineteen ninety-six. The idea was, the savings of a small region should stay there and become loans there. How large is its region? Three districts at the most, and they must touch each other. Three neighbours. And the capital? Five crore. Not twenty-five, and not ninety-five, though a printing mistake once said so. At least two crore of it from the founders. Can it be a partnership, three friends together? An answer key said yes. That is wrong. A public limited company, with a licence of the RBI, under the same Banking Regulation Act as ours. Only for two small things does one look into the law of the rural banks, liquidity and interest rates. This doesn't make it a rural bank. A shareholder's votes end at twenty-six per cent, as everywhere. It must hold nine per cent capital. And twelve per cent of its loans must go to the weaker sections. How many are there still? Two. Coastal in Vijayawada, and Krishna Bhima Samruddhi in Mahbubnagar. A third one, Subhadra in Kolhapur, lost its licence in December twenty twenty. That is why old answers say three. So keep the two numbers apart, districts and banks. How much capital, how many districts, how many are working today? Five crore, three, two. Five marks from the steel town. Three people come to Mubina on one day. Sumangala runs a chain of supermarkets and wants to open a payments bank. Feroz has an urban cooperative bank with a net worth of one hundred and sixty crore. He wants to turn it into a small finance bank. Thomas has six crore, and wants to start a local area bank with two friends as partners. Question one. May a supermarket chain apply at all? And with how much capital? Yes, it may. With one hundred crore. Question two. Her payments bank collects eight hundred crore in deposits. How much must go into Government paper? Seventy-five per cent. Six hundred crore. Question three. She would also like to give her good customers a credit card. No. That would be a loan. Question four. Does Feroz have enough to begin? And how much must he have after five years? Yes, one hundred and fifty is enough at first. Later three hundred. Question five. Thomas has written down Shivamogga, Chikkamagaluru and Kochi. Find two mistakes. Kochi doesn't touch the other two. And it must be a public limited company, not a partnership. Seven jasmine buds lie on the counter, one for each short question. Say the answer before Girija has picked it up. One. The highest balance in a payments bank? Two lakh. Two. Its capital ratio? Fifteen per cent. Three. The founder's share in the first five years? Forty per cent. Four. The minimum capital for a small finance bank today? Three hundred crore. Five. At least half of its loans must be small ones. Up to what amount each? Twenty-five lakh. Six. The minimum capital for a local area bank? Five crore. Seven. Who watches over a local area bank? The RBI. Cover up your notes. Payments, small finance, local area. First the capital of each. One hundred crore, three hundred crore, five crore. And what is the special limit of each one? The first gives no loans. The second must lend small. The third stays in three districts. Look at the shops in your street. Which one is an agent for a payments bank? You'll be surprised how many there are. Girija takes her pages back, because she needs them for the flowers. And this one, she says, and unfolds a fourth. Gold loans in five minutes, any day, no questions. It has a lion on it. That isn't a bank at all, says Vikrant. But it lends like one, says Mubina. And who watches it? Then it's quiet for a moment, and one only hears the paper rustle."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

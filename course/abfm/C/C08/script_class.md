@@ -1,6 +1,6 @@
-# C08 · "With the Loan on Its Back" · CLASS EDITION (r1, with cue sheet)
+# C08 · "With the Loan on Its Back" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
 - Syllabus: C3.3 — Enterprise value and its multiples: EV/EBITDA, EV/EBIT, EV/Sales, EV/FCFF, EV/Book value (invested capital).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -54,7 +54,7 @@ N012 · Can this number go below zero? A firm has shares worth two hundred, a lo
 N013 · Minus seventy. So this does exist. The market then thinks they'll burn up the cash.
 > 2 B: "NEGATIVE EV = −70: cash > market cap + debt"
 
-N014 · And why must the cash go, if one then divides by EBITDA? Think for a second. What does cash earn that isn't in the operating profit?
+N014 · And why must the cash go, if one then divides by the operating profit, by EBITDA? Think for a second. What does cash earn that isn't in there?
 > 2 C: "Why deduct cash in EV/EBITDA?" · H: 6 s
 
 N015 · Interest. And the interest from it isn't in EBITDA. Leave it in, and the ratio gets too big.
@@ -165,7 +165,7 @@ N044 · And now, as with price to earnings. Not what neighbours cost, but what i
 N045 · Fifty.
 > 7 B: "75 × 2/3 = 50"
 
-N046 · And this half you divide, as always, by rate less growth. Twelve less five. What's half a rupee by seven per cent?
+N046 · And this half you divide, as always, by the cost of capital, the WACC, less growth. Twelve less five. What's half a rupee by seven per cent?
 > 7 C: "0.50 ÷ ( 0.12 − 0.05 ) = ?" · H: 8 s
 
 N047 · Seven point one four.
@@ -240,7 +240,7 @@ N068 · An exam question from two cycles ago, slightly changed. The enterprise v
 N069 · One and a half.
 > 8 B: "1.5"
 
-N070 · And deserved? Return on invested capital less growth, by rate less growth. Kudla fifteen, five and twelve. What ratio does she deserve?
+N070 · And deserved? Return on invested capital less growth, by rate less growth. Kudla's return on invested capital is fifteen, its growth five, and the rate twelve. What ratio does she deserve?
 > 8 C: "( 15 − 5 ) ÷ ( 12 − 5 ) = ?" · H: 8 s
 
 N071 · One point four three. When is this ratio above one?
@@ -255,7 +255,7 @@ N073 · There's also a cousin with a professor's name, Tobin's Q. It takes what 
 
 ## Case: Handigodu Brushes
 
-N074 · Five marks from the arecanut villages near Sagara. Fiona makes brushes in Handigodu, and Narendra wants to buy the whole firm. Four crore shares at sixty rupees each. Loans one hundred, preference shares twenty, and forty in the till. All crore. Operating profit is thirty-two, and depreciation eight.
+N074 · A case with five marks, from the arecanut villages near Sagara. Fiona makes brushes in Handigodu, and Narendra wants to buy the whole firm. Four crore shares at sixty rupees each. Loans one hundred, preference shares twenty, and forty in the till. All crore. Operating profit is thirty-two, and depreciation eight.
 > 9 C: "Case · Handigodu Brushes · Fiona, Narendra (₹ crore) · 4 crore shares × ₹60 · debt 100 · preference 20 · cash 40 · EBIT 32 · depreciation 8"
 
 N075 · Question one. The market value of the shares?

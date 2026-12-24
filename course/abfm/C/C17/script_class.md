@@ -63,7 +63,7 @@ N014 · So one writes the divorce before the wedding. In one of the finest claus
 N015 · Because I don't know on which side I'll be sitting. Two children share a cake like that too. One cuts, the other chooses.
 > 3 C: "( also called shotgun, Russian roulette )"
 
-N016 · And there are exits with animal words. If I sell, I may drag you along, drag-along. And if you sell, may I run after you and sell as well, at the same price?
+N016 · And there are two clauses for getting out, and they rhyme. If I sell, I may drag you along, drag-along. And if you sell, may I run after you and sell as well, at the same price?
 > 3 C: "DRAG-ALONG: the big one may force the small one to sell too · small one may join the sale = ?" · H: 6 s
 
 N017 · Tag-along. Drag protects the big one, tag the small one.
@@ -75,7 +75,7 @@ N018 · Rohini and Nazeer write all that into a contract between them. In the ar
 N019 · The articles. So the clauses have to go in there as well.
 > 3 C: "ARTICLES prevail → write the clauses INTO the articles"
 
-N020 · Why do partnerships break nevertheless? Often because one of them only came to learn. When he's seen how it's done, what does he do?
+N020 · Why do so many partnerships break? Often because one of them only came to learn. When he's seen how it's done, what does he do?
 > 3 C: "Partner has learnt everything → ?" · H: 5 s
 
 N021 · He leaves, and does it alone.
@@ -87,13 +87,13 @@ N021 · He leaves, and does it alone.
 N022 · Third way. Nazeer doesn't want to share, he wants to command, but Kudla should stay Kudla. So Malnad sits down on the roof. How many votes does one need so that the other one becomes a subsidiary?
 > 4 C: "HOLDING COMPANY / SUBSIDIARY: votes needed = ?" · H: 6 s
 
-N023 · More than half. Or one decides who sits on the board. And with exactly fifty per cent?
+N023 · More than half. Or one decides who sits on the board. Now two partners with fifty per cent each, and neither controls the board. Is the firm a subsidiary of one of them?
 > 4 C: "> 50% of voting power OR control of the BOARD · exactly 50% → subsidiary?" · H: 6 s
 
-N024 · No. Exactly fifty isn't enough, unless one has the board as well.
+N024 · No, of neither one.
 > 4 C: "✗ must be MORE than half · Companies Act s. 2(46), 2(87)"
 
-N025 · The accountants ask differently. They have three questions. Do you have power over the firm? Does your gain go up and down with its result? And the third joins the two. Can you use your power, for what?
+N025 · Must Kudla be counted into Nazeer's accounts? The accountants ask differently from the lawyers. They have three questions. Do you have power over the firm? Does your gain go up and down with its result? And the third joins the two. Can you use your power, for what?
 > 4 C: "Ind AS 110 CONTROL: 1 POWER · 2 VARIABLE RETURNS · 3 ability to use power to ?" · H: 6 s
 
 N026 · To change your own gain. All three have to be a yes.
@@ -115,7 +115,7 @@ N030 · A pure holding company. If it's big, it may need a registration with the
 ## A little money, a lot of power
 
 N031 · Now a trick which one should have seen once. Kudla's shares are worth sixty crore. A company in the middle buys fifty-one per cent of them. Take the calculator. What does it need?
-> 5 C: "60 × 51% = ?" · H: 8 s
+> 5 C: "60 × 51% = ?" · H: 12 s
 
 N032 · Thirty crore sixty. And Nazeer doesn't buy the middle one whole, but again only fifty-one per cent. What does he need?
 > 5 C: "30.60 × 51% = ?" · H: 9 s
@@ -144,7 +144,7 @@ N039 · No. Each is a person of its own. That's why one builds groups like that.
 N040 · A guarantee of the parent company.
 > 5 C: "CORPORATE GUARANTEE"
 
-N041 · On the stock exchange, though, the firm on the roof is worth less than its parts. Its shares in others are worth five hundred crore. The market takes off thirty per cent. What does it cost?
+N041 · On the stock exchange, though, the firm on the roof is worth less than its parts. That's the holding company discount. Its shares in others are worth five hundred crore. The market takes off thirty per cent. What does it cost?
 > 5 C: "500 − 30% = ?" · H: 8 s
 
 N042 · Three hundred fifty.
@@ -174,25 +174,25 @@ N048 · Then comes Monday. Three hundred people are standing in the yard, and wa
 N049 · Do I keep my job? If one waits two months with the answer, the best ones have gone. They always find something else first.
 > 6 C: "TALK on day one: jobs, pay, reporting · STAY BONUS for key people"
 
-N050 · And how closely does one put the two together? Two professors made four fields out of it. If one pours one firm completely into the other, it's called absorption. If one leaves it alone, because its value lies in its own ways, what is it?
+N050 · And how closely does one put the two together? Two professors made four approaches out of it. If one pours one firm completely into the other, it's called absorption. If one leaves it alone, because its value lies in its own ways, what is it?
 > 6 C: "HASPESLAGH-JEMISON: ABSORPTION = fully merged · left with its autonomy = ?" · H: 6 s
 
-N051 · Preservation. Like a jam that one doesn't stir. For Kudla and its brand, which would you take?
-> 6 C: "PRESERVATION · Kudla: absorption / preservation?" · H: 5 s
+N051 · Preservation. Like a jam that one doesn't stir. If one swallowed Kudla whole, what would Nazeer lose?
+> 6 C: "PRESERVATION · Kudla absorbed whole → what is lost?" · H: 5 s
 
-N052 · Preservation. The other two are quick. If both learn from each other and each keeps its own will, it's symbiosis. And if you only hold it as an investment, it's holding.
+N052 · The brand, and the people who make it. So for Kudla, preservation. The other two are quick. If both learn from each other and each keeps its own will, it's symbiosis. And if you only hold it as an investment, it's holding.
 > 6 C: "Need for each other LOW, freedom HIGH = PRESERVATION · both HIGH = SYMBIOSIS · need HIGH, freedom LOW = ABSORPTION · both LOW = HOLDING"
 
-N053 · For two or three years one compares every month what was promised, and what's come. With each saving stands a name. Why a name?
+N053 · For two or three years one compares every month what was promised, and what's come. Beside each planned saving stands somebody's name. Why a name?
 > 6 C: "TRACK SYNERGIES 2 to 3 years, each with a NAMED owner → why?" · H: 6 s
 
-N054 · Because otherwise nobody was it.
+N054 · Because otherwise nobody's responsible.
 > 6 C: "ACCOUNTABILITY · an INTEGRATION OFFICE runs the first 100 days"
 
 N055 · The biggest example you know from your own trade. On the first of April twenty seventeen, five associate banks and the Bharatiya Mahila Bank were merged into the State Bank. The paper asked for the biggest difficulty afterwards. Not the computers, and not the signs over the door. There were two. What do you think?
 > 6 C: "SBI + 5 associate banks + Bharatiya Mahila Bank, 1 APRIL 2017 → biggest challenges = ?" · H: 9 s
 
-N056 · The people, thousands of employees from different houses. And the bad loans, which one had inherited together.
+N056 · The people, thousands of employees from different houses. And the bad loans that came over with the banks one merged.
 > 6 C: "INTEGRATING EMPLOYEES + managing NPAs"
 
 
@@ -267,11 +267,11 @@ N077 · Five. In what year did the associate banks go into the State Bank?
 N078 · Twenty seventeen.
 > 8 C: "2017"
 
-N079 · Six. In an auction the winner has paid too much. What's it called?
-> 8 C: "Q6. = ?" · H: 4 s
+N079 · Six. A firm that only holds other firms is worth less than its parts. What's this gap called?
+> 8 C: "Q6. Holding firm < sum of its parts = ?" · H: 4 s
 
-N080 · Winner's curse.
-> 8 C: "WINNER'S CURSE"
+N080 · The holding company discount.
+> 8 C: "HOLDING COMPANY DISCOUNT"
 
 
 ## Four ways to live

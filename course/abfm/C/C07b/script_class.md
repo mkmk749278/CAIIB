@@ -1,6 +1,6 @@
-# C07b · "The Year of the Flood" · CLASS EDITION (r1, with cue sheet)
+# C07b · "The Year of the Flood" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 7 of C07)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
 - Syllabus: C3.2 — Equity multiples: price-to-book, price-to-sales, price-to-cash-flow, dividend yield; private firms.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -33,7 +33,7 @@ N005 · And now the price above it. For price to book, you divide the market pri
 N006 · Two and a half times.
 > 2 B: "PRICE-TO-BOOK ( P/B ) = MARKET PRICE PER SHARE ÷ BOOK VALUE PER SHARE = 2.5 times"
 
-N007 · Kudla's neighbours stand at two and a half as well, let's say. What would hers be worth?
+N007 · Suppose Kudla's neighbours, comparable firms, stand at two and a half as well. What would hers be worth?
 > 2 C: "2.5 × 32 = ?" · H: 6 s
 
 N008 · Eighty rupees.
@@ -66,7 +66,7 @@ N016 · Three.
 
 ## Two formulas, and which one they want
 
-N017 · Now the ratio that a firm deserves. You know the way. Payout by return less growth, that was price-earnings. Times the return on equity, and it's done.
+N017 · Now the ratio that a firm deserves. You know the way. Payout by required return less growth, that was price-earnings. Times the return on equity, and it's done.
 > 3 C: "JUSTIFIED LEADING P/B = RETURN ON EQUITY × PAYOUT RATIO ÷ ( k − g )"
 
 N018 · Take return on equity at twenty per cent, half of it paid out, required return fifteen per cent, and growth ten per cent. The justified price to book?
@@ -129,7 +129,7 @@ N034 · And if a firm has a loss, and little in the books as well? A young one, 
 N035 · Sales. Price to sales is the ratio for young firms, for firms with losses, and for those that go up and down. And sales are harder to dress up than profits.
 > 5 C: "PRICE-TO-SALES ( P/S ): START-UPS · LOSS-MAKING · CYCLICAL firms"
 
-N036 · One divides the market value of all the shares by the sales. A case that ran for three cycles. A hundred lakh shares at a hundred rupees, and sales of five hundred crore. What's price to sales?
+N036 · One divides the market value of all the shares by the sales. A case that was asked in three exam cycles. A hundred lakh shares at a hundred rupees, and sales of five hundred crore. What's price to sales?
 > 5 C: "100 lakh × ₹100 = ₹100 crore · ÷ sales ₹500 crore = ?" · H: 11 s
 
 N037 · Zero point two.
@@ -171,7 +171,7 @@ N048 · Try one yourself: margin eight per cent, payout half, growth ten, and re
 N049 · One point one.
 > 5 B: "0.044 ÷ 0.04 = 1.1"
 
-N050 · And Kudla herself? Margin ten and a half, payout forty, growth five and a half, thirteen and a half wanted. That makes zero point five five four. On fifty rupees of sales, that comes to twenty-seven rupees seventy paise. Where have you heard this number before?
+N050 · And Kudla herself? Margin ten and a half, payout forty, growth five and a half, required return thirteen and a half. That makes zero point five five four. On fifty rupees of sales, that comes to twenty-seven rupees seventy paise. Where have you heard this number before?
 > 5 C: "0.105 × 0.40 × 1.055 ÷ 0.08 = 0.554 · × ₹50 = ₹27.7"
 
 N051 · With the price-earnings ratio, in the last class. It's the same thought, only begun one line higher up.
@@ -201,13 +201,13 @@ N056 · Mostly it only means that the price has fallen. And the dividend will pr
 N057 · Eighty from the books, eighty from the sales, eighty-four from the profit. So that's the price, says Nazeer. Now think. His own shares, he can sell with one tap. And Rohini hers?
 > 7 C: "₹84 · ₹80 · ₹80 → is this Kudla's price?" · H: 6 s
 
-N058 · No. She has to look for a buyer for months. For this one takes something off, the discount because it's hard to sell. And often another bit because she's small.
+N058 · No. She has to look for a buyer for months. For this one takes something off, the illiquidity discount, because it's hard to sell. And often a size discount too, because she's small.
 > 7 C: "UNLISTED firm: − ILLIQUIDITY ( MARKETABILITY ) DISCOUNT · size"
 
 N059 · Let's say a quarter off, from eighty. What's left?
 > 7 C: "80 × 0.75 = ?" · H: 5 s
 
-N060 · Sixty. And if Nazeer buys the whole company and gets full control over every decision, he has to pay extra on top.
+N060 · Sixty. And if Nazeer buys the whole company and gets full control over every decision, he has to pay extra on top, a control premium.
 > 7 B: "₹60 · + CONTROL PREMIUM if you buy control"
 
 N061 · And watch out for one exam trap in private deals: P slash E, with a slash, is our ratio. What is P-E without the slash?

@@ -39,3 +39,4 @@
 | B09 | Four men with one cheque each. | The man with the empty account, two months on a boat. | Kumaradhara Bank, Malpe; Belthangady Valley Bank: Yashwanti, Cyril |
 | B18 | Forty thousand and three loans, "Aren't you one bank?" | The gold chain given for safe keeping. | Kumaradhara Bank, Malpe; Shiroor Toll Bank: Kusuma, Rafiq |
 | B20 | "Where is this person?" A company born on Tuesday. | "Another book. A thicker one." | Kumaradhara Bank, Malpe; Tonse River Bank, Kemmannu: Lydia, Mahabala |
+| A23 | Girija's three newspaper pages with jasmine. | "And who watches it?" | Kumaradhara Bank, Puttur; three visitors from Bhadravathi: Sumangala, Feroz, Thomas |

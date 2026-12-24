@@ -174,7 +174,7 @@ N048 · A fifth.
 
 ## The whole menu
 
-N049 · So with what else can Nazeer pay? In four past questions on how to pay for a takeover, the right option was simply all of it together. Cash of his own, new shares, loans, and mixtures. But one word was behind it which you should be able to explain. The deal has to be closed on Friday. The big loan only comes in nine months. What does one take for the gap?
+N049 · So with what else can Nazeer pay? In four past questions on how to pay for a takeover, the right option was simply all of it together. Cash of his own and new shares, loans and mixtures. But one word was behind it which you should be able to explain. The deal has to be closed on Friday. The big loan only comes in nine months. What does one take for the gap?
 > 7 C: "FINANCING: own cash · shares · debt · hybrids · a COMBINATION | gap of a few months → ?" · H: 6 s
 
 N050 · A bridge loan. It lasts six to eighteen months, and its interest climbs, so that one gets off the bridge.

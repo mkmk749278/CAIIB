@@ -57,3 +57,5 @@
 | C12b | Six old rice bills in a row. | "Why do you want it at all?" It gets very quiet. | Kudla Foods, Mangaluru; Mallige Holdings, Udupi: Jenifer, Althaf |
 | C13 | Nazeer straightens his tie; the aunt and the man from Karkala. | "...somebody who can subtract." Nazeer raises his hand. | Kudla Foods, Mangaluru; Nishani Dairy, Kodagu: Agnes, Rahim |
 | C07 | Padmini counts twenty-one, twenty-two, twenty-three. | "There must be something that jumps less." | Kudla Foods, Mangaluru; Gajanur Pressure Cookers, Shivamogga: Suguna, Ignatius |
+| C07b | The brown flood line on the hall wall. | "You will need the price of the whole firm." | Kudla Foods, Mangaluru; Urdigere Lamps, Tumakuru: Benedicta, Nanjappa |
+| C08 | Two yellow autorickshaws, one with a loan. | "...a firm, a bank or a dream." | Kudla Foods, Mangaluru; Handigodu Brushes, Sagara: Fiona, Narendra |
