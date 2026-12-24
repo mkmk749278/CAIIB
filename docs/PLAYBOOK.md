@@ -991,6 +991,10 @@ clip the owner already likes gets repairs, not new ideas. `people.js` and `place
   180 minutes. Caption jobs of all subjects shared one phone folder ("captions"), which put 460 ABM, ABFM and BRBL files in JAIIB PPB: one folder per Drive folder now.
   Transcripts ask only for the original Hindi or English track. `status.txt` shows the list's progress, jobs coming back and the last failures with their reason, and
   `tools/phone/status.sh` says "PHONE OFFLINE" when nothing was heard for 10 minutes.
+- **A silent Gemini is shown on the owner's phone (2026-12-24, owner: "if we don't click allow nothing happens").** Google's "Let Gemini share info?" box is its own safety check: we do
+  not switch it off or write requests that talk it round. What we change is the waiting. Measured on 703 jobs: median 8 minutes, 9 of 10 done in 21, but the pool moved a silent job
+  only after 90. Now: a note "Gemini 3 is waiting" on the phone after 15 minutes without a start or 30 without an answer (7 AM to 11 PM; it goes away with the answer), the job moves
+  on after 30 / 55 minutes (lessons 120), and a silent Gemini rests 30 minutes, not 120. Fewer boxes: the pool writes the wake-up file for Claude itself, so a film job saves two files, not three.
 - **Replacing the Google Drive key (2026-12-22): `tools/phone/google_key.py`.** New Desktop client in our Google Cloud project → JSON in Downloads → one line on the phone: one sign-in moves the
   phone's remotes, CAIIB's and Margin of Error's GitHub secrets, and puts the three Claude-environment lines on the clipboard. The three values always change together. Other projects' GitHub
   secrets are only listed (some of their workflows read the token without a key). Delete the old key only after every place is checked. Reason: the environment held a key and a token that did not match.
