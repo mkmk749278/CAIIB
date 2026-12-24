@@ -84,7 +84,7 @@ N018 · Revathi glances toward the door. Should I call my neighbour to sign as m
 
 > 1 C: "NO introductions from existing account holders (old practice abolished)"
 
-N019 · Pause at the counter for a quick check. A new customer brings his PAN card, a one-month-old electricity bill, and a neighbour to sign as introducer. Is PAN an OVD, how long does he have to bring an updated OVD, and is an introducer needed?
+N019 · Pause at the counter for a quick check. A new customer brings his PAN card, an Aadhaar card with his old address, a one-month-old electricity bill, and a neighbour to sign as introducer. Is PAN an OVD, how long does he have to bring an updated OVD, and is an introducer needed?
 
 > 1 C: "Check: 1. PAN = OVD? · 2. Time after deemed OVD? · 3. Introducer needed?" · H: 8 s
 
@@ -94,7 +94,7 @@ N020 · No, PAN is for tax reporting, not an OVD. He gets three months to submit
 
 ## Who gets checked: due diligence, joint holders, NRIs and beneficial owners
 
-N021 · Revathi's personal account is sorted, so she opens a thick folder. She has four more people in mind: her husband, her brother in Muscat, her business partners, and her office clerk. Who gets checked?
+N021 · Revathi's personal account is sorted, so she opens a thick folder. She has four more people in mind: her husband, her brother in Muscat, her business partners, and her salaried accountant. Who gets checked?
 
 > 1 C: "Step 2: Who must undergo Customer Due Diligence (CDD)?"
 
@@ -102,11 +102,11 @@ N022 · Checking a customer means Customer Due Diligence, or CDD: verifying the 
 
 > 1 C: "CDD = identify & verify customer + BO · understand purpose · ongoing monitoring"
 
-N023 · If a bank cannot finish CDD, it must refuse the account, or close an existing one and consider a Suspicious Transaction Report. Once done, CDD sits at the customer-code level, so a KYC-compliant customer needs no fresh check to open another account or send an NEFT from her own account.
+N023 · If a bank cannot finish CDD, it must refuse the account, or close an existing one and consider a Suspicious Transaction Report. Once done, CDD is linked to the customer ID, so a KYC-compliant customer needs no fresh check to open another account or send an NEFT from her own account.
 
 > 1 C: "CDD fails → refuse/close & consider STR · existing KYC customer: CDD at UCIC level"
 
-N024 · What about a walk-in who holds no account at Kadamba Bank? Full Customer Identification Procedure, or CDD, is mandatory in three situations: opening an account, any domestic walk-in transaction of fifty thousand rupees and above, and any international money transfer of any rupee amount.
+N024 · What about a walk-in who holds no account at Kadamba Bank? Full Customer Due Diligence, or CDD, including Customer Identification Procedure, is mandatory in three situations: opening an account, any domestic walk-in transaction of fifty thousand rupees and above, and any international money transfer of any rupee amount.
 
 > 1 C: "Mandatory CDD: 1. Account opening · 2. Walk-in domestic >= Rs 50,000 · 3. ANY international transfer"
 
@@ -122,11 +122,15 @@ N027 · Then Revathi asks about her brother in Muscat, a Non-Resident Indian hol
 
 > 1 C: "NRI with Indian passport only: no second OVD required"
 
-N028 · For NRIs, Persons of Indian Origin, and, since September twenty twenty-six, Foreign Portfolio Investors, a bank may accept an original certified copy of the passport or OVD, plus a recent photograph and PAN or Form sixty.
+N028 · He is an NRI, a Non-Resident Indian. For him, and for Persons of Indian Origin, the bank may take a copy of the passport or OVD, if the right person has certified it. With it go a photograph and PAN or Form sixty.
 
 > 1 C: "NRIs, PIOs & FPIs (added Sep 2026): certified copy of OVD/passport + photo + PAN/Form 60"
 
-N029 · Six authorities abroad can certify that copy: an overseas branch of an Indian scheduled commercial bank, a correspondent bank, a Notary Public, a Court Magistrate, a Judge, or the Indian Embassy or Consulate.
+N028a · Since September twenty twenty-six the same door is open for Foreign Portfolio Investors. These are funds from abroad that invest in India.
+
+> 1 C: "From Sept 2026: also Foreign Portfolio Investors (FPIs)"
+
+N029 · Six authorities abroad can certify that copy: an overseas branch of an Indian scheduled commercial bank, a correspondent bank, meaning a foreign partner bank, a Notary Public, a Court Magistrate, a Judge, or the Indian Embassy or Consulate.
 
 > 1 C: "Certified by: overseas branch of Indian SCB · correspondent bank · Notary Public · Magistrate/Judge · Indian Embassy/Consulate"
 
@@ -134,7 +138,7 @@ N030 · Now Revathi reaches her spice-packing firm. Because a firm or company ca
 
 > 1 C: "Legal entity account: KYC of 1. Entity · 2. ALL authorised signatories · 3. Beneficial Owners (BO)"
 
-N031 · Why hunt for a Beneficial Owner, or BO? Because shells hide real people. A BO is always a living natural person who ultimately owns or controls the entity, may differ from the account holder, and must be identified under Prevention of Money Laundering Rule nine, sub-rule three.
+N031 · Why hunt for a Beneficial Owner, or BO? Because a paper company can hide the real people. A BO is always a living person who in the end owns or controls the entity. It need not be the account holder. The rule stands in the Prevention of Money Laundering Rules, rule nine, sub-rule three.
 
 > 1 C: "Beneficial Owner = natural person(s) who ultimately own or control a legal entity (mandatory)"
 
@@ -150,7 +154,7 @@ N034 · For a partnership firm, any natural person owning or entitled to more th
 
 > 1 C: "Partnership BO: > 10% of capital/profits (old pre-Mar 2023: > 15%)"
 
-N035 · For a trust, the author, the trustee, and any beneficiary with ten per cent or more interest, plus anyone with ultimate effective control, are BOs. Old books say fifteen per cent; March twenty twenty-three lowered it to ten per cent or more.
+N035 · For a trust, listen to the small difference: ten per cent or more, not more than ten. The author, the trustee and any beneficiary with ten per cent or more are BOs, and so is anybody with the final control. Old books say fifteen per cent.
 
 > 1 C: "Trust BO: author, trustee, beneficiaries with >= 10% interest (old pre-Mar 2023: >= 15%)"
 
@@ -220,7 +224,7 @@ N049 · What if that customer asks for credit? Under OTP-based Aadhaar e-KYC, th
 
 > 1 C: "OTP e-KYC borrowal: ONLY term loans up to Rs 60,000/year (no CC/OD)"
 
-N050 · Time is tighter too: at most one year to complete full face-to-face CDD or video KYC. Miss that year, and the deposit account must be closed immediately, with no further debits allowed in a borrowal account.
+N050 · Time is tighter too: at most one year to complete full face-to-face CDD or video KYC. Miss that year, and the deposit account must be closed immediately, with no further debits allowed in a loan account.
 
 > 1 C: "OTP e-KYC validity: max 1 year to complete full CDD/V-CIP → else deposit closed immediately, no debits in loan"
 
@@ -250,7 +254,7 @@ N056 · First. Shobha opened an OTP-based Aadhaar e-KYC deposit account thirteen
 
 > 1 C: "1. OTP e-KYC: 13 months elapsed + balance Rs 1.20 lakh, no full CDD · 2 breaches + action?" · H: 8 s
 
-N057 · Her balance crossed the one lakh rupee cap, and the account crossed the one-year deadline without full CDD. Vinay must halt operations and close the deposit account immediately until full CDD is completed.
+N057 · Her balance went over one lakh, and the year is over without full CDD. The second is the serious one. After one year without full CDD, Vinay must close the deposit account at once.
 
 > 1 C: "Breach 1: > Rs 1 lakh balance · Breach 2: > 1 year · Action: close / make non-operational"
 
@@ -330,7 +334,7 @@ N075 · A BSBDA needs full KYC with zero minimum balance and no balance or credi
 
 ## From memory
 
-N076 · Pen down now, and four quick pulls from memory. First: is a PAN card one of the six Officially Valid Documents?
+N076 · Now four quick things from memory. First: is a PAN card one of the six Officially Valid Documents?
 
 > 1 C: "1. Is PAN card an OVD?" · H: 4 s
 
@@ -338,17 +342,17 @@ N077 · No, PAN is for tax compliance, not an OVD. Second: give the updated Bene
 
 > 1 C: "No · 2. BO thresholds: Company / Partnership / Trust?" · H: 6 s
 
-N078 · More than ten per cent for a company, more than ten per cent for a partnership firm, and ten per cent or more for a trust. Third: name the three rupee caps on a Small Account.
+N078 · More than ten per cent for a company, more than ten per cent for a partnership firm, and ten per cent or more for a trust. Third: how much may Mallappa take out of his Small Account in one month?
 
-> 1 C: ">10% Co & Firm · >=10% Trust · 3. Small Account: 3 rupee caps?" · H: 5 s
+> 1 C: "Company > 10% · Firm > 10% · Trust ≥ 10% · 3. Small Account: out in a month?" · H: 5 s
 
-N079 · One lakh annual credits, fifty thousand maximum balance, and ten thousand monthly withdrawals and transfers. Fourth: give the balance cap and annual credit cap on an OTP Aadhaar e-KYC account.
+N079 · Ten thousand rupees. And the last: on an OTP Aadhaar account, which kind of loan may the bank give, and up to how much in a year?
 
-> 1 C: "Rs 1L / Rs 50k / Rs 10k · 4. OTP e-KYC: balance & annual credit caps?" · H: 5 s
+> 1 C: "₹10,000 · 4. OTP e-KYC: which loan, how much a year?" · H: 6 s
 
-N080 · One lakh rupees aggregate balance, and two lakh rupees aggregate annual credits.
+N080 · Only a term loan, up to sixty thousand rupees.
 
-> 1 C: "Rs 1 lakh balance · Rs 2 lakh annual credits"
+> 1 C: "Term loans only · up to ₹60,000 a year"
 
 N081 · Today at Kadamba Bank you separated the six real OVDs from tax papers, checked every holder and beneficial owner behind Revathi's accounts, and opened Mallappa's Small Account without mixing it up with OTP Aadhaar e-KYC.
 

@@ -44,3 +44,6 @@ Learner: a new bank officer, often from science or arts, tired, on a phone, firs
 28. **The section number is said the same way** in teaching, question and recall.
 29. **The last recall is one question at a time**, each with its own pause. A sum needs 15 to 20 seconds, a yes / no case 6 to 8.
 30. **The closing works without the picture**: whole sentences to a friend, not "one road says".
+31. **The last recall does not repeat the exam round before it**: four things from the first half of the class that nobody has asked since.
+32. **A check that follows its rule by one line changes the case** (two bad days instead of one, a claim higher than the limit), so that the rule must be used, not echoed.
+33. **Case banks, towns and case people are new in every class**: see `greetings.md`; the drafts all chose Hassan, Raghavendra and Lakshmi.

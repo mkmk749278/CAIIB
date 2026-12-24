@@ -3,7 +3,7 @@
 - Status: **liven r1 (24 Dec 2026)** · Split first half of A03 (Steps 1 to 4 of plan.md) · 26 of 26 past questions, 27 of 27 facts
 - Syllabus: A2.1–A2.6 Money laundering and terrorist financing, PMLA 2002, Enforcement Directorate and FIU-IND, Board KYC policy, Customer Acceptance Policy, Designated Director and Principal Officer, five-year record keeping, risk categorisation and review.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nagaraj (visitor depositing cash for a newly formed charitable trust), Padmavathi (retired schoolteacher, existing savings customer using a wheelchair). Case: Hemavathi Commercial Bank, Hassan: Raghavendra, Savitha, Imran (hardware trader), Lakshmi (trustee of a charitable school).
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nagaraj (visitor depositing cash for a newly formed charitable trust), Padmavathi (retired schoolteacher, existing savings customer using a wheelchair). Case: Varada Commercial Bank, Haveri: Mahesh, Savitha, Imran (hardware trader), Yamuna (trustee of a charitable school).
 - Greeting / goodbye: fresh for A03.
 
 ---
@@ -96,7 +96,7 @@ N021 · Whenever you have reasonable ground to suspect proceeds of crime, unusua
 
 > 1 C: "Grounds: scheduled offence proceeds · unusual complexity · no economic rationale · TF"
 
-N022 · Because risks shift across towns and products, every bank must also run a periodic Money Laundering and Terrorist Financing Risk Assessment across its clients, geographies, products, services, transactions, and delivery channels.
+N022 · And banks cannot just wait for a walk-in alert at the counter. Because risks shift across towns and products, every bank must also run a periodic Money Laundering and Terrorist Financing Risk Assessment across its clients, geographies, products, services, transactions, and delivery channels.
 
 > 1 C: "Periodic ML/TF Risk Assessment: clients · geographies · products · services · transactions · channels"
 
@@ -122,15 +122,15 @@ N027 · Notice the date gap, because PMLA has come up in past exams many times. 
 
 > 1 C: "PMLA, 2002 (Act 15 of 2003) · Came into force: 1 July 2005"
 
-N028 · For commercial banks, the Reserve Bank of India turns that law into daily Know Your Customer rules. An old book still names the two thousand sixteen rules, which RBI repealed in November twenty twenty-five.
+N028 · For commercial banks, the Reserve Bank of India turns that law into daily Know Your Customer rules. An old book still names the rules of twenty sixteen. RBI replaced them in November twenty twenty-five.
 
 > 1 C: "RBI Commercial Banks KYC Directions, 2025 · Repealed 2016 Master Direction (28 Nov 2025)"
 
-N029 · Who must keep records and file reports under PMLA? Every reporting entity: a banking company, a financial institution, an intermediary such as a stockbroker, and any person carrying on a designated business or profession.
+N029 · Who must keep records and file reports under PMLA? Every reporting entity: a banking company, a financial institution, an intermediary such as a stockbroker, and any person carrying on a government-notified designated business or profession.
 
 > 1 C: "Reporting entity: banking company · financial institution · intermediary · designated business/profession"
 
-N030 · Keerthana glances at a foreign exchange counter across the road and asks if they are covered too. Under Section two one da of PMLA, an authorised person takes its meaning from Section two c of the Foreign Exchange Management Act of nineteen ninety-nine, covering authorised dealers, money changers, and others cleared by RBI.
+N030 · Keerthana points at the money changer across the road. Is he covered too? Yes, says Gowri. PMLA calls him an authorised person, somebody whom RBI has allowed to deal in foreign money. And it takes that meaning from another law, from Section two c of the Foreign Exchange Management Act of nineteen ninety-nine.
 
 > 1 C: "Authorised person: PMLA s. 2(1)(da) adopts FEMA 1999 s. 2(c) (AD, money changer, OBU, RBI-authorised)"
 
@@ -200,7 +200,7 @@ N046 · Keerthana looks up at the wall. If our branch slips up on any of this, w
 
 > 1 C: "Two separate roles: Designated Director ≠ Principal Officer"
 
-N047 · At the Board table sits the Designated Director, a Managing Director or whole-time Director nominated by the Board for overall compliance with Chapter four of PMLA and its rules.
+N047 · At the Board table sits the Designated Director, a Managing Director or whole-time Director nominated by the Board for overall compliance with Chapter four of PMLA, the chapter on record-keeping and reporting duties, and its rules.
 
 > 1 C: "Designated Director: Board-nominated MD / whole-time Director · overall PMLA Chapter IV compliance"
 
@@ -278,11 +278,11 @@ N065 · Meanwhile, the bank's broader institutional Money Laundering and Terrori
 
 > 1 C: "Institutional ML/TF risk assessment: documented & reviewed at least annually"
 
-## Hassan, Hemavathi Commercial Bank
+## Haveri, Varada Commercial Bank
 
-N066 · Let us test these rules in another town. At Hemavathi Commercial Bank in Hassan, manager Raghavendra and new officer Savitha face five calls in one morning. Answer before they do.
+N066 · Let us test these rules in another town. At Varada Commercial Bank in Haveri, manager Mahesh and new officer Savitha face five calls in one morning. Answer before they do.
 
-> 1 C: "Case: Hemavathi Commercial Bank, Hassan · 5 questions"
+> 1 C: "Case: Varada Commercial Bank, Haveri · 5 questions"
 
 N067 · One. Imran, a hardware trader, walks in once to buy a pay order without holding an account. Savitha says he is not a customer under KYC rules because he has no ongoing account. Is she right?
 
@@ -292,7 +292,7 @@ N068 · She is wrong. Under RBI rules, a customer includes even a one-off walk-i
 
 > 1 C: "Yes, he IS a customer (includes one-off walk-in users)"
 
-N069 · Two. Lakshmi already holds a KYC-compliant current account at Hemavathi Commercial Bank and wants to open a recurring deposit. Savitha asks her for a fresh set of identity papers. Must Lakshmi bring them again?
+N069 · Two. Yamuna already holds a KYC-compliant current account at Varada Commercial Bank and wants to open a recurring deposit. Savitha asks her for a fresh set of identity papers. Must Yamuna bring them again?
 
 > 1 C: "2. Existing KYC-compliant customer opens RD at same bank · Fresh ID needed?" · H: 6 s
 
@@ -300,7 +300,7 @@ N070 · No. Because Customer Due Diligence applies at the UCIC level, an existin
 
 > 1 C: "No: CDD applies at UCIC level across accounts in the same bank"
 
-N071 · Three. Pending files have piled up, so Raghavendra asks whether the bank may hire an outside vendor to decide which accounts comply with KYC norms. May the bank do that?
+N071 · Three. Pending files have piled up, so Mahesh asks whether the bank may hire an outside vendor to decide which accounts comply with KYC norms. May the bank do that?
 
 > 1 C: "3. Outsource KYC compliance decision-making to an outside vendor · Allowed?" · H: 6 s
 
@@ -308,7 +308,7 @@ N072 · No. Banks must never outsource the decision-making function of determini
 
 > 1 C: "No: KYC compliance decisions cannot be outsourced"
 
-N073 · Four. Lakshmi is also a trustee of a charitable school opening an account at the branch. On which portal must the bank register this Non-Profit Organisation, and how long must it keep those records?
+N073 · Four. Yamuna is also a trustee of a charitable school opening an account at the branch. On which portal must the bank register this Non-Profit Organisation, and how long must it keep those records?
 
 > 1 C: "4. Charitable school (NPO) opens account · Which portal, and how long to keep records?" · H: 8 s
 
@@ -346,7 +346,7 @@ N081 · Three. Where does PMLA take its definition of an authorised person?
 
 > 1 C: "3. PMLA definition of 'authorised person' comes from which Act and section?" · H: 6 s
 
-N082 · From Section two c of the Foreign Exchange Management Act of nineteen ninety-nine, adopted through Section two one da of PMLA.
+N082 · From Section two c of the Foreign Exchange Management Act of nineteen ninety-nine.
 
 > 1 C: "FEMA, 1999 s. 2(c) (adopted by PMLA s. 2(1)(da))"
 
@@ -376,11 +376,11 @@ N088 · Raising. Terrorist financing runs through Raising, Storing, Moving, and 
 
 ## From memory
 
-N089 · Pen down now, and four quick things from memory. First, the three stages of money laundering in strict order?
+N089 · Now four quick things from memory. First, which matters in terrorist financing: where the money came from, or where it goes?
 
-> 1 C: "1. Three stages of money laundering in order?" · H: 5 s
+> 1 C: "1. Terrorist financing: the source or the end use?" · H: 5 s
 
-N090 · Placement, Layering, Integration. Second, which agency investigates and prosecutes money laundering, and which one receives bank reports?
+N090 · Where it goes. Second, which agency investigates and prosecutes money laundering, and which one receives bank reports?
 
 > 1 C: "Placement → Layering → Integration · 2. Investigates vs receives reports?" · H: 6 s
 
@@ -388,13 +388,13 @@ N091 · The Enforcement Directorate investigates and prosecutes, while FIU-IND r
 
 > 1 C: "ED prosecutes · FIU-IND analyses · 3. Transaction record retention?" · H: 5 s
 
-N092 · Five years from the date of the transaction. And the last: how often must a bank review the risk category of its accounts?
+N092 · Five years from the date of the transaction. And the last: the Principal Officer has a very good year. May the Board make the same person the Designated Director too?
 
-> 1 C: "5 years from transaction date · 4. Account risk review interval?" · H: 5 s
+> 1 C: "5 years from the transaction · 4. Principal Officer = Designated Director?" · H: 5 s
 
-N093 · At least once every six months.
+N093 · No. Two roles, two people.
 
-> 1 C: "At least every 6 months"
+> 1 C: "Never the same person"
 
 N094 · So if a friend asks what today's class covered, you can say it plainly. Dirty money moves through Placement, Layering, and Integration, while terrorist financing is judged by end use. FIU-IND reads reports and the Enforcement Directorate prosecutes. The Designated Director and Principal Officer stay separate, records follow five-year clocks, and account risk is reviewed every six months.
 
