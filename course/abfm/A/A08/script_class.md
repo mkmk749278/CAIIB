@@ -1,6 +1,6 @@
-# A08 · "Who Does What: Organising, Departments, Authority and Span" · CLASS EDITION (r2, with cue sheet)
+# A08 · "Who Does What: Organising, Departments, Authority and Span" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **LOCKED c4 (24 Dec 2026)**: second listen 7 / 9 / 9 / 9 (one formula line, said right now)
 - Syllabus: A3.1 to A3.5 — Organising: meaning, importance, stages, departmentation, principles.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and the bank van (Basavaraj, Shilpa); see `story_A.md`. Case: Malaprabha Commercial Bank, Gokak (Rukmini, Arvind, Zubeda).
@@ -146,7 +146,7 @@ N040 · And accountability is this. If the diesel money is gone, who stands befo
 N041 · There is a principle for that with a heavy name, the absoluteness of responsibility. No boss can say, that was not me, that was my officer.
 > 5 C: "ABSOLUTENESS OF RESPONSIBILITY: no superior escapes responsibility for delegated work"
 
-N042 · And if you do not only do it with one person, but in the whole house, as a habit, then it is called decentralisation. Delegation is between two people. Decentralisation is the way of a whole organisation.
+N042 · And if you do not only do it with one person, but in the whole bank, as a habit, then it is called decentralisation. Delegation is between two people. Decentralisation is the way of a whole organisation.
 > 5 C: "DECENTRALISATION: authority spread systematically through all levels · delegation: one superior → one subordinate"
 
 N043 · A manager signs a wrong loan. He says, I had given the checking to Ramesh, so ask Ramesh. Which of the three did he think that he could give away?
@@ -176,7 +176,7 @@ N049 · But must a clerk in Kundgol really go up to Ranjani and down again, only
 N050 · Shilpa is told, you answer for the van. But she may not even buy diesel. That is cruel, and it does not work. Whoever carries the responsibility needs the authority for it. Parity.
 > 6 C: "PARITY of authority and responsibility: both of the same size"
 
-N051 · Somebody calls Ranjani because the van needs a new light bulb. She should hear only of the strange things, the big ones. The rest is done below. That is the principle of exception.
+N051 · Somebody calls Ranjani because the van needs a new light bulb. She should hear only of the unusual problems, the big ones. The rest is done below. That is the principle of exception.
 > 6 C: "PRINCIPLE OF EXCEPTION: only unusual, complex problems go to the top"
 
 N052 · And the last ones you can nearly guess. Every box in the drawing must serve the goal, that is unity of objective. It must do so with little waste, efficiency. Each one does his special work. And no part may grow too big for the others, that is balance.
@@ -200,13 +200,13 @@ N056 · See what it does to a house. If each boss has only three people, you nee
 N057 · And what is the right number? There is none for everybody. If the work is simple and always the same, take many. If the people are good, take many. If they sit in ten towns, or the work is new, take few.
 > 7 C: "Depends on: routine or complex work · skill of people and manager · distance · communication technology · planning and standards · workload"
 
-N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. Take one person less, and double that many times. Add the same number again. Then multiply it by all the people.
+N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. Take one person less, and multiply two by itself that many times. Add the smaller number again. Then multiply all of it by the number of people.
 > 7 C: "GRAICUNAS: R = n (2ⁿ⁻¹ + n − 1)"
 
 N059 · For four people, that is two times two times two, which makes eight. Add three. Eleven, times four.
 > 7 C: "n = 4: 4 × (8 + 3) = 44"
 
-N060 · Forty-four relations with four people. Now you try it with five. One less is four, and two doubled up four times is sixteen. Go on from there.
+N060 · Forty-four relations with four people. Now you try it with five. One less is four, and two times two times two times two is sixteen. Go on from there.
 > 7 C: "n = 5: 5 × (16 + 4) = ?" · H: 14 s
 
 N061 · One hundred. One more person, and more than double the talk.

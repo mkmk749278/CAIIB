@@ -1,6 +1,6 @@
-# A06 · "The Owners' Money: Capital, the Ladder, and the Reserve Fund" · CLASS EDITION (r2, with cue sheet)
+# A06 · "The Owners' Money: Capital, the Ladder, and the Reserve Fund" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r2 DRAFT (24 Dec 2026)** · from Gemini r1, rewritten by Claude
+- Status: **LOCKED c4 (24 Dec 2026)**: first listen 8 / 9 / 9 / 9, points applied
 - Syllabus: A2.2 — Minimum capital and reserves (s. 11), regulation of capital (s. 12), brokerage (s. 13), dividend (s. 15), reserve fund (s. 17); licensing capital of Universal and Small Finance Banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Varada Commercial Bank, Haveri (Chaitra, Dhanesh).
@@ -11,7 +11,7 @@
 
 ## How much, today
 
-N001 · Anasuya comes in with a school notebook under her arm. On the first page stand fourteen names, and behind each name a number. My uncle in Mangaluru, twenty crore. The rice mill, thirty. She has been on the phone since Sunday.
+N001 · Anasuya comes in with a school notebook under her arm. On the first page there are fourteen names, and next to each name there is a number. My uncle in Mangaluru, twenty crore. The rice mill, thirty. She has been on the phone since Sunday.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · fourteen names and their money"
 
 N002 · Vikrant adds it up on his calculator. Six hundred crore, he says. For the licence we need one thousand. So we are not there yet. But let us see what this money is, what it must look like, and when you get something back from it.
@@ -20,7 +20,7 @@ N002 · Vikrant adds it up on his calculator. Six hundred crore, he says. For th
 N003 · One thousand crore is what you remember from the licence. It must be paid-up, really on the table, and it must be equity with voting rights. No loan, and no promise. And if a paper calls it net worth, or net owned fund, it means the same thousand.
 > 1 C: "Universal Bank: ₹1,000 crore initial paid-up voting equity capital / net worth"
 
-N004 · And if it asks for one thousand, asks Anasuya, why does your old book say five hundred? Because the book is from twenty sixteen. In the exam the old figure still stands among the options. You leave it there.
+N004 · If the law wants one thousand, says Anasuya, why does your old book say five hundred? Because the book is from twenty sixteen. In the exam the old figure still stands among the options. You leave it there.
 > 1 C: "Old book (2016): ₹500 crore → today ₹1,000 crore"
 
 N005 · Two more things travel with the thousand. For the first three years, the bank must hold thirteen rupees of its own money for every hundred of risk that it takes. This is the capital ratio, the CRAR. And within six years its shares must be on the stock exchange.
@@ -56,7 +56,7 @@ N013 · Anasuya has an idea. In the papers of the company, she says, I write a c
 N014 · No, says Mubina. And now we need three words, which look alike. Think of a wedding hall. It has room for four hundred guests. That is what the company may give out at the very most, the authorised capital.
 > 2 C: "AUTHORISED capital: the most shares the company may issue"
 
-N015 · Two hundred people have said that they come. In a company, these are the shares that people have really asked for, the subscribed capital. And one hundred are already sitting at the table. That is the money which has really come in, the paid-up capital.
+N015 · Two hundred people have said that they are coming. In a company, these are the shares that people have really asked for, the subscribed capital. And one hundred are already sitting at the table. That is the money which has really come in, the paid-up capital.
 > 2 C: "SUBSCRIBED: shares people have agreed to take · PAID-UP: money that has really come in"
 
 N016 · A bank must not hang up a sign for four hundred, when only ten people sit inside. So section twelve says, half and half again. At least half of the hall must have said yes. And at least half of those must sit at the table.
@@ -95,7 +95,7 @@ N025 · There is a man in Bengaluru, says Anasuya, who sells shares for other pe
 N026 · Then the first thing that your bank does is to give away sixteen crore, says Mubina. The Act stops that. Section thirteen. Commission, brokerage, discount, whatever you call it, all together not more than two and a half per cent.
 > 3 C: "s. 13: commission, brokerage, discount, remuneration together ≤ 2.5%"
 
-N027 · But two and a half per cent of what? A share says ten rupees on its face. You sell it for fifty, because people want it. The forty on top are the premium. Before twenty thirteen, you counted from something smaller. Today you count from the fifty.
+N027 · But two and a half per cent of what? A share says ten rupees on its face. You sell it for fifty, because people want it. The forty on top is the premium. Before twenty thirteen, you counted only from the ten, the value printed on the share. Today you count from the full fifty.
 > 3 C: "2.5% of the ISSUE PRICE, premium included (since 2013; not the face value)"
 
 N028 · Ten lakh shares go out at fifty rupees each. What is the most that the seller may get? Take the calculator.
@@ -110,7 +110,7 @@ N029 · The shares bring five crore. Two and a half per cent of that is twelve l
 N030 · Vikrant laughs over one of his old papers. Look at this, he says. Minimum capital of a bank, five lakh rupees. You do not get a flat in Puttur for that.
 > 4 C: "'Minimum capital: ₹5 lakh' ?!"
 
-N031 · But that is no mistake. The figures stand in section eleven of the red book, and nobody has changed them since the old days. In real life the licence asks for a thousand crore. But the paper loves to make sums out of these small ones. So we learn them, for the sums.
+N031 · But that is no mistake. The figures stand in section eleven of the Banking Regulation Act, and nobody has changed them since the old days. In real life the licence asks for a thousand crore. But the paper loves to make sums out of these small ones. So we learn them, for the sums.
 > 4 C: "s. 11: old statutory floors (paid-up capital + reserves) · in practice the licence asks for far more"
 
 N032 · One word decides everything, and it is a place. Is there an office in Mumbai or in Kolkata? In those days these were the two cities with the big money. With one of them, it costs double.
@@ -122,7 +122,7 @@ N033 · Take an Indian bank that works in more than one State. Five lakh. And if
 N034 · A bank from abroad has to put down more. Fifteen lakh, and with Mumbai or Kolkata twenty. And if it is in both cities? Still twenty. They have asked that.
 > 4 C: "Foreign bank: ₹15 lakh · with Mumbai or Kolkata or both: ₹20 lakh"
 
-N035 · Now only one State, without the two cities. Think of a small bank in Lucknow. One lakh for the main office. For every further branch in the same district ten thousand, because that is next door. For every branch in another district of the State, twenty-five thousand.
+N035 · Now only one State, without the two cities. Think of a small bank in Lucknow. One lakh for the main office. For every other branch in the same district ten thousand, because that is next door. For every branch in another district of the State, twenty-five thousand.
 > 4 C: "One State, no Mumbai/Kolkata: ₹1,00,000 main office + ₹10,000 each, same district + ₹25,000 each, other districts"
 
 N036 · Do the one from the paper. The main office is in Lucknow, and there are two more branches, both in other districts of Uttar Pradesh.
@@ -146,7 +146,7 @@ N041 · Six lakh. With twenty-four branches you would get eleven lakh, but ten i
 N042 · Two small things can turn such a sum around. A branch just over the border, in the next State, not more than twenty-five miles from the main office, counts as the same State. Miles, not kilometres.
 > 4 C: "Branch in the next State, not more than 25 MILES from the principal place = same State"
 
-N043 · And the capital counts with its real value, what you would get for it today, and not with the figure in the books. If there is a quarrel about it, the RBI decides, and nobody after it.
+N043 · And the capital counts with its real value, what you would get for it today, and not with the figure in the books. If there is a quarrel about it, the RBI decides, and its word is final.
 > 4 C: "'Value' = real or exchangeable value, not book value · dispute: RBI decides finally"
 
 N044 · The bank from abroad has one more duty. It earns its money here, and its house is far away. So it puts that minimum with the RBI. And every year, a fifth of the profit that it made in India goes there too.
@@ -209,7 +209,7 @@ N061 · Can a bank ever be free of this? The Central Government can let it off f
 N062 · And if you open the box and take something out, you write to the RBI within twenty-one days and say why. It is the same if you take it from the share premium account. The RBI can give you more time, or forgive a late letter.
 > 5 C: "s. 17(2): money taken from Reserve Fund OR Share Premium → report to RBI within 21 days"
 
-N063 · How much of the rest you may then pay out has its own table, and that comes in a later class, with the safety nets. The old papers ask there about nine per cent and a net NPA of five or seven. That rule is gone since twenty twenty-six.
+N063 · How much of the rest you may then pay out has its own table, and that comes in a later class, with the safety nets. The old papers ask there about a capital ratio of nine per cent, and a net NPA of five or seven. That rule is gone since twenty twenty-six.
 > 5 C: "How much dividend? → later class · old test (CRAR 9%, net NPA 5% / 7%) repealed in 2026"
 
 N064 · A bank had a good year. It has put its part into the Reserve Fund. But in its books there are still ninety lakh for the lawyers from the time of the opening. May it pay a dividend now?
