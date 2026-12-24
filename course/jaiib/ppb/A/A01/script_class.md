@@ -1,6 +1,6 @@
 # A01 · "What Makes a Bank a Bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c1 (24 Dec 2026)** · Gemini r1, mended by Claude (echo checks, pace, two repeated case questions, the 75% rule proved in RBI's 2014 guidelines) · 16 of 16 past questions, 15 of 15 facts · two blind listens running
+- Status: **c2 (24 Dec 2026)** · Gemini r1, mended by Claude (echo checks, pace, two repeated case questions, the 75% rule proved in RBI's 2014 guidelines) · 16 of 16 past questions, 15 of 15 facts · two blind listens running
 - Syllabus: A1.1 Definition of banking, banking company, licensing, permitted and prohibited business, statutory limits, Nidhi companies, Payments Banks.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Basavaraj (cotton merchant), Rafiq (bus-stand tea seller). Case: Sharavathi Commercial Bank, Shivamogga: Manjunath, Devika, Shankar.
@@ -68,7 +68,7 @@ N014 · The next clause, Section five c, gives us the banking company. It is sim
 
 > 1 C: "Section 5(c): Banking company = any company transacting banking in India"
 
-N015 · An old man at the next window is paying his income tax. Is that also banking, asks Keerthana. No, says Gowri. We collect tax for the government as its agent. It is a service, not our main business.
+N015 · Just then an old man at the next window hands over his income tax challan. Keerthana asks Gowri, is that also banking? No, says Gowri. We collect tax for the government as its agent. It is a service, not our main business.
 
 > 1 C: "Tax collection = agency service, not the main business of a bank"
 
@@ -98,11 +98,11 @@ N021 · And a company that is not a banking company may not use these words at a
 
 > 1 C: "Section 7(1): Non-banks are BARRED from using 'bank', 'banker', or 'banking'"
 
-N022 · Basavaraj is not happy. Down my lane there is a Nidhi company, he says. It takes deposits and gives loans every week. So is that a bank or not?
+N022 · Basavaraj is not happy. Down my lane there is a Nidhi company, he says. It takes deposits every week, but only from its own members, and it lends only to them. So is that a bank or not?
 
-> 1 C: "Nidhi company: takes deposits, gives loans. Is it a bank?" · H: 5 s
+> 1 C: "Nidhi company: deposits from its members, loans to its members. Is it a bank?" · H: 5 s
 
-N023 · It is not. A Nidhi company is a savings club in the form of a company. The Companies Act lets it take deposits from its own members, and lend to its own members, and to nobody else.
+N023 · It is not. The law allows a Nidhi company to be a savings club for its members, and nothing more. You will find it in the Companies Act, not in the BR Act.
 
 > 1 C: "Nidhi company (Companies Act, 2013, s. 406): deposits from and loans to MEMBERS ONLY"
 
@@ -136,7 +136,7 @@ N030 · Keerthana looks up from her notes. Now I know what a bank may not do. So
 
 > 1 C: "What else can a bank legally do?"
 
-N031 · Section six one has the list, and it is long. We need only its idea today: a bank may borrow money, it may lend with security or without it, and it may discount bills. The other services come in the next class.
+N031 · The list is in Section six, sub-section one, and it is long. We need only its idea today: a bank may borrow money, it may lend with security or without it, and it may discount bills. The other services come in the next class.
 
 > 1 C: "Section 6(1): borrow · lend with or without security · draw, accept, discount bills"
 
@@ -144,11 +144,11 @@ N032 · Discount bills, what is that? Basavaraj sells cotton to a mill, and the 
 
 > 1 C: "Bill: written order to pay later · discounting: the bank pays today, less a charge"
 
-N033 · Some banks do nearly everything: small accounts, big companies, and investment business too, all in one bank. That is called universal banking.
+N033 · Not every bank does everything on that list. Some do: small accounts, big companies, and investment business too, all in one bank. That is called universal banking.
 
 > 1 C: "Universal banking = full spectrum (retail, wholesale, investment) under one roof"
 
-N034 · The opposite is narrow banking. There the bank puts the deposits only into very safe things such as government securities. And two easy words in between: retail banking is for persons like Rafiq at the tea stall, wholesale banking is for big companies.
+N034 · The opposite is narrow banking. There the bank puts the deposits only into very safe things such as government securities. And two easy words in between: retail banking is for ordinary persons, like the owner of a tea stall. Wholesale banking is for big companies.
 
 > 1 C: "Retail = individuals · Wholesale = big firms · Narrow = risk-free govt securities · Universal = all"
 
@@ -164,7 +164,7 @@ N037 · So Section thirteen puts a limit. Commission, brokerage and discount tog
 
 > 1 C: "Section 13: max 2.5% of ISSUE PRICE of shares"
 
-N038 · Old books say two and a half per cent of the paid-up value. That changed in twenty thirteen. And some students recall a Section thirteen b. There is no such clause.
+N038 · Old books say two and a half per cent of the paid-up value, that is, the part of the share money already paid in. That changed in twenty thirteen. Today it is the issue price. And if an option says Section thirteen b, leave it. There is no such clause.
 
 > 1 C: "Old: paid-up value · since 2013: issue price · s. 13 has no clause (b)"
 
@@ -172,7 +172,7 @@ N039 · Second, other companies' shares. Gowri points at the textile mill across
 
 > 1 C: "Fence 2: cap on holding shares in another company"
 
-N040 · So Section nineteen allows only a part. Not more than thirty per cent of that company's paid-up capital. And not more than thirty per cent of the bank's own paid-up capital and reserves. Work out both, and the smaller one is the limit.
+N040 · So Section nineteen, sub-section two allows only a part. First look at that company's paid-up capital, the money its owners have put in. The bank may hold up to thirty per cent of it. Then look at the bank's own paid-up capital and reserves. Reserves are the profits it has saved. Again, thirty per cent. The smaller answer is the limit.
 
 > 1 C: "Section 19(2): max 30% of investee's paid-up capital OR 30% of bank's paid-up capital & reserves (whichever is less)"
 
@@ -188,9 +188,9 @@ N043 · Two neighbours of this section confuse everybody. In Section twenty-one,
 
 > 1 C: "s. 21 = control advances · s. 35 = inspection · s. 35A = general binding directions"
 
-N044 · Let us test the first fence. A bank sells a share for one hundred rupees. The face value printed on it is ten rupees. The broker will get three rupees for each share. Is that allowed?
+N044 · Let us test the first fence. A bank sells a share for one hundred rupees, though the value printed on it, the face value, is only ten. The broker will get three rupees for each share. Is that allowed?
 
-> 1 C: "Issue price Rs 100 · brokerage Rs 3 per share · Allowed under s. 13?" · H: 5 s
+> 1 C: "Issue price ₹100 · face value ₹10 · brokerage ₹3 per share · allowed under s. 13?" · H: 8 s
 
 N045 · No. Three rupees on an issue price of one hundred rupees is three per cent, which crosses the two and a half per cent ceiling of Section thirteen.
 
@@ -222,7 +222,7 @@ N051 · Rafiq has one more wish. He needs twenty thousand rupees for a new tea b
 
 > 1 C: "NO loans · NO credit cards · ATM and debit cards ONLY"
 
-N052 · Then what does it do with all the deposits, asks Keerthana. It puts them where they are safe. At least seventy-five per cent goes into government securities and treasury bills of up to one year. At most twenty-five per cent stays as deposits with other banks.
+N052 · Then what does it do with all the deposits, asks Keerthana. It puts them where they are safe. At least seventy-five per cent goes to the government, into its securities and treasury bills of up to one year. A treasury bill is simply a short loan to the government. At most twenty-five per cent stays as deposits with other banks.
 
 > 1 C: "At least 75% of demand deposits: G-Secs / T-bills up to 1 year · at most 25%: deposits with other scheduled commercial banks"
 
@@ -240,7 +240,7 @@ N056 · No. Even though fifty thousand rupees is below two lakh, Payments Banks 
 
 ## Shivamogga, Sharavathi Commercial Bank
 
-N057 · Now let us leave Hosapete and step into Sharavathi Commercial Bank in Shivamogga. Manjunath is the officer at the desk, and five questions land on his table in one afternoon.
+N057 · Our second branch is in Shivamogga, Sharavathi Commercial Bank. Two officers sit there, Manjunath and Shankar, and in one afternoon five people bring them five questions. Answer before they do.
 
 > 1 C: "Case: Sharavathi Commercial Bank, Shivamogga · Manjunath · 5 questions"
 
@@ -328,21 +328,33 @@ N077 · Buying sugar to sell it later. That is trading in goods, and Section eig
 
 ## From memory
 
-N078 · Put the pen down and try four things from memory. Which section defines banking? What is the Section thirteen cap on share-issue commission? What is the Section nineteen two cap on holding another company's shares? And what is the maximum end-of-day balance in a Payments Bank?
+N078 · Pen down now, and four things from memory. Which section says what banking is?
 
-> 1 C: "1. Section for banking? · 2. s. 13 cap? · 3. s. 19(2) cap? · 4. Payments Bank EOD cap?" · H: 15 s
+> 1 C: "1. Section that defines banking?" · H: 4 s
 
-N079 · Banking is in Section five b. The commission stops at two and a half per cent of the issue price. The holding stops at thirty per cent, the smaller of the two. And the Payments Bank stops at two lakh rupees.
+N079 · Five b. And the broker's commission on a bank's own shares, how much at most?
 
-> 1 C: "s. 5(b) · 2.5% of issue price · 30% lesser of two · Rs 2 lakh"
+> 1 C: "s. 5(b) · 2. Section 13 cap?" · H: 4 s
 
-N080 · And here is the whole class in one picture. In the middle, the bank. One road says what banking is. One says who may use the name, and that a bank does not trade. One says what it may do, with its three fences. And the last road goes to Rafiq's Payments Bank.
+N079a · Two and a half per cent of the issue price. Next, shares of another company?
+
+> 1 C: "2.5% of issue price · 3. Section 19(2) cap?" · H: 4 s
+
+N079b · Thirty per cent, of that company's paid-up capital or of the bank's own capital and reserves, whichever is smaller. And the last: how much may lie in a Payments Bank at the end of the day?
+
+> 1 C: "30%, the smaller of the two · 4. Payments Bank: end of day?" · H: 4 s
+
+N079c · Two lakh rupees.
+
+> 1 C: "₹2 lakh"
+
+N080 · If you kept these, this class is yours. What banking is. Who may use the name, and why a bank never trades. What a bank may do, inside its three fences. And Rafiq's small bank, which takes deposits but gives no loans.
 
 > 1 M: centre "What Makes a Bank" · "Definition: s.5(b) money, public, lending/investment; s.5(c) company" · "Guardrails: s.22 RBI licence; s.7 name rule; s.8 no trading; Nidhi ≠ bank" · "Permitted & Limits: s.6(1) bills/lending; universal banking; s.13 2.5% issue price; s.19(2) 30%; s.35A directions" · "Payments Banks: Rs 2L EOD; demand only; no loans/credit cards; 25% rural"
 
-N081 · One small thing to do before the next class. Think of two people at your counter. One takes money out whenever she likes. The other has locked it for three years. Which accounts do they have, and which account in your branch earns no interest at all?
+N081 · One small thing before the next class. Two people stand at your counter. One takes money out whenever she likes. The other has locked it for three years. Find out in your own branch which accounts they have, and which account earns no interest at all.
 
-> 1 C: "Homework: two customers, two deposits · which account earns no interest?" · H: 3 s
+> 1 C: "Homework: two customers, two deposits · which account earns no interest?"
 
 N082 · Back in Hosapete, Basavaraj leaves his cotton bales outside and walks up to Keerthana's desk holding a small stack of deposit slips. Next time, we sort every deposit and service Kadamba Bank can legally offer him.
 

@@ -1,0 +1,38 @@
+# PPB Module B plans: accepted (24 Dec 2026)
+
+Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_plan.py PPB --check`): every fact and past question of Module B stands in one class, none missing.
+
+## Splits (more than about eight big new ideas = two classes)
+| Class | Steps of the plan | | Class | Steps |
+|---|---|---|---|---|
+| B02 Working capital facilities and appraisal | 1-4 | | B02b Project cost, break-even, DSCR: the sums | 5-7 of B02 |
+| B03 Working capital, operating cycle, Nayak | 1-3 | | B03b Tandon, cash budget, Chore | 4-7 of B03 |
+| B04 Interest and how much one borrower may take | 1-3 | | B04b Running the loan: terms, sanction, watching | 4-7 of B04 |
+| B09 Pledge, hypothecation, lien, set-off | 1-2 | | B09b Mortgage and registering the charge | 3-4 of B09 |
+| B12 Early signs, restructuring, wilful defaulters | 1-3 | | B12b DRT, SARFAESI, ARCs | 4-7 of B12 |
+| B15 The surety: rights and discharge | 1-4 | | B15b Bank guarantees and deferred payment | 5-8 of B15 |
+| B21 Farm loans and KCC | 1-4 | | B21b Crop insurance and the other farm schemes | 5-7 of B21 |
+| B22 NBFCs: kinds and rules | 1-4 | | B22b MFIs and co-lending | 5-8 of B22 |
+| B24 TReDS and credit guarantee | 1-4 | | B24b MUDRA, KVIC, PMEGP | 5-7 of B24 |
+
+All others stay one class (35 in Module B). A revision class (BR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
+
+## Corrections for the scripts
+1. Hooks made of figures or letters are harder than the thing itself: leave them out unless they are a real word.
+2. A plan step often packs five facts in one sentence. In the voice each is its own line, with its reason, and something happens at the desk after three.
+3. A figure in the plan that is not in `facts.csv` is not true for us. `check` = web: not proved yet, mark the line in part 2. `check` = drop: leave it out.
+4. Rules that start on 1 January 2027 or later: teach the rule of 31 December 2026, and one short line "from … it becomes …".
+5. No section number unless a past question asks for it. When one is asked, say it the same way every time, with its sub-section ("Section nineteen, sub-section two").
+6. People: only Keerthana, Thimmaiah, Gowri and one or two customers in a class; name a person only after they have come in. Customers have different names and trades in every class.
+7. A commerce word (paid-up capital, reserves, debtor, face value, lien) gets a five-word plain meaning the first time.
+8. Never ask a question before its clue has been given.
+9. PPB-1664 (partial credit enhancement) needs FB2-141 from another class: one line in B01, no more.
+10. PPB-0489 (scale of finance, crop loan) belongs to B21: ask it there. PPB-1925: the recall leaves out current assets; show the sum only with all its figures.
+11. PPB-1959 (membership of all four credit information companies, fees) is taught in B02; B04 only recalls it.
+12. PPB-2034 goes to B07; PPB-0630, PPB-2055, PPB-2058 go to B12.
+13. PPB-0800: how old a debtor may be is each bank's own policy, not an RBI rule: say so. The Nayak norm is recalled from B03.
+14. PPB-0805 lists 80 % cover for women: today 90 % (N22-35). PPB-2214 says ₹10 lakh without collateral: today ₹20 lakh from 1 April 2026 (FB2-214). Today's figure first, the old one as a trap.
+15. PPB-0802: all three groups of participants are right (N6-13). PPB-0821: 25 % rural general and 15 % urban general (FB2-245).
+16. PPB-0811 (3 % for the disabled): the later figure is 5 % (N25-1); the mission itself ended on 1 October 2024.
+17. PPB-0813, PPB-0814, PPB-0833 and the APY / PMJDY / PMJJBY details of PPB-0817 to PPB-0819 have a figure without a fact row: prove or leave out before the script locks.
+18. PPB-0830: 7 % to women's groups up to ₹3 lakh today; the 4 % effective rate is the old scheme.
