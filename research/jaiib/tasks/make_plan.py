@@ -29,9 +29,9 @@ extra = D / 'tasks_plan_extra.md'
 for rng in [a for a in sys.argv[3:] if a != '--dry']:
     L = []; n = 0
     for l, t, x in inside(rng):
-        f = [{**r, 'point': r['today'] or r['point']} for r in F if home[r['syllabus_id']] == l]; q = [r for r in Q if home[r['syllabus_id']] == l]; n += len(f) + len(q)
+        f = [r for r in F if home[r['syllabus_id']] == l]; q = [r for r in Q if home[r['syllabus_id']] == l]; n += len(f) + len(q)
         for R in (f, q): R.sort(key=lambda r: x.index(r['syllabus_id']))
-        L.append(f'- **{l} {t}** ({" ".join(x)}): ' + save(box / f'{l}_facts.csv', 'fid,syllabus_id,point,trap,check'.split(','), f) + ', ' + save(box / f'{l}_questions.csv', 'qid,syllabus_id,form,question,numbers,times,cycles,answer,fids,extra'.split(','), q))
+        L.append(f'- **{l} {t}** ({" ".join(x)}): ' + save(box / f'{l}_facts.csv', 'fid,syllabus_id,point,trap,check,today'.split(','), f) + ', ' + save(box / f'{l}_questions.csv', 'qid,syllabus_id,form,question,numbers,times,cycles,answer,fids,extra'.split(','), q))
     name = f'JAIIB_{P}_PLAN_{rng.replace("-", "_")}'
     t = T.replace('`_gemini/handoff/{NAME}/`', f'`CAIIB/JAIIB/{P}/_plan/`').replace('`CAIIB/_gemini/handoff/{U}_PATTERN/` (answer r1)', f'`CAIIB/JAIIB/{P}/_plan/pattern.md`').replace('another class: a row', 'another class: a row').replace('A04,MOVE,A1.7f12,A1.7-31', f'{C[3][0]},MOVE,{F[11]["fid"]},{Q[30]["qid"]}')
     t = t.replace('{PACKS}', '\n'.join(L)).replace('{NAME}', name).replace('{PAPER}', f'JAIIB {NAME}').replace('{FIRST}', rng.split('-')[0]).replace('{LAST}', rng.split('-')[1])
