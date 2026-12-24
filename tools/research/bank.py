@@ -40,7 +40,7 @@ for i in sorted((x for x in G if x in ids), key=key) + sorted(x for x in G if x 
         out.append(dict(qid=f"{i}-{g['n']}", syllabus_id=i, question=b['question'], numbers_given=b['numbers_given'], printed_answers=' // '.join(sorted({r['claimed_answer'] for r in W} - {'not given', ''})), times=len(W), sources=len({r['source_url'] for r in W}), cycles=' '.join(c.replace(' ', '_') for c in cy), source_url=b['source_url'], batch=g['batch']))
 w = csv.DictWriter(open(R + 'recalls/bank.csv', 'w', encoding='utf-8'), fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
 F = []; seen = set()
-for f in sorted(glob.glob(R + f'inbox/gemini_{S.upper()}_*')):
+for f in sorted(glob.glob(R + f'inbox/*_{S.upper()}_*')):
     if 'RECALLS' in f or 'LINKS' in f: continue
     H = None
     for l in open(f, encoding='utf-8').read().replace('\r', '').split('\n'):
