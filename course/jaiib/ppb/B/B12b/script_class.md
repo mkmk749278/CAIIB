@@ -100,7 +100,7 @@ N021 · It is founded like every company, under the Companies Act. But it may on
 
 > 1 C: "Company under the Companies Act · REGISTERED WITH RBI, SARFAESI Act s. 3"
 
-N022 · Such a buyer needs a full purse of his own. At least three hundred crore rupees.
+N022 · Such a buyer needs a full purse of his own, a net owned fund. It must be at least three hundred crore rupees.
 
 > 1 C: "Minimum NET OWNED FUND: Rs 300 CRORE"
 
@@ -146,7 +146,7 @@ N032 · And there is the quiet way. We sit together, he pays seventy of the hund
 
 > 1 C: "COMPROMISE / one-time settlement (OTS)"
 
-N033 · A compromise, new dates, a friendly call: those are the ways without a law. The courts and the tribunal are the ways with it, and they come next time.
+N033 · A compromise, new dates, a friendly call: those are non-legal measures. The courts and the tribunal are legal measures, and they come next time.
 
 > 1 C: "NON-LEGAL: follow-up, restructuring, compromise · LEGAL: civil suit, DRT, SARFAESI, insolvency, Lok Adalat"
 

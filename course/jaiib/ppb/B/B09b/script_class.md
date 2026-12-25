@@ -28,7 +28,7 @@ N004 · A lien is the right to keep a thing that is already in my hands, until I
 
 > 1 C: "LIEN: right to RETAIN goods already in possession until paid"
 
-N005 · But the tailor may keep only these trousers for this bill. A bank may do more. It may keep whatever came to it in its work as a banker, for everything that he owes.
+N005 · But the tailor may keep only these trousers for this bill. A bank may do more. It has a general lien. It may keep whatever came to it in its work as a banker, for everything that he owes.
 
 > 1 C: "Tailor: PARTICULAR lien, one job · bank: GENERAL LIEN, for the whole balance"
 
@@ -84,7 +84,7 @@ N017 · No. The debt is not due yet.
 
 ## Which debt first?
 
-N018 · Then he does come with money, twenty thousand. And he has two loans with us, an old one for the shop and a new one for the van. Which of them becomes smaller?
+N018 · Then he does come with money, twenty thousand. And he has two loans with us, an old one for the shop and a new one for the van. Which of them becomes smaller? This question is called the appropriation of payments.
 
 > 1 C: "One payment, two debts → APPROPRIATION OF PAYMENTS (Contract Act ss. 59–61)"
 
