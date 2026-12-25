@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Who heard a class, and does it meet the lock rule: two DIFFERENT Geminis, each with every score 8 or more (25 Dec 2026).
+"""Who heard a class, and does it meet the lock rule: two DIFFERENT Geminis, each with every score 8 or more and
+with real faults quoted (a report that finds nothing does not count) (25 Dec 2026).
 
 The Gemini of a listen comes from the `working_G<n>` note it saves in the job's Drive folder just before its answer; the scores
 from the saved report (lock_class.score). Found on 25 Dec 2026: the pool had given second listens to the Gemini that did the first.
@@ -10,7 +11,12 @@ import collections, datetime, glob, json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(R / 'tools/research'))
-import lock_class  # noqa: E402
+import lock_class, listen_fix  # noqa: E402
+
+def empty(s, i, r):
+    """A report that names no fault: no line edit and fewer than three quoted lines. 25 Dec 2026: 49 of Gemini 1's 165 good reports were
+    like that, none of Gemini 2, 4 or 5's; a strict listener always finds some lines, so such a report does not count for a lock."""
+    t = listen_fix.report(s, i, r); return not listen_fix.edits(t)[0] and len(re.findall(r'"[^"\n]{25,}"', t)) < 3
 
 def secs(a, b):
     f = lambda x: datetime.datetime.fromisoformat(x[:19]); return (f(b) - f(a)).total_seconds()
@@ -38,7 +44,7 @@ def heard(s, i, N):
         f = R / f'research/{s}/inbox/gemini_{s.upper()}_LISTEN_{i}_{r}.md'
         if g == '?' and f.exists() and (m := re.search(r'Listener: \**Gemini (\d)', f.read_text()[:600])): g = m[1]  # since 25 Dec 2026, 6:15 PM the answer itself names its Gemini
         v = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', lock_class.score(f.read_text()))] if f.exists() else []
-        o.append((r, g, v, len(v) >= 3 and min(v) >= 8))
+        o.append((r, g, v, len(v) >= 3 and min(v) >= 8 and not empty(s, i, r)))
     return o
 
 def good(H):

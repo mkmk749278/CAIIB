@@ -123,7 +123,7 @@ N032 · And who decides in the hospital in the end?
 N033 · The doctor. The machine points at it, a person signs.
 > 5 C: "a HUMAN decides"
 
-N034 · In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers, and there are levels for that, from nought to five. At five there's no driver any more. On the field a drone sees which row of plants is ill.
+N034 · In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers, and there are levels for that, from zero to five. At five there's no driver any more. On the field a drone sees which row of plants is ill.
 > 5 C: "factory: PREDICTIVE MAINTENANCE · shop: DYNAMIC PRICING · road: self-driving, levels 0 to 5 · field: PRECISION AGRICULTURE"
 
 N035 · You repair a machine every six months, whether it needs it or not. Or you repair it when the numbers show that it'll break soon. Which one is predictive maintenance?

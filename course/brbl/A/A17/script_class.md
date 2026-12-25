@@ -1,6 +1,6 @@
 # A17 · "Somebody Has to Close It: Moratorium and Winding Up" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8.5 / 8.5 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/8.5/8.5/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: A4.10 (part 1) — Suspension of business and winding up of banking companies.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); Mubina's first job; see `story_A.md`. Case: Talacauvery Commercial Bank, Madikeri (Kusuma, Poovaiah).

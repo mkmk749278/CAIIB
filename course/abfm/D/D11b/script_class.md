@@ -1,6 +1,6 @@
-# D11b · "The Money That Lies Nowhere" · CLASS EDITION (r1, with cue sheet)
+# D11b · "The Money That Lies Nowhere" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 5 r2: 9.5 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: D3.4, D3.5, D3.6 — how private equity works; advantages; disadvantages and risks.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Coimbatore: Swathi of Mandovi Bank (she); Yazhini (she); Kabir (he); Mr. Ponnappa (he); Mr. Saldanha (he); see `story_D.md` and `D_status.md`.
@@ -78,7 +78,7 @@ N019 · Now the letter. Who's on the list with the nine signatures? Pension fund
 N020 · Each of them has signed how much he'll give at most. That's the commitment. But he pays only when Mr. Saldanha has found a firm. Then the letter comes. A capital call.
 > 3 C: "COMMITMENT = promise · CAPITAL CALL ( drawdown ) = "pay now, we have a deal""
 
-N021 · And the money that's promised but not called yet has a nice name. Dry powder. You keep it dry until you need it. An insurer has promised a hundred crore. Eighty have been called. How much powder is left?
+N021 · And the money that's promised but not called yet has a nice name. Dry powder. You keep it dry until you need it. An insurer has promised a hundred crore. Eighty crore has been called. How much powder is left?
 > 3 B: "committed 100 − paid in 80 = DRY POWDER ?" · H: 5 s
 
 N022 · Twenty.
@@ -168,7 +168,7 @@ N046 · Order. We bring somebody who knows about purchasing, a proper computer s
 N047 · Size. We buy five small competitors and make one large one. The small ones cost five times their earnings. The large one is sold for ten times. Why does that pay, even if nobody works better?
 > 6 C: "3 BUY AND BUILD: small ones at 5 × · together sold at 10 × → gain from ?" · H: 6 s
 
-N048 · Because large firms are paid better than small ones. It's called multiple arbitrage.
+N048 · Because buyers pay a higher multiple for large firms than for small ones. It's called multiple arbitrage.
 > 6 C: "MULTIPLE ARBITRAGE"
 
 N049 · And the managers put in their own money. That's called sweet equity. Then they work as if it belonged to them, because it does.

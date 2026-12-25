@@ -159,7 +159,7 @@ N044 · Four. The half-life.
 N045 · Now Nazeer's four rupees. He thinks he grows eighteen per cent now, and in eight years only six. Akash wants fourteen. One adds two pieces, and divides them together. The first, the dividend, as if it had always grown normally.
 > 5 C: "Piece 1: 4 × 1.06 = 4.24"
 
-N046 · The second is the bonus for the fast years. The dividend, times H, times how much faster it runs today. Eighteen less six is twelve. How much is this second piece?
+N046 · The second is the bonus for the fast years. The last dividend, times H, times how much faster it runs today. Eighteen less six is twelve. How much is this second piece?
 > 5 C: "Piece 2: 4 × 4 × 0.12 = ?" · H: 8 s
 
 N047 · One ninety-two. Both together, and divided as always. What's one share worth?

@@ -1,6 +1,6 @@
 # A06b · "Who May Own, and Who May Vote: Shareholding and Subsidiaries" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 9 / 9.5 / 9.5 / 9.5
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9.5 / 9.5 / 9.5 · Gemini 2 r2: 9 / 9.5 / 9.5 / 9; their points mended
 - Syllabus: A2.3, A2.4 — Shareholding and voting rights in banking companies (ss. 12, 12B), promoters, subsidiaries and holdings of a bank (s. 19).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Swarnamukhi Commercial Bank, Srikalahasti (Vamsi, Hemalatha, Subramanyam, Srinath).
@@ -68,7 +68,7 @@ N016 · Exactly five is already inside. Many old answer keys print more than fiv
 N017 · The rice miller thinks for a moment. Then I take three, he says, and my wife takes three. That is an old trick, and the law knows it. It puts everything together, his own, that of his relatives and his firms, and of everybody who acts with him.
 > 3 C: "Added together: applicant + relatives + associate enterprises + persons acting in concert · direct or indirect"
 
-N018 · He sends his application. How long must he wait? The RBI has ninety days to decide. But if it asks him for a paper, and he needs three weeks to find it, these three weeks do not count.
+N018 · He sends his application. How long must he wait? The RBI has ninety days to decide. But if it asks him for a document, and he needs three weeks to send it, those three weeks do not count.
 > 3 C: "RBI decides within 90 days · time the applicant takes to answer is NOT counted"
 
 N019 · And we, as the bank, have to look before we write anybody into the register. Has the RBI said yes, and has it set a condition?
@@ -77,7 +77,7 @@ N019 · And we, as the bank, have to look before we write anybody into the regis
 N020 · Suppose that he does not ask, and his name is already in the register. Is it too late then? No. The RBI can tell the bank not to register him. And if he stands there already, he loses his vote.
 > 3 C: "Unapproved transfer: RBI may direct 'do not register' · already registered → no voting rights on poll"
 
-N021 · There is one more who does not sleep well. Somebody bought his shares properly, years ago, and now the RBI finds that he is not fit and proper any more. It hears him first. Then it can press his votes down to five per cent.
+N021 · There is one more who does not sleep well. Somebody bought his shares properly, years ago, and now the RBI finds that he is not fit and proper any more. It hears him first. Then it can hold his votes down to five per cent.
 > 3 C: "s. 12B(8): holder of more than 5% found not 'fit and proper' → after a hearing, votes restricted to 5%"
 
 N022 · Two cases for you. Mister Sharma buys six per cent of a private bank. And a company that has nine per cent wants to go up to twelve. What does each of them need?
@@ -107,7 +107,7 @@ N028 · Mister Mehta owns twenty-four per cent of a bank, and all approvals are 
 N029 · He votes with all of his twenty-four, and she with twenty-six.
 > 4 C: "24% (below the cap) · 26% (the cap)"
 
-N030 · So keep the owning and the voting in two pockets. In the pocket for owning are ten and fifteen for the guests, and forty and then twenty-six for the founder. In the pocket for voting there is only one number.
+N030 · So keep the owning and the voting in two pockets. In the pocket for owning are ten and fifteen for the non-promoters, and forty and then twenty-six for the founder. In the pocket for voting there is only one number.
 > 4 C: "OWN: 10 / 15 (non-promoter), 40 → 26 (promoter) · VOTE: 26 for everybody"
 
 N031 · What about preference shares? You met them with the ladder. They get their dividend first, and normally they have no vote. In a usual company, they may vote after two years without a dividend. In a bank they may not, even then.
@@ -254,8 +254,8 @@ N073 · Now look away from the screen and see the cake again. The founder: how m
 N074 · Forty per cent, five years. Then twenty-six, within fifteen years.
 > 8 C: "40% · 5 years · 26% within 15 years"
 
-N075 · And a buyer: from which piece on does he ask, and how long does the RBI have? And how loud may anybody vote?
-> 8 C: "Ask from ?% · RBI decides in ? days · vote ≤ ?%" · H: 9 s
+N075 · And a buyer: from what percentage on must he ask, and how long does the RBI have? And how loud may anybody vote?
+> 8 C: "Ask from ?% · RBI decides in ? days · vote ≤ ?%" · H: 12 s
 
 N076 · From five per cent on, ninety days, and twenty-six.
 > 8 M: "The cake | own: 40 → 26, others 10 / 15 | ask: 5% or more, 90 days | vote: 26% | bank owns: 30% / 30%, the less; MD interested: nothing"

@@ -27,7 +27,7 @@ N003 · For a loss? asks Yazhini. For a loss. Today it's about four things that 
 N004 · First the great gift. A start-up that earns something may take off its whole profit from the business. A hundred percent. For three years, no income tax on it.
 > 2 C: "100% DEDUCTION of business profit · 3 TAX YEARS"
 
-N005 · Which three? It may choose them itself. But they must follow one after the other, and they must lie in the first ten years. The first of the ten is the year in which the firm was born.
+N005 · Which three? It may choose them itself. But they must follow one after the other, and they must lie in the first ten years. The first of the ten is the year in which the firm was born, its year of incorporation.
 > 2 C: "3 CONSECUTIVE years out of the first 10 · year 1 = year of INCORPORATION"
 
 N006 · Thulir was founded in the tax year twenty twenty-three to twenty-four. Kabir would like to take year five, six and seven. Allowed? And year nine, ten and eleven?
@@ -141,7 +141,7 @@ N038 · Then this door is closed. That's why Mr. Ponnappa was so quick with the 
 
 ## The engineer's tax bill
 
-N039 · Thulir has a young engineer, Tamilselvan. The firm can't pay him much, so it promised him shares. He may buy them for ten rupees each, although they're worth four hundred. When he does it, the tax office says: you've received three hundred ninety for each share, that's salary, pay tax.
+N039 · Thulir has a young engineer, Tamilselvan. The firm can't pay him much. So it promised him shares, by a stock option plan, an E-S-O-P. He may buy them for ten rupees each, although they're worth four hundred. When he does it, the tax office comes. You've received three hundred ninety for each share, it says. That's salary, so pay tax.
 > 6 C: "STAFF SHARES ( ESOP ): pays ₹10, worth ₹400 → ₹390 taxed like SALARY"
 
 N040 · From what? He has shares and not a rupee more in his pocket, and nobody can sell shares of Thulir at the corner.
@@ -192,7 +192,7 @@ N052 · One thing is left, a small one. Yazhini has registered the name Thulir a
 N053 · The first is a discount. A recognised start-up pays only half of the official fee. It doesn't pay the rest, neither now nor later.
 > 8 C: "DISCOUNT: 50% off the official trademark FEE · recognised start-ups"
 
-N054 · The second is quite ordinary. What a firm spends for its business, it takes off its profit. A start-up may do that, and so may the tea shop. It's not a present, it's how profit is calculated. Not allowed are private things, and big purchases for many years.
+N054 · The second is quite ordinary. What a firm spends for its business, it takes off its profit. A start-up may do that, and so may the tea shop. It's not a present, it's how profit is calculated. Private expenses are not allowed, and neither are big purchases that last many years.
 > 8 C: "EXPENSE: section 34(1) ( old 37(1) ): spent wholly for BUSINESS → deductible for EVERY taxpayer · not private, not capital"
 
 N055 · Fee cut in half. Costs taken off the profit. Which of the two does the tea shop get as well?

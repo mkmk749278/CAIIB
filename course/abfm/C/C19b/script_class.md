@@ -1,6 +1,6 @@
 # C19b · "What Does the Tax Office Get?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7.5/8.5/8; r2 Gemini 3 8/8/9/9; r3 Gemini 3 6/6/8/7; r4 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: C6.3, C6.4 — Tax aspects of mergers; tax reliefs and benefits on amalgamation.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026". Income-tax Act, 2025 (in force 1 April 2026); old section numbers beside the new ones, because questions still use them.
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.

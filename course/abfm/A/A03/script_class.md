@@ -1,6 +1,6 @@
 # A03 · "Where Should This Region Be in Ten Years: Strategic Direction, Process, Levels, and Grand Moves" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 8 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9 / 9; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/7/8.5/8; r2 Gemini 3 8/8/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: A1.7 — Strategic Management (direction, process, three levels, corporate grand strategies, and Ansoff's growth matrix).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Chitravati Commercial Bank, Anantapur (Sulochana, Maheshwar, Nalini).

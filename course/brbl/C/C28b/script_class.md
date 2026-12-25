@@ -1,6 +1,6 @@
 # C28b · "The Postcard in the Button Tin" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/8/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: C20.3, C20.4 — Limitation Act, 1963: computing the period, exclusions, fraud; acknowledgment and part payment; time-barred debts; easements.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she); Imran (he); Fathima, the bank's lawyer (she); Shivappa (he) and his uncle's postcard; see `story_C.md` and `C_status.md`.

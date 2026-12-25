@@ -1,6 +1,6 @@
 # C12b · "The Year the Rice Was Costly" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8/8.5/9/8.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 8.5 / 9 (r1), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8.5 / 9 / 8.5 · Gemini 2 r2: 8.5 / 9 / 9 / 8.5; their points mended
 - Syllabus: C4.10, C4.11, C4.12 — Special cases of valuation: cyclical and non-cyclical companies, holding companies, e-commerce firms.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -75,10 +75,10 @@ N018 · When the size has changed. Then one takes the average margin, and today'
 N019 · Let's do it with an alloy firm. Sales two hundred crore today. Over eight years it kept ten per cent on average. The normal operating profit?
 > 3 C: "200 × 10% = ?" · H: 5 s
 
-N020 · Twenty crore. The State takes a quarter, that leaves fifteen. Four tenths of it, it must put back into the business. What's free?
+N020 · Twenty crore. Tax takes a quarter, that leaves fifteen. Forty per cent of it must go back into the business. What's free?
 > 3 C: "15 − 40% = ?" · H: 7 s
 
-N021 · Nine crore. It grows by four per cent a year, and one wants ten per cent. What's the firm worth?
+N021 · Nine crore. It grows by four per cent a year, and investors want ten per cent. What's the firm worth?
 > 3 C: "9 ÷ ( 0.10 − 0.04 ) = ?" · H: 13 s
 
 N022 · One hundred fifty crore. In a normal year.
@@ -87,7 +87,7 @@ N022 · One hundred fifty crore. In a normal year.
 N023 · But it isn't normal just now, it's low tide. It'll take two years until everything's back. What do you do with the one hundred fifty?
 > 3 C: "Recovery takes 2 years → 150 ÷ 1.10 ÷ 1.10 = ? · take the calculator" · H: 17 s
 
-N024 · Bring it back two years. About one hundred twenty-four crore.
+N024 · Bring it back two years, at ten per cent. About one hundred twenty-four crore.
 > 3 B: "150 ÷ 1.21 = ₹123.97 crore"
 
 N025 · The book does it with Volvo, the year nineteen ninety-two. A margin of four point one per cent, on eighty-three thousand million kronor of sales, two years till recovery. The same thing exactly.
@@ -105,7 +105,7 @@ N027 · Then you've only seen one side of it.
 N028 · The grocer from Shivamogga did well later. One day he founded a firm that makes nothing at all. It only owns shares in the others. A holding company.
 > 4 C: "HOLDING COMPANY: owns stakes in SUBSIDIARIES"
 
-N029 · From when on is another firm its subsidiary, by the Companies Act? Exactly half of the votes?
+N029 · Under the Companies Act, from what share on is another firm its subsidiary? Exactly half of the votes?
 > 4 C: "Subsidiary from: exactly 50% / more than 50%?" · H: 5 s
 
 N030 · More than half. Exactly fifty isn't enough. And there's a second way in. It decides who sits on the board.
@@ -132,7 +132,7 @@ N036 · Five hundred seventy.
 N037 · Which of the four do most people forget?
 > 4 C: "Most often forgotten: stakes · cash · debt · head office?" · H: 5 s
 
-N038 · The head office. And if a child isn't listed, one values it on its own, by its cash or by its neighbours. Never by what was once paid in.
+N038 · The head office. And if a child isn't listed, you value it on its own, by its cash flows or by similar firms. Never by what was once paid in.
 > 4 C: "UNLISTED subsidiary → own DCF or peer multiples · ✗ paid-up capital"
 
 N039 · Now the odd thing. On the exchange, a holding company usually trades below the sum of its pieces, a holding company discount of fifteen to forty per cent. With twenty per cent off, what would she cost?

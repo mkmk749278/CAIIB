@@ -1,6 +1,6 @@
 # A22 · "Two Masters: Co-operative Banks and Private Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: A5.6, A5.7 — Co-operative banks; private sector banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Mrs. Pai of the milk cooperative); see `story_A.md`. Case: Gangavali Urban Co-operative Bank, Ankola (Nalini, Baburao).
@@ -116,7 +116,7 @@ N030 · Even the Bankers' Books Evidence Act of eighteen ninety-one applies to t
 N031 · It can give out shares too, or bonds for at least ten years, if the RBI agrees. But no member can simply bring back his share and take the money.
 > 5 C: "Shares, bonds (min 10 years): PRIOR RBI APPROVAL · shares cannot be surrendered on demand"
 
-N032 · Everything else from this year's reform holds for them as for us. Up to four nominees. And the fortnight which ends on the fifteenth, and on the last day of the month.
+N032 · Everything else from the reform of twenty twenty-five holds for them as for us. Up to four nominees. And the fortnight which ends on the fifteenth, and on the last day of the month.
 > 5 C: "Same as other banks: up to 4 NOMINEES · FORTNIGHT: 1 to 15, 16 to month end"
 
 N033 · A cooperative bank has nine directors, and one of them is a retired bank manager. The others are farmers. What is missing? And how many years may one of them stay at the most?
@@ -134,7 +134,7 @@ N035 · And now our own bank next to it, says Anasuya. We are a private sector b
 N036 · What is a banking company at all? A company that does banking in India. But if a cement factory takes deposits only to pay for its own cement, it isn't one.
 > 6 C: "NOT a banking company: manufacturer or trader taking deposits only to finance its OWN business"
 
-N037 · Without a licence, nothing goes. And if it's taken away, we have thirty days to appeal, to the Central Government.
+N037 · Without a licence, no bank may open. And if it's taken away, we have thirty days to appeal, to the Central Government.
 > 6 C: "Licence cancelled → appeal to CENTRAL GOVERNMENT within 30 DAYS"
 
 N038 · The Act wants only five lakh of capital, or ten lakh if we were in Mumbai or Kolkata. The RBI wants many hundred crore for a licence. It is the same trick as with Mrs. Pai.
@@ -146,7 +146,7 @@ N039 · Our shares stand in a row, four to two to one. If we may issue four, two
 N040 · A vote ends at a limit which the RBI may raise up to twenty-six per cent.
 > 6 C: "Voting cap: 10% in the section, RBI may raise it to 26%"
 
-N041 · And from abroad may come up to seventy-four per cent. In a public sector bank only twenty. Up to forty-nine without asking, above that the Government must agree.
+N041 · And money from abroad? In a private bank it may be up to seventy-four per cent. Up to forty-nine without asking, above that the Government must agree. In a public sector bank, only twenty.
 > 6 C: "FOREIGN investment: up to 74% · 49% AUTOMATIC route · above 49% to 74%: GOVERNMENT route"
 
 N042 · Of a hundred rupees of loans, forty go to the priority sector.

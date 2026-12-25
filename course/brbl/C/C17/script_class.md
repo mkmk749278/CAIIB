@@ -1,6 +1,6 @@
 # C17 · "The Man with the Ordinary Bell" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/9/9/9; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: C15.1–C15.4 — the Recovery Officer's ways, the certificate, time against a down payment, garnishee, joint accounts.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the tribunal ordered ₹4.32 crore; Shivappa does not appeal; he pays a quarter down and gets time (C17); his buyer Golden Grain Exports Private Limited, Bengaluru, owes him money and cannot pay (leads to C18); see `story_C.md` and `C_status.md`.
