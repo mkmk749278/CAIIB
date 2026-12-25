@@ -45,7 +45,7 @@ N009 · And because the dead ones die early and the large ones grow late, a fund
 N010 · Like a J. The J-curve.
 > 2 C: "J-CURVE"
 
-N011 · What does she look at, then? At five things, and all of them begin with a T. The team. The size of the market, the tam. Traction, does anybody buy? The technology, can others copy it easily? And terms, at what price? In a very young firm, one of them counts most. Which?
+N011 · What does she look at, then? At five things that all begin with a T. The team. The size of the market, the tam. Traction, that means, does anybody buy? The technology. And the terms. In a very young firm one of them counts most. Which?
 > 2 C: "5 Ts: TEAM · TAM · TRACTION · TECHNOLOGY · TERMS → very early, most weight on ?" · H: 6 s
 
 N012 · The team. In the first year there's hardly anything else to look at.

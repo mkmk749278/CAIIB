@@ -36,7 +36,7 @@ N006 · So how long may it be? Ten to fifteen slides, in ten to twenty minutes. 
 N007 · The size of the letters. So that an old man in the last row can read them too.
 > 2 C: "10 SLIDES · 20 MINUTES · 30-POINT letters"
 
-N008 · And there are two relatives. A very short one, for thirty seconds in a lift. And a very thick one, a locked room full of papers. All accounts, all contracts, who owns how much. Where does the wiring plan belong, then? In the lift, on the slides, or in the locked room?
+N008 · And there are two relatives. A very short one, for thirty seconds in a lift. And a very thick one, a locked room with every paper that the firm has. Where does the wiring plan belong, then? In the lift, on the slides, or in that room?
 > 2 C: "ELEVATOR PITCH 30 to 60 s · PITCH DECK · DATA ROOM: all papers → wiring plan?" · H: 5 s
 
 N009 · In the locked room. The data room.
