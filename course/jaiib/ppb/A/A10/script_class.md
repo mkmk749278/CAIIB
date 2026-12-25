@@ -1,6 +1,6 @@
 # A10 · "When Somebody Else Signs: Mandate and Power of Attorney" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 10 of 10 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A7.1 (mandate), A7.2 (power of attorney), A18.4 (agents on accounts).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Somashekar and his brother Dinesh (lorries), Kavitha (Deccan Looms). Case: Manjira Commercial Bank, Bidar: Zeenat, Appanna, Mallamma, Usha.
@@ -64,7 +64,7 @@ N013 · And it ends by itself, if one of the two dies. Or if he loses his mind, 
 
 > 1 C: "Ends: death · unsound mind · insolvency of either"
 
-N014 · So here is the second part of your question. If Somashekar dies on the road tonight, the paper is worth nothing tomorrow. This is what the exam likes best: he writes, the mandate continues after death, and that is false.
+N014 · So if Somashekar dies on the road tonight, the paper is worth nothing tomorrow. This is what the exam likes best. It writes, the mandate continues after death. That is false.
 
 > 1 C: "After death: mandate is worthless"
 
@@ -94,7 +94,7 @@ N020 · For that there is a stronger paper, the Power of Attorney. It is a forma
 
 > 1 C: "POWER OF ATTORNEY (POA): formal, stamped legal document · often notarised / registered · binds outsiders"
 
-N021 · Who signs it? Not the accountant. Kavitha does, because she gives the power away. She is the principal again, or the donor. The one who gets it is the agent, the donee, or simply the attorney.
+N021 · Who signs it, or as the paper says, who executes it? Not the accountant. Kavitha does, because she gives the power away. She is the principal again, or the donor. The one who gets it is the agent, the donee, or simply the attorney.
 
 > 1 C: "Executed by the PRINCIPAL (donor) · given to the agent (donee, attorney)"
 
@@ -122,7 +122,7 @@ N027 · For whom is this power? Not for her. It is for him. It is his only safet
 
 > 1 C: "Whose interest does the power protect?"
 
-N028 · That would be a trick, and the law does not allow it. If the attorney has an interest of his own in the property, the power cannot be ended to harm him, unless the contract says so clearly. This is Section two hundred and two of the Contract Act.
+N028 · That would be unfair, and the law does not allow it. When the attorney has his own interest in the property, the power cannot be cancelled to harm him, unless the contract clearly allows it. This is Section two hundred and two of the Contract Act.
 
 > 1 C: "Contract Act s. 202: POA COUPLED WITH AN INTEREST → cannot be revoked to the agent's harm"
 
@@ -152,7 +152,7 @@ N034 · And who is this accountant? We must know him as well as we know you. So 
 
 > 1 C: "Full individual KYC (CDD) of every POA holder of a legal entity"
 
-N035 · The joint family has a paper of its own too, you may remember it from Kavya. With the mandate of the family the bank could take a cheque in her name into the family's account.
+N035 · A joint family can use a mandate too. In the class about Kavya's family, a signed mandate let the bank take a cheque in her name into the family's account.
 
 > 1 C: "Special mandates: HUF · joint holders for early breaking by the survivor"
 
@@ -274,7 +274,7 @@ N063 · The one in which the attorney has an interest of his own.
 
 > 1 C: "Coupled with an interest, s. 202"
 
-N064 · Tell it to Dinesh, if he stops his lorry again. With a letter you lend somebody your hand at one bank. With a stamped paper you lend it before the whole world. In both cases you can pull your hand back, and when you die, it falls down. Only if the other one holds something of his own, he may keep it.
+N064 · Tell it to Dinesh, if he stops his lorry again. With a letter you lend somebody your hand at one bank. With a stamped paper you lend it before the whole world. In both cases you can take it back on any day, and it ends when you die. Only if the attorney has an interest of his own in the property, it lives on.
 
 > 1 M: centre "A10: when somebody else signs" · "Mandate: letter to the bank, unstamped, short-term, verified signature · principal and agent, s. 182 · no ownership · no delegation · all joint holders sign" · "Ends: revoked, given up, death, unsound mind, insolvency" · "Power of attorney: stamped, binds outsiders · principal (donor) executes · general / specific · revocable any time · after death: 'Principal deceased'" · "s. 202: coupled with an interest = irrevocable, survives death" · "Company: Board resolution + POA + full KYC of the holder"
 

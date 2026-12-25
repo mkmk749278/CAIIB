@@ -1,6 +1,6 @@
 # A19 · "The Steel Box: Safe Deposit Lockers" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A19 (lockers, DigiLocker)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A15.10 (safe deposit lockers).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Maruthi (goldsmith), his wife Sushila, Prajwal (15). Case: Hagari Commercial Bank, Hagaribommanahalli: Rekhamma, Mr and Mrs Srivastava, Kaleem.
@@ -92,7 +92,7 @@ N019 · Maruthi scratches his ear. And if one night somebody makes a hole in you
 
 > 1 C: "Loss of contents: does the bank pay?"
 
-N020 · Then the bank pays, but with an upper limit. One hundred times the annual rent. You had it from Mohan.
+N020 · Then the bank pays, but with an upper limit. One hundred times the annual rent. Keep that number, a hundred times.
 
 > 1 C: "Up to 100 × ANNUAL RENT"
 
@@ -168,7 +168,7 @@ N037 · If you both hire it, Either or Survivor, it is easy. You bring the death
 
 > 1 C: "Joint, Either or Survivor: survivor may operate and remove contents, no succession certificate"
 
-N038 · And if it is his alone, he should name somebody today. Remember Harini and Manoj? For a locker, you can name up to four nominees, but only one after the other, not all at once.
+N038 · And if it is his alone, he should name somebody today. Remember Harini and Manoj? For a locker, you can name up to four nominees, but only one after the other, not all at once. And he can cancel the name on any day, or put in another one.
 
 > 1 C: "Nominees: up to 4, SUCCESSIVELY only · BR Act s. 45ZE"
 
@@ -190,7 +190,7 @@ N042 · Fifty thousand rupees. Fifteen days would have ended on the sixteenth, s
 
 ## A box without steel
 
-N043 · Prajwal is still a little offended that he gets no box. Then take this one, says our colleague Keerthana, and shows him her phone. In there lie my driving licence and my school certificates. It is called DigiLocker.
+N043 · Prajwal is still a little offended that he gets no box. Then take this one, says our colleague Keerthana, and shows him her phone. In there are my driving licence and my school certificates. It is called DigiLocker.
 
 > 1 C: "DIGILOCKER: online store for documents (Digital India)"
 
@@ -198,7 +198,7 @@ N044 · If a policeman asks for the licence, she shows it on her phone, and it i
 
 > 1 C: "Documents issued in DigiLocker = legally equal to originals (IT Rules 2016) · valid for KYC"
 
-N045 · May a boy of fifteen have that one? He may. For papers one needs no lease.
+N045 · May a boy of fifteen have that one? He may. For papers in a phone you do not need a lease.
 
 > 1 C: "For coins: no · for documents: yes"
 
