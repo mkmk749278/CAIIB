@@ -216,7 +216,7 @@ N059 · Thirteen.
 N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes a face. That is guessing. It is better to put the risk into the payments themselves, as an insurance premium, or as a probability.
 > 9 C: "✗ arbitrary extra points on the WACC · ✓ adjust the CASH FLOWS"
 
-N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself, each at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business, at the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
+N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business takes the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
 > 9 C: "OPERATING flows: ALL-EQUITY rate · TAX SHIELDS (depreciation, interest): before-tax BORROWING rate"
 
 N062 · A cheap loan which the government over there gives only for this factory adds to the value of the project. If you would get it anyway, it doesn't.
