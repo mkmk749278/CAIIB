@@ -1,0 +1,150 @@
+<title>C19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "In front of the tall house + The first tree + The second tree + The third tree + The fourth tree + If one of them does wrong + Up the stairs + Case: Byadgi Chilli Exports + Six leaves + Walk past them once more (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "In front of the tall house there really are four trees. Shivappa counts them, because it's his habit to count what's standing in a row. So these are your pillars, he says. Fathima laughs. No, those are rain trees. But let's give each one a name, then you'll never forget them again. What are the four pillars of the insolvency code? That came in the paper again and again, and nearly always with one in the row that doesn't belong there. Today each one gets a name, a job, and a boss. And after that, the way of the appeal, that was asked fourteen times. The first tree's the thickest. Under it sits the one who makes the rules and watches over all the others. Insolvency and Bankruptcy Board of India. In short? IBBI. And how many people sit in it? One chairs it. Three come from the Government, from Finance, from Company Affairs and from Law. One's sent by the Reserve Bank. And five more are named by the Government. How many are they together? Ten. And at least three of the last five work there full time. Who can remove one of them? The President, a court, or the Central Government? The Central Government. If it really goes wrong, it can even take over the whole Board, but for six months at most. In March it takes over. Can it still be in charge at Christmas? No. By September the Board must be back. And its accounts are checked by the CAG, the same office that checks the Government's own. Under the second tree sit people with files. If a firm's in insolvency, somebody has to run it in the meantime, somebody who doesn't belong to it. What are these people called? Insolvency professionals. And like the doctors with their association, they've got houses of their own that take them in and keep an eye on them. These are the agencies. Now, somebody's a member of such an agency. Can he start tomorrow? Not yet. He needs two things. He's enrolled with the agency, and he's registered with whom? With the Board, the IBBI. Both. And who regulates the agencies themselves? The Board, again. Under the third tree it's quiet. There's only a computer. It holds a record of who's borrowed what from whom, and whether it was paid. Both sides have confirmed it. If the bank then says, he's in default, nobody has to argue for long. What's this pillar called? The information utility. India has one of them, called NeSL. Does it decide who's right? No. It keeps, checks and hands over. Deciding is what the fourth one does. You can guess who it needs its permission from. From whom? The Board. If a new one applies, the Board has to confirm within seven days that it's got the application. Now don't throw it together with the other numbers here. The seven are for confirming, and the six months? For taking over the Board. The fourth tree's the one with the judges. You drew it last time, the two houses together. What's their common name? The Adjudicating Authority. In the company law tribunal there's more than one chair, not like in room four. It's got a President. And two kinds of members. The judicial members come from the courts. And the other kind, what do they know? The subject. Technical members, for example accountants with fifteen years behind them. And the President must've been a judge of the High Court, for five years. Say all four now, because this is the question. Which four pillars are there? The Board. The professionals with their agencies. The information utilities. And the Adjudicating Authority. And in the paper there's one more in the row. An information exchange. Or the operational creditors. Or the Reserve Bank. Are these pillars? No. Creditors sit in the house, but they don't hold it up. A professional has sold a firm's lorries to his brother-in-law. To whom do you complain, to the tribunal, or to the Board? To the Board. It has somebody look into it. And then a committee decides. In it sit only members of the Board who work there full time. Would the man from the Reserve Bank sit there, who comes to Delhi four times a year? No. They can take the professional's registration away, or have him pay. Three times the loss that he caused, or three times what he gained unfairly. Whichever's higher. This one here caused five lakh of loss, and gained seven lakh by it. How much is it? Fifteen, or twenty-one. So twenty-one lakh. And if the Board doesn't register an agency at all? Then the agency can appeal, to somebody one floor above the company law tribunal. To whom? To the company law appellate tribunal. Now the stairs. You drew them last time. From the company law tribunal to the appellate tribunal, thirty days, and fifteen more, if there's a good reason. Can they still take somebody on the fifty-second day? No. After forty-five it's over, whatever the reason was. An order came on the fifth of April. April has thirty days. When does the normal time end, and when the longest one? On the fifth of May. And on the twentieth of May at the latest. From the appellate tribunal to the Supreme Court, both numbers have something to do with fifteen. You had them last time. What's the normal time, and what's the longest? Forty-five, and with fifteen more, sixty at most. And only for a question of law. Can one go straight from the company law tribunal to the Supreme Court? No. One step at a time. And there's an order that one can hardly attack. If the tribunal says, the firm's going to be wound up, one can't come and say, but I think it's worth more. Only two reasons count there. Something was done badly wrong in the process. Or somebody cheated. Five marks from Byadgi. Byadgi Chilli Exports Limited is in insolvency. Kasturi would like to run the process. She's a member of an agency, but she isn't registered with the Board yet. Moinuddin, who's run it so far, has caused a loss of twelve lakh, and gained fifteen lakh himself. The owner appeals against an order of the company law tribunal on the fifty-second day. Question one. May Kasturi begin? No. She needs the Board too. Question two. A supplier complains about Moinuddin. Where? With the Board. Question three. How high is Moinuddin's penalty at most? Thirty-six or forty-five. The higher one, forty-five lakh. Question four. Does the appellate tribunal still take the owner's appeal? No. Question five. The bank proves the default with a record from the third tree. From whom does it come? From the information utility. Six leaves lie on the path. Pick them up. One. Which of these is no pillar, the information utility, the committee of creditors, or the Board? The committee of creditors. Two. How many members does the Board have? Ten. Three. Who watches over the resolution professionals? The IBBI. Four. From the company law tribunal upward, how many days? Thirty, and fifteen more at most. Five. How many times the gain is the penalty? Three times. Six. Does the information utility decide on the default? No. Walk along the four trees in your head. Say each one's name, what it does, and who stands above it. The Board makes the rules. The professionals run the firm, and belong to an agency. The information utility keeps the records. All of these stand under the Board. And the judges decide, the company law tribunal and the Debts Recovery Tribunal. Look at your own team. Who makes the rules, who does the work, who keeps the records, who decides? If one's missing, you know why it wobbles. Shivappa pats the fourth tree. And how do I get in there now, he asks. I sit at the second table. Do people like me have to knock differently? Yes, says Fathima. You have to write a letter first. And then wait for ten days."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

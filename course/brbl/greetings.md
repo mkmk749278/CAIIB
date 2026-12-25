@@ -79,3 +79,13 @@
 | B17 | Nikhil has put on two jackets, and still his teeth chatter. Around… | You have three. | Uppunda Shore Bank, Uppunda (Zohra, Gilbert) |
 | C12 | It's behind the mill. Two acres, a well, and at the moment… | How long does it take there, asks Shivappa. | Navali Farm Bank, an RRB (Jayashree, Clement of Navali Cold Stores Private Limited): 5 ÷ 25 = 20 % ✓ |
 | C15 | She doesn't know our case, so she reads it from the first… | He wants money from you. | Turvihal Cotton Bank (Eramma, Sadiq): 10 August → 9 September → 24 September; 30 September is day 51 |
+| C11 | I did write it, says Shivappa. He's come because Savitri asked him… | What land, ask both managers at once. | Kanakagiri Asset Reconstruction (Tasneem, Mahadevappa): 80 × 2 = 160 + 8 = 168 lakh |
+| C13 | How long does it take there? Savitri doesn't answer at once. She… | That depends, she says, on who's sitting up there. | Sirwar Canal Bank (Chandramma, Rehman): 17 + 4.50 = 21.50 lakh ✓; second loan 12 lakh ✗ |
+| C14 | The night train to Bengaluru leaves at nine. Savitri has the upper… | So was it all for nothing? | Mudgal Fort Bank (Nagarathna, Riyaz): 68 → 2 years; 58 → 5 years |
+| C14b | The slip hangs a little crooked. Savitri straightens it. In the corridor… | Imran opens the first file. | Karatagi Weavers' Bank (Shanthala, Pampapati): notice 10 July; three months 10 October; term ends 30 September → 30 September |
+| C17 | Come in, calls a voice, it's open. He's a small man with… | Nicely, the first time. | Ganekal Stone Bank (Doddabasappa, Lalita): 80 lakh × 25 % = 20, rest 60; joint account of three 9 lakh → 3 |
+| C17b | The answer from Golden Grain Exports takes nine days. In the meantime,… | Shivappa sits down on the scale. | Arkera Village Bank (Ayesha, Paramesh): 60 lakh → 30 lakh flat; tax 12 lakh, bank 60, sale 66 → 60 / 6 |
+| C18 | Dear sir, we regret to inform you. That's how it begins, on… | Fathima takes a sheet and draws two houses on it. | Harihara Timber Private Limited (Vimala, Fakruddin): loan ₹3 crore financial; timber ₹40 lakh, wages ₹14 lakh, tax ₹9 lakh operational = 63 lakh; provident fund outside |
+| C18b | On the left she draws a tall house with many windows. On… | Without them, the whole house would fall down. | Honnali Sugar Private Limited (Saroja, Nagesh) |
+| C19 | In front of the tall house there really are four trees. Shivappa… | And then wait for ten days. | Byadgi Chilli Exports Limited (Kasturi, Moinuddin): 3 × 12 = 36, 3 × 15 = 45; day 52 |
+| C21 | The clock really does hang there, above the door of the office… | With a hundred twenty. | Savanur Cold Store Private Limited (Neelima, Yusuf): 40 / 55 → 55; 3.20 / 2.80 → 2.80 |

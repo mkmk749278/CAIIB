@@ -1,0 +1,150 @@
+<title>C14b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C14b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C14b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Nobody in room four + How one leaves + Does it start all over? + How one is made to leave + Who works on + Nobody saws at the chair + Case: Karatagi Weavers' Bank + Six slips on the door + Straight from the corridor (N001–N058)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N058", "text": "The slip hangs a little crooked. Savitri straightens it. In the corridor there are eleven people with files, and everybody's talking at the same time. An old man in a white shirt says that now everything starts from the beginning. Imran feels ill. He thinks of the four files, and of the whole night. Does it start from the beginning? For this one question, it's worth knowing what happens if the chair's empty. How somebody leaves it, how somebody's made to leave it, and who works on in the meantime. If a Presiding Officer wants to go, he writes to the Central Government. Can he then take his umbrella and go home? Not at once. He goes on working, for up to three months. But it can be over earlier too. If his successor comes, or if his own term ends. Whatever comes first. And the Government can also let him go sooner than that. Take ours here. He gave notice on the first of March. The new one starts on the twenty-fifth of March. When can he go? On the twenty-fifth of March. Now to the old man in the white shirt. The new one sits down in the chair. Our case was already half done. Does it start from the beginning, or does it go on where it stopped? It goes on where it stopped. This came as a case in the exam. Imran breathes out so loudly that two lawyers turn round. And until the new one's there, can somebody else sit in two chairs? Yes. The Government can ask the Presiding Officer of another tribunal to do it as well. Or a judicial member from there, but not one who only comes from the administration. Upstairs, it's the Chairperson of another appellate tribunal. Suhasini was a tax commissioner, and is now an administrative member in Bengaluru. Can she fill the empty chair? No. He can also be removed. But not because a judgment was unpleasant. Only for two reasons. Misbehaviour that's been proved. Or incapacity, if he can't do the work any more. Now somebody says, he's been slow, and his judgments are always for the borrowers. Is that enough? No. Neither of the two. You know who put him there. So who removes him? The Central Government. But before that, somebody has to look into it, and he must be heard. In the old Act, a judge does this. For the lower chair, a judge of the High Court. And for the upper chair, one level higher? Of the Supreme Court. This pair has been asked about for years. And since August twenty twenty-six, there's somebody new who looks into such cases. You met them on the train. Who is it? The National Tribunals Commission. While they're looking into it, can he be sent home? Yes, the Government may suspend him. But it has to ask the head of the Commission first. The door of room four is closed, but beside it a printer is humming. For the building isn't one person. Each tribunal has people of its own. There's one kind that you'll need when you've won. What are they called? Recovery Officers. They recover the money. And who's their boss, the Government or the Presiding Officer? The Presiding Officer. And does the appellate tribunal have such people too? No. It decides on appeals, it doesn't recover any money. All of them, from the Chairperson to the clerk, count in law as something. What? Public servants. So whoever offers one of them an envelope, bribes the State. In the corridor, a lawyer's trying something. The new one's been appointed wrongly, he says, so everything he decides is worth nothing. Does he get anywhere with this? No. The appointment can't be questioned there, and a mistake in setting up the tribunal doesn't make its work worthless. A small stumbling block for sharp eyes. That rule, that orders are final, stands in section sixteen. But in the syllabus, section nine is printed beside it. In the Act itself, section nine says who sits in the appellate tribunal. So, final orders, nine or sixteen? Sixteen. Five marks from Karatagi. The Karatagi Weavers' Bank has a case before the tribunal. On the tenth of July, the Presiding Officer Shanthala gives notice. Her term would end on the thirtieth of September anyway. The Government doesn't find a successor until November. The borrower is called Pampapati. Question one. Until when does she have to stay? Until the thirtieth of September. That's the earliest of the three. Question two. In October the chair's empty. Who could sit there in the meantime? The Presiding Officer or a judicial member of another tribunal, if the Government says so. Question three. In November the new one comes. Pampapati wants all the witnesses to be heard again. Does he have a right to it? No. It goes on from where it was. Question four. Then he says, the notification that set up this tribunal had a mistake. Does it help him? No. Question five. He complains that Shanthala was biased, and wants the Reserve Bank to remove her. Can the Reserve Bank do that? No. Only the Central Government can, after an inquiry. Six more slips, as if they were hanging on the door. One. After a notice, he works on for at most? Three months. Two. Of three dates, which one counts? The earliest. Three. Under the old Act, whose judge looks into the upper chair? The Supreme Court's. Four. Are there Recovery Officers at the appellate tribunal? No. Five. Does a new Presiding Officer start from the beginning? No. Six. For which two reasons can a Presiding Officer be removed? Proved misbehaviour, or incapacity. Tell the old man in the white shirt how it is. How does a judge leave, how is he removed, and what goes on in spite of it? Whoever leaves stays for up to three months, or until the successor comes or the term ends, whichever's first. He's only removed after an inquiry, for misbehaviour or incapacity. And the case goes on from where it was. If you hand over your desk one day, leave a page behind. Where does it stand, and what comes next? Then it goes on from where it was. On the twenty-fifth of March the slip's gone. The new one's a woman with short grey hair, and she's got three pencils in front of her. She looks at Savitri. You want four crore and forty lakh, she says. Where's your application? Imran opens the first file."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
