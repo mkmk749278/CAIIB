@@ -1,6 +1,6 @@
 # C11 · "Forty Crore, Then the Chairs" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/9/8.5; r2 Gemini 1 9/9/53/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 53 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C4.4, C4.5, C4.6, C4.7 — Special cases of valuation: start-up firms, firms with negative earnings, financial service companies, distressed firms.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he) and his first firm; Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -33,7 +33,7 @@ N005 · A highway toll company also makes losses in its first few years. Is it t
 N006 · No. It has a road, and one can walk on it. The money comes when it's built. The start-up has an idea, and nobody knows whether anybody wants it.
 > 2 C: "CAPITAL-INTENSIVE: hard assets, early losses, high debt, then steady cash · START-UP: idea, high failure risk"
 
-N007 · So how does one start, if there's no last year? From the other end. How many umbrellas do people need in all of Bengaluru? How many of those could come from Nazeer? What's left of each, once he's big? And what does he have to put in until then?
+N007 · So how does one start, if there's no last year? From the other end. How many umbrellas do people need in all of Bengaluru? How many of those could come from Nazeer? What's the profit on each umbrella, once he's big? And what does he have to put in until then?
 > 2 C: "TOP-DOWN DCF: MARKET SIZE → MARKET SHARE → TARGET MARGIN → REINVESTMENT"
 
 N008 · Many forget the last one. They let sales grow tenfold, and nobody buys a single umbrella for it. What about the discount rate? Does it stay the same forever?
@@ -114,7 +114,7 @@ N030 · A third one is young. One lets its margin climb slowly, year by year, un
 N031 · And here lies a trap. Loss, ten crore, and growth, twenty per cent. If you let the loss grow by twenty per cent, what do you get?
 > 4 C: "−10 × 1.20 = ? → meaning?" · H: 7 s
 
-N032 · Minus twelve. The firm grows, and it gets worse and worse. So one never lets a loss grow. One lets the sales grow.
+N032 · Minus twelve. The firm grows, and it gets worse and worse. So you never let a loss grow. You let the sales grow.
 > 4 C: "✗ never apply a growth rate to NEGATIVE earnings"
 
 N033 · And the fourth is simply out of date. It sells telephone directories. There one asks only, can it be rebuilt, or should one close it?
@@ -198,7 +198,7 @@ N056 · So again the two worlds. If it survives, a hundred crore. If it has to s
 N057 · Sixty and twelve. Seventy-two crore.
 > 6 B: "₹72 crore"
 
-N058 · This is one of four ways that Damodaran names. The others. One lets the computer throw the dice ten thousand times, Monte Carlo. One puts the chance into every single year's cash. Or one values the firm without debts and takes the cost of bankruptcy off, adjusted present value.
+N058 · Three ways. You let the computer throw the dice ten thousand times, Monte Carlo. Or you put the chance of survival into every year's cash. Or you value the firm without debts and take off the cost of bankruptcy, adjusted present value.
 > 6 C: "DISTRESSED DCF: 1 MONTE CARLO · 2 MODIFIED DCF ( probability-weighted cash ) · 3 GOING CONCERN + DISTRESS SALE · 4 APV"
 
 N059 · But where does the forty per cent come from? One can look how many firms with such a bad rating failed in the past. Or one reads it from the price of its bonds. Or one takes a score.
@@ -213,10 +213,10 @@ N061 · In between, grey.
 N062 · And one trap. Ten per cent of such firms fail each year. How many are still alive after two years?
 > 6 C: "0.90 × 0.90 = ?" · H: 10 s
 
-N063 · Eighty-one of a hundred. So the chance of dying is nineteen, and not ten.
+N063 · Ninety per cent of ninety, eighty-one of a hundred. So the chance of dying is nineteen, and not ten.
 > 6 B: "Survival = ( 1 − p )ⁿ = 81% · cumulative distress 19%"
 
-N064 · What about the beta? The one from the last five years still comes from healthy days. So you take the beta of comparable peers, and put today's debts on it. And without the tax advantage. Why without?
+N064 · What about the beta? The one from the last five years still comes from healthy days. So you take the beta of comparable peers, and adjust it for today's debt. And without the tax advantage. Why without?
 > 6 C: "BETA = UNLEVERED INDUSTRY BETA × ( 1 + DEBT ÷ EQUITY ) → why no tax term?" · H: 6 s
 
 N065 · A firm that earns nothing pays no tax. So there's nothing to save.

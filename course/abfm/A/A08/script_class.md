@@ -59,7 +59,7 @@ N014 · What must be decided, and how far down can somebody decide it? And with 
 
 ## What do we get for it?
 
-N015 · A week later Shilpa counts the cash in half the time. She has done it every day, and nothing else. That is the gift of the division of labour. You do one thing often, and you become good at it. When whole groups live from such knowledge, one for people, one for money, one for selling, we speak of specialisation.
+N015 · A week later Shilpa counts the cash in half the time. She has done it every day, and nothing else. That is the gift of the division of labour. You do one thing often, and you become good at it. When whole teams do only one kind of work, one for people, one for money, one for selling, we call it specialisation.
 > 3 C: "DIVISION OF LABOUR: work cut into separate tasks → skill · SPECIALISATION: people in units by expertise (HR, finance, marketing)"
 
 N016 · What else has the chalk brought? Nobody does the same thing twice. Nobody asks, whose job is this. The van, the money and the people are used well.
@@ -116,7 +116,7 @@ N031 · By customer, by place, and by function.
 N032 · Now two long words for a simple thing. If you cut the work into many departments side by side, you differentiate horizontally. If you put many levels of bosses on top of each other, you differentiate vertically.
 > 4 C: "DIFFERENTIATION: horizontal = many departments side by side · vertical = many levels"
 
-N033 · Two researchers, Lawrence and Lorsch, looked closer. Departments do not only have other work, they said. They think differently. Marketing lives until Friday, and research lives until the year after next. They even talk to people in another way.
+N033 · Two researchers, Lawrence and Lorsch, looked closer. Departments do not just do different work, they said. They think differently. Marketing lives until Friday, and research lives until the year after next. They even talk to people in another way.
 > 4 C: "LAWRENCE and LORSCH: departments also differ in goals, time frame, attitudes, dealing with people"
 
 N034 · So the more you cut, the more you must sew. How well the departments work together again, they call integration. And coordination is the daily sewing, linking the things that depend on each other.
@@ -200,7 +200,7 @@ N056 · See what it does to a house. If each boss has only three people, you nee
 N057 · And what is the right number? There is none for everybody. If the work is simple and always the same, take many. If the people are good, take many. If they sit in ten towns, or the work is new, take few.
 > 7 C: "Depends on: routine or complex work · skill of people and manager · distance · communication technology · planning and standards · workload"
 
-N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. Take one person less, and multiply two by itself that many times. Add the smaller number again. Then multiply all of it by the number of people.
+N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. Take one person less, and multiply two by itself that many times. Add that one-less number again. Then multiply all of it by the number of people.
 > 7 C: "GRAICUNAS: R = n (2ⁿ⁻¹ + n − 1)"
 
 N059 · For four people, that is two times two times two, which makes eight. Add three. Eleven, times four.
@@ -227,7 +227,7 @@ N065 · Four point eight hours, that is four hours and forty-eight minutes. Many
 
 ## Case: Malaprabha Commercial Bank, Gokak
 
-N066 · Now to Gokak, for five marks. The Malaprabha Commercial Bank opens a new loan centre. Rukmini leads it. She has written down all the tasks, and she has given each one to somebody. After a month, nobody knows whom to ask.
+N066 · Now let's test all of this on a case from Gokak, for five marks. The Malaprabha Commercial Bank opens a new loan centre. Rukmini leads it. She has written down all the tasks, and she has given each one to somebody. After a month, nobody knows whom to ask.
 > 8 C: "Case · Malaprabha Commercial Bank, Gokak · new loan centre · Rukmini · tasks listed, people chosen, chaos"
 
 N067 · Arvind checks loan papers. He gets orders from Rukmini, and also from the head of legal in Belagavi. Zubeda must bring forty loans a month, but she may not even promise a customer a date.
