@@ -340,4 +340,4 @@ N100 · Has anybody given you something for a job you did for another? Who shoul
 > 10 C: "Your task: 1 gift or discount got while acting for someone → whose?"
 
 N101 · On the sacks from Tiptur it says, best ball copra. Raghu cuts one open. Inside it's small, broken, and a little green. Kavya turns pale. But he said best.
-> 10 C: "Next time: buying and SELLING GOODS: conditions and warranties"
+> 10 C: "Next time: what was really SOLD here: the SALE OF GOODS"

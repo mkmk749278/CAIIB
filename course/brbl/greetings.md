@@ -68,3 +68,5 @@
 | A25 | We bring the customers, you bring the money. Anasuya reads the letter… | Then ten rupees of every hundred must stay with each of us. | Hutridurga Finance, Kunigal (Rukmini, Javed) |
 | C10 | Eleven twenty in the morning. That's what it says on the screen,… | And now I'll call their manager. | Hampi Road Bank (Dyamavva, Farooq): loan 4 lakh → ₹50; repaid 6 October, told 20 November = 45 days, 15 late |
 | A14b | Anasuya has put tea on the table, and biscuits, and a small… | Which list? | Pushpagiri Commercial Bank, Somwarpet (Chandrika, Lokesh) |
+| B09b | Babanna is a deck hand. For two months he hauled in nets… | In the box for collection lies one last cheque, for a customer that nobody… | Ujire Forest Bank, Ujire (Philomena, Dayanand) |
+| B13 | Melwyn is nineteen and wears his best shirt. He doesn't sit. Aunt… | It belongs to a man who has a second one in Dubai. | Koteshwar Temple Bank, Koteshwar (Bharathi, Ronaldo) |
