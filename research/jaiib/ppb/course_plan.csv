@@ -133,10 +133,11 @@ C10,"Tricks on people: phishing, smishing, vishing",C7.1 C7.2 C7.3 C7.7
 C10b,"Attacks on machines, and the controls",C7.1 C7.2 C7.3 C7.7
 C11,"Audit, security committees, cryptography",C7.4 C7.5 C7.6 C7.8 C7.9 C7.10 C7.11 C7.12 C8.1 C8.2
 C11b,"Disaster recovery, IT Act, incidents",C7.4 C7.5 C7.6 C7.8 C7.9 C7.10 C7.11 C7.12 C8.1 C8.2
-D01,Ethics and business ethics,D1.1 D1.2 D1.3 D1.4 D1.5
+D01,"Ethics, values, dignity, trusteeship",D1.1 D1.2 D1.3
+D01b,"Business ethics, two codes, how governance came",D1.4 D1.5
 D02,"Trust, Enron, the 2008 crisis, Satyam; whistleblowing",D1.6 D1.7 D1.8 D1.9 D1.10 D1.11 D4.10 D4.11
-D03,"Values, norms, beliefs, moral judgement",D2.1 D2.2 D2.3 D2.4 D2.5 D2.6 D2.7 D2.8 D2.9 D2.10 D2.11 D2.12
-D03b,Dilemmas and how to decide,D2.1 D2.2 D2.3 D2.4 D2.5 D2.6 D2.7 D2.8 D2.9 D2.10 D2.11 D2.12
+D03,"Values, norms, beliefs, moral judgement",D2.1 D2.2 D2.3 D2.4 D2.5 D2.6 D2.7 D2.8
+D03b,Dilemmas and how to decide,D2.9 D2.10 D2.11 D2.12
 D04,"Insider trading, secrets, bribes, outsiders",D3.1 D3.2 D3.3 D3.4 D3.5 D3.6 D3.7 D3.8 D3.9 D3.10 D3.11
 D04b,"Fairness at work, conflict of interest, related parties",D3.1 D3.2 D3.3 D3.4 D3.5 D3.6 D3.7 D3.8 D3.9 D3.10 D3.11
 D05,Work ethics and the banker,D4.1 D4.2 D4.3 D4.4 D4.5 D4.6 D4.7 D4.8 D4.9

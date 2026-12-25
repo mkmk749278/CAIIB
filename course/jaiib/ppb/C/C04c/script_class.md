@@ -120,7 +120,7 @@ N026 · For small amounts he only holds the card to it. Up to five thousand rupe
 
 > 1 C: "CONTACTLESS: up to Rs 5,000 without PIN (old: 2,000)"
 
-N027 · And if he has no card with him? Then he scans the pattern with his phone.
+N027 · And if he has no card with him? Then he scans the Q-R code with his phone.
 
 > 1 C: "No card → scan the QR CODE"
 
@@ -194,7 +194,7 @@ N044 · Above it, at most point nine per cent, and never more than one thousand.
 
 > 1 C: "Others: up to 0.90 %, max Rs 1,000 per sale"
 
-N045 · If the customer scans a pattern, it is a little less in both cases.
+N045 · If the customer scans a Q-R code, it is a little less in both cases.
 
 > 1 C: "With QR: 0.30 % · 0.80 %"
 

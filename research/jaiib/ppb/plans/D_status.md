@@ -5,8 +5,11 @@ Plans: `PLAN_D*.md`. **This file wins over the plans.** Machine check (`make_pla
 ## Splits (more than about eight big new ideas = two classes)
 | Class | Steps of the plan | | Class | Steps |
 |---|---|---|---|---|
-| D03 Values, norms, beliefs, moral judgement | 1-4 | | D03b Dilemmas and how to decide | 5-8 of D03 |
-| D04 Insider trading, secrets, bribes, outsiders | 1-4 | | D04b Fairness at work, conflict of interest, related parties | 5-8 of D04 |
+| D01 Ethics and values (split 25 Dec) | written | | D01b Business ethics, codes | written |
+| D02 Trust, three falls, whistleblowing | written | | | |
+| D03 Values, norms, beliefs, moral judgement | written | | D03b Dilemmas and how to decide | written |
+| D04 Insider trading, secrets, bribes, outsiders | written | | D04b Conflict of interest, fairness at work | written |
+| D05 Work ethics and the banker | written | | D06 Ethics and technology | written |
 
 All others stay one class (8 in Module D). A revision class (DR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
 
