@@ -3,14 +3,14 @@
 - Status: **c1 written by Claude (25 Dec 2026)** · Second part of C03 (INFINET, BANKNET, NICNET, SWIFT)
 - Syllabus: C4.5 (networks of Indian banks, SWIFT).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Philomina (her daughter studies in Rotterdam). Case: Mor Commercial Bank, Pathri: Udaykumar, Yamini.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ruth (her daughter studies in Rotterdam). Case: Mor Commercial Bank, Pathri: Udaykumar, Yamini.
 - Greeting / goodbye: fresh for C03b.
 
 ---
 
 ## Opening
 
-N001 · Philomina has not slept, one can see that. She stands at Gowri's desk with a letter from a university in Rotterdam, and you move your chair a little, so that she can sit.
+N001 · Ruth has not slept, one can see that. She stands at Gowri's desk with a letter from a university in Rotterdam, and you move your chair a little, so that she can sit.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -92,7 +92,7 @@ N019 · NICNET, the National Financial Switch, and INFINET.
 
 ## The letter that everybody believes
 
-N020 · And now Philomina. Gowri can write an e-mail to the bank in Rotterdam: please pay four thousand euros to the university. Would they do it?
+N020 · And now Ruth. Gowri can write an e-mail to the bank in Rotterdam: please pay four thousand euros to the university. Would they do it?
 
 > 1 C: "An e-mail between banks? Nobody would trust it"
 
@@ -130,7 +130,7 @@ N028 · No. It works around the clock.
 
 ## A letter is not money
 
-N029 · Philomina breathes again. So SWIFT brings the money to Rotterdam?
+N029 · Ruth breathes again. So SWIFT brings the money to Rotterdam?
 
 > 1 C: "SWIFT brings the money?"
 
@@ -164,7 +164,7 @@ N036 · But how does the letter find that one bank among eleven thousand? Each b
 
 > 1 C: "BIC = BANK IDENTIFIER CODE, the SWIFT code"
 
-N037 · Philomina has it on her letter. Eight signs, or eleven. Let us read it from the left.
+N037 · Ruth has it on her letter. Eight signs, or eleven. Let us read it from the left.
 
 > 1 C: "8 or 11 characters"
 
@@ -332,7 +332,7 @@ N076 · In Belgium.
 
 > 1 C: "Belgium"
 
-N077 · Philomina calls her daughter from the bench. They have not sent the money, she says, they have sent a letter. But it is a letter that every bank believes. And your bank takes the money from an account that ours has there. At home they have a house of their own for such things, and I may not come in.
+N077 · Ruth calls her daughter from the bench. They have not sent the money, she says, they have sent a letter. But it is a letter that every bank believes. And your bank takes the money from an account that ours has there. At home they have a house of their own for such things, and I may not come in.
 
 > 1 M: centre "C03b: networks of the banks" · "INFINET: June 1999, closed user group, hub Hyderabad (IDRBT, now IFTAS)" · "BANKNET 1991 mesh · NICNET government · NFS for ATMs · SFMS: messages in India" · "SWIFT: Belgium, member cooperative, 24 × 7, standard formats, messages only, no settlement" · "BIC 4 + 2 + 2 + 3 · XXX head office" · "MT 1 customer, 2 bank, 7 LC, 9 cash · now ISO 20022"
 
