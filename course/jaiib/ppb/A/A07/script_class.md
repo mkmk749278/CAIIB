@@ -106,7 +106,7 @@ N023 · Pushpa goes to her lecture, and now comes somebody who has too much mone
 
 > 1 C: "Shailaja, flour mill · lost Fixed Deposit Receipt"
 
-N024 · It is the receipt of the fixed deposit that she and her husband hold. Can somebody now go and sell it, she asks. No. On every such receipt stands: not transferable. It is not like a cheque that you can hand on.
+N024 · It is the receipt of the fixed deposit that she and her husband hold. Can somebody now go and sell it, she asks. No. On every such receipt is printed: not transferable. It is not like a cheque that you can hand on.
 
 > 1 C: "FDR: 'Not Transferable' → NOT a negotiable instrument"
 
@@ -150,7 +150,7 @@ N034 · Shailaja also wants a loan for a new machine, and she has brought the na
 
 > 1 C: "IBA Caution List"
 
-N035 · Not borrowers, but helpers: valuers, lawyers, architects, accountants. It is called the caution list. Banks share it with each other and keep it to themselves. If a name stands there, we take another man.
+N035 · Not borrowers, but helpers: valuers, lawyers, architects, accountants. It is called the caution list. Banks share it with each other and keep it to themselves. If a name is on that list, we pick someone else.
 
 > 1 C: "Caution list: fraudulent third parties (valuers, advocates, architects, CAs) · confidential among banks"
 
@@ -176,7 +176,7 @@ N040 · And the cooperative banks? There it is only fifteen lakh rupees.
 
 > 1 C: "Co-operative banks: Rs 15 lakh and above"
 
-N041 · With one exception. A few city cooperative banks have grown very large. They stand in the two highest tiers, three and four, and they are scheduled, that is, on the list of RBI. For them it is one crore.
+N041 · With one exception. A few city cooperative banks have grown very large. They are in the two highest tiers, three and four, and they are scheduled, that is, on the list of RBI. For them it is one crore.
 
 > 1 C: "Exception: Scheduled Urban Co-operative Banks in Tier 3 and 4 = Rs 1 crore"
 

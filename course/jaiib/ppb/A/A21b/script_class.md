@@ -162,7 +162,7 @@ N036 · But sometimes a mistake pulls more after it. Bhaskara could not buy the 
 
 > 1 C: "CONSEQUENTIAL LOSS = loss that follows from the mistake"
 
-N037 · For this he can give up to thirty lakh. In the old scheme it was twenty lakh, and that stands in many question books.
+N037 · For this he can give up to thirty lakh. In the old scheme it was twenty lakh, and many question books still say that.
 
 > 1 C: "Consequential loss: up to Rs 30 LAKH (2021 scheme: Rs 20 lakh)"
 

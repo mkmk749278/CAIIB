@@ -138,7 +138,7 @@ N030 · So we call the painter. Usually that is enough. But there is one case in
 
 > 1 C: "Exception: received in good faith AND changed his position because of the payment"
 
-N031 · If he had bought a ladder that he can give back, that is nothing. But if he has paid his workers with it, and they are gone? Then we may stand there with empty hands.
+N031 · If he had bought a ladder that he can give back, that is nothing. But if he has paid his workers with it, and they are gone? Then we may be left with empty hands.
 
 > 1 C: "Position changed to his detriment → recovery barred"
 

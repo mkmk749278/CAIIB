@@ -252,7 +252,7 @@ N058 · Thimmaiah asks him, what do you pay us in a year? Two thousand rupees. T
 
 > 1 C: "Fire, theft, burglary, building collapse, employee fraud: 100 × annual rent"
 
-N059 · Is it so if the roof falls down, or if our own clerk steals? Yes, the same. And for an earthquake or a flood? No. Nobody can be blamed for that, and also not if the fault was only yours.
+N059 · Is it the same if the roof falls down, or if our own clerk steals? Yes, the same. And for an earthquake or a flood? No. Nobody can be blamed for that, and also not if the fault was only yours.
 
 > 1 C: "NOT liable: natural calamity · customer's sole negligence"
 

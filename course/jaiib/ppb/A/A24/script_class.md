@@ -24,7 +24,7 @@ N003 · He may. And they must. It is one of the strongest rights that a small ma
 
 ## Who may ask?
 
-N004 · In the middle of this Act stands one very short sentence. All citizens have the right to information.
+N004 · In the middle of this Act there is one very short sentence. All citizens have the right to information.
 
 > 1 C: "s. 3: ALL CITIZENS shall have the right to information"
 
@@ -150,7 +150,7 @@ N033 · Then the secrets of a business, a recipe, a price that is not yet known.
 
 > 1 C: "COMMERCIAL CONFIDENCE · trade secrets · intellectual property"
 
-N034 · And what somebody holds in trust for another person. There stands our bank, with the account of Vithal's brother.
+N034 · And what somebody holds in trust for another person. That is our bank, with the account of Vithal's brother.
 
 > 1 C: "FIDUCIARY relationship: bank and customer"
 
