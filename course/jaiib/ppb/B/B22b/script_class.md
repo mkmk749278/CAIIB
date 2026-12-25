@@ -36,7 +36,7 @@ N006 · But now the list of what we may not. He may not use our money to buy sha
 
 > 1 C: "NOT for: share purchase, IPO finance"
 
-N007 · Not to give loans without security to other companies. And not to pass it to his own daughter companies.
+N007 · Not to give loans without security to other companies. And not to pass it to his own subsidiary companies.
 
 > 1 C: "NOT for: UNSECURED loans / inter-corporate deposits to companies · loans to SUBSIDIARIES and group companies"
 

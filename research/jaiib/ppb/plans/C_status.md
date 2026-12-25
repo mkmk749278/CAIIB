@@ -6,6 +6,8 @@ Plans: `PLAN_C*.md`. **This file wins over the plans.** Machine check (`make_pla
 | Class | Steps of the plan | | Class | Steps |
 |---|---|---|---|---|
 | C01 From ledger to core banking | 1-4 | | C01b How one transaction travels, end of day, files, controls | 5-8 of C01 |
+| C02 LAN, WAN, devices (split 25 Dec) | written | | C02b Topologies, protocols | written |
+| C03 Cables and waves (split 25 Dec) | written | | C03b INFINET, SWIFT | written |
 | C04 ATMs: kinds, owners, free use, penalty | 1-5 | | C04b Cash machines, cash at a shop, card charges | 6-8 of C04 |
 | C05 Cards, controls, prepaid instruments | 1-4 | | C05b When money goes wrong: liability and turnaround time | 5-7 of C05 |
 | C06 Law, cheque clearing, NEFT, RTGS | 1-4 | | C06b NACH, citizen rails, e-RUPI | 5-7 of C06 |

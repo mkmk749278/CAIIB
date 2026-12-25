@@ -52,7 +52,7 @@ N010 · And they are like flowers. On the thirty-first of March all of them fade
 
 > 1 C: "All expire on 31 MARCH"
 
-N011 · We sell a certificate over one crore for small farmers. In April one of these farmers cannot pay. Who has the loss?
+N011 · We sell a certificate worth one crore for small farmers. In April one of these farmers cannot pay. Who has the loss?
 
 > 1 C: "PSLC sold · farmer defaults → who bears the loss?" · H: 6 s
 
