@@ -40,7 +40,7 @@ def outside_holds(st: float, du: float, holds) -> float:
     return left
 
 
-def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0, holds=None):
+def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0, holds=None, clean=False):
     failures = []
     pc = probe(cut_path)
     pm = probe(audio_path)
@@ -69,6 +69,11 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0, h
             'detail': f"Cut fps is {fps:.2f}, expected {expected_fps:.2f}",
         })
 
+    # The clean look (AR and Module B on; stage.json "look": "room"): a picture appears with the voice and then stands still, so that
+    # he can read and think. The owner's chosen cut (TA05 r1) stands still for up to 13.5 s. With the old 6 s limit B01 r2 slid
+    # tinted stripes behind every card only to pass (25 Dec 2026).
+    limit, least = (14.0, 0.01) if clean else (6.0, 0.03)
+
     # 2. Still board check (Band 3: y 120..530 on 720 stage, scaled proportionally)
     sy = h / 720.0
     crop_h = int(round(410 * sy))
@@ -83,13 +88,13 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0, h
     for idx, fs in enumerate(freeze_starts):
         ft = float(fs)
         fd = float(freeze_durs[idx]) if idx < len(freeze_durs) else 6.0
-        if outside_holds(ft, fd, holds) < 6.0:
+        if outside_holds(ft, fd, holds) < limit:
             continue  # a question pause: the board stays still on purpose, the countdown ring moves
         failures.append({
             'check': 'still_board',
             'time': round(ft, 2),
             'ts': fmt_ts(ft),
-            'detail': f"Band 3 frozen for {fd:.2f}s starting at {fmt_ts(ft)} (>= 6.0s)",
+            'detail': f"Band 3 frozen for {fd:.2f}s starting at {fmt_ts(ft)} (>= {limit:g}s)",
         })
 
     # 2b. Board-beat check (2026-12-19): freezedetect misses boards kept "alive" only by idle
@@ -108,22 +113,22 @@ def run_cut_checks(cut_path: str, audio_path: str, expected_fps: float = 30.0, h
         stretches = []
         anchor = 0
         for i in range(1, len(frames)):
-            if (np.abs(frames[i] - frames[anchor]) > 16).mean() > 0.03:
-                if (i - anchor) / 4.0 >= 6.0:
+            if (np.abs(frames[i] - frames[anchor]) > 16).mean() > least:
+                if (i - anchor) / 4.0 >= limit:
                     stretches.append((anchor / 4.0, (i - anchor) / 4.0))
                 anchor = i
-        if (len(frames) - anchor) / 4.0 >= 6.0:
+        if (len(frames) - anchor) / 4.0 >= limit:
             stretches.append((anchor / 4.0, (len(frames) - anchor) / 4.0))
         for st, du in stretches:
             if st >= dc - 20.0:
                 continue  # YouTube end-screen zone (last 20 s): the end card is meant to hold still
-            if outside_holds(st, du, holds) < 6.0:
+            if outside_holds(st, du, holds) < limit:
                 continue  # question pause (2026-12-20): options must stay identical and still; band 2's ring is the motion
             failures.append({
                 'check': 'no_board_beat',
                 'time': round(st, 2),
                 'ts': fmt_ts(st),
-                'detail': f"Band 3 shows no real beat (< 3 % of the board changes) for {du:.1f}s from {fmt_ts(st)}: add a beat, reveal or story change",
+                'detail': f"Band 3 shows no real beat (< {least * 100:g} % of the board changes) for {du:.1f}s from {fmt_ts(st)}: show the next thing the voice says (no movement for its own sake)",
             })
 
     # 3. Audio correlation over THREE 10s windows (early 15%, mid 50%, late 85%)
