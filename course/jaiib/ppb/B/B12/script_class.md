@@ -156,11 +156,11 @@ N034 · The first is a wilful defaulter. The second is a large defaulter.
 
 ## When the bank itself coughs
 
-N035 · And if a whole bank has too many such loans? Then RBI puts the bank to bed. It may not open branches, or not pay a dividend, until it is well again.
+N035 · And if a whole bank has too many such loans? Then RBI puts the bank to bed. This is called prompt corrective action. It may not open branches, or not pay a dividend, until it is well again.
 
 > 1 C: "PROMPT CORRECTIVE ACTION (PCA)"
 
-N036 · RBI looks at three things there. Is there enough capital? How many bad loans are left after the provisions? And how much has the bank borrowed compared with its capital?
+N036 · RBI looks at three things there. Is there enough capital? How many bad loans are left after the provisions? And how much has the bank lent and invested compared with its own capital? That is the leverage.
 
 > 1 C: "3 parameters: CAPITAL · ASSET QUALITY (net NPA) · LEVERAGE"
 

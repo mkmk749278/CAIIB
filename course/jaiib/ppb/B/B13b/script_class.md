@@ -40,7 +40,7 @@ N007 · And there is something that may never come here, a serious crime. The la
 
 > 1 C: "NOT allowed: NON-COMPOUNDABLE offences (cannot be settled between the parties)"
 
-N008 · So Eranna and Gowri talk, and a retired judge pours tea. They meet at three lakh twenty thousand. The judge writes it down, and both sign.
+N008 · So Eranna and Gowri talk, and a retired judge pours tea. They meet at three lakh twenty thousand. The judge writes it down, and both sign. This paper is the award.
 
 > 1 C: "Award: Rs 3.2 lakh"
 

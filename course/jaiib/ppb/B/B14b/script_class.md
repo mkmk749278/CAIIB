@@ -100,7 +100,7 @@ N021 · No.
 
 ## And what did he get for it?
 
-N022 · Then Gurunath has an idea, and you can see it in his face. A contract needs something for something, he says. What did you give me? Not one cup of tea. So it is no contract.
+N022 · Then Gurunath has an idea, and you can see it in his face. A contract needs a consideration, he says, something for something. What did you give me? Not one cup of tea. So it is no contract.
 
 > 1 C: "Consideration for the surety?"
 

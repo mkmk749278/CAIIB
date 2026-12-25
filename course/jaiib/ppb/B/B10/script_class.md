@@ -112,11 +112,11 @@ N024 · Kotreshi comes in with a jowar stalk in his hand. My harvest comes when 
 
 > 1 C: "FARM LOANS: the 90-day rule does NOT apply to crop loans"
 
-N025 · For him we count in crop seasons. Jowar grows quickly. That is a short crop, and he has two seasons.
+N025 · For him we count in crop seasons. Jowar grows quickly. That is a short-duration crop, and he has two seasons.
 
 > 1 C: "SHORT-duration crop: overdue for 2 CROP SEASONS"
 
-N026 · Sugarcane stays in the field for more than a year. That is a long crop, and there it is one season.
+N026 · Sugarcane stays in the field for more than a year. That is a long-duration crop, and there it is one season.
 
 > 1 C: "LONG-duration crop: overdue for 1 CROP SEASON"
 
