@@ -126,7 +126,7 @@ N027 · He has the money, and he does not pay. Or he took our money for a machin
 
 > 1 C: "WILFUL DEFAULTER: has the means, or misused the money"
 
-N028 · From which sum does the word count? From twenty-five lakh rupees.
+N028 · From what amount does this name apply? From twenty-five lakh rupees.
 
 > 1 C: "Outstanding of Rs 25 LAKH and above"
 
@@ -156,7 +156,7 @@ N034 · The first is a wilful defaulter. The second is a large defaulter.
 
 ## When the bank itself coughs
 
-N035 · And if a whole bank has too many such loans? Then RBI puts the bank to bed. This is called prompt corrective action. It may not open branches, or not pay a dividend, until it is well again.
+N035 · And if a whole bank has too many such loans? Then RBI puts the bank to bed. This is called prompt corrective action. It may not open branches or pay a dividend, until it is well again.
 
 > 1 C: "PROMPT CORRECTIVE ACTION (PCA)"
 

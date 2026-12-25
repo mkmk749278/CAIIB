@@ -160,7 +160,7 @@ N035 · That is a revolving letter of credit.
 
 > 1 C: "REVOLVING LC: amount is REINSTATED after each drawing (by time or value)"
 
-N036 · And the last one is a strange fish. It is called a letter of credit, but it is a guarantee in its heart. Nobody uses it as long as all goes well.
+N036 · And the last one is a strange fish. It is called a standby letter of credit, but in its heart it is a guarantee. Nobody uses it as long as all goes well.
 
 > 1 C: "STANDBY LC (SBLC)"
 
