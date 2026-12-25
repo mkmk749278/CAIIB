@@ -54,8 +54,8 @@ N011 · At the end of the name something must stand. For a public one it's the w
 N012 · Private Limited. And for a public one, Limited.
 > 3 C: "PRIVATE LIMITED · LIMITED"
 
-N013 · Which ones needn't?
-> 3 C: "needn't write it = ?" · H: 4 s
+N013 · Which companies don't have to write Limited at the end?
+> 3 C: "needn't write it: PUBLIC / PRIVATE / SECTION 8 ?" · H: 4 s
 
 N014 · The section eight ones.
 > 3 C: "SECTION 8 companies"
@@ -141,14 +141,14 @@ N038 · And Karnataka Government Biscuits?
 N039 · Only with the Government's approval.
 > 5 C: "only with CENTRAL Government approval"
 
-N040 · He asks the Registrar, keep this name for me. For how many days does a new company get it? And one that only wants to change its name? Twenty days.
+N040 · He asks the Registrar to keep this name for him. A new company gets twenty days.
+> 5 C: "RESERVED NAME: new company 20 DAYS"
+
+N041 · A company that only wants to change its name gets sixty.
 > 5 C: "20 · 60"
 
-N041 · Sixty days.
-> 5 C: "20 · 60"
-
-N042 · Somebody with a trade mark says, that's my name. He has three years for it. Then the company has how long to change?
-> 5 C: "owner of a TRADE MARK complains within 3 YEARS → name changed within ?" · H: 4 s
+N042 · Somebody with a registered trade mark says, that's my name. He has three years to complain. And if he's right, how long does the company have to change it, three months or a year?
+> 5 C: "owner of a TRADE MARK complains within 3 YEARS → name changed within 3 MONTHS / 1 YEAR ?" · H: 5 s
 
 N043 · Three months.
 > 5 C: "3 MONTHS, by ORDINARY resolution"
@@ -174,13 +174,13 @@ N049 · It moves to another street. Within how many days does it tell the Regist
 N050 · Thirty as well.
 > 6 C: "30 DAYS · ✗ old 15"
 
-N051 · And at the door, on every letter, on every hundi and note, its name has to stand. If not, it costs a thousand a day, at the most a lakh.
+N051 · The name has to stand outside every office, and on every letter, every hundi and every promissory note. If it's missing, that costs a thousand rupees a day, at the most a lakh.
 > 6 C: "NAME outside every office, on letters, bills, notes · default ₹1,000 a DAY, up to ₹1 LAKH"
 
 
 ## To move a wall
 
-N052 · Three years later Raghu really wants to make soap. That isn't in there. What does he need?
+N052 · Three years later Raghu really wants to make soap. That isn't in the objects. Is an ordinary resolution enough to put it in, or must it be a special one?
 > 7 C: "company wants a NEW business → needs ?" · H: 5 s
 
 N053 · A special resolution, and the Registrar has to register it.
@@ -204,16 +204,16 @@ N058 · He wants a new name. A special resolution, and the Central Government's 
 N059 · Not needed.
 > 7 C: "✗ not needed"
 
-N060 · He's moving from Karnataka to Goa. Who has to agree, and who has to be asked first?
-> 7 C: "office to ANOTHER STATE → approval of ? · who must be safe first?" · H: 5 s
+N060 · He's moving from Karnataka to Goa. Now a special resolution isn't enough. Somebody above him has to say yes. The Registrar in Goa, or the Central Government?
+> 7 C: "office to ANOTHER STATE → approval of REGISTRAR / CENTRAL GOVERNMENT ?" · H: 5 s
 
-N061 · The Central Government. And the creditors have to be paid, or secured, or have said yes. That's you.
+N061 · The Central Government. And before that, the creditors have to be paid, or secured, or have said yes. That's you.
 > 7 C: "CENTRAL Government ( Regional Director ), in 60 days · CREDITORS paid, secured or consenting"
 
-N062 · And one that's got money from the public, for one purpose, and hasn't used it up yet. It wants another purpose. What has to happen first?
-> 7 C: "money raised by PROSPECTUS still UNUSED, wants new objects → also needs ?" · H: 5 s
+N062 · And now a company that's collected money from the public for one purpose, and hasn't used it up. It wants to do something else with it. Is a special resolution enough for this?
+> 7 C: "money raised by PROSPECTUS still UNUSED, wants new objects → SPECIAL RESOLUTION enough?" · H: 5 s
 
-N063 · Notice in the newspapers, and whoever's against it must be able to get out.
+N063 · No. It must also announce it in the newspapers, and whoever's against it must be able to get out.
 > 7 C: "NEWSPAPERS + EXIT for those who disagree"
 
 N064 · New name, more capital, another State. Which resolution each time?

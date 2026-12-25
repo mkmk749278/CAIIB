@@ -60,7 +60,7 @@ N013 · Here the old books are really dangerous. On the first of April twenty tw
 N014 · First. Earlier only somebody who lived in India could do it. Today an Indian citizen in Dubai can as well.
 > 3 C: "1. INDIAN CITIZEN, resident or NOT ( NRI ✓ )"
 
-N015 · And for being called resident, how many days does he have to be here in the year before? It used to be a hundred eighty-two. A hundred twenty.
+N015 · Second. How many days must he have been in India in the year before, to be called a resident? It used to be a hundred eighty-two. Today it's a hundred twenty.
 > 3 C: "120 DAYS"
 
 N017 · And third. Earlier it had to change itself when it grew. Above fifty lakh of capital, or two crore of turnover, it had to become an ordinary company. And today?
@@ -81,10 +81,10 @@ N021 · In a question there are the old numbers, and "must convert". What do you
 N022 · Wrong, since April twenty twenty-one.
 > 3 C: "✗ WRONG since 1 APRIL 2021"
 
-N023 · And how much capital does it need at least?
+N023 · And its smallest capital? In old books it says one lakh. Is that still so?
 > 3 C: "MINIMUM capital = ?" · H: 4 s
 
-N024 · Nothing.
+N024 · No. There's no minimum any more.
 > 3 C: "none"
 
 
@@ -153,7 +153,7 @@ N043 · And its daughter?
 N044 · Is one as well.
 > 5 C: "✓ also a GOVERNMENT COMPANY"
 
-N045 · And a company born in Singapore, that sells here through a website?
+N045 · And what do you call a company that was born in Singapore, and sells here only through a website?
 > 5 C: "born ABROAD, does business in India through a WEBSITE = ?" · H: 4 s
 
 N046 · A foreign company. An electronic place of business is enough.
@@ -183,19 +183,19 @@ N052 · The one that holds is called the holding company. If Tengina itself has 
 N053 · A subsidiary, too.
 > 6 C: "SUBSIDIARY as well"
 
-N054 · And how many floors may such a house have?
-> 6 C: "at most ? LAYERS of subsidiaries" · H: 4 s
+N054 · The house has many floors by now, mother, daughter, granddaughter. Does the law stop it somewhere, after two layers of subsidiaries, or after five?
+> 6 C: "at most 2 / 5 LAYERS of subsidiaries ?" · H: 5 s
 
-N055 · Two. But not for banks, insurers, big finance companies and Government companies.
+N055 · After two. But banks, insurers, big finance companies and Government companies may have more.
 > 6 C: "2 · except BANKS, insurers, large NBFCs, GOVERNMENT companies"
 
-N056 · And if they only have twenty-five per cent, and don't control anything? Then she's no daughter. She's a kind of cousin, an associate. From how many per cent on?
-> 6 C: "ASSOCIATE COMPANY ( 2 ( 6 ) ): SIGNIFICANT INFLUENCE from ? %" · H: 4 s
+N056 · And if they only have twenty-five per cent, and don't control anything? Then she's no daughter. She's a kind of cousin, an associate. Does that begin at ten per cent of the votes, or at twenty?
+> 6 C: "ASSOCIATE COMPANY ( 2 ( 6 ) ): SIGNIFICANT INFLUENCE from ? %" · H: 5 s
 
 N057 · Twenty.
 > 6 C: "at least 20 % of voting power"
 
-N058 · And a joint venture belongs there, too.
+N058 · And a joint venture counts as an associate company, too.
 > 6 C: "+ JOINT VENTURE"
 
 N059 · Fifteen, thirty, sixty per cent, and nothing else. What's each?

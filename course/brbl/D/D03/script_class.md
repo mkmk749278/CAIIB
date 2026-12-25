@@ -12,7 +12,7 @@
 
 ## The draft that isn't there
 
-N001 · A man from Gubbi's lost a paper. A demand draft for eighteen thousand. He's turned out every pocket, and his bag, and he's even looked in the well. Please make me a second one, he says.
+N001 · A man from Gubbi has lost a paper. A demand draft for eighteen thousand. He's turned out every pocket, and his bag, and he's even looked in the well. Please make me a second one, he says.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Priyanka hesitates. And if somebody turns up tomorrow with the first? Then I've paid twice.
@@ -51,7 +51,7 @@ N011 · Does it have to be in writing? The bank wants a paper with a stamp, of c
 N012 · No. Spoken's enough. It can even be there without anybody saying it.
 > 2 C: "✗ oral, written or IMPLIED"
 
-N013 · Now the cousin from Saturday. Raghu said to Priyanka, if there's a loss, I'll stand for it. And then he said, if my cousin doesn't pay, I will. Listen closely. Is that the same?
+N013 · Now think of Raghu's cousin again, from Saturday. Raghu said to Priyanka, if there's a loss, I'll stand for it. And then he said, if my cousin doesn't pay, I will. Listen closely. Is that the same?
 > 2 C: ""If you have a LOSS, I'll stand for it." v. "If HE doesn't pay, I will." → same?" · H: 6 s
 
 N014 · No. In the second sentence there are suddenly three. That's a guarantee, and it's got the next class.
@@ -69,7 +69,7 @@ N017 · And if somebody asks for the number in all the contracts of this chapter
 
 ## What may he ask for?
 
-N018 · Two months later somebody really turns up with the first draft. The bank's sued, and has to pay. What does it get from the man from Gubbi? First, what the court made it pay.
+N018 · Suppose that two months later somebody really turns up with the first draft. The bank's sued, and has to pay. What does it get from the man from Gubbi? First, what the court made it pay.
 > 3 C: "the HOLDER may recover ( section 125 ): 1 DAMAGES he had to pay in the suit"
 
 N019 · Second, what the lawyer cost. If it's defended itself sensibly, and he hadn't forbidden it. And third, if the bank agreed with the other side, for less?
@@ -96,7 +96,7 @@ N024 · Now the question that came again and again. The court's decided, the ban
 N025 · It may already. A judge in Bombay said that in nineteen forty-two. If you first had to be ruined yourself, what good would the promise be?
 > 4 C: "✓ as soon as liability is ABSOLUTE, before paying · GAJANAN MORESHWAR, Bombay, 1942"
 
-N026 · The case is called Gajanan Moreshwar against Moreshwar Madan. So the list in the Act isn't the whole list.
+N026 · The case is called Gajanan Moreshwar against Moreshwar Madan. So the list of rights in the Act isn't the whole list.
 > 4 C: "sections 124, 125 are NOT EXHAUSTIVE"
 
 N027 · And if somebody only threatens, I'm going to sue you one day?
@@ -111,7 +111,7 @@ N029 · When does the liability of the indemnifier begin, then? When he's signed
 N030 · When it's certain.
 > 4 C: "when it becomes CERTAIN"
 
-N031 · From then on, the general period runs, because there isn't one of its own, three years. The liability was certain in March twenty twenty-four. Until when can the bank go to court?
+N031 · From then on the time for going to court runs. Indemnity has no period of its own, so the general one counts, three years. The liability was certain in March twenty twenty-four. Until when can the bank go to court?
 > 4 C: "time to SUE: general rule, 3 YEARS · certain in March 2024 → until ?" · H: 5 s
 
 N032 · Until March twenty twenty-seven.
@@ -120,7 +120,7 @@ N032 · Until March twenty twenty-seven.
 
 ## The shop that burns
 
-N033 · A shopkeeper insures his shop against fire. The company says, if it burns, we'll stand for the loss. Who's the company in our words?
+N033 · And now to insurance. A shopkeeper insures his shop against fire. The company says, if it burns, we'll stand for the loss. Who's the company in our words?
 > 5 C: "fire insurance for a SHOP → the insurance company = ?" · H: 4 s
 
 N034 · The indemnifier. And the shopkeeper's the holder. That came in ten different forms.
@@ -174,7 +174,7 @@ N048 · And if she'd told him, go and beat up the man from Gubbi?
 N049 · Then no promise in the world would count.
 > 6 C: "✗ no indemnity for a CRIME"
 
-N050 · Because an indemnity's an ordinary contract. Free will, able people, a lawful aim. If one of these is missing, the bond's only waste paper.
+N050 · Because an indemnity's an ordinary contract. Free consent, people who are able to make a contract, a lawful aim. If one of these is missing, the bond's only waste paper.
 > 6 C: "must be a VALID CONTRACT: free consent, competent, lawful object"
 
 

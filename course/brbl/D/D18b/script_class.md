@@ -1,6 +1,6 @@
-# D18b · "House Rules" · CLASS EDITION (r1, with cue sheet)
+# D18b · "House Rules" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 5 r2: 8 / 8 / 9 / 9; their points mended
 - Syllabus: D18.2, D18.3 — articles of association: contents, alteration, entrenchment, model tables, binding effect.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Kavya (she); Tengina Foods; see `story_D.md` and `D_status.md`.
@@ -42,7 +42,7 @@ N008 · And may he change it to suit himself?
 N009 · He may.
 > 2 C: "✓ may EXCLUDE or MODIFY it"
 
-N010 · The other kinds of companies have G, H, I and J.
+N010 · The other kinds of companies have their own tables, G, H, I and J.
 > 2 C: "others: TABLES G, H, I, J"
 
 
@@ -90,11 +90,11 @@ N023 · Raghu crosses out the three closed doors of a private company. No limit 
 N024 · A public one.
 > 4 C: "PUBLIC company"
 
-N025 · Does he need the Government for that? And the other way round, from public back to private?
-> 4 C: "private → public: Government approval? · public → private?" · H: 5 s
+N025 · Does he need the Government's approval for that? No, a private company may simply go public. And the other way round, back to private?
+> 4 C: "private → public: ✗ no approval · public → private: approval?" · H: 5 s
 
-N026 · Not for going public. For going back, yes, the Central Government's approval.
-> 4 C: "private → public ✗ · public → private ✓ CENTRAL Government"
+N026 · There he needs it, from the Central Government.
+> 4 C: "public → private ✓ CENTRAL Government"
 
 N027 · In many books it still says, the Tribunal.
 > 4 C: "✗ old: TRIBUNAL"
@@ -102,7 +102,7 @@ N027 · In many books it still says, the Tribunal.
 
 ## Whom does it bind?
 
-N028 · As soon as they're registered, it's as if each one had signed them. The company towards the members, the members towards the company, and one towards the other.
+N028 · And whom do the articles bind? As soon as they're registered, it's as if everybody had signed them. The company towards the members, the members towards the company, and one member towards the other.
 > 5 C: "bind: COMPANY ↔ MEMBERS · member ↔ member ( section 10 )"
 
 N029 · Raghu's agreed to pay in fifty thousand for his shares and hasn't paid. What's that now?
@@ -117,10 +117,10 @@ N031 · Now the trap. In the articles it says, Mr. Sadashiva is to be our lawyer
 N032 · No. He's an outsider, and it doesn't bind them towards outsiders.
 > 5 C: "✗ don't bind the company to OUTSIDERS"
 
-N033 · And if he had one share as well? He'd still be suing as a lawyer, and not as a member.
+N033 · And now suppose Mr. Sadashiva also has one share, and sues again to stay the lawyer. Does the share help him?
 > 5 C: "he also holds 1 SHARE, but sues as LAWYER → ?" · H: 4 s
 
-N034 · Still no. Only as a member.
+N034 · Still no. He may sue only for his rights as a member, and being the lawyer isn't one of them.
 > 5 C: "✗ only in the capacity of a MEMBER"
 
 N035 · And another trap, a very practical one. Raghu and his friend write in a private letter, no shares to strangers. It isn't in the articles. The friend sells to a stranger. Is the company bound by this letter?
@@ -153,13 +153,13 @@ N042 · The memorandum. It has to be allowed to do this at all.
 N043 · In, articles. Out, memorandum.
 > 6 C: "IN → ARTICLES · OUT → MEMORANDUM"
 
-N044 · Priyanka, what do you open for these? Can it borrow ten lakh for biscuits? How many directors must sign? Is a cinema allowed? How do you transfer a share?
-> 6 C: "business allowed? = ? · how many SIGN? = ? · CINEMA? = ? · TRANSFER of shares? = ?" · H: 9 s
+N044 · Priyanka, four questions. Which paper do you open each time? One, can it borrow ten lakh for biscuits? Two, how many directors must sign? Three, is a cinema allowed? Four, how do you transfer a share?
+> 6 C: "business allowed? = ? · how many SIGN? = ? · CINEMA? = ? · TRANSFER of shares? = ?" · H: 12 s
 
 N045 · Memorandum, articles, memorandum, articles.
 > 6 C: "MEMORANDUM · ARTICLES · MEMORANDUM · ARTICLES"
 
-N046 · A member asks for a copy of both. Within how many days must he get it? Seven.
+N046 · And if a member asks for a copy of the memorandum and the articles, he must get it within seven days, for a small fee.
 > 6 C: "7 DAYS, for a fee"
 
 N048 · And if not, it costs a thousand a day, up to a lakh.

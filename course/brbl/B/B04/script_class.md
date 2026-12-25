@@ -23,10 +23,10 @@ N003 · Is it him? With one man, that's soon done. But what if a company stands 
 
 ## When do I have to look?
 
-N004 · Not each person who asks for a pen. Three moments are in the rule.
+N004 · Not for each person who only asks for a pen. Three moments are in the rule.
 > 2 C: "CUSTOMER DUE DILIGENCE (CDD): when? (PML Rule 9)"
 
-N005 · Somebody opens an account. Somebody sends money abroad, or gets some from there. Here any amount counts.
+N005 · Somebody opens an account. Somebody sends money abroad, or receives money from abroad. Here any amount counts.
 > 2 C: "1 ACCOUNT-BASED relationship begins · 2 any INTERNATIONAL MONEY TRANSFER"
 
 N006 · Or somebody comes once, without an account, and the sum is fifty thousand rupees or more. In one go, or in several that belong together.
@@ -50,7 +50,7 @@ N010 · If the next bank fetches the papers from there, it needn't check them ag
 N011 · Jacinta D'Souza wants to open an account for her company, with frozen fish. She has brought the papers. Jacinta owns seventy-four per cent. Her brother eighteen. An old partner eight.
 > 3 C: "D'Souza Sea Foods: Jacinta 74% · brother 18% · old partner 8%"
 
-N012 · Who of these is a beneficial owner? That is always a human being, the one who really owns it or decides in the end.
+N012 · Which of them is a beneficial owner? That is always a human being, the one who really owns it or decides in the end.
 > 3 C: "BENEFICIAL OWNER: the INDIVIDUAL who ultimately OWNS or CONTROLS the client"
 
 N013 · For a company, the line is at more than ten per cent. Of the shares, the capital, or the profits.
@@ -59,7 +59,7 @@ N013 · For a company, the line is at more than ten per cent. Of the shares, the
 N014 · So who counts?
 > 3 C: "74% · 18% · 8% → beneficial owners?" · H: 6 s
 
-N015 · Jacinta, and her brother. The old partner, not. Unless he secretly decides everything. For control counts too, even without one share.
+N015 · Jacinta, and her brother. The old partner doesn't. Unless he secretly decides everything. For control counts too, even without one share.
 > 3 C: "✓ 74%, 18% · ✗ 8% · but CONTROL also counts"
 
 N016 · For a partnership firm it's the same line. More than ten per cent.
@@ -155,7 +155,7 @@ N041 · Two, eight, ten. A customer with medium risk was checked in May twenty t
 N042 · In May twenty twenty-eight.
 > 7 B: "2020 + 8 = MAY 2028"
 
-N043 · And the bank must not simply block somebody from one day to the next. It must tell him three times before the day, and three times after it. And one of them each time must be a real letter.
+N043 · And the bank must not simply freeze someone's account overnight. It must tell him three times before the day, and three times after it. And one of them each time must be a real letter.
 > 7 C: "3 INTIMATIONS before the due date + 3 REMINDERS after · at least 1 LETTER in each set"
 
 N044 · And what if the bank finds an old account with no papers at all? It asks for them. If they don't come, it closes the account. But not without notice.
@@ -242,7 +242,7 @@ N067 · Three. The highest balance in a small account?
 N068 · Fifty thousand.
 > 10 C: "₹50,000"
 
-N069 · Four. A walk-in customer without an account, from which sum on?
+N069 · Four. A walk-in customer without an account, from what amount on?
 > 10 C: "Q4. Occasional transaction: CDD from?" · H: 5 s
 
 N070 · Fifty thousand.
@@ -272,7 +272,7 @@ N076 · More than ten, more than ten, more than fifteen. And for the trust, ten 
 N077 · Think of a shop in your street and guess who is the beneficial owner. And then ask them.
 > 11 C: "Your task: who really owns one shop you know?"
 
-N078 · It was him, by the way. Of the ears, Nikhil was quite certain, and the wedding photo on the phone did the rest.
+N078 · It was him, by the way. Nikhil was quite certain about the ears, and the wedding photo on the phone did the rest.
 > 11 S: a wedding photo on a phone
 
 N079 · In the newspaper on Leelavathi's table, somebody else is in the photo. He covers his face with a folder. In front of a court.

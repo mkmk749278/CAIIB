@@ -1,0 +1,150 @@
+<title>D18b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D18b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/D/D18b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The kitchen door + Must he write it all himself? + A rule with a padlock + Changing the rules + Whom does it bind? + Which book do you open? + Toys in Gokak + The quick round + A second sheet (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "On Nagaveni's kitchen door there's a sheet of paper. Whoever cooks doesn't wash up. Shoes off. The last one switches off the light. Kavya reads it and laughs. That's exactly what we need, she says. For Tengina. She's right. The memorandum says what the company does. The articles say how they live together inside. Who's allowed to sell his share, how you become a director, how you call a meeting. It's a short class, and it's got three traps. Articles are the regulations for the management inside the company. Does Raghu have to think up a hundred rules now? No. The Act has a ready-made set for him. For a company limited by shares it's Table F. Table F, not Table A. Table A's the pattern for the memorandum. If Raghu writes nothing of his own, what counts? Table F, by itself. And may he change it to suit himself? He may. The other kinds of companies have their own tables, G, H, I and J. Raghu writes, Amma can never be sent away as a director. Never. Now an ordinary change of the articles needs a special resolution, that's three quarters. And he wants to make it harder than this, a padlock on it. May he? Yes. That's called entrenchment. At the founding he simply writes it in. Later on, who has to agree in a private company? All of them, or three quarters? In a private one, all the members. In a public one, a special resolution. And whom do they tell? The Registrar. Does the memorandum have such padlocks, too? No, only the articles. Next year they want a new rule, meetings only on Sundays. What do they need? A special resolution. And within how many days does the changed paper go to the Registrar? Careful, here it isn't thirty. Fifteen. Raghu crosses out the three closed doors of a private company. No limit of two hundred any more, and so on. What is it from this day on? A public one. Does he need the Government's approval for that? No, a private company may simply go public. And the other way round, back to private? There he needs it, from the Central Government. In many books it still says, the Tribunal. And whom do the articles bind? As soon as they're registered, it's as if everybody had signed them. The company towards the members, the members towards the company, and one member towards the other. Raghu's agreed to pay in fifty thousand for his shares and hasn't paid. What's that now? A debt to the company. It can sue him. Now the trap. In the articles it says, Mr. Sadashiva is to be our lawyer for life. After a year they take another one. He holds up the articles. Does it help him? No. He's an outsider, and it doesn't bind them towards outsiders. And now suppose Mr. Sadashiva also has one share, and sues again to stay the lawyer. Does the share help him? Still no. He may sue only for his rights as a member, and being the lawyer isn't one of them. And another trap, a very practical one. Raghu and his friend write in a private letter, no shares to strangers. It isn't in the articles. The friend sells to a stranger. Is the company bound by this letter? No. What isn't in the articles doesn't bind it. So you're lending to a family company, and they promise you that nobody will sell his shares. Where do you want to see it? In the articles. A question from the exam, asked in two ways. Tengina wants to take in another company as a member. Which paper's concerned? The articles. How members come in is a house rule. And now the other way round. Tengina itself wants to become a member of another company, or of an LLP. Is it enough if the articles allow it, or must it stand in the memorandum? The memorandum. It has to be allowed to do this at all. In, articles. Out, memorandum. Priyanka, four questions. Which paper do you open each time? One, can it borrow ten lakh for biscuits? Two, how many directors must sign? Three, is a cinema allowed? Four, how do you transfer a share? Memorandum, articles, memorandum, articles. And if a member asks for a copy of the memorandum and the articles, he must get it within seven days, for a small fee. And if not, it costs a thousand a day, up to a lakh. A case, five marks. In Gokak, Mahesh and Lalitha make wooden toys, a private company with shares. They've written no articles of their own. One. Which rules count? Table F. Two. They want one rule that only all together can change. What's that called, and who must agree? Entrenchment, and all the members have to agree. Three. Lalitha hasn't paid ten thousand for her shares. What is that, in law? A debt to the company. Four. They've changed a rule on the first of March. By when must the Registrar have it? By the sixteenth. Fifteen days. Five. They'd like to sell shares to the public. What has to come out of the articles? The private restrictions. Then it's public. Six short ones. One. The model articles for a company limited by shares? Table F. Two. Do the articles bind outsiders? No. Three. By which resolution are they changed? A special one. Four. Articles against the memorandum. Which one gives way? The articles. Five. Public to private. Who approves? The Central Government. Six. Rules for managing the inside. Which paper? Articles. A second sheet's hanging on the kitchen door now. Tengina, it says on top. And below it, whoever eats the biscuits writes it down. Tell me what the articles are, how you change them, and whom they bind. The rules for the inside. Table F, if there's nothing else. By a special resolution, and in fifteen days to the Registrar. And they bind the company and its members, no outsiders. What are the three unwritten rules in your branch? Which one would you change by a special resolution? Two weeks later there's an envelope from the Registrar. Tengina Foods Private Limited, Raghu reads aloud. The same evening a man rings who sells flour machines. Your order's ready, he says. Six lakh. Raghu goes pale. I signed that alone, he whispers. In our articles it says, two must sign."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

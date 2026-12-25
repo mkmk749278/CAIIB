@@ -21,7 +21,7 @@ N002 · This is Shivappa, from Krishna Rice Mills. He told the bank about it thr
 N003 · Behind him somebody clears her throat. Savitri runs the recovery department, and she's got one sentence that you'll hear often from now on. First be fair, then be quick. Before we ask anybody for money, she says, let's see how customers complain about us.
 > 1 C: "MODULE C · recovery, and the borrower's rights · first: a complaint against the BANK"
 
-N004 · So today it's about the RBI's Ombudsman. In many papers there were five to eight questions on it, more than on almost anything else. Who's covered, who sits there, and how does one get to him?
+N004 · So today it's about the RBI's Ombudsman. In many papers there were five to eight questions on it, more than on almost anything else. Who's covered, who sits there, and how do you reach him?
 > 1 C: "TODAY: the RBI OMBUDSMAN · who is covered · who decides · how to complain · 5 to 8 questions in some papers"
 
 
@@ -48,7 +48,7 @@ N010 · No. That's another road, it comes later in this module.
 
 ## Who's in, who's out
 
-N011 · Imran makes two columns. Every commercial bank is in. The regional rural banks too, and the State and Central co-operative banks. A town bank, a co-operative one, is in if it's on the RBI's schedule. And if it isn't? Then it depends on the deposits. From how much? Fifty crore.
+N011 · Imran makes two columns. Every commercial bank is in. The regional rural banks too, and the State and Central co-operative banks. An urban co-operative bank is in if it's on the RBI's schedule. And if it isn't? Then it depends on the deposits. From how much? Fifty crore.
 > 3 C: "≥ ₹50 CRORE deposits"
 
 N012 · This one number was asked four times.
@@ -93,7 +93,7 @@ N023 · What's mostly asked is a payment one didn't make, trouble with a credit 
 N024 · All three.
 > 4 C: "ALL"
 
-N025 · And who may complain? A Rahul lives in Dubai and has an N-R-E account here. His question came up in three papers. May he?
+N025 · And who may complain? Say Rahul lives in Dubai and has an N-R-E account here. His question came up in three papers. May he?
 > 4 C: "NRI with an NRE account → may complain?" · H: 6 s
 
 N026 · Yes. What counts is where the bank works, not where the customer sleeps.
@@ -114,7 +114,7 @@ N029 · Shivappa pushes back his cap. And who's this Ombudsman? A judge? No. An 
 N030 · Three years. This came up five times.
 > 5 C: "3 YEARS at a time · Deputy too"
 
-N031 · In Hindi one says Lokpal for both, and so the examiner once mixed in the other Lokpal, the one against corruption. It sits for five years, or until what age? Seventy.
+N031 · In Hindi one says Lokpal for both, and so the examiner once mixed in the other Lokpal, the one against corruption. That Lokpal sits for five years, or until what age? Seventy.
 > 5 C: "RBI OMBUDSMAN 3 years · LOKPAL 5 years / 70"
 
 N032 · So three for ours, and five for the other.
@@ -183,7 +183,7 @@ N051 · No. Whoever doesn't answer has had his chance. Imran makes a big circle 
 
 ## Thirty and three
 
-N052 · Last, the money. How big may the quarrel be? It's all the same. Even ten crore. But what the Ombudsman may give as compensation has a lid. For a loss which came from it, thirty lakh. What was it in the old scheme? Twenty lakh.
+N052 · Last, the money. How big may the dispute be? There's no limit. Even ten crore. But what the Ombudsman may give as compensation has a lid. For a loss which came from it, thirty lakh. What was it in the old scheme? Twenty lakh.
 > 8 C: "DISPUTE: no limit · compensation for LOSS up to ₹30 LAKH · old scheme 20 lakh"
 
 N053 · And for lost time, for trouble and grief, there's a second lid. Once it was one lakh. And today, is it two, three or five?
@@ -213,7 +213,7 @@ N059 · No. Bad service is enough.
 N060 · Question three. How many days does she have left, on the thirty-fifth day after her letter?
 > 9 C: "3. 120 − 35 = ?" · H: 8 s
 
-N061 · Eighty-five.
+N061 · Eighty-five. A hundred twenty less thirty-five.
 > 9 B: "85 DAYS"
 
 N062 · Question four. The bank doesn't answer the Ombudsman, and he decides against it. May it appeal?
@@ -264,7 +264,7 @@ N075 · Five. For anger and lost time, how much at most?
 N076 · Three lakh.
 > 10 C: "₹3 LAKH"
 
-N077 · Six. What does one pay for the complaint?
+N077 · Six. What do you pay for the complaint?
 > 10 C: "Q6. Fee = ?" · H: 4 s
 
 N078 · Nothing.

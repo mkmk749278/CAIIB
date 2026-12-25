@@ -1,6 +1,6 @@
 # B13 · "A Small Piece of New York: Buying Shares Abroad" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 7/8/8.5/8; r3 Gemini 1 7/8/8.5/8; r4 Gemini 4 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r4: 9 / 9 / 9 / 9 · Gemini 1 r5: 9 / 8.5 / 9.5 / 9.5; their points mended
 - Syllabus: B4.4 to B4.7 — International portfolio investment; channels; exchange exposure and country risk; return and risk of foreign investments.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Case: Ambajidurga Weighing Scales, Chintamani (Deepthi, Basil).
@@ -17,7 +17,7 @@ N001 · On Shailaja's phone screen, there's a green number, and it keeps jumping
 N002 · Dattatreya puts on his glasses. Yes, about one screw of it. The left one.
 > 1 S: a phone with a hopping green number
 
-N003 · Until now we built factories in foreign countries. Today we only buy paper there. It's easier. One click, and you're in. And you can get a nasty surprise all the same. At the end of the year there's a plus on her telephone, and in her purse there's a minus. How does that happen?
+N003 · Until now we built factories in foreign countries. Today we only buy paper there. It's easier. One click, and you're in. And you can get a nasty surprise all the same. At the end of the year there's a plus on her phone, and in her purse there's a minus. How does that happen?
 > 1 C: "INTERNATIONAL PORTFOLIO INVESTMENT · channels · currency risk · country risk · the real return in rupees"
 
 
@@ -35,7 +35,7 @@ N006 · Why does anyone do that? When it rains here, maybe it doesn't rain there
 N007 · You remember two kinds of risk. One that hits just one firm, and one that hits the whole market. The first one you get rid of by buying many shares at home. And the second?
 > 2 C: "UNSYSTEMATIC: one firm → diversify at home · SYSTEMATIC: whole market → ?" · H: 6 s
 
-N008 · Not at home. But a part of it, if you go abroad. What is the whole market here is only one corner of the world there.
+N008 · Not at home. But a part of it, if you go abroad. What is the whole market in India is only one small corner of the world.
 > 2 C: "Part of DOMESTIC systematic risk can be diversified ABROAD"
 
 N009 · And yet most people keep their money at home, everywhere in the world. People trust what they know. This is called home bias.
@@ -68,7 +68,7 @@ N016 · Governments love the second more than the first. A factory stays. The ot
 N017 · Portfolio money.
 > 3 C: "PORTFOLIO investment = HOT MONEY"
 
-N018 · And what stands in the way? Limits for foreigners. Withholding tax on the dividend. Exchange controls. Different accounting rules. Shares that are hard to sell quickly.
+N018 · And what makes it hard to invest abroad? Limits for foreigners. Withholding tax on the dividend. Exchange controls. Different accounting rules. Shares that are hard to sell quickly.
 > 3 C: "CONSTRAINTS: ownership CAPS · WITHHOLDING TAX (treaties reduce it) · EXCHANGE CONTROLS · accounting differences · low LIQUIDITY"
 
 N019 · Exchange control means, the government says how much money may go out or in.
@@ -98,7 +98,7 @@ N025 · And if a foreign firm has its tickets traded here in India?
 N026 · Indian depositary receipts, I-D-R.
 > 4 C: "IDR"
 
-N027 · A fund that you can buy and sell on the exchange all day long like a share, and that only follows an index, is an exchange-traded fund. It's cheaper, because nobody has to think.
+N027 · A fund that you can buy and sell on the exchange all day long like a share, and that only follows an index, is an exchange-traded fund. It's cheaper, because no fund manager has to pick stocks.
 > 4 C: "ETF: traded all day on the exchange · follows an INDEX · LOWER cost than an active fund"
 
 N028 · And if I simply buy shares of an Indian firm that sells all over the world? Does this spread the risk just as well?
@@ -212,7 +212,7 @@ N059 · Type it in, and take one away. What return is left?
 N060 · Minus three point two per cent.
 > 8 B: "1.10 × 0.88 = 0.968 → −3.2%"
 
-N061 · There it is, the plus on the telephone and the minus in the purse.
+N061 · There it is, the plus on her phone and the minus in her purse.
 > 8 S: a green number and an empty purse
 
 N062 · And if the dollar had gained five per cent instead?
@@ -239,7 +239,7 @@ N068 · If both run against each other, the currency even calms things down. All
 
 ## Case: Ambajidurga Weighing Scales
 
-N069 · Five marks from the scales. Deepthi runs a firm near Chintamani. Privately she has bought a European fund, at eighty euros per unit.
+N069 · A case, five marks. We go to the woman with the scales. Deepthi runs a firm near Chintamani. Privately she has bought a European fund, at eighty euros per unit.
 > 9 C: "Case · Ambajidurga Weighing Scales · Deepthi, Basil · European fund, bought at €80"
 
 N070 · Question one. After a year it stands at eighty-six, and two euros were paid out. The return in euros?
@@ -326,7 +326,7 @@ N094 · Transaction, translation, economic. And multiply one plus the share retu
 N095 · Look up what the dollar cost a year ago. Would a foreign share up five per cent have earned you anything in rupees?
 > 11 C: "Your task: +5% in dollars → in rupees?"
 
-N096 · Shailaja puts the telephone face down on the table. I want my screw back, she says.
+N096 · Shailaja puts her phone face down on the table. I want my screw back, she says.
 > 11 S: a phone lying face down
 
 N097 · You'll keep it, says Dattatreya. But tell me one thing. If a share shakes more than the others, how much more must it bring you, so that you'll put up with it? She thinks it over. Tejas is already looking for a pencil.

@@ -21,13 +21,13 @@ N002 · And when does it allow it, he asks. Nobody in the room knows. But the la
 
 ## Three little things first
 
-N003 · Before we count Rukmini's days, three quick rules about growing, closing, and shops. A small firm becomes a medium one. It'd lose all its advantages at once. So it may keep them for a while. Once it was for one year. Now it's three. A firm moves up on the first of April twenty twenty-six. Until when does it keep them?
+N003 · Before we count Rukmini's days, three quick rules about growing, closing, and shops. A small firm becomes a medium one. It'd lose all its benefits at once. So it may keep them for a while. Once it was for one year. Now it's three. A firm moves up on the first of April twenty twenty-six. Until when does it keep them?
 > 2 C: "Moves UP a class → keeps its non-tax benefits for 3 YEARS ( old: 1 ) · up on 1 April 2026 → until ?" · H: 7 s
 
 N004 · Until the end of March twenty twenty-nine.
 > 2 C: "31 MARCH 2029"
 
-N005 · And if somebody gives up, the government can make a scheme to help close the firm. For all firms, or not for companies?
+N005 · And if a small firm has to shut down, the government can make a scheme to help close the firm. For all firms, or not for companies?
 > 2 C: "CLOSURE SCHEME, s. 25: also for a registered COMPANY?" · H: 5 s
 
 N006 · Not for companies. They've got their own law for that.
@@ -81,7 +81,7 @@ N020 · The Bank Rate of the RBI. Imran knows both. The Bank Rate's been at six 
 N021 · Eighteen per cent. And it's added every month, compound. So first by the month. Eighteen by twelve?
 > 4 C: "18 ÷ 12 = ? % a month" · H: 6 s
 
-N022 · One and a half per cent. Two lakh are open. What does the first month cost?
+N022 · One and a half per cent. Two lakh is unpaid. What does the first month cost?
 > 4 C: "Month 1: 2,00,000 × 1.5% = ?" · H: 8 s
 
 N023 · Three thousand. In the second month, the interest runs on the two lakh and also on the three thousand. Take the calculator. What does the second month cost?
@@ -123,7 +123,7 @@ N033 · TReDS.
 
 ## The right door
 
-N034 · Shivappa won't pay. Eight of the bags were torn, he says now. Two people, two opinions. Where does Rukmini go? To the police, to the bank, or to a council?
+N034 · And now back to Rukmini. Shivappa won't pay. Eight of the bags were torn, he says now. Two people, two opinions. Where does Rukmini go? To the police, to the bank, or to a council?
 > 6 C: "Dispute about a late payment → POLICE / BANK / COUNCIL?" · H: 5 s
 
 N035 · To the council. It's called the Micro and Small Enterprises Facilitation Council. Who sets it up, Delhi or the State?
@@ -156,7 +156,7 @@ N043 · They may. Services count just the same.
 
 ## Case: Koppal Fort Bank
 
-N044 · Five marks from Koppal. Neelamma builds wooden doors, she's a small enterprise, registered. On the fifth of March she delivers doors for one lakh to a builder. He writes that two are warped. On the fifteenth of March they've been changed. In the contract it says payment in sixty days. Dawood at Koppal Fort Bank explains it to her. Suppose the Bank Rate is six.
+N044 · A case, five marks. We go to Koppal. Neelamma builds wooden doors, she's a small enterprise, registered. On the fifth of March she delivers doors for one lakh to a builder. He writes that two are warped. On the fifteenth of March they've been changed. In the contract it says payment in sixty days. Dawood at Koppal Fort Bank explains it to her. Suppose the Bank Rate is six.
 > 7 C: "Case · Koppal Fort Bank · Neelamma, small, registered · doors ₹1,00,000 · delivered 5 March, objection in writing, changed 15 March · contract: 60 days · Bank Rate 6% · Dawood"
 
 N045 · Question one. From when do the days count?
@@ -237,7 +237,7 @@ N067 · No.
 N068 · Without looking. How does the clock run, what does it cost, and which door is it? Can you say it in three sentences?
 > 9 C: "CLOCK · COST · DOOR → ?" · H: 20 s
 
-N069 · Fifteen days if nothing's agreed, forty-five at the most. Three times the Bank Rate, month by month, and nobody gets it off his tax. And the council of the State, there where the supplier lives.
+N069 · Fifteen days if nothing's agreed, forty-five at the most. Three times the Bank Rate, compounded every month, and nobody may deduct it from his income. And the council of the State where the supplier is.
 > 9 M: "CLOCK: accepted ( delivery, or the day the written objection is removed ) + 15 → next day = APPOINTED DAY · agreement ≤ 45 days | COST: 3 × BANK RATE, compound, monthly · no contract helps · interest never deductible, principal in the year paid ( s. 37, old 43B(h) ) | TReDS for government companies | COUNCIL: State sets up · supplier's place · 3 to 5 members · Joint Director chairs ( old: Director of Industries ) · one from law, one from an association | growth: benefits for 3 years · closure scheme not for companies"
 
 N070 · Do you owe a small workshop money? For a cupboard, for a blouse? Look at how many days it's been.

@@ -12,7 +12,7 @@
 
 ## Chalk on the door
 
-N001 · Pressing charge eleven thousand. No money, no oil. Nagaveni reads it twice. Her two hundred fifty tins are standing in there, and it's her oil.
+N001 · Pressing charge eleven thousand. No money, no oil. It stands on the miller's door in chalk, and Nagaveni reads it twice. Her two hundred fifty tins are standing in there, and it's her oil.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Can he do that? she asks. She rattles at the door.
@@ -45,7 +45,7 @@ N009 · He bears it. Since Monday everything's his risk.
 N010 · You give a neighbour your cow for a month. She has a calf there. Whose is the calf?
 > 2 C: "cow bailed, has a CALF → whose?" · H: 4 s
 
-N011 · Yours. What the thing brings forth goes back with it.
+N011 · Yours. Whatever the thing produces goes back with it.
 > 2 C: "BAILOR'S: increase and profit go back too"
 
 N012 · In the bank that's the bonus shares. Shares lie with you as security, and the company gives out new ones for them. To whom do they belong?
@@ -81,13 +81,13 @@ N020 · And if she'd promised a reward of two thousand?
 N021 · Then he can.
 > 3 C: "✓"
 
-N022 · May he sell it? Only if nobody can be found, or she doesn't want to pay, and one more condition. Either it's going bad, like fruit. Or his costs have grown up to a certain part of its value. How large a part?
-> 3 C: "may SELL if owner not found or won't pay, AND: goods PERISH, or lawful charges reach ? of the value" · H: 4 s
+N022 · May he sell it? Only if nobody can be found, or she doesn't want to pay, and one more condition. Either it's going bad, like fruit. Or his costs have grown up to a certain part of its value. Is that half of its value, or two thirds?
+> 3 C: "may SELL if owner not found or won't pay, AND: goods PERISH, or lawful charges reach ? of the value" · H: 5 s
 
 N023 · Two thirds.
 > 3 C: "TWO THIRDS"
 
-N024 · The ring's worth twenty-four thousand. From which costs on may he sell?
+N024 · The ring's worth twenty-four thousand. How high must his costs be before he may sell it?
 > 3 B: "24,000 × 2 ÷ 3 = ?" · H: 7 s
 
 N025 · Sixteen thousand.
@@ -120,7 +120,7 @@ N031 · The one who holds has rights, too. If he looks after your cow for nothin
 N032 · You.
 > 5 C: "the BAILOR"
 
-N033 · If you hid a fault, and he was hurt by it, he gets that replaced. And if you lend him your boat for a month, for nothing, and fetch it after a week, because you feel like it?
+N033 · If you hid a fault, and he was hurt by it, he gets that replaced. And if you lend him your boat for a month, for nothing, and take it back after a week, because you feel like it?
 > 5 C: "lent FREE for a month, taken back after a week, he loses by it → ?" · H: 5 s
 
 N034 · You may. But if his damage is larger than his benefit, you have to pay the difference.
@@ -171,13 +171,13 @@ N046 · Yes. For everything he owes you. That's the general lien, section a hund
 N047 · Who has it by law? Five kinds of people. The bank's one. The factor, that's a merchant who sells other people's goods. The one who owns the wharf in a harbour. The lawyer at the High Court. And the broker for policies.
 > 7 C: "GENERAL LIEN by law: BANKERS · FACTORS · WHARFINGERS · High Court ATTORNEYS · POLICY-BROKERS"
 
-N048 · A miller, a banker, a tailor, a wharf owner. Who has the great one?
+N048 · A miller, a banker, a tailor, a wharf owner. Who has the general lien?
 > 7 C: "miller / BANKER / tailor / WHARFINGER → general lien = ?" · H: 6 s
 
-N049 · The banker and the wharf owner. The others only have the small one.
+N049 · The banker and the wharf owner. The others only have the particular lien.
 > 7 C: "BANKER, WHARFINGER"
 
-N050 · Can the miller get the great one, too? Only if she's agreed to it.
+N050 · Can the miller get the general lien, too? Only if she's agreed to it.
 > 7 C: "others: only by AGREEMENT"
 
 N051 · But the bank's lien has limits, and the exam asks for these. The sealed box in safe custody. The things in the locker. A paper that somebody left on the counter by mistake. On which of them does the bank have its lien?
@@ -240,7 +240,7 @@ N067 · Six short ones. One. The part of the value at which a finder may sell?
 N068 · Two thirds.
 > 9 C: "TWO THIRDS"
 
-N069 · Two. How many kinds have the general lien by law?
+N069 · Two. How many kinds of people have the general lien by law?
 > 9 C: "Q2. = ?" · H: 3 s
 
 N070 · Five.
