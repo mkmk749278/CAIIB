@@ -1,0 +1,150 @@
+<title>C25 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C25 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C25/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Sunday morning + Who puts up the tent + What may be brought + If they agree, if they don't + What the paper's worth + The tent that's always there + Case: Hampasagara Bank + Six cups of tea + The tent and the house (N001–N068)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N068", "text": "A tent's been put up in the courtyard of the court, red and yellow, as if for a wedding. Under it there are twelve tables. At each one sits a judge who isn't wearing a gown today, and beside him a woman teacher or a doctor. There's tea. Rukmini and the thread dealer sit at table seven and don't look at each other. That's a Lok Adalat, a people's court. It's come forty-two times in the papers, more often than nearly anything else in this module. And usually with the same three questions. Who may put up such a tent? What may be brought there? And if I don't like the result, whom do I complain to? Behind it there's a law about people getting help in court even without money. That's why it has its name, the Legal Services Authorities Act, nineteen eighty-seven. In the options you'll also find the consumer law and the arbitration law. Which of the three is about help for people without money? The Legal Services Authorities Act. The tent belongs to that one. Five may put up the tent. Two authorities, the one of the State and the one of the district. And three committees. At the Supreme Court, at the High Court. And the smallest one, where? In the taluk. So two authorities, and three committees. And now the paper mixes a wrong one in. The panchayat committee. The district consumer forum. May they? No. Neither of them. Who sits at the table? A judge, serving or retired. And others from the neighbourhood. For most tents, who says what kind of people these must be? The State Government, after it's asked the head judge of the High Court. And for the tent of the Supreme Court, who decides? The Central Government, with the Chief Justice of India. Rukmini's case is already in court. The man from table eight hasn't sued yet. May he sit there too? Yes. Both may. What's not yet in court is called pre-litigation. And crimes? A bounced cheque is one that two people may settle between themselves. That's called compoundable. And something that can't be settled between two people, a robbery? Never. That doesn't come into the tent. How does a case get there? The two agree. Or only one of them wants it. Then what does the court owe the other one first? Heard. A fair chance to say something about it. And now the question with the money, asked seven times. Up to what amount? The Act itself has no limit for an ordinary Lok Adalat. But for the loan cases of banks, the Reserve Bank named a number in its guidelines, twenty lakh. So now it depends on the question. A bank wants to bring a loan case. What do you tick? Twenty lakh. And if the paper asks for the limit by the Act? None. At table seven, it goes like this. He says, my lawyer cost nine thousand, and all because of you. She says, because of me? The teacher pours out tea. In the end each of them pays half. How much does each one pay? Four thousand five hundred. They sign, and that's called an award. Can the judge at the table force them to settle, if they don't want to? No. In an ordinary Lok Adalat, there's only peace or nothing. And then, what happens to a case that came from a court? It goes back there. Does everything start from the beginning? No. From exactly where it was. And if it wasn't in court yet, then they're told, go to a court. Rukmini's holding the sheet with the two signatures. What is it, a recommendation, or as good as a judgment? As good as a judgment of a civil court. It binds both. And tomorrow the thread dealer's wife is angry with him, and he wants to appeal. To whom? To nobody. This has been asked twelve times. Not the High Court, not the DRAT, nobody. After all, he agreed to it himself. Only a writ petition is still possible, if something went badly wrong. And the money that he paid the court as a fee, when he sued? He gets it back. These people have the rights of a civil court. They can call witnesses, and have papers brought. And they count as public servants. Whoever lies to them, lies to a court. Beside the tent there's a small house with a blue door. It's open the whole year. Permanent Lok Adalat. The name sounds nearly the same, and that's exactly why it's asked. It's for public utility services, the things that everybody needs. Buses and post, electricity and water, hospitals and insurance. And since a notification, one more. Which one? Banks. Three people sit there. The chairman's a district judge, or was one. And two who know about such services. You may only come here before you go to court. Whoever has once gone in can't go to a court with it any more. A man has a case at the civil court since last year, about his electricity bill. May he go to the blue door now? No. He's too late for it. And here there's a limit in the law. In the Act it says ten lakh. In twenty fifteen it was raised to one crore. An insurance quarrel about eighty lakh, blue door or not? Yes, it's below one crore. And now the greatest difference. They can't agree. The ordinary tent sends them home. And the house with the blue door? It decides itself. Two out of three votes are enough. Five marks from Hampasagara. Hampasagara Bank has sued Lucas for eighteen lakh, before the civil court. Kalavathi, the bank's officer, asks for a Lok Adalat of the district. Lucas is heard, and he agrees. At the table, they settle for fifteen lakh. A month later Lucas is sorry about it. Question one. What kind of matter is this, pending or pre-litigation? Pending. Question two. Does it fit under the Reserve Bank's twenty lakh? Yes. Question three. What happens to the court fee that the bank had paid? It's refunded. Question four. Where can Lucas appeal? Nowhere. Question five. If they hadn't agreed, what would've happened? Back to the civil court, to the same stage. Six cups, six short questions. One. Under which Act? The Legal Services Authorities Act, nineteen eighty-seven. Two. Which one may not put up a tent, the taluk committee, the district authority, or the panchayat? The panchayat. Three. Which one can decide by itself, the ordinary one or the permanent one? The permanent one. Four. What's the limit of the permanent one? One crore. Five. A robbery. Into the tent? No. Six. An award is as good as what? A judgment of a civil court. Put the tent and the house with the blue door side by side. Which cases, which limit, and what if they don't agree? The tent takes cases from the court and from before. There's no limit in the Act. Without agreement, they go back. The house only takes cases from before, about services for everybody, up to one crore. If they don't agree, it decides by itself. And nobody can appeal, against either of them. Is there somebody with whom you've been quarrelling for years about a small amount? Perhaps you only need a table and tea. Rukmini puts the sheet away. In a plastic sleeve this time. The thread dealer asks if she needs any thread. She does. As they're leaving, a man comes in with a pressure cooker under his arm. It's got a hole in the lid. He asks, is this the right place for a cooker?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

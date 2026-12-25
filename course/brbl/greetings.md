@@ -89,3 +89,8 @@
 | C18b | On the left she draws a tall house with many windows. On… | Without them, the whole house would fall down. | Honnali Sugar Private Limited (Saroja, Nagesh) |
 | C19 | In front of the tall house there really are four trees. Shivappa… | And then wait for ten days. | Byadgi Chilli Exports Limited (Kasturi, Moinuddin): 3 × 12 = 36, 3 × 15 = 45; day 52 |
 | C21 | The clock really does hang there, above the door of the office… | With a hundred twenty. | Savanur Cold Store Private Limited (Neelima, Yusuf): 40 / 55 → 55; 3.20 / 2.80 → 2.80 |
+| C21b | The neighbour's called Mallikarjun, and he smells of groundnuts, even on Sundays.… | On the first day, says Shivappa, suddenly it was quiet. | Kalghatgi Oil Mills Private Limited (Bhavani, Ghouse): default ₹25 lakh; votes 58 %; 20 % of 12 = 2.40 crore |
+| C22 | Usually the telephones ring all day long at Golden Grain. Drivers, lawyers,… | Nobody answers at once. | Hangal Rice Bran Limited (Sumangala, Lawrence): lenders 33, 21 and director's brother 6 crore; brother out: 33 / 54 = 61.11 %; suppliers 8 of 80 = 10 % |
+| C23 | The woman with the grey folder takes the clock off the wall.… | The man looks at a sheet with eight lines on it. | Balaganur Sugar Traders Private Limited (Vinoda, Akram) |
+| C24 | Rukmini's lost the counterfoil. Thirty-eight thousand rupees, paid in for the thread… | Or they could go to the tent, says Imran. | Kavital Bank (Premavathi, Edwin) |
+| C25 | A tent's been put up in the courtyard of the court, red… | He asks, is this the right place for a cooker? | Hampasagara Bank (Kalavathi, Lucas): claim ₹18 lakh, settled at ₹15 lakh, court fee refunded |
