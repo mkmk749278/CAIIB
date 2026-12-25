@@ -390,10 +390,10 @@ N091 · If you want to keep one picture of it, take the tea round. Nirmala gets 
 
 > 1 M: centre "A09b: service at the branch" · "Three committees: Board (memo 6-monthly) · Standing (CMD / ED) · Branch (monthly, customers) · hours 4 / 2 · non-cash to 1 h before close · notice board 2 × 2 ft" · "ATM: T + 5, Rs 100 a day · 5 own, 3 metro / 5 non-metro · Rs 23" · "Unauthorised, day 4-7: Rs 5,000 BSBD · 10,000 savings · 25,000 big · 90 days" · "DD: ≥ 20,000 crossed, 3 months, duplicate ≤ 5,000 on indemnity in 14 days · bounced cheque 24 h · KFS 3 working days, no hidden fee" · "Access: blind = everything · talking ATM · ramps · doorstep > 70 · toe mark, 2 witnesses" · "Locker: 100 × rent · 3 years unpaid · Rs 5,000 a day · Hindi letter: 100 % reply in Hindi"
 
-N092 · One more thing before you go. A borrower has complained to us, and we have not answered. He says, now I go to the Ombudsman of RBI. How many days must he first wait for our answer? And what is the highest sum that the Ombudsman can give him?
+N092 · One more thing before you go. Somashekar runs two lorries, and he goes to Chennai for three weeks. He gives his brother a sheet from a school book: my brother may sign my cheques. No stamp, no lawyer. Is that enough for us? And what does the paper become worth on the day Somashekar dies?
 
-> 1 C: "Homework: complaint to the bank · how many days before the RBI Ombudsman? highest award?"
+> 1 C: "Homework: plain letter, 'my brother may sign my cheques' · enough? · after his death?"
 
 N093 · Vasudha is the last to leave. The tea was good, she says, but please, next month a little less sugar and a little more ramp.
 
-> 1 C: "Next: complaints and the Ombudsman"
+> 1 C: "Next: when somebody else signs"
