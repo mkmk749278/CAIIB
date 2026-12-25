@@ -90,7 +90,7 @@ N019 · Puttamma takes out her phone. Keerthana shows her the place. One press, 
 
 > 1 C: "Revoked"
 
-N020 · She has said yes to her statement of one year, for a loan. Now the other bank wants to use it for insurance too. May it?
+N020 · She has said yes to her statement of one year, for a loan. Now the other bank wants to use it for insurance too. Is that allowed?
 
 > 1 C: "Consent for a loan → use for insurance?" · H: 6 s
 

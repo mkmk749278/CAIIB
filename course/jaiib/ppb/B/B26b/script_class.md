@@ -236,7 +236,7 @@ N053 · Four lakh. Eight times fifty thousand, and that is more than three lakh.
 
 > 1 C: "8 × 50,000 = Rs 4,00,000"
 
-N054 · It asks for a loan of nine lakh later. Prabhakar's colleague wants to mark a lien on its savings. May he?
+N054 · It asks for a loan of nine lakh later. Prabhakar's colleague wants to mark a lien on its savings. Is he allowed to?
 
 > 1 C: "Q2. Loan 9 lakh → lien on savings?" · H: 5 s
 

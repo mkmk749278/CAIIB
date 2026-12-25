@@ -48,7 +48,7 @@ N009 · For that each one must have agreed once, in writing or on the phone.
 
 > 1 C: "Mandate of the customer"
 
-N010 · Before it there was something older, the E-C-S, and it was different in each region.
+N010 · Before NACH there was an older system, the Electronic Clearing Service, E-C-S, and it was different in each region.
 
 > 1 C: "Replaced: ELECTRONIC CLEARING SERVICE (ECS), regional"
 
@@ -64,7 +64,7 @@ N013 · The wages are credit, the instalments are debit.
 
 > 1 C: "Credit · debit"
 
-N014 · And the mill does not even write its orders by hand. Its computer sends the order for new sacks straight to the computer of the sack factory.
+N014 · From machine to machine goes something else too. The mill does not write its orders by hand. Its computer sends the order for new sacks straight to the computer of the sack factory.
 
 > 1 C: "Computer to computer"
 
@@ -86,7 +86,7 @@ N018 · He can look at his balance, and send small sums, up to five thousand rup
 
 > 1 C: "Balance · small transfers up to Rs 5,000"
 
-N019 · So you do not need a clever phone to be in the great system.
+N019 · So you do not need a smartphone to use a bank by phone.
 
 > 1 C: "UPI without internet"
 
@@ -94,7 +94,7 @@ N020 · And with his notes? People give me paper for my songs, he says, and some
 
 > 1 C: "Which note is it?"
 
-N021 · RBI has made an app for that. You hold the note before a phone, and a voice says, one hundred. Its name is MANI.
+N021 · RBI has made an app for people who cannot see well, or not at all. Its name is MANI. You hold the note in front of a phone, and a voice says, one hundred.
 
 > 1 C: "MANI = MOBILE AIDED NOTE IDENTIFIER, by RBI, January 2020"
 
@@ -178,7 +178,7 @@ N040 · The clinic wants to see his certificate of disability. It is at home, in
 
 > 1 C: "Certificate at home?"
 
-N041 · In the DigiLocker. That is a cupboard from the government, in the internet, for each citizen.
+N041 · In the DigiLocker. That is an online cupboard from the government, for each citizen.
 
 > 1 C: "DIGILOCKER: documents of a citizen, stored online"
 
@@ -198,25 +198,25 @@ N045 · And the law says, what comes out of there counts as much as the paper it
 
 > 1 C: "Legally equal to the original (IT Act)"
 
-N046 · And if he must sign something? For that there is e-Sign, a signature on the internet. For taxes, for a passport, for a new telephone.
-
-> 1 C: "e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker"
-
-N047 · And one more word that the paper asks early. Could money itself be without paper? Yes, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
-
-> 1 C: "CBDC / DIGITAL RUPEE (e₹): legal tender issued by RBI · COMPLEMENTS cash, does not replace it"
-
-N048 · You will hear a whole lesson about it.
-
-> 1 C: "More in the lesson on the digital rupee"
-
-N049 · Gowri opens an account for a student, and looks into the student's DigiLocker for the address. Which of the three is Gowri?
+N046 · Gowri opens an account for a student, and looks into the student's DigiLocker for the address. Which of the three is Gowri?
 
 > 1 C: "Bank looks at a document → resident · issuer · requestor?" · H: 6 s
 
-N050 · The requestor.
+N047 · The requestor.
 
 > 1 C: "Requestor"
+
+N048 · And if he must sign something? For that there is e-Sign, a signature on the internet. For taxes, for a passport, for a new telephone.
+
+> 1 C: "e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker"
+
+N049 · And one more word that the paper asks early. Could money itself be without paper? Yes, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
+
+> 1 C: "CBDC / DIGITAL RUPEE (e₹): legal tender issued by RBI · COMPLEMENTS cash, does not replace it"
+
+N050 · You will hear a whole lesson about it.
+
+> 1 C: "More in the lesson on the digital rupee"
 
 ## Kushalgarh, Mahi Commercial Bank
 
@@ -240,7 +240,7 @@ N055 · That it is only for seeds.
 
 > 1 C: "Purpose-specific"
 
-N056 · A finance company wants to issue e-RUPI by itself. May it?
+N056 · A finance company wants to issue e-RUPI on its own. Is that allowed?
 
 > 1 C: "Q3. Non-bank issues e-RUPI → ?" · H: 5 s
 

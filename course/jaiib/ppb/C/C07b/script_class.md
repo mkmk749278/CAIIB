@@ -74,11 +74,11 @@ N015 · No. Between all banks that take part.
 
 ## How much?
 
-N016 · On one day usually one lakh rupees.
+N016 · How much can you send? On one day, usually up to one lakh rupees.
 
 > 1 C: "Normal limit: Rs 1 LAKH a day"
 
-N017 · For a few important things more is allowed. Tax. School fees. The hospital. Shares in a new issue, and government bonds bought directly from RBI. There it is five lakh at one time.
+N017 · For a few important things more is allowed. Tax. School fees. The hospital. Shares in a new issue, an I-P-O, and government bonds bought directly from RBI. There it is five lakh at one time.
 
 > 1 C: "Rs 5 LAKH: tax · education · hospital · IPO · RBI Retail Direct"
 
@@ -146,7 +146,7 @@ N032 · And the fourth. For that he shows us his old square. In March somebody h
 
 > 1 C: "4. The false sticker"
 
-N033 · That is why there is the signed Q-R. The app checks first if the square is genuine, and whose it is.
+N033 · That is why there is the signed intent and Q-R. The app checks first if the square is genuine, and whose it is.
 
 > 1 C: "SIGNED INTENT AND QR: checks that the merchant is GENUINE, protects against tampered codes"
 
@@ -192,7 +192,7 @@ N043 · It wants three proofs. The phone itself, your code for the app, and the 
 
 > 1 C: "BHIM: 3 factors = device + app passcode + UPI PIN"
 
-N044 · You want to pay eight hundred and forty rupees from the small wallet. Do you need a PIN?
+N044 · Back to U-P-I LITE. You want to pay eight hundred and forty rupees from it. Do you need a PIN?
 
 > 1 C: "UPI LITE, Rs 840 → PIN?" · H: 5 s
 
@@ -222,7 +222,7 @@ N050 · And since March twenty twenty-two there is something better for her, U-P
 
 > 1 C: "UPI 123PAY: feature phones, no internet · IVR, missed call, app, sound · up to Rs 10,000 · 8 March 2022"
 
-N051 · A shop has one square, and Rasool pays with a Visa card behind it, his wife with U-P-I. Which square is that?
+N051 · A shop has one Q-R code. Rasool pays on it with a Visa card, and his wife with U-P-I. Which Q-R code is that?
 
 > 1 C: "One code for cards and UPI → ?" · H: 4 s
 

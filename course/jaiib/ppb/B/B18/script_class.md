@@ -1,6 +1,6 @@
 # B18 · "Free for Life" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B18 (credit cards)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B14.1 (credit cards).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Velu (the youngest of Jayaraj's men), Mrs Pai (hotel owner). Case: Katepurna Commercial Bank, Barshitakli: Omprakash, Rina, Mr Sapkal, Fatima.
@@ -40,7 +40,7 @@ N007 · Or cut a large purchase into equal parts, one each month.
 
 > 1 C: "3. convert into EMIs"
 
-N008 · So if a sentence in the paper says that a credit card has no instalments, or that a late rest costs nothing, it is false.
+N008 · So if a sentence in the paper says that a credit card has no instalments, or that an unpaid balance costs nothing, it is false.
 
 > 1 C: ""No EMI" ✗ · "no charge on the unpaid part" ✗"
 
@@ -56,7 +56,7 @@ N011 · The first one has a credit card. The second one a charge card.
 
 > 1 C: "Credit card · charge card"
 
-N012 · And at the A-T-M? He can take cash with a credit card, but this is the dearest cash in town. The interest runs from the first day, and there is a fee on top.
+N012 · And at the A-T-M? He can take cash with a credit card, but this is the most expensive cash in town. The interest runs from the first day, and there is a fee on top.
 
 > 1 C: "CASH from an ATM: interest from DAY 1, no free period + cash advance FEE"
 
@@ -74,7 +74,7 @@ N015 · Only on the cash.
 
 ## Who may give one?
 
-N016 · May every bank print such cards? A commercial bank may, if it is worth one hundred crore rupees or more, and its own Board says yes.
+N016 · May every bank issue such cards? A commercial bank may, if it has a net worth of one hundred crore rupees or more, and its own Board says yes.
 
 > 1 C: "COMMERCIAL BANKS: NET WORTH of Rs 100 CRORE or more + Board approval"
 
@@ -166,11 +166,11 @@ N037 · If he forgets the date, is he a bad payer on the next morning? No. Only 
 
 > 1 C: "Late fee and report to the credit bureau: only if PAST DUE for more than 3 DAYS"
 
-N038 · And the late fee is counted on what is still open, not on the whole bill.
+N038 · And the late fee is charged only on the unpaid balance, not on the whole bill.
 
 > 1 C: "Late charge only on the amount still OUTSTANDING"
 
-N039 · A card that has slept for more than a year makes RBI nervous. The bank writes to the owner. If he does not answer in thirty days, it closes the card.
+N039 · A card that has slept, that is, has been inactive, for more than a year makes RBI nervous. The bank writes to the owner. If he does not answer in thirty days, it closes the card.
 
 > 1 C: "Unused for more than 1 YEAR: bank writes, no reply in 30 DAYS → CLOSED"
 

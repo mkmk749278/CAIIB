@@ -1,6 +1,6 @@
 # A13b · "Land Abroad and Gifts from Abroad: FCRA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A13 (property abroad, assets of foreign nationals, FCRA)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A10.5 (property abroad, remittance of assets by foreign nationals), A10.6 (Foreign Contribution (Regulation) Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027". FCRA: Act of 2010 as amended to 2020; Amendment Rules of 22 June 2026; the Amendment BILL of March 2026 is not law (re-check at the freeze).
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Devaraj (quarry owner), Mr Walker (retired Australian engineer), Meenakshi (temple school), Balaji (newspaper editor). Case: Tungashree Commercial Bank, Sringeri: Nanda, a clinic trust, a judge's clerk, Marta.
@@ -52,7 +52,7 @@ N010 · Let us say he buys a flat in Phuket, gets tired of it, and sells it. The
 
 > 1 C: "Sale proceeds not reinvested → bring back and surrender within 180 DAYS"
 
-N011 · Mark the one who needs to think again. Pauline, a French teacher who lives in Hampi, buys a cottage in France. Devaraj rents a villa in Dubai for three years. And his brother takes a bank loan here and buys a hotel in Bali for two million dollars. Who of them needs to ask RBI?
+N011 · Mark the one who needs to think again. Pauline, a French teacher who lives in Hampi, buys a cottage in France. Devaraj rents a villa in Dubai for three years. And his brother takes a bank loan here and buys a hotel in Bali for two million dollars. Which of them needs to ask RBI?
 
 > 1 C: "Pauline: French national, cottage in France · Devaraj: 3-year lease · brother: hotel, USD 2 million → not free?" · H: 9 s
 
@@ -88,7 +88,7 @@ N018 · Because money speaks. Whoever pays from abroad may also want to say how 
 
 > 1 C: "Foreign Contribution (Regulation) Act, 2010 (FCRA)"
 
-N019 · It took the place of an older one from nineteen seventy-six. It works since the first of May twenty eleven. And not the Finance Ministry looks after it, but the Home Ministry.
+N019 · It took the place of an older one from nineteen seventy-six. It has been in force since the first of May twenty eleven. And it is not the Finance Ministry that looks after it, but the Home Ministry.
 
 > 1 C: "Replaced the 1976 Act · in force 1 May 2011 · Ministry of HOME AFFAIRS"
 
@@ -111,6 +111,14 @@ N023 · As if somebody had called him, Balaji comes in. He is the editor of our 
 N024 · It may be the cleanest money in the world. An editor may not take it. This very case has come up in a past exam.
 
 > 1 C: "Editor of a registered newspaper: NO, s. 3"
+
+N024a · And a small present? A watch from an uncle in London, for yourself, is no foreign contribution, as long as it is not worth more than the rules allow.
+
+> 1 C: "Personal gift (an article for your own use, up to the value in the rules): NOT foreign contribution, s. 2(1)(h)"
+
+N024b · Money from a relative abroad is allowed too. Only above ten lakh rupees in a year you must tell the ministry.
+
+> 1 C: "From a RELATIVE: allowed · above Rs 10 lakh a year → inform the Central Government within 3 months (since 1 Jul 2022; old: 1 lakh, 30 days)"
 
 N025 · And an invitation? A judge is invited to a conference in Paris, with a hotel and a flight. That is foreign hospitality. It may be paid in money, or it may simply be a bed and a dinner. He must first ask the central government.
 
@@ -154,15 +162,19 @@ N034 · Then her sister asks. She runs a home for old people, and it is register
 
 > 1 C: "Transfer to ANY other person or organisation: prohibited (s. 7, since 29 Sep 2020)"
 
-N035 · And at the end of the year the books are opened. Within nine months after the year has closed, the checked accounts must be on the website of the ministry. The paper likes to say six.
+N035 · And at the end of the year the books are opened. Within nine months after the year has closed, the audited accounts must be uploaded on the website of the ministry. The paper likes to say six.
 
 > 1 C: "Audited annual return (FC-4): within 9 MONTHS of the year's end (not 6)"
+
+N035a · Old books also want a list on the website every three months. That has been dropped since July twenty twenty-two.
+
+> 1 C: "Quarterly upload within 15 days ✗ dropped, 1 Jul 2022 (rule 13(b))"
 
 N036 · With it goes a statement that comes from our bank: this is the foreign money that she received. It goes to the central government.
 
 > 1 C: "Statement of foreign contribution certified by the BANK → Central Government"
 
-N037 · We have a lock of our own, says Gowri to Keerthana. When foreign money of this kind comes in, we tell the ministry within forty-eight hours. Even if the school had no registration at all. Then first of all.
+N037 · We have a lock of our own, says Gowri to Keerthana. When foreign money of this kind comes in, we tell the ministry within forty-eight hours. Even if the school had no registration at all. Especially then.
 
 > 1 C: "BANK reports receipt / use of foreign contribution within 48 HOURS, registered or not"
 
@@ -250,7 +262,7 @@ N057 · B, nine months.
 
 > 1 C: "9 months"
 
-N058 · Four. A resident wants a house abroad on lease. Up to how many years is that free?
+N058 · Four. A resident wants a house abroad on lease. Up to how many years is that allowed without permission?
 
 > 1 C: "4. Lease abroad: free up to?" · H: 5 s
 
