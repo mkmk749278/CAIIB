@@ -24,7 +24,7 @@ N003 · For a hundred years a signature was ink. Since two thousand it can be a 
 
 ## Even from outside
 
-N004 · Where does the Act count? In all of India. And if somebody in another country breaks into a computer in Tumakuru?
+N004 · Where does the Information Technology Act of two thousand count? In all of India. And if somebody in another country breaks into a computer in Tumakuru?
 > 2 C: "somebody ABROAD breaks into a computer in TUMAKURU → Act applies?" · H: 4 s
 
 N005 · It counts there, too.
@@ -123,10 +123,10 @@ N033 · Raghu offers biscuits by e-mail, and the shop answers, yes, please. Is t
 N034 · It is. It isn't worth less because it was electronic.
 > 4 C: "✓ section 10A"
 
-N035 · Four, five, ten A. Records, signatures, contracts. Which one's which?
+N035 · Three sections, four, five and ten A. One's for contracts, one's for records, one's for signatures. Which one's which?
 > 4 C: "4 = ? · 5 = ? · 10A = ?" · H: 5 s
 
-N036 · Records, signatures, contracts.
+N036 · Four is for records, five for signatures, ten A for contracts.
 > 4 C: "RECORDS · SIGNATURES · CONTRACTS"
 
 N037 · May the Government take papers, give licences, and take money by computer?
@@ -147,10 +147,10 @@ N041 · Your bank has to keep papers for eight years. Are electronic ones enough
 N042 · Yes, if one can still read them, if they're unchanged, and you can see from when and from whom.
 > 4 C: "✓ if READABLE later · UNCHANGED · with DATE, ORIGIN ( section 7 )"
 
-N043 · And a rule's printed in the paper gazette on Friday, and was in the electronic one on Wednesday. Since when does it count as published?
+N043 · Now the gazette. If a rule's printed on paper and also in the electronic one, the earlier date counts. On paper it's Friday, in the electronic one it was Wednesday. Since when does it count as published?
 > 4 C: "ELECTRONIC GAZETTE Wednesday · paper GAZETTE Friday → date = ?" · H: 4 s
 
-N044 · Wednesday. The first one.
+N044 · Since Wednesday.
 > 4 C: "the FIRST: WEDNESDAY"
 
 
@@ -171,7 +171,7 @@ N048 · Neither.
 N049 · And now the three where the old answers are wrong since the twenty-sixth of September, twenty twenty-two. A paper for selling a house. Does this Act count for it today?
 > 5 C: "changed on 26 SEPTEMBER 2022: contract to sell a HOUSE → electronic today?" · H: 4 s
 
-N050 · Before, it was shut out. Today it's in.
+N050 · Earlier it was shut out. Since the change it's covered.
 > 5 C: "✓ now covered · ✗ old: excluded"
 
 N051 · A power of attorney. Normally out. But if she gives it to a bank or an insurance?
@@ -189,7 +189,7 @@ N054 · Today that's in as well.
 N055 · And a promissory note from Raghu to his cousin?
 > 5 C: "PROMISSORY NOTE to a COUSIN → ?" · H: 4 s
 
-N056 · Not.
+N056 · No, that one's still shut out.
 > 5 C: "✗"
 
 N057 · Go through them. Will. House sale. Cheque. Trust. A demand note to your bank. For which of them does the Act count?

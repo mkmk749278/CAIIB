@@ -18,7 +18,7 @@ N001 · Sue me. You aren't even registered. Nagaveni reads the letter aloud. Nin
 N002 · He sounds so sure, says Raghu.
 > 1 S: a short, rude letter beside a pile of delivery notes
 
-N003 · He's got a reason for that. There's one section in this Act that you know already, because it came a year later than all the others. Today you'll see what it does. And it's in nearly every paper.
+N003 · He's got a reason for that. There's one section in the Partnership Act, section sixty-nine, that you know already, because it came into force a year later than all the others. Today you'll see what it does. And it's in nearly every paper.
 > 1 C: "FIRM not REGISTERED → can it SUE? · can it be SUED? · SECTION 69"
 
 
@@ -60,7 +60,7 @@ N014 · What's in the register counts as proof against whoever signed it. And wh
 N015 · Yes. Or a fine, or both.
 > 2 C: "3 MONTHS, or fine, or both"
 
-N016 · And everybody may look into it. So may you, Priyanka, before you lend.
+N016 · And everybody may look into it. So can you in the bank, before you lend.
 > 2 C: "register OPEN to all, copies for a fee"
 
 N017 · A new branch, a new address, one goes, one comes?
@@ -81,7 +81,7 @@ N020 · The first one stands between the partners. Chandrappa wants to sue Nagav
 N021 · The second stands between the firm and the outside. The firm wants ninety thousand from the trader in Tiptur, out of a contract.
 > 3 C: "2. FIRM sues an OUTSIDER on a CONTRACT → ✗"
 
-N022 · And the third. He sues the firm for a hundred thousand, and the firm says, but you owe us ninety, we'll set that off. It mayn't. Only small claims are let through, up to a hundred rupees.
+N022 · And the third. He sues the firm for a hundred thousand, and the firm says, but you owe us ninety, we'll set that off. No, the firm can't do that. Only small claims are let through, up to a hundred rupees.
 > 3 C: "3. FIRM claims SET-OFF ( more than ₹100 ) → ✗"
 
 N023 · So is the man in Tiptur right?
@@ -120,10 +120,10 @@ N032 · A hundred rupees. Not five hundred, not a thousand.
 N033 · Chandrappa wants the firm to be dissolved, and wants his accounts of what's left. May he ask for that in court?
 > 4 C: "partner sues for DISSOLUTION or ACCOUNTS of a dissolved firm → ?" · H: 4 s
 
-N034 · He may.
+N034 · Yes, he may.
 > 4 C: "✓ open"
 
-N035 · A partner's insolvent, and the official wants to collect what belongs to him.
+N035 · And if a partner's insolvent, the official who collects his property may still go to court for his share. That door's open too.
 > 4 C: "OFFICIAL ASSIGNEE collects an insolvent partner's property → ✓"
 
 N036 · And somebody copies their label, with the coconut tree on it. The firm wants to stop him. Is that a right out of a contract?
@@ -225,7 +225,7 @@ N064 · Five. A false statement. How long in prison at the most?
 N065 · Three months.
 > 7 C: "3 MONTHS"
 
-N066 · Six. Next month comes the L-L-P, the firm with limited liability. It only comes to life when it's registered. So can it do without?
+N066 · Six. Next month comes the L-L-P, the firm with limited liability. Can it exist without being registered?
 > 7 C: "Q6. LLP without registration?" · H: 4 s
 
 N067 · No. Unlike the old firm.

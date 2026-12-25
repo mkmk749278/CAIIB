@@ -48,7 +48,7 @@ N010 · They'd like to choose Raghu and Kavya in one go, with a single vote. May
 N011 · Only if nobody at all is against doing it like that.
 > 2 C: "✗ unless first agreed with NO vote against"
 
-N012 · Before that each one needs a number of his own, for life.
+N012 · Before that each one needs a number of his own, for life. It's called DIN, Director Identification Number.
 > 2 C: "needs a DIRECTOR IDENTIFICATION NUMBER ( DIN )"
 
 N013 · And his written yes has to be with the Registrar within thirty days.
@@ -72,16 +72,16 @@ N019 · No. With a special resolution, and reasons for it.
 N020 · And one that doesn't work there daily, in a listed company, may sit there up to what age without this resolution? Seventy-five.
 > 3 C: "75"
 
-N022 · Seventy, seventy-five. Whose is which?
-> 3 C: "70 = ? · 75 = ?" · H: 4 s
+N022 · Once more. Seventy-five and seventy. Which one's for the whole-time director, and which for the non-executive one?
+> 3 C: "75 = ? · 70 = ?" · H: 4 s
 
-N023 · The whole-time one, the non-executive one.
-> 3 C: "WHOLE-TIME · NON-EXECUTIVE in a listed company"
+N023 · Seventy for the whole-time one, seventy-five for the non-executive one in a listed company.
+> 3 C: "70 WHOLE-TIME · 75 NON-EXECUTIVE in a listed company"
 
 
 ## The big meeting
 
-N024 · The members choose in the yearly meeting. The financial year ends on the thirty-first of March. How many months later at the most must it be held? Six.
+N024 · The members choose in the annual general meeting, the A-G-M. The financial year ends on the thirty-first of March. How many months later at the most must it be held? Six.
 > 4 C: "6 MONTHS → by 30 SEPTEMBER"
 
 N025 · So by the end of September.
@@ -120,7 +120,7 @@ N036 · How long before do they have to be invited?
 N037 · Twenty-one.
 > 4 C: "21 DAYS"
 
-N038 · And how many must be there, so that it counts? In a private one two. In a public one with up to a thousand members?
+N038 · And how many must be there, so that the meeting counts? That's the quorum. In a private one two. In a public one with up to a thousand members?
 > 4 C: "QUORUM: PRIVATE 2 · PUBLIC up to 1,000 members = ?" · H: 4 s
 
 N039 · Five. Up to five thousand members fifteen, and above that thirty.
@@ -213,11 +213,11 @@ N067 · Two thousand votes were given, and he has five hundred ten. Does he get 
 N068 · Twenty-five and a half per cent. Yes.
 > 6 B: "25.5 % ✓"
 
-N069 · And how many days before does the company tell all the others that he's standing?
-> 6 C: "company tells MEMBERS at least ? days before" · H: 4 s
+N069 · And then the company must tell all the others, at least seven days before the meeting. Say the meeting's on the fifteenth. By which day must they know?
+> 6 C: "candidate: 14 days · company tells MEMBERS at least 7 days before · meeting on the 15th → by ?" · H: 6 s
 
-N070 · Seven.
-> 6 C: "7 DAYS"
+N070 · By the eighth.
+> 6 C: "by the 8th ( 7 DAYS before )"
 
 N071 · An independent one doesn't need to pay.
 > 6 C: "no deposit: INDEPENDENT director · recommended by the committee or board"

@@ -1,6 +1,6 @@
-# D06b · "The Woman in the Grey Saree" · CLASS EDITION (r1, with cue sheet)
+# D06b · "The Woman in the Grey Saree" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8 / 8 / 8 · Gemini 5 r2: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: D2.9, D2.11 — The investor's mindset, term sheet, instruments; cross-border considerations.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Charulata, partner of a Chennai seed fund (she); see `story_D.md` and `D_status.md`.
@@ -114,7 +114,7 @@ N030 · Ten crore forty lakh. Which of the two would you prefer as Yazhini?
 N031 · The one where she must choose. Non-participating.
 > 4 C: "NON-PARTICIPATING"
 
-N032 · And page five. If the next investor pays only two hundred for a share, Charulata wants something for having paid four hundred. She gets some more shares. That's anti-dilution. In the mild kind, a middle price is worked out. In the hard kind, called full ratchet, it's as if she'd paid two hundred too. Which of the two hurts Yazhini more?
+N032 · And page five. If the next investor pays only two hundred for a share, Charulata wants something for having paid four hundred. She gets some more shares. That's anti-dilution. In the mild kind, called weighted average, a middle price is worked out. In the hard kind, called full ratchet, it's as if she'd paid two hundred too. Which of the two hurts Yazhini more?
 > 4 C: "next round at a LOWER price → ANTI-DILUTION · WEIGHTED AVERAGE ( mild ) · FULL RATCHET ( as if she paid the low price ) → worse for founders = ?" · H: 5 s
 
 N033 · Full ratchet. For founders it can be terrible.
@@ -123,7 +123,7 @@ N033 · Full ratchet. For founders it can be terrible.
 
 ## Who may say no
 
-N034 · Now the pages about power. She'd like a chair on the board. And there's a list of things for which they need her yes, selling the firm, large loans, the yearly plan. If you've got twenty per cent and may still say no, what kind of right is that?
+N034 · Now the pages about power. She'd like a seat on the board. And there's a list of things for which they need her yes, selling the firm, large loans, the yearly plan. If you've got twenty per cent and may still say no, what kind of right is that?
 > 5 C: "BOARD SEAT · RESERVED MATTERS = right to say ?" · H: 5 s
 
 N035 · A veto. And if there's another round, she may put in enough to keep her twenty per cent. That's called pro rata.
@@ -141,7 +141,7 @@ N038 · And one that hurts Yazhini. Her own shares only belong to her bit by bit
 N039 · Of course. Everything on these nine pages is a proposal.
 > 5 C: "✓ a TERM SHEET is negotiated"
 
-N040 · And in what form does the money come? Not as ordinary shares. As preference shares that must turn into ordinary ones. You know why. Think of the first money back.
+N040 · And in what form does the money come? Not as ordinary shares. As compulsorily convertible preference shares. They must turn into ordinary ones. You know why. Think of the first money back.
 > 5 C: "form in India = COMPULSORILY CONVERTIBLE PREFERENCE SHARES, CCPS → why not equity?" · H: 6 s
 
 N041 · Because an ordinary share can't have the right to be paid first. A preference share can. And for a foreigner it still counts as a share.
@@ -150,7 +150,7 @@ N041 · Because an ordinary share can't have the right to be paid first. A prefe
 
 ## A stamp from abroad
 
-N042 · Half of Charulata's fund comes from Singapore. So our foreign exchange law sits at the table too. The price mustn't be too low, and in some industries there's an upper limit. And after the shares are given out, it must be reported within thirty days, with a form called F-C-G-P-R. The shares are given out on the fourth of May. When's the last day?
+N042 · Half of Charulata's fund comes from Singapore. So FEMA, our foreign exchange law, sits at the table too. The price mustn't be too low, and in some industries there's an upper limit. And after the shares are given out, it must be reported within thirty days, with a form called F-C-G-P-R. The shares are given out on the fourth of May. When's the last day?
 > 6 C: "FEMA: PRICE rules · SECTOR limits · FORM FC-GPR within 30 DAYS of allotment · 4 May → ?" · H: 6 s
 
 N043 · The third of June.
@@ -177,7 +177,7 @@ N049 · Now the other way round. An Indian firm looks abroad, and one mistake th
 N050 · No. A patent only counts in the country that gave it. But with one application you can start in many countries, under the Patent Cooperation Treaty.
 > 6 C: "✗ only in INDIA · one start for many countries: PCT"
 
-N051 · And if she earns something in Kenya one day, a treaty makes sure that she doesn't pay the full tax twice. Does she still have to file her return here?
+N051 · And if she earns something in Kenya one day, a treaty against double taxation makes sure that she doesn't pay the full tax twice. Does she still have to file her return here?
 > 6 C: "DOUBLE TAXATION AVOIDANCE AGREEMENT → Indian return still needed?" · H: 5 s
 
 N052 · Yes.

@@ -90,4 +90,7 @@ pool.CFG['hold'] = 4; s = state('1', '2'); J = {f'j{i}': job(T + i) for i in ran
 ok('lists of four: eight of nine jobs given, four each', (w.count('1'), w.count('2')), (4, 4)); ok('the real setting is a sane number', 2 <= hold <= 6, True)
 s = state('1'); pool.CFG['hold'] = 1; J = {'a': job(T, slug='BRBL_LISTEN_D01'), 'b': job(T + 9, slug='STAGE_AR')}
 ok('a stage video goes before an older listen', gives(pool.decide(J, s, T + 20)), [('b', '1')])
+s = state('1', '2'); pool.CFG['hold'] = 4; J = {'a': job(T, slug='STAGE_AR'), 'b': job(T + 1, slug='STAGE_B01')}
+s['held'] = {k: dict(g='1', asked=J[k]['asked'], given=T) for k in J}; s['held']['l'] = dict(g='1', asked=T, given=T - 9 * MIN); J['l'] = job(T, slug='BRBL_LISTEN_D01')
+pool.decide(J, s, T + 31 * MIN); ok('two videos behind a listen with one Gemini: they do not both stay there', len({s['held'][k]['g'] for k in 'ab' if k in s['held']} - {'1'}), 1)
 print(f'pool: {n} cases PASS')

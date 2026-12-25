@@ -1,6 +1,6 @@
-# D06 · "Ten Minutes on Friday" · CLASS EDITION (r1, with cue sheet)
+# D06 · "Ten Minutes on Friday" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 5 r2: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: D2.5, D2.6 — The pitch deck; programmes and competitions for start-ups.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she) and her ten slides; Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · Forty-one slides. Yazhini has been working on them for two nights. The m
 N002 · Ten minutes. Then you've four slides a minute, he says. By then I'm asleep again. What do you want them to do at the end? They should give us the ten crore, says Yazhini.
 > 1 S: a dark room, a projector, an old man asleep on a chair
 
-N003 · No. On Friday nobody gives anybody ten crore. So what does one want on Friday? Today, how you tell your firm in ten minutes. And which competitions and caravans there are in this country, for this came in the paper twenty times.
+N003 · No. On Friday nobody gives anybody ten crore. So what does one want on Friday? Today, how you pitch your firm in ten minutes. And which start-up competitions and touring programmes there are in this country, for this came in the paper twenty times.
 > 1 C: "1 the PITCH · 2 the PROGRAMMES"
 
 
@@ -78,10 +78,10 @@ N019 · Obtainable. What you can really get.
 
 ## What one farmer is worth
 
-N020 · The next slide decides nearly everything, and it's about one single customer. How much does it cost Thulir to win one farmer? A van, a tray of onions, a phone call. Four thousand rupees.
+N020 · The next slide decides nearly everything, and it's about one single customer. How much does it cost Thulir to win one farmer? That's the customer acquisition cost, C-A-C. A van, a tray of onions, a phone call. Four thousand rupees.
 > 4 C: "CUSTOMER ACQUISITION COST, CAC = ₹4,000"
 
-N021 · And how much does he bring in all his years, after all costs? The dryer, and the spare parts, and his brother who wants one as well. Fourteen thousand. How many times is that what he cost?
+N021 · And how much does he bring in all his years, after all costs? That's called the lifetime value. The dryer, and the spare parts, and his brother who wants one as well. Fourteen thousand. How many times is that what he cost?
 > 4 C: "LIFETIME VALUE, LTV = ₹14,000 · 14,000 ÷ 4,000 = ?" · H: 7 s
 
 N022 · Three and a half times. Three's considered healthy. And if it were less than one?
@@ -156,7 +156,7 @@ N042 · No. A prize is a prize.
 
 ## Not everything comes from the same house
 
-N043 · Now careful, because the next ones come from other houses. NITI Aayog has the Atal Innovation Mission. It puts small workshops into schools, with a soldering iron and a printer. They're called tinkering labs. And incubation centres in universities.
+N043 · Now careful, because the next ones come from other government bodies. NITI Aayog has the Atal Innovation Mission. It puts small workshops into schools, with a soldering iron and a printer. They're called tinkering labs. And incubation centres in universities.
 > 7 C: "NITI AAYOG → ATAL INNOVATION MISSION, AIM: TINKERING LABS in schools · INCUBATION CENTRES"
 
 N044 · And each year, the incubators themselves compete against each other. This is called the incubator grand challenge. Which house runs it?
@@ -165,13 +165,13 @@ N044 · And each year, the incubators themselves compete against each other. Thi
 N045 · NITI Aayog too.
 > 7 C: "NITI AAYOG"
 
-N046 · For young people who want to go into research, not into business, there's INSPIRE. It belongs to the Department of Science and Technology. And a night in which students solve tasks from ministries, that's the Smart India Hackathon. Which of these two is about a scientist's career?
+N046 · INSPIRE belongs to the Department of Science and Technology. It pays young people to study and to do research. And a night in which students solve tasks from ministries, that's the Smart India Hackathon. A girl from Sivakasi wants to become a chemist. Which of these two is for her?
 > 7 C: "INSPIRE: DEPARTMENT OF SCIENCE AND TECHNOLOGY · SMART INDIA HACKATHON → science career = ?" · H: 5 s
 
 N047 · INSPIRE.
 > 7 C: "INSPIRE"
 
-N048 · And two competitions that came by name. One's about cows and milk, with the department for animal husbandry. The other one looked for something to replace the plastic that you use only once. Only for food packing, or for everything?
+N048 · And two competitions that came by name in the exam. One's about cows and milk, with the Department of Animal Husbandry. The other one looked for something to replace the plastic that you use only once. Only for food packing, or for everything?
 > 7 C: "GRAND CHALLENGES: ANIMAL HUSBANDRY and DAIRYING · SINGLE-USE PLASTIC → only food?" · H: 5 s
 
 N049 · For everything, also for collecting it and making new things from it.
@@ -195,7 +195,7 @@ N053 · Question one. Fifty slides for fifteen minutes. What do you advise her?
 N054 · Ten to fifteen. The rest goes into the data room.
 > 8 C: "10 to 15 · DATA ROOM"
 
-N055 · Question two. What's wrong in what a shop brings?
+N055 · Question two. A shop brings her eighteen hundred, and it costs two thousand to win one. What's the ratio, and what's wrong with it?
 > 8 C: "2. 1,800 ÷ 2,000 = ? → ?" · H: 7 s
 
 N056 · Zero point nine. She loses on every new one.

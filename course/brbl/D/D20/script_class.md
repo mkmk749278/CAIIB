@@ -87,7 +87,7 @@ N022 · And a subsidiary, a daughter company, in the holding company above it?
 N023 · No.
 > 3 C: "✗ except representative, trustee, shares from before"
 
-N024 · A foreigner, or an Indian abroad? Yes, by the rules for foreign money.
+N024 · A foreigner, or an Indian abroad? Yes, under FEMA.
 > 3 C: "FOREIGNER, NRI ✓ under FEMA"
 
 N025 · Now a question that came again and again. X is eighteen. Y's sixteen. Z is twenty-one, and an undischarged insolvent. K is twenty-five, and of unsound mind. Who can be one?
@@ -102,8 +102,8 @@ N027 · And somebody who was a member already, and becomes insolvent only now? H
 
 ## A piece of paper for it
 
-N028 · Mr. Pinto's got his shares. When does he get his certificate? There are four deadlines, and they like to mix them up.
-> 4 C: "CERTIFICATES: 4 deadlines"
+N028 · Mr. Pinto's got his shares. When does he get his certificate? There are three periods, and they like to mix them up.
+> 4 C: "CERTIFICATES: 3 periods"
 
 N029 · For the founders, and for new shares, two months.
 > 4 C: "FOUNDERS: 2 MONTHS from incorporation · NEW shares: 2 MONTHS from allotment"
@@ -165,7 +165,7 @@ N046 · On his shares forty rupees each are still unpaid. He's dead. Does the de
 N047 · No. It stays with what he's left behind.
 > 5 C: "his ESTATE"
 
-N048 · And there are other ways out. He doesn't pay, and the company takes them away from him. He gives them back. The company buys them back. Or it's wound up.
+N048 · And there are other ways out. He doesn't pay his calls, and the company takes the shares away, that's forfeiture. He gives them back, that's surrender. The company buys them back, a buy-back. Or it's wound up.
 > 5 C: "also OUT: FORFEITURE · SURRENDER · BUY-BACK · redemption · WINDING UP"
 
 
@@ -183,7 +183,7 @@ N051 · And the buyer may complain, to the Tribunal, the N-C-L-T. Does he have f
 N052 · No. There's a clock again.
 > 6 C: "NCLT"
 
-N053 · From a private one he's got thirty days. If they never answered, sixty. With a public one he's got longer, sixty, and ninety if they were silent.
+N053 · From a private company he's got thirty days after the refusal. If they never answered, sixty. For a public company it's more. Sixty days after the refusal, and ninety if they never answered.
 > 6 C: "appeal: PRIVATE 30 days ( no reply: 60 ) · PUBLIC 60 days ( no reply: 90 )"
 
 N054 · May a public company refuse at all, just because it doesn't like him?
@@ -231,11 +231,11 @@ N068 · It closes for twenty days in May, and for twenty-eight in October. Allow
 N069 · No. Each one's all right by itself. But together it's forty-eight.
 > 7 C: "✗ 48 > 45"
 
-N070 · Seven, thirty, forty-five. What's what?
-> 7 C: "7 = ? · 30 = ? · 45 = ?" · H: 6 s
+N070 · And once more, without the numbers in order. Forty-five, seven, thirty. What does each one stand for?
+> 7 C: "45 = ? · 7 = ? · 30 = ?" · H: 6 s
 
-N071 · The notice, one time, the year.
-> 7 C: "NOTICE · ONE TIME · YEAR"
+N071 · Forty-five days in a year, seven days' notice, thirty days at one time.
+> 7 C: "45 = in the YEAR · 7 = NOTICE · 30 = at ONE TIME"
 
 
 ## Fish in Bhatkal

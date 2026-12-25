@@ -39,7 +39,7 @@ N007 · Yes.
 N008 · A partner cheats a customer in the name of the firm, and the firm has to pay. Who has to make that good to the firm?
 > 2 C: "loss by a partner's FRAUD → who bears it?" · H: 4 s
 
-N009 · He. All of it.
+N009 · The partner who cheated. Every rupee of it.
 > 2 C: "HE must INDEMNIFY the firm ( section 10 )"
 
 N010 · In the deed it says, for fraud nobody's liable. Does that count?
@@ -81,7 +81,7 @@ N020 · And who may look into the books?
 N021 · Every partner, and he may copy, too.
 > 3 C: "EVERY partner"
 
-N022 · Somebody hires a boy for the shop, and there's nothing about it in the deed. What right does he do that with?
+N022 · Somebody hires a boy for the shop, and there's nothing about it in the deed. Under what right can he do that?
 > 3 C: "no deed, a partner HIRES a helper → his right?" · H: 5 s
 
 N023 · Because he may take part in the business, and that's part of it.
@@ -126,17 +126,11 @@ N033 · For this he gets interest, even if nobody's talked about it, six per cen
 N034 · Three thousand a year.
 > 5 B: "₹3,000 a year"
 
-N035 · And in a year with a loss?
+N035 · And in a year with a loss? Does he still get his three thousand?
 > 5 C: "ADVANCE, year with a loss → interest?" · H: 4 s
 
-N036 · In spite of that. It's a loan.
+N036 · Yes. It's a loan, so the interest is due, profit or no profit.
 > 5 C: "✓ even in a LOSS"
-
-N037 · How much is it on fifty thousand for a year?
-> 5 B: "50,000 × 6 % = ?" · H: 6 s
-
-N038 · Three thousand.
-> 5 B: "₹3,000"
 
 N039 · So now both of them. Capital, advance. When's there interest, and how much?
 > 5 C: "interest: CAPITAL = ? · ADVANCE = ?" · H: 7 s
@@ -198,7 +192,7 @@ N055 · He'd like to park his own tractor in the shed. May he?
 N056 · Only if the others agree. It's for the business alone.
 > 7 C: "✗ only for the BUSINESS ( section 15 )"
 
-N057 · And a bottle dealer slips Chandrappa two thousand, because he always orders from him. You know this one from Kavya. Whose is the money?
+N057 · And a bottle dealer slips Chandrappa two thousand, because he always orders from him. It's like an agent who takes a secret commission. Whose is the money?
 > 7 C: "secret gain through the FIRM's business → whose?" · H: 4 s
 
 N058 · It belongs to the firm.
@@ -222,10 +216,10 @@ N063 · May they forbid that at all? You know that nobody may be kept from worki
 N064 · They may, as long as he's a partner. That's an exception.
 > 7 C: "✓ valid WHILE he's a partner ( section 11 ( 2 ) )"
 
-N065 · And if a new partner comes in, or the three years are over, and they've written nothing new?
+N065 · And suppose they'd fixed three years, the three years are over, and they simply go on without a new deed. Which rights hold then?
 > 7 C: "new partner / term over, nothing new agreed → rights?" · H: 4 s
 
-N066 · Everything stays as it was.
+N066 · The same as before.
 > 7 C: "the SAME as before ( section 17 )"
 
 

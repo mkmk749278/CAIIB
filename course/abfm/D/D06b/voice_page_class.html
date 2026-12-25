@@ -1,0 +1,150 @@
+<title>D06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Nine pages, one side + Twenty eggs + Before the money, after the money + If it ends early + Who may say no + A stamp from abroad + Case: pumps in Punjai + Six tamarind seeds + The pen again (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Her name's Charulata, and her paper has nine pages. On the first one there's a number that makes Yazhini dizzy. Forty crore. Our company's worth forty crore? Before my money, yes, it says there. Kabir turns to page two, and doesn't look happy any more. Nobody has asked much about this in the exam so far. But whoever sits across from a young firm in a bank gets this paper on his desk every week. And new questions like to come from exactly here. So today we sit down on her side of the table first. How does she think? Then we read her term sheet. And at the end, what happens if the money comes from abroad. Charulata puts twenty tamarind seeds on the table. That's my fund, she says. Twenty firms, one crore in each. How many of them will be dead in seven years? Twelve, let's say. Six give me my money back. And two become large, really large. Each of them brings back thirty crore. How much have I got in the end? Sixty-six crore from twenty. And from whom did it come? From two seeds. That's called the power law. A few carry everything. Now you understand something that offends many founders. A nice safe firm that'll be twice as large in seven years, does she want it? No. It can't carry eighteen others. She'd rather have a mad one that could become thirty times as large. And because the dead ones die early and the large ones grow late, a fund first shows losses for years, and only then a gain. If you draw it, it looks like a letter. Which one? Like a J. The J-curve. What does she look at, then? At five things that all begin with a T. The team. The size of the whole market, called TAM, total addressable market. Traction, that means, does anybody buy? The technology. And the terms. In a very young firm one of them counts most. Which? The team. In the first year there's hardly anything else to look at. Some years ago growing was enough. Today she also wants to see when you'll earn something, and if the books are clean. A firm sells goods for a hundred crore, and loses five rupees on every piece. Is she impressed? Not any more. She has a quick test for it, called the burn multiple. How many rupees did you burn for each rupee of new yearly sales? Four crore burned, two crore of new sales. What's the burn multiple here? Two. The smaller the better. Now page one. Forty crore is what Thulir's worth before her money. It's called pre-money. She puts in ten. What's the firm worth the moment after? Fifty crore. Post-money. And how much of it belongs to her? Twenty per cent. Not twenty-five. If you divide by forty, you've given away too much. There are ten lakh shares, all of them with the two founders. What's one share worth, at forty crore? Four hundred rupees. So how many new ones does she get for ten crore? Two and a half lakh. Then there are twelve and a half in all, and two and a half of those are a fifth. It fits. Now Kabir's page two. Before I pay, it says, set ten per cent of the shares aside for your staff. Good people want a piece. Yazhini thinks that's fair. But from whose part is it taken, if it's done before her money? Only from the founders'. Charulata keeps her twenty. So what's left for Yazhini and Kabir? Seventy, and not eighty. One word, before. Mr. Ponnappa nods at Kabir. He's read it well. Page four is about something that nobody likes to think of on the first day. Suppose the firm's sold, but cheaply, for twelve crore. Who gets how much? Charulata wants her ten crore back first. That's the liquidation preference, one times her money. What's left for the others, then? Two crore. And now two kinds, and a lot of money lies between them. In the first, she has to choose. Either her ten back, or her fifth of everything. Sold for a hundred crore. What does she take? Her fifth, twenty crore. That's the usual kind. In the second kind, called participating, she takes the ten first, and then she sits down at the table again, and takes a fifth of the rest too. At twelve crore, how much is that? Ten crore forty lakh. Which of the two would you prefer as Yazhini? The one where she must choose. Non-participating. And page five. If the next investor pays only two hundred for a share, Charulata wants something for having paid four hundred. She gets some more shares. That's anti-dilution. In the mild kind, called weighted average, a middle price is worked out. In the hard kind, called full ratchet, it's as if she'd paid two hundred too. Which of the two hurts Yazhini more? Full ratchet. For founders it can be terrible. Now the pages about power. She'd like a seat on the board. And there's a list of things for which they need her yes, selling the firm, large loans, the yearly plan. If you've got twenty per cent and may still say no, what kind of right is that? A veto. And if there's another round, she may put in enough to keep her twenty per cent. That's called pro rata. Then two that sound alike. If the founders sell their shares, she may come along and sell hers at the same price. Tag along. And if nearly all want to sell, and one small one doesn't, they may drag him with them. Drag along. Which of the two protects the small one? Tag along. With drag along he has to go, whether he likes it or not. And one that hurts Yazhini. Her own shares only belong to her bit by bit, over four years. If she goes in the first year, she gets nothing. That's vesting, with a cliff. She's been here for three years already. Can she talk about that? Of course. Everything on these nine pages is a proposal. And in what form does the money come? Not as ordinary shares. As compulsorily convertible preference shares. They must turn into ordinary ones. You know why. Think of the first money back. Because an ordinary share can't have the right to be paid first. A preference share can. And for a foreigner it still counts as a share. Half of Charulata's fund comes from Singapore. So FEMA, our foreign exchange law, sits at the table too. The price mustn't be too low, and in some industries there's an upper limit. And after the shares are given out, it must be reported within thirty days, with a form called FCGPR. The shares are given out on the fourth of May. When's the last day? The third of June. And money from a country that has a land border with India needs the Government's permission first. This rule's from twenty twenty, press note three. In earlier times, clever people advised founders to put the firm on paper in Singapore or in America, so that foreigners would find it easier. It's called flipping. And today many come home again. What would you call that? Reverse flipping. Since September twenty twenty-four there's a short way for it, without the long road through the tribunal. And if somebody wants the world, but doesn't want to leave India? There's a place for that, on the river in Gujarat, with dollars and its own authority. GIFT City. An Indian company may even sell its shares directly to foreigners there, on an exchange of its own. Only there, so far. Now the other way round. An Indian firm looks abroad, and one mistake there costs a lot. Thulir has a patent in India. A firm in Kenya copies the dryer. Can Yazhini do something with her paper? No. A patent only counts in the country that gave it. But with one application you can start in many countries, under the Patent Cooperation Treaty. And if she earns something in Kenya one day, a treaty against double taxation makes sure that she doesn't pay the full tax twice. Does she still have to file her return here? Yes. Five marks from Punjai Puliampatti. Devaki builds solar pumps, and owns all of the eight lakh shares. Iqbal from a fund offers six crore, at a pre-money value of eighteen. He'd like to have his money back first, once, and he must choose. Question one. How much of the firm does he get? Twenty-five per cent. Question two. What does he pay for one share? Two hundred twenty-five rupees. Question three. After two years it's sold for ten crore. What does he take, and what's left for her? He takes his six, because a quarter would only be two and a half. She gets four. Question four. And if it's sold for sixty? His quarter, fifteen crore. Question five. In the paper there's also a clause that Devaki has to sell if all others want to. Tag, or drag? Drag along. Six seeds on the table. One. Twenty firms, two carry everything. The name of this law? The power law. Two. Pre-money thirty, investment ten. Post-money? Forty crore. Three. The ten first, and then a part of the rest too. Which kind? Participating. Four. A right to keep your part in the next round? Pro rata. Five. The form for shares given to a foreigner? FCGPR, within thirty days. Six. Of the five Ts, which one counts most at the very beginning? The team. Before Yazhini signs, she reads the nine pages to you. What do you tell her about the price, about the staff's shares, about a cheap sale, and about saying no? Her part is measured by the value after the money. If the staff's shares are set aside before, only the founders pay for them. In a cheap sale she comes first, and it should be the kind in which she has to choose. And look at the list of things for which she has a veto. If anybody offers you a share of something, ask one question. Before the money, or after? They cross out two lines, change one word, and drink a second coffee. Then Yazhini signs on page nine. Charulata puts the seeds back into her bag. That was the friendly part, she says. Now comes the money in portions, and the tax office."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

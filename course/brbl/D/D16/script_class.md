@@ -42,7 +42,7 @@ N008 · The separate legal entity.
 N009 · And now back to Raghu. If his biscuit company goes under, may the bank take Amma's house?
 > 2 C: "RAGHU's company fails → his mother's HOUSE?" · H: 4 s
 
-N010 · No. Unless she's signed as a guarantor. You know that from the third class.
+N010 · No. Unless she's signed as a guarantor. A guarantee is a contract of its own, and then she's promised herself.
 > 2 C: "✗ unless she signed a GUARANTEE"
 
 
@@ -138,13 +138,13 @@ N038 · A husband and wife hold a share together. One or two?
 N039 · One.
 > 5 C: "1"
 
-N040 · And the unregistered crowd that only trades together? You know the number.
+N040 · And the crowd that trades together without registering? How many people may it have at the most today?
 > 5 C: "unregistered PARTNERSHIP: at most ?" · H: 4 s
 
 N041 · Fifty. A hundred's the ceiling.
 > 5 C: "50 · ceiling 100"
 
-N042 · Public company, there were seven, now there are only five, and they know it and go on for eight months. What's the danger?
+N042 · A public company needs seven members. Say two leave, and only five are left. They know it, and they go on for more than six months. What's the danger for those five?
 > 5 C: "PUBLIC, 7 → 5 members, they know it, go on beyond 6 MONTHS → ?" · H: 5 s
 
 N043 · Then those who know it are liable themselves for the debts after those six months.
@@ -171,7 +171,7 @@ N048 · And if the company was simply unlucky and has lost everything?
 N049 · No. That's just what it's there for.
 > 6 C: "✗ not for ordinary losses"
 
-N050 · And if it was founded with false papers, the Tribunal may even order, you're liable without a limit.
+N050 · And if it was founded with false papers, the National Company Law Tribunal may even order that the members are liable without a limit.
 > 6 C: "formed by FALSE papers → TRIBUNAL may order UNLIMITED liability, strike off, winding up"
 
 
@@ -210,10 +210,10 @@ N060 · Firm.
 
 ## Who pulls the strings?
 
-N061 · The ones who start a company and hold the strings are called promoters. How many per cent must they hold? The Companies Act gives no number at all.
+N061 · The ones who start a company and hold the strings are called promoters. Does the Companies Act say how many per cent they must hold at least?
 > 8 C: "PROMOTER: named so, or CONTROLS it · minimum share under the COMPANIES ACT = ?" · H: 4 s
 
-N062 · None.
+N062 · No. It gives no number at all.
 > 8 C: "no minimum in the COMPANIES ACT"
 
 N063 · But others have a number. If a company goes to the stock market for the first time, SEBI wants the promoters to hold at least twenty per cent afterwards.
