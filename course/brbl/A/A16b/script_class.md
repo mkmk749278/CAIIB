@@ -1,6 +1,6 @@
 # A16b · "The Uncle Finds a Match: When Two Banks Become One" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8.5/8/8.5; r2 Gemini 2 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: A4.9 — Amalgamation of banking companies; moratorium.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the uncle, Seethamma); see `story_A.md`. Case: Talakona Commercial Bank, Tirupati (Hamsa, Mohan).
@@ -47,7 +47,7 @@ N010 · In company law, you know three-quarters. For banks it is two-thirds. And
 N011 · And only now the RBI. The papers go to its portal, PRAVAAH. The RBI looks at them, and it may also say no, even if all shareholders cheered.
 > 2 C: "Step 4: RBI SANCTION by written order, through the PRAVAAH portal · RBI is not bound to agree"
 
-N012 · But if it says yes, then both banks and all the shareholders are bound by it. Everything passes over by itself. And the RBI can dissolve the old bank and have its name struck off. No court is needed for that.
+N012 · But if it says yes, then both banks and all the shareholders are bound by it. All that it owns and all that it owes passes over by itself. And the RBI can dissolve the old bank and have its name struck off. No court is needed for that.
 > 2 C: "Sanction binds all · assets and liabilities vest automatically · RBI may DISSOLVE the merged bank, Registrar strikes off the name"
 
 N013 · Who must follow the RBI's amalgamation rules of twenty twenty-five? The normal commercial banks. A foreign bank isn't among them.
@@ -65,7 +65,7 @@ N015 · In every family there is one who is against it. He owns three hundred sh
 N016 · No. He may take his money and go. But he must have said it. Either he voted against it. Or he wrote it down, before the meeting or during the meeting. If you just stay at home and grumble, you have no right.
 > 3 C: "DISSENTING shareholder: voted AGAINST, or WRITTEN notice at or before the meeting"
 
-N017 · Then he has three months from the RBI's approval. And how much does he get? The RBI decides the value, and nobody can challenge it.
+N017 · Then he has three months from the RBI's approval to claim the value of his shares. And how much does he get? The RBI decides the value, and nobody can challenge it.
 > 3 C: "Claim within 3 MONTHS of sanction · value fixed by RBI, FINAL"
 
 N018 · Another shareholder did not come and did not write. Now he wants his money. Does he get it?
@@ -116,7 +116,7 @@ N030 · The RBI applies. The Central Government orders it. Six months.
 N031 · For the staff there are two numbers. Suppose you come from the small bank into the big one. For the same work you must get the same pay. Not at once, but within three years at the latest.
 > 5 C: "EMPLOYEES: same pay and terms as in the new bank, within 3 YEARS of sanction"
 
-N032 · And if you don't want to go along? Then you must say so in writing, within one month. You get your compensation and your pension.
+N032 · And if somebody of the staff doesn't want to go along? Then he must say so in writing, within one month. You get your compensation and your pension.
 > 5 C: "Not willing: written notice within 1 MONTH · compensation + retirement benefits"
 
 N033 · Parliament gets to see the plan as well. And if the big bank needs an exemption from the banking law because of the merger, the Government may allow it. For seven years at the most.
@@ -170,7 +170,7 @@ N047 · The Central Government.
 
 ## Five with a mango
 
-N048 · The uncle is cutting a mango. Five short ones.
+N048 · The uncle is cutting a mango. Five quick questions.
 > 7 S: a mango on a plate
 
 N049 · One. Maximum length of a moratorium?

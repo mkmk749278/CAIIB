@@ -1,6 +1,6 @@
-# D05 · "Three Years Old, Is That Young?" · CLASS EDITION (r1, with cue sheet)
+# D05 · "Three Years Old, Is That Young?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 8 / 8 / 9 / 8; their points mended
 - Syllabus: D2.1, D2.2, D2.3, D2.4 — Startup India Action Plan; definition and recognition; challenges; State policies and ranking.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -72,7 +72,7 @@ N017 · No.
 N018 · There's a second group, and it's also new. Some things take longer. A new battery, a medicine, a machine that sees. For such deep tech firms it's double the time, and more money. Twenty years, and three hundred crore.
 > 3 C: "DEEP TECH START-UP ( new ): 20 YEARS · ≤ ₹300 CRORE"
 
-N019 · An ordinary one, a deep one. Say both pairs.
+N019 · An ordinary start-up, and a deep-tech one. Say both pairs.
 > 3 C: "ORDINARY ? / ? · DEEP TECH ? / ?" · H: 7 s
 
 N020 · Ten years and two hundred crore. Twenty years and three hundred crore.
@@ -90,7 +90,7 @@ N022 · No. You have to apply online, and get a certificate from the D-P-I-I-T. 
 N023 · Kabir has already filled it in. So what do we get now? He reads aloud, and with each point Yazhini thinks of something that annoyed her this year.
 > 4 S: a laptop with a form, a finger on the screen
 
-N024 · The first. In January an inspector was here, for half a day. A recognised start-up may confirm by itself that it keeps nine labour laws and three environment laws. For three to five years nobody comes, unless there's a written complaint that sounds true.
+N024 · The first. In January an inspector was here, for half a day. A recognised start-up may certify by itself that it keeps nine labour laws and three environment laws. For three to five years nobody comes, unless there's a written complaint that sounds true.
 > 4 C: "1 SELF-CERTIFICATION: 9 LABOUR laws · 3 ENVIRONMENT laws · 3 to 5 years"
 
 N025 · Nine and three. In the options you'll find six and six. Between nine and three, which one belongs to labour?
@@ -120,7 +120,7 @@ N032 · Why does a State do that? One question in the paper was quite general. S
 N033 · To protect and support ideas.
 > 4 C: "to PROMOTE and PROTECT intellectual property"
 
-N034 · The third. In March the district wanted to buy forty dryers. On the tender it said, five years' experience, ten crore turnover, two lakh deposit. Yazhini threw it away. As a recognised start-up she needn't have. Which three things fall away?
+N034 · The third. In March the district wanted to buy forty dryers. On the tender it said, five years' experience, ten crore turnover, two lakh of earnest money. Yazhini threw it away. As a recognised start-up she needn't have. Which three things fall away?
 > 4 C: "3 GOVERNMENT TENDERS: exempt from ? · ? · ?" · H: 7 s
 
 N035 · Turnover, experience and the deposit. And the quality? Can the dryer be worse as well?
@@ -201,7 +201,7 @@ N057 · Top performers.
 
 ## Three names that wander about
 
-N058 · Three names wander about in this chapter without belonging to it. Make in India is older than Startup India, from September twenty fourteen, and it's about factories. Somebody asked, how much per cent does it give as a grant?
+N058 · Three other names come up in questions on this chapter, although they don't belong to it. Make in India is older than Startup India, from September twenty fourteen, and it's about factories. Somebody asked, how much per cent does it give as a grant?
 > 7 C: "MAKE IN INDIA, 25 SEPTEMBER 2014: manufacturing · grant of ?%" · H: 5 s
 
 N059 · There's no single number. Each ministry has schemes of its own.

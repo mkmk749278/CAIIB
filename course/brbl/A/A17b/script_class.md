@@ -1,6 +1,6 @@
 # A17b · "The Car in His Wife's Name: After the Closing" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8.5/8/8.5; r2 Gemini 2 8.5/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r2: 8.5 / 9 / 9 / 9 · Gemini 1 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: A4.10 (part 2) — Part IIIA: speedy disposal of winding up proceedings.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); Mubina's first job; see `story_A.md`. Case: Devarayanadurga Commercial Bank, Tumakuru (Shailaja, Gurumurthy).
@@ -17,7 +17,7 @@ N001 · It was a white car with leather seats, and the bank had been closed for 
 N002 · When a bank is dead, its money is usually not simply gone. It sits somewhere. With borrowers who now think they don't need to pay any more. And sometimes with those who ran the bank.
 > 1 S: a white car passing a queue
 
-N003 · This part of the Banking Regulation Act, part three A, is asked less often than the last class, so we go quickly. It was put into the Act later, and it has just one purpose. Faster.
+N003 · This part of the Banking Regulation Act, part three A, is asked less often than the last class, so we go quickly. It was put into the Act later, and it has just one purpose, to make the closing of a bank faster.
 > 1 C: "PART IIIA, BR ACT (ss. 45A to 45X): SPEEDY disposal of winding-up proceedings"
 
 
@@ -56,7 +56,7 @@ N012 · What details must go on this list? The fourth schedule tells you. Who he
 N013 · If there is a security, what it is worth. If there is a guarantor, his name too. And if the borrower has died, the names of his heirs.
 > 3 C: "+ security and value · GUARANTOR and extent · insolvent: receiver · dead: LEGAL REPRESENTATIVES"
 
-N014 · Then the judge goes through the list, and what he signs is worth as much as a judgment. There's no long case any more.
+N014 · Then the judge goes through the list, and what he signs has the force of a decree. There's no long case any more.
 > 3 C: "Order = final, binding, a DECREE"
 
 N015 · If a borrower was not there on this day, he can come within thirty days and say, that isn't right.
@@ -83,7 +83,7 @@ N020 · And now to the director. Usually, whoever accuses you must prove it. Her
 N021 · If there are good signs that he did damage, then he must prove that he is innocent. The burden of proof lies with him.
 > 4 C: "s. 45H: prima facie case → BURDEN OF PROOF shifts to the director"
 
-N022 · But the car belonged to his wife. On paper, yes. But everybody knew who paid for it. And the court may take such things away too, if somebody else only lends his name.
+N022 · But the car belonged to his wife. On paper, yes. But everybody knew who paid for it. And the court may take such things away too, if they only stand in somebody else's name.
 > 4 C: "Property held by an OSTENSIBLE owner can be ATTACHED"
 
 N023 · And if five directors did it together, one can be made to pay for all five.
@@ -182,7 +182,7 @@ N051 · Go to the High Court within thirty days.
 
 ## Five, very fast
 
-N052 · Five short ones, and then we put the old papers away.
+N052 · Five quick questions, and then we put the old papers away.
 > 7 S: a pile of old files
 
 N053 · One. Which court decides on all claims by or against a bank that is being closed?
@@ -218,7 +218,7 @@ N062 · They count as true, until he shows the contrary.
 
 ## Three lists in your head
 
-N063 · Turn the phone face down. Three schedules of this Act you know now. The third, the fourth, the fifth. What is each for?
+N063 · Turn the phone face down. Three schedules of this Act you know now, the third and the fifth from earlier, and the fourth from today. What is each for?
 > 8 C: "Third? · Fourth? · Fifth?" · H: 14 s
 
 N064 · The third for the balance sheet, the fourth for the list of debtors, the fifth for the compensation.

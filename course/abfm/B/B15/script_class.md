@@ -23,7 +23,7 @@ N003 · That's how thin the ice is, on which some big decisions stand. Today we 
 
 ## The sheet without a doubt
 
-N004 · Till now we did as if we knew the future. Eight crore of sales, every year. But a big factory gets ready two years late. The steel becomes costlier. A rival opens next door.
+N004 · Till now we acted as if we knew the future. Eight crore of sales, every year. But a big factory gets ready two years late. The steel becomes costlier. A rival opens next door.
 > 2 C: "Usual capital budgeting: cash flows assumed CERTAIN · reality: delays, cost overruns, demand shocks"
 
 N005 · Some of it comes from outside, and one can do little about it. A new fashion, a new tax, cheap imports. And some of it comes from inside. The machine breaks. The best fitter resigns. Which of the two can Shailaja do something about?
@@ -101,7 +101,7 @@ N026 · The one that hurts most is called the critical variable. Which of the th
 N027 · The price. If it slips by a little, everything slips. That one Shailaja must watch most.
 > 4 C: "PRICE = CRITICAL variable → forecast better, watch, fix by contract"
 
-N028 · And one can also draw it, each number as a line. Then it looks like a spider. The steepest line is the most dangerous one.
+N028 · And you can also draw it, each number as a line on a graph. It looks like a spider, so it's called a spider diagram. The steepest line is the most dangerous one.
 > 4 C: "SPIDER GRAPH: STEEPER line = more SENSITIVE"
 
 
@@ -182,7 +182,7 @@ N050 · Each multiplied by itself, then by its chance, then added. That's the va
 N051 · Two point two six.
 > 7 B: "√5.13 = 2.26 = STANDARD DEVIATION"
 
-N052 · More than what one expects. Swing divided by expectation, how much is it?
+N052 · More than what one expects. Standard deviation divided by the expected value, how much is it?
 > 7 C: "2.26 ÷ 1.5 = ?" · H: 7 s
 
 N053 · One and a half.
@@ -233,7 +233,7 @@ N066 · No. A scenario.
 
 ## Six what-ifs
 
-N067 · Six short ones, with the rubber in your hand.
+N067 · Six quick ones, with the rubber in your hand.
 > 9 S: a rubber and a pencil
 
 N068 · One. Another name for sensitivity analysis?

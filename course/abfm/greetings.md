@@ -83,3 +83,4 @@
 | D07b | Loss, fifty lakh. That's written on the small paper, with the stamp… | Ponnappa takes a new sheet and draws four boxes on it. | Dewas Scan Labs (Shreya, Devendra) |
 | D06b | Her name's Charulata, and her paper has nine pages. On the first… | Now comes the money in portions, and the tax office. | Punjai Solar Pumps (Devaki, Iqbal) |
 | D06 | Forty-one slides. Yazhini has been working on them for two nights. The… | And read mine before you sign them. | Karamadai Leaf Plates (Vennila, Suresh) |
+| D05 | On the form from the State there's a box. Is your firm… | A what? | Gobi Drone Sprayers (Malarvizhi, Imtiyaz) |

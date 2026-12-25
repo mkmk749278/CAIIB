@@ -18,7 +18,7 @@ N001 · How do you sleep, asks Padmini? Akash looks at her. I've lent Kudla ten 
 N002 · There you have the whole class. Whoever sleeps badly wants more.
 > 1 S: two beds, one person asleep, one awake
 
-N003 · What does money cost? The lender's, the owner's, and the two mixed. This mixture is the most asked sum of the whole module, twenty-five times. In every one of the last exams somebody had it.
+N003 · What does money cost? The lender's, the owner's, and the two mixed. This mixture is called the weighted average cost of capital, WACC. It's the most asked sum of the whole module, twenty-five times. In every one of the last exams somebody had it.
 > 1 C: "COST OF DEBT · PREFERENCE · EQUITY → WEIGHTED AVERAGE COST OF CAPITAL (25+ questions) · GROWTH"
 
 
@@ -69,7 +69,7 @@ N016 · Today's. The yield to maturity.
 N017 · There's a rough formula for debentures that are paid back. Face value one hundred, interest twelve. After costs only ninety-six came in. Four years, tax twenty-five per cent.
 > 3 C: "Redeemable debenture: pays 12, face 100, net proceeds 96, 4 years, tax 25%"
 
-N018 · Above, the interest after tax, that's nine. And the four rupees that are missing, spread over four years. Together?
+N018 · On top stands the interest after tax, that's nine. And the four rupees that are missing, spread over four years. Together?
 > 3 C: "12 × 0.75 + ( 100 − 96 ) ÷ 4 = ?" · H: 9 s
 
 N019 · Ten.
@@ -117,7 +117,7 @@ N030 · And if the question had said market premium eight? Would one have to tak
 N031 · No. In the premium it's off already.
 > 5 C: "✗ PREMIUM = already market − safe"
 
-N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. For that, times one plus the debt to equity after tax. Without debt zero point eight. Debt to equity one to three. After tax only three quarters of it count, so a quarter. What does the beta become?
+N032 · Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. For that, times one plus the debt to equity after tax. Without debt the beta is zero point eight. Debt to equity is one to three. After tax only three quarters of that count, so a quarter. What does the beta become?
 > 5 C: "Neighbours' beta WITHOUT debt 0.8 · × ( 1 + 0.75 × 1 ÷ 3 ) = ?" · H: 12 s
 
 N033 · One. That's where it came from.
@@ -165,7 +165,7 @@ N045 · This has a name. Simple average cost of capital. The exam has asked abou
 N046 · How much of each there is. The weights.
 > 6 C: "the WEIGHTS"
 
-N047 · Rohini wants to keep a mix of one quarter loan, three quarters her own money. So?
+N047 · Rohini wants to keep a mix of one quarter loan, three quarters her own money. So what's the WACC?
 > 6 C: "0.25 × 7.5 + 0.75 × 13.5 = ?" · H: 12 s
 
 N048 · One point eight seven five, and ten point one two five. Twelve per cent. There it is.
@@ -219,7 +219,7 @@ N063 · Two and three.
 
 ## And how fast does it grow?
 
-N064 · Last time we said, Kudla grows five per cent for ever. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
+N064 · Earlier we said, Kudla grows five per cent for ever. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
 > 7 C: "GROWTH from: 1 HISTORICAL · 2 ANALYST forecasts · 3 FUNDAMENTALS"
 
 N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it. How fast does it grow?
