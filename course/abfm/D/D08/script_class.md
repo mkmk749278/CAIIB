@@ -75,7 +75,7 @@ N018 · And how much of the loss does it bear? If the loan is up to ten crore, e
 N019 · Yazhini wants ten crore, another firm wants sixteen. Take your calculator. How much is covered for each, and how much does the bank bear itself?
 > 3 B: "₹10 crore × 85% = ? · ₹16 crore × 75% = ? · rest for the bank?" · H: 14 s
 
-N020 · For ten crore, eight and a half are covered, one and a half stay with the bank. For sixteen, twelve are covered and four stay.
+N020 · For ten crore, eight and a half crore is covered, and one and a half stays with the bank. For sixteen crore, twelve crore is covered, and four stays with the bank.
 > 3 B: "8.50 + 1.50 = 10 · 12.00 + 4.00 = 16"
 
 N021 · Look at it once more. The seventy-five percent applies to the whole sixteen, not only to the part above ten.
@@ -99,7 +99,7 @@ N026 · Seventy-five. It's above ten.
 
 ## The window for the very young
 
-N027 · The second office said, too old. That was the Seed Fund. Its full name is Startup India Seed Fund Scheme. It came into force on the first of April twenty twenty-one, for four years, with nine hundred forty-five crore.
+N027 · Now the third window. It told Yazhini that her firm is too old. That was the Seed Fund. Its full name is Startup India Seed Fund Scheme. It came into force on the first of April twenty twenty-one, for four years, with nine hundred forty-five crore.
 > 4 C: "STARTUP INDIA SEED FUND SCHEME ( SISFS ): from 1 APRIL 2021 · 4 years · ₹945 CRORE"
 
 N028 · What's it there for? For the time when no angel and no bank comes yet. You have an idea and want to show that it works. You build a first model, test it, and bring it to the market.
@@ -126,10 +126,10 @@ N034 · Second, there must be technology in the heart of the thing, and a market
 N035 · And fourth, it mustn't have already got too much from the State. At most ten lakh from other schemes. Prizes from a competition don't count, and a cheap table in a workshop doesn't either.
 > 4 C: "other Government money so far: at most ₹10 LAKH · not counted: PRIZES, subsidised workspace, founder's allowance"
 
-N036 · In one paper people remembered one crore here. That's wrong. How much is it?
-> 4 C: "earlier Government support: at most ?" · H: 4 s
+N036 · One paper had one crore as an answer here. Is that right?
+> 4 C: "earlier Government support: at most ₹1 CRORE ?" · H: 4 s
 
-N037 · Ten lakh.
+N037 · No. It's ten lakh.
 > 4 C: "₹10 LAKH"
 
 N038 · Is it only for women, or for people from Scheduled Castes and Tribes? That was printed somewhere as an answer. What do you say?
@@ -147,7 +147,7 @@ N040 · The money doesn't go straight from Delhi to the firm. In between there's
 N041 · And every incubator has its own small committee. In it are a venture capitalist, professors, and two people who've founded firms successfully. This one chooses the start-ups. So who chooses whom?
 > 5 C: "EAC chooses ? · committee inside the incubator ( ISMC ) chooses ?" · H: 6 s
 
-N042 · The one in Delhi the incubators, the one in the house the firms.
+N042 · The committee in Delhi chooses the incubators. The committee in the incubator chooses the start-ups.
 > 5 C: "EAC → INCUBATORS · ISMC ( Incubator Seed Management Committee ) → START-UPS"
 
 N043 · Not every incubator is allowed to do that. It's a legal entity, it's been open for two years, it has room for twenty-five people, and at least five firms really sit there. Two, twenty-five, five.
@@ -162,7 +162,7 @@ N045 · Now the exam gives you five sentences, and one is wrong. A legal entity.
 N046 · The last one. Nobody demands private money. It's even the other way round: the incubator may not hand on private money as seed money.
 > 5 C: "5 is wrong · private third-party money must not be passed on as seed fund"
 
-N047 · And the loan to the firm is gentle. No collateral. Interest at most the repo rate. Five years, and in the first one you needn't pay back anything.
+N047 · And the loan to the firm comes on easy terms. No collateral. Interest at most the repo rate. Five years, and in the first year you needn't pay back anything.
 > 5 C: "SEED DEBT: unsecured · interest ≤ REPO RATE · ≤ 60 MONTHS · pause ≤ 12 MONTHS"
 
 
@@ -210,7 +210,7 @@ N059 · A program for tailors. A vaccine. A new sensor from a college lab. Which
 N060 · SAMRIDH, BIG, NIDHI.
 > 7 C: "SAMRIDH · BIG · NIDHI"
 
-N061 · One name comes up in the exam only in full. S-F-A-C. It belongs to the ministry of agriculture, and runs the electronic market for farmers, e-NAM. Small Farmers' Agri-Business Consortium. It once gave venture money too, but that's closed.
+N061 · And because we're at farming, one more name, which the exam asks only for its full form. S-F-A-C. It belongs to the ministry of agriculture, and runs the electronic market for farmers, e-NAM. Small Farmers' Agri-Business Consortium. It once gave venture money too, but that's closed.
 > 7 C: "SFAC = SMALL FARMERS' AGRI-BUSINESS CONSORTIUM · runs e-NAM · its venture capital assistance: closed"
 
 
@@ -270,7 +270,7 @@ N077 · Three. Who runs the guarantee for start-ups?
 N078 · N-C-G-T-C.
 > 9 C: "NCGTC"
 
-N079 · Four. How much must a daughter fund put into start-ups for each rupee from SIDBI?
+N079 · Four. A fund gets money from SIDBI. How much must it put into start-ups for each rupee?
 > 9 C: "Q4. = ?" · H: 4 s
 
 N080 · At least two.

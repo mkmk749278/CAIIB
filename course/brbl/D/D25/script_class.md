@@ -63,7 +63,7 @@ N017 · Mrs. Fernandes joins in by video from Toronto. Does she count?
 N018 · Yes.
 > 2 C: "✓"
 
-N019 · Can a decision be made by letter, without a meeting?
+N019 · Can the board decide without a meeting, by sending the paper round? That's called a resolution by circulation.
 > 2 C: "decide by CIRCULATING a paper → allowed?" · H: 4 s
 
 N020 · Yes, small ones. If more than half say yes. But if a third want a meeting, then there has to be one.
@@ -78,10 +78,10 @@ N022 · Three of these it may hand on to a manager. Borrowing, investing, lendin
 N023 · No.
 > 2 C: "✗"
 
-N024 · And who signs the accounts in the end? The chairman, or how many directors?
-> 2 C: "ACCOUNTS signed by: CHAIRPERSON or ? directors" · H: 4 s
+N024 · And who signs the accounts in the end? The chairman, if the board has authorised him. Otherwise two directors must sign. Can it be any two?
+> 2 C: "ACCOUNTS signed by: CHAIRPERSON, if authorised, or 2 directors → any two?" · H: 4 s
 
-N025 · Two. And one of them has to be the managing director.
+N025 · No. One of the two has to be the managing director.
 > 2 C: "2, one of them the MANAGING DIRECTOR"
 
 N026 · And your bank takes deposits every day. Is that borrowing, for which the board has to meet each time?
@@ -120,7 +120,7 @@ N035 · Does a short loan from its own bank count, for three months?
 N036 · No.
 > 3 C: "✗ not counted"
 
-N037 · So, Priyanka, what do you want to see before five crore go out?
+N037 · So what does the bank want to see before it pays out the five crore?
 > 3 C: "BANKER asks for ?" · H: 4 s
 
 N038 · The special resolution, and the sum's in it.
@@ -204,7 +204,7 @@ N061 · Say it openly, and stay out of the vote.
 N062 · He keeps silent, and they sign. Is the contract void?
 > 5 C: "he HID it → contract void or voidable?" · H: 4 s
 
-N063 · Voidable. The company can throw it over.
+N063 · Voidable. The company can choose to cancel it.
 > 5 C: "VOIDABLE by the COMPANY"
 
 N064 · How large must his share in the other company be, for it to count? More than how much?
@@ -234,8 +234,8 @@ N070 · Who can get something like that at all?
 N071 · Only the managing director, the whole-time one and the manager.
 > 6 C: "only MD, WHOLE-TIME director, MANAGER ( 202 )"
 
-N072 · At the most for how long? He had four more years.
-> 6 C: "at most for the rest of the term or ? years, SHORTER" · H: 4 s
+N072 · The limit is three years, or the rest of his term, whichever is shorter. Raghu had four more years. For how many years can he be paid at the most?
+> 6 C: "at most 3 YEARS or the rest of the term, whichever is SHORTER · 4 years left → ?" · H: 4 s
 
 N073 · Three years.
 > 6 C: "3 YEARS"

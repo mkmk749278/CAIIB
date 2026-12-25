@@ -435,3 +435,18 @@ jobs:
         run: |
           echo "::error::Stage checks failed (see report above and PR comment)"
           exit 1
+
+  render_died:
+    # A segment that stops (a bug in the lesson's code) leaves no report, and stage-retry never sees runs the bridge started
+    # with GITHUB_TOKEN (B01 r2, 25 Dec 2026: nobody was woken). So the run itself tells Claude on the tracking PR.
+    needs: [plan, render_segment]
+    if: always() && needs.render_segment.result == 'failure'
+    runs-on: ubuntu-24.04
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          JOB=$(gh api "repos/$REPO/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" --jq '[.jobs[]|select(.conclusion=="failure")][0].id // empty')
+          WHY=$( { [ -n "$JOB" ] && gh api "repos/$REPO/actions/jobs/$JOB/logs"; } 2>/dev/null | grep -m1 -oE '[A-Za-z]*Error: .{0,160}' || true)
+          gh api -X POST "repos/$REPO/issues/${STAGE_TRACK_PR:-244}/comments" -f body="[STAGE-ALERT] stage-render of ${{ needs.plan.outputs.stage_name }} ($GITHUB_REF_NAME) stopped before its report: ${WHY:-see the log}. Claude: fix and restart. https://github.com/$REPO/actions/runs/$GITHUB_RUN_ID" --jq .html_url

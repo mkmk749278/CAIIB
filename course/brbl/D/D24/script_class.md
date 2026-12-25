@@ -72,7 +72,7 @@ N017 · Till the next yearly meeting. And till the end of the other one's term.
 
 ## The chair of Mrs. Fernandes
 
-N018 · Mrs. Fernandes hasn't resigned. She's only away. For five months. For her there's a stand-in. How long must somebody be out of India for this, at least?
+N018 · Mrs. Fernandes hasn't resigned. She's only away. For five months. For her the board can appoint a stand-in, called an alternate director. How long must she be out of India for this, at least?
 > 4 C: "director away from INDIA: stand-in possible if absent at least ?" · H: 4 s
 
 N019 · Three months.
@@ -120,7 +120,7 @@ N031 · Nominee, additional, alternate, casual vacancy.
 
 ## A number for life
 
-N032 · Before anybody sits down, he needs three papers. A number, a declaration that nothing stands against him, and his yes.
+N032 · Before anybody sits down, he needs three papers. His DIN, that's his director number. A declaration that he isn't disqualified. And his consent in writing.
 > 6 C: "before sitting down: DIN · DECLARATION not disqualified · written CONSENT"
 
 N033 · He gets the number from the Central Government. In how long?
@@ -186,7 +186,7 @@ N052 · No. One or the other.
 N053 · May he run a second company at the same time?
 > 7 C: "whole-time in TWO companies → allowed?" · H: 4 s
 
-N054 · Only in a daughter company.
+N054 · Only in its subsidiary company.
 > 7 C: "✗ except in a SUBSIDIARY"
 
 N055 · He was insolvent, ten years ago. It's all long paid. May he become managing director?
@@ -201,10 +201,10 @@ N056 · No. Whoever was ever insolvent can't.
 N057 · In a private bank there are stricter clocks. The chief, together with all his terms, at the most how long? Fifteen years.
 > 8 C: "15 YEARS"
 
-N059 · And if he owns a large part of the bank himself? Twelve.
+N059 · And if he's a promoter or a large shareholder of the bank himself? Then twelve years at the most.
 > 8 C: "12 YEARS · RBI may allow up to 15"
 
-N060 · The RBI can make it longer.
+N060 · The RBI can allow it up to fifteen.
 > 8 C: "12 YEARS · RBI may allow up to 15"
 
 N061 · Then he has to stay away for three years. And at the latest he goes at what age? Seventy.
@@ -237,10 +237,10 @@ N069 · Two years.
 N070 · Four. The managing director's to be appointed for ten years. Is that possible?
 > 9 C: "Q4. = ?" · H: 4 s
 
-N071 · Not possible. Five.
+N071 · Not possible. At the most five years at a time.
 > 9 C: "✗ 5 at a time"
 
-N072 · Five. The State owns shares by law and sends an officer. What do you call him?
+N072 · And number five. The State owns shares by law and sends an officer. What do you call him?
 > 9 C: "Q5. = ?" · H: 4 s
 
 N073 · A nominee director.

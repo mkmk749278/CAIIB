@@ -23,8 +23,12 @@ in the zip, then zip and upload.
 
 ## What only the render can check
 Duration, fps, audio match and noise floor, `still_board` and `no_board_beat` (picture unchanged for too long while
-the voice runs). Prevent the last two yourself: every spoken sentence moves something on the board, and nothing on the
-board stays the same for 5 s or more while the voice runs.
+the voice runs). Prevent the last two yourself. Chalkboard look: nothing on the board stays the same for 5 s or more while the
+voice runs. Clean look (`"look": "room"`): a picture may stand for up to 14 s; when the voice names something new, show it. Never add
+movement only to pass: no stripes, tints or sweeps behind a card.
+
+**Run your code through the whole class once before you zip**: call `renderAt(t)` for every 0.3 s from 0 to the end. One undefined name
+stops the render (B01 r2: `t2 is not defined`).
 
 The kit is rebuilt in Drive `CAIIB/_gemini/stage_kit/stage_kit.zip` whenever the checks change on GitHub, so always
 download it fresh at the start of a run.
