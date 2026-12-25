@@ -51,7 +51,7 @@ N011 · How high will the price of onions be next month? Will this customer pay,
 N012 · Regression, classification.
 > 2 C: "REGRESSION · CLASSIFICATION"
 
-N013 · And two names belong to the one without solutions, and the exam likes to swap them. K-means makes groups. P-C-A makes many columns into a few.
+N013 · And two names belong to unsupervised learning, the one without solutions, and the exam likes to swap them. K-means makes groups. P-C-A, principal component analysis, makes many columns into a few.
 > 2 C: "UNSUPERVISED: K-MEANS = groups ( clusters ) · PCA = fewer columns"
 
 
@@ -78,7 +78,7 @@ N019 · A third way is borrowed from nature. You take a hundred timetables, keep
 
 ## Reading and rules
 
-N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks, this is a noun, that's a verb. It finds names and places. And at the end it notices something about the farmer. What?
+N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks, this is a noun, that's a verb. It finds names and places. And at the end it notices something about the farmer's mood. What?
 > 4 C: "NATURAL LANGUAGE PROCESSING ( NLP ): cuts into words · marks nouns, verbs · finds names · and at the end ?" · H: 5 s
 
 N021 · That he's angry.
@@ -99,7 +99,7 @@ N025 · Forwards, there's fever and a rash, so what is it? Backwards, I suspect 
 N026 · Backward. It begins with the goal.
 > 4 C: "FORWARD: from facts · BACKWARD: from the goal"
 
-N027 · And chat programs like to invent things. That's called hallucination. A bank doesn't want that. So before it answers, the program has to look it up in the bank's own circulars. Three letters, R-A-G.
+N027 · And chat programs like to invent things. That's called hallucination. A bank doesn't want that. So before it answers, the program has to look it up in the bank's own circulars. Three letters, R-A-G, retrieval-augmented generation.
 > 4 C: "RAG ( retrieval-augmented generation ): first look up TRUE papers, then answer → fewer inventions"
 
 
@@ -114,7 +114,7 @@ N029 · Most say ninety percent. Let's count. Take a thousand trays. Mould is ra
 N030 · Forty-five. And of the nine hundred fifty clean ones, for how many does it ring by mistake?
 > 5 B: "950 clean × 10% = ?" · H: 6 s
 
-N031 · Ninety-five. So altogether it rings a hundred forty times, and only forty-five of them are real. How many percent is that?
+N031 · Ninety-five. So altogether it rings a hundred forty times, and only forty-five of them are real. Take the calculator. How many percent is that?
 > 5 B: "45 ÷ ( 45 + 95 ) × 100 = ?" · H: 10 s
 
 N032 · Thirty-two. Only every third alarm is real. Because mould is rare. The same thing happens in your bank with fraud alarms.
@@ -267,10 +267,10 @@ N075 · Three. K-means, with or without solutions?
 N076 · Without. Unsupervised.
 > 10 C: "UNSUPERVISED"
 
-N077 · Four. Reading the number off a photographed cheque, what's that part of vision called? Optical character?
+N077 · Four. A machine reads the number off a photographed cheque. What's that called, in three letters?
 > 10 C: "Q4. = ?" · H: 4 s
 
-N078 · Recognition. O-C-R.
+N078 · O-C-R, optical character recognition.
 > 10 C: "OCR"
 
 N079 · Five. Truth in degrees?

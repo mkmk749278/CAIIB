@@ -39,10 +39,10 @@ N007 · You. The registered one goes before the unregistered one.
 N008 · Except if Tiptur had the title deeds lying there. That kind needs no registration.
 > 2 C: "but earlier DEPOSIT OF TITLE DEEDS → stays FIRST"
 
-N009 · And two registered ones? One was signed on the first of March and registered on the twentieth. The other one signed on the tenth, and registered on the twelfth. Which of the two comes first?
+N009 · And two registered ones? Deed A was signed on the first of March and registered on the twentieth. Deed B was signed on the tenth, and registered on the twelfth. Which of the two comes first?
 > 2 C: "A: signed 1 MARCH, registered 20 · B: signed 10 MARCH, registered 12 → first = ?" · H: 6 s
 
-N010 · A. It counts from the signing, not from the registering.
+N010 · Deed A. It counts from the signing, not from the registering.
 > 2 C: "A: counts from the day it was SIGNED ( section 47 )"
 
 
@@ -90,7 +90,7 @@ N023 · Subrogation.
 
 ## Is it worth enough?
 
-N024 · You look at the grove now. The debt's nine lakh. How much must land be worth, so that it counts as enough? A third more.
+N024 · You look at the grove now. Say the debt's nine lakh. Land counts as enough only if it's worth a third more than the debt. How much is that here?
 > 4 B: "land: 9 + 9 ÷ 3 = ?" · H: 7 s
 
 N025 · Twelve lakh.
@@ -126,11 +126,8 @@ N033 · Yes, at a proper rent, and without taking money for years in advance. A 
 N034 · A storm tears off the roof. She doesn't do anything. You pay for the repair, so that your security isn't washed away. Do you get it back?
 > 5 C: "bank pays a NECESSARY repair → may add it to the loan?" · H: 4 s
 
-N035 · Yes, on top of the loan. With what interest, if nothing was agreed?
-> 5 C: "✓ interest if nothing agreed = ? %" · H: 4 s
-
-N036 · Nine per cent.
-> 5 C: "9 % ( section 72 )"
+N035 · Yes, on top of the loan. And with interest at nine per cent, if no rate was agreed.
+> 5 C: "✓ added to the loan · interest if nothing agreed = 9 % ( section 72 )"
 
 N037 · And now the other way round. The bank itself is in the house. It collects the rents. May it be careless with it?
 > 5 C: "MORTGAGEE in possession → care?" · H: 4 s
@@ -180,7 +177,7 @@ N050 · He pays off the one before him. And he shuts out the one behind him.
 
 ## A charge is less
 
-N051 · There's one more word that sounds like a mortgage. Charge. Rangappa had one for his price. There no interest passes over, it's only a claim on the land. And if an honest buyer knows nothing about it?
+N051 · There's one more word that sounds like a mortgage, a charge. A seller has one, for example, for the part of the price that wasn't paid. There no interest passes over, it's only a claim on the land. And if an honest buyer knows nothing about it?
 > 7 C: "CHARGE ( section 100 ): no interest passes · buyer who paid, without NOTICE → bound?" · H: 5 s
 
 N052 · Then it doesn't bind him.
@@ -270,7 +267,7 @@ N077 · Yes.
 
 ## Two lakh, off the table
 
-N078 · Nagaveni pays off the two lakh in Tiptur, out of the first oil money. Now you're first, Priyanka. And from today on you look into the register before you lend. Tell me the rule, the three exceptions, the margins, and the word for each push.
+N078 · Nagaveni pays off the two lakh in Tiptur, out of the first oil money. Now you're first, Priyanka. And from today on you look into the register before you lend. Tell me the rule for who's first, the three exceptions, the two margins, and what marshalling means.
 > 10 C: "FIRST = ? · FRAUD? MAXIMUM? TACKING? · 1/3, 1/2? · MARSHALLING?" · H: 22 s
 
 N079 · Whoever was first, and registered before unregistered. Fraud goes to the back. A written maximum stays in front. And nobody jumps over the middle. A third for land, a half for houses.

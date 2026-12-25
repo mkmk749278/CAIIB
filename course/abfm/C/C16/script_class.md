@@ -1,6 +1,6 @@
 # C16 · "Tea With the Cousins" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/8.5; r2 Gemini 1 9/9/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9.5 / 9 · Gemini 5 r3: 8.5 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C5.7 — Takeovers: friendly and hostile, defences, SEBI (SAST) Regulations 2011.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -135,7 +135,7 @@ N036 · Thirty rupees, if it works out. That's called risk arbitrage. Why risk?
 N037 · Because the deal may collapse. Then the share falls far below four seventy.
 > 5 C: "DEAL COLLAPSES → big loss"
 
-N038 · And if the buyer pays in his own shares? Then the trader buys the target's share, and at the same time sells the buyer's share short, that means borrowed, to make sure of the gap between the two. So long in the target, and short in the buyer.
+N038 · And if the buyer pays in his own shares? Then the trader buys the target's share, and at the same time sells the buyer's share short, that means he borrows it and sells it, to be sure of the gap between the two prices. So long in the target, and short in the buyer.
 > 5 C: "SHARE deal: LONG the target · SHORT the acquirer"
 
 
@@ -147,13 +147,13 @@ N039 · Now for the listed ones, whether friendly or hostile. For a listed firm,
 N040 · SEBI. With the takeover regulations of twenty eleven. Kudla isn't listed, so Nazeer may drink tea as much as he likes. But if somebody came for Malnad, everything we do now would apply.
 > 6 C: "SEBI ( Substantial Acquisition of Shares and Takeovers ) Regulations, 2011"
 
-N041 · First, a buyer has to tell the market that he is there. From which stake on? Two, five or ten per cent?
+N041 · First, a buyer has to tell the market that he is there. From what stake on? Two, five or ten per cent?
 > 6 C: "First DISCLOSURE at 2% / 5% / 10%?" · H: 5 s
 
 N042 · Five per cent. Within two working days. And after that, at every two per cent up or down.
 > 6 C: "5% → disclose in 2 WORKING DAYS · then every ± 2%"
 
-N043 · Second, the big line. Whoever reaches it, he and his friends together, must make an offer to everybody. Which percentage?
+N043 · Second, the big line. Whoever reaches it, he and the people who act with him, must make an offer to everybody. Which percentage?
 > 6 C: "Mandatory OPEN OFFER at ? % of votes ( with persons acting in concert )" · H: 6 s
 
 N044 · Twenty-five. In the old rules of nineteen ninety-seven, and in some old books, it's still fifteen.
@@ -189,7 +189,7 @@ N052 · Third, the price. The small shareholder shouldn't be paid worse than the
 N053 · The highest. Four hundred eighty.
 > 7 B: "MINIMUM OFFER PRICE = HIGHEST OF THE FOUR = ₹480"
 
-N054 · The averages here are weighted by the volume of trading. A simple one would be the trap.
+N054 · The averages here are weighted by the volume of trading. A simple average would be the trap.
 > 7 C: "VOLUME-WEIGHTED averages, not simple"
 
 N055 · Fourth, he has to show the money. It goes beforehand into a separate account, the escrow. A quarter of the first five hundred crore, and a tenth of the rest. The offer comes to seven hundred crore. First a quarter of five hundred. Then a tenth of what's left. How much has to go in altogether?
@@ -232,7 +232,7 @@ N066 · Make an open offer, for at least another twenty-six per cent.
 > 8 C: "OPEN OFFER ≥ 26%"
 
 N067 · Question three. The offer costs six hundred crore. How much goes into the escrow?
-> 8 C: "3. 25% × 500 + 10% × 100 = ?" · H: 12 s
+> 8 C: "3. 25% × 500 + 10% × 100 = ?" · H: 16 s
 
 N068 · One hundred thirty-five crore.
 > 8 B: "125 + 10 = ₹135 crore"
@@ -273,7 +273,7 @@ N078 · Three. A golden parachute. For whom?
 N079 · For the top managers.
 > 9 C: "TOP MANAGEMENT"
 
-N080 · Four. How much may one creep in a year?
+N080 · Four. Creeping. How much may a big holder add in a year?
 > 9 C: "Q4. Creeping limit = ?" · H: 4 s
 
 N081 · Five per cent.

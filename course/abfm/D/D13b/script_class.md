@@ -48,7 +48,7 @@ N010 · Now comes a small gate. It lets through everything above zero. What's be
 N011 · Zero point eight stays. Minus zero point four becomes zero.
 > 2 C: "ReLU( 0.8 ) = 0.8 · ReLU( −0.4 ) = 0"
 
-N012 · What's the gate good for? Without it, a hundred layers in a row would only be one long sum, no cleverer than a single one. The gate makes bends possible.
+N012 · What's the gate good for? Without it, a hundred layers in a row would only be one long sum, no cleverer than a single one. The gate lets it learn curves, and not only straight lines.
 > 2 C: "without activation: many layers = one straight line"
 
 N013 · There's an even simpler gate, a switch. The first cell that was really built had one, Rosenblatt's perceptron of nineteen fifty-eight. From a certain value on it says one, otherwise zero. Our value is zero point eight. The limit is at one half. What does it say?
@@ -114,7 +114,7 @@ N030 · How large should the step be? That size is called the learning rate. If 
 N031 · Then it takes for ever.
 > 4 C: "too small: very SLOW"
 
-N032 · And that four thousand pictures long, and again from the beginning, a hundred times. Say the round to me: guess, how wrong, backwards, and then?
+N032 · And it does that for all four thousand pictures. Then it starts again from the beginning, a hundred times. Say the round to me: guess, how wrong, backwards, and then?
 > 4 C: "GUESS → LOSS → BACKWARDS → ?" · H: 5 s
 
 N033 · Turn a little. And the next picture.
@@ -129,10 +129,10 @@ N034 · There isn't only one kind. For a table with rows, for example loan appli
 N035 · For pictures there's a special one. It goes over the picture with a small window, piece by piece, and looks for edges, spots and wrinkles. Convolutional neural network. C-N-N.
 > 5 C: "IMAGES → CONVOLUTIONAL NEURAL NETWORK ( CNN )"
 
-N036 · For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before, and it's called a recurrent neural network, R-N-N. Pictures or sentences, which of the two is it for?
-> 5 C: "RECURRENT NEURAL NETWORK ( RNN ): remembers what was before → pictures or sentences?" · H: 5 s
+N036 · For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before, and it's called a recurrent neural network, R-N-N. So your phone guesses the next word while you type. Is that a network for pictures, or this one?
+> 5 C: "RECURRENT NEURAL NETWORK ( RNN ): remembers what was before · phone guesses the NEXT WORD → pictures or this one?" · H: 5 s
 
-N037 · Sentences. Recurrent means, it keeps coming back.
+N037 · This one. Recurrent means, it keeps coming back.
 > 5 C: "SEQUENCES, time series → RNN, and its sister LSTM"
 
 N038 · And for language today people use the transformer. It doesn't read word by word, it looks at the whole sentence at once.
@@ -144,7 +144,7 @@ N039 · Thulir's camera. The hourly temperature in the dryer. The chat with the 
 N040 · C-N-N, R-N-N, transformer.
 > 5 C: "CNN · RNN · TRANSFORMER"
 
-N041 · Two more, with nice stories. In the one, two networks play against each other. One paints false banknotes, the other has to spot them. Both get better and better, until the pictures look real. That's a G-A-N.
+N041 · Two more, with nice stories. In the one, two networks play against each other. One paints false banknotes, the other has to spot them. Both get better and better, until the pictures look real. That's a G-A-N, a generative adversarial network.
 > 5 C: "GAN ( generative adversarial network ): a FORGER against a DETECTIVE → makes new, real-looking data"
 
 N042 · The other packs a suitcase. It squeezes a picture down to a few numbers and unpacks it again. If what comes out doesn't look like before, something was odd. An autoencoder.
@@ -180,7 +180,7 @@ N050 · What helps against learning by heart? More pictures, from Guntur, from B
 N051 · No cell can rely on its neighbour, so all of them must learn something.
 > 6 C: "DROPOUT: no cell relies on its neighbour"
 
-N052 · And how do you notice it in time? You divide the pictures into three heaps. With the first it learns. With the second you set the size of the steps. The third, the test heap, it doesn't see until the very end. Why?
+N052 · And how do you notice it in time? You divide the pictures into three heaps. With the first, the training set, it learns. With the second, the validation set, you set the size of the steps. The third, the test set, it doesn't see until the very end. Why?
 > 6 C: "3 HEAPS: TRAINING · VALIDATION ( settings ) · TEST = kept unseen → why?" · H: 6 s
 
 N053 · Because it has to be new. Otherwise you test only its memory.
@@ -225,7 +225,7 @@ N063 · Three. What's wrong, and name one remedy.
 N064 · Overfitting. More pictures from Hubballi, or dropout, or stop earlier.
 > 8 C: "OVERFITTING → more data, dropout, early stopping"
 
-N065 · Four. A buyer asks why his lot was sorted out. What makes that hard, and what helps?
+N065 · Four. A buyer asks why the machine rejected his lot. What makes it hard to explain, and what helps?
 > 8 C: "Q4. hard because ? · helps ?" · H: 6 s
 
 N066 · The black box. SHAP or LIME.

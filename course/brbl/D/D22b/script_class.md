@@ -33,7 +33,7 @@ N005 · That's also misleading. What's left out can lie as well.
 
 ## The road to prison
 
-N006 · The first road. Whoever authorised such a prospectus is punished for fraud. There are two numbers of sections here, thirty-four sends you on, and four hundred forty-seven punishes.
+N006 · The first road. Whoever authorised such a prospectus is punished for fraud. Keep two section numbers in mind. Section thirty-four sends you to fraud, and section four hundred forty-seven punishes it.
 > 3 C: "CRIMINAL ( section 34 ) → punished as FRAUD under section 447"
 
 N007 · How much? With a big fraud, from six months to how many years?
@@ -57,10 +57,10 @@ N012 · A company has a turnover of six crore. From which sum on is it big?
 N013 · Six lakh. It's lower than ten.
 > 3 B: "₹6 LAKH"
 
-N014 · And a smaller one, without harm to the public?
+N014 · And a smaller fraud, without harm to the public? Up to five years in prison, or a fine up to fifty lakh, or both.
 > 3 C: "SMALLER, no public interest: up to 5 YEARS, or fine up to ₹50 LAKH, or both"
 
-N015 · Can he get out of this? Yes, if the sentence didn't matter at all. Or if he had good reasons to believe it, and really believed it till the end.
+N015 · Can he get out of the punishment? Yes, if the sentence didn't matter at all. Or if he had good reasons to believe it, and really believed it till the end.
 > 3 C: "DEFENCE: not MATERIAL · or had reasonable grounds and BELIEVED it true"
 
 N016 · Raghu knows it's false. Does this help him?
@@ -72,7 +72,7 @@ N017 · No.
 
 ## The road to the purse
 
-N018 · Now the teacher from Nagpur. She paid in fifty thousand, and now the shares are worth eight. From whom can she get the damage? Only from the company?
+N018 · Now section thirty-five, the damages. The teacher from Nagpur. She paid in fifty thousand, and now the shares are worth eight. From whom can she get the damage? Only from the company?
 > 4 C: "CIVIL ( section 35 ): she lost money → may claim from ?" · H: 5 s
 
 N019 · From all of them. The company, the directors, the promoters. And the expert who said yes to it.
@@ -87,7 +87,7 @@ N021 · Then he's out.
 N022 · Another one says, it came out without my knowledge. Is that enough?
 > 4 C: ""issued WITHOUT my knowledge" → enough alone?" · H: 4 s
 
-N023 · Not alone. He must have told the public at once.
+N023 · Not by itself. He must also have told the public at once.
 > 4 C: "+ gave PUBLIC NOTICE at once"
 
 N024 · And a third one trusted the report of an expert, and with good reason.
@@ -120,7 +120,7 @@ N031 · No. Together, as a group, by a class action.
 
 ## And also at your counter
 
-N032 · Now comes something for you, Priyanka, that's easily read over. Whoever tricks people with false promises into putting in money is punished for fraud. And also whoever tricks a bank into a loan.
+N032 · Now section thirty-six, and it's easily read over, although it's about the bank. Whoever tricks people with false promises into putting in money is punished for fraud. And also whoever tricks a bank into a loan.
 > 6 C: "false statements to INDUCE: investment or a bank LOAN → FRAUD ( section 36 )"
 
 N033 · A company gives you a false balance sheet for a credit limit. Which punishment threatens there?
@@ -132,7 +132,7 @@ N034 · Four hundred forty-seven, too.
 N035 · And on the other side of the counter somebody applies for shares under five invented names, so that he gets more. Is that fraud, too?
 > 6 C: "applies under INVENTED names, or many times in different names → ?" · H: 4 s
 
-N036 · That's fraud as well. And this warning has to stand on every application form.
+N036 · That's fraud as well. And this warning has to be printed on every application form.
 > 6 C: "✓ FRAUD ( section 38 ) · warning printed on every FORM"
 
 N037 · The gain he made's taken away from him. Where does it go?
@@ -141,10 +141,10 @@ N037 · The gain he made's taken away from him. Where does it go?
 N038 · Into the fund for the education and protection of investors.
 > 6 C: "INVESTOR EDUCATION and PROTECTION FUND"
 
-N039 · Three sections side by side. False prospectus, punishment. False prospectus, damages. False promises to a bank. Which section is which?
+N039 · Three sections side by side. One's for the damages, one's for tricking a bank, one's for the punishment. Thirty-four, thirty-five, thirty-six. Which is which?
 > 6 C: "prospectus, PUNISHED = ? · prospectus, DAMAGES = ? · tricks a BANK = ?" · H: 7 s
 
-N040 · Thirty-four, thirty-five, thirty-six.
+N040 · Thirty-four is the punishment, thirty-five the damages, thirty-six the tricked bank.
 > 6 C: "34 · 35 · 36"
 
 
