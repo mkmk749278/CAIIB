@@ -23,7 +23,7 @@ def next_job(name):
     if LIVE:
         return """
 ## Before you start, and before you stop (every run)
-Follow the top lines of your own job list, `CAIIB/_gemini/pool/jobs_G<your number>.md`: save `working_G<your number>.md` in this
+Follow the top lines of your own job list, `CAIIB/_gemini/pool/jobs_G<your number>.md`: for any job but a LISTEN save `working_G<your number>.md` in this
 request's folder first, and open the list again after you save your answer. The job is yours only while it stands on your list.
 """
     f = f'CAIIB/_gemini/OPEN_JOBS_{lane(name)}.md'
