@@ -1,6 +1,6 @@
 # B20b · "Selling a Farmer Without Selling Him" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B20 (PSLC, participation, co-lending, on-lending, district weights)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 2 of 2 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B15.6, B15.7 (other routes to the priority sector, common guidelines).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr Bhandari (treasury man of a bank with glass towers), Nagappa (onions). Case: Pus Commercial Bank, Pusad: Shital, a Regional Rural Bank, a finance company, Mrs Wasnik.
@@ -24,7 +24,7 @@ N003 · They can. We sell him a Priority Sector Lending Certificate.
 
 ## The certificate
 
-N004 · Think of Nagappa. His loan stays in our books. If he does not pay, that is our problem and not that of the glass towers.
+N004 · Think of Nagappa. His loan stays in our books. If he does not pay, that is our problem and not the Mumbai bank's.
 
 > 1 C: "Loan and CREDIT RISK stay with the seller"
 
@@ -44,7 +44,7 @@ N008 · They are sold in pieces of twenty-five lakh rupees.
 
 > 1 C: "Lot size: Rs 25 LAKH and multiples"
 
-N009 · Where is the market? On a screen of RBI, called e-Kuber.
+N009 · Where is the market? On RBI's electronic platform, called e-Kuber.
 
 > 1 C: "Traded on RBI's e-KUBER"
 
@@ -78,7 +78,7 @@ N016 · But whom does Nagappa call when he has a question? One of the two is the
 
 > 1 C: "Loan agreement names the SINGLE POINT OF INTERFACE for the customer"
 
-N017 · In an older paper the answer is, always the finance company. Since January twenty twenty-six the contract decides. And if that changes, he must be told before.
+N017 · In an older paper the answer is, always the finance company. Since January twenty twenty-six the contract decides. And if that changes, he must be informed in advance.
 
 > 1 C: "Old: always the NBFC · since 1 Jan 2026: the one named in the AGREEMENT, changes told in advance"
 
@@ -146,7 +146,7 @@ N032 · So RBI has put weights on the map. In a district with little credit, one
 
 > 1 C: "LOW-CREDIT districts (under Rs 9,000 per person): weight 125 %"
 
-N033 · In a district with very much credit they count as ninety.
+N033 · In a district with very high credit, they count as ninety.
 
 > 1 C: "HIGH-CREDIT districts (over Rs 42,000 per person): weight 90 %"
 
@@ -192,7 +192,7 @@ N043 · No. For each of them it is only forty thousand.
 
 > 1 C: "Rs 40,000 per member"
 
-N044 · And how does RBI know what we do? Every three months we report all our priority loans, within fifteen days. And once a year, within a month.
+N044 · And how does RBI know what we do? Every three months we report all our priority loans within fifteen days of the quarter-end, and once a year within a month of the year-end.
 
 > 1 C: "Returns: QUARTERLY within 15 days · ANNUAL within 1 month"
 

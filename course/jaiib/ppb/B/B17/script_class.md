@@ -32,11 +32,11 @@ N005 · Jayaraj writes it, he is the drawer. The factory gets the order, it is t
 
 > 1 C: "DRAWER = seller · DRAWEE = buyer · PAYEE = gets the money"
 
-N006 · There is no special law for bill finance in our country. Four old Acts share the work. The Negotiable Instruments Act for the paper. The Sale of Goods Act for the ribs.
+N006 · And which law stands behind such a paper? There is no special law for bill finance in our country. Four old Acts share the work. The Negotiable Instruments Act for the paper. The Sale of Goods Act for the ribs.
 
 > 1 C: "Laws: 1. NEGOTIABLE INSTRUMENTS ACT 1881 · 2. SALE OF GOODS ACT 1930"
 
-N007 · The Contract Act for the promises. And the Transfer of Property Act, if he gives away his claim.
+N007 · The Contract Act for the promises. And the Transfer of Property Act, if he transfers his claim to somebody else, for example to the bank.
 
 > 1 C: "3. CONTRACT ACT 1872 · 4. TRANSFER OF PROPERTY ACT 1882"
 
@@ -58,7 +58,7 @@ N011 · On the right are those with a time. Thirty days, sixty, ninety. These ar
 
 > 1 C: "USANCE / TIME bill: payable after a fixed future period"
 
-N012 · And you know the gift of the law, three days of grace. But only for the right heap.
+N012 · And you know the gift of the law, three days of grace. But only for the usance bills, not for the sight bills.
 
 > 1 C: "3 DAYS OF GRACE (s. 22): only for usance bills · sight bills: none"
 
@@ -96,11 +96,11 @@ N020 · May the factory think about it first? Yes, for forty-eight hours, and ho
 
 > 1 C: "Time to consider: 48 HOURS, without public holidays (s. 63)"
 
-N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Then everybody who signed the bill before, and did not agree to this, is free. He need not pay any more. So he should not be too kind.
+N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Sometimes others have signed the bill before him, and they are liable too. If they did not agree to the extra time, they are free, and need not pay any more. So he should not be too kind.
 
 > 1 C: "More than 48 hours without consent → earlier parties who did not agree are DISCHARGED (s. 83)"
 
-N022 · A bill is laid before a buyer on Friday at ten. Saturday and Sunday are public holidays for him this week. When are the forty-eight hours over?
+N022 · A bill is presented to a buyer on Friday at ten. Saturday and Sunday are public holidays for him this week. When are the forty-eight hours over?
 
 > 1 C: "Presented Friday 10 AM · Saturday and Sunday are public holidays → over?" · H: 8 s
 
@@ -114,7 +114,7 @@ N024 · On the counter lies a bill all alone. No invoice, no paper of the railwa
 
 > 1 C: "CLEAN BILL: no trade or transport documents with it"
 
-N025 · Another one has a whole tail. The invoice, and the receipt of the lorry or the train, or the bill of lading of a ship. That is a documentary bill.
+N025 · Another one has a whole tail. The invoice, and the lorry receipt or railway receipt, or the bill of lading of a ship. That is a documentary bill.
 
 > 1 C: "DOCUMENTARY BILL: with documents of title / transport documents"
 
@@ -148,15 +148,15 @@ N032 · All others are foreign bills.
 
 > 1 C: "FOREIGN BILL, s. 12: every other one"
 
-N033 · And one difference matters. If nobody pays, a notary can write that down on the bill. This is called noting.
+N033 · And one difference matters. If nobody pays, a notary, an officer who certifies papers for the public, can write that down on the bill. This is called noting.
 
 > 1 C: "Dishonour: NOTING by a NOTARY PUBLIC (s. 99), with noting charges"
 
-N034 · And he can make a full certificate of it, a protest. For an inland bill one may do it. For a foreign bill one must, if the law of its country says so.
+N034 · And he can make a full certificate of it, a protest. For an inland bill it is optional. For a foreign bill it is a must, if the law of its country says so.
 
 > 1 C: "PROTEST: inland bill optional · FOREIGN bill MUST be protested if the law of the place where it was drawn requires it (s. 104)"
 
-N035 · One more rule for an unpaid bill. If no rate of interest is written on it, the law takes eighteen per cent a year.
+N035 · And how much interest does an unpaid bill cost? If no rate is written on it, the law fixes eighteen per cent a year.
 
 > 1 C: "No rate written: 18 % a year from the due date (s. 80)"
 
@@ -170,7 +170,7 @@ N037 · Clean. Documentary. Usance. Foreign.
 
 ## Mangrulpir, Adola Commercial Bank
 
-N038 · Now sort somebody else's bills. We are in Mangrulpir, and Seema at Adola Commercial Bank has a box of them, and no lid.
+N038 · Now sort the bills of another branch yourself. We are in Mangrulpir, and Seema at Adola Commercial Bank has a box of them, and no lid.
 
 > 1 C: "Case: Adola Commercial Bank, Mangrulpir · Seema"
 
@@ -266,7 +266,7 @@ N060 · When it is made in India, and is payable here, or written on somebody wh
 
 > 1 C: "Made in India + payable in India or on a resident"
 
-N061 · Jayaraj draws four umbrellas on the back of a form, and writes under them. The naked one has no papers. The one with a handle has its papers with it. The open one must be paid now. The folded one can wait, and three days longer. And if it comes from abroad and nobody pays, I need a notary.
+N061 · Jayaraj draws four umbrellas on the back of a form, and writes under them. The naked one is the clean bill, without papers. The one with a handle is the documentary bill. Its papers are with it. The open one is the sight bill. It must be paid now. The folded one is the usance bill. It can wait, and three days longer. And if it comes from abroad and nobody pays, I need a notary.
 
 > 1 M: centre "B17: kinds of bills" · "Order, s. 5: drawer, drawee, payee · 4 Acts" · "Time: sight (no grace) · usance (3 days) · after date / after sight" · "Accepted: 48 hours, s. 63" · "Papers: clean · documentary · D/P sight · D/A usance, credit risk" · "Place: inland s. 11 · foreign s. 12, protest s. 104" · "Noting s. 99 · 18 % s. 80"
 

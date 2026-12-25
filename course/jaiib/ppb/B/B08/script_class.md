@@ -14,7 +14,7 @@ N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and he c
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · Sit down beside Thimmaiah, he is keeping the pen away from him. We come to that in a moment. First your question from last time.
+N002 · Sit down beside Thimmaiah, he is keeping the pen away from him. We will come to that in a moment. First your question from last time.
 
 > 1 C: "Homework: gold handed over without a written paper → a contract?"
 
@@ -48,7 +48,7 @@ N009 · Fourth, each gives something for something. That is the consideration. W
 
 > 1 C: "4. lawful CONSIDERATION"
 
-N010 · Fifth, the aim is allowed. A loan for smuggling is no contract.
+N010 · Fifth, the object must be lawful, that is, the aim must be allowed. A loan for smuggling is not a valid contract.
 
 > 1 C: "5. lawful OBJECT · not declared void"
 
@@ -72,7 +72,7 @@ N015 · Some websites say voidable, that means, it is good until he objects. Tak
 
 > 1 C: "Trap: "voidable" ✗"
 
-N016 · And with a child it is the same, void from the first day. But whoever sold the child what it needs, like food or clothes, is paid out of the child's own property.
+N016 · And with a minor it is the same, void from the first day. But whoever supplied a minor with necessaries, like food or clothes, is paid out of the minor's own property.
 
 > 1 C: "MINOR: void ab initio · necessaries: from the minor's PROPERTY (s. 68)"
 
@@ -118,7 +118,7 @@ N026 · She must. He acted in good faith, on her word. So she pays him back what
 
 > 1 C: "s. 223: PRINCIPAL indemnifies the agent who acted in GOOD FAITH"
 
-N027 · And for every lawful act that he does as part of his job, Section two hundred and twenty-two says the same. The principal must make good what it cost him.
+N027 · And for every lawful act that he does as part of his job, Section two hundred and twenty-two says the same. The principal must compensate the agent for what it cost him.
 
 > 1 C: "s. 222: consequences of all LAWFUL acts within authority"
 
@@ -250,7 +250,7 @@ N057 · Somappa is asleep on the bench, so speak softly. One. What are the five 
 
 > 1 C: "Memory 1: five essentials?" · H: 12 s
 
-N058 · Offer and acceptance, free consent, able parties, consideration, a lawful aim. Second. Which two contracts live without consideration?
+N058 · Offer and acceptance, free consent, able parties, consideration, a lawful aim. Second. Which two contracts are valid without consideration?
 
 > 1 C: "s. 10 · Memory 2: two exceptions?" · H: 8 s
 
@@ -262,7 +262,7 @@ N060 · I must, the principal.
 
 > 1 C: "Principal, s. 223"
 
-N061 · Kashamma has listened to all of it. So if I say yes and you say yes, we are married, more or less. If my brother sells for me, it is as if I had sold. And if you keep my bangles, they are still mine, and you had better keep them dry.
+N061 · Kashamma has listened to all of it. So if I say yes and you say yes, we have a deal, more or less. If my brother sells for me, it is as if I had sold. And if you keep my bangles, they are still mine, and you had better keep them dry.
 
 > 1 M: centre "B08: contract, agency, bailment" · "Contract: s. 2(h), s. 10: offer + acceptance, free consent, competent, consideration, lawful object · writing not needed" · "Void: minor, drunk · minor's necessaries from property" · "Agency s. 182: no consideration s. 185, principal indemnifies s. 222–223" · "Bailment s. 148: bailor, bailee, prudent care s. 151, possession only" · "No consideration: love and affection s. 25(1), agency"
 

@@ -1,6 +1,6 @@
 # C01 · "The Day the Screens Went Black" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First class of Module C (from ledger to core banking, UPS, CBS)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.1, C1.3, C1.4, C2.1 (bank computerisation, UPS, core banking).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Pampapati (retired clerk, 79). Case: Kolar Commercial Bank, Samudrapur: Meenal, Dinkar, Ranjana.
@@ -54,7 +54,7 @@ N010 · Fewer staff.
 
 ## Four steps
 
-N011 · It did not come in one night. RBI asked a man to plan it, C. Rangarajan. Two committees were formed under him.
+N011 · It did not come in one night. It began around nineteen eighty. Then RBI asked a man to plan it, C. Rangarajan. Two committees were formed under him.
 
 > 1 C: "C. RANGARAJAN: two committees on computers in banks"
 
@@ -74,7 +74,7 @@ N015 · Then came a bigger one in the back room, the mini-computer. In the eveni
 
 > 1 C: "STEP 2: MINI-COMPUTERS, back office, batch work"
 
-N016 · Then one computer for the whole branch, and all counters hung on it by a cable. That was Total Branch Automation.
+N016 · Then one computer for the whole branch, and all counters were connected to it by a cable. That was Total Branch Automation.
 
 > 1 C: "STEP 3: TOTAL BRANCH AUTOMATION (TBA): one branch server, all counters on a local network (LAN)"
 
@@ -112,7 +112,7 @@ N024 · When the current goes away, it gives current from its batteries. A compu
 
 > 1 C: "Purpose: no sudden shutdown, no spoiled transactions"
 
-N025 · And it does more. Our current jumps, sometimes too high, sometimes too low. The box makes it smooth.
+N025 · And it does more. Our voltage fluctuates, sometimes too high, sometimes too low. The box keeps it steady.
 
 > 1 C: "Protects against outages, SAGS, SURGES, SPIKES"
 
@@ -158,7 +158,7 @@ N035 · The power is back, everybody says ah, and Keerthana types on. Where does
 
 > 1 C: "DATA CENTRE (DC): the live central computers"
 
-N036 · Core is not only a nice word. The letters are read like this: Centralised Online Real-time Exchange.
+N036 · Core is not only a nice word. The letters stand for Centralised Online Real-time Exchange.
 
 > 1 C: "CORE = CENTRALISED ONLINE REAL-TIME EXCHANGE"
 
@@ -216,7 +216,7 @@ N049 · And because everything is in one store room, the bank can look through i
 
 > 1 C: "One store of data → DATA WAREHOUSE, DATA MINING"
 
-N050 · Now a sentence that sounds good and is wrong. Core banking connects branches so that they can share customer data.
+N050 · Now a sentence that sounds good, but is too narrow. Core banking connects branches so that they can share customer data.
 
 > 1 C: ""CBS only lets branches share data" ✗"
 
@@ -228,7 +228,7 @@ N052 · No. Its first aim is service, one place, all day.
 
 > 1 C: "Aim: central, real-time, customer-centred banking"
 
-N053 · Who makes such software? Three names are enough. Finacle, BaNCS, and Flexcube.
+N053 · Who makes such software? Three names are enough. Finacle, BaNCS, written with a C and an S at the end, and Flexcube.
 
 > 1 C: "CBS SOFTWARE: FINACLE (Infosys) · BaNCS (TCS) · FLEXCUBE (Oracle)"
 
@@ -286,7 +286,7 @@ N066 · And a girl asks what the humming box does. In one sentence?
 
 > 1 C: "Q4. UPS: purpose?" · H: 7 s
 
-N067 · It gives clean current when the power fails, so that no payment is spoiled.
+N067 · It gives steady power when the electricity fails, so that no payment is spoiled.
 
 > 1 C: "Backup + clean power"
 
@@ -334,7 +334,7 @@ N077 · That its first aim is profit.
 
 ## From memory
 
-N078 · The fan turns again, and three things. One. The four steps, from the first machine on?
+N078 · The fan turns again, and three things. One. The four steps, starting from the first machine?
 
 > 1 C: "Memory 1: four steps?" · H: 11 s
 

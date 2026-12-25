@@ -32,7 +32,7 @@ N005 · Nobody. One file goes in, and everything comes out by itself. That is th
 
 > 1 C: "NACH = NATIONAL AUTOMATED CLEARING HOUSE"
 
-N006 · N-A-C-H. It is made for payments that are many, and that come again and again. The N-P-C-I runs it.
+N006 · N-A-C-H. It is made for bulk payments that come again and again. The N-P-C-I runs it.
 
 > 1 C: "Many, repeated payments · run by NPCI"
 
@@ -52,7 +52,7 @@ N010 · Before NACH there was an older system, the Electronic Clearing Service, 
 
 > 1 C: "Replaced: ELECTRONIC CLEARING SERVICE (ECS), regional"
 
-N011 · And if a payment does not arrive? Then it must be back on the next day. Otherwise one hundred rupees a day. You know that already.
+N011 · And if a payment does not arrive? Then the money must be back on the next day. Otherwise the bank pays the customer one hundred rupees for each day.
 
 > 1 C: "Failed: T + 1, then Rs 100 a day"
 
@@ -64,7 +64,7 @@ N013 · The wages are credit, the instalments are debit.
 
 > 1 C: "Credit · debit"
 
-N014 · From machine to machine goes something else too. The mill does not write its orders by hand. Its computer sends the order for new sacks straight to the computer of the sack factory.
+N014 · Payments are not the only thing that goes from machine to machine. The mill does not write its orders by hand either. Its computer sends the order for new sacks straight to the computer of the sack factory.
 
 > 1 C: "Computer to computer"
 
@@ -82,7 +82,7 @@ N017 · He types star, nine, nine, hash. A menu comes, on every phone, without i
 
 > 1 C: "*99# : banking on simple phones (USSD), by NPCI"
 
-N018 · He can look at his balance, and send small sums, up to five thousand rupees at a time.
+N018 · He can check his balance, and send small sums, up to five thousand rupees at a time.
 
 > 1 C: "Balance · small transfers up to Rs 5,000"
 
@@ -90,7 +90,7 @@ N019 · So you do not need a smartphone to use a bank by phone.
 
 > 1 C: "UPI without internet"
 
-N020 · And with his notes? People give me paper for my songs, he says, and some tell me it is a hundred, and it is ten.
+N020 · And with his notes? I do not see well, and people give me notes for my songs, he says. Some tell me it is a hundred, and it is ten.
 
 > 1 C: "Which note is it?"
 
@@ -148,7 +148,7 @@ N033 · How much can be on one? Ten thousand rupees. If a government gives it, o
 
 > 1 C: "Up to Rs 10,000 · GOVERNMENT vouchers up to Rs 1,00,000"
 
-N034 · In older papers it is ten thousand for all.
+N034 · In older exam papers you find ten thousand for everybody.
 
 > 1 C: "Old: Rs 10,000 for all"
 
@@ -210,7 +210,7 @@ N048 · And if he must sign something? For that there is e-Sign, a signature on 
 
 > 1 C: "e-SIGN: online electronic signature · tax, passport, telecom, banks, DigiLocker"
 
-N049 · And one more word that the paper asks early. Could money itself be without paper? Yes, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
+N049 · So a certificate needs no paper any more, and a signature neither. And money itself? That exists too, the digital rupee of the Reserve Bank. It is real money, but it does not replace the notes. It stands next to them.
 
 > 1 C: "CBDC / DIGITAL RUPEE (e₹): legal tender issued by RBI · COMPLEMENTS cash, does not replace it"
 
@@ -220,7 +220,7 @@ N050 · You will hear a whole lesson about it.
 
 ## Kushalgarh, Mahi Commercial Bank
 
-N051 · Give him back the harmonium. In Kushalgarh, in the hills, Kamini works at Mahi Commercial Bank, and her customers have more goats than telephones.
+N051 · Give him back the harmonium. Now you answer the customers yourself. In Kushalgarh, in the hills, Kamini works at Mahi Commercial Bank, and her customers have more goats than telephones.
 
 > 1 C: "Case: Mahi Commercial Bank, Kushalgarh · Kamini"
 
@@ -316,11 +316,11 @@ N073 · The E-C-S.
 
 > 1 C: "ECS"
 
-N074 · Nanjundappa makes a verse out of it, and he sings it at the door. One file pays ten thousand on the first of the month. Five keys, and my old phone tells me what I have. A voice reads me my notes. And a row of letters pays for my ears, but not for my songs.
+N074 · Nanjundappa makes a verse out of it, and he sings it at the door. One file pays eleven thousand on the first of the month. Four keys, and my old phone tells me what I have. A voice reads me my notes. And a row of letters pays for my ears, but not for my songs.
 
 > 1 M: centre "C06b: payments for everybody" · "NACH (NPCI): credit = one to many · debit = many to one · replaced ECS" · "EDI: computer to computer documents" · "*99#: simple phones, Rs 5,000" · "MANI (RBI): says the denomination, not genuineness" · "e-RUPI (NPCI, Aug 2021): person + purpose, SMS / QR, no account, 10,000 · government 1 lakh, 1 year, banks issue" · "DigiLocker: resident, issuer, requestor · e-Sign"
 
-N075 · Again and again there was one name today. The buses belong to the Reserve Bank. But NACH, e-RUPI, RuPay, the switch of the machines? Who is this N-P-C-I, and to whom does it belong?
+N075 · Again and again there was one name today. NEFT and RTGS belong to the Reserve Bank. But NACH, e-RUPI, RuPay, the switch of the cash machines? Who is this N-P-C-I, and to whom does it belong?
 
 > 1 C: "Homework: who is NPCI, and what else has it made?"
 
