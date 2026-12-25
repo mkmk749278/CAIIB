@@ -1,6 +1,6 @@
 # A03 · "The Banking Regulation Act, the Twenty Twenty-Five Amendments, and SLR" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/7.5/9/8.5; r2 Gemini 2 7.5/8/9/8.5; r3 Gemini 5 8.5/8/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): third listen 8.5 / 8 / 9 / 9, points applied
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r3: 8.5 / 8 / 9 / 9 · Gemini 1 r4: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: A1.4 — Banking Regulation Act, 1949 (birth, scope, s. 2, s. 5A), Banking Laws (Amendment) Act, 2025 (substantial interest, 4 nominees, IEPF, PSB auditor pay), charges & NOCs (ss. 14, 14A, 49B, 49C, 50), and SLR (s. 24 ceiling, exclusions, default penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka (Anasuya, Mubina, Vikrant); see `story.md`. Case: Netravathi Mercantile Bank Limited, Thrissur (Salma, Ramnath, Irshad).
@@ -90,7 +90,7 @@ N019 · And if the RBI says no? Then you have ninety days to appeal to the Centr
 
 > 1 C: "s. 14A(3)-(4): Appeal against refusal to Central Govt within 90 days (not 30); decision final"
 
-N020 · Her third plan, the new name. Can we just write to the Registrar, as any company does? A bank first needs a letter from the RBI that it has no objection. It is the same when you change the Memorandum of the bank. Without that letter, nobody will even take up your application.
+N020 · Her third plan, the new name. Can we just write to the Registrar, as any company does? A bank first needs a no-objection certificate from the RBI. It is the same when you change the Memorandum of the bank. Without that letter, nobody will even take up your application.
 
 > 1 C: "s. 49B: Name change needs RBI written NOC · s. 49C: MoA alteration needs RBI written NOC"
 
@@ -98,7 +98,7 @@ N021 · So the RBI can say no to many things, says Vikrant. Suppose we have alre
 
 > 1 C: "s. 50: No right to compensation for compliance with statutory orders/directions (ss. 10, 12A, 16, 35A, 35B, 36, 43A, 45)"
 
-N022 · Let us sort Anasuya's papers. One loan is against the unpaid share money. The other is a floating charge over all assets. For which of them does it make sense to write to the RBI? And if the RBI refuses, how long is the door to the Government open?
+N022 · Let us sort Anasuya's papers. One loan is against the unpaid share money. The other is a floating charge over all assets. For which of them does it make sense to write to the RBI? And if the RBI refuses, how many days do you have to appeal to the Central Government?
 
 > 1 C: "Unpaid capital or floating charge: which one can the RBI certify? · Refused: days to appeal?" · H: 9 s
 
@@ -108,7 +108,7 @@ N023 · Only for the floating charge. For the unpaid capital, a letter is a wast
 
 ## The twenty twenty-five amendments: substantial interest, four nominees, IEPF, and auditors
 
-N024 · Do not be sad, says Mubina. This book also gives. Look, somebody has crossed out many lines here and written new ones. In twenty twenty-five Parliament changed this Act, and in things that you do every day at the counter. Your old notes are wrong there, Vikrant.
+N024 · Do not be sad, says Mubina. This book also gives something. Look, somebody has crossed out many lines here and written new ones. In twenty twenty-five Parliament changed this Act, and in things that you do every day at the counter. Your old notes are wrong there, Vikrant.
 
 > 1 C: "Banking Laws (Amendment) Act, 2025 (Act 16 of 2025)"
 
@@ -190,7 +190,7 @@ N043 · Per cent of what, asks Vikrant? Of what the bank owes in India. But not 
 
 > 1 C: "s. 18 & s. 24 Exclusions: paid-up capital, reserves, P&L credit, loans from RBI/Exim/NHB/NABARD/SIDBI/NaBFID (Sponsor Bank for RRBs)"
 
-N044 · And if the bank is short? You know this ladder already. In the first fortnight, the Bank Rate plus three per cent. If it is still short on the last day of the next fortnight, the Bank Rate plus five. Old books say alternate Friday there. That went away with the new calendar.
+N044 · And if the bank is short? You know this ladder already, from the cash reserve. In the first fortnight, the Bank Rate plus three per cent. If it is still short on the last day of the next fortnight, the Bank Rate plus five. Old books say alternate Friday there. That went away with the new calendar.
 
 > 1 C: "s. 24(4): 1st fortnight = Bank Rate + 3% · Next fortnight-end (eff. 15 Dec 2025) = Bank Rate + 5%"
 

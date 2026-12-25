@@ -1,6 +1,6 @@
 # A27 · "One Table for All: The Council of the Regulators" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8.5/9/8.5; r2 Gemini 4 9/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 9 / 8.5 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: A7.6 to A7.8 — Financial Stability and Development Council; its functions; its sub-committee. Closes Module A.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija, Seetharam); last class of the story; see `story_A.md`. Case: the Tungabhadra Gorge group, Sringeri (Shanta, Irfan).
@@ -14,7 +14,7 @@
 N001 · On the edge of an old newspaper there is a question from Seetharam. If there's a fire in all the houses at once, who talks to whom? Anasuya has cut it out and pinned it over the kettle.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Think of our lion, Simha Finance. Suppose he also had an insurance company, a mutual fund, and a pension business. Then the RBI sees one quarter of him. SEBI sees one, the insurance regulator one, the pension regulator one.
+N002 · Think of our lion, Simha Finance, but much bigger. Suppose he also had an insurance company, a mutual fund, and a pension business. Then the RBI sees one quarter of him. SEBI sees one, the insurance regulator one, the pension regulator one.
 > 1 S: a lion behind four windows, one part in each
 
 N003 · Each of them says, my part looks healthy. And all together he is sick. Who sees the whole lion?
@@ -59,7 +59,7 @@ N013 · They keep an eye on the very large groups, such as our lion with four bu
 N014 · They see to it that the regulators don't work against each other.
 > 3 C: "3. INTER-REGULATORY COORDINATION"
 
-N015 · And because the name also says development, they should make finance grow, so that more people have an account, and more people understand what they sign.
+N015 · And because the name also says development, they should bring finance to everybody, so that more people have an account, and more people understand what they sign.
 > 3 C: "4. Development of the sector · FINANCIAL LITERACY · FINANCIAL INCLUSION"
 
 N016 · And now comes what they don't do. Here the points are lost. They don't set the repo rate. That's for the six people of the Monetary Policy Committee.
@@ -89,7 +89,7 @@ N022 · Big table, the minister. Small table, the Governor. If you take only one
 N023 · Who else sits there? The heads of SEBI, of insurance, of pensions. The head of the insolvency board, and of the authority for GIFT City. And several secretaries of the Government, with its chief economic adviser.
 > 4 C: "Members: heads of SEBI, IRDAI, PFRDA, IBBI, IFSCA · secretaries (Finance, DEA, DFS, Revenue, MCA, MeitY) · CHIEF ECONOMIC ADVISER"
 
-N024 · And who writes the papers? This is the secretariat. For the small table, a department of the RBI. For the big one, the Department of Economic Affairs, in the Ministry of Finance.
+N024 · And who does the office work? This is the secretariat. For the small table, a department of the RBI. For the big one, the Department of Economic Affairs, in the Ministry of Finance.
 > 4 C: "SECRETARIAT: big table = Ministry of Finance (DEA) · small table = RBI, Financial Stability Department"
 
 N025 · Under the small table there are working groups. One helps the regulators with technical questions. One is for financial inclusion and literacy, and a deputy governor leads it. And one looks only at the large groups.
@@ -164,7 +164,7 @@ N045 · Wrong door. The Monetary Policy Committee decides that.
 
 ## Five over the kettle
 
-N046 · The water isn't boiling yet, so five short ones.
+N046 · The water isn't boiling yet, so five quick questions.
 > 7 S: a kettle, a paper pinned above it
 
 N047 · One. The council was set up in which year?

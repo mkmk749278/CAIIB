@@ -1,6 +1,6 @@
 # B14 · "How Much Must It Bring? Beta, CAPM and APT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9.5 / 9.5 / 9.5 · Gemini 5 r2: 8 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: B4.8, B4.9 — Capital asset pricing model; arbitrage pricing theory.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md` (safe 6 %, market 14 %; old business beta 1.0 → 14 %; pump line beta 1.3 → 16.4 %, IRR 17.2 %). Case: Ballalarayana Springs, Mudigere (Malathi, Yunus).
@@ -38,7 +38,7 @@ N007 · Premium times beta, plus six. What comes out?
 N008 · Sixteen point four per cent.
 > 2 B: "1.3 × 8 = 10.4 → + 6 = 16.4%"
 
-N009 · That's it already. The capital asset pricing model, C-A-P-M. Safe rate, plus beta times the premium.
+N009 · That's it already. The capital asset pricing model, C-A-P-M. The safe rate, plus beta times the market premium.
 > 2 C: "CAPM: E(R) = Rf + β × ( Rm − Rf )"
 
 N010 · In the nineteen sixties, three people found it, each for himself. Sharpe, Lintner and Mossin.
@@ -119,7 +119,7 @@ N032 · One point two two. Each with its weight.
 
 ## Too cheap or too dear
 
-N033 · Draw a line. Below, beta, ever more to the right. On the side, the return, ever higher. All fair shares sit on this line. It's called the security market line.
+N033 · Draw a graph. Along the bottom, beta. Up the side, the return. All fair shares sit on this line. It's called the security market line.
 > 5 B: "SECURITY MARKET LINE (SML): x = BETA · y = EXPECTED RETURN"
 
 N034 · Now a share must bring sixteen by this line. And you expect twenty from it. It sits above the line. Buy or sell?
@@ -134,7 +134,7 @@ N036 · And one below the line?
 N037 · Too expensive. Sell.
 > 5 C: "OVERVALUED → SELL"
 
-N038 · There's a second line that sounds nearly the same. The capital market line. It has the whole shaking below, the standard deviation, and only the best portfolios sit on it.
+N038 · There's a second line that sounds nearly the same. The capital market line. Along its bottom stands the total risk, the standard deviation, and only the best portfolios sit on it.
 > 5 C: "CAPITAL MARKET LINE (CML): x = STANDARD DEVIATION, total risk · only EFFICIENT portfolios"
 
 N039 · Security market line. Beta or standard deviation?
@@ -203,8 +203,8 @@ N056 · What does such a factor beta say? How strongly the share reacts to a sur
 N057 · Now a sum, and it came three times in this form. Safe rate three. Growth, sensitivity zero point six, premium four. Inflation, zero point eight, premium two.
 > 8 B: "Rf 3 · growth 0.6 × 4 = 2.4 · inflation 0.8 × 2 = 1.6"
 
-N058 · Gold, minus zero point seven, premium five. The stock market, one point three, premium nine. All four numbers are there now. Multiply each pair, and add everything up. What does the whole ask for?
-> 8 C: "Gold −0.7 × 5 · market 1.3 × 9 → total with 3 + 2.4 + 1.6?" · H: 26 s
+N058 · Gold, minus zero point seven, premium five. The stock market, one point three, premium nine. All four pairs are there now. Multiply each pair, add everything up, and add the safe rate. What return does the share ask for?
+> 8 C: "Gold −0.7 × 5 · market 1.3 × 9 → total with 3 + 2.4 + 1.6?" · H: 32 s
 
 N059 · Fifteen point two per cent.
 > 8 B: "3 + 2.4 + 1.6 − 3.5 + 11.7 = 15.2%"

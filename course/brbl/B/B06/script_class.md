@@ -35,7 +35,7 @@ N006 · Payable to order, or to bearer. All others aren't in it.
 N007 · And the exam loves the others. A fixed deposit receipt. A money order. A share certificate. And the favourite, which came four times, the bill of lading for goods on a ship.
 > 2 C: "✗ FIXED DEPOSIT RECEIPT · ✗ MONEY ORDER, postal order · ✗ SHARE CERTIFICATE · ✗ BILL OF LADING"
 
-N008 · Why isn't a bill of lading one? It passes from hand to hand, and whoever has it gets the goods. That's nearly the same. So people call it quasi-negotiable. Half a brother.
+N008 · Why isn't a bill of lading one? It passes from hand to hand, and whoever has it gets the goods. That's nearly the same. So people call it quasi-negotiable. Only half a brother.
 > 2 C: "BILL OF LADING: DOCUMENT OF TITLE TO GOODS · QUASI-NEGOTIABLE"
 
 N009 · But one thing it can't do. If a thief sells you a bill of lading, the goods aren't yours, however honest you were. He can't give what isn't his. A cheque can do more there. We'll see that in the next class.
@@ -83,7 +83,7 @@ N020 · What the words say. A figure is easily written wrong, a word isn't. Sect
 N021 · And sometimes one can't tell if a paper is a note or a bill. Then the holder may choose. And he must then stay with it. Section seventeen, ambiguous instruments.
 > 4 C: "s. 17, AMBIGUOUS INSTRUMENT: the HOLDER chooses note or bill, once and for all"
 
-N022 · There's a small ghost here. Twice, people were asked about section seventeen, sub-section two. It doesn't exist. Section seventeen is only one piece.
+N022 · There's a small ghost here. Twice, people were asked about section seventeen, sub-section two. It doesn't exist. Section seventeen has no parts at all.
 > 4 C: "✗ there is NO s. 17(2)"
 
 
@@ -170,7 +170,7 @@ N045 · A boy of sixteen has written a cheque and given it to Lobo. Have a guess
 N046 · No. It binds all the others who signed. Only not the boy.
 > 8 C: "s. 26: binds ALL parties EXCEPT the minor"
 
-N047 · And for these papers, the law believes many things until somebody proves the opposite. That something was given for it. That the date is right. That the stamp was there. And that whoever has it came by it honestly.
+N047 · And for these papers, the law presumes many things until somebody proves the opposite. That something was given for it. That the date is right. That the stamp was there. And that whoever has it came by it honestly.
 > 8 C: "s. 118, PRESUMPTIONS: CONSIDERATION · DATE · time of transfer · order of indorsements · STAMP · holder in due course"
 
 N048 · That there's enough money in the account, does the law believe that too?

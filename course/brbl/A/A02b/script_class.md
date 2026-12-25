@@ -1,6 +1,6 @@
 # A02b · "Bank notes, the reserves behind them, and the cash every bank must keep" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/9/9/9; r2 Gemini 4 7/8/9/8.5; r3 Gemini 3 9/9/9.5/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r2 7/8/9/8.5, r3 9/9/9.5/9, last point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r3: 9 / 9 / 9.5 / 9 · Gemini 1 r4: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: A1.3 — RBI Act, 1934 (ss. 2(aiv), 22, 22A, 23–29, 31, 33–34, 37–39, 42(1), 42(1A), 42(2), 42(3), 42(6), Second Schedule).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
@@ -73,7 +73,7 @@ N015 · The Government also has the last word on how a note looks: its design, i
 
 > 1 C: "s. 25: Central Govt approves design/form/material · s. 29: stamp duty exempt"
 
-N016 · Can a shopkeeper say no to this five-hundred-rupee note, asks Vikrant? For a debt, he cannot. Every bank note is legal tender all over India, and the Central Government stands guarantee for it.
+N016 · Can a shopkeeper say no to this five-hundred-rupee note, asks Vikrant? If it is to pay a debt, he cannot refuse it. Every bank note is legal tender all over India, and the Central Government stands guarantee for it.
 
 > 1 C: "s. 26(1): legal tender throughout India · guaranteed by Central Govt"
 
@@ -173,7 +173,7 @@ N039 · Three per cent of eighteen thousand crore is five hundred and forty cror
 
 > 1 C: "Way 1: 18,000 × 3% = ₹540 cr · 540 × 90% = ₹486 cr"
 
-N040 · Check it by another road. Ninety per cent of three is two point seven. And two point seven per cent of eighteen thousand crore is again four hundred and eighty-six crore.
+N040 · You can check it another way, too. Ninety per cent of three is two point seven. And two point seven per cent of eighteen thousand crore is again four hundred and eighty-six crore.
 
 > 1 C: "Way 2: 18,000 × 2.7% = ₹486 cr (matches)"
 
@@ -223,7 +223,7 @@ N051 · Now you, with your calculator. The same bank is short by the same fifty 
 
 > 1 C: "Next fortnight, short again by ₹50 cr, 15 days → rate? amount?" · H: 25 s
 
-N051a · The rate is now eleven point two five. The same sum gives about twenty-three lakh rupees. So the RBI pays nothing, and it charges a good deal.
+N051a · The rate is now eleven point two five. The same sum gives about twenty-three lakh rupees. So the RBI pays no interest, but it charges a good deal if you fall short.
 
 > 1 C: "Sum 2(b): 2nd fortnight = 11.25% → 50 × 11.25 × 15 ÷ (100 × 365) ≈ ₹23.12 lakh"
 

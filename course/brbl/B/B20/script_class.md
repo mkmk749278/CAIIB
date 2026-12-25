@@ -1,6 +1,6 @@
 # B20 · "Tell the Registrar: A Charge on a Company" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7/8.5/8; r2 Gemini 4 9/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 9 / 8.5 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9.5 / 9; their points mended
 - Syllabus: B7.1 to B7.5 — Registration and satisfaction of charges: definition, procedure, effect, non-registration, provisions of law.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Lobo (net mender, he), Babanna (deck hand, he); see `story_B.md`. Case: Tonse River Bank, Kemmannu (Lydia, Mahabala).
@@ -11,7 +11,7 @@
 
 ## A person made of paper
 
-N001 · D'Souza Sea Foods Private Limited, reads Nikhil. And where is this person? You're looking at the wrong thing, says Jacinta, and points at the paper. It was born on Tuesday.
+N001 · D'Souza Sea Foods Private Limited, reads Nikhil. And where is this person? You're looking at the wrong thing, says Jacinta, and points at the certificate. The company was born on Tuesday.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · A company has no face. If it owes three banks something, nobody can tell by looking at it.
@@ -65,7 +65,7 @@ N015 · Leelavathi takes the calendar off the nail. Let's say the company signs 
 N016 · Thirty days. This number alone was asked more than ten times.
 > 3 C: "30 DAYS from CREATION · normal fee"
 
-N017 · So until the fourth of April. If the company has slept, there are thirty more days, with a higher fee. And then again sixty, and then it really costs, by the size of the loan.
+N017 · So until the fourth of April. If the company has slept, there are thirty more days, with a higher fee. And then sixty more, but then it really costs, by the size of the loan.
 > 3 C: "+30 days: ADDITIONAL fee · +60 days: AD VALOREM fee"
 
 N018 · How many days altogether?
@@ -95,7 +95,7 @@ N025 · The company's. But the bank sleeps badly if the company sleeps. So after
 N026 · And if the loan is later raised from forty to sixty lakh?
 > 3 C: "Charge MODIFIED, limit raised → again?" · H: 5 s
 
-N027 · Then the same once more. In thirty days.
+N027 · That's a change of the charge, so you register it once more, within thirty days.
 > 3 C: "✓ MODIFICATION: s. 79, same 30 days"
 
 
@@ -146,7 +146,7 @@ N040 · Right at the back. As if it had no security. The liquidator simply doesn
 N041 · Is the loan itself gone then?
 > 5 C: "Is the DEBT void too?" · H: 5 s
 
-N042 · No. The debt remains. Only the security has become air.
+N042 · No. The debt remains. Only the security is void against the liquidator.
 > 5 C: "✗ s. 77(4): the DEBT stays valid"
 
 N043 · If one registers late, but still within the hundred and twenty days? And in between another bank got a right on the store. Who comes first?
@@ -251,7 +251,7 @@ N072 · Yes. After thirty days, and at his cost.
 
 ## Six leaves of the calendar
 
-N073 · Leelavathi tears six leaves off the calendar.
+N073 · Leelavathi tears six leaves off the calendar, one for each quick question.
 > 9 S: six calendar leaves
 
 N074 · One. To create a charge, normally how long?

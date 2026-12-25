@@ -1,6 +1,6 @@
 # C01 · "What Is It Worth?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 6.5/8/9/8.5; r2 Gemini 4 8/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 8 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 8 / 9 / 9 · Gemini 1 r3: 8 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: C1.1 — Approaches to corporate valuation: what value means, the three approaches (IVS), bases of value, fair value, economic value added.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md` (one set of numbers).
@@ -33,7 +33,7 @@ N005 · Akash has the balance sheet with him. Here, he says, share capital and r
 N006 · Padmini knocks on the wall. What did you pay for this ground, Rohini? Eleven lakh, she says. In nineteen ninety-four.
 > 2 S: a hand knocking on an old factory wall
 
-N007 · The book remembers what one once paid. The buyer asks what will come. Which of the two looks forward?
+N007 · The book value remembers what somebody once paid. The market value asks what will come. Which of the two looks forward?
 > 2 C: "BOOK value: historical cost, looks BACK · MARKET value → ?" · H: 5 s
 
 N008 · Market value. It's made of what people expect for the future. Some books call it economic value.
@@ -210,7 +210,7 @@ N059 · Then the market. Similar firms are sold at eight times their operating p
 N060 · Six hundred for the owners.
 > 7 B: "800 − 200 = 600"
 
-N061 · Then income. Next year seventy-two of cash for the whole firm, growing four per cent for ever. One wants twelve per cent. So seventy-two, divided by twelve less four per cent, and then the same two hundred of debt come off. What are the shares worth?
+N061 · Then income. Next year seventy-two of cash for the whole firm, growing four per cent for ever. One wants twelve per cent. So seventy-two, divided by twelve per cent less four per cent. And then the same two hundred of debt come off. What are the shares worth?
 > 7 C: "INCOME: 72 ÷ ( 12% − 4% ) − net debt 200 = ?" · H: 18 s
 
 N062 · Nine hundred, less two hundred. Seven hundred.
@@ -252,7 +252,7 @@ N072 · Which one is different from the other two, and why?
 N073 · Stock and debt. It's the only one that takes market values.
 > 8 C: "STOCK AND DEBT: market values · the other two: book values"
 
-N074 · And a small one, turned round, it came in an old paper. Something brings eighteen lakh a year, and that's twelve per cent of what it cost. The cost?
+N074 · And a small one, backwards, from an old paper. Something brings eighteen lakh a year, and that's twelve per cent of what it cost. The cost?
 > 8 C: "Yield ₹18 lakh · return on investment 12% → COST = 18 ÷ 0.12 = ?" · H: 8 s
 
 N075 · A hundred and fifty lakh. Divide, don't multiply.
@@ -270,7 +270,7 @@ N077 · Good, says Padmini. But your own money in there also wants a wage. Forty
 N078 · Four point eight crore.
 > 9 B: "₹4.80 crore = CAPITAL CHARGE"
 
-N079 · And what does the firm earn from its work, after tax, before interest? Eight crore, less a quarter. How much is that?
+N079 · And what does the firm earn from its work, after tax, before interest? We call it NOPAT. Eight crore, less a quarter. How much is that?
 > 9 C: "EBIT 8 × ( 1 − 25% ) = ?" · H: 6 s
 
 N080 · Six.
@@ -330,7 +330,7 @@ N096 · Investment value.
 
 ## Six cashews
 
-N097 · Six nuts out of the bowl.
+N097 · Six nuts out of the bowl, six quick questions.
 > 11 S: six cashews on a table
 
 N098 · One. Market, income, cost. Today's number in the standards?

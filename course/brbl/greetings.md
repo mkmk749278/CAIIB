@@ -101,3 +101,4 @@
 | C28 | The slip's been folded so often that it's nearly in four pieces.… | From twenty twenty-four. | Hattiyur Bank (Basheer, Mumtaz) |
 | C28b | On the front there's a temple. On the back, in the uncle's… | How are we to remember all that? | Gurmitkal Bank (Lalitamma, Joseph) |
 | C29 | Savitri takes a hammer. She never explains anything with a hammer otherwise.… | From the income tax office, says Imran. | Alampur Bank (Vittal, Sakina): 2016 + 3 / 12 / 30 = 2019 / 2028 / 2046 |
+| D09b | Your sacks, says the trader on the telephone. Bad luck. Twenty sacks… | Then he says, you should've looked. | Ballari generator (Nandini, Suresh) |
