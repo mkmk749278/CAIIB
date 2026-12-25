@@ -1,0 +1,150 @@
+<title>C19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Folded twice + Between the two slips + The man who doesn't run the shop + Three papers before the big one + Who pays for the old sins? + Shares or things? + Notes, shares, or a bit of both + Whose permission? + Case: Shalmala Boxes + Six glasses of water + Unfolded (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Before they begin, Padmini gives each of the two a slip of paper. Write down where you get up and leave, she says. Don't show it to anybody. Rohini writes a number and folds the paper twice. Nazeer writes one, crosses it out, and writes another. Today we're sitting at the table. Who sits there besides the two? Which papers are signed first? How does one pay, and whom must one ask in India before it counts? The taxes come the next time. On Rohini's slip there's sixty crore. That's what the firm's worth without him. On Nazeer's there's seventy-six, sixty and the synergy, less the costs. Where can they agree? Anywhere between. Sixteen crore of room. It's called the zone of possible agreement. And if Rohini had put eighty on her slip? Then one can talk as long as one likes. There's no room. Do the two divide the sixteen in the middle? Not by themselves. If a second buyer rings the bell tomorrow, who gets more of it? The seller. Her best friend at this table is a second bidder. At big tables there's also an investment banker. He finds the buyer or the seller. He says whether the price is fair. He gets the money, and fills in the forms. In three papers, one had to say what he does not do. Guess. Does he defend the firm against a hostile bid, or does he run the firm day by day? The daily work. That's never his. Nazeer wants to see the list of customers. What does Rohini make him sign before that? A promise to keep his mouth shut. The non-disclosure agreement. Then comes a sheet with a price on it, and with the plan for the next weeks. The letter of intent. Can Rohini go to court with this price? No. The price in it is only a wish until everything's been checked. But two sentences on the same sheet do bind. To keep silent. And for sixty days, to talk to nobody else. This last one is called no-shop. And if she's allowed to look for a better one for thirty days, what's it called then? Go-shop. Then he looks at everything, that's due diligence. And only then the big contract. If Rohini runs away after all to somebody else, she pays him something for his trouble. Which clause is that? The break-up fee. And if the roasting hall burns down between signing and paying? May Nazeer get out? Yes, by a clause about bad surprises, material adverse change. It counts for a disaster at Kudla. And if all food shares fall, everywhere? Then normally not. That's weather, not fire. A firm that's being bought receives a letter. The pollution office wants to close the plant because of its waste water. A whole case asked, what's the use of settling beforehand who bears which risk? So that one doesn't fight about it afterwards. Both know from the start who pays. It works like this. Rohini declares, there's no court case that I haven't told you about. And if one does turn up, I pay for it. The first is a warranty. The second? Indemnity. And so that the money's there, a part of the price sits in a blocked escrow account for a year or two. She told him about the leaking roof beforehand, in writing. Can he claim money for it later? No. What's been said is in the price. And how does one fix the price itself? Either one counts again on the last day, how much cash and how much debt is there. Or one takes the closed books of March, and doesn't touch the price any more. Which is called a locked box? The second. The box is locked. The seller likes that, because she knows what she gets. Now the two are really pulling in different directions. Rohini wants to sell her shares. Nazeer would rather have the machines and the land. In which of the two do all the old debts and court cases come along? In the share sale. The firm stays the same, it only gets another owner. So why does he want the machines all the same? He pays sixty for them, and in the books they stand at forty. He can write off that higher cost through depreciation, and that saves tax. But selling them at a profit is also taxed. Who pays that tax? Kudla. Twenty crore of gain, and a quarter of it is tax. Five crore, today. And what does Nazeer save? In the end the same five crore. But slowly, year by year, because he writes off only fifteen per cent of the rest each year, and money costs ten. There's a short way to today's value. Fifteen, divided by fifteen plus ten. That part of the five crore. How much is it? Three crore. So she pays five, and he saves only three. So is an asset sale good for the two of them together? No, they lose two. Better a share sale, and he pays a little less for it. And in what would she like to be paid? In cash, all at once, she's got everything safely. What does she pay at once then? Tax on the gain. With shares in a proper merger she pays only when she sells them later. But she carries the risk of Malnad. Three cases put the same question. What's mostly best for the seller, who wants some cash, but not all the tax at once? A part in cash, a part in shares. And now a small trap. They've agreed on zero point seven of his shares for each of hers. That's fixed. Three months later his share falls from a hundred to eighty. Who takes the hit? She does. Seven tenths of eighty, that's fifty-six instead of seventy. And if it had been agreed, shares worth seventy rupees, whatever the price? Then he. He has to give more shares. Seventy by eighty, that's nearly nine tenths. Now they'd agree. But this is India, and there's a whole row of offices. One Act stands above all mergers, the one with the tribunal. Which Act is it? The Companies Act. Its tribunal, the NCLT, sanctions the scheme. Then the old firm's gone, without a winding up, and everybody's bound by it. But if the question says, in the securities market? Then the answer changes. Which Act is it then? The SEBI Act of nineteen ninety-two. The takeover regulations hang on it. In the exam, watch for the words, in the securities market. A listed firm like Malnad would like to go to the tribunal with its scheme. Where must it knock before? At the stock exchange. It gives a no-objection letter, and only then does the tribunal door open. Then the Competition Commission. May one marry first, and tell it afterwards? No, before. Whoever's too fast pays a penalty, gun-jumping. Small targets are free of it. Assets up to four hundred fifty crore, or sales up to one thousand two hundred fifty. But a small firm can have a huge price, think of an app. So above two thousand crore, the deal value itself counts, if the firm does big business in India. Now a target with three hundred crore of assets, sold for two thousand four hundred. Must one ask? Yes. That's called the deal value threshold. The Commission had two hundred ten days in the old book. Now it's one hundred fifty. And if it says nothing at all in the first thirty? Then it counts as agreed. And if a foreigner's involved, there's FEMA. Rohini sells to a firm in Dubai. Fair value is seventy. May she sell at sixty? No. When we sell, fair value is the floor. When we buy from a foreigner, it's the ceiling. India mustn't get too little, and mustn't pay too much. And if two banks merge of their own will? The RBI, by section forty-four A of the Banking Regulation Act. For other firms, the tribunal. All these laws stand side by side. Does the yes of the Competition Commission replace the order of the tribunal? No. Each authority gives its own yes. Five marks from Banavasi. A listed paper mill, led by Eliyas, wants to merge with Shalmala Boxes. Shakila owns it. She's just received a letter about the boiler, too much smoke. She'd like some cash now, but not the whole tax this year. Question one. Shakila would never go below forty crore. Eliyas at most goes up to thirty-six. Is there a deal? No. There's no room between them. Question two. She lowers it to thirty-four. Which clause protects him from the boiler? An indemnity for exactly this risk, with a part of the price in escrow. Question three. What's the best way of paying for Shakila? Part cash, part shares. Question four. The mill is listed. What does it need before it goes to the tribunal? The letter from the stock exchange. Question five. They agree on a fixed ratio of one half. The mill's share falls from eighty to seventy. How much does Shakila lose for each of her shares? Five rupees. Forty becomes thirty-five. At the table there are six glasses of water. One question for each. One. Is the price in the letter of intent binding? No. Two. What does an investment banker never do? Run the firm from day to day. Three. In which sale do the hidden debts travel along? In the share sale. Four. The Act for takeovers in the securities market? The SEBI Act. Five. How long may the Competition Commission take in all? One hundred fifty days. Six. A foreigner sells to an Indian. Is fair value floor or ceiling? Ceiling. Put your pencil down. Walk round the table once. Which papers, in which order? Which three ways of paying? And which offices? First silence, then the intent. Then one looks closely, and only then comes the big contract. One pays in cash, in shares or in both. And the offices are the tribunal and the stock exchange. Then the competition office and FEMA. And for banks, the RBI. Next time you haggle at the market, write down beforehand, on a slip, where you get up and leave. And stick to it. In the end Padmini unfolds the two papers and lays them side by side. Under Rohini's sixty there's a second line in small letters. Three hundred people, three years. Nazeer reads it twice. Agreed, he says, and gives her his hand. Seventy crore. Then he turns to Akash. And how much of that does the tax office get?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# B08 · "The Newer Nought: Who Is Bound, and What a Change Does" · CLASS EDITION (r1, with cue sheet)
+# B08 · "The Newer Nought: Who Is Bound, and What a Change Does" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B2.3, B2.5, B2.6 — Negotiable Instruments Act: parties and their liability; material alteration; protection of the paying banker.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Shirva Garden Bank, Shirva (Celine, Umesh).
@@ -173,7 +173,7 @@ N046 · The crossing. Whoever makes it safer is allowed to.
 N047 · But to wipe away a crossing, that is one.
 > 8 C: "✗ REMOVING a crossing = material alteration"
 
-N048 · And the empty, stamped paper? If somebody writes more into it than was agreed, only a holder in due course gets the whole amount. All others only what was meant.
+N048 · And the empty, stamped paper, called an inchoate instrument? If somebody writes more into it than was agreed, only a holder in due course gets the whole amount. All others only what was meant.
 > 8 C: "INCHOATE (s. 20): holder in due course → full, up to the stamp · others → only the INTENDED amount"
 
 

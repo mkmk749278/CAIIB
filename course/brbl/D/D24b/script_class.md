@@ -1,0 +1,337 @@
+# D24b · "Not One Single Meeting" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: D22.9 to D22.12 — directors: pay, key managerial personnel, qualification shares, number of directorships, disqualification, vacation, resignation, removal, duties.
+- Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
+- Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Mrs. Fernandes (she); Mr. Pinto (he); Tengina Foods Ltd; see `story_D.md` and `D_status.md`.
+- Figures: 12 months without any meeting; 20 companies, 10 public; pay 11 % of net profit, one MD 5 %; 6 months' prison, 7 years for life; resignation later date. Net profit ₹4 crore → 11 % = ₹44 lakh, 5 % = ₹20 lakh. Case: Hosanagara mats ( Suma, Dev ).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## The book of attendance
+
+N001 · Mrs. Fernandes is back from Toronto, and the first thing she does is open the attendance book. January, no Pinto. April, no Pinto. July, October.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
+
+N002 · But he always excused himself, says Raghu. Very politely.
+> 1 S: an open attendance book with one empty column
+
+N003 · Excused or not, she says. Is he still a director at all? Today it's about the way out. Some doors open by themselves, and nobody pushes. For others the members push.
+> 1 C: "OFFICE lost BY ITSELF? · RESIGNS? · REMOVED? · what may he EARN? · how MANY companies?"
+
+
+## Twelve months
+
+N004 · Somebody misses three of four meetings in a year. Is he out?
+> 2 C: "misses 3 of 4 board meetings in 12 MONTHS → out?" · H: 4 s
+
+N005 · No.
+> 2 C: "✗"
+
+N006 · And if he misses all of them, for twelve months?
+> 2 C: "misses ALL for 12 MONTHS → ?" · H: 3 s
+
+N007 · Then his chair's empty, by itself.
+> 2 C: "✓ office VACANT automatically ( section 167 )"
+
+N008 · And Mr. Pinto had excused himself each time, and the board had said, that's fine.
+> 2 C: "with LEAVE of absence each time → saved?" · H: 4 s
+
+N009 · It doesn't save him. With leave or without.
+> 2 C: "✗ with or WITHOUT leave"
+
+N010 · So is Mr. Pinto still a director?
+> 2 C: "MR. PINTO, absent from ALL for a year, excused → director?" · H: 3 s
+
+N011 · No.
+> 2 C: "✗"
+
+
+## The other doors that open by themselves
+
+N012 · Mr. Sadashiva counts out more. A director sits in a meeting and votes on a contract with his own brother, and says nothing about it.
+> 3 C: "hides his INTEREST in a contract, or votes on it → office VACANT"
+
+N013 · A director's sentenced to prison. From how many months on is his chair gone?
+> 3 C: "sentenced to prison for ? months or more → office VACANT" · H: 4 s
+
+N014 · Six.
+> 3 C: "6 MONTHS"
+
+N015 · He appeals against it. At once gone, or does he have some time?
+> 3 C: "appeals → out at once or after ?" · H: 4 s
+
+N016 · Thirty days, and longer if he's appealed.
+> 3 C: "✗ not for 30 DAYS, or while the appeal runs"
+
+N017 · And he's got his chair here only because he works in the mother company, and there he's dismissed?
+> 3 C: "director because of his JOB in the holding company, loses the job → ?" · H: 4 s
+
+N018 · Then this chair's gone, too.
+> 3 C: "also VACANT"
+
+
+## Who can't become one at all?
+
+N019 · Some people can't be appointed at all. You know a few. Of unsound mind. An insolvent who isn't discharged yet.
+> 4 C: "DISQUALIFIED ( section 164 ): UNSOUND mind · undischarged INSOLVENT"
+
+N020 · One was in prison for six months or more. For how many years after that is he shut out?
+> 4 C: "prison 6 MONTHS or more → barred for ? years after it" · H: 4 s
+
+N021 · Five.
+> 4 C: "5 YEARS"
+
+N022 · And if it was seven years of prison, or longer?
+> 4 C: "prison 7 YEARS or more → barred for ?" · H: 3 s
+
+N023 · For life.
+> 4 C: "for LIFE"
+
+N024 · Then there's a door that hits honest people as well. Their company hasn't handed in its accounts. For how many years in a row?
+> 4 C: "his company files no ACCOUNTS or RETURNS for ? years in a row" · H: 4 s
+
+N025 · Three.
+> 4 C: "3 YEARS running"
+
+N026 · Or it's owed its depositors money for one year, or its debentures, or a dividend that was declared.
+> 4 C: "or defaults 1 YEAR on DEPOSITS · DEBENTURES · declared DIVIDEND"
+
+N027 · Then all its directors are barred for how long?
+> 4 C: "→ its directors barred for ?" · H: 3 s
+
+N028 · Five years.
+> 4 C: "5 YEARS"
+
+N029 · And they lose their chairs in the other companies, but not in this one. Why? Because somebody's got to clean it up.
+> 4 C: "lose their seats in the OTHER companies, not in the one in default"
+
+
+## Must he own shares?
+
+N030 · Must a director own shares of the company?
+> 5 C: "must a DIRECTOR hold SHARES?" · H: 3 s
+
+N031 · Not by the Act of today.
+> 5 C: "✗ no QUALIFICATION SHARES in the 2013 Act"
+
+N032 · In the old Act he had two months to buy some. When does he need them today?
+> 5 C: "needed only if ?" · H: 4 s
+
+N033 · Only if the articles ask for it.
+> 5 C: "the ARTICLES say so"
+
+
+## How many chairs at once?
+
+N034 · Mrs. Fernandes is popular. Eighteen companies have asked her already. How many may she take, at the most?
+> 6 C: "one person: director in at most ? companies" · H: 4 s
+
+N035 · Twenty.
+> 6 C: "20 ( section 165 )"
+
+N036 · And of these how many public ones?
+> 6 C: "of these PUBLIC at most ?" · H: 3 s
+
+N037 · Ten.
+> 6 C: "10"
+
+N038 · Private daughters of public companies, do they count as public here?
+> 6 C: "PRIVATE subsidiary of a PUBLIC company → counts as ?" · H: 4 s
+
+N039 · As public.
+> 6 C: "PUBLIC"
+
+N040 · She's got nine public ones, and eight private ones. One of these is the daughter of a public one. May she take one more public one?
+> 6 B: "9 + 1 = ? PUBLIC → one more?" · H: 7 s
+
+N041 · Ten already. No.
+> 6 B: "10 ✗ full"
+
+N042 · Do stand-in chairs count, too?
+> 6 C: "ALTERNATE seats count?" · H: 3 s
+
+N043 · Yes.
+> 6 C: "✓"
+
+N044 · Members may set a smaller number for their own directors. By which resolution?
+> 6 C: "members fix a SMALLER number → by ?" · H: 3 s
+
+N045 · A special one.
+> 6 C: "SPECIAL RESOLUTION"
+
+
+## What may he earn?
+
+N046 · A public company makes a net profit of four crore. For all its leaders together it may pay at the most eleven per cent. How much is that?
+> 7 B: "4,00,00,000 × 11 % = ?" · H: 8 s
+
+N047 · Forty-four lakh.
+> 7 B: "₹44 LAKH · all managers together"
+
+N048 · And Raghu alone, as the only managing director? Five per cent.
+> 7 B: "4,00,00,000 × 5 % = ?" · H: 7 s
+
+N049 · Twenty lakh.
+> 7 B: "₹20 LAKH · ONE managing director 5 %, several 10 %"
+
+N050 · And all those who only come to the meetings, together? One per cent, if there's a managing director.
+> 7 C: "NON-EXECUTIVE directors together 1 % · 3 % if there's no managing director"
+
+N051 · Is the fee for a meeting inside that?
+> 7 C: "SITTING FEES inside these limits?" · H: 3 s
+
+N052 · No, it comes on top.
+> 7 C: "✗ outside"
+
+N053 · Who counts as key people? The managing director or chief executive, the company secretary, and the one who looks after the money.
+> 7 C: "KEY MANAGERIAL PERSONNEL: MD or CEO · COMPANY SECRETARY · CFO"
+
+
+## I'm going. You're going.
+
+N054 · A director writes on the second of June, I'm resigning on the first. The letter arrives on the sixth. Since when's he out?
+> 8 C: "RESIGNATION: date in the letter 1 JUNE, received 6 JUNE → out from ?" · H: 5 s
+
+N055 · Since the sixth. The later of the two dates counts.
+> 8 C: "the LATER: 6 JUNE ( section 168 )"
+
+N056 · And what was done wrong while he was there, does it follow him?
+> 8 C: "offences during his time → still liable?" · H: 3 s
+
+N057 · Yes.
+> 8 C: "✓"
+
+N058 · And now the members want to throw one out before his time's over. Which resolution's enough? This surprises people.
+> 8 C: "REMOVE a director early ( section 169 ) → which resolution?" · H: 4 s
+
+N059 · An ordinary one. More than half.
+> 8 C: "ORDINARY RESOLUTION"
+
+N060 · But it has to be announced beforehand in a special way, and he has to be heard.
+> 8 C: "+ SPECIAL NOTICE + he must be HEARD"
+
+N061 · Can they put him back in on the same day as a gap filler?
+> 8 C: "removed one re-appointed by the board → allowed?" · H: 3 s
+
+N062 · No.
+> 8 C: "✗"
+
+N063 · And whom can't they throw out like this? The one whom the Tribunal put there.
+> 8 C: "✗ can't remove: director appointed by the TRIBUNAL · by proportional vote"
+
+
+## What he owes
+
+N064 · What does a director owe the company, as long as he's there? He keeps to the articles. He's honest, careful, and he decides for himself.
+> 9 C: "DUTIES ( section 166 ): by the ARTICLES · GOOD FAITH · CARE and SKILL · INDEPENDENT judgment"
+
+N065 · Whom does he have to think of? Only of the shareholders?
+> 9 C: "thinks only of SHAREHOLDERS?" · H: 4 s
+
+N066 · Of the workers, the town and the environment as well.
+> 9 C: "✗ also EMPLOYEES · COMMUNITY · ENVIRONMENT"
+
+N067 · He's made a lakh for himself out of his chair. What happens?
+> 9 C: "UNDUE GAIN of ₹1 LAKH → ?" · H: 3 s
+
+N068 · He gives as much to the company.
+> 9 C: "pays an EQUAL sum to the company"
+
+N069 · And may he hand his chair on to his son?
+> 9 C: "ASSIGN his office to another → ?" · H: 3 s
+
+N070 · Never. That's void.
+> 9 C: "✗ VOID"
+
+
+## Mats in Hosanagara
+
+N071 · A case, five marks. In Hosanagara, a public company weaves mats. Suma and Dev are two of its directors.
+> 10 C: "HOSANAGARA: PUBLIC company, MATS · directors SUMA, DEV"
+
+N072 · One. Suma's missed all the meetings for thirteen months, with leave.
+> 10 C: "Q1. = ?" · H: 4 s
+
+N073 · Her chair's empty.
+> 10 C: "VACANT"
+
+N074 · Two. Dev was in prison for eight months, and came out two years ago. Can he be appointed?
+> 10 C: "Q2. = ?" · H: 4 s
+
+N075 · No. Three more years to go.
+> 10 C: "✗ 5 YEARS after release"
+
+N076 · Three. The members want to remove one. Fifty-five per cent are for it.
+> 10 C: "Q3. enough?" · H: 4 s
+
+N077 · Yes.
+> 10 C: "✓ ORDINARY"
+
+N078 · Four. A net profit of one crore. The most for the only managing director?
+> 10 B: "Q4. 1,00,00,000 × 5 % = ?" · H: 6 s
+
+N079 · Five lakh.
+> 10 B: "₹5 LAKH"
+
+N080 · Five. A new one owns no shares. The articles don't say anything.
+> 10 C: "Q5. = ?" · H: 4 s
+
+N081 · That's all right.
+> 10 C: "✓"
+
+
+## The quick round
+
+N082 · Six short ones. One. The most companies for one director?
+> 11 C: "Q1. = ?" · H: 3 s
+
+N083 · Twenty.
+> 11 C: "20"
+
+N084 · Two. The pay of all the managers together, at the most?
+> 11 C: "Q2. = ?" · H: 3 s
+
+N085 · Eleven per cent.
+> 11 C: "11 %"
+
+N086 · Three. No accounts for three years. Barred for?
+> 11 C: "Q3. = ?" · H: 3 s
+
+N087 · Five years.
+> 11 C: "5 YEARS"
+
+N088 · Four. A resignation counts from which date?
+> 11 C: "Q4. = ?" · H: 3 s
+
+N089 · The later one.
+> 11 C: "LATER"
+
+N090 · Five. Prison from which length on empties the chair?
+> 11 C: "Q5. = ?" · H: 3 s
+
+N091 · Six months.
+> 11 C: "6 MONTHS"
+
+N092 · Six. Is it compulsory to hold qualification shares?
+> 11 C: "Q6. = ?" · H: 3 s
+
+N093 · No.
+> 11 C: "✗"
+
+
+## Mr. Pinto's chair
+
+N094 · Mr. Pinto isn't angry. I like biscuits, he says, and not meetings. Tell me how a chair gets empty by itself, who can't have one, the two numbers for companies, and how the members throw one out.
+> 12 C: "EMPTY by itself? · BARRED? · 20 / 10? · REMOVE how? · PAY?" · H: 24 s
+
+N095 · No meeting for a year, a hidden interest, six months in prison. Barred are the insolvent, and those whose company didn't file for three years. Twenty and ten. And an ordinary resolution, once he's been heard.
+> 12 M: "VACANT ( 167 ): all meetings missed 12 months, even with leave · hidden interest · prison 6 months | BARRED ( 164 ): unsound, insolvent · prison: 5 years, 7 years+ = life · company: 3 years no returns or 1 year default → 5 years | NUMBER ( 165 ): 20, public 10 | PAY: all 11 %, one MD 5 %, others 1 % | RESIGN: later date · REMOVE ( 169 ): ordinary + special notice + heard | no qualification shares"
+
+N096 · How many meetings did you miss last year, in your branch or your club? Would your chair be empty?
+> 12 C: "Your task: count YOUR missed meetings in 12 months"
+
+N097 · Raghu wants to sell the old shed with the ovens, and take five crore from Priyanka's bank. The board says yes, all of them, in ten minutes. And Mrs. Fernandes asks, may we do that at all, just the five of us?
+> 12 C: "Next time: what the board may NOT do alone"

@@ -71,3 +71,7 @@
 | C16b | Akash's sister has bought a flat. Eighty lakh. Twenty of it was… | And if I don't buy Kudla at all, he says, but we only do… | Hosagunda Resorts (Roshan, Hegga) |
 | C17 | Every Tuesday, a lorry from Malnad drives from Shivamogga to the coast,… | That one's been losing money for six years. | Ramtirtha Pumps (Gulabi, Terence) |
 | C20 | The accountant is called Narahari. He's sixty-one, and he's never thrown away… | On Monday he's starting somewhere else in the bank, and there they talk about… | Bedti Diagnostics (Kattale Motors not used), people Zubeida, Cletus |
+| B02b | Dattatreya has cleaned out a drawer, and he found a paper from… | Today there is one for almost everything. | Jogimatti Cables, Chitradurga (Roopa, Fayaz) |
+| C19 | Before they begin, Padmini gives each of the two a slip of… | And how much of that does the tax office get? | Shalmala Boxes (Shakila, Eliyas) |
+| C10 | It was on the bus to Kinnigoli, says Rohini. Raining, no seat.… | In the fourth, the chairs. | Kuppalli Coffee (Leena, Hanumanth) |
+| C18 | The spice mill in Sirsi was bought by the old grocer himself,… | She's got her pencil ready already. | Sahasralinga Group (Fathima Bi, Digambar) |

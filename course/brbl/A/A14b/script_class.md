@@ -1,6 +1,6 @@
-# A14b · "Two Bags and No Smile: The Auditor" · CLASS EDITION (r1, with cue sheet)
+# A14b · "Two Bags and No Smile: The Auditor" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 7)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 / 9 (r3), their points mended
 - Syllabus: A4.2, A4.5 — Audit of banks; special audit.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant) and the auditor, Mrs. D'Souza; see `story_A.md`. Case: Pushpagiri Commercial Bank, Somwarpet (Chandrika, Lokesh).
@@ -119,7 +119,7 @@ N031 · Vikrant has a clever question. And who looks into the books of the RBI i
 N032 · The Government chooses at least two auditors, for one year at a time. And it can also send the Comptroller and Auditor General.
 > 5 C: "RBI's own auditors: appointed by the CENTRAL GOVERNMENT, at least 2, up to 1 year (s. 50) · may appoint the C&AG as special auditor (s. 51)"
 
-N033 · And the auditor of a finance company must do one thing without being asked. He looks whether the company has sent its papers on the deposits to the RBI. If not, he tells the RBI himself.
+N033 · One small extra point on finance companies: their auditor must do one thing without being asked. He looks whether the company has sent its papers on the deposits to the RBI. If not, he tells the RBI himself.
 > 5 C: "s. 45MA: NBFC auditor must check the deposit returns, and REPORT to RBI if they were not sent"
 
 

@@ -1,0 +1,150 @@
+<title>C05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The red line + Without a judge + Mister Shivappa calls a lawyer + Which bank is a bank? + Not every finance company + Two roads at once + Case: Gangavathi Paddy Bank + Six keys + Look at the ceiling (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "The yellow line in Imran's list has turned red. For three months, nothing's come from Krishna Rice Mills. The loan is four crore. Imran already has his bag over his shoulder. I'm going to the mill now, he says, and I'll lock it. With what, asks Savitri. With a padlock, says Imran. She pushes a thin book across to him. With this, or not at all. It has a long name, and we say it like a word. SARFAESI. In some papers there were ten to fifteen questions about it. We'll need six classes for it, one after another. Today only two questions. Why does this law exist, and who may use it? Because not everyone who's lent money may do that. A bank has lent money and gets nothing back. In the old days it had to go to a court. That took ten years, sometimes twenty. In the meantime, the machines were rusting. Two committees of a man named Narasimham said, this can't go on. A third committee, under Andhyarujina, wrote down how. What's new in this law, in one sentence? Without a court. The bank may take the security itself, and sell it. But by exact steps, and each one has its paper. The long name consists of three pieces. Turning loans into tradeable papers and selling them, that's securitisation. To put sick loans in order, reconstruction. And the third piece, that's the one with the mill. What does the bank do with the security? It enforces it. Enforcement of security interest. In twenty sixteen a fourth thing was added, a central register, so that nobody can pledge the same house twice. And from when does the law count? Here the examiner has laid out two dates. In June two thousand two there was an ordinance, on the twenty-first. In December the President signed the Act. Which day counts? The twenty-first of June. The law reaches back to that day. Shivappa, whose mill it is, has heard about it, and he's angry. A bank that's its own judge? That can't be allowed. It isn't a stupid thought. In two thousand four, a company went to the Supreme Court with just this question. Mardia Chemicals. This case was asked eight times. What do you think, did the law fall, or did it stay? It stayed. Only one piece was cut out. The borrower was allowed to complain to the tribunal, but first he had to deposit seventy-five per cent, three quarters of what the bank asked for. With Shivappa's four crore, how much would that be? Three crore. A man who can't pay an instalment should put down three crore, only to be heard. The court said, that's oppressive. It's against equality before the law. Which article of the Constitution is that? Article fourteen. So which section was struck down? Not the whole Act. Only seventeen, two. And today? How much does he deposit before the tribunal hears him the first time? Nothing. Only one floor higher, at the appellate tribunal, the DRAT, does he have to make a deposit. Half the debt. The tribunal there can lower it, but not below a quarter. With four crore, that's how much, half and a quarter? Two crore, or at least one. So keep three numbers apart. Seventy-five is dead. Fifty and twenty-five are alive, but upstairs. And the court said one more thing. If the borrower answers a notice, the bank has to do what with his letter? Read it, think about it, and write back with its reasons if it says no. May he go straight to the tribunal with this answer? No. Only when the bank really does something. You'll see that next time. Now for the second question. Who may use the book? Savitri draws a circle. Inside there's every banking company, the nationalised banks, the State Bank. That's easy. And now one that was asked five times. A small rural bank, a Gramin bank, may it too? Yes. It isn't named in the Act itself, though. The Central Government brought it in by a notification, in two thousand seven. And the co-operative banks? People argued about them for a long time. In twenty twenty, five judges of the Supreme Court gave the answer. What was the answer, in or out? In. They may too. That judgment's called Pandurang Ganpati Chaugule. Remember how the Gramin banks came in. So if one more kind of bank is to join them, who decides, the RBI or the Central Government? The Central Government. And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, and two from abroad. One belongs to the World Bank, IFC. The other was added in two thousand three, and it sits in Manila. Which bank is that? The Asian Development Bank. And the finance companies, the NBFCs? Every one of them that's registered with the RBI? No. Only those which the government has named. And they need a certain size. A hundred crore of assets. And even then not for each small loan. For a bank, one lakh is the floor, more or less. For such a finance company the loan must be larger. Since twenty twenty-one, at least twenty lakh. In the old books it's fifty. So take a finance company with four hundred crore, notified, and a loan of fifteen lakh. May it? No. The company is big enough, but the loan's too small. Two short points are left. Fathima comes in with a folder under her arm. She's the bank's lawyer. Against another customer she filed a case at the tribunal long ago, and it's still running. Imran asks, do we first have to take that back, before we may use SARFAESI? No. Both roads may run side by side. The Supreme Court said that in two thousand eight. Remember the name, Transcore. And the second. If a word in this Act isn't explained, you look it up in four others. The Contract Act, the Transfer of Property Act, the Companies Act. The fourth one is about the securities market. Which Act is that? The SEBI Act. The trap in the options is the Banking Regulation Act. It isn't on this list. Five marks from Gangavathi. Rachappa has a spinning mill and debts with two lenders. One is Gangavathi Paddy Bank, a co-operative bank. The other one is a finance company, notified, with one hundred thirty crore of assets. He owes it eighteen lakh. Sangeetha looks after his file at the bank. Question one. Rachappa says, a co-operative bank isn't a bank in this law. Is he right? No. Five judges have decided on it. Question two. May the finance company use SARFAESI for the eighteen lakh? No. Twenty lakh is the least. Question three. The bank already has a case against him at the tribunal. Must it wait for the end? No. Transcore. Question four. Sangeetha says that he has to deposit seventy-five per cent if he wants to go to the tribunal against the bank. What's right? Nothing. That piece was struck down. Question five. Later he appeals, one floor higher. His debt is sixty lakh. How much is it normally, and how much at the least? Thirty lakh, and at least fifteen. Six keys on Imran's ring. None of them fits the mill yet. One. From which day does the Act count? The twenty-first of June two thousand two. Two. Which section fell in the case of Mardia Chemicals? Seventeen, two. Three. A Gramin bank, may it? Yes. Four. How large must a finance company be, at least? A hundred crore. Five. Who names further banks and institutions? The Central Government. Six. At the first tribunal, what's the deposit today? Nothing. Look up at the ceiling and tell the story once. Why does the law exist? Which three judgments go with it? And who's in the circle? Because the courts took too long. Mardia Chemicals, the deposit fell. Transcore, two roads at once. Chaugule, the co-operative banks. And in the circle are the banks, the Gramin banks too, and finance companies from a hundred crore, for loans from twenty lakh. If you have a red line in your own list, ask one question before you reach for the bag. Which law am I taking with me? Imran takes the bag off his shoulder. He puts the padlock in the drawer, but he doesn't push the drawer quite shut. So may I at least call it a bad loan, he asks. Savitri opens the ledger. That, she says, is another calculation altogether."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

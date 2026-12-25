@@ -1,0 +1,150 @@
+<title>C08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Two sugars, no milk + Who's who? + What is he buying? + Who may buy? + Who stands behind him? + Where does his money come from? + Case: Kuknur Mill Bank + Six business cards + One sentence, all the names (N001–N057)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N057", "text": "Two sugars, no milk, please, says the thin man. Mister Damle has come from Mumbai by the night train. He's from Sagarika Asset Reconstruction. He puts his tablet on the table, very gently, as if it was asleep. You have a rice mill, I hear. Can one buy a loan, asks Imran, like a scooter? One can. And even without asking the one who owes it. Today you'll learn the names of everyone who takes part. In the exam they were asked more than twenty times, one name after another. Who's the seller, who's the buyer, and what does the bank get for it? A loan has two ends. At the one end there's our bank, it gave the money and now sells the loan. At the other end there's Shivappa, he has to pay. The law has two words for that, and they sound like brothers. Originator, and obligor. Which of the two is the bank? The originator. The loan originated with it. And Shivappa is the obligor, he has the obligation. The question about the originator came seven times. Once a wrong section stood there, a clause that was deleted long ago. The right one's section two, one, r. Now careful. Is obligor just another word for borrower? No, it's wider. The borrower is in it too. But so is a customer who owes for goods, even if his duty only comes later, or only under some condition. Mister Damle calls what he buys a financial asset. That's a debt, or a claim, or a right that's attached to it. Shivappa's loan has a mill behind it. But a personal loan, with nothing behind it? May he buy that too? Yes. Here one trips easily. To enforce by oneself, with glue and notice, one needs a security. To sell a loan to him, one doesn't. Imran gets an idea. I've got some savings, could I buy loans too? Mister Damle smiles politely. For this one needs a company, an asset reconstruction company, A-R-C. And it needs a certificate. In the papers it was asked more than ten times. Who gives the certificate? From the Reserve Bank, under section three. Not from SEBI, not from the government. And what does such a company do? It takes over the rights of a bank in a loan, and it tries to get out of it what's still in there. This is called asset reconstruction. Now to a word that sounds easy, and isn't. When it says Board in this law, who's meant? The directors of the bank, the RBI, or SEBI? SEBI, the one with Securities and Exchange Board in its name. The RBI is simply called Reserve Bank there. Such a company belongs to somebody. The large owners are called sponsors, and this was asked nine times. Whoever holds ten per cent of the equity or more is one. And the RBI looks at each of them, whether he's fit and proper. Let's do it once. The company has three hundred twenty crore of equity. Besides that, eighty crore of preference shares. A family owns thirty crore of the equity, and twenty of the preference shares. How much equity would it need to be a sponsor? Thirty-two crore. It's only got thirty in equity. So is it a sponsor? No. The preference shares don't count. How do you pay for it all, asks Savitri. Not from my own pocket, says Mister Damle, and turns the tablet round. On it there's a chain with four links. First he buys the loans. To buy them with money from others is called securitisation. For that he makes a plan, and invites people to join in. That's the scheme, the second link. Each scheme has its own books, so that nothing's mixed up. And whom does he invite? Everybody in the street? No, only qualified buyers. That's the third link. Banks, insurance companies, mutual funds, foreign funds, other A-R-Cs. And a very rich man from Bengaluru, with fifty crore of his own? No. An individual isn't one, however rich he is. That's how it was asked, who does not belong. Until twenty sixteen this was called qualified institutional buyer. Now the word institutional has been dropped, because the list has grown. And the Board may add more companies to it. Who was the Board again? SEBI. And the fourth link is what the investor gets in his hand for his money. A security receipt. It says on it, a part of this basket belongs to you. So does he own a certain loan, say the one of the mill? No. Not a certain loan, but an undivided share of everything in the basket. The bank often gets such paper too, instead of money. So it sells its loan, and then holds a receipt for it. How good this receipt is, that depends on how much Mister Damle gets out of the mill. Can you say the four links of the chain in order? Securitisation, scheme, qualified buyer, security receipt. Five marks from Kuknur. Kuknur Mill Bank wants to sell a basket of loans of fifty crore. Fifteen crore of it is unsecured. The buyer is an A-R-C with four hundred crore of equity, and forty-eight crore of that belongs to a holding firm. Parvathamma prepares the sale. Her uncle Ramanna is a rich farmer, and would like to buy a security receipt for himself. Question one. May the fifteen crore without a security be sold too? Yes. That's a financial asset as well. Question two. What's the bank called in this sale? The originator. Question three. How many per cent does the holding firm have, and is it a sponsor? Twelve per cent. So yes. Question four. Is Ramanna a qualified buyer? No. Question five. In the scheme it says, as named by the Board. Whose list is meant? That of SEBI. Six business cards are lying on the table. Say who each one is. One. He has to pay the loan. Who is that? The obligor. Two. It buys bad loans, with a certificate from the RBI. Who is that? The asset reconstruction company. Three. He owns a tenth of it, or more. What's his name in the law? The sponsor. Four. The invitation to give money. What's it called? The scheme. Five. The paper which the investor gets. What's it called? The security receipt. Six. In which section is the A-R-C's registration? Section three. Try to put them all into one sentence. Originator, A-R-C, scheme, qualified buyer, security receipt, obligor. How does it go? The originator sells the loan to an A-R-C. It collects the money by a scheme, from qualified buyers, and gives them security receipts. And it gets it back from the obligor. If somebody asks you tonight what you've learned, say, how to sell a debt without the debtor. Then watch their face. Mister Damle stirs his coffee, although there's nothing left in it. For your mill, he says, I could imagine a number. Imran leans forward. One moment, says Savitri. First I'd like to see something. Your licence. And how much money there is behind it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>A14b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A14b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/A/A14b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "No tea, thank you + Who may open the books + What she writes + Three, five, ten + Who audits the RBI? + The special one + Case: Pushpagiri Commercial Bank, Somwarpet + Five, while she packs her bags + Without the notes (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "Anasuya has put tea on the table, and biscuits, and a small box of sweets. Mrs. D'Souza pushes the box back, with one finger. First the cash book, please, she says. And then the loans. She is polite, and she is like a doctor. She does not want to be liked. She wants to know where it hurts. Who may be the auditor of a bank? Who chooses her, and for how long? And if she looks away, who can send her home? This last question is asked more than any other in this unit, so today we take our time for it. First the simple thing. She must be somebody who may also audit a company, so a chartered accountant. It stands in section thirty of the Banking Regulation Act. And it happens once a year. But a bank cannot simply say, we will take my neighbour. Before it appoints her, it must ask the RBI. And before it appoints her again, it asks again. And here comes the trap. Also if it wants to get rid of her. Why also for sending her away? Because the first auditor that a bad bank wants to get rid of is the honest one. In the public sector banks there is one step more. The Comptroller and Auditor General keeps a list of good firms. The RBI sends this list to the banks, and the audit committee chooses from it. And then it asks the RBI for its yes. How many audit firms does a bank need? For a small bank, one is enough. From fifteen thousand crore of assets, it must be two at least, and they do it together. And for how long? Three years, and then she must go, for six years. After three years one knows each other too well. With ordinary listed companies the figures are different, and they like to put both next to each other. There one person may stay five years. A firm may stay twice five. And then there is a pause of five. A bank has assets of twenty-two thousand crore. It wants to take one single firm, for five years. What do you say to this? Two mistakes. It needs two firms, and only for three years. In the evening Mrs. D'Souza begins to write. An auditor of any company says whether the accounts are true and fair. The auditor of a bank must say five things more. Did I get everything that I asked for? Did the bank do only what it is allowed to do? Were the papers from the branches good enough? Is the profit a real profit? And is there anything else that the owners should know? And there is a second report, a much longer one. There she writes in detail what is weak in the bank. The long form audit report. The Board reads it and says what it thinks about it. And within sixty days all of this goes to the RBI. The sixty days begin when she hands it over, not on the thirty-first of March. She hands it over on the twentieth of May. Is the tenth of July still in time? Yes. That's only fifty-one days. Now the part that brings the marks. Suppose that an auditor has looked away. The bad loans were there, and she did not write it. Who can punish her, and for how many years is she out? There are three doors, and behind each one there is another number. The first door is the RBI. It can keep a firm away from the banks, for three years at the most. And then for three more, if it must be. For finance companies this stands in the RBI Act itself, in section forty-five M double A. The auditor does not do what the RBI told him, and then he is out for up to three years. And out everywhere, with every institution that the RBI looks after. Two old answer keys say that this section is for the auditors of banks. That is not exact. It is for finance companies. For banks, the RBI has its own framework, and the number is the same. Three. The second door is the tribunal, the NCLT. It is about fraud. If the auditor took part in it, or helped, the tribunal can order the company to change him. And after a final order, he may not audit any company for five years. If the Government itself goes to the tribunal, the tribunal must act quickly, within fifteen days. And the third door is the youngest one. The National Financial Reporting Authority, NFRA. It comes from section one hundred and thirty-two of the Companies Act. It sits in New Delhi. It looks after the rules for accounts and audit, and it wants the reports of companies to be better. It proposes the standards, it checks whether people keep to them, and it can punish. There it is not one number, but a range. From six months up to ten years. And money, at least one lakh for a person, and up to five times his fee. For a firm at least five lakh, and up to ten times. Until two thousand eighteen the minimum for a firm was ten lakh, and some old notes still say so. How do you keep this in your head? The RBI, three. The tribunal, five. NFRA, up to ten. The higher the door, the longer it is closed. And don't put the six years there. They are no punishment at all. This is only the pause after three good years. Try it. A firm helped a builder to forge his accounts, and the tribunal gave its final order. The auditor of a finance company ignored an order of the RBI. How long is each of them out, at most? Five years. And three. Vikrant has a clever question. And who looks into the books of the RBI itself? The Government chooses at least two auditors, for one year at a time. And it can also send the Comptroller and Auditor General. One small extra point on finance companies: their auditor must do one thing without being asked. He looks whether the company has sent its papers on the deposits to the RBI. If not, he tells the RBI himself. A normal audit comes once a year. But sometimes the RBI smells something. A single big loan, or three strange weeks in August. Then it doesn't want to wait until March. It orders a special audit. Only the RBI can do that. It can cover one single deal, or a certain period. And it can send a new auditor, or tell the bank's own auditor to do it. The bank can't say no, and neither can the auditor. And who gets the report? The RBI. The bank gets a copy. And who pays? Everybody says, whoever orders it. So the RBI. No. The bank pays for everything. This was asked in two shifts on the same day. Who orders it, and who pays? The RBI orders it. The bank pays. Now five marks from Somwarpet. The Pushpagiri Commercial Bank is a private bank with assets of eighteen thousand crore. Its auditor is a firm which has been there for three years. Lokesh, the finance chief, likes this firm. He wants to keep it for two years more. Chandrika, the company secretary, is not so sure. And then a letter comes. The RBI wants a special audit, about six loans to one hotel. Lokesh writes back. We gladly agree, we will send you the bill of the auditor, so that you can pay it. And we would like to see the report first. Question one. How many firms does this bank need? At least two. Question two. Can the old firm stay for two more years? No. It must go, and it may come back only after six years. Question three. Who must agree before the new firms begin? The RBI. Question four. Two mistakes in the letter of Lokesh. Which? The bank pays, and not the RBI. And the report goes to the RBI. The bank gets a copy. Question five. It comes out that the old firm had known everything about the hotel. For how long can the RBI keep it away from the banks? Three years at a time. Mrs. D'Souza closes the first bag. Five short ones. One. Which law and section made NFRA? The Companies Act, section one hundred and thirty-two. Two. The auditor of a listed company, a single person. How long? Five years, one term. Three. In section forty-five M double A, who is debarred, and by whom? The auditor of a finance company, by the RBI. Four. Where do public sector banks get the names of the audit firms from? From the Comptroller and Auditor General. Five. How many extra statements must she make for a bank? Five. Shut the notebook. RBI, tribunal, NFRA. The three numbers, please. Three years, five years, and from six months to ten years. And for a bank's auditor, how long may she stay, and how long must she stay away? Three, and six. Look for the names of the auditors in the annual report of your bank. How many firms are there, and since when? At the door Mrs. D'Souza turns round. Your books are in order, she says to Vikrant. But I have asked four times for the list of the old accounts that nobody has touched for ten years. Nobody has it. Then she takes one biscuit after all, only one. Vikrant looks at Mubina. Which list?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

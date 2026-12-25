@@ -1,0 +1,150 @@
+<title>B15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/B/B15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Ten coins in a bowl + Nobody turns a screw secretly + The ceiling stays up + The money in the wallet + When the instalment bounces + What it costs + The last word + Case: Trasi Beach Bank + Six coins + The bowl once more (N001–N078)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N078", "text": "Nikhil has laid ten coins into a bowl. This is half past two, he says, everything is in the pot. And now I take one away. He takes away a coin, and looks at Yusuf as if the ceiling were about to come down. Yusuf puts it back. And if I tell you that the ceiling stays up? Because an Act holds it? This is the best section in the whole Act. We'll walk to it in three steps. Who may change something at the machine. What's settled when a bank falls. And what it costs if somebody cheats. The RBI sets the standards. It can ask for reports. It can come in, and look into the computers. Suppose the provider wants to change how the payment system runs. First he needs a yes from the RBI. And he must tell all participants thirty days beforehand. He writes to them on the first of June, and wants to change it on the twentieth. Right? Too early. Thirty days, that would be the first of July. If the RBI has something against it, it says so within two weeks. Then the provider has two weeks for his answer. Next, a present for all of us. When you pay by UPI at the vegetable stall, may the bank take something from you for it? No. For RuPay debit cards, and for UPI up to two thousand rupees, nobody may charge anything, neither the one who pays nor the one who gets it. What the RBI sees on its visits it keeps to itself. Unless the safety of the system, or the public interest, demands otherwise. And when two participants fight? First they go to a panel of at least three others, who have nothing to do with it. Then to the RBI, and what it says is final. And if the RBI itself is one of the two who fight? It can't be its own judge. Who stands above it here? Then the Central Government. An officer who is at least a joint secretary. Now to the bowl. Half past two. The machine has worked out who owes what to whom. At three o'clock, a court closes one of the banks. Then comes the man who winds up the bank, the liquidator, and says, everything back, please. I want to look at each payment again. May he? No. As soon as it is determined, that is worked out, it is final, under section twenty-three. Nobody can take it back. Even if the Companies Act, the Banking Regulation Act or the insolvency law say something else? Even then. And does this hold only for the pot, or also for the machine that settles one by one? For both. The bank that fell had left securities with the provider. May he take them, to fill the hole? Yes. And what's left over goes back. And if the man in the middle falls himself, the central counterparty? Then too, all is worked out at once, and stays so. And the small customer? Jacinta's daughter has two thousand rupees in a wallet on her phone. If this firm falls, are they gone? No. The firm must keep the money of its customers apart. In an account of its own, at a scheduled commercial bank. And who comes first at this account, the lenders of the firm or the customers? The customers. Before all others. May the firm pay its rent from this account? Never. Only for the customers. Now something that you know. A cheque bounces, section one hundred thirty-eight. And what if it wasn't a cheque, but a monthly instalment that the bank auto-debits, and the account is empty? Just the same. Except here it comes under section twenty-five of this Act. Up to two years, or twice the amount, or both. With the same thirty and fifteen days. And who may go to court with it? Whoever didn't get his money. For everything else in this Act, only an officer of the RBI may complain. Do you remember the young man with the laptop? If he had simply started without asking, what then? At least a month in prison, at most ten years. Or up to a crore. Or both. And a lakh for each further day. If he has lied in his application, up to three years, and a fine between ten and fifty lakh. If he only doesn't send his reports, a fine of up to ten lakh, and twenty-five thousand a day. And if somebody reveals what he was supposed to keep secret? Up to six months, or five lakh. Started without authorisation. The highest fine? A crore. All that is for the criminal court. But the RBI can also impose a penalty itself, without going to court. Up to ten lakh, or twice the amount, if one can count it. Until January twenty twenty-four it was five. It must be paid within thirty days. If not, the RBI may take it from the account that this firm has with it. One can also admit it here, which is called compounding, and get it cheaper. A quarter less. But whoever does it again within five years pays half as much more. The RBI has worked out eight lakh. The firm compounds, for the first time. How much? Six lakh. And the one who lied, can he also buy himself free? The rule is, what is punished with prison and with a fine together has no such door. So no. For him there's only the court. If another Act says something different, which one wins? This one. And the small rules under it are made by the RBI. They must lie before both Houses of Parliament for thirty days. Five marks from the long beach. The Trasi Beach Bank takes part in a clearing system. Ramola looks after it. Question one. On Tuesday at four, the amounts were worked out. At five, another bank was closed by a court. Its liquidator wants four crore back from Trasi. He gets nothing. It was final at four. Question two. Godwin's instalment for his boat, forty thousand, comes back unpaid. The highest fine for him? Eighty thousand. Question three. The system wants to change its hours from the first of August. When must the participants know it at the latest? On the second of July. Question four. A wallet firm has paid the wages of its staff from the customers' account. Forbidden. Question five. The RBI writes a bill of its own to it. If nothing can be counted, how high at most? Ten lakh. Now I take out six coins, says Nikhil. One. The sums are worked out, but nobody has been paid yet. Is the netting already final? Yes. As soon as it is determined. Two. How many days' notice before a change? Thirty. Three. Running a system without authorisation. Up to how many years? Ten. Four. An electronic payment that bounces. Which section? Twenty-five. Five. The RBI's own penalty, at most? Ten lakh, or twice the amount. Six. Is there a charge for UPI up to two thousand? No. Look away from the screen. A bank falls at three. What happens to the payments of half past two, to its securities, and to the small wallets? They are final. The provider may use the securities. And the customers of the wallet come first. Find out where the wallet on your phone keeps your money. Nikhil gives the ten coins back to Leelavathi. The ceiling has stayed up. Outside Jacinta walks up and down before the window, three times already. She has rolled papers under her arm, and doesn't dare come in. Then she does. I need a loan, she says. For a cold store. And this here is my mother's land."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

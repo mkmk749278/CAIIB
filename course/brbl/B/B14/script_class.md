@@ -1,6 +1,6 @@
-# B14 · "I Sent It Four Hours Ago: Who May Run a Payment System?" · CLASS EDITION (r1, with cue sheet)
+# B14 · "I Sent It Four Hours Ago: Who May Run a Payment System?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B4.1, B4.2 — Payment and Settlement Systems Act, 2007: preliminary; regulation, supervision and authorisation of payment systems.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Kumbhashi Lagoon Bank, Kumbhashi (Netra, Solomon).
@@ -125,7 +125,7 @@ N034 · The one who steps in between, and the one who writes down. Which one of 
 N035 · The one in the middle. The central counterparty.
 > 4 C: "CENTRAL COUNTERPARTY"
 
-N036 · And so that everybody in this notebook is written correctly, each firm gets a number that exists only once in the world.
+N036 · And so that everybody in this notebook is written correctly, each firm gets a Legal Entity Identifier, a number that exists only once in the world.
 > 4 C: "LEGAL ENTITY IDENTIFIER (LEI): unique code for a party"
 
 

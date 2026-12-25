@@ -1,6 +1,6 @@
-# C18 · "The Mill in Sirsi" · CLASS EDITION (r1, with cue sheet)
+# C18 · "The Mill in Sirsi" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C5.12, C5.14 — Divestitures; demergers (with buy-back as a neighbour).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -168,7 +168,7 @@ N045 · Forty thousand. For the old shares, one lakh twenty thousand stays.
 N046 · The second worry is the bank's, so Akash bends over the sheet. The firm had a loan of three hundred crore for everything together. Which part of it goes along? Here one looks at the assets. Fifteen hundred crore in all, and four hundred fifty go. What part of the loan goes along?
 > 7 C: "GENERAL LOAN 300 × 450 ÷ 1,500 = ?" · H: 14 s
 
-N047 · Thirty per cent, so ninety crore. If the books were once written up, that doesn't count.
+N047 · Thirty per cent, so ninety crore. If the assets were once written up by revaluation, that doesn't count.
 > 7 B: "LOAN MOVED = GENERAL LOANS × ASSETS MOVED ÷ ALL ASSETS = ₹90 crore · ✗ revaluation"
 
 N048 · And a loan that was taken only for the mill's machines?

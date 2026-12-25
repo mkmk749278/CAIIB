@@ -1,6 +1,6 @@
-# B09b · "Eleven Rupees in the Account: When a Cheque Bounces" · CLASS EDITION (r1, with cue sheet)
+# B09b · "Eleven Rupees in the Account: When a Cheque Bounces" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 4 to 6)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: B2.4 — Negotiable Instruments Act: dishonour of cheques, ss. 138 to 148.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Babanna (deck hand, he); see `story_B.md`. Case: Ujire Forest Bank, Ujire (Philomena, Dayanand).
@@ -137,7 +137,7 @@ N037 · And may a bank whose borrower's cheque bounced go two ways? To the crimi
 N038 · Yes, both. The tribunal from twenty lakh on.
 > 5 C: "✓ both · DRT: ₹20 LAKH and above"
 
-N039 · Whenever the borrower pays a part in time, three new years begin for the bank's claim. Now a case from the paper. A loan from twenty nineteen. In twenty twenty-four the borrower says, more than three years ago, your claim is too old. But he had paid his last instalment in September twenty twenty-two. Is he right?
+N039 · And one limitation rule for loans. A claim normally lasts three years. But whenever the borrower pays a part in time, three new years begin for the bank.
 > 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 8 s
 
 N040 · No. From September twenty twenty-two, the three years begin anew.
@@ -170,7 +170,7 @@ N047 · Four lakh eighty thousand. Twenty per cent of twenty-four, not of fiftee
 N048 · And what he had already paid in the first court doesn't count there. It comes on top.
 > 6 C: "s. 148 deposit is IN ADDITION to s. 143A"
 
-N049 · And if he is acquitted in the end? Then Babanna must give it back. Within sixty days, and with interest. Which rate?
+N049 · And if he is acquitted in the end? Then Babanna must give it back. Within sixty days, and with interest. Take a guess, which rate?
 > 6 C: "ACQUITTED → complainant repays with interest at?" · H: 5 s
 
 N050 · The bank rate of the RBI, as it was at the beginning of the financial year.

@@ -3,7 +3,7 @@
 `../inbox/gemini_BRBL_PLAN_B1..B7_r1*.md`. **This file wins over the plans.** B01 to B20 accepted; every fact and question has its class.
 
 ## Splits
-- **B01** = steps 1 to 4 (the crime, the lists, attachment), **B01b** = steps 5 to 7 (punishment, bail, enforcement).
+- **B01** holds all seven steps in one class (the crime, the lists, punishment, bail, attachment, enforcement); there is no B01b (25 Dec 2026).
 - **B02** = steps 1 to 4 (who reports, KYC, who answers for it), **B02b** = steps 5 to 8 (extra care, saying nothing to the customer, the bodies).
 - **B09** = steps 1 to 3 (paying safely), **B09b** = steps 4 to 6 (the bounce, section 138).
 - **B13** = steps 1 to 4 (penalty, compounding, appeal), **B13b** = steps 5 to 7 (ED, seizure, when it turns criminal).

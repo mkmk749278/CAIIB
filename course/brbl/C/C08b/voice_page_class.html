@@ -1,0 +1,150 @@
+<title>C08b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C08b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C08b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Show me your licence + The number + His own skin + Who gets the sheet? + Ask before, not after + When the sheet is taken away + Case: Anegundi Stone Bank + Six stamps on the sheet + Put the sheet back (N001–N067)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N067", "text": "He has it with him, in a plastic sleeve. The certificate of his A-R-C, a sheet with the stamp of the Reserve Bank. Savitri holds it against the light like a banknote. Mister Damle isn't offended. I'd do the same, he says. How much money does it take to get such a sheet? This one number was asked more than twenty times, and in the books there are four wrong ones. After that, what the RBI checks, what he must ask for beforehand, and where he goes if somebody takes the sheet away from him. What counts isn't the turnover, and not the loans. It's what belongs to the owners themselves, the net owned fund. In the Act itself there's still two crore. That's from another time. Since the end of March twenty twenty-six, it's three hundred crore. A hundred and two hundred were steps on the way there. Mister Damle had three hundred and ten on the first day. After a bad year, he has two hundred and ninety. Is that all right? No. Three hundred all the time, not only on the first day. And if such a company doesn't only buy loans, but wants to take over a whole sick firm in an insolvency? Then it needs much more, a thousand crore. You'll meet insolvency again in a few classes. The papers like to put another question beside it. How much paid-up capital must a normal company have at the start? In old books it's one lakh for a private one, and five lakh for a public one. In twenty fifteen this was dropped altogether. Two friends start a private company with ten thousand rupees. May they? Yes. There's no minimum any more. But an A-R-C is something else. A second number protects the company from its own risks. For all the risky things that it's carrying, it must have fifteen per cent in capital. A bank needs nine. Why would the RBI ask more of Mister Damle? Because he only has bad loans in his basket. And a third number is for people like us. If he sells receipts to others for our mill, he must also hold some himself. Then he'll take trouble to get the money back. This is called skin in the game. How much? You work out two numbers, and take the higher one. Fifteen per cent of the receipts which the selling bank takes. Or two and a half per cent of all receipts. Suppose, two hundred crore of receipts, and thirty of these go to the bank. First number? Four and a half crore. And the second? Five crore. So how much must he hold, at least? Five crore. The higher one. Now you try one on your own. A hundred crore of receipts, sixty of them with the bank. How much must he hold? Nine crore against two and a half. So nine. And how long may he take, to get the money out of the loans? Five years, that's the rule. His board can make it longer, up to eight. The mill's loan was bought in twenty twenty-four. What's the last year, if the board agrees? Twenty thirty-two. The money alone isn't enough. He sends his application to the Reserve Bank, and it looks at everything. Has the company made losses in the last three years? Do the directors know something about this work? Were any of them convicted? Are the sponsors fit and proper? And does he have a way to really collect the loans? A company made a loss four years ago, and profits since then. Does that loss stop it? No. Only the last three years count. And suppose the RBI says no. May it do it without having listened to him? No. It must hear him first. Now he has the sheet, and hangs it on the wall. But there are three things where he has to ask the RBI first. If his registered office moves to another place. If the company gets another name. And if there's a big change in the management. A new managing director. A new logo on the door. For which of the two must he ask? For the managing director. A new director or a new chief counts as well. Suppose he appoints a new chief on Monday, and writes to the RBI on Friday. Is that right? No. Prior means before. And something's on its way. The RBI wrote it on the twenty-second of December. From the first of July twenty twenty-seven, each of these companies needs two independent people. One for compliance, and one for? Internal audit. That's been issued, but it isn't in force yet. What if he breaks the rules, asks Imran. Mister Damle takes off his glasses. Then the RBI can cancel the certificate. If he no longer does this work. If he breaks a condition. If he doesn't let anybody look into his books. And then he can appeal. This came ten times. Where does he go, to the tribunal, to SEBI, or to the Central Government? To the Central Government. In how many days? Thirty. And if the RBI cancels the licence of a bank? Is it different there? No. It's the same. The Central Government, thirty days. Remember it once, use it twice. Careful, one little word. If he never got the sheet at all, because his application was rejected. Can he appeal then? No. That was dropped in two thousand four. Only against cancellation. And the people who hold his receipts? Is their money gone with the sheet? No. In the eyes of the law he remains an A-R-C, until he's paid everything back with interest. Five marks from Anegundi. Anegundi Stone Bank sells its bad loans to a young A-R-C. Its net owned fund is two hundred ninety crore. In May it changed its name and told the RBI in June. The RBI cancelled its certificate, and the company was told of this on the third of March. Rehana at the bank holds receipts of twelve crore. Her chief Neelakantha is worried. Question one. Is the net owned fund enough? No. Ten crore are missing. Question two. What went wrong with the name? It should have asked first. Prior approval. Question three. Where can the company appeal? To the Central Government. Question four. Twenty-eight days are left in March. Until which day can it appeal? Until the second of April. Question five. Must the company still repay the twelve crore? Yes, with interest. Until then it counts as an A-R-C. Six small stamps on his sheet. Read each one out. One. The net owned fund? Three hundred crore. Two. Capital adequacy? Fifteen per cent. Three. Without losses for how many years? Three. Four. In an insolvency, to take over a firm? A thousand crore. Five. Eighty crore of receipts, twenty of them with the bank. How much must the company hold? Three crore against two. So three. Six. Who hears the appeal of a bank that's lost its licence? The Central Government. Put the sheet back into its sleeve, and say what it stands for. The numbers, the three things he must ask for beforehand, and the way out. Can you say all three? Three hundred crore, and a thousand for insolvency. Fifteen per cent capital. The higher of fifteen and two and a half in receipts. Ask first about management, office and name. And if it's cancelled, thirty days to the Central Government. Before you trust somebody, ask to see the sheet. Whoever's got one shows it gladly. Savitri hands back the sleeve. Good, she says. Now the number. Mister Damle writes it on a napkin and pushes it across. Imran reads it and thinks that a digit's missing. But how will you collect it, she asks. He folds his hands. There are seven ways, he says. Only one of them hurts."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

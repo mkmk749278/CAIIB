@@ -1,0 +1,301 @@
+# D26 · "Something in Between" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: D23.1 to D23.3 — Limited Liability Partnership Act, 2008: nature, partners, designated partners, small LLP.
+- Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
+- Story: Tumakuru: Kavya, 20 (she) and her friend Nilofer (she) start Kite Graphics LLP; Nilofer's brother Imad in Dubai (he); Mr. Sadashiva (he); Priyanka (she); see `story_D.md` and `D_status.md`.
+- Figures: 2 partners, no maximum; 6 months alone; 2 designated partners, 120 days; small LLP ₹25 lakh and ₹40 lakh. Case: Gadag yarn ( Prema, Suhas ).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## A kite on the wall
+
+N001 · On the wall of a little room over the chemist's there hangs a paper kite. Below it sit Kavya and Nilofer with one computer. They draw labels, posters, menus.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
+
+N002 · Our first big customer, says Nilofer. Four lakh. And if we make a mistake, asks Kavya, does he take your father's house, or mine?
+> 1 S: a small room, a paper kite on the wall, two young women at one computer
+
+N003 · In a firm, both. In a company, neither, but there are two books and a board. So they take the thing in between, the Limited Liability Partnership. It was asked more than eighty times. And most of these questions are only about four numbers.
+> 1 C: "LLP: 2 PARTNERS · 6 MONTHS alone · 2 DESIGNATED partners · 120 DAYS"
+
+
+## What it is
+
+N004 · Think of the company. It was a person of its own. It lived on when somebody died. And here? The same.
+> 2 C: "LLP ( section 3 ) = BODY CORPORATE · separate LEGAL ENTITY · PERPETUAL succession"
+
+N005 · Nilofer leaves, somebody else comes in. What happens to its debts and contracts?
+> 2 C: "partners CHANGE → its contracts and debts?" · H: 4 s
+
+N006 · Nothing. They stay as they are.
+> 2 C: "UNCHANGED"
+
+N007 · Nilofer's insolvent. In a firm that'd be the end, if they'd agreed nothing. And here?
+> 2 C: "one partner INSOLVENT → LLP dissolved?" · H: 4 s
+
+N008 · No.
+> 2 C: "✗"
+
+N009 · It can own things, sue, and be sued. And a stamp of its own, the common seal, must it have that?
+> 2 C: "own property ✓ · sue, be sued ✓ · COMMON SEAL?" · H: 3 s
+
+N010 · Only if it wants.
+> 2 C: "OPTIONAL"
+
+N011 · Now what's in the name? Limited liability. But partnership as well. So does the old Partnership Act count for it?
+> 2 C: "PARTNERSHIP ACT, 1932 applies to an LLP?" · H: 4 s
+
+N012 · No. This is asked with pleasure.
+> 2 C: "✗ doesn't apply ( section 4 )"
+
+N013 · And if a word isn't explained in the LLP Act, where do you look?
+> 2 C: "word not defined in the LLP ACT → look in ?" · H: 4 s
+
+N014 · In the Companies Act.
+> 2 C: "COMPANIES ACT, 2013"
+
+N015 · There's one of those words, for example. Can one LLP be the daughter of another one? The LLP Act says nothing about it. So by the Companies Act, if the one has more than half, or controls it.
+> 2 C: "LLP as a SUBSIDIARY of another LLP? → by the COMPANIES ACT: more than HALF, or CONTROL ✓"
+
+N016 · May it run a free kitchen?
+> 2 C: "LLP for CHARITY only → allowed?" · H: 4 s
+
+N017 · No. It has to want a profit.
+> 2 C: "✗ must be for PROFIT"
+
+
+## Four numbers
+
+N018 · Number one. How many partners at least, and how many at the most?
+> 3 C: "PARTNERS: at least ? · at most ?" · H: 4 s
+
+N019 · Two. And no upper limit.
+> 3 C: "2 · NO maximum ( section 6 )"
+
+N020 · How much capital at least?
+> 3 C: "MINIMUM contribution = ?" · H: 3 s
+
+N021 · None at all.
+> 3 C: "none"
+
+N022 · Number two. Nilofer gets married and moves to Kerala. Kavya's alone. How long may that go on?
+> 3 C: "only ONE partner left → for how long?" · H: 4 s
+
+N023 · Six months.
+> 3 C: "6 MONTHS"
+
+N024 · And if she knows it, and goes on in the seventh month?
+> 3 C: "goes on LONGER, knowing it → ?" · H: 4 s
+
+N025 · Then she's liable herself, with all she has. For debts from before, or from after those six months?
+> 3 C: "PERSONALLY liable → for debts from BEFORE or AFTER the 6 months?" · H: 4 s
+
+N026 · Only for those from after.
+> 3 C: "only AFTER"
+
+N027 · Number three. Two of the partners have to be special ones, who look after the papers. They're called designated partners. Can a company be one of them?
+> 3 C: "at least 2 DESIGNATED PARTNERS ( section 7 ) → may a COMPANY be one?" · H: 4 s
+
+N028 · No. Human beings only.
+> 3 C: "✗ only INDIVIDUALS"
+
+N029 · But a company may be an ordinary partner?
+> 3 C: "COMPANY as an ordinary PARTNER → allowed?" · H: 3 s
+
+N030 · Yes.
+> 3 C: "✓ any INDIVIDUAL or BODY CORPORATE"
+
+N031 · And number four. One of these two must've been in India for how many days in the year?
+> 3 C: "1 of the 2 RESIDENT: ? days in the financial year" · H: 4 s
+
+N032 · A hundred twenty. In old books it says a hundred eighty-two.
+> 3 C: "120 DAYS · ✗ old 182"
+
+N033 · Now say all four. Partners, months alone, designated, days.
+> 3 C: "PARTNERS = ? · months ALONE = ? · DESIGNATED = ? · DAYS = ?" · H: 7 s
+
+N034 · Two, six, two, a hundred twenty.
+> 3 C: "2 · 6 · 2 · 120"
+
+
+## The brother in Dubai
+
+N035 · Nilofer's brother Imad lives in Dubai and would like to join. May he be a partner?
+> 4 C: "NRI as a PARTNER → allowed?" · H: 3 s
+
+N036 · Yes.
+> 4 C: "✓"
+
+N037 · And even a designated partner?
+> 4 C: "NRI as a DESIGNATED partner → allowed?" · H: 4 s
+
+N038 · Also. As long as one other one lives here.
+> 4 C: "✓ if at least 1 other is RESIDENT"
+
+N039 · And does the RBI have to agree beforehand?
+> 4 C: "prior RBI approval needed?" · H: 4 s
+
+N040 · No, if foreigners may own a hundred per cent in this trade, and there are no conditions tied to it. But he has to bring in his money by the foreign exchange law.
+> 4 C: "✗ if 100 % foreign investment is allowed without conditions · ✓ must follow FEMA"
+
+N041 · Four statements. An NRI may be a designated partner. His money comes under FEMA. The register has to show that he lives abroad. The RBI must approve every one. Which one's wrong?
+> 4 C: "1. allowed · 2. FEMA for his money · 3. filings show NRI status · 4. RBI must approve every one → wrong = ?" · H: 8 s
+
+N042 · The fourth.
+> 4 C: "4"
+
+N043 · Two partners in Dubai, one in Tumakuru, and only one of them's designated. All right?
+> 4 C: "3 partners, only ONE designated → ?" · H: 4 s
+
+N044 · No. There have to be two.
+> 4 C: "✗ 2 needed"
+
+N045 · If all the partners are companies, who's then the designated one?
+> 4 C: "ALL partners are COMPANIES → who's designated?" · H: 4 s
+
+N046 · Two people whom they send.
+> 4 C: "2 individuals as their NOMINEES"
+
+
+## Who can't
+
+N047 · And who can't be a partner? You know these from the class about members.
+> 5 C: "can't be a PARTNER: ?" · H: 5 s
+
+N048 · Somebody of unsound mind. An insolvent who isn't discharged. And one who's just asked to be declared insolvent.
+> 5 C: "✗ UNSOUND mind · ✗ undischarged INSOLVENT · ✗ insolvency application PENDING"
+
+N049 · And a co-operative society, is that a body corporate here?
+> 5 C: "CO-OPERATIVE SOCIETY as partner → body corporate here?" · H: 3 s
+
+N050 · No.
+> 5 C: "✗"
+
+N051 · Each designated partner needs his own number, like a director.
+> 5 C: "each designated partner: own IDENTIFICATION NUMBER ( DPIN )"
+
+
+## The small one
+
+N052 · Kite Graphics is tiny. For the tiny ones there's a word with two numbers. A contribution of up to twenty-five lakh. And a turnover of up to forty lakh.
+> 6 C: "SMALL LLP: contribution up to ₹25 LAKH AND turnover up to ₹40 LAKH"
+
+N053 · Again both have to be right. The two girls have put in three lakh, and turned over thirty-eight. Small?
+> 6 C: "3 lakh, 38 lakh → small?" · H: 4 s
+
+N054 · Yes.
+> 6 C: "✓"
+
+N055 · Contribution ten, turnover forty-five?
+> 6 C: "10 lakh, 45 lakh → small?" · H: 4 s
+
+N056 · No.
+> 6 C: "✗ BOTH"
+
+N057 · What does she get from it? If she forgets something, she only pays half the penalty.
+> 6 C: "benefit: HALF the penalty"
+
+N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings.
+> 6 C: "ceilings in the Act: ₹5 CRORE · ₹50 CRORE → today's limits?" · H: 4 s
+
+N059 · Twenty-five and forty lakh.
+> 6 C: "₹25 LAKH · ₹40 LAKH"
+
+N060 · And don't confuse it with the small company.
+> 6 C: "small COMPANY = ? · small LLP = ?" · H: 7 s
+
+N061 · Ten crore and a hundred crore. And twenty-five lakh and forty lakh.
+> 6 C: "₹10 / ₹100 CRORE · ₹25 / ₹40 LAKH"
+
+
+## Yarn in Gadag
+
+N062 · A case, five marks. In Gadag, Prema and Suhas have an LLP for yarn. Suhas has moved to Muscat.
+> 7 C: "GADAG: PREMA + SUHAS, LLP for YARN · SUHAS moved to MUSCAT"
+
+N063 · One. Can he stay a designated partner?
+> 7 C: "Q1. = ?" · H: 4 s
+
+N064 · Yes, as long as Prema lives here.
+> 7 C: "✓ PREMA is resident"
+
+N065 · Two. Prema was in India for a hundred thirty days. Is it enough?
+> 7 C: "Q2. = ?" · H: 4 s
+
+N066 · Yes.
+> 7 C: "✓ at least 120"
+
+N067 · Three. Suhas leaves. On the first of January Prema's alone. Until when is she safe?
+> 7 C: "Q3. until ?" · H: 5 s
+
+N068 · Till the end of June.
+> 7 C: "6 MONTHS → 30 JUNE"
+
+N069 · Four. A company wants to join as a partner.
+> 7 C: "Q4. = ?" · H: 3 s
+
+N070 · It may.
+> 7 C: "✓"
+
+N071 · Five. The LLP owes six lakh from March, and Prema was already alone then, since January. Is she liable herself for it?
+> 7 C: "Q5. debt from MARCH → personally?" · H: 5 s
+
+N072 · No. It's inside the six months.
+> 7 C: "✗ within 6 MONTHS"
+
+
+## The quick round
+
+N073 · Six short ones. One. The year of the Act?
+> 8 C: "Q1. = ?" · H: 3 s
+
+N074 · Two thousand eight.
+> 8 C: "2008"
+
+N075 · Two. The maximum number of partners?
+> 8 C: "Q2. = ?" · H: 3 s
+
+N076 · There's none.
+> 8 C: "none"
+
+N077 · Three. How many designated partners?
+> 8 C: "Q3. = ?" · H: 3 s
+
+N078 · Two.
+> 8 C: "2"
+
+N079 · Four. Does the Partnership Act apply?
+> 8 C: "Q4. = ?" · H: 3 s
+
+N080 · No.
+> 8 C: "✗"
+
+N081 · Five. A small LLP, the limit for turnover?
+> 8 C: "Q5. = ?" · H: 3 s
+
+N082 · Forty lakh.
+> 8 C: "₹40 LAKH"
+
+N083 · Six. How many months may one be alone?
+> 8 C: "Q6. = ?" · H: 3 s
+
+N084 · Six.
+> 8 C: "6"
+
+
+## Two houses stay where they are
+
+N085 · So neither your father's house nor mine, says Kavya. And no board. Nilofer writes the four numbers on the kite. Tell me what an LLP is, the four numbers, who may be in it, and the small one.
+> 9 C: "LLP = ? · 4 NUMBERS? · NRI? COMPANY? · SMALL = ?" · H: 22 s
+
+N086 · A person of its own that lives on. Two partners, six months alone, two designated, a hundred twenty days. Somebody abroad may, and a company too, but not as a designated one. And small's up to twenty-five and forty lakh.
+> 9 M: "LLP 2008: body corporate, separate, perpetual ( 3 ) · Partnership Act ✗ ( 4 ) · for profit | PARTNERS ( 6 ): min 2, no max, no minimum money · alone beyond 6 months, knowing = personal | DESIGNATED ( 7 ): 2 individuals, 1 resident 120 days ( old 182 ) · company only as partner, nominee | NRI ✓ under FEMA | ✗ unsound, insolvent | SMALL: ₹25 lakh AND ₹40 lakh, half penalty"
+
+N087 · Which two friends of yours could start an LLP? Which one would live here for a hundred twenty days?
+> 9 C: "Your task: 2 PARTNERS of your own + the RESIDENT one"
+
+N088 · In April a letter comes from the Registrar. No designated partner on file. Penalty, ten thousand. I thought you'd done that, says Nilofer. I thought you had, says Kavya.
+> 9 C: "Next time: whose FAULT is it? and how an LLP ends"

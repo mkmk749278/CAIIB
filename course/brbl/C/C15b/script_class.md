@@ -1,6 +1,6 @@
-# C15b · "The Mill Wants Money Back" · CLASS EDITION (r1, with cue sheet)
+# C15b · "The Mill Wants Money Back" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C14.1 — admission, set-off, counter-claim, evidence, attachment, receiver, civil prison, compromise, 180 days, final order, certificate, order of payment.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Presiding Officer (she, grey hair, three pencils); claim ₹4.40 crore; see `story_C.md` and `C_status.md`.

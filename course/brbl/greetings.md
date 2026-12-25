@@ -50,3 +50,29 @@
 | B02 | Name, he has written down. The rest of the form is blank.… | Five crore, says the cheque. | Someshwara Bank, Ullal (Hemalatha, Denzil) |
 | B02b | The young man has brought sweets for the staff. He praises the… | Tomorrow is the fifteenth, he says. | Kaup Lighthouse Bank, Kaup (Savita, Naveen) |
 | B07 | I promise to pay Lobo five hundred rupees and one goat. Signed,… | In the light, one can see that a nought looks newer than the others. | Moodbidri Pillars Bank, Moodbidri (Prema, Wilson) |
+| B11 | Jacinta doesn't put the cheque down. She holds it up like a… | On it is a list of things that are forbidden, and lottery tickets are… | Kinnigoli Hill Bank, Kinnigoli (Flavia, Shashidhar) |
+| B08 | Four thousand, or forty? Nikhil holds the cheque against the window again.… | But you still don't know whom you're paying. | Shirva Garden Bank, Shirva (Celine, Umesh) |
+| B10 | It is for twenty-five lakh. It has two lines across it, and… | In it, a cheque in dollars. | Bantwal Ferry Bank, Bantwal (Zeenath, Gopal) |
+| B13b | They have black bags, and no time for tea. Nikhil draws them… | And he says that nothing has arrived. | Belman Areca Bank, Belman (Janaki, Darius) |
+| B14 | Look, says Jacinta. Here it says, sent. Eleven past two. And the… | Whose money would it have been? | Kumbhashi Lagoon Bank, Kumbhashi (Netra, Solomon) |
+| B19 | The box is no bigger than a matchbox, red, with a brass… | And the company needs forty lakh. | Hattiangadi Hill Bank, Hattiangadi (Betty, Ismail) |
+| B15 | Nikhil has laid ten coins into a bowl. This is half past… | And this here is my mother's land. | Trasi Beach Bank, Trasi (Ramola, Godwin) |
+| C04 | On the first of June, says Rukmini. In the rain. I brought… | Did anybody ever ask me? | Koppal Fort Bank (Neelamma, Dawood): delivery 5 March, repaired 15 March → appointed day 31 March; 45 days → 29 April; 1,00,000 at 1.5 % for 2 months = 3,022.50 |
+| C04b | In front of the council there are two chairs, and they're close… | He gave it to her, he says softly. | Kushtagi Market Bank (Parvathamma, Mehboob): award 3,60,000 → deposit 2,70,000 |
+| C03 | The woman with the jute bags puts her bundle on the counter.… | And reaches for her purse already. | Devadurga Hill Bank (Gangamma, Khaja): 2.9 − 0.5 = 2.4; 13 − 4 = 9; 20% of 12 = 2.4 |
+| C05 | The yellow line in Imran's list has turned red. For three months,… | That, she says, is another calculation altogether. | Gangavathi Paddy Bank (Rachappa, Sangeetha): finance company, assets ₹130 crore, loan ₹18 lakh < 20 |
+| C06 | Imran's letter had nine lines, and four of them were angry. Savitri… | Take glue with you. | Lingasugur Hill Bank (Mallamma, Murthy): notice 5 July → 3 September; objection 20 July → reply 8 August, 19 days, too late (by 4 August) |
+| C05b | A bad mango you can smell, says Savitri. A bad loan you… | And every word in this letter counts. | Hunasagi Canal Bank (Siddamma, Jaffer): 60 lakh secured + 40 lakh unsecured = 9 + 10 = 19 |
+| C08 | Two sugars, no milk, please, says the thin man. Mister Damle has… | And how much money there is behind it. | Kuknur Mill Bank (Ramanna, Parvathamma): pool 50 crore, 15 crore of it unsecured; equity 400 crore, holding 48 crore = 12 % |
+| C07 | How does one complain against glue? That's really what's written there, in… | And on page two there's a date, and Imran goes pale. | Yadgir Fort Bank (Chandrakala, Devaraj): possession 5 August + 45 = 19 September; loan ₹3 lakh, no money limit |
+| A25 | We bring the customers, you bring the money. Anasuya reads the letter… | Then ten rupees of every hundred must stay with each of us. | Hutridurga Finance, Kunigal (Rukmini, Javed) |
+| C10 | Eleven twenty in the morning. That's what it says on the screen,… | And now I'll call their manager. | Hampi Road Bank (Dyamavva, Farooq): loan 4 lakh → ₹50; repaid 6 October, told 20 November = 45 days, 15 late |
+| A14b | Anasuya has put tea on the table, and biscuits, and a small… | Which list? | Pushpagiri Commercial Bank, Somwarpet (Chandrika, Lokesh) |
+| B09b | Babanna is a deck hand. For two months he hauled in nets… | In the box for collection lies one last cheque, for a customer that nobody… | Ujire Forest Bank, Ujire (Philomena, Dayanand) |
+| B13 | Melwyn is nineteen and wears his best shirt. He doesn't sit. Aunt… | It belongs to a man who has a second one in Dubai. | Koteshwar Temple Bank, Koteshwar (Bharathi, Ronaldo) |
+| B12 | Winnings from the lottery. Money from horse races. Forbidden magazines. Nikhil reads… | And this morning somebody rang him up from the Enforcement Directorate. | Padubidri Beach Bank, Padubidri (Shalet, Rohan) |
+| C06b | The brush is too big for the pot. Imran stands at the… | In it Shivappa asks how one complains against glue. | Koppal is used; Surpur Rock Bank (Mehboob, Neelavva): dues ₹1.50 crore, costs 5 lakh, price 1.70 → residue 15 lakh; 25 % = 42.50 lakh |
+| C07b | On page two there are two newspaper cuttings, glued side by side.… | Especially the sad ones. | Hattigudur Cotton Bank (Basamma, Noorjahan): claim 90, fixed 80 lakh → 40 / 20 lakh; order received 6 May + 30 = 5 June |
+| C08b | He has it with him, in a plastic sleeve. The certificate of… | Only one of them hurts. | Anegundi Stone Bank (Neelakantha, Rehana): fund 290 < 300; cancellation told 3 March → 2 April |
+| C09 | The napkin is still lying there. Twenty-two per cent of the debt,… | Imran sits down. | Mundgod Lamp Bank (Dorji, Sangeetha): payment ₹4 crore after the sale; receipts 50 crore, holder 30 = 60 % < 75 % |
+| C15b | Eight lakh rupees. Shivappa's written it out neatly, with a stamp under… | But the lift costs something. | Jalahalli Granite Bank (Lakshmana): admitted 60 of 85 lakh; set-off 5 → 80; sale 72 − 4 = 68 → short 12 |
