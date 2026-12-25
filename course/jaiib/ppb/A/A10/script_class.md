@@ -48,7 +48,7 @@ N009 · And what may Dinesh do? Only what the letter says. It says, sign cheques
 
 > 1 C: "Agent: only the authority given"
 
-N010 · If I am ill, asks Dinesh, may my son sign for me? He writes better than I. No. Somashekar trusted you, and not your son. Who holds a mandate cannot pass it on.
+N010 · If I am ill, asks Dinesh, may my son sign for me? He writes better than I. No. Somashekar trusted you, and not your son. Whoever holds a mandate cannot pass it on.
 
 > 1 C: "Mandate holder cannot delegate"
 
@@ -182,7 +182,7 @@ N041 · Appanna and Mallamma have a joint savings account. Appanna brings a lett
 
 > 1 C: "Q1. Joint account, mandate signed by one holder" · H: 6 s
 
-N042 · Zeenat sends it back. Mallamma must sign it too.
+N042 · No. Zeenat sends it back. Mallamma must sign it too.
 
 > 1 C: "All joint holders"
 

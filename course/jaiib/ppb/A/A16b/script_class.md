@@ -216,7 +216,7 @@ N049 · Irappa gives in a cheque at half past three in the afternoon. He wants t
 
 > 1 C: "Q2. Presentation at 3:30 PM?" · H: 6 s
 
-N050 · It goes tomorrow. The window for sending closes at three.
+N050 · No, it goes tomorrow. The window for sending closes at three.
 
 > 1 C: "Presentation till 3 PM"
 
@@ -232,7 +232,7 @@ N053 · And a letter from the police. We need a cheque that went through your ba
 
 > 1 C: "Q4. 8-year-old cheque: who has the paper?" · H: 6 s
 
-N054 · Wrong, and he must go to the cellar. The collecting bank keeps it for ten years.
+N054 · No, and he must go to the cellar. The collecting bank keeps it for ten years.
 
 > 1 C: "Presenting bank · 10 years"
 

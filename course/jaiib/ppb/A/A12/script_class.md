@@ -288,7 +288,7 @@ N066 · Mary comes back from Kuwait for good. She is sixty-six. She has an N-R-E
 
 > 1 C: "Q3. Senior extra on an NRE deposit?" · H: 6 s
 
-N067 · There is none on an N-R-E deposit. She can have it from now on, when her money lies in an ordinary deposit.
+N067 · No. There is no extra rate on an N-R-E deposit. She can have it from now on, when her money lies in an ordinary deposit.
 
 > 1 C: "No extra on NRE / NRO"
 

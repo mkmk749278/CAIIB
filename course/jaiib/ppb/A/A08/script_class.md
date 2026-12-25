@@ -168,7 +168,7 @@ N038 · Manoj laughs. You cannot cut a chain into shares. So for a locker, and f
 
 > 1 C: "Locker · safe custody: up to 4, SUCCESSIVE only"
 
-N039 · Now something for the paper, because he asks for the sections. All of them are in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
+N039 · Now something for the paper, because the examiner asks for the sections. All of them are in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
 
 > 1 C: "BR Act: 45ZA deposits · 45ZC safe custody · 45ZE lockers"
 

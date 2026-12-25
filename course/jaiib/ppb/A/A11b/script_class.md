@@ -128,7 +128,7 @@ N028 · Schedule One is the forbidden list. Think of a gambler in his chair. The
 
 > 1 C: "SCHEDULE I = PROHIBITED: lottery · football pools · racing / riding · banned magazines"
 
-N029 · Some items on it are only names from old times, but he asks for them. Call-back services of telephones. Dividends that a company must balance with its exports. And the interest on a special rupee account of a non-resident.
+N029 · Some items on it are only names from old times, but the examiner still asks for them. Call-back services of telephones. Dividends that a company must balance with its exports. And the interest on a special rupee account of a non-resident.
 
 > 1 C: "Schedule I also: call-back telephone services · dividend under dividend balancing · interest on NRSR account funds"
 
@@ -220,7 +220,7 @@ N050 · Mrs Fernandes has a daughter in Doha. She has already received money thi
 
 > 1 C: "Q3. MTSS: 31st remittance in the calendar year" · H: 6 s
 
-N051 · This road is closed until January. Let her send it through a bank.
+N051 · No. This road is closed until January. Let her send it through a bank.
 
 > 1 C: "30 per calendar year reached → bank wire / RDA"
 

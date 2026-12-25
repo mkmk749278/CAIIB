@@ -306,7 +306,7 @@ N070 · Within one month.
 
 > 1 C: "1 month"
 
-N071 · Tell it to Iqbal's wife like this. Who earns dollars may keep them, but not sleep on them: next month they are rupees. Who has come home after years brings his dollars with him, and they may rest and grow. And who has only a few left from a holiday, gets the small account with the D.
+N071 · Tell it to Iqbal's wife like this. Anyone who earns dollars may keep them, but not sleep on them: next month they are rupees. Who has come home after years brings his dollars with him, and they may rest and grow. And who has only a few left from a holiday, gets the small account with the D.
 
 > 1 M: centre "A13: foreign currency accounts of residents" · "EEFC: resident earners · 100 % · no interest · no loan · convert by end of next month · rupees out don't come back · not: loans, investments, rupee ECGC claim" · "RFC: returned NRI, 1 year abroad · NRE / FCNR in · interest · free use" · "RFC(D): any individual · unspent travel money, gifts · no interest · same clock" · "DDA: diamonds · 2 years, Rs 3 crore, max 5 · no interest" · "Ship-manning: only from overseas principal, life of agreement, no credit" · "Abroad: student, LRS, IFSC · fair: 1 month · exporter: end of next month, IFSC 3 months"
 

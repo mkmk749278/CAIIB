@@ -220,7 +220,7 @@ N050 · Nanjegowda has a small purse in his phone, opened with a name and a numb
 
 > 1 C: "Q3. Cash from a small PPI?" · H: 5 s
 
-N051 · No cash from a small purse.
+N051 · No. There is no cash from a small purse.
 
 > 1 C: "Not allowed"
 
@@ -228,7 +228,7 @@ N052 · And his bank takes him eighteen rupees every quarter for messages. In th
 
 > 1 C: "Q4. Flat SMS charge?" · H: 6 s
 
-N053 · That is wrong. He pays for two messages.
+N053 · No. He pays only for two messages.
 
 > 1 C: "Actual usage only"
 

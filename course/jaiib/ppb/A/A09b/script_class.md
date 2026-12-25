@@ -68,7 +68,7 @@ N014 · In a small village a bank may have one working day without the public. H
 
 > 1 C: "Non-public working day: places up to 10,000 people count as rural · must fall between two working days"
 
-N015 · Last week, says Vasudha, a boy at your counter told me to throw my cheque into the box there. Gowri puts her cup down. Never. The box is there for those who like it. Who wants a stamp on his slip gets it at the counter, always.
+N015 · Last week, says Vasudha, a boy at your counter told me to throw my cheque into the box there. Gowri puts her cup down. Never. The box is there for those who like it. Anyone who wants a stamp on the slip gets it at the counter, always.
 
 > 1 C: "Drop box AND acknowledgment at the counter · never refuse the receipt"
 

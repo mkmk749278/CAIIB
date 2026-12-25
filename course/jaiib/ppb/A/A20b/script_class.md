@@ -120,7 +120,7 @@ N026 · And it hung some presents on it. The first is a RuPay card, and in the c
 
 > 1 C: "RuPay card with ACCIDENT COVER: Rs 2 LAKH"
 
-N027 · Careful with that number. Who opened the account up to the twenty-eighth of August twenty eighteen has only one lakh.
+N027 · Careful with that number. Anyone who opened the account up to the twenty-eighth of August twenty eighteen has only one lakh.
 
 > 1 C: "Opened up to 28.8.2018: Rs 1 lakh · after: Rs 2 lakh"
 
@@ -146,7 +146,7 @@ N032 · Teaching people about money is called financial literacy. The country ha
 
 > 1 C: "NATIONAL STRATEGY FOR FINANCIAL EDUCATION: the 5 C approach"
 
-N033 · What you teach is the content. Who teaches needs capacity. The village helps, that is community. Then communication. And at the end all must work together, collaboration.
+N033 · What you teach is the content. The one who teaches needs capacity. The village helps, that is community. Then communication. And at the end all must work together, collaboration.
 
 > 1 C: "Content · Capacity · Community · Communication · Collaboration"
 

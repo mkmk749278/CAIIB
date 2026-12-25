@@ -192,7 +192,7 @@ N043 · Rohini is nineteen. She would like seven thousand rupees a month from th
 
 > 1 C: "Q2. APY Rs 7,000 a month?" · H: 5 s
 
-N044 · The most is five thousand.
+N044 · No. The most is five thousand.
 
 > 1 C: "Max Rs 5,000"
 
@@ -200,7 +200,7 @@ N045 · Colonel Machaiah retired from the army at fifty-two. The scheme for seni
 
 > 1 C: "Q3. SCSS for a retired army officer, 52?" · H: 6 s
 
-N046 · Not for him. For soldiers it begins at fifty.
+N046 · No. For soldiers it begins at fifty.
 
 > 1 C: "Defence: from 50"
 

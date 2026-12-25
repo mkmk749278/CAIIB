@@ -196,7 +196,7 @@ N044 · First, a trust with a clinic. Four thousand pounds have arrived from Lee
 
 > 1 C: "Q1. Contribution arrives, trust not registered · report when?" · H: 7 s
 
-N045 · Wrong. He reports within forty-eight hours, registered or not.
+N045 · No. He reports within forty-eight hours, registered or not.
 
 > 1 C: "48 hours, registered or not"
 
@@ -212,7 +212,7 @@ N048 · Then the clerk of a judge. A university in Toronto invites the judge, an
 
 > 1 C: "Q3. Hospitality in kind to a judge · permission?" · H: 6 s
 
-N049 · It must be asked. A bed is also hospitality.
+N049 · No. The ministry must be asked. A bed is also hospitality.
 
 > 1 C: "Hospitality in kind counts"
 

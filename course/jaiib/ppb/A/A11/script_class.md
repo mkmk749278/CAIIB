@@ -32,7 +32,7 @@ N005 · India once had very little foreign money, and it needed all of it for oi
 
 > 1 C: "FERA 1973: conserve and strictly control scarce foreign exchange"
 
-N006 · Who broke it was treated as a criminal. Thimmaiah remembers a man who had forgotten forty dollars in his coat, and he did not sleep for a week.
+N006 · Anyone who broke it was treated as a criminal. Thimmaiah remembers a man who had forgotten forty dollars in his coat, and he did not sleep for a week.
 
 > 1 C: "FERA: criminal offence"
 
@@ -40,11 +40,11 @@ N007 · Then trade grew, and the lock was in the way of honest people. So Parlia
 
 > 1 C: "FEMA 1999: Regulation → Management"
 
-N008 · FEMA is a civil law. Who breaks it pays, and is not a criminal. And its aim is a friendly one: to make foreign trade and payments easier, and to let the market for foreign money grow in good order.
+N008 · FEMA is a civil law. Anyone who breaks it pays, but is not a criminal. And its aim is a friendly one: to make foreign trade and payments easier, and to let the market for foreign money grow in good order.
 
 > 1 C: "FEMA: civil law · facilitate external trade and payments · orderly development of the forex market"
 
-N009 · Two dates, and he likes to exchange them. Parliament passed it in December nineteen ninety-nine. It began to work on the first of June two thousand.
+N009 · Two dates, and the examiner likes to swap them. Parliament passed it in December nineteen ninety-nine. It began to work on the first of June two thousand.
 
 > 1 C: "Enacted 29 Dec 1999 (Act 42 of 1999) · in force 1 June 2000"
 
@@ -78,7 +78,7 @@ N016 · An Indian, always. But FEMA does not ask for the passport. It asks, wher
 
 > 1 C: "FEMA: residence, NOT citizenship"
 
-N017 · The first test is about days. Who was in India for more than one hundred and eighty-two days in the last financial year is a person resident in India. More than. One hundred and eighty-two alone are not enough.
+N017 · The first test is about days. Anyone who was in India for more than one hundred and eighty-two days in the last financial year is a person resident in India. More than. One hundred and eighty-two alone are not enough.
 
 > 1 C: "Person resident in India: MORE THAN 182 days in the preceding financial year"
 
@@ -264,11 +264,11 @@ N060 · Suman is flying to Doha on Monday, for a three-year job in a hotel. He w
 
 > 1 C: "Q1. Suman: home all year, leaving for a 3-year job → resident after Monday?" · H: 7 s
 
-N061 · From Monday not any more. He leaves for a job, and that is stronger than all the days.
+N061 · Not from Monday on. He leaves for a job, and that is stronger than all the days.
 
 > 1 C: "Person resident outside India"
 
-N062 · Colin is from Canada. Two years ago he came to stay, and he grows vanilla here. He says, I am a foreigner, so FEMA does not speak to me. Is that true?
+N062 · Colin is from Canada. Two years ago he came to stay, and he grows vanilla here. He says, I am a foreigner, so FEMA does not speak to me. Does it?
 
 > 1 C: "Q2. Colin: Canadian, farming in India for 2 years" · H: 6 s
 
@@ -280,7 +280,7 @@ N064 · Ganapathi comes home from Dubai with four thousand eight hundred dollars
 
 > 1 C: "Q3. 4,800 notes + 6,000 TCs · no CDF → right?" · H: 10 s
 
-N065 · He was wrong. Together it is ten thousand eight hundred, and that is over ten.
+N065 · No, he was wrong. Together it is ten thousand eight hundred, and that is over ten.
 
 > 1 C: "Total USD 10,800 > 10,000"
 
@@ -288,7 +288,7 @@ N066 · And his wife wants four thousand dollars in notes for a journey to Libya
 
 > 1 C: "Q4. USD 4,000 in notes for Libya?" · H: 5 s
 
-N067 · She may have it. For Libya it is five thousand.
+N067 · No. The wife may have the four thousand. For Libya it is five thousand.
 
 > 1 C: "Libya: USD 5,000"
 
@@ -356,7 +356,7 @@ N082 · Two thousand.
 
 > 1 C: "USD 2,000"
 
-N083 · You can tell it as one journey. Who goes for a job is a foreigner for FEMA from that day, whatever his passport says. A trip is current, a flat is capital. Who comes home shows the customs what is over ten thousand, or over five thousand in notes. And who goes out takes three thousand in his pocket, or five to Iraq and Libya.
+N083 · You can tell it as one journey. Anyone who goes for a job is a foreigner for FEMA from that day, whatever his passport says. A trip is current, a flat is capital. Anyone who comes home must tell the customs what is over ten thousand, or over five thousand in notes. And who goes out takes three thousand in his pocket, or five to Iraq and Libya.
 
 > 1 M: centre "A11: FEMA and travel money" · "FERA 1973 (control, criminal) → FEMA 1999, in force 1 Jun 2000 (manage, civil) · Finance Ministry, RBI, ED · India + offices abroad" · "Resident: > 182 days last FY · job abroad = non-resident · passport does not matter" · "Currency incl. credit card · direct: 1 USD = Rs · indirect: Rs 100 = USD · reserves: FCA, gold, SDR, RTP" · "Capital: assets / debts across the border · current: the rest · AD-I all, AD-II non-trade" · "In: declare > 10,000 total or > 5,000 notes, to Customs · Rs 25,000; Nepal / Bhutan ≤ Rs 100 notes free · Out: 3,000, Iraq / Libya 5,000 · surrender 180 days, keep 2,000 + coins"
 

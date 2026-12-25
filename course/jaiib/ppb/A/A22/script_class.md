@@ -314,7 +314,7 @@ N072 · The needle is straight again, but the motor is still dead. So, four from
 
 > 1 C: "Memory 1: two exclusions?" · H: 7 s
 
-N073 · Who buys to sell on, and who buys for a business. Second. And who is a consumer, although he earns money with the thing?
+N073 · The one who buys to sell on, and the one who buys for a business. Second. And who is a consumer, although he earns money with the thing?
 
 > 1 C: "Resale · commercial purpose · Memory 2: the exception?" · H: 7 s
 

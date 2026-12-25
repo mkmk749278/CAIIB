@@ -162,7 +162,7 @@ N036 · The other one is only a point where a few digital things are done. That 
 
 > 1 C: "BC-BT (Banking Touchpoint): a few services, fully digital"
 
-N037 · Who works in the first sort must pass an examination of our own institute, I-I-B-F. He has nine months for it.
+N037 · Whoever works in the first sort must pass an examination of our own institute, I-I-B-F. He has nine months for it.
 
 > 1 C: "BC-BO operator: IIBF Advanced BC Certification within 9 MONTHS"
 

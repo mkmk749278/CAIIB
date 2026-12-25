@@ -250,7 +250,7 @@ N057 · Question four. On another cheque the payee's name was changed, and one c
 
 > 1 C: "Q4. Alteration visible → s. 89?" · H: 6 s
 
-N058 · No protection. It could be seen.
+N058 · No. The change could be seen.
 
 > 1 C: "Apparent alteration: no protection"
 

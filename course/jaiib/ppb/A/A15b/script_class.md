@@ -130,7 +130,7 @@ N028 · In the middle of this Keerthana turns pale. She has found a slip in her 
 
 > 1 C: "Stop-payment instruction overlooked · Rs 12,000 paid to a painter"
 
-N029 · What now? The money went out by mistake. The Contract Act has a simple sentence for that, Section seventy-two. Who got money by mistake must give it back.
+N029 · What now? The money went out by mistake. The Contract Act has a simple sentence for that, Section seventy-two. Anyone who got money by mistake must give it back.
 
 > 1 C: "Contract Act s. 72: money paid by MISTAKE must be repaid"
 
