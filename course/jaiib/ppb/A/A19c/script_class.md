@@ -1,6 +1,6 @@
 # A19c · "When the Government Uses Our Counter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split third part of A19 (government business, pension and insurance schemes, basic services)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A15.13 (government business), A15.14 (social security schemes, small savings, service charges).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Mallige (flower seller, 34), her brother Shivu (income-tax payer, 29), Subbarao (retired officer, 62). Case: Sita Commercial Bank, Koppa: Ganesh, Fakruddin, Rohini, Colonel Machaiah.
@@ -94,7 +94,7 @@ N020 · In a very old question you may read that the government pays something o
 
 > 1 C: "Govt co-contribution: only early joiners (June 2015 – March 2016) · 50 % or Rs 1,000 a year, whichever is LOWER, 5 years"
 
-N021 · Who watches over it? Not RBI and not SEBI. There is a separate house for pensions, P-F-R-D-A. It looks after the large National Pension System as well.
+N021 · Who watches over it? Not RBI and not SEBI. There is a separate regulator for pensions, P-F-R-D-A, the Pension Fund Regulatory and Development Authority. It looks after the large National Pension System as well.
 
 > 1 C: "Regulator: PFRDA (Pension Fund Regulatory and Development Authority) · also NPS"
 
@@ -142,11 +142,11 @@ N031 · But RBI has no counter in Hosapete. So it takes other banks as its helpe
 
 > 1 C: "AGENCY BANKS, appointed under s. 45"
 
-N032 · Not every bank may be one. If RBI had to put a bank under special watch, because it is not healthy, it gets no new work of this kind.
+N032 · Not every bank may be one. If RBI has placed a bank under P-C-A, Prompt Corrective Action, because of weak financial health, it cannot take up new agency business.
 
 > 1 C: "Not: banks under PCA (Prompt Corrective Action) or moratorium"
 
-N033 · And the agency commission? For a tax paid with paper at our counter, forty rupees. If it came by computer, twelve. And for each pension that we pay out, eighty rupees.
+N033 · And the agency commission? For a physical tax receipt at our counter, forty rupees. For an electronic one, twelve rupees. And for each pension that we pay out, eighty rupees.
 
 > 1 C: "Commission (1 Apr 2025): Rs 40 physical receipt · Rs 12 e-receipt · Rs 80 per pension payment"
 
@@ -166,11 +166,11 @@ N037 · One thousand and forty rupees. Four hundred, two hundred and forty, and 
 
 > 1 C: "10 × 40 + 20 × 12 + 5 × 80 = 1,040"
 
-N038 · And what may we take from Mallige for our own work? The Board decides about our charges, but they must be fair, and not far away from what the work costs us.
+N038 · That is what RBI pays us. And what may we take from Mallige herself, for our own services? The Board decides about our charges, but they must be reasonable, and not far away from what the work costs us.
 
 > 1 C: "Service charges: Board-approved, transparent, reasonable, near the average cost"
 
-N039 · For small things there is a special protection. If she wants to send up to ten thousand rupees somewhere, or we collect less than ten thousand for her, we must do it for a small price. And nobody may say to her, first take a card.
+N039 · For small things there is a special protection. If she wants to send up to ten thousand rupees somewhere, or we collect less than ten thousand for her, we must do it for a small price. And nobody may tell her that she must first take a card, or buy anything else.
 
 > 1 C: "BASIC SERVICES: remittance up to Rs 10,000 · collection below Rs 10,000 · not bundled"
 
@@ -260,7 +260,7 @@ N059 · The basket is nearly empty. Tell me four things. One. For how many years
 
 > 1 C: "Memory 1: APY contribution?" · H: 5 s
 
-N060 · Twenty. Second. Which house watches over pensions?
+N060 · Twenty. Second. Who watches over pensions?
 
 > 1 C: "20 years · Memory 2: pension regulator?" · H: 5 s
 

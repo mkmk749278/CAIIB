@@ -1,6 +1,6 @@
 # A18b · "Money in the Phone, Money from the Government" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A18 (mobile banking, IMPS, UPI, wallets, DBT)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A15.7 (DBT, EBT), A15.8 (mobile banking), A15.9 (prepaid instruments, NPCI systems).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Akkamma (grandmother with a button phone), her granddaughter Bhoomika. Case: Shimsha Commercial Bank, Maddur: Darshan, Sundari, Joel, Nanjegowda.
@@ -40,7 +40,7 @@ N007 · How does the motorbike find the other man? One could give the long accou
 
 > 1 C: "IMPS by mobile number + MMID"
 
-N008 · This name has seven digits. Mobile Money Identifier, M-M-I-D. It has come up more than twenty times. Seven, not five.
+N008 · This code has seven digits: the Mobile Money Identifier, or M-M-I-D. It has been asked more than twenty times in past exams. Remember: seven digits, not five.
 
 > 1 C: "MMID = MOBILE MONEY IDENTIFIER · 7 DIGITS"
 
@@ -48,7 +48,7 @@ N009 · Why must it be there at all? Because one phone can belong to three accou
 
 > 1 C: "One mobile, several accounts → one MMID each · 4 digits bank + 3 digits account"
 
-N010 · And if something goes wrong, you give us a number for that payment. On this road it has twelve digits. So put it beside the other two.
+N010 · And if something goes wrong, you give us a number for that payment. For I-M-P-S and for U-P-I it has twelve digits. Put it beside the sixteen of NEFT and the twenty-two of R-T-G-S.
 
 > 1 C: "Reference number: IMPS / UPI 12 digits (RRN) · NEFT 16 · RTGS 22"
 
@@ -60,7 +60,7 @@ N012 · All these roads for small money were built by one house, the National Pa
 
 > 1 C: "NPCI: runs IMPS, UPI, NACH, AePS, NETC (FASTag), Bharat Connect"
 
-N013 · Do the banks pay each other each time when Bhoomika buys a tea? That would be mad. They count together, ten times a day, and then the difference travels by the taxi that you know.
+N013 · Do the banks pay each other every time Bhoomika buys a tea? That would be far too much work. They add it all up ten times a day, and then only the difference travels by the taxi that you know.
 
 > 1 C: "UPI: banks settle 10 times a day, net, through RTGS"
 
@@ -94,7 +94,7 @@ N020 · May every bank simply begin with all this? If it only wants to show you 
 
 > 1 C: "Mobile banking with TRANSACTIONS: prior approval of RBI · view-only: not needed (since 1 Jan 2026)"
 
-N021 · In the older papers the office of RBI that gives this yes has a name, the Department of Payment and Settlement Systems.
+N021 · In older exam papers, the RBI office that grants this approval is called the Department of Payment and Settlement Systems.
 
 > 1 C: "Approval by: Department of Payment and Settlement Systems (DPSS)"
 
@@ -124,7 +124,7 @@ N027 · Bhoomika has something else in her phone, a small purse. She has put thr
 
 > 1 C: "PREPAID PAYMENT INSTRUMENT (PPI): load first, spend later · wallet, card"
 
-N028 · To get it she gave only her name and her phone number. So little is known about her, and so the purse is small, and it has a lid.
+N028 · To open it, she gave only her name and phone number. Because very little is verified about her, it is a small wallet with strict limits.
 
 > 1 C: "SMALL PPI: opened with minimum details"
 
@@ -136,9 +136,9 @@ N030 · And in a whole year? Twelve months times ten thousand, one lakh twenty t
 
 > 1 C: "Rs 1,20,000 in a financial year"
 
-N031 · What may she do with it? Buy things. She may not take cash out of it, and she may not send it to a friend.
+N031 · What may she do with it? Buy things. She may not take cash out of it, and she may not send it to a friend. There are two kinds of it. One can also be filled with cash. The other one only from a bank account, a credit card, or a real, checked purse.
 
-> 1 C: "Small PPI: only goods and services · NO cash withdrawal · NO fund transfer"
+> 1 C: "Small PPI: only goods and services · NO cash withdrawal · NO fund transfer · without cash loading: only from bank account / credit card / full-KYC PPI"
 
 N032 · If she wants that, she shows her full papers. Then the purse becomes a real one, with up to two lakh inside.
 
@@ -178,7 +178,7 @@ N040 · So now it is many banks in a district, and one of them leads. In each vi
 
 > 1 C: "Then: 'One District – MANY BANKS – ONE LEADER BANK' · merged with Financial Inclusion Plans, Service Area Approach"
 
-N041 · In every district there is a round table for it, with the district office and the banks.
+N041 · In every district there is a committee for it, in which the district office and the banks sit together.
 
 > 1 C: "District-level DBT Implementation Coordination Committee · States, district administration, banks"
 
@@ -196,7 +196,7 @@ N044 · The first and the last.
 
 ## Maddur, Shimsha Commercial Bank
 
-N045 · Down to Maddur, where the trains stop for the vadas. At Shimsha Commercial Bank, Darshan helps people with their telephones.
+N045 · Let us see if it holds in another branch. Down to Maddur, where the trains stop for the vadas. At Shimsha Commercial Bank, Darshan helps people with their telephones.
 
 > 1 C: "Case: Shimsha Commercial Bank, Maddur · Darshan"
 

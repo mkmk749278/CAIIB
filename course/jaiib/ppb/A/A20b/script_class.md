@@ -1,6 +1,6 @@
 # A20b · "An Account for the Cousin" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second part of A20 (inclusion, strategy, PMJDY, literacy, RSETI)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A16.1 (financial inclusion), A16.4 (financial literacy, RSETI).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Parvathi (22, Mallige's cousin), Mallige. Case: Kali Commercial Bank, Dandeli: Ashwin, Beena, Mohan, Zubeda.
@@ -92,7 +92,7 @@ N019 · Parvathi has sat down now, at the very edge of the chair. How much must 
 
 > 1 C: "Minimum balance: ZERO"
 
-N020 · You know this account from our shelf of deposits. The basic one, B-S-B-D. No minimum. She can put in as often as she likes, and as much.
+N020 · You know this account from our shelf of deposits. The basic one, the Basic Savings Bank Deposit account, B-S-B-D. No minimum. She can put in as often as she likes, and as much.
 
 > 1 C: "BSBD account (recall): zero minimum · no limit on deposits"
 
@@ -108,7 +108,7 @@ N023 · No, one for each person, over all banks. So Keerthana lets her sign that
 
 > 1 C: "ONE per person across all banks · declaration"
 
-N024 · And if a thief gets at her account through somebody else's fault, she tells us within three working days, and loses nothing. From the fourth to the seventh day, for this kind of account, it is five thousand at the most.
+N024 · And one more protection. If a thief gets at her account through somebody else's fault, and she tells us within three working days, her liability is zero. From the fourth to the seventh day, for this kind of account, it is five thousand at the most.
 
 > 1 C: "Third-party breach: within 3 working days → zero · 4 to 7 days → max Rs 5,000"
 
@@ -154,7 +154,7 @@ N034 · In the districts there are centres for it, Financial Literacy Centres. T
 
 > 1 C: "FINANCIAL LITERACY CENTRES (FLC) · CFL: free camps in rural blocks"
 
-N035 · And once a year RBI makes a whole week out of it. In February twenty twenty-six the subject was K-Y-C, your first step to safe banking.
+N035 · And once a year RBI observes Financial Literacy Week. In February twenty twenty-six the theme was K-Y-C, your first step to safe banking.
 
 > 1 C: "Financial Literacy Week, Feb 2026: "KYC – Your First Step to Safe Banking""
 
@@ -168,7 +168,7 @@ N037 · R-S-E-T-I. A Rural Self Employment Training Institute. A school where a 
 
 > 1 C: "RSETI = RURAL SELF EMPLOYMENT TRAINING INSTITUTE"
 
-N038 · The idea was born in Karnataka, from a temple trust and Canara Bank together. That first school was called RUDSETI. The government liked it, and made it for all of India.
+N038 · The idea was born in Karnataka, from a temple trust and Canara Bank together. That first institute was called RUDSETI, the Rural Development and Self Employment Training Institute. The government liked it, and made it for all of India.
 
 > 1 C: "Modelled on RUDSETI (SDME Trust + Canara Bank)"
 
@@ -272,7 +272,7 @@ N062 · Four, about the basic account. A: only one for each person. B: deposits 
 
 > 1 C: "4. BSBD: A one per person · B deposits max Rs 1 lakh a year · C 3 withdrawals" · H: 7 s
 
-N063 · Only A. The one lakh belongs to the small account, with weak papers.
+N063 · Only A. The one-lakh annual credit cap applies to a Small Account opened without full KYC documents.
 
 > 1 C: "A · Rs 1 lakh a year = SMALL ACCOUNT"
 

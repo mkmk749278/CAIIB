@@ -1,6 +1,6 @@
 # A19b · "Other People's Shares: Portfolio and Merchant Banking" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second part of A19 (portfolio management, merchant banking)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A15.11 (portfolio management, wealth management), A15.12 (merchant banking).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027". SEBI merchant-banker categories as amended from 3 January 2026.
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Mr Ballal (sold a hotel), Mrs Devanand (Tunga Biscuits wants to sell shares to the public). Case: Kumudvathi Commercial Bank, Shikaripura: Lokesh, Dr Zubeida, Harivardhan.
@@ -82,7 +82,7 @@ N017 · Why send them away? Because this is a sport for people who can lose. A b
 
 > 1 C: "Protects small investors"
 
-N018 · Mr Ballal has sixty. So he qualifies. What does it cost? They may not take a fee at the door, before anything is done.
+N018 · Mr Ballal has sixty. So he qualifies. What does it cost? They may not take a fee in advance, before anything is done.
 
 > 1 C: "No UP-FRONT fees"
 
@@ -124,7 +124,7 @@ N027 · He finds the right price. For that he asks the investors, how much would
 
 > 1 C: "BOOK BUILDING: price found from investors' bids"
 
-N028 · And he can promise her something, as a business of its own: if nobody wants the shares, we buy them. That is underwriting. Yes, you met it with the biscuits. There it did not belong into the basket. Here it does.
+N028 · And he can promise her something, as a business of its own: if nobody wants the shares, we buy them. That is underwriting. Yes, you met underwriting earlier with the biscuits. It did not belong in that basket, but it belongs right here.
 
 > 1 C: "UNDERWRITING: commitment to buy unsold shares"
 
@@ -132,23 +132,23 @@ N029 · May he do everything? He may not be the broker on the stock exchange, no
 
 > 1 C: "Not a broker / market maker · core work (due diligence, offer document) cannot be OUTSOURCED"
 
-N030 · Also here SEBI stands at the door. Since January twenty twenty-six there are two classes.
+N030 · Here too, SEBI sets the rules. Since January twenty twenty-six, merchant bankers have two categories.
 
 > 1 C: "SEBI: two categories since 3 January 2026"
 
-N031 · The first class may do all, also bring a large company to the big exchange. For that it must be worth fifty crore.
+N031 · Category One may do all, also bring a large company to the big exchange. For that it must be worth fifty crore.
 
 > 1 C: "CATEGORY I: all activities incl. main-board equity issues · net worth Rs 50 CRORE"
 
-N032 · The second class is worth ten crore, and it may do the rest, but not the shares on the main board.
+N032 · Category Two is worth ten crore, and it may do the rest, but not the shares on the main board.
 
 > 1 C: "CATEGORY II: all except main-board equity public issues · net worth Rs 10 CRORE"
 
-N033 · In old books there is one class with five crore.
+N033 · In old books there is only one kind for all this, with five crore.
 
 > 1 C: "Old: one category, Rs 5 crore"
 
-N034 · And how much may he promise with underwriting? Not without end. Twenty times the money that he has quickly at hand.
+N034 · And how much underwriting can he promise? There is a limit: twenty times his liquid funds on hand.
 
 > 1 C: "Underwriting: max 20 × LIQUID net worth · liquid: Cat I Rs 12.5 crore, Cat II Rs 2.5 crore"
 
@@ -160,7 +160,7 @@ N036 · No. Twenty times eight is one hundred and sixty. He may take twenty more
 
 > 1 C: "20 × 8 = 160 · 160 − 140 = 20"
 
-N037 · And our bank? It may underwrite, in its own department or in a daughter company. So here the rule is softer than with Mr Ballal's portfolio.
+N037 · What about our bank? It can do underwriting either through its own department or through a subsidiary company, so the rule here is softer than it is for Mr Ballal's portfolio.
 
 > 1 C: "Banks: underwriting departmentally OR through a subsidiary · PMS: only through a group entity"
 
@@ -192,7 +192,7 @@ N043 · Thirty-five lakh.
 
 ## Shikaripura, Kumudvathi Commercial Bank
 
-N044 · Off to Shikaripura. Kumudvathi Commercial Bank has a new officer, Lokesh, and he has read a book about shares.
+N044 · Let somebody else decide now. Off to Shikaripura. Kumudvathi Commercial Bank has a new officer, Lokesh, and he has read a book about shares.
 
 > 1 C: "Case: Kumudvathi Commercial Bank, Shikaripura · Lokesh"
 
