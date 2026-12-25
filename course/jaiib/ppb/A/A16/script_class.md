@@ -64,15 +64,15 @@ N013 · Fourth, we were not careless. The Act says, without negligence. That is 
 
 > 1 C: "4. Without NEGLIGENCE"
 
-N014 · When is a bank careless? When the account of a clerk suddenly gets cheques that are made out to his employer. When nobody asked for a new customer's papers. And when an account payee cheque for the wife goes into the husband's account.
+N014 · When is a bank careless? When the account of a clerk suddenly gets cheques that are made out to his employer. When nobody asked a new customer for his K-Y-C papers. And when an account payee cheque for the wife goes into the husband's account.
 
 > 1 C: "Negligence: KYC missing · employer's cheques into a clerk's account · A/c payee cheque for a third party"
 
-N015 · Now a fine point. Sometimes we credit the customer before the money has come from the other bank. Then somebody may say, you were not collecting any more, it was your own money. The Act says, that does not matter. The shelter stays.
+N015 · Now a fine point. Sometimes we credit the customer before the money has come from the other bank. Then somebody may say, you did not collect this cheque for him. You had already paid him, so you collected it for yourself. The Act says, that does not matter. The shelter stays.
 
 > 1 C: "Credited before realisation: s. 131 still protects"
 
-N016 · And does it hold for a demand draft too? Yes, one letter further, one hundred and thirty-one A.
+N016 · And does it hold for a demand draft too? Yes, and for that there is a Section of its own, one hundred and thirty-one A. It was needed, because a draft is not a cheque.
 
 > 1 C: "s. 131A: demand drafts"
 
@@ -122,11 +122,11 @@ N027 · If it was really lost in the other bank, we take it back from there afte
 
 > 1 C: "Recover later from the paying bank, if lost there"
 
-N028 · Yashodha likes that. And what does it cost me, she asks? For a savings account nothing, up to one lakh rupees. How fast it goes today, you will see in the next class.
+N028 · Yashodha likes that. And what does it cost me, she asks? For a savings account nothing, up to one lakh rupees. How a cheque travels today, you will see in the next class.
 
 > 1 C: "Collection charge, savings account: NIL up to Rs 1,00,000"
 
-N029 · And how it works, and how fast, every bank has written down. It is called the Cheque Collection Policy. It also lays down what the bank must pay if it is late.
+N029 · And how many days it may take, every bank has written down. It is called the Cheque Collection Policy. It also lays down what the bank must pay if it is late.
 
 > 1 C: "Every bank: Cheque Collection Policy · immediate credit, time limits, compensation"
 
@@ -148,7 +148,7 @@ N033 · In both. The first it takes over at once. For the second it pays, althou
 
 ## A bill takes longer
 
-N034 · A cheque is not the only paper that we collect. Basavaraj has sold cotton to a mill, and he has written a bill: pay me in so many days. He gives it to us. It travels to the mill by post, the mill sees it and pays, and the money travels back.
+N034 · A cheque is not the only paper that we collect. There is also the bill. Basavaraj has sold cotton to a mill. He writes to the mill, pay me this sum in so many days, and signs it. That is a bill of exchange. He gives it to us. It travels to the mill by post, the mill sees it and pays, and the money travels back.
 
 > 1 C: "Collection of BILLS: a seller's written claim on the buyer"
 
@@ -160,17 +160,17 @@ N036 · What takes longer, costs the bank something. It pays the savings rate, a
 
 > 1 C: "Delay beyond that: SAVINGS RATE + 2 % a year"
 
-N037 · The savings rate is three per cent. A bill of one lakh rupees comes in seventy-three days late. How much does the bank owe?
+N037 · The savings rate is three per cent. A bill of one lakh rupees comes in seventy-three days late. Seventy-three days are one fifth of a year. How much does the bank owe?
 
 > 1 C: "Rs 1,00,000 · 73 days late · savings rate 3 % → compensation?" · H: 20 s
 
-N038 · One thousand rupees. Five per cent on one lakh is five thousand for a year, and seventy-three days are a fifth of it.
+N038 · One thousand rupees. Five per cent on one lakh is five thousand for a year, and we take a fifth of it.
 
 > 1 C: "1,00,000 × 5 × 73 ÷ 36,500 = 1,000"
 
 ## The box by the door
 
-N039 · Back to our own door, because about one thing people get angry every day. Beside the door hangs a box. You throw your cheque in, and you go.
+N039 · So much for bills. Now back to cheques, and to a thing about which people get angry every day. Beside our door hangs a box. You throw your cheque in, and you go.
 
 > 1 C: "Cheque DROP BOX"
 
@@ -182,11 +182,11 @@ N041 · And what if a cheque that we sent out comes back unpaid? Then Yashodha m
 
 > 1 C: "Unpaid cheque: back to the customer within 24 hours, signed memo with the reason"
 
-N042 · Some of these unpaid cheques our Head Office wants to know about. Those of one crore and more. And every unpaid one that was written for a stock exchange. Every three months a committee of the Board looks at that list.
+N042 · A very large unpaid cheque can be a sign of fraud. So about some of them our Head Office wants to know. Those of one crore and more. And every unpaid one that was written for a stock exchange. Every three months a committee of the Board looks at that list.
 
 > 1 C: "MIS: bounced cheques ≥ Rs 1 crore + all in favour of stock exchanges · quarterly to the Audit / Management Committee"
 
-N043 · One last thing at the counter. In our National Calendar the year has another number. It is called Saka Samvat. A gentleman comes with a cheque that is dated like that, and the young clerk wants to send him away. Right or wrong?
+N043 · And one more thing about the date on a cheque. India has a National Calendar of its own, the Saka Samvat, with other months and another year number. RBI says, such a date is as good as any other. A gentleman comes with a cheque that is dated like that, and the young clerk wants to send him away. Right or wrong?
 
 > 1 C: "Date in Saka Samvat (National Calendar) → valid?" · H: 6 s
 
@@ -284,7 +284,7 @@ N065 · No.
 
 ## From memory
 
-N066 · Before we close the drawer, look into it once more, please. Four things. One. Name the four posts of the shelter.
+N066 · Close your eyes for a minute, please. Four things. One. Name the four posts of the shelter.
 
 > 1 C: "Memory 1: s. 131, four conditions?" · H: 12 s
 

@@ -1,6 +1,6 @@
 # A10b · "The Banker's Own Rights: Lien, Set-off, Appropriation" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A10 (lien, set-off, appropriation, Clayton's rule)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 28 of 28 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A7.3 (lien), A7.4 (set-off), A7.5 (appropriation), A18.4 (right to interest and charges).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customer: Somashekar (two lorries). Case: Vedavathi Commercial Bank, Chitradurga: Ashraf, Pampanna, Sharada.
@@ -64,7 +64,7 @@ N013 · Something that came for one purpose only. A man gives us papers and says
 
 > 1 C: "NO lien: given for a specific purpose · trust money"
 
-N014 · And what was never really given to us at all: a stolen chain, or a purse that somebody forgot on the counter.
+N014 · And we cannot hold anything that was never genuinely handed to us, such as a stolen chain, or a purse somebody forgot on the counter.
 
 > 1 C: "NO lien: stolen goods · things left behind by mistake"
 
@@ -98,7 +98,7 @@ N021 · What do we hold in our hands? A paper. Not the land, not a right in it, 
 
 > 1 C: "No possession · no charge · no right to sell"
 
-N022 · And if she breaks her word? Then we can go to court and ask the judge to stop her. That is all, and it is better than nothing.
+N022 · And if she breaks her word? Then we can go to court and ask the judge to stop her. That is all. We cannot sell the land.
 
 > 1 C: "Breach → court (injunction / decree)"
 
@@ -214,7 +214,7 @@ N049 · In one loan there is the same question again, between interest and princ
 
 > 1 C: "Part payment: interest first, then principal"
 
-N050 · What happens here? A farmer has a loan from twenty twenty-one that is time-barred, and a new one. He sends ten thousand rupees and writes on the slip: for the new one. The clerk books it to the old one, because old debts are dangerous.
+N050 · What happens here? A farmer has a loan from twenty twenty-one that is time-barred, and a new one. He sends ten thousand rupees and writes on the slip: for the new one. The clerk books it to the old one, because old debts are dangerous. Is he right?
 
 > 1 C: "Slip says: new loan · clerk credits the time-barred one → right?" · H: 7 s
 
@@ -236,7 +236,7 @@ N054 · Somashekar drew fifty thousand in January, sixty in February, and sevent
 
 > 1 C: "Debits: Jan 50,000 · Feb 60,000 · Mar 70,000 · credit Apr 1,00,000"
 
-N055 · So ten thousand of February are left, and all of March. Eighty thousand.
+N055 · So ten thousand of February is left, and the seventy thousand of March. Together eighty thousand.
 
 > 1 C: "Left: Feb 10,000 + Mar 70,000 = 80,000"
 
@@ -374,7 +374,7 @@ N087 · On the N-R-E savings account.
 
 > 1 C: "NRE savings"
 
-N088 · If you must explain it to Somashekar, say it like this. What came to us as to a banker, we may hold, and even sell. What you gave us only to keep, we do not touch. Plus and minus of the same man we put together, if the minus is due. And when you pay, you speak first.
+N088 · If you must explain it to Somashekar, say it like this. What came to us in our business as a bank, we may hold, and even sell. What you gave us only to keep, we do not touch. We can put the plus and the minus of the same customer together, if the debt is due. And when you pay, you speak first.
 
 > 1 M: centre "A10b: the banker's own rights" · "Lien: s. 170 particular (tailor) · s. 171 general (banker) · implied pledge: sell after notice, no court · not on safe custody, locker, specific purpose, trust, stolen, forgotten, NRE savings" · "Negative lien: promise only, no charge" · "Set-off: same man, same capacity, due now, no contrary agreement · all branches one · automatic on death, insanity, insolvency, orders · bank → tax → court" · "Partner → firm yes, firm → partner no · sole → joint loan yes, joint → sole loan no" · "Appropriation: 59 debtor · 60 creditor (time-barred too) · 61 oldest first" · "Clayton: running account, first in first out · rule off on death, retirement, revocation, second charge"
 
