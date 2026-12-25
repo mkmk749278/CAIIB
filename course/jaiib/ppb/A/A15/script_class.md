@@ -1,6 +1,6 @@
 # A15 · "To Pay or Not to Pay: The Paying Banker" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A15 (checking a cheque, duty to pay, forged signature, forged endorsement, alteration)
+- Status: **c3 LOCKED (25 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 9+ (Gemini 2) and 9 / 9 / 9 / 9 (Gemini 3) (clarity, flow, exam, keep watching)
 - Syllabus: A12.2 (cheque rules), A12.4 (paying banker), A12.8 (forgery), A13.1–A13.3 (duty, protection, material alteration).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Basavaraj (cotton), Mr Kulkarni (owner of a rice mill), his son Nitin (12). Case: Hiranyakeshi Commercial Bank, Nipani: Lakshman, Fatima, Bosco.
@@ -178,7 +178,7 @@ N040 · Our own drafts have the same shelter, in a Section with a letter, eighty
 
 > 1 C: "s. 85A: same protection for bank's demand drafts"
 
-N041 · But all this holds only under one condition. You must have paid in due course, honestly, and with care. At midnight, to a man who is sweating and cannot say how he is called? Then no Section will help you.
+N041 · But all this holds only under one condition. You must have paid in due course, honestly, and with care. At midnight, to a man who is sweating and cannot even tell you his name? Then no Section will help you.
 
 > 1 C: "Condition for ss. 85, 85A, 89, 128: PAYMENT IN DUE COURSE (s. 10)"
 
@@ -196,7 +196,7 @@ N044 · The one of Mr Kulkarni. At the other Section eighty-five holds the umbre
 
 ## Somebody has worked on it
 
-N045 · And the changed cheque, the one with Suresh over Ramesh? If the name, the amount, the date, or the crossing is changed, that is a material alteration, Section eighty-seven. The paper becomes void against all who did not agree to it.
+N045 · And the changed cheque, the one with Suresh over Ramesh? If the name, the amount, the date, or the crossing is changed without consent, that is a material alteration, Section eighty-seven. The paper becomes void against all who did not agree to it.
 
 > 1 C: "MATERIAL ALTERATION, s. 87: date, amount, payee, crossing → void against anyone who did not consent"
 
@@ -238,7 +238,7 @@ N054 · Not one rupee.
 
 > 1 C: "Mandate invalid · bank bears the loss"
 
-N055 · Question three. A bearer cheque has on its back: pay only to Mary. A man brings it. He looks quiet, and he gives his name and address. May Lakshman pay the man?
+N055 · Question three. A bearer cheque has on its back: pay only to Mary. A man brings it. Nothing about him looks suspicious, and he gives his name and address. May Lakshman pay the man?
 
 > 1 C: "Q3. Bearer cheque, 'Pay Mary only' on the back" · H: 8 s
 
@@ -246,7 +246,7 @@ N056 · He may. Once a bearer, always a bearer.
 
 > 1 C: "s. 85(2)"
 
-N057 · Question four. On another cheque the payee's name was changed, and one can see it with a simple lamp. Lakshman has no lamp, he says, and he paid. Does the law protect him?
+N057 · Question four. On another cheque the payee's name was changed, and under the small blue lamp on every counter you can see it. Lakshman did not switch the lamp on, and he paid. Does the law protect him?
 
 > 1 C: "Q4. Alteration visible → s. 89?" · H: 6 s
 

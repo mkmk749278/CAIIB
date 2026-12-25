@@ -1,6 +1,6 @@
 # B16 · "Two Thousand Boxes of Dates" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B16 (letter of credit: idea, parties, rules, the limit)
+- Status: **c2 LOCKED (25 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B11.1, B11.2, B11.6 (letters of credit, parties, UCP 600).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siraj (imports dates), Hassan in Basra (sells them). Case: Adan Commercial Bank, Karanja: Neelam, Mr Thakare, Zulfikar, a mill.
@@ -102,7 +102,7 @@ N022 · And on whose request is a letter of credit opened?
 
 > 1 C: "LC opened at the request of?" · H: 4 s
 
-N023 · On that of the buyer, the applicant.
+N023 · At the request of the buyer, the applicant.
 
 > 1 C: "Applicant"
 
@@ -112,7 +112,7 @@ N024 · So, the sand. The boxes arrive, Siraj opens one, and it is full of sand.
 
 > 1 C: "Documents perfect, goods bad"
 
-N025 · Because we are bankers, and no date traders. We cannot fly to Basra and open boxes. We can read papers. If each paper is right, we must pay.
+N025 · Because we are bankers, not date traders. We cannot fly to Basra and open boxes. We can read papers. If each paper is right, we must pay.
 
 > 1 C: "BANKS DEAL WITH DOCUMENTS, NOT WITH GOODS (Article 5)"
 
@@ -146,7 +146,7 @@ N032 · We, the issuing bank.
 
 ## One rule book for the world
 
-N033 · How can a bank in Basra and a bank in Hosapete understand each other? They have one book. It is made by the International Chamber of Commerce, and it is called U-C-P six hundred.
+N033 · How can a bank in Basra and a bank in Hosapete understand each other? They have one book. It is made by the International Chamber of Commerce, and it is called U-C-P six hundred, the Uniform Customs and Practice for Documentary Credits.
 
 > 1 C: "UCP 600: Uniform Customs and Practice for Documentary Credits, by the ICC"
 
@@ -192,7 +192,7 @@ N043 · Forty lakh. Six rounds in a year.
 
 > 1 C: "360 ÷ 60 = 6 · 240 ÷ 6 = Rs 40 lakh"
 
-N044 · And what if another bank buys the papers that we have promised to pay? For its capital it need not look at Siraj. It looks at us, a bank. So the risk weight is only twenty per cent.
+N044 · One small number more. Another bank may buy the papers that we have promised to pay. How much capital must it keep aside for that? It need not look at Siraj, it looks at us, a bank. So the risk weight is only twenty per cent.
 
 > 1 C: "Bills bought under an LC: exposure on the ISSUING BANK → risk weight 20 %"
 

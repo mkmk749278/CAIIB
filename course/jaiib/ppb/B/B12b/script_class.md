@@ -1,6 +1,6 @@
 # B12b · "A Second Chance, or a Sale" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B12 (restructuring, sale of bad loans, ARCs)
+- Status: **c2 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.10, B7.11, B7.12 (resolution of stressed assets, sale of NPAs, asset reconstruction companies).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siddappa (welding shop), Mrs D'Souza (steel mill), Mr Venkatramana (buys bad loans). Case: Wainganga Commercial Bank, Bhandara: Rohit, Sushma Rice Mills, Gulshan, Mrs Meshram.
@@ -74,17 +74,17 @@ N015 · If the day moves, is her loan bad? Not at once. For roads, power and por
 
 > 1 C: "Allowed delay: INFRASTRUCTURE up to 3 YEARS · others, also commercial real estate, up to 2 YEARS"
 
-N016 · In old question papers there is one more word, C-D-R, corporate debt restructuring. Its first group was for standard and substandard loans. RBI closed that door in February twenty eighteen.
-
-> 1 C: "CDR (corporate debt restructuring): Category 1 = standard + substandard · WITHDRAWN 12 Feb 2018"
-
-N017 · A power plant and a hotel are both late with their opening. How many years may each of them have?
+N016 · A power plant and a hotel are both late with their opening. How many years may each of them have?
 
 > 1 C: "Power plant · hotel → allowed delay?" · H: 6 s
 
-N018 · Three for the power plant, two for the hotel.
+N017 · Three for the power plant, two for the hotel.
 
 > 1 C: "3 · 2 years"
+
+N018 · One quick note for old question papers: you may see C-D-R, corporate debt restructuring. Its Category One covered standard and substandard loans. RBI closed that scheme in February twenty eighteen.
+
+> 1 C: "CDR (corporate debt restructuring): Category 1 = standard + substandard · WITHDRAWN 12 Feb 2018"
 
 ## The man in the tie
 
@@ -142,7 +142,7 @@ N031 · Today the clock is with the buyer. Another bank that buys a bad loan mus
 
 > 1 C: "Buyer (lender) must HOLD a stressed loan at least 6 MONTHS before selling it on"
 
-N032 · And there is the quiet way. We sit together, he pays seventy of the hundred today, and we call it settled. That is a compromise.
+N032 · And there is the quiet way. We sit together, he pays seventy of the hundred today, and we call it settled. That is a compromise, also called a one-time settlement.
 
 > 1 C: "COMPROMISE / one-time settlement (OTS)"
 
@@ -222,7 +222,7 @@ N050 · One after a declared natural calamity.
 
 > 1 C: "Natural calamity"
 
-N051 · Four. Above which amount must an outsider judge the plan?
+N051 · Four. From which amount onwards must a rating agency judge the plan?
 
 > 1 C: "4. Independent credit evaluation from?" · H: 5 s
 

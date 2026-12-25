@@ -24,11 +24,11 @@ N003 · It is the bill of lading. And we take it out last, like the best sweet.
 
 ## The small ones first
 
-N004 · On top lies a short one. It says, pay so much. Who wrote that? The one who wants money, so Hassan. In the exam somebody will tell you that Siraj draws it. No.
+N004 · On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, so Hassan. In the exam somebody will tell you that Siraj draws it. No.
 
 > 1 C: "BILL OF EXCHANGE (draft): drawn by the BENEFICIARY / exporter, not by the importer"
 
-N005 · Then the invoice. Two thousand boxes of dates, so much per box. It is from Hassan too.
+N005 · Then the commercial invoice. Two thousand boxes of dates, so much per box. It is from Hassan too.
 
 > 1 C: "COMMERCIAL INVOICE: made by the seller (Article 18)"
 
@@ -36,11 +36,11 @@ N006 · And in this one every word counts. The goods must be described exactly a
 
 > 1 C: "Description of goods must match the LC STRICTLY"
 
-N007 · Then a list of what is in which box.
+N007 · Then the packing list. It says what is in which box.
 
 > 1 C: "PACKING LIST"
 
-N008 · A paper that says, these dates grew in Iraq. The customs office wants it.
+N008 · Next, the certificate of origin. It says, these dates grew in Iraq. The customs office wants it.
 
 > 1 C: "CERTIFICATE OF ORIGIN"
 
@@ -96,11 +96,11 @@ N020 · Keerthana reads it slowly. Here it says, shipped on board, and a date. G
 
 > 1 C: ""SHIPPED ON BOARD" + date ✓"
 
-N021 · Sometimes it says only, received for shipment. That means, the boxes lie somewhere on the quay. For such a paper we do not pay.
+N021 · Sometimes it says only, received for shipment. That means, the boxes are still lying at the port, not on the ship. For such a paper we do not pay.
 
 > 1 C: ""RECEIVED FOR SHIPMENT" only ✗: not accepted without an on-board note"
 
-N022 · And is it clean? If the captain had written, forty boxes are wet, it would be no clean one.
+N022 · And is it clean? If the captain had written, forty boxes are wet, it would not be a clean bill of lading.
 
 > 1 C: "CLEAN: no remark about damaged goods or packing (Article 27)"
 
@@ -122,7 +122,7 @@ N026 · Only the second.
 
 ## By air, by road, by post
 
-N027 · Flowers do not go by ship. They fly. Then there is an air waybill. It is a receipt and a contract. But it is no title.
+N027 · Flowers do not go by ship. They fly. Then there is an air waybill. It is a receipt and a contract. But it is not a document of title.
 
 > 1 C: "AIR WAYBILL (Article 23): receipt + contract, NOT a document of title"
 
@@ -134,7 +134,7 @@ N029 · And a small parcel goes by post. The post office gives a receipt, and it
 
 > 1 C: "POST PARCEL RECEIPT (PPR), courier receipt (Article 25): only an acknowledgement"
 
-N030 · It is no title, and no negotiable paper. And nobody sends two thousand boxes like that. It is for small things.
+N030 · It is not a document of title, and it is not negotiable. And nobody sends two thousand boxes like that. It is for small things.
 
 > 1 C: "NOT a title · NOT negotiable · only SMALL consignments"
 
@@ -152,7 +152,7 @@ N033 · Only the bill of lading.
 
 ## How long, and what then?
 
-N034 · How long may we read? Five banking days, not more.
+N034 · How long may we read? Five banking days, not more. We begin to count on the day after the papers have come.
 
 > 1 C: "Examination: max 5 BANKING DAYS (Article 14)"
 
@@ -164,17 +164,17 @@ N036 · If something is wrong, we must say so within this time, and say everythi
 
 > 1 C: "DISCREPANCY: one notice, all points (Article 16) · applicant may WAIVE it"
 
-N037 · And our own empty letters of credit, before anybody writes on them? They lie in the safe like blank cheques. They are counted every day, and two of us sign.
-
-> 1 C: "Blank LC forms: SAFE CUSTODY, balanced DAILY, JOINT signatures"
-
-N038 · The papers came on a Monday, and no bank holiday is near. The bank is closed on Saturday and Sunday this week. By which day must we have spoken?
+N037 · The papers came on a Monday, and no bank holiday is near. The bank is closed on Saturday and Sunday this week. By which day must we have spoken?
 
 > 1 C: "Received Monday · 5 banking days after → by?" · H: 8 s
 
-N039 · By the next Monday. The days after the arrival count.
+N038 · By the next Monday. The days after the arrival count.
 
 > 1 C: "Tuesday to Friday = 4, Monday = 5"
+
+N039 · One small rule of our own branch, before we leave the desk. Our empty letter of credit forms lie in the safe, like blank cheques. They are counted every day, and two of us sign.
+
+> 1 C: "Blank LC forms: SAFE CUSTODY, balanced DAILY, JOINT signatures"
 
 ## Digras, Arunavati Commercial Bank
 
@@ -194,7 +194,7 @@ N043 · Rehana has an air waybill in her hand. She wants to sell the goods in th
 
 > 1 C: "Q2. Air waybill endorsed to a buyer → transfers the goods?" · H: 6 s
 
-N044 · No. It is no document of title.
+N044 · No. It is not a document of title.
 
 > 1 C: "Not a title"
 
@@ -244,7 +244,7 @@ N055 · Four. Which is wrong about a post parcel receipt: it is for small parcel
 
 > 1 C: "4. Wrong about a PPR: small parcels · negotiable?" · H: 5 s
 
-N056 · It is not negotiable.
+N056 · The second one. It is not negotiable.
 
 > 1 C: "Not a title, not negotiable"
 
@@ -266,7 +266,7 @@ N060 · Receipt, contract, title. Second. What must the words on it say about th
 
 > 1 C: "Memory 2: which words?" · H: 5 s
 
-N061 · Shipped on board. And the last. Why is an air waybill no title?
+N061 · Shipped on board. And the last. Why is an air waybill not a document of title?
 
 > 1 C: "Memory 3: why not a title?" · H: 7 s
 
