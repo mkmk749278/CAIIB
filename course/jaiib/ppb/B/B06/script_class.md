@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mrs Hegde has brought us the key of her new house. She puts it on Gowri's table in Kadamba Bank, Hosapete, very carefully, as if it could break. Have a look at it, it still has the shop's label.
+N001 · Mrs Hegde has brought us the key of her new house. She puts it on our manager Gowri's table in Kadamba Bank, Hosapete, very carefully, as if it could break. Have a look at it, it still has the shop's label.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

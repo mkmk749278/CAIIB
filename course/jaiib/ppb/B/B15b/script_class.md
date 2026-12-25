@@ -1,6 +1,6 @@
 # B15b · "The Bank Gives Its Word" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B15 (bank guarantees, deferred payment guarantee, co-acceptance)
+- Status: **c2 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B10.17 to B10.21, B12.1, B12.2.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Yamunappa (builds bridges), Sandhya (printing press). Case: Dham Commercial Bank, Arvi: Girish, Mrs Raut, Mustafa, Sharma Tools.
@@ -58,256 +58,276 @@ N011 · Or it fears that the bridge has cracks, or is never finished. That is ab
 
 > 1 C: "PERFORMANCE guarantee: a job done well and in time"
 
-N012 · And if the bridge has cracks, will Gowri come with a bucket of cement? No. In both families the bank does only one thing. It pays money.
+N012 · In the paper there is often a list. Earnest money, customs duty, a tax that is still in dispute, instalments for a machine. All of them are about money, so they are financial.
+
+> 1 C: "FINANCIAL: earnest money (EMD) · customs · disputed liability · deferred payment"
+
+N013 · Only the shipping guarantee stands apart in that list. The ship was faster than the papers, and we promise the shipping company that the right papers will follow.
+
+> 1 C: "In such a list only SHIPPING GUARANTEE = performance type (documents will be delivered)"
+
+N014 · And if the bridge has cracks, will Gowri come with a bucket of cement? No. In both families the bank does only one thing. It pays money.
 
 > 1 C: "Bank only pays MONEY, never does the work"
 
-N013 · Three promises. That an offer is serious. That a pump works for two years. That the customs office gets its duty. Which one is a performance guarantee?
+N015 · Three promises. That an offer is serious. That a pump works for two years. That the customs office gets its duty. Which one is a performance guarantee?
 
 > 1 C: "Earnest money · pump warranty · customs duty → performance?" · H: 7 s
 
-N014 · The pump.
+N016 · The pump.
 
 > 1 C: "Performance: warranty"
 
 ## When the letter comes
 
-N015 · A year later the State writes: the bridge is late, pay us. This is called invocation. Yamunappa runs in, red in the face. Do not pay, he says. The river was high, they are wrong.
+N017 · A year later the State writes: the bridge is late, pay us. This is called invocation. Yamunappa runs in, red in the face. Do not pay, he says. The river was high, they are wrong.
 
 > 1 C: "INVOCATION: beneficiary demands payment"
 
-N016 · What does Gowri do? She pays. Without asking who is right. The law books say, without demur.
+N018 · What does Gowri do? She pays. Without asking who is right. The law books say, without demur.
 
 > 1 C: "Pay WITHOUT DEMUR (no objection, no enquiry)"
 
-N017 · Why so hard? Because our promise has nothing to do with the bridge. It is a contract of its own, between the bank and the State. If we began to discuss the river, nobody would ever trust the word of a bank again.
+N019 · Why so hard? Because our promise has nothing to do with the bridge. It is a contract of its own, between the bank and the State. If we began to discuss the river, nobody would ever trust the word of a bank again.
 
 > 1 C: "INDEPENDENT of the underlying contract · irrevocable · unconditional"
 
-N018 · Only one paper in the world can stop her. An order from a court.
+N020 · Only one paper in the world can stop her. An order from a court.
 
 > 1 C: "Exception: only a COURT ORDER"
 
-N019 · And courts give it rarely. If there is a clear, heavy fraud, or if somebody would suffer a harm that can never be repaired.
+N021 · And courts give it rarely. If there is a clear, heavy fraud, or if somebody would suffer a harm that can never be repaired.
 
 > 1 C: "Injunction only for ESTABLISHED FRAUD or IRRETRIEVABLE INJUSTICE"
 
-N020 · Still she reads the letter carefully. Did the right person sign it? Is the date not over? Is the sum not higher than what we promised?
+N022 · Still she reads the letter carefully. Did the right person sign it? Is the date not over? Is the sum not higher than what we promised?
 
 > 1 C: "Check: right BENEFICIARY · within VALIDITY / claim period · within the AMOUNT · wording · court order?"
 
-N021 · A buyer calls his bank. Do not pay, the goods are bad. The seller's demand is in order and in time. What does the bank do?
+N023 · A buyer calls his bank. Do not pay, the goods are bad. The seller's demand is in order and in time. What does the bank do?
 
 > 1 C: ""Goods are bad, do not pay" · demand in order → bank?" · H: 5 s
 
-N022 · It pays.
+N024 · It pays.
 
 > 1 C: "Pays without demur"
 
-N023 · And afterwards? If he cannot give us the money at once, it becomes a loan. And you know from the borewells, it counts with his other loans, also for N-P-A.
+N025 · And afterwards? If he cannot give us the money at once, it becomes a loan. And you know from the borewells, it counts with his other loans, also for N-P-A.
 
 > 1 C: "Paid amount = funded loan, part of his account, also for NPA"
 
 ## Before we give our word
 
-N024 · So we are as careful as with a loan. We look at him, and at his bridges.
+N026 · So we are as careful as with a loan. We look at him, and at his bridges.
 
 > 1 C: "Appraise like a LOAN"
 
-N025 · He puts some cash aside with us, the margin, and he pays a commission.
+N027 · He puts some cash aside with us, the margin, and he pays a commission.
 
 > 1 C: "Cash MARGIN + COMMISSION + counter-guarantee"
 
-N026 · The bank itself sets a limit for all its promises together. Small ones, like the cooperative and the Regional Rural Banks, have it from RBI: five per cent of all they own, and for promises without security one and a quarter.
+N028 · The bank itself sets a limit for all its promises together. Small ones, like the cooperative and the Regional Rural Banks, have it from RBI: guarantees up to five per cent of their total assets, and unsecured guarantees up to one and a quarter per cent.
 
 > 1 C: "CO-OPERATIVE banks, RRBs, local area banks: guarantees max 5 % of total assets · unsecured 1.25 %"
 
-N027 · Today many guarantees are not on paper at all. They travel from computer to computer, and nobody can forge a stamp.
+N029 · And the promise counts in the limit for one customer. Loans and guarantees together, at most twenty per cent of the bank's best capital, tier one.
+
+> 1 C: "ONE CUSTOMER: fund-based + guarantees ≤ 20 % of TIER 1 capital"
+
+N030 · A bank has one thousand crore of tier one. One customer has loans of one hundred and twenty crore, and guarantees of fifty. How much room is left for him?
+
+> 1 C: "Tier 1 = 1,000 crore · loans 120 + guarantees 50 → room left?" · H: 12 s
+
+N031 · Thirty crore. The limit is two hundred, and one hundred and seventy are used.
+
+> 1 C: "20 % = 200 − 170 = Rs 30 crore"
+
+N032 · Today many guarantees are not on paper at all. They travel from computer to computer, and nobody can forge a stamp.
 
 > 1 C: "ELECTRONIC guarantee (e-BG)"
 
-N028 · Thimmaiah finds an old draft in a drawer. It says: we promise to pay the State, whatever is needed, at any time. Two things are missing in it. Which ones?
+N033 · Thimmaiah finds an old draft in a drawer. It says: we promise to pay the State, whatever is needed, at any time. Two things are missing in it. Which ones?
 
 > 1 C: ""Whatever is needed, at any time" → missing?" · H: 7 s
 
-N029 · The sum, and the last day.
+N034 · The sum, and the last day.
 
 > 1 C: "Amount · expiry date"
 
 ## The machine that is paid in five years
 
-N030 · Sandhya has a printing press, and she wants a new machine from Germany, forty lakh. She can pay a quarter now, and the rest in five years, a part each year.
+N035 · Sandhya has a printing press, and she wants a new machine from Germany, forty lakh. She can pay a quarter now, and the rest in five years, a part each year.
 
 > 1 C: "Machine bought on INSTALMENTS over years"
 
-N031 · The German maker says, gladly, but I do not know you. If your bank promises me every instalment, I send it.
+N036 · The German maker says, gladly, but I do not know you. If your bank promises me every instalment, I send it.
 
 > 1 C: "Seller wants the bank's promise for each instalment"
 
-N032 · That is a deferred payment guarantee, a D-P-G. Deferred means later.
+N037 · That is a deferred payment guarantee, a D-P-G. Deferred means later.
 
 > 1 C: "DEFERRED PAYMENT GUARANTEE (DPG): bank guarantees INSTALMENTS + interest for capital goods"
 
-N033 · It belongs to the financial family. And we look at her as if we had given her a term loan, because the danger is the same.
+N038 · It belongs to the financial family. And we look at her as if we had given her a term loan, because the danger is the same.
 
 > 1 C: "FINANCIAL guarantee · appraised like a TERM LOAN"
 
-N034 · How does it work in practice? The maker writes a bill for every instalment. She accepts each of them. And the bank signs beside her, that is co-acceptance.
+N039 · How does it work in practice? The maker writes a bill for every instalment. She accepts each of them. And the bank signs beside her, that is co-acceptance.
 
 > 1 C: "Seller draws USANCE BILLS · buyer ACCEPTS · bank guarantees / CO-ACCEPTS"
 
-N035 · Whoever co-accepts a bill says, if she does not pay on the day, I do. So Gowri signs only for real goods, and she looks if they have really come.
+N040 · Whoever co-accepts a bill says, if she does not pay on the day, I do. So Gowri signs only for real goods, and she looks if they have really come.
 
 > 1 C: "CO-ACCEPTANCE: bank pays if the buyer does not · only GENUINE trade bills, goods received in stock"
 
-N036 · A firm imports a machine for four lakh dollars. Fifteen per cent now, ten when the papers come, and seventy-five in five equal parts, one each year. Which guarantee does the seller want?
+N041 · A firm imports a machine for four lakh dollars. Fifteen per cent now, ten when the papers come, and seventy-five in five equal parts, one each year. Which guarantee does the seller want?
 
 > 1 C: "USD 4 lakh: 15 % advance · 10 % on documents · 75 % in 5 yearly parts → guarantee?" · H: 8 s
 
-N037 · A deferred payment guarantee.
+N042 · A deferred payment guarantee.
 
 > 1 C: "DPG"
 
-N038 · And how many dollars is one yearly part?
+N043 · And how many dollars is one yearly part?
 
 > 1 C: "75 % of 4,00,000 ÷ 5 = ?" · H: 9 s
 
-N039 · Sixty thousand.
+N044 · Sixty thousand.
 
 > 1 C: "USD 60,000"
 
 ## Not the same as a letter of credit
 
-N040 · Yamunappa's cousin imports dates, and he always talks about his letter of credit. Is that the same thing?
+N045 · Yamunappa's cousin imports dates, and he always talks about his letter of credit. Is that the same thing?
 
 > 1 C: "BANK GUARANTEE vs LETTER OF CREDIT (LC)"
 
-N041 · Listen to the difference. In a letter of credit the bank pays when all goes well. The goods are shipped, the papers are right, the bank pays.
+N046 · Listen to the difference. In a letter of credit the bank pays when all goes well. The goods are shipped, the papers are right, the bank pays.
 
 > 1 C: "LC: PRIMARY, pays when the DOCUMENTS are in order, no default needed"
 
-N042 · In a guarantee the bank pays when something goes wrong. If all goes well, the paper goes back into the drawer.
+N047 · In a guarantee the bank pays when something goes wrong. If all goes well, the paper goes back into the drawer.
 
 > 1 C: "BG: pays only on DEFAULT, on demand"
 
-N043 · And for the letter of credit the whole world has one rule book, the U-C-P six hundred. For our guarantee it is the Contract Act and RBI.
+N048 · And for the letter of credit the whole world has one rule book, the U-C-P six hundred. For our guarantee it is the Contract Act and RBI.
 
 > 1 C: "LC: UCP 600 · BG: Contract Act 1872 + RBI Directions"
 
-N044 · A bank has given two papers. For one of them it hopes that it never has to pay. Which one is that?
+N049 · A bank has given two papers. For one of them it hopes that it never has to pay. Which one is that?
 
 > 1 C: ""We hope never to pay" → LC or BG?" · H: 5 s
 
-N045 · The guarantee.
+N050 · The guarantee.
 
 > 1 C: "BG"
 
 ## Arvi, Dham Commercial Bank
 
-N046 · We end in Arvi, among orange trees. At Dham Commercial Bank Girish has a stamp that is bigger than his hand.
+N051 · Now the same questions at another branch, in Arvi, among orange trees. At Dham Commercial Bank Girish has a stamp that is bigger than his hand.
 
 > 1 C: "Case: Dham Commercial Bank, Arvi · Girish"
 
-N047 · Mrs Raut supplies beds to a hospital. The hospital wants a promise that the beds hold for three years. Which guarantee is it?
+N052 · Mrs Raut supplies beds to a hospital. The hospital wants a promise that the beds hold for three years. Which guarantee is it?
 
 > 1 C: "Q1. Beds must last 3 years → which guarantee?" · H: 6 s
 
-N048 · A performance guarantee.
+N053 · A performance guarantee.
 
 > 1 C: "Performance"
 
-N049 · Mustafa's guarantee ended on the thirtieth of June, and there is no other claim period in it. The demand comes on the ninth of July. Must Girish pay?
+N054 · Mustafa's guarantee ended on the thirtieth of June, and there is no other claim period in it. The demand comes on the ninth of July. Must Girish pay?
 
 > 1 C: "Q2. Expired 30 June · demand 9 July → pay?" · H: 7 s
 
-N050 · No. It came too late.
+N055 · No. It came too late.
 
 > 1 C: "Outside the validity"
 
-N051 · Sharma Tools shouts, the buyer is a liar, and I go to court tomorrow. Today there is no order. The demand is correct. What does Girish do today?
+N056 · Sharma Tools shouts, the buyer is a liar, and I go to court tomorrow. Today there is no order. The demand is correct. What does Girish do today?
 
 > 1 C: "Q3. Correct demand, no court order yet → today?" · H: 6 s
 
-N052 · He pays.
+N057 · He pays.
 
 > 1 C: "Pays without demur"
 
-N053 · And the bank paid twelve lakh for Sharma Tools, who has only four in his account. What is the rest?
+N058 · And the bank paid twelve lakh for Sharma Tools, who has only four in his account. What is the rest?
 
 > 1 C: "Q4. Paid 12 lakh, customer has 4 lakh → rest?" · H: 6 s
 
-N054 · A loan of eight lakh.
+N059 · A loan of eight lakh.
 
 > 1 C: "Funded loan Rs 8 lakh"
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. What is the bank in a bank guarantee: surety, or creditor?
+N060 · Five from the paper. One. What is the bank in a bank guarantee: surety, or creditor?
 
 > 1 C: "1. Bank in a BG: surety or creditor?" · H: 4 s
 
-N056 · Surety.
+N061 · Surety.
 
 > 1 C: "Surety"
 
-N057 · Two. What alone can stop the bank from paying a correct demand?
+N062 · Two. What alone can stop the bank from paying a correct demand?
 
 > 1 C: "2. Payment can be stopped only by?" · H: 5 s
 
-N058 · A court order.
+N063 · A court order.
 
 > 1 C: "Court order"
 
-N059 · Three. A guarantee for earnest money: financial or performance?
+N064 · Three. A guarantee for earnest money: financial or performance?
 
 > 1 C: "3. Earnest money: financial or performance?" · H: 5 s
 
-N060 · Financial.
+N065 · Financial.
 
 > 1 C: "Financial"
 
-N061 · Four. For what does one use a deferred payment guarantee?
+N066 · Four. For what does one use a deferred payment guarantee?
 
 > 1 C: "4. DPG is for?" · H: 6 s
 
-N062 · For machines that are paid in instalments.
+N067 · For machines that are paid in instalments.
 
 > 1 C: "Capital goods on instalments"
 
-N063 · Five. Which one pays only if somebody fails: the letter of credit, or the guarantee?
+N068 · Five. Which one pays only if somebody fails: the letter of credit, or the guarantee?
 
 > 1 C: "5. Pays only on default: LC or BG?" · H: 5 s
 
-N064 · The guarantee.
+N069 · The guarantee.
 
 > 1 C: "BG"
 
 ## From memory
 
-N065 · Hold the toy bus while Yamunappa packs, and three things. One. What must be written in every bank guarantee? Two things.
+N070 · Hold the toy bus while Yamunappa packs, and three things. One. What must be written in every bank guarantee? Two things.
 
 > 1 C: "Memory 1: two musts?" · H: 5 s
 
-N066 · A sum, and a last day. Second. Why does the bank not ask who is right?
+N071 · A sum, and a last day. Second. Why does the bank not ask who is right?
 
 > 1 C: "Memory 2: why no questions?" · H: 6 s
 
-N067 · Because its promise is a contract of its own. And the last. How do we look at somebody who wants a deferred payment guarantee?
+N072 · Because its promise is a contract of its own. And the last. How do we look at somebody who wants a deferred payment guarantee?
 
 > 1 C: "Memory 3: DPG appraised like?" · H: 5 s
 
-N068 · Like somebody who wants a term loan.
+N073 · Like somebody who wants a term loan.
 
 > 1 C: "Term loan"
 
-N069 · Yamunappa explains it to his little son, with the bus in his hand. If my bridge falls down, the bank does not build. It pays. It pays at once, even if I shout. Then I owe the bank. So I had better build well. And the lady with the machine has five promises, one for each year.
+N074 · Yamunappa explains it to his little son, with the bus in his hand. If my bridge falls down, the bank does not build. It pays. It pays at once, even if I shout. Then I owe the bank. So I had better build well. And the lady with the machine has five promises, one for each year.
 
 > 1 M: centre "B15b: bank guarantee" · "Bank = surety, customer = principal debtor, beneficiary = creditor · counter-guarantee, margin, commission" · "Financial: money duty · performance: work · bank only pays" · "Amount + expiry · irrevocable, unconditional, independent" · "Invoked: pay without demur, only a court order stops it · then a loan, NPA with his account" · "DPG: instalments for machines, co-acceptance, like a term loan" · "LC pays when all goes well (UCP 600), BG on default"
 
-N070 · His cousin with the dates has heard the end of it. So my bank pays when the papers are right, he says. But what if the papers are right, and the boxes are full of sand?
+N075 · His cousin with the dates has heard the end of it. So my bank pays when the papers are right, he says. But what if the papers are right, and the boxes are full of sand?
 
 > 1 C: "Homework: letter of credit · papers correct, goods bad → does the bank pay?"
 
-N071 · The cardboard bridge stays with us until Monday. Nobody may put a teacup on it. No performance guarantee, says Thimmaiah.
+N076 · The cardboard bridge stays with us until Monday. Nobody may put a teacup on it. No performance guarantee, says Thimmaiah.
 
 > 1 C: "Next: letters of credit"

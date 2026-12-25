@@ -104,7 +104,7 @@ N022 · No. In all it is below forty, but with its own hand it is over twenty.
 
 ## The one who sits at the table
 
-N023 · One of the two directors smiles at Gowri. I am also on the board of a bank, he says. Surely I can get a loan there?
+N023 · One of the two directors smiles at our manager Gowri. I am also on the board of a bank, he says. Surely I can get a loan there?
 
 > 1 C: "Loan to a bank's own DIRECTOR?"
 

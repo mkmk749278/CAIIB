@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Two people are waiting at Gowri's door in Kadamba Bank, Hosapete, and they are both nervous. One of them gets a loan today. The other one paid back his last rupee this morning. Which one would you like to see first?
+N001 · Two people are waiting at our manager Gowri's door in Kadamba Bank, Hosapete, and they are both nervous. One of them gets a loan today. The other one paid back his last rupee this morning. Which one would you like to see first?
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

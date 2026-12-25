@@ -132,7 +132,7 @@ N029 · War.
 
 > 1 C: "War"
 
-N030 · And how long must she wait for her money? If it comes too late, twelve per cent are added, by itself, since the monsoon of twenty twenty-four.
+N030 · And how long must she wait for her money? If it comes too late, twelve per cent is added automatically, since the monsoon of twenty twenty-four.
 
 > 1 C: "Delayed claim: automatic PENALTY of 12 % (since Kharif 2024)"
 

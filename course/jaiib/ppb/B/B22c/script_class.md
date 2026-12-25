@@ -104,7 +104,7 @@ N022 · No. It needs sixty.
 
 ## Two on one bench
 
-N023 · Mister Joseph has come too, on his scooter. I have the people here, he says to Gowri, and you have the cheap money. Let us lend together.
+N023 · Mister Joseph has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together.
 
 > 1 C: "CO-LENDING ARRANGEMENT (CLA)"
 

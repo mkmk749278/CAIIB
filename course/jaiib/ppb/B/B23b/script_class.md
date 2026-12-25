@@ -1,6 +1,6 @@
 # B23b · "Four Hundred Jars" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B23 (delayed payments, bank finance and support for MSMEs)
+- Status: **c2 LOCKED (25 Dec 2026)** · 5 of 5 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B18.5 to B18.8 (delayed payments, facilitation council, bank finance, policy support).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Mister Shetty (purchase manager of the big shop). Case: Painganga Commercial Bank, Risod: Vaishali, Rehan, Vandana.
@@ -18,7 +18,7 @@ N002 · Four hundred jars went to a big shop in Ballari ten weeks ago. No money 
 
 > 1 C: "Homework: buyer has not paid for ten weeks → is there a limit?"
 
-N003 · It may not. And ten weeks are far too long. Today we find out by how many days, and what it will cost them.
+N003 · It may not. And ten weeks is far too long. Today we find out by how many days, and what it will cost them.
 
 > 1 C: "Law: MSMED Act, 2006 · DELAYED PAYMENT"
 
@@ -82,7 +82,7 @@ N017 · The shop owes one lakh rupees. After one month, how much interest is the
 
 > 1 C: "1,00,000 × 1.5 % = ?" · H: 8 s
 
-N018 · One thousand five hundred. In the second month we do not count from one lakh, but from one lakh one thousand five hundred. That makes one thousand five hundred and twenty-two rupees and fifty paise.
+N018 · One thousand five hundred. In the second month we do not calculate from one lakh, but from one lakh one thousand five hundred. That makes one thousand five hundred and twenty-two rupees and fifty paise.
 
 > 1 C: "Month 1: 1,500 · Month 2: 1,01,500 × 1.5 % = 1,522.50"
 
@@ -104,7 +104,7 @@ N022 · Sixteen and a half per cent, three times the Bank Rate.
 
 ## Whom to call
 
-N023 · And if he does not pay after all, asks Nagaveni? I cannot afford a lawyer. You need none. In every State there is a council for this.
+N023 · And if he still does not pay, asks Nagaveni? I cannot afford a lawyer. You need none. In every State there is a council for this.
 
 > 1 C: "Buyer still does not pay"
 
@@ -174,7 +174,7 @@ N039 · Two unpaid bills are in the drawer, one four months old, the other one s
 
 > 1 C: "4 months · 7 months · limit 180 days → which?" · H: 6 s
 
-N040 · The one of four months.
+N040 · The four-month-old bill.
 
 > 1 C: "4 months only"
 
@@ -188,11 +188,11 @@ N042 · A committee of the bank looks at the first signs of stress, and says wha
 
 > 1 C: "Committee · early signs (SMA) · owner may apply too"
 
-N043 · And if she wants to grow big, she may need a partner, not a loan. For that there is the Self Reliant India Fund. It puts own capital into such firms.
+N043 · And if she wants to grow big, she may need a partner, not a loan. For that there is the Self Reliant India Fund. It puts equity, that is share capital, into such firms.
 
 > 1 C: "SELF RELIANT INDIA (SRI) FUND: EQUITY for MSMEs"
 
-N044 · It is planned for fifty thousand crore rupees. Ten thousand of that come from the government.
+N044 · It is planned for fifty thousand crore rupees. Ten thousand of that comes from the government.
 
 > 1 C: "Rs 50,000 CRORE = 10,000 Government + 40,000 private funds"
 
@@ -314,7 +314,7 @@ N072 · Nagaveni explains it to Lalitamma at the door. If I write nothing, they 
 
 > 1 M: centre "B23b: paid in time, and a loan" · "No written date 15 days · written max 45 days · appointed day = day after 15" · "Late: 3 × Bank Rate, compound, monthly rests, not tax-deductible" · "Council (micro and small suppliers): 90 days · buyer deposits 75 %" · "Bank: all MSME loans priority sector · Rs 20 lakh without collateral · + 20 % a year · 60 % to micro · debtors up to 180 days" · "Revival framework up to 25 crore · SRI Fund 50,000 crore · National Board every 3 months"
 
-N073 · Still, forty-five days are long when you must buy mangoes tomorrow. Could she sell the bill to somebody today, and get the money at once?
+N073 · Still, forty-five days is long when you must buy mangoes tomorrow. Could she sell the bill to somebody today, and get the money at once?
 
 > 1 C: "Homework: turn an unpaid bill into cash today → how?"
 

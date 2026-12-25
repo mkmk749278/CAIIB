@@ -112,7 +112,7 @@ N024 · None, and none.
 
 ## Who must be among them
 
-N025 · Who sits under this tree, asks Gowri? She does not mean the names. The mission wants to be sure that the weakest are not forgotten.
+N025 · Who sits under this tree, asks our manager Gowri? She does not mean the names. The mission wants to be sure that the weakest are not forgotten.
 
 > 1 C: "Shares for the weakest"
 

@@ -1,6 +1,6 @@
 # B14b · "I Only Said He Is a Good Man" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B14 (the contract of guarantee)
+- Status: **c2 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B10.1, B10.2, B10.3, B10.4 (guarantee: parties, consideration, liability).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (signed for his friend), Prahlad (the friend, has run away). Case: Kathani Commercial Bank, Armori: Swati, Mr Uikey, Noor, Ramdas.
@@ -164,7 +164,7 @@ N036 · And you have heard now that a surety also has rights. He is not only a p
 
 ## Armori, Kathani Commercial Bank
 
-N037 · On to Armori, where the forest begins. Swati at Kathani Commercial Bank keeps the guarantees in a green box.
+N037 · Let us try all this at another branch, in Armori, where the forest begins. Swati at Kathani Commercial Bank keeps the guarantees in a green box.
 
 > 1 C: "Case: Kathani Commercial Bank, Armori · Swati"
 

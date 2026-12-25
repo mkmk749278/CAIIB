@@ -42,7 +42,7 @@ N007 · To be protected by it, you must first know if you belong to it. So let u
 
 ## Two measures, not one
 
-N008 · Keerthana has brought a tape measure as a joke. Gowri takes out a pencil. We need two figures. What are your machines worth, and how much do you sell in a year?
+N008 · Keerthana has brought a tape measure as a joke. Our manager Gowri takes out a pencil. We need two figures. What are your machines worth, and how much do you sell in a year?
 
 > 1 C: "TWO measures: 1. INVESTMENT in plant and machinery or equipment · 2. annual TURNOVER"
 

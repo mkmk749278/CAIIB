@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Somebody has painted a large circle on the wall of the lunch room of Kadamba Bank in Hosapete, with chalk, and Gowri stands before it like a teacher. Bring your lunch box and sit on the floor.
+N001 · Somebody has painted a large circle on the wall of the lunch room of Kadamba Bank in Hosapete, with chalk, and our manager Gowri stands before it like a teacher. Bring your lunch box and sit on the floor.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
