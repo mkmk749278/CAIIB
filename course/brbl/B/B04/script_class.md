@@ -77,13 +77,13 @@ N019 · A son gets exactly ten per cent from a trust. An uncle owns exactly ten 
 N020 · The son. The uncle doesn't. Ten or more, against more than ten.
 > 3 C: "TRUST ≥ 10% ✓ · COMPANY > 10% ✗"
 
-N021 · And once these four lines stood there. Which one is wrong? Company more than ten. Partnership more than fifteen. Association more than fifteen. Trust ten or more.
+N021 · Now listen to these four rules. Which one is wrong? Company more than ten. Partnership more than fifteen. Association more than fifteen. Trust ten or more.
 > 3 C: "Which is wrong? company > 10 · partnership > 15 · association > 15 · trust ≥ 10" · H: 9 s
 
 N022 · The partnership. It is at ten since twenty twenty-three.
 > 3 C: "✗ PARTNERSHIP: > 10% since 2023"
 
-N023 · If the customer is a non-profit association, the bank must see to it that it stands in a list of NITI Aayog, called DARPAN.
+N023 · If the customer is a non-profit association, the bank must check that it is registered on NITI Aayog's list, called DARPAN.
 > 3 C: "NON-PROFIT client: register on the DARPAN portal (NITI Aayog) · records 5 years"
 
 
@@ -128,7 +128,7 @@ N034 · It can be done by video too, the video-based customer identification pro
 N035 · His Aadhaar file for it may be at most three working days old. And the recordings stay in India.
 > 5 C: "Aadhaar XML / QR: not older than 3 WORKING DAYS · data stored in INDIA"
 
-N036 · Must he blink with his eyes in it, so that one sees that he's alive? Must he smile? No, blinking isn't a must. An auditor looks at each case, before the account goes live.
+N036 · Must he blink on camera, to show that he's live? Must he smile? No, blinking isn't a must. An auditor looks at each case, before the account goes live.
 > 5 C: "✗ blinking NOT mandatory · CONCURRENT AUDIT before activation"
 
 
@@ -158,19 +158,19 @@ N042 · In May twenty twenty-eight.
 N043 · And the bank must not simply block somebody from one day to the next. It must tell him three times before the day, and three times after it. And one of them each time must be a real letter.
 > 7 C: "3 INTIMATIONS before the due date + 3 REMINDERS after · at least 1 LETTER in each set"
 
-N044 · And if the bank finds an old account of which it has no papers at all? It asks for them. If they don't come, it closes the account. But not without notice.
+N044 · And what if the bank finds an old account with no papers at all? It asks for them. If they don't come, it closes the account. But not without notice.
 > 7 C: "Existing client without records: obtain them, or CLOSE after due NOTICE"
 
 
 ## And how long does it lie in the cupboard?
 
-N045 · That was asked most of all. You know the two clocks. For a slip, from the day of the slip. And for the papers about him?
+N045 · That was asked most of all. You know the two five-year clocks. For a slip, from the day of the slip. And for the papers about him?
 > 8 C: "Identity records: 5 years from?" · H: 6 s
 
 N046 · From the end. From the end of the relationship or the closing of the account, whichever is later.
 > 8 C: "5 YEARS after the relationship ENDS or the account is CLOSED, whichever is LATER"
 
-N047 · The papers about him aren't only the copy of the passport. His account file belongs to it, his letters, and what the bank thought about him.
+N047 · The papers about him aren't only the copy of the passport. His account file is part of it, along with his letters and what the bank noted about him.
 > 8 C: "Identity records = documents + ACCOUNT FILES + BUSINESS CORRESPONDENCE + results of ANALYSIS"
 
 N048 · And may the bank throw away its own copy, since it is in the big cupboard for all the banks?
