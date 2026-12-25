@@ -10,7 +10,8 @@ Plans: `PLAN_C*.md`. **This file wins over the plans.** Machine check (`make_pla
 | C03 Cables and waves (split 25 Dec) | written | | C03b INFINET, SWIFT | written |
 | C04 Channels, kinds and owners of ATMs (three classes, 25 Dec) | written | | C04b ATM services, free use, penalty | written |
 | C04c Cash machines, PoS, MDR | written | | | |
-| C05 Cards, controls, prepaid instruments | 1-4 | | C05b When money goes wrong: liability and turnaround time | 5-7 of C05 |
+| C05 Cards (three classes, 25 Dec) | written | | C05b Prepaid, digital banking | written |
+| C05c Liability, failed payments | written | | | |
 | C06 Law, cheque clearing, NEFT, RTGS | 1-4 | | C06b NACH, citizen rails, e-RUPI | 5-7 of C06 |
 | C08 Digital rupee, crypto, sandbox | 1-4 | | C08b AI, blockchain, cloud | 5-7 of C08 |
 | C10 What attackers do to machines | 1-3 | | C10b What attackers do to people, and the controls | 4-7 of C10 |

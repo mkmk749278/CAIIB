@@ -118,8 +118,9 @@ C03b,"Networks of the banks, SWIFT",C4.5
 C04,"Delivery channels, ATMs: kinds and owners",C3.1 C3.2
 C04b,"ATMs: services, free use, charges, empty machines",C3.1 C3.2
 C04c,"Cash machines, cash at a shop, merchant charges",C3.1 C3.2
-C05,"Cards, controls, prepaid instruments",C3.3 C3.4 C3.5 C3.6
-C05b,When money goes wrong: liability and turnaround time,C3.3 C3.4 C3.5 C3.6
+C05,"Cards: kinds, chip, contactless, controls",C3.3 C3.4
+C05b,"Prepaid instruments, internet and mobile banking",C3.4 C3.6
+C05c,"When money goes wrong: liability, failed payments",C3.5
 C06,"Law, cheque clearing, NEFT, RTGS",C4.4 C4.6 C4.7 C4.8 C5.1 C5.3 C9.1
 C06b,"NACH, citizen rails, e-RUPI",C4.4 C4.6 C4.7 C4.8 C5.1 C5.3 C9.1
 C07,NPCI and its products,C5.2
