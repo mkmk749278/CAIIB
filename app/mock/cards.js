@@ -199,4 +199,11 @@ const CARDS = [
   ['A22', 'RBI’s Regulatory Sandbox: minimum net worth?', '₹10 lakh. It was ₹25 lakh before, and the sandbox waives no law.'],
   ['A22', 'Can an RPA bot decide on a loan?', 'No. RPA follows fixed rules. AI learns from data.'],
   ['A22', 'An LC runs on a blockchain. What moves the money?', 'Nostro accounts and RTGS. The ledger only sends the instruction.'],
+
+  ['AR', 'A dealer turns ₹93,50,000 into dollars at 85, into euros at 1.10, and back at ₹94 a euro. His gain?', '$1,10,000, then €1,00,000, then ₹94,00,000. He gains ₹50,000: compound arbitrage.'],
+  ['AR', 'A customer cancels a forward in which the bank had bought dollars. At which rate does the bank cancel?', 'It sells: TT selling rate. If that is above the booked rate, the customer pays the difference.'],
+  ['AR', '₹18 lakh sent abroad for medical treatment from own savings. TCS?', '2% on the ₹8 lakh above ₹10 lakh = ₹16,000. It is set off against income tax.'],
+  ['AR', 'After a trade fair abroad closes, how long may the exporter keep the sale money there?', 'One month. Then the balance comes home.'],
+  ['AR', 'CIF $95,000 with $5,000 freight and insurance, rate ₹85, cost ₹74 lakh, margin 10%. Packing credit?', 'FOB is ₹76.5 lakh, the cost ₹74 lakh is lower. Less 10% = ₹66.6 lakh.'],
+  ['AR', 'Longest period: packing credit, and a usance bill after shipment?', '360 days, and 365 days from shipment.'],
 ];
