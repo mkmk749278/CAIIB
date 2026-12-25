@@ -198,7 +198,7 @@ N055 · Three. If a lorry gets warm, the warning has to come at once. MapReduce 
 N056 · Spark.
 > 7 C: "SPARK"
 
-N057 · Four. Wages and bank data stay in the house, the rest runs on rented machines.
+N057 · Four. Wages and bank data stay in the house, the rest runs on rented machines. Which kind of cloud?
 > 7 C: "Q4. = ?" · H: 4 s
 
 N058 · Hybrid cloud.

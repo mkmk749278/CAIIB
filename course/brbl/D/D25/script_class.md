@@ -31,10 +31,10 @@ N005 · Thirty.
 > 2 C: "30 DAYS ( section 173 )"
 
 N006 · And after that, how often in the year?
-> 2 C: "then at least ? a YEAR" · H: 3 s
+> 2 C: "then at least ? a YEAR" · H: 4 s
 
 N007 · Four times. And never more than how many days between two of them?
-> 2 C: "4 · gap at most ? days" · H: 3 s
+> 2 C: "4 · gap at most ? days" · H: 4 s
 
 N008 · A hundred twenty.
 > 2 C: "120 DAYS"
@@ -43,7 +43,7 @@ N009 · Small companies and one-person companies only need two, one in each half
 > 2 C: "SMALL, ONE PERSON, dormant: 1 in each HALF year"
 
 N010 · How many days before do you invite them?
-> 2 C: "NOTICE = ? days" · H: 3 s
+> 2 C: "NOTICE = ? days" · H: 4 s
 
 N011 · Seven. If it's urgent, less, but then an independent one has to be there.
 > 2 C: "7 DAYS · urgent: shorter, with an INDEPENDENT director present"
@@ -64,7 +64,7 @@ N016 · Five. A fraction's rounded up.
 > 2 B: "5"
 
 N017 · Mrs. Fernandes joins in by video from Toronto. Does she count?
-> 2 C: "by VIDEO → counts?" · H: 3 s
+> 2 C: "by VIDEO → counts?" · H: 4 s
 
 N018 · Yes.
 > 2 C: "✓"
@@ -91,7 +91,7 @@ N025 · Two. And one of them has to be the managing director.
 > 2 C: "2, one of them the MANAGING DIRECTOR"
 
 N026 · And your bank takes deposits every day. Is that borrowing, for which the board has to meet each time?
-> 2 C: "BANK takes DEPOSITS → board meeting each time?" · H: 3 s
+> 2 C: "BANK takes DEPOSITS → board meeting each time?" · H: 4 s
 
 N027 · No. That's its daily business.
 > 2 C: "✗ ordinary BANKING business"
@@ -111,7 +111,7 @@ N030 · From which part on is a business part so large? From twenty per cent of 
 N031 · And now the five crore. Up to where may the board borrow alone? Up to the company's own money. Capital, free reserves, and the premium on the shares.
 > 3 C: "board alone may BORROW up to: PAID-UP CAPITAL + FREE RESERVES + SECURITIES PREMIUM"
 
-N032 · Tengina's got two crore of capital, one and a half of reserves, and half a crore of premium.
+N032 · Tengina's got two crore of capital, one and a half of reserves, and half a crore of premium. How much may the board borrow by itself?
 > 3 B: "2 + 1.5 + 0.5 = ? CRORE · wants 5" · H: 7 s
 
 N033 · Four crore. Five's too much. So?
@@ -133,7 +133,7 @@ N038 · The special resolution, and the sum's in it.
 > 3 C: "the SPECIAL RESOLUTION, with the total AMOUNT"
 
 N039 · A private company. Does it need all this?
-> 3 C: "PRIVATE company → section 180?" · H: 3 s
+> 3 C: "PRIVATE company → section 180?" · H: 4 s
 
 N040 · No, it's exempt.
 > 3 C: "✗ exempt"
@@ -172,7 +172,7 @@ N050 · May not. And a Government company may never.
 > 4 C: "✗ under 3 YEARS · ✗ GOVERNMENT company"
 
 N051 · And for the soldiers?
-> 4 C: "NATIONAL DEFENCE FUND → limit?" · H: 3 s
+> 4 C: "NATIONAL DEFENCE FUND → limit?" · H: 4 s
 
 N052 · As much as it wants.
 > 4 C: "NO limit"
@@ -214,7 +214,7 @@ N063 · Voidable. The company can throw it over.
 > 5 C: "VOIDABLE by the COMPANY"
 
 N064 · How large must his share in the other company be, for it to count? More than how much?
-> 5 C: "counts if he holds more than ? % of the other company" · H: 3 s
+> 5 C: "counts if he holds more than ? % of the other company" · H: 4 s
 
 N065 · Two per cent.
 > 5 C: "2 %"
@@ -235,7 +235,7 @@ N069 · Only if the members know it, and agree. Otherwise he only holds it for t
 > 6 C: "✗ needs GENERAL MEETING approval · else held in TRUST"
 
 N070 · Who can get something like that at all?
-> 6 C: "who can get it: EVERY director?" · H: 3 s
+> 6 C: "who can get it: EVERY director?" · H: 4 s
 
 N071 · Only the managing director, the whole-time one and the manager.
 > 6 C: "only MD, WHOLE-TIME director, MANAGER ( 202 )"
@@ -247,7 +247,7 @@ N073 · Three years.
 > 6 C: "3 YEARS"
 
 N074 · And if he resigns by himself?
-> 6 C: "RESIGNS himself → ?" · H: 3 s
+> 6 C: "RESIGNS himself → ?" · H: 4 s
 
 N075 · Nothing.
 > 6 C: "✗ nothing"
@@ -270,19 +270,19 @@ N079 · Two. It wants to borrow eighteen crore. Is the board enough?
 N080 · Twenty. Yes.
 > 7 B: "20 ✓"
 
-N081 · Three. Its first meeting was in January, the next is in June.
+N081 · Three. Its first meeting was in January, the next is in June. Is that in time?
 > 7 C: "Q3. = ?" · H: 4 s
 
 N082 · Too late. A hundred twenty days.
 > 7 C: "✗ 120 DAYS"
 
-N083 · Four. It wants to lend Meenakshi, a director, ten lakh.
+N083 · Four. It wants to lend Meenakshi, a director, ten lakh. May it?
 > 7 C: "Q4. = ?" · H: 4 s
 
 N084 · No.
 > 7 C: "✗ section 185"
 
-N085 · Five. She buys its scrap for her own workshop.
+N085 · Five. She buys its scrap for her own workshop. What must she do?
 > 7 C: "Q5. she must ?" · H: 4 s
 
 N086 · Disclose it.
@@ -292,37 +292,37 @@ N086 · Disclose it.
 ## The quick round
 
 N087 · Six short ones. One. Notice for a board meeting?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N088 · Seven days.
 > 8 C: "7 DAYS"
 
 N089 · Two. How many directors sign the accounts, if the chairman doesn't?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N090 · Two.
 > 8 C: "2"
 
 N091 · Three. Selling the whole undertaking?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N092 · Special resolution.
 > 8 C: "SPECIAL RESOLUTION"
 
 N093 · Four. Charity without asking, up to?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N094 · Five per cent.
 > 8 C: "5 %"
 
 N095 · Five. A contract with a hidden interest is?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N096 · Voidable.
 > 8 C: "VOIDABLE"
 
 N097 · Six. How many board meetings a year?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N098 · Four.
 > 8 C: "4"

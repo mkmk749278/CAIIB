@@ -58,7 +58,7 @@ N013 · No. In the same paper as the sale. Otherwise it's a real sale, and the g
 > 3 C: "✗ must be in the SAME document"
 
 N014 · Does she promise personally to pay?
-> 3 C: "CONDITIONAL SALE: personal promise?" · H: 3 s
+> 3 C: "CONDITIONAL SALE: personal promise?" · H: 4 s
 
 N015 · No. If she doesn't pay, she loses the grove. Not more.
 > 3 C: "✗ no PERSONAL liability"
@@ -67,7 +67,7 @@ N016 · And what does the bank do then? It goes to court and asks, take away her
 > 3 C: "remedy = FORECLOSURE: right to REDEEM ends, by court"
 
 N017 · Simple, sold. Conditional sale, what?
-> 3 C: "SIMPLE → SALE · CONDITIONAL SALE → ?" · H: 3 s
+> 3 C: "SIMPLE → SALE · CONDITIONAL SALE → ?" · H: 4 s
 
 N018 · Foreclosure.
 > 3 C: "FORECLOSURE"
@@ -88,7 +88,7 @@ N022 · Not that. She can also bind herself to hand it over.
 > 4 C: "✗ or BINDS herself to deliver it"
 
 N023 · How long may it stay there?
-> 4 C: "stays until ?" · H: 3 s
+> 4 C: "stays until ?" · H: 4 s
 
 N024 · Till it's all paid.
 > 4 C: "the money is PAID"
@@ -100,7 +100,7 @@ N026 · No, no, and no. It just goes on picking.
 > 4 C: "✗ · ✗ · ✗ · just stays in possession"
 
 N027 · A farmer hands over his field, and the lender harvests until everything's paid. Which one?
-> 4 C: "FARMER hands over the field, lender HARVESTS till paid → ?" · H: 3 s
+> 4 C: "FARMER hands over the field, lender HARVESTS till paid → ?" · H: 4 s
 
 N028 · Usufructuary.
 > 4 C: "USUFRUCTUARY"
@@ -124,7 +124,7 @@ N033 · And another thing. In the one she sells for show. In the other she reall
 > 5 C: "ostensibly SELLS · ABSOLUTELY TRANSFERS"
 
 N034 · What's the bank's remedy with the English one?
-> 5 C: "ENGLISH → remedy = ?" · H: 3 s
+> 5 C: "ENGLISH → remedy = ?" · H: 4 s
 
 N035 · Sale.
 > 5 C: "SALE"
@@ -139,7 +139,7 @@ N037 · Mortgage by deposit of title deeds. It's called the equitable mortgage a
 > 6 C: "DEPOSIT OF TITLE DEEDS = EQUITABLE MORTGAGE = 58 ( f )"
 
 N038 · Does it have to be registered?
-> 6 C: "REGISTRATION compulsory?" · H: 3 s
+> 6 C: "REGISTRATION compulsory?" · H: 4 s
 
 N039 · No. That's why it's fast, cheap, and nobody hears of it.
 > 6 C: "✗ exempt → FAST, CHEAP, CONFIDENTIAL"
@@ -163,7 +163,7 @@ N045 · No. It only tells what's happened.
 > 6 C: "✗ only RECORDS a past deposit"
 
 N046 · And if the paper itself says, I hereby mortgage?
-> 6 C: "paper itself CREATES the mortgage → register?" · H: 3 s
+> 6 C: "paper itself CREATES the mortgage → register?" · H: 4 s
 
 N047 · Then it has to be.
 > 6 C: "✓ must be REGISTERED"
@@ -174,8 +174,8 @@ N048 · Afterwards another bank gets a registered mortgage on the same grove. Wh
 N049 · You, with the deeds.
 > 6 C: "the DEPOSIT, it was earlier"
 
-N050 · And its remedy's the same as with the simple one.
-> 6 C: "EQUITABLE → remedy = ?" · H: 3 s
+N050 · And its remedy's the same as with the simple one. Sale, or foreclosure?
+> 6 C: "EQUITABLE → remedy = ?" · H: 4 s
 
 N051 · Sale.
 > 6 C: "SALE"
@@ -190,7 +190,7 @@ N053 · Anomalous. Clause g. What counts there is what's written, and otherwise 
 > 7 C: "ANOMALOUS MORTGAGE = 58 ( g ) · rights by the DEED, then local USAGE"
 
 N054 · And if the exam offers you an American mortgage?
-> 7 C: ""AMERICAN mortgage" → one of the six?" · H: 3 s
+> 7 C: ""AMERICAN mortgage" → one of the six?" · H: 4 s
 
 N055 · Doesn't exist here.
 > 7 C: "✗"
@@ -204,19 +204,19 @@ N057 · No. It's one of the six, together with a guarantee.
 
 ## All the letters
 
-N058 · Now shut your eyes. I'll say the letter, you say the name. B. C. D.
+N058 · Now shut your eyes. I'll say the letter, you say the name. B. C. D. Which three?
 > 8 C: "( b ) = ? · ( c ) = ? · ( d ) = ?" · H: 7 s
 
 N059 · Simple, conditional sale, usufructuary.
 > 8 C: "SIMPLE · CONDITIONAL SALE · USUFRUCTUARY"
 
-N060 · E. F. G.
+N060 · E. F. G. Which three?
 > 8 C: "( e ) = ? · ( f ) = ? · ( g ) = ?" · H: 7 s
 
 N061 · English, title deeds, anomalous.
 > 8 C: "ENGLISH · TITLE DEEDS · ANOMALOUS"
 
-N062 · And now by the feature. The lender picks the fruit. Sold for show. Only the deeds. The debtor stays, and promises.
+N062 · And now by the feature. The lender picks the fruit. Sold for show. Only the deeds. The debtor stays, and promises. Which four are these?
 > 8 C: "picks the FRUIT = ? · sold for SHOW = ? · only DEEDS = ? · STAYS and promises = ?" · H: 9 s
 
 N063 · Usufructuary, conditional sale, equitable, simple.
@@ -234,25 +234,25 @@ N065 · In the simple and in the English one.
 N066 · A case, five marks. In Kodagu five planters have five loans.
 > 9 C: "KODAGU: 5 planters, 5 loans on COFFEE land"
 
-N067 · One. Devaiah's handed his estate to the lender, who sells the harvest until it's paid.
+N067 · One. Devaiah's handed his estate to the lender, who sells the harvest until it's paid. Which kind is it?
 > 9 C: "Q1. = ?" · H: 4 s
 
 N068 · Usufructuary.
 > 9 C: "USUFRUCTUARY"
 
-N069 · Two. Muthamma's left her deeds with a bank in Mysuru.
+N069 · Two. Muthamma's left her deeds with a bank in Mysuru. Which kind?
 > 9 C: "Q2. = ?" · H: 4 s
 
 N070 · Deposit of title deeds.
 > 9 C: "DEPOSIT OF TITLE DEEDS"
 
-N071 · Three. Thomas has sold his to the lender. If he pays by March, the sale's void.
+N071 · Three. Thomas has sold his to the lender. If he pays by March, the sale's void. Which kind?
 > 9 C: "Q3. = ?" · H: 4 s
 
 N072 · Conditional sale.
 > 9 C: "CONDITIONAL SALE"
 
-N073 · Four. Kaveri's promised to pay on a certain day, and transferred everything, to get it back then.
+N073 · Four. Kaveri's promised to pay on a certain day, and transferred everything, to get it back then. Which kind?
 > 9 C: "Q4. = ?" · H: 4 s
 
 N074 · English.
@@ -268,37 +268,37 @@ N076 · Neither.
 ## The quick round
 
 N077 · Six short ones. One. How many kinds?
-> 10 C: "Q1. = ?" · H: 3 s
+> 10 C: "Q1. = ?" · H: 4 s
 
 N078 · Six.
 > 10 C: "6"
 
 N079 · Two. Which one needs no registration?
-> 10 C: "Q2. = ?" · H: 3 s
+> 10 C: "Q2. = ?" · H: 4 s
 
 N080 · Title deeds.
 > 10 C: "DEPOSIT OF TITLE DEEDS"
 
 N081 · Three. Foreclosure belongs to which one?
-> 10 C: "Q3. = ?" · H: 3 s
+> 10 C: "Q3. = ?" · H: 4 s
 
 N082 · Conditional sale.
 > 10 C: "CONDITIONAL SALE"
 
 N083 · Four. In which one doesn't the bank get possession, and the debtor's personally bound?
-> 10 C: "Q4. = ?" · H: 3 s
+> 10 C: "Q4. = ?" · H: 4 s
 
 N084 · Simple.
 > 10 C: "SIMPLE"
 
 N085 · Five. Clause g?
-> 10 C: "Q5. = ?" · H: 3 s
+> 10 C: "Q5. = ?" · H: 4 s
 
 N086 · Anomalous.
 > 10 C: "ANOMALOUS"
 
 N087 · Six. Where can the land lie, if only the deeds are deposited?
-> 10 C: "Q6. = ?" · H: 3 s
+> 10 C: "Q6. = ?" · H: 4 s
 
 N088 · Anywhere in India.
 > 10 C: "ANYWHERE in India"

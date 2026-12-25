@@ -210,7 +210,7 @@ N059 · Two. What's happened in the eighteen months?
 N060 · Drift.
 > 7 C: "MODEL DRIFT"
 
-N061 · Three. A customer complains. Sunita says, please go to the supplier.
+N061 · Three. A customer complains. Sunita says, please go to the supplier. Is that right?
 > 7 C: "Q3. right?" · H: 5 s
 
 N062 · Wrong. The bank answers.
@@ -222,7 +222,7 @@ N063 · Four. The second machine sells a fund at a loss, to save tax. What's tha
 N064 · Tax-loss harvesting.
 > 7 C: "TAX-LOSS HARVESTING"
 
-N065 · Five. The loan app also collects all the contacts of the borrowers, for later.
+N065 · Five. The loan app also collects all the contacts of the borrowers, for later. Which principle does it break?
 > 7 C: "Q5. breaks ?" · H: 4 s
 
 N066 · Data minimisation.

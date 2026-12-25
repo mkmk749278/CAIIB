@@ -50,7 +50,7 @@ N011 · And in ten years? Even a rent contract ends some day. In the long run al
 
 ## Yes or no to Belagavi
 
-N012 · Now we calculate the call. The hall is half empty just now. He pays seven thousand. Each pump costs six thousand more.
+N012 · Now we calculate the call. The hall is half empty just now. He wants two hundred pumps and pays seven thousand for each. Each pump costs six thousand more. How much does the order bring?
 > 3 C: "SPECIAL ORDER: 200 pumps × ( 7,000 − 6,000 ) = ?" · H: 7 s
 
 N013 · Two lakh.
@@ -68,7 +68,7 @@ N016 · What's the lowest price at which it still doesn't hurt? Six thousand, an
 N017 · Six thousand five hundred.
 > 3 B: "6,000 + 500 = ₹6,500"
 
-N018 · And now the same call in the harvest season. The hall is full. To make his pumps, she would have to send a hundred of her own customers away. At each she earns four thousand.
+N018 · And now the same call in the harvest season. The hall is full. To make his pumps, she would have to send a hundred of her own customers away. At each she earns four thousand. How much does that cost her?
 > 3 C: "FULL capacity: 100 regular pumps lost × 4,000 = ?" · H: 6 s
 
 N019 · Four lakh gone. One lakh gained, four lost. So this time?

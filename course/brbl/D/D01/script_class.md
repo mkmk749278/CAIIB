@@ -219,7 +219,7 @@ N061 · One. Is Umesh bound, and since when?
 N062 · Since the eighth. She posted it in time.
 > 8 C: "8 APRIL"
 
-N063 · Two. On the ninth he sells it to somebody else and writes to her, my offer's withdrawn.
+N063 · Two. On the ninth he sells it to somebody else and writes to her, my offer's withdrawn. In time?
 > 8 C: "Q2. withdraws on 9 April → ?" · H: 5 s
 
 N064 · Too late.
@@ -231,13 +231,13 @@ N065 · Three. On the tenth she'd like to get out herself. Can she?
 N066 · Yes, if her message is there before her letter. So before the eleventh.
 > 8 C: "✓ before it REACHES him"
 
-N067 · Four. Suppose she'd written, yes, for one lakh fifty.
+N067 · Four. Suppose she'd written, yes, for one lakh fifty. Is that a yes?
 > 8 C: "Q4. "yes, for ₹1,50,000" = ?" · H: 4 s
 
 N068 · That's a counter-offer.
 > 8 C: "COUNTER-OFFER"
 
-N069 · Five. Umesh says, we've no stamp paper, so nothing counts.
+N069 · Five. Umesh says, we've no stamp paper, so nothing counts. Is that right?
 > 8 C: "Q5. no stamp paper, no registration → ?" · H: 5 s
 
 N070 · It counts. For a dryer the law asks for neither.

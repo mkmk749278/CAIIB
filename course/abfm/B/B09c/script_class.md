@@ -66,7 +66,7 @@ N015 · Sixteen plus one point two five. A little over seventeen per cent. This 
 N016 · Mind the minus. If you take off a negative number, it is added. So add the two sizes.
 > 3 C: "0.30 − (−0.18) = 0.48"
 
-N017 · Now you. At twelve per cent plus six lakh, at fourteen per cent minus four.
+N017 · Now you. At twelve per cent plus six lakh, at fourteen per cent minus four. Where's the rate between them?
 > 3 C: "12%: +6 · 14%: −4 (₹ lakh) → IRR?" · H: 18 s
 
 N018 · Six by ten, times two, one point two. Thirteen point two per cent.
@@ -96,7 +96,7 @@ N023 · Bad. For a loan, you want a low rate.
 N024 · Shailaja has one free corner in the hall. A small project costs ten lakh and brings twelve after a year. That's twenty per cent. A big one costs fifty and brings fifty-seven and a half. Fifteen per cent.
 > 5 C: "SMALL: −10, +12 → IRR 20% · BIG: −50, +57.5 → IRR 15%"
 
-N025 · The boss on the phone would shout, twenty. But count the rupees, at ten per cent.
+N025 · The boss on the phone would shout, twenty. But count the rupees, at ten per cent. Which one leaves more?
 > 5 C: "At 10%: NPV small? NPV big?" · H: 18 s
 
 N026 · The small one leaves zero point nine lakh over. The big one two point three.

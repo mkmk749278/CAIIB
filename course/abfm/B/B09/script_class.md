@@ -36,7 +36,7 @@ N006 · That's the way forwards, compounding. Multiply by one plus the rate, onc
 N007 · And now walk backwards. One hundred and twenty-one rupees in two years are worth a hundred today. So divide, once for each year. Discounting.
 > 2 C: "PRESENT VALUE: PV = FV ÷ (1 + r)ⁿ"
 
-N008 · On your calculator, press seventy-two point six, divided by one point one, and the equals key twice.
+N008 · On your calculator, press seventy-two point six, divided by one point one, and the equals key twice. What do you see?
 > 2 C: "72.6 ÷ 1.10 = = → ?" · H: 12 s
 
 N009 · Sixty.
@@ -69,7 +69,7 @@ N016 · After three years nine crore are back, and one is missing. In the fourth
 N017 · If the same comes each year, it's even easier. Twelve lakh out, three each year. Four years.
 > 3 B: "EVEN flows: OUTLAY ÷ ANNUAL CASH FLOW = 12 ÷ 3 = 4 years"
 
-N018 · Now you, with uneven ones. Sixty lakh out. Then fifteen, twenty, twenty, and twenty-five.
+N018 · Now you, with uneven ones. Sixty lakh out. Then fifteen, twenty, twenty, and twenty-five. When's the money back?
 > 3 C: "−60 | +15 | +20 | +20 | +25 → payback?" · H: 16 s
 
 N019 · After three years fifty-five. Five are missing, of twenty-five. Three point two years.
@@ -138,7 +138,7 @@ N037 · At the end the machine still brings half a crore, and half a crore of wo
 N038 · The same machine, and suddenly nearly twice as good. So read in the question on which basis.
 > 5 C: "Same machine: 12.6% or 21.8% → READ the basis"
 
-N039 · Now you. Cost twenty lakh, salvage four, working capital three. Average profit three lakh. Both ways.
+N039 · Now you. Cost twenty lakh, salvage four, working capital three. Average profit three lakh. Both ways. What's the average return, both ways?
 > 5 C: "Cost 20 · salvage 4 · working capital 3 · PAT 3 (₹ lakh) → ARR on initial cost? on average?" · H: 24 s
 
 N040 · Three by twenty, fifteen per cent. The average is fifteen, so twenty per cent.

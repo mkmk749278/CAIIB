@@ -219,7 +219,7 @@ N061 · Two. Of a hundred buyers, forty take the thick mat. Twenty of these also
 N062 · Two. They belong together.
 > 8 B: "0.50 ÷ 0.25 = 2.0"
 
-N063 · Three. Dinesh wants to put his great question straight to the system in which the orders are running.
+N063 · Three. Dinesh wants to put his great question straight to the system in which the orders are running. A good idea?
 > 8 C: "Q3. big question on the LIVE system?" · H: 5 s
 
 N064 · Better not. Into the warehouse, otherwise the orders stand still.
@@ -258,7 +258,7 @@ N073 · Three. The T in E-T-L?
 N074 · Transform.
 > 9 C: "TRANSFORM"
 
-N075 · Four. A bank forms groups of customers without labels.
+N075 · Four. A bank forms groups of customers without labels. Which tool is that?
 > 9 C: "Q4. = ?" · H: 4 s
 
 N076 · Clustering.

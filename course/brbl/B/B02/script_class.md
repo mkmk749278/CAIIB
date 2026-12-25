@@ -89,7 +89,7 @@ N022 · How dangerous is he for us? Risk management. And who is he? Customer ide
 N023 · And afterwards, does what he does fit with what he said? Monitoring of transactions.
 > 4 C: "4 MONITORING OF TRANSACTIONS"
 
-N024 · Whom, how risky, who, and what afterwards. Say the four proper names.
+N024 · Whom, how risky, who, and what afterwards. Those are the four legs of the policy. What are their proper names?
 > 4 C: "4 elements?" · H: 10 s
 
 N025 · Customer acceptance, risk management, customer identification, monitoring of transactions.

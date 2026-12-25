@@ -108,7 +108,7 @@ N028 · Whoever takes off only four and a half gets a leverage that is too small
 N029 · And the E-P-S with an uncle? First the interest off, then the tax, then the uncle, and what remains by the number of shares.
 > 4 C: "EPS = [(EBIT − I) × (1 − t) − PD] ÷ N"
 
-N030 · E-B-I-T twelve lakh, interest two, tax thirty per cent, preference dividend one lakh, sixty thousand shares.
+N030 · E-B-I-T twelve lakh, interest two, tax thirty per cent, preference dividend one lakh, sixty thousand shares. How much per share?
 > 4 C: "EBIT ₹12 L · I ₹2 L · t 30% · PD ₹1 L · 60,000 shares → EPS?" · H: 26 s
 
 N031 · Ten, after tax seven, minus one is six lakh. By sixty thousand. Ten rupees.

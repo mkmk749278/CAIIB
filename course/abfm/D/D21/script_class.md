@@ -225,7 +225,7 @@ N063 · Two. Several families want panels, for fifteen lakh each. Fits?
 N064 · No. Ten lakh.
 > 8 C: "✗ limit ₹10 LAKH"
 
-N065 · Three. Her branch would like to take a green deposit in dollars for it.
+N065 · Three. Her branch would like to take a green deposit in dollars for it. May it?
 > 8 C: "Q3. green deposit in DOLLARS → ?" · H: 4 s
 
 N066 · Not allowed. Rupees.

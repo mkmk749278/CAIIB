@@ -93,7 +93,7 @@ N024 · All of it. In America it's called a trust account, in GIFT City an escro
 N025 · What may the keeper do with it? He may put it into short State papers, that's all. Quite safe, and quickly turned into money.
 > 3 C: "may hold only: short GOVERNMENT papers, money-market funds ( US: ≤ 185 days ) · GIFT CITY: short-term, investment grade"
 
-N026 · Mr. Whitcombe says, shares are doing so well right now, let's put half of it into shares until we've found a firm.
+N026 · Mr. Whitcombe says, shares are doing so well right now, let's put half of it into shares until we've found a firm. May he do that?
 > 3 C: ""Let's buy SHARES with the trust money meanwhile." → ?" · H: 4 s
 
 N027 · No. Never. In the exam that's the clause that doesn't exist, and it came twice.
@@ -177,7 +177,7 @@ N050 · One. What's a share worth from the box?
 N051 · A hundred five rupees.
 > 5 B: "1,260 ÷ 12 = ₹105"
 
-N052 · Two. Zarine wants to put two hundred crore into a promising share.
+N052 · Two. Zarine wants to put two hundred crore into a promising share. May she?
 > 5 C: "Q2. ₹200 crore into SHARES → ?" · H: 4 s
 
 N053 · Not allowed.

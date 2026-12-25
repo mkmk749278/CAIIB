@@ -31,19 +31,19 @@ N005 · The second kind have their own Act of Parliament. The State Bank of Indi
 > 2 C: "2. STATUTORY: by a SPECIAL ACT · SBI, LIC"
 
 N006 · And the third are simply entered with the Registrar. Where does Raghu's belong?
-> 2 C: "3. REGISTERED: under the Companies Act · Tengina Foods = ?" · H: 3 s
+> 2 C: "3. REGISTERED: under the Companies Act · Tengina Foods = ?" · H: 4 s
 
 N007 · There, among the registered.
 > 2 C: "REGISTERED company"
 
-N008 · SBI, East India Company, a tea shop, private limited. Statutory, chartered, registered?
+N008 · SBI, the East India Company, and a tea shop private limited. Which is statutory, which chartered, and which registered?
 > 2 C: "SBI = ? · EAST INDIA COMPANY = ? · TEA SHOP PVT. LTD. = ?" · H: 6 s
 
 N009 · Statutory, chartered, registered.
 > 2 C: "STATUTORY · CHARTERED · REGISTERED"
 
 N010 · Which Act counts first for the State Bank?
-> 2 C: "STATE BANK → first which Act?" · H: 3 s
+> 2 C: "STATE BANK → first which Act?" · H: 4 s
 
 N011 · Its own.
 > 2 C: "its OWN Act"
@@ -67,7 +67,7 @@ N016 · And fourth, an address, and who they all are.
 > 3 C: "4. ADDRESS · particulars and proof of IDENTITY"
 
 N017 · If one of them lies there?
-> 3 C: "FALSE papers → ?" · H: 3 s
+> 3 C: "FALSE papers → ?" · H: 4 s
 
 N018 · That's fraud.
 > 3 C: "liable for FRAUD ( section 447 )"
@@ -103,7 +103,7 @@ N027 · Four thousand, and not a rupee more.
 > 4 B: "₹4,000 · only what's UNPAID on his shares"
 
 N028 · And if he'd paid all of the ten?
-> 4 C: "fully PAID → owes ?" · H: 3 s
+> 4 C: "fully PAID → owes ?" · H: 4 s
 
 N029 · Nothing.
 > 4 C: "NOTHING"
@@ -130,13 +130,13 @@ N036 · Yes. For one year after he's gone.
 > 4 C: "✓ up to 1 YEAR after leaving"
 
 N037 · May a guarantee company have shares as well?
-> 4 C: "GUARANTEE company with SHARE capital → possible?" · H: 3 s
+> 4 C: "GUARANTEE company with SHARE capital → possible?" · H: 4 s
 
 N038 · Yes, it may.
 > 4 C: "✓"
 
 N039 · Where's the promised sum written?
-> 4 C: "guaranteed AMOUNT is written in ?" · H: 3 s
+> 4 C: "guaranteed AMOUNT is written in ?" · H: 4 s
 
 N040 · In the memorandum.
 > 4 C: "MEMORANDUM"
@@ -144,7 +144,7 @@ N040 · In the memorandum.
 N041 · And the third kind has no limit.
 > 4 C: "UNLIMITED company: NO limit on members' liability"
 
-N042 · Unpaid part of the shares. A promised sum. No limit. Say all three names.
+N042 · Unpaid part of the shares. A promised sum. No limit. Which three kinds of company are these?
 > 4 C: "UNPAID on shares = ? · PROMISED sum = ? · NO limit = ?" · H: 7 s
 
 N043 · By shares, by guarantee, unlimited.
@@ -159,16 +159,16 @@ N045 · Wrong. They'd swapped the two.
 
 ## Closed, or open
 
-N046 · Now, who may come in? A private company keeps its door shut, in three ways. Its shares can't be passed on freely. Not more than how many members? And it can't call out to the public, buy our shares.
-> 5 C: "PRIVATE COMPANY ( section 2 ( 68 ) ): share TRANSFER restricted · at most ? members · no invitation to the PUBLIC" · H: 4 s
+N046 · Now, who may come in? A private company, says section two, clause sixty-eight, keeps its door shut in three ways. Its shares can't be passed on freely. It can't call out to the public, buy our shares. And it has two hundred members at the most. Raghu has three cousins. Is there room?
+> 5 C: "PRIVATE COMPANY ( section 2 ( 68 ) ): share TRANSFER restricted · at most 200 members · no invitation to the PUBLIC" · H: 4 s
 
-N047 · Two hundred.
+N047 · Plenty.
 > 5 C: "200 members"
 
 N048 · Then what's a public company? Simply one that isn't private.
 > 5 C: "PUBLIC COMPANY ( 2 ( 71 ) ) = NOT private"
 
-N049 · Once more for the marks. Minimum for private, minimum for public.
+N049 · You know the least numbers from last time. How many members at least, for private and for public?
 > 5 C: "minimum: PRIVATE = ? · PUBLIC = ?" · H: 4 s
 
 N050 · Two, seven.
@@ -180,14 +180,14 @@ N051 · A public company buys a private one, and it stays private in its own pap
 N052 · Public.
 > 5 C: "PUBLIC"
 
-N053 · And how much capital does Raghu need at least? In the old books it says one lakh for private, five lakh for public.
+N053 · And how much capital does Raghu need at least? In the old books it says one lakh for private, five lakh for public. Is that still so?
 > 5 C: "MINIMUM paid-up capital today = ?" · H: 4 s
 
 N054 · Nothing at all. That fell away in twenty fifteen.
 > 5 C: "✗ NONE since 29 MAY 2015 · old: ₹1 lakh, ₹5 lakh"
 
 N055 · And one whose shares are traded on the exchange?
-> 5 C: "securities on a STOCK EXCHANGE = ? company" · H: 3 s
+> 5 C: "securities on a STOCK EXCHANGE = ? company" · H: 4 s
 
 N056 · A listed company.
 > 5 C: "LISTED COMPANY"
@@ -195,7 +195,7 @@ N056 · A listed company.
 
 ## One that wants no profit
 
-N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's called after its section.
+N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's called after its section, a section eight company.
 > 6 C: "SECTION 8 company: CHARITY, education, sports, art, science, research, welfare"
 
 N058 · It may earn something. But may it pay it out to its members?
@@ -204,14 +204,14 @@ N058 · It may earn something. But may it pay it out to its members?
 N059 · Never. It all goes into its purpose.
 > 6 C: "✗ all for its PURPOSE"
 
-N060 · It needs a licence, from the Central Government. And it needn't write one word behind its name.
+N060 · It needs a licence, from the Central Government. And it needn't write one word behind its name. Which word may it leave out?
 > 6 C: "LICENCE from the CENTRAL Government · needn't write ?" · H: 4 s
 
 N061 · Limited.
 > 6 C: ""LIMITED" or "PRIVATE LIMITED""
 
 N062 · A firm wants to become a member there. Possible?
-> 6 C: "a FIRM as a member → allowed?" · H: 3 s
+> 6 C: "a FIRM as a member → allowed?" · H: 4 s
 
 N063 · Here, yes.
 > 6 C: "✓ in a SECTION 8 company"
@@ -226,7 +226,7 @@ N066 · And one that's only sleeping, because it's waiting for a project? It can
 > 6 C: "DORMANT company: no real business yet · struck off after 5 YEARS"
 
 N067 · And can you change from one kind into another later?
-> 6 C: "convert from one KIND to another → allowed?" · H: 3 s
+> 6 C: "convert from one KIND to another → allowed?" · H: 4 s
 
 N068 · You can. You get a new certificate, and the old debts stay.
 > 6 C: "✓ FRESH certificate · old debts STAY"
@@ -237,25 +237,25 @@ N068 · You can. You get a new certificate, and the old debts stay.
 N069 · A case, five marks. In Belagavi there's a swimming club, a company limited by guarantee. Each member's promised ten thousand.
 > 7 C: "BELAGAVI: SWIMMING CLUB, limited by GUARANTEE, ₹10,000 a member"
 
-N070 · One. The club needs a new roof, and asks each one for the ten thousand.
+N070 · One. The club needs a new roof, and asks each one for the ten thousand. Does he have to pay now?
 > 7 C: "Q1. may it?" · H: 4 s
 
 N071 · No, only when it's wound up.
 > 7 C: "✗ only on WINDING UP"
 
-N072 · Two. It's wound up, and twenty thousand are missing for each member.
+N072 · Two. It's wound up, and twenty thousand are missing for each member. How much does each one pay?
 > 7 C: "Q2. each pays ?" · H: 4 s
 
 N073 · Ten thousand.
 > 7 C: "₹10,000"
 
-N074 · Three. Its neighbour's a company by shares. Leela has two hundred shares of a hundred rupees, seventy paid.
+N074 · Three. Its neighbour's a company by shares. Leela has two hundred shares of a hundred rupees, seventy paid. How much can still be asked of her?
 > 7 B: "Q3. 200 × 30 = ?" · H: 7 s
 
 N075 · Six thousand.
 > 7 B: "₹6,000"
 
-N076 · Four. A third one's called section eight, and wants to share its profit at Christmas.
+N076 · Four. A third one's called section eight, and wants to share its profit at Christmas. May it?
 > 7 C: "Q4. = ?" · H: 4 s
 
 N077 · It may not.
@@ -271,19 +271,19 @@ N079 · Not enough. Seven.
 ## The quick round
 
 N080 · Six short ones. One. LIC is which kind by birth?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N081 · Statutory.
 > 8 C: "STATUTORY"
 
 N082 · Two. How many days for the declaration before business starts?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N083 · A hundred eighty.
 > 8 C: "180"
 
 N084 · Three. Minimum capital of a public company today?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N085 · None.
 > 8 C: "none"
@@ -295,7 +295,7 @@ N087 · Two, clause sixty-eight.
 > 8 C: "2 ( 68 )"
 
 N088 · Five. Fully paid shares. What does the member still owe?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N089 · Nothing.
 > 8 C: "NOTHING"

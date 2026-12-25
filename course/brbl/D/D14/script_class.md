@@ -30,7 +30,7 @@ N004 · You know what a contract with a minor's worth. Can he be a partner, then
 N005 · No.
 > 2 C: "✗"
 
-N006 · But there's a side door. He may be admitted to the benefits of the partnership. He gets the good side, without the whole danger. And who has to agree?
+N006 · But there's a side door, section thirty. He may be admitted to the benefits of the partnership. He gets the good side, without the whole danger. And who has to agree?
 > 2 C: "MINOR admitted to the BENEFITS ( SECTION 30 ) → consent of ?" · H: 4 s
 
 N007 · All the partners. The majority isn't enough.
@@ -52,7 +52,7 @@ N012 · The share, yes. The moped, no. He isn't liable himself.
 > 2 C: "SHARE ✓ liable · personally ✗"
 
 N013 · And who's liable with everything he's got?
-> 2 C: "who's PERSONALLY liable?" · H: 3 s
+> 2 C: "who's PERSONALLY liable?" · H: 4 s
 
 N014 · The full partners.
 > 2 C: "the FULL PARTNERS"
@@ -72,7 +72,7 @@ N018 · Only benefits, everybody's consent, only his share, only the accounts.
 
 ## Six months to think
 
-N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He's got a time for it, and this number was asked more than twenty times.
+N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He's got a time for it, and this number was asked more than twenty times. How many months has he got?
 > 3 C: "turns 18 → must choose IN or OUT within ?" · H: 4 s
 
 N020 · Six months.
@@ -87,7 +87,7 @@ N022 · How does he say it? With a letter to his father?
 N023 · Not enough. By public notice.
 > 3 C: "PUBLIC NOTICE"
 
-N024 · Now the best question of all. He forgets it. Six months pass, and he says nothing.
+N024 · Now the best question of all. He forgets it. Six months pass, and he says nothing. What is he now?
 > 3 C: "says NOTHING for 6 months → ?" · H: 4 s
 
 N025 · Then he's a partner. By himself.
@@ -162,16 +162,16 @@ N045 · And a debt from May, after he's gone? You haven't heard anything.
 N046 · Still liable, as long as there's been no public notice.
 > 5 C: "✓ until PUBLIC NOTICE"
 
-N047 · So he gives notice, quickly. For a registered firm it goes to three places.
+N047 · So he gives notice, quickly. For a registered firm it goes to three places. The Registrar of Firms, the official gazette, and a newspaper in the language of the place.
 > 5 C: "PUBLIC NOTICE, registered firm: REGISTRAR of Firms · OFFICIAL GAZETTE · a local VERNACULAR newspaper"
 
-N048 · And there's one who needn't do that. He was a partner, but nobody outside ever knew.
+N048 · And a sleeping partner? He was in the firm, but nobody outside ever knew it. Does he need to give notice when he goes?
 > 5 C: "partner nobody KNEW of ( sleeping ) → notice needed?" · H: 4 s
 
 N049 · Not needed.
 > 5 C: "✗ no notice needed"
 
-N050 · And what do you do at the bank, on the day you hear that Basappa's going? The cash credit runs on, money comes in, and money goes out.
+N050 · And what do you do at the bank, on the day you hear that Basappa's going? The cash credit runs on, money comes in, and money goes out. Do you let the account run on?
 > 5 C: "bank hears a partner RETIRES → cash credit account = ?" · H: 5 s
 
 N051 · You stop it. Rule it off, and open a new one. Otherwise every deposit wipes out his old debt.
@@ -255,7 +255,7 @@ N073 · One. The firm goes bankrupt while he's sixteen. What does he lose?
 N074 · Only his share.
 > 8 C: "only his SHARE"
 
-N075 · Two. He turns eighteen, knows everything, and says nothing for seven months.
+N075 · Two. He turns eighteen, knows everything, and says nothing for seven months. What is he now?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N076 · He's a partner.
@@ -267,13 +267,13 @@ N077 · Three. For which debts is he liable?
 N078 · Since that January.
 > 8 C: "since ADMISSION, January"
 
-N079 · Four. Felix retires, and tells only Agnes. The timber merchant delivers on credit.
+N079 · Four. Felix retires, and tells only Agnes. The timber merchant delivers on credit. Can he go to Felix?
 > 8 C: "Q4. FELIX liable?" · H: 4 s
 
 N080 · Yes. There was no public notice.
 > 8 C: "✓ no PUBLIC NOTICE"
 
-N081 · Five. Agnes wants to expel somebody. There's nothing in the deed.
+N081 · Five. Agnes wants to expel somebody. There's nothing in the deed. Can she?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N082 · She can't.
@@ -283,25 +283,25 @@ N082 · She can't.
 ## The quick round
 
 N083 · Six short ones. One. How long does he have to choose?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N084 · Six months.
 > 9 C: "6 MONTHS"
 
 N085 · Two. The section on minors?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N086 · Thirty.
 > 9 C: "30"
 
 N087 · Three. Can the majority admit a minor?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N088 · No. All of them.
 > 9 C: "✗ ALL"
 
 N089 · Four. Partnership at will. How do you retire?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N090 · By written notice.
 > 9 C: "WRITTEN NOTICE"

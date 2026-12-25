@@ -57,7 +57,7 @@ N013 · His agent.
 
 ## Who may be what
 
-N014 · Now the question that sends most people wrong. Must the principal be grown up?
+N014 · Now the question that sends most people wrong. Must the principal be grown up, and of sound mind?
 > 3 C: "PRINCIPAL: must be MAJOR and of SOUND MIND?" · H: 4 s
 
 N015 · Yes. For it's he who'll be bound.
@@ -93,22 +93,22 @@ N024 · Only the first.
 
 ## Four doors
 
-N025 · And how does it begin? Through the first door you simply say it, or you write it. What's the paper called on which it's written?
+N025 · And how does it begin? Through the first door, express, you simply say it, or you write it. What's the paper called on which it's written?
 > 4 C: "1. EXPRESS: spoken or written → the paper = ?" · H: 4 s
 
 N026 · A power of attorney. In the bank a mandate, too.
 > 4 C: "POWER OF ATTORNEY · MANDATE"
 
-N027 · Through the second, nobody says anything. For years Raghu's been fetching goods from the shop on Nagaveni's account, and she's always paid.
+N027 · Through the second, implied, nobody says anything. For years Raghu's been fetching goods from the shop on Nagaveni's account, and she's always paid.
 > 4 C: "2. IMPLIED: from conduct, the ordinary course of things"
 
-N028 · Through the third she comes herself. Nagaveni stands beside Raghu in the shop, and hears him say, I buy for her. She keeps silent. Next day she says, he was never allowed to.
+N028 · Through the third she comes herself. Nagaveni stands beside Raghu in the shop, and hears him say, I buy for her. She keeps silent. Next day she says, he was never allowed to. Can she still say that?
 > 4 C: "stands by, hears "I buy for her", says nothing → bound?" · H: 5 s
 
-N029 · Too late. She let the shopkeeper believe it.
+N029 · Too late. She let the shopkeeper believe it. That's estoppel.
 > 4 C: "3. ESTOPPEL ( holding out ): she let others BELIEVE it"
 
-N030 · And through the fourth it only begins afterwards. Somebody bought for you without asking, and you say, good, I'll take it. From which day does it count?
+N030 · And through the fourth, ratification, it only begins afterwards. Somebody bought for you without asking, and you say, good, I'll take it. From which day does it count?
 > 4 C: "4. RATIFICATION: accepts it LATER → counts from ?" · H: 5 s
 
 N031 · From the day on which he bought.
@@ -144,7 +144,7 @@ N039 · Kavya's to buy copra. Nobody's said a word about a cart. She hires one f
 N040 · Yes. She may do whatever goes with it.
 > 5 C: "✓ every lawful thing NECESSARY for the job ( section 188 )"
 
-N041 · On the road the axle breaks, and it's raining on the sacks. She can't reach anybody. She sells ten sacks on the spot, before they rot.
+N041 · On the road the axle breaks, and it's raining on the sacks. She can't reach anybody. She sells ten sacks on the spot, before they rot. May she?
 > 5 C: "axle broken, rain, no one reachable, sells 10 sacks → allowed?" · H: 5 s
 
 N042 · Yes. In need she may do what a sensible person would do with his own.
@@ -171,7 +171,7 @@ N047 · On Thursday Kavya has an examination. She'd like to send her cousin to t
 N048 · As a rule, no. You were chosen, so go yourself.
 > 6 C: "✗ rule: an agent can't DELEGATE ( section 190 )"
 
-N049 · Except where it's usual, or where the job can't be done otherwise. Your bank in Tumakuru gets a cheque on a small town in Assam. It sends it to a bank there.
+N049 · Except where it's usual, or where the job can't be done otherwise. Your bank in Tumakuru gets a cheque on a small town in Assam. It sends it to a bank there. Is that allowed?
 > 6 C: "bank uses a correspondent bank for an outstation cheque → allowed?" · H: 4 s
 
 N050 · Allowed. That's the custom.
@@ -216,10 +216,10 @@ N061 · And the branch manager of a bank?
 N062 · A general agent.
 > 7 C: "GENERAL AGENT"
 
-N063 · And if the bank's told him inside, no loans over ten lakh, but nobody outside knows it? A restriction on a general agent only works against people who were told.
+N063 · And if the bank's told him inside, no loans over ten lakh, but nobody outside knows it? He's a general agent. Is a customer bound by that secret limit?
 > 7 C: "secret limit on a GENERAL agent → third persons bound?" · H: 5 s
 
-N064 · They aren't. They have to be told.
+N064 · No. It only works against people who were told.
 > 7 C: "✗ only if they were TOLD"
 
 N065 · Then there are the ones from trade. The factor has the goods with him, and sells them in his own name. The broker only brings two together, and holds nothing.
@@ -267,7 +267,7 @@ N077 · Four. He bought a sack of pepper as well, without permission. Leela like
 N078 · Ratification.
 > 8 C: "RATIFICATION"
 
-N079 · Five. Dinesh told him about wet bags. Leela says, I didn't know.
+N079 · Five. Dinesh told him about wet bags. Leela says, I didn't know. Does that help her?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N080 · She counts as knowing it.

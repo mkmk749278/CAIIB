@@ -34,13 +34,13 @@ N006 · A stranger may see it, too. But he pays, at the most fifty rupees.
 > 2 C: "OTHERS: fee up to ₹50 · copies within 7 DAYS"
 
 N007 · And the minutes of the general meetings?
-> 2 C: "MINUTES of general meetings → member?" · H: 3 s
+> 2 C: "MINUTES of general meetings → member?" · H: 4 s
 
 N008 · Also for nothing, at least two hours on each working day.
 > 2 C: "✓ FREE, at least 2 HOURS a day"
 
 N009 · And the recipe? And what the board said to each other?
-> 2 C: "the RECIPE, the BOARD's papers → member?" · H: 3 s
+> 2 C: "the RECIPE, the BOARD's papers → member?" · H: 4 s
 
 N010 · No. That's for the management.
 > 2 C: "✗ management belongs to the BOARD ( section 179 )"
@@ -76,13 +76,13 @@ N019 · Five lakh.
 > 3 C: "₹5 LAKH paid up"
 
 N020 · Mr. Pinto can't come on Sunday. He sends his driver, with a paper. What's he called?
-> 3 C: "sends another in his place = ?" · H: 3 s
+> 3 C: "sends another in his place = ?" · H: 4 s
 
 N021 · A proxy.
 > 3 C: "PROXY"
 
 N022 · Does the driver have to be a member?
-> 3 C: "must a proxy be a MEMBER?" · H: 3 s
+> 3 C: "must a proxy be a MEMBER?" · H: 4 s
 
 N023 · No.
 > 3 C: "✗"
@@ -94,7 +94,7 @@ N025 · He mayn't speak, and mayn't raise his hand. He can only vote on a poll.
 > 3 C: "✗ SPEAK · ✗ HANDS · ✓ only on a POLL"
 
 N026 · For how many members at the most can one driver come?
-> 3 C: "one proxy for at most ? members" · H: 3 s
+> 3 C: "one proxy for at most ? members" · H: 4 s
 
 N027 · Fifty.
 > 3 C: "50"
@@ -123,7 +123,7 @@ N034 · And somebody who still owes money on his shares? The articles may take h
 
 ## Three to one
 
-N035 · An ordinary resolution needs more than half. And a special one?
+N035 · An ordinary resolution needs more than half. And a special one, says section a hundred fourteen, how many times as many as against it?
 > 4 C: "ORDINARY: more for than against · SPECIAL ( section 114 ): for = at least ? times against" · H: 4 s
 
 N036 · Three times.
@@ -141,14 +141,14 @@ N039 · Eighty-eight for, thirty-two against?
 N040 · Ninety-six would've been needed. No.
 > 4 B: "88 < 96 ✗ NOT passed"
 
-N041 · And a second condition that people forget. In the invitation there has to be something.
+N041 · And a second condition that people forget. In the invitation there has to be something. What must the invitation say?
 > 4 C: "and the NOTICE must say ?" · H: 4 s
 
 N042 · That it's to be a special resolution.
 > 4 C: "that it's proposed as a SPECIAL RESOLUTION"
 
 N043 · Do those who stay at home count?
-> 4 C: "members who DON'T vote → counted?" · H: 3 s
+> 4 C: "members who DON'T vote → counted?" · H: 4 s
 
 N044 · No, only votes that were given.
 > 4 C: "✗ only votes CAST"
@@ -205,13 +205,13 @@ N058 · And if some still say no? If they've got a tenth, they may go to the Tri
 ## What he owes
 
 N059 · And now the other side. What does Mr. Pinto owe the company?
-> 7 C: "fully paid SHARES → member owes ?" · H: 3 s
+> 7 C: "fully paid SHARES → member owes ?" · H: 4 s
 
 N060 · Only what's unpaid on his shares. If it's all paid, nothing.
 > 7 C: "only what's UNPAID"
 
 N061 · He pays in advance, more than's been called. Does he get more votes for that?
-> 7 C: "pays CALLS IN ADVANCE → more votes?" · H: 3 s
+> 7 C: "pays CALLS IN ADVANCE → more votes?" · H: 4 s
 
 N062 · Not until it's called.
 > 7 C: "✗ not until CALLED"
@@ -222,7 +222,7 @@ N063 · He's sold his shares, and eight months later the company's wound up. The
 N064 · Yes, up to one year. For debts from his time.
 > 7 C: "✓ within 1 YEAR, for debts from HIS time"
 
-N065 · And sometimes the name in the book isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto.
+N065 · And sometimes the name in the book isn't the real owner. The shares stand in the driver's name, and belong to Mr. Pinto. What do the two of them have to do?
 > 7 C: "name in the book ≠ real OWNER = BENEFICIAL interest → both must ?" · H: 4 s
 
 N066 · Declare it, both of them, within thirty days. Otherwise he can't claim any right.
@@ -246,26 +246,26 @@ N070 · One. Can he demand a meeting alone?
 N071 · Yes.
 > 8 C: "✓ at least 1/10"
 
-N072 · Two. The board's silent for twenty-one days.
+N072 · Two. The board's silent for twenty-one days. What can he do?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N073 · He calls it himself.
 > 8 C: "HE calls it, within 3 MONTHS"
 
-N074 · Three. A special resolution. Two hundred ten for it, seventy against.
+N074 · Three. A special resolution. Two hundred ten for it, seventy against. Has it passed?
 > 8 B: "Q3. 70 × 3 = ? → passed?" · H: 6 s
 
 N075 · Two hundred ten. Passed.
 > 8 B: "210 ✓"
 
-N076 · Four. His son comes as a proxy, and wants to make a speech.
-> 8 C: "Q4. = ?" · H: 3 s
+N076 · Four. His son comes as a proxy, and wants to make a speech. May he?
+> 8 C: "Q4. = ?" · H: 4 s
 
 N077 · He mayn't.
 > 8 C: "✗"
 
 N078 · Five. He'd like to see the register. What does it cost him?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N079 · Nothing.
 > 8 C: "FREE"
@@ -280,31 +280,31 @@ N081 · A hundred fourteen.
 > 9 C: "114"
 
 N082 · Two. A proxy votes only on?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N083 · A poll.
 > 9 C: "POLL"
 
 N084 · Three. On a show of hands, how many votes per member?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N085 · One.
 > 9 C: "1"
 
 N086 · Four. Accounts, how many days before?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N087 · Twenty-one.
 > 9 C: "21"
 
 N088 · Five. Who runs the daily business, the members or the board?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N089 · The board.
 > 9 C: "BOARD"
 
 N090 · Six. How long's a past member liable?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N091 · One year.
 > 9 C: "1 YEAR"

@@ -206,7 +206,7 @@ N057 · Question one. Shalet wants to send twenty thousand dollars to her daught
 N058 · No. Current account, inside the limit.
 > 8 C: "✗ LRS"
 
-N059 · Question two. A man wants to send off the winnings from a horse race.
+N059 · Question two. A man wants to send off the winnings from a horse race. May he?
 > 8 C: "2. Racing winnings?" · H: 4 s
 
 N060 · Forbidden.
@@ -218,7 +218,7 @@ N061 · Question three. A couple want a flat in Lisbon for four hundred thousand
 N062 · Yes. Each has two hundred fifty thousand, together half a million.
 > 8 B: "2 × 2,50,000 = USD 5,00,000"
 
-N063 · Question four. A citizen of Nepal wants to buy a house at the beach.
+N063 · Question four. A citizen of Nepal wants to buy a house at the beach. May he?
 > 8 C: "4. Nepali citizen buys a house in Padubidri?" · H: 5 s
 
 N064 · Only with leave from the RBI.

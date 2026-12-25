@@ -120,13 +120,13 @@ N030 · Now a sum, and it's the easiest of the whole module. A share pays twelve
 N031 · One hundred twenty. Ten per cent of a hundred twenty is twelve, so it's right.
 > 6 B: "P = D ÷ r = ₹120 · check: 120 × 10% = 12 ✓"
 
-N032 · But in India it must be paid back, so more often it's like this. A share of a hundred pays eight rupees a year. After three years, the firm gives back one hundred ten. People want ten per cent. Take it year by year. The first eight rupees, one year away.
+N032 · So, a share of a hundred pays eight rupees a year. After three years, the firm gives back one hundred ten. People want ten per cent. Take it year by year. What are the first eight rupees worth today, one year away?
 > 6 C: "8% share of ₹100 · back at ₹110 after 3 years · wants 10% · year 1: 8 ÷ 1.1 = ?" · H: 8 s
 
-N033 · Seven twenty-seven. The second eight, two years away. Divide by one point one twice.
+N033 · Seven twenty-seven. The second eight, two years away. Divide by one point one twice. What's that?
 > 6 C: "7.27 · year 2: 8 ÷ 1.1 ÷ 1.1 = ?" · H: 8 s
 
-N034 · Six sixty-one. And in the third year, eight and the hundred ten come together, one hundred eighteen. Three times.
+N034 · Six sixty-one. And in the third year, eight and the hundred ten come together, one hundred eighteen. Three times. What's that?
 > 6 C: "6.61 · year 3: 118 ÷ 1.1 ÷ 1.1 ÷ 1.1 = ?" · H: 12 s
 
 N035 · Eighty-eight sixty-six. And all three together?
@@ -144,7 +144,7 @@ N037 · Swathi has been waiting for this. In our bank, she says, we sell a prefe
 N038 · Its name says everything, if you read it slowly. Perpetual, so it has no end. Non-cumulative, a missed dividend's gone. Preference share. P-N-C-P-S. It counts as capital of the bank, in the part that's called additional tier one.
 > 7 C: "PNCPS = PERPETUAL NON-CUMULATIVE PREFERENCE SHARES · ADDITIONAL TIER 1, AT1"
 
-N039 · Never paid back, but the bank may call it back by itself if it likes. Only after five years, and only if the RBI says yes. A bank would like to do it after three.
+N039 · Never paid back, but the bank may call it back by itself if it likes. Only after five years, and only if the RBI says yes. A bank would like to do it after three. May it?
 > 7 C: "CALL by the bank: after ≥ 5 YEARS, with RBI's approval · after 3 → ?" · H: 5 s
 
 N040 · No. And can the investor demand his money? There's no put option. No date at which it ends. And no higher rate later, to tempt the bank into paying back.
@@ -288,7 +288,7 @@ N081 · Five. Which section is about paying preference shares back?
 N082 · Fifty-five.
 > 11 C: "s. 55"
 
-N083 · Six. A note with a floor and a cap.
+N083 · Six. A note with a floor and a cap. What's it called?
 > 11 C: "Q6. FLOOR + CAP = ?" · H: 4 s
 
 N084 · Collared.

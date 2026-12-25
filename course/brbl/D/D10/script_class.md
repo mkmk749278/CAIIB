@@ -15,7 +15,7 @@
 N001 · You should've looked, says the trader. Kavya bites her lip. She'd seen the top layer, and that was beautiful.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · He's even got an old rule on his side, a Latin one. Let the buyer beware. But on the sack it says best ball copra, and there's a sticker on it as well, weight guaranteed.
+N002 · He's even got an old rule on his side, a Latin one, caveat emptor. Let the buyer beware. It stands in section sixteen. But on the sack it says best ball copra, and there's a sticker on it as well, weight guaranteed.
 > 1 S: an open sack, good copra on top and green pieces below
 
 N003 · What's worth more, the rule or the words on the sack? Today it's about promises. Some are so big that you may send everything back. Some are small, and there you only get money. And after that we change sides, and ask what a seller can do who isn't paid.
@@ -105,7 +105,7 @@ N027 · The first was a condition. And these two? Quiet possession, and no hidde
 N028 · Warranties. That's exactly what's asked.
 > 4 C: "both = implied WARRANTIES"
 
-N029 · Once more from memory. Right to sell, quiet possession, hidden charge.
+N029 · Once more from memory. Right to sell, quiet possession, hidden charge. Which are conditions, and which are warranties?
 > 4 C: "right to SELL = ? · QUIET possession = ? · hidden CHARGE = ?" · H: 6 s
 
 N030 · Condition, warranty, warranty.
@@ -117,7 +117,7 @@ N030 · Condition, warranty, warranty.
 N031 · Best ball copra. That's a description. And what's described has to be what's inside.
 > 5 C: "sale by DESCRIPTION: goods must MATCH it ( section 15 ) = CONDITION"
 
-N032 · And if there was also a sample, a handful on the table? The sacks are exactly like the handful. But neither of them's best ball.
+N032 · And if there was also a sample, a handful on the table? The sacks are exactly like the handful. But neither of them's best ball. Is that enough?
 > 5 C: "matches the SAMPLE, not the DESCRIPTION → enough?" · H: 4 s
 
 N033 · No. It has to match both.
@@ -150,13 +150,13 @@ N040 · And if you say, give me that brand there, Hercules, no other?
 N041 · Then no. You've chosen for yourself.
 > 6 C: "✗ PATENT or TRADE NAME"
 
-N042 · Second. You buy from a dealer, by description. Then it has to be so that one can sell it as such.
+N042 · Second. You buy from a dealer, by description. Then it has to be of merchantable quality, good enough to be sold as such.
 > 6 C: "EXCEPTION 2: bought by description from a DEALER → MERCHANTABLE quality"
 
-N043 · You looked at the bowl, and overlooked a crack as long as a finger.
+N043 · You looked at the bowl, and overlooked a crack as long as a finger. Can you still complain?
 > 6 C: "buyer EXAMINED it, missed an OBVIOUS fault → protected?" · H: 4 s
 
-N044 · Not there. You ought to have seen it.
+N044 · Not about that. You ought to have seen it.
 > 6 C: "✗ not for what examination should show"
 
 N045 · And third, what's usual in the trade.
@@ -274,7 +274,7 @@ N079 · Hers.
 > 9 C: "the SELLER'S"
 
 N080 · Now the same thing, and she forgot the notice. The loss of twenty? The gain of fifteen?
-> 9 C: "NO notice: loss 20,000 = ? · gain 15,000 = ?" · H: 6 s
+> 9 C: "NO notice: loss 20,000 = ? · gain 15,000 = ?" · H: 8 s
 
 N081 · She bears the loss. And the gain she has to give to the first buyer.
 > 9 C: "loss = SELLER · gain = FIRST BUYER"
@@ -300,13 +300,13 @@ N086 · One. They're still in her shop. On the third day he's solvent and wants 
 N087 · No. She's given credit.
 > 10 C: "✗ CREDIT not expired"
 
-N088 · Two. She sends them off. Then he's insolvent.
+N088 · Two. She sends them off. Then he's insolvent. What can she do?
 > 10 C: "Q2. = ?" · H: 4 s
 
-N089 · Stoppage in transit.
+N089 · Stop them on the way. Stoppage in transit.
 > 10 C: "STOPPAGE IN TRANSIT"
 
-N090 · Three. He'd already pledged the railway receipt to a bank.
+N090 · Three. He'd already pledged the railway receipt to a bank. Who comes first?
 > 10 C: "Q3. who comes first?" · H: 4 s
 
 N091 · The bank.
@@ -318,7 +318,7 @@ N092 · Four. One pump has a scratch, though it was promised, no scratches. Is t
 N093 · Rather a warranty. Money, no sending back.
 > 10 C: "WARRANTY → damages"
 
-N094 · Five. He asked for a pump for salt water, and she recommended this one. It rusts away.
+N094 · Five. He asked for a pump for salt water, and she recommended this one. It rusts away. What was wrong with it, in the words of the Act?
 > 10 C: "Q5. = ?" · H: 4 s
 
 N095 · Not fit for the purpose.
@@ -328,7 +328,7 @@ N095 · Not fit for the purpose.
 ## The quick round
 
 N096 · Six short ones. One. Which section's caveat emptor?
-> 11 C: "Q1. = ?" · H: 3 s
+> 11 C: "Q1. = ?" · H: 4 s
 
 N097 · Sixteen.
 > 11 C: "16"

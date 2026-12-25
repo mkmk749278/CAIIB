@@ -81,7 +81,7 @@ N019 · So you value it like this. The interest until then. And the shares on th
 N020 · The shares. The interest takes the rate of a debt, the shares take the rate that owners want.
 > 4 C: "interest: cost of DEBT · shares: cost of EQUITY"
 
-N021 · Let's do it once. A hundred rupees of interest a year, for two years, at ten per cent.
+N021 · Let's do it once. A hundred rupees of interest a year, for two years, at ten per cent. What are they worth today, both together?
 > 4 C: "100 ÷ 1.10 + 100 ÷ 1.10 ÷ 1.10 = ?" · H: 14 s
 
 N022 · Ninety point nine one and eighty-two point six four. A hundred seventy-three rupees fifty-five. And after two years ten shares, which are expected to cost one hundred forty-four each. Owners want twenty per cent.

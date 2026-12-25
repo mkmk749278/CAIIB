@@ -204,7 +204,7 @@ N058 · Three. When the power's out, the farmers write into the app all the same
 N059 · It stores it, and sends it later.
 > 6 C: "STORES offline, SYNCS later"
 
-N060 · Four. In March five hundred farmers installed the app. A hundred fifty of them were still there on day thirty.
+N060 · Four. In March five hundred farmers installed the app. A hundred fifty of them were still there on day thirty. What share stayed?
 > 6 B: "Q4. 150 ÷ 500 × 100 = ?" · H: 7 s
 
 N061 · Thirty percent stayed.

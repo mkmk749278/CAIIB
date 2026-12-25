@@ -188,7 +188,7 @@ N053 · Question two. Her payments bank collects eight hundred crore in deposits
 N054 · Seventy-five per cent. Six hundred crore.
 > 6 C: "₹600 crore"
 
-N055 · Question three. She would also like to give her good customers a credit card.
+N055 · Question three. She would also like to give her good customers a credit card. May she?
 > 6 C: "3. Credit card for good customers?" · H: 5 s
 
 N056 · No. That would be a loan.

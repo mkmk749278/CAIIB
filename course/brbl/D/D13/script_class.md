@@ -34,7 +34,7 @@ N006 · Yes. That's the usual way in an oil business. For this he needs no permi
 > 2 C: "✓ IMPLIED AUTHORITY ( section 19 ): acts in the USUAL WAY of the business"
 
 N007 · And if he orders a racehorse?
-> 2 C: "orders a RACEHORSE → firm bound?" · H: 3 s
+> 2 C: "orders a RACEHORSE → firm bound?" · H: 4 s
 
 N008 · No.
 > 2 C: "✗ not the usual business"
@@ -46,7 +46,7 @@ N010 · No. It has to be the firm's name, or it has to be clear that he means th
 > 2 C: "✗ FIRM NAME or clear intention ( section 22 )"
 
 N011 · So what do you look for on every paper of a firm, Priyanka?
-> 2 C: "banker checks: signed FOR ?" · H: 3 s
+> 2 C: "banker checks: signed FOR ?" · H: 4 s
 
 N012 · For the firm.
 > 2 C: ""FOR the FIRM""
@@ -105,7 +105,7 @@ N027 · And what a partner admits in the ordinary business counts against the fi
 
 ## The rotting fruit
 
-N028 · A story from the paper. Rahul's a partner in a fruit firm. Strike, no electricity, the fruit's rotting. He rents a cold store and a lorry, dear, without asking anybody. Was he allowed to?
+N028 · A story from the paper. Rahul's a partner in a fruit firm. Strike, no electricity, the fruit's rotting. He rents a cold store and a lorry, at a high price, without asking anybody. Was he allowed to?
 > 5 C: "RAHUL, partner, strike and power cut, FRUIT rotting → cold store without asking → allowed?" · H: 5 s
 
 N029 · Yes. In need he may do what a sensible person would do with his own things. And the firm pays it back to him.
@@ -130,7 +130,7 @@ N034 · No. Only for what's done after he's come.
 > 6 C: "✗ only acts AFTER he joined ( section 31 )"
 
 N035 · And who has to agree that he comes in?
-> 6 C: "NEW partner → consent of ?" · H: 3 s
+> 6 C: "NEW partner → consent of ?" · H: 4 s
 
 N036 · All of them.
 > 6 C: "ALL partners"
@@ -150,7 +150,7 @@ N039 · But if Suresh hits a man with his car on Sunday, on the way to the cinem
 N040 · Not the firm.
 > 7 C: "✗ not firm business"
 
-N041 · A customer gives Chandrappa ten thousand for oil, and he loses it at cards. Or the money was already in the drawer, and the cousin takes it.
+N041 · A customer gives Chandrappa ten thousand for oil, and he loses it at cards. Or the money was already in the drawer, and the cousin takes it. Who's got to make it good?
 > 7 C: "money given to a partner, or already in the FIRM → partner MISUSES it → who pays the customer?" · H: 5 s
 
 N042 · The firm. Both times.
@@ -168,7 +168,7 @@ N044 · And now to the moustache. Somanna isn't a partner. But he said that he i
 N045 · Is Somanna liable, like a partner?
 > 8 C: "SOMANNA → liable as a partner?" · H: 4 s
 
-N046 · Yes. Whoever gives himself out as a partner has to pay like one.
+N046 · Yes. Whoever gives himself out as a partner has to pay like one. The Act calls it holding out, section twenty-eight.
 > 8 C: "✓ HOLDING OUT ( section 28 )"
 
 N047 · Also if he only sits there in silence, while somebody else introduces him as a partner?
@@ -178,7 +178,7 @@ N048 · Also.
 > 8 C: "✓ KNOWINGLY permits it"
 
 N049 · Does it have to be written?
-> 8 C: "must be in WRITING?" · H: 3 s
+> 8 C: "must be in WRITING?" · H: 4 s
 
 N050 · No. Words, or simply how you behave.
 > 8 C: "✗ words or CONDUCT"
@@ -222,31 +222,31 @@ N060 · His part of what's there, and accounts from that day on.
 N061 · A case, five marks. In Chikkamagaluru, Teresa and two friends sell oranges as a firm.
 > 10 C: "CHIKKAMAGALURU: TERESA + 2 partners, a firm selling ORANGES"
 
-N062 · One. Teresa buys two hundred crates on credit, and hasn't asked.
+N062 · One. Teresa buys two hundred crates on credit, and hasn't asked. Is the firm bound?
 > 10 C: "Q1. firm bound?" · H: 4 s
 
 N063 · Yes.
 > 10 C: "✓ IMPLIED AUTHORITY"
 
-N064 · Two. She sells the firm's godown, in the same way.
+N064 · Two. She sells the firm's godown, in the same way. Is the firm bound?
 > 10 C: "Q2. = ?" · H: 4 s
 
 N065 · Not without the others.
 > 10 C: "✗ IMMOVABLE property"
 
-N066 · Three. A lorry breaks down, and she sells the load at half price, before it rots.
+N066 · Three. A lorry breaks down, and she sells the load at half price, before it rots. May she?
 > 10 C: "Q3. = ?" · H: 4 s
 
 N067 · Allowed.
 > 10 C: "✓ EMERGENCY"
 
-N068 · Four. Her brother lets himself be introduced as a partner, and gets two lakh credit for the firm.
+N068 · Four. Her brother lets himself be introduced as a partner, and gets two lakh credit for the firm. Must he pay?
 > 10 C: "Q4. = ?" · H: 4 s
 
 N069 · He's liable, by holding out.
 > 10 C: "HOLDING OUT"
 
-N070 · Five. The firm owes six lakh. The bank goes only to Teresa.
+N070 · Five. The firm owes six lakh. The bank goes only to Teresa. How much can it ask of her?
 > 10 C: "Q5. how much?" · H: 4 s
 
 N071 · Six lakh.
@@ -256,37 +256,37 @@ N071 · Six lakh.
 ## The quick round
 
 N072 · Six short ones. One. Every partner's the what of the firm?
-> 11 C: "Q1. = ?" · H: 3 s
+> 11 C: "Q1. = ?" · H: 4 s
 
 N073 · Agent.
 > 11 C: "AGENT"
 
 N074 · Two. May he submit a dispute to arbitration alone?
-> 11 C: "Q2. = ?" · H: 3 s
+> 11 C: "Q2. = ?" · H: 4 s
 
 N075 · No.
 > 11 C: "✗"
 
 N076 · Three. A new partner and old debts?
-> 11 C: "Q3. = ?" · H: 3 s
+> 11 C: "Q3. = ?" · H: 4 s
 
 N077 · He isn't liable.
 > 11 C: "✗ not liable"
 
 N078 · Four. Money misused by a partner in the firm's hands. Who's liable?
-> 11 C: "Q4. = ?" · H: 3 s
+> 11 C: "Q4. = ?" · H: 4 s
 
 N079 · The firm.
 > 11 C: "FIRM"
 
 N080 · Five. Which section's holding out?
-> 11 C: "Q5. = ?" · H: 3 s
+> 11 C: "Q5. = ?" · H: 4 s
 
 N081 · Twenty-eight.
 > 11 C: "28"
 
 N082 · Six. An unknown limit in the deed. Does it bind the bank?
-> 11 C: "Q6. = ?" · H: 3 s
+> 11 C: "Q6. = ?" · H: 4 s
 
 N083 · No.
 > 11 C: "✗"

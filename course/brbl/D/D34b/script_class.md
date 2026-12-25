@@ -27,14 +27,14 @@ N003 · The same thing's needed on the screen. Somebody who vouches for the key.
 N004 · On the lower storey there's somebody whom you can go to. You show who you are, and he gives you a certificate. This public key belongs to Lydia. That's the certifying authority.
 > 2 C: "CERTIFYING AUTHORITY: gives the CERTIFICATE "this public key belongs to LYDIA""
 
-N005 · And above it there's one for the whole country, that gives these their licence, and looks at their fingers.
+N005 · And above it there's one for the whole country, that gives these their licence, and looks at their fingers. What's he called?
 > 2 C: "above: licenses and SUPERVISES them = ?" · H: 4 s
 
 N006 · The Controller. The Controller of Certifying Authorities.
 > 2 C: "CONTROLLER OF CERTIFYING AUTHORITIES"
 
 N007 · Who appoints him?
-> 2 C: "appointed by ?" · H: 3 s
+> 2 C: "appointed by ?" · H: 4 s
 
 N008 · The Central Government.
 > 2 C: "CENTRAL Government ( section 17 )"
@@ -46,13 +46,13 @@ N010 · The Controller.
 > 2 C: "the CONTROLLER ( section 18 )"
 
 N011 · And who gives Lydia her certificate?
-> 2 C: "who ISSUES it to LYDIA?" · H: 3 s
+> 2 C: "who ISSUES it to LYDIA?" · H: 4 s
 
 N012 · The certifying authority.
 > 2 C: "the CERTIFYING AUTHORITY"
 
 N013 · And the one whose name's in the certificate is called?
-> 2 C: "the name IN the certificate = ?" · H: 3 s
+> 2 C: "the name IN the certificate = ?" · H: 4 s
 
 N014 · Subscriber.
 > 2 C: "SUBSCRIBER"
@@ -88,13 +88,13 @@ N023 · The licence, the certificate.
 > 3 C: "LICENCE · CERTIFICATE"
 
 N024 · Where can everybody see that a licence is gone?
-> 3 C: "licence STOPPED → everybody sees it where?" · H: 3 s
+> 3 C: "licence STOPPED → everybody sees it where?" · H: 4 s
 
 N025 · On a website that's open day and night.
 > 3 C: "WEBSITE, round the clock"
 
 N026 · And a foreign one?
-> 3 C: "FOREIGN certifying authority → ?" · H: 3 s
+> 3 C: "FOREIGN certifying authority → ?" · H: 4 s
 
 N027 · The Controller may recognise it, if the Government's agreed before.
 > 3 C: "✓ recognised with prior CENTRAL Government approval"
@@ -105,14 +105,14 @@ N027 · The Controller may recognise it, if the Government's agreed before.
 N028 · Lydia's fallen ill, her firm's closed. When does a certificate end? If she asks for it herself. If she dies. If the firm's dissolved. If something in it was false.
 > 4 C: "CERTIFICATE revoked: she ASKS · DEATH · firm DISSOLVED, insolvent · FALSE statement · private key EXPOSED"
 
-N029 · Before that she has to be heard, if she didn't want it herself.
-> 4 C: "false or exposed → first ?" · H: 3 s
+N029 · And before it's taken away from her for good, if she didn't want it herself, what must they do?
+> 4 C: "false or exposed → first ?" · H: 4 s
 
 N030 · Hear her.
 > 4 C: "HEAR her"
 
 N031 · And what's Lydia's own duty? Look after which key?
-> 4 C: "her DUTY: guard the ? key" · H: 3 s
+> 4 C: "her DUTY: guard the ? key" · H: 4 s
 
 N032 · The private one.
 > 4 C: "PRIVATE KEY ( section 42 )"
@@ -124,7 +124,7 @@ N034 · She is. Till she's told them.
 > 4 C: "SHE, until she INFORMS the certifying authority"
 
 N035 · You know that from a bank card. So what's the first thing she does on Monday?
-> 4 C: "first thing on MONDAY = ?" · H: 3 s
+> 4 C: "first thing on MONDAY = ?" · H: 4 s
 
 N036 · Report it.
 > 4 C: "REPORT at once"
@@ -133,18 +133,18 @@ N036 · Report it.
 ## Whose e-mail's that?
 
 N037 · Now to the e-mails themselves. Raghu's assistant sends an order from the company's address, and was allowed to. Whose order is it?
-> 5 C: "sent by an AUTHORISED assistant → whose order?" · H: 3 s
+> 5 C: "sent by an AUTHORISED assistant → whose order?" · H: 4 s
 
 N038 · The company's.
 > 5 C: "the COMPANY'S ( section 11 )"
 
-N039 · And a machine orders by itself each night, as it was told to.
-> 5 C: "MACHINE orders automatically → whose?" · H: 3 s
+N039 · And a machine orders by itself each night, as it was told to. Whose message is that?
+> 5 C: "MACHINE orders automatically → whose?" · H: 4 s
 
 N040 · Also the company's.
 > 5 C: "also the COMPANY'S"
 
-N041 · Raghu writes, this offer only counts if you confirm that you've got it. Nobody confirms.
+N041 · Raghu writes, this offer only counts if you confirm that you've got it. Nobody confirms. Has the offer been sent at all?
 > 5 C: ""counts only if you ACKNOWLEDGE" · no answer → ?" · H: 4 s
 
 N042 · Then it's as if it had never been sent.
@@ -162,25 +162,25 @@ N044 · When's an e-mail sent? When you've pressed the button?
 N045 · When it's left your own system, and you can't fetch it back any more.
 > 6 C: "when it enters a system OUTSIDE the sender's control"
 
-N046 · And received? The shop told you, send everything to this address. You send it there on Friday evening, and they read it on Monday.
+N046 · And received? The shop told you, send everything to this address. You send it there on Friday evening, and they read it on Monday. When did it arrive?
 > 6 C: "sent to the address they NAMED, FRIDAY evening · read MONDAY → received = ?" · H: 5 s
 
 N047 · Friday. When it's come in, not when it's read.
 > 6 C: "FRIDAY: when it ENTERS the named system"
 
-N048 · And you send it to some other address of theirs. They find it on Tuesday.
+N048 · And you send it to some other address of theirs. They find it on Tuesday. And when did that one arrive?
 > 6 C: "sent to ANOTHER of their addresses, opened TUESDAY → received = ?" · H: 5 s
 
 N049 · On Tuesday.
 > 6 C: "TUESDAY: when it's RETRIEVED"
 
-N050 · They hadn't named any address at all.
+N050 · They hadn't named any address at all. When does it count as received?
 > 6 C: "NO address named → ?" · H: 4 s
 
 N051 · Then when it comes into any system of theirs.
 > 6 C: "when it enters ANY of their systems"
 
-N052 · And from where was it sent? Raghu's sitting in the train to Pune, but his business is in Tumakuru.
+N052 · And from where was it sent? Raghu's sitting in the train to Pune, but his business is in Tumakuru. From where, then?
 > 6 C: "RAGHU in a TRAIN near Pune, business in TUMAKURU → sent from ?" · H: 4 s
 
 N053 · From Tumakuru. The place of business counts.
@@ -201,26 +201,26 @@ N056 · One. He sends it on the ninth of June at eleven at night, to the address
 N057 · On the ninth.
 > 7 C: "9 JUNE"
 
-N058 · Two. He wrote, it counts only if you confirm. She never did.
+N058 · Two. He wrote, it counts only if you confirm. She never did. Was it sent?
 > 7 C: "Q2. = ?" · H: 4 s
 
 N059 · Not sent.
 > 7 C: "deemed NEVER SENT"
 
 N060 · Three. Who gave Deepak his certificate?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N061 · A certifying authority.
 > 7 C: "CERTIFYING AUTHORITY"
 
-N062 · Four. His certificate was stopped for twenty days, and nobody heard him.
+N062 · Four. His certificate was stopped for twenty days, and nobody heard him. May they do that?
 > 7 C: "Q4. = ?" · H: 4 s
 
 N063 · That's too long. Fifteen.
 > 7 C: "✗ 15 DAYS"
 
 N064 · Five. He was sitting in a hotel in Goa. Sent from?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N065 · Sagara.
 > 7 C: "SAGARA"
@@ -229,37 +229,37 @@ N065 · Sagara.
 ## The quick round
 
 N066 · Six short ones. One. Who supervises the certifying authorities?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N067 · The Controller.
 > 8 C: "CONTROLLER"
 
 N068 · Two. Who appoints him?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N069 · The Central Government.
 > 8 C: "CENTRAL GOVERNMENT"
 
 N070 · Three. The licence can be stopped without hearing for?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N071 · Ten days.
 > 8 C: "10 DAYS"
 
 N072 · Four. The one in whose name the certificate is?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N073 · Subscriber.
 > 8 C: "SUBSCRIBER"
 
 N074 · Five. Does an e-mail only count as received when it's read?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N075 · No.
 > 8 C: "✗"
 
 N076 · Six. Renewing the licence, how many days before?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N077 · Forty-five.
 > 8 C: "45"

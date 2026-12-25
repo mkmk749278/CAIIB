@@ -158,7 +158,7 @@ N043 · The RBI has worked out eight lakh. The firm compounds, for the first tim
 N044 · Six lakh.
 > 6 B: "8 − 2 (a quarter) = ₹6 lakh"
 
-N045 · And the one who lied, can he also buy himself free? The rule is, what is punished with prison and with a fine together has no such door.
+N045 · And the one who lied, can he also buy himself free? The rule is, what is punished with prison and with a fine together has no such door. Does he have one?
 > 6 C: "False statement: compoundable?" · H: 5 s
 
 N046 · So no. For him there's only the court.
@@ -182,7 +182,7 @@ N049 · And the small rules under it are made by the RBI. They must lie before b
 N050 · Five marks from the long beach. The Trasi Beach Bank takes part in a clearing system. Ramola looks after it.
 > 8 C: "Case · Trasi Beach Bank · Ramola, Godwin"
 
-N051 · Question one. On Tuesday at four, the amounts were worked out. At five, another bank was closed by a court. Its liquidator wants four crore back from Trasi.
+N051 · Question one. On Tuesday at four, the amounts were worked out. At five, another bank was closed by a court. Its liquidator wants four crore back from Trasi. Does he get it?
 > 8 C: "1. Netting 4 p.m. · winding up 5 p.m. · liquidator claims ₹4 crore?" · H: 7 s
 
 N052 · He gets nothing. It was final at four.
@@ -200,7 +200,7 @@ N055 · Question three. The system wants to change its hours from the first of A
 N056 · On the second of July.
 > 8 B: "1 AUGUST − 30 days = 2 JULY"
 
-N057 · Question four. A wallet firm has paid the wages of its staff from the customers' account.
+N057 · Question four. A wallet firm has paid the wages of its staff from the customers' account. Was that allowed?
 > 8 C: "4. Wages from the customers' account?" · H: 5 s
 
 N058 · Forbidden.

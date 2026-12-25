@@ -45,14 +45,14 @@ N009 · So the time was over on the eleventh of July. The last day for her is?
 N010 · The tenth of August.
 > 2 B: "10 AUGUST"
 
-N011 · She was ill, and only comes on the fifteenth.
-> 2 C: "came LATE with a good reason → ?" · H: 3 s
+N011 · She was ill, and only comes on the fifteenth. Is it too late?
+> 2 C: "came LATE with a good reason → ?" · H: 4 s
 
 N012 · He may accept it all the same.
 > 2 C: "✓ delay may be EXCUSED"
 
 N013 · And how long does he have to decide?
-> 2 C: "he decides within ?" · H: 3 s
+> 2 C: "he decides within ?" · H: 4 s
 
 N014 · Thirty days. And with written reasons how many at the most?
 > 2 C: "30 DAYS · with reasons at most ? altogether" · H: 4 s
@@ -61,7 +61,7 @@ N015 · Forty-five. Altogether, not on top.
 > 2 C: "45 DAYS in all, not 30 + 45"
 
 N016 · The contractor may appeal as well, if his papers are to be given out. In which time?
-> 2 C: "THIRD PARTY against giving it out: within ?" · H: 3 s
+> 2 C: "THIRD PARTY against giving it out: within ?" · H: 4 s
 
 N017 · Thirty days, too.
 > 2 C: "30 DAYS from the ORDER"
@@ -70,13 +70,13 @@ N017 · Thirty days, too.
 ## The second step
 
 N018 · The officer above says, no. Then it goes to the second step, outside the office. To whom?
-> 3 C: "SECOND APPEAL → ?" · H: 3 s
+> 3 C: "SECOND APPEAL → ?" · H: 4 s
 
 N019 · To the Information Commission.
 > 3 C: "INFORMATION COMMISSION"
 
 N020 · In which time? Here she's got longer.
-> 3 C: "within ?" · H: 3 s
+> 3 C: "within ?" · H: 4 s
 
 N021 · Ninety days.
 > 3 C: "90 DAYS"
@@ -87,7 +87,7 @@ N022 · For the public works of Karnataka, which commission is it? And for the S
 N023 · The State one. And the Central one.
 > 3 C: "STATE commission · CENTRAL commission"
 
-N024 · First appeal, second appeal. Say the days.
+N024 · First appeal, second appeal. Say the days. How many days for each?
 > 3 C: "FIRST = ? days · SECOND = ? days" · H: 4 s
 
 N025 · Thirty, ninety.
@@ -100,13 +100,13 @@ N027 · No. The officer has to prove that it was right.
 > 3 C: "the INFORMATION OFFICER"
 
 N028 · And if she isn't satisfied with the commission either? Is there a third step in this Act?
-> 3 C: "third APPEAL under the Act?" · H: 3 s
+> 3 C: "third APPEAL under the Act?" · H: 4 s
 
 N029 · No. Its word's binding. Only the High Court or the Supreme Court remains, by a writ.
 > 3 C: "✗ decision BINDING · only WRIT in High Court, Supreme Court"
 
 N030 · Can she go straight to the civil court in Tumakuru?
-> 3 C: "ordinary CIVIL court → allowed?" · H: 3 s
+> 3 C: "ordinary CIVIL court → allowed?" · H: 4 s
 
 N031 · No.
 > 3 C: "✗ barred ( section 23 )"
@@ -126,8 +126,8 @@ N034 · And the commission can do what a court can do. Call witnesses, and have 
 N035 · No. Before the commission nothing may be held back.
 > 4 C: "✗ NOTHING may be withheld"
 
-N036 · What can it order? Give out the papers. Appoint an officer. Pay her for the damage. And one more thing.
-> 4 C: "may order: DISCLOSE · appoint an OFFICER · COMPENSATE · and ?" · H: 3 s
+N036 · What can it order? Give out the papers. Appoint an officer. Pay her for the damage. And one more thing. What?
+> 4 C: "may order: DISCLOSE · appoint an OFFICER · COMPENSATE · and ?" · H: 4 s
 
 N037 · A penalty.
 > 4 C: "PENALTY"
@@ -142,18 +142,18 @@ N039 · The officer himself.
 > 5 C: "the OFFICER, personally ( section 20 )"
 
 N040 · Two hundred fifty rupees for each day. And at the most?
-> 5 C: "₹250 a DAY · at most ?" · H: 3 s
+> 5 C: "₹250 a DAY · at most ?" · H: 4 s
 
 N041 · Twenty-five thousand.
 > 5 C: "₹25,000"
 
-N042 · The engineer held back the papers for sixty days.
+N042 · The engineer held back the papers for sixty days. How much does he pay?
 > 5 B: "60 × 250 = ?" · H: 6 s
 
 N043 · Fifteen thousand.
 > 5 B: "₹15,000"
 
-N044 · And one from the paper. Sandeep waited a hundred twenty days too long.
+N044 · And one from the paper. Sandeep waited a hundred twenty days too long. How much is that?
 > 5 B: "120 × 250 = ? → penalty?" · H: 8 s
 
 N045 · That'd be thirty thousand. But it's capped. Twenty-five thousand.
@@ -166,7 +166,7 @@ N047 · A hundred.
 > 5 B: "100 DAYS"
 
 N048 · Can it be put on him without hearing him?
-> 5 C: "without HEARING him → allowed?" · H: 3 s
+> 5 C: "without HEARING him → allowed?" · H: 4 s
 
 N049 · No. And there he has to prove that he acted sensibly and carefully.
 > 5 C: "✗ must be HEARD · HE proves he acted reasonably"
@@ -178,7 +178,7 @@ N051 · That his office takes disciplinary steps.
 > 5 C: "DISCIPLINARY action"
 
 N052 · And if he gave something out by mistake, but honestly?
-> 5 C: "gave out something in GOOD FAITH → punished?" · H: 3 s
+> 5 C: "gave out something in GOOD FAITH → punished?" · H: 4 s
 
 N053 · No. He's protected.
 > 5 C: "✗ PROTECTED ( section 21 )"
@@ -214,7 +214,7 @@ N062 · Twenty thousand.
 > 6 B: "₹20,000"
 
 N063 · Five. Who pays that?
-> 6 C: "Q5. = ?" · H: 3 s
+> 6 C: "Q5. = ?" · H: 4 s
 
 N064 · The officer.
 > 6 C: "the OFFICER himself"
@@ -223,31 +223,31 @@ N064 · The officer.
 ## The quick round
 
 N065 · Six short ones. One. The first appeal within?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N066 · Thirty days.
 > 7 C: "30 DAYS"
 
 N067 · Two. The second within?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N068 · Ninety days.
 > 7 C: "90 DAYS"
 
 N069 · Three. The highest penalty?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N070 · Twenty-five thousand.
 > 7 C: "₹25,000"
 
 N071 · Four. How long does the first appeal take at the most?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N072 · Forty-five days.
 > 7 C: "45 DAYS"
 
 N073 · Five. Can a civil court hear it?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N074 · No.
 > 7 C: "✗"

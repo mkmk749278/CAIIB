@@ -24,8 +24,8 @@ N003 · Now two lenders have a right in the same coconut trees. Who gets his mon
 
 ## First come
 
-N004 · The rule's simple. Whoever was there first. Tiptur's from three years ago, you're from this week.
-> 2 C: "TIPTUR 3 years ago · your bank this WEEK → first = ?" · H: 3 s
+N004 · The rule's simple. Whoever was there first. Tiptur's from three years ago, you're from this week. Who's paid first?
+> 2 C: "TIPTUR 3 years ago · your bank this WEEK → first = ?" · H: 4 s
 
 N005 · Tiptur.
 > 2 C: "the EARLIER one ( section 48 )"
@@ -39,7 +39,7 @@ N007 · You. The registered one goes before the unregistered one.
 N008 · Except if Tiptur had the title deeds lying there. That kind needs no registration.
 > 2 C: "but earlier DEPOSIT OF TITLE DEEDS → stays FIRST"
 
-N009 · And two registered ones? One was signed on the first of March and registered on the twentieth. The other one signed on the tenth, and registered on the twelfth.
+N009 · And two registered ones? One was signed on the first of March and registered on the twentieth. The other one signed on the tenth, and registered on the twelfth. Which of the two comes first?
 > 2 C: "A: signed 1 MARCH, registered 20 · B: signed 10 MARCH, registered 12 → first = ?" · H: 6 s
 
 N010 · A. It counts from the signing, not from the registering.
@@ -48,7 +48,7 @@ N010 · A. It counts from the signing, not from the registering.
 
 ## When the first one goes to the back
 
-N011 · Now the first exception. Nagaveni asked Tiptur, please say nothing about it to the other bank. And when you phoned, they said, no, no, there's nothing. So you lent.
+N011 · Now the first exception. Nagaveni asked Tiptur, please say nothing about it to the other bank. And when you phoned, they said, no, no, there's nothing. So you lent. Who comes first now?
 > 3 C: "TIPTUR hides its mortgage, so you LEND → who's first now?" · H: 5 s
 
 N012 · You. Whoever tricks somebody else into lending by fraud or gross carelessness goes to the back.
@@ -81,7 +81,7 @@ N020 · And the third. Somebody buys up the oldest mortgage, to jump over the on
 N021 · No. That's called tacking, and it's forbidden.
 > 3 C: "✗ TACKING ( section 93 )"
 
-N022 · But whoever pays off the first one completely steps into its shoes for that sum. You know the word from the guarantee.
+N022 · But whoever pays off the first one completely steps into its shoes for that sum. You know the word from the guarantee. What's the word?
 > 3 C: "pays lender 1 in FULL → takes ITS place = ?" · H: 4 s
 
 N023 · Subrogation.
@@ -102,7 +102,7 @@ N026 · And if it's a house? Then it's half as much again.
 N027 · Thirteen and a half.
 > 4 B: "₹13.5 LAKH ( section 66 )"
 
-N028 · Land, building. A third, a half.
+N028 · Land, building. A third, a half. How much margin for each?
 > 4 C: "LAND = ? more · BUILDING = ? more" · H: 4 s
 
 N029 · A third, a half.
@@ -112,13 +112,13 @@ N029 · A third, a half.
 ## What the two may do
 
 N030 · She lives in it, and you've only got the paper. Who pays the land tax?
-> 5 C: "mortgagor in POSSESSION → land TAX paid by ?" · H: 3 s
+> 5 C: "mortgagor in POSSESSION → land TAX paid by ?" · H: 4 s
 
 N031 · She does.
 > 5 C: "the MORTGAGOR"
 
 N032 · May she let the shed to somebody?
-> 5 C: "may LEASE it out?" · H: 3 s
+> 5 C: "may LEASE it out?" · H: 4 s
 
 N033 · Yes, at a proper rent, and without taking money for years in advance. A building for at most three years.
 > 5 C: "✓ best RENT, no advance · building at most 3 YEARS ( section 65A )"
@@ -163,7 +163,7 @@ N045 · And if the two pieces belong to two different people, for one debt? Then
 > 6 C: "2 OWNERS, 1 debt → each pays by the VALUE of his land = CONTRIBUTION ( section 82 )"
 
 N046 · She wants to pay, and you're not to be found, or you say no. Where can she put the money?
-> 6 C: "wants to REPAY, lender refuses → deposits it in ?" · H: 3 s
+> 6 C: "wants to REPAY, lender refuses → deposits it in ?" · H: 4 s
 
 N047 · In court. And then the interest stops.
 > 6 C: "COURT ( section 83 ) → INTEREST stops"
@@ -187,7 +187,7 @@ N052 · Then it doesn't bind him.
 > 7 C: "✗ not bound"
 
 N053 · Mortgage or charge. Which one's stronger against a stranger?
-> 7 C: "stronger = MORTGAGE / CHARGE?" · H: 3 s
+> 7 C: "stronger = MORTGAGE / CHARGE?" · H: 4 s
 
 N054 · The mortgage.
 > 7 C: "MORTGAGE"
@@ -210,7 +210,7 @@ N058 · Two. It's sold for sixteen. What's left for B?
 N059 · Four lakh.
 > 8 B: "₹4 LAKH"
 
-N060 · Three. A had told B, there's nothing on it.
+N060 · Three. A had told B, there's nothing on it. What happens to A?
 > 8 C: "Q3. = ?" · H: 4 s
 
 N061 · A goes to the back.
@@ -232,37 +232,37 @@ N065 · Nine per cent.
 ## The quick round
 
 N066 · Six short ones. One. Registered against unregistered. Who wins?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N067 · The registered one.
 > 9 C: "REGISTERED"
 
 N068 · Two. Does a registered deed count from its registration?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N069 · No, from its signing.
 > 9 C: "✗ from SIGNING"
 
 N070 · Three. The buyer of one piece asks, take the other one first. What's that?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N071 · Marshalling.
 > 9 C: "MARSHALLING"
 
 N072 · Four. Jumping over the middle one?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N073 · Tacking. Not allowed.
 > 9 C: "✗ TACKING"
 
 N074 · Five. The margin for land?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N075 · A third.
 > 9 C: "1/3"
 
 N076 · Six. Can a guarantor redeem?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N077 · Yes.
 > 9 C: "✓"

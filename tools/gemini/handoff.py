@@ -25,6 +25,7 @@ Gemini does the work; Claude gates, checks facts and decides what is kept (owner
 """
 import datetime as dt
 import json
+import os
 import re
 import subprocess
 import sys
@@ -234,7 +235,8 @@ def task(name, ver, pr, file):
     items = json.loads(drive("rclone", "lsjson", "--files-only", f"gd:_gemini/handoff/{name}") or "[]") if name + "/" in \
         drive("rclone", "lsf", "--dirs-only", "gd:_gemini/handoff").split("\n") else []
     req = max((f["ModTime"] for f in items if f["Name"] == "to_gemini.md"), default="")
-    if req and not any(f["ModTime"] > req for f in items if f["Name"].startswith("from_gemini")):
+    # HANDOFF_REPLACE=1: put a better text in place of the same waiting request (never one that a Gemini holds)
+    if req and not os.environ.get("HANDOFF_REPLACE") and not any(f["ModTime"] > req for f in items if f["Name"].startswith("from_gemini")):
         sys.exit(f"{name} already has a request without an answer: pushing {ver} would overwrite it. Use another name.")
     slug = wake_name(name)
     req = Path(file).read_text(encoding="utf-8").replace("{now}", ist())

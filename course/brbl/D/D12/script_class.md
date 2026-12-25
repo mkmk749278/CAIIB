@@ -96,14 +96,14 @@ N024 · Now to the five thousand. He's really there from morning till night. Doe
 N025 · No. Without an agreement there's no wage for a partner.
 > 4 C: "✗ NO REMUNERATION unless agreed ( section 13 )"
 
-N026 · Chandrappa puts the notes back. But then the profit. says he. I put in four lakh, and you put in six. So you'd get more? This year there are two lakh forty thousand. How much does each of them get, if they've agreed nothing?
+N026 · Chandrappa puts the notes back. But then the profit, he says. I put in four lakh, and you put in six. So you'd get more? This year there are two lakh forty thousand. How much does each of them get, if they've agreed nothing?
 > 4 B: "capital 6 lakh / 4 lakh · profit 2,40,000 → each = ?" · H: 9 s
 
 N027 · One lakh twenty thousand each. Equally. The capital doesn't matter.
 > 4 B: "₹1,20,000 each · EQUAL shares, whatever the capital"
 
 N028 · And if it's a loss?
-> 4 C: "LOSS → shares?" · H: 3 s
+> 4 C: "LOSS → shares?" · H: 4 s
 
 N029 · Equally as well.
 > 4 C: "EQUAL"
@@ -120,11 +120,11 @@ N031 · No. Interest on capital only comes out of the profit.
 N032 · In June the boiler breaks. Chandrappa puts in fifty thousand on top, beyond what they'd agreed. That's no capital now. That's as if he'd lent it to the firm.
 > 5 C: "puts in MORE than the agreed capital = an ADVANCE"
 
-N033 · For this he gets interest, even if nobody's talked about it. How much per cent?
-> 5 C: "interest on an ADVANCE, nothing agreed = ? %" · H: 4 s
+N033 · For this he gets interest, even if nobody's talked about it, six per cent a year. How much is that on his fifty thousand?
+> 5 B: "ADVANCE to the firm, nothing agreed: 6 % a year · 6 % of 50,000 = ?" · H: 6 s
 
-N034 · Six.
-> 5 C: "6 % a year"
+N034 · Three thousand a year.
+> 5 B: "₹3,000 a year"
 
 N035 · And in a year with a loss?
 > 5 C: "ADVANCE, year with a loss → interest?" · H: 4 s
@@ -156,7 +156,7 @@ N042 · Yes.
 N043 · There are two such cases. What he spends in the ordinary, proper course of the business. And what he does in need, as a sensible person would do it.
 > 6 C: "firm pays back: 1. ORDINARY and PROPER conduct of business · 2. EMERGENCY, as a prudent person"
 
-N044 · The paper gives you four statements, and among them is, when he's earned something for himself, or, always. Which two are right?
+N044 · The paper gives you four cases. Ordinary conduct. An emergency. He's earned something for himself. Or, always. Which two are right?
 > 6 C: "which 2: ordinary conduct / private gain / emergency / always → ?" · H: 6 s
 
 N045 · Ordinary conduct, and emergency.
@@ -175,7 +175,7 @@ N049 · He pays for that himself.
 > 6 C: "HE indemnifies the firm"
 
 N050 · Is an honest mistake enough for this?
-> 6 C: "honest MISTAKE → he pays?" · H: 3 s
+> 6 C: "honest MISTAKE → he pays?" · H: 4 s
 
 N051 · No.
 > 6 C: "✗ only WILFUL neglect"
@@ -189,16 +189,16 @@ N052 · With the firm's money Chandrappa buys a small shed, and has it written i
 N053 · The firm's.
 > 7 C: "the FIRM'S ( section 14 )"
 
-N054 · And there's something belonging to the firm that you can't touch. The good name, for which people come from three villages.
+N054 · And there's something belonging to the firm that you can't touch. The goodwill, the good name for which people come from three villages.
 > 7 C: "also firm property = GOODWILL"
 
-N055 · He'd like to park his own tractor in the shed.
+N055 · He'd like to park his own tractor in the shed. May he?
 > 7 C: "firm property for PRIVATE use → allowed?" · H: 4 s
 
 N056 · Only if the others agree. It's for the business alone.
 > 7 C: "✗ only for the BUSINESS ( section 15 )"
 
-N057 · And a bottle dealer slips Chandrappa two thousand, because he always orders from him. You know this one from Kavya.
+N057 · And a bottle dealer slips Chandrappa two thousand, because he always orders from him. You know this one from Kavya. Whose is the money?
 > 7 C: "secret gain through the FIRM's business → whose?" · H: 4 s
 
 N058 · It belongs to the firm.
@@ -240,7 +240,7 @@ N068 · One. The profit's three lakh. How much does Vinod get?
 N069 · One lakh fifty thousand.
 > 8 B: "₹1,50,000"
 
-N070 · Two. He wants a salary, because he works there every day.
+N070 · Two. He wants a salary, because he works there every day. Does he get one?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N071 · No.
@@ -252,13 +252,13 @@ N072 · Three. Asma's put in one lakh on top, as an advance. Interest for a year
 N073 · Six thousand.
 > 8 B: "₹6,000"
 
-N074 · Four. Vinod prints for himself at night, on the firm's machine, and earns twenty thousand.
+N074 · Four. Vinod prints for himself at night, on the firm's machine, and earns twenty thousand. Whose twenty thousand is it?
 > 8 C: "Q4. whose?" · H: 4 s
 
 N075 · The firm's.
 > 8 C: "the FIRM'S"
 
-N076 · Five. Asma wants to turn it into a bookshop. Vinod doesn't.
+N076 · Five. Asma wants to turn it into a bookshop. Vinod doesn't. May she?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N077 · Then it isn't done. All have to want it.
@@ -268,37 +268,37 @@ N077 · Then it isn't done. All have to want it.
 ## The quick round
 
 N078 · Six short ones. One. Interest on a partner's loan, without a deed?
-> 9 C: "Q1. = ? %" · H: 3 s
+> 9 C: "Q1. = ? %" · H: 4 s
 
 N079 · Six.
 > 9 C: "6 %"
 
 N080 · Two. How's the loss shared?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N081 · Equally.
 > 9 C: "EQUALLY"
 
 N082 · Three. The colour of the signboard, who decides?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N083 · The majority.
 > 9 C: "MAJORITY"
 
 N084 · Four. Can liability for fraud be waived?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N085 · No.
 > 9 C: "✗"
 
 N086 · Five. Interest on capital in a year with a loss?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N087 · None.
 > 9 C: "✗"
 
 N088 · Six. Is goodwill property of the firm?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N089 · Yes.
 > 9 C: "✓"

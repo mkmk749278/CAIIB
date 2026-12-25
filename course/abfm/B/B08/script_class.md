@@ -57,7 +57,7 @@ N012 · So forty, plus thirty-five, minus twenty-five. Fifty days. For fifty day
 N013 · The shorter, the less she must borrow.
 > 3 C: "Shorter CCC → less working capital borrowing"
 
-N014 · Now you. Stock sixty days, customers thirty, suppliers forty-five.
+N014 · Now you. Stock sixty days, customers thirty, suppliers forty-five. How many days of cash does she need?
 > 3 C: "60 + 30 − 45 = ?" · H: 8 s
 
 N015 · Forty-five days.
@@ -87,7 +87,7 @@ N021 · But look at the row. It climbs. Isn't the last month more important than
 N022 · Two hundred and sixty, plus one hundred and thirty-eight, plus eighty. Four hundred and seventy-eight.
 > 4 B: "0.5 × 520 + 0.3 × 460 + 0.2 × 400 = 260 + 138 + 80 = 478"
 
-N023 · Now you, both of them. Two hundred, two hundred and sixty, two hundred and ninety. The same weights.
+N023 · Now you, both of them. Two hundred, two hundred and sixty, two hundred and ninety. The same weights. What's the average, plain and weighted?
 > 4 C: "200 · 260 · 290 · weights 0.2, 0.3, 0.5 → SMA? WMA?" · H: 28 s
 
 N024 · The average is two hundred and fifty. With weights, two hundred and sixty-three.
@@ -120,7 +120,7 @@ N031 · Now with eight crore more of sales. Times seventy-five paise is six. Tim
 N032 · Two traps. The profit is taken from the new sales, not from the old ones. And a bank loan doesn't belong to the suppliers' credit, for it doesn't grow by itself.
 > 5 C: "✓ profit on NEW sales · ✗ loans among 'spontaneous' liabilities"
 
-N033 · Now you. Sales rise from two hundred to two hundred and forty lakh. Assets are half of the sales, suppliers fifteen per cent. Margin five per cent, and sixty per cent of it is kept.
+N033 · Now you. Sales rise from two hundred to two hundred and forty lakh. Assets are half of the sales, suppliers fifteen per cent. Margin five per cent, and sixty per cent of it is kept. How much new money does she need from outside?
 > 5 C: "Sales 200 → 240 · assets 50% · suppliers 15% · margin 5% · kept 60% (₹ lakh) → AFN?" · H: 30 s
 
 N034 · Twenty, minus six, minus seven point two. Six point eight lakh.

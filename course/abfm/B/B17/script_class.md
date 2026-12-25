@@ -113,7 +113,7 @@ N030 · Twelve. One rupee a year for four years is worth three point zero three 
 N031 · Sixty-three. Take it.
 > 4 B: "1,063.06 − 1,000 = +₹63.06 lakh"
 
-N032 · Some papers don't add but multiply. Safe rate six, premium eight. One point zero six, times one point zero eight.
+N032 · Some papers don't add but multiply. Safe rate six, premium eight. One point zero six, times one point zero eight. What comes out?
 > 4 C: "MULTIPLICATIVE: ( 1 + Rf ) × ( 1 + premium ) − 1 = ?" · H: 11 s
 
 N033 · Fourteen point four eight. Instead of fourteen. If both are among the answers, look at the formula in the question.
@@ -275,7 +275,7 @@ N079 · Three. Expected hundred, sure seventy. The coefficient?
 N080 · Zero point seven.
 > 9 B: "0.7"
 
-N081 · Four. Safe rate ten, premium ten, multiplied.
+N081 · Four. Safe rate ten, premium ten, multiplied. What's the rate?
 > 9 C: "Q4. 1.10 × 1.10 − 1 = ?" · H: 7 s
 
 N082 · Twenty-one per cent.

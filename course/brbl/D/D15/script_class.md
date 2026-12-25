@@ -34,7 +34,7 @@ N006 · In the first the partnership only changes its shape. That's called recon
 > 2 C: "one leaves, others continue = RECONSTITUTION"
 
 N007 · Two dissolve their shop. Is the partnership over with it as well?
-> 2 C: "firm dissolved → partnership over too?" · H: 3 s
+> 2 C: "firm dissolved → partnership over too?" · H: 4 s
 
 N008 · Always.
 > 2 C: "✓ ALWAYS · not the other way round"
@@ -58,7 +58,7 @@ N013 · Since the eighth, when it reached them.
 > 3 C: "from the day it's COMMUNICATED: 8 MAY"
 
 N014 · And if he writes, on the thirty-first of May?
-> 3 C: ""from 31 MAY" → ?" · H: 3 s
+> 3 C: ""from 31 MAY" → ?" · H: 4 s
 
 N015 · Then on that day.
 > 3 C: "the DATE in the notice"
@@ -87,7 +87,7 @@ N021 · You can't be a partnership alone.
 N022 · Or what they do is forbidden all of a sudden. They made crackers, and from January on it's against the law.
 > 4 C: "or the business becomes UNLAWFUL"
 
-N023 · They make crackers and candles. Only the crackers are forbidden.
+N023 · They make crackers and candles. Only the crackers are forbidden. Does the whole firm end?
 > 4 C: "crackers forbidden, CANDLES allowed → whole firm dissolved?" · H: 4 s
 
 N024 · No. The candles go on.
@@ -214,7 +214,7 @@ N061 · Yes. What was begun may be ended.
 > 7 C: "✓ only to WIND UP and finish ( section 47 )"
 
 N062 · And may they take a new order?
-> 7 C: "a NEW order?" · H: 3 s
+> 7 C: "a NEW order?" · H: 4 s
 
 N063 · No.
 > 7 C: "✗"
@@ -237,7 +237,7 @@ N067 · Yes, a fair part. But not if it ended through a death, or through his ow
 N068 · A case, five marks. In Kalaburagi, Shanta, Iqbal and Deva have a dal mill, a partnership at will.
 > 8 C: "KALABURAGI: SHANTA, IQBAL, DEVA · DAL MILL, AT WILL"
 
-N069 · One. Deva writes on the first of June, no date in it. It arrives on the fourth.
+N069 · One. Deva writes on the first of June, no date in it. It arrives on the fourth. On which day does the firm end?
 > 8 C: "Q1. dissolved from ?" · H: 4 s
 
 N070 · The fourth.
@@ -255,13 +255,13 @@ N073 · Three. Iqbal had lent the firm fifty thousand. Does he get it before the
 N074 · No, after it.
 > 8 C: "✗ after OUTSIDE debts"
 
-N075 · Four. Another time. Shanta dies, and the deed says, the firm goes on.
+N075 · Four. Another time. Shanta dies, and the deed says, the firm goes on. Does it end by her death?
 > 8 C: "Q4. dissolved?" · H: 4 s
 
 N076 · No.
 > 8 C: "✗ subject to contract"
 
-N077 · Five. Deva orders a machine after the end. Nobody's given notice.
+N077 · Five. Deva orders a machine after the end. Nobody's given notice. Who's liable for the machine?
 > 8 C: "Q5. who's liable?" · H: 4 s
 
 N078 · All of them.
@@ -271,37 +271,37 @@ N078 · All of them.
 ## The quick round
 
 N079 · Six short ones. One. All but one are insolvent. Which kind?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N080 · Compulsory.
 > 9 C: "COMPULSORY"
 
 N081 · Two. Just and equitable. Who decides on it?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N082 · The court.
 > 9 C: "COURT"
 
 N083 · Three. Who's paid last?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N084 · The rest, among the partners.
 > 9 C: "REST, among partners"
 
 N085 · Four. One goes, the others carry on. What's it called?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N086 · Reconstitution.
 > 9 C: "RECONSTITUTION"
 
 N087 · Five. Is goodwill among the assets?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N088 · Yes.
 > 9 C: "✓"
 
 N089 · Six. Does the firm's order from yesterday still get finished?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N090 · Yes.
 > 9 C: "✓ winding up"

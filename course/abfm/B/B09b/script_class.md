@@ -42,13 +42,13 @@ N008 · Plus means, take it. She gets back her ten crore, and twelve per cent fo
 N009 · And if exactly zero comes out? Then she earns just her twelve per cent, not a rupee more. She can take it or leave it.
 > 2 C: "NPV = 0: earns exactly the cost of capital → INDIFFERENT"
 
-N010 · Now you. Fifty lakh out. Twenty-two, twenty-four, and twenty come back. Factors for ten per cent, point nine oh nine, point eight two six, point seven five one.
+N010 · Now you. Fifty lakh out. Twenty-two, twenty-four, and twenty come back. Factors for ten per cent, point nine oh nine, point eight two six, point seven five one. What's it worth today, altogether?
 > 2 C: "−50 | +22 | +24 | +20 (₹ lakh) · 10%: 0.909 · 0.826 · 0.751 → NPV?" · H: 40 s
 
 N011 · Twenty, nineteen point eight, fifteen. Fifty-four point eight. So plus four point eight lakh.
 > 2 B: "19.998 + 19.824 + 15.020 = 54.84 · NPV = +₹4.84 L → accept"
 
-N012 · If the same comes each year, you save yourself work. Twenty-five lakh for four years, annuity factor three point zero three seven. The machine costs seventy.
+N012 · If the same comes each year, you save yourself work. Twenty-five lakh for four years, annuity factor three point zero three seven. The machine costs seventy. What's left over?
 > 2 C: "−70 · +25 a year, 4 years · 12%: annuity factor 3.037 → NPV?" · H: 16 s
 
 N013 · Seventy-five point nine minus seventy. Five point nine.

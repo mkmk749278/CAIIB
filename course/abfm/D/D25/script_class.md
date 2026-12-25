@@ -198,13 +198,13 @@ N055 · Two. How many shares have to vote yes?
 N056 · More than four million, and without the sponsor.
 > 7 B: "> 4 MILLION"
 
-N057 · Three. Srinivas discovers that the sponsor owns fifteen percent of his firm. We'll just write that into the paper, says Padma.
+N057 · Three. Srinivas discovers that the sponsor owns fifteen percent of his firm. We'll just write that into the paper, says Padma. Is that enough?
 > 7 C: "Q3. sponsor owns 15% of the target → disclose?" · H: 5 s
 
 N058 · That isn't enough. In GIFT City it's forbidden.
 > 7 C: "✗ PROHIBITED"
 
-N059 · Four. A shareholder was ill and didn't vote. Now he wants his money.
+N059 · Four. A shareholder was ill and didn't vote. Now he wants his money. Does he get it?
 > 7 C: "Q4. didn't vote → ?" · H: 5 s
 
 N060 · The company may refuse.

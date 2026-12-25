@@ -18,7 +18,7 @@ N001 · Kabir puts a pot of water on the hotplate, with a thermometer in it. He 
 N002 · Mr. Ponnappa says, if you have a fever of one and a half degrees, you stay in bed. The earth can't stay in bed.
 > 1 S: a thermometer in a pot of water on a hotplate
 
-N003 · That's why almost all the countries met, and more than once. Today, what they agreed on, and four groups whose rules reach right down to Swathi's desk.
+N003 · That's why almost all the countries met, and more than once. Today, what they agreed on, and whose rules reach right down to Swathi's desk.
 > 1 C: "WORLD RULES: Paris, Dubai · ICMA · TCFD · NGFS · scopes"
 
 
@@ -30,7 +30,7 @@ N004 · Paris, December twenty fifteen. The earth is to get warmer by well under
 N005 · One point five.
 > 2 C: "1.5°C above pre-industrial levels"
 
-N006 · Nobody was told what to do. Each country wrote down its own promise. These promises are called nationally determined contributions.
+N006 · Nobody was told what to do. Each country wrote down its own promise. These promises are called nationally determined contributions, N-D-C.
 > 2 C: "each country's own promise = NATIONALLY DETERMINED CONTRIBUTION ( NDC )"
 
 N007 · Every year they meet again. In Glasgow in twenty twenty-one India made five promises at once, and we'll look at them in the class on India. And in Dubai in twenty twenty-three, for the first time, one word stood in the paper that nobody had dared to write. Fossil fuels.
@@ -54,7 +54,7 @@ N012 · The degrees. The other pair's Dubai.
 
 ## The rules of the bond people
 
-N013 · Now it gets closer to the money. If somebody sells a bond with a leaf on it, who says what that means? Not a State. It's a club of the market itself, in Zurich. International Capital Market Association.
+N013 · Now it gets closer to the money. If somebody sells a bond with a leaf on it, who says what that means? Not a State. It's a club of the market itself, in Zurich. International Capital Market Association. What are its four letters?
 > 3 C: "GREEN BOND PRINCIPLES ( GBP ) are issued by the INTERNATIONAL CAPITAL MARKET ASSOCIATION = ?" · H: 5 s
 
 N014 · ICMA. That came four times.
@@ -66,10 +66,10 @@ N015 · Are these principles a law?
 N016 · Voluntary. But if you don't keep to them, hardly anybody buys your paper. What they want is openness and honesty in the market.
 > 3 C: "VOLUNTARY · aim: TRANSPARENCY and INTEGRITY"
 
-N017 · They have four building stones. You know them already from the green loan. What's the money used for? How do you choose the project? Where's the money until then? And the fourth?
+N017 · They have four building stones. You know them already from the green loan. What's the money used for? How do you choose the project? Where's the money until then? And when it's spent, what do you owe the buyers every year?
 > 3 C: "4 COMPONENTS: 1 USE of proceeds · 2 project EVALUATION and SELECTION · 3 MANAGEMENT of proceeds · 4 = ?" · H: 5 s
 
-N018 · You report on it.
+N018 · A report. That's the fourth stone, reporting.
 > 3 C: "4 REPORTING ( + external review )"
 
 N019 · And what may it be for? The climate, either by less smoke or by better protection against the floods. Water and soil. Animals and plants. Clean air. Now four words, and one doesn't belong. Biodiversity, pollution, change in population, climate.
@@ -90,7 +90,7 @@ N022 · Adaptation.
 N023 · A power company borrows. Its coal plant has to close in ten years. Does Swathi find that in its report? Earlier, no. So the world's banks set up a group that said what belongs in there. Its short name is T-C-F-D.
 > 4 C: "TCFD: TASK FORCE ON CLIMATE-RELATED FINANCIAL DISCLOSURES ( 2017 )"
 
-N024 · It has four pillars. Who's in charge of it at the top? How does it change your plans? What can happen? And how do you measure it?
+N024 · It has four pillars. Governance, who's in charge of it at the top? Strategy, how does it change your plans? Risk management, what can happen? And metrics and targets, how do you measure it?
 > 4 C: "4 PILLARS: GOVERNANCE · STRATEGY · RISK MANAGEMENT · METRICS and TARGETS"
 
 N025 · The group doesn't exist any more. Its job was done in twenty twenty-three, and the people who write the accounting rules took it over. Two standards came out of it. S-one for everything that's sustainable, S-two only for?
@@ -111,7 +111,7 @@ N028 · Metrics and targets.
 N029 · And R-B-I? It sits in a club too. In it are central banks and supervisors who ask, can the climate make our banks fall? The club's called N-G-F-S.
 > 5 C: "NGFS: NETWORK FOR GREENING THE FINANCIAL SYSTEM · central banks and supervisors · founded December 2017"
 
-N030 · R-B-I joined in April twenty twenty-one. This club writes three stories about the future. In the first, everybody begins now, slowly and in order. In the second, everybody sleeps, and then it has to go very fast. And in the third?
+N030 · R-B-I joined in April twenty twenty-one. This club writes three stories about the future. The first is orderly, everybody begins now, slowly and step by step. The second is disorderly, everybody sleeps, and then it has to go very fast. And in the third?
 > 5 C: "RBI joined 23 APRIL 2021 · 3 SCENARIOS: 1 ORDERLY · 2 DISORDERLY, late and sudden · 3 = ?" · H: 5 s
 
 N031 · Nobody does anything. Hot house world.
@@ -129,28 +129,28 @@ N033 · The second. Disorderly.
 N034 · Now to you, Swathi. How much smoke does your bank make? She thinks. We've a generator, and the current for the air conditioners.
 > 6 C: "smoke of a BANK = ?"
 
-N035 · The smoke out of your own generator's called scope one. The smoke of the power station from which you buy your current is scope two.
+N035 · The smoke out of your own fire, your generator, is called scope one. The smoke of the power station from which you buy your current is scope two.
 > 6 C: "SCOPE 1: own fire, own cars · SCOPE 2: bought ELECTRICITY"
 
 N036 · And then there's the smoke of everybody whom you deal with. For a bank, these are its borrowers. The brick kiln, the lorries, the cement works. All these are scope three. Which one's the largest in a bank?
 > 6 C: "SCOPE 3: the whole chain, for a bank its BORROWERS → largest = ?" · H: 5 s
 
-N037 · The third, by a long way. For this smoke, which you've paid for as it were, there's a way of counting, P-C-A-F.
+N037 · The third, by a long way. For this smoke, which you've paid for as it were, there's a way of counting, called P-C-A-F.
 > 6 C: "SCOPE 3 = FINANCED EMISSIONS · counted by PCAF"
 
-N038 · Thulir's lorry burns diesel. Thulir buys current. The farmer cooks with coal. Which scope for each?
+N038 · Now Thulir as a firm. Its own lorry burns diesel. It buys current. And a farmer who buys its dryers cooks with coal. Which scope is each of them for Thulir?
 > 6 C: "own lorry = ? · bought current = ? · customer's coal = ?" · H: 7 s
 
 N039 · One, two, three.
 > 6 C: "1 · 2 · 3"
 
-N040 · For large projects, a dam or a mine, many banks have promised each other to check first what it does to people and nature. The Equator Principles.
+N040 · For large projects, a dam or a mine, many banks have promised each other to check first what it does to people and nature. That promise is called the Equator Principles.
 > 6 C: "EQUATOR PRINCIPLES: banks check people and nature before financing large PROJECTS"
 
 
 ## Europe's list, and fifteen
 
-N041 · Europe has made a law out of it, with a sorting list. Something's green there if it helps one aim, and does no serious harm to the five others.
+N041 · And Europe has made a law, with a sorting list of what's green. There are six aims on it. Something's green if it helps one of them, and does no serious harm to the five others.
 > 7 C: "EU TAXONOMY: 6 aims · helps one, NO SIGNIFICANT HARM to the others · minimum social safeguards · binding LAW"
 
 N042 · A dam gives clean power. For that a rare fish dies out. Green by this list?

@@ -25,7 +25,7 @@ N003 · There's a shorter clock. There are five clocks, and the exam mixes them.
 ## Five clocks
 
 N004 · The normal clock. How many days for the answer, whether it's yes or no?
-> 2 C: "normal ANSWER within ?" · H: 3 s
+> 2 C: "normal ANSWER within ?" · H: 4 s
 
 N005 · Thirty.
 > 2 C: "30 DAYS ( section 7 )"
@@ -48,13 +48,13 @@ N010 · And if it's about somebody else, who has to be asked first? A third part
 N011 · Forty.
 > 2 C: "40 DAYS ( section 11 )"
 
-N012 · And the secret service on human rights, you know that.
-> 2 C: "SECRET service, human rights = ?" · H: 3 s
+N012 · And the secret service on human rights, you know that. How many days?
+> 2 C: "SECRET service, human rights = ?" · H: 4 s
 
 N013 · Forty-five.
 > 2 C: "45 DAYS"
 
-N014 · Now go. A road. A father in the hospital. Through the assistant. About the contractor.
+N014 · Now go. A road. A father in the hospital. Through the assistant. About the contractor. How long has the office got each time?
 > 2 C: "a ROAD = ? · FATHER in hospital = ? · through the ASSISTANT = ? · about the CONTRACTOR = ?" · H: 9 s
 
 N015 · Thirty days, forty-eight hours, thirty-five, forty.
@@ -76,7 +76,7 @@ N019 · No. It counts as a refusal. And then you can appeal.
 > 3 C: "DEEMED REFUSAL"
 
 N020 · And if the answer comes at last, two weeks late, what do the copies cost?
-> 3 C: "answer comes LATE → copies cost ?" · H: 3 s
+> 3 C: "answer comes LATE → copies cost ?" · H: 4 s
 
 N021 · Nothing.
 > 3 C: "FREE"
@@ -87,8 +87,8 @@ N022 · If they refuse, they have to say three things. Why. Up to when you can a
 N023 · To whom.
 > 3 C: "the APPEAL AUTHORITY"
 
-N024 · She'd like it on a pen drive, and not on paper.
-> 3 C: "in the FORM she wants?" · H: 3 s
+N024 · She'd like it on a pen drive, and not on paper. May she ask for that?
+> 3 C: "in the FORM she wants?" · H: 4 s
 
 N025 · As a rule, yes. Unless it's an enormous amount of work or damages the paper.
 > 3 C: "✓ unless it takes too much effort or harms the RECORD"
@@ -108,11 +108,11 @@ N028 · And two that you need in the bank every day. How the contractor calculat
 N029 · Somebody asks the State Bank, how much has my neighbour in his account?
 > 4 C: ""how much has my NEIGHBOUR in his account?" → ?" · H: 4 s
 
-N030 · No. You hold that in trust for him.
+N030 · No. You hold that in trust for him, a fiduciary relationship.
 > 4 C: "✗ FIDUCIARY relationship"
 
 N031 · And the Cabinet's papers, for ever?
-> 4 C: "CABINET papers for ever secret?" · H: 3 s
+> 4 C: "CABINET papers for ever secret?" · H: 4 s
 
 N032 · No. When it's decided and finished, they come out.
 > 4 C: "✗ public after the DECISION is complete"
@@ -150,7 +150,7 @@ N040 · After twenty years, nearly everything has to come out. Only three things
 N041 · In the contract for the bridge there are thirty pages, and on one of them's the contractor's secret recipe for cement. Does she get nothing at all now?
 > 6 C: "30 pages, ONE has a trade secret → refuse all?" · H: 4 s
 
-N042 · No. She gets twenty-nine pages, and the one with a black strip.
+N042 · No. She gets twenty-nine pages, and the one with a black strip. That's called severability.
 > 6 C: "✗ give the REST = SEVERABILITY ( section 10 )"
 
 N043 · And the contractor? His name's in it. He has to be asked first. In how many days does Mrs. Kulkarni write to him?
@@ -160,13 +160,13 @@ N044 · Five.
 > 6 C: "5 DAYS"
 
 N045 · And how long does he have to answer?
-> 6 C: "he may OBJECT within ?" · H: 3 s
+> 6 C: "he may OBJECT within ?" · H: 4 s
 
 N046 · Ten days.
 > 6 C: "10 DAYS"
 
 N047 · And the whole thing's finished after how many?
-> 6 C: "decision within ?" · H: 3 s
+> 6 C: "decision within ?" · H: 4 s
 
 N048 · Forty.
 > 6 C: "40 DAYS"
@@ -178,7 +178,7 @@ N050 · No. The office weighs it up. But with real trade secrets even the public
 > 6 C: "✗ PUBLIC INTEREST decides · except TRADE SECRETS protected by law"
 
 N051 · And a book that somebody else has the rights to?
-> 6 C: "COPYRIGHT of a private person → ?" · H: 3 s
+> 6 C: "COPYRIGHT of a private person → ?" · H: 4 s
 
 N052 · That may be refused.
 > 6 C: "may be REFUSED ( section 9 )"
@@ -196,24 +196,24 @@ N055 · By the thirty-first of March.
 > 7 C: "30 DAYS → 31 MARCH"
 
 N056 · Two. It comes on the tenth of April. What do the copies cost?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N057 · Nothing.
 > 7 C: "FREE"
 
-N058 · Three. He asks for the engineer's school certificates.
+N058 · Three. He asks for the engineer's school certificates. Does he get them?
 > 7 C: "Q3. = ?" · H: 4 s
 
 N059 · Personal. Exempt, unless the public interest's greater.
 > 7 C: "PERSONAL → exempt, unless 8 ( 2 )"
 
 N060 · Four. The builder has to be asked. How many days at the most?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N061 · Forty.
 > 7 C: "40"
 
-N062 · Five. The canal wall's about to break, over a village.
+N062 · Five. The canal wall's about to break, over a village. How fast must the answer come?
 > 7 C: "Q5. = ?" · H: 4 s
 
 N063 · Forty-eight hours.
@@ -223,37 +223,37 @@ N063 · Forty-eight hours.
 ## The quick round
 
 N064 · Six short ones. One. The normal time?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N065 · Thirty days.
 > 8 C: "30 DAYS"
 
 N066 · Two. Silence is?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N067 · A refusal.
 > 8 C: "DEEMED REFUSAL"
 
 N068 · Three. After how many years is nearly everything open?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N069 · Twenty.
 > 8 C: "20"
 
 N070 · Four. How many days does the third party have to object?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N071 · Ten.
 > 8 C: "10"
 
 N072 · Five. A customer's account. Which exemption?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N073 · Fiduciary.
 > 8 C: "FIDUCIARY"
 
 N074 · Six. Give out the harmless part. What's that called?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N075 · Severability.
 > 8 C: "SEVERABILITY"

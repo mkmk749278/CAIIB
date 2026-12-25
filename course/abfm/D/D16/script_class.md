@@ -234,13 +234,13 @@ N067 · Three. In three districts, eighteen percent less has come in. And they f
 N068 · Descriptive and diagnostic.
 > 7 C: "DESCRIPTIVE · DIAGNOSTIC"
 
-N069 · Four. For orders above ten lakh, the chance of late payment is thirty-five percent.
+N069 · Four. For orders above ten lakh, the chance of late payment is thirty-five percent. Which kind of analysis?
 > 7 C: "Q4. = ?" · H: 4 s
 
 N070 · Predictive.
 > 7 C: "PREDICTIVE"
 
-N071 · Five. The program says, for those, ask for a part of the money in advance.
+N071 · Five. The program says, for those, ask for a part of the money in advance. And which kind is that?
 > 7 C: "Q5. = ?" · H: 4 s
 
 N072 · Prescriptive.

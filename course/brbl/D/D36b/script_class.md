@@ -30,7 +30,7 @@ N004 · In every police force somebody else may do it. In the CBI, at least an i
 N005 · An assistant commissioner. And everywhere else a deputy superintendent.
 > 2 C: "ASSISTANT COMMISSIONER · DEPUTY SUPERINTENDENT"
 
-N006 · CBI, Bengaluru, Tumakuru. Say the ranks.
+N006 · At the C-B-I. In Bengaluru. In Tumakuru. From which rank on may a police officer investigate?
 > 2 C: "CBI = ? · BENGALURU = ? · TUMAKURU = ?" · H: 6 s
 
 N007 · Inspector, assistant commissioner, deputy superintendent.
@@ -43,7 +43,7 @@ N009 · Yes, if the State Government's authorised him.
 > 2 C: "✓ if AUTHORISED by the STATE Government"
 
 N010 · And under the IT Act, who could investigate there?
-> 2 C: "under the IT ACT = ?" · H: 3 s
+> 2 C: "under the IT ACT = ?" · H: 4 s
 
 N011 · An inspector.
 > 2 C: "INSPECTOR"
@@ -78,20 +78,20 @@ N018 · Now they come to your bank. They want to see the account of Mr. Bhat. Wh
 N019 · Superintendent of police. Or somebody whom he's specially authorised.
 > 4 C: "SUPERINTENDENT OF POLICE, or officer AUTHORISED by him"
 
-N020 · They'd like to see his wife's account as well. She's suspected of keeping it for him.
-> 4 C: "also the account of a person HOLDING money for him → allowed?" · H: 3 s
+N020 · They'd like to see his wife's account as well. She's suspected of keeping it for him. May they?
+> 4 C: "also the account of a person HOLDING money for him → allowed?" · H: 4 s
 
 N021 · They may.
 > 4 C: "✓"
 
 N022 · May you say, that's a bank secret?
-> 4 C: "bank REFUSES → allowed?" · H: 3 s
+> 4 C: "bank REFUSES → allowed?" · H: 4 s
 
 N023 · No. You've got to help.
 > 4 C: "✗ must ASSIST"
 
-N024 · A deputy superintendent stands there with a paper from his superintendent.
-> 4 C: "DEPUTY SUPERINTENDENT with a letter from his SUPERINTENDENT → ?" · H: 3 s
+N024 · A deputy superintendent stands there with a paper from his superintendent. Is that enough?
+> 4 C: "DEPUTY SUPERINTENDENT with a letter from his SUPERINTENDENT → ?" · H: 4 s
 
 N025 · Then it's all right.
 > 4 C: "✓"
@@ -123,7 +123,7 @@ N032 · There was a small mistake in this yes. Does the whole judgment fall beca
 N033 · Only if there really was an injustice.
 > 5 C: "✗ only if FAILURE OF JUSTICE"
 
-N034 · Now the two yeses. Before the investigation. Before the court.
+N034 · Now the two yeses. One before the investigation, one before the court. What's each one called?
 > 5 C: "before INVESTIGATION = ? · before COURT = ?" · H: 5 s
 
 N035 · Approval, sanction.
@@ -142,25 +142,25 @@ N038 · A sessions judge, an additional one or an assistant one.
 > 6 C: "SESSIONS, ADDITIONAL or ASSISTANT SESSIONS JUDGE"
 
 N039 · Does he hear it once a month?
-> 6 C: "hears the case how OFTEN?" · H: 3 s
+> 6 C: "hears the case how OFTEN?" · H: 4 s
 
 N040 · Day by day, if he can.
 > 6 C: "DAY to DAY"
 
 N041 · And in how long should he be through?
-> 6 C: "to finish within ?" · H: 3 s
+> 6 C: "to finish within ?" · H: 4 s
 
 N042 · Two years.
 > 6 C: "2 YEARS"
 
 N043 · And if it doesn't work? Each time six months more, up to how much altogether?
-> 6 C: "+ 6 MONTHS each time, at most ? in all" · H: 3 s
+> 6 C: "+ 6 MONTHS each time, at most ? in all" · H: 4 s
 
 N044 · Four years.
 > 6 C: "4 YEARS"
 
 N045 · May the accused speak for himself, on oath?
-> 6 C: "ACCUSED as his own WITNESS → allowed?" · H: 3 s
+> 6 C: "ACCUSED as his own WITNESS → allowed?" · H: 4 s
 
 N046 · Yes, if he wants. If he doesn't want to, nobody may hold it against him.
 > 6 C: "✓ if HE asks · silence not held against him"
@@ -172,7 +172,7 @@ N048 · Yes. By the High Court.
 > 6 C: "✓ by the HIGH COURT"
 
 N049 · And if somebody isn't satisfied with the judgment?
-> 6 C: "APPEAL → ?" · H: 3 s
+> 6 C: "APPEAL → ?" · H: 4 s
 
 N050 · To the High Court as well.
 > 6 C: "HIGH COURT ( section 27 )"
@@ -210,20 +210,20 @@ N058 · Two. Who may lead it there, at least?
 N059 · A deputy superintendent.
 > 8 C: "DEPUTY SUPERINTENDENT"
 
-N060 · Three. An inspector asks at the bank for his account, without any paper.
+N060 · Three. An inspector asks at the bank for his account, without any paper. Is that enough?
 > 8 C: "Q3. = ?" · H: 4 s
 
 N061 · That isn't enough. A superintendent, or his authority.
 > 8 C: "✗ SUPERINTENDENT or his authority"
 
 N062 · Four. He retires. Is a sanction needed before the trial?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N063 · Yes.
 > 8 C: "✓"
 
 N064 · Five. Who tries him?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N065 · A Special Judge.
 > 8 C: "SPECIAL JUDGE"
@@ -232,37 +232,37 @@ N065 · A Special Judge.
 ## The quick round
 
 N066 · Six short ones. One. The trial should be over in?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N067 · Two years.
 > 9 C: "2 YEARS"
 
 N068 · Two. Rank for looking into the bank's books?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N069 · Superintendent of police.
 > 9 C: "SUPERINTENDENT"
 
 N070 · Three. Rank in the CBI?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N071 · Inspector.
 > 9 C: "INSPECTOR"
 
 N072 · Four. Sanction within?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N073 · Three months, plus one.
 > 9 C: "3 + 1 MONTHS"
 
 N074 · Five. The appeal goes to?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N075 · The High Court.
 > 9 C: "HIGH COURT"
 
 N076 · Six. The Lokpal, how many years?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N077 · Seven.
 > 9 C: "7"
