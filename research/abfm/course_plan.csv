@@ -78,7 +78,8 @@ D10,Venture capital or private equity? And in what form the money comes,D3.2 D3.
 D11,"Inside a private equity deal: how it works, what it brings, what it costs",D3.4 D3.5 D3.6
 D11b,"How a buyout earns, its good side and its bad side",D3.4 D3.5 D3.6
 D12,"Look before you invest, and know how you will leave: due diligence and exits",D3.7 D3.8
-D13,"Artificial intelligence: the story, the uses, the neural network",D4.1 D4.2 D4.5
+D13,"Artificial intelligence: the story, what it can do, three Google names",D4.1 D4.2
+D13b,"Inside a neural network: weights, layers, learning, overfitting",D4.5
 D14,"How a machine senses, decides and moves: agents, control and the tools",D4.6 D4.7 D4.8 D4.9
 D14b,"The tools: libraries, pipelines and testing a model",D4.6 D4.7 D4.8 D4.9
 D15,"AI at the bank: where it helps, where it may harm",D4.3 D4.4 D4.10

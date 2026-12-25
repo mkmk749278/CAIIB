@@ -168,7 +168,7 @@ N045 · Strategic sale, secondary buyout.
 N046 · The second side door, the shares go back home. The firm itself buys them, that's a buyback. But the Companies Act has a limit. At most a quarter of the paid-up capital and the free reserves.
 > 7 C: "DOOR 4: BUYBACK by the company: ≤ 25% of paid-up capital + free reserves ( Companies Act, section 68 )"
 
-N047 · Or Yazhini has to buy them. If I want, says Charulata, you take my shares back. That's a put option, you know that from Mr. Tambe's cards.
+N047 · Or Yazhini has to buy them. If I want, says Charulata, you take my shares back. That's a put option, a right to sell.
 > 7 C: "or PUT OPTION: the founder must buy"
 
 N048 · And here's a trap that's only for India. Suppose the investor sits in Singapore. He wants it in writing: in five years you buy my shares, and I get fifteen percent a year, for certain. May he?
@@ -297,7 +297,7 @@ N084 · The preferred investors.
 N085 · The friend came on Thursday. He signed, and for that he got a third biryani. Before you go: what did they look for, what do you do with a skeleton, and which doors lead out?
 > 11 C: "LOOK FOR? · SKELETON → 4? · DOORS → 6?" · H: 22 s
 
-N086 · Will it last, whose is it, who buys it, and is everything paid. Then cheaper, first repair, promise, or go. And six doors, of which the sale is used most.
+N086 · They look whether it lasts, whose it is and whether everything's been paid. Then you pay less, or it's repaired first. Or the seller promises, or you go. And there are six doors, of which the sale is used most.
 > 11 M: "ORDER: quiet paper, pitch, term sheet, CHECK, contracts, closing · 30 to 90 days | LOOK: earnings that last · legal, IP · market, customers · tax, tech, people, ESG | FINDS: price cut, condition, indemnity + escrow, walk away | DOORS: IPO ( highest price, 6 months lock ) · strategic sale ( MOST COMMON, all cash ) · secondary buyout · buyback ≤ 25%, put ≤ fair value ( FEMA ) · dividend recap ( partial ) · liquidation, acqui-hire | SUM: EBITDA × multiple − net debt = owners' value"
 
 N087 · Open one drawer at home today. Which paper would a stranger ask you for, and you don't have it?

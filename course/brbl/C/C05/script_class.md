@@ -1,6 +1,6 @@
-# C05 · "The Red Line" · CLASS EDITION (r1, with cue sheet)
+# C05 · "The Red Line" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C3.1, C4.1, C4.4, C4.12 — why SARFAESI; who may use it.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -63,7 +63,7 @@ N014 · Article fourteen. So which section was struck down? Not the whole Act. O
 N015 · And today? How much does he deposit before the tribunal hears him the first time?
 > 3 C: "Today, first tribunal ( DRT ): deposit = ?" · H: 5 s
 
-N016 · Nothing. Only one floor higher, at the appellate tribunal, does he have to make a deposit. Half the debt. The tribunal there can lower it, but not below a quarter. With four crore, that's how much, half and a quarter?
+N016 · Nothing. Only one floor higher, at the appellate tribunal, the D-R-A-T, does he have to make a deposit. Half the debt. The tribunal there can lower it, but not below a quarter. With four crore, that's how much, half and a quarter?
 > 3 C: "APPELLATE TRIBUNAL ( DRAT ): 50% of 4 crore = ? · at least 25% = ?" · H: 8 s
 
 N017 · Two crore, or at least one.

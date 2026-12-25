@@ -59,3 +59,6 @@
 | B15 | Nikhil has laid ten coins into a bowl. This is half past… | And this here is my mother's land. | Trasi Beach Bank, Trasi (Ramola, Godwin) |
 | C04 | On the first of June, says Rukmini. In the rain. I brought… | Did anybody ever ask me? | Koppal Fort Bank (Neelamma, Dawood): delivery 5 March, repaired 15 March → appointed day 31 March; 45 days → 29 April; 1,00,000 at 1.5 % for 2 months = 3,022.50 |
 | C04b | In front of the council there are two chairs, and they're close… | He gave it to her, he says softly. | Kushtagi Market Bank (Parvathamma, Mehboob): award 3,60,000 → deposit 2,70,000 |
+| C03 | The woman with the jute bags puts her bundle on the counter.… | And reaches for her purse already. | Devadurga Hill Bank (Gangamma, Khaja): 2.9 − 0.5 = 2.4; 13 − 4 = 9; 20% of 12 = 2.4 |
+| C05 | The yellow line in Imran's list has turned red. For three months,… | That, she says, is another calculation altogether. | Gangavathi Paddy Bank (Rachappa, Sangeetha): finance company, assets ₹130 crore, loan ₹18 lakh < 20 |
+| C06 | Imran's letter had nine lines, and four of them were angry. Savitri… | Take glue with you. | Lingasugur Hill Bank (Mallamma, Murthy): notice 5 July → 3 September; objection 20 July → reply 8 August, 19 days, too late (by 4 August) |
