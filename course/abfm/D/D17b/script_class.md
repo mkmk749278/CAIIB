@@ -39,7 +39,7 @@ N007 · Variety.
 N008 · Two more were added later. Dryer number four hundred always sends minus nine. Can I believe it? That's veracity. In Latin, verus, true.
 > 2 C: "4 VERACITY: can I TRUST it?"
 
-N009 · And the fifth asks, what do I get out of it? If it's nothing, then you've only got a full disk.
+N009 · And the fifth is value. What do I get out of it? If it's nothing, then you've only got a full disk.
 > 2 C: "5 VALUE: is it USEFUL?"
 
 N010 · Listen, and tell me the V. A thousand new pictures a second. Half the addresses are wrong. Mails, videos and tables, all together.
@@ -69,7 +69,7 @@ N016 · Now to the cooks. The most famous kitchen is called Hadoop. You take a h
 N017 · What if one of the hundred breaks? So every block is lying on several machines, usually three. If one dies, nobody notices.
 > 3 C: "each block kept in COPIES, usually 3 → one machine fails, no loss"
 
-N018 · In this kitchen there are two kinds of helpers. One has a book in which it says which block's lying where. She doesn't cook at all. The others have the blocks, and hand them out when somebody asks.
+N018 · In this kitchen there are two kinds of helpers. One, the NameNode, has a book in which it says which block's lying where. She doesn't cook at all. The others, the DataNodes, have the blocks, and hand them out when somebody asks.
 > 3 C: "NAMENODE: the BOOK, which block is where · DATANODES: hold the BLOCKS, serve reading and writing"
 
 N019 · The exam only asks for the second. What's the main job of a DataNode?
@@ -87,7 +87,7 @@ N022 · Who knows where the block is? Who has it? Who shares out the machines?
 N023 · NameNode, DataNode, YARN.
 > 3 C: "NAMENODE · DATANODE · YARN"
 
-N024 · The first kitchen was slow. After every step the cook put everything into the cupboard, and took it out again. The new one keeps everything on the table. Table, that's the working memory. Which one's faster?
+N024 · The first kitchen, MapReduce, was slow. After every step the cook put everything into the cupboard, and took it out again. The new one, Spark, keeps everything on the table. Table, that's the working memory. Which one's faster?
 > 3 C: "MAPREDUCE ( Hadoop ): after each step to the DISK · SPARK: keeps it in MEMORY → faster = ?" · H: 4 s
 
 N025 · Spark, sometimes a hundred times. So you take it when it has to be quick, for fraud or for learning machines.
@@ -105,10 +105,10 @@ N028 · And a normal database wants everything in tables. Letters and family tre
 
 ## The lake and the bottle
 
-N029 · And where do you keep it all? Think of water. In the bottle, it's clean, filtered, with a label on it. That's the warehouse. Before something gets in, it's cleaned.
+N029 · And where do you keep it all? Think of water. In the bottle, it's clean, filtered, with a label on it. That's the warehouse. Before something gets in, it's cleaned. That's schema on write.
 > 4 C: "DATA WAREHOUSE = bottled water: cleaned, ordered FIRST · schema on WRITE"
 
-N030 · A lake takes in everything as it comes. Rain, leaves, fish. You clean it only when you want to drink. That's a data lake.
+N030 · A lake takes in everything as it comes. Rain, leaves, fish. You clean it only when you want to drink. That's schema on read. That's a data lake.
 > 4 C: "DATA LAKE = everything RAW · order it only when you READ: schema on READ"
 
 N031 · You know E-T-L, fetch, transform, load. That's the way of the bottle. In the lake it's the other way round. First load, then transform. So which letters are swapped?

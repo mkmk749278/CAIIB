@@ -66,7 +66,7 @@ N015 · Swathi pays out four thousand rupees. The boss wants a table of all bran
 N016 · O-L-T-P upstairs, O-L-A-P downstairs.
 > 3 C: "OLTP · OLAP"
 
-N017 · Every night the lines go down. They're fetched, brought into shape and stored. Three letters, E-T-L. Are they gone upstairs after that?
+N017 · Every night the lines go down. They're extracted, transformed into the right shape, and loaded. Three letters, E-T-L. Are they gone upstairs after that?
 > 3 C: "ETL: EXTRACT · TRANSFORM · LOAD → deleted from the live system?" · H: 5 s
 
 N018 · No. It's a copy.
@@ -75,8 +75,8 @@ N018 · No. It's a copy.
 N019 · Bringing data together from many places and adding them up, that's data aggregation. Asked again and again. The bank doesn't look at every single payment, it looks at the sum per branch.
 > 3 C: "DATA AGGREGATION: collect from many sources + SUMMARISE"
 
-N020 · If you add up by time, by day, week or month, it's called time aggregation. In a branch they've counted the U-P-I payments of five days. How many were there in the week, and how many on average a day?
-> 3 B: "TIME AGGREGATION · 1,200 + 1,350 + 1,150 + 1,400 + 1,400 = ? · ÷ 5 = ?" · H: 16 s
+N020 · If you add up by time, by day, week or month, it's called time aggregation. In a branch they've counted the U-P-I payments of five days. Twelve hundred on Monday. Thirteen fifty. Eleven fifty. And twice fourteen hundred. How many were there in the week, and how many on average a day?
+> 3 B: "TIME AGGREGATION · 1,200 + 1,350 + 1,150 + 1,400 + 1,400 = ? · ÷ 5 = ?" · H: 20 s
 
 N021 · Six thousand five hundred, and one thousand three hundred. From five numbers you've made one. Are you telling the future with that?
 > 3 B: "6,500 · 1,300 · is this a FORECAST?" · H: 4 s
@@ -102,7 +102,7 @@ N026 · And now the meanest name in the whole chapter. Logistic regression. It s
 N027 · Classification. In spite of its name. Decision trees and random forests belong there, too.
 > 4 C: "LOGISTIC REGRESSION = CLASSIFICATION · also decision tree, random forest, naive Bayes"
 
-N028 · For both, you needed old cases with a known end. The third tool doesn't. It only puts customers together who are like each other. Pensioners, students, shopkeepers. Nobody told it those names.
+N028 · For both, you needed old cases with a known end. The third tool, clustering, doesn't. It only puts customers together who are like each other. Pensioners, students, shopkeepers. Nobody told it those names.
 > 4 C: "3 CLUSTERING ( K-means ): groups of similar cases, NO labels → customer segments"
 
 N029 · A bank has old loans marked paid or not paid, and sorts a new one. A bank finds five groups among its customers that nobody knew before. Which is which?
@@ -183,10 +183,10 @@ N050 · At the end the boss should understand it, and he has two minutes. If you
 N051 · Data visualisation. But not every picture fits. How sales run through the year, take a line. Four branches side by side, take bars.
 > 7 C: "DATA VISUALISATION · TIME → line · COMPARE → bars"
 
-N052 · Two things that perhaps belong together, for example age and savings, take dots. That's a scatter plot. And how often each amount occurs?
-> 7 C: "two quantities → SCATTER · how OFTEN each amount occurs = ?" · H: 4 s
+N052 · Two things that perhaps belong together, for example age and savings, take dots. That's a scatter plot. And if you want to see how often each amount occurs, you take a histogram. The balances of a thousand accounts, how many lie between ten and twenty thousand. Which picture?
+> 7 C: "two quantities → SCATTER · how OFTEN → HISTOGRAM · accounts between ₹10,000 and ₹20,000 → ?" · H: 5 s
 
-N053 · A histogram.
+N053 · The histogram.
 > 7 C: "HISTOGRAM"
 
 N054 · And there's a way to lie with a true picture. The bars don't begin at zero, they begin at ninety. Then ninety-two against ninety-four looks like a mountain beside a hill.

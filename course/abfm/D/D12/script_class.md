@@ -15,11 +15,11 @@
 N001 · On Monday at half past eight three strangers are standing at the gate. One wants to see the wages. One wants to see the contracts. And the third wants to talk to the cook.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Why the cook? asks Yazhini. She pays her in cash, says Kabir quietly, and turns red.
+N002 · Why the cook? asks Yazhini. We pay her in cash, says Kabir quietly, and turns red.
 > 1 S: three people with laptop bags at a workshop gate
 
-N003 · And first your flat. Forty lakh, ten of your own. Later sold for forty again, with twenty still owed. How many times your own money?
-> 1 B: "40 − 20 = 20 · 20 ÷ 10 = ?" · H: 5 s
+N003 · Before we let them in, your flat from last time. Forty lakh, ten of your own. Later sold for forty again, with twenty still owed. How many times your own money?
+> 1 B: "40 − 20 = 20 · 20 ÷ 10 = ?" · H: 9 s
 
 N004 · Twice. The bank loan got smaller, and you got richer.
 > 1 B: "2 ×"
@@ -33,7 +33,7 @@ N005 · Today, how an investor looks into a firm, and how he gets out of it agai
 N006 · Charulata has signed, hasn't she? Nine pages. Yes, but that was the term sheet. It's an agreement about what you'd do if everything's true. Now they check whether it's true.
 > 2 C: "TERM SHEET signed ( mostly NOT binding ) → then DUE DILIGENCE"
 
-N007 · The order is asked, too. First a paper that you'll keep quiet. Then you show yourself, and talk about the price. Then the term sheet. Then the check. And after that?
+N007 · The order is asked, too. First a non-disclosure agreement, a paper that both will keep quiet. Then you show yourself, and talk about the price. Then the term sheet. Then the check, due diligence. And after that?
 > 2 C: "1 NON-DISCLOSURE agreement · 2 pitch, price · 3 TERM SHEET · 4 DUE DILIGENCE · 5 ? · 6 closing" · H: 5 s
 
 N008 · The final contracts, and then the money. The day on which the money comes is called closing.
@@ -72,10 +72,10 @@ N017 · The second one opens the contracts. Who owns how many shares? Is anyone 
 N018 · Who wrote the program in your camera? he asks. Yazhini smiles. A friend from college, for a weekend and two biryanis. And where's the paper in which he hands it over to Thulir?
 > 3 S: an old photo of a student at a laptop beside two food boxes
 
-N019 · Quiet. Whose is the program, then?
+N019 · Quiet. Who owns the program, then?
 > 3 C: "program written by a friend, no paper → belongs to THULIR?" · H: 5 s
 
-N020 · The friend's, to be on the safe side. It's one of the most frequent finds of all. The person who writes it needs to sign it over.
+N020 · The friend, as long as there's no paper. It's one of the most frequent finds of all. The person who writes it needs to sign it over.
 > 3 C: "missing IP ASSIGNMENT: the most common legal hole in young firms"
 
 N021 · The third one rings up customers, without saying who sent him. Would you buy again? How many big customers are there? Suppose two buyers take more than forty percent of everything. Is that good?
@@ -105,7 +105,7 @@ N027 · Or you take the firm, but the old owner promises to pay if something com
 N028 · And the fourth answer?
 > 4 C: "4 = ?" · H: 4 s
 
-N029 · You go away.
+N029 · You walk away from the deal.
 > 4 C: "4 WALK AWAY"
 
 N030 · A court case about a wall is running. It can cost two crore, or nothing at all. Everybody wants the deal all the same. Which answer?
@@ -123,10 +123,10 @@ N032 · On the third day Charulata comes herself, and asks Yazhini something odd
 N033 · She means it seriously. Her fund has an end, after eight or ten years. By then the pension funds want cash and not shares. So she plans the way out before she goes in. An exit strategy, in the exam's words: the last step, in which the investor turns his stake into money.
 > 5 C: "EXIT STRATEGY = the final step: turn the stake into CASH · fixed life of the fund"
 
-N034 · And a pair of sentences from the exam. Such investors have an exit plan from the beginning. The reason: they want to realise their gain by a listing or a sale. Both true? And is the second the reason for the first?
+N034 · And a pair of sentences from the exam. Such investors have an exit plan from the beginning. The reason: they want to realise their gain by a listing or a sale. Is the second true, but not the reason? Or is it the reason for the first?
 > 5 C: "A: VCs have a defined exit plan · R: they aim to realise gains by IPO or sale → ?" · H: 6 s
 
-N035 · Both true, and yes.
+N035 · It is the reason. Both are true.
 > 5 C: "✓ both · R explains A"
 
 
@@ -138,7 +138,7 @@ N036 · The first door is the famous one, with a bell. The firm goes to the stoc
 N037 · I-P-O. When everything goes well, the price there is the highest of all. But it's expensive, and the firm must be large and in order.
 > 6 C: "INITIAL PUBLIC OFFERING ( IPO ) · usually the HIGHEST price · costly, needs size and order"
 
-N038 · Does she get all her money on that day? No. A part she can sell in the issue itself, offer for sale. The rest is locked for six months.
+N038 · Does she get all her money on that day? No. A part she can sell in the issue itself, offer for sale. The rest is locked for six months, because she isn't a promoter.
 > 6 C: "part by OFFER FOR SALE · the rest LOCKED for 6 MONTHS · rarely all cash at once"
 
 N039 · The second door is quieter. A large maker of farm machines buys Thulir, because its farmers want such a dryer. That's a strategic sale, or trade sale. Why does it often pay more than others?
@@ -177,16 +177,16 @@ N048 · And here's a trap that's only for India. Suppose the investor sits in Si
 N049 · No. For foreign investors, FEMA says: no assured return. He may get the fair value on that day at most. Otherwise it'd be a loan dressed up as a share.
 > 7 C: "FEMA: ✗ ASSURED RETURN · exit price ≤ FAIR MARKET VALUE on that day"
 
-N050 · The third side door is only ajar. The firm takes a loan and pays it out to its owners as a large dividend. The investor has cash, and still has all her shares. Is she out?
+N050 · The third side door is only ajar. It's called dividend recapitalisation. The firm takes a loan and pays it out to its owners as a large dividend. The investor has cash, and still has all her shares. Is she out?
 > 7 C: "DOOR 5: DIVIDEND RECAPITALISATION: new debt → special dividend → is she OUT?" · H: 5 s
 
 N051 · No. Only a part of the money is out. And the firm now has the debt.
 > 7 C: "✗ PARTIAL only · keeps the shares · more debt in the firm"
 
-N052 · And the last door nobody wants to go through. The firm is finished. You sell the machines, the desks, the name. Of one rupee there are perhaps thirty paise left, perhaps none.
+N052 · And the last door nobody wants to go through. The firm is finished. You sell the machines, the desks, the name. The investors with preferred shares are paid before the founders. Of one rupee there are perhaps thirty paise left, perhaps none.
 > 7 C: "DOOR 6: LIQUIDATION / WRITE-OFF: 0 × to 0.3 ×"
 
-N053 · Sometimes a large company comes at this door and says, I don't want your product, I want your eleven engineers. It buys the firm because of the people. In English they've mixed two words.
+N053 · Sometimes a large company comes at this door and says, I don't want your product, I want your eleven engineers. It buys the firm because of the people. Acquire and hire, mixed into one word, acqui-hire.
 > 7 C: "buys the firm for its PEOPLE = ACQUI-HIRE ( acquire + hire )"
 
 N054 · Six doors. Say them.
@@ -195,23 +195,23 @@ N054 · Six doors. Say them.
 N055 · The exchange, the large firm, the other fund. Back home, the dividend, and the end.
 > 7 C: "1 IPO · 2 STRATEGIC SALE · 3 SECONDARY BUYOUT · 4 BUYBACK, PUT · 5 DIVIDEND RECAP ( partial ) · 6 LIQUIDATION"
 
-N056 · In the exam it often says, which of these does a private equity house use, and at the bottom stands, all of the above. Then you know what to do.
+N056 · The exam often asks which of these a private equity house uses, and the last option is, all of the above. Then you know what to do.
 > 7 C: "IPO / recapitalisation / secondary buyout / ALL OF THE ABOVE → ALL"
 
 
 ## What's left at the door
 
-N057 · One more sum, because many fall down here. A fund went in with fifty crore of its own. Now the firm earns thirty crore before interest, tax and wear. Somebody pays eight times that. How much is the firm worth?
+N057 · One more sum, because many fall down here. A fund went in with fifty crore of its own. Now the firm earns thirty crore before interest, tax and depreciation, its EBITDA. Somebody pays eight times that. How much is the firm worth?
 > 8 B: "30 × 8 = ?" · H: 5 s
 
 N058 · Two hundred forty. Does the fund get that?
 > 8 B: "₹240 crore = value of the FIRM, not of the shares"
 
-N059 · First the debt. Sixty crore. But there are still ten crore in the till. So how much debt is it really, and what's left for the owners?
+N059 · First the debt. Sixty crore. But the firm still has ten crore of cash in the till. So how much debt is it really, and what's left for the owners?
 > 8 B: "debt 60 − cash 10 = ? · 240 − ? = ?" · H: 10 s
 
 N060 · Fifty net debt. A hundred ninety for the owners. And how many times the fifty is that?
-> 8 B: "240 − 50 = ₹190 crore · 190 ÷ 50 = ?" · H: 6 s
+> 8 B: "240 − 50 = ₹190 crore · 190 ÷ 50 = ?" · H: 10 s
 
 N061 · Three point eight times. Check it backwards. Three point eight times fifty is a hundred ninety, and fifty of debt, that's two hundred forty again.
 > 8 B: "3.80 × · 190 + 50 = 240 ✓"
@@ -223,13 +223,13 @@ N062 · A case, five marks. Janaki has cold stores for fish in Thoothukudi, Vaig
 > 9 C: "VAIGAI COLD CHAIN: reported 15 · price 10 × · one-time insurance ₹2 crore · unpaid GST ₹3 crore"
 
 N063 · One. How much is the firm worth now, by its yearly earnings?
-> 9 B: "Q1. (15 − 2) × 10 = ?" · H: 7 s
+> 9 B: "Q1. (15 − 2) × 10 = ?" · H: 10 s
 
 N064 · A hundred thirty crore, instead of a hundred fifty.
 > 9 B: "₹130 crore"
 
 N065 · Two. How much less do the owners get altogether?
-> 9 B: "Q2. 20 + 3 = ?" · H: 5 s
+> 9 B: "Q2. 20 + 3 = ?" · H: 9 s
 
 N066 · Twenty-three crore less.
 > 9 B: "₹23 crore"
@@ -261,11 +261,11 @@ N073 · Six short ones. One. In which stage do you check, before or after the te
 N074 · After.
 > 10 C: "AFTER the term sheet, BEFORE closing"
 
-N075 · Two. An insurance for the seller's promises, instead of money locked away? What's it called?
-> 10 C: "Q2. insurance for the seller's statements = ?" · H: 5 s
+N075 · Two. Instead of locking money away for the seller's promises, one can buy a representation and warranty insurance. Who would like that more, the seller or the taxman?
+> 10 C: "Q2. REPRESENTATION and WARRANTY INSURANCE instead of money held back → who likes it?" · H: 5 s
 
-N076 · Representation and warranty insurance. A mouthful, but the name says it.
-> 10 C: "REPRESENTATION and WARRANTY INSURANCE"
+N076 · The seller. He gets his whole price at once.
+> 10 C: "SELLER: full price at closing"
 
 N077 · Three. How long are shares locked after a listing, for those who aren't promoters?
 > 10 C: "Q3. = ?" · H: 4 s
