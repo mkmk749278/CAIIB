@@ -28,7 +28,7 @@ N004 · There is somebody above the bank, and it costs her nothing at all. But t
 
 ## Not even a nod
 
-N005 · Keerthana does not nod. She has learnt it at the time of the reports to the government. What a customer has with us stays with us.
+N005 · Keerthana does not nod. She knows the rule. What a customer has with us stays with us.
 
 > 1 C: "Duty of SECRECY"
 
@@ -36,11 +36,11 @@ N006 · Where does this duty come from? The exam likes that. From the contract b
 
 > 1 C: "Source 1: CONTRACT (implied term)"
 
-N007 · And for a government bank it is in the law as well. So if you see contract, and law, and both, then you take both.
+N007 · And for a government bank it is in the law as well. So if an exam question gives you contract, law, and both as options, pick both.
 
 > 1 C: "Source 2: STATUTE (nationalised banks: fidelity and secrecy) → BOTH"
 
-N008 · Now and then we must speak, all the same. There are four doors, from an old English case called Tournier. We opened them once. Do you still find them?
+N008 · Now and then we must speak, all the same. An old English case, called Tournier, names four such cases, four doors. We opened them in an earlier class. How many of them can you still name?
 
 > 1 C: "Four exceptions (Tournier) → which?" · H: 10 s
 
@@ -64,7 +64,7 @@ N013 · No, says Gowri. That law opens the papers of the government, not the poc
 
 > 1 C: "RTI: DECLINE · held in confidence (fiduciary), exempt under s. 8"
 
-N014 · Only if a large public interest stood behind it, it would be different. A brother's curiosity is none.
+N014 · Only a large public interest could change that. A brother's curiosity is not a public interest.
 
 > 1 C: "Exception: larger public interest"
 
@@ -102,7 +102,7 @@ N022 · The thirty thousand he carries himself, because he was careless. The fiv
 
 > 1 C: "Before report: CUSTOMER · after report: BANK"
 
-N023 · And there is a warning on our wall: who promises you a very high return gives you a very high risk.
+N023 · And one more duty of care, toward himself. There is a warning on our wall about it. Anyone who promises you a very high return gives you a very high risk.
 
 > 1 C: "Caution: high return = high risk · no unregulated entities"
 
@@ -154,7 +154,7 @@ N034 · Now it is her turn. She puts the passbook on the desk and says very soft
 
 > 1 C: "Rs 900 → Rs 750 · "charge: low balance""
 
-N035 · Somebody in the head office has charged her because her balance is low. On an account that may be empty.
+N035 · Somebody in the head office has charged her because her balance is low. But hers is a basic account, with no minimum balance. It is allowed to be empty.
 
 > 1 C: "Zero-balance account charged Rs 150: wrong"
 
@@ -194,7 +194,7 @@ N044 · The first two.
 
 > 1 C: "Fair treatment + clear escalation path"
 
-N045 · And you remember our tea round, where customers sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
+N045 · A complaint can also be spoken in a group. You remember our tea round, where customers sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
 
 > 1 C: "Branch Level Committee: monthly · with customers, also senior citizens · QUARTERLY report to the Standing Committee"
 
@@ -220,7 +220,7 @@ N050 · He stays at least three years and at most five.
 
 > 1 C: "Fixed term 3 to 5 years"
 
-N051 · Can Parvathi write to him directly? No, and we do not even give out his address. The computer sends him every complaint which the bank wants to refuse, or accepts only by half.
+N051 · Can Parvathi write to him directly? No, and we do not even give out his address. The system automatically sends him every complaint that the bank plans to reject or only partly accept.
 
 > 1 C: "NO direct complaints · wholly REJECTED or PARTLY resolved → AUTO-ESCALATED"
 
@@ -232,7 +232,7 @@ N053 · For her it did not go so far. Gowri made one phone call, and by noon the
 
 > 1 C: "Rs 150 returned"
 
-N054 · Let me check that with you. On the fifth of April a complaint comes in, and the bank wants to refuse it. Until when must the internal judge have it, and until when the customer his answer?
+N054 · Let me check that with you. On the fifth of April a complaint comes in, and the bank wants to refuse it. By what date must the Internal Ombudsman receive it, and by what date must the customer get an answer?
 
 > 1 C: "Received 5 April → IO by? customer by?" · H: 14 s
 
@@ -274,7 +274,7 @@ N063 · And this bank has eight branches. Must it have an Internal Ombudsman?
 
 > 1 C: "Q4. 8 outlets → Internal Ombudsman?" · H: 6 s
 
-N064 · Not yet. From ten on.
+N064 · Not yet. Only from ten branches on.
 
 > 1 C: "10 or more"
 
@@ -326,7 +326,7 @@ N075 · Vithal is at home now, and the bench is empty. Four things without looki
 
 > 1 C: "Memory 1: five customer rights?" · H: 14 s
 
-N076 · Fair treatment, transparency, suitability, privacy, and to be heard and compensated. Second. Which complaints go to the internal judge?
+N076 · Fair treatment, transparency, suitability, privacy, and to be heard and compensated. Second. Which complaints go to the Internal Ombudsman?
 
 > 1 C: "Fair · transparent · suitable · private · heard · Memory 2: what goes to the IO?" · H: 7 s
 
@@ -350,6 +350,6 @@ N081 · On those stairs sits a tailor, Bhaskara. He is not our customer. His ban
 
 > 1 C: "Homework: no answer for six weeks, Rs 40,000 missing → may Bhaskara go to the RBI Ombudsman now?"
 
-N082 · Parvathi folds the hundred and fifty rupees twice and puts them back on her account. For the thread, she says.
+N082 · Parvathi leaves the hundred and fifty rupees in her account. For needles and thread, she says.
 
 > 1 C: "Next: the Ombudsman of RBI"

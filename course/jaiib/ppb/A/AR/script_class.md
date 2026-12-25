@@ -14,7 +14,7 @@ N001 · Nine o'clock, and the shutter goes up with its usual scream. Today you d
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · REVISION · May / June 2027"
 
-N002 · One whole day at the counter of Kadamba Bank. Everybody whom you have met in this module comes in once more, and each one asks something. I count to a few seconds, you answer aloud, then I say it.
+N002 · One whole day at the counter of Kadamba Bank. Everybody whom you have met in this module comes in once more, and each one asks something. I pause for a few seconds, you answer aloud, and then I confirm it.
 
 > 1 C: "Module A in one day · answer ALOUD in the pause"
 
@@ -246,7 +246,7 @@ N057 · No. Only what was there when it came.
 
 > 1 C: "Balance at the time of service"
 
-N058 · Only the order from the income tax office reaches also into the future.
+N058 · Only the order from the income tax office also takes what comes in later.
 
 > 1 C: "TAX attachment: existing AND future credits"
 
@@ -294,7 +294,7 @@ N068 · A power of attorney.
 
 ## Two o'clock: paper that is worth money
 
-N069 · Two o'clock, the cheques and their brothers. A piece of paper says, I promise to pay. Another one says, pay to Rudresh. Which one is the promissory note, which one the bill?
+N069 · Two o'clock, cheques, notes and bills. A piece of paper says, I promise to pay. Another one says, pay to Rudresh. Which one is the promissory note, which one the bill?
 
 > 1 C: ""I promise to pay" · "pay to Rudresh" → names?" · H: 7 s
 
@@ -450,7 +450,7 @@ N106 · Seven.
 
 > 1 C: "7"
 
-N107 · Down in the vault, a fire destroys a locker, and it was the bank's fault. How much must the bank pay at the most?
+N107 · And two short ones before five. Down in the vault, a fire destroys a locker, and it was the bank's fault. How much must the bank pay at the most?
 
 > 1 C: "Locker, bank's fault → liability?" · H: 5 s
 
@@ -488,7 +488,7 @@ N115 · Another customer goes to the consumer court instead. What he bought cost
 
 > 1 C: "Paid Rs 40 lakh → which commission?" · H: 6 s
 
-N116 · The one of the district. It goes up to fifty lakh. The State up to two crore, and the National one above that.
+N116 · The District Commission. It goes up to fifty lakh. The State up to two crore, and the National one above that.
 
 > 1 C: "DISTRICT to 50 lakh · STATE to 2 crore · NATIONAL above"
 
