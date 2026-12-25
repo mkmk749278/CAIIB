@@ -98,7 +98,7 @@ N021 · Most loans must follow a benchmark, the repo rate or the M-C-L-R. This o
 
 > 1 C: "EXEMPT from MCLR / external benchmark"
 
-N022 · And it does not turn bad on paper, as long as the deposit covers it. That is the same for a life policy.
+N022 · And it does not become an N-P-A, a bad loan, as long as the deposit covers it. That is the same for a life policy.
 
 > 1 C: "NOT an NPA while enough MARGIN is there (deposits, life policies)"
 
@@ -160,7 +160,7 @@ N036 · One lakh seventy thousand.
 
 > 1 C: "85 % = Rs 1,70,000"
 
-N037 · And a rich aunt brings gold for four lakh. She wants all that she can get. Take the middle step. How much is it?
+N037 · And a rich aunt brings gold worth four lakh. She wants all that she can get. Take the middle step. How much is it?
 
 > 1 C: "Gold worth Rs 4,00,000 → 80 % → ?" · H: 9 s
 
@@ -176,7 +176,7 @@ N040 · For silver, ornaments up to ten kilograms, and coins up to five hundred 
 
 > 1 C: "Silver: ornaments 10 kg · coins 500 g"
 
-N041 · And is there a highest sum in rupees? Old books say one or two lakh for a Regional Rural Bank. Today there is no such line. The same steps and the same weights count for all banks.
+N041 · And is there a highest sum in rupees? Old books say one or two lakh for a Regional Rural Bank. Today there is no such limit. The same steps and the same weights count for all banks.
 
 > 1 C: "Regional Rural Banks (RRB): NO rupee ceiling now · old: Rs 1 lakh / 2 lakh"
 
@@ -230,7 +230,7 @@ N053 · Yes. Policies, the bank's own deposits, and government securities are th
 
 > 1 C: "Allowed: life policy (surrender value) · own FD · Government securities, within their value"
 
-N054 · He also has a gold loan of six lakh. What is the highest share of the gold there?
+N054 · He also has a gold loan of six lakh. Up to how many per cent of the gold's value could they lend him there?
 
 > 1 C: "Q4. Gold loan of Rs 6 lakh → maximum LTV?" · H: 6 s
 
@@ -298,7 +298,7 @@ N069 · The gold loan.
 
 > 1 C: "Gold loan"
 
-N070 · On the way out she explains it to him, and not the other way round. For your policy they ask what it is worth today, not when you are dead. On our own deposit they lend at once, on that of the other bank never. And my bangles are not sold. They sleep here for some months, and I have written down the weight.
+N070 · On the way out she explains it to him, and not the other way round. For your policy they ask what it is worth today, not when you are dead. On our own deposit they lend at once, on another bank's deposit never. And my bangles are not sold. They sleep here for some months, and I have written down the weight.
 
 > 1 M: centre "B07: policy, deposit, gold" · "Life policy: assignment, registered · surrender value · dangers: lapse, clauses, age · insurable interest" · "Own deposit: easy, no benchmark, no NPA while covered · another bank's: no · minor: no" · "Gold: pledge · only the gold counts · 85 / 80 / 75 % (2.5 and 5 lakh) · 1 kg, coins 50 g · bullet 12 months · can be NPA · sale after notice" · "Director: only policy, own FD, Government securities"
 

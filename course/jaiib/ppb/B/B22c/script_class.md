@@ -58,7 +58,7 @@ N011 · Three thousand. Half is ten thousand, and seven are gone already.
 
 ## The company that only does this
 
-N012 · Some finance companies live from nothing else. They are called N-B-F-C, M-F-I.
+N012 · Some finance companies do mostly this kind of lending. They are called N-B-F-C, M-F-I. M-F-I stands for microfinance institution.
 
 > 1 C: "NBFC-MFI: NBFC – MICROFINANCE INSTITUTION"
 
@@ -74,7 +74,7 @@ N015 · And they need money of their own. Seven crore since March twenty twenty-
 
 > 1 C: "NET OWNED FUND: Rs 7 CRORE by 31 March 2025 (North East: 5) → Rs 10 CRORE by 31 MARCH 2027"
 
-N016 · Lalitamma has a question. The man takes twenty-four per cent from us. Is there no line? In the past there was one. Today there is none.
+N016 · Lalitamma has a question. The company takes twenty-four per cent interest from us. Is there no upper limit? In the past there was one. Today RBI fixes none.
 
 > 1 C: "INTEREST: no fixed cap any more (old: margin cap)"
 
@@ -102,13 +102,13 @@ N022 · No. It needs sixty.
 
 > 1 C: "Minimum 60 %"
 
-## Two on one bench
+## Two lenders, one loan
 
 N023 · Mister Joseph has come too, on his scooter. I have the people here, he says to our manager Gowri, and you have the cheap money. Let us lend together.
 
 > 1 C: "CO-LENDING ARRANGEMENT (CLA)"
 
-N024 · You heard the word with the priority sector. Now the rules. Since January twenty twenty-six they count for every kind of loan, not only for the priority sector.
+N024 · This is co-lending. You heard the word with the priority sector. Now the rules. Since January twenty twenty-six they apply to every kind of loan, not only to the priority sector.
 
 > 1 C: "Since 1 JANUARY 2026: all loans, not only priority sector"
 
@@ -192,7 +192,7 @@ N043 · Ten per cent.
 
 ## Five questions, the way they come in the paper
 
-N044 · Five from the paper. One. Up to which yearly income is a household one for microfinance?
+N044 · Five from the paper. One. Up to what yearly income can a household get a microfinance loan?
 
 > 1 C: "1. Household income up to?" · H: 5 s
 
@@ -250,7 +250,7 @@ N057 · Ten per cent, fifteen days, five per cent.
 
 > 1 C: "10 % · 15 days · 5 %"
 
-N058 · Lalitamma reads aloud what she has written in the blue book for today. If we earn more than three lakh, we are too rich for this. If we owe half of what we earn, it is enough. The interest is high, but somebody looks at it. And if two gentlemen lend together, we pay one rate, and call one number.
+N058 · Lalitamma reads aloud what she has written in the blue book for today. If we earn more than three lakh, we are too rich for this. If we owe half of what we earn, it is enough. The interest is high, but somebody looks at it. And if a bank and a company lend together, we pay one rate.
 
 > 1 M: centre "B22c: microfinance and co-lending" · "Microfinance: no collateral · household up to Rs 3 lakh · repayments max 50 %" · "NBFC-MFI: qualifying assets 60 % · own funds 7 → 10 crore by March 2027 · no rate cap, not usurious · no deposits" · "Payments Bank: no loans" · "Co-lending since 1 Jan 2026: 10 % each · blended rate · 15 days · same NPA · 5 % guarantee"
 
@@ -258,6 +258,6 @@ N059 · One of the women sells pickles. She has two helpers now, and a machine t
 
 > 1 C: "Homework: when is a small business "micro", when "small", when "medium"?"
 
-N060 · They sing at the end. Thimmaiah knows the song, and he should not have shown it.
+N060 · At the end the women sing. Thimmaiah knows the song, and now he must sing too.
 
 > 1 C: "Next: micro, small and medium enterprises"

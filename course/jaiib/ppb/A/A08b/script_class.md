@@ -28,7 +28,7 @@ N004 · Keep your answer for a moment. First we must understand the paper, becau
 
 ## Who wants what from whom?
 
-N005 · What has our bank to do with it, asks Keerthana. Nothing, at first. Govindappa bought parts from a dealer in Hubballi, for two lakh rupees, and did not pay. The dealer went to court, and he won.
+N005 · What does our bank have to do with it, asks Keerthana. Nothing, at first. Govindappa bought parts from a dealer in Hubballi, for two lakh rupees, and did not pay. The dealer went to court, and he won.
 
 > 1 C: "Dealer sued Govindappa for Rs 2 lakh and won"
 
@@ -48,11 +48,11 @@ N009 · And who can send us such an order? Only a civil court. Not an income tax
 
 > 1 C: "Garnishee order: ONLY a civil court · not ITO, not DRT, not a bank"
 
-N010 · The rule for it is in the Code of Civil Procedure of nineteen hundred and eight: Order twenty-one, Rule forty-six. The exam likes to turn the two numbers around. Twenty-one comes first.
+N010 · The rule for it is in the Code of Civil Procedure of nineteen oh eight: Order twenty-one, Rule forty-six. The exam likes to turn the two numbers around. Twenty-one comes first.
 
 > 1 C: "CPC 1908: Order 21, Rule 46 and 46A · s. 60: what may be attached"
 
-N011 · Which property may be taken at all is given in Section sixty of the same Code.
+N011 · And which things may be taken at all, and which not? That is in Section sixty of the same Code. A workman's tools, for example, may not be taken. A bank balance may.
 
 > 1 C: "CPC s. 60 = attachable property"
 
@@ -86,11 +86,11 @@ N018 · Then comes the second letter, the Order Absolute. Now it is final. And n
 
 > 1 C: "Order Absolute = final → pay INTO COURT"
 
-N019 · And if the first letter forgets to say how much? Then we hold everything that is there, until the court tells us the sum.
+N019 · And if the first letter names no amount? Then we hold everything that is there, until the court tells us the sum.
 
 > 1 C: "No amount in the order → whole balance attached"
 
-N020 · Once a clerk in this branch slept over such an order, says Thimmaiah, and a payment went out of the account by mistake. What do you do then? You put the money back into the customer's account, and you make sure that it does not happen twice.
+N020 · Once a clerk in this branch slept over such an order, says Thimmaiah, and a payment went out of the account by mistake. What do you do then? The bank makes the loss good from its own pocket, and puts the money back into the account. And it makes sure that this does not happen twice.
 
 > 1 C: "Debit by oversight → credit the amount back + tighten internal controls"
 
@@ -158,7 +158,7 @@ N035 · Keerthana types the name, and the computer shows more than one account. 
 
 > 1 C: "Search by name: several accounts"
 
-N036 · Govindappa Tractor Works, that is one. He owns it alone. You know this from the grain merchant: the shop is the man. So it is caught.
+N036 · Govindappa Tractor Works, that is one. He owns it alone. In law such a shop and its owner are one and the same person. So it is caught.
 
 > 1 C: "Sole proprietorship account → attached (same person)"
 
@@ -198,7 +198,7 @@ N045 · Two orders on one day also happen. The first one comes in the morning, a
 
 > 1 C: "Two orders: first in time first · second court told: no balance left"
 
-N046 · And one last case, with a death in it. On the fifteenth the family tells us that a customer has died. On the seventeenth comes a garnishee order in his name.
+N046 · Now one last case, where the customer has passed away. On the fifteenth the family tells us that a customer has died. On the seventeenth comes a garnishee order in his name.
 
 > 1 C: "Death notice on 15th · order on 17th"
 
@@ -240,7 +240,7 @@ N055 · What is left? One lakh minus ten is ninety. Minus sixty-five is twenty-f
 
 > 1 C: "1,00,000 − 10,000 − 65,000 = 25,000"
 
-N056 · And there comes a cheque of hers for twenty thousand. Can we pay it? She must keep ten thousand as her minimum balance. So only fifteen are free, and the cheque goes back.
+N056 · Now a cheque of hers for twenty thousand comes in. Can we pay it? The minimum balance did not stop the tax office. But it still counts for her own cheques, and it is ten thousand. So only fifteen thousand is free, and the cheque goes back.
 
 > 1 C: "25,000 − 10,000 minimum = 15,000 < 20,000 → cheque NOT paid"
 
@@ -274,13 +274,13 @@ N063 · Will they come and open my locker? If a court or an officer with that po
 
 > 1 C: "Locker / safe custody: verify the order and papers · inform the customer"
 
-N064 · She wipes her face. Nobody has shouted at me here, she says. That also belongs to the rules, says Thimmaiah, although nobody has written it down.
+N064 · She wipes her face. Nobody has shouted at me here, she says. That is also part of the rules, says Thimmaiah, even if nobody has written it down.
 
 > 1 C: "A frozen account still belongs to a customer"
 
 ## Gadag, Malaprabha Commercial Bank
 
-N065 · A new branch, and no Thimmaiah beside you. In Gadag, at Malaprabha Commercial Bank, Harish has four papers on one morning.
+N065 · Now test yourself, without Thimmaiah beside you. In Gadag, at Malaprabha Commercial Bank, Harish has four such papers on one morning.
 
 > 1 C: "Case: Malaprabha Commercial Bank, Gadag · Harish"
 
@@ -384,7 +384,7 @@ N089 · Say it at home in one breath. A court order takes a photograph: only his
 
 > 1 M: centre "A08b: orders on an account" · "Who: civil court only · CPC Order 21 Rule 46, 46A, s. 60 · judgment creditor, judgment debtor, garnishee = bank" · "Stages: Nisi = freeze, inform, reply · Absolute = pay into court · no amount = whole balance · wrong debit: put back" · "Attached: clear balance at service, OD account in credit, sole proprietorship · NOT: later deposits, uncleared cheque, unused limit, trust money, foreign branch, joint / firm account" · "Order on both holders: joint + single accounts · bank's earlier lien first (8 − 5 = 3) · first order first · after death notice: nominee" · "Tax attachment: officer's own power, existing + future credits · interest continues · FD renewed for same term · locker: verify, inform"
 
-N090 · Two things to think about until we sit here again. A customer brings you a torn five hundred rupee note, and another one that looks false. Which one do you give back to him, and which one may never leave your hands?
+N090 · Two things to think about until we sit here again. A customer brings you a torn five hundred rupee note, and another one that looks fake. Which one do you give back to him, and which one may never leave your hands?
 
 > 1 C: "Homework: torn note · suspected fake note → return which, keep which?"
 
