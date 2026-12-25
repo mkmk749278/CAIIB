@@ -1,0 +1,150 @@
+<title>C05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The teapot + Pot with pot, cup with cup + Filling the pot + Only her cup + The big lump at the end + Young, middle, old + Three other pairs of eyes (N001–N078)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N078", "text": "Rohini tips the teapot. The first cup goes to Akash. The bank always gets its first, she says, and pushes it over to him. Then she looks into the pot. And what's in there now is mine. And with this she has just explained the two big models. One may value the whole pot. Or only her cup. Both are right, as long as nobody mixes them. Free cash is one of the longest rows of questions in this module, more than forty. Most are sums with four numbers. So today, above all, we calculate. The whole pot belongs to everybody who gave money, the lenders and the owners. This is the free cash flow to the firm, in short FCFF. At which rate do we bring it to today? At the mixed one, or at Rohini's own? At the mixed one. The weighted average, twelve per cent. The money belongs to both. And her cup? The free cash flow to equity, FCFE? At the cost of equity. Thirteen and a half. If one has the pot, one gets to the cup by taking off the debts and adding the cash that lies in the bank. If one has the cup already, does one take off the debts again? No. The bank has already drunk. And what is the opposite of all this? If one simply looks at what similar firms cost, or what stands in the balance sheet. These are the ways without discounting. They're quick, but they catch every fever of the market. Now fill the pot for Kudla. We begin with what we have, operating profit after tax. Six crore. In it, two crore of depreciation were taken off. Did anybody pay this money to somebody? No. So back in. But Rohini bought a roaster for three crore, and put one more crore into cashew stock. So how much free cash is left in the pot? Four. Four numbers, two with plus, two with minus. Do the next one yourself. Operating profit one hundred sixty, tax twenty-five per cent. Depreciation thirty, capital expenditure sixty, and working capital goes up by twenty-five. The free cash to the firm? One hundred twenty after tax, plus thirty, minus sixty, minus twenty-five. Sixty-five. In this sum people lose the mark in two places. They take the depreciation off once more. Or they add the working capital. And there's a third one. Is the bank loan for three months part of this working capital, or the money in the till? Neither. Only stock and customers, less suppliers. Sometimes the question starts at the other end, with the net profit. Then the interest must go back in, after tax. Kudla has a net profit of five twenty-five. Interest is one crore, tax twenty-five per cent. The rest as before, depreciation two, roaster three, cashews one. The free cash to the firm? Four again. And sometimes it gives you the cash flow from operations. There depreciation and working capital are in it already. Say this cash flow is ninety crore. Interest was twenty, tax twenty-five per cent, capital expenditure forty-five. The free cash to the firm? Sixty. An old answer sheet had only, cash flow less capital expenditure. It would say forty-five. What did they forget? The bank's cup. The interest belongs to the whole pot too. One more little thing, for the first years. A firm still carries old losses of thirty crore. Now it earns twelve a year. How much tax does it pay in the first year? None. Nor in the second. Only in the third year is it over the thirty, and then six crore is taxed. From the pot to the cup. Four crore. The bank gets its interest, seventy-five lakh after tax. What's left for Rohini? Three crore twenty-five. But what if in this year she also takes a new loan of two crore, and pays half a crore back on the old one? Whose cash is that? It lands in her cup. Four crore seventy-five. This is the net borrowing, and it is added. There's a short cut for firms that always pay the same part of everything new with debt. Say forty per cent. Then the owner carries only sixty. Per share. Earnings twenty rupees. New machines twelve, depreciation seven, working capital five. Her free cash per share? Twelve less seven plus five, that's ten of new investment. Sixty per cent of it is hers, six. So fourteen rupees. This year's fourteen rupees grow five per cent for ever, and she wants twelve. Next year's cash, by return less growth. What's one share worth? Two hundred ten rupees a share. What's in the cup, she could take out. Whether she does is another question. If a firm keeps its cash or buys back its own shares, does the dividend show you too much or too little? Too little. The free cash shows what could be paid. The dividend only what was paid. You know this from the third class. After a few years one stops counting, and puts the whole rest into one number. The terminal value. How is it worked out? The cash of the next year, divided by rate less growth. Next year's cash is fourteen crore. The money costs twelve per cent, growth is five. The terminal value? Two hundred. Careful, the exam has two sentences for this. Next year's cash is fourteen. Or, this year's cash is fourteen. When do you multiply by one plus growth first? Only with this year's. A lump at the end of year four, two hundred ninety-two crore eighty-two. Ten per cent. Take your calculator, and divide by one point one, again and again. What's it worth today? Two hundred. Four times, not five. Though the cash in it comes from year five. There's a second way to the lump, with a multiple. Kudla's EBITDA will be twelve crore ten in the second year. If firms like it cost six times that? Seventy-two sixty. The same number as in the third class, from another side. Two sentences now, an assertion and a reason. The terminal value is often the largest part of the value. Because it holds all the cash after the years that one has counted singly. Are both true? Both true, and the reason explains it. Often it's sixty to eighty per cent. And two borders. Growth must stay below the rate, and below the growth of the whole country in the long run. Why? Otherwise at some point Kudla would be bigger than India. And who wants to grow must put something in. Five per cent of growth, at fifteen per cent of return. What part of the profit goes back in? A third. Whoever writes growth into the plan, and no new machine, is dreaming. And if the return is only as high as the cost of the money? What does growing bring then? Nothing. One gets bigger, not richer. A firm that grows twenty-five per cent this year and four the next, have you ever seen that? No. So one takes three stages. It grows fast. Then slower every year. Then steadily. And if the cash jumps up and down, with no rule in it? Which short formula fits? None. One writes down each year by itself, and discounts each by itself. Like this one, it's the longest of today. Fifty-five, then seventy-two point six, then sixty-six point five five. After this, five per cent of growth for ever. The rate is ten. Take the calculator again. First the three years. The first by one point one, the second by one point two one, the third by one point three three one. What do they come to together? Fifty, sixty, fifty. One hundred sixty. Now the lump at the end of year three. The last cash times one point zero five, by ten less five per cent. How much? One thousand three hundred ninety-seven and a half, roughly. Brought back three years, one thousand and fifty. Together one thousand two hundred ten. And if the whole thing costs nine hundred to build, the net present value? Three hundred ten. And one habit. If your cash has inflation in it, your rate must have it too. Three other ways to value a firm still turn up in the exam. First, brick upon brick. You know it from the pump factory in Nairobi, adjusted present value. A firm as if it had no loan, one hundred crore. At which rate was that worked out? At the cost of equity without debt. Never at the mixed rate, for there the tax is in already. Now there comes a loan of forty crore that stays for ever. Tax twenty-five per cent. For such a loan, the present value of all the tax saved is simply tax rate times loan. How much? Ten. But with the loan comes the fear of going broke. One chance in ten, and it would cost thirty. What's one tenth of thirty, and what's the firm worth now? Three. So one hundred seven. When does one like this way better than the mixed rate? If the debt always stays the same, or if it changes a lot from year to year? If it changes. For instance if somebody buys a firm with borrowed money. Second, with economic value added. A hundred crore is stuck in a firm. It earns fifteen per cent and the money costs twelve. Always the same, without growth. How much is left over each year? Three crore. For ever, at twelve per cent, that's twenty-five. And to that, add the hundred crore already in it. Check with the cash. It earns fifteen each year, and needs nothing new. Fifteen by twelve per cent, what's that? One hundred twenty-five. The same. But only with economic value added do you add the hundred. With free cash, never. And third, the forty rupees for sure instead of a hundred perhaps. The certainty equivalent. In it the danger is out of the cash already. So which rate goes with it? The risk-free rate. Otherwise the danger would be counted twice."}]}, {"file": "part_2.mp3", "section": "Case: Bisle Umbrellas + Six drops + Two plus, two minus (N079–N107)", "turns": [{"speaker": "Teacher", "first": "N079", "last": "N107", "text": "Five marks from where it rains the most. Vaidehi makes umbrellas, Rustom from the bank sits beside her and drips. All numbers in crore. Operating profit forty, tax twenty-five per cent. Depreciation eight, new machines fourteen, working capital up by four. Interest is eight, and she takes a net loan of three. The money costs thirteen per cent, and growth is three. Question one. The free cash to the firm? Twenty. Question two. And to the owner? Interest after tax off, net loan on. What's left? Seventeen. Question three. This year's twenty crore grow three per cent for ever. What's the value of the firm? Twenty point six next year, by thirteen less three, ten per cent. Two hundred six. Question four. She owes fifty crore, and ten lie in the bank. What are the shares worth? One hundred sixty-six. Question five. Rustom took the seventeen, and divided by the same ten per cent. What did he mix up? Her cup with the pot's rate. For her cash he needs the cost of equity. Six drops from Rustom's umbrella, six quick questions. One. Which model uses the weighted average cost of capital, the enterprise model or the equity model? The enterprise model. Two. Operating profit eighty, tax twenty-five per cent. Depreciation ten, machines twenty, working capital up by five. The free cash to the firm? Forty-five. Three. More working capital. Plus or minus? Minus. Four. Next year eighteen, rate twelve, growth three. The terminal value? Two hundred. Five. The terminal value stands at the end of year three. Discount how many times? Three. Six. New loans, less what one pays back. In whose cash? The owner's. Shut the notebook. The pot has two with plus and two with minus. Which? And how does one get from it to her cup? Plus the profit after tax and the depreciation. Minus the machines and the working capital. Then the interest off, after tax, and the net loan on. Take one annual report, and look for these four numbers. They all stand in it. Nazeer has drunk his cup empty. Nice, he says. But my shareholders don't see any of this cash. Once a year they get four rupees from me, and then they go home. And for that they pay a hundred rupees a share, asks Akash? Padmini puts the lid on the pot. That's exactly what we should have a look at."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

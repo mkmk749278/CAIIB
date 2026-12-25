@@ -1,6 +1,6 @@
-# B17 · "Forty for Sure, or a Hundred Perhaps" · CLASS EDITION (r1, with cue sheet)
+# B17 · "Forty for Sure, or a Hundred Perhaps" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B5.7 to B5.10 — Corporate risk analysis; managing risk; project selection under risk; risk analysis in practice.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Rates from B14: safe 6 %, firm 14 %, pump line 16.4 %. Case: Ballupet Timber Works, Ballupet (Shobhana, Derek).
@@ -44,7 +44,7 @@ N009 · None at all.
 N010 · Who trembles most for this risk? Not the shareholder with fifty other shares. But the fitter, who has only this one job. The steel dealer who delivers on credit. And Tejas.
 > 2 C: "Matters to: EMPLOYEES · SUPPLIERS · LENDERS · MANAGERS · undiversified OWNERS"
 
-N011 · For long before a firm goes bankrupt, it begins to cost. Customers stay away. The dealer wants cash. The bank wants more interest. One sells machines in a hurry.
+N011 · Because long before a firm goes bankrupt, the distress already costs money. Customers stay away. The dealer wants cash. The bank wants more interest. One sells machines in a hurry.
 > 2 C: "COSTS OF FINANCIAL DISTRESS: lost customers · tighter credit · higher interest · FIRE SALES"
 
 N012 · So a calm firm may borrow more?
@@ -92,7 +92,7 @@ N023 · What's left over must be put into the sum. There are two ways, and one m
 N024 · The safe rate, and something on top for the risk. The bigger the risk, the higher the rate, the smaller the value today. This is the risk-adjusted discount rate.
 > 4 C: "RISK-ADJUSTED DISCOUNT RATE (RADR) = Rf + RISK PREMIUM"
 
-N025 · Dattatreya likes to take it apart into three pieces. Six per cent for safe money. Eight more, because it's a firm like Varada. That's its usual fourteen. And two point four more, because the pumps are wilder than the tools.
+N025 · Dattatreya likes to take it apart into three pieces. Six per cent for safe money. Eight more, because it's a firm like Varada. That's its usual fourteen. And two point four more, because the pumps are wilder than the tools. What is the total rate?
 > 4 C: "k = Rf + n + dk = 6 + 8 + 2.4 = ?" · H: 6 s
 
 N026 · Sixteen point four. You know this number.
@@ -107,7 +107,7 @@ N028 · Yes. If the project is safer than the firm itself.
 N029 · Now one from the exam. The safe rate is seven, the premium five. A thousand lakh goes out, and three hundred fifty comes in each year, for four years. What's the rate?
 > 4 C: "Rf 7% + premium 5% = ? · outlay 1,000 · 350 a year × 4" · H: 5 s
 
-N030 · Twelve. One rupee a year for four years is worth three point zero three seven three at twelve per cent. So?
+N030 · Twelve. One rupee a year for four years is worth three point zero three seven three at twelve per cent. So what is the net present value?
 > 4 C: "350 × 3.0373 − 1,000 = ?" · H: 16 s
 
 N031 · Sixty-three. Take it.
@@ -176,7 +176,7 @@ N049 · And now Shailaja wants to be especially careful. She makes the cash smal
 N050 · No. That punishes the same risk twice, and a good project dies of it.
 > 6 C: "✗ DOUBLE COUNTING: good projects rejected"
 
-N051 · Either above the line or below it. There's a third way too, simply to take the lowest guess of all the experts. Also a way of its own. Never mix.
+N051 · Either in the cash flow above the line, or in the rate below it. There's a third way too, simply to take the lowest guess of all the experts. Also a way of its own. Never mix.
 > 6 C: "CASH (α, or CONSERVATIVE estimates) OR RATE (RADR) · only ONE"
 
 N052 · Which one is finer in theory?
@@ -185,7 +185,7 @@ N052 · Which one is finer in theory?
 N053 · The certainty equivalent. It keeps time and risk apart. But who can say whether it's zero point eight or zero point seven? That's why in practice most people take the rate.
 > 6 C: "CERTAINTY EQUIVALENT: time (Rf) separate from risk (α) · weakness: α is SUBJECTIVE → RADR more used"
 
-N054 · Both can even come out the same. One divides one plus the safe rate by one plus the high rate. Safe rate five, high rate twenty. What coefficient fits for the first year?
+N054 · Both can even come out the same. You divide one plus the safe rate by one plus the high rate. Safe rate five, high rate twenty. What coefficient fits for the first year?
 > 6 C: "α = ( 1.05 ÷ 1.20 ) = ?" · H: 11 s
 
 N055 · Zero point eight seven five. For the second year one multiplies it by itself.
@@ -203,7 +203,7 @@ N057 · A new drill for twenty thousand rupees. What do they look at?
 N058 · Only at the payback. For a whole factory they take several methods together.
 > 7 C: "small: PAYBACK · large: NPV + IRR + SENSITIVITY + RADR"
 
-N059 · And which mistakes do clever people make again and again? They take the profit for cash. They count in what was spent long ago. They forget the stock that must lie in the store.
+N059 · And which mistakes do clever people make again and again? They take the profit for cash. They count in sunk costs that were spent long ago. They forget working capital, like the stock that must sit in the store.
 > 7 C: "MISTAKES: profit ≠ CASH · SUNK costs counted · OPPORTUNITY cost and WORKING CAPITAL forgotten"
 
 N060 · A big group has a quiet cement works and a wild software house. For both it takes the same rate, the average one. What goes wrong?
@@ -296,7 +296,7 @@ N086 · Post-audit.
 
 ## Above the line, below the line
 
-N087 · Look away from the screen. Two ways to put risk into the sum. What does each change, and at which rate?
+N087 · Now without the board. Two ways to put risk into the sum. What does each change, and at which rate?
 > 10 C: "RADR: ? · certainty equivalent: ?" · H: 12 s
 
 N088 · One changes the rate, and takes the cash as it is. The other makes the cash smaller, and takes the safe rate. Never both.

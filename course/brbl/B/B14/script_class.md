@@ -17,7 +17,7 @@ N001 · Look, says Jacinta. Here it says, sent. Eleven past two. And the ice man
 N002 · With a cheque one could at least have looked under the table.
 > 1 S: a phone showing a payment as sent
 
-N003 · Between two telephones lies a machine that nobody at the harbour has ever seen. And of course there's an Act for it. It's young, it is short, and it asks above all, who may run such a machine at all?
+N003 · Between two telephones lies a machine that nobody at the harbour has ever seen. And of course there's an Act for it, the Payment and Settlement Systems Act. It's young, it is short, and it asks above all, who may run such a machine at all?
 > 1 C: "PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
 
@@ -26,16 +26,16 @@ N003 · Between two telephones lies a machine that nobody at the harbour has eve
 N004 · Four of the old questions want only a year. So this at once. The President signed the Act in December two thousand seven. And it began to work on the twelfth of August two thousand eight.
 > 2 C: "ENACTED: 20 DECEMBER 2007 · IN FORCE: 12 AUGUST 2008"
 
-N005 · Enacted, two thousand seven. In force?
-> 2 C: "In force from?" · H: 5 s
+N005 · A paper offers four dates. December two thousand seven. April two thousand eight. August two thousand eight. January two thousand nine. From which of them on did the Act apply?
+> 1 C: "PSS Act applies from? Dec 2007 · Apr 2008 · Aug 2008 · Jan 2009" · H: 6 s
 
-N006 · The twelfth of August two thousand eight.
-> 2 C: "12 AUGUST 2008"
+N006 · August two thousand eight, the twelfth. December was only the signature.
+> 1 C: "ENACTED 20 December 2007 · IN FORCE 12 AUGUST 2008"
 
 N007 · What is a payment system? Everything that brings money from one who pays to one who gets it. With clearing, payment, or settlement.
 > 2 C: "PAYMENT SYSTEM: between PAYER and BENEFICIARY · CLEARING, PAYMENT or SETTLEMENT service"
 
-N008 · And the stock exchange in Mumbai? Money flows there too, every second.
+N008 · And the stock exchange in Mumbai, where money flows every second: does this Act cover it?
 > 2 C: "STOCK EXCHANGE = payment system under this Act?" · H: 5 s
 
 N009 · No. It is expressly left out.
@@ -89,7 +89,7 @@ N023 · Jacinta used the second kind. So her money lies in the pot, and waits.
 N024 · And the Act has a word for all of this together. Electronic funds transfer. Whether by card, by telephone, on the internet or at the machine.
 > 3 C: "ELECTRONIC FUNDS TRANSFER: instruction to a BANK by electronic means · card, ATM, internet, telephone, direct debit or credit"
 
-N025 · Who runs the machine is called the system provider. Who hangs on to it, for example our bank, is a system participant.
+N025 · Who runs the machine is called the system provider. Whoever connects to it, for example our bank, is a system participant.
 > 3 C: "SYSTEM PROVIDER: operates it · SYSTEM PARTICIPANT: takes part (the provider counts too)"
 
 
@@ -110,7 +110,7 @@ N029 · The RBI.
 N030 · Against this there's somebody who sits down in the middle. To each seller he is the buyer. To each buyer he is the seller. If one falls, he pays.
 > 4 C: "CENTRAL COUNTERPARTY (CCP): buyer to every seller, seller to every buyer · by NOVATION"
 
-N031 · A big notebook in which one only writes down who has made which bet with whom is something quite different. It pays nothing. It only remembers.
+N031 · A trade repository is something quite different, a big notebook in which one only writes down who has made which bet with whom. It pays nothing. It only remembers.
 > 4 C: "TRADE REPOSITORY: collects, stores and disseminates DATA on derivatives and financial transactions"
 
 N032 · Bets, you say? Contracts about tomorrow, whose value hangs on something else, on interest, on a currency, on a share price. What are they called?
@@ -131,7 +131,7 @@ N036 · And so that everybody in this notebook is written correctly, each firm g
 
 ## Six chairs
 
-N037 · Who watches over all these machines? The RBI. But inside it there's a table of its own, and this table was changed in May twenty twenty-five.
+N037 · Who watches over all these machines? The RBI. But inside it there's a board of its own. It was changed in May twenty twenty-five, and since then it is called the Payments Regulatory Board.
 > 5 C: "Since 9 MAY 2025: PAYMENTS REGULATORY BOARD (PRB)"
 
 N038 · Before that there was a board with five people, all from the RBI. Its short name was B-P-S-S. Old books still swear by it.
@@ -140,13 +140,13 @@ N038 · Before that there was a board with five people, all from the RBI. Its sh
 N039 · Now there are six chairs. Three for the RBI. The Governor in the chair, then the deputy governor and the executive director for payments.
 > 5 C: "3 from RBI: GOVERNOR (chair) · DEPUTY GOVERNOR · EXECUTIVE DIRECTOR in charge of payments"
 
-N040 · And three whom the Central Government sends.
-> 5 C: "3 nominated by the CENTRAL GOVERNMENT"
+N040 · And three whom the Central Government sends. The secretary for financial services, the secretary of the ministry for information technology, and one expert.
+> 5 C: "3 nominated by the CENTRAL GOVERNMENT: Secretary DFS · Secretary MeitY · 1 expert"
 
-N041 · Six chairs. How many of them are for the RBI?
-> 5 C: "PRB: members? RBI? Government?" · H: 6 s
+N041 · Six chairs. The deputy governor, the secretary of the technology ministry, the executive director. Who of them was sent by the Government?
+> 5 C: "Deputy Governor · Secretary MeitY · Executive Director → Government's nominee?" · H: 6 s
 
-N042 · Three and three.
+N042 · The secretary. The other two are from the RBI. Three and three.
 > 5 C: "6 = 3 + 3"
 
 
@@ -158,17 +158,17 @@ N043 · At this moment a young man with a laptop comes in. His name is Solomon, 
 N044 · Only if the RBI has authorised him. Without that, nobody but the RBI itself may start a payment system.
 > 6 C: "s. 4: no payment system without RBI'S AUTHORISATION"
 
-N045 · There are a few exceptions. The mother company pays its daughter. Or somebody collects as an agent for the one who gets the money.
+N045 · There are a few exceptions. A parent company pays its subsidiary. Or somebody collects as an agent for the one who gets the money.
 > 6 C: "EXEMPT: payments within a GROUP · duly appointed AGENT OF THE PAYEE · notified exemptions"
 
 N046 · Then he fills in form A, and pays ten thousand rupees, plus tax. And the RBI tries to answer within six months.
 > 6 C: "FORM A · fee ₹10,000 + GST · RBI aims to decide in 6 MONTHS"
 
-N047 · If somebody wants to run a clearing house for cheques, it takes something else as well. How much of it must belong to public sector banks?
-> 6 C: "RETAIL CLEARING HOUSE company: public sector banks hold at least?" · H: 5 s
+N047 · If somebody wants to run a clearing house for cheques, it takes something else as well. At least fifty-one per cent of it must belong to public sector banks. Two private banks want to open one, with thirty per cent from the State Bank. Allowed?
+> 6 C: "RETAIL CLEARING HOUSE company: PUBLIC SECTOR BANKS ≥ 51% · here 30% → ?" · H: 6 s
 
-N048 · Fifty-one per cent.
-> 6 C: "51%"
+N048 · No. Fifty-one is missing.
+> 6 C: "✗ 51% needed"
 
 N049 · And if the RBI says no to Solomon? It must give him its reasons in writing before, and hear him.
 > 6 C: "REFUSAL: written NOTICE with reasons + HEARING first"
@@ -260,7 +260,7 @@ N075 · No.
 
 ## From one phone to the other
 
-N076 · Look away from the screen. What are the four words with money in the middle? One by one, pot, the man between, the notebook.
+N076 · Turn the phone face down. What are the four words with money in the middle? One by one, pot, the man between, the notebook.
 > 9 C: "One by one · pot · in the middle · notebook = ?" · H: 12 s
 
 N077 · Gross settlement, netting, central counterparty, trade repository.

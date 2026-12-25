@@ -1,6 +1,6 @@
-# B18 · "Which Loan Does This Money Go To? Appropriation and Assignment" · CLASS EDITION (r1, with cue sheet)
+# B18 · "Which Loan Does This Money Go To? Appropriation and Assignment" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 (r2), their points mended
 - Syllabus: B6.1, B6.2 — Appropriation of payments; assignment of actionable claims.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Lobo (net mender, he); see `story_B.md`. Case: Shiroor Toll Bank, Shiroor (Kusuma, Rafiq).
@@ -71,7 +71,7 @@ N017 · Two loans, ten thousand and five thousand, both due. He pays eight thous
 N018 · The bank. If it wants, five for the small one, and three for the big one. And if he pays twenty-eight thousand?
 > 3 C: "CREDITOR · e.g. 5,000 + 3,000 · pays ₹28,000?" · H: 7 s
 
-N019 · Then both are paid, and thirteen thousand are left over for him.
+N019 · Then both are paid, and thirteen thousand is left over for him.
 > 3 B: "28,000 − 15,000 = ₹13,000 left"
 
 
@@ -137,7 +137,7 @@ N037 · No, and it's a favourite trap. A deposit isn't a thing. It's a debt that
 
 ## To make it over
 
-N038 · To make over such a claim to somebody else is to assign it. Section one hundred thirty. How? With a handshake?
+N038 · To transfer such a claim to somebody else is to assign it. Section one hundred thirty. How? With a handshake?
 > 6 C: "ASSIGNMENT, s. 130 TRANSFER OF PROPERTY ACT: how?" · H: 5 s
 
 N039 · No. In writing, and signed by the one who gives it.
@@ -185,7 +185,7 @@ N051 · And then there's a policy with a curious name. A firm insures the life o
 N052 · An employee, or somebody who is otherwise tied to the business. The firm pays, and the firm gets the money.
 > 7 C: "Life of an EMPLOYEE or a person CONNECTED WITH THE BUSINESS"
 
-N053 · And tax? Usually money from a life insurance is free of tax. Here?
+N053 · And tax? Usually money from a life insurance policy is free of tax. Here?
 > 7 C: "Keyman payout tax-free?" · H: 5 s
 
 N054 · No. Here it isn't.
@@ -209,7 +209,7 @@ N058 · Question two. He pays fifteen thousand without a word, and Kusuma, the o
 N059 · Yes. It was her choice.
 > 8 C: "✓ s. 60"
 
-N060 · Question three. Suppose she had chosen nothing either. Where do the fifteen thousand go?
+N060 · Question three. Suppose she had chosen nothing either. Where does the fifteen thousand go?
 > 8 C: "3. Nobody chooses → 15,000 goes to?" · H: 11 s
 
 N061 · January completely, eight. And seven to March.
@@ -272,7 +272,7 @@ N078 · The Insurance Act, section thirty-eight.
 
 ## Three in a queue
 
-N079 · Look away from the screen. The three in the queue, and then the two things that make an assignment safe.
+N079 · Look out of the window for a minute. The three in the queue, and then the two things that make an assignment safe.
 > 10 C: "Queue of 3 · assignment: 2 things" · H: 12 s
 
 N080 · Debtor, creditor, calendar. A signed paper, and a letter to the one who must pay.

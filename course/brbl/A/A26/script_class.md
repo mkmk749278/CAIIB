@@ -1,6 +1,6 @@
-# A26 · "The Red Book Upstairs: How the Banks Were Reformed" · CLASS EDITION (r1, with cue sheet)
+# A26 · "The Red Book Upstairs: How the Banks Were Reformed" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 (r2), their points mended
 - Syllabus: A7.1 to A7.5 — Reforms: banking sector, prudential, monetary policy, financial markets, foreign exchange.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija, old Seetharam, who kept the books); see `story_A.md`. Case: Kanva Bank, Channapatna (Rajalakshmi, Imtiaz).
@@ -23,7 +23,7 @@ N003 · Of a hundred rupees that came in, we had to put away more than half. Int
 N004 · Then the country nearly ran out of foreign money. And after that everything was changed. Banks, loans, the interest of the RBI, the markets, and foreign exchange. These are our five stops today.
 > 1 C: "Reforms: 1. BANKS · 2. PRUDENTIAL rules and pricing · 3. MONETARY POLICY · 4. MARKETS · 5. FOREIGN EXCHANGE"
 
-N005 · In the exam somebody asked, which fields were reformed after nineteen ninety-one? Four of these stood there as options, and the answer was all of them.
+N005 · In the exam somebody asked, which fields were reformed after nineteen ninety-one? Four of these appeared as options, and the answer was all of them.
 > 1 C: "Monetary policy, banking, forex, capital market → ALL reformed"
 
 
@@ -35,10 +35,10 @@ N006 · The first report came in nineteen ninety-one. Its chairman was M. Narasi
 N007 · What did it want? Let the banks breathe. Less money locked up, less interest from above. But also, count bad loans honestly, and keep capital for them.
 > 2 C: "I: CRR, SLR down · interest rates freed · capital adequacy, income recognition, provisions · disclosure"
 
-N008 · Before that, the safe paper alone was over thirty-seven of a hundred rupees. By nineteen ninety-eight it was twenty-five. The cash at the RBI fell from sixteen and a half to nine and three quarters.
+N008 · Before that, the safe paper alone, the S-L-R, was over thirty-seven of a hundred rupees. By nineteen ninety-eight it was twenty-five. The cash at the RBI, the C-R-R, fell from sixteen and a half to nine and three quarters.
 > 2 C: "SLR 37.4% → 25% · CRR 16.5% → 9.75% (by 1998)"
 
-N009 · And it wanted courts just for bad loans, the debt recovery tribunals. And somebody who buys bad loans from the banks. And within the RBI a Board which only supervises, the Board for Financial Supervision.
+N009 · And it wanted courts just for bad loans, the debt recovery tribunals. And asset reconstruction companies, that buy bad loans from the banks. And within the RBI a Board which only supervises, the Board for Financial Supervision.
 > 2 C: "I: DEBT RECOVERY TRIBUNALS · ASSET RECONSTRUCTION FUND · then: BOARD FOR FINANCIAL SUPERVISION (BFS)"
 
 N010 · Seven years later the same man was asked again. The second report, nineteen ninety-eight. It is called the Committee on Banking Sector Reforms.
@@ -80,7 +80,7 @@ N020 · In two thousand three the prime lending rate. In twenty ten the base rat
 N021 · With each step the customer could see a bit more. That's the common thread.
 > 3 C: "Each step: more transparent"
 
-N022 · M-C-L-R, base rate, external benchmark, prime lending rate. Put them in order.
+N022 · M-C-L-R, base rate, external benchmark, prime lending rate. In which order did they come?
 > 3 C: "MCLR · base rate · EBLR · BPLR → order?" · H: 10 s
 
 N023 · Prime lending rate, base rate, M-C-L-R, external benchmark.
@@ -128,7 +128,7 @@ N035 · Those from outside come for four years, and only once. They must be unde
 N036 · Who suggests them? A search committee under the Cabinet Secretary. In the options you'll see the Finance Minister. He isn't the one.
 > 4 C: "SEARCH COMMITTEE: chair CABINET SECRETARY (✗ Finance Minister)"
 
-N037 · They must meet at least four times a year. Four of the six must be there. And if it stands three to three, the Governor's vote counts twice.
+N037 · They must meet at least four times a year. Four of the six must be there. And if it stands three to three, the Governor has a second vote, the casting vote.
 > 4 C: "At least 4 MEETINGS a year · QUORUM 4 · tie: Governor has a CASTING VOTE"
 
 N038 · What they said comes out in writing on the fourteenth day. And every six months a report on prices.
@@ -138,7 +138,7 @@ N039 · Around the repo rate there is a corridor. A quarter per cent below, bank
 > 4 C: "CORRIDOR: SDF = repo − 0.25% (floor) · REPO · MSF = repo + 0.25% (ceiling)"
 
 N040 · How many members, how many must be there, and how many quarters in a row are a failure?
-> 4 C: "MPC: members? · quorum? · failure after?" · H: 8 s
+> 4 C: "MPC: members? · quorum? · failure after?" · H: 11 s
 
 N041 · Six, four, three.
 > 4 C: "6 · 4 · 3 quarters"
@@ -203,7 +203,7 @@ N058 · And the fourth step was the new law, FEMA. Now with the word management 
 N059 · And jail? A mistake with dollars is now a civil matter. You pay. At most three times the sum. If you can't say the sum, two lakh. And for each day that it goes on, five thousand.
 > 6 C: "FEMA s. 13: CIVIL penalty: up to 3 × the sum · if not quantifiable ₹2 lakh · + ₹5,000 per day"
 
-N060 · Two men have worked on whether capital may flow freely as well. Both reports are called Tarapore. And the answer until today is, step by step, not entirely.
+N060 · Two committees have worked on whether capital may flow freely as well. Both reports are called Tarapore. And the answer until today is, step by step, not entirely.
 > 6 C: "TARAPORE Committees I, II: CAPITAL ACCOUNT: step by step, NOT fully convertible"
 
 N061 · You need permission to deal in dollars. From whom, the RBI or SEBI?
@@ -218,19 +218,19 @@ N062 · From the RBI.
 N063 · Five marks from the town of the wooden toys. Rajalakshmi of the Kanva Bank is to give a talk for new officers, and Imtiaz has prepared the slides. She finds five sentences on them.
 > 7 C: "Case · Kanva Bank, Channapatna · Rajalakshmi · Imtiaz's slides · find what is wrong"
 
-N064 · One. Narasimham, in nineteen ninety-eight, wanted weak banks to be merged with strong ones.
+N064 · One. Narasimham, in nineteen ninety-eight, wanted weak banks to be merged with strong ones. Right or wrong?
 > 7 C: "1. Narasimham II: merge weak with strong?" · H: 6 s
 
 N065 · Wrong. Only strong with strong.
 > 7 C: "✗ strong with strong"
 
-N066 · Two. The target for prices is fixed by the RBI every five years.
+N066 · Two. The target for prices is fixed by the RBI every five years. Right or wrong?
 > 7 C: "2. Inflation target: fixed by RBI?" · H: 6 s
 
 N067 · Wrong. By the Central Government, together with the RBI.
 > 7 C: "✗ Central Government, in consultation with RBI"
 
-N068 · Three. In the last three quarters, prices rose by six point four, six point two, and five point nine. So the RBI has failed.
+N068 · Three. In the last three quarters, prices rose by six point four, six point two, and five point nine. So the RBI has failed. Right or wrong?
 > 7 C: "3. 6.4% · 6.2% · 5.9% → failure?" · H: 9 s
 
 N069 · No. The third is inside again. It must be three in a row.
@@ -242,7 +242,7 @@ N070 · Four. An exporter has made a mistake with eighteen lakh rupees. He pays 
 N071 · Three times. Fifty-four lakh.
 > 7 B: "3 × ₹18 lakh = ₹54 lakh"
 
-N072 · Five. The RBI may buy new Government bonds directly at the auction, if nobody else wants them.
+N072 · Five. The RBI may buy new Government bonds directly at the auction, if nobody else wants them. Right or wrong?
 > 7 C: "5. RBI buys in the primary auction?" · H: 6 s
 
 N073 · Not since April two thousand six.
@@ -266,7 +266,7 @@ N077 · Two. The benchmark of twenty sixteen?
 N078 · M-C-L-R.
 > 8 C: "MCLR"
 
-N079 · Three. How long does an outside member of the committee stay?
+N079 · Three. How long does an outside member of the Monetary Policy Committee stay?
 > 8 C: "Q3. MPC external member: term?" · H: 5 s
 
 N080 · Four years.
@@ -293,7 +293,7 @@ N086 · FEMA.
 
 ## The five stops, with eyes closed
 
-N087 · Look away from the screen. Five stops, what were they?
+N087 · Nothing in front of you now. Five stops, what were they?
 > 9 C: "5 fields of reform?" · H: 9 s
 
 N088 · The banks, the strict figures, the interest rate, the markets, and foreign exchange.

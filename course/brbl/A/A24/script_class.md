@@ -1,6 +1,6 @@
-# A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (r1, with cue sheet)
+# A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (63) and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A6.1 to A6.5 — NBFCs: who regulates them, their role, registration, scale-based regulation, important points.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur, which was a finance company before it was a bank (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Savandurga Finance, Magadi (Pankaja, Shivaprasad).
@@ -80,7 +80,7 @@ N019 · No. Both must be above fifty.
 N020 · Whoever is one needs a certificate. From whom, and under which law? This came three times. From the RBI, under section forty-five I-A of the RBI Act. Not the Banking Regulation Act.
 > 4 C: "CERTIFICATE OF REGISTRATION from RBI · s. 45-IA, RBI ACT, 1934 (✗ Banking Regulation Act)"
 
-N021 · And the RBI can take it away again. If the company stops its business, breaks the conditions, or hides its books. Then it may complain within thirty days to the Central Government.
+N021 · And the RBI can take it away again. If the company stops its business, breaks the conditions, or hides its books. Then it may appeal within thirty days to the Central Government.
 > 4 C: "Cancelled by RBI, after a hearing · APPEAL: CENTRAL GOVERNMENT, 30 DAYS"
 
 N022 · There is a new exception, and it came up already. Some companies only move the money of one family. They take no money from the public, and they have no customers. If their group stays below one thousand crore, they need no certificate.
@@ -104,7 +104,7 @@ N026 · How much of its own money must a finance company have? We call it net ow
 N027 · There are three steps. Ten crore for the usual ones, those who lend, the micro lenders, and those who buy bills.
 > 5 C: "₹10 CRORE: NBFC-ICC (investment and credit) · NBFC-MFI (micro finance) · NBFC-FACTOR"
 
-N028 · Older companies get time for it, until the thirty-first of March twenty twenty-seven. A lender had to have five crore in twenty twenty-five already, the other two seven.
+N028 · Older companies get time for it, until the thirty-first of March twenty twenty-seven. On the way there, the ordinary lender had to reach five crore by twenty twenty-five already, the micro lender and the factor seven.
 > 5 C: "Existing companies: by 31 March 2025: ICC ₹5 cr, MFI and Factor ₹7 cr · by 31 MARCH 2027: ₹10 cr"
 
 N029 · Two crore still holds for three small ones. The platform where people lend to people. The account aggregator. And the family company we just had.
@@ -164,7 +164,7 @@ N044 · Why are they allowed to stay below? Because they hardly risk anything of
 N045 · Always on the middle floor, two. The infrastructure debt fund, and the standalone primary dealer, who trades in Government paper.
 > 7 C: "ALWAYS MIDDLE: INFRASTRUCTURE DEBT FUND (IDF) · STANDALONE PRIMARY DEALER (SPD)"
 
-N046 · And three can live on the middle or upper floor, but never on the ground floor. Core investment companies, infrastructure finance companies, housing finance companies.
+N046 · And three can live on the middle or upper floor, but never on the ground floor. Core investment companies, that hold shares in their own group, infrastructure finance companies, housing finance companies.
 > 7 C: "MIDDLE or UPPER, never base: CIC (core investment) · IFC (infrastructure finance) · HFC (housing finance)"
 
 N047 · All others go by their size.
@@ -200,19 +200,19 @@ N055 · Third, the platform. It lends nothing itself, and promises nothing. One 
 N056 · From one lender to one borrower fifty thousand rupees, and for three years at the longest.
 > 8 C: "one lender → one borrower: ₹50,000 · max 36 MONTHS"
 
-N057 · And fourth, the aggregator. With your yes, and only with it, he brings your account data to the one who needs them.
+N057 · And fourth, the aggregator. With your consent, and only with it, he brings your account data to the one who needs them.
 > 8 C: "ACCOUNT AGGREGATOR: shares data only with the customer's CONSENT"
 
 N058 · And the factor, who buys unpaid bills, has his own fifty-fifty. Half of the assets and half of the income must come from factoring.
 > 8 C: "NBFC-FACTOR: at least 50% of assets AND 50% of income from factoring"
 
-N059 · One last number, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches in one computer.
+N059 · One last number, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
 > 8 C: "CORE SYSTEM (CFSS, like CBS): middle and upper layer, 10 OR MORE branches · by 30 September 2025"
 
-N060 · How many branches, before it is a must? And how much may a family earn for a micro loan?
-> 8 C: "Core system from ? branches · microfinance: income up to ?" · H: 6 s
+N060 · Kanakapura Finance is on the middle floor and has nine branches. In June it opens two more. Does it need the core system then? And how much may a family earn for a micro loan?
+> 8 C: "Core system from ? branches · microfinance: income up to ?" · H: 8 s
 
-N061 · Ten. And three lakh a year.
+N061 · Yes, with eleven it does. And three lakh a year.
 > 8 C: "10 · ₹3 lakh"
 
 
@@ -242,16 +242,16 @@ N068 · Question three. Does it need a core system?
 N069 · Yes. It has more than ten branches.
 > 9 C: "✓ 10 or more"
 
-N070 · Question four. How much own money does Shivaprasad need, and on which floor will he live?
+N070 · Question four. How much net owned fund does Shivaprasad need, and on which floor will he live?
 > 9 C: "4. P2P: net owned fund? · layer?" · H: 7 s
 
 N071 · Two crore. And on the ground floor, for ever.
 > 9 C: "₹2 crore · BASE"
 
-N072 · Question five. Shivaprasad wants to promise the lenders a fixed return.
+N072 · Question five. Shivaprasad wants to promise the lenders a fixed return. May he do that?
 > 9 C: "5. P2P promises a fixed return → ?" · H: 5 s
 
-N073 · He may not. He is only the one in between.
+N073 · He may not. He is only an intermediary connecting lenders and borrowers.
 > 9 C: "✗ no assured return"
 
 
@@ -267,7 +267,7 @@ N076 · Forty-five I-A, RBI Act.
 > 10 C: "s. 45-IA, RBI Act"
 
 N077 · Two. Who watches a Nidhi?
-> 10 C: "Q2. Nidhi → ?" · H: 4 s
+> 10 C: "Q2. Nidhi → ?" · H: 6 s
 
 N078 · The Ministry of Corporate Affairs.
 > 10 C: "MCA"
@@ -299,7 +299,7 @@ N086 · Demand deposits.
 
 ## The house, without the picture
 
-N087 · Look away from the screen. The four floors, from below. Who lives where?
+N087 · Tell it now to somebody who wasn't here. The four floors, from below. Who lives where?
 > 11 C: "4 layers: names? sizes?" · H: 14 s
 
 N088 · Base, below one thousand crore and no deposits. Middle, from one thousand crore, and everybody with deposits. Upper, from one lakh crore. And the top is empty.

@@ -1,0 +1,150 @@
+<title>B17 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B17 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B17/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Four ten-rupee notes + The new child in the family + Before one signs + First way: a higher rate + Second way: a smaller cash flow + Never both + What firms really do + Case: Ballupet Timber Works + Six coins + Above the line, below the line (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Forty rupees lie in Shailaja's palm. The coin still lies on the table, nobody has thrown it. On average it would have brought you fifty, says Tejas. She closes her hand. On average, she says, I don't eat lunch. Fifty perhaps, or forty for sure. For her that's worth the same. Remember this pair. Today it becomes a method, and the examiner likes it very much. Before that, two other questions. What does the pump line do to the rest of the firm? And what can one do so that it doesn't go wrong in the first place? A project never comes alone. It comes into a family. How does the firm's whole profit swing after that? That is the corporate risk. It's also called within-firm risk. It depends on two things. How much the project swings alone. And whether it swings together with the others. Shailaja sells tools. They go well when it rains. If she now builds something that sells well in the dry years, pumps for deep wells, what happens to the swing of the whole firm? It gets smaller. Even if the project alone is rather wild. And if everything rises and falls together, plus one? How much of the swing goes away? None at all. Who trembles most for this risk? Not the shareholder with fifty other shares. But the fitter, who has only this one job. The steel dealer who delivers on credit. And Tejas. Because long before a firm goes bankrupt, the distress already costs money. Customers stay away. The dealer wants cash. The bank wants more interest. One sells machines in a hurry. So a calm firm may borrow more? Yes. More. Now to what one can do. Avoid all risk? Then one would also have no profit. But one can give parts of it to others. The builder of the hall might ask for more later, a cost overrun. So one signs a price that doesn't change. The copper gets costlier, the dollar rises. Against that there are forwards, futures, options and swaps. A forward fixes both sides, also the good one. And which one leaves you the good side? The option. For that it costs a premium. Fire, a ship that sinks, a government that takes the factory away. For that one pays an insurer. Can Shailaja insure herself against farmers simply not liking the pump? No. That she must carry herself. But she can take it in small steps. First one hall, then the second. Or she takes a partner who pays half. And whoever does something risky should owe little, and have some cash in the drawer. What's left over must be put into the sum. There are two ways, and one may only take one of them. The first turns at the rate. The safe rate, and something on top for the risk. The bigger the risk, the higher the rate, the smaller the value today. This is the risk-adjusted discount rate. Dattatreya likes to take it apart into three pieces. Six per cent for safe money. Eight more, because it's a firm like Varada. That's its usual fourteen. And two point four more, because the pumps are wilder than the tools. What is the total rate? Sixteen point four. You know this number. Can the third piece also be negative? Yes. If the project is safer than the firm itself. Now one from the exam. The safe rate is seven, the premium five. A thousand lakh goes out, and three hundred fifty comes in each year, for four years. What's the rate? Twelve. One rupee a year for four years is worth three point zero three seven three at twelve per cent. So what is the net present value? Sixty-three. Take it. Some papers don't add but multiply. Safe rate six, premium eight. One point zero six, times one point zero eight. Fourteen point four eight. Instead of fourteen. If both are among the answers, look at the formula in the question. Two projects, the same expected cash. One has clearly more market risk. What do you change? I take a higher rate for that one. The second way turns at the cash. And here are the forty rupees again. Fifty expected, forty for sure. Forty divided by fifty? Zero point eight. This is the certainty equivalent coefficient. It makes a sure rupee out of an unsure one. One asks for it again and again like this. What's this coefficient good for? It turns a risky cash flow into a safe one. The further away the year is, the less sure one is. How does the number go then, from year to year? It gets smaller. And if the cash has been made safe already, at which rate does one discount it? At the safe rate. Never at the high one. That's the trap in this topic. So let's calculate. A hundred each year, for three years. Coefficients zero point nine, zero point eight, zero point seven. The safe rate ten, to keep it easy. First the sure amounts. Ninety divided by one point one. Eighty by one point two one. Seventy by one point three three one. Together? Two hundred point five. If it costs a hundred and eighty, twenty are left. If a question says, you are now one hundred per cent sure of what you get, which method is meant? Certainty equivalent. And now Shailaja wants to be especially careful. She makes the cash smaller and takes the high rate as well. Good? No. That punishes the same risk twice, and a good project dies of it. Either in the cash flow above the line, or in the rate below it. There's a third way too, simply to take the lowest guess of all the experts. Also a way of its own. Never mix. Which one is finer in theory? The certainty equivalent. It keeps time and risk apart. But who can say whether it's zero point eight or zero point seven? That's why in practice most people take the rate. Both can even come out the same. You divide one plus the safe rate by one plus the high rate. Safe rate five, high rate twenty. What coefficient fits for the first year? Zero point eight seven five. For the second year one multiplies it by itself. Now look into the real offices. Hillier's formula? Ten thousand trials on a computer? Seldom. They want their money back fast. They guess a bit low. They look at what happens if the price falls. A new drill for twenty thousand rupees. What do they look at? Only at the payback. For a whole factory they take several methods together. And which mistakes do clever people make again and again? They take the profit for cash. They count in sunk costs that were spent long ago. They forget working capital, like the stock that must sit in the store. A big group has a quiet cement works and a wild software house. For both it takes the same rate, the average one. What goes wrong? Good quiet projects are thrown out. And bad wild ones are let in. And two years after it's built, somebody should lay the old sheet next to the real figures. That is called a post-audit. It doesn't bring any money back. But next time one guesses better. Five marks from the forest. Shobhana wants to buy a saw for a hundred and fifty lakh. It brings a hundred lakh in each of two years. Question one. Coefficients zero point nine nine and zero point eight four seven. The sure amounts? Ninety-nine, and eighty-four point seven. Question two. Worth today, at ten per cent? A hundred and sixty. Question three. Does she buy it? Yes. Ten lakh are left. Question four. Derek would like to discount the sure amounts at sixteen per cent. Why not? Because then the risk is counted twice. Question five. The safe rate six, normal business risk seven, and the saw is safer than the firm by one. The rate? Twelve. Six throws of the coin. One. The coefficient lies between which two numbers? Zero and one. Two. Certainty equivalent. Which rate? The safe one. Three. Expected hundred, sure seventy. The coefficient? Zero point seven. Four. Safe rate ten, premium ten, multiplied. Twenty-one per cent. Five. A price that the builder may not change moves which risk to him? The cost overrun. Six. Comparing the plan with what really happened? Post-audit. Now without the board. Two ways to put risk into the sum. What does each change, and at which rate? One changes the rate, and takes the cash as it is. The other makes the cash smaller, and takes the safe rate. Never both. Ask somebody at home. A hundred, or nothing, by a coin. What sure sum would they take instead? Then, says Shailaja, I'll build it. She says it quite quietly, and everybody at the table hears it. Dattatreya writes the date next to it. And Tejas already has the next question. These pumps for small wells, he says. How many do you have to sell each year, so that you lose nothing?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

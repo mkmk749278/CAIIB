@@ -32,7 +32,7 @@ N005 · Then came the Foreign Exchange Management Act. FEMA. Listen to the middl
 N006 · It is called nineteen ninety-nine. But when did it begin? The first of June two thousand.
 > 2 C: "Passed December 1999 · IN FORCE: 1 JUNE 2000"
 
-N007 · And what does it want? Trade and payments with abroad should become easier, and the market for foreign money should grow in good order.
+N007 · And what does it want? Trade and payments with other countries should become easier, and the foreign exchange market should grow in good order.
 > 2 C: "AIM: facilitate EXTERNAL TRADE and PAYMENTS · orderly foreign exchange market"
 
 N008 · How far does it reach? A Mumbai company has an office in Dubai. Does an Indian Act hold there?
@@ -83,7 +83,7 @@ N020 · Now the cousin. Who's a person resident in India? First one counts days.
 N021 · Each word there is a trap. More than. So exactly one hundred eighty-two, is that enough?
 > 4 C: "Exactly 182 days → enough?" · H: 5 s
 
-N022 · No. From one hundred eighty-three on.
+N022 · No. One hundred eighty-three days or more.
 > 4 C: "✗ needs 183 or more"
 
 N023 · And in the year before. Not in this one.
@@ -104,13 +104,13 @@ N027 · Resident outside India. The days don't save him.
 N028 · It works the other way too. Somebody comes to India. If he comes for a job, a business, or for an uncertain time, he may be resident. If he only visits his aunt, or studies for a fixed time, not.
 > 4 C: "Came to India: for employment, business, uncertain stay → can be resident · for anything else → not"
 
-N029 · And the tax office? It has another count, and the exam puts the two side by side. The tax office looks at the running year. A hundred and eighty-two days, or sixty, if there were three hundred sixty-five in the four years before.
+N029 · And the tax office? It has another count, and the exam puts the two side by side. The tax office looks at the current year. A hundred and eighty-two days, or sixty, if there were three hundred sixty-five in the four years before.
 > 4 C: "INCOME-TAX ACT, 2025, s. 6: CURRENT tax year · 182+ days, OR 60+ days with 365+ in the 4 years before"
 
 N030 · FEMA, which year? Tax, which year?
 > 4 C: "FEMA: which year? · Income tax: which year?" · H: 6 s
 
-N031 · FEMA the year before, and the intention. Tax the running year, only days.
+N031 · FEMA the year before, and the intention. Tax looks at the current year, only days.
 > 4 C: "FEMA: PRECEDING year + INTENTION || TAX: CURRENT year, days"
 
 
@@ -275,7 +275,7 @@ N079 · An authorised person.
 
 ## Two questions for each customer
 
-N080 · Look away from the screen. Two questions, and how do you answer them?
+N080 · Nothing in front of you now. Two questions, and how do you answer them?
 > 10 C: "WHO? → ? · WHAT? → ?" · H: 12 s
 
 N081 · Who, by days in the preceding year, and by intention. What, by whether an asset or a debt stays behind.
@@ -287,5 +287,5 @@ N082 · Think of a relative who works abroad. What is he under FEMA, and since w
 N083 · Alwyn has come himself. He has a new suitcase, and tries hard not to look at the harbour. Your savings account must become another one, says Nikhil quietly.
 > 10 S: a new suitcase at the counter
 
-N084 · And he may send money, asks Jacinta? As much as he likes? Leelavathi takes a list out of the drawer. On it stand things that are forbidden, and lottery tickets are right at the top.
+N084 · And he may send money, asks Jacinta? As much as he likes? Leelavathi takes a list out of the drawer. On it is a list of things that are forbidden, and lottery tickets are right at the top.
 > 10 C: "Next time: what is free, and what needs leave"

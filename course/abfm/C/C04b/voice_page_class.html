@@ -1,0 +1,150 @@
+<title>C04b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C04b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The one who sleeps and the one who doesn't + What's in a rate + The one who sleeps + Somewhere in between + The one who doesn't sleep + The mixture + And how fast does it grow? + Case: Kalasa Tea Boxes + Six bad nights + Twelve (N001–N101)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N101", "text": "How do you sleep, asks Padmini? Akash looks at her. I've lent Kudla ten crore, he says, or rather my bank has. Every month the interest comes. Thank you, I sleep well. And you, Rohini? Rohini laughs. For thirty years, no. There you have the whole class. Whoever sleeps badly wants more. What does money cost? The lender's, the owner's, and the two mixed. This mixture is the most asked sum of the whole module, twenty-five times. In every one of the last exams somebody had it. Why does anyone want more back than they gave? First, for waiting, and because prices rise. That's the safe rate. Second, because it can go wrong. What must a security be like so that one may call it risk-free? Two things. The one who owes pays with certainty. And no coupon comes in between, that one would have to invest again. And it must have the same currency as the cash. Rupee cash, with an American safe rate? No. Rupees with rupees. A sum about this. In India the safe rate is seven per cent. For a risky project one wants thirteen. In America the safe rate is four. With the same premium, what does one want there? Ten. The premium is six, four plus six. And the lowest rate that a firm still accepts for a project is the hurdle rate. For a project like the firm's own business, that's the average cost of its money. Akash's bank takes ten per cent. But Kudla may take the interest off before tax. At twenty-five per cent tax, what does the loan really cost? Seven and a half per cent. The Government carries the rest. And if a firm makes losses, and pays no tax at all? Then it stays ten. Which rate counts, the one on the old paper from five years ago, or the one that lenders would ask today? Today's. The yield to maturity. There's a rough formula for debentures that are paid back. Face value one hundred, interest twelve. After costs only ninety-six came in. Four years, tax twenty-five per cent. Above, the interest after tax, that's nine. And the four rupees that are missing, spread over four years. Together? Ten. Below, the average of a hundred and ninety-six, that's ninety-eight. Ten by ninety-eight? Ten point two per cent. Preference shares. A share pays nine rupees each year, and ninety came in for it. What does it cost the firm? Ten per cent. And now, please, wait a second. Is something taken off here for tax? No. Dividends are paid from what is left after tax. Rohini has no contract that promises her anything. So how do we get to her number? By the safe rate, and a surcharge for how strongly she shakes when the whole market shakes. This is the capital asset pricing model. Safe rate seven and a half. The market premium six. And Kudla shakes exactly like the market, beta one. The cost of equity? Thirteen and a half per cent. Now you, with the trap in it. Safe rate six. The market brings fourteen altogether. Beta one point five. The cost of equity? Eighteen. First fourteen less six, that's eight. Then one and a half times eight. And if the question had said market premium eight? Would one have to take off six once more? No. In the premium it's off already. Kudla isn't listed at all. Where does the beta come from? From the neighbours. One takes theirs without debt, the unlevered beta, and puts Kudla's debt back on. For that, times one plus the debt to equity after tax. Without debt zero point eight. Debt to equity one to three. After tax only three quarters of it count, so a quarter. What does the beta become? One. That's where it came from. More debt, does the beta go up or down? Up. The owner sleeps even worse. One can also get at it from the dividend. Next year's dividend by the price, plus the growth. Next year six rupees, the share costs seventy-five, growth seven per cent. The cost of equity? Eight plus seven. Fifteen. And if one issues new shares, the issue costs something. Four per cent. So only seventy-two come in. And now? Fifteen point three three. New shares cost more than profits that one has kept. Nazeer sees his chance. Then we take the profits that Rohini has left in the firm. They cost nothing. What does Padmini say? They cost as much as other equity. For the owners could have earned it elsewhere. Only one thing. If the question gives a personal tax of the shareholders, some Indian papers take it off. Eighteen per cent, and twenty per cent personal tax? Fourteen point four. Lender seven and a half. Owner thirteen and a half. Akash adds up and halves. Ten and a half. This has a name. Simple average cost of capital. The exam has asked about it three times. What has he forgotten? How much of each there is. The weights. Rohini wants to keep a mix of one quarter loan, three quarters her own money. So? One point eight seven five, and ten point one two five. Twelve per cent. There it is. Weights from the books or from the market? From the market. Shares worth eighty-four crore, debt thirty-six. What are the weights? Seventy and thirty. Now one with three kinds. Equity fifty-five per cent at sixteen. Preference ten per cent at eleven. Debt thirty-five per cent at eight, and that's after tax already. The weighted average? Twelve point seven. And one with tax. Equity sixty-five per cent at fourteen. Debt thirty-five at ten before tax. Tax thirty. The weighted average? Eleven point five five. In one old answer the tax cut stood at the equity instead of the debt. Why is this wrong? Only interest lowers the tax. Dividends don't. And whose tax is it? The firm's, or that of the person who holds the debenture? The firm's. The investor's own tax has no place in it. Now a case the exam likes, with idle cash. A firm has seven hundred of debt at ten per cent, and fifteen hundred of equity at fourteen. It takes idle cash and pays back two hundred of debt. No tax here. What does the money cost now? First the new total, two thousand. Then two and a half, and ten and a half. Thirteen. Three sentences. One. If the cost of debt falls, the weighted average rises. Two. It's the least the firm must earn for lenders and owners together. Three. One discounts the firm's free cash with it. Which are true? Two and three. Last time we said, Kudla grows five per cent for ever. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself. The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it. How fast does it grow? Five per cent. For the shares alone it's the same. How much of the profit stays in, times the return on equity. If sixty per cent stay in, and it earns twenty? Twelve per cent of growth. The part that stays in is written with the letter b. If b is thirty per cent, how much is paid out? Seventy. And if a firm keeps more, and earns just as well on it? What happens to the dividend, and what to the growth? Less dividend. More growth. Five marks from the tea road. Vasudha needs fifty crore for a new hall. Morris is supposed to say what the money costs. Forty per cent debt, sixty per cent equity. Tax thirty per cent. For the debt, the first eight crore cost nine per cent, and the rest eleven and a half. The next dividend is eight rupees, the share costs a hundred, and the dividend grows ten per cent. Question one. How much of it is debt? Twenty crore. Question two. The interest in a year? Two crore ten. Question three. The cost of debt after tax? Seven point three five per cent. Question four. The cost of equity? Eighteen. Question five. And together? Thirteen point seven four per cent. Six questions for people who can't sleep. One. Nine per cent before tax, tax twenty-five. After tax? Six point seven five. Two. Preference dividend. A tax shield? No. Three. Safe seven, premium five, beta one point two. The cost of equity? Thirteen. Four. Half debt at eight after tax, half equity at sixteen. The average? Twelve. Five. What does beta measure? All risk, or only the systematic one? Only the market's risk, which nobody can spread away. Systematic risk. Six. Reinvest half, earn eighteen per cent. Growth? Nine. Tell it now to somebody who wasn't here. Where does the twelve come from? Begin with Akash's ten. Ten less tax, seven and a half. The safe rate and six more, thirteen and a half. One quarter, three quarters. Twelve. Ask somebody what they would want if they had to lend to you. And what they'd want to share in your shop. Rohini has written down the twelve, and beside it, very small, thirteen and a half. So that's what my bad nights are worth, she says. Akash is still sitting there. One thing. If I want only what's left for her, not for me and the bank? Which cash do I take, and which of these rates?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

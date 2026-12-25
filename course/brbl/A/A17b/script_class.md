@@ -1,6 +1,6 @@
-# A17b · "The Car in His Wife's Name: After the Closing" · CLASS EDITION (r1, with cue sheet)
+# A17b · "The Car in His Wife's Name: After the Closing" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 8)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A4.10 (part 2) — Part IIIA: speedy disposal of winding up proceedings.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); Mubina's first job; see `story_A.md`. Case: Devarayanadurga Commercial Bank, Tumakuru (Shailaja, Gurumurthy).
@@ -14,7 +14,7 @@
 N001 · It was a white car with leather seats, and the bank had been closed for five months. The old director drove past the queue every morning. He even waved. I was twenty-four, says Mubina. I wrote down the number.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · When a bank is dead, its money is usually not simply gone. It sits somewhere. With borrowers who now think they needn't pay any more. And sometimes with those who ran the bank.
+N002 · When a bank is dead, its money is usually not simply gone. It sits somewhere. With borrowers who now think they don't need to pay any more. And sometimes with those who ran the bank.
 > 1 S: a white car passing a queue
 
 N003 · This part of the Banking Regulation Act, part three A, is asked less often than the last class, so we go quickly. It was put into the Act later, and it has just one purpose. Faster.
@@ -50,7 +50,7 @@ N010 · Mubina sat in a cellar for weeks and wrote lists. Whoever owes the bank 
 N011 · So keep the two apart. The list of the court cases, three months. The list of the borrowers, six.
 > 3 C: "Pending cases: 3 months · debtors: 6 months"
 
-N012 · What must stand on this list? The fourth schedule tells you. Who he is and where he lives. How much he owes, and at what interest, up to which day. Which papers there are. And what we want from him. And she had to swear that it is true.
+N012 · What details must go on this list? The fourth schedule tells you. Who he is and where he lives. How much he owes, and at what interest, up to which day. Which papers there are. And what we want from him. And she had to swear that it is true.
 > 3 C: "FOURTH SCHEDULE: name, address · amount · interest rate and date · documents · relief claimed · verified by AFFIDAVIT"
 
 N013 · If there is a security, what it is worth. If there is a guarantor, his name too. And if the borrower has died, the names of his heirs.
@@ -95,7 +95,7 @@ N024 · Then there is the public questioning. The liquidator writes in a report 
 N025 · And whoever isn't fit for such a post may be kept away from all companies, for up to five years. Even if it was no fraud, only carelessness.
 > 4 C: "Unfit → BARRED up to 5 YEARS from managing any company, fraud or NOT"
 
-N026 · But I left the bank two years ago, says one of them. That doesn't help him. The law means those of today, and also those of before.
+N026 · But I left the bank two years ago, says one of them. That doesn't help him. The law covers both current directors and past directors.
 > 4 C: "s. 45V: directors, officers, auditors = PAST and PRESENT"
 
 N027 · All of them must help the liquidator, whether they like it or not. And what stands in the books of the bank counts against them, until they prove the opposite.
@@ -125,7 +125,7 @@ N033 · And against the directors, it is even sharper. For contracts, there is n
 N034 · How does the money come in then? With the permission of the High Court, like unpaid land revenue. The liquidator sends a certificate to the Collector, and his people collect it.
 > 5 C: "s. 45T: recovered as ARREARS OF LAND REVENUE: certificate to the COLLECTOR, with leave of the High Court"
 
-N035 · And if somebody doesn't hand over the things, or will not open the door? The Chief Judicial Magistrate helps, and in the big cities the Chief Metropolitan Magistrate.
+N035 · And if somebody refuses to hand over the bank's records or assets, or will not open the door? The Chief Judicial Magistrate helps, and in the big cities the Chief Metropolitan Magistrate.
 > 5 C: "s. 45S: CHIEF METROPOLITAN or CHIEF JUDICIAL MAGISTRATE takes possession of property and books"
 
 N036 · And the RBI keeps an eye on it all. It can ask for papers from the liquidator. If the Government or the court wishes it, it inspects the closed bank too, and both of them get the report.
@@ -203,7 +203,7 @@ N057 · Three. Which schedule says what must stand on the list of the borrowers?
 N058 · In the fourth.
 > 7 C: "Fourth Schedule"
 
-N059 · Four. To whom does the certificate go, if money is collected like land tax?
+N059 · Four. To whom does the certificate go, if money is collected like unpaid land revenue?
 > 7 C: "Q4. Land revenue certificate → to?" · H: 4 s
 
 N060 · To the Collector.
@@ -218,8 +218,8 @@ N062 · They count as true, until he shows the contrary.
 
 ## Three lists in your head
 
-N063 · Look away from the screen. Three schedules of this Act you know now. The third, the fourth, the fifth. What is each for?
-> 8 C: "Third? · Fourth? · Fifth?" · H: 10 s
+N063 · Turn the phone face down. Three schedules of this Act you know now. The third, the fourth, the fifth. What is each for?
+> 8 C: "Third? · Fourth? · Fifth?" · H: 14 s
 
 N064 · The third for the balance sheet, the fourth for the list of debtors, the fifth for the compensation.
 > 8 C: "3: accounts · 4: debtors · 5: compensation"

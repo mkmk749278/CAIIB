@@ -242,7 +242,7 @@ N069 · Twenty.
 
 ## Two masters, once more
 
-N070 · Look away from the screen. The two masters of Mrs. Pai. Who are they, and what does each look after?
+N070 · Suppose the light goes out, and the screen is black. The two masters of Mrs. Pai. Who are they, and what does each look after?
 > 9 C: "Master 1? · Master 2?" · H: 10 s
 
 N071 · The registrar looks after the society and its elections. The RBI looks after the banking.

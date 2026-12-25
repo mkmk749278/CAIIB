@@ -1,6 +1,6 @@
-# A20 · "Whose Are We, Really? Regional Rural Banks" · CLASS EDITION (r1, with cue sheet)
+# A20 · "Whose Are We, Really? Regional Rural Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
 - Syllabus: A5.2 — Regional Rural Banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); a visitor from a Grameen Bank; see `story_A.md`. Case: Sonda Grameen Bank, Sirsi side (Lakshmi Hegde, Moinuddin), sponsor Netrani Commercial Bank.
@@ -71,7 +71,7 @@ N017 · In which order do they stand, Central Government, State Government, spon
 N018 · Fifty, fifteen, thirty-five.
 > 3 C: "50 : 15 : 35"
 
-N019 · And one hundred and twenty crore of new capital are needed. How much does the sponsor bank pay?
+N019 · And one hundred and twenty crore of new capital is needed. How much does the sponsor bank pay?
 > 3 C: "₹120 crore new capital → sponsor bank?" · H: 9 s
 
 N020 · Thirty-five per cent of it. Forty-two crore.
@@ -101,7 +101,7 @@ N025 · And it looks over its shoulder. It watches how things go, inspects and a
 N026 · And it chooses the chairman. This is asked, and many people tick the Government. The sponsor bank appoints him, for up to five years.
 > 5 C: "CHAIRMAN: appointed by the SPONSOR BANK, up to 5 YEARS (✗ Government ✗ RBI)"
 
-N027 · If he is one of its own officers, it asks NABARD first. If he comes from outside, the Central Government must agree before.
+N027 · If he is one of its own officers, it asks NABARD first. If he comes from outside, the Central Government must agree first.
 > 5 C: "Own officer: consult NABARD · outsider: PRIOR APPROVAL of Central Government"
 
 N028 · Four sentences. The sponsor bank holds thirty-five per cent. It trains the staff. It owns the majority. It gives the licence. Which are wrong?
@@ -116,7 +116,7 @@ N029 · The last two.
 N030 · Now, who sits on the board of directors? The chairman first. Then always two by two. Two whom the Central Government names, and who aren't officials. Two from the State Government. Two from the sponsor bank.
 > 6 C: "BOARD: CHAIRMAN + 2 (Central Government, non-official) + 2 STATE officers + 2 SPONSOR BANK officers"
 
-N031 · And one each from the RBI and NABARD. They hold no shares, but they have a chair. If there are outside shareholders, they elect one to three more. Fifteen at the most.
+N031 · And one each from the RBI and NABARD. They hold no shares, but they have a chair. If there are outside shareholders, they elect one to three more. Altogether at most fifteen.
 > 6 C: "+ 1 RBI officer + 1 NABARD officer + 1 to 3 elected, if outside equity · MAXIMUM 15"
 
 N032 · The two from the Central Government sit for three years, and at most for six all together. And nobody may sit in two rural banks at once.
@@ -146,7 +146,7 @@ N038 · Its books are closed on the thirty-first of March. Within three months t
 N039 · And can such a bank be closed? Only by an order of the Central Government, as with the State Bank. Or it is put together with another one.
 > 7 C: "LIQUIDATION: only by order of CENTRAL GOVERNMENT · AMALGAMATION: by Central Government after consulting NABARD, State, sponsor"
 
-N040 · That has happened a lot. One state, one rural bank, was the idea. On the first of May twenty twenty-five, twenty-six banks were merged. Before that there were forty-three. And now there are twenty-eight.
+N040 · That has happened a lot. One state, one rural bank, was the idea. On the first of May twenty twenty-five, twenty-six banks were merged into eleven. Before that there were forty-three. And now there are twenty-eight.
 > 7 C: "'One State, One RRB': 1 MAY 2025: 26 RRBs merged · 43 → 28"
 
 N041 · And if a clerk doesn't want to come along to the new bank? He has three months to say it in writing.
@@ -236,7 +236,7 @@ N066 · On the second of October, nineteen seventy-five.
 
 ## The folder is closed
 
-N067 · Look away from the screen. Three owners with their shares, and who chooses the chairman?
+N067 · Now everything from your head. Three owners with their shares, and who chooses the chairman?
 > 10 C: "3 owners, 3 shares · chairman by?" · H: 11 s
 
 N068 · Central Government fifty, sponsor bank thirty-five, State fifteen. And the sponsor chooses the chairman.
@@ -248,5 +248,5 @@ N069 · Which rural bank works in your district? Find out who its sponsor is.
 N070 · So I am half Delhi, says Thippeswamy, a good third the city, and a little Bengaluru. And the farmers, he asks, whose are they? He ties the folder with a string and runs, because the bus is already moving.
 > 10 S: a man runs after a bus with a green folder
 
-N071 · Half Delhi, says Anasuya, and she still looks after him. And my cousin wrote yesterday that the Government is selling some of its banks. Can one just sell half of Delhi?
+N071 · Half Delhi, says Anasuya, and she looks after him until he's gone. And my cousin wrote yesterday that the Government is selling some of its banks. Can one just sell half of Delhi?
 > 10 C: "Next time: public sector banks, and selling the Government's shares"

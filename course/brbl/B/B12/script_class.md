@@ -35,10 +35,10 @@ N006 · No. Friendship is no licence.
 N007 · Section four. Whoever lives here may not simply hold dollars, foreign shares or a house abroad. Only in the way that the Act allows.
 > 2 C: "s. 4: a RESIDENT may not acquire, hold, own or transfer foreign exchange, foreign security, or property abroad, except as FEMA allows"
 
-N008 · Who can open the whole fence for a time, in the public interest? The RBI?
+N008 · The Act also says who can open the whole fence for a time, in the public interest, and must then tell Parliament. If Parliament has to be told, who is it then? The RBI, or the Central Government?
 > 2 C: "Who can SUSPEND FEMA's provisions?" · H: 5 s
 
-N009 · No. Only the Central Government. And it must then tell Parliament.
+N009 · The Central Government. The RBI doesn't report to Parliament.
 > 2 C: "CENTRAL GOVERNMENT, by notification · laid before each House for 30 session days"
 
 N010 · And there's one place in Gujarat where the RBI's word under this Act doesn't count. In GIFT City, another authority has its powers.
@@ -50,7 +50,7 @@ N010 · And there's one place in Gujarat where the RBI's word under this Act doe
 N011 · Section five, the current account. Payments after which nothing stays behind. As a rule they are free.
 > 3 C: "s. 5, CURRENT ACCOUNT: FREE, subject to reasonable restrictions"
 
-N012 · And who may set limits? Listen well, for the exam changes the two around. The Central Government, after talking with the RBI.
+N012 · And who may set limits? Listen carefully, because the exam often swaps the two. The Central Government, after talking with the RBI.
 > 3 C: "Restrictions: CENTRAL GOVERNMENT, in consultation with RBI (✗ RBI alone)"
 
 N013 · It has done this with three lists. The first says, never. There are the lottery, the races and the forbidden magazines.
@@ -68,7 +68,7 @@ N016 · Now you. Jacinta wants to give Alwyn a wedding present of five thousand 
 N017 · No. A gift inside the limit is free.
 > 3 C: "✗ allowed under LRS"
 
-N018 · Never, ask, or up to a limit. Which list has the lottery?
+N018 · Never, ask first, or up to a limit. Which list has the lottery?
 > 3 C: "Lottery winnings → Schedule?" · H: 4 s
 
 N019 · The first. Never.
@@ -86,7 +86,7 @@ N021 · Section six, the capital account. Here it's the other way round. It is c
 N022 · And it has two locks and two keepers, since October twenty nineteen. For debt, that is for loans and bonds, the RBI. For everything else, shares, land, the Central Government.
 > 4 C: "DEBT instruments: RBI || NON-DEBT instruments: CENTRAL GOVERNMENT (since 15 October 2019)"
 
-N023 · A loan from London. Who makes the rules?
+N023 · A loan from London, or a guarantee given to a bank there. Both are debts, or may become one. Who makes the rules?
 > 4 C: "Rules for a foreign loan?" · H: 4 s
 
 N024 · The RBI. It's debt.
@@ -98,7 +98,7 @@ N025 · And a foreigner who buys shares of an Indian company?
 N026 · The Central Government.
 > 4 C: "CENTRAL GOVERNMENT"
 
-N027 · Once a loan was allowed, nobody may hinder you from paying the instalments. That stands in the Act itself.
+N027 · Once a loan is allowed, nobody can stop you from paying the instalments. That stands in the Act itself.
 > 4 C: "NO restriction on: AMORTISATION of loans · DEPRECIATION of direct investments, in the ordinary course"
 
 N028 · And suppose Alwyn comes home in twenty years. He has a flat in Muscat, and shares. Must he sell?
@@ -107,31 +107,31 @@ N028 · And suppose Alwyn comes home in twenty years. He has a flat in Muscat, a
 N029 · No. What he bought while he lived outside he may keep. The same holds for what he inherited from somebody who lives outside.
 > 4 C: "✗ s. 6(4): may HOLD assets acquired while NON-RESIDENT, or inherited from one"
 
-N030 · And the other way round, for somebody who moves away from India?
+N030 · And it works the other way round too, for somebody who moves away from India. What he had here he may keep.
 > 4 C: "s. 6(5): a NON-RESIDENT may keep Indian assets acquired while RESIDENT"
 
-N031 · And one more case. A partnership with limited liability here takes in a partner from abroad, who brings money. Which is right? FEMA doesn't apply, since it's a matter for the company office. Or each time the RBI must be asked.
-> 4 C: "NRI joins an Indian LLP with capital: ✓ or ✗? · A: FEMA does not apply · B: RBI approval EVERY time" · H: 7 s
+N031 · And one more case. A limited liability partnership here takes in a partner from abroad, who brings money. FEMA applies there as well. But in many sectors it goes through automatically. What does automatically mean, that nobody must be asked before, or that nobody must be told afterwards?
+> 4 C: "Foreign partner in an Indian LLP: FEMA applies · AUTOMATIC ROUTE = no approval before / no report after?" · H: 6 s
 
-N032 · Both wrong. FEMA applies too. But in many trades it goes automatically, without asking.
-> 4 C: "✗ ✗ · FEMA applies, beside the LLP Act · AUTOMATIC ROUTE in permitted sectors"
+N032 · That nobody must be asked before. Told afterwards, yes. In the paper the two wrong answers were, FEMA doesn't apply at all, and the RBI must be asked each time.
+> 4 C: "No PRIOR approval · reporting after ✓ · ✗ 'FEMA does not apply' · ✗ 'RBI approval every time'"
 
 
 ## A flat there, a flat here
 
-N033 · Houses are asked most. First, a resident buys abroad. It's a capital payment. May he do so without asking the RBI?
+N033 · Houses are asked most. First, a resident buys abroad. It's a capital payment. But you remember the yearly amount that every resident may send. Does the house fit under it?
 > 5 C: "Resident buys property ABROAD: prior RBI approval?" · H: 5 s
 
-N034 · Not needed, inside his two hundred fifty thousand dollars. And relatives may put theirs together.
+N034 · Yes, inside his two hundred fifty thousand dollars. And relatives may put theirs together.
 > 5 C: "✗ within LRS · RELATIVES may club their limits · also from an RFC account, gift, inheritance"
 
-N035 · But not in each country. Some are on a black list, because they don't help against money laundering.
+N035 · But not in every country. Some are on a black list, because they don't help against money laundering.
 > 5 C: "✗ countries the FATF names NON-COOPERATIVE: no capital account remittance"
 
-N036 · And now a foreigner buys in India. For citizens of eleven countries it is strict. They need leave from the RBI first, except for renting up to five years.
+N036 · And now a foreigner buys in India. For citizens of eleven countries it is strict. They need permission from the RBI first, except for renting up to five years.
 > 5 C: "Rule 31, 11 COUNTRIES: Pakistan · Bangladesh · Sri Lanka · Afghanistan · China · Iran · Nepal · Bhutan · Hong Kong · Macau · North Korea → prior RBI approval, except LEASE up to 5 YEARS"
 
-N037 · In which group are our neighbours Nepal and Bhutan? Free, or on the list?
+N037 · Pakistan is on that list, Bangladesh, China, and more of our neighbours. Are Nepal and Bhutan on it too?
 > 5 C: "Nepal, Bhutan → on the list?" · H: 5 s
 
 N038 · On the list. This surprises nearly everybody.
@@ -152,13 +152,13 @@ N041 · A question from the paper. A man sent money to buy part of a firm abroad
 N042 · It must come back.
 > 6 C: "REALISE and REPATRIATE (s. 8)"
 
-N043 · And section nine makes exceptions. One of them is very old. What somebody had abroad before the eighth of July nineteen forty-seven, and holds with the leave of the RBI, he may keep. Not the fifteenth of August. The eighth of July.
+N043 · And section nine makes exceptions. One of them is very old. What somebody had abroad before the eighth of July nineteen forty-seven, and holds with the permission of the RBI, he may keep. Not the fifteenth of August. The eighth of July.
 > 6 C: "s. 9, exempt: held before 8 JULY 1947, with RBI's permission (✗ 15 August 1947)"
 
 
 ## The man at the door
 
-N044 · And who opens the doors? The authorised person. His meaning stands in section two, letter c. His licence comes from section ten.
+N044 · And who opens the doors? The authorised person. The definition is in section two, clause c. His licence comes from section ten.
 > 7 C: "AUTHORISED PERSON: defined s. 2(c) · authorised by RBI under s. 10(1)"
 
 N045 · Three sizes, since the new rules of April twenty twenty-six. Category one are banks. They may do everything that is allowed at all.
@@ -173,7 +173,7 @@ N047 · Category three is small, with two crore, and does only what stands in it
 N048 · What must Nikhil do before he sends off Jacinta's present? He lets her sign that all is in order.
 > 7 C: "s. 10(5): take a DECLARATION first"
 
-N049 · And if she won't sign, or if something smells? What does he do?
+N049 · And if she won't sign, or if something looks wrong to him? What does he do?
 > 7 C: "Customer refuses, or a breach is suspected → 2 duties?" · H: 7 s
 
 N050 · He refuses, in writing. And he reports it to the RBI.
@@ -185,13 +185,13 @@ N051 · And the customer may use the dollars only for what she signed. Whoever b
 N052 · And now the number. Which section lets the RBI look into the books of an authorised person? Section twelve.
 > 7 C: "s. 12: RBI INSPECTS an authorised person"
 
-N053 · And if he doesn't obey an order, or doesn't send a report? Up to ten thousand rupees. And two thousand for each further day.
+N053 · And section eleven? If he doesn't obey an order, or doesn't send a report? Up to ten thousand rupees. And two thousand for each further day.
 > 7 C: "s. 11(3): up to ₹10,000 + ₹2,000 a day, by RBI"
 
-N054 · Ten, eleven, twelve. Licence, order with fine, inspection. Which one was the inspection?
-> 7 C: "Inspection → section?" · H: 4 s
+N054 · Three numbers next to each other. Ten, eleven, twelve. A dealer hasn't sent his report for four days. Which of the three is that?
+> 7 C: "s. 10 · s. 11 · s. 12 → report not sent for 4 days = ?" · H: 5 s
 
-N055 · Twelve.
+N055 · Eleven. Ten is the licence, twelve the inspection.
 > 7 C: "10 LICENCE · 11 DIRECTIONS, PENALTY · 12 INSPECTION"
 
 
@@ -266,7 +266,7 @@ N076 · Five. Which one is the licence of the authorised person?
 N077 · Section ten.
 > 9 C: "s. 10(1)"
 
-N078 · Six. Three crossed the border. A guarantee, a loan in dollars, and an operation. Which is the odd one out?
+N078 · Six. Three crossed the border. A flat in Dubai, a loan in dollars, and a medical operation. Which is the odd one out?
 > 9 C: "Q6. Guarantee · foreign loan · medical treatment → odd one?" · H: 6 s
 
 N079 · The operation. It's current, the others are capital.
@@ -275,7 +275,7 @@ N079 · The operation. It's current, the others are capital.
 
 ## From three to twelve
 
-N080 · Look away from the screen. The first four doors, sections three to six. What stands behind each?
+N080 · Keep your eyes off the board. The first four doors, sections three to six. What stands behind each?
 > 10 C: "ss. 3, 4, 5, 6 = ?" · H: 9 s
 
 N081 · Dealing. Holding. Current. Capital.

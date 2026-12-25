@@ -251,7 +251,7 @@ N071 · The shareholders' equity.
 
 ## Fold the sheet
 
-N072 · Look away from the screen. The section, the schedule, and the two forms.
+N072 · Tell it now to somebody who wasn't here. The section, the schedule, and the two forms.
 > 10 C: "s. ? · Schedule ? · Form A ? · Form B ?" · H: 11 s
 
 N073 · Twenty-nine. The third. A is the balance sheet, and B the profit and loss account.

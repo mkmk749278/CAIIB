@@ -1,0 +1,150 @@
+<title>C15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Marbles + Hers by his + Does my share shrink? + Between floor and ceiling + Only the hall + What the State wants + Case: Unchalli Springs + Six marbles + Hers by his, once more (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "As children we swapped marbles, says Akash. One big one for three small ones. And if the big one had a crack, only two. Rohini nods. So, Nazeer. How many cracks do you have? Today it's about swapping. First whole firms, share against share. That's the exchange ratio, or swap ratio. And after that something smaller, what if he only wants the roasting hall? The ratio says how many shares of the buyer you get for one of yours. Many turn that round in the exam. So whose value goes on top, that of the firm being bought, or the buyer's? The one who's being bought. Target by buyer. Hers by his. And which value? There are four ways, and one question wanted them matched. The first is the price. Her share is worth sixty, his is worth a hundred. The ratio? Zero point six. Six of his for ten of hers. The second goes by what each share earns. Hers earns five twenty-five, his earns eight. Take the calculator. What's the ratio? Zero point six five six. A bit more for her. The third goes by the books. A share of hers has thirty-two rupees of book value, one of his a hundred. The ratio? Zero point three two. Much less. Why? What isn't in her books? The name on the carton. So book value suits firms with much land and many machines, or firms that aren't listed. For a firm with a brand it's unfair. And the fourth, by the dividends. Do you take last year's dividend, or all the future ones, brought to today? All the future ones, at the cost of equity. Each firm on its own, and then hers by his again. But last time it was seventy lakh shares for one crore of hers. So zero point seven. More than the price says. Where does this come from? From the premium. He offered her seventy instead of sixty. Nazeer's first question is always the same. What happens to my earnings per share? Let's take zero point six. Malnad earns sixteen crore, Kudla five and a quarter. Together? Twenty-one and a quarter. And the shares? He has two crore. For her one crore, he makes new ones. How many are there now? Two point six. So take the calculator. How much does each share earn now? Eight rupees seventeen. Before, it was eight. His share earns more. This is called accretive. And hers? Now many write, from five twenty-five to eight seventeen, wonderful. What did they forget? That she only has six tenths of a share for each old one. So eight seventeen, times zero point six? Four rupees ninety. Before, it was five twenty-five. Hers has shrunk. So in what way does one swap, so that nobody's earnings per share move on the first day? By the earnings per share. At zero point six five six it stays exactly at eight for him, and at five twenty-five for her. And why did his rise with zero point six? Look at the price-to-earnings ratios, the PE. His share costs twelve and a half times its profit. Hers costs sixty rupees, on a profit of five rupees twenty-five. What's her PE? Only eleven point four. Whoever has the higher PE buys the one with the lower PE, and his earnings per share go up. Did anybody get richer from it? No. You know that one, the bootstrap trick. Now two sums from the papers. A earns thirty lakh, and has ten lakh shares. B earns six lakh, and has two lakh. For two shares of B there's one of A. How many new shares does A make? One lakh. So thirty-six lakh of profit, on eleven lakh shares. What's the earnings per share? Three rupees twenty-seven. Before, it was three. And a big one. A earns six hundred crore on fifteen crore shares. B earns two hundred, on ten crore shares. The ratio is zero point six. First the new shares, then the calculator. What does one share earn after the merger? Six crore new ones, so twenty-one in all. Eight hundred by twenty-one, thirty-eight rupees ten. Before, A earned six hundred on fifteen crore shares, forty rupees. From forty down to thirty-eight. What's that called for A? Dilution. So what is still fair? Two professors, Larson and Gonedes, looked not at the profit but at the price of the share afterwards. The buyer has a highest ratio, above which his share falls. And what does the seller have? A lowest one. Below it, she'd be worse off than before. Suppose the market also pays twelve and a half times for the profit of both. Twenty-one and a quarter crore, times twelve and a half. About two hundred sixty-six crore, for both together. Two hundred of it already belonged to his people. What's left over for her at most? Not quite sixty-six crore. By his price of a hundred, that's zero point six five six new shares for each of hers. That's his ceiling. And her floor? She must get at least sixty crore out of the two sixty-six. Each share of the new firm is worth a little more than a hundred, so she needs a little less than zero point six. The formula gives zero point five eight four. So where do the two talk? Between zero point five eight and zero point six six. And if the market likes the marriage so little that it pays only ten times? Then the ceiling falls below the floor. What does that mean? There's no ratio at which both are happy. Without synergy, no deal. May the board of a listed firm simply write down a ratio, then? No. Two people from outside have to sign. A registered valuer, like Padmini. And who else? A merchant banker, registered with SEBI, with a fairness opinion. Rohini gets up, goes to the door, and looks into the roasting hall. And if you only take that? Nazeer thinks about it. Then I don't get your old court case either. Exactly, says Padmini. What's that advantage called, when one takes only what one likes? Cherry-picking. One takes the good things, and leaves the unknown debts of the company with the seller. Not quite everything stays behind, though. If the forty workers come along, what comes along with them? Their provident fund and gratuity. There are two ways to sell. One writes a list, roaster so much, land so much. Or everything as it runs, for one single sum. This second one has a funny name. Guess, slump sale or bulk sale? Slump sale. The whole undertaking, as a going concern, and not a price for each single thing. And if somebody nevertheless writes a price beside the land and the machines in the contract? Then it isn't one any more. Now the slump sale, and Akash's four questions about it. First, the tax on the gain. In a slump sale one takes the net worth of the hall as its cost. Machines at their written-down value, eighteen crore. Land and stock at book value, twelve. And the debts that go along, six. The net worth? Twenty-four crore. Nazeer pays thirty-five. So the gain? Eleven crore. Suppose somebody had once written the land up by five crore in the books. Does this count towards the net worth? No, a revaluation is left out. And there's no indexation either, one can't raise the cost for inflation. Second, the GST. For a running business as a whole, there's normally none. And the stamp duty on the land? That's due. This is the pair one mixes up. In an itemised sale, there's GST on the machines as well. Third. May the board of a public company simply sell such a big piece? By the Companies Act, such a piece is called substantial if more than twenty per cent of the net worth is in it, or if it brings twenty per cent of the income. What does the board need then? A special resolution. Three quarters of the votes. An ordinary one isn't enough. And fourth. What's the hall worth? One takes the cash that the hall alone will bring, and discounts it to today. At which discount rate? Malnad's, Kudla's, or the hall's own? Its own. The rate always goes with the risk of what you're buying. Five marks from Siddapura, near the waterfall. Unchalli Springs earns forty crore on five crore shares, so eight rupees each, and its share costs one hundred twenty. It wants to take over a smaller firm in the same trade. That one earns twelve crore on two crore shares, and its share costs sixty. Mangala runs Unchalli, and Dominic from the bank does the sums. Question one. The exchange ratio by market price? One half. Question two. And by earnings per share? Six by eight. Zero point seven five. Question three. They take one half, so one crore new shares. The profits are forty and twelve crore, and the buyer has five crore shares already. What does each share earn after the merger? Fifty-two by six. Eight rupees sixty-seven. Question four. An old share of the small firm earned six. What does it earn now? Four thirty-three. Question five. Unchalli sells its old foundry, which brings a quarter of its income. What does Mangala need from the shareholders? A special resolution. Six marbles, six quick questions. One. Target thirty, buyer one hundred fifty. The ratio by price? Zero point two. Two. Which basis leaves the earnings per share as they were? Earnings per share. Three. The combined share earns ten. The ratio was zero point four. What does one old share of the target earn? Four. Four. Larson-Gonedes. Is the ceiling the buyer's or the seller's? The buyer's. Five. Slump sale of a factory with land. Stamp duty? Yes. Six. In a slump sale, what counts as the cost, the market value or the net worth? The net worth. Turn it over in your head. Four ways to a ratio. And then the two sentences that belong to a slump sale. What are they? Price, earnings, book value, and future dividends. Always hers by his. And a slump sale is a running business for one single sum, with the net worth as its cost. Two friends with two shares, any two from the newspaper. Work out how many shares of the bigger firm you'd get for one of the smaller, by price and by earnings. Rohini closes the door to the hall. No, she says. Not the hall, and not zero point six either. And not zero point seven. She says it in a very friendly way. Nazeer puts on his jacket. Forty per cent of Kudla belongs to your brothers and your cousins, he says. Perhaps I'll have tea with them."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

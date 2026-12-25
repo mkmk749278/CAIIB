@@ -1,6 +1,6 @@
-# B07 · "Five Hundred Rupees and a Goat: Note, Bill, Cheque" · CLASS EDITION (r1, with cue sheet)
+# B07 · "Five Hundred Rupees and a Goat: Note, Bill, Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B2.2 — Negotiable Instruments Act: promissory note, bill of exchange, cheque; maturity; holder and holder in due course; payment in due course.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Moodbidri Pillars Bank, Moodbidri (Prema, Wilson).
@@ -32,7 +32,7 @@ N005 · A promissory note says, I promise. It is in writing, without an if, and 
 N006 · Your hundred rupee note also says, I promise to pay. But the Act takes bank notes out expressly.
 > 2 C: "✗ BANK NOTES and currency notes are excluded"
 
-N007 · A bill of exchange says, you there, pay. So it isn't a promise, but an order. And therefore three people. Whoever gives the order, the drawer. Whoever is to pay, the drawee. And the payee.
+N007 · A bill of exchange, under section five, says, you there, pay. So it isn't a promise, but an order. And therefore three people. The drawer gives the order. The drawee has to pay. And the payee gets the money.
 > 2 C: "BILL OF EXCHANGE (s. 5): UNCONDITIONAL ORDER · DRAWER + DRAWEE + PAYEE"
 
 N008 · Would you please be so kind as to pay? Is that a bill?
@@ -44,7 +44,7 @@ N009 · No. A request isn't an order.
 N010 · And the cheque is a special bill. The drawee is always a bank, and it is always payable at once, on demand. Section six.
 > 2 C: "CHEQUE (s. 6): a BILL OF EXCHANGE on a specified BANKER, payable only ON DEMAND"
 
-N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is the picture of a paper cheque that stayed behind.
+N011 · Even without paper. A cheque written on a computer with an electronic signature is one. And so is a truncated cheque, the picture of a paper cheque that stayed behind.
 > 2 C: "+ ELECTRONIC CHEQUE · + electronic image of a TRUNCATED CHEQUE"
 
 N012 · Who may take the paper out of the journey and send only the picture? The clearing house, or the bank that pays or the one that collects.
@@ -92,7 +92,7 @@ N023 · No. The holder may as well. It only becomes safer by it.
 N024 · But the other way round? From order to bearer it becomes more dangerous. So only the drawer may do that, with his full signature.
 > 4 C: "Order → BEARER: ONLY the DRAWER, full signature"
 
-N025 · More safe, both. Less safe, only the drawer. This was asked four times.
+N025 · Safer with both. With less safety, only the drawer.
 > 4 C: "Safer: drawer or holder · riskier: drawer only"
 
 N026 · And if both words stand there, order and bearer, and neither is struck out?
@@ -113,7 +113,7 @@ N029 · But only for papers with a time. A cheque has none. And anything on dema
 N030 · Watch out for a pair of words. At sight means at once. After sight means, some time after it was shown. That one gets the three days.
 > 5 C: "AT sight = on demand · AFTER sight = after acceptance, +3 days"
 
-N031 · Months are counted from date to date, not as thirty days. A bill of the twelfth of August, three months.
+N031 · Months are counted from date to date, not as thirty days. A bill of the twelfth of August, three months. When is it due?
 > 5 C: "Bill 12 August · 3 months → due?" · H: 9 s
 
 N032 · Twelfth of November, plus three. The fifteenth of November.
@@ -131,7 +131,7 @@ N035 · Fourth of April. Plus three, the seventh.
 N036 · And if a holiday falls on it? Most say, the next day. No. The business day before.
 > 5 C: "PUBLIC HOLIDAY: due on the preceding BUSINESS DAY (✗ not the next)"
 
-N037 · A bill of the twenty-ninth of June, three months. With the three days, it lands on the second of October.
+N037 · A bill of the twenty-ninth of June, three months. With the three days, it lands on the second of October. When is it paid?
 > 5 C: "29 June, 3 months, then 3 days → 2 October, Gandhi Jayanti → due?" · H: 6 s
 
 N038 · So you pay on the first of October.
@@ -146,7 +146,7 @@ N039 · And if a note is paid in instalments, each instalment has its own three 
 N040 · And now the heart. Jacinta has a good cheque for forty thousand. Let's send it on three journeys.
 > 6 S: one cheque, three arrows
 
-N041 · First journey. She gives it to her daughter for her birthday. The daughter may have it and may collect the money, in her own name. She is the holder.
+N041 · First journey. She gives it to her daughter for her birthday. The daughter may have it and may collect the money, in her own name. She is the holder, under section eight.
 > 6 C: "HOLDER (s. 8): entitled in his OWN NAME to POSSESSION and to RECEIVE the amount"
 
 N042 · A thief has it in his hand too. Is he the holder?
@@ -155,7 +155,7 @@ N042 · A thief has it in his hand too. Is he the holder?
 N043 · No. Having it in the hand isn't enough. He has no right to it.
 > 6 C: "✗ possession without TITLE"
 
-N044 · Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course.
+N044 · Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course, under section nine.
 > 6 C: "HOLDER IN DUE COURSE (s. 9)"
 
 N045 · Four things must come together. Something was given for it, consideration. He really has possession of it, as the bearer, or by a signature as payee or indorsee. Before the day on which it was due, before maturity. And without a reason for suspicion, in good faith.
@@ -179,7 +179,7 @@ N050 · Now it isn't only a messenger any more. It has a right of its own on the
 N051 · And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella. This is the shelter rule.
 > 6 C: "SHELTER RULE (s. 53): title derived from a holder in due course = the same rights (unless party to the fraud)"
 
-N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, a bill that was only written as a favour.
+N052 · Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, an accommodation bill written only as a favour.
 > 6 C: "After MATURITY: only the transferor's rights · exception: ACCOMMODATION BILL, good faith and value"
 
 N053 · Now say the four things again.
@@ -191,7 +191,7 @@ N054 · Consideration. Possession, or payee, or indorsee. Before maturity. Good 
 
 ## The bank pays, or it doesn't
 
-N055 · And when has a bank paid in the right way? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it.
+N055 · And when has a bank made a payment in due course? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it.
 > 7 C: "PAYMENT IN DUE COURSE (s. 10): APPARENT TENOR + GOOD FAITH + WITHOUT NEGLIGENCE + to the person in POSSESSION"
 
 N056 · If nobody pays, the holder must tell all those from whom he wants something. This is the notice of dishonour. Only for bills?
@@ -287,7 +287,7 @@ N083 · Three months.
 
 ## Four, five, six. Eight, nine, ten.
 
-N084 · Look away from the screen. The numbers of the sections make it easy. Four, five, six. And eight, nine, ten. What is what?
+N084 · Suppose the light goes out, and the screen is black. The numbers of the sections make it easy. Four, five, six. And eight, nine, ten. What is what?
 > 10 C: "s. 4? 5? 6? · s. 8? 9? 10?" · H: 15 s
 
 N085 · Note, bill, cheque. Holder, holder in due course, payment in due course.

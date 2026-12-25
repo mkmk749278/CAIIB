@@ -1,6 +1,6 @@
-# B20 · "What Does One Pump Really Cost? And What No Number Says" · CLASS EDITION (r1, with cue sheet)
+# B20 · "What Does One Pump Really Cost? And What No Number Says" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B6.3, B6.4 — Activity based costing; ethical and non-financial considerations.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Figures added: hand pump 4,000 pieces a year, solar pump 800; set-ups 120 a year (solar 80, hand 40), set-up cost ₹12 lakh. Case: Hulikal Locks, Hosanagara (Savitha, Elvis).
@@ -53,7 +53,7 @@ N012 · So the solar pump must carry eighty times ten thousand. Per piece?
 N013 · A thousand. And the hand pump only a hundred. So all the years the simple hand pump has paid for its difficult sister.
 > 2 B: "₹1,000 solar (not 750) · ₹100 hand (not 150)"
 
-N014 · This is typical. The old spoon makes the simple thing that's made in masses too dear. And the rare, difficult thing?
+N014 · This is typical. The old spoon makes the simple thing that's made in masses too costly. And the rare, difficult thing?
 > 2 C: "Traditional: HIGH-volume simple product OVERCOSTED · low-volume complex product → ?" · H: 6 s
 
 N015 · Too cheap.
@@ -77,7 +77,7 @@ N019 · This way of calculating has a short name, A-B-C. Activity-based costing.
 N020 · The cost pool, the pot, into which all money for this activity goes. Twelve lakh.
 > 3 C: "2 COST POOL: all costs of that activity together"
 
-N021 · Then the thing that makes the pot fuller. The more often one changes over, the dearer it gets. This is the cost driver. That's the word they ask for, more than ten times.
+N021 · Then the thing that makes the pot fuller. The more often one changes over, the costlier it gets. This is the cost driver. That's the word they ask for, more than ten times.
 > 3 C: "3 COST DRIVER: the factor that CAUSES the cost to change"
 
 N022 · And the cost object, that's what one wants to know the cost of. A pump. A customer. A branch.
@@ -95,7 +95,7 @@ N025 · In a warehouse, picking the goods gets dearer with every order, no matte
 N026 · The number of orders.
 > 3 C: "NUMBER OF ORDERS"
 
-N027 · Carrying material around. And looking after the machines on an automatic line?
+N027 · What are the drivers for carrying material around, and for looking after machines on an automatic line?
 > 3 C: "MATERIAL HANDLING → ? · MACHINE MAINTENANCE → ?" · H: 8 s
 
 N028 · For carrying, how often material is asked for. For the machines, the hours that they run.
@@ -173,7 +173,7 @@ N048 · May one put the figures into the annual accounts?
 N049 · No. It's a tool for the inside. Outside one still uses the old way.
 > 6 C: "✗ not accepted for EXTERNAL reporting · INTERNAL tool · costly to run"
 
-N050 · One small percentage besides, the cost efficiency. What was allowed, by what was spent. The department was given forty-eight and a half lakh. It spent fifty. How good was it?
+N050 · One small percentage before we go on, the cost efficiency. What was allowed, by what was spent. The department was given forty-eight and a half lakh. It spent fifty. How good was it?
 > 6 C: "COST EFFICIENCY = ALLOCATED ÷ ACTUAL × 100 = 48.5 ÷ 50 = ?" · H: 9 s
 
 N051 · Ninety-seven per cent. It has spent too much.
@@ -200,7 +200,7 @@ N056 · Price first or cost first?
 N057 · From the price.
 > 7 C: "MARKET PRICE (cost-plus starts from cost)"
 
-N058 · And one can look at the whole life. From the drawing to the workshop, then repairs, and at the very end the scrap heap. Life cycle costing. How much of it is fixed already on the drawing board?
+N058 · And one can look at the whole life. From the drawing to the workshop, then repairs, and at the very end the scrap heap. Life cycle costing. How much of it is fixed already on the drawing board, about twenty per cent or about eighty?
 > 7 C: "LIFE CYCLE COSTING: design → production → service → DISPOSAL · locked in at DESIGN: about ?" · H: 5 s
 
 N059 · About eighty per cent.
@@ -221,7 +221,7 @@ N062 · In America, in nineteen eighty-two, somebody put poison into packets of 
 N063 · And people trusted them again. Had they waited, there would probably be no Tylenol any more.
 > 8 C: "ETHICS FIRST → long-term value"
 
-N064 · Often a manager thinks first of his own bonus, not of the owners. What is this problem called?
+N064 · Often a manager thinks first of his own bonus, not of the owners. What is this called, the agency problem or the audit problem?
 > 8 C: "MANAGER (agent) against OWNERS (principals) → ?" · H: 5 s
 
 N065 · The agency problem.
@@ -254,7 +254,7 @@ N072 · How many pillars, how many steps?
 N073 · Six and seven.
 > 9 C: "6 · 7"
 
-N074 · And the accountants have four duties of their own. Competence, be able to do it. Confidentiality, keep silent. Integrity, be honest. And credibility, be believable.
+N074 · And the accountants have four duties of their own. Competence, be able to do it. Confidentiality, that's keeping secrets. Integrity, be honest. And credibility, be believable.
 > 9 C: "MANAGEMENT ACCOUNTANTS (IMA): COMPETENCE · CONFIDENTIALITY · INTEGRITY · CREDIBILITY"
 
 
@@ -338,7 +338,7 @@ N098 · Six.
 
 ## With the watch switched off
 
-N099 · Look away from the screen. Four parts, five steps, four floors. What are they?
+N099 · Lay your pen down. Four parts, five steps, four floors. What are they?
 > 12 C: "4 parts · 5 steps · 4 levels = ?" · H: 15 s
 
 N100 · The four parts end with the object. The five steps end with the cost of one piece. And the four floors go from the unit up to the facility, with batch and product between them.

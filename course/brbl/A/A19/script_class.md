@@ -230,7 +230,7 @@ N065 · The Central Board.
 
 ## Side by side
 
-N066 · Look away from the screen. Our bank and theirs, three differences. What made it? Who can close it? Who decides on the dividend?
+N066 · Lay your pen down. Our bank and theirs, three differences. What made it? Who can close it? Who decides on the dividend?
 > 9 C: "Kumaradhara Bank or SBI: made by? · closed by? · dividend?" · H: 13 s
 
 N067 · We were made by registration as a company, they by an Act. Ours can be closed by the High Court, theirs only by the Government. With us the shareholders' meeting decides, with them the Central Board.

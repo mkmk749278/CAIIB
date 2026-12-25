@@ -317,7 +317,7 @@ N092 · No. The rural bank is protected as well.
 
 ## The two watchmen
 
-N093 · Look away from the screen. The RBI goes up the steps. What is on the first, on the second and on the third?
+N093 · Now everything from your head. The RBI goes up the steps. What is on the first, on the second and on the third?
 > 11 C: "s. 36 → ? · s. 36AA → ? · s. 36ACA → ?" · H: 10 s
 
 N094 · A warning. Then one person goes. And then the whole Board.

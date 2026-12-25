@@ -1,6 +1,6 @@
-# B02 · "People Who Give Money and Keep Quiet: Preference Shares and Term Loans" · CLASS EDITION (r1, with cue sheet)
+# B02 · "People Who Give Money and Keep Quiet: Preference Shares and Term Loans" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 6)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8 / 9 / 8.5 (r2), their points mended
 - Syllabus: B1.3, B1.4 — Sources of finance: preference capital; term loans. (B1.5 debentures follows in B02b.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Vanivilasa Castings, Hiriyur (Geetha, Salim).
@@ -102,7 +102,7 @@ N025 · And how much money did she have to work with? At first ninety-six, at th
 N026 · And don't take off any tax. There is none to save.
 > 5 C: "Kp: ✗ no × (1 − tax)"
 
-N027 · Now you. Twelve rupees dividend, ninety-five arrive, one hundred and five go back, after ten years.
+N027 · Now you. Twelve rupees dividend, ninety-five arrive, one hundred and five go back, after ten years. What does it cost per year?
 > 5 C: "PD ₹12 · NP ₹95 · RV ₹105 · n 10 → Kp?" · H: 24 s
 
 N028 · Twelve plus one, thirteen. The average is a hundred. Thirteen per cent.
@@ -123,7 +123,7 @@ N031 · In the first year the pumps don't bring in anything yet. So she does not
 N032 · And until the plant works, this interest is counted into the cost of the project. Only from then on does it stand in the profit and loss account.
 > 6 C: "Interest before start = capitalised in PROJECT COST · after start = expense"
 
-N033 · And then there are our rules, says Tejas, and he becomes a little shorter. No dividend before you've paid us. No selling the machine without asking. Not too many other debts. Covenants.
+N033 · And then there are our rules, says Tejas, and his tone turns a little stricter. No dividend before you've paid us. No selling the machine without asking. Not too many other debts. Covenants.
 > 6 C: "COVENANTS: no dividend before our dues · no sale of assets without consent · debt-equity limit"
 
 N034 · And if Shailaja pays twelve per cent interest? Interest counts as a cost, so it saves tax. At twenty-five per cent tax, the loan really costs her nine.
@@ -165,7 +165,7 @@ N044 · And don't confuse it with interest cover. There one only looks at the in
 N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must be linked to a benchmark outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
 > 7 C: "FLOATING loans to MICRO, SMALL, MEDIUM firms and retail: EXTERNAL BENCHMARK (repo...) · others: may be MCLR"
 
-N046 · One word from home loans came twice as well. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
+N046 · Before we calculate Shailaja's instalment, one term from home loans that's been asked twice. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
 > 7 C: "PRIME MORTGAGE: high credit score, strong history, low risk · ✗ subprime"
 
 
@@ -201,16 +201,16 @@ N054 · Two other things can happen to a loan. First, it can become shares. If a
 N055 · Is that allowed without asking the old shareholders first? Yes, if they agreed to it by special resolution when the loan was taken. Section sixty-two, sub-section three.
 > 9 C: "s. 62(3): allowed, if the option was approved by SPECIAL RESOLUTION before the loan was raised"
 
-N056 · Second. A trader has a cash credit account. Year after year it is overdrawn, and the lower part never comes back. Then one cuts this part out and makes a loan with instalments of it. A working capital term loan.
+N056 · Second. A trader has a cash credit account. Year after year it is overdrawn, and the lower part never comes back. Then the bank carves this part out and turns it into an instalment loan. A working capital term loan.
 > 9 C: "2. WORKING CAPITAL TERM LOAN (WCTL): the irregular part of the CASH CREDIT → a loan with fixed instalments"
 
 N057 · Old notes write that it must be done within ninety days. This comes from older circulars that no longer apply.
 > 9 C: "✗ '90 days': old restructuring circulars"
 
-N058 · And what applies today, if a big company doesn't pay? The banks look at it together for thirty days. Whoever has three quarters of the money and sixty per cent of the lenders decides for all.
+N058 · And what applies today, if a big company doesn't pay? The banks look at it together for thirty days. They sign an Inter-Creditor Agreement. Under it, lenders with three quarters of the money and sixty per cent by number decide for all.
 > 9 C: "STRESSED ASSETS Directions, 2025: REVIEW PERIOD 30 days · agreement binds all: 75% by VALUE + 60% by NUMBER"
 
-N059 · From fifteen hundred crore on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. And after a year, another fifteen.
+N059 · From fifteen hundred crore of exposure on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. That's extra provisioning. And after a year, another fifteen.
 > 9 C: "Borrower ≥ ₹1,500 crore: plan in 180 days after the review period · else extra provision 20%, + 15% at 365 days from the start"
 
 
@@ -240,7 +240,7 @@ N066 · Question three. What does the loan cost after tax?
 N067 · Eight and a quarter per cent.
 > 10 B: "11 × 0.75 = 8.25%"
 
-N068 · Question four. She says, the nine per cent of the preference shares are after tax only six and three quarters.
+N068 · Question four. She says, the nine per cent of the preference shares are after tax only six and three quarters. Is she right?
 > 10 C: "4. Preference 9% → 6.75% after tax?" · H: 6 s
 
 N069 · Wrong. There is no tax to save on the dividend.
@@ -297,7 +297,7 @@ N084 · Sixty-two, sub-section three.
 
 ## The quiet one and the strict one
 
-N085 · Look away from the screen. The uncle and the bank. Four differences between a preference share and a term loan?
+N085 · Shut the notebook. The uncle and the bank. Four differences between a preference share and a term loan?
 > 12 C: "Preference share or term loan: 4 differences?" · H: 14 s
 
 N086 · The dividend only if there is profit, the interest always. The dividend saves no tax, the interest does. No security, and security. Twenty years, and usually five to seven.

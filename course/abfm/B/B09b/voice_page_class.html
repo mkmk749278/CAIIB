@@ -1,0 +1,150 @@
+<title>B09b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/B/B09b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Two rows of numbers + Line by line + What the exam hides in it + How high is the hurdle? + Two things N-P-V can do + The short machine and the long one + How much for each rupee? + Thirty lakh and four wishes + Case: Kaivara Silks, Chintamani + Six by lamplight + What is left over (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "Nobody has turned the light on yet. Shailaja sits before the sheet from yesterday. Above, the big numbers, below, the small ones. She has added up the small ones three times, and each time it was the same. Eleven point three eight. So that's what the pumps are worth today, all five years together. And they cost ten. What is left over, one point three eight crore, is the most important number in the whole of Module B. It has a name. Net present value, NPV. And it carries more marks than anything else in this subject. Let's do it slowly once. Each year's money times its factor. Three times point eight nine three, two point six eight. The next three years give two point three nine, two point one four, and one point nine one. And the last one, four times point five six seven. Two point two seven. All together eleven point three eight. Minus ten. Plus means, take it. She gets back her ten crore, and twelve per cent for each year on it, and then one point three eight on top. And if exactly zero comes out? Then she earns just her twelve per cent, not a rupee more. She can take it or leave it. Now you. Fifty lakh out. Twenty-two, twenty-four, and twenty come back. Factors for ten per cent, point nine oh nine, point eight two six, point seven five one. Twenty, nineteen point eight, fifteen. Fifty-four point eight. So plus four point eight lakh. If the same comes each year, you save yourself work. Twenty-five lakh for four years, annuity factor three point zero three seven. The machine costs seventy. Seventy-five point nine minus seventy. Five point nine. In a case, they hardly ever give you the cash flows. They give you profit, depreciation, working capital and the scrap. That's why we had the class about cash. Three places where marks are lost. Working capital goes out in year zero. In the last year, back again. And in the last year, also the salvage value. And the money of the first year is already discounted once. Only the money on the first day stays as it is. Two projects cost two hundred lakh each, and each brings two hundred and thirty after a year. But the first is calm and needs ten per cent, the second is risky and needs fifteen. Which ones do you take? The first has nine lakh over. The second exactly nothing. So the same money, and yet not the same project. The rate decides. Where did the twelve per cent come from? Shailaja's money costs eleven point one. But pumps are riskier than hammers, so she puts a little on top. That is the hurdle rate. Picture a runner. If the hurdle is at twelve, the project must jump at least twelve. A calm project has a lower one, a wild one a higher one. An investor who gives money to young firms has one as well, only much higher. Cost of capital ten per cent, risk premium four. A project brings thirteen. Does it get over? No. The hurdle is at fourteen. The net present value has two good habits. First, you may add it up. If the pumps bring one point three eight, and a new shed zero point four, both together bring one point seven eight. This sounds natural. But with percentages it doesn't work. You can't add twelve per cent and fifteen per cent. Second, you may use a different rate for each year, if interest changes. And suppose somebody wants to buy Shailaja's plan from her, before she has even begun. What must they pay at least? One point three eight crore. The value is there already, though not a single pump is standing. Now a thorn. One machine lives three years and has a net present value of six lakh. The other lives five years and has eight. Is eight better? Not certain. After three years, the first is free for the next round. So make both into a yearly amount, the equivalent annual annuity. NPV by annuity factor. Six by two point four eight seven, two point four a year. Eight by three point seven nine one, two point one. The short one wins. NPV tells you how many rupees are left over. But if money is scarce, you want to know, how much do I get for each rupee that I put in? Eleven point three eight by ten. One point one four. Each rupee becomes one rupee fourteen, in today's money. This is the profitability index. Its other name is benefit-cost ratio. More than one, take it. Less than one, leave it. And exactly one is the same as zero with NPV. Now you. Forty lakh are invested, the present value of all inflows is forty-six. The index, and what does it mean? One point one five. Each rupee brings one rupee fifteen of present value. The formula was asked in words. The ratio between what and what? Between the present value of future cash inflows, and the initial investment. Here the index shows what it can do. You have a budget of thirty lakh, not more. Three projects. A costs twelve, index one point three. B eighteen, one point two five. C fifteen, also one point two five. A is first, that's clear. Eighteen are left. And now B and C are level. Which one do you take? B. It uses up all the money. B brings four and a half, C only three point seven five, and three lakh would lie idle. So by the index you sort, but in the end the NPV of the whole basket counts. And if the budget isn't scarce, and the two projects are mutually exclusive? Then the index can lead you astray, since it loves small projects. Then take the higher NPV. Two projects, same price, same total inflow. The first brings the big money early, the second late. Which has the higher index? The one with early money. Five marks from the silk country. Saraswati wants a new loom for thirty-six lakh, and four lakh working capital. Four years, no salvage value. The profit after tax is five lakh each year. Straight-line depreciation. Dilip gives her the factors for twelve per cent. Annuity for four years three point zero three seven, and the last year alone point six three six. Question one. The cash flow each year? Depreciation nine, plus five. Fourteen lakh. Question two. The outlay in year zero? Forty. Question three. The present value of everything that comes in? Fourteen times three point zero three seven, forty-two and a half. And four lakh working capital from the last year, two and a half. Forty-five lakh. Question four. NPV, and the decision? Plus five lakh. Accept. Question five. The profitability index? One point one three. Somebody has turned the light on at last. Six short ones. One. NPV is zero. What does the project earn? Exactly the cost of capital. Two. Index zero point nine. Accept or reject? Reject. Three. Present value one hundred and twenty, index one point two. What was the outlay? One hundred. Four. The hurdle rate is made of which two parts? Cost of capital, and risk premium. Five. Different lives. With what do you compare? With the equivalent annual annuity. Six. Of two rivals, one has the higher NPV, the other the higher index. Which one? The higher NPV. Look out of the window for a minute. Say the rule for NPV and for the index, each with all three cases. Above zero or above one, take it. Below, leave it. Exactly on it, it's all the same. Do the loom of Saraswati again tonight at fifteen per cent, with an annuity factor of two point eight five five, and point five seven two. Does it still stand? At twelve per cent, one point three eight is left over, says Shailaja. And at fifteen? Less, says Dattatreya. And at twenty? He works it out, and draws a minus sign. Then somewhere in between there must be a rate at which exactly nothing is left. Tejas looks up. This rate, he says, is what my boss always asks for."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

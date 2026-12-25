@@ -31,3 +31,22 @@
 | B04 | The photo has a beard. | A man covers his face with a folder before a court. | Kumaradhara Bank, Malpe; Mulki Merchants Bank: Yamuna, Ronald |
 | B06 | Lobo's cheque under a cup. | "Five hundred rupees and a goat." | Kumaradhara Bank, Malpe; Hebri Hills Bank: Vimala, Harish |
 | B16 | A roll of paper with a red ribbon, twelve cents behind the church. | Forty tons at minus eighteen, Nikhil before a freezer with a key. | Kumaradhara Bank, Malpe; Amasebail Forest Bank: Ganga, Victor |
+| A20 | The green folder with three letterheads. | "Can one just sell half of Delhi?" | Kumaradhara Bank, Puttur; Sonda Grameen Bank, Sirsi: Lakshmi Hegde, Moinuddin |
+| A26 | The room behind the water tank, the red book of 1991. | Seetharam's question about the fire, on the newspaper's edge. | Kumaradhara Bank, Puttur; Kanva Bank, Channapatna: Rajalakshmi, Imtiaz |
+| A27 | The question pinned over the kettle. | Mubina's helmet, the new branch at Malpe, rain. | Kumaradhara Bank, Puttur; Shanta's group, Sringeri: Shanta, Irfan |
+| B03 | The fourteenth, a quarter to six, cash slips. | "Is that really him?" | Kumaradhara Bank, Malpe; Saligrama Commercial Bank, Kota: Susheela, Aslam |
+| B05 | A newspaper, a man with a folder before his face. | A grey cheque falls out: "Why is this worth money?" | Kumaradhara Bank, Malpe; Basrur Traders Bank: Sharada, Vincent |
+| B09 | Four men with one cheque each. | The man with the empty account, two months on a boat. | Kumaradhara Bank, Malpe; Belthangady Valley Bank: Yashwanti, Cyril |
+| B18 | Forty thousand and three loans, "Aren't you one bank?" | The gold chain given for safe keeping. | Kumaradhara Bank, Malpe; Shiroor Toll Bank: Kusuma, Rafiq |
+| B20 | "Where is this person?" A company born on Tuesday. | "Another book. A thicker one." | Kumaradhara Bank, Malpe; Tonse River Bank, Kemmannu: Lydia, Mahabala |
+| A23 | Girija's three newspaper pages with jasmine. | "And who watches it?" | Kumaradhara Bank, Puttur; three visitors from Bhadravathi: Sumangala, Feroz, Thomas |
+| A17b | It was a white car with leather seats, and the bank had… | There's a price list, she says. | Devarayanadurga Commercial Bank, Tumakuru (Shailaja, Gurumurthy) |
+| A21 | "They are selling the banks." The cousin has underlined it twice, and… | And she wants to know if the RBI can really come to them too. | Gersoppa National Bank, Honnavar (illustrative public sector bank; Indumati, Ravindra) |
+| C01 | It's ten in the morning in Raichur, and already hot. A man… | And what happens when it really gets to Chandigarh? | Manvi Town Bank (Yallamma, Ambrose) |
+| C02 | Savitri has turned over nine sheets of the calendar. On the tenth… | Does he owe her something? | Maski Rock Bank (Farzana, Hanumantha), loss 32 → 30, trouble 2 → 32 in all |
+| C03b | Rukmini's holding her purse open. A hundred rupees? Two hundred? The man… | Now you'll tell me on what day you brought him the bags. | Shorapur Fort Bank (Veeresh, Shahida): 80 → 96, micro 57.6 needed, 50 given, short 7.6; accounts 400 → 440 |
+| A24 | Everybody looks at the lion on Girija's newspaper. Gold loans in five… | We bring the customers, you bring the money. | Savandurga Finance, Magadi (Pankaja, Shivaprasad) |
+| A25b | The owner of Simha Finance is called Narasimha, so the lion explains… | And then came a man called Narasimham. | Makalidurga Bank, Doddaballapur (Hamida, Prasanna) |
+| B02 | Name, he has written down. The rest of the form is blank.… | Five crore, says the cheque. | Someshwara Bank, Ullal (Hemalatha, Denzil) |
+| B02b | The young man has brought sweets for the staff. He praises the… | Tomorrow is the fifteenth, he says. | Kaup Lighthouse Bank, Kaup (Savita, Naveen) |
+| B07 | I promise to pay Lobo five hundred rupees and one goat. Signed,… | In the light, one can see that a nought looks newer than the others. | Moodbidri Pillars Bank, Moodbidri (Prema, Wilson) |

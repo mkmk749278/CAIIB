@@ -1,0 +1,150 @@
+<title>B18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/B/B18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Forty thousand and three loans + First the customer + Then the bank + And if nobody says anything + A debt is also worth something + To make it over + A life in a paper + Case: Shiroor Toll Bank + Six notes from the bundle + Three in a queue (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "On the counter lie forty thousand rupees, and they still smell a little of ice. The scooter loan, says Nikhil. The loan for the boxes, says Leelavathi. Jacinta looks from one to the other. Aren't you one bank? She has three loans. One of them is very old, so old that no court would help us with it any more. Nineteen old questions ask just this. A customer pays, and says nothing about it. Which loan does the money go to? It's a queue with three people. The first who opens his mouth decides. First comes Jacinta. If she says, this is for the scooter, it's for the scooter. The bank may take it or not, but if it takes it, then for that. And if she says nothing, but lays down exactly the amount that's due on the scooter? Then the money speaks for her. That counts as if she had said it. Now a question from the paper. A customer has five loans. Two of them are time-barred. One of the five is for fifty thousand, that's loan D. The others are all smaller. He pays exactly fifty thousand, and writes nothing. Where does it go? To loan D. The amount fits just that one. But don't be too quick with it. The amount must really point at one loan alone. If the customer says nothing, and nothing gives a hint, then it's the turn of the bank. It may choose any debt that is lawful and due. And the old one too, the time-barred one? Yes. That surprises nearly everybody. The debt is still there. Only the court no longer helps to collect it. They ask it like this as well. A, the bank may use a payment without instruction for a time-barred debt. R, section sixty gives the creditor this choice. Are both true, and does R explain A? Both true, and R explains A. Mr. P pays in twenty-five thousand, and writes no account number. He has a loan with ten thousand overdue. What may the bank do? Take ten thousand for the loan, and credit the other fifteen to his account. Two loans, ten thousand and five thousand, both due. He pays eight thousand, without a word. Who decides? The bank. If it wants, five for the small one, and three for the big one. And if he pays twenty-eight thousand? Then both are paid, and thirteen thousand is left over for him. Third case. The customer says nothing, the bank says nothing either. The money simply lies there. Then the calendar decides. The oldest debt first. In England there was a case about it, more than two hundred years ago, a man called Clayton. Since then every banker says, Clayton's rule. Where does one need that every day? In a cash credit account. In the morning a sum goes out, at noon one comes in, and so on for years. Let's work one out. On Monday ten thousand goes out. On Tuesday twenty thousand. On Wednesday eight thousand. On Thursday twenty thousand comes in. What does it pay? Monday completely, that's ten. And ten from Tuesday. What's still open? Ten thousand of Tuesday, and eight of Wednesday. Eighteen thousand. And if two debts are of the very same day? Then each gets its share, in proportion. So say it once yourself. Who comes first, who second, what third? The debtor, the creditor, the calendar. Jacinta makes it short. For the boxes, she says. And don't argue in front of customers. Now to the second thing, a debt given as security. Lobo comes in. A hotel owes him sixty thousand for nets, and he would like a loan. Can he give us this debt as security? One can't lock it up. It's only a right to demand something. The Transfer of Property Act calls it an actionable claim. If the debt is secured by a mortgage or a pledge, does it still count as an actionable claim? No. And the fixed deposit receipt? Somebody brings his own FD receipt, and wants a loan on it from the same bank. Is that a pledge? No, and it's a favourite trap. A deposit isn't a thing. It's a debt that the bank owes him. The bank takes it by assignment, or it simply sets one off against the other. To transfer such a claim to somebody else is to assign it. Section one hundred thirty. How? With a handshake? No. In writing, and signed by the one who gives it. Whether he gets something for it doesn't matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith? Then it has paid, and is free. The bank can't ask the hotel for the money again. So the bank writes to the hotel at once. Is the assignment between Lobo and the bank invalid without this letter? No. Between those two it's complete with the signature. The letter only binds the hotel. If the hotel doesn't pay, may the bank go to court in its own name? Yes. It needn't ask Lobo. But it gets nothing better than what Lobo had. The hotel says, ten thousand of that was for torn nets, he still owes me those. How much does the bank get then? Fifty thousand. With a cheque it would have been different. A holder in due course gets it clean. Whoever takes a claim gets it with all its stains. Life insurance too is given as security. But not by section one hundred thirty. It has its own rule in the Insurance Act. Which section? Section thirty-eight. And marine and fire policies are also outside. And then there's a policy with a curious name. A firm insures the life of its best man, because without him nothing works. The keyman policy. Who's the key man? An employee, or somebody who is otherwise tied to the business. The firm pays, and the firm gets the money. And tax? Usually money from a life insurance policy is free of tax. Here? No. Here it isn't. Five marks from the toll gate. Rafiq has a tea stall and three loans with the Shiroor Toll Bank. January, eight thousand. March, twelve thousand. June, thirty thousand. All are due. Question one. He pays thirty thousand, exactly, and says nothing. To which loan does it go? The June loan. The amount points to it. Question two. He pays fifteen thousand without a word, and Kusuma, the officer of the bank, puts it to the June loan. May she? Yes. It was her choice. Question three. Suppose she had chosen nothing either. Where does the fifteen thousand go? January completely, eight. And seven to March. Question four. He gives the bank his claim against a bus company, by word of mouth. Is that valid? Invalid. In writing, and signed. Question five. In writing now, but the bus company was told nothing, and has paid Rafiq. Can the bank still ask the bus company for the money? No. Six notes from Jacinta's bundle. One. Who chooses first? The debtor. Two. If he's silent? The creditor. Three. First in, first out. Whose rule? Clayton's. Four. Two debts of the same day? In proportion. Five. A fixed deposit. Goods, or an actionable claim? An actionable claim. Six. Life insurance is assigned under which Act? The Insurance Act, section thirty-eight. Look out of the window for a minute. The three in the queue, and then the two things that make an assignment safe. Debtor, creditor, calendar. A signed paper, and a letter to the one who must pay. Next time you pay something on two bills, write on it which one is meant. Lobo signs, slowly, with his tongue between his teeth. Then he puts the pen back in its place, very neatly. Behind him Jacinta is already waiting again. My gold chain, she says. I gave it to you to keep safe when I went to Mangalore. May I have it back? Nikhil looks at the screen, then at Leelavathi. And there's still the old loan open. Do we have to give it back?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

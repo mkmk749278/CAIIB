@@ -1,0 +1,150 @@
+<title>C01b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C01b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C01b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Mind your head + The book is put right + What this road doesn't see + Three ways to calculate the cost + Wear, too slow, too far away + If everything had to go tomorrow + The people who stand in front + Case: Panemangalore Tiles + Six beams + The floor (N001–N083)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N083", "text": "There, now it's happened. Akash holds his forehead, and the beam of the old roof is still trembling a little. I did tell you, says Rohini. She presses a cold steel cup into his hand. Padmini has been standing in the middle of the hall for some time and looks up. This roof, she says. What does it stand for in the book? At forty thousand, reads Akash. And to build it again? She doesn't answer. She just smiles. Today we walk the first road. What does the firm own? From this come two sums that the exam wants to see worked out, with preference shares in it as a trap. In the book, equity stands at thirty-two crore. That is assets of fifty, less eighteen that belong to others. But the book has kept the old prices. So Padmini walks through the hall and corrects it. The ground and the halls are worth six more than it says. Then Rohini's key fits a gate behind the factory. A piece of land by the sea, with nothing on it. Goats. It earns nothing. Does one leave it out? No. One adds it, at today's market price. Four crore. But only once. If the rent for a piece of land is already in the income sum, one may not add the land on top. And then Padmini finds a letter in a drawer. The tax office wants two crore. Rohini is arguing with them. In the balance sheet there's nothing about it. What does she do with it? Take it off. What isn't written down can cost money all the same. So thirty-two, and six, and four, less two? Forty crore. For one crore shares that's forty rupees each. Check it from above. The assets are now sixty. The debts, with the tax, twenty. Is this a fair price, asks Nazeer hopefully? It's the floor, says Padmini. One doesn't sell below it. She opens a bag of Kudla Crisp. Children know this name. Shops order it by telephone. Where in our sum does the name on the bag appear? In none. Neither the brand, nor the customers, nor what the people here can do, nor the growth. So for which firms does this road fit well? For those that consist of things. Land, buildings, holdings in other firms. Or if a firm is being closed. A young software firm with twenty laptops? No. There the value goes home in the evening. Now to the big roaster, Akash asks what it's worth. Padmini asks back. What would it cost to get one today that does the same work? Perhaps a newer, smaller one. That's the replacement cost. Or what would it cost to build exactly this one again, screw by screw? That's the reproduction cost. The cost to build an identical copy. For an old roaster like this, which one makes sense? Replacement. Reproduction one takes only for things where it has to be exactly this one. A temple door, for example. And the third way, the summation method, is for a company that only holds other companies. One values each by itself, and adds up. A question says, the cost approach is based above all on what? On sales? On share prices? Or on the cost of making or replacing the assets again? On the cost to recreate or replace the assets. So let's calculate the roaster. A modern one, metal and wages, twelve crore. Is that everything? No. Somebody has to carry it here, set it up, plan it, finance it. And whoever builds it wants to earn something. Another three. But ours isn't new. What comes off? First it's worn. Three crore. Second, it's old-fashioned. It needs twice as much gas as a new one. That's functional obsolescence. One and a half. Third, there's something outside that the machine can do nothing about. Lorries have to go a long way round since the new road was built. It costs another half a crore. What do you call this one? External. Or economic obsolescence. What's left? Ten crore. This is the depreciated replacement cost. And the depreciation from the books? That's only wear, by a rule. The other two don't appear in the books' depreciation. One small ratio puts the market price beside this number. What the market pays for a firm, divided by what it would cost to build it up again. It's called Tobin's Q. Rohini has become quiet. And if I don't find anybody? If I have to shut down? Then we calculate the liquidation value, says Padmini gently. Only on paper. Whoever has to sell quickly doesn't get the full price. Let's say seventy per cent of the fifty in the book. How much is that? Thirty-five. Then the creditors come, eighteen. And closing down costs as well, two. What remains for Rohini? Fifteen crore. Fifteen rupees a share. Which of the three do people often forget? The costs of winding up. And if one has a few months' time? That's an orderly liquidation, and brings more than a forced one. Now the sum from the exam. A bank is being closed down. Its things bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares for sixty crore, at ten per cent. What's left belongs to the ordinary shareholders. But who gets paid before them? The preference shareholders. And they get something else too. For two years they got no dividend, and theirs is cumulative. That means, what isn't paid piles up, and comes first. How much is that? Twelve crore. So all of it now. Four hundred twenty-five, less the debts, less the sixty, less the twelve. And per share, with ten crore shares? One hundred seventy-three crore. Seventeen rupees thirty. If you forget the arrears, you get eighteen fifty. You can be sure that this number is among the options. And one that looks strange. Net value one thousand two hundred crore. On top comes interest that the firm still gets, and they only say, between forty and sixty. Which number does one take? The middle. Fifty. Twenty crore shares. The redemption value per share? Sixty-two fifty. Five marks from the river bank. Sunanda inherited a tile factory, and Elton wants to restructure it for her. All numbers in crore. The assets are worth one hundred. Outside debts thirty-eight. Preference shares twenty, at eight per cent, cumulative, and one year unpaid. A penalty of two point four is probable. And there are two crore ordinary shares. Question one. The arrears on the preference shares? One point six. Question two. The net asset value for the ordinary shareholders? Thirty-eight. Question three. Per share? Nineteen rupees. Question four. Elton wants to add the unused store once more, eight crore. May he? No. It's already in the hundred. Question five. Going by the earnings, a share would be worth thirty-one. The textbook fair value is the average of the two. How much? Twenty-five. Six low beams, six quick questions. Duck in time. One. An exact copy. Which cost? Reproduction. Two. Same use, new design? Replacement. Three. Add the parts of a holding company. What's this method called? Summation. Four. Unused land. Add or leave out? Add, at the market price. Five. New it costs twenty. Wear four, functional two, external one. What's left? Thirteen. Six. Tobin's Q. Market value sixty, replacement cost forty. How much is it? One point five. Now everything from your head. From the book value to Kudla's net asset value. What was added to the thirty-two, and what came off? Halls and ground, higher. The land with the goats, on top. The tax letter, off. Look around your own room. What would it cost to buy everything again? And what would a dealer give you tomorrow? Forty crore, says Rohini, and locks the gate. For the goats too. Akash still has the steel cup in his hand. Then Nazeer's phone rings. It's his broker. Malnad has gone up by two rupees today. He beams. My firm, he says, gets a new value every minute, for nothing. And you need a whole week for this hall?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

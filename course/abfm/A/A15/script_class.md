@@ -293,7 +293,7 @@ N084 · Traditional.
 
 ## A clean sheet
 
-N085 · Look away from the screen. From where do the two halves of BARS come?
+N085 · Turn the phone face down. From where do the two halves of BARS come?
 > 11 C: "BARS = ? + ?" · H: 9 s
 
 N086 · The numbers from the rating scale. The sentences from the critical incidents.

@@ -1,0 +1,150 @@
+<title>C01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The bowl in the middle + What stands in the book + Three things people believe + Three roads + The number on the rule book + Worth to whom? + One company, three numbers + Two sides of one sheet + Does she earn enough at all? + Case: Jamalabad Biscuits (N001–N096)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N096", "text": "Nobody touches the cashews. They're still warm, the whole office smells of them, and the bowl stands exactly in the middle of the table. On one side sits Rohini Shenoy, sixty-four, who built this factory. On the other side sits Nazeer, who wants to buy it. By Friday, if possible. And between them sits Padmini, who gets paid for saying a number. Everybody looks at her. She takes a nut. Don't you have it yet, asks Akash? He comes from the bank, Nazeer wants to borrow the money there. I have it three times, says Padmini. That's the trouble. Where these three roads come from, what they're called in the rule book, and why one gets different numbers on them. That's today. The exam has asked it more than thirty times. Akash has the balance sheet with him. Here, he says, share capital and reserves, thirty-two crore. So it's worth thirty-two. Padmini knocks on the wall. What did you pay for this ground, Rohini? Eleven lakh, she says. In nineteen ninety-four. The book remembers what one once paid. The buyer asks what will come. Which of the two looks forward? Market value. It's made of what people expect for the future. Some books call it economic value. If a question asks for the two basic kinds of value of a business, these are the two. Book value, and market value. And under both of them lies something quieter. What is it worth, if one looks only at the cash that it will bring, calculated to today? That's the intrinsic value. Nazeer smiles. Or what the next person will pay me for it. Then you're only hoping for somebody who's sillier than you, says Padmini. That's not a value. That's a hope. With a bond, by the way, all this would be easier. There it says on paper what comes and when. And a share? What's printed on it as a promise? Nothing. No fixed interest, no end date. Akash opens his laptop. Then I calculate it properly, and then we have the truth. He believes three things that many believe. Say each time whether it's true. One. A valuation made with numbers is objective. No. Behind each number stands somebody who guessed it. And he often knows already what should come out. Two. A good valuation from six months ago still holds today. No. A new competitor, higher interest rates, and it's old. Three. The more numbers go in, the better. No again. With each number another mistake can creep in. Take as few as you need. This is called the principle of parsimony. Who needs such valuations? The investor who picks shares. The buyer who names a price. And a firm that wants to become worth more. Now to the table. Suppose you want to buy a used scooter. How do you find out what it's worth? You look what others pay for one like it. That's the first road. The market approach. Or you want to deliver milk with it. Then you ask what it'll bring you each month. The income approach. Or you ask what it costs to put together one just like it. The cost approach. Market, income, cost. The first letters make MIC. Like the thing one speaks into. If somebody offers you a fourth, the profit and loss approach? Doesn't exist. This question came several times. Under each road lies one thought. Under the market, that the price settles where buyers and sellers agree. Under income, that one looks forward to something. And under cost? Have a guess. Substitution. Nobody pays more than what a replacement of the same use would cost. Which road looks only at what the business owns? Cost. It's also called the asset-based approach. Some teachers add a fourth to these. Where one treats a company like an option. The contingent claim approach. This whole thing stands in the International Valuation Standards. In short, IVS. And now please listen closely, for the number has changed. In all old question papers it says, the three approaches are in IVS one hundred five. Since the thirty-first of January twenty twenty-five they're in one hundred three. And what's in one hundred five now? The models. The calculating tools. So let's count through it. One hundred two, what kind of value is meant at all. One hundred three, the approaches. One hundred four, the data. One hundred five, the models. Under today's standards, which number has market, income and cost? One hundred three. And if the question says expressly, under the framework of twenty twenty-four? Or only one hundred five is among the answers? Then one hundred five. Nazeer gets impatient. Then what's it worth now? Padmini asks back. To whom? To anybody. Two who don't know each other, both willing, nobody in a hurry, properly offered. That's the market value. Between exactly these two, you and Rohini, with what each of you has from it. That's the equitable value. Only to you, Nazeer, with your plans. Have a guess. What is that called? Investment value. Or simply worth. And if your lorries and her nuts together bring more than each alone? Then there's something extra. Synergistic value. And if everything has to be sold off piece by piece? Liquidation value. Then there's a word that means two different things. Fair value. In the Indian accounting standard, Ind A-S one hundred thirteen, it's the price one would get for a thing today, in an orderly sale in the market. There are three levels for how good the proof is. A price from the exchange for exactly this thing. Then something similar that one can observe. Have a guess. What is left for the third level? Own estimates, which nobody can observe. And in Indian textbooks on shares fair value means simply the average of two numbers. What the assets come to per share. And what the earnings come to per share. Assets forty rupees a share, earnings sixty. Fair value? Fifty. Before Padmini shows what she has for Rohini, let's take a firm out of the exercise book. We walk all three roads. First cost. Assets eight hundred, liabilities three hundred. What's left? Five hundred. Then the market. Similar firms are sold at eight times their operating profit before depreciation. Ours makes a hundred. That's for the whole firm. But the lenders have two hundred of it. What are the shares worth? Six hundred for the owners. Then income. Next year seventy-two of cash for the whole firm, growing four per cent for ever. One wants twelve per cent. So seventy-two, divided by twelve less four per cent, and then the same two hundred of debt come off. What are the shares worth? Nine hundred, less two hundred. Seven hundred. Five hundred, six hundred, seven hundred. And the mistake that costs marks? Akash compares the eight hundred for the whole firm with the five hundred for the owners. What did he forget? To take off the debt. One can only compare owner with owner. And what does one tell the client? Not one number, but a range. One lays the three next to each other. This is called the blended view. On the chart it looks like a football field. Another sum comes from the balance sheet, and it's easy marks. One firm, three ways. First the asset-liability approach. Total assets six hundred. Current liabilities one hundred. The value? Five hundred. Now from the other side, the investor claim approach. Who has a claim on it? Share capital fifty. Reserves one hundred fifty. Secured loans two hundred. Unsecured one hundred. All together? Again five hundred. That's no accident. A balance sheet always has two equal sides. And the third one, the stock and debt approach, takes prices from the market. All shares together three hundred eighty, the debt two hundred ninety. What does that make? Six hundred seventy. Which one is different from the other two, and why? Stock and debt. It's the only one that takes market values. And a small one, turned round, it came in an old paper. Something brings eighteen lakh a year, and that's twelve per cent of what it cost. The cost? A hundred and fifty lakh. Divide, don't multiply. Rohini has listened for a long time. I made five crore twenty-five of profit, she says quietly. Isn't that good? Good, says Padmini. But your own money in there also wants a wage. Forty crore are working in this firm. They cost twelve per cent. What must come in, so that everybody is content? Four point eight crore. And what does the firm earn from its work, after tax, before interest? Eight crore, less a quarter. How much is that? Six. So six earned, four point eight needed. One crore twenty is left over. This is the economic value added, EVA. It goes the other way as well. Six of forty is fifteen per cent. Fifteen less twelve? Three per cent of forty, one crore twenty again. What does the usual net profit forget, which EVA counts? What the owners' own money costs. Five marks from below the rock. Radhamani wants to sell her biscuit factory. Savio, her son-in-law, thinks he can calculate. All numbers in crore. Total assets ninety, current liabilities fifteen. Share capital ten, reserves twenty-five. And two loans, thirty secured and ten unsecured. Question one. The asset-liability approach? Seventy-five. Question two. The investor claim approach? Also seventy-five. Question three. Firms like hers sell for six times operating profit before depreciation. She makes fifteen. Net debt is forty. What are the owners' shares worth? Fifty. Question four. Which of the standard approaches was that? Market. Question five. A neighbour wants to have it because her recipes would fill his empty ovens. For him alone it's worth more. Which basis of value? Investment value."}]}, {"file": "part_2.mp3", "section": "Six cashews + Three fingers (N097–N114)", "turns": [{"speaker": "Teacher", "first": "N097", "last": "N114", "text": "Six nuts out of the bowl. One. Market, income, cost. Today's number in the standards? One hundred three. Two. Which approach rests on substitution? Cost. Three. Present value of the expected cash? Intrinsic value. Four. Use no more inputs than you need. What's this principle called? Parsimony. Five. Earned ten after tax, capital fifty at twelve per cent. EVA? Four. Six. Exit price in an orderly sale. The word? Fair value. Look away from the screen, and hold up three fingers. Which road does each one stand for, and which thought lies under it? Market, the price on which people agree. Income, what one expects. Cost, what a replacement would come to. Ask at home what your old scooter is worth. Then ask, to whom? Rohini stands up. Before you value my cashews, she says, look at my walls. She takes a key off a nail. And watch your heads, she says at the door. The roof was built for me, not for bankers."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

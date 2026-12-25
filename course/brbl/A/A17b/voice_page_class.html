@@ -1,0 +1,150 @@
+<title>A17b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A17b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/A/A17b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "White, with leather seats + One court for everything + The list of the borrowers + The man in the white car + Time stands still + Case: Devarayanadurga Commercial Bank, Tumakuru + Five, very fast + Three lists in your head (N001–N069)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N069", "text": "It was a white car with leather seats, and the bank had been closed for five months. The old director drove past the queue every morning. He even waved. I was twenty-four, says Mubina. I wrote down the number. When a bank is dead, its money is usually not simply gone. It sits somewhere. With borrowers who now think they don't need to pay any more. And sometimes with those who ran the bank. This part of the Banking Regulation Act, part three A, is asked less often than the last class, so we go quickly. It was put into the Act later, and it has just one purpose. Faster. The first trouble was the courts. The bank had cases in Mysuru, in Kochi, in Chennai. Each one took ten years. So the law says, now there's only one court. The High Court which closes the bank decides about everything that anybody wants from it, and everything it wants from others. And if another law says something different? This chapter wins. Over the Companies Act, and over the rules for civil and criminal courts. The liquidator makes a list of all open cases, within three months of the winding-up order. Then they can be brought here. Only what already lies with a High Court or the Supreme Court as an appeal stays there. Somebody wants to sue the closed bank in his own town, in a civil court. Can he? No. Only the High Court which is closing the bank. Mubina sat in a cellar for weeks and wrote lists. Whoever owes the bank something goes on it. For this there are six months, again from the winding-up order. So keep the two apart. The list of the court cases, three months. The list of the borrowers, six. What details must go on this list? The fourth schedule tells you. Who he is and where he lives. How much he owes, and at what interest, up to which day. Which papers there are. And what we want from him. And she had to swear that it is true. If there is a security, what it is worth. If there is a guarantor, his name too. And if the borrower has died, the names of his heirs. Then the judge goes through the list, and what he signs is worth as much as a judgment. There's no long case any more. If a borrower was not there on this day, he can come within thirty days and say, that isn't right. And one thing doesn't go this short way. If a house is mortgaged, and somebody else has a right to it as well. And if shareholders have not yet fully paid for their shares, the court can call for the rest too. How long does the liquidator have for the list of the borrowers? And how long does a borrower have who was not in court? Six months. And thirty days. And now to the director. Usually, whoever accuses you must prove it. Here, the law turns it round. If there are good signs that he did damage, then he must prove that he is innocent. The burden of proof lies with him. But the car belonged to his wife. On paper, yes. But everybody knew who paid for it. And the court may take such things away too, if somebody else only lends his name. And if five directors did it together, one can be made to pay for all five. Then there is the public questioning. The liquidator writes in a report who caused the loss. The judge can call directors, founders and auditors, and they sit there and answer on oath, before everybody. And whoever isn't fit for such a post may be kept away from all companies, for up to five years. Even if it was no fraud, only carelessness. But I left the bank two years ago, says one of them. That doesn't help him. The law covers both current directors and past directors. All of them must help the liquidator, whether they like it or not. And what stands in the books of the bank counts against them, until they prove the opposite. For small offences, the High Court can decide in a short trial. For larger ones another judge must sit there, not the one who is closing the bank. That is only fair. A director resigned one year before the closing. The bank's books say that he took a loan without papers. Who must prove what now? He must prove that he is not to blame. That he resigned does not save him. Debts can grow too old, and then nobody can ask for them in court. Vikrant knows this from his law books. Three years. But the closing of a bank takes longer than that. So what now? The clock stops. From the day on which somebody asked the court to close the bank, the time isn't counted. And against the directors, it is even sharper. For contracts, there is no time limit at all. For all other claims it is twelve years, or five years after the first liquidator came. Whichever is longer. How does the money come in then? With the permission of the High Court, like unpaid land revenue. The liquidator sends a certificate to the Collector, and his people collect it. And if somebody refuses to hand over the bank's records or assets, or will not open the door? The Chief Judicial Magistrate helps, and in the big cities the Chief Metropolitan Magistrate. And the RBI keeps an eye on it all. It can ask for papers from the liquidator. If the Government or the court wishes it, it inspects the closed bank too, and both of them get the report. Can one appeal? If it is about more than five thousand rupees. An old sum again. A petition was filed in January, and the order came in August. From when does the clock stand still? From January. Now a case for five marks, from Tumakuru. The Devarayanadurga Commercial Bank is being closed. The petition came on the first of March, and the order on the first of June. Shailaja works for the liquidator. Gurumurthy was a director until last year. There is a farmhouse, bought in the name of his driver. The driver earns eighteen thousand rupees a month. Question one. By when must the list of the borrowers be ready? And the list of the open cases? By the first of December. And by the first of September. Question two. Can the farmhouse be taken? Yes. The driver is only an owner on paper. Question three. Gurumurthy says, prove it to me. Is he right? No. If there are good signs, he must prove that he did nothing wrong. Question four. For how long can he be kept away from companies? Five years. Question five. A borrower was abroad when the list was decided. What can he do? Go to the High Court within thirty days. Five short ones, and then we put the old papers away. One. Which court decides on all claims by or against a bank that is being closed? The High Court. Two. Which part of the Act is it, and what is it for? Part three A. For speed. Three. Which schedule says what must stand on the list of the borrowers? In the fourth. Four. To whom does the certificate go, if money is collected like unpaid land revenue? To the Collector. Five. The books of the bank, as evidence against a director? They count as true, until he shows the contrary. Turn the phone face down. Three schedules of this Act you know now. The third, the fourth, the fifth. What is each for? The third for the balance sheet, the fourth for the list of debtors, the fifth for the compensation. And three months, six months, thirty days? Three for the open cases, six for the borrowers, and thirty days for a borrower who wasn't there. If you like old newspapers, look up one bank that was closed in your state, and how long it took. And the car, asks Vikrant? The court took it, says Mubina, on a Thursday, and I drove it into the yard myself. I didn't even have a proper licence. She laughs, and stops. Don't tell the uncle. Anasuya doesn't laugh. So for a bank, she says slowly, one must do a lot wrong before it dies. And for smaller mistakes? Mubina opens the last page of the Act. There's a price list, she says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

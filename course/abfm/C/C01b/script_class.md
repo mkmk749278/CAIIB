@@ -1,6 +1,6 @@
-# C01b · "The First Road: What Does She Own?" · CLASS EDITION (r1, with cue sheet)
+# C01b · "The First Road: What Does She Own?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: C1.2 — Adjusted book value, replacement cost, liquidation value.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`: 32 + 6 + 4 − 2 = ₹40 crore.
@@ -63,7 +63,7 @@ N014 · Check it from above. The assets are now sixty. The debts, with the tax, 
 N015 · Is this a fair price, asks Nazeer hopefully? It's the floor, says Padmini. One doesn't sell below it.
 > 3 C: "ADJUSTED BOOK VALUE = a tangible FLOOR"
 
-N016 · She opens a bag of Kudla Crisp. Children know this name. Shops order it by telephone. In what line of our sum does the name stand?
+N016 · She opens a bag of Kudla Crisp. Children know this name. Shops order it by telephone. Where in our sum does the name on the bag appear?
 > 3 C: "The brand name in this sum → ?" · H: 5 s
 
 N017 · In none. Neither the brand, nor the customers, nor what the people here can do, nor the growth.
@@ -129,10 +129,10 @@ N034 · What's left?
 N035 · Ten crore. This is the depreciated replacement cost.
 > 5 B: "15 − 5 = ₹10 crore = DEPRECIATED REPLACEMENT COST"
 
-N036 · And the depreciation from the books? That's only wear, by a rule. The other two don't stand in there.
+N036 · And the depreciation from the books? That's only wear, by a rule. The other two don't appear in the books' depreciation.
 > 5 C: "✗ accounting depreciation alone"
 
-N037 · There's a small number for this as well. What the market pays for a firm, divided by what it would cost to build it up again. It's called Tobin's Q.
+N037 · One small ratio puts the market price beside this number. What the market pays for a firm, divided by what it would cost to build it up again. It's called Tobin's Q.
 > 5 C: "TOBIN'S Q = MARKET VALUE ÷ REPLACEMENT COST"
 
 
@@ -141,7 +141,7 @@ N037 · There's a small number for this as well. What the market pays for a firm
 N038 · Rohini has become quiet. And if I don't find anybody? If I have to shut down? Then we calculate the liquidation value, says Padmini gently. Only on paper.
 > 6 C: "LIQUIDATION VALUE: sold piece by piece, in a hurry"
 
-N039 · Whoever has to sell quickly doesn't get the full price. Let's say seventy per cent of the fifty in the book.
+N039 · Whoever has to sell quickly doesn't get the full price. Let's say seventy per cent of the fifty in the book. How much is that?
 > 6 C: "Book assets 50 × 70% = ?" · H: 5 s
 
 N040 · Thirty-five. Then the creditors come, eighteen. And closing down costs as well, two. What remains for Rohini?
@@ -162,25 +162,25 @@ N044 · And if one has a few months' time? That's an orderly liquidation, and br
 
 ## The people who stand in front
 
-N045 · Now the sum from the exam. A bank is being closed down. Its things bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares for sixty crore, at ten per cent. What's left belongs to the ordinary shareholders. But who stands in front of them?
+N045 · Now the sum from the exam. A bank is being closed down. Its things bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares for sixty crore, at ten per cent. What's left belongs to the ordinary shareholders. But who gets paid before them?
 > 7 C: "Bank being wound up (₹ crore): assets 425 · outside liabilities 180 · preference capital 60, 10% cumulative, dividend unpaid 2 years · equity shares 10 crore"
 
-N046 · The preference shareholders. And they get something else too. For two years they got no dividend, and theirs is cumulative. How much is that?
+N046 · The preference shareholders. And they get something else too. For two years they got no dividend, and theirs is cumulative. That means, what isn't paid piles up, and comes first. How much is that?
 > 7 C: "ARREARS: 60 × 10% × 2 = ?" · H: 8 s
 
 N047 · Twelve crore.
 > 7 B: "₹12 crore"
 
 N048 · So all of it now. Four hundred twenty-five, less the debts, less the sixty, less the twelve. And per share, with ten crore shares?
-> 7 C: "425 − 180 − 60 − 12 = ? · ÷ 10" · H: 15 s
+> 7 C: "425 − 180 − 60 − 12 = ? · ÷ 10" · H: 19 s
 
 N049 · One hundred seventy-three crore. Seventeen rupees thirty.
 > 7 B: "173 ÷ 10 = ₹17.30 a share"
 
-N050 · If you forget the arrears, you get eighteen fifty. You can be sure that this stands among the answers.
+N050 · If you forget the arrears, you get eighteen fifty. You can be sure that this number is among the options.
 > 7 C: "✗ ₹18.50: arrears forgotten"
 
-N051 · And one that looks strange. Net value one thousand two hundred crore. On top comes interest, and they only say, between forty and sixty. Which number does one take?
+N051 · And one that looks strange. Net value one thousand two hundred crore. On top comes interest that the firm still gets, and they only say, between forty and sixty. Which number does one take?
 > 7 C: "Interest 'between 40 and 60' → take?" · H: 5 s
 
 N052 · The middle. Fifty.
@@ -205,7 +205,7 @@ N057 · One point six.
 > 8 B: "₹1.60 crore"
 
 N058 · Question two. The net asset value for the ordinary shareholders?
-> 8 C: "2. 100 − 38 − 20 − 1.6 − 2.4 = ?" · H: 16 s
+> 8 C: "2. 100 − 38 − 20 − 1.6 − 2.4 = ?" · H: 20 s
 
 N059 · Thirty-eight.
 > 8 B: "₹38 crore"
@@ -231,7 +231,7 @@ N065 · Twenty-five.
 
 ## Six beams
 
-N066 · Six low beams. Duck in time.
+N066 · Six low beams, six quick questions. Duck in time.
 > 9 S: a row of low wooden beams
 
 N067 · One. An exact copy. Which cost?
@@ -246,7 +246,7 @@ N069 · Two. Same use, new design?
 N070 · Replacement.
 > 9 C: "REPLACEMENT"
 
-N071 · Three. Add the parts of a holding company.
+N071 · Three. Add the parts of a holding company. What's this method called?
 > 9 C: "Q3. Add up the parts → method?" · H: 4 s
 
 N072 · Summation.
@@ -258,13 +258,13 @@ N073 · Four. Unused land. Add or leave out?
 N074 · Add, at the market price.
 > 9 C: "ADD at market value"
 
-N075 · Five. New twenty. Wear four, functional two, external one.
+N075 · Five. New it costs twenty. Wear four, functional two, external one. What's left?
 > 9 C: "Q5. 20 − 4 − 2 − 1 = ?" · H: 6 s
 
 N076 · Thirteen.
 > 9 B: "13"
 
-N077 · Six. Tobin's Q. Market value sixty, replacement cost forty.
+N077 · Six. Tobin's Q. Market value sixty, replacement cost forty. How much is it?
 > 9 C: "Q6. 60 ÷ 40 = ?" · H: 5 s
 
 N078 · One point five.
@@ -273,7 +273,7 @@ N078 · One point five.
 
 ## The floor
 
-N079 · Look away from the screen. From the book to the floor, four steps. What was added to the thirty-two, and what came off?
+N079 · Now everything from your head. From the book value to Kudla's net asset value. What was added to the thirty-two, and what came off?
 > 10 C: "32 → ? → 40" · H: 10 s
 
 N080 · Halls and ground, higher. The land with the goats, on top. The tax letter, off.

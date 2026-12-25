@@ -258,7 +258,7 @@ N073 · Twenty per cent.
 
 ## Say it without the phone
 
-N074 · Look away from the screen. Three weaknesses of the internal rate?
+N074 · Suppose the light goes out, and the screen is black. Three weaknesses of the internal rate?
 > 10 C: "IRR: 3 weaknesses?" · H: 12 s
 
 N075 · It can have several answers. It puts the money out again at its own rate. And it prefers small projects, so it argues with N-P-V.

@@ -1,0 +1,150 @@
+<title>A21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/A/A21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A letter from the cousin + Fourteen, and then six + Who sits there, and who said yes? + The same as across the road + Does our red book hold for them? + Where the Government must stop + Case: Gersoppa National Bank, Honnavar + Five for the cousin + Three banks, one table (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "They are selling the banks. The cousin has underlined it twice, and Anasuya reads it aloud at the counter. A customer turns pale and holds his passbook tighter. Slowly, says Mubina. First, whom do they belong to, and since when? Then we look at what may be sold, and where the Government must stop. And on the way we get to know the law of all these banks. It looks a lot like the law of the State Bank. So today we only look for the differences. Go back to the night of the nineteenth of July, nineteen sixty-nine. The radio says that fourteen big banks now belong to the nation. All those with deposits of fifty crore or more. The Supreme Court stopped it at first, and then came a new law, the Act of nineteen seventy. In April nineteen eighty six more followed. There the line was two hundred crore. The law calls such a bank by a clumsy name, a corresponding new bank. It simply means, the new bank which corresponds to the old one. If you read this in the exam, think of a nationalised bank. Its authorised capital may go up to three thousand crore. At the State Bank it was five thousand, and at a rural bank two thousand. And who may close it? Again only the Central Government. And for votes there is the same wall, ten per cent, except for the Government. Until twenty thirteen, it was only one per cent. How many banks came in nineteen sixty-nine, how many in nineteen eighty? And what were the two lines? Fourteen, with fifty crore. And six, with two hundred. At the table are first the people who really run it, all day long. The whole-time directors, that is the managing director and the executive directors, at most four. An old book says two. How does one become such a director? An office looks for good people and tests them, the FSIB, the Financial Services Institutions Bureau. Then the RBI is asked. And the final yes comes from the Appointments Committee of the Cabinet, the ACC. This was in the exam, twice, and one answer key says the RBI. That is wrong. The Government appoints. The RBI only gives its opinion. Then come the others. One officer of the Government. One who knows about supervision, and the RBI suggests him. One worker and one officer from the staff of the bank. And one chartered accountant. How long must he have been one? This has come up again and again. Fifteen years. Ten is always there too, and it's wrong. The Government can add up to six more. And the outside shareholders elect one, two or three, depending on how much they hold. There the steps go by sixteen. Up to sixteen per cent, one. Up to thirty-two, two. Above that, three. The Board meets at least six times a year, and at least once in every quarter. Twenty per cent of a nationalised bank is held by the public. How many directors can they elect? And how many years must the accountant have? Two. And fifteen. Much is as at the State Bank. So only three things, the auditors, the dividends, and a Board that fails. The bank itself decides now what the auditors are paid. But the RBI must approve them first. Then dividends that nobody collects. For these there are three clocks, one after the other. First, thirty days to collect it. Then within seven days it goes to the unpaid dividend account. And after seven years to the Investor Education and Protection Fund, and now shares and bond money go there too. And if the Board fails, the Government can supersede it, on the advice of the RBI. First for six months, and altogether for twelve at most. The administrator cannot be a Government officer. And for income tax? The rural bank was a cooperative there, you remember. A nationalised bank counts as an Indian company. And once more, the pair of powers. Here it isn't called rules, but a scheme. Now Anasuya's old question. Must they obey the Banking Regulation Act as we do? Partly. There is one section that lists what applies to them. Section fifty-one. Think of it like this. Whatever protects the depositor applies to all. Inspection, directions of the RBI, loans to directors, nomination, the form of the balance sheet. They have all that too. And whatever is already in their own law doesn't. The licence, because they were made by an Act. The minimum capital, and the voting limit of the Banking Regulation Act. Does a nationalised bank need a licence under section twenty-two? And may the RBI inspect it? No licence. But an inspection, yes. And now to the cousin. May the Government sell? Yes, but not everything. Of the equity shares it must keep at least fifty-one per cent. One printed answer says, more than fifty. This is only nearly right. Tick fifty-one, if it is there. And only the equity counts, not the preference shares. With a rural bank the fifty-one is held by two together, the Centre and the sponsor. You know it from Thippeswamy and his green folder. There's a second wall for buyers from abroad. All foreigners together may hold at most twenty per cent of a nationalised bank. In a private bank it can be seventy-four. How does the bank get new money, then? It can sell new shares to the public. But first it must go to two authorities. It consults the RBI, and the Central Government must sanction it. Then there are more shares, and the Government's part becomes smaller, though it hasn't sold one. Let us calculate. The bank has shares of one thousand crore, and the Government holds sixty per cent. That is six hundred. It issues new shares for one hundred and fifty crore, and the Government takes none. Six hundred of one thousand one hundred and fifty. About fifty-two per cent. So that is still allowed. And with two hundred crore? Six hundred of twelve hundred is fifty per cent. That is too little. So how far may it go? Six hundred must be fifty-one per cent. Six hundred divided by fifty-one, times a hundred, is about one thousand one hundred and seventy-six, the new total. So a hundred and seventy-six crore of new shares, and not more. And if it wants to make its capital smaller? Then three times as many votes must be for it as against it. And below twenty-five per cent of the old capital it may never fall. The Government holds seven hundred crore of eight hundred in equity. Below which percentage may its share not go? And how much of this bank may foreigners hold at the most? Fifty-one per cent. And twenty. Five marks from Honnavar, where the river meets the sea. Suppose there were a public sector bank called the Gersoppa National Bank. Indumati prepares a public issue. Ravindra helps her. Equity is five hundred crore, and the Government holds three hundred. New shares for one hundred crore are to go to the public. Question one. What is the Government's share before, and after? Three hundred of five hundred, sixty per cent. Then three hundred of six hundred, fifty per cent. Question two. Is it allowed? No. Below fifty-one. Question three. Ravindra says, then the Government buys preference shares as well, and we count these towards the fifty-one per cent. Does this save it? No. The fifty-one per cent is measured on the equity only. Question four. Whom must they ask before the issue? Consult the RBI, and get the sanction of the Central Government. Question five. For the Board they have found a chartered accountant with twelve years of experience. Not enough. Fifteen. Anasuya writes back to the cousin, and she puts five things in the letter, so that he learns something. One. The authorised capital of a nationalised bank? Three thousand crore. Two. Who gives the final approval for an executive director? The Appointments Committee of the Cabinet. Three. The highest number of whole-time directors? Four. Four. For income tax, a nationalised bank is what? An Indian company. Five. Which section says what parts of the Banking Regulation Act apply to them? Section fifty-one. Look out of the window for a minute. State Bank, nationalised bank, rural bank. What is the authorised capital of each? Five thousand crore, three thousand, and two thousand. Five, three, two. And the lowest share for the Government? Fifty-one per cent of the equity. In the rural bank, together with the sponsor. On the internet, every listed bank shows who holds its shares. Look one up. How far is the Government from fifty-one? Anasuya closes the envelope. So nobody can simply sell half of Delhi, she says. The customer lets go of his passbook. It has a round thumb mark now. And then the telephone rings. It is the milk cooperative from the next village. They also have a bank, says the lady, a very small one. And she wants to know if the RBI can really come to them too."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

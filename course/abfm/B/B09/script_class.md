@@ -282,7 +282,7 @@ N082 · DuPont.
 
 ## Three bases, two blind eyes
 
-N083 · Look away from the screen. The accounting rate of return has three bases. Which?
+N083 · Now everything from your head. The accounting rate of return has three bases. Which?
 > 9 C: "ARR: 3 bases?" · H: 10 s
 
 N084 · Initial investment, average investment, and year by year on the opening book value.

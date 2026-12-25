@@ -14,7 +14,7 @@
 N001 · It is for twenty-five lakh. It has two lines across it, and account payee only. Everything looks right. Only the name says nothing to Leelavathi. Suvarna Traders. Who's that?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Opened three weeks ago, says Nikhil. While you were on leave. The gentleman was in a great hurry, and the electricity bill he wanted to bring later.
+N002 · Opened three weeks ago, says Nikhil. While you were on leave. The gentleman was in a great hurry, and he promised to bring the electricity bill later.
 > 1 S: a cheque for ₹25 lakh, an unknown name
 
 N003 · Leelavathi sits down slowly. The bank that pays has its four umbrellas. We today are the other one, the bank that collects. And we have only one umbrella. It is smaller, and it has a hole exactly there where the electricity bill is missing.
@@ -23,13 +23,13 @@ N003 · Leelavathi sits down slowly. The bank that pays has its four umbrellas. 
 
 ## Messenger or owner?
 
-N004 · A customer gives you a cheque on another bank. You fetch the money for him. What are you to him?
+N004 · A customer gives you a cheque on another bank, and you collect the money for him. What are you to him?
 > 2 C: "Collecting a cheque: customer = ? · bank = ?" · H: 6 s
 
 N005 · His messenger. In law it is said, he is the principal, and the bank is his agent.
 > 2 C: "CUSTOMER = PRINCIPAL · BANK = AGENT"
 
-N006 · It becomes different if you don't wait. You give him the money at once, out of your own pocket, though the cheque is still on its way from another town.
+N006 · It becomes different if you don't wait. You give him the money at once, out of your own pocket, though the cheque is still on its way from another town. What are you then?
 > 2 C: "Outstation cheque: IMMEDIATE credit from the bank's own funds → bank = ?" · H: 6 s
 
 N007 · Then you've paid something for it. So now you have it as your own. Holder for value, and if you were honest, holder in due course.
@@ -86,7 +86,7 @@ N021 · And if all four are there, then you pay nothing to the true owner, altho
 N022 · And for a crossed bank draft? Exactly the same.
 > 4 C: "Crossed BANK DRAFTS: same protection (s. 131A)"
 
-N023 · And if you'd already written the money into his account before it came? Is the umbrella gone then, because you were no longer a mere messenger?
+N023 · And if you'd already credited the money to his account, before the cheque was cleared? Is the umbrella gone then, because you were no longer a mere messenger?
 > 4 C: "Account credited BEFORE the money arrives → s. 131 lost?" · H: 6 s
 
 N024 · No. The Act says expressly, it still counts as received for a customer. Explanation one.
@@ -95,7 +95,7 @@ N024 · No. The Act says expressly, it still counts as received for a customer. 
 
 ## The hole
 
-N025 · Which of the four ribs breaks most often? The last. Negligence. And whoever has to prove that he was careful is the bank.
+N025 · Which of the four ribs breaks most often? The last. Negligence. And who has to prove that the bank was careful? The bank itself.
 > 5 C: "BURDEN OF PROOF: on the COLLECTING BANKER"
 
 N026 · And now the finest point. When does this carelessness begin? On the day the cheque comes?
@@ -104,7 +104,7 @@ N026 · And now the finest point. When does this carelessness begin? On the day 
 N027 · No. Already on the day when the account was opened. Whoever took false papers there, or none, drags it along with him.
 > 5 C: "✗ NEGLIGENCE in OPENING THE ACCOUNT counts too: forged documents, KYC missed"
 
-N028 · A man opens an account with a false identity card. The clerk could have seen it. A week later he pays in a stolen, crossed cheque, and the bank collects it. This case came three times.
+N028 · A man opens an account with a false identity card. The clerk could have seen it. A week later he pays in a stolen, crossed cheque, and the bank collects it. This case came three times. Is the bank protected?
 > 5 C: "Account opened with FORGED papers · stolen crossed cheque collected → protected?" · H: 7 s
 
 N029 · Not protected. The hole was there since the first day.
@@ -119,7 +119,7 @@ N031 · Careless. Protection gone.
 N032 · One small door the RBI has left open. Members of a co-operative credit society often have no account of their own. The society may collect for them, up to fifty thousand rupees.
 > 5 C: "EXCEPTION: co-operative CREDIT SOCIETY collecting for its member: up to ₹50,000"
 
-N033 · And a third hole. Today you send only the picture, so the other bank never sees the paper. You're the only one who still holds it in his hand. So you must look. Is anything rubbed, glued, scratched?
+N033 · And a third hole. Today you send only the cheque image, so the paying bank never sees the physical paper. You're the only one who still holds it in his hand. So you must look. Is anything rubbed, glued, scratched?
 > 5 C: "TRUNCATED cheque: collecting banker must VERIFY apparent genuineness · fraud, forgery, tampering on its face (EXPLANATION II)"
 
 N034 · Explanation one was the early credit. And explanation two?
@@ -143,7 +143,7 @@ N038 · Now put the two banks beside each other, for the case studies love to mi
 N039 · Paying bank, sections ten, eighty-five, eighty-nine. Collecting bank, one hundred thirty-one.
 > 6 C: "PAYING: ss. 10, 85, 85A, 89, 128 || COLLECTING: ss. 131, 131A"
 
-N040 · A false signature on the back of an order cheque. Which section helps whom?
+N040 · A forged signature on the back of an order cheque. Which section helps whom?
 > 6 C: "Forged indorsement → paying banker: s. ? · collecting banker: s. ?" · H: 8 s
 
 N041 · The one that pays, eighty-five. The one that collects, one hundred thirty-one, if it was careful.
@@ -212,7 +212,7 @@ N059 · Three. Who must prove that the bank was careful?
 N060 · The bank.
 > 8 C: "The COLLECTING BANK"
 
-N061 · Four. Does section one hundred thirty-one hold for crossed drafts too?
+N061 · Four. Does Section one hundred thirty-one apply to crossed drafts too?
 > 8 C: "Q4. Crossed drafts?" · H: 4 s
 
 N062 · Yes.
@@ -233,8 +233,8 @@ N066 · Conversion.
 
 ## Four ribs, three holes
 
-N067 · Look away from the screen. First the four ribs, then the three holes.
-> 9 C: "4 conditions? 3 ways to lose protection?" · H: 15 s
+N067 · Lean back. First the four ribs, then the three holes.
+> 9 C: "4 conditions? 3 ways to lose protection?" · H: 20 s
 
 N068 · Crossed, for a customer, good faith, no negligence. And the holes, a carelessly opened account, account payee into the wrong account, and a cheque nobody looked at.
 > 9 M: "Agent (principal = customer); value first → holder for value | conversion: strict liability | s. 131: crossed + customer + good faith + no negligence | Expl. I early credit fine · Expl. II check before truncation | drafts 131A | holes: account opening, a/c payee to third party (co-op society ≤ ₹50,000), tampering unseen | proof on the bank"

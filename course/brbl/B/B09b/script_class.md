@@ -17,7 +17,7 @@ N001 · Babanna is a deck hand. For two months he hauled in nets at night, and a
 N002 · Nikhil gives it back to him, with a small slip on it. Funds insufficient. Is that all, asks Babanna?
 > 1 S: a cheque with a return slip pinned to it
 
-N003 · No, says Leelavathi, now it only begins. Come, sit down. We'll write three numbers on the back of your hand. Thirty, fifteen, one. More than fifty old questions hang on them.
+N003 · No, says Leelavathi, the real process is only beginning now. Come, sit down. We'll write three numbers on the back of your hand. Thirty, fifteen, one. More than fifty old questions hang on them.
 > 1 C: "s. 138, NEGOTIABLE INSTRUMENTS ACT · 30 · 15 · 1"
 
 
@@ -35,7 +35,7 @@ N006 · A cheque of eighteen lakh has bounced. What's the highest fine?
 N007 · Thirty-six lakh.
 > 2 B: "2 × 18 = ₹36 lakh"
 
-N008 · But not for each cheque. It must have been for a debt, something one really owes. If I give you a cheque for your birthday, and it bounces, that's embarrassing. But it's no crime.
+N008 · But this does not apply to every cheque. It must have been for a debt, something one really owes. If I give you a cheque for your birthday, and it bounces, that's embarrassing. But it's no crime.
 > 2 C: "Only for a LEGALLY ENFORCEABLE DEBT or liability · ✗ GIFT, charity = valid DEFENCE"
 
 N009 · And who must prove that? The law believes the holder first. There was a debt. Whoever wrote the cheque must show the opposite.
@@ -62,10 +62,10 @@ N014 · Then the fifteen. From the day on which the owner gets the letter, he ha
 N015 · If he doesn't, the crime is complete only then. On the sixteenth day. This is called the cause of action.
 > 3 C: "3. Not paid → CAUSE OF ACTION on the 16TH day"
 
-N016 · And then the one. Within one month, he must go to court. One month, not thirty days. The exam always lays both side by side.
+N016 · And then the one. Within one month, he must go to court. One month, not thirty days. The exam likes to put both among the options.
 > 3 C: "4. COMPLAINT within 1 MONTH of the cause of action (✗ 30 days)"
 
-N017 · Thirty days to write, fifteen to pay, one month to complain. Whose are the fifteen?
+N017 · Thirty days to write, fifteen to pay, one month to complain. Who gets those fifteen days?
 > 3 C: "30 · 15 · 1 month → the 15 days are whose?" · H: 5 s
 
 N018 · The one who wrote the cheque.
@@ -101,7 +101,7 @@ N026 · The notice was in time. The complaint is too late. But the court may acc
 N027 · The boat owner has his account in Kochi. Must Babanna travel there?
 > 4 C: "Payee deposits in Malpe · drawer's account in Kochi → which court?" · H: 6 s
 
-N028 · No. Where he has paid in the cheque, at his own bank, there the court is. Since twenty fifteen.
+N028 · No. Since twenty fifteen, the court is where he has paid in the cheque, at his own bank's branch.
 > 4 C: "Paid in through an ACCOUNT → court where the PAYEE'S bank branch is"
 
 N029 · Only if he goes over the counter of the other bank with it, then it's there.
@@ -110,7 +110,7 @@ N029 · Only if he goes over the counter of the other bank with it, then it's th
 N030 · And if there are several cheques from the same man, all cases go to the same court.
 > 4 C: "Later complaints, same parties → the SAME court"
 
-N031 · Not each judge may do it. At least a judicial magistrate of the first class, or a metropolitan magistrate.
+N031 · Not every judge can try this case. At least a judicial magistrate of the first class, or a metropolitan magistrate.
 > 4 C: "Not below JUDICIAL MAGISTRATE FIRST CLASS or METROPOLITAN MAGISTRATE"
 
 N032 · It is to go quickly. A short procedure, day by day, and finished in six months, if possible.
@@ -125,7 +125,7 @@ N034 · And the two may still make it up with each other, at any time. Then it's
 
 ## If a company wrote it
 
-N035 · The cheque came from a company. Whom does one bring to court? The company, and whoever ran the business. Unless he knew nothing of it, or had taken all care.
+N035 · Now suppose the cheque came from a company. Whom do you bring to court? The company, and whoever ran the business. Unless he knew nothing of it, or had taken all care.
 > 5 C: "s. 141, COMPANY: company + persons IN CHARGE · unless no knowledge or due diligence"
 
 N036 · Only one sits there quite calmly. The director whom the Government sent.
@@ -137,10 +137,10 @@ N037 · And may a bank whose borrower's cheque bounced go two ways? To the crimi
 N038 · Yes, both. The tribunal from twenty lakh on.
 > 5 C: "✓ both · DRT: ₹20 LAKH and above"
 
-N039 · A case from the paper. A loan from twenty nineteen. The borrower says, more than three years ago, your claim is too old. But he had paid his last instalment in September twenty twenty-two.
-> 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 7 s
+N039 · Whenever the borrower pays a part in time, three new years begin for the bank's claim. Now a case from the paper. A loan from twenty nineteen. In twenty twenty-four the borrower says, more than three years ago, your claim is too old. But he had paid his last instalment in September twenty twenty-two. Is he right?
+> 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 8 s
 
-N040 · Not too old. With each part payment made in time, the three years begin anew.
+N040 · No. From September twenty twenty-two, the three years begin anew.
 > 5 C: "✗ LIMITATION ACT, s. 19: PART PAYMENT within time → fresh 3 YEARS"
 
 
@@ -149,10 +149,10 @@ N040 · Not too old. With each part payment made in time, the three years begin 
 N041 · A court case takes long, and Babanna needs rice now. Therefore, since twenty eighteen, there are two sections, and more than twenty old questions came from them alone.
 > 6 C: "Amendment 2018: s. 143A · s. 148"
 
-N042 · The first. In the first court, while the case still runs. If the drawer says, I'm not guilty, the court may already order him to pay something. At most twenty per cent of the cheque.
+N042 · The first is section one hundred forty-three A. In the first court, while the case still runs. If the drawer says, I'm not guilty, the court may already order him to pay something. At most twenty per cent of the cheque.
 > 6 C: "s. 143A, TRIAL COURT: INTERIM COMPENSATION up to 20% of the CHEQUE AMOUNT"
 
-N043 · The second. He was convicted, and appeals. Then the higher court may say, first deposit something. At least twenty per cent. But of what? Of the fine or the compensation that the first court had fixed.
+N043 · The second is section one hundred forty-eight. He was convicted, and appeals. Then the higher court may say, first deposit something. At least twenty per cent. But of what? Of the fine or the compensation that the first court had fixed.
 > 6 C: "s. 148, APPEAL: DEPOSIT of at least 20% of the FINE or COMPENSATION awarded"
 
 N044 · At most twenty, of the cheque. At least twenty, of the fine. First court, then appeal.
@@ -263,7 +263,7 @@ N076 · Yes.
 
 ## The way of a bounced cheque
 
-N077 · Look away from the screen. Go the whole way once. From the slip of the bank to the court.
+N077 · Shut the notebook. Go the whole way once. From the slip of the bank to the court.
 > 9 C: "Memo → ? → ? → ? → court" · H: 14 s
 
 N078 · Notice in thirty days. Payment in fifteen from its receipt. Cause of action on the sixteenth. Complaint within one month.

@@ -1,6 +1,6 @@
-# B12 · "Selling to Yourself: Judging Projects Abroad and Transfer Pricing" · CLASS EDITION (r1, with cue sheet)
+# B12 · "Selling to Yourself: Judging Projects Abroad and Transfer Pricing" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: B4.10 to B4.13 — International capital budgeting: issues, three-stage appraisal, adjusted present value, transfer pricing.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Kumaraparvatha Filters, Subrahmanya (Usha, Naushad).
@@ -84,7 +84,7 @@ N021 · And whose glasses decide? The parent company's. For she pays the dividen
 N022 · And how should one not do it? Two old habits. Just add something to the rate. Or just say, it must be back in two years instead of four.
 > 3 C: "✗ raise the DISCOUNT RATE by feel · ✗ shorten the PAYBACK by feel"
 
-N023 · And where does she borrow the money? A finance head once proposed, half there and half here. What's the use of this?
+N023 · Now the money for it. Where should she borrow? A finance head once proposed, half there and half here. What's the use of this?
 > 3 C: "HYBRID FINANCING: host-country loan + home-country funds → why?" · H: 7 s
 
 N024 · The risks are spread. Exchange rate, interest and politics. And whoever earns shillings, and owes shillings, sleeps better.
@@ -106,7 +106,7 @@ N028 · A bad business? Wait. The second brick, the tax that is saved because th
 > 4 B: "2 DEPRECIATION tax shield +12 · 3 INTEREST tax shield +8"
 
 N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? What she pays back, one hundred and two, discounted at the normal ten.
-> 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 10 s
+> 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 14 s
 
 N030 · Ninety-two point seven three. She got a hundred, and gives back only ninety-two point seven three in today's money. A present of seven point two seven.
 > 4 B: "102 ÷ 1.10 = 92.73 · 100 − 92.73 = +7.27"
@@ -144,10 +144,10 @@ N039 · Haveri sells it for twelve hundred, or for fourteen hundred. What change
 N040 · Nothing. Left pocket, right pocket. But after tax, something does.
 > 5 C: "It CANCELS OUT, except where TAX or CUSTOMS differ"
 
-N041 · In our example India takes twenty-five per cent, Kenya thirty. A thousand motors, each two hundred rupees dearer. How much profit moves from Nairobi to Haveri?
+N041 · In our example India takes twenty-five per cent, Kenya thirty. A thousand motors, each priced two hundred rupees higher. How much profit moves from Nairobi to Haveri?
 > 5 C: "1,000 motors × ₹200 = ?" · H: 6 s
 
-N042 · Two lakh. And over here five per cent less tax falls on it.
+N042 · Two lakh. And over here the tax rate is five per cent lower.
 > 5 B: "₹2 lakh moves from 30% to 25%"
 
 N043 · Tax saved?
@@ -210,10 +210,10 @@ N059 · The firm. Six hundred on each motor. Where there's idle capacity, the va
 N060 · If there's no market, one takes the cost. But which one? If the motor boss may charge what he has really spent, then he also passes on his waste. So better the standard cost.
 > 7 C: "COST BASED: variable · full · cost + mark-up · STANDARD COST (does not pass on INEFFICIENCY)"
 
-N061 · Or both sit down and bargain, between seven hundred and thirteen hundred. That leaves them their freedom, and costs time.
+N061 · Or both sit down and bargain, between seven hundred and thirteen hundred. That's the negotiated price. It leaves them their freedom, and costs time.
 > 7 C: "NEGOTIATED: between cost and market · autonomy, but slow"
 
-N062 · Or one writes two prices. The motor boss gets thirteen hundred, the pump boss pays seven hundred, and the head office carries the difference.
+N062 · Or the head office writes two prices, dual pricing. The motor boss gets thirteen hundred, the pump boss pays seven hundred, and the head office carries the difference.
 > 7 C: "DUAL PRICING: seller credited at market · buyer charged variable cost"
 
 N063 · Why standard cost and not actual cost?
@@ -238,7 +238,7 @@ N068 · A hundred and eighty.
 > 8 B: "200 − 20 = ₹180 lakh"
 
 N069 · Question two. What arrives at Usha's?
-> 8 C: "2. Stage 2?" · H: 14 s
+> 8 C: "2. Stage 2?" · H: 18 s
 
 N070 · A hundred twenty-nine point six.
 > 8 B: "180 × 75% = 135 · 135 − 4% (5.4) = ₹129.6 lakh"
@@ -249,7 +249,7 @@ N071 · Question three. Naushad has worked out, base case fifteen, tax shields n
 N072 · Twenty-six lakh.
 > 8 B: "15 + 9 + 4 − 2 = ₹26 lakh"
 
-N073 · Question four. A stranger pays five hundred for the filter. Usha charges her daughter in Oman three hundred. What will the Indian tax officer say?
+N073 · Question four. A stranger pays five hundred for the filter. Usha charges her subsidiary in Oman three hundred. What will the Indian tax officer say?
 > 8 C: "4. Strangers pay ₹500, affiliate pays ₹300 → ?" · H: 7 s
 
 N074 · Not at arm's length. He will calculate tax using five hundred.
@@ -306,7 +306,7 @@ N089 · Donald Lessard.
 
 ## A hundred rupees go home
 
-N090 · Look away from the screen. A hundred rupees set out from Nairobi. Who takes something from them on the way?
+N090 · Shut the notebook. A hundred rupees set out from Nairobi. Who takes something from them on the way?
 > 10 C: "₹100 from Nairobi → what is taken off?" · H: 12 s
 
 N091 · The tax there, the fence, the withholding tax, and at the end the lost exports.

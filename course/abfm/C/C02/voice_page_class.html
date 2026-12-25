@@ -1,0 +1,150 @@
+<title>C02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A price every minute + Everybody who has a claim + The number that's there to lead you wrong + The loan that nobody trades + When Nazeer's way fails + The house next door + Choose well, divide rightly + Now Kudla + If the whole street is mad + Case: Puttige Tools + Six plots + What the street says (N001–N090)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N090", "text": "One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his telephone against the sugar bowl so that everybody can watch. That's how it's done, he says. Two crore shares, a hundred rupees each, and the thing is finished. Almost, says Padmini. You've left out half. What he's left out has come in the exam more than fifteen times. It's called the stock and debt approach. And after that we'll do something that everybody knows who has ever looked for a house. We ask what the one next door cost. How much are all of Malnad's shares worth together, at this price? Two hundred crore. This is the market capitalisation. The market value of equity. But the firm doesn't belong to the shareholders alone. Lenders have put money in as well. Malnad has debentures, forty crore face value. On the exchange they're traded at one hundred five per cent. So what are they worth? Forty-two. And preference shares, eight crore. Now all of it together? Two hundred fifty crore. That's what the whole firm is worth. So this approach adds up what all traded securities of a firm cost today. It has three names. Stock and debt. Market value of securities. And sometimes investor claim approach. Of the money, ten crore lie in the bank as cash. Whoever buys the firm gets this cash too. So how much does the business itself cost? Two hundred forty. That is the enterprise value. Now the sum which came eight times, always with this trap. Ours has other figures. Twenty lakh shares, forty rupees each. The debt stands at twelve crore in the books. On the market it's worth eleven point six. What's the firm worth? First the shares, eight crore. And then not the twelve, but eleven sixty. Together nineteen crore sixty. Nineteen crore sixty. Whoever takes the book value gets twenty. And it's sure to be among the answers. Another one. Thirty thousand debentures, face value a hundred, trading at a hundred and twelve per cent. The market value? Thirty-three lakh sixty thousand. And if the face value is a thousand? Then ten times that. So read the face value first. In one old paper they had mixed it up themselves. Fine, says Akash. And what about Kudla? They have ten crore from a bank. A bank loan isn't on any exchange. What does Padmini do? She acts as if it were a bond. What does the loan pay each year, what at the end, and what's that worth at today's rate? It pays ten per cent, and has three more years. In the meantime the market asks for twelve. Is the loan worth more than ten crore, or less? Less. It pays too little. How much too little? Each year twenty lakh, for three years. A rupee a year for three years is worth two point four zero two at twelve per cent. What's that worth today? Forty-eight lakh. So the loan is worth nine crore fifty-two. In an exam it was a whole bank's loan book. Let's do one like this. Loans of ten thousand crore, interest one thousand one hundred a year, four years. The market asks ten per cent. What would be normal at ten per cent? A thousand. So it pays a hundred too much each year. One rupee a year for four years is worth three point one seven today. How much is that too much worth? Three hundred seventeen on top. Ten thousand three hundred seventeen crore. This way with the difference is quick. The long way, interest times the annuity factor, plus the principal times the last factor, brings the same. And then there are papers that are both. A bond that one may change into shares. Under which half of the sum does it go? Into both. One takes it apart. A piece of debt, and an option on a share. It's quick, and it's true, says Nazeer. Yes, says Padmini. The price is there, everybody can see it. One needn't guess a single number for the future. Then do it with Rohini's firm, please. What stops her? Kudla isn't on any exchange. There is no price. So when does one use stock and debt? When they're actively traded. Often the market sees more than the book. A firm stands at a hundred seventy in the book, and at two hundred forty on the exchange. Where do seventy come from? The book has old prices. And the name, the people, the customers aren't in it. And if someone says, because one can sell it all off so well, piece by piece? That's wrong. That brings less. Rohini has no price. But she has neighbours. If you want to sell a plot, you ask what the one beside it went for. That's the direct comparison approach. For which things does it fit best of all? Land and houses. Real estate. And the thought behind it? In this approach's old questions it says, nobody pays more for a house than for another one that's just as good. This is the principle of substitution. You'll remember that in the valuation standard substitution belongs to cost. And there the market has price equilibrium. So if both are offered, look at what is being asked about. With companies it goes in two ways. Either I look at firms that are on the exchange, and what one pays for their shares. That's comparable company analysis. Or I look at whole firms that were bought lately, and for how much. That is precedent transaction analysis. A team values a finance company by what was paid in the latest takeovers of similar ones. Which approach is that? Still the market approach. Padmini has two rules. The first one, take real neighbours. The same trade, about the same size, the same growth, a similar risk. Not a cement giant beside a nut roaster. The second. One firm is ten times as big as the other. So one doesn't compare prices, but multiples. Price divided by profit, for example. And above and below must fit. Akash divides the market value of the shares by EBITDA, that is profit before interest, tax and depreciation. What's wrong? Above stand only the owners. But the EBITDA belongs to the lenders too. The snack firms on the exchange cost seven times their EBITDA. Kudla makes ten crore. What's the whole firm then? Seventy. Less eight of net debt, and sixty-two crore are left for Rohini. And when snack firms were bought whole, eight and a half times was paid. What does that make for Kudla? Seventy-seven. Fifteen crore more, for the same firm. Why does somebody pay more who buys all of it? Because then they're the boss. And because they hope that one and one make three. That's called synergy. On the exchange one buys a small piece, with no say. This is a minority price. If somebody buys all of an unlisted firm, does one take something off for minority, or add something for control? Add for control. And because nobody can sell an unlisted firm in a day, one takes something off for this, the illiquidity discount. Seventy-seven, says Rohini. Yesterday it was forty. Her hands lie quite still on the table. And Padmini? She isn't happy yet. What if all snack firms are too costly just now? Then the neighbours are too costly, and Kudla with them. What can one never prove with neighbours alone? That something is really cheap. One copies the mistake of the whole street. Five marks from the Moodbidri road. Sujatha runs a listed firm for garden tools, and Clifford wants to know what it's worth. She has forty lakh shares, at one hundred fifty rupees. Debentures of twenty crore in the books, trading at ninety-five per cent. Four crore of cash. And EBITDA is fifteen crore. Question one. The market value of the shares? Sixty crore. Question two. The firm by stock and debt? Seventy-nine. Question three. The enterprise value, and how many times EBITDA is that? Seventy-five crore. Five times. Question four. Similar listed firms cost six times. What would her shares be worth then? Seventy-five crore. Question five. And firms that were bought up whole cost seven times. What's the extra fifteen crore called? Control, and synergy. Six plots along one road. One. Ten lakh shares at sixty, debt in the books ten crore, in the market nine forty. What's the firm worth? Fifteen crore forty. Two. Firm value less cash? Enterprise value. Three. Direct comparison fits best for what? Real estate. Four. Past takeovers. Which analysis? Precedent transaction. Five. A loan pays less than the market asks. Value above or below its face? Below. Six. Share prices, or book values? Market prices. Look out of the window for a minute. Two ways to ask the market. What does each one need, and when does it fail? The first needs a price for everything, and fails for a firm like Kudla. The second needs true neighbours, and fails when the whole street is mad. Ask what the last flat in your building was sold for. And then per square foot. Forty, sixty-two, seventy-seven. Akash has written the three numbers one below the other, and looks at them as at three clocks which all show a different time. Which one is right, he asks? None of them has asked yet what she'll earn, says Padmini. Rohini looks into the empty bowl. Then I'll have to tell you about next year, she says. And I've never told that to anybody."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

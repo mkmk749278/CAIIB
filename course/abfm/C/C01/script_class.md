@@ -1,6 +1,6 @@
-# C01 · "What Is It Worth?" · CLASS EDITION (r1, with cue sheet)
+# C01 · "What Is It Worth?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 8 / 9 (r2), their points mended
 - Syllabus: C1.1 — Approaches to corporate valuation: what value means, the three approaches (IVS), bases of value, fair value, economic value added.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md` (one set of numbers).
@@ -12,7 +12,7 @@
 
 ## The bowl in the middle
 
-N001 · Nobody touches the cashews. They're still warm, the whole office smells of them, and the bowl stands exactly in the middle of the table. On one side sits Rohini Shenoy, sixty-four, who built this factory. On the other side Nazeer, who wants to have it. By Friday, if possible.
+N001 · Nobody touches the cashews. They're still warm, the whole office smells of them, and the bowl stands exactly in the middle of the table. On one side sits Rohini Shenoy, sixty-four, who built this factory. On the other side sits Nazeer, who wants to buy it. By Friday, if possible.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · And between them sits Padmini, who gets paid for saying a number. Everybody looks at her. She takes a nut.
@@ -198,22 +198,22 @@ N055 · Fifty.
 N056 · Before Padmini shows what she has for Rohini, let's take a firm out of the exercise book. We walk all three roads.
 > 7 C: "Exercise firm (₹ crore): assets 800 · liabilities 300 · EBITDA 100 · net debt 200"
 
-N057 · First cost. Assets eight hundred, liabilities three hundred.
+N057 · First cost. Assets eight hundred, liabilities three hundred. What's left?
 > 7 C: "COST: 800 − 300 = ?" · H: 5 s
 
 N058 · Five hundred.
 > 7 B: "NET ASSET VALUE = 500"
 
-N059 · Then the market. Similar firms are sold at eight times their operating profit before depreciation. Ours makes a hundred. That's for the whole firm. But the lenders have two hundred of it.
+N059 · Then the market. Similar firms are sold at eight times their operating profit before depreciation. Ours makes a hundred. That's for the whole firm. But the lenders have two hundred of it. What are the shares worth?
 > 7 C: "MARKET: 8 × 100 = whole firm · − net debt 200 = ?" · H: 9 s
 
 N060 · Six hundred for the owners.
 > 7 B: "800 − 200 = 600"
 
-N061 · Then income. Next year seventy-two of cash for the whole firm, growing four per cent for ever. One wants twelve per cent. And from the result the same two hundred of debt come off.
+N061 · Then income. Next year seventy-two of cash for the whole firm, growing four per cent for ever. One wants twelve per cent. So seventy-two, divided by twelve less four per cent, and then the same two hundred of debt come off. What are the shares worth?
 > 7 C: "INCOME: 72 ÷ ( 12% − 4% ) − net debt 200 = ?" · H: 18 s
 
-N062 · Seven hundred.
+N062 · Nine hundred, less two hundred. Seven hundred.
 > 7 B: "72 ÷ 0.08 = 900 · − 200 = 700"
 
 N063 · Five hundred, six hundred, seven hundred. And the mistake that costs marks? Akash compares the eight hundred for the whole firm with the five hundred for the owners. What did he forget?
@@ -228,19 +228,19 @@ N065 · And what does one tell the client? Not one number, but a range. One lays
 
 ## Two sides of one sheet
 
-N066 · Another sum comes from the balance sheet, and it's easy marks. One firm, three ways. First the asset-liability approach. Total assets six hundred. Current liabilities one hundred.
+N066 · Another sum comes from the balance sheet, and it's easy marks. One firm, three ways. First the asset-liability approach. Total assets six hundred. Current liabilities one hundred. The value?
 > 8 C: "ASSET-LIABILITY approach: 600 − 100 = ? (₹ crore)" · H: 5 s
 
 N067 · Five hundred.
 > 8 B: "500"
 
-N068 · Now from the other side, the investor claim approach. Who has a claim on it? Share capital fifty. Reserves one hundred fifty. Secured loans two hundred. Unsecured one hundred.
+N068 · Now from the other side, the investor claim approach. Who has a claim on it? Share capital fifty. Reserves one hundred fifty. Secured loans two hundred. Unsecured one hundred. All together?
 > 8 C: "INVESTOR CLAIM approach: 50 + 150 + 200 + 100 = ?" · H: 8 s
 
 N069 · Again five hundred. That's no accident. A balance sheet always has two equal sides.
 > 8 B: "500 = 500 ✓ both from the BOOKS"
 
-N070 · And the third one, the stock and debt approach, takes prices from the market. All shares together three hundred eighty, the debt two hundred ninety.
+N070 · And the third one, the stock and debt approach, takes prices from the market. All shares together three hundred eighty, the debt two hundred ninety. What does that make?
 > 8 C: "STOCK AND DEBT approach: 380 + 290 = ?" · H: 6 s
 
 N071 · Six hundred seventy.
@@ -252,7 +252,7 @@ N072 · Which one is different from the other two, and why?
 N073 · Stock and debt. It's the only one that takes market values.
 > 8 C: "STOCK AND DEBT: market values · the other two: book values"
 
-N074 · And a small one, turned round. Something brings eighteen lakh a year, and that's twelve per cent of what it cost. The cost?
+N074 · And a small one, turned round, it came in an old paper. Something brings eighteen lakh a year, and that's twelve per cent of what it cost. The cost?
 > 8 C: "Yield ₹18 lakh · return on investment 12% → COST = 18 ÷ 0.12 = ?" · H: 8 s
 
 N075 · A hundred and fifty lakh. Divide, don't multiply.
@@ -270,7 +270,7 @@ N077 · Good, says Padmini. But your own money in there also wants a wage. Forty
 N078 · Four point eight crore.
 > 9 B: "₹4.80 crore = CAPITAL CHARGE"
 
-N079 · And what does the firm earn from its work, after tax, before interest? Eight crore, less a quarter.
+N079 · And what does the firm earn from its work, after tax, before interest? Eight crore, less a quarter. How much is that?
 > 9 C: "EBIT 8 × ( 1 − 25% ) = ?" · H: 6 s
 
 N080 · Six.
@@ -351,7 +351,7 @@ N102 · Three. Present value of the expected cash?
 N103 · Intrinsic value.
 > 11 C: "INTRINSIC"
 
-N104 · Four. Use no more inputs than you need.
+N104 · Four. Use no more inputs than you need. What's this principle called?
 > 11 C: "Q4. Fewest inputs → principle of?" · H: 4 s
 
 N105 · Parsimony.

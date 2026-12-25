@@ -1,0 +1,150 @@
+<title>A21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/A/A21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A tent at the market + From which account does it pay? + How lean are we? + Starting from zero + What do the owners get? + Profit, and yet not enough + Whom may you blame? + Case: Mullayanagiri Commercial Bank, Birur (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "Harsha has opened a hundred and ten accounts, and he has also ordered a tent. A tent, a table, a loudspeaker, six Saturdays at the vegetable market. Ranjani holds the bill in her hand. Sixty thousand rupees. But the accounts are coming, he says. Yes. But is it worth it? How many must come from this tent, before we earn one rupee? He doesn't know. After this class he will. And you will, too. We take the tools which measure in money. There are old ones and newer ones, and the exam likes to mix them up. Four are called traditional. You go there and look yourself, personal observation. You read numbers, statistical reports. You ask how many units it takes to break even, break-even analysis. And you compare with a budget, budgetary control. Everything else counts as modern. Return on investment, ratio analysis, responsibility accounting, management audit, PERT for projects, which comes next time, and the balanced scorecard. Then one about the reports. What is data, and what is only a picture of it? An average, a percentage, a ratio, this is data. A line chart or a pie only shows it nicely. If the exam asks what gives you quantitative data, then leave the pictures out. Break-even analysis, return on investment, personal observation, management audit. Which two are traditional? Break-even analysis, and personal observation. Now to the tent. The sixty thousand must be paid, whether one person comes or a thousand. That is the fixed cost. Each new account brings us about five hundred rupees in a year. And it costs us two hundred, for the card, the cheque book and the checking of the papers. That is the variable cost. So what is left of each one? Three hundred. This is the contribution. It helps to pay for the tent. And now, how many times three hundred do we need for sixty thousand? Sixty thousand divided by three hundred. Two hundred accounts. There we stand at zero, no loss and no profit. This is the break-even point. The usual slip is to divide by five hundred, the income. That gives a hundred and twenty, and Harsha would celebrate too early. You can say it in rupees too. Out of every five hundred, three hundred remain, which is sixty per cent. The books call it the profit-volume ratio, or PV ratio. Sixty thousand divided by sixty per cent is one lakh rupees of revenue. And if two hundred and forty come? Then we are forty above the line. So much could still go wrong before we lose money. This is the margin of safety. Now you. Another tent costs ninety thousand. Each account brings eight hundred and costs three hundred and fifty. How many accounts does it need to break even? Four hundred and fifty remain of each one. Ninety thousand divided by four hundred and fifty. Two hundred accounts again. Before we move to budgets, here are two short branch measures from recent papers. First, how much of the plan did we do? Forty-eight thousand five hundred forms were done, and fifty thousand were planned. Actual divided by standard, times a hundred. Ninety-seven per cent. Fifteen hundred forms are missing. One old exam guide made fifteen hundred forms into one lakh fifty thousand rupees. That works only if somebody tells you that a form costs a hundred rupees. Units first, and rupees only with a price. Second, a measure which every bank loves. What do we spend, to earn a hundred rupees? The cost-to-income ratio, or efficiency ratio. Our salaries, rent, and electricity cost forty-five crore. The net interest income is seventy, and fees bring twenty. Forty-five of ninety. That is fifty per cent. And here less is better. It isn't like marks in school. And the interest that we pay on deposits isn't among the costs up there, because it has already been taken off in the net interest income. And if it is too high? Then somebody says, everybody saves ten per cent. The good branch and the bad one, the tent and the tea. It is called the bludgeon approach. A bludgeon is a thick club. It was asked in one paper. It's better to use a small knife and look closely at where you cut. The same lazy habit sits in budgets too. Every year Ketan's budget looks like the year before, plus five per cent. Why, asks Ranjani? Because it was always so. There is a harder way. You begin with an empty sheet. Every rupee must explain itself again, as if there had been no last year. Zero-based budgeting. It came up in the nineteen seventies. In this way they found out that they were paying rent for a cupboard in Dharwad. Nobody knew what was in it. A budget is not carved in stone. You compare month by month, and if the world changes, you change it. That is budgetary control. Now the bigger numbers, the ones for the head office. A ratio by itself says little. Is eight good? Only if you compare it, with last year, or with the others. The owners ask one question. We gave you a hundred rupees, what did you earn with it? Return on equity. And a company called DuPont took this number apart, into three. First, what is left of every hundred rupees of sales? The net profit margin. Second, how often do your assets turn over into sales? The asset turnover. And third, how much of it all stands on borrowed money? The equity multiplier. Eight per cent margin, one and a half times turned over, and the multiplier is two. Eight times one and a half is twelve. Times two is twenty-four. So twenty-four per cent. And why take it apart? Because now you see what it comes from. If it only comes from the third one, from the borrowing, then be careful. There is a version with five parts too. It cuts the margin again, into operating margin, interest and tax. So if operating margin is offered in the version with three, it's wrong. There it is the net margin. Five per cent margin, two times turned over, multiplier three. How much is the return on equity? Thirty per cent. And one last question, the meanest one. You made a profit, fine. But was it more than what the money itself costs? A division earns eighty crore before interest and tax. Tax takes a quarter, and sixty crore is left. This is called NOPAT, the net operating profit after tax. It works with five hundred crore. Half of it belongs to the owners, and they want fourteen per cent. The other half is borrowed at eight. But interest saves tax. Tax takes a quarter, so only three quarters of the eight count, which is six. Half of fourteen is seven, half of six is three. The money costs us ten per cent, on average. The books say WACC, the weighted average cost of capital. Ten per cent of five hundred is fifty. We earned sixty. Ten crore is truly new value, and this is called economic value added, or EVA. Another division has a NOPAT of thirty crore. It uses four hundred crore, and the money costs ten per cent. What is the EVA? Thirty less forty. Minus ten crore. A profit, and still value was destroyed. Now see what happens when head office blames a branch. Harsha, they say, your costs have gone up. But it was head office that raised the software fee for all branches. Is that fair? No. You may ask a man only about what he can change himself. Responsibility accounting. For this, you cut the bank into four kinds of centres. The kitchen of the training college only spends money. A cost centre, or expense centre. A team that only sells insurance policies is a revenue centre. A branch has both, income and costs, so it is a profit centre. And if the boss also decides where the money is invested, a new building or new machines, it is an investment centre. There you measure the return on investment. In the exam, a fifth one is always sitting there with a false beard. Once it was a loss centre, once a data centre. Neither exists. A branch manager decides on income and costs. He can't buy a building. Which centre does he lead? A profit centre. And who looks at the managers themselves? A management audit. It asks how well the whole team leads, not whether the accounts are right. For the accounts there is the financial audit. Five marks from Birur, where the trains to Shivamogga turn off. Pramila leads the region for the Mullayanagiri Commercial Bank. A van with a loan desk costs one lakh twenty thousand a month. Each loan brings a thousand rupees and costs four hundred. Two hundred and thirty loans were given. Nagesh, who runs the van, says, we are swimming in profit. Question one. From how many loans does the van pay? Six hundred remain of each. Two hundred loans. Question two. With two hundred and thirty loans, what is the margin of safety, and how much is the profit? Thirty loans. Thirty times six hundred, eighteen thousand rupees. Question three. The region spends thirty-six crore on operations. Net interest income is fifty, other income ten. The cost-to-income ratio? Sixty per cent. Question four. Nagesh is blamed because the price of diesel went up in the whole country. Which principle does this break? Responsibility accounting. He can't control it. Question five. Pramila cuts the costs of all branches by eight per cent, the same for everyone. What is it called? The bludgeon approach."}]}, {"file": "part_2.mp3", "section": "Five before the tent comes down + Without the bill in your hand (N064–N081)", "turns": [{"speaker": "Teacher", "first": "N064", "last": "N081", "text": "It is Saturday, half past one, and it smells of coriander. Five short ones while they fold the tent. One. Fixed cost is divided by what? By the contribution of one unit. Two. Cost-to-income. Is forty-eight better, or fifty-eight? Forty-eight. Three. Name the three parts of DuPont. Net profit margin, asset turnover, equity multiplier. Four. Which budget begins from nothing? Zero-based budgeting. Five. Which centre is measured by its return on investment? The investment centre. Suppose the light goes out, and the screen is black. The four old tools? Personal observation, statistical reports, break-even analysis, budgetary control. And the four centres? Cost, revenue, profit, investment. Take one thing that your branch pays for every month. How much must it bring, so that it is worth it? Two hundred and forty people came to the tent, so it was worth it, by forty accounts. Harsha frames the bill. But Ranjani already has the next paper in her hand. On the first of April all forty branches will report to us, on one evening, in one system. How long will that take, asks Harsha? Four weeks if everything goes well, says Ketan. And fourteen if I am right."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

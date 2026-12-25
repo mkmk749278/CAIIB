@@ -263,7 +263,7 @@ N074 · Three and three.
 
 ## Who stands behind whom
 
-N075 · Look away from the screen. Four lines for the beneficial owner. Company, partnership, association, trust.
+N075 · Lay your pen down. Four lines for the beneficial owner. Company, partnership, association, trust.
 > 11 C: "4 lines?" · H: 11 s
 
 N076 · More than ten, more than ten, more than fifteen. And for the trust, ten or more.

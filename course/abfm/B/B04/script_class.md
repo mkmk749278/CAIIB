@@ -258,7 +258,7 @@ N073 · The P-V ratio.
 
 ## The stone from memory
 
-N074 · Look away from the screen. Varada, with its three lines. Sales sixty, variable thirty-six, fixed sixteen. Work out the leverage twice, by both ways.
+N074 · Keep your eyes off the board. Varada, with its three lines. Sales sixty, variable thirty-six, fixed sixteen. Work out the leverage twice, by both ways.
 > 10 C: "60 · 36 · 16 → DOL, two ways?" · H: 24 s
 
 N075 · Twenty-four by eight is three. And break-even at forty, margin of safety one third, again three.

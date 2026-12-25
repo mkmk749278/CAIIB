@@ -1,0 +1,150 @@
+<title>C12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Ten rupees, five years + The money in the drawer + A piece of another firm + New shares for old promises + The loan that can become a share + Would she have burnt money? + The longest formula in the book + Six screws (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "The paper is yellow and has a tea stain. The holder may, within five years, buy a thousand shares of Malnad Provisions at ten rupees each. Below it a stamp, and the signature of the grocer. And the shares then cost eight, says Nazeer. My wife wanted to light the stove with it. Would she have been right? That's what it's about today. The formula for it is the longest in the whole book, and it was asked nine times. You needn't be afraid of it. Before we value the slip, let's clear two quick adjustments between firm value and share value, cash, and stakes in other companies. Kudla has two crore lying in the bank. We always added it at the end, on its own. Why not simply put it in with the rest? Does cash carry the same risk as a cashew factory? No. Next to none, its beta is zero. If you discounted it at twelve per cent, it would suddenly be worth less than its face value. But then something else has to go out of the cash flow. What does money in the bank bring? Interest. Whoever leaves the interest in and also adds the money, counts it twice. And is a rupee of cash always worth a rupee? One boss puts it on deposit. The other one buys himself a racehorse with it. Is his rupee still worth one? With him, the market gives less for it. That's called wasting cash. Malnad also owns pieces of others. Of a rice mill, ten per cent. Of a transport firm, thirty. And of a spice firm, sixty. Three drawers, and in each one the books do something else. With ten per cent, you see only the dividend in the books. With thirty, a share of the profit. And with sixty per cent, how much of the spice firm appears on Malnad's books? All of it. The full hundred, although only sixty belong to it. So with the first two, something's missing in the cash flow. One adds the piece, at what it's worth today. And with the third? There's too much in it. So one takes off what belongs to the others, the minority interest. In the books this share of the others stands at ten crore. Similar spice firms cost two and a half times their book. How much does one take off? Twenty-five crore. The market value, not the ten. Back to the slip. What is it, actually? The right to buy new shares from the firm itself, at a fixed price. The name for that is warrant. Somebody can also sell you such a right on the exchange, for old shares. What changes when brand-new shares are issued? There are more. Everybody's piece of the cake gets thinner. Dilution. Now careful with the division. A firm's equity is worth a hundred crore, and there are one crore shares. So a hundred rupees each. But twenty lakh warrants are out there as well, at sixty rupees. What's the quick mistake people make first? They divide by one crore twenty lakh. What did they forget? That those people also bring money. Sixty rupees each. So here is the better way, called the treasury stock approach. Add the cash they bring, and divide all the money by all the shares. What's one share worth? Twelve crore. A hundred twelve by one point two, ninety-three rupees thirty-three. But here too something's missing. The warrant still runs for years, and that's worth something. So the exact way. First, you value the warrants. Say they're worth eight crore. These belong to somebody else. How much is left for the shareholders, and by how many shares do you divide? Ninety-two crore, and only by the old one crore. For the new ones one has already taken off their part. Ninety-two rupees. And the same applies to the shares promised to employees? The very same. The cousin of the warrant is the convertible bond. A loan, with a door in it. If you like, you go through and become a shareholder. So it consists of two pieces. Which? An ordinary bond, and a call option. On the exchange it costs one thousand and eighty. The same bond without the door would be worth nine hundred twenty. What does the door cost? One hundred sixty. The nine hundred twenty belong to the debts, the one hundred sixty to the equity. And how do you get the nine hundred twenty? You bring the bond's payments back to today's value. The convertible pays only five per cent, because it has the door. An ordinary bond of the firm pays nine. Which rate do you use? Nine per cent. For each bond you get ten shares. That's the conversion ratio. The share costs ninety-six. What would you have if you went through the door now? Nine hundred sixty. And now the exam question, four times. Somebody's buying the whole firm, and offers a hundred twenty for a share. The bondholders may convert at ninety. Will they? Of course. They pay ninety and get a hundred twenty. This is called in the money. So one counts their shares in. And what does one do with the loan that they once gave? Out with it. Nobody can be a shareholder and a lender with the same rupee. Bonds of nine crore, at ninety rupees. How many new shares? Ten lakh. And if the offer were only eighty? Then nobody converts. No new shares, and the bond stays a debt. Now it's about the slip itself. The right to buy, but not the duty. On the last day, there are only two possibilities. The share costs twenty-five, and you may buy at ten. What's the paper worth on this day? Fifteen. And if the share costs eight? Nothing. But not minus two. Nobody forces you. But the last day was five years away. The share cost eight, so it was worth nothing for now, and still something. What is somebody paying for there? For time. In five years a lot can happen. So a price always has two parts. What you'd get now, that's the intrinsic value. The rest is time value. The share is at one hundred five, the strike at a hundred, and the option costs eight and a half. How much of this is time value? Three and a half. And the wife with the match, Akash asks? She'd have burnt money. What's such a thing worth exactly? Two gentlemen wrote it down in nineteen seventy-three, Black and Scholes. Later there was a Nobel Prize for it. What do you have to know for it? Five things. Today's price. The strike price. The time that's left. The safe interest rate. And how wildly the share jumps. What word does the exam paper use for this last one? The variance, or volatility. What isn't in it? Whether you believe in the firm. That surprises many. And in the exam they usually give you the two hard numbers, called N of d-one and N of d-two. Then only school arithmetic is left. In words. The share times the first number. Minus the strike, brought to today, times the second one. The share costs a hundred, and the first number is zero point six four. The strike, brought to today, is ninety-five. And the second number is zero point five six. Take the calculator. What's the option worth? Sixty-four minus fifty-three point two, ten rupees eighty paise. A second one, with the calculator again. The share two hundred, the first number zero point seven. The strike, already brought to today, one hundred eighty, and the second number zero point six. The call? One hundred forty less one hundred eight. Thirty-two. The formula only works under conditions. The share pays no dividend. The interest rate and volatility don't change. The price moves without sudden gaps. And one may use the option only on the last day. What's that kind called, European or American? European. The American one may be used any time before. And what is Black-Scholes used for? That was asked in the exam too. To price options. And everything that behaves like one. Warrants and convertibles were two of them today. Which kind of firm, from the class before, also behaves like one? The firm that's nearly under. Its share is like a call option. And a patent in the drawer behaves like one too. With warrants, though, one has to correct for the new shares, and be careful, because they run so long. In ten years, no volatility stays the same. They seldom make you calculate it. They prefer to ask, what happens to the price of a call, if one turns a single screw? The call is the right to buy. Its opposite is the put, the right to sell. The share rises. Does the call go up or down? Up. The strike is higher. And the call? Down. Who wants to buy at a higher price? The share jumps more wildly. And the call? Up. This one always surprises people. If it falls deep, you lose no more than before. If it jumps high, you gain. And for the put, the right to sell? Up as well. And more time? Usually both up. So higher volatility and more time help both calls and puts. Interest goes up? The call up. You pay the strike only later, and later has become cheaper. The put goes down. And the last screw, the firm pays a big dividend. And the call? The call down. The share falls after a dividend, and the holder of the option gets none of it."}]}, {"file": "part_2.mp3", "section": "Case: Mukta Pumps + Six slips + What comes off before you divide? (N071–N099)", "turns": [{"speaker": "Teacher", "first": "N071", "last": "N099", "text": "Five marks from Kundapura. Sheela makes pumps, and Ibrahim wants to know what a share is worth. The equity is worth eighty crore, and there are one crore shares. There are also twenty-five lakh warrants at forty rupees. And a convertible bond of six crore, conversion price sixty. Question one. By the treasury stock approach, only with the warrants, what's a share worth? They bring ten crore. Ninety by one and a quarter, seventy-two rupees. Question two. Ibrahim values the warrants at eleven crore. What does the exact way say? Sixty-nine rupees, by the old one crore shares. Question three. A buyer offers seventy-five a share. The bond may be converted at sixty. How many new shares come from it? Ten lakh. It's in the money. Question four. And what happens then with the six crore of debt? It's taken off the debts. Question five. The share starts jumping more wildly. Are the warrants worth more or less? More. Six slips of paper, six quick questions. One. Cash is added on its own. What mustn't stay in the profit? The interest from it. Two. A sixty per cent subsidiary. What does one take off? The minority interest, at market value. Three. An option costs twelve. The share is at sixty, the strike at fifty. The time value? Two. Four. Which one isn't an input of Black-Scholes. The strike, the volatility, or the expected return of the share? The expected return. Five. A warrant is used. New shares, or old ones? New ones. Six. The offer is below the conversion price. What does the bond stay? A debt. Imagine the last step of every valuation. You have the value of the business, and want the price of one share. What goes on top, and what comes off, before you divide? On top, cash, and pieces of other firms. Off, the debts, the minority's part, and the value of all warrants and promised shares. Then by the old shares. Look into your own wallet. Do you have a voucher with a date on it? Then you own an option. What's its strike price, and when does it end? And what did you do with yours, asks Akash? The paper's still here. Nazeer folds it up again. I bought the thousand shares, for ten thousand rupees, when they were at sixty. This is only the copy. And I sold them at once, idiot that I am. Then came the good years. Which year was it, asks Padmini? The year when rice was so expensive? Then you sold at the very top, she says. Just nobody told you."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

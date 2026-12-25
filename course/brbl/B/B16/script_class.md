@@ -275,7 +275,7 @@ N079 · The day it was signed.
 
 ## Six ways again
 
-N080 · Look away from the screen. The six kinds of mortgage?
+N080 · Lay your pen down. The six kinds of mortgage?
 > 10 C: "6 kinds?" · H: 18 s
 
 N081 · Simple. Conditional sale. Usufructuary. English. Deposit of title deeds. Anomalous.

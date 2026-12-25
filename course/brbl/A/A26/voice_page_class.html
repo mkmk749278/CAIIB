@@ -1,0 +1,150 @@
+<title>A26 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A26 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/brbl/A/A26/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Upstairs, behind the water tank + Two reports, one name + The figures became stricter + Six people decide about the interest + The market learns to walk + Dollars were once a crime (N001–N062)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N062", "text": "There's one more room upstairs, behind the water tank, and nobody goes in because of the bats. Vikrant did, this morning. He came down with cobwebs in his hair and a red book under his arm. Nineteen ninety-one. Old Seetharam wrote it. He is eighty-one, he lives behind the temple, and he likes to be fetched when somebody wants to know something. Now he sits in the best chair and puts his finger on a line. Here, he says. Here, it was bad. Of a hundred rupees that came in, we had to put away more than half. Interest was ordered from above, for each loan its own. And if somebody never paid, we wrote down interest for him all the same, as if he'd paid. Then the country nearly ran out of foreign money. And after that everything was changed. Banks, loans, the interest of the RBI, the markets, and foreign exchange. These are our five stops today. In the exam somebody asked, which fields were reformed after nineteen ninety-one? Four of these appeared as options, and the answer was all of them. The first report came in nineteen ninety-one. Its chairman was M. Narasimham. Officially it had another name, and exactly that was asked. The Committee on the Financial System. What did it want? Let the banks breathe. Less money locked up, less interest from above. But also, count bad loans honestly, and keep capital for them. Before that, the safe paper alone, the SLR, was over thirty-seven of a hundred rupees. By nineteen ninety-eight it was twenty-five. The cash at the RBI, the CRR, fell from sixteen and a half to nine and three quarters. And it wanted courts just for bad loans, the debt recovery tribunals. And asset reconstruction companies, that buy bad loans from the banks. And within the RBI a Board which only supervises, the Board for Financial Supervision. Seven years later the same man was asked again. The second report, nineteen ninety-eight. It is called the Committee on Banking Sector Reforms. Now he thought about how many banks we need, and how large. Three floors. A few great ones for the whole world, eight or ten for the country, and small ones for the region. And may you tie a weak bank to a strong one, so that it gets well? No, he said. Then you have two sick ones. Marry only strong with strong. The exam likes to turn this sentence round. So the tribunals, first report or second? And the three floors? The tribunals in the first. The three floors in the second. After the second report came the strict numbers. Seetharam turns a page, and there the ink changes from blue to black. Capital, it was eight per cent, became nine, from March two thousand. For the good loans one had to put aside a quarter per cent. And a loan is bad after ninety days, not after a hundred and eighty. That held from March two thousand and four. Today, on top of the nine there is a cushion of two and a half. So eleven and a half in all. And what does a loan cost? Once the banks were free, each one named its best rate. But nobody could check it. So the measuring rod was changed four times. You must know the order. In two thousand three the prime lending rate. In twenty ten the base rate. In twenty sixteen the marginal cost of funds based lending rate, the MCLR, by what new money costs the bank. And in twenty nineteen the outside benchmark, mostly the repo rate. With each step the customer could see a bit more. That's the common thread. MCLR, base rate, external benchmark, prime lending rate. In which order did they come? Prime lending rate, base rate, MCLR, external benchmark. Three names more, from later. In twenty eleven a commission was to rewrite all the financial laws. Its chairman was Justice Srikrishna. That was asked. In twenty fifteen there was a plan for the public sector banks, with the name of the rainbow. Indradhanush. Seven colours, seven letters from A to G. And the Banks Board Bureau, which looked for the chiefs of these banks, is called FSIB since twenty twenty-two. You know it already, from the public sector banks. Who led the commission for the financial laws? Justice Srikrishna. In Seetharam's time, one man decided about the RBI's interest rate, the Governor. Today there are six. The Monetary Policy Committee, in short MPC. A committee under Urjit Patel had proposed it in twenty fourteen. First they need an aim. Prices are to rise by four per cent a year. Two more or two less is still all right. So from two to six. Who fixes this aim? Not the RBI. The Central Government, together with the RBI, every five years. In March twenty twenty-six it was renewed, up to March twenty thirty-one. And when has the RBI missed it? Not after one bad month. After three quarters in a row outside two to six. Then it must write a letter to the Government. Why did it happen, what shall we do, and when shall we be back? And now the six. Three from the RBI, the Governor in the chair, a deputy governor, and one officer. And three from outside, whom the Government picks. Those from outside come for four years, and only once. They must be under seventy. And no member of Parliament and no Government servant. Who suggests them? A search committee under the Cabinet Secretary. In the options you'll see the Finance Minister. He isn't the one. They must meet at least four times a year. Four of the six must be there. And if it stands three to three, the Governor has a second vote, the casting vote. What they said comes out in writing on the fourteenth day. And every six months a report on prices. Around the repo rate there is a corridor. A quarter per cent below, banks can leave their money with the RBI. A quarter above, they get money overnight. How many members, how many must be there, and how many quarters in a row are a failure? Six, four, three. How did the Government get money in Seetharam's days, when it had none? It printed a slip, and the RBI gave the money. Without a limit. The slips were called ad hoc Treasury bills. In nineteen ninety-seven that was stopped. Now there is only a small advance, for a short time and with a limit. Ways and means advances. And since April two thousand six the RBI may no longer buy Government bonds directly when they come out. A law about the Government's deficit forbids it, the Fiscal Responsibility and Budget Management Act, in short FRBM. After that, trade itself changed. Primary dealers since nineteen ninety-five. A screen on which nobody sees who is trading, NDS OM. And the clearing house that stands between all of them, CCIL. Since twenty twenty-one, even Girija can buy a Government bond by herself. It is called Retail Direct. And how do banks lend to each other? Since August two thousand five, only banks and primary dealers are in the call market. Others had to leave it. But today hardly anybody lends without security any more. They take bonds as a pledge, by repo. So the call market has shrunk to a few per cent. And the stock exchanges? They once belonged to the brokers. Now they are companies, with better control and safer for the investor. Two such sentences came in one question, and both were right. What came in the place of the ad hoc bills? Ways and means advances. On the last pages Seetharam becomes quieter. My cousin went to jail for a while, he says. Because of ninety dollars in a sock. In those days, the law was called FERA, the Foreign Exchange Regulation Act of nineteen seventy-three. Foreign money was rare, and whoever had some was half a thief. In four steps it became free. In March nineteen ninety-two there were two rates at once. Of a hundred dollars earned, forty at the RBI's rate, and sixty at the market's. It was called LERMS. An exporter got ten thousand dollars. The RBI's rate was twenty-six rupees, the market paid thirty. What did he get? Four thousand times twenty-six, one lakh four thousand. Six thousand times thirty, one lakh eighty thousand. Together two lakh eighty-four thousand. A year later there was one rate, from the market. And in August nineteen ninety-four trade, travel and studies became free. The current account. And the fourth step was the new law, FEMA. Now with the word management in it, not regulation. Made in nineteen ninety-nine, in force since the first of June two thousand. It doesn't want to guard dollars, but to make trade easier. And jail? A mistake with dollars is now a civil matter. You pay. At most three times the sum. If you can't say the sum, two lakh. And for each day that it goes on, five thousand. Two committees have worked on whether capital may flow freely as well. Both reports are called Tarapore. And the answer until today is, step by step, not entirely. You need permission to deal in dollars. From whom, the RBI or SEBI? From the RBI."}]}, {"file": "part_2.mp3", "section": "Case: Kanva Bank, Channapatna + Seetharam asks back + The five stops, with eyes closed (N063–N093)", "turns": [{"speaker": "Teacher", "first": "N063", "last": "N093", "text": "Five marks from the town of the wooden toys. Rajalakshmi of the Kanva Bank is to give a talk for new officers, and Imtiaz has prepared the slides. She finds five sentences on them. One. Narasimham, in nineteen ninety-eight, wanted weak banks to be merged with strong ones. Right or wrong? Wrong. Only strong with strong. Two. The target for prices is fixed by the RBI every five years. Right or wrong? Wrong. By the Central Government, together with the RBI. Three. In the last three quarters, prices rose by six point four, six point two, and five point nine. So the RBI has failed. Right or wrong? No. The third is inside again. It must be three in a row. Four. An exporter has made a mistake with eighteen lakh rupees. He pays at most how much? Three times. Fifty-four lakh. Five. The RBI may buy new Government bonds directly at the auction, if nobody else wants them. Right or wrong? Not since April two thousand six. Now the old man wants to know something too. Six questions, and he taps on the book each time. One. The official name of the first Narasimham Committee? Committee on the Financial System. Two. The benchmark of twenty sixteen? MCLR. Three. How long does an outside member of the Monetary Policy Committee stay? Four years. Four. LERMS, how much at the RBI's rate? Forty per cent. Five. Since when was ninety days the rule for banks? March two thousand and four. Six. What came after FERA? FEMA. Nothing in front of you now. Five stops, what were they? The banks, the strict figures, the interest rate, the markets, and foreign exchange. And one thing that changed at each stop? Two reports of Narasimham. Ninety days. Six people instead of one. No more printing for the Government. And FEMA in the place of FERA. Ask somebody who worked in a bank before nineteen ninety-one how one got a loan then. There are still a few of them. And they like to tell it. Seetharam closes the book and keeps his hand on it. One thing I never understood, he says. The RBI, SEBI, the insurance people, the pensions. If there's a fire in all the houses at once, who talks to whom? Then his tea comes, and he forgets the question. But Anasuya doesn't. She writes it on the edge of the newspaper."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

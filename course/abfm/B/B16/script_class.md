@@ -314,7 +314,7 @@ N092 · Simply add.
 
 ## Formula, hats, tree
 
-N093 · Look away from the screen. The three ways. What's special about each?
+N093 · Close your eyes for a moment. The three ways. What's special about each?
 > 10 C: "Hillier? · simulation? · tree?" · H: 13 s
 
 N094 · Hillier, a formula with means and swings. Simulation, thousands of random trials. The tree, decisions in stages, solved from the back.
