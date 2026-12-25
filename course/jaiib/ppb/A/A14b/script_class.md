@@ -1,6 +1,6 @@
 # A14b · "A Name on the Back, Two Lines on the Front" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A14 (endorsement and crossing)
+- Status: **c2 LOCKED (25 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 8/9/9/9 and 9.5/9.5/9.5/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: A12.6 (endorsement), A12.7 (crossing).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Prema (cloth shop), Rudresh (weaver), Husna. Case: Markandeya Commercial Bank, Belagavi: Tanvir, Harish the plumber, Sudha.
@@ -36,7 +36,7 @@ N006 · Is the signature enough? No. You must also hand it over. A cheque that y
 
 > 1 C: "Endorsement + DELIVERY = transfer"
 
-N007 · Now to the mistake of Prema. She wrote only her name. That is an endorsement in blank. It looks harmless, and it changes everything.
+N007 · Now to Prema's mistake. She wrote only her name. That is an endorsement in blank. It looks harmless, and it changes everything.
 
 > 1 C: "Endorsement in BLANK: signature only"
 
@@ -84,7 +84,7 @@ N017 · So the one makes himself smaller, and the other makes himself bigger.
 
 N018 · And a last kind. Pay Rudresh, if he delivers the sixty saris by Friday. It hangs on something that must happen first. That is a conditional endorsement.
 
-> 1 C: "CONDITIONAL: depends on a specified event"
+> 1 C: "CONDITIONAL, s. 52: depends on a specified event"
 
 N019 · Do you remember that a note or a bill may have no if? The paper itself may not. But the endorser may add one for his own part.
 
@@ -146,11 +146,11 @@ N032 · But what if a bank pays a crossed cheque in cash all the same? Then it h
 
 ## Two words that people misunderstand
 
-N033 · Prema has a cheque in her hand marked not negotiable. So I cannot give it on, she says. Almost everybody believes that, and it is wrong.
+N033 · Prema has a cheque in her hand marked not negotiable. So I cannot pass it on, she says. Almost everybody believes that, and it is wrong.
 
 > 1 C: "'NOT NEGOTIABLE' crossing, s. 130"
 
-N034 · She can give it on. But the next person gets only what she had, and not more. If she had stolen it, the next one also has nothing, even if he paid honest money.
+N034 · She can pass it on. But the next person gets only what she had, and not more. If she had stolen it, the next one also has nothing, even if he paid honest money.
 
 > 1 C: "Still TRANSFERABLE · but transferee gets no better title than the transferor"
 
@@ -158,7 +158,7 @@ N035 · Think of the holder in due course, who got a clean paper from a dirty ha
 
 > 1 C: "No holder-in-due-course protection"
 
-N036 · And the last words are the ones that you see every day. Account payee. What do they say? Bank, put this money only into the account of the person whose name stands here.
+N036 · And the last words are the ones that you see every day. Account payee. What do they say? Bank, put this money only into the account of the person whose name is written here.
 
 > 1 C: "'ACCOUNT PAYEE': credit only the named payee's account"
 
@@ -200,7 +200,7 @@ N045 · In full. And she can, because the word only is missing.
 
 > 1 C: "Full · yes"
 
-N046 · Question two. A second cheque has two lines, and between them stands, Markandeya Commercial Bank. A man brings it to the counter of another bank, and wants it credited there. Will the hotel's bank pay it to that other bank?
+N046 · Question two. A second cheque has two lines, and between them is written, Markandeya Commercial Bank. A man brings it to the counter of another bank, and wants it credited there. Will the hotel's bank pay it to that other bank?
 
 > 1 C: "Q2. Specially crossed to Markandeya · presented through another bank" · H: 8 s
 
@@ -234,7 +234,7 @@ N053 · B, account payee.
 
 > 1 C: "Account payee"
 
-N054 · Two. The name of a bank stands across a cheque, without any lines. What is it?
+N054 · Two. The name of a bank is written across a cheque, without any lines. What is it?
 
 > 1 C: "2. Banker's name, no lines?" · H: 5 s
 

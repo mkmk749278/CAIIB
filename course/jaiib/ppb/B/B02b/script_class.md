@@ -28,7 +28,7 @@ N004 · A loan goes through four stages. First the application, with his KYC and
 
 > 1 C: "STAGE 1: application, KYC, credit report · STAGE 2: APPRAISAL"
 
-N005 · Then the decision, and the papers. And at the end the money goes out, and we keep an eye on it.
+N005 · Then the sanction, that is our yes, with the papers. And at the end the disbursement. The money goes out, and we keep an eye on it.
 
 > 1 C: "STAGE 3: SANCTION and documents · STAGE 4: DISBURSEMENT and MONITORING"
 

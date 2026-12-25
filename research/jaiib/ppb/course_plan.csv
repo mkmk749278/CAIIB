@@ -64,7 +64,8 @@ B05,"Recovery agents, fair practices, the loan manual",B3.7 B3.8 B3.9 B3.11 B3.1
 B05b,"Education loan, home loan, loan to value",B3.10
 B06,"Securities: kinds, land, goods, vehicles, insurance",B4.1 B4.2 B4.3 B4.4 B4.5 B4.14
 B06b,"Documents of title, warehouse receipts, book debts, supply bills",B4.6 B4.10 B4.13
-B07,"Loans against policies, shares, deposits, gold",B4.7 B4.8 B4.9 B4.11 B4.12
+B07,"Loans against life policies, term deposits and gold",B4.7 B4.11 B4.12
+B07b,"Loans against shares and bonds; IPO and ESOP finance",B4.8 B4.9
 B08,"Contracts, agency, bailment and documents",B5.1 B5.2 B5.3 B6.1 B6.2
 B09,"Pledge, hypothecation, lien, set-off",B5.4 B5.5
 B09b,Mortgage and registering the charge,B5.4 B5.5

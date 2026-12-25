@@ -40,7 +40,7 @@ N007 · A sister company of the bank may do it, and RBI must have said yes. So G
 
 > 1 C: "Only through a GROUP ENTITY, with prior RBI approval"
 
-N008 · And what may he expect there? No promise. All the risk is his. If the shares fall, they fall for him. A manager who promises ten per cent breaks the rule.
+N008 · And what may he expect there? No promise. All the risk is his. If the shares fall, they fall for him. A manager who promises ten per cent breaks the rule. But a good one looks at three things for him: the return, the risk, and the liquidity, that is how fast he can have his money back.
 
 > 1 C: "Entirely at the CUSTOMER'S RISK · NO guaranteed return"
 

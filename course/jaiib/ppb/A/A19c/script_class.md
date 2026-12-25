@@ -98,7 +98,7 @@ N021 · Who watches over it? Not RBI and not SEBI. There is a separate house for
 
 > 1 C: "Regulator: PFRDA (Pension Fund Regulatory and Development Authority) · also NPS"
 
-N022 · Who of these can still join today? A cobbler of forty-two. A maid of twenty-five. A software man of thirty, who pays tax.
+N022 · Which of these can still join today? A cobbler of forty-two. A maid of twenty-five. A software man of thirty, who pays tax.
 
 > 1 C: "Cobbler, 42 · maid, 25 · software engineer, 30, taxpayer → APY?" · H: 7 s
 

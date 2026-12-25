@@ -1,6 +1,6 @@
 # A09 · "Cash, Fake Notes and the Vault" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1 to 3 of the plan of A09
+- Status: **c1 LOCKED (25 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 9/9/9/9 and 8/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.3, A6.4, A17.1–A17.8 (notes and coins, clean note policy, soiled and mutilated notes, counterfeit notes, note sorting machines, bulk note acceptors, recyclers, strong room, currency chest, cash in transit, ATM security).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Husna (vegetable wholesaler), Prema (cloth shop). Case: Bhima Commercial Bank, Kalaburagi: Vishwanath, Sumitra, Dastagir.
@@ -28,7 +28,7 @@ N004 · First, what is a bank note at all? Who may print one? Only RBI. No State
 
 > 1 C: "Only RBI may issue bank notes (RBI Act 1934)"
 
-N005 · Husna says, two thousand was the biggest, and that one is gone. Now it is five hundred. But how high may RBI go, if it wants to? The law gives a limit of its own: ten thousand rupees. It is in Section twenty-four, and the exam has asked for it.
+N005 · Husna says, two thousand was the biggest, and that one is gone. Now it is five hundred. But how high may RBI go, if it wants to? The law gives a limit of its own: ten thousand rupees. It is in Section twenty-four of the RBI Act, and the exam has asked for it.
 
 > 1 C: "RBI Act s. 24(1): highest possible note = Rs 10,000"
 
@@ -190,7 +190,7 @@ N043 · But if both keys are lost? There is a second pair. Does it lie in Gowri'
 
 > 1 C: "Duplicate keys: sealed cover, another nearby branch (or another bank) · key register"
 
-N044 · A camera looks at the door, day and night. How long must we keep the pictures? At least one hundred and eighty days. If something was stolen, we keep them until the police and the quarrel are finished.
+N044 · A camera looks at the door, day and night. How long must we keep the pictures? At least one hundred and eighty days. If something was stolen, we keep them until the police case and the dispute are finished.
 
 > 1 C: "CCTV of strong room: at least 180 days · longer till the investigation / dispute ends"
 

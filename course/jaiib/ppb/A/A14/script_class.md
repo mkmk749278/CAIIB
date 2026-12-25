@@ -48,7 +48,7 @@ N009 · Husna's paper is the first of the three, a promissory note. Whoever writ
 
 > 1 C: "PROMISSORY NOTE, s. 4: written, UNCONDITIONAL promise to pay a certain sum, signed by the maker"
 
-N010 · Only two people are named on it. Husna is the maker. Prema is the payee, the one who shall be paid.
+N010 · Only two people are named on it. Husna is the maker. Prema is the payee, the one who is to be paid.
 
 > 1 C: "2 parties: MAKER · PAYEE"
 
@@ -82,7 +82,7 @@ N017 · That is the second one, the bill of exchange, Section five. An order, wi
 
 > 1 C: "BILL OF EXCHANGE, s. 5: written, unconditional ORDER, signed by the maker, directing somebody to pay a certain sum"
 
-N018 · Now there are three people in it. Basavaraj writes it, so he is the drawer. The mill gets the order, so it is the drawee. And somebody shall get the money, the payee.
+N018 · Now there are three people in it. Basavaraj writes it, so he is the drawer. The mill gets the order, so it is the drawee. And somebody is to get the money, the payee.
 
 > 1 C: "3 parties: DRAWER · DRAWEE · PAYEE"
 

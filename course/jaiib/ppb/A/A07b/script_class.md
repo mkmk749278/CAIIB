@@ -14,7 +14,7 @@ N001 · Keerthana is early today. The slip under the cloth has kept her awake, a
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · His fixed deposit is ready on a Sunday. The bank is closed, and he comes on Monday. Does he get anything for that one day?
+N002 · His fixed deposit matures on a Sunday. The bank is closed, and he comes on Monday. Does he get anything for that one day?
 
 > 1 C: "FD matures on Sunday · paid on Monday · which rate?"
 
@@ -38,7 +38,7 @@ N007 · Why the lower? Because for these three months you promised us nothing. Y
 
 > 1 C: "Overdue money = no fixed term"
 
-N008 · See if it holds. A deposit at seven per cent is ready on Sunday, the second of the month. The owner comes on Monday. Another one, at seven per cent, was ready on an ordinary Tuesday, and its owner comes after ninety days. The savings rate is three. What does each of them get for the extra time?
+N008 · See if it holds. A deposit at seven per cent matures on Sunday, the second of the month. The owner comes on Monday. Another one, at seven per cent, matured on an ordinary Tuesday, and its owner comes after ninety days. The savings rate is three. What does each of them get for the extra time?
 
 > 1 C: "A: ready on Sunday, comes on Monday · B: ready on Tuesday, comes after 90 days · FD 7 %, savings 3 %" · H: 9 s
 
@@ -126,7 +126,7 @@ N028 · It must have told you about the penalty on the first day, when you opene
 
 > 1 C: "Penalty disclosed upfront"
 
-N029 · And who gets something on top? Subbarao smiles. Staff do, up to one per cent more. It is also for staff who have retired, but the name of the staff member must stand first in the deposit.
+N029 · And who gets something on top? Subbarao smiles. Staff do, up to one per cent more. It is also for staff who have retired, but the staff member must be the first holder of the deposit.
 
 > 1 C: "Staff and retired staff: up to 1 % extra · must be the principal (first) holder"
 
@@ -142,11 +142,11 @@ N032 · No. You are sixty-six. Your family is not. The senior rate is for a pers
 
 > 1 C: "Senior citizen rate: resident individuals only, never an HUF"
 
-N033 · Test the desk. An officer on deputation opens a deposit in the name of her son, and she stands second. And a retired clerk of sixty-four opens one for himself alone. Who gets the staff extra?
+N033 · Test the desk. An officer on deputation opens a deposit in the name of her son, and she is the second holder. And a retired clerk of sixty-four opens one for himself alone. Who gets the staff extra?
 
 > 1 C: "Officer on deputation, SECOND holder · retired clerk, 64, sole holder → who gets the staff extra?" · H: 9 s
 
-N034 · Only the clerk, and he gets the senior extra as well. The officer is staff, but she does not stand first.
+N034 · Only the clerk, and he gets the senior extra as well. The officer is staff, but she is not the first holder.
 
 > 1 C: "Clerk: staff + senior · officer: not the principal holder"
 
@@ -174,7 +174,7 @@ N039 · Only from the younger one. The other is still below one lakh.
 
 ## When something goes wrong
 
-N040 · The hall gets louder. Kumaraswamy has his phone in his hand. Forty thousand rupees are gone, and I told my code to nobody.
+N040 · So the tax office may take a little from your account, by the law. But what if a thief takes something? Kumaraswamy comes in with his phone in his hand. Forty thousand rupees are gone, he says, and I gave my O-T-P to nobody.
 
 > 1 C: "Unauthorised debit · customer shared nothing"
 
@@ -190,15 +190,15 @@ N043 · From first January twenty twenty-seven both periods become five calendar
 
 > 1 C: "From 1 Jan 2027: 5 calendar days for both"
 
-N044 · And if he had given his code to a caller? Then the loss is his own, until the moment he reports it. And who must prove what happened? Not the customer. The bank.
+N044 · And if he had given his O-T-P to a caller? Then the loss is his own, until the moment he reports it. And who must prove what happened? Not the customer. The bank.
 
 > 1 C: "Customer shared OTP / PIN: his loss until he reports · burden of proof on the bank"
 
-N045 · While she types, he complains about everything. And next month you raise the charge for the message service, he says. We may, but we must tell you thirty days before. And if you do not like it, you may leave within these thirty days, without paying for it.
+N045 · While she types, he thinks of all the other ways in which money leaves his account. And next month you take more for the message service, he says. We may, but we must tell you thirty days before. And if you do not like it, you may close the account within those thirty days, without paying any closing charges.
 
 > 1 C: "Change in service charges: 30 days' notice · exit free within 30 days"
 
-N046 · Then get me a better rate, he says. A man at my pump wants commission if he brings you my deposit. We may not pay him, says Thimmaiah. Commission on deposits is only for our own appointed people: the agent who collects from door to door, our sales agents, and our business correspondents.
+N046 · And does somebody earn on my deposit? A man at my pump wants commission, if he brings it to you. We may not pay him, says Thimmaiah. Commission on deposits is only for our own appointed people: the agent who collects from door to door, our sales agents, and our business correspondents.
 
 > 1 C: "No brokerage on deposits, except door-to-door collectors · DSAs / DMAs · Business Facilitators / Correspondents"
 
@@ -240,7 +240,7 @@ N055 · From one lakh upwards a court must first declare that the law takes him 
 
 > 1 C: "Rs 1 lakh and above: court order presuming death"
 
-N056 · Decide two of them. A missing driver has left ninety thousand rupees. And a widow asks for twelve lakh, there is no nominee, and her husband died last month in the hospital. Who of the two must go to court?
+N056 · Decide two of them. A missing driver has left ninety thousand rupees. And a widow asks for twelve lakh, there is no nominee, and her husband died last month in the hospital. Which of the two must go to court?
 
 > 1 C: "Missing driver, Rs 90,000 · widow, Rs 12 lakh, no nominee → who needs the court?" · H: 9 s
 
@@ -308,7 +308,7 @@ N071 · Above one lakh rupees.
 
 > 1 C: "Rs 1 lakh"
 
-N072 · Three. A company, not a person, places two crore rupees. May the bank sell it a deposit that cannot be broken?
+N072 · Three. A company places a fixed deposit of two crore rupees. May the bank sell it a deposit that cannot be broken?
 
 > 1 C: "3. Rs 2 crore · non-callable allowed?" · H: 6 s
 

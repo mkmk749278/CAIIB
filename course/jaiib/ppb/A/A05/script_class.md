@@ -1,6 +1,6 @@
 # A05 · "Opening Accounts for People" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2, live rewrite by Claude on a Gemini draft**
+- Status: **c5 LOCKED (25 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 9/9/9/9 and 9/8/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.1 (Competency, Minors, Special Customers, Executors/Administrators), A4.3 (Current Account & OD Discipline eff. Apr 1, 2026), A4.4 (Photographs & Digital KYC), A4.5 (Legal Entity Identifier — LEI).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Asha & 13-year-old Meghna (minor SB), Girish (executor), Bharati (visually impaired teacher), Venkatesh (bedridden pensioner), Daniel (foreign student NRO), Sandeep (steel-rolling mill, CA discipline & LEI). Case: Godavari Commercial Bank, Vijayawada: Naveen, Sujatha & 12-year-old Padma, Narasimha, Kiran (PSU CFO).
@@ -80,6 +80,10 @@ N019 · And if the father runs a child's deposit, and he dies? Then the mother t
 N020 · Meghna's cousin is fifteen. Can we two have one account together, she asks. Good idea, but no. Each of them can have an account alone. Two minors together in one account, that is not possible.
 
 > 1 C: "Two minors CANNOT open a joint deposit account together"
+
+N020a · And together with her mother? There the guardian runs the account, for the child. So the bank does not write, either or survivor, on it. That is for two adults. And a current account is not for a child at all. Only savings and term deposits.
+
+> 1 C: "Minor + guardian: NOT 'either or survivor' · guardian operates · no CURRENT account or overdraft for a minor"
 
 N021 · And in five years, on her eighteenth birthday? Then everything is taken fresh: new operating instructions, a new signature, a new photograph. And if a guardian has run the account until then, the young person also confirms the balance in writing.
 
@@ -345,7 +349,7 @@ N076 · Those above twenty-five crore rupees, by thirtieth April twenty twenty-t
 
 ## From Memory
 
-N077 · Put your pen down. Before I show you the map, four things from memory.
+N077 · Put your pen down. Before we wrap up, four things from memory.
 
 > 1 C: "Four from memory"
 

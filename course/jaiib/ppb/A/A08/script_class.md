@@ -366,7 +366,7 @@ N085 · Three. Two is for the sleeping account, and ten is for RBI's fund.
 
 ## From memory
 
-N086 · Close the book. Four last things. One. How many days has the bank to wake up an account, and what may it charge?
+N086 · Close the book. Four last things. One. How many days does the bank have to wake up an account, and what may it charge?
 
 > 1 C: "Memory 1: reactivation time and fee?" · H: 6 s
 

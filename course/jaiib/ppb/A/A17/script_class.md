@@ -44,7 +44,7 @@ N008 · And the branch in Delhi? It only does what we ask. So we are the princip
 
 > 1 C: "Issuing branch ↔ paying branch: PRINCIPAL ↔ AGENT"
 
-N009 · Can he write on it, pay to whoever brings it? Never. Only RBI and the central government may give out paper that is paid to anybody who holds it. If every bank could do that, every bank could print its own money.
+N009 · Can he write on it, pay to whoever brings it? Never. Under Section thirty-one of the RBI Act, only RBI and the central government may give out paper that is paid to anybody who holds it. If every bank could do that, every bank could print its own money.
 
 > 1 C: "No BEARER draft: RBI Act s. 31 · only RBI / Central Government"
 
@@ -174,7 +174,7 @@ N039 · No. It was only between branches of one bank, inside the country.
 
 > 1 C: "Domestic only · abroad: SWIFT / TT"
 
-N040 · What we have today for a small sum is very simple. Anybody may ask for it, up to ten thousand rupees, and the bank may not say, first buy an insurance.
+N040 · What we have today for sending a small sum is very simple: anybody may ask for a draft or remittance up to ten thousand rupees, and the bank may not say, first buy an insurance.
 
 > 1 C: "Basic remittance for individuals: up to Rs 10,000 per instance · not bundled · reasonable charge"
 

@@ -300,7 +300,7 @@ N069 · At home you can say it with two doors. Inwards the door is wide open: by
 
 > 1 M: centre "A11b: money in, money out" · "In: bank wire, no limit · MTSS: personal, inward only, USD 2,500, 30 a calendar year, cash ≤ Rs 50,000 · principal USD 1 mn, agent Rs 50 lakh · RDA: personal no limit, trade Rs 15 lakh, no cash" · "LRS: USD 2,50,000 a financial year · residents incl. minors, not firm, company, HUF, trust · PAN · Form A2 always · capital use: account 1 year" · "Schedules: I forbidden (lottery, pools, racing, call-back, Nepal / Bhutan travel) · II ministry (cultural tours) · III up to LRS, then RBI" · "Nepal: one way, May 2008, NEFT · account Rs 2 lakh, no count · walk-in Rs 50,000 × 12 · back after 1 week"
 
-N070 · Arvind has written one more line under the snow. My old savings account in Hosapete, may I simply go on using it? And in which account shall I save my euros, if I want to take them out again one day?
+N070 · Arvind has written one more line under the snow. My old savings account in Hosapete, may I simply go on using it? And in which account do I save my euros, if I want to take them out again one day?
 
 > 1 C: "Homework: NRI's old savings account? · which account for money that must go out again?"
 

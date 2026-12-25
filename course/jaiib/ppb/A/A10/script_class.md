@@ -82,7 +82,7 @@ N017 · Dinesh drives off, and Kavitha has heard everything. She owns a weaving 
 
 > 1 C: "Kavitha · Deccan Looms · abroad for 2 months"
 
-N018 · What shall your accountant do, asks Gowri? He must sign at your bank. He must sign at the customs office in Chennai. And he must sell an old building of mine.
+N018 · What do you want your accountant to do, asks Gowri? He must sign at your bank. He must sign at the customs office in Chennai. And he must sell an old building of mine.
 
 > 1 C: "Bank + customs + sale of a building"
 
@@ -164,7 +164,7 @@ N037 · Put the two papers side by side, before Kavitha takes her flight. A lett
 
 > 1 C: "Mandate: one bank, no stamp · POA: many offices, stamped"
 
-N038 · Now three people ask you. A student wants his room-mate to draw his mess money while he is at home. An engineer in Dubai wants his mother to sell a plot. And a shopkeeper lies in hospital, and his son shall sign his cheques. Who needs the strong paper?
+N038 · Now three people ask you. A student wants his room-mate to draw his mess money while he is at home. An engineer in Dubai wants his mother to sell a plot. And a shopkeeper lies in hospital, and his son is to sign his cheques. Who needs the strong paper?
 
 > 1 C: "1. Student, room-mate, mess money · 2. Engineer in Dubai, mother sells a plot · 3. Shopkeeper, son signs cheques → who needs a POA?" · H: 12 s
 

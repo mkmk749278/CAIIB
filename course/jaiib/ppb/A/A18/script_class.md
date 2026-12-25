@@ -78,7 +78,7 @@ N016 · But two people who are standing at a car do not want to wait for a bus. 
 
 > 1 C: "RTGS"
 
-N017 · R-T-G-S. Real Time, that means now. Gross, that means each payment alone, nobody is counted against anybody. Settlement.
+N017 · R-T-G-S. Real Time, that means now. Gross, that means each payment alone, nobody is counted against anybody. There is no netting. Settlement, right in the books of RBI.
 
 > 1 C: "RTGS = REAL TIME GROSS SETTLEMENT · one by one, no netting"
 
@@ -246,7 +246,7 @@ N056 · B. It begins at two lakh.
 
 > 1 C: "Minimum Rs 2 lakh"
 
-N057 · Three. How many signs has the U-T-R of an R-T-G-S payment?
+N057 · Three. How many characters does the U-T-R of an R-T-G-S payment have?
 
 > 1 C: "3. RTGS UTR?" · H: 4 s
 
@@ -280,7 +280,7 @@ N064 · Two hours. Second. And for an R-T-G-S payment?
 
 > 1 C: "2 hours · Memory 2: RTGS credit time?" · H: 4 s
 
-N065 · Thirty minutes. Third. How many signs has the house number of a branch, and which one is always a nought?
+N065 · Thirty minutes. Third. How many characters does the house number of a branch have, and which one is always a nought?
 
 > 1 C: "30 minutes · Memory 3: IFSC length? fixed zero?" · H: 7 s
 
