@@ -105,7 +105,7 @@ N027 · And what a partner admits in the ordinary business counts against the fi
 
 ## The rotting fruit
 
-N028 · A story from the paper. Rahul's a partner in a fruit firm. Strike, no electricity, the fruit's rotting. He rents a cold store and a lorry, dear, without asking anybody. Was he allowed to?
+N028 · A story from the paper. Rahul's a partner in a fruit firm. Strike, no electricity, the fruit's rotting. He rents a cold store and a lorry, at a high price, without asking anybody. Was he allowed to?
 > 5 C: "RAHUL, partner, strike and power cut, FRUIT rotting → cold store without asking → allowed?" · H: 5 s
 
 N029 · Yes. In need he may do what a sensible person would do with his own things. And the firm pays it back to him.
@@ -168,7 +168,7 @@ N044 · And now to the moustache. Somanna isn't a partner. But he said that he i
 N045 · Is Somanna liable, like a partner?
 > 8 C: "SOMANNA → liable as a partner?" · H: 4 s
 
-N046 · Yes. Whoever gives himself out as a partner has to pay like one.
+N046 · Yes. Whoever gives himself out as a partner has to pay like one. The Act calls it holding out, section twenty-eight.
 > 8 C: "✓ HOLDING OUT ( section 28 )"
 
 N047 · Also if he only sits there in silence, while somebody else introduces him as a partner?

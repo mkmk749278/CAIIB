@@ -168,7 +168,7 @@ N045 · No.
 N046 · How does Raghu sell it to a dealer? A phone call?
 > 7 C: "how to TRANSFER an actionable claim?" · H: 4 s
 
-N047 · Only by a paper that he signs. That's all.
+N047 · Only by a paper that he signs. That's all, says section a hundred thirty.
 > 7 C: "WRITTEN instrument signed by the TRANSFEROR ( section 130 )"
 
 N048 · Does it have to be registered? Must the hotel agree? Or a court?

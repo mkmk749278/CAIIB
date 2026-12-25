@@ -18,7 +18,7 @@ N001 · Forty thousand for Nilofer, twenty for Kavya. I put in more, says Nilofe
 N002 · Did we ever write that down? asks Kavya. No. They never did.
 > 1 S: two unequal piles of money under a paper kite
 
-N003 · It's the same quarrel as with Nagaveni and her brother. And there the Act had answers ready. Here as well, only they stand at the back, on the first page of the appendix.
+N003 · It's the same quarrel as with Nagaveni and her brother. And there the Act had answers ready. Here as well, only they stand at the back, on the first page of the appendix, in the first schedule.
 > 1 C: "no LLP AGREEMENT → FIRST SCHEDULE decides"
 
 

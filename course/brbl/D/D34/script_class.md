@@ -33,7 +33,7 @@ N005 · It counts there, too.
 N006 · And what's data? People think of columns of numbers. But a photo, a voice, a video?
 > 2 C: "DATA: only NUMBERS? · a PHOTO, a VOICE?" · H: 4 s
 
-N007 · All of that. Information, facts, instructions, in a form that a computer can work on. In any form.
+N007 · All of that. Information, facts, instructions, in a form that a computer can work on. In any form. It stands in section two, sub-section one, clause o.
 > 2 C: "DATA ( section 2 ( 1 )( o ) ): information, facts, concepts, INSTRUCTIONS, prepared for a COMPUTER, in ANY form"
 
 N008 · Four statements in the exam. Any form. Pictures, sound, signals too. Only money matters. Also when it's printed out. Which one's wrong?
@@ -132,7 +132,7 @@ N036 · Records, signatures, contracts.
 N037 · May the Government take papers, give licences, and take money by computer?
 > 4 C: "GOVERNMENT: take forms, give LICENCES, take MONEY electronically → allowed?" · H: 4 s
 
-N038 · It may. That's called electronic governance.
+N038 · It may. That's called electronic governance, section six.
 > 4 C: "✓ ELECTRONIC GOVERNANCE ( section 6 )"
 
 N039 · And now the trap. Raghu wants to force the village office, take it by e-mail. Can he?

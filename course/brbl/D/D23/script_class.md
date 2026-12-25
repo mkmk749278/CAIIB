@@ -48,7 +48,7 @@ N010 · For the company.
 
 ## Three, two, one
 
-N011 · Now the most asked numbers. A public company needs three directors at least, a private one two, and one for a single person needs one.
+N011 · Now the most asked numbers, all from section a hundred forty-nine. A public company needs three directors at least, a private one two, and one for a single person needs one.
 > 3 C: "MINIMUM ( section 149 ): PUBLIC 3 · PRIVATE 2 · ONE PERSON 1"
 
 N012 · Don't mix it up with the members. A public company has how many members at least, and how many directors?

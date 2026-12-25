@@ -33,10 +33,10 @@ N005 · Three. Or a fine of up to five lakh, or both.
 N006 · Somebody changes the program itself, the source code. Sixty-five. Also three years, and up to two lakh.
 > 2 C: "65: tampering with SOURCE CODE → 3 YEARS or ₹2 LAKH or both"
 
-N007 · Now three little letters, that you see in the bank. Somebody uses your customer's password. That's stealing an identity.
+N007 · Now three little letters, that you see in the bank. Somebody uses your customer's password. That's stealing an identity, sixty-six C.
 > 2 C: "uses another's PASSWORD, signature, unique ID = IDENTITY THEFT = 66C"
 
-N008 · Somebody phones and says, I'm from your bank, and does it by computer. That's cheating by pretending to be somebody.
+N008 · Somebody phones and says, I'm from your bank, and does it by computer. That's cheating by pretending to be somebody, sixty-six D.
 > 2 C: "pretends to be your BANK, by computer = CHEATING BY PERSONATION = 66D"
 
 N009 · How much for both? Three years again, and up to one lakh.

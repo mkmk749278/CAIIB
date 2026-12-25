@@ -27,7 +27,7 @@ N003 · Is it Raghu's problem, or Mr. Pinto's? Today you'll get two walls to loo
 N004 · You know the outer wall. Tengina's there for foods from coconut. Suppose it had ordered a cinema. What's a contract beyond the objects called, and what's it worth?
 > 2 C: "order for a CINEMA, beyond the OBJECTS = ? · worth = ?" · H: 5 s
 
-N005 · Ultra vires, and void.
+N005 · Ultra vires, and void. The old case for it is Ashbury, about a railway.
 > 2 C: "ULTRA VIRES = VOID from the beginning"
 
 N006 · In which Act does this idea live?

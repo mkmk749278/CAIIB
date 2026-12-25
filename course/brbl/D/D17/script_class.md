@@ -36,7 +36,7 @@ N006 · And the third are simply entered with the Registrar. Where does Raghu's 
 N007 · There, among the registered.
 > 2 C: "REGISTERED company"
 
-N008 · SBI, East India Company, a tea shop, private limited. Statutory, chartered, registered?
+N008 · SBI, the East India Company, and a tea shop private limited. Which is statutory, which chartered, and which registered?
 > 2 C: "SBI = ? · EAST INDIA COMPANY = ? · TEA SHOP PVT. LTD. = ?" · H: 6 s
 
 N009 · Statutory, chartered, registered.
@@ -159,16 +159,16 @@ N045 · Wrong. They'd swapped the two.
 
 ## Closed, or open
 
-N046 · Now, who may come in? A private company keeps its door shut, in three ways. Its shares can't be passed on freely. Not more than how many members? And it can't call out to the public, buy our shares.
-> 5 C: "PRIVATE COMPANY ( section 2 ( 68 ) ): share TRANSFER restricted · at most ? members · no invitation to the PUBLIC" · H: 4 s
+N046 · Now, who may come in? A private company, says section two, clause sixty-eight, keeps its door shut in three ways. Its shares can't be passed on freely. It can't call out to the public, buy our shares. And it has two hundred members at the most. Raghu has three cousins. Is there room?
+> 5 C: "PRIVATE COMPANY ( section 2 ( 68 ) ): share TRANSFER restricted · at most 200 members · no invitation to the PUBLIC" · H: 4 s
 
-N047 · Two hundred.
+N047 · Plenty.
 > 5 C: "200 members"
 
 N048 · Then what's a public company? Simply one that isn't private.
 > 5 C: "PUBLIC COMPANY ( 2 ( 71 ) ) = NOT private"
 
-N049 · Once more for the marks. How many members at least, for private and for public?
+N049 · You know the least numbers from last time. How many members at least, for private and for public?
 > 5 C: "minimum: PRIVATE = ? · PUBLIC = ?" · H: 4 s
 
 N050 · Two, seven.
@@ -195,7 +195,7 @@ N056 · A listed company.
 
 ## One that wants no profit
 
-N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's called after its section.
+N057 · Nagaveni's got an idea. A company that teaches girls to read, and nobody earns anything from it. That exists, too. It's called after its section, a section eight company.
 > 6 C: "SECTION 8 company: CHARITY, education, sports, art, science, research, welfare"
 
 N058 · It may earn something. But may it pay it out to its members?

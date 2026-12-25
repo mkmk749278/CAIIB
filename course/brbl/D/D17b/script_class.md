@@ -30,7 +30,7 @@ N004 · A One Person Company has one single member. Is it a private company, or 
 N005 · A private one.
 > 2 C: "a PRIVATE company"
 
-N006 · And because one person can die, there has to be somebody in reserve. Where does the name of this one stand?
+N006 · And because one person can die, there has to be somebody in reserve, the nominee. Where does the name of this one stand?
 > 2 C: "the NOMINEE's name stands in ?" · H: 4 s
 
 N007 · In the memorandum. And he has to have agreed beforehand, in writing.

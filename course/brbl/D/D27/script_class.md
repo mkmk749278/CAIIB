@@ -105,7 +105,7 @@ N026 · Now the second one. Who can turn into an LLP? A firm. A private company.
 N027 · Only if it isn't listed.
 > 5 C: "only UNLISTED · ✗ LISTED"
 
-N028 · For each of them there's its own page at the back of the Act. The firm's in the second schedule, the private company in the third, the unlisted public one in the fourth.
+N028 · For the firm it's section fifty-five. And for each of the three there's its own page at the back of the Act, a schedule. The firm's in the second schedule, the private company in the third, the unlisted public one in the fourth.
 > 5 C: "SCHEDULES: FIRM = 2nd · PRIVATE = 3rd · UNLISTED PUBLIC = 4th"
 
 N029 · Three may turn into an LLP, says the Act, in the second, the third and the fourth schedule. Which kind stands in which?

@@ -18,7 +18,7 @@ N001 · It's hot today, isn't it, says the officer, Mr. Bhat, and looks out of t
 N002 · Raghu needs only a stamp. All his papers are all right. And he feels how his hand goes to his wallet.
 > 1 S: an open empty envelope beside a file, a hand near a wallet
 
-N003 · Nobody's said a word about money. Is this already a crime? If Raghu gives something, who goes to prison then? He, too? And you, Priyanka, on your side of the counter, are you as good as Mr. Bhat before this law?
+N003 · Nobody's said a word about money. Is this already a crime? If Raghu gives something, who goes to prison then? He, too? And you, Priyanka, on your side of the counter, are you as good as Mr. Bhat before this law, the Prevention of Corruption Act of nineteen eighty-eight?
 > 1 C: "PREVENTION OF CORRUPTION ACT, 1988: WHO's a public servant? · who's PUNISHED? · how many YEARS?"
 
 

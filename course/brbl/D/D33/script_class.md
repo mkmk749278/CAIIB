@@ -108,7 +108,7 @@ N028 · And two that you need in the bank every day. How the contractor calculat
 N029 · Somebody asks the State Bank, how much has my neighbour in his account?
 > 4 C: ""how much has my NEIGHBOUR in his account?" → ?" · H: 4 s
 
-N030 · No. You hold that in trust for him.
+N030 · No. You hold that in trust for him, a fiduciary relationship.
 > 4 C: "✗ FIDUCIARY relationship"
 
 N031 · And the Cabinet's papers, for ever?
@@ -150,7 +150,7 @@ N040 · After twenty years, nearly everything has to come out. Only three things
 N041 · In the contract for the bridge there are thirty pages, and on one of them's the contractor's secret recipe for cement. Does she get nothing at all now?
 > 6 C: "30 pages, ONE has a trade secret → refuse all?" · H: 4 s
 
-N042 · No. She gets twenty-nine pages, and the one with a black strip.
+N042 · No. She gets twenty-nine pages, and the one with a black strip. That's called severability.
 > 6 C: "✗ give the REST = SEVERABILITY ( section 10 )"
 
 N043 · And the contractor? His name's in it. He has to be asked first. In how many days does Mrs. Kulkarni write to him?

@@ -27,7 +27,7 @@ N003 · He's got a reason for that. There's one section in this Act that you kno
 N004 · Must a firm be registered?
 > 2 C: "REGISTRATION of a firm → compulsory?" · H: 4 s
 
-N005 · No. It's free to do it. An unregistered firm's a real firm, and its contracts are real.
+N005 · No. It's optional. An unregistered firm's a real firm, and its contracts are real.
 > 2 C: "✗ OPTIONAL · unregistered firm = VALID firm"
 
 N006 · And when can it be done? At the start, later, in ten years?
@@ -54,10 +54,10 @@ N012 · May they call themselves Royal Oil, or Empire Oil?
 N013 · Not without the State Government's written consent. Nobody's to think that a king stands behind it.
 > 2 C: "✗ CROWN, EMPIRE, ROYAL, KING, QUEEN: only with the STATE's written consent"
 
-N014 · What's in the register counts as proof against whoever signed it. And if somebody knowingly writes something false?
+N014 · What's in the register counts as proof against whoever signed it. And whoever knowingly writes something false may get up to three months in prison. Or a fine instead?
 > 2 C: "knowingly FALSE statement → up to ? prison" · H: 4 s
 
-N015 · Up to three months in prison, or a fine, or both.
+N015 · Yes. Or a fine, or both.
 > 2 C: "3 MONTHS, or fine, or both"
 
 N016 · And everybody may look into it. So may you, Priyanka, before you lend.
@@ -81,7 +81,7 @@ N020 · The first one stands between the partners. Chandrappa wants to sue Nagav
 N021 · The second stands between the firm and the outside. The firm wants ninety thousand from the trader in Tiptur, out of a contract.
 > 3 C: "2. FIRM sues an OUTSIDER on a CONTRACT → ✗"
 
-N022 · And the third. He sues the firm for a hundred thousand, and the firm says, but you owe us ninety. May it set that off?
+N022 · And the third. He sues the firm for a hundred thousand, and the firm says, but you owe us ninety, we'll set that off. It mayn't. Only small claims are let through, up to a hundred rupees.
 > 3 C: "3. FIRM claims SET-OFF ( more than ₹100 ) → ✗"
 
 N023 · So is the man in Tiptur right?
@@ -225,10 +225,10 @@ N064 · Five. A false statement. How long in prison at the most?
 N065 · Three months.
 > 7 C: "3 MONTHS"
 
-N066 · Six. An L-L-P. Can it do without registration?
+N066 · Six. Next month comes the L-L-P, the firm with limited liability. It only comes to life when it's registered. So can it do without?
 > 7 C: "Q6. LLP without registration?" · H: 4 s
 
-N067 · No. It only exists through it.
+N067 · No. Unlike the old firm.
 > 7 C: "✗ LLP is born by REGISTRATION"
 
 

@@ -90,7 +90,7 @@ N023 · Raghu's written ten lakh, in shares of ten rupees. How many shares can h
 N024 · One lakh.
 > 3 B: "1,00,000 shares"
 
-N025 · And the sixth. Those who found it write, we want this company, and each one takes at least one share.
+N025 · And the sixth, the association. Those who found it write, we want this company, and each one takes at least one share.
 > 3 C: "6. ASSOCIATION or SUBSCRIPTION clause: each subscriber takes at least 1 SHARE"
 
 N026 · With a company for one person there's one more, the reserve.
@@ -270,7 +270,7 @@ N077 · Six short ones. One. How many clauses?
 N078 · Six.
 > 9 C: "6"
 
-N079 · Two. What's the maximum of shares called that it may issue?
+N079 · Two. What's the capital called that it may issue at the most?
 > 9 C: "Q2. = ?" · H: 4 s
 
 N080 · Authorised capital.

@@ -96,7 +96,7 @@ N024 · Now to the five thousand. He's really there from morning till night. Doe
 N025 · No. Without an agreement there's no wage for a partner.
 > 4 C: "✗ NO REMUNERATION unless agreed ( section 13 )"
 
-N026 · Chandrappa puts the notes back. But then the profit. says he. I put in four lakh, and you put in six. So you'd get more? This year there are two lakh forty thousand. How much does each of them get, if they've agreed nothing?
+N026 · Chandrappa puts the notes back. But then the profit, he says. I put in four lakh, and you put in six. So you'd get more? This year there are two lakh forty thousand. How much does each of them get, if they've agreed nothing?
 > 4 B: "capital 6 lakh / 4 lakh · profit 2,40,000 → each = ?" · H: 9 s
 
 N027 · One lakh twenty thousand each. Equally. The capital doesn't matter.
@@ -120,11 +120,11 @@ N031 · No. Interest on capital only comes out of the profit.
 N032 · In June the boiler breaks. Chandrappa puts in fifty thousand on top, beyond what they'd agreed. That's no capital now. That's as if he'd lent it to the firm.
 > 5 C: "puts in MORE than the agreed capital = an ADVANCE"
 
-N033 · For this he gets interest, even if nobody's talked about it. How much per cent?
-> 5 C: "interest on an ADVANCE, nothing agreed = ? %" · H: 4 s
+N033 · For this he gets interest, even if nobody's talked about it, six per cent a year. How much is that on his fifty thousand?
+> 5 B: "ADVANCE to the firm, nothing agreed: 6 % a year · 6 % of 50,000 = ?" · H: 6 s
 
-N034 · Six.
-> 5 C: "6 % a year"
+N034 · Three thousand a year.
+> 5 B: "₹3,000 a year"
 
 N035 · And in a year with a loss?
 > 5 C: "ADVANCE, year with a loss → interest?" · H: 4 s
@@ -156,7 +156,7 @@ N042 · Yes.
 N043 · There are two such cases. What he spends in the ordinary, proper course of the business. And what he does in need, as a sensible person would do it.
 > 6 C: "firm pays back: 1. ORDINARY and PROPER conduct of business · 2. EMERGENCY, as a prudent person"
 
-N044 · The paper gives you four statements, and among them is, when he's earned something for himself, or, always. Which two are right?
+N044 · The paper gives you four cases. Ordinary conduct. An emergency. He's earned something for himself. Or, always. Which two are right?
 > 6 C: "which 2: ordinary conduct / private gain / emergency / always → ?" · H: 6 s
 
 N045 · Ordinary conduct, and emergency.
@@ -189,7 +189,7 @@ N052 · With the firm's money Chandrappa buys a small shed, and has it written i
 N053 · The firm's.
 > 7 C: "the FIRM'S ( section 14 )"
 
-N054 · And there's something belonging to the firm that you can't touch. The good name, for which people come from three villages.
+N054 · And there's something belonging to the firm that you can't touch. The goodwill, the good name for which people come from three villages.
 > 7 C: "also firm property = GOODWILL"
 
 N055 · He'd like to park his own tractor in the shed. May he?

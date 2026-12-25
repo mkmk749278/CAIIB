@@ -24,7 +24,7 @@ N003 · There are two roads again. On one of them somebody has to pay damages. O
 
 ## What he's done
 
-N004 · Look at what this man did. He came in without asking. He copied the addresses. He put in a virus. And he locked Raghu out. For each of them alone there's one section.
+N004 · Look at what this man did. He came in without asking. He copied the addresses. He put in a virus. And he locked Raghu out. For all of them there's one section, forty-three.
 > 2 C: "without the owner's PERMISSION: gets IN · COPIES · plants a VIRUS · DAMAGES · LOCKS out = SECTION 43"
 
 N005 · What does he owe for it? Prison?
@@ -57,7 +57,7 @@ N012 · From the thirteenth of May, twenty twenty-seven. Till then it counts.
 N013 · The stolen addresses turn up on a market place in the internet. Is the owner of the market liable for it?
 > 3 C: "stolen data offered on a MARKETPLACE site → the site liable?" · H: 4 s
 
-N014 · Not if he only carries it, doesn't change it, is careful, and takes it off when he hears of it.
+N014 · Not if he only carries it, doesn't change it, is careful, and takes it off when he hears of it. That's section seventy-nine.
 > 3 C: "✗ if it only CARRIES, doesn't choose or change, is CAREFUL, removes on notice ( section 79 )"
 
 N015 · And if he helped the thief?

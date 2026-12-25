@@ -114,7 +114,7 @@ N029 · Unless it was meant to draw people on the exchange as well.
 N030 · And eight hundred small people, each with a small loss. Does each one have to sue for himself?
 > 5 C: "800 small investors → each sues ALONE?" · H: 4 s
 
-N031 · No. Together, as a group.
+N031 · No. Together, as a group, by a class action.
 > 5 C: "✗ CLASS ACTION ( section 37 )"
 
 

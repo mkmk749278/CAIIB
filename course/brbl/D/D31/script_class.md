@@ -24,7 +24,7 @@ N003 · Whose shop is it? Still the shopkeeper's. You've only got an interest in
 
 ## Three times without a court
 
-N004 · The first case. An English mortgage, and neither of the two is a Hindu, a Muslim or a Buddhist. That's an old rule.
+N004 · It's all in section sixty-nine. The first case. An English mortgage, and neither of the two is a Hindu, a Muslim or a Buddhist. That's an old rule.
 > 2 C: "WITHOUT court ( section 69 ): 1. ENGLISH mortgage, neither side Hindu, Muslim, Buddhist ..."
 
 N005 · The second. The Government's the lender, and the deed allows it.

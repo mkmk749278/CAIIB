@@ -30,7 +30,7 @@ N004 · You know what a contract with a minor's worth. Can he be a partner, then
 N005 · No.
 > 2 C: "✗"
 
-N006 · But there's a side door. He may be admitted to the benefits of the partnership. He gets the good side, without the whole danger. And who has to agree?
+N006 · But there's a side door, section thirty. He may be admitted to the benefits of the partnership. He gets the good side, without the whole danger. And who has to agree?
 > 2 C: "MINOR admitted to the BENEFITS ( SECTION 30 ) → consent of ?" · H: 4 s
 
 N007 · All the partners. The majority isn't enough.
@@ -162,10 +162,10 @@ N045 · And a debt from May, after he's gone? You haven't heard anything.
 N046 · Still liable, as long as there's been no public notice.
 > 5 C: "✓ until PUBLIC NOTICE"
 
-N047 · So he gives notice, quickly. For a registered firm it goes to three places.
+N047 · So he gives notice, quickly. For a registered firm it goes to three places. The Registrar of Firms, the official gazette, and a newspaper in the language of the place.
 > 5 C: "PUBLIC NOTICE, registered firm: REGISTRAR of Firms · OFFICIAL GAZETTE · a local VERNACULAR newspaper"
 
-N048 · And there's one who needn't do that. He was a partner, but nobody outside ever knew. Is a notice needed for him?
+N048 · And a sleeping partner? He was in the firm, but nobody outside ever knew it. Does he need to give notice when he goes?
 > 5 C: "partner nobody KNEW of ( sleeping ) → notice needed?" · H: 4 s
 
 N049 · Not needed.

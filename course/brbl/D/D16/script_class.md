@@ -96,7 +96,7 @@ N025 · How does somebody without a hand sign? Earlier it had a common seal, a s
 
 ## Whom the Act covers
 
-N026 · What does the Act say about what a company is? Only one dry sentence. A company that's been formed under this Act, or under an earlier one.
+N026 · What does the Act say about what a company is? Only one dry sentence, in section two, clause twenty. A company that's been formed under this Act, or under an earlier one.
 > 4 C: "COMPANY ( section 2 ( 20 ) ) = incorporated under the Companies Act, 2013 or an EARLIER company law"
 
 N027 · Your bank's a company, too. Now the Companies Act says one thing and the Banking Regulation Act another. Which one counts?

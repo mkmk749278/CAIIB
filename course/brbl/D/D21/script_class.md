@@ -123,7 +123,7 @@ N034 · And somebody who still owes money on his shares? The articles may take h
 
 ## Three to one
 
-N035 · An ordinary resolution needs more than half. And a special one?
+N035 · An ordinary resolution needs more than half. And a special one, says section a hundred fourteen, how many times as many as against it?
 > 4 C: "ORDINARY: more for than against · SPECIAL ( section 114 ): for = at least ? times against" · H: 4 s
 
 N036 · Three times.

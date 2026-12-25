@@ -24,7 +24,7 @@ N003 · Is it hers? With a sack of copra a handshake was enough. With land? Toda
 
 ## What can't be moved
 
-N004 · First, what's land by this law? Everything that can't be moved. The field, the house on it. But three things that stand on the land are left out.
+N004 · The law's old, the Transfer of Property Act of eighteen eighty-two. First, what's land by this law? Everything that can't be moved. The field, the house on it. But three things that stand on the land are left out.
 > 2 C: "TRANSFER OF PROPERTY ACT, 1882 · IMMOVABLE property does NOT include: 3 things"
 
 N005 · The timber that stands there to be cut. The crop. The grass.
@@ -117,7 +117,7 @@ N030 · And now she comes to you, Priyanka, for the missing four lakh. As a secu
 N031 · A right in it. An interest. That's the whole trick.
 > 5 C: "an INTEREST in the land"
 
-N032 · Mortgage is, somebody passes over an interest in a certain piece of immovable property, so that a loan's secured.
+N032 · Mortgage is, by section fifty-eight, clause a, somebody passes over an interest in a certain piece of immovable property, so that a loan's secured.
 > 5 C: "MORTGAGE ( section 58 ( a ) ): TRANSFER of an INTEREST in SPECIFIC IMMOVABLE property to secure a LOAN or debt"
 
 N033 · Specific. She writes, I pledge you all my land wherever it is. Is that enough?
@@ -171,7 +171,7 @@ N046 · And if you could've known something and didn't want to look? It counts a
 N047 · Five years later she's paid back everything. She says, now give me my papers. What's this right called?
 > 7 C: "all PAID → gets back deeds and land = right of ?" · H: 4 s
 
-N048 · Redemption.
+N048 · Redemption, section sixty.
 > 7 C: "REDEMPTION ( section 60 )"
 
 N049 · Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Is this sentence worth anything?
