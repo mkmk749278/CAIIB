@@ -68,7 +68,7 @@ N014 · If he breaks it after ten months, he gets no interest at all for the N-R
 
 > 1 C: "NRE FD closed before 1 year: no interest"
 
-N015 · And the rate? The bank may not pay him more than it pays you for the same time. And nothing extra for a grandfather or for bank staff.
+N015 · And the rate? The bank may not pay him more than it pays you for the same time. And no extra interest rate for senior citizens or bank staff.
 
 > 1 C: "NRE rate ≤ domestic rate for the same tenor · NO senior or staff extra on NRE, NRO"
 
@@ -90,7 +90,7 @@ N019 · Yes, because she is a close relative. But in the N-R-E only in one way, 
 
 > 1 C: "Joint NRE with a resident CLOSE RELATIVE: 'Former or Survivor' only"
 
-N020 · With another Indian who lives abroad, a friend in Berlin for example, he may have a joint account just like that.
+N020 · With another Indian who lives abroad, a friend in Berlin for example, he may have a joint account without any special rule.
 
 > 1 C: "Joint with another NRI / PIO: allowed"
 
@@ -106,7 +106,7 @@ N023 · Think of the purses. The loan is given in India, in rupees. Is it money 
 
 > 1 C: "Loan proceeds → NRO account only · cannot be sent abroad"
 
-N024 · And he may not do everything with it. He may not lend it on, and he may not buy farm land. No chit fund, and no trade with houses.
+N024 · And he may not do everything with it. He may not re-lend it, and he may not buy farm land. No chit fund, and no real estate trading.
 
 > 1 C: "Not for: relending · agriculture, plantation · real estate business · chit funds, Nidhi"
 
@@ -224,7 +224,7 @@ N051 · You met Daniel, the student from Kenya. That was the same account. Until
 
 > 1 C: "Foreign student: NRO, 30 days for address proof · in USD 1,000 · out Rs 50,000 a month"
 
-N052 · Two neighbours need a permission from RBI first: a person or a firm from Pakistan, and a firm from Bangladesh.
+N052 · Two neighbours need prior permission from RBI: any person or firm from Pakistan, and any firm from Bangladesh.
 
 > 1 C: "Prior RBI approval: Pakistan nationals / entities · Bangladesh entities"
 
@@ -234,7 +234,7 @@ N053 · And then there is Lars. He is two metres tall, and his Danish company bu
 
 > 1 C: "Lars · Danish company · 4-year project in India"
 
-N054 · He is no N-R-I, and the company is not a person. For somebody outside India who has business here there is the Special Non-Resident Rupee account, S-N-R-R.
+N054 · He is not an N-R-I, and his company is not an individual. For somebody outside India who has business here there is the Special Non-Resident Rupee account, S-N-R-R.
 
 > 1 C: "SNRR = Special Non-Resident RUPEE account · for non-residents with business in India"
 
@@ -318,7 +318,7 @@ N073 · One million US dollars, after tax.
 
 > 1 C: "USD 1 million"
 
-N074 · Three. Which is false? A: the smallest time for an N-R-E deposit is one year. B: for an N-R-O deposit it is one year too.
+N074 · Three. Which is false? A: the minimum tenure for an N-R-E deposit is one year. B: for an N-R-O deposit it is one year too.
 
 > 1 C: "3. Minimum tenor: which is false?" · H: 7 s
 
@@ -338,7 +338,7 @@ N078 · Five. Until when may an S-N-R-R account be kept? A: at most seven years.
 
 > 1 C: "5. SNRR tenure?" · H: 6 s
 
-N079 · B. The seven years are old.
+N079 · B. The limit of seven years is an old rule.
 
 > 1 C: "Concurrent with the contract / business"
 

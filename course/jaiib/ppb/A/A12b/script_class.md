@@ -56,7 +56,7 @@ N011 · For citizens of eleven countries there is a stop sign. Most of them are 
 
 > 1 C: "Citizens of 11 countries: RBI permission needed"
 
-N012 · Without permission of RBI they can neither buy nor sell a house here. But they may rent one, up to five years. You need not learn the whole list. It is on the card.
+N012 · Without permission of RBI they can neither buy nor sell a house here. But they may rent one, up to five years. You need not learn all eleven. These five are the ones to know first.
 
 > 1 C: "Pakistan · Bangladesh · Sri Lanka · Afghanistan · China · Iran · Nepal · Bhutan · Macau · Hong Kong · DPR Korea · lease up to 5 years: allowed"
 
@@ -204,7 +204,7 @@ N046 · Our bank may agree to that. But the charge lives only as long as the loa
 
 > 1 C: "AD gives no objection · charge = same life as the ECB · on enforcement: sale only to a RESIDENT"
 
-N047 · And it may even be Arvind's flat. If he is a director of a company abroad, our bank may take a mortgage on it for the bank there.
+N047 · Something similar is possible with Arvind's own flat. If he is a director of a company abroad, and that company borrows there, our bank may take a mortgage on his flat here for that foreign lender.
 
 > 1 C: "Property of an NRI / OCI director may be mortgaged through the AD for an overseas lender"
 
@@ -222,7 +222,7 @@ N050 · We go to Moodbidri, where every second house was built with money from t
 
 > 1 C: "Case: Phalguni Commercial Bank, Moodbidri · Nagesh"
 
-N051 · Austin in Bahrain sold two flats in Mangaluru and sent the money abroad. Both he had bought with money from Bahrain. Now he has sold a third one. He wants the same again. Can he?
+N051 · Austin in Bahrain sold two flats in Mangaluru and sent the money abroad. He had bought both with money sent from Bahrain. Now he has sold a third one. He wants the same again. Can he?
 
 > 1 C: "Q1. Third residential property bought with forex" · H: 7 s
 
@@ -272,7 +272,7 @@ N062 · One million US dollars.
 
 > 1 C: "USD 1 million"
 
-N063 · Three. Which activity is closed to money of N-R-Is? A: software. B: a Nidhi company. C: hotels.
+N063 · Three. Which activity is closed to N-R-I investment? A: software. B: a Nidhi company. C: hotels.
 
 > 1 C: "3. Prohibited sector?" · H: 5 s
 
@@ -318,7 +318,7 @@ N073 · From the N-R-E and the F-C-N-R.
 
 > 1 C: "NRE · FCNR(B)"
 
-N074 · You can take it home as one sentence of Thimmaiah. Everything that you want to own, the law asks twice: may you have it, and may the money leave again? Flats yes, fields no. What came from outside goes out, what was born here waits at the gate of one million.
+N074 · You can take it home as one sentence of Thimmaiah. For everything you want to own, the law asks two questions: may you buy it, and may the money leave again? Flats yes, fields no. What came from outside goes out, what was born here waits at the gate of one million.
 
 > 1 M: centre "A12b: what an NRI may send, buy, invest" · "Property: flat, shop yes · agricultural land, plantation, farm house only by inheritance · foreign spouse: 1, jointly, 2 years · 11 countries: RBI, lease ≤ 5 years free · no cash, no TCs" · "Out: NRE, FCNR no limit · NRO USD 1 mn a financial year, one bank, after tax · 2 residential properties · Rs 10.5 cr at 93 → Rs 9.30 cr" · "Keep: s. 6(4) resident's foreign assets · s. 6(5) non-resident's Indian assets" · "Shares: non-repatriation = domestic, no limit, proceeds NRO · repatriation < 10 %, all 24 %" · "Closed: lottery, casino, chit fund, Nidhi, TDR, farm houses, tobacco" · "GDR: overseas depository bank · P-Note: listed security, Lahiri · ECB charge: life of loan, sale to resident"
 
