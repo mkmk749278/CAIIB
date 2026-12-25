@@ -131,15 +131,16 @@ def decide(jobs, st, now):
     before = lambda o, k: (held[o]['given'], o) < (held[k]['given'], k)  # two jobs given in one round: one is first (24 Dec 2026: each waited for the other, for ever)
     for k in sorted(held, key=lambda k: held[k]['given']):
         h, j = held[k], jobs[k]; g = h['g']; late = None
+        limit = (M['start_stage'] if j['stage'] else M['start']) * 60  # longer than the hourly look: a wake-up mail does not always arrive (25 Dec 2026)
         if j['slug'].startswith('POOL_HELLO_G'): continue  # it waits until the owner has set that Gemini up
         if started(k):
             if now - j['working'] > (M['work_stage'] if j['stage'] else M['work']) * 60: late = 'stopped midway'
         else:
             others = [o for o in on(g) if before(o, k)]
             since = max(h['given'], G[g].get('free_at', 0))
-            if not others and now - since > M['start'] * 60: late = 'did not start'
+            if not others and now - since > limit: late = 'did not start'
             # it answered a job given later and left this one (2026-12-23: A15 and A21 waited over an hour): pass it on, no rest
-            if G[g].get('done_given', 0) > h['given'] and now - h['given'] > M['start'] * 60:
+            if G[g].get('done_given', 0) > h['given'] and now - h['given'] > limit:
                 st['tried'].setdefault(k, []).append(g); held.pop(k); continue
         if late:
             G[g]['rest'] = now + M['rest'] * 60; G[g]['why'] = f"{late}: {j['slug']}"
@@ -207,6 +208,7 @@ def list_text(g, jobs, st, now):
     head = f"""# Jobs of Gemini {g} · {clock(now)} IST
 
 Only these jobs are yours. Do them from the top, one at a time.
+**When the owner writes "Check", or this task wakes you, that is the go-ahead: do every job here now, without asking first.**
 1. Before a job: open its folder. If a `from_gemini` answer newer than the request is there, skip it. Else save
    `working_G{g}.md` there (one line: the IST time). On a long job save it again every 45 minutes.
 2. Do exactly what the request says and save the answer where it says. Each job belongs to one project: use only that

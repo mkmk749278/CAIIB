@@ -51,7 +51,7 @@ N011 · Zero point eight stays. Minus zero point four becomes zero.
 N012 · What's the gate good for? Without it, a hundred layers in a row would only be one long sum, no cleverer than a single one. The gate makes bends possible.
 > 2 C: "without activation: many layers = one straight line"
 
-N013 · There's an even simpler gate, a switch. From a certain value on it says one, otherwise zero. Our value is zero point eight. The limit is at one half. What does it say?
+N013 · There's an even simpler gate, a switch. The first cell that was really built had one, Rosenblatt's perceptron of nineteen fifty-eight. From a certain value on it says one, otherwise zero. Our value is zero point eight. The limit is at one half. What does it say?
 > 2 C: "STEP FUNCTION: ≥ limit → 1, else 0 · 0.8, limit 0.5 → ?" · H: 5 s
 
 N014 · One. Dry.
@@ -63,10 +63,10 @@ N014 · One. Dry.
 N015 · One cell can't do much. So you put many next to each other, and in rows one behind the other. In front the signs come in, in the back the answer comes out. And the rows in between are called hidden, because nobody sees them from outside.
 > 3 C: "3 LAYERS: INPUT ( signs ) → HIDDEN ( calculates ) → OUTPUT ( answer )"
 
-N016 · And if there are many hidden rows, one behind the other? Then it's deep. That's all that's behind the great word.
+N016 · And if there are many hidden rows, one behind the other? What does the exam call learning with such a network?
 > 3 C: "many HIDDEN layers = ?" · H: 4 s
 
-N017 · Deep learning.
+N017 · Deep learning. That's all that's behind the great word.
 > 3 C: "DEEP LEARNING"
 
 N018 · Now count the screws. Yazhini's small network has four signs in front, five cells in the middle, and two in the back, dry and wet. Every cell in the middle is connected to all four signs. How many weights are there between the first and the second row?
@@ -108,7 +108,7 @@ N028 · And now the trick. The mistake runs backwards through the network, from 
 N029 · Then each screw is turned a little, in the direction in which the mistake gets smaller. Imagine that you're standing on a hill in fog and want to get down. You feel with your foot where it slopes, and take a step. That's called gradient descent.
 > 4 C: "4 GRADIENT DESCENT: small step in the direction where the loss FALLS"
 
-N030 · How large should the step be? If it's huge, you jump over the valley and up the other side. If it's tiny?
+N030 · How large should the step be? That size is called the learning rate. If it's huge, you jump over the valley and up the other side. If it's tiny?
 > 4 C: "step size = LEARNING RATE · too large: jumps about · too small: ?" · H: 5 s
 
 N031 · Then it takes for ever.
@@ -129,11 +129,11 @@ N034 · There isn't only one kind. For a table with rows, for example loan appli
 N035 · For pictures there's a special one. It goes over the picture with a small window, piece by piece, and looks for edges, spots and wrinkles. Convolutional neural network. C-N-N.
 > 5 C: "IMAGES → CONVOLUTIONAL NEURAL NETWORK ( CNN )"
 
-N036 · For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before. R-N-N. What could the R stand for?
-> 5 C: "SEQUENCES, time series → RNN = ? NEURAL NETWORK" · H: 5 s
+N036 · For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before, and it's called a recurrent neural network, R-N-N. Pictures or sentences, which of the two is it for?
+> 5 C: "RECURRENT NEURAL NETWORK ( RNN ): remembers what was before → pictures or sentences?" · H: 5 s
 
-N037 · Recurrent. That means, it keeps coming back.
-> 5 C: "RECURRENT NEURAL NETWORK ( RNN ), and its sister LSTM"
+N037 · Sentences. Recurrent means, it keeps coming back.
+> 5 C: "SEQUENCES, time series → RNN, and its sister LSTM"
 
 N038 · And for language today people use the transformer. It doesn't read word by word, it looks at the whole sentence at once.
 > 5 C: "LANGUAGE → TRANSFORMER: whole sequence at once, "attention""
@@ -174,13 +174,13 @@ N048 · And if it's bad at home and bad in Guntur as well?
 N049 · Underfitting. It hasn't understood anything yet, it's too simple.
 > 6 C: "UNDERFITTING: model too simple"
 
-N050 · What helps against learning by heart? More pictures, from Guntur, from Byadgi. Stopping in time. A penalty for screws that are turned too far. And the one that the exam likes. During practice, you switch off some of the cells by chance, each time different ones.
-> 6 C: "against OVERFITTING: more, varied data · EARLY STOPPING · REGULARISATION · switch off random cells = ?" · H: 5 s
+N050 · What helps against learning by heart? More pictures, from Guntur, from Byadgi. Stopping in time. A penalty for screws that are turned too far. And the one that the exam likes. It's called dropout. During practice, you switch off some of the cells by chance, each time different ones. Why does that help?
+> 6 C: "against OVERFITTING: more, varied data · EARLY STOPPING · REGULARISATION · DROPOUT ( switch off random cells ) → why?" · H: 5 s
 
-N051 · Dropout. Then no cell can rely on its neighbour, and all of them must learn something.
-> 6 C: "DROPOUT"
+N051 · No cell can rely on its neighbour, so all of them must learn something.
+> 6 C: "DROPOUT: no cell relies on its neighbour"
 
-N052 · And how do you notice it in time? You divide the pictures into three heaps. With the first it learns. With the second you set the size of the steps. The third it doesn't see until the very end. Why?
+N052 · And how do you notice it in time? You divide the pictures into three heaps. With the first it learns. With the second you set the size of the steps. The third, the test heap, it doesn't see until the very end. Why?
 > 6 C: "3 HEAPS: TRAINING · VALIDATION ( settings ) · TEST = kept unseen → why?" · H: 6 s
 
 N053 · Because it has to be new. Otherwise you test only its memory.
@@ -240,7 +240,7 @@ N068 · The test heap.
 
 ## The quick round
 
-N069 · Six short ones. One. The very first model of a nerve cell on paper, nineteen forty-three, by McCulloch and Pitts. And the first one that was really built, nineteen fifty-eight, by Rosenblatt?
+N069 · Six short ones. One. McCulloch and Pitts drew the first model of a nerve cell in nineteen forty-three, on paper. Which one did Rosenblatt really build, in nineteen fifty-eight?
 > 9 C: "Q1. 1943 McCULLOCH and PITTS · 1958 ROSENBLATT = ?" · H: 5 s
 
 N070 · The perceptron.

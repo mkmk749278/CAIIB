@@ -24,7 +24,7 @@ N003 · Whose money is it, then? And what do the people at the four desks do? Th
 
 ## Not a loan
 
-N004 · First, what is it at all? Swathi's bank gives a loan. It wants interest every month, and a house as security. And if the firm fails, it still wants its money. Charulata gives ten crore and gets shares. If the firm fails, what does she get?
+N004 · First, what is venture capital at all? Swathi's bank gives a loan. It wants interest every month, and a house as security. And if the firm fails, it still wants its money. Charulata gives ten crore and gets shares. If the firm fails, what does she get?
 > 2 C: "BANK LOAN: interest, instalments, collateral · VENTURE CAPITAL: shares → if the firm FAILS she gets ?" · H: 5 s
 
 N005 · Nothing. She bears the loss with you. But if it goes well, then she wants much more than the bank ever gets. More than from a loan, and more than from shares on the stock exchange.
@@ -42,7 +42,7 @@ N008 · So venture capital means: experts put money into young, unlisted firms w
 N009 · One. High risk and high return. Out of ten firms many die, and one or two must bring back everything.
 > 2 C: "1 HIGH RISK, HIGH RETURN: a few big winners pay for the losses"
 
-N010 · Two. She helps along. She sits on the board, finds a head of sales, rings up customers. An investor who only pays and wants to have a say in the product, too, what does the exam call that?
+N010 · Two. She helps along. She sits on the board, finds a head of sales, rings up customers. An investor who doesn't just pay, but wants to have a say in the product too, what does the exam call that?
 > 2 C: "2 board seat, say in strategy, finds people and customers = ?" · H: 5 s
 
 N011 · Active involvement. In the office they say, smart money.
@@ -105,7 +105,7 @@ N027 · The exam has asked for it in fifteen ways, and always meant the same. Th
 N028 · Hurdle rate. Is it a promise? Does the fund guarantee the eight percent?
 > 4 C: "is the 8% GUARANTEED?" · H: 5 s
 
-N029 · No. If the firms fail, there's nothing. It only says who comes first. In some options it says guaranteed, and it means this order.
+N029 · No. If the firms fail, there's nothing. It only says who comes first. Some options say guaranteed. By that they only mean this order.
 > 4 C: "✗ no guarantee · it's an ORDER of payment"
 
 N030 · Now calculate. A small fund with a hundred crore. After one year, ten crore profit. The bar is at eight percent, the manager's share is twenty. Kind one: he gets his twenty percent only from what lies above the bar. How much is that?
@@ -147,7 +147,7 @@ N040 · Now to the four desks. Yazhini has had four mails in a week, from four p
 N041 · At the first desk sits a young woman straight from college. She reads two hundred presentations a month, calculates, and sorts out. Analyst.
 > 5 C: "ANALYST: researches the sector, screens pitches, builds models"
 
-N042 · At the second one a man who worked in a bank for two years before. He goes out and finds firms himself, and he checks everything that you say. Associate.
+N042 · At the second one a man who worked in a bank for two years before. He goes out and finds firms himself, and he checks everything that you say. That's due diligence. Associate.
 > 5 C: "ASSOCIATE: 1 to 2 years' experience · FINDS deals, does the DUE DILIGENCE, supports firms"
 
 N043 · The third one leads the deal. She negotiates the term sheet with you, line by line. That's the principal.
@@ -162,13 +162,13 @@ N045 · I say what somebody does, you say the desk. He checks the accounts of Th
 N046 · Associate, principal, partner.
 > 5 C: "ASSOCIATE · PRINCIPAL · PARTNER"
 
-N047 · And there's a guest at the window with a laptop. He once founded two firms himself. The house gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
+N047 · And there's a guest at the window with a laptop, the entrepreneur in residence. He once founded two firms himself. The house gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
 > 5 C: "ENTREPRENEUR IN RESIDENCE ( EIR ): experienced founder, hosted by the fund · advises · house gets the FIRST LOOK at the next firm"
 
-N048 · In the exam it's only three letters, E-I-R. What do they stand for?
-> 5 C: "EIR = ?" · H: 4 s
+N048 · In the exam it's only three letters, E-I-R. What was the R?
+> 5 C: "EIR: the R = ?" · H: 4 s
 
-N049 · Entrepreneur in residence. The State has a scheme with the same name, under NIDHI, but there young founders get a monthly grant.
+N049 · Residence. He lives in the house for a while, so to speak. The State has a scheme with the same name, under NIDHI, but there young founders get a monthly grant.
 > 5 C: "EIR in a fund: adviser · NIDHI-EIR: a State fellowship for new founders"
 
 N050 · And what's the job of such a house, all in all? Raise money, invest it, help the firms grow, or prepare the exit?
@@ -189,8 +189,8 @@ N053 · Four times. This number has a name too, multiple on invested capital. Bu
 N054 · Kabir says, she gained three hundred percent, divided by four, that's seventy-five a year. Is that right?
 > 6 C: "300% ÷ 4 = 75% a year?" · H: 5 s
 
-N055 · No. Money earns on money, too. For four years you need the fourth root. On your calculator that's the root key pressed twice.
-> 6 B: "4 → √ → √ → − 1 = ?" · H: 10 s
+N055 · No. Money earns on money, too. For four years you need the fourth root of four, and then you take away one. On your calculator, type four and press the root key twice.
+> 6 B: "4 → √ → √ → − 1 = ?" · H: 12 s
 
 N056 · Forty-one point four percent. Check it. One point four one four, multiplied by itself four times, gives four again.
 > 6 B: "√4 = 2 · √2 = 1.4142 · IRR = 41.4% · 1.4142⁴ = 4 ✓"
@@ -228,7 +228,7 @@ N065 · The higher. A large fund takes the lower, an angel fund the higher.
 N066 · Three more things about angel funds that weren't in the shoe box. They may only put money into start-ups that don't belong to a large group. If the group sells more than three hundred crore, it's out.
 > 7 C: "ANGEL FUND → start-ups NOT related to a group with turnover above ₹300 CRORE"
 
-N067 · Old funds that had investors without the paper have time to change until the end of March twenty twenty-seven. And since July twenty twenty-six they can file their offer paper without a merchant banker.
+N067 · Old angel funds that had investors without that accreditation have time to change until the end of March twenty twenty-seven. And since July twenty twenty-six they can file their offer paper without a merchant banker.
 > 7 C: "funds registered up to 10 Sept 2025: time to 31 MARCH 2027 · placement memorandum: no MERCHANT BANKER needed since 14 July 2026"
 
 

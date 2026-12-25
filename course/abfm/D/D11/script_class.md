@@ -39,10 +39,10 @@ N007 · But not everybody who manages money for others is such a fund. A family 
 N008 · No. These are left out. And others too that already have a watchman, for example the companies that buy bad loans, because R-B-I watches those.
 > 2 C: "LEFT OUT: family trusts · staff trusts · holding companies · securitisation trusts · ARCs under RBI · pools under another regulator"
 
-N009 · And the watchman for our seven brochures? Two choices, R-B-I or SEBI.
-> 2 C: "watchman of AIFs: RBI / SEBI?" · H: 4 s
+N009 · And the watchman for our seven brochures is SEBI. So what does R-B-I still have to say about them?
+> 2 C: "FUNDS → SEBI · R-B-I → ?" · H: 5 s
 
-N010 · SEBI. R-B-I only tells its banks how much they may put into them.
+N010 · It only tells its banks how much they may put into them.
 > 2 C: "SEBI · RBI: limits for banks as INVESTORS"
 
 
@@ -63,10 +63,10 @@ N014 · And the cement works? That's private equity. It goes into the second dra
 N015 · The one with the tower belongs there, too. It buys office houses. How does such a property fund differ from the others? The exam wants one sentence. You need much more money at the start. A tower isn't sold in slices.
 > 3 C: "REAL ESTATE FUND v. other private equity: HIGHER MINIMUM INVESTMENT, money tied up for years"
 
-N016 · And they come in four kinds, from quiet to wild. The rented house in the best street is called core. If you have to improve it a little, core plus. If you rebuild it, value added. And the empty field on which you want to build one day?
-> 3 C: "CORE · CORE PLUS · VALUE ADDED · ? = bare land, highest risk" · H: 5 s
+N016 · And they come in four kinds, from quiet to wild. The rented house in the best street is called core. If you have to improve it a little, core plus. If you rebuild it, value added. And the empty field on which you want to build one day is opportunistic. Which of the four can lose you the most?
+> 3 C: "CORE · CORE PLUS · VALUE ADDED · OPPORTUNISTIC ( bare land ) → highest risk = ?" · H: 5 s
 
-N017 · Opportunistic.
+N017 · Opportunistic. There's no rent yet, only a plan.
 > 3 C: "OPPORTUNISTIC"
 
 
@@ -75,7 +75,7 @@ N017 · Opportunistic.
 N018 · Now the brochure with the man with folded arms. We buy and sell every day, it says, we bet on rising and on falling prices, and we work with borrowed money. That belongs in the third one.
 > 4 C: "CATEGORY III: complex TRADING strategies · listed and unlisted DERIVATIVES · HEDGE FUNDS"
 
-N019 · Two things may only the third one do. It may work with borrowed money for good, up to twice its own value. And it may be open. Do you remember what open means for a fund? You can go in and out while it's running.
+N019 · There are two things that only the third drawer may do. It may work with borrowed money for good, up to twice its own value. And it may be open. Do you remember what open means for a fund? You can go in and out while it's running.
 > 4 C: "ONLY CATEGORY III: LEVERAGE up to 2 × its net assets · may be OPEN-ENDED"
 
 N020 · And the other two? They're closed. Whoever is in stays in, for at least three years.
@@ -102,7 +102,7 @@ N026 · No. Three.
 
 ## How much, and from whom?
 
-N027 · The second drawer may not work with borrowed money. But what if there's a gap for two weeks? The deal is signed on Monday, the money from the insurer comes on Friday.
+N027 · The first and the second drawer may not work with borrowed money. But what if there's a gap for two weeks? The deal is signed on Monday, the money from the insurer comes on Friday.
 > 5 C: "CATEGORY I and II: no leverage → what about a short GAP?"
 
 N028 · For that there's a small door, and it has three locks. For at most thirty days. At most four times a year. And at most ten percent of the money that can be invested. All three together.
