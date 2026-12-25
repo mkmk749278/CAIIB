@@ -99,7 +99,7 @@
     "left": {
       "kicker": "ALLOWED",
       "big": "Individuals",
-      "sub": "Higher for medical / study / emigration",
+      "sub": "More for medical / study",
       "tone": "gold"
     },
     "right": {
@@ -659,7 +659,7 @@
     "right": {
       "kicker": "NRE",
       "big": "Foreign Income",
-      "sub": "Freely repatriable · Tax-free interest",
+      "sub": "Goes out freely · No tax",
       "tone": "teal"
     },
     "t1": 547.04,
@@ -1089,7 +1089,7 @@
     "left": {
       "kicker": "APPROVAL NEEDED",
       "big": "Pak / Bang Co.",
-      "sub": "Pakistan (all) · Bangladesh company",
+      "sub": "Pakistan · Bangladesh firms",
       "tone": "coral"
     },
     "right": {
