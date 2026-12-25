@@ -1,6 +1,6 @@
 # A23 · "A Bank Without Loans: Payments, Small Finance and Local Area Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/9/8.5; r2 Gemini 5 9.5/9.5/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9.5 / 9.5 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 9.5 / 9.5 / 9.5 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: A5.8, A5.9 — Payments banks, small finance banks, local area banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: three applicants from Bhadravathi (Sumangala, Feroz, Thomas).
@@ -77,13 +77,13 @@ N019 · Now you. Two hundred and forty crore. How much into Government paper at 
 N020 · One hundred and eighty. And sixty.
 > 3 C: "₹180 crore · ₹60 crore"
 
-N021 · Two numbers more. Capital against risks, fifteen per cent. And the leverage ratio, three per cent. That is its own capital against all that it owes others.
+N021 · Two numbers more. Its capital against its risks must be fifteen per cent. And the leverage ratio, three per cent. That is its own capital against all that it owes others.
 > 3 C: "CAPITAL ADEQUACY: 15% · LEVERAGE RATIO: net worth ÷ outside liabilities, at least 3%"
 
-N022 · Turn it round, and it means that it may owe at most thirty-three times what it owns. One answer key had the fraction upside down. Its own money stands on top.
+N022 · Turn the fraction round, and it may owe at most thirty-three times its own capital. One answer key had the fraction upside down. Its own money stands on top.
 > 3 C: "→ outside liabilities at most 33.33 × net worth · ✗ liabilities ÷ net worth"
 
-N023 · And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean record for five years. And residents of India must own and control him.
+N023 · And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean record for five years. And residents of India must own and control the promoter.
 > 3 C: "Who may apply: mobile company, supermarket chain, NBFC, wallet issuer, BC · 5-year clean record · owned and controlled by RESIDENTS"
 
 N024 · Three sentences. It takes deposits up to two lakh. It gives debit cards, and no credit cards. It gives loans like any other bank. Which are right?
@@ -110,7 +110,7 @@ N029 · How much capital? This number has moved twice, and you'll meet all three
 N030 · If an urban cooperative bank turns into one, it can begin with one hundred and fifty crore. And then it has five years to come to three hundred.
 > 4 C: "URBAN CO-OPERATIVE BANK changing into an SFB: ₹150 CRORE first → ₹300 crore within 5 years"
 
-N031 · In which form? This too has come again and again. A public limited company, under the Companies Act of twenty thirteen. And the licence comes under section twenty-two of the Banking Regulation Act. It may not have any subsidiaries.
+N031 · In which legal form must it be set up? This too has come again and again. A public limited company, under the Companies Act of twenty thirteen. And the licence comes under section twenty-two of the Banking Regulation Act. It may not have any subsidiaries.
 > 4 C: "PUBLIC LIMITED COMPANY, COMPANIES ACT, 2013 · LICENCE: s. 22, BR ACT · ✗ no SUBSIDIARIES"
 
 N032 · Is there a minimum turnover? No. If ten crore of turnover stands in the option, somebody made it up.
@@ -152,10 +152,10 @@ N042 · Can it be a partnership, three friends together? An answer key said yes.
 N043 · Only for two small things does one look into the law of the rural banks, liquidity and interest rates. This doesn't make it a rural bank.
 > 5 C: "Only LIQUIDITY and INTEREST RATES followed the RRB rules"
 
-N044 · A shareholder's votes end at twenty-six per cent, as everywhere. It must hold nine per cent capital. And twelve per cent of its loans must go to the weaker sections.
+N044 · One shareholder can vote with twenty-six per cent at the most, as in other banks. It must hold nine per cent capital. And twelve per cent of its loans must go to the weaker sections.
 > 5 C: "Votes: max 26% · CAPITAL RATIO: 9% · WEAKER SECTIONS: 12%"
 
-N045 · How many are there still? Two. Coastal in Vijayawada, and Krishna Bhima Samruddhi in Mahbubnagar. A third one, Subhadra in Kolhapur, lost its licence in December twenty twenty. That is why old answers say three.
+N045 · How many local area banks are left today? Two. Coastal in Vijayawada, and Krishna Bhima Samruddhi in Mahbubnagar. A third one, Subhadra in Kolhapur, lost its licence in December twenty twenty. That is why old answers say three.
 > 5 C: "Working today: 2: COASTAL (Vijayawada), KRISHNA BHIMA SAMRUDDHI (Mahbubnagar) · ✗ Subhadra (licence cancelled 24 December 2020)"
 
 N046 · So keep the two numbers apart, districts and banks.

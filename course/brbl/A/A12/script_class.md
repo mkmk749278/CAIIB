@@ -1,6 +1,6 @@
 # A12 · "The Flower Seller's Phone: Payments, Net Banking and the Ombudsman" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/8.5/8; r2 Gemini 5 8/8.5/9/8.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8.5 / 9 / 8.5 · Gemini 3 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A3.6, A3.7, A3.9 — Payment and settlement systems; internet banking; Banking Ombudsman.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), the flower seller Girija; see `story_A.md`. Case: Mahendragiri Commercial Bank, Srikakulam (Usha, Naresh).
@@ -32,7 +32,7 @@ N005 · Its first rule is short. Only the RBI may run a payment system. Everybod
 N006 · Two kinds of people do not need it. A collection agent who is properly appointed, and companies of one group which pay each other. And the stock exchanges have their own law, so this Act does not cover them.
 > 2 C: "Exempt: appointed collection agents, group companies among themselves · stock exchanges and their clearing corporations: outside the Act (s. 34)"
 
-N007 · A company wants such a permission. It pays ten thousand rupees, and the RBI tries to decide within six months. If the RBI wants to say no, it must first listen, and give its reasons in writing.
+N007 · Suppose a company wants to run such a payment system, and asks for the permission. It pays ten thousand rupees, and the RBI tries to decide within six months. If the RBI wants to say no, it must first listen, and give its reasons in writing.
 > 2 C: "Application fee ₹10,000 + GST · decision within 6 MONTHS (endeavour) · refusal: hearing + written reasons"
 
 N008 · And if the answer is no? The company can appeal, within thirty days. Not to a court, but to the Central Government.
@@ -80,7 +80,7 @@ N019 · But as with the cheque, there must be a real debt, and the demand notice
 N020 · Now to our own app. The old books know three levels of internet banking. The first level is only for information. The bank shows its rates and its branches. On the second you can write to it and ask for your balance. And on the third, money really moves.
 > 4 C: "3 LEVELS: 1. INFORMATION only · 2. COMMUNICATIVE (electronic information transfer) · 3. TRANSACTIONAL"
 
-N021 · The new rules, in force since the first of January twenty twenty-six, know only two. She can look, or she can do something. View-only, and transactional.
+N021 · The new rules, in force since the first of January twenty twenty-six, have only two levels. She can look, or she can do something. View-only, and transactional.
 > 4 C: "DIGITAL BANKING CHANNELS rules (from 1 JANUARY 2026): VIEW-ONLY · TRANSACTIONAL"
 
 N022 · For looking, no permission is needed. The bank tells the RBI, within thirty days. But if money can move, the RBI must give its prior approval.
@@ -146,7 +146,7 @@ N040 · And her cousin, who has lost forty thousand?
 N041 · Twenty-five thousand. More is not possible.
 > 5 C: "Cap: ₹25,000"
 
-N042 · The bank has forty-five days to decide. If the money went abroad, sixty. And for every payment above five hundred rupees it must send an SMS.
+N042 · The bank has forty-five days to decide. If the money went abroad, sixty. And so that the customer notices a fraud at once, the bank must send an SMS for every payment above five hundred rupees.
 > 5 C: "Decision: 45 DAYS (domestic) · 60 DAYS (cross-border) · SMS alert: every transaction above ₹500"
 
 N043 · Now the old rule, for everything up to the end of twenty twenty-six. There, one counted three working days. Whoever reported a third-party case by then paid nothing. From the fourth to the seventh day she paid a part, for a normal savings account at most ten thousand.
@@ -164,7 +164,7 @@ N045 · Now suppose that the bank says no, and Girija thinks that it is wrong. W
 N046 · He was a general manager in another bank, and he has never worked here. He stays at least three years and at most five. Every commercial bank with ten or more banking outlets must have one. In the older scheme it said, more than ten.
 > 6 C: "IO: commercial banks with 10 OR MORE banking outlets (2026) · 2018 scheme: more than 10, RRBs excluded · GM rank from outside · 3 to 5 years"
 
-N047 · Girija cannot write to him. If the bank wants to reject a complaint, or gives her only a half of it, the case goes to him automatically. He looks at it before the answer goes out.
+N047 · Girija cannot write to him. If the bank wants to reject a complaint, or gives her only a part of it, the case goes to the Internal Ombudsman automatically. He looks at it before the answer goes out.
 > 6 C: "No direct complaints · every REJECTED or PARTLY resolved complaint goes to the IO automatically (within 20 days)"
 
 N048 · Can the bank overrule his decision? Only one person can, the director in charge of customer service. And there is no appeal against him. One paper asked just that. But the customer must be told that she can go on, to the RBI.
@@ -182,7 +182,7 @@ N051 · How much can he give her? The case can be as big as it likes. For the lo
 N052 · In the older one it was twenty lakh, and one lakh. So this is again a pair where you look at the date.
 > 6 C: "2021 scheme: ₹20 lakh · ₹1 lakh"
 
-N053 · Whom does it cover? The commercial banks, the regional rural banks and the big co-operatives. A small urban co-operative that is not scheduled comes in from fifty crore of deposits. And finance companies from one hundred crore of assets.
+N053 · A small urban co-operative that is not scheduled comes in once it has fifty crore of deposits. And finance companies once they have one hundred crore of assets.
 > 6 C: "Commercial banks, RRBs, State and Central co-operative banks, scheduled UCBs · non-scheduled UCB: deposits ≥ ₹50 crore · covered NBFCs: assets ≥ ₹100 crore"
 
 N054 · And what does he not touch? Why did you not give me a loan? That is the business decision of the bank. A dispute between the bank and the man who paints its walls. And everything that is already before a court.

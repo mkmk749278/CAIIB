@@ -1,0 +1,150 @@
+<title>C20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The letter with the counterfoil + One crore + Three who may + The bank knocks: section seven + The supplier knocks: section nine + The firm knocks itself: section ten + A closed window, and closed doors + Case: Rattihalli Cotton Mills + Six knocks + Three knocks, three ways (N001–N074)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N074", "text": "Shivappa writes it by hand. He's got beautiful writing, with long tails. To Golden Grain Exports. You owe me two crore ten lakh for rice, bill by bill, please pay. He sticks a stamp on it, collects the postal receipt at the post office, and keeps it behind the clock at home. Ten days, he says to his wife. Not everybody comes through this door in the same way. The bank can knock at once. The supplier has to write first. And the firm itself can knock from the inside. So who may, from how much, and what must they bring along? And in May twenty twenty-six, something important changed there. First the number. It's been asked eight times. In the text of the Act there's still one lakh, but that was raised. Since the twenty-fourth of March twenty twenty, the door only opens from one crore of default. A bank's owed ninety lakh, and fifteen lakh interest on top. Does the interest count, and is it enough? One crore five lakh. Yes, it counts. For small firms there's an easier way of its own, the pre-packaged one. For that it's ten lakh. It gets a class of its own soon. A small firm owes thirty lakh. Through which of the two doors? Only through the small one. Who may knock? There are three. The financial creditor, who lent money. The operational creditor, who supplied something. And the third one? The firm itself, the corporate debtor. In the paper it was, all of the above. And who may not? A shareholder who's angry. Can he do it, only because he owns shares? No. The bank has the easiest time. Does it have to send a letter first, and wait? No. It goes straight to the tribunal. It brings two things along. The first one's a proof that the firm hasn't paid, from an office where such records are kept. From whom? From the information utility, or another proof. And second, the name of an interim resolution professional, who's to run the firm for now. Then the tribunal has fourteen days to say yes or no. And if a paper's missing, it doesn't throw it out right away. It gives seven days to put it right. The bank forgot a page, was told on the third, and brings it on the ninth. In time? Yes. Until the tenth. And now the first new thing of twenty twenty-six. The firm says, yes, I didn't pay, but I've got wonderful orders for next year. In the past, the tribunal could've been soft then. That was a judgment called Vidarbha. And today, if the default's been proved? It must admit it. Other reasons don't count any more. And the people with the unfinished flats? They count as financial creditors too. But not one alone. There must be a hundred together, or ten per cent of all of them, whichever's less. In a project with fifteen hundred buyers, a hundred twenty come together. Is that enough? Yes. Ten per cent would be a hundred fifty, a hundred's less. So a hundred is enough. Behind Shivappa's clock, the counterfoil's been there for ten days now. That's how long Golden Grain has. What can it do in these ten days? It pays. Or? It shows that there's a dispute. Ten days, or a dispute. On the ninth day, an answer comes. The rice was damp. Shivappa's outraged. In eleven months, nobody's ever said that. Does it help them that they're quarrelling now? No. The dispute must have been there before the letter. And there must be something real in it. That comes from a judgment, Mobilox. It mustn't be mere bluster. And the other way round. If they'd complained in the spring already, with a report from a laboratory. What happens to Shivappa's application then? It's rejected. Then he has to go to the ordinary court with it. What does he put in the envelope? The bill. And a statement on oath that nobody's reported a dispute to him. A paper from his bank too, if he can get one. Must he name an interim resolution professional, like the bank must? He may, but he needn't. So which of these are a must? The bill, and the statement on oath. Sometimes the firm comes by itself. We can't go on. Its shareholders have to want it too, three quarters of them. Of a hundred votes, seventy say yes. Enough? No. Seventy-five. And the second new thing. In earlier times, it could name straight away who'd run it then. Many named a good friend. And today? It isn't allowed any more. The name comes from the Insolvency Board. There's one year that's like a window that's been nailed up. When everything stood still because of Covid. A firm didn't pay between the twenty-fifth of March twenty twenty and the twenty-fourth of March twenty twenty-one. Can you still go after it with this Code today? No. Not today, and not later either. For these defaults, never. The Act really says ever. And if it was before that, let's say in February twenty twenty? Then yes. And in the end, a few who aren't allowed to knock at all. Section eleven. A firm that's in the middle of an insolvency itself can't start a second one for itself. One that has only just come out of one has to wait twelve months. And a firm that already has an order to be wound up can't either. Somebody came out in January. May they knock again in October? No. Not before next January. But one trick question. Golden Grain's in insolvency, and somebody owes Golden Grain three crore. May it start an insolvency against this other firm? Yes. It may collect its own money. Five marks from Rattihalli. Rattihalli Cotton Mills Limited hasn't paid back a term loan. Eighty-five lakh, and twenty lakh interest. Sudhamani's the bank officer. Anwar delivered packaging, and he's owed one crore fifteen lakh. The mill had complained to him with photographs, two months before his letter, that the cartons tore. Question one. Is the bank's amount enough? One crore five lakh. Yes. Question two. The mill says to the tribunal, next year we'll make a big profit. Can it reject the bank's application because of that? No. It must admit it. Question three. Within how many days? Fourteen. Question four. What happens to Anwar's application? It's rejected. Question five. The mill files by itself, and wants to have its own auditor's cousin to run it. Can it name him? No. Since May twenty twenty-six, it can't name anybody. Six knocks at the door. Do you open? One. A bank with a default of eighty lakh, everything included. Do you open? No. Two. A supplier with two crore, without having written a letter before. Open, or not? Not yet. First the letter, then ten days. Three. Sixty buyers out of a project with six hundred flats, one buyer a flat. Are they enough? Yes. Ten per cent, sixty, is less than a hundred. Four. A default from July twenty twenty. Open? Never. Five. How many days does the tribunal give for correcting a mistake in the papers? Seven. Six. A single shareholder. Open? No. The bank, the supplier, the firm itself. What does each of them have to do before the door opens? All of them need one crore. The bank goes straight there, with the proof and a name. The supplier writes a letter first and waits ten days, and there mustn't be a real dispute from before. The firm needs three quarters of its shareholders, and may not name anybody. If somebody owes you something, write it to them. Politely, with a date. One day that letter will be worth a lot. On the eleventh day, Shivappa takes the counterfoil from behind the clock. On the twenty-first, he's standing in the tribunal, in his good shirt. Admitted, says Fathima, and shows him the sheet. At the same moment, somebody in there starts a very big clock."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

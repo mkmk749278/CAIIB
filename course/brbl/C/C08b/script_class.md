@@ -1,6 +1,6 @@
 # C08b · "Show Me Your Licence" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/9/8; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 8.5 / 9 / 9; their points mended
 - Syllabus: C5.1, C5.2 — net owned fund, capital, registration, prior approval, cancellation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Mr. Damle of Sagarika Asset Reconstruction, Mumbai (he); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -42,10 +42,10 @@ N008 · Yes. There's no minimum any more. But an A-R-C is something else.
 
 ## His own skin
 
-N009 · A second number protects the company from its own risks. For all the risky things that it's carrying, it must have fifteen per cent in capital. A bank needs nine. Why would the RBI ask more of Mister Damle?
+N009 · A second number protects the company from its own risks. Its own capital must be fifteen per cent of its risk-weighted assets. A bank needs nine. Why would the RBI ask more of Mister Damle?
 > 3 C: "ARC: CAPITAL ADEQUACY ≥ 15% of risk-weighted assets · bank 9% → why more?" · H: 7 s
 
-N010 · Because he only has bad loans in his basket. And a third number is for people like us. If he sells receipts to others for our mill, he must also hold some himself. Then he'll take trouble to get the money back. This is called skin in the game.
+N010 · Because he only has bad loans in his basket. And a third number is for people like us. If he sells security receipts to others for our mill, he must also hold some himself. Then he'll work hard to get the money back. This is called skin in the game.
 > 3 C: "SKIN IN THE GAME: the ARC must hold part of the security receipts itself"
 
 N011 · How much? You work out two numbers, and take the higher one. Fifteen per cent of the receipts which the selling bank takes. Or two and a half per cent of all receipts. Suppose, two hundred crore of receipts, and thirty of these go to the bank. First number?
@@ -96,7 +96,7 @@ N022 · No. It must hear him first.
 N023 · Now he has the sheet, and hangs it on the wall. But there are three things where he has to ask the RBI first. If his registered office moves to another place. If the company gets another name. And if there's a big change in the management. A new managing director. A new logo on the door. For which of the two must he ask?
 > 5 C: "PRIOR APPROVAL of the RBI: 1 REGISTERED OFFICE · 2 NAME · 3 SUBSTANTIAL CHANGE IN MANAGEMENT → new MD? new logo?" · H: 8 s
 
-N024 · For the managing director. A new director or a new chief counts as well.
+N024 · For the managing director. A new director or a new C-E-O counts as well.
 > 5 C: "3 SUBSTANTIAL CHANGE IN MANAGEMENT, incl. any DIRECTOR, MD, CEO"
 
 N025 · Suppose he appoints a new chief on Monday, and writes to the RBI on Friday. Is that right?
@@ -105,7 +105,7 @@ N025 · Suppose he appoints a new chief on Monday, and writes to the RBI on Frid
 N026 · No. Prior means before.
 > 5 C: "✗ prior approval"
 
-N027 · And something's on its way. The RBI wrote it on the twenty-second of December. From the first of July twenty twenty-seven, each of these companies needs two independent people. One for compliance, and one for?
+N027 · And something's on its way. The RBI wrote it on the twenty-second of December. From the first of July twenty twenty-seven, each of these companies needs two independent heads. One sees to it that the rules are kept, that's compliance. And the other one checks the firm's own books and work from inside. For what?
 > 5 C: "Coming 1 JULY 2027: Chief COMPLIANCE Officer and Head of ?" · H: 5 s
 
 N028 · Internal audit. That's been issued, but it isn't in force yet.
@@ -153,7 +153,7 @@ N039 · Five marks from Anegundi. Anegundi Stone Bank sells its bad loans to a y
 N040 · Question one. Is the net owned fund enough?
 > 7 C: "1. ₹290 crore → enough?" · H: 5 s
 
-N041 · No. Ten crore are missing.
+N041 · No. It has ten crore too little.
 > 7 C: "✗ ₹300 crore needed"
 
 N042 · Question two. What went wrong with the name?
@@ -225,8 +225,8 @@ N062 · The Central Government.
 
 ## Put the sheet back
 
-N063 · Put the sheet back into its sleeve, and say what it stands for. The numbers, the three things he must ask for beforehand, and the way out. Can you say all three?
-> 9 C: "NUMBERS · ASK FIRST · IF CANCELLED → ?" · H: 20 s
+N063 · Put the sheet back into its sleeve, and say what it stands for. The numbers for capital, the three things that he must ask the RBI for beforehand, and what he can do if the licence is cancelled. Can you say all three?
+> 9 C: "NUMBERS · ASK FIRST · IF CANCELLED → ?" · H: 30 s
 
 N064 · Three hundred crore, and a thousand for insolvency. Fifteen per cent capital. The higher of fifteen and two and a half in receipts. Ask first about management, office and name. And if it's cancelled, thirty days to the Central Government.
 > 9 M: "NET OWNED FUND ₹300 crore ( old 2, 100, 200 ) · resolution applicant ₹1,000 crore · CAPITAL 15% · private / public company: no minimum | SKIN IN THE GAME: higher of 15% of the bank's receipts, 2.5% of all · realise in 5 years, ≤ 8 | REGISTRATION s. 3: RBI, no losses 3 years, fit sponsors, hearing before rejection, no appeal | PRIOR APPROVAL: management ( director, MD, CEO ), office, name | from 1 JULY 2027: compliance and audit heads | CANCELLED s. 4: Central Government, 30 days ( bank: same ) · deemed ARC till repaid"

@@ -1,6 +1,6 @@
 # C06 · "Sixty Days on One Page" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/9/8/8.5; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: C4.6, C4.13, C4.17, C4.21–C4.25, C6.1 (notice and reply).
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -57,10 +57,10 @@ N012 · Yes. The Act names it itself.
 N013 · And the machines? They stand in the mill and work, he uses them every day. But they're the bank's security. What's that called, pledge or hypothecation?
 > 3 C: "Movable, stays with the BORROWER = PLEDGE / HYPOTHECATION?" · H: 6 s
 
-N014 · Hypothecation. For movable things, without handing them over. With a pledge, one hands it over. And here somebody asked for the exact section. Section two, one, n.
+N014 · Hypothecation. For movable things, without handing them over. With a pledge, one hands it over. And here a paper asked for the exact section. Section two, one, n.
 > 3 C: "HYPOTHECATION, s. 2(1)(n) · movable · NO possession given · pledge = possession given"
 
-N015 · The paddy comes and goes, every day it's other bags. The charge floats above it, and when it gets serious, it sinks down and holds on to what's there. What do we call that moment?
+N015 · The paddy comes and goes, every day there are different bags. The charge floats above it, and when it gets serious, it sinks down and holds on to what's there. What do we call that moment?
 > 3 C: "FLOATING CHARGE → becomes FIXED = ?" · H: 6 s
 
 N016 · Crystallisation.
@@ -108,10 +108,10 @@ N028 · Shivappa isn't the kind of man who hides. But others are. The postman ri
 N029 · In the newspaper. In two newspapers, and one of them must be in the local language.
 > 5 C: "TWO leading NEWSPAPERS, one in the LOCAL LANGUAGE"
 
-N030 · In one paper there was an option, within six months. Is there such a deadline in the rule?
+N030 · In one exam paper there was an option, within six months. Is there such a deadline in the rule?
 > 5 C: "'Within 6 months' in Rule 3?" · H: 5 s
 
-N031 · No. That's invented. And one doesn't put it in the newspaper straight away, only if the normal way fails.
+N031 · No. That's invented. And the bank doesn't put it in the newspaper straight away, only if the normal way fails.
 > 5 C: "✗ no such deadline · only when normal service fails"
 
 N032 · And from the day the letter arrives, something is frozen. May Shivappa quickly sell the mill to his cousin?
@@ -159,7 +159,7 @@ N044 · The exact property which the bank wants to use.
 N045 · Question two. Murthy says, I'm not a borrower. Is he right?
 > 7 C: "2. GUARANTOR = borrower?" · H: 5 s
 
-N046 · No. In this Act he's one.
+N046 · No. Under this Act he counts as a borrower too.
 > 7 C: "✓ borrower"
 
 N047 · Question three. Twenty-six days are left in July, and thirty-one in August. Which is the sixtieth day?
@@ -169,7 +169,7 @@ N048 · The third of September.
 > 7 B: "3 SEPTEMBER"
 
 N049 · Question four. Was the bank's answer in time?
-> 7 C: "4. 20 July + 15 days = ? · replied 8 August" · H: 9 s
+> 7 C: "4. 20 July + 15 days = ? · replied 8 August" · H: 12 s
 
 N050 · No. It was due by the fourth of August.
 > 7 B: "due 4 AUGUST → late"
@@ -207,7 +207,7 @@ N059 · Hypothecation.
 N060 · Four. Does the account have to be an N-P-A before the notice?
 > 8 C: "Q4. N-P-A first?" · H: 4 s
 
-N061 · Yes. Except with listed bonds, there it works without.
+N061 · Yes. Only for listed bonds it isn't needed.
 > 8 C: "✓ except listed debt securities"
 
 N062 · Five. If he avoids the letter, how many newspapers?

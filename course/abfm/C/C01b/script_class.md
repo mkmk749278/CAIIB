@@ -1,6 +1,6 @@
 # C01b · "The First Road: What Does She Own?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 6/8/7/7; r2 Gemini 1 7/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r3: 8 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8.5 / 9 / 9; their points mended
 - Syllabus: C1.2 — Adjusted book value, replacement cost, liquidation value.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`: 32 + 6 + 4 − 2 = ₹40 crore.
@@ -15,7 +15,7 @@
 N001 · There, now it's happened. Akash holds his forehead, and the beam of the old roof is still trembling a little. I did tell you, says Rohini. She presses a cold steel cup into his hand.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Padmini has been standing in the middle of the hall for some time and looks up. This roof, she says. What does it stand for in the book?
+N002 · Padmini has been standing in the middle of the hall for some time and looks up. This roof, she says. What value does it have in the books?
 > 1 S: an old factory hall with low beams
 
 N003 · At forty thousand, reads Akash. And to build it again? She doesn't answer. She just smiles. Today we walk the first road. What does the firm own? From this come two sums that the exam wants to see worked out, with preference shares in it as a trap.
@@ -54,7 +54,7 @@ N012 · So thirty-two, and six, and four, less two?
 N013 · Forty crore. For one crore shares that's forty rupees each.
 > 2 B: "₹40 crore · 1 crore shares → ₹40 a share = NET ASSET VALUE"
 
-N014 · Check it from above. The assets are now sixty. The debts, with the tax, twenty.
+N014 · Check it from the total assets. The assets are now sixty. The debts, with the tax, twenty.
 > 2 B: "50 + 6 + 4 = 60 · 8 + 10 + 2 = 20 · 60 − 20 = 40 ✓"
 
 
@@ -93,7 +93,7 @@ N023 · For an old roaster like this, which one makes sense?
 N024 · Replacement. You use reproduction only where it has to be an exact copy. A temple door, for example.
 > 4 C: "✓ REPLACEMENT · reproduction only if a replica is really needed"
 
-N025 · And the third way, the summation method, is for a company that only holds other companies. You value each company by itself, and add them up.
+N025 · And the third way, the summation method, is for a holding company, one that only owns other companies. You value each company by itself, and add them up.
 > 4 C: "SUMMATION (underlying asset) METHOD: value each part, ADD · holding companies"
 
 N026 · A question says, the cost approach is based above all on what? On sales? On share prices? Or on the cost of making or replacing the assets again?
@@ -124,7 +124,7 @@ N033 · External. Or economic obsolescence.
 > 5 C: "EXTERNAL (ECONOMIC) obsolescence"
 
 N034 · What's left?
-> 5 C: "15 − 3 − 1.5 − 0.5 = ?" · H: 8 s
+> 5 C: "15 − 3 − 1.5 − 0.5 = ?" · H: 12 s
 
 N035 · Ten crore. This is the depreciated replacement cost.
 > 5 B: "15 − 5 = ₹10 crore = DEPRECIATED REPLACEMENT COST"
@@ -162,7 +162,7 @@ N044 · And if one has a few months' time? That's an orderly liquidation, and br
 
 ## The people who stand in front
 
-N045 · Now the sum from the exam. A bank is being closed down. Its things bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares for sixty crore, at ten per cent. What's left belongs to the ordinary shareholders. But who gets paid before them?
+N045 · Now the sum from the exam. A bank is being closed down. Its assets bring four hundred twenty-five crore. Outside debts one hundred eighty. And it has preference shares for sixty crore, at ten per cent. What's left belongs to the ordinary shareholders. But who gets paid before them?
 > 7 C: "Bank being wound up (₹ crore): assets 425 · outside liabilities 180 · preference capital 60, 10% cumulative, dividend unpaid 2 years · equity shares 10 crore"
 
 N046 · The preference shareholders. And they get something else too. For two years they got no dividend, and theirs is cumulative. That means, what isn't paid piles up, and comes first. How much is that?
@@ -180,7 +180,7 @@ N049 · One hundred seventy-three crore. Seventeen rupees thirty.
 N050 · If you forget the arrears, you get eighteen fifty. You can be sure that this number is among the options.
 > 7 C: "✗ ₹18.50: arrears forgotten"
 
-N051 · And one that looks strange. Net value one thousand two hundred crore. On top comes interest that the firm still gets, and they only say, between forty and sixty. Do you take the lower one, the middle one or the higher one?
+N051 · And one that looks strange. A firm's net asset value is one thousand two hundred crore. On top comes interest that it has earned but not yet received, and the question only says, between forty and sixty crore.
 > 7 C: "Interest 'between 40 and 60' → take?" · H: 5 s
 
 N052 · The middle. Fifty.
@@ -216,7 +216,7 @@ N060 · Question three. Per share?
 N061 · Nineteen rupees.
 > 8 B: "₹19"
 
-N062 · Question four. Elton wants to add the unused store once more, eight crore. May he?
+N062 · Question four. An empty store worth eight crore is already in the assets. Elton says, nobody uses it, so it must be added on top. Is he right?
 > 8 C: "4. Add the store again?" · H: 5 s
 
 N063 · No. It's already in the hundred.

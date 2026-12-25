@@ -1,6 +1,6 @@
-# C31 · "Three Hundred Sixty on Two Thousand" · CLASS EDITION (r1, with cue sheet)
+# C31 · "Three Hundred Sixty on Two Thousand" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8 / 9 / 9; their points mended
 - Syllabus: C21.2, C21.3 — Commodities transaction tax (Finance Act, 2013); CGST Act, 2017 for the banker: supply, registration, input tax credit, demands, appeals.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she); Imran (he); Rukmini (she) and her bill; Shivappa (he) and his cousin at the commodity exchange; see `story_C.md` and `C_status.md`.
@@ -60,7 +60,7 @@ N013 · In the second, somebody has only put them into one box. A Diwali box wit
 N014 · Composite. Breakfast belongs to a room.
 > 3 C: "COMPOSITE"
 
-N015 · And one word about the size of the tax. The Centre may take at most twenty per cent by this Act, and the State the same. On alcohol to drink there's no G-S-T at all, and petrol, diesel and gas are waiting outside until the Council calls them.
+N015 · And one word about the size of the tax. The Centre may take at most twenty per cent by this Act, and the State the same. On alcohol for drinking there's no G-S-T at all, and petrol, diesel and natural gas stay outside until the G-S-T Council brings them in.
 > 3 C: "CGST ≤ 20% · ✗ ALCOHOL for drinking · petrol, diesel, crude, gas, jet fuel: not yet"
 
 
@@ -75,7 +75,7 @@ N017 · Her sales are forty-eight lakh, all bags. Must she?
 N018 · Yes.
 > 4 C: "✓ 48 > 40"
 
-N019 · And what counts as sales here? Everything under one PAN, in the whole of India, also what's free of tax, and also exports. For the size of a small firm we left the exports out. Here they're in. A man sells twelve lakh in Raichur, and nine in Hyderabad, services. Does he pass the twenty?
+N019 · And what counts as sales here? Everything under one PAN, in the whole of India, also what's free of tax, and also exports. When you measure the size of a small firm, exports are left out. Here they're in. A man sells twelve lakh in Raichur, and nine in Hyderabad, services. Does he pass the twenty?
 > 4 C: "AGGREGATE TURNOVER: all India, one PAN · taxable + EXEMPT + EXPORTS, without the tax · services 12 + 9 lakh → ?" · H: 7 s
 
 N020 · Yes, twenty-one.
@@ -123,7 +123,7 @@ N032 · Seven lakh. Of that, the half?
 N033 · Three and a half. And the two from the head office come back whole. Together?
 > 5 C: "3.50 + 2 = ? lakh" · H: 6 s
 
-N034 · Five and a half lakh come back. Four and a half are gone, the car and the lost half.
+N034 · Five and a half lakh come back. Four and a half lakh are gone, the car and the lost half.
 > 5 B: "₹5.50 lakh back · 1 + 3.50 = 4.50 gone · together 10 ✓"
 
 N035 · And if the head office pays one bill for all the branches, for the security of the computers, let's say? Then it must hand the credit on to the States where it belongs. Such an office is called an input service distributor. Since April twenty twenty-five it's a must, before that you could choose.
@@ -138,7 +138,7 @@ N036 · Imran has once entered a credit that didn't exist, eighty thousand rupee
 N037 · No. Only if it's been used as well. Then eighteen per cent a year.
 > 6 C: "✗ interest 18% only if AVAILED and UTILISED"
 
-N038 · If you've paid too much, you can ask for it back, for two years. And if the tax office thinks that you've paid too little, it sends you a demand. Once there were two time limits for that, three years for mistakes and five for fraud. For the years from twenty twenty-four on, there's one section for both, and forty-two months.
+N038 · If you've paid too much, you can ask for it back, for two years. And if the tax office thinks that you've paid too little, it sends you a demand. Once there were two time limits for that, three years for mistakes and five for fraud. For the financial years from twenty twenty-four to twenty-five on, one section covers both, with a limit of forty-two months.
 > 6 C: "REFUND: 2 YEARS · DEMAND from 2024-25: s. 74A, 42 MONTHS · older years: 3 years, FRAUD 5"
 
 N039 · And if you don't agree? The first appeal goes to the Appellate Authority, within three months. The second to the G-S-T Appellate Tribunal, also within three months. It only opened in September twenty twenty-five. An order came on the tenth of March. Until when is the first appeal possible?
@@ -165,7 +165,7 @@ N044 · Who pays it? With a futures contract it's the seller. Zero point zero on
 N045 · Five hundred rupees. It's small, but it comes on every deal.
 > 7 B: "₹500"
 
-N046 · With an option, the right to buy later, the seller pays zero point zero five per cent, five rupees on ten thousand. And only if somebody really uses such a right does the buyer pay something. The exchange collects it all, and pays it in by the seventh of the next month. For the deals of June, by when?
+N046 · With an option, the right to buy or sell later, the seller pays zero point zero five per cent, five rupees on ten thousand. And the buyer pays something only if he really uses his right. The exchange collects it all, and pays it in by the seventh of the next month. For the deals of June, by when?
 > 7 C: "OPTION sold: 0.05% · option USED: the BUYER pays · exchange deposits by the 7th of next month · June → ?" · H: 5 s
 
 N047 · By the seventh of July.
@@ -261,7 +261,7 @@ N073 · Explain the two sheets to Rukmini. Why's there tax on the one, and not o
 N074 · A fee is a service, and it's taxed. Interest is free, except on the credit card. And because most of what a bank earns is free, it only gets half of its own tax back. All of it from its own offices, and nothing for the car.
 > 10 M: "GST: SUPPLY for money in business · import of services always | BANK: interest, discount, interbank forex EXEMPT · fees, locker, CREDIT CARD interest TAXED | COMPOSITE = principal · MIXED = highest | REGISTER: 20 / 10 / 40 lakh · 30 days, casual 5 days before · s. 24 | ITC: invoice, received, paid, return · BANK 50%, fixed for the year · blocked 0 · own branches 100% · ISD compulsory | 18% if used · refund 2 years · 42 months · appeals 3 + 1, 3 + 3 months | CTT: seller 0.01%, option 0.05%, farm goods free, 7th"
 
-N075 · Take any bill from your own bank, and look for the line with G-S-T. Then ask yourself what it stands under.
+N075 · Take any bill from your own bank, and look for the line with G-S-T. Then ask yourself which rule it belongs to.
 > 10 C: "Your task: one bank bill, find the GST line"
 
 N076 · Rukmini pays the three hundred sixty. At the door she turns round once more. She lays something on Savitri's table, a small bag of jute, with a red thread round it. For the papers, she says. And Savitri puts the very first file into it.

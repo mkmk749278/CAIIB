@@ -1,6 +1,6 @@
 # C19 · "Two Slips Under the Table" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9/8.5; r2 Gemini 3 7/8/9/9; r3 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r3), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r3: 9 / 9 / 9 / 9 · Gemini 3 r4: 8 / 8 / 9 / 8; their points mended
 - Syllabus: C6.1, C6.2 — M&A negotiation; structuring, payment modes; Indian laws and regulators.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -54,7 +54,7 @@ N010 · The daily work. That's never his.
 N011 · Nazeer wants to see the list of customers. What does Rohini make him sign before that?
 > 4 C: "Before showing the customer list → ?" · H: 6 s
 
-N012 · A promise to keep his mouth shut. The non-disclosure agreement.
+N012 · A promise to keep everything secret. The non-disclosure agreement.
 > 4 C: "1 NON-DISCLOSURE AGREEMENT ( NDA )"
 
 N013 · Then comes a sheet with a price on it, and with the plan for the next weeks. The letter of intent. Can Rohini go to court with this price?
@@ -69,8 +69,8 @@ N015 · This last one is called no-shop. And if she's allowed to look for a bett
 N016 · Go-shop.
 > 4 C: "GO-SHOP"
 
-N017 · Then he looks at everything, that's due diligence. And only then the big contract. If Rohini runs away after all to somebody else, she pays him something for his trouble. Which clause is that?
-> 4 C: "3 DEFINITIVE AGREEMENT · seller leaves for a better bid, pays → ?" · H: 6 s
+N017 · Then he looks at everything, that's due diligence. And only then comes the big contract. Suppose Rohini signs, and then runs away to somebody who pays more. She has to pay Nazeer something for his trouble. Is that a break-up fee, or a non-compete?
+> 4 C: "3 DEFINITIVE AGREEMENT · seller leaves for a better bid, pays → BREAK-UP FEE / NON-COMPETE ?" · H: 5 s
 
 N018 · The break-up fee.
 > 4 C: "BREAK-UP ( termination ) FEE"
@@ -126,7 +126,7 @@ N032 · So why does he want the machines all the same? He pays sixty for them, a
 N033 · Kudla. Twenty crore of gain, and a quarter of it is tax. Five crore, today.
 > 6 B: "TAX PAID BY KUDLA = ₹5 crore"
 
-N034 · And what does Nazeer save? In the end the same five crore. But slowly, year by year, because he writes off only fifteen per cent of the rest each year, and money costs ten. There's a short way to today's value. Fifteen, divided by fifteen plus ten. That part of the five crore. How much is it?
+N034 · And what does Nazeer save? In the end the same five crore. But slowly, year by year, because he writes off only fifteen per cent of the rest each year, and money costs ten. There's a short way to today's value. Fifteen, divided by fifteen plus ten. Take that part of the five crore. How much is it?
 > 6 C: "Saving: 20 × 25% × 0.15 ÷ ( 0.15 + 0.10 ) = 5 × 0.6 = ?" · H: 18 s
 
 N035 · Three crore. So she pays five, and he saves only three.
@@ -192,16 +192,16 @@ N052 · Then the Competition Commission. May one marry first, and tell it afterw
 N053 · No, before. Whoever's too fast pays a penalty, gun-jumping.
 > 8 C: "BEFORE closing · GUN-JUMPING is penalised"
 
-N054 · Small targets are free of it. Assets up to four hundred fifty crore, or sales up to one thousand two hundred fifty. But a small firm can have a huge price, think of an app. So above two thousand crore, the deal value itself counts, if the firm does big business in India. Now a target with three hundred crore of assets, sold for two thousand four hundred. Must one ask?
+N054 · Small targets are free of it. Assets up to four hundred fifty crore, or sales up to one thousand two hundred fifty. But a small firm can have a huge price, think of an app. So above two thousand crore, the deal value itself counts, if the firm does big business in India. Now a target with three hundred crore of assets, sold for two thousand four hundred. Must they ask the Commission first?
 > 8 C: "Small target exempt: assets ≤ ₹450 crore or turnover ≤ ₹1,250 crore · but DEAL VALUE ₹2,400 crore → notify?" · H: 9 s
 
 N055 · Yes. That's called the deal value threshold.
 > 8 C: "✓ DEAL VALUE > ₹2,000 crore"
 
-N056 · The Commission had two hundred ten days in the old book. Now it's one hundred fifty. And if it says nothing at all in the first thirty?
+N056 · The Commission had two hundred ten days in the old book. Now it's one hundred fifty. And if it says nothing at all in the first thirty days, does the deal wait, or does it count as approved?
 > 8 C: "CCI time limit: 210 days ( old ) → 150 DAYS · silent for 30 days → ?" · H: 6 s
 
-N057 · Then it counts as agreed.
+N057 · It counts as approved.
 > 8 C: "First view in 30 days, else DEEMED APPROVED"
 
 N058 · And if a foreigner's involved, there's FEMA. Rohini sells to a firm in Dubai. Fair value is seventy. May she sell at sixty?
@@ -210,7 +210,7 @@ N058 · And if a foreigner's involved, there's FEMA. Rohini sells to a firm in D
 N059 · No. When we sell, fair value is the floor. When we buy from a foreigner, it's the ceiling. India mustn't get too little, and mustn't pay too much.
 > 8 C: "✗ SELL: fair value = FLOOR · BUY: fair value = CEILING"
 
-N060 · And if two banks merge of their own will?
+N060 · And if two banks merge of their own will? Who has to approve it, the tribunal or the RBI?
 > 8 C: "Two BANKS merge voluntarily → sanction by ?" · H: 5 s
 
 N061 · The RBI, by section forty-four A of the Banking Regulation Act. For other firms, the tribunal. All these laws stand side by side. Does the yes of the Competition Commission replace the order of the tribunal?

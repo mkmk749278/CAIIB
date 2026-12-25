@@ -1,6 +1,6 @@
 # C15 · "How Many of Yours for One of Mine?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/7/8/7.5; r2 Gemini 5 9.5/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9.5 / 9.5 / 9.5 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 9.5 / 9.5 / 9.5 / 9.5 · Gemini 1 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: C5.5, C5.6 — Exchange ratio in a merger; purchase of a division or plant.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -45,7 +45,7 @@ N009 · The third goes by the books. A share of hers has thirty-two rupees of bo
 N010 · Zero point three two. Much less. Why? What isn't in her books?
 > 2 C: "RATIO on BOOK VALUE = 0.32 → what is missing in her books?" · H: 6 s
 
-N011 · The name on the carton. So book value suits firms with much land and many machines, or firms that aren't listed. For a firm with a brand it's unfair.
+N011 · The name on the carton. So book value suits firms with a lot of land and machines, or firms that aren't listed. For a firm with a brand it's unfair.
 > 2 C: "BOOK VALUE: asset-heavy, unlisted, distressed · ✗ brand or technology firms"
 
 N012 · And the fourth, by the dividends. Do you take last year's dividend, or all the future ones, brought to today?
@@ -67,7 +67,7 @@ N016 · Nazeer's first question is always the same. What happens to my earnings 
 > 3 C: "16.00 + 5.25 = ? crore" · H: 5 s
 
 N017 · Twenty-one and a quarter. And the shares? He has two crore. For her one crore, he makes new ones. How many are there now?
-> 3 C: "2 + ( 1 × 0.60 ) = ? crore shares" · H: 6 s
+> 3 C: "2 + ( 1 × 0.60 ) = ? crore shares" · H: 9 s
 
 N018 · Two point six. So take the calculator. How much does each share earn now?
 > 3 C: "21.25 ÷ 2.60 = ?" · H: 12 s
@@ -87,7 +87,7 @@ N022 · So eight seventeen, times zero point six?
 N023 · Four rupees ninety. Before, it was five twenty-five. Hers has shrunk.
 > 3 B: "EQUIVALENT EPS = POST-MERGER EPS × RATIO = ₹4.90"
 
-N024 · So in what way does one swap, so that nobody's earnings per share move on the first day?
+N024 · So how do you swap, so that nobody's earnings per share move on the first day?
 > 3 C: "Ratio with NO change in EPS on day one → based on ?" · H: 6 s
 
 N025 · By the earnings per share. At zero point six five six it stays exactly at eight for him, and at five twenty-five for her.
@@ -132,7 +132,7 @@ N036 · So what is still fair? Two professors, Larson and Gonedes, looked not at
 N037 · A lowest one. Below it, she'd be worse off than before.
 > 4 C: "seller has a MINIMUM ratio"
 
-N038 · Suppose the market also pays twelve and a half times for the profit of both. Twenty-one and a quarter crore, times twelve and a half. About two hundred sixty-six crore, for both together. Two hundred of it already belonged to his people. What's left over for her at most?
+N038 · Suppose the market also pays twelve and a half times for the profit of both. Twenty-one and a quarter crore, times twelve and a half. About two hundred sixty-six crore, for both together. Two hundred crore of it already belonged to his own shareholders. What's left over for her at most?
 > 4 C: "12.5 × 21.25 = 265.6 · 265.6 − 200 = ?" · H: 9 s
 
 N039 · Not quite sixty-six crore. By his price of a hundred, that's zero point six five six new shares for each of hers. That's his ceiling.
@@ -159,7 +159,7 @@ N045 · A merchant banker, registered with SEBI, with a fairness opinion.
 
 ## Only the hall
 
-N046 · Rohini gets up, goes to the door, and looks into the roasting hall. And if you only take that? Nazeer thinks about it. Then I don't get your old court case either. Exactly, says Padmini. What's that advantage called, when one takes only what one likes?
+N046 · Rohini gets up, goes to the door, and looks into the roasting hall. And if you only take that? Nazeer thinks about it. Then I don't get your old court case either. Exactly, says Padmini. What's that advantage called, when the buyer takes only what he likes?
 > 5 C: "BUY ONLY A PLANT → leaves behind ?" · H: 6 s
 
 N047 · Cherry-picking. One takes the good things, and leaves the unknown debts of the company with the seller.
@@ -177,10 +177,10 @@ N050 · There are two ways to sell. One writes a list, roaster so much, land so 
 N051 · Slump sale. The whole undertaking, as a going concern, and not a price for each single thing.
 > 5 C: "SLUMP SALE: undertaking as a GOING CONCERN, lump sum, no individual values · other way: ITEMISED ASSET SALE"
 
-N052 · And if somebody nevertheless writes a price beside the land and the machines in the contract?
+N052 · And if the contract gives the land a price of its own, and the machines another?
 > 5 C: "Individual prices in the agreement → still a slump sale?" · H: 5 s
 
-N053 · Then it isn't one any more.
+N053 · Then it isn't a slump sale any more.
 > 5 C: "✗ becomes an ITEMISED sale"
 
 
@@ -300,7 +300,7 @@ N088 · The net worth.
 
 ## Hers by his, once more
 
-N089 · Turn it over in your head. Four ways to a ratio. And then the two sentences that belong to a slump sale. What are they?
+N089 · Turn it over in your head. Four ways to a ratio. And then the two points that make a slump sale. What are they?
 > 9 C: "4 bases · slump sale: what is it, and what is its cost?" · H: 18 s
 
 N090 · Price, earnings, book value, and future dividends. Always hers by his. And a slump sale is a running business for one single sum, with the net worth as its cost.

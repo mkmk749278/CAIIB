@@ -1,6 +1,6 @@
 # C05b · "What Does Bad Mean?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/8/8; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: C4.9, C4.10, C4.14, C4.24 — financial assistance, secured debt, N-P-A, default.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -27,7 +27,7 @@ N003 · First, quickly, out of the last class. Which case took away the deposit 
 N004 · Mardia Chemicals.
 > 2 C: "MARDIA CHEMICALS, 2004"
 
-N005 · And is a rural bank inside or outside the circle?
+N005 · And is a regional rural bank covered by the Act, or not?
 > 2 C: "RRB: inside / outside SARFAESI?" · H: 4 s
 
 N006 · Inside.
@@ -42,7 +42,7 @@ N007 · Savitri lays three papers side by side. A term loan. A guarantee, where 
 N008 · Yes. The word is financial assistance. It covers money, and also a promise of the bank.
 > 3 C: "✓ fund-based AND non-fund-based"
 
-N009 · If the bank subscribes to a company's bonds, it's in too. And since twenty sixteen also a financial lease. That's when somebody rents a machine for years, and in the end it belongs to him. Shivappa rents a generator for the harvest, and gives it back in January. Is that a financial lease?
+N009 · If the bank subscribes to a company's bonds, that counts as financial assistance too. And since twenty sixteen also a financial lease. That's when somebody rents a machine for years, and in the end it belongs to him. Shivappa rents a generator for the harvest, and gives it back in January. Is that a financial lease?
 > 3 C: "Lease, the machine becomes YOURS at the end = ? LEASE" · H: 5 s
 
 N010 · No. He gives it back.
@@ -99,7 +99,7 @@ N024 · Twenty-five. So fifteen per cent on three crore, and twenty-five on one.
 N025 · Forty-five and twenty-five. Seventy lakh.
 > 5 B: "45 + 25 = ₹70 lakh"
 
-N026 · And the twenty also exists. It's for the unsecured part of a loan for roads or power, if the money goes through a guarded account, the escrow. In the old books you'll see ten, twenty and fifteen for the three. That was before twenty eleven. Say today's once more. Secured, unsecured, and unsecured for roads?
+N026 · And the twenty also exists. It is for the unsecured part of a loan for roads or power, if the money flows through an escrow account. In the old books you'll see ten, twenty and fifteen for the three. That was before twenty eleven. Say today's once more. Secured, unsecured, and unsecured for roads?
 > 5 C: "Secured ? · unsecured ? · unsecured infrastructure with escrow ? ( old 10 · 20 · 15 )" · H: 8 s
 
 N027 · Fifteen, twenty-five, twenty.
@@ -132,7 +132,7 @@ N034 · What default means has been asked five times in the exam. So what are do
 N035 · A secured loan isn't paid, and is an N-P-A. Or listed bonds aren't paid ninety days after a notice.
 > 6 C: "1 secured debt unpaid + N-P-A · 2 listed debt securities unpaid after 90 days' notice"
 
-N036 · Next time there'll be a sixty as well, in a letter called the demand notice. Ninety decides about the word default. Sixty is the time he gets to pay.
+N036 · Next time there'll be a sixty as well, in a letter called the demand notice. Ninety days decide whether it's a default. Sixty is the time he gets to pay.
 > 6 C: "90 = default on bonds · 60 = the enforcement notice, next class"
 
 
@@ -147,7 +147,7 @@ N038 · Question one. Does the guarantee also count as financial assistance?
 N039 · Yes.
 > 7 C: "✓"
 
-N040 · Question two. What's the loan called in July, and until when can it stay that?
+N040 · Question two. What's the loan called in July, and until when can it stay in this class?
 > 7 C: "2. July → class ? · until ?" · H: 7 s
 
 N041 · Sub-standard, for twelve months, until the end of May.

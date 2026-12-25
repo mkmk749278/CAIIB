@@ -1,6 +1,6 @@
 # C07b · "Nine Days" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/8; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: C6.5 (second half), C6.6, C6.7 — inside the DRT, DRAT, compensation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -57,16 +57,16 @@ N012 · Shivappa is ashamed. That was my cousin's idea, he says.
 
 ## How fast?
 
-N013 · How long may such a case take? The law says sixty days. If it doesn't work out, she writes down the reasons. But there's an outer border, four months. Shivappa filed his on the first of July. When must it be over, at the very latest?
+N013 · How long may such a case take? The law says sixty days. If it doesn't work out, she writes down the reasons. But there's an outer limit, four months. Shivappa filed his on the first of July. When must it be over, at the very latest?
 > 4 C: "s. 17: decide in 60 DAYS, at most 4 MONTHS · filed 1 July → latest ?" · H: 7 s
 
-N014 · By the end of October. And if it's still lying there after that, may one do something?
+N014 · By the end of October. And if the case is still open after that, can the two sides do something?
 > 4 C: "After 4 MONTHS → ?" · H: 6 s
 
 N015 · Yes. Either side can go one floor higher, to the Debts Recovery Appellate Tribunal, and ask it to push the case. Now careful. The magistrate had two numbers as well. Do you still know them?
 > 4 C: "MAGISTRATE, s. 14: ? days, at most ? days" · H: 6 s
 
-N016 · Thirty, and sixty at the most. So the one opens a door, and the other decides a dispute.
+N016 · Thirty, and sixty at the most. So the magistrate only helps open the door, while the tribunal decides the dispute.
 > 4 C: "MAGISTRATE 30 → 60 DAYS · TRIBUNAL 60 DAYS → 4 MONTHS"
 
 N017 · Two more clocks hang in this hall, but they belong to the old law from nineteen ninety-three, and the exam likes to mix them in. If the bank itself sues somebody here for its money, it normally has three years. And if you don't like what the Recovery Officer has ordered, you have thirty days. But with whom, here or upstairs?
@@ -102,7 +102,7 @@ N027 · No. However hard it is, a quarter is the floor.
 
 ## Don't start without me
 
-N028 · Fathima has one more trick, and both sides may use it. She's afraid that Shivappa could get an order upstairs, before anybody's heard the bank. So she puts a paper there in advance. It says, don't decide anything without calling me. This paper is called a caveat, and it lives for ninety days. She files it on the first of March. In July Shivappa goes upstairs. Does it still protect her?
+N028 · Fathima has one more trick, and both sides may use it. She's afraid that Shivappa could get an order upstairs, before anybody's heard the bank. So she puts a paper there in advance. It says, don't decide anything without calling me. This paper is called a caveat, and it stays valid for ninety days. She files it on the first of March. In July Shivappa goes upstairs. Does it still protect her?
 > 6 C: "'Hear me first' = CAVEAT, s. 18C: valid 90 DAYS · filed 1 March, appeal in July → ?" · H: 7 s
 
 N029 · No. It ended in May. She'd have to file a new one.
@@ -183,7 +183,7 @@ N051 · Three. How many months can a case in the first room take at most?
 N052 · Four.
 > 9 C: "4"
 
-N053 · Four. The deposit below which nothing goes upstairs?
+N053 · Four. What's the smallest deposit for an appeal upstairs?
 > 9 C: "Q4. DRAT floor = ? %" · H: 4 s
 
 N054 · Twenty-five per cent.
@@ -205,7 +205,7 @@ N058 · Compensation and costs.
 ## Four clocks on one wall
 
 N059 · Hang four clocks on one wall. First room, upper room, magistrate, caveat. What does each one show?
-> 10 C: "DRT · DRAT · MAGISTRATE · CAVEAT → days = ?" · H: 20 s
+> 10 C: "DRT · DRAT · MAGISTRATE · CAVEAT → days = ?" · H: 28 s
 
 N060 · Forty-five to come in, sixty to decide, four months at the most. Thirty to go up, with half, and never below a quarter. The magistrate, thirty, sixty at most. And the caveat ninety.
 > 10 M: "DRT s. 17: apply in 45 DAYS, no deposit · checks the MEASURES against Act and rules · decides in 60 days, ≤ 4 months, then DRAT may push | LEASES: expired, against s. 65A, against mortgage, after notice | DRAT s. 18: 30 DAYS · borrower deposits 50% of the LOWER figure, never below 25% · bank may appeal too | MAGISTRATE 30 → 60 | CAVEAT 90 | 1993 Act: bank's case 3 years · Recovery Officer's order: to the DRT in 30 days | BANK WRONG: s. 19, return + compensation + costs"

@@ -1,6 +1,6 @@
 # A10 · "The Empty Line: Nomination, and Who Gets the Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/9/8/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r2 clarity 9, flow 9, exam 9; every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A3.3 — Nomination.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), and Seethamma; see `story_A.md`. Case: Manjira Commercial Bank, Bidar (Rekha, Sudhakar).
@@ -29,7 +29,7 @@ N004 · Let us begin with the last question, because even good officers get it w
 N005 · Is the bank finished with it now? Yes. It has paid the right person, and nobody can ask for the money a second time. In the language of the law, the bank is discharged.
 > 2 C: "Payment to the nominee = valid DISCHARGE of the bank"
 
-N006 · And is it Vanaja's own money now? Not just because of that. If Venkatesh has a right to half of it as a son, he keeps this right. But he must talk to his sister about it, and not to us. So the nominee is a hand that receives.
+N006 · And is it Vanaja's own money now? Not just because of that. If Venkatesh has a right to half of it as a son, he keeps this right. But he must talk to his sister about it, and not to us. So the nominee is only a hand that receives, for the legal heirs.
 > 2 C: "Nominee RECEIVES the money · legal HEIRS keep their rights · nominee ≠ owner"
 
 N007 · And whom may you write there? Only a person of flesh and blood. Not a temple, not a trust, and not a company.
@@ -50,7 +50,7 @@ N010 · No. The bank is out of it, but the widow keeps her right against him.
 N011 · For many years there was exactly one line, and one name. Venkatesh or Vanaja, you had to decide, and there were families that did not speak with each other any more. That was changed. Since the first of November twenty twenty-five, there is room for four.
 > 3 C: "Up to FOUR nominees · since 1 NOVEMBER 2025 · Banking Laws (Amendment) Act, 2025 (before: one)"
 
-N012 · That is asked in nearly every exam now, simply as a number. Four. And if an old key says one, you know from when it is.
+N012 · That is asked in nearly every exam now, simply as a number. Four. And if an old answer key says only one, it comes from the time before the change.
 > 3 C: "Maximum number of nominees: 4 (old key: 1)"
 
 N013 · The other parts of the amending Act of twenty twenty-five began on another day, on the first of August. And the nomination began on the first of November. They like to mix up the two.
@@ -74,7 +74,7 @@ N018 · A man writes, first my wife, then my son, then my daughter. When he dies
 N019 · The son gets everything.
 > 3 C: "Son: 100%"
 
-N020 · And another one writes, wife fifty, son thirty, daughter thirty. All at the same time.
+N020 · And another one writes, wife fifty, son thirty, daughter thirty. All at the same time. Can the bank accept this form?
 > 3 C: "Simultaneous: 50 + 30 + 30 = ?" · H: 6 s
 
 N021 · That makes a hundred and ten. It is not possible.
@@ -122,7 +122,7 @@ N032 · And if somebody says later that something is missing? If the bank has do
 N033 · Suddenly a cousin is there with a letter from his lawyer. Do not pay, half of it belongs to me. Vikrant would like to wait. Must he?
 > 5 C: "Lawyer's letter from a cousin: 'Do not pay the nominee' → must the bank stop?"
 
-N034 · No. The bank must not even take notice of such a letter. Only one thing stops it, a paper from a court. It is the same for the deposit, for the chain and for the locker.
+N034 · No. The bank must not even take notice of such a letter. Only one thing stops the bank, an order from a court. It is the same for the deposit, for the chain and for the locker.
 > 5 C: "Third-party claims: NOT binding on the bank · exception: decree, order, certificate of a COURT (s. 45ZB, 45ZD, 45ZF)"
 
 N035 · The brother of the dead man shouts at the counter. The neighbour writes a letter. And the third one brings a court order. For whom do you stop?

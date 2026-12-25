@@ -1,6 +1,6 @@
 # B09 · "Whom Are You Paying? The Bank That Pays a Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8.5/8.5/9; r2 Gemini 1 7/9/9/9; r3 Gemini ? 8/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 8 / 9 / 9 (r3), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r3: 8 / 8 / 9 / 9 · Gemini 3 r4: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B2.4 — Negotiable Instruments Act: payment of cheques; protection of the paying banker; crossing; clearing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Belthangady Valley Bank, Belthangady (Yashwanti, Cyril).
@@ -35,7 +35,7 @@ N006 · And if in one minute three cheques come in, and the money is enough for 
 N007 · The Act says nothing about it. Usually one takes them as they came, and in such a way that as few as possible are returned.
 > 2 C: "✗ no statutory priority · order of presentation, fewest dishonours, bank's policy"
 
-N008 · And a girl of fourteen with a cheque in her name? She may.
+N008 · And if a girl of fourteen brings a cheque in her own name? She may.
 > 2 C: "MINOR as payee: may present and give a valid discharge (s. 26)"
 
 N009 · But if it says five crore, one asks questions first. Whose is it, and what for? You learnt that at the beginning.
@@ -59,7 +59,7 @@ N013 · Second. A bearer cheque. Whatever somebody has scribbled on the back of 
 N014 · Third, section eighty-five A. A draft, from one branch of your bank to another, with a false signature on the back.
 > 3 C: "3 BANK DRAFT, forged indorsement: s. 85A"
 
-N015 · And the fourth you know already, section eighty-nine. The change that nobody could see.
+N015 · And the fourth you know already, section eighty-nine. The change on the cheque that nobody could see.
 > 3 C: "4 HIDDEN material alteration: s. 89"
 
 
@@ -122,7 +122,7 @@ N032 · And if you pay a crossed cheque in cash after all, you're liable to the 
 N033 · If you pay it properly, it counts as if the true owner had got the money. Section one hundred twenty-eight.
 > 5 C: "s. 128: crossed cheque paid in due course → as if paid to the TRUE OWNER"
 
-N034 · Sometimes it says in between, not negotiable. Many think, then nobody may pass it on. That's wrong. It can be passed on. But the next one never gets a better right than the one before him.
+N034 · Sometimes two words stand between the lines, not negotiable. Many think, then nobody may pass it on. That's wrong. It can be passed on. But the next one never gets a better right than the one before him.
 > 5 C: "'NOT NEGOTIABLE' (s. 130): still transferable, but NO BETTER TITLE than the transferor"
 
 N035 · And, account payee only. This isn't in the Act at all. Which bank is that order meant for?
@@ -152,16 +152,16 @@ N041 · A second step was planned, with only three hours for the answer. It was 
 N042 · And once it has said yes, and it has been settled? Can it change its mind tomorrow?
 > 6 C: "Confirmed and settled → may be returned later?" · H: 5 s
 
-N043 · No. Finished is finished.
+N043 · No. What's settled is final.
 > 6 C: "✗ FINAL"
 
-N044 · Where does the paper stay? With the bank that collected it. But if the image smells of tampering, the paying bank may ask for the cheque itself, and keep it once it has paid.
+N044 · Where does the paper stay? With the bank that collected it. But if the image looks as if somebody has changed the cheque, the paying bank may ask for the cheque itself, and keep it once it has paid.
 > 6 C: "Paper stays with the COLLECTING bank · suspicion → paying bank may demand the cheque (s. 64(2))"
 
 N045 · And one more word on the colours, because this same question came four more times. A cheque is written in three different inks. Is it returned for that?
 > 6 C: "3 inks → dishonoured under CTS?" · H: 4 s
 
-N046 · No. Only corrections are not allowed. Best take ink that doesn't fade.
+N046 · No. Only corrections are not allowed. It's best to write with ink that doesn't fade.
 > 6 C: "✗ · but NO alterations (except date) · permanent, image-friendly ink"
 
 

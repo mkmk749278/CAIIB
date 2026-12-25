@@ -33,7 +33,7 @@ N005 · Minus. Whoever buys the firm takes the till along, and with it pays off 
 N006 · And one more thing goes in. Say a firm owns eighty per cent of a subsidiary company. In its books stands the subsidiary's whole profit, all hundred per cent. Then the twenty per cent that belong to others must be in the price as well. This is the minority interest. Plus or minus?
 > 2 C: "MINORITY INTEREST → + or − ?" · H: 6 s
 
-N007 · Plus. So that above and below, the same thing is meant.
+N007 · Plus. So that the number above and the number below cover the same business.
 > 2 C: "+ MINORITY INTEREST, because EBITDA has 100% of the subsidiary"
 
 N008 · Now a sum. Shares three hundred crore, loans a hundred forty, preference shares ten, cash fifty. The enterprise value?
@@ -60,7 +60,7 @@ N014 · And why must the cash go, if one then divides by the operating profit, b
 N015 · Interest. And the interest from it isn't in EBITDA. Leave it in, and the ratio gets too big.
 > 2 C: "Interest income on cash is NOT in EBITDA → else the multiple is OVERSTATED"
 
-N016 · And the other way with rented things. If the rent for the shop isn't in EBITDA any more, then what one owes for the lease must be counted as a loan.
+N016 · The same rule goes for leases. If the rent for the shop isn't taken off in EBITDA any more, then what the firm owes for the lease must be counted as a loan.
 > 2 C: "Leases (Ind AS 116): add LEASE LIABILITIES · leave out associates whose profit is not in EBITDA"
 
 
@@ -153,7 +153,7 @@ N041 · Which of the two ratios is always the larger one, if there's any depreci
 N042 · EV to EBIT. The number below is smaller. So never compare one firm's ratio with the other firm's other ratio.
 > 6 C: "EV/EBIT > EV/EBITDA whenever D&A > 0"
 
-N043 · When is it the better one? If one firm is an airline, and the other one sells software.
+N043 · When is it the better one? When one firm needs many machines and the other one hardly any. Think of an airline, and of a firm that sells software.
 > 6 C: "Better when CAPITAL INTENSITY differs: depreciation stands in for new machines"
 
 
@@ -187,12 +187,12 @@ N052 · Five point seven one. The neighbours stand at seven.
 > 7 B: "5.71 vs peers 7"
 
 N053 · Now one from the exam, in full. Depreciation is ten per cent of EBITDA, tax thirty. Return on invested capital twenty, growth ten, and the money costs fourteen. The justified EV to EBITDA?
-> 7 C: "D&A 10% · tax 30% · ROIC 20% · g 10% · WACC 14%" · H: 24 s
+> 7 C: "D&A 10% · tax 30% · ROIC 20% · g 10% · WACC 14%" · H: 32 s
 
-N054 · Zero point nine, times zero point seven, times a half. By four per cent. Seven point eight eight.
+N054 · Zero point nine, times zero point seven. Then times a half, because ten divided by twenty goes back in, and the other half is left. All of it divided by four per cent. Seven point eight eight.
 > 7 B: "0.9 × 0.7 × 0.5 ÷ 0.04 = 0.315 ÷ 0.04 = 7.875"
 
-N055 · In some notes one simply takes the tax and depreciation off the return, one after the other. That gives nonsense. They're brackets, and they're multiplied.
+N055 · In some notes they simply subtract the per cents of tax and depreciation, one after the other. That gives nonsense. Each one is a bracket of its own, and the brackets are multiplied.
 > 7 C: "✗ ( ROIC − g − D&A − tax ) · brackets are MULTIPLIED"
 
 N056 · And if one divides by the free cash flow itself? There tax and new machines are out already. Then only one by rate less growth is left. Rate twelve, growth four?
@@ -213,7 +213,7 @@ N059 · One point four. Why does one take the whole firm here, and not only the 
 N060 · Because sales belong to everybody, lenders and owners. Above and below, the same people.
 > 8 C: "SALES belong to ALL capital providers"
 
-N061 · Its friend is the operating margin after tax. With Kudla that's six out of fifty, twelve per cent. Two thirds of it come out. Then times one point zero five for growth, and divided by twelve less five, seven per cent. What ratio comes out?
+N061 · Its friend is the operating margin after tax. With Kudla that's six out of fifty, twelve per cent. Two thirds of it come out. The sales are this year's, so times one point zero five for next year, and divided by twelve less five, seven per cent. What ratio comes out?
 > 8 C: "0.12 × 2/3 × 1.05 ÷ 0.07 = ?" · H: 20 s
 
 N062 · One point two. So on fifty of sales, sixty crore.
@@ -283,7 +283,7 @@ N082 · Ten.
 > 9 B: "10"
 
 N083 · Question five. The neighbours stand at nine times EBITDA. What would her shares be worth then?
-> 9 C: "5. 9 × 40 − 100 − 20 + 40 = ?" · H: 15 s
+> 9 C: "5. 9 × 40 − 100 − 20 + 40 = ?" · H: 20 s
 
 N084 · Three hundred sixty for the whole firm. Two hundred eighty for the shares.
 > 9 B: "360 − 80 = ₹280 crore = ₹70 a share"
@@ -334,7 +334,7 @@ N097 · Two.
 ## On the back, in the till
 
 N098 · Close your eyes for a moment. How do you get from the price on the exchange to the price of the whole firm? And which five numbers can stand below it?
-> 11 C: "Market cap → EV? · five denominators?" · H: 16 s
+> 11 C: "Market cap → EV? · five denominators?" · H: 24 s
 
 N099 · Plus loans, preference shares and minority interest, minus cash. And below stand EBITDA, EBIT, sales, free cash flow, and invested capital.
 > 11 M: "EV = shares + debt + preference + minority − cash; equity = back again | EBITDA = NP + tax + int + D&A | EV/EBITDA: debt-neutral, mature firms, ignores capex | EV/EBIT larger; (1 − t)(1 − RIR) ÷ (WACC − g) | × (1 − D&A share) for EBITDA | EV/FCFF 1 ÷ (WACC − g) | EV/Sales: margin after tax | EV/IC: (ROIC − g) ÷ (WACC − g); cash out of both"

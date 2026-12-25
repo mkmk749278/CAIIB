@@ -89,7 +89,7 @@ N023 · And to court until when?
 N024 · Until the fifth of May.
 > 3 B: "5 APRIL + 1 month = 5 MAY"
 
-N025 · In one question somebody wrote on the twenty-eighth day, and complained thirty-five days after the cause of action. What is right, and what is wrong?
+N025 · In one question somebody sent the notice on the twenty-eighth day, and filed the complaint thirty-five days after the cause of action. What is right, and what is wrong?
 > 3 C: "Notice on day 28 · complaint 35 days after the cause of action → ?" · H: 9 s
 
 N026 · The notice was in time. The complaint is too late. But the court may accept it all the same, if there's a good reason.
@@ -113,13 +113,13 @@ N030 · And if there are several cheques from the same man, all cases go to the 
 N031 · Not every judge can try this case. At least a judicial magistrate of the first class, or a metropolitan magistrate.
 > 4 C: "Not below JUDICIAL MAGISTRATE FIRST CLASS or METROPOLITAN MAGISTRATE"
 
-N032 · It is to go quickly. A short procedure, day by day, and finished in six months, if possible.
+N032 · The trial should go quickly. A summary trial, heard day by day, and finished in six months, if possible.
 > 4 C: "SUMMARY TRIAL (s. 143) · endeavour: 6 MONTHS"
 
 N033 · Babanna can give his evidence in writing. And the slip from the bank is proof enough that the cheque bounced.
 > 4 C: "Evidence by AFFIDAVIT (s. 145) · bank's RETURN MEMO = prima facie proof (s. 146)"
 
-N034 · And the two may still make it up with each other, at any time. Then it's over.
+N034 · And the two may still settle it between themselves, at any time. Then the case is over.
 > 4 C: "s. 147: every offence is COMPOUNDABLE"
 
 
@@ -128,19 +128,19 @@ N034 · And the two may still make it up with each other, at any time. Then it's
 N035 · Now suppose the cheque came from a company. Whom do you bring to court? The company, and whoever ran the business. Unless he knew nothing of it, or had taken all care.
 > 5 C: "s. 141, COMPANY: company + persons IN CHARGE · unless no knowledge or due diligence"
 
-N036 · Only one sits there quite calmly. The director whom the Government sent.
+N036 · Only one director is safe from it, the one whom the Government has nominated.
 > 5 C: "✗ GOVERNMENT-NOMINATED director"
 
 N037 · And may a bank whose borrower's cheque bounced go two ways? To the criminal court, and to the tribunal for debts as well?
 > 5 C: "s. 138 AND Debts Recovery Tribunal at the same time?" · H: 5 s
 
-N038 · Yes, both. The tribunal from twenty lakh on.
+N038 · Yes, both. The Debts Recovery Tribunal takes claims from twenty lakh on.
 > 5 C: "✓ both · DRT: ₹20 LAKH and above"
 
-N039 · And one limitation rule for loans. A claim normally lasts three years. But whenever the borrower pays a part in time, three new years begin for the bank. Is that still so?
-> 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 8 s
+N039 · And one limitation rule for loans. A claim normally lasts three years. A loan was given in January twenty nineteen, and the borrower paid instalments until September twenty twenty-two. In November twenty twenty-two he says, the three years are over. Is he right?
+> 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 9 s
 
-N040 · No. From September twenty twenty-two, the three years begin anew.
+N040 · No. Each part payment made in time starts three new years. So they run again from September twenty twenty-two.
 > 5 C: "✗ LIMITATION ACT, s. 19: PART PAYMENT within time → fresh 3 YEARS"
 
 

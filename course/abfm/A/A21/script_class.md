@@ -26,7 +26,7 @@ N004 · There are old ones and newer ones, and the exam likes to mix them up. Fo
 N005 · Everything else counts as modern. Return on investment, ratio analysis, responsibility accounting, management audit, PERT for projects, which comes next time, and the balanced scorecard.
 > 1 C: "MODERN: ROI · ratio analysis · responsibility accounting · management audit · PERT / CPM · MIS · balanced scorecard"
 
-N006 · Then one about the reports. What is data, and what is only a picture of it? An average, a percentage, a ratio, this is data. A line chart or a pie only shows it nicely. If the exam asks what gives you quantitative data, then leave the pictures out.
+N006 · Then a trap about statistical reports. What is data, and what is only a picture of it? An average, a percentage, a ratio, this is data. A line chart or a pie only shows it nicely. If the exam asks what gives you quantitative data, then leave the pictures out.
 > 1 C: "STATISTICAL data: averages, percentages, ratios, correlation ✓ · charts, geometric diagrams = only a PICTURE of data"
 
 N007 · Break-even analysis, return on investment, personal observation, management audit. Which two are traditional?
@@ -56,7 +56,7 @@ N013 · The usual slip is to divide by five hundred, the income. That gives a hu
 N014 · You can say it in rupees too. Out of every five hundred, three hundred remain, which is sixty per cent. The books call it the profit-volume ratio, or P-V ratio. Sixty thousand divided by sixty per cent is one lakh rupees of revenue.
 > 2 B: "P/V ratio = 300 ÷ 500 = 60% · break-even SALES = 60,000 ÷ 0.60 = ₹1,00,000"
 
-N015 · And if two hundred and forty come? Then we are forty above the line. So much could still go wrong before we lose money. This is the margin of safety.
+N015 · And if two hundred and forty come? Then we are forty above the line. So many could still stay away before we lose money. This is the margin of safety. And each of these forty brings its whole contribution as profit.
 > 2 B: "MARGIN OF SAFETY = actual − break-even = 240 − 200 = 40"
 
 N016 · Now you. Another tent costs ninety thousand. Each account brings eight hundred and costs three hundred and fifty. How many accounts does it need to break even?
@@ -143,7 +143,7 @@ N038 · A division earns eighty crore before interest and tax. Tax takes a quart
 N039 · It works with five hundred crore. Half of it belongs to the owners, and they want fourteen per cent. The other half is borrowed at eight.
 > 6 B: "Capital ₹500 crore · half equity at 14% · half debt at 8%"
 
-N040 · But interest saves tax. Tax takes a quarter, so only three quarters of the eight count, which is six. Half of fourteen is seven, half of six is three. The money costs us ten per cent, on average. The books say WACC, the weighted average cost of capital.
+N040 · But interest saves tax, a quarter of it. So the loan really costs only six per cent. The owners' half costs fourteen, the borrowed half costs six. The average of fourteen and six is ten per cent. The books say WACC, the weighted average cost of capital.
 > 6 B: "Debt after tax: 8% × 0.75 = 6% · WACC = 7% + 3% = 10%"
 
 N041 · Ten per cent of five hundred is fifty. We earned sixty. Ten crore is truly new value, and this is called economic value added, or E-V-A.
@@ -158,7 +158,7 @@ N043 · Thirty less forty. Minus ten crore. A profit, and still value was destro
 
 ## Whom may you blame?
 
-N044 · Now see what happens when head office blames a branch. Harsha, they say, your costs have gone up. But it was head office that raised the software fee for all branches. Is that fair? No. You may ask a man only about what he can change himself. Responsibility accounting.
+N044 · Now see what happens when head office blames a branch. Harsha, they say, your costs have gone up. But it was head office that raised the software fee for all branches. Is that fair? No. You may hold a manager responsible only for what he can control himself. Responsibility accounting.
 > 7 C: "RESPONSIBILITY ACCOUNTING: judged only on what the manager can CONTROL"
 
 N045 · For this, you cut the bank into four kinds of centres. The kitchen of the training college only spends money. A cost centre, or expense centre.
@@ -191,14 +191,14 @@ N052 · Five marks from Birur, where the trains to Shivamogga turn off. Pramila 
 N053 · Each loan brings a thousand rupees and costs four hundred. Two hundred and thirty loans were given. Nagesh, who runs the van, says, we are swimming in profit.
 > 8 C: "Per loan: income ₹1,000 · variable cost ₹400 · loans this month: 230 · Nagesh runs the van"
 
-N054 · Question one. From how many loans does the van pay?
+N054 · Question one. With how many loans does the van break even?
 > 8 C: "1. Fixed ₹1,20,000 · per loan ₹1,000 − ₹400 → break-even?" · H: 11 s
 
 N055 · Six hundred remain of each. Two hundred loans.
 > 8 C: "1,20,000 ÷ 600 = 200"
 
 N056 · Question two. With two hundred and thirty loans, what is the margin of safety, and how much is the profit?
-> 8 C: "2. 230 loans → margin of safety? · profit?" · H: 12 s
+> 8 C: "2. 230 loans → margin of safety? · profit?" · H: 18 s
 
 N057 · Thirty loans. Thirty times six hundred, eighteen thousand rupees.
 > 8 C: "30 loans · ₹18,000"
@@ -227,8 +227,8 @@ N063 · The bludgeon approach.
 N064 · It is Saturday, half past one, and it smells of coriander. Five short ones while they fold the tent.
 > 9 S: a tent being folded
 
-N065 · One. Fixed cost is divided by what?
-> 9 C: "Q1. Break-even units = fixed cost ÷ ?" · H: 4 s
+N065 · One. You want the break-even point in units. Fixed cost is divided by what?
+> 9 C: "Q1. Break-even units = fixed cost ÷ ?" · H: 5 s
 
 N066 · By the contribution of one unit.
 > 9 C: "Contribution per unit"
