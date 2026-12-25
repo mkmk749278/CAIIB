@@ -1,6 +1,6 @@
 # A07b · "Interest on Deposits, and When the Money Goes Back" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A07 (Steps 2 and 3 of the plan)
+- Status: **c2 LOCKED (25 Dec 2026)** · 0 of 0 past questions (with A07) · last two fresh listeners 9/8/9/9 and 8/8/9/8 (clarity, flow, exam, keep watching)
 - Syllabus: A5.2 (interest on savings and term deposits, premature withdrawal, extra interest, TDS), A5.3 (brokerage), A5.7 (unauthorised debits, service charges, claims of deceased and missing customers).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Subbarao (again), Kumaraswamy (petrol pump), Fathima (nurse), Shanta (her father has died). Case: Palar Commercial Bank, Vellore: Ilango, Sundaram, Mala, Kannan.
@@ -194,7 +194,7 @@ N044 · And if he had given his O-T-P to a caller? Then the loss is his own, unt
 
 > 1 C: "Customer shared OTP / PIN: his loss until he reports · burden of proof on the bank"
 
-N045 · While she types, he thinks of all the other ways in which money leaves his account. And next month you take more for the message service, he says. We may, but we must tell you thirty days before. And if you do not like it, you may close the account within those thirty days, without paying any closing charges.
+N045 · A thief is one thing, says Kumaraswamy, but you take money from me too. Next month you raise the charge for the message service. We may, but we must tell you thirty days before. And if you do not like it, you may close the account within those thirty days, without paying any closing charges.
 
 > 1 C: "Change in service charges: 30 days' notice · exit free within 30 days"
 
@@ -324,7 +324,7 @@ N075 · No. Only its own appointed agents.
 
 > 1 C: "No brokerage"
 
-N076 · Five. A deposit was ready on the tenth, an ordinary Thursday, and lies there for two months. The deposit had five per cent, the savings account has three. Which rate for the two months?
+N076 · Five. A deposit matured on the tenth, an ordinary Thursday, and nobody came for it for two months. The deposit had five per cent, the savings account has three. Which rate for the two months?
 
 > 1 C: "5. Overdue two months: 5 % or 3 %?" · H: 6 s
 
