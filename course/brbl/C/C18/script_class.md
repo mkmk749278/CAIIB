@@ -21,7 +21,7 @@ N002 · If a firm can't pay anybody any more, it's no good if everybody pulls at
 
 ## In or out?
 
-N003 · First, who falls under it? Companies, certainly. And limited liability partnerships. People and ordinary partnership firms as well, but in a part of their own. And if a company's director has guaranteed for it with his own house, he's in too. What's he called?
+N003 · First, who falls under it? Companies, certainly. And limited liability partnerships. People and ordinary partnership firms as well, but in a part of their own. And if a company's director has stood guarantor for it with his own house, he's in too. What's he called?
 > 2 C: "IBC covers: COMPANIES · LLPs · individuals, partnership firms · and the ? of a company" · H: 6 s
 
 N004 · The personal guarantor. He was added in twenty eighteen.
@@ -45,7 +45,7 @@ N009 · The Reserve Bank, their regulator.
 
 ## Can't, or didn't
 
-N010 · Now the words. What does insolvent mean? The paper had four sentences to choose from. That one's poor? That one owes more than one has? Or that one can't pay when it's due?
+N010 · Now the words. What does insolvent mean? The paper had choices like these. That one's poor? That one owes more than one has? Or that one can't pay when it's due?
 > 3 C: "INSOLVENCY = ?" · H: 6 s
 
 N011 · That one can't pay what's due when it's due.
@@ -90,7 +90,7 @@ N022 · No. It's expressly left out.
 
 ## Two tables
 
-N023 · Now the most important thing of today. Imagine two tables in a room. At the first one sit those who gave money, so that time brings them something. With interest. What's this debt called?
+N023 · Now the most important thing of today. Imagine two tables in a room. At the first one sit those who gave money, so that time brings them something. In the law it's called the time value of money. With interest. What's this debt called?
 > 5 C: "Money lent for the TIME VALUE OF MONEY = ? DEBT" · H: 5 s
 
 N024 · Financial debt. Banks sit there, and holders of bonds. And somebody whom you wouldn't expect. They've paid in advance for a flat that isn't finished. Who are they?
@@ -117,7 +117,7 @@ N030 · Now a case from the paper. An employee's had no provident fund paid in f
 N031 · No. Provident fund, pension and gratuity are kept outside the pot. They don't belong to the firm.
 > 5 C: "✗ PROVIDENT, PENSION, GRATUITY funds stay OUTSIDE the estate"
 
-N032 · And a third kind stands by the wall and may later not vote. The director's brother, who'd lent the firm something. What's he?
+N032 · And a third kind stands by the wall and cannot vote later. The director's brother, who'd lent the firm something. What's he?
 > 5 C: "Director, partner, or their relative = ? PARTY" · H: 5 s
 
 N033 · A related party.
@@ -126,13 +126,10 @@ N033 · A related party.
 
 ## Two dates
 
-N034 · Somebody hands in the application on the third of the month. The tribunal accepts it on the seventeenth. Two dates, two names. The first one's the initiation date. And if three people hand something in, which one counts?
-> 6 C: "INITIATION DATE = filing · several applications → date of the ?" · H: 6 s
+N034 · Somebody hands in the application on the third of the month. That's the initiation date. If three people hand something in, the first one counts. The tribunal accepts it on the seventeenth, and this day is called the insolvency commencement date. From which of the two does the clock run?
+> 6 C: "INITIATION DATE = first filing, 3rd · INSOLVENCY COMMENCEMENT DATE = admission, 17th → clock starts ?" · H: 6 s
 
-N035 · The first one. That's been written into it since May twenty twenty-six. And the seventeenth, when the tribunal admits it?
-> 6 C: "FIRST application · admission = INSOLVENCY ? DATE" · H: 6 s
-
-N036 · The insolvency commencement date. From there, the clock runs.
+N036 · From the seventeenth, when the tribunal says yes.
 > 6 C: "INSOLVENCY COMMENCEMENT DATE = ADMISSION"
 
 N037 · And while it runs, the firm has to live. Somebody lends it fresh money for this. That's called interim finance. When everything's shared out later, does this lender stand at the front or at the back?
@@ -144,7 +141,7 @@ N038 · Right at the front, with the costs. Otherwise nobody would lend anything
 
 ## Case: Harihara Timber
 
-N039 · Five marks from Harihara. Harihara Timber Private Limited can't pay any more. Vimala's bank lent it three crore. It owes a forest contractor forty lakh for timber. The workers are waiting for fourteen lakh in wages. The State wants nine lakh tax. And six lakh for the provident fund weren't paid in. Fakruddin, a director, has guaranteed for the loan.
+N039 · Five marks from Harihara. Harihara Timber Private Limited can't pay any more. Vimala's bank lent it three crore. It owes a forest contractor forty lakh for timber. The workers are waiting for fourteen lakh in wages. The State wants nine lakh tax. And six lakh for the provident fund are missing. Fakruddin, a director, has stood guarantor for the loan.
 > 7 C: "Case · Harihara Timber Private Limited · bank ₹3 crore · timber ₹40 lakh · wages ₹14 lakh · tax ₹9 lakh · PROVIDENT FUND ₹6 lakh · Fakruddin: director, guarantor · Vimala"
 
 N040 · Question one. Which of these is financial debt?

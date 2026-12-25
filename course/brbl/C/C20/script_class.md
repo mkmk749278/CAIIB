@@ -12,7 +12,7 @@
 
 ## The letter with the counterfoil
 
-N001 · Shivappa writes it by hand. He's got beautiful writing, with long tails. To Golden Grain Exports. You owe me two crore ten lakh for rice, bill by bill, please pay. He sticks a stamp on it, has the counterfoil given to him at the post office, and puts it behind the clock at home. Ten days, he says to his wife.
+N001 · Shivappa writes it by hand. He's got beautiful writing, with long tails. To Golden Grain Exports. You owe me two crore ten lakh for rice, bill by bill, please pay. He sticks a stamp on it, collects the postal receipt at the post office, and keeps it behind the clock at home. Ten days, he says to his wife.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Not everybody comes through this door in the same way. The bank can knock at once. The supplier has to write first. And the firm itself can knock from the inside. So who may, from how much, and what must they bring along? In May twenty twenty-six, three things changed there.
@@ -21,11 +21,8 @@ N002 · Not everybody comes through this door in the same way. The bank can knoc
 
 ## One crore
 
-N003 · First the number. It's been asked eight times. In the text of the Act there's still one lakh, but that was raised. From what amount of default does the door open today?
-> 2 C: "MINIMUM DEFAULT for the CIRP = ₹ ?" · H: 5 s
-
-N004 · One crore. Since the twenty-fourth of March twenty twenty.
-> 2 C: "₹1 CRORE since 24 MARCH 2020 · old: ₹1 lakh"
+N003 · First the number. It's been asked eight times. In the text of the Act there's still one lakh, but that was raised. Since the twenty-fourth of March twenty twenty, the door only opens from one crore of default.
+> 2 C: "MINIMUM DEFAULT for the CIRP: ₹1 CRORE since 24 MARCH 2020 · old: ₹1 lakh"
 
 N005 · A bank's owed ninety lakh, and fifteen lakh interest on top. Does the interest count, and is it enough?
 > 2 C: "0.90 + 0.15 = ? crore · enough?" · H: 7 s
@@ -33,11 +30,11 @@ N005 · A bank's owed ninety lakh, and fifteen lakh interest on top. Does the in
 N006 · One crore five lakh. Yes, it counts.
 > 2 B: "₹1.05 crore ≥ 1 ✓ · principal + interest"
 
-N007 · For small firms there's an easier way of its own, the pre-packaged one. For that it's ten lakh. It gets a class of its own soon. So for the big door it's how much?
-> 2 C: "PRE-PACKAGED, MSME: ₹10 lakh · CIRP: ₹ ?" · H: 4 s
+N007 · For small firms there's an easier way of its own, the pre-packaged one. For that it's ten lakh. It gets a class of its own soon. A small firm owes thirty lakh. Through which of the two doors?
+> 2 C: "PRE-PACKAGED, MSME: ₹10 lakh · CIRP: ₹1 crore · small firm, ₹30 lakh → ?" · H: 6 s
 
-N008 · One crore.
-> 2 C: "₹1 CRORE"
+N008 · Only through the small one.
+> 2 C: "PRE-PACKAGED"
 
 
 ## Three who may
@@ -66,14 +63,11 @@ N014 · No. It goes straight to the tribunal. It brings two things along. The fi
 N015 · From the information utility, or another proof. And second, the name of somebody who's to run the firm for now.
 > 4 C: "INFORMATION UTILITY · 2 name of a proposed INTERIM RESOLUTION PROFESSIONAL"
 
-N016 · Then the tribunal has how many days to say yes or no?
-> 4 C: "ADMIT or REJECT within ? days" · H: 5 s
+N016 · Then the tribunal has fourteen days to say yes or no. And if a paper's missing, it doesn't throw it out right away. It gives seven days to put it right. The bank forgot a page, was told on the third, and brings it on the ninth. In time?
+> 4 C: "ADMIT or REJECT within 14 DAYS · defect: 7 DAYS to correct · told 3rd, brought 9th → ?" · H: 6 s
 
-N017 · Fourteen. And if a paper's missing? Then it doesn't throw it out right away, it gives a few days to put it right. How many?
-> 4 C: "14 DAYS · defect: ? days to correct" · H: 5 s
-
-N018 · Seven.
-> 4 C: "7 DAYS"
+N017 · Yes. Until the tenth.
+> 4 C: "✓"
 
 N019 · And now the first new thing of twenty twenty-six. The firm says, yes, I didn't pay, but I've got wonderful orders for next year. In the past, the tribunal could've been soft then. That was a judgment called Vidarbha. And today, if the default's been proved?
 > 4 C: "Default PROVED, but good prospects → since 26 MAY 2026 the NCLT ?" · H: 7 s
@@ -81,11 +75,8 @@ N019 · And now the first new thing of twenty twenty-six. The firm says, yes, I 
 N020 · It must admit it. Other reasons don't count any more.
 > 4 C: "MUST ADMIT · Vidarbha Industries ( 2022 ) reversed"
 
-N021 · And the people with the unfinished flats? They sit at the first table as well. But not one alone. There must be a hundred together, or ten per cent of all of them. Whichever's more, or less?
-> 4 C: "HOME BUYERS: 100 or 10%, whichever is ?" · H: 5 s
-
-N022 · Whichever's less. In a project with fifteen hundred buyers, a hundred twenty come together. Is that enough?
-> 4 C: "1,500 × 10% = ? · or 100 · 120 buyers → ?" · H: 10 s
+N021 · And the people with the unfinished flats? They sit at the first table as well. But not one alone. There must be a hundred together, or ten per cent of all of them, whichever's less. In a project with fifteen hundred buyers, a hundred twenty come together. Is that enough?
+> 4 C: "HOME BUYERS: 100 or 10%, whichever is LESS · 1,500 buyers, 120 come → ?" · H: 11 s
 
 N023 · Yes. Ten per cent would be a hundred fifty, a hundred's less. So a hundred is enough.
 > 4 B: "min ( 150, 100 ) = 100 ≤ 120 ✓"
@@ -111,26 +102,19 @@ N028 · And the other way round. If they'd complained in the spring already, wit
 N029 · It's rejected. Then he has to go to the ordinary court with it.
 > 5 C: "REJECTED"
 
-N030 · What does he put in the envelope? The bill. A statement on oath that nobody's reported a dispute to him. And if he has it, a paper from his bank. Must he have that one?
-> 5 C: "BANK CERTIFICATE of non-payment: compulsory?" · H: 5 s
+N030 · What does he put in the envelope? The bill. And a statement on oath that nobody's reported a dispute to him. A paper from his bank too, if he can get one. Must he name somebody who's to run the firm, like the bank must? He may, but he needn't. So which of these are a must?
+> 5 C: "Bill · AFFIDAVIT: no dispute · bank certificate · name of an INTERIM PROFESSIONAL → compulsory = ?" · H: 8 s
 
-N031 · No. Only if it's available.
-> 5 C: "✗ if available"
-
-N032 · And must he name somebody who's to run the firm, like the bank must?
-> 5 C: "Proposes an INTERIM RESOLUTION PROFESSIONAL: FINANCIAL creditor must · OPERATIONAL creditor ?" · H: 5 s
-
-N033 · He may. He doesn't have to.
-> 5 C: "MAY"
-
+N031 · The bill, and the statement on oath.
+> 5 C: "BILL · AFFIDAVIT · ✗ bank certificate: if available · ✗ professional: MAY"
 
 ## The firm knocks itself: section ten
 
-N034 · Sometimes the firm comes by itself. We can't go on. Its shareholders have to want it too. How many of them?
-> 6 C: "CORPORATE DEBTOR files: SPECIAL RESOLUTION = ? of the shareholders" · H: 5 s
+N034 · Sometimes the firm comes by itself. We can't go on. Its shareholders have to want it too, three quarters of them. Of a hundred votes, seventy say yes. Enough?
+> 6 C: "CORPORATE DEBTOR files: SPECIAL RESOLUTION, 3/4 · 70 of 100 → ?" · H: 5 s
 
-N035 · Three quarters.
-> 6 C: "3/4"
+N035 · No. Seventy-five.
+> 6 C: "✗ ≥ 75"
 
 N036 · And the second new thing. In earlier times, it could name straight away who'd run it then. Many named a good friend. And today?
 > 6 C: "Debtor proposes its own INTERIM PROFESSIONAL → since 26 MAY 2026 ?" · H: 6 s
@@ -141,7 +125,7 @@ N037 · It isn't allowed any more. The name comes from the Board.
 
 ## A closed window, and closed doors
 
-N038 · There's one year that's like a window that's been nailed up. When everything stood still because of the illness. Whoever didn't pay between the twenty-fifth of March twenty twenty and the twenty-fourth of March twenty twenty-one, can one still go after him with this Code today?
+N038 · There's one year that's like a window that's been nailed up. When everything stood still because of the illness. A firm didn't pay between the twenty-fifth of March twenty twenty and the twenty-fourth of March twenty twenty-one. Can you still go after it with this Code today?
 > 7 C: "Default 25 MARCH 2020 – 24 MARCH 2021 → CIRP today?" · H: 7 s
 
 N039 · No. Not today, and not later either. For these defaults, never. The Act really says ever.
@@ -153,11 +137,11 @@ N040 · And if it was before that, let's say in February twenty twenty?
 N041 · Then yes.
 > 7 C: "✓"
 
-N042 · And in the end, a few who mayn't knock at all. Section eleven. A firm that's in the middle of an insolvency itself, can't start a second one for itself. One that's only just come out of one has to wait. How many months?
-> 7 C: "s. 11: NOT entitled · finished a CIRP less than ? months ago" · H: 5 s
+N042 · And in the end, a few who aren't allowed to knock at all. Section eleven. A firm that's in the middle of an insolvency itself can't start a second one for itself. One that has only just come out of one has to wait twelve months. And a firm that already has an order to be wound up can't either. Somebody came out in January. May they knock again in October?
+> 7 C: "s. 11: NOT entitled · in a CIRP · finished one less than 12 MONTHS ago · LIQUIDATION order passed · out in January, October → ?" · H: 7 s
 
-N043 · Twelve. And whoever has an order to be wound up can't either.
-> 7 C: "12 MONTHS · LIQUIDATION order passed"
+N043 · No. Not before next January.
+> 7 C: "✗ 12 MONTHS"
 
 N044 · But one trick question. Golden Grain's in insolvency, and somebody owes Golden Grain three crore. May it start an insolvency against this other firm?
 > 7 C: "Firm in CIRP → may file against ANOTHER firm that owes it?" · H: 6 s

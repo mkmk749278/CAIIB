@@ -15,7 +15,7 @@
 N001 · The lift's at the end of the corridor. Beside it hangs a board. Appellate tribunal, second floor. Shivappa stands in front of it, with his thumb already on the button. How much does it cost, he asks. Savitri has her calculator in her hand, but she doesn't switch it on yet.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Whoever's not happy with an order can go one floor up. By when, with how much money, and what comes above that? The paper has asked about this forty-seven times. It's mostly only two numbers. So today they're going to sit.
+N002 · Whoever's not happy with an order can go one floor up. By when, with how much money, and what comes above that? The paper has asked about this forty-seven times. It's mostly only two numbers. So today we go slowly, until they stay with you.
 > 1 C: "APPEAL to the DRAT: by when · with how much money · what comes after"
 
 
@@ -24,10 +24,10 @@ N002 · Whoever's not happy with an order can go one floor up. By when, with how
 N003 · Who may go up? The borrower, the guarantor, the bank, or anybody else whom the order hurts. And by when? In the printed Act there still stands forty-five. It was changed in twenty sixteen. To how many days?
 > 2 C: "APPEAL to the DRAT within ? days ( old 45 )" · H: 6 s
 
-N004 · Thirty days. And from what day does one count, from the order, or from the day one gets it?
+N004 · Thirty days. And from which day do you count, from the day on the order, or from the day you get the copy?
 > 2 C: "30 DAYS · from the ORDER / from RECEIPT of the order?" · H: 5 s
 
-N005 · From the day on which one gets the copy. A guarantor gets it on the tenth of January. January has thirty-one days. What's his last day?
+N005 · From the day you get the copy. A guarantor gets it on the tenth of January. January has thirty-one days. What's his last day?
 > 2 C: "Received 10 January + 30 days = ?" · H: 10 s
 
 N006 · The ninth of February. Twenty-one days in January, and nine more.
@@ -93,26 +93,26 @@ N024 · No. It's a deposit. It isn't the price of the lift.
 
 ## Upstairs, and above it
 
-N025 · What can they do up there? They can leave the order as it is, they can change it, or they can throw it out. And by when should they be done?
-> 4 C: "DRAT: confirm · modify · set aside · aim to finish in ? months" · H: 5 s
+N025 · What can they do up there? They can leave the order as it is, they can change it, or they can throw it out. And they should try to be done in six months. Below, for the first room, it was a hundred eighty days. Which of the two is shorter?
+> 4 C: "DRAT: confirm · modify · set aside · aim: 6 MONTHS · DRT: 180 DAYS → shorter?" · H: 6 s
 
-N026 · In six months.
-> 4 C: "6 MONTHS"
+N026 · Neither. It's nearly the same time, only in other words. The exam likes to swap the words.
+> 4 C: "DRT: 180 DAYS · DRAT: 6 MONTHS"
 
 N027 · And above that? Many write the Supreme Court. Does the Act give an appeal from the second floor to the Supreme Court?
 > 4 C: "DRAT → appeal to the SUPREME COURT under this Act?" · H: 5 s
 
-N028 · No. After the appellate tribunal, there's no further appeal in this Act. That was a judgment in the paper, Anamika. But the Constitution leaves two doors open. The High Court, with a writ. And in the Supreme Court, one asks for special leave.
+N028 · No. After the appellate tribunal, there's no further appeal in this Act. The paper asked for the judgment on this, Anamika Chaurasia. But the Constitution leaves two doors open. The High Court, with a writ. And in the Supreme Court, one asks for special leave.
 > 4 C: "✗ no statutory appeal · HIGH COURT writ, Art. 226 / 227 · SUPREME COURT special leave, Art. 136 ( ANAMIKA )"
 
 
 ## How it's done here
 
-N029 · Imran's noticed something. In there, nobody wore a wig of words. It was almost as if one was sitting in an office. For the tribunal doesn't have to follow the thick book of the civil courts. What does it follow instead?
-> 5 C: "✗ bound by the CIVIL PROCEDURE CODE · guided by ?" · H: 6 s
+N029 · Imran's noticed something. In there, it was almost as if you were sitting in an office. For the tribunal doesn't have to follow the thick book of the civil courts, the Civil Procedure Code. It follows the principles of natural justice. Hear both sides, and don't judge your own case. Suppose the tribunal listens to the bank for an hour, and sends Shivappa home without a word. Is the order safe?
+> 5 C: "✗ bound by the CIVIL PROCEDURE CODE · guided by the PRINCIPLES OF NATURAL JUSTICE · one side not heard → ?" · H: 6 s
 
-N030 · The principles of natural justice. Hear both sides, and don't judge your own case.
-> 5 C: "PRINCIPLES OF NATURAL JUSTICE"
+N030 · No. One side wasn't heard.
+> 5 C: "✗ HEAR BOTH SIDES"
 
 N031 · But when it needs power, it has it. It can call witnesses, send for papers, and look at its own order once more. In that, it's like what?
 > 5 C: "Summon witnesses · call for documents · review its own order = powers of ?" · H: 5 s
@@ -123,11 +123,11 @@ N032 · Like a civil court. And whoever lies before it, is it as bad as lying in
 N033 · Yes. It counts as a judicial proceeding.
 > 5 C: "JUDICIAL PROCEEDING → punished as in a court"
 
-N034 · And must a bank send a lawyer? Savitri didn't. She went in herself. What's she called there?
-> 5 C: "Bank's own officer before the tribunal = ? OFFICER" · H: 5 s
+N034 · And must a bank send a lawyer? Savitri didn't. She went in herself. The bank may send one of its own officers, and there she's called the Presenting Officer. Now don't mix her up with the one behind the desk. What's the judge called?
+> 5 C: "Bank's own officer = PRESENTING OFFICER · the judge = ? OFFICER" · H: 5 s
 
-N035 · Presenting Officer. Shivappa could've spoken for himself as well, or he takes a lawyer.
-> 5 C: "PRESENTING OFFICER · the defendant: himself, or a lawyer"
+N035 · The Presiding Officer. Presenting brings the case, presiding decides it. Shivappa could've spoken for himself as well, or he takes a lawyer.
+> 5 C: "PRESENTING brings it · PRESIDING decides it · the defendant: himself, or a lawyer"
 
 N036 · And one last thing. How long after the loan went bad may a bank still come to the tribunal at all? The Limitation Act counts here too. For an ordinary loan, that's how many years?
 > 5 C: "LIMITATION for a money claim before the DRT = ? years" · H: 5 s

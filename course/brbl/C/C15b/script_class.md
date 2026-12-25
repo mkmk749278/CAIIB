@@ -15,7 +15,7 @@
 N001 · Eight lakh rupees. Shivappa's written it out neatly, with a stamp under it. For seven weeks, there was a lock on my gate that shouldn't have been there. In this time the rice of three farmers went mouldy. Savitri reads it twice. Imran would like to crawl under the table.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · May he do that? The bank wants money from him, and he wants some from the bank, in the same case? Today the second half of the way. The answer, the proof, what the tribunal can do to be sure that nothing disappears, and the paper that comes out at the end.
+N002 · May he do that? The bank wants money from him, and he wants some from the bank, in the same case? Today we go the second half of the way. The answer, the proof, what the tribunal can do to be sure that nothing disappears, and the paper that comes out at the end.
 > 1 C: "SET-OFF · COUNTER-CLAIM · proof · attachment · FINAL ORDER · CERTIFICATE"
 
 
@@ -24,20 +24,17 @@ N002 · May he do that? The bank wants money from him, and he wants some from th
 N003 · First a surprise. He admits something. Four crore I owe you, he writes, but not the forty lakh on top. Does the tribunal have to wait now until everything's cleared up?
 > 2 C: "Admits ₹4 crore of ₹4.40 crore → wait for the rest?" · H: 6 s
 
-N004 · No. For the part he's admitted, it can order at once. How many days does he have to pay it?
-> 2 C: "✗ order for the ADMITTED part → pay within ? days" · H: 5 s
+N004 · No. For the part he's admitted, it can order at once. He has thirty days to pay it. If he doesn't, there's a certificate for this part already. And what about the forty lakh?
+> 2 C: "✗ order for the ADMITTED part → pay in 30 DAYS, else RECOVERY CERTIFICATE · the other ₹40 lakh → ?" · H: 5 s
 
-N005 · Thirty. If he doesn't, then for this part there's a certificate already. And about the forty lakh, they go on arguing.
-> 2 C: "30 DAYS, else RECOVERY CERTIFICATE for that part"
+N005 · About those they go on arguing.
+> 2 C: "the rest: the case goes on"
 
 
 ## Two ways of asking back
 
-N006 · Now the eight lakh. There are two ways for a borrower to ask for money. Learn them as a pair. The first one's small and tidy. You owe me an exact sum, and I take it off mine. That's called set-off. When does he have to say it?
-> 3 C: "SET-OFF: an ASCERTAINED sum · claimed at ?" · H: 6 s
-
-N007 · At the first hearing. Unless the tribunal lets him do it later.
-> 3 C: "at the FIRST HEARING"
+N006 · Now the eight lakh. There are two ways for a borrower to ask for money. Learn them as a pair. The first one's small and tidy. You owe me an exact sum, and I take it off mine. That's called set-off. He has to say it at the first hearing, unless the tribunal lets him do it later.
+> 3 C: "SET-OFF: an ASCERTAINED sum · claimed at the FIRST HEARING"
 
 N008 · The second one's bigger. You did me harm, and I want damages for it, even if nobody knows yet how much. That's the counter-claim. Which of the two is Shivappa's sheet?
 > 3 C: "Damages for a wrong lock: SET-OFF / COUNTER-CLAIM?" · H: 7 s
@@ -60,11 +57,11 @@ N012 · Anybody can write anything. So here everything has to come with somethin
 N013 · An affidavit. That's a statement on oath.
 > 4 C: "AFFIDAVIT"
 
-N014 · And there's a day on which both sides say about each paper, this one's right, this one isn't. In how many hearings should it be over, if it goes as the law wishes?
-> 4 C: "s. 19(24): every effort to finish in ? hearings" · H: 5 s
+N014 · And there's a day on which both sides say about each paper, this one's right, this one isn't. If it goes as the law wishes, two hearings are enough.
+> 4 C: "s. 19(24): every effort to finish in 2 HEARINGS"
 
-N015 · Two. You remember the calendar. How many days should it take, from the application to the end?
-> 4 C: "2 HEARINGS · application decided within ? days" · H: 5 s
+N015 · And you remember the calendar. How many days should it take, from the application to the end?
+> 4 C: "application decided within ? days" · H: 5 s
 
 N016 · A hundred eighty days.
 > 4 C: "180 DAYS"
@@ -84,32 +81,29 @@ N019 · But it has to ask him first why it shouldn't do so. If it skips the step
 N020 · Nothing. It's void.
 > 5 C: "VOID"
 
-N021 · And if somebody has to look after the mill, so that it doesn't go to ruin? Then the tribunal can put a person in there. What's this person called? Only after the certificate, or before it too?
-> 5 C: "Person who looks after the property = ? · before the certificate?" · H: 7 s
+N021 · And if somebody has to look after the mill, so that it doesn't go to ruin? Then the tribunal can put a person in there, a receiver. And a commissioner, if somebody only has to count, or sell. The rice is going bad, and there's no certificate yet. Must the receiver wait for it?
+> 5 C: "RECEIVER looks after · COMMISSIONER counts or sells · no certificate yet → may the receiver come?" · H: 6 s
 
-N022 · A receiver. Before it, and after it as well. And a commissioner, if somebody only has to count, or sell.
-> 5 C: "RECEIVER: before or after · COMMISSIONER: inventory, sale"
+N022 · No. He can come before it, and after it as well.
+> 5 C: "✓ before or after"
 
-N023 · And whoever doesn't obey its orders? For how long can he go to civil prison?
-> 5 C: "Disobeys the tribunal → CIVIL PRISON up to ? months" · H: 5 s
+N023 · And whoever doesn't obey its orders? He can go to civil prison, for up to three months. May that happen without a word from him?
+> 5 C: "Disobeys the tribunal → CIVIL PRISON up to 3 MONTHS · without a hearing?" · H: 5 s
 
-N024 · For three months. And here too, he's heard first.
-> 5 C: "3 MONTHS, after a hearing"
+N024 · No. Here too, he's heard first.
+> 5 C: "✗ after a HEARING"
 
 
 ## Peace, or an order
 
-N025 · Until the last day, the two can also agree. They write it down, sign it, and the tribunal takes it into its records. Does one need an order then?
+N025 · Until the last day, the two can also agree. They write it down, sign it, and the tribunal takes it into its records. What does the tribunal still have to do?
 > 6 C: "COMPROMISE, written and signed → tribunal ?" · H: 5 s
 
 N026 · It records the agreement, and the case ends with it.
 > 6 C: "RECORDS it"
 
-N027 · Savitri would've liked that. But this time it doesn't come to it. After the last hearing, how many days does the Presiding Officer have for her order?
-> 6 C: "FINAL ORDER within ? days after the hearing ends" · H: 5 s
-
-N028 · Thirty. And then she reads it out. You're owed four crore forty, she says to Savitri. And you owe him eight lakh, for the lock. How much is left?
-> 6 C: "4.40 − 0.08 = ? crore" · H: 8 s
+N027 · Savitri would've liked that. But this time it doesn't come to it. After the last hearing, the Presiding Officer has thirty days for her order. And then she reads it out. You're owed four crore forty, she says to Savitri. And you owe him eight lakh, for the lock. How much is left?
+> 6 C: "FINAL ORDER within 30 DAYS after the hearing ends · 4.40 − 0.08 = ? crore" · H: 8 s
 
 N029 · Four crore thirty-two lakh. Imran writes it down, and underlines the eight.
 > 6 B: "₹4.32 crore"
@@ -123,11 +117,11 @@ N031 · Both sides.
 
 ## What the paper can do
 
-N032 · The certificate's only one sheet. But it can do a lot. With it, one goes to the Recovery Officer. And if one wants to have a company wound up, or a person declared insolvent, then this sheet counts as something. As what?
-> 7 C: "RECOVERY CERTIFICATE counts as ? for winding up or insolvency" · H: 6 s
+N032 · The certificate's only one sheet. But it can do a lot. The bank takes it to the Recovery Officer. And if it wants to have a company wound up, or a person declared insolvent, this sheet counts as a decree, that's the judgment of a court. So must the bank go to a civil court first, to have the debt proved?
+> 7 C: "RECOVERY CERTIFICATE = DECREE for winding up or insolvency · prove the debt again in a civil court?" · H: 6 s
 
-N033 · As a decree, a judgment of a court. And if there's also land in another tribunal's area, a copy goes there.
-> 7 C: "a DECREE of a court · land elsewhere: copy to that DRT"
+N033 · No. It's proved already. And if there's also land in another tribunal's area, a copy goes there.
+> 7 C: "✗ already a DECREE · land elsewhere: copy to that DRT"
 
 N034 · Suppose the mill's sold in the end. Three crore sixty lakh. The auction, the watchmen and the valuer cost eighteen lakh. Who's paid first?
 > 7 C: "Sale ₹3.60 crore · costs ₹0.18 crore → first paid = ?" · H: 5 s

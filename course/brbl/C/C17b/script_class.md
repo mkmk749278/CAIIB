@@ -15,7 +15,7 @@
 N001 · The answer from Golden Grain Exports takes nine days. In the meantime, the man with the sleeve protectors has attached the mill's old lorry, just to be on the safe side. Number two-eight-four, a green one. But that isn't mine, says Shivappa. It belongs to my cousin. And beside him, his cousin's standing, and he's cross.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · What does one do if the Recovery Officer's made a mistake? Where does one go, by when, and with how much? And then two more things that are often asked. What happens to old cases from before. And who comes first, if there isn't enough for everybody.
+N002 · What do you do if the Recovery Officer makes a mistake? Where do you go, by when, and with how much? And then two more things that are often asked. What happens to old cases from before. And who comes first, if there isn't enough for everybody.
 > 1 C: "AGAINST THE RECOVERY OFFICER · old cases · who comes FIRST"
 
 
@@ -33,13 +33,10 @@ N005 · Thirty. From the day on which the copy of the order was issued to him.
 N006 · He doesn't owe the bank anything. It's only his lorry. Does he have to put money down?
 > 2 C: "The COUSIN, a third person → deposit?" · H: 5 s
 
-N007 · Nothing. Only whoever owes the debt has to. If Shivappa himself had come, how much would it have been?
-> 2 C: "the DEBTOR himself → deposit = ? %" · H: 5 s
+N007 · Nothing. Only whoever owes the debt has to. If Shivappa himself had come, it would have been fifty per cent. And now the trap, it's right under your nose. Upstairs, they could make it less, down to a quarter. Here there isn't one word in the law about less. He begs for a quarter. What does he pay?
+> 2 C: "the DEBTOR himself: 50%, s. 30A · DRAT may go down to 25% · here he asks for 25% → ?" · H: 6 s
 
-N008 · Fifty per cent. And now the trap, it's right under your nose. Upstairs, they could make it less, a quarter. And here?
-> 2 C: "50% · can it be reduced here?" · H: 6 s
-
-N009 · No. Here it stays at fifty. There isn't one word in the law about less.
+N009 · Fifty. Here it can't be reduced.
 > 2 C: "✗ s. 30A: flat 50%, no reduction"
 
 N010 · Suppose three crore twenty-four lakh is still open, and he wants to appeal against the Recovery Officer. How much must he put down?
@@ -69,11 +66,11 @@ N016 · And what if there'd already been a judgment, and the appeal was running?
 N017 · No. Appeals stayed with their court.
 > 3 C: "✗ stayed with the court"
 
-N018 · And for old judgments that nobody had carried out, from before the year two thousand? With those, one could get something from the tribunal. What?
-> 3 C: "Old unexecuted DECREE, before the 2000 amendment → tribunal issues ?" · H: 6 s
+N018 · And for old judgments that nobody had carried out, from before the year two thousand? With those, a bank could go to the tribunal, and get a recovery certificate for them. And who fetches the money then?
+> 3 C: "Old unexecuted DECREE, before the 2000 amendment → RECOVERY CERTIFICATE → who collects?" · H: 5 s
 
-N019 · A recovery certificate. And then the man with the guava goes on with it.
-> 3 C: "RECOVERY CERTIFICATE"
+N019 · The man with the guava, the Recovery Officer.
+> 3 C: "RECOVERY OFFICER"
 
 
 ## Who comes first?
@@ -159,7 +156,7 @@ N042 · Then the insolvency code shares it out.
 N043 · The man's holding six papers out to be signed. Answer, then sign.
 > 7 S: a hand holding out six papers
 
-N044 · One. From the Recovery Officer, one appeals to?
+N044 · One. Against a Recovery Officer's order, you appeal to?
 > 7 C: "Q1. RECOVERY OFFICER → ?" · H: 4 s
 
 N045 · The tribunal, the D-R-T.
