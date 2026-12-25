@@ -389,7 +389,8 @@
     const { start, dur } = speakWindow(s);
     const p1 = prog(t, start, 0.24);
     const pArr = prog(t, start + Math.min(2.6, dur * 0.26), Math.min(2.4, dur * 0.32));
-    const p2 = prog(t, start + Math.min(5.2, dur * 0.52), 0.32);
+    const t2 = start + Math.min(5.2, dur * 0.52);
+    const p2 = prog(t, t2, 0.32);
     const hi2 = prog(t, start + Math.min(8.6, dur * 0.78), 0.35);
     const col = toneColor(s.tone);
     const ax1 = 468, ax2 = 812, ay = 310;
