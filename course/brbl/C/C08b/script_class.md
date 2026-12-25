@@ -21,8 +21,11 @@ N002 · How much money does it take to get such a sheet? This one number was ask
 
 ## The number
 
-N003 · What counts isn't the turnover, and not the loans. It's what belongs to the owners themselves, the net owned fund. In the Act itself there's still two crore. That's from another time. Then it was a hundred, then two hundred. Since the end of March twenty twenty-six, it's three hundred crore. Mister Damle had three hundred and ten on the first day, and now, after a bad year, two hundred and ninety. Is that all right?
-> 2 C: "ARC: NET OWNED FUND ≥ ₹300 CRORE ( old: 2 · 100 · 200 ) · start 310, today 290 → ?" · H: 7 s
+N003 · What counts isn't the turnover, and not the loans. It's what belongs to the owners themselves, the net owned fund. In the Act itself there's still two crore. That's from another time. Since the end of March twenty twenty-six, it's three hundred crore. A hundred and two hundred were steps on the way there.
+> 2 C: "ARC: NET OWNED FUND ≥ ₹300 CRORE since 31 March 2026 ( old: 2 · 100 · 200 )"
+
+N003a · Mister Damle had three hundred and ten on the first day. After a bad year, he has two hundred and ninety. Is that all right?
+> 2 C: "Start 310 · today 290 → ?" · H: 6 s
 
 N004 · No. Three hundred all the time, not only on the first day.
 > 2 C: "₹300 CRORE, on an ongoing basis"

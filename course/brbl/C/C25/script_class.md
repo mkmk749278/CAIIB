@@ -21,10 +21,10 @@ N002 · That's a Lok Adalat, a people's court. It's come forty-two times in the 
 
 ## Who puts up the tent
 
-N003 · Which law's behind it? It isn't the consumer law, and it isn't the arbitration law. It's about people getting help with the law even without money. What's it called?
-> 2 C: "LOK ADALATS under which Act? = ? SERVICES AUTHORITIES ACT, 1987" · H: 5 s
+N003 · Behind it there's a law about people getting help in court even without money. That's why it has its name, the Legal Services Authorities Act, nineteen eighty-seven. In the options you'll also find the consumer law and the arbitration law. Which of the three is about help for people without money?
+> 2 C: "LEGAL SERVICES AUTHORITIES ACT, 1987 / CONSUMER PROTECTION ACT / ARBITRATION ACT → LOK ADALAT?" · H: 5 s
 
-N004 · The Legal Services Authorities Act, nineteen eighty-seven.
+N004 · The Legal Services Authorities Act. The tent belongs to that one.
 > 2 C: "LEGAL SERVICES AUTHORITIES ACT, 1987, s. 19"
 
 N005 · Five may put up the tent. Two authorities, the one of the State and the one of the district. And three committees. At the Supreme Court, at the High Court. And the smallest one, where?
@@ -39,7 +39,7 @@ N007 · And now the paper mixes a wrong one in. The panchayat committee. The dis
 N008 · No. Neither of them.
 > 2 C: "✗ ✗"
 
-N009 · Who sits at the table? A judge, serving or retired. And others from the neighbourhood. For most tents, who says what kind of people these must be? The State Government, after it's asked the head judge of the High Court. And only for the tent of the Supreme Court it's who?
+N009 · Who sits at the table? A judge, serving or retired. And others from the neighbourhood. For most tents, who says what kind of people these must be? The State Government, after it's asked the head judge of the High Court. And for the tent of the Supreme Court, who decides?
 > 2 C: "Rules for the other members: STATE Government + CHIEF JUSTICE of the High Court · SUPREME COURT tent: ?" · H: 6 s
 
 N010 · The Central Government, with the Chief Justice of India.
@@ -60,16 +60,16 @@ N013 · And crimes? A bounced cheque is one that two people may settle between t
 N014 · Never. That doesn't come into the tent.
 > 3 C: "✗ no jurisdiction"
 
-N015 · How does a case get there? The two agree. Or only one of them wants it. Then what must be done with the other one first?
+N015 · How does a case get there? The two agree. Or only one of them wants it. Then what does the court owe the other one first?
 > 3 C: "Both agree → goes · only ONE asks → the other must first be ?" · H: 5 s
 
 N016 · Heard. A fair chance to say something about it.
 > 3 C: "HEARD"
 
-N017 · And now the question with the money, asked seven times. Up to what amount? For banks' loan cases, the Reserve Bank named a number in its guidelines. It's twenty lakh. Is this number in the Act?
-> 3 C: "₹20 LAKH: bank recovery cases, RBI guideline · in the Act?" · H: 6 s
+N017 · And now the question with the money, asked seven times. Up to what amount? The Act itself has no limit for an ordinary Lok Adalat. But for the loan cases of banks, the Reserve Bank named a number in its guidelines, twenty lakh. So now it depends on the question. A bank wants to bring a loan case. What do you tick?
+> 3 C: "ACT: NO LIMIT · RBI guideline for banks' loan cases: ₹20 LAKH · 'bank, loan case' → ?" · H: 6 s
 
-N018 · No. The Act has no limit for an ordinary Lok Adalat. So if the paper asks about banks and offers twenty lakh, take it. If it asks what the Act says?
+N018 · Twenty lakh. And if the paper asks for the limit by the Act?
 > 3 C: "Limit by the ACT = ?" · H: 5 s
 
 N019 · None.
@@ -81,7 +81,7 @@ N019 · None.
 N020 · At table seven, it goes like this. He says, my lawyer cost nine thousand, and all because of you. She says, because of me? The teacher pours out tea. In the end each of them pays half. How much does each one pay?
 > 4 C: "₹9,000 ÷ 2 = ?" · H: 5 s
 
-N021 · Four thousand five hundred. They sign, and that's called an award. Can the judge at the table force them to it, if they don't want to?
+N021 · Four thousand five hundred. They sign, and that's called an award. Can the judge at the table force them to settle, if they don't want to?
 > 4 C: "₹4,500 · AWARD by agreement · no agreement → may the ordinary Lok Adalat decide?" · H: 6 s
 
 N022 · No. In an ordinary Lok Adalat, there's only peace or nothing. And then, what happens to a case that came from a court?
@@ -105,7 +105,7 @@ N026 · As good as a judgment of a civil court. It binds both.
 N027 · And tomorrow the thread dealer's wife is angry with him, and he wants to appeal. To whom?
 > 5 C: "APPEAL against the award → ?" · H: 6 s
 
-N028 · To nobody. This has been asked twelve times. Not the High Court, not the D-R-A-T, nobody. After all, he agreed to it himself. Only a writ's still thinkable, if something went badly wrong.
+N028 · To nobody. This has been asked twelve times. Not the High Court, not the D-R-A-T, nobody. After all, he agreed to it himself. Only a writ petition is still possible, if something went badly wrong.
 > 5 C: "NO APPEAL, s. 21 · only a WRIT ( Articles 226, 227 )"
 
 N029 · And the money that he paid the court as a fee, when he sued?
@@ -120,23 +120,23 @@ N031 · These people have the rights of a civil court. They can call witnesses, 
 
 ## The tent that's always there
 
-N032 · Beside the tent there's a small house with a blue door. It's open the whole year. Permanent Lok Adalat. The name sounds nearly the same, and that's exactly why it's asked. It's for things that everybody needs. Buses and post, electricity and water, hospitals and insurance. And since a notification, one more. Which one?
+N032 · Beside the tent there's a small house with a blue door. It's open the whole year. Permanent Lok Adalat. The name sounds nearly the same, and that's exactly why it's asked. It's for public utility services, the things that everybody needs. Buses and post, electricity and water, hospitals and insurance. And since a notification, one more. Which one?
 > 6 C: "PERMANENT LOK ADALAT: PUBLIC UTILITY SERVICES: transport, post, power, water, hospital, insurance · and ?" · H: 6 s
 
 N033 · Banks.
 > 6 C: "BANKING"
 
-N034 · Three people sit there. The chairman's a district judge, or was one. And two who know about such services. If somebody's case is already in court, may he go to the blue door?
-> 6 C: "CHAIRMAN, district judge + 2 members · case already IN COURT → ?" · H: 5 s
+N034 · Three people sit there. The chairman's a district judge, or was one. And two who know about such services. You may only come here before you go to court. Whoever has once gone in can't go to a court with it any more. A man has a case at the civil court since last year, about his electricity bill. May he go to the blue door now?
+> 6 C: "3 members: DISTRICT JUDGE + 2 · only BEFORE a court case · case pending → ?" · H: 6 s
 
-N035 · No. Only before that. And whoever has once gone in, can't go to a court with it any more either.
+N035 · No. He's too late for it.
 > 6 C: "✗ only BEFORE going to any court"
 
-N036 · And here there's a limit in the law. In the Act it says ten lakh. It was raised. To how much?
-> 6 C: "Limit: Act ₹10 lakh → raised in 2015 to ₹ ?" · H: 5 s
+N036 · And here there's a limit in the law. In the Act it says ten lakh. In twenty fifteen it was raised to one crore. An insurance quarrel about eighty lakh, blue door or not?
+> 6 C: "PERMANENT LOK ADALAT: Act ₹10 lakh → since 2015 ₹1 CRORE · ₹80 lakh → ?" · H: 5 s
 
-N037 · One crore.
-> 6 C: "₹1 CRORE"
+N037 · Yes, it's below one crore.
+> 6 C: "✓ ≤ ₹1 CRORE"
 
 N038 · And now the greatest difference. They can't agree. The ordinary tent sends them home. And the house with the blue door?
 > 6 C: "No settlement: ORDINARY sends back · PERMANENT ?" · H: 6 s

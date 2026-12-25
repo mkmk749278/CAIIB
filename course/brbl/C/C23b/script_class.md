@@ -27,10 +27,10 @@ N003 · On the uppermost step stand those without whom nothing would've worked. 
 N004 · The costs of the process and of the liquidation.
 > 2 C: "1 PROCESS and LIQUIDATION COSTS"
 
-N005 · On the second one, two stand side by side. The one kind worked with their hands. They get their wages for a certain time before. How many months?
-> 2 C: "STEP 2: WORKMEN'S dues for ? months, and beside them ?" · H: 5 s
+N005 · On the second one, two stand side by side. First the workmen, those who worked with their hands. They get their wages for the last twenty-four months.
+> 2 C: "STEP 2: WORKMEN'S dues for 24 MONTHS, and beside them ?"
 
-N006 · Twenty-four. And beside them stand the banks that gave up their security. They share this step. What if the water isn't enough for both? Does the bank get everything first?
+N006 · And beside them stand the banks that gave up their security. They share this step. What if the water isn't enough for both? Does the bank get everything first?
 > 2 C: "24 MONTHS + SECURED CREDITORS who gave up the security · not enough → ?" · H: 6 s
 
 N007 · No. Both get the same share of what they're owed.
@@ -48,7 +48,7 @@ N009 · With fourteen. Only as much as the security was worth. The other twenty-
 N010 · On the third step stand the people from the office. They aren't workmen, they're the other employees. It's fewer months for them. How many?
 > 3 C: "STEP 3 = other EMPLOYEES: ? months" · H: 5 s
 
-N011 · Twelve. On the fourth, those who lent money without any security. The twenty-six crore stand here too.
+N011 · Twelve. On the fourth, those who lent money without any security. The bank's other twenty-six crore stand here too.
 > 3 C: "12 MONTHS · 4 UNSECURED FINANCIAL CREDITORS"
 
 N012 · And only now, on the fifth step, somebody comes who usually likes to be right at the front. Who?
@@ -60,12 +60,8 @@ N013 · The State, with its taxes. For the last two years. So does the tax stand
 N014 · After them. That's the favourite trap. And one that you know stands on the fifth step too. The bank that sold its warehouse by itself, and got too little.
 > 3 C: "AFTER · step 5 also: SHORTFALL of a bank that sold by itself"
 
-N015 · In an older judgment, the State had said, by our law we have a charge, so we belong on the second step. Is that still right?
-> 3 C: "State's CHARGE by law → step 2?" · H: 5 s
-
-N016 · No. Since May twenty twenty-six, that's settled. It stays on the fifth.
-> 3 C: "✗ Rainbow Papers ( 2022 ) overcome · step 5"
-
+N015 · In an older judgment, the State had said, by our law we have a charge, so we belong on the second step, beside the banks. People argued about it for years. Since May twenty twenty-six, that's settled. The State stays on the fifth.
+> 4 C: "Old: State with a charge = SECURED CREDITOR? · settled since 26 MAY 2026: STEP 5"
 
 ## The last three
 
@@ -78,7 +74,7 @@ N018 · Yes, there. Below him, there are only two more steps. The owners. First 
 N019 · The ordinary shareholders. The equity.
 > 4 C: "EQUITY SHAREHOLDERS"
 
-N020 · Now say all eight from the top. I'll give you the first letters. Costs. Workmen and secured. Then?
+N020 · Now say all eight from the top. I'll start. Costs. Workmen and secured. What comes after them?
 > 4 C: "1 COSTS · 2 WORKMEN + SECURED · 3 ? · 4 ? · 5 ? · 6 ? · 7 ? · 8 ?" · H: 18 s
 
 N021 · Employees. Unsecured lenders. Government. The rest. Preference. Equity.
@@ -99,10 +95,10 @@ N024 · There stand the workmen with two crore, and the banks with fourteen, the
 N025 · Nothing. Two and fourteen are sixteen. The third step's dry already.
 > 5 B: "16 − 16 = 0"
 
-N026 · How much does Shivappa get, on the sixth step?
-> 5 C: "Shivappa: ₹ ?" · H: 5 s
+N026 · The third step's dry. And Shivappa stands on the sixth.
+> 5 C: "Shivappa: ₹ ?"
 
-N027 · Nothing at all. He's quiet for a while. Then he says, at least now I know why. Nobody'd ever told me that before.
+N027 · Not one rupee. He is quiet for a while. Then he says, at least now I know why. Nobody ever told me that before.
 > 5 C: "₹0"
 
 N028 · If you deliver to a firm on credit, you're standing on the sixth step. That's why you ask for payment in advance, or for a guarantee from a bank. It isn't unfriendly.
@@ -114,43 +110,40 @@ N028 · If you deliver to a firm on credit, you're standing on the sixth step. T
 N029 · If everything's been sold and shared out, the firm's still there on paper. The tribunal has to end it. What's this last order called?
 > 6 C: "All assets sold → order of ?" · H: 5 s
 
-N030 · Dissolution. The order goes to the Registrar of Companies. Within how many days?
-> 6 C: "DISSOLUTION · copy to the REGISTRAR within ? days" · H: 5 s
+N030 · Dissolution. The order goes to the Registrar of Companies within seven days, and then the name's taken out of the register.
+> 6 C: "DISSOLUTION · copy to the REGISTRAR within 7 DAYS"
 
-N031 · Seven.
-> 6 C: "7 DAYS"
+N032 · Before we take the calculator again, two short points from the syllabus. In old books there's a fast track. Ninety days for small companies, forty-five more at most. It's been gone since the twenty-sixth of May twenty twenty-six.
+> 6 C: "FAST TRACK process, 90 + 45 days: ✗ omitted 26 MAY 2026"
 
-N032 · Now a word about a road that's been closed. In old books there's a fast track. Ninety days for small companies, forty-five more at most. If the question is, does it still exist?
-> 6 C: "FAST TRACK process, 90 + 45 days → today ?" · H: 5 s
+N033 · Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. But it's only on paper. The Government hasn't switched it on yet. So if a lender comes today, may he use the fast track, the new one, or neither?
+> 6 C: "New CREDITOR-INITIATED process: 150 + 45 days · enacted, not notified → usable today: old / new / neither?" · H: 7 s
 
-N033 · No. It's been gone since the twenty-sixth of May twenty twenty-six. Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. Is it in force already?
-> 6 C: "✗ omitted 26 MAY 2026 · new CREDITOR-INITIATED process: 150 + 45 days → in force at 31 December 2026?" · H: 6 s
-
-N034 · Not yet.
-> 6 C: "✗ enacted, not notified"
+N034 · Neither.
+> 6 C: "✗ ✗ at 31 December 2026"
 
 
 ## Closing the shop with paid bills
 
-N035 · Somebody can also close his firm without being broke. He's old, his children live in Pune, and all the bills are paid. That's called voluntary liquidation. What mustn't have happened there?
+N035 · And the second point. Somebody can also close his firm without being broke. He's old, his children live in Pune, and all the bills are paid. That's called voluntary liquidation. What mustn't have happened there?
 > 7 C: "VOLUNTARY LIQUIDATION only if there was no ?" · H: 5 s
 
-N036 · A default. The directors declare that the firm can pay everybody. How many of them must sign that?
-> 7 C: "no DEFAULT · DECLARATION OF SOLVENCY by ? of the directors" · H: 5 s
+N036 · A default. Most of the directors declare that the firm can pay everybody. Within four weeks, the shareholders decide it with a special resolution. And if there are still debts, the creditors must agree too, two thirds of them by value, within seven days.
+> 7 C: "no DEFAULT · DECLARATION OF SOLVENCY by the MAJORITY of directors · special resolution within 4 WEEKS · CREDITORS 2/3 by value, within 7 DAYS"
 
-N037 · The majority. Within four weeks, the shareholders decide it with a special resolution. And if there are still debts, the creditors must agree too, by value. This was asked. What share of them must agree?
-> 7 C: "MAJORITY · special resolution within 4 WEEKS · CREDITORS: ? by value" · H: 6 s
+N037 · He still owes three people. One gets sixty thousand, two get twenty thousand each. Only the first one says yes. Is that two thirds?
+> 7 C: "60 of 100 thousand by value → 2/3?" · H: 8 s
 
-N038 · Two thirds. And within seven days.
-> 7 C: "2/3 by value, within 7 DAYS"
+N038 · No. Sixty per cent isn't enough. It takes nearly sixty-seven.
+> 7 B: "60% < 66.67% ✗"
 
-N039 · Then the Registrar and the Board are told, again within seven days. Since May, the whole thing must be done in how long at most?
-> 7 C: "REGISTRAR and IBBI told in 7 DAYS · finished within ?" · H: 5 s
+N039 · Then the Registrar and the Board are told, again within seven days. Since May twenty twenty-six, the whole thing must be done within one year. And they can change their mind now, and stop it, with the same majorities.
+> 7 C: "REGISTRAR and IBBI told in 7 DAYS · finished within 1 YEAR · may be stopped by the same majorities"
 
-N040 · One year. And they can change their mind now, with the same majorities. At the end there's the dissolution here too. But for taking the order to the Registrar, there's more time than before. Not seven days, but?
-> 7 C: "1 YEAR · dissolution order to the REGISTRAR: ? days" · H: 5 s
+N040 · At the end there's the dissolution here too. For taking this order to the Registrar, there are fourteen days here. And in the other liquidation, the one of Golden Grain?
+> 7 C: "Dissolution order to the REGISTRAR: voluntary 14 DAYS · ordinary ?" · H: 5 s
 
-N041 · Fourteen.
+N041 · Seven.
 > 7 C: "14 DAYS"
 
 

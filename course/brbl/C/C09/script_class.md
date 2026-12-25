@@ -96,8 +96,11 @@ N026 · Sixty-two. That's enough. The other scheme doesn't matter.
 
 ## Seven ways
 
-N027 · Now to the mill. You said there are seven ways, says Imran, and only one hurts. Mister Damle lays seven sugar packets in a row. Four are gentle. He gives him more time, that's rescheduling. He agrees with him on a smaller sum, that's settlement. He leases the business to somebody, or sells it. And in the fourth, the mill can't pay a part of the debt, but it has something else to give, a part of itself. What does the debt turn into?
-> 5 C: "1 RESCHEDULE · 2 SETTLE · 3 SELL or LEASE the business · 4 debt → ?" · H: 6 s
+N027 · Now to the mill. You said there are seven ways, says Imran, and only one hurts. Mister Damle lays seven sugar packets in a row. Four are gentle. He gives him more time, that's rescheduling. He agrees with him on a smaller sum, that's settlement. He leases the business to somebody, or sells it.
+> 5 C: "1 RESCHEDULE · 2 SETTLE · 3 SELL or LEASE the business"
+
+N027a · And in the fourth, the mill can't pay a part of the debt, but it can give a part of itself. What does the debt turn into?
+> 5 C: "4 debt → ?" · H: 6 s
 
 N028 · Shares. Then the mill partly belongs to him, and he earns along with it. This came in twenty thirteen, and it also counts for the time before that.
 > 5 C: "4 debt → SHARES ( added 2013, valid from the start )"

@@ -45,8 +45,11 @@ N009 · So one of the upper ones looks after several of the lower ones.
 
 ## Who may sit there?
 
-N010 · You hear the train wheels, and Imran goes on asking. Can somebody like you get there, somebody from a bank? No, says Savitri. For the lower chair, the Act wants somebody who's a District Judge, was one, or could be one. For the upper chair, one step higher. So what kind of judge is that?
-> 3 C: "PRESIDING OFFICER: is, was or could be a DISTRICT JUDGE · CHAIRPERSON: ? JUDGE" · H: 6 s
+N010 · You hear the train wheels, and Imran goes on asking. Can somebody like you get there, somebody from a bank? No, says Savitri. For the lower chair, the Act wants somebody who's a District Judge, or was one, or could be one.
+> 3 C: "PRESIDING OFFICER: is, was or could be a DISTRICT JUDGE"
+
+N010a · For the upper chair, it's one step higher. So what kind of judge is that?
+> 3 C: "CHAIRPERSON: ? JUDGE" · H: 5 s
 
 N012 · A High Court Judge. But there are two other ways up there. Three years in the first grade of the Indian Legal Service. Or three years in the lower chair. Riyaz was a Presiding Officer for two years. May he go up?
 > 3 C: "HIGH COURT JUDGE · or INDIAN LEGAL SERVICE, GRADE I, 3 years · or PRESIDING OFFICER for 3 years · only 2 years → ?" · H: 6 s

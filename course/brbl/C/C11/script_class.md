@@ -35,8 +35,11 @@ N006 · The second old amount was for a reconstruction company that didn't obey 
 
 ## One crore or double
 
-N008 · And this is the new one, it's been asked seven times. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about, whichever is higher. And if it doesn't stop, up to one lakh a day comes on top, for each day after the first.
-> 3 C: "s. 30A: up to ₹1 CRORE or 2 × the amount, whichever is HIGHER · + up to ₹1 LAKH a day AFTER the first day"
+N008 · And this is the new one, it's been asked seven times. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about, whichever is higher.
+> 3 C: "s. 30A: up to ₹1 CRORE or 2 × the amount, whichever is HIGHER"
+
+N008a · And if it doesn't stop, up to one lakh a day comes on top, for each day after the first.
+> 3 C: "+ up to ₹1 LAKH a day AFTER the first day"
 
 N010 · Let's work it out. A company had wrong books, and it was about sixty-five lakh. It went on for twelve days. First the double. How much is it?
 > 3 C: "Amount ₹65 lakh, 12 days · 2 × 65 = ? · more than 100?" · H: 8 s
