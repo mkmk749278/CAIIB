@@ -33,7 +33,7 @@ N005 · So how many parties are there? This question came sixteen times without 
 N006 · Two. If somewhere it says three, it's wrong.
 > 2 C: "2 · ✗ not 3"
 
-N007 · And the section? A hundred twenty-four. The one after it says what the protected one may ask for.
+N007 · And the section? A hundred twenty-four. The one after it, a hundred twenty-five, says what the protected one may ask for.
 > 2 C: "SECTION 124: definition · SECTION 125: rights of the holder"
 
 N008 · Where does the loss come from, in the Act? From the promiser himself, or from what some other person does.
@@ -102,7 +102,7 @@ N026 · The case is called Gajanan Moreshwar against Moreshwar Madan. So the lis
 N027 · And if somebody only threatens, I'm going to sue you one day?
 > 4 C: "only a VAGUE threat → claim now?" · H: 4 s
 
-N028 · Not yet. It has to be certain.
+N028 · Not yet. A threat alone is only talk.
 > 4 C: "✗ must be certain"
 
 N029 · When does the liability of the indemnifier begin, then? When he's signed? When the loss is certain? Or when the money's gone?
@@ -111,11 +111,11 @@ N029 · When does the liability of the indemnifier begin, then? When he's signed
 N030 · When it's certain.
 > 4 C: "when it becomes CERTAIN"
 
-N031 · From then on, how long does the bank have to go to court? The general period, because there isn't one of its own.
-> 4 C: "time to SUE: general rule = ? YEARS" · H: 3 s
+N031 · From then on, the general period runs, because there isn't one of its own, three years. The liability was certain in March twenty twenty-four. Until when can the bank go to court?
+> 4 C: "time to SUE: general rule, 3 YEARS · certain in March 2024 → until ?" · H: 5 s
 
-N032 · Three years.
-> 4 C: "3 YEARS ( Limitation Act, article 113 )"
+N032 · Until March twenty twenty-seven.
+> 4 C: "MARCH 2027 ( Limitation Act, article 113 )"
 
 
 ## The shop that burns
@@ -156,7 +156,7 @@ N043 · The company may get out. There it's utmost good faith.
 
 ## Promises nobody spoke
 
-N044 · And sometimes it's there although nobody said a word. A father pays the bank, because his son hasn't. What may he ask of his son?
+N044 · And sometimes an indemnity is there although nobody said a word. A father pays the bank, because his son hasn't. What may he ask of his son?
 > 6 C: "father pays as GUARANTOR → may ask of his son ?" · H: 4 s
 
 N045 · That he gives it back. The son's promised it, by law, silently.
@@ -174,7 +174,7 @@ N048 · And if she'd told him, go and beat up the man from Gubbi?
 N049 · Then no promise in the world would count.
 > 6 C: "✗ no indemnity for a CRIME"
 
-N050 · Because an indemnity's an ordinary contract. Free will, able people, a lawful aim. If one of these is missing, the bond's paper.
+N050 · Because an indemnity's an ordinary contract. Free will, able people, a lawful aim. If one of these is missing, the bond's only waste paper.
 > 6 C: "must be a VALID CONTRACT: free consent, competent, lawful object"
 
 

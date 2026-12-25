@@ -27,10 +27,10 @@ N003 · Mr. Sadashiva asks across the table, who promised what to whom, and for 
 N004 · You can't promise that you won't go to court, we had that last time. So you can't write either, after a week your right's gone. That'd be void.
 > 2 C: "no agreement may cut short a person's RIGHT to claim ( section 28 ) → void"
 
-N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short. How long must it be at least?
-> 2 C: "EXCEPTION for BANK guarantees: right may end after a fixed period, not less than ?" · H: 4 s
+N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short, one year at least. A bank writes, claims within six months. Does that count?
+> 2 C: "EXCEPTION for BANK guarantees: right may end after a fixed period, not less than 1 YEAR · 6 months → ?" · H: 4 s
 
-N006 · One year.
+N006 · No. One year is the least.
 > 2 C: "≥ 1 YEAR"
 
 N007 · So is the draft with six months all right?
@@ -51,10 +51,10 @@ N011 · Is that only for the large State banks? No. For co-operative banks and r
 
 ## If the lorry arrives
 
-N012 · A guarantee only wakes up when something happens. If she doesn't deliver, the bank pays. Such a contract hangs on something that nobody knows yet.
+N012 · A guarantee only wakes up when something happens. If she doesn't deliver, the bank pays. Such a contract hangs on something that nobody knows yet. That's a contingent contract.
 > 3 C: ""IF she doesn't deliver, the bank pays" = depends on an UNCERTAIN event"
 
-N013 · Insurance is like that, too. In the exam it says, a contract to do something, or not to do it, if a certain event happens or doesn't happen. What's it called?
+N013 · Insurance is like that, too. In the exam it says, a contract to do something, or not to do it, if a certain event happens or doesn't happen. What's the word for it?
 > 3 C: "contract that depends on a collateral event happening or not = ?" · H: 4 s
 
 N014 · Contingent contract.
@@ -174,7 +174,7 @@ N048 · No. His heirs step into his place, with what he's left them.
 
 ## Two loose papers
 
-N049 · And now two papers that lay on Priyanka's desk that morning, and both came in the exam. The first. A mill insures the life of its best engineer. If he dies, who gets the money? His widow, or the mill?
+N049 · And now two papers that lay on Priyanka's desk that morning, and both came in the exam. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
 > 7 C: "KEYMAN INSURANCE: the firm insures its key person → money goes to ?" · H: 5 s
 
 N050 · The mill. It took out the policy, it pays the premium, and it gets the money. And it has to pay tax on it, too.

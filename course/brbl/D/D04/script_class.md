@@ -30,7 +30,7 @@ N004 · Draw a triangle. At the top's the bank. It's given the money, it's the c
 N005 · Surety. In the bank you also say guarantor.
 > 2 C: "SURETY ( guarantor )"
 
-N006 · A gives B a loan, and C stands behind it. Who's who?
+N006 · Section a hundred twenty-six. A gives B a loan, and C stands behind it. Who's who?
 > 2 C: "A lends to B, C guarantees → A = ? · B = ? · C = ?" · H: 6 s
 
 N007 · Creditor, debtor, surety.
@@ -99,7 +99,7 @@ N026 · The guarantee falls. It needn't tell every little thing, but that it mus
 N027 · And if Manjunath was only seventeen? The loan to him's void, that you know. And Raghu, who's of age and signed for it?
 > 3 C: "debtor is a MINOR → surety free?" · H: 5 s
 
-N028 · One High Court held, no. The grown-up made his own promise, and he has to keep it.
+N028 · One High Court held that he isn't free. The grown-up made his own promise, and he has to keep it.
 > 3 C: "one High Court ( KASHIBA v. SHRIPAT ): the adult surety is still LIABLE on his own promise"
 
 N029 · But if the debt itself's forbidden, for example for tiger skins?
@@ -141,10 +141,10 @@ N039 · Mr. A stands for a company, up to thirty lakh, he writes. The company ow
 N040 · Thirty.
 > 4 C: "₹30 LAKH"
 
-N041 · And if this company's a special kind, one that's limited by guarantee, and it's wound up? When can you come to him? The exam's answer was, as soon as it goes into liquidation.
+N041 · And if this company's a special kind, one that's limited by guarantee? Its members have promised a sum. Can the creditors come to him while it's still running, or only when it's wound up?
 > 4 C: "member of a COMPANY LIMITED BY GUARANTEE → called when ?" · H: 5 s
 
-N042 · When it's wound up. As long as it lives, he pays nothing.
+N042 · Only when it's wound up, when it goes into liquidation. As long as it lives, he pays nothing.
 > 4 C: "on WINDING UP ( liquidation )"
 
 

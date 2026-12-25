@@ -102,7 +102,7 @@ N027 · And now you calculate why so many look sadly at such shares. In the box 
 N028 · Seven dollars sixty. And you paid ten.
 > 3 B: "190 ÷ 25 = 7.60"
 
-N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten for the lawyers stay the same, and so do the sponsor's five million shares.
+N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten for the lawyers stay the same, and so do the sponsor's five million shares. What's behind each share now?
 > 3 B: "80% redeem: ( 40 − 10 ) ÷ ( 4 + 5 ) = ?" · H: 11 s
 
 N030 · Three dollars thirty-three. Whoever stayed has a third of his money left behind his share.
@@ -132,7 +132,7 @@ N036 · Late, when the firm's known. The forward purchase is early, and blind.
 N037 · And if you go to one of the public and say, please don't take your money out, I'll give you some of my shares for it? That exists, too. A non-redemption agreement.
 > 4 C: "holder promises NOT to redeem, gets something for it = NON-REDEMPTION AGREEMENT"
 
-N038 · A fund signs on the day of the listing. A fund signs three weeks before the merger. A fund promises to stay.
+N038 · A fund signs on the day of the listing. A fund signs three weeks before the merger. A fund promises to stay. Give me the three names.
 > 4 C: "on IPO day = ? · just before the merger = ? · promises to stay = ?" · H: 7 s
 
 N039 · Forward purchase, PIPE, non-redemption.
@@ -156,7 +156,7 @@ N043 · In the exam the printed answer was, investors may sell before the listin
 N044 · Both wrong. It's an option to sell more, so that the price stays calm.
 > 5 C: "✗ ✗ · an OVER-ALLOTMENT option for STABILISATION"
 
-N045 · The second file says what may happen with the box. The third is about the tickets, with the eleven fifty.
+N045 · The second file, the trust agreement, says what may happen with the box. The third is about the tickets, with the eleven fifty.
 > 5 C: "2 TRUST AGREEMENT: the locked box · 3 WARRANT AGREEMENT: price, dates"
 
 N046 · The fourth's a letter. In it the sponsor and his people promise three things. We vote yes. We take nothing out of the box. And we don't sell for a year.

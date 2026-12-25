@@ -18,7 +18,7 @@ N001 · The miller's nodded, and rolled the fifty sacks into his shed. Nagaveni'
 N002 · Hers, of course. Or his, because they're standing in his shed?
 > 1 S: fifty sacks in a mill shed, a woman stopping on the road
 
-N003 · Mr. Sadashiva asks his question. Who promised what to whom? You gave him the sacks so that he presses them, and he's promised to give you back the oil. The law calls that bailment, and it was asked more than fifty times. Whoever understands the sacks understands the locker in your bank, too.
+N003 · Mr. Sadashiva asks his question. Who promised what to whom? You gave him the sacks so that he presses them, and he's promised to give you back the oil. The law calls that bailment, section a hundred forty-eight, and it was asked more than fifty times. Whoever understands the sacks understands the locker in your bank, too.
 > 1 C: "BAILMENT: who OWNS, who HOLDS? · CARE · used WRONGLY · MIXED up"
 
 
@@ -165,7 +165,7 @@ N045 · That doesn't help it. It's the horse in Khandala. Ten lakh.
 N046 · And if it had written, we've moved it, and we're insured?
 > 6 C: "only INFORMED him, insured it → free?" · H: 4 s
 
-N047 · Not either. To inform isn't to ask.
+N047 · That doesn't help either. To inform isn't to ask.
 > 6 C: "✗ informing is not CONSENT"
 
 
@@ -201,7 +201,7 @@ N056 · Shares. He pays the sorting. He pays everything.
 
 ## Silk in Mysuru
 
-N057 · A case, five marks. In Mysuru, Bhargavi gives Shankar two hundred reels of silk, to have them dyed. He's to leave them in his dyeing shop. He takes forty of them to his brother's in Nanjangud, because there's more room. There it rains in.
+N057 · A case, five marks. In Mysuru, Bhargavi gives Shankar two hundred reels of silk, to have them dyed. He's to leave them in his dyeing shop. He takes forty of them to his brother's in Nanjangud, because there's more room. There the roof leaks, and the rain comes in.
 > 8 C: "MYSURU: BHARGAVI gives 200 reels of SILK for dyeing · agreed: SHANKAR's own shop · he takes 40 to his brother's → rain damage"
 
 N058 · One. Who's the owner of the reels while he's dyeing?

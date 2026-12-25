@@ -63,7 +63,7 @@ N014 · The second way. The bank writes to Manjunath, you're free, we don't want
 N015 · He's free as well. If there's no debt any more, nobody has to stand behind it.
 > 3 C: "✓ DISCHARGED ( section 134 )"
 
-N016 · But if Manjunath goes bankrupt, and a court frees him from his debts? Then it wasn't the bank. It was the law.
+N016 · But if Manjunath goes bankrupt, and a court frees him from his debts? Then it wasn't the bank. It was the law. Is Raghu free?
 > 3 C: "debtor freed by LAW: INSOLVENCY → surety free?" · H: 6 s
 
 N017 · No. That's exactly what a surety's for.
@@ -174,7 +174,7 @@ N048 · Yes. That one came first.
 
 ## Said wrong, or not said
 
-N049 · And finally, a guarantee can be ill from the beginning. The bank says to Raghu, the shop's running splendidly. It knows that it isn't true.
+N049 · And finally, a guarantee can be invalid from the beginning. The bank says to Raghu, the shop's running splendidly. It knows that it isn't true.
 > 7 C: "bank MISREPRESENTS an important fact → guarantee?" · H: 4 s
 
 N050 · It doesn't count. Nor if the bank keeps quiet about something important.
