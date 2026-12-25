@@ -1,6 +1,6 @@
 # A13 · "Nine Hundred Letters: Recruitment and Selection" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/9/9/9; r2 Gemini 3 8/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 8 / 9 / 9 · Gemini 1 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: A4.7, A4.8 — Recruitment and selection.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Savita, Shilpa); see `story_A.md`. Case: Hiranyakeshi Commercial Bank, Nipani (Leela, Yusuf).
@@ -23,7 +23,7 @@ N003 · These are two different jobs, and you should hold them apart today. Firs
 
 ## Come in, all of you
 
-N004 · Recruitment opens the door wide. You look for people, you make them curious, and you want them to write. The more good ones, the better. So it is called a positive process.
+N004 · Recruitment opens the door wide. You look for good people, you make them interested in the job, and you want them to apply. The more good ones, the better. So it is called a positive process.
 > 2 C: "RECRUITMENT: searching for candidates and stimulating them to APPLY · POSITIVE process: makes the pool larger"
 
 N005 · Selection does the opposite. It says no, and again no, until only the right one is left. So it is called negative. That does not mean that it is bad. It only takes away.
@@ -35,7 +35,7 @@ N006 · In nearly every paper there is a question on just this. A big bank opens
 N007 · Recruitment, and it is positive.
 > 2 C: "Recruitment · positive"
 
-N008 · But before you open the door, you ask, which door? Where are such people at all? Has this road been good for others? Then you choose one or two roads, and only then you invite.
+N008 · But before you invite anybody, you plan. Where are such people at all? Which source has worked well before? Then you choose one or two roads, and only then you invite.
 > 2 C: "4 activities: 1. identify the SOURCES → 2. assess their VALIDITY → 3. CHOOSE suitable ones → 4. INVITE applications"
 
 N009 · Harsha did only the last one. Now he sits in front of nine hundred letters, and two hundred of them are from people who want to be drivers.
@@ -83,7 +83,7 @@ N020 · And there is the man who brings twenty workers in a van, the labour cont
 N021 · For higher chairs there are agencies and consultants, all over the country. They take money for it. How they take it is asked in every second paper. We come to that in a moment.
 > 4 C: "PLACEMENT AGENCIES, MANAGEMENT CONSULTANTS: fee · middle and top level"
 
-N022 · From outside you get new ideas and a big choice. But it is slow, and it is expensive. And your own people make a face, because they had hoped for the chair themselves.
+N022 · From outside you get new ideas and a big choice. But it is slow, and it is expensive. And your own people lose heart, because they had hoped for the post themselves.
 > 4 C: "External: + fresh talent, wider choice, competition · − existing staff unhappy, long, costly"
 
 N023 · A branch gives the chair of the head cashier to its best teller. Which kind of recruitment is it? And transfer or promotion?
@@ -185,7 +185,7 @@ N052 · Interview, decision, doctor, offer.
 
 ## Two days in a hotel
 
-N053 · For a new branch manager an interview is not enough. So one invites eight of them for two days. They get a basket full of letters, and must say what comes first. They discuss, and they play an angry customer. This is called an assessment centre.
+N053 · For a new branch manager an interview is not enough. So the bank invites eight candidates for two days. They get a basket full of letters, and must say what comes first. They discuss, and they play an angry customer. This is called an assessment centre.
 > 7 C: "ASSESSMENT CENTRE: in-basket exercise, group discussion, role play … · for SUPERVISORS and MANAGERS"
 
 N054 · Who watches them? Not one person, but several, and they are trained for it. That is the sentence where the paper sets the trap. If it says, one assessor, it is wrong.
@@ -212,7 +212,7 @@ N059 · A test can be reliable and still worthless. If we measured how tall the 
 N060 · How do you show that a test is valid? You look, one year later, whether the ones with good marks also work well. That is the criterion. Or you take a real piece of the work as the test, this is the content.
 > 8 C: "CRITERION-related: test score vs job performance (predictive, concurrent) · CONTENT: a sample of the real job …"
 
-N061 · Or you want to measure something that you cannot see, like honesty, and you show that you really hit it. That is the construct.
+N061 · Or you want to measure something that you cannot see, like honesty, and you show that the test really measures it. That is construct validity.
 > 8 C: "… CONSTRUCT: really measures the hidden trait"
 
 N062 · And even with the best test, two mistakes remain. You take one, and he is no good. This is the accept error. Or you send one away, and she would have been wonderful. The reject error.

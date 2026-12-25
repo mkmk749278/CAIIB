@@ -1,6 +1,6 @@
 # A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/9/8/9; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 8.5 / 8.5; their points mended
 - Syllabus: A5.1, A5.2, A5.3, A5.6, A5.7 — Directing: nature, importance, elements; communication; supervision.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Brahmagiri Commercial Bank, Ponnampet (Lalitha, Thimmaiah).
@@ -44,7 +44,7 @@ N009 · What do you gain from good directing? Everybody pulls the same rope. Peo
 N010 · Two of its rules are asked by name. The first one, Shilpa wants a good salary, and the bank wants a good result. If you can show her that both grow together, you have harmony of objectives.
 > 2 C: "HARMONY OF OBJECTIVES: personal rewards + organisation's goals support each other"
 
-N011 · And the second one you know from the van. One person, one boss. Unity of command.
+N011 · And the second one you know already. One person, one boss. Unity of command.
 > 2 C: "UNITY OF COMMAND: instructions from ONE superior"
 
 
@@ -131,7 +131,7 @@ N035 · Intra is inside you, intrapersonal. Inter is between us, interpersonal. 
 
 ## The official way, and the other one
 
-N036 · On the chart on Harsha's wall there are lines. What travels along them is formal. Orders go down, downward communication. Reports go up, upward communication. And from Shilpa to her colleague in Dharwad it goes sideways.
+N036 · On the chart on Harsha's wall there are lines. What travels along them is formal. Orders go down, downward communication. Reports go up, upward communication. And from Shilpa to her colleague in Dharwad it goes sideways, that is horizontal communication.
 > 6 C: "FORMAL: DOWNWARD (orders) · UPWARD (reports, requests) · HORIZONTAL / LATERAL (same level)"
 
 N037 · There are five patterns for it. In the chain, each one tells the next. In the wheel, everything runs through the boss in the middle. In the circle, you may talk only to your two neighbours, and that takes a long time.
@@ -164,7 +164,7 @@ N044 · There are four walls where a sentence can stop. The first wall is made o
 N045 · The second one is in the head, a psychological barrier. She has already judged before you have finished. She is not listening. Or she does not trust you.
 > 7 C: "2. PSYCHOLOGICAL: premature evaluation, lack of attention, poor retention, DISTRUST"
 
-N046 · The third one is built by the organisation itself. Six floors, stiff rules, and a boss to whom one may not go. Nobody has a meeting, and there is no box for ideas.
+N046 · The third one is built by the organisation itself, an organisational barrier. Six floors, stiff rules, and a boss to whom one may not go. Nobody has a meeting, and there is no box for ideas.
 > 7 C: "3. ORGANISATIONAL: rigid rules, many levels, STATUS, no facilities (meetings, suggestion box)"
 
 N047 · And the fourth one sits in the person himself, a personal barrier. He is afraid that he will lose his authority. So he keeps the bad news back.
@@ -182,7 +182,7 @@ N050 · Forty-nine. After two steps, half of it is gone. This is why the form wa
 N051 · What helps? Think first, and only then speak. Speak so that he understands it, not so that you sound clever. Ask others before you speak. And let the listener say it in his own words. Then look again. And listen, really listen.
 > 7 C: "Remedies: clarify ideas · receiver's level · consult others · FEEDBACK · follow up · ATTENTIVE LISTENING"
 
-N052 · A circular is full of short forms, and the clerks do not understand it. A clerk does not believe the circular, because the last three were not true. Which walls are these?
+N052 · A circular is full of short forms, and the clerks do not understand it. A clerk does not believe the circular, because the last three were not true. Which two barriers are these?
 > 7 C: "1. full of jargon · 2. not believed, because of past experience → which barriers?" · H: 8 s
 
 N053 · The first is semantic, the second psychological.

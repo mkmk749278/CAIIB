@@ -1,6 +1,6 @@
 # A15 · "I Got a Four: Performance Appraisal" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7.5/8.5/8; r2 Gemini 2 8.5/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 8 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r2: 8.5 / 8 / 9 / 9 · Gemini 1 r3: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: A4.12 — Performance appraisal: process, traditional and modern methods, errors.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Akash); see `story_A.md`. Case: Tadiandamol Commercial Bank, Virajpet (Kaveri, Bopanna).
@@ -122,7 +122,7 @@ N032 · The next one is asked more than all the others together. It has a long n
 N033 · Think of the school marks again. One to five for customer service. But what is a three? Harsha's three is Ketan's five. So next to each number you write a real sentence. Five, she stands up and brings the old man to a chair. One, she goes on talking on the phone. Now everybody sees the same thing in a three.
 > 5 C: "RATING SCALE + CRITICAL INCIDENTS: each point is anchored to a described BEHAVIOUR"
 
-N034 · That is all. The numbers from the one method, and the real events from the other. If the paper asks what it is based on, say critical incidents.
+N034 · That is all. It takes the numbers from the rating scale, and the real events from the critical incidents. If the paper asks what it is based on, say critical incidents.
 > 5 C: "Focus: performance behaviour, based on critical incidents · SMITH and KENDALL, 1963"
 
 N035 · How do you build one? You ask what matters in this job. You collect real events for it. Then other experts, who have not seen your sorting, sort them again. What they place in the same spot stays. And at the end you try it out.
@@ -155,7 +155,7 @@ N042 · And if you do it twice? Once now, then you help her for half a year, and
 N043 · It is very good for learning. It is dangerous for the pay. If my bonus hangs on your marks, and yours on mine, we will be very polite with each other.
 > 6 C: "Best for DEVELOPMENT · for pay or promotion: controversial (tactical marks, role conflict, inflated self-rating, anonymity)"
 
-N044 · The assessment centre you know already. For two days several assessors watch people at pretend office work, like a basket full of letters. And there is the psychological appraisal, where a psychologist talks to her and gives her tests. He does not ask what she did. He asks what she could become.
+N044 · The assessment centre you know already, from selection. For two days several assessors watch people at pretend office work, like a basket full of letters. And there is the psychological appraisal, where a psychologist talks to her and gives her tests. He does not ask what she did. He asks what she could become.
 > 6 C: "ASSESSMENT CENTRE: several assessors, in-basket, role plays · PSYCHOLOGICAL APPRAISAL: by psychologists → both look at FUTURE POTENTIAL"
 
 N045 · You can even measure employees in money terms. What does she cost us, with the search and the training? And what does she bring us? This is human resource accounting.
@@ -164,7 +164,7 @@ N045 · You can even measure employees in money terms. What does she cost us, wi
 N046 · And the balanced scorecard looks at the whole organisation. Not only the profit, but also the customers, the work inside, and whether people learn. Kaplan and Norton.
 > 6 C: "BALANCED SCORECARD (KAPLAN and NORTON): financial + customer, internal process, learning measures"
 
-N047 · And now one that does not exist. Again and again they put it between the others. Self-evaluation, assessment by colleagues, three hundred and sixty degrees, proactive appraisal. Which one is no method?
+N047 · And now one that does not exist. Again and again they put it between the others. Self-evaluation, assessment by colleagues, three hundred and sixty degrees, proactive appraisal. Which one is not a method of appraisal?
 > 6 C: "Self-evaluation · peer assessment · 360-degree · proactive appraisal → which is NOT a method?" · H: 6 s
 
 N048 · Proactive appraisal. It sounds good, but there is no such thing. In another paper the invented one was called negotiative appraisal.
@@ -203,7 +203,7 @@ N057 · The halo effect.
 
 ## One more sum, about the chair
 
-N058 · Now something that often stands next to appraisal in the paper, and gets mixed up with it. Job evaluation. It also brings a sum. It is not about the person. It is about the job. What is this job worth?
+N058 · Now something that often stands next to appraisal in the paper, and gets mixed up with it. Job evaluation. It also ends with a figure. It is not about the person. It is about the job. What is this job worth?
 > 8 C: "JOB EVALUATION: values the JOB, not the person"
 
 N059 · In factor comparison, you take the job apart into five parts. The skill, the mental effort and the physical effort, the responsibility, and the working conditions, so heat and dust. Each part gets a price in rupees. And then you simply add.
