@@ -47,7 +47,7 @@ N009 · What if Chandrappa dies one day? When the bank hears of it, nobody may o
 
 > 1 C: "Sole prop death: stop operations · Current a/c earns SB interest from death till repayment"
 
-N010 · While the three cousins look for their papers, Renuka steps up. She has no business, she has come for her Self Help Group. Twelve women put a little money together every month, and they want a savings account. Must all twelve come here with their papers?
+N010 · While the three cousins look for their papers, Renuka steps up. She does not bring a business, she has come for her Self Help Group. Twelve women put a little money together every month, and they want a savings account. Must all twelve come here with their papers?
 
 > 1 C: "Renuka's 12-member SHG — do all 12 need KYC today?"
 
@@ -265,7 +265,7 @@ N061 · The head of the family is the Karta. Now Kavya wants to sign as the Kart
 
 > 1 C: "Can 22-year-old daughter Kavya become Karta?"
 
-N062 · Gowri shakes her head. Since two thousand and five a daughter is a coparcener by birth, just like a son. A coparcener is a member who has his own share in the family property from birth.
+N062 · Gowri shakes her head. Since two thousand and five a daughter is a coparcener by birth, just like a son. A coparcener is a member who has a share in the family property from birth.
 
 > 1 C: "Hindu Succession Act s.6(1)(a): Daughter (married or unmarried) = coparcener by birth"
 
@@ -311,7 +311,7 @@ N072 · The first file is a spice firm, not registered: Prasad, Eswar, and Mohan
 
 > 1 C: "Unregistered firm (Prasad, Eswar, sleeping partner Mohan) — stop-payment & revocation"
 
-N073 · The second is an LLP with three partners, and Ananya is one of the designated partners. They brought in thirty lakh rupees, and last year they sold for twenty lakh. They need a loan.
+N073 · The second is an LLP with three partners, and Ananya is one of the designated partners. They brought in thirty lakh rupees, and last year their turnover was twenty lakh. They need a loan.
 
 > 1 C: "Ananya's LLP — ₹30L contribution, ₹20L turnover, loan guarantee"
 
