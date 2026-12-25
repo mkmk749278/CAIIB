@@ -24,7 +24,7 @@ N003 · India likes the first door. For money that comes home from a son there i
 
 > 1 C: "Inward personal remittance through banking channels: NO upper limit"
 
-N004 · How does it travel? From bank to bank, by wire. The message goes through a network called SWIFT, and one or two days later it stands in Philomina's account.
+N004 · How does it travel? From bank to bank, by wire. The message goes through a network called SWIFT, and one or two days later it is in Philomina's account.
 
 > 1 C: "Bank wire transfer (SWIFT): account to account"
 
@@ -156,7 +156,7 @@ N035 · Forbidden, ask Delhi, ask RBI. One, two, three. Now sort them. A ticket 
 
 > 1 C: "Lottery ticket · yakshagana tour · university USD 50,000 → which Schedule?" · H: 12 s
 
-N036 · The lottery stands in Schedule One. The tour in Schedule Two. The university in Schedule Three, and nobody need be asked.
+N036 · The lottery is in Schedule One. The tour in Schedule Two. The university in Schedule Three, and nobody need be asked.
 
 > 1 C: "I · II · III"
 

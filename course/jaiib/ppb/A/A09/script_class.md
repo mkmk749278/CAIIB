@@ -28,7 +28,7 @@ N004 · First, what is a bank note at all? Who may print one? Only RBI. No State
 
 > 1 C: "Only RBI may issue bank notes (RBI Act 1934)"
 
-N005 · Husna says, two thousand was the biggest, and that one is gone. Now it is five hundred. But how high may RBI go, if it wants to? The law gives a limit of its own: ten thousand rupees. It stands in Section twenty-four, and the exam has asked for it.
+N005 · Husna says, two thousand was the biggest, and that one is gone. Now it is five hundred. But how high may RBI go, if it wants to? The law gives a limit of its own: ten thousand rupees. It is in Section twenty-four, and the exam has asked for it.
 
 > 1 C: "RBI Act s. 24(1): highest possible note = Rs 10,000"
 

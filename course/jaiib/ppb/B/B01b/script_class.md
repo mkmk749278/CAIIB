@@ -198,7 +198,7 @@ N045 · And how does the cousin write it into his books? As a cost, like rent. N
 
 > 1 C: "LESSEE's books (traditional): rentals = REVENUE EXPENSE in Profit & Loss"
 
-N046 · Who may take off the depreciation? The one to whom it belongs, the lessor.
+N046 · Who may claim the depreciation? The one to whom it belongs, the lessor.
 
 > 1 C: "LESSOR: rentals = income · claims depreciation"
 

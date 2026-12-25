@@ -18,7 +18,7 @@ N002 · In front of us is the grocer, Eerappa. Soap, matches, onions, and beside
 
 > 1 C: "Eerappa's shop: finger on the machine → Rs 500 cash"
 
-N003 · You took one question home. Who is this man, for us? Is his shop a bank? No, it is not. He is our Business Correspondent. B-C, says everybody. He stands there in the name of the bank.
+N003 · You took one question home. Who is this man, for us? Is his shop a bank? No, it is not. He is our Business Correspondent. Everybody says B-C. He works there in the name of the bank.
 
 > 1 C: "Homework: he is a BUSINESS CORRESPONDENT (BC) of the bank"
 

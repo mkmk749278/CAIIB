@@ -44,7 +44,7 @@ N008 · When it makes an important new rule for all, it must lay the facts on th
 
 > 1 C: "Policies: publish the relevant FACTS · decisions: give REASONS to the persons affected"
 
-N009 · Look at our own board near the door. There stands the name of an officer for information, and above him the name of the one to whom you can complain.
+N009 · Look at our own board near the door. It has the name of an officer for information, and above him the name of the one to whom you can complain.
 
 > 1 C: "Bank notice board: names and contacts of the information officers and the First Appellate Authority"
 
@@ -184,7 +184,7 @@ N041 · No. Until the sixth. Five days more, because it came through him.
 
 > 1 C: "35 days → 6 July"
 
-N042 · Karim cannot write. He stands there and says what he wants. Naveen sends him to a typist outside. Is that good?
+N042 · Karim cannot write. He just says what he wants. Naveen sends him to a typist outside. Is that good?
 
 > 1 C: "Q2. Karim cannot write → ?" · H: 6 s
 

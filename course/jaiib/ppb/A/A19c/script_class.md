@@ -60,7 +60,7 @@ N012 · Both run from the first of June to the thirty-first of May, and the mone
 
 > 1 C: "Cover: 1 June to 31 May · auto-debit"
 
-N013 · Three neighbours of Mallige have both insurances, since two years. Raju was run over by a lorry and died. Kittu died of a fever. And Bhima lost a foot in a machine. For which of them do both pay?
+N013 · Three neighbours of Mallige have had both insurances for two years. Raju was run over by a lorry and died. Kittu died of a fever. And Bhima lost a foot in a machine. For which of them do both pay?
 
 > 1 C: "Raju: road accident, died · Kittu: fever, died · Bhima: lost one foot → where do BOTH pay?" · H: 10 s
 
@@ -108,7 +108,7 @@ N023 · Only the maid.
 
 ## For those who are already old
 
-N024 · Subbarao waits for his turn, and he does not like it that everybody talks about poor people. And I, he says, I have thirty lakh from my flat?
+N024 · Subbarao waits for his turn, and he does not like that everybody talks about poor people. And I, he says, I have thirty lakh from my flat?
 
 > 1 C: "Subbarao, 62 · Rs 30 lakh"
 
@@ -134,7 +134,7 @@ N029 · Keerthana has filled in eleven forms this morning, and not one of them w
 
 > 1 C: "Agency business"
 
-N030 · Look at it from above. RBI is the banker of the government, of the Centre and of the States. That stands in its Act.
+N030 · Look at it from above. RBI is the banker of the government, of the Centre and of the States. That is in its Act.
 
 > 1 C: "RBI = banker to Central and State Governments (RBI Act ss. 20, 21, 21A)"
 
@@ -238,7 +238,7 @@ N054 · One lakh rupees.
 
 > 1 C: "Rs 1 lakh"
 
-N055 · Four. How much costs the Jeevan Jyoti insurance today for one year?
+N055 · Four. How much does the Jeevan Jyoti insurance cost today for one year?
 
 > 1 C: "4. PMJJBY premium?" · H: 5 s
 

@@ -70,7 +70,7 @@ N014 · For the first time the company pays up to ten lakh rupees. If it does it
 
 > 1 C: "Penalty: 1st time up to Rs 10 LAKH · again up to Rs 50 LAKH"
 
-N015 · And the cricketer? He can be fined as well. And he may be told, for one year you advertise nothing at all. If he does it again, it is three years.
+N015 · And the cricketer? He can be fined as well. And he may be told, for one year you may not advertise anything. If he does it again, it is three years.
 
 > 1 C: "ENDORSER: ban up to 1 YEAR · again up to 3 YEARS"
 
@@ -228,7 +228,7 @@ N051 · Two years are over. Only with a very good reason.
 
 ## Five questions, the way they come in the paper
 
-N052 · Here are five as they stand in the paper. One. Who looks after misleading advertisements? A: the State Commission. B: the C-C-P-A. C: the District Council.
+N052 · Here are five, just as the paper asks them. One. Who looks after misleading advertisements? A: the State Commission. B: the C-C-P-A. C: the District Council.
 
 > 1 C: "1. Misleading ads: A State Commission · B CCPA · C District Council" · H: 6 s
 

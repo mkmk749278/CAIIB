@@ -260,7 +260,7 @@ N059 · B.
 
 > 1 C: "Rural Development"
 
-N060 · Three. How many action points stand in the new strategy for inclusion?
+N060 · Three. How many action points are there in the new strategy for inclusion?
 
 > 1 C: "3. NSFI 2025–30: action points?" · H: 5 s
 

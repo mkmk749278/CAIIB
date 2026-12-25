@@ -47,3 +47,6 @@ Learner: a new bank officer, often from science or arts, tired, on a phone, firs
 31. **The last recall does not repeat the exam round before it**: four things from the first half of the class that nobody has asked since.
 32. **A check that follows its rule by one line changes the case** (two bad days instead of one, a claim higher than the limit), so that the rule must be used, not echoed.
 33. **Case banks, towns and case people are new in every class**: see `greetings.md`; the drafts all chose Hassan, Raghavendra and Lakshmi.
+
+## Found by listeners on 25 Dec 2026
+- Do not say "stands" for "is written" ("it stands in Section 45", "on it stands: not transferable"): say "is written", "is in", "is printed". Also not "how is that called", "how much costs", "since two years", "dearer". These sound translated; search for them before a class goes to the listeners.

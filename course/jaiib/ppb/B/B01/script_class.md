@@ -198,7 +198,7 @@ N045 · And a young man who grew up with a share in his father's firm? When he t
 
 > 1 C: "Minor admitted to benefits: 6 MONTHS after majority (or knowing) → public notice · silence = partner"
 
-N046 · With a company we look at its birth paper, the memorandum. If it borrows for something that does not stand there, the loan is worth nothing against the company.
+N046 · With a company we look at its birth paper, the memorandum. If it borrows for something that is not written there, the loan is worth nothing against the company.
 
 > 1 C: "COMPANY: borrowing outside the MEMORANDUM = ULTRA VIRES, void"
 
@@ -232,7 +232,7 @@ N053 · Yes. One for all.
 
 > 1 C: "Joint and several"
 
-N054 · Zakir's company makes soap, and that is all that stands in its memorandum. Now it wants a loan to run city buses.
+N054 · Zakir's company makes soap, and that is all its memorandum allows. Now it wants a loan to run city buses.
 
 > 1 C: "Q3. Loan outside the objects clause → what is the danger?" · H: 7 s
 

@@ -36,7 +36,7 @@ N006 · Where does this duty come from? The exam likes that. From the contract b
 
 > 1 C: "Source 1: CONTRACT (implied term)"
 
-N007 · And for a government bank it stands in the law as well. So if you see contract, and law, and both, then you take both.
+N007 · And for a government bank it is in the law as well. So if you see contract, and law, and both, then you take both.
 
 > 1 C: "Source 2: STATUTE (nationalised banks: fidelity and secrecy) → BOTH"
 
@@ -166,7 +166,7 @@ N037 · There is a book for complaints, and she can also speak with the manager.
 
 > 1 C: "Complaint at the branch → keep the complaint number"
 
-N038 · How should she know all this? It hangs on the notice board, it stands on the website, and she gets it with her new account.
+N038 · How should she know all this? It hangs on the notice board, it is on the website, and she gets it with her new account.
 
 > 1 C: "Shown at the branch · on the website · on joining (welcome kit)"
 
@@ -254,7 +254,7 @@ N058 · Only if the trader agrees.
 
 > 1 C: "No · consent needed"
 
-N059 · A police officer stands there with an order from the court for the account of Janaki. Roopa says, I am sorry, secrecy. Is she right?
+N059 · A police officer has come with an order from the court for the account of Janaki. Roopa says, I am sorry, secrecy. Is she right?
 
 > 1 C: "Q2. Court order for Janaki's account: refuse?" · H: 6 s
 

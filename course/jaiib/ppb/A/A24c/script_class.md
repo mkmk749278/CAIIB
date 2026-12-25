@@ -162,7 +162,7 @@ N036 · Ten thousand the first one. And the second one twenty-five thousand, bec
 
 > 1 C: "40 × 250 = 10,000 · 130 × 250 = 32,500 → capped at 25,000"
 
-N037 · You could have known the hundred days. From the hundredth day on it does not become more.
+N037 · You could have known the hundred days. After the hundredth day it does not grow any more.
 
 > 1 C: "25,000 ÷ 250 = 100 days"
 
