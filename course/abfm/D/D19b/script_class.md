@@ -252,7 +252,7 @@ N070 · Three.
 N071 · Kabir switches the hotplate off. So what have we got to do with Paris? Tell him the degrees, ICMA's four stones, the four pillars, and the three kinds of smoke.
 > 10 C: "DEGREES · ICMA 4 · PILLARS 4 · SCOPES 3" · H: 24 s
 
-N072 · Under two, with an effort for one and a half. You use, choose, keep and report. The pillars are who, how, what can happen and how much. And the smoke's from my own fire, from my current, and from my people.
+N072 · Under two, and if possible one and a half. You use it, choose, keep it apart and report. For the pillars you ask who, how, what can happen and how much. And the smoke comes from my own fire, my current and my people.
 > 10 M: "PARIS 2015: below 2°C, 1.5°C · NDC · GLASGOW 2021 · DUBAI 2023: × 3, × 2, transition away | ICMA: GREEN BOND PRINCIPLES, voluntary · use, select, manage, report · 5 aims, not population | REPORT: TCFD 4 pillars → IFRS S1, S2 | CENTRAL BANKS: NGFS, RBI 2021 · orderly, disorderly, hot house | SMOKE: scope 1 own, 2 current, 3 chain · PCAF · Equator Principles | EU list: no significant harm · SDG 13, 14, 15"
 
 N073 · Work out your own three. Where's your own fire, whose current do you buy, and who makes smoke for you?

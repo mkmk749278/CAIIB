@@ -42,7 +42,7 @@ N008 · And which one of these isn't an aim of green finance? Clean energy. Less
 N009 · Not caring.
 > 2 C: "✗ IGNORING the environment"
 
-N010 · Who pays for it, by the way? Banks, States, funds. And foundations. If a foundation from abroad helps Yazhini, how does it usually do that? By a loan, a guarantee, shares, or a grant for one project?
+N010 · Who pays for it, by the way? Banks, States and funds. And foundations. If a foundation from abroad helps Yazhini, how does it usually do that? By a loan? By shares? Or by a grant for one project?
 > 2 C: "FOUNDATIONS and NGOs pay by: loan / guarantee / equity / PROJECT-SPECIFIC GRANT ?" · H: 6 s
 
 N011 · A grant for one project. Nobody has to pay it back, but it's only for this one thing.

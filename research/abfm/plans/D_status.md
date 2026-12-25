@@ -31,3 +31,4 @@ D1.3-31/35, D1.4-12/20/26, D1.7-13, D1.8f7, D1.5-20, D2.1-24, D2.1-31, D6.2-29, 
 - "JP Morgan cut fraud losses by 50 % in the first year" (D5.4f11): only a coaching claim. Not in the voice unless the bank's own text is found; say "banks use it to catch fraud within seconds".
 - D17 has many tool names (HDFS, YARN, Spark, NoSQL): each needs one plain picture from Thulir's dryers; the rest on the card. D18 step 4: the six advantages come out of Kabir's six decisions, not as a list.
 
+- BRSR (D6.4-3, D6.7-7) is taught in D22, not in D21 (25 Dec 2026).
