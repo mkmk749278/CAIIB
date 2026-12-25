@@ -44,7 +44,7 @@ N008 · Three classic definitions say this, each in its own way. Past papers quo
 
 > 1 C: "Three classic definitions to keep apart"
 
-N009 · First, Frederick Winslow Taylor. He stood on factory floors, and waste made him unhappy. For him, management is the art of knowing what you want to do, and then seeing that it is done in the best and cheapest way.
+N009 · First, Frederick Winslow Taylor. He stood on factory floors, and he hated waste. For him, management is the art of knowing what you want to do, and then seeing that it is done in the best and cheapest way.
 
 > 1 C: "F. W. Taylor: 'best and cheapest way'"
 
@@ -126,7 +126,7 @@ N028 · And the seventh is the one that was asked in the exam: management is dyn
 
 > 1 C: "7 Dynamic: adapts products, processes and people to changing external conditions"
 
-N029 · Now two small pictures; name the feature in each. One: the same kind of planning and organising goes on in a temple trust, in an army camp and in our bank. Two: customers stop bringing cash and pay by phone, so the bank changes its counters, and next year it changes them again.
+N029 · Now two short situations; name the feature in each. One: the same kind of planning and organising goes on in a temple trust, in an army camp and in our bank. Two: customers stop bringing cash and pay by phone, so the bank changes its counters, and next year it changes them again.
 
 > 1 C: "1. Temple trust, army camp, bank: same work → ? · 2. Customers change, the bank changes again and again → ?" · H: 11 s
 
@@ -198,7 +198,7 @@ N045 · First, Henri Fayol in nineteen sixteen. He gave five managerial elements
 
 > 1 C: "Fayol (1916): POCCC (5 elements) · Commanding → modern Directing / Leading"
 
-N046 · Fayol also sorted all the work of a company into six groups. Technical is making the thing. Commercial is buying and selling. Financial is finding the money and using it well. Security means guarding people and property, not a loan security. Then comes accounting. And the sixth is managing itself. His five words, POCCC, sit inside that sixth group.
+N046 · Fayol also sorted all the work of a company into six groups. Technical is production, making the product. Commercial is buying and selling. Financial is finding the money and using it well. Security means guarding people and property, not a loan security. Then comes accounting. And the sixth is managing itself. His five words, POCCC, sit inside that sixth group.
 
 > 1 C: "Fayol's 6 industrial groups: Technical · Commercial · Financial · Security · Accounting · Managerial"
 
@@ -268,7 +268,7 @@ N059 · Ranjani points out three sets of objectives that every organisation must
 
 > 1 C: "1. Organisational: Survival → Profit → Growth"
 
-N060 · Second, Personal or Personnel objectives: fair salaries, recognition, and career growth for employees. If a bank ignores what its staff need while chasing branch targets, team spirit and commitment quickly erode.
+N060 · Second, personal objectives, those of the employees: fair salaries, recognition, and career growth for employees. If a bank ignores what its staff need while chasing branch targets, team spirit and commitment quickly erode.
 
 > 1 C: "2. Personal: salaries, recognition, growth (aligned with org goals)"
 
@@ -282,7 +282,7 @@ N062 · So why does management matter? It pulls many people towards one goal. It
 
 ## When the Board sets the boss's pay: statutory caps
 
-N063 · So good managers matter, and good managers cost money. That brings the last topic of this unit, one that the exam asks with numbers: how much may a company pay the people at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
+N063 · So good managers matter, and good managers cost money. That brings the last topic of this unit, one that the exam asks as a sum: how much may a company pay the people at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
 
 > 1 C: "Board reviewing MD's pay · Can a board pay whatever it wants?" · H: 3 s
 
@@ -290,7 +290,7 @@ N064 · He cannot, says Ketan. The people at the top handle other people's money
 
 > 1 C: "Step 1: one big limit for all · Step 2: smaller limits inside it"
 
-N065 · Step one, the big limit. The law is the Companies Act, Section one hundred ninety-seven, and it speaks about public companies. Take all the directors and the manager together. Their pay may not be more than eleven per cent of the net profit.
+N065 · Step one, the big limit. The law is the Companies Act, Section one hundred ninety-seven, and it applies to public companies. Take all the directors and the manager together. Their pay may not be more than eleven per cent of the net profit.
 
 > 1 C: "Companies Act, 2013 · s. 197(1) · all together: 11% of net profits (counted under s. 198)"
 

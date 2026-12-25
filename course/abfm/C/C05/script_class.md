@@ -1,6 +1,6 @@
 # C05 · "The Whole Pot or Only Her Cup?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 6/6/7/7; r2 Gemini 4 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8.5 / 8.5 / 9 / 9 · Gemini 1 r3: 8 / 8 / 9 / 9; their points mended
 - Syllabus: C2.2, C2.3 — Discounted cash flow models: free cash flow to the firm and to equity, terminal value, multi-stage models, adjusted present value and economic profit.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -48,7 +48,7 @@ N010 · And what is the opposite of all this? If one simply looks at what simila
 
 ## Filling the pot
 
-N011 · Now fill the pot for Kudla. We begin with what we have, operating profit after tax. Six crore. In it, two crore of depreciation were taken off. Did anybody pay this money to somebody?
+N011 · Now fill the pot for Kudla. We begin with what we have, operating profit after tax. Six crore. In it, two crore of depreciation were taken off. Did this money really leave the firm?
 > 3 C: "Depreciation 2: did CASH leave?" · H: 5 s
 
 N012 · No. So back in. But Rohini bought a roaster for three crore, and put one more crore into cashew stock. So how much free cash is left in the pot?
@@ -112,7 +112,7 @@ N030 · There's a short cut for firms that always pay the same part of everythin
 > 4 C: "DEBT RATIO 40% → owners fund 60% of new investment"
 
 N031 · Per share. Earnings twenty rupees. New machines twelve, depreciation seven, working capital five. Her free cash per share?
-> 4 C: "EPS 20 − ( 1 − 0.40 ) × ( 12 − 7 + 5 ) = ?" · H: 14 s
+> 4 C: "EPS 20 − ( 1 − 0.40 ) × ( 12 − 7 + 5 ) = ?" · H: 18 s
 
 N032 · Twelve less seven plus five, that's ten of new investment. Sixty per cent of it is hers, six. So fourteen rupees.
 > 4 B: "20 − 0.60 × 10 = ₹14 = FCFE per share"
@@ -174,7 +174,7 @@ N049 · And two borders. Growth must stay below the rate, and below the growth o
 N050 · Otherwise at some point Kudla would be bigger than India.
 > 5 C: "g ≥ WACC → formula breaks"
 
-N051 · And who wants to grow must put something in. Five per cent of growth, at fifteen per cent of return. What part of the profit goes back in?
+N051 · And a firm that wants to grow must put a part of its profit back in. Five per cent of growth, at fifteen per cent of return. What part of the profit goes back in?
 > 5 C: "REINVESTMENT = g ÷ ROIC = 5 ÷ 15 = ?" · H: 6 s
 
 N052 · A third. Whoever writes growth into the plan, and no new machine, is dreaming.
@@ -240,13 +240,13 @@ N069 · Ten. But with the loan comes the fear of going broke. One chance in ten,
 N070 · Three. So one hundred seven.
 > 7 B: "100 + 10 − 3 = ₹107 crore"
 
-N071 · When does one like this way better than the mixed rate? If the debt always stays the same, or if it changes a lot from year to year?
+N071 · When do you prefer this way to the weighted average cost of capital? If the debt always stays the same, or if it changes a lot from year to year?
 > 7 C: "APV preferred when → debt ratio steady / changing?" · H: 5 s
 
 N072 · If it changes. For instance if somebody buys a firm with borrowed money.
 > 7 C: "CHANGING leverage, e.g. a leveraged buyout"
 
-N073 · Second, with economic value added. A hundred crore is stuck in a firm. It earns fifteen per cent and the money costs twelve. Always the same, without growth. How much is left over each year?
+N073 · Second, with economic value added. A hundred crore of capital works in a firm. It earns fifteen per cent and the money costs twelve. Always the same, without growth. How much is left over each year?
 > 7 C: "EVA = ( 15% − 12% ) × 100 = ?" · H: 6 s
 
 N074 · Three crore. For ever, at twelve per cent, that's twenty-five. And to that, add the hundred crore already in it.
@@ -258,7 +258,7 @@ N075 · Check with the cash. It earns fifteen each year, and needs nothing new. 
 N076 · One hundred twenty-five. The same. But only with economic value added do you add the hundred. With free cash, never.
 > 7 B: "125 ✓ · ✗ never add invested capital to PV of FCFF"
 
-N077 · And third, the forty rupees for sure instead of a hundred perhaps. The certainty equivalent. In it the danger is out of the cash already. So which rate goes with it?
+N077 · And third, the forty rupees for sure instead of a risky hundred. The certainty equivalent. In it the danger is out of the cash already. So which rate goes with it?
 > 7 C: "CERTAINTY EQUIVALENT cash → rate?" · H: 5 s
 
 N078 · The risk-free rate. Otherwise the danger would be counted twice.
@@ -313,7 +313,7 @@ N092 · The enterprise model.
 > 9 C: "ENTERPRISE DCF"
 
 N093 · Two. Operating profit eighty, tax twenty-five per cent. Depreciation ten, machines twenty, working capital up by five. The free cash to the firm?
-> 9 C: "Q2. 60 + 10 − 20 − 5 = ?" · H: 10 s
+> 9 C: "Q2. 60 + 10 − 20 − 5 = ?" · H: 16 s
 
 N094 · Forty-five.
 > 9 B: "45"
@@ -345,7 +345,7 @@ N102 · The owner's.
 
 ## Two plus, two minus
 
-N103 · Shut the notebook. The pot has two with plus and two with minus. Which? And how does one get from it to her cup?
+N103 · Shut the notebook. In the pot, two things are added and two are taken off. Which? And how do you get from the pot to her cup?
 > 10 C: "Pot: + + − − ? · pot → cup?" · H: 14 s
 
 N104 · Plus the profit after tax and the depreciation. Minus the machines and the working capital. Then the interest off, after tax, and the net loan on.

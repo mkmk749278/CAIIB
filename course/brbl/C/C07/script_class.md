@@ -42,7 +42,7 @@ N008 · No. What they decide only counts if the bank agrees.
 N009 · And the managing director, whose contract had three more years to run, asks for money for losing his chair. Does he get it?
 > 2 C: "Compensation for LOSS OF OFFICE, s. 16?" · H: 5 s
 
-N010 · No. Not one rupee. But two months' salary from before are still open. Does he lose them too?
+N010 · No. Not one rupee. But two months' salary from before are still unpaid. Does he lose them too?
 > 2 C: "✗ · unpaid SALARY from before?" · H: 5 s
 
 N011 · No, he may claim them. What he's earned is his. What he would have earned isn't.
@@ -51,13 +51,13 @@ N011 · No, he may claim them. What he's earned is his. What he would have earne
 N012 · And if the whole debt's been paid back one day?
 > 2 C: "Debt fully realised → management ?" · H: 5 s
 
-N013 · Then the bank gives back the management. There's one exception. If the bank or the reconstruction company turned debt into shares in the meantime, and now owns the controlling part. Then it stays.
+N013 · Then the bank gives back the management. There's one exception. If the bank or the reconstruction company turned debt into shares in the meantime, and now owns the controlling part of the firm. Then it keeps the management.
 > 2 C: "RESTORED to the borrower · except: debt → shares, CONTROLLING INTEREST"
 
 
 ## A paper from the tax office
 
-N014 · Before we open Shivappa's letter, one small rule from the central register, CERSAI. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
+N014 · Before we open Shivappa's letter, one small rule from the central register, CERSAI, because Fathima looks in there before every step. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
 > 3 C: "ATTACHMENT → CENTRAL REGISTRY, Form I · TAX OFFICE: nil · COURT decree-holder: ₹50, from ₹5 lakh ₹100 · claim ₹3 lakh → ?" · H: 6 s
 
 N015 · Fifty rupees.
@@ -117,7 +117,7 @@ N030 · Anyone who's hurt by the step. A tenant, or a guarantor like the aunt wh
 N031 · There's such a tribunal in Bengaluru, and in Hyderabad there's one too. The mill's in Raichur. Where may he go? Where the bank's action happened, or where the property is located. And a third one's possible as well. Think of his account. Which place is the third?
 > 6 C: "DRT of: 1 cause of action · 2 the secured ASSET · 3 the ? that keeps the account" · H: 6 s
 
-N032 · There where the branch is.
+N032 · Where his branch is.
 > 6 C: "3 the BRANCH"
 
 N033 · And if somebody lives in Srinagar? In the old books it says there, go to the district judge. What's it today?
@@ -129,7 +129,7 @@ N034 · Just as everywhere, the Debts Recovery Tribunal. The special rule has be
 
 ## Case: Yadgir Fort Bank
 
-N035 · Five marks from Yadgir. Chandrakala bakes bread, her loan is three lakh. On the fifth of August, Yadgir Fort Bank took possession of her bakery. She's got a tenant upstairs, Devaraj. In the newspaper an adviser says, below twenty lakh, nobody may go to the tribunal, and one must first lay down three quarters.
+N035 · Five marks from Yadgir. Chandrakala bakes bread, her loan is three lakh. On the fifth of August, Yadgir Fort Bank took possession of her bakery. She's got a tenant upstairs, Devaraj. In the newspaper an adviser says, below twenty lakh, nobody may go to the tribunal, and you must first deposit three quarters.
 > 7 C: "Case · Yadgir Fort Bank · loan ₹3 lakh · possession 5 August · Chandrakala; tenant Devaraj · an adviser: 'not below ₹20 lakh, first deposit 75%'"
 
 N036 · Question one. May she go to the tribunal with three lakh?
@@ -156,7 +156,7 @@ N042 · Question four. May Devaraj go there too?
 N043 · Yes. Any person who's aggrieved.
 > 7 C: "✓ any person aggrieved"
 
-N044 · Question five. Is that what she hands in an appeal or an application?
+N044 · Question five. She goes to the tribunal with a paper. Is it an appeal, or an application?
 > 7 C: "5. APPEAL / APPLICATION?" · H: 5 s
 
 N045 · An application.

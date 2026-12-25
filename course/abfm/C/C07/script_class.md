@@ -39,10 +39,10 @@ N007 · Comparing the ratios of similar firms, or of the nearest competitor.
 N008 · Is it one of the discounted cash flow models?
 > 2 C: "DCF or NON-DCF?" · H: 4 s
 
-N009 · No. It's the first of the non-D-C-F ones. The syllabus names two families in it. Equity multiples, for the shares. And enterprise multiples, for the whole firm. And beside them stand book value, and stock and debt.
+N009 · No. It's the first of the non-D-C-F ones. The syllabus names two families in it. Equity multiples, for the shares. And enterprise multiples, for the whole firm. And the syllabus names two more ways beside them, book value, and stock and debt.
 > 2 C: "NON-DCF: EQUITY MULTIPLES (P/E, P/B, P/S) · ENTERPRISE VALUE MULTIPLES (EV/EBITDA, EV/EBIT, EV/Sales) · BOOK VALUE · STOCK AND DEBT"
 
-N010 · Now, which neighbours count? Rohini roasts cashews. Is a biscuit giant with fifty factories the same as she? Or the big bank from Mumbai, because it earns the same amount?
+N010 · Now, which neighbours count? Rohini roasts cashews. Is a biscuit giant with fifty factories really a neighbour of hers? Or the big bank from Mumbai, because it earns the same amount?
 > 2 C: "A truly COMPARABLE firm: same ___ ?" · H: 6 s
 
 N011 · Neither. Similar business, similar cash flows, similar growth, similar risk.
@@ -72,7 +72,7 @@ N017 · But take care. If the exam says, take the average of the four, then take
 N018 · The professor behind this is Damodaran, and he has four steps for it. Define it the same way everywhere. Describe how the numbers are spread. Ask what drives them. And only then apply it.
 > 3 C: "DAMODARAN: DEFINE consistently → DESCRIBE the distribution → ANALYSE the drivers → APPLY"
 
-N019 · What does the same way everywhere mean? The numerator and denominator must belong to the same group of claimholders. The price of a share, that belongs to the owner. Under it, may one put EBITDA, the cash profit before interest?
+N019 · What does the same way everywhere mean? The numerator and denominator must belong to the same group of claimholders. The price of a share, that belongs to the owner. May you put EBITDA below it, the cash profit before interest?
 > 3 C: "PRICE ÷ EBITDA → OK?" · H: 6 s
 
 N020 · No. The bank still wants its interest out of that. It's not all hers.
@@ -108,7 +108,7 @@ N028 · Before price comes profit, per share. Earnings per share, E-P-S. The pro
 N029 · Five twenty-five.
 > 4 B: "EARNINGS PER SHARE = ₹5.25"
 
-N030 · Two traps are built into this small sum. The first, the preference shareholders. Their dividend goes off before. Profit twenty-one lakh, preference dividend one lakh, and four lakh shares. The earnings per share?
+N030 · Two traps are built into this small sum. The first, the preference shareholders. Their dividend is taken off first. Profit twenty-one lakh, preference dividend one lakh, and four lakh shares. The earnings per share?
 > 4 C: "( 21 − 1 ) ÷ 4 = ?" · H: 7 s
 
 N031 · Five rupees.
@@ -240,13 +240,13 @@ N069 · Above one, the share looks expensive for its growth. Below one, as rathe
 N070 · Twelve times. By sixteen, zero point seven five. Rather cheap.
 > 7 B: "12 ÷ 16 = 0.75 → below 1: may be UNDERVALUED"
 
-N071 · But only if both are equally risky and pay out equally much. Fast and dangerous looks lovely in this ratio.
+N071 · But only if both shares carry the same risk, and pay out the same part. Fast and dangerous looks lovely in this ratio.
 > 7 C: "PEG assumes equal RISK and PAYOUT"
 
 
 ## Case: Gajanur Pressure Cookers
 
-N072 · Five marks from Shivamogga, from behind the dam. Suguna makes pressure cookers in Gajanur, and Ignatius of the bank should value her. She has earned twenty-six crore after tax, and two of it go to the preference shareholders. There are three crore equity shares. Her share costs ninety-six. The three neighbours stand at eleven, thirteen, and thirty times.
+N072 · Five marks from Shivamogga, from behind the dam. Suguna makes pressure cookers in Gajanur, and Ignatius from the bank has to value her firm. She has earned twenty-six crore after tax, and two of it go to the preference shareholders. There are three crore equity shares. Her share costs ninety-six. The three neighbours stand at eleven, thirteen, and thirty times.
 > 8 C: "Case · Gajanur Pressure Cookers · Suguna, Ignatius · profit after tax ₹26 crore · preference dividend ₹2 crore · 3 crore equity shares · price ₹96 · peers 11, 13, 30"
 
 N073 · Question one. The earnings per share?
@@ -330,7 +330,7 @@ N096 · Nothing in front of you now. Your sister wants to buy a share, because i
 N097 · With whom do you compare it? Last year's profit or next year's? How fast does it grow? And how risky is it?
 > 10 M: "relative = compare with similar firms: business, cash flow, growth, risk | define, describe (median), analyse, apply | same owner top and bottom; not P/EBIT | EPS = (PAT − preference) ÷ weighted shares | P/E = price ÷ EPS, no unit; trailing / forward; no loss | justified = payout ÷ (k − g), trailing × (1 + g); g = ROE × retention | PEG = P/E ÷ growth %"
 
-N098 · Look at two shares from the same business. Which is dearer by its ratio, and what does it have that the other doesn't?
+N098 · Look at two shares from the same business. Which one has the higher P-E, and what does it have that the other doesn't?
 > 10 C: "Your task: two P/E ratios from one industry, explain the gap"
 
 N099 · Rohini has listened to all this. My profit, she says, was half as much in the year of the flood. Was my factory worth half as much then?

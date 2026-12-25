@@ -1,6 +1,6 @@
-# C20 · "Who May Knock" · CLASS EDITION (r1, with cue sheet)
+# C20 · "Who May Knock" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r3: 8 / 9 / 8.5 / 9 · Gemini 3 r4: 8 / 9 / 9 / 9; their points mended
 - Syllabus: C16.4, C16.6–C16.8 — threshold, who may file, sections 7, 9, 10, home buyers, disputes, barred periods, section 11.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and cannot pay; Shivappa is an operational creditor; see `story_C.md` and `C_status.md`.
@@ -57,10 +57,10 @@ N012 · No.
 N013 · The bank has the easiest time. Does it have to send a letter first, and wait?
 > 4 C: "FINANCIAL CREDITOR → demand notice first?" · H: 5 s
 
-N014 · No. It goes straight to the tribunal. It brings two things along. The first one's a proof that the firm hasn't paid, from the third of our four trees, where such records are kept. From whom?
+N014 · No. It goes straight to the tribunal. It brings two things along. The first one's a proof that the firm hasn't paid, from an office where such records are kept. From whom?
 > 4 C: "✗ · brings: 1 proof of default from the ?" · H: 5 s
 
-N015 · From the information utility, or another proof. And second, the name of somebody who's to run the firm for now.
+N015 · From the information utility, or another proof. And second, the name of an interim resolution professional, who's to run the firm for now.
 > 4 C: "INFORMATION UTILITY · 2 name of a proposed INTERIM RESOLUTION PROFESSIONAL"
 
 N016 · Then the tribunal has fourteen days to say yes or no. And if a paper's missing, it doesn't throw it out right away. It gives seven days to put it right. The bank forgot a page, was told on the third, and brings it on the ninth. In time?
@@ -102,7 +102,7 @@ N028 · And the other way round. If they'd complained in the spring already, wit
 N029 · It's rejected. Then he has to go to the ordinary court with it.
 > 5 C: "REJECTED"
 
-N030 · What does he put in the envelope? The bill. And a statement on oath that nobody's reported a dispute to him. A paper from his bank too, if he can get one. Must he name somebody who's to run the firm, like the bank must? He may, but he needn't. So which of these are a must?
+N030 · What does he put in the envelope? The bill. And a statement on oath that nobody's reported a dispute to him. A paper from his bank too, if he can get one. Must he name an interim resolution professional, like the bank must? He may, but he needn't. So which of these are a must?
 > 5 C: "Bill · AFFIDAVIT: no dispute · bank certificate · name of an INTERIM PROFESSIONAL → compulsory = ?" · H: 8 s
 
 N031 · The bill, and the statement on oath.
@@ -119,13 +119,13 @@ N035 · No. Seventy-five.
 N036 · And the second new thing. In earlier times, it could name straight away who'd run it then. Many named a good friend. And today?
 > 6 C: "Debtor proposes its own INTERIM PROFESSIONAL → since 26 MAY 2026 ?" · H: 6 s
 
-N037 · It isn't allowed any more. The name comes from the Board.
+N037 · It isn't allowed any more. The name comes from the Insolvency Board.
 > 6 C: "✗ barred · name from the IBBI"
 
 
 ## A closed window, and closed doors
 
-N038 · There's one year that's like a window that's been nailed up. When everything stood still because of the illness. A firm didn't pay between the twenty-fifth of March twenty twenty and the twenty-fourth of March twenty twenty-one. Can you still go after it with this Code today?
+N038 · There's one year that's like a window that's been nailed up. When everything stood still because of Covid. A firm didn't pay between the twenty-fifth of March twenty twenty and the twenty-fourth of March twenty twenty-one. Can you still go after it with this Code today?
 > 7 C: "Default 25 MARCH 2020 – 24 MARCH 2021 → CIRP today?" · H: 7 s
 
 N039 · No. Not today, and not later either. For these defaults, never. The Act really says ever.
@@ -239,7 +239,7 @@ N071 · All of them need one crore. The bank goes straight there, with the proof
 N072 · If somebody owes you something, write it to them. Politely, with a date. One day that letter will be worth a lot.
 > 10 C: "Your task: one polite letter with a date"
 
-N073 · On the eleventh day, Shivappa takes the counterfoil from behind the clock. On the twenty-first, he's standing under the fourth tree, in his good shirt. Admitted, says Fathima, and shows him the sheet.
+N073 · On the eleventh day, Shivappa takes the counterfoil from behind the clock. On the twenty-first, he's standing in the tribunal, in his good shirt. Admitted, says Fathima, and shows him the sheet.
 > 10 S: a post office counterfoil behind a clock
 
 N074 · At the same moment, somebody in there starts a very big clock.

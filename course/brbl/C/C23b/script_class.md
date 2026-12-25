@@ -21,7 +21,7 @@ N002 · The paper calls it a waterfall. It's come fifteen times. The money runs 
 
 ## The first two steps
 
-N003 · On the uppermost step stand those without whom nothing would've worked. The woman with the folder, the auction, the fresh money. What's this step called?
+N003 · On the uppermost step stand those without whom nothing would've worked. The liquidator with her folder, the auction, and the fresh money that was lent on the way. What's this step called?
 > 2 C: "STEP 1 = ?" · H: 5 s
 
 N004 · The costs of the process and of the liquidation.
@@ -48,7 +48,7 @@ N009 · With fourteen. Only as much as the security was worth. The other twenty-
 N010 · On the third step stand the people from the office. They aren't workmen, they're the other employees. It's fewer months for them. How many? Twelve.
 > 3 C: "12 MONTHS · 4 UNSECURED FINANCIAL CREDITORS"
 
-N011 · On the fourth, those who lent money without any security. The bank's other twenty-six crore stand here too.
+N011 · On the fourth, those who lent money without any security. The bank's other twenty-six crore stand here as well.
 > 3 C: "12 MONTHS · 4 UNSECURED FINANCIAL CREDITORS"
 
 N012 · And only now, on the fifth step, somebody comes who usually likes to be right at the front. Who?
@@ -95,7 +95,7 @@ N024 · There stand the workmen with two crore, and the banks with fourteen, the
 N025 · Nothing. Two and fourteen are sixteen. The third step's dry already.
 > 5 B: "16 − 16 = 0"
 
-N026 · The third step's dry. And Shivappa stands on the sixth.
+N026 · And Shivappa stands on the sixth.
 > 5 C: "Shivappa: ₹ ?"
 
 N027 · Not one rupee. He is quiet for a while. Then he says, at least now I know why. Nobody ever told me that before.
@@ -116,7 +116,7 @@ N030 · Dissolution. The order goes to the Registrar of Companies within seven d
 N032 · Before we take the calculator again, two short points from the syllabus. In old books there's a fast track. Ninety days for small companies, forty-five more at most. It's been gone since the twenty-sixth of May twenty twenty-six.
 > 6 C: "FAST TRACK process, 90 + 45 days: ✗ omitted 26 MAY 2026"
 
-N033 · Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. But it's only on paper. The Government hasn't switched it on yet. So if a lender comes today, may he use the fast track, the new one, or neither?
+N033 · Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. But it's only on paper. The Government hasn't brought it into force yet. So if a lender comes today, may he use the fast track, the new one, or neither?
 > 6 C: "New CREDITOR-INITIATED process: 150 + 45 days · enacted, not notified → usable today: old / new / neither?" · H: 7 s
 
 N034 · Neither.
@@ -125,7 +125,7 @@ N034 · Neither.
 
 ## Closing the shop with paid bills
 
-N035 · And the second point. Somebody can also close his firm without being broke. He's old, his children live in Pune, and all the bills are paid. That's called voluntary liquidation. What mustn't have happened there?
+N035 · And the second point. Somebody can also close his firm without being broke. He's old, his children live in Pune, and he simply wants to stop. That's called voluntary liquidation. But one thing mustn't have happened in the firm. What?
 > 7 C: "VOLUNTARY LIQUIDATION only if there was no ?" · H: 5 s
 
 N036 · A default. Most of the directors declare that the firm can pay everybody. Within four weeks, the shareholders decide it with a special resolution. And if there are still debts, the creditors must agree too, two thirds of them by value, within seven days.
@@ -140,7 +140,7 @@ N038 · No. Sixty per cent isn't enough. It takes nearly sixty-seven.
 N039 · Then the Registrar and the Board are told, again within seven days. Since May twenty twenty-six, the whole thing must be done within one year. And they can change their mind now, and stop it, with the same majorities.
 > 7 C: "REGISTRAR and IBBI told in 7 DAYS · finished within 1 YEAR · may be stopped by the same majorities"
 
-N040 · At the end there's the dissolution here too. For taking this order to the Registrar, there are fourteen days here. And in the other liquidation, the one of Golden Grain?
+N040 · At the end there's the dissolution here too. This order must go to the Registrar within fourteen days. And in the other liquidation, the one of Golden Grain?
 > 7 C: "Dissolution order to the REGISTRAR: voluntary 14 DAYS · ordinary ?" · H: 5 s
 
 N041 · Seven.
@@ -228,7 +228,7 @@ N065 · Preference.
 ## Down the stairs
 
 N066 · Walk down the stairs. What stands on each of the eight steps?
-> 10 C: "STEPS 1 to 8 = ?" · H: 22 s
+> 10 C: "STEPS 1 to 8 = ?" · H: 30 s
 
 N067 · Costs. Workmen for twenty-four months, with the banks that gave up their security. Employees for twelve months. Lenders without security. The State for two years, with the banks that fell short. All the rest. Preference shares. Ordinary shares.
 > 10 M: "s. 53 WATERFALL: 1 COSTS · 2 WORKMEN 24 months + SECURED who gave up security ( to its value, 26 May 2026 ) · 3 EMPLOYEES 12 months · 4 UNSECURED LENDERS · 5 GOVERNMENT 2 years + shortfall of banks that sold by themselves · 6 REST, suppliers · 7 PREFERENCE · 8 EQUITY | equal proportion within a step | DISSOLUTION → REGISTRAR 7 days | FAST TRACK 90 + 45 omitted · CREDITOR-INITIATED 150 + 45 not yet in force | VOLUNTARY: no default · majority of directors · 4 weeks · 2/3 creditors 7 days · 1 year · 14 days"

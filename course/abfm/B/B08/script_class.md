@@ -27,10 +27,10 @@ N003 · And if you put next year's figures into a balance sheet and a profit and
 N004 · For how far ahead does one look? Up to one year, that's short. One to five years, medium. More than five, long.
 > 2 C: "SHORT: up to 1 year · MEDIUM: 1 to 5 years · LONG: more than 5 years"
 
-N005 · What can the short look do that the others can't? It is the most accurate. You see early when the cash gets low, and you can go to the bank before it burns.
+N005 · What can a short-term forecast do that the others can't? It is the most accurate. You see early when the cash gets low, and you can go to the bank before it burns.
 > 2 C: "SHORT TERM: most ACCURATE · sees a cash gap EARLY · better control of stock · credit line in time"
 
-N006 · The medium look was asked too. Its advantage? Machines and loan instalments run over some years, so you can lay them side by side. And it is still fairly reliable.
+N006 · The medium-term forecast was asked too. Its advantage? Machines and loan instalments run over some years, so you can lay them side by side. And it is still fairly reliable.
 > 2 C: "MEDIUM TERM: machines + loan repayment planned together · still reliable"
 
 N007 · The long one is for new factories and for the big question where the company wants to go. But it is the most uncertain.
@@ -45,7 +45,7 @@ N009 · Liquidity. It shows how much money is missing in the short term.
 
 ## Fifty days without money
 
-N010 · In the short term, everything is about one question. How long is Shailaja's money on its way? She buys steel, and it lies in the store for forty days.
+N010 · In the short term, everything is about one question. How long is Shailaja's money tied up? She buys steel, and it lies in the store for forty days.
 > 3 C: "INVENTORY period: 40 days"
 
 N011 · Then she sells the tools, and the dealer pays after thirty-five days. But she herself pays the steel dealer only after twenty-five.
@@ -75,7 +75,7 @@ N017 · Whoever buys a machine with a loan for ninety days will get a phone call
 N018 · Now, how do we forecast sales? Dattatreya takes the last three months. Four hundred hand pumps, then four hundred and sixty, then five hundred and twenty. How many next month?
 > 4 C: "Month 1: 400 · month 2: 460 · month 3: 520 → month 4?"
 
-N019 · The simplest way is the average. All three together by three. Four hundred and sixty.
+N019 · The simplest way is the average. Add all three and divide by three. Four hundred and sixty.
 > 4 B: "SIMPLE MOVING AVERAGE (SMA) = (400 + 460 + 520) ÷ 3 = 1,380 ÷ 3 = 460"
 
 N020 · Why moving? Because next month the oldest one drops out, and the newest comes in.
@@ -114,14 +114,14 @@ N029 · A part of it her suppliers carry, for she pays them later. Ten paise per
 N030 · And a part she earns herself. Ten per cent of the new sales, six point eight. She keeps half of it, three point four.
 > 5 B: "Profit kept: 68 × 10% × 50% = ₹3.4 crore"
 
-N031 · Now with eight crore more of sales. Times seventy-five paise is six. Times ten paise is zero point eight. So six, minus zero point eight, minus three point four. One point eight crore are missing. Additional funds needed, A-F-N.
+N031 · Now with eight crore more of sales. Times seventy-five paise is six. Times ten paise is zero point eight. So six, minus zero point eight, minus three point four. One point eight crore is missing. Additional funds needed, A-F-N.
 > 5 B: "ADDITIONAL FUNDS NEEDED (AFN) = 6.0 − 0.8 − 3.4 = ₹1.8 crore"
 
 N032 · Two traps. The profit is taken from the new sales, not from the old ones. And a bank loan doesn't belong to the suppliers' credit, for it doesn't grow by itself.
 > 5 C: "✓ profit on NEW sales · ✗ loans among 'spontaneous' liabilities"
 
 N033 · Now you. Sales rise from two hundred to two hundred and forty lakh. Assets are half of the sales, suppliers fifteen per cent. Margin five per cent, and sixty per cent of it is kept. How much new money does she need from outside?
-> 5 C: "Sales 200 → 240 · assets 50% · suppliers 15% · margin 5% · kept 60% (₹ lakh) → AFN?" · H: 30 s
+> 5 C: "Sales 200 → 240 · assets 50% · suppliers 15% · margin 5% · kept 60% (₹ lakh) → AFN?" · H: 38 s
 
 N034 · Twenty, minus six, minus seven point two. Six point eight lakh.
 > 5 B: "40 × 0.50 = 20 · 40 × 0.15 = 6 · 240 × 0.05 × 0.60 = 7.2 · AFN = ₹6.8 L"
@@ -153,7 +153,7 @@ N041 · And in the middle of the year, eleven hundred pumps are made instead of 
 N042 · So one adapts the budget to what was really made. The flexible budget. Only then can you see who really wasted something.
 > 6 C: "FLEXIBLE budget: variable costs adjusted to ACTUAL volume"
 
-N043 · Every rupee from zero, like the first time. Which budget?
+N043 · Each department must justify every rupee again, as if there'd never been a last year. Which budget?
 > 6 C: "Justify everything from nought → ?" · H: 5 s
 
 N044 · Zero-based.

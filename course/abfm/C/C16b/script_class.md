@@ -1,6 +1,6 @@
 # C16b · "Whose Money, Exactly?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/8.5; r2 Gemini 3 8.5/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 8.5 / 9 / 9 / 9 · Gemini 1 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: C5.8, C5.9 — Leveraged buyout, management buyout; financing of mergers and acquisitions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`. Banks MAY fund an acquisition since 2026 (C_status.md, correction 1).
@@ -24,7 +24,7 @@ N003 · That really exists, says Padmini. Today, how one buys with borrowed mone
 
 ## The firm pays for itself
 
-N004 · One buys a firm, sixty to eighty per cent of the price with debts. The firm's own assets serve as the pledge. And the debts are paid out of whose cash, the buyer's or that of the firm that was bought?
+N004 · You buy a firm, and sixty to eighty per cent of the price is borrowed. The firm's own assets serve as the pledge. And the debts are paid out of whose cash, the buyer's or that of the firm that was bought?
 > 2 C: "Debt 60% to 80% of the price · secured on the target's ASSETS · repaid from whose cash?" · H: 6 s
 
 N005 · That of the firm that was bought. That's a leveraged buyout, an L-B-O.
@@ -120,7 +120,7 @@ N031 · Akash writes four times into his notebook, and underlines it. Then Padmi
 N032 · Ten. Out of twenty. Half is gone, though the firm lost only a seventh.
 > 5 B: "OWNER: 20 → 10 = −50% · firm: −14%"
 
-N033 · The debts have made his luck bigger, and his bad luck too. Rohini's business is still cashews. Has the cashew business itself become riskier through the debts?
+N033 · The debt has made his gain bigger, and it makes a loss bigger too. Rohini's business is still cashews. Has the cashew business itself become riskier through the debts?
 > 5 C: "More debt → BUSINESS risk up?" · H: 6 s
 
 N034 · No. The rain and the price of raw nuts are the same as before. What's risen is the other risk. Which one?
@@ -165,7 +165,7 @@ N045 · Third plank, how much. All the banks together, at most three quarters of
 N046 · Three hundred crore. And one hundred of its own.
 > 6 B: "400 × 75% = ₹300 crore · own funds ₹100 crore"
 
-N047 · Fourth, after the deal the group may not have more than three rupees of debt to one of its own. And fifth, the bank itself. It may put at most a fifth of its capital into such loans. A bank has capital of ten thousand crore. How much may it lend for takeovers?
+N047 · Fourth, after the deal the group may not have more than three rupees of debt for one rupee of its own money. And fifth, the bank itself. It may put at most a fifth of its capital into such loans. A bank has capital of ten thousand crore. How much may it lend for takeovers?
 > 6 C: "4 GROUP debt : equity ≤ 3 : 1 · 5 bank's total ≤ 20% of eligible CAPITAL · capital ₹10,000 crore → ?" · H: 7 s
 
 N048 · Two thousand crore.
@@ -174,7 +174,7 @@ N048 · Two thousand crore.
 
 ## The whole menu
 
-N049 · So with what else can Nazeer pay? In four past questions on how to pay for a takeover, the right option was simply all of it together. Cash of his own and new shares, loans and mixtures. But one word was behind it which you should be able to explain. The deal has to be closed on Friday. The big loan only comes in nine months. What does one take for the gap?
+N049 · So with what else can Nazeer pay? In four past questions on how to pay for a takeover, the right option was simply all of it together. Cash of his own and new shares, loans and mixtures. But one word stood in the options, and you should be able to explain it. The deal has to be closed on Friday. The big loan only comes in nine months. What does one take for the gap?
 > 7 C: "FINANCING: own cash · shares · debt · hybrids · a COMBINATION | gap of a few months → ?" · H: 6 s
 
 N050 · A bridge loan. It lasts six to eighteen months, and its interest climbs, so that one gets off the bridge.
@@ -216,7 +216,7 @@ N061 · Yes, and the interest saves tax. But he's got to pay. With new shares it
 
 ## Case: Hosagunda Resorts
 
-N062 · Five marks from Sagara. A fund, led by Roshan, wants to buy Hosagunda Resorts, a private company. The price is one hundred twenty crore. Ninety are borrowed, thirty are its own. Hegga has run the hotel for years and stays.
+N062 · Five marks from Sagara. A fund, led by Roshan, wants to buy Hosagunda Resorts, a private company. The price is one hundred twenty crore. Ninety crore are borrowed, thirty crore are its own. Hegga has run the hotel for years and stays.
 > 8 C: "Case · Hosagunda Resorts Private Limited · price ₹120 crore = debt 90 + own 30 · Roshan ( fund ), Hegga ( manager )"
 
 N063 · Question one. What's this kind of purchase called?
@@ -295,9 +295,9 @@ N085 · Earn-out.
 ## The good tenant, once more
 
 N086 · Shut your eyes and walk through the house. What's a good tenant like? Which three floors are there? And which fence has the RBI built?
-> 10 C: "Good target · 3 floors · RBI fence → ?" · H: 20 s
+> 10 C: "Good target · 3 floors · RBI fence → ?" · H: 26 s
 
-N087 · Steady cash and few debts, with solid things for a pledge. Then the bank, the mezzanine and the owner. And the fence is five hundred crore, with three good years. And three quarters at most.
+N087 · Steady cash, few debts, and solid assets that it can pledge. Then the bank, the mezzanine and the owner. And the fence is five hundred crore, with three good years. And three quarters at most.
 > 10 M: "LBO: 60% to 80% debt, target's cash · MBO own managers, MBI outsiders | SENIOR → MEZZANINE (+ warrants) → EQUITY | exit equity = value − debt; ÷ equity in = multiple; levers: debt, EBITDA, multiple | s. 67(2): public company ✗ | RBI 2026: non-financial buyer, control, ≥ ₹500 crore, 3 years' profit, ≤ 75%, 3 : 1, 20% | bridge 6 to 18 months · earn-out · seller note · ECB ✓ control"
 
 N088 · At home, do the sum for a flat in your town. Twenty of your own, sixty borrowed. What happens to your twenty if the price falls by ten per cent?

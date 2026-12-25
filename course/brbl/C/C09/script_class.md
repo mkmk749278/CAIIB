@@ -75,13 +75,13 @@ N019 · Savitri writes in her own hand on a slip of paper, if we ever sell, tell
 
 ## If nothing comes in
 
-N020 · You know the receipts that he sells to the qualified buyers. In the registration office, a house needs a stamp and a signature for each new owner. A receipt doesn't. No registration, neither for the first one nor when it's passed on.
+N020 · How does Mister Damle get his money? He sells security receipts to the qualified buyers, you know them. In the registration office, a house needs a stamp and a signature for each new owner. A receipt doesn't. No registration, neither for the first one nor when it's passed on.
 > 4 C: "SECURITY RECEIPT issued or sold on: ✗ no compulsory REGISTRATION"
 
 N021 · And each scheme's got its own books.
 > 4 C: "Separate ACCOUNTS for each scheme"
 
-N022 · But what if nothing comes in from the loans? Then the investors can call a meeting, and what they decide binds Mister Damle. You know a sixty from the banks. Here it's more, seventy-five per cent of the receipts.
+N022 · But what if nothing comes in from the loans? Then the investors can call a meeting, and what they decide binds Mister Damle. When several banks act together, you know the sixty per cent. Here it's more, seventy-five per cent of the receipts.
 > 4 C: "Meeting of qualified buyers: ≥ 75% of the receipts of THAT scheme ( banks: 60 )"
 
 N024 · Let's do it. This scheme has issued eighty crore of receipts. Another scheme of the same company has a hundred twenty. In the first one, two investors want a meeting, with thirty-eight and twenty-four crore. How much is needed?
@@ -102,19 +102,19 @@ N027 · Now to the mill. You said there are seven ways, says Imran, and only one
 N027a · And in the fourth, the mill can't pay a part of the debt, but it can give a part of itself. What does the debt turn into?
 > 5 C: "4 debt → ?" · H: 6 s
 
-N028 · Shares. Then the mill partly belongs to him, and he earns along with it. This came in twenty thirteen, and it also counts for the time before that.
+N028 · Shares. Then the mill partly belongs to him, and he earns along with it. This came in twenty thirteen, and it also counts for loans that were taken over before.
 > 5 C: "4 debt → SHARES ( added 2013, valid from the start )"
 
-N029 · The other three you know from the glue. He enforces the security. He takes possession. And he takes over?
+N029 · The other three are the hard ones. He enforces the security. He takes possession. And he takes over?
 > 5 C: "5 ENFORCE the security · 6 take POSSESSION · 7 take over ?" · H: 6 s
 
-N030 · The management. And which one hurts, asks Imran. The one with the gate, says Mister Damle, and puts one sugar packet back into his pocket.
+N030 · The management. And which one hurts, asks Imran. The one where we lock the gate, says Mister Damle, and puts one sugar packet back into his pocket.
 > 5 C: "7 the MANAGEMENT · all under RBI's directions"
 
 N031 · Then he may also do other jobs. Collect debts for a bank as an agent. Or be a receiver, if a court wants it. Or a manager. But as a manager only if he doesn't have to answer for its debts with his own money, the law calls that a pecuniary liability. A hotel offers him the job, and he'd have to pay its old electricity bills himself. May he?
 > 5 C: "Also: recovery AGENT · RECEIVER · MANAGER without PECUNIARY LIABILITY · hotel + its old bills → ?" · H: 6 s
 
-N032 · No. And everything else, let's say his own hotel, only if the RBI has agreed beforehand.
+N032 · No. And any other business, let's say a hotel, only if the RBI has agreed beforehand.
 > 5 C: "✗ · any other business: PRIOR APPROVAL of the RBI"
 
 
@@ -126,7 +126,7 @@ N033 · Suppose they've sold. Half a year later, Mister Damle says that the bank
 N035 · But there's nothing about arbitration in our contract, says Savitri. Does that help her?
 > 6 C: "No arbitration clause in the deed → free to choose?" · H: 6 s
 
-N036 · No. The law pretends that both have signed it.
+N036 · No. The law treats them as if both had signed an arbitration agreement.
 > 6 C: "✗ deemed written agreement"
 
 N037 · And if it isn't the bank who's quarrelling with him, but Shivappa? Does he go to the arbitrator as well?
@@ -172,7 +172,7 @@ N048 · None.
 > 8 C: "NIL, s. 8F"
 
 N049 · Question four. Can the insurer alone call the meeting?
-> 8 C: "4. 30 ÷ 50 = ? % ≥ 75%?" · H: 8 s
+> 8 C: "4. 30 ÷ 50 = ? % ≥ 75%?" · H: 12 s
 
 N050 · Sixty per cent. No, it isn't enough.
 > 8 B: "60% < 75% ✗"
@@ -229,7 +229,7 @@ N065 · The Reserve Bank, after it's heard him.
 ## The way of the mill
 
 N066 · Suppose the mill were sold. Tell its way, from the contract to the quarrel. What passes over, who's told, what are the seven ways, and who settles it?
-> 10 C: "PASSES OVER · TOLD · 7 WAYS · QUARREL → ?" · H: 25 s
+> 10 C: "PASSES OVER · TOLD · 7 WAYS · QUARREL → ?" · H: 38 s
 
 N067 · Everything passes over, without stamp duty, even the cases. The borrower may be told, and then he pays the new one. Four gentle ways and three hard ones, from more time up to taking over the management. Bank and buyer go to arbitration.
 > 10 M: "SALE: agreement or bonds · all rights and security pass · no stamp duty ( s. 8F ) · cases go on, bank's consent · several DRTs → DRAT joins them | NOTICE s. 6: may · told: pays the ARC · not told: bank holds in trust | RECEIPTS: no registration, separate accounts, meeting 75% of THAT scheme | 7 MEASURES s. 9: reschedule, settle, sell or lease, shares, enforce, possession, management | OTHER WORK: agent, receiver, manager without money liability | QUARREL s. 11: bank, ARC, investor → arbitration; borrower → DRT | RBI: directions, information, inspection, removal after hearing"
