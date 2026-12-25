@@ -41,7 +41,7 @@ ok('its clock starts when the first is done', gives(pool.decide(J, s, T + 130 * 
 s = state('1', '2'); k = 'q'; J = {k: job(T, slug='STAGE_A1')}; pool.decide(J, s, T); J[k]['answered'] = T + 9; pool.decide(J, s, T + 10)
 J = {k: job(T + 20, slug='STAGE_A1'), 'z': job(T + 11, working=T + 12)}; s['held'] = {'z': dict(g='1', asked=T + 11, given=T + 11)}
 ok('a lesson round waits for its own builder', gives(pool.decide(J, s, T + 60)), [])
-ok('but not for ever', gives(pool.decide(J, s, T + 71 * MIN)), [(k, '2')])
+ok('but not for ever', gives(pool.decide(J, s, T + 31 * MIN)), [(k, '2')])
 s = state('1'); J = {'a': job(T)}; pool.decide(J, s, T); J['a']['asked'] = T + 100
 ok('a new round goes to the same Gemini', gives(pool.decide(J, s, T + 101)), [('a', '1')])
 s = state('1', '2'); J = {'a': job(T, working=T + 5 * MIN)}; pool.decide(J, s, T + 20 * MIN)
@@ -73,7 +73,7 @@ ok('all parts saved', pool.missing([A + '.md.docx', A + '_part2.md.docx', A + '_
 ok('another task\'s part2 in the text does not count', pool.missing([A + '.md'], 'read gemini_ABM_FACTS_AB_r1_part2.md', A + '.md'), [])
 ok('an older round does not count', pool.missing([A + '.md', 'from_gemini_ABM_PLAN_A_r2.md'], 'Part 1 of 2: x', 'from_gemini_ABM_PLAN_A_r2.md'), [2])
 s = state('1', '2'); J = {'a': job(T)}; pool.decide(J, s, T); J['c'] = job(T + 1); pool.decide(J, s, T + 2); s['held']['c']['g'] = '1'; J['c']['answered'] = T + 40 * MIN
-ok('a job left behind for a newer one goes to another Gemini', gives(pool.decide(J, s, T + 41 * MIN)), [('a', '2')])
+ok('a job left behind for a newer one goes to another Gemini', gives(pool.decide(J, s, T + 75 * MIN)), [('a', '2')])
 ok('and the one that left it does not rest', s['geminis']['1'].get('rest', 0), 0)
 s = state('1'); J = {'p': job(T), 'x': job(T + 5)}; J['p']['slug'] = 'ABFM_PLAN_C1'; J['x']['slug'] = 'ABFM_SCRIPT_A02'
 ok('a class script goes ahead of an older plan', gives(pool.decide(J, s, T + 9))[0], ('x', '1'))
