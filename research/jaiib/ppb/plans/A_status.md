@@ -25,7 +25,9 @@ Plans: `PLAN_A01_A05.md` to `PLAN_A18_A24.md`. **This file wins over the plans.*
 | A19 Lockers | lockers | | A19b Portfolio, merchant banking · A19c Government schemes, agency business (split 25 Dec) | the rest of A19 |
 | A20 Financial inclusion | inclusion | | A20b Inclusion, Jan Dhan, literacy, RSETI (split 25 Dec) | A20 keeps correspondents, facilitators, kiosk, ultra small branch |
 | A21 Secrecy, care, rights, complaints inside | silence and path | | A21b RBI Ombudsman (split 25 Dec) | the rest of A21 |
-| A24 Right to Information: who may ask, what | 1-4 | | A24b RTI: time, appeal, commissions, penalty | 5-8 of A24 |
+| A22 Who is a consumer, rights, practices | the Act, consumer | | A22b Authority, councils, commissions (split 25 Dec) | the rest of A22 |
+| A23 Complaint, mediation, appeal | procedure | | A23b Product liability, unfair contracts, data (split 25 Dec) | the rest of A23 |
+| A24 RTI: who, whom, what | right and exemptions | | A24b Officers, request, fee, time · A24c Appeal, commissions, penalty (split 25 Dec) | the rest of A24 |
 
 All others stay one class (34 in Module A). A revision class (AR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
 

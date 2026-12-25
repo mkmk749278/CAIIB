@@ -3,7 +3,7 @@
 - Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A21 (secrecy, care, customer rights, complaints inside the bank)
 - Syllabus: A18.1 (secrecy), A18.2 (care), A18.5–A18.7 (customer rights, caution, duties of customers), A19.1 (grievance redressal), C7.13 (Internal Ombudsman).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vithal (wants to know about his brother), Parvathi (22, zero-balance account). Case: Vedavathi Commercial Bank, Chitradurga: Roopa, Ismail, Janaki, Kushal.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Vithal (wants to know about his brother), Parvathi (22, zero-balance account). Case: Gangavali Commercial Bank, Ankola: Roopa, Ismail, Janaki, Kushal.
 - Greeting / goodbye: fresh for A21.
 
 ---
@@ -240,11 +240,11 @@ N055 · By the twenty-fifth of April, and by the fifth of May.
 
 > 1 C: "5 + 20 = 25 April · 30 days = 5 May"
 
-## Chitradurga, Vedavathi Commercial Bank
+## Ankola, Gangavali Commercial Bank
 
-N056 · Up to the fort now, to Chitradurga. At Vedavathi Commercial Bank it is Roopa's first week alone at the desk.
+N056 · Down to the sea now, to Ankola. At Gangavali Commercial Bank it is Roopa's first week alone at the desk.
 
-> 1 C: "Case: Vedavathi Commercial Bank, Chitradurga · Roopa"
+> 1 C: "Case: Gangavali Commercial Bank, Ankola · Roopa"
 
 N057 · Ismail lets a shop to a trader. He wants to know from Roopa if the trader has money enough for the rent. May she tell him?
 

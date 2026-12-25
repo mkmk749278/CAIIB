@@ -3,7 +3,7 @@
 - Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A20 (business correspondents, facilitators, kiosk, ultra small branch)
 - Syllabus: A16.2 (BC and BF model), A16.3 (kiosk, ultra small branches).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri in the village of Devalapura; Eerappa (grocer), Girijamma (retired teacher), Mallige. Case: Bhadra Commercial Bank, Sringeri: Sumanth, Jose, Lalitha, Farida.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri in the village of Devalapura; Eerappa (grocer), Girijamma (retired teacher), Mallige. Case: Bhadra Commercial Bank, Hosanagara: Sumanth, Jose, Lalitha, Farida.
 - Greeting / goodbye: fresh for A20.
 
 ---
@@ -212,11 +212,11 @@ N048 · Every correspondent hangs on one real branch, though, which watches over
 
 > 1 C: "Each BC outlet is attached to a base branch"
 
-## Sringeri, Bhadra Commercial Bank
+## Hosanagara, Bhadra Commercial Bank
 
-N049 · In the hills, in Sringeri, Sumanth has to find people for eleven villages. Bhadra Commercial Bank has sent him. You sit beside him in the jeep.
+N049 · In the hills, in Hosanagara, Sumanth has to find people for eleven villages. Bhadra Commercial Bank has sent him. You sit beside him in the jeep.
 
-> 1 C: "Case: Bhadra Commercial Bank, Sringeri · Sumanth"
+> 1 C: "Case: Bhadra Commercial Bank, Hosanagara · Sumanth"
 
 N050 · Jose has a petrol pump. He wants to take deposits and pay out cash for the bank. Can he, and as what?
 

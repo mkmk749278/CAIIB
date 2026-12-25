@@ -3,7 +3,7 @@
 - Status: **c1 written by Claude (25 Dec 2026)** · Split second part of A21 (RBI Integrated Ombudsman Scheme)
 - Syllabus: A19.2, A19.3 (Banking Ombudsman, Integrated Ombudsman Scheme).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Bhaskara (tailor, customer of another bank). Case: Vaigai Commercial Bank, Madurai: Selvam, Mumtaz, Arockiam, Kannamma.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Bhaskara (tailor, customer of another bank). Case: Noyyal Commercial Bank, Tiruppur: Selvam, Mumtaz, Arockiam, Kannamma.
 - Greeting / goodbye: fresh for A21b.
 
 ---
@@ -210,11 +210,11 @@ N048 · The customer until the first of June, and the bank until the ninth.
 
 > 1 C: "1 June · 9 June"
 
-## Madurai, Vaigai Commercial Bank
+## Tiruppur, Noyyal Commercial Bank
 
-N049 · The night train takes us to Madurai. Selvam from Vaigai Commercial Bank has four letters on his table.
+N049 · The night train takes us to Tiruppur. Selvam from Noyyal Commercial Bank has four letters on his table.
 
-> 1 C: "Case: Vaigai Commercial Bank, Madurai · Selvam"
+> 1 C: "Case: Noyyal Commercial Bank, Tiruppur · Selvam"
 
 N050 · Mumtaz complained ten days ago, she has no answer yet, and she writes to the Ombudsman today. Will he take it?
 
