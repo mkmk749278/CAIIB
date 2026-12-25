@@ -1,6 +1,6 @@
 # A22 · "The Tailor and the Broken Machine" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A22 (what the Act is, who is a consumer, rights, defect and deficiency, trade practices)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8.5/9/8.5/9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A20.1–A20.5 (preliminary, definitions, rights).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Bhaskara (tailor). Case: Vamsadhara Commercial Bank, Srikakulam: Swathi, Appalaraju, Noor, Durga.
@@ -40,7 +40,7 @@ N007 · They buy on the internet: now it is covered. They were hurt by bad goods
 
 > 1 C: "E-COMMERCE covered · PRODUCT LIABILITY"
 
-N008 · They signed papers with cruel small print: now such a contract can be thrown out. They had to travel for a complaint: now it can be sent by computer.
+N008 · They signed one-sided contracts with cruel small print: now an unfair contract can be thrown out. They had to travel to file a complaint: now there is e-filing, by computer.
 
 > 1 C: "UNFAIR CONTRACTS · E-FILING"
 
@@ -48,7 +48,7 @@ N009 · And anyone who wants to avoid a long fight can sit down with a third per
 
 > 1 C: "MEDIATION"
 
-N010 · Besides these there is a new office that watches over all buyers together. We visit it next time.
+N010 · Besides these there is a new office that watches over all buyers together, the Central Consumer Protection Authority. We visit it next time.
 
 > 1 C: "New regulator: CCPA (next class)"
 
@@ -140,7 +140,7 @@ N031 · A defect sits in a thing. The needle bends, the milk is thin, the cloth 
 
 > 1 C: "DEFECT → GOODS: quality, quantity, potency, purity, standard"
 
-N032 · A deficiency sits in a service. The bank sleeps on your cheque, or it knows something and does not tell you.
+N032 · A deficiency sits in a service. The bank is late with your cheque, or it knows something and does not tell you.
 
 > 1 C: "DEFICIENCY → SERVICES: negligence, omission, hiding information"
 
@@ -170,7 +170,7 @@ N038 · There are quieter ones as well. He gives you no bill. Or he tells others
 
 > 1 C: "Also: no bill given · disclosing personal information given in confidence"
 
-N039 · And then there is a second kind. Here nobody lies, but your hands are tied. You want the gas cooker, and you only get it if you also buy the lighter and the pan.
+N039 · And then there is a second kind, the restrictive trade practice. Here nobody lies, but your hands are tied. You want the gas cooker, and you only get it if you also buy the lighter and the pan.
 
 > 1 C: "RESTRICTIVE TRADE PRACTICE: tie-in sale"
 
@@ -192,7 +192,7 @@ N043 · Restrictive. You are tied to something that you did not want.
 
 ## Six rights
 
-N044 · At our own counter you had five rights, one for each finger. The law for buyers has six. So we need the second hand.
+N044 · In RBI's Charter of Customer Rights you had five rights, one for each finger. The law for buyers has six. So we need the second hand.
 
 > 1 C: "CONSUMER RIGHTS, s. 2(9): SIX"
 
