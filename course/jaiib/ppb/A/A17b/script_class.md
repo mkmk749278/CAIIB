@@ -216,7 +216,7 @@ N049 · NACH.
 
 > 1 C: "NACH credit"
 
-N050 · Question four. The director asks, we shall have much more money lying idle then. Is that an advantage?
+N050 · Question four. The director asks, we will have much more money lying idle then. Is that an advantage?
 
 > 1 C: "Q4. More idle cash = goal?" · H: 6 s
 

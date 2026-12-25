@@ -1,6 +1,6 @@
 # A04b · "KYC: video onboarding, the central registry, watching the account" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c4, one more listener needed (25 Dec 2026)** · 11 of 11 past questions · last two listens 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching) · both listens were by the same Gemini, so the lock was taken back
+- Status: **c4.1 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: A3.1–A3.5 (Steps 4–8 of A04: V-CIP, periodic KYC updation & PEPs, wire transfers, stale instruments, DD cash rule, PAN & UCIC, CKYCR, transaction monitoring, MLM accounts, Highly Suspicious Account SOP).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Savithri (software engineer from Hosapete working in Bengaluru), Veeresh (local hardware shop owner). Case: Netravati Commercial Bank, Mangaluru: Rohan (officer), Hema, Firoz, Sudhakar.
@@ -72,7 +72,7 @@ N015 · So those are the steps. And what can spoil the call? First, the place. S
 
 > 1 C: "Customer must be physically in India (live GPS + Indian IP)"
 
-N016 · What if the address is from abroad? Or if somebody hides the true address behind a false one, which some people do with a VPN? Then the system must block the call.
+N016 · What if that internet address is from abroad? Or if somebody hides the true IP address behind a false one, which some people do with a VPN? Then the system must block the call.
 
 > 1 C: "Foreign IP or spoofed IP = BLOCK immediately"
 
@@ -222,7 +222,7 @@ N049 · You should not have to, says Gowri. The papers of all customers go to on
 
 > 1 C: "CKYCR = Central KYC Records Registry · operated by CERSAI (authorised by GoI)"
 
-N050 · CERSAI was set up as the register of loans against property, so that nobody pledges the same house to two banks. Then it got the KYC registry too. So not RBI, but CERSAI. Past exams have asked for this name again and again.
+N050 · CERSAI was set up as the register of loans against property, so that nobody mortgages the same house to two banks. Then it got the KYC registry too. So not RBI, but CERSAI. Past exams have asked for this name again and again.
 
 > 1 C: "Operator of CKYCR = CERSAI · Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
@@ -368,7 +368,7 @@ N083 · Four. A pay order is dated first March. Somebody brings it on tenth June
 
 > 1 C: "4. Pay order dated 1 March, brought on 10 June: pay?" · H: 9 s
 
-N084 · No. Three months were over on first June. For a pay order the same three months count as for a cheque.
+N084 · No. Three months were over on first June. A pay order has the same three-month validity as a cheque.
 
 > 1 C: "No: more than 3 months"
 

@@ -326,7 +326,7 @@ N075 · B is false. There it is seven days.
 
 > 1 C: "NRO: 7 days"
 
-N076 · Four. In which Act and Section stands the Overseas Citizen of India?
+N076 · Four. In which Act and Section do we find the Overseas Citizen of India?
 
 > 1 C: "4. OCI: which law?" · H: 6 s
 
@@ -356,7 +356,7 @@ N082 · One year, and five years. Third. An N-R-I borrows against his N-R-E depo
 
 > 1 C: "1 to 5 years · Memory 3: loan proceeds?" · H: 5 s
 
-N083 · Into the N-R-O. And the last. How many days has the year, when we count the interest of a dollar deposit?
+N083 · Into the N-R-O. And the last. How many days are in the year, when we count the interest of a dollar deposit?
 
 > 1 C: "NRO · Memory 4: day count?" · H: 4 s
 
@@ -364,7 +364,7 @@ N084 · Three hundred and sixty.
 
 > 1 C: "360"
 
-N085 · How would Philomina explain it to her neighbour? Ask only where the money was born. Born here, it is Ordinary, and it leaves slowly. Born outside, it is External, and it leaves when it likes. If it shall never become rupees at all, it is a dollar deposit. And who comes home for good, has one purse again.
+N085 · How would Philomina explain it to her neighbour? Ask only where the money was born. Born here, it is Ordinary, and it leaves slowly. Born outside, it is External, and it leaves when it likes. If it is never to become rupees at all, it is a dollar deposit. And who comes home for good, has one purse again.
 
 > 1 M: centre "A12: accounts of non-residents" · "NRO: India income · taxed · out USD 1 mn a year · FD 7 days · tourists too" · "NRE: foreign income · rupees · tax-free, freely out · FD 1 year · joint with resident relative F or S · no lien on savings · loan proceeds → NRO" · "FCNR(B): FD only, 1-5 years, foreign currency, 360 days, ARR + 250 / 350 bps, no exchange risk" · "SNRR: firms with business here · rupees · no interest · life of the contract (old 7 years)" · "Return: NRE at once resident / RFC · FCNR till maturity · PIO, OCI (s. 7A) like NRI · no senior / staff extra"
 

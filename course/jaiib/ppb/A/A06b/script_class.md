@@ -1,6 +1,6 @@
 # A06b · "Accounts of Companies, Trusts and Societies" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2, one more listener needed (25 Dec 2026)** · 25 of 25 past questions · last two listens 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching) · both listens were by the same Gemini, so the lock was taken back
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: A4.2 Non-individual accounts (Steps 5–6): Companies (OPC, Private, Public, Government, MOA/AOA, Form INC-20A, Board Resolution, joint operation, corporate partner), Trusts, and Cooperative Societies.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Srinivas (spice-packing company director), Meenakshi (temple & school trustee), Hanumantha (weavers' cooperative secretary). Case: Tungabhadra Bank, Ballari: Deepa (branch officer), Kiran, Anitha, Ramesh, Padma.
@@ -34,7 +34,7 @@ N005 · Why does a company need a birth certificate, asks Keerthana. Because in 
 
 > 1 C: "Companies Act, 2013 · Separate legal person · Perpetual succession"
 
-N006 · On the letterhead stands the word Limited. What is limited, asks Keerthana, its life? Thimmaiah laughs. No. What the owners can lose, if it fails. And there are three ways to answer that.
+N006 · On the letterhead is the word Limited. What is limited, asks Keerthana, its life? Thimmaiah laughs. No. What the owners can lose, if it fails. And there are three ways to answer that.
 
 > 1 C: "Three company types by member liability (s. 3(2))"
 
@@ -82,7 +82,7 @@ N014 · Now you. A small dairy company has forty members, and nobody may sell a 
 
 > 1 C: "Private firm (40 members) bought 60% by Public company · still private?" · H: 6 s
 
-N015 · He is wrong. Its new mother is a public company, so the law treats the dairy as public too.
+N015 · He is wrong. Its new parent is a public company, so the law treats the dairy as public too.
 
 > 1 C: "Wrong: it is a deemed public company"
 
@@ -198,7 +198,7 @@ N038 · Now Keerthana whispers. One of these trustees has not paid his car loan 
 
 > 1 C: "NO personal use · NO set-off of trust funds for trustee's personal debt (different capacity)"
 
-N038a · You remember the word set-off. The same person must stand on both sides. Here the loan is his own, and the account is the trust's. Even if he becomes insolvent, so that he cannot pay his debts at all, nobody may touch the temple's money. This has come up often in past exams.
+N038a · You remember the word set-off. It must be the same person on both sides. Here the loan is his own, and the account is the trust's. Even if he becomes insolvent, so that he cannot pay his debts at all, nobody may touch the temple's money. This has come up often in past exams.
 
 > 1 C: "Trustee's personal insolvency does NOT affect trust property"
 
@@ -258,7 +258,7 @@ N049 · A nominee, who has agreed in writing. And it is not too early. She may c
 
 > 1 C: "1 mandatory nominee (written consent) · Voluntary conversion any time"
 
-N050 · Fourth, a trustee, Ramesh. He wants to give the warehouse of the trust as security for a loan. Which paper does Deepa ask for, and what must stand in it?
+N050 · Fourth, a trustee, Ramesh. He wants to give the warehouse of the trust as security for a loan. Which paper does Deepa ask for, and what must it state?
 
 > 1 C: "4. Mortgage trust warehouse? What if all trustees die with no succession clause?" · H: 8 s
 
@@ -330,7 +330,7 @@ N065 · One. Two to two hundred. And seven, without an upper limit. Second, how 
 
 > 1 C: "1 · 2–200 · 7–∞ · 2. Government company threshold?" · H: 4 s
 
-N066 · At least fifty-one per cent. Third, how many clauses has the memorandum, and what happens to a loan outside its objects?
+N066 · At least fifty-one per cent. Third, how many clauses does the memorandum have, and what happens to a loan outside its objects?
 
 > 1 C: ">= 51% · 3. MOA clauses & loan outside Objects?" · H: 8 s
 

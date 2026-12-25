@@ -134,7 +134,7 @@ N029 · And the same mirror works for Arvind. The gold bonds and the plot that h
 
 ## Shares, from far away
 
-N030 · After the flat comes the next dream. Rohit wants to buy shares of Indian companies. There are again two ways, and again the question is only: shall the money be able to leave?
+N030 · After the flat comes the next dream. Rohit wants to buy shares of Indian companies. There are again two ways, and again the question is only: can the money leave again?
 
 > 1 C: "NRI buys Indian shares: repatriation or NON-repatriation basis"
 

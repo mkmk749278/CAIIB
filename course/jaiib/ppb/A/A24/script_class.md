@@ -120,7 +120,7 @@ N026 · He can have the files on a disk as well.
 
 > 1 C: "Electronic copy or printout"
 
-N027 · What he cannot do is to ask the officer, what would you do in my place, shall I go to court? That is advice. It does not lie in any cupboard.
+N027 · What he cannot do is to ask the officer, what would you do in my place, should I go to court? That is advice. It does not lie in any cupboard.
 
 > 1 C: "NOT: asking for legal advice or an opinion that is not on record"
 
