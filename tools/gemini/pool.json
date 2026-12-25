@@ -1,6 +1,7 @@
 {
  "note": "The shared Gemini work pool (owner, 2026-12-22). No addresses here: they are repo secrets. Paths start in My Drive.",
  "live": true,
+ "hold": 4,
  "geminis": {
   "1": {"tag": "GEMINI-1", "to": "HANDOFF_TO"},
   "2": {"tag": "GEMINI-2", "to": "GEMINI2_TO"},

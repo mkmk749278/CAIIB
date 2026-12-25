@@ -78,7 +78,7 @@ N019 · A hundred thousand dollars. Ten working days.
 
 ## The search
 
-N020 · And now the long part begins. From the fourth month on he looks. He looks at fifty firms, signs that he'll keep quiet, checks accounts. Then he writes a letter to one of them. Is that already binding?
+N020 · And now the long part begins. From the fourth month on he looks. He looks at fifty firms, signs that he'll keep quiet, checks accounts. Then he writes a letter of intent to one of them. Is that already binding?
 > 4 C: "MONTHS 4 to 18: SEARCH · due diligence · LETTER OF INTENT → binding?" · H: 5 s
 
 N021 · Not yet. Only the merger agreement's binding. Before that, he quickly fetches large investors who put in fresh money. You know them, private money in a public company.
@@ -96,7 +96,7 @@ N024 · Now the great question. How long does a SPAC have? The choices are six m
 N025 · Eighteen to twenty-four. In GIFT City it's what stands in the offer paper, thirty-six at the very most.
 > 4 C: "18 to 24 MONTHS ( US practice ) · GIFT CITY: as disclosed, ≤ 36 MONTHS"
 
-N026 · And a wrong sentence that came three times. It's taken off the exchange if it hasn't bought anything within one year.
+N026 · And a sentence that came three times. A SPAC is taken off the exchange if it hasn't bought anything within one year. Right or wrong?
 > 4 C: ""delisted if no deal within ONE YEAR" → ?" · H: 4 s
 
 N027 · Wrong. One year's too short.

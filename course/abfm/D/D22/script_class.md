@@ -18,7 +18,7 @@ N001 · The buyer from Kochi has sent a list with forty questions. How much wate
 N002 · Because he's on the stock exchange, says Swathi. Rank eight hundred seventy. And his report doesn't stop at his own gate.
 > 1 S: a long questionnaire on a workbench
 
-N003 · Today, what the two watchmen want, SEBI from the listed companies, R-B-I from the banks. And at the end, four things that India has started together with the world.
+N003 · Today, what the two watchmen want, SEBI from the listed companies, R-B-I from the banks. And at the end, green work that India does together with the world.
 > 1 C: "SEBI: green BONDS · REPORT of the top 1,000 · ESG FUNDS — RBI: its 5 VIEWS — INDIA'S initiatives"
 
 
@@ -78,16 +78,16 @@ N019 · Because the report also asks for the suppliers. Whoever supplies two per
 N020 · Is everything in it checked? A core of nine figures is, water, smoke, waste, wages and so on. The hundred fifty largest began with that. In the old rule it said, a full audit. Now you may choose something lighter.
 > 3 C: "BRSR CORE: 9 key topics · began with the TOP 150 · old: reasonable assurance · since March 2025: ASSESSMENT or ASSURANCE"
 
-N021 · A thousand, a hundred fifty. Which number belongs to the whole report, and which to the start of the checked core?
-> 3 C: "whole report = TOP ? · checked core began with TOP ?" · H: 5 s
+N021 · A thousand, a hundred fifty. A listed company stands at place four hundred. Does it have to write the report? And was it in the checked core at the start?
+> 3 C: "rank 400: report? · checked core at the start?" · H: 6 s
 
-N022 · A thousand, and a hundred fifty.
-> 3 C: "1,000 · 150"
+N022 · The report, yes. The core, not at the start.
+> 3 C: "✓ report: TOP 1,000 · ✗ core began with the TOP 150"
 
 
 ## Funds with a conscience
 
-N023 · A teacher wants to put money into shares, but not into tobacco. For people like her there are E-S-G funds. SEBI allows six kinds. One leaves out what's bad. One picks the best of every trade. One wants to change something.
+N023 · A teacher wants to put money into shares, but not into tobacco. For people like her there are E-S-G funds. SEBI allows six kinds. Exclusion leaves out what's bad. Best in class picks the best of every trade. Impact wants to change something.
 > 4 C: "ESG FUNDS, 6 kinds: EXCLUSION · best in class · integration · IMPACT · sustainable goals · TRANSITION"
 
 N024 · A fund says, no tobacco, no weapons, everything else is fine. Which kind?
@@ -159,7 +159,7 @@ N044 · I-F-S-C-A.
 
 ## Started in India
 
-N045 · And now what India has begun with others. In Gurugram there's a house in which more than a hundred countries work together on the sun.
+N045 · And now what India has begun with others. In Gurugram there's the International Solar Alliance. More than a hundred countries work together there on the sun.
 > 6 C: "INTERNATIONAL SOLAR ALLIANCE ( ISA ), GURUGRAM · begun 2015 · aim: 1 TRILLION dollars for solar by 2030"
 
 N046 · And for bridges and hospitals that don't fall down in the next storm there's a second alliance. C-D-R-I. What does the D stand for?
@@ -168,7 +168,7 @@ N046 · And for bridges and hospitals that don't fall down in the next storm the
 N047 · Disaster.
 > 6 C: "DISASTER · 2019"
 
-N048 · The question about the climate conference came like this. What's the main thing that you take away from it? Money for the climate has to come from many, and it has to flow faster.
+N048 · And one more thing from the exam, about the big yearly climate conference. What's its main message? Money for the climate has to come from many, and it has to flow faster.
 > 6 C: "climate conferences, key message: MOBILISE more climate FINANCE, public + private, together"
 
 N049 · SECI you know. The Solar Energy Corporation buys power from the solar parks and sells it on to the States. So both have a safe contract.

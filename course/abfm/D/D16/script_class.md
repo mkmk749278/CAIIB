@@ -45,7 +45,7 @@ N008 · Now the road. The exam gives you the steps mixed up. At the very beginni
 N009 · Then you collect. The dryers' numbers are your own. The weather comes from outside. Which one is first-party data?
 > 3 C: "1 COLLECT: own data = FIRST-PARTY · bought or outside data = THIRD-PARTY · dryers' numbers = ?" · H: 5 s
 
-N010 · The dryers'.
+N010 · The dryers'. The weather, from outside, is third-party data.
 > 3 C: "FIRST-PARTY"
 
 N011 · And they lie in three heaps. The sales are with Kabir, the repairs with Yazhini, the letters with the cook. No heap knows of the others. Such heaps are called silos, like closed towers for grain.
@@ -87,14 +87,14 @@ N022 · The fifth. Data mining is only one step on this road, not the whole of i
 
 ## Who does it?
 
-N023 · Yazhini asks, whom do I have to hire? There are three trades. One lays the pipes through which the data run. One builds the models. One makes tables and pictures out of it, and explains them to you.
+N023 · Yazhini asks, whom do I have to hire? There are three trades. The data engineer lays the pipes through which the data run. The data scientist builds the models. The data analyst makes tables and pictures out of it, and explains them to you.
 > 4 C: "DATA ENGINEER: pipes, stores · DATA SCIENTIST: models · DATA ANALYST: queries, dashboards, explains"
 
-N024 · Pipes, models, pictures. Give me the three names.
-> 4 C: "pipes = ? · models = ? · pictures = ?" · H: 7 s
+N024 · Kabir wants a picture for Monday that shows where the calls come from. Whom does he ask? And who guesses next month's calls with a model?
+> 4 C: "a picture for Monday = ? · a model for next month = ?" · H: 6 s
 
-N025 · Engineer, scientist, analyst.
-> 4 C: "ENGINEER · SCIENTIST · DATA ANALYST"
+N025 · The analyst. And the scientist. The engineer brings them both the water.
+> 4 C: "ANALYST · SCIENTIST · ENGINEER: the pipes"
 
 N026 · And then there's a fourth whom the exam loves. He walks through the firm, looks at how people work, and says how it could go better. He's called the business analyst.
 > 4 C: "BUSINESS ANALYST: examines OPERATIONS → recommends improvements in EFFICIENCY and EFFECTIVENESS"
@@ -114,7 +114,7 @@ N030 · Which of these isn't a kind of business analysis: as is, to be, gap? Or 
 N031 · All three belong to it.
 > 4 C: "ALL THREE are types"
 
-N032 · And what must he be able to do? Listen, think, solve problems, be exact, deal with people. In the exam the list also says, advanced programming.
+N032 · And what must he be able to do? Listen, think, solve problems, be exact, deal with people. In the exam the list also says, advanced programming. Does he need that?
 > 4 C: "SKILLS: critical thinking / problem solving / attention to detail / ADVANCED CODING → not needed = ?" · H: 5 s
 
 N033 · Programming isn't needed. He must understand people, not write code.

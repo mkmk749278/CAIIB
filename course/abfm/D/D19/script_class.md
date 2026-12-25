@@ -30,7 +30,7 @@ N004 · There's an organisation in Geneva that writes down how things are done p
 N005 · Swathi begins with her own house. How should a bank behave as a whole, so that its money does good? Who decides there, what's the plan, what are the dangers, does it say openly what it does? For that there's one number that stands above all the others.
 > 2 C: "a whole FINANCIAL HOUSE: governance · strategy · risk · impact · transparency"
 
-N006 · Thirty-two, two ten. Sustainable finance. That's the one with the nineteen times.
+N006 · Thirty-two, two ten. Sustainable finance, from October twenty twenty-two. That's the one with the nineteen times.
 > 2 C: "ISO 32210 = SUSTAINABLE FINANCE ( October 2022 ) · guidance for ALL financial organisations"
 
 N007 · Say it once yourself. Sustainable finance is I-S-O?
@@ -75,7 +75,7 @@ N017 · Swathi has twelve thousand loans in her branch's books. Dryers, but also
 N018 · It's got the number fourteen thousand ninety-seven. Investment and finance in connection with climate change, checked and reported.
 > 4 C: "ISO 14097 ( 2021 ) = assessing and REPORTING investments and finance related to CLIMATE CHANGE"
 
-N019 · It's made for those who give money. And it looks at three things. Does it fit the climate goals? Does it really change anything out there? And what can the climate do to my money? Whom do they tell?
+N019 · It's made for those who give money. And it looks at three things. Does it fit the climate goals? Does it really change anything out there? And what can the climate do to my money? The answers go to the shareholders, to the supervisor and to the public.
 > 4 C: "14097: for LENDERS and INVESTORS · 1 fits the goals? · 2 real effect? · 3 climate RISK to the money · reports to shareholders, supervisors, public"
 
 N020 · So now you've got the four. I give you the matter, you give me the number. Sustainable finance. The price of damage in rupees. Climate and finance. Costs and benefits.
@@ -123,7 +123,7 @@ N032 · And the way is always the same. You choose the project by the list. You 
 
 ## The leaf that lies
 
-N033 · A firm builds a sunshine roof, and washes its colours into the river in the evening. On the paper there's a leaf. That's a lie with a leaf, greenwashing.
+N033 · A firm puts solar panels on its roof, and in the evening it washes its dyes into the river. On the paper there's a leaf. That's a lie with a leaf, greenwashing.
 > 6 C: "GREENWASHING: looks green, isn't"
 
 N034 · Against that there's fourteen thousand one hundred. It helps to set down criteria for a single project. And it asks, does it do no serious harm in another place?
@@ -177,7 +177,7 @@ N047 · Because making it and throwing it away also cost something.
 N048 · A last little thing, for those who like to be exact. In Geneva there are groups that write such things. One writes about finance, group three twenty-two. One writes about the environment, group two zero seven.
 > 8 C: "committee ISO/TC 322 = finance · ISO/TC 207 = environment"
 
-N049 · Which one wrote thirty-two, two ten? Look at the first figures.
+N049 · Which one wrote thirty-two, two ten?
 > 8 C: "32210 written by TC 322 or TC 207?" · H: 4 s
 
 N050 · Three twenty-two. The loans with a leaf and the climate one come from the environment people.
@@ -264,7 +264,7 @@ N073 · Twenty twenty-two.
 N074 · Yazhini writes to the buyer again, and this time she's got something. Before she presses the button, give me the four great numbers, and the four parts.
 > 11 C: "4 NUMBERS → 4 matters · 14030: 4 PARTS" · H: 22 s
 
-N075 · The house, the list, the price, the climate. And bond, loan, sorting list and inspector.
+N075 · Thirty-two, two ten for the house. Fourteen thousand seven for costs and benefits, fourteen thousand eight for the price in money. Fourteen thousand ninety-seven for the climate. And the parts are bond, loan, sorting list and inspector.
 > 11 M: "32210: SUSTAINABLE FINANCE, 2022 · 14007: costs and benefits · 14008: MONEY VALUE · 14097: CLIMATE and finance, lenders report | 14030 GREEN DEBT: 1 bonds · 2 loans · 3 taxonomy · 4 verification | PROJECT: 14100 criteria, no harm, greenwashing · 14080 methods | FACTORY: 14001:2026 certificate · 14004 advice · 14040 / 44 life cycle | WHO: TC 322 finance, TC 207 environment"
 
 N076 · Look for a leaf on something in your kitchen. Is there a number beside it?

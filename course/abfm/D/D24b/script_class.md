@@ -108,7 +108,7 @@ N029 · The sponsor needs a new office, and his lawyer sends a bill. Does the bo
 N030 · No. That comes out of his own pocket.
 > 3 C: "✗ from the sponsor's own money"
 
-N031 · In GIFT City he can get at the interest for running costs. But only if the other shareholders agree, with three quarters, and without his own votes.
+N031 · In GIFT City he can get at the interest for running costs. But only if the other shareholders agree by special resolution, that's three quarters. His own votes don't count.
 > 3 C: "GIFT CITY: interest for running costs → SPECIAL RESOLUTION of holders OTHER than sponsors"
 
 N032 · And whose is the interest, by the way? The sponsor's, the bank's, or the shareholders'?
@@ -150,7 +150,7 @@ N042 · And the second trap. The sponsor has six and a quarter crore shares of h
 N043 · No. He gets nothing from the box. Only public shares are counted.
 > 4 C: "✗ only PUBLIC shares"
 
-N044 · Now Mr. Whitcombe's box. Two hundred million dollars, twenty million public shares, nine million of interest. And two hundred fifty thousand dollars of that went to the tax office.
+N044 · Now Mr. Whitcombe's box. Two hundred million dollars, twenty million public shares, nine million of interest. And two hundred fifty thousand dollars of that went to the tax office. How much is one public share worth?
 > 4 B: "( 200 + 9 − 0.25 ) ÷ 20 = ?" · H: 13 s
 
 N045 · Ten dollars and forty-four cents, nearly.

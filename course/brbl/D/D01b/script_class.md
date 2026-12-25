@@ -24,10 +24,10 @@ N003 · Mr. Sadashiva closes his newspaper. This is the most asked case in the w
 
 ## The house in Calcutta
 
-N004 · Eighteen years. From this birthday on you may sign. Before that you're a minor. And it makes no difference that a court's given you a guardian. In the old days that made it twenty-one.
+N004 · Eighteen years. From this birthday on you may sign, says section eleven. Before that you're a minor. And it makes no difference that a court's given you a guardian. In the old days that made it twenty-one.
 > 2 C: "MAJORITY: 18 YEARS completed ( Majority Act 1875 ) · old: 21 with a court guardian"
 
-N005 · Now the case. In Calcutta a young man called Dharmodas Ghose borrows money, twenty thousand rupees, and mortgages his house. He isn't of age yet. Then he goes to court himself and says, the mortgage doesn't count, I was a child.
+N005 · Now the case, Mohori Bibee against Dharmodas Ghose. She stood for the lender. In Calcutta a young man called Dharmodas Ghose borrows money, twenty thousand rupees, and mortgages his house. He isn't of age yet. Then he goes to court himself and says, the mortgage doesn't count, I was a child.
 > 2 C: "MOHORI BIBEE v. DHARMODAS GHOSE, 1903: a MINOR mortgaged his house for ₹20,000, then asked the court to cancel it"
 
 N006 · What did the highest court in London say? The mortgage holds. He may choose. Or it never existed.
@@ -102,7 +102,7 @@ N027 · Neither. There the partners sign, and the trustees.
 
 ## Was the yes free?
 
-N028 · Now the first pillar. Somebody's of age and clear in his head, and says yes. But why? Mr. Sharma, a branch manager, says to Mr. Gupta, sign the guarantee for your brother, or I'll see that you're charged with a crime. Mr. Gupta signs. Is he bound?
+N028 · Now the second pillar. Somebody's of age and clear in his head, and says yes. But why? Mr. Sharma, a branch manager, says to Mr. Gupta, sign the guarantee for your brother, or I'll see that you're charged with a crime. Mr. Gupta signs. Is he bound?
 > 4 C: ""sign, or I'll file a criminal case" → bound?" · H: 6 s
 
 N029 · No, if he doesn't want to be. That was coercion, a threat with something that's forbidden. He may choose.
@@ -111,10 +111,10 @@ N029 · No, if he doesn't want to be. That was coercion, a threat with something
 N030 · It's also coercion if somebody holds your lorry back until you sign.
 > 4 C: "also: keeping somebody's PROPERTY back unlawfully"
 
-N031 · The second's quieter. Mr. Verma needs five lakh for his daughter's operation, today. Mr. Das lends it to him, but only if he sells him his house for five lakh. It's worth thirty. Nobody's threatened. What was it?
-> 4 C: "needs ₹5 lakh TODAY · sells a ₹30 lakh house for ₹5 lakh · no threat = ?" · H: 6 s
+N031 · The second's quieter, undue influence. Mr. Verma needs five lakh for his daughter's operation, today. Mr. Das lends it to him, but only if he sells him his house for five lakh. It's worth thirty. Nobody's threatened. So why isn't it a free yes?
+> 4 C: "UNDUE INFLUENCE: needs ₹5 lakh TODAY · sells a ₹30 lakh house for ₹5 lakh · no threat → why not free?" · H: 6 s
 
-N032 · Undue influence. One's in need, and the other knows it and uses it.
+N032 · Because he's in need, and the other one knows it and uses it.
 > 4 C: "UNDUE INFLUENCE ( section 16 ): stronger side uses its power → voidable, court may set terms"
 
 N033 · Doctor and patient. Master and servant. A priest and an old widow. In all of these one has power over the other's will. If the deal's shockingly unfair, who has to prove that everything was all right?
@@ -132,10 +132,10 @@ N036 · No. That's the market, and the Act gives it as its own example.
 N037 · Third and fourth are both about something untrue. The dealer says, this press is two years old. He knows that it's nine. That's fraud.
 > 4 C: "FRAUD ( section 17 ): untrue, and he KNOWS it, wants to deceive"
 
-N038 · Another one says the same. But he believes it himself, because it was in his papers. What's that?
-> 4 C: "untrue, but he BELIEVES it = ?" · H: 4 s
+N038 · Another one says the same. But he believes it himself, because it was in his papers. That's misrepresentation. What's the one thing that makes it different from fraud?
+> 4 C: "untrue, but he BELIEVES it = MISREPRESENTATION ( section 18 ) · FRAUD differs by ?" · H: 5 s
 
-N039 · Misrepresentation. One thing's been changed, the intention.
+N039 · The intention. He didn't want to deceive.
 > 4 C: "MISREPRESENTATION ( section 18 ): no intent to deceive"
 
 N040 · If somebody says nothing about a defect, is that fraud?

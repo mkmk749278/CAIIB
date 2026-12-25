@@ -87,7 +87,7 @@ N022 · No. It'd have to be thirty-eight.
 N023 · And could the sponsor buy a firm that belongs to his wife? In America he has to say so openly. In GIFT City?
 > 3 C: "sponsor connected with the target: US → disclose · GIFT CITY → ?" · H: 4 s
 
-N024 · Not at all. No link between the sponsor and the firm.
+N024 · Not allowed at all. No link between the sponsor and the firm.
 > 3 C: "✗ PROHIBITED, disclosure doesn't help"
 
 
@@ -111,7 +111,7 @@ N029 · But the twenty play along. In America the sponsor's promised in writing 
 N030 · Thirty, and one. How many percent of the eighty is that?
 > 4 B: "30 ÷ 80 × 100 = ?" · H: 7 s
 
-N031 · Thirty-seven and a half. So in America he needs a yes from fewer than four out of ten of the public.
+N031 · A little over thirty-seven and a half. So in America he needs a yes from fewer than four out of ten of the public.
 > 4 B: "US: a little over 37.5% of the PUBLIC shares"
 
 N032 · In GIFT City they saw that. There the sponsor doesn't count at all. Only the eighty vote. How many are needed now?
@@ -162,11 +162,11 @@ N044 · How does it go, then? First you sign, and at the same moment the fresh i
 N045 · In GIFT City the last three years must be in there, checked.
 > 6 C: "GIFT CITY: target's AUDITED accounts for 3 YEARS"
 
-N046 · Third, the vote, and those who leave. Fourth, the money moves, and the name on the exchange changes. And the fifth, America wants a large report after that, within how many working days?
-> 6 C: "3 VOTE + REDEMPTION · 4 CLOSING: money moves, new TICKER · 5 US: Super 8-K within ? business days" · H: 4 s
+N046 · Third, the vote, and those who leave. Fourth, the money moves, and the name on the exchange changes. And fifth, America wants a large report after that, within four working days. The money moved on a Thursday. Is Tuesday still in time?
+> 6 C: "3 VOTE + REDEMPTION · 4 CLOSING: money moves, new TICKER · 5 US: Super 8-K within 4 business days · closing THURSDAY → TUESDAY in time?" · H: 6 s
 
-N047 · Four.
-> 6 C: "4"
+N047 · Yes. Friday, Monday, Tuesday, that's three.
+> 6 C: "✓ day 3 of 4"
 
 N048 · And since twenty twenty-four one more thing. The firm itself has to sign the papers, and also its bosses. If there's something wrong in it, who's liable?
 > 6 C: "US since JULY 2024: target and its directors SIGN too ( CO-REGISTRANT ) → wrong figures → liable = ?" · H: 5 s
