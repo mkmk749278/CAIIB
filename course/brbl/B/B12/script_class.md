@@ -1,6 +1,6 @@
 # B12 · "Lottery Tickets at the Top: What Is Free and What Needs Leave" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/8/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B3.2, B3.3 — FEMA, 1999: regulation and management of foreign exchange; authorised person.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), her cousin Alwyn (he); see `story_B.md`. Case: Padubidri Beach Bank, Padubidri (Shalet, Rohan).
@@ -140,7 +140,7 @@ N038 · On the list. This surprises nearly everybody.
 
 ## Bring it home
 
-N039 · Now Jacinta's fish. Section seven. Whoever sells abroad must declare it, with the full value. For goods, and for services just the same.
+N039 · Now suppose Jacinta sells fish abroad. That's section seven. Whoever exports must declare it, with the full value. For goods, and for services just the same.
 > 6 C: "s. 7, EXPORT: true DECLARATION of the FULL export value · goods AND services"
 
 N040 · And section eight. If somebody abroad owes you money, you must do everything reasonable to fetch it, and bring it home.
@@ -179,13 +179,13 @@ N049 · And if she won't sign, or if something looks wrong to him? What does he 
 N050 · He refuses, in writing. And he reports it to the RBI.
 > 7 C: "REFUSE IN WRITING + REPORT to RBI"
 
-N051 · And the customer may use the dollars only for what she signed. Whoever buys for a journey, and doesn't go, must give them back in time.
+N051 · And the customer may use the dollars only for what she signed. Whoever buys foreign money for a journey, and then doesn't go, must give it back in time.
 > 7 C: "s. 10(6): use for the DECLARED purpose, or SURRENDER in time, else a contravention"
 
 N052 · And now the number. Which section lets the RBI look into the books of an authorised person? Section twelve.
 > 7 C: "s. 12: RBI INSPECTS an authorised person"
 
-N053 · And section eleven? If he doesn't obey an order, or doesn't send a report? Up to ten thousand rupees. And two thousand for each further day.
+N053 · And section eleven? If the money changer doesn't obey an order, or doesn't send a report? A penalty of up to ten thousand rupees. And two thousand for each further day.
 > 7 C: "s. 11(3): up to ₹10,000 + ₹2,000 a day, by RBI"
 
 N054 · Three numbers next to each other. Ten, eleven, twelve. A dealer hasn't sent his report for four days. Which of the three is that?
@@ -200,7 +200,7 @@ N055 · Eleven. Ten is the licence, twelve the inspection.
 N056 · Five marks from the beach. Rohan at the Padubidri Beach Bank, a bank of the first category, has five customers in the queue.
 > 8 C: "Case · Padubidri Beach Bank · AD Category I · Rohan, Shalet"
 
-N057 · Question one. Shalet wants to send twenty thousand dollars to her daughter in Toronto, for the university. Leave from the RBI?
+N057 · Question one. Shalet wants to send twenty thousand dollars to her daughter in Toronto, for the university. Does she need permission from the RBI?
 > 8 C: "1. USD 20,000 for studies: prior RBI approval?" · H: 5 s
 
 N058 · No. Current account, inside the limit.
@@ -221,7 +221,7 @@ N062 · Yes. Each has two hundred fifty thousand, together half a million.
 N063 · Question four. A citizen of Nepal wants to buy a house at the beach. May he?
 > 8 C: "4. Nepali citizen buys a house in Padubidri?" · H: 5 s
 
-N064 · Only with leave from the RBI.
+N064 · Only with permission from the RBI.
 > 8 C: "Prior RBI approval (Rule 31)"
 
 N065 · Question five. The last one wants three thousand dollars, and won't say what for. What does Rohan do?

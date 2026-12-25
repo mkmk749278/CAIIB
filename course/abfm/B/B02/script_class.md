@@ -15,7 +15,7 @@
 N001 · Shailaja has an uncle in Dharwad with a lot of money and no opinion. At weddings he sits at the back and nods. If only shareholders were like that, she says. Then you'll like today, says Dattatreya.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Ten crore are needed for the pumps. Four she has herself. Six are open. And she doesn't want new people who vote. So there are two doors left for today, preference shares, and a loan from the bank.
+N002 · She needs ten crore for the pumps. Four crore she has herself, so six crore are missing. And she doesn't want new people who vote. So there are two doors left for today, preference shares, and a loan from the bank.
 > 1 B: "Needed ₹10 crore − own accruals ₹4 crore = ₹6 crore open"
 
 
@@ -114,7 +114,7 @@ N028 · Twelve plus one, thirteen. The average is a hundred. Thirteen per cent.
 N029 · Tejas has waited long enough. Here I come in, he says, and opens his bag. A term loan. From us, for five or seven years, for a machine and not for wages.
 > 6 C: "TERM LOAN: medium to long term (usually 3 to 10 years) · for FIXED ASSETS, not daily working capital"
 
-N030 · What do you want for it, asks Shailaja? The machine as security. And perhaps your land in addition. One thing for which we lend, one thing beside it.
+N030 · What do you want for it, asks Shailaja? The machine as security. And perhaps your land in addition. The machine that we lend for is the primary security. The land beside it is the collateral security.
 > 6 C: "Security: PRIMARY (the asset financed) + COLLATERAL (something more)"
 
 N031 · In the first year the pumps don't bring in anything yet. So she does not have to pay back any principal during that time. A moratorium, one or two years. But the interest goes on.
@@ -147,10 +147,10 @@ N038 · Before Tejas says yes, he must look at four things. Does the technology 
 N039 · And for the figures there is one ratio that every credit officer dreams of at night. The debt service coverage ratio, in short D-S-C-R. How often could she pay our instalment out of what comes in each year?
 > 7 C: "DEBT SERVICE COVERAGE RATIO (DSCR)"
 
-N040 · What comes in? Profit after tax, plus depreciation, plus the interest, for it was already taken off. Together, seven point seven two crore.
+N040 · What comes in? Profit after tax, six crore. Depreciation, one crore. And the interest, zero point seven two crore, for it was already taken off. Together, seven point seven two crore.
 > 7 B: "Loan ₹6 crore at 12% → interest ₹0.72 crore · 6 + 1 + 0.72 = ₹7.72 crore"
 
-N041 · What must go out? The interest, and one fifth of the loan. Zero point seven two, and one point two. So it covers four times.
+N041 · What must go out? The interest, zero point seven two, and one fifth of the loan, one point two. Together that's one point nine two crore. Seven point seven two, divided by one point nine two. She can pay it four times over.
 > 7 B: "Interest 0.72 + principal 6 ÷ 5 = 1.20 → 1.92 · DSCR = 7.72 ÷ 1.92 = 4.0"
 
 N042 · Now you. Profit after tax four crore, depreciation one and a half, interest one and a half. The instalment of the principal is two. What is the ratio?
@@ -165,7 +165,7 @@ N044 · And don't confuse it with interest cover. There one only looks at the in
 N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must be linked to a benchmark outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
 > 7 C: "FLOATING loans to MICRO, SMALL, MEDIUM firms and retail: EXTERNAL BENCHMARK (repo...) · others: may be MCLR"
 
-N046 · Before we calculate Shailaja's instalment, one term from home loans that's been asked twice. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
+N046 · Tejas also has home loans in his bag, and one word from there has been asked twice. A prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
 > 7 C: "PRIME MORTGAGE: high credit score, strong history, low risk · ✗ subprime"
 
 
@@ -210,7 +210,7 @@ N057 · Old notes write that it must be done within ninety days. This comes from
 N058 · And what applies today, if a big company doesn't pay? The banks look at it together for thirty days. They sign an Inter-Creditor Agreement. Under it, lenders with three quarters of the money and sixty per cent by number decide for all.
 > 9 C: "STRESSED ASSETS Directions, 2025: REVIEW PERIOD 30 days · agreement binds all: 75% by VALUE + 60% by NUMBER"
 
-N059 · From fifteen hundred crore of exposure on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. That's extra provisioning. And after a year, another fifteen.
+N059 · From fifteen hundred crore of exposure on, the plan must be ready one hundred and eighty days later. If not, the banks must set aside twenty per cent more. That's extra provisioning. And if a whole year has gone by since the review began, another fifteen.
 > 9 C: "Borrower ≥ ₹1,500 crore: plan in 180 days after the review period · else extra provision 20%, + 15% at 365 days from the start"
 
 
@@ -303,7 +303,7 @@ N085 · Shut the notebook. The uncle and the bank. Four differences between a pr
 N086 · The dividend only if there is profit, the interest always. The dividend saves no tax, the interest does. No security, and security. Twenty years, and usually five to seven.
 > 12 C: "Paid from profit / always · no tax shield / tax shield · unsecured / secured · ≤ 20 years / usually 5-7 years"
 
-N087 · And two sums that you should be able to do half asleep?
+N087 · And which two sums should you be able to do half asleep, one for preference shares, and one for the bank's officer?
 > 12 C: "2 sums?" · H: 7 s
 
 N088 · The cost of the preference share, and the coverage ratio.

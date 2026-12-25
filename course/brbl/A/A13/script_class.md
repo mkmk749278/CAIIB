@@ -65,7 +65,7 @@ N015 · One exception to remember. The big financial institutions, like NABARD, 
 N016 · Now the extra rules, only for commercial paper. It needs a net worth of one hundred crore. And a rating, at least A three. Not triple A. A three is enough.
 > 3 C: "CP: net worth ≥ ₹100 CRORE · minimum rating A3"
 
-N017 · It is issued through an agent, always a bank, the issuing and paying agent. The money must be there within four working days. And individuals together may not buy more than a quarter of it.
+N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer's money must be there within four working days. And individuals together may not buy more than a quarter of it.
 > 3 C: "Through an ISSUING AND PAYING AGENT (IPA) · settlement within T+4 · individuals and HUFs together ≤ 25%"
 
 N018 · Now a guess, for I haven't told you this yet. Vikrant has bought a C-D from us, and wants a loan from us against it. Can he have it?
@@ -80,7 +80,7 @@ N020 · But the bank can buy back its own paper. In the old rules this was forbi
 N021 · And a company that does not pay back its paper? It cannot give out a new one until everything is paid. But the ban ends after six months at the latest, even if the debt is still there.
 > 3 C: "CP default → no new CP / NCD until full repayment or 6 MONTHS from default, whichever is earlier"
 
-N022 · There is a third one, the debenture of a company. Normally it is long, and belongs to the capital market. But if it runs only from ninety days to a year, it belongs here. And it is secured.
+N022 · There is a third paper, the debenture of a company. Normally it runs for many years, and belongs to the capital market. But if it runs only from ninety days to a year, it belongs here. And it is secured.
 > 3 C: "NCD, 90 days to 1 year: money market, SECURED · over 1 year: capital market"
 
 N023 · So what is a money market instrument? Everything from call money to commercial paper, if it began with a life of not more than one year. How long it still has to run does not matter.
@@ -143,7 +143,7 @@ N038 · What is not insured? The money of governments, ours and foreign ones. Th
 N039 · So who is this DICGC, the Deposit Insurance and Credit Guarantee Corporation? One paper asked who runs it, and offered the Finance Ministry and the insurance regulator. It is neither. All its shares belong to the RBI, and the chairman of its Board is the Governor or a Deputy Governor.
 > 6 C: "DICGC: statutory corporation (DICGC Act, 1961) · 100% owned by RBI · chair: RBI Governor or a DEPUTY GOVERNOR"
 
-N040 · Its directors are chosen for three years, and for six at most. And it keeps three separate pots. One for the insurance, one for credit guarantees, and one general.
+N040 · Its directors are appointed for three years, and may serve six at most. And it keeps three separate pots. One for the insurance, one for credit guarantees, and one general.
 > 6 C: "Nominated directors: 3 years, max 6 · 3 FUNDS: Deposit Insurance, Credit Guarantee, General · RBI may advance up to ₹5 crore"
 
 N041 · Now to the banks in it. Every new bank must be registered there, and within thirty days it gets the confirmation. If a bank may not take deposits any more, or loses its licence, the registration ends by itself.
@@ -155,7 +155,7 @@ N042 · The premium can be fifteen paise a year for one hundred rupees, at most.
 N043 · Whoever pays late pays interest on it, eight per cent above the Bank Rate. And whoever does not pay three times in a row can be thrown out, after one month's notice. If there is a dispute about it, the Central Government decides.
 > 6 C: "Late premium: up to 8% ABOVE BANK RATE · 3 consecutive defaults + 1 month's notice → registration cancelled · dispute: Central Government"
 
-N044 · Whoever gives false statements can go to prison, up to three years. And for other breaches, since January twenty twenty-four, the corporation itself can take a penalty of up to one and a half lakh.
+N044 · Whoever gives false statements can go to prison, up to three years. And for other breaches, since January twenty twenty-four, the corporation itself can set a penalty of up to one and a half lakh.
 > 6 C: "s. 47: false statements: up to 3 years + fine · other defaults: penalty by DICGC up to ₹1.5 lakh + ₹7,500 a day (from 22 January 2024)"
 
 
@@ -173,11 +173,11 @@ N047 · If the RBI is just trying to join the bank with a stronger one, it can t
 N048 · And if a bank is really closed, or is merged? Then it goes by months. Three months for the list, and two for the money.
 > 7 C: "WINDING UP or merger scheme: list within 3 MONTHS + payment within 2 MONTHS"
 
-N049 · The corporation gets this money back from the bank later. Whoever is late with it pays two per cent above the repo rate. So there are two, late with the premium, and late with giving back. Don't mix them up.
+N049 · The corporation gets this money back from the bank later. Whoever is late with it pays two per cent above the repo rate. So there are two separate penalties—one for paying the premium late, and one for repaying the corporation late. Don't mix them up.
 > 7 C: "Late PREMIUM: 8% above BANK RATE · late REPAYMENT of claims: 2% above REPO RATE"
 
-N050 · The RBI stops all payments of a bank on the first of June. By which day in June or July must the bank have its list ready? Count forty-five days. And within how many days must the people have their money?
-> 7 C: "Restrictions 1 June → bank's list by? · money within?" · H: 12 s
+N050 · The RBI stops all payments of a bank on the first of June. By which day in June or July must the bank have its list ready? And within how many days must the people have their money?
+> 7 C: "Restrictions 1 June → bank's list by? · money within?" · H: 14 s
 
 N051 · By the middle of July. And the money within ninety days, so by the end of August.
 > 7 C: "1 June + 45 days = 16 July · 1 June + 90 days = 30 August"
@@ -233,7 +233,7 @@ N065 · Three hundred and twenty crore. And that is under the lid.
 N066 · In many old papers you see something different. Nine per cent capital in the last two years and in this year too, and net bad loans under seven per cent. Or nine only this year, if the net bad loans are under five. And at most forty per cent of the profit. This was the rule from two thousand and five. It ended in March twenty twenty-six.
 > 9 C: "OLD (2005, ended 10 March 2026): CRAR ≥ 9% for 2 preceding years + this year · net NPA < 7% (< 5% if 9% only this year) · payout ≤ 40%"
 
-N067 · One bank there had eight point seven per cent in one year, and then nine point two and nine point three. Net bad loans of four point six. It wanted to pay forty-five per cent. By the old rule, may it?
+N067 · Under that rule, one bank had a capital ratio of eight point seven per cent in one year, and then nine point two and nine point three. Net bad loans of four point six. It wanted to pay forty-five per cent. By the old rule, may it?
 > 9 C: "CRAR 8.7%, 9.2%, 9.3% · net NPA 4.6% · wants 45% → old rule?" · H: 12 s
 
 N068 · Not forty-five. It may pay something, because this year's nine is enough if the bad loans are under five. But the old lid was forty, and for such a bank much less.

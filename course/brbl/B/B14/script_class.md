@@ -1,6 +1,6 @@
 # B14 · "I Sent It Four Hours Ago: Who May Run a Payment System?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8/8.5/8; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B4.1, B4.2 — Payment and Settlement Systems Act, 2007: preliminary; regulation, supervision and authorisation of payment systems.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Kumbhashi Lagoon Bank, Kumbhashi (Netra, Solomon).
@@ -26,7 +26,7 @@ N003 · Between two telephones lies a machine that nobody at the harbour has eve
 N004 · Four of the old questions want only a year. So this at once. The President signed the Act in December two thousand seven. And it began to work on the twelfth of August two thousand eight.
 > 2 C: "ENACTED: 20 DECEMBER 2007 · IN FORCE: 12 AUGUST 2008"
 
-N005 · A paper offers four dates. December two thousand seven. April two thousand eight. August two thousand eight. January two thousand nine. From which of them on did the Act apply?
+N005 · A paper offers four dates. December two thousand seven. April two thousand eight. August two thousand eight. January two thousand nine. From which of these dates did the Act apply?
 > 1 C: "PSS Act applies from? Dec 2007 · Apr 2008 · Aug 2008 · Jan 2009" · H: 6 s
 
 N006 · August two thousand eight, the twelfth. December was only the signature.
@@ -41,7 +41,7 @@ N008 · And the stock exchange in Mumbai, where money flows every second: does t
 N009 · No. It is expressly left out.
 > 2 C: "✗ stock exchanges and their clearing corporations excluded"
 
-N010 · And in GIFT City, once again, not the RBI rules, but the authority there.
+N010 · And in GIFT City it isn't the RBI that decides, once again, but the authority there.
 > 2 C: "IFSC: IFSCA, not RBI (s. 34B)"
 
 N011 · And who is a bank here? The usual ones. And cooperative banks too, and even the post office savings bank.
@@ -86,7 +86,7 @@ N022 · Of separate, individual instructions.
 N023 · Jacinta used the second kind. So her money lies in the pot, and waits.
 > 3 C: "Jacinta: NEFT → settled in BATCHES, net"
 
-N024 · And the Act has a word for all of this together. Electronic funds transfer. Whether by card, by telephone, on the internet or at the machine.
+N024 · And the Act has a word for all of this together. Electronic funds transfer. Whether by card, by telephone, on the internet or at the cash machine.
 > 3 C: "ELECTRONIC FUNDS TRANSFER: instruction to a BANK by electronic means · card, ATM, internet, telephone, direct debit or credit"
 
 N025 · Who runs the machine is called the system provider. Whoever connects to it, for example our bank, is a system participant.
@@ -95,7 +95,7 @@ N025 · Who runs the machine is called the system provider. Whoever connects to 
 
 ## If one falls
 
-N026 · Now think of the pot. Ten banks have put in, and all are waiting. And one of them can't pay.
+N026 · Now think of the pot. Ten banks have put their payments in, and all are waiting. And one of them can't pay.
 > 4 S: a ring of ten dominoes
 
 N027 · Then the second has no money either, and then the third. This fear has a name. Systemic risk.
@@ -107,7 +107,7 @@ N028 · And if somebody disputes whether it's really so dangerous? Who has the l
 N029 · The RBI.
 > 4 C: "RBI"
 
-N030 · Against this there's somebody who sits down in the middle. To each seller he is the buyer. To each buyer he is the seller. If one falls, he pays.
+N030 · Against this there's the central counterparty, who sits down in the middle. To each seller he is the buyer. To each buyer he is the seller. If one falls, he pays.
 > 4 C: "CENTRAL COUNTERPARTY (CCP): buyer to every seller, seller to every buyer · by NOVATION"
 
 N031 · A trade repository is something quite different, a big notebook in which one only writes down who has made which bet with whom. It pays nothing. It only remembers.
@@ -260,7 +260,7 @@ N075 · No.
 
 ## From one phone to the other
 
-N076 · Turn the phone face down. What are the four words with money in the middle? One by one, pot, the man between, the notebook.
+N076 · Turn the phone face down. Which four terms tell you how the money moves and settles? One by one, pot, the man between, the notebook.
 > 9 C: "One by one · pot · in the middle · notebook = ?" · H: 12 s
 
 N077 · Gross settlement, netting, central counterparty, trade repository.

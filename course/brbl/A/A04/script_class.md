@@ -14,7 +14,7 @@ N001 · This morning the postman needed two hands in Puttur. Vikrant has put the
 
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · a row of letters"
 
-N002 · I thought that a bank has one boss, he says. But here is a ministry. Here is SEBI. Here is somebody with the word insurance in his name. And our own bank is not even open.
+N002 · I thought that a bank has one boss, he says. But here is a ministry. Here is SEBI. Here is an office with the word insurance in its name. And our own bank is not even open.
 
 > 1 C: "Letters to a bank: RBI · a ministry · SEBI · insurance regulator"
 
@@ -94,7 +94,7 @@ N020 · You remember the big loan that nobody pays back. The RBI can tell a bank
 
 > 1 C: "BR Act s. 35AA: RBI directs IBC resolution ONLY after CG authorisation order"
 
-N021 · And when it sends the whole Board of a bank home, it consults the Central Government as well. You know that clock for a bank without its Board already. Six months at first, and twelve months in all.
+N021 · And when it supersedes the whole Board of a bank, that means, sends it home, it consults the Central Government as well. You know that clock for a bank without its Board already. Six months at first, and twelve months in all.
 
 > 1 C: "BR Act s. 36ACA(1): RBI supersedes Bank Board (in consultation with CG) · 6 months, max 12 months · Administrator"
 
@@ -102,7 +102,7 @@ N022 · Who writes the rules under this Act? Here the Government holds the pen, 
 
 > 1 C: "BR Act s. 52: CG makes rules (after RBI consultation) · alter 4th Schedule · 30 days before Parliament"
 
-N023 · Put the two side by side, because they are easy to exchange. In the RBI Act, the RBI writes the regulations, and the Government must approve them first. In the Banking Regulation Act, the Government writes the rules, after it has consulted the RBI.
+N023 · Put the two side by side, because they are very easy to mix up. In the RBI Act, the RBI writes the regulations, and the Government must approve them first. In the Banking Regulation Act, the Government writes the rules, after it has consulted the RBI.
 
 > 1 C: "RBI Act s. 58: RBI's Board writes, Government sanctions first · BR Act s. 52: Government writes, consults the RBI first"
 
@@ -200,7 +200,7 @@ N046 · And after the ten years? Can he go out for one week and come back? In a 
 
 > 1 C: "Eff. 25 May 2026: UCB director after 10 yrs → mandatory 3-year cooling-off (breaks < 3 yrs ignored)"
 
-N047 · And when nothing helps any more, there is the insurance of the deposits. The RBI can ask for the winding up of an insured co-operative bank. For example, it has lost its capital, or it cannot pay its debts, or it does harm to its depositors.
+N047 · And when nothing helps any more, there is the insurance of the deposits. The RBI can ask that an insured co-operative bank is wound up. For example, because it has lost its capital, or it cannot pay its debts, or it does harm to its depositors.
 
 > 1 C: "DICGC Act s. 13D: RBI requisitions winding up on 6 grounds (s.11 capital, s.22 licence, deposit bar, compromise, insolvency, depositor prejudice)"
 
@@ -268,7 +268,7 @@ N062 · The Competition Commission of India, CCI. Its law is of two thousand two
 
 > 1 C: "Competition Act, 2002 (passed 2002) · Anti-competitive & dominance rules notified 20 May 2009"
 
-N063 · In it sit a Chairperson and at least two other members, and six at the most. The Central Government appoints them.
+N063 · It has a Chairperson, and from two to six other members. The Central Government appoints them.
 
 > 1 C: "CCI composition (s. 8(1)): Chairperson + 2 to 6 other Members (appointed by CG)"
 

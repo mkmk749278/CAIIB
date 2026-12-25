@@ -14,7 +14,7 @@
 N001 · Yusuf has taken his jacket off. In front of him lie all the cash slips of last month, and tomorrow is the fifteenth. How many of these must go to Delhi, to the Financial Intelligence Unit, he asks?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · All of them, says Nikhil, to be on the safe side. Then Delhi would drown in fish, says Leelavathi.
+N002 · All of them, says Nikhil, to be on the safe side. Then Delhi would drown in paper, says Leelavathi.
 > 1 S: a table full of cash slips
 
 N003 · From these slips, more than forty old questions were made, all with the same few numbers. Which transactions? How long do we keep them? By when do they go off? We'll sort the pile now, and you sort along.
@@ -74,7 +74,7 @@ N016 · Cash ten, border five. This is the pair that the exam likes to mix up.
 
 ## Pile five: houses
 
-N017 · And if somebody buys or sells a house, and it is registered with the reporting entity. From fifty lakh on. And here it says fifty lakh or more. So fifty exactly already counts.
+N017 · And the registrar's office reports too, when somebody buys or sells a house. From fifty lakh on. And here it says fifty lakh or more. So fifty exactly already counts.
 > 6 C: "IMMOVABLE PROPERTY registered by the entity: ₹50 LAKH OR MORE"
 
 N018 · With houses, exactly counts as well. With cash it doesn't.
@@ -104,7 +104,7 @@ N023 · Cash. Non-profit. False notes. Border. Houses. Suspicion.
 N024 · One of the slips only says, cash, big amount. Leelavathi holds it up. Could you find out from this in four years what happened?
 > 8 S: a careless slip held against the light
 
-N025 · Rule four wants so much that one could build the transaction once more. What was it? How much, and in which currency? On which day? And who were the two sides?
+N025 · Rule four wants so many details that anybody could put the transaction together again later. What was it? How much, and in which currency? On which day? And who were the two sides?
 > 8 C: "RULE 4: NATURE · AMOUNT and CURRENCY · DATE · PARTIES"
 
 N026 · And it is kept on paper or in the computer, the way the regulator says.
@@ -209,19 +209,19 @@ N053 · Slip one. Cash, nine lakh ninety, once in the whole month, from a well-k
 N054 · No.
 > 13 C: "✗ not above ₹10 lakh"
 
-N055 · Slip two. Seven lakh to a son studying in Ireland, by wire. Which pile?
+N055 · Slip two. Seven lakh to a son studying in Ireland, by wire. Report?
 > 13 C: "2. Wire to Ireland ₹7 L?" · H: 5 s
 
 N056 · Yes. By the fifteenth of June.
 > 13 C: "✓ > ₹5 lakh · by 15 JUNE"
 
-N057 · Slip three. An old people's home, a non-profit one, received fifteen lakh by cheque. Which pile?
+N057 · Slip three. An old people's home, a non-profit one, received fifteen lakh by cheque. Report?
 > 13 C: "3. Non-profit home, ₹15 L by cheque?" · H: 5 s
 
 N058 · Yes. For them it isn't only cash that counts.
 > 13 C: "✓ all receipts > ₹10 lakh"
 
-N059 · Slip four. A false hundred rupee note. Which pile?
+N059 · Slip four. A false hundred rupee note. Report?
 > 13 C: "4. One false ₹100 note?" · H: 5 s
 
 N060 · Yes.

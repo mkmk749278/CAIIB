@@ -166,7 +166,7 @@ N038 · The Central Government can remove anybody at that table: the Governor, a
 
 > 1 C: "s. 11(1): Central Govt may remove Gov, DG, Director, or Local Board member"
 
-N039 · And the one who simply does not come? If a nominated Director, or one from a Local Board, misses three meetings in a row without leave, the chair is empty. No order is needed.
+N039 · And the one who simply does not come? If a nominated Director, or one from a Local Board, misses three meetings in a row without leave, the seat falls empty. No order is needed.
 
 > 1 C: "s. 11(2): absent without leave from 3 consecutive Central Board meetings → vacates office"
 
@@ -182,7 +182,7 @@ N042 · And if the Governor does not call a meeting, any four Directors together
 
 > 1 C: "Any 4 Directors may requisition · Presiding Gov / authorised DG has casting vote"
 
-N043 · Now you try. A nominated Director missed two meetings without leave, came to the third, and then missed one more. Is the chair lost? And if all of these Directors want an urgent meeting, how many must sign the request?
+N043 · Now you try. A nominated Director missed two meetings without leave, came to the third, and then missed one more. Is the chair lost? And if Directors on the Central Board want to call an urgent meeting, how many must sign the request?
 
 > 1 C: "Missed 2, came, missed 1: chair lost? · How many sign for an urgent meeting?" · H: 10 s
 
@@ -190,7 +190,7 @@ N044 · The chair is safe, because the three must come one after another. And fo
 
 > 1 C: "3 consecutive needed → chair safe · any 4 Directors can requisition"
 
-N044a · So much for the RBI's own board, says Vikrant. Can it also touch the board of somebody else? Can it appoint the chairman of a bank, or send home the board of a finance company that is in trouble?
+N044a · So much for the RBI's own board, says Vikrant. Can it also touch the board of somebody else? Can it appoint the chairman of a bank, or replace the board of a finance company that is in trouble?
 
 > 1 C: "Quick check: bank chairmen? · NBFC boards?"
 
@@ -201,6 +201,7 @@ N044b · Two questions, two answers. For the chairman of a bank you must open th
 ## Step three: what the RBI may do, may not do, and banker to Governments
 
 N045 · Anasuya puts down her coffee cup. Now my favourite question, she says. Suppose Kumaradhara Bank opens next year and parks spare cash with the RBI. Can the RBI pay us interest on a current account, and could my sister's textile firm in Mangaluru borrow directly from the RBI?
+ · H: 6 s
 
 > 1 C: "Can RBI pay interest on deposits? · Can RBI lend to a private textile firm?" · H: 3 s
 
@@ -232,7 +233,7 @@ N052 · Vikrant catches the last four words. Except where section seventeen spec
 
 > 1 C: "Carve-out in s. 17: is there an interest-bearing deposit?"
 
-N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest, and that is all. In other such deals the RBI hands over bonds as security. Here it does not.
+N053 · Yes, there is one. In twenty eighteen Parliament opened a small door in the green list. Under the Standing Deposit Facility, a bank can leave extra money with the RBI and earn interest. In other such deals the RBI hands over bonds as security. Here it gives none.
 
 > 1 C: "s. 17(1A) (Finance Act, 2018): Standing Deposit Facility (SDF) · interest-bearing · no collateral"
 
@@ -310,7 +311,7 @@ N073 · Point five. A new State has just been formed. Is the RBI its banker from
 
 > 1 C: "5. New State: RBI its banker without an agreement? · WMA on 1 April: repay by?" · H: 10 s
 
-N074 · Not without an agreement. For the Central Government the law itself is enough, but a State has to sign. And the advance must be back within three months, so by the end of June.
+N074 · Not without an agreement. For the Central Government the law itself is enough, but a State has to sign. And the advance must be repaid within three months, so by the end of June.
 
 > 1 C: "State = agreement (s. 21A) · Centre = by law (ss. 20–21) · WMA ≤ 3 months (s. 17(5))"
 

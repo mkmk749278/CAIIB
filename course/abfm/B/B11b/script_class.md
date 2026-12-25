@@ -27,7 +27,7 @@ N003 · On the left a blue road, the home currency approach. On the right a red 
 N004 · The factory costs one million dollars. In the first year it brings back six hundred thousand. In the second, with the sale of the machines, six hundred fifty thousand.
 > 2 C: "KENYA: out USD 10 lakh · year 1: + 6 lakh · year 2: + 6.5 lakh"
 
-N005 · From the last class we have the prices of the dollar. Ninety today. Ninety-three forty-six after one year. Ninety-seven point zero six after two.
+N005 · From the last class we have the prices of the dollar. Ninety today. Ninety-three point four six after one year. Ninety-seven point zero six after two.
 > 2 C: "₹ per $: today 90 · year 1: 93.46 · year 2: 97.06"
 
 N006 · And Shailaja wants at least twelve per cent, in rupees.
@@ -177,10 +177,10 @@ N048 · A project can be good for the subsidiary over there, and bad for the par
 
 ## Risk travels with you
 
-N049 · One last kind of sum, and it came more than ten times. An investment in India must bring twelve per cent. Seven per cent you would get without any risk at all. The rest is for the fear.
+N049 · One last kind of sum, a rate for the risk of another country. It came more than ten times. An investment in India must bring twelve per cent. Seven per cent you would get without any risk at all. The rest is for the fear.
 > 8 C: "INDIA: required 12% · risk-free 7%"
 
-N050 · In America there are five per cent without risk. The fear is the same. How much must it bring there?
+N050 · In America the risk-free rate is five per cent. The fear is the same. How much must it bring there?
 > 8 C: "USA: risk-free 5% · same risk premium → required = ?"
 
 N051 · First, find the risk premium. One point one two, by one point zero seven. Then put it on top of the American rate, times one point zero five.
@@ -198,8 +198,8 @@ N054 · Risk-free five per cent, premium two point eight?
 N055 · Seven point nine four.
 > 8 B: "1.05 × 1.028 = 1.0794 → 7.94%"
 
-N056 · And a firm in London looks at Mumbai. Six per cent, and nine for the country?
-> 8 C: "6% · country risk 9% → ?" · H: 10 s
+N056 · And a firm in London looks at a project in Mumbai. Without risk it would get six per cent, and for the country it wants nine per cent more. What's the adjusted rate?
+> 8 C: "6% · country risk 9% → ?" · H: 13 s
 
 N057 · Fifteen point five four. Not fifteen.
 > 8 B: "1.06 × 1.09 = 1.1554 → 15.54%"
@@ -216,7 +216,7 @@ N059 · Thirteen.
 N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes a face. That is guessing. It is better to put the risk into the payments themselves, as an insurance premium, or as a probability.
 > 9 C: "✗ arbitrary extra points on the WACC · ✓ adjust the CASH FLOWS"
 
-N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business takes the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
+N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business takes the cost of equity of a firm without any debt. The savings of tax are safer, so they take the ordinary borrowing rate.
 > 9 C: "OPERATING flows: ALL-EQUITY rate · TAX SHIELDS (depreciation, interest): before-tax BORROWING rate"
 
 N062 · A cheap loan which the government over there gives only for this factory adds to the value of the project. If you would get it anyway, it doesn't.
@@ -225,7 +225,7 @@ N062 · A cheap loan which the government over there gives only for this factory
 
 ## Case: Agumbe Rain Instruments
 
-N063 · Five marks from where it rains most. Meghana wants to build in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
+N063 · A case, five marks. We go to where it rains most. Meghana wants to build in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
 > 10 C: "Case · Agumbe Rain Instruments · outlay USD 20 lakh · spot ₹80 · Meghana, Oscar"
 
 N064 · Question one. In dollars, the net present value is one hundred and fifty thousand. In rupees?
@@ -241,7 +241,7 @@ N067 · The foreign currency approach.
 > 10 C: "FOREIGN CURRENCY APPROACH"
 
 N068 · Question three. At home she wants thirteen per cent. Risk-free, India has seven and America four. The dollar rate?
-> 10 C: "3. Home 13% · risk-free 7% and 4% → dollar rate?" · H: 16 s
+> 10 C: "3. Home 13% · risk-free 7% and 4% → dollar rate?" · H: 20 s
 
 N069 · Nine point eight three.
 > 10 B: "1.13 × 1.04 ÷ 1.07 = 1.0983 → 9.83%"
