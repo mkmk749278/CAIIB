@@ -1,6 +1,6 @@
 # A04 · "Outside the Window: Business Environment Analysis" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1 7/8/7/8, r2 9/9/9/9, last points fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8/7/8; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r1 7/8/7/8, r2 9/9/9/9, last points fixed
 - Syllabus: A1.8 — Business Environment Analysis (4 steps, ETOP/SAP, PESTEL, Porter's Five Forces, Strategic Group Mapping, Internal Audit & VRIO, SWOT, TOWS).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Meenachil Commercial Bank, Kottayam (Parvathi, Gopinath, Faisal).

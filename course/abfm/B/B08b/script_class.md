@@ -1,6 +1,6 @@
 # B08b · "June: Full Order Book, Empty Cash Box" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r3), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7.5/9/8.5; r2 Gemini 4 7/7/7.5/7; r3 Gemini 4 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 (r3), their points mended
 - Syllabus: B3.5 to B3.8 — Financial planning and budgeting; functional budgets; cash forecast; project cost analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Gudibande Stoves, Gudibande (Yashoda, Hanif).

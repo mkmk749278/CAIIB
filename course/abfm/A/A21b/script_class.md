@@ -1,6 +1,6 @@
 # A21b · "One Evening, Forty Branches: Projects, Quality, Scorecard and IT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r1 clarity 8, flow 8.5, exam 8.5; every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8/8.5/8.5/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r1 clarity 8, flow 8.5, exam 8.5; every point fixed
 - Syllabus: A6.8 (part 2), A6.9 — PERT and CPM, TQM, balanced scorecard; controlling and information technology.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Noor, Deepa, Ganapati); see `story_A.md`. Case: Bababudan Commercial Bank, Kadur (Vanitha, Suresh).

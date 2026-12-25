@@ -94,6 +94,18 @@ def scan(days=2):
 
 
 # ---------- who does what (no Drive, no mail: tested by tools/gemini/test_pool.py)
+def cls(slug):
+    """BRBL_LISTEN_C29 and JAIIB_PPB_LISTEN_A05_r4a -> the class that is heard; other jobs -> ''."""
+    m = re.match(r'.+_LISTEN_[A-Z]+\d*[a-z]?(?=_|$)', slug); return m[0] if m else ''
+
+
+def heard_by(k, jobs, st):
+    """Geminis that already heard this class (an earlier round) or have its other listen in hand: 'two fresh listeners' means two
+    Geminis (25 Dec 2026: 31 ABFM / BRBL classes and three JAIIB ones had been heard twice by the same one)."""
+    c = cls(jobs[k]['slug'])
+    return set() if not c else set(st.get('heard', {}).get(c, [])) | {h['g'] for x, h in st['held'].items() if x != k and x in jobs and cls(jobs[x]['slug']) == c}
+
+
 def decide(jobs, st, now):
     """Changes st; returns [(kind, job key, gemini)]: 'give' = wake this Gemini, 'done' = answered, 'stuck' = tell Claude,
     'tell' = the owner's phone shows that this Gemini is silent (often it waits for a tap on "Allow"), 'calm' = take that note away."""
@@ -107,6 +119,7 @@ def decide(jobs, st, now):
         if j['answered'] > j['asked']:
             held.pop(k); G[h['g']]['rest'] = 0; G[h['g']]['free_at'] = now  # an answer shows it is awake: no more rest
             G[h['g']]['jobs'] = G[h['g']].get('jobs', 0) + 1; st['last'][k] = h['g']
+            if cls(j['slug']): st.setdefault('heard', {}).setdefault(cls(j['slug']), []).append(h['g'])
             G[h['g']]['done_given'] = max(G[h['g']].get('done_given', 0), h['given'])
             acts.append(('done', k, h['g']))
             if G[h['g']].pop('told', None): acts.append(('calm', k, h['g']))
@@ -142,7 +155,7 @@ def decide(jobs, st, now):
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
-        if not started(k) and any(before(o, k) for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g):
+        if not started(k) and any(before(o, k) for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g and x not in heard_by(k, jobs, st)):
             held.pop(k)
     # oldest first, but a project that has no job with any Gemini goes ahead of one that has (2026-12-22: five ABM
     # orders at once kept a film job waiting); checked again after every job given
@@ -163,10 +176,12 @@ def decide(jobs, st, now):
             continue
         same = st['last'].get(k); first = same if j['stage'] and same in G else ''  # only a lesson goes back to its builder
         turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
-        can = [g for g in G if ready(g) and len(on(g)) < 2]
+        old = heard_by(k, jobs, st); new_ears = [g for g in G if G[g].get('signed_in') and g not in old]
+        if not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
+        can = [g for g in G if ready(g) and len(on(g)) < 2 and g not in old]
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
-        if not fresh and not [g for g in G if ready(g) and g not in tried]: fresh = free  # back to one that left it only when nobody else is awake
+        if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
         if first in fresh: g = first
         elif j['stage'] and same and ready(first) and now - j['asked'] < M['keep_with_same'] * 60: continue  # a lesson stays with its builder
         elif fresh: g = min(fresh, key=turn)
@@ -321,6 +336,8 @@ def load():
     st = json.loads(rc('cat', f'gd:{POOL}/state.json', check=False) or '{}')
     for k, v in (('held', {}), ('last', {}), ('tried', {}), ('geminis', {}), ('notify', {})): st.setdefault(k, v)
     for g in CFG['geminis']: st['geminis'].setdefault(g, {})
+    seed = Path(__file__).with_name('heard.json')  # who heard what before the pool kept count (from the working_G<n> notes in Drive)
+    if 'heard' not in st: st['heard'] = json.loads(seed.read_text()) if seed.exists() else {}
     return st
 
 

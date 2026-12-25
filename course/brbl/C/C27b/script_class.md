@@ -1,6 +1,6 @@
-# C27b · "One Door Higher" · CLASS EDITION (r1, with cue sheet)
+# C27b · "One Door Higher" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C19.6, C19.7, C19.10, C19.11 (steps 4 to 6) — appeals, 50 per cent deposit, review, transfer, disobedience, mediation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Huliyappa, a tea seller, bought a pressure cooker for ₹4,000 for his stall; it burst and burnt his arm; an advertisement had said it never bursts; see `story_C.md` and `C_status.md`.

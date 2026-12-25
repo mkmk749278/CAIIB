@@ -1,6 +1,6 @@
 # C08b · "Show Me Your Licence" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/9/8; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C5.1, C5.2 — net owned fund, capital, registration, prior approval, cancellation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Mr. Damle of Sagarika Asset Reconstruction, Mumbai (he); see `story_C.md` (numbers at its end) and `C_status.md`.

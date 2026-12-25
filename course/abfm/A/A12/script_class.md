@@ -1,6 +1,6 @@
 # A12 · "Four Empty Chairs: What Staffing Really Is" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r2 clarity 8.5, flow 9, exam 9; every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/8/8; r2 Gemini 1 8.5/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r2 clarity 8.5, flow 9, exam 9; every point fixed
 - Syllabus: A4.1 to A4.6 — Staffing: functions, objectives, nature, facets, significance, system approach.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan); see `story_A.md`. Case: Markandeya Commercial Bank, Khanapur (Vidya, Sameer).

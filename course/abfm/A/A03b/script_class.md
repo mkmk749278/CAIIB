@@ -1,6 +1,6 @@
 # A03b · "Which Business Gets the Money: Portfolio Matrices, Porter, Seven-S, and Eleven Business Models" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1 7/6/8/7, r2 8.5/8.5/9/8.5, last points fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/6/4/7; r2 Gemini ? 8.5/8.5/9/8.5 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r1 7/6/8/7, r2 8.5/8.5/9/8.5, last points fixed
 - Syllabus: A1.7 (steps 5 to 8) — portfolio matrices (BCG, GE-McKinsey), Porter's generic strategies and Value Chain, McKinsey 7-S Framework, and the 11 ABFM business models.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Kabini Commercial Bank, Tumakuru (Namrata, Mahesh, Farhana).

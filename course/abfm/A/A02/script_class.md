@@ -1,6 +1,6 @@
 # CAIIB ABFM — Class A02
 
-- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r1, r2 7 / 7 / exam 8, r3 **8 / 9 / exam 9 / keep watching 9**, its last points fixed · every past question and fact of its plan steps placed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7/8.5/8; r2 Gemini 3 7/7/8/8; r3 Gemini 5 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r1, r2 7 / 7 / exam 8, r3 8 / 9 / exam 9 / keep watching 9, its last points fixed · every past question and fact of its plan steps placed
 
 # Title: Two bosses: the stopwatch and the family
 

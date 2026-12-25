@@ -1,0 +1,150 @@
+<title>C12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Two acres + The field + The two numbers + The rest of the list + Can somebody widen the list? + Who can stop the bank? + Too late + Case: Navali Farm Bank + In or out? + The fence (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "It's behind the mill. Two acres, a well, and at the moment there's sorghum on it, as high as Imran's shoulder. My father's, says Shivappa. I mortgaged that to you too, back then. Nobody's ever asked about it. Imran's got the glue in his bag. He takes one step forward. Stop, says Fathima on the phone. Not on this land. The Act that lets us go to the mill's gate ends at this field. In the paper this list was asked twenty-four times, no other one so often. So today, what the Act doesn't touch. And who can stop it. The list stands in section thirty-one. At the top of it, in your head, you put the field. Why, do you think, did they take out farm land? Because a family lives on it. The bank can still go to the tribunal or the court. But it can't take the field by its own hand. And suppose the papers say farm land, but for ten years there's been a petrol pump on it. What counts, the paper or what's really there? What's really done with it. Here it's sorghum, so it's farm land. Now two numbers, and they always come as a pair. The first one is about small loans. The Act is only for loans above one lakh rupees. And with exactly one lakh, is it in or out? Out. It has to be above one lakh. The second one is for somebody who's already paid back most of it. If less than twenty per cent is still open, the bank has to leave him alone. Twenty per cent of what? Of the loan and the interest together, not of the loan alone. That's where the trap lies. Try it. Eight lakh loan, two lakh interest. Of that, one lakh ninety thousand is still open. How many per cent? Nineteen. So the bank can't use the Act. If somebody divides only by the eight lakh, he gets almost twenty-four, and it'd look allowed. That's the wrong answer in the options. Now another one. Four lakh loan, one lakh interest, and exactly one lakh is still open. May the bank? Twenty per cent. This one would be enough, because less than twenty is out, and exactly twenty isn't less. But one lakh isn't above one lakh. So the bank passes one test and fails the other, and it can't use the Act. Then there are things that already have an owner of their own in law. A gold chain in the bank's locker, given as a pledge. Do you need the Act for it? No. The pledge has its own way, in the Contract Act. The same with a lien, that's when a repairman holds on to your scooter because his bill is still open. Then two things that move far. One flies through the air, one sails on the sea. Which ones? Aircraft and ships. They've got their own laws. And you know Rukmini, who delivered her bags and got no money. She's an unpaid seller. Her right isn't touched by this Act either. And last, what no court may take from a debtor either. The tools of a craftsman, for example. Unless he himself has given them as security. Now let me hear you. The two numbers aside, what did we have? The field, and what else? Pledge and lien. Ships and aircraft. The unpaid seller, and what can't be attached. And if the Government wants to take a whole kind of bank out of the Act? It can, if the public needs it. The Reserve Bank can't. But first the draft lies before Parliament for thirty days. And the rules for this Act, the ones with the notices and the auctions, they lie there for thirty days as well. So who, do you think, makes these rules, the RBI or the Central Government? The Central Government. The RBI doesn't answer to Parliament for rules. Shivappa says, my cousin knows somebody at the civil court in town. He could make an order that you mustn't come to the mill. Could he? No. What the tribunal decides, no civil court decides. And no court and no authority may stop such an action by an injunction. Then nobody can stop you, he says. Yes, says Fathima. Two can. You know one of them, the tribunal. The other sits in Bengaluru and gets its power straight from the Constitution. Which court is it? The High Court. But it usually asks first, have you been to the tribunal? And if our officer makes a mistake at the mill, honestly and in good faith? Can Shivappa sue him for it? Him personally, no. But only if it was in good faith. The way to the tribunal still stays open, and there the bank can be made to pay for it. Can a bank come after thirty years as well? No. If the debt is time-barred, the glue doesn't help either. For a mortgage on land and buildings, the bank has twelve years. For most other debts, three. The mill has a mortgage, and stopped paying in twenty twenty-five. Is the glue too late in twenty thirty? No. The mortgage has time until twenty thirty-seven. We'll have a class on these clocks. And if another law says something different? Then this Act wins, if the two don't go together. If they do go together, both hold. But one law's stronger. If a company goes into insolvency, everything has to wait. Which one is it? The insolvency code. It's younger, and it has the same strong sentence. While its moratorium, its legal stop, is on, no bank may enforce. Five marks from Navali. Navali Farm Bank is a Regional Rural Bank. Jayashree handles the loans of Clement's company, Navali Cold Stores Private Limited. For the cold store it got twenty lakh, and five lakh of interest came on top. Five lakh are still open. A second loan has a paddy field as security, a third one has gold as a pledge. Question one. May a Regional Rural Bank use this Act at all? Yes. Question two. Loan one. How many per cent are open, and is it enough? Exactly twenty. It's enough. Question three. What about the paddy field and the gold? Neither one. Question four. Clement's company goes to the civil court and asks for an injunction. Does it get one? No. Question five. Then the company goes into insolvency, and the stop begins. May Jayashree go on with the cold store? No. She has to wait. Six quick ones. Say in, or out. One. A flat, seven lakh open out of twenty. In, or out? In. Two. A mango orchard. In, or out? Out. Three. A fishing ship. In, or out? Out. Four. A loan of exactly one lakh. In, or out? Out. Five. A machine in a factory, half of the loan open, eleven lakh. In, or out? In. Six. A shop, with only fifteen per cent still open. In, or out? Out. Draw a fence round the Act in your head. What stands outside, and who watches at the gate? Outside are the field, pledge and lien, ships and aircraft, and the unpaid seller. Then loans up to one lakh, and whoever has less than a fifth open. No civil court can stop it. The tribunal can, the High Court, and an insolvency. Ask at home what your family once gave as security, and whether it's come back. You'll be surprised what lies in other people's drawers. Imran puts the glue back into his bag. Shivappa breaks off a head of sorghum and gives it to him. So for the field you'd need somebody else, he says. Yes, says Savitri. A judge. And since I'd have to go there anyway for the field, I could take the mill along too. How long does it take there, asks Shivappa."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

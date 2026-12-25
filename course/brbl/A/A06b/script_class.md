@@ -1,6 +1,6 @@
 # A06b · "Who May Own, and Who May Vote: Shareholding and Subsidiaries" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: first listen 9 / 9.5 / 9.5 / 9.5
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 9 / 9.5 / 9.5 / 9.5
 - Syllabus: A2.3, A2.4 — Shareholding and voting rights in banking companies (ss. 12, 12B), promoters, subsidiaries and holdings of a bank (s. 19).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Swarnamukhi Commercial Bank, Srikalahasti (Vamsi, Hemalatha, Subramanyam, Srinath).

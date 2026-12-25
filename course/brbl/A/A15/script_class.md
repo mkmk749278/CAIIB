@@ -1,6 +1,6 @@
 # A15 · "The List That Nobody Had: Returns and Records" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · listener r1 9 / 9 / 9 / 9, all fixes applied
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · listener r1 9 / 9 / 9 / 9, all fixes applied
 - Syllabus: A4.3, A4.4 — Submission of returns; preservation of records.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Tarun); see `story_A.md`. Case: Papikonda Commercial Bank, Devipatnam (Sarojini, Murali).

@@ -1,6 +1,6 @@
-# C14b · "The Slip on Door Four" · CLASS EDITION (r1, with cue sheet)
+# C14b · "The Slip on Door Four" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C12.2–C12.8, C15.9, C15.10 — resignation, vacancy, removal, additional charge, staff, finality.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); they travel to the tribunal in Bengaluru; see `story_C.md` and `C_status.md`.
@@ -81,13 +81,13 @@ N020 · While they're looking into it, can he be sent home? Yes, the Government 
 N021 · The door of room four is closed, but beside it a printer is humming. For the building isn't one person. Each tribunal has people of its own. There's one kind that you'll need when you've won. What are they called?
 > 5 C: "DRT staff: one or more ? OFFICERS" · H: 5 s
 
-N022 · Recovery Officers. They fetch the money. And who's their boss, the Government or the Presiding Officer?
+N022 · Recovery Officers. They recover the money. And who's their boss, the Government or the Presiding Officer?
 > 5 C: "RECOVERY OFFICERS under the superintendence of ?" · H: 5 s
 
 N023 · The Presiding Officer. And does the appellate tribunal have such people too?
 > 5 C: "PRESIDING OFFICER · RECOVERY OFFICERS at the DRAT?" · H: 5 s
 
-N024 · No. It decides on appeals, it doesn't fetch any money. All of them, from the Chairperson to the clerk, count in law as something. What?
+N024 · No. It decides on appeals, it doesn't recover any money. All of them, from the Chairperson to the clerk, count in law as something. What?
 > 5 C: "✗ only at the DRT · all of them are deemed ?" · H: 5 s
 
 N025 · Public servants. So whoever offers one of them an envelope, bribes the State.
@@ -102,7 +102,7 @@ N026 · In the corridor, a lawyer's trying something. The new one's been appoint
 N027 · No. The appointment can't be questioned there, and a mistake in setting up the tribunal doesn't make its work worthless.
 > 6 C: "✗ s. 16: final, not to be questioned"
 
-N028 · A small stumbling block for sharp eyes. That orders are final stands in section sixteen. But in the syllabus, section nine is printed beside it. In the Act itself, section nine says who sits in the appellate tribunal. So, final orders, nine or sixteen?
+N028 · A small stumbling block for sharp eyes. That rule, that orders are final, stands in section sixteen. But in the syllabus, section nine is printed beside it. In the Act itself, section nine says who sits in the appellate tribunal. So, final orders, nine or sixteen?
 > 6 C: "s. 9 = who sits in the DRAT · finality of orders = s. 9 / s. 16?" · H: 5 s
 
 N029 · Sixteen.

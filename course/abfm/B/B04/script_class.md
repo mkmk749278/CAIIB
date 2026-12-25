@@ -1,6 +1,6 @@
 # B04 · "The Long Handle: Operating Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 9/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
 - Syllabus: B2.3, B2.4 — Operating leverage; degree of operating leverage.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Manjarabad Spices and Manjarabad Coffee, Sakleshpur (Vimala, Joseph).

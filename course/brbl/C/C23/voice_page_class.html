@@ -1,0 +1,150 @@
+<title>C23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The cardboard clock is taken down + How it comes to this + A new face + What isn't for sale + Bringing things back + The bank's choice + Case: Balaganur Sugar Traders + Six things in the yard + Across the yard once more (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "The woman with the grey folder takes the clock off the wall. She does it carefully, as if it still could be used. Outside, two men are unscrewing the sign with the golden ear of corn. Shivappa's standing in the yard, in front of a pile of jute bags. On every one of them it says Krishna Rice Mills. These are mine, he says. Nobody could save Golden Grain. Now it's sold off. Who decides that, who sells, and what do they have to keep their hands off? And if somebody gave something away to his brother shortly before, can one bring it back? There are four ways into liquidation. Nobody made an offer in time. The tribunal said no to the plan. The buyer didn't keep to it. And the fourth one, the committee itself says, it's no use, sell it. How many per cent does that need? Sixty-six. In an old paper it said seventy-five for this. That's wrong today. Since May twenty twenty-six, the committee can also ask for one last chance. The rescue's allowed to start once more, for a hundred twenty days at most, and only once. After a hundred days, a second buyer appears, and they'd like another hundred twenty. May they? No. Only once. And if nobody asks for this chance, the tribunal gives the order to sell. It has thirty days for it. With this order, the people who worked there get something without anybody writing them a letter. The order itself is their notice. They're discharged. But the liquidator lets one machine run on for two months, to finish the last bags. And the men at this machine? They stay as long as it runs. And the quiet, is it over now? One would think so. But since May twenty twenty-six, there's a new one. Nobody can sue the firm. And if the firm wants to sue somebody else, whom does it ask first? The tribunal. Now somebody's needed who sells. He's called the liquidator. The woman with the grey folder knows every screw in this firm. In the old book it says, she simply carries on. And since May twenty twenty-six, may she? No. It has to be a new one. The Board, the IBBI, names him within ten days. That's why she's giving her folder to a man with a green one. And who keeps an eye on him? The committee stays at its table now, that's also new. If they're not happy with him, how many per cent can replace him? Sixty-six. The slips with the claims have been there for months. Does everybody have to hand one in again? No, not any more. He only keeps the list up to date. In old questions there are thirty days for handing in, and fourteen for changing it. That's only for cases from before. The man with the green folder walks through the yard and counts. The lorry, the scales, the tables. What belongs to the firm goes into one big pot. It's called the liquidation estate. Now he comes to Shivappa's bags. They were only lent, the rice came in them. May he sell them? No. They don't belong to the firm. And the provident fund of the workers, does that go into the pot? No. And the owner's flat, if he didn't guarantee? A shareholder's private things aren't in the pot either. And Golden Grain owns a second company, in Mysuru, a bakery. May he sell its ovens? No. Only the shares in the bakery. The ovens belong to the bakery. He may sell in an auction, or directly to somebody, all together, or in pieces. To one kind of buyer he may not sell. The man in the fine suit's there again. What was the section that kept him out? Twenty-nine A. It counts here as well. In the folder there's something strange. Eighteen months before the end, Golden Grain had hardly any money left. But the owner's brother got his loan back, all of it, at once. Everybody else is waiting. That's called a preference. With a relative, you may look back two years. With a stranger, one year. So does the brother have to give it back? Yes. And if he'd been a stranger? Then he could keep it. It's counted back from the day of the filing. And if the firm sold a car worth twenty lakh to the brother for two lakh? Undervalued. Or simply gave it away. The same numbers? The same. Two years and one year. Then there are loans with interest that nobody in his right mind would agree to. They're called extortionate. There it's two years, for everybody. And now the worst one. Somebody hid something on purpose, so that the creditors don't find it. How far back may one look for that? Without any limit. And if the liquidator sees all that and says nothing? Then a creditor can go to the tribunal himself. Shivappa looks at the bags. That's good to know, he says. The two banks have a mortgage on the warehouse. Now they've got a choice. Either they say, here, sell it with everything else, we'll stand in the queue. Or they say what? We'll sell it ourselves, outside. But they have to say so within fourteen days. If they say nothing, it goes into the pot, that's new. The clerk was on leave, and the letter goes out on the twentieth day. What now? It's in the pot. And if the two hold it together, one alone can't do what it likes. Sixty-six per cent of them must agree. You know this number by now. If a bank sells it by itself and gets more than it's owed, may it keep the rest? No. It goes to the liquidator. And it has to pay its share of the costs and of the workmen's money. And if it gets too little? Then it stands quite far back in the queue with the rest. Five marks from Balaganur. Against Balaganur Sugar Traders Private Limited, the application was filed on the first of June twenty twenty-six. The rescue failed, and Vinoda had run it. The firm had paid back the director's brother in August twenty twenty-four, ahead of all the others. It had paid a stranger ahead of the others in April twenty twenty-five. Akram's bank has a mortgage on a warehouse. It's owed seven crore, sells the warehouse itself, and gets seven crore fifty lakh. Question one. May Vinoda become the liquidator? No. Question two. Count back from June twenty twenty-six. Can the payment to the brother be brought back? Yes. It's inside the two years. Question three. And the one to the stranger? No. It was more than one year before. Question four. How much more than its debt did Akram's bank get, and who gets it? Fifty lakh. They go to the liquidator. Question five. In the yard, there's a tractor that a farmer had only lent to the firm. Is it sold? No. Six things are lying in the yard. Pot, or not? One. The office tables. Pot, or not? Into the pot. Two. The gratuity money of the drivers. Pot, or not? Not. Three. A car that was given to a stranger eight months before the filing. Can it be brought back? Yes. Within one year. Four. Something that was hidden from the creditors on purpose, six years ago. Still possible? Yes. No limit. Five. How many days does the bank have to say that it'll sell by itself? Fourteen. Six. How long can the rescue be restarted at most? A hundred twenty. Walk across the yard once more. Who sells now, what's he not allowed to sell, and how far back may he look? A new liquidator sells, never the one from before. Not for sale are things that were only lent, the workers' funds, private things, and what belongs to a subsidiary. He looks back two years with relatives, one year with strangers, and without a limit if somebody cheated on purpose. If you lend something, write your name on it. A bag's enough to learn that from. The man with the green folder counts the bags. Four hundred. He ticks a box. Take them with you, he says to Shivappa. Shivappa loads them onto the lorry, one by one. And the two crore ten lakh? The man looks at a sheet with eight lines on it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

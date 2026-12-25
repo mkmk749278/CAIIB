@@ -1,6 +1,6 @@
 # C03 · "Nine Women and a Sewing Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/7.5/8/8; r2 Gemini 1 9/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
 - Syllabus: C2.1, C2.2 (first half) — MSMED Act: who is micro, small, medium; supplier; working capital.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSME limits from 1 April 2025; MSMED (Amendment) Act, 2026 from 15 October 2026; old figures as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags, nine women (she); see `story_C.md` and `C_status.md`.

@@ -96,7 +96,7 @@ N025 · No. Never let anybody believe that.
 
 ## What it brings, and what it costs
 
-N026 · Now why would Thulir do that? Mr. Ponnappa lets Yazhini guess. You pay less interest each year, he says, than on an ordinary bond. Why would an investor be satisfied with less?
+N026 · Now why would Yazhini's firm, Thulir, do that? Mr. Ponnappa lets Yazhini guess. You pay less interest each year, he says, than on an ordinary bond. Why would an investor be satisfied with less?
 > 4 C: "Lower COUPON than a plain bond → investor agrees because ?" · H: 6 s
 
 N027 · Because he may win along, if the dryers become a success.

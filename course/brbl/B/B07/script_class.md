@@ -1,6 +1,6 @@
 # B07 · "Five Hundred Rupees and a Goat: Note, Bill, Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8.5/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B2.2 — Negotiable Instruments Act: promissory note, bill of exchange, cheque; maturity; holder and holder in due course; payment in due course.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Moodbidri Pillars Bank, Moodbidri (Prema, Wilson).

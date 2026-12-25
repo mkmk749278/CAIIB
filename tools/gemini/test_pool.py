@@ -77,4 +77,13 @@ ok('a job left behind for a newer one goes to another Gemini', gives(pool.decide
 ok('and the one that left it does not rest', s['geminis']['1'].get('rest', 0), 0)
 s = state('1'); J = {'p': job(T), 'x': job(T + 5)}; J['p']['slug'] = 'ABFM_PLAN_C1'; J['x']['slug'] = 'ABFM_SCRIPT_A02'
 ok('a class script goes ahead of an older plan', gives(pool.decide(J, s, T + 9))[0], ('x', '1'))
+s = state('1', '2', '3'); L = 'BRBL_LISTEN_C29'; J = {'x': job(T, slug=L)}; pool.decide(J, s, T); J['x']['answered'] = T + 9; pool.decide(J, s, T + 10)
+s['geminis']['2']['last_given'] = s['geminis']['3']['last_given'] = T + 50; J['x'].update(asked=T + 60, answered=T + 9)
+ok('the second listen of a class goes to other ears', gives(pool.decide(J, s, T + 61)), [('x', '2')])
+s = state('1', '2'); J = {'a': job(T, slug='JAIIB_PPB_LISTEN_A05_r4a'), 'b': job(T + 1, slug='JAIIB_PPB_LISTEN_A05_r4b'), 'c': job(T + 2, slug='JAIIB_PPB_LISTEN_A05b_r1a')}
+g = dict(gives(pool.decide(J, s, T + 3))); ok('two listens of one round: two Geminis', {g['a'], g['b']}, {'1', '2'})
+s = state('1', '2'); s['heard'] = {L: ['1']}; s['geminis']['2']['rest'] = T + 9e9; J = {'x': job(T, slug=L)}
+ok('the other one sleeps: wait', gives(pool.decide(J, s, T + 3600)), []); ok('but not for ever: 8 hours', gives(pool.decide(J, s, T + 8.1 * 3600)), [('x', '1')])
+s = state('1', '2'); s['heard'] = {L: ['1', '2']}; ok('all have heard it: anybody', len(gives(pool.decide({'x': job(T, slug=L)}, s, T))), 1)
+ok('A05 is not A05b', pool.cls('JAIIB_PPB_LISTEN_A05_r4a') == pool.cls('JAIIB_PPB_LISTEN_A05b_r1a'), False)
 print(f'pool: {n} cases PASS')

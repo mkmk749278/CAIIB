@@ -1,6 +1,6 @@
 # A01 · "Two Chairs and Forty Branches: What Management Is, the Functions, and Why It Matters" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c3 LOCKED (24 Dec 2026)** · from Gemini r1, heavy lines mended by Claude · three fresh blind listens: 7 / 7, 7 / 7, then **8 / 8 / exam 9** (r3), its last points fixed · 10 of 10 past questions and 38 of 38 facts placed · year-end check: s. 197, BR Act s. 35B
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8.5/8; r2 Gemini 1 7/7/8/8; r3 Gemini 1 8/8/9/8 · a lock needs two different Geminis at 8+; c3 was locked (24 Dec 2026) · from Gemini r1, heavy lines mended by Claude · three fresh blind listens: 7 / 7, 7 / 7, then 8 / 8 / exam 9 (r3), its last points fixed · 10 of 10 past questions and 38 of 38 facts placed · year-end check: s. 197, BR Act s. 35B
 - Syllabus: A1.1, A1.2, A1.3, A1.4 — what management is, the process, the functions, why it matters.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Sharavathi Commercial Bank, Hassan (Devayani, Sridhar, Afsana).

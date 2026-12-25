@@ -75,3 +75,5 @@
 | C19 | Before they begin, Padmini gives each of the two a slip of… | And how much of that does the tax office get? | Shalmala Boxes (Shakila, Eliyas) |
 | C10 | It was on the bus to Kinnigoli, says Rohini. Raining, no seat.… | In the fourth, the chairs. | Kuppalli Coffee (Leena, Hanumanth) |
 | C18 | The spice mill in Sirsi was bought by the old grocer himself,… | She's got her pencil ready already. | Sahasralinga Group (Fathima Bi, Digambar) |
+| B11b | Red for dollars, blue for rupees. Dattatreya has sharpened both pencils, and… | Dattatreya, who already had his hat on, sits down again. | Agumbe Rain Instruments, Agumbe (Meghana, Oscar) |
+| C19b | They're still holding hands when Rohini asks it. If I give you… | In which line, he asks, do I write down three hundred people and a… | Harapanahalli Cold Store (Kulsum, Virupaksha) |

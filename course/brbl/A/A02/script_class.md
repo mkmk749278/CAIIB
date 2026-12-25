@@ -1,6 +1,6 @@
 # A02 · "Who Is the RBI? Birth, Board, and Business" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: fourth listen 9 / 9 / 9 / 9
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8/7/9/8.5; r2 Gemini 1 8/7/9/8; r3 Gemini 4 7/7/9/8; r4 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): fourth listen 9 / 9 / 9 / 9
 - Syllabus: A1.3 Reserve Bank of India Act, 1934 (Steps 1–3: establishment, ownership, Preamble, surplus and tax, Central Board, Local Boards, meetings and removal, permitted and prohibited business, SDF, WMA, banker to Governments, Bank Rate).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank (working name), Puttur, Karnataka: Anasuya, Mubina, Vikrant; case: Kapila Commercial Bank, Karkala.

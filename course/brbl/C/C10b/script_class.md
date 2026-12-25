@@ -36,7 +36,7 @@ N005 · A look costs ten rupees. For two looks, that's twenty. He lent eighty la
 N006 · An entry in the register is like a notice on the town hall. From that moment on, everybody's supposed to know. And from exactly when? From the day of the loan, or from the date and time of filing?
 > 3 C: "PUBLIC NOTICE from: the LOAN date / DATE and TIME of FILING?" · H: 6 s
 
-N007 · From the date and time of filing. That's why eleven twenty was underlined.
+N007 · From the date and time of filing. That's why the screen shows even the minute, twenty past eleven.
 > 3 C: "DATE and TIME of filing, s. 26C"
 
 N008 · We filed four years ago, they filed two years ago. Who comes first?
@@ -60,10 +60,10 @@ N013 · Is there anybody who doesn't have to care about our entry? Yes, one. A t
 N014 · No. Whoever buys in ordinary business is safe.
 > 3 C: "✓ protected"
 
-N015 · One old question belongs here. The one bank has only the title deeds in the drawer, since March. The other one has a properly registered mortgage deed, since June. Before the register came along, who was first?
+N015 · One old question belongs here. The older one wins, that was the rule before the register came. The one bank has only the title deeds in the drawer, since March. The other one has a properly registered mortgage deed, since June. Who was first?
 > 3 C: "Title deeds deposited MARCH · registered mortgage deed JUNE → first = ? ( Registration Act, s. 48 )" · H: 7 s
 
-N016 · The one from March, the title deeds. The older one wins. And today, what counts between two that are both in CERSAI?
+N016 · The one from March, the title deeds. And today, what counts between two that are both in CERSAI?
 > 3 C: "MARCH · both in CERSAI → ? decides" · H: 5 s
 
 N017 · The time of filing.
@@ -72,13 +72,13 @@ N017 · The time of filing.
 
 ## Not only for banks
 
-N018 · Since the law was widened, others may file as well. A private lender, who isn't a secured creditor under this Act. He pays, and stands in the register. May he then also go to a gate with glue?
+N018 · Since the law was widened, others may file as well. A private lender, who isn't a secured creditor under this Act. He pays, and stands in the register. May he then also paste a possession notice on a gate?
 > 4 C: "OTHER CREDITOR registers → may use SARFAESI enforcement?" · H: 6 s
 
-N019 · No. He gets his place in the line. But the glue's still not for him.
+N019 · No. He gets his place in the line. But taking possession under this Act is still not for him.
 > 4 C: "✗ priority only, no enforcement"
 
-N020 · And the tax office, if it seizes a house? You know, it pays nothing. But must it file it, or may it?
+N020 · And the tax office, if it seizes a house? You know, it pays nothing. But the law wants it to be seen there. So must it file, or may it?
 > 4 C: "TAX ATTACHMENT → file: MUST / MAY?" · H: 5 s
 
 N021 · It must, with the name of the taxpayer, and the sum. And a private person with a court order?
@@ -102,7 +102,7 @@ N025 · Fathima puts her finger on the most important sentence of this chapter. 
 N026 · No. Not one step. That's section twenty-six D, and it was asked four times.
 > 5 C: "✗ s. 26D: NO REGISTRATION, NO ENFORCEMENT"
 
-N027 · So filing has no time limit. But without it, there's no enforcement. That's how one puts the two together.
+N027 · So filing has no time limit. But without it, there's no enforcement. That's how you put the two together.
 > 5 C: "no deadline to file · but no filing, no SARFAESI"
 
 
@@ -117,7 +117,7 @@ N029 · Not here. If the bank's security is in the register, then it comes befor
 N030 · But there's one door behind which this order no longer counts. If the company's in insolvency. Then who decides on the order?
 > 6 C: "INSOLVENCY pending → order by ?" · H: 5 s
 
-N031 · The insolvency law. It has its own line, and you'll get to know it soon.
+N031 · The insolvency law, the I-B-C. It has its own line, and you'll get to know it soon.
 > 6 C: "INSOLVENCY AND BANKRUPTCY CODE"
 
 
@@ -213,5 +213,5 @@ N058 · Next time somebody offers you a house, or a piece of land, spend the ten
 N059 · The manager of the Town Co-operative Bank is already standing at the door. He turns round once more. And if I'd just written nobody else on it, in the form, he asks, although I knew? Savitri isn't smiling any more.
 > 9 S: a man with his hand on the door handle
 
-N060 · Then we'd be talking about something else now, she says. About what it costs. And about which things one can never touch with this Act.
+N060 · Then we'd be talking about something else now, she says. About what it costs. And about the things that a bank can never touch with this Act.
 > 9 C: "Next time: what the Act does not touch, and its penalties"

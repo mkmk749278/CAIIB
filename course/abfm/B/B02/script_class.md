@@ -1,6 +1,6 @@
 # B02 · "People Who Give Money and Keep Quiet: Preference Shares and Term Loans" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8 / 9 / 8.5 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/7/8.5/8; r2 Gemini 1 8.5/8/9/8.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8 / 9 / 8.5 (r2), their points mended
 - Syllabus: B1.3, B1.4 — Sources of finance: preference capital; term loans. (B1.5 debentures follows in B02b.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Vanivilasa Castings, Hiriyur (Geetha, Salim).

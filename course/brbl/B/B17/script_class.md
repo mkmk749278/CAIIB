@@ -1,6 +1,6 @@
-# B17 · "Who Holds the Key? Pledge and Hypothecation" · CLASS EDITION (r1, with cue sheet)
+# B17 · "Who Holds the Key? Pledge and Hypothecation" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B6.3, B6.4 — Creation of charge: pledge; hypothecation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Uppunda Shore Bank, Uppunda (Zohra, Gilbert).

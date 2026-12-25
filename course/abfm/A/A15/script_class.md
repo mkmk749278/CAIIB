@@ -1,6 +1,6 @@
 # A15 · "I Got a Four: Performance Appraisal" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 8 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7.5/8.5/8; r2 Gemini 2 8.5/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 8 / 9 (r2); every point fixed
 - Syllabus: A4.12 — Performance appraisal: process, traditional and modern methods, errors.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Akash); see `story_A.md`. Case: Tadiandamol Commercial Bank, Virajpet (Kaveri, Bopanna).

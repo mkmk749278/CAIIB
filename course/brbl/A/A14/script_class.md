@@ -1,6 +1,6 @@
 # A14 · "The White Sheet: The Balance Sheet of a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8/8.5/8.5; r2 Gemini 3 8/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8 / 9 (r2); every point fixed
 - Syllabus: A4.1 — Annual accounts and balance sheet.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kudremukh Commercial Bank, Mudigere (Padma, Ananth).

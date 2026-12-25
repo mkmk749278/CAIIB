@@ -1,6 +1,6 @@
-# C13 · "How Long Does a Judge Take?" · CLASS EDITION (r1, with cue sheet)
+# C13 · "How Long Does a Judge Take?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
 - Syllabus: C11.1–C11.4, C13.1, C13.3 — the RDB Act 1993, the DRT, its limit, who may go, what is a debt.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Town Co-operative Bank has the second mortgage; see `story_C.md` and `C_status.md`.
@@ -65,7 +65,7 @@ N016 · Twenty-one lakh. Yes.
 N017 · And three banks that have lent together, a consortium? Eight lakh, seven lakh, six lakh. None of them gets to twenty by itself. May they?
 > 3 C: "CONSORTIUM: 8 + 7 + 6 = ? lakh" · H: 8 s
 
-N018 · Yes. One adds them up. Twenty-one.
+N018 · Yes. You add them up. Twenty-one.
 > 3 B: "21 ≥ 20 ✓ · counted together"
 
 N019 · Careful, here's the trap. With the glue, it was above one lakh. With the tribunal, it's from twenty lakh. And if a borrower complains to the tribunal about the glue, does he need the twenty lakh?
@@ -95,7 +95,7 @@ N025 · The asset reconstruction company, and the debenture trustee.
 
 ## What is a debt?
 
-N026 · What may one ask for there? Every debt from banking business. Does it need a security?
+N026 · What kind of debt can a bank claim there? Every debt from banking business. Does it need a security?
 > 5 C: "DEBT: must it be secured?" · H: 5 s
 
 N027 · No. That's a big difference from the glue. The tribunal takes debts without security too.
@@ -119,7 +119,7 @@ N032 · And what can be taken for it? More than you'd think. Houses, machines, m
 
 ## Two hats
 
-N033 · The tribunal wears two hats. The first one you know now, the bank's debts. The second one it got in twenty sixteen. If a person can't pay any more, not a company but a human being, or a partnership firm. Who decides about their insolvency?
+N033 · Bank debts aren't the only cases under this law. A second kind came in twenty sixteen. If a person can't pay any more, not a company but a human being, or a partnership firm. Who decides about their insolvency?
 > 6 C: "Insolvency of INDIVIDUALS, PARTNERSHIP FIRMS → ?" · H: 6 s
 
 N034 · The Debts Recovery Tribunal. For companies it's another one, the National Company Law Tribunal. So that such people don't have to travel far, the tribunal can come to them, and sit in the district headquarters.
@@ -128,7 +128,7 @@ N034 · The Debts Recovery Tribunal. For companies it's another one, the Nationa
 N035 · And above it sits the appellate tribunal, the D-R-A-T. How do you get there? With an appeal against an order of the first one.
 > 6 C: "DRAT: appeals against orders of the DRT"
 
-N036 · And the civil courts? If the thing belongs to the tribunal, they're out. Only two kinds of court still have a say. Which ones?
+N036 · And the civil courts? If a case belongs to the tribunal, civil courts are out. Only two kinds of court still have a say. Which ones?
 > 6 C: "Bar on courts, except ? and ?" · H: 6 s
 
 N037 · The Supreme Court, and the High Courts.
@@ -164,7 +164,7 @@ N045 · Question three. Rehman says, I gave no security, so this tribunal has no
 N046 · Wrong. It takes unsecured debts too.
 > 7 C: "✗ wrong"
 
-N047 · Question four. Chandramma's chief says, the limit's ten lakh, take the brother along. What does she tell him?
+N047 · Question four. Chandramma's senior says, the limit's ten lakh, so take the brother's loan along as well. What does she tell him?
 > 7 C: "4. ₹10 lakh limit → ?" · H: 6 s
 
 N048 · That was before September twenty eighteen. Now it's twenty.

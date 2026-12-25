@@ -1,6 +1,6 @@
 # A09 · "The Chart on the Wall: Types of Organisation, Structures, Charts and Manuals" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: first listen 8 / 9 / 9 / 9, points applied
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 8 / 9 / 9 / 9, points applied
 - Syllabus: A3.6 to A3.8 — Types of organisation; organisation structure; charts and manuals.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Ganapati the peon); see `story_A.md`. Case: Ghataprabha Commercial Bank, Bagalkot (Nirmala, Prashant, Shabana).

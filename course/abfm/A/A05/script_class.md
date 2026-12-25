@@ -1,6 +1,6 @@
 # A05 · "Ninety Pages Thick: Planning Fundamentals, Steps, Importance, Strong and Weak Sides" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 9 / 9 / 9
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/9; r2 Gemini 2 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 9 / 9 / 9
 - Syllabus: A2.1, A2.2, A2.3, A2.4 — planning fundamentals, scholar definitions, levels and time frames, cross-functional premises, seven-step planning process, importance and advantages, internal and external limitations, and four named pitfalls including death by plan.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Hemavathi Commercial Bank, Chikkamagaluru (Suhasini, Dhananjay, Rizwan).

@@ -1,6 +1,6 @@
-# C14 · "One Chair" · CLASS EDITION (r1, with cue sheet)
+# C14 · "One Chair" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C12.1–C12.6 — setting up the DRT and DRAT, who sits there, selection, term.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); they travel to the tribunal in Bengaluru; see `story_C.md` and `C_status.md`.

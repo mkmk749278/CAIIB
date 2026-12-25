@@ -1,0 +1,150 @@
+<title>C16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "One floor up + Thirty + Half + Upstairs, and above it + How it's done here + Case: Hutti Hills Bank + Six buttons in the lift + The way up (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "The lift's at the end of the corridor. Beside it hangs a board. Appellate tribunal, second floor. Shivappa stands in front of it, with his thumb already on the button. How much does it cost, he asks. Savitri has her calculator in her hand, but she doesn't switch it on yet. Whoever's not happy with an order can go one floor up. By when, with how much money, and what comes above that? The paper has asked about this forty-seven times. It's mostly only two numbers. So today we go slowly, until they stay with you. Who may go up? The borrower, the guarantor, the bank, or anybody else whom the order hurts. And by when? In the printed Act there still stands forty-five. It was changed in twenty sixteen. To how many days? Thirty days. And from which day do you count, from the day on the order, or from the day you get the copy? From the day you get the copy. A guarantor gets it on the tenth of January. January has thirty-one days. What's his last day? The ninth of February. Twenty-one days in January, and nine more. And if he comes three weeks too late, because he was in hospital? Can they still take him? Yes, if the reason's good. And there's no upper limit written down for it here. If somebody says fifteen days more at most, then that's from another law, from the insolvency code. Is there a minimum amount for the upper floor, like the twenty lakh below? No, none. And now suppose bank and borrower had agreed. They both signed, and the tribunal wrote it down. Can one of them appeal afterwards? No. Whoever's said yes can't go up the stairs and say no. Now the thumb on the button. Before anybody up there even opens Shivappa's file, he has to put money down. How much of what the tribunal ordered? Half, fifty per cent. Ours was four crore thirty-two lakh. How much is it for him? Two crore sixteen lakh. His thumb comes away from the button. Can they make it less for him? Yes, if they write down why. But not below what? Not below twenty-five per cent. How much would that be? One crore eight lakh. And nothing at all, that doesn't exist any more. In earlier times it was seventy-five per cent, and one could be let off the whole of it. If somebody puts that in front of you, what's wrong with it? It's old. Since twenty sixteen it's fifty, and twenty-five as the floor. And if we aren't happy with the eight lakh for the lock, and the bank wants to go up? Do we pay half as well? No. Only the one who owes the money. One more thing the exam likes. Is this money a fee, that's gone? No. It's a deposit. It isn't the price of the lift. What can they do up there? They can leave the order as it is, they can change it, or they can throw it out. And they should try to be done in six months. Below, for the first room, it was a hundred eighty days. Which of the two is shorter? Neither. It's nearly the same time, only in other words. The exam likes to swap the words. And above that? Many write the Supreme Court. Does the Act give an appeal from the second floor to the Supreme Court? No. After the appellate tribunal, there's no further appeal in this Act. The paper asked for the judgment on this, Anamika Chaurasia. But the Constitution leaves two doors open. The High Court, with a writ. And in the Supreme Court, one asks for special leave. Imran's noticed something. In there, it was almost as if you were sitting in an office. For the tribunal doesn't have to follow the thick book of the civil courts, the Civil Procedure Code. It follows the principles of natural justice. Hear both sides, and don't judge your own case. Suppose the tribunal listens to the bank for an hour, and sends Shivappa home without a word. Is the order safe? No. One side wasn't heard. But when it needs power, it has it. It can call witnesses, send for papers, and look at its own order once more. In that, it's like what? Like a civil court. And whoever lies before it, is it as bad as lying in a court? Yes. It counts as a judicial proceeding. And must a bank send a lawyer? Savitri didn't. She went in herself. The bank may send one of its own officers, and there she's called the Presenting Officer. Now don't mix her up with the one behind the desk. What's the judge called? The Presiding Officer. Presenting brings the case, presiding decides it. Shivappa could've spoken for himself as well, or he takes a lawyer. And one last thing. How long after the loan went bad may a bank still come to the tribunal at all? The Limitation Act counts here too. For an ordinary loan, that's how many years? Three years. Five marks from Hutti. The tribunal says that Iliyas's cold store owes the Hutti Hills Bank one crore sixty lakh. About another twenty-five lakh, the two had agreed, and signed it. Iliyas gets the order on the second of March. Rudramma's in charge at the bank. Question one. March has thirty-one days. By when does he have to appeal? By the first of April. Question two. How much must he put down, and how little could it be at best? Eighty lakh. And forty lakh at best. Question three. He wants to pay nothing, his storehouse burnt down. Can they allow that? No. Question four. Can he also go up because of the twenty-five lakh? No. Question five. Rudramma wants to appeal as well, because of the interest. How much does the bank put down? Nothing. In the lift there are six buttons. Press them one after another. One. How many days for an appeal? Thirty. Two. How many per cent, normally? Fifty. Three. And at the least? Twenty-five. Four. Is there an appeal to the Supreme Court in this Act? No. Five. Is there a minimum amount for the upper floor? No. Six. In how many months should the appeal be done? Six. One floor up, and what's above. How many days, how many per cent, and who doesn't have to pay? Thirty days from getting it. Half as a deposit, a quarter at the least, only from whoever owes. The bank puts down nothing. Nobody can appeal against what they've agreed to. And above it there's only the way through the Constitution. Before you argue with somebody one floor up, do the sum first. What does the lift cost, and what's it about? Two crore sixteen, says Shivappa. If I had that, I wouldn't be here. He turns round and goes down the stairs, on foot. On the ground floor there's one door left, with a very ordinary bell. Recovery Officer, it says beside it. Shivappa rings before Imran can do it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
 # A01 · "What a bank may do, and what makes a company a bank" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude against the Act itself (ss. 3, 5 to 9) · three fresh blind listens: 7 / 8 / exam 9, 7 / 8 / 9, then **9 / 8.5 / exam 9** (r3), its last points fixed · every past question and fact of the plan placed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/7/8/7; r2 Gemini 1 7/8/9/8; r3 Gemini 1 9/8.5/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude against the Act itself (ss. 3, 5 to 9) · three fresh blind listens: 7 / 8 / exam 9, 7 / 8 / 9, then 9 / 8.5 / exam 9 (r3), its last points fixed · every past question and fact of the plan placed
 - Syllabus: A1.1, A1.2, A1.4 — statutory definition of banking, counter roles, permitted and prohibited businesses, name restriction, non-banking immovable property, and legal forms of Indian banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).
