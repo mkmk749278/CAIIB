@@ -26,6 +26,8 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B16c Documents (split in three, 25 Dec) | | | | |
 | B17 Kinds of bills | | | B17b Bill finance (split 25 Dec) | |
 | B18 Credit cards | | | B18b Loans for people (split 25 Dec) | |
+| B19 Priority sector: targets (also CRR, SLR for 2085) | | | B19b ANBC, shortfall (split 25 Dec) | |
+| B20 Categories and limits | | | B20b PSLC, co-lending, on-lending (split 25 Dec) | |
 | B21 Farm loans and KCC | 1-4 | | B21b Crop insurance and the other farm schemes | 5-7 of B21 |
 | B22 NBFCs: kinds and rules | 1-4 | | B22b MFIs and co-lending | 5-8 of B22 |
 | B24 TReDS and credit guarantee | 1-4 | | B24b MUDRA, KVIC, PMEGP | 5-7 of B24 |

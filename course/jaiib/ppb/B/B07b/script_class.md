@@ -1,6 +1,6 @@
 # B07b · "Twelve Shares and a Falling Friday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B07 (loans against shares, debentures, IPO and ESOP finance, limits)
+- Status: **c3 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9/9/9/9 and 9.5/9.5/9.5/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B4.8, B4.9 (shares, debentures).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Fakkirappa (electrician), Nisha (engineer with staff shares). Case: Aner Commercial Bank, Shirpur: Kunal, Leela, Abdul, Mrs Jain.
@@ -60,7 +60,7 @@ N012 · How much can one person borrow on shares and equity mutual funds in all?
 
 > 1 C: "Per INDIVIDUAL: max Rs 1 CRORE (shares, equity funds, ETFs together)"
 
-N013 · Inside this one crore there is a smaller limit. If he takes the loan to buy more shares on the market, he gets twenty-five lakh at the most.
+N013 · Inside this one crore there is a smaller limit. If he takes the loan to buy more shares on the market, he gets twenty-five lakh at the most. What a bank likes to see is a productive purpose, for example his shop.
 
 > 1 C: "To BUY shares in the market: max Rs 25 LAKH within that"
 
@@ -68,7 +68,7 @@ N014 · In an old paper you may find twenty lakh for electronic shares, and ten 
 
 > 1 C: "Old: Rs 20 lakh (demat) · Rs 10 lakh (physical)"
 
-N015 · Nisha is an engineer. She has shares for two crore rupees. What is the most that she can borrow on them?
+N015 · Nisha is an engineer. She has shares worth two crore rupees. What is the most that she can borrow on them?
 
 > 1 C: "Shares worth Rs 2 crore → maximum loan to one person?" · H: 9 s
 
@@ -132,7 +132,7 @@ N029 · Therefore we may lend more. If the bond has the best credit rating, trip
 
 > 1 C: "LISTED BONDS rated AAA: max 85 %"
 
-N030 · With a lower rating, down to triple B, seventy-five per cent.
+N030 · With a lower rating, down to triple B, seventy-five per cent. And the one crore does not count for such bonds. There the bank sets its own limit.
 
 > 1 C: "Rated AA to BBB: max 75 %"
 
@@ -166,7 +166,7 @@ N037 · And it gives its own people the right to buy some at a good price. That 
 
 > 1 C: "EMPLOYEE STOCK OPTION PLAN (ESOP)"
 
-N038 · She would like to buy for forty lakh, and she wants a loan. The bank may finance seventy-five per cent, and she must bring a quarter in cash.
+N038 · She would like to buy shares worth forty lakh, and she wants a loan. The bank may finance seventy-five per cent, and she must bring a quarter in cash.
 
 > 1 C: "IPO / ESOP loan: max 75 % of the price · own CASH at least 25 %"
 
@@ -190,7 +190,7 @@ N043 · That is for banks. A non-banking financial company, an N-B-F-C, may lend
 
 > 1 C: "NBFC for IPO: max Rs 1 CRORE per borrower"
 
-N044 · All this was about one borrower. There is also a limit for the bank as a whole. Its whole business with shares, loans and own shares together, may be forty per cent of its capital at the most. And the shares that it buys for itself, twenty per cent.
+N044 · All this was about one borrower. There is also a limit for the bank as a whole. Its capital market exposure, that is loans on shares and its own shares together, may be forty per cent of its capital at the most. And the shares that it buys for itself, twenty per cent.
 
 > 1 C: "Whole bank: capital market exposure max 40 % · direct 20 % of eligible capital"
 

@@ -1,6 +1,6 @@
 # B09c · "Six Ways to Give a House" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B09 (the six mortgages)
+- Status: **c2 LOCKED (25 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 9/9/9/9.5 and 9/9.5/9/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (mortgage and its types).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Raghavendra (Gowri's brother), his mother-in-law Ambakka. Case: Purna Commercial Bank, Murtizapur: Anjum, Dashrath, Mrs Kale, Firdaus.
@@ -50,7 +50,7 @@ N009 · Who may give a house at all? Somebody who can make a contract, and to wh
 
 ## The simple one, and the folder
 
-N010 · Now the six. Number one is called simple. Raghavendra goes on living in the house. He promises with his whole purse to pay. And he agrees that the house may be sold, if he does not.
+N010 · Now the six. Number one is called simple. Raghavendra goes on living in the house. He promises personally, with all that he has, to pay. And he agrees that the house may be sold, if he does not.
 
 > 1 C: "1. SIMPLE mortgage, s. 58(b): NO possession given · PERSONAL promise to pay · property may be SOLD"
 
@@ -108,7 +108,7 @@ N023 · That is number three, with a hard name: usufructuary mortgage. The bank 
 
 > 1 C: "3. USUFRUCTUARY, s. 58(d): POSSESSION to the mortgagee · RENTS and PROFITS towards interest / principal"
 
-N024 · There he does not promise with his own purse. The field pays.
+N024 · There he does not promise personally. The field pays.
 
 > 1 C: "No personal liability"
 
@@ -126,7 +126,7 @@ N027 · Number four is the mortgage by conditional sale, and at first it looks l
 
 > 1 C: "4. CONDITIONAL SALE, s. 58(c): OSTENSIBLE sale · paid → sale void, or property given back · not paid → sale becomes ABSOLUTE"
 
-N028 · This condition must be in the same paper as the sale. If it is on a second sheet, it is no mortgage.
+N028 · This condition must be in the same paper as the sale. If it is on a second sheet, it is not a valid mortgage.
 
 > 1 C: "Condition in the SAME document"
 

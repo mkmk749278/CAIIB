@@ -1,6 +1,6 @@
 # B15 · "The Man Who Paid for His Friend" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B15 (the surety: rights, and when he is free)
+- Status: **c2 LOCKED (25 Dec 2026)** · no past question of its own; 0683 and 1718 are answered here · last two fresh listeners 9/9/9/9 and 9/9.5/9.5/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B10.5 to B10.16 (continuing guarantee, discharge, subrogation, co-sureties).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (paid for Prahlad), Manohari (surety for her brother's cash credit). Case: Nag Commercial Bank, Umred: Tushar, Bhagwat, Shirin, three brothers.
@@ -44,7 +44,7 @@ N008 · Then Gurunath would have had to pay one lakh less. Not nothing, only one
 
 > 1 C: "Surety is free to the extent of the VALUE of that security"
 
-N009 · And the third right. Prahlad owes him the six lakh, although no paper says so. You met that promise with the indemnity. But he may ask only for what he paid rightly, not for a quarrel in court that made no sense.
+N009 · And the third right. Prahlad owes him the six lakh, although no paper says so. You met that promise with the indemnity. But he may ask only for what he paid rightly, not for fighting a pointless case in court.
 
 > 1 C: "INDEMNITY, s. 145: borrower owes him what he RIGHTFULLY paid"
 
@@ -62,7 +62,7 @@ N012 · Often there are two or three sureties for one loan. They are called co-s
 
 > 1 C: "CO-SURETIES, s. 146: share EQUALLY"
 
-N013 · Also if they signed different papers. Also if they did not know of each other.
+N013 · Even if they signed different papers. Even if they did not know of each other.
 
 > 1 C: "Same or different deeds, known to each other or not"
 
@@ -108,7 +108,7 @@ N023 · Can I stop it, she asks? My brother has become careless. With a specific
 
 > 1 C: "CONTINUING guarantee: revoked by NOTICE, for FUTURE transactions (s. 130)"
 
-N024 · But only for the future. For all that he owes today, you stay.
+N024 · But only for the future. For all that he owes today, you stay liable.
 
 > 1 C: "Existing balance: she stays liable"
 
@@ -264,7 +264,7 @@ N060 · For the future ones.
 
 ## From memory
 
-N061 · Gurunath has got his breath back, so three things. One. His three rights against the borrower?
+N061 · Gurunath has got his breath back, so three things. One. His three rights, after he has paid?
 
 > 1 C: "Memory 1: three rights?" · H: 9 s
 

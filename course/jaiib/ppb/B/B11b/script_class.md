@@ -1,6 +1,6 @@
 # B11b · "When Somebody Else Pays a Part" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B11 (guaranteed loans, faster provisions, coverage ratio, write-off)
+- Status: **c2 LOCKED (25 Dec 2026)** · 11 of 11 past questions (0653 and 2085 to 2087 are taught in B12 and B19) · last two fresh listeners 9/9/9/9 and 8.5/8.5/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.7, B7.8, B7.9 (provisioning in special cases, PCR, write-off).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Maruti (exports coir mats), Siddappa (welding shop). Case: Vaitarna Commercial Bank, Wada: Sonali, Rauf, Mr Vartak, Jyoti Spinning Limited.
@@ -40,7 +40,7 @@ N007 · Together it is two lakh. Without E-C-G-C it would have been five lakh se
 
 > 1 C: "Provision Rs 2 lakh (without cover: 5.75)"
 
-N008 · What E-C-G-C will pay, we need not put aside. But only when the loan is doubtful. In the first box we may not take it off.
+N008 · What E-C-G-C will pay, we need not put aside. But only when the loan is doubtful. In the first box, substandard, we may not take it off.
 
 > 1 C: "ECGC cover deducted only in the DOUBTFUL stage, NOT in substandard"
 
@@ -86,7 +86,7 @@ N018 · With security from fifteen to twenty-five. Without security from twenty-
 
 > 1 C: "Secured 15 → 25 % · unsecured 25 → 40 %"
 
-N019 · A company like that has a loan with full security, and it has been bad for eight months. Which per cent?
+N019 · A company like that has a loan with full security, and it has been bad for eight months. What percentage do we put aside?
 
 > 1 C: "Director twice on the list · secured · NPA for 8 months → ?" · H: 7 s
 
@@ -94,11 +94,11 @@ N020 · Twenty-five.
 
 > 1 C: "25 %"
 
-N021 · There is one more extra, and it is a kinder one. After a flood we may give the borrowers new dates. For such loans we put aside another five per cent.
+N021 · There is one more extra, and it is a kinder one. After a flood we may restructure a loan, that is, give the borrower new dates. For such a loan we put aside another five per cent.
 
 > 1 C: "Restructured after a NATURAL CALAMITY: additional 5 % · returns when 20 % is repaid"
 
-N022 · And a country can fall ill too. If a bank has lent much abroad, it puts money aside for the country itself. For the safest ones, A one and A two, a quarter per cent.
+N022 · And a country can fall ill too. If a bank has lent much abroad, it puts money aside for the country itself. Countries have grades. For the safest ones, A one and A two, it is a quarter per cent.
 
 > 1 C: "COUNTRY RISK (exposure 1 % of total assets or more): ECGC grades A1, A2 → 0.25 %"
 
@@ -172,7 +172,7 @@ N038 · Mister Vartak's loan is only substandard, and he has an E-C-G-C cover to
 
 > 1 C: "Q2. ECGC cover in the substandard stage → deduct?" · H: 6 s
 
-N039 · No. Only from doubtful on.
+N039 · No. Only from the doubtful stage onwards.
 
 > 1 C: "Not in substandard"
 
@@ -188,7 +188,7 @@ N042 · And one written-off borrower writes to her: thank you for the present. W
 
 > 1 C: "Q4. Written off = debt gone?" · H: 5 s
 
-N043 · That it was none. He still owes the money.
+N043 · That it was no waiver. He still owes the money.
 
 > 1 C: "Right of recovery stays"
 
@@ -226,7 +226,7 @@ N051 · It cleans the balance sheet.
 
 > 1 C: "Recovery continues"
 
-N052 · Five. An unsecured loan, bad for nine months, with a director who is on the list twice. Which per cent?
+N052 · Five. An unsecured loan, bad for nine months, with a director who is on the list twice. What percentage?
 
 > 1 C: "5. Unsecured, 9 months, listed twice → ?" · H: 7 s
 

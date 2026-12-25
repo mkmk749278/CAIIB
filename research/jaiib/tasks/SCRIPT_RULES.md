@@ -60,3 +60,4 @@ Learner: a new bank officer, often from science or arts, tired, on a phone, firs
 - **No home-made word for an exam word** (25 Dec, B07b: "mark" for a credit rating, "share funds" for equity mutual funds, "one week" for seven working days). Explain a word such as depository or partly paid in half a sentence the first time. Never "you remember" for something this learner may not have heard.
 - **A Section number asked in the quiz is spoken in the lesson first** (25 Dec, B08: 148 and 182 were only on the cards). `taught_check.py` lists such numbers; read its list for every new class and fix it before the class goes to a listener.
 - **The case begins with half a sentence that the learner now tries it in another branch**, in new words each time.
+- **"What percentage?", never "Which per cent?"**; "is not a consumer", never "is none"; "in force since", never "works since"; "worth forty lakh", never "for forty lakh" (25 Dec, Gemini 5).

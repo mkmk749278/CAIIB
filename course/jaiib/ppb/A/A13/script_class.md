@@ -1,6 +1,6 @@
 # A13 · "Dollars in the Hands of a Resident: EEFC, RFC, DDA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A13 (foreign currency accounts)
+- Status: **c3 LOCKED (25 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9/9/9/9 and 9.5/9.5/9.5/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: A10.1–A10.4 (EEFC, RFC, RFC(D), DDA, ship-manning agency accounts, accounts abroad and in IFSC).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Iqbal (stone lamps), Philomina, Vasanth (professor, lectures abroad), Mr Mehta (visiting diamond exporter). Case: Aghanashini Commercial Bank, Kumta: Sarala, Bhaskar, Joseph.
@@ -170,6 +170,10 @@ N038 · No interest, no loan on it. And it lives only as long as the contract wi
 
 > 1 C: "No interest · no credit facility · only while the agreement is valid · no EEFC facility for it"
 
+N038a · The exam has asked about a clerk in such an office. May he keep a foreign currency account? Yes, on one condition: the office must work for ship owners abroad and get its dollars from them. A crew office that works only inside India has no dollars, and so no such account.
+
+> 1 C: "Employee of a ship-manning agency: yes, only if the agency works INTERNATIONALLY (money from the overseas principal)"
+
 N039 · Say yes or no, three times. May a diamond firm have six Diamond Dollar Accounts? Does such an account earn interest? May it be filled with dollars from a sale of diamonds inside India?
 
 > 1 C: "DDA: six accounts? · interest? · local USD sales credited?" · H: 9 s
@@ -306,7 +310,7 @@ N070 · Within one month.
 
 > 1 C: "1 month"
 
-N071 · Tell it to Iqbal's wife like this. Anyone who earns dollars may keep them, but not sleep on them: next month they are rupees. Who has come home after years brings his dollars with him, and they may rest and grow. And who has only a few left from a holiday, gets the small account with the D.
+N071 · Tell it to Iqbal's wife like this. Anyone who earns dollars may keep them, but not sleep on them: next month they are rupees. Someone who has come home after years brings his dollars with him, and they may rest and grow. And someone who has only a few left from a holiday gets the small account with the D.
 
 > 1 M: centre "A13: foreign currency accounts of residents" · "EEFC: resident earners · 100 % · no interest · no loan · convert by end of next month · rupees out don't come back · not: loans, investments, rupee ECGC claim" · "RFC: returned NRI, 1 year abroad · NRE / FCNR in · interest · free use" · "RFC(D): any individual · unspent travel money, gifts · no interest · same clock" · "DDA: diamonds · 2 years, Rs 3 crore, max 5 · no interest" · "Ship-manning: only from overseas principal, life of agreement, no credit" · "Abroad: student, LRS, IFSC · fair: 1 month · exporter: end of next month, IFSC 3 months"
 
