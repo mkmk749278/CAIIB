@@ -1,0 +1,150 @@
+<title>D10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The man in the dark suit + Two cousins + Where they part + May the bank join in? + At which bend of the road? + Back from the end + Paper in between + The friendly caller + Two doors in Erode (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "The card lies on the workbench, between screws. Saldanha, private equity. Kabir turns it over. We take everything, he said. Is he a robber? He bought the spinning mill where my father worked, says Mr. Ponnappa. The whole of it, and most of it with borrowed money. Today it runs better than before. In another mill it went badly. And first your homework. Two hundred crore, twenty crore profit, a hard bar at eight percent. What did you write down for the manager? Eighty lakh. Only four crore lay above the bar. Today, Charulata against Mr. Saldanha. What do they have in common, and where do they part? The first half alone was asked sixteen times. First what they share. Both have a pot into which others pay, pension funds, insurers, rich families. Not you and me. Nobody advertises it on television. The exam calls it an autonomous pool of capital. Second, both buy into firms that aren't on the stock exchange. They can't go there yet, or they don't want to. Third, both have a say in the firm. And fourth, both wait for years, and earn when they sell. Now four sentences, and one of them is untrue. Private equity buys unlisted firms. It takes years. It has a say in the management. It's easier to sell than a listed share. Which one? The last. A listed share you sell in a second. This one is stuck for seven years or more. And who watches over both of them in India? You know it from last time. SEBI. In one paper somebody even remembered that PE means price-earnings. That's a number in the share market. Here it's private equity. Now the differences. Imagine two people who buy trees. One buys twenty saplings. Most of them will dry up, but perhaps one becomes a giant. The other buys one old mango tree that bears fruit, and cuts it properly. The one with the saplings is Charulata. The firm is young. She takes a small part, ten to thirty-five percent, in twenty or thirty firms. And she pays with real money, hardly any loan. The one with the mango tree is Mr. Saldanha. The firm is grown up and earns money every month. He takes more than half, often all of it, in only five to ten firms. And more than half of the price he borrows. Why doesn't Charulata borrow? Think of Thulir, with its loss of fifty lakh. Who'd pay the interest? Nobody. A loan needs a firm that earns every month. The mill can bear it, Thulir would choke on it. Two firms in one case. The first is young and has a program that nobody has tested. The second has made car parts for thirty years and earns steadily. Which money for which? Venture capital for the first, private equity for the second. And why does the man from private equity say that his firm is less risky? Because he's cleverer? Because it already has customers and earnings. It rarely dies. His danger is another one, the debt. And who gets the higher return, by the book? Venture capital wants more than loans, more than listed shares, about twenty-five percent and up. If you bury many saplings, the giant must be very large. In between there's a third kind. The firm is already earning, but wants to grow quickly, and the founder keeps the majority. That's growth equity. Now you. Small part, no debt, many firms? Whole firm, much debt, few firms? Venture capital, and private equity. Swathi has a question from her own house. May Mandovi Bank put money into such a fund? It may, but only a little. Since January twenty twenty-six, one bank may hold ten percent of a scheme at most. And all banks and financial companies together, twenty. A bank wants twelve percent. No other bank is in it. Is that all right? No. It's over its own ten. And why does RBI look so closely? Imagine that a firm can't pay the bank. The bank puts money into a fund, the fund gives it to the firm, and the firm pays the bank. The bad loan looks healthy, with the bank's own money. So the rule is this. If the bank holds more than five percent of the fund, and the fund has lent to a borrower of the bank, then the bank must set aside money for its whole share in it, in full. RBI has caps for small people too, who lend to each other on the internet, person to person. One lender may lend fifty lakh in all, over all platforms. One borrower may borrow ten lakh. And between the same two people, fifty thousand at most. Kabir's cousin wants to lend two lakh to one single tailor on such a platform. May she? No. Fifty thousand to him, the rest to others. In the shoe box you had seven envelopes. An investor sees the same road, but he calls a few things differently. A machine for blood tests is ready. It's been tested, and it works. Now they need money to produce it and sell it. Is that still seed? No. Seed is until the model works. After that comes start-up capital, in other words Series A. That's venture capital. After that comes expansion. The sales are there, now a second factory, other States. That's Series B and C. And shortly before the stock exchange you need a bridge. For six to eighteen months, to put everything in order and pay for the listing. It's called bridge or mezzanine. How risky is it, compared to the others? The least of all. You can already see the other bank of the river. So the investor is content with less return here. How does he earn from it, then? By a discount. He gives twenty crore today. When the share comes to the exchange at two hundred rupees, he gets it fifteen percent cheaper. At what price, and about how many shares? A hundred seventy rupees. That's eleven lakh seventy-six thousand four hundred seventy shares. And two roads for a firm that's in trouble or being sold. If a good firm is sick, it's nursed back to health: turnaround. And if the managers buy their own firm? That's a management buyout. In, not out, is the other case. New managers come from outside, buy the firm and take over. Management buy-in. The three senior engineers of a mill buy it themselves. Which is it? Buyout. They were already there. Now, how does Charulata find out how much of Thulir she wants for her ten crore? Today it makes a loss. There's nothing to multiply. So she calculates from the end. She says, in five years Thulir can be sold for two hundred fifty crore. And I need thirty percent a year. How much is it worth today, then? Divide by one point three, five times. Sixty-seven crore thirty-three lakh. That's the value after her money is in. She puts in ten. So what percentage does she need? Fourteen point eight five percent. But this she needs at the end. In between comes another round, and new people get shares. Her part gets smaller. Suppose the next round takes away a fifth. Then only eighty percent of her part is left. How much must she have today, so that fourteen point eight five remain? Eighteen point five six. Up, not down. Whoever multiplies by zero point eight here has fallen into the trap. Check it. Eighteen point five six, of which eighty percent, that's fourteen point eight five again. Of two hundred fifty crore that makes thirty-seven crore. And ten crore at thirty percent for five years? Also thirty-seven. And Thulir has given her twenty percent. So a little more than she needs. That's why she signed so quickly, says Kabir. Yazhini wants to know one thing. Can't I take the money now and talk about the price later? You know that from the class about convertible notes. The money becomes shares in the next round. Two things protect the early one. A discount. And a cap, that's the highest value at which he has to convert. He gets the lower of the two. Take a round at sixty crore. Discount twenty percent, cap forty crore. At which value does he convert? The discount gives forty-eight, the cap forty. So forty. And if the next round comes at only forty-five crore? Thirty-six. This time the discount wins. And a loan for a firm in which a fund already is, with a small right to shares on top? Venture debt. On Friday somebody rings up. I'm a venture partner at Charulata's house, he says. I can get you the ten crore. Yazhini is pleased. Kabir looks at the list with the four desks. Is there a desk for him? No. A venture partner works for the house only part of the time. He knows many people, brings in firms, and gives advice. But he doesn't run the daily business, and usually doesn't decide in the committee. Say it back to me. Who has the last word? And whose money is it? The partners in the committee, and the limited partners pay. A case, five marks. In Erode there are two firms in one street. Kovai Medtech, founded by Lakshmi. Her small heart monitor has been tested, now she wants to produce it and needs eight crore. And opposite, Erode Spinning Mills, twenty-five years old, profit every year. Its owner wants to sell seventy-five percent. One. Which kind of money for Lakshmi, and at which stage? Venture capital, start-up capital or Series A. Two. And for the mill? Rohan comes with a fund, and borrows sixty percent of the price. Private equity, a leveraged buyout. Three. What do the two funds have in common? Name two things. Pooled money from institutions, and unlisted firms. Or, both have a say, and both want to get out after some years. Four. A bank wants twelve percent of Rohan's fund. Allowed? Not allowed. Ten at most. Five. The three oldest managers of the mill say, we'll buy it ourselves. What's that called? Management buyout."}]}, {"file": "part_2.mp3", "section": "The quick round + The card again (N077–N092)", "turns": [{"speaker": "Teacher", "first": "N077", "last": "N092", "text": "Six short ones. One. Private equity, is it an AIF of category one or two? Two. Venture capital is one. Two. The stage with the lowest risk? Bridge. Three. How much may one borrower get from person-to-person lending, over all platforms? Ten lakh. Four. How much may one lender give in total? Fifty lakh. Five. All banks together, how much of one scheme? Twenty percent. Six. Managers from outside buy a firm and take over? Management buy-in. Kabir wants to throw the card away. Wait, says Mr. Ponnappa. Tell me first what he has in common with Charulata, and where they part. In common are the pot, the unlisted firms, the say and the exit. And they part at the age of the firm and the size of the share. And at the debt, and that shows you the category too. Look at the firms in your street. Which would be a sapling, and which a mango tree? Kabir puts the card into the shoe box. We're a sapling, he says. But who keeps an eye on people like that? Mr. Ponnappa nods at Swathi. Ask your mail, he says. In her bag she has seven brochures from funds, all glossy, and all unread."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

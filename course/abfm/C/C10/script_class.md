@@ -1,6 +1,6 @@
 # C10 · "The Name on the Carton" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8.5 / 9 / 9 · Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9 / 9; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/8.5/9/9; r2 Gemini 4 8/9/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: C4.1, C4.2, C4.3 — Special cases of valuation: intangibles and brand, human resources, real estate and REITs.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.

@@ -1,6 +1,6 @@
 # B13 · "Behind the Fish Market: Breaking the Foreign Exchange Law" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 8.5/9/9/9.5; r2 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: B3.4, B3.5 — FEMA, 1999: contravention, penalties, compounding, adjudication and appeal.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he), Jacinta D'Souza (fish exporter, she), her nephew Melwyn (he); see `story_B.md`. Case: Koteshwar Temple Bank, Koteshwar (Bharathi, Ronaldo).

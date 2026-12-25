@@ -1,6 +1,6 @@
 # C13 · "Why Do You Want Me?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/9/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9.5 (r1), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9 / 9.5 / 9 · Gemini 2 r2: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: C5.1, C5.2 — Mergers and acquisitions: types of transactions; reasons for mergers and acquisitions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -27,10 +27,10 @@ N003 · First, what would happen to Kudla? There are two ways. Either Nazeer buy
 N004 · No. It dissolves, without anybody winding it up. This is a merger. The first one was an acquisition.
 > 2 C: "MERGER: target DISSOLVED WITHOUT WINDING UP"
 
-N005 · For a merger, one needs a tribunal, the N-C-L-T. It's in the Companies Act, from section two hundred thirty. And what do Rohini's shareholders get for their old shares?
+N005 · For a merger, one needs a tribunal, the N-C-L-T. It's in the Companies Act, from section two hundred thirty onwards. And what do Rohini's shareholders get for their old shares?
 > 2 C: "MERGER: Companies Act 2013, ss. 230–234, NCLT approves → old shareholders get ?" · H: 5 s
 
-N006 · Shares of the new firm, mostly. If one only buys shares, normally no tribunal has to say yes.
+N006 · Shares of the new firm, mostly. If you only buy shares, normally no tribunal has to say yes.
 > 2 C: "→ SHARES of the surviving company · ACQUISITION: share or asset purchase, no scheme needed"
 
 N007 · Two ways to marry, too. One swallows the other, and one name is left. That's absorption. Or both disappear, and a new firm's born, with a new name. What's that called?

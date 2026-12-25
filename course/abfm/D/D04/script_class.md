@@ -1,6 +1,6 @@
 # D04 · "The Loan That Wakes Up as a Share" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 5 r2: 9.5 / 9.5 / 9.5 / 9.5; their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9/9/9 (named no fault, not counted); r2 Gemini 5 9.5/9.5/9.5/9.5 · a lock needs two different Geminis at 8+ that name real faults
 - Syllabus: D1.5, D1.8 — Convertible debentures: kinds, rules, call and put, conversion ratio, price, value and premium.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir and his sheet (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.

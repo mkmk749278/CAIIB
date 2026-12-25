@@ -153,7 +153,7 @@ N041 · And the goat plus two thousand rupees, for the bicycle?
 N042 · That can be one. There's money in it.
 > 6 C: "✓ part money, part goods"
 
-N043 · So what do you need? Two different people. Goods. A price. And the ownership's to pass over.
+N043 · So what do you need? Two different people, a buyer and a seller. Goods. A price. And the ownership's to pass over.
 > 6 C: "needs: 2 PARTIES · GOODS · PRICE in money · transfer of PROPERTY · + Contract Act essentials"
 
 N044 · Must it be written down?
