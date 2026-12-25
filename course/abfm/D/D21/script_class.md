@@ -39,7 +39,7 @@ N007 · Not necessarily. If the country earns twice as much, the smoke can still
 N008 · The second. Of all power plants that stand in the country, half should work without coal, oil or gas. In the old paper it was forty percent.
 > 2 C: "2 POWER CAPACITY without fossil fuels, by 2030: 40% ( 2015 ) → about 50% ( 2022 )"
 
-N009 · Then in Glasgow the Prime Minister named five promises at once. Five hundred thousand megawatts without coal by twenty thirty. That was asked twice, without any options.
+N009 · Then in Glasgow the Prime Minister named five promises at once, the Panchamrit. Besides less smoke per rupee and half the power plants, there were three more. Five hundred thousand megawatts without coal by twenty thirty. That was asked twice, without any options.
 > 2 C: "PANCHAMRIT, Glasgow 2021 · non-fossil capacity by 2030 = 500 GW"
 
 N010 · A billion tonnes less smoke by then than expected. And one day, as much smoke goes up as is caught again. That's net zero. When? Not twenty fifty, like in Europe.
@@ -63,8 +63,8 @@ N015 · Old and new. Clean capacity, from forty percent to? And smoke per rupee,
 N016 · Fifty, and forty-five.
 > 2 C: "40 → 50 · 33–35 → 45"
 
-N017 · Even before that, in two thousand eight, there was the national action plan on climate change. It had eight missions, from the sun to the Himalayas. In which year was that, the plan with the eight missions?
-> 2 C: "NATIONAL ACTION PLAN ON CLIMATE CHANGE: 8 MISSIONS → year = ?" · H: 4 s
+N017 · Even before that there was the national action plan on climate change. It had eight missions, from the sun to the Himalayas. In which year? Two thousand two, two thousand eight, or twenty fourteen?
+> 2 C: "NATIONAL ACTION PLAN ON CLIMATE CHANGE: 8 MISSIONS → 2002 / 2008 / 2014 ?" · H: 5 s
 
 N018 · Two thousand eight. Long before the promises.
 > 2 C: "2008 · 8 MISSIONS"
@@ -93,7 +93,7 @@ N024 · On the first.
 
 ## The State borrows, too
 
-N025 · In the beginning of twenty twenty-three, the Government itself sold green bonds for the first time. You know the amount, sixteen thousand crore. It wants to show others what such a loan costs.
+N025 · In the beginning of twenty twenty-three, the Government itself sold green bonds for the first time. In that first year it was sixteen thousand crore. It wants to show others what such a loan costs.
 > 4 C: "SOVEREIGN GREEN BONDS: first in 2022-23, ₹16,000 CRORE · sets a price others can compare with"
 
 N026 · The money goes into the State's large pot, the Consolidated Fund. A committee under the Chief Economic Adviser chooses the projects. Coal's out, of course. And one more's out, and that surprises many. Which kind of power?
@@ -102,7 +102,7 @@ N026 · The money goes into the State's large pot, the Consolidated Fund. A comm
 N027 · Nuclear power.
 > 4 C: "✗ NUCLEAR"
 
-N028 · A house from Norway looked at the plan and gave it a colour. Not dark green, only medium green. For a bank, these papers are practical. They count towards S-L-R, and you can use them for repo. May you sell them on?
+N028 · An independent firm from Norway checked the plan and gave it a colour. Not dark green, only medium green. For a bank, these papers are practical. They count towards S-L-R, and you can use them for repo. May you sell them on?
 > 4 C: "rated MEDIUM GREEN by CICERO, governance GOOD · count for SLR and REPO · tradable?" · H: 4 s
 
 N029 · Yes, like any other paper of the Government.
@@ -117,11 +117,8 @@ N030 · And now Swathi's own drawer. R-B-I tells every bank, part of your loans 
 N031 · A firm that builds a solar plant, or a village that puts up solar street lights. Up to thirty-five crore for one borrower. In the old books it says thirty.
 > 5 C: "firms, public utilities: up to ₹35 CRORE per borrower ( from April 2025; old: 30 )"
 
-N032 · And a family that puts panels on its roof, ten lakh. That's stayed the same. Now put both in their place. The solar plant, up to how much? And the roof?
-> 5 C: "HOUSEHOLD: up to ₹10 LAKH · solar plant = ? · roof = ?" · H: 5 s
-
-N033 · Thirty-five crore, and ten lakh.
-> 5 C: "₹35 CRORE · ₹10 LAKH"
+N032 · And a family that puts panels on its roof, ten lakh. That's stayed the same.
+> 5 C: "FIRMS: ₹35 CRORE · HOUSEHOLD: up to ₹10 LAKH"
 
 N034 · A borrower gets twenty-eight crore for a wind plant. Another gets forty. Do they count as priority sector?
 > 5 C: "₹28 crore, wind → ? · ₹40 crore, solar → ?" · H: 6 s
@@ -138,10 +135,10 @@ N037 · Priority sector, under renewable energy.
 N038 · Besides that, the State helps in other ways. Farmers get help for solar pumps, that's PM-KUSUM. It pays for a part of plants that wouldn't pay for themselves, viability gap funding. And there's a mission for green hydrogen.
 > 5 C: "PM-KUSUM: solar PUMPS · VIABILITY GAP FUNDING · GREEN HYDROGEN MISSION: ₹19,744 crore, 5 million tonnes a year by 2030"
 
-N039 · And whoever makes less smoke than he's allowed to may sell the rest. That's the carbon market from last time. The Bureau of Energy Efficiency looks after it, B-E-E. In the options you'll find R-B-I, SEBI and B-E-E. Which one runs the scheme?
-> 5 C: "CARBON CREDIT TRADING SCHEME ( CCTS ) is run by: RBI / SEBI / BEE ?" · H: 4 s
+N039 · And whoever makes less smoke than he's allowed to may sell the rest. That's the carbon market. Who looks after it? In the options you'll find R-B-I, SEBI, and the Bureau of Energy Efficiency.
+> 5 C: "CARBON CREDIT TRADING SCHEME ( CCTS ) is run by: RBI / SEBI / BUREAU OF ENERGY EFFICIENCY ?" · H: 4 s
 
-N040 · B-E-E. The people who save energy.
+N040 · The Bureau of Energy Efficiency, B-E-E. The people who save energy.
 > 5 C: "BUREAU OF ENERGY EFFICIENCY ( BEE )"
 
 
@@ -169,7 +166,7 @@ N047 · Who gives the money? For clean energy there's a State lender of its own,
 > 6 C: "IREDA: RENEWABLE energy · NaBFID: large INFRASTRUCTURE · SIDBI: small firms"
 
 N048 · A roller mill with twelve people wants to change to solar. A wind park with a thousand crore, and a road for forty years. Who's responsible for whom?
-> 6 C: "small mill = ? · wind park = ? · long road = ?" · H: 7 s
+> 6 C: "small mill = ? · wind park = ? · long road = ?" · H: 10 s
 
 N049 · SIDBI, IREDA, NaBFID.
 > 6 C: "SIDBI · IREDA · NaBFID"
@@ -183,7 +180,7 @@ N050 · And why did it take Yazhini five months? Swathi sticks six black pins in
 N051 · First, time. A solar park needs money for twenty years. The aunt gives hers for two. If you build a long loan out of short deposits, what's that called?
 > 7 C: "1 project 15–20 years, deposits 1–3 years = ? MISMATCH" · H: 5 s
 
-N052 · Asset liability mismatch. For that you need long papers, and houses like NaBFID.
+N052 · Asset liability mismatch. For that you need long-term bonds, and lenders like NaBFID.
 > 7 C: "ASSET-LIABILITY MISMATCH → long bonds, development banks"
 
 N053 · Second, leaves that lie. If somebody claims falsely that his product's good for the environment, what is it?
@@ -201,7 +198,7 @@ N056 · Fourth, everybody wants to build solar plants, because you can sell curr
 N057 · A wall earns nothing. It only saves you from damage. That's why the list says, adaptation first.
 > 7 C: "ADAPTATION earns no income → too little money → "adaptation first""
 
-N058 · Fifth, the money from abroad comes in dollars. Thulir earns rupees. If you insure yourself against the fall of the rupee, it costs three to five percent more.
+N058 · Fifth, the money from abroad comes in dollars. Thulir earns rupees. If you insure yourself against the fall of the rupee, it costs three to five percent more. Green deposits don't help here, a bank may take them only in rupees.
 > 7 C: "5 foreign money: HEDGING costs 3% to 5% more → Masala bonds, GIFT City"
 
 N059 · And sixth, what becomes of the town in which everybody lives off the coal mine? If it closes, they have nothing, and the bank's loans there are gone, too. It has to be fair.
@@ -285,14 +282,14 @@ N082 · The Bureau of Energy Efficiency.
 
 ## The smallest pin
 
-N083 · The trainee asks whether she should take the small pin out again, it's so crooked. No, says Swathi. Before you go: the promises, the two limits, and the six stones.
-> 10 C: "PROMISES: 45 · 50 · 500 · 2070 → what? · 2 LIMITS? · 6 STONES?" · H: 24 s
+N083 · The trainee asks whether she should take the small pin out again, it's so crooked. No, says Swathi. Before you go: the promises, the two limits, and the six obstacles.
+> 10 C: "PROMISES: 45 · 50 · 500 · 2070 → what? · 2 LIMITS? · 6 OBSTACLES?" · H: 24 s
 
-N084 · Smoke per rupee, half the capacity and five hundred gigawatts. And zero in twenty seventy. Thirty-five crore, and ten lakh for a family. The stones are time, lies and missing figures. And the wall, the dollar and the coal town.
+N084 · Smoke per rupee, half the capacity and five hundred gigawatts. And zero in twenty seventy. Thirty-five crore, and ten lakh for a family. The obstacles are time, lies and missing figures. And the wall, the dollar and the coal town.
 > 10 M: "PROMISES 2022: intensity −45%, capacity 50%, 500 GW, net zero 2070 ( 2015: 33–35, 40 ) · 8 missions 2008 | LIST: 17 Dec 2026, voluntary, adaptation first, 3 shelves | STATE BOND: ₹16,000 crore, Consolidated Fund, no nuclear, medium green, SLR | PRIORITY SECTOR: ₹35 crore, household ₹10 lakh | REACHED July 2026: 300 of 552 GW = 54% capacity, not generation · IREDA, NaBFID, SIDBI | STONES: long v. short money, greenwashing, data, adaptation, hedging, just transition"
 
-N085 · Which of the six stones lies in front of your own branch?
-> 10 C: "Your task: 1 green loan that your branch didn't give → which stone?"
+N085 · Which of the six obstacles lies in front of your own branch?
+> 10 C: "Your task: 1 green loan that your branch didn't give → which obstacle?"
 
 N086 · Yazhini straightens her pin. On the way out she stops in front of a poster. The thousand largest companies must report on it, it says. A thousand? she asks. What about the thousand and first?
 > 10 C: "Next time: SEBI and RBI: who must REPORT, and what?"

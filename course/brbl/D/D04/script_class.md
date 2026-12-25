@@ -18,7 +18,7 @@ N001 · His name's Manjunath, he's twenty-six, and he'd like two lakh for a tea 
 N002 · Mr. Sadashiva holds his hand over the paper. Do you know how many contracts you're signing there? he asks. One, says Raghu.
 > 1 S: an old hand laid flat over a loan paper, a pen hovering
 
-N003 · It's three. No law of this module's been asked more often. Today, who's who, who can be sued first, and up to which rupee.
+N003 · It's three. No law in this module has been asked more often. Today, who's who, who can be sued first, and up to which rupee.
 > 1 C: "GUARANTEE: 3 parties, 3 contracts · who can be SUED FIRST? · up to how much?"
 
 
@@ -48,7 +48,7 @@ N010 · And now the three contracts. Bank and Manjunath, that's the loan. Bank a
 N011 · Between Raghu and Manjunath. If I have to pay for you, you'll give it back to me. Nobody has to say it.
 > 2 C: "debtor – surety: IMPLIED promise to repay"
 
-N012 · Must there be a paper? In England, yes. With us?
+N012 · Must it be in writing? In England, yes. With us?
 > 2 C: "GUARANTEE in India: must be WRITTEN?" · H: 3 s
 
 N013 · No. Spoken counts, too. The bank wants it written all the same, because of the proof.
@@ -66,7 +66,7 @@ N016 · One.
 
 ## Is it a good guarantee?
 
-N017 · Everything that a contract needs, a guarantee needs, too. Raghu's of age, he's clear in his head, he wants it. But what does he get for it? Nothing. Isn't it void, then?
+N017 · Everything that a contract needs, a guarantee needs, too. Raghu's an adult, he's of sound mind, he wants it. But what does he get for it? Nothing. Isn't it void, then?
 > 3 C: "Raghu gets NOTHING himself → void for want of consideration?" · H: 5 s
 
 N018 · No. Manjunath's getting the money. That's enough. What the debtor gets counts for the surety.
@@ -93,7 +93,7 @@ N024 · No. He wanted it only with two.
 N025 · Third trap. The bank knows that Manjunath's stolen money before, from his last employer. It says nothing to Raghu. Is the guarantee good?
 > 3 C: "bank KNOWS a serious fact, stays SILENT → guarantee?" · H: 4 s
 
-N026 · The guarantee falls. It needn't tell every little thing, but that it must.
+N026 · The guarantee is invalid. The bank needn't tell him every little thing, but this it must.
 > 3 C: "✗ INVALID: misrepresentation or silence on a MATERIAL fact"
 
 N027 · And if Manjunath was only seventeen? The loan to him's void, that you know. And Raghu, who's of age and signed for it?
@@ -117,7 +117,7 @@ N031 · A year later Manjunath stops paying. Raghu says to Priyanka, first you g
 N032 · No. As soon as Manjunath's failed, the bank may go straight to Raghu. On the same day, without ever having sued Manjunath.
 > 4 C: "✗ bank may sue the SURETY DIRECTLY, at once on default"
 
-N033 · Because the Act says, his liability's exactly as large as the debtor's. In English it's one long word, co-extensive. If the bank forgives Manjunath the interest, does Raghu still owe it?
+N033 · Because the Act says, his liability's exactly as large as the debtor's. In the Act it's one long word, co-extensive. If the bank forgives Manjunath the interest, does Raghu still owe it?
 > 4 C: "CO-EXTENSIVE: as large as the debtor's · bank forgives the INTEREST → surety still owes it?" · H: 4 s
 
 N034 · No. He never owes more than the debtor. Co-extensive, section a hundred twenty-eight.
@@ -141,7 +141,7 @@ N039 · Mr. A stands for a company, up to thirty lakh, he writes. The company ow
 N040 · Thirty.
 > 4 C: "₹30 LAKH"
 
-N041 · And if this company's a special kind, one that's limited by guarantee? Its members have promised a sum. Can the creditors come to him while it's still running, or only when it's wound up?
+N041 · And if this company's a special kind, one that's limited by guarantee? Its members have promised a sum. Can the creditors come to the members while it's still running, or only when it's wound up?
 > 4 C: "member of a COMPANY LIMITED BY GUARANTEE → called when ?" · H: 5 s
 
 N042 · Only when it's wound up, when it goes into liquidation. As long as it lives, he pays nothing.
@@ -282,5 +282,5 @@ N081 · Bank, debtor, surety, and a contract on every side. A hundred twenty-six
 N082 · Has anybody ever asked you to sign for him? What would you write in front of your name today?
 > 9 C: "Your task: write the CAP you'd put before your signature"
 
-N083 · Four months go well. Then Manjunath moves the tables, the bank gives him half a year's rest, and nobody says a word to Raghu. He hears it at the barber's. And he asks Mr. Sadashiva something that every surety's asked at some time. Am I free now?
+N083 · Four months go well. Then Manjunath moves the tables, the bank gives him six months more time, and nobody says a word to Raghu. He hears it at the barber's. And he asks Mr. Sadashiva something that every surety's asked at some time. Am I free now?
 > 9 C: "Next time: what sets a SURETY free"

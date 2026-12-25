@@ -18,7 +18,7 @@ N001 · The tailor from the ground floor puts a letter on Swathi's counter. Your
 N002 · She knows him. Every morning she passes his shop. He pays his rent on the first, and he's never been late.
 > 1 S: a tailor holding a printed letter at a bank counter
 
-N003 · A machine has said no, and nobody in the house can say why. Today, what machines do in a bank. What R-B-I has said about it, quite recently. And who has to answer when it goes wrong.
+N003 · A machine has said no, and nobody in the bank can say why. Today, what machines do in a bank. What R-B-I has said about it, quite recently. And who has to answer when it goes wrong.
 > 1 C: "AI in the BANK: uses · ROBO-ADVISOR · RBI's 7 SUTRAS · who is RESPONSIBLE?"
 
 
@@ -42,7 +42,7 @@ N008 · Third, she writes at night, my card is gone. Somebody answers at once, i
 N009 · A chatbot. Its great-grandmother you know already, ELIZA.
 > 2 C: "CHATBOT, VOICEBOT"
 
-N010 · And fourth, it warns early. A firm pays its G-S-T late. A supplier takes it to court. The money comes in more slowly. It isn't a bad loan yet. But the lamp lights up.
+N010 · And fourth, it warns early. A firm pays its G-S-T late. A supplier takes it to court. The money comes in more slowly. It isn't a bad loan yet. But a red lamp lights up. That's an early warning signal.
 > 2 C: "4 EARLY WARNING SIGNALS: before the account becomes SMA or NPA"
 
 N011 · Two words in this corner sound alike. If the bank uses machines to keep to the rules, that's RegTech. If R-B-I uses machines to watch over the banks?
@@ -63,7 +63,7 @@ N014 · RegTech. The bank is using it.
 N015 · Upstairs in the bank there's a department for people with savings. There used to be a man in a tie there. Now you fill in a page on your telephone, and a program does the rest. That's a robo-advisor. It came more than ten times.
 > 3 C: "ROBO-ADVISOR: automatic investment advice, WITHOUT human intervention"
 
-N016 · Swathi tries it out with her own two lakh. First it asks, how old are you, and do you sleep badly when prices fall? That's profiling. Then it divides: so much into shares, so much into bonds. That's asset allocation.
+N016 · Swathi tries it out with her own two lakh. First it asks, how old are you, and do you sleep badly when prices fall? That's profiling. Then it divides the money, say sixty percent into shares and forty into bonds. That's asset allocation.
 > 3 C: "1 PROFILING the customer · 2 ASSET ALLOCATION: shares, bonds, gold"
 
 N017 · Then it picks the funds, and buys them. And then it never sleeps. It watches the risk. If shares rise a lot, she suddenly has too many of them. What does it do then?
@@ -93,17 +93,14 @@ N023 · They all sell at once. Then prices fall within minutes. A flash crash.
 N024 · And who says what's allowed? In August twenty twenty-five a committee of R-B-I handed in its report. The chair was Doctor Pushpak Bhattacharyya. It's got a nice short name, FREE-A-I.
 > 4 C: "FREE-AI REPORT, 13 AUGUST 2025 · DR. PUSHPAK BHATTACHARYYA · "Framework for Responsible and Ethical Enablement of AI""
 
-N025 · It has seven principles, and they're called sutras. It has six pillars and twenty-six recommendations. Seven, six, twenty-six. Say it back.
-> 4 C: "? SUTRAS · ? PILLARS · ? RECOMMENDATIONS" · H: 5 s
+N025 · It has seven principles, and they're called sutras. It has six pillars, and twenty-six recommendations.
+> 4 C: "7 SUTRAS · 6 PILLARS · 26 RECOMMENDATIONS"
 
-N026 · Seven, six, twenty-six.
+N026 · Seven, six, twenty-six. Learn it like a telephone number.
 > 4 C: "7 · 6 · 26"
 
-N027 · And quite new, on the tenth of December twenty twenty-six, R-B-I made a guidance out of it. Its short name is RAAI. The report recommended, the guidance adopts. Which came first?
-> 4 C: "REPORT ( FREE-AI, August 2025 ) → GUIDANCE ( RAAI, 10 DECEMBER 2026 ) · first = ?" · H: 4 s
-
-N028 · FREE-A-I.
-> 4 C: "FREE-AI"
+N027 · And quite new, on the tenth of December twenty twenty-six, R-B-I made a guidance out of it. Its short name is RAAI. FREE-A-I recommended, RAAI adopts.
+> 4 C: "REPORT: FREE-AI, August 2025 → GUIDANCE: RAAI, 10 DECEMBER 2026"
 
 N029 · What's in the seven? You can work them out from the tailor. He must be able to trust the bank. That's the first. People come before machines. That's the second.
 > 4 C: "1 TRUST is the foundation · 2 PEOPLE first"
@@ -147,10 +144,10 @@ N040 · The third is about data. A lending app wants your whole address book, ju
 N041 · Your income. India's law for that is the Digital Personal Data Protection Act of twenty twenty-three.
 > 5 C: "✓ INCOME · ✗ address book · DPDP ACT 2023"
 
-N042 · You remember that chat programs invent things. What was that called? And there's something worse. A voice on the telephone that sounds just like your boss. Transfer eight lakh, quickly.
-> 5 C: "invents things = ? · a false voice or video of a real person = ?" · H: 5 s
+N042 · Chat programs sometimes invent things. That's hallucination. And there's something worse. A voice on the telephone sounds just like your boss, and says, transfer eight lakh, quickly. What's such a false voice called?
+> 5 C: "invents things = HALLUCINATION · a false voice or video of a real person = ?" · H: 5 s
 
-N043 · Hallucination, and a deepfake. So you ring back, on the number that you know.
+N043 · A deepfake. So you ring back, on the number that you know.
 > 5 C: "HALLUCINATION · DEEPFAKE → call back, check that a LIVE person is there"
 
 N044 · So give each its name. Postal code instead of caste. An old model in a new world. Your boss's false voice.
@@ -168,7 +165,7 @@ N047 · A person. No machine to this day.
 
 ## And tomorrow?
 
-N048 · What's still to come? Three steps. What we have today can do one thing. The second could do everything that you can. The third would be cleverer than all of us. The chat program that writes poems and calculates, on which step is it?
+N048 · What's still to come? Three steps. Narrow A-I can do one kind of work. General A-I could do everything that you can. Super A-I would be cleverer than all of us. The chat program that writes poems and calculates, on which step is it?
 > 6 C: "1 NARROW · 2 GENERAL ( AGI ) · 3 SUPER ( ASI ) · chat program = ?" · H: 5 s
 
 N049 · On the first. In the exam, too. It looks as if it could do everything.
@@ -255,7 +252,7 @@ N073 · Four. Is a robo-advisor used in banking, yes or no, and does it work wit
 N074 · Yes, and in its pure form without one.
 > 8 C: "YES · without human intervention"
 
-N075 · Five. A firm in debt is sued, and the lamp lights up. What are such signs called?
+N075 · Five. A firm pays its tax late, and a supplier takes it to court. What are such signs called?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N076 · Early warning signals.
@@ -279,5 +276,5 @@ N080 · It lends, it catches thieves, it answers and it warns. The seven begin w
 N081 · Ask in your own branch today, which decision does a machine make here? And who'd sign for it?
 > 9 C: "Your task: 1 machine decision in your branch → who answers for it?"
 
-N082 · They calculated it again by hand, and the tailor got his loan. Two weeks later Kabir comes with a stick in his hand. A thousand dryers have been sending numbers for three months, he says. It's all on here. And I don't know what to ask it.
+N082 · They calculated it again by hand, and the tailor got his loan. Two weeks later Kabir comes with a pen drive in his hand. A thousand dryers have been sending numbers for three months, he says. It's all on here. And I don't know what to ask it.
 > 9 C: "Next time: BUSINESS ANALYTICS: 4 questions to a heap of numbers"

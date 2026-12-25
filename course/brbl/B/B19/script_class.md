@@ -1,6 +1,6 @@
 # B19 · "The Gold Chain in the Safe: Lien and Set-off" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9/9.5/9.5; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 5 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: B6.5, B6.6 — Lien; right of set-off.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Hattiangadi Hill Bank, Hattiangadi (Betty, Ismail).
@@ -23,13 +23,13 @@ N003 · May he? A bank can really keep some things when somebody owes it money. 
 
 ## The tailor and the bank
 
-N004 · Let's begin with a tailor. You brought him cloth, he made a coat of it, and you don't pay. He keeps the coat. Only this coat, and only for this work.
-> 2 C: "PARTICULAR LIEN, s. 170 CONTRACT ACT: keep the goods on which LABOUR or SKILL was used, until THAT work is paid"
+N004 · Let's begin with a tailor. You brought him cloth, he made a coat of it, and you don't pay. He may keep the coat until you do.
+> 2 C: "PARTICULAR LIEN, s. 170 CONTRACT ACT: goods on which LABOUR or SKILL was used, kept until it is paid"
 
-N005 · May he keep the trousers too, which you had left with him last year, and long since paid for?
+N005 · Last year he mended a pair of trousers for you. They're paid for, but they're still lying with him. May he keep them too?
 > 2 C: "Tailor keeps the paid trousers for the unpaid coat?" · H: 5 s
 
-N006 · No. The lien is only on the piece he worked on.
+N006 · No. He may hold only the piece whose work isn't paid. That's why it's called a particular lien.
 > 2 C: "✗ PARTICULAR = only these goods, only this service"
 
 N007 · Now to the bank. It may keep a thing not only for one debt, but for everything that the customer owes it. That is the general lien, under section one hundred seventy-one of the Indian Contract Act.
@@ -38,10 +38,10 @@ N007 · Now to the bank. It may keep a thing not only for one debt, but for ever
 N008 · Not everybody has it. The Act names five. Bankers. Factors, who sell goods for others. Wharfingers, who own the place where ships unload. Then attorneys of a High Court, and policy brokers.
 > 2 C: "THE FIVE of s. 171: BANKERS · FACTORS · WHARFINGERS · ATTORNEYS of a High Court · POLICY-BROKERS"
 
-N009 · A tailor, does he belong to it?
-> 2 C: "Tailor: general or particular?" · H: 4 s
+N009 · A factor, a tailor, a policy broker. Which of the three has only a particular lien?
+> 2 C: "factor / tailor / policy broker → only PARTICULAR = ?" · H: 4 s
 
-N010 · No. Particular.
+N010 · The tailor.
 > 2 C: "PARTICULAR, s. 170"
 
 N011 · How many have the general lien?
@@ -110,7 +110,7 @@ N029 · Not that either. It never came into the hands of the bank as business.
 N030 · Somebody brings money and says, this is for my son's college fees, send it there. May the bank take it for his loan?
 > 4 C: "Money for a SPECIFIC PURPOSE → lien?" · H: 5 s
 
-N031 · No. Nor on money held in trust for somebody else. And if there's an agreement that forbids the lien, then not in that case either.
+N031 · No. Nor on money held in trust for somebody else. And if an agreement forbids the lien, the bank has none either.
 > 4 C: "✗ SPECIFIC PURPOSE · ✗ TRUST funds · ✗ contract to the CONTRARY"
 
 N032 · One of these four is different. A locker. Safe custody. A forgotten bag. Bonds that came in the normal course of business. In which case does the bank have a lien?
@@ -122,7 +122,7 @@ N033 · Only on the bonds.
 N034 · And one more thing that only looks like a lien. A borrower promises in writing, I won't give my land to any other bank as security without asking you. The negative lien. May the bank sell the land?
 > 4 C: "NEGATIVE LIEN: promise NOT to charge the asset without permission → may the bank sell?" · H: 6 s
 
-N035 · No. It has only a promise. If he breaks it, the bank can go to court for breach of contract. More it doesn't have.
+N035 · No. It has only a promise. If he breaks it, the bank can go to court for breach of contract. That's all it has.
 > 4 C: "✗ no CHARGE, no right to keep or sell · only a CONTRACT"
 
 N036 · Nikhil gives Jacinta the red box. She opens it, looks in, shuts it again. Good, she says.
@@ -146,10 +146,10 @@ N040 · And if the loan runs in Malpe, but the savings account in Udupi, at the 
 N041 · That makes no difference. All branches are one bank.
 > 5 C: "✓ all BRANCHES = ONE entity"
 
-N042 · What must be right for it? The same name. The same role. A certain sum. And it must be due already.
+N042 · So when may a bank set off one against the other? The same name. The same role. A certain sum. And the debt must be due already.
 > 5 C: "SAME name · SAME capacity · sum CERTAIN · debt DUE · no contrary agreement"
 
-N043 · A guarantee which perhaps will cost something next year. May one already take money for it?
+N043 · Now a guarantee, that perhaps will cost the bank something next year. May it take the customer's money for that today?
 > 5 C: "Contingent, not yet due → set-off?" · H: 5 s
 
 N044 · No.
@@ -185,7 +185,7 @@ N052 · And now this one, with numbers. A man has four lakh in his savings accou
 N053 · Four lakh. The money of the child doesn't belong to him.
 > 6 C: "₹4 LAKH · ✗ guardian account"
 
-N054 · One surprise is there. Of two partners one has died. The other is sued for his private debt. May he set off against it what is owed to the firm?
+N054 · And now a surprise. Two men have a firm, and one of them dies. The other is sued for a debt of his own. May he set off what that person owes to the firm?
 > 6 C: "SOLE SURVIVING PARTNER sued privately → may set off a debt owed to the firm?" · H: 6 s
 
 N055 · Yes. Because now the claim of the firm is his alone.

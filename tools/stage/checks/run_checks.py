@@ -54,6 +54,16 @@ def main():
     }
     report['failures'].extend(cap_res['failures'])
 
+    # 1b. The course font is really loaded (AR r3, 26 Dec 2026: named in the CSS, never loaded, so the runner drew another font)
+    import glob, re
+    src = '\n'.join(open(f, encoding='utf-8', errors='ignore').read() for e in ('html', 'css', 'js')
+                    for f in glob.glob(os.path.join(args.bundle, '**', '*.' + e), recursive=True) if 'node_modules' not in f)
+    faces = {x.replace(' ', '').lower() for x in re.findall(r'@font-face\s*\{[^}]*?font-family:\s*["\']?([\w ]+)', src)}
+    if 'dmsans' not in faces:
+        report['failures'].append({'check': 'font_not_loaded', 'time': 0, 'ts': '0:00', 'detail':
+            'DM Sans is named but no @font-face loads it. Add to the page style: @font-face { font-family: "DM Sans"; '
+            'src: url("fonts/DMSans.ttf") format("truetype"); font-weight: 100 1000; } (the renderer puts the file there)'})
+
     # 2. DOM, empty boxes, empty board, calculator, and screen-measured pixel sync
     dom_res = asyncio.run(run_dom_and_sync_checks(args.bundle))
     report['summary']['dom_and_sync'] = {

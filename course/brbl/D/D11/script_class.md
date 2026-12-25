@@ -90,10 +90,10 @@ N023 · Two sisters have inherited a house, and share the rent. Are they partner
 N024 · No. They only own it together.
 > 3 C: "✗ CO-OWNERS"
 
-N025 · And four more people who get a share of the profit and still aren't partners. You'll recognise them. The one who's lent money and takes a share instead of interest.
+N025 · And four more people get a share of the profit and still aren't partners. The first is somebody who's lent money, and takes a share of the profit instead of interest.
 > 3 C: "✗ 1. LENDER paid by a share of profit"
 
-N026 · Three more get a share and aren't partners. The salesman who gets ten per cent of the profit as his wage. The widow of a dead partner, who gets a yearly sum. And the one who's sold them the goodwill, his good name.
+N026 · The other three. The salesman who gets ten per cent of the profit as his wage. The widow of a dead partner, who gets a yearly sum. And the one who's sold them the goodwill, his good name.
 > 3 C: "✗ 2. EMPLOYEE or agent · 3. WIDOW or CHILD of a dead partner · 4. seller of GOODWILL"
 
 N027 · Your bank lends to a firm, and gets a share of the profit as well. Is it a partner now?
@@ -120,16 +120,16 @@ N032 · And for the whole debt, or only for half?
 N033 · The whole. All of them together, and each one by himself.
 > 4 C: "the WHOLE · JOINTLY and SEVERALLY ( section 25 )"
 
-N034 · And what do people do it for? Two answers. To help the poor. To put money and skill together for a profit.
-> 4 C: "aim of a partnership: help the POOR / join MONEY and SKILL for PROFIT → ?" · H: 4 s
+N034 · And why do people do it? The exam offers, to help the poor, to get a fixed salary, or to put money and skill together for a profit. Which one?
+> 4 C: "aim: help the POOR / fixed SALARY / join MONEY and SKILL for PROFIT → ?" · H: 4 s
 
-N035 · The second one.
+N035 · The last one.
 > 4 C: "pool CAPITAL and SKILL for PROFIT"
 
 
 ## A few dates
 
-N036 · Earlier partnership was a chapter in another Act. Which one? Goods lived there before, too.
+N036 · Earlier, partnership was only a chapter in another Act, just like the sale of goods. Which Act was that?
 > 5 C: "before 1932: a chapter of ?" · H: 4 s
 
 N037 · The Contract Act.
@@ -138,7 +138,7 @@ N037 · The Contract Act.
 N038 · Its own Act came into force on the first of October, nineteen thirty-two. Only one section came a year later, sixty-nine, about firms that aren't registered. You'll need this one soon.
 > 5 C: "ACT 1932 in force 1 OCTOBER 1932 · SECTION 69 from 1 OCTOBER 1933"
 
-N039 · And what isn't in this Act, you look for in the old house again, in the Contract Act.
+N039 · And if the Partnership Act says nothing about a question, you look in the Contract Act again.
 > 5 C: "else: CONTRACT ACT still applies ( section 3 )"
 
 
@@ -162,11 +162,11 @@ N044 · And how many at the most? The Partnership Act says nothing about it. It'
 N045 · The Act says, the Government may fix a number, but never more than a hundred. And the Government's fixed it, in a rule from twenty fourteen. Fifty.
 > 6 C: "CEILING in the Act = 100 · number fixed today by RULE 10 ( 2014 ) = 50"
 
-N046 · So, what does the Act allow at the most, and what counts today?
-> 6 C: "ACT's ceiling = ? · today's LIMIT = ?" · H: 5 s
+N046 · Sixty friends want to run a hotel as one firm. The Act says up to a hundred. May they?
+> 6 C: "60 partners → allowed today?" · H: 5 s
 
-N047 · A hundred, fifty.
-> 6 C: "100 · 50"
+N047 · No. A hundred is only the ceiling in the Act. What counts today is fifty.
+> 6 C: "✗ ceiling 100 · today's LIMIT = 50"
 
 N048 · If the options are twenty, fifty, two hundred, take fifty. If fifty isn't there and it says, under section four hundred sixty-four of the Act, take a hundred.
 > 6 C: "options with 50 → 50 · "ceiling under section 464" → 100"
@@ -174,10 +174,10 @@ N048 · If the options are twenty, fifty, two hundred, take fifty. If fifty isn'
 N049 · In old books you find ten for banks and twenty for the others.
 > 6 C: "✗ old Act of 1956: 10 banking, 20 others"
 
-N050 · Two don't have to count. The Hindu family. And lawyers and chartered accountants, who have an Act of their own.
+N050 · For two groups there's no limit. The Hindu undivided family. And lawyers and chartered accountants, who have an Act of their own.
 > 6 C: "no limit: HUF · PROFESSIONALS under a special Act ( lawyers, CAs )"
 
-N051 · And if sixty people trade together without being registered as a company? Each of them pays a fine of up to one lakh, and is liable himself.
+N051 · And if the sixty do it all the same, without registering a company? Each of them pays a fine of up to one lakh, and is liable himself.
 > 6 C: "more than allowed → each: fine up to ₹1 LAKH + PERSONAL liability"
 
 
@@ -231,10 +231,10 @@ N065 · There isn't one.
 N066 · Two of them have to be designated partners, real human beings, and one of them has to have been in India for at least a hundred twenty days in the year.
 > 8 C: "2 DESIGNATED partners, individuals · 1 RESIDENT in India: 120 DAYS in the financial year"
 
-N067 · And if only one's left over, and he knows it, and goes on for more than six months?
+N067 · And if only one's left over, and he knows it, and goes on alone for more than six months? Is his own house still safe?
 > 8 C: "only ONE left, knows it, goes on beyond 6 MONTHS → ?" · H: 4 s
 
-N068 · Then he's liable with his own house.
+N068 · No. Then he's personally liable.
 > 8 C: "he's PERSONALLY liable"
 
 N069 · Firm, or LLP? One is a person of its own. One has fifty at the most. In one your loss is limited. In one each binds the others. Take your time. Which is which?

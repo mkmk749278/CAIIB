@@ -87,7 +87,7 @@ N022 · And if he loses the money on the way, can she hold him to the contract?
 N023 · No. So think about whom you send.
 > 3 C: "✗ not responsible to the principal"
 
-N024 · Who else can't sign? Somebody who doesn't understand what he's doing. At that moment. Somebody who's usually ill in his mind may sign in his clear hours. Somebody who's usually quite clear, and has emptied a bottle of arrack?
+N024 · Who else can't sign? Somebody who doesn't understand what he's doing at that moment. A man whose mind is usually ill may sign in his clear hours. And a man who's usually clear, but has just emptied a bottle of arrack?
 > 3 C: "SOUND MIND at the time of signing · usually ill, clear hour ✓ · usually well, but DRUNK → ?" · H: 5 s
 
 N025 · He may not. What counts is the minute, not the person.
@@ -165,25 +165,25 @@ N047 · Both mistaken, that's void. The four others are voidable.
 
 ## Nothing for nothing
 
-N048 · The third pillar. Raghu says to the temple, I'm giving you five thousand. Nothing in return. Can the temple go to court if he forgets?
+N048 · The third pillar is called consideration. Raghu says to the temple, I'm giving you five thousand. The temple promises nothing. Can it go to court if he forgets?
 > 5 C: "promise of ₹5,000, NOTHING in return → enforceable?" · H: 5 s
 
-N049 · No. Nothing for nothing.
+N049 · No. Consideration means something in return. Nothing for nothing.
 > 5 C: "✗ no CONSIDERATION, no contract"
 
-N050 · And if she sells her old press for a thousand rupees, although it's worth ten? She wants to.
+N050 · And if she sells her old press for a thousand rupees, although it's worth ten thousand? Nobody forced her. Is it a good contract?
 > 5 C: "press worth ₹10,000 sold for ₹1,000, freely → valid?" · H: 4 s
 
-N051 · It counts. The law asks whether there's something, not whether it's enough.
+N051 · Yes. The law asks whether there's something in return, not whether it's enough.
 > 5 C: "✓ small price is enough, if the consent was free"
 
-N052 · There are three exceptions. Out of love, for near relatives, in writing and registered. As thanks for something that somebody's already done for you. And the third's the one for the bank.
+N052 · There are three exceptions. The first is out of love, for near relatives, in writing and registered. The second is a promise to thank somebody for what he's already done for you.
 > 5 C: "3 EXCEPTIONS ( section 25 ): 1 love, near relatives, written + registered · 2 past voluntary service · 3 = ?"
 
-N053 · A loan's four years old. The time to sue is over. Then the customer writes, I'll pay it back, and signs it. He gets no new rupee for it. Does his paper count?
+N053 · Now a loan that's four years old. The time to sue is over. Then the customer writes, I'll pay it back, and signs it. He gets no new rupee for it. Does his paper count?
 > 5 C: "old loan, TIME-BARRED · customer signs "I will pay" → valid?" · H: 6 s
 
-N054 · Yes. That's the third one. A signed promise to pay a debt that's run out of time.
+N054 · Yes. That's the third exception. A signed promise to pay a debt that's run out of time.
 > 5 C: "✓ 3 written, signed promise to pay a TIME-BARRED DEBT"
 
 
@@ -207,13 +207,13 @@ N059 · And that matters for the bank. Somebody borrows money from you for the t
 N060 · Nothing, either. What's illegal stains everything beside it.
 > 6 C: "void too: ILLEGAL taints side agreements"
 
-N061 · And then the Act has a short list of things that nobody can promise. That you'll never marry. That you'll never again open an oil press. That you won't go to court. And bets.
+N061 · And then the Contract Act has a short list of things that nobody can promise. Never to marry. Never to open an oil press again. Never to go to court. And bets.
 > 6 C: "EXPRESSLY VOID: no MARRIAGE · no TRADE · no COURT · too VAGUE · BETS ( sections 26 to 30 )"
 
-N062 · Nagaveni buys the shop of an old oil dealer, with his good name. He promises not to open one in the same street. Is that allowed?
+N062 · Nagaveni buys the shop of an old oil dealer, with the good name it has in the town, its goodwill. He promises not to open one in the same street. Is that allowed?
 > 6 C: "seller of a business promises: no rival shop in the SAME STREET → ?" · H: 5 s
 
-N063 · Yes. If you've sold your good name, you may promise that, within reasonable limits.
+N063 · Yes. If you've sold your goodwill, you may promise that, within reasonable limits.
 > 6 C: "✓ exception: sale of GOODWILL, reasonable limits"
 
 

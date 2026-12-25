@@ -12,7 +12,7 @@
 
 ## Beside his own
 
-N001 · The miller's nodded, and rolled the fifty sacks into his shed. Nagaveni's got no paper, only a nod. On the way home something occurs to her, and she stops in the middle of the road. Whose are they now?
+N001 · The miller nodded, and rolled the fifty sacks into his shed. Nagaveni's got no paper, only a nod. On the way home something occurs to her, and she stops in the middle of the road. Whose are they now?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Hers, of course. Or his, because they're standing in his shed?
@@ -60,7 +60,7 @@ N013 · A customer brings a sealed box with jewellery and papers. Please keep it
 N014 · The bank's the bailee, he's the bailor. In one paper it said trustee. That was a wrong key.
 > 3 C: "bank = BAILEE · customer = BAILOR · ✗ not trustee"
 
-N015 · And if he hires a locker, puts something in himself, and takes the key home? The bank doesn't even know what's in it.
+N015 · And if he hires a locker, puts something in himself, and takes the key home? The bank doesn't even know what's in it. What are the two of them now?
 > 3 C: "LOCKER: he puts things in himself, has the key → relation?" · H: 5 s
 
 N016 · Then it's like a flat that's rented out. Lessor and lessee.
@@ -78,16 +78,16 @@ N019 · And you don't always have to carry it. If somebody gives the bank the ke
 N020 · Yes. You've got them in your power.
 > 3 C: "✓ CONSTRUCTIVE delivery"
 
-N021 · You sell your cow, and the buyer says, keep her till Sunday. She's standing in the same stall. What are you since then?
+N021 · You sell your cow, and the buyer says, keep her till Sunday. She's standing in the same stall. What are you now?
 > 3 C: "sold the cow, keep her till SUNDAY → you're now ?" · H: 4 s
 
 N022 · A bailee, without her having moved a foot.
 > 3 C: "BAILEE, no movement needed"
 
-N023 · And if you find a bag in the bus and take it home? Nobody's made a contract with you.
+N023 · And if you find a bag in the bus and take it home? Nobody's made a contract with you. Must you look after it?
 > 3 C: "FINDER of a lost bag → duties?" · H: 4 s
 
-N024 · You've got to look after it like a bailee.
+N024 · Yes. You've got to look after it like a bailee.
 > 3 C: "✓ like a BAILEE"
 
 
@@ -108,7 +108,7 @@ N028 · Then I'm not liable. It was a favour.
 N029 · But if I rent it to you, for two hundred rupees a day?
 > 4 C: "HIRED out for money, fault UNKNOWN → liable?" · H: 5 s
 
-N030 · Then I am, even if I didn't know. Whoever takes money must have looked.
+N030 · Then I am, even if I didn't know. Whoever takes rent must have looked first.
 > 4 C: "✓ HIRE: liable for KNOWN and UNKNOWN faults"
 
 N031 · Free, he didn't know. For money, he didn't know. In which case does he pay?
@@ -186,13 +186,13 @@ N051 · Now he does it without asking. But his sacks have a red stripe, you can 
 N052 · Everybody keeps his own, and he pays for the sorting and for any damage.
 > 7 C: "each keeps his own · BAILEE pays separation and damage"
 
-N053 · And now it's flour. Her fine flour in his coarse one, without a question. Nobody can get that apart any more. What does he owe her?
+N053 · And now it's flour. Her fine flour is mixed into his coarse flour, and nobody asked her. Nobody can get that apart any more. What does he owe her?
 > 7 C: "WITHOUT consent, can NOT be separated → ?" · H: 5 s
 
 N054 · Then he has to replace all of it for her.
 > 7 C: "BAILEE pays FULL compensation"
 
-N055 · With a yes. Without, but it can be sorted. Without, and for ever. What follows each time?
+N055 · With a yes. Without, but it can be sorted. Without a yes, and it can never be separated. What follows each time?
 > 7 C: "consent = ? · none, separable = ? · none, inseparable = ?" · H: 9 s
 
 N056 · Shares. He pays the sorting. He pays everything.

@@ -39,7 +39,7 @@ N007 · Now the exam likes to offer you something that sounds good. The company 
 N008 · Keep records. SEBI guarantees nothing, it only looks after openness.
 > 2 C: "KEEP RECORDS and DISCLOSE · ✗ no guaranteed return, ✗ no SEBI guarantee"
 
-N009 · And SEBI knows four colours. Green, blue for water, yellow for the sun, and the one for steel works on the way.
+N009 · And SEBI counts other colours as green, too. Blue is for water, yellow for solar power. And transition bonds are for heavy works, steel for instance, that are getting cleaner step by step.
 > 2 C: "SEBI's green debt includes: BLUE · YELLOW · TRANSITION"
 
 
@@ -48,8 +48,8 @@ N009 · And SEBI knows four colours. Green, blue for water, yellow for the sun, 
 N010 · Now to rank eight hundred seventy. Every large listed company has to write a report every year on people, nature and honest management. Four letters, B-R-S-R.
 > 3 C: "BRSR = BUSINESS RESPONSIBILITY and SUSTAINABILITY REPORT"
 
-N011 · Who has to? The largest, by the value of their shares. How many? That came in eight different forms.
-> 3 C: "MANDATORY for the TOP ? listed companies by MARKET CAPITALISATION" · H: 4 s
+N011 · Who has to? The largest listed companies, by the market value of their shares. The first hundred fifty, the first five hundred, or the first thousand?
+> 3 C: "MANDATORY for the TOP 150 / 500 / 1,000 listed companies by MARKET CAPITALISATION ?" · H: 5 s
 
 N012 · A thousand.
 > 3 C: "TOP 1,000"
@@ -75,7 +75,7 @@ N018 · Needn't. It may, if it likes. But there's a trap in the other direction.
 N019 · Because the report also asks for the suppliers. Whoever supplies two percent or more of a company's purchases is in the chain.
 > 3 C: "VALUE CHAIN: partners with ≥ 2% of purchases or sales"
 
-N020 · Is everything in it checked? A core of nine figures is, water, smoke, waste, wages and so on. The hundred fifty largest began with that. In the old rule it said, a full audit. Now you may choose something lighter.
+N020 · Is everything in it checked? No, only a core of nine subjects, water, smoke, waste, wages and so on. The hundred fifty largest began with that. The old rule wanted an outside assurance. Now the company may choose a lighter check, an assessment.
 > 3 C: "BRSR CORE: 9 key topics · began with the TOP 150 · old: reasonable assurance · since March 2025: ASSESSMENT or ASSURANCE"
 
 N021 · A thousand, a hundred fifty. A listed company stands at place four hundred. Does it have to write the report? And was it in the checked core at the start?
@@ -105,7 +105,7 @@ N027 · Who gives the marks for that? Rating houses for E-S-G. They have to be r
 N028 · So that nobody holds all the strings.
 > 4 C: "no common control"
 
-N029 · There's a corner on the exchange that's quite different. There a school for the blind can sell a paper that pays no interest and doesn't come back either. Who buys something like that?
+N029 · Now something quite different, the social stock exchange. A school for the blind can sell a paper there that pays no interest, and the money doesn't come back either. Who buys something like that?
 > 4 C: "SOCIAL STOCK EXCHANGE · ZERO COUPON ZERO PRINCIPAL paper: no interest, no repayment → buyer = ?" · H: 5 s
 
 N030 · Somebody who wants to give. It's a donation with a receipt and a report.
@@ -141,10 +141,10 @@ N038 · And the fifth is a trap. Many say, for green loans, banks should need le
 N039 · No. A green loan can go bad, too. Capital goes by the risk, and not by the colour.
 > 5 C: "✗ no green discount on RISK WEIGHTS · capital follows RISK"
 
-N040 · Where may the money from green deposits go, then? Sun, clean traffic, clean water, forests, green houses. Nine fields. And what's forbidden, however clean it looks? You know it from the State's bond.
+N040 · Where may a bank lend the money from green deposits, then? Solar power, clean transport, clean water, forests, green buildings. There are nine such fields. And what's forbidden? Coal and oil, of course. And one kind of power that makes no smoke at all. Which one?
 > 5 C: "9 green fields · ✗ fossil · ✗ waste burning · ✗ alcohol, tobacco, weapons · ✗ hydropower above 25 MW · ✗ ?" · H: 5 s
 
-N041 · Nuclear power.
+N041 · Nuclear power. Everybody forgets that one. It's the same in the Government's green bonds.
 > 5 C: "✗ NUCLEAR"
 
 N042 · In twenty twenty-four R-B-I also wrote a draft. Banks are to report on the climate, by the four pillars that you know. It's a draft. In the exam, look whether it says draft.
@@ -168,7 +168,7 @@ N046 · And for bridges and hospitals that don't fall down in the next storm the
 N047 · Disaster.
 > 6 C: "DISASTER · 2019"
 
-N048 · And one more thing from the exam, about the big yearly climate conference. What's its main message? Money for the climate has to come from many, and it has to flow faster.
+N048 · And the exam asks about the big climate conference that's held every year. What's its main message? Money for the climate has to come from many, from states and from private firms, and it has to flow faster.
 > 6 C: "climate conferences, key message: MOBILISE more climate FINANCE, public + private, together"
 
 N049 · SECI you know. The Solar Energy Corporation buys power from the solar parks and sells it on to the States. So both have a safe contract.

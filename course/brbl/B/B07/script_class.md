@@ -26,7 +26,7 @@ N004 · So today it's about three papers and what each one needs. Then dates and
 
 ## I promise. You there, pay.
 
-N005 · A promissory note says, I promise. It is in writing, without an if, and signed. Two people are enough. The maker, who promises, and the payee, who gets.
+N005 · A promissory note says, I promise. It is in writing, without an if, and signed. Two people are enough. The maker, who promises, and the payee, who gets the money.
 > 2 C: "PROMISSORY NOTE (s. 4): written, UNCONDITIONAL UNDERTAKING, signed by the MAKER, certain sum · MAKER + PAYEE"
 
 N006 · Your hundred rupee note also says, I promise to pay. But the Act takes bank notes out expressly.
@@ -50,7 +50,7 @@ N011 · Even without paper. A cheque written on a computer with an electronic si
 N012 · Who may take the paper out of the journey and send only the picture? The clearing house, or the bank that pays or the one that collects.
 > 2 C: "TRUNCATION: by the clearing house, or the paying or collecting bank"
 
-N013 · I pay when my daughter marries. I pay when my old father dies. Which of the two is without an if?
+N013 · Try it with this one. I pay when my daughter marries. I pay when my old father dies. Which of the two is without an if?
 > 2 C: "'when my daughter marries' or 'when my father dies' → which is unconditional?" · H: 7 s
 
 N014 · The sad one. Death is certain, only the day isn't. A wedding may never come.
@@ -77,7 +77,7 @@ N019 · The third is four months old. A cheque lives for three months from its d
 N020 · Afterwards it's stale. Whoever wrote it can wake it up again, with a new date and his full signature. Only once? No, as often as he likes.
 > 3 C: "STALE cheque: REVALIDATED by the drawer, any number of times"
 
-N021 · And if somebody wants a demand draft and lays sixty thousand in cash down for it? From fifty thousand on, that's not possible with cash. Only from the account, or against a cheque.
+N021 · And if somebody wants a demand draft and puts down sixty thousand in cash for it? For fifty thousand and more, cash isn't allowed. Only from the account, or against a cheque.
 > 3 C: "DRAFT, NEFT, IMPS, travellers cheque of ₹50,000 AND ABOVE: ✗ cash · ✓ debit to account or cheque"
 
 
@@ -92,7 +92,7 @@ N023 · No. The holder may as well. It only becomes safer by it.
 N024 · But the other way round? From order to bearer it becomes more dangerous. So only the drawer may do that, with his full signature.
 > 4 C: "Order → BEARER: ONLY the DRAWER, full signature"
 
-N025 · Safer with both. With less safety, only the drawer.
+N025 · To make it safer, either of them. To make it less safe, only the drawer.
 > 4 C: "Safer: drawer or holder · riskier: drawer only"
 
 N026 · And if both words stand there, order and bearer, and neither is struck out?
@@ -123,7 +123,7 @@ N033 · If there's no such day in the month, take the last one. Twenty-ninth of 
 > 5 B: "29 JAN + 1 month = 28 FEB · + 3 = 3 MARCH"
 
 N034 · If it says days, you don't count the first day. A bill of the fifth of March, thirty days. On which day does it fall due?
-> 5 C: "Bill 5 March · 30 days → due?" · H: 12 s
+> 5 C: "Bill 5 March · 30 days → due?" · H: 15 s
 
 N035 · Fourth of April. Plus three, the seventh.
 > 5 B: "5 MARCH + 30 = 4 APRIL · + 3 = 7 APRIL"
@@ -194,13 +194,13 @@ N054 · Consideration. Possession, or payee, or indorsee. Before maturity. Good 
 N055 · And when has a bank made a payment in due course? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it.
 > 7 C: "PAYMENT IN DUE COURSE (s. 10): APPARENT TENOR + GOOD FAITH + WITHOUT NEGLIGENCE + to the person in POSSESSION"
 
-N056 · If nobody pays, the holder must tell all those from whom he wants something. This is the notice of dishonour. Only for bills?
+N056 · If nobody pays, the holder must inform everyone from whom he wants payment. This is the notice of dishonour. Only for bills?
 > 7 C: "NOTICE OF DISHONOUR (s. 93): only for bills?" · H: 5 s
 
 N057 · For all three. Note, bill, and cheque.
 > 7 C: "✓ PROMISSORY NOTE · BILL · CHEQUE"
 
-N058 · And if nothing about interest stands in it, the law gives eighteen per cent a year.
+N058 · And if no interest rate is written on it, the law gives eighteen per cent a year.
 > 7 C: "s. 80: no rate stated → 18% a year (✗ old 6%)"
 
 
@@ -299,5 +299,5 @@ N086 · Write a promissory note for a hundred rupees to your best friend, and ch
 N087 · Lobo wants to know if he will ever see the goat. Not by section four, says Leelavathi. But perhaps by asking kindly.
 > 10 S: a goat behind a fence
 
-N088 · Nikhil is meanwhile holding one of Jacinta's cheques against the window. Forty thousand. In the light, one can see that a nought looks newer than the others.
+N088 · Nikhil is meanwhile holding one of Jacinta's cheques against the window. Forty thousand. In the light, you can see that one zero looks newer than the others.
 > 10 C: "Next time: who is bound by a signature, and what a change does"
