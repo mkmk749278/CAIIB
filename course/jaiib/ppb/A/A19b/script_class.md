@@ -82,7 +82,7 @@ N017 · Why send them away? Because this is a sport for people who can lose. A b
 
 > 1 C: "Protects small investors"
 
-N018 · Mr Ballal has sixty. So he may in. What does it cost? They may not take a fee at the door, before anything is done.
+N018 · Mr Ballal has sixty. So he qualifies. What does it cost? They may not take a fee at the door, before anything is done.
 
 > 1 C: "No UP-FRONT fees"
 
