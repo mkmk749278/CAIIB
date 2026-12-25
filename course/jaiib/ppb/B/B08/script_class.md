@@ -94,7 +94,7 @@ N020 · So agency is the second. Kashamma's brother goes to the market for her a
 
 > 1 C: "Contract of AGENCY, s. 182"
 
-N021 · He is the agent. She is the principal. And the buyer is the third person.
+N021 · The law begins with it in Section one hundred and eighty-two. He is the agent. She is the principal. And the buyer is the third person.
 
 > 1 C: "AGENT acts for the PRINCIPAL with THIRD PERSONS"
 
@@ -128,7 +128,7 @@ N028 · Back to the bangles in the safe. Whose are they now?
 
 > 1 C: "Who owns the pledged bangles?" · H: 4 s
 
-N029 · Still hers. We only have them. If I give you a thing for a purpose, and you must give it back afterwards, that is a bailment.
+N029 · Still hers. We only have them. If I give you a thing for a purpose, and you must give it back afterwards, that is a bailment. Section one hundred and forty-eight.
 
 > 1 C: "BAILMENT, s. 148: goods delivered for a PURPOSE, to be returned or disposed of when it is over"
 
@@ -152,7 +152,7 @@ N034 · If he pledges this paper, it is as if the onions lay in our safe. Thank 
 
 > 1 C: "Pledge of the receipt = CONSTRUCTIVE possession"
 
-N035 · Such a loan can count as farm credit, up to ninety lakh rupees on an official warehouse receipt, and up to sixty lakh on another one.
+N035 · Such a loan can count as farm credit, up to ninety lakh rupees on a negotiable receipt from an official warehouse, and up to sixty lakh on an ordinary one.
 
 > 1 C: "Priority sector: up to Rs 90 lakh against NWR / e-NWR · Rs 60 lakh against others · max 12 months"
 
@@ -166,7 +166,7 @@ N037 · The sale. It is not my scooter any more, and nobody gives it back.
 
 ## Malegaon, Mosam Commercial Bank
 
-N038 · In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder.
+N038 · See if it works in another branch. In Malegaon you hear the power looms day and night. Zubair at Mosam Commercial Bank has learned to talk a little louder.
 
 > 1 C: "Case: Mosam Commercial Bank, Malegaon · Zubair"
 
