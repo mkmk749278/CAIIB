@@ -33,7 +33,7 @@ N005 · Today, how an investor looks into a firm, and how he gets out of it agai
 N006 · Charulata has signed, hasn't she? Nine pages. Yes, but that was the term sheet. It's an agreement about what you'd do if everything's true. Now they check whether it's true.
 > 2 C: "TERM SHEET signed ( mostly NOT binding ) → then DUE DILIGENCE"
 
-N007 · The order is asked, too. First a non-disclosure agreement, a paper that both will keep quiet. Then you show yourself, and talk about the price. Then the term sheet. Then the check, due diligence. And after that?
+N007 · The order is asked, too. First a non-disclosure agreement, a paper that both will keep quiet. Then you present your firm, and talk about the price. Then the term sheet. Then the check, due diligence. And after that?
 > 2 C: "1 NON-DISCLOSURE agreement · 2 pitch, price · 3 TERM SHEET · 4 DUE DILIGENCE · 5 ? · 6 closing" · H: 5 s
 
 N008 · The final contracts, and then the money. The day on which the money comes is called closing.
@@ -84,7 +84,7 @@ N021 · The third one rings up customers, without saying who sent him. Would you
 N022 · Dangerous. If one goes, the firm falters.
 > 3 C: "CUSTOMER CONCENTRATION = red flag"
 
-N023 · And he talks to the cook, because he also looks at people, wages and safety. Is the provident fund paid? Which of the people mustn't leave? And he checks the program for holes.
+N023 · And he talks to the cook, because he also looks at people, wages and safety. Is the provident fund paid? Which of the people mustn't leave? And he checks the program for security gaps.
 > 3 C: "also: TAX · TECHNOLOGY, cyber security · PEOPLE · ENVIRONMENT, safety, labour ( ESG )"
 
 
@@ -201,13 +201,13 @@ N056 · The exam often asks which of these a private equity house uses, and the 
 
 ## What's left at the door
 
-N057 · One more sum, because many fall down here. A fund went in with fifty crore of its own. Now the firm earns thirty crore before interest, tax and depreciation, its EBITDA. Somebody pays eight times that. How much is the firm worth?
+N057 · One more sum, because many go wrong here. A fund went in with fifty crore of its own. Now the firm earns thirty crore before interest, tax and depreciation, its EBITDA. Somebody pays eight times that. How much is the firm worth?
 > 8 B: "30 × 8 = ?" · H: 5 s
 
 N058 · Two hundred forty. Does the fund get that?
 > 8 B: "₹240 crore = value of the FIRM, not of the shares"
 
-N059 · First the debt. Sixty crore. But the firm still has ten crore of cash in the till. So how much debt is it really, and what's left for the owners?
+N059 · First the debt. Sixty crore. But the firm still has ten crore of cash of its own. So how much debt is it really, and what's left for the owners?
 > 8 B: "debt 60 − cash 10 = ? · 240 − ? = ?" · H: 10 s
 
 N060 · Fifty net debt. A hundred ninety for the owners. And how many times the fifty is that?
@@ -276,7 +276,7 @@ N078 · Six months.
 N079 · Four. A house sells to its own new fund, which door is that?
 > 10 C: "Q4. = ?" · H: 5 s
 
-N080 · Also the third one, a sale from fund to fund.
+N080 · And the third one too, a secondary sale from fund to fund.
 > 10 C: "DOOR 3: continuation fund"
 
 N081 · Five. A buyback, up to how much?

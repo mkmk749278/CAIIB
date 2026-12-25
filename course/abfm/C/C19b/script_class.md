@@ -1,6 +1,6 @@
 # C19b · "What Does the Tax Office Get?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7.5/8.5/8; r2 Gemini 3 8/8/9/9; r3 Gemini 3 6/6/8/7; r4 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 8 / 9 / 9 · Gemini 1 r5: 8 / 8.5 / 9.5 / 8.5; their points mended
 - Syllabus: C6.3, C6.4 — Tax aspects of mergers; tax reliefs and benefits on amalgamation.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026". Income-tax Act, 2025 (in force 1 April 2026); old section numbers beside the new ones, because questions still use them.
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -83,10 +83,10 @@ N021 · And how long has she held them? From today, or from the day when she got
 N022 · From then. The old years count too.
 > 4 C: "from the date of the OLD shares"
 
-N023 · She's got a thousand old ones, for example, bought in nineteen ninety-four at ten rupees. There's an old rule for things from before the first of April two thousand one. One may take what one paid, or what it was worth on that day. It was worth twelve. What does she take?
+N023 · She's got a thousand old ones, for example, bought in nineteen ninety-four at ten rupees. There's an old rule for things from before the first of April two thousand one. You may take what you paid, or what it was worth on that day. It was worth twelve. What does she take?
 > 4 C: "Bought before 1 APRIL 2001: actual cost ₹10 or fair value on that day ₹12 → she chooses ?" · H: 6 s
 
-N024 · Twelve, the higher. Then less gain is left to tax. So for a thousand, twelve thousand rupees. What counts as cost at all, that stands in section ninety, the old fifty-five.
+N024 · Twelve, the higher. Then less gain is left to tax. So for a thousand, twelve thousand rupees. What counts as cost at all is written in section ninety, the old fifty-five.
 > 4 B: "1,000 × ₹12 = ₹12,000 · meaning of COST: old s. 55 → new s. 90"
 
 N025 · In exchange, she gets seven hundred new shares. What do these seven hundred cost her in all?
@@ -110,7 +110,7 @@ N030 · Seventy-three.
 N031 · And there's another way to sell. The whole business goes in one go, for one single price, without putting a price on each machine. That's called a slump sale, section seventy-seven. The gain is only long-term if you've had the business for more than thirty-six months. A firm has had its bakery for thirty months, and sells it like this. Long-term?
 > 4 C: "SLUMP SALE ( s. 77 ): whole business, one LUMP SUM · long-term if held > 36 MONTHS · 30 months → ?" · H: 7 s
 
-N032 · No. Thirty-six are needed, and not twelve, as with shares on the stock exchange.
+N032 · No. Thirty-six months are needed, and not twelve, as with shares on the stock exchange.
 > 4 C: "> 36 MONTHS"
 
 
@@ -134,13 +134,13 @@ N037 · Seventy-two, and seventy-two A. Only one letter between them, and both w
 N038 · Seventy-two A.
 > 5 C: "72A ( now 116 )"
 
-N039 · So the loss and the unused depreciation go across to the buyer. Always? No, or people would deal in losses like in used cars. Which firm counts, a factory or a plain trading shop?
+N039 · So the loss and the unused depreciation go across to the buyer. Always? No, or people would trade in losses as in used cars. Which firm counts, a factory or a plain trading shop?
 > 5 C: "s. 116 applies to: FACTORY / plain TRADING firm?" · H: 5 s
 
 N040 · The factory. Hotels, ships, banks and a few more too. A mere trader doesn't.
 > 5 C: "INDUSTRIAL UNDERTAKING, ship, hotel, aircraft, bank, some public sector · ✗ trading, investment company"
 
-N041 · Then it goes by the time before and after. Before, the ice-cream factory must have been in the business for three years, and held three quarters of its machines for two. And after, Nazeer must keep the business, and three quarters of the machines, for five years. In the third year he sells half of the freezers. Does that go well?
+N041 · Then it goes by the time before and after. Before, the ice-cream factory must have been in the business for three years, and held three quarters of its machines for two. And after, Nazeer must keep the business, and three quarters of the machines, for five years. In the third year he sells half of the freezers. Can he keep the tax relief?
 > 5 C: "BEFORE: 3 years in business, 75% of assets for 2 years · AFTER: keep business and 75% of assets for 5 YEARS · half sold in year 3 → ?" · H: 7 s
 
 N042 · No. The tax he saved comes back to him as a bill. And by the end of the fourth year, the factory must run at half its capacity again.
@@ -185,7 +185,7 @@ N053 · And the lawyers, two and a half crore. Malnad may take that off its prof
 N054 · Fifty lakh a year, for five years.
 > 6 B: "2.50 ÷ 5 = ₹0.50 crore a year · old s. 35DD → new s. 52"
 
-N055 · And who has to file papers in the year of the merger, the old firm, the new one, or both?
+N055 · And who has to file the tax papers in the year of the merger, the old firm, the new one, or both?
 > 6 C: "COMPLIANCE in the year of amalgamation → who?" · H: 5 s
 
 N056 · Both.
@@ -209,7 +209,7 @@ N060 · Question two. For how many years can the buyer still use the loss?
 N061 · Six.
 > 7 B: "6 YEARS"
 
-N062 · Question three. After two years, the buyer wants to sell all the cold rooms. May it?
+N062 · Question three. After two years, the buyer wants to sell all the cold rooms. Does the tax relief stay?
 > 7 C: "3. Sells the assets after 2 years → relief?" · H: 6 s
 
 N063 · Then it loses the relief. It has to keep three quarters of them for five years.
@@ -273,7 +273,7 @@ N080 · Five.
 ## The slip with the pairs
 
 N081 · Take a small piece of paper, or just the palm of your hand. The three conditions for no tax. And the four pairs of old and new sections. Can you name them?
-> 9 C: "3 conditions · 4 pairs: 47 → ? · 49 → ? · 55 → ? · 72A → ?" · H: 22 s
+> 9 C: "3 conditions · 4 pairs: 47 → ? · 49 → ? · 55 → ? · 72A → ?" · H: 32 s
 
 N082 · All of it, three quarters, and an Indian firm. Forty-seven is seventy. Forty-nine is seventy-three. Fifty-five is ninety. And seventy-two A is one hundred sixteen.
 > 9 M: "TAX-NEUTRAL: ALL assets + liabilities · ≥ 75% in value · Indian company | 47 → 70 exempt · 49 → 73 cost and holding period carried · 55 → 90 cost: 2001 value, self-made NIL · 50B → 77 slump sale, 36 months | LOSSES: 72 → 112 own, 8 years · 72A → 116 merger: before 3 and 2 years, after 5 years, 50% capacity by year 4 · since April 2025 only the REMAINING years · 72AA → 117 banks | depreciation by days · costs over 5 years · both companies comply"

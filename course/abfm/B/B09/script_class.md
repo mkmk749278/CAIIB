@@ -33,7 +33,7 @@ N005 · Put a hundred rupees into the bank at ten per cent. After a year one hun
 N006 · That's the way forwards, compounding. Multiply by one plus the rate, once for each year.
 > 2 C: "FUTURE VALUE: FV = PV × (1 + r)ⁿ"
 
-N007 · And now walk backwards. One hundred and twenty-one rupees in two years are worth a hundred today. So divide, once for each year. Discounting.
+N007 · And now walk backwards. One hundred and twenty-one rupees in two years is worth a hundred today. So divide, once for each year. Discounting.
 > 2 C: "PRESENT VALUE: PV = FV ÷ (1 + r)ⁿ"
 
 N008 · On your calculator, press seventy-two point six, divided by one point one, and the equals key twice. What do you see?
@@ -63,7 +63,7 @@ N014 · And if interest is added four times a year, take a quarter of the rate a
 N015 · Shailaja's first question needs none of this. When do I have my ten crore back? She adds up on her fingers. Three, six, nine.
 > 3 C: "PAYBACK PERIOD: time to recover the initial investment"
 
-N016 · After three years nine crore are back, and one is missing. In the fourth year three come. So a third of this year. Three point three three years.
+N016 · After three years nine crore is back, and one crore is still missing. In the fourth year three crore comes. So a third of this year. Three point three three years.
 > 3 B: "3 + (10 − 9) ÷ 3 = 3.33 years"
 
 N017 · If the same comes each year, it's even easier. Twelve lakh out, three each year. Four years.
@@ -72,7 +72,7 @@ N017 · If the same comes each year, it's even easier. Twelve lakh out, three ea
 N018 · Now you, with uneven ones. Sixty lakh out. Then fifteen, twenty, twenty, and twenty-five. When's the money back?
 > 3 C: "−60 | +15 | +20 | +20 | +25 → payback?" · H: 16 s
 
-N019 · After three years fifty-five. Five are missing, of twenty-five. Three point two years.
+N019 · After three years fifty-five lakh is back. Five lakh is still missing, and the fourth year brings twenty-five. Five by twenty-five. So three point two years.
 > 3 B: "3 + 5 ÷ 25 = 3.2 years"
 
 N020 · And point two years aren't two months. Times twelve, two point four months.
@@ -132,7 +132,7 @@ N035 · The pumps bring one point two crore profit a year. And the machine costs
 N036 · But the money isn't stuck in it for five years in full. It becomes less each year. On average, half of the beginning and the end together. And add the working capital, for that stays in the whole time.
 > 5 C: "AVERAGE INVESTMENT = (COST + SALVAGE) ÷ 2 + WORKING CAPITAL"
 
-N037 · At the end the machine still brings half a crore, and half a crore of working capital stays in all the time. So nine and a half plus a half, by two, five. Plus a half, five and a half. And one point two by that, twenty-one point eight per cent.
+N037 · At the end the machine still brings half a crore, and half a crore of working capital stays in all the time. So nine and a half plus a half is ten. Divided by two, five crore. Add the working capital, five and a half crore. And one point two divided by that is twenty-one point eight per cent.
 > 5 B: "2. AVERAGE basis: (9.5 + 0.5) ÷ 2 + 0.5 = 5.5 · 1.20 ÷ 5.5 = 21.8%"
 
 N038 · The same machine, and suddenly nearly twice as good. So read in the question on which basis.
@@ -147,13 +147,13 @@ N040 · Three by twenty, fifteen per cent. The average is fifteen, so twenty per
 N041 · The third way was the subject of a case that came thirty-one times. The annual basis. For each year, the profit of this year by the book value at its beginning.
 > 5 C: "3. ANNUAL basis: PAT of the year ÷ OPENING BOOK VALUE of that year"
 
-N042 · A machine for twelve lakh loses three lakh a year. In the first year it brings two point four lakh profit, in the second two point seven. What is the return in each year?
+N042 · A machine for twelve lakh loses three lakh of its value each year. In the first year it brings two point four lakh profit, in the second two point seven. What is the return in each year?
 > 5 C: "Cost ₹12 L · depreciation ₹3 L · PAT year 1 ₹2.4 L, year 2 ₹2.7 L → ARR each year?" · H: 22 s
 
-N043 · First year, two point four by twelve, twenty per cent. In the second year, only nine lakh stand in the books. Thirty per cent.
+N043 · First year, two point four by twelve, twenty per cent. In the second year, only nine lakh is left in the books. Thirty per cent.
 > 5 B: "2.4 ÷ 12 = 20% · 2.7 ÷ (12 − 3) = 2.7 ÷ 9 = 30%"
 
-N044 · And its weakness is quickly said. It uses book profit, not cash. And it doesn't know the time value either.
+N044 · And its weakness is easy to see. It uses book profit, not cash. And it doesn't know the time value either.
 > 5 C: "✗ accounting profit, not cash · ✗ time value"
 
 N045 · So two of the methods don't discount. Which two?
@@ -193,7 +193,7 @@ N055 · And if you take the profit before interest and tax instead, that is the 
 > 6 B: "ROCE = EBIT ÷ CAPITAL EMPLOYED = 8 ÷ 50 = 16%"
 
 N056 · And one from the paper, with quite small steps. A thousand pieces at fifty rupees, thirty rupees variable costs each, eight thousand fixed. Sixty thousand invested. What is the return?
-> 6 C: "1,000 × ₹50 · variable ₹30 each · fixed ₹8,000 · invested ₹60,000 → ROI?" · H: 20 s
+> 6 C: "1,000 × ₹50 · variable ₹30 each · fixed ₹8,000 · invested ₹60,000 → ROI?" · H: 26 s
 
 N057 · Contribution twenty thousand, profit twelve. Twenty per cent.
 > 6 B: "1,000 × 20 = 20,000 · 20,000 − 8,000 = 12,000 · 12,000 ÷ 60,000 = 20%"

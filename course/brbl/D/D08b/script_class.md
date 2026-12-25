@@ -99,13 +99,13 @@ N026 · Until he's paid, he may keep your things. You know a word for that. What
 N027 · Lien.
 > 3 C: "LIEN ( section 221 ), PARTICULAR"
 
-N028 · The miller could only keep movable things. With an agent it's more. What else may he keep?
+N028 · The miller could only keep movable things. An agent can keep more. What else may he keep?
 > 3 C: "AGENT'S lien: MOVABLE and also ?" · H: 4 s
 
 N029 · Immovable things as well.
 > 3 C: "IMMOVABLE property too"
 
-N030 · And what does the principal owe him? If he had damage because he did what you lawfully told him, you replace it. And if you told him, beat up my neighbour, I'll pay your fine?
+N030 · And what does the principal owe him? If he had a loss because he did what you lawfully told him, you make it good. And if you told him, beat up my neighbour, I'll pay your fine?
 > 3 C: "PRINCIPAL must INDEMNIFY lawful acts ( 222 ) · a CRIME on his orders?" · H: 4 s
 
 N031 · You don't have to. A promise like that's worth nothing.
@@ -153,7 +153,7 @@ N042 · So much for the principal. Now the agent himself. As a rule he's out of 
 N043 · He buys for a dealer in Dubai, whom nobody here can reach. He doesn't say for whom he's buying. Or he buys for somebody whom you can't sue at all.
 > 5 C: "1. principal lives ABROAD · 2. principal's NAME not told · 3. principal CAN'T be sued"
 
-N044 · An agent says, I'm buying for a client, and I won't tell you his name. Whom can you hold on to?
+N044 · An agent says, I'm buying for a client, and I won't tell you his name. Whom can you make liable?
 > 5 C: ""for a client", name not told → liable = ?" · H: 4 s
 
 N045 · To him.
@@ -174,7 +174,7 @@ N049 · It gets harder if he doesn't even say that he's an agent. You sell him c
 N050 · Yes. He's got to take the contract as it was with the agent.
 > 5 C: "✓ principal takes it with all rights of the third person ( 231, 232 )"
 
-N051 · And if he shows himself before it's finished, and you say, with that man I'd never have dealt?
+N051 · And if the client shows himself before it's finished, and you say, I'd never have dealt with that man?
 > 5 C: "would never have dealt with THAT principal, not yet completed → ?" · H: 4 s
 
 N052 · You may refuse.
@@ -219,7 +219,7 @@ N063 · Now to your counter, Priyanka. A customer dies on Sunday. On Monday his 
 N064 · Yes. It only counts from when you know it.
 > 6 C: "✓ ends when it's KNOWN ( section 208 )"
 
-N065 · And if the principal's died, and the agent has his fruit in the lorry? He can't just run away.
+N065 · And if the principal's died, and the agent has his fruit in the lorry? He can't just walk away. What must he do?
 > 6 C: "principal DEAD → agent must ?" · H: 4 s
 
 N066 · He must protect it for the heirs.

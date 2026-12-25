@@ -1,6 +1,6 @@
 # A05 · "The Licence: Who May Open a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/9/8.5; r2 Gemini 3 9/9/9/9; r3 Gemini 1 9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9.5; their points mended
 - Syllabus: A2.1 — Licensing of banks, cancellation and appeal, Universal and Small Finance Banks, branches and Business Correspondents, foreign banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kurnool, Kabini Finserve (Deepika) and Tamirabarani Commercial Bank (Sanjay).
@@ -19,7 +19,7 @@ N002 · Mubina takes the pen out of her hand. First we talk about what stands be
 N003 · Look at the first line of the form, Vikrant. Nature of business. When does a company do banking? You answered that in our very first class.
 > 1 S: Mubina questioning Vikrant over the file
 
-N004 · It takes deposits from the public, he says, to lend or to invest. It gives them back on demand or later. And people can draw the money by cheque or in another way. Section five, clause b.
+N004 · It takes deposits from the public, he says, to lend or to invest. It gives them back on demand or later. And people can withdraw the money by cheque or in another way. Section five, clause b.
 > 1 C: "BR Act s. 5(b) BANKING: deposits from the public, for lending or investment, repayable on demand or otherwise, withdrawable by cheque, draft, order or otherwise"
 
 N005 · And clause c is the company that does it, the banking company. So b is the work, and c is the worker. And section seven keeps the word bank for those who really are one.
@@ -38,7 +38,7 @@ N007 · This is section twenty-two, and it stands in the red book, the Banking R
 N008 · And what does the RBI look for, when it reads our form? Think like a widow who wants to bring her savings to us. Her first question is, will I get it back? In full, and on the day when I ask for it. That is the RBI's first question too.
 > 1 C: "s. 22(3) check 1: able to pay present and future depositors in full as claims accrue"
 
-N009 · The second is, will this bank work in a way that hurts me? The third, who are its managers, and can I trust them? And the fourth, have they enough money of their own, and can they earn some? Now you have all four.
+N009 · The second is, will this bank work in a way that hurts me? The third, who are its managers, and can I trust them? And the fourth, do they have enough capital of their own, and can they earn well? Now you have all four.
 > 1 C: "Check 2: affairs not detrimental to depositors · Check 3: management not prejudicial · Check 4: adequate capital structure and earning prospects"
 
 N010 · All of it is about the depositor, says Vikrant. He turns the page. There is one more line for a bank from another country.
@@ -72,7 +72,7 @@ N017 · And if it does cancel, the bank may appeal, says Mubina. Not to the RBI 
 N018 · It goes to the Central Government, within thirty days from the day when it is told. And what it says is final.
 > 3 C: "s. 22(5): Appeal to Central Government within 30 days · decision is final"
 
-N019 · There is another one with the same clock, the company that buys up bad loans, an Asset Reconstruction Company. If it loses its registration, it also goes to the Central Government within thirty days. So the two help each other in your memory.
+N019 · One more company has the same clock, the one that buys up bad loans, an Asset Reconstruction Company. If it loses its registration, it also goes to the Central Government within thirty days. So the two help each other in your memory.
 > 1 C: "Same pair: ARC registration cancelled (SARFAESI) → Central Government, 30 days"
 
 N020 · The next morning a bank without a licence still has its building and its people, and it still has its depositors. Then it must go on keeping the CRR and the SLR, says Vikrant.
@@ -137,7 +137,7 @@ N036 · There a finance company needs only five good years, and so does a microf
 N037 · How did this begin? The rules for new full banks came in twenty thirteen, and those for the small ones a year later. At first there was one last day, and after that the door was closed. Today you may apply on any day, for both. That is called on tap.
 > 1 C: "Universal: Feb 2013 → on tap Aug 2016 · SFB: Nov 2014 (₹100 cr) → on tap Dec 2019 (₹200 cr)"
 
-N038 · Today a small one needs three hundred crore. A city co-operative bank that wants to turn into one may start with one hundred and fifty. In the old rules it was one hundred, and then two hundred. So if you see one of those two, leave it.
+N038 · Today a small one needs three hundred crore. An urban co-operative bank that wants to turn into one may start with one hundred and fifty. In the old rules it was one hundred, and then two hundred. So if you see one of those two, leave it.
 > 1 C: "SFB today (Nov 2025): ₹300 crore · urban co-operative bank converting: ₹150 crore · old: ₹100 cr (2014), ₹200 cr (2019)"
 
 N039 · And can the small one grow up one day, asks Anasuya? Yes, into a full bank. It needs the one thousand crore, of course. And since the third of December twenty twenty-six something new, the size. On average, fifty thousand crore of total assets over the last four quarters.
@@ -199,7 +199,7 @@ N054 · There is one more way into this country, says Vikrant. The big foreign n
 N055 · They came with the same form, says Mubina, but they must choose one door. Either they come as branches of the bank at home. Or they set up a company here that belongs to them completely, a wholly owned subsidiary. Never both together. This is called the single mode of presence.
 > 7 C: "Foreign banks: Single Mode of Presence — Branch mode OR Wholly Owned Subsidiary (WOS), never both"
 
-N056 · A small office that only shakes hands and does no banking is also allowed, the Representative Office. But a bank that belongs to them for forty-nine per cent, together with an Indian partner, is not one of the doors.
+N056 · A small office that only keeps contact and does no banking is also allowed, the Representative Office. But a bank that belongs to them for forty-nine per cent, together with an Indian partner, is not one of the doors.
 > 7 C: "Representative Office = liaison only · 49% JV is NOT a permitted presence mode"
 
 ---
