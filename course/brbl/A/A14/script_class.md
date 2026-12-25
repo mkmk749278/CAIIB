@@ -1,6 +1,6 @@
 # A14 · "The White Sheet: The Balance Sheet of a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8/8.5/8.5; r2 Gemini 3 8/8/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 8 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: A4.1 — Annual accounts and balance sheet.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kudremukh Commercial Bank, Mudigere (Padma, Ananth).
@@ -86,7 +86,7 @@ N021 · How many of them? At least three. If a bank has only three directors, or
 N022 · Many answer keys simply say, three. That is half of it. The manager must sign too. If there is an option with the manager and three directors, then take this one.
 > 4 C: "✗ '3 directors' alone · ✓ manager + 3 directors"
 
-N023 · And the bank from Singapore? Its directors are far away. There the manager of its main office in India signs.
+N023 · And the bank from Singapore? Its directors are far away. There the manager of its principal office in India signs.
 > 4 C: "FOREIGN bank: manager or agent of the PRINCIPAL OFFICE IN INDIA"
 
 N024 · But now a trap. If they ask you who signs the accounts of a company, not of a bank, it is another law. The Companies Act. There the chairperson signs, if the Board has allowed it, or two directors. And with them the C-E-O, the C-F-O and the company secretary.
@@ -101,10 +101,10 @@ N026 · No. Besides him there must be three directors.
 
 ## Two clocks
 
-N027 · In April the balance sheet must leave the bank. It is best to think of two clocks. The first one runs for three months.
+N027 · From April the clocks run, for sending the balance sheet and for publishing it. It is best to think of two clocks. The first one runs for three months.
 > 5 B: two clocks, side by side
 
-N028 · Within three months the RBI gets three copies, and the report of the auditor with them. And on the same day three more go to the Registrar of Companies. Then the bank need not do it again under the company law.
+N028 · Within three months the RBI gets three copies, and the report of the auditor with them. And on the same day three more go to the Registrar of Companies. Then the bank need not file it once more under the Companies Act.
 > 5 C: "CLOCK 1: 3 COPIES of accounts + auditor's report to RBI within 3 MONTHS (s. 31) · 3 copies to the REGISTRAR OF COMPANIES (s. 32)"
 
 N029 · If the bank can't finish in time, the RBI can give more time. But not more than another three months.
@@ -137,7 +137,7 @@ N037 · Three sections stand in a row, and one exam wanted them sorted. Twenty-n
 
 ## What the bank may keep to itself
 
-N038 · Everybody can read the balance sheet. But not everything stands in it. In Mangaluru, there is a dispute between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Have a guess. Must the bank do so?
+N038 · Everybody can read the balance sheet. But not everything is told in it. In Mangaluru, there is a dispute between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Have a guess. Must the bank do so?
 > 6 C: "Industrial dispute: 'Show us your secret reserves' → must the bank?" · H: 5 s
 
 N039 · No. If it is about hidden reserves, or about provisions for bad loans, it need not show them. The industrial tribunal can ask the RBI, and what the RBI writes is final.

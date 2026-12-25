@@ -1,6 +1,6 @@
 # A18 · "The Price List: Penalties under the Three Acts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/8/8.5/8.5; r2 Gemini 5 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9.5 / 9; their points mended
 - Syllabus: A4.11 — Penalties for offences.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Kundadri Commercial Bank, Koppa (Ambika, Sudhakar).
@@ -104,7 +104,7 @@ N027 · And if a court takes a fine, it can give part of it to somebody who gave
 N028 · And who counts as guilty, if a company did it? Whoever was in charge. And also a director who agreed, looked away, or was grossly careless.
 > 4 C: "s. 46 with companies: person IN CHARGE + consent, connivance, GROSS NEGLIGENCE"
 
-N029 · And everybody who works in a bank, from the chairman to the clerk, is a public servant for some criminal laws. So if he takes a bribe, it is treated as with a Government officer.
+N029 · And everybody who works in a bank, from the chairman to the clerk, is a public servant for some criminal laws. So if he takes a bribe, he is treated like a Government officer.
 > 4 C: "s. 46A: bank employees, chairman to clerk = PUBLIC SERVANTS (Chapter IX, Indian Penal Code, now read with the BNS)"
 
 
@@ -116,7 +116,7 @@ N030 · Two more price lists hang beside it. They look similar, but the numbers 
 N031 · First the Reserve Bank of India Act. Whoever lies here on purpose can also go to prison for three years, and he pays a fine as well.
 > 5 C: "RBI ACT, s. 58B(1): wilful FALSE statement: up to 3 YEARS + fine"
 
-N032 · Whoever doesn't bring a book pays up to one lakh, and five thousand a day. So it is much less than twenty lakh.
+N032 · Whoever doesn't show a book that the RBI asks for pays up to one lakh, and five thousand a day. So it is much less than twenty lakh.
 > 5 C: "s. 58B(2): BOOKS not produced: up to ₹1 LAKH + ₹5,000 a day"
 
 N033 · Whoever runs a finance company without being registered goes to prison for at least one year, and at most five. And he pays between one lakh and twenty-five lakh.
@@ -146,7 +146,7 @@ N037a · Which section lets the RBI punish a finance company by itself? And whic
 N037b · Fifty-eight G, and fifty-eight E.
 > 5 C: "s. 58G · s. 58E"
 
-N038 · And the third list belongs to the deposit insurance. If a bank doesn't send its papers there, the D-I-C-G-C takes one and a half lakh, and seven and a half thousand a day.
+N038 · And the third list belongs to the deposit insurance. If a bank doesn't send its returns there, the D-I-C-G-C takes one and a half lakh, and seven and a half thousand a day.
 > 5 C: "DICGC ACT, s. 47: returns or books not given: ₹1,50,000 + ₹7,500 a DAY · pay in 14 days"
 
 N039 · And this sum grows by itself, by ten per cent every three years.
@@ -173,7 +173,7 @@ N044 · Now a case for five marks, from Koppa in the coffee hills. In the Kundad
 N045 · And the RBI has found something else. The bank broke a direction about gold loans, it was about seventy lakh, and it went on for ten days. Ambika is the law officer.
 > 6 C: "Direction on gold loans broken: amount ₹70 lakh, 10 days · Ambika, law officer"
 
-N046 · Question one. What is the highest price for Sudhakar?
+N046 · Question one. What is the highest punishment for Sudhakar?
 > 6 C: "1. Knowingly false balance sheet → ?" · H: 7 s
 
 N047 · Three years, or one crore, or both.

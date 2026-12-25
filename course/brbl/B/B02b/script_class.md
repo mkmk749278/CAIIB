@@ -23,7 +23,7 @@ N003 · What do you do? Take it, send him away, call the police, close the accou
 
 ## Four kinds that need more
 
-N004 · For some transactions, an ordinary look isn't enough. The Act calls them specified transactions. Section twelve double A.
+N004 · For some transactions, an ordinary look isn't enough. The money laundering Act calls them specified transactions, in section twelve double A.
 > 2 C: "s. 12AA: SPECIFIED TRANSACTION → ENHANCED DUE DILIGENCE (EDD)"
 
 N005 · There are four kinds. Cash, paid in or taken out, above a certain sum. Foreign currency above a certain sum.
@@ -56,7 +56,7 @@ N012 · First, it looks once more at who he is. Then behind him. Who owns the fi
 N013 · Third, it writes down what the whole thing is for, and what the two sides have to do with each other.
 > 3 C: "3 RECORD the PURPOSE and the intended RELATIONSHIP between the parties"
 
-N014 · And if he doesn't play along? Then it is short. The bank shall not allow the transaction.
+N014 · And if he doesn't play along? Then the rule is short. The bank shall not allow the transaction.
 > 3 C: "Client fails → the bank SHALL NOT ALLOW the transaction"
 
 N015 · And if he does answer, but it still smells? Then you look more closely in future.
@@ -83,7 +83,7 @@ N020 · Five thousand isn't a specified transaction. You don't close the account
 N021 · He decides whether it is a suspicious transaction and sends a report to F-I-U. S-T-R. And how quickly? Promptly. The old seven working days are gone since October twenty twenty-three.
 > 4 C: "SUSPICIOUS TRANSACTION REPORT (STR): PROMPTLY · ✗ '7 working days' (removed 17 Oct 2023)"
 
-N022 · And now the finest rule. Nobody tells the customer. Not with a word, and not with a face. Tipping off is forbidden.
+N022 · And now the strictest rule. Nobody tells the customer. Not with a word, and not with a face. Tipping off is forbidden.
 > 4 C: "✗ TIPPING OFF: never tell the customer about an STR"
 
 N023 · And therefore you also mustn't block his account only because a report was sent. For if his card suddenly doesn't work, he knows everything.
@@ -125,7 +125,7 @@ N033 · The bank. It has its own seven days to decide.
 
 ## The small book beside the Act
 
-N034 · Yusuf lays a second book beside the first. The Act says that you must. The rules say how.
+N034 · Yusuf lays a second book beside the first. The Act says that you must. The Rules on keeping records say how.
 > 6 C: "PML (MAINTENANCE OF RECORDS) RULES, 2005"
 
 N035 · In force since the same day as the Act, the first of July two thousand and five. And who made them? The Central Government, in consultation with the RBI. Not the RBI alone.
@@ -197,7 +197,7 @@ N054 · Five years from the date of the transaction.
 
 ## Six sweets
 
-N055 · Nobody has touched the box of sweets. Six pieces are in it.
+N055 · Nobody has touched the box of sweets. Six pieces are in it, one for each quick question.
 > 9 S: a box with six sweets
 
 N056 · One. Which section demands the enhanced check?

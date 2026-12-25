@@ -1,6 +1,6 @@
-# D09b · "Whose Sacks Burnt?" · CLASS EDITION (r1, with cue sheet)
+# D09b · "Whose Sacks Burnt?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 9 / 9 / 9 / 9 · Gemini 1 r2: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: D7.4, D7.5 — sale and agreement to sell, passing of property, risk, transfer of title by non-owners.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Kavya, 16 (she); see `story_D.md` and `D_status.md`.
@@ -15,7 +15,7 @@
 N001 · Your sacks, says the trader on the telephone. Bad luck. Twenty sacks at nine thousand. One lakh eighty thousand rupees, and smoke.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
-N002 · But they were still standing at your place. cries Kavya.
+N002 · But they were still in your godown, cries Kavya.
 > 1 S: a burnt shed at a market, a telephone receiver held in the air
 
 N003 · Both of them believe they're right. And it hangs on one single question, that doesn't ask where the sacks were standing. It asks, whose were they in that minute?
@@ -138,7 +138,7 @@ N039 · No. You know that. He's a bailee.
 
 ## Two contracts, side by side
 
-N040 · What can the seller demand if the buyer won't pay? If it's already the buyer's, then the price. If it isn't yet, he's only got the damage.
+N040 · What can the seller demand if the buyer won't pay? If it's already the buyer's, then the price. If it isn't yet, he can only ask for damages.
 > 5 C: "buyer refuses: SALE → sue for the PRICE ( 55 ) · AGREEMENT TO SELL → DAMAGES ( 56 )"
 
 N041 · There's one exception. They've agreed, you'll pay on the tenth, whatever happens. Can he sue for the price before he hands over?
@@ -180,7 +180,7 @@ N051 · And there are exceptions here, just as there were in the pledge. The dea
 N052 · Next. Raghu sells his old pump to Kavya's father. It stays with him till Sunday. On Saturday somebody else comes and pays more, and takes it along, and knows nothing. Whose is it?
 > 6 C: "sold to A, but SELLER still has it · sells again to B, who's honest and TAKES it → whose?" · H: 6 s
 
-N053 · It's the second one's. The first one has to turn to Raghu.
+N053 · It's the second one's. The first buyer has to ask Raghu for damages.
 > 6 C: "B's · seller in POSSESSION ( section 30 ( 1 ) )"
 
 N054 · What does Kavya's father learn from that?
@@ -225,7 +225,7 @@ N065 · Four. He refuses to pay. What does she sue for?
 N066 · For the price.
 > 7 C: "the PRICE"
 
-N067 · Five. Another time. She sells the same one again to an honest man, who takes it away at once. Whose are they now?
+N067 · Five. Another time. She sells the same thing again to an honest buyer, who takes it away at once. Whose is it now?
 > 7 C: "Q5. whose now?" · H: 4 s
 
 N068 · The second one's.
@@ -273,7 +273,7 @@ N080 · It's his.
 
 ## The trader sighs
 
-N081 · All right, says the trader. They were still mine. You've got a clever family. Tell me when a sack passes to you in the five cases, and who bears the fire.
+N081 · All right, says the trader. They were still mine. You've got a clever family. Tell me when the ownership of a sack passes to you in the five cases, and who bears the loss by the fire.
 > 9 C: "5 RULES: ready? unfinished? to weigh? unpicked? on approval? · RISK?" · H: 22 s
 
 N082 · Ready, at once. Unfinished or to be weighed, when it's done and I know it. Unpicked, when it's set apart. On approval, when I say yes, or keep it. And the fire's borne by the owner.

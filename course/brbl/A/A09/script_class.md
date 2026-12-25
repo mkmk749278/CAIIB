@@ -1,6 +1,6 @@
 # A09 · "The Tin Box: Who May Take Deposits, and What Happens to the Forgotten Ones" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7.5/8/8; r2 Gemini 5 8.5/8.5/9.5/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · fresh listener r2 8.5 / 8.5 / 9.5 / 9, fixes applied
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 8.5 / 8.5 / 9.5 / 9 · Gemini 1 r3: 8.5 / 8 / 9.5 / 9; their points mended
 - Syllabus: A3.1, A3.2 — RBI's power to give directions; acceptance of deposits.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), and Seethamma with her tin box; see `story_A.md`. Case: Hagari Commercial Bank, Ballari (Manjula, Rafiq).
@@ -23,7 +23,7 @@ N003 · A clever woman. That is the question for today. Who may take money from 
 
 ## The man beside the temple
 
-N004 · He is one single man with a shop. He is no company, he is just himself. And his main business is to take money and lend it. For such people, the RBI Act has a strict rule. They may not take deposits from the public. Section forty-five S.
+N004 · He is one single man with a shop. He is not a company, he is one person. And his main business is to take money and lend it. For such people, the RBI Act has a strict rule. They may not take deposits from the public. Section forty-five S.
 > 2 C: "s. 45S, RBI Act: UNINCORPORATED bodies (individual, firm, association) in financial business must NOT take deposits from the public"
 
 N005 · From his own relatives he may borrow, and from a bank. But not from Seethamma's sister. For that he can go to prison for up to two years, and pay a fine up to twice the money that he took.
@@ -71,7 +71,7 @@ N017 · Three customers. One puts a sealed box with papers into our strong room,
 N018 · A bailee, a creditor, and a debtor.
 > 3 C: "Bailee · creditor · debtor"
 
-N019 · How does such a relationship end? If the customer dies, if he is insolvent, or if he loses his mind and it is proved. If the bank itself is closed, or a company is dissolved. And of course if both agree, and he closes the account.
+N019 · How does such a relationship end? If the customer dies, if he is insolvent, or if it is proved that he is of unsound mind. If the bank itself is closed, or a company is dissolved. And of course if both agree, and he closes the account.
 > 3 C: "ENDS: death (company: dissolution) · insolvency · proved insanity · winding up of the bank · closing the account"
 
 N020 · But now a paper comes from a court. This man has debts, do not pay him his money. A garnishee order. Is it over between him and the bank? No. The money is only frozen. They put this among the options because it looks so dangerous.
@@ -80,10 +80,10 @@ N020 · But now a paper comes from a court. This man has debts, do not pay him h
 N021 · The tax office can freeze an account as well, and it goes further. The court takes what is in the account today. The tax office takes that, and also what comes in tomorrow.
 > 3 C: "Garnishee: balance TODAY · Income-tax attachment: today's balance AND money that comes later"
 
-N022 · In a joint account, the tax office takes it that both own the same share, until somebody proves something else. And if both papers come at the same moment, the tax comes first. If the bank still pays out, it must answer for the money itself.
+N022 · In a joint account, the tax office assumes that both own equal shares, until somebody proves something else. And if both papers come at the same moment, the tax comes first. If the bank still pays out, it must answer for the money itself.
 > 3 C: "Joint account: equal shares presumed · both orders together: INCOME TAX first · bank that ignores it = in default"
 
-N023 · On Monday the account has nine thousand rupees. A paper comes. On Thursday a salary of thirty thousand comes in. How much is caught, if the paper is from a court? And how much, if it is from the tax office? The debt is very big.
+N023 · On Monday the account has nine thousand rupees. An attachment order comes. On Thursday a salary of thirty thousand comes in. How much is caught, if the paper is from a court? And how much, if it is from the tax office? The debt is very big.
 > 3 C: "Monday ₹9,000 + order · Thursday + ₹30,000 → garnishee: ? · income tax: ?" · H: 11 s
 
 N024 · Nine thousand for the court. Thirty-nine thousand for the tax office.
@@ -269,7 +269,7 @@ N078 · He asks his own bank. And it pays, and gets it back from the fund.
 
 ## While Tarun plays
 
-N079 · Tarun hits the ball against the wall of the new bank. Five short ones, before a window breaks.
+N079 · Tarun hits the ball against the wall of the new bank. Five quick questions, before a window breaks.
 > 9 S: the ball hits the wall
 
 N080 · One. Who may ask the court for a search at the man beside the temple? Only the RBI, or the state too?
