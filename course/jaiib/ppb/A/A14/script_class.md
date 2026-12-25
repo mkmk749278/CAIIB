@@ -64,7 +64,7 @@ N013 · The rupee note in your pocket also says, I promise to pay. But the Act t
 
 > 1 C: "Bank notes, currency notes: excluded from s. 4"
 
-N014 · Which of these is a promissory note? I promise to pay Prema five thousand rupees on demand. I promise to pay Prema five thousand rupees when I marry. And, Mr Prema, I am in your debt for five thousand.
+N014 · Which of these is a promissory note? I promise to pay Prema five thousand rupees on demand. I promise to pay Prema five thousand rupees when I marry. And, Prema, I am in your debt for five thousand.
 
 > 1 C: "1. promise, on demand · 2. promise 'when I marry' · 3. 'I am in your debt' → which is a promissory note?" · H: 9 s
 

@@ -18,7 +18,7 @@ N002 · Puttaraju sells tiles. He put a whole bathroom into the house of Ravindr
 
 > 1 C: "Puttaraju · cheque Rs 1,50,000 from Ravindra · returned: insufficient funds"
 
-N003 · Everything else was right, the date, the hand, the name. You were asked, for whom does that become a crime? And how long has he before the judge? We take it day by day, because here everything hangs on the calendar.
+N003 · Everything else was right, the date, the signature, the name. You were asked, for whom does that become a crime? And how long has he before the judge? We take it day by day, because here everything hangs on the calendar.
 
 > 1 C: "Cheque bounces → crime? calendar?"
 
@@ -268,7 +268,7 @@ N061 · One month. And the last. Why can a bank usually not get back money that 
 
 > 1 C: "1 month · Memory 4: forged drawer's signature, why no recovery?" · H: 7 s
 
-N062 · Because it must know the hand of its customer.
+N062 · Because it must know the signature of its customer.
 
 > 1 C: "Bank is deemed to know it"
 
