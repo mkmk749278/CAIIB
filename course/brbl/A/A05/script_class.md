@@ -1,6 +1,6 @@
 # A05 · "The Licence: Who May Open a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/9/8.5; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 9 / 9 / 9
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9; their points mended
 - Syllabus: A2.1 — Licensing of banks, cancellation and appeal, Universal and Small Finance Banks, branches and Business Correspondents, foreign banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Kurnool, Kabini Finserve (Deepika) and Tamirabarani Commercial Bank (Sanjay).

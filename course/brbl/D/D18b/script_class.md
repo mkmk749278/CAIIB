@@ -81,10 +81,7 @@ N019 · Next year they want a new rule, meetings only on Sundays. What do they n
 N020 · A special resolution.
 > 4 C: "SPECIAL RESOLUTION ( section 14 )"
 
-N021 · And within how many days does the changed paper go to the Registrar? Careful, here it isn't thirty.
-> 4 C: "file changed articles within ? days" · H: 4 s
-
-N022 · Fifteen.
+N021 · And within how many days does the changed paper go to the Registrar? Careful, here it isn't thirty. Fifteen.
 > 4 C: "15 DAYS"
 
 N023 · Raghu crosses out the three closed doors of a private company. No limit of two hundred any more, and so on. What is it from this day on?
@@ -162,10 +159,7 @@ N044 · Priyanka, what do you open for these? Can it borrow ten lakh for biscuit
 N045 · Memorandum, articles, memorandum, articles.
 > 6 C: "MEMORANDUM · ARTICLES · MEMORANDUM · ARTICLES"
 
-N046 · A member asks for a copy of both. Within how many days must he get it?
-> 6 C: "member asks for COPIES → within ? days" · H: 4 s
-
-N047 · Seven.
+N046 · A member asks for a copy of both. Within how many days must he get it? Seven.
 > 6 C: "7 DAYS, for a fee"
 
 N048 · And if not, it costs a thousand a day, up to a lakh.

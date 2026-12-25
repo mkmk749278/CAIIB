@@ -60,10 +60,7 @@ N013 · Here the old books are really dangerous. On the first of April twenty tw
 N014 · First. Earlier only somebody who lived in India could do it. Today an Indian citizen in Dubai can as well.
 > 3 C: "1. INDIAN CITIZEN, resident or NOT ( NRI ✓ )"
 
-N015 · And for being called resident, how many days does he have to be here in the year before? It used to be a hundred eighty-two.
-> 3 C: "2. RESIDENT = ? days in the previous financial year · old 182" · H: 4 s
-
-N016 · A hundred twenty.
+N015 · And for being called resident, how many days does he have to be here in the year before? It used to be a hundred eighty-two. A hundred twenty.
 > 3 C: "120 DAYS"
 
 N017 · And third. Earlier it had to change itself when it grew. Above fifty lakh of capital, or two crore of turnover, it had to become an ordinary company. And today?

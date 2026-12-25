@@ -48,16 +48,16 @@ N010 · No. That's another road, it comes later in this module.
 
 ## Who's in, who's out
 
-N011 · Imran makes two columns. Every commercial bank is in. The regional rural banks too, and the State and Central co-operative banks. A town bank, a co-operative one, is in if it's on the RBI's schedule. And if it isn't? Then it depends on the deposits. From how much?
-> 3 C: "IN: commercial banks · RRBs · State / Central co-operative · SCHEDULED urban co-operative · NON-SCHEDULED urban: deposits ≥ ₹ ? crore" · H: 6 s
-
-N012 · Fifty crore. This one number was asked four times.
+N011 · Imran makes two columns. Every commercial bank is in. The regional rural banks too, and the State and Central co-operative banks. A town bank, a co-operative one, is in if it's on the RBI's schedule. And if it isn't? Then it depends on the deposits. From how much? Fifty crore.
 > 3 C: "≥ ₹50 CRORE deposits"
 
-N013 · For a finance company, it depends on its size, on its assets. It must take deposits, or deal with customers. And be how big?
-> 3 C: "NBFC ( deposits or customer interface ): assets ≥ ₹ ? crore" · H: 6 s
+N012 · This one number was asked four times.
+> 3 C: "≥ ₹50 CRORE deposits"
 
-N014 · A hundred crore. So fifty for the town bank, a hundred for the finance company. A finance company with eighty-five crore, in or out?
+N013 · For a finance company, it depends on its size, on its assets. It must take deposits, or deal with customers. And be how big? A hundred crore.
+> 3 C: "NBFC ( deposits or customer interface ): assets ≥ ₹100 CRORE"
+
+N014 · So fifty for the town bank, a hundred for the finance company. A finance company with eighty-five crore, in or out?
 > 3 C: "≥ ₹100 CRORE assets · NBFC with ₹85 crore → in / out?" · H: 5 s
 
 N015 · Out.
@@ -114,10 +114,10 @@ N029 · Shivappa pushes back his cap. And who's this Ombudsman? A judge? No. An 
 N030 · Three years. This came up five times.
 > 5 C: "3 YEARS at a time · Deputy too"
 
-N031 · In Hindi one says Lokpal for both, and so the examiner once mixed in the other Lokpal, the one against corruption. It sits for five years, or until what age?
-> 5 C: "The other LOKPAL ( anti-corruption, 2013 Act ): 5 years or age ?, whichever is earlier" · H: 5 s
+N031 · In Hindi one says Lokpal for both, and so the examiner once mixed in the other Lokpal, the one against corruption. It sits for five years, or until what age? Seventy.
+> 5 C: "RBI OMBUDSMAN 3 years · LOKPAL 5 years / 70"
 
-N032 · Seventy. So three for ours, and five for the other.
+N032 · So three for ours, and five for the other.
 > 5 C: "RBI OMBUDSMAN 3 years · LOKPAL 5 years / 70"
 
 N033 · And do I have to travel to Bengaluru? No. It's all the same where you live. One country, one Ombudsman.
@@ -153,19 +153,16 @@ N041 · No. He can only reject it.
 
 ## The calendar on the desk
 
-N042 · Savitri lays a calendar down. When did you write to us? On the first of the month. Then you still have to wait a little. First the bank gets its chance. How many days?
-> 7 C: "Complain to the bank first → wait ? days" · H: 5 s
+N042 · Savitri lays a calendar down. When did you write to us? On the first of the month. Then you still have to wait a little. First the bank gets its chance. How many days? Thirty.
+> 7 C: "Complain to the bank first → wait 30 DAYS"
 
-N043 · Thirty. Only then does the way to the RBI open. In one paper, the thirty days were pinned on the Lok Adalat, the people's court. Is that right?
+N043 · Only then does the way to the RBI open. In one paper, the thirty days were pinned on the Lok Adalat, the people's court. Is that right?
 > 7 C: "'30 days for a complaint to the LOK ADALAT' → right?" · H: 5 s
 
 N044 · No. The Lok Adalat has no such rule. Thirty days, that's ours.
 > 7 C: "✗ · 30 DAYS = Ombudsman scheme"
 
-N045 · And how long does the way stay open then? In the old scheme it was a whole year. Now?
-> 7 C: "After that, file within: 1 year ( old ) → ? days" · H: 6 s
-
-N046 · Ninety days.
+N045 · And how long does the way stay open then? In the old scheme it was a whole year. Now? Ninety days.
 > 7 C: "90 DAYS"
 
 N047 · If the bank never answers, how many days is it altogether, from the first letter to the last day?
@@ -174,10 +171,10 @@ N047 · If the bank never answers, how many days is it altogether, from the firs
 N048 · One hundred twenty.
 > 7 B: "30 + 90 = 120 DAYS"
 
-N049 · Now it's the bank's turn. The Ombudsman asks us for our side, in writing. How many days do we get?
-> 7 C: "The bank's written reply within ? days" · H: 5 s
+N049 · Now it's the bank's turn. The Ombudsman asks us for our side, in writing. How many days do we get? Fifteen.
+> 7 C: "The bank's written reply within 15 DAYS"
 
-N050 · Fifteen. And if we say nothing, he decides without us. Ex parte, that's what the lawyers call it. May we appeal then?
+N050 · And if we say nothing, he decides without us. Ex parte, that's what the lawyers call it. May we appeal then?
 > 7 C: "15 DAYS · silent → decision EX PARTE · may the bank appeal?" · H: 6 s
 
 N051 · No. Whoever doesn't answer has had his chance. Imran makes a big circle round the fifteen.
@@ -186,10 +183,10 @@ N051 · No. Whoever doesn't answer has had his chance. Imran makes a big circle 
 
 ## Thirty and three
 
-N052 · Last, the money. How big may the quarrel be? It's all the same. Even ten crore. But what the Ombudsman may give as compensation has a lid. For a loss which came from it, thirty lakh. What was it in the old scheme?
-> 8 C: "DISPUTE: no limit · compensation for LOSS up to ₹30 LAKH · old = ?" · H: 6 s
+N052 · Last, the money. How big may the quarrel be? It's all the same. Even ten crore. But what the Ombudsman may give as compensation has a lid. For a loss which came from it, thirty lakh. What was it in the old scheme? Twenty lakh.
+> 8 C: "DISPUTE: no limit · compensation for LOSS up to ₹30 LAKH · old scheme 20 lakh"
 
-N053 · Twenty lakh. And for lost time, for trouble and grief, there's a second lid. Once it was one lakh. And today, is it two, three or five?
+N053 · And for lost time, for trouble and grief, there's a second lid. Once it was one lakh. And today, is it two, three or five?
 > 8 C: "HARASSMENT, time, expenses: old ₹1 lakh → now ₹ ? lakh" · H: 6 s
 
 N054 · Three lakh. Thirty and three.

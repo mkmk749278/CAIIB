@@ -54,10 +54,7 @@ N011 · No.
 N012 · Mr. Sadashiva counts out more. A director sits in a meeting and votes on a contract with his own brother, and says nothing about it.
 > 3 C: "hides his INTEREST in a contract, or votes on it → office VACANT"
 
-N013 · A director's sentenced to prison. From how many months on is his chair gone?
-> 3 C: "sentenced to prison for ? months or more → office VACANT" · H: 4 s
-
-N014 · Six.
+N013 · A director's sentenced to prison. From how many months on is his chair gone? Six.
 > 3 C: "6 MONTHS"
 
 N015 · He appeals against it. At once gone, or does he have some time?
@@ -78,10 +75,7 @@ N018 · Then this chair's gone, too.
 N019 · Some people can't be appointed at all. You know a few. Of unsound mind. An insolvent who isn't discharged yet.
 > 4 C: "DISQUALIFIED ( section 164 ): UNSOUND mind · undischarged INSOLVENT"
 
-N020 · One was in prison for six months or more. For how many years after that is he shut out?
-> 4 C: "prison 6 MONTHS or more → barred for ? years after it" · H: 4 s
-
-N021 · Five.
+N020 · One was in prison for six months or more. For how many years after that is he shut out? Five.
 > 4 C: "5 YEARS"
 
 N022 · And if it was seven years of prison, or longer?
@@ -126,10 +120,7 @@ N033 · Only if the articles ask for it.
 
 ## How many chairs at once?
 
-N034 · Mrs. Fernandes is popular. Eighteen companies have asked her already. How many may she take, at the most?
-> 6 C: "one person: director in at most ? companies" · H: 4 s
-
-N035 · Twenty.
+N034 · Mrs. Fernandes is popular. Eighteen companies have asked her already. How many may she take, at the most? Twenty.
 > 6 C: "20 ( section 165 )"
 
 N036 · And of these how many public ones?

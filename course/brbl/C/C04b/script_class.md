@@ -21,10 +21,10 @@ N002 · What happens now? Will they be scolded, or judged? Today we're inside. A
 
 ## First talk, then judge
 
-N003 · How many days does the council have, from the day on which Rukmini's letter came?
-> 2 C: "Council must decide within ? days of the reference" · H: 5 s
+N003 · How many days does the council have, from the day on which Rukmini's letter came? Ninety.
+> 2 C: "90 DAYS · the new s. 18 is passed, NOT in force"
 
-N004 · Ninety. Now a new version of this section has been passed by Parliament. But it isn't in force yet. So for you it stays at ninety days for the whole matter.
+N004 · Now a new version of this section has been passed by Parliament. But it isn't in force yet. So for you it stays at ninety days for the whole matter.
 > 2 C: "90 DAYS · the new s. 18 is passed, NOT in force"
 
 N005 · The council has two hats. With the first one, it only tries to bring the two together. With the second it decides. Which hat comes first?
@@ -78,10 +78,10 @@ N018 · No. Once it was like that. Since twenty fifteen he has to ask for a stay
 N019 · Shivappa's books are audited every year. So he has to print in them what he owes to small suppliers. The sum, and the interest with it. And if he hides it? Today, the first time, there's something quite mild. What?
 > 4 C: "Hides dues to small suppliers in the accounts, FIRST time, since 15 October 2026 → ?" · H: 6 s
 
-N020 · A warning. The old law wanted at least ten thousand rupees at once, as a fine. The second time, it costs money. From ten thousand up to?
-> 4 C: "1st: WARNING · 2nd: PENALTY ₹10,000 to ₹ ?" · H: 5 s
+N020 · A warning. The old law wanted at least ten thousand rupees at once, as a fine. The second time, it costs money. From ten thousand up to? Fifty thousand.
+> 4 C: "₹50,000 · 3rd and later: FINE ₹50,000 to ₹1 LAKH, in COURT"
 
-N021 · Fifty thousand. And from the third time on, from fifty thousand up to one lakh, and only this one goes to a court.
+N021 · And from the third time on, from fifty thousand up to one lakh, and only this one goes to a court.
 > 4 C: "₹50,000 · 3rd and later: FINE ₹50,000 to ₹1 LAKH, in COURT"
 
 N022 · And whoever gives wrong information, or gives none? First a warning too. Then from one thousand up to fifty thousand.

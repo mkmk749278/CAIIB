@@ -1,6 +1,6 @@
 # A19 · "The Blue Sign Across the Road: State Bank of India" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8.5/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r1 clarity 8.5, flow 9, exam 9; every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r1: 8.5 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9; their points mended
 - Syllabus: A5.1 — State Bank of India.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Tarun, Seethamma); see `story_A.md`. Case: Netrani Commercial Bank, Shirali (Kaumudi, Achyuta).

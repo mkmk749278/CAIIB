@@ -39,7 +39,7 @@ N008 · Only through the small one.
 
 ## Three who may
 
-N009 · Who may knock? There are three. One lent money. One supplied something. And the third one?
+N009 · Who may knock? There are three. The financial creditor, who lent money. The operational creditor, who supplied something. And the third one?
 > 3 C: "Who may start: FINANCIAL CREDITOR · OPERATIONAL CREDITOR · ?" · H: 5 s
 
 N010 · The firm itself, the corporate debtor. In the paper it was, all of the above.
@@ -57,7 +57,7 @@ N012 · No.
 N013 · The bank has the easiest time. Does it have to send a letter first, and wait?
 > 4 C: "FINANCIAL CREDITOR → demand notice first?" · H: 5 s
 
-N014 · No. It goes straight to the tribunal. It brings two things along. The first one's from the third tree. From whom?
+N014 · No. It goes straight to the tribunal. It brings two things along. The first one's a proof that the firm hasn't paid, from the third of our four trees, where such records are kept. From whom?
 > 4 C: "✗ · brings: 1 proof of default from the ?" · H: 5 s
 
 N015 · From the information utility, or another proof. And second, the name of somebody who's to run the firm for now.
@@ -75,7 +75,7 @@ N019 · And now the first new thing of twenty twenty-six. The firm says, yes, I 
 N020 · It must admit it. Other reasons don't count any more.
 > 4 C: "MUST ADMIT · Vidarbha Industries ( 2022 ) reversed"
 
-N021 · And the people with the unfinished flats? They sit at the first table as well. But not one alone. There must be a hundred together, or ten per cent of all of them, whichever's less. In a project with fifteen hundred buyers, a hundred twenty come together. Is that enough?
+N021 · And the people with the unfinished flats? They count as financial creditors too. But not one alone. There must be a hundred together, or ten per cent of all of them, whichever's less. In a project with fifteen hundred buyers, a hundred twenty come together. Is that enough?
 > 4 C: "HOME BUYERS: 100 or 10%, whichever is LESS · 1,500 buyers, 120 come → ?" · H: 11 s
 
 N023 · Yes. Ten per cent would be a hundred fifty, a hundred's less. So a hundred is enough.

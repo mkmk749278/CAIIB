@@ -1,6 +1,6 @@
 # A17 · "One Boss, Three Officers: Leadership" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · listener r1 8 / 9 / 9 / 9, all fixes applied
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A5.4 — Leadership.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Shilpa, Desai, Akash, Ketan, Harsha); see `story_A.md`. Case: Kemmangundi Commercial Bank, Tarikere (Girish, Nandini).

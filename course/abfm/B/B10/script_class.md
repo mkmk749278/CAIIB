@@ -1,6 +1,6 @@
 # B10 · "Seventeen Per Cent for Whom? Social Cost Benefit Analysis" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8/8.5/9/8.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r1: 8 / 8.5 / 9 / 8.5 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: B3.10 — Social cost benefit analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Avalabetta Stone Works, Gauribidanur (Rohini, Elias).
@@ -108,14 +108,14 @@ N027 · Third, what does it do for savings and investment? A rupee that is saved
 N028 · Fourth, who gets it? A rupee for a poor district may count more than one for a rich one.
 > 5 C: "4 INCOME DISTRIBUTION"
 
-N029 · And fifth, is the thing itself good or bad? Medicine counts for more, cigarettes for less.
+N029 · And fifth, merit and demerit goods. Is the thing itself good or bad? Medicine counts for more, cigarettes for less.
 > 5 C: "5 MERIT goods (+) and DEMERIT goods (−)"
 
-N030 · Five rungs in order. Which one comes last?
-> 5 C: "Market profit → shadow prices → savings → distribution → ?" · H: 5 s
+N030 · Five rungs in order. Market profit, shadow prices, saving. Which two come after that?
+> 5 C: "Market profit → shadow prices → savings → ? → ?" · H: 5 s
 
-N031 · Merit and demerit goods.
-> 5 C: "MERIT and DEMERIT goods"
+N031 · Who gets it, that's income distribution. And then merit and demerit goods.
+> 5 C: "INCOME DISTRIBUTION → MERIT and DEMERIT goods"
 
 
 ## Two men from Oxford

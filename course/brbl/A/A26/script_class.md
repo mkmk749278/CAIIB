@@ -86,7 +86,7 @@ N022 · M-C-L-R, base rate, external benchmark, prime lending rate. In which ord
 N023 · Prime lending rate, base rate, M-C-L-R, external benchmark.
 > 3 C: "BPLR → Base Rate → MCLR → EBLR"
 
-N024 · Three names more, from later. In twenty eleven a commission was to rewrite all the financial laws. Its chairman was Justice Srikrishna. That was asked.
+N024 · Three more names, from later. In twenty eleven a commission was to rewrite all the financial laws. Its chairman was Justice Srikrishna. That was asked.
 > 3 C: "FSLRC (Financial Sector Legislative Reforms Commission), 24 March 2011: JUSTICE B. N. SRIKRISHNA"
 
 N025 · In twenty fifteen there was a plan for the public sector banks, with the name of the rainbow. Indradhanush. Seven colours, seven letters from A to G.
@@ -128,7 +128,7 @@ N035 · Those from outside come for four years, and only once. They must be unde
 N036 · Who suggests them? A search committee under the Cabinet Secretary. In the options you'll see the Finance Minister. He isn't the one.
 > 4 C: "SEARCH COMMITTEE: chair CABINET SECRETARY (✗ Finance Minister)"
 
-N037 · They must meet at least four times a year. Four of the six must be there. And if it stands three to three, the Governor has a second vote, the casting vote.
+N037 · They must meet at least four times a year. Four of the six must be there. And if the vote is tied three to three, the Governor has a second vote, the casting vote.
 > 4 C: "At least 4 MEETINGS a year · QUORUM 4 · tie: Governor has a CASTING VOTE"
 
 N038 · What they said comes out in writing on the fourteenth day. And every six months a report on prices.
@@ -203,7 +203,7 @@ N058 · And the fourth step was the new law, FEMA. Now with the word management 
 N059 · And jail? A mistake with dollars is now a civil matter. You pay. At most three times the sum. If you can't say the sum, two lakh. And for each day that it goes on, five thousand.
 > 6 C: "FEMA s. 13: CIVIL penalty: up to 3 × the sum · if not quantifiable ₹2 lakh · + ₹5,000 per day"
 
-N060 · Two committees have worked on whether capital may flow freely as well. Both reports are called Tarapore. And the answer until today is, step by step, not entirely.
+N060 · Two committees have worked on whether capital may flow freely as well. Both reports are called Tarapore. And the answer even today is, step by step, not entirely.
 > 6 C: "TARAPORE Committees I, II: CAPITAL ACCOUNT: step by step, NOT fully convertible"
 
 N061 · You need permission to deal in dollars. From whom, the RBI or SEBI?

@@ -23,6 +23,6 @@ every word compared with the raw take (whisper large-v3 on both). The enhancer h
 
 - Final takes: Drive `BFM/<ID>/voice_enhanced/part_N.wav`; the first enhanced versions in `_unspliced/`. Stage audio in `BFM/<ID>/stage/`: AR 28:34 with 30 pauses,
   B01 45:00 with 69 pauses.
-- **Bug found:** `script_holds` missed every pause when a blank line stands between a spoken line and its cue (AR, BR, CR, DR and 91 ABM classes). Fixed; no published class was hit.
+- **Bug found:** `script_holds` missed every pause when a blank line stands between a spoken line and its cue (AR, BR, CR, DR , 89 ABM classes, 6 of ABFM and 6 of BRBL). Fixed; no published class was hit.
   Always compare the number of holds that `stage_audio.py` prints with the number of `H:` in the script.
 - **Kaggle:** after a "too many requests" answer leave it completely quiet for an hour, then ask once and save the reply to a file. Asking every few minutes kept the block alive all morning.

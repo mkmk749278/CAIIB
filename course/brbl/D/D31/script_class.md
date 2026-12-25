@@ -54,10 +54,7 @@ N012 · And even then not at once. Either a written notice, and then how long a 
 N013 · Three months.
 > 2 C: "3 MONTHS"
 
-N014 · Or he's owed interest, for three months, of at least how much? The sum's from eighteen eighty-two.
-> 2 C: "or INTEREST of at least ₹ ? unpaid for 3 MONTHS" · H: 4 s
-
-N015 · Five hundred rupees.
+N014 · Or he's owed interest, for three months, of at least how much? The sum's from eighteen eighty-two. Five hundred rupees.
 > 2 C: "₹500"
 
 N016 · Your bank has another way without the court, a stronger one. You know it from Module C. Which Act?
@@ -186,16 +183,10 @@ N051 · There's a protection like this only for farmers, and against ordinary de
 
 ## The clock
 
-N052 · And now the clock. The bank wants the property sold. How many years does it have for the suit?
-> 8 C: "suit for SALE on a mortgage: within ? YEARS" · H: 4 s
-
-N053 · Twelve.
+N052 · And now the clock. The bank wants the property sold. How many years does it have for the suit? Twelve.
 > 8 C: "12 YEARS"
 
-N054 · And for a foreclosure?
-> 8 C: "suit for FORECLOSURE: within ? YEARS" · H: 4 s
-
-N055 · Thirty.
+N054 · And for a foreclosure? Thirty.
 > 8 C: "30 YEARS"
 
 N056 · And how long can the debtor get his land back?

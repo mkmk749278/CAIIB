@@ -89,10 +89,10 @@ N022 · There's a small ghost here. Twice, people were asked about section seven
 
 ## Inland or foreign
 
-N023 · One bill is written in Udupi, on somebody in Udupi, payable in Udupi. Clearly inland. But when does it become a foreign one?
+N023 · One bill is written in Udupi, on somebody in Udupi, payable in Udupi. Clearly inland. But when does a bill stay inland?
 > 5 C: "INLAND INSTRUMENT (s. 11): drawn in INDIA and ..."
 
-N024 · It must be written in India. That first. And then it's enough if one of two is true. Payable in India, or on somebody who lives in India.
+N024 · It must be written in India. That first. And then it's enough if one of two is true. Payable in India, or on somebody who lives in India. Everything else is foreign.
 > 5 C: "... PAYABLE in India OR drawn on a person RESIDENT in India · all others: FOREIGN (s. 12)"
 
 N025 · Written in Malpe, on a buyer in Muscat, payable in Mumbai. Inland or foreign?
@@ -119,13 +119,13 @@ N030 · This signature is called an indorsement. And whoever dies after signing,
 N031 · And now the small French word. A bill has gone through seven hands, and each has signed on the back. The back is full. What does the eighth do?
 > 6 S: a bill with its back full of signatures
 
-N032 · He glues on a strip of paper and signs there. This strip is called an allonge.
+N032 · He glues on a strip of paper and signs there. This strip is called an allonge, and it was asked nine times.
 > 6 C: "ALLONGE (s. 15): a slip ANNEXED to the instrument for further INDORSEMENTS"
 
-N033 · Nine times, only this question. An allonge is what?
-> 6 C: "ALLONGE = ?" · H: 6 s
+N033 · The bill has seven signatures and an allonge. Is a signature on the strip worth less than one on the back?
+> 6 C: "signature on the ALLONGE worth less?" · H: 5 s
 
-N034 · A piece of paper that is attached to the instrument, for more indorsements.
+N034 · No. The strip is a part of the bill.
 > 6 C: "Extra paper attached, when there is no space for INDORSEMENTS"
 
 
@@ -209,8 +209,8 @@ N057 · Question three. The handbag is stolen. The thief brings the bill to a sh
 N058 · The shopkeeper, who holds it now.
 > 9 C: "The HOLDER"
 
-N059 · Question four. In words it says one lakh, in figures ten thousand. Harish asks, which counts?
-> 9 C: "4. Words ₹1 lakh · figures 10,000?" · H: 4 s
+N059 · Question four. In words it says one lakh, in figures ten thousand. Which one counts?
+> 9 C: "4. Words ₹1 lakh · figures 10,000?" · H: 5 s
 
 N060 · One lakh.
 > 9 C: "WORDS: ₹1 lakh"

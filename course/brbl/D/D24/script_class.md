@@ -135,10 +135,7 @@ N035 · He's going to be a director in three companies. How many numbers does he
 N036 · One. For life. A second one's punished.
 > 6 C: "1, for LIFE · a second one = penalty"
 
-N037 · His yes goes to the company, on Form DIR-two. And then to the Registrar, within how many days?
-> 6 C: "CONSENT: form DIR-2 to the COMPANY → REGISTRAR ( DIR-12 ) within ? days" · H: 4 s
-
-N038 · Thirty.
+N037 · His yes goes to the company, on Form DIR-two. And then to the Registrar, within how many days? Thirty.
 > 6 C: "30 DAYS"
 
 
@@ -201,22 +198,16 @@ N056 · No. Whoever was ever insolvent can't.
 
 ## In your own bank
 
-N057 · In a private bank there are stricter clocks. The chief, together with all his terms, at the most how long?
-> 8 C: "PRIVATE BANK, MD and CEO: at most ? years in all" · H: 4 s
-
-N058 · Fifteen years.
+N057 · In a private bank there are stricter clocks. The chief, together with all his terms, at the most how long? Fifteen years.
 > 8 C: "15 YEARS"
 
-N059 · And if he owns a large part of the bank himself?
-> 8 C: "MD is also PROMOTER or major shareholder → ? years" · H: 4 s
-
-N060 · Twelve. The RBI can make it longer.
+N059 · And if he owns a large part of the bank himself? Twelve.
 > 8 C: "12 YEARS · RBI may allow up to 15"
 
-N061 · Then he has to stay away for three years. And at the latest he goes at what age?
-> 8 C: "then 3 YEARS away · upper AGE = ?" · H: 4 s
+N060 · The RBI can make it longer.
+> 8 C: "12 YEARS · RBI may allow up to 15"
 
-N062 · Seventy.
+N061 · Then he has to stay away for three years. And at the latest he goes at what age? Seventy.
 > 8 C: "70"
 
 

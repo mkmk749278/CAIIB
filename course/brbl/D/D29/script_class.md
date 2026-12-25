@@ -51,10 +51,10 @@ N010 · A sale means, the ownership goes over for a price. Paid, promised, or ha
 N011 · Yes.
 > 3 C: "✓ part paid, part promised"
 
-N012 · And the handshake? Land from what value on needs a registered paper?
-> 3 C: "LAND worth ₹ ? or more → only by REGISTERED instrument" · H: 4 s
+N012 · And the handshake? Land from what value on needs a registered paper? A hundred rupees.
+> 3 C: "₹100"
 
-N013 · A hundred rupees. So practically always.
+N013 · So practically always.
 > 3 C: "₹100"
 
 N014 · And a paper on which it says, I'll sell you the land in June. Is she the owner then?
