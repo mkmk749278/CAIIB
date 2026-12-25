@@ -1,6 +1,6 @@
 # B17 · "Pay Me in Ninety Days" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B17 (kinds of bills, acceptance, dishonour)
+- Status: **c2 LOCKED (25 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9/9/9/9 and 8/8/8/9 (clarity, flow, exam, keep watching)
 - Syllabus: B13.1, B13.2 (bills of exchange, types of bills).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Jayaraj (makes umbrella ribs), Basamma's supplier in Hubballi. Case: Adola Commercial Bank, Mangrulpir: Seema, Mr Rathod, Nadeem, Ujwala.
@@ -50,7 +50,7 @@ N009 · Jayaraj, the factory, the steel dealer.
 
 ## When must one pay?
 
-N010 · Thimmaiah lays the bills in two heaps. On the left are those that must be paid as soon as somebody shows them.
+N010 · Thimmaiah lays the bills in two heaps. On the left are the sight bills. They must be paid as soon as somebody shows them.
 
 > 1 C: "SIGHT / DEMAND bill: payable when presented, or no time is written"
 
@@ -58,7 +58,7 @@ N011 · On the right are those with a time. Thirty days, sixty, ninety. These ar
 
 > 1 C: "USANCE / TIME bill: payable after a fixed future period"
 
-N012 · And you know the present of the law, three days of grace. But only for the right heap.
+N012 · And you know the gift of the law, three days of grace. But only for the right heap.
 
 > 1 C: "3 DAYS OF GRACE (s. 22): only for usance bills · sight bills: none"
 
@@ -66,7 +66,7 @@ N013 · Now look closely at two of them. One says, ninety days after date. The o
 
 > 1 C: ""after DATE" · "after SIGHT""
 
-N014 · After date, we count from the day on the paper. After sight, we count from the day on which the factory has accepted it.
+N014 · After date, we count from the day on the paper. After sight, we count from the day on which the factory has seen and accepted it.
 
 > 1 C: "After date: from the date of the bill · after sight: from ACCEPTANCE"
 
@@ -96,7 +96,7 @@ N020 · May the factory think about it first? Yes, for forty-eight hours, and ho
 
 > 1 C: "Time to consider: 48 HOURS, without public holidays (s. 63)"
 
-N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Then all who signed before and did not agree are free. So he should not be too kind.
+N021 · And what if Jayaraj is kind and gives them a whole week, and asks nobody? Then everybody who signed the bill before, and did not agree to this, is free. He need not pay any more. So he should not be too kind.
 
 > 1 C: "More than 48 hours without consent → earlier parties who did not agree are DISCHARGED (s. 83)"
 
@@ -114,7 +114,7 @@ N024 · On the counter lies a bill all alone. No invoice, no paper of the railwa
 
 > 1 C: "CLEAN BILL: no trade or transport documents with it"
 
-N025 · Another one has a whole tail. The invoice, and the receipt of the lorry or the train. That is a documentary bill.
+N025 · Another one has a whole tail. The invoice, and the receipt of the lorry or the train, or the bill of lading of a ship. That is a documentary bill.
 
 > 1 C: "DOCUMENTARY BILL: with documents of title / transport documents"
 
@@ -156,7 +156,7 @@ N034 · And he can make a full certificate of it, a protest. For an inland bill 
 
 > 1 C: "PROTEST: inland bill optional · FOREIGN bill MUST be protested if the law of the place where it was drawn requires it (s. 104)"
 
-N035 · And the interest, if the bill is late and no rate is written on it? Eighteen per cent.
+N035 · One more rule for an unpaid bill. If no rate of interest is written on it, the law takes eighteen per cent a year.
 
 > 1 C: "No rate written: 18 % a year from the due date (s. 80)"
 

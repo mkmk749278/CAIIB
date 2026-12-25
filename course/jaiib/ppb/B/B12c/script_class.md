@@ -1,6 +1,6 @@
 # B12c · "Sixty Days on a Shop Door" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B12 (Debts Recovery Tribunal, SARFAESI Act)
+- Status: **c2 LOCKED (25 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9/9/9/9 and 8/9/8/9 (clarity, flow, exam, keep watching)
 - Syllabus: B8.1, B8.2 (DRT, SARFAESI Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Proof: DRT Presiding Officer, five years or age 70: Tribunal Reforms Act 2026 s. 17(1)(a), quoted in the Department of Financial Services corrigendum of 10 Oct 2026 (F. No. 07/09/2026-DRT), read on 25 Dec 2026.
@@ -45,7 +45,7 @@ N008 · The letter is a demand notice, Section thirteen, sub-section two. It say
 
 > 1 C: "DEMAND NOTICE, s. 13(2): 60 DAYS to pay in full"
 
-N009 · Sixty. The exam puts thirty, forty-five and ninety beside it. We will see where those numbers belong.
+N009 · Sixty. The exam puts thirty and forty-five beside it. In a moment we will see where those two belong.
 
 > 1 C: "Options 30 · 45 · 90 ✗"
 
@@ -53,240 +53,244 @@ N010 · And on the sixty-first day? Then we may act, sub-section four. We take t
 
 > 1 C: "s. 13(4): take POSSESSION · SELL or LEASE · take over MANAGEMENT · appoint a manager"
 
-N011 · The notice was given to a man on the first of March. On the tenth of April the bank wants to lock his shop. May it?
+N011 · And if several banks have lent to him together? Then one of them alone cannot start. Those who hold at least sixty per cent of the money must agree.
+
+> 1 C: "CONSORTIUM: lenders with at least 60 % of the amount outstanding must agree (s. 13(9))"
+
+N012 · The notice was given to a man on the first of March. On the tenth of April the bank wants to lock his shop. May it?
 
 > 1 C: "Notice 1 March · lock on 10 April?" · H: 6 s
 
-N012 · No. The sixty days are not over.
+N013 · No. The sixty days are not over.
 
 > 1 C: "Not before 60 days"
 
 ## His way out
 
-N013 · Is Jagadish without any rights? No. If we lock the shop and he thinks it is wrong, he can go to a tribunal, within forty-five days.
+N014 · Is Jagadish without any rights? No. If we lock the shop and he thinks it is wrong, he can go to the Debts Recovery Tribunal, the D-R-T, within forty-five days.
 
 > 1 C: "Borrower: application to the DEBTS RECOVERY TRIBUNAL within 45 DAYS (s. 17)"
 
-N014 · And if the tribunal does not help him, there is a higher one. For that he has thirty days.
+N015 · And if the D-R-T does not help him, he can appeal to the higher one, the appellate tribunal, D-R-A-T. For that he has thirty days.
 
 > 1 C: "Appeal to the APPELLATE TRIBUNAL (DRAT) within 30 DAYS (s. 18)"
 
-N015 · Now the three numbers have found their homes. Which one is for the bank's letter, which one for his first complaint, and which one for the appeal?
+N016 · Now the three numbers have found their homes. Which one is for the bank's letter, which one for his first complaint, and which one for the appeal?
 
 > 1 C: "Notice? · DRT? · DRAT?" · H: 8 s
 
-N016 · Sixty, forty-five, thirty. It goes down like a staircase.
+N017 · Sixty, forty-five, thirty. It goes down like a staircase.
 
 > 1 C: "60 · 45 · 30 days"
 
 ## Where the Act does not reach
 
-N017 · Thimmaiah wipes the glue from his fingers. This glue does not stick everywhere, he says, and neither does the Act.
+N018 · Thimmaiah wipes the glue from his fingers. This glue does not stick everywhere, he says, and neither does the Act.
 
 > 1 C: "SARFAESI does NOT apply to (s. 31):"
 
-N018 · Not to farm land. Nobody may take a farmer's field like that.
+N019 · Not to farm land. Nobody may take a farmer's field like that.
 
 > 1 C: "1. AGRICULTURAL LAND"
 
-N019 · Not to a pledge, and not to a lien. There we have the goods in our hands already, so we need no such law.
+N020 · Not to a pledge, and not to a lien. There we have the goods in our hands already, so we need no such law.
 
 > 1 C: "2. PLEDGE · LIEN"
 
-N020 · Not for small sums, up to one lakh rupees.
+N021 · Not for small sums, up to one lakh rupees.
 
 > 1 C: "3. Dues up to Rs 1 LAKH"
 
-N021 · And not if he has nearly finished. If less than twenty per cent is left to pay, the Act stays in the drawer.
+N022 · And not if he has nearly finished. If less than twenty per cent is left to pay, the Act stays in the drawer.
 
 > 1 C: "4. Less than 20 % of principal + interest left"
 
-N022 · Three borrowers do not pay. One has mortgaged his mango field. One has pledged her gold. And one has mortgaged a flat, and owes thirty lakh of forty. Where can we use the Act?
+N023 · Three borrowers do not pay. One has mortgaged his mango field. One has pledged her gold. And one has mortgaged a flat, and owes thirty lakh of forty. Where can we use the Act?
 
 > 1 C: "Mango field · pledged gold · flat, 30 of 40 lakh open → SARFAESI?" · H: 9 s
 
-N023 · Only for the flat.
+N024 · Only for the flat.
 
 > 1 C: "Flat"
 
-N024 · You also met this Act with the big public book, CERSAI, Section twenty. Whoever is in it, is paid first.
+N025 · You also met this Act with the big public book, CERSAI, Section twenty. Whoever is in it, is paid first.
 
 > 1 C: "CERSAI: s. 20"
 
 ## The tribunal
 
-N025 · But suppose the showroom brings only forty lakh, and twenty are still missing. Then we need somebody who can say, you must pay. That is the Debts Recovery Tribunal, the D-R-T.
+N026 · But suppose the showroom brings only forty lakh, and twenty are still missing. Then we need somebody who can say, you must pay. That is the same D-R-T, and now we go there ourselves.
 
 > 1 C: "DEBTS RECOVERY TRIBUNAL (DRT)"
 
-N026 · It is a kind of court, only for the money of banks and financial institutions. The Central Government sets it up, under an Act of nineteen ninety-three.
+N027 · It is a kind of court, only for the money of banks and financial institutions. The Central Government sets it up, under an Act of nineteen ninety-three.
 
 > 1 C: "RECOVERY OF DEBTS AND BANKRUPTCY ACT 1993 · set up by the CENTRAL Government"
 
-N027 · It does not write loan papers, it does not lend, and it does not chase thieves. It decides who owes what.
+N028 · It does not write loan papers, it does not lend, and it does not chase thieves. It decides who owes what.
 
 > 1 C: "Not its job: loan agreements, giving finance, investigating fraud"
 
-N028 · From which sum may we go there? From twenty lakh rupees. In old books it is ten.
+N029 · From which sum may we go there? From twenty lakh rupees. In old books it is ten.
 
 > 1 C: "Debt of Rs 20 LAKH and above (old: Rs 10 lakh, until 2018)"
 
-N029 · Below that we go to the ordinary civil court, or to a Lok Adalat.
+N030 · Below that we go to the ordinary civil court, or to a Lok Adalat. And also if we once put a cheque into the wrong account, and that man spent the money.
 
-> 1 C: "Below Rs 20 lakh: CIVIL COURT, Lok Adalat"
+> 1 C: "Below Rs 20 lakh: CIVIL COURT, Lok Adalat · money credited by mistake to a wrong customer: civil suit"
 
-N030 · The way is short. We file our application. He is called. He answers in writing. Both are heard. And the tribunal should be ready in one hundred and eighty days.
+N031 · The way is short. We file our application. He is called. He answers in writing. Both are heard. And the tribunal should be ready in one hundred and eighty days.
 
 > 1 C: "1. application · 2. summons · 3. written statement · 4. hearing + order · target 180 DAYS"
 
-N031 · Then it gives a certificate for the sum. And now a man with a hard job comes, the Recovery Officer.
+N032 · Then it gives a certificate for the sum. And now a man with a hard job comes, the Recovery Officer.
 
 > 1 C: "5. RECOVERY CERTIFICATE → RECOVERY OFFICER"
 
-N032 · He can take and sell what Jagadish owns. He can put a receiver into the business. And if all that does not help, he can even have him arrested.
+N033 · He can take and sell what Jagadish owns. He can appoint a receiver, a person who takes over the business and runs it. And if all that does not help, he can even have him arrested.
 
 > 1 C: "Recovery Officer, s. 25: ATTACH + SELL property · RECEIVER · ARREST and detention"
 
-N033 · If Jagadish wants to appeal, he must first pay in half of the sum. The higher tribunal can lower that, but not below a quarter.
+N034 · If Jagadish wants to appeal, he must first pay in half of the sum. The higher tribunal can lower that, but not below a quarter.
 
 > 1 C: "Appeal to DRAT: deposit 50 %, can be reduced to 25 %"
 
-N034 · A bank wants eighteen lakh from a trader. Can it go to the D-R-T?
+N035 · A bank wants eighteen lakh from a trader. Can it go to the D-R-T?
 
 > 1 C: "Claim Rs 18 lakh → DRT?" · H: 5 s
 
-N035 · No. It is below twenty.
+N036 · No. It is below twenty.
 
 > 1 C: "Civil court"
 
 ## How old may the judge be?
 
-N036 · One small question has come nine times, so here it is. The head of a D-R-T is called the Presiding Officer. How long may he sit there?
+N037 · One small question has come nine times, so here it is. The head of a D-R-T is called the Presiding Officer. How long may he sit there?
 
 > 1 C: "PRESIDING OFFICER of a DRT"
 
-N037 · Five years, or until he is seventy, whichever comes first. That is in a new law, the Tribunal Reforms Act of twenty twenty-six.
+N038 · Five years, or until he is seventy, whichever comes first. That is in a new law, the Tribunal Reforms Act of twenty twenty-six.
 
 > 1 C: "5 YEARS or AGE 70, whichever is earlier: TRIBUNAL REFORMS ACT 2026, s. 17"
 
-N038 · Before that there was a law with four years and seventy. And long ago, five years and sixty-five. So the option sixty-five is an old one.
+N039 · Before that there was a law with four years and seventy. And long ago, five years and sixty-five. So the option sixty-five is an old one.
 
 > 1 C: "Old: 4 years / 70 (2021 Act) · 5 years / 65 (before 2021)"
 
-N039 · A judge is sixty-eight when he becomes Presiding Officer. How many years can he stay?
+N040 · A judge is sixty-eight when he becomes Presiding Officer. How many years can he stay?
 
 > 1 C: "Appointed at 68 → how long?" · H: 5 s
 
-N040 · Two. At seventy he must go home.
+N041 · Two. At seventy he must go home.
 
 > 1 C: "2 years"
 
 ## Katol, Sur Commercial Bank
 
-N041 · To Katol, where the oranges grow. At Sur Commercial Bank Ketan has learned to knock before he counts.
+N042 · To Katol, where the oranges grow. At Sur Commercial Bank Ketan has learned to knock before he counts.
 
 > 1 C: "Case: Sur Commercial Bank, Katol · Ketan"
 
-N042 · Mister Dhote's orange garden is mortgaged, and he does not pay. A colleague says, send him the sixty days. What does Ketan answer?
+N043 · Mister Dhote's orange garden is mortgaged, and he does not pay. A colleague says, send him the sixty-day notice. What does Ketan answer?
 
 > 1 C: "Q1. Mortgaged orange garden → SARFAESI notice?" · H: 6 s
 
-N043 · That it is farm land. The Act does not work there.
+N044 · That it is farm land. The Act does not work there.
 
 > 1 C: "Agricultural land: excluded"
 
-N044 · Parveen got the notice on the first of June, and on the twentieth she still does nothing. From when can Ketan take her shop?
+N045 · Parveen got the notice on the first of June, and on the twentieth she still does nothing. From when can Ketan take her shop?
 
 > 1 C: "Q2. Notice 1 June → possession from?" · H: 7 s
 
-N045 · Only after sixty days, that is from the first days of August.
+N046 · Only after sixty days, that is from the first days of August.
 
 > 1 C: "After 60 days (31 July)"
 
-N046 · Ketan has taken a warehouse, and its owner thinks that is unfair. How many days has the law given him, and where does he go?
+N047 · Ketan has taken a warehouse, and its owner thinks that is unfair. How many days has the law given him, and where does he go?
 
 > 1 C: "Q3. Against the possession: where, within?" · H: 7 s
 
-N047 · To the D-R-T, within forty-five days.
+N048 · To the D-R-T, within forty-five days.
 
 > 1 C: "DRT · 45 days"
 
-N048 · Orange Valley Limited lost its case for two crore, and wants to appeal. How much must it normally pay in first?
+N049 · Orange Valley Limited lost its case for two crore, and wants to appeal. How much must it normally pay in first?
 
 > 1 C: "Q4. DRT order Rs 2 crore → deposit for the appeal?" · H: 7 s
 
-N049 · One crore.
+N050 · One crore.
 
 > 1 C: "50 % = Rs 1 crore"
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper. One. How many days does the notice under Section thirteen, sub-section two, give?
+N051 · Five from the paper. One. How many days does the notice under Section thirteen, sub-section two, give?
 
 > 1 C: "1. s. 13(2) notice: days?" · H: 5 s
 
-N051 · Sixty.
+N052 · Sixty.
 
 > 1 C: "60 days"
 
-N052 · Two. From which amount may a bank go to the D-R-T?
+N053 · Two. From which amount may a bank go to the D-R-T?
 
 > 1 C: "2. DRT: from?" · H: 5 s
 
-N053 · From twenty lakh.
+N054 · From twenty lakh.
 
 > 1 C: "Rs 20 lakh"
 
-N054 · Three. Until which age may its Presiding Officer stay?
+N055 · Three. Until which age may its Presiding Officer stay?
 
 > 1 C: "3. Presiding Officer: age limit?" · H: 5 s
 
-N055 · Seventy.
+N056 · Seventy.
 
 > 1 C: "70"
 
-N056 · Four. In how many days should the tribunal decide?
+N057 · Four. In how many days should the tribunal decide?
 
 > 1 C: "4. DRT target?" · H: 5 s
 
-N057 · One hundred and eighty.
+N058 · One hundred and eighty.
 
 > 1 C: "180 days"
 
-N058 · Five. For which security does the SARFAESI Act not work: a shop, a pledge, or a flat?
+N059 · Five. For which security does the SARFAESI Act not work: a shop, a pledge, or a flat?
 
 > 1 C: "5. SARFAESI excluded: shop · pledge · flat?" · H: 5 s
 
-N059 · For a pledge.
+N060 · For a pledge.
 
 > 1 C: "Pledge"
 
 ## From memory
 
-N060 · We walk back, and while we walk, three things. One. Sixty, forty-five, thirty: what is each of them?
+N061 · We walk back, and while we walk, three things. One. Sixty, forty-five, thirty: what is each of them?
 
 > 1 C: "Memory 1: 60 · 45 · 30?" · H: 10 s
 
-N061 · The bank's notice, his application to the tribunal, and the appeal. Second. Where does the Act not reach? Give me two.
+N062 · The bank's notice, his application to the tribunal, and the appeal. Second. Where does the Act not reach? Give me two.
 
 > 1 C: "Memory 2: two exclusions?" · H: 7 s
 
-N062 · Farm land, a pledge, a lien, small sums, or a loan that is nearly paid. And the last. Who carries out the order of the tribunal?
+N063 · Farm land, a pledge, a lien, small sums, or a loan that is nearly paid. And the last. Who carries out the order of the tribunal?
 
 > 1 C: "Memory 3: who executes?" · H: 5 s
 
-N063 · The Recovery Officer.
+N064 · The Recovery Officer.
 
 > 1 C: "Recovery Officer"
 
-N064 · Keerthana says it in step with her feet. No judge for the shop, but sixty days on the door. If he does not like it, forty-five. If he still does not like it, thirty. For the rest of the money there is the tribunal, from twenty lakh on. And no glue on a farmer's field.
+N065 · Keerthana says it in step with her feet. No judge for the shop, but sixty days on the door. If he does not like it, forty-five. If he still does not like it, thirty. For the rest of the money there is the tribunal, from twenty lakh on. And no glue on a farmer's field.
 
 > 1 M: centre "B12c: SARFAESI and DRT" · "SARFAESI 2002: no court · NPA · notice s. 13(2) 60 days · s. 13(4) possession, sale, management" · "Borrower: DRT 45 days, DRAT 30 days" · "Not: farm land, pledge, lien, up to Rs 1 lakh, under 20 % left" · "DRT: Act of 1993, Rs 20 lakh+, 180 days, certificate → Recovery Officer: attach, receiver, arrest · appeal deposit 50 → 25 %" · "Presiding Officer: 5 years or 70 (Act of 2026)"
 
-N065 · Jagadish has a sister, and she runs a company with forty workers. It cannot pay anybody any more, not us, not the workers, not the tax. If each of them pulls at it, nothing is left. Who decides then?
+N066 · Jagadish has a sister, and she runs a company with forty workers. It cannot pay anybody any more, not us, not the workers, not the tax. If each of them pulls at it, nothing is left. Who decides then?
 
 > 1 C: "Homework: a company cannot pay anybody → who decides what happens to it?"
 
-N066 · When we look back, the shutter is up by the width of a hand. Somebody is reading the letter from inside.
+N067 · When we look back, the shutter is up by the width of a hand. Somebody is reading the letter from inside.
 
 > 1 C: "Next: the Insolvency Code"

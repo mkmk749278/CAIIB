@@ -1,6 +1,6 @@
 # B08b · "A Heap of Papers and One Stamp" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9/9/9/9 and 8.5/8.5/9/9 (clarity, flow, exam, keep watching)
+- Status: **c2 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9/9/9/9 and 8.5/8.5/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1, B6.2 (types of documents, documentation).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somappa (brick kiln, sober), his son Mailari. Case: Burai Commercial Bank, Dondaicha: Shabana, Ganpat, Mr Marathe, Joel.
