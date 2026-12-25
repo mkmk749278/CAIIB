@@ -44,7 +44,7 @@ N008 · Then the seller gets a copy. He has thirty days to answer. If he asks ni
 
 > 1 C: "OPPOSITE PARTY: version within 30 DAYS + up to 15"
 
-N009 · Not one day after that. How many are it together?
+N009 · Not one day after that. How many days is that in total?
 
 > 1 C: "30 + 15 = ?" · H: 4 s
 
@@ -166,7 +166,7 @@ N037 · And if nobody appeals? Then the order is final, and nobody can touch it 
 
 > 1 C: "No appeal → order is FINAL"
 
-N038 · Who can hear something against the policeman from last time, the C-C-P-A? There you go directly to the National Commission.
+N038 · Who can hear an appeal against the policeman from last time, the C-C-P-A? There you go directly to the National Commission.
 
 > 1 C: "Appeal against CCPA orders → NATIONAL COMMISSION, 30 days"
 
@@ -194,7 +194,7 @@ N043 · Or he pays a fine, from twenty-five thousand rupees up to one lakh. Or h
 
 ## Bobbili, Champavathi Commercial Bank
 
-N044 · On the way home we think of Bobbili, where they build the veena. There Sudhir writes the answers for Champavathi Commercial Bank.
+N044 · Try it with other people now. On the way home we think of Bobbili, where they build the veena. There Sudhir writes the answers for Champavathi Commercial Bank.
 
 > 1 C: "Case: Champavathi Commercial Bank, Bobbili · Sudhir"
 
@@ -202,7 +202,7 @@ N045 · Ramulu has complained against his bank. Sudhir would like to have sixty 
 
 > 1 C: "Q1. 60 days for the reply?" · H: 6 s
 
-N046 · No. Forty-five is the end.
+N046 · No. Forty-five days is the maximum.
 
 > 1 C: "30 + 15 = 45"
 
@@ -256,7 +256,7 @@ N058 · Half of the sum.
 
 > 1 C: "50 %"
 
-N059 · Four. In which time should a case be finished, if the goods must be tested?
+N059 · Four. Within how much time should a case be finished, if the goods must be tested?
 
 > 1 C: "4. With testing?" · H: 5 s
 
@@ -274,7 +274,7 @@ N062 · To the Supreme Court.
 
 ## From memory
 
-N063 · The bus shakes, but your head is still clear. Four things. One. How many days have both sides to say yes to a mediation?
+N063 · The bus shakes, but your head is still clear. Four things. One. How many days do both sides have to say yes to mediation?
 
 > 1 C: "Memory 1: consent to mediation?" · H: 5 s
 

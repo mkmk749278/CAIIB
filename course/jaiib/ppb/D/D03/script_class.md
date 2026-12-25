@@ -1,6 +1,6 @@
 # D03 · "The Same Desk, Two People" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 24 of 24 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8.5 / 8.5 / 8.5 / 8.5 and 8.5 / 8 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D2.1 to D2.8 (values, norms, beliefs, morality, moral judgement, personal ethics).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Halamma (cleaner), Gurubasava (cashier from Ballari). Case: Meenachil Commercial Bank, Pala: Mercy, Thankachan, Sulekha.
@@ -36,7 +36,7 @@ N006 · You know the word already, values. Now look at them more closely. We get
 
 > 1 C: "VALUES: learnt EARLY, from family, school, culture, society"
 
-N007 · There are only a few of them, and they stay. Opinions we have by the hundred, and we change them like shirts.
+N007 · There are only a few of them, and they stay. We have hundreds of opinions, and we change them like shirts.
 
 > 1 C: "FEW in number, and STABLE · opinions: many, changing"
 
@@ -56,7 +56,7 @@ N011 · Those that you do not give up at any price, we call core values. They ho
 
 > 1 C: "CORE VALUES: NOT negotiable, even when nobody watches"
 
-N012 · A person can have them, a whole people, or a bank.
+N012 · A person can have them, a whole community, or a bank.
 
 > 1 C: "PERSONAL · CULTURAL · CORPORATE values"
 
@@ -94,7 +94,7 @@ N020 · Freedom is the terminal one, honesty is the instrumental one.
 
 > 1 C: "Goal · way"
 
-N021 · If a bank wants to be led by values, three things are needed. First find them. Then tell them to everybody. And then act by them, every day.
+N021 · If a bank wants to be led by values, three things are needed. First find them. Then share them with everybody. And then act by them, every day.
 
 > 1 C: "Organisation led by VALUES: 1. IDENTIFY · 2. COMMUNICATE · 3. ALIGN practice with them"
 
@@ -234,7 +234,7 @@ N053 · On the highest one.
 
 ## One hat, not two
 
-N054 · At five Gurubasava comes to the desk. It was me, he says. I did not have lunch. And I was ashamed, because I sell honesty here all day.
+N054 · At five Gurubasava comes to the desk. It was me, he says. I did not have lunch. And I was ashamed, because I talk about honesty here all day.
 
 > 1 C: "Gurubasava confesses"
 
@@ -262,7 +262,7 @@ N060 · No.
 
 > 1 C: "Personally responsible"
 
-N061 · And what is the purpose of life, for whom do we do all that? In the beginning you think of yourself. Then of the family, then of society, and in the end of something bigger than all of us.
+N061 · And one question behind all this. What is the purpose of life, for whom do we do all that? In the beginning you think of yourself. Then of the family, then of society, and in the end of something bigger than all of us.
 
 > 1 C: "Purpose of life grows: SELF → family → community → religion → society → world"
 
@@ -272,7 +272,7 @@ N062 · The first step is always oneself.
 
 ## Pala, Meenachil Commercial Bank
 
-N063 · Take a biscuit with you, a paid one. In Pala, among rubber trees, Mercy of Meenachil Commercial Bank has a new team, and each one of them is different.
+N063 · Now you judge other people. Take a biscuit with you, a paid one. In Pala, among rubber trees, Mercy of Meenachil Commercial Bank has a new team, and each one of them is different.
 
 > 1 C: "Case: Meenachil Commercial Bank, Pala · Mercy"
 
@@ -326,7 +326,7 @@ N075 · Terminal ones.
 
 > 1 C: "Terminal"
 
-N076 · Three. What we hold to be true, even without a proof. What is that?
+N076 · Three. What we hold to be true, even without proof. What is that?
 
 > 1 C: "3. Held true without proof → ?" · H: 4 s
 

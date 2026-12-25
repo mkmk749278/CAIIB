@@ -24,7 +24,7 @@ N003 · Two. If you take the wrong one, the bakery can die of it, even with good
 
 ## The oven loan
 
-N004 · The oven costs eight lakh, and it earns them back slowly, bun by bun. Nobody can pay it back in a year.
+N004 · The oven costs eight lakh, and it earns that money back slowly, bun by bun. Nobody can pay it back in a year.
 
 > 1 C: "Oven: Rs 8 lakh, earns itself back over years"
 
@@ -62,7 +62,7 @@ N012 · When the last instalment is paid, it is over. One cannot fill it up agai
 
 ## The flour loan
 
-N013 · Now the flour. On Monday he buys it, on Tuesday it is bread, and on Saturday the hotel pays him. Then it all begins again from the front.
+N013 · Now the flour. On Monday he buys it, on Tuesday it is bread, and on Saturday the hotel pays him. Then the whole cycle begins all over again.
 
 > 1 C: "Flour → bread → hotel pays → flour again"
 
@@ -110,11 +110,11 @@ N024 · There is a third word in the exam, the demand loan. The bank can ask for
 
 > 1 C: "DEMAND LOAN: repayable on demand · CC, OD, bills purchased, loans up to 1 YEAR"
 
-N025 · Very big borrowers get only a part as a wheel. If all the banks together give one hundred and fifty crore or more for working capital, then sixty per cent of it must be a real loan.
+N025 · Very big borrowers get only a part as a wheel. If all the banks together give one hundred and fifty crore or more for working capital, then sixty per cent of it must be a fixed loan component.
 
 > 1 C: "LOAN SYSTEM: fund-based working capital Rs 150 crore + → LOAN COMPONENT at least 60 %"
 
-N026 · A steel company has two hundred crore of it. How much must be the loan?
+N026 · A steel company has a working capital limit of two hundred crore. How much must be the loan component?
 
 > 1 C: "Rs 200 crore → loan component?" · H: 8 s
 
@@ -140,7 +140,7 @@ N031 · Or a buyer accepts a bill, and we put our name beside his. That is co-ac
 
 > 1 C: "CO-ACCEPTANCE of a bill"
 
-N032 · What have these three in common? Look into our cash box. Not one rupee has left it. We have lent our name.
+N032 · What have these three in common? Look into our cash box. Not one rupee has left it. We have lent our name. These are called non-fund based limits.
 
 > 1 C: "NON-FUND BASED: no immediate outlay of the bank's money"
 
@@ -312,7 +312,7 @@ N072 · The lessor. And the last. How much of a very large working capital limit
 
 > 1 C: "Lessor · Memory 4: loan component?" · H: 5 s
 
-N073 · Sixty per cent, from one hundred and fifty crore on.
+N073 · Sixty per cent, from one hundred and fifty crore onwards.
 
 > 1 C: "60 % · Rs 150 crore +"
 

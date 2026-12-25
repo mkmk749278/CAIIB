@@ -32,7 +32,7 @@ N005 · On the notice board he is called the First Appellate Authority. Ningappa
 
 > 1 C: "FIRST APPELLATE AUTHORITY · within 30 DAYS of the refusal, or of the day the time ran out"
 
-N006 · And this one must decide in thirty days too. If he needs more, he can take up to forty-five. But then he must write down why.
+N006 · The First Appellate Authority must also decide within thirty days. If he needs more, he can take up to forty-five. But then he must write down why.
 
 > 1 C: "Decides in 30 days · at most 45 in ALL, with reasons in writing"
 
@@ -128,11 +128,11 @@ N028 · The chief in Delhi gets two and a half lakh rupees in a month. The other
 
 > 1 C: "Pay a month: CIC Rs 2,50,000 · Central ICs, State Chief and State ICs Rs 2,25,000"
 
-N029 · And can one throw such a man out? Only the President can, and only after the Supreme Court has looked into it. In a State the Governor does it, but it is again the Supreme Court that looks.
+N029 · And how can such a Commissioner be removed? Only the President can, and only after the Supreme Court has looked into it. In a State the Governor does it, but it is again the Supreme Court that looks.
 
 > 1 C: "REMOVAL: President (State: Governor) after an inquiry by the SUPREME COURT"
 
-N030 · Not the High Court, also not in a State.
+N030 · Not the High Court, and that is so even for a Commissioner of a State.
 
 > 1 C: "State too: Supreme Court, not High Court"
 
@@ -162,7 +162,7 @@ N036 · Ten thousand the first one. And the second one twenty-five thousand, bec
 
 > 1 C: "40 × 250 = 10,000 · 130 × 250 = 32,500 → capped at 25,000"
 
-N037 · You could have known the hundred days. After the hundredth day it does not grow any more.
+N037 · A hundred days, that is a good number to keep. After the hundredth day the penalty does not grow any more.
 
 > 1 C: "25,000 ÷ 250 = 100 days"
 
@@ -176,7 +176,7 @@ N039 · But whoever gave a paper honestly, and it was a mistake, need not be afr
 
 ## Stronger than the old secrets
 
-N040 · There is an old law from the time of the British, about official secrets. An officer says, I would like to, but that law forbids it. Which one is stronger?
+N040 · There is an old law from the time of the British, the Official Secrets Act. An officer says, I would like to, but that law forbids it. Which one is stronger?
 
 > 1 C: "Official Secrets Act, 1923 or RTI Act, 2005?" · H: 6 s
 
@@ -228,7 +228,7 @@ N051 · No, dear Mr Rao. It is yours.
 
 ## Five questions, the way they come in the paper
 
-N052 · Our last five about this Act. One. Within how many days must a second appeal be made?
+N052 · Now five quick exam questions on this Act. One. Within how many days must a second appeal be made?
 
 > 1 C: "1. Second appeal: days?" · H: 5 s
 

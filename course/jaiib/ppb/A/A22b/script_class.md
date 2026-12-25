@@ -48,7 +48,7 @@ N009 · It can order that the money is paid back, and that the bad practice stop
 
 > 1 C: "Withdraw services · REIMBURSE the price · stop the unfair practice · hearing first"
 
-N010 · The exam asks it from behind. Who can recall a bad product from the market? You see, it is the C-C-P-A. Not the police, and not the commission of the district.
+N010 · The exam turns this question around. Who can recall a bad product from the market? You see, it is the C-C-P-A. Not the police, and not the commission of the district.
 
 > 1 C: ""Who can order recall?" → CCPA"
 
@@ -78,7 +78,7 @@ N016 · But this authority cannot send anybody to prison. For that a court is ne
 
 > 1 C: "Court, s. 89: prison up to 2 years + Rs 10 lakh · again up to 5 years + Rs 50 lakh"
 
-N017 · So the money is the same in both, ten and fifty. If you read about years in prison in the question, you must say two and five. And for the ban of a star it is one and three.
+N017 · So the fine is the same with the Authority and in court, ten and fifty lakh. If you read about years in prison in the question, you must say two and five. And for the ban of a film star from advertising it is one and three.
 
 > 1 C: "Money 10 / 50 lakh · prison 2 / 5 years · ban 1 / 3 years"
 
@@ -146,7 +146,7 @@ N032 · In the text of the Act you find other numbers, one crore and ten crore. 
 
 > 1 C: "Bare Act 2019: Rs 1 crore / 10 crore · changed by the 2021 Rules"
 
-N033 · Look at two families. The Raos paid forty-five lakh for a flat, and today it is worth ninety. The builder never gave them the keys. The Pais paid sixty lakh for a flat in the same house. Where does each family go?
+N033 · Look at two families. The Raos paid forty-five lakh for a flat, and today it is worth ninety. The builder never gave them the keys. The Pais paid sixty lakh for a flat in the same building. Where does each family go?
 
 > 1 C: "Rao: paid 45 lakh, worth 90 lakh · Pai: paid 60 lakh → which commission?" · H: 11 s
 
@@ -190,7 +190,7 @@ N042 · If the buyer has died, then his heirs. For a child the father or the mot
 
 ## Vizianagaram, Nagavali Commercial Bank
 
-N043 · We follow the railway up to Vizianagaram. In Nagavali Commercial Bank the line at Sirisha's desk is long today.
+N043 · Now you decide at another desk. We follow the railway up to Vizianagaram. In Nagavali Commercial Bank the line at Sirisha's desk is long today.
 
 > 1 C: "Case: Nagavali Commercial Bank, Vizianagaram · Sirisha"
 
@@ -222,7 +222,7 @@ N050 · And Sirisha has a letter from a man whose fridge died three years ago. C
 
 > 1 C: "Q4. Three years later → ?" · H: 6 s
 
-N051 · Two years are over. Only with a very good reason.
+N051 · The two-year limit is over. Only with a very good reason.
 
 > 1 C: "Limitation: 2 years"
 
@@ -282,7 +282,7 @@ N064 · Two. Third. How often must the Central Council meet, and how often the S
 
 > 1 C: "2 · Memory 3: meetings a year, Central and State?" · H: 6 s
 
-N065 · Once, and twice. And the last. Which money decides about the floor on which you begin?
+N065 · Once, and twice. And the last. Which money decides the floor you begin on?
 
 > 1 C: "1 · 2 · Memory 4: jurisdiction depends on?" · H: 6 s
 
@@ -290,7 +290,7 @@ N066 · The money that was paid.
 
 > 1 C: "Consideration paid"
 
-N067 · Bhaskara tells it to the three women over the tea. The policeman in Delhi fetches all the machines back, and he fines the liars, ten and fifty. The council talks. The judge decides. Up to fifty lakh we stay in our own district, and we have two years. And we need not go to Surat.
+N067 · Bhaskara sums it up for the three women over tea. The policeman in Delhi fetches all the machines back, and he fines the liars, ten and fifty. The council talks. The judge decides. Up to fifty lakh we stay in our own district, and we have two years. And we need not go to Surat.
 
 > 1 M: centre "A22b: policeman, adviser, judge" · "CCPA: class of consumers, recall, refund, misleading ads · Delhi NCR · Investigation Wing under a DG" · "Ads: fine 10 / 50 lakh · endorser ban 1 / 3 years · court: prison 2 / 5 years" · "Councils advise: Union Minister (1 a year), State Minister (2), Collector (2)" · "Commissions: District to 50 lakh (P + 2) · State to 2 crore (P + 4) · National above (P + 4) · by amount PAID" · "Unfair contract: State to 10 crore" · "Where you live or work · 2 years · heirs, associations, Govt"
 
