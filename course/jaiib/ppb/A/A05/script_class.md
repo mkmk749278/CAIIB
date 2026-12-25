@@ -55,18 +55,6 @@ N011 · Now Meghna puts a cheque on the glass. Her uncle has sent it for her bir
 
 > 1 C: "NI Act s.26: Minor can negotiate cheque binding others (not self) -> valid discharge"
 
-N012 · While Meghna counts her money, an elderly man sits down. Girish's uncle has died, and in his will he named Girish to settle his affairs. Such a person is an executor. He needs an account for his uncle's money. And what name do we write on it? Not simply Girish. We write: Girish, Executor for the Estate of his uncle.
-
-> 1 C: "Executor account title: 'Mr. X, Executor for the Estate of Mr. Y' (fiduciary capacity)"
-
-N013 · Is that not too much for a passbook, asks Keerthana. Gowri says, suppose Girish has a loan with us and does not pay. If the account carries only his name, somebody may take his uncle's money for that loan. The long name protects it.
-
-> 1 C: "Fiduciary title prevents personal set-off"
-
-N014 · And if the uncle had left no will? Then nobody was chosen, so the court chooses. That person is an administrator, and his paper is called Letters of Administration. The executor with a will gets a paper too, and that one is called Probate.
-
-> 1 C: "Executor = Will (Probate) · Administrator = court-appointed when intestate (Letters of Administration)"
-
 N015 · Two questions before we go on. Which Act says that we are adults at eighteen? And a boy of fourteen brings a bearer cheque. Is the bank safe if it pays him?
 
 > 1 C: "Which Act: adult at 18? · Bearer cheque, boy of 14: safe to pay?" · H: 7 s
@@ -77,7 +65,7 @@ N016 · The Indian Majority Act of eighteen seventy-five, not the Contract Act. 
 
 ## Minors, Special Customers, and Foreign Students
 
-N017 · Back to Meghna. Whose papers does Keerthana need, the girl's or the mother's? Ask yourself who will run the account. Meghna will run it alone, so we take Meghna's own KYC. Her little brother is six, and Asha will run his account. So for him we take Asha's KYC, and a proof of his age.
+N017 · Now the form. Whose papers does Keerthana need, the girl's or the mother's? Ask yourself who will run the account. Meghna will run it alone, so we take Meghna's own KYC. Her little brother is six, and Asha will run his account. So for him we take Asha's KYC, and a proof of his age.
 
 > 1 C: "Minor >=10 self-operated: minor's KYC · Minor <10 guardian-operated: guardian's KYC"
 
@@ -96,6 +84,18 @@ N020 · Meghna's cousin is fifteen. Can we two have one account together, she as
 N021 · And in five years, on her eighteenth birthday? Then everything is taken fresh: new operating instructions, a new signature, a new photograph. And if a guardian has run the account until then, the young person also confirms the balance in writing.
 
 > 1 C: "Minor turning 18: fresh instructions · specimen signature · fresh photo · balance confirmation"
+
+N021c · And if the uncle had left no will? Then nobody was chosen, so the court chooses. That person is an administrator, and his paper is called Letters of Administration. The executor with a will gets a paper too, and that one is called Probate.
+
+> 1 C: "Executor = Will (Probate) · Administrator = court-appointed when intestate (Letters of Administration)"
+
+N021b · Is that not too much for a passbook, asks Keerthana. Gowri says, suppose Girish has a loan with us and does not pay. If the account carries only his name, somebody may take his uncle's money for that loan. The long name protects it.
+
+> 1 C: "Fiduciary title prevents personal set-off"
+
+N021a · Meghna goes out with her passbook. An elderly man takes her chair, and he too has come for somebody else's money. Girish's uncle has died, and in his will he named Girish to settle his affairs. Such a person is an executor. What name do we write on the account? Not simply Girish. We write: Girish, Executor for the Estate of his uncle.
+
+> 1 C: "Executor account title: 'Mr. X, Executor for the Estate of Mr. Y' (fiduciary capacity)"
 
 N022 · For a grown-up it is what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. Must an old customer introduce him, as in our grandfather's time? No. RBI does not allow a bank to ask for that.
 
@@ -129,13 +129,17 @@ N028a · To somebody who cannot read, banks usually do not give a cheque book, b
 
 > 1 C: "Cannot read: usually no cheque book · pardanashin woman: same care, independent witness"
 
-N029 · And if a man's mind is ill, so that he cannot understand a contract? Then only a guardian can act for him. Either the court appoints one, or, for some disabilities, a Local Level Committee under the National Trust Act of nineteen ninety-nine. That guardian may open the account and run it. But he may not name a nominee for it.
+N029 · And if somebody is of unsound mind, so that he cannot understand a contract? Then only a guardian can act for him. Either the court appoints one, or, for some disabilities, a Local Level Committee under the National Trust Act of nineteen ninety-nine. That guardian may open the account and run it. But he may not name a nominee for it.
 
 > 1 C: "National Trust Act, 1999: Local Level Committee guardian accepted · Guardian CANNOT appoint nominee"
 
-N030 · The last one in this row is Daniel. He comes from Kenya, he will study engineering here, and he does not yet have an address in Hosapete. Must he wait? No. We open an NRO account for him now. Until his address is verified, he may receive up to one thousand US dollars from abroad, and take out up to fifty thousand rupees.
+N030 · The last one in this row is Daniel. He comes from Kenya, he will study engineering here, and he does not yet have an address in Hosapete. Must he wait? No. We open an account for him now, of the kind that people from abroad get. It is called N-R-O, Non-Resident Ordinary.
 
-> 1 C: "Foreign student NRO (pending address proof): max USD 1,000 remittance · max ₹50,000 withdrawal"
+> 1 C: "Foreign student, no address yet → NRO account now"
+
+N030a · But until his address is verified, there are two limits. He may receive up to one thousand US dollars from abroad, and take out up to fifty thousand rupees.
+
+> 1 C: "Until address verified: in ≤ USD 1,000 · out ≤ Rs 50,000"
 
 N031 · Your turn. A paralysed man with a poor credit score wants a savings account. May the bank refuse? And a guardian from the Local Level Committee wants to name his own son as nominee. May he?
 
@@ -147,23 +151,27 @@ N032 · No, and no. The man gets his account. And the guardian cannot name any n
 
 ## Current Account and Overdraft Discipline
 
-N033 · After lunch the children are gone, and Sandeep comes in with his files. He looks after the money of a steel-rolling mill. Three banks have lent twenty crore rupees to the mill. And today he wants a current account with us, a bank that has lent only a little.
+N033 · So the whole morning had one question: may this person make a contract with us? After lunch comes a customer who certainly may, and still Gowri does not say yes at once. This is Sandeep. He looks after the money of a steel-rolling mill. Three banks have lent twenty crore rupees to the mill. And today he wants a current account with us, a bank that has lent only a little.
 
 > 1 C: "Current Account & OD Discipline (eff. 1 Apr 2026)"
 
-N034 · You remember the two accounts. A trading firm cannot have a savings account, and neither can a political party or a municipal body. For them there is the current account: no interest, but as many withdrawals as they like. So why does Gowri not say yes at once?
+N034 · You remember the two accounts. A trading firm cannot have a savings account, and neither can a political party or a municipal body. For them there is the current account: no interest, but as many withdrawals as they like. So what makes Gowri careful?
 
 > 1 C: "Current Account: 0% interest, unlimited withdrawals · Businesses cannot open SB"
 
-N035 · Think like the three banks. They have lent the money, and they watch the mill's sales come into their accounts. If the sales suddenly go to a fourth bank, they see nothing any more. Therefore RBI decides who may keep the current account of a borrower. The new rules are in force since first April twenty twenty-six. One account stays outside: a cash credit account has no restriction.
+N035 · Think like the three banks. They have lent the money, and they watch the mill's sales come into their accounts. If the sales suddenly go to a fourth bank, they see nothing any more. Therefore RBI decides who may keep the current account of a borrower. The new rules have been in force since first April twenty twenty-six. One account stays outside: a cash credit account has no restriction.
 
 > 1 C: "Eff. 1 Apr 2026: Cash Credit (CC) accounts = NO restriction"
 
-N036 · The first question is, how much has he borrowed from all banks together? That sum is his exposure. Below ten crore rupees, any bank may open a current account or an overdraft account. In an old book you will find five crore. And you will find an escrow account that was compulsory from fifty crore. That one has been removed.
+N036 · The first question is, how much has he borrowed from all banks together? We count the money they gave him, and also the guarantees they signed for him. That sum is his exposure.
 
-> 1 C: "Exposure < ₹10 cr (old ₹5 cr): any bank freely maintains CA/OD · Old ₹50 cr escrow rule REMOVED"
+> 1 C: "Exposure = loans + guarantees, all banks together"
 
-N037 · From ten crore upwards it becomes strict. Then the bank must itself have lent at least ten per cent. Ten per cent of the total exposure, or ten per cent of the part that is given in money, the fund-based part. One of the two is enough.
+N036a · Below ten crore rupees, any bank may open a current account or an overdraft account. In an old book you will find five crore. And you will find an escrow account that was compulsory from fifty crore. That one has been removed.
+
+> 1 C: "Exposure < Rs 10 crore: any bank may open CA / OD · old: Rs 5 crore; escrow from Rs 50 crore (removed)"
+
+N037 · From ten crore upwards it becomes strict. Then the bank must itself have lent at least ten per cent. Ten per cent of the total exposure, or ten per cent of the money part alone, without the guarantees. That part is called fund-based. One of the two is enough.
 
 > 1 C: "Exposure >= ₹10 cr: bank needs >= 10% aggregate exposure OR >= 10% fund-based exposure"
 
@@ -179,7 +187,7 @@ N040 · Lending changes, so the bank must look again, at least once in every hal
 
 > 1 C: "Monitor half-yearly · Notify customer in 1 month · Convert/close in 3 months"
 
-N041 · Some accounts are free from all this: accounts under FEMA, accounts that a law or a regulator demands, and accounts of regulated financial companies. And one thing is forbidden to everybody. A current account may not become a pipe, through which other people's money runs.
+N041 · Some accounts are free from all this: accounts under FEMA, accounts that a law or a regulator demands, and accounts of regulated financial companies. And one thing is forbidden to everybody. A current account may not be used to pass other people's money through.
 
 > 1 C: "Exempt: FEMA, statutory/regulator-mandated, regulated entities · No pass-through channels"
 
@@ -193,7 +201,7 @@ N043 · Bank A may, with its forty per cent. We may not, because five is below t
 
 ## Photographs and Digital KYC Capture
 
-N044 · Sandeep must be photographed too, like everybody today. On paper it is easy. The bank takes a certified copy of the officially valid document, and a recent photograph.
+N044 · Sandeep signs for the mill, so we need his face as well, like everybody's today. On paper it is easy. The bank takes a certified copy of the officially valid document, and a recent photograph.
 
 > 1 C: "Non-digital fallback = certified OVD/Aadhaar + recent photograph"
 
@@ -223,11 +231,11 @@ N049 · Who gives it to a company in India? Many say RBI, and that is the trap. 
 
 > 1 C: "Issued in India by LEIL (accredited LOU under GLEIF — NOT directly by RBI)"
 
-N050 · When is it compulsory? Once when a company pays. If the payment by RTGS or NEFT is fifty crore rupees or more, the LEI of the sender and the LEI of the receiver must both go with it. For a person like you and me, never.
+N050 · When is it compulsory? There are two cases. The first is when a company pays. If the payment by RTGS or NEFT is fifty crore rupees or more, the LEI of the sender and the LEI of the receiver must both go with it. For a person like you and me, never.
 
 > 1 C: "RTGS/NEFT >= ₹50 crore (non-individuals): remitter & beneficiary LEI mandatory · Individuals exempt"
 
-N051 · And once when a company borrows. From five crore rupees of exposure, from all banks together, it needs an LEI. We count what the banks have given in money, and also guarantees. And we take the higher figure: the limit that was sanctioned, or the amount that is outstanding.
+N051 · The second is when a company borrows. From five crore rupees of exposure, from all banks together, it needs an LEI. We count what the banks have given in money, and also guarantees. And we take the higher figure: the limit that was sanctioned, or the amount that is outstanding.
 
 > 1 C: "Non-individual borrowers >= ₹5 crore aggregate exposure (higher of limit/outstanding) need LEI"
 
@@ -329,7 +337,7 @@ N074 · One month to tell him, and three months to finish it.
 
 N075 · Five. Which borrowers had to get their LEI first, and by which date? And from what amount must an RTGS payment of a company carry it?
 
-> 1 C: "5. LEI: first group and date? · RTGS from what amount?" · H: 7 s
+> 1 C: "5. LEI: first group and date? · RTGS from what amount?" · H: 11 s
 
 N076 · Those above twenty-five crore rupees, by thirtieth April twenty twenty-three. And a payment of fifty crore rupees or more.
 
@@ -365,13 +373,13 @@ N083 · Twenty characters, and five crore rupees.
 
 > 1 C: "20 characters · ₹5 crore"
 
-N085 · And here is the whole day on one map. In the middle stands one question: who is allowed to open which account? Meghna and the uncle are on the left, Bharati and Daniel below, and the steel mill on the right.
+N085 · That was the whole day, and it had two questions. May this person make a contract? We asked it for Meghna, for Girish, for Bharati and for Daniel. And who has lent the money already? We asked that for the steel mill.
 
 > 1 M: centre "A05: who may open which account" · "Contract: Contract Act s.11, 12, 68 · Majority Act 1875: 18 years · NI Act s.26: bearer cheque to a minor · executor (will, Probate) / administrator (Letters of Administration)" · "Minors: any age with guardian or mother · alone from 10 · never overdrawn · two minors: no joint account · at 18 everything fresh" · "Special customers: blind: all facilities · mark + 2 witnesses · insolvent may be refused · Local Level Committee guardian: no nominee · foreign student NRO USD 1,000 / ₹50,000" · "Current account (1 Apr 2026): < ₹10 crore any bank · ≥ ₹10 crore 10 % share or top two · collection account 2 working days · half-yearly, 1 month, 3 months" · "LEI: 20 characters · LEIL, GLEIF · borrowers ≥ ₹5 crore · RTGS / NEFT ≥ ₹50 crore · departments exempt, PSUs not"
 
 ## Closing and Homework for A05b
 
-N086 · The hall is empty at last. Then an old couple comes in with a fixed deposit receipt, and on it stands: Former or Survivor. The wife wants to break it today, and her husband knows nothing about it. May she do it alone? Take that question home with you.
+N086 · The hall is empty at last. Then an old couple comes in with a fixed deposit receipt. It says: Former or Survivor. The wife wants to break it today, and her husband knows nothing about it. May she do it alone? Take that question home with you.
 
 > 1 C: "Former or Survivor FD: may the wife break it alone?"
 

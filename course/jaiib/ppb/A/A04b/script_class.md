@@ -56,11 +56,11 @@ N011 · Second step, they talk. What work do you do, how will you use the accoun
 
 > 1 C: "Step 2: Confirm profile live · Step 3: Capture clear PAN image"
 
-N012 · Savithri has no card, she has an e-PAN on her phone. That is fine, the bank checks it in the database of the office that issued it. Then she says, wait, I will print it for you. No, says Gowri. A printout of an electronic document is not accepted on a video call. Anybody can edit a file and print it.
+N012 · Savithri has no card, she has an e-PAN on her phone. That is fine, the bank checks it online with the tax office's own records. Then she says, wait, I will print it for you. No, says Gowri. A printout of an electronic document is not accepted on a video call. Anybody can edit a file and print it.
 
 > 1 C: "e-PAN verified from issuing database/DigiLocker · printed copy of e-PAN is INVALID"
 
-N013 · Fourth step: Gowri compares the face on the screen with the photograph in the Aadhaar record, and the details with what Savithri has said. And the fifth step does not belong to Gowri at all. The recording goes to an auditor. That is the concurrent audit.
+N013 · Fourth step: Gowri compares the face on the screen with the photograph in the Aadhaar record, and the details with what Savithri has said. And the fifth step does not belong to Gowri at all. The recording goes to an auditor, who checks the branch's work soon after it is done, while it is still fresh. That is a concurrent audit.
 
 > 1 C: "Step 4: Match live photo & details · Step 5: Concurrent audit BEFORE account turns operational"
 
@@ -72,7 +72,7 @@ N015 · So those are the steps. And what can spoil the call? First, the place. S
 
 > 1 C: "Customer must be physically in India (live GPS + Indian IP)"
 
-N016 · What if the address is from abroad, or if somebody hides the true address behind a false one? Then the system must block the call.
+N016 · What if the address is from abroad? Or if somebody hides the true address behind a false one, which some people do with a VPN? Then the system must block the call.
 
 > 1 C: "Foreign IP or spoofed IP = BLOCK immediately"
 
@@ -80,13 +80,17 @@ N017 · Second, a whisper. Suppose Gowri asks, what is your date of birth, and a
 
 > 1 C: "Any prompting at customer end = REJECT account opening"
 
-N018 · And third, the recording. It stays in India, on servers in India, and it is kept for five years after the customer has left the bank. One thing more, for paper copies: if Aadhaar is not being authenticated, the number on the copy must be blacked out.
+N018 · And third, the recording. It stays in India, on servers in India, and it is kept for five years after the customer has left the bank.
 
 > 1 C: "V-CIP recordings: stored in India · kept 5 years after relationship ends · redact Aadhaar when auth not needed"
 
+N018a · Keerthana looks at her own tray. There lie photocopies of Aadhaar cards that customers left at the counter. If we do not check the Aadhaar electronically, says Gowri, the number on the copy must be blacked out. Nobody needs to read it in our files.
+
+> 1 C: "Aadhaar not authenticated → number on the copy blacked out"
+
 N019 · Try one. An Indian working in Dubai joins the call. His VPN shows an address in Mumbai, and he holds a printed sheet of his e-PAN up to the camera. What is wrong here?
 
-> 1 C: "Caller in Dubai · VPN shows Mumbai · printed e-PAN: what is wrong?" · H: 8 s
+> 1 C: "Caller in Dubai · VPN shows Mumbai · printed e-PAN: what is wrong?" · H: 10 s
 
 N020 · Two things. He is not in India, and his address is a false one, so the call must be blocked. And a printed e-PAN is not accepted on a video call.
 
@@ -120,7 +124,7 @@ N026 · Did you hear the word foreign? In RBI's KYC rules our own ministers are 
 
 N027 · Two questions for you. A member of the Karnataka legislature opens a savings account here. Is he a PEP under RBI's rules? And a schoolteacher, low risk, gave her KYC in twenty twenty. By which year must it be updated?
 
-> 1 C: "Karnataka MLA: a PEP? · Low-risk teacher, KYC in 2020: next by?" · H: 8 s
+> 1 C: "Karnataka MLA: a PEP? · Low-risk teacher, KYC in 2020: next by?" · H: 10 s
 
 N028 · He is not a PEP, because his office is Indian, not foreign. And the teacher has time till twenty thirty, ten years.
 
@@ -128,7 +132,7 @@ N028 · He is not a PEP, because his office is Indian, not foreign. And the teac
 
 ## Wire transfers, stale cheques, cash drafts, PAN and UCIC
 
-N029 · Just before lunch Veeresh comes in. He has a hardware shop near the market, he has four errands, and he is in a hurry.
+N029 · So we know who our customers are. But money can also run through a bank for people whom nobody knows. Just before lunch Veeresh comes in. He has a hardware shop near the market, he has four errands, and he is in a hurry. Watch what Keerthana asks him.
 
 > 1 C: "Veeresh (hardware shop owner): 4 errands at the counter"
 
@@ -148,11 +152,11 @@ N033 · In the exam they put five lakh there. It is fifty thousand. And nobody m
 
 > 1 C: "Threshold = Rs 50,000 (NOT Rs 5 lakh) · structuring below Rs 50,000 is prohibited"
 
-N034 · So the cousin's thirty thousand may go without the full details on it. But if the other bank or an authority asks for them, we must give them within three working days.
+N034 · So the cousin's thirty thousand may travel without the full details. But we write them down here at the branch. If the other bank or an authority asks for them, we must give them within three working days.
 
 > 1 C: "Walk-in domestic without full data attached: furnish within 3 working days of request"
 
-N035 · There is one more case, between two countries. The money arrives from abroad with all the names, but the old system inside India cannot carry them further. Then the bank in the middle must keep those details itself, for at least five years.
+N035 · Sometimes the money passes through a bank in the middle. It comes from abroad with all the names, and the payment system inside India has no room to carry them on to the last bank. Then the bank in the middle must keep those details itself, for at least five years.
 
 > 1 C: "Intermediary bank (technical limit on cross-border info): keep records >= 5 years"
 
@@ -168,7 +172,7 @@ N038 · Second errand. Veeresh finds a cheque in his shirt pocket. It is four mo
 
 > 1 C: "Veeresh's 4-month-old cheque"
 
-N039 · A cheque lives for three months from the date written on it. The same goes for a demand draft, a pay order and a banker's cheque. After that the bank must not pay. An old book says six months. That was changed in April twenty twelve.
+N039 · A cheque is good for three months from the date written on it. Not a day more. And three papers that the bank itself writes have the same life: the demand draft, the pay order and the banker's cheque. An old book says six months. That was changed in April twenty twelve.
 
 > 1 C: "Stale after 3 months (cheque, DD, PO, BC) · old rule: 6 months prior to Apr 2012"
 
@@ -176,7 +180,7 @@ N040 · He tries another one. This cheque is for my brother, and it is crossed a
 
 > 1 C: "Account payee cheque: collect ONLY for the named payee"
 
-N041 · Is there no exception at all? One, and it is small. Some people have an account only in a co-operative credit society. If the cheque is for such a member, the society's bank may collect it for the society, up to fifty thousand rupees.
+N041 · Is there no exception at all? One, and it is small. A co-operative credit society is a savings club of its members. It is not a bank, so it keeps its own account with a bank. If a member brings his account payee cheque to the society, the society's bank may collect it, up to fifty thousand rupees.
 
 > 1 C: "Sole exception: up to Rs 50,000 for co-operative credit society customers (constituents = payees)"
 
@@ -184,15 +188,15 @@ N042 · Third errand. He puts sixty thousand rupees in cash on the glass. A dema
 
 > 1 C: "Rs 60,000 cash for a demand draft?"
 
-N043 · Take the cash back, says Keerthana, and pay from your account. From fifty thousand rupees upwards, a draft may not be bought with cash. An NEFT, an IMPS and a traveller's cheque also may not. The money must come from an account or by a cheque, so that it leaves a trail.
+N043 · Take the cash back, says Keerthana, and pay from your account. From fifty thousand rupees upwards, a draft may not be bought with cash. The same holds when you send money by NEFT or IMPS, and when you buy a traveller's cheque. The money must come from an account or by a cheque, so that it leaves a trail.
 
 > 1 C: "DD / MT / TT / NEFT / IMPS / TC >= Rs 50,000: account debit or cheque ONLY (no cash)"
 
-N043a · And my supplier will not know that it came from me, says Veeresh. He will. The name of the person who buys the draft must stand on its face. On a pay order and a banker's cheque too.
+N043a · And my supplier will not know that it came from me, says Veeresh. He will. The name of the person who buys the draft is printed on the front of it. On a pay order and a banker's cheque too.
 
 > 1 C: "Purchaser's name MUST appear on the face of DD / PO / BC"
 
-N044 · For the income tax there is one more paper. Rule one hundred and fourteen B lists when a bank must take the PAN and verify it, and opening an account is on that list. And if a customer has no PAN? Then he signs Form sixty.
+N044 · The tax office wants a trail as well. Rule one hundred and fourteen B lists when a bank must take the PAN and verify it, and opening an account is on that list. And if a customer has no PAN? Then he signs Form sixty.
 
 > 1 C: "Income Tax Rule 114B: verify PAN / e-PAN (or Form 60 if no PAN)"
 
@@ -204,7 +208,7 @@ N046 · Every customer gets one number in the whole bank, new or old, a person o
 
 > 1 C: "UCIC = Unique Customer Identification Code · allotted to all new & existing customers"
 
-N047 · What is it good for? The bank has checked the man, not the account. So if his KYC is in order, he can open the next account without a new identity check. And there is a second use. All his accounts in all branches stand under one number, so nobody can hide by spreading his money over five branches.
+N047 · What is it good for? The bank has checked the man, not the account. So if his KYC is in order, he can open the next account without a new identity check. And there is a second use. The bank sees all his accounts in all branches together, so nobody can hide by spreading his money over five branches.
 
 > 1 C: "UCIC: 1. No fresh ID CDD for new account in same bank · 2. Consolidates all accounts across branches for AML monitoring"
 
@@ -218,11 +222,11 @@ N049 · You should not have to, says Gowri. The papers of all customers go to on
 
 > 1 C: "CKYCR = Central KYC Records Registry · operated by CERSAI (authorised by GoI)"
 
-N050 · CERSAI is really the register for loans against property. Its full name is on the board. You need only remember that the KYC registry is run by CERSAI, not by RBI. Past exams have asked for this name again and again.
+N050 · CERSAI was set up as the register of loans against property, so that nobody pledges the same house to two banks. Then it got the KYC registry too. So not RBI, but CERSAI. Past exams have asked for this name again and again.
 
 > 1 C: "Operator of CKYCR = CERSAI · Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
-N051 · So when we open an account, we send the KYC record there. We have ten days. This too has come up again and again. It stands in the money laundering rules, rule nine, one A.
+N051 · So when we open an account, we send the KYC record there. We have ten days. This too has come up again and again. The ten days come from rule nine, one A, of the money laundering rules.
 
 > 1 C: "PML Rule 9(1A): upload new KYC records to CKYCR within 10 days"
 
@@ -242,11 +246,11 @@ N055 · And if there was a mistake in the record, who answers for it? Not the on
 
 > 1 C: "Responsibility for ID/address check = last uploading RE (w.e.f. 29 Dec 2025)"
 
-N056 · Let us test it. On Monday a college student opens her first account with us. On Tuesday an old customer gives us a new address. How many days do we have for each, to send it to the registry?
+N056 · Let us test it. Veeresh opened his account with us in twenty fifteen, long before all this. Today he brings a new address. His neighbour opened her first account this morning. For whose record do we have less time, and how many days?
 
-> 1 C: "Check: New account opened Monday · Address updated Tuesday · CKYCR deadlines?" · H: 6 s
+> 1 C: "Old customer, new address · New customer, first account → who has less time? How many days?" · H: 8 s
 
-N057 · Ten days for the student, because her record is new. Seven days for the old customer, because it is only a change.
+N057 · For Veeresh. His is a change, seven days. Hers is a new record, ten days.
 
 > 1 C: "New account = 10 days · Updated KYC = 7 days"
 
@@ -256,11 +260,11 @@ N058 · It is afternoon, and the hall is quiet. All papers are clean, says Keert
 
 > 1 C: "Opening the account cleanly is half the job · ongoing monitoring is the other half"
 
-N059 · What would make you look twice? A very big payment, or one so complicated that nobody can explain it. RTGS payments belong here too. Then, an account that crosses the limits the bank has set for it.
+N059 · What would make you look twice, asks Gowri. Four things. First, a very big payment, by RTGS for example, or one so complicated that nobody can explain it. Second, an account that crosses the limits the bank has set for it.
 
 > 1 C: "Watch: 1. Large/complex transactions (incl. RTGS) · 2. Threshold breaches"
 
-N060 · And here is one. The balance is four thousand rupees, but forty lakh went in and out this month. And another: somebody deposits cheques of other people, and next morning takes out everything in cash. All four must be watched closely.
+N060 · Third, a balance that does not fit the traffic: four thousand rupees lie there, but forty lakh went in and out this month. And fourth, somebody deposits cheques of other people, and next morning takes out everything in cash. All four must be watched closely.
 
 > 1 C: "Watch: 3. High turnover vs low balance · 4. Third-party cheques → large cash withdrawals"
 
@@ -268,7 +272,7 @@ N061 · Gowri clicks on the next name. This company sells face cream, but its me
 
 > 1 C: "MLM (Multi-level Marketing) company accounts: close monitoring"
 
-N062 · What are the signs? Small amounts of cash from many towns across the country. Or a bundle of cheques, all for nearly the same amount. Then we do not wait. We report at once, and to two places: to RBI, and to the Financial Intelligence Unit, FIU-IND.
+N062 · What are the signs? Small amounts of cash from many towns across the country. Or a bundle of cheques, all for nearly the same amount. Then we do not wait. We report at once, and to two places: to RBI, and to the Financial Intelligence Unit, FIU-IND, the government office that reads such reports from all banks.
 
 > 1 C: "MLM red flags (small nationwide cash deposits / bulk similar cheques) → report immediately to RBI AND FIU-IND"
 
@@ -280,7 +284,7 @@ N064 · The bank asks the student, please explain. From the day his answer comes
 
 > 1 C: "SOP Timeline 1: decide on customer's explanation within 7 calendar days"
 
-N065 · Meanwhile the bank may have put a hold, so that no money goes out. For how long? If neither the police nor another authority has asked to continue it within thirty days, and the bank's own closer check finds nothing wrong, the hold must go on the thirty-first day.
+N065 · Meanwhile the bank may have put a hold, so that no money goes out. For how long? Thirty days. If by then neither the police nor another authority has asked for more time, and the bank's own closer check finds nothing wrong, the hold is lifted on the thirty-first day.
 
 > 1 C: "No authority direction in 30 calendar days → lift debit hold on 31st day (if EDD ok)"
 
@@ -290,7 +294,7 @@ N065a · And if the student complains about all this, his complaint must also be
 
 ## Mangaluru, Netravati Commercial Bank
 
-N066 · Now we go down to the coast, to Netravati Commercial Bank in Mangaluru. Rohan has a full day, and you are quicker than he is.
+N066 · That was a full day in Hosapete. Now you do the work yourself. We go down to the coast, to Netravati Commercial Bank in Mangaluru. Rohan has a full day too, and you are quicker than he is.
 
 > 1 C: "Case: Netravati Commercial Bank, Mangaluru · Officer Rohan · 5 questions"
 
@@ -310,11 +314,11 @@ N070 · No. Firoz has one UCIC for the whole bank. His identity has been checked
 
 > 1 C: "No fresh ID CDD needed: CDD applies at UCIC level across branches of same bank"
 
-N071 · Sudhakar wants a demand draft for a timber merchant, and he has fifty-five thousand rupees in cash. Can Rohan take it? And whose name must stand on the draft, besides the merchant's?
+N071 · Sudhakar wants a demand draft for a timber merchant, and he has fifty-five thousand rupees in cash. Can Rohan take it? And besides the merchant's name, whose name will be on the draft?
 
-> 1 C: "3. Rs 55,000 cash for a DD · allowed? Whose name on face?" · H: 6 s
+> 1 C: "3. Rs 55,000 cash for a DD · allowed? Whose name on face?" · H: 9 s
 
-N072 · Not in cash, because it is over the line of fifty thousand. He pays from his account or by cheque. And Sudhakar's own name must be on the face of the draft.
+N072 · Not in cash, because it is over the line of fifty thousand. He pays from his account or by cheque. And Sudhakar's own name must be on the front of the draft.
 
 > 1 C: "No cash (>= Rs 50,000 = account debit or cheque) · purchaser's name on face of DD"
 
@@ -354,7 +358,7 @@ N080 · At least three times, and at least one of them by letter.
 
 N081 · Three. Which statement is wrong? A: every payment across the border carries the sender's details. B: a payment inside India by somebody without an account needs them from fifty thousand rupees. C: if a payment was split on purpose, it needs them only from five lakh rupees.
 
-> 1 C: "3. Which is wrong? A: cross-border, always · B: walk-in, from ₹50,000 · C: split on purpose, only from ₹5 lakh" · H: 8 s
+> 1 C: "3. Which is wrong? A: cross-border, always · B: walk-in, from ₹50,000 · C: split on purpose, only from ₹5 lakh" · H: 12 s
 
 N082 · C is wrong. Splitting does not raise the line. It stays at fifty thousand rupees.
 
@@ -362,9 +366,9 @@ N082 · C is wrong. Splitting does not raise the line. It stays at fifty thousan
 
 N083 · Four. A pay order is dated first March. Somebody brings it on tenth June. May the bank pay?
 
-> 1 C: "4. Pay order dated 1 March, brought on 10 June: pay?" · H: 5 s
+> 1 C: "4. Pay order dated 1 March, brought on 10 June: pay?" · H: 9 s
 
-N084 · No. Three months were over on first June. A pay order is no better than a cheque here.
+N084 · No. Three months were over on first June. For a pay order the same three months count as for a cheque.
 
 > 1 C: "No: more than 3 months"
 
@@ -392,17 +396,17 @@ N089 · Two, eight and ten. Third: who must approve the account of a Politically
 
 N090 · Senior management. And the last: who runs the central KYC registry, and how many days does a bank have for a new record?
 
-> 1 C: "Senior management · 4. CKYCR: run by? New record: days?" · H: 5 s
+> 1 C: "Senior management · 4. CKYCR: run by? New record: days?" · H: 8 s
 
 N091 · CERSAI, and ten days.
 
 > 1 C: "CERSAI · 10 days"
 
-N092 · Look at the map once more. In the middle is one customer. We checked her on a video call, and we check her again every few years. We know who sends money and who buys a draft. One number for her in our bank, one record for the whole country. And then we watch.
+N092 · Tell it to a friend on the way home. In the middle is one customer. We checked her on a video call, and we check her again every few years. We know who sends money and who buys a draft. One number for her in our bank, one record for the whole country. And then we watch.
 
 > 1 M: centre "A04b: KYC in Action" · "V-CIP: par with F2F; XML <=3 working days; PAN/e-PAN (no print); Indian IP/GPS; no prompting; concurrent audit; store in India 5 yrs" · "Ongoing & PEPs: Re-KYC 2/8/10 yrs; >=3 intimations (>=1 letter); PEP = foreign official + senior mgmt approval" · "Wires & Counter: Wire >=Rs 50k walk-in (all cross-border/a/c holder); 3 workdays info; 5 yr intermediary; stale 3 mo; a/c payee Rs 50k co-op; DD >=Rs 50k no cash; Rule 114B PAN/Form 60; UCIC" · "CKYCR & Monitoring: CERSAI; 10d new / 7d update; Ind 1 Jan 2017 / LE 1 Apr 2021; last uploading RE liable; MLM → RBI+FIU-IND; Mule SOP (Jul 2027): 7d decision, 31st day lift hold, 30d grievance"
 
-N093 · Something to think about till we meet again. A girl of thirteen comes in with her mother. She wants a savings account, and she also asks for an overdraft of two thousand rupees. Gowri says yes to one and no to the other. Which, and why?
+N093 · Something to think about till we meet again. A girl of thirteen comes in with her mother. She wants a savings account, and she would also like to take out two thousand rupees more than she has in it. That is called an overdraft. Gowri says yes to one and no to the other. Which, and why?
 
 > 1 C: "Homework: 13-year-old SB account (yes) vs Rs 2,000 overdraft (no) · what changes at 18?"
 

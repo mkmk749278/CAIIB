@@ -1,6 +1,6 @@
 # A06b · "Accounts of Companies, Trusts and Societies" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **r1 (24 Dec 2026)** · Gemini 1 · 25 of 25 past questions, 11 of 11 facts · `script_check.py` PASS
+- Status: **c2, live rewrite by Claude on a Gemini draft**
 - Syllabus: A4.2 Non-individual accounts (Steps 5–6): Companies (OPC, Private, Public, Government, MOA/AOA, Form INC-20A, Board Resolution, joint operation, corporate partner), Trusts, and Cooperative Societies.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Srinivas (spice-packing company director), Meenakshi (temple & school trustee), Hanumantha (weavers' cooperative secretary). Case: Tungabhadra Bank, Ballari: Deepa (branch officer), Kiran, Anitha, Ramesh, Padma.
@@ -10,231 +10,267 @@
 
 ## Warm-up
 
-N001 · Welcome back to Kadamba Bank in Hosapete. Earlier today Keerthana handled sole traders, partnerships, LLPs, and joint families; now three more folders wait on her counter.
+N001 · Welcome back to Kadamba Bank in Hosapete. The other two trustees have come too, as Gowri asked, so today there are not enough chairs at Keerthana's desk.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Srinivas wants a current account for his newly formed spice-packing company. Behind him stands Meenakshi with a thick green deed for a temple and school trust, and Hanumantha from the weavers' cooperative society.
+N002 · Srinivas packs spices, and he has a new company with a new letterhead. Meenakshi looks after a temple and its school, and she carries a green deed. And Hanumantha is the secretary of the weavers' cooperative society.
 
 > 1 C: "Three accounts today: Company · Trust · Cooperative Society"
 
-N003 · Keerthana reaches for the partnership mandate form. Gowri touches her arm. A company, a trust, and a society are each separate legal worlds, she says. Before you open one, ask who created it, what paper gives it power, and who is allowed to sign.
+N003 · Keerthana reaches for the partnership form. Gowri holds her wrist. None of the three is a partnership, she says. A company, a trust and a society were each born in another way. So ask each of them three things. Show me that you exist. Show me what you are allowed to do. And who may sign?
 
 > 1 C: "Ask first: What proves existence? · What sets powers? · Who may sign?"
 
 ---
 
-## Companies: Types, Member Limits and Government Ownership
+## Companies: Birth, Kinds, and Who Owns Them
 
-N004 · Start with Srinivas's folder. He places a paper carrying the Registrar of Companies stamp on the glass. That is the Certificate of Incorporation, says Thimmaiah, and it is conclusive proof that the company legally exists.
+N004 · Srinivas is quick. He lays a stamped paper from the Registrar of Companies on the glass. Born last month, he says. Thimmaiah nods. That is the Certificate of Incorporation. It is the final proof that the company exists.
 
 > 1 C: "Certificate of Incorporation = conclusive proof of a company's legal existence"
 
-N005 · Why does a company need a birth certificate? Because under the Companies Act of twenty thirteen, a company is an artificial legal person separate from its owners, with perpetual succession, meaning a member's or director's death never ends the company.
+N005 · Why does a company need a birth certificate, asks Keerthana. Because in law it is a person of its own. You remember the L-L-P, it was the same there. Srinivas may die, and his company lives on. That is perpetual succession.
 
-> 1 C: "Separate legal person · Perpetual succession (death of member/director does NOT end company)"
+> 1 C: "Companies Act, 2013 · Separate legal person · Perpetual succession"
 
-N006 · Srinivas asks what types of companies exist by member liability. There are exactly three valid types: a company limited by shares, a company limited by guarantee, and an unlimited company. If an option mentions a company limited by liability insurance, leave it; no such type exists.
+N006 · On the letterhead stands the word Limited. What is limited, asks Keerthana, its life? Thimmaiah laughs. No. What the owners can lose, if it fails. And there are three ways to answer that.
 
-> 1 C: "Companies Act s. 3(2): Limited by shares · Limited by guarantee · Unlimited (NOT liability insurance)"
+> 1 C: "Three company types by member liability (s. 3(2))"
 
-N007 · Now look at how many owners a company may have. Keep three clean numbers in mind: one, two to two hundred, and seven to unlimited.
+N006a · In most companies an owner can lose only the part of his shares that he has not paid yet. That is limited by shares. In some he has promised a fixed sum for the day the company closes. That is limited by guarantee. And in an unlimited company he can lose everything.
+
+> 1 C: "1. Limited by shares · 2. Limited by guarantee · 3. Unlimited"
+
+N006b · Srinivas has heard of a fourth one, limited by liability insurance. Gowri shakes her head. The law knows no such company. But the exam does, as a wrong option.
+
+> 1 C: "NOT valid: 'company limited by liability insurance'"
+
+N007 · Srinivas has four owners on his list. Is that too many, he asks, or too few? That depends on which company you want. You can build one for yourself alone, one for a closed circle, or one for the whole town.
 
 > 1 C: "Member limits: OPC = 1 · Private = 2 to 200 · Public = 7 to unlimited"
 
-N008 · First, a One Person Company, or OPC. Srinivas says his sister wants to run a solo food brand as a company. An OPC is a private company formed by one single Indian citizen, with one mandatory nominee named in its charter with written consent to take over on death or incapacity.
+N008 · Alone, says Srinivas, that is my sister. She sells pickles, and she wants no partner. Then she needs a One Person Company, an O-P-C. It is a private company with one member. She must be an Indian citizen, but she may live in Dubai.
 
-> 1 C: "OPC (s. 2(62) & s. 3(1)(c)): 1 member (Indian citizen) + 1 mandatory nominee in MOA"
+> 1 C: "OPC (s. 2(62) & s. 3(1)(c)): 1 member (natural person, Indian citizen — resident or NRI)"
 
-N009 · Can his sister later turn her OPC into a regular private or public company? Yes, voluntarily at any time. The old two-year waiting period and capital ceilings were removed in twenty twenty-one.
+N008a · But a company does not die, says Keerthana, and its only owner can. Exactly. So she must write one more name into the company's charter, and that person must agree in writing. This is the nominee. If something happens to her, he becomes the member.
 
-> 1 C: "OPC conversion: voluntary at ANY time (old 2-year lock-in removed in 2021)"
+> 1 C: "OPC mandatory nominee: 1 nominee named in MOA with prior written consent"
 
-N010 · Second, a private limited company, like Srinivas's own firm. It needs at least two members and allows at most two hundred members, excluding present and past employees, with joint holders counted as one. An old book says fifty; that changed in twenty thirteen.
+N009 · And if she wants investors one day, must she wait two years? No, says Gowri. She may change it into a private or a public company at any time. The two years, and the old limits on its size, ended in twenty twenty-one.
 
-> 1 C: "Private Ltd (s. 2(68)): Min 2, Max 200 members (excl. employees; old 1956 limit was 50)"
+> 1 C: "OPC conversion: voluntary at ANY time (2-year lock-in & limits removed in 2021)"
 
-N011 · A private company puts Private Limited at the end of its name and is strictly barred from inviting the public to buy its shares or securities.
+N010 · You yourself chose the closed circle, the private limited company. It has at least two members and at most two hundred. Your workers who hold shares are not counted, and two people who hold a share together are counted as one. An old book says fifty. That was before twenty thirteen.
 
-> 1 C: "Private Ltd: name ends 'Private Limited' · BARRED from public invitation for securities"
+> 1 C: "Private Ltd (s. 2(68)): Min 2, Max 200 (excl. employees; joint = 1; old 1956 limit was 50)"
 
-N012 · Third, a public limited company. It needs at least seven members and has no upper limit at all. It may invite the public to subscribe to its shares, and its name ends with Limited unless it is a non-profit company.
+N011 · A closed circle does not shout in the market. So a private company may not invite the public to buy its shares. You see it in the name: it ends with Private Limited.
 
-> 1 C: "Public Ltd (s. 3(1)): Min 7, Max unlimited · May invite public · Suffix 'Limited'"
+> 1 C: "Private Ltd (s. 2(68)(iii)): BARRED from public invitation · Name ends 'Private Limited'"
 
-N013 · Thimmaiah raises a finger. What if a big public company buys control of Srinivas's private company so it becomes a subsidiary? Even if its articles stay private, the law treats a private subsidiary of a public company as a deemed public company.
+N012 · And if I want to sell shares to all of Hosapete? Then you need a public limited company. It begins with seven members, and there is no upper limit. Its name ends with Limited alone. These numbers have come up often in past exams.
+
+> 1 C: "Public Ltd (s. 3(1)): Min 7, Max unlimited · May invite public · Suffix 'Limited' (unless s. 8)"
+
+N013 · Srinivas has one worry. A big public company wants to buy most of my shares. Do we stay private? On your letterhead, perhaps. In law, no. A company under a public company is treated as public itself. It is called a deemed public company.
 
 > 1 C: "Deemed public company (s. 2(71) proviso): private subsidiary of a public company"
 
-N014 · A private company with one hundred and eighty members becomes a subsidiary of a public limited company. Under the Companies Act, is it still a private company or a deemed public company?
+N014 · Now you. A small dairy company has forty members, and nobody may sell a share to an outsider. A listed food giant buys sixty per cent of it. The manager says, nothing has changed, we are private. Is he right?
 
-> 1 C: "Private company (180 members) becomes subsidiary of Public company -> status?" · H: 5 s
+> 1 C: "Private firm (40 members) bought 60% by Public company · still private?" · H: 6 s
 
-N015 · A deemed public company. Being a subsidiary of a public company makes it a deemed public company in law.
+N015 · He is wrong. Its new mother is a public company, so the law treats the dairy as public too.
 
-> 1 C: "Deemed public company"
+> 1 C: "Wrong: it is a deemed public company"
 
-N016 · Next, Srinivas points to the state-owned sugar mill down the highway and asks when a company counts as a Government company. When not less than fifty-one per cent of its paid-up share capital is held by the Central Government, one or more State Governments, or both, including its subsidiaries.
+N016 · Outside the window a lorry of the sugar mill goes by. The State owns half of that mill, says Srinivas, so that is a Government company. Half is not enough, says Gowri. With fifty per cent you can still lose the vote.
 
-> 1 C: "Government company (s. 2(45)): >= 51% paid-up share capital held by Central/State Govt (incl. subsidiaries)"
+> 1 C: "50% government holding = a tie, NOT a Government company"
 
-N017 · Paid-up share capital is the share money actually paid into the company. Why fifty-one per cent and not fifty? Because fifty is a tie; fifty-one gives clear voting control.
+N017 · It must be at least fifty-one per cent of the paid-up share capital, the money that the owners have really paid in for their shares. The Centre may hold it, or a State, or several of them together. And a company under a Government company is one too.
 
-> 1 C: "Threshold is >= 51% (NEVER 50%)"
+> 1 C: "Government company (s. 2(45)): >= 51% paid-up share capital (Central / State / both, incl. subsidiaries)"
 
-N018 · Let us try a quick sum on that line. A company has ten crore rupees of paid-up share capital. The Central Government holds two point six crore rupees, and a State Government holds two point five crore rupees. Is it a Government company?
+N018 · Try a quick sum. A power company has ten crore rupees of paid-up share capital. The Central Government holds two point six crore, and a State Government holds two point five crore. Is it a Government company?
 
-> 1 C: "Paid-up capital ₹10 Cr · Central Govt ₹2.6 Cr + State Govt ₹2.5 Cr -> Govt company?" · H: 12 s
+> 1 C: "Paid-up capital ₹10 Cr · Central ₹2.6 Cr + State ₹2.5 Cr · Govt company?" · H: 15 s
 
-N019 · Yes. Add the two government holdings: two point six plus two point five equals five point one crore rupees. Divide five point one by ten and multiply by one hundred: that is fifty-one per cent. Check it another way: fifty-one per cent of ten crore is five point one crore, and it meets that line exactly.
+N019 · Yes. Two point six plus two point five is five point one crore. Divide by ten and multiply by one hundred: fifty-one per cent. The other way: fifty-one per cent of ten crore is five point one crore, right on the line.
 
-> 1 C: "2.6 + 2.5 = 5.1 Cr · 5.1 ÷ 10 × 100 = 51% (>= 51%) -> YES"
+> 1 C: "2.6 + 2.5 = 5.1 Cr · 5.1 ÷ 10 × 100 = 51% (>= 51%) → YES"
 
 ---
 
-## MOA, AOA, Commencement and Operating a Company Account
+## The Two Booklets, Starting Business, and Operating the Account
 
-N020 · Now Keerthana opens the two thick booklets in Srinivas's folder: the Memorandum of Association and the Articles of Association. Why does a bank read both before opening an account? Because one fixes what the company may do outside, and the other fixes how it runs inside.
+N020 · Birth is clear. Now the second question: what may this company do? Srinivas has two thick booklets for that. Why two, asks Keerthana. One is for the world outside, says Gowri. The other is for the people inside.
 
-> 1 C: "MOA = external charter · AOA = internal management rules"
+> 1 C: "MOA = external charter (faces outsiders) · AOA = internal management rules"
 
-N021 · The Memorandum of Association, or MOA, is the supreme charter facing outsiders. It carries six clauses: Name and State of Registered Office; Objects and Liability; Share Capital; and the Subscription or Association clause showing each subscriber takes at least one share.
+N021 · The one for the world is the Memorandum of Association, the M-O-A. It has six clauses. Who are you? That is the name. Where do you live? The State of the registered office. And what will you do? The objects.
 
-> 1 C: "MOA (s. 4) — 6 clauses: Name · Regd Office State · Objects · Liability · Capital · Subscription (>=1 share)"
+> 1 C: "MOA (s. 4) — supreme charter · Clauses 1–3: Name · Registered Office State · Objects"
 
-N022 · Why must a banker read the Objects clause carefully? Because any act or loan outside the MOA is ultra vires, meaning beyond powers, and legally void, so the bank may never recover that loan.
+N021a · Then the money. How much can the owners lose, that is liability. How big is it, that is share capital. And at the end the founders sign for their first shares, that is subscription. In your sister's company the nominee stands here too. The names of managers do not.
 
-> 1 C: "Beyond MOA = ultra vires & VOID (loan outside MOA objects may be irrecoverable)"
+> 1 C: "MOA Clauses 4–6: Liability · Capital · Subscription (>=1 share) · (+ Nominee for OPC)"
 
-N023 · The Articles of Association, or AOA, sit below the MOA. They lay down internal management rules, meeting procedures, and directors' borrowing powers. An act beyond the AOA but still inside the MOA can be ratified later by the shareholders.
+N022 · A banker opens the objects clause first. Srinivas packs spices. Suppose he borrows from us to run a cinema, and the objects say nothing about a cinema. Then the loan is outside the company's powers. Lawyers say ultra vires. It is void, and we may never see the money again. This has come up often in past exams.
+
+> 1 C: "Beyond MOA = ultra vires & VOID (loan may be irrecoverable)"
+
+N023 · The booklet for the people inside is the Articles of Association, the A-O-A. How are meetings held? How much may the directors borrow? If they go over that limit, but stay inside the memorandum, it can be healed. The shareholders may approve it afterwards.
 
 > 1 C: "AOA (s. 5): subordinate to MOA · internal management & directors' powers · beyond AOA can be ratified"
 
-N024 · A textile company's MOA permits only cloth trading, yet its directors apply for a bank loan to build a luxury hotel. Is that loan valid or ultra vires?
+N024 · Two companies want a loan. The first one stores potatoes, its objects say only cold storage, and it wants to build a petrol pump. The second stays with its potatoes, but its directors borrow more than the articles allow. Which of the two can the shareholders still save?
 
-> 1 C: "MOA allows cloth trading only · loan sought for luxury hotel -> valid or ultra vires?" · H: 5 s
+> 1 C: "1. Cold storage → petrol pump (outside MOA) · 2. Directors over the AOA borrowing limit · Which can be ratified?" · H: 8 s
 
-N025 · Ultra vires and void, because building a hotel lies outside the company's MOA objects.
+N025 · Only the second. That was a mistake against the articles. The petrol pump is outside the memorandum. It is ultra vires and void, and nobody can approve it afterwards.
 
-> 1 C: "Ultra vires & void (outside MOA)"
+> 1 C: "Ultra vires & void (outside MOA objects)"
 
-N026 · Before Srinivas starts trading or borrowing, Gowri checks one more statutory paper. A company with share capital must file a director's declaration, Form INC-twenty A, with the Registrar within one hundred and eighty days of incorporation confirming that subscribers have paid for their shares.
+N026 · So Srinivas is born, and he sells what he promised to sell. Then give me the loan today, he says. One thing first, says Gowri. Have your founders really paid for their shares? The directors must declare that to the Registrar, in Form I-N-C twenty A.
 
-> 1 C: "Form INC-20A (s. 10A): file within 180 days of incorporation before business or borrowing"
+> 1 C: "Form INC-20A (s. 10A): director's declaration within 180 days of incorporation"
 
-N027 · Without that one-hundred-and-eighty-day declaration, the company cannot legally commence business or exercise borrowing powers.
+N027 · They have one hundred and eighty days for it, from the birth of the company. And until it is filed, the company may not start its business, and it may not borrow.
 
-> 1 C: "No Form INC-20A -> cannot commence business or borrow"
+> 1 C: "No Form INC-20A → cannot commence business or borrow"
 
-N028 · Now what papers must Keerthana collect to open Srinivas's company account? Certified copies of the Certificate of Incorporation, MOA, AOA, the company's PAN, a Board of Directors' Resolution naming who may sign and any joint limits, and a Power of Attorney if one is used.
+N028 · He has the receipt with him. Good. Now Keerthana collects the papers of the company: the certificate, the memorandum, the articles, and its PAN.
 
-> 1 C: "Company account KYC: COI · MOA · AOA · PAN · Board Resolution · POA (if any)"
+> 1 C: "Company KYC (RBI KYC Directions, 2025, Para 33): COI · MOA · AOA · PAN"
 
-N029 · Alongside those papers, Keerthana takes individual KYC of every authorised signatory and Beneficial Owner, meaning natural persons owning or controlling more than ten per cent of the company's shares, capital, or profits, plus senior management names and the registered office and principal business address.
+N028a · And who holds the pen? A company has no hand. So the Board of Directors meets and writes down who may open the account, who signs, and up to what amount. That is the Board Resolution. If somebody acts under a power of attorney, we take that too.
 
-> 1 C: "Signatory & BO KYC (>10% shares/capital/profits) · Senior mgmt names · Regd office & business address"
+> 1 C: "Mandatory mandate: Board of Directors' Resolution · Power of Attorney (if any)"
 
-N030 · Look closely at joint operation on a company account. The Board Resolution decides who signs jointly. If two directors must sign together and even one signature is forged, the mandate fails and the cheque is void.
+N029 · Behind the paper there are people, and we want to see them. We do the KYC of everybody who signs. And of the beneficial owner: anybody who holds more than ten per cent of the company, or of its profits.
+
+> 1 C: "Signatory & BO KYC (>10% shares/capital/profits) · Senior mgmt names · Regd & business address"
+
+N030 · My brother and I will sign every cheque together, says Srinivas. And if somebody copies my brother's signature? You know this rule from the joint account. One of the two is forged, so the whole cheque is worth nothing.
 
 > 1 C: "Joint operation per Board Resolution · Forgery of even ONE joint signature = cheque VOID"
 
-N031 · What if one director passes away after signing a cheque yesterday? Because a company has perpetual succession, a director's death does not freeze the company account, and cheques signed before death remain valid unless stopped by the company.
+N031 · And if he signs a cheque on Monday and dies on Tuesday? In the dal mill we had to stop the account. Here we do not. The company lives, and the cheque was good when he signed it. We pay it, unless the company stops it.
 
 > 1 C: "Director's death does NOT freeze company account · Pre-death cheques valid unless stopped"
 
-N032 · Can his company become a partner in a partnership firm, asks Srinivas? Yes, if its MOA allows it, says Gowri. An official backed by a Board Resolution signs for it, the bank checks natural Beneficial Owners above ten per cent, and the company carries joint and several liability like any partner.
+N032 · Srinivas has one more plan. His cousin has a partnership firm. Can my company become a partner there? Yes, if your memorandum allows it. An officer signs for it under a Board Resolution. But be careful. Your company is then liable for the debts of the firm like every other partner, jointly and severally.
 
-> 1 C: "Company as partner: YES if MOA allows · Board Resolution signs · BO >10% look-through · Joint & several liability"
+> 1 C: "Company as partner: YES if MOA allows · Board Resolution signs · BO >10% · Joint & several liability"
 
 ---
 
-## Trusts and Cooperative Societies
+## Meenakshi's Trust, and Hanumantha's Society
 
-N033 · Srinivas steps back with his checklist, and Meenakshi places her green Trust Deed on the glass. Here nobody owns the money for themselves, says Gowri. Trustees hold the property strictly for the people the trust was created to help.
+N033 · He gives his chair to Meenakshi, and she unfolds the green deed. In your company, says Gowri to Srinivas, the money works for the owners. Here nobody may take it home. Somebody once gave the land, the settlor. Three trustees look after it. And it belongs to those for whom it was given, the beneficiaries: the temple and the school.
 
-> 1 C: "Trust: trustees hold property strictly for beneficiaries per Trust Deed"
+> 1 C: "Trust: Settlor creates · Trustees manage · Property held strictly for Beneficiaries"
 
-N034 · To open a trust account, Keerthana collects certified copies of the Registration Certificate and Trust Deed plus PAN or Form sixty. She also takes KYC of trustees and Beneficial Owners with ten per cent or more interest, and lists the settlor, trustees, protector, and beneficiaries.
+N034 · How does a trust show that it exists? With its registration certificate and the trust deed. And we take its PAN. If it has none, Form sixty.
 
-> 1 C: "Trust KYC: Regn Cert · Trust Deed · PAN/Form 60 · BO (>=10%) & trustee KYC · Settlor/trustees/protector/beneficiaries"
+> 1 C: "Trust KYC (RBI KYC Directions, 2025, Para 35): Regn Cert · Trust Deed · PAN / Form 60"
 
-N035 · The Trust Deed is the boss of the account. The account operates strictly as the Trust Deed directs; if the deed is silent, all trustees must sign jointly. Trustees cannot delegate their powers to someone else unless the deed expressly allows it.
+N034a · Then the people again. The trustees, and anybody with an interest of ten per cent or more. It was fifteen, till March twenty twenty-three. And we write down all names: the settlor, the trustees, the beneficiaries, and the protector, if somebody was named to watch over the trustees.
+
+> 1 C: "Trust BO: >=10% interest (lowered from 15% in Mar 2023) · List settlor, trustees, protector, beneficiaries"
+
+N035 · My two colleagues travel a lot, says Meenakshi. May I sign alone? We look into the deed, says Thimmaiah. What the deed says, we do. If it says nothing, all three sign. And none of them may hand over the job to another person, unless the deed allows it.
 
 > 1 C: "Operated strictly per Trust Deed (jointly if silent) · No delegation unless deed allows"
 
-N036 · Meenakshi asks if the trust can open a Current Account, and if she can later mortgage trust land for a loan. Yes to the Current Account: a trust may open a Current Account, unlike a minor, who can hold only savings or term deposits with zero overdraft.
+N036 · The school collects fees, so she wants a current account. Keerthana stops. A schoolboy asked me for one last week, and I had to say no. That was a minor, says Gowri. He gets a savings account or a fixed deposit, and no overdraft. A trust may have a current account.
 
 > 1 C: "Trust CAN open a Current Account · Minor CANNOT (only SB/TD with zero overdraft)"
 
-N037 · As for borrowing or mortgaging trust property, a trustee may do so only if the Trust Deed explicitly permits borrowing and mortgaging, strictly for the trust's own purposes, with all trustees acting jointly unless the deed says otherwise.
+N037 · We also need two classrooms, says Meenakshi. Can we give you the temple land as security? Only if the deed clearly says that you may. And only for the work of the trust, and all of you together.
 
-> 1 C: "Loan/mortgage of trust property: ONLY if Trust Deed explicitly permits · strictly for trust purposes"
+> 1 C: "Loan / mortgage of trust property: ONLY if Trust Deed explicitly permits · strictly for trust purposes"
 
-N038 · Two sharp fences protect trust money from a trustee's personal troubles. A trustee can never use trust funds personally, and a trustee's personal insolvency does not touch trust property. Most important, the bank cannot set off trust balances against a trustee's personal loan, because the two accounts are not in the same right and capacity.
+N038 · Now Keerthana whispers. One of these trustees has not paid his car loan for three months. And the trust has so much money with us. Never, whispers Gowri. The money is not his. He only looks after it.
 
-> 1 C: "Trust funds protected: NO personal use · Trustee insolvency does NOT affect trust · NO set-off for personal debt"
+> 1 C: "NO personal use · NO set-off of trust funds for trustee's personal debt (different capacity)"
 
-N039 · What if all the trustees pass away and the Trust Deed says nothing about picking new ones? The trust does not vanish; the court appoints new trustees.
+N038a · You remember the word set-off. The same person must stand on both sides. Here the loan is his own, and the account is the trust's. Even if he becomes insolvent, so that he cannot pay his debts at all, nobody may touch the temple's money. This has come up often in past exams.
 
-> 1 C: "All trustees die without succession clause -> Court appoints new trustees"
+> 1 C: "Trustee's personal insolvency does NOT affect trust property"
 
-N040 · A temple trustee becomes personally insolvent and defaults on his personal vehicle loan at Kadamba Bank. Can the bank adjust his personal overdue loan from the temple trust's savings account?
+N039 · We are all over seventy, says Meenakshi. If we go, and the deed names nobody after us, does the trust die? No. The court appoints new trustees.
 
-> 1 C: "Trustee personally insolvent & owes vehicle loan -> can bank set off trust account?" · H: 5 s
+> 1 C: "All trustees die without succession clause → Court appoints new trustees"
 
-N041 · No. A trustee's personal insolvency does not affect trust property, and the bank is strictly barred from setting off trust funds against a trustee's personal debt.
+N040 · A quick test. Another trust, another town. Its treasurer took a gold loan for his daughter's wedding, and now he is insolvent. The trust wants to draw its own money for school benches. The clerk says, first the treasurer must pay. Is the clerk right?
 
-> 1 C: "No: trustee insolvency does not affect trust · NO personal set-off"
+> 1 C: "Trustee personally insolvent & defaults on home loan · set off school trust account?" · H: 6 s
 
-N042 · Last at the counter is Hanumantha, secretary of the weavers' cooperative society. To open a cooperative society account, Keerthana collects certified copies of its Registration Certificate under the Cooperative Societies Act, its Bye-laws, a Managing Committee resolution authorising the account and signatories, PAN or Form sixty, and individual KYC of the authorised signatories and Beneficial Owners.
+N041 · No. The gold loan is the treasurer's own trouble. The trust draws its money and buys the benches.
 
-> 1 C: "Cooperative Society KYC: Regn Cert · Bye-laws · Managing Committee resolution · PAN/Form 60 · Signatory & BO KYC"
+> 1 C: "No: insolvency does not affect trust · NO personal set-off"
+
+N042 · Hanumantha has waited patiently, and his turn is short. His weavers are not a company and not a trust. They are a cooperative society, registered under the Cooperative Societies Act.
+
+> 1 C: "Cooperative Society: registered under Cooperative Societies Act"
+
+N042a · So once more the three questions. Show me that you exist: the registration certificate. What may you do? That is in the bye-laws, the society's own rulebook. And who signs? A resolution of the managing committee says it.
+
+> 1 C: "Society core papers (RBI KYC Directions, 2025, Para 36–37): Regn Cert · Bye-laws · Managing Committee resolution"
+
+N042b · And of course the PAN or Form sixty, and the KYC of those who sign. Three folders, and each time it was the same three questions.
+
+> 1 C: "Plus: PAN / Form 60 · Individual KYC of authorised signatories & BOs"
 
 ---
 
 ## Ballari, Tungabhadra Bank
 
-N043 · Let us put all three accounts to work in another branch. At Tungabhadra Bank in Ballari, officer Deepa meets four customers across one busy morning.
+N043 · Your turn. In Ballari, at Tungabhadra Bank, Deepa has five visitors in one morning. Answer before she does.
 
 > 1 C: "Case: Tungabhadra Bank, Ballari · Deepa (branch officer) · 5 questions"
 
-N044 · First. Kiran incorporates a new share-capital company and walks in on day twenty asking to open a current account and take a working capital loan without filing Form INC-twenty A. May Deepa let the company borrow?
+N044 · First, Kiran. His company got its certificate twenty days ago. He asks for a loan for his stock, and he says, for that form about the shares I still have a hundred and sixty days. He counts correctly. So may Deepa give him the loan?
 
-> 1 C: "1. New share-capital company on Day 20 · no Form INC-20A -> can it borrow?" · H: 5 s
+> 1 C: "1. New share-capital company on Day 20 · no Form INC-20A · may it borrow?" · H: 6 s
 
-N045 · No. A company with share capital must file Form INC-twenty A within one hundred and eighty days of incorporation before commencing business or exercising borrowing powers.
+N045 · Not yet. He may take his time for the form. But until it is filed, the company may not borrow.
 
 > 1 C: "No: must file Form INC-20A within 180 days first"
 
-N046 · Second. Two directors of Kiran's older company sign cheques jointly. One director signs a cheque on Monday and passes away on Tuesday. Does his death freeze the company account, and what if one required joint signature on another cheque was forged?
+N046 · Second, two directors who sign together. One signed a cheque on Monday and died on Tuesday. And today there is another cheque, on which his signature was copied by somebody. What does Deepa do with the first cheque, and what with the second?
 
-> 1 C: "2. Joint signatory dies after signing · another cheque has 1 forged signature -> effect?" · H: 8 s
+> 1 C: "2. Joint signatory dies after Monday cheque · Wednesday cheque has 1 forged signature · effect?" · H: 8 s
 
-N047 · His death does not freeze the company account, because a company has perpetual succession, so Monday's cheque stays valid unless stopped. On the other cheque, forging even one required joint signature breaks the mandate and makes the cheque void.
+N047 · The first is good, because the company lives on. The second is worth nothing, because one signature is forged.
 
-> 1 C: "Death = no freeze (perpetual succession) · 1 forged joint signature = cheque VOID"
+> 1 C: "Death = no freeze (Monday valid) · 1 forged joint signature = Wednesday cheque VOID"
 
-N048 · Third. Anitha wants to form a One Person Company. How many members and nominees must she have, and can she convert it into a private company after six months without waiting two years?
+N048 · Third, Anitha. She wants a company alone. Which name must she find, besides her own? And after eight months an investor comes. Is that too early to become a private company?
 
-> 1 C: "3. OPC: members & nominees? Voluntary conversion after 6 months?" · H: 6 s
+> 1 C: "3. OPC: what else must MOA name? Must she wait 2 years to convert?" · H: 8 s
 
-N049 · Exactly one member and one mandatory nominee named in the MOA. And yes, she may convert it voluntarily at any time, because the old two-year lock-in was removed in twenty twenty-one.
+N049 · A nominee, who has agreed in writing. And it is not too early. She may change at any time.
 
-> 1 C: "1 member + 1 nominee in MOA · Voluntary conversion allowed any time"
+> 1 C: "1 mandatory nominee (written consent) · Voluntary conversion any time"
 
-N050 · Fourth. Trustee Ramesh wants to mortgage trust land to raise a loan, and asks what happens if all trustees pass away with no succession rule in the deed. What should Deepa tell him?
+N050 · Fourth, a trustee, Ramesh. He wants to give the warehouse of the trust as security for a loan. Which paper does Deepa ask for, and what must stand in it?
 
-> 1 C: "4. Trustee mortgage power? What if all trustees die with no succession clause?" · H: 6 s
+> 1 C: "4. Mortgage trust warehouse? What if all trustees die with no succession clause?" · H: 8 s
 
-N051 · He may mortgage trust property only if the Trust Deed explicitly permits borrowing and mortgaging for trust purposes. If all trustees die without a succession clause, the court appoints new trustees.
+N051 · The trust deed. It must clearly allow a mortgage, and the loan must be for the work of the trust.
 
-> 1 C: "Borrow/mortgage ONLY if Trust Deed allows · All trustees die -> court appoints new trustees"
+> 1 C: "Mortgage ONLY if Trust Deed allows · All trustees die → court appoints new trustees"
 
-N052 · Fifth. Padma comes to open a cooperative society account. Besides PAN or Form sixty and individual KYC of signatories and Beneficial Owners, what three core society papers must Deepa collect?
+N052 · And the fifth is Padma, from a dairy society. She has brought her PAN. Which three papers of the society does Deepa still need?
 
-> 1 C: "5. Cooperative Society account -> 3 core society documents?" · H: 6 s
+> 1 C: "5. Dairy cooperative society · 3 core society documents?" · H: 8 s
 
-N053 · Certified copies of the Registration Certificate under the Cooperative Societies Act, the society's Bye-laws, and the Managing Committee resolution authorising the account and signatories.
+N053 · The registration certificate, the bye-laws, and the resolution of the managing committee.
 
 > 1 C: "Registration Certificate · Bye-laws · Managing Committee resolution"
 
@@ -242,43 +278,43 @@ N053 · Certified copies of the Registration Certificate under the Cooperative S
 
 ## Five questions, the way they come in the paper
 
-N054 · Five short questions now on points we have not tested yet. One. Which single document is conclusive proof of a company's legal existence?
+N054 · Now five short ones, as the paper asks them. One. Which paper is the conclusive proof that a company exists?
 
-> 1 C: "1. Conclusive proof of a company's legal existence?" · H: 4 s
+> 1 C: "1. Conclusive proof of a company's legal existence?" · H: 5 s
 
-N055 · The Certificate of Incorporation issued by the Registrar of Companies.
+N055 · The Certificate of Incorporation, from the Registrar of Companies.
 
 > 1 C: "Certificate of Incorporation"
 
-N056 · Two. Based on member liability, which of these is not a valid company type: limited by shares, limited by guarantee, unlimited, or limited by liability insurance?
+N056 · Two. Which of these is not a kind of company? Limited by shares. Limited by guarantee. Unlimited. Limited by liability insurance.
 
-> 1 C: "2. Invalid company type by liability?" · H: 5 s
+> 1 C: "2. Not a valid company type by liability?" · H: 5 s
 
-N057 · Limited by liability insurance. The only three valid types are limited by shares, limited by guarantee, and unlimited.
+N057 · The last one. No law knows it.
 
-> 1 C: "Limited by liability insurance (invalid)"
+> 1 C: "Limited by liability insurance (not valid)"
 
-N058 · Three. Can a company become a partner in a partnership firm, and what document must permit it?
+N058 · Three. May a company become a partner in a partnership firm, and which document must permit it?
 
-> 1 C: "3. Company as partner in a firm -> allowed? Which document must permit?" · H: 5 s
+> 1 C: "3. Company as partner in a firm · allowed? Which document must permit?" · H: 6 s
 
-N059 · Yes, provided its Memorandum of Association permits it, with an authorised official signing under a Board Resolution and joint and several liability for firm debts.
+N059 · Yes, if its memorandum allows it. And then it is liable for the debts of the firm like any other partner.
 
 > 1 C: "Yes, if MOA permits · Board Resolution signs · joint & several liability"
 
-N060 · Four. Between a minor and a trust, who is permitted to open a Current Account?
+N060 · Four. Between a minor and a trust, who is allowed to open a Current Account?
 
-> 1 C: "4. Minor vs Trust -> who may open a Current Account?" · H: 4 s
+> 1 C: "4. Minor vs Trust · who may open a Current Account?" · H: 5 s
 
-N061 · A trust. A minor cannot open a Current Account because of overdraft and contractual liability risks.
+N061 · The trust. A minor may not have a current account.
 
-> 1 C: "Trust (minors may hold only SB/TD with zero overdraft)"
+> 1 C: "Trust (minors: only SB/TD with zero overdraft)"
 
 N062 · Five. What is the Beneficial Owner threshold for a company, and what is it for a trust?
 
-> 1 C: "5. BO threshold: Company vs Trust?" · H: 5 s
+> 1 C: "5. BO threshold: Company vs Trust?" · H: 8 s
 
-N063 · More than ten per cent of shares, capital, or profits for a company, and ten per cent or more interest for a trust.
+N063 · In a company, more than ten per cent. In a trust, ten per cent or more. So a person with exactly ten counts in the trust, and not in the company.
 
 > 1 C: "Company: >10% · Trust: >=10%"
 
@@ -286,34 +322,34 @@ N063 · More than ten per cent of shares, capital, or profits for a company, and
 
 ## From memory
 
-N064 · Pen down now, and four things from memory. What are the member limits for an OPC, a private company, and a public company?
+N064 · Put the pen down. Four things from memory. One. How many members: in a One Person Company, in a private company, and in a public company?
 
-> 1 C: "1. Member limits: OPC · Private · Public?" · H: 5 s
+> 1 C: "1. Member limits: OPC · Private · Public?" · H: 12 s
 
-N065 · One for an OPC, two to two hundred for a private company, and seven to unlimited for a public company. Next, what minimum paid-up share capital must government hold in a Government company?
+N065 · One. Two to two hundred. And seven, without an upper limit. Second, how much must the government hold, so that it is a Government company?
 
 > 1 C: "1 · 2–200 · 7–∞ · 2. Government company threshold?" · H: 4 s
 
-N066 · Not less than fifty-one per cent. Third, within how many days of incorporation must a share-capital company file Form INC-twenty A?
+N066 · At least fifty-one per cent. Third, how many clauses has the memorandum, and what happens to a loan outside its objects?
 
-> 1 C: ">= 51% · 3. Form INC-20A deadline?" · H: 4 s
+> 1 C: ">= 51% · 3. MOA clauses & loan outside Objects?" · H: 8 s
 
-N067 · Within one hundred and eighty days. And last: may a bank set off a trust's balance against a trustee's personal debt?
+N067 · Six. And the loan is void. The last: the deed says nothing about it. May a trustee send somebody else to do his job?
 
-> 1 C: "180 days · 4. Set-off trust balance against trustee's personal debt?" · H: 4 s
+> 1 C: "6 clauses; ultra vires & void · 4. Trustee delegation if deed is silent?" · H: 5 s
 
-N068 · Never.
+N068 · No. Only if the deed allows it.
 
-> 1 C: "Never (different right and capacity)"
+> 1 C: "No delegation unless deed allows · Joint operation if silent"
 
-N069 · That closes non-individual accounts. Companies with their Certificate of Incorporation, MOA, AOA, Board Resolution, and Form INC-twenty A. Trusts guarded strictly by the Trust Deed with zero personal set-off. And cooperative societies backed by their Registration Certificate, Bye-laws, and Managing Committee resolution.
+N069 · If a friend asks you tomorrow, begin with the three questions. Does it exist, what may it do, and who signs? A company answers with its certificate, its memorandum and its Board. A trust answers with its deed. A society answers with its bye-laws and its committee. And what belongs to a trust never pays the debts of a trustee.
 
-> 1 M: centre "Companies, Trusts & Societies" · "Company Types: COI = proof; 3 liability types (shares/guarantee/unlimited); OPC 1+1 nominee; Pvt 2–200 (no public invite); Public 7–∞; Deemed public = Pvt sub of Public; Govt >=51%" · "MOA & AOA: MOA 6 clauses (Name/State/Objects/Liability/Capital/Subscription >=1 share), beyond = ultra vires void; AOA internal (subordinate, ratifiable); Form INC-20A within 180 days" · "Company Account: COI, MOA, AOA, PAN, Board Resolution, POA, signatory & BO (>10%) KYC; joint forgery = void; director death = no freeze; corporate partner if MOA allows" · "Trust & Society: Trust Deed rules (joint if silent); BO >=10%; Trust CAN open Current A/c (minor cannot); borrow/mortgage ONLY if deed allows; no personal set-off; insolvency no effect; all die -> court appoints · Society: Regn Cert, Bye-laws, MC resolution, PAN/Form 60, KYC"
+> 1 M: centre "Companies, Trusts & Societies" · "Company Types: COI = proof; 3 liability types (shares/guarantee/unlimited); OPC 1+1 nominee (convert anytime); Pvt 2–200 (no public invite); Public 7–∞; Deemed public = Pvt sub of Public; Govt >=51%" · "MOA & AOA: MOA 6 clauses (Name/State/Objects/Liability/Capital/Subscription >=1 share), beyond = ultra vires void; AOA internal (subordinate, ratifiable); Form INC-20A within 180 days" · "Company Account: COI, MOA, AOA, PAN, Board Resolution, POA, signatory & BO (>10%) KYC; joint forgery = void; director death = no freeze; corporate partner if MOA allows" · "Trust & Society: Trust Deed rules (joint if silent, no delegation); BO >=10%; Trust CAN open Current A/c (minor cannot); borrow/mortgage ONLY if deed allows; no personal set-off; insolvency no effect; all die → court appoints · Society: Regn Cert, Bye-laws, MC resolution, PAN/Form 60, KYC"
 
-N070 · One small thought before the next class. Tomorrow morning a retired bank staff member who is also a senior citizen walks in to open a five-lakh-rupee fixed deposit, while a Municipal Corporation asks to open a Savings Bank account. Can the retired staff member claim both extra interest rates, and can Keerthana open a Savings account for the Municipal Corporation?
+N070 · Something to think about on the way home. A retired officer of our own bank, sixty-two years old, brings five lakh rupees for a fixed deposit. Staff get extra interest, and senior citizens get extra interest. Does he get both? And the municipal corporation wants a savings account. May it have one?
 
 > 1 C: "Homework: Retired staff senior citizen FD (both extra rates?) · Municipal Corp Savings A/c?"
 
-N071 · Back in Hosapete, Keerthana files Srinivas's Board Resolution, Meenakshi's green Trust Deed, and Hanumantha's Bye-laws into three separate trays, ready for tomorrow morning's first fixed deposit slip.
+N071 · Hanumantha is the last to go. He leaves a small piece of woven cloth on Keerthana's desk, and the glass looks much friendlier with it.
 
 > 1 C: "Next: Deposit products, interest rates, and eligibility"
