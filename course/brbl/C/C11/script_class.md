@@ -30,20 +30,13 @@ N004 · Since the law was changed in twenty sixteen, this counts as deleted. You
 N005 · It can't enforce. No entry, no glue. That's worse than five thousand rupees.
 > 2 C: "NO ENFORCEMENT, s. 26D"
 
-N006 · The second old amount was for a reconstruction company that didn't obey the RBI. Five lakh, and ten thousand a day. That's gone too. So if both stand in the options, what do they get from you?
-> 2 C: "OLD, s. 28: ₹5 lakh + ₹10,000 a day → today?" · H: 5 s
-
-N007 · Crossed out.
-> 2 C: "✗ omitted, replaced by s. 30A"
-
+N006 · The second old amount was for a reconstruction company that didn't obey the RBI. Five lakh, and ten thousand a day. That's gone too. So if both old amounts stand in the options, cross them out.
+> 2 C: "OLD, s. 28: ₹5 lakh + ₹10,000 a day → ✗ omitted, replaced by s. 30A"
 
 ## One crore or double
 
-N008 · And this is the new one, it's been asked seven times. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about. Whichever's higher, or lower?
-> 3 C: "s. 30A: up to ₹1 CRORE or 2 × the amount, whichever is ?" · H: 5 s
-
-N009 · Whichever's higher. And if it doesn't stop, then up to one lakh a day comes on top, for each day after the first.
-> 3 C: "HIGHER · + up to ₹1 LAKH a day AFTER the first day"
+N008 · And this is the new one, it's been asked seven times. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about, whichever is higher. And if it doesn't stop, up to one lakh a day comes on top, for each day after the first.
+> 3 C: "s. 30A: up to ₹1 CRORE or 2 × the amount, whichever is HIGHER · + up to ₹1 LAKH a day AFTER the first day"
 
 N010 · Let's work it out. A company had wrong books, and it was about sixty-five lakh. It went on for twelve days. First the double. How much is it?
 > 3 C: "Amount ₹65 lakh, 12 days · 2 × 65 = ? · more than 100?" · H: 8 s
@@ -69,17 +62,17 @@ N015 · Who decides that? An officer whom the board of the Reserve Bank has chos
 N016 · No. First a show cause notice, with the amount in it. Then he has to listen.
 > 4 C: "SHOW CAUSE NOTICE with the amount · HEARING"
 
-N017 · Then the company has thirty days to pay. If it doesn't, what happens to it?
-> 4 C: "Not paid in 30 DAYS → registration = ?" · H: 5 s
+N017 · Then the company has thirty days to pay. If it doesn't, its registration is cancelled. The law says shall, not may. But can that happen overnight, without another word?
+> 4 C: "Not paid in 30 DAYS → registration SHALL be cancelled · without a hearing?" · H: 5 s
 
-N018 · Its registration is cancelled. The law says shall, not may. But even before that, they have to listen to it once more.
-> 4 C: "SHALL be cancelled, after a hearing"
+N018 · No. Even then, they have to listen to it once more.
+> 4 C: "✗ after a HEARING"
 
-N019 · If it finds that unfair, it can appeal. Also within thirty days. To the Central Government, or to an authority inside the RBI?
-> 4 C: "APPEAL within 30 DAYS to CENTRAL GOVERNMENT / RBI's APPELLATE AUTHORITY?" · H: 6 s
+N019 · If it finds the penalty unfair, it can appeal, also within thirty days, to the appellate authority inside the RBI. The Central Government is for something else, for a refused or cancelled licence. A company was fined ninety lakh, and thinks it's too much. To whom?
+> 4 C: "APPEAL within 30 DAYS · penalty: RBI's APPELLATE AUTHORITY · licence: CENTRAL GOVERNMENT · fined ₹90 lakh → ?" · H: 6 s
 
-N020 · To the appellate authority, which the RBI's board has also chosen. The Central Government is for something else, for a refused or cancelled licence.
-> 4 C: "RBI's APPELLATE AUTHORITY, s. 30B · licence refused or cancelled: CENTRAL GOVERNMENT"
+N020 · To the appellate authority of the RBI.
+> 4 C: "RBI's APPELLATE AUTHORITY, s. 30B"
 
 N021 · It can stop the penalty for the time being, but on conditions. If one doesn't keep to them without a good reason, the appeal's dead.
 > 4 C: "STAY on conditions · broken without reason → appeal may be dismissed"
@@ -87,13 +80,13 @@ N021 · It can stop the penalty for the time being, but on conditions. If one do
 
 ## The money is fetched
 
-N022 · Suppose it doesn't pay, and it doesn't appeal. Then the RBI fetches it. From the account that the company has with the RBI. Or it sells its papers. Or it writes to somebody who owes the company money, let's say to our bank. Pay it to me, not to them. What do you do as the officer?
+N022 · Suppose it doesn't pay, and it doesn't appeal. Then the RBI fetches it. From the account that the company has with the RBI. Or it sells its securities. Or it writes to somebody who owes the company money, let's say to our bank. Pay it to me, not to them. What do you do as the officer?
 > 5 C: "RBI's notice to a bank that owes money to the defaulter → pay ?" · H: 6 s
 
 N023 · You pay the RBI, and then you're free of it. And if you pay the company in spite of the letter, out of habit?
 > 5 C: "pay the RBI = discharged · pay the company instead → ?" · H: 6 s
 
-N024 · Then you're personally liable. The bank pays a second time.
+N024 · Then the bank is personally liable and has to pay a second time.
 > 5 C: "PERSONALLY LIABLE to the RBI"
 
 N025 · And if you don't owe anything at all? Then you say so, on oath. But it must be true.
@@ -108,14 +101,14 @@ N026 · So far it was money. There's also prison. Whoever goes against this Act,
 N027 · One year, or a fine, or both. So it isn't always prison. And does it also count if one only tried it, or only helped?
 > 6 C: "1 YEAR, or FINE, or BOTH · attempt? helping?" · H: 5 s
 
-N028 · Yes, both. Attempting and abetting cost the same.
+N028 · Yes, both. Attempting and abetting carry the same punishment.
 > 6 C: "ATTEMPT and ABETMENT: same punishment"
 
-N029 · Now Shivappa asks something. May I go to the magistrate then, and complain about somebody? Who may do this?
-> 6 C: "Complaint to the court by: BORROWER / BANK / AUTHORISED OFFICER?" · H: 6 s
+N029 · Now Shivappa asks something. May I go to the magistrate then, and complain about somebody? No, and our bank can't either. Only an officer of the Central Registry, or of the Reserve Bank, whom they've authorised for it in writing. An officer of the RBI comes to court, sent by his boss on the telephone. Is that enough?
+> 6 C: "Complaint only by an AUTHORISED OFFICER of the CENTRAL REGISTRY or the RBI, in writing, s. 30 · by telephone → ?" · H: 6 s
 
-N030 · Neither he nor our bank. Only an officer of the Central Registry, or of the Reserve Bank, whom they've authorised for it, and in writing.
-> 6 C: "only an AUTHORISED OFFICER of the CENTRAL REGISTRY or the RBI · in writing, s. 30"
+N030 · No. It must be in writing.
+> 6 C: "✗ IN WRITING"
 
 N031 · And before which magistrate? Not before every one. It has to be of the first class, or a metropolitan magistrate, as they used to be called.
 > 6 C: "JUDICIAL MAGISTRATE FIRST CLASS or METROPOLITAN MAGISTRATE ( old name ), not lower"

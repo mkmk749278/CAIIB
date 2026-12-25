@@ -33,10 +33,10 @@ N005 · The council has two hats. With the first one, it only tries to bring the
 N006 · Conciliation. Two chairs, close together. Only if that fails, it becomes a judge, an arbitrator. And if the need's great? May it order some money even before the end?
 > 2 C: "1 CONCILIATION → fails → 2 ARBITRATION · interim relief before the award: possible?" · H: 6 s
 
-N007 · Yes. In between, as a help. One statement in the paper said that it can't, and it was wrong.
+N007 · Yes. An interim payment, as a help in between. One statement in the paper said that it can't, and it was wrong.
 > 2 C: "✓ INTERIM MEASURES by the council · not by the RBI"
 
-N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And where does one hand in the reference today? Over the computer. The old page was called Samadhaan.
+N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And where does one hand in the reference today? Over the computer. The old portal was called Samadhaan.
 > 2 C: "ARBITRATION AND CONCILIATION ACT, 1996 · filing: MSME ODR PORTAL ( old: Samadhaan )"
 
 N009 · And so it goes in Raichur. The chairman asks Shivappa, how many bags were torn? Eight. Of how many? Of four thousand. Then it's quiet for a while. I'll pay, says Shivappa. But in two parts.
@@ -54,8 +54,8 @@ N011 · No. It has none. The award counts like the decree of a civil court. So R
 N012 · And if Shivappa thinks the award's wrong, he can go to court as well. But he has to put down money first. What part of it, do you remember?
 > 3 C: "BUYER challenges → deposit ? %" · H: 5 s
 
-N013 · Three quarters. The award is two lakh six thousand forty-five. Do it in two steps, a quarter first, then three times that. How much does he lay down?
-> 3 C: "2,06,045 ÷ 4 × 3 = ?" · H: 18 s
+N013 · Three quarters. The award is two lakh six thousand forty-five. Take the calculator, or stop the video for a moment. A quarter first, then three times that. How much does he lay down?
+> 3 C: "2,06,045 ÷ 4 × 3 = ?" · H: 28 s
 
 N014 · One lakh fifty-four thousand five hundred thirty-three rupees and seventy-five paise.
 > 3 B: "75% = ₹1,54,533.75"
@@ -93,7 +93,7 @@ N023 · Who imposes these penalties? You've met the word, it's new in the Act. I
 N024 · The Development Commissioner. Whoever doesn't agree goes to the Secretary of the ministry, within thirty days.
 > 4 C: "DEVELOPMENT COMMISSIONER · appeal: SECRETARY, MSME, 30 days · decided in 60"
 
-N025 · And the third time, before which court? One of the second class, or of the first?
+N025 · And the third time it goes to court. A magistrate of the second class, or one of the first?
 > 4 C: "Third default → Magistrate of FIRST / SECOND class?" · H: 5 s
 
 N026 · First class, or a Metropolitan Magistrate.
@@ -102,11 +102,11 @@ N026 · First class, or a Metropolitan Magistrate.
 
 ## The Minister and the Secretary
 
-N027 · Now we fly to Delhi. There, two groups think about small firms. Neither of them helps Rukmini with her bill. The first is the National Board. It has a chapter to itself, the second. This was asked three times. Its head office is where?
-> 5 C: "CHAPTER II = NATIONAL BOARD FOR MSMEs · head office ?" · H: 5 s
+N027 · Now we fly to Delhi. There, two groups think about small firms. Neither of them helps Rukmini with her bill. The first is the National Board, with its head office in Delhi. It has a chapter to itself in the Act, the second. This was asked three times. Forty-seven people sit there. Whom would you put in the chair?
+> 5 C: "CHAPTER II = NATIONAL BOARD FOR MSMEs · head office DELHI · 47 members · Chair = ?" · H: 5 s
 
-N028 · In Delhi. Forty-seven people sit there. In the chair there's the Minister. Twice a year was a wrong option. How often must they really meet?
-> 5 C: "47 members · Chair: MINISTER for MSMEs · meets at least once every ? months" · H: 5 s
+N028 · The Minister. And how often must they meet? Twice a year was a wrong option. It's more often.
+> 5 C: "Chair: MINISTER for MSMEs · meets at least once every ? months" · H: 5 s
 
 N029 · Every three months. Three members of Parliament are in it. Two from the one house, one from the other. And from the RBI, somebody of a certain rank. Governor, or Executive Director?
 > 5 C: "3 MPs: 2 Lok Sabha + 1 Rajya Sabha · RBI: officer not below ?" · H: 6 s
@@ -114,10 +114,10 @@ N029 · Every three months. Three members of Parliament are in it. Two from the 
 N030 · An Executive Director. And twenty people come from the associations. At least three of them speak for the firms of women.
 > 5 C: "EXECUTIVE DIRECTOR · 20 from associations, ≥ 3 women's enterprises, ≥ 3 micro"
 
-N031 · It also invites guests. They may talk. May they vote?
+N031 · It can also invite guests. They may speak. May they vote?
 > 5 C: "Invited persons: speak ✓ · vote?" · H: 4 s
 
-N032 · No. And who may put a member out, the Supreme Court or the Central Government?
+N032 · No. And who may remove a member, the Supreme Court or the Central Government?
 > 5 C: "✗ no vote · REMOVAL of a member by SUPREME COURT / CENTRAL GOVERNMENT?" · H: 5 s
 
 N033 · The Central Government. But first it must listen to him.
@@ -147,7 +147,7 @@ N040 · By the State.
 
 ## Case: Kushtagi Market Bank
 
-N041 · Five marks from Kushtagi. Parvathamma weaves mats, a micro enterprise. A hotel hasn't paid. The council tried to bring them together, in vain. Then it decided for her, three lakh sixty thousand. The hotel's audited accounts don't say a word about this debt. It's the first time. Mehboob from Kushtagi Market Bank is with her.
+N041 · Now five marks from Kushtagi. Parvathamma weaves mats, a micro enterprise. A hotel hasn't paid. The council tried to bring them together, in vain. Then it decided for her, three lakh sixty thousand. The hotel's audited accounts don't say a word about this debt. It's the first time. Mehboob from Kushtagi Market Bank is with her.
 > 6 C: "Case · Kushtagi Market Bank · Parvathamma, micro, mats · award ₹3,60,000 against a hotel · debt hidden in audited accounts, first time · Mehboob"
 
 N042 · Question one. What did the council have to try first?
@@ -183,7 +183,7 @@ N051 · From the civil court, by execution, like with a decree.
 
 ## Six torn bags
 
-N052 · Six torn bags are lying there as proof. One question for each.
+N052 · Six of the torn bags are lying there as proof. One question for each.
 > 7 S: torn jute bags on a table
 
 N053 · One. In how many days must the council decide?
@@ -234,7 +234,7 @@ N066 · Ninety days, first conciliation, then arbitration. The award is as good 
 N067 · Next time two people in front of you both think they're right, push the chairs a little closer together. It costs nothing, and you'd be surprised.
 > 8 C: "Your task: conciliation before judgment"
 
-N068 · The first part of the money comes on a Friday, one lakh. Rukmini's nine women each get what was still open, and a new needle with it.
+N068 · The first part of the money comes on a Friday, one lakh. Rukmini's nine women each get what was still owed to them, and a new needle with it.
 > 8 S: nine sewing machines in a shed, a packet of needles
 
 N069 · On the same Friday Imran looks through the list of the large loans. One line has turned yellow. Krishna Rice Mills, instalment not received. He looks at it for a long time. He gave it to her, he says softly.

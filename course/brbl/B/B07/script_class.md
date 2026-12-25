@@ -32,7 +32,7 @@ N005 · A promissory note says, I promise. It is in writing, without an if, and 
 N006 · Your hundred rupee note also says, I promise to pay. But the Act takes bank notes out expressly.
 > 2 C: "✗ BANK NOTES and currency notes are excluded"
 
-N007 · A bill of exchange, under section five, says, you there, pay. So it isn't a promise, but an order. And therefore three people. Whoever gives the order, the drawer. Whoever is to pay, the drawee. And the payee.
+N007 · A bill of exchange, under section five, says, you there, pay. So it isn't a promise, but an order. And therefore three people. The drawer gives the order. The drawee has to pay. And the payee gets the money.
 > 2 C: "BILL OF EXCHANGE (s. 5): UNCONDITIONAL ORDER · DRAWER + DRAWEE + PAYEE"
 
 N008 · Would you please be so kind as to pay? Is that a bill?

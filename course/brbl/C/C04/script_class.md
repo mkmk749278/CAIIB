@@ -21,11 +21,11 @@ N002 · And when does it allow it, he asks. Nobody in the room knows. But the la
 
 ## Three little things first
 
-N003 · Just quickly, about growing. A small firm becomes a medium one. It'd lose all its advantages at once. So it may keep them for a while. Once it was for one year. For how many years is it today?
-> 2 C: "Moves UP a class → keeps its non-tax benefits for ? years ( old: 1 )" · H: 6 s
+N003 · Before we count Rukmini's days, two small rules about growing and closing. A small firm becomes a medium one. It'd lose all its advantages at once. So it may keep them for a while. Once it was for one year. Now it's three. A firm moves up on the first of April twenty twenty-six. Until when does it keep them?
+> 2 C: "Moves UP a class → keeps its non-tax benefits for 3 YEARS ( old: 1 ) · up on 1 April 2026 → until ?" · H: 7 s
 
-N004 · Three years.
-> 2 C: "3 YEARS"
+N004 · Until the end of March twenty twenty-nine.
+> 2 C: "31 MARCH 2029"
 
 N005 · And if somebody gives up, the government can make a scheme to help close the firm. For all firms, or not for companies?
 > 2 C: "CLOSURE SCHEME, s. 25: also for a registered COMPANY?" · H: 5 s
@@ -42,13 +42,13 @@ N007 · And shops, which only buy and sell? They can get an Udyam number too. Bu
 N008 · Back to the bags. Shivappa took them on the first of June, and didn't write a word. So they count as accepted. You know this from the class with the staircase. On which day are they accepted?
 > 3 C: "Delivered 1 June, no written objection → accepted on ?" · H: 5 s
 
-N009 · On the same day. Now one looks into the contract. Is there a date in it? When the season allows it, that isn't a date. So it's as if nothing was agreed. How many days does he have then?
+N009 · On the same day. Now you look into the contract. Is there a date in it? When the season allows it, that isn't a date. So it's as if nothing was agreed. How many days does he have then?
 > 3 C: "NO agreed date → pay within ? days of acceptance" · H: 6 s
 
-N010 · Fifteen. So until the sixteenth of June. The day after is the appointed day, the seventeenth. From that day on it costs.
+N010 · Fifteen. So until the sixteenth of June. The day after is the appointed day, the seventeenth. From that day on, interest starts running.
 > 3 B: "1 June + 15 = 16 JUNE · APPOINTED DAY = 17 JUNE"
 
-N011 · And if they'd written, sixty days? In a case it was just like that. May one agree on sixty days with a small supplier?
+N011 · And if they'd written, sixty days? In a case it was just like that. Can you agree on sixty days with a small supplier?
 > 3 C: "Written credit of 60 DAYS → valid?" · H: 6 s
 
 N012 · No. There's an upper limit, even if both have signed. Not sixty, not ninety. This was asked more than ten times. What's the limit in days?
@@ -58,12 +58,12 @@ N013 · Forty-five days.
 > 3 C: "≤ 45 DAYS from acceptance"
 
 N014 · So the latest day, from the first of June on?
-> 3 C: "1 June + 45 days = ?" · H: 9 s
+> 3 C: "1 June + 45 days = ?" · H: 13 s
 
 N015 · The sixteenth of July. Twenty-nine more days in June, and sixteen in July. Fifteen if nobody says anything, forty-five at the most.
 > 3 B: "29 + 16 = 45 → 16 JULY · 15 if silent, 45 if signed"
 
-N016 · Now once with a repair. It was asked like this. A small factory brings machine parts on the fifth of March. The buyer writes that one is broken. On the fifteenth it's been repaired. When were they accepted?
+N016 · Now once with a repair. It was asked like this. A small factory brings machine parts on the fifth of March. The buyer writes that one is broken. On the fifteenth it is repaired. When were they accepted?
 > 3 C: "Delivered 5 March · written objection · repaired 15 March → accepted on ?" · H: 7 s
 
 N017 · On the fifteenth. Now fifteen days, and then the next one. Which is the appointed day?
@@ -87,7 +87,7 @@ N021 · Eighteen per cent. And it's added every month, compound. So first by the
 N022 · One and a half per cent. Two lakh are open. What does the first month cost?
 > 4 C: "Month 1: 2,00,000 × 1.5% = ?" · H: 8 s
 
-N023 · Three thousand. In the second month, one counts on the two lakh and on the three thousand. Take the calculator. What does the second month cost?
+N023 · Three thousand. In the second month, the interest runs on the two lakh and also on the three thousand. Take the calculator. What does the second month cost?
 > 4 C: "Month 2: 2,03,000 × 1.5% = ?" · H: 12 s
 
 N024 · Three thousand forty-five. Together?
@@ -99,7 +99,7 @@ N025 · Six thousand forty-five rupees, for two months.
 N026 · Shivappa says, in the contract there's nothing about interest. Does that help him?
 > 4 C: "Contract says 'no interest' → ?" · H: 5 s
 
-N027 · No. The Act goes over every contract.
+N027 · No. The Act stands above every contract.
 > 4 C: "✗ s. 16 overrides the contract"
 
 
@@ -117,7 +117,7 @@ N030 · And the two lakh for the bags themselves? They're an ordinary expense. B
 N031 · In the year in which he really pays. In the old tax law that was section forty-three B, clause h. In the new one it's section thirty-seven.
 > 5 C: "year of ACTUAL PAYMENT · old s. 43B(h) → Income-tax Act 2025, s. 37(2)(g)"
 
-N032 · And the big State companies have had a duty of their own since October twenty twenty-six. They have to pay the bills of small firms over a platform where one can sell bills. It starts with a T. What's the platform called?
+N032 · And the big companies of the Central Government have had a duty of their own since October twenty twenty-six. They have to pay the bills of small firms over a platform where small firms can sell their bills. It starts with a T. What's the platform called?
 > 5 C: "Government companies: bills of MSMEs through an RBI-authorised platform = T…?" · H: 6 s
 
 N033 · TReDS.
@@ -135,7 +135,7 @@ N035 · To the council. It's called the Micro and Small Enterprises Facilitation
 N036 · The State.
 > 6 C: "STATE GOVERNMENT, s. 20"
 
-N037 · The mill sells its rice in three States, and has an office in Hyderabad. Rukmini sits in Raichur. At whose place does one meet?
+N037 · The mill sells its rice in three States, and has an office in Hyderabad. Rukmini sits in Raichur. Where does the council meet, at his place or hers?
 > 6 C: "Which council: at the SUPPLIER / at the BUYER?" · H: 6 s
 
 N038 · At hers. The one who waits for her money shouldn't have to travel as well.
@@ -144,10 +144,10 @@ N038 · At hers. The one who waits for her money shouldn't have to travel as wel
 N039 · And who sits there? The wrong option was three to seven people. From three to how many is it really?
 > 6 C: "MEMBERS: 3 to ?" · H: 5 s
 
-N040 · Five. In the chair there's been somebody new since the fifteenth of December twenty twenty-six. Before, it was the Director of Industries. That's how it is in all the old books. And today?
-> 6 C: "Chair, old: DIRECTOR OF INDUSTRIES → since 15 December 2026: not below ?" · H: 6 s
+N040 · Five. In the chair there's been somebody new since the fifteenth of December twenty twenty-six. Before, it was the Director of Industries. That's how it is in all the old books. Now it's an officer of the State who's at least a Joint Director. A Deputy Director from Kalaburagi, may he take the chair?
+> 6 C: "Chair, old: DIRECTOR OF INDUSTRIES → since 15 December 2026: JOINT DIRECTOR or above · a Deputy Director?" · H: 6 s
 
-N041 · An officer who's at least a Joint Director. And now at least one must be there who knows something about law, and one from an association of small firms.
+N041 · No, he's one step too low. And now at least one must be there who knows something about law, and one from an association of small firms.
 > 6 C: "JOINT DIRECTOR or above · ≥ 1 from LAW · ≥ 1 from an MSE ASSOCIATION"
 
 N042 · A tailor, a computer repairer, may they come too, or only those who make something?

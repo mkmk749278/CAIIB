@@ -55,7 +55,7 @@ def show(s, i, r):
             for z, (n, x, cu) in enumerate(L):
                 if 'H:' in cu and ask.strip(' ."`') in q(x): k = z
             if k is None: k = max(range(len(L)), key=lambda z: difflib.SequenceMatcher(None, W(m[1]), W(L[z][1])).ratio() if 'H:' in L[z][2] else 0)
-        print(' *', c[:420])
+        print(' *', c[:2600])
         if k is not None:
             for n, x, cu in L[max(0, k - 2):k + 2]: h = re.search(r'H: (\d+)', cu); print(f'       {n}{" [H " + h[1] + "]" if h else ""} {x}')
 def apply(txt):

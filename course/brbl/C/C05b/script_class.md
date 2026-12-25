@@ -36,22 +36,22 @@ N006 · Inside.
 
 ## What did we give him?
 
-N007 · Savitri lays three papers side by side. A term loan. A guarantee, with which the bank once vouched for Shivappa to the electricity company. And a letter of credit for a machine. In the guarantee, no money was paid out. Is it still help from the bank in the eyes of this law?
+N007 · Savitri lays three papers side by side. A term loan. A guarantee, where the bank once vouched for Krishna Rice Mills' owner, Shivappa, to the electricity company. And a letter of credit for a machine. In the guarantee, no money was paid out. Is it still help from the bank in the eyes of this law?
 > 3 C: "FINANCIAL ASSISTANCE: loan ✓ · GUARANTEE, LETTER OF CREDIT: also?" · H: 6 s
 
 N008 · Yes. The word is financial assistance. It covers money, and also a promise of the bank.
 > 3 C: "✓ fund-based AND non-fund-based"
 
-N009 · If the bank subscribes to a company's bonds, it's in too. And since twenty sixteen also, if somebody gets a machine on lease that belongs to him in the end. What does one call such a lease?
+N009 · If the bank subscribes to a company's bonds, it's in too. And since twenty sixteen also a financial lease. That's when somebody rents a machine for years, and in the end it belongs to him. Shivappa rents a generator for the harvest, and gives it back in January. Is that a financial lease?
 > 3 C: "Lease, the machine becomes YOURS at the end = ? LEASE" · H: 5 s
 
-N010 · A financial lease. If you give the machine back at the end, it isn't one.
+N010 · No. He gives it back.
 > 3 C: "FINANCIAL LEASE, tangible assets only ( since 2016 )"
 
 N011 · So he has a debt. But not every debt is enough. What must be behind it?
 > 3 C: "DEBT → SARFAESI only if there is a ? behind it" · H: 5 s
 
-N012 · A security. Then it's a secured debt. A personal loan without a pledge has no key in this book.
+N012 · A security. Then it's a secured debt. A personal loan with no security behind it is outside this law.
 > 3 C: "SECURED DEBT = debt + SECURITY INTEREST"
 
 
@@ -72,7 +72,7 @@ N016 · Loss. And which rules count, always those of the RBI?
 N017 · Those of whoever regulates the lender. If nobody else does, then the RBI's.
 > 4 C: "its OWN REGULATOR, else RBI"
 
-N018 · Krishna Rice Mills became bad on the first of April. For the first time then it's called sub-standard. How long can it stay that?
+N018 · Krishna Rice Mills became bad on the first of April. From that day, the loan is called sub-standard. How long can it stay that?
 > 4 C: "SUB-STANDARD for up to ? months" · H: 5 s
 
 N019 · Twelve months. And if nothing's happened by then?
@@ -84,7 +84,7 @@ N020 · Then it's doubtful.
 
 ## What it costs the bank
 
-N021 · A bad loan costs money, even before one's lost anything. The bank has to put something aside. For a sub-standard loan with a good security, fifteen per cent. Four crore. How much is it?
+N021 · A bad loan costs money, even before the bank has really lost anything. It has to put something aside, a provision. How much? For the first year, and if there's a security, fifteen per cent. The mill's loan is four crore. How much is it?
 > 5 C: "SUB-STANDARD, secured: 15% · 4 crore × 15% = ? lakh" · H: 8 s
 
 N022 · Sixty lakh. Imran whistles through his teeth.
@@ -99,7 +99,7 @@ N024 · Twenty-five. So fifteen per cent on three crore, and twenty-five on one.
 N025 · Forty-five and twenty-five. Seventy lakh.
 > 5 B: "45 + 25 = ₹70 lakh"
 
-N026 · And the twenty also exists. It's for the unsecured part of a loan for roads or power, if the money goes through a guarded account. In the old books you'll see ten, twenty and fifteen for the three. That was before twenty eleven. Say today's once more. Secured, unsecured, and unsecured for roads?
+N026 · And the twenty also exists. It's for the unsecured part of a loan for roads or power, if the money goes through a guarded account, the escrow. In the old books you'll see ten, twenty and fifteen for the three. That was before twenty eleven. Say today's once more. Secured, unsecured, and unsecured for roads?
 > 5 C: "Secured ? · unsecured ? · unsecured infrastructure with escrow ? ( old 10 · 20 · 15 )" · H: 8 s
 
 N027 · Fifteen, twenty-five, twenty.
@@ -108,7 +108,7 @@ N027 · Fifteen, twenty-five, twenty.
 
 ## Default has two doors
 
-N028 · Now Imran takes the stamp on which it says default. Wait, says Savitri. What does it mean? There are two doors to this word. The first is the one with the mill. Somebody doesn't pay a secured lender, and the account becomes?
+N028 · Now Imran picks up the stamp on which it says default. Wait, says Savitri. What does it mean? There are two doors to this word. The first is the one with the mill. Somebody doesn't pay a secured lender, and the account becomes?
 > 6 C: "DEFAULT, door 1: not paid to a SECURED CREDITOR → account classified as ?" · H: 5 s
 
 N029 · An N-P-A. Only then is it a default by this law. Not on the first day after the instalment.
@@ -126,13 +126,13 @@ N032 · If the bond isn't listed, only sold privately to a rich friend? Does the
 N033 · No. Only listed ones.
 > 6 C: "✗ LISTED only"
 
-N034 · This was asked five times, what default means. So what are door one and door two, in your own words?
+N034 · What default means has been asked five times in the exam. So what are door one and door two, in your own words?
 > 6 C: "DEFAULT = ? or ?" · H: 9 s
 
 N035 · A secured loan isn't paid, and is an N-P-A. Or listed bonds aren't paid ninety days after a notice.
 > 6 C: "1 secured debt unpaid + N-P-A · 2 listed debt securities unpaid after 90 days' notice"
 
-N036 · Next time there'll be a sixty as well. That's another letter. Ninety is about the word, sixty is about the time to pay.
+N036 · Next time there'll be a sixty as well, in a letter called the demand notice. Ninety decides about the word default. Sixty is the time he gets to pay.
 > 6 C: "90 = default on bonds · 60 = the enforcement notice, next class"
 
 
@@ -153,7 +153,7 @@ N040 · Question two. What's the loan called in July, and until when can it stay
 N041 · Sub-standard, for twelve months, until the end of May.
 > 7 C: "SUB-STANDARD · to 31 May next year"
 
-N042 · Question three. How much does the bank have to put aside?
+N042 · Question three. One crore of loan, sixty lakh of it secured. How much does the bank have to put aside?
 > 7 C: "3. 60 × 15% + 40 × 25% = ? lakh" · H: 14 s
 
 N043 · Nine and ten. Nineteen lakh.

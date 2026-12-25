@@ -21,32 +21,29 @@ N002 · That's a good question for a class. Suppose the bank sells today. Which 
 
 ## One signature
 
-N003 · Imran counts on his fingers. A new mortgage, a new power of attorney, new stamps on everything. That'll take months. Mister Damle shakes his head. What does he have to sign anew with Shivappa?
+N003 · Imran counts on his fingers. A new mortgage, a new power of attorney, new stamps on everything. That'll take months. Mister Damle shakes his head. What fresh papers does he have to sign with Shivappa?
 > 2 C: "Loan sold to an ARC → new mortgage, new powers, new consents?" · H: 6 s
 
 N004 · Nothing. With the one contract between bank and buyer, everything goes across. The loan, the security, all the old contracts and permissions.
 > 2 C: "✗ all rights and SECURITY pass to the ARC, old papers stay valid"
 
-N005 · And the stamp duty on this contract? With a sale of four crore, that'd be a lot of money. How much is it?
-> 2 C: "STAMP DUTY on the transfer to an ARC = ?" · H: 5 s
+N005 · And the stamp duty on this contract? With a sale of four crore, that'd be a lot of money. There's none, says the Stamp Act in section eight F, if he's buying for reconstruction or securitisation. Now suppose he buys an office for himself. Free as well?
+> 2 C: "STAMP DUTY on the transfer of loans to an ARC: NIL · s. 8F, INDIAN STAMP ACT · office for himself → ?" · H: 6 s
 
-N006 · None. That's in the Stamp Act, section eight F. But only if he's buying in order to do reconstruction or securitisation, and not for something else.
-> 2 C: "NIL · s. 8F, INDIAN STAMP ACT · only for reconstruction or securitisation"
+N006 · No. Only for reconstruction and securitisation.
+> 2 C: "✗ only for RECONSTRUCTION or SECURITISATION"
 
-N007 · And how does he pay? In money by contract, or he gives the bank his own bonds.
+N007 · And how does he pay? In cash as agreed, or by giving the bank his own bonds.
 > 2 C: "Paid by AGREEMENT or by the ARC's own DEBENTURES, BONDS"
 
 N008 · Fathima asks from the door, what about a case that's already running at the tribunal? Does it die with the sale?
 > 2 C: "Pending CASE after the sale → ends?" · H: 5 s
 
-N009 · No. It goes on. The buyer may ask to stand there in the bank's place. But whose consent does he need for that?
-> 2 C: "✗ goes on · ARC takes the bank's place with the consent of ?" · H: 6 s
+N009 · No. It goes on. The buyer may ask to stand there in the bank's place, if the bank that sold the loan says yes. The law calls this bank the originator.
+> 2 C: "✗ goes on · ARC takes the bank's place with the consent of the ORIGINATOR"
 
-N010 · The bank's, the originator's.
-> 2 C: "the ORIGINATOR"
-
-N011 · And if he buys the same firm's loans from three banks, and there are cases in three cities? Then he can have them all brought to one tribunal. Who orders that, the High Court, or the appellate tribunal?
-> 2 C: "Cases in several DRTs → one DRT, ordered by HIGH COURT / DRAT?" · H: 6 s
+N011 · And if he buys the same firm's loans from three banks, and there are cases in three cities? Then he can have them all brought to one tribunal. It must be somebody who stands above all three of them. Who's that?
+> 2 C: "Cases in several DRTs → one DRT, ordered by ?" · H: 6 s
 
 N012 · The appellate tribunal, D-R-A-T.
 > 2 C: "DRAT"
@@ -54,7 +51,7 @@ N012 · The appellate tribunal, D-R-A-T.
 
 ## Does Shivappa get to know?
 
-N013 · Now the question that's on Savitri's mind. Must the bank tell him that it's sold him?
+N013 · Now the question that's on Savitri's mind. Must the bank tell Shivappa that it has sold his loan?
 > 3 C: "Notice to the borrower: MUST / MAY?" · H: 5 s
 
 N014 · It may. It doesn't have to. The sale is valid without it too. You'll see the word may in the options, and must beside it.
@@ -72,23 +69,20 @@ N017 · And suppose nobody's told him. He comes to our counter with ten lakh, an
 N018 · The buyer's. We only hold it in trust, and have to hand it over at once.
 > 3 C: "held IN TRUST for the ARC → hand over at once"
 
-N019 · Savitri writes in her own hand on a slip of paper, if we ever sell, tell him first. The law doesn't want it. I do.
+N019 · Savitri writes in her own hand on a slip of paper, if we ever sell, tell him first. The law doesn't require it. I do.
 > 3 S: a handwritten slip under a paperclip
 
 
 ## If nothing comes in
 
-N020 · You know the receipts that he sells to his investors. May they pass them on to somebody else without going to the registration office?
-> 4 C: "SECURITY RECEIPT sold on → registration needed?" · H: 5 s
+N020 · You know the receipts that he sells to the qualified buyers. In the registration office, a house needs a stamp and a signature for each new owner. A receipt doesn't. No registration, neither for the first one nor when it's passed on.
+> 4 C: "SECURITY RECEIPT issued or sold on: ✗ no compulsory REGISTRATION"
 
-N021 · Yes, without it. No registration, neither for the first one nor when it's passed on. And each scheme's got its own books.
-> 4 C: "✗ no compulsory REGISTRATION · separate accounts for each scheme"
+N021 · And each scheme's got its own books.
+> 4 C: "Separate ACCOUNTS for each scheme"
 
-N022 · But what if nothing comes in from the loans? Then the investors can call a meeting, and what they decide binds Mister Damle. You know a sixty from the banks. Here it's more. How many per cent must join in?
-> 4 C: "Meeting of qualified buyers: ≥ ? % of the receipts of THAT scheme ( banks: 60 )" · H: 6 s
-
-N023 · Seventy-five per cent.
-> 4 C: "75%"
+N022 · But what if nothing comes in from the loans? Then the investors can call a meeting, and what they decide binds Mister Damle. You know a sixty from the banks. Here it's more, seventy-five per cent of the receipts.
+> 4 C: "Meeting of qualified buyers: ≥ 75% of the receipts of THAT scheme ( banks: 60 )"
 
 N024 · Let's do it. This scheme has issued eighty crore of receipts. Another scheme of the same company has a hundred twenty. In the first one, two investors want a meeting, with thirty-eight and twenty-four crore. How much is needed?
 > 4 C: "75% × 80 = ? crore" · H: 9 s
@@ -102,10 +96,10 @@ N026 · Sixty-two. That's enough. The other scheme doesn't matter.
 
 ## Seven ways
 
-N027 · Now to the mill. You said there are seven ways, says Imran, and only one hurts. Mister Damle lays seven sugar packets in a row. Four are gentle. He gives him more time, that's rescheduling. He agrees with him on a smaller sum, that's settlement. He leases the business to somebody, or sells it. And in the fourth, a part of the debt turns into something else. Into what?
+N027 · Now to the mill. You said there are seven ways, says Imran, and only one hurts. Mister Damle lays seven sugar packets in a row. Four are gentle. He gives him more time, that's rescheduling. He agrees with him on a smaller sum, that's settlement. He leases the business to somebody, or sells it. And in the fourth, the mill can't pay a part of the debt, but it has something else to give, a part of itself. What does the debt turn into?
 > 5 C: "1 RESCHEDULE · 2 SETTLE · 3 SELL or LEASE the business · 4 debt → ?" · H: 6 s
 
-N028 · Shares. Then the mill partly belongs to him, and he earns along with it. This came in twenty thirteen, and it counts for the time before as well.
+N028 · Shares. Then the mill partly belongs to him, and he earns along with it. This came in twenty thirteen, and it also counts for the time before that.
 > 5 C: "4 debt → SHARES ( added 2013, valid from the start )"
 
 N029 · The other three you know from the glue. He enforces the security. He takes possession. And he takes over?
@@ -114,20 +108,17 @@ N029 · The other three you know from the glue. He enforces the security. He tak
 N030 · The management. And which one hurts, asks Imran. The one with the gate, says Mister Damle, and puts one sugar packet back into his pocket.
 > 5 C: "7 the MANAGEMENT · all under RBI's directions"
 
-N031 · Then he may also do other jobs. Collect debts for a bank as an agent. Or be a receiver, if a court wants it. Or a manager. But as a manager only so long as something isn't attached to it. What?
-> 5 C: "Also: recovery AGENT · RECEIVER · MANAGER, but not if it brings ? liability" · H: 6 s
+N031 · Then he may also do other jobs. Collect debts for a bank as an agent. Or be a receiver, if a court wants it. Or a manager. But as a manager only if he doesn't have to answer for its debts with his own money, the law calls that a pecuniary liability. A hotel offers him the job, and he'd have to pay its old electricity bills himself. May he?
+> 5 C: "Also: recovery AGENT · RECEIVER · MANAGER without PECUNIARY LIABILITY · hotel + its old bills → ?" · H: 6 s
 
-N032 · A money liability, a pecuniary one. And everything else, let's say a hotel, only if the RBI has agreed beforehand.
-> 5 C: "PECUNIARY LIABILITY ✗ · any other business: PRIOR APPROVAL of the RBI"
+N032 · No. And everything else, let's say his own hotel, only if the RBI has agreed beforehand.
+> 5 C: "✗ · any other business: PRIOR APPROVAL of the RBI"
 
 
 ## When the two of them quarrel
 
-N033 · Suppose they've sold. Half a year later, Mister Damle says that the bank still owes him twelve lakh. Savitri says no. Where do they go, to the tribunal, to the RBI, or to an arbitrator?
-> 6 C: "BANK against ARC: DRT / RBI / ARBITRATION?" · H: 6 s
-
-N034 · To conciliation, or arbitration. The section is eleven, and the law behind it is the one from nineteen ninety-six.
-> 6 C: "s. 11: CONCILIATION or ARBITRATION · Act of 1996"
+N033 · Suppose they've sold. Half a year later, Mister Damle says that the bank still owes him twelve lakh. Savitri says no. Now they don't go to the tribunal, and not to the RBI. They go to conciliation or arbitration. The section is eleven, and the law behind it is the one from nineteen ninety-six.
+> 6 C: "BANK against ARC: s. 11 → CONCILIATION or ARBITRATION · Act of 1996"
 
 N035 · But there's nothing about arbitration in our contract, says Savitri. Does that help her?
 > 6 C: "No arbitration clause in the deed → free to choose?" · H: 6 s
@@ -138,7 +129,7 @@ N036 · No. The law pretends that both have signed it.
 N037 · And if it isn't the bank who's quarrelling with him, but Shivappa? Does he go to the arbitrator as well?
 > 6 C: "BORROWER against bank or ARC → ?" · H: 5 s
 
-N038 · No. He goes to the Debts Recovery Tribunal, as you know. Section eleven is only for the big ones among themselves.
+N038 · No. He goes to the Debts Recovery Tribunal, as you know. Section eleven is only for quarrels between banks, A-R-Cs and qualified buyers.
 > 6 C: "BORROWER → DRT, s. 17 · s. 11 only: bank, ARC, qualified buyer"
 
 

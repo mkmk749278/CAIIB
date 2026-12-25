@@ -30,10 +30,10 @@ N004 · A bank has lent money and gets nothing back. In the old days it had to g
 N005 · Without a court. The bank may take the security itself, and sell it. But by exact steps, and each one has its paper.
 > 2 C: "WITHOUT A COURT, by notice and steps"
 
-N006 · The long name consists of three pieces. To make papers out of loans and sell them, that's securitisation. To put sick loans in order, reconstruction. And the third piece, that's the one with the mill. What does one do with the security?
+N006 · The long name consists of three pieces. Turning loans into tradeable papers and selling them, that's securitisation. To put sick loans in order, reconstruction. And the third piece, that's the one with the mill. What does the bank do with the security?
 > 2 C: "1 SECURITISATION · 2 RECONSTRUCTION of financial assets · 3 ? of SECURITY INTEREST" · H: 6 s
 
-N007 · One enforces it. Enforcement of security interest. In twenty sixteen a fourth thing was added, a central register, so that nobody can pledge the same house twice.
+N007 · It enforces it. Enforcement of security interest. In twenty sixteen a fourth thing was added, a central register, so that nobody can pledge the same house twice.
 > 2 C: "3 ENFORCEMENT · 4 since 2016: CENTRAL DATABASE of security interests"
 
 N008 · And from when does the law count? Here the examiner has laid out two dates. In June two thousand two there was an ordinance, on the twenty-first. In December the President signed the Act. Which day counts?
@@ -45,10 +45,10 @@ N009 · The twenty-first of June. The law reaches back to that day.
 
 ## Mister Shivappa calls a lawyer
 
-N010 · Shivappa has heard about it, and he's angry. A bank that's its own judge? That can't be allowed. It isn't a stupid thought. In two thousand four, a company went to the Supreme Court with just this question. Mardia Chemicals. It was asked eight times. What do you think, did the law fall, or did it stay?
+N010 · Shivappa, whose mill it is, has heard about it, and he's angry. A bank that's its own judge? That can't be allowed. It isn't a stupid thought. In two thousand four, a company went to the Supreme Court with just this question. Mardia Chemicals. This case was asked eight times. What do you think, did the law fall, or did it stay?
 > 3 C: "MARDIA CHEMICALS v. UNION OF INDIA ( 2004 ): Act struck down / upheld?" · H: 6 s
 
-N011 · It stayed. Only one piece was cut out. The borrower was allowed to complain to the tribunal, but first he had to lay down three quarters of what the bank asked for. With Shivappa's four crore, how much would that be?
+N011 · It stayed. Only one piece was cut out. The borrower was allowed to complain to the tribunal, but first he had to deposit seventy-five per cent, three quarters of what the bank asked for. With Shivappa's four crore, how much would that be?
 > 3 C: "Old s. 17(2): deposit 75% · 4 crore × 75% = ?" · H: 7 s
 
 N012 · Three crore. A man who can't pay an instalment should put down three crore, only to be heard.
@@ -63,7 +63,7 @@ N014 · Article fourteen. So which section was struck down? Not the whole Act. O
 N015 · And today? How much does he deposit before the tribunal hears him the first time?
 > 3 C: "Today, first tribunal ( DRT ): deposit = ?" · H: 5 s
 
-N016 · Nothing. Only one floor higher, at the appellate tribunal, does it cost something. Half the debt. The tribunal there can lower it, but not below a quarter. With four crore, that's how much, half and a quarter?
+N016 · Nothing. Only one floor higher, at the appellate tribunal, does he have to make a deposit. Half the debt. The tribunal there can lower it, but not below a quarter. With four crore, that's how much, half and a quarter?
 > 3 C: "APPELLATE TRIBUNAL ( DRAT ): 50% of 4 crore = ? · at least 25% = ?" · H: 8 s
 
 N017 · Two crore, or at least one.
@@ -90,7 +90,7 @@ N022 · Yes. It isn't named in the Act itself, though. The Central Government br
 N023 · And the co-operative banks? People argued about them for a long time. In twenty twenty, five judges of the Supreme Court gave the answer. What was the answer, in or out?
 > 4 C: "CO-OPERATIVE BANKS → ? ( Pandurang Ganpati Chaugule, 2020, five judges )" · H: 5 s
 
-N024 · Yes too. That judgment's called Pandurang Ganpati Chaugule. And if one more bank is to come into the circle, who may do that, the RBI or the Central Government?
+N024 · In. They may too. That judgment's called Pandurang Ganpati Chaugule. Remember how the Gramin banks came in. So if one more kind of bank is to join them, who decides, the RBI or the Central Government?
 > 4 C: "✓ · new kinds of bank added by RBI / CENTRAL GOVERNMENT?" · H: 5 s
 
 N025 · The Central Government.
@@ -99,7 +99,7 @@ N025 · The Central Government.
 
 ## Not every finance company
 
-N026 · And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, and two from abroad. One belongs to the World Bank, I-F-C. The other was brought in in two thousand three, and it sits in Manila. Which bank is that?
+N026 · And the ones that aren't banks? Here the word is financial institution. Inside are the big ones, and two from abroad. One belongs to the World Bank, I-F-C. The other was added in two thousand three, and it sits in Manila. Which bank is that?
 > 5 C: "FINANCIAL INSTITUTION: public institutions · IFC · debenture trustees · reconstruction companies · and from Manila = ?" · H: 6 s
 
 N027 · The Asian Development Bank. And the finance companies, the N-B-F-Cs? Every one of them that's registered with the RBI?
@@ -108,11 +108,8 @@ N027 · The Asian Development Bank. And the finance companies, the N-B-F-Cs? Eve
 N028 · No. Only those which the government has named. And they need a certain size. A hundred crore of assets.
 > 5 C: "✗ only NOTIFIED NBFCs · assets ≥ ₹100 CRORE"
 
-N029 · And even then not for each small loan. For a bank, one lakh is the floor, more or less. For such a finance company the loan must be larger. It used to be fifty lakh. Since twenty twenty-one?
-> 5 C: "NBFC: loan at least ₹ ? lakh ( old: 50 ) · bank: above ₹1 lakh" · H: 6 s
-
-N030 · Twenty lakh.
-> 5 C: "≥ ₹20 LAKH, since February 2021"
+N029 · And even then not for each small loan. For a bank, one lakh is the floor, more or less. For such a finance company the loan must be larger. Since twenty twenty-one, at least twenty lakh. In the old books it's fifty.
+> 5 C: "NBFC: loan ≥ ₹20 LAKH, since February 2021 ( old: 50 ) · bank: above ₹1 lakh"
 
 N031 · So take a finance company with four hundred crore, notified, and a loan of fifteen lakh. May it?
 > 5 C: "NBFC ₹400 crore, notified · loan ₹15 lakh → SARFAESI?" · H: 6 s
@@ -123,13 +120,13 @@ N032 · No. The company is big enough, but the loan's too small.
 
 ## Two roads at once
 
-N033 · Fathima comes in with a folder under her arm. She's the bank's lawyer. Against another customer she filed a case at the tribunal long ago, and it's still running. Imran asks, do we first have to take that back, before we may use SARFAESI?
+N033 · Two short points are left. Fathima comes in with a folder under her arm. She's the bank's lawyer. Against another customer she filed a case at the tribunal long ago, and it's still running. Imran asks, do we first have to take that back, before we may use SARFAESI?
 > 6 C: "Case pending at the tribunal → must be withdrawn before SARFAESI?" · H: 6 s
 
 N034 · No. Both roads may run side by side. The Supreme Court said that in two thousand eight. Remember the name, Transcore.
 > 6 C: "✗ TRANSCORE ( 2008 ): both remedies together"
 
-N035 · And if a word in the Act isn't explained? Then one looks it up in four others. The Contract Act, the Transfer of Property Act, the Companies Act. The fourth one is about the securities market. Which Act is that?
+N035 · And the second. If a word in this Act isn't explained, you look it up in four others. The Contract Act, the Transfer of Property Act, the Companies Act. The fourth one is about the securities market. Which Act is that?
 > 6 C: "Undefined words: CONTRACT ACT · TRANSFER OF PROPERTY ACT · COMPANIES ACT · ?" · H: 6 s
 
 N036 · The SEBI Act. The trap in the options is the Banking Regulation Act. It isn't on this list.
@@ -196,7 +193,7 @@ N054 · Yes.
 > 8 C: "✓"
 
 N055 · Four. How large must a finance company be, at least?
-> 8 C: "Q4. NBFC assets ≥ ₹ ? crore" · H: 4 s
+> 8 C: "Q4. NBFC assets ≥ ₹ ? crore" · H: 6 s
 
 N056 · A hundred crore.
 > 8 C: "₹100 CRORE"
