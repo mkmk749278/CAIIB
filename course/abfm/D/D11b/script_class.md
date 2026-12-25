@@ -135,10 +135,10 @@ N037 · The time. Double in three years, or double in ten? For that you need the
 
 ## Four steps down
 
-N038 · And who gets how much, when a firm is sold? You know the bar. It isn't measured only once, but year after year. A hundred crore paid in. After four years, a hundred twenty come back. Twenty profit. Does the manager get a share?
+N038 · And who gets how much, when a firm is sold? You know the bar, eight percent. It isn't measured only once, but year after year. A hundred crore paid in. After four years, a hundred twenty come back. Twenty profit. Does the manager get a share?
 > 5 C: "paid in ₹100 crore · after 4 YEARS back ₹120 crore · hurdle 8% a year → carry?"
 
-N039 · Work out how high the bar is after four years.
+N039 · The bar grows by eight percent every year, on top of the year before. How high is it after four years?
 > 5 B: "100 × 1.08 × 1.08 × 1.08 × 1.08 = ?" · H: 12 s
 
 N040 · A hundred thirty-six crore. The fund has only a hundred twenty. So he gets nothing, in spite of twenty crore of profit.
@@ -171,7 +171,7 @@ N047 · Size. We buy five small competitors and make one large one. The small on
 N048 · Because large firms are paid better than small ones. It's called multiple arbitrage.
 > 6 C: "MULTIPLE ARBITRAGE"
 
-N049 · And the managers put in their own money. Then they work as if it belonged to them, because it does.
+N049 · And the managers put in their own money. That's called sweet equity. Then they work as if it belonged to them, because it does.
 > 6 C: "4 SWEET EQUITY: managers invest too, same interest"
 
 N050 · And with growth money there's one more thing. No instalment every month. Is that also true for a buyout?
@@ -261,7 +261,7 @@ N074 · Two. The letter that asks for money?
 N075 · Capital call.
 > 9 C: "CAPITAL CALL"
 
-N076 · Three. Managers put in their own money. The sweet word?
+N076 · Three. Managers put in their own money. What's their share called?
 > 9 C: "Q3. = ?" · H: 4 s
 
 N077 · Sweet equity.

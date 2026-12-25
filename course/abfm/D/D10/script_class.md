@@ -114,7 +114,7 @@ N030 · And why does R-B-I look so closely? Imagine that a firm can't pay the ba
 N031 · So the rule is this. If the bank holds more than five percent of the fund, and the fund has lent to a borrower of the bank, then the bank must set aside money for its whole share in it, in full.
 > 4 C: "bank > 5% of the scheme + fund's debt money in the bank's own debtor → 100% PROVISION on that share"
 
-N032 · And the small people on the internet, person to person? They have their own numbers. One lender may lend fifty lakh in all, over all platforms. One borrower may borrow ten lakh. And between the same two people, fifty thousand at most.
+N032 · R-B-I has caps for small people too, who lend to each other on the internet, person to person. One lender may lend fifty lakh in all, over all platforms. One borrower may borrow ten lakh. And between the same two people, fifty thousand at most.
 > 4 C: "P2P LENDING: lender, all platforms ≤ ₹50 LAKH · borrower ≤ ₹10 LAKH · same pair ≤ ₹50,000 · ≤ 36 MONTHS"
 
 N033 · Kabir's cousin wants to lend two lakh to one single tailor on such a platform. May she?
@@ -252,7 +252,7 @@ N071 · Three. What do the two funds have in common? Name two things.
 N072 · Pooled money from institutions, and unlisted firms. Or, both have a say, and both want to get out after some years.
 > 9 C: "pooled, private · unlisted · active · exit"
 
-N073 · Four. A bank wants twelve percent of Rohan's fund.
+N073 · Four. A bank wants twelve percent of Rohan's fund. Allowed?
 > 9 C: "Q4. bank, 12% of the scheme → ?" · H: 4 s
 
 N074 · Not allowed. Ten at most.

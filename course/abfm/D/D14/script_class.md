@@ -66,7 +66,7 @@ N016 · A loudspeaker whistles, because it hears itself. Your body sweats when i
 N017 · Positive, negative.
 > 2 C: "POSITIVE · NEGATIVE"
 
-N018 · How does such a controller work in detail? It asks three things. How far off are we now? How long have we been off? And how fast is it changing? The three letters are P-I-D, and they're in every factory.
+N018 · How does such a controller work in detail? It asks three things. How far off are we now? That's proportional. How long have we been off? That's integral. And how fast is it changing? That's derivative. P-I-D, you find it in every factory.
 > 2 C: "PID CONTROLLER: PROPORTIONAL ( now ) · INTEGRAL ( so far ) · DERIVATIVE ( how fast )"
 
 N019 · In your bank there are such loops too. The credit limit goes down as soon as an account goes bad. And if the news arrives late? Then the controller turns the wrong way, and it starts to swing to and fro.
@@ -84,7 +84,7 @@ N021 · And when's it a good one? When it does what brings the best result, by e
 N022 · Not necessarily. By what it knew, it was right. Rational doesn't mean that it knows everything.
 > 3 C: "RATIONAL = best EXPECTED result from what it knows · ✗ not all-knowing"
 
-N023 · Before you build one, you write down four things. What's it judged by? Where does it work? What can it do? And what does it see? In English that's P-E-A-S. Peas.
+N023 · Before you build one, you write down four things. What's it judged by? That's performance. Where does it work? The environment. What can it do? The actuators. And what does it see? The sensors. In English that's P-E-A-S. Peas.
 > 3 C: "PEAS: PERFORMANCE measure · ENVIRONMENT · ACTUATORS · SENSORS"
 
 N024 · Take the fraud program. It should catch many thieves and annoy few good customers. That's the P. It sees amount, place and time. It can block, or let through. Which one is block, or let through?
