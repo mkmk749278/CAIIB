@@ -312,10 +312,10 @@ N091 · One year.
 
 ## Feet on the floor
 
-N092 · Mr. Pinto takes his feet down. I may ask, he says, but I mayn't command. That's right, says Raghu, and passes him the biscuits. Tell me what he may see, how votes are counted, the special resolution, and how a few get a meeting.
+N092 · Mr. Pinto takes his feet down. I may ask, he says, but I mayn't command. Raghu passes him the biscuits. Tell me what he may see, and how votes are counted. Then the special resolution, and how a few get a meeting.
 > 10 C: "SEE? · HANDS / POLL / PROXY? · SPECIAL = ? · extra MEETING: 4 numbers?" · H: 22 s
 
-N093 · The register, the minutes and the accounts. One hand's one vote. On a poll it goes by shares. Three times as many for it as against it. And a tenth can call a meeting.
+N093 · He may see the register and the accounts. One hand's one vote. On a poll it goes by shares. Special means three to one. And a tenth can call a meeting.
 > 10 M: "SEE: register, minutes free · accounts 21 days before · ✗ management | VOTE: hands 1 each · poll by shares, asked by 1/10 or ₹5 lakh · proxy: poll only, no speech, 48 hours, 50 members | SPECIAL ( 114 ): 3 : 1 of votes cast + in the notice | MEETING: 1/10 → 21 days, 45 days, else themselves in 3 months | CLASS rights: 3/4 · objectors 10 %, 21 days | OWES: unpaid part · 1 year after leaving"
 
 N094 · Take a housing society or a club you belong to. Would the last decision there have got three to one?
