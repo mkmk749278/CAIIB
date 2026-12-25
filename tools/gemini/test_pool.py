@@ -2,7 +2,7 @@
 """Plays the pool's cases without Drive or mail:  python3 tools/gemini/test_pool.py"""
 import sys; from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import pool
-MIN = 60; n = 0
+MIN = 60; n = 0; hold = pool.CFG['hold']; pool.CFG['hold'] = 2  # the cases below play with lists of two
 def job(asked, home='1', slug='X', **k): return dict(dict(repo='R', folder='F', name='to_gemini.md', slug=slug, asked=asked, id='i', answered=0, answer_id='', working=0, home=home, rules='', stage=slug.startswith('STAGE_')), **k)
 def state(*on): return dict(held={}, last={}, tried={}, notify={}, geminis={g: dict(signed_in=g in on) for g in '123'})
 def ok(name, got, want):
@@ -86,4 +86,6 @@ s = state('1', '2'); s['heard'] = {L: ['1']}; s['geminis']['2']['rest'] = T + 9e
 ok('the other one sleeps: wait', gives(pool.decide(J, s, T + 3600)), []); ok('but not for ever: 8 hours', gives(pool.decide(J, s, T + 8.1 * 3600)), [('x', '1')])
 s = state('1', '2'); s['heard'] = {L: ['1', '2']}; ok('all have heard it: anybody', len(gives(pool.decide({'x': job(T, slug=L)}, s, T))), 1)
 ok('A05 is not A05b', pool.cls('JAIIB_PPB_LISTEN_A05_r4a') == pool.cls('JAIIB_PPB_LISTEN_A05b_r1a'), False)
+pool.CFG['hold'] = 4; s = state('1', '2'); J = {f'j{i}': job(T + i) for i in range(9)}; w = [g for _, g in gives(pool.decide(J, s, T + 20))]
+ok('lists of four: eight of nine jobs given, four each', (w.count('1'), w.count('2')), (4, 4)); ok('the real setting is a sane number', 2 <= hold <= 6, True)
 print(f'pool: {n} cases PASS')
