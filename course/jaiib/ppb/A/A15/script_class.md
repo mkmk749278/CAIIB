@@ -44,7 +44,7 @@ N008 · Now the language. This one is written in Kannada, the next one half in E
 
 > 1 C: "Hindi, English or the regional language, also mixed: valid"
 
-N009 · The amount. Words and figures should say the same. If they do not, you know who wins.
+N009 · The amount. Words and figures should say the same. If they do not, the words win.
 
 > 1 C: "s. 18: words prevail"
 
@@ -74,7 +74,7 @@ N015 · The one in Telugu. The first is stale, and the third has been changed.
 
 ## If you say no to a good cheque
 
-N016 · The one in Telugu is all right. So must you pay it? You must. That is the first duty of a bank, and it is in Section thirty-one.
+N016 · The one in Telugu is all right. So must you pay it? You must. That is the first duty of a bank, and it is in Section thirty-one of the Negotiable Instruments Act.
 
 > 1 C: "NI Act s. 31: duty to HONOUR"
 
@@ -98,7 +98,7 @@ N021 · And the seller? He stood there without his money. Can he also go against
 
 > 1 C: "Only the drawer can claim under s. 31, NOT the payee or holder"
 
-N022 · Now somebody has died. Mr Rao wrote a cheque on Monday and died on Tuesday, and we know it. We do not pay it any more. His hand is gone.
+N022 · Now somebody has died. Mr Rao wrote a cheque on Monday and died on Tuesday, and we know it. We do not pay it any more. He cannot stand behind his signature any more.
 
 > 1 C: "Individual / partner dies, bank knows → stop payment"
 
@@ -150,11 +150,11 @@ N033 · Now turn the next cheque around. It is an order cheque, pay Rudresh or o
 
 > 1 C: "ORDER cheque · payee's endorsement FORGED"
 
-N034 · How should you know the hand of Rudresh? He is not even your customer. The law sees that, and here it is kind. If the endorsement looks right, and you paid properly, the bank is free. This is Section eighty-five.
+N034 · How should you know the signature of Rudresh? He is not even your customer. The law sees that, and here it is kind. If the endorsement looks right, and you paid properly, the bank is free. This is Section eighty-five.
 
 > 1 C: "NI Act s. 85(1): paying bank discharged, if the cheque PURPORTS to be endorsed by the payee and was paid in due course"
 
-N035 · So hold the two apart for the rest of your life. The hand on the front is your customer's, and you must know it. The hand on the back is a stranger's, and you need not.
+N035 · So hold the two apart for the rest of your life. The signature on the front is your customer's, and you must know it. The signature on the back is a stranger's, and you need not.
 
 > 1 C: "Front (drawer) forged: no protection · back (endorsement) forged: s. 85 protects"
 
@@ -230,7 +230,7 @@ N052 · No. Only thirty thousand are free.
 
 > 1 C: "80,000 − 50,000 = 30,000 < 60,000"
 
-N053 · Question two. Bosco runs a firm with a partner. Both must sign. Bosco's hand is good, the partner's is false. Lakshman paid. Can he take at least half from the firm?
+N053 · Question two. Bosco runs a firm with a partner. Both must sign. Bosco's signature is good, the partner's is false. Lakshman paid. Can he take at least half from the firm?
 
 > 1 C: "Q2. One of two signatures forged" · H: 6 s
 
@@ -246,11 +246,11 @@ N056 · He may. Once a bearer, always a bearer.
 
 > 1 C: "s. 85(2)"
 
-N057 · Question four. On another cheque the payee's name was changed, and one can see it with a simple lamp. Lakshman has no lamp, he says, and he paid.
+N057 · Question four. On another cheque the payee's name was changed, and one can see it with a simple lamp. Lakshman has no lamp, he says, and he paid. Does the law protect him?
 
 > 1 C: "Q4. Alteration visible → s. 89?" · H: 6 s
 
-N058 · No protection. It could be seen.
+N058 · No. The change could be seen.
 
 > 1 C: "Apparent alteration: no protection"
 
@@ -310,19 +310,19 @@ N071 · A court order, a tax order, or the bank's own lien. Third. Under Section
 
 > 1 C: "Order · lien · Memory 3: s. 89 condition?" · H: 5 s
 
-N072 · Not visible. And the last. Which part of a cheque must a banker always know, the front hand or the back hand?
+N072 · Not visible. And the last. Which signature on a cheque must a banker always know, the one on the front or the one on the back?
 
 > 1 C: "Not apparent · Memory 4: whose signature must the bank know?" · H: 5 s
 
-N073 · The front hand, that of his customer.
+N073 · The one on the front, that of his customer.
 
 > 1 C: "Drawer's signature"
 
-N074 · If they ask you at home what you decided all day, say it in three lines. A good cheque with free money must be paid. A false hand on the front is our loss, always. A false hand on the back, or a trick that nobody can see, is not our loss, if we were careful.
+N074 · If they ask you at home what you decided all day, say it in three lines. A good cheque with free money must be paid. A false signature on the front is our loss, always. A false signature on the back, or a trick that nobody can see, is not our loss, if we were careful.
 
 > 1 M: centre "A15: the paying banker" · "Read: 3 months · any language of the region · words win · CTS: no change except date · Positive Pay 50,000 / 5 lakh" · "Honour s. 31: enough + free funds, properly drawn · wrong refusal: compensate the drawer only · death: individual stop, company pay" · "Drawer's signature forged: nullity, bank's loss, one of two too" · "Endorsement forged: s. 85(1) order, 85(2) bearer always bearer, 85A drafts · crossed: s. 128 / 129" · "Alteration s. 87: void · s. 89 only if not apparent · always: payment in due course s. 10"
 
-N075 · One cheque is left in the tray. Everything is right with it, the date, the hand, the name. Only the money is missing. For whom does that become a crime? And how many days has the man, before he must fear the judge?
+N075 · One cheque is left in the tray. Everything is right with it, the date, the signature, the name. Only the money is missing. For whom does that become a crime? And how many days has the man, before he must fear the judge?
 
 > 1 C: "Homework: cheque bounces for want of funds · crime? · how many days to pay after a notice?"
 

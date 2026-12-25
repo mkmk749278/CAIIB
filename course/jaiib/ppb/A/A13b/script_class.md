@@ -52,7 +52,7 @@ N010 · Let us say he buys a flat in Phuket, gets tired of it, and sells it. The
 
 > 1 C: "Sale proceeds not reinvested → bring back and surrender within 180 DAYS"
 
-N011 · Mark the one who needs to think again. Pauline, a French teacher who lives in Hampi, buys a cottage in France. Devaraj rents a villa in Dubai for three years. And his brother takes a bank loan here and buys a hotel in Bali for two million dollars.
+N011 · Mark the one who needs to think again. Pauline, a French teacher who lives in Hampi, buys a cottage in France. Devaraj rents a villa in Dubai for three years. And his brother takes a bank loan here and buys a hotel in Bali for two million dollars. Who of them needs to ask RBI?
 
 > 1 C: "Pauline: French national, cottage in France · Devaraj: 3-year lease · brother: hotel, USD 2 million → not free?" · H: 9 s
 
@@ -192,11 +192,11 @@ N043 · Up into the hills, to Sringeri. Nanda is new at Tungashree Commercial Ba
 
 > 1 C: "Case: Tungashree Commercial Bank, Sringeri · Nanda"
 
-N044 · First, a trust with a clinic. Four thousand pounds have arrived from Leeds. It has no registration, and it applied for one only yesterday. Nanda thinks, I tell the ministry when the registration is there.
+N044 · First, a trust with a clinic. Four thousand pounds have arrived from Leeds. It has no registration, and it applied for one only yesterday. Nanda thinks, I tell the ministry when the registration is there. Is that the right time?
 
 > 1 C: "Q1. Contribution arrives, trust not registered · report when?" · H: 7 s
 
-N045 · Wrong. He reports within forty-eight hours, registered or not.
+N045 · No. He reports within forty-eight hours, registered or not.
 
 > 1 C: "48 hours, registered or not"
 
@@ -208,15 +208,15 @@ N047 · Ten lakh.
 
 > 1 C: "Rs 10,00,000"
 
-N048 · Then the clerk of a judge. A university in Toronto invites the judge, and it pays everything directly, the flight and the hotel. The clerk says, no money comes to him, so nobody need be asked.
+N048 · Then the clerk of a judge. A university in Toronto invites the judge, and it pays everything directly, the flight and the hotel. The clerk says, no money comes to him, so nobody need be asked. Is that so?
 
 > 1 C: "Q3. Hospitality in kind to a judge · permission?" · H: 6 s
 
-N049 · It must be asked. A bed is also hospitality.
+N049 · No. The ministry must be asked. A bed is also hospitality.
 
 > 1 C: "Hospitality in kind counts"
 
-N050 · And at last Marta, from Poland. Her husband was from here, and he has died. She inherits ninety lakh rupees, and she wants to take them home to Kraków this year.
+N050 · And at last Marta, from Poland. Her husband was from here, and he has died. She inherits ninety lakh rupees, and she wants to take them home to Kraków this year. Is it allowed?
 
 > 1 C: "Q4. Foreign widow · Rs 90 lakh → allowed?" · H: 7 s
 

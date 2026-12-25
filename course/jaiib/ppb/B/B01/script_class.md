@@ -232,7 +232,7 @@ N053 · Yes. One for all.
 
 > 1 C: "Joint and several"
 
-N054 · Zakir's company makes soap, and that is all its memorandum allows. Now it wants a loan to run city buses.
+N054 · Zakir's company makes soap, and that is all its memorandum allows. Now it wants a loan to run city buses. What is the danger?
 
 > 1 C: "Q3. Loan outside the objects clause → what is the danger?" · H: 7 s
 

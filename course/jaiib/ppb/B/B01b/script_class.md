@@ -278,7 +278,7 @@ N064 · A guarantee, for instance, or a letter of credit.
 
 > 1 C: "Guarantee · letter of credit · co-acceptance"
 
-N065 · Four. Lease rent in the books of the user is: A, an asset. B, an expense. C, a loan.
+N065 · Four. Lease rent in the books of the user is: A, an asset. B, an expense. C, a loan. Which one?
 
 > 1 C: "4. Lease rent in the lessee's books: A asset · B expense · C loan" · H: 5 s
 

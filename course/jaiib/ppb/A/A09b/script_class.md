@@ -68,7 +68,7 @@ N014 · In a small village a bank may have one working day without the public. H
 
 > 1 C: "Non-public working day: places up to 10,000 people count as rural · must fall between two working days"
 
-N015 · Last week, says Vasudha, a boy at your counter told me to throw my cheque into the box there. Gowri puts her cup down. Never. The box is there for those who like it. Who wants a stamp on his slip gets it at the counter, always.
+N015 · Last week, says Vasudha, a boy at your counter told me to throw my cheque into the box there. Gowri puts her cup down. Never. The box is there for those who like it. Anyone who wants a stamp on the slip gets it at the counter, always.
 
 > 1 C: "Drop box AND acknowledgment at the counter · never refuse the receipt"
 
@@ -152,7 +152,7 @@ N034 · The tea is cold, and the round is over. But one lady stays. Farhana has 
 
 > 1 C: "Farhana · DD Rs 25,000"
 
-N035 · Keerthana writes it, and Gowri draws two lines across it. From twenty thousand rupees upwards every draft must be crossed account payee. If somebody steals it, he cannot take cash for it.
+N035 · Keerthana writes it, good for three months, and Gowri draws two lines across it. From twenty thousand rupees upwards every draft must be crossed account payee. If somebody steals it, he cannot take cash for it.
 
 > 1 C: "DD of Rs 20,000 and above: account payee crossed · valid 3 months"
 
@@ -290,7 +290,7 @@ N067 · Now a town with rocks and silk. In Ramanagara, at Arkavathi Commercial B
 
 > 1 C: "Case: Arkavathi Commercial Bank, Ramanagara · Prashanth"
 
-N068 · Sunitha comes first. The machine kept two thousand rupees, and she got them back after eleven days.
+N068 · Sunitha comes first. The machine kept two thousand rupees, and she got them back after eleven days. How much does the bank owe her?
 
 > 1 C: "Q1. Failed ATM · reversed after 11 days → compensation?" · H: 10 s
 

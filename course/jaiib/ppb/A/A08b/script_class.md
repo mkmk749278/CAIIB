@@ -224,7 +224,7 @@ N051 · This one needs no court and no lawsuit. The tax law itself gives the off
 
 > 1 C: "Attachment order by the tax authority · old IT Act s. 226(3) (now in the Income-tax Act 2025)"
 
-N052 · And now comes the difference that he loves to ask. The court takes a photograph. The tax office leaves the camera running.
+N052 · And now comes the difference that the examiner loves to ask. The court takes a photograph. The tax office leaves the camera running.
 
 > 1 C: "Court = photograph · tax = camera stays on"
 

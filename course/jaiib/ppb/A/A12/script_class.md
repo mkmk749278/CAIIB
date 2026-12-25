@@ -72,7 +72,7 @@ N015 · And the rate? The bank may not pay him more than it pays you for the sam
 
 > 1 C: "NRE rate ≤ domestic rate for the same tenor · NO senior or staff extra on NRE, NRO"
 
-N016 · Put these into the right purse. Eight hundred euros of salary. Rent from a shop in Ballari. And the dividend of a cement company in Hyderabad.
+N016 · Put these into the right purse. Eight hundred euros of salary. Rent from a shop in Ballari. And the dividend of a cement company in Hyderabad. Which purse for each?
 
 > 1 C: "Salary in euros · shop rent, Ballari · dividend, Hyderabad → NRE or NRO?" · H: 8 s
 
@@ -114,7 +114,7 @@ N025 · He pays it back from abroad, or from any of his purses. Only the N-R-E s
 
 > 1 C: "Repay: inward remittance, NRE, NRO, FCNR(B) · NO lien on NRE savings"
 
-N026 · One for you, with an old friend in it. Farooq in Doha has eight lakh rupees in an N-R-E deposit. He borrows five lakh on it here. The clerk offers him three accounts for the money: his brother's savings account, his own N-R-E savings, his own N-R-O savings.
+N026 · One for you, with an old friend in it. Farooq in Doha has eight lakh rupees in an N-R-E deposit. He borrows five lakh on it here. The clerk offers him three accounts for the money: his brother's savings account, his own N-R-E savings, his own N-R-O savings. Which of the three may he use?
 
 > 1 C: "Loan Rs 5 lakh against NRE FD → brother's resident SB · own NRE SB · own NRO SB?" · H: 8 s
 
@@ -268,7 +268,7 @@ N061 · Now to the temple town of Udupi. At Suvarna Commercial Bank, Jyothi has 
 
 > 1 C: "Case: Suvarna Commercial Bank, Udupi · Jyothi"
 
-N062 · Prabhu lives in Dubai. He writes: my father's coconut garden brought me two lakh rupees. Please put it into my N-R-E account.
+N062 · Prabhu lives in Dubai. He writes: my father's coconut garden brought me two lakh rupees. Please put it into my N-R-E account. May it go there?
 
 > 1 C: "Q1. Income from a garden in India → NRE?" · H: 7 s
 
@@ -276,7 +276,7 @@ N063 · Not directly. It was born in India, so it goes into the N-R-O.
 
 > 1 C: "India income → NRO"
 
-N064 · He writes again: my wife lives in Udupi, please add her to the N-R-E account, Either or Survivor.
+N064 · He writes again: my wife lives in Udupi, please add her to the N-R-E account, Either or Survivor. Can we do that?
 
 > 1 C: "Q2. NRE + resident wife, Either or Survivor?" · H: 6 s
 
@@ -284,11 +284,11 @@ N065 · His wife, yes. But only as Former or Survivor.
 
 > 1 C: "Former or Survivor"
 
-N066 · Mary comes back from Kuwait for good. She is sixty-six. She has an N-R-E fixed deposit, and she wants the extra rate for senior citizens on it, for the last two years.
+N066 · Mary comes back from Kuwait for good. She is sixty-six. She has an N-R-E fixed deposit, and she wants the extra rate for senior citizens on it, for the last two years. Does she get it?
 
 > 1 C: "Q3. Senior extra on an NRE deposit?" · H: 6 s
 
-N067 · There is none on an N-R-E deposit. She can have it from now on, when her money lies in an ordinary deposit.
+N067 · No. There is no extra rate on an N-R-E deposit. She can have it from now on, when her money lies in an ordinary deposit.
 
 > 1 C: "No extra on NRE / NRO"
 
