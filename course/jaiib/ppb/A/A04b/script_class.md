@@ -24,7 +24,7 @@ N003 · Last year she opened an account with us from her phone, with only an OTP
 
 N004 · Must we stop her account, asks Keerthana. No, says Gowri. If she cannot come to the counter, the counter goes to her. How would you check a person whom you see only on a phone screen?
 
-> 1 C: "How to complete full KYC without visiting the branch?" · H: 3 s
+> 1 C: "How to complete full KYC without visiting the branch?" · H: 5 s
 
 ## Video-Based Customer Identification Process
 
@@ -56,7 +56,7 @@ N011 · Second step, they talk. What work do you do, how will you use the accoun
 
 > 1 C: "Step 2: Confirm profile live · Step 3: Capture clear PAN image"
 
-N012 · Savithri has no card, she has an e-PAN on her phone. That is fine, the bank checks it online with the tax office's own records. Then she says, wait, I will print it for you. No, says Gowri. A printout of an electronic document is not accepted on a video call. Anybody can edit a file and print it.
+N012 · Savithri has no card, she has an e-PAN on her phone. Wait, she says, I will print it and hold it up. No, says Gowri. A printout of an electronic document is not accepted on a video call. Anybody can edit a file and print it. Send the e-PAN itself, and the bank checks it online with the tax office's own records.
 
 > 1 C: "e-PAN verified from issuing database/DigiLocker · printed copy of e-PAN is INVALID"
 
@@ -84,7 +84,7 @@ N018 · And third, the recording. It stays in India, on servers in India, and it
 
 > 1 C: "V-CIP recordings: stored in India · kept 5 years after relationship ends · redact Aadhaar when auth not needed"
 
-N018a · Keerthana looks at her own tray. There lie photocopies of Aadhaar cards that customers left at the counter. If we do not check the Aadhaar electronically, says Gowri, the number on the copy must be blacked out. Nobody needs to read it in our files.
+N018a · That was Aadhaar on a video call. And Aadhaar on paper? In Keerthana's tray lie photocopies that customers left at the counter. If we do not check the Aadhaar electronically, says Gowri, the number on the copy must be blacked out. Nobody needs to read it in our files.
 
 > 1 C: "Aadhaar not authenticated → number on the copy blacked out"
 
@@ -196,7 +196,7 @@ N043a · And my supplier will not know that it came from me, says Veeresh. He wi
 
 > 1 C: "Purchaser's name MUST appear on the face of DD / PO / BC"
 
-N044 · The tax office wants a trail as well. Rule one hundred and fourteen B lists when a bank must take the PAN and verify it, and opening an account is on that list. And if a customer has no PAN? Then he signs Form sixty.
+N044 · The tax office wants a trail as well, and not only for drafts. Rule one hundred and fourteen B of the income tax rules is a list. For everything on that list the bank must take the PAN and verify it. Opening an account is on it. And if a customer has no PAN? Then he signs Form sixty.
 
 > 1 C: "Income Tax Rule 114B: verify PAN / e-PAN (or Form 60 if no PAN)"
 
@@ -226,7 +226,7 @@ N050 · CERSAI was set up as the register of loans against property, so that nob
 
 > 1 C: "Operator of CKYCR = CERSAI · Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
-N051 · So when we open an account, we send the KYC record there. We have ten days. This too has come up again and again. The ten days come from rule nine, one A, of the money laundering rules.
+N051 · So when we open an account, we send the KYC record there. We have ten days. This figure is an old friend of the examiner too. The ten days come from rule nine, one A, of the money laundering rules.
 
 > 1 C: "PML Rule 9(1A): upload new KYC records to CKYCR within 10 days"
 
@@ -284,7 +284,7 @@ N064 · The bank asks the student, please explain. From the day his answer comes
 
 > 1 C: "SOP Timeline 1: decide on customer's explanation within 7 calendar days"
 
-N065 · Meanwhile the bank may have put a hold, so that no money goes out. For how long? Thirty days. If by then neither the police nor another authority has asked for more time, and the bank's own closer check finds nothing wrong, the hold is lifted on the thirty-first day.
+N065 · And while the bank waits and checks, it may put a hold, so that no money goes out. How long may the hold last? Thirty days. If by then neither the police nor another authority has asked for more time, and the bank's own closer check finds nothing wrong, the hold is lifted on the thirty-first day.
 
 > 1 C: "No authority direction in 30 calendar days → lift debit hold on 31st day (if EDD ok)"
 
@@ -300,7 +300,7 @@ N066 · That was a full day in Hosapete. Now you do the work yourself. We go dow
 
 N067 · Hema is on a video call. Her offline Aadhaar file is five working days old. Everything else is perfect, so Rohan wants to open the account for use right after the call. He is making two mistakes. Which ones?
 
-> 1 C: "1. Aadhaar XML 5 working days old + activate before concurrent audit · 2 breaches?" · H: 8 s
+> 1 C: "1. Aadhaar XML 5 working days old + activate before concurrent audit · 2 breaches?" · H: 10 s
 
 N068 · The file is too old, three working days is the limit. And the account cannot be used before the concurrent audit.
 
@@ -372,9 +372,9 @@ N084 · No. Three months were over on first June. For a pay order the same three
 
 > 1 C: "No: more than 3 months"
 
-N085 · Five. From which date must banks upload the records of legal entities to the registry? And when another bank downloads a record, who answers for the identity check?
+N085 · Five. From which date must banks upload the records of legal entities to the registry? And when another bank downloads a record with a mistake in it, who answers for that?
 
-> 1 C: "5. Legal entities: upload from? · Who answers for the ID check?" · H: 8 s
+> 1 C: "5. Legal entities: upload from? · Who answers for the ID check?" · H: 11 s
 
 N086 · From first April twenty twenty-one. And the one who uploaded the record last answers for it.
 
@@ -384,7 +384,7 @@ N086 · From first April twenty twenty-one. And the one who uploaded the record 
 
 N087 · Now close your notebook, four from memory. The five steps of the video call: which one comes last?
 
-> 1 C: "1. The last step of V-CIP?" · H: 4 s
+> 1 C: "1. The last step of V-CIP?" · H: 6 s
 
 N088 · The concurrent audit. Second: high, medium and low risk. After how many years is the KYC updated?
 

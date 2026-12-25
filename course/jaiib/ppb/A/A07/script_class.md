@@ -1,430 +1,357 @@
-# A07 · "Deposits and the Interest on Them" · CLASS EDITION (r1, with cue sheet)
+# A07 · "Deposits: The Shelf at the Counter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · 36 of 36 past questions, 30 of 30 facts · Rules as on 31 December 2026 (with 1 January 2027 e-banking 5-calendar-day note)
-- Syllabus: A5.1 (BSBD, Deposit Products, Bulk Deposits, CDs), A5.2 (Interest Calculation, Term Deposits, TDS), A5.3 (Deposit Restrictions & Eligible SB Holders), A5.7 (E-Banking Fraud, Service Charges, Deceased Claims).
+- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A07 (Step 1 of the plan and the savings-account list of A5.3)
+- Syllabus: A5.1 (BSBD, savings rules, deposit products, bulk deposits, CDs, IBA caution list), A5.3 (who may have a savings account, advertisements, gifts).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Subbarao (retired bank officer, 65), Ramesh (Municipal Corp clerk), Lakshmi (college student), Srinivas (retired hardware merchant), Anitha (spice-grinding unit), Keshav (cotton-mill finance manager), Shanta (deceased claim). Case: Vaigai Commercial Bank, Madurai: Karthik, Sundaram, Mala, Murugan.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Subbarao (retired officer, 62), Ramesh (municipal corporation), Pushpa (student), Shailaja (flour mill), Keshav (cotton mill). Case: Vaigai Commercial Bank, Madurai: Karthik, Selvi, Murugan, Ganesan.
+- Greeting / goodbye: fresh for A07.
 
 ---
 
-## Opening and Homework from A06
+## Opening
 
-N001 · Good morning, and welcome back to Kadamba Bank in Hosapete. Rain has just cleared off the red earth outside, and the deposit counter is already lined up.
+N001 · Good to have you back at Kadamba Bank in Hosapete. The new cloth lies on Keerthana's desk, and in front of it sits a man who once had a desk here himself.
 
-> P: "Kadamba Bank, Hosapete — morning counter" · H: 2 s
+> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Before we open today's ledger, two visitors from last time are waiting for their answers. Keerthana turns first to Subbarao, who retired from Kadamba Bank last year at sixty five.
+N002 · Subbarao retired from this bank two years ago. He is sixty-two, and he has five lakh rupees for a fixed deposit. Staff get extra interest, he says, and senior citizens get extra interest. Which one do I get?
 
-> B: "A06 homework: retired staff + Municipal Corp" · H: 2 s
+> 1 C: "Subbarao, 62, retired bank officer · Rs 5 lakh FD · staff extra or senior extra?"
 
-N003 · Subbarao asks whether he gets the retired staff extra rate or the senior citizen extra rate on his fixed deposit. Under the Reserve Bank rule, a retired staff member who is also a resident senior citizen can receive both additions together.
+N003 · Did you say both? You are right. A retired officer who is also a senior citizen may get the two together. He leans back. Forty years of service, he says, and at last a good answer.
 
-> T: "Staff extra (up to 1%) + Senior Citizen extra = BOTH" · H: 4 s
+> 1 C: "Retired staff + resident senior citizen = BOTH extras allowed"
 
-N004 · Next is Ramesh, a clerk from the Hosapete Municipal Corporation, asking to open a savings account for municipal funds. Keerthana politely says no: government departments, municipal bodies reliant on state budgetary grants, political parties, and trading businesses are barred from savings accounts.
+N004 · Behind him stands Ramesh from the municipal corporation. His office gets its money from the State, and he wants a savings account for it. Keerthana gives him the form back. Why is she right?
 
-> T: "Eligible for SB: Individuals, HUF Karta, Schedule I (SHGs, Sec 8, Societies, DWCRA, PCCS)" · H: 4 s
+> 1 C: "Municipal corporation wants a savings account · Allowed?"
 
-N005 · She offers Ramesh a current account instead. Individuals and the Karta of a Hindu Undivided Family can open savings accounts freely.
+N005 · Because a savings account is for people who put something aside at home. It is not for the money of an office, and not for the money of a shop. So there is a list of those who may not have one.
 
-> T: "Municipal Corp -> Current Account only" · H: 3 s
+> 1 C: "Savings account = household thrift, not public money or trade"
 
-N006 · So can listed welfare bodies: Self Help Groups and Section Eight non-profit companies, along with registered societies, bank-financed Primary Cooperative Credit Societies, and DWCRA women's groups.
+N006 · Government departments, that is one. Municipal bodies like yours, says Keerthana. Political parties. And every trading or business concern. All of them take a current account.
 
-> T: "Schedule I allowed: SHGs, Sec 8, Societies, PCCS, DWCRA" · H: 4 s
+> 1 C: "NO savings account: Govt departments · municipal bodies · political parties · trading / business concerns"
 
-N007 · That brings us straight into today's class: how every deposit product works, how interest and tax deduction are calculated, what banks cannot promise, and how fraud and deceased claims are settled.
+N007 · And who may have it, besides you and me? A joint family, through its Karta. And groups that do good and not business.
 
-> B: "Today: Deposits, Interest, Restrictions, Fraud & Deceased Claims" · H: 2 s
+> 1 C: "YES: individuals · HUF (Karta)"
 
-## Step 1: BSBD, Deposit Products, Bulk Deposits and Certificates of Deposit
+N008 · Think of Renuka's Self Help Group. A registered society. A primary cooperative credit society that a bank finances. A women's group under the rural scheme called D-W-C-R-A. And a Section eight company, that is a company that may not pay its profit to the owners.
 
-N008 · At the next desk sits Lakshmi, a college student holding a government scholarship letter. She wants a zero-balance account and asks Gowri about a Basic Savings Bank Deposit account.
+> 1 C: "YES: SHGs · registered societies · bank-financed PACS · DWCRA groups · Section 8 companies"
 
-> P: "Lakshmi at Gowri's desk — BSBD & scholarship" · H: 2 s
+N009 · Now four names in a row, as the exam puts them. A Section eight company. A D-W-C-R-A group. A municipal corporation that lives on the State budget. A credit society financed by a bank. Who must stay outside?
 
-N009 · Gowri explains that a Basic Savings Bank Deposit account needs no minimum balance at all. A customer can hold only one such account across all banks in India, and if you already hold a regular savings account, the bank must convert it within seven days of your request.
+> 1 C: "Section 8 company · DWCRA group · municipal corporation (State budget) · bank-financed credit society → who may NOT open SB?" · H: 7 s
 
-> T: "BSBD: zero balance | max 1 across all banks | convert SB in 7 days" · H: 4 s
+N010 · The municipal corporation. Its money is public money. Ramesh takes the other form and signs.
 
-N010 · Every Basic Savings Bank Deposit account gives at least four free withdrawals a month, including ATM cash and transfers. Crucially, digital payments through UPI, NEFT, RTGS, IMPS, and point-of-sale terminals are not counted inside those four withdrawals anymore.
+> 1 C: "Municipal corporation → current account"
 
-> T: "BSBD withdrawals: >=4 free/month | UPI, NEFT, RTGS, IMPS, PoS NOT counted" · H: 4 s
+## The account that needs no money
 
-N011 · And from the first of April twenty twenty six, banks must also provide a free cheque book of at least twenty five leaves a year, along with internet banking, mobile banking, and a free passbook. Do not mix this up with a Small Account, which is the one capped at ten thousand rupees of monthly withdrawals for simplified KYC.
+N011 · So a savings account is for people at home. But the next one in the queue has nothing to put aside. Pushpa is in her first year at college. My scholarship comes to a bank account, she says, and I have forty rupees.
 
-> T: "From 1 Apr 2026: free cheque book (>=25 leaves/yr), net/mobile banking, passbook" · H: 4 s
+> 1 C: "Pushpa, student, Rs 40 · can she have an account?"
 
-N012 · What about regular savings accounts? Before raising a minimum balance or levying a shortfall penalty, a bank must give at least one month's notice. The penalty must be proportionate to the shortfall and can never push the balance below zero, while government scholarship accounts carry zero minimum balance and no credit cap.
+N012 · Then you take the Basic Savings Bank Deposit account, says Gowri, the B-S-B-D. It may stand at zero, and nobody will send you a letter about it. And there is no upper limit either. As much may come in as comes.
 
-> T: "Min balance change: 1 month notice | proportionate penalty | never negative | Scholarship = zero" · H: 4 s
+> 1 C: "BSBD account: zero balance allowed · no cap on balance or credits"
 
-N013 · Gowri hands Lakshmi a fresh passbook. Every passbook or free monthly statement must print the branch address, phone number, MICR code, IFSC code, clear transaction descriptions, and upfront deposit insurance cover details.
+N013 · How often may I take money out? At least four times a month without any charge. It does not matter if you draw at the machine, or send money by a transfer at the counter.
 
-> T: "Free passbook / monthly statement: branch address, phone, MICR, IFSC, DICGC cover" · H: 4 s
+> 1 C: "BSBD: at least 4 free withdrawals a month (ATM and transfers included)"
 
-N014 · Pause and check yourself. Lakshmi makes three ATM withdrawals and six UPI payments in one month from her Basic Savings Bank Deposit account. Has she crossed her free monthly withdrawal limit?
+N014 · Pushpa laughs. Four? I pay ten times a day with my phone. That is not counted, says Keerthana. U-P-I, NEFT, RTGS, IMPS, and your card in a shop: all digital payments stay outside the four.
 
-> Q: "BSBD vs Small Account & digital payments" · H: 6 s
+> 1 C: "NOT counted: UPI · NEFT · RTGS · IMPS · card at a shop (PoS)"
 
-N015 · No, she has not. UPI and other digital payments are excluded from the four-withdrawal count, so she has used only three of her four free withdrawals.
+N015 · Since first April twenty twenty-six she gets more, and all of it free. A passbook, internet banking, mobile banking, and a cheque book with at least twenty-five leaves a year.
 
-> A: "No — UPI is not counted; only 3 withdrawals used" · H: 3 s
+> 1 C: "From 1 Apr 2026, free: passbook · internet + mobile banking · 25 cheque leaves a year"
 
-N016 · Hearing the words deposit insurance, Srinivas, a retired hardware merchant waiting behind Lakshmi, asks what happens if a bank fails or if a rural branch is taken over by another bank.
+N016 · So good an account, says Pushpa, I will open one in every bank. That is the one thing you may not do. One person, one such account, in all banks together.
 
-> P: "Srinivas asks about bank safety & rural branch takeover" · H: 2 s
+> 1 C: "Only ONE BSBD account per person, across ALL banks"
 
-N017 · Thimmaiah steps in to reassure him. Under Section Sixteen Sub-section One of the DICGC Act, if an insured bank goes into liquidation, DICGC is statutorily bound to pay every depositor the insured amount due. And if a rural or semi-urban branch is taken over by another bank, all existing deposit contracts continue on their original terms without change.
+N017 · And my brother has an ordinary savings account here, she says. Can he change? He asks for it, and the bank must do it within seven days.
 
-> T: "DICGC Act s.16(1): statutory liability on liquidation | Rural takeover: original terms unchanged" · H: 4 s
+> 1 C: "Ordinary savings → BSBD on request: within 7 days"
 
-N018 · Next up is Anitha, who runs a spice-grinding unit in town. She has misplaced a joint Fixed Deposit Receipt and wants a duplicate, and she also asks about smarter ways to park her business surplus.
+N018 · Last month Pushpa used her card three times at the machine, and her phone made thirty payments by U-P-I. Then she came to the counter and drew two hundred rupees. Must she pay for that one?
 
-> P: "Anitha at counter — lost FDR, flexi, bullet, notice deposit" · H: 2 s
+> 1 C: "3 ATM + 30 UPI + 1 at the counter · Is the fourth one charged?" · H: 7 s
 
-N019 · Keerthana explains that a Fixed Deposit Receipt is marked not transferable; it is not a negotiable instrument, though it can be transferred by legal assignment. To issue a duplicate receipt, the bank takes a duly stamped indemnity bond signed by all depositors on the receipt.
+N019 · No. The machine and the counter make four, and four are free. The thirty do not count.
 
-> T: "FDR = Not Transferable (assignment only) | Duplicate FDR = stamped Indemnity Bond by ALL holders" · H: 4 s
+> 1 C: "3 + 1 = 4 free withdrawals · UPI not counted"
 
-N020 · For Anitha's spare cash, Keerthana explains three time deposit variants. A flexi deposit links a savings or current account with a fixed deposit through an auto-sweep, blending everyday liquidity with higher interest.
+N020 · You met another small account when we did KYC, and the exam loves to mix the two. The Small Account is for somebody with no papers at all, and there he may take out only ten thousand rupees a month. The B-S-B-D has no such limit in rupees.
 
-> T: "Flexi deposit = SB/CA liquidity + FD interest (auto-sweep)" · H: 4 s
+> 1 C: "Small Account (weak KYC): Rs 10,000 out a month · BSBD: no rupee cap, 4 free withdrawals"
 
-N021 · A bullet or reinvestment deposit pays principal and compounded interest together in one lump sum at maturity. A notice deposit requires at least one complete banking day's advance notice before withdrawal.
+N021 · And one day you will earn, says Gowri, and take an ordinary account with a minimum balance. What if you fall below it? The bank must tell you one month before it changes the minimum or takes a penalty.
 
-> T: "Bullet = principal + compounded interest at maturity | Notice = min 1 banking day" · H: 4 s
+> 1 C: "Minimum balance / shortfall penalty: 1 month's notice"
 
-N022 · While checking Anitha's new third-party valuer, Thimmaiah quietly glances at the Indian Banks' Association Caution List. That list warns banks about third-party entities such as valuers, advocates, or agents who have committed fraud, so branches never engage them.
+N022 · The penalty must fit the gap. And it may never push your account below zero. Nobody should owe money to a bank because he had none. For a government scholarship account there is no minimum at all.
 
-> T: "IBA Caution List: flags fraudulent third-party entities" · H: 3 s
+> 1 C: "Penalty proportionate · never below zero · scholarship accounts: zero minimum"
 
-N023 · Right behind Anitha is Keshav, the finance manager of a local cotton mill, carrying a cheque for one crore rupees. He wants to know whether his deposit counts as a bulk deposit, and whether the mill can buy a Certificate of Deposit.
+## Something between Monday and Friday
 
-> P: "Keshav from cotton mill — Bulk Deposits & CDs" · H: 2 s
+N023 · Pushpa goes to her lecture, and now comes somebody who has too much money, at least on some days. Shailaja runs a flour mill, and first she has lost something.
 
-N024 · Thimmaiah lays out the single-deposit bulk thresholds. For Scheduled Commercial Banks excluding Regional Rural Banks, and for Small Finance Banks, a single rupee term deposit of three crore rupees and above is a bulk deposit, up from the older two crore limit.
+> 1 C: "Shailaja, flour mill · lost Fixed Deposit Receipt"
 
-> T: "Bulk Deposit: SCBs (excl. RRBs) & SFBs >= ₹3 cr (old ₹2 cr)" · H: 4 s
+N024 · It is the receipt of the fixed deposit that she and her husband hold. Can somebody now go and sell it, she asks. No. On every such receipt stands: not transferable. It is not like a cheque that you can hand on.
 
-N025 · For Regional Rural Banks and Local Area Banks, the bulk deposit threshold is one crore rupees and above.
+> 1 C: "FDR: 'Not Transferable' → NOT a negotiable instrument"
 
-> T: "RRBs & LABs: Bulk Deposit >= ₹1 cr" · H: 3 s
+N025 · If she really wants to give the deposit to somebody, she must do it by a written assignment, with the bank knowing about it. So the paper alone is worth nothing to a thief.
 
-N026 · What about co-operative banks? For Tier Three and Tier Four Scheduled Primary Urban Co-operative Banks, a bulk deposit starts at one crore rupees and above. For all other co-operative banks, including Tier One and Tier Two urban co-operative banks and non-scheduled Tier Three or Four urban co-operative banks, the threshold is fifteen lakh rupees and above.
+> 1 C: "FDR moves only by assignment"
 
-> T: "Co-op Banks Bulk: Tier 3 & 4 Scheduled UCBs >= ₹1 cr | Other Co-op Banks >= ₹15 lakh" · H: 4 s
+N026 · But we also want to be safe, says Thimmaiah. Suppose the old receipt turns up one day. So for a duplicate we take an indemnity bond, a stamped promise to make good any loss of the bank. Who signs it? Both of them, because both are depositors.
 
-N027 · Test that right away. Suppose Keshav places one crore rupees in a Small Finance Bank and fifty lakh rupees in a Tier Two Urban Co-operative Bank. Which of those two is a bulk deposit eligible for differential bulk rates?
+> 1 C: "Duplicate FDR: stamped indemnity bond signed by ALL depositors"
 
-> Q: "₹1 cr in SFB vs ₹50 lakh in Tier 2 UCB — which is Bulk?" · H: 7 s
+N027 · Then her real question. On Monday the mill has two lakh too much, and on Friday I need it for wheat. In the current account it earns nothing, and in a fixed deposit I cannot reach it.
 
-N028 · Only the fifty lakh rupees deposit in the Tier Two Urban Co-operative Bank qualifies, because its bulk threshold is fifteen lakh rupees. The one crore deposit in the Small Finance Bank falls below its three crore threshold.
+> 1 C: "Money idle Monday, needed Friday: which deposit?"
 
-> A: "Only the ₹50 lakh in Tier 2 UCB (>= ₹15 lakh); SFB needs >= ₹3 crore" · H: 3 s
+N028 · So we put a pipe between the two accounts. What lies above your limit flows by itself into a fixed deposit. When you write a big cheque, it flows back. This is the flexi deposit.
 
-N029 · Now for Keshav's second question on Certificates of Deposit, which are negotiable money-market receipts held in dematerialised form. Scheduled Commercial Banks and Regional Rural Banks can issue them, along with Small Finance Banks and All-India Financial Institutions. Local Area Banks cannot.
+> 1 C: "Flexi deposit = savings / current account + fixed deposit · sweep in, sweep out"
 
-> T: "CD issuers: SCBs, RRBs, SFBs, AIFIs (NOT LABs) | demat only" · H: 4 s
+N029 · Past exams have asked which two accounts it joins. The savings or current account, for the freedom. And the fixed deposit, for the interest.
 
-N030 · The minimum size is five lakh rupees and multiples of five lakh. Tenors run from seven days to one year for banks and one to three years for financial institutions, and banks cannot grant loans against them without Reserve Bank permission.
+> 1 C: "Flexi: liquidity of a savings / current account + interest of a term deposit"
 
-> T: "CDs: min ₹5 lakh | 7d-1yr banks, 1-3yr AIFIs | no loans without RBI nod" · H: 4 s
+N030 · Her husband wants the opposite. I do not want to see this money, he says, till our son marries. Give me everything on one day. That is a bullet deposit. The interest is not paid out. It is put back into the deposit and earns again, and on the last day all comes together.
 
-## Step 2: Interest Calculation, Term Deposits and TDS
+> 1 C: "Bullet / reinvestment deposit: interest reinvested · principal + interest together at maturity"
 
-N031 · With the deposit types sorted, Keshav and Srinivas both ask the same practical question: how exactly does Kadamba Bank calculate interest on each account, and when does tax deduction kick in?
+N031 · All these have one name in the exam: time deposits, or term deposits. You leave the money for an agreed time. The notice deposit that Suresh took belongs here too, the one where you warn us one full banking day before.
 
-> P: "Counter shifts to interest rules — Current, SB, TD" · H: 2 s
+> 1 C: "Time deposits = FD · recurring · reinvestment · notice deposit (1 full banking day's notice)"
 
-N032 · Keerthana starts with current accounts. Normally, a current account earns zero interest. The single exception is when an individual or sole proprietor passes away: the credit balance then earns savings bank interest from the date of death until the bank repays the legal heirs.
+N032 · Two sisters come next. One says, every Saturday my shop has money that it needs again on Tuesday. The other says, I want one big sum in five years and nothing before. Which deposit for whom?
 
-> T: "Current Account: 0% interest | EXCEPTION: deceased individual / sole prop -> SB rate from death till repayment" · H: 4 s
+> 1 C: "Sister 1: money from Saturday to Tuesday · Sister 2: one sum after 5 years" · H: 7 s
 
-N033 · For domestic savings accounts, interest is calculated every day on the closing daily balance, known as the daily product basis. Banks must credit it quarterly or at shorter intervals, even when the account is frozen.
+N033 · The flexi deposit for the shop, and the bullet deposit for the big sum.
 
-> T: "Domestic SB: daily product basis | credited quarterly or shorter (even if frozen)" · H: 4 s
+> 1 C: "Flexi · Bullet (reinvestment)"
 
-N034 · Banks must offer a uniform interest rate on savings balances up to one lakh rupees, and may offer differential rates only on the balance above one lakh rupees.
+N034 · Shailaja also wants a loan for a new machine, and she has brought the name of a man who will value it. Thimmaiah looks into his computer first. The Indian Banks' Association, I-B-A, keeps a list of people who have cheated banks.
 
-> T: "Uniform SB rate <= ₹1 lakh | Differential allowed > ₹1 lakh" · H: 3 s
+> 1 C: "IBA Caution List"
 
-N035 · Let us work through a quick savings interest sum together on a basic calculator. Suppose Srinivas holds eighty thousand rupees for twenty days, and then one lakh forty thousand rupees for ten days, at three percent per annum on a three hundred and sixty five day year.
+N035 · Not borrowers, but helpers: valuers, lawyers, architects, accountants. It is called the caution list. Banks share it with each other and keep it to themselves. If a name stands there, we take another man.
 
-> B: "Sum A07-1: ₹80,000 (20 days) + ₹1,40,000 (10 days) at 3% p.a. (365 days)" · H: 3 s
+> 1 C: "Caution list: fraudulent third parties (valuers, advocates, architects, CAs) · confidential among banks"
 
-N036 · Take a moment and work it out using the daily product method. Multiply eighty thousand by twenty to get sixteen lakh, and one lakh forty thousand by ten to get fourteen lakh. Add them to get thirty lakh, multiply by three to get ninety lakh, and divide by thirty six thousand five hundred.
+## When is a deposit big?
 
-> T: "Way 1 (Daily Product): 80,000x20 + 1,40,000x10 = 30,00,000 | x3 ÷ 36,500 = ₹246.58" · H: 15 s
+N036 · At noon a car stops outside. Keshav looks after the money of a cotton mill, and he puts a cheque for two crore rupees on the glass. For such a sum, he says, I would like to talk about the rate.
 
-N037 · You get two hundred and forty six rupees and fifty eight paise.
+> 1 C: "Keshav, cotton mill · Rs 2 crore · can he bargain?"
 
-> A: "Way 1 answer: ₹246.58" · H: 3 s
+N037 · You know the answer already, from Suresh and his cousin. For a big deposit, called a bulk deposit, the bank may fix a special rate. But for a bank like ours, big begins at three crore rupees in a single deposit.
 
-N038 · Want a second check? Calculate each spell separately: eighty thousand at three percent for twenty days gives one hundred and thirty one rupees and fifty one paise, and one lakh forty thousand for ten days gives one hundred and fifteen rupees and seven paise. Add both and you land on two hundred and forty six rupees and fifty eight paise.
+> 1 C: "Bulk deposit: Scheduled Commercial Banks = Rs 3 crore and above (single Rupee term deposit)"
 
-> A: "Way 2 confirms: ₹131.51 + ₹115.07 = ₹246.58" · H: 4 s
+N038 · Keshav knows the old figure, two crore. That was before June twenty twenty-four. The same three crore holds for the Small Finance Banks.
 
-N039 · Now move to term deposits. A domestic fixed deposit has a minimum tenor of seven days and a maximum tenure generally up to ten years, or one hundred and twenty months.
+> 1 C: "Old: Rs 2 crore (till June 2024) · Small Finance Banks: also Rs 3 crore"
 
-> T: "Domestic TD: min 7 days, max generally 10 years (120 months)" · H: 4 s
+N039 · But does a village bank see three crore very often? No. For smaller banks a smaller sum is already big. So a Regional Rural Bank starts at one crore. And a Local Area Bank, too.
 
-N040 · For non-resident deposits, an NRE term deposit requires at least one year and an NRO term deposit starts at seven days. Foreign currency FCNR-B deposits calculate interest on a three hundred and sixty day year at one hundred and eighty day intervals.
+> 1 C: "Regional Rural Bank · Local Area Bank: Rs 1 crore and above"
 
-> T: "NRE min 1 yr | NRO min 7 days | FCNR(B) 360-day year, 180-day intervals" · H: 4 s
+N040 · And the cooperative banks? There it is only fifteen lakh rupees.
 
-N041 · Next, premature withdrawal. Every bank must allow premature withdrawal on all individual term deposits of one crore rupees and below, raised from the older fifteen lakh limit. Non-callable deposits can only be offered above one crore rupees.
+> 1 C: "Co-operative banks: Rs 15 lakh and above"
 
-> T: "Premature withdrawal MANDATORY <= ₹1 cr | Non-callable only > ₹1 cr" · H: 4 s
+N041 · With one exception. A few city cooperative banks have grown very large. They stand in the two highest tiers, three and four, and they are scheduled, that is, on the list of RBI. For them it is one crore.
 
-N042 · Any premature withdrawal penalty must be disclosed upfront when the deposit is accepted. On a joint deposit, premature closure after one holder dies requires a prior mandate signed by all joint holders.
+> 1 C: "Exception: Scheduled Urban Co-operative Banks in Tier 3 and 4 = Rs 1 crore"
 
-> T: "Penalty disclosed upfront | Joint premature closure on death needs prior mandate" · H: 3 s
+N042 · So it is the bank that decides, and not the money. The same fifty lakh can be big in one street and small in the next.
 
-N043 · Earlier we saw Subbarao get both staff and senior citizen benefits. Who else counts as staff for the up-to-one-percent extra rate? Officers on deputation, staff on fixed-term contract, and staff on probation all qualify when they are the principal holder, while casual workers do not.
+> 1 C: "Bulk or not? First ask: WHICH BANK?"
 
-> T: "Staff extra (up to 1%): deputation, fixed-term contract, probation — NOT casual staff" · H: 4 s
+N043 · Use it. Keshav's brother has two deposits. One crore in a Small Finance Bank. And fifty lakh in a small city cooperative bank of tier two. For which of them may he get a special rate?
 
-N044 · Keep one boundary clear on senior citizens: the higher deposit rate applies only to resident individuals, never to a Hindu Undivided Family account even if the Karta is above sixty.
+> 1 C: "Rs 1 crore in a Small Finance Bank · Rs 50 lakh in a Tier 2 Urban Co-operative Bank → which is bulk?" · H: 9 s
 
-> T: "Senior Citizen TD extra: resident individuals ONLY — NOT HUF/Karta" · H: 3 s
+N044 · For the fifty lakh. There the line is fifteen lakh. In the Small Finance Bank one crore is far below three.
 
-N045 · Watch two maturity rules that sit side by side. If a fixed deposit matures on a Sunday or a public holiday, the bank pays the originally contracted rate on the original principal for those intervening non-business days.
+> 1 C: "Rs 50 lakh > Rs 15 lakh = bulk · Rs 1 crore < Rs 3 crore = not bulk"
 
-> T: "Holiday maturity -> originally contracted FD rate" · H: 4 s
+N045 · And if I bring three crore, asks Keshav, will you whisper a better rate into my ear? No whispering, says Gowri. Since first October twenty twenty-six every bank must put its bulk rates on its website each business day at ten in the morning. Ten minutes late is allowed, not more.
 
-N046 · If instead a deposit matures on a working day and remains unclaimed, the overdue period earns the savings account rate or the contracted deposit rate, whichever is lower.
+> 1 C: "From 1 Oct 2026: bulk rates on the website at 10:00 AM, latest 10:10 AM, every business day"
 
-> T: "Overdue unclaimed TD -> LOWER of SB rate or contracted FD rate" · H: 4 s
+N046 · Then Keshav asks for the paper that one can sell. You remember the Certificate of Deposit, the C-D. It lives only in the computer, in demat form. It is sold below its face value, and at the end the holder gets the full value. And there is no loan on it.
 
-N047 · And for bulk deposits like Keshav's, effective from the first of October twenty twenty six, banks must publish their bulk deposit interest rates on their website at ten in the morning every business day, with a ten-minute grace period, meaning latest by ten ten in the morning.
+> 1 C: "CD: demat only · issued at a discount · no loan against it"
 
-> T: "Bulk rate disclosure (from 1 Oct 2026): daily at 10:00 AM, 10-min grace (latest 10:10 AM)" · H: 4 s
+N047 · How big and how long? At least five lakh rupees, and then in steps of five lakh. A bank issues it for seven days up to one year.
 
-N048 · Finally, Srinivas asks about tax deducted at source on deposit interest. From the first of April twenty twenty five, and retained in the Income Tax Act twenty twenty five, the annual interest threshold before TDS is fifty thousand rupees for regular depositors and one lakh rupees for resident senior citizens, up from the older forty thousand and fifty thousand limits.
+> 1 C: "CD: min Rs 5 lakh, multiples of Rs 5 lakh · banks: 7 days to 1 year"
 
-> T: "TDS on bank deposit interest (from 1 Apr 2025, retained in IT Act 2025 s.393(1)): ₹50,000 regular | ₹1,00,000 senior citizen" · H: 4 s
+N048 · The big institutions that lend for industry and farming, like NABARD, issue it for a longer time, one to three years. We call them All India Financial Institutions.
 
-N049 · Quick check on two rules together. An officer posted to Kadamba Bank on deputation places a fixed deposit that happens to mature on a Sunday. Does she qualify for the staff extra rate, and what rate applies to that Sunday?
+> 1 C: "CD by All India Financial Institutions (AIFIs): 1 to 3 years"
 
-> Q: "Deputation officer & Sunday maturity" · H: 7 s
+N049 · And may every bank issue a C-D? A Scheduled Commercial Bank may, a Regional Rural Bank may, a Small Finance Bank may. One may not, and it is the same small one that you met a minute ago: the Local Area Bank.
 
-N050 · Yes, an officer on deputation qualifies as staff for the up-to-one-percent extra rate. And because maturity fell on a Sunday, the bank pays the originally contracted fixed deposit rate for that intervening holiday.
+> 1 C: "CD issuers: SCBs · RRBs · SFBs · AIFIs · NOT Local Area Banks"
 
-> A: "Yes, deputation counts as staff; Sunday earns the originally contracted FD rate" · H: 3 s
+## What a bank may promise
 
-## Step 3: Deposit Restrictions and What Banks Cannot Promise
+N050 · Keshav has a leaflet from another bank in his pocket. A lucky draw with a scooter as first prize, for everybody with a big deposit. Do you have that too?
 
-N051 · While Keerthana finishes the receipts, Gowri picks up a glossy pamphlet a visitor left on the counter. It promises lucky-draw trips and brokerage commissions for bringing in big fixed deposits.
+> 1 C: "Lucky draw for depositors?"
 
-> P: "Gowri spots a rival pamphlet promising gold coins & free trips" · H: 2 s
+N051 · No, and they may not have it either. A deposit is not a lottery ticket. No prizes, and no free trips. A small gift is all right, up to two hundred and fifty rupees.
 
-N052 · Thimmaiah shakes his head immediately. Banks cannot pay brokerage, commission, or incentives to mobilise deposits, except to approved door-to-door collection agents, Direct Selling or Direct Marketing Agents, and Business Facilitators or Business Correspondents.
+> 1 C: "No lotteries, prizes, free trips · small gift up to Rs 250"
 
-> T: "No brokerage/commission EXCEPT: door-to-door agents, DSAs/DMAs, BFs/BCs" · H: 4 s
+N052 · And look at this line, says Gowri. Your money grows by nine per cent a year. In small letters it says: compounded over ten years. If a bank shows that figure, it must show the simple rate per year beside it. Otherwise it is not honest.
 
-N053 · Nor can a bank run lotteries, prize draws, or free holiday schemes to attract deposits. Only inexpensive goodwill gifts costing not more than two hundred and fifty rupees under the Indian Banks' Association code are allowed.
+> 1 C: "Advertisement: compounded yield only WITH the simple annual rate"
 
-> T: "No lotteries/prizes/free trips | Small gifts <= ₹250 (IBA code) allowed" · H: 4 s
+N053 · Can I bring you my deposit from that other bank, asks Keshav, and take a loan on it here? No. On our own deposit we lend with pleasure. On the deposit of another bank we may not.
 
-N054 · Three more bright red lines sit in the same Reserve Bank rulebook. Deposit advertisements cannot showcase only a high compounded yield without printing the simple interest rate per annum alongside it. Banks cannot grant loans against term deposits held with other banks, and banks cannot mark any lien against NRE savings deposits.
+> 1 C: "Loan against own bank's deposit: yes · against another bank's deposit: NO"
 
-> T: "Ads must show simple interest p.a. | No advances against other banks' TDs | No lien on NRE SB" · H: 4 s
+N054 · One question he asks last, and very quietly. And if a bank goes down? Then the deposit insurance pays. Its name is D-I-C-G-C. When an insured bank is closed, it must pay every depositor up to the insured amount. And our passbook must tell you that this cover exists.
 
-N055 · And one scope point to keep tidy: these deposit interest rate rules do not apply to Call, Notice, or Term Money market deposits, Participation Certificates, Capital Gains Account Scheme nineteen eighty eight deposits, or Certificates of Deposit.
+> 1 C: "Insured bank wound up → DICGC pays each depositor the insured amount · passbook shows cover details"
 
-> T: "IRD Directions exclude: Call/Notice/Term Money, Participation Certificates, Capital Gains 1988, CDs" · H: 4 s
+N055 · And a last case is on Gowri's table. A bank in a village nearby has handed its branch over to us. An old man there has a deposit at a good rate, and he is afraid. Will you cut it now?
 
-N056 · Check those restrictions. Can a bank print only an eight point two percent compounded yield on a hoarding without the simple rate, or grant an overdraft against a fixed deposit lying in a rival bank?
+> 1 C: "Branch taken over by another bank · old deposit terms?"
 
-> Q: "Can a bank advertise only 8.2% compounded yield or lend against another bank's FD?" · H: 6 s
+N056 · Not by one paisa. What was agreed with the old bank stays as it is, till the last day.
 
-N057 · No to both. Every deposit ad must state the simple interest rate per annum, and banks are barred from lending against term deposits maintained with other banks.
+> 1 C: "Terms of existing deposits stay unchanged"
 
-> A: "No to both — simple rate p.a. must appear; no advances against another bank's TD" · H: 3 s
+## Madurai, Vaigai Commercial Bank
 
-## Step 4: E-Banking Fraud, Service Charges and Deceased Claims
+N057 · That is the shelf. Now you stand in front of it alone. In Madurai, at Vaigai Commercial Bank, Karthik has four people in one hour. Decide before he does.
 
-N058 · Just as the counter calms down, two urgent situations walk in together. Anitha rushes back holding her phone after an unauthorised online debit, and Shanta arrives carrying her late father's passbook.
+> 1 C: "Case: Vaigai Commercial Bank, Madurai · Karthik"
 
-> P: "Anitha gets a strange debit alert; Shanta arrives for deceased claim" · H: 2 s
+N058 · First, a political party. Its treasurer says, we do no business, we only collect gifts from members. So we want a savings account. What does Karthik say?
 
-N059 · Keerthana handles Anitha first. When an unauthorised electronic transaction happens through a third-party breach with no fault of the customer, liability is zero if she notifies the bank within three working days of receiving the alert.
+> 1 C: "1. Political party wants a savings account" · H: 6 s
 
-> T: "3rd-party e-banking breach: Zero liability if reported within 3 working days" · H: 4 s
+N059 · No. It is on the list. The party takes a current account.
 
-N060 · The bank must give shadow credit, reversing the disputed sum back to her account, within ten working days of notification. The burden of proving customer liability rests on the bank.
+> 1 C: "Political party → current account only"
 
-> T: "Shadow credit within 10 working days | Burden of proof on bank" · H: 4 s
+N060 · Second, Selvi, who cleans houses. She has a zero balance account with a bank in her village, a B-S-B-D. Here in the city she would like to have a second one. May she?
 
-N061 · If the loss comes from the customer's own negligence, such as sharing a one-time password or PIN, the customer bears the loss until she reports it to the bank.
+> 1 C: "2. Selvi: a second BSBD in another bank?" · H: 6 s
 
-> T: "Customer negligence = full loss till reported" · H: 3 s
+N061 · No. One for each person, in all banks together. She may move it here, or take an ordinary account.
 
-N062 · Mark one upcoming calendar shift: from the first of January twenty twenty seven, both the zero-liability reporting window and the bank's shadow credit window change to five calendar days.
+> 1 C: "One BSBD across all banks"
 
-> T: "From 1 Jan 2027: BOTH 3 & 10 working days -> 5 calendar days" · H: 4 s
+N062 · Third, Murugan, who sells tyres. He brings two crore fifty lakh rupees in one deposit, and he says, this was a bulk deposit in my old bank. It was a Regional Rural Bank. Is he telling the truth? And is it one here?
 
-N063 · Before leaving, Anitha asks whether the bank can quietly raise her SMS or account service charges next week. Keerthana tells her no: any hike in service charges requires at least thirty days' prior notice, with an option to exit the service within those thirty days at zero cost.
+> 1 C: "3. Rs 2.5 crore: bulk in an RRB? bulk in a commercial bank?" · H: 9 s
 
-> T: "Service charge hike: min 30 days prior notice + cost-free exit within 30 days" · H: 4 s
+N063 · He is telling the truth, because there the line is one crore. Here it is three, so it is an ordinary deposit.
 
-N064 · Now Thimmaiah sits down with Shanta. Effective from the first of April twenty twenty six, a bank must settle a deceased customer's deposit claim within fifteen calendar days of receiving complete documents, or pay mandatory delay compensation. Where there is no nominee or survivorship mandate, the simplified claim settlement threshold is now fifteen lakh rupees.
+> 1 C: "RRB: Rs 1 crore → yes · Vaigai (SCB): Rs 3 crore → no"
 
-> T: "Deceased claim (from 1 Apr 2026): settle within 15 calendar days (mandatory delay compensation) | No-nominee simplified limit = ₹15 lakh" · H: 4 s
+N064 · And fourth, Ganesan. The receipt of a joint deposit was eaten by white ants. His brother, the other holder, is abroad. Ganesan says, my signature on the bond is enough. Is it?
 
-N065 · What if an account holder has gone missing rather than passed away? For balances below one lakh rupees, banks may settle the claim on an FIR and a police non-traceable report.
+> 1 C: "4. Duplicate FDR on a joint deposit · one signature on the indemnity bond?" · H: 6 s
 
-> T: "Missing person < ₹1 lakh -> FIR + police non-traceable report" · H: 4 s
+N065 · No. All depositors sign the bond. The brother must sign too.
 
-N066 · For balances of one lakh rupees and above, the family needs a court order presuming civil death under Sections One Hundred and Ten and One Hundred and Eleven of the Bharatiya Sakshya Adhiniyam twenty twenty three.
+> 1 C: "Indemnity bond: ALL depositors"
 
-> T: "Missing person >= ₹1 lakh -> court civil-death order (BSA 2023 ss.110-111)" · H: 4 s
+## Five questions, the way they come in the paper
 
-N067 · Shanta also asks what the word administrator means on the claim form. Thimmaiah explains that when a person dies intestate, meaning without leaving a valid Will, an administrator is the person appointed by a court through Letters of Administration to manage and distribute the estate.
+N066 · Five short ones, as the paper asks them. One. Pushpa's account gives her a cheque book free of charge. With how many leaves in a year, at least?
 
-> T: "Administrator = court-appointed via Letters of Administration when deceased died intestate (no Will)" · H: 4 s
+> 1 C: "1. BSBD: free cheque leaves a year?" · H: 5 s
 
-N068 · Put both rules to work. A customer reports a third-party e-banking breach two working days after getting the bank alert, and separately a family claims twelve lakh rupees from a deceased depositor's account with no nominee. What is the customer's fraud liability, and does the simplified deceased-claim limit cover twelve lakh rupees?
+N067 · Twenty-five.
 
-> Q: "Third-party breach reported on day 2 + deceased claim without nominee for ₹12 lakh" · H: 7 s
+> 1 C: "25 leaves"
 
-N069 · The fraud liability is zero because it was reported within three working days. And yes, twelve lakh rupees sits comfortably inside the fifteen lakh rupee simplified threshold, to be settled within fifteen calendar days.
+N068 · Two. A Certificate of Deposit of an All India Financial Institution: how short and how long may it be?
 
-> A: "Zero liability (within 3 working days) | Yes, ₹12 lakh is within the ₹15 lakh simplified limit" · H: 3 s
+> 1 C: "2. CD of an AIFI: tenor?" · H: 6 s
 
-## Five-Mark Case Study: Vaigai Commercial Bank, Madurai
+N069 · One year to three years. A bank stops at one year.
 
-N070 · Now let us leave Hosapete for a five-mark case study in Madurai, at Vaigai Commercial Bank. Branch officer Karthik faces four linked customer requests in a single busy afternoon.
+> 1 C: "AIFI 1 to 3 years · bank 7 days to 1 year"
 
-> P: "Vaigai Commercial Bank, Madurai — officer Karthik at the desk" · H: 2 s
+N070 · Three. Which statement is wrong? A: a fixed deposit receipt can be passed on by signing on the back. B: a C-D exists only in demat form.
 
-N071 · First, Sundaram, a sixty eight year old retired schoolteacher, wants to break his eighty lakh rupee fixed deposit early and asks whether TDS applies on his ninety thousand rupee annual interest.
+> 1 C: "3. Which is wrong? A. FDR passed on by endorsement · B. CD only in demat" · H: 7 s
 
-> B: "Case 1: Sundaram (age 68) — ₹80L FD premature withdrawal + ₹90,000 interest TDS" · H: 4 s
+N071 · A is wrong. The receipt is not transferable. It moves only by assignment.
 
-N072 · Second, Mala submits a claim for one lakh rupees lying in the current account of her late husband Murugan, a sole proprietor who passed away two months ago without a Will.
+> 1 C: "FDR = not negotiable"
 
-> B: "Case 2: Mala claims ₹1L in deceased sole proprietor Murugan's current a/c" · H: 4 s
+N072 · Four. What is the caution list of the Indian Banks' Association good for?
 
-N073 · Third, a textile firm offers a single two crore rupee fixed deposit to Vaigai Commercial Bank, which is a Scheduled Commercial Bank, asking for bulk deposit status. Fourth, Sundaram's son reports a third-party net-banking breach two working days after receiving the bank's SMS alert.
+> 1 C: "4. IBA caution list: purpose?" · H: 6 s
 
-> B: "Case facts (cont.): ₹2 cr deposit in Vaigai (SCB), 3rd-party UPI breach reported on day 2" · H: 4 s
+N073 · It warns banks against outsiders who have cheated, like a false valuer or a false lawyer.
 
-N074 · First two marks. Must Vaigai Commercial Bank allow premature withdrawal on Sundaram's eighty lakh rupee fixed deposit, and should it deduct TDS on his ninety thousand rupee annual interest?
+> 1 C: "Warns banks of fraudulent third parties"
 
-> Q: "Case Q1 & Q2: Sundaram's ₹80L premature withdrawal & ₹90,000 interest TDS" · H: 8 s
+N074 · Five. A large scheduled city cooperative bank of tier four gets a deposit of forty lakh. The clerk says, over fifteen lakh, so it is bulk. What did he overlook?
 
-N075 · Yes, premature withdrawal is mandatory because every individual term deposit of one crore rupees and below must carry that option. And no TDS is deducted, because Sundaram is a resident senior citizen whose annual threshold is one lakh rupees.
+> 1 C: "5. Tier 4 Scheduled UCB · Rs 40 lakh · bulk?" · H: 8 s
 
-> A: "Q1: Yes (mandatory <= ₹1 cr) | Q2: No TDS (senior citizen limit ₹1,00,000)" · H: 4 s
+N075 · That the largest ones have a higher line, one crore. For them forty lakh is ordinary.
 
-N076 · Third mark. How much will Mala receive on Murugan's one lakh rupee current account balance, and within how many calendar days must Karthik settle the claim?
+> 1 C: "Tier 3 / 4 Scheduled UCB: Rs 1 crore"
 
-> Q: "Case Q3: Late sole proprietor Murugan's ₹1 lakh current account" · H: 7 s
+## From memory
 
-N077 · Mala receives the one lakh rupee principal plus savings bank interest calculated from the date of Murugan's death until the date of repayment, and Vaigai Commercial Bank must settle the claim within fifteen calendar days.
+N076 · Now put the pen away. Four things from the first half. One. Which four may not have a savings account?
 
-> A: "₹1 lakh PLUS savings bank interest from date of death till repayment | Settle within 15 calendar days" · H: 4 s
+> 1 C: "Memory 1: who may not have a savings account?" · H: 12 s
 
-N078 · Final two marks. Does the textile firm's two crore rupee deposit qualify as a bulk deposit at Vaigai Commercial Bank, and what is the son's liability on the third-party breach reported on the second working day?
+N077 · Government departments, municipal bodies, political parties, and trading concerns. Second. A customer asks for a B-S-B-D in place of his ordinary account. How many days has the bank?
 
-> Q: "Case Q4 & Q5: ₹2 cr in SCB bulk status + 3rd-party breach reported in 2 working days" · H: 8 s
+> 1 C: "Govt · municipal · parties · traders · Memory 2: conversion to BSBD in how many days?" · H: 5 s
 
-N079 · No, a two crore rupee deposit is not a bulk deposit at a Scheduled Commercial Bank, because the threshold is now three crore rupees. And the son has zero liability, with shadow credit due within ten working days.
+N078 · Seven. Third. How long before must a bank warn you about a new minimum balance?
 
-> A: "Q4: No (SCB bulk >= ₹3 cr) | Q5: Zero liability; shadow credit in 10 working days" · H: 4 s
+> 1 C: "7 days · Memory 3: notice for a new minimum balance?" · H: 5 s
 
-## Five Past-Exam Style Questions
+N079 · One month. And the last. What happens to the interest of a bullet deposit while the deposit runs?
 
-N080 · Let us sharpen those edges with five quick exam-style questions. Answer each one aloud before I confirm.
+> 1 C: "1 month · Memory 4: bullet deposit, interest during the term?" · H: 6 s
 
-> B: "5 quick questions — pause and answer aloud" · H: 2 s
+N080 · It is put back into the deposit, at the same rate, and paid on the last day with the rest.
 
-N081 · Question one. Among a Scheduled Commercial Bank, a Regional Rural Bank, a Small Finance Bank, and a Local Area Bank, which one is not eligible to issue Certificates of Deposit?
+> 1 C: "Reinvested, paid at maturity"
 
-> Q: "Q1: Which institution CANNOT issue Certificates of Deposit — SCB, RRB, SFB, or LAB?" · H: 6 s
+N081 · If you explain it at home, begin with the people. Pushpa has no money, and she gets the account that may stand at zero. Shailaja has money for four days, and she gets the flexi deposit. Keshav has much money, and there you first ask which bank it is.
 
-N082 · A Local Area Bank cannot issue Certificates of Deposit. Scheduled Commercial Banks, Regional Rural Banks, Small Finance Banks, and All-India Financial Institutions all can.
+> 1 M: centre "A07: the shelf of deposits" · "Savings account: people, HUF Karta, SHG, societies, Section 8, DWCRA, bank-financed PACS · NOT Govt depts, municipal bodies, parties, traders" · "BSBD: zero balance · 4 free withdrawals (digital not counted) · 25 cheque leaves · one across all banks · convert in 7 days · ≠ Small Account Rs 10,000" · "Deposits: flexi = SB/CA + FD · bullet = interest reinvested · notice 1 banking day · FDR not negotiable · duplicate: bond by all" · "Bulk: SCB, SFB Rs 3 cr (old 2) · RRB, LAB Rs 1 cr · Tier 3-4 Scheduled UCB Rs 1 cr · other co-op Rs 15 lakh · rates 10:00 AM" · "CD: demat, Rs 5 lakh, 7 days-1 year; AIFI 1-3 years; no LAB; no loan" · "No lottery · gift ≤ Rs 250 · simple rate shown · no loan on other bank's FD · DICGC · takeover: terms stay"
 
-> A: "Local Area Bank (LAB) cannot issue CDs" · H: 3 s
+N082 · One thing for the way home. Subbarao's deposit is five lakh, and it will be ready on a Sunday, when the bank is closed. He comes on Monday. Does he get interest for that one day? And if yes, the high rate of his deposit, or the small one of the savings account?
 
-N083 · Question two. Above what balance threshold in a domestic savings bank account are banks permitted to offer differential interest rates?
+> 1 C: "Homework: FD matures on Sunday, paid on Monday · which rate for the extra day?"
 
-> Q: "Q2: Above what balance can a bank offer differential interest rates on a domestic SB account?" · H: 6 s
+N083 · He has already asked Keerthana, and she did not know. She has written it on a slip and put it under the new cloth.
 
-N084 · Above one lakh rupees. Up to one lakh rupees, the savings interest rate must stay uniform across all customers.
-
-> A: "Above ₹1 lakh (uniform up to ₹1 lakh)" · H: 3 s
-
-N085 · Question three. Effective from October twenty twenty six, at what time must a bank publish bulk deposit interest rates on its website each business day, and what is the outer grace deadline?
-
-> Q: "Q3: By what time each business day must bulk deposit rates appear on the bank's website?" · H: 6 s
-
-N086 · At ten in the morning, with a ten-minute grace period, making ten ten in the morning the absolute outer deadline.
-
-> A: "10:00 AM, with 10 minutes grace (latest 10:10 AM)" · H: 3 s
-
-N087 · Question four. Under deposit mobilisation rules, can a bank hand out a two hundred rupee desk calendar as a goodwill gift, and can it run a lucky-draw scooter scheme?
-
-> Q: "Q4: Can a bank offer a ₹200 calendar or a lucky-draw scooter to attract deposits?" · H: 6 s
-
-N088 · The two hundred rupee calendar is allowed because it sits within the two hundred and fifty rupee goodwill limit, while the lucky-draw scooter is strictly banned.
-
-> A: "Calendar <= ₹250 allowed; lucky-draw scooter strictly barred" · H: 3 s
-
-N089 · Question five. For a third-party e-banking breach, what are the zero-liability reporting window and shadow-credit window right now, and what single figure replaces both from the first of January twenty twenty seven?
-
-> Q: "Q5: Under current rules vs 1 Jan 2027, what are the zero-liability & shadow-credit windows?" · H: 7 s
-
-N090 · Right now, they are three working days for reporting and ten working days for shadow credit. From the first of January twenty twenty seven, both shift to five calendar days.
-
-> A: "Now: 3 working days & 10 working days | From 1 Jan 2027: both become 5 calendar days" · H: 3 s
-
-## From Memory
-
-N091 · Put your pen down for sixty seconds and pull four anchors straight from memory, one at a time.
-
-> M: "Close your eyes — 4 quick recall questions, one at a time" · H: 2 s
-
-N092 · First: call out all four bulk deposit thresholds in order — Scheduled Commercial Banks and Small Finance Banks, Regional Rural Banks and Local Area Banks, Tier Three and Four Scheduled Urban Co-operative Banks, and other co-operative banks.
-
-> M: "1. Bulk thresholds: SCB/SFB, RRB/LAB, Tier 3-4 Scheduled UCB, other Co-op Banks?" · H: 7 s
-
-N093 · Three crore, one crore, one crore, and fifteen lakh rupees.
-
-> M: "₹3 cr | ₹1 cr | ₹1 cr | ₹15 lakh" · H: 3 s
-
-N094 · Second: give the minimum tenor for a domestic fixed deposit, an NRE term deposit, and an NRO term deposit.
-
-> M: "2. Min tenors: Domestic TD, NRE TD, NRO TD?" · H: 6 s
-
-N095 · Seven days, one year, and seven days.
-
-> M: "7 days | 1 year | 7 days" · H: 3 s
-
-N096 · Third: what are the annual bank deposit interest thresholds for TDS for a regular depositor and for a senior citizen?
-
-> M: "3. TDS annual limits on bank deposit interest: regular vs senior citizen?" · H: 6 s
-
-N097 · Fifty thousand rupees for a regular depositor, and one lakh rupees for a senior citizen.
-
-> M: "₹50,000 regular | ₹1,00,000 senior citizen" · H: 3 s
-
-N098 · Fourth: how many calendar days does a bank get to settle a deceased deposit claim, and what is the simplified limit when there is no nominee?
-
-> M: "4. Deceased claim settlement days & simplified no-nominee limit?" · H: 6 s
-
-N099 · Fifteen calendar days, and fifteen lakh rupees.
-
-> M: "15 calendar days | ₹15 lakh" · H: 3 s
-
-## Closing and Homework for A08
-
-N100 · Back in Hosapete, the afternoon breeze cools the counter as Keerthana locks the deposit register. Just before closing, two more customers step in: a retired railway clerk whose savings account has sat untouched for twenty six months, and a young couple asking to name four simultaneous nominees on both their fixed deposit and their safe deposit locker.
-
-> P: "Kadamba Bank closing bell — two new visitors at the door" · H: 3 s
-
-N101 · Keep those two puzzles with you until next time. Has the twenty six month account turned inoperative yet, and can the couple name four simultaneous nominees on a fixed deposit and on a locker? We will open the next class right there at Kadamba Bank.
-
-> B: "Homework for A08: 26-month untouched SB + 4 simultaneous nominees on FD & locker" · H: 4 s
+> 1 C: "Next: how interest is counted, and when the money goes back"
