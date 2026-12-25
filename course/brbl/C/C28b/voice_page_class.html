@@ -1,0 +1,150 @@
+<title>C28b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C28b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C28b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A temple on the front + Three conditions for a postcard + Days that don't count + When it's really too late + Case: one letter, one paper + Six buttons + A bag of rice (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "On the front there's a temple. On the back, in the uncle's round writing, it says this. I know about the sixty thousand. After the harvest, not now. And underneath, his name. The twentieth of March, twenty twenty-four. Shivappa reads it aloud, and Fathima stops drinking her tea. A postcard with a few words can wake up a debt. But only if it came in time. Today we do three things. What starts the clock again? What gets left out when you count the days? And what can you still do if it's really too late? The loan was from July twenty twenty-two. When the uncle wrote the card, were the three years over yet? No, they weren't over. And that's exactly the first condition. The second one, it's in writing. And the third, it's signed, by him or by somebody whom he has sent. Somebody sends a voice message, yes, I owe you sixty thousand. Is that enough? No. Not in writing, not signed. But if all three fit, the clock begins again, from the day of the signature. So until when does Shivappa have now? Until the twentieth of March twenty twenty-seven. Five months more. But on the card it says, not now. That isn't a promise, that's nearly a no. Does it count all the same? Yes. He only has to admit that he owes it. And if he'd written it to his sister, and not to Shivappa? That'd count too. And if the date's missing? May you ask his neighbour when he wrote it? Yes, the when. But not what was in it. For that, you need the paper. There's a second thing that starts the clock again. The uncle pays two thousand, in time. Is it enough that he presses it into Shivappa's hand? No. It has to be in his handwriting, or signed by him. A signed cheque's good, or a pay-in slip. And a trap from the paper. Somebody pays off a part of a judgment, a decree. Does that make the time for the judgment longer? No. In this section, a decree doesn't count as a debt. Two brothers took out a loan together. Only one of them signs the letter to the bank. Against whom does the clock start again? Only against the one who signed. That's why a bank has all of them sign, the guarantor too. But there's one person whose signature binds a whole family. Who's that? The karta, the head of the joint family. And some wrongs happen again every day. Somebody pours his waste onto your field each morning. Then every day's a new first day. Now to the days that are left out. The first day never counts. And if you want to appeal, you need a copy of the judgment. The days until you get the copy, do they count? They're left out. But only from the day on which you've asked for it. Let's try it. Judgment on the first of June, thirty days for the appeal. June has thirty days. When would the last day be, without a copy? On the first of July. Now the bank asks for the copy on the tenth of June, and gets it on the eighteenth. Both days count as waiting. How many days is that? Nine. So what's the last day now? The tenth of July. Next. Somebody went to the wrong court, honestly and carefully, and lost a year there. Does he get it back? Yes. The time during which a court had stopped him too. And if the debtor's abroad? Also left out. That was a question with a man called Shastri. He owed ten lakh, and hid on an island for four years, on Androth. It's in Lakshadweep. Was the clock stopped? No. The island belongs to India. So it was too late. In the same question they asked how far out to sea India goes. Twelve nautical miles. In the options there were also ten and twenty-four. And if a law says, first you must send a notice and wait for two months? These two months are left out as well. And a special law with a number of its own, does the rest of this Act count there too? Yes, unless the special law expressly shuts it out. A borrower showed the bank a forged balance sheet. It only comes out after four years. From when does the clock run? From the day on which the bank found out. Or on which it could've found out, if it had been careful. Now suppose the postcard had only come in September twenty twenty-five. The three years were over in July. Does it help as an acknowledgment? No. Too late for that. But there's another way, and it's in another Act. If he promises it, in writing and signed, I'll pay you the old debt. That's section twenty-five, and you know the Act from every contract. Which one? The Contract Act. So before, it's enough to admit it. Afterwards, he has to promise it. And if he only gives a cheque for a debt like this? There the High Courts don't agree with each other. Some say, that's a promise. Others say no. Just remember that they're divided. And a bank that still has money or papers of the customer in its hands? It can't sue any more. Can it still hold on to them, or set them off? Yes. The debt's still there, it only can't go to court. But with land, it's different. Somebody's been sitting on your field for twelve years as if it was his, and you did nothing. Is only the way to the court gone, or the field too? The field too. It's the great exception. And there's a smaller right to land, a path that you've walked across somebody else's ground, openly and in peace. It's called an easement. After twenty years it's yours, and across Government land after thirty. Your neighbour has crossed your field for sixteen years. Can you still put up a gate? Yes. He's got four years to go. Five marks from Gurmitkal. Gurmitkal Bank gave Lalitamma and Joseph a loan together, without a mortgage, on the tenth of January twenty twenty-one. On the fifth of December twenty twenty-three, Lalitamma alone signs a letter. I owe the money, but I can't pay. In March twenty twenty-five, Joseph signs a paper. I promise to pay the old debt. Question one. When did the first three years end? On the tenth of January twenty twenty-four. Question two. So Lalitamma's letter came in time. Until when can the bank sue her? Until the fifth of December twenty twenty-six. Question three. Does her letter bind Joseph as well? No. Question four. Joseph's paper came when his time was over. Is it worth anything? Yes. It's a written promise, under the Contract Act. Question five. She wrote that she can't pay. Does that spoil the letter? No. Six buttons from the tin. One. An acknowledgment, before or after the time's over? Before. Two. A written promise under the Contract Act. Does it also work afterwards? Yes. Three. Cash, and nothing in writing. A new clock? No. Four. Does the first day count? No. Five. The fraud comes out in the sixth year. From when does it run? From the day on which you find out. Six. Who signs for a whole joint family? The karta. Two boxes. In the first is what helps before the time's over, in the second what helps after it. What do you put in? Before it, a signed admission, or a part paid in writing. Each time the clock begins again. After it, a signed promise under the Contract Act. And the bank's own hold on what it has in its hands. Next time somebody says, I know I still owe you something, ask nicely if he'd write it down. Shivappa goes to see his uncle. Not to the court. He takes the postcard along, and a bag of rice. In the evening he's got sixty thousand rupees and a stomach ache from all the sweets. Imran's still thinking about it. Three years, twelve years, thirty years, he says. How are we to remember all that?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

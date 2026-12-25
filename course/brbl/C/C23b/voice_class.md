@@ -1,0 +1,81 @@
+# Voice parts from `/home/user/CAIIB/course/brbl/C/C23b/script_class.md`
+
+One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
+same voice and settings for every part.
+
+## part_1.mp3 · The stairs by the river + The first two steps + The third to the fifth step + The last three + The rain at Golden Grain + The firm is gone + Closing the shop with paid bills + Case: Yelburga Oil Seeds + Six stones + Down the stairs (N001–N070) (1 turns, 7274 chars)
+
+**1. Teacher** (N001–N070)
+```
+Down by the river Krishna, broad stone stairs lead to the water. When it rains, the water runs over them from the top. First the uppermost step gets wet, then the second, then the third. If it's only a short rain, the lowest ones stay dry. Fathima's stopped at the top with Shivappa. That's the whole law, she says. The paper calls it a waterfall. It's come fifteen times. The money runs from step to step, and only if one's full does it run on. There are eight steps. We'll go down them slowly, and then we'll see where Shivappa's standing. On the uppermost step stand those without whom nothing would've worked. The woman with the folder, the auction, the fresh money. What's this step called? The costs of the process and of the liquidation. On the second one, two stand side by side. First the workmen, those who worked with their hands. They get their wages for the last twenty-four months. And beside them stand the banks that gave up their security. They share this step. What if the water isn't enough for both? Does the bank get everything first? No. Both get the same share of what they're owed. But since May twenty twenty-six, there's a limit for the banks. The security was worth fourteen crore, the loan was forty. With how much does the bank stand on this good step? With fourteen. Only as much as the security was worth. The other twenty-six go further down. On the third step stand the people from the office. They aren't workmen, they're the other employees. It's fewer months for them. How many? Twelve. On the fourth, those who lent money without any security. The bank's other twenty-six crore stand here too. And only now, on the fifth step, somebody comes who usually likes to be right at the front. Who? The State, with its taxes. For the last two years. So does the tax stand before or after somebody who lent money without any security? After them. That's the favourite trap. And one that you know stands on the fifth step too. The bank that sold its warehouse by itself, and got too little. In an older judgment, the State had said, by our law we have a charge, so we belong on the second step, beside the banks. People argued about it for years. Since May twenty twenty-six, that's settled. The State stays on the fifth. The sixth step's broad and usually dry. All the rest stand here. Older taxes. And those who delivered something. Shivappa looks down. There? Yes, there. Below him, there are only two more steps. The owners. First those with preference shares. And right at the bottom, whose feet are nearly in the river? The ordinary shareholders. The equity. Now say all eight from the top. I'll start. Costs. Workmen and secured. What comes after them? Employees. Unsecured lenders. Government. The rest. Preference. Equity. Everything together, Golden Grain was sold for seventeen crore. The costs were one crore. How much runs on to the second step? Sixteen. There stand the workmen with two crore, and the banks with fourteen, the value of their security. How much is left after this step? Nothing. Two and fourteen are sixteen. The third step's dry already. The third step's dry. And Shivappa stands on the sixth. Not one rupee. He is quiet for a while. Then he says, at least now I know why. Nobody ever told me that before. If you deliver to a firm on credit, you're standing on the sixth step. That's why you ask for payment in advance, or for a guarantee from a bank. It isn't unfriendly. If everything's been sold and shared out, the firm's still there on paper. The tribunal has to end it. What's this last order called? Dissolution. The order goes to the Registrar of Companies within seven days, and then the name's taken out of the register. Before we take the calculator again, two short points from the syllabus. In old books there's a fast track. Ninety days for small companies, forty-five more at most. It's been gone since the twenty-sixth of May twenty twenty-six. Something new's been written into the Act instead, that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. But it's only on paper. The Government hasn't switched it on yet. So if a lender comes today, may he use the fast track, the new one, or neither? Neither. And the second point. Somebody can also close his firm without being broke. He's old, his children live in Pune, and all the bills are paid. That's called voluntary liquidation. What mustn't have happened there? A default. Most of the directors declare that the firm can pay everybody. Within four weeks, the shareholders decide it with a special resolution. And if there are still debts, the creditors must agree too, two thirds of them by value, within seven days. He still owes three people. One gets sixty thousand, two get twenty thousand each. Only the first one says yes. Is that two thirds? No. Sixty per cent isn't enough. It takes nearly sixty-seven. Then the Registrar and the Board are told, again within seven days. Since May twenty twenty-six, the whole thing must be done within one year. And they can change their mind now, and stop it, with the same majorities. At the end there's the dissolution here too. For taking this order to the Registrar, there are fourteen days here. And in the other liquidation, the one of Golden Grain? Seven. Five marks from Yelburga. Yelburga Oil Seeds Limited's been sold for fourteen crore. The costs were two crore. The workmen are owed three crore for the last two years. Kaveramma's bank gave up its security, and is owed twenty-one crore. The security was worth at least that much. The State wants four crore tax for the last two years. Samson lent the firm one crore without any security. Question one. How much is left after the costs? Twelve crore. Question two. How much is owed on the second step altogether? Twenty-four crore. Question three. So how much of every rupee is paid there, and how much do the workmen get? Half. The workmen get one crore fifty lakh. Question four. And Kaveramma's bank? Ten crore fifty lakh. Question five. Samson, or the State, who'd have been next, if there'd been something left? Samson. The fourth step comes before the fifth. Pick up six stones and put each one on its step. One. The auctioneer's bill. Which step? The first. Two. A bookkeeper's salary of the last six months. Which step? The third. Three. Sales tax from last year. Which step? The fifth. Four. Workmen, for how many months? Twenty-four. Five. The creditors' share for a voluntary liquidation? Two thirds. Six. Preference or ordinary shares, which come first? Preference. Walk down the stairs. What stands on each of the eight steps? Costs. Workmen for twenty-four months, with the banks that gave up their security. Employees for twelve months. Lenders without security. The State for two years, with the banks that fell short. All the rest. Preference shares. Ordinary shares. Draw eight steps on a slip of paper, and put it into your book. Tomorrow you fill them in without looking. Shivappa sits down on the sixth step. It's dry and warm from the sun. I've got four hundred bags, he says, and next week I'm paying your bank its next instalment. Imran's phone rings. It's Rukmini. She's been standing at another bank's counter since nine, and nobody believes that she paid something in.
+```
+
+## Line order (for the edit)
+- N001: Down by the river Krishna, broad stone stairs lead to the water. When 
+- N002: The paper calls it a waterfall. It's come fifteen times. The money run
+- N003: On the uppermost step stand those without whom nothing would've worked
+- N004: The costs of the process and of the liquidation.
+- N005: On the second one, two stand side by side. First the workmen, those wh
+- N006: And beside them stand the banks that gave up their security. They shar
+- N007: No. Both get the same share of what they're owed.
+- N008: But since May twenty twenty-six, there's a limit for the banks. The se
+- N009: With fourteen. Only as much as the security was worth. The other twent
+- N010: On the third step stand the people from the office. They aren't workme
+- N011: Twelve. On the fourth, those who lent money without any security. The 
+- N012: And only now, on the fifth step, somebody comes who usually likes to b
+- N013: The State, with its taxes. For the last two years. So does the tax sta
+- N014: After them. That's the favourite trap. And one that you know stands on
+- N015: In an older judgment, the State had said, by our law we have a charge,
+- N017: The sixth step's broad and usually dry. All the rest stand here. Older
+- N018: Yes, there. Below him, there are only two more steps. The owners. Firs
+- N019: The ordinary shareholders. The equity.
+- N020: Now say all eight from the top. I'll start. Costs. Workmen and secured
+- N021: Employees. Unsecured lenders. Government. The rest. Preference. Equity
+- N022: Everything together, Golden Grain was sold for seventeen crore. The co
+- N023: Sixteen.
+- N024: There stand the workmen with two crore, and the banks with fourteen, t
+- N025: Nothing. Two and fourteen are sixteen. The third step's dry already.
+- N026: The third step's dry. And Shivappa stands on the sixth.
+- N027: Not one rupee. He is quiet for a while. Then he says, at least now I k
+- N028: If you deliver to a firm on credit, you're standing on the sixth step.
+- N029: If everything's been sold and shared out, the firm's still there on pa
+- N030: Dissolution. The order goes to the Registrar of Companies within seven
+- N032: Before we take the calculator again, two short points from the syllabu
+- N033: Something new's been written into the Act instead, that lenders can st
+- N034: Neither.
+- N035: And the second point. Somebody can also close his firm without being b
+- N036: A default. Most of the directors declare that the firm can pay everybo
+- N037: He still owes three people. One gets sixty thousand, two get twenty th
+- N038: No. Sixty per cent isn't enough. It takes nearly sixty-seven.
+- N039: Then the Registrar and the Board are told, again within seven days. Si
+- N040: At the end there's the dissolution here too. For taking this order to 
+- N041: Seven.
+- N042: Five marks from Yelburga. Yelburga Oil Seeds Limited's been sold for f
+- N043: Question one. How much is left after the costs?
+- N044: Twelve crore.
+- N045: Question two. How much is owed on the second step altogether?
+- N046: Twenty-four crore.
+- N047: Question three. So how much of every rupee is paid there, and how much
+- N048: Half. The workmen get one crore fifty lakh.
+- N049: Question four. And Kaveramma's bank?
+- N050: Ten crore fifty lakh.
+- N051: Question five. Samson, or the State, who'd have been next, if there'd 
+- N052: Samson. The fourth step comes before the fifth.
+- N053: Pick up six stones and put each one on its step.
+- N054: One. The auctioneer's bill. Which step?
+- N055: The first.
+- N056: Two. A bookkeeper's salary of the last six months. Which step?
+- N057: The third.
+- N058: Three. Sales tax from last year. Which step?
+- N059: The fifth.
+- N060: Four. Workmen, for how many months?
+- N061: Twenty-four.
+- N062: Five. The creditors' share for a voluntary liquidation?
+- N063: Two thirds.
+- N064: Six. Preference or ordinary shares, which come first?
+- N065: Preference.
+- N066: Walk down the stairs. What stands on each of the eight steps?
+- N067: Costs. Workmen for twenty-four months, with the banks that gave up the
+- N068: Draw eight steps on a slip of paper, and put it into your book. Tomorr
+- N069: Shivappa sits down on the sixth step. It's dry and warm from the sun. 
+- N070: Imran's phone rings. It's Rukmini. She's been standing at another bank

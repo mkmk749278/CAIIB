@@ -114,7 +114,7 @@ N030 · The rebate takes everything away. He pays nothing. The friend isn't a th
 
 ## Govindappa on the old road
 
-N031 · And now you, Govindappa, on the old road, and you've saved nothing that could be taken off. Twelve lakh, less fifty thousand.
+N031 · And now you, Govindappa, sixty-three years old and on the old road, with nothing saved that could be taken off. Twelve lakh, less fifty thousand.
 > 5 C: "OLD: 12,00,000 − 50,000 = 11,50,000"
 
 N032 · Eleven and a half lakh. Go up the steps with me. The first three lakh are free. From three to five, that's two lakh, at five per cent. How much?
@@ -189,13 +189,13 @@ N051 · The form. She has a business.
 N052 · Shivappa has been listening the whole time. If we're talking about tax already, he says. My people at the mill eat for free at noon. Do they have to pay tax on it?
 > 8 S: a steel lunch box on a sack of rice
 
-N053 · What an employer gives beside the salary is called a perquisite. Some of it's free of tax. Food during work, up to two hundred rupees a meal. It used to be fifty. Treatment in the firm's own hospital. The premium for a health insurance.
+N053 · What an employer gives beside the salary is called a perquisite. Some of it's free of tax. Food during work, up to two hundred rupees a meal. It used to be fifty. Treatment in the firm's own hospital. The premium for health insurance.
 > 8 C: "PERQUISITES free of tax, s. 17(2): MEAL ≤ ₹200 ( old ₹50 ) · employer's HOSPITAL · HEALTH INSURANCE premium · treatment abroad within limits"
 
 N054 · And my machine master, says Shivappa. If he dies, the mill stands still. The insurance man wants to sell me something for that. That's a keyman policy. The firm insures the life of somebody it can't do without. Who pays the premium, and who gets the money?
 > 8 C: "KEYMAN INSURANCE: life of a key employee or director · premium paid by ? · money goes to ?" · H: 7 s
 
-N055 · The firm, both times. Not the family. And this money isn't free of tax, unlike an ordinary life insurance.
+N055 · The firm, both times. Not the family. And this money isn't free of tax, unlike an ordinary life insurance policy.
 > 8 C: "the FIRM · the FIRM · proceeds TAXABLE"
 
 

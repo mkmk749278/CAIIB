@@ -1,0 +1,150 @@
+<title>C19b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C19b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C19b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The question at the handshake + Three times yes + Four doors with new numbers + The price from ninety-four + Buying a loss + Three small numbers + Case: Harapanahalli Cold Store + Six stamps + The slip with the pairs (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "They're still holding hands when Rohini asks it. If I give you my shares, and you give me yours, do I have to pay tax? I've got no rupee in my hand. Nazeer lets go, and looks at Padmini. That's today's class. When a merger costs no tax, what becomes of old losses, and three small numbers. The papers asked about it more than thirty times. Since April twenty twenty-six we have a new Income-tax Act, and all the sections have new numbers. The papers still like the old ones. So you'll hear both. The law says, if it's a proper amalgamation, nobody has earned anything yet. So no tax on the gain, neither for Kudla nor for Rohini. But what's proper? Three conditions. First, how much of what Kudla has must go across, ninety per cent or everything? Everything. Every machine, and every debt too. Second, the shareholders have to go along. Not everybody, but who holds how much of the value? Three quarters. Just as with the demerger. Third, the firm that's left. An Indian one, or may it also be one in Singapore? An Indian one. Now a tricky one from the paper. For the exemption, the buyer must pay mainly in shares, and carry on the main business. This was the printed answer, and it comes from American books. If you see our three as an option, what do you take? Our three. If only the American sentence is there, then it's the one they mean, because shares and going along are in it. Suppose Rohini's cousins want cash, and they hold forty per cent. Does it stay free of tax? No. Only sixty per cent would go along. The law on exempt transfers was section forty-seven. Now it's section seventy. In the options you find both, and the question says, under the Income-tax Act, twenty twenty-five. Which one? Seventy. If it says nineteen sixty-one, then forty-seven. And the losses of a firm that's taken over, we'll come to them in a minute, were seventy-two A. Now one hundred sixteen. Once a paper asked, which section makes a merger free of tax? And printed seventy-two A as the answer. What's wrong with it? Seventy-two A is about the losses. Free of tax comes from forty-seven, today seventy. In that paper there was no forty-seven among the options, so seventy-two A was the only one that had to do with mergers at all. The other two were fifty-four, that's for selling one's own house, and eighty-I-A-C, that's for start-ups. So Rohini pays nothing today. But one day she sells the Malnad shares. She never bought them. So what did they cost her, for the tax? The same as the old ones once did. The old price moves over to the new shares. For that there's section seventy-three. In the old Act it was forty-nine. And how long has she held them? From today, or from the day when she got the old ones? From then. The old years count too. She's got a thousand old ones, for example, bought in nineteen ninety-four at ten rupees. There's an old rule for things from before the first of April two thousand one. One may take what one paid, or what it was worth on that day. It was worth twelve. What does she take? Twelve, the higher. Then less gain is left to tax. So for a thousand, twelve thousand rupees. What counts as cost at all, that stands in section ninety, the old fifty-five. In exchange, she gets seven hundred new shares. What do these seven hundred cost her in all? Still twelve thousand. The number of shares has changed, but not the cost. And the name on the carton, Kudla Crisp? She thought it up on a bus. What did it cost, in the eyes of the law? Nothing. Zero. For bonus shares too. A brand that you buy costs what you paid for it. Four main sections, then. Seventy, free of tax. Ninety, what cost means. One hundred sixteen, the losses. And the one where the old price moves over to the new shares? Seventy-three. And there's another way to sell. The whole business goes in one go, for one single price, without putting a price on each machine. That's called a slump sale, section seventy-seven. The gain is only long-term if you've had the business for more than thirty-six months. A firm has had its bakery for thirty months, and sells it like this. Long-term? No. Thirty-six are needed, and not twelve, as with shares on the stock exchange. Now something that sounds crazy. An ice-cream factory in Davangere has lost forty crore over the last few years. Nazeer wouldn't mind having just this loss. Why? He can set it off against his own profit, and pays less tax. First the ordinary rule. A firm makes a loss, and may carry it forward itself for eight years. It lost money in the year up to March twenty twenty-seven. Nine years later it finally earns something. Does the old loss still help? No, eight years are over. The number was asked just like that. The section was seventy-two, now one hundred twelve. Seventy-two, and seventy-two A. Only one letter between them, and both were among the options. Which of the two takes a loss across in a merger? Seventy-two A. So the loss and the unused depreciation go across to the buyer. Always? No, or people would deal in losses like in used cars. Which firm counts, a factory or a plain trading shop? The factory. Hotels, ships, banks and a few more too. A mere trader doesn't. Then it goes by the time before and after. Before, the ice-cream factory must have been in the business for three years, and held three quarters of its machines for two. And after, Nazeer must keep the business, and three quarters of the machines, for five years. In the third year he sells half of the freezers. Does that go well? No. The tax he saved comes back to him as a bill. And by the end of the fourth year, the factory must run at half its capacity again. So it isn't enough to buy it and close it. The State wants the firm to live again. That's the sense behind it all. And now the newest trap. In old books it says, after the merger the eight years begin afresh. Since April twenty twenty-five that's over. The loss is three years old. How many years does Nazeer still have? Five. Eight less three. In a demerger it's simple. The loss goes with the part that made it. And if one can't tell whose loss it is? It's divided by the assets, what goes and what stays. And if the government merges a sick bank by force into another one? This has a section of its own. The old number was seventy-two double A. In the year of the merger, Kudla's machines lose two crore in value. Who may write this off? Kudla used them for seventy-three days, Malnad the other two hundred ninety-two. What's Kudla's share? Forty lakh. And Malnad gets one crore sixty. By days, and never both of them the whole. And from what value does Malnad go on writing off? From the new, high price, or from the old book value? The old one. Whoever pays no tax doesn't get a higher cost either. And the lawyers, two and a half crore. Malnad may take that off its profit in five equal parts. How much a year? Fifty lakh a year, for five years. And who has to file papers in the year of the merger, the old firm, the new one, or both? Both. Five marks from Harapanahalli. A listed food firm is merging with a cold store that's kept vegetables for ten years. The cold store counts as an industrial undertaking, and it has twenty crore of losses, first computed two years ago. Kulsum owns ninety per cent of the store. Virupaksha does the taxes for both. Question one. Kulsum takes shares, all the assets and debts go across, and the buyer is Indian. Does she pay tax on the gain now? No. All three conditions are met. Question two. For how many years can the buyer still use the loss? Six. Question three. After two years, the buyer wants to sell all the cold rooms. May it? Then it loses the relief. It has to keep three quarters of them for five years. Question four. The merger cost forty lakh for advisers. What may be deducted each year? Eight lakh. Question five. Kulsum once paid five lakh for her shares. What do the new ones count as? Five lakh. Six stamps on six papers. One. Which section lets the losses go across, by its old number? Seventy-two A. Two. How many by value must go along? Three quarters. Three. Ninety per cent of the assets go across. Free of tax? No. All of them. Four. A brand you built up yourself. Its cost? Nil. Five. How long may an ordinary business loss be carried forward? Eight years. Six. The costs of the merger, over how many years? Five. Take a small piece of paper, or just the palm of your hand. The three conditions for no tax. And the four pairs of old and new sections. Can you name them? All of it, three quarters, and an Indian firm. Forty-seven is seventy. Forty-nine is seventy-three. Fifty-five is ninety. And seventy-two A is one hundred sixteen. If there's an old share certificate lying around in your family, look at the year. Is it from before two thousand one? Then you know which question to ask. Rohini has made up her mind. Then I'll take shares, only shares. Seventy lakh of them. Akash breathes out, because nobody needs seventy crore from his bank any more. Nazeer's accountant has come in without a sound, and he's holding a big book. In which line, he asks, do I write down three hundred people and a name on a carton?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

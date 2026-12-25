@@ -1,6 +1,6 @@
-# C16 · "What the Lift Costs" · CLASS EDITION (r1, with cue sheet)
+# C16 · "What the Lift Costs" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C14.2–C14.5 — appeal to the DRAT, time, deposit, after the DRAT, procedure, limitation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the tribunal ordered ₹4.32 crore; Shivappa does not appeal; he pays a quarter down and gets time (C17); his buyer Golden Grain Exports Private Limited, Bengaluru, owes him money and cannot pay (leads to C18); see `story_C.md` and `C_status.md`.

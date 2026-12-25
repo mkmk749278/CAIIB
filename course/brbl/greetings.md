@@ -94,3 +94,10 @@
 | C23 | The woman with the grey folder takes the clock off the wall.… | The man looks at a sheet with eight lines on it. | Balaganur Sugar Traders Private Limited (Vinoda, Akram) |
 | C24 | Rukmini's lost the counterfoil. Thirty-eight thousand rupees, paid in for the thread… | Or they could go to the tent, says Imran. | Kavital Bank (Premavathi, Edwin) |
 | C25 | A tent's been put up in the courtyard of the court, red… | He asks, is this the right place for a cooker? | Hampasagara Bank (Kalavathi, Lucas): claim ₹18 lakh, settled at ₹15 lakh, court fee refunded |
+| C16 | The lift's at the end of the corridor. Beside it hangs a… | Shivappa rings before Imran can do it. | Hutti Hills Bank (Rudramma, Iliyas): 1.60 crore → 80 / 40 lakh; 2 March + 30 = 1 April |
+| C23b | Down by the river Krishna, broad stone stairs lead to the water.… | She's been standing at another bank's counter since nine, and nobody believes that she… | Yelburga Oil Seeds Limited (Kaveramma, Samson): sale 14 − 2 = 12; workmen 3 + secured 21 = 24; 12 ÷ 24 = 0.50 → 1.50 and 10.50 |
+| C26 | Huliyappa has a tea stall behind the bus stand. In March he… | Does that matter? | Hanumasagar Lamp Works Limited (Nasreen, Martin) |
+| C27b | We don't agree. The factory's letter has a gold edge. Huliyappa asks,… | Is that still good? | Tawaragera Coolers Private Limited (Sharada, Rosy): 14,60,000 × 50 % = 7,30,000 |
+| C28 | The slip's been folded so often that it's nearly in four pieces.… | From twenty twenty-four. | Hattiyur Bank (Basheer, Mumtaz) |
+| C28b | On the front there's a temple. On the back, in the uncle's… | How are we to remember all that? | Gurmitkal Bank (Lalitamma, Joseph) |
+| C29 | Savitri takes a hammer. She never explains anything with a hammer otherwise.… | From the income tax office, says Imran. | Alampur Bank (Vittal, Sakina): 2016 + 3 / 12 / 30 = 2019 / 2028 / 2046 |

@@ -201,7 +201,7 @@ N054 · Twenty-seven twenty-seven. If a question gives you the number of shares 
 N055 · And how do you get to the fifty rupees, with the hope in it? For this there's the formula of Black and Scholes. You met it with an old slip of paper from a wallet. What do you use it for? For a term loan, for commercial paper, or for options and warrants?
 > 9 C: "BLACK-SCHOLES values: DEBT / COMMERCIAL PAPER / OPTIONS and WARRANTS?" · H: 5 s
 
-N056 · For options, call and put, and for warrants. That was asked more than fifteen times.
+N056 · For European options, call and put, and for warrants. That was asked more than fifteen times.
 > 9 C: "CALL and PUT OPTIONS, WARRANTS"
 
 N057 · You feed it with six things. The price of the share, the strike, the time, the interest rate, the dividends. And one that tells it how wildly the share jumps. The word?
