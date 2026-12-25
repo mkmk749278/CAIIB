@@ -1,6 +1,6 @@
 # A16 · "Collecting for a Customer: The Collecting Banker" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A16 (collecting banker, Section 131, collection policy, delays and losses)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.1, A6.2 (cheque collection policy), A12.5 (collecting banker), A12.10, A13.6 (duties and protection).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Puttaraju (tiles) and his wife Jayamma, Yashodha (tailor). Case: Kapila Commercial Bank, Mysuru: Rafi, Lokanath, Dolly.
@@ -94,7 +94,7 @@ N020 · Now to the cheque itself. When Yashodha the tailor gives us one, we look
 
 > 1 C: "Check: date · crossing · endorsement"
 
-N021 · And does anything look strange? A bank that closes its eyes before something strange is careless, by the law.
+N021 · And does anything look unusual? A bank that closes its eyes to a warning sign is careless, by the law.
 
 > 1 C: "Ignoring suspicion = negligence"
 
@@ -134,7 +134,7 @@ N030 · And here comes the best part. If we are late, we pay the interest withou
 
 > 1 C: "Delay: interest paid SUO MOTU, no claim needed"
 
-N031 · What if the other bank slept for three months, and not we? Yashodha still gets it from us. And we fetch it from the other bank.
+N031 · What if the other bank slept for three months, and not we? Yashodha still gets the interest from us. And we recover it from the other bank.
 
 > 1 C: "Paying bank at fault: own customer is compensated by the COLLECTING bank, which recovers it"
 
@@ -152,7 +152,7 @@ N034 · A cheque is not the only paper that we collect. There is also the bill. 
 
 > 1 C: "Collection of BILLS: a seller's written claim on the buyer"
 
-N035 · Each of these four steps may take two days. Send it off, show it, send the money, put it into the account. So for a bill, eight days are normal.
+N035 · Each of these four steps may take two days: sending the bill off, presenting it, sending the money back, and crediting the account. So for a bill, eight days is normal.
 
 > 1 C: "Normal transit: dispatch 2 + presentation 2 + remittance 2 + credit 2 = 8 DAYS"
 
@@ -174,7 +174,7 @@ N039 · So much for bills. Now back to cheques, and to a thing about which peopl
 
 > 1 C: "Cheque DROP BOX"
 
-N040 · But if you want a stamp on your slip, you go to the counter, and you get it. The box is an offer, it is no order. That must even be written on the box, in English, in Hindi, and in the language of the place. Here that is Kannada.
+N040 · But if you want a stamp on your slip, you go to the counter, and you get it. The box is an offer, and not a must. That has to be written on the box itself, in English, in Hindi, and in the language of the region. Here that is Kannada.
 
 > 1 C: "Counter acknowledgment can never be refused · notice on the box in 3 languages"
 

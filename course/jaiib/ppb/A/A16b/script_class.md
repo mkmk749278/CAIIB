@@ -1,6 +1,6 @@
 # A16b · "The Cheque That Stays at Home: CTS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c3 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 45 of 45 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c3.1 LOCKED (25 Dec 2026)** · 45 of 45 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.1 (clearing, MICR), A14.1, A14.2 (Cheque Truncation System).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Jayamma, Yashodha (tailor). Case: Akkamahadevi Commercial Bank, Vijayapura: Mehboob, Sangeeta, Irappa.
@@ -14,7 +14,7 @@ N001 · There is a new toy at Kadamba Bank in Hosapete, and today you may press 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Keerthana holds the cheque of Jayamma over the slit. It was written on a bank in Chennai. Must this paper travel to Chennai by the night train? That was your question for the way home.
+N002 · Keerthana holds Jayamma's cheque over the slit. It was written on a bank in Chennai. Must this paper travel to Chennai by the night train? That was your question for the way home.
 
 > 1 C: "Cheque on a Chennai bank · must the paper travel?"
 
@@ -52,7 +52,7 @@ N010 · Nine digits, three times three. The first three say the city. The next t
 
 > 1 C: "MICR: 1–3 CITY · 4–6 BANK · 7–9 BRANCH"
 
-N011 · Then the machine locks the pictures with a secret number, so that nobody can change them on the way. In the books it is called P-K-I: signed and locked.
+N011 · Then the machine locks the pictures with a secret number, so that nobody can change them on the way. In the books it is called Public Key Infrastructure, P-K-I: signed and locked.
 
 > 1 C: "PKI: digitally signed and encrypted"
 
@@ -74,7 +74,7 @@ N015 · The bank here. And the first three.
 
 ## A cheque that a machine can trust
 
-N016 · A picture can lie more easily than a paper. So all cheques in India had to become alike. The rule for it is called C-T-S twenty ten.
+N016 · A picture can be faked more easily than a physical cheque. So all cheques in India had to become alike. The rule for it is called C-T-S twenty ten.
 
 > 1 C: "CTS-2010 standard: uniform minimum security features"
 
@@ -156,11 +156,11 @@ N035 · On the same day. By the evening at the latest the other bank has answere
 
 > 1 C: "Same day (T + 0)"
 
-N036 · What have we won with all that? No bags, no bus, no lost cheques. The money comes faster, and nobody pays extra because the bank is in another city.
+N036 · What have we gained from all this? No bags, no bus, no lost cheques. The money comes faster, and nobody pays extra because the bank is in another city.
 
 > 1 C: "Benefits: no movement of paper · faster · cheaper · less risk"
 
-N037 · And does a bank need more money lying idle for it? In the list of advantages somebody has written that. It is false, it needs less.
+N037 · And does a bank need more money lying idle for it? The paper sometimes puts that into the list of advantages. It is false. When clearing is faster, a bank needs less.
 
 > 1 C: "'Needs more liquidity' = false"
 
@@ -174,7 +174,7 @@ N039 · Has somebody scratched on it? Is the paper itself false? The bank in Che
 
 > 1 C: "Duty of the collecting bank: prima facie genuineness, visible tampering"
 
-N040 · And the picture must be exactly like the paper. If they are different, the law treats it like a changed cheque. The one who made the picture must see to it.
+N040 · And the picture must be exactly like the paper. If they are different, the law treats it like a changed cheque. The bank that made the picture is responsible for that.
 
 > 1 C: "Difference between image and paper = MATERIAL ALTERATION · exactness: duty of the truncating bank / clearing house"
 
@@ -212,7 +212,7 @@ N048 · One point six seven. All together it is one thousand two hundred. Twenty
 
 > 1 C: "20 ÷ 1,200 × 100 = 1.67 %"
 
-N049 · Irappa gives in a cheque at half past three in the afternoon. He wants to have it sent today. Is there still time?
+N049 · Irappa deposits a cheque at half past three in the afternoon. He wants it sent today. Is there still time?
 
 > 1 C: "Q2. Presentation at 3:30 PM?" · H: 6 s
 

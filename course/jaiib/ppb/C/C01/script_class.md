@@ -44,7 +44,7 @@ N008 · One reason was never on the list. To send people away.
 
 > 1 C: "NOT an objective: reducing staff"
 
-N009 · Which one is no aim of computers in a bank: better service, fewer staff, or quicker reports?
+N009 · Which one is not an aim of computerisation in a bank: better service, fewer staff, or quicker reports?
 
 > 1 C: "Service · fewer staff · reports → not an aim?" · H: 5 s
 
@@ -204,7 +204,7 @@ N046 · He has one number for all his accounts, the customer number. So we see h
 
 > 1 C: "ONE CUSTOMER VIEW: Customer Information File (CIF)"
 
-N047 · The interest is calculated by itself at night. A new kind of deposit is opened in one evening, for all branches.
+N047 · The interest is calculated by itself at night. A new kind of deposit can be started in one evening, in all branches.
 
 > 1 C: "Automatic INTEREST · new PRODUCTS launched centrally"
 
@@ -220,7 +220,7 @@ N050 · Now a sentence that sounds good and is wrong. Core banking connects bran
 
 > 1 C: ""CBS only lets branches share data" ✗"
 
-N051 · It does far more. You can do your business in every branch. And a second one. Its first aim is to raise the profit.
+N051 · It does far more. You can do your business in every branch. And here is a second exam trap statement: that core banking's primary aim is to increase profit.
 
 > 1 C: ""Primary aim of CBS is profit" ✗"
 
@@ -232,11 +232,11 @@ N053 · Who makes such software? Three names are enough. Finacle, BaNCS, and Fle
 
 > 1 C: "CBS SOFTWARE: FINACLE (Infosys) · BaNCS (TCS) · FLEXCUBE (Oracle)"
 
-N054 · And what does not belong into it? In the paper they hide it among real things. Accounts, loans, remittances, the general ledger, all that is core banking. The office e-mail is not.
+N054 · And what is not a part of core banking? In the paper they hide it among the real parts. Accounts, loans, remittances, the general ledger, all that is core banking. The office e-mail is not.
 
 > 1 C: "IN CBS: accounts, loans, office accounts, remittance, trade finance, GL · NOT in CBS: E-MAIL management, word processing"
 
-N055 · Finacle, Flexcube, Adobe. Which one is no core banking software?
+N055 · Finacle, Flexcube, Adobe. Which one is not core banking software?
 
 > 1 C: "Finacle · Flexcube · Adobe → not CBS?" · H: 5 s
 
