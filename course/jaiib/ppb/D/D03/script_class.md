@@ -1,6 +1,6 @@
 # D03 · "The Same Desk, Two People" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (25 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 24 of 24 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 8.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: D2.1 to D2.8 (values, norms, beliefs, morality, moral judgement, personal ethics).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Halamma (cleaner), Gurubasava (cashier from Ballari). Case: Meenachil Commercial Bank, Pala: Mercy, Thankachan, Sulekha.

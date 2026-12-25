@@ -1,6 +1,6 @@
 # C03b · "A Message to Rotterdam" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C03 (INFINET, BANKNET, NICNET, SWIFT)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8.5 / 9.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C4.5 (networks of Indian banks, SWIFT).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ruth (her daughter studies in Rotterdam). Case: Mor Commercial Bank, Pathri: Udaykumar, Yamini.
@@ -40,7 +40,7 @@ N007 · It began in June nineteen ninety-nine, with dishes and a satellite. You 
 
 > 1 C: "JUNE 1999 · first satellite (VSAT), today leased lines and MPLS"
 
-N008 · And where is its heart? In Hyderabad. There is an institute that built it, the I-D-R-B-T.
+N008 · And where is its central hub? In Hyderabad. It was built by the I-D-R-B-T, the Institute for Development and Research in Banking Technology.
 
 > 1 C: "Central hub: HYDERABAD · set up by IDRBT (Institute for Development and Research in Banking Technology)"
 
@@ -100,7 +100,7 @@ N021 · Never. Anybody could have written it. So the banks of the world have bui
 
 > 1 C: "SWIFT: secure messages between banks worldwide"
 
-N022 · The long name you must know once. Society for Worldwide Interbank Financial Telecommunication.
+N022 · You must know its full name once. Society for Worldwide Interbank Financial Telecommunication.
 
 > 1 C: "SOCIETY FOR WORLDWIDE INTERBANK FINANCIAL TELECOMMUNICATION"
 
@@ -184,7 +184,7 @@ N041 · That makes eight. And for the exact branch, three more.
 
 > 1 C: "Characters 9-11: BRANCH"
 
-N042 · If there are three X at the end, the head office is meant.
+N042 · If there are three Xs at the end, it means the head office.
 
 > 1 C: "XXX = HEAD OFFICE"
 
@@ -306,7 +306,7 @@ N070 · The fifth and the sixth.
 
 > 1 C: "Characters 5 and 6"
 
-N071 · Five. Which network connects the machines for cash of all banks?
+N071 · Five. Which network connects the A-T-Ms of all banks?
 
 > 1 C: "5. Connects the ATMs?" · H: 5 s
 
@@ -324,7 +324,7 @@ N074 · Four for the bank, two for the country, two for the place, three for the
 
 > 1 C: "Memory 2: SWIFT does not?" · H: 5 s
 
-N075 · It does not move or hold money. And the last. Where is SWIFT at home?
+N075 · It does not move or hold money. And the last. Where is SWIFT headquartered?
 
 > 1 C: "Memory 3: SWIFT headquarters?" · H: 4 s
 

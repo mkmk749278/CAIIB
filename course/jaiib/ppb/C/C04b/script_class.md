@@ -24,7 +24,7 @@ N003 · It asked if he agrees to a charge. Let us count with him, because it is 
 
 ## Five of his own
 
-N004 · At the machines of our own bank he has five turns each month without a charge.
+N004 · At our own bank's A-T-Ms he gets five free transactions each month without a charge.
 
 > 1 C: "OWN bank's ATM: 5 FREE transactions a month (savings account)"
 
@@ -56,7 +56,7 @@ N011 · In old papers it is twenty-one.
 
 > 1 C: "Old: Rs 21"
 
-N012 · In one month Murugesh was four times at other banks' machines in Chennai, and never anywhere else. For how many turns may he be charged?
+N012 · In one month Murugesh used other banks' A-T-Ms four times in Chennai, and never anywhere else. For how many transactions may he be charged?
 
 > 1 C: "4 times at other banks, metro → charged?" · H: 7 s
 
@@ -74,7 +74,7 @@ N015 · It must not. If the machine is empty, or the line is dead, that is our f
 
 > 1 C: "NOT counted: no cash · line or machine fault"
 
-N016 · The same if he types the wrong secret number. It costs nothing.
+N016 · The same if he types the wrong PIN. It does not count as a transaction and costs nothing.
 
 > 1 C: "NOT counted: invalid PIN"
 
@@ -210,7 +210,7 @@ N047 · Because we pay for it. His bank pays the owner of the machine a small su
 
 > 1 C: "INTERCHANGE: card's bank → owner of the machine"
 
-N048 · Today it is nineteen rupees for money, and seven for a look at the balance. In older papers it is seventeen and six.
+N048 · Today it is nineteen rupees for a financial transaction like drawing cash, and seven rupees for a non-financial one like checking the balance. In older papers it is seventeen and six.
 
 > 1 C: "Today Rs 19 financial / Rs 7 non-financial (since 1 May 2025) · old: Rs 17 / Rs 6"
 
@@ -266,7 +266,7 @@ N060 · None.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. How many free turns has a savings customer at his own bank's machines?
+N061 · Five from the paper. One. How many free transactions does a savings customer get at his own bank's A-T-Ms?
 
 > 1 C: "1. Own bank: free per month?" · H: 4 s
 

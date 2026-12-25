@@ -1,6 +1,6 @@
 # A08b · "Court and Tax Orders on an Account" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 37 of 37 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 37 of 37 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.8 (attachment orders, frozen accounts), A18.3 (garnishee and attachment orders).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Govindappa (tractor workshop), Rekha (garment shop). Case: Malaprabha Commercial Bank, Gadag: Harish, Shaheen, Eknath, Vimala.

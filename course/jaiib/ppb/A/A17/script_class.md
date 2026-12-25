@@ -1,6 +1,6 @@
 # A17 · "A Paper That Everybody Believes: The Demand Draft" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A17 (draft, banker's cheque, duplicate, mail and telegraphic transfer)
+- Status: **c1.1 ONE MORE LISTENER DUE (Gemini 1 gave 7 for clarity on the first text; mended since)**
 - Syllabus: A15.1–A15.4 (remittance, demand draft, banker's cheque, mail transfer, telegraphic transfer).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Sahil (student), Channabasappa (well-digger). Case: Doni Commercial Bank, Talikota: Hajira, Mr Sharma, Parvati, Bhimappa.
@@ -24,7 +24,7 @@ N003 · You were asked which paper the bank can give him, a paper that everybody
 
 ## Why they believe it
 
-N004 · What is the difference to his cheque? If he writes a cheque, he promises that there is money. Perhaps there is, perhaps not. For the draft he pays us first. Then the bank promises.
+N004 · How is it different from his cheque? If he writes a cheque, he promises that there is money. Perhaps there is, perhaps not. For the draft he pays us first. Then the bank promises.
 
 > 1 C: "Cheque: the customer orders · DD: money paid FIRST, the bank itself is bound"
 
@@ -44,7 +44,7 @@ N008 · And the branch in Delhi? It only does what we ask. So we are the princip
 
 > 1 C: "Issuing branch ↔ paying branch: PRINCIPAL ↔ AGENT"
 
-N009 · Can he write on it, pay to whoever brings it? Never. Under Section thirty-one of the RBI Act, only RBI and the central government may give out paper that is paid to anybody who holds it. If every bank could do that, every bank could print its own money.
+N009 · Can he make it payable to bearer, meaning pay to whoever brings it? Never. Under Section thirty-one of the RBI Act, only RBI and the central government may issue paper payable to bearer. If every bank could do that, every bank could print its own money.
 
 > 1 C: "No BEARER draft: RBI Act s. 31 · only RBI / Central Government"
 
@@ -70,7 +70,7 @@ N014 · The exam puts the two figures into one question, so that you mix them up
 
 > 1 C: "20,000 = crossing · 50,000 = no cash"
 
-N015 · And the third one is the age. Three months, like a cheque. After that it is stale. But the money is not lost, because it was paid. The bank that wrote it puts a new date on it.
+N015 · And the third one is the age. Three months, like a cheque. After that it is stale. But the money is not lost, because it was paid. The bank that issued it revalidates it by putting a new date on it.
 
 > 1 C: "Valid 3 months · stale DD: revalidated by the ISSUING bank"
 
@@ -132,7 +132,7 @@ N029 · And if we are slower, we pay him interest. Which rate? Not the small one
 
 > 1 C: "Delay: interest at the TERM DEPOSIT rate of corresponding maturity"
 
-N030 · This holds for the one who bought it, and for the one who should get the money. Somebody to whom the draft was only passed on is not meant.
+N030 · This holds for the purchaser who bought it, and for the payee who should get the money. Somebody to whom the draft was only passed on is not covered.
 
 > 1 C: "Only purchaser or beneficiary · not a later endorsee"
 
@@ -276,7 +276,7 @@ N063 · Give the boy his blue paper, and give me four things. One. A duplicate d
 
 > 1 C: "Memory 1: late duplicate: rate?" · H: 5 s
 
-N064 · The rate of a fixed deposit. Second. Until which amount is the indemnity enough?
+N064 · The rate of a fixed deposit. Second. Up to what amount is the indemnity alone enough?
 
 > 1 C: "Term deposit rate · Memory 2: indemnity only up to?" · H: 5 s
 

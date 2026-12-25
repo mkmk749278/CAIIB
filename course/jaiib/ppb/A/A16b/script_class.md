@@ -1,6 +1,6 @@
 # A16b · "The Cheque That Stays at Home: CTS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c3 LOCKED (25 Dec 2026)** · 45 of 45 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c3 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 45 of 45 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.1 (clearing, MICR), A14.1, A14.2 (Cheque Truncation System).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Jayamma, Yashodha (tailor). Case: Akkamahadevi Commercial Bank, Vijayapura: Mehboob, Sangeeta, Irappa.

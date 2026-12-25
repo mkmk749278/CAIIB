@@ -1,6 +1,6 @@
 # A09 · "Cash, Fake Notes and the Vault" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 LOCKED (25 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 9/9/9/9 and 8/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 24 of 24 past questions · last two fresh listeners 9/9/9/9 and 8/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.3, A6.4, A17.1–A17.8 (notes and coins, clean note policy, soiled and mutilated notes, counterfeit notes, note sorting machines, bulk note acceptors, recyclers, strong room, currency chest, cash in transit, ATM security).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Husna (vegetable wholesaler), Prema (cloth shop). Case: Bhima Commercial Bank, Kalaburagi: Vishwanath, Sumitra, Dastagir.

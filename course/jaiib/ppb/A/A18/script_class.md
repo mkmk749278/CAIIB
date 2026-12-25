@@ -1,6 +1,6 @@
 # A18 · "Half an Hour or at Once: NEFT and RTGS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A18 (NEFT, RTGS)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A15.5 (NEFT), A15.6 (RTGS).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nagamma (selling her car), Mrs Devanand (Tunga Biscuits), Rajanna (walk-in, no account). Case: Bhadravathi Commercial Bank, Kadur: Arpitha, Siddiq, Hombaiah.
@@ -56,7 +56,7 @@ N011 · If we do it here at the counter, a small sum, between two and a half rup
 
 > 1 C: "At the branch: Rs 2.50 (≤ 10,000) · Rs 5 (≤ 1 lakh) · Rs 15 (≤ 2 lakh) · Rs 25 (above), plus GST"
 
-N012 · And how do we find the other bank? By its house number, the I-F-S-C. Eleven signs. Four letters for the bank, then a nought, and six for the branch.
+N012 · And how do we find the other bank? By its branch code, the I-F-S-C. Eleven characters. Four letters for the bank, then a zero, and six for the branch.
 
 > 1 C: "IFSC: 11 characters = 4 bank + 0 + 6 branch"
 
@@ -124,11 +124,11 @@ N027 · Only the twenty lakh. The other two are below the line.
 
 ## Things that are the same on both roads
 
-N028 · You push the money, you cannot pull it. On both roads only the one who pays can start. Nagamma could not have fetched it from him.
+N028 · You push the money, you cannot pull it. On both roads only the one who pays can start. The paper calls it a one-way system. Nagamma could not have fetched it from him.
 
 > 1 C: "Credit-PUSH only, one way: the payer starts it"
 
-N029 · And both look only at the number of the account. If you write her name rightly and her number wrongly, a stranger is happy.
+N029 · And both look only at the number of the account. If you write her name correctly, but her account number wrongly, a stranger gets the money.
 
 > 1 C: "Credit goes by ACCOUNT NUMBER only"
 
@@ -140,7 +140,7 @@ N031 · Each payment gets a number, by which one can find it again, the Unique T
 
 > 1 C: "UTR = Unique Transaction Reference number"
 
-N032 · On the bus sixteen signs. In the taxi twenty-two. The bigger one has the bigger number.
+N032 · In NEFT, sixteen characters. In R-T-G-S, twenty-two characters. The bigger one has the longer number.
 
 > 1 C: "UTR: NEFT 16 characters · RTGS 22 characters"
 
@@ -148,7 +148,7 @@ N033 · Behind it the machines speak a language to each other. The one of R-T-G-
 
 > 1 C: "RTGS messages: ISO 20022"
 
-N034 · And each message has a short name. If money came well through NEFT, the other bank sends back N-ten: done. In the taxi R-forty-one is a customer, and R-forty-two is one bank paying another.
+N034 · And each message has a short name. A customer's payment by NEFT travels as N-zero-six. If it came well through, the other bank sends back N-ten: done. In the taxi R-forty-one is a customer, and R-forty-two is one bank paying another.
 
 > 1 C: "N06 NEFT credit · N07 return · N10 credited, confirmed · R41 customer RTGS · R42 inter-bank RTGS"
 
@@ -156,7 +156,7 @@ N035 · Yes, banks use the taxi too, among themselves. When one of them lends a 
 
 > 1 C: "Inter-bank money market: RTGS"
 
-N036 · Mrs Devanand has two slips. On one there is a number with sixteen signs, on the other one with twenty-two. Which payment went by bus? And one says N-ten. Is that good or bad news?
+N036 · Mrs Devanand has two slips. On one there is a number with sixteen characters, on the other one with twenty-two. Which payment went by bus? And one says N-ten. Is that good or bad news?
 
 > 1 C: "16 characters · 22 characters → NEFT? · N10 = ?" · H: 8 s
 
@@ -166,7 +166,7 @@ N037 · The one with sixteen. And N-ten is good, the money is there.
 
 ## A day at the bank
 
-N038 · Gowri has one sum left for Keerthana, and it is once a real exam question. On one day four crore rupees came into our bank by R-T-G-S. Two crore went out. How do we stand?
+N038 · Gowri has one sum left for Keerthana, and it comes straight from a real exam paper. On one day four crore rupees came into our bank by R-T-G-S. Two crore went out. How do we stand?
 
 > 1 C: "RTGS inward Rs 4 crore · outward Rs 2 crore"
 
@@ -220,7 +220,7 @@ N050 · Fifty rupees.
 
 > 1 C: "Above Rs 5 lakh: Rs 50"
 
-N051 · The next day the dealer rings. The message came to his bank at eleven, and he saw the money at three. Has he a right to something?
+N051 · The next day the dealer rings. The message came to his bank at eleven, and he saw the money at three. Is he entitled to any compensation?
 
 > 1 C: "Q4. Credited 4 hours after the message" · H: 7 s
 
@@ -280,11 +280,11 @@ N064 · Two hours. Second. And for an R-T-G-S payment?
 
 > 1 C: "2 hours · Memory 2: RTGS credit time?" · H: 4 s
 
-N065 · Thirty minutes. Third. How many characters does the house number of a branch have, and which one is always a nought?
+N065 · Thirty minutes. Third. How many characters does an I-F-S-C have, and which one is always a zero?
 
 > 1 C: "30 minutes · Memory 3: IFSC length? fixed zero?" · H: 7 s
 
-N066 · Eleven, and the fifth is a nought. And the last. Can the seller of the car pull the money out of the buyer's account by NEFT?
+N066 · Eleven, and the fifth is a zero. And the last. Can the seller of the car pull the money out of the buyer's account by NEFT?
 
 > 1 C: "11 · 5th · Memory 4: can the payee start NEFT?" · H: 5 s
 
