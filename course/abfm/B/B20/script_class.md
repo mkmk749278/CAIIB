@@ -1,6 +1,6 @@
 # B20 · "What Does One Pump Really Cost? And What No Number Says" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 8/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B6.3, B6.4 — Activity based costing; ethical and non-financial considerations.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Figures added: hand pump 4,000 pieces a year, solar pump 800; set-ups 120 a year (solar 80, hand 40), set-up cost ₹12 lakh. Case: Hulikal Locks, Hosanagara (Savitha, Elvis).

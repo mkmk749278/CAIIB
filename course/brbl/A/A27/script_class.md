@@ -1,6 +1,6 @@
 # A27 · "One Table for All: The Council of the Regulators" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8.5/9/8.5; r2 Gemini 4 9/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8.5 / 9 (r2), their points mended
 - Syllabus: A7.6 to A7.8 — Financial Stability and Development Council; its functions; its sub-committee. Closes Module A.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija, Seetharam); last class of the story; see `story_A.md`. Case: the Tungabhadra Gorge group, Sringeri (Shanta, Irfan).

@@ -1,6 +1,6 @@
 # A04 · "The others above a bank: Government, SEBI, IRDAI and co-operative control" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 8 / 9 / 9
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/9; r2 Gemini 3 9/8/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 8 / 9 / 9
 - Syllabus: A1.6, A1.7, A1.8, A4.3 — Central Government powers under the RBI Act and BR Act, co-operative bank dual control and 2020/2025 amendments, sectoral regulators (SEBI, IRDAI, PFRDA, NABARD, IFSCA), and Competition Commission of India (CCI).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).

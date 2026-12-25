@@ -1,6 +1,6 @@
 # C19 · "Two Slips Under the Table" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r3), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9/8.5; r2 Gemini 3 7/8/9/9; r3 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r3), their points mended
 - Syllabus: C6.1, C6.2 — M&A negotiation; structuring, payment modes; Indian laws and regulators.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.

@@ -1,6 +1,6 @@
 # B18 · "Five Hundred Pumps: Where the Loss Stops" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8 / 8 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9.5/9; r2 Gemini 1 8/8/8/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8 / 8 (r2), their points mended
 - Syllabus: B6.1 — Cost-volume-profit analysis: contribution, P/V ratio, break-even point, margin of safety, target profit, decisions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. One model only, the solar pump for small wells: price ₹10,000, variable ₹6,000, fixed ₹20 lakh a year, 800 pumps. Case: Kigga Raincoats, Sringeri taluk (Zarina, Walter).

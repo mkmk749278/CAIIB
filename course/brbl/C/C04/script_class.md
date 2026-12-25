@@ -1,6 +1,6 @@
 # C04 · "When the Season Allows It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/8/9.5/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C2.6, C2.7, C2.8 (first half) — delayed payment: the clock, the interest, the council.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSMED (Amendment) Act, 2026: from 15 October 2026 (the council's new composition from 15 December 2026); new section 18 not yet in force; old rules as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags (she); see `story_C.md` and `C_status.md`.

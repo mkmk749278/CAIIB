@@ -1,6 +1,6 @@
-# C19 · "Four Trees" · CLASS EDITION (r1, with cue sheet)
+# C19 · "Four Trees" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C16.3 — the four pillars: IBBI, insolvency professionals and agencies, information utilities, adjudicating authorities; appeals.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice and cannot pay; Shivappa is an operational creditor; see `story_C.md` and `C_status.md`.

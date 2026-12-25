@@ -1,6 +1,6 @@
 # B14 · "How Much Must It Bring? Beta, CAPM and APT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9.5/9.5/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9.5 / 9.5 (r1); every point fixed
 - Syllabus: B4.8, B4.9 — Capital asset pricing model; arbitrage pricing theory.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md` (safe 6 %, market 14 %; old business beta 1.0 → 14 %; pump line beta 1.3 → 16.4 %, IRR 17.2 %). Case: Ballalarayana Springs, Mudigere (Malathi, Yunus).

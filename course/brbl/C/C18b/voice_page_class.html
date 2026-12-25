@@ -1,0 +1,150 @@
+<title>C18b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C18b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C18b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Two houses + The two bells + Stronger than the rest + The part with the hedge + The stairs up + Who punishes, who's protected + Case: Honnali Sugar + Six bells + Draw them yourself (N001–N069)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N069", "text": "On the left she draws a tall house with many windows. On the right a smaller one, with a hedge. In the left one, companies and LLPs go in, she says. In the right one, people. Imran turns the sheet round. We were in the right one, he says. Room four. Yes, says Fathima. It has a second bell. Who goes through which door? That's half of all the questions about the houses. Then what this Code does to other laws. And a small part for individuals, that hardly anybody knows and that's still in the syllabus. The tall one is called the National Company Law Tribunal, NCLT. It's for companies, and also for limited liability partnerships. The small one with the hedge you know. It's for people, and for ordinary partnership firms. What's its name? The Debts Recovery Tribunal. In the Code, both have the same title, Adjudicating Authority. So if somebody asks for the Adjudicating Authority, ask back, for whom? There are several company law tribunals. To which one do you go with Golden Grain? Where the factory is, or where the registered office is? Where the registered office is. For people it's where they live or work. And now a guest who's easily sent to the wrong house. The director's guaranteed for his company. He's a person. The company's case is already in the tall house. Where does his go? To the same one, the tall one. The two belong together. Can a civil court step in and say, stop, wait a moment? No. Not in either of the two houses. And not against the Board either, that's the authority that watches over all of this. You know the sentence from the bank's Act. If another law says something different, this one counts. The Code has the same sentence. The glue on the one side, the Code on the other. Which one wins? The Code. It overrides the tribunal's Act too, and the tax laws, if they don't fit together. But one old law it lets come in. If a debt is too old, can you start insolvency proceedings with it? No. The Limitation Act counts here as well. For an ordinary debt, three years. And two very old laws it sent into retirement. They dealt with bankrupt people, one for the big cities from nineteen hundred nine, one for the provinces from nineteen twenty. Now to the small house. How small may a debt be there, so that a person's insolvency can begin? You won't believe it. In the Act it says a thousand rupees. The Government may raise it, but not above one lakh. Suppose it writes two lakh into the Gazette. Allowed? No, one lakh is the ceiling. For very poor people, there's something of their own there. It's called a fresh start. The debts are wiped away. But you must have really very little. An income of up to sixty thousand a year. Things worth up to twenty thousand. Debts of up to thirty-five thousand. And no house of your own. A potter earns fifty-four thousand a year. She owns assets worth eighteen thousand, and owes forty-two thousand. Does she get the fresh start? No. The first two fit. With the debts, she's seven thousand over. If a person hands in the application, then everybody first has to leave them alone. From the day of filing. It's called the interim moratorium. When it's admitted, the real one comes, for a hundred eighty days at most. Admitted on the first of July. May the bank knock again in February? Yes. The hundred eighty days are over by the end of December. But there was a trick. Guarantors of big firms filed for themselves, only to have some peace. Since May twenty twenty-six, that's over. What don't they get any more? The interim moratorium. From the small house one goes up to a floor you know already, to the appellate tribunal, DRAT. In how many days? Thirty. And here the fifteen extra days are real, that's where they belong. From the tall house, there's one floor up as well, the National Company Law Appellate Tribunal, NCLAT. There it's the same, thirty days, and fifteen at most. And from both, there's one more step here. To where? To the Supreme Court. This is different from the bank's case before. But only about a question of law. And here it's forty-five days, not thirty, and again fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days? Sixty. If the judgment comes on the first of March, what's the last normal day, and what's the very last one? The fifteenth of April. And the very last one, the thirtieth of April. If somebody lies or hides things in the insolvency, who tries him? Not the company tribunal itself. It's a court under the Companies Act, a Special Court. And can any creditor complain there? No. Only the Board, the Central Government, or somebody whom it has authorised. Whoever works in good faith is protected, you know that by now. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. This is called a letter of request. Can the tribunal simply send its own people to Dubai instead? No. Its word ends at the border. So it asks. And two things from the new Act of twenty twenty-six stand on paper, but they don't work yet. An electronic portal, and rules for cases that go across borders. If the question is, are they already in force, what do you say? Not yet. Five marks from Honnali. Honnali Sugar Private Limited has its registered office in Honnali, and its factory is somewhere else, in another State. The case is already at the company law tribunal. Saroja, a director, has given a personal guarantee for the loan. Nagesh drove cane for the firm with his own tractor. He's in debt himself, as a person, for ninety thousand rupees. Question one. Which company law tribunal is the right one, by the office or by the factory? By the registered office. Question two. The bank wants to go against Saroja. To which house? To the same company law tribunal. Question three. She files for herself in August twenty twenty-six, and says, now nobody can touch me. Is she right? No. Since May twenty twenty-six, it doesn't exist for her any more. Question four. And Nagesh, where does he go? To the Debts Recovery Tribunal. Question five. Could he get a fresh start with his ninety thousand? No. The debts are too high for it. Six visitors ring. Send each one to the right door. One. An LLP. Which door? To the company law tribunal. Two. A partnership firm. Which door is that? To the Debts Recovery Tribunal. Three. A lawyer who wants an injunction from the civil court. Can he get it? No. Four. From the NCLAT to the Supreme Court, how many days? Forty-five, and fifteen more at most. Five. A bank says, the glue's stronger than the Code. Right or wrong? Wrong. Six. What's the highest income for a fresh start? Sixty thousand. Now draw the two houses in the air. Who goes in where, who may not step in between, and where do the stairs lead? On the left the company law tribunal for companies, LLPs and their guarantors. On the right the Debts Recovery Tribunal for people and firms. No civil court gets in between. And the stairs lead to the appellate tribunal, thirty days, and to the Supreme Court, forty-five. Ask somebody at the bank today, where does the insolvency of a partnership firm go? Most will send it to the wrong house. Shivappa folds the sheet with the two houses and puts it into his shirt pocket. So the tall one, he says. And who'll be in there? Only the judge? Oh no, says Fathima. Four pillars, as thick as trees. Without them, the whole house would fall down."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

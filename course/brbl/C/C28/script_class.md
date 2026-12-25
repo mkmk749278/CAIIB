@@ -1,6 +1,6 @@
-# C28 · "A Debt Goes to Sleep" · CLASS EDITION (r1, with cue sheet)
+# C28 · "A Debt Goes to Sleep" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C20.1, C20.2 — Limitation Act, 1963: meaning, bar of limitation, court closed, sufficient cause, legal disability, trustees.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he) and his uncle's slip; see `story_C.md` and `C_status.md`.

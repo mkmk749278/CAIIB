@@ -1,0 +1,150 @@
+<title>C11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "I did write it + Two old amounts + One crore or double + Thirty days, and then? + The money is fetched + One year + Who is the company? + Case: Kanakagiri Asset Reconstruction + Six fines + Two roads (N001–N066)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N066", "text": "I did write it, says Shivappa. He's come because Savitri asked him to, and he's put the cap on his knee. In the line about other loans, I put your bank. Then the young man who filled in the form with me said, leave it out, it only delays things. And he crossed it out. The manager of the Town Co-operative Bank is very quiet. Who did something wrong here, and who may punish whom? With this Act, most people guess that a borrower goes to prison. The truth is different. Its penalties look first at the companies that buy loans, and at the people in their offices. Three amounts, one year, and one question about who's allowed to complain at all. First two amounts out of the past, because they still sit in the options. If a bank didn't file something in the register, it once cost up to five thousand rupees a day. For the bank, and for each officer who was responsible as well. Since the law was changed in twenty sixteen, this counts as deleted. You know from last time what hurts today instead. What can a bank not do, if it hasn't filed? It can't enforce. No entry, no glue. That's worse than five thousand rupees. The second old amount was for a reconstruction company that didn't obey the RBI. Five lakh, and ten thousand a day. That's gone too. So if both old amounts stand in the options, cross them out. And this is the new one, it's been asked seven times. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about, whichever is higher. And if it doesn't stop, up to one lakh a day comes on top, for each day after the first. Let's work it out. A company had wrong books, and it was about sixty-five lakh. It went on for twelve days. First the double. How much is it? A hundred thirty lakh. That's more than a crore, so it counts. Now the days. Twelve days, but the first is free. How much in all, in lakhs? A hundred forty-one lakh, so one crore forty-one lakh, at most. Another one. This time it was about thirty-five lakh, for five days. What's the most that it can cost? Double would only be seventy lakh. A crore is higher. So a hundred, and four days, that's a hundred four lakh. Who decides that? An officer whom the board of the Reserve Bank has chosen for this, or several of them. Can he write out the bill straight away? No. First a show cause notice, with the amount in it. Then he has to listen. Then the company has thirty days to pay. If it doesn't, its registration is cancelled. The law says shall, not may. But can that happen overnight, without another word? No. Even then, they have to listen to it once more. If it finds the penalty unfair, it can appeal, also within thirty days, to the appellate authority inside the RBI. The Central Government is for something else, for a refused or cancelled licence. A company was fined ninety lakh, and thinks it's too much. To whom? To the appellate authority of the RBI. It can stop the penalty for the time being, but on conditions. If the company doesn't keep to those conditions without a good reason, the appeal's dismissed. Suppose it doesn't pay, and it doesn't appeal. Then the RBI recovers it. From the account that the company has with the RBI. Or it sells its securities. Or it writes to somebody who owes the company money, let's say to our bank. Pay it to me, not to them. What do you do as the officer? You pay the RBI, and then you're free of it. And if you pay the company in spite of the letter, out of habit? Then the bank is personally liable and has to pay a second time. And if you don't owe anything at all? Then you say so, on oath. But it must be true. So far it was money. There's also prison. Whoever goes against this Act, up to how long? One year, or a fine, or both. So it isn't always prison. And does it also count if one only tried it, or only helped? Yes, both. Attempting and abetting carry the same punishment. Now Shivappa asks something. May I go to the magistrate then, and complain about somebody? No, and our bank can't either. Only an officer of the Central Registry, or of the Reserve Bank, whom they've authorised for it in writing. An officer of the RBI comes to court, sent by his boss on the telephone. Is that enough? No. It must be in writing. And before which magistrate? Not before every one. It has to be of the first class, or a metropolitan magistrate, as they used to be called. Can the same company get both for the same thing, the RBI's penalty, and then the court too? No. One of the two. A company can't sit in prison. So who's meant? The company itself, and whoever was in charge of the business then. When does he go free? If he proves that he didn't know about it, or that he did everything to prevent it. He has to prove it, not the others. And a director who looked away? He's in it as well. Agreeing is enough, and so is neglect. And with a partnership firm, who takes the place of the director? The partner. Five marks from Kanakagiri. The Kanakagiri Asset Reconstruction Company hasn't obeyed a direction of the RBI. It was about eighty lakh, and it went on for nine days. Tasneem's in charge of the business, Mahadevappa is a director. Question one. What's the highest penalty, in lakhs? A hundred sixty and eight. A hundred sixty-eight lakh. Question two. It doesn't pay in thirty days, and doesn't appeal. What happens to its registration? It's cancelled, after a hearing. Question three. Suppose it wanted to appeal. Within how many days, and to whom? Within thirty days, to the appellate authority of the RBI. Question four. The RBI has written to a bank that owes the company twenty-five lakh. The bank pays the company all the same. What does it owe the RBI? The same twenty-five lakh once more, from its own pocket. Question five. Mahadevappa knew about it, and said nothing. Is he out of it? No. Now six quick ones. Shivappa keeps count on his fingers. One. The highest penalty by the RBI is one crore or? Double, whichever's higher. Two. And how much per day after the first? One lakh. Three. How long is the prison, at most? One year. Four. May a borrower complain to the magistrate under this Act? No. Five. Does five thousand a day still hold for a missing entry? No, that's old. Six. How many days for an appeal? Thirty. There are two roads in this chapter. One goes to the RBI, and one to the court. What stands on each of them? On the RBI's road, there's the money. One crore or double, one lakh a day, thirty days, and then the licence is gone. On the court's road there's one year, or a fine, but only if an authorised officer complains. If you sign for somebody this week, ask yourself one thing. Did I know it, or did I only not ask? The manager of the Town Co-operative Bank stands up. It was our young man, he says to Shivappa. I'm sorry. Shivappa puts on his cap. That's all right, he says. But the land with the well, you didn't write that down either, did you? What land, ask both managers at once."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

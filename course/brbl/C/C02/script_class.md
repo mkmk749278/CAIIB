@@ -1,6 +1,6 @@
 # C02 · "The Tenth Day" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/8.5; r2 Gemini 4 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C1.4, C1.5, C1.6 — Procedure for redress; award and appeal; suspension of the Scheme.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". Reserve Bank – Integrated Ombudsman Scheme, 2026 (from 1 July 2026); 2021 figures as old ones only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); see `story_C.md` and `C_status.md`.

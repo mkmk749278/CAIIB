@@ -1,6 +1,6 @@
 # A16 · "Six Tables: Directing, Supervision and Communication" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/9/8/9; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A5.1, A5.2, A5.3, A5.6, A5.7 — Directing: nature, importance, elements; communication; supervision.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Brahmagiri Commercial Bank, Ponnampet (Lalitha, Thimmaiah).

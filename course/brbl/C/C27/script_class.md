@@ -60,7 +60,7 @@ N013 · Which district, then? He can choose. Where the firm is. Where the thing 
 N014 · Where he himself lives or works.
 > 3 C: "the COMPLAINANT lives or works"
 
-N015 · And if he complains against two, the factory in Pune and the shop in Hubballi, and he files it in Hubballi?
+N015 · And if he complains against two, the factory in Pune and the shop in Hubballi? Then he can file it in Hubballi, if the commission there allows it.
 > 3 C: "Two opponents, only one there → PERMISSION of the Commission"
 
 

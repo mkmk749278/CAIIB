@@ -15,7 +15,7 @@
 N001 · Shivappa writes it by hand. He's got beautiful writing, with long tails. To Golden Grain Exports. You owe me two crore ten lakh for rice, bill by bill, please pay. He sticks a stamp on it, collects the postal receipt at the post office, and keeps it behind the clock at home. Ten days, he says to his wife.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Not everybody comes through this door in the same way. The bank can knock at once. The supplier has to write first. And the firm itself can knock from the inside. So who may, from how much, and what must they bring along? In May twenty twenty-six, three things changed there.
+N002 · Not everybody comes through this door in the same way. The bank can knock at once. The supplier has to write first. And the firm itself can knock from the inside. So who may, from how much, and what must they bring along? And in May twenty twenty-six, something important changed there.
 > 1 C: "CORPORATE INSOLVENCY RESOLUTION PROCESS ( CIRP ): from how much · who · how"
 
 

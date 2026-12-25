@@ -1,6 +1,6 @@
 # A03 · "The Banking Regulation Act, the Twenty Twenty-Five Amendments, and SLR" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: third listen 8.5 / 8 / 9 / 9, points applied
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/7.5/9/8.5; r2 Gemini 2 7.5/8/9/8.5; r3 Gemini 5 8.5/8/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): third listen 8.5 / 8 / 9 / 9, points applied
 - Syllabus: A1.4 — Banking Regulation Act, 1949 (birth, scope, s. 2, s. 5A), Banking Laws (Amendment) Act, 2025 (substantial interest, 4 nominees, IEPF, PSB auditor pay), charges & NOCs (ss. 14, 14A, 49B, 49C, 50), and SLR (s. 24 ceiling, exclusions, default penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka (Anasuya, Mubina, Vikrant); see `story.md`. Case: Netravathi Mercantile Bank Limited, Thrissur (Salma, Ramnath, Irshad).

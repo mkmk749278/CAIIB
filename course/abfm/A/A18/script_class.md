@@ -1,6 +1,6 @@
 # A18 · "The Voucher That Came Back: What People Need" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/9/9/9; r2 Gemini 4 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
 - Syllabus: A5.5 (part 1) — Motivation: content theories.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Desai, Shilpa, Akash, Ketan, Harsha, Ganapati); see `story_A.md`. Case: Araku Commercial Bank, Paderu (Lavanya, Somesh, Yamini).

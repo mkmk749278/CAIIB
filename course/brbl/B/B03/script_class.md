@@ -1,6 +1,6 @@
 # B03 · "By the Fifteenth: What to Keep and What to Send" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8.5/8.5/9; r2 Gemini 1 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B1.7, B1.8, B1.9, B1.10 — PMLA: records of transactions, information to be recorded, maintenance, reporting to FIU-IND.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Saligrama Commercial Bank, Kota (Susheela, Aslam).

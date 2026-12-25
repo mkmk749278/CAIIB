@@ -1,6 +1,6 @@
 # A10 · "The Empty Line: Nomination, and Who Gets the Money" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener r2 clarity 9, flow 9, exam 9; every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/9/8/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r2 clarity 9, flow 9, exam 9; every point fixed
 - Syllabus: A3.3 — Nomination.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), and Seethamma; see `story_A.md`. Case: Manjira Commercial Bank, Bidar (Rekha, Sudhakar).

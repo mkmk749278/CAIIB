@@ -1,6 +1,6 @@
 # B13 · "A Small Piece of New York: Buying Shares Abroad" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 7/8/8.5/8; r3 Gemini 1 7/8/8.5/8; r4 Gemini 4 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
 - Syllabus: B4.4 to B4.7 — International portfolio investment; channels; exchange exposure and country risk; return and risk of foreign investments.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Case: Ambajidurga Weighing Scales, Chintamani (Deepthi, Basil).

@@ -54,7 +54,10 @@ def kaggle(*args):
     import kagglesdk.security.services.oauth_service as oauth
     oauth.OAuthClient.introspect_token = lambda self, req: type("R", (), {"active": True, "username": USER})()
     from kaggle.api.kaggle_api_extended import KaggleApi
-    KaggleApi._introspect_token = lambda self, t: USER
+    # kaggle 2.2+ expects (name, expiry) here, older ones the name alone (2026-12-25)
+    import inspect
+    two = "expires_at = self._introspect_token" in inspect.getsource(KaggleApi)
+    KaggleApi._introspect_token = lambda self, t: (USER, None) if two else USER
     # kaggle >= 2.x authenticates once at import (before the patch above) and keeps the failed result: redo it
     import kaggle as _k
     _k.api.authenticate()

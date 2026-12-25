@@ -1,6 +1,6 @@
-# C29 · "Three, Twelve, Thirty" · CLASS EDITION (r1, with cue sheet)
+# C29 · "Three, Twelve, Thirty" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C20.5 — Limitation Act, 1963, Schedule: periods for loans, bills, guarantees, mortgages, decrees, Government suits, appeals and applications.
 - Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri (she), a hammer and three nails; Imran (he); see `story_C.md` and `C_status.md`.
@@ -69,7 +69,7 @@ N017 · Two more. An insurance company doesn't pay. It runs from the damage, or 
 
 ## The middle nail
 
-N018 · Now one step up. Somebody mortgaged his house, and the bank wants its money out of the house. It wants to have it sold. This is the most frequent question of all. A building stays where it is, so you have more time than with a simple loan. It's twelve years, from the day when the money was due. Was this mortgage due in twenty fourteen, is twenty twenty-five in time?
+N018 · Now one step up. Somebody mortgaged his house, and the bank wants its money out of the house. It wants to have it sold. This is the most frequent question of all. A building stays where it is, so you have more time than with a simple loan. It's twelve years, from the day when the money was due. If this mortgage fell due in twenty fourteen, is twenty twenty-five still in time?
 > 3 C: "MORTGAGE, money by SALE of the house: 12 YEARS from when the money was DUE · due 2014, suit 2025 → ?" · H: 7 s
 
 N019 · Yes. Eleven years.

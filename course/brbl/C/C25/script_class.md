@@ -1,6 +1,6 @@
-# C25 · "The Tent" · CLASS EDITION (r1, with cue sheet)
+# C25 · "The Tent" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C18.1–C18.5 — Lok Adalat and Permanent Lok Adalat: who organises, which cases, limits, no settlement, the award.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Rukmini (jute bags) paid Mr. Basavanth, a thread dealer, ₹38,000 into his account at the Tungabhadra Traders' Bank; he says it never came and has sued her; see `story_C.md` and `C_status.md`.

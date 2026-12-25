@@ -1,6 +1,6 @@
 # B16 · "How Likely Is a Loss? Hillier, Simulation, Decision Tree" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 8 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/9/8/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 8 (r1); every point fixed
 - Syllabus: B5.4 to B5.6 — Hillier's model; simulation; decision tree.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. From B15: expected NPV ₹1.5 crore, standard deviation ₹2.26 crore. Case: Meruthi Mills, Balehonnur (Shabnam, Edwin).

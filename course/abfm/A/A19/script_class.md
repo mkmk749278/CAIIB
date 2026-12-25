@@ -1,6 +1,6 @@
 # A19 · "Two Pay Slips: How People Decide to Work" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/8.5/9; r2 Gemini 5 8/8.5/9/8.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
 - Syllabus: A5.5 (part 2) — Motivation: process theories and incentives.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Akash, Shilpa, Ketan, Harsha); see `story_A.md`. Case: Kavaledurga Commercial Bank, Thirthahalli (Sumathi, Ganesh, Noor).

@@ -1,0 +1,150 @@
+<title>C27b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C27b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C27b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Half on the table + The stairs + A mistake in writing + And if they don't pay? + Or without a quarrel + Case: Tawaragera Coolers + Six steps up + Up the stairs and home (N001–N064)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N064", "text": "We don't agree. The factory's letter has a gold edge. Huliyappa asks, does that mean it'll start all over again? Do I have to wait for another year? Imran shakes his head. If they want to go one door higher, they first have to put something on the table. You know that by now, from the lift in Bengaluru. How many days, how much money, and up to which door? The number of days for the first step isn't the same as for the others. Exactly this difference has been asked six times. Then, what if they simply don't pay? And can one get along without all this too? From the district to the State, the factory has forty-five days. All the steps after that have thirty. So only the first step's longer. From the State to the national one, how many? Thirty. And from there, where does it go, if the National Commission heard the case first? To the Supreme Court. Also in thirty. And at each step, whoever's been told to pay first has to put half of it down. So how much does the factory put down for the forty thousand? Twenty thousand. The decision came on the tenth of March, let's say. March has thirty-one days. When's the last day for going to the State Commission? Twenty-one left in March. And twenty-four in April. So the twenty-fourth of April. If they come later, is it over? Not quite. If there's a good reason, the State Commission may still take it. And can one take a case up all the steps, simply because one doesn't like the result? A second appeal, to the National Commission, needs something special. A question of facts, or a question of law? Of law. And how long may the ones upstairs take? They should be finished ninety days after they've admitted the appeal. Sometimes there's only a slip in the order. Four thousand instead of forty thousand. One doesn't have to go upstairs for that. That's called review, and the same commission can look at it again. Within thirty days. Is that an appeal? No. An appeal goes upstairs. A review stays in the same room. And if the one above sees that the one below did something against the law, it can have the files brought, even without an appeal. That's called revision. Both upper ones can do this. The district one can't. Why not? Because there's nobody below it. And if a case is to move from one district to another? In the same State, the State Commission does it. And if it moves from Karnataka to Kerala? The National Commission. If the judges there are split, two against two, then they ask their President. In the State he has one month for it, in the national one, two. And an unfair term in a contract can be crossed out by both of these upper ones. The district one can't, you know that. Nobody's appealed. Then the order's final. The factory still doesn't pay. Is it now only a matter of money, or can somebody go to prison? Prison's possible. From one month up to three years. Or a fine, from twenty-five thousand up to one lakh. Or both. The factory laughs and says, then we'll just pay the fine and keep the forty thousand. Does that work? No. The commission can still collect the money itself, like a civil court. And whoever's been punished like this can appeal as well. Here it's thirty days on every step. So be careful, forty-five only counts for which appeal? For the ordinary one, from the district to the State. Huliyappa says, I'd have been happy with thirty thousand, and with a new cooker. For this there's a room beside each commission. What do they do there? Mediation. If the commission thinks that they could agree, it asks both. They have five days to say yes in writing. Huliyappa writes yes. The factory says nothing for a week. Does the mediation begin? No. Nobody can be forced into it. But if both say yes, a mediator comes, from a panel valid for five years. If he once worked for the factory, what does he have to do? Say so. And then he can be replaced. If they agree, they sign, and the mediator sends it to the commission. It makes an order out of it within seven days. Can one still appeal against that? No. They wanted it that way themselves. And if they only agree about half of it? About the cooker yes, about the arm no? Then the half's written down, and they go on about the arm. Five marks from Tawaragera. Tawaragera Coolers Private Limited sold a cold room to Sharada for ninety lakh. She keeps her own flowers in it, and lives on it. It broke down. The State Commission said, the firm has to pay her fourteen lakh sixty thousand. Rosy's the firm's manager. Question one. Was the State Commission the right door for ninety lakh? Yes. More than fifty lakh, not more than two crore. Question two. Where can Rosy appeal, and in how many days? To the National Commission. In thirty. Question three. How much does she have to put down first? Seven lakh thirty thousand. Question four. She neither appeals nor pays. What can happen to her at most? Three years in prison. Question five. In mediation, both sign. May Sharada appeal the next day? No. Climb six steps, and answer on each. One. From the district to the State? Forty-five days. Two. From the State to the national one? Thirty days. Three. How much must be put down first? Fifty. Four. An obvious slip in writing, who corrects it? The same commission. Five. What's the smallest fine if somebody doesn't obey? Twenty-five thousand. Six. From Karnataka to Kerala, who moves the case? The National Commission. Go up once more. How many days on each step, and how much money? And what's the short way, without stairs? Forty-five to the State, thirty to the national one, thirty to the Supreme Court. Each time, half the money first. The short way's mediation. Five days for a yes, seven for the order, and no appeal. Next time something's broken, first write down what would really be enough for you. It's often less than you'd demand in anger. The factory pays. In front of the tea stall there's a new cooker, a quite ordinary one. On the carton there's no film star, only a drawing. Huliyappa pours out a glass for Imran, and doesn't take any money. At the next table, Shivappa's sitting with a very old sheet of paper. My uncle owes me something, he says. For four years. Is that still good?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# C11 · "One Crore or Double" · CLASS EDITION (r1, with cue sheet)
+# C11 · "One Crore or Double" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C8.1–C8.5, C9.4 — penalties, offences, adjudication, appeal, recovery, offences by companies.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Town Co-operative Bank has the second mortgage; see `story_C.md` and `C_status.md`.
@@ -77,13 +77,13 @@ N019 · If it finds the penalty unfair, it can appeal, also within thirty days, 
 N020 · To the appellate authority of the RBI.
 > 4 C: "RBI's APPELLATE AUTHORITY, s. 30B"
 
-N021 · It can stop the penalty for the time being, but on conditions. If one doesn't keep to them without a good reason, the appeal's dead.
+N021 · It can stop the penalty for the time being, but on conditions. If the company doesn't keep to those conditions without a good reason, the appeal's dismissed.
 > 4 C: "STAY on conditions · broken without reason → appeal may be dismissed"
 
 
 ## The money is fetched
 
-N022 · Suppose it doesn't pay, and it doesn't appeal. Then the RBI fetches it. From the account that the company has with the RBI. Or it sells its securities. Or it writes to somebody who owes the company money, let's say to our bank. Pay it to me, not to them. What do you do as the officer?
+N022 · Suppose it doesn't pay, and it doesn't appeal. Then the RBI recovers it. From the account that the company has with the RBI. Or it sells its securities. Or it writes to somebody who owes the company money, let's say to our bank. Pay it to me, not to them. What do you do as the officer?
 > 5 C: "RBI's notice to a bank that owes money to the defaulter → pay ?" · H: 6 s
 
 N023 · You pay the RBI, and then you're free of it. And if you pay the company in spite of the letter, out of habit?
@@ -155,7 +155,7 @@ N041 · Question two. It doesn't pay in thirty days, and doesn't appeal. What ha
 N042 · It's cancelled, after a hearing.
 > 8 C: "CANCELLED"
 
-N043 · Question three. It would've liked to appeal. Until when, and to whom?
+N043 · Question three. Suppose it wanted to appeal. Within how many days, and to whom?
 > 8 C: "3. APPEAL: when, to whom?" · H: 7 s
 
 N044 · Within thirty days, to the appellate authority of the RBI.

@@ -1,6 +1,6 @@
 # A08 · "Who Watches the Table? RBI's Control over Management, and Corporate Governance" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r2 8.5 / 8.5 / 9 / 9, fixes applied
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9/9; r2 Gemini 1 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · fresh listener r2 8.5 / 8.5 / 9 / 9, fixes applied
 - Syllabus: A2.9 to A2.11 — Control over management; corporate governance; directors under the Companies Act.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Pinakini Commercial Bank, Nellore (Jayaram, Bhavani).

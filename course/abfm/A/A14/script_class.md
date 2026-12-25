@@ -1,6 +1,6 @@
 # A14 · "The Cash Bundle: Training, Knowledge and Keeping People" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 8.5 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/8/8; r2 Gemini 1 9/8.5/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 8.5 / 9 (r2); every point fixed
 - Syllabus: A4.9, A4.10, A4.11, A4.13 — Training and development; retention and succession; learning organisation and knowledge management; HRD.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Chikotra Commercial Bank, Chikkodi (Asha, Ravindra).

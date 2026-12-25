@@ -1,6 +1,6 @@
 # A26 · "The Red Book Upstairs: How the Banks Were Reformed" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8.5/9; r2 Gemini 1 7/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 (r2), their points mended
 - Syllabus: A7.1 to A7.5 — Reforms: banking sector, prudential, monetary policy, financial markets, foreign exchange.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija, old Seetharam, who kept the books); see `story_A.md`. Case: Kanva Bank, Channapatna (Rajalakshmi, Imtiaz).

@@ -1,6 +1,6 @@
 # B09 · "Whom Are You Paying? The Bank That Pays a Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/8.5/8.5/9; r2 Gemini 1 7/9/9/9; r3 Gemini ? 8/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 8 / 9 / 9 (r3), their points mended
 - Syllabus: B2.4 — Negotiable Instruments Act: payment of cheques; protection of the paying banker; crossing; clearing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Belthangady Valley Bank, Belthangady (Yashwanti, Cyril).
@@ -26,7 +26,7 @@ N003 · This one little sentence answers about thirty old questions. What was fa
 N004 · First the duty. A cheque is in order if it is properly written, signed by the customer, not too old, and the money is there. Then you must pay.
 > 2 C: "s. 31, MUST pay if: properly DRAWN · SIGNED by the drawer · within VALIDITY · SUFFICIENT FUNDS properly applicable"
 
-N005 · Does he need an identity card for it, whoever gets the money? The Negotiable Instruments Act doesn't ask for that. For large sums, the rules against money laundering do.
+N005 · Does the person collecting the money need to show an identity card? The Negotiable Instruments Act doesn't ask for that. For large sums, the rules against money laundering do.
 > 2 C: "✗ payee's identity card is NOT a condition of s. 31"
 
 N006 · And if in one minute three cheques come in, and the money is enough for only two? Which goes first? The biggest?
@@ -125,7 +125,7 @@ N033 · If you pay it properly, it counts as if the true owner had got the money
 N034 · Sometimes it says in between, not negotiable. Many think, then nobody may pass it on. That's wrong. It can be passed on. But the next one never gets a better right than the one before him.
 > 5 C: "'NOT NEGOTIABLE' (s. 130): still transferable, but NO BETTER TITLE than the transferor"
 
-N035 · And, account payee only. This isn't in the Act at all. Which bank is meant by it?
+N035 · And, account payee only. This isn't in the Act at all. Which bank is that order meant for?
 > 5 C: "'ACCOUNT PAYEE' → instruction to whom?" · H: 6 s
 
 N036 · To the bank that collects. Put it only into the account of the one whose name is written there.
@@ -158,7 +158,7 @@ N043 · No. Finished is finished.
 N044 · Where does the paper stay? With the bank that collected it. But if the image smells of tampering, the paying bank may ask for the cheque itself, and keep it once it has paid.
 > 6 C: "Paper stays with the COLLECTING bank · suspicion → paying bank may demand the cheque (s. 64(2))"
 
-N045 · And the colours again, for it came four more times here. A cheque is written in three different inks. Is it returned for that?
+N045 · And one more word on the colours, because this same question came four more times. A cheque is written in three different inks. Is it returned for that?
 > 6 C: "3 inks → dishonoured under CTS?" · H: 4 s
 
 N046 · No. Only corrections are not allowed. Best take ink that doesn't fade.

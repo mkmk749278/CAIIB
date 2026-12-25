@@ -1,6 +1,6 @@
 # A10 · "Up to Five Lakh: Authority, Power, Delegation and the Key Issues in a Structure" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: second listen 8.5 / 8.5 / 9 / 9
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/7.5/8; r2 Gemini 5 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 8.5 / 8.5 / 9 / 9
 - Syllabus: A3.10, A3.11 — Authority and responsibility; key issues in organisation structures.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and Prema, who runs a pickle business; see `story_A.md`. Case: Bennihalla Commercial Bank, Gadag (Umesh, Geeta, Farooq).

@@ -84,7 +84,7 @@ N020 · Yes, twenty-one.
 N021 · Some must register from the first rupee. For example, whoever sends his goods into another State. And whoever must pay the tax in place of his supplier, that's called reverse charge.
 > 4 C: "COMPULSORY, s. 24: INTER-STATE suppliers · REVERSE CHARGE payers · INPUT SERVICE DISTRIBUTOR"
 
-N022 · He has thirty days for it, from the day when he has to. Only a trader who comes for a fair, for two weeks, has to do it before, five days ahead. He opens his stall on the twentieth. By when?
+N022 · Whoever has to register has thirty days for it, from the day on which it becomes his duty. Only a trader who comes for a fair, for two weeks, has to do it before, five days ahead. He opens his stall on the twentieth. By when?
 > 4 C: "apply within 30 DAYS · CASUAL trader: 5 DAYS BEFORE · stall opens on the 20th → by ?" · H: 5 s
 
 N023 · By the fifteenth.

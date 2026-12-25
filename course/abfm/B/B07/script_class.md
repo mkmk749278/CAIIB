@@ -1,6 +1,6 @@
 # B07 · "Cash, Not Profit: Before You Buy the Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 9.5 / 9 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 8.5/9.5/9/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 9.5 / 9 (r1); every point fixed
 - Syllabus: B3.1, B3.2 — Capital investment decisions; investment proposals; project cash flows.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Antaragange Mills, Kolar (Asha, Mansoor).

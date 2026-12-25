@@ -1,6 +1,6 @@
 # B11 · "What Will a Dollar Cost in Two Years?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9/9.5/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
 - Syllabus: B4.1, B4.2 — International projects: foreign direct investment; spot and forward rates; cross rates; borrowing abroad.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Charmadi Pumps, Mudigere road (Radhika, Kevin).

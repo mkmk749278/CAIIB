@@ -1,6 +1,6 @@
 # A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/9/9/9; r2 Gemini 1 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A6.1 to A6.5 — NBFCs: who regulates them, their role, registration, scale-based regulation, important points.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur, which was a finance company before it was a bank (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Savandurga Finance, Magadi (Pankaja, Shivaprasad).

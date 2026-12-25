@@ -1,6 +1,6 @@
-# C26 · "The Cooker That Never Bursts" · CLASS EDITION (r1, with cue sheet)
+# C26 · "The Cooker That Never Bursts" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C19.1–C19.5 — consumer, rights, deficiency, unfair contract and trade practice, product liability, councils, the CCPA.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Huliyappa, a tea seller, bought a pressure cooker for ₹4,000 for his stall; it burst and burnt his arm; an advertisement had said it never bursts; see `story_C.md` and `C_status.md`.

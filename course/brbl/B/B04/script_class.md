@@ -1,6 +1,6 @@
 # B04 · "Is That Really Him? The Customer behind the Customer" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: B1.11, B1.12 — PMLA: verification of the identity of clients; maintenance of identity records.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Yusuf (compliance, he); see `story_B.md`. Case: Mulki Merchants Bank, Mulki (Yamuna, Ronald).

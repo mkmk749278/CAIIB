@@ -1,6 +1,6 @@
 # A02b · "Bank notes, the reserves behind them, and the cash every bank must keep" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, mended by Claude · fresh blind listens: r2 7/8/9/8.5, r3 9/9/9.5/9, last point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/9/9/9; r2 Gemini 4 7/8/9/8.5; r3 Gemini 3 9/9/9.5/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r2 7/8/9/8.5, r3 9/9/9.5/9, last point fixed
 - Syllabus: A1.3 — RBI Act, 1934 (ss. 2(aiv), 22, 22A, 23–29, 31, 33–34, 37–39, 42(1), 42(1A), 42(2), 42(3), 42(6), Second Schedule).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`).

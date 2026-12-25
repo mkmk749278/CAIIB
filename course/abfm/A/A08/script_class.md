@@ -1,6 +1,6 @@
 # A08 · "Who Does What: Organising, Departments, Authority and Span" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: second listen 7 / 9 / 9 / 9 (one formula line, said right now)
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8/8.5; r2 Gemini 2 7/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 7 / 9 / 9 / 9 (one formula line, said right now)
 - Syllabus: A3.1 to A3.5 — Organising: meaning, importance, stages, departmentation, principles.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and the bank van (Basavaraj, Shilpa); see `story_A.md`. Case: Malaprabha Commercial Bank, Gokak (Rukmini, Arvind, Zubeda).

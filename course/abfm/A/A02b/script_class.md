@@ -1,6 +1,6 @@
 # CAIIB ABFM — Class A02b
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 / 9 (r5), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/6.5/8.5/7.5; r2 Gemini 5 7/7.5/8.5/8; r3 Gemini 4 7/7/7/7.5; r4 Gemini 4 7/7/8.5/8; r5 Gemini 3 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 / 9 (r5), their points mended
 
 # Title: The third boss looks out of the window
 
