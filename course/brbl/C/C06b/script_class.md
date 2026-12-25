@@ -1,6 +1,6 @@
-# C06b · "Glue, Not a Padlock" · CLASS EDITION (r1, with cue sheet)
+# C06b · "Glue, Not a Padlock" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C6.1, C6.2, C6.4 (first half) — possession, District Magistrate, sale, redemption, order of payment.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -252,5 +252,5 @@ N072 · If you pass a wall with an old possession notice on it, stop and read it
 N073 · Shivappa smooths the sheet with his sleeve. Down there it's crooked, he says. Imran peels off the corner and glues it once more. Then they both drink water from the same tap.
 > 10 S: an iron gate with a notice, a water tap
 
-N074 · At home a letter's waiting for Imran, no, not for him, for the bank. In it Shivappa asks how one complains against glue.
+N074 · Back at the branch a letter's waiting for Imran, no, not for him, for the bank. In it Shivappa asks how one complains against glue.
 > 10 C: "Next time: the borrower goes to the tribunal"

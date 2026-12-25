@@ -1,0 +1,313 @@
+# D22 · "Two Crore from Strangers" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: D21.1 — prospectus: meaning, contents, kinds, red herring, shelf, minimum subscription.
+- Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
+- Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); Tengina Foods becoming public; see `story_D.md` and `D_status.md`.
+- Figures: 90 days, 3 days, 1 year, 15 days, 30 days, 5 %; share of ₹10, minimum application 50 paise. Case: Ballari solar panels ( Devi Solar Ltd ).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## Ask the whole country
+
+N001 · Two crore. Raghu stands on a chair in the yard and shouts, who'd like to have a share of Tengina? The hens run away.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
+
+N002 · Is that allowed? asks Kavya.
+> 1 S: a young man standing on a chair in a yard full of hens
+
+N003 · No, says Mr. Sadashiva. For two reasons. You're a private company. And whoever asks strangers for money has to tell them the truth first, in writing. This paper's called a prospectus.
+> 1 C: "money from the PUBLIC → first the truth in writing: PROSPECTUS"
+
+N004 · There are four kinds of it. And round it there are a few numbers, and one of them, for the red herring, was asked nearly every time.
+> 1 C: "4 KINDS · 90 DAYS · 3 DAYS · 1 YEAR"
+
+
+## Who may ask?
+
+N005 · How can a company get money for new shares? It asks everybody. It asks a few chosen ones. Or it asks those who already have some.
+> 2 C: "PUBLIC OFFER · PRIVATE PLACEMENT · RIGHTS or BONUS issue"
+
+N006 · Which one's shut for a private company?
+> 2 C: "PRIVATE company can't use ?" · H: 3 s
+
+N007 · The public offer.
+> 2 C: "✗ PUBLIC OFFER"
+
+N008 · So first Raghu turns Tengina into a public company. You know how. Special resolution, new articles.
+> 2 C: "TENGINA becomes PUBLIC first"
+
+N009 · And who watches over it now? If the shares are to be traded on the exchange, it's SEBI. For all the others the Central Government.
+> 2 C: "LISTED or going to be: SEBI · others: CENTRAL Government"
+
+N010 · And the new shares, on paper or electronic?
+> 2 C: "shares in a PUBLIC offer: paper or ELECTRONIC?" · H: 3 s
+
+N011 · Only electronic.
+> 2 C: "only DEMATERIALISED"
+
+
+## What's a prospectus?
+
+N012 · Raghu prints a poster, tasty biscuits, buy our shares now. Is that a prospectus?
+> 3 C: "a POSTER "buy our shares" → prospectus?" · H: 4 s
+
+N013 · Yes. Every paper that invites the public to take shares. A notice, a circular, an advertisement.
+> 3 C: "✓ any NOTICE, CIRCULAR, ADVERTISEMENT inviting the PUBLIC ( section 2 ( 70 ) )"
+
+N014 · What must be on it? A date, the signatures, and everything that somebody has to know before he gives you his money.
+> 3 C: "must be DATED and SIGNED, with all prescribed information ( section 26 )"
+
+N015 · A copy goes to the Registrar first. When, before it's published, or after?
+> 3 C: "copy to the REGISTRAR: before or after it's published?" · H: 3 s
+
+N016 · Before, or on the same day.
+> 3 C: "on or BEFORE publication"
+
+N017 · And from then on it doesn't keep for ever, like milk. For how many days may you still bring it out?
+> 3 C: "must be issued within ? days of giving it to the REGISTRAR" · H: 4 s
+
+N018 · Ninety.
+> 3 C: "90 DAYS"
+
+N019 · A soil expert writes in it, the ground's excellent. He's Raghu's partner in the company. May his report go in?
+> 3 C: "an EXPERT's report: he has an interest in the company → allowed?" · H: 4 s
+
+N020 · No. The expert has to be independent, and agree in writing.
+> 3 C: "✗ must be INDEPENDENT + written CONSENT"
+
+N021 · And if you've promised, I'll build a biscuit factory with it, and then you want a hotel? You need a special resolution, two newspapers, and whoever doesn't like it has to be able to get out.
+> 3 C: "change the PROMISED use: SPECIAL RESOLUTION + 2 NEWSPAPERS ( 1 English, 1 local ) + EXIT for those against it"
+
+N022 · May he use the money meanwhile to play with shares of other listed companies?
+> 3 C: "use the money to TRADE in other listed shares → ?" · H: 3 s
+
+N023 · No.
+> 3 C: "✗"
+
+
+## The red herring
+
+N024 · Now the most asked one. Raghu doesn't know yet at what price people will buy. Ninety rupees, a hundred? So he brings out a prospectus with something missing. What?
+> 4 C: "RED HERRING PROSPECTUS: what's MISSING in it?" · H: 5 s
+
+N025 · The price, or the number of the shares.
+> 4 C: "full details of PRICE or QUANTITY ( section 32 )"
+
+N026 · Why's it called that? On its first page there's a warning printed in red.
+> 4 C: "name: the warning on its cover was printed in RED"
+
+N027 · People then bid, between ninety and a hundred, and so he finds out the price. That's called book building.
+> 4 C: "people BID in a price band = BOOK BUILDING"
+
+N028 · And how many days before the opening does it have to be with the Registrar? A key in one paper said thirty. That's wrong.
+> 4 C: "RED HERRING filed with the REGISTRAR at least ? days before the offer OPENS" · H: 4 s
+
+N029 · Three.
+> 4 C: "3 DAYS"
+
+N030 · Is he bound by it as he'd be by a full one?
+> 4 C: "same OBLIGATIONS as a full prospectus?" · H: 3 s
+
+N031 · Just as much.
+> 4 C: "✓ the SAME"
+
+N032 · And if something's different in the end, it has to be marked in the final one. When everything's closed, the final one goes to two places.
+> 4 C: "differences HIGHLIGHTED in the final one · final → REGISTRAR and ?" · H: 3 s
+
+N033 · The Registrar and SEBI.
+> 4 C: "SEBI"
+
+N034 · Four statements. The price is missing. It's filed three days before. It binds like a full one. It's filed after the offer has closed. Which one's wrong?
+> 4 C: "1. price missing · 2. filed 3 days before · 3. binds like a full one · 4. filed after closing → wrong = ?" · H: 7 s
+
+N035 · The fourth.
+> 4 C: "4"
+
+
+## One on the shelf
+
+N036 · A big finance company brings out bonds four times a year. Does it have to write everything new each time?
+> 5 C: "4 offers a YEAR → 4 full prospectuses?" · H: 3 s
+
+N037 · No. It puts one on the shelf.
+> 5 C: "✗ SHELF PROSPECTUS ( section 31 )"
+
+N038 · For how long does this one count?
+> 5 C: "SHELF prospectus valid for ?" · H: 3 s
+
+N039 · For one year at the most.
+> 5 C: "up to 1 YEAR"
+
+N040 · Since when? Since it was filed, or since the first offer opened?
+> 5 C: "counted from FILING or from the opening of the FIRST offer?" · H: 4 s
+
+N041 · Since the first offer opened.
+> 5 C: "opening of the FIRST offer"
+
+N042 · And before the second offer it only tells what's new. New debts, new charges. That small paper has a name.
+> 5 C: "before each NEXT offer, what's new = ?" · H: 4 s
+
+N043 · Information memorandum.
+> 5 C: "INFORMATION MEMORANDUM"
+
+N044 · Somebody's applied already, and reads that, and doesn't want to any more. In how many days does he get his money back?
+> 5 C: "applicant WITHDRAWS on the news → refund in ? days" · H: 4 s
+
+N045 · Fifteen.
+> 5 C: "15 DAYS"
+
+
+## Two more
+
+N046 · On the application form nobody wants to read four hundred pages. There a short one goes along with it.
+> 6 C: "short form with every APPLICATION = ? prospectus" · H: 4 s
+
+N047 · Abridged prospectus.
+> 6 C: "ABRIDGED PROSPECTUS ( section 33 )"
+
+N048 · And now a clever man. He doesn't offer the shares to the public. He gives them all to a merchant, and he sells them on to the public. Is the paper of the merchant a prospectus?
+> 6 C: "shares given to a MERCHANT, who offers them to the PUBLIC → his paper = ?" · H: 5 s
+
+N049 · Yes. It's deemed to be one.
+> 6 C: "✓ DEEMED PROSPECTUS ( section 25 )"
+
+N050 · It's taken to be so if he offers them within six months, or before the company's got its whole money.
+> 6 C: "if offered within 6 MONTHS of allotment, or before the company is fully PAID"
+
+N051 · Price missing. For a whole year. Short, with the form. Through a middleman. Say the four names.
+> 6 C: "PRICE missing = ? · for a YEAR = ? · SHORT = ? · through a MIDDLEMAN = ?" · H: 9 s
+
+N052 · Red herring, shelf, abridged, deemed.
+> 6 C: "RED HERRING · SHELF · ABRIDGED · DEEMED"
+
+
+## Not enough came
+
+N053 · He's written in it, I need at least a crore and a half, otherwise it doesn't work. That's the minimum subscription. Only ninety lakh come. May he keep them?
+> 7 C: "MINIMUM SUBSCRIPTION ₹1.5 CRORE, only ₹90 LAKH came → may he keep it?" · H: 4 s
+
+N054 · No. Everything goes back.
+> 7 C: "✗ no ALLOTMENT, all REFUNDED ( section 39 )"
+
+N055 · How long does he have to reach it?
+> 7 C: "must be reached within ? days" · H: 3 s
+
+N056 · Thirty days.
+> 7 C: "30 DAYS of issue"
+
+N057 · And how much does somebody have to pay with his application, at least?
+> 7 C: "APPLICATION money at least ? % of the share's face value" · H: 4 s
+
+N058 · Five per cent.
+> 7 C: "5 %, or more if SEBI says"
+
+N059 · A share of ten rupees. How much is that?
+> 7 B: "10 × 5 % = ?" · H: 6 s
+
+N060 · Fifty paise.
+> 7 B: "₹0.50"
+
+N061 · And where does all this money lie in the meantime? In Raghu's current account?
+> 7 C: "APPLICATION money kept in ?" · H: 4 s
+
+N062 · In a separate account, with a scheduled bank. That's where you come in.
+> 7 C: "SEPARATE account in a SCHEDULED BANK ( section 40 )"
+
+N063 · And before all of it he has to ask a stock exchange whether it'll let him in.
+> 7 C: "BEFORE the offer: apply to a STOCK EXCHANGE, name it in the prospectus"
+
+N064 · Then he gives out the shares, and he tells the Registrar how many.
+> 7 C: "after it: RETURN OF ALLOTMENT to the REGISTRAR"
+
+
+## Sun for everybody
+
+N065 · A case, five marks. In Ballari there's a public company, Devi Solar. It wants fifty crore from the public.
+> 8 C: "BALLARI: DEVI SOLAR LTD., PUBLIC, wants ₹50 CRORE from the public"
+
+N066 · One. It doesn't know its price yet. Which prospectus?
+> 8 C: "Q1. = ?" · H: 3 s
+
+N067 · Red herring.
+> 8 C: "RED HERRING"
+
+N068 · Two. The offer opens on the tenth of June. By when must it be filed?
+> 8 C: "Q2. at the latest ?" · H: 5 s
+
+N069 · By the seventh.
+> 8 C: "7 JUNE"
+
+N070 · Three. The prospectus went to the Registrar on the first of January. In May it's published.
+> 8 C: "Q3. valid?" · H: 4 s
+
+N071 · No. More than ninety days.
+> 8 C: "✗ beyond 90 DAYS"
+
+N072 · Four. The minimum's forty crore, and thirty-eight come in.
+> 8 C: "Q4. = ?" · H: 4 s
+
+N073 · All of it back.
+> 8 C: "REFUND"
+
+N074 · Five. Next year it wants to offer bonds five times.
+> 8 C: "Q5. use a ?" · H: 3 s
+
+N075 · Shelf prospectus.
+> 8 C: "SHELF"
+
+
+## The quick round
+
+N076 · Six short ones. One. Red herring, how many days before?
+> 9 C: "Q1. = ?" · H: 3 s
+
+N077 · Three.
+> 9 C: "3"
+
+N078 · Two. Shelf, how long?
+> 9 C: "Q2. = ?" · H: 3 s
+
+N079 · One year.
+> 9 C: "1 YEAR"
+
+N080 · Three. How many days after filing may a prospectus still be issued?
+> 9 C: "Q3. = ?" · H: 3 s
+
+N081 · Ninety.
+> 9 C: "90"
+
+N082 · Four. Application money at least?
+> 9 C: "Q4. = ?" · H: 3 s
+
+N083 · Five per cent.
+> 9 C: "5 %"
+
+N084 · Five. May a private company issue a prospectus to the public?
+> 9 C: "Q5. = ?" · H: 3 s
+
+N085 · No.
+> 9 C: "✗"
+
+N086 · Six. Which prospectus helps to find the price?
+> 9 C: "Q6. = ?" · H: 4 s
+
+N087 · The red herring.
+> 9 C: "RED HERRING"
+
+
+## Down from the chair
+
+N088 · Raghu gets down from the chair, and the hens come back. A prospectus, then. Tell me the four kinds, and the numbers three, ninety, fifteen, thirty and five.
+> 10 C: "4 KINDS? · 3 / 90 / 15 / 30 / 5 = ?" · H: 22 s
+
+N089 · Red herring without the price, shelf for a year, abridged with the form, deemed through a middleman. And three days, ninety days. Fifteen for the refund, thirty for the minimum, and five per cent.
+> 10 M: "PROSPECTUS ( 2 ( 70 ) ): any invitation to the PUBLIC · dated, signed ( 26 ) · issued within 90 days of filing · expert independent | RED HERRING ( 32 ): price or quantity missing · 3 days before · book building · same obligations | SHELF ( 31 ): 1 year from first offer · information memorandum · refund 15 days | ABRIDGED ( 33 ) with form · DEEMED ( 25 ) | MONEY: minimum subscription in 30 days or refund ( 39 ) · 5 % application · separate bank account ( 40 )"
+
+N090 · Look up a company that's just offering its shares. Which kind of prospectus is it, and on which day does it open?
+> 10 C: "Your task: 1 offer in the news → which KIND? opens when?"
+
+N091 · Raghu writes his first sentence. Already now we sell in all of India. Nagaveni reads over his shoulder. But that isn't true yet. Oh, says Raghu, but soon it will be.
+> 10 C: "Next time: a FALSE sentence in the prospectus: who PAYS?"

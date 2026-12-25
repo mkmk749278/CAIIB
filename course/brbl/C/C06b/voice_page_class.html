@@ -1,0 +1,150 @@
+<title>C06b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C06b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C06b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The smell of glue + Four doors + If there are several banks + What this paper does + The last evening + Going once, going twice + Three glasses + Case: Surpur Rock Bank + Six bids + From the gate to the glass (N001–N074)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N074", "text": "The brush is too big for the pot. Imran stands at the gate of Krishna Rice Mills and glues a sheet of paper on the iron. Shivappa has unlocked the gate for him himself. He holds the lower corner, so that it doesn't roll up. Is the mill now closed? No. Behind the gate the machines are still running. Today you'll see what this paper does. What comes after it, how one sells, and in which order the money's handed out. That last thing alone was asked seven times. First tell me one thing from last time. How many days did we have to wait before Imran could go with the glue? Sixty. Now the bank has four doors, and it may choose one or several. The first is what he's doing here, taking possession. The second, it takes over the management of the business. The third, it puts a manager over the property. And the fourth has to do with that customer who's owed Shivappa money for eleven months. What can the bank tell him? Pay us, not him. And if he pays the bank, does he still owe Shivappa something for it? No. For that part he's free. And must the bank go through these four doors first, before it turns to the brother who guaranteed? Or can it knock on his door on the same day? On the same day. It doesn't have to use up the mill first. Kumaradhara Bank is alone here. But often there are three or four banks in one loan. They don't all have to agree to such a step. Sixty per cent is enough, by value of the money. In old books it's seventy-five. Suppose four banks have lent four crore together. Two of them agree, with two crore sixty. Is that enough? Sixty-five per cent. It's enough. Back to the gate. This is symbolic possession. Three things belong to it. The sheet goes to Shivappa in his hand. A second goes on the gate. And the third? In two newspapers, one in the local language, here Kannada. And at the latest within seven days. This was asked about a godown. The bank took the godown on the third of June. The newspaper has it on the twelfth. In time? No. The tenth was the last day. And if it wasn't Shivappa standing there, but a locked gate and two dogs? May Imran climb over it? No. He goes to a magistrate. In a big city it's the Chief Metropolitan Magistrate. And elsewhere, like in Raichur? The District Magistrate. The bank brings him an affidavit with nine points. That the debt is real, that the notice was sent, that it answered the objection. Is he a judge now, who decides who's right? No. He only helps to get in. He has thirty days for that. If he can't, he writes down why, and then he has a little longer. But in all, not more than sixty. And if he lets eighty days go by, without a word? Then he's late, by the law. And Imran may go and remind him. The magistrate can send an officer below him, and he can use force, with the police. Suppose he can't pay, and the bank wants to sell. Shivappa asks quietly, until when can I still save it? Once it was like this, up to the day of the auction. And today? Up to before which day? Before the day on which the sale notice is published. On the morning of the auction it's too late. And how much must he bring? Only the instalments that are overdue? No. Everything that he owes, with all costs. So the notice comes out. For the first auction of a building, there must be thirty days in between. And if nobody came, for the second it's only fifteen. The bank printed the first notice on the first of August. May the first auction be on the twentieth? No. Only from the thirty-first of August on. Suppose a woman from Sindhanur bids the highest, four crore ninety lakh. She has to pay a part at once, or on the next working day at the latest. How much? A quarter. That's? One crore twenty-two and a half lakh. And the rest within fifteen days, after the sale's been confirmed. In writing it can be made longer, but not beyond three months. And if she doesn't pay? What happens to her quarter? It's gone. Forfeited. And if she pays, she's the owner. Even though Shivappa has signed nothing? Yes. As if he'd sold it himself. And if nobody bids enough, may the bank buy the mill itself? Not at the first auction. At a later one, yes. The price is taken off the debt. But a bank isn't a rice miller. Within seven years it must get rid of the mill. That's in the Banking Regulation Act, section nine. So why doesn't it simply keep it, if the mill earns well? Because a bank may only do banking. Milling rice isn't on its list. Now the money. Savitri puts three glasses in a row on the table. She pours from left to right, and only when one's full does the next one get something. The bank, Shivappa, the costs. In which order? First the costs, then the bank, then what's left goes to the one it belongs to. So the costs come before the bank, that's the trap. With numbers. The mill fetches four crore ninety. The costs were ten lakh. The bank gets four crore forty, with interest. How much is left in the third glass? Forty lakh. And they belong to Shivappa, not to the bank. Now it only fetches four crore twenty. First ten lakh of costs again. How much does the bank get, and how much is missing? It gets four crore ten. Thirty lakh are missing. May it now simply take his car for that, which was never a security? No. For the rest it has to go to the tribunal. Many call this order a waterfall. The big waterfall, with many steps, is in the insolvency law. If the company is in liquidation, then that one counts, and there the workers are looked after as well. Five marks from Surpur. Mehboob has a stone-cutting yard. He owes Surpur Rock Bank one crore fifty lakh, all in all. The sixty days are over. On the third of March the officer glues the possession notice to the door. It's in the newspapers on the fourteenth. On the first of April the sale notice is published. On the tenth of April Mehboob arrives with the whole sum. Question one. Was the newspaper in time? No. By the tenth of March, it should have been in. Question two. On the tenth of April, does he still have the right to save his yard? No. It ended with the notice. Question three. The yard is sold for one crore seventy. What must the buyer pay at once? Forty-two and a half lakh. Question four. The costs are five lakh. What's left for Mehboob? Fifteen lakh. Question five. At what auction may the bank itself bid? At a later one, if the first one failed. Six bids are called out. Raise your hand and answer. One. Several banks, how many per cent must agree? Sixty. Two. The District Magistrate has how long at the very most? Sixty days. Three. First sale of a building, how many days' notice? Thirty. Four. Out of the auction money, what's paid first? The costs. Five. The bank bought the yard itself. In how many years must it sell it? Seven. Six. The buyer doesn't pay the rest. What does she lose? Her twenty-five per cent. Walk it once from the gate to the last glass. The paper, the magistrate, the last evening, the auction, the three glasses. What's the rule at each stop? On the gate, and within seven days in two newspapers. The magistrate has thirty days, sixty at most. He can save it before the sale notice is published. Thirty days to the auction, a quarter at once, the rest in fifteen days. And then costs, bank, and the rest to him. If you pass a wall with an old possession notice on it, stop and read it. You'll find every rule from today in it. Shivappa smooths the sheet with his sleeve. Down there it's crooked, he says. Imran peels off the corner and glues it once more. Then they both drink water from the same tap. Back at the branch a letter's waiting for Imran, no, not for him, for the bank. In it Shivappa asks how one complains against glue."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
