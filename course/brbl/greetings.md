@@ -73,3 +73,6 @@
 | B12 | Winnings from the lottery. Money from horse races. Forbidden magazines. Nikhil reads… | And this morning somebody rang him up from the Enforcement Directorate. | Padubidri Beach Bank, Padubidri (Shalet, Rohan) |
 | C06b | The brush is too big for the pot. Imran stands at the… | In it Shivappa asks how one complains against glue. | Koppal is used; Surpur Rock Bank (Mehboob, Neelavva): dues ₹1.50 crore, costs 5 lakh, price 1.70 → residue 15 lakh; 25 % = 42.50 lakh |
 | C07b | On page two there are two newspaper cuttings, glued side by side.… | Especially the sad ones. | Hattigudur Cotton Bank (Basamma, Noorjahan): claim 90, fixed 80 lakh → 40 / 20 lakh; order received 6 May + 30 = 5 June |
+| C08b | He has it with him, in a plastic sleeve. The certificate of… | Only one of them hurts. | Anegundi Stone Bank (Neelakantha, Rehana): fund 290 < 300; cancellation told 3 March → 2 April |
+| C09 | The napkin is still lying there. Twenty-two per cent of the debt,… | Imran sits down. | Mundgod Lamp Bank (Dorji, Sangeetha): payment ₹4 crore after the sale; receipts 50 crore, holder 30 = 60 % < 75 % |
+| C15b | Eight lakh rupees. Shivappa's written it out neatly, with a stamp under… | But the lift costs something. | Jalahalli Granite Bank (Lakshmana): admitted 60 of 85 lakh; set-off 5 → 80; sale 72 − 4 = 68 → short 12 |

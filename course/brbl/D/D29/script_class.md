@@ -1,0 +1,307 @@
+# D29 · "Two Acres from Rangappa" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: D24.1, D24.2 — Transfer of Property Act, 1882: sale of immovable property; mortgage, registration, redemption.
+- Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
+- Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); the seller Rangappa (he); see `story_D.md` and `D_status.md`.
+- Figures: land ₹12 lakh, 8 paid, 4 owed; registration from ₹100; mortgage 2 witnesses; redemption. Case: Chikkaballapur vineyard ( Pushpa, Aslam ).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## Under the old tamarind
+
+N001 · Twelve lakh, says old Rangappa. He's sitting under the tamarind that stands on the border. And I've got eight, says Nagaveni.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
+
+N002 · They've been neighbours for forty years. They shake hands on it. Now it's yours, says he.
+> 1 S: two old neighbours shaking hands under a tamarind tree beside a field
+
+N003 · Is it hers? With a sack of copra a handshake was enough. With land? Today you'll see how land changes its owner. And how it becomes a security, without anybody carrying it to the bank.
+> 1 C: "LAND: is a HANDSHAKE enough? · then: MORTGAGE"
+
+
+## What can't be moved
+
+N004 · First, what's land by this law? Everything that can't be moved. The field, the house on it. But three things that stand on the land are left out.
+> 2 C: "TRANSFER OF PROPERTY ACT, 1882 · IMMOVABLE property does NOT include: 3 things"
+
+N005 · The timber that stands there to be cut. The crop. The grass.
+> 2 C: "✗ STANDING TIMBER · ✗ GROWING CROPS · ✗ GRASS"
+
+N006 · The tamarind, that gives fruit every year, and stays?
+> 2 C: "the TAMARIND, kept for its FRUIT → immovable?" · H: 4 s
+
+N007 · Yes, it's a part of the land.
+> 2 C: "✓ not standing timber"
+
+N008 · In which other Act did you meet grass and crops, and there as what?
+> 2 C: "GRASS, CROPS in the SALE OF GOODS ACT = ?" · H: 4 s
+
+N009 · As goods. It fits together.
+> 2 C: "GOODS"
+
+
+## Bought and not yet hers
+
+N010 · A sale means, the ownership goes over for a price. Paid, promised, or half and half. So can it be a sale, if she only pays eight now?
+> 3 C: "SALE ( section 54 ): OWNERSHIP for a PRICE, paid or PROMISED · pays 8 of 12 now → sale?" · H: 4 s
+
+N011 · Yes.
+> 3 C: "✓ part paid, part promised"
+
+N012 · And the handshake? Land from what value on needs a registered paper?
+> 3 C: "LAND worth ₹ ? or more → only by REGISTERED instrument" · H: 4 s
+
+N013 · A hundred rupees. So practically always.
+> 3 C: "₹100"
+
+N014 · And a paper on which it says, I'll sell you the land in June. Is she the owner then?
+> 3 C: "a CONTRACT to sell in June → any right in the LAND?" · H: 4 s
+
+N015 · No. It's only a promise. It creates no right in the land itself.
+> 3 C: "✗ no interest, no charge by itself"
+
+N016 · So under the tamarind nothing happened yet, before the law.
+> 3 C: "handshake = ✗ no sale of land"
+
+
+## What the two owe each other
+
+N017 · Rangappa knows that every July the brook runs over the lower acre. Does he have to say it?
+> 4 C: "seller knows the FIELD FLOODS every July → must say it?" · H: 4 s
+
+N018 · Yes, if she can't easily see it for herself.
+> 4 C: "✓ must DISCLOSE hidden faults in the land or TITLE"
+
+N019 · And he shows her all the papers, answers her questions, and pays the taxes up to the day of the sale.
+> 4 C: "also: shows TITLE DEEDS · answers questions · pays TAXES up to the sale"
+
+N020 · And the other way round. She knows that a road's going to be built there, and he doesn't. Because of it the land will be worth double. But that's not about his title. If she knew that he owned more than he thinks?
+> 4 C: "buyer knows the seller's RIGHT is larger than he thinks → must say it?" · H: 5 s
+
+N021 · That she must say.
+> 4 C: "✓ must DISCLOSE"
+
+N022 · Now to the money. The paper's registered, and she still owes four lakh. The land's hers. What has Rangappa got in his hand?
+> 4 C: "land passed, ₹4 LAKH unpaid → seller has ?" · H: 4 s
+
+N023 · A charge on the land. The law gives it to him by itself.
+> 4 C: "a CHARGE on the land for the unpaid price"
+
+N024 · And the other way round. She's paid eight in advance, and he won't hand over.
+> 4 C: "paid in ADVANCE, seller won't deliver → buyer has ?" · H: 4 s
+
+N025 · She's got one, too.
+> 4 C: "a CHARGE on the land for what she PAID"
+
+N026 · He keeps half of his land. Who keeps the old deed, for all of it?
+> 4 C: "seller keeps PART of the land → who keeps the DEEDS?" · H: 4 s
+
+N027 · He does. She may see them.
+> 4 C: "the SELLER"
+
+N028 · And if he sells it all in three pieces, to three people?
+> 4 C: "sold in 3 lots → deeds go to ?" · H: 3 s
+
+N029 · To the one who buys the most valuable piece.
+> 4 C: "buyer of the lot of GREATEST VALUE"
+
+
+## Four lakh from the bank
+
+N030 · And now she comes to you, Priyanka, for the missing four lakh. As a security she offers her old grove. She'd still live there, and pick her coconuts. What are you getting then, if you don't get the land?
+> 5 C: "loan ₹4 LAKH against her GROVE, she stays there → bank gets ?" · H: 4 s
+
+N031 · A right in it. An interest. That's the whole trick.
+> 5 C: "an INTEREST in the land"
+
+N032 · Mortgage is, somebody passes over an interest in a certain piece of immovable property, so that a loan's secured.
+> 5 C: "MORTGAGE ( section 58 ( a ) ): TRANSFER of an INTEREST in SPECIFIC IMMOVABLE property to secure a LOAN or debt"
+
+N033 · Specific. She writes, I pledge you all my land wherever it is. Is that enough?
+> 5 C: ""all my land, wherever it is" → mortgage?" · H: 4 s
+
+N034 · No. It has to be a certain one.
+> 5 C: "✗ must be SPECIFIC"
+
+N035 · Also for a loan that's only coming? For an old debt?
+> 5 C: "for a FUTURE loan? an OLD debt?" · H: 3 s
+
+N036 · For both.
+> 5 C: "✓ both"
+
+N037 · Whoever gives is the mortgagor. Whoever receives, the mortgagee.
+> 5 C: "gives = MORTGAGOR · receives = MORTGAGEE → Nagaveni = ? · bank = ?" · H: 5 s
+
+N038 · Mortgagor, mortgagee.
+> 5 C: "MORTGAGOR · MORTGAGEE"
+
+N039 · With gold it was a pledge, with a van hypothecation. With land?
+> 5 C: "GOLD = ? · VAN = ? · LAND = ?" · H: 5 s
+
+N040 · Pledge, hypothecation, mortgage.
+> 5 C: "PLEDGE · HYPOTHECATION · MORTGAGE"
+
+
+## The paper for it
+
+N041 · From a hundred rupees on, what does it need? You know the first thing. And how many witnesses?
+> 6 C: "MORTGAGE from ₹100: registered, signed by MORTGAGOR, + ? WITNESSES" · H: 4 s
+
+N042 · At least two.
+> 6 C: "2 ( section 59 )"
+
+N043 · And one single kind needs no registration at all. The one where only the title deeds are laid down. You'll see that in the class after the next one.
+> 6 C: "exception: DEPOSIT OF TITLE DEEDS → no registration"
+
+N044 · Do the two witnesses have to be there at the same time?
+> 6 C: "both WITNESSES present at the SAME time?" · H: 3 s
+
+N045 · No. Each of them must've seen her sign, or heard from her that it's her signature.
+> 6 C: "✗ each saw the signing, or she acknowledged it"
+
+N046 · And if you could've known something and didn't want to look? It counts as known.
+> 6 C: "could've known, didn't LOOK → NOTICE all the same ( section 3 )"
+
+
+## Once a mortgage
+
+N047 · Five years later she's paid back everything. She says, now give me my papers. What's this right called?
+> 7 C: "all PAID → gets back deeds and land = right of ?" · H: 4 s
+
+N048 · Redemption.
+> 7 C: "REDEMPTION ( section 60 )"
+
+N049 · Your loan paper has a small sentence at the bottom. If she's one day late, the grove belongs to the bank for ever. Is this sentence worth anything?
+> 7 C: ""one day LATE, the grove is ours for ever" → valid?" · H: 5 s
+
+N050 · Nothing. You can't put a chain on this right. That's called a clog.
+> 7 C: "✗ a CLOG on REDEMPTION is VOID"
+
+N051 · There's an old saying for it. Once a mortgage, always a mortgage.
+> 7 C: "ONCE A MORTGAGE, ALWAYS A MORTGAGE"
+
+N052 · A man's paid off his housing loan of twelve lakh. By which right does he ask for his deeds back?
+> 7 C: "housing loan ₹12 LAKH repaid, wants his DEEDS → by which right?" · H: 3 s
+
+N053 · Redemption.
+> 7 C: "RIGHT OF REDEMPTION"
+
+N054 · She has two mortgages with you, on the grove and on the shop. May she fetch one of them alone?
+> 7 C: "2 mortgages, same bank → redeem ONE alone?" · H: 4 s
+
+N055 · Yes, unless something else was agreed.
+> 7 C: "✓ separately or together ( section 61 )"
+
+N056 · A wrong option says, section sixty-one abolishes mortgages. You know better now.
+> 7 C: "✗ "section 61 abolishes mortgages""
+
+N057 · And if three brothers own the land together? May one of them fetch out only his third?
+> 7 C: "co-owner redeems only HIS share → allowed?" · H: 4 s
+
+N058 · No.
+> 7 C: "✗ all or nothing"
+
+N059 · May she look at her deeds in the meantime, and copy them?
+> 7 C: "see and COPY the deeds during the loan?" · H: 3 s
+
+N060 · She may, at her own cost.
+> 7 C: "✓ at her COST"
+
+N061 · And may a neighbour ask by the Right to Information, show me Nagaveni's mortgage papers?
+> 7 C: "neighbour asks under RTI for her MORTGAGE file → bank gives it?" · H: 4 s
+
+N062 · No. You hold them in trust for her.
+> 7 C: "✗ held in TRUST for the customer"
+
+
+## A vineyard in Chikkaballapur
+
+N063 · A case, five marks. In Chikkaballapur, Pushpa buys a vineyard from Aslam for thirty lakh. Twenty are paid.
+> 8 C: "CHIKKABALLAPUR: PUSHPA buys ASLAM's VINEYARD, ₹30 LAKH, ₹20 LAKH paid"
+
+N064 · One. They only have a signed paper, not registered. Is she the owner?
+> 8 C: "Q1. = ?" · H: 4 s
+
+N065 · No.
+> 8 C: "✗ REGISTERED only"
+
+N066 · Two. Now it's registered. What does Aslam have for the ten?
+> 8 C: "Q2. = ?" · H: 4 s
+
+N067 · A charge.
+> 8 C: "a CHARGE"
+
+N068 · Three. She takes a loan on it. What does the bank get?
+> 8 C: "Q3. = ?" · H: 4 s
+
+N069 · An interest in it.
+> 8 C: "an INTEREST"
+
+N070 · Four. How many witnesses on the mortgage deed?
+> 8 C: "Q4. = ?" · H: 3 s
+
+N071 · Two.
+> 8 C: "2"
+
+N072 · Five. In the deed it says, never to be redeemed.
+> 8 C: "Q5. = ?" · H: 4 s
+
+N073 · Void.
+> 8 C: "VOID clog"
+
+
+## The quick round
+
+N074 · Six short ones. One. Which section defines a mortgage?
+> 9 C: "Q1. = ?" · H: 3 s
+
+N075 · Fifty-eight, a.
+> 9 C: "58 ( a )"
+
+N076 · Two. Which section's the right of redemption?
+> 9 C: "Q2. = ?" · H: 3 s
+
+N077 · Sixty.
+> 9 C: "60"
+
+N078 · Three. From how many rupees on must a sale of land be registered?
+> 9 C: "Q3. = ?" · H: 3 s
+
+N079 · A hundred.
+> 9 C: "₹100"
+
+N080 · Four. Are growing crops immovable property?
+> 9 C: "Q4. = ?" · H: 3 s
+
+N081 · No.
+> 9 C: "✗"
+
+N082 · Five. A contract to sell. Does it give a right in the land?
+> 9 C: "Q5. = ?" · H: 3 s
+
+N083 · No.
+> 9 C: "✗"
+
+N084 · Six. The year of the Act?
+> 9 C: "Q6. = ?" · H: 3 s
+
+N085 · Eighteen eighty-two.
+> 9 C: "1882"
+
+
+## The registered paper
+
+N086 · On Monday they sit side by side in the registrar's office, and Rangappa puts his thumb on it. Now it's hers. Tell me how land changes its owner, what a mortgage is, and the right that nobody can take from her.
+> 10 C: "SALE of land: how? · MORTGAGE = ? · paper + witnesses? · REDEMPTION?" · H: 22 s
+
+N087 · By a registered paper, from a hundred rupees on. A mortgage passes over an interest in a certain piece of land, for a loan. Two witnesses. And when it's paid it comes back, whatever's written there.
+> 10 M: "IMMOVABLE: ✗ timber, crops, grass | SALE ( 54 ): registered from ₹100 · contract gives no right · unpaid seller, prepaid buyer have a CHARGE | MORTGAGE ( 58a ): interest in specific land for a loan · registered + 2 witnesses ( 59 ) except title deeds | REDEMPTION ( 60 ): can't be clogged · once a mortgage, always a mortgage · one by one ( 61 )"
+
+N088 · Who's got the deeds of the house you're living in at the moment? You, or a bank?
+> 10 C: "Your task: the DEEDS of your house → where? any MORTGAGE?"
+
+N089 · A week later Priyanka's colleague lays a paper on the desk. This grove, he says, isn't it already mortgaged? To the co-operative bank in Tiptur? Priyanka feels herself getting hot.
+> 10 C: "Next time: TWO lenders on ONE piece of land: who's FIRST?"
