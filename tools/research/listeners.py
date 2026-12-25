@@ -6,11 +6,14 @@ from the saved report (lock_class.score). Found on 25 Dec 2026: the pool had giv
   listeners.py audit abfm brbl        every written class, sorted into groups (a listen without a note counts as unknown, not as good)
   listeners.py audit abfm --ids       the class ids of each group on one line
 """
-import collections, glob, json, re, sys
+import collections, datetime, glob, json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(R / 'tools/research'))
 import lock_class  # noqa: E402
+
+def secs(a, b):
+    f = lambda x: datetime.datetime.fromisoformat(x[:19]); return (f(b) - f(a)).total_seconds()
 
 def notes():
     """{'BRBL_LISTEN_C29': [(round, gemini)]} from the Drive folders."""
@@ -20,9 +23,12 @@ def notes():
     out = {}
     for d, L in ev.items():
         g = '?'; o = []
-        for _, n in sorted(L):
-            if m := re.match(r'working_G(\d)', n): g = m[1]
-            elif m := re.match(r'from_gemini_\w+?_(r\d+)(?:\.|_|$)', n): o.append((m[1], g)); g = '?'
+        last = ''  # an answer without a note before it: the note may come within three minutes after it (BRBL A15 r2, 25 Dec 2026)
+        for when, n in sorted(L):
+            if m := re.match(r'working_G(\d)', n):
+                if o and o[-1][1] == '?' and secs(last, when) < 180: o[-1] = (o[-1][0], m[1])
+                else: g = m[1]
+            elif m := re.match(r'from_gemini_\w+?_(r\d+)(?:\.|_|$)', n): o.append((m[1], g)); g = '?'; last = when
         out[d] = o
     return out
 
