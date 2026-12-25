@@ -7,8 +7,8 @@ from pathlib import Path
 R = Path(__file__).resolve().parents[2]; D = str(R / 'tools/drive/drive.sh')
 rc = lambda *a: subprocess.run([D, 'rclone', *a], capture_output=True, text=True, cwd=R).stdout
 def score(t):
-    o = []
-    for k in ('clarity', 'flow', r'exam', r'(?:keep\w*|likelihood)[^\n]{0,20}watching'):
+    o = []; t = re.sub(r'\(\s*1\s*[–-]\s*10\s*\)', '', t)  # 'Clarity (1–10): 9 / 10' (BRBL A19 r2)
+    for k in ('clarity', '(?:flow|pacing)', r'exam', r'(?:keep\w*|likelihood)[^\n]{0,20}watching'):
         t2 = t[t.lower().rfind('scores'):] if 'scores' in t.lower() else t
         m = re.search(r'(?i)' + k + r'[^\n\d]{0,60}?\**(\d+(?:\.\d+)?)', t2) or re.search(r'(?i)' + k + r'[^\n\d]{0,60}?(\d+(?:\.\d+)?)\s*(?:/|out)', t); o.append(m[1] if m else '?')
     return ' / '.join(o)

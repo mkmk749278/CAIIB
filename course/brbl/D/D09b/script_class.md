@@ -69,19 +69,16 @@ N016 · And if you're only paying on Friday, and only fetching it on Saturday?
 N017 · Yes, still.
 > 3 C: "✓ payment and delivery don't matter"
 
-N018 · Rule two. The table's still to be polished before you take it. When's it mine?
-> 3 C: "2. seller still has to FINISH it → passes when?" · H: 5 s
+N018 · Rule two. The table's still to be polished before you take it. It's yours when it's done, and when you've heard of it. Both. He polishes it, but tells nobody. Is it yours?
+> 3 C: "2. seller still has to FINISH it → passes when DONE + buyer has NOTICE ( section 21 ) · told nobody → ?" · H: 5 s
 
-N019 · When it's done, and you've heard of it. Both.
-> 3 C: "when DONE and the buyer has NOTICE ( section 21 )"
+N019 · Not yet. You haven't heard.
+> 3 C: "✗ NOTICE missing"
 
-N020 · Rule three. The whole heap's sold, but by weight, and the seller still has to weigh it. When does it pass?
-> 3 C: "3. seller still has to WEIGH, MEASURE or TEST for the price → ?" · H: 4 s
+N020 · Rule three. The whole heap's sold, but by weight, and the seller still has to weigh it. It's the same here. Weighed, and told.
+> 3 C: "3. seller still has to WEIGH, MEASURE or TEST for the price → when DONE + NOTICE ( section 22 )"
 
-N021 · The same. Weighed, and told.
-> 3 C: "when DONE and the buyer has NOTICE ( section 22 )"
-
-N022 · Polished on Monday, but the message only comes on Wednesday. On Tuesday there's a fire. Whose table?
+N022 · Take the table again. Polished on Monday, but the message only comes on Wednesday. On Tuesday there's a fire. Whose table?
 > 3 C: "done MONDAY · told WEDNESDAY · fire TUESDAY → whose table?" · H: 5 s
 
 N023 · Still the seller's.

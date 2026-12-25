@@ -30,13 +30,13 @@ N004 · In the book, equity stands at thirty-two crore. That is assets of fifty,
 N005 · But the book has kept the old prices. So Padmini walks through the hall and corrects it. The ground and the halls are worth six more than it says.
 > 2 C: "ADJUSTED BOOK VALUE: assets and liabilities restated to TODAY's value · + 6"
 
-N006 · Then Rohini's key fits a gate behind the factory. A piece of land by the sea, with nothing on it. Goats. It earns nothing. Does one leave it out?
+N006 · Then Rohini's key fits a gate behind the factory. A piece of land by the sea, with nothing on it. Goats. It earns nothing. Do you leave it out?
 > 2 C: "Unused land by the sea, 4 → leave out?" · H: 6 s
 
-N007 · No. One adds it, at today's market price. Four crore.
+N007 · No. You add it, at today's market price. Four crore.
 > 2 C: "SURPLUS (non-operating) ASSET: add at MARKET value · + 4"
 
-N008 · But only once. If the rent for a piece of land is already in the income sum, one may not add the land on top.
+N008 · But only once. If the rent for a piece of land is already in the income sum, you may not add the land on top.
 > 2 C: "✗ DOUBLE COUNTING"
 
 N009 · And then Padmini finds a letter in a drawer. The tax office wants two crore. Rohini is arguing with them. In the balance sheet there's nothing about it.
@@ -90,10 +90,10 @@ N022 · Or what would it cost to build exactly this one again, screw by screw? T
 N023 · For an old roaster like this, which one makes sense?
 > 4 C: "Old machine nobody would build again → ?" · H: 5 s
 
-N024 · Replacement. Reproduction one takes only for things where it has to be exactly this one. A temple door, for example.
+N024 · Replacement. You use reproduction only where it has to be an exact copy. A temple door, for example.
 > 4 C: "✓ REPLACEMENT · reproduction only if a replica is really needed"
 
-N025 · And the third way, the summation method, is for a company that only holds other companies. One values each by itself, and adds up.
+N025 · And the third way, the summation method, is for a company that only holds other companies. You value each company by itself, and add them up.
 > 4 C: "SUMMATION (underlying asset) METHOD: value each part, ADD · holding companies"
 
 N026 · A question says, the cost approach is based above all on what? On sales? On share prices? Or on the cost of making or replacing the assets again?
@@ -180,7 +180,7 @@ N049 · One hundred seventy-three crore. Seventeen rupees thirty.
 N050 · If you forget the arrears, you get eighteen fifty. You can be sure that this number is among the options.
 > 7 C: "✗ ₹18.50: arrears forgotten"
 
-N051 · And one that looks strange. Net value one thousand two hundred crore. On top comes interest that the firm still gets, and they only say, between forty and sixty. Which number does one take?
+N051 · And one that looks strange. Net value one thousand two hundred crore. On top comes interest that the firm still gets, and they only say, between forty and sixty. Do you take the lower one, the middle one or the higher one?
 > 7 C: "Interest 'between 40 and 60' → take?" · H: 5 s
 
 N052 · The middle. Fifty.

@@ -1,6 +1,6 @@
 # C07b · "The Year of the Flood" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 6.5/7/7.5/7; r2 Gemini 1 8.5/8.5/9/8.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 8.5 / 9 / 8.5 · Gemini 5 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: C3.2 — Equity multiples: price-to-book, price-to-sales, price-to-cash-flow, dividend yield; private firms.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -84,13 +84,13 @@ N021 · Two again. And it fits because half of twenty is kept, and half of twent
 N022 · But the exam likes numbers that don't fit. Return on equity is twenty per cent, sixty per cent is paid out, so forty per cent is kept, growth is given as nine, and required return is fifteen. From that forty per cent kept, what growth should really come?
 > 3 C: "ROE 20% × retained 40% = ? · question says g = 9%" · H: 12 s
 
-N023 · Eight. But it says nine. Then the two formulas give two answers. Which one do they want?
-> 3 C: "g given ≠ ROE × retention → use which formula?" · H: 6 s
+N023 · Eight. But it says nine. Then the two formulas give two answers. The exam wants the one with the payout. That's how it's been solved each time.
+> 3 C: "g given ≠ ROE × retention → use which formula?"
 
-N024 · The one with the payout. That's how it's been solved each time, twenty per cent ROE, sixty per cent payout, required return fifteen, growth nine. So what do you get?
+N024 · Twenty per cent ROE, sixty per cent payout, required return fifteen, growth nine. So what do you get?
 > 3 C: "0.20 × 0.60 ÷ ( 0.15 − 0.09 ) = ?" · H: 17 s
 
-N025 · Two times. The short form would say one eighty-three, and probably that's among the options too.
+N025 · Two times. The short form would say one point eight three, and probably that's among the options too.
 > 3 B: "0.12 ÷ 0.06 = 2 · ✗ 0.11 ÷ 0.06 = 1.83"
 
 N026 · And if they ask for the trailing one, on the last book value? Then you multiply the numerator by one plus growth, here, one point zero nine. How much is that?
@@ -105,7 +105,7 @@ N028 · And in the numerator, always put the payout ratio, what's paid out. Not 
 
 ## Good at floods, blind to names
 
-N029 · What's good about price to book? It hardly jumps. It's nearly never below zero, so it works in a year of loss too. And two researchers, Fama and French, saw that shares with a low one have brought more over the long run.
+N029 · What's good about price to book? It hardly jumps. It's nearly never below zero, so it works in a year of loss too. And two researchers, Fama and French, saw that shares with a low price to book have brought more over the long run.
 > 4 C: "ADVANTAGES: STABLE · usable when earnings are NEGATIVE · low P/B stocks earned more ( FAMA and FRENCH )"
 
 N030 · Now comes the question. Which of these is no advantage? It's steady. It works in a loss. It shows the brand and the skill of the people. Which one is wrong here?
@@ -129,7 +129,7 @@ N034 · And if a firm has a loss, and little in the books as well? A young one, 
 N035 · Sales. Price to sales is the ratio for young firms, for firms with losses, and for those that go up and down. And sales are harder to dress up than profits.
 > 5 C: "PRICE-TO-SALES ( P/S ): START-UPS · LOSS-MAKING · CYCLICAL firms"
 
-N036 · One divides the market value of all the shares by the sales. A case that was asked in three exam cycles. A hundred lakh shares at a hundred rupees, and sales of five hundred crore. What's price to sales?
+N036 · You divide the market value of all the shares by the sales. A case that was asked in three exam cycles. A hundred lakh shares, that's one crore, at a hundred rupees. And sales of five hundred crore. What's price to sales?
 > 5 C: "100 lakh × ₹100 = ₹100 crore · ÷ sales ₹500 crore = ?" · H: 11 s
 
 N037 · Zero point two.
@@ -201,7 +201,7 @@ N056 · Mostly it only means that the price has fallen. And the dividend will pr
 N057 · Eighty from the books, eighty from the sales, eighty-four from the profit. So that's the price, says Nazeer. Now think. His own shares, he can sell with one tap. And Rohini hers?
 > 7 C: "₹84 · ₹80 · ₹80 → is this Kudla's price?" · H: 6 s
 
-N058 · No. She has to look for a buyer for months. For this one takes something off, the illiquidity discount, because it's hard to sell. And often a size discount too, because she's small.
+N058 · No. She has to look for a buyer for months. For this a buyer takes something off, the illiquidity discount, because it's hard to sell. And often a size discount too, because she's small.
 > 7 C: "UNLISTED firm: − ILLIQUIDITY ( MARKETABILITY ) DISCOUNT · size"
 
 N059 · Let's say a quarter off, from eighty. What's left?
