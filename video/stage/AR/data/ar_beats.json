@@ -1,0 +1,919 @@
+[
+  {
+    "t": 0.5,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Twenty-eight",
+    "what": "MODULE A REVISION: Twenty-Eight Classes, One Clock"
+  },
+  {
+    "t": 7.84,
+    "band": 3,
+    "line_id": "N002",
+    "word": "First,",
+    "what": "HOMEWORK RECAP: Two Tasks from Last Class"
+  },
+  {
+    "t": 18.8,
+    "band": 3,
+    "line_id": "N003",
+    "word": "The",
+    "what": "BLOCKCHAIN LC: Steps 1 & 2 · Digital Approval"
+  },
+  {
+    "t": 28.1,
+    "band": 3,
+    "line_id": "N004",
+    "word": "She",
+    "what": "BLOCKCHAIN LC: Steps 3 & 4 · Auto-Check"
+  },
+  {
+    "t": 39.16,
+    "band": 3,
+    "line_id": "N005",
+    "word": "When",
+    "what": "BLOCKCHAIN LC: Steps 5 & 6 · Cash Moves on Rails"
+  },
+  {
+    "t": 51.72,
+    "band": 3,
+    "line_id": "N006",
+    "word": "For",
+    "what": "THREE RULE SHIFTS: Key Changes to Remember"
+  },
+  {
+    "t": 68.28,
+    "band": 3,
+    "line_id": "N007",
+    "word": "Now",
+    "what": "ROUND THE CLOCK: Ten Stops · Four Sums"
+  },
+  {
+    "t": 77.96,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Twelve",
+    "what": "12 O'CLOCK · RATES: Father Sends Dollars for College Fees"
+  },
+  {
+    "t": 90.84,
+    "band": 3,
+    "line_id": "N009",
+    "word": "Selling.",
+    "what": "12 O'CLOCK · RATES: Bank Selling — Dollars Leave the Bank"
+  },
+  {
+    "t": 99.877,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Two",
+    "what": "TT VS BILL BUYING: Why the Two Buying Rates Differ"
+  },
+  {
+    "t": 111.3,
+    "band": 3,
+    "line_id": "N011",
+    "word": "The",
+    "what": "RATE LADDER: Lowest to Highest on the Board"
+  },
+  {
+    "t": 119.0,
+    "band": 3,
+    "line_id": "N012",
+    "word": "First",
+    "what": "SUM 1 · CROSS RATE: No Direct Euro-Rupee Quote"
+  },
+  {
+    "t": 126.76,
+    "band": 3,
+    "line_id": "N013",
+    "word": "Euro-dollar",
+    "what": "SUM 1 · CROSS RATE: At What Rate Does Bank Buy Euros?"
+  },
+  {
+    "t": 164.8,
+    "band": 3,
+    "line_id": "N014",
+    "word": "The",
+    "what": "SUM 1 · SOLUTION: Bank Buys → Take Both Lower Rates"
+  },
+  {
+    "t": 175.04,
+    "band": 3,
+    "line_id": "N014a",
+    "word": "Keep",
+    "what": "COMPOUND ARBITRAGE: Three-Currency Loop Rates"
+  },
+  {
+    "t": 192.28,
+    "band": 3,
+    "line_id": "N014b",
+    "word": "He",
+    "what": "COMPOUND ARBITRAGE: Rupee → Dollar → Euro → Rupee"
+  },
+  {
+    "t": 211.075,
+    "band": 3,
+    "line_id": "N014c",
+    "word": "Divide",
+    "what": "COMPOUND ARBITRAGE: Three Currencies = Compound Arbitrage"
+  },
+  {
+    "t": 227.1,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Now",
+    "what": "RULE SHIFT · OCT 2026: Cancelled Rupee Forward"
+  },
+  {
+    "t": 240.96,
+    "band": 3,
+    "line_id": "N017",
+    "word": "A",
+    "what": "FORWARD MATURITY: Rollover vs Automatic Cancellation"
+  },
+  {
+    "t": 253.76,
+    "band": 3,
+    "line_id": "N018",
+    "word": "Second",
+    "what": "SUM 2 · CANCELLATION: Export Forward Cancelled at Maturity"
+  },
+  {
+    "t": 264.5,
+    "band": 3,
+    "line_id": "N019",
+    "word": "That",
+    "what": "SUM 2 · CANCELLATION: Cancellation Rate & Amount Payable?"
+  },
+  {
+    "t": 307.7,
+    "band": 3,
+    "line_id": "N020",
+    "word": "The",
+    "what": "SUM 2 · CALCULATOR: Bank Bought → Cancels by Selling"
+  },
+  {
+    "t": 322.9,
+    "band": 3,
+    "line_id": "N021",
+    "word": "Take",
+    "what": "SUM 2 · PAYABLE: Gap Multiplied by $60,000"
+  },
+  {
+    "t": 334.64,
+    "band": 3,
+    "line_id": "N023",
+    "word": "One",
+    "what": "1 O'CLOCK · LRS: Liberalised Remittance Scheme"
+  },
+  {
+    "t": 355.7,
+    "band": 3,
+    "line_id": "N024",
+    "word": "Two",
+    "what": "1 O'CLOCK · LRS: $250,000 Per Financial Year"
+  },
+  {
+    "t": 364.46,
+    "band": 3,
+    "line_id": "N025",
+    "word": "LRS",
+    "what": "WHO CAN USE LRS?: Individuals Only (Including Minors)"
+  },
+  {
+    "t": 378.26,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Back",
+    "what": "PAN REQUIREMENT: Mandatory on Every Remittance"
+  },
+  {
+    "t": 388.06,
+    "band": 3,
+    "line_id": "N027",
+    "word": "Then",
+    "what": "TCS · APRIL 2026: First ₹10 Lakh Free Per Year"
+  },
+  {
+    "t": 399.58,
+    "band": 3,
+    "line_id": "N028",
+    "word": "For",
+    "what": "TCS RATES: Other Remittance Categories"
+  },
+  {
+    "t": 410.72,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Third",
+    "what": "SUM 3 · TCS: Medical Treatment Abroad from Savings"
+  },
+  {
+    "t": 439.8,
+    "band": 3,
+    "line_id": "N030",
+    "word": "Ten",
+    "what": "SUM 3 · SOLUTION: Taxable Portion Above ₹10 Lakh"
+  },
+  {
+    "t": 446.44,
+    "band": 3,
+    "line_id": "N031",
+    "word": "And",
+    "what": "TCS CREDIT: Not an Extra Cost"
+  },
+  {
+    "t": 451.0,
+    "band": 3,
+    "line_id": "N031a",
+    "word": "Not",
+    "what": "CONSULTANCY ABROAD: Company Limits Without RBI Approval"
+  },
+  {
+    "t": 466.5,
+    "band": 3,
+    "line_id": "N031b",
+    "word": "Two",
+    "what": "LRS OR COMPANY?: Which Payment Fits Under LRS?"
+  },
+  {
+    "t": 486.86,
+    "band": 3,
+    "line_id": "N031c",
+    "word": "The",
+    "what": "LRS ANSWER: Daughter's Stay Fits Under LRS"
+  },
+  {
+    "t": 490.7,
+    "band": 3,
+    "line_id": "N031d",
+    "word": "And",
+    "what": "LRS INVESTMENTS: Unused Foreign Income"
+  },
+  {
+    "t": 501.98,
+    "band": 3,
+    "line_id": "N031e",
+    "word": "One",
+    "what": "RUPEE LOAN TO NRI: Strictly Prohibited Uses in India"
+  },
+  {
+    "t": 519.58,
+    "band": 3,
+    "line_id": "N032",
+    "word": "Two",
+    "what": "2 O'CLOCK · PEOPLE ABROAD: Nurse in Dubai Gets Rent in Kochi"
+  },
+  {
+    "t": 535.86,
+    "band": 3,
+    "line_id": "N033",
+    "word": "NRO,",
+    "what": "NRE VS NRO: Source of Income Decides the Account"
+  },
+  {
+    "t": 547.04,
+    "band": 3,
+    "line_id": "N034",
+    "word": "On",
+    "what": "NRO RULES: Taxed Interest & Repatriation"
+  },
+  {
+    "t": 558.74,
+    "band": 3,
+    "line_id": "N035",
+    "word": "Two",
+    "what": "TWO MORE ACCOUNTS: FCNR (B) and SNRR"
+  },
+  {
+    "t": 575.46,
+    "band": 3,
+    "line_id": "N036",
+    "word": "SNRR",
+    "what": "SNRR · JUNE 2026: Two Key Updates"
+  },
+  {
+    "t": 586.04,
+    "band": 3,
+    "line_id": "N038",
+    "word": "Vikram",
+    "what": "RESIDENCY · FEMA: Stay Plus Purpose"
+  },
+  {
+    "t": 601.72,
+    "band": 3,
+    "line_id": "N039",
+    "word": "Income",
+    "what": "RESIDENCY · INCOME TAX: Days Only · New Term in April 2026"
+  },
+  {
+    "t": 612.84,
+    "band": 3,
+    "line_id": "N039a",
+    "word": "A",
+    "what": "NRI RUPEE LOAN: Account Credit & Permitted Use"
+  },
+  {
+    "t": 630.84,
+    "band": 3,
+    "line_id": "N039b",
+    "word": "Only",
+    "what": "NRI RUPEE LOAN: NRO Only · No Restricted Land"
+  },
+  {
+    "t": 640.8,
+    "band": 3,
+    "line_id": "N039c",
+    "word": "Her",
+    "what": "POWER OF ATTORNEY: What the Local Holder Can & Cannot Do"
+  },
+  {
+    "t": 657.3,
+    "band": 3,
+    "line_id": "N039d",
+    "word": "She",
+    "what": "CURRENCY DECLARATION FORM: Landing with $20,000 Cash"
+  },
+  {
+    "t": 674.68,
+    "band": 3,
+    "line_id": "N039e",
+    "word": "Who",
+    "what": "RBI PRIOR APPROVAL: Opening Accounts in India"
+  },
+  {
+    "t": 688.36,
+    "band": 3,
+    "line_id": "N039f",
+    "word": "Vikram",
+    "what": "RFC DOMESTIC: Moving Abroad Again"
+  },
+  {
+    "t": 700.5,
+    "band": 3,
+    "line_id": "N039p",
+    "word": "What",
+    "what": "RFC DOMESTIC RULE: Unspent Trip Dollars or Foreign Gifts"
+  },
+  {
+    "t": 722.02,
+    "band": 3,
+    "line_id": "N039g",
+    "word": "And",
+    "what": "NRI DEPOSIT RETURNS: Old STAT Returns Replaced"
+  },
+  {
+    "t": 736.64,
+    "band": 3,
+    "line_id": "N039h",
+    "word": "A",
+    "what": "EXAM TRAP · RETURNS: STAT 5 vs BAL"
+  },
+  {
+    "t": 751.858,
+    "band": 3,
+    "line_id": "N040",
+    "word": "Three",
+    "what": "3 O'CLOCK · TRADE DOCS: CIF Rotterdam · Storm Sinks Container"
+  },
+  {
+    "t": 768.398,
+    "band": 3,
+    "line_id": "N041",
+    "word": "The",
+    "what": "CIF RISK TRANSFER: Buyer's Loss Once On Board"
+  },
+  {
+    "t": 783.998,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Incoterms",
+    "what": "INCOTERMS 2020: 11 Rules · DPU Replaced DAT"
+  },
+  {
+    "t": 798.278,
+    "band": 3,
+    "line_id": "N042a",
+    "word": "Two",
+    "what": "INCOTERMS 2020 SHIFTS: Two Practical Additions"
+  },
+  {
+    "t": 815.638,
+    "band": 3,
+    "line_id": "N042b",
+    "word": "And",
+    "what": "UNLOADING TRAP: DDP vs DPU"
+  },
+  {
+    "t": 826.658,
+    "band": 3,
+    "line_id": "N043",
+    "word": "UCP",
+    "what": "UCP 600: 39 Articles · All LCs Irrevocable"
+  },
+  {
+    "t": 838.718,
+    "band": 3,
+    "line_id": "N044",
+    "word": "Three",
+    "what": "UCP 600 NUMBERS: Three Core Deadlines"
+  },
+  {
+    "t": 852.158,
+    "band": 3,
+    "line_id": "N044a",
+    "word": "The",
+    "what": "BILL OF LADING: Three Legal Functions"
+  },
+  {
+    "t": 866.778,
+    "band": 3,
+    "line_id": "N044b",
+    "word": "Must",
+    "what": "BILL OF LADING: Date of Issue vs Shipment Date"
+  },
+  {
+    "t": 874.838,
+    "band": 3,
+    "line_id": "N044c",
+    "word": "Not",
+    "what": "ON-BOARD NOTATION: On-Board Date Wins"
+  },
+  {
+    "t": 881.258,
+    "band": 3,
+    "line_id": "N044d",
+    "word": "And",
+    "what": "BILL OF LADING CONTENTS: Full Set of Originals"
+  },
+  {
+    "t": 900.478,
+    "band": 3,
+    "line_id": "N044e",
+    "word": "A",
+    "what": "UCP HISTORY: Documents on Their Face"
+  },
+  {
+    "t": 914.258,
+    "band": 3,
+    "line_id": "N045",
+    "word": "Four,",
+    "what": "4–6 O'CLOCK · TRADE FINANCE: Export Realisation Period"
+  },
+  {
+    "t": 937.938,
+    "band": 3,
+    "line_id": "N046",
+    "word": "Nine",
+    "what": "EXPORT REALISATION: 9 Months Forex · 12 Months INR"
+  },
+  {
+    "t": 952.378,
+    "band": 3,
+    "line_id": "N046a",
+    "word": "And",
+    "what": "AFTER REALISATION: e-BRC Sent to DGFT"
+  },
+  {
+    "t": 966.718,
+    "band": 3,
+    "line_id": "N046b",
+    "word": "Suppose",
+    "what": "TRADE FAIR ABROAD: Foreign Currency Account After Fair"
+  },
+  {
+    "t": 983.038,
+    "band": 3,
+    "line_id": "N046c",
+    "word": "One",
+    "what": "TRADE FAIR PROCEEDS: One Month After Closing"
+  },
+  {
+    "t": 988.478,
+    "band": 3,
+    "line_id": "N047",
+    "word": "October",
+    "what": "OCT 2026 SHIFT: Export Document Submission"
+  },
+  {
+    "t": 998.978,
+    "band": 3,
+    "line_id": "N048",
+    "word": "Goods",
+    "what": "OCT 2026 SHIFT: Overseas Warehouse Sales"
+  },
+  {
+    "t": 1005.778,
+    "band": 3,
+    "line_id": "N049",
+    "word": "An",
+    "what": "OCT 2026 SHIFT: Export Write-Off Limit"
+  },
+  {
+    "t": 1016.958,
+    "band": 3,
+    "line_id": "N050",
+    "word": "And",
+    "what": "OCT 2026 SHIFT: Import Payment Period"
+  },
+  {
+    "t": 1023.178,
+    "band": 3,
+    "line_id": "N051",
+    "word": "The",
+    "what": "SUM 4 · PACKING CREDIT: CIF Order Breakdown"
+  },
+  {
+    "t": 1031.618,
+    "band": 3,
+    "line_id": "N052",
+    "word": "The",
+    "what": "SUM 4 · PACKING CREDIT: Calculate Packing Credit Limit"
+  },
+  {
+    "t": 1070.338,
+    "band": 3,
+    "line_id": "N053",
+    "word": "Take",
+    "what": "SUM 4 · STEP 1: Lower of FOB Value and Domestic Cost"
+  },
+  {
+    "t": 1083.158,
+    "band": 3,
+    "line_id": "N054",
+    "word": "Ten",
+    "what": "SUM 4 · ANSWER: Deduct 10% Margin from ₹74 Lakh"
+  },
+  {
+    "t": 1086.858,
+    "band": 3,
+    "line_id": "N055",
+    "word": "When",
+    "what": "CRYSTALLISATION: Unpaid Export Bill"
+  },
+  {
+    "t": 1102.438,
+    "band": 3,
+    "line_id": "N056",
+    "word": "Seven",
+    "what": "7 O'CLOCK · ECB & FDI: External Commercial Borrowing"
+  },
+  {
+    "t": 1118.378,
+    "band": 3,
+    "line_id": "N057",
+    "word": "One",
+    "what": "7 O'CLOCK · ECB CAP: Higher of $1 Billion or 300% Net Worth"
+  },
+  {
+    "t": 1129.198,
+    "band": 3,
+    "line_id": "N058",
+    "word": "A",
+    "what": "SHORT-TERM MFG ECB: 1 to 3 Year Manufacturing Limit"
+  },
+  {
+    "t": 1137.698,
+    "band": 3,
+    "line_id": "N059",
+    "word": "Do",
+    "what": "ECB VS FDI: Debt vs Equity Ownership"
+  },
+  {
+    "t": 1155.498,
+    "band": 3,
+    "line_id": "N059a",
+    "word": "And",
+    "what": "FPI: Foreign Portfolio Investor"
+  },
+  {
+    "t": 1166.218,
+    "band": 3,
+    "line_id": "N060",
+    "word": "Eight",
+    "what": "8 O'CLOCK · ECGC: Insurance & Risk"
+  },
+  {
+    "t": 1179.938,
+    "band": 3,
+    "line_id": "N061",
+    "word": "A",
+    "what": "ECGC PROTECTION: Policy for Exporter · Cover for Bank"
+  },
+  {
+    "t": 1192.618,
+    "band": 3,
+    "line_id": "N061t",
+    "word": "Very",
+    "what": "EXPORT TURNOVER POLICY: Large Exporters Eligibility"
+  },
+  {
+    "t": 1207.058,
+    "band": 3,
+    "line_id": "N061a",
+    "word": "ECGC",
+    "what": "IT SERVICES POLICIES: SITES and MITES"
+  },
+  {
+    "t": 1222.778,
+    "band": 3,
+    "line_id": "N061b",
+    "word": "Both",
+    "what": "SITES & MITES TERMS: Coverage & Duration"
+  },
+  {
+    "t": 1228.778,
+    "band": 3,
+    "line_id": "N061p",
+    "word": "And",
+    "what": "SAL · ECGC: Specific Approval List"
+  },
+  {
+    "t": 1243.798,
+    "band": 3,
+    "line_id": "N062",
+    "word": "Nine",
+    "what": "9 O'CLOCK · REFEREES: Who Fixed the Bank's Margin?"
+  },
+  {
+    "t": 1260.518,
+    "band": 3,
+    "line_id": "N063",
+    "word": "The",
+    "what": "WHO DOES WHAT?: Bank · FEDAI · RBI · ED"
+  },
+  {
+    "t": 1274.398,
+    "band": 3,
+    "line_id": "N064",
+    "word": "One",
+    "what": "MAY 2026 SHIFT: Money-Changing Franchisees Replaced"
+  },
+  {
+    "t": 1288.298,
+    "band": 3,
+    "line_id": "N065",
+    "word": "Ten",
+    "what": "10 O'CLOCK · GIFT CITY: IFSC Banking Unit (IBU)"
+  },
+  {
+    "t": 1305.883,
+    "band": 3,
+    "line_id": "N066",
+    "word": "IFSCA",
+    "what": "GIFT CITY · IFSCA: Unified Regulator (Oct 2020)"
+  },
+  {
+    "t": 1315.458,
+    "band": 3,
+    "line_id": "N067",
+    "word": "Two",
+    "what": "TWO IBU TRAPS: Multiple IBUs & 3% Retail Reserve"
+  },
+  {
+    "t": 1331.338,
+    "band": 3,
+    "line_id": "N067a",
+    "word": "Some",
+    "what": "OLD EXAM NAME: OBU Means IBU"
+  },
+  {
+    "t": 1338.778,
+    "band": 3,
+    "line_id": "N068",
+    "word": "Eleven",
+    "what": "11 O'CLOCK · ACCOUNTS: Indian Bank's Dollar Account in NY"
+  },
+  {
+    "t": 1356.218,
+    "band": 3,
+    "line_id": "N069",
+    "word": "Nostro,",
+    "what": "CORRESPONDENT ACCOUNTS: Ours · Yours · Theirs · Mirror"
+  },
+  {
+    "t": 1369.058,
+    "band": 3,
+    "line_id": "N070",
+    "word": "Two",
+    "what": "TWO STRICT RULES: Shell Banks & SRVA"
+  },
+  {
+    "t": 1383.038,
+    "band": 3,
+    "line_id": "N071",
+    "word": "And",
+    "what": "SWIFT · NOV 2025: Message Only · Accounts Move Cash"
+  },
+  {
+    "t": 1396.098,
+    "band": 3,
+    "line_id": "N071a",
+    "word": "Banks",
+    "what": "RBI FOREX RETURNS: FETERS vs IBS"
+  },
+  {
+    "t": 1411.058,
+    "band": 3,
+    "line_id": "N071p",
+    "word": "In",
+    "what": "FETERS DETAILS: Purpose Codes & Cards Return"
+  },
+  {
+    "t": 1431.978,
+    "band": 3,
+    "line_id": "N071q",
+    "word": "IFSC",
+    "what": "TWO MEANINGS OF IFSC: Cheque Code = 11 Characters"
+  },
+  {
+    "t": 1448.978,
+    "band": 3,
+    "line_id": "N071r",
+    "word": "And",
+    "what": "LICENCE THRESHOLDS: SFB → AD Cat-I vs Currency Exchange"
+  },
+  {
+    "t": 1470.578,
+    "band": 3,
+    "line_id": "N071b",
+    "word": "And",
+    "what": "BLOCKCHAIN INLAND LC: IBBIC → Now IBDIC"
+  },
+  {
+    "t": 1483.292,
+    "band": 3,
+    "line_id": "N072",
+    "word": "That",
+    "what": "FINAL MIXED ROUND: Ten Fresh Questions Across the Clock"
+  },
+  {
+    "t": 1490.492,
+    "band": 3,
+    "line_id": "N073",
+    "word": "One.",
+    "what": "MIXED ROUND · Q1: London Draft Payable in Rupees"
+  },
+  {
+    "t": 1503.952,
+    "band": 3,
+    "line_id": "N074",
+    "word": "Yes.",
+    "what": "Q1 · ANSWER: Yes — Foreign Exchange Under FEMA"
+  },
+  {
+    "t": 1508.852,
+    "band": 3,
+    "line_id": "N075",
+    "word": "Two.",
+    "what": "MIXED ROUND · Q2: Spot Deal Made on Friday"
+  },
+  {
+    "t": 1518.952,
+    "band": 3,
+    "line_id": "N076",
+    "word": "Tuesday.",
+    "what": "Q2 · ANSWER: Tuesday (T+2 Working Days)"
+  },
+  {
+    "t": 1523.952,
+    "band": 3,
+    "line_id": "N077",
+    "word": "Three.",
+    "what": "MIXED ROUND · Q3: Fedwire · CHIPS · CHAPS · T2"
+  },
+  {
+    "t": 1535.812,
+    "band": 3,
+    "line_id": "N078",
+    "word": "CHIPS.",
+    "what": "Q3 · ANSWER: CHIPS — Private & Net Settlement"
+  },
+  {
+    "t": 1539.507,
+    "band": 3,
+    "line_id": "N079",
+    "word": "Four.",
+    "what": "MIXED ROUND · Q4: LC Does Not Mention UCP 600"
+  },
+  {
+    "t": 1550.732,
+    "band": 3,
+    "line_id": "N080",
+    "word": "No.",
+    "what": "Q4 · ANSWER: No — Must Be Written Into the LC"
+  },
+  {
+    "t": 1555.492,
+    "band": 3,
+    "line_id": "N081",
+    "word": "Five.",
+    "what": "MIXED ROUND · Q5: Maximum Export Finance Periods"
+  },
+  {
+    "t": 1568.712,
+    "band": 3,
+    "line_id": "N082",
+    "word": "Three",
+    "what": "Q5 · ANSWER: 360 Days vs 365 Days"
+  },
+  {
+    "t": 1574.652,
+    "band": 3,
+    "line_id": "N083",
+    "word": "Six.",
+    "what": "MIXED ROUND · Q6: Unpaid Pure Collection Bill"
+  },
+  {
+    "t": 1588.312,
+    "band": 3,
+    "line_id": "N084",
+    "word": "No.",
+    "what": "Q6 · ANSWER: No — Nothing to Recover"
+  },
+  {
+    "t": 1592.252,
+    "band": 3,
+    "line_id": "N085",
+    "word": "Seven.",
+    "what": "MIXED ROUND · Q7: Advance Payment for Gold Import"
+  },
+  {
+    "t": 1601.572,
+    "band": 3,
+    "line_id": "N086",
+    "word": "No.",
+    "what": "Q7 · ANSWER: No — Qualified Jewellers via IIBX Only"
+  },
+  {
+    "t": 1610.272,
+    "band": 3,
+    "line_id": "N087",
+    "word": "Eight.",
+    "what": "MIXED ROUND · Q8: Permanent Return on 1 November"
+  },
+  {
+    "t": 1621.632,
+    "band": 3,
+    "line_id": "N088",
+    "word": "No.",
+    "what": "Q8 · ANSWER: No — Resident from Day 1"
+  },
+  {
+    "t": 1626.952,
+    "band": 3,
+    "line_id": "N089",
+    "word": "Nine.",
+    "what": "MIXED ROUND · Q9: FDI Valuation Certificate Age"
+  },
+  {
+    "t": 1641.084,
+    "band": 3,
+    "line_id": "N090",
+    "word": "Ninety",
+    "what": "Q9 · ANSWER: At Most 90 Days Old"
+  },
+  {
+    "t": 1642.512,
+    "band": 3,
+    "line_id": "N091",
+    "word": "Ten.",
+    "what": "MIXED ROUND · Q10: Payment Data Localisation"
+  },
+  {
+    "t": 1652.332,
+    "band": 3,
+    "line_id": "N092",
+    "word": "Only",
+    "what": "Q10 · ANSWER: Only in India"
+  },
+  {
+    "t": 1653.952,
+    "band": 3,
+    "line_id": "N093",
+    "word": "Close",
+    "what": "CLOSE YOUR NOTES: Name All Ten Branches Clockwise"
+  },
+  {
+    "t": 1684.612,
+    "band": 3,
+    "line_id": "N094",
+    "word": "Rates.",
+    "what": "MODULE A MIND MAP: All Ten Branches Illuminated"
+  },
+  {
+    "t": 1699.512,
+    "band": 3,
+    "line_id": "N095",
+    "word": "Was",
+    "what": "TARGETED REPLAY: Watch Only the Slow Branch"
+  },
+  {
+    "t": 1704.692,
+    "band": 3,
+    "line_id": "N096",
+    "word": "Module",
+    "what": "OFFICEROS: See you in the next class"
+  }
+]
