@@ -1,6 +1,6 @@
 # B15b · "The Bank Gives Its Word" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9.5 / 9.5 / 9.5 / 9.5 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.17 to B10.21, B12.1, B12.2.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Yamunappa (builds bridges), Sandhya (printing press). Case: Dham Commercial Bank, Arvi: Girish, Mrs Raut, Mustafa, Sharma Tools.
@@ -18,7 +18,7 @@ N002 · He wants to build the real one. The State says, we do not know you, brin
 
 > 1 C: "Homework: what must a bank guarantee contain?"
 
-N003 · We write a sum and a last day. And we never write, we shall see. Such a promise is a bank guarantee.
+N003 · We write a fixed sum and a last day. And we never write an open promise, without an end. Such a promise is a bank guarantee.
 
 > 1 C: "BANK GUARANTEE (BG): definite AMOUNT + EXPIRY DATE"
 
@@ -126,7 +126,7 @@ N027 · He puts some cash aside with us, the margin, and he pays a commission.
 
 > 1 C: "Cash MARGIN + COMMISSION + counter-guarantee"
 
-N028 · The bank itself sets a limit for all its promises together. Small ones, like the cooperative and the Regional Rural Banks, have it from RBI: guarantees up to five per cent of their total assets, and unsecured guarantees up to one and a quarter per cent.
+N028 · The bank itself sets a limit for all its promises together. For small banks, like the cooperative and the Regional Rural Banks, RBI sets it: guarantees up to five per cent of their total assets, and unsecured guarantees up to one and a quarter per cent.
 
 > 1 C: "CO-OPERATIVE banks, RRBs, local area banks: guarantees max 5 % of total assets · unsecured 1.25 %"
 
@@ -142,7 +142,7 @@ N031 · Thirty crore. The limit is two hundred, and one hundred and seventy are 
 
 > 1 C: "20 % = 200 − 170 = Rs 30 crore"
 
-N032 · Today many guarantees are not on paper at all. They travel from computer to computer, and nobody can forge a stamp.
+N032 · Today many guarantees are not on paper at all. They are electronic bank guarantees. They travel from computer to computer, and nobody can forge a stamp.
 
 > 1 C: "ELECTRONIC guarantee (e-BG)"
 
@@ -176,7 +176,7 @@ N039 · How does it work in practice? The maker writes a bill for every instalme
 
 > 1 C: "Seller draws USANCE BILLS · buyer ACCEPTS · bank guarantees / CO-ACCEPTS"
 
-N040 · Whoever co-accepts a bill says, if she does not pay on the day, I do. So Gowri signs only for real goods, and she looks if they have really come.
+N040 · Whoever co-accepts a bill says, if she does not pay on the day, I do. So Gowri signs only for real goods, and she checks that they have really arrived.
 
 > 1 C: "CO-ACCEPTANCE: bank pays if the buyer does not · only GENUINE trade bills, goods received in stock"
 
@@ -228,7 +228,7 @@ N051 · Now the same questions at another branch, in Arvi, among orange trees. A
 
 > 1 C: "Case: Dham Commercial Bank, Arvi · Girish"
 
-N052 · Mrs Raut supplies beds to a hospital. The hospital wants a promise that the beds hold for three years. Which guarantee is it?
+N052 · Mrs Raut supplies beds to a hospital. The hospital wants a promise that nothing on the beds breaks for three years. Which guarantee is it?
 
 > 1 C: "Q1. Beds must last 3 years → which guarantee?" · H: 6 s
 

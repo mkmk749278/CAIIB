@@ -24,7 +24,7 @@ N003 · It is no bank. It is a non-banking financial company, an N-B-F-C. It len
 
 ## Three things are missing
 
-N004 · The manager, Mister Joseph, has seen us through the window and calls us in. Ask me, he says. Can I open a savings account here, asks Keerthana? No. He may not take money that people can ask back on any day.
+N004 · The manager, Mister Joseph, has seen us through the window and calls us in. Ask me, he says. Can I open a savings account here, asks Keerthana? No. He may not take money that people can ask back on any day, demand deposits.
 
 > 1 C: "1. NO DEMAND DEPOSITS (no savings or current accounts)"
 
@@ -66,7 +66,7 @@ N013 · That is their strength. They reach people whom the banks do not reach. T
 
 > 1 C: "Edge over banks: reach, local knowledge, speed"
 
-N014 · Why would a small farmer go to a finance company, although it is dearer: because it is insured, or because it is near and quick?
+N014 · Why would a small farmer go to a finance company, although it is more expensive: because it is insured, or because it is near and quick?
 
 > 1 C: "Insured, or near and quick?" · H: 5 s
 
@@ -84,11 +84,11 @@ N017 · No. It has built a house with four floors. The higher the floor, the str
 
 > 1 C: "SCALE-BASED REGULATION (SBR): 4 LAYERS"
 
-N018 · On the ground floor, the base layer, are the small ones. They take no deposits, and they own less than one thousand crore.
+N018 · On the ground floor, the base layer, are the small ones. They take no deposits, and all their assets together are less than one thousand crore.
 
 > 1 C: "BASE LAYER: non-deposit taking, assets under Rs 1,000 CRORE"
 
-N019 · In old books this line is five hundred.
+N019 · In old books this limit is five hundred.
 
 > 1 C: "Old: Rs 500 crore"
 
@@ -112,7 +112,7 @@ N024 · Whoever moves in there must stay for five years at least.
 
 > 1 C: "Stays at least 5 YEARS"
 
-N025 · And the top floor should be empty. RBI sends somebody up there only if it is really afraid.
+N025 · And the top floor should be empty. RBI sends a company up there only if it sees a great danger for the whole system.
 
 > 1 C: "TOP LAYER: ideally EMPTY"
 
@@ -126,11 +126,11 @@ N027 · The first one in the middle layer, the second one in the base layer.
 
 ## A cushion of their own
 
-N028 · Mister Joseph has a file with a number on it, fifteen per cent. What is that? It is the cushion. Of all his risks he must hold so much in own capital.
+N028 · The floor is one thing. The other thing that RBI looks at is his capital. Mister Joseph has a file with a number on it, fifteen per cent. It is his capital adequacy, the cushion. Against all his assets, counted with their risk, he must hold at least fifteen per cent of his own capital.
 
 > 1 C: "CAPITAL ADEQUACY (CRAR): at least 15 % (middle layer and above)"
 
-N029 · You know the sum. Tier one plus tier two, divided by the assets with their risk weights, times one hundred.
+N029 · You know the sum from the banks. Tier one plus tier two, divided by the risk-weighted assets, times one hundred.
 
 > 1 C: "CRAR = (TIER 1 + TIER 2) ÷ RISK-WEIGHTED ASSETS × 100"
 
@@ -166,7 +166,7 @@ N037 · Twenty per cent.
 
 > 1 C: "20 % → above 15 %"
 
-N038 · And how heavy does each loan weigh? A personal loan one hundred and twenty-five per cent, as in a bank.
+N038 · One word on these risk weights. How much does each loan count? A personal loan one hundred and twenty-five per cent, as in a bank.
 
 > 1 C: "Retail consumer loans: risk weight 125 %"
 

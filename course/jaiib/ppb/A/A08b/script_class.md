@@ -1,6 +1,6 @@
 # A08b · "Court and Tax Orders on an Account" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 37 of 37 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 37 of 37 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.8 (attachment orders, frozen accounts), A18.3 (garnishee and attachment orders).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Govindappa (tractor workshop), Rekha (garment shop). Case: Malaprabha Commercial Bank, Gadag: Harish, Shaheen, Eknath, Vimala.
@@ -52,7 +52,7 @@ N010 · The rule for it is in the Code of Civil Procedure of nineteen oh eight: 
 
 > 1 C: "CPC 1908: Order 21, Rule 46 and 46A · s. 60: what may be attached"
 
-N011 · And which things may be taken at all, and which not? That is in Section sixty of the same Code. A workman's tools, for example, may not be taken. A bank balance may.
+N011 · And which assets can be attached and which cannot? That is listed in Section sixty of the same Code. A workman's tools, for example, may not be taken. A bank balance may.
 
 > 1 C: "CPC s. 60 = attachable property"
 
@@ -90,7 +90,7 @@ N019 · And if the first letter names no amount? Then we hold everything that is
 
 > 1 C: "No amount in the order → whole balance attached"
 
-N020 · Once a clerk in this branch slept over such an order, says Thimmaiah, and a payment went out of the account by mistake. What do you do then? The bank makes the loss good from its own pocket, and puts the money back into the account. And it makes sure that this does not happen twice.
+N020 · Once a clerk in this branch slept over such an order, says Thimmaiah, and a payment went out of the account by mistake. What do you do then? The bank makes good the loss from its own pocket, and makes sure that this never happens again.
 
 > 1 C: "Debit by oversight → credit the amount back + tighten internal controls"
 
@@ -240,7 +240,7 @@ N055 · What is left? One lakh minus ten is ninety. Minus sixty-five is twenty-f
 
 > 1 C: "1,00,000 − 10,000 − 65,000 = 25,000"
 
-N056 · Now a cheque of hers for twenty thousand comes in. Can we pay it? The minimum balance did not stop the tax office. But it still counts for her own cheques, and it is ten thousand. So only fifteen thousand is free, and the cheque goes back.
+N056 · Now a cheque of hers for twenty thousand comes in. Can we pay it? The minimum balance did not stop the tax office. But it still counts for her own cheques. Ten thousand of her twenty-five thousand must stay. So only fifteen thousand is free, and the cheque goes back.
 
 > 1 C: "25,000 − 10,000 minimum = 15,000 < 20,000 → cheque NOT paid"
 
@@ -270,7 +270,7 @@ N062 · And my deposit? It is for three years, and it matures next month. We wil
 
 > 1 C: "Frozen FD matures: ask the depositor · no reply → renew for the original term"
 
-N063 · Will they come and open my locker? If a court or an officer with that power orders it, yes. But the bank does not run at every paper. First it checks that the order is genuine and complete. And it tells you.
+N063 · Will they come and open my locker? If a court or an officer with that power orders it, yes. But the bank does not obey every paper blindly. First it checks that the order is genuine and complete. And it tells you.
 
 > 1 C: "Locker / safe custody: verify the order and papers · inform the customer"
 
@@ -360,7 +360,7 @@ N083 · B.
 
 ## From memory
 
-N084 · Put everything away. Four things, and think of Govindappa. One. In the court's language, what is he, and what is our bank?
+N084 · Put your notes away, think of Govindappa, and tell me four things. One. In the court's language, what is he, and what is our bank?
 
 > 1 C: "Memory 1: Govindappa? the bank?" · H: 6 s
 

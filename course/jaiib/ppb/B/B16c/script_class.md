@@ -24,7 +24,7 @@ N003 · It is the bill of lading. And we take it out last, like the best sweet.
 
 ## The small ones first
 
-N004 · On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, so Hassan. In the exam somebody will tell you that Siraj draws it. No.
+N004 · On top lies a short paper, the bill of exchange. It says, pay so much. Who wrote that? The one who wants money, the seller. That is Hassan. The letter of credit calls him the beneficiary. In the exam somebody will tell you that Siraj, the buyer, draws it. No.
 
 > 1 C: "BILL OF EXCHANGE (draft): drawn by the BENEFICIARY / exporter, not by the importer"
 
@@ -58,7 +58,7 @@ N011 · The seller.
 
 ## The big one
 
-N012 · And now the bill of lading. When the boxes were on the ship, the captain's company signed it. It does three things at once.
+N012 · And now the bill of lading. When the boxes were loaded on the ship, the shipping company signed it. It does three things at once.
 
 > 1 C: "BILL OF LADING (B/L): signed by the carrier, 3 FUNCTIONS"
 
@@ -78,7 +78,7 @@ N016 · So Hassan can sell the dates while they are on the sea. He signs on the 
 
 > 1 C: "Transferred by ENDORSEMENT and delivery"
 
-N017 · Is it then a negotiable instrument, like a cheque? Not quite. The Act knows only three of those. So people say, it is nearly one, quasi-negotiable.
+N017 · Is it then a negotiable instrument, like a cheque? Not quite. The Negotiable Instruments Act lists only three such instruments. So people say it is nearly one, quasi-negotiable.
 
 > 1 C: "QUASI-negotiable: not a negotiable instrument under s. 13, NI Act"
 
@@ -160,11 +160,11 @@ N035 · We look only at the papers, at their face. Not at the harbour, not at th
 
 > 1 C: "On their FACE alone"
 
-N036 · If something is wrong, we must say so within this time, and say everything at once. Then Siraj may still say, it does not matter, I take them.
+N036 · If something is wrong, we must say so within this time, and say everything at once. Then Siraj may still say, it does not matter, I will accept them.
 
 > 1 C: "DISCREPANCY: one notice, all points (Article 16) · applicant may WAIVE it"
 
-N037 · The papers came on a Monday, and no bank holiday is near. The bank is closed on Saturday and Sunday this week. By which day must we have spoken?
+N037 · The papers came on a Monday, and no bank holiday is near. The bank is closed on Saturday and Sunday this week. By which day must we give our answer?
 
 > 1 C: "Received Monday · 5 banking days after → by?" · H: 8 s
 
@@ -186,7 +186,7 @@ N041 · Mister Jaiswal's seller sent an invoice for red chillies. The letter say
 
 > 1 C: "Q1. LC "dried red chillies" · invoice "red chillies" → pay?" · H: 6 s
 
-N042 · No. The description does not agree.
+N042 · No. The description does not match.
 
 > 1 C: "Strict compliance of the invoice"
 
@@ -206,7 +206,7 @@ N046 · No.
 
 > 1 C: "Not accepted"
 
-N047 · And a small box of screws came by post, as the letter allows. The seller shows the receipt of the post office. Is that good enough?
+N047 · And a small box of screws came by post, as the letter allows. The seller shows the post office receipt. Is that good enough?
 
 > 1 C: "Q4. Post receipt, LC permits post → accept?" · H: 6 s
 

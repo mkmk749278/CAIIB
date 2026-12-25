@@ -1,6 +1,6 @@
 # A17b · "Two Hundred Towns, One Purse: Cash Management" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 ONE MORE LISTENER DUE (Gemini 1 gave 7 for clarity on the first text; mended since)**
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8.5 / 9 / 9 / 8.5 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A11.1–A11.4 (cash management: evolution, needs, services, challenges).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customer: Mrs Devanand (Tunga Biscuits). Case: Karanja Commercial Bank, Bhalki: Sagar, Nirmal Pumps group.
@@ -82,7 +82,7 @@ N017 · That is the second thing, going out. She gives us one list. We pay five 
 
 > 1 C: "PAYMENT: bulk NEFT / RTGS / IMPS · salaries, dividends · taxes, customs"
 
-N018 · And in towns without a machine she can write cheques that every branch of ours pays as if it were at home.
+N018 · And where somebody wants paper, she can write cheques that every branch of ours pays as if it were her own. They are payable at par.
 
 > 1 C: "Payable-at-par cheques"
 
@@ -116,11 +116,11 @@ N025 · And the rest follows. The money is there sooner. Fewer slips of paper, f
 
 > 1 C: "Faster money · less paper · fewer errors · daily MIS, better forecast"
 
-N026 · A company with sister companies in other countries feels it even more. What one has too much, another can use, and nobody goes to a bank for a loan. So the office that looks after the money can even earn, instead of only cost.
+N026 · A company with sister companies in other countries feels it even more. What one has too much, another can use, and nobody goes to a bank for a loan. So the people who look after the money of the company can even earn something with it.
 
 > 1 C: "Group companies worldwide: surplus of one covers the deficit of another"
 
-N027 · But listen to one trap. Does good cash management mean that more money lies ready in the drawer? No, less. It should not lie.
+N027 · But listen to one trap. Does good cash management mean that more money lies ready in the drawer? No, less. Money should not lie idle.
 
 > 1 C: "Scientific cash management: NOT more idle liquidity"
 
@@ -128,7 +128,7 @@ N028 · And what does the bank gain from it? Not much interest. But it earns a f
 
 > 1 C: "Bank: FEE income + cheap CURRENT ACCOUNT balances + long relationship"
 
-N029 · Does every bank do it? She has asked three others before us. What did you look at, asks Thimmaiah. If it works every day, she says. How many towns you have. How good your lists are. And what it costs.
+N029 · Does every bank do it? She has asked three others before us. What did you look at, asks Thimmaiah. Whether it works reliably every day, she says. How many towns you cover. How good your daily reports are. And what it costs.
 
 > 1 C: "Choosing a CMS bank: reliability · network · MIS / reconciliation · price"
 
@@ -158,7 +158,7 @@ N035 · Sometimes we give her the money before the cheque of the shop has been p
 
 > 1 C: "Guaranteed credit before realisation → CREDIT RISK for the bank"
 
-N036 · A false payment order in her name, or a hacker who breaks into the payment system.
+N036 · There is also fraud. A false payment order in her name, or a hacker who breaks into the payment system.
 
 > 1 C: "Fraudulent instructions · cyber risk"
 
@@ -184,7 +184,7 @@ N041 · The danger of a lender. Credit risk.
 
 ## Bhalki, Karanja Commercial Bank
 
-N042 · Up north, to Bhalki. At Karanja Commercial Bank, Sagar has a visit from a group with three firms.
+N042 · Now try it yourself, up north, in Bhalki. At Karanja Commercial Bank, Sagar has a visit from a group with three firms.
 
 > 1 C: "Case: Karanja Commercial Bank, Bhalki · Sagar · Nirmal Pumps group"
 

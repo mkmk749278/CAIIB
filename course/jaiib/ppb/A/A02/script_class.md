@@ -1,6 +1,6 @@
 # A02 · "Banker and Customer: How Many Relationships in One Passbook" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 33 of 33 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2.2 LOCKED (25 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A1.2–A1.7 Banker–customer relationship: definition & termination, debtor–creditor, trustee–beneficiary, bailment & pledge, principal–agent, safe deposit locker (lessor–lessee), indemnity.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Raghavendra (spice trader), Savithramma (retired headmistress). Case: Cauvery Bank, Mysuru: Vani (college lecturer).
@@ -40,11 +40,11 @@ N007 · Under RBI's Know Your Customer rules, anyone doing a financial transacti
 
 > 1 C: "RBI KYC Directions 2025: any financial transaction, incl. on another's behalf & walk-in customer"
 
-N008 · This relationship lives at the branch counter, from the moment an account opens or a transaction starts. A regional or zonal office supervises branches and clears big loans; it does not take daily cash or cheques from the public.
+N008 · And where does this relationship live? At the branch counter, from the moment an account opens or a transaction starts. A regional or zonal office supervises branches and clears big loans; it does not take daily cash or cheques from the public.
 
 > 1 C: "Branch = public counter · Regional / Zonal office = supervision, NOT daily retail counter"
 
-N009 · The tie can end too. Either side may close it with reasonable notice, or the job finishes. It also ends on death, unsound mind, or insolvency, meaning legal inability to pay debts.
+N009 · The relationship can end too. Either side may close it with reasonable notice, or the job finishes. It also ends on death, unsound mind, or insolvency, meaning legal inability to pay debts.
 
 > 1 C: "Ends by: mutual closure · contract completion · death · unsound mind · insolvency"
 
@@ -120,7 +120,7 @@ N026 · Three: when a customer relies completely on the bank's advice in a fiduc
 
 > 1 C: "3. fiduciary trust · Minor trust: minor = Beneficiary, transferor = Author"
 
-N027 · Why does trustee matter? Trust money cannot be mixed with bank cash, and the bank cannot hold it back under a general lien or adjust it by set-off against an old loan. If the bank fails, the beneficiary gets preferential payment ahead of unsecured creditors.
+N027 · Why does trustee matter? Trust money cannot be mixed with bank cash, and the bank cannot hold it back for another debt, which is called a general lien, or use it to pay an old loan, which is called set-off. If the bank fails, the beneficiary gets preferential payment ahead of unsecured creditors.
 
 > 1 C: "Trust funds: NO general lien / set-off · PREFERENTIAL claim if bank fails"
 
@@ -166,7 +166,7 @@ N037 · Now what if goods are handed over not for safe keeping, but as security 
 
 > 1 C: "PLEDGE (Contract Act s. 172): Customer = Pawnor · Bank = Pawnee"
 
-N038 · Two more pairs, and a small help: the customer's name ends in o-r, the bank's in double e. If the borrower keeps the stock or the car, it is hypothecation: hypothecator and hypothecatee. If it is land or a house, it is a mortgage: mortgagor and mortgagee.
+N038 · Two more pairs, and a trick to remember them: the customer's name ends in o-r, the bank's in double e. If the borrower keeps the stock or the car, it is hypothecation: hypothecator and hypothecatee. If it is land or a house, it is a mortgage: mortgagor and mortgagee.
 
 > 1 C: "Hypothecation: Bank = Hypothecatee · Mortgage: Bank = Mortgagee"
 
@@ -234,7 +234,7 @@ N053 · Even though we do not know what Savithramma keeps inside, the bank still
 
 > 1 C: "Duty of care · Allotment: duly stamped locker agreement + signed duplicate copy to hirer (RBI)"
 
-N054 · So what if our own vault fails her? RBI names the cases: a fire or a fallen building, a theft or a robbery, a fraud by our own staff. For each of them the bank is liable up to one hundred times the yearly rent.
+N054 · So what if our own vault fails her? RBI names the cases: fire, building collapse, theft, robbery, or fraud by our own staff. For each of them the bank is liable up to one hundred times the yearly rent.
 
 > 1 C: "Fire / collapse / theft / burglary / robbery / dacoity / employee fraud → 100× prevailing annual rent"
 
@@ -328,7 +328,7 @@ N075 · Two. Which Act and which section define agent and principal?
 
 > 1 C: "2. Act and section for Agent–Principal?" · H: 7 s
 
-N076 · The Indian Contract Act of eighteen seventy-two, Section one hundred and eighty-two. If the Negotiable Instruments Act stands there too, do not pick it.
+N076 · The Indian Contract Act of eighteen seventy-two, Section one hundred and eighty-two. If the Negotiable Instruments Act appears in the options too, do not pick it.
 
 > 1 C: "Indian Contract Act, 1872 · Section 182"
 

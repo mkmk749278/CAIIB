@@ -18,7 +18,7 @@ N002 · Mister Bhandari works for a bank whose customers sit in glass towers. It
 
 > 1 C: "Homework: too many priority loans here, too few there → can they help each other?"
 
-N003 · They can. We sell him a certificate.
+N003 · They can. We sell him a Priority Sector Lending Certificate.
 
 > 1 C: "PRIORITY SECTOR LENDING CERTIFICATE (PSLC)"
 
@@ -86,11 +86,11 @@ N018 · Our share of such a loan counts for our forty per cent, if the loan itse
 
 > 1 C: "Bank's share counts, if the loan is eligible"
 
-N019 · Or we go another way. We lend to a finance company, and it lends the money on to small people. That is on-lending.
+N019 · Or we go another way. We lend to a finance company, and it lends the money on to small borrowers. That is on-lending.
 
 > 1 C: "ON-LENDING: bank → NBFC → small borrowers"
 
-N020 · Then its small loans count for us, but only up to a line. For farm loans ten lakh each, and for micro and small enterprises twenty.
+N020 · Then these small loans count for us, but only up to a limit. For farm loans it is ten lakh each, and for micro and small enterprises twenty lakh each.
 
 > 1 C: "Counts up to: Rs 10 LAKH per borrower (agriculture, term loans) · Rs 20 LAKH (micro and small enterprises)"
 
@@ -128,7 +128,7 @@ N028 · But not if the packet is full of gold loans of a finance company.
 
 > 1 C: "Not: gold loans of NBFCs"
 
-N029 · Which paper leaves the risk with the seller: the priority certificate, or the participation certificate with risk sharing?
+N029 · Which paper leaves the risk with the seller: the priority certificate, or the participation certificate?
 
 > 1 C: "Risk stays with the seller: PSLC or IBPC?" · H: 5 s
 
@@ -138,15 +138,15 @@ N030 · The priority certificate.
 
 ## The map of India
 
-N031 · Then our manager Gowri unrolls a map. In some districts there are many banks and much credit. In others a farmer walks for a day to find one.
+N031 · Not every new farm loan counts the same, though. It also matters where the farmer lives. Our manager Gowri unrolls a map. In some districts there are many banks and much credit. In others a farmer walks for a day to find one.
 
 > 1 C: "Credit is uneven between districts"
 
-N032 · So RBI has put weights on the map. In a poor district one hundred rupees of new priority loans count like one hundred and twenty-five.
+N032 · So RBI has put weights on the map. In a district with little credit, one hundred rupees of new priority loans count as one hundred and twenty-five.
 
 > 1 C: "LOW-CREDIT districts (under Rs 9,000 per person): weight 125 %"
 
-N033 · In a very rich one they count like ninety.
+N033 · In a district with very much credit they count as ninety.
 
 > 1 C: "HIGH-CREDIT districts (over Rs 42,000 per person): weight 90 %"
 
@@ -168,11 +168,11 @@ N037 · Twelve and a half lakh.
 
 ## Good manners
 
-N038 · And Nagappa? He is sitting at the door with a loan form for forty thousand rupees. What may we charge him for the file, the visit, the stamp?
+N038 · All this time Nagappa has been sitting at the door, with a loan form for forty thousand rupees. He does not care about maps. He wants to know what it costs him. What may we charge him for the file, the visit, the stamp?
 
 > 1 C: "Priority loan Rs 40,000 → charges?"
 
-N039 · Nothing. Up to fifty thousand rupees no bank may take a charge on a priority loan. Not even for a credit guarantee.
+N039 · Nothing. Up to fifty thousand rupees no bank may take a charge on a priority loan. Not even for a credit guarantee, that is, a cover that pays the bank if he cannot.
 
 > 1 C: "Loans up to Rs 50,000: NO charges, no inspection fee, no guarantee fee"
 
@@ -192,7 +192,7 @@ N043 · No. For each of them it is only forty thousand.
 
 > 1 C: "Rs 40,000 per member"
 
-N044 · Every three months we report all this to RBI, within fifteen days. And once a year, within a month.
+N044 · And how does RBI know what we do? Every three months we report all our priority loans, within fifteen days. And once a year, within a month.
 
 > 1 C: "Returns: QUARTERLY within 15 days · ANNUAL within 1 month"
 
@@ -222,7 +222,7 @@ N050 · A finance company wants money from her, to lend it on to farmers, fiftee
 
 > 1 C: "Q3. On-lending, Rs 15 lakh per farmer → counts?" · H: 6 s
 
-N051 · No. The line is ten for a farm loan.
+N051 · No. The limit is ten for a farm loan.
 
 > 1 C: "Rs 10 lakh"
 
@@ -278,7 +278,7 @@ N063 · On the thirty-first of March.
 
 ## From memory
 
-N064 · Mister Bhandari loosens his tie, and three things. One. The four kinds of certificates?
+N064 · Mister Bhandari loosens his tie. Tell him three things. One. The four kinds of certificates?
 
 > 1 C: "Memory 1: four PSLCs?" · H: 8 s
 
@@ -286,7 +286,7 @@ N065 · Agriculture, small and marginal farmers, micro enterprises, and general.
 
 > 1 C: "Memory 2: co-lending / on-lending?" · H: 7 s
 
-N066 · In co-lending both share the loan. In on-lending the bank lends to the company, and the company lends on. And the last. What is the weight for a poor district?
+N066 · In co-lending both share the loan. In on-lending the bank lends to the company, and the company lends on. And the last. What is the weight for a district with little credit?
 
 > 1 C: "Memory 3: low-credit district?" · H: 5 s
 

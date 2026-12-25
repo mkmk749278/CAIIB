@@ -32,7 +32,7 @@ N005 · In a draft one office of the bank writes to another office of the same b
 
 > 1 C: "DD = drawn by one office of a bank on ANOTHER office of the SAME bank"
 
-N006 · Is it a cheque, then? No. A cheque is written on somebody else's bank account. But it is a negotiable instrument all the same, and the law protects a bank with it as if it were a cheque. You met the two Sections with an A behind them.
+N006 · Is it a cheque, then? No. A cheque is written by a customer, on his own account. A draft is written by the bank itself, one branch on another. But it is a negotiable instrument all the same, and the law protects a bank with it as if it were a cheque. You met the two Sections with an A behind them.
 
 > 1 C: "DD: not a cheque · but a NEGOTIABLE INSTRUMENT · ss. 85A (paying), 131A (collecting)"
 
@@ -74,7 +74,7 @@ N015 · And the third one is the age. Three months, like a cheque. After that it
 
 > 1 C: "Valid 3 months · stale DD: revalidated by the ISSUING bank"
 
-N016 · In earlier days the Hosapete branch also sent a letter ahead: a draft is coming. Suppose Delhi has not got such a letter. May it send the student away? No. A missing letter is our problem, and not his.
+N016 · In earlier days the Hosapete branch also sent a letter ahead, a draft is coming. That letter was called the advice. Suppose Delhi has not received it. May it send the student away? No. A missing letter is our problem, and not his.
 
 > 1 C: "Advice not received → drawee branch may NOT refuse payment for that reason alone"
 
@@ -116,7 +116,7 @@ N025 · For up to five thousand rupees that is enough. We do not first ask Delhi
 
 > 1 C: "Up to and including Rs 5,000: indemnity only, no non-payment advice"
 
-N026 · And if it was fifty thousand? Then we warn the Delhi branch, and we wait until it says, not paid. And the indemnity comes with it, perhaps with a surety.
+N026 · And if it was fifty thousand? Then we warn the Delhi branch, and we wait until it says, not paid. He also signs the indemnity, perhaps with a surety, that is, a second person who answers for him.
 
 > 1 C: "Above Rs 5,000: caution + NON-PAYMENT ADVICE from the drawee branch + indemnity bond"
 
@@ -146,7 +146,7 @@ N032 · By the fifteenth of June. And for the ten days the fixed deposit rate.
 
 ## The grandfathers
 
-N033 · In the cellar Thimmaiah keeps two old forms, and he likes to show them. This one went by post. A letter from our branch to another branch of ours: please give Mr Rao two hundred rupees into his account.
+N033 · Before there were computers, banks had two older ways to send money to another town. Thimmaiah still keeps the two old forms in the record room. This one went by post. A letter from our branch to another branch of ours: please give Mr Rao two hundred rupees into his account.
 
 > 1 C: "MAIL TRANSFER (MT): letter from branch to branch of the SAME bank, to credit an account"
 
@@ -174,7 +174,7 @@ N039 · No. It was only between branches of one bank, inside the country.
 
 > 1 C: "Domestic only · abroad: SWIFT / TT"
 
-N040 · What we have today for sending a small sum is very simple: anybody may ask for a draft or remittance up to ten thousand rupees, and the bank may not say, first buy an insurance.
+N040 · Back to our counter of today, and to small sums. Anybody may ask for a draft or a remittance up to ten thousand rupees, and the bank may not force him to buy an insurance policy first.
 
 > 1 C: "Basic remittance for individuals: up to Rs 10,000 per instance · not bundled · reasonable charge"
 
@@ -184,7 +184,7 @@ N041 · And above all these ways of sending money there is one guard. RBI, with 
 
 ## Talikota, Doni Commercial Bank
 
-N042 · On to Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira fights only with drafts.
+N042 · Now let us use all this, in Talikota, where a great battle was lost once. At Doni Commercial Bank, Hajira has four people with drafts today.
 
 > 1 C: "Case: Doni Commercial Bank, Talikota · Hajira"
 
