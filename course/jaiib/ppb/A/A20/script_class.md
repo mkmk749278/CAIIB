@@ -1,6 +1,6 @@
 # A20 · "The Grocer With the Fingerprint Machine" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A20 (business correspondents, facilitators, kiosk, ultra small branch)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A16.2 (BC and BF model), A16.3 (kiosk, ultra small branches).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri in the village of Devalapura; Eerappa (grocer), Girijamma (retired teacher), Mallige. Case: Bhadra Commercial Bank, Hosanagara: Sumanth, Jose, Lalitha, Farida.
@@ -66,7 +66,7 @@ N013 · In the exam they put four or five people before you, and ask which of th
 
 > 1 C: "Who can be a BC?"
 
-N014 · The first group are single people whom the village knows. The kirana shop, the medical shop, the man with the petrol pump, somebody with a telephone booth.
+N014 · The first group is individuals, people whom the village knows. The kirana shop, the medical shop, the man with the petrol pump, somebody with a telephone booth.
 
 > 1 C: "Individuals: kirana, medical, fair price shop · petrol pump owner · PCO operator"
 
@@ -116,7 +116,7 @@ N025 · She tells the women's group why saving is good. And if somebody is late 
 
 > 1 C: "Awareness · nurtures self-help groups · follow-up for recovery"
 
-N026 · But if you hold out a note to her, she puts her hands behind her back. Money she does not take. She is a Business Facilitator, a B-F.
+N026 · But if you hold out a note to her, she puts her hands behind her back. She does not handle cash at all. She is a Business Facilitator, a B-F.
 
 > 1 C: "BUSINESS FACILITATOR (BF): NO CASH"
 
@@ -146,7 +146,7 @@ N032 · The facilitator. As soon as you read no cash, you know it.
 
 ## A rule that is already on its way
 
-N033 · Now a warning, and please look at the date on your question paper. RBI has written the whole chapter new. The new words begin on the first of April twenty twenty-seven.
+N033 · Now a warning, and please look at the date on your question paper. RBI has rewritten all these rules. The new words begin on the first of April twenty twenty-seven.
 
 > 1 C: "Amendment Directions 2026 · in force from 1 APRIL 2027"
 
@@ -154,11 +154,11 @@ N034 · From that day there will be no facilitator any more as a separate kind. 
 
 > 1 C: "From 1 Apr 2027: NO separate BF category"
 
-N035 · And there will be only two sorts of places. One is like a small branch. It is open for at least four hours a day, on five days of the week. B-C-B-O, banking outlet.
+N035 · And there will be only two sorts of places. One is like a small branch. It is open for at least four hours a day, on five days of the week. That is a Business Correspondent Banking Outlet, B-C-B-O.
 
 > 1 C: "BC-BO (Banking Outlet): at least 4 hours a day, 5 days a week"
 
-N036 · The other one is only a point where a few digital things are done. That is a touchpoint, B-C-B-T.
+N036 · The other one is only a point where a few digital things are done. That is a Business Correspondent Banking Touchpoint, B-C-B-T.
 
 > 1 C: "BC-BT (Banking Touchpoint): a few services, fully digital"
 
@@ -208,7 +208,7 @@ N047 · How far may the grocer himself be from his branch? In old books you find
 
 > 1 C: "Old: 30 km (metro 5 km) · today: no fixed distance for domestic scheduled commercial banks"
 
-N048 · Every correspondent is attached to one real branch, though, which watches over him. Eerappa hangs on ours.
+N048 · Every correspondent is attached to one real branch, though, which watches over him. Eerappa is attached to ours.
 
 > 1 C: "Each BC outlet is attached to a base branch"
 

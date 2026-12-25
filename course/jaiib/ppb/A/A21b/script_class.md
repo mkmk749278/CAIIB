@@ -1,6 +1,6 @@
 # A21b · "Somebody Above the Bank" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second part of A21 (RBI Integrated Ombudsman Scheme)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A19.2, A19.3 (Banking Ombudsman, Integrated Ombudsman Scheme).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Bhaskara (tailor, customer of another bank). Case: Noyyal Commercial Bank, Tiruppur: Selvam, Mumtaz, Arockiam, Kannamma.
@@ -40,7 +40,7 @@ N007 · You need not have lost any money for that.
 
 > 1 C: "With or without financial loss"
 
-N008 · Once there were three of them. One for banks, one for finance companies, and one for digital payments. A customer had to find out to whom he belongs.
+N008 · Once there were three of them. One for banks, one for finance companies, and one for digital payments. A customer had to find out which of the three was the right one for him.
 
 > 1 C: "Before Nov 2021: 3 schemes (banks 2006 · NBFCs 2018 · digital 2019)"
 
@@ -52,11 +52,11 @@ N010 · And since the first of July twenty twenty-six there is a new version of 
 
 > 1 C: "New: RB-IOS, 2026 · from 1 JULY 2026"
 
-N011 · Who stands under it? All the commercial banks and the rural banks. The cooperative banks as well, except the very small ones in the towns.
+N011 · Which banks and institutions are covered under it? All the commercial banks and the rural banks. The cooperative banks as well, except the very small ones in the towns.
 
 > 1 C: "Commercial banks · RRBs · State and Central Co-op Banks · urban co-op banks (non-scheduled: deposits Rs 50 crore +)"
 
-N012 · Then the larger finance companies, those who sell wallets, and the credit bureaus.
+N012 · Then the larger finance companies, digital wallet providers, and the credit bureaus.
 
 > 1 C: "NBFCs (deposit-taking, or Rs 100 crore + with customers) · wallet issuers · credit information companies"
 
@@ -116,7 +116,7 @@ N025 · May a lawyer write for him? No. His daughter may do it, if he gives it t
 
 ## What he does not hear
 
-N026 · Not every anger belongs there. Our manager was rude, or the boss of that bank is a bad man? A complaint against the people at the top he does not take.
+N026 · Not every complaint can go to the Ombudsman. Our manager was rude, or the boss of that bank is a bad man? A complaint against the people at the top he does not take.
 
 > 1 C: "NOT: general grievances against management or executives"
 
@@ -128,7 +128,7 @@ N028 · A clerk who quarrels with his bank about his salary. No. A shop that sol
 
 > 1 C: "NOT: staff disputes · vendor disputes"
 
-N029 · And if the same thing lies already in court, or if a court has decided it. Then he keeps his hands off. One table for one case.
+N029 · And if the same matter is already before a court, or a court has decided it? Then he keeps his hands off. One table for one case.
 
 > 1 C: "NOT: same matter pending or decided in court, tribunal, arbitration"
 
