@@ -108,7 +108,7 @@ N027 · No. From each of them it can still ask for everything.
 N028 · And now the sum. Slowly, twice. Three people stand for one debt, but each has written a limit. The first two lakh, the second four, the third eight. The debtor doesn't pay six lakh. Who bears how much?
 > 5 C: "CAPS: ₹2 LAKH · ₹4 LAKH · ₹8 LAKH · default ₹6 LAKH → each pays? ( section 147 )"
 
-N029 · The trap lies there like a banana skin. Two, four, eight, so one part, two parts, four parts? No. The Act says, equally, as far as everybody's limit goes. Try it.
+N029 · The trap lies there like a banana skin. Their limits grow like one part, two parts and four parts, so many divide it like that. No. The Act says, equally, as far as everybody's limit goes. Try it.
 > 5 B: "EQUAL, up to each cap: 6 ÷ 3 = ? each · within the caps?" · H: 10 s
 
 N030 · Two lakh each. The first's just at his limit, the others are far below.

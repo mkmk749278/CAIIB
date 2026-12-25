@@ -67,3 +67,4 @@
 | C07 | How does one complain against glue? That's really what's written there, in… | And on page two there's a date, and Imran goes pale. | Yadgir Fort Bank (Chandrakala, Devaraj): possession 5 August + 45 = 19 September; loan ₹3 lakh, no money limit |
 | A25 | We bring the customers, you bring the money. Anasuya reads the letter… | Then ten rupees of every hundred must stay with each of us. | Hutridurga Finance, Kunigal (Rukmini, Javed) |
 | C10 | Eleven twenty in the morning. That's what it says on the screen,… | And now I'll call their manager. | Hampi Road Bank (Dyamavva, Farooq): loan 4 lakh → ₹50; repaid 6 October, told 20 November = 45 days, 15 late |
+| A14b | Anasuya has put tea on the table, and biscuits, and a small… | Which list? | Pushpagiri Commercial Bank, Somwarpet (Chandrika, Lokesh) |
