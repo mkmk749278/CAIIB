@@ -980,7 +980,7 @@ now posts [STAGE-ALERT] on #244 itself: `stage-retry` never sees runs started wi
   Two lanes: *quick* (`notify_claude`, `ping`, `gh_workflow`, every 20 s) and *heavy* (`fetch_*`, `upload_vo`: one YouTube download at a time, more gets the phone throttled).
   A job is claimed by moving it `pending/` → `running/`; after a restart unfinished jobs go back, except a workflow start (it may have run: → `failed/`, look before repeating).
   Each lane has its own copy of the Drive settings; Drive is tested every round and the phone gets one alert when it refuses. A second wake-up waits its turn. Old job files work unchanged.
-  Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); a change there needs the installer line again.
+  Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); the worker renews it every 10 minutes (v3.2).
   New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
   **2026-12-23:** the heavy lane had been still since 22 Dec 6:21 PM while the quick lane went on, so two films waited for their clips. The installer showed it was
   frozen, not dead. Now the queue's Drive calls have time limits, and the quick lane restarts a heavy lane that has stopped or shows no sign of life for 20 minutes (4 hours inside a job). The same day 176 notices for finished ABM work sat in `pending/`, sent one every 5 minutes: moved to `done/`; listening, batch and research requests
@@ -998,6 +998,12 @@ now posts [STAGE-ALERT] on #244 itself: `stage-retry` never sees runs started wi
   180 minutes. Caption jobs of all subjects shared one phone folder ("captions"), which put 460 ABM, ABFM and BRBL files in JAIIB PPB: one folder per Drive folder now.
   Transcripts ask only for the original Hindi or English track. `status.txt` shows the list's progress, jobs coming back and the last failures with their reason, and
   `tools/phone/status.sh` says "PHONE OFFLINE" when nothing was heard for 10 minutes.
+- **Worker v3.2: one Google sign-in for every project (2026-12-26, owner: "permanent and most optimised… most seamless").** The worker's `creator` sign-in worked, but Margin of Error's and
+  The Mechanical Paradox's scripts uploaded through remotes of their own (`moe`, `bob`); `moe` expired, so finished downloads failed for hours and the owner was asked to sign in.
+  Now: (1) all project scripts use `creator` with their folder id; (2) in the lanes' settings copies every other Drive remote gets creator's sign-in, so an old script works too;
+  (3) inside a job rclone refuses to open a sign-in page; (4) a job that fails while Drive is away waits without losing a try, and a job stranded in `running/` goes back by itself;
+  (5) `routes.tsv` is renewed from Drive every 10 minutes, no installer line. Be Practical's scripts could also have replaced the working `creator` (`listremotes | grep -q` under pipefail).
+  One weak point stays: when `creator` itself is lost, all projects wait; repair with `termux_fix_drive.sh`.
 - **A silent Gemini is shown on the owner's phone (2026-12-24, owner: "if we don't click allow nothing happens").** Google's "Let Gemini share info?" box is its own safety check: we do
   not switch it off or write requests that talk it round. What we change is the waiting. Measured on 703 jobs: median 8 minutes, 9 of 10 done in 21, but the pool moved a silent job
   only after 90. Now: a note "Gemini 3 is waiting" on the phone after 15 minutes without a start or 30 without an answer (7 AM to 11 PM; it goes away with the answer), the job moves
