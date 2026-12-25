@@ -1,6 +1,6 @@
-# B19 · "The Gold Chain in the Safe: Lien and Set-off" · CLASS EDITION (r1, with cue sheet)
+# B19 · "The Gold Chain in the Safe: Lien and Set-off" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B6.5, B6.6 — Lien; right of set-off.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Hattiangadi Hill Bank, Hattiangadi (Betty, Ismail).
@@ -110,7 +110,7 @@ N029 · Not that either. It never came into the hands of the bank as business.
 N030 · Somebody brings money and says, this is for my son's college fees, send it there. May the bank take it for his loan?
 > 4 C: "Money for a SPECIFIC PURPOSE → lien?" · H: 5 s
 
-N031 · No. And if there's an agreement that forbids the lien, then not in that case either.
+N031 · No. Nor on money held in trust for somebody else. And if there's an agreement that forbids the lien, then not in that case either.
 > 4 C: "✗ SPECIFIC PURPOSE · ✗ TRUST funds · ✗ contract to the CONTRARY"
 
 N032 · One of these four is different. A locker. Safe custody. A forgotten bag. Bonds that came in the normal course of business. In which case does the bank have a lien?

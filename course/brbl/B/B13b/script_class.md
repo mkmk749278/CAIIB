@@ -1,6 +1,6 @@
-# B13b · "The White Car: The Enforcement Directorate" · CLASS EDITION (r1, with cue sheet)
+# B13b · "The White Car: The Enforcement Directorate" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 7)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B3.6, B3.7 — FEMA, 1999: Directorate of Enforcement; assets held abroad (s. 37A).
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Belman Areca Bank, Belman (Janaki, Darius).

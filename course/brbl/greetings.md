@@ -52,3 +52,8 @@
 | B07 | I promise to pay Lobo five hundred rupees and one goat. Signed,… | In the light, one can see that a nought looks newer than the others. | Moodbidri Pillars Bank, Moodbidri (Prema, Wilson) |
 | B11 | Jacinta doesn't put the cheque down. She holds it up like a… | On it is a list of things that are forbidden, and lottery tickets are… | Kinnigoli Hill Bank, Kinnigoli (Flavia, Shashidhar) |
 | B08 | Four thousand, or forty? Nikhil holds the cheque against the window again.… | But you still don't know whom you're paying. | Shirva Garden Bank, Shirva (Celine, Umesh) |
+| B10 | It is for twenty-five lakh. It has two lines across it, and… | In it, a cheque in dollars. | Bantwal Ferry Bank, Bantwal (Zeenath, Gopal) |
+| B13b | They have black bags, and no time for tea. Nikhil draws them… | And he says that nothing has arrived. | Belman Areca Bank, Belman (Janaki, Darius) |
+| B14 | Look, says Jacinta. Here it says, sent. Eleven past two. And the… | Whose money would it have been? | Kumbhashi Lagoon Bank, Kumbhashi (Netra, Solomon) |
+| B19 | The box is no bigger than a matchbox, red, with a brass… | And the company needs forty lakh. | Hattiangadi Hill Bank, Hattiangadi (Betty, Ismail) |
+| B15 | Nikhil has laid ten coins into a bowl. This is half past… | And this here is my mother's land. | Trasi Beach Bank, Trasi (Ramola, Godwin) |
