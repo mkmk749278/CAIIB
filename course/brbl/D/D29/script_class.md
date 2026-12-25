@@ -111,7 +111,7 @@ N029 · To the one who buys the most valuable piece.
 
 ## Four lakh from the bank
 
-N030 · And now she comes to you, Priyanka, for the missing four lakh. As a security she offers her old grove. She'd still live there, and pick her coconuts. What are you getting then, if you don't get the land?
+N030 · And now she comes to your branch for the missing four lakh. As a security she offers her old grove. She'd still live there, and pick her coconuts. What are you getting then, if you don't get the land?
 > 5 C: "loan ₹4 LAKH against her GROVE, she stays there → bank gets ?" · H: 4 s
 
 N031 · A right in it. An interest. That's the whole trick.
@@ -138,7 +138,7 @@ N037 · Whoever gives is the mortgagor. Whoever receives, the mortgagee. Nagaven
 N038 · Mortgagor, mortgagee.
 > 5 C: "MORTGAGOR · MORTGAGEE"
 
-N039 · With gold it was a pledge, with a van hypothecation. With land?
+N039 · Gold, a van, and land. For each one, what's the security called?
 > 5 C: "GOLD = ? · VAN = ? · LAND = ?" · H: 5 s
 
 N040 · Pledge, hypothecation, mortgage.
@@ -162,7 +162,7 @@ N044 · Do the two witnesses have to be there at the same time?
 N045 · No. Each of them must've seen her sign, or heard from her that it's her signature.
 > 6 C: "✗ each saw the signing, or she acknowledged it"
 
-N046 · And if you could've known something and didn't want to look? It counts as known.
+N046 · And if you could've known something, and didn't want to look? Then the law says you knew it. That's constructive notice.
 > 6 C: "could've known, didn't LOOK → NOTICE all the same ( section 3 )"
 
 
@@ -189,7 +189,7 @@ N052 · A man's paid off his housing loan of twelve lakh. By which right does he
 N053 · Redemption.
 > 7 C: "RIGHT OF REDEMPTION"
 
-N054 · She has two mortgages with you, on the grove and on the shop. May she fetch one of them alone?
+N054 · She has two mortgages with you, on the grove and on the shop. May she redeem one of them alone?
 > 7 C: "2 mortgages, same bank → redeem ONE alone?" · H: 4 s
 
 N055 · Yes, unless something else was agreed.
@@ -198,7 +198,7 @@ N055 · Yes, unless something else was agreed.
 N056 · A wrong option says, section sixty-one abolishes mortgages. You know better now.
 > 7 C: "✗ "section 61 abolishes mortgages""
 
-N057 · And if three brothers own the land together? May one of them fetch out only his third?
+N057 · And if three brothers own the land together? May one of them redeem only his third?
 > 7 C: "co-owner redeems only HIS share → allowed?" · H: 4 s
 
 N058 · No.

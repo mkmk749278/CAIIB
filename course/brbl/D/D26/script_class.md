@@ -18,7 +18,7 @@ N001 · On the wall of a little room over the chemist's there hangs a paper kite
 N002 · Our first big customer, says Nilofer. Four lakh. And if we make a mistake, asks Kavya, does he take your father's house, or mine?
 > 1 S: a small room, a paper kite on the wall, two young women at one computer
 
-N003 · In a firm, both. In a company, neither, but there are two books and a board. So they take the thing in between, the Limited Liability Partnership. It was asked more than eighty times. And most of these questions are only about four numbers.
+N003 · In a firm, both. In a company, neither, but there are two books and a board. So they take the thing in between, the Limited Liability Partnership. Its Act is from two thousand eight. It was asked more than eighty times. And most of these questions are only about four numbers.
 > 1 C: "LLP: 2 PARTNERS · 6 MONTHS alone · 2 DESIGNATED partners · 120 DAYS"
 
 
@@ -48,7 +48,7 @@ N010 · Only if it wants.
 N011 · Now what's in the name? Limited liability. But partnership as well. So does the old Partnership Act count for it?
 > 2 C: "PARTNERSHIP ACT, 1932 applies to an LLP?" · H: 4 s
 
-N012 · No. This is asked with pleasure.
+N012 · No. The examiner likes to ask this.
 > 2 C: "✗ doesn't apply ( section 4 )"
 
 N013 · And if a word isn't explained in the LLP Act, where do you look?
@@ -57,7 +57,7 @@ N013 · And if a word isn't explained in the LLP Act, where do you look?
 N014 · In the Companies Act.
 > 2 C: "COMPANIES ACT, 2013"
 
-N015 · There's one of those words, for example. Can one LLP be the daughter of another one? The LLP Act says nothing about it. So by the Companies Act, if the one has more than half, or controls it.
+N015 · There's one of those words, for example. Can one LLP be the subsidiary of another one? The LLP Act says nothing about it. So by the Companies Act, if the one has more than half, or controls it.
 > 2 C: "LLP as a SUBSIDIARY of another LLP? → by the COMPANIES ACT: more than HALF, or CONTROL ✓"
 
 N016 · May it run a free kitchen?
@@ -171,7 +171,7 @@ N049 · And a co-operative society, is that a body corporate here?
 N050 · No.
 > 5 C: "✗"
 
-N051 · Each designated partner needs his own number, like a director.
+N051 · Each designated partner needs a number of his own, like a director. It's the D-P-I-N.
 > 5 C: "each designated partner: own IDENTIFICATION NUMBER ( DPIN )"
 
 
@@ -198,10 +198,10 @@ N057 · What does she get from it? If she forgets something, she only pays half 
 N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings. Where do the limits for a small one stand today? Twenty-five and forty lakh.
 > 6 C: "₹25 LAKH · ₹40 LAKH"
 
-N060 · And don't confuse it with the small company. What are its two numbers, and what are the two of the small LLP?
-> 6 C: "small COMPANY = ? · small LLP = ?" · H: 7 s
+N060 · And don't confuse it with the small company. That one has ten crore of capital and a hundred crore of turnover. The small LLP, you've just heard. So what are its two numbers?
+> 8 C: "small COMPANY: ₹10 crore · ₹100 crore → small LLP: contribution ? · turnover ?" · H: 6 s
 
-N061 · Ten crore and a hundred crore. And twenty-five lakh and forty lakh.
+N061 · Twenty-five lakh of contribution, and forty lakh of turnover.
 > 6 C: "₹10 / ₹100 CRORE · ₹25 / ₹40 LAKH"
 
 

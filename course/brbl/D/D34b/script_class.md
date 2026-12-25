@@ -27,7 +27,7 @@ N003 · The same thing's needed on the screen. Somebody who vouches for the key.
 N004 · On the lower storey there's somebody whom you can go to. You show who you are, and he gives you a certificate. This public key belongs to Lydia. That's the certifying authority.
 > 2 C: "CERTIFYING AUTHORITY: gives the CERTIFICATE "this public key belongs to LYDIA""
 
-N005 · And above it there's one for the whole country, that gives these their licence, and looks at their fingers. What's he called?
+N005 · And above it there's one for the whole country, who gives them their licence and watches their work. What's he called?
 > 2 C: "above: licenses and SUPERVISES them = ?" · H: 4 s
 
 N006 · The Controller. The Controller of Certifying Authorities.
@@ -60,16 +60,13 @@ N014 · Subscriber.
 
 ## The licence
 
-N015 · Who wants to vouch has to apply to the Controller, with a fee of at most twenty-five thousand. He may say no, but first he's got to hear him.
+N015 · Whoever wants to become a certifying authority has to apply to the Controller, with a fee of at most twenty-five thousand. He may say no, but first he's got to hear him.
 > 3 C: "licence: apply to the CONTROLLER, fee up to ₹25,000 · refusal only after HEARING"
 
 N016 · When it runs out he has to come back in time. How many days before? Forty-five.
 > 3 C: "45 DAYS"
 
-N018 · Something smells. For how many days may the Controller stop the licence without hearing him first?
-> 3 C: "LICENCE suspended without hearing: at most ? days" · H: 4 s
-
-N019 · Ten.
+N018 · And if something looks wrong? For how many days may the Controller stop the licence without hearing him first? Ten.
 > 3 C: "10 DAYS"
 
 N020 · And if a certifying authority stops Lydia's certificate? There it's a little longer. Fifteen.
@@ -87,7 +84,7 @@ N024 · Where can everybody see that a licence is gone?
 N025 · On a website that's open day and night.
 > 3 C: "WEBSITE, round the clock"
 
-N026 · And a foreign one?
+N026 · And a certifying authority from abroad?
 > 3 C: "FOREIGN certifying authority → ?" · H: 4 s
 
 N027 · The Controller may recognise it, if the Government's agreed before.
@@ -168,11 +165,11 @@ N048 · And you send it to some other address of theirs. They find it on Tuesday
 N049 · On Tuesday.
 > 6 C: "TUESDAY: when it's RETRIEVED"
 
-N050 · They hadn't named any address at all. When does it count as received?
-> 6 C: "NO address named → ?" · H: 4 s
+N050 · They hadn't named any address at all. Then it counts as received when it comes into any system of theirs. So it lands in Ayesha's private mailbox on Sunday, and she opens it on Tuesday. When was it received?
+> 5 C: "no address named → received when it enters ANY system of theirs · lands Sunday, opened Tuesday → ?" · H: 5 s
 
-N051 · Then when it comes into any system of theirs.
-> 6 C: "when it enters ANY of their systems"
+N051 · On Sunday.
+> 5 C: "SUNDAY"
 
 N052 · And from where was it sent? Raghu's sitting in the train to Pune, but his business is in Tumakuru. From where, then?
 > 6 C: "RAGHU in a TRAIN near Pune, business in TUMAKURU → sent from ?" · H: 4 s
@@ -261,7 +258,7 @@ N077 · Forty-five.
 
 ## Who's behind it
 
-N078 · So behind each key there's somebody, and behind him another one, says Nagaveni. That's exactly like with people. Tell me the two storeys, the ten and the fifteen, what Lydia has to guard, and when an e-mail's there.
+N078 · So behind each key there's somebody, and behind him another one, says Nagaveni. That's exactly like with people. Tell me the two levels, the ten and the fifteen days, what Lydia has to guard, and when an e-mail counts as received.
 > 9 C: "2 STOREYS? · 10 / 15? · her DUTY? · SENT when? RECEIVED when?" · H: 22 s
 
 N079 · The authority gives the certificate, and the Controller watches it. Ten days for a licence, fifteen for a certificate. She guards her private key, and reports it at once. And it's there when it comes in, not when it's read.

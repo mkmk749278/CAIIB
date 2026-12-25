@@ -140,6 +140,10 @@ jobs:
                   p.split('/')[2] for p in diff
                   if p.startswith('video/stage/') and len(p.split('/')) >= 4 and p.split('/')[2] != '_shared'
               })
+              # the branch says which lesson it is (gemini/stage-B01-r2). A push that also carried main's files rendered A00 (25 Dec 2026)
+              named = re.match(r'gemini/stage-(.+)-r\d+$', os.environ['GITHUB_REF_NAME'])
+              if named and os.path.isfile(f'video/stage/{named[1]}/stage.json'):
+                  bundles = [named[1]]
               if not bundles:
                   # fallback: any bundle with stage.json
                   bundles = sorted([
