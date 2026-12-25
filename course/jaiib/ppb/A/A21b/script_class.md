@@ -52,7 +52,7 @@ N010 · And since the first of July twenty twenty-six there is a new version of 
 
 > 1 C: "New: RB-IOS, 2026 · from 1 JULY 2026"
 
-N011 · Who stands under it? All the commercial banks and the rural banks. The cooperative banks as well, only the very small ones in the towns not.
+N011 · Who stands under it? All the commercial banks and the rural banks. The cooperative banks as well, except the very small ones in the towns.
 
 > 1 C: "Commercial banks · RRBs · State and Central Co-op Banks · urban co-op banks (non-scheduled: deposits Rs 50 crore +)"
 
@@ -64,7 +64,7 @@ N013 · An old trick in the paper: urban cooperative banks are left out. What do
 
 > 1 C: ""Urban co-operative banks are not covered" → true?" · H: 6 s
 
-N014 · Wrong. They are inside.
+N014 · Wrong. They are inside, except the very smallest ones.
 
 > 1 C: "FALSE · covered (scheduled, or deposits Rs 50 crore +)"
 
@@ -116,7 +116,7 @@ N025 · May a lawyer write for him? No. His daughter may do it, if he gives it t
 
 ## What he does not hear
 
-N026 · Not every anger belongs there. Our manager was rude, the boss of that bank is a bad man: against the persons at the top he takes nothing.
+N026 · Not every anger belongs there. Our manager was rude, or the boss of that bank is a bad man? A complaint against the people at the top he does not take.
 
 > 1 C: "NOT: general grievances against management or executives"
 
@@ -158,7 +158,7 @@ N035 · Now the number that the exam has asked so often. How much can he give? F
 
 > 1 C: "Disputed amount: NO LIMIT"
 
-N036 · But sometimes a mistake pulls more after it. Bhaskara could not buy the cloth, and so he lost the whole wedding order. That is a loss that follows.
+N036 · But sometimes a mistake pulls more after it. Bhaskara could not buy the cloth, and so he lost the whole wedding order. That is a loss that follows. The scheme calls it a consequential loss.
 
 > 1 C: "CONSEQUENTIAL LOSS = loss that follows from the mistake"
 
