@@ -1,6 +1,6 @@
 # A08 · "Sleeping Accounts and Nominees" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1, 2 and 4 of the plan of A08
+- Status: **c2 LOCKED (25 Dec 2026)** · 20 of 20 past questions · last two fresh listeners 9/8/9/9 and 9/9/9.5/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: A5.4 (inoperative accounts, unclaimed deposits, DEA Fund), A5.6 (nomination), A5.8 (claims, recalled from A07b), A5.9 (Bankers' Books Evidence Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Siddappa (retired railwayman), Harini and Manoj (young couple), Yusuf (tailor). Case: Kabini Commercial Bank, Nanjangud: Roopa, Prasanna, Jayanna, Leela.
@@ -118,7 +118,7 @@ N026 · A list of all these forgotten accounts goes to RBI once a year, within t
 
 > 1 C: "Annual return of unclaimed accounts: within 30 days of the calendar year's close"
 
-N027 · Now a different clock, and it has come up more often than all the others. Siddappa's nephew worked in Muscat, and he had a deposit here in US dollars. It was ready four years ago. Nobody came for it.
+N027 · Now a different clock, and it has come up more often than all the others. Siddappa's nephew worked in Muscat, and he had a deposit here in US dollars. It matured four years ago. Nobody came for it.
 
 > 1 C: "Unclaimed foreign-currency deposit, matured 4 years ago"
 
@@ -210,7 +210,7 @@ N048 · And if there is a will, the will decides who keeps it. A nomination does
 
 > 1 C: "Nomination never overrides a will or succession law"
 
-N049 · Harini looks at her husband. Then write my name first, he says. And while both of us live? Then no nominee gets anything. You know this rule from Narayan and Kamala.
+N049 · Harini looks at her husband. Then write my name first, he says. And as long as one of us is alive? Then no nominee gets anything. You know this rule from Narayan and Kamala.
 
 > 1 C: "Joint deposit: nominee's right only after ALL depositors die"
 
@@ -234,7 +234,7 @@ N054 · There the wife or husband is the nominee without any form, because the p
 
 > 1 C: "Atal Pension Yojana: spouse = default nominee, pension continues · named nominee gets the corpus after both"
 
-N055 · And if there is no nominee, and somebody dies? That was Shanta's case. Fifteen days for the bank. And up to fifteen lakh rupees without going to court.
+N055 · And if there is no nominee, and somebody dies? That was Shanta's case. The bank has fifteen days to settle it. And up to fifteen lakh rupees it pays without a court paper.
 
 > 1 C: "Recall: 15 calendar days · simple claim up to Rs 15 lakh · missing person below Rs 1 lakh"
 

@@ -82,7 +82,7 @@ N017 · Three things must be so. The money is there. The money is free, that mea
 
 > 1 C: "Sufficient funds · properly applicable · cheque properly drawn and presented"
 
-N018 · When is money there, but not free? You met that with Govindappa. A court order lies on it. Or the bank itself holds it for an old loan.
+N018 · When is money there, but not free? You met that with Govindappa. A court order or a tax order lies on it. Or the bank itself holds it for an old loan.
 
 > 1 C: "Not free: garnishee / attachment order · bank's lien · earmarked"
 

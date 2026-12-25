@@ -90,7 +90,8 @@ B16b,Kinds of letters of credit,B11.3
 B16c,Documents under a letter of credit,B11.4 B11.5
 B17,Kinds of bills,B13.1 B13.2
 B17b,"Bill finance: purchase, discount, rediscount",B13.3 B13.4
-B18,"Credit cards, home, personal and consumer loans",B14.1 B14.2 B14.3 B14.4
+B18,Credit cards,B14.1
+B18b,"Home, education, personal and consumer loans",B14.2 B14.3 B14.4
 B19,Priority sector: targets and shortfall,B15.1 B15.2 B15.4
 B20,Priority sector: categories and other routes,B15.3 B15.5 B15.6 B15.7
 B21,Farm loans and KCC,B16.1 B16.2 B16.3 B16.4 B16.5 B16.6 B16.7
