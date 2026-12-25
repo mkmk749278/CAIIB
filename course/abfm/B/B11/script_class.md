@@ -30,7 +30,7 @@ N004 · Thirty-two old questions ask only for this one number. By the end of the
 N005 · First the names. If you build abroad, or buy a big piece of a firm, that's a direct investment. You stay, and you have a say.
 > 2 C: "DIRECT INVESTMENT: long term, control · stable money, brings technology"
 
-N006 · Now turned round, somebody from abroad buys shares of an Indian company on the exchange. From ten per cent on it's direct, F-D-I. Below that it's portfolio, F-P-I.
+N006 · Now turned round, somebody from abroad buys shares of an Indian company on the exchange. Ten per cent or more is direct investment, F-D-I. Below that it's portfolio, F-P-I.
 > 2 C: "Into a LISTED Indian company: 10% or more = FDI · less than 10% = FPI · UNLISTED: always FDI"
 
 N007 · And portfolio money is called hot money. Why?
@@ -90,13 +90,13 @@ N023 · Ninety-three rupees forty-six.
 N024 · This is called interest rate parity. The spot rate, times one plus the rate at home, divided by one plus the rate over there.
 > 3 C: "INTEREST RATE PARITY: F = SPOT × (1 + HOME) ÷ (1 + FOREIGN)"
 
-N025 · Home on top. If you write the rate as rupees for a dollar, then the rupee stands on top. Rupees per dollar, so both rupee words stand on top.
+N025 · Home on top. If you write the rate as rupees for a dollar, then the rupee stands on top. The rate says rupees per dollar, so the rupee interest stands on top, too.
 > 3 C: "₹ per $ → ₹ interest ON TOP"
 
 N026 · And for two years? The same step twice.
 > 3 C: "2 years: F₂ = SPOT × [(1 + HOME) ÷ (1 + FOREIGN)]²"
 
-N027 · On a simple calculator it is a chain. Ninety, times one point nought eight, divided by one point nought four. And once again, times, divided.
+N027 · On a simple calculator it is a chain. Ninety, times one point zero eight, divided by one point zero four. And then the same once more, times and divided.
 > 3 B: "90 × 1.08 ÷ 1.04 × 1.08 ÷ 1.04 = 97.06"
 
 N028 · Ninety-seven rupees and six paise. If Tejas counts with ninety, he is wrong by seven rupees on each dollar.
@@ -132,7 +132,7 @@ N035 · There's a second way to look ahead. Not by interest, but by prices. If t
 N036 · The same formula, only with inflation in the place of interest. Purchasing power parity.
 > 5 C: "PURCHASING POWER PARITY: S₁ = SPOT × (1 + INFLATION home) ÷ (1 + INFLATION foreign)"
 
-N037 · Ninety, times one point nought five, by one point nought three?
+N037 · Ninety, times one point zero five, divided by one point zero three. What do you get?
 > 5 C: "90 × 1.05 ÷ 1.03 = ?" · H: 12 s
 
 N038 · Ninety-one rupees seventy-five.
@@ -153,13 +153,13 @@ N041 · Ninety-nine. One goes over the dollar, as if over a bridge. This is a cr
 N042 · And if the bank gives two prices, a bid rate at which it buys and an ask rate at which it sells? Then small times small, and large times large.
 > 6 C: "BID × BID · ASK × ASK"
 
-N043 · Eighty-four, and eighty-four twenty, for the dollar. The euro, one point nought eight, and one point nought eight two. The two prices for the euro in rupees?
+N043 · Eighty-four, and eighty-four twenty, for the dollar. The euro, one point zero eight, and one point zero eight two. The two prices for the euro in rupees?
 > 6 C: "USD/INR 84.00 / 84.20 · EUR/USD 1.0800 / 1.0820 → EUR/INR ?" · H: 25 s
 
 N044 · Ninety point seven two, and ninety-one point one nought.
 > 6 B: "84.00 × 1.0800 = 90.72 · 84.20 × 1.0820 = 91.10"
 
-N045 · But watch out. Sometimes the dollar stands in front both times. Eighty-four rupees for a dollar, a hundred and fifty yen for a dollar. Then you don't multiply. You divide.
+N045 · But watch out. Sometimes both rates are given for one dollar. Eighty-four rupees for a dollar, a hundred and fifty yen for a dollar. Then you don't multiply. You divide.
 > 6 C: "USD/INR 84 · USD/JPY 150: same base → DIVIDE"
 
 N046 · What does one yen cost?
@@ -279,7 +279,7 @@ N079 · Greenfield.
 N080 · Tell it now to somebody who wasn't here. A hundred rupees for a dollar, India ten per cent, America four, two years. Say the chain of keys.
 > 10 C: "Spot 100 · 10% · 4% · 2 years → keys?" · H: 14 s
 
-N081 · A hundred, times one point one, by one point nought four. And once more.
+N081 · A hundred, times one point one, by one point zero four. And once more.
 > 10 M: "F = S × (1 + home) ÷ (1 + foreign), each year again | higher interest → discount | PPP: inflation | cross: multiply through the $; same base → divide; bid × bid, ask × ask | cost = (1 + r)(1 + e) − 1 | FDI ≥ 10%, FPI < 10% | greenfield, brownfield | horizontal, vertical, conglomerate"
 
 N082 · Look up today's dollar rate and two interest rates, and work out the next two years for yourself.
