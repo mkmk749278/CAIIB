@@ -1,6 +1,6 @@
 # A04 · "Outside the Window: Business Environment Analysis" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8/7/8; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, mended by Claude · fresh blind listens: r1 7/8/7/8, r2 9/9/9/9, last points fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A1.8 — Business Environment Analysis (4 steps, ETOP/SAP, PESTEL, Porter's Five Forces, Strategic Group Mapping, Internal Audit & VRIO, SWOT, TOWS).
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Meenachil Commercial Bank, Kottayam (Parvathi, Gopinath, Faisal).
@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · It has rained on Hubballi since six in the morning, and Harsha has the face for it. The loan app was to open to customers on Monday. Now it will not.
+N001 · It has rained on Hubballi since six in the morning, and Harsha's face is just as gloomy. The loan app was to open to customers on Monday. Now it will not.
 
 > 1 C: "CAIIB Advanced Business and Financial Management · Module A · May / June 2027 · the loan app is late"
 
@@ -118,7 +118,7 @@ N026 · T is Technological. New products, research, machines that work alone, th
 
 > 1 C: "Tech in industry & banking: MRP, GPS, analytics · core banking, APIs, UPI rails, AI underwriting"
 
-N027 · Say the word properly, says Ranjani, because the paper likes to play with it. T is Technological. It is not Transformer, and not some other word that begins with transform. And it means the technology outside, in the world. Our own old server in the back room is not in PESTEL at all.
+N027 · Say the word properly, says Ranjani, because the paper likes to play with it. T is Technological. It is not Transformer, and not Transformational, or some other word that begins with transform. And it means the technology outside, in the world. Our own old server in the back room is not in PESTEL at all.
 
 > 1 C: "T = Technological ✓ · Transformally ✗ · Transformer ✗ · our own server ✗"
 
@@ -154,7 +154,7 @@ N035 · Two, the others. Finance companies and fintechs lower their price, and o
 
 > 1 C: "Banking macro link 2 & 3: Fintech/NBFC rivalry squeezes NIMs · Digital cuts cost but adds cyber/ops risk"
 
-N036 · One thing about these six boxes. They hold facts, and no praise or blame. You will not find a strength in there. And if the paper offers you Performance, Scientific or Local, those are not in there either.
+N036 · One thing about these six boxes. They hold facts, and no praise or blame. You will not find a strength in there. And if the paper offers you Performance, Scientific or Local for these letters, those are wrong, too.
 
 > 1 C: "PESTEL = neutral external facts · Not Performance, Scientific, Local, Production, or Price"
 
@@ -264,7 +264,7 @@ N061 · Our people, and what they can do. Our money. The building and the machin
 
 > 1 C: "Internal and controllable: people and skills · money · assets and machines · structure · culture · processes"
 
-N062 · So an employee can never sit in PESTEL. For the inside we have four other tools. The Value Chain you know, from the biscuits. Core Competencies are the few things that we do better than anybody. GAP analysis measures how far we are from where we want to be. And the fourth one is new today, VRIO.
+N062 · So an employee can never sit in PESTEL. For the inside we have four other tools. The Value Chain you know, from the biscuits. It shows which step inside the firm adds value. Core Competencies are the few things that we do better than anybody. GAP analysis measures how far we are from where we want to be. And the fourth one is new today, VRIO.
 
 > 1 C: "INTERNAL tools: VRIO · Value Chain · Core Competencies · GAP analysis"
 
