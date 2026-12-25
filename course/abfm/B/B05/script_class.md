@@ -123,7 +123,7 @@ N032 · Suppose the neighbour's eight crore shrinks to four. His workshop still 
 N033 · There the leverage is undefined, for you'd divide by zero again. You know this from the first bar.
 > 5 C: "At FBEP: DFL UNDEFINED (infinite)"
 
-N034 · And if he earns only three crore? Then the workshop works, and the owner still makes a loss. Three divided by minus one, minus three. A negative leverage.
+N034 · And if he earns only three crore? Then the workshop still makes an operating profit, and the owner makes a loss. Three divided by minus one, minus three. A negative leverage.
 > 5 B: "EBIT 3, interest 4 → EBT −1 → DFL = 3 ÷ (−1) = −3"
 
 N035 · Now an odd question from the paper, and it came at least four times. A business is below break-even, but its E-B-I-T is positive. To what does this belong?
@@ -147,7 +147,7 @@ N039 · More than one, he stands above his break-even point, and profit and E-P-
 N040 · Should Shailaja borrow at all? There's one single comparison. What does her whole money earn, and what does the bank want?
 > 6 C: "RETURN ON INVESTMENT (ROI) ↔ COST OF DEBT, before tax"
 
-N041 · In her company fifty crore are at work, and they earn eight. That's sixteen per cent. Tejas from the bank wants twelve. So with each borrowed rupee she keeps four paise for herself.
+N041 · In her company fifty crore of capital is at work, and it earns eight crore. That's sixteen per cent. Tejas from the bank wants twelve. So with each borrowed rupee she keeps four paise for herself.
 > 6 B: "ROI = 8 ÷ 50 = 16% > 12% → FAVOURABLE"
 
 N042 · This is called trading on equity. If the return were only ten, she'd pay two paise on top for each rupee. Unfavourable.
@@ -156,7 +156,7 @@ N042 · This is called trading on equity. If the return were only ten, she'd pay
 N043 · So why does somebody use this bar at all? Among the options stood less risk, steadier cash, and less working capital. All wrong. He wants to increase the profit of the owners.
 > 6 C: "Purpose: INCREASE PROFITABILITY for shareholders · ✗ less risk · ✗ steady cash flow"
 
-N044 · And with Tejas's five crore? Sixty lakh interest, that's zero point six crore. So eight divided by seven point four. A very short bar.
+N044 · And with Tejas's five crore, at twelve percent? The interest is sixty lakh, that's zero point six crore. Eight less zero point six is seven point four. So eight divided by seven point four. A very short bar.
 > 6 B: "₹5 crore × 12% = 0.60 → 8 ÷ 7.4 = 1.08"
 
 N045 · One more sentence that was asked. A firm takes debentures, and pays thirty-two thousand rupees more interest each year. Which leverage rises, the financial or the operating one?
@@ -189,16 +189,16 @@ N052 · And he looks at three other small ratios. Debt by equity. How many rupee
 N053 · Then the whole assets by equity. The equity multiplier. If debt and equity are forty each, then eighty by forty, two. It is always one more than the ratio before.
 > 7 B: "EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 80 ÷ 40 = 2 = 1 + D/E"
 
-N054 · And you meet it again in the DuPont formula, as the last of the three parts of the return on equity.
+N054 · And it comes back in the DuPont formula. There the return on equity is split into three parts, and this is the third.
 > 7 C: "DuPont: ROE = margin × turnover × EQUITY MULTIPLIER"
 
-N055 · And if you don't want to trust old books, take today's market values. Debt by debt plus equity. Then it is called leverage based on present value.
+N055 · And if you don't trust the old book values, take today's market values. Debt divided by debt plus equity. Then it's called leverage based on present value.
 > 7 C: "PRESENT-VALUE based: D ÷ (D + E), at market values"
 
 
 ## Case: Kollur Paper, Byndoor
 
-N056 · Five marks from the coast. Anitha leads Kollur Paper. Her E-B-I-T is thirty-six lakh. Assets two hundred and forty lakh, half of them from a loan at ten per cent, half from the owners. No preference shares.
+N056 · A case, five marks. We go to the coast. Anitha leads Kollur Paper. Her E-B-I-T is thirty-six lakh. Assets two hundred and forty lakh, half of them from a loan at ten per cent, half from the owners. No preference shares.
 > 8 C: "Case · Kollur Paper, Byndoor · Anitha · EBIT ₹36 L · assets ₹240 L · loan ₹120 L at 10% · equity ₹120 L"
 
 N057 · Stephen, the credit officer, has five questions.

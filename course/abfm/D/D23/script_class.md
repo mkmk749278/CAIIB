@@ -48,10 +48,10 @@ N010 · May it know at the listing which firm it's going to buy?
 N011 · No. If they've secretly agreed already, that's forbidden.
 > 2 C: "✗ NO TARGET identified before the IPO"
 
-N012 · Now a question whose key was wrong twice. Which isn't a mark of a SPAC? It has no business of its own. It's listed on a stock exchange. It collects money by an I-P-O. It has a time limit.
-> 2 C: "NOT a mark: no business of its own / LISTED / money by IPO / TIME LIMIT ?" · H: 7 s
+N012 · Now a question whose printed key was wrong twice. It has no business of its own. It's listed on a stock exchange. It collects money by an I-P-O. It has a time limit. How many of these four are true of a SPAC?
+> 2 C: "no business of its own / LISTED / money by IPO / TIME LIMIT → how many are TRUE?" · H: 7 s
 
-N013 · All four are marks. The printed key said once the first and once the second. If you get such a question, look for something like, it has three years of business behind it.
+N013 · All four. The exam asked which one is not a mark of a SPAC. The printed key said once the first and once the second. If you get such a question, look for something like, it has three years of business behind it.
 > 2 C: "ALL 4 are true · false would be: "3 years of operating history""
 
 
@@ -93,7 +93,7 @@ N023 · Yes. That sounds mad, but we'll see why he does it.
 N024 · Can a SPAC be listed on the exchange in Mumbai? A committee recommended it in twenty twenty-two. But there's no rule for it yet.
 > 4 C: "MUMBAI ( NSE, BSE ): NO rules for SPACs yet · recommended by the COMPANY LAW COMMITTEE, 2022"
 
-N025 · In GIFT City, though, it's allowed. There's another authority there, and it has rules of its own since twenty twenty-four. The offer there is made at a fixed price, not by bidding.
+N025 · In GIFT City, though, it's allowed. The authority there is a different one, IFSCA, and since twenty twenty-four it has had rules for this. The offer there is made at a fixed price, not by bidding.
 > 4 C: "GIFT CITY: ALLOWED · IFSCA ( Listing ) Regulations, 2024"
 
 N026 · Has an Indian firm ever done it? Yes, in America. A company for wind and sun, in August twenty twenty-one. ReNew Power.
@@ -102,7 +102,7 @@ N026 · Has an Indian firm ever done it? Yes, in America. A company for wind and
 N027 · And because the letters look alike, two others get mixed in. An S-P-V is a box, too, but it's not listed, and nobody votes in it. You put one single project into it, a motorway, so that if it fails it doesn't pull the parent down with it.
 > 4 C: "SPV = SPECIAL PURPOSE VEHICLE: separate box for ONE project · protects both sides if one fails · NOT a listed shell"
 
-N028 · And S-F-A-C was the one with the farmers. So. A road project in a company of its own. An empty listed company looking for a firm. Small farmers and e-NAM.
+N028 · And S-F-A-C has nothing to do with either, it works for small farmers. Now put the names to them. A road project in a company of its own. An empty listed company looking for a firm. Small farmers and e-NAM.
 > 4 C: "road project in its own company = ? · empty listed company = ? · small farmers, e-NAM = ?" · H: 8 s
 
 N029 · S-P-V, SPAC, S-F-A-C.
@@ -138,7 +138,7 @@ N037 · Stricter supervision. That isn't one.
 
 ## What's bad about it?
 
-N038 · Now Mr. Ponnappa takes a cake. This is the firm. The cousin gets a fifth, for almost nothing. The people with the tickets get some. The bank gets its fee. How much is left for the others?
+N038 · Now Mr. Ponnappa takes a cake. This is the firm. The cousin, who's the sponsor, gets a fifth for almost nothing. Whoever holds a warrant, the ticket for one more share, gets some. The bank gets its fee. How much is left for the others?
 > 6 S: a cake with several slices already taken out
 
 N039 · Less than they think. That's called dilution. And it gets worse when many take their money out. The cousin's piece stays as large as before.
@@ -159,7 +159,7 @@ N043 · Hardly anything. She's listed, but without the money she wanted.
 N044 · Fourth, look at how it went afterwards. Many of these shares stood far below ten dollars a year later. They'd checked too quickly, and promised too much.
 > 6 C: "4 WEAK results after the merger · checks done in a hurry"
 
-N045 · America has reacted. Since July twenty twenty-four, whoever promises fairy tales about the next five years has to answer for it. The old protection for forecasts is gone.
+N045 · America has reacted. Since July twenty twenty-four, whoever makes wild promises about the next five years can be sued for it. The old protection for forecasts is gone.
 > 6 C: "US rules since 1 JULY 2024: no more SAFE HARBOUR for forecasts · target signs too · full table of dilution"
 
 N046 · And now a question that you must answer as the exam wants it. Which one's not a danger with a SPAC? He finds no firm. He pays too much. The authorities say no. Or, the shares can't be sold after the merger.

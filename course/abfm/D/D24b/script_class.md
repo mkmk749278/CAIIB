@@ -66,7 +66,7 @@ N016 · On the sixth sits the one with the key, the keeper of the box. And on th
 N017 · I-F-S-C-A.
 > 2 C: "IFSCA"
 
-N018 · Now the exam's joke. Which of these don't sit at the table: sponsor, target company, public investors, or an automatic club on the blockchain with a pot of coins?
+N018 · Now the exam's joke. Which of these doesn't sit at the table: sponsor, target company, public investors, or an automatic club on the blockchain with a pot of coins?
 > 2 C: "NOT a party: SPONSOR / TARGET / PUBLIC INVESTORS / a DAO with a liquidity pool ?" · H: 6 s
 
 N019 · The club with the coins. The other three are the basic ones.
@@ -90,13 +90,13 @@ N023 · Now to the box in the middle. How much of the money from the listing goe
 N024 · All of it. In America it's called a trust account, in GIFT City an escrow account. It's held by somebody independent.
 > 3 C: "100% · US: TRUST account · GIFT CITY: interest-bearing ESCROW account with an INDEPENDENT CUSTODIAN"
 
-N025 · What may the keeper do with it? He may put it into short State papers, that's all. Quite safe, and quickly turned into money.
+N025 · What may the keeper do with it? He may put it only into short-term Government papers. Quite safe, and quickly turned into money.
 > 3 C: "may hold only: short GOVERNMENT papers, money-market funds ( US: ≤ 185 days ) · GIFT CITY: short-term, investment grade"
 
 N026 · Mr. Whitcombe says, shares are doing so well right now, let's put half of it into shares until we've found a firm. May he do that?
 > 3 C: ""Let's buy SHARES with the trust money meanwhile." → ?" · H: 4 s
 
-N027 · No. Never. In the exam that's the clause that doesn't exist, and it came twice.
+N027 · No. Never. The exam puts this in as the wrong option, and it came twice.
 > 3 C: "✗ NOT a SPAC clause: investing the trust in shares for higher return"
 
 N028 · And when does the keeper open the lock? Only for a few things. If there's a merger. If somebody gives back his share. If the time's up. And for the tax on the interest.
@@ -108,7 +108,7 @@ N029 · The sponsor needs a new office, and his lawyer sends a bill. Does the bo
 N030 · No. That comes out of his own pocket.
 > 3 C: "✗ from the sponsor's own money"
 
-N031 · In GIFT City he can get at the interest for running costs. But only if the other shareholders agree by special resolution, that's three quarters. His own votes don't count.
+N031 · In GIFT City he can use the interest for running costs. But only if the other shareholders agree by special resolution, that's three quarters. His own votes don't count.
 > 3 C: "GIFT CITY: interest for running costs → SPECIAL RESOLUTION of holders OTHER than sponsors"
 
 N032 · And whose is the interest, by the way? The sponsor's, the bank's, or the shareholders'?
@@ -151,12 +151,12 @@ N043 · No. He gets nothing from the box. Only public shares are counted.
 > 4 C: "✗ only PUBLIC shares"
 
 N044 · Now Mr. Whitcombe's box. Two hundred million dollars, twenty million public shares, nine million of interest. And two hundred fifty thousand dollars of that went to the tax office. How much is one public share worth?
-> 4 B: "( 200 + 9 − 0.25 ) ÷ 20 = ?" · H: 13 s
+> 4 B: "( 200 + 9 − 0.25 ) ÷ 20 = ?" · H: 18 s
 
-N045 · Ten dollars and forty-four cents, nearly.
+N045 · Two hundred and nine, less a quarter, is two hundred eight point seven five million. Divided by twenty, that's ten dollars and forty-four cents, nearly.
 > 4 B: "208.75 ÷ 20 = 10.4375 dollars"
 
-N046 · The share's trading at nine dollars and ninety on the exchange. You don't like solar dryers. Do you sell it on the exchange, or give it back?
+N046 · The share's trading at nine dollars and ninety on the exchange. Suppose you don't like the firm they've picked, the solar dryers. Do you sell it on the exchange, or give it back?
 > 4 B: "exchange 9.90 · trust 10.44 → sell or REDEEM?" · H: 5 s
 
 N047 · You give it back. Forty-four cents more than you paid, and fifty-four more than on the exchange.
@@ -249,7 +249,7 @@ N072 · Yazhini draws herself a plate on Mr. Whitcombe's picture. Tell her who t
 N073 · Sponsor, investors and bank. Then the firm and the fresh money. And the keeper and the watchman. It opens for a merger, for people who leave, and at the end. And for tax. The value is the money and the interest, divided by the public shares.
 > 7 M: "CHAIRS: SPONSOR · PUBLIC INVESTORS · BANK · TARGET · PIPE ( no redemption ) · TRUSTEE · REGULATOR | BOX: 100% of the IPO, independent keeper, safe short papers, never shares · interest = public holders' | OPENS: merger, redemption, liquidation, tax | GIFT CITY: ≥ 50% of the fee waits · interest only by special resolution without sponsors · one bad sponsor = no listing | VALUE per share = ( trust + interest − tax ) ÷ PUBLIC shares"
 
-N074 · Work it out: eight hundred crore in the box, eight crore public shares, thirty-two crore of interest. What's one worth?
+N074 · And one sum for you, after class. Eight hundred crore in the box, eight crore public shares, thirty-two crore of interest. Work out what one is worth.
 > 7 B: "Your task: ( 800 + 32 ) ÷ 8 = ?"
 
 N075 · Is that enough for us? asks Kabir. Ten million would be enough, he's got two hundred. That's just it, says Mr. Ponnappa. It's too much. He isn't allowed to buy such a small one. Yazhini puts down her pencil.

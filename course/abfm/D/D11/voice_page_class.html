@@ -1,0 +1,150 @@
+<title>D11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Seven glossy brochures + Without a number, nothing + The first drawer + The third drawer + How much, and from whom? + A private sale of public shares + Only for professionals + One house, three funds + The quick round + Biscuits back in (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Swathi tips her bag out onto the counter. Seven brochures. On one there's a rocket, on another a tower, on the third a man with folded arms. All of them want the bank's money. And on every one of them it says in small print: registered with SEBI. Then they're all the same, says Kabir. Mr. Ponnappa pulls out the three drawers of the counter. Forms, stamps, biscuits. He takes everything out. SEBI has three drawers for such funds. In which one a fund lies decides what it may do, how much it may borrow, and how long you wait for your money. This was asked more than twenty times. First the ground rule. Whoever collects money from rich people and institutions, and invests it by a plan, is an alternative investment fund, in short AIF. May he begin and register later? No. First the certificate from SEBI, then the money. It's a duty, since twenty twelve. And he may not invite the public. No poster, no television. He asks people privately, and at most a thousand in one scheme. But not everybody who manages money for others is such a fund. A family puts its money into its own trust. A firm keeps a trust for the shares of its staff. Do they need the certificate? No. These are left out. And others too that already have a watchman, for example the companies that buy bad loans, because RBI watches those. And the watchman for our seven brochures is SEBI. So what does RBI still have to say about them? It only tells its banks how much they may put into them. Mr. Ponnappa opens the top one. In here go the funds that the country likes. They put money into something that helps others, too. Young firms. Small enterprises. Roads and power lines. Social projects. Which of the seven brochures belongs in here? One shows a rocket and says, we put money into young medical firms. The other says, we buy whole cement works. The one with the rocket. And the cement works? That's private equity. It goes into the second drawer. That one is simply for everything that fits neither the first nor the third. The one with the tower belongs there, too. It buys office buildings. How does such a property fund differ from the others? The exam wants one sentence. You need much more money at the start. A tower isn't sold in slices. And they come in four kinds, from quiet to wild. A building in the best street, fully rented out, is called core. If you have to improve it a little, core plus. If you rebuild it, value added. And the empty field on which you want to build one day is opportunistic. Which of the four can lose you the most? Opportunistic. There's no rent yet, only a plan. Now the brochure with the man with folded arms. We buy and sell every day, it says, we bet on rising and on falling prices, and we work with borrowed money. That belongs in the third one. There are two things that only the third drawer may do. It may use borrowed money as a normal part of its plan, up to twice its own value. And it may be open. Do you remember what open means for a fund? You can go in and out while it's running. And the other two? They're closed. Whoever is in stays in, for at least three years. Close the drawers and tell me. Private equity? Angel fund? Hedge fund? Two, one, three. And a sentence from the exam. Specialised funds that use diverse or complex trading strategies, and may employ leverage through listed and unlisted derivatives. Which category? Three. That's word for word from regulation three, four, c. Some papers only print this number. And is there a fourth? In one paper it was offered. No. Three. The first and the second drawer may not work with borrowed money. But what if there's a gap for two weeks? The deal is signed on Monday, the money from the insurer comes on Friday. For that there's a small door, and it has three locks. For at most thirty days. At most four times a year. And at most ten percent of the money that can be invested. All three together. A fund in the second drawer has four hundred crore. It wants to borrow thirty crore for twenty days, for the second time this year. Check the three locks. Seven and a half percent, twenty days, second time. All open. And how much could it borrow at most? Forty crore. Next. May a fund put everything into one single firm? That would be a bet and not a fund. In the first and the second drawer it may put in a quarter at most. In the third, a tenth. Our fund with four hundred crore falls in love with a forging shop, and wants to give it a hundred twenty crore. May it? No. A hundred is the limit. But there's a special kind, only for very large and accredited investors. It's called a large value fund, and there the limit is doubled. So how much is it in drawer two? And in drawer three? Fifty, and twenty. Many write fifty for the third one too. And the entrance fee? You know it from Charulata's fund. A scheme has at least how much? And one investor puts in at least how much? Twenty crore, and one crore. For an accredited investor there's no minimum, and an angel fund has none either. One brochure is left over. We give money to listed companies, it says, but not through the exchange. Kabir frowns. If a firm is on the stock exchange, why does it need somebody in a back room? Because it's quick. Think of a listed firm that makes tyres. It needs two hundred crore by next month. A public issue takes many months. So it rings up three large investors and sells them new shares directly, a little cheaper. The money is private. The firm is public. In English it makes a word that sounds like plumbing. Private investment in public equity. PIPE. It may be shares, preference shares, or paper that turns into shares later. Also warrants, and you know those from the class about the right to buy later. How much do you pay there at once? Twenty-five percent. The other seventy-five within eighteen months. And then you can't sell for a while, usually six months. That's the lock-in. After that you sell on the exchange, quite normally. That's the great difference from Mr. Saldanha. He has to search for a buyer for years. Two deals. A fund buys new shares of a listed tyre company, directly. A fund buys the whole of an unlisted spinning mill. Which one is a PIPE? The first. The name says it, public equity. And into which drawer does this brochure go? Such a fund buys listed shares and trades with them. Into the third, together with the hedge funds. So that nobody gets the shares far too cheaply, SEBI prescribes a floor price. The average of the last ninety trading days, or of the last ten, whichever is higher. The old books still say twenty-six weeks. A listed firm has a second quick way. It sells only to large professional houses: mutual funds, insurers, banks, foreign funds. That's a qualified institutions placement, QIP. A rich dentist wants to take part. And the founder of the firm too. May they? Neither. Only institutions. The floor here is the average of the last two weeks. And if the shareholders agree, it may be up to five percent below. Say the average is four hundred rupees. What's the lowest price? Three hundred eighty. Now both beside each other. Two weeks, only institutions. Ninety or ten days, other investors too. Which one is the QIP? The first one. A case, five marks. In Vellore, Nirmala looks after the rules of the Palar fund house. It has three funds. Fund A pays for bridges and has two hundred crore. Fund B buys grown-up firms and has four hundred. Fund C trades in shares and has one hundred fifty. One. Which category is each of them? One, two, three. Two. Investors of fund C want to be able to get out every month. Is that possible? And those of fund B want the same. For C, yes. It may be open. For B, no. Closed, for at least three years. Three. Fund A has a gap and wants to borrow twenty-five crore for ten days. May it? No. That's twelve and a half percent, and ten is the limit. Twenty crore would do. Four. How much may fund C put into one single firm, if it isn't a large value fund? Ten percent, fifteen crore. Five. It buys new shares directly from a listed car parts maker. What's that called, and until when is it stuck? PIPE, usually six months. Six short ones. One. How many categories? Three. Two. In which year were the rules made? Twenty twelve. Three. A fund that lends to firms, private credit. Which drawer? The second. Four. How many investors at most in one scheme? A thousand. Five. Up to how much may the third category work with borrowed money? Twice its net assets. Six. Empty land, great risk. Which kind of property fund? Opportunistic. The seven brochures are in their drawers. What's in the first, the second and the third? And what may only the third do? In the first, what helps the country. In the second, private equity, credit and property. In the third, the traders. And only that one may borrow as part of its plan, and stay open. Look up one fund that you've heard of. Which drawer? You find the answer in the small print at the bottom. Swathi puts the biscuits back. One question remains. On the brochure with the cement works it says, five hundred crore, ready to invest. Where is all that money lying? she asks. Mr. Ponnappa laughs out loud. Nowhere, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

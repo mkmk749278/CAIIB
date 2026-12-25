@@ -66,7 +66,7 @@ N015 · Yes. For it's he who'll be bound.
 N016 · And the agent?
 > 3 C: "AGENT: must be a major?" · H: 4 s
 
-N017 · No. Anybody can be it, even Kavya.
+N017 · No. Anybody can be an agent. Kavya's only sixteen, and it's valid.
 > 3 C: "✗ ANY person ( section 184 ), a MINOR too"
 
 N018 · And here's the price. If Kavya makes a stupid mistake, Nagaveni can't hold her responsible for it, because she's a minor.
@@ -81,7 +81,7 @@ N020 · No. The boy's the principal there, and he can't be.
 N021 · What does Kavya get for it? Nagaveni's promised her nothing. Does agency need a consideration?
 > 3 C: "AGENCY without payment → valid?" · H: 4 s
 
-N022 · It's valid. Agency needs no consideration.
+N022 · Yes, it's valid. Agency needs no consideration.
 > 3 C: "✓ NO CONSIDERATION needed ( section 185 )"
 
 N023 · Major principal, major agent, consideration. Which one's essential?
@@ -93,11 +93,8 @@ N024 · Only the first.
 
 ## Four doors
 
-N025 · And how does it begin? Through the first door, express, you simply say it, or you write it. What's the paper called on which it's written?
-> 4 C: "1. EXPRESS: spoken or written → the paper = ?" · H: 4 s
-
-N026 · A power of attorney. In the bank a mandate, too.
-> 4 C: "POWER OF ATTORNEY · MANDATE"
+N025 · And how does it begin? Through the first door, express. You simply say it, or you write it down in a power of attorney. In the bank there's the mandate, too.
+> 4 C: "1. EXPRESS: spoken or written · POWER OF ATTORNEY · MANDATE"
 
 N027 · Through the second, implied, nobody says anything. For years Raghu's been fetching goods from the shop on Nagaveni's account, and she's always paid.
 > 4 C: "2. IMPLIED: from conduct, the ordinary course of things"
@@ -150,7 +147,7 @@ N041 · On the road the axle breaks, and it's raining on the sacks. She can't re
 N042 · Yes. In need she may do what a sensible person would do with his own.
 > 5 C: "✓ EMERGENCY ( section 189 ): what a person of ordinary prudence would do"
 
-N043 · And the ears count, too. While they're bargaining, the trader says to her, five sacks are from last year. She forgets to tell. Does Nagaveni know it, before the law?
+N043 · And what the agent hears counts, too. While they're bargaining, the trader says to Kavya, five sacks are from last year. She forgets to pass it on. Does Nagaveni know it, before the law?
 > 5 C: "the seller told KAVYA about a fault → does NAGAVENI know it?" · H: 5 s
 
 N044 · Yes. What the agent hears at his work, the principal's heard.
@@ -222,7 +219,7 @@ N063 · And if the bank's told him inside, no loans over ten lakh, but nobody ou
 N064 · No. It only works against people who were told.
 > 7 C: "✗ only if they were TOLD"
 
-N065 · Then there are the ones from trade. The factor has the goods with him, and sells them in his own name. The broker only brings two together, and holds nothing.
+N065 · Then there are special agents in trade. The factor keeps the goods with him, and sells them in his own name. The broker only brings buyer and seller together, and holds nothing.
 > 7 C: "FACTOR: has the goods, sells in his own name, general lien · BROKER: brings two together, no possession"
 
 N066 · And the man with the hammer?
@@ -276,7 +273,7 @@ N080 · She counts as knowing it.
 
 ## The quick round
 
-N081 · Six short ones. One. How many parties has an agency?
+N081 · Six short ones. One. How many parties are there in an agency?
 > 9 C: "Q1. = ?" · H: 3 s
 
 N082 · Three.

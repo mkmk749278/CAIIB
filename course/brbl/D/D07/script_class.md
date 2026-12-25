@@ -27,11 +27,8 @@ N003 · You could answer that today. Who owns, who holds? But this time she isn'
 N004 · In the Contract Act it's one line, section a hundred seventy-two. Pledge is the bailment of goods as security, for the payment of a debt or for a promise.
 > 2 C: "PLEDGE ( SECTION 172 ): bailment of goods as SECURITY for payment of a DEBT or performance of a PROMISE"
 
-N005 · Whoever gives is called the pawnor. Whoever receives is the pawnee. Nagaveni's what, and the bank's what?
-> 2 C: "Nagaveni = ? · bank = ?" · H: 5 s
-
-N006 · Pawnor, pawnee.
-> 2 C: "PAWNOR · PAWNEE"
+N005 · Whoever gives is called the pawnor. Whoever receives is the pawnee. So Nagaveni's the pawnor, and the bank's the pawnee.
+> 2 C: "Nagaveni = PAWNOR · bank = PAWNEE"
 
 N007 · And now tell her. The bangles are lying in the strong room. Who owns them, who has the possession?
 > 2 C: "OWNERSHIP = ? · POSSESSION = ?" · H: 5 s
@@ -96,16 +93,16 @@ N024 · Yes. For the debt, for the interest, and for what it necessarily cost to
 N025 · Then there's a flood, and the bank has to have the strong room pumped out for a lot of money, so that the things are saved. That's not an ordinary expense. May it keep the bangles for this as well?
 > 4 C: "EXTRAORDINARY expense to save the goods → keep the gold for it?" · H: 5 s
 
-N026 · No. It can ask for the money, and go to court for it. But it can't keep the gold for that.
-> 4 C: "✗ can't RETAIN · ✓ may SUE ( section 175 )"
+N026 · No. For that it can't keep the gold.
+> 4 C: "✗ can't RETAIN for an extraordinary expense"
 
-N027 · Ordinary cost, keep. Extraordinary cost, what?
-> 4 C: "necessary → RETAIN · EXTRAORDINARY → ?" · H: 3 s
+N027 · But it did save her bangles. How does it get this money, then?
+> 4 C: "EXTRAORDINARY expense → how to recover?" · H: 4 s
 
-N028 · Sue.
-> 4 C: "SUE"
+N028 · It asks for it, and if she doesn't pay, it sues her.
+> 4 C: "✓ may SUE ( section 175 )"
 
-N029 · Two months later she fetches another fifty thousand, and nobody says anything about the bangles. Do they stand for the second loan, too?
+N029 · Two months later she borrows another fifty thousand, and nobody says anything about the bangles. Do they cover the second loan, too?
 > 4 C: "a LATER loan, nothing said → do the bangles secure it?" · H: 5 s
 
 N030 · Yes. The Act presumes it.
@@ -120,7 +117,7 @@ N032 · Not by the pledge, unless it was agreed.
 
 ## When she doesn't pay
 
-N033 · Suppose the day comes, and she can't. What can the bank do? It has two ways. It can sue, and it keeps the gold in the meantime. Or it sells.
+N033 · Suppose the day comes, and she can't pay. What can the bank do? It has two ways. It can sue, and it keeps the gold in the meantime. Or it sells.
 > 5 C: "DEFAULT ( section 176 ): SUE and keep the gold · OR SELL the gold"
 
 N034 · But before it sells it has to do one thing, and this was asked again and again. What?
@@ -135,7 +132,7 @@ N036 · And if she signed at the beginning, the bank may sell without telling me
 N037 · That doesn't help the bank. The notice can't be signed away.
 > 5 C: "✗ NOTICE can't be waived"
 
-N038 · Now it's sold. She owed a hundred thousand and nine thousand interest. The gold brings one lakh thirty thousand. How much is left, and whose is that?
+N038 · Now it's sold. She owed one lakh, and nine thousand of interest. The gold brings one lakh thirty thousand. How much is left over, and whose is it?
 > 5 B: "1,30,000 − 1,00,000 − 9,000 = ? · whose?" · H: 8 s
 
 N039 · Twenty-one thousand, and it's hers.
@@ -162,7 +159,7 @@ N044 · Raghu's delivery van is financed by the bank as well. But he drives it e
 N045 · No. Nobody's handed over anything. It's hypothecation.
 > 6 C: "✗ HYPOTHECATION: borrower keeps POSSESSION"
 
-N046 · In the Contract Act you look for this word in vain. It's in the law of the year two thousand two, that you know from bad loans.
+N046 · You won't find this word in the Contract Act. It's defined in the SARFAESI Act of two thousand two, the law on bad loans.
 > 6 C: "defined in SARFAESI ACT, 2002, section 2 ( 1 )( n ) · not in the Contract Act"
 
 N047 · May the bank sell the van without having it, as with the bangles?
@@ -177,7 +174,7 @@ N049 · And when it has taken it, what's it become now?
 N050 · A pledge.
 > 6 C: "PLEDGE"
 
-N051 · Why doesn't the bank just always take a pledge? A baker needs his flour every day. If you had the key, he couldn't bake. So the flour stays with him, and the bank still has a right in it. That's the next class, hypothecation. Who holds the goods there, the bank or the baker?
+N051 · Why doesn't the bank just always take a pledge? A baker needs his flour every day. If you had the key, he couldn't bake. The bank can have a right in it all the same. That's hypothecation again. Who holds the goods there, the bank or the baker?
 > 6 C: "stock that MOVES every day → HYPOTHECATION · goods held by ?" · H: 4 s
 
 N052 · The baker.
@@ -198,7 +195,7 @@ N055 · Now something unpleasant. What if the bangles belonged to her sister? As
 N056 · The first one's a dealer who sells for others, the mercantile agent. The owner gave him the goods himself, and he pledges them in his ordinary business.
 > 7 C: "1. MERCANTILE AGENT, has goods or papers with the owner's CONSENT ( section 178 )"
 
-N057 · Who a mercantile agent is, you'll find in another Act. In the one about selling goods.
+N057 · What a mercantile agent is, stands in another Act, the one on the sale of goods.
 > 7 C: "defined in the SALE OF GOODS ACT, 1930"
 
 N058 · The second one got the thing by a trick. The contract can be cancelled, but nobody's done it yet.

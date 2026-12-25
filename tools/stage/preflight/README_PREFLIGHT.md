@@ -30,5 +30,8 @@ movement only to pass: no stripes, tints or sweeps behind a card.
 **Run your code through the whole class once before you zip**: call `renderAt(t)` for every 0.3 s from 0 to the end. One undefined name
 stops the render (B01 r2: `t2 is not defined`).
 
+**Load the font and keep words inside their cards**: naming "DM Sans" is not enough, an `@font-face` must point to `fonts/DMSans.ttf`
+(put there by the renderer). Every text line stays at least 12 px inside its card; shorten the words, never let them run over the edge.
+
 The kit is rebuilt in Drive `CAIIB/_gemini/stage_kit/stage_kit.zip` whenever the checks change on GitHub, so always
 download it fresh at the start of a run.

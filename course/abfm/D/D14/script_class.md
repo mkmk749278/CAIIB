@@ -18,8 +18,8 @@ N001 · The arm lowers itself over the crate. Two fingers close around an onion,
 N002 · A child of three could do that, says Swathi. Exactly, says Mr. Ponnappa. And a child of three can't play chess. For a machine it's the other way round.
 > 1 S: a robot arm with a squashed onion between two fingers
 
-N003 · And your homework. Five signs, four cells, one at the back. How many screws?
-> 1 B: "5 × 4 + 4 = ? · 4 × 1 + 1 = ? · sum = ?" · H: 8 s
+N003 · And your homework. A small network has five inputs, four cells in the middle and one at the end. Every line has a weight, and every cell has one bias. How many are there altogether?
+> 1 B: "5 × 4 + 4 = ? · 4 × 1 + 1 = ? · sum = ?" · H: 12 s
 
 N004 · Twenty-nine. Twenty-four and five.
 > 1 B: "24 + 5 = 29"
@@ -78,7 +78,7 @@ N019 · In your bank there are such loops too. The credit limit goes down as soo
 N020 · Up to now it only keeps a temperature. Now somebody should decide. Whatever sees its surroundings and does something in them is called an agent. It has eyes or sensors for seeing, and hands or motors for acting.
 > 3 C: "AGENT: sees by SENSORS · acts by ACTUATORS"
 
-N021 · And when's it a good one? When it does what brings the best result, by everything that it can know. Swathi's fraud program blocks a payment, and it turns out that everything was fine. Was it unreasonable?
+N021 · And when do we call it rational? When it picks the action that should bring the best result, by everything that it can know at that moment. Swathi's fraud program blocks a payment, and it turns out that everything was fine. Was it unreasonable?
 > 3 C: "blocked a payment, later found clean → was the agent IRRATIONAL?" · H: 6 s
 
 N022 · Not necessarily. By what it knew, it was right. Rational doesn't mean that it knows everything.
@@ -105,13 +105,13 @@ N028 · There are five kinds, each a little cleverer. The first one only sees th
 N029 · The second one remembers. A child ran behind the parked bus. I can't see it any more, but it's still there. A model-based agent.
 > 3 C: "2 MODEL-BASED: keeps a picture of what it can't see now"
 
-N030 · The third has a goal. Get to the market. Arrived or not arrived. The fourth weighs up. Fast, but dangerous, or slower and safe? It gives every way a mark.
+N030 · The third has a goal. Get to the market. Arrived or not arrived. A goal-based agent. The fourth weighs up. Fast, but dangerous, or slower and safe? It gives every way a mark. A utility-based agent.
 > 3 C: "3 GOAL-BASED: reached or not · 4 UTILITY-BASED: how GOOD is each way?"
 
-N031 · And the fifth?
-> 3 C: "5 = ?" · H: 4 s
+N031 · And the fifth gets better from its own mistakes. What would you call that one?
+> 3 C: "5 gets better from its own MISTAKES = ?" · H: 5 s
 
-N032 · It learns from its mistakes.
+N032 · A learning agent.
 > 3 C: "5 LEARNING AGENT"
 
 N033 · A car knows two ways to the station. Both arrive. It takes the one with fewer holes, although it's four minutes longer. Which kind?
@@ -141,11 +141,11 @@ N039 · You know the first one from last time. Computer? And the second one is t
 N040 · Vision, and robotics. That came three times, always with these two gaps.
 > 4 C: "COMPUTER VISION · ROBOTICS"
 
-N041 · In the factory it says, automated production relies on vision to perceive the goods, and on robotics to move them. Same thing. And moving has two sides. Driving the whole machine over there. And gripping something. Which of them went wrong with the onion?
+N041 · In the factory it says, automated production relies on vision to perceive the goods, and on robotics to move them. Same thing. And moving has two sides. Driving the whole machine over there. And gripping something. Now, driving or gripping, which of the two went wrong with the onion?
 > 4 C: "MOTION: move itself · MANIPULATION: grip, lift, change something → onion = ?" · H: 5 s
 
-N042 · The gripping.
-> 4 C: "MANIPULATION"
+N042 · The gripping. The tool at the end of the arm does that, a gripper, a suction cup or a welding torch. Such a tool is called an end effector.
+> 4 C: "MANIPULATION · tool at the end of the arm = END EFFECTOR"
 
 N043 · How many ways can such an arm move? Hold your hand in the air. Forwards and back, left and right, up and down. That's three. And now turn it, in three directions. Together?
 > 4 C: "3 ways to SHIFT + 3 ways to TURN = ? DEGREES OF FREEDOM" · H: 5 s
@@ -186,7 +186,7 @@ N053 · No. It follows its rules, click by click. If a button moves two centimet
 N054 · Only when you give it something that learns does it become clever. Hands and brain. Then it's called intelligent automation.
 > 5 C: "RPA ( hands ) + AI ( brain ) = INTELLIGENT AUTOMATION"
 
-N055 · A machine lifts sacks. A program types off bills. Which one is R-P-A?
+N055 · A machine lifts sacks. A program copies the numbers from bills into the computer. Which one is R-P-A?
 > 5 C: "lifts sacks / types off bills → RPA = ?" · H: 4 s
 
 N056 · The one with the bills.
@@ -216,7 +216,7 @@ N062 · Three. Vikram tells the cart, drive as many rounds as possible. Now it d
 N063 · The measure of performance. It should be bales, not rounds.
 > 6 C: "P in PEAS is wrong → REWARD HACKING"
 
-N064 · Four. The hall is kept at sixty percent damp. A sensor measures, a fan adjusts. What sort of loop, what sort of feedback?
+N064 · Four. The hall is kept at sixty percent humidity. A sensor measures, a fan adjusts. What sort of loop, what sort of feedback?
 > 6 C: "Q4. loop: OPEN / CLOSED? · feedback: + / −?" · H: 6 s
 
 N065 · Closed, and negative.
@@ -256,7 +256,7 @@ N075 · Sensors.
 > 7 C: "SENSORS"
 
 N076 · Five. Gripper, suction cup, welding torch, at the end of an arm. What are they called?
-> 7 C: "Q5. = the tool at the END of the arm"
+> 7 C: "Q5. = the tool at the END of the arm" · H: 5 s
 
 N077 · End effectors.
 > 7 C: "END EFFECTOR"

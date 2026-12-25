@@ -27,17 +27,14 @@ N003 · Mr. Sadashiva asks across the table, who promised what to whom, and for 
 N004 · You can't promise that you won't go to court, we had that last time. So you can't write either, after a week your right's gone. That'd be void.
 > 2 C: "no agreement may cut short a person's RIGHT to claim ( section 28 ) → void"
 
-N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short, one year at least. A bank writes, claims within six months. Does that count?
-> 2 C: "EXCEPTION for BANK guarantees: right may end after a fixed period, not less than 1 YEAR · 6 months → ?" · H: 4 s
-
-N006 · No. One year is the least.
-> 2 C: "≥ 1 YEAR"
+N005 · But for banks there's an exception. Otherwise old guarantees would lie in the drawer for ever. A bank may write, after this period it's over for good. Only the period mustn't be too short.
+> 2 C: "EXCEPTION for BANK guarantees: the right may end after a fixed period, but not too short"
 
 N007 · So is the draft with six months all right?
 > 2 C: "claim period 6 MONTHS → ?" · H: 4 s
 
-N008 · No. Priyanka crosses out the six, and writes twelve.
-> 2 C: "✗ → 12 MONTHS"
+N008 · No. One year is the minimum. Priyanka crosses out the six, and writes twelve.
+> 2 C: "✗ → not less than 1 YEAR = 12 MONTHS"
 
 N009 · A bank writes nine months, another fifteen. Which of these clauses holds?
 > 2 C: "9 months / 15 months → holds = ?" · H: 4 s
@@ -84,13 +81,13 @@ N020 · Nothing. If the event's impossible, it was dead from the start.
 N021 · Now the other thing. It was a good contract. Nagaveni's rented a hall for the oil fair. Two days before, it burns down, and it's nobody's fault. Must the owner give her a hall?
 > 4 C: "hall rented · burns down, nobody's fault → must he perform?" · H: 5 s
 
-N022 · No. It's become impossible, so the contract falls away. The English call it frustration.
+N022 · No. It's become impossible, so the contract falls away. The law calls it frustration.
 > 4 C: "✗ later IMPOSSIBLE or unlawful = FRUSTRATION → contract becomes VOID ( section 56 )"
 
-N023 · And if copra's twice as dear, and she loses money on every bottle?
+N023 · And if copra costs twice as much, and she loses money on every bottle?
 > 4 C: "copra price DOUBLES, she makes a loss → frustration?" · H: 5 s
 
-N024 · No. Dear isn't impossible. She must deliver.
+N024 · No. Expensive isn't impossible. She must deliver.
 > 4 C: "✗ HARDSHIP is not frustration"
 
 N025 · A new law forbids the thing you're selling. The bank raises the interest. Which one's frustration?
@@ -108,7 +105,7 @@ N027 · But if the owner had known for a week that the hall was falling down, an
 N028 · How do you keep a promise, then? At the right place, in the time that was agreed. And if nothing's agreed?
 > 5 C: "no time fixed → perform within a ? time" · H: 4 s
 
-N029 · A reasonable time. Raghu brings the oil to the school at eleven at night, wants to have it signed, and nobody opens. Was that a proper offer?
+N029 · A reasonable time. Raghu brings the oil to the school at eleven at night, he wants a signature for it, and nobody opens the gate. Was that a proper offer?
 > 5 C: "oil delivered at 11 PM → proper offer of performance?" · H: 4 s
 
 N030 · No. In the usual hours.
@@ -174,7 +171,7 @@ N048 · No. His heirs step into his place, with what he's left them.
 
 ## Two loose papers
 
-N049 · And now two papers that lay on Priyanka's desk that morning, and both came in the exam. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
+N049 · Two more papers lay on Priyanka's desk that morning, and both came in the exam. The first. A mill insures the life of its best engineer. That's a keyman policy. If he dies, who gets the money? His widow, or the mill?
 > 7 C: "KEYMAN INSURANCE: the firm insures its key person → money goes to ?" · H: 5 s
 
 N050 · The mill. It took out the policy, it pays the premium, and it gets the money. And it has to pay tax on it, too.
@@ -226,37 +223,37 @@ N063 · Then the promise is over.
 ## The quick round
 
 N064 · Six short ones. One. Insurance is which kind of contract?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N065 · Contingent.
 > 9 C: "CONTINGENT"
 
 N066 · Two. Prices double. Frustration?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N067 · No.
 > 9 C: "✗"
 
 N068 · Three. Bank guarantee, shortest claim period?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N069 · One year.
 > 9 C: "1 YEAR"
 
 N070 · Four. Keyman policy, who pays the premium?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N071 · The employer.
 > 9 C: "EMPLOYER"
 
 N072 · Five. A proper offer's refused. Who's at fault?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N073 · The one who refused.
 > 9 C: "the one who REFUSED"
 
 N074 · Six. One of three co-borrowers is released. Are the others free?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N075 · No.
 > 9 C: "✗"
@@ -264,7 +261,7 @@ N075 · No.
 
 ## Twelve
 
-N076 · The town office accepts the twelve months. It'd have been the first time that nobody grumbled, says Priyanka. Before you go: the year, the burnt hall, and the three friends.
+N076 · The town office accepts the twelve months. And nobody grumbled, says Priyanka, that's new. Before you go: the year, the burnt hall, and the three friends.
 > 10 C: "BANK GUARANTEE ≥ ? · IMPOSSIBLE v. EXPENSIVE? · 3 FRIENDS: whom? how much?" · H: 22 s
 
 N077 · A year at least. Impossible ends it, expensive doesn't. The bank takes it all from one, and he gets their parts from the others, and if one's bankrupt, they share that too.
