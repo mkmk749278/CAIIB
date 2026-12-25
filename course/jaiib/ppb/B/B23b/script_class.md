@@ -1,6 +1,6 @@
 # B23b · "Four Hundred Jars" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 5 of 5 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 5 of 5 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B18.5 to B18.8 (delayed payments, facilitation council, bank finance, policy support).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Mister Shetty (purchase manager of the big shop). Case: Painganga Commercial Bank, Risod: Vaishali, Rehan, Vandana.

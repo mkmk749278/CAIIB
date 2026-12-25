@@ -1,6 +1,6 @@
 # C01b · "One Zero Too Many" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 8 of 8 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.2 to C2.10 (transactions, EOD / BOD, passwords, files, logical access, security, roles).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somashekhar (tyre shop), Pampapati (retired clerk). Case: Bakhla Commercial Bank, Kuhi: Yogita, Raghunath, Ashfaq.

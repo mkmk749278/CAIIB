@@ -1,6 +1,6 @@
 # A10 · "When Somebody Else Signs: Mandate and Power of Attorney" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
+- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 10 of 10 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A7.1 (mandate), A7.2 (power of attorney), A18.4 (agents on accounts).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Somashekar and his brother Dinesh (lorries), Kavitha (Deccan Looms). Case: Manjira Commercial Bank, Bidar: Zeenat, Appanna, Mallamma, Usha.

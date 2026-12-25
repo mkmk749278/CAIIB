@@ -1,6 +1,6 @@
 # A13b · "Land Abroad and Gifts from Abroad: FCRA" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 LOCKED (25 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 6 of 6 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A10.5 (property abroad, remittance of assets by foreign nationals), A10.6 (Foreign Contribution (Regulation) Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027". FCRA: Act of 2010 as amended to 2020; Amendment Rules of 22 June 2026; the Amendment BILL of March 2026 is not law (re-check at the freeze).
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Devaraj (quarry owner), Mr Walker (retired Australian engineer), Meenakshi (temple school), Balaji (newspaper editor). Case: Tungashree Commercial Bank, Sringeri: Nanda, a clinic trust, a judge's clerk, Marta.

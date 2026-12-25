@@ -11,6 +11,7 @@ for i, l in enumerate(L):
 t = (ROOT / 'research/abm/tasks/task_ABM_LISTEN_B02_r1.md').read_text(); t = t[:t.index('B02 narration, exactly')]
 t = t.replace('CAIIB exam', 'JAIIB exam').replace('I sit it in May/June 2027', 'I sit it in May 2027').replace('Advanced Bank Management', paper)
 t = re.sub(r'I work in a branch and have never read a book on management or psychology\.', 'I joined a bank a few months ago. I studied science, not commerce, and I have never read a book on banking.', t)
+t = t.replace('No fix for the sake of fixing.', 'Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.'); assert 'five weakest lines' in t
 for k in 'abcd'[:n]:
     name = f'JAIIB_{P}_LISTEN_{les}_{rnd}{k}'; x = re.sub(r'(?m)^# .*$', f'# Blind listening: JAIIB lesson "{title}"', t, count=1).replace('ABM_LISTEN_B02_r1', name).replace('B02', les)
     f = ROOT / f'.cache/jaiib/listen/{name}.md'; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(x + f'{les} narration, exactly as spoken (pauses marked in brackets; the voice does not say them):\n\n' + '\n\n'.join(out) + '\n'); print(name, len(' '.join(out).split()), 'words')
