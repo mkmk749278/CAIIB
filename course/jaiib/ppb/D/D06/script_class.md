@@ -86,7 +86,7 @@ N018 · What helps against it are quite small things. A long password. A screen 
 
 > 1 C: "Prevention: strong passwords · screen lock · least access · data leakage prevention"
 
-N019 · The bank wants to give its list to its own insurance company. No customer was asked. May it?
+N019 · The bank wants to give its list to its own insurance company. No customer was asked. Is that allowed?
 
 > 1 C: "List to the sister insurance company, nobody asked → ?" · H: 5 s
 
@@ -254,7 +254,7 @@ N058 · So it must be fair, we must be able to explain it, and a person must be 
 
 > 1 C: "FAIR · EXPLAINABLE · human control"
 
-N059 · And you must not forget those who have no clever phone.
+N059 · And you must not forget those who have no smartphone.
 
 > 1 C: "Do not shut out people without smartphones"
 
