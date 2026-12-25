@@ -210,8 +210,9 @@ def list_text(g, jobs, st, now):
 
 Only these jobs are yours. Do them from the top, one at a time.
 **When the owner writes "Check", or this task wakes you, that is the go-ahead: do every job here now, without asking first.**
-1. Before a job: open its folder. If a `from_gemini` answer newer than the request is there, skip it. Else save
-   `working_G{g}.md` there (one line: the IST time). On a long job save it again every 45 minutes.
+1. Before a job: open its folder. If a `from_gemini` answer newer than the request is there, skip it.
+   **A job with LISTEN in its name: save no working note, only the finished answer, and make its first line `Listener: Gemini {g}`.**
+   Any other job: first save `working_G{g}.md` there (one line: the IST time), and on a long job again every 45 minutes.
 2. Do exactly what the request says and save the answer where it says. Each job belongs to one project: use only that
    project's rules and files, and never name or use another project in it.
 3. After saving, open this file again (fresh). If a job is no longer listed here, it was given to another Gemini: leave it.
@@ -219,7 +220,7 @@ Only these jobs are yours. Do them from the top, one at a time.
    23 Dec 07:01 AM IST, so that block is gone. Try it again now. If a save is refused, wait a minute and try once more.
 5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here. In the chat write one
    line per job: its name, saved or not saved. Only if Drive refused the save twice, write the full answer in the chat.
-6. Save as few files as you can: `working_G{g}.md` once, then the finished answer. The wake-up file in `Studio-Queue/pending/`
+6. Save as few files as you can, for each save may wait for the owner's tap on "Allow": no other file than the ones named above. The wake-up file in `Studio-Queue/pending/`
    that some requests ask for is now written by the dispatcher itself within two minutes of your answer: do not save it.
 
 """

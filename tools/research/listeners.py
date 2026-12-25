@@ -36,6 +36,7 @@ def heard(s, i, N):
     o = []
     for r, g in N.get(f'{s.upper()}_LISTEN_{i}', []):
         f = R / f'research/{s}/inbox/gemini_{s.upper()}_LISTEN_{i}_{r}.md'
+        if g == '?' and f.exists() and (m := re.search(r'Listener: \**Gemini (\d)', f.read_text()[:600])): g = m[1]  # since 25 Dec 2026, 6:15 PM the answer itself names its Gemini
         v = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', lock_class.score(f.read_text()))] if f.exists() else []
         o.append((r, g, v, len(v) >= 3 and min(v) >= 8))
     return o
