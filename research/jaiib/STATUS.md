@@ -23,11 +23,11 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 
 ## Where the scripts stand (25 Dec 2026, 7:50 AM IST; session on the owner's main account, branch `claude/jaiib-ppb-2`)
 - **PPB LOCKED (10): A01, A01b, A02, A03, A03b, A04, A04b, A05b, A06, A06b.**
-- **Written live by Claude, with the listeners:** A05 (order of three lines mended after r3, r4 open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b (first listens asked or waiting).
+- **Written live by Claude, with the listeners:** A05 (order of three lines mended after r3, r4 open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b, A17, A17b, A18, A18b, A19, A19b, A19c (first listens asked or waiting).
 - **How (much faster than Gemini drafts, and better: first listens 9 to 9.5):** `make_script.py PPB <class> r1 1-20 <class> --dry` makes the folder with facts and questions; `show_class.py <class>` prints them; Claude writes `spoken || card || hold` lines; `build_class.py <class> <file>` makes script_class.md; `script_check.py`, `template_lines.py`; `queue_listen.sh <class> r1` puts two blind listens in the queue; `round.py <queue.tsv> 11` sends and collects. No first draft and no LIVEN job from Gemini any more.
-- **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b (`course_plan.csv`, `plans/A_status.md`).
+- **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b, A17b, A18b, A19b, A19c (`course_plan.csv`, `plans/A_status.md`).
 - **Queue:** `tasks/queue/queue.tsv` is a copy of the working file (`.cache/jaiib/queue.tsv`); state `open` = the request is in Drive. A new session copies it back and looks in Drive before it sends anything.
-- **Next to write:** A17 (drafts; its warm-up answers "which paper from the bank does a university trust?"), A18 to A24b, then B, C, D.
+- **Next to write:** A20 (its warm-up answers "who is the grocer with the fingerprint machine?"), A21 to A24b, then B, C, D.
 - **Before a lock, by hand:** every past question of `questions.csv` against the final words (these classes have no Gemini part 2, so `lock_check.py` cannot do it), `script_check.py`, two fresh listens at 8 or more, `lock.py`.
 - **Proofs open:** A06, 50 partners: the text of Rule 10 agrees on Indian Kanoon and IBC Laws, official copy not seen. A09b, Official Languages Rule 5: official text not seen. A13b, FCRA: PIB note of 22 Jul 2026 read; the Amendment **Bill** 2026 was not law in what we found; Amendment **Rules** of 22 Jun 2026 are taught (purpose and State on the certificate). Look at both again at the freeze (31 Dec), also the 25 % during suspension (Rule 14) and the nine months for FC-4.
 - **RBWM:** pattern in (`rbwm/recalls/pattern.md`), proofs 9 to 11 and CURRENT_9 merged, 13 plan jobs in the queue (packs in Drive `JAIIB/RBWM/_plan`).
