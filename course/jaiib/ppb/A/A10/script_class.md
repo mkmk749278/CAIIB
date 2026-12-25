@@ -178,7 +178,7 @@ N040 · We leave Hosapete for a little. In Bidar, at Manjira Commercial Bank, Ze
 
 > 1 C: "Case: Manjira Commercial Bank, Bidar · Zeenat"
 
-N041 · Appanna and Mallamma have a joint savings account. Appanna brings a letter: our son may sign for us. Only he has signed it.
+N041 · Appanna and Mallamma have a joint savings account. Appanna brings a letter: our son may sign for us. Only he has signed it. Is that enough?
 
 > 1 C: "Q1. Joint account, mandate signed by one holder" · H: 6 s
 
@@ -186,7 +186,7 @@ N042 · Zeenat sends it back. Mallamma must sign it too.
 
 > 1 C: "All joint holders"
 
-N043 · Their son comes again with both signatures. Now he draws money for a month, and then he asks for a loan of one lakh in the name of his parents. The letter speaks of cheques.
+N043 · Their son comes again with both signatures. Now he draws money for a month, and then he asks for a loan of one lakh in the name of his parents. The letter speaks of cheques. Can he have it?
 
 > 1 C: "Q2. Mandate for cheques · agent asks for a loan" · H: 6 s
 

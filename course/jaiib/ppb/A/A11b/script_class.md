@@ -152,7 +152,7 @@ N034 · And Schedule Three is the everyday list, the one for people like you and
 
 > 1 C: "SCHEDULE III = free for individuals up to USD 2,50,000 a year (LRS) · above: RBI approval"
 
-N035 · Forbidden, ask Delhi, ask RBI. One, two, three. Now sort them. A ticket in the lottery of Dubai. A tour of a yakshagana group to London. A year at a university in Dublin for fifty thousand dollars.
+N035 · Forbidden, ask Delhi, ask RBI. One, two, three. Now sort them. A ticket in the lottery of Dubai. A tour of a yakshagana group to London. A year at a university in Dublin for fifty thousand dollars. Which one goes where?
 
 > 1 C: "Lottery ticket · yakshagana tour · university USD 50,000 → which Schedule?" · H: 12 s
 
@@ -200,7 +200,7 @@ N045 · Down at the sea, in Kundapura, half of every family works in the Gulf. A
 
 > 1 C: "Case: Varahi Commercial Bank, Kundapura · Shanthala"
 
-N046 · Rajeev is a partner in a fish export firm. The firm wants to send twenty thousand dollars under L-R-S as a gift to a school in Colombo. And he himself wants to send ten thousand, also as a gift.
+N046 · Rajeev is a partner in a fish export firm. The firm wants to send twenty thousand dollars under L-R-S as a gift to a school in Colombo. And he himself wants to send ten thousand, also as a gift. Which of the two gifts may go?
 
 > 1 C: "Q1. LRS gift: by the firm USD 20,000 · by Rajeev himself USD 10,000" · H: 8 s
 
@@ -208,7 +208,7 @@ N047 · The firm cannot. He can.
 
 > 1 C: "LRS: individuals only"
 
-N048 · He has another wish. He opened his account here four months ago, and now he wants to buy shares in New York with fifteen thousand dollars.
+N048 · He has another wish. He opened his account here four months ago, and now he wants to buy shares in New York with fifteen thousand dollars. May he?
 
 > 1 C: "Q2. Capital account use · account 4 months old" · H: 6 s
 
@@ -216,7 +216,7 @@ N049 · Not yet. For that the account must be one year old.
 
 > 1 C: "Minimum 1 year"
 
-N050 · Mrs Fernandes has a daughter in Doha. She has already received money thirty times this year under the yellow sign, and it is only October. The daughter is standing at the counter there, with three hundred dollars.
+N050 · Mrs Fernandes has a daughter in Doha. She has already received money thirty times this year under the yellow sign, and it is only October. The daughter is standing at the counter there, with three hundred dollars. Can she still send it?
 
 > 1 C: "Q3. MTSS: 31st remittance in the calendar year" · H: 6 s
 

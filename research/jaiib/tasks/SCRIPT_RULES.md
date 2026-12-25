@@ -50,3 +50,5 @@ Learner: a new bank officer, often from science or arts, tired, on a phone, firs
 
 ## Found by listeners on 25 Dec 2026
 - Do not say "stands" for "is written" ("it stands in Section 45", "on it stands: not transferable"): say "is written", "is in", "is printed". Also not "how is that called", "how much costs", "since two years", "dearer". These sound translated; search for them before a class goes to the listeners.
+- A pause needs its question SPOKEN, not only on the card ("Rohini would like seven thousand rupees. Can she have that?"). `pause_check.py` tests it and `queue_listen.sh` refuses a class that fails.
+- A number said in advance ("Four cheques were stolen") must match what follows. A legal phrase that the recap asks for ("in good faith and without negligence", "facultative") must be said when it is taught.

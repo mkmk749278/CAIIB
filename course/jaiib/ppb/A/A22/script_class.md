@@ -144,7 +144,7 @@ N032 · A deficiency sits in a service. The bank sleeps on your cheque, or it kn
 
 > 1 C: "DEFICIENCY → SERVICES: negligence, omission, hiding information"
 
-N033 · Sort these for me. A pressure cooker whose lid flies off. A bank that sent the draft three weeks late. An old tin of medicine without strength.
+N033 · Sort these for me. A pressure cooker whose lid flies off. A bank that sent the draft three weeks late. An old tin of medicine without strength. What is wrong with each, a defect or a deficiency?
 
 > 1 C: "Pressure cooker · late draft · weak medicine → defect or deficiency?" · H: 9 s
 

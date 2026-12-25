@@ -82,7 +82,7 @@ N017 · What will she sell?
 
 > 1 C: "120 × 1.15 → projected sales?" · H: 8 s
 
-N018 · One crore thirty-eight lakh. Now her own part, five per cent.
+N018 · One crore thirty-eight lakh. Now her own part, five per cent. How much is that?
 
 > 1 C: "138 × 5 % → own contribution?" · H: 9 s
 

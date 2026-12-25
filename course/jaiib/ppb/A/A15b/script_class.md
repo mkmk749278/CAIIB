@@ -200,7 +200,7 @@ N045 · One lakh sixty thousand rupees.
 
 > 1 C: "2 × 80,000 = 1,60,000"
 
-N046 · Question four. Before the first cheque came back, Ayesha had closed her account. She says, there was no lack of money, there was no account.
+N046 · Question four. Before the first cheque came back, Ayesha had closed her account. She says, there was no lack of money, there was no account. Does that excuse save her?
 
 > 1 C: "Q4. Account closed: a way out?" · H: 5 s
 

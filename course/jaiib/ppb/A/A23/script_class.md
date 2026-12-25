@@ -240,7 +240,7 @@ N054 · Twenty-one.
 
 > 1 C: "21"
 
-N055 · Two. Appeal from the District to the State Commission. A: thirty days. B: forty-five. C: sixty.
+N055 · Two. Appeal from the District to the State Commission. A: thirty days. B: forty-five. C: sixty. Which one is right?
 
 > 1 C: "2. District → State: A 30 · B 45 · C 60" · H: 5 s
 

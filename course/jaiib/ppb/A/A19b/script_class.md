@@ -196,7 +196,7 @@ N044 · Off to Shikaripura. Kumudvathi Commercial Bank has a new officer, Lokesh
 
 > 1 C: "Case: Kumudvathi Commercial Bank, Shikaripura · Lokesh"
 
-N045 · Dr Zubeida has eighty lakh. Lokesh says, our branch has a small desk for portfolios, give it to me. It is the summer of twenty twenty-six.
+N045 · Dr Zubeida has eighty lakh. Lokesh says, our branch has a small desk for portfolios, give it to me. It is the summer of twenty twenty-six. May the bank do that?
 
 > 1 C: "Q1. PMS by the branch, summer 2026?" · H: 7 s
 
@@ -204,7 +204,7 @@ N046 · That desk had to close in March. Only a sister company may do it.
 
 > 1 C: "Not departmentally since 1 April 2026"
 
-N047 · He adds, you get eight per cent for sure.
+N047 · He adds, you get eight per cent for sure. May he promise that?
 
 > 1 C: "Q2. Assured return?" · H: 5 s
 
@@ -212,7 +212,7 @@ N048 · There is no sure return in a portfolio.
 
 > 1 C: "No guarantee"
 
-N049 · Harivardhan makes tractors, and he wants to go to the main board of the stock exchange. A merchant banker of Category Two offers his help.
+N049 · Harivardhan makes tractors, and he wants to go to the main board of the stock exchange. A merchant banker of Category Two offers his help. Is he the right one?
 
 > 1 C: "Q3. Category II for a main-board equity issue?" · H: 6 s
 
@@ -220,7 +220,7 @@ N050 · He cannot. For that it needs Category One.
 
 > 1 C: "Category I only"
 
-N051 · And the merchant banker says, the checking of your books we give to a small office in the next street, they are cheap.
+N051 · And the merchant banker says, the checking of your books we give to a small office in the next street, they are cheap. Is that allowed?
 
 > 1 C: "Q4. Due diligence outsourced?" · H: 6 s
 

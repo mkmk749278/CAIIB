@@ -124,7 +124,7 @@ N027 · One point three three. Always, whatever the figures are. That is where t
 
 > 1 C: "CURRENT RATIO 1.33 : 1 → from Method II"
 
-N028 · Now a sum that comes again and again. Current assets twenty-eight lakh, others eight lakh. First way and second way, please.
+N028 · Now a sum that comes again and again. Current assets twenty-eight lakh, others eight lakh. First way and second way, please. What do you get each time?
 
 > 1 C: "TCA 28 · OCL 8 → Method I? Method II?" · H: 24 s
 
@@ -202,7 +202,7 @@ N045 · Forty. The gap is sixty, less a quarter of eighty.
 
 > 1 C: "60 − 20 = Rs 40 lakh"
 
-N046 · Rahim Castings has two hundred lakh, and fifty owed to others. The second method again. Take your time.
+N046 · Rahim Castings has two hundred lakh, and fifty owed to others. The second method again. Take your time. How much can the bank give?
 
 > 1 C: "Q3. TCA 200 · OCL 50 → Method II?" · H: 16 s
 

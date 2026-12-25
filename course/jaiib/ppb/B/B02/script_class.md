@@ -234,7 +234,7 @@ N053 · Working capital.
 
 > 1 C: "Working capital"
 
-N054 · Two. A cash credit account is normally in: A, debit. B, credit.
+N054 · Two. A cash credit account is normally in: A, debit. B, credit. Which one?
 
 > 1 C: "2. Cash credit account: A debit · B credit" · H: 5 s
 

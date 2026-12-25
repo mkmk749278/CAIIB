@@ -260,7 +260,7 @@ N059 · It rains, and we are in Thirthahalli. At Tunga Commercial Bank, Rehana h
 
 > 1 C: "Case: Tunga Commercial Bank, Thirthahalli · Rehana"
 
-N060 · Suman is flying to Doha on Monday, for a three-year job in a hotel. He was at home all last year. In your papers, he says, please write resident.
+N060 · Suman is flying to Doha on Monday, for a three-year job in a hotel. He was at home all last year. In your papers, he says, please write resident. Is he right?
 
 > 1 C: "Q1. Suman: home all year, leaving for a 3-year job → resident after Monday?" · H: 7 s
 
@@ -268,7 +268,7 @@ N061 · From Monday not any more. He leaves for a job, and that is stronger than
 
 > 1 C: "Person resident outside India"
 
-N062 · Colin is from Canada. Two years ago he came to stay, and he grows vanilla here. He says, I am a foreigner, so FEMA does not speak to me.
+N062 · Colin is from Canada. Two years ago he came to stay, and he grows vanilla here. He says, I am a foreigner, so FEMA does not speak to me. Is that true?
 
 > 1 C: "Q2. Colin: Canadian, farming in India for 2 years" · H: 6 s
 
@@ -276,7 +276,7 @@ N063 · It does. He lives here for his business, so he is a resident.
 
 > 1 C: "Person resident in India"
 
-N064 · Ganapathi comes home from Dubai with four thousand eight hundred dollars in notes and six thousand in travellers' cheques. He did not fill in any form, because the notes are below five thousand.
+N064 · Ganapathi comes home from Dubai with four thousand eight hundred dollars in notes and six thousand in travellers' cheques. He did not fill in any form, because the notes are below five thousand. Is he right?
 
 > 1 C: "Q3. 4,800 notes + 6,000 TCs · no CDF → right?" · H: 10 s
 
@@ -284,7 +284,7 @@ N065 · He was wrong. Together it is ten thousand eight hundred, and that is ove
 
 > 1 C: "Total USD 10,800 > 10,000"
 
-N066 · And his wife wants four thousand dollars in notes for a journey to Libya. Rehana's young colleague says, three thousand is the limit.
+N066 · And his wife wants four thousand dollars in notes for a journey to Libya. Rehana's young colleague says, three thousand is the limit. Is she right?
 
 > 1 C: "Q4. USD 4,000 in notes for Libya?" · H: 5 s
 

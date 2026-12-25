@@ -208,7 +208,7 @@ N047 · And it may even be Arvind's flat. If he is a director of a company abroa
 
 > 1 C: "Property of an NRI / OCI director may be mortgaged through the AD for an overseas lender"
 
-N048 · Catch the wrong one. A: a global depository receipt is issued by RBI. B: behind a participatory note stands a listed security. C: the factory in the loan can be sold only to a resident.
+N048 · Catch the wrong one. A: a global depository receipt is issued by RBI. B: behind a participatory note stands a listed security. C: the factory in the loan can be sold only to a resident. Which one is wrong?
 
 > 1 C: "A. GDR issued by RBI · B. P-Note: listed security · C. ECB: sale to a resident → wrong?" · H: 9 s
 
@@ -222,7 +222,7 @@ N050 · We go to Moodbidri, where every second house was built with money from t
 
 > 1 C: "Case: Phalguni Commercial Bank, Moodbidri · Nagesh"
 
-N051 · Austin in Bahrain sold two flats in Mangaluru and sent the money abroad. Both he had bought with money from Bahrain. Now he has sold a third one. He wants the same again.
+N051 · Austin in Bahrain sold two flats in Mangaluru and sent the money abroad. Both he had bought with money from Bahrain. Now he has sold a third one. He wants the same again. Can he?
 
 > 1 C: "Q1. Third residential property bought with forex" · H: 7 s
 
@@ -238,7 +238,7 @@ N054 · Two. One million times one hundred is only ten crore. And all pieces mus
 
 > 1 C: "Cap Rs 10 crore · same AD"
 
-N055 · The third file is a company share. Austin bought it from his N-R-E account, and said, this may stay in India. Now he has sold it, and he wants the money back in the N-R-E.
+N055 · The third file is a company share. Austin bought it from his N-R-E account, and said, this may stay in India. Now he has sold it, and he wants the money back in the N-R-E. Is that possible?
 
 > 1 C: "Q3. Non-repatriation shares sold → NRE?" · H: 6 s
 

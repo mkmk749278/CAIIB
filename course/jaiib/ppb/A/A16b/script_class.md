@@ -212,7 +212,7 @@ N048 · One point six seven. All together it is one thousand two hundred. Twenty
 
 > 1 C: "20 ÷ 1,200 × 100 = 1.67 %"
 
-N049 · Irappa gives in a cheque at half past three in the afternoon. He wants to have it sent today.
+N049 · Irappa gives in a cheque at half past three in the afternoon. He wants to have it sent today. Is there still time?
 
 > 1 C: "Q2. Presentation at 3:30 PM?" · H: 6 s
 
@@ -220,7 +220,7 @@ N050 · It goes tomorrow. The window for sending closes at three.
 
 > 1 C: "Presentation till 3 PM"
 
-N051 · Then a cheque from another bank. Mehboob sent its picture at ten in the morning, and by seven in the evening the other bank has not said a word.
+N051 · Then a cheque from another bank. Mehboob sent its picture at ten in the morning, and by seven in the evening the other bank has not said a word. What happens now?
 
 > 1 C: "Q3. No confirmation by 7 PM?" · H: 6 s
 
@@ -228,7 +228,7 @@ N052 · It counts as paid.
 
 > 1 C: "Deemed approved"
 
-N053 · And a letter from the police. We need a cheque that went through your bank eight years ago. Mehboob writes back: only the paying bank has it.
+N053 · And a letter from the police. We need a cheque that went through your bank eight years ago. Mehboob writes back: only the paying bank has it. Is he right?
 
 > 1 C: "Q4. 8-year-old cheque: who has the paper?" · H: 6 s
 

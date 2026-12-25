@@ -358,7 +358,7 @@ N083 · Pens down. Four things. One. For things we have the lien. What do we hav
 
 > 1 C: "Memory 1: right over money balances?" · H: 4 s
 
-N084 · The set-off. Second. A paper from the tax office, a paper from the court, and our own claim. Say the order.
+N084 · The set-off. Second. A paper from the tax office, a paper from the court, and our own claim. Say the order. Which comes first?
 
 > 1 C: "Set-off · Memory 2: priority?" · H: 8 s
 

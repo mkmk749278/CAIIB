@@ -290,7 +290,7 @@ N067 · Now a town with rocks and silk. In Ramanagara, at Arkavathi Commercial B
 
 > 1 C: "Case: Arkavathi Commercial Bank, Ramanagara · Prashanth"
 
-N068 · Sunitha comes first. The machine kept two thousand rupees, and she got them back after eleven days.
+N068 · Sunitha comes first. The machine kept two thousand rupees, and she got them back after eleven days. How much does the bank owe her?
 
 > 1 C: "Q1. Failed ATM · reversed after 11 days → compensation?" · H: 10 s
 

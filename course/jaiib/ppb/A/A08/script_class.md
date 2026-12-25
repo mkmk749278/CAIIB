@@ -332,7 +332,7 @@ N077 · A, the Talwar Committee.
 
 > 1 C: "Talwar Committee"
 
-N078 · Two. One of these is wrong about a sleeping account. A: it still earns interest. B: it is reviewed every year. C: the bank may close it without telling the customer.
+N078 · Two. One of these is wrong about a sleeping account. A: it still earns interest. B: it is reviewed every year. C: the bank may close it without telling the customer. Which one?
 
 > 1 C: "2. Inoperative account: which is wrong?" · H: 7 s
 

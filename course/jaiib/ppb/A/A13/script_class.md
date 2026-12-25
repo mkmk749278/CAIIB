@@ -210,7 +210,7 @@ N047 · Bhaskar exports shrimps. On the fifth of June he received twenty thousan
 
 > 1 C: "Bhaskar, exporter · 5 June: USD 20,000 into EEFC"
 
-N048 · First wish: please pay me four per cent on it. And second: give me a loan of ten lakh against it.
+N048 · First wish: please pay me four per cent on it. And second: give me a loan of ten lakh against it. Does he get either of them?
 
 > 1 C: "Q1. Interest on EEFC? · loan against it?" · H: 6 s
 
@@ -226,7 +226,7 @@ N051 · Until the thirty-first of July.
 
 > 1 C: "Last day of the next month"
 
-N052 · Joseph comes back from Dubai after nine years. He has an N-R-E account here. I want to keep foreign money, he says, and I want to send some to my daughter in Australia whenever I like.
+N052 · Joseph comes back from Dubai after nine years. He has an N-R-E account here. I want to keep foreign money, he says, and I want to send some to my daughter in Australia whenever I like. Which account is right for him?
 
 > 1 C: "Q3. Joseph: returned after 9 years · which account?" · H: 6 s
 
@@ -234,7 +234,7 @@ N053 · The R-F-C. His N-R-E money can go straight into it.
 
 > 1 C: "RFC · NRE balance may be credited"
 
-N054 · And his brother, who was in Dubai only for a holiday of three weeks, says, open the same one for me.
+N054 · And his brother, who was in Dubai only for a holiday of three weeks, says, open the same one for me. Can he have it?
 
 > 1 C: "Q4. Tourist for 3 weeks → RFC?" · H: 6 s
 

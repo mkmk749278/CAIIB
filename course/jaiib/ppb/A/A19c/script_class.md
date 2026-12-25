@@ -158,7 +158,7 @@ N035 · The bank must ask for its wage in time, within sixty days after the quar
 
 > 1 C: "Claim within 60 DAYS of quarter end · wrong claim: Bank Rate + 2 %"
 
-N036 · Count the wage for one morning. Ten people paid their tax with paper, and twenty by computer. And five pensions were paid.
+N036 · Count the wage for one morning. Ten people paid their tax with paper, and twenty by computer. And five pensions were paid. How much can the bank claim?
 
 > 1 C: "10 physical · 20 electronic · 5 pensions → commission?" · H: 20 s
 
@@ -180,7 +180,7 @@ N040 · Up into the coffee, to Koppa. At Sita Commercial Bank, Ganesh has the de
 
 > 1 C: "Case: Sita Commercial Bank, Koppa · Ganesh"
 
-N041 · Fakruddin is fifty-six and drives a tractor. He wants both insurances.
+N041 · Fakruddin is fifty-six and drives a tractor. He wants both insurances. Which of them can he still join?
 
 > 1 C: "Q1. Age 56: PMSBY? PMJJBY?" · H: 7 s
 
@@ -188,7 +188,7 @@ N042 · The one for accidents, yes. For the life insurance he comes six years to
 
 > 1 C: "PMSBY to 70 · PMJJBY to 50"
 
-N043 · Rohini is nineteen. She would like seven thousand rupees a month from the Atal pension.
+N043 · Rohini is nineteen. She would like seven thousand rupees a month from the Atal pension. Can she have that?
 
 > 1 C: "Q2. APY Rs 7,000 a month?" · H: 5 s
 
@@ -196,7 +196,7 @@ N044 · The most is five thousand.
 
 > 1 C: "Max Rs 5,000"
 
-N045 · Colonel Machaiah retired from the army at fifty-two. The scheme for seniors begins at sixty, says Ganesh.
+N045 · Colonel Machaiah retired from the army at fifty-two. The scheme for seniors begins at sixty, says Ganesh. Must the colonel wait?
 
 > 1 C: "Q3. SCSS for a retired army officer, 52?" · H: 6 s
 

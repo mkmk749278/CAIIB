@@ -126,7 +126,7 @@ N028 · Every cheque is a bill, but not every bill is a cheque. Four, five, six:
 
 > 1 C: "s. 4 note · s. 5 bill · s. 6 cheque"
 
-N029 · Put a name to three papers. One: Bank of the East, pay Ravi eight thousand rupees. Two: Ravi Stores, pay Leela eight thousand rupees after ninety days. Three: I promise Leela eight thousand rupees on demand.
+N029 · Put a name to three papers. One: Bank of the East, pay Ravi eight thousand rupees. Two: Ravi Stores, pay Leela eight thousand rupees after ninety days. Three: I promise Leela eight thousand rupees on demand. What is each of them?
 
 > 1 C: "Paper 1 · Paper 2 · Paper 3 → what are they?" · H: 9 s
 

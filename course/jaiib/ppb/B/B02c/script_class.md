@@ -52,7 +52,7 @@ N010 · And there is one part that many people forget. He needs paper for the fi
 
 > 1 C: "MARGIN MONEY for working capital (normally 25 %): 5"
 
-N011 · Now we add up. Forty-two, four, two and five.
+N011 · Now we add up. Forty-two, four, two and five. What does it come to?
 
 > 1 C: "42 + 4 + 2 + 5 → project cost?" · H: 8 s
 
@@ -142,7 +142,7 @@ N031 · Under the line we write what he owes in the year: the instalment, and th
 
 > 1 C: "÷ (INSTALMENT + INTEREST)"
 
-N032 · Take these figures. Profit fifteen lakh, depreciation ten, interest five. And the instalment is ten.
+N032 · Take these figures. Profit fifteen lakh, depreciation ten, interest five. And the instalment is ten. What is the ratio?
 
 > 1 C: "PAT 15 · depreciation 10 · interest 5 · instalment 10 → DSCR?" · H: 18 s
 
@@ -166,7 +166,7 @@ N037 · If he also pays rent for a leased machine, that is added back as well. R
 
 > 1 C: "+ LEASE RENTALS, if any (RBI's definition)"
 
-N038 · Now you do it for Imtiaz. Profit four lakh, depreciation three, interest three. The instalment is five.
+N038 · Now you do it for Imtiaz. Profit four lakh, depreciation three, interest three. The instalment is five. What do you get?
 
 > 1 C: "PAT 4 · depreciation 3 · interest 3 · instalment 5 → DSCR?" · H: 18 s
 

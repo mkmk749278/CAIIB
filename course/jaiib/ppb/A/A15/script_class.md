@@ -246,7 +246,7 @@ N056 · He may. Once a bearer, always a bearer.
 
 > 1 C: "s. 85(2)"
 
-N057 · Question four. On another cheque the payee's name was changed, and one can see it with a simple lamp. Lakshman has no lamp, he says, and he paid.
+N057 · Question four. On another cheque the payee's name was changed, and one can see it with a simple lamp. Lakshman has no lamp, he says, and he paid. Does the law protect him?
 
 > 1 C: "Q4. Alteration visible → s. 89?" · H: 6 s
 

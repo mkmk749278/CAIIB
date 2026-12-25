@@ -230,7 +230,7 @@ N052 · Nought point nine. He cannot pay his bills from what he has.
 
 > 1 C: "0.9: weak, below 1"
 
-N053 · And her chief writes, constitution is one of the seven Cs.
+N053 · And her chief writes, constitution is one of the seven Cs. Is that true?
 
 > 1 C: "Q4. Constitution = a C? True or false?" · H: 4 s
 
