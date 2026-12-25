@@ -1,6 +1,6 @@
 # A17b · "Two Hundred Towns, One Purse: Cash Management" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A17 (Cash Management Services)
+- Status: **c1.1 ONE MORE LISTENER DUE (Gemini 1 gave 7 for clarity on the first text; mended since)**
 - Syllabus: A11.1–A11.4 (cash management: evolution, needs, services, challenges).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customer: Mrs Devanand (Tunga Biscuits). Case: Karanja Commercial Bank, Bhalki: Sagar, Nirmal Pumps group.
@@ -90,7 +90,7 @@ N019 · The third thing is the most beautiful one. Every evening the money from 
 
 > 1 C: "LIQUIDITY: physical pooling / sweeping → zero-balance accounts into one master account"
 
-N020 · And there is a second way, in which not one rupee moves. Her daughter's firm has forty lakh in plus, her own has thirty lakh in minus. The bank simply looks at both together, and takes interest as if there were ten in plus.
+N020 · And there is a second way, in which not one rupee moves. Her daughter's firm has a forty lakh surplus, and her own has a thirty lakh overdraft. The bank simply looks at both together, and calculates interest as if there were a net surplus of ten lakh.
 
 > 1 C: "NOTIONAL pooling: balances only set off for INTEREST · no money moves"
 
@@ -98,17 +98,17 @@ N021 · So in the first way, called physical pooling or sweeping, the money trav
 
 > 1 C: "Physical: funds move · notional: funds stay"
 
-N022 · A shoe company has three accounts. One and a half lakh in the first, fifty thousand in the second, and in the third a minus of one lakh. The bank uses notional pooling. On what sum does it count interest, and how much money has moved?
+N022 · A shoe company has three accounts. One and a half lakh in the first, fifty thousand in the second, and in the third an overdraft of one lakh. The bank uses notional pooling. On what sum does it count interest, and how much money has moved?
 
 > 1 C: "+ 1,50,000 · + 50,000 · − 1,00,000 · notional pooling → interest on? · moved?" · H: 12 s
 
-N023 · On one lakh in plus. And nothing has moved.
+N023 · On a net surplus of one lakh. And nothing has moved.
 
 > 1 C: "+ 1,00,000 · Rs 0 moved"
 
 ## Who gains?
 
-N024 · Mrs Devanand puts down her cup. What do I have from it, in one sentence? You borrow less, says Gowri.
+N024 · Mrs Devanand puts down her cup. What do I gain from it, in one sentence? You borrow less, says Gowri.
 
 > 1 C: "Company: less idle cash → less short-term borrowing"
 
@@ -116,7 +116,7 @@ N025 · And the rest follows. The money is there sooner. Fewer slips of paper, f
 
 > 1 C: "Faster money · less paper · fewer errors · daily MIS, better forecast"
 
-N026 · A company with sisters in other countries feels it even more. What one has too much, another can use, and nobody goes to a bank for a loan.
+N026 · A company with sister companies in other countries feels it even more. What one has too much, another can use, and nobody goes to a bank for a loan. So the office that looks after the money can even earn, instead of only cost.
 
 > 1 C: "Group companies worldwide: surplus of one covers the deficit of another"
 
@@ -124,7 +124,7 @@ N027 · But listen to one trap. Does good cash management mean that more money l
 
 > 1 C: "Scientific cash management: NOT more idle liquidity"
 
-N028 · And what has the bank from it? Not much interest. But it earns a fee for every service. And something of her money always lies in her current account with us, and for that we pay nothing.
+N028 · And what does the bank gain from it? Not much interest. But it earns a fee for every service. And something of her money always lies in her current account with us, and for that we pay nothing.
 
 > 1 C: "Bank: FEE income + cheap CURRENT ACCOUNT balances + long relationship"
 
@@ -158,7 +158,7 @@ N035 · Sometimes we give her the money before the cheque of the shop has been p
 
 > 1 C: "Guaranteed credit before realisation → CREDIT RISK for the bank"
 
-N036 · A false payment order in her name. Somebody who breaks into the line.
+N036 · A false payment order in her name, or a hacker who breaks into the payment system.
 
 > 1 C: "Fraudulent instructions · cyber risk"
 
@@ -188,7 +188,7 @@ N042 · Up north, to Bhalki. At Karanja Commercial Bank, Sagar has a visit from 
 
 > 1 C: "Case: Karanja Commercial Bank, Bhalki · Sagar · Nirmal Pumps group"
 
-N043 · Nirmal Pumps has twenty lakh in plus. Nirmal Motors has fifteen lakh in minus and pays interest on it. Nirmal Service has five lakh in plus.
+N043 · Nirmal Pumps has a surplus of twenty lakh. Nirmal Motors has an overdraft of fifteen lakh and pays interest on it. Nirmal Service has a surplus of five lakh.
 
 > 1 C: "Pumps + 20 lakh · Motors − 15 lakh · Service + 5 lakh"
 
@@ -196,7 +196,7 @@ N044 · Question one. If all three were one purse, how much would lie in it?
 
 > 1 C: "Q1. Net position?" · H: 12 s
 
-N045 · Ten lakh in plus. And nobody would pay for a loan.
+N045 · Ten lakh. And nobody would pay for a loan.
 
 > 1 C: "20 + 5 − 15 = + 10 lakh"
 
