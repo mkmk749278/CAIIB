@@ -48,7 +48,7 @@ N009 · And holding is not all. If she still does not pay, we may sell the bonds
 
 > 1 C: "Implied pledge: may SELL after reasonable notice, no court order"
 
-N010 · You know a pledge from the gold loan. The borrower hands over a thing as security, and if he does not pay, it can be sold. Here nobody has said the word pledge. The law thinks it.
+N010 · You know a pledge from the gold loan. The borrower hands over a thing as security, and if he does not pay, it can be sold. Here nobody has said the word pledge. But the law treats it as one.
 
 > 1 C: "Pledge = goods given as security, right to sell"
 
@@ -68,7 +68,7 @@ N014 · And what was never really given to us at all: a stolen chain, or a purse
 
 > 1 C: "NO lien: stolen goods · things left behind by mistake"
 
-N015 · There is one deposit that RBI itself protects, the N-R-E savings account of somebody who lives abroad. No bank may mark any lien on it, not even in a roundabout way.
+N015 · There is one deposit that RBI itself protects, the N-R-E, the Non-Resident External account, of somebody who lives abroad. No bank may mark any lien on it, not even in a roundabout way.
 
 > 1 C: "NRE savings deposit: no lien, direct or indirect"
 
@@ -120,7 +120,7 @@ N026 · So Thimmaiah draws two circles on a paper and puts them together. One la
 
 > 1 C: "SET-OFF: combine a credit and a debit balance of the same customer → Rs 20,000 left"
 
-N027 · The lien is for things and papers. The set-off is for money. Keep that apart, and half of the questions are done.
+N027 · The lien is for things, papers and deposit receipts. The set-off is for combining money balances. Keep that apart, and half of the questions are done.
 
 > 1 C: "Lien: goods, securities · Set-off: money balances"
 
@@ -128,7 +128,7 @@ N028 · And if the overdraft is in Hosapete and the savings in Bengaluru? It doe
 
 > 1 C: "All branches = ONE bank"
 
-N029 · But three things must be true. First, it must be the same man, in the same role. The money of a trust does not pay the car of the trustee.
+N029 · But three things must be true. First, it must be the same man, in the same role. The money of a trust cannot pay for the trustee's own car.
 
 > 1 C: "Condition 1: same name, same capacity"
 
@@ -160,7 +160,7 @@ N036 · Normally we tell the customer first. But sometimes there is no time, and
 
 > 1 C: "Automatic set-off: death · insanity · insolvency"
 
-N037 · And when a paper comes that wants the same money: an order from the court or from the tax office. Or a letter that he has given his balance away to somebody else.
+N037 · And when an order claims the same money, from a court or from the tax office. Or a letter that he has given his balance away to somebody else.
 
 > 1 C: "Automatic set-off: garnishee / attachment order · notice of assignment"
 
@@ -198,7 +198,7 @@ N045 · If he says nothing, the bank may choose. And here is a surprise. The ban
 
 > 1 C: "s. 60: debtor silent → creditor chooses, even a TIME-BARRED debt"
 
-N046 · And if nobody chooses, he does not and we do not? Then the calendar decides. The oldest debt is paid first, also if it is time-barred. That is Section sixty-one.
+N046 · And if nobody chooses, he does not and we do not? Then the calendar decides. The oldest debt is paid first, even if it is time-barred, meaning too old to take to court. That is Section sixty-one.
 
 > 1 C: "s. 61: neither chooses → order of time, oldest first (time-barred too)"
 
@@ -256,7 +256,7 @@ N059 · When does a careful bank draw this line? When a partner or a guarantor d
 
 > 1 C: "Rule off on: death · retirement · insolvency · revocation of guarantee · notice of a second charge"
 
-N060 · Your line now. The drawings were thirty thousand in May and fifty thousand in June. On the first of July the guarantor steps back, and nobody draws the line. In July forty thousand come in, and forty thousand go out. How much of the old debt is still guaranteed?
+N060 · Your line now. The drawings were thirty thousand in May and fifty thousand in June. On the first of July the guarantor steps back, and nobody draws the line. In July forty thousand rupees comes in, and forty thousand goes out. How much of the old debt is still guaranteed?
 
 > 1 C: "May 30,000 · Jun 50,000 · 1 Jul guarantee revoked, not ruled off · Jul: + 40,000, − 40,000 → guaranteed debt left?" · H: 20 s
 

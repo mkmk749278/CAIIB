@@ -78,7 +78,7 @@ N019 · Some people can't be appointed at all. You know a few. Of unsound mind. 
 N020 · One was in prison for six months or more. For how many years after that is he shut out? Five.
 > 4 C: "5 YEARS"
 
-N022 · And if it was seven years of prison, or longer?
+N022 · And if it was seven years of prison, or longer? Then it's much harder than five years. For how long is he barred?
 > 4 C: "prison 7 YEARS or more → barred for ?" · H: 4 s
 
 N023 · For life.
@@ -129,7 +129,7 @@ N036 · And of these how many public ones?
 N037 · Ten.
 > 6 C: "10"
 
-N038 · Private daughters of public companies, do they count as public here?
+N038 · And a private company that's the subsidiary of a public one? Does it count as private here, or as public?
 > 6 C: "PRIVATE subsidiary of a PUBLIC company → counts as ?" · H: 4 s
 
 N039 · As public.
@@ -162,7 +162,7 @@ N046 · A public company makes a net profit of four crore. For all its leaders t
 N047 · Forty-four lakh.
 > 7 B: "₹44 LAKH · all managers together"
 
-N048 · And Raghu alone, as the only managing director? Five per cent.
+N048 · And Raghu alone, as the only managing director? For him the limit is five per cent. How much is that on four crore?
 > 7 B: "4,00,00,000 × 5 % = ?" · H: 7 s
 
 N049 · Twenty lakh.
@@ -177,7 +177,7 @@ N051 · Is the fee for a meeting inside that?
 N052 · No, it comes on top.
 > 7 C: "✗ outside"
 
-N053 · Who counts as key people? The managing director or chief executive, the company secretary, and the one who looks after the money.
+N053 · Who counts as key managerial personnel, K-M-P? The managing director or chief executive, the company secretary, and the chief financial officer.
 > 7 C: "KEY MANAGERIAL PERSONNEL: MD or CEO · COMPANY SECRETARY · CFO"
 
 
@@ -201,7 +201,7 @@ N058 · And now the members want to throw one out before his time's over. Which 
 N059 · An ordinary one. More than half.
 > 8 C: "ORDINARY RESOLUTION"
 
-N060 · But it has to be announced beforehand in a special way, and he has to be heard.
+N060 · But it needs a special notice beforehand, and he has the right to be heard.
 > 8 C: "+ SPECIAL NOTICE + he must be HEARD"
 
 N061 · Can they put him back in on the same day as a gap filler?

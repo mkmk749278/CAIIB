@@ -28,7 +28,7 @@ N004 · So in law we are like the owner of a house, and he is like the tenant. T
 
 > 1 C: "Bank = LESSOR · hirer = LESSEE"
 
-N005 · That is different from the sealed packet which somebody gives us to keep. That one we have taken into our own hands.
+N005 · That is different from the sealed packet which somebody gives us to keep, the safe custody. That one we have taken into our own hands, so there we are the bailee.
 
 > 1 C: "Safe custody of a sealed article: bailee and bailor"
 
@@ -36,7 +36,7 @@ N006 · A tenant signs a contract. So who cannot have a locker? Behind Maruthi s
 
 > 1 C: "Prajwal, 15 · old coins · own locker?"
 
-N007 · He cannot. You know why, from Meghna. A minor cannot make a contract. This has come up eight times.
+N007 · He cannot. You know why, from Meghna: a minor cannot enter into a contract. This exact point has been asked eight times in past exams.
 
 > 1 C: "MINOR: cannot hire a locker (Contract Act s. 11)"
 
@@ -52,7 +52,7 @@ N010 · Some people pay for one year and are never seen again. So the bank may a
 
 > 1 C: "Term deposit allowed at allotment: 3 YEARS' rent + break-open charges"
 
-N011 · But not from him. He has been a good customer for twenty years. From such a one, and from somebody who already has a locker, we may not demand it.
+N011 · But not from him. He has been a good customer for twenty years. From a long-standing customer like him, or from somebody who already has a locker, the bank cannot demand this fixed deposit.
 
 > 1 C: "NOT from existing locker holders or customers with a satisfactory account"
 
@@ -92,7 +92,7 @@ N019 · Maruthi scratches his ear. And if one night somebody makes a hole in you
 
 > 1 C: "Loss of contents: does the bank pay?"
 
-N020 · Then the bank pays, but with a lid on it. One hundred times the rent of one year. You had it from Mohan.
+N020 · Then the bank pays, but with an upper limit. One hundred times the annual rent. You had it from Mohan.
 
 > 1 C: "Up to 100 × ANNUAL RENT"
 
@@ -130,7 +130,7 @@ N028 · Only for the robbers.
 
 ## When a box stays silent
 
-N029 · There are boxes here that nobody has touched for years. May Gowri open them? Two reasons allow it.
+N029 · And what if a customer never comes back? There are boxes here that nobody has touched for years. May Gowri open them? Two reasons allow it.
 
 > 1 C: "BREAK-OPEN: two triggers"
 
@@ -168,7 +168,7 @@ N037 · If you both hire it, Either or Survivor, it is easy. You bring the death
 
 > 1 C: "Joint, Either or Survivor: survivor may operate and remove contents, no succession certificate"
 
-N038 · And if it is his alone, he should name somebody today. How was it with Harini and Manoj, one after the other, or all at once? For a locker only one after the other. Up to four.
+N038 · And if it is his alone, he should name somebody today. Remember Harini and Manoj? For a locker, you can name up to four nominees, but only one after the other, not all at once.
 
 > 1 C: "Nominees: up to 4, SUCCESSIVELY only · BR Act s. 45ZE"
 
@@ -176,11 +176,11 @@ N039 · When the nominee comes with all papers, we have fifteen days. After that
 
 > 1 C: "Claim: 15 calendar days · then Rs 5,000 per DAY"
 
-N040 · For a deposit a late bank pays something else, by the way. The Bank Rate and four per cent more. Do not mix the two.
+N040 · Do not confuse this with a delayed deposit claim, where the bank pays the Bank Rate plus four per cent.
 
 > 1 C: "Late DEPOSIT claim: Bank Rate + 4 % a year · late LOCKER claim: Rs 5,000 a day"
 
-N041 · A widow brought all papers on the first of March. She got the box on the twenty-sixth. What does the bank owe her? Count the days after the fifteenth one.
+N041 · A widow brought all papers on the first of March. She got the box on the twenty-sixth. What does the bank owe her? Count only the days after the first fifteen.
 
 > 1 C: "Papers 1 March · box opened 26 March → compensation?" · H: 15 s
 
@@ -190,11 +190,11 @@ N042 · Fifty thousand rupees. Fifteen days would have ended on the sixteenth, s
 
 ## A box without steel
 
-N043 · Prajwal is still a little offended. Then take this one, says Keerthana, and shows him her phone. In there lie my driving licence and my school certificates. It is called DigiLocker.
+N043 · Prajwal is still a little offended that he gets no box. Then take this one, says our colleague Keerthana, and shows him her phone. In there lie my driving licence and my school certificates. It is called DigiLocker.
 
 > 1 C: "DIGILOCKER: online store for documents (Digital India)"
 
-N044 · And if a policeman asks for the licence? She shows him the phone, and that counts like the paper itself. The bank may also take it for the K-Y-C.
+N044 · If a policeman asks for the licence, she shows it on her phone, and it is as valid as the original paper. The bank can also accept it for K-Y-C.
 
 > 1 C: "Documents issued in DigiLocker = legally equal to originals (IT Rules 2016) · valid for KYC"
 
@@ -204,7 +204,7 @@ N045 · May a boy of fifteen have that one? He may. For papers one needs no leas
 
 ## Hagaribommanahalli, Hagari Commercial Bank
 
-N046 · A long name and a small town. In Hagaribommanahalli, at Hagari Commercial Bank, Rekhamma has the master key.
+N046 · Now the same rules, with other people. In Hagaribommanahalli, at Hagari Commercial Bank, Rekhamma has the master key.
 
 > 1 C: "Case: Hagari Commercial Bank, Hagaribommanahalli · Rekhamma"
 

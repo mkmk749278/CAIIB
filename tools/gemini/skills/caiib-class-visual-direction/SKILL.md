@@ -28,7 +28,9 @@ idea, the rule, the numbers. No caption strip either (keep `data/<id>_captions.j
    balance, a loop of arrows, a bar that is cut, a time line, a table, a formula. When the next idea starts, the old one leaves.
 3. **It builds with the voice.** Each card, number or arrow appears when the teacher says it, in the order he explains it. A simple fade or
    slide; then it stands still, so that he can read and think. Movement only when the movement is the explanation (the
-   balance tips, the bar is cut into quarters, the arrow closes the loop).
+   balance tips, the bar is cut into quarters, the arrow closes the loop). **Never add movement to pass a check**: no stripes, tints or
+   sweeps sliding behind a card, no glow that walks along (B01 r2, 25 Dec 2026). The check for this look lets a picture stand for 14 s
+   outside pauses. Where it still fails, the voice has said something new and the screen has not shown it: show that.
 4. **Few words, large.** Phrases, never the spoken sentence. Nothing under 32 px; the key number or word 60 px or more.
 5. **The why before the rule.** The picture shows the reason first, then the rule or formula, then the same picture with real numbers.
 6. **A worked sum** stands in steps, one under the other: formula, numbers in their places, result. For keys on the exam calculator use
@@ -208,8 +210,8 @@ video/stage/<ID>/
      `CAIIB/_gemini/stage_kit/stage_kit.zip` fresh and follow its `README_PREFLIGHT.md`: run the project's own
      caption, DOM and sync checks on your bundle with `--skip-cut` in your sandbox, fix until PASS, and put
      `preflight.json` in the bundle. A render is for what only a render can show (audio, fps, still board), never
-     for faults the preflight finds. Keep every sentence moving something on the board, so `no_board_beat` and
-     `still_board` pass first time.
+     for faults the preflight finds. Chalkboard look: every sentence changes something on the board (limit 6 s).
+     Clean look: the next thing the voice names appears, then stands still (limit 14 s).
   1. Zip the whole folder `video/stage/<ID>/` (no `node_modules`, fonts, audio or video) as `<ID>_r<N>.zip`
      (N = next round; a used round number is refused) and upload it to Drive `CAIIB/_gemini/stage_outbox/`.
   2. Within a minute or two (a watcher started after every render checks the outbox each minute for 2½ hours; upload within that window, or the round waits for Claude) the bridge (`.github/workflows/stage-bridge.yml`, `tools/stage/bridge.py`) commits it to branch
@@ -241,8 +243,8 @@ All checks are owned centrally by the project (never duplicated inside lesson bu
 | Empty boxes & empty board | Visible boxes (> 130 × 95 px) with no visible text or inner graphic (`path`/`circle`/`polygon`/`line`/`image`/`use`/inner `rect`) for > 1 s; `[data-card]` cards with heading but no body > 1 s; Band 3 empty ≥ 2 s while speaking | Zero empty boxes or blank boards |
 | Calculator display = keys | `[data-calc-display]` matches lit `[data-calc-key]` digits (plus automatic calculator SVG check) | Exact match or blank display |
 | Sizes, words, bands, overlap, end-screen, holds | DM Sans ≥ 32 px, Caveat ≥ 54 px, ≤ 12 words of 2+ letters outside header/caption (skipping `[data-calc-key]`, `[data-calc-display]`, `[data-icon]`, single chars), safe x 80–1200, zero overlaps, last 20 s upper-center safe, no answer before hold end | Zero violations |
-| Still board | `ffmpeg` `freezedetect=n=0.001:d=6` on Band 3 | Zero freezes ≥ 6 s |
-| Board beat (`no_board_beat`) | Band 3 sampled 4 × a second; a beat = at least 3 % of the band moving > 16 grey levels against the frame where the stretch began. Idle glow, blink or pulse is not a beat | No stretch ≥ 6 s without a beat |
+| Still board | `ffmpeg` `freezedetect=n=0.001:d=6` on Band 3 | Zero freezes ≥ 6 s (clean look: 14 s) |
+| Board beat (`no_board_beat`) | Band 3 sampled 4 × a second; a beat = at least 3 % of the band moving > 16 grey levels against the frame where the stretch began. Idle glow, blink or pulse is not a beat | No stretch ≥ 6 s without a beat (clean look: 14 s, and 1 % of the band counts) |
 | Audio & timing | Correlation > 0.9 vs enhanced master across 3 windows (15%, 50%, 85%), full-file silence floor < −70 dBFS, duration ± 0.1 s, exact requested fps | All pass |
 
 ## Watch it as the viewer (after the checks pass)

@@ -927,6 +927,11 @@ balance, arrows, the sum. What went wrong: each round added richness because rev
 the look, and nobody asked whether a new thing explained anything. Now the only test is "does it help him understand this idea?", and a
 clip the owner already likes gets repairs, not new ideas. `people.js` and `places.js` are removed from the shared parts.
 
+**13b. A still picture is fine in the clean look (2026-12-25).** Our cut check failed any board that stood for 6 s. The owner's chosen cut (TA05 r1) stands for up to 13.5 s,
+so it would have failed too. B01 r2 answered 356 such faults with tinted stripes sliding behind every card: movement that means nothing. Now 14 s for the clean look, 6 s for
+the chalkboard look, and movement only to pass is banned. When a check and the owner's taste disagree, measure the cut the owner chose first. A review render started by the bridge that dies
+now posts [STAGE-ALERT] on #244 itself: `stage-retry` never sees runs started with GITHUB_TOKEN.
+
 ## 8. Drive: where media lives (2026-11-19)
 
 **2026-12-23, public folder closed.** Gemini 1 refused to save its answers: "a safety check against creating publicly accessible files". The CAIIB folder had an "anyone with the link" share since 19 December, put there so that Gemini could fetch whole videos (its Drive connector stops at 10 MB). Now the folder is Restricted, and only the one review cut is public, through its own link (tested on A22: opens within seconds of `share`, closed within 30 s of `unshare`).

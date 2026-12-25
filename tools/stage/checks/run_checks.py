@@ -74,7 +74,7 @@ def main():
                 holds = []
             if holds:
                 break
-        cut_res = run_cut_checks(args.cut, args.audio, expected_fps=args.fps, holds=holds)
+        cut_res = run_cut_checks(args.cut, args.audio, expected_fps=args.fps, holds=holds, clean=stage_meta.get('look') == 'room')
         report['summary']['cut'] = {
             'passed': cut_res['passed'],
             'metrics': cut_res['metrics'],
