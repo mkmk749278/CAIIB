@@ -70,7 +70,7 @@ N014 · It has five aims, and somebody gave them a beautiful name. Panch-Jyoti. 
 
 > 1 C: "PANCH-JYOTI: 5 objectives · 47 ACTION POINTS"
 
-N015 · And how do we know whether it works? RBI puts one number on it every year, like marks in school. Zero would mean that everybody stands outside, and a hundred that all are inside.
+N015 · And how do we know whether it works? RBI puts one number on it every year, like marks in school. It is called the Financial Inclusion Index. Zero would mean that everybody stands outside, and a hundred that all are inside.
 
 > 1 C: "FINANCIAL INCLUSION INDEX (FI-Index): 0 to 100"
 
@@ -184,7 +184,7 @@ N041 · For the building the government gives money once, up to one crore.
 
 > 1 C: "Building grant: up to Rs 1 CRORE, one time"
 
-N042 · In a year such a school should run thirty to forty courses. And of every ten pupils at least seven must come from poor village families.
+N042 · In a year such a school should run thirty to forty courses. And of every ten pupils at least seven must come from poor village families, from B-P-L families.
 
 > 1 C: "30–40 programmes a year · at least 70 % rural BPL trainees"
 

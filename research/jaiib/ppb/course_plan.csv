@@ -68,8 +68,10 @@ B07,"Loans against life policies, term deposits and gold",B4.7 B4.11 B4.12
 B07b,"Loans against shares and bonds; IPO and ESOP finance",B4.8 B4.9
 B08,"Contracts, agency and bailment",B5.1 B5.2 B5.3
 B08b,"Loan papers: DPN, stamping, registration, limitation",B6.1 B6.2
-B09,"Pledge, hypothecation, lien, set-off",B5.4 B5.5
-B09b,Mortgage and registering the charge,B5.4 B5.5
+B09,Pledge and hypothecation,B5.4 B5.5
+B09b,"Lien, set-off, appropriation, assignment",B5.4 B5.5
+B09c,The six mortgages,B5.4 B5.5
+B09d,"Registering the charge: CERSAI, Registrar of Companies",B5.4 B5.5
 B10,NPA: when a loan falls sick; gross and net,B7.1 B7.2 B7.3 B7.4 B7.5 B7.6
 B11,"Provisions, write-off and NPA management",B7.7 B7.8 B7.9
 B12,"Early signs, restructuring, wilful defaulters",B7.10 B7.11 B7.12 B8.1 B8.2

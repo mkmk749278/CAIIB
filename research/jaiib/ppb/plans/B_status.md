@@ -13,7 +13,8 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B06 Securities: kinds, land, goods, vehicles | what the bank holds | | B06b Documents of title, book debts, supply bills (split 25 Dec) | papers |
 | B07 Life policies, term deposits, gold | three loans | | B07b Shares, bonds, IPO, ESOP (split 25 Dec) | market securities |
 | B08 Contract, agency, bailment | three contracts | | B08b Loan papers (split 25 Dec) | documents, stamp, two clocks |
-| B09 Pledge, hypothecation, lien, set-off | 1-2 | | B09b Mortgage and registering the charge | 3-4 of B09 |
+| B09 Pledge, hypothecation | | | B09b Lien, set-off, appropriation, assignment | |
+| B09c The six mortgages | | | B09d Registering the charge: CERSAI, RoC (split in four, 25 Dec) | |
 | B12 Early signs, restructuring, wilful defaulters | 1-3 | | B12b DRT, SARFAESI, ARCs | 4-7 of B12 |
 | B15 The surety: rights and discharge | 1-4 | | B15b Bank guarantees and deferred payment | 5-8 of B15 |
 | B21 Farm loans and KCC | 1-4 | | B21b Crop insurance and the other farm schemes | 5-7 of B21 |
