@@ -56,11 +56,11 @@ N011 · We collected for a customer, and not for somebody from the street.
 
 > 1 C: "2. For a CUSTOMER"
 
-N012 · We were honest.
+N012 · We were honest, acting in good faith.
 
 > 1 C: "3. In good faith"
 
-N013 · And we were not careless. That is the post that breaks most often.
+N013 · And we were not careless, acting without negligence. That is the post that breaks most often.
 
 > 1 C: "4. Without NEGLIGENCE"
 
@@ -76,7 +76,7 @@ N016 · And does it hold for a demand draft too? Yes, one letter further, one hu
 
 > 1 C: "s. 131A: demand drafts"
 
-N017 · Four cheques were stolen, and each time the thief had an account. Bank one collected an open cheque. Bank two collected a crossed one, with all care. Bank three collected a crossed one for a man whose papers it had never seen. Which bank stands dry under the shelter?
+N017 · Three cheques were stolen, and each time the thief had an account. Bank one collected an open cheque. Bank two collected a crossed one, with all care. Bank three collected a crossed one for a man whose papers it had never seen. Which bank stands dry under the shelter?
 
 > 1 C: "Bank 1: open cheque · Bank 2: crossed, careful · Bank 3: crossed, no KYC → protected by s. 131?" · H: 10 s
 
@@ -126,7 +126,7 @@ N028 · Yashodha likes that. And how long does it take normally, she asks, and w
 
 > 1 C: "Collection charge, savings account: NIL up to Rs 1,00,000"
 
-N029 · And how it works, and how fast, every bank has written down. It is called the Cheque Collection Policy. In it stands also what the bank pays if it is late.
+N029 · And how it works, and how fast, every bank has written down. It is called the Cheque Collection Policy. It also lays down what the bank must pay if it is late.
 
 > 1 C: "Every bank: Cheque Collection Policy · immediate credit, time limits, compensation"
 
@@ -156,7 +156,7 @@ N035 · For that there is a count. Two days to send it off. Two days to show it.
 
 > 1 C: "Normal transit: 2 + 2 + 2 + 2 = 8 days"
 
-N036 · What takes longer, costs the bank something. It pays the savings rate, and two per cent on top. Not the rate of a fixed deposit. That is what the paper offers you.
+N036 · What takes longer, costs the bank something. It pays the savings rate, and two per cent on top. Not the rate of a fixed deposit. That is the wrong option the exam likes to offer you.
 
 > 1 C: "Delay beyond that: SAVINGS RATE + 2 % a year"
 
