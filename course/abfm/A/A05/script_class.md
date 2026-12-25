@@ -1,6 +1,6 @@
 # A05 · "Ninety Pages Thick: Planning Fundamentals, Steps, Importance, Strong and Weak Sides" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/9; r2 Gemini 2 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 9 / 9 / 9
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r2: 9 / 9 / 9 / 9 · Gemini 5 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A2.1, A2.2, A2.3, A2.4 — planning fundamentals, scholar definitions, levels and time frames, cross-functional premises, seven-step planning process, importance and advantages, internal and external limitations, and four named pitfalls including death by plan.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi Regional Office (Ranjani, Harsha, Ketan); see `story.md`. Case: Hemavathi Commercial Bank, Chikkamagaluru (Suhasini, Dhananjay, Rizwan).
@@ -52,7 +52,7 @@ N010 · The time goes with it. A strategic plan looks five years ahead or more. 
 
 > 1 C: "Long-range (>5 yrs, Strategic) · Medium-range (1–5 yrs, Tactical) · Short-range (hours–1 yr, Operational)"
 
-N011 · There are two more things in every plan. It looks forward, so it needs a forecast, for example how much the deposits may grow. And it is work for the head. You need facts for it, and not wishes.
+N011 · There are two more things in every plan. It looks forward, so it needs a forecast, for example how much the deposits may grow. And it is mental work, you do it with your head. You need facts for it, and not wishes.
 
 > 1 C: "Futuristic (rests on forecasting) · a mental exercise (facts, not guesswork)"
 
@@ -114,11 +114,11 @@ N025 · Step three, look for the alternatives. The big hall, the temple, or the 
 
 > 1 C: "Step 3. Identifying Alternatives"
 
-N026 · Step four, weigh them. What does each cost? Can it be done, and in time? How much risk, for how much gain? Does it bring us to the goal? And when a listed company chooses, it also looks at its earnings per share. That is how much profit is left for each share.
+N026 · Step four, weigh them. What does each cost? Can it be done, and in time? How much risk, for how much gain? Does it bring us to the goal? A listed company also looks at its earnings per share. That is how much profit is left for each share.
 
 > 1 C: "Step 4: Evaluating Alternatives (feasibility, cost, timing, risk-return, goal alignment; financial: EPS, interest, tax, dividends)"
 
-N027 · There the paper likes to push in a foreign word, strengths. Strengths belong to SWOT, the sheet with strong and weak, chance and danger. They do not belong here, where we weigh one way against another.
+N027 · There the paper likes to push in a foreign word, strengths. Strengths belong to SWOT, the sheet with strengths, weaknesses, opportunities and threats. They do not belong here, where we weigh one way against another.
 
 > 1 C: "Criteria: feasibility · cost · timing · risk and return · fit with the goal (EPS for financial plans) · NOT: Strengths (SWOT)"
 
@@ -202,7 +202,7 @@ N046 · Page four, you saw it. The world moved, and the sums are old: that is th
 
 > 1 C: "Limit 2: dynamic environment · Limit 3: reduces creativity (rigid orders from the top)"
 
-N047 · The last page has the bill. Eleven people, six months, two experts and their fees. So it was costly, and it ate time. The time that you spend on the plan, you do not have for the work.
+N047 · The last page has the bill. Eleven people, six months, two experts and their fees. So it was costly, and it ate time. Every hour that goes into the plan is missing in the daily work.
 
 > 1 C: "Limitation 4: Huge costs (money + executive time) · Limitation 5: Time-consuming"
 
@@ -210,7 +210,7 @@ N048 · And then this lovely line in the letter. As our last plan was a success,
 
 > 1 C: "Limit 6: false sense of security · Limit 7: uncertainty, lack of trustworthy data"
 
-N049 · So if an option says that a plan always gives you data that you can trust, it is false. And if an option says that a plan lowers the spirits of the staff, and calls that an advantage, it is false too. Read such lines twice.
+N049 · So if an option says that a plan always gives you data that you can trust, it is false. And if an option says that lower morale of the staff is an advantage of planning, it is false too. Read such lines twice.
 
 > 1 C: "False as an advantage: 'always results in trustworthy data' ✗ · 'reduces motivation' ✗"
 

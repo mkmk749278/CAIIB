@@ -87,7 +87,7 @@ N022 · The objects in the memorandum.
 
 ## Three walls, not one
 
-N023 · Ultra vires means, beyond the powers. But beyond whose? You can break the Act, the memorandum, or the articles. Or only what the board itself is allowed.
+N023 · Ultra vires means, beyond the powers. But beyond whose? There are four steps. One, beyond the Act. Two, beyond the memorandum. Three, beyond the articles. Four, only beyond what the board itself is allowed.
 > 4 C: "BEYOND: 1. the ACT · 2. the MEMORANDUM · 3. the ARTICLES · 4. the DIRECTORS' powers"
 
 N024 · Which of them can the members heal?
@@ -138,10 +138,10 @@ N037 · Just as much.
 
 ## What happens behind the door
 
-N038 · But now to Mr. Pinto. He's read the articles. Two directors must sign, or one, if the board's allowed it. He sees one signature. Did the board allow it? How should he know? That's behind the door.
-> 6 C: "ARTICLES: 2 sign, or 1 if the BOARD allowed it → can an outsider SEE whether the board met?" · H: 4 s
+N038 · But now to Mr. Pinto. He's read the articles. Two directors must sign, or one, if the board's allowed it. He sees one signature. Must he go and ask whether the board has allowed it?
+> 6 C: "ARTICLES: 2 sign, or 1 if the BOARD allowed it → can an outsider SEE whether the board met?" · H: 5 s
 
-N039 · He can't. So he may assume that it's been done properly inside.
+N039 · No. That happened behind a closed door, and he can't see it. So he may assume that it's been done properly inside.
 > 6 C: "✗ → he may ASSUME inner steps were done"
 
 N040 · That's an old bank case, from eighteen fifty-six. A company borrowed from the Royal British Bank. The articles demanded a resolution, and there hadn't been one. The bank didn't know. Who won?
@@ -183,7 +183,7 @@ N050 · Four times this protection's no use to him. First. He knew it. Raghu had
 N051 · Second. The signature's not Raghu's at all, somebody forged it.
 > 7 C: "✗ 2. FORGERY"
 
-N052 · Third. It smells. A night watchman wants to borrow a crore in the company's name.
+N052 · Third. It looks suspicious. A night watchman wants to borrow a crore in the company's name.
 > 7 C: "✗ 3. SUSPICIOUS: should have ASKED"
 
 N053 · And fourth. He's never looked into the articles, and yet he relies on them.
@@ -195,7 +195,7 @@ N054 · A forged resolution, very well done. Your bank noticed nothing. Does ind
 N055 · No. Something forged is nothing at all.
 > 7 C: "✗ FORGERY"
 
-N056 · And the director says, put the loan into my own account, please. Does the open door still protect you?
+N056 · And the director says, put the loan into my own account, please. Does indoor management still protect you?
 > 7 C: "company loan to the DIRECTOR's own account → protected?" · H: 4 s
 
 N057 · Not then. You should've asked.
@@ -225,7 +225,7 @@ N063 · Three. She says, I hadn't seen the memorandum. Does that help her?
 N064 · She's taken to have seen it.
 > 8 C: "CONSTRUCTIVE NOTICE"
 
-N065 · Four. The secretary's forged the resolution. Does the open door protect her here?
+N065 · Four. The secretary has forged the resolution. Does indoor management protect Rekha here?
 > 8 C: "Q4. mill bound?" · H: 4 s
 
 N066 · No.
@@ -279,10 +279,10 @@ N080 · Outsiders.
 
 ## The second signature
 
-N081 · Raghu pays for the machine. And Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
-> 10 C: "ULTRA VIRES? · CONSTRUCTIVE NOTICE? · INDOOR MANAGEMENT + 4 ✗?" · H: 22 s
+N081 · The company has to take the machine from Mr. Pinto, and Raghu pays for it out of his own pocket. Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
+> 10 C: "ULTRA VIRES? · CONSTRUCTIVE NOTICE? · INDOOR MANAGEMENT + 4 ✗?" · H: 30 s
 
-N082 · Beyond the objects it's void. What's public, you're taken to know, and that protects the company. What's inside, you may assume, and that protects you. But not if you knew better. Not with a forgery, or when it smelt. And not if you'd never read the articles.
+N082 · Beyond the objects it's void. What's public, you're taken to know, and that protects the company. What's inside, you may assume, and that protects you. But not if you knew better. Not with a forgery, or when it looked suspicious. And not if you'd never read the articles.
 > 10 M: "ULTRA VIRES the memorandum: void, no ratification, nobody enforces ( Ashbury ) · directors pay · lender: tracing, subrogation | beyond ARTICLES or board's powers: can be ratified | CONSTRUCTIVE NOTICE: public papers, registered charge → protects COMPANY | INDOOR MANAGEMENT ( Turquand 1856 ) → protects OUTSIDER · defective director ( 176 ) | ✗ knowledge · forgery · suspicion · articles unread"
 
 N083 · When you last opened an account for a company, what did you read, and what did you only believe?

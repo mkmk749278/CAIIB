@@ -1,6 +1,6 @@
-# D25 · "Too Small for the Big Box" · CLASS EDITION (r1, with cue sheet)
+# D25 · "Too Small for the Big Box" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: D7.4, D7.13 — SPAC merger; de-SPAC process: size test, vote, redemption, closing.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); Mr. Whitcombe, sponsor of a SPAC (he); see `story_D.md` and `D_status.md`.
@@ -18,7 +18,7 @@ N001 · Kabir's done the sum twice. Thulir's worth fifty crore, he says. That's 
 N002 · Million? asks Kabir. Million. Yazhini begins to laugh, and she can't stop.
 > 1 S: two numbers on a paper, 6 and 160, one under the other
 
-N003 · And your homework. Eight hundred crore, thirty-two of interest, eight crore shares. What's one worth?
+N003 · And your homework. Eight hundred crore, thirty-two crore of interest, eight crore shares. What's one worth?
 > 1 B: "( 800 + 32 ) ÷ 8 = ?" · H: 6 s
 
 N004 · A hundred four rupees.
@@ -45,7 +45,7 @@ N009 · A SPAC. And the joining itself is called?
 N010 · De-SPAC.
 > 2 C: "DE-SPAC"
 
-N011 · How do you do it in law? Mostly the shell sets up a small daughter. The daughter joins into the firm, and disappears. The firm stays alive, with all its contracts. Three were involved, so it's got the word triangle in it.
+N011 · How do you do it in law? Mostly the shell sets up a small subsidiary. The subsidiary merges into the firm, and disappears. The firm stays alive, with all its contracts. Three companies are in it, so it's called a reverse triangular merger.
 > 2 C: "usual form: shell + its small SUBSIDIARY + target = REVERSE TRIANGULAR MERGER · target survives, keeps its contracts"
 
 N012 · Why's it good that the firm stays alive?
@@ -57,7 +57,7 @@ N013 · Because the licences, the rent, and the loans go on running in its name.
 
 ## Eighty percent
 
-N014 · Now to the laughing. Imagine that Mr. Whitcombe has two hundred million, and buys a firm for six. Then his cheap shares are free, and he's done what he promised. The others sit on an almost empty company.
+N014 · Now to the laughing. Imagine that Mr. Whitcombe has two hundred million, and buys a firm for six. Then he may sell his cheap shares, and he's done what he promised. The others sit on an almost empty company.
 > 3 C: "200 million box, 6 million target → who gains? the SPONSOR"
 
 N015 · So that he can't do that, there's a test. The firm must be worth at least eighty percent of what's in the box. How much is that with two hundred million?
@@ -69,7 +69,7 @@ N016 · A hundred sixty million.
 N017 · Eighty percent of what, exactly? Not of what the SPAC's shares are worth on the exchange. Of the money in the box.
 > 3 C: "80% of the MONEY IN THE BOX, not of the market value"
 
-N018 · In GIFT City you take two things off first. The part of the bank's fee that's waiting. And the tax that's still to be paid on the interest. Say a hundred million are in there, three of them for the bank, two for the tax. How large must the firm be at least?
+N018 · In GIFT City you take two things off first. The part of the bank's fee that's paid only after the merger. And the tax that's still to be paid on the interest. Say a hundred million are in there, three of them for the bank, two for the tax. How large must the firm be at least?
 > 3 B: "GIFT CITY: ( 100 − 3 − 2 ) × 80% = ?" · H: 12 s
 
 N019 · Seventy-six million. Ninety-five, and eighty percent of that.
@@ -141,13 +141,13 @@ N038 · Then there's a third kind, the ones who didn't vote at all. They were on
 N039 · Yes, it may say no. So stay awake.
 > 5 C: "the SPAC may REFUSE"
 
-N040 · And if the SPAC itself gets a new owner on the way? Then everybody in GIFT City, apart from the sponsors, may take his money.
+N040 · And if the SPAC itself gets a new owner before the merger? Then everybody in GIFT City, apart from the sponsors, may take his money.
 > 5 C: "GIFT CITY: CHANGE IN CONTROL of the SPAC → redemption offered to all non-sponsors"
 
 N041 · Now suppose so many leave that hardly anything's left in the box. The firm wanted to build a factory. May it say, then I won't?
 > 5 C: "box nearly EMPTY → may the target walk away?" · H: 5 s
 
-N042 · Yes, if it's written in the contract. At least so many millions must be there on the day. A minimum cash condition. And who fills the gap, if somebody does?
+N042 · Yes, if it's written in the contract. At least so many millions must be there on the day. A minimum cash condition. And who can fill the gap, the bank that sold the shares, or fresh investors who buy privately?
 > 5 C: "MINIMUM CASH CONDITION · gap filled by ?" · H: 4 s
 
 N043 · The PIPE investors.
@@ -156,10 +156,10 @@ N043 · The PIPE investors.
 
 ## Five steps to the merger
 
-N044 · How does it go, then? First you sign, and at the same moment the fresh investors sign too. Then come the papers. In America the firm has to have its last years checked all over again, by stricter rules. That often takes the longest.
+N044 · How does it go, then? First you sign, and at the same moment the fresh investors sign too. Then come the papers. In America the firm has to have its last years' accounts audited all over again, by stricter rules. That often takes the longest.
 > 6 C: "1 AGREEMENT + PIPE signed · 2 PAPERS: accounts audited by listed-company standards ( US: PCAOB ) = the usual delay"
 
-N045 · In GIFT City the last three years must be in there, checked.
+N045 · In GIFT City the papers must show the audited accounts of the last three years.
 > 6 C: "GIFT CITY: target's AUDITED accounts for 3 YEARS"
 
 N046 · Third, the vote, and those who leave. Fourth, the money moves, and the name on the exchange changes. And fifth, America wants a large report after that, within four working days. The money moved on a Thursday. Is Tuesday still in time?
@@ -213,7 +213,7 @@ N060 · The company may refuse.
 N061 · Five. Would it have been easier in America with the vote?
 > 7 C: "Q5. US: sponsor's 2 million count → public needed = ? million" · H: 7 s
 
-N062 · Yes. There he only needs three million of the eight, a bit more than thirty-seven percent.
+N062 · Yes. There he only needs three million of the eight, that's thirty-seven and a half percent.
 > 7 B: "5 − 2 = 3 of 8 = 37.5%"
 
 

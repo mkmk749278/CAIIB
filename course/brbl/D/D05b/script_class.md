@@ -27,22 +27,19 @@ N003 · Behind it lies a gold chain that Manjunath gave the bank as security. It
 N004 · When Raghu's paid everything, he steps into the bank's shoes. Whatever the bank could've demanded from Manjunath, he can demand now. Nobody has to write it down for him.
 > 2 C: "surety PAID all → gets ALL rights the creditor had against the debtor · automatically ( section 140 )"
 
-N005 · This stepping in has a difficult name, subrogation. In the exam it says, he steps into the shoes of the creditor. When does he get there, when he signs, or when he's paid?
-> 2 C: "SUBROGATION: steps into the CREDITOR'S SHOES · from SIGNING, or from PAYMENT?" · H: 4 s
+N005 · This stepping in has a difficult name, subrogation. In the exam it says, he steps into the shoes of the creditor. Learn that sentence, it's asked word for word.
+> 2 C: "SUBROGATION: steps into the CREDITOR'S SHOES"
 
-N006 · When he's paid.
-> 2 C: "when he has PAID"
-
-N007 · Has he already got it when the bank's only written him a letter?
-> 2 C: "right begins: on DEMAND or after he has PAID?" · H: 4 s
+N007 · Now the bank's written him a letter, please pay. He hasn't paid yet. Has he already got this right?
+> 2 C: "right begins: on DEMAND, or after he has PAID?" · H: 4 s
 
 N008 · No. Only when he's paid all he's liable for.
 > 2 C: "after he has PAID ALL he's liable for"
 
-N009 · And the second right. Manjunath owes it to him to make good his loss. You know that from the class about the lost draft.
+N009 · And the second right is indemnity. Whatever Raghu has rightfully paid for Manjunath, Manjunath has to give back to him.
 > 2 C: "2 INDEMNITY: debtor must repay what the surety RIGHTFULLY paid ( section 145 )"
 
-N010 · Rightfully, it says there. Raghu's lawyer cost twelve thousand, because the bank's sum really had to be checked. He gets that. But if he pays fifty thousand more than was owed, out of pride?
+N010 · Rightfully, that word counts. Raghu's lawyer cost twelve thousand, because the bank's sum really had to be checked. He gets that. But if he pays fifty thousand more than was owed, out of pride?
 > 2 C: "paid ₹50,000 MORE than was due → from the debtor?" · H: 4 s
 
 N011 · He doesn't get that.
@@ -60,14 +57,14 @@ N013 · Now it gets exciting. What if the bank's given the chain back to Manjuna
 N014 · Take a larger case. A loan of fifteen lakh. There was gold for it, worth five and a half. The bank gives back the gold, and the surety doesn't know. For how much does he still stand?
 > 3 B: "loan ₹15 LAKH · gold ₹5.5 LAKH given back → 15 − 5.5 = ?" · H: 8 s
 
-N015 · Nine and a half lakh. Not free, but free to the extent of the gold.
+N015 · Nine and a half lakh. He's free only to the extent of the gold.
 > 3 B: "₹9.5 LAKH · discharged only UP TO THE VALUE of the security"
 
-N016 · Many write, he's quite free. Is that right?
-> 3 C: ""fully discharged" → ?" · H: 4 s
+N016 · One option says, the surety's completely free. Another says, he still owes the whole fifteen. Which one's right?
+> 3 C: ""fully discharged" / "owes the full ₹15 lakh" → ?" · H: 5 s
 
-N017 · No.
-> 3 C: "✗"
+N017 · Neither. Only the value of the gold comes off.
+> 3 C: "✗ ✗ only the VALUE of the security"
 
 N018 · Now the date's different. The bank only got the gold a year after he signed, and then gives it back. Is he free to that extent?
 > 3 C: "security taken LATER, then given back → surety's burden smaller?" · H: 5 s
@@ -75,8 +72,8 @@ N018 · Now the date's different. The bank only got the gold a year after he sig
 N019 · No. It wasn't there when he signed. He didn't count on it.
 > 3 C: "✗ only securities held AT THE TIME of the guarantee"
 
-N020 · A shop as a pledge since the first day, worth four lakh. A lorry two years later, worth three. The bank lets both go. The loan's ten lakh. For how much does the surety stand?
-> 3 B: "loan 10 · shop 4 ( first day ) · lorry 3 ( later ) · both released → surety owes ?" · H: 9 s
+N020 · Now both together. On the first day the bank gets a shop as security, worth four lakh. Two years later it also gets a lorry, worth three. Then it gives both back. The loan's ten lakh. For how much does the surety still stand?
+> 3 B: "loan 10 · shop 4 ( first day ) · lorry 3 ( later ) · both released → surety owes ?" · H: 11 s
 
 N021 · Six. Only the shop's taken off.
 > 3 B: "10 − 4 = ₹6 LAKH"
@@ -105,7 +102,7 @@ N027 · No. From each of them it can still ask for everything.
 
 ## Two, four, eight
 
-N028 · And now the sum. Slowly, twice. Three people stand for one debt, but each has written a limit. The first two lakh, the second four, the third eight. The debtor doesn't pay six lakh. Who bears how much?
+N028 · And now the sum. We do it slowly, and more than once. Three people stand for one debt, but each one has written a limit into his paper. The first two lakh, the second four, the third eight. The debtor doesn't pay six lakh. Who bears how much?
 > 5 C: "CAPS: ₹2 LAKH · ₹4 LAKH · ₹8 LAKH · default ₹6 LAKH → each pays? ( section 147 )"
 
 N029 · The trap lies there like a banana skin. Their limits grow like one part, two parts and four parts, so many divide it like that. No. The Act says, in section a hundred forty-seven, equally, as far as everybody's limit goes. Try it. How much does each one pay?
@@ -117,7 +114,7 @@ N030 · Two lakh each. The first's just at his limit, the others are far below.
 N031 · And now it's eight lakh. Divide by three first.
 > 5 B: "default ₹8 LAKH: 8 ÷ 3 = ? · first one's cap = 2 → ?" · H: 9 s
 
-N032 · Two lakh sixty-six thousand. But the first may only pay two. So he pays two, and he's done. What's left?
+N032 · Two lakh sixty-six thousand. But the first may only pay two. So he pays two, and he's done. How much is left for each of the other two?
 > 5 B: "8 − 2 = 6 · for TWO people: 6 ÷ 2 = ?" · H: 7 s
 
 N033 · Three each. Two, three, three. Check it, that makes eight.
@@ -165,7 +162,7 @@ N045 · Three. She's paid it all. By which right may she now go against the neph
 N046 · Subrogation.
 > 6 C: "SUBROGATION"
 
-N047 · Four. On the day of signing the bank had a plot of land worth two lakh. It's given it back. By how much do the aunts stand for less?
+N047 · Four. On the day of signing the bank had a plot of land worth two lakh. Later it gave the plot back. How much less do the aunts have to pay now?
 > 6 C: "Q4. plot ₹2 LAKH given back → less by ?" · H: 5 s
 
 N048 · By two lakh.

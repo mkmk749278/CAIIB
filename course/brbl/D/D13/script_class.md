@@ -18,7 +18,7 @@ N001 · The one with the moustache. The salesman describes him exactly. That's S
 N002 · But he was sitting there, says the salesman, in your office, and he said, we partners need a new filling machine. And your brother was standing next to him, and laughed.
 > 1 S: a driver in an office chair giving orders, a partner laughing beside him
 
-N003 · Chandrappa isn't laughing now. Who can pull the firm into a contract? Every partner? A partner without permission? And even one who isn't one? And who's got to pay in the end?
+N003 · Chandrappa isn't laughing now. Who can bind the firm by a contract? Every partner? A partner without permission? Even somebody who isn't a partner? And who's got to pay in the end?
 > 1 C: "who BINDS the firm: a PARTNER? · without permission? · a NON-PARTNER? · who PAYS?"
 
 
@@ -63,7 +63,7 @@ N014 · Four have to do with quarrels. Hand a dispute over to an arbitrator. Giv
 N015 · Two are about land. Buying it, and selling it.
 > 3 C: "✗ BUY immovable property · ✗ SELL it"
 
-N016 · One's about you. Opening an account for the firm, in his own name.
+N016 · And one's about your own desk. He can't open an account for the firm in his own name.
 > 3 C: "✗ BANK ACCOUNT of the firm in his OWN name"
 
 N017 · And one ties the firm down for years. To make it a partner in another firm.
@@ -99,7 +99,7 @@ N025 · And here's something for your desk. If you tell one partner something im
 N026 · Yes, if he usually works there. Except when he's cheating the firm together with you.
 > 4 C: "✓ habitually ACTING partner ( section 24 ) · ✗ his own fraud on the firm"
 
-N027 · And what a partner admits in the ordinary business counts against the firm.
+N027 · And if a partner admits something in the ordinary business, it's evidence against the firm.
 > 4 C: "his ADMISSION in the ordinary course = evidence against the FIRM ( section 23 )"
 
 
@@ -168,7 +168,7 @@ N044 · And now to the moustache. Somanna isn't a partner. But he said that he i
 N045 · Is Somanna liable, like a partner?
 > 8 C: "SOMANNA → liable as a partner?" · H: 4 s
 
-N046 · Yes. Whoever gives himself out as a partner has to pay like one. The Act calls it holding out, section twenty-eight.
+N046 · Yes. Whoever says that he's a partner has to pay like one. The Act calls it holding out, section twenty-eight.
 > 8 C: "✓ HOLDING OUT ( section 28 )"
 
 N047 · Also if he only sits there in silence, while somebody else introduces him as a partner?
@@ -183,8 +183,8 @@ N049 · Does it have to be written?
 N050 · No. Words, or simply how you behave.
 > 8 C: "✗ words or CONDUCT"
 
-N051 · What did we call it in the class about the four doors, when somebody lets others believe a thing?
-> 8 C: "same idea as ?" · H: 4 s
+N051 · What's the general name for this, when you let others believe a thing, and then can't deny it any more? Agency, estoppel, or ratification?
+> 8 C: "same idea as: agency / estoppel / ratification ?" · H: 5 s
 
 N052 · Estoppel.
 > 8 C: "ESTOPPEL"
@@ -204,16 +204,16 @@ N056 · No. One printed answer said yes, if there was no notice in the paper. Th
 
 ## Who's bought a share
 
-N057 · Chandrappa's short of money and sells his share of the profit to a neighbour. May the neighbour now look into the books, or have his say?
+N057 · Now suppose that a partner sells his place in the profit. Chandrappa's short of money, and gives his share of the profit to a neighbour. May the neighbour now look into the books, or have his say?
 > 9 C: "partner TRANSFERS his interest → buyer may: look into books? · decide? · get the profit share?" · H: 5 s
 
 N058 · He gets the money. Nothing else.
 > 9 C: "only the PROFIT SHARE ( section 29 )"
 
-N059 · And if the firm's dissolved?
-> 9 C: "firm DISSOLVED → buyer gets ?" · H: 4 s
+N059 · And if the firm's dissolved one day? Does the neighbour still get only the yearly profit, or a part of the assets as well?
+> 9 C: "firm DISSOLVED → buyer gets ?" · H: 5 s
 
-N060 · His part of what's there, and accounts from that day on.
+N060 · A part of the assets as well. And he may see the accounts from that day on.
 > 9 C: "share of ASSETS + accounts from the date of dissolution"
 
 

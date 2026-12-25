@@ -12,7 +12,7 @@
 
 ## Two chairs
 
-N001 · In front of the council there are two chairs, and they're close together. Rukmini sits on the one. Shivappa takes off his cap, looks at the other one, and pulls it a little to the side. Then he pulls it back again.
+N001 · In front of the council there are two chairs, and they're close together. Rukmini sits on one of them. Shivappa takes off his cap, looks at the other one, and pulls it a little to the side. Then he pulls it back again.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · What happens now? Will they be scolded, or judged? Today we're inside. After that, it's about what a decision is worth, what happens to somebody who hides his debts, and the two bodies in Delhi that are always mixed up.
@@ -33,10 +33,10 @@ N005 · The council has two hats. With the first one, it only tries to bring the
 N006 · Conciliation. Two chairs, close together. Only if that fails, it becomes a judge, an arbitrator. And if the need's great? May it order some money even before the end?
 > 2 C: "1 CONCILIATION → fails → 2 ARBITRATION · interim relief before the award: possible?" · H: 6 s
 
-N007 · Yes. An interim payment, as a help in between. One statement in the paper said that it can't, and it was wrong.
+N007 · Yes. An interim payment, to help while the case is still going on. One statement in the paper said that it can't, and it was wrong.
 > 2 C: "✓ INTERIM MEASURES by the council · not by the RBI"
 
-N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And where does one hand in the reference today? Over the computer. The old portal was called Samadhaan.
+N008 · All of this runs by a law that you'll meet more often. The Arbitration and Conciliation Act of nineteen ninety-six. And how do you send in the reference today? Online. The old portal was called Samadhaan.
 > 2 C: "ARBITRATION AND CONCILIATION ACT, 1996 · filing: MSME ODR PORTAL ( old: Samadhaan )"
 
 N009 · And so it goes in Raichur. The chairman asks Shivappa, how many bags were torn? Eight. Of how many? Of four thousand. Then it's quiet for a while. I'll pay, says Shivappa. But in two parts.
@@ -75,7 +75,7 @@ N018 · No. Once it was like that. Since twenty fifteen he has to ask for a stay
 
 ## What the accountant must write
 
-N019 · Shivappa's books are audited every year. So he has to print in them what he owes to small suppliers. The sum, and the interest with it. And if he hides it? Today, the first time, there's something quite mild. What?
+N019 · And now a rule for the one who owes. Shivappa's books are audited every year. So he has to print in them what he owes to small suppliers. The sum, and the interest with it. And if he hides it? Today, the first time, there's something quite mild. What?
 > 4 C: "Hides dues to small suppliers in the accounts, FIRST time, since 15 October 2026 → ?" · H: 6 s
 
 N020 · A warning. The old law wanted at least ten thousand rupees at once, as a fine. The second time, it costs money. From ten thousand up to? Fifty thousand.
@@ -123,7 +123,7 @@ N032 · No. And who may remove a member, the Supreme Court or the Central Govern
 N033 · The Central Government. But first it must listen to him.
 > 5 C: "CENTRAL GOVERNMENT, after a hearing"
 
-N034 · The second group is smaller, and it was asked four times. The Advisory Committee. Before the government changes the size limits, it has to ask it. In its chair there isn't the Minister. Who, then?
+N034 · The second group is smaller, and it was asked four times. The Advisory Committee. Before the government changes the size limits, it has to ask this committee. In its chair there isn't the Minister. Who, then?
 > 5 C: "ADVISORY COMMITTEE, s. 7: Chair = ? · advises before the size limits are changed" · H: 6 s
 
 N035 · The Secretary of the ministry. So the Board has the Minister, the Committee has the Secretary. Say it once yourself. Board?
@@ -147,7 +147,7 @@ N040 · By the State.
 
 ## Case: Kushtagi Market Bank
 
-N041 · Now five marks from Kushtagi. Parvathamma weaves mats, a micro enterprise. A hotel hasn't paid. The council tried to bring them together, in vain. Then it decided for her, three lakh sixty thousand. The hotel's audited accounts don't say a word about this debt. It's the first time. Mehboob from Kushtagi Market Bank is with her.
+N041 · A case, five marks. We go to Kushtagi. Parvathamma weaves mats, a micro enterprise. A hotel hasn't paid. The council tried to bring them together, in vain. Then it decided for her, three lakh sixty thousand. The hotel's audited accounts don't say a word about this debt. It's the first time. Mehboob from Kushtagi Market Bank is with her.
 > 6 C: "Case · Kushtagi Market Bank · Parvathamma, micro, mats · award ₹3,60,000 against a hotel · debt hidden in audited accounts, first time · Mehboob"
 
 N042 · Question one. What did the council have to try first?
@@ -156,8 +156,8 @@ N042 · Question one. What did the council have to try first?
 N043 · Conciliation.
 > 6 C: "CONCILIATION"
 
-N044 · Question two. The hotel wants to go to court against the award. How much must it lay down?
-> 6 C: "2. 3,60,000 × 75% = ?" · H: 9 s
+N044 · Question two. The hotel wants to go to court against the award of three lakh sixty thousand. How much must it lay down?
+> 6 C: "2. 3,60,000 × 75% = ?" · H: 12 s
 
 N045 · Two lakh seventy thousand.
 > 6 B: "₹2,70,000"
@@ -177,7 +177,7 @@ N049 · It gets a warning.
 N050 · Question five. And where does she get her money if the hotel simply doesn't pay?
 > 6 C: "5. Award ignored → ?" · H: 6 s
 
-N051 · From the civil court, by execution, like with a decree.
+N051 · From the civil court, by execution, just like a decree.
 > 6 C: "EXECUTION, CIVIL COURT"
 
 

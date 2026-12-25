@@ -42,7 +42,7 @@ N008 · And if somebody's fighting before a court in the meantime, and the days 
 N009 · Which number is it? Three hundred thirty.
 > 2 C: "330 DAYS"
 
-N011 · Now with the calendar. A firm was admitted on the tenth of January. February has twenty-eight days this year. On what day are the hundred eighty over?
+N011 · Now with the calendar. A firm was admitted on the tenth of January. February has twenty-eight days this year. On what date are the hundred eighty days over?
 > 2 C: "10 JANUARY + 180 DAYS = ? ( February 28 )" · H: 28 s
 
 N012 · In January there are twenty-one left. By the end of June, that makes a hundred seventy-one. And nine more. So on the ninth of July.
@@ -51,7 +51,7 @@ N012 · In January there are twenty-one left. By the end of June, that makes a h
 
 ## Can one turn back?
 
-N013 · Sometimes the owner suddenly finds money after all, and pays the one who started it. Can they then simply say, we'll forget about it? They need nearly everybody in the committee for that. How many per cent?
+N013 · Sometimes the owner suddenly finds money after all, and pays the creditor who started the case. Can they then simply say, we'll forget about it? They need nearly everybody in the committee for that. How many per cent?
 > 3 C: "WITHDRAWAL of the case: ≥ ?% of the COMMITTEE" · H: 5 s
 
 N014 · Ninety. But since May twenty twenty-six, it's only possible in a certain window. The window opens when the committee's been set up. And it closes at a certain moment. At which one, do you think?
@@ -60,7 +60,7 @@ N014 · Ninety. But since May twenty twenty-six, it's only possible in a certain
 N015 · Before the first call for offers has gone out. Because after that, strangers have already started to put work into it.
 > 3 C: "BEFORE the first INVITATION FOR RESOLUTION PLANS"
 
-N016 · In the old books it's different. There one could turn back even before the committee existed. If that's in the options today?
+N016 · In the old books it's different. Earlier you could turn back even before the committee existed. If that's in the options today?
 > 3 C: "Withdrawal BEFORE the committee is formed → today ?" · H: 5 s
 
 N017 · Wrong.
@@ -135,7 +135,7 @@ N037 · Before the plan goes to the tribunal. In old books, it was even before t
 N038 · The tribunal's said yes. Who's bound by the plan now? The firm, the workers, the lenders. Is the tax office bound by it too?
 > 6 C: "APPROVED PLAN binds the TAX OFFICE too?" · H: 5 s
 
-N039 · Yes. For the Government, the State, the town, and for the guarantors. The new owner starts with a clean sheet. Old claims are gone.
+N039 · Yes. It binds the Central Government, the State, the town, and the guarantors too. The new owner starts with a clean sheet. Old claims are gone.
 > 6 C: "✓ binds all · old claims EXTINGUISHED"
 
 N040 · And the old owner who guaranteed the loan? Is his sheet clean as well?
@@ -225,10 +225,10 @@ N065 · One year.
 
 ## From the first day to the clean sheet
 
-N066 · Tell the way of a plan, from the first day until the clean sheet. Which numbers do you pass?
+N066 · Tell me the way of a plan, from the first day until the clean sheet. Which numbers do you pass?
 > 9 C: "ADMISSION → … → CLEAN SHEET: numbers?" · H: 20 s
 
-N067 · A hundred eighty days, ninety more with sixty-six per cent, three hundred thirty at the end. Bidders with a clean past. Suppliers the higher amount, lenders against it the lower one. Sixty-six per cent for the plan. Thirty days at the tribunal. Then it counts for everybody.
+N067 · A hundred eighty days, ninety more with sixty-six per cent, three hundred thirty at the end. Bidders with a clean past. Suppliers the higher amount, lenders against it the lower one. Sixty-six per cent for the plan. Thirty days at the tribunal. Then it binds everybody.
 > 9 M: "CLOCK from admission: 180 + 90 ( 66%, once ) · cap 330 with court cases | WITHDRAWAL: 90%, only after the committee is formed and before the first invitation ( 26 May 2026 ) | s. 29A: wilful defaulter, NPA ≥ 1 year, insolvent, barred director, connected persons · affidavit · MSME: NPA bar lifted, wilful defaulter not | PLAN pays: process costs · supplier ≥ HIGHER · dissenting lender ≥ LOWER | COMMITTEE 66% · NCLT 30 days · Competition Commission before the NCLT | BINDS all, also tax · guarantors and old offenders not freed"
 
 N068 · Set yourself a clock for something that you keep putting off. One date, and only one extension.
