@@ -44,7 +44,7 @@ N008 · And who can? Almost everybody else. One person or two together, a firm, 
 
 > 1 C: "Can: individuals, jointly too · firms · companies · trusts · illiterate persons"
 
-N009 · What do we ask from Maruthi? The contract with a stamp on it, and the rent, once a year, before the year begins.
+N009 · What do we ask Maruthi for? The contract with a stamp on it, and the rent, once a year, before the year begins.
 
 > 1 C: "Stamped agreement · annual rent in ADVANCE"
 

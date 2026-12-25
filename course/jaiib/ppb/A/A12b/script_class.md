@@ -60,7 +60,7 @@ N012 · Without permission of RBI they can neither buy nor sell a house here. Bu
 
 > 1 C: "Pakistan · Bangladesh · Sri Lanka · Afghanistan · China · Iran · Nepal · Bhutan · Macau · Hong Kong · DPR Korea · lease up to 5 years: allowed"
 
-N013 · Decide for two couples. Vikas lives in London, and he married Emma three months ago, properly registered. Sameer lives in Oslo and has been married to Karin for six years. Both couples want a flat in Pune together. Which wife can stand in the papers?
+N013 · Decide for two couples. Vikas lives in London, and he married Emma three months ago, properly registered. Sameer lives in Oslo and has been married to Karin for six years. Both couples want a flat in Pune together. Which wife's name can go on the papers?
 
 > 1 C: "Emma: 3 months · Karin: 6 years → joint buyer?" · H: 7 s
 

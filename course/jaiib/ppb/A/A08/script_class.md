@@ -98,7 +98,7 @@ N021 · After ten years it is called an unclaimed deposit, and it leaves the ban
 
 > 1 C: "Unclaimed deposit: 10 years or more → RBI's DEA Fund (DEAF)"
 
-N022 · The bank has three months for it, after the ten years are over. This stands in Section twenty-six A of the Banking Regulation Act, and past exams ask for the ten years again and again.
+N022 · The bank has three months for it, after the ten years are over. This is in Section twenty-six A of the Banking Regulation Act, and past exams ask for the ten years again and again.
 
 > 1 C: "BR Act s. 26A(2): transfer within 3 months of completing 10 years"
 
@@ -168,7 +168,7 @@ N038 · Manoj laughs. You cannot cut a chain into shares. So for a locker, and f
 
 > 1 C: "Locker · safe custody: up to 4, SUCCESSIVE only"
 
-N039 · Now something for the paper, because he asks for the sections. All of them stand in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
+N039 · Now something for the paper, because he asks for the sections. All of them are in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
 
 > 1 C: "BR Act: 45ZA deposits · 45ZC safe custody · 45ZE lockers"
 

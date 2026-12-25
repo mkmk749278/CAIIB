@@ -48,11 +48,11 @@ N009 · And who can send us such an order? Only a civil court. Not an income tax
 
 > 1 C: "Garnishee order: ONLY a civil court · not ITO, not DRT, not a bank"
 
-N010 · The rule for it stands in the Code of Civil Procedure of nineteen hundred and eight: Order twenty-one, Rule forty-six. The exam likes to turn the two numbers around. Twenty-one comes first.
+N010 · The rule for it is in the Code of Civil Procedure of nineteen hundred and eight: Order twenty-one, Rule forty-six. The exam likes to turn the two numbers around. Twenty-one comes first.
 
 > 1 C: "CPC 1908: Order 21, Rule 46 and 46A · s. 60: what may be attached"
 
-N011 · Which property may be taken at all, that stands in Section sixty of the same Code.
+N011 · Which property may be taken at all is given in Section sixty of the same Code.
 
 > 1 C: "CPC s. 60 = attachable property"
 
@@ -132,7 +132,7 @@ N029 · He also has an overdraft with us, up to five lakh, and he has not used i
 
 > 1 C: "Unused overdraft / cash credit limit → not attached"
 
-N030 · But be careful with the word overdraft. Last week a customer paid him too early, and today this account stands in plus. Then we owe him something, and that is caught.
+N030 · But be careful with the word overdraft. Last week a customer paid him too early, and today this account has a credit balance. Then we owe him something, and that is caught.
 
 > 1 C: "Overdraft account with a CREDIT balance → attached"
 

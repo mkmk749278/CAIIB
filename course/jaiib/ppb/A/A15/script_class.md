@@ -24,7 +24,7 @@ N003 · Whatever you do can be wrong. If you pay a false cheque, the bank loses 
 
 ## Reading a cheque
 
-N004 · Begin with the face. What stands there, and what did the writer obviously want? The law calls that the apparent tenor. We do what stands on the paper, and we do not guess.
+N004 · Begin with the face. What is written there, and what did the writer obviously want? The law calls that the apparent tenor. We do what the paper says, and we do not guess.
 
 > 1 C: "APPARENT TENOR = what the instrument shows on its face"
 
@@ -74,7 +74,7 @@ N015 · The one in Telugu. The first is stale, and the third has been changed.
 
 ## If you say no to a good cheque
 
-N016 · The one in Telugu is all right. So must you pay it? You must. That is the first duty of a bank, and it stands in Section thirty-one.
+N016 · The one in Telugu is all right. So must you pay it? You must. That is the first duty of a bank, and it is in Section thirty-one.
 
 > 1 C: "NI Act s. 31: duty to HONOUR"
 
@@ -204,7 +204,7 @@ N046 · If you can see it, you send it back. But sometimes the work is so clean 
 
 > 1 C: "Alteration NOT apparent"
 
-N047 · Then Section eighty-nine protects the bank that paid what stood there, in due course. Only then. If a careful eye could have seen the ink, the shelter is gone.
+N047 · Then Section eighty-nine protects the bank that paid what was written there, in due course. Only then. If a careful eye could have seen the ink, the shelter is gone.
 
 > 1 C: "s. 89: bank discharged ONLY if the alteration (or erased crossing) was not apparent"
 

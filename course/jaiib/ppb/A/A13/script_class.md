@@ -56,7 +56,7 @@ N011 · Can you give me a loan on it? No loan, and no guarantee either.
 
 > 1 C: "NO fund-based or non-fund-based credit against EEFC balance"
 
-N012 · And now the clock. RBI does not want him to sit on his dollars and wait until they are dearer. What comes in during December must be used by the end of January. What is left is changed into rupees.
+N012 · And now the clock. RBI does not want him to sit on his dollars and wait for the rate to go up. What comes in during December must be used by the end of January. What is left is changed into rupees.
 
 > 1 C: "Conversion: a month's accruals → rupees by the LAST DAY OF THE NEXT MONTH"
 

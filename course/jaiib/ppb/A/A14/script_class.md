@@ -40,7 +40,7 @@ N007 · The Act knows exactly three of them. The promissory note, the bill of ex
 
 > 1 C: "s. 13: THREE instruments · promissory note · bill of exchange · cheque"
 
-N008 · And a fixed deposit receipt? You remember what stands on it: not transferable. So it is none of them. And a bank guarantee also not, and a savings certificate also not.
+N008 · And a fixed deposit receipt? You remember what is printed on it: not transferable. So it is none of them. A bank guarantee is not one either, and neither is a savings certificate.
 
 > 1 C: "NOT negotiable: fixed deposit receipt · bank guarantee · savings certificate"
 
@@ -48,7 +48,7 @@ N009 · Husna's paper is the first of the three, a promissory note. Whoever writ
 
 > 1 C: "PROMISSORY NOTE, s. 4: written, UNCONDITIONAL promise to pay a certain sum, signed by the maker"
 
-N010 · Only two people stand on it. Husna is the maker. Prema is the payee, the one who shall be paid.
+N010 · Only two people are named on it. Husna is the maker. Prema is the payee, the one who shall be paid.
 
 > 1 C: "2 parties: MAKER · PAYEE"
 
@@ -94,7 +94,7 @@ N020 · Is the mill bound now? Not yet. Anybody can write an order to me. Only w
 
 > 1 C: "Drawee signs → ACCEPTOR → liable"
 
-N021 · A trap for tired people. Which one does not stand on a bill of exchange: the drawer, the drawee, the maker, or the payee?
+N021 · A trap for tired people. Which one is not named on a bill of exchange: the drawer, the drawee, the maker, or the payee?
 
 > 1 C: "Not a party to a bill: drawer · drawee · maker · payee?" · H: 6 s
 
@@ -156,11 +156,11 @@ N035 · You may be sure that somebody will say, take the smaller one, that is sa
 
 > 1 C: "s. 18: amount in WORDS prevails"
 
-N036 · Suppose the mill pays too late. How much interest may Basavaraj ask for? If a rate stands on the bill, that rate, and from the date of the bill.
+N036 · Suppose the mill pays too late. How much interest may Basavaraj ask for? If a rate is written on the bill, that rate, and from the date of the bill.
 
 > 1 C: "Rate stated (s. 79): that rate, from the DATE of the instrument"
 
-N037 · And if nothing stands there? Then the law writes it: eighteen per cent a year, from the day on which it should have been paid. An old book says six.
+N037 · And if nothing is written there? Then the law decides: eighteen per cent a year, from the day on which it should have been paid. An old book says six.
 
 > 1 C: "No rate stated (s. 80): 18 % a year, from the DUE DATE · old: 6 % (before 1988)"
 
@@ -226,7 +226,7 @@ N052 · Asha alone. Bilal gave nothing, and Clara came too late.
 
 > 1 C: "Bilal, Clara: only holders"
 
-N053 · And for us, the bank that pays, there is a rule of the same kind. When have we paid well? When the paper was in order, and we paid what stands on it.
+N053 · And for us, the bank that pays, there is a rule of the same kind. When have we paid well? When the paper was in order, and we paid as it says.
 
 > 1 C: "PAYMENT IN DUE COURSE, s. 10 · according to its apparent tenor"
 
@@ -234,7 +234,7 @@ N054 · When we were honest, and also careful. And when nothing about the man at
 
 > 1 C: "In good faith · without negligence · to the person in possession · no ground for suspicion"
 
-N055 · A cheque with a date of next week, paid today: is that one? Never. We did not do what stands on it.
+N055 · A cheque with a date of next week, paid today: is that one? Never. We did not do what it says.
 
 > 1 C: "Post-dated / stale cheque paid → NOT in due course"
 
@@ -298,7 +298,7 @@ N069 · C, only on a bank.
 
 > 1 C: "Banker only"
 
-N070 · Three. No rate of interest stands on a bill. Which one does the law take?
+N070 · Three. No rate of interest is written on a bill. Which one does the law take?
 
 > 1 C: "3. s. 80: rate?" · H: 5 s
 
@@ -332,7 +332,7 @@ N077 · Eighteen eighty-one. Second. Give me the three marks of a holder in due 
 
 > 1 C: "1881 · Memory 2: HDC, three conditions?" · H: 10 s
 
-N078 · He paid for it, he came before the due day, and he was in good faith. Third. How many people stand on a promissory note, and how many on a bill?
+N078 · He paid for it, he came before the due day, and he was in good faith. Third. How many people are named on a promissory note, and how many on a bill?
 
 > 1 C: "Value · before maturity · good faith · Memory 3: parties, note and bill?" · H: 6 s
 

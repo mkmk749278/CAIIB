@@ -112,7 +112,7 @@ N024 · Nothing else, only two lines, side by side. That is a general crossing, 
 
 > 1 C: "GENERAL CROSSING, s. 123: two parallel transverse lines across the face"
 
-N025 · Many people write something between them, and company, or not negotiable. It may stand there, but it need not. The two lines are enough.
+N025 · Many people write something between them, and company, or not negotiable. It may be written there, but it need not be. The two lines are enough.
 
 > 1 C: "'& Co.' or 'not negotiable' between the lines: optional"
 
@@ -146,7 +146,7 @@ N032 · But what if a bank pays a crossed cheque in cash all the same? Then it h
 
 ## Two words that people misunderstand
 
-N033 · Prema has a cheque in her hand on which stands: not negotiable. So I cannot give it on, she says. Almost everybody believes that, and it is wrong.
+N033 · Prema has a cheque in her hand marked not negotiable. So I cannot give it on, she says. Almost everybody believes that, and it is wrong.
 
 > 1 C: "'NOT NEGOTIABLE' crossing, s. 130"
 
@@ -178,7 +178,7 @@ N040 · A cheque for Sudha was stolen from the post. The thief sells it to an ho
 
 > 1 C: "Stolen cheque, honest buyer · a) 'not negotiable' · b) no crossing, bearer → who keeps the money?" · H: 12 s
 
-N041 · Only when nothing stood there. Then he can be a holder in due course. With not negotiable he gets no more than the thief had.
+N041 · Only when those words were not there. Then he can be a holder in due course. With not negotiable he gets no more than the thief had.
 
 > 1 C: "a) no · b) yes, if HDC"
 
@@ -204,7 +204,7 @@ N046 · Question two. A second cheque has two lines, and between them stands, Ma
 
 > 1 C: "Q2. Specially crossed to Markandeya · presented through another bank" · H: 8 s
 
-N047 · No. It pays only to the bank whose name stands there, or to one that collects for it.
+N047 · No. It pays only to the bank whose name is written there, or to one that collects for it.
 
 > 1 C: "Only the named banker / its agent"
 

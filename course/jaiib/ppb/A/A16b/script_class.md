@@ -186,7 +186,7 @@ N042 · And who pays against the picture? The bank in Chennai pays when it has s
 
 > 1 C: "Paying bank pays on the IMAGE + MICR data"
 
-N043 · Do you remember Positive Pay from the high chair? Here you see what it is good for. The customer has said before what stands on his cheque. The picture must say the same.
+N043 · Do you remember Positive Pay from the high chair? Here you see what it is good for. The customer has said before what is written on his cheque. The picture must say the same.
 
 > 1 C: "Positive Pay (since 1 Jan 2021): drawer confirms details · from Rs 50,000, may be mandatory from Rs 5 lakh"
 

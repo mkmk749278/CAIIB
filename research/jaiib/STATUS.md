@@ -21,18 +21,18 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
 ("Power", "Rail"), read them with their unit's name.
 
-## Where the scripts stand (25 Dec 2026, 7:50 AM IST; session on the owner's main account, branch `claude/jaiib-ppb-2`)
+## Where the scripts stand (25 Dec 2026, 9:58 AM IST; session on the owner's main account, branch `claude/jaiib-ppb-2`)
 - **PPB LOCKED (10): A01, A01b, A02, A03, A03b, A04, A04b, A05b, A06, A06b.**
-- **Written live by Claude, with the listeners:** A05 (order of three lines mended after r3, r4 open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b, A17, A17b, A18, A18b, A19, A19b, A19c (first listens asked or waiting).
+- **Written live by Claude, with the listeners:** A05 (order of three lines mended after r3, r4 open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b, A17, A17b, A18, A18b, A19, A19b, A19c, A20, A20b, A21, A21b, A22, A22b, A23, A23b, A24, A24b, A24c (first listens asked or waiting). **Module A is written in full except the revision class AR.**
 - **How (much faster than Gemini drafts, and better: first listens 9 to 9.5):** `make_script.py PPB <class> r1 1-20 <class> --dry` makes the folder with facts and questions; `show_class.py <class>` prints them; Claude writes `spoken || card || hold` lines; `build_class.py <class> <file>` makes script_class.md; `script_check.py`, `template_lines.py`; `queue_listen.sh <class> r1` puts two blind listens in the queue; `round.py <queue.tsv> 11` sends and collects. No first draft and no LIVEN job from Gemini any more.
-- **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b, A17b, A18b, A19b, A19c (`course_plan.csv`, `plans/A_status.md`).
+- **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b, A17b, A18b, A19b, A19c, A20b, A21b, A22b, A23b, A24c (`course_plan.csv`, `plans/A_status.md`).
 - **Queue:** `tasks/queue/queue.tsv` is a copy of the working file (`.cache/jaiib/queue.tsv`); state `open` = the request is in Drive. A new session copies it back and looks in Drive before it sends anything.
-- **Next to write:** A20 (its warm-up answers "who is the grocer with the fingerprint machine?"), A21 to A24b, then B, C, D.
+- **Next to write:** AR (revision of Module A; its warm-up answers "what is a bank, in one sentence?"), B02 on (B01, B01b, B01c are written and queued), then C, D.
 - **Before a lock, by hand:** every past question of `questions.csv` against the final words (these classes have no Gemini part 2, so `lock_check.py` cannot do it), `script_check.py`, two fresh listens at 8 or more, `lock.py`.
 - **Proofs open:** A06, 50 partners: the text of Rule 10 agrees on Indian Kanoon and IBC Laws, official copy not seen. A09b, Official Languages Rule 5: official text not seen. A13b, FCRA: PIB note of 22 Jul 2026 read; the Amendment **Bill** 2026 was not law in what we found; Amendment **Rules** of 22 Jun 2026 are taught (purpose and State on the certificate). Look at both again at the freeze (31 Dec), also the 25 % during suspension (Rule 14) and the nine months for FC-4.
 - **RBWM:** pattern in (`rbwm/recalls/pattern.md`), proofs 9 to 11 and CURRENT_9 merged, 13 plan jobs in the queue (packs in Drive `JAIIB/RBWM/_plan`).
-- **IE & IFS:** caption batches 9 to 17 are in Drive, not yet checked with `check_captions.py`; 18 to 21 with Gemini, 22 to 24 waiting. Then `make_new.py`.
-- **AFM:** the phone has 60 of 155 captions.
+- **IE & IFS:** caption batches 9 to 17 are in and checked (0 broken rows); 18 to 21 with Gemini, 22 to 24 waiting. Then `make_new.py`.
+- **AFM:** all 155 captions are in Drive; batches 1 to 5 were done before, 6 to 28 (117 videos) are made and wait at the end of the queue (request files: Drive `JAIIB/AFM/_bank/caption_requests`; 13 and 22 are split in parts).
 
 ## Wanted in shared files
 - `tools/gemini/handoff.py pull`: saves only the newest `from_gemini*` part of a split answer and falls back to `research/bfm/inbox`.
@@ -43,7 +43,7 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, ambitiousbaba, learningsessions, one page at a time (no refusals on 2026-12-23).
 Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
-**Stop point (owner, 2026-12-23): JAIIB pauses Fri 25 Dec 12:30 PM IST; everything merged by 12:00 PM.**
+**No stop point (owner, 25 Dec 2026, in the JAIIB session: "Remove the pause and carry on"). The pause of 25 Dec 12:30 PM IST is lifted.**
 
 ## Rules for the facts (2026-12-24)
 - **An exact quote does not prove a current rule** (found by the CAIIB session: gold auction floor, loan spread). Before a script uses an RBI figure, open the newest Direction and its amendment notes.

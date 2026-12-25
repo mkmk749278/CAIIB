@@ -242,7 +242,7 @@ N055 · B, underwriting.
 
 > 1 C: "Underwriting"
 
-N056 · Three. Money is really moved from many accounts into one. How is that called?
+N056 · Three. Money is really moved from many accounts into one. What is that called?
 
 > 1 C: "3. Funds actually moved into one account?" · H: 5 s
 

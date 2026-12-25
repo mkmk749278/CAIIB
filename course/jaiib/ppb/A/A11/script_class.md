@@ -152,7 +152,7 @@ N034 · Everything else is a current account transaction: goods, services, a jou
 
 > 1 C: "CURRENT account: everything else · trade, services, travel, education"
 
-N035 · Why do we divide them? The daily life may flow almost freely. For owning things across the border there are stricter rules. And for a few current payments, too, you must first ask the government. They stand in Schedule Two.
+N035 · Why do we divide them? The daily life may flow almost freely. For owning things across the border there are stricter rules. And for a few current payments, too, you must first ask the government. They are listed in Schedule Two.
 
 > 1 C: "Current: free unless restricted · Schedule II: Central Government approval needed"
 
