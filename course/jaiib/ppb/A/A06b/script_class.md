@@ -1,6 +1,6 @@
 # A06b · "Accounts of Companies, Trusts and Societies" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2, one more listener needed (25 Dec 2026)** · 25 of 25 past questions · last two listens 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching) · both listens were by the same Gemini, so the lock was taken back
 - Syllabus: A4.2 Non-individual accounts (Steps 5–6): Companies (OPC, Private, Public, Government, MOA/AOA, Form INC-20A, Board Resolution, joint operation, corporate partner), Trusts, and Cooperative Societies.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Srinivas (spice-packing company director), Meenakshi (temple & school trustee), Hanumantha (weavers' cooperative secretary). Case: Tungabhadra Bank, Ballari: Deepa (branch officer), Kiran, Anitha, Ramesh, Padma.

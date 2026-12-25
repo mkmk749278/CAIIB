@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""listeners.py <PAPER> <class> [round ...]: which Gemini heard each listen of a class (Drive `_gemini/pool/state.json`). Exit 1 unless two DIFFERENT Geminis heard the named rounds (default: the last one).
+25 Dec 2026: A02, A04b and A06b were locked although one Gemini had done both "fresh" listens."""
+import json, re, subprocess, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[3]; W = R / '.cache/jaiib/pool'; W.mkdir(parents=True, exist_ok=True)
+subprocess.run([str(R / 'tools/drive/drive.sh'), 'rclone', 'copy', 'gd:_gemini/pool/state.json', str(W)], check=True, timeout=90, capture_output=True)
+P, c, want = sys.argv[1], sys.argv[2], sys.argv[3:]; who = {}
+for k, g in json.loads((W / 'state.json').read_text())['last'].items():
+    m = re.search(rf'JAIIB_{P}_LISTEN_{c}_(r\d+)([a-d])\|', k)
+    if m: who.setdefault(m[1], {})[m[2]] = g
+want = want or sorted(who, key=lambda r: int(r[1:]))[-1:]; G = {g for r in want for g in who.get(r, {}).values()}
+print(c, who, '| rounds', want, '| different Geminis:', len(G)); sys.exit(len(G) < 2)

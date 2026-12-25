@@ -22,7 +22,8 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 ("Power", "Rail"), read them with their unit's name.
 
 ## Where the scripts stand (25 Dec 2026, 9:58 AM IST; session on the owner's main account, branch `claude/jaiib-ppb-2`)
-- **PPB LOCKED (10): A01, A01b, A02, A03, A03b, A04, A04b, A05b, A06, A06b.**
+- **PPB LOCKED (7): A01, A01b, A03, A03b, A04, A05b, A06.**
+- **Lock taken back (25 Dec, 11:35 AM IST): A02, A04b, A06b.** Scores 8 to 9 and every past question checked, but the same Gemini did both listens. Each needs one listen by another Gemini. The same for A05 (r4) and A16b (r1), both 9s from Gemini 1. `tasks/listeners.py PPB <class>` shows who listened; `lock.py` now refuses a class with one listener.
 - **Written live by Claude, with the listeners:** A05 (order of three lines mended after r3, r4 open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b, A17, A17b, A18, A18b, A19, A19b, A19c, A20, A20b, A21, A21b, A22, A22b, A23, A23b, A24, A24b, A24c (first listens asked or waiting). **Module A is written in full except the revision class AR.**
 - **How (much faster than Gemini drafts, and better: first listens 9 to 9.5):** `make_script.py PPB <class> r1 1-20 <class> --dry` makes the folder with facts and questions; `show_class.py <class>` prints them; Claude writes `spoken || card || hold` lines; `build_class.py <class> <file>` makes script_class.md; `script_check.py`, `template_lines.py`; `queue_listen.sh <class> r1` puts two blind listens in the queue; `round.py <queue.tsv> 11` sends and collects. No first draft and no LIVEN job from Gemini any more.
 - **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b, A17b, A18b, A19b, A19c, A20b, A21b, A22b, A23b, A24c (`course_plan.csv`, `plans/A_status.md`).
