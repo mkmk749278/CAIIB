@@ -45,7 +45,7 @@ N009 · By the price at the listing, usually with fifteen percent on top. And wh
 N010 · In GIFT City it only says that it may not be below the listing price.
 > 2 C: "GIFT CITY: strike price ≥ IPO PRICE · at most 1 warrant per share"
 
-N011 · Nothing's fixed for ever about a ticket. When may you use it? The merger has to be done, and thirty days must've gone by, and a year since the listing.
+N011 · You can't use a ticket at once. First the merger has to be done, and thirty days must have passed after it. And a year must have passed since the listing.
 > 2 C: "usable: 30 days after the MERGER and 12 months after the IPO, whichever is LATER"
 
 N012 · And it lasts for five years after the merger. If there's no merger?
@@ -69,7 +69,7 @@ N017 · If the share rises above eighteen for a while, the company may call the 
 N018 · There's a trick, too, without paying. The share's at twenty. Instead of paying eleven fifty, you say, give me the difference in shares. Eight dollars fifty out of twenty. How many shares is that per ticket?
 > 2 B: "CASHLESS: ( 20 − 11.50 ) ÷ 20 = ?" · H: 9 s
 
-N019 · Nought point four two five. So for a thousand tickets four hundred twenty-five shares, and you've paid nothing.
+N019 · Zero point four two five. So for a thousand tickets you get four hundred twenty-five shares, and you pay no cash.
 > 2 B: "0.425 · 1,000 warrants → 425 SHARES"
 
 N020 · Check it. Four hundred twenty-five times twenty is eight thousand five hundred. And a thousand times eight fifty? The same. You divide by the price of the share, not by eleven fifty.
@@ -97,13 +97,13 @@ N026 · The PIPE investors. And above it hang the tickets, like a cloud. If they
 > 3 C: "4 PIPE · + WARRANTS = later dilution"
 
 N027 · And now you calculate why so many look sadly at such shares. In the box are two hundred million, twenty million public shares, five belong to the sponsor. Lawyers and banks cost ten million. Nobody leaves. How much money's behind each share?
-> 3 B: "( 200 − 10 ) ÷ ( 20 + 5 ) = ?" · H: 11 s
+> 3 B: "( 200 − 10 ) ÷ ( 20 + 5 ) = ?" · H: 16 s
 
 N028 · Seven dollars sixty. And you paid ten.
 > 3 B: "190 ÷ 25 = 7.60"
 
-N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten for the lawyers stay the same, and so do the sponsor's five million shares. What's behind each share now?
-> 3 B: "80% redeem: ( 40 − 10 ) ÷ ( 4 + 5 ) = ?" · H: 11 s
+N029 · Now eighty percent of the public take their money. Four million shares stay, with forty million dollars. The ten million for the lawyers and banks stay the same, and so do the sponsor's five million shares. What's behind each share now?
+> 3 B: "80% redeem: ( 40 − 10 ) ÷ ( 4 + 5 ) = ?" · H: 16 s
 
 N030 · Three dollars thirty-three. Whoever stayed has a third of his money left behind his share.
 > 3 B: "30 ÷ 9 = 3.33"
@@ -114,7 +114,7 @@ N031 · What's the reason? Two things that don't get smaller when the others lea
 N032 · The sponsor's shares and the fees.
 > 3 C: "SPONSOR'S shares · FEES"
 
-N033 · In accounting it gets another trick. Because many of these tickets aren't simple, they're booked as a debt, and valued anew every three months. So the firm shows a loss when its share rises.
+N033 · In accounting there's one more trap. Many of these tickets aren't simple, so they're booked as a debt, and valued again every three months. When the share price rises, this debt grows. So the firm shows a loss just when its share does well.
 > 3 C: "many WARRANTS are booked as a LIABILITY at fair value ( US guidance, 2021 ) → profit swings"
 
 
@@ -150,7 +150,7 @@ N041 · That's the thing I promised you. Many want shares, more than there are. 
 N042 · Fifteen lakh. And what for? If the price falls in the first days, the bank buys back and holds it up. In India for thirty days.
 > 5 B: "15 lakh · holds the PRICE steady after the listing · India ≤ 30 DAYS"
 
-N043 · In the exam the printed answer was, investors may sell before the listing. And another said, the listing price is guaranteed. Right?
+N043 · In the exam one answer said, investors may sell before the listing. Another one said, the listing price is guaranteed. Is either of them right?
 > 5 C: "GREEN SHOE = sell before the listing? / guarantees the price?" · H: 5 s
 
 N044 · Both wrong. It's an option to sell more, so that the price stays calm.
