@@ -32,7 +32,7 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 - **Proofs open:** A06, 50 partners: the text of Rule 10 agrees on Indian Kanoon and IBC Laws, official copy not seen. A09b, Official Languages Rule 5: official text not seen. A13b, FCRA: PIB note of 22 Jul 2026 read; the Amendment **Bill** 2026 was not law in what we found; Amendment **Rules** of 22 Jun 2026 are taught (purpose and State on the certificate). Look at both again at the freeze (31 Dec), also the 25 % during suspension (Rule 14) and the nine months for FC-4.
 - **RBWM:** pattern in (`rbwm/recalls/pattern.md`), proofs 9 to 11 and CURRENT_9 merged, 13 plan jobs in the queue (packs in Drive `JAIIB/RBWM/_plan`).
 - **IE & IFS:** caption batches 9 to 17 are in and checked (0 broken rows); 18 to 21 with Gemini, 22 to 24 waiting. Then `make_new.py`.
-- **AFM:** the phone has 60 of 155 captions.
+- **AFM:** all 155 captions are in Drive; batches 1 to 5 were done before, 6 to 28 (117 videos) are made and wait at the end of the queue (request files: Drive `JAIIB/AFM/_bank/caption_requests`; 13 and 22 are split in parts).
 
 ## Wanted in shared files
 - `tools/gemini/handoff.py pull`: saves only the newest `from_gemini*` part of a split answer and falls back to `research/bfm/inbox`.
