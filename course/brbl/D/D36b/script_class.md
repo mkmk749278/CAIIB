@@ -270,10 +270,10 @@ N077 · Seven.
 
 ## Under the tamarind
 
-N078 · On Sunday they're all sitting under the tamarind. Nagaveni and her brother, Raghu, Kavya, Priyanka. The coconut biscuits are going round. Mr. Sadashiva says, now for the last time. Who may investigate, the two yeses, whose books, and who judges?
+N078 · On Sunday they're all sitting under the tamarind. Nagaveni and her brother, with Raghu, Kavya and Priyanka. The coconut biscuits are going round. Now for the last time, says Mr. Sadashiva. Who may investigate? What are the two yeses? And who judges?
 > 10 C: "INVESTIGATE: 3 ranks? · 2 × YES? · BOOKS? · JUDGE, 2 / 4 years?" · H: 24 s
 
-N079 · In the CBI an inspector, in a big city an assistant commissioner, and else a deputy superintendent. An approval before the investigation and a sanction before the court. For the bank's books a superintendent. And a Special Judge decides, in two years.
+N079 · An inspector in the CBI, an assistant commissioner in a big city. Else a deputy superintendent. There's an approval before the investigation, and a sanction before the court. For the bank's books it's a superintendent.
 > 10 M: "INVESTIGATE ( 17 ): CBI inspector · metro assistant commissioner · else deputy superintendent | APPROVAL ( 17A ) for decisions, not if caught red-handed · SANCTION ( 19 ), also retired · each 3 + 1 months | BANKERS' BOOKS ( 18 ): superintendent or authorised, also who holds money for him | SPECIAL JUDGE ( 3, 4 ): day to day, 2 years, max 4 · transfer, appeal: High Court | LOKPAL: 7 years, screen, post, hand"
 
 N080 · And your task for this time? Go back to the very first scene of this module, to the promise on the road, and see how much more you see in it now.
