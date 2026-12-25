@@ -227,7 +227,7 @@ N064 · No. It is discharged.
 
 ## Without the form
 
-N065 · Look away from the screen. How many, since when, and in which two ways?
+N065 · Look out of the window for a minute. How many, since when, and in which two ways?
 > 9 C: "How many? · since? · 2 ways?" · H: 8 s
 
 N066 · Four, since November twenty twenty-five. All together with shares, or one after the other.

@@ -287,7 +287,7 @@ N084 · Three.
 
 ## The five looks, from memory
 
-N085 · Look away from the screen. What did we check, in which order?
+N085 · Shut the notebook. What did we check, in which order?
 > 9 C: "The 5 checks?" · H: 10 s
 
 N086 · Capital, large loans, bad loans, the people at the top, and how they treat the customers.

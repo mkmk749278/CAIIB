@@ -1,6 +1,6 @@
-# C03 · "The Third Road: What Will It Earn?" · CLASS EDITION (r1, with cue sheet)
+# C03 · "The Third Road: What Will It Earn?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: C1.5, C1.6 — Discounted cash flow approach; steps in valuation.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -33,7 +33,7 @@ N005 · The future cash flows. And a rate at which one calculates them back.
 N006 · Four levers move the result. What the firm brings already now. How fast it grows. For how long it can grow so fast. And what the money costs.
 > 2 C: "FOUR DRIVERS: cash from EXISTING assets · GROWTH rate · LENGTH of high growth · COST OF CAPITAL"
 
-N007 · One of these sentences about the method is wrong. It looks at the future. It takes account of risk. It ignores the time value of money.
+N007 · One of these sentences about the method is wrong. It looks at the future. It takes account of risk. It ignores the time value of money. Which one?
 > 2 C: "Future · risk · ignores TIME VALUE → which is wrong?" · H: 6 s
 
 N008 · The third one. Time value is the heart of it.
@@ -42,7 +42,7 @@ N008 · The third one. Time value is the heart of it.
 N009 · It assumes that the firm goes on living for ever. What if somebody comes with a firm that's nearly bankrupt?
 > 2 C: "Assumes a GOING CONCERN · nearly bankrupt firm → ?" · H: 6 s
 
-N010 · Then one must also reckon with the chance that it doesn't survive.
+N010 · Then one must also count the chance that it doesn't survive.
 > 2 C: "Model the probability of SURVIVAL separately"
 
 
@@ -72,7 +72,7 @@ N016 · If a firm is grown up, and always grows by the same bit, one needs no lo
 N017 · Next year, with five per cent more?
 > 4 C: "4.00 × 1.05 = ?" · H: 5 s
 
-N018 · Four crore twenty. This one divides by twelve per cent less five.
+N018 · Four crore twenty. This one divides by twelve per cent less five. What comes out?
 > 4 C: "4.20 ÷ ( 12% − 5% ) = ?" · H: 9 s
 
 N019 · Sixty crore. That is the whole firm. With eight of net debt off, fifty-two for Rohini.
@@ -120,7 +120,7 @@ N031 · Three. The rate. Twelve per cent. Where it comes from we'll see next tim
 N032 · Four. And after year two? She doesn't shut then. Everything that comes later, one packs into a single number. The terminal value.
 > 5 C: "4 TERMINAL VALUE = everything after the last year"
 
-N033 · For it one needs the cash of year three. That grows calmly, five per cent.
+N033 · For it one needs the cash of year three. That grows calmly, five per cent. The terminal value?
 > 5 C: "4.84 × 1.05 ÷ ( 12% − 5% ) = ?" · H: 14 s
 
 N034 · Seventy-two crore sixty.
@@ -135,10 +135,10 @@ N036 · Five. Everything back to today. The seventy-two sixty stands at the end 
 N037 · Two. Not three. That's the second mistake, and half the class makes it.
 > 5 C: "2 years · ✗ not 3"
 
-N038 · So for year one, four forty divided by one point one two. For year two, four eighty-four and seventy-two sixty together, divided by it twice. The sum?
-> 5 C: "4.40 ÷ 1.12 + 77.44 ÷ 1.12 ÷ 1.12 = ?" · H: 24 s
+N038 · So for year one, four forty divided by one point one two. For year two, four eighty-four and seventy-two sixty together, divided by it twice. Take the calculator. The sum?
+> 5 C: "4.40 ÷ 1.12 + 77.44 ÷ 1.12 ÷ 1.12 = ?" · H: 28 s
 
-N039 · Three crore ninety-three, and sixty-one crore seventy-three.
+N039 · Three crore ninety-three, and sixty-one crore seventy-three. Together sixty-five crore sixty-six.
 > 5 B: "3.93 + 61.73 = ₹65.66 crore = ENTERPRISE VALUE"
 
 N040 · Six. The bridge to the owners. What comes on top, and what comes off?
@@ -159,7 +159,7 @@ N044 · Terminal value first. Then back to today.
 
 ## The tail wags the dog
 
-N045 · Look closer at the sixty-five crore sixty-six. How much of it comes from the terminal value? Seventy-two sixty, brought to today, is fifty-seven eighty-eight.
+N045 · Look closer at the sixty-five crore sixty-six. How much of it comes from the terminal value? Seventy-two sixty, brought to today, is fifty-seven eighty-eight. How many per cent is that?
 > 6 C: "57.88 ÷ 65.66 = ?" · H: 8 s
 
 N046 · Eighty-eight per cent. From everything that comes after the second year.
@@ -267,7 +267,7 @@ N076 · Discounted cash flow.
 
 ## Six steps, from memory
 
-N077 · Look away from the screen. Start with the old lorry, and end with a price per share.
+N077 · Suppose the light goes out, and the screen is black. Start with the old lorry, and end with a price per share.
 > 10 C: "6 steps = ?" · H: 15 s
 
 N078 · Look back. Forecast. Rate. Terminal value. Present value. Bridge.

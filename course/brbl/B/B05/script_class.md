@@ -1,6 +1,6 @@
-# B05 · "From the Harbour to the Highest Court" · CLASS EDITION (r1, with cue sheet)
+# B05 · "From the Harbour to the Highest Court" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet and the plan (no past question in the bank)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 (r2), their points mended
 - Syllabus: B1.13 — PMLA: case law; adjudication, special courts, appeals.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Basrur Traders Bank, Basrur (Sharada, Vincent).
@@ -92,7 +92,7 @@ N023 · An administrator looks after it and sells it. An officer, at least of th
 
 ## The night of the arrest
 
-N024 · May the officer of the Directorate simply arrest him? Not on a mere suspicion. He must have material, write down why he believes him guilty, and tell him the reasons.
+N024 · And may the officer of the Directorate simply arrest him? Not on a mere suspicion. He must have material, write down why he believes him guilty, and tell him the reasons.
 > 5 C: "s. 19, ARREST: material + reasons to believe, in WRITING + GROUNDS told to the person"
 
 N025 · And then a clock runs. Within twenty-four hours, he must stand before a judge. The time on the road isn't counted.
@@ -143,7 +143,7 @@ N037 · Forty-five, sixty, sixty. What is the forty-five?
 N038 · For the Appellate Tribunal.
 > 7 C: "APPELLATE TRIBUNAL"
 
-N039 · If somebody dies in the middle of an appeal, his heirs may go on with it.
+N039 · One more thing about appeals. If somebody dies in the middle of one, his heirs may go on with it.
 > 7 C: "s. 72: death or insolvency → legal representatives or official assignee continue"
 
 
@@ -245,7 +245,7 @@ N068 · Law only.
 
 ## Five doors from memory
 
-N069 · Look away from the screen. From the first door to the last. Who decides, and how many days are there for each appeal? Who decides first, who judges, where does one appeal, and where after that? And the days with it.
+N069 · Now everything from your head. From the first door to the last. Who decides first, who judges, where does one appeal, and where after that? And how many days are there for each appeal?
 > 11 C: "Who first? who tries? appeal 1? appeal 2? days?" · H: 16 s
 
 N070 · The Adjudicating Authority confirms. The Special Court judges. Then the Appellate Tribunal, in forty-five days. The High Court, in sixty. And the fifth door is the Supreme Court.

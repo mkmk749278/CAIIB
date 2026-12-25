@@ -1,6 +1,6 @@
-# B09 · "Whom Are You Paying? The Bank That Pays a Cheque" · CLASS EDITION (r1, with cue sheet)
+# B09 · "Whom Are You Paying? The Bank That Pays a Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 3)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 (r2), their points mended
 - Syllabus: B2.4 — Negotiable Instruments Act: payment of cheques; protection of the paying banker; crossing; clearing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Belthangady Valley Bank, Belthangady (Yashwanti, Cyril).
@@ -26,7 +26,7 @@ N003 · This one little sentence answers about thirty old questions. What was fa
 N004 · First the duty. A cheque is in order if it is properly written, signed by the customer, not too old, and the money is there. Then you must pay.
 > 2 C: "s. 31, MUST pay if: properly DRAWN · SIGNED by the drawer · within VALIDITY · SUFFICIENT FUNDS properly applicable"
 
-N005 · Does he need an identity card for it, whoever gets the money? The Act doesn't ask for that. For large sums, the rules against money laundering do.
+N005 · Does he need an identity card for it, whoever gets the money? The Negotiable Instruments Act doesn't ask for that. For large sums, the rules against money laundering do.
 > 2 C: "✗ payee's identity card is NOT a condition of s. 31"
 
 N006 · And if in one minute three cheques come in, and the money is enough for only two? Which goes first? The biggest?
@@ -74,13 +74,13 @@ N017 · For then it was never an order from him. You paid with your own money.
 N018 · So, false at the back, protected. False at the front, not protected.
 > 4 C: "Forged BACK: ✓ · forged FRONT: ✗"
 
-N019 · A cheque is stolen from a drawer. It is a bearer cheque, and the customer had really signed it. The thief cashes it, before anybody reports it.
+N019 · A cheque is stolen from a drawer. It is a bearer cheque, and the customer had really signed it. The thief cashes it, before anybody reports it. Is the bank protected?
 > 4 C: "Stolen BEARER cheque, GENUINE signature, paid before any stop notice → bank protected?" · H: 7 s
 
 N020 · The bank is protected, if it was careful.
 > 4 C: "✓ s. 85(2), if in due course"
 
-N021 · And now a thief steals an empty cheque leaf and signs it himself.
+N021 · And now a thief steals an empty cheque leaf and signs it himself. And now?
 > 4 C: "Stolen blank leaf, thief FORGES the drawer's signature → protected?" · H: 6 s
 
 N022 · No. However well he does it.
@@ -92,8 +92,8 @@ N023 · A cheque was paid at eleven. At two the customer calls and wants to stop
 N024 · Too late. The bank paid in due course, before it knew of it.
 > 4 C: "✗ protected: paid before notice"
 
-N025 · Three of these sections protect the bank that pays, and one protects the bank that collects. Eighty-five, eighty-nine, one hundred twenty-eight, one hundred thirty-one. Which one doesn't belong?
-> 4 C: "Odd one out: s. 85 · s. 89 · s. 128 · s. 131?" · H: 8 s
+N025 · Three of these sections protect the bank that pays, and one protects the bank that collects. Eighty-five, eighty-five A, eighty-nine, one hundred thirty-one. Which one doesn't belong?
+> 4 C: "Odd one out: s. 85 · s. 85A · s. 89 · s. 131?" · H: 8 s
 
 N026 · One hundred thirty-one. That's for the bank that collects.
 > 4 C: "s. 131: COLLECTING banker"
@@ -107,10 +107,10 @@ N027 · The second man in the queue has a cheque with two slanting lines across 
 N028 · Two parallel lines. That's a general crossing. It says, not in cash, only through a bank.
 > 5 C: "GENERAL CROSSING (s. 123): TWO PARALLEL TRANSVERSE LINES → pay only to a BANKER"
 
-N029 · If the name of a bank stands across it, it's a special crossing. Then only this bank may collect the money. And for this one doesn't even need the lines.
+N029 · If the name of a bank is written across it, it's a special crossing. Then only this bank may collect the money. And for this one doesn't even need the lines.
 > 5 C: "SPECIAL CROSSING (s. 124): NAME OF A BANKER across the face (lines not needed) → pay only to THAT banker or its agent"
 
-N030 · And if two different banks stand on it?
+N030 · And if the names of two different banks are written on it?
 > 5 C: "Crossed specially to 2 bankers → ?" · H: 5 s
 
 N031 · Then you refuse it. Unless the second only collects for the first.
@@ -128,7 +128,7 @@ N034 · Sometimes it says in between, not negotiable. Many think, then nobody ma
 N035 · And, account payee only. This isn't in the Act at all. Which bank is meant by it?
 > 5 C: "'ACCOUNT PAYEE' → instruction to whom?" · H: 6 s
 
-N036 · To the bank that collects. Put it only into the account of the one whose name stands there.
+N036 · To the bank that collects. Put it only into the account of the one whose name is written there.
 > 5 C: "To the COLLECTING BANKER: credit only the named payee"
 
 
@@ -167,34 +167,34 @@ N046 · No. Only corrections are not allowed. Best take ink that doesn't fade.
 
 ## Case: Belthangady Valley Bank
 
-N047 · Five marks from the green side of the hills. Yashwanti is the manager, Cyril the cashier. Four cheques in one morning, all paid in good faith.
+N047 · Five marks from the green side of the hills. Yashwanti is the manager, Cyril the cashier. Five cheques in one morning, all handled in good faith.
 > 7 C: "Case · Belthangady Valley Bank · Yashwanti, Cyril · all paid in good faith, without negligence"
 
-N048 · Question one. An order cheque. The signature of the payee on the back was false.
+N048 · Question one. An order cheque. The signature of the payee on the back was false. Protected?
 > 7 C: "1. Forged INDORSEMENT on an order cheque?" · H: 5 s
 
 N049 · Protected.
 > 7 C: "✓ s. 85(1)"
 
-N050 · Question two. The signature of the customer was false, but very well done.
+N050 · Question two. The signature of the customer was false, but very well done. Protected?
 > 7 C: "2. Forged DRAWER'S signature, very well done?" · H: 5 s
 
 N051 · Not protected.
 > 7 C: "✗"
 
-N052 · Question three. The amount had been changed, so that nobody could see it.
+N052 · Question three. The amount had been changed, so that nobody could see it. Protected?
 > 7 C: "3. Alteration NOT apparent?" · H: 5 s
 
 N053 · Protected.
 > 7 C: "✓ s. 89"
 
-N054 · Question four. Cyril paid a cheque with two lines in cash to an old gentleman. It turns out that he had found it.
+N054 · Question four. Cyril paid a cheque with two lines in cash to an old gentleman. It turns out that he had found it. Protected?
 > 7 C: "4. Crossed cheque paid in CASH to a finder?" · H: 6 s
 
 N055 · The bank is liable to the true owner.
 > 7 C: "✗ s. 129"
 
-N056 · Question five. A cheque came as a picture at two in the afternoon. Until seven, nobody in the bank had looked at it.
+N056 · Question five. A cheque came as a picture at two in the afternoon. Until seven, nobody in the bank had looked at it. What does that count as?
 > 7 C: "5. No confirmation by 7 PM → ?" · H: 6 s
 
 N057 · It counts as approved.
@@ -245,7 +245,7 @@ N070 · Since the fourth of October twenty twenty-five.
 
 ## Front or back?
 
-N071 · Look away from the screen. Four umbrellas over the paying bank. Say what each is for.
+N071 · Tell it now to somebody who wasn't here. Four umbrellas over the paying bank. Say what each is for.
 > 9 C: "4 protections of the paying banker?" · H: 20 s
 
 N072 · False signature on the back of an order cheque. Bearer stays bearer. The draft. And the hidden change.

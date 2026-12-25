@@ -242,7 +242,7 @@ N069 · The RBI's.
 
 ## Hang the ring back
 
-N070 · Look away from the screen. Who asks and who orders, in section thirty-seven, and in thirty-eight?
+N070 · Now without the board. Who asks and who orders, in section thirty-seven, and in thirty-eight?
 > 9 C: "s. 37: asks? orders? · s. 38: asks? orders?" · H: 11 s
 
 N071 · In thirty-seven the bank asks for time. In thirty-eight, the RBI can ask for the closing. And both times the High Court orders.

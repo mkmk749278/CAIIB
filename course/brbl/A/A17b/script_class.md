@@ -218,7 +218,7 @@ N062 · They count as true, until he shows the contrary.
 
 ## Three lists in your head
 
-N063 · Look away from the screen. Three schedules of this Act you know now. The third, the fourth, the fifth. What is each for?
+N063 · Turn the phone face down. Three schedules of this Act you know now. The third, the fourth, the fifth. What is each for?
 > 8 C: "Third? · Fourth? · Fifth?" · H: 10 s
 
 N064 · The third for the balance sheet, the fourth for the list of debtors, the fifth for the compensation.

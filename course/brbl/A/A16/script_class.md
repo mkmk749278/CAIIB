@@ -218,7 +218,7 @@ N062 · The day before the appointed day.
 
 ## From memory
 
-N063 · Look away from the screen. For what two reasons can the Government take a bank?
+N063 · Keep your eyes off the board. For what two reasons can the Government take a bank?
 > 8 C: "s. 36AE: 2 grounds?" · H: 8 s
 
 N064 · It disobeyed the RBI more than once. Or it is run to the harm of its depositors.

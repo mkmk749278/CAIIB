@@ -206,7 +206,7 @@ N058 · The N-C-L-T. And before that, the no-objection of the RBI.
 
 ## Tell the uncle
 
-N059 · Look away from the screen. Explain it to the uncle. Forty-four A and forty-five, what is the difference?
+N059 · Close your eyes for a moment. Explain it to the uncle. Forty-four A and forty-five, what is the difference?
 > 8 C: "s. 44A? · s. 45?" · H: 9 s
 
 N060 · In forty-four A both want it, and the RBI says yes. In forty-five the bank is in danger. The RBI writes the plan, and the Government says yes.

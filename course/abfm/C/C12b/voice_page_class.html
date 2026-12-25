@@ -1,0 +1,150 @@
+<title>C12b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C12b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C12b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Six rice bills + High tide, low tide + What's a normal year? + The mother with five children + A shop without a shop + Case: Mallige Group + Six bills + Tide, mother, market (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "Padmini has laid out six old bills in a row. Same rice, same shop, six years. It begins with thirty rupees, climbs to fifty-eight, and ends with thirty-three. Nazeer puts his finger on the fifty-eight. There. There I sold. At the top, without knowing it. With some firms, the profit goes up and down like the tide, and whoever values one on a good day pays far too much. After that come two more hard cases, a firm that only owns other firms, and a shop without a shop. Steel, cement and cars. When the country is building, they earn wonderfully. When it stops, hardly anything. And soap, or medicine? What happens to these in a bad year? Not much. People wash themselves even in bad years. These are the non-cyclical ones, also called defensive. You know the word beta. For which of the two is it above one? For the cyclical one. It shakes more than the market. So its owners want more, too. For soap, the good old way is enough, cash by return less growth. But with steel, which year does one start with? If you begin with the best year? Far too high. And with the worst, far too low. This is the trap of the base year. Now something you've met with the spoons, but this time slowly, because it comes up. A steel share at two hundred rupees. In the best year it earns fifty a share. The price-earnings? Four. Next year steel falls, and the share falls too, to one hundred twenty. It only earns four a share now. The price-earnings? Thirty. So the ratio looks low at the peak, and high when profits are on the floor. Exactly the wrong way round. Somebody says, steel at four times, that's a gift. What do you ask him first? Whether that's perhaps the best year. So Padmini draws a line through the middle of her six bills. How many years does one need for that? Two? No. Five to ten, a whole cycle, up and down once. The simple way is, one takes the average profit in rupees. Think of a firm that's three times as big today as it was back then. What goes wrong? When the size has changed. Then one takes the average margin, and today's sales. Or the average return, and today's capital. Let's do it with an alloy firm. Sales two hundred crore today. Over eight years it kept ten per cent on average. The normal operating profit? Twenty crore. The State takes a quarter, that leaves fifteen. Four tenths of it, it must put back into the business. What's free? Nine crore. It grows by four per cent a year, and one wants ten per cent. What's the firm worth? One hundred fifty crore. In a normal year. But it isn't normal just now, it's low tide. It'll take two years until everything's back. What do you do with the one hundred fifty? Bring it back two years. About one hundred twenty-four crore. The book does it with Volvo, the year nineteen ninety-two. A margin of four point one per cent, on eighty-three thousand million kronor of sales, two years till recovery. The same thing exactly. Why is that? If you only look at the last two years, and the tide takes seven to go up and down? Then you've only seen one side of it. The grocer from Shivamogga did well later. One day he founded a firm that makes nothing at all. It only owns shares in the others. A holding company. From when on is another firm its subsidiary, by the Companies Act? Exactly half of the votes? More than half. Exactly fifty isn't enough. And there's a second way in. It decides who sits on the board. What appears on its own books as income? Only the dividends that the subsidiaries send. If they earn a lot, and send nothing? Then it looks poor, although it's rich. So its own price-earnings ratio leads you astray. So one counts child by child. Sum of the parts. Sixty per cent of a steel firm that's worth a thousand crore. And thirty per cent of a transport firm that's worth two hundred. What are the two pieces worth? Six hundred, and sixty. Six hundred sixty crore. Then the mother herself. She has fifty in cash. She owes a hundred. And her head office with the marble staircase costs money every year, brought to today forty. What's left? Five hundred seventy. Which of the four do most people forget? The head office. And if a child isn't listed, one values it on its own, by its cash or by its neighbours. Never by what was once paid in. Now the odd thing. On the exchange, a holding company usually trades below the sum of its pieces, a holding company discount of fifteen to forty per cent. With twenty per cent off, what would she cost? Four hundred fifty-six crore. Why do people pay less for the same thing? If she sells a piece, she pays tax. Investors can't easily access the subsidiaries' cash, there's the marble staircase cost, and the structure gets too complex for anyone to see through. How can she make the discount smaller? By keeping it simple, and showing everything openly. And now Nazeer's newest idea. An online market for snacks. Other people sell there, and we take a commission. Last year such a firm sold goods for a thousand crore, he says. A thousand. Whose goods were they? Other people's. This number is called gross merchandise value, GMV. The firm itself only gets the commission, the take rate. Eight per cent. So what are its sales? Eighty crore. A normal snack shop is valued at one and a half times its sales. Somebody takes one and a half times a thousand. By how much is he wrong? Fifteen hundred instead of one hundred twenty. More than twelve times. Why does such a firm nearly always make losses at first? For each new customer it pays, advertising, vouchers, a free delivery. This is the customer acquisition cost, CAC, the cost of winning a customer. And it all goes into the costs straight away. Then the customer stays for years, and brings a bit each time. This is his lifetime value, or LTV. Winning one costs four hundred rupees. He brings a hundred fifty each year, for four years, all in all six hundred. Without interest, worth it? Yes. Two hundred remain. And if winning one costs seven hundred? Then the firm loses more with each new customer. The faster it grows, the poorer it gets. Then why do they all fight so hard to be first? Buyers go where most of the sellers are. And the sellers? Where most of the buyers are. A network effect. In the end one or two are left. And something that surprises bankers. The customer pays at once, by UPI. The seller gets his money a week later. In between, it lies with the platform. Is this good for its cash? Very good, as long as it grows. The working capital is negative, so growth brings cash. And if it shrinks one day? Then last week's sellers all want their money, and this week's customers bring less. It turns round, and quickly. Five marks from Udupi. Jenifer from the bank looks at Mallige Holdings, and Althaf shows her the numbers. It owns seventy per cent of a cement firm, worth four hundred crore. And twenty-five per cent of a listed hotel firm, worth one hundred twenty. Cash twenty, own debts sixty, and the head office costs thirty, brought to today. Question one. What are the two stakes worth? Two hundred eighty, and thirty. Three hundred ten crore. Question two. The sum of the parts? Two hundred forty. Question three. The market takes a quarter off. What does it say she's worth? One hundred eighty. Question four. The cement firm costs only five times its profit, in the best year for ten years. Is it cheap? Not necessarily. At the peak, the ratio is always low. Question five. Which of the two firms is a subsidiary of Mallige? Only the cement firm. It's over half. Six bills, six quick questions. One. Medicine, cyclical or defensive? Defensive. Two. Sales three hundred, average margin eight per cent. The normal profit? Twenty-four. Three. Exactly fifty per cent of the votes, and no say over the board. A subsidiary? No. Four. What does the sum of the parts leave out, if one forgets the marble staircase? The cost of the head office. Five. GMV five hundred, take rate ten per cent. The revenue? Fifty. Six. Growth brings value only if which is bigger, lifetime value or the cost of winning a customer? Lifetime value. Hold up three fingers and name what goes with each. Steel. A holding company. And an online market. How do you value each, in one sentence? Steel, by a normal year. The holding company, piece by piece, less its own weight. And the online market, by its commission and its customers. Take something your household buys all year, onions maybe, and write down its price for six months. Then you've got a cycle of your own. Nazeer pushes the six bills together. So. Now I know what a firm is worth, any firm. Kudla too. Do I buy it now or what? Why do you want it at all, asks Rohini? It gets very quiet. In twelve classes, nobody has asked him that."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

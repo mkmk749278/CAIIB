@@ -1,6 +1,6 @@
-# B15 · "If One Number Is Wrong: Sensitivity and Scenarios" · CLASS EDITION (r1, with cue sheet)
+# B15 · "If One Number Is Wrong: Sensitivity and Scenarios" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B5.1 to B5.3 — Risk in capital budgeting; sensitivity analysis; scenario analysis.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Pump line as in B07 to B09: outlay ₹10 crore, sales ₹8 crore, cash costs ₹4.6 crore (variable 4.0, fixed 0.6), cash flow 3, 3, 3, 3, 4; 12 %; NPV ₹1.38 crore. Case: Ettinabhuja Lamps, Mudigere (Nagma, Cyrus).
@@ -26,7 +26,7 @@ N003 · That's how thin the ice is, on which some big decisions stand. Today we 
 N004 · Till now we did as if we knew the future. Eight crore of sales, every year. But a big factory gets ready two years late. The steel becomes costlier. A rival opens next door.
 > 2 C: "Usual capital budgeting: cash flows assumed CERTAIN · reality: delays, cost overruns, demand shocks"
 
-N005 · Some of it comes from outside, and one can do little about it. A new fashion, a new tax, cheap imports. And some of it comes from inside. The machine breaks. The best fitter runs away. Which of the two can Shailaja do something about?
+N005 · Some of it comes from outside, and one can do little about it. A new fashion, a new tax, cheap imports. And some of it comes from inside. The machine breaks. The best fitter resigns. Which of the two can Shailaja do something about?
 > 2 C: "EXTERNAL: demand, rivals, imports, taxes · INTERNAL: breakdown, labour, bad management → controllable?" · H: 5 s
 
 N006 · The inside.
@@ -68,7 +68,7 @@ N015 · The third. Market risk.
 N016 · Now to the sheet. Dattatreya changes one number, and leaves all the others alone. What happens if the price falls by ten per cent? This is sensitivity analysis. It has a second name, and one paper wanted only that.
 > 4 C: "SENSITIVITY ANALYSIS: ONE variable changes, all others CONSTANT · also called: WHAT-IF analysis"
 
-N017 · Have a guess. What do some people call it?
+N017 · Have a guess. Does one also call it what-if analysis, or break-even analysis?
 > 4 C: "Another name?" · H: 4 s
 
 N018 · What-if analysis.
@@ -83,13 +83,13 @@ N020 · First finger, the price. Ten per cent less, so eighty lakh a year are mi
 N021 · Minus seventy-eight lakh.
 > 4 B: "1.38 − 2.16 = −₹0.78 crore"
 
-N022 · Second finger, the number of pumps. Ten per cent fewer. But then one needs less steel as well. So only forty lakh are missing, after tax thirty. Over five years, one crore eight.
+N022 · Second finger, the number of pumps. Ten per cent fewer. But then one needs less steel as well. So only forty lakh are missing, after tax thirty. Over five years, one crore eight. What is left of the one crore thirty-eight?
 > 4 C: "Volume −10%: 0.40 × 0.75 × 3.605 = 1.08 → NPV = ?" · H: 9 s
 
 N023 · Plus thirty lakh. It still stands.
 > 4 B: "1.38 − 1.08 = +₹0.30 crore"
 
-N024 · Third finger. The machine costs ten per cent more, that is ninety-five lakh.
+N024 · Third finger. The machine costs ten per cent more, that's another ninety-five lakh. What's left now?
 > 4 C: "Machine +10%: 0.95 more (tax saving left out) → NPV = ?" · H: 8 s
 
 N025 · Plus forty-three lakh.
@@ -125,7 +125,7 @@ N033 · With the number of pumps it's twelve point eight. A small percentage, do
 N034 · Dangerous. The smaller the number, the sooner it breaks.
 > 5 C: "SMALLER % = MORE sensitive"
 
-N035 · One can also do it without present values. In the daily business. Sales a hundred, variable costs sixty, fixed twenty-five. The profit is fifteen. And now ten per cent more is sold.
+N035 · One can also do it without present values. In the daily business. Sales a hundred, variable costs sixty, fixed twenty-five. The profit is fifteen. And now ten per cent more is sold. What is the new profit?
 > 5 C: "Sales 100 · variable 60 · fixed 25 · profit 15 → sales volume +10% → profit?" · H: 14 s
 
 N036 · Nineteen. A hundred and ten, minus sixty-six, minus twenty-five. The fixed costs don't move.
@@ -176,7 +176,7 @@ N048 · One crore fifty lakh.
 N049 · And how much does it swing? How far is each picture away from one point five? Three point three. Then zero point one. And three point one.
 > 7 B: "4.8 − 1.5 = 3.3 · 1.4 − 1.5 = −0.1 · −1.6 − 1.5 = −3.1"
 
-N050 · Each multiplied by itself, then by its chance, then added. That's the variance, five point one three. And now press the root.
+N050 · Each multiplied by itself, then by its chance, then added. That's the variance, five point one three. And now take the square root.
 > 7 C: "0.25 × 10.89 + 0.50 × 0.01 + 0.25 × 9.61 = 5.13 → √ = ?" · H: 10 s
 
 N051 · Two point two six.
@@ -275,7 +275,7 @@ N079 · Scenario analysis.
 
 ## Finger and hand
 
-N080 · Look away from the screen. Two methods. What does each do, and what can each not do?
+N080 · Keep your eyes off the board. Two methods. What does each do, and what can each not do?
 > 10 C: "SENSITIVITY? · SCENARIO?" · H: 13 s
 
 N081 · One finger. It shows the critical number, but it knows no chances. The whole hand. It takes everything together, but only in three pictures.

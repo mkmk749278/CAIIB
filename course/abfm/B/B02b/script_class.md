@@ -245,7 +245,7 @@ N070 · None.
 
 ## Three papers side by side
 
-N071 · Look away from the screen. A share, a preference share, a debenture. Who may vote?
+N071 · Lean back. A share, a preference share, a debenture. Who may vote?
 > 9 C: "Vote: equity? preference? debenture?" · H: 8 s
 
 N072 · The share, always. The preference share, after two years without dividend. The debenture, never.

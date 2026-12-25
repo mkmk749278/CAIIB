@@ -1,0 +1,150 @@
+<title>C04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A bitten pencil + As if there were no bank + When the tax bill doesn't fit + What's stuck in it + Six from forty + The roasters that ate the cash + Case: Sathodi Motors + Six bites + Eight, six, four (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "There isn't much left of the pencil. Akash has chewed it down to the metal, and before him lies the profit and loss account of Kudla Foods. Five crore twenty-five of profit, it says at the bottom. Yesterday you said, says he, the firm brings four crore of cash. Where's the rest? Eaten, says Rohini. By roasters. Today we find these four crore. For this we need three numbers, one from the other. What the factory earns. What's stuck in it. And what it has to put in new. Between them these have come up in more than thirty questions. Look at two shops, says Padmini. The same goods, the same customers. One of them has a loan. Which has more profit at the end? The one without. But is it the better shop? No. Both sell equally well. The interest only says how the shop was paid for. So we leave it out at first. Kudla's operating profit is eight crore. That's before interest and tax. A quarter goes in tax. What would remain, if there were no loan at all? Six crore. This is the net operating profit after tax. In short, NOPAT. The formula itself was asked seven times. Before interest or after it, which profit does one start with? Before interest. Operating profit, times one minus the tax rate. Can one also come there from the net profit? Five twenty-five. Then the interest back, one crore. But the interest had saved some tax. So how much of it comes back? Seventy-five lakh, and there's the six again. And a quick one. Operating profit one hundred fifty lakh, tax thirty per cent. The NOPAT? One hundred five lakh. In real accounts the tax rarely fits so nicely. A firm that also earns rent or interest from investments pays tax on that as well. Then one must clean up the tax. This is called adjusted taxes. And the profit gets an L more in its name, for less. Net operating profit less adjusted taxes, NOPLAT. Let's clean one up. Profit before tax ninety crore. In it, fifteen of interest have been taken off. And twenty-five came in from securities, that have nothing to do with the business. What's the operating profit? Eighty. The interest back in, the other income out. The firm paid twenty-eight crore in tax. Without a loan it would have had less to take off, so it would have paid more. How much, at thirty per cent? Four and a half more. And without the securities it would have paid less. How much less? Seven and a half less. So the tax on the business alone? Twenty-five. And what remains is fifty-five. Many old notes write both with a plus. Why's that wrong? That tax belongs to the securities, not to the business. It comes off. One thing more. Sometimes a part of the tax needn't be paid yet, only later. If this deferred tax grows by three crore, that cash is still in the house. Add or take off? Add. Fifty-eight. Now six crore is earned. Is that a lot? If somebody earns six crore with a tea stall, it's a wonder. With an airport it's a disaster. So one has to know how much money is stuck in it. From the side of those who gave it. Lenders ten, owners thirty-two. But two of it lie in the bank and don't work. How much works? Forty crore. The invested capital. From the side of the things. All assets fifty. Off come the suppliers who are still waiting for their money, eight. They don't ask for interest. And the cash. What's left? Also forty. And a loan from the bank for three months, does one take this off like the suppliers? No. It costs interest. So it's capital like any other. Six earned, forty stuck in it. The return? Fifteen per cent. This is the return on invested capital. We've calculated with twelve per cent for what the money costs. So is this firm worth more because it exists, or less? More. Each rupee stuck in it brings three paise more than it costs. Now with numbers as they come. Operating profit two lakh, tax thirty per cent. Debt three lakh, equity five, cash one. The return on invested capital? One lakh forty from seven. Twenty per cent. But the capital changes during the year. Six hundred at the beginning, a thousand at the end. The profit is one hundred twenty. If the question says, average? Eight hundred on average. So fifteen per cent. And with the opening capital, it would be twenty. Both exist. So read which one they want. If they say nothing about average, and give the balance sheet of both years? Usually the opening capital. Because with that the profit was earned. So where are the two crore, that Akash is missing? He looks at Rohini. She points through the window. There stands the new roaster, still in its plastic. It cost three crore. But the old things lost two in value. And one crore more of cashews lie in the store. The net investment? Two crore more are stuck in the firm than a year ago. This is the net investment. Six earned, two put back in. What's free? Four crore. There they are. This is the free cash flow. The exam gives it in a different way. From two balance sheets. At the beginning, machines one hundred twenty and working capital eighty. At the end, one hundred thirty-four and eighty-six. The net investment? Two hundred became two hundred twenty. So twenty. And with fifty of operating profit after tax, on two hundred at the start, what's the free cash, and what's the return? Thirty of free cash. And fifty from two hundred, twenty-five per cent. Akash wants to take the depreciation off once more. May he? No. In the net value it's off already. Five marks from the waterfall road. Rekha makes small motors, and Bosco from the bank wants to know if it's worth it. All numbers in crore. Operating profit twenty, tax twenty-five per cent. Debt forty, equity fifty, cash fifteen. And the money costs thirteen per cent. Question one. The net operating profit after tax? Fifteen. Question two. The invested capital? Seventy-five. Question three. The return on it? Twenty per cent. Question four. How much value does she add in a year? You know it from the first class. Seven per cent on seventy-five crore. Five crore twenty-five. Question five. Next year she puts in six crore net. At the same profit, the free cash? Nine. Six bites into the pencil. One. NOPAT. Operating profit times what? One minus the tax rate. Two. Adjusted taxes. What about the tax on other income? Add, or take off? Take off. Three. Again adjusted taxes. The tax that interest saved? Add. Four. Debt twenty, equity thirty, cash five. Invested capital? Forty-five. Five. NOPAT twenty-four, average capital one hundred sixty. The return on it? Fifteen per cent. Six. NOPAT less net investment is? Free cash flow. Cover up your notes. Eight, six, four. What does each of these numbers mean at Kudla? Eight from the business. Six after tax. Four after the roasters. Think of your own household. What came in, what stayed? And what did a new refrigerator eat? Now it's right, says Akash, and lays the stump of the pencil down. Then he picks it up again. But the twelve per cent. You keep saying that as if it were a law of nature. Padmini reaches into her bag and lays a new pencil before him. Not a law, she says. Two people whom one must ask. One lends money, the other one trembles."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

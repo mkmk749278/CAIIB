@@ -1,6 +1,6 @@
-# B05 · "The Second Bar: Financial Leverage" · CLASS EDITION (r1, with cue sheet)
+# B05 · "The Second Bar: Financial Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (90) and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: B2.1, B2.2 — Financial leverage; degree of financial leverage; interest coverage.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. The neighbour: Nagaraja Tools, Hubballi (EBIT ₹8 crore, interest ₹4 crore). Case: Kollur Paper, Byndoor (Anitha, Stephen).
@@ -24,7 +24,7 @@ N003 · Yesterday we had the first bar, the fixed costs in the workshop. Today c
 
 ## Same profit, other pockets
 
-N004 · Both firms earn eight crore before interest and tax. Shailaja has no loan. So of eight crore, a quarter goes as tax, and six are left. For fifty lakh shares, that's twelve rupees a share.
+N004 · Both firms earn eight crore before interest and tax. Shailaja has no loan. So out of eight crore, a quarter goes as tax, and six crore are left. For fifty lakh shares, that's twelve rupees a share.
 > 2 B: "Varada: 8 − 0 = 8 → after 25% tax 6 crore ÷ 50 lakh shares = ₹12 a share"
 
 N005 · The neighbour borrowed a great deal. Four crore interest each year. So eight minus four is four, after tax three. And he has only thirty lakh shares. Ten rupees each.
@@ -36,7 +36,7 @@ N006 · These rupees per share are called E-P-S, earnings per share.
 N007 · And now a good year comes. Both earn ten per cent more, eight point eight. Shailaja's share rises to thirteen twenty. Ten per cent.
 > 2 B: "Varada: 8.8 → 6.6 ÷ 50 lakh = ₹13.20 (+10%)"
 
-N008 · The neighbour still pays his four crore interest, not a rupee more. Four point eight are left, after tax three point six. Twelve rupees a share. That's twenty per cent more.
+N008 · The neighbour still pays his four crore interest, not a rupee more. Four point eight crore are left, and after tax, three point six. Twelve rupees a share. That's twenty per cent more.
 > 2 B: "Nagaraja: 8.8 − 4 = 4.8 → 3.6 ÷ 30 lakh = ₹12 (+20%)"
 
 N009 · There is the big car. The bank wants only its interest, and everything above it belongs to the owner.
@@ -66,19 +66,19 @@ N015 · Put both bars side by side. The first goes from sales to E-B-I-T, the se
 N016 · And Shailaja without any loan? Eight by eight. One.
 > 3 B: "No debt, no preference: 8 ÷ 8 = 1 (✗ not 0)"
 
-N017 · Now you. E-B-I-T forty-five lakh, interest fifteen lakh.
+N017 · Now you try. E-B-I-T is forty-five lakh, interest is fifteen lakh. What is the financial leverage?
 > 3 C: "EBIT ₹45 L · interest ₹15 L → DFL?" · H: 9 s
 
 N018 · Forty-five by thirty. One and a half.
 > 3 B: "45 ÷ 30 = 1.5"
 
-N019 · And the other way round. E-B-I-T rises by ten per cent, and the E-P-S by twenty-five.
+N019 · Now the other way round. E-B-I-T rises by ten per cent, and E-P-S rises by twenty-five per cent. What is the degree of financial leverage?
 > 3 C: "EBIT +10% · EPS +25% → DFL?" · H: 7 s
 
 N020 · Two and a half.
 > 3 B: "25 ÷ 10 = 2.5"
 
-N021 · Usually the exam makes you walk a longer way. Sales thirty lakh, P-V ratio fifty per cent, fixed costs nine lakh. Loan twenty lakh, at ten per cent.
+N021 · Usually the exam makes you walk a longer way. Sales thirty lakh, P-V ratio fifty per cent, fixed costs nine lakh. Loan twenty lakh, at ten per cent. What's the financial leverage?
 > 3 C: "Sales ₹30 L · P/V 50% · fixed ₹9 L · loan ₹20 L at 10% → DFL?" · H: 26 s
 
 N022 · Contribution fifteen. Minus nine, E-B-I-T is six. Interest two. Six by four. One and a half.
@@ -87,7 +87,7 @@ N022 · Contribution fifteen. Minus nine, E-B-I-T is six. Interest two. Six by f
 
 ## The uncle must come in too
 
-N023 · The uncle in Dharwad also gets something fixed, his preference dividend. So he belongs to the second bar as well. But he makes the sum a bit more difficult.
+N023 · The uncle in Dharwad has the preference shares, and he also gets something fixed, his preference dividend. So he belongs to the second bar as well. But he makes the sum a bit more difficult.
 > 4 C: "Preference dividend = a FIXED charge too"
 
 N024 · Interest you pay before tax. The uncle you pay after tax. To give him seventy-five rupees, the company must first earn a hundred.
@@ -96,7 +96,7 @@ N024 · Interest you pay before tax. The uncle you pay after tax. To give him se
 N025 · So first divide his dividend by one minus the tax rate. Then take it off with the interest.
 > 4 C: "DFL = EBIT ÷ [EBIT − I − PD ÷ (1 − t)]"
 
-N026 · Try it. E-B-I-T twenty lakh, interest four, preference dividend four and a half, tax twenty-five per cent.
+N026 · Try it. E-B-I-T twenty lakh, interest four, preference dividend four and a half, tax twenty-five per cent. What's the financial leverage?
 > 4 C: "EBIT ₹20 L · I ₹4 L · PD ₹4.5 L · t 25% → DFL?" · H: 26 s
 
 N027 · Four and a half by zero point seven five is six. Twenty, minus four, minus six, is ten. So two.
@@ -135,8 +135,8 @@ N036 · To financial leverage. For at the first break-even point E-B-I-T itself 
 N037 · And if the financial break-even point is zero? Then there's no fixed charge, so the leverage is one.
 > 5 C: "Financial break-even nil (no debt, no preference) → DFL = 1"
 
-N038 · So, more than one, what does it say? And below zero?
-> 5 C: "DFL > 1 means? · DFL < 0 means?" · H: 8 s
+N038 · So if the financial leverage is more than one, what does that say? And below zero?
+> 5 C: "DFL > 1 means? · DFL < 0 means?" · H: 11 s
 
 N039 · More than one, he stands above his break-even point, and profit and E-P-S move the same way. Below zero, the interest is greater than what he earns.
 > 5 C: "> 1: above FBEP · < 0: EBIT smaller than fixed charges, EPS negative"
@@ -147,7 +147,7 @@ N039 · More than one, he stands above his break-even point, and profit and E-P-
 N040 · Should Shailaja borrow at all? There's one single comparison. What does her whole money earn, and what does the bank want?
 > 6 C: "RETURN ON INVESTMENT (ROI) ↔ COST OF DEBT, before tax"
 
-N041 · In her company fifty crore are at work, and they earn eight. That's sixteen per cent. Tejas wants twelve. So with each borrowed rupee she keeps four paise for herself.
+N041 · In her company fifty crore are at work, and they earn eight. That's sixteen per cent. Tejas from the bank wants twelve. So with each borrowed rupee she keeps four paise for herself.
 > 6 B: "ROI = 8 ÷ 50 = 16% > 12% → FAVOURABLE"
 
 N042 · This is called trading on equity. If the return were only ten, she'd pay two paise on top for each rupee. Unfavourable.
@@ -156,7 +156,7 @@ N042 · This is called trading on equity. If the return were only ten, she'd pay
 N043 · So why does somebody use this bar at all? Among the options stood less risk, steadier cash, and less working capital. All wrong. He wants to increase the profit of the owners.
 > 6 C: "Purpose: INCREASE PROFITABILITY for shareholders · ✗ less risk · ✗ steady cash flow"
 
-N044 · And with Tejas's five crore? Sixty lakh interest. Eight by seven point four. A very short bar.
+N044 · And with Tejas's five crore? Sixty lakh interest, that's zero point six crore. So eight divided by seven point four. A very short bar.
 > 6 B: "₹5 crore × 12% = 0.60 → 8 ÷ 7.4 = 1.08"
 
 N045 · One more sentence that was asked. A firm takes debentures, and pays thirty-two thousand rupees more interest each year. Which leverage rises, the financial or the operating one?
@@ -177,7 +177,7 @@ N048 · At the neighbour, eight by four, twice. At Shailaja, eight by zero point
 N049 · This is the interest coverage ratio. It came nearly thirty times, and always from E-B-I-T. Not from the profit after tax, and not from the sales. Its other name is times interest earned.
 > 7 C: "✓ EBIT · ✗ PAT · ✗ sales · also: TIMES INTEREST EARNED"
 
-N050 · Now you. Sales forty lakh, all operating costs thirty-one lakh. Interest three lakh.
+N050 · Now you try. Sales forty lakh, all operating costs thirty-one lakh, and interest three lakh. What is the interest coverage ratio?
 > 7 C: "Sales ₹40 L · operating costs ₹31 L · interest ₹3 L → ICR?" · H: 10 s
 
 N051 · Nine by three. Three times.
@@ -189,7 +189,7 @@ N052 · And he looks at three other small ratios. Debt by equity. How many rupee
 N053 · Then the whole assets by equity. The equity multiplier. If debt and equity are forty each, then eighty by forty, two. It is always one more than the ratio before.
 > 7 B: "EQUITY MULTIPLIER = TOTAL ASSETS ÷ EQUITY = 80 ÷ 40 = 2 = 1 + D/E"
 
-N054 · And you meet it again in the DuPont formula, as the third part of the return on equity.
+N054 · And you meet it again in the DuPont formula, as the last of the three parts of the return on equity.
 > 7 C: "DuPont: ROE = margin × turnover × EQUITY MULTIPLIER"
 
 N055 · And if you don't want to trust old books, take today's market values. Debt by debt plus equity. Then it is called leverage based on present value.
@@ -237,7 +237,7 @@ N067 · Two.
 
 ## Six questions in the garage
 
-N068 · The garage in Hubballi is empty, so we have room.
+N068 · The garage in Hubballi is empty, so we have room for six quick questions.
 > 9 S: an empty garage
 
 N069 · One. Change of E-P-S by change of E-B-I-T. What is it called?
@@ -252,7 +252,7 @@ N071 · Two. No loan, no preference shares. How large is it?
 N072 · One.
 > 9 C: "1"
 
-N073 · Three. Interest coverage, what stands above the line?
+N073 · Three. In interest coverage, what goes on top of the fraction?
 > 9 C: "Q3. ICR numerator?" · H: 5 s
 
 N074 · E-B-I-T.
@@ -279,7 +279,7 @@ N080 · Two and a half.
 
 ## Two firms from memory
 
-N081 · Look away from the screen. The same eight crore, once with no interest and once with four. How large are the two leverages, and why did he sell the car?
+N081 · Close your eyes for a moment. The same eight crore, once with no interest and once with four. How large are the two leverages, and why did he sell the car?
 > 10 C: "EBIT 8: interest 0, interest 4 → DFL? · why sell the car?" · H: 14 s
 
 N082 · One, and two. In the bad year, his loss was twice as large as hers.

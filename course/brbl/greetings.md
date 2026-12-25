@@ -31,3 +31,12 @@
 | B04 | The photo has a beard. | A man covers his face with a folder before a court. | Kumaradhara Bank, Malpe; Mulki Merchants Bank: Yamuna, Ronald |
 | B06 | Lobo's cheque under a cup. | "Five hundred rupees and a goat." | Kumaradhara Bank, Malpe; Hebri Hills Bank: Vimala, Harish |
 | B16 | A roll of paper with a red ribbon, twelve cents behind the church. | Forty tons at minus eighteen, Nikhil before a freezer with a key. | Kumaradhara Bank, Malpe; Amasebail Forest Bank: Ganga, Victor |
+| A20 | The green folder with three letterheads. | "Can one just sell half of Delhi?" | Kumaradhara Bank, Puttur; Sonda Grameen Bank, Sirsi: Lakshmi Hegde, Moinuddin |
+| A26 | The room behind the water tank, the red book of 1991. | Seetharam's question about the fire, on the newspaper's edge. | Kumaradhara Bank, Puttur; Kanva Bank, Channapatna: Rajalakshmi, Imtiaz |
+| A27 | The question pinned over the kettle. | Mubina's helmet, the new branch at Malpe, rain. | Kumaradhara Bank, Puttur; Shanta's group, Sringeri: Shanta, Irfan |
+| B03 | The fourteenth, a quarter to six, cash slips. | "Is that really him?" | Kumaradhara Bank, Malpe; Saligrama Commercial Bank, Kota: Susheela, Aslam |
+| B05 | A newspaper, a man with a folder before his face. | A grey cheque falls out: "Why is this worth money?" | Kumaradhara Bank, Malpe; Basrur Traders Bank: Sharada, Vincent |
+| B09 | Four men with one cheque each. | The man with the empty account, two months on a boat. | Kumaradhara Bank, Malpe; Belthangady Valley Bank: Yashwanti, Cyril |
+| B18 | Forty thousand and three loans, "Aren't you one bank?" | The gold chain given for safe keeping. | Kumaradhara Bank, Malpe; Shiroor Toll Bank: Kusuma, Rafiq |
+| B20 | "Where is this person?" A company born on Tuesday. | "Another book. A thicker one." | Kumaradhara Bank, Malpe; Tonse River Bank, Kemmannu: Lydia, Mahabala |
+| A23 | Girija's three newspaper pages with jasmine. | "And who watches it?" | Kumaradhara Bank, Puttur; three visitors from Bhadravathi: Sumangala, Feroz, Thomas |

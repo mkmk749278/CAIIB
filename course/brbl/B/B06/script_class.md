@@ -266,7 +266,7 @@ N075 · The first of March eighteen eighty-two.
 
 ## What makes it money
 
-N076 · Look away from the screen. The six ways of signing on the back?
+N076 · Look out of the window for a minute. The six ways of signing on the back?
 > 11 C: "6 indorsements?" · H: 14 s
 
 N077 · In blank, in full, restrictive, without recourse, conditional. And partial, which is not allowed.

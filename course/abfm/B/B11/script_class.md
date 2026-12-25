@@ -276,7 +276,7 @@ N079 · Greenfield.
 
 ## One chain on the calculator
 
-N080 · Look away from the screen. A hundred rupees for a dollar, India ten per cent, America four, two years. Say the chain of keys.
+N080 · Tell it now to somebody who wasn't here. A hundred rupees for a dollar, India ten per cent, America four, two years. Say the chain of keys.
 > 10 C: "Spot 100 · 10% · 4% · 2 years → keys?" · H: 14 s
 
 N081 · A hundred, times one point one, by one point nought four. And once more.

@@ -260,7 +260,7 @@ N075 · Plan and organise.
 
 ## Once more, and then the lamps
 
-N076 · Look away from the screen. The four windows of the scorecard?
+N076 · Cover up your notes. The four windows of the scorecard?
 > 9 C: "Balanced scorecard: 4?" · H: 8 s
 
 N077 · Financial, customer, internal process, learning and growth.

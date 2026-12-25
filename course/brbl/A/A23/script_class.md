@@ -1,6 +1,6 @@
-# A23 · "A Bank Without Loans: Payments, Small Finance and Local Area Banks" · CLASS EDITION (r1, with cue sheet)
+# A23 · "A Bank Without Loans: Payments, Small Finance and Local Area Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (70) and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9.5 / 9.5 / 9.5 (r2), their points mended
 - Syllabus: A5.8, A5.9 — Payments banks, small finance banks, local area banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: three applicants from Bhadravathi (Sumangala, Feroz, Thomas).
@@ -26,7 +26,7 @@ N003 · From this one class came seventy of the old questions that we have colle
 N004 · Our bank does everything. Deposits, loans, transfers. That is a universal bank. The three on the newspaper are differentiated banks. They picked a corner for themselves.
 > 2 C: "UNIVERSAL bank: everything · DIFFERENTIATED bank: a NICHE, by capital, by activity or by area"
 
-N005 · What is good about it? They know their corner well. They can give very small loans without security, or very large ones for roads and power stations, and the RBI can watch them in a fitting way.
+N005 · What is good about it? They know their corner well. They can give very small loans without security, or very large ones for roads and power stations, and the RBI can regulate each kind according to its risk.
 > 2 C: "Advantages: specialisation · very small or very large loans · lower cost · supervision that fits"
 
 N006 · Now the exam asks, which one isn't an advantage? The answer is always the same. That they offer all banking services to all. This is exactly what they don't do.
@@ -83,7 +83,7 @@ N021 · Two numbers more. Capital against risks, fifteen per cent. And the lever
 N022 · Turn it round, and it means that it may owe at most thirty-three times what it owns. One answer key had the fraction upside down. Its own money stands on top.
 > 3 C: "→ outside liabilities at most 33.33 × net worth · ✗ liabilities ÷ net worth"
 
-N023 · And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean name for five years. And residents of India must own and control him.
+N023 · And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean record for five years. And residents of India must own and control him.
 > 3 C: "Who may apply: mobile company, supermarket chain, NBFC, wallet issuer, BC · 5-year clean record · owned and controlled by RESIDENTS"
 
 N024 · Three sentences. It takes deposits up to two lakh. It gives debit cards, and no credit cards. It gives loans like any other bank. Which are right?
@@ -158,8 +158,8 @@ N044 · A shareholder's votes end at twenty-six per cent, as everywhere. It must
 N045 · How many are there still? Two. Coastal in Vijayawada, and Krishna Bhima Samruddhi in Mahbubnagar. A third one, Subhadra in Kolhapur, lost its licence in December twenty twenty. That is why old answers say three.
 > 5 C: "Working today: 2: COASTAL (Vijayawada), KRISHNA BHIMA SAMRUDDHI (Mahbubnagar) · ✗ Subhadra (licence cancelled 24 December 2020)"
 
-N046 · So keep the three and the two apart. Three districts. Two banks.
-> 5 C: "3 districts · 2 banks"
+N046 · So keep the two numbers apart, districts and banks.
+> 5 C: "DISTRICTS ≠ BANKS"
 
 N047 · How much capital, how many districts, how many are working today?
 > 5 C: "LAB: capital? · districts? · how many now?" · H: 8 s
@@ -257,7 +257,7 @@ N075 · The RBI.
 
 ## The three pages, from memory
 
-N076 · Look away from the screen. Payments, small finance, local area. First the capital of each.
+N076 · Cover up your notes. Payments, small finance, local area. First the capital of each.
 > 8 C: "Capital: 3 banks?" · H: 9 s
 
 N077 · One hundred crore, three hundred crore, five crore.

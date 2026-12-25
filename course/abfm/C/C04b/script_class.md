@@ -1,6 +1,6 @@
-# C04b · "What Does Money Cost?" · CLASS EDITION (r1, with cue sheet)
+# C04b · "What Does Money Cost?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 8.5 / 9 (r2), their points mended
 - Syllabus: C2.1 (second part) — Discount rate, cost of debt, preference and equity, weighted average cost of capital, growth rate.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -27,7 +27,7 @@ N003 · What does money cost? The lender's, the owner's, and the two mixed. This
 N004 · Why does anyone want more back than they gave? First, for waiting, and because prices rise. That's the safe rate. Second, because it can go wrong.
 > 2 C: "DISCOUNT RATE = RISK-FREE rate (time + inflation) + RISK PREMIUM"
 
-N005 · What must a paper be like so that one may call it risk-free? Two things. The one who owes pays with certainty. And no coupon comes in between, that one would have to invest again.
+N005 · What must a security be like so that one may call it risk-free? Two things. The one who owes pays with certainty. And no coupon comes in between, that one would have to invest again.
 > 2 C: "RISK-FREE: ZERO DEFAULT risk + ZERO REINVESTMENT risk"
 
 N006 · And it must have the same currency as the cash. Rupee cash, with an American safe rate?
@@ -84,7 +84,7 @@ N021 · Ten point two per cent.
 
 ## Somewhere in between
 
-N022 · Preference shares. A share pays nine rupees each year, and ninety came in for it.
+N022 · Preference shares. A share pays nine rupees each year, and ninety came in for it. What does it cost the firm?
 > 4 C: "PREFERENCE: dividend 9 ÷ net proceeds 90 = ?" · H: 5 s
 
 N023 · Ten per cent. And now, please, wait a second. Is something taken off here for tax?
@@ -99,13 +99,13 @@ N024 · No. Dividends are paid from what is left after tax.
 N025 · Rohini has no contract that promises her anything. So how do we get to her number? By the safe rate, and a surcharge for how strongly she shakes when the whole market shakes.
 > 5 C: "COST OF EQUITY = RISK-FREE + BETA × ( MARKET return − RISK-FREE )"
 
-N026 · This is the capital asset pricing model. Safe rate seven and a half. The market premium six. And Kudla shakes exactly like the market, beta one.
+N026 · This is the capital asset pricing model. Safe rate seven and a half. The market premium six. And Kudla shakes exactly like the market, beta one. The cost of equity?
 > 5 C: "7.5% + 1.0 × 6% = ?" · H: 6 s
 
 N027 · Thirteen and a half per cent.
 > 5 B: "7.5 + 6 = 13.5%"
 
-N028 · Now you, with the trap in it. Safe rate six. The market brings fourteen altogether. Beta one point five.
+N028 · Now you, with the trap in it. Safe rate six. The market brings fourteen altogether. Beta one point five. The cost of equity?
 > 5 C: "Rf 6% · MARKET RETURN 14% · beta 1.5 → ?" · H: 12 s
 
 N029 · Eighteen. First fourteen less six, that's eight. Then one and a half times eight.
@@ -129,13 +129,13 @@ N034 · More debt, does the beta go up or down?
 N035 · Up. The owner sleeps even worse.
 > 5 C: "↑"
 
-N036 · One can also get at it from the dividend. Next year's dividend by the price, plus the growth. Next year six rupees, the share costs seventy-five, growth seven per cent.
+N036 · One can also get at it from the dividend. Next year's dividend by the price, plus the growth. Next year six rupees, the share costs seventy-five, growth seven per cent. The cost of equity?
 > 5 C: "DIVIDEND way: 6 ÷ 75 + 7% = ?" · H: 8 s
 
 N037 · Eight plus seven. Fifteen.
 > 5 B: "8% + 7% = 15%"
 
-N038 · And if one issues new shares, the issue costs something. Four per cent. So only seventy-two come in.
+N038 · And if one issues new shares, the issue costs something. Four per cent. So only seventy-two come in. And now?
 > 5 C: "FLOTATION cost 4%: 6 ÷ 72 + 7% = ?" · H: 9 s
 
 N039 · Fifteen point three three. New shares cost more than profits that one has kept.
@@ -180,13 +180,13 @@ N050 · From the market. Shares worth eighty-four crore, debt thirty-six. What a
 N051 · Seventy and thirty.
 > 6 B: "84 ÷ 120 = 70% · 36 ÷ 120 = 30%"
 
-N052 · Now one with three kinds. Equity fifty-five per cent at sixteen. Preference ten per cent at eleven. Debt thirty-five per cent at eight, and that's after tax already.
-> 6 C: "0.55 × 16 + 0.10 × 11 + 0.35 × 8 = ?" · H: 17 s
+N052 · Now one with three kinds. Equity fifty-five per cent at sixteen. Preference ten per cent at eleven. Debt thirty-five per cent at eight, and that's after tax already. The weighted average?
+> 6 C: "0.55 × 16 + 0.10 × 11 + 0.35 × 8 = ?" · H: 21 s
 
 N053 · Twelve point seven.
 > 6 B: "8.8 + 1.1 + 2.8 = 12.7%"
 
-N054 · And one with tax. Equity sixty-five per cent at fourteen. Debt thirty-five at ten before tax. Tax thirty.
+N054 · And one with tax. Equity sixty-five per cent at fourteen. Debt thirty-five at ten before tax. Tax thirty. The weighted average?
 > 6 C: "0.65 × 14 + 0.35 × 10 × 0.70 = ?" · H: 16 s
 
 N055 · Eleven point five five.
@@ -204,7 +204,7 @@ N058 · And whose tax is it? The firm's, or that of the person who holds the deb
 N059 · The firm's. The investor's own tax has no place in it.
 > 6 C: "CORPORATE tax rate · ✗ PERSONAL tax of investors"
 
-N060 · Then the case with the idle cash. A firm has seven hundred of debt at ten per cent, and fifteen hundred of equity at fourteen. It takes idle cash and pays back two hundred of debt. No tax here. What does the money cost now?
+N060 · Now a case the exam likes, with idle cash. A firm has seven hundred of debt at ten per cent, and fifteen hundred of equity at fourteen. It takes idle cash and pays back two hundred of debt. No tax here. What does the money cost now?
 > 6 C: "Debt 700 − 200 at 10% · equity 1,500 at 14% → new average?" · H: 18 s
 
 N061 · First the new total, two thousand. Then two and a half, and ten and a half. Thirteen.
@@ -219,10 +219,10 @@ N063 · Two and three.
 
 ## And how fast does it grow?
 
-N064 · Kudla grows five per cent for ever, we said. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
+N064 · Last time we said, Kudla grows five per cent for ever. Who told us that? There are three places where one can ask. What it was like up to now. What the analysts think. And the business itself.
 > 7 C: "GROWTH from: 1 HISTORICAL · 2 ANALYST forecasts · 3 FUNDAMENTALS"
 
-N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it.
+N065 · The third one is the most honest. What a firm wants to grow, it must first put in. Kudla puts two of its six crore back in. A third. And earns fifteen per cent on what is stuck in it. How fast does it grow?
 > 7 C: "REINVESTMENT RATE 2 ÷ 6 × ROIC 15% = ?" · H: 7 s
 
 N066 · Five per cent.
@@ -288,7 +288,7 @@ N083 · Thirteen point seven four per cent.
 N084 · Six questions for people who can't sleep.
 > 9 S: a clock at three in the morning
 
-N085 · One. Nine per cent before tax, tax twenty-five.
+N085 · One. Nine per cent before tax, tax twenty-five. After tax?
 > 9 C: "Q1. 9 × 0.75 = ?" · H: 5 s
 
 N086 · Six point seven five.
@@ -300,13 +300,13 @@ N087 · Two. Preference dividend. A tax shield?
 N088 · No.
 > 9 C: "✗"
 
-N089 · Three. Safe seven, premium five, beta one point two.
+N089 · Three. Safe seven, premium five, beta one point two. The cost of equity?
 > 9 C: "Q3. 7 + 1.2 × 5 = ?" · H: 6 s
 
 N090 · Thirteen.
 > 9 B: "13%"
 
-N091 · Four. Half debt at eight after tax, half equity at sixteen.
+N091 · Four. Half debt at eight after tax, half equity at sixteen. The average?
 > 9 C: "Q4. 0.5 × 8 + 0.5 × 16 = ?" · H: 6 s
 
 N092 · Twelve.
@@ -327,7 +327,7 @@ N096 · Nine.
 
 ## Twelve
 
-N097 · Look away from the screen. Where does the twelve come from? Begin with Akash's ten.
+N097 · Tell it now to somebody who wasn't here. Where does the twelve come from? Begin with Akash's ten.
 > 10 C: "10 → ? · 7.5 + ? → ? · mix → 12" · H: 13 s
 
 N098 · Ten less tax, seven and a half. The safe rate and six more, thirteen and a half. One quarter, three quarters. Twelve.

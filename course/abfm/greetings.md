@@ -38,3 +38,26 @@
 | B14 | Three swings behind the factory. | Dattatreya changes one single number. | Varada Tools, Haveri; Ballalarayana Springs, Mudigere: Malathi, Yunus |
 | B16 | A finger on 0.2546 in the table. | A coin on the table, forty at once for sure. "Then she holds out her hand." | Varada Tools, Haveri; Meruthi Mills, Balehonnur: Shabnam, Edwin |
 | B19 | A hand over the telephone, the dealer from Belagavi hums. | "Who actually says that this is right?" | Varada Tools, Haveri; Sirimane Fans, Sringeri taluk: Renuka, Ashfaq |
+| B05 | The neighbour with the big car, Nagaraja Tools. | "That's a long story… But he brings him a chair." | Varada Tools, Haveri; Kollur Paper, Byndoor: Anitha, Stephen |
+| B15 | Dattatreya rubs out one number, eight becomes 7.2. | The last page of an old book, a table of tiny figures. | Varada Tools, Haveri; Ettinabhuja Lamps, Mudigere: Nagma, Cyrus |
+| B17 | Forty rupees in Shailaja's palm, "On average, I don't eat lunch." | "How many do you have to sell each year, so that you lose nothing?" | Varada Tools, Haveri; Ballupet Timber Works: Shobhana, Derek |
+| B20 | Dattatreya on an upturned bucket with a stopwatch. | "In Mangaluru there's a lady with a cashew factory." | Varada Tools, Haveri; Hulikal Locks, Hosanagara: Savitha, Elvis |
+| B18 | Tejas draws chalk lines on the hall floor. | "On paper each one costs me eight and a half. Do I say yes?" | Varada Tools, Haveri; Kigga Raincoats, Sringeri taluk: Zarina, Walter |
+| C01 | Nobody touches the bowl of cashews. | "The roof was built for me, not for bankers." | Kudla Foods, Mangaluru; Jamalabad Biscuits: Radhamani, Savio |
+| C01b | Akash hits his forehead on a beam. | "My firm gets a new value every minute… And you need a whole week for this hall?" | Kudla Foods, Mangaluru; Panemangalore Tiles: Sunanda, Elton |
+| C02 | Nazeer lays his phone with the share price against the sugar bowl. | "Then I'll have to tell you about next year… I've never told that to anybody." | Kudla Foods, Mangaluru; Puttige Tools, Moodbidri road: Sujatha, Clifford |
+| C03 | Rohini's pencil drawing on an envelope, two roasters and Hyderabad. | "The twelve per cent I haven't proved to anybody yet." | Kudla Foods, Mangaluru; Sita Spice Oils, Madikeri road: Merlin, Taufiq |
+| C04 | A pencil chewed down to the metal. | "One lends money, the other one trembles." | Kudla Foods, Mangaluru; Sathodi Motors, Yellapur: Rekha, Bosco |
+| C04b | "How do you sleep", asks Padmini. | "So that's what my bad nights are worth." | Kudla Foods, Mangaluru; Kalasa Tea Boxes: Vasudha, Morris |
+| C06 | Nazeer lays four coins on the teapot lid. | "In three seconds one can be wrong very quickly too… Come, show me." | Kudla Foods, Mangaluru; Kotebetta Cables, Somwarpet: Harini, Percy |
+| C05 | Rohini tips the teapot, the first cup goes to Akash. | "What are four rupees a year worth?" The lid on the pot. | Kudla Foods, Mangaluru; Bisle Umbrellas: Vaidehi, Rustom |
+| B08b | A monsoon calendar, June black with orders, minus three in red. | Dattatreya laughs so loudly that somebody looks in. | Varada Tools, Haveri; Gudibande Stoves: Yashoda, Hanif |
+| B09b | Shailaja before two rows of numbers, the light not on yet. | "This rate is what my boss always asks for." | Varada Tools, Haveri; Kaivara Silks, Chintamani: Saraswati, Dilip |
+| A21 | The bill for a tent at the market. | "And fourteen if I am right." | Mandovi Bank, Hubballi; Mullayanagiri, Birur: Pramila, Nagesh |
+| C12b | Six old rice bills in a row. | "Why do you want it at all?" It gets very quiet. | Kudla Foods, Mangaluru; Mallige Holdings, Udupi: Jenifer, Althaf |
+| C13 | Nazeer straightens his tie; the aunt and the man from Karkala. | "...somebody who can subtract." Nazeer raises his hand. | Kudla Foods, Mangaluru; Nishani Dairy, Kodagu: Agnes, Rahim |
+| C07 | Padmini counts twenty-one, twenty-two, twenty-three. | "There must be something that jumps less." | Kudla Foods, Mangaluru; Gajanur Pressure Cookers, Shivamogga: Suguna, Ignatius |
+| C07b | The brown flood line on the hall wall. | "You will need the price of the whole firm." | Kudla Foods, Mangaluru; Urdigere Lamps, Tumakuru: Benedicta, Nanjappa |
+| C08 | Two yellow autorickshaws, one with a loan. | "...a firm, a bank or a dream." | Kudla Foods, Mangaluru; Handigodu Brushes, Sagara: Fiona, Narendra |
+| C11 | Umbrellas on a phone call. | A slip of paper from the wallet: "Akash, what was that worth?" | Kudla Foods, Mangaluru; Kuntala Creek Ventures, Bhatkal: Devika, Stanley |
+| B02 | An uncle in Dharwad with money and no opinion. | "But that is possible as well." | Varada Tools, Haveri; Vanivilasa Castings, Hiriyur: Geetha, Salim |

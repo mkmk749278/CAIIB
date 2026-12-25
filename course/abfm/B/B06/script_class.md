@@ -257,7 +257,7 @@ N074 · Little.
 
 ## Three lines, three ratios
 
-N075 · Look away from the screen. Write three lines under each other, contribution, E-B-I-T, E-B-T. And now say the three leverages, only by pointing.
+N075 · Now without the board. Write three lines under each other, contribution, E-B-I-T, E-B-T. And now say the three leverages, only by pointing.
 > 9 C: "C / EBIT / EBT → three leverages?" · H: 10 s
 
 N076 · First by second, operating. Second by third, financial. First by third, combined.

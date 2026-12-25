@@ -1,0 +1,150 @@
+<title>C03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/abfm/C/C03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Next year, on the back of an envelope + Two things one needs + What belongs together + In one line + Six steps with Rohini + The tail wags the dog + If the boss makes a mistake + Case: Sita Spice Oils + Six years ahead + Six steps, from memory (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Rohini has drawn it herself. On the back of an envelope, with a pencil, because she doesn't trust computers. A roaster. A second one beside it. An arrow. And under it is written, Hyderabad. She pushes it over to Padmini. That's what I'd do, she says, if I were twenty years younger. At last, says Padmini. Now we have something that one can value. Today we turn a drawing into a price. Six steps, and one of them makes up more than half of the whole number. Whoever gets that one wrong has got everything wrong. A firm is worth what it brings in cash later. But a rupee later isn't a rupee today. So what two things does one need for the sum? The future cash flows. And a rate at which one calculates them back. Four levers move the result. What the firm brings already now. How fast it grows. For how long it can grow so fast. And what the money costs. One of these sentences about the method is wrong. It looks at the future. It takes account of risk. It ignores the time value of money. Which one? The third one. Time value is the heart of it. It assumes that the firm goes on living for ever. What if somebody comes with a firm that's nearly bankrupt? Then one must also count the chance that it doesn't survive. There are two pairs here that may never be mixed up. The first. Is it cash for everybody, lenders and owners? Then one takes the average rate for everybody, the weighted average cost of capital. And if it's only what's left for the owners, or the dividends. Which rate? What the owners want. The cost of equity. Then the result is the value of the shares. The second pair. In Rohini's numbers the prices rise every year. Cash with inflation needs a rate with inflation. That's called nominal. And if somebody leaves inflation out of the cash? Then he must leave it out of the rate too. A real rate. If a firm is grown up, and always grows by the same bit, one needs no long table. One line is enough. Kudla brought four crore of free cash this year. Next year, with five per cent more? Four crore twenty. This one divides by twelve per cent less five. What comes out? Sixty crore. That is the whole firm. With eight of net debt off, fifty-two for Rohini. This short way is the capitalisation of earnings. And the seven per cent has a name as well. The capitalisation rate. Akash divided four twenty by twelve per cent and got thirty-five. What did he forget? The growth. A question from the papers. A firm saves eighty to a hundred crore each year through a clean-up. The capitalisation rate is twenty per cent, so five times. By how much does its value rise? By four hundred to five hundred crore. But Rohini's drawing doesn't grow evenly. First quickly, then calmly. For that one needs the long way, the discounted cash flow. Six steps, and Padmini lets nobody jump over any. One. Look back. What did the firm really earn all these years? In one year Rohini sold an old lorry well. Does that belong in the plan? No. That won't come again. Two. Look forward, year by year, until it becomes calm. Usually five to ten years. With us just two, so that we can calculate by hand. Two years of ten per cent. From four crore, that's four crore forty. And then? Four crore eighty-four. Three. The rate. Twelve per cent. Where it comes from we'll see next time. Only this. The weights in it come from the market, not from the books. Four. And after year two? She doesn't shut then. Everything that comes later, one packs into a single number. The terminal value. For it one needs the cash of year three. That grows calmly, five per cent. The terminal value? Seventy-two crore sixty. Two mistakes live here. The first is forgetting the one point zero five. Or one takes another way, and multiplies by what neighbours cost at that time. The exit multiple. Five. Everything back to today. The seventy-two sixty stands at the end of year two. By how many years does one bring them back? Two. Not three. That's the second mistake, and half the class makes it. So for year one, four forty divided by one point one two. For year two, four eighty-four and seventy-two sixty together, divided by it twice. Take the calculator. The sum? Three crore ninety-three, and sixty-one crore seventy-three. Together sixty-five crore sixty-six. Six. The bridge to the owners. What comes on top, and what comes off? On top the cash, two. Off goes the debt, ten. In other firms preference shares come off too, and what belongs to small co-owners of the subsidiaries. And the claims of employees who may still get shares. Back, forward, rate, rest, today, bridge. Which one comes first, the terminal value or the present value? Terminal value first. Then back to today. Look closer at the sixty-five crore sixty-six. How much of it comes from the terminal value? Seventy-two sixty, brought to today, is fifty-seven eighty-eight. How many per cent is that? Eighty-eight per cent. From everything that comes after the second year. So the weakest point of this method is where one knows the least. If you change the growth by one per cent, everything trembles. Nazeer says, then let's take fourteen per cent growth, for ever. What's wrong with this? Then the nut roaster would one day be bigger than all India. For ever, no firm grows faster than the economy. And its good side? It isn't infected by the mood on the street. It looks at the cash itself. A question with three sentences came twice. One. If a firm makes big strategic mistakes, it becomes riskier, and people want a higher rate. Two. A higher rate makes the intrinsic value smaller. Three. The multiples on the exchange don't notice any of that. Which are right? One and two. The exchange notices it as well, and the price falls. Five marks from the pepper hills. Merlin makes oil from pepper and ginger. Taufiq, the banker, calculates. All numbers in crore. Free cash of eleven in the first year, and twelve point one in the second. After that, growth of five per cent for ever. The money costs ten. Debt is forty, and cash six. Question one. The terminal value at the end of year two? Two hundred fifty-four point one. Question two. The present value of the first two years? Ten and ten. Twenty. Question three. And the terminal value today? Two hundred ten. Question four. What are the shares worth? One hundred ninety-six crore. Question five. Merlin says, the formula uses the cash of year three. So one must discount by three years. Is she right? No. The formula gives the value at the end of year two. Six questions, one for every year ahead. One. Cash for the whole firm. Which rate? The weighted average cost of capital. Two. Rate fourteen, growth four. The capitalisation rate? Ten per cent. Three. Next year's cash thirty, at this rate? Three hundred. Four. Real cash, nominal rate. Allowed? No. Five. From the firm to the shares. Cash? Add. Six. A firm with predictable cash. Management wants its future earning power valued. Which method? Discounted cash flow. Suppose the light goes out, and the screen is black. Start with the old lorry, and end with a price per share. Look back. Forecast. Rate. Terminal value. Present value. Bridge. Take something that brings you money each year, a rented room, a coconut palm. What's it worth in one line? Forty, sixty-two, seventy-seven, fifty-eight. Rohini folds the envelope and puts it back into her bag. You believed my drawing, she says to Padmini, surprised. I believed your roasters, she answers. The twelve per cent I haven't proved to anybody yet. And Akash has been biting his pencil for five minutes because of exactly that."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

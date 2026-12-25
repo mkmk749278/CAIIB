@@ -224,7 +224,7 @@ N064 · Thirty, and one hundred eighty.
 
 ## The way of the white car
 
-N065 · Look away from the screen. From the suspicion to the court, who does what?
+N065 · Now without the board. From the suspicion to the court, who does what?
 > 8 C: "Investigate → seize → confirm → recommend → direct → complain: who?" · H: 16 s
 
 N066 · Assistant director. Joint director. Competent Authority. Adjudicating Authority. Director. And again an assistant director.

@@ -263,7 +263,7 @@ N075 · Claim the money.
 
 ## Key here, key there
 
-N076 · Look away from the screen. Pledge and hypothecation, side by side. Possession, Act, notice.
+N076 · Now everything from your head. Pledge and hypothecation, side by side. Possession, Act, notice.
 > 10 C: "PLEDGE / HYPOTHECATION: possession? Act? notice?" · H: 14 s
 
 N077 · Pledge, the bank, the Contract Act, reasonable notice. Hypothecation, the borrower, SARFAESI, sixty days.

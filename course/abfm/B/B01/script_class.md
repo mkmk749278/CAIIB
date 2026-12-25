@@ -309,7 +309,7 @@ N088 · There is no flotation cost.
 
 ## Both doors, without looking
 
-N089 · Look away from the screen. Equity, three sentences about it. When does it go back, who stands last, and what does it cost?
+N089 · Tell it now to somebody who wasn't here. Equity, three sentences about it. When does it go back, who stands last, and what does it cost?
 > 12 C: "Equity: 3 sentences?" · H: 11 s
 
 N090 · Never. The shareholder. And the most of all.

@@ -1,6 +1,6 @@
-# B03 · "By the Fifteenth: What to Keep and What to Send" · CLASS EDITION (r1, with cue sheet)
+# B03 · "By the Fifteenth: What to Keep and What to Send" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B1.7, B1.8, B1.9, B1.10 — PMLA: records of transactions, information to be recorded, maintenance, reporting to FIU-IND.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Saligrama Commercial Bank, Kota (Susheela, Aslam).
@@ -11,7 +11,7 @@
 
 ## The fourteenth, a quarter to six
 
-N001 · Yusuf has taken his jacket off. In front of him lie all the cash slips of last month, and tomorrow is the fifteenth. How many of these must go to Delhi, he asks?
+N001 · Yusuf has taken his jacket off. In front of him lie all the cash slips of last month, and tomorrow is the fifteenth. How many of these must go to Delhi, to the Financial Intelligence Unit, he asks?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · All of them, says Nikhil, to be on the safe side. Then Delhi would drown in fish, says Leelavathi.
@@ -23,7 +23,7 @@ N003 · From these slips, more than forty old questions were made, all with the 
 
 ## Pile one: cash
 
-N004 · The rule for it is rule three. The first number is ten lakh. Cash of more than ten lakh rupees, in or out, or the same in foreign money.
+N004 · The rule for it is rule three of the money laundering rules. The first number is ten lakh. Cash of more than ten lakh rupees, in or out, or the same in foreign money.
 > 2 C: "RULE 3 · CASH transactions of MORE THAN ₹10 LAKH (or equivalent in foreign currency)"
 
 N005 · More than. The jeweller from the main street paid in ten lakh exactly. To the pile, or away?
@@ -179,11 +179,11 @@ N045 · To the principal officer. He alone sends it off, to the director of the 
 N046 · And F-I-U knows both of them, by name, post and address. The principal officer, and the designated director.
 > 11 C: "Name, designation, address of BOTH are communicated to FIU-IND"
 
-N047 · And all of this stays inside the bank. No word to the customer, that would be tipping off. Rule eight, six.
+N047 · And all of this stays inside the bank. No word to the customer, that would be tipping off. Rule eight, sub-rule six.
 > 11 C: "RULE 8(6), s. 12(2): strict CONFIDENTIALITY · no TIPPING OFF"
 
 N048 · Which sentence is wrong? A suspicious transaction is reported at any amount. An attempt is reported too. The account must be frozen as soon as the report is sent.
-> 11 C: "Wrong: any amount · attempts too · freeze the account?" · H: 7 s
+> 11 C: "Wrong: any amount · attempts too · freeze the account?" · H: 10 s
 
 N049 · The last one. An account isn't restricted only because of a report.
 > 11 C: "✗ no restriction MERELY because an STR was filed"
@@ -191,7 +191,7 @@ N049 · The last one. An account isn't restricted only because of a report.
 
 ## If somebody comes and fetches the papers
 
-N050 · Sometimes an officer summons the bank and wants to see records. Section fifty. It counts like a court proceeding. So nobody may lie there.
+N050 · Sometimes an officer of the Enforcement Directorate summons the bank and wants to see records. That's section fifty of the Money Laundering Act. It counts like a court proceeding. So nobody may lie there.
 > 12 C: "s. 50: SUMMONS, evidence · deemed a JUDICIAL PROCEEDING"
 
 N051 · He may also keep the papers. But he must write down why. And after three months he needs the approval of the joint director.
@@ -209,19 +209,19 @@ N053 · Slip one. Cash, nine lakh ninety, once in the whole month, from a well-k
 N054 · No.
 > 13 C: "✗ not above ₹10 lakh"
 
-N055 · Slip two. Seven lakh to a son studying in Ireland, by wire.
+N055 · Slip two. Seven lakh to a son studying in Ireland, by wire. Which pile?
 > 13 C: "2. Wire to Ireland ₹7 L?" · H: 5 s
 
 N056 · Yes. By the fifteenth of June.
 > 13 C: "✓ > ₹5 lakh · by 15 JUNE"
 
-N057 · Slip three. An old people's home, a non-profit one, received fifteen lakh by cheque.
+N057 · Slip three. An old people's home, a non-profit one, received fifteen lakh by cheque. Which pile?
 > 13 C: "3. Non-profit home, ₹15 L by cheque?" · H: 5 s
 
 N058 · Yes. For them it isn't only cash that counts.
 > 13 C: "✓ all receipts > ₹10 lakh"
 
-N059 · Slip four. A false hundred rupee note.
+N059 · Slip four. A false hundred rupee note. Which pile?
 > 13 C: "4. One false ₹100 note?" · H: 5 s
 
 N060 · Yes.
@@ -236,7 +236,7 @@ N062 · Promptly, and through the principal officer.
 
 ## Six slips left
 
-N063 · The table is nearly empty.
+N063 · The table is nearly empty. Six quick questions.
 > 14 S: six slips left on a table
 
 N064 · One. How long are transaction records kept?

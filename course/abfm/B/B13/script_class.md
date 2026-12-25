@@ -11,25 +11,25 @@
 
 ## Four hundred dollars of a tractor
 
-N001 · On Shailaja's telephone there's a green number, and it hops. Two shares, she says proudly. Of a tractor firm in America. I bought them at breakfast. And I own the firm now, don't I?
+N001 · On Shailaja's phone screen, there's a green number, and it keeps jumping. Two shares, she says proudly. Of a tractor firm in America. I bought them at breakfast. And I own the firm now, don't I?
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Dattatreya puts on his glasses. Yes, about one screw of it. The left one.
 > 1 S: a phone with a hopping green number
 
-N003 · Until now we built factories in foreign countries. Today we only buy paper there. It's easier. One click, and one is in. And one can get a nasty surprise all the same. At the end of the year there's a plus on her telephone, and in her purse there's a minus. How does that happen?
+N003 · Until now we built factories in foreign countries. Today we only buy paper there. It's easier. One click, and you're in. And you can get a nasty surprise all the same. At the end of the year there's a plus on her telephone, and in her purse there's a minus. How does that happen?
 > 1 C: "INTERNATIONAL PORTFOLIO INVESTMENT · channels · currency risk · country risk · the real return in rupees"
 
 
 ## A bit of everything, everywhere
 
-N004 · Foreign treasury bills. Foreign shares. Foreign mutual funds. Buying these without wanting to have a say in the firm. This was asked twice, just for its name.
+N004 · Foreign treasury bills. Foreign shares. Foreign mutual funds. Buying these without wanting to have a say in the firm. Is that a direct investment abroad, or a portfolio investment? This was asked twice.
 > 2 C: "Foreign T-BILLS, SHARES, MUTUAL FUNDS, no control → ?" · H: 5 s
 
 N005 · International portfolio investment.
 > 2 C: "INTERNATIONAL PORTFOLIO INVESTMENT"
 
-N006 · Why does anyone do that? When it rains here, it perhaps doesn't rain there. When India has a bad year, Brazil may have a good one. The two don't move in step.
+N006 · Why does anyone do that? When it rains here, maybe it doesn't rain there. When India has a bad year, Brazil may have a good one. The two don't move in step.
 > 2 C: "WHY: returns of countries are IMPERFECTLY CORRELATED → lower total risk"
 
 N007 · You remember two kinds of risk. One that hits just one firm, and one that hits the whole market. The first one you get rid of by buying many shares at home. And the second?
@@ -38,13 +38,13 @@ N007 · You remember two kinds of risk. One that hits just one firm, and one tha
 N008 · Not at home. But a part of it, if you go abroad. What is the whole market here is only one corner of the world there.
 > 2 C: "Part of DOMESTIC systematic risk can be diversified ABROAD"
 
-N009 · And yet most people keep their money at home, everywhere in the world. One trusts what one knows. This is called home bias.
+N009 · And yet most people keep their money at home, everywhere in the world. People trust what they know. This is called home bias.
 > 2 C: "HOME BIAS: overweight in domestic shares"
 
 
 ## How much, and from which side?
 
-N010 · How much may Shailaja send out in a year, as a private person? You know that from the forex classes, it's the liberalised remittance scheme.
+N010 · How much may Shailaja send out in a year, as a private person? You know that from the forex classes, it's the liberalised remittance scheme. How much is it?
 > 3 C: "LIBERALISED REMITTANCE SCHEME (LRS), resident INDIVIDUAL → per financial year?" · H: 5 s
 
 N011 · Two hundred and fifty thousand dollars. Per person, and per financial year. Not per transfer.
@@ -62,13 +62,13 @@ N014 · The other direction is there as well. A pension fund from Canada buys sh
 N015 · Below ten per cent. From ten on, it's direct investment.
 > 3 C: "FPI: BELOW 10% of paid-up capital · FDI: 10% or more"
 
-N016 · Governments love the second more than the first. A factory stays. A factory stays. The other money packs its bag in one night. So which of the two do people call hot money?
+N016 · Governments love the second more than the first. A factory stays. The other money packs its bag in one night. So which of the two do people call hot money?
 > 3 C: "HOT MONEY = direct or portfolio?" · H: 5 s
 
 N017 · Portfolio money.
 > 3 C: "PORTFOLIO investment = HOT MONEY"
 
-N018 · And what stands in the way? Limits for foreigners. Withholding tax on the dividend. Exchange controls. Different accounts. Shares that one can't get rid of quickly.
+N018 · And what stands in the way? Limits for foreigners. Withholding tax on the dividend. Exchange controls. Different accounting rules. Shares that are hard to sell quickly.
 > 3 C: "CONSTRAINTS: ownership CAPS · WITHHOLDING TAX (treaties reduce it) · EXCHANGE CONTROLS · accounting differences · low LIQUIDITY"
 
 N019 · Exchange control means, the government says how much money may go out or in.
@@ -104,13 +104,13 @@ N027 · A fund that you can buy and sell on the exchange all day long like a sha
 N028 · And if I simply buy shares of an Indian firm that sells all over the world? Does this spread the risk just as well?
 > 4 C: "Shares of a home MULTINATIONAL = same diversification?" · H: 5 s
 
-N029 · Less good. Its share price still dances to the tune of the exchange at home.
+N029 · Not as well. Its share price still dances to the tune of the exchange at home.
 > 4 C: "WEAKER: still moves with the HOME market"
 
 
 ## What is one unit worth?
 
-N030 · Shailaja takes the fund. Each evening, one works out what a unit is worth. Everything that the fund has, minus what it owes, divided by the units. That is the net asset value, the N-A-V.
+N030 · Shailaja takes the fund. Each evening, the fund calculates what one unit is worth. Everything that the fund has, minus what it owes, divided by the units. That is the net asset value, the N-A-V.
 > 5 C: "NAV = ( MARKET VALUE of assets − LIABILITIES ) ÷ UNITS"
 
 N031 · The fund has shares for five hundred and twenty crore. It owes twenty crore. There are ten crore units. The N-A-V?
@@ -128,7 +128,7 @@ N034 · Ten per cent.
 N035 · Where do people slip? They forget the dividend. Or they divide by the end instead of the beginning.
 > 5 C: "✗ dividend forgotten → 8% · ✗ ÷ 54"
 
-N036 · And what return may one expect, if nobody knows how the year will turn out? Think of three kinds of weather. In good weather plus twenty, and that has one chance in four. In normal weather plus ten, two chances in four. In bad weather minus eight, one in four. Multiply each by its chance, and add.
+N036 · And what return can you expect, when nobody knows how the year will turn out? Think of three kinds of weather. In good weather plus twenty, and that has one chance in four. In normal weather plus ten, two chances in four. In bad weather minus eight, one in four. A quarter of twenty, half of ten, a quarter of minus eight. Add them up. What return can you expect?
 > 5 C: "0.25: +20% · 0.50: +10% · 0.25: −8% → EXPECTED return?" · H: 18 s
 
 N037 · Eight per cent.
@@ -137,13 +137,13 @@ N037 · Eight per cent.
 
 ## Three faces of one fear
 
-N038 · And now to the currency. Tejas has a customer who can't sleep. He has bought machines in Japan. A hundred million yen, payable in ninety days. And if the yen goes up? This one question was asked three times.
+N038 · That covers the share return, now let's look at the currency side. Tejas has a customer who can't sleep. He has bought machines in Japan. A hundred million yen, payable in ninety days. And if the yen goes up? This one question was asked three times.
 > 6 C: "Payable JPY 100 MILLION in 90 DAYS · fear: the yen rises"
 
 N039 · There are three sorts of this fear. The first. A contract is signed, a sum is fixed, and until payment the rate can move. That is transaction exposure.
 > 6 C: "TRANSACTION exposure: a CONTRACTED amount, until it is SETTLED"
 
-N040 · The second. One has a subsidiary abroad, and once a year its books must be converted into rupees. On paper something becomes bigger or smaller. No money flows. Translation exposure.
+N040 · The second. A company has a subsidiary abroad, and once a year its books must be converted into rupees. On paper something becomes bigger or smaller. No money flows. Translation exposure.
 > 6 C: "TRANSLATION exposure: converting a foreign subsidiary's BOOKS · accounting, no cash"
 
 N041 · The third is slow and deep. If the yuan gets cheap for years, a firm in Rajkot loses its customers, even if it has never exported anything. Economic exposure.
@@ -176,16 +176,16 @@ N048 · Sometimes it isn't the currency at all. A new government comes, and take
 N049 · Political risk is one part of something bigger. Take in also the debts of the State and high inflation, and it's called country risk.
 > 7 C: "COUNTRY RISK = POLITICAL + ECONOMIC / SOVEREIGN risk (inflation, default, transfer freeze)"
 
-N050 · If all foreign firms are hit, one calls it macro. If only the copper mines are hit?
+N050 · If all foreign firms are hit, it's called macro risk. If only the copper mines are hit?
 > 7 C: "All foreign firms: MACRO · one industry or project: ?" · H: 5 s
 
 N051 · Micro.
 > 7 C: "MICRO political risk"
 
-N052 · What can one do? Insure oneself. With the World Bank group there's an agency for that, called MIGA, and here the E-C-G-C. Borrow the money in that country itself. Or take a partner from there.
+N052 · What can a firm do? Take insurance. With the World Bank group there's an agency for that, called MIGA, and here the E-C-G-C. Borrow the money in that country itself. Or take a partner from there.
 > 7 C: "MITIGATE: political risk INSURANCE (MIGA, ECGC) · LOCAL loans · local JOINT VENTURE"
 
-N053 · Whoever wants a price for the risk of a country takes two steps. How much more interest does this State pay than a safe one? Say two per cent. And how much more do its shares shake than its bonds? Twenty-four to sixteen. Multiply the two.
+N053 · To put a number on country risk, you take two steps. How much more interest does this State pay than a safe one? Say two per cent. And how much more volatile are its shares than its bonds? Say twenty-four per cent volatility divided by sixteen per cent, that's one and a half times. Multiply that by the two per cent.
 > 7 C: "COUNTRY RISK PREMIUM = DEFAULT SPREAD × ( σ equity ÷ σ bond )"
 
 N054 · So how high is the country risk premium?
@@ -194,7 +194,7 @@ N054 · So how high is the country risk premium?
 N055 · Three per cent.
 > 7 B: "2 × 24 ÷ 16 = 3%"
 
-N056 · And only once. Either in the rate, or in the cash. Both together would be punishing the same country twice.
+N056 · And only once. Either in the discount rate, or in the cash flows. Both together would be punishing the same country twice.
 > 7 C: "✗ do not count it in the CASH FLOWS and in the RATE"
 
 
@@ -206,8 +206,8 @@ N057 · Now to the surprise. The American share has gained ten per cent in the y
 N058 · Many simply say, ten minus twelve, that's minus two. Nearly. One must multiply. One point one, times zero point eight eight.
 > 8 C: "( 1 + home return ) = ( 1 + foreign return ) × ( 1 + currency change )"
 
-N059 · Type it in. What's left?
-> 8 C: "1.10 × 0.88 − 1 = ?" · H: 12 s
+N059 · Type it in, and take one away. What return is left?
+> 8 C: "1.10 × 0.88 − 1 = ?" · H: 16 s
 
 N060 · Minus three point two per cent.
 > 8 B: "1.10 × 0.88 = 0.968 → −3.2%"
@@ -216,18 +216,18 @@ N061 · There it is, the plus on the telephone and the minus in the purse.
 > 8 S: a green number and an empty purse
 
 N062 · And if the dollar had gained five per cent instead?
-> 8 C: "Share +10% · dollar +5% → home return?" · H: 11 s
+> 8 C: "Share +10% · dollar +5% → home return?" · H: 15 s
 
 N063 · Fifteen and a half.
 > 8 B: "1.10 × 1.05 − 1 = 15.5%"
 
-N064 · The half is the small piece that one forgets when one only adds.
+N064 · That extra half per cent is the piece you miss when you only add.
 > 8 C: "+10 + 5 = 15 ≈ · exact: + ( 0.10 × 0.05 ) = 0.5"
 
 N065 · So a foreign share shakes twice. Once by itself, and once through the currency. Is it always more dangerous for that?
 > 8 C: "VAR (home) ≈ VAR (share) + VAR (currency) + 2 × COVARIANCE"
 
-N066 · Now the risk of the two together. One adds the two variances, and then twice the covariance. The share has a variance of four hundred, the currency one hundred. And they pull against each other, the covariance is minus sixty. What is the variance of both together?
+N066 · Now the risk of the two together. You add the two variances, and then add twice the covariance. The share has a variance of four hundred, the currency one hundred. And they pull against each other, the covariance is minus sixty. What is the variance of both together?
 > 8 C: "400 + 100 + 2 × ( −60 ) = ?" · H: 11 s
 
 N067 · Three hundred and eighty. Less than the share alone.
@@ -263,7 +263,7 @@ N075 · Transaction.
 N076 · Question four. Basil fears that the government there will stop all transfers to foreign countries. Which risk is that?
 > 9 C: "4. Transfers abroad may be frozen → which risk?" · H: 5 s
 
-N077 · Country risk.
+N077 · Political risk. And that's a part of country risk.
 > 9 C: "COUNTRY RISK"
 
 N078 · Question five. He wants tickets for a German share, that are traded in London. Which ones?
@@ -290,7 +290,7 @@ N083 · Two. Receipts in America?
 N084 · A-D-R.
 > 10 C: "ADR"
 
-N085 · Three. Only on paper, when one adds up the books?
+N085 · Three. Only on paper, when you convert a foreign subsidiary's books?
 > 10 C: "Q3. Consolidating books → exposure?" · H: 5 s
 
 N086 · Translation.
@@ -317,13 +317,13 @@ N092 · Two hundred and fifty thousand dollars.
 
 ## Without the telephone
 
-N093 · Look away from the screen. The three exposures, and how one gets from the dollar return to the rupee return.
+N093 · Lean back. What are the three exposures? And how does one get from the dollar return to the rupee return?
 > 11 C: "3 exposures? · formula?" · H: 12 s
 
-N094 · Transaction, translation, economic. And multiply, one plus the share, times one plus the currency.
+N094 · Transaction, translation, economic. And multiply one plus the share return by one plus the currency move, then subtract one.
 > 11 M: "portfolio abroad: low correlation, home bias; FPI < 10%, hot money; LRS USD 2,50,000 individuals | direct / indirect: fund, ETF, ADR (US), GDR (London), IDR (India) | NAV; return incl. dividend ÷ beginning | transaction, translation, economic; hedge / speculate | political, country risk, MIGA, ECGC; CRP = spread × σe ÷ σb | (1 + f)(1 + e) − 1; variance + 2 cov"
 
-N095 · Look up what the dollar cost a year ago. Would a share with plus five per cent have brought you something?
+N095 · Look up what the dollar cost a year ago. Would a foreign share up five per cent have earned you anything in rupees?
 > 11 C: "Your task: +5% in dollars → in rupees?"
 
 N096 · Shailaja puts the telephone face down on the table. I want my screw back, she says.

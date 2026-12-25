@@ -287,7 +287,7 @@ N083 · Three months.
 
 ## Four, five, six. Eight, nine, ten.
 
-N084 · Look away from the screen. The numbers of the sections make it easy. Four, five, six. And eight, nine, ten. What is what?
+N084 · Suppose the light goes out, and the screen is black. The numbers of the sections make it easy. Four, five, six. And eight, nine, ten. What is what?
 > 10 C: "s. 4? 5? 6? · s. 8? 9? 10?" · H: 15 s
 
 N085 · Note, bill, cheque. Holder, holder in due course, payment in due course.

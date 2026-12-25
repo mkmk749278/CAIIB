@@ -275,7 +275,7 @@ N079 · The operation. It's current, the others are capital.
 
 ## From three to twelve
 
-N080 · Look away from the screen. The first four doors, sections three to six. What stands behind each?
+N080 · Keep your eyes off the board. The first four doors, sections three to six. What stands behind each?
 > 10 C: "ss. 3, 4, 5, 6 = ?" · H: 9 s
 
 N081 · Dealing. Holding. Current. Capital.

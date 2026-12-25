@@ -281,7 +281,7 @@ N080 · The other way around. The big risks at the top, the daily work below.
 
 ## Without the letter
 
-N081 · Look away from the screen. Ranjani writes the letter. Which three things does she do with it, and what does she keep?
+N081 · Close your eyes for a moment. Ranjani writes the letter. Which three things does she do with it, and what does she keep?
 > 11 C: "3 elements of delegation? · what stays?" · H: 12 s
 
 N082 · A task, a right, and somebody who answers for it. And in the end, she keeps the accountability.

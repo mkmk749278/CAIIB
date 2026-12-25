@@ -320,7 +320,7 @@ N092 · Seventy-five.
 
 ## Before the lights go out
 
-N093 · Look away from the screen. Three words for borrowing between banks, and their days.
+N093 · Cover up your notes. Three words for borrowing between banks, and their days.
 > 12 C: "Call ? · notice ? · term ?" · H: 12 s
 
 N094 · Call money, one night. Notice money, two to fourteen days. Term money, fifteen days to a year.

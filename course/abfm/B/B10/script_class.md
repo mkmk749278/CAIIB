@@ -249,7 +249,7 @@ N070 · The social profitability ratio.
 
 ## Both pairs of eyes
 
-N071 · Look away from the screen. The five rungs of UNIDO?
+N071 · Cover up your notes. The five rungs of UNIDO?
 > 10 C: "UNIDO: 5 stages?" · H: 12 s
 
 N072 · Market profit. Shadow prices. Savings. Distribution. Merit goods.
