@@ -1,6 +1,6 @@
 # A07 · "The Monsoon That Nobody Planned For: Plan B, Forecasts and Decisions" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/7/8; r2 Gemini 4 7/8/8.5/8.5; r3 Gemini 2 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r3); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 2 r3: 9 / 9 / 9 / 9 · Gemini 1 r4: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: A2.7, A2.8 — Contingency planning; forecasting and decision making.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and Kundgol branch (Vaishali); see `story_A.md`. Case: Aghanashini Commercial Bank, Kumta (Kalpana, Vinayak, Trupti).

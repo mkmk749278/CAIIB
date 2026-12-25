@@ -57,13 +57,13 @@ N012 · Higher. At eighteen they're worth nine point eight two. Eighteen lakh to
 N013 · So it lies between sixteen and eighteen, and a little nearer to eighteen. How far exactly?
 > 3 C: "16% ← ? → 18%"
 
-N014 · From plus thirty to minus eighteen it is forty-eight in all. Thirty of them to zero. So thirty forty-eighths of the way of two per cent.
+N014 · From plus thirty to minus eighteen it is forty-eight in all. Thirty of them to zero. So thirty divided by forty-eight, times the gap of two per cent.
 > 3 B: "0.30 ÷ (0.30 + 0.18) × 2% = 0.30 ÷ 0.48 × 2 = 1.25%"
 
 N015 · Sixteen plus one point two five. A little over seventeen per cent. This is called interpolation.
 > 3 B: "IRR = LOWER RATE + [NPV₁ ÷ (NPV₁ − NPV₂)] × (difference of rates) = 17.25%"
 
-N016 · Mind the minus. If you take off a negative number, it is added. So add the two sizes.
+N016 · Mind the minus. If you take off a negative number, it is added. So you simply add the two numbers.
 > 3 C: "0.30 − (−0.18) = 0.48"
 
 N017 · Now you. At twelve per cent plus six lakh, at fourteen per cent minus four. Where's the rate between them?
@@ -135,7 +135,7 @@ N035 · It works in three steps. All inflows are pushed forward to the last year
 N036 · A project of two years. One hundred out, sixty after the first, seventy after the second. At ten per cent.
 > 6 C: "−100 | +60 | +70 · 10% · 2 years"
 
-N037 · The sixty still grow for one year, sixty-six. Plus seventy, one hundred and thirty-six.
+N037 · The sixty grows for one more year, to sixty-six. Plus seventy, one hundred and thirty-six.
 > 6 B: "60 × 1.10 = 66 · 66 + 70 = 136"
 
 N038 · One hundred and thirty-six by one hundred is one point three six. Two years, so press the root key once. One point one six six. Sixteen point six per cent.
@@ -171,7 +171,7 @@ N046 · Now they all sit at one table. Two don't discount at all. Payback, and t
 N047 · The others all discount. Net present value, the profitability index, the internal rate, the modified one, and the discounted payback. It was asked, which list has only these?
 > 7 C: "DISCOUNTED CASH FLOW: NPV · PI · IRR · MIRR · DISCOUNTED PAYBACK"
 
-N048 · In practice, nobody takes only one. Payback for the fear, the accounting rate for the bank, and N-P-V for the decision.
+N048 · In practice, nobody takes only one. Payback to see the risk, the accounting rate for the bank, and N-P-V for the decision.
 > 7 C: "In practice: several together"
 
 
@@ -267,7 +267,7 @@ N075 · It can have several answers. It puts the money out again at its own rate
 N076 · And how do you explain to somebody with a phone in his hand why twenty per cent can be less than fifteen?
 > 10 C: "20% of 10 < 15% of 50" · H: 8 s
 
-N077 · Two lakh are less than seven and a half.
+N077 · Two lakh is less than seven and a half lakh.
 > 10 B: "20% × 10 = 2 · 15% × 50 = 7.5"
 
 N078 · Do the pumps once yourself, between fifteen and twenty per cent. You'll land near seventeen again.

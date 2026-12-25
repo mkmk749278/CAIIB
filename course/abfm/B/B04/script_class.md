@@ -27,7 +27,7 @@ N003 · Yesterday Shailaja asked, if I sell ten per cent more pumps, does my pro
 N004 · Two kinds of costs, and you know both from home. The rent is the same, whether you cook or not. The gas is used only if you cook.
 > 2 S: a rent receipt and a gas cylinder
 
-N005 · At Varada, the steel walks along with the pumps. More pumps, more steel. That is a variable cost.
+N005 · At Varada, the steel cost rises along with the pumps. More pumps, more steel. That is a variable cost.
 > 2 C: "VARIABLE COST: changes with sales (material, piece wages, commission)"
 
 N006 · And the rent of the hall, the watchman, the salary of Dattatreya, and the depreciation of the machines stay the same. A fixed cost.
@@ -45,7 +45,7 @@ N009 · Why contribution? Because it contributes to paying the fixed costs. They
 
 ## Ten per cent more
 
-N010 · Now let Shailaja sell ten per cent more. Sixty-six crore. The steel walks along, thirty-nine point six. The contribution becomes twenty-six point four.
+N010 · Now let Shailaja sell ten per cent more. Sixty-six crore. The steel cost rises too, to thirty-nine point six. The contribution becomes twenty-six point four.
 > 3 B: "Sales 66 − variable 39.6 = contribution 26.4"
 
 N011 · And the fixed costs? They sleep. Still sixteen. So the profit is ten point four, instead of eight.
@@ -58,7 +58,7 @@ N013 · And the bar was the fixed costs. If there were none, ten per cent would 
 > 3 C: "OPERATING LEVERAGE = use of FIXED OPERATING COSTS → EBIT moves MORE than sales"
 
 N014 · But the bar works in both directions. If sales fall by ten per cent, what happens to her profit of eight crore?
-> 3 C: "Sales −10% → EBIT?" · H: 7 s
+> 3 C: "Sales −10% → EBIT?" · H: 11 s
 
 N015 · It falls by thirty per cent, to five point six.
 > 3 B: "8 × 0.70 = ₹5.6 crore"
@@ -69,7 +69,7 @@ N015 · It falls by thirty per cent, to five point six.
 N016 · You don't need to work it all out each time. There's a short way. Contribution divided by E-B-I-T. Twenty-four by eight, three. The degree of operating leverage.
 > 4 B: "DEGREE OF OPERATING LEVERAGE (DOL) = CONTRIBUTION ÷ EBIT = 24 ÷ 8 = 3"
 
-N017 · Three means, one per cent more sales brings three per cent more profit. And that's the second way to say it. The change of the profit in per cent, by the change of the sales in per cent.
+N017 · Three means, one per cent more sales brings three per cent more profit. And that's the second way to say it. The per cent change in profit, divided by the per cent change in sales.
 > 4 C: "DOL = % change in EBIT ÷ % change in SALES"
 
 N018 · Not sales by profit. Not net profit. Contribution by E-B-I-T.
@@ -102,7 +102,7 @@ N025 · Second, it hides the interest inside the fixed costs. Contribution fourt
 N026 · Take the interest out first. Seven is really fixed. Fourteen minus seven is seven. So two.
 > 5 B: "Fixed operating = 9 − 2 = 7 · EBIT = 14 − 7 = 7 · DOL = 14 ÷ 7 = 2"
 
-N027 · Third, it gives no variable costs at all, only a Profit-Volume ratio, or P-V ratio. How many of a hundred rupees sales remain as contribution? Varada keeps forty.
+N027 · Third, it gives no variable costs at all, only a Profit-Volume ratio, or P-V ratio. Out of every hundred rupees of sales, how much remains as contribution? Varada keeps forty.
 > 5 C: "P/V RATIO (profit-volume) = CONTRIBUTION ÷ SALES = 24 ÷ 60 = 40%"
 
 N028 · Sales two lakh, P-V ratio forty per cent, fixed costs thirty thousand. What's the operating leverage?
@@ -126,7 +126,7 @@ N032 · And what is the leverage there? Contribution divided by zero. Your calcu
 N033 · Below it she makes a loss, and then the degree becomes negative. Contribution twelve, fixed costs sixteen, loss four. So minus three.
 > 6 B: "12 ÷ (−4) = −3 → below break-even: NEGATIVE"
 
-N034 · And far above it, the bar becomes shorter and shorter, down towards one. So the leverage isn't a fixed property of a company. It depends on where it stands just now.
+N034 · And far above break-even, the bar becomes shorter and shorter, down towards one. So the leverage isn't a fixed property of a company. It depends on where it stands just now.
 > 6 C: "Just above BEP: very high · far above: falls towards 1"
 
 N035 · How far does Varada stand away from the edge? It sells sixty, the edge is at forty. Twenty of sixty, a third. That's the margin of safety.
@@ -154,7 +154,7 @@ N041 · Shailaja thinks about replacing hand work by a machine. Then she pays fe
 > 7 C: "With the machine: variable ₹30 cr · fixed ₹22 cr"
 
 N042 · The profit stays eight. Sixty, minus thirty, minus twenty-two. And the leverage?
-> 7 C: "Contribution 30 · EBIT 8 → DOL?" · H: 9 s
+> 7 C: "Contribution 30 · EBIT 8 → DOL?" · H: 12 s
 
 N043 · Thirty by eight, three point seven five.
 > 7 B: "30 ÷ 8 = 3.75 (before: 3)"
@@ -222,7 +222,7 @@ N062 · The spices lose forty per cent, so twenty-four. The coffee thirty, so tw
 
 ## Five pushes on the bar
 
-N063 · Five times press, five times answer.
+N063 · Five quick questions now.
 > 9 S: a hand on an iron bar
 
 N064 · One. The formula, please?

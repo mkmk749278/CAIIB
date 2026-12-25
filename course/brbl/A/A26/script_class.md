@@ -1,6 +1,6 @@
 # A26 · "The Red Book Upstairs: How the Banks Were Reformed" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8.5/9; r2 Gemini 1 7/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r3: 9.5 / 9.5 / 9.5 / 9.5 · Gemini 1 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A7.1 to A7.5 — Reforms: banking sector, prudential, monetary policy, financial markets, foreign exchange.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija, old Seetharam, who kept the books); see `story_A.md`. Case: Kanva Bank, Channapatna (Rajalakshmi, Imtiaz).
@@ -17,7 +17,7 @@ N001 · There's one more room upstairs, behind the water tank, and nobody goes i
 N002 · Old Seetharam wrote it. He is eighty-one, he lives behind the temple, and he likes to be fetched when somebody wants to know something. Now he sits in the best chair and puts his finger on a line. Here, he says. Here, it was bad.
 > 1 S: an old man, a red book, a finger on a line
 
-N003 · Of a hundred rupees that came in, we had to put away more than half. Interest was ordered from above, for each loan its own. And if somebody never paid, we wrote down interest for him all the same, as if he'd paid.
+N003 · Of a hundred rupees that came in, we had to put away more than half. The interest rates were ordered from above, a different one for each kind of loan. And if somebody never paid, we wrote down interest for him all the same, as if he'd paid.
 > 1 C: "1991: more than half of deposits locked in CRR + SLR · interest rates fixed from above · bad loans hidden"
 
 N004 · Then the country nearly ran out of foreign money. And after that everything was changed. Banks, loans, the interest of the RBI, the markets, and foreign exchange. These are our five stops today.
@@ -35,7 +35,7 @@ N006 · The first report came in nineteen ninety-one. Its chairman was M. Narasi
 N007 · What did it want? Let the banks breathe. Less money locked up, less interest from above. But also, count bad loans honestly, and keep capital for them.
 > 2 C: "I: CRR, SLR down · interest rates freed · capital adequacy, income recognition, provisions · disclosure"
 
-N008 · Before that, the safe paper alone, the S-L-R, was over thirty-seven of a hundred rupees. By nineteen ninety-eight it was twenty-five. The cash at the RBI, the C-R-R, fell from sixteen and a half to nine and three quarters.
+N008 · Before that, the S-L-R alone, the money that must lie in safe papers, was over thirty-seven of every hundred rupees. By nineteen ninety-eight it was twenty-five. The cash at the RBI, the C-R-R, fell from sixteen and a half to nine and three quarters.
 > 2 C: "SLR 37.4% → 25% · CRR 16.5% → 9.75% (by 1998)"
 
 N009 · And it wanted courts just for bad loans, the debt recovery tribunals. And asset reconstruction companies, that buy bad loans from the banks. And within the RBI a Board which only supervises, the Board for Financial Supervision.
@@ -104,7 +104,7 @@ N028 · Justice Srikrishna.
 
 ## Six people decide about the interest
 
-N029 · In Seetharam's time, one man decided about the RBI's interest rate, the Governor. Today there are six. The Monetary Policy Committee, in short M-P-C. A committee under Urjit Patel had proposed it in twenty fourteen.
+N029 · In Seetharam's time, one man alone decided the RBI's interest rate, the Governor. Today there are six. The Monetary Policy Committee, in short M-P-C. A committee under Urjit Patel had proposed it in twenty fourteen.
 > 4 C: "URJIT PATEL Committee, 2014 → inflation target + MONETARY POLICY COMMITTEE (MPC)"
 
 N030 · First they need an aim. Prices are to rise by four per cent a year. Two more or two less is still all right. So from two to six.
@@ -167,7 +167,7 @@ N047 · And how do banks lend to each other? Since August two thousand five, onl
 N048 · But today hardly anybody lends without security any more. They take bonds as a pledge, by repo. So the call market has shrunk to a few per cent.
 > 5 C: "Repo and TREPS (with collateral) grew → CALL market shrank (10% in 2019 → 2% in 2024)"
 
-N049 · And the stock exchanges? They once belonged to the brokers. Now they are companies, with better control and safer for the investor. Two such sentences came in one question, and both were right.
+N049 · And the stock exchanges? They once belonged to the brokers. Now they are companies, with better control and safer for the investor. Repo has grown past the call market. Stock exchanges are companies now. These two sentences came in one question, and both were right.
 > 5 C: "Stock exchanges CORPORATISED: better governance, investor protection ✓ · repo pulled volumes from call market ✓"
 
 N050 · What came in the place of the ad hoc bills?
@@ -236,7 +236,7 @@ N068 · Three. In the last three quarters, prices rose by six point four, six po
 N069 · No. The third is inside again. It must be three in a row.
 > 7 C: "✗ third quarter is within 6%"
 
-N070 · Four. An exporter has made a mistake with eighteen lakh rupees. He pays at most how much?
+N070 · Four. An exporter has broken FEMA with eighteen lakh rupees. How much penalty can he get at the most?
 > 7 C: "4. FEMA, sum ₹18 lakh → penalty max?" · H: 8 s
 
 N071 · Three times. Fifty-four lakh.
@@ -305,7 +305,7 @@ N089 · And one thing that changed at each stop?
 N090 · Two reports of Narasimham. Ninety days. Six people instead of one. No more printing for the Government. And FEMA in the place of FERA.
 > 9 M: "Narasimham I 1991: DRT, freedom, norms; II 1998: 3 tiers, strong with strong | 9% (2000), 90 days (2004), BPLR → Base → MCLR → EBLR, FSLRC Srikrishna | MPC 6, 4% ± 2, 3 quarters | WMA 1997, no primary buying 2006, CCIL, NDS-OM | LERMS 40 / 60, 1993, 1994, FEMA 2000: 3 ×"
 
-N091 · Ask somebody who worked in a bank before nineteen ninety-one how one got a loan then. There are still a few of them. And they like to tell it.
+N091 · Ask somebody who worked in a bank before nineteen ninety-one how people got a loan then. There are still a few of them. And they like to tell it.
 > 9 C: "Your task: one old banker, one story"
 
 N092 · Seetharam closes the book and keeps his hand on it. One thing I never understood, he says. The RBI, SEBI, the insurance people, the pensions. If there's a fire in all the houses at once, who talks to whom?

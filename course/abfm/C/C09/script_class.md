@@ -15,7 +15,7 @@
 N001 · In Rohini's kitchen there's a drawer, and in it lie eleven spoons. For the oil, for the salt, for tasting. Nazeer takes the biggest one, and stirs his tea with it. It works. But the tea is everywhere.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · We've got six ratios by now. Each one works somewhere. Today you'll learn which ratio fits which firm, what to do when they disagree, and then two quick non-multiple ways to value a firm, book value, and stock and debt. The exam has a funny word for that, and it asked it nine times.
+N002 · We've got six ratios by now. Each one works somewhere. Today you'll learn which ratio fits which firm, what to do when they disagree, and then two quick non-multiple ways to value a firm, book value, and stock and debt. For ratios that disagree, the exam has a funny word, and it asked it nine times.
 > 1 C: "CHOOSING THE RIGHT MULTIPLE · BLUDGEON VIEW · DUPONT · BOOK VALUE · STOCK AND DEBT"
 
 
@@ -48,7 +48,7 @@ N010 · Sales. If the lower lines are red, one climbs up, from profit to EBITDA,
 N011 · And fourth, an old soap firm, with the same good profit every year?
 > 2 C: "MATURE, steady profit → ?" · H: 5 s
 
-N012 · Price to earnings. For that it's made. EV to EBITDA works too, and one also looks at the dividend.
+N012 · Price to earnings. That's what it's made for. EV to EBITDA works too, and one also looks at the dividend.
 > 2 C: "MATURE, PROFITABLE → P/E, EV/EBITDA, dividend yield"
 
 N013 · And for a firm that's past the start and is growing fast, one takes the ratio with the speedometer. Do you still know its name?
@@ -84,16 +84,16 @@ N021 · One firm depreciates in equal parts, the other quickly at first. Which r
 N022 · EV to EBITDA.
 > 3 C: "→ EV/EBITDA"
 
-N023 · And the third rule. A steel firm costs only four times its profit. Never was it so cheap, writes the newspaper. When does it say such a thing, in the best year or in the worst?
+N023 · And the third rule. A steel firm costs only four times its profit. It was never so cheap, writes the newspaper. When does it say such a thing, in the best year or in the worst?
 > 3 C: "Cyclical firm, P/E = 4 → which year of the cycle?" · H: 7 s
 
 N024 · In the best. The profit is on the peak, and next year it falls. So one takes the profit of a normal, middling year.
 > 3 C: "CYCLICAL → NORMALISED ( mid-cycle ) EARNINGS · ✗ peak or trough"
 
 N025 · In one case, two firms stood beside one another. The first had a price-earnings of eighteen, a price to book of three point two, and twelve times EBITDA. The other one twenty-five, two point one, and ten. Is the second firm costlier, or cheaper?
-> 3 C: "X: P/E 18 · P/B 3.2 · EV/EBITDA 12 | Y: P/E 25 · P/B 2.1 · EV/EBITDA 10 → Y dearer?" · H: 9 s
+> 3 C: "X: P/E 18 · P/B 3.2 · EV/EBITDA 12 | Y: P/E 25 · P/B 2.1 · EV/EBITDA 10 → Y dearer?" · H: 14 s
 
-N026 · One can't say that. By one ratio it's costlier, by two cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax.
+N026 · You can't say that. By one ratio it's costlier, by two it's cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax.
 > 3 C: "MIXED signals → different DEBT, DEPRECIATION, TAX"
 
 N027 · And the printed answer said, a lower price to book means fewer machines. That's not right. What drives price to book?
@@ -129,7 +129,7 @@ N035 · What's bad about the club? The range is often so wide that a lorry could
 N036 · The second way. One looks for the single ratio that fits this business best, and stays with it. That's the best multiple.
 > 4 C: "BEST MULTIPLE: the ONE that fits fundamentals, statistics or sector"
 
-N037 · And the third. One knows already what one wants to hear, and then one looks for the ratio that says it. He who sells takes the highest one. He who buys?
+N037 · And the third. You know already what you want to hear, and then you look for the ratio that says it. The seller takes the highest one. And the buyer?
 > 4 C: "He who sells: the highest · he who buys: ?" · H: 4 s
 
 N038 · The lowest. That's the cynical view. Nazeer looks out of the window.
@@ -162,7 +162,7 @@ N045 · Now a firm next door. Margin four per cent, turnover one and a half, and
 N046 · No. Less than a third of the money is its own, the rest is debt. Akash writes that down twice.
 > 5 C: "High EQUITY MULTIPLIER = return built on DEBT"
 
-N047 · There's a long version too, with five parts. It takes only the margin apart further. What's left after tax? What's left after interest? And what does the business itself bring?
+N047 · There's a long version too, with five parts. It only splits the margin into smaller pieces. What's left after tax? What's left after interest? And what does the business itself bring?
 > 5 C: "5-STEP: TAX BURDEN ( net profit ÷ profit before tax ) × INTEREST BURDEN ( profit before tax ÷ EBIT ) × EBIT MARGIN × turnover × multiplier"
 
 N048 · An example. Multiply the three together: after tax, three quarters are left; after interest, eight tenths; and the operating margin is ten per cent. What net margin does that make?
@@ -192,7 +192,7 @@ N054 · The book value per share. The preference shareholders are inside the equ
 N055 · Twenty rupees.
 > 6 B: "BOOK VALUE PER SHARE = ( EQUITY − PREFERENCE CAPITAL ) ÷ SHARES = ₹20"
 
-N056 · And whoever is still more careful also takes off what one can't touch. Goodwill and other intangibles, eight crore here. What's that per share?
+N056 · And if you want to be even more careful, you also take off what you can't touch. Goodwill and other intangibles, eight crore here. What's that per share?
 > 6 C: "( 80 − 8 ) ÷ 4 = ?" · H: 7 s
 
 N057 · Eighteen. The tangible book value.

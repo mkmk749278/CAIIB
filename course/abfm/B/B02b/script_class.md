@@ -1,6 +1,6 @@
 # B02b · "A Little from Each: Debentures" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9; r2 Gemini 3 9/9/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9 · Gemini 1 r4: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: B1.5 — Sources of finance: debentures; cost of debentures; bond price.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Jogimatti Cables, Chitradurga (Roopa, Fayaz).
@@ -65,7 +65,7 @@ N015 · If there is a security, it must be large enough for the principal and th
 N016 · Ten and thirty here, twenty and thirty for preference shares. Write that down side by side.
 > 3 C: "Secured debentures 10 / 30 years · preference shares 20 / 30 years"
 
-N017 · And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve. Today a listed company, a bank, or a registered finance company needn't. Other companies still set aside ten per cent.
+N017 · And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve. Today a listed company, a bank, or a registered finance company doesn't need one. Other companies still set aside ten per cent.
 > 3 C: "DEBENTURE REDEMPTION RESERVE (DRR): listed companies, banks, NBFCs: 0% · unlisted companies: 10% of outstanding debentures"
 
 N018 · More than how many people make a trustee a must? And how long may a normal secured debenture run?
@@ -77,7 +77,7 @@ N019 · Five hundred. Ten years.
 
 ## A family with many cousins
 
-N020 · There are many kinds, but you always ask only one question. Is your name recorded somewhere? If it does, in a book of the company, it is registered. If not, it belongs to whoever has it in his hand. Bearer.
+N020 · There are many kinds, but you always ask only one question. Is your name recorded somewhere? If it is, in the company's register, then it is a registered debenture. If not, it belongs to whoever has it in his hand. Bearer.
 > 4 C: "REGISTERED: in the company's register, transfer deed · BEARER: by mere delivery"
 
 N021 · Can it become a share? Then it is convertible, fully or partly. For this, the shareholders must agree by special resolution.
@@ -104,13 +104,13 @@ N027 · The company.
 
 ## What do they cost?
 
-N028 · Back to Shailaja's pumps. What does such a debenture really cost her? Dattatreya reckons, one piece for a thousand rupees, ten per cent interest. That's one hundred rupees a year.
+N028 · Back to Shailaja's pumps. What does such a debenture really cost her? Dattatreya works it out, one piece for a thousand rupees, ten per cent interest. That's one hundred rupees a year.
 > 5 C: "Par ₹1,000 · coupon 10% = ₹100 a year"
 
 N029 · But the interest saves tax. At twenty-five per cent, she really pays only seventy-five.
 > 5 B: "After tax: 100 × (1 − 0.25) = ₹75"
 
-N030 · Nine hundred and sixty rupees arrive, a thousand go back after eight years. Forty rupees lost, spread over eight years, that's five a year. So eighty.
+N030 · Nine hundred and sixty rupees come in today, and a thousand go back after eight years. Forty rupees lost, spread over eight years, that's five a year. So eighty.
 > 5 B: "(1,000 − 960) ÷ 8 = ₹5 · 75 + 5 = ₹80 a year"
 
 N031 · And on average she had nine hundred and eighty. Eighty by nine hundred and eighty. Eight point two per cent.
@@ -140,14 +140,14 @@ N037 · One paper pays a hundred rupees a year, for five years. But today the pe
 N038 · A hundred times three point six zero five, three hundred and sixty. Plus a thousand times zero point five six seven, five hundred and sixty-seven. So nine hundred and twenty-seven.
 > 6 B: "360.50 + 567.00 = ₹927.50"
 
-N039 · Less than a thousand. Is that plausible? Yes. The paper pays only ten, but the world wants twelve. So nobody gives the full price.
+N039 · Less than a thousand. Does it make sense? Yes. The paper pays only ten, but the market wants twelve. So nobody gives the full price.
 > 6 C: "Coupon BELOW required yield → price BELOW par (discount)"
 
 N040 · And the other way round, it is the same. If the paper pays more than the world wants, it costs more than a thousand. And if both are equal, exactly a thousand.
 > 6 C: "Coupon ABOVE yield → PREMIUM · equal → PAR"
 
 N041 · Now you. A debenture of one thousand pays eighty rupees a year, for three years. People want ten per cent. The factors are two point four eight seven, and zero point seven five one. What is it worth today?
-> 6 C: "Coupon ₹80 · 3 years · 10% · factors 2.487 and 0.751 → price?" · H: 28 s
+> 6 C: "Coupon ₹80 · 3 years · 10% · factors 2.487 and 0.751 → price?" · H: 32 s
 
 N042 · One hundred and ninety-nine, plus seven hundred and fifty-one. Nine hundred and fifty rupees.
 > 6 B: "80 × 2.487 = 198.96 · 1,000 × 0.751 = 751 · ₹949.96"
@@ -158,7 +158,7 @@ N043 · Check it with the rule. Eight is less than ten, so it must be less than 
 N044 · And if it pays twice a year, as with the father's stamps? Then take half the coupon, half the rate, and twice as many periods.
 > 6 C: "HALF-YEARLY: coupon ÷ 2 · rate ÷ 2 · periods × 2"
 
-N045 · And one trap more. The coupon is always reckoned from the thousand printed on it, never from today's price.
+N045 · And one trap more. The coupon is always counted on the thousand printed on it, never on today's price.
 > 6 C: "Coupon = rate × PAR value · ✗ × market price"
 
 
@@ -189,7 +189,7 @@ N053 · No votes for debentures. And the call belongs to the company.
 > 7 C: "✗ s. 71(2) · ✗ call = issuer"
 
 N054 · Question four. How much must be kept in the redemption reserve?
-> 7 C: "4. Unlisted: DRR on ₹20 crore?" · H: 8 s
+> 7 C: "4. Unlisted: DRR on ₹20 crore?" · H: 10 s
 
 N055 · Ten per cent. Two crore.
 > 7 B: "10% × ₹20 crore = ₹2 crore"
@@ -230,7 +230,7 @@ N065 · Four. A paper which pays no interest at all?
 N066 · A zero-coupon bond.
 > 8 C: "ZERO-COUPON"
 
-N067 · Five. A bearer debenture. How does it change its owner?
+N067 · Five. A bearer debenture. How does it go to a new owner?
 > 8 C: "Q5. Bearer: transfer by?" · H: 5 s
 
 N068 · By simply handing it over.

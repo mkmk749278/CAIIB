@@ -1,6 +1,6 @@
 # C10 · "The Name on the Carton" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/8.5/9/9; r2 Gemini 4 8/9/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r1: 8 / 8.5 / 9 / 9 · Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 5 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C4.1, C4.2, C4.3 — Special cases of valuation: intangibles and brand, human resources, real estate and REITs.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -75,10 +75,10 @@ N018 · And the third is the one with the sum. Imagine the name didn't belong to
 N019 · Sales fifty crore, four per cent. How much does she save a year?
 > 3 C: "50 × 4% = ?" · H: 5 s
 
-N020 · Two crore. But then the State gets its quarter. How much is left?
+N020 · Two crore. But then a quarter goes in tax. How much is left?
 > 3 C: "2 × 0.75 = ?" · H: 5 s
 
-N021 · One and a half crore. Now comes the old way. This money grows by two per cent for ever, and one wants twelve. The name's worth how much?
+N021 · One and a half crore. Now comes the old way. This money grows by two per cent for ever, and you want twelve. The name's worth how much?
 > 3 C: "1.50 ÷ ( 0.12 − 0.02 ) = ? ( next year's saving 1.50 )" · H: 8 s
 
 N022 · Fifteen crore. For a bus ticket.
@@ -147,7 +147,7 @@ N040 · Shares promised to the staff count too, the ESOP. No money leaves the fi
 N041 · They do. Somebody will get a piece of the cake. So take their value off before you divide by the shares.
 > 5 C: "✗ deduct OPTION VALUE from equity, then ÷ shares"
 
-N042 · And Karim's ten lakh, does one add them to the sixty crore?
+N042 · And Karim's ten lakh, do you add them to the sixty crore?
 > 5 C: "DCF + human resource value?" · H: 4 s
 
 N043 · No. The same as with the name. His ears are already in the good nuts.
@@ -177,7 +177,7 @@ N049 · Seventy-six, less sixteen, sixty lakh. The net operating income, N-O-I.
 N050 · And the interest on the loan for the house, does that come off as well?
 > 6 C: "Subtract loan INTEREST, depreciation?" · H: 5 s
 
-N051 · No. The house is worth the same, no matter how one pays for it. Depreciation doesn't come off either.
+N051 · No. The house is worth the same, no matter how you pay for it. Depreciation doesn't come off either.
 > 6 C: "✗ NOI is BEFORE interest, depreciation and income tax"
 
 N052 · And you divide this income by the return that such properties usually bring. The capitalisation rate, short, cap rate. Here, eight per cent. So what's the building worth?
@@ -210,7 +210,7 @@ N059 · Nobody can afford a shopping mall alone. But one can buy a unit of a tru
 N060 · Real Estate Investment Trust.
 > 7 C: "REAL ESTATE INVESTMENT TRUST"
 
-N061 · From the profit, depreciation goes off each year, although the house isn't getting any worse. Would you take price to earnings there?
+N061 · Depreciation is taken off the profit each year, although the house isn't losing any value. Would you take price to earnings there?
 > 7 C: "REIT → P/E?" · H: 6 s
 
 N062 · No. The depreciation spoils it. You add depreciation back, and subtract the profit from properties sold. This is called funds from operations, F-F-O.

@@ -1,6 +1,6 @@
 # A25b · "Ten Rupees of Every Hundred: Lending to a Finance Company, and Together With It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/8.5/9/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 8.5 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A6.10, A6.11 — Bank finance to NBFCs; co-lending between banks and NBFCs; priority sector targets (needed for it).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); Simha Finance and its owner Narasimha; see `story_A.md`. Case: Makalidurga Bank, Doddaballapur (Hamida, Prasanna).
@@ -26,10 +26,10 @@ N003 · If a finance company is registered with the RBI, we may lend to it, as m
 N004 · But there is a list of things for which we never lend to it. And it has one thought behind it. Our money is not to go to the stock market by a side door.
 > 2 C: "NOT ELIGIBLE for bank finance to NBFCs:"
 
-N005 · No loan, if the company uses it to lend people money for an I-P-O. No loan, if it buys shares with it for itself.
+N005 · No loan, if the company uses it to lend people money for an I-P-O. No loan, if the company buys shares for itself with it.
 > 2 C: "✗ lending to others for an IPO · ✗ buying shares"
 
-N006 · No bridge loan, so money that only fills the gap until fresh capital comes in. And no loan which it passes on without security to another company.
+N006 · No bridge loan, so money that only fills the gap until fresh capital comes in. And no loan which it passes on to another company without any security.
 > 2 C: "✗ BRIDGE LOANS · ✗ unsecured loans or INTER-CORPORATE DEPOSITS to any company"
 
 N007 · And if it offers us shares or debentures as security, we don't take them.
@@ -38,7 +38,7 @@ N007 · And if it offers us shares or debentures as security, we don't take them
 N008 · And bills? If the company has bought bills and wants to sell them on to us, that is a no, too. But here sits the one exception, and the exam went straight for it. Bills from the sale of trucks, three-wheelers and two-wheelers.
 > 2 C: "✗ rediscounting bills of the NBFC · ✓ EXCEPT bills from sale of COMMERCIAL VEHICLES, two- and three-wheelers"
 
-N009 · Four things. An unsecured deposit in another company. Loans to buy an I-P-O. Bridge finance. Bills from selling trucks. Which one may the bank finance?
+N009 · Four things. An unsecured deposit in another company. Loans to apply for shares in an I-P-O. Bridge finance. Bills from selling trucks. Which one may the bank finance?
 > 2 C: "Unsecured inter-corporate deposit · IPO loans · bridge finance · truck bills → which is ELIGIBLE?" · H: 8 s
 
 N010 · The bills from selling trucks.
@@ -101,14 +101,14 @@ N027 · Now you, and take your time. The bank gives seventy per cent of the loan
 N028 · Seven, plus four point eight. Eleven point eight per cent.
 > 3 B: "70% × 10 = 7.00 · 30% × 16 = 4.80 · 11.80%"
 
-N029 · Fourth, the guarantee. Narasimha says, if loans go bad, I'll pay you. How much may he promise? At most five per cent of the loans which are out. More would mean that he carries all the risk, and we only play bank.
+N029 · Fourth, the guarantee. Narasimha says, if loans go bad, I'll pay you. How much may he promise? At most five per cent of the loans which are still to be paid back. More would mean that he carries all the risk, and we only play bank.
 > 3 C: "4. DEFAULT LOSS GUARANTEE (DLG) by the originator: max 5% of loans outstanding"
 
 N030 · And fifth, if the farmer stops paying, the loan is bad in both books. Not good here and bad there. The one who sees it first tells the other by the end of the next working day.
 > 3 C: "5. SAME CLASSIFICATION (SMA / NPA) at both, borrower by borrower · shared by end of NEXT WORKING DAY"
 
 N031 · Let us collect the numbers. What does each one keep at least? In how many days must it be in the books? And how high is the guarantee, at most?
-> 3 C: "Each keeps? · days? · guarantee?" · H: 9 s
+> 3 C: "Each keeps? · days? · guarantee?" · H: 13 s
 
 N032 · Ten per cent. Fifteen days. Five per cent.
 > 3 C: "10% · 15 days · 5%"
@@ -128,7 +128,7 @@ N035 · Anasuya hasn't said anything for a while. She's thinking of a sheet that
 N036 · Eight fields count. Farms, small firms, and exports. Education, and housing. Then social infrastructure, renewable energy. And the eighth is simply called Others.
 > 4 C: "PRIORITY SECTOR, 8 categories: agriculture · MSME · export credit · education · housing · social infrastructure · renewable energy · others"
 
-N037 · A bank like ours must lend forty per cent there. Of what? Of its adjusted net bank credit, that's roughly all its loans of last year. Or of its off-balance-sheet exposures, if they are higher.
+N037 · A bank like ours must give forty per cent of its loans to these people. Of what? Of its adjusted net bank credit, that's roughly all its loans of last year. Or of its off-balance-sheet exposures, if they are higher.
 > 4 C: "DOMESTIC BANK: 40% of ANBC (adjusted net bank credit) or CEOBE, whichever is HIGHER"
 
 N038 · And inside the forty there are smaller targets. Slowly, one by one. Farming, eighteen per cent. Ten of these eighteen must go to small and marginal farmers. Micro firms, seven and a half per cent. And weaker sections, twelve.
@@ -137,7 +137,7 @@ N038 · And inside the forty there are smaller targets. Slowly, one by one. Farm
 N039 · That was us. Now the rural banks, the R-R-Bs. For them it is much more, seventy-five per cent. And there the weaker sections get fifteen.
 > 4 C: "RRB: 75% · weaker sections 15%"
 
-N040 · Small finance banks and urban cooperative banks must reach sixty per cent. And a foreign bank with fewer than twenty branches has forty, like us, but it may do most of it with exports.
+N040 · Small finance banks and urban cooperative banks must reach sixty per cent. And a foreign bank with fewer than twenty branches has forty per cent too, like us, but it may fill most of it with loans for exports.
 > 4 C: "SFB: 60% (before 75%) · UCB: 60% · foreign bank below 20 branches: 40% (up to 32% export credit)"
 
 N041 · Our loans count as five thousand crore. How much must go to the priority sector, and how much of the five thousand to farming?
