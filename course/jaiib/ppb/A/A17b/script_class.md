@@ -66,7 +66,7 @@ N013 · Coming in. Our man fetches the cash and the cheques from the shops, in B
 
 > 1 C: "COLLECTION: doorstep pick-up of cash and cheques"
 
-N014 · Every shop gets its own account number, one that exists only on paper. When somebody pays into number seventeen, she knows at once, that was Bidar.
+N014 · Every shop gets its own virtual account number, one that exists only on paper. When somebody pays into number seventeen, she knows at once, that was Bidar.
 
 > 1 C: "Virtual account number (VAN) for each payer → who paid is clear at once"
 
@@ -94,7 +94,7 @@ N020 · And there is a second way, in which not one rupee moves. Her daughter's 
 
 > 1 C: "NOTIONAL pooling: balances only set off for INTEREST · no money moves"
 
-N021 · So in the first way the money travels. In the second way only the calculation travels.
+N021 · So in the first way, called physical pooling or sweeping, the money travels. In the second way, called notional pooling, only the calculation travels.
 
 > 1 C: "Physical: funds move · notional: funds stay"
 
@@ -136,7 +136,7 @@ N030 · Which one does not belong in the basket? Fetching cash from shops. Payin
 
 > 1 C: "Cash pick-up · salary payment · underwriting a share issue → not CMS?" · H: 6 s
 
-N031 · The shares. That is merchant banking, another counter.
+N031 · The shares. Underwriting them is merchant banking, another counter.
 
 > 1 C: "Underwriting = merchant banking"
 
@@ -216,7 +216,7 @@ N049 · NACH.
 
 > 1 C: "NACH credit"
 
-N050 · Question four. The director asks, we shall have much more money lying idle then. Is that an advantage?
+N050 · Question four. The director asks, we will have much more money lying idle then. Is that an advantage?
 
 > 1 C: "Q4. More idle cash = goal?" · H: 6 s
 

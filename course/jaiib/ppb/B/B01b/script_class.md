@@ -194,7 +194,7 @@ N044 · In the second one he keeps it for nearly its whole life, cannot stop, an
 
 > 1 C: "FINANCE LEASE: long, NON-cancellable · user bears the risks"
 
-N045 · And how does the cousin write it into his books? As a cost, like rent. Not as a machine of his own, and not as a loan.
+N045 · And how does the cousin write it into his books? As an expense, like rent. Not as a machine of his own, and not as a loan.
 
 > 1 C: "LESSEE's books (traditional): rentals = REVENUE EXPENSE in Profit & Loss"
 

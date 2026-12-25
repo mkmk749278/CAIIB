@@ -1,6 +1,6 @@
 # A07 · "Deposits: The Shelf at the Counter" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A07 (Step 1 of the plan and the savings-account list of A5.3)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8.5 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.1 (BSBD, savings rules, deposit products, bulk deposits, CDs, IBA caution list), A5.3 (who may have a savings account, advertisements, gifts).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Subbarao (retired officer, 62), Ramesh (municipal corporation), Pushpa (student), Shailaja (flour mill), Keshav (cotton mill). Case: Vaigai Commercial Bank, Madurai: Karthik, Selvi, Murugan, Ganesan.
@@ -60,7 +60,7 @@ N012 · Then you take the Basic Savings Bank Deposit account, says Gowri, the B-
 
 > 1 C: "BSBD account: zero balance allowed · no cap on balance or credits"
 
-N013 · How often may I take money out? At least four times a month without any charge. It does not matter if you draw at the machine, or send money by a transfer at the counter.
+N013 · How often may I take money out? At least four times a month without any charge. It does not matter if you withdraw at the ATM, or send money by a transfer at the counter.
 
 > 1 C: "BSBD: at least 4 free withdrawals a month (ATM and transfers included)"
 
@@ -72,7 +72,7 @@ N015 · Since first April twenty twenty-six she gets more, and all of it free. A
 
 > 1 C: "From 1 Apr 2026, free: passbook · internet + mobile banking · 25 cheque leaves a year"
 
-N016 · So good an account, says Pushpa, I will open one in every bank. That is the one thing you may not do. One person, one such account, in all banks together.
+N016 · Such a good account, says Pushpa, I will open one in every bank. That is the one thing you may not do. One person, one such account, in all banks together.
 
 > 1 C: "Only ONE BSBD account per person, across ALL banks"
 
@@ -146,7 +146,7 @@ N033 · The flexi deposit for the shop, and the bullet deposit for the big sum.
 
 > 1 C: "Flexi · Bullet (reinvestment)"
 
-N034 · Shailaja also wants a loan for a new machine, and she has brought the name of a man who will value it. Thimmaiah looks into his computer first. The Indian Banks' Association, I-B-A, keeps a list of people who have cheated banks.
+N034 · Shailaja has one more paper with her. It is not about a deposit, but it is on every counter, and the exam has asked for it. She wants a loan for a machine, and she brings the name of a man who will value it. Thimmaiah looks into his computer first. The Indian Banks' Association, I-B-A, keeps a list of people who have cheated banks.
 
 > 1 C: "IBA Caution List"
 
@@ -222,7 +222,7 @@ N051 · No, and they may not have it either. A deposit is not a lottery ticket. 
 
 > 1 C: "No lotteries, prizes, free trips · small gift up to Rs 250"
 
-N052 · And look at this line, says Gowri. Your money grows by nine per cent a year. In small letters it says: compounded over ten years. If a bank shows that figure, it must show the simple rate per year beside it. Otherwise it is not honest.
+N052 · And look at this line, says Gowri. Your money grows by nine per cent a year. In small letters it says: compounded over ten years. The true rate may be only six and a half. The rest is interest on interest, spread over all the years. So a bank that shows the big figure must show the simple rate per year beside it.
 
 > 1 C: "Advertisement: compounded yield only WITH the simple annual rate"
 
@@ -230,9 +230,9 @@ N053 · Can I bring you my deposit from that other bank, asks Keshav, and take a
 
 > 1 C: "Loan against own bank's deposit: yes · against another bank's deposit: NO"
 
-N054 · One question he asks last, and very quietly. And if a bank goes down? Then the deposit insurance pays. Its name is D-I-C-G-C. When an insured bank is closed, it must pay every depositor up to the insured amount. And our passbook must tell you that this cover exists.
+N054 · One question he asks last, and very quietly. And if a bank goes down? Then the deposit insurance pays. Its name is D-I-C-G-C. When an insured bank is closed, it pays every depositor up to five lakh rupees, interest included. And our passbook must tell you that this cover exists.
 
-> 1 C: "Insured bank wound up → DICGC pays each depositor the insured amount · passbook shows cover details"
+> 1 C: "Insured bank wound up → DICGC pays each depositor up to Rs 5 LAKH (principal + interest) · passbook shows cover details"
 
 N055 · And a last case is on Gowri's table. A bank in a village nearby has handed its branch over to us. An old man there has a deposit at a good rate, and he is afraid. Will you cut it now?
 
@@ -328,11 +328,11 @@ N076 · Now put the pen away. Four things from the first half. One. Which four m
 
 > 1 C: "Memory 1: who may not have a savings account?" · H: 12 s
 
-N077 · Government departments, municipal bodies, political parties, and trading concerns. Second. A customer asks for a B-S-B-D in place of his ordinary account. How many days has the bank?
+N077 · Government departments, municipal bodies, political parties, and trading concerns. Second. A customer asks for a B-S-B-D in place of his ordinary account. How many days does the bank have?
 
 > 1 C: "Govt · municipal · parties · traders · Memory 2: conversion to BSBD in how many days?" · H: 5 s
 
-N078 · Seven. Third. How long before must a bank warn you about a new minimum balance?
+N078 · Seven. Third. How much advance notice must a bank give you before setting a new minimum balance?
 
 > 1 C: "7 days · Memory 3: notice for a new minimum balance?" · H: 5 s
 
@@ -344,11 +344,11 @@ N080 · It is put back into the deposit, at the same rate, and paid on the last 
 
 > 1 C: "Reinvested, paid at maturity"
 
-N081 · If you explain it at home, begin with the people. Pushpa has no money, and she gets the account that may stand at zero. Shailaja has money for four days, and she gets the flexi deposit. Keshav has much money, and there you first ask which bank it is.
+N081 · If you explain it at home, begin with the people. Pushpa has no money, and she gets the account that may stand at zero. Shailaja has money for four days, and she gets the flexi deposit. Keshav has a large sum of money, and there you first ask which bank it is.
 
 > 1 M: centre "A07: the shelf of deposits" · "Savings account: people, HUF Karta, SHG, societies, Section 8, DWCRA, bank-financed PACS · NOT Govt depts, municipal bodies, parties, traders" · "BSBD: zero balance · 4 free withdrawals (digital not counted) · 25 cheque leaves · one across all banks · convert in 7 days · ≠ Small Account Rs 10,000" · "Deposits: flexi = SB/CA + FD · bullet = interest reinvested · notice 1 banking day · FDR not negotiable · duplicate: bond by all" · "Bulk: SCB, SFB Rs 3 cr (old 2) · RRB, LAB Rs 1 cr · Tier 3-4 Scheduled UCB Rs 1 cr · other co-op Rs 15 lakh · rates 10:00 AM" · "CD: demat, Rs 5 lakh, 7 days-1 year; AIFI 1-3 years; no LAB; no loan" · "No lottery · gift ≤ Rs 250 · simple rate shown · no loan on other bank's FD · DICGC · takeover: terms stay"
 
-N082 · One thing for the way home. Subbarao's deposit is five lakh, and it will be ready on a Sunday, when the bank is closed. He comes on Monday. Does he get interest for that one day? And if yes, the high rate of his deposit, or the small one of the savings account?
+N082 · One thing for the way home. Subbarao's deposit is five lakh, and it will mature on a Sunday, when the bank is closed. He comes on Monday. Does he get interest for that one day? And if yes, the high rate of his deposit, or the small one of the savings account?
 
 > 1 C: "Homework: FD matures on Sunday, paid on Monday · which rate for the extra day?"
 

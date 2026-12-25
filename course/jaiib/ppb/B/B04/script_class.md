@@ -32,7 +32,7 @@ N005 · In the spread there are our work and our profit. And there is the risk t
 
 > 1 C: "SPREAD = operating / business mark-up + CREDIT RISK PREMIUM"
 
-N006 · The mill has the best mark in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour, it is the risk.
+N006 · The mill has the best credit rating in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour, it is the risk.
 
 > 1 C: "Better credit rating → smaller risk premium"
 
@@ -240,7 +240,7 @@ N054 · No. It stays alone.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. How many parts has the M-C-L-R?
+N055 · Five from the paper. One. How many parts does the M-C-L-R have?
 
 > 1 C: "1. MCLR: components?" · H: 4 s
 

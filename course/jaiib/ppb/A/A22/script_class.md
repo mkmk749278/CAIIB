@@ -28,7 +28,7 @@ N004 · There was one before it, from nineteen eighty-six. A good law, but nobod
 
 > 1 C: "Replaced the Consumer Protection Act, 1986"
 
-N005 · The new one is Act number thirty-five of twenty nineteen. The President signed it on the ninth of August that year, and most of it works since July twenty twenty.
+N005 · The new one is Act number thirty-five of twenty nineteen. The President signed it on the ninth of August that year, and most of it has been in force since July twenty twenty.
 
 > 1 C: "Act No. 35 of 2019 · assent 9 Aug 2019 · in force from July 2020"
 
@@ -44,7 +44,7 @@ N008 · They signed papers with cruel small print: now such a contract can be th
 
 > 1 C: "UNFAIR CONTRACTS · E-FILING"
 
-N009 · And who wants no quarrel can sit down with a third person and settle it. That is mediation.
+N009 · And anyone who wants to avoid a long fight can sit down with a third person and settle it. That is mediation.
 
 > 1 C: "MEDIATION"
 
@@ -78,11 +78,11 @@ N016 · Paid already, half paid, or only promised. All of it counts.
 
 > 1 C: "Paid · promised · part-paid · deferred"
 
-N017 · Not a consumer is he who buys to sell it on. The seller of the machine was not one, when he bought fifty of them.
+N017 · Someone who buys goods to sell them again is not a consumer. The seller of the machine was not one, when he bought fifty of them.
 
 > 1 C: "NOT: for RESALE"
 
-N018 · And not he who buys it for a business. A factory with forty machines is none.
+N018 · Nor is someone who buys goods for a commercial business. A factory with forty machines is not a consumer.
 
 > 1 C: "NOT: for a COMMERCIAL PURPOSE"
 
@@ -90,7 +90,7 @@ N019 · Then I am lost, says Bhaskara. I sew for money. Wait. What do you think,
 
 > 1 C: "Tailor buys one machine to earn his living → consumer?" · H: 7 s
 
-N020 · He is. He sits at the machine himself and lives from it. The law has kept a little door open for such people.
+N020 · He is. He sits at the machine himself. The law calls it earning a livelihood by self-employment. The law has kept a little door open for such people.
 
 > 1 C: "YES · exclusively for LIVELIHOOD by SELF-EMPLOYMENT"
 
@@ -204,7 +204,7 @@ N046 · Then he looks at the label, and there must be the truth on it. The right
 
 > 1 C: "2. To be INFORMED: quality, quantity, purity, price"
 
-N047 · He goes to the next shop and compares. The right to choose, at prices of competition.
+N047 · He goes to the next shop and compares. The right to choose, at competitive prices.
 
 > 1 C: "3. To CHOOSE: variety at competitive prices"
 
@@ -246,7 +246,7 @@ N056 · Noor bought a taxi, and he drives it himself. It is his only income. The
 
 > 1 C: "Q2. One taxi, driven by the owner → consumer?" · H: 6 s
 
-N057 · Yes. He lives from his own hands.
+N057 · Yes. He earns his livelihood by self-employment.
 
 > 1 C: "YES · livelihood by self-employment"
 

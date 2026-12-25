@@ -11,9 +11,23 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B04 The price of a loan | interest | | B04b Exposure limits, capital · B04c Terms, monitoring, closure (split again 25 Dec) | the rest of B04 |
 | B05 Recovery agents, fair practices, manual | agents, code | | B05b Education and home loan (split 25 Dec) | loan products |
 | B06 Securities: kinds, land, goods, vehicles | what the bank holds | | B06b Documents of title, book debts, supply bills (split 25 Dec) | papers |
-| B09 Pledge, hypothecation, lien, set-off | 1-2 | | B09b Mortgage and registering the charge | 3-4 of B09 |
-| B12 Early signs, restructuring, wilful defaulters | 1-3 | | B12b DRT, SARFAESI, ARCs | 4-7 of B12 |
-| B15 The surety: rights and discharge | 1-4 | | B15b Bank guarantees and deferred payment | 5-8 of B15 |
+| B07 Life policies, term deposits, gold | three loans | | B07b Shares, bonds, IPO, ESOP (split 25 Dec) | market securities |
+| B08 Contract, agency, bailment | three contracts | | B08b Loan papers (split 25 Dec) | documents, stamp, two clocks |
+| B09 Pledge, hypothecation | | | B09b Lien, set-off, appropriation, assignment | |
+| B09c The six mortgages | | | B09d Registering the charge: CERSAI, RoC (split in four, 25 Dec) | |
+| B10 When a loan becomes an NPA | | | B10b Classes, income, gross and net (split 25 Dec) | |
+| B11 Provisions: rates and sums | | | B11b Cover, faster provisions, PCR, write-off (split 25 Dec; CRILC, automated system, CRR/SLR recall 0650-0653 2085-2087 go to B12) | |
+| B12 Early signs, CRILC, wilful defaulters, PCA | | | B12b Restructuring, sale, ARCs | |
+| B12c DRT and SARFAESI (split in three, 25 Dec) | | | | |
+| B13 Insolvency Code | | | B13b Lok Adalat, limitation (split 25 Dec) | |
+| B14 Indemnity | | | B14b Guarantee (split 25 Dec) | |
+| B15 The surety: rights and discharge | written 25 Dec | | B15b Bank guarantees, DPG, co-acceptance | written 25 Dec |
+| B16 Letters of credit: idea, parties, limit | | | B16b Kinds | |
+| B16c Documents (split in three, 25 Dec) | | | | |
+| B17 Kinds of bills | | | B17b Bill finance (split 25 Dec) | |
+| B18 Credit cards | | | B18b Loans for people (split 25 Dec) | |
+| B19 Priority sector: targets (also CRR, SLR for 2085) | | | B19b ANBC, shortfall (split 25 Dec) | |
+| B20 Categories and limits | | | B20b PSLC, co-lending, on-lending (split 25 Dec) | |
 | B21 Farm loans and KCC | 1-4 | | B21b Crop insurance and the other farm schemes | 5-7 of B21 |
 | B22 NBFCs: kinds and rules | 1-4 | | B22b MFIs and co-lending | 5-8 of B22 |
 | B24 TReDS and credit guarantee | 1-4 | | B24b MUDRA, KVIC, PMEGP | 5-7 of B24 |

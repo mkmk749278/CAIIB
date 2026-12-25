@@ -108,7 +108,7 @@ N023 · And if he puts a bottle of acid into the box, and it eats the chain? Tha
 
 > 1 C: "NOT: SOLE fault or negligence of the customer"
 
-N024 · Can he buy an insurance for the chain here at the counter? No. We may not sell him one, because then we would have to know what is inside.
+N024 · Can he buy insurance for the chain here at the counter? No. We may not sell him one, because then we would have to know what is inside.
 
 > 1 C: "Bank must NOT offer insurance of locker contents"
 
@@ -312,6 +312,6 @@ N071 · Now to the friend with the shares. Take my sixty lakh, he says, and make
 
 > 1 C: "Homework: 'Take my Rs 60 lakh and promise me 10 %' · may a bank do that?"
 
-N072 · Maruthi puts the chain into the box. Sushila takes it out again and hangs it around her neck. For the box, she says, we shall find something else.
+N072 · Maruthi puts the chain into the box. Sushila takes it out again and hangs it around her neck. For the box, she says, we will find something else.
 
 > 1 C: "Next: other people's shares"

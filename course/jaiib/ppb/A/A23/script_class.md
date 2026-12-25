@@ -170,7 +170,7 @@ N038 · Who can hear something against the policeman from last time, the C-C-P-A
 
 > 1 C: "Appeal against CCPA orders → NATIONAL COMMISSION, 30 days"
 
-N039 · And the State Commission does three things. It takes its own big cases. It hears appeals from the district. And it can call for a file if the district did something against the law.
+N039 · And the State Commission does three things. It takes its own big cases. It hears appeals from the district. And it can call for a file if the district did something against the law. That is called revision.
 
 > 1 C: "STATE COMMISSION: original · appellate · REVISIONAL"
 

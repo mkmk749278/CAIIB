@@ -1,6 +1,6 @@
 # A16b · "The Cheque That Stays at Home: CTS" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A16 (cheque truncation, continuous clearing, CTS-2010 standard)
+- Status: **c3 LOCKED (25 Dec 2026)** · 45 of 45 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.1 (clearing, MICR), A14.1, A14.2 (Cheque Truncation System).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Jayamma, Yashodha (tailor). Case: Akkamahadevi Commercial Bank, Vijayapura: Mehboob, Sangeeta, Irappa.
@@ -44,7 +44,7 @@ N008 · The exam offers you the back in grey, or something in colour. No. Grey o
 
 > 1 C: "Rear: black & white only"
 
-N009 · And it read a line of strange fat numbers at the bottom. They are printed with a magnetic ink. The code in it has nine digits.
+N009 · And it read a line of strange fat numbers at the bottom. They are printed with a magnetic ink, and they are called the MICR code. It has nine digits.
 
 > 1 C: "MICR code: 9 DIGITS, magnetic ink"
 
@@ -82,11 +82,11 @@ N017 · Hold a cheque leaf against the window, and look. In the paper you see a 
 
 > 1 C: "Watermark 'CTS-INDIA' · paper quality"
 
-N018 · Under a violet lamp the sign of the bank shines, which you cannot see otherwise. And when a copy machine copies the leaf, the word void appears by itself.
+N018 · Under an ultraviolet lamp the sign of the bank shines, which you cannot see otherwise. And when a copy machine copies the leaf, the word void appears by itself.
 
 > 1 C: "Bank's logo in invisible UV ink · VOID pantograph"
 
-N019 · And the fields all stand at the same place, on every cheque of every bank. So the machine knows where to look.
+N019 · And every field is at the same place, on every cheque of every bank. So the machine knows where to look.
 
 > 1 C: "Standard positions of the fields"
 
@@ -116,7 +116,7 @@ N025 · Earlier India had three big clearing rooms for it, called grids: Delhi, 
 
 > 1 C: "Old: 3 grids (Delhi, Mumbai, Chennai) · since Oct 2023: one National Grid"
 
-N026 · A small bank need not have a line of its own to it. It gives its pictures to a bigger one, its sponsor.
+N026 · All commercial banks can take part, and Regional Rural Banks and co-operative banks too. A small bank need not have a line of its own to it. It gives its pictures to a bigger one, its sponsor.
 
 > 1 C: "Sub-members: through a direct member (sponsor) bank"
 
@@ -186,7 +186,7 @@ N042 · And who pays against the picture? The bank in Chennai pays when it has s
 
 > 1 C: "Paying bank pays on the IMAGE + MICR data"
 
-N043 · Do you remember Positive Pay from the high chair? Here you see what it is good for. The customer has said before what is written on his cheque. The picture must say the same.
+N043 · Do you remember Positive Pay from the paying bank class? Here you see what it is good for. The customer has said before what is written on his cheque. The picture must say the same.
 
 > 1 C: "Positive Pay (since 1 Jan 2021): drawer confirms details · from Rs 50,000, may be mandatory from Rs 5 lakh"
 
@@ -232,7 +232,7 @@ N053 · And a letter from the police. We need a cheque that went through your ba
 
 > 1 C: "Q4. 8-year-old cheque: who has the paper?" · H: 6 s
 
-N054 · No, and he must go to the cellar. The collecting bank keeps it for ten years.
+N054 · No, and he must go to the record room. The collecting bank keeps it for ten years.
 
 > 1 C: "Presenting bank · 10 years"
 

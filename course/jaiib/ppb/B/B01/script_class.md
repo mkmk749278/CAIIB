@@ -22,7 +22,7 @@ N003 · Keerthana looks at his honest face and would like to say yes at once. Go
 
 > 1 C: "Whose money is it?"
 
-N004 · It is Savithramma's pension, and the coins of the tea stall. They sleep well, because we ask questions. Six questions, before every loan.
+N004 · It is Savithramma's pension, and the coins of the tea stall. They sleep well, because we ask questions. Six questions, before every loan. The books call them the cardinal principles of lending.
 
 > 1 C: "Depositors' money → 6 CARDINAL PRINCIPLES OF LENDING"
 

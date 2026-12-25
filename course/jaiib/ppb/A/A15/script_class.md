@@ -82,7 +82,7 @@ N017 · Three things must be so. The money is there. The money is free, that mea
 
 > 1 C: "Sufficient funds · properly applicable · cheque properly drawn and presented"
 
-N018 · When is money there, but not free? You met that with Govindappa. A court order lies on it. Or the bank itself holds it for an old loan.
+N018 · When is money there, but not free? You met that with Govindappa. A court order or a tax order lies on it. Or the bank itself holds it for an old loan.
 
 > 1 C: "Not free: garnishee / attachment order · bank's lien · earmarked"
 
@@ -322,7 +322,7 @@ N074 · If they ask you at home what you decided all day, say it in three lines.
 
 > 1 M: centre "A15: the paying banker" · "Read: 3 months · any language of the region · words win · CTS: no change except date · Positive Pay 50,000 / 5 lakh" · "Honour s. 31: enough + free funds, properly drawn · wrong refusal: compensate the drawer only · death: individual stop, company pay" · "Drawer's signature forged: nullity, bank's loss, one of two too" · "Endorsement forged: s. 85(1) order, 85(2) bearer always bearer, 85A drafts · crossed: s. 128 / 129" · "Alteration s. 87: void · s. 89 only if not apparent · always: payment in due course s. 10"
 
-N075 · One cheque is left in the tray. Everything is right with it, the date, the signature, the name. Only the money is missing. For whom does that become a crime? And how many days has the man, before he must fear the judge?
+N075 · One cheque is left in the tray. Everything is right with it, the date, the signature, the name. Only the money is missing. For whom does that become a crime? And how many days does the man have, before he must fear the judge?
 
 > 1 C: "Homework: cheque bounces for want of funds · crime? · how many days to pay after a notice?"
 

@@ -64,23 +64,38 @@ B05,"Recovery agents, fair practices, the loan manual",B3.7 B3.8 B3.9 B3.11 B3.1
 B05b,"Education loan, home loan, loan to value",B3.10
 B06,"Securities: kinds, land, goods, vehicles, insurance",B4.1 B4.2 B4.3 B4.4 B4.5 B4.14
 B06b,"Documents of title, warehouse receipts, book debts, supply bills",B4.6 B4.10 B4.13
-B07,"Loans against policies, shares, deposits, gold",B4.7 B4.8 B4.9 B4.11 B4.12
-B08,"Contracts, agency, bailment and documents",B5.1 B5.2 B5.3 B6.1 B6.2
-B09,"Pledge, hypothecation, lien, set-off",B5.4 B5.5
-B09b,Mortgage and registering the charge,B5.4 B5.5
-B10,NPA: when a loan falls sick; gross and net,B7.1 B7.2 B7.3 B7.4 B7.5 B7.6
-B11,"Provisions, write-off and NPA management",B7.7 B7.8 B7.9
-B12,"Early signs, restructuring, wilful defaulters",B7.10 B7.11 B7.12 B8.1 B8.2
-B12b,"DRT, SARFAESI, ARCs",B7.10 B7.11 B7.12 B8.1 B8.2
-B13,"Insolvency Code, Lok Adalat, limitation",B8.3 B8.4 B8.5
-B14,Indemnity and the contract of guarantee,B9.1 B9.2 B9.3 B9.4 B9.5 B9.6 B10.1 B10.2 B10.3 B10.4
-B15,The surety: rights and discharge,B10.5 B10.6 B10.7 B10.8 B10.9 B10.10 B10.11 B10.12 B10.13 B10.14 B10.15 B10.16 B10.17 B10.18 B10.19 B10.20 B10.21 B12.1 B12.2
-B15b,Bank guarantees and deferred payment,B10.5 B10.6 B10.7 B10.8 B10.9 B10.10 B10.11 B10.12 B10.13 B10.14 B10.15 B10.16 B10.17 B10.18 B10.19 B10.20 B10.21 B12.1 B12.2
-B16,Letters of credit,B11.1 B11.2 B11.3 B11.4 B11.5 B11.6
-B17,Bills and bill finance,B13.1 B13.2 B13.3 B13.4
-B18,"Credit cards, home, personal and consumer loans",B14.1 B14.2 B14.3 B14.4
-B19,Priority sector: targets and shortfall,B15.1 B15.2 B15.4
-B20,Priority sector: categories and other routes,B15.3 B15.5 B15.6 B15.7
+B07,"Loans against life policies, term deposits and gold",B4.7 B4.11 B4.12
+B07b,"Loans against shares and bonds; IPO and ESOP finance",B4.8 B4.9
+B08,"Contracts, agency and bailment",B5.1 B5.2 B5.3
+B08b,"Loan papers: DPN, stamping, registration, limitation",B6.1 B6.2
+B09,Pledge and hypothecation,B5.4 B5.5
+B09b,"Lien, set-off, appropriation, assignment",B5.4 B5.5
+B09c,The six mortgages,B5.4 B5.5
+B09d,"Registering the charge: CERSAI, Registrar of Companies",B5.4 B5.5
+B10,When a loan becomes an NPA,B7.1 B7.2 B7.3 B7.4
+B10b,"Classes of NPA, income, gross and net NPA",B7.4 B7.5 B7.6
+B11,"Provisions: the rates and the sums",B7.7
+B11b,"Guaranteed loans, faster provisions, PCR, write-off",B7.7 B7.8 B7.9
+B12,"Early signs: SMA, CRILC, wilful defaulters, PCA",B7.9 B7.10
+B12b,"Restructuring, sale of bad loans, ARCs",B7.10 B7.11 B7.12
+B12c,DRT and the SARFAESI Act,B8.1 B8.2
+B13,The Insolvency Code,B8.3
+B13b,"Lok Adalat and the Limitation Act",B8.4 B8.5
+B14,The contract of indemnity,B9.1 B9.2 B9.3 B9.4 B9.5 B9.6
+B14b,The contract of guarantee,B10.1 B10.2 B10.3 B10.4
+B15,The surety: rights and discharge,B10.5 B10.6 B10.7 B10.8 B10.9 B10.10 B10.11 B10.12 B10.13 B10.14 B10.15 B10.16
+B15b,"Bank guarantees and deferred payment",B10.17 B10.18 B10.19 B10.20 B10.21 B12.1 B12.2
+B16,"Letters of credit: the idea, the parties, the limit",B11.1 B11.2 B11.6
+B16b,Kinds of letters of credit,B11.3
+B16c,Documents under a letter of credit,B11.4 B11.5
+B17,Kinds of bills,B13.1 B13.2
+B17b,"Bill finance: purchase, discount, rediscount",B13.3 B13.4
+B18,Credit cards,B14.1
+B18b,"Home, education, personal and consumer loans",B14.2 B14.3 B14.4
+B19,"Priority sector: who, how much, the sub-targets",B15.1 B15.2
+B19b,"Priority sector: ANBC and the shortfall",B15.2 B15.4
+B20,"Priority sector: categories, limits, weaker sections",B15.3 B15.5
+B20b,"Priority sector: certificates, co-lending, on-lending",B15.6 B15.7
 B21,Farm loans and KCC,B16.1 B16.2 B16.3 B16.4 B16.5 B16.6 B16.7
 B21b,Crop insurance and the other farm schemes,B16.1 B16.2 B16.3 B16.4 B16.5 B16.6 B16.7
 B22,NBFCs: kinds and rules,B17.1 B17.2 B17.3 B17.4 B17.5 B17.6 B17.7 B17.8

@@ -184,7 +184,7 @@ N041 · What do you get there? You ask for your balance, you put money in and ta
 
 > 1 C: "Balance · deposit · withdrawal · cheque deposit · basic account (BSBD / no-frills)"
 
-N042 · And what do you not get? A decision on a big loan. For that somebody must look at papers, and that does not happen between the onions.
+N042 · And what do you not get? A decision on a big loan. That is loan appraisal, and for that somebody must look at papers, and that does not happen between the onions.
 
 > 1 C: "NOT at a kiosk: loan appraisal"
 
@@ -208,7 +208,7 @@ N047 · How far may the grocer himself be from his branch? In old books you find
 
 > 1 C: "Old: 30 km (metro 5 km) · today: no fixed distance for domestic scheduled commercial banks"
 
-N048 · Every correspondent hangs on one real branch, though, which watches over him. Eerappa hangs on ours.
+N048 · Every correspondent is attached to one real branch, though, which watches over him. Eerappa hangs on ours.
 
 > 1 C: "Each BC outlet is attached to a base branch"
 
@@ -246,7 +246,7 @@ N056 · And one farmer wants a tractor loan sanctioned at Farida's kiosk, today.
 
 > 1 C: "Q4. Tractor loan sanctioned at the kiosk?" · H: 6 s
 
-N057 · She can take his application and send it on. Sanctioned it is at the branch.
+N057 · She can take his application and send it on. It is sanctioned at the branch.
 
 > 1 C: "Application yes · appraisal and sanction at the branch"
 

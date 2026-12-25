@@ -1,6 +1,6 @@
 # A15b · "When a Cheque Bounces" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A15 (dishonour, Section 138, money paid by mistake)
+- Status: **c2 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A12.9 (dishonour), A13.4 (Section 138), A13.5 (money paid by mistake).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Puttaraju (tiles and bathrooms), Ravindra (builder). Case: Chitravathi Commercial Bank, Chikkaballapura: Roshni, Somanna, Ayesha.
@@ -42,7 +42,7 @@ N007 · Is Ravindra a criminal now, asks Keerthana? Not yet. A cheque can bounce
 
 ## Section 138, day by day
 
-N008 · The law is the same old Act, but this part was put in much later, Section one hundred and thirty-eight. It makes a crime out of a broken promise to pay.
+N008 · The law is the same Negotiable Instruments Act, though this part was put in much later, Section one hundred and thirty-eight. It makes a crime out of a broken promise to pay.
 
 > 1 C: "NI Act s. 138: dishonour for insufficient funds = criminal OFFENCE"
 
@@ -146,7 +146,7 @@ N032 · And a harder one. We paid a cheque on which our customer's own signature
 
 > 1 C: "Forged DRAWER'S signature paid to an honest holder → recover?"
 
-N033 · Usually not. The shopkeeper could not know that hand. We should have.
+N033 · Usually not. The shopkeeper could not know that signature. We should have.
 
 > 1 C: "Bank is deemed to know its customer's signature → recovery generally barred"
 
@@ -154,7 +154,7 @@ N034 · So look at whose mistake it was, and at what the other one has done sinc
 
 > 1 C: "Whose mistake? · changed position?"
 
-N035 · Yes or no, two times. A clerk types one nought too many, and a pensioner gets fifty thousand instead of five. She has not touched it. And a bank pays a cheque with a false signature of its customer to an honest grocer. From whom does the bank get the money back?
+N035 · Yes or no, two times. A clerk types one zero too many, and a pensioner gets fifty thousand instead of five. She has not touched it. And a bank pays a cheque with a false signature of its customer to an honest grocer. From whom does the bank get the money back?
 
 > 1 C: "1. Rs 50,000 instead of 5,000, untouched · 2. drawer's signature forged, honest grocer → recover from?" · H: 9 s
 
@@ -210,7 +210,7 @@ N047 · It does not help her.
 
 ## Five questions, the way they come in the paper
 
-N048 · Five short ones, as the paper asks them. One. How many days has the drawer to pay after he got the notice? A: seven. B: fifteen. C: thirty.
+N048 · Five short ones, as the paper asks them. One. How many days does the drawer have to pay after he got the notice? A: seven. B: fifteen. C: thirty.
 
 > 1 C: "1. Drawer pays within?" · H: 5 s
 
@@ -218,7 +218,7 @@ N049 · B, fifteen.
 
 > 1 C: "15 days"
 
-N050 · Two. And how many days has the payee to send this notice?
+N050 · Two. And how many days does the payee have to send this notice?
 
 > 1 C: "2. Notice within?" · H: 5 s
 
@@ -242,7 +242,7 @@ N055 · A, at the place of the payee's bank.
 
 > 1 C: "Payee's collecting branch"
 
-N056 · Five. Money paid by mistake must be given back. In which Act does that stand?
+N056 · Five. Money paid by mistake must be given back. In which Act is that?
 
 > 1 C: "5. s. 72 of which Act?" · H: 5 s
 
@@ -272,7 +272,7 @@ N062 · Because it must know the signature of its customer.
 
 > 1 C: "Bank is deemed to know it"
 
-N063 · Puttaraju shall remember only three numbers on his way home. Thirty for his pen, fifteen for the other man's purse, and one month for the judge. And the small paper of the bank lies on top of everything.
+N063 · Puttaraju needs to remember only three numbers on his way home. Thirty for his pen, fifteen for the other man's purse, and one month for the judge. And the small paper of the bank lies on top of everything.
 
 > 1 M: centre "A15b: when a cheque bounces" · "Bank: return in 24 hours, signed memo · policy for frequent dishonour, list ≥ Rs 1 crore" · "s. 138: for a debt, not a gift · account closed counts too" · "30 days: written notice → 15 days: drawer pays → 1 month: complaint · delay may be condoned · court of the payee's branch (2015)" · "Up to 2 years, or twice the amount, or both" · "Paying bank owes the payee nothing (s. 31: drawer)" · "Paid by mistake: s. 72 Contract Act, back, unless good faith + changed position · forged drawer's signature: usually lost"
 

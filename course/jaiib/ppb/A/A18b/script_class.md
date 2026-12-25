@@ -90,7 +90,7 @@ N019 · So the answer to your question is yes. She can.
 
 > 1 C: "Old phone: yes, by *99#"
 
-N020 · May every bank simply begin with all this? If it only wants to show you your balance on the phone, it need not ask. But if money shall move, RBI must first say yes.
+N020 · May every bank simply begin with all this? If it only wants to show you your balance on the phone, it need not ask. But if money is going to move, RBI must first say yes.
 
 > 1 C: "Mobile banking with TRANSACTIONS: prior approval of RBI · view-only: not needed (since 1 Jan 2026)"
 
@@ -98,7 +98,7 @@ N021 · In the older papers the office of RBI that gives this yes has a name, th
 
 > 1 C: "Approval by: Department of Payment and Settlement Systems (DPSS)"
 
-N022 · How much may she send in one day? There was a line once, fifty thousand rupees. RBI has taken it away. Now the Board of each bank decides.
+N022 · How much may a customer send in one day by mobile banking? There was a line once, fifty thousand rupees. RBI has taken it away. Now the Board of each bank decides.
 
 > 1 C: "Daily cap of Rs 50,000: removed (2011) · bank's Board sets limits"
 
@@ -224,7 +224,7 @@ N051 · No. There is no cash from a small purse.
 
 > 1 C: "Not allowed"
 
-N052 · And his bank takes him eighteen rupees every quarter for messages. In three months he got two. Is that fair?
+N052 · And his bank charges him eighteen rupees every quarter for messages. In three months he got two. Is that fair?
 
 > 1 C: "Q4. Flat SMS charge?" · H: 6 s
 
@@ -234,7 +234,7 @@ N053 · No. He pays only for two messages.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five short ones, as the paper asks them. One. How many digits has an M-M-I-D?
+N054 · Five short ones, as the paper asks them. One. How many digits does an M-M-I-D have?
 
 > 1 C: "1. MMID: digits?" · H: 4 s
 
@@ -300,7 +300,7 @@ N069 · Akkamma will tell it at the well like this. My granddaughter scans a squ
 
 > 1 M: centre "A18b: phone and government" · "IMPS: instant, 24 × 7, Rs 5 lakh (SMS / IVR 5,000), MMID 7 digits, RRN 12" · "UPI on IMPS: ID or QR · 10 settlements + 2 dispute a day" · "*99#: no internet · RBI (DPSS) approval for transactions · SMS charge by use · no Rs 50,000 day cap" · "Small PPI: 10,000 a month, 10,000 inside, 1,20,000 a year, shopping only · full KYC Rs 2 lakh" · "DBT: Aadhaar seeded, APB (NACH credit) · one district one bank → many banks, one leader · never inoperative" · "NPCI runs them all; NACH is not an app"
 
-N070 · Two men will come to us next. One has a gold chain, and he wants to hire a steel box for it. The other one has much money and no time, and he asks, can you not buy the shares for me? Are both things the business of a bank?
+N070 · Two men will come to us next. One has a gold chain, and he wants to hire a steel box for it. The other one has a lot of money and no time, and he asks, can you not buy the shares for me? Are both things the business of a bank?
 
 > 1 C: "Homework: locker · managing somebody's shares → a bank's business?"
 

@@ -98,7 +98,7 @@ N021 · Who watches over it? Not RBI and not SEBI. There is a separate house for
 
 > 1 C: "Regulator: PFRDA (Pension Fund Regulatory and Development Authority) · also NPS"
 
-N022 · Who of these can still join today? A cobbler of forty-two. A maid of twenty-five. A software man of thirty, who pays tax.
+N022 · Which of these can still join today? A cobbler of forty-two. A maid of twenty-five. A software man of thirty, who pays tax.
 
 > 1 C: "Cobbler, 42 · maid, 25 · software engineer, 30, taxpayer → APY?" · H: 7 s
 
@@ -146,7 +146,7 @@ N032 · Not every bank may be one. If RBI had to put a bank under special watch,
 
 > 1 C: "Not: banks under PCA (Prompt Corrective Action) or moratorium"
 
-N033 · And the wage? For a tax paid with paper at our glass, forty rupees. If it came by computer, twelve. And for each pension that we pay out, eighty rupees.
+N033 · And the agency commission? For a tax paid with paper at our counter, forty rupees. If it came by computer, twelve. And for each pension that we pay out, eighty rupees.
 
 > 1 C: "Commission (1 Apr 2025): Rs 40 physical receipt · Rs 12 e-receipt · Rs 80 per pension payment"
 

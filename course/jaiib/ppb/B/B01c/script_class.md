@@ -160,7 +160,7 @@ N035 · It runs for at least seven days and at most one year.
 
 > 1 C: "Tenor: 7 DAYS to 1 YEAR"
 
-N036 · Not everybody may do it. The company needs a mark from a rating agency, at least A three. And all its loans at the banks must be healthy.
+N036 · Not everybody may do it. The company needs a credit rating from a rating agency, at least A three. And all its loans at the banks must be healthy.
 
 > 1 C: "Rating at least A3 · all bank facilities STANDARD"
 
@@ -182,7 +182,7 @@ N040 · Gowri closes the door, because the last three are quickly told. A housin
 
 > 1 C: "Bond rating too low"
 
-N041 · We can stand behind a part of the bond, and then the mark goes up. This is partial credit enhancement.
+N041 · We can stand behind a part of the bond, and then its credit rating goes up. This is partial credit enhancement.
 
 > 1 C: "PARTIAL CREDIT ENHANCEMENT (PCE): bank backs a PART of a bond issue → better rating"
 

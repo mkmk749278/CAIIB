@@ -142,7 +142,7 @@ N031 · For a bad loan of five crore or more somebody from outside counts the st
 
 ## How it looks in our own books
 
-N032 · Who says how a bank writes its books? The accountants' institute makes the standards, and the government puts them into force.
+N032 · Who says how a bank writes its books? The Institute of Chartered Accountants, I-C-A-I, makes the standards, and the government puts them into force.
 
 > 1 C: "ACCOUNTING STANDARDS: made by ICAI · notified by the Central Government (Companies Act, 2013, s. 133)"
 
@@ -150,7 +150,7 @@ N033 · From a healthy loan we may count the interest before it is in our hand. 
 
 > 1 C: "STANDARD loan: interest on ACCRUAL · bad loan: only on RECEIPT"
 
-N034 · Even for healthy loans we put a little money aside. It has its own place in Schedule five, and we do not hide it by making the loans look smaller.
+N034 · Even for healthy loans we put a little money aside, a provision. It has its own place in Schedule five, and we do not hide it by making the loans look smaller.
 
 > 1 C: "Provision on standard assets: SCHEDULE 5 · NOT netted from advances"
 

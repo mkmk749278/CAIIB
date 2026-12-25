@@ -1,6 +1,6 @@
 # A14 · "Promises on Paper: Note, Bill, Cheque" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A14 (instruments, parties, maturity, interest, holder and holder in due course)
+- Status: **c2 LOCKED (25 Dec 2026)** · 23 of 23 past questions · last two fresh listeners 9/9/9/9 and 8/8/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A12.1 (Negotiable Instruments Act), A12.3 (holder, holder in due course, payment in due course).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Husna (vegetables), Prema (cloth shop), Basavaraj (cotton), his weaver-supplier Rudresh. Case: Ghataprabha Commercial Bank, Gokak: Sushma, Anand, Basu, Chand, Divya.
@@ -32,7 +32,7 @@ N005 · Papers of that sort have a law of their own, and it is older than all ou
 
 > 1 C: "Negotiable Instruments Act, 1881 (NI Act)"
 
-N006 · Negotiable means only this: I can give it on to you, and then you have the right that I had. A railway ticket with your name on it cannot do that.
+N006 · Negotiable means only this: I can pass it on to you, and then you have the right that I had. A railway ticket with your name on it cannot do that.
 
 > 1 C: "Negotiable = the right passes with the paper"
 
@@ -48,7 +48,7 @@ N009 · Husna's paper is the first of the three, a promissory note. Whoever writ
 
 > 1 C: "PROMISSORY NOTE, s. 4: written, UNCONDITIONAL promise to pay a certain sum, signed by the maker"
 
-N010 · Only two people are named on it. Husna is the maker. Prema is the payee, the one who shall be paid.
+N010 · Only two people are named on it. Husna is the maker. Prema is the payee, the one who is to be paid.
 
 > 1 C: "2 parties: MAKER · PAYEE"
 
@@ -82,7 +82,7 @@ N017 · That is the second one, the bill of exchange, Section five. An order, wi
 
 > 1 C: "BILL OF EXCHANGE, s. 5: written, unconditional ORDER, signed by the maker, directing somebody to pay a certain sum"
 
-N018 · Now there are three people in it. Basavaraj writes it, so he is the drawer. The mill gets the order, so it is the drawee. And somebody shall get the money, the payee.
+N018 · Now there are three people in it. Basavaraj writes it, so he is the drawer. The mill gets the order, so it is the drawee. And somebody is to get the money, the payee.
 
 > 1 C: "3 parties: DRAWER · DRAWEE · PAYEE"
 
@@ -102,7 +102,7 @@ N022 · The maker. That word belongs to the promissory note.
 
 > 1 C: "'Maker' → promissory note"
 
-N023 · If drawer and drawee both live here, it is an inland bill. If the paper was made in India and is to be paid here, also. Everything else is a foreign bill.
+N023 · If the drawer and drawee both live in India, it is an inland bill, and the same if it was made in India and is to be paid here. Everything else is a foreign bill.
 
 > 1 C: "Inland (s. 11): made in India AND payable in India, or drawn on a resident of India · all others: FOREIGN (s. 12)"
 
@@ -122,7 +122,7 @@ N027 · So nobody writes accepted on a cheque, and nobody puts a stamp on it. An
 
 > 1 C: "No acceptance · no stamp duty · includes electronic image (truncated cheque) and electronic cheque"
 
-N028 · Every cheque is a bill, but not every bill is a cheque. Four, five, six: the note, the bill, the cheque. Let your fingers count it once.
+N028 · Every cheque is a bill, but not every bill is a cheque. Sections four, five, six: the note, the bill, the cheque. Let your fingers count it once.
 
 > 1 C: "s. 4 note · s. 5 bill · s. 6 cheque"
 
@@ -144,7 +144,7 @@ N032 · So the thirty-first of May? The law is kind and gives three days more. W
 
 > 1 C: "+ 3 DAYS OF GRACE (s. 22) → 3 June"
 
-N033 · Does Husna also get three days, if her note says on demand? No. On demand is on demand. The same for a bill at sight, and for a cheque.
+N033 · Does Husna also get three days, if her note says on demand? No. On demand is on demand. The same for a bill at sight, that is, one that is paid as soon as it is shown. And the same for a cheque.
 
 > 1 C: "No grace: demand, at sight, cheque"
 
@@ -152,7 +152,7 @@ N034 · Now read this cheque aloud, says Thimmaiah to Keerthana. In figures it s
 
 > 1 C: "Figures 15,000 · words FIFTY THOUSAND"
 
-N035 · You may be sure that somebody will say, take the smaller one, that is safe. No. The words count. Why? A nought slips from the pen quickly. A word one writes with the head.
+N035 · You may be sure that somebody will say, take the smaller one, that is safe. No. The words count. Why? An extra zero slips from the pen quickly. A whole word takes some thought.
 
 > 1 C: "s. 18: amount in WORDS prevails"
 
@@ -160,7 +160,7 @@ N036 · Suppose the mill pays too late. How much interest may Basavaraj ask for?
 
 > 1 C: "Rate stated (s. 79): that rate, from the DATE of the instrument"
 
-N037 · And if nothing is written there? Then the law decides: eighteen per cent a year, from the day on which it should have been paid. An old book says six.
+N037 · And if nothing is written there? Then the law decides: eighteen per cent a year, from the day on which it should have been paid. If an old book says six, forget it.
 
 > 1 C: "No rate stated (s. 80): 18 % a year, from the DUE DATE · old: 6 % (before 1988)"
 
@@ -202,7 +202,7 @@ N046 · The first is the holder. That is the person who may keep the paper in hi
 
 > 1 C: "HOLDER, s. 8: entitled in own name to possess it AND to recover the amount"
 
-N047 · A thief has it in his pocket. Is he a holder? No. And a boy who found it in the bus also not. To have it in the hand is not enough.
+N047 · A thief has it in his pocket. Is he a holder? No. And neither is a boy who found it in the bus. To have it in the hand is not enough.
 
 > 1 C: "Thief, finder: not holders"
 
@@ -230,7 +230,7 @@ N053 · And for us, the bank that pays, there is a rule of the same kind. When h
 
 > 1 C: "PAYMENT IN DUE COURSE, s. 10 · according to its apparent tenor"
 
-N054 · When we were honest, and also careful. And when nothing about the man at the glass looked wrong. That is a payment in due course, Section ten.
+N054 · When we were honest, and also careful. And when nothing about the man at the counter looked wrong. That is a payment in due course, Section ten.
 
 > 1 C: "In good faith · without negligence · to the person in possession · no ground for suspicion"
 
@@ -314,7 +314,7 @@ N073 · Six thousand, what the words say.
 
 > 1 C: "s. 18: words"
 
-N074 · Five. How many days of grace has a bill that is payable sixty days after date?
+N074 · Five. A bill is payable sixty days after date. How many days of grace come on top?
 
 > 1 C: "5. Days of grace?" · H: 4 s
 
