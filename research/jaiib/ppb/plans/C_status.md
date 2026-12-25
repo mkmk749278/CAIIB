@@ -17,7 +17,7 @@ Plans: `PLAN_C*.md`. **This file wins over the plans.** Machine check (`make_pla
 | C08 Digital rupee, crypto, sandbox | written | | C08b AI, blockchain, cloud, wearables | written |
 | C09 Data of a bank (split 25 Dec) | written | | C09b Consent, open banking, fintech | written |
 | C10 Tricks on people (order changed 25 Dec: people first) | written | | C10b Attacks on machines, controls | written |
-| C11 Audit, security committees, cryptography | 1-4 | | C11b Disaster recovery, IT Act, incidents | 5-8 of C11 |
+| C11 Audit, committees, keys | written | | C11b Disaster recovery, IT Act, incidents | written |
 
 All others stay one class (18 in Module C). A revision class (CR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
 
