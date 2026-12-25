@@ -32,13 +32,13 @@ N005 · The law has one section for the sin which bankers have always liked best
 N006 · Think about it for a moment. If the bank does badly, its shares fall. Exactly on the day when it needs the security, it is worth nothing.
 > 2 S: Vikrant thinks it over
 
-N007 · The second thing is the directors. No loan to them. And not to a firm in which one of them is a partner, a manager or an employee, or for which he has given a guarantee. And not to a company in which he has a big interest. You know the limit, two crore or ten per cent.
+N007 · The second thing is the directors. No loan to them. And not to a firm in which one of them is a partner, a manager or an employee, or for which he has given a guarantee. And not to a company in which he holds a substantial interest. That begins at two crore or ten per cent, whichever is less.
 > 2 C: "NO loan to: a DIRECTOR · a firm where a director is partner, manager, employee, guarantor · a company where he holds SUBSTANTIAL INTEREST (₹2 crore or 10%, the less)"
 
 N008 · And a person for whom the director signs? That one too. So Dinesh with Anasuya's signature is out. And if the clever one takes the holding company or the subsidiary company instead? The law has seen this as well.
 > 2 C: "… an individual for whom a director is PARTNER or GUARANTOR · the subsidiary or holding company of such a company"
 
-N009 · Who is a director here? Not only the nine at the big table. Also somebody who sits in a local board or a committee that helps to run the bank.
+N009 · Who counts as a director here? Not only the people on the main Board. Also somebody who sits in a local board or a committee that helps to run the bank.
 > 2 C: "'Director' here includes a member of any board or committee in India which manages or advises"
 
 N010 · And there are three doors that stay open. The bank's own subsidiary. A charity company. And a company of the government.
@@ -53,7 +53,7 @@ N012 · The government company.
 N013 · And what if somebody already had a loan, and then he becomes a director? He gets a fixed time to pay it back. The RBI can make it longer. If he has not paid by then, he does not get a fine. His chair is empty.
 > 2 C: "Old loan not repaid within the time allowed → the director is deemed to have VACATED his office"
 
-N014 · Then the nice director of a bank says, my cousin's firm owes you two crore, forget half of it, we have voted on it. May the Board forget it?
+N014 · Then a director of the bank says, my firm owes you two crore, let us give up half of it, the Board has voted for it. May the Board forget it?
 > 2 C: "Director's firm owes the bank ₹2 crore · the Board votes to forgive half → valid?" · H: 6 s
 
 N015 · No. A debt of a director or his firm may only be forgiven if the RBI has agreed before. Otherwise it is void, as if nobody had said it.
@@ -89,7 +89,7 @@ N023 · A bank has a tier one capital of six thousand crore. How much may it len
 N024 · One thousand two hundred, and one thousand five hundred crore.
 > 3 C: "6,000 × 20% = ₹1,200 crore · 6,000 × 25% = ₹1,500 crore"
 
-N025 · Often several banks lend to one company. They do it together, as a consortium, or each one for itself. And then he tells each of them something different. So he must sign that the banks may talk about him. This stands above the secrecy.
+N025 · Often several banks lend to one company. They do it together, as a consortium, or each one for itself. And what if the company tells each of them a different story? Therefore it must sign that the banks may share what they know about it. This goes before the duty of secrecy.
 > 3 C: "CONSORTIUM / MULTIPLE BANKING: borrower authorises banks to EXCHANGE credit information · periodic diligence reports"
 
 N026 · And the RBI can always step in. You know section twenty-one already. It says for what you may lend and how much, and with what margin and interest. And the same for guarantees. It is binding, and not advice. If a sentence in the paper says, only advice, this is the wrong one.
@@ -104,7 +104,7 @@ N027 · Vikrant knows this from the counter. A loan with gold is a secured loan.
 N028 · Not in the eyes of the law. The market value of the security must never fall below the loan. Otherwise the law calls it unsecured.
 > 4 C: "SECURED loan, s. 5 BR Act: market value of the security NOT AT ANY TIME LESS than the loan"
 
-N029 · And one security has two legs. A small firm lives from one man, he has the ideas and the customers. If he dies, the firm dies. So the firm takes a life insurance on him. That is keyman insurance.
+N029 · And sometimes it all hangs on a person. A small firm lives from one man, he has the ideas and the customers. If he dies, the firm dies. So the firm takes a life insurance on him. That is keyman insurance.
 > 4 C: "KEYMAN INSURANCE: a business insures the life of a key person"
 
 N030 · And the money that comes then, is it free of tax, as in a normal life insurance? No. This one is taxed. That is the point they ask.
@@ -113,13 +113,13 @@ N030 · And the money that comes then, is it free of tax, as in a normal life in
 N031 · And now a cash credit, where the security moves every day, because it is stock on a shelf. A trader has stock for two hundred and forty lakh. But forty he has not paid yet, and twenty is old stuff that nobody buys.
 > 4 C: "Stock ₹240 lakh · unpaid creditors ₹40 lakh · obsolete ₹20 lakh"
 
-N032 · What is left, one hundred and eighty, counts. From this the bank takes off a quarter as its margin. How much is it?
+N032 · What is left, one hundred and eighty, counts. From this the bank takes off a quarter as its margin. How much is left?
 > 4 C: "(240 − 40 − 20) = 180 · margin 25% → ?" · H: 10 s
 
 N033 · One hundred and thirty-five lakh.
 > 4 C: "180 × 75% = ₹135 lakh"
 
-N034 · His customers owe him one hundred lakh too, good debts. Here the margin is forty per cent, so sixty. Together one hundred and ninety-five. This is the drawing power, so much he could take out.
+N034 · His customers owe him one hundred lakh too, good debts. Here the margin is forty per cent, so sixty. Together one hundred and ninety-five. This is the drawing power, the most that his security allows him to take out.
 > 4 C: "Book debts 100 × 60% = 60 · DRAWING POWER = 135 + 60 = ₹195 lakh"
 
 N035 · But his limit is one hundred and eighty. And he has already taken out one hundred and ninety. By how much is he over?

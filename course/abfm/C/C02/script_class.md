@@ -1,6 +1,6 @@
 # C02 · "The Second Road: What Does the Market Say?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8/8; r2 Gemini 4 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 9 / 9 / 9 · Gemini 1 r3: 9 / 9 / 9.5 / 9.5; their points mended
 - Syllabus: C1.3, C1.4 — Stock and debt approach; direct comparison approach.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md` (Malnad: 2 crore shares at ₹100).
@@ -12,7 +12,7 @@
 
 ## A price every minute
 
-N001 · One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his telephone against the sugar bowl so that everybody can watch. That's how it's done, he says.  Two crore shares, a hundred rupees each, and the thing is finished.
+N001 · One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his phone against the sugar bowl so that everybody can watch. That's how it's done, he says.  Two crore shares, a hundred rupees each, and the thing is finished.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Almost, says Padmini. You've left out half.
@@ -105,7 +105,7 @@ N027 · Three hundred seventeen on top. Ten thousand three hundred seventeen cro
 N028 · This way with the difference is quick. The long way, interest times the annuity factor, plus the principal times the last factor, brings the same.
 > 4 C: "Long way: 1,100 × 3.1699 + 10,000 × 0.6830 = 10,317 ✓"
 
-N029 · And then there are papers that are both. A bond that one may change into shares. Under which half of the sum does it go?
+N029 · And then there are papers that are both. A bond that you may change into shares. Under which half of the sum does it go?
 > 4 C: "CONVERTIBLE bond → debt or equity?" · H: 5 s
 
 N030 · Into both. One takes it apart. A piece of debt, and an option on a share.
@@ -114,7 +114,7 @@ N030 · Into both. One takes it apart. A piece of debt, and an option on a share
 
 ## When Nazeer's way fails
 
-N031 · It's quick, and it's true, says Nazeer. Yes, says Padmini. The price is there, everybody can see it. One needn't guess a single number for the future.
+N031 · It's quick, and it's true, says Nazeer. Yes, says Padmini. The price is there, everybody can see it. You needn't guess a single number for the future.
 > 5 C: "✓ OBSERVABLE, real-time prices · no forecasts needed"
 
 N032 · Then do it with Rohini's firm, please. What stops her?
@@ -123,7 +123,7 @@ N032 · Then do it with Rohini's firm, please. What stops her?
 N033 · Kudla isn't on any exchange. There is no price.
 > 5 C: "✗ UNLISTED firms, divisions, thinly traded securities"
 
-N034 · So when does one use stock and debt?
+N034 · So when do you use the stock and debt method?
 > 5 C: "Use it when securities are → ?" · H: 5 s
 
 N035 · When they're actively traded.
@@ -171,7 +171,7 @@ N046 · Still the market approach.
 N047 · Padmini has two rules. The first one, take real neighbours. The same trade, about the same size, the same growth, a similar risk. Not a cement giant beside a nut roaster.
 > 7 C: "STEP 1 PEERS: same INDUSTRY, business model, RISK, GROWTH, SIZE"
 
-N048 · The second. One firm is ten times as big as the other. So one doesn't compare prices, but multiples. Price divided by profit, for example.
+N048 · The second. One firm is ten times as big as the other. So you don't compare prices, you compare multiples. Price divided by profit, for example.
 > 7 C: "STEP 2 MULTIPLES: standardise for size"
 
 N049 · And above and below must fit. Akash divides the market value of the shares by EBITDA, that is profit before interest, tax and depreciation. What's wrong?
@@ -213,7 +213,7 @@ N058 · Add for control. And because nobody can sell an unlisted firm in a day, 
 N059 · Seventy-seven, says Rohini. Yesterday it was forty. Her hands lie quite still on the table.
 > 9 S: two hands on a table
 
-N060 · And Padmini? She isn't happy yet. What if all snack firms are too costly just now? Then the neighbours are too costly, and Kudla with them. What can one never prove with neighbours alone?
+N060 · And Padmini? She isn't happy yet. What if all snack firms are too costly just now? Then the neighbours are too costly, and Kudla with them. What can you never prove with neighbours alone?
 > 9 C: "Whole sector OVERPRICED → relative value?" · H: 7 s
 
 N061 · That something is really cheap. One copies the mistake of the whole street.
@@ -222,7 +222,7 @@ N061 · That something is really cheap. One copies the mistake of the whole stre
 
 ## Case: Puttige Tools
 
-N062 · Five marks from the Moodbidri road. Sujatha runs a listed firm for garden tools, and Clifford wants to know what it's worth. She has forty lakh shares, at one hundred fifty rupees. Debentures of twenty crore in the books, trading at ninety-five per cent. Four crore of cash. And EBITDA is fifteen crore.
+N062 · A case, five marks, from the Moodbidri road. Sujatha runs a listed firm for garden tools, and Clifford wants to know what it's worth. She has forty lakh shares, at one hundred fifty rupees. Debentures of twenty crore in the books, trading at ninety-five per cent. Four crore of cash. And EBITDA is fifteen crore.
 > 10 C: "Case · Puttige Tools · Sujatha, Clifford · 40 lakh shares at ₹150 · debentures: book ₹20 crore, trading at 95% · cash ₹4 crore · EBITDA ₹15 crore"
 
 N063 · Question one. The market value of the shares?

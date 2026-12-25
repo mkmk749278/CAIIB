@@ -1,6 +1,6 @@
 # A25 · "We Bring the Customers: The Rules for Finance Companies" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/9/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9 / 9 · Gemini 3 r3: 8 / 9 / 9 / 9; their points mended
 - Syllabus: A6.6 to A6.9 — NBFCs: capital, prudential norms, governance and compliance, fair practices code. (A6.10, A6.11 follow in A25b.)
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); the lion = Simha Finance; see `story_A.md`. Case: Hutridurga Finance, Kunigal (Rukmini, Javed).
@@ -29,7 +29,7 @@ N004 · For the ground floor there is one simple rule. What you owe others may b
 N005 · Own money forty crore. So at most two hundred and eighty crore borrowed.
 > 2 B: "₹40 crore × 7 = ₹280 crore"
 
-N006 · From the middle floor on, one counts as at a bank, capital against risks. Fifteen per cent in all. And at least ten of it must be the good capital, Tier one.
+N006 · From the middle layer on, it is counted as in a bank, capital against risk-weighted assets. Fifteen per cent in all. And at least ten of it must be the good capital, Tier one.
 > 2 C: "MIDDLE LAYER and above: CAPITAL RATIO 15% · TIER 1 at least 10%"
 
 N007 · One question from an old paper. What is the minimum, Tier one and Tier two together? The answer key said twelve. It is fifteen.
@@ -152,13 +152,13 @@ N042 · And whoever has come to the upper floor must be listed on the stock exch
 N043 · Then there is the chief compliance officer. Once he was asked by name. What is his job? He sees to it that the company keeps every law and every rule. And he is the one to whom the RBI talks.
 > 5 C: "CHIEF COMPLIANCE OFFICER (CCO): all laws and rules kept · contact point for the regulator · minimum 3 years"
 
-N044 · That includes that customers are treated fairly, and that nobody serves two masters. And he himself may not have a second job in the company that brings business.
+N044 · That includes that customers are treated fairly, and that nobody has a conflict of interest. And he himself may not have a second job in the company that brings business.
 > 5 C: "No 'dual hatting': no business role beside it"
 
-N045 · And something is already printed, but not yet in force. From April twenty twenty-seven, companies from five thousand crore on, and all that take deposits, need a chief risk officer, and a risk committee of the Board.
+N045 · And something is already printed, but not yet in force. From April twenty twenty-seven, companies with assets of five thousand crore or more, and all that take deposits, need a chief risk officer, and a risk committee of the Board.
 > 5 C: "ISSUED, COMING 1 APRIL 2027: assets ≥ ₹5,000 crore or deposit-taking → RISK COMMITTEE OF THE BOARD + CHIEF RISK OFFICER"
 
-N046 · And those who collect deposits without being allowed to? There section forty-five K helps the RBI. It can order, it can ask for lists, and it can stop deposits.
+N046 · And those who collect deposits without being allowed to? There section forty-five K helps the RBI. It can give orders, it can ask for information, and it can stop a company from taking deposits.
 > 5 C: "s. 45K, RBI Act: RBI may direct and stop DEPOSITS of any non-bank · s. 45J: advertisements · s. 45NA: no unauthorised collecting"
 
 N047 · In a middle or upper floor finance company, who is the contact for the RBI?
@@ -197,7 +197,7 @@ N056 · Twelve days too late. Sixty thousand rupees.
 N057 · And the aunt's chain? If she never pays, it is sold in an auction. In the district of the branch, so that she can come. And the lowest price must be ninety per cent of what the gold is worth.
 > 6 C: "GOLD AUCTION: first in the DISTRICT of the branch · RESERVE PRICE ≥ 90% of current value"
 
-N058 · Only if nobody bids twice may it go down to eighty-five.
+N058 · Only if two auctions end without a bid may it go down to eighty-five.
 > 6 C: "After 2 failed auctions: ≥ 85% (✗ 85% from the start = old rule)"
 
 N059 · The chain is worth two lakh. What's the lowest price at the first auction?

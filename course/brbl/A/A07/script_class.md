@@ -83,7 +83,7 @@ N021 · In a co-operative bank it is ten years, since the first of August twenty
 N022 · One old answer key says, there is no limit, only after nine years he is not independent any more. That is wrong for a bank. For all other companies there is a law for the independent director, somebody who has no ties with the company. He may stay five years, and once more five. Then he must stay away for three.
 > 3 C: "Companies Act s. 149: independent director 5 + 5 years, then 3 years away · bank director: 8 years"
 
-N023 · And who works there the whole day? Of the directors, a few are not only guests at the meeting. They run the bank every day, and these are the whole-time directors. A private bank needs at least two of them, and the Managing Director is one. In old keys you find one.
+N023 · And who works there the whole day? Of the directors, a few are not only guests at the meeting. They run the bank every day, and these are the whole-time directors. A private bank needs at least two of them, and the Managing Director counts as one of them. Older answer keys still say, only one.
 > 3 C: "Private banks and Indian subsidiaries of foreign banks: at least 2 WHOLE-TIME DIRECTORS, incl. the MD and CEO (not payments banks, local area banks)"
 
 N024 · A lady has been an ordinary director for eight years, first in Mangaluru, and always in the same bank. She is brilliant. May she stay a ninth year?
@@ -95,7 +95,7 @@ N025 · No. Eight, however good she is.
 
 ## And if the table is wrong?
 
-N026 · Suppose there are twelve at the table, and only four of them know something about it. What happens then? First the Board has to put it right by itself. It sends some people home. And who must go? Friends would never agree on that. So they draw lots.
+N026 · Suppose there are twelve directors at the table, and only four of them have the special knowledge that the law wants. What happens then? First the Board has to put it right by itself. It sends some people home. And who must go? Friends would never agree on that. So they draw lots.
 > 4 C: "Board does not fit s. 10A → retire some directors BY LOT, take suitable ones"
 
 N027 · If they do nothing, a letter comes from the RBI. Put your Board in order. You have two months. If nothing happens in these two months, the RBI draws lots itself, and it sends its own choice.
@@ -107,10 +107,10 @@ N028 · And the new one, does he begin his own full term? No, he sits only for t
 N029 · But the loans which the wrong Board gave in all these months? Are they void? Imagine the mess. No, what was decided stays decided. A mistake in the Board does not make its decisions invalid.
 > 4 C: "Acts of the Board stay valid despite a defect in its composition"
 
-N030 · The RBI can also let the owners choose again. It orders a general meeting, and there new directors are elected. For this, the bank gets at least two months. So here it is not less than two months, and when the Board has to put itself in order, it is within two.
+N030 · The RBI can also let the owners choose again. It orders a general meeting, and there new directors are elected. For this, the bank gets at least two months. Keep the two deadlines apart: at least two months to hold a general meeting, versus within two months for the Board to fix itself.
 > 4 C: "s. 12A: RBI orders a general meeting to elect fresh directors: NOT LESS than 2 months · s. 10A(5): WITHIN 2 months"
 
-N031 · A board has only thirty per cent of people with special knowledge. In March, it gave a loan. The borrower says, your Board was wrong, so I pay nothing back. What do you tell him?
+N031 · A board has only thirty per cent of people with special knowledge. In March, it gave a loan. The borrower says, your Board was not made up by the law, so I pay nothing back. What do you tell him?
 > 4 C: "Board not properly composed · loan given in March → void?" · H: 7 s
 
 N032 · You pay. The loan is valid.
@@ -128,7 +128,7 @@ N034 · Who is a Managing Director? The one in whose hands the whole business li
 N035 · Can the tile seller do it? The law wants somebody who has worked in a bank or a financial institution and knows how it goes, or somebody who has managed money, economy or a business on a large scale.
 > 5 C: "Needs special knowledge AND practical experience of: working of a bank or financial institution, or financial, economic, business administration"
 
-N036 · Then the cousin says, I will do it along with my shop. No. A whole-time chairman or Managing Director cannot be a director of another company, or a partner in a firm, or have a big piece in one. Only the bank's own subsidiary, or a charity company, is allowed.
+N036 · Then the cousin says, I will do it along with my shop. No. A whole-time chairman or Managing Director cannot be a director of another company, or a partner in a firm, or hold a substantial interest in one. Only the bank's own subsidiary, or a charity company, is allowed.
 > 5 C: "Not: director of another company, partner in a firm, substantial interest · allowed: the bank's SUBSIDIARY, a section 8 company"
 
 N037 · And if he wants to teach at an evening school, without pay? He may ask the RBI for that. Not the Board, the RBI.
@@ -221,7 +221,7 @@ N062 · And somebody who is paid by a share of the profit or by commission. Why?
 N063 · Besides these three, a bank may also not employ somebody whose pay is far too high. Who says what is too high? The RBI, and its word is final. It looks at salary, fees and everything else that he gets. But if he is given back the taxi money which he really spent, that is not counted.
 > 8 C: "… pay EXCESSIVE in the opinion of the RBI (final) · pay = salary, fees, perquisites, not refund of actual expenses"
 
-N064 · The one who manages the bank has three more fences. He cannot be a director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
+N064 · The one who manages the bank has three strict limits, like the Managing Director before. He cannot be a director in another company. He has no other business beside it. And his contract runs for five years, not more. It may be renewed, but not too early. Not more than two years before the new time begins.
 > 8 C: "Person managing the bank: no other company directorship · no other business · 5 years at a time, renewal not sanctioned over 2 YEARS early"
 
 N065 · And if on his first day he still sits on the Board of another company? He gets some time to finish it. Three months, and the RBI can add up to nine.

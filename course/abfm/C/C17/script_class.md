@@ -39,7 +39,7 @@ N007 · The joint venture. Whoever has his own money in it doesn't run away so q
 N008 · A Danish pump maker wants to come to India. He's got the technology. What does he lack, which an Indian partner has?
 > 2 C: "Foreign partner brings technology, brand · Indian partner brings ?" · H: 6 s
 
-N009 · The customers, the shops, the permits. And in some industries he isn't allowed to own everything at all.
+N009 · The customers, the shops, the permits. And in some industries a foreigner isn't allowed to own the whole firm.
 > 2 C: "LOCAL MARKET, LICENCES · FDI limits in some sectors ( insurance, defence )"
 
 N010 · The Companies Act has a word for a firm in which one has a say, without commanding. Associate company. It begins at twenty per cent of the votes, and a joint venture counts as one too. Somebody holds eighteen per cent of the votes, and has no agreement. Associate or not?
@@ -57,16 +57,16 @@ N012 · Fifty fifty sounds fair. Rohini wants a dividend, Nazeer wants to put ev
 N013 · One to one. Nothing happens. That's called a deadlock.
 > 3 C: "DEADLOCK"
 
-N014 · So one writes the divorce before the wedding. In one of the finest clauses, I name a price, and you decide whether you buy at this price or sell. Why do I name a fair price then?
+N014 · So you write the divorce before the wedding. In one of the finest clauses, I name a price, and you decide whether you buy at this price or sell. Why do I name a fair price then?
 > 3 C: "BUY-SELL clause: I name the price, you choose to BUY or SELL → why is the price fair?" · H: 8 s
 
 N015 · Because I don't know on which side I'll be sitting. Two children share a cake like that too. One cuts, the other chooses.
 > 3 C: "( also called shotgun, Russian roulette )"
 
-N016 · And there are two clauses for getting out, and they rhyme. If I sell, I may drag you along, drag-along. And if you sell, may I run after you and sell as well, at the same price?
-> 3 C: "DRAG-ALONG: the big one may force the small one to sell too · small one may join the sale = ?" · H: 6 s
+N016 · And there are two clauses for getting out, and they rhyme. Drag-along, and tag-along. In one of them, the big owner sells and can force the small one to sell too. In the other, the small one may join the sale at the same price. Which is which?
+> 3 C: "DRAG-ALONG / TAG-ALONG · big owner forces the small one to sell = ? · small one may join the sale = ?" · H: 6 s
 
-N017 · Tag-along. Drag protects the big one, tag the small one.
+N017 · The big one drags the small one along. The small one tags along. So drag protects the big owner, and tag the small one.
 > 3 C: "TAG-ALONG protects the SMALL owner · RIGHT OF FIRST REFUSAL: offer it to me first"
 
 N018 · Rohini and Nazeer write all that into a contract between them. In the articles of the new company, there's something else. Which of the two counts for the company?
@@ -105,10 +105,10 @@ N027 · What's the advantage over a merger? The name on the carton stays, the li
 N028 · That of the outsiders. In the group accounts it stands separately, as non-controlling interest.
 > 4 C: "NON-CONTROLLING INTEREST ( minority interest )"
 
-N029 · And if a firm does nothing but sit on roofs, without a factory of its own?
-> 4 C: "Only holds shares, no own business = ?" · H: 5 s
+N029 · And a firm that owns nothing but shares in other firms, without a factory of its own? Is that an operating company, or a pure holding company?
+> 4 C: "Only holds shares, no own business = OPERATING / PURE HOLDING ?" · H: 5 s
 
-N030 · A pure holding company. If it's big, it may need a registration with the RBI, as a core investment company.
+N030 · A pure holding company. It only sits on the roof. If it's big, it may need a registration with the RBI, as a core investment company.
 > 4 C: "PURE HOLDING COMPANY · large → CORE INVESTMENT COMPANY ( RBI )"
 
 
@@ -150,7 +150,7 @@ N041 · On the stock exchange, though, the firm on the roof is worth less than i
 N042 · Three hundred fifty.
 > 5 B: "HOLDING COMPANY DISCOUNT, typically 20% to 50% → ₹350 crore"
 
-N043 · Why? The money sits in the subsidiaries, not on the roof. And on its way up, it's taxed once more.
+N043 · Why? The cash sits in the subsidiaries, not in the holding company. And a dividend on its way up can be taxed once more.
 > 5 C: "WHY: no direct access to cash · double tax · governance"
 
 
@@ -165,7 +165,7 @@ N045 · In the third. The signature isn't the end.
 N046 · Looking closely is called due diligence. One doesn't only look into the books. A court case that isn't in the balance sheet, who finds it?
 > 6 C: "DUE DILIGENCE: financial, tax, commercial, IT, people and ? → finds hidden court cases" · H: 5 s
 
-N047 · The lawyers. And what's found there, goes into the price, or into a promise to pay for the damage later.
+N047 · The lawyers. And what they find goes into a lower price, or into an indemnity, that's a promise to pay for the damage later.
 > 6 C: "LEGAL · result: lower price, WARRANTIES, INDEMNITY"
 
 N048 · Then comes Monday. Three hundred people are standing in the yard, and want to know one thing before all others. What?
@@ -174,8 +174,8 @@ N048 · Then comes Monday. Three hundred people are standing in the yard, and wa
 N049 · Do I keep my job? If one waits two months with the answer, the best ones have gone. They always find something else first.
 > 6 C: "TALK on day one: jobs, pay, reporting · STAY BONUS for key people"
 
-N050 · And how closely does one put the two together? Two professors made four approaches out of it. If one pours one firm completely into the other, it's called absorption. If one leaves it alone, because its value lies in its own ways, what is it?
-> 6 C: "HASPESLAGH-JEMISON: ABSORPTION = fully merged · left with its autonomy = ?" · H: 6 s
+N050 · And how closely do you put the two together? Two professors made four approaches out of it. In absorption, one firm is poured completely into the other. In preservation, it's left alone, because its value lies in its own ways. A small perfume house, loved for its strange recipes. Which of the two?
+> 6 C: "HASPESLAGH-JEMISON: ABSORPTION = fully merged · PRESERVATION = left with its autonomy · perfume house = ?" · H: 6 s
 
 N051 · Preservation. Like a jam that one doesn't stir. If one swallowed Kudla whole, what would Nazeer lose?
 > 6 C: "PRESERVATION · Kudla absorbed whole → what is lost?" · H: 5 s

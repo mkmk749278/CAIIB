@@ -1,6 +1,6 @@
 # A14 · "The Cash Bundle: Training, Knowledge and Keeping People" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/8/8; r2 Gemini 1 9/8.5/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 8.5 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 8.5 / 9 / 9 · Gemini 3 r3: 8 / 8 / 8 / 8; their points mended
 - Syllabus: A4.9, A4.10, A4.11, A4.13 — Training and development; retention and succession; learning organisation and knowledge management; HRD.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Chikotra Commercial Bank, Chikkodi (Asha, Ravindra).
@@ -143,16 +143,16 @@ N039 · The best seller becomes the boss of the sellers. And what have you got? 
 N040 · And ask in time. Most people ask only when somebody has already resigned, why are you going? That is the exit interview. But you can ask the good ones today, why are you still here, and what could drive you away? That is a stay interview.
 > 5 C: "EXIT interview: after resignation · STAY interview: good people, now, before it happens"
 
-N041 · Ranjani also has a list in her drawer. Next to each key chair there are two names, who could do it now, and who could in two years.
+N041 · Ranjani also keeps a succession planning list in her drawer, with two names next to each key chair: who can step in today, and who will be ready in two years.
 > 5 C: "SUCCESSION PLANNING: key roles + readiness of (mainly internal) candidates"
 
-N042 · And if you must let people go, there is something called outplacement. They help with the letter and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent organisation.
+N042 · And if you must let people go, there is something called outplacement. They help you write your C-V, and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent organisation.
 > 5 C: "OUTPLACEMENT: coaching for the CV, interview, networking · NOT a recruiter · protects reputation, morale of those who stay"
 
 N043 · How do you know at all whether you lose too many? You compare. With yourself, last year or with Gadag, this is internal benchmarking. With the bank across the street, external.
 > 5 C: "INTERNAL benchmarking: own units or own past · EXTERNAL benchmarking: competitors"
 
-N044 · A bank compares its turnover rate with that of three other banks. Then it looks at its own rate over five years. Which one is internal, and which one external?
+N044 · A bank compares its staff turnover, how many people leave in a year, with that of three other banks. Then it looks at its own rate over five years. Which one is internal, and which one external?
 > 5 C: "vs three other banks · own rate over five years → internal or external?" · H: 6 s
 
 N045 · The first external, the second internal.
@@ -197,7 +197,7 @@ N056 · If a bank does this with a system, one calls it knowledge management. Co
 N057 · And knowledge has one thing which no machine has. If you share it, you don't have any less of it. But a computer programme alone does not do it. People must also want to share.
 > 6 C: "Not used up by sharing (no diminishing returns) · needs CULTURE, not only IT"
 
-N058 · How much an organisation can absorb depends on two things. What it knows already, and how hard it tries.
+N058 · How much new knowledge an organisation can absorb depends on two things. What it knows already, and how hard it tries.
 > 6 C: "ABSORPTIVE CAPACITY = prior knowledge + intensity of effort"
 
 
@@ -206,7 +206,7 @@ N058 · How much an organisation can absorb depends on two things. What it knows
 N059 · There are organisations which make the same mistake every year. And others learn from it. Peter Senge wrote a book on this in nineteen ninety, the fifth discipline. He calls it the learning organisation.
 > 7 C: "LEARNING ORGANISATION: PETER SENGE, 'The Fifth Discipline' (1990)"
 
-N060 · Five disciplines. Each one wants to become better for himself. That is personal mastery. You know which pictures you have in your head, and you allow them to be doubted. Mental models.
+N060 · Five disciplines. Each one wants to become better for himself. That is personal mastery. You know which fixed pictures you carry in your head, and you let others question them. Mental models.
 > 7 C: "1. PERSONAL MASTERY · 2. MENTAL MODELS …"
 
 N061 · You want the same thing together, shared vision. You think together, team learning. And the fifth holds all the others together. You see how your work touches the next room. Systems thinking.
@@ -224,13 +224,13 @@ N064 · And in another one they all share one vision and work well in teams. But
 N065 · Personal mastery.
 > 7 C: "Personal mastery"
 
-N066 · You can also learn in two depths. The till is short, so you count more carefully next time. That is one loop. Or you ask, why do we still count by hand at all? That is the double loop. There you doubt the rule itself.
+N066 · You can also learn in two depths. The till is short, so you count more carefully next time. That is single-loop learning. Or you ask, why do we still count by hand at all? That is double-loop learning. There you doubt the rule itself.
 > 7 C: "ARGYRIS: SINGLE-LOOP: correct the error · DOUBLE-LOOP: question the assumption behind it"
 
 N067 · And Senge has a pair as well. If you only follow a change, you learn in an adaptive way. If you create something new before it is needed, it is generative.
 > 7 C: "SENGE: ADAPTIVE: copes with change · GENERATIVE: creates, anticipates"
 
-N068 · In the same corner of the paper stands total quality management. All people, every day, a little better, and always from the customer's side. Does this make a bank slower? No. Fewer mistakes, lower costs, a better name.
+N068 · Next to it stands total quality management. All people, every day, a little better, and always from the customer's side. Does this make a bank slower? No. Fewer mistakes, lower costs, a better name.
 > 7 C: "TQM: customer-focused, ALL employees, continual improvement → productivity ↑, defects ↓, cost ↓, image ↑"
 
 
@@ -245,7 +245,7 @@ N070 · What is it for? The bank reaches its goals. The people can do more and a
 N071 · To this belongs a look forward. The performance appraisal says how good she is on her chair today. The potential appraisal says what is still hidden in her, for a higher chair.
 > 8 C: "PERFORMANCE appraisal: present job · POTENTIAL appraisal: hidden ability for higher roles"
 
-N072 · And what does this chair ask for at all? You take the job apart, piece by piece, and write down which abilities each piece needs. That is competency mapping.
+N072 · And which skills does the higher chair really need? You take the job apart, piece by piece, and write down which abilities each piece needs. That is competency mapping.
 > 8 C: "COMPETENCY MAPPING: job → tasks → competencies needed (technical, managerial, human, conceptual)"
 
 N073 · The idea came from David McClelland, in nineteen seventy-three. Marks and intelligence tests do not tell you who will do well in the job, he said. Let people tell you what they really did in a difficult hour.
@@ -257,7 +257,7 @@ N074 · Life at work belongs to it too. Light and air, a decent meal, but also f
 N075 · But all this lives only in a bank where people can speak openly and try new things. Otherwise it is only paper.
 > 8 C: "ENABLING CULTURE: openness, trust, collaboration, initiative, risk-taking"
 
-N076 · And don't bring it into all branches on one morning. Some places first, some levels first, some departments first, and first the simple form.
+N076 · And don't bring the new system into all branches on one morning. Some places first, some levels first, some departments first, and first the simple form.
 > 8 C: "PHASING: geographical · vertical · functional · sophistication"
 
 
@@ -342,7 +342,7 @@ N100 · For the potential.
 ## With your own hands
 
 N101 · Now without the board. The four letters of SECI, please, and for each one, from where to where.
-> 11 C: "S ? · E ? · C ? · I ?" · H: 14 s
+> 11 C: "S ? · E ? · C ? · I ?" · H: 20 s
 
 N102 · Tacit to tacit. Tacit to explicit. Explicit to explicit. And explicit back to tacit.
 > 11 C: "S: T→T · E: T→E · C: E→E · I: E→T"
