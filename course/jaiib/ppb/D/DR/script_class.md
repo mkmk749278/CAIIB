@@ -196,7 +196,7 @@ N044 · My own name in the newspaper. The sunlight test.
 
 ## Tips, brothers, and gifts
 
-N045 · Somebody knows from a file that a firm will be sold, and buys its shares. How is it called, and who punishes it?
+N045 · Somebody knows from a file that a firm will be sold, and buys its shares. What is that called, and which authority punishes it?
 
 > 1 C: "Buys with inside news → ? regulator?" · H: 7 s
 
@@ -246,7 +246,7 @@ N056 · Ten. A woman leads it.
 
 ## Every day
 
-N057 · Ashwini asks what one does, if the chief orders something wrong. What do you tell her?
+N057 · Ashwini asks what to do if the chief orders something wrong. What do you tell her?
 
 > 1 C: "Wrong order from the chief → ?" · H: 5 s
 

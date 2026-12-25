@@ -220,7 +220,7 @@ N049 · And a man who only buys and sells, a shop, a wholesaler? He may register
 
 > 1 C: "RETAIL and WHOLESALE TRADE: only for priority sector lending"
 
-N050 · Nagaveni looks at her drums. And if I grow, do I lose everything on the next morning? No. Whoever moves up keeps the old benefits for three more years, except those on tax.
+N050 · Nagaveni looks at her drums. And if I grow, do I lose everything on the next morning? No. Anyone who moves up keeps the old benefits for three more years, except those on tax.
 
 > 1 C: "Moves UP: NON-TAX benefits stay for 3 YEARS"
 

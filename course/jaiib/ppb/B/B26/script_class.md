@@ -86,7 +86,7 @@ N018 · And they should all be poor, below the poverty line. But villages are no
 
 > 1 C: "Mostly BPL = BELOW THE POVERTY LINE"
 
-N019 · So one may let in some who are just above the line. Normally up to twenty per cent. In an exceptional case, up to thirty.
+N019 · So you may let in some who are just above the line. Normally up to twenty per cent. In an exceptional case, up to thirty.
 
 > 1 C: "APL = ABOVE THE POVERTY LINE: up to 20 % · exceptional 30 %"
 

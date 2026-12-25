@@ -276,7 +276,7 @@ N064 · No. On other goods that came to us in the course of business we have a g
 
 > 1 C: "GENERAL LIEN, s. 171 · NOT on safe custody or special purpose"
 
-N065 · And a borrower writes, I will not mortgage my land to anybody else. How is this called?
+N065 · And a borrower writes, I will not mortgage my land to anybody else. What is this called?
 
 > 1 C: "Promise not to charge the property → ?" · H: 5 s
 
@@ -442,7 +442,7 @@ N104 · Twenty-two. Sixteen is N-E-F-T, and twelve is I-M-P-S.
 
 > 1 C: "RTGS 22 · NEFT 16 · IMPS 12"
 
-N105 · For I-M-P-S one may use a small number with the mobile number. How many digits?
+N105 · For I-M-P-S you may use a small number with the mobile number. How many digits?
 
 > 1 C: "MMID: digits?" · H: 4 s
 

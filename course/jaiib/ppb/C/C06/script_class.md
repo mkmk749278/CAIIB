@@ -156,7 +156,7 @@ N035 · It drives day and night, since December twenty twenty.
 
 > 1 C: "24 × 7 since 14 December 2020"
 
-N036 · Who receives, pays nothing. Who sends, pays at most twenty-five rupees up to five lakh, and fifty above.
+N036 · The one who receives pays nothing. The one who sends pays at most twenty-five rupees up to five lakh, and fifty above.
 
 > 1 C: "Inward free · outward max Rs 25 (2 to 5 lakh) · Rs 50 (above 5 lakh), plus tax"
 

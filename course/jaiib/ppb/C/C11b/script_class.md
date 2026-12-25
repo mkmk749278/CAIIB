@@ -78,7 +78,7 @@ N016 · And if there are only walls and current, it is cold.
 
 > 1 C: "COLD SITE: only room and power, cheapest, slowest"
 
-N017 · Twice a year one must really do it. A whole working day long the bank runs from there, from the morning until the closing in the night.
+N017 · Twice a year a bank must really do it. For one whole working day it runs from there, from the morning until the closing at night.
 
 > 1 C: "DR DRILL: every HALF YEAR, one full working day, from Begin of Day to End of Day"
 
@@ -108,11 +108,11 @@ N023 · Keerthana wants to write to the newspaper at once. Thimmaiah wants to lo
 
 > 1 C: "What first?"
 
-N024 · First one shuts the door. The computer that is ill is cut off from the others, so that not more flows out. That is containment.
+N024 · First we shut the door. The computer that is ill is cut off from the others, so that no more data flow out. That is containment.
 
 > 1 C: "CONTAINMENT first: isolate, quarantine"
 
-N025 · And only then one cleans, and brings all back. And at the end one asks, how could that happen?
+N025 · And only then we clean, and bring everything back. And at the end we ask, how could that happen?
 
 > 1 C: "Then: remove · recover · learn"
 
@@ -162,7 +162,7 @@ N036 · First it gave the computer a place in court. A record in a computer coun
 
 > 1 C: "Section 4: ELECTRONIC RECORDS are legally valid"
 
-N037 · Who breaks into a strange computer, or damages it, pays for the damage. That is Section forty-three.
+N037 · Anyone who breaks into somebody else's computer, or damages it, pays for the damage. That is Section forty-three.
 
 > 1 C: "Section 43: damage, unauthorised access → COMPENSATION"
 
@@ -170,11 +170,11 @@ N038 · If he did it with bad intent, he goes to prison. Section sixty-six. Up t
 
 > 1 C: "Section 66: same act, DISHONEST → up to 3 YEARS or Rs 5 LAKH or both"
 
-N039 · Who uses your password as if he were you, that is identity theft. Sixty-six C.
+N039 · Using your password as if he were you is identity theft. That is sixty-six C.
 
 > 1 C: "Section 66C: IDENTITY THEFT → up to 3 years, Rs 1 lakh"
 
-N040 · And who plays the bank manager on the phone, cheats by a false person. Sixty-six D.
+N040 · And playing the bank manager on the phone is cheating by personation. That is sixty-six D.
 
 > 1 C: "Section 66D: CHEATING by personation, using a computer or phone → up to 3 years, Rs 1 lakh"
 

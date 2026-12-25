@@ -14,7 +14,7 @@ N001 · Vidya has cake on her chin, and you get a piece too, whether you want on
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · Five thousand rupees are on it, a gift from the grandfather. It was made by a company that is no bank. You were asked if one may do that.
+N002 · Five thousand rupees are on it, a gift from the grandfather. It was made by a company that is not a bank. You were asked if that is allowed.
 
 > 1 C: "Homework: a gift card from a non-bank company → allowed? how much?"
 
@@ -40,7 +40,7 @@ N007 · It is filled once, and then never again.
 
 > 1 C: "NOT reloadable"
 
-N008 · And one cannot get cash for it. But one may give it to somebody else, that is what it is for.
+N008 · And you cannot get cash for it. But you may give it to somebody else, that is what it is for.
 
 > 1 C: "No cash out · may be given to another person, used at shops"
 

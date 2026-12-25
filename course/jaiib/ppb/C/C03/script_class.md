@@ -24,7 +24,7 @@ N003 · Look up. On the roof there is a white dish, and it looks at the sky.
 
 ## Two families
 
-N004 · There are only two families of ways for a signal. In the first it is led along something that one can touch. A wire, a glass thread. Those are guided media. Medium only means the way on which a signal travels.
+N004 · There are only two families of ways for a signal. In the first it is led along something that you can touch. A wire, a glass thread. Those are guided media. Medium only means the way on which a signal travels.
 
 > 1 C: "GUIDED media: twisted pair, coaxial cable, optical fibre"
 
@@ -184,7 +184,7 @@ N041 · Half-duplex.
 
 ## Many on one line
 
-N042 · One more thing, and we go down again. A line costs a lot of money. So one does not leave it to one person.
+N042 · One more thing, and we go down again. A line costs a lot of money. So you do not leave it to one person.
 
 > 1 C: "Lines are expensive → share"
 

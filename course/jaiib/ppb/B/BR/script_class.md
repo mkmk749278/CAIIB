@@ -140,7 +140,7 @@ N031 · No. It is never compounded.
 
 > 1 C: "PENAL CHARGE, not compounded"
 
-N032 · One page tells him all costs. How is it called, and how many working days has he to think?
+N032 · One page tells him all costs. What is it called, and how many working days does he have to think?
 
 > 1 C: "One page with all costs → name? days?" · H: 7 s
 

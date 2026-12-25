@@ -36,11 +36,11 @@ N006 · Such news has a long name. Unpublished price sensitive information, U-P-
 
 > 1 C: "UPSI = UNPUBLISHED PRICE SENSITIVE INFORMATION"
 
-N007 · Who buys or sells shares while he has such news, does insider trading.
+N007 · Buying or selling shares while you have such news is insider trading.
 
 > 1 C: "INSIDER TRADING: buying or selling LISTED shares while having UPSI"
 
-N008 · And who only gives the tip, is in it as well. Also if he coughs.
+N008 · And the one who only gives the tip is guilty as well. Even if it is only a cough.
 
 > 1 C: "Giving the TIP is an offence too"
 
@@ -120,7 +120,7 @@ N026 · If one copies it from the computer without permission, the Information T
 
 > 1 C: "IT Act, s. 43: copying data without permission → compensation"
 
-N027 · And who has got data by a contract, and gives them away to hurt or to earn, goes to prison for up to three years.
+N027 · And if somebody has got data under a contract, and gives them away to hurt or to earn, the prison is up to three years.
 
 > 1 C: "IT Act, s. 72A: disclosure in breach of contract → up to 3 YEARS or Rs 5 LAKH"
 
@@ -150,7 +150,7 @@ N033 · At noon a contractor comes, and leaves an envelope under his newspaper. 
 
 > 1 C: "Envelope under the newspaper"
 
-N034 · Who works in a public sector bank, is a public servant before the law. And for him there is the Prevention of Corruption Act.
+N034 · Anyone who works in a public sector bank is a public servant before the law. And for public servants there is the Prevention of Corruption Act.
 
 > 1 C: "PREVENTION OF CORRUPTION ACT, 1988 (amended 2018)"
 
@@ -170,7 +170,7 @@ N038 · And if a firm lets its people pay bribes, the firm pays a fine. Unless i
 
 > 1 C: "Section 9: COMPANY fined, unless it had proper safeguards"
 
-N039 · And one more. Who earns forty thousand a month, and owns three houses, must explain it.
+N039 · And one more. An officer who earns forty thousand a month and owns three houses must explain it.
 
 > 1 C: "Section 13: wealth beyond known income = criminal MISCONDUCT"
 

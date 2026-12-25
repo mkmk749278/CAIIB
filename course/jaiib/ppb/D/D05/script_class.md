@@ -116,7 +116,7 @@ N025 · And what did we talk about with him, from the first day? Only of numbers
 
 > 1 C: "CAUSE 3: UNREALISTIC TARGETS"
 
-N026 · Whoever is measured only by numbers, will find a shortcut to the numbers. Sometimes past the customer.
+N026 · People who are measured only by numbers will find a shortcut to the numbers. Sometimes past the customer.
 
 > 1 C: "Only quantitative targets → shortcuts: mis-selling, false data, weak KYC"
 
@@ -136,7 +136,7 @@ N030 · That the cash is never checked.
 
 > 1 C: "Weak control = opportunity"
 
-N031 · A code that everybody knows, no fear of punishment, targets that are far too high. Which one is no cause of bad behaviour?
+N031 · A code that everybody knows, no fear of punishment, targets that are far too high. Which one is not a cause of bad behaviour?
 
 > 1 C: "Well-known code · no fear of action · unrealistic targets → not a cause?" · H: 6 s
 
@@ -154,7 +154,7 @@ N034 · Not punish at once. First teach. All of them, and not only once.
 
 > 1 C: "TRAINING for all, regularly, then consistent enforcement"
 
-N035 · And if something has already happened? Then one must not throw everything into one pot.
+N035 · And if something has already happened? Then you must not throw everything into one pot.
 
 > 1 C: "Something has happened"
 
@@ -166,7 +166,7 @@ N037 · For each one there is what fits to it. A word, a warning, or the door.
 
 > 1 C: "2. PROPORTIONATE action"
 
-N038 · Then one mends the cause. And one gives the people their courage back.
+N038 · Then the cause is put right. And the people get their courage back.
 
 > 1 C: "3. Remove the ROOT CAUSE · 4. restore CONFIDENCE"
 
@@ -264,11 +264,11 @@ N060 · Kathir sells the most policies. Four old people did not know what they h
 
 > 1 C: "Q1. Best seller lied, no action → effect?" · H: 7 s
 
-N061 · The others learn that one may do it.
+N061 · The others learn that it is allowed.
 
 > 1 C: "Misconduct becomes normal"
 
-N062 · Alagu presented his junior's plan as his own. How does one call that?
+N062 · Alagu presented his junior's plan as his own. What do we call that?
 
 > 1 C: "Q2. Junior's plan as his own → ?" · H: 5 s
 

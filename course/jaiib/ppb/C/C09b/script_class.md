@@ -48,7 +48,7 @@ N009 · And the postman between them.
 
 > 1 C: "AA: the carrier in between"
 
-N010 · He is a company that is no bank, and RBI has given him a certificate.
+N010 · He is a company, not a bank, and RBI has given him a certificate.
 
 > 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
 
@@ -162,7 +162,7 @@ N036 · And if the policeman himself uses it, RBI, to watch over us, that is sup
 
 > 1 C: "SUPTECH: used by the REGULATOR to supervise"
 
-N037 · RBI's own one is called DAKSH.
+N037 · The system of RBI itself is called DAKSH.
 
 > 1 C: "DAKSH = RBI's supervision system"
 
@@ -174,7 +174,7 @@ N039 · A bank buys a programme that writes its reports to RBI by itself. RBI bu
 
 > 1 C: "Bank's report tool · RBI's watching tool → names?" · H: 8 s
 
-N040 · The one of the bank is regtech, the one of RBI is suptech.
+N040 · The bank's tool is regtech, RBI's tool is suptech.
 
 > 1 C: "RegTech · SupTech"
 
@@ -204,7 +204,7 @@ N046 · Some banks let you write a word with a hash before it. Hash bal, and the
 
 > 1 C: "HASHTAG BANKING: commands with #, e.g. #bal, #mini"
 
-N047 · Before that one must register the account with the bank. And for a payment one needs a second proof, on a safe page.
+N047 · Before that you must register the account with the bank. And for a payment you need a second proof, on a safe page.
 
 > 1 C: "Register first · payments only with OTP / PIN on a secure page"
 

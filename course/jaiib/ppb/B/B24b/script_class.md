@@ -126,7 +126,7 @@ N027 · It is the Prime Minister's Employment Generation Programme, P-M-E-G-P.
 
 > 1 C: "PMEGP: PRIME MINISTER'S EMPLOYMENT GENERATION PROGRAMME"
 
-N028 · It started in two thousand eight, and two older schemes were melted into it. The one was for unemployed youth, the P-M-R-Y. The other was for villages, the R-E-G-P.
+N028 · It started in two thousand eight, and two older schemes were joined in it. The one was for unemployed youth, the P-M-R-Y. The other was for villages, the R-E-G-P.
 
 > 1 C: "2008-09: merger of PMRY (Prime Minister's Rozgar Yojana) + REGP (Rural Employment Generation Programme)"
 
@@ -210,7 +210,7 @@ N047 · Devamma went to school for only six years. Does that matter? For a small
 
 > 1 C: "Education"
 
-N048 · But for making things above ten lakh, or for a service above five lakh, one must have passed the eighth class.
+N048 · But for making things above ten lakh, or for a service above five lakh, you must have passed the eighth class.
 
 > 1 C: "Class VIII pass needed: manufacturing above Rs 10 LAKH · service above Rs 5 LAKH"
 
@@ -218,7 +218,7 @@ N049 · Her project costs twenty lakh. She looks at her feet. Then Keerthana has
 
 > 1 C: "20 lakh → class VIII needed · 9 lakh → not"
 
-N050 · Then she must go to a training of at least two weeks, before the gift comes. How one keeps books, how one sells.
+N050 · Then she must go to a training of at least two weeks, before the gift comes. How to keep books, how to sell.
 
 > 1 C: "EDP TRAINING (Entrepreneurship Development Programme): at least TWO WEEKS, mandatory"
 

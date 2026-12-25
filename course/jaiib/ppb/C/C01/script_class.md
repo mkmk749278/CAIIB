@@ -36,7 +36,7 @@ N006 · And if Basappa wanted money in Ballari? Then he had to come here. He was
 
 > 1 C: "Customer of ONE branch"
 
-N007 · So why did banks bring in computers? For faster service. For books that agree. For better figures for the head office, on which one can decide. And for more work done in a day.
+N007 · So why did banks bring in computers? For faster service. For books that agree. For better figures for the head office, so that they can decide well. And for more work done in a day.
 
 > 1 C: "OBJECTIVES: faster CUSTOMER SERVICE · better HOUSEKEEPING · reports for DECISIONS (MIS) · PRODUCTIVITY"
 
@@ -94,7 +94,7 @@ N020 · Total Branch Automation.
 
 > 1 C: "TBA"
 
-N021 · Which committee wanted the machines on the counters, the one of eighty-three, or the one of eighty-eight?
+N021 · Which committee wanted the machines on the counters, the first of eighty-three, or the second of eighty-eight?
 
 > 1 C: "Machines at the counter → 1983 or 1988?" · H: 5 s
 
@@ -132,7 +132,7 @@ N029 · The second kind also corrects small jumps by itself. It is called line-i
 
 > 1 C: "LINE-INTERACTIVE: corrects small voltage changes without the battery"
 
-N030 · And the best one never sleeps. All current always goes through it, so there is no gap at all. That is the online U-P-S. For servers one takes this one.
+N030 · And the best one never sleeps. All current always goes through it, so there is no gap at all. That is the online U-P-S. For servers you take this one.
 
 > 1 C: "ONLINE (double conversion): ZERO transfer time → for servers"
 

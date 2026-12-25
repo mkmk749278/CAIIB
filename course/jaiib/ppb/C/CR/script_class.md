@@ -56,7 +56,7 @@ N011 · The power fails. The box under the stairs has two main parts. Which ones
 
 > 1 C: "UPS: two parts?" · H: 6 s
 
-N012 · The rectifier and the inverter. For servers one takes the online kind, without any gap.
+N012 · The rectifier and the inverter. For servers you take the online kind, without any gap.
 
 > 1 C: "RECTIFIER + INVERTER · ONLINE = zero gap"
 
@@ -114,7 +114,7 @@ N025 · And in which shape is each one tied to every other one?
 
 > 1 C: "Every node to every node → ?" · H: 4 s
 
-N026 · In the mesh. It is the safest, and the dearest.
+N026 · In the mesh. It is the safest, and it costs the most.
 
 > 1 C: "MESH: highest fault tolerance, highest cost"
 
@@ -176,7 +176,7 @@ N040 · Bulk Note Acceptor, and cash recycler.
 
 > 1 C: "BNA (200 notes) · CASH RECYCLER"
 
-N041 · And in a shop one can take cash too. How much at once, and with which card not?
+N041 · And in a shop you can take cash too. How much at once, and with which card is it not allowed?
 
 > 1 C: "Cash at a shop: limit? not with?" · H: 7 s
 

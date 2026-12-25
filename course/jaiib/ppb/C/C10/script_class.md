@@ -188,7 +188,7 @@ N042 · We ourselves have duties too. We must have false pages and false apps lo
 
 > 1 C: "Banks: ANTI-PHISHING service to find and close false sites and apps"
 
-N043 · And our people in the computer room must know how thieves think. Who knows the tricks, sees them coming.
+N043 · And our people in the computer room must know how thieves think. If you know the tricks, you see them coming.
 
 > 1 C: "IT staff must know ATTACK PATTERNS → detect early, respond"
 
@@ -234,7 +234,7 @@ N053 · And a colleague writes to customers, reply with your PIN, so that we can
 
 > 1 C: "Q4. Bank asks for the PIN by SMS → ?" · H: 5 s
 
-N054 · Never. A bank does not ask for a PIN. Whoever does, is a thief.
+N054 · Never. A bank does not ask for a PIN. Anyone who does is a thief.
 
 > 1 C: "Bank never asks for PIN, OTP, password"
 

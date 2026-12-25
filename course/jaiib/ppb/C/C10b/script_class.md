@@ -70,7 +70,7 @@ N014 · That nobody changes anything secretly. Integrity, you know that from the
 
 > 1 C: "I = INTEGRITY: accurate and complete"
 
-N015 · And that it is there when one needs it. Availability.
+N015 · And that the data are there when you need them. Availability.
 
 > 1 C: "A = AVAILABILITY: there when needed"
 
@@ -184,7 +184,7 @@ N041 · And those that repair afterwards. They are corrective. A copy of everyth
 
 > 1 C: "3. CORRECTIVE: backup · disaster recovery · patches"
 
-N042 · In a list one thing often hides that is no guard at all. The load balancer. It only spreads the work over several computers, so that none gets tired.
+N042 · In a list one thing is often hidden that is not a guard at all. The load balancer. It only spreads the work over several computers, so that none gets tired.
 
 > 1 C: "LOAD BALANCER: spreads the work, NOT a security device"
 
@@ -210,7 +210,7 @@ N047 · The firewall.
 
 ## Four things done to data
 
-N048 · And then one can treat the data themselves. There are four ways, and they are easily mixed up.
+N048 · And then you can treat the data themselves. There are four ways, and they are easily mixed up.
 
 > 1 C: "Encryption · checksum · masking · backup"
 
@@ -226,7 +226,7 @@ N051 · One covers a part. On your bill there are only the last four digits of t
 
 > 1 C: "DATA MASKING: hides a part, e.g. XXXX 4821"
 
-N052 · And one keeps a second copy. That is the backup.
+N052 · And we keep a second copy. That is the backup.
 
 > 1 C: "BACKUP: a second copy"
 

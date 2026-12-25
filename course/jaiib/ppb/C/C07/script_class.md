@@ -194,7 +194,7 @@ N044 · And the third one sticks to the windscreen of every car out there. FASTa
 
 > 1 C: "FASTag (NATIONAL ELECTRONIC TOLL COLLECTION)"
 
-N045 · Whoever comes into that lane without one and pays in cash, pays double.
+N045 · Anyone who comes into that lane without one and pays in cash, pays double.
 
 > 1 C: "No FASTag, cash → DOUBLE toll"
 

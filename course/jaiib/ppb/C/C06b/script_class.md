@@ -86,7 +86,7 @@ N018 · He can look at his balance, and send small sums, up to five thousand rup
 
 > 1 C: "Balance · small transfers up to Rs 5,000"
 
-N019 · So one does not need a clever phone to be in the great system.
+N019 · So you do not need a clever phone to be in the great system.
 
 > 1 C: "UPI without internet"
 

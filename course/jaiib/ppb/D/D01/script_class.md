@@ -56,7 +56,7 @@ N011 · So values are inside, and ethics is between us.
 
 > 1 C: "VALUES inside, personal · ETHICS outside, shared"
 
-N012 · Honesty is dear to me. One must not keep the money of others. Which sentence is a value, and which one is ethics?
+N012 · Honesty is dear to me. You must not keep the money of others. Which sentence is a value, and which one is ethics?
 
 > 1 C: ""Honesty is dear to me" · "one must not keep others' money" → value? ethics?" · H: 8 s
 
@@ -74,7 +74,7 @@ N015 · Nobody. And still it would be wrong. So ethics is more than the law.
 
 > 1 C: "ETHICS goes BEYOND the law"
 
-N016 · The law draws the lowest line. Below it one goes to court. But much lies above it that is still not right.
+N016 · The law draws the lowest line. Below it you go to court. But much lies above it that is still not right.
 
 > 1 C: "Law = minimum · ethics = more"
 
@@ -134,11 +134,11 @@ N029 · False.
 
 ## Inside and outside
 
-N030 · A bank has two sides, like a house. What happens inside, and what one sees from the street.
+N030 · A bank has two sides, like a house. What happens inside, and what you see from the street.
 
 > 1 C: "Two DIMENSIONS of ethics"
 
-N031 · Inside there is our conscience. How the chief speaks to the peon. Whether one may tell a mistake without fear.
+N031 · Inside there is our conscience. How the chief speaks to the peon. Whether you may tell a mistake without fear.
 
 > 1 C: "INTERNAL: conscience, integrity of staff, culture, example of the leaders"
 
@@ -146,7 +146,7 @@ N032 · Outside there are the customers, RBI, the town, and the river behind the
 
 > 1 C: "EXTERNAL: fair to CUSTOMERS, open to REGULATORS, SOCIETY, ENVIRONMENT"
 
-N033 · And one does not live long without the other. Whoever lies to his own people, will soon lie to the customers.
+N033 · And the one does not live long without the other. A bank that lies to its own people will soon lie to its customers.
 
 > 1 C: "Inside and outside belong together"
 
@@ -184,7 +184,7 @@ N041 · It must be weighed against all the others. Those who saved with us, thos
 
 > 1 C: "Balance: shareholders ↔ depositors, borrowers, staff, regulators, community"
 
-N042 · Honesty, fairness, profit at any price, care for the town. Which one is no part of business ethics?
+N042 · Honesty, fairness, profit at any price, care for the town. Which one is not a part of business ethics?
 
 > 1 C: "Honesty · fairness · profit at any price · social care → not part?" · H: 5 s
 
@@ -236,11 +236,11 @@ N053 · It is an old joke, and it is not true. The paper calls it a myth.
 
 > 1 C: "MYTH"
 
-N054 · Most people who do something wrong in an office are not bad. They were tired, afraid, or in a hurry. For them one needs help, and not a sermon.
+N054 · Most people who do something wrong in an office are not bad. They were tired, afraid, or in a hurry. They need help, and not a sermon.
 
 > 1 C: "Ethics helps ordinary people in hard situations"
 
-N055 · And there are more such myths. That one cannot manage ethics. That it makes everybody the same. That it is only for giving to the poor.
+N055 · And there are more such myths. That ethics cannot be managed. That it makes everybody the same. That it is only for giving to the poor.
 
 > 1 C: "MYTHS: "cannot be managed" · "suppresses individuality" · "is only social work (CSR)""
 
@@ -262,7 +262,7 @@ N059 · Close the drawer. In Ranni, where the river comes out of the forest, Ann
 
 > 1 C: "Case: Pamba Commercial Bank, Ranni · Annamma"
 
-N060 · Biju says, I sold the lady the dearest card. She did not ask, so I did not tell her about the fee. No rule forbids it. What does Annamma say to him?
+N060 · Biju says, I sold the lady the most expensive card. She did not ask, so I did not tell her about the fee. No rule forbids it. What does Annamma say to him?
 
 > 1 C: "Q1. Fee not mentioned, no rule broken → right?" · H: 7 s
 
@@ -350,7 +350,7 @@ N080 · The same respect for everybody. And the last. Which myth about ethics do
 
 > 1 C: "Memory 3: one myth?" · H: 6 s
 
-N081 · That good people preach to bad people. Or that one cannot manage it.
+N081 · That good people preach to bad people. Or that it cannot be managed.
 
 > 1 C: "Myths"
 

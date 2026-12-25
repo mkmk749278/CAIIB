@@ -18,7 +18,7 @@ N002 · It is Puttamma's. She sits next to you and is a little frightened. You w
 
 > 1 C: "Homework: how much data does a bank have, and who may see it?"
 
-N003 · A great deal. Who may see it, comes in the next lesson. First we go down into the store, and look how all that is kept.
+N003 · A great deal. Who may see it is the subject of the next lesson. First we go down into the store, and look at how all that is kept.
 
 > 1 C: "First: how data is stored and used · next: who may see it"
 
@@ -40,11 +40,11 @@ N007 · The second is a question over many years. It is slow and deep. That is O
 
 > 1 C: "OLAP = ONLINE ANALYTICAL PROCESSING: questions over old, collected data → trends, decisions"
 
-N008 · So one takes the old data out of the shop, and brings it into a building of its own. The data warehouse.
+N008 · So the bank takes the old data out of the shop, and brings it into a building of its own. The data warehouse.
 
 > 1 C: "DATA WAREHOUSE: central store of historical data"
 
-N009 · There one may ask as long as one likes, and nobody at the counter waits.
+N009 · There you may ask as long as you like, and nobody at the counter waits.
 
 > 1 C: "Aim: reports, trends, MANAGEMENT DECISIONS"
 
@@ -184,7 +184,7 @@ N041 · Now the store is full. But a full store is not yet clever.
 
 > 1 C: "Data ≠ knowledge"
 
-N042 · Gowri lets a machine search in it. It finds something that nobody had asked for. Who buys wheat on Tuesdays and pays the school in March, pays back his loan almost always.
+N042 · Gowri lets a machine search in it. It finds something that nobody had asked for. People who buy wheat on Tuesdays and pay a school in March almost always pay back their loans.
 
 > 1 C: "Hidden pattern found"
 
@@ -264,7 +264,7 @@ N060 · In the transform step.
 
 > 1 C: "Transform"
 
-N061 · The card department wants a small store only for cards. How is it called?
+N061 · The card department wants a small store only for cards. What is that called?
 
 > 1 C: "Q3. Store for one department → ?" · H: 5 s
 

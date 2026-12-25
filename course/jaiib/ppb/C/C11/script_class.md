@@ -14,7 +14,7 @@ N001 · She does not say good morning, she says, please touch nothing. Then the 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · It is Bhargavi, and she rattles at our doors. Not at the one of the vault, at those in the computer.
+N002 · It is Bhargavi, and she rattles at our doors. Not at the vault door, but at the doors inside the computer.
 
 > 1 C: "INFORMATION SYSTEMS AUDITOR"
 
@@ -36,7 +36,7 @@ N006 · She has two questions. Is everything safe? And is it worth its money?
 
 > 1 C: "1. Assets and data SAFE? · 2. Resources used EFFICIENTLY and effectively?"
 
-N007 · She does not repair anything, and she builds nothing. Who builds the wall, should not judge the wall.
+N007 · She does not repair anything, and she builds nothing. The one who builds the wall should not judge the wall.
 
 > 1 C: "NOT her work: designing or installing systems"
 
@@ -160,7 +160,7 @@ N035 · At ten o'clock Bhargavi laughs for the first time. On our network there 
 
 > 1 C: "An empty server with a tempting name"
 
-N036 · It is a trap. A pot of honey. Whoever goes there, is a thief, because nobody honest has any business there.
+N036 · It is a trap. A pot of honey. Anyone who goes there is a thief, because nobody honest has any business there.
 
 > 1 C: "HONEYPOT: decoy system to attract attackers"
 
@@ -190,7 +190,7 @@ N042 · Keerthana's keyboard has a small glass for the finger. Why, asks Bhargav
 
 > 1 C: "BIOMETRIC"
 
-N043 · A password one knows. A card one has. But a finger one is.
+N043 · A password is something you know. A card is something you have. But your finger is you.
 
 > 1 C: "Know: password · have: card · ARE: biometric"
 

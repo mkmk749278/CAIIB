@@ -82,7 +82,7 @@ N017 · Our manager Gowri looks again. Of his six turns, one had failed. So he h
 
 > 1 C: "6 − 1 failed = 5 → free"
 
-N018 · Heavens, says Murugesh, one should always complain.
+N018 · You see, says Murugesh, it is always good to complain.
 
 > 1 C: "Refund"
 
@@ -142,7 +142,7 @@ N031 · What it cannot do is to think about you. It cannot give you a new overdr
 
 > 1 C: "NOT at an ATM: SANCTION of a new overdraft or loan limit"
 
-N032 · Some things one can do even at the machine of another bank. The National Financial Switch carries them.
+N032 · Some things you can do even at the machine of another bank. The National Financial Switch carries them.
 
 > 1 C: "VALUE-ADDED SERVICES on NFS, at any member bank's machine"
 

@@ -32,7 +32,7 @@ N005 · It is the code of ethics. It tells us who we want to be. But it says not
 
 > 1 C: "Who we WANT to be · general"
 
-N006 · Then she takes the thick one. There it is. Gifts, page nineteen. What one may take, up to which sum, and whom one must tell.
+N006 · Then she takes the thick one. There it is. Gifts, page nineteen. What you may take, up to which sum, and whom you must tell.
 
 > 1 C: "CODE OF CONDUCT: specific RULES: gifts, conflicts of interest, secrecy, records"
 
@@ -74,7 +74,7 @@ N015 · Thimmaiah asks what a broom has to do with business. A lot. Ethics in a 
 
 > 1 C: "BUSINESS ETHICS: moral principles applied to business decisions"
 
-N016 · Not only the great questions. How one sets a price. How one tells bad news. Whom one gives a job.
+N016 · Not only the great questions. How to set a price. How to tell bad news. Whom to give a job.
 
 > 1 C: "Policies · governance · daily decisions"
 
@@ -112,7 +112,7 @@ N024 · At eleven Gangadhar comes from the marketing department, with a box of n
 
 > 1 C: "Brochure: "12 %, safe and simple""
 
-N025 · Keerthana turns it over. At the bottom, in letters as small as ants, she reads that one can lose everything.
+N025 · Keerthana turns it over. At the bottom, in letters as small as ants, she reads that you can lose everything.
 
 > 1 C: "Risk in tiny print"
 
@@ -176,7 +176,7 @@ N039 · No.
 
 ## How it came to us
 
-N040 · It was not always so. Gowri knows it from her father, who was a stockbroker's clerk. In the eighties, he said, one did everything, if nobody saw it.
+N040 · It was not always so. Gowri knows it from her father, who was a stockbroker's clerk. In the eighties, he said, people did everything, if nobody saw it.
 
 > 1 C: "1980s: widespread CORRUPT practices in business"
 
@@ -192,7 +192,7 @@ N043 · All that has made business more honest, and not less. The paper likes to
 
 > 1 C: "SEBI and Clause 49 STRENGTHENED ethics"
 
-N044 · And in twenty seventeen SEBI asked a banker how one could do it still better. Uday Kotak.
+N044 · And in twenty seventeen SEBI asked a banker how it could be done still better. Uday Kotak.
 
 > 1 C: "UDAY KOTAK COMMITTEE, 2017 (SEBI): corporate governance of listed companies"
 

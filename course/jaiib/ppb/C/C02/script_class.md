@@ -90,7 +90,7 @@ N019 · On it the plug says Cat five e. It is good for one hundred metres, not m
 
 > 1 C: "Cat 5e: max 100 METRES for one piece"
 
-N020 · And if the store room is one hundred and sixty metres away? Then one puts something in the middle that wakes the signal up again.
+N020 · And if the store room is one hundred and sixty metres away? Then you put something in the middle that wakes the signal up again.
 
 > 1 C: "Longer → something in between"
 
@@ -202,7 +202,7 @@ N046 · The language of a computer is digital, only ones and zeros. An old telep
 
 > 1 C: "MODEM = MODULATOR-DEMODULATOR: digital ↔ analog"
 
-N047 · If two networks speak different languages, one needs an interpreter. That is the gateway.
+N047 · If two networks speak different languages, you need an interpreter. That is the gateway.
 
 > 1 C: "GATEWAY: translates between different protocols"
 
@@ -336,7 +336,7 @@ N078 · Thimmaiah explains it to Gowri, and for once he is right. Inside the hou
 
 > 1 M: centre "C02: the network of a branch" · "LAN: one building · MAN: city · WAN: branches and data centre" · "NIC with MAC address · Cat 5e, 100 m · Ethernet = technology" · "Hub: layer 1, to all, half-duplex · switch: layer 2, MAC, to one · router: layer 3, IP, between networks" · "Repeater strengthens · bridge joins parts · modem digital ↔ analog · gateway translates · firewall guards" · "HSM is not a network device"
 
-N079 · All eight cables of our desks run to one box in the middle. Is that the only way to do it? One could also hang them all on one long cable, or lay them in a circle.
+N079 · All eight cables of our desks run to one box in the middle. Is that the only way to do it? We could also hang them all on one long cable, or lay them in a circle.
 
 > 1 C: "Homework: other shapes → which one is best for a bank?"
 

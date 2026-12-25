@@ -18,7 +18,7 @@ N002 · He is a security guard, and he is late with his loan. If we report it, h
 
 > 1 C: "Homework: two right things against each other → how do we decide?"
 
-N003 · There is no trick that makes the pain go away. But there is a way to think, so that one can sleep afterwards.
+N003 · There is no trick that makes the pain go away. But there is a way to think, so that you can sleep afterwards.
 
 > 1 C: "A way of THINKING"
 
@@ -40,7 +40,7 @@ N007 · Is that a dilemma? No. That is only a temptation. There one side is simp
 
 > 1 C: "TEMPTATION: right against WRONG (bribe, fraud)"
 
-N008 · In us it feels the same, both make us sweat. So at the beginning one asks if there is a wrong side.
+N008 · In us it feels the same, both make us sweat. So the first question is always whether there is a wrong side.
 
 > 1 C: "First question: is one side simply wrong?"
 

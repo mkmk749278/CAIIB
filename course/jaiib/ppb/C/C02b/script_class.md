@@ -14,7 +14,7 @@ N001 · Hold this end of the string, please, and do not let go. We are in a scho
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
-N002 · You had to think of other shapes. In our branch every cable runs to one box in the middle. Could one do it differently?
+N002 · You had to think of other shapes. In our branch every cable runs to one box in the middle. Could it be done differently?
 
 > 1 C: "Homework: other shapes → which one is best for a bank?"
 
@@ -28,7 +28,7 @@ N004 · The shape of a network is called its topology.
 
 ## The star
 
-N005 · Keerthana puts the smallest girl into the middle. Seven children stand around her, and each one holds his own string to her. Whoever wants to tell something, tells it to her, and she passes it on.
+N005 · Keerthana puts the smallest girl into the middle. Seven children stand around her, and each one holds his own string to her. If a child wants to tell something, it tells her, and she passes it on.
 
 > 1 C: "STAR: each computer has its OWN link to ONE CENTRAL switch or hub"
 
@@ -40,7 +40,7 @@ N007 · Why? A boy lets go of his string. What happens? He is out, and all the o
 
 > 1 C: "One cable fails → only that computer is out"
 
-N008 · And one sees at once who it was. And if a new child comes, it needs only one more string.
+N008 · And you see at once who it was. And if a new child comes, it needs only one more string.
 
 > 1 C: "Easy to find the fault · easy to add a computer"
 
@@ -328,7 +328,7 @@ N075 · The most cable, and the highest cost.
 
 > 1 C: "Cost"
 
-N076 · The smallest girl explains it to her mother at the gate. I was the middle, and all hung on me. On the rope one cut was enough. In the circle one needs the ball. And when everybody was tied to everybody, nothing could stop us, but nobody could move.
+N076 · The smallest girl explains it to her mother at the gate. I was the middle, and all hung on me. On the rope one cut was enough. In the circle you need the ball. And when everybody was tied to everybody, nothing could stop us, but nobody could move.
 
 > 1 M: centre "C02b: shapes of a network" · "Star: central switch, most used in banks, one cable = one desk" · "Bus: one backbone, cheap, least secure, all fail" · "Ring: two neighbours, token, one direction" · "Mesh: each to each, highest fault tolerance, highest cost" · "Tree: stars on a backbone" · "Physical = layout · logical = data flow" · "IP packets · TCP order · HTTP web · SMTP mail · BPP ✗"
 
