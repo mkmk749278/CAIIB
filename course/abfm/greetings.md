@@ -80,3 +80,4 @@
 | D04 | Kabir has drawn something on the sheet that looks like a peanut.… | I knew it'd go on, he says. | Avinashi Knitwear Limited (Poongodi, Rahman) |
 | D10 | The card lies on the workbench, between screws. Saldanha, private equity. Kabir… | In her bag she has seven brochures from funds, all glossy, and all unread. | Kovai Medtech (Lakshmi) and Erode Spinning Mills (Rohan) |
 | D11b | Mr. Saldanha has come himself. He sits on the plastic chair in… | They look into every drawer. | Noyyal Forgings (Siddharth, Vivekanand) |
+| D07b | Loss, fifty lakh. That's written on the small paper, with the stamp… | Ponnappa takes a new sheet and draws four boxes on it. | Dewas Scan Labs (Shreya, Devendra) |

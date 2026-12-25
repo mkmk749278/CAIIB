@@ -1,6 +1,6 @@
-# D07b · "Three Years Without Tax" · CLASS EDITION (r1, with cue sheet)
+# D07b · "Three Years Without Tax" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 5 r2: 9 / 9 / 9.5 / 9; their points mended
 - Syllabus: D2.7 — tax exemptions and incentives for start-ups.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -141,7 +141,7 @@ N038 · Then this door is closed. That's why Mr. Ponnappa was so quick with the 
 
 ## The engineer's tax bill
 
-N039 · Thulir has a young engineer, Tamilselvan. The firm can't pay him much. So it promised him shares, by a stock option plan, an E-S-O-P. He may buy them for ten rupees each, although they're worth four hundred. When he does it, the tax office comes. You've received three hundred ninety for each share, it says. That's salary, so pay tax.
+N039 · Thulir has a young engineer, Tamilselvan. The firm can't pay him much. So it promised him shares. That's a stock option plan, an E-S-O-P. He may buy them for ten rupees each, although they're worth four hundred. When he does it, the tax office comes. You've received three hundred ninety for each share. That's salary. So pay tax.
 > 6 C: "STAFF SHARES ( ESOP ): pays ₹10, worth ₹400 → ₹390 taxed like SALARY"
 
 N040 · From what? He has shares and not a rupee more in his pocket, and nobody can sell shares of Thulir at the corner.
