@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280, initial-scale=1.0" />
+<title>CAIIB BFM — Risk Types and the Two Books</title>
+<link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<script src="room/tokens.js"></script>
+<script src="room/countdown.js"></script>
+<script src="room/calculator.js"></script>
+<script src="room/props.js"></script>
+<script src="shared.js"></script>
+<script src="chapters/ch1.js"></script>
+<script src="chapters/ch2.js"></script>
+<script src="chapters/ch3.js"></script>
+<script src="chapters/ch4.js"></script>
+<script src="chapters/ch5.js"></script>
+<script src="chapters/ch6.js"></script>
+<script src="chapters/ch7.js"></script>
+<script>
+(function () {
+  const svg = document.getElementById("scene");
+  const ALL = [].concat(
+    window.B01_CH1 || [],
+    window.B01_CH2 || [],
+    window.B01_CH3 || [],
+    window.B01_CH4 || [],
+    window.B01_CH5 || [],
+    window.B01_CH6 || [],
+    window.B01_CH7 || []
+  );
+
+  function findSeg(t) {
+    let lo = 0, hi = ALL.length - 1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      const s = ALL[mid];
+      if (t < s.t0) hi = mid - 1;
+      else if (t >= s.t1) lo = mid + 1;
+      else return s;
+    }
+    return ALL[ALL.length - 1];
+  }
+
+  window.renderAt = function (t) {
+    const seg = findSeg(t);
+    const body = window.B01Shared.renderSegment(seg, t);
+    svg.innerHTML = window.RoomTokens.defsSvg() + body;
+  };
+
+  window.renderAt(0);
+})();
+</script>
+</body>
+</html>
