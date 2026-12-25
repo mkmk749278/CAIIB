@@ -74,7 +74,7 @@ N015 · We are a trustee. No lien, no set-off on that money.
 
 ## Ten o'clock: show me your papers
 
-N016 · A young man wants to open an account. He has a passport, a voter card, and a PAN card. Which one is no officially valid document?
+N016 · Ten o'clock, the papers. A young man wants to open an account. He has a passport, a voter card, and a PAN card. Which one is not an officially valid document?
 
 > 1 C: "Passport · voter ID · PAN → not an OVD?" · H: 5 s
 
@@ -90,7 +90,7 @@ N019 · Fifty thousand rupees. One lakh may come in during a year, and ten thous
 
 > 1 C: "Balance 50,000 · credits 1 LAKH a year · withdrawals 10,000 a month"
 
-N020 · A company comes. Behind it there are people. From which share on do we look at the owner by name?
+N020 · A company comes. Behind it there are people. Above what percentage of the shares must we know the owner by name?
 
 > 1 C: "Company: beneficial owner above?" · H: 5 s
 
@@ -98,7 +98,7 @@ N021 · Above ten per cent.
 
 > 1 C: "More than 10 %"
 
-N022 · His papers must go into the central register. Within how many days?
+N022 · His K-Y-C papers must go into the central K-Y-C register. Within how many days?
 
 > 1 C: "KYC record to CKYCR within?" · H: 4 s
 
@@ -122,7 +122,7 @@ N027 · A cash transaction report, to the F-I-U, by the fifteenth of the next mo
 
 > 1 C: "CTR (above Rs 10 LAKH) → FIU-IND, by the 15th"
 
-N028 · And if it is only two lakh, but it smells? How fast?
+N028 · And if it is only two lakh, but it looks suspicious? Which report, and how fast?
 
 > 1 C: "Suspicious → report? within?" · H: 7 s
 
@@ -132,7 +132,7 @@ N029 · A suspicious transaction report, within seven working days, and not a wo
 
 ## Eleven o'clock: whose name is on the board
 
-N030 · Meghna is eleven, and she wants to run her account alone. May she?
+N030 · Eleven o'clock. Meghna is eleven, too, and she wants to run her account alone. May she?
 
 > 1 C: "Age 11, alone → ?" · H: 4 s
 
@@ -140,7 +140,7 @@ N031 · Yes, from ten years on. But it may never go into minus.
 
 > 1 C: "From 10 YEARS · never overdrawn"
 
-N032 · And under which law is one grown up at eighteen?
+N032 · And under which law is a person grown up at eighteen?
 
 > 1 C: "Grown up at 18: which Act?" · H: 6 s
 
@@ -188,7 +188,7 @@ N043 · The Memorandum of Association is the constitution, the Articles are the 
 
 > 1 C: "MOA = constitution, outside · AOA = internal rules"
 
-N044 · And how few people may found a public company?
+N044 · And how many people at least does it take to start a public company?
 
 > 1 C: "Public company: minimum members?" · H: 4 s
 
@@ -198,7 +198,7 @@ N045 · Seven. A private one, two.
 
 ## Twelve o'clock: money that sleeps
 
-N046 · An old passbook, nobody has touched the account for more than two years. What do we call it?
+N046 · Twelve o'clock. An old passbook, nobody has touched the account for more than two years. What do we call it?
 
 > 1 C: "No customer transaction for over 2 years → ?" · H: 5 s
 
@@ -252,7 +252,7 @@ N058 · Only the order from the income tax office reaches also into the future.
 
 ## One o'clock: lunch, and a false note
 
-N059 · The fan turns, the tiffins are open, and Keerthana finds three false notes in one bundle. Must she call the police?
+N059 · One o'clock. The fan turns, the tiffins are open, and Keerthana finds three false notes in one bundle. Must she call the police?
 
 > 1 C: "3 false notes in one transaction → FIR?" · H: 5 s
 
@@ -268,7 +268,7 @@ N062 · Never. He gets a receipt.
 
 > 1 C: "Impound, stamp, receipt"
 
-N063 · A man owes us for a loan, and he has bonds with us in safe custody. May we keep these bonds back for the loan?
+N063 · Now to our own rights. A man owes us for a loan, and he has bonds with us in safe custody. May we keep these bonds back for the loan?
 
 > 1 C: "Safe custody → lien?" · H: 5 s
 
@@ -284,7 +284,7 @@ N066 · A negative lien. It is only a promise.
 
 > 1 C: "NEGATIVE LIEN"
 
-N067 · Who signs for somebody else with a stamped paper that also binds strangers, what does he have: a mandate, or a power of attorney?
+N067 · Somebody signs for another person. His paper is stamped, and it counts outside the bank too. Is it a mandate, or a power of attorney?
 
 > 1 C: "Stamped, binds outsiders → mandate or POA?" · H: 5 s
 
@@ -294,7 +294,7 @@ N068 · A power of attorney.
 
 ## Two o'clock: paper that is worth money
 
-N069 · A piece of paper says, I promise to pay. Another one says, pay to Rudresh. Which one is the promissory note, which one the bill?
+N069 · Two o'clock, the cheques and their brothers. A piece of paper says, I promise to pay. Another one says, pay to Rudresh. Which one is the promissory note, which one the bill?
 
 > 1 C: ""I promise to pay" · "pay to Rudresh" → names?" · H: 7 s
 
@@ -368,7 +368,7 @@ N086 · Fourteen days. Up to five thousand rupees the indemnity alone is enough.
 
 ## Three o'clock: from far away
 
-N087 · Joseph works in Dubai. He has rent from a house here, and a salary from there. Into which two accounts?
+N087 · Three o'clock, the ones from far away. Joseph works in Dubai. He has rent from a house here, and a salary from there. Into which two accounts?
 
 > 1 C: "Rent in India · salary abroad → accounts?" · H: 7 s
 
@@ -392,7 +392,7 @@ N092 · One million dollars, after tax.
 
 > 1 C: "USD 1 MILLION"
 
-N093 · Our own people who send money abroad, how much in a year?
+N093 · And a resident of India who sends money abroad, how much may he send in a year?
 
 > 1 C: "LRS: per financial year?" · H: 5 s
 
@@ -418,7 +418,7 @@ N098 · FEMA of nineteen ninety-nine. It is a civil law. The old FERA was a crim
 
 ## Four o'clock: send it quickly
 
-N099 · Three lakh to Pune, at once. R-T-G-S. What is its smallest amount?
+N099 · Four o'clock, and everybody wants to send money. Three lakh to Pune, at once. R-T-G-S. What is its smallest amount?
 
 > 1 C: "RTGS minimum?" · H: 4 s
 
@@ -442,7 +442,7 @@ N104 · Twenty-two. Sixteen is N-E-F-T, and twelve is I-M-P-S.
 
 > 1 C: "RTGS 22 · NEFT 16 · IMPS 12"
 
-N105 · For I-M-P-S you may use a small number with the mobile number. How many digits?
+N105 · For I-M-P-S you may use the mobile number and the M-M-I-D. How many digits does the M-M-I-D have?
 
 > 1 C: "MMID: digits?" · H: 4 s
 
@@ -450,7 +450,7 @@ N106 · Seven.
 
 > 1 C: "7"
 
-N107 · A fire destroys a locker, and it was the bank's fault. How much must the bank pay at the most?
+N107 · Down in the vault, a fire destroys a locker, and it was the bank's fault. How much must the bank pay at the most?
 
 > 1 C: "Locker, bank's fault → liability?" · H: 5 s
 
@@ -468,11 +468,11 @@ N110 · The one for twenty.
 
 ## Five minutes to five: the angry ones
 
-N111 · Subbarao has complained, and the bank has not answered. After how many days may he go to the RBI Ombudsman?
+N111 · Five minutes to five, the angry ones. Subbarao has complained, and the bank has not answered. After how many days may he go to the RBI Ombudsman?
 
 > 1 C: "Ombudsman after?" · H: 5 s
 
-N112 · After thirty days. And then he has ninety days.
+N112 · After thirty days. And from then on he has ninety days to write to the Ombudsman.
 
 > 1 C: "30 days without answer → within 90 DAYS"
 
@@ -484,7 +484,7 @@ N114 · Thirty lakh rupees. In old books it is twenty. And three lakh for the tr
 
 > 1 C: "Rs 30 LAKH (old 20) + Rs 3 lakh"
 
-N115 · Another one goes to the consumer court instead. His thing cost forty lakh. Which commission?
+N115 · Another customer goes to the consumer court instead. What he bought cost forty lakh. Which commission must he go to?
 
 > 1 C: "Paid Rs 40 lakh → which commission?" · H: 6 s
 
@@ -508,7 +508,7 @@ N120 · The Right to Information Act of two thousand five. Thirty days.
 
 > 1 C: "RTI ACT, 2005: 30 DAYS · fee Rs 10"
 
-N121 · And if the officer is simply silent?
+N121 · And if the officer simply does not answer, what is the penalty?
 
 > 1 C: "Silent officer → penalty?" · H: 6 s
 

@@ -20,7 +20,9 @@ for d in (R / '.cache/jaiib/listen_in').glob(c + '_r*'):  # since 25 Dec 2026, 6
 def weak(d):
     """No report counts that finds nothing (no OLD / NEW edit) or scores below 8, nor one from a model below Neon (owner, 25 Dec 2026)."""
     x = ''.join(f.read_text(errors='ignore') for f in d.iterdir()) if d.is_dir() else ''
-    s = [float(v) for v in re.findall(r'(?<![\d.])(\d+(?:\.\d)?)\**\s*(?:/|out of)\s*\**10\b', re.sub(r'\\', '', '\n'.join(l for l in x.split('\n') if re.search(r'clarity|flow|exam|keep|scores', l, re.I)))) if float(v) <= 10][:4]
+    y = x.replace('\\', ''); s = []  # the score that follows each heading, never a '5/10 years' further on in the line
+    for w in ('clarity', 'flow', 'exam', 'keep|watch'):
+        m = [float(v) for v in re.findall(rf'(?i)(?:{w})[^0-9\n]{{0,45}}?(\d+(?:\.\d)?)\**\s*(?:/|out of)\s*\**10\b', y) if float(v) <= 10]; s += m[:1]
     return bool(x) and (len(s) < 4 or min(s) < 8 or not re.search(r'\bOLD\b', x) or bool(re.search(r'Model:.*(helium|hydrogen|flash|lite|nano)', x[:600], re.I)))
 for r in who:
     for k in [k for k in who[r] if weak(R / f'.cache/jaiib/listen_in/{c}_{r}{k}')]: print(f'{c} {r}{k}: Gemini {who[r].pop(k)} below 8, or names no fault, or a light model: does not count')

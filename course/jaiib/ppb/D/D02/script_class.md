@@ -74,7 +74,7 @@ N015 · Both are gone now. After that America made a strict law, the Sarbanes-Ox
 
 > 1 C: "SARBANES-OXLEY ACT, 2002 (SOX)"
 
-N016 · Since then the head of the firm and the head of its money must sign with their own names, that the figures are true.
+N016 · Since then, the head of the firm and the head of finance must sign with their own names that the figures are true.
 
 > 1 C: "Section 302: CEO and CFO CERTIFY the accounts personally"
 
@@ -124,7 +124,7 @@ N027 · The careful Fannie Mae.
 
 > 1 C: "Not a cause"
 
-N028 · One learnt from it. Today a part of a banker's bonus in our country is paid only years later.
+N028 · The world of banks learnt from it. Today a part of a banker's bonus in our country is paid only years later.
 
 > 1 C: "Lesson: part of the bonus is DEFERRED"
 
@@ -132,7 +132,7 @@ N029 · If things go wrong, the bank does not pay out the rest. That is called m
 
 > 1 C: "MALUS: unpaid bonus is STOPPED"
 
-N030 · And what he has already got, it may ask back. That is clawback.
+N030 · And what he has already received, the bank may take back. That is clawback.
 
 > 1 C: "CLAWBACK: paid bonus is TAKEN BACK"
 
@@ -178,7 +178,7 @@ N040 · What was done well, was what came after. The government put in new direc
 
 > 1 C: "Quick, open crisis management restored trust"
 
-N041 · And today auditors must change. One person after five years, a firm after ten.
+N041 · And today auditors must rotate: an individual auditor after five years, and an audit firm after ten.
 
 > 1 C: "AUDITOR ROTATION (Companies Act 2013): individual 1 term of 5 years · firm 2 terms of 5 years"
 
@@ -198,7 +198,7 @@ N045 · A firm has had the same audit firm for fourteen years. Is that allowed t
 
 > 1 C: "Same audit firm for 14 years → ?" · H: 5 s
 
-N046 · No. Ten years are the most.
+N046 · No. Ten years is the maximum.
 
 > 1 C: "2 × 5 years"
 
@@ -212,7 +212,7 @@ N048 · Think of a young man in our head office. He sees that two senior officer
 
 > 1 C: "Fear of revenge (RETALIATION)"
 
-N049 · Somebody who tells it all the same, is called a whistleblower. He blows the whistle, like the referee.
+N049 · Somebody who reports it anyway is called a whistleblower. He blows the whistle, like the referee.
 
 > 1 C: "WHISTLEBLOWER: reports wrong-doing"
 
@@ -258,7 +258,7 @@ N059 · Her bank is a private one. She has papers that show that two directors t
 
 > 1 C: "Q1. Private bank, proof, afraid → ?" · H: 7 s
 
-N060 · Write to the Reserve Bank, with her name and the proofs. Her name is protected.
+N060 · Write to the Reserve Bank, with her name and the evidence. Her name is protected.
 
 > 1 C: "RBI, Protected Disclosures"
 

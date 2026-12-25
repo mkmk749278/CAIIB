@@ -40,7 +40,7 @@ N007 · Number two. When do I get it back? Tomorrow Savithramma may stand here a
 
 > 1 C: "2. LIQUIDITY: money must come back in time for the depositors"
 
-N008 · Number three. Do we earn something? We pay interest to one, and wages, and the light. That is profitability.
+N008 · Number three. Do we earn something? We pay interest to depositors, salaries to staff, and the electricity bill. That is profitability.
 
 > 1 C: "3. PROFITABILITY"
 
@@ -124,7 +124,7 @@ N027 · The second is ours alone. We have lent for ten years what people can fet
 
 > 1 C: "LIQUIDITY RISK: long loans, short deposits"
 
-N028 · The third. The interest in the country moves, and what we earn becomes smaller. That is interest rate risk, or market risk.
+N028 · The third. Interest rates in the market move, and what we earn becomes smaller. That is interest rate risk, or market risk.
 
 > 1 C: "MARKET / INTEREST RATE RISK"
 
@@ -140,7 +140,7 @@ N031 · Is that also so when we lend to another bank? Yes. A bank can fall too. 
 
 > 1 C: "Loans to other BANKS: also within the 20 % limit"
 
-N032 · Our bank has a core capital of five thousand crore. A steel company wants eleven hundred crore from us alone. Can it have them?
+N032 · Our bank has a core capital of five thousand crore. A steel company wants a loan of eleven hundred crore from us alone. Can we sanction it?
 
 > 1 C: "Tier 1 = Rs 5,000 crore · one borrower wants Rs 1,100 crore → ?" · H: 9 s
 
@@ -182,7 +182,7 @@ N041 · In a partnership firm it is simple and hard. Each one for all, and all f
 
 > 1 C: "PARTNERSHIP: every partner JOINTLY AND SEVERALLY liable"
 
-N042 · In an L-L-P no partner pays from his own pocket. Only the L-L-P pays.
+N042 · In a Limited Liability Partnership, an L-L-P, no partner pays from his own pocket. Only the L-L-P pays.
 
 > 1 C: "LLP: partners NOT personally liable"
 
@@ -202,11 +202,11 @@ N046 · With a company we look at its birth paper, the memorandum. If it borrows
 
 > 1 C: "COMPANY: borrowing outside the MEMORANDUM = ULTRA VIRES, void"
 
-N047 · And I did not know it, does not help us. Everybody is treated as if he had read it.
+N047 · And it does not help the bank to say, we did not know. The law treats everybody as if he had read it.
 
 > 1 C: "Doctrine of CONSTRUCTIVE NOTICE"
 
-N048 · And from five crore on, counted over all banks, every firm or company needs its number with twenty digits, the L-E-I.
+N048 · And from five crore rupees onwards, counted across all banks, every firm or company needs its twenty-digit Legal Entity Identifier, the L-E-I.
 
 > 1 C: "Exposure Rs 5 crore + → LEI, 20 digits"
 
