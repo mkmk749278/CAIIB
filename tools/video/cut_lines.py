@@ -30,12 +30,14 @@ def script_lines(path):
 def script_holds(path):
     """Holds written in the cue sheet as "H: n s" under a line (class-edition scripts), {line id: seconds}."""
     body = open(path, encoding='utf-8').read().split('\n---\n', 1)[1]
-    out = {}
+    out = {}; last = None
     for para in re.split(r'\n\s*\n', body):
         m = re.match(r'([NMR]\d{2,3}[a-z]?) · ', para.strip())
+        # some scripts leave a blank line between the spoken line and its cue: the cue still belongs to it (AR, 25 Dec 2026: 0 of 30 pauses)
+        last = m.group(1) if m else last if para.strip().startswith('>') else None
         h = re.search(r'\bH: (\d+(?:\.\d+)?) s\b', para)
-        if m and h:
-            out[m.group(1)] = float(h.group(1))
+        if last and h:
+            out[last] = float(h.group(1))
     return out
 
 
