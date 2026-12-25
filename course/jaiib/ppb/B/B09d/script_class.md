@@ -1,6 +1,6 @@
 # B09d · "Two Banks, One House" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Fourth part of B09 (registering the charge: registrar, RoC, CERSAI)
+- Status: **c2 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (registration of charges, CERSAI, transfers that need a registered paper).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Raghavendra (house), Mrs D'Souza (steel mill). Case: Wan Commercial Bank, Telhara: Shraddhanand, Kokila, Imran, Sagar Oil Limited.
@@ -78,7 +78,7 @@ N016 · But only from that day. Whoever sleeps for a month stands a month furthe
 
 > 1 C: "No entry, no priority"
 
-N017 · So here are two banks. Bank one took the mortgage in March and entered it in June. A tax claim came in April. Would you be calm, as bank one?
+N017 · Now think of a bank that took a mortgage in March and entered it in June. In April came a tax claim against the owner. Would you be calm, if you were that bank?
 
 > 1 C: "Mortgage March · CERSAI entry June · tax claim April → calm?" · H: 7 s
 
@@ -148,7 +148,7 @@ N032 · The gift of the land.
 
 ## Telhara, Wan Commercial Bank
 
-N033 · In Telhara they grow cotton and bananas, near the river Wan. Shraddhanand at Wan Commercial Bank has two screens open today.
+N033 · Four people in another town need these books. In Telhara they grow cotton and bananas, near the river Wan. Shraddhanand at Wan Commercial Bank has two screens open today.
 
 > 1 C: "Case: Wan Commercial Bank, Telhara · Shraddhanand"
 

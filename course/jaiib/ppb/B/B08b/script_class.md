@@ -1,6 +1,6 @@
 # B08b · "A Heap of Papers and One Stamp" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B08 (loan documents, stamping, registration, limitation)
+- Status: **c2 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9/9/9/9 and 8.5/8.5/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1, B6.2 (types of documents, documentation).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somappa (brick kiln, sober), his son Mailari. Case: Burai Commercial Bank, Dondaicha: Shabana, Ganpat, Mr Marathe, Joel.
@@ -104,7 +104,7 @@ N022 · Somappa is one man, so he brings himself and his KYC. If two partners ow
 
 > 1 C: "INDIVIDUAL: KYC · FIRM: partnership deed + letter signed by ALL partners"
 
-N023 · A company brings its papers of birth, and a decision of its board that it may borrow. And the charge goes to the Registrar of Companies within thirty days.
+N023 · A company brings its Memorandum and its Articles, those are its rules, and the certificate of its birth. And it brings a board resolution, that it may borrow. And the charge goes to the Registrar of Companies within thirty days.
 
 > 1 C: "COMPANY: MOA, AOA, certificate of incorporation, BOARD RESOLUTION · charge with RoC in 30 days (CHG-1)"
 
@@ -182,7 +182,7 @@ N040 · No. It ended in April. A dead paper cannot be woken with this line. For 
 
 ## Dondaicha, Burai Commercial Bank
 
-N041 · In Dondaicha the whole street smells of chillies. Shabana at Burai Commercial Bank sneezes, and then she opens the first file.
+N041 · Do it once more at another desk. In Dondaicha the whole street smells of chillies. Shabana at Burai Commercial Bank sneezes, and then she opens the first file.
 
 > 1 C: "Case: Burai Commercial Bank, Dondaicha · Shabana"
 
@@ -262,7 +262,7 @@ N059 · The sanction letter.
 
 ## From memory
 
-N060 · His hand hurts, says Somappa, he has signed eleven times. Rest it, and answer. One. Which paper has the same stamp all over India?
+N060 · His hand hurts, says Somappa, he has signed eleven times. Rest it, and answer. One. Which loan paper has the same stamp all over India?
 
 > 1 C: "Memory 1: uniform stamp duty?" · H: 5 s
 

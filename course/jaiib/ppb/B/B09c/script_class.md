@@ -122,7 +122,7 @@ N026 · The usufructuary.
 
 ## A sale that is not really a sale
 
-N027 · Number four looks like a sale. Raghavendra would sell me his house today. But we write into the same paper: if he pays by the first of June, the sale is off. And if he does not pay, then it is a true sale.
+N027 · Number four is the mortgage by conditional sale, and at first it looks like a sale. Raghavendra sells us his house today. But we write into the same paper: if he pays by the first of June, the sale is off. And if he does not pay, then it is a true sale.
 
 > 1 C: "4. CONDITIONAL SALE, s. 58(c): OSTENSIBLE sale · paid → sale void, or property given back · not paid → sale becomes ABSOLUTE"
 
@@ -130,7 +130,7 @@ N028 · This condition must be in the same paper as the sale. If it is on a seco
 
 > 1 C: "Condition in the SAME document"
 
-N029 · And if he does not pay? Then I do not ask for a sale by the court. I ask the court to say that he can never get it back. That is called foreclosure.
+N029 · And if he does not pay? Then the bank does not ask for a sale by the court. It asks the court to say that he can never get it back. That is called foreclosure.
 
 > 1 C: "Remedy: FORECLOSURE, not sale · no personal liability"
 
@@ -160,7 +160,7 @@ N035 · So how many are there? Six. And for Thimmaiah's folder we have the name 
 
 ## Murtizapur, Purna Commercial Bank
 
-N036 · Over to Murtizapur, where two railway lines meet. Anjum at Purna Commercial Bank has a map of the town on the wall.
+N036 · Can you tell the six apart in another town? Over to Murtizapur, where two railway lines meet. Anjum at Purna Commercial Bank has a map of the town on the wall.
 
 > 1 C: "Case: Purna Commercial Bank, Murtizapur · Anjum"
 
