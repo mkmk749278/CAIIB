@@ -1,6 +1,6 @@
-# C07 · "How Does One Complain Against Glue?" · CLASS EDITION (r1, with cue sheet)
+# C07 · "How Does One Complain Against Glue?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
 - Syllabus: C4.2, C4.8, C6.3, C6.4 (second half), C6.5 (first half) — management takeover, the tribunal's door.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -57,7 +57,7 @@ N013 · Then the bank gives back the management. There's one exception. If the b
 
 ## A paper from the tax office
 
-N014 · Before we open Shivappa's letter, one small rule from the central register. The tax office has seized a house, because somebody didn't pay. It files that in the register with Form one, so that every bank can see it, and it pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
+N014 · Before we open Shivappa's letter, one small rule from the central register, CERSAI. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
 > 3 C: "ATTACHMENT → CENTRAL REGISTRY, Form I · TAX OFFICE: nil · COURT decree-holder: ₹50, from ₹5 lakh ₹100 · claim ₹3 lakh → ?" · H: 6 s
 
 N015 · Fifty rupees.

@@ -84,7 +84,8 @@ D14,"How a machine senses, decides and moves: agents, control and the tools",D4.
 D14b,"The tools: libraries, pipelines and testing a model",D4.6 D4.7 D4.8 D4.9
 D15,"AI at the bank: where it helps, where it may harm",D4.3 D4.4 D4.10
 D16,From data to decision: the essentials and the types of analytics,D5.1 D5.2
-D17,"What analytics is built from, and big data",D5.3 D5.4
+D17,"Data mining: steps, warehouse, five tools, text, pictures",D5.3
+D17b,"Big data: five Vs, Hadoop, Spark, data lake, cloud",D5.4
 D18,"Website, phone and the reason for it all",D5.5 D5.6 D5.7
 D19,Green finance: the ISO standards and the best practice in the world,D6.1 D6.3
 D20,"Building green finance: bonds, loans, labels and risks",D6.2

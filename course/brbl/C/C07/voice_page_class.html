@@ -1,0 +1,150 @@
+<title>C07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A question with a stamp on it + Somebody else on his chair + A paper from the tax office + Two rooms, one old law + Until when? + Which city? + Case: Yadgir Fort Bank + Six tickets + Now you answer him (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "How does one complain against glue? That's really what's written there, in blue ink. And a stamp for an answer was in the envelope too. Imran laughs. Savitri doesn't. He's allowed to ask, she says, and we have to answer him honestly, even if it goes against us. So today we'll change sides. We'll look at it all with Shivappa's eyes. What if the bank not only glues something on the gate, but takes the whole management? Where's the door for his complaint, and until when is it open? One number out of this class was asked eight times. Before the glue there were four doors for the bank, and one of them was to take over the management. Why would a bank want the directors' chairs, and not simply the gate? Because a running business can be worth more than its machines. Suppose the bank had chosen that door, with a big company. Then two newspapers carry it. One in English, the other in an Indian language. And from that day on, who's still sitting on the directors' chairs? Nobody. The old ones have left their office, from that moment on. New ones come. And who picks them, the company tribunal or the bank? The bank, the secured creditor. Or the reconstruction company, if it has bought the loan. The shareholders are angry, and want to elect their own director. Can they? No. What they decide only counts if the bank agrees. And the managing director, whose contract had three more years to run, asks for money for losing his chair. Does he get it? No. Not one rupee. But two months' salary from before are still open. Does he lose them too? No, he may claim them. What he's earned is his. What he would have earned isn't. And if the whole debt's been paid back one day? Then the bank gives back the management. There's one exception. If the bank or the reconstruction company turned debt into shares in the meantime, and now owns the controlling part. Then it stays. Before we open Shivappa's letter, one small rule from the central register, CERSAI. It protects a bank from surprise claims on a property. The tax office has seized a house. It files that in the register with Form one, so that every bank can see it. It pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay? Fifty rupees. Back to the letter. The room in which one complains is called the Debts Recovery Tribunal, DRT. One floor higher there's the Appellate Tribunal, DRAT. These rooms have been there since a law of nineteen ninety-three. So can SARFAESI have built them? No, that one's from two thousand two. The law that built them is called the Recovery of Debts Act. In it, the first room is in section three, the upper one in section eight. What one hands in at the first room is an application. And in the upper one? An appeal. If you mix up the two words, you mix up all the numbers after them. Now Shivappa's question. The glue came on the tenth of June. What can he complain about, that Savitri wrote back to him with her reasons in May? Or only about the sheet on the gate? Only against the sheet. As long as the bank only writes letters, the door's closed. It opens with the first step against his property. And now the number that was asked eight times. The door stays open for forty-five days. Not thirty, not sixty. Twenty days are left in June. From the tenth of June, which day is the last? The twenty-fifth of July. And money for the first room? Think of Mardia Chemicals. The old rule wanted seventy-five per cent of the debt before anybody listened. What became of it? It was struck down. So today he pays only the fee, and deposits nothing. Is it only open to big borrowers? Must the debt have a certain size, before he may come here? There's none. No lowest one, and no highest. The twenty lakh that you may have in your head, that's a different door. It's for the bank, when it sues somebody there. And not only the borrower may come. Think of somebody who rents a room there. Who else may come? Anyone who's hurt by the step. A tenant, or a guarantor like the aunt who gave her house as security. Only the fee may be a different one for them. There's such a tribunal in Bengaluru, and in Hyderabad there's one too. The mill's in Raichur. Where may he go? Where the bank's action happened, or where the property is located. And a third one's possible as well. Think of his account. Which place is the third? There where the branch is. And if somebody lives in Srinagar? In the old books it says there, go to the district judge. What's it today? Just as everywhere, the Debts Recovery Tribunal. The special rule has been gone since twenty twenty. Five marks from Yadgir. Chandrakala bakes bread, her loan is three lakh. On the fifth of August, Yadgir Fort Bank took possession of her bakery. She's got a tenant upstairs, Devaraj. In the newspaper an adviser says, below twenty lakh, nobody may go to the tribunal, and one must first lay down three quarters. Question one. May she go to the tribunal with three lakh? Yes. There's no limit there. Question two. What does she have to deposit? Nothing. Question three. Twenty-six days are left in August. Until when does she have time? Until the nineteenth of September. Question four. May Devaraj go there too? Yes. Any person who's aggrieved. Question five. Is that what she hands in an appeal or an application? An application. Six tickets to the tribunal. Each one costs an answer. One. How many days for the application? Forty-five. Two. Under which Act was the tribunal founded? The one from nineteen ninety-three. Three. The bank takes over the management. How many newspapers? Two. One of them in English. Four. Compensation for the lost director's chair? None. Five. Can one go to the tribunal against the bank's reply to the objection? No. Six. Who appoints the new directors? The secured creditor. Write Shivappa his answer, in your head. Where does he go, until when, what does it cost, and what can he complain about? To the Debts Recovery Tribunal. Within forty-five days from the bank's step. Without a deposit, and whatever the size of the debt. And only against the step, not against the letters before it. Next time an angry customer asks you how he can complain about you, tell him. It's the shortest way to being believed. Savitri writes it all to him, on one page, with the address and the date. Imran reads it and says, you're helping him against us. Yes, she says, and puts the stamp on it. Two weeks later the postman brings something thick. On the front it says, Krishna Rice Mills against Kumaradhara Bank. And on page two there's a date, and Imran goes pale."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

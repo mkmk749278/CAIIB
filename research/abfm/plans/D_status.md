@@ -9,6 +9,7 @@
 - **D07** = steps 1 to 5 (stages, incubators, angel funds), **D07b** = steps 6 to 8 (section 140, losses, staff shares, angel tax). Split 25 Dec 2026: two sets of numbers.
 - **D13** = steps 1 to 3 (history, uses, Google names), **D13b** = steps 4 to 6 (neural networks). Split 25 Dec 2026.
 - **D14** = steps 1 to 3 (control, agents, robots), **D14b** = steps 4 to 6 (tools, pipelines, testing a model).
+- **D17** = steps 1 to 4 (data mining), **D17b** = steps 5 to 7 (big data). Split 25 Dec 2026.
 - **D24** = steps 1 to 3 (birth and clock of a SPAC), **D24b** = steps 4 to 6 (who sits at the table, the locked account).
 
 ## One set of numbers for Thulir Dryers

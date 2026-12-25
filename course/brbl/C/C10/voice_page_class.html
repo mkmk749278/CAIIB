@@ -1,0 +1,150 @@
+<title>C10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Eleven twenty + Six letters that nobody can spell out + Three words with R + What goes in, and by when? + Small money + Out of the book again + Case: Hampi Road Bank + Six entries + Without the screen (N001–N059)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N059", "text": "Eleven twenty in the morning. That's what it says on the screen, behind a date from four years ago. Imran has written it down on the back of Mister Damle's card, and underlined it. It could be worth four crore, he says. Because the Town Co-operative Bank has a paper on the same mill. Two banks, one gate. Who comes first? To answer that, there's a register for the whole country. Today we'll see what it is, what has to go in, what it costs, and how one gets out of it again. The clock's for next time. Everyone in the bank says CERSAI, and hardly anybody knows what it means. In the paper, the full form was asked three times. I'll say it once slowly. Central Registry, of Securitisation, Asset Reconstruction, and Security Interest, of India. Now you. Which three things stand between Central Registry and India? Securitisation, asset reconstruction, and security interest. It was set up by the Central Government, not by the RBI. In the options there's the Companies Act too. But look at the three things. Under which Act was it set up? The SARFAESI Act, section twenty. Why does one need it? In the past somebody could take his title deeds, and copies of them, to three banks, and all three gave a loan on the same house. The exam calls this multiple financing. Today the second bank looks first. Whom does that look protect, the borrower or the lenders? The lenders. And it isn't only for houses. Machines, stock, trade marks, they can all go in. If a company gives a security, we already register that with the Registrar of Companies. Is that dropped now? No. Both. The one doesn't replace the other. Now three words that begin almost the same, and they're laid out in the options for you to stumble over. Registry, that's the office. Registrar, that's the person. And the third, that's the book in which it's all written? The Register. And who appoints the Registrar? The Central Government again. The book is kept at the head office, and today it's in a computer. That counts the same as paper. The bank writes three kinds of things into it. If loans are sold and turned into receipts. If they're reconstructed. And, the most frequent, if somebody gives a security. When Shivappa left his title deeds here, what had to be filed? The security interest. This is section twenty-three. And now the question that's been asked nine times. Think carefully before you say thirty. Within how many days must it be filed? There's no limit any more. The thirty-day limit was in the old law, and it has been removed. If thirty days is in the options and no limit as well, then take no limit. Then one could take one's time, says Imran. You could, says Savitri. But you'll see next time what each hour can cost. And if we give him more on the same mill later, two crore instead of one? That's a change. Who has to file it, Shivappa or we? We. The one who holds the security, always. What does it cost? Very little. For a new security, on a loan up to five lakh, fifty rupees, and above that, a hundred. If loans are sold to a reconstruction company, five hundred. And when everything's been repaid and the entry goes out, nothing. Now work it out for one morning. A loan of four lakh fifty thousand, new. A loan of eighteen lakh, new, with a godown and machines together, that's one single fee. A basket sold to an A-R-C. And one repaid loan. How much together? Six hundred fifty rupees. Somebody has paid back everything. Now he wants to sell his house, and the register still shows the bank's charge on it. The bank has thirty days to report that it's paid. He paid on the tenth of March. Until when must it be reported? Until the ninth of April. So here they are again, the thirty days. For going in, there's none. For coming out, thirty. And if the bank forgets it? The customer writes to the Registrar himself. The Registrar sends the bank a notice, why is this still there? The bank gets at most fourteen days for its answer. And if it doesn't answer at all? Then the entry is taken out. Five marks from Hampi. Dyamavva runs a small guest house. Hampi Road Bank lends her four lakh and takes her title deeds as security. Farooq files it only after fifty days. On the sixth of October, three years later, she pays back the last rupee. The bank reports it on the twentieth of November. Question one. Is the filing after fifty days too late in law? No. There's no limit now. But it was careless. Question two. What did it cost? Fifty rupees. Question three. Twenty-five days are left in October. By when should the repayment have been reported? By the fifth of November. Question four. So was it late, and by how many days? Yes, by fifteen days. Question five. Dyamavva could have complained in the meantime. To whom? To the Central Registrar. Six entries on the screen. Fill in what's missing. One. Which section set up the registry? Twenty. Two. Who appoints the Registrar? The Central Government. Three. In how many days must a new security be filed? There's no limit. Four. And a repayment? Thirty. Five. The bank gets a show cause notice. How long, at most? Fourteen days. Six. Does CERSAI replace the filing with the Registrar of Companies? No. Turn the screen off. What does CERSAI stand for? And how does something get in, and out again? Central Registry of Securitisation, Asset Reconstruction and Security Interest of India. In by the bank, for fifty or a hundred rupees, without a limit. Out within thirty days, for nothing. Have you repaid a loan yourself? Then look whether it's really gone from the register. It costs less than a cup of tea. Imran finds the second line. The Town Co-operative Bank, two years after ours, at four in the afternoon. Does an afternoon count less than a morning, he asks. Savitri laughs. Not the hour, she says. The order. And now I'll call their manager."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
