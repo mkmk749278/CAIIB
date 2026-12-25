@@ -18,7 +18,7 @@ N002 · Siraj stands beside him with his phone. Hassan in Basra needs money befo
 
 > 1 C: "Homework: a letter with a red line?"
 
-N003 · The red line said: give this man some money already now, before there is any ship. That is a red clause letter of credit.
+N003 · The red line said: give this man some money in advance, before there is any ship. That is a red clause letter of credit.
 
 > 1 C: "RED CLAUSE LC: ADVANCE to the exporter BEFORE shipment (written in red ink in old days)"
 
@@ -32,7 +32,7 @@ N005 · And then Thimmaiah finds one with a green line. It does the same, and on
 
 > 1 C: "GREEN CLAUSE LC: the same advance + WAREHOUSING / storage at the port"
 
-N006 · So red is money before the ship. Green is money before the ship, and the store. This pair has come more than fifteen times.
+N006 · So red is money before the ship. Green is money before the ship, plus storage at the port. This pair has come more than fifteen times.
 
 > 1 C: "Red: advance · green: advance + storage"
 
@@ -104,7 +104,7 @@ N022 · And the fourth. Some letters name one bank where Hassan must take his pa
 
 > 1 C: "RESTRICTED: only the named bank may negotiate"
 
-N023 · If no bank is named, he may go to any bank that wants to do it.
+N023 · If no bank is named, it is an unrestricted letter, and he may go to any bank that is willing.
 
 > 1 C: "UNRESTRICTED / open: ANY bank willing to negotiate"
 
@@ -214,7 +214,7 @@ N048 · And a letter says, payment ninety days after sight. Which pair does that
 
 > 1 C: "Q4. "90 days after sight" → ?" · H: 5 s
 
-N049 · It is a usance letter.
+N049 · The pair of sight and usance, and it is a usance letter.
 
 > 1 C: "Usance LC"
 

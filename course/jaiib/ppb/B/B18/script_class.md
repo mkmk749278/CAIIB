@@ -116,7 +116,7 @@ N025 · On Velu's letter there is a second name, a petrol company. So the bank a
 
 > 1 C: "CO-BRANDED CARD: bank + partner, e.g. an oil company, airline, shop"
 
-N026 · What has the petrol company from it? Velu will fill his tank there, because he gets points. More customers, more sales, and they stay.
+N026 · What does the petrol company get out of it? Velu will fill his tank there, because he gets points. More customers, more sales, and they stay.
 
 > 1 C: "Partner gains: more customers, sales, LOYALTY"
 
@@ -272,7 +272,7 @@ N062 · All of it, the minimum, or in equal parts. Second. What may the partner 
 
 > 1 C: "Memory 2: partner's role?" · H: 5 s
 
-N063 · Only market it. And the last. Three times: to close a card, to be called late, to be called asleep?
+N063 · Only market it. And the last. Three time limits: to close a card, to be called late, to be called asleep?
 
 > 1 C: "Memory 3: closure · past due · inactive?" · H: 9 s
 
