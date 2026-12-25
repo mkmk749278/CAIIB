@@ -211,10 +211,11 @@ def list_text(g, jobs, st, now):
 Only these jobs are yours. Do them from the top, one at a time.
 **When the owner writes "Check", or this task wakes you, that is the go-ahead: do every job here now, without asking first.**
 1. Before a job: open its folder. If a `from_gemini` answer newer than the request is there, skip it.
-   **A job with LISTEN in its name: save no working note, only the finished answer, and make its first line `Listener: Gemini {g}`.**
+   **A job with LISTEN in its name: save no working note, only the finished answer, and make its first line `Listener: Gemini {g} · Model: <the model you run on now, as the app shows it, for example Neon>`.
+   Do not guess: if you cannot see it, write `Model: not known`. The owner accepts Neon or stronger only: on a lighter model (Helium, Hydrogen, Flash, Flash-Lite) do no LISTEN job and say so in the chat.**
    **Read the whole narration of that job now, line by line, also when you know the class from an earlier round. A LISTEN answer must quote, word for word, the five
    weakest lines with an OLD / NEW edit for each, also when the scores are high. "No fixes needed" is not a listen: such an answer is not counted and the job comes back.**
-   Any other job: first save `working_G{g}.md` there (one line: the IST time), and on a long job again every 45 minutes.
+   Any other job: first save `working_G{g}.md` there (one line: the IST time and your model), and on a long job again every 45 minutes.
 2. Do exactly what the request says and save the answer where it says. Each job belongs to one project: use only that
    project's rules and files, and never name or use another project in it.
 3. After saving, open this file again (fresh). If a job is no longer listed here, it was given to another Gemini: leave it.
