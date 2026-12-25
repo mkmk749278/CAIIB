@@ -32,7 +32,7 @@ N005 · In the spread there are our work and our profit. And there is the risk t
 
 > 1 C: "SPREAD = operating / business mark-up + CREDIT RISK PREMIUM"
 
-N006 · The mill has the best mark in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour, it is the risk.
+N006 · The mill has the best credit rating in the country. The bakery is good, but one broken oven can hurt it. So on the same day the mill pays less on top. That is not a favour, it is the risk.
 
 > 1 C: "Better credit rating → smaller risk premium"
 

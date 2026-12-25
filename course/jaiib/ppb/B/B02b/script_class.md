@@ -136,7 +136,7 @@ N030 · No. IFCI is itself a lender.
 
 > 1 C: "IFCI: development financial institution, NOT a rating agency"
 
-N031 · And inside our own bank we give Imtiaz a mark too. The weaker the mark, the more risk we carry, and the higher his interest.
+N031 · And inside our own bank we give Imtiaz a credit rating too. The weaker the rating, the more risk we carry, and the higher his interest.
 
 > 1 C: "Internal CREDIT RATING / scoring model → sets the RISK PREMIUM"
 
