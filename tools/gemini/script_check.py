@@ -22,6 +22,7 @@ def main(p):
         if "!" in txt: out.append(f"{nid}: exclamation mark")
         if re.search(r"\*\*|\[H|\[C|\(pause", txt): out.append(f"{nid}: a mark or tag inside the voice")
         for b in BAN:
+            if b == "golden rule" and "treat others" in t.lower(): continue  # the exam's own name in an ethics class (JAIIB PPB D03b)
             if re.search(r"\b" + re.escape(b) + r"\b", low.replace("common seal", "").replace("crisp-d-m", "")): out.append(f"{nid}: '{b}'")
         if len(re.findall(r",", txt)) >= 7: out.append(f"{nid}: a list read aloud ({txt.count(',')} commas): put it on the card, say what the items share")
         if not cues: out.append(f"{nid}: no cue line '> …' under it")

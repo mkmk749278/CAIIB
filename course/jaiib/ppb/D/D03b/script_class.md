@@ -24,7 +24,7 @@ N003 · There is no trick that makes the pain go away. But there is a way to thi
 
 ## Is it a dilemma at all?
 
-N004 · First our manager Gowri asks something that many forget. Is it two right things against each other? Or a right one against a wrong one?
+N004 · First our manager Gowri asks something that many forget. Is it two right things against each other, or a right one against a wrong one? That comes first.
 
 > 1 C: "Right against right? Or right against wrong?"
 
@@ -40,7 +40,7 @@ N007 · Is that a dilemma? No. That is only a temptation. There one side is simp
 
 > 1 C: "TEMPTATION: right against WRONG (bribe, fraud)"
 
-N008 · In us it feels the same, both make us sweat. So ask at the beginning, is there a wrong side?
+N008 · In us it feels the same, both make us sweat. So at the beginning one asks if there is a wrong side.
 
 > 1 C: "First question: is one side simply wrong?"
 
@@ -174,11 +174,11 @@ N039 · In five steps. See the problem, and collect the facts.
 
 > 1 C: "1. SEE the issue, collect FACTS"
 
-N040 · Who is hit by it, and what does the law say?
+N040 · Then see who is hit by it, and what the law says.
 
 > 1 C: "2. Who is AFFECTED? LAW, policy?"
 
-N041 · Which ways are there, through all three glasses?
+N041 · Then look for all the ways, through all three glasses.
 
 > 1 C: "3. Weigh the OPTIONS"
 
@@ -208,7 +208,7 @@ N047 · In some books there is a small compass for managers, with four words. Pu
 
 > 1 C: "4P COMPASS: PURPOSE · PRINCIPLE · PEOPLE · POWER"
 
-N048 · What do I want? What do I believe? Whom does it hit? And what can I really do?
+N048 · What do I want, what do I believe, whom does it hit, and what can I really do.
 
 > 1 C: "Aim · values · affected people · what is in my power"
 
