@@ -171,7 +171,7 @@ N047 · One point two five. Above five crore, banks take a stricter method, and 
 
 ## Is the shed perhaps his?
 
-N048 · Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. Paid-up capital of fifteen crore. From where on?
+N048 · Before sanctioning any loan, a bank must also check who really controls the firm, so Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. Paid-up capital of fifteen crore. From where on?
 > 7 C: "SUBSTANTIAL INTEREST ( Banking Regulation Act ): > 10% of paid-up capital or ₹2 crore, whichever is LESS · paid-up ₹15 crore → ?" · H: 9 s
 
 N050 · One and a half crore. It's less than two.

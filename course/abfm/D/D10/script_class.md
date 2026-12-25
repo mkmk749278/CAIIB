@@ -315,5 +315,5 @@ N090 · In common are the pot, the unlisted firms, the say and the exit. And the
 N091 · Look at the firms in your street. Which would be a sapling, and which a mango tree?
 > 11 C: "Your task: name one VC firm and one PE firm from your own town, and why"
 
-N092 · Kabir puts the card into the shoe box. We're a sapling, he says. But where does a man like that get the money, and when does he give it back? Mr. Ponnappa looks at the clock. He calls it, he says, when he needs it. And then somebody in a pension fund gets very busy.
-> 11 C: "Next time: the THREE CATEGORIES, and how a fund CALLS its money"
+N092 · Kabir puts the card into the shoe box. We're a sapling, he says. But who keeps an eye on people like that? Mr. Ponnappa nods at Swathi. Ask your mail, he says. In her bag she has seven brochures from funds, all glossy, and all unread.
+> 11 C: "Next time: SEBI's THREE DRAWERS for funds, and shares that a listed firm sells in private"

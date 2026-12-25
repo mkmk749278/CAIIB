@@ -57,3 +57,5 @@
 | B14 | Look, says Jacinta. Here it says, sent. Eleven past two. And the… | Whose money would it have been? | Kumbhashi Lagoon Bank, Kumbhashi (Netra, Solomon) |
 | B19 | The box is no bigger than a matchbox, red, with a brass… | And the company needs forty lakh. | Hattiangadi Hill Bank, Hattiangadi (Betty, Ismail) |
 | B15 | Nikhil has laid ten coins into a bowl. This is half past… | And this here is my mother's land. | Trasi Beach Bank, Trasi (Ramola, Godwin) |
+| C04 | On the first of June, says Rukmini. In the rain. I brought… | Did anybody ever ask me? | Koppal Fort Bank (Neelamma, Dawood): delivery 5 March, repaired 15 March → appointed day 31 March; 45 days → 29 April; 1,00,000 at 1.5 % for 2 months = 3,022.50 |
+| C04b | In front of the council there are two chairs, and they're close… | He gave it to her, he says softly. | Kushtagi Market Bank (Parvathamma, Mehboob): award 3,60,000 → deposit 2,70,000 |
