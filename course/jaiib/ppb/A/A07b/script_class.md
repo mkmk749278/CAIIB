@@ -178,7 +178,7 @@ N040 · The hall gets louder. Kumaraswamy has his phone in his hand. Forty thous
 
 > 1 C: "Unauthorised debit · customer shared nothing"
 
-N041 · Nobody of us made a mistake, says Gowri, not you and not the bank. Somebody broke in from outside. Then only one thing matters: how fast you tell us.
+N041 · Neither of us made a mistake, says Gowri, not you and not the bank. Somebody broke in from outside. Then only one thing matters: how fast you tell us.
 
 > 1 C: "Third-party breach: neither bank nor customer at fault"
 

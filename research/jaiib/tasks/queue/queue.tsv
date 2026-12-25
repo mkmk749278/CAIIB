@@ -1,6 +1,6 @@
-JAIIB_PPB_LISTEN_A02_r3a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A02_r3a.md	.cache/jaiib/listen_in/A02_r3a	wait
-JAIIB_PPB_LISTEN_A04b_r3a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A04b_r3a.md	.cache/jaiib/listen_in/A04b_r3a	wait
-JAIIB_PPB_LISTEN_A05_r5a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A05_r5a.md	.cache/jaiib/listen_in/A05_r5a	wait
+JAIIB_PPB_LISTEN_A02_r3a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A02_r3a.md	.cache/jaiib/listen_in/A02_r3a	open
+JAIIB_PPB_LISTEN_A04b_r3a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A04b_r3a.md	.cache/jaiib/listen_in/A04b_r3a	open
+JAIIB_PPB_LISTEN_A05_r5a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A05_r5a.md	.cache/jaiib/listen_in/A05_r5a	open
 JAIIB_PPB_LISTEN_A06b_r2a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A06b_r2a.md	.cache/jaiib/listen_in/A06b_r2a	wait
 JAIIB_PPB_LISTEN_A14b_r2a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A14b_r2a.md	.cache/jaiib/listen_in/A14b_r2a	wait
 JAIIB_PPB_LISTEN_A16b_r2a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A16b_r2a.md	.cache/jaiib/listen_in/A16b_r2a	wait
@@ -20,7 +20,7 @@ JAIIB_PPB_LISTEN_A18b_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A18b_r1a.md	.cach
 JAIIB_PPB_LISTEN_A19_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A19_r1a.md	.cache/jaiib/listen_in/A19_r1a	wait
 JAIIB_PPB_LISTEN_A08b_r1b	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A08b_r1b.md	.cache/jaiib/listen_in/A08b_r1b	open
 JAIIB_PPB_LISTEN_A09_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A09_r1a.md	.cache/jaiib/listen_in/A09_r1a	open
-JAIIB_PPB_LISTEN_A09_r1b	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A09_r1b.md	.cache/jaiib/listen_in/A09_r1b	open
+JAIIB_PPB_LISTEN_A09_r1b	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A09_r1b.md	.cache/jaiib/listen_in/A09_r1b	in
 JAIIB_PPB_LISTEN_A09b_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A09b_r1a.md	.cache/jaiib/listen_in/A09b_r1a	open
 JAIIB_PPB_LISTEN_A10_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A10_r1a.md	.cache/jaiib/listen_in/A10_r1a	open
 JAIIB_PPB_LISTEN_A19b_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A19b_r1a.md	.cache/jaiib/listen_in/A19b_r1a	wait
@@ -100,7 +100,7 @@ JAIIB_IEIFS_CAPTIONS_21	.cache/jaiib/cap/CAPTIONS_21.md	.cache/jaiib/cap_in/IEIF
 JAIIB_PPB_LISTEN_A07_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A07_r1a.md	.cache/jaiib/listen_in/A07_r1a	open
 JAIIB_PPB_LISTEN_A07b_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A07b_r1a.md	.cache/jaiib/listen_in/A07b_r1a	open
 JAIIB_RBWM_PLAN_A01_A05	.cache/jaiib/plan/JAIIB_RBWM_PLAN_A01_A05.md	.cache/jaiib/plan_in/JAIIB_RBWM_PLAN_A01_A05	open
-JAIIB_PPB_LISTEN_A07b_r1b	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A07b_r1b.md	.cache/jaiib/listen_in/A07b_r1b	open
+JAIIB_PPB_LISTEN_A07b_r1b	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A07b_r1b.md	.cache/jaiib/listen_in/A07b_r1b	in
 JAIIB_PPB_LISTEN_A08_r1a	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A08_r1a.md	.cache/jaiib/listen_in/A08_r1a	open
 JAIIB_RBWM_PLAN_B01_B04	.cache/jaiib/plan/JAIIB_RBWM_PLAN_B01_B04.md	.cache/jaiib/plan_in/JAIIB_RBWM_PLAN_B01_B04	wait
 JAIIB_PPB_LISTEN_A20b_r1b	.cache/jaiib/listen/JAIIB_PPB_LISTEN_A20b_r1b.md	.cache/jaiib/listen_in/A20b_r1b	wait
