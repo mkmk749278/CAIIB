@@ -84,3 +84,4 @@
 | D06b | Her name's Charulata, and her paper has nine pages. On the first… | Now comes the money in portions, and the tax office. | Punjai Solar Pumps (Devaki, Iqbal) |
 | D06 | Forty-one slides. Yazhini has been working on them for two nights. The… | And read mine before you sign them. | Karamadai Leaf Plates (Vennila, Suresh) |
 | D05 | On the form from the State there's a box. Is your firm… | A what? | Gobi Drone Sprayers (Malarvizhi, Imtiyaz) |
+| D07 | Kabir has a shoe box on top of the cupboard. In it… | Ponnappa takes it out of his hand very quickly. | Palani Prosthetics (Sivagami, Elango) |

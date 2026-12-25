@@ -36,7 +36,7 @@ N006 · A founder in the exam believes, my investor has bought ordinary shares, 
 N007 · Shares aren't a debt. There's no day on which they have to be paid back. The investor gets out by selling.
 > 2 C: "EQUITY is not repayable debt · the investor leaves by an EXIT"
 
-N008 · So venture capital means: experts put money into young, unlisted firms with new ideas, for a share. Usually a small one, not the majority. It has four marks, and you can see all of them at this table.
+N008 · So venture capital means: experts put money into young, unlisted firms with new ideas, for a share. Usually a small one, not the majority. It has four features, and you can see all of them at this table.
 > 2 C: "VENTURE CAPITAL: managed risk money · young, innovative, unlisted firms · equity or CCPS · MINORITY share, 10% to 30%"
 
 N009 · One. High risk and high return. Out of ten firms many die, and one or two must bring back everything.
@@ -75,7 +75,7 @@ N018 · On Charulata's wall hangs a list with nine names. A pension fund, an ins
 N019 · Limited, because their risk is limited. They can lose what they promised, and no more. And in return they keep out of it. They don't choose any firms and don't sign any contracts.
 > 3 C: "LP: PASSIVE · loses at most what it COMMITTED"
 
-N020 · And who chooses? That's the general partner. That's Charulata's house. It puts in a little itself, manages the fund, and answers for it.
+N020 · And who chooses? That's the general partner. That's Charulata's firm. It puts in a little itself, manages the fund, and is responsible for it.
 > 3 C: "GENERAL PARTNER ( GP ): manages, decides, puts in 1% to 5% · unlimited liability"
 
 N021 · In India the form is different, mostly a trust or an L-L-P. But the two roles are the same, and the exam asks for the roles.
@@ -100,7 +100,7 @@ N026 · First the investors get back all their money. Then they get a minimum re
 > 4 C: "HURDLE RATE: minimum yearly return ( IRR ) for the LPs BEFORE the manager gets carried interest · often about 8%"
 
 N027 · The exam has asked for it in fifteen ways, and always meant the same. The minimum yearly return that the investors must get before the manager gets carried interest. Its name?
-> 4 C: "minimum IRR for investors before carried interest = ?" · H: 4 s
+> 4 C: "minimum IRR for investors before carried interest = ?" · H: 5 s
 
 N028 · Hurdle rate. Is it a promise? Does the fund guarantee the eight percent?
 > 4 C: "is the 8% GUARANTEED?" · H: 5 s
@@ -156,17 +156,17 @@ N043 · The third one leads the deal. She negotiates the term sheet with you, li
 N044 · And behind the plant sits Charulata. She's a partner. She fetches the money from the pension funds, she decides in the committee, and she sits on the board later.
 > 5 C: "PARTNER: RAISES money from LPs · final DECISION in the INVESTMENT COMMITTEE · board seat"
 
-N045 · I say what somebody does, you say the desk. He checks the accounts of Thulir and visits two farmers. She argues about the price. She says yes or no.
-> 5 C: "checks accounts, visits farmers = ? · argues about the price = ? · yes or no = ?" · H: 9 s
+N045 · I say what three people do, you say the desk for each. He checks the accounts of Thulir and visits two farmers. She argues about the price. She says yes or no.
+> 5 C: "checks accounts, visits farmers = ? · argues about the price = ? · yes or no = ?" · H: 13 s
 
 N046 · Associate, principal, partner.
 > 5 C: "ASSOCIATE · PRINCIPAL · PARTNER"
 
-N047 · And there's a guest at the window with a laptop, the entrepreneur in residence. He once founded two firms himself. The house gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
+N047 · And there's a guest at the window with a laptop, the entrepreneur in residence, E-I-R. He once founded two firms himself. The house gives him a desk, he advises the others, and thinks about his third firm. When he founds it, Charulata may look at it first.
 > 5 C: "ENTREPRENEUR IN RESIDENCE ( EIR ): experienced founder, hosted by the fund · advises · house gets the FIRST LOOK at the next firm"
 
-N048 · In the exam it's only three letters, E-I-R. What was the R?
-> 5 C: "EIR: the R = ?" · H: 4 s
+N048 · What does the fund get for the desk?
+> 5 C: "EIR gets a desk → the fund gets = ?" · H: 5 s
 
 N049 · Residence. He lives in the house for a while, so to speak. The State has a scheme with the same name, under NIDHI, but there young founders get a monthly grant.
 > 5 C: "EIR in a fund: adviser · NIDHI-EIR: a State fellowship for new founders"
@@ -195,10 +195,10 @@ N055 · No. Money earns on money, too. For four years you need the fourth root o
 N056 · Forty-one point four percent. Check it. One point four one four, multiplied by itself four times, gives four again.
 > 6 B: "√4 = 2 · √2 = 1.4142 · IRR = 41.4% · 1.4142⁴ = 4 ✓"
 
-N057 · And from the class about the term sheet you still know what she gets if it goes badly. Her share is twenty percent, she put in ten crore, and Thulir is sold for thirty. She has to choose. Ten back, or twenty percent of thirty?
+N057 · And if it goes badly? Then she has a liquidation preference, the right to get her money back first. Her share is twenty percent, she put in ten crore, and Thulir is sold for thirty. She has to choose. Ten back, or twenty percent of thirty?
 > 6 B: "1 × non-participating: ₹10 crore or 20% × 30 = ? → she takes ?" · H: 9 s
 
-N058 · Ten. The other would be only six. And if she participates? Then she takes the ten, and twenty percent of the twenty that are left.
+N058 · Ten. The other would be only six. And if she participates? Then she takes the ten, and twenty percent of the twenty that are left. How much is that?
 > 6 B: "participating: 10 + 20% × 20 = ?" · H: 6 s
 
 N059 · Fourteen.
@@ -219,13 +219,13 @@ N062 · Charulata's fund has three hundred crore. How much must her house put in
 N063 · Two and a half percent would be seven and a half crore. Less is five. So five.
 > 7 B: "7.5 > 5 → ₹5 CRORE"
 
-N064 · And for the angel fund? You still know it from the shoe box. Half a percent of each deal or fifty thousand. Was that the lower or the higher?
-> 7 C: "ANGEL FUND: 0.5% per deal or ₹50,000 → LOWER or HIGHER?" · H: 5 s
+N064 · And for an angel fund it's half a percent of each deal, or fifty thousand, whichever is higher. A deal of two crore. How much must the manager put in?
+> 7 C: "ANGEL FUND: 0.5% per deal or ₹50,000, the HIGHER · deal ₹2 CRORE → ?" · H: 8 s
 
-N065 · The higher. A large fund takes the lower, an angel fund the higher.
-> 7 C: "large fund: LOWER · angel fund: HIGHER"
+N065 · Half a percent would be one lakh, and that's more than fifty thousand. So one lakh. A large fund takes the lower, an angel fund the higher.
+> 7 B: "2,00,00,000 × 0.5% = ₹1,00,000 > 50,000 · large fund: LOWER · angel fund: HIGHER"
 
-N066 · Three more things about angel funds that weren't in the shoe box. They may only put money into start-ups that don't belong to a large group. If the group sells more than three hundred crore, it's out.
+N066 · Three more things about angel funds. They may only put money into start-ups that don't belong to a large group. If the group sells more than three hundred crore, it's out.
 > 7 C: "ANGEL FUND → start-ups NOT related to a group with turnover above ₹300 CRORE"
 
 N067 · Old angel funds that had investors without that accreditation have time to change until the end of March twenty twenty-seven. And since July twenty twenty-six they can file their offer paper without a merchant banker.

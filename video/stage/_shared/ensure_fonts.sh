@@ -4,6 +4,9 @@
 set -euo pipefail
 BUNDLE="${1:?Usage: ensure_fonts.sh <bundle_dir>}"
 mkdir -p "$BUNDLE/fonts"
+# our own copy first (SIL OFL, licence files beside them): the download site answered 503 and stopped AR r1 and AR r3 (25 Dec 2026)
+OWN="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/fonts"
+for f in Caveat.ttf DMSans.ttf; do [[ -s "$BUNDLE/fonts/$f" || ! -s "$OWN/$f" ]] || cp "$OWN/$f" "$BUNDLE/fonts/$f"; done
 
 COMMIT="ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9"
 CAVEAT_URL="https://raw.githubusercontent.com/google/fonts/${COMMIT}/ofl/caveat/Caveat%5Bwght%5D.ttf"

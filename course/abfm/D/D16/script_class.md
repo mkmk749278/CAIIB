@@ -12,7 +12,7 @@
 
 ## Three months on a stick
 
-N001 · Kabir puts a small stick on the table, blue, from some trade fair. On it are the numbers of a thousand dryers for three months. He's looked at it for two evenings. I see numbers, he says. Only numbers.
+N001 · Kabir puts a small blue pen drive on the table, from some trade fair. On it are the numbers of a thousand dryers for three months. He's looked at it for two evenings. I see numbers, he says. Only numbers.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Mr. Ponnappa doesn't look at the stick at all. He looks at Kabir. What do you want to know? he asks.
@@ -39,7 +39,7 @@ N007 · And who has to understand such numbers? Only the man with three screens?
 
 ## In the right order
 
-N008 · Now the road. The exam gives you the steps mixed up. At the very beginning stands the question. Kabir says, I want to know why so many farmers ring up.
+N008 · Now the road, from the question to the answer. The exam gives you the steps mixed up. At the very beginning stands the question. Kabir says, I want to know why so many farmers ring up.
 > 3 C: "0 DEFINE THE PROBLEM first"
 
 N009 · Then you collect. The dryers' numbers are your own. The weather comes from outside. Which one is first-party data?
@@ -51,11 +51,8 @@ N010 · The dryers'. The weather, from outside, is third-party data.
 N011 · And they lie in three heaps. The sales are with Kabir, the repairs with Yazhini, the letters with the cook. No heap knows of the others. Such heaps are called silos, like closed towers for grain.
 > 3 C: "DATA SILOS: closed heaps that don't talk to each other → join them"
 
-N012 · Then comes the part that nobody likes. One farmer's in there three times. For one the village is missing. For one it says, temperature nine hundred. You have to clean that. How much of the whole time does it take?
-> 3 C: "2 CLEAN: wrong, old, missing, double → share of the time ?" · H: 5 s
-
-N013 · Sixty to eighty percent. The largest part of all.
-> 3 C: "60% to 80%"
+N012 · Then comes the part that nobody likes. One farmer's in there three times. For one the village is missing. For one it says, temperature nine hundred. You have to clean that, and it takes sixty to eighty percent of the whole time, the largest part of all.
+> 3 C: "2 CLEAN: wrong, old, missing, double → 60% to 80% of the TIME"
 
 N014 · If they have two hundred fifty hours, and seventy percent go into cleaning, how many hours are left for thinking?
 > 3 B: "250 × 70% = ? · left = ?" · H: 9 s
@@ -78,10 +75,10 @@ N019 · And now an exam question on which a wrong key was printed. A bank wants 
 N020 · Collect. Offers come at the end, when you know whom to send them to.
 > 3 C: "COLLECT customer data → analyse → segment → then offers"
 
-N021 · There's also a longer road, from the world of data mining, with seven steps. Clean, join, choose, bring into shape. Then you dig. Then you check whether the find's worth anything, and show it. Which step is the digging?
+N021 · There's also a longer road, from the world of data mining, with seven steps. One is to clean. Two is to join. Three is to choose. Four is to bring into shape. In five, you dig. In six, you check whether the find's worth anything. In seven, you show it. Which of the seven is called data mining?
 > 3 C: "KNOWLEDGE DISCOVERY ( KDD ): 1 CLEAN · 2 INTEGRATE · 3 SELECT · 4 TRANSFORM · 5 ? · 6 EVALUATE · 7 PRESENT" · H: 6 s
 
-N022 · The fifth. Data mining is only one step on this road, not the whole of it.
+N022 · The fifth, the digging. It's only one step on this road, not the whole of it.
 > 3 C: "5 DATA MINING"
 
 
@@ -102,16 +99,16 @@ N026 · And then there's a fourth whom the exam loves. He walks through the firm
 N027 · He does three things. Take Thulir's workshop. Today a repair takes nine days. How it is now. In English, as is.
 > 4 C: "1 AS-IS analysis: how is it TODAY? · repair: 9 days"
 
-N028 · In future it should take three. That's to be. And what's missing in between? A store for spare parts, and a second mechanic. What's that called?
-> 4 C: "2 TO-BE: how SHOULD it be? 3 days · 3 what's missing between = ?" · H: 5 s
+N028 · In future it should take three. That's to be. And what's missing in between? A store for spare parts, and a second mechanic. That's the gap analysis. So Kabir writes, today every order is typed in twice. Which of the three is that?
+> 4 C: "2 TO-BE: how SHOULD it be? 3 days · 3 GAP: what's missing between · "today typed in twice" = ?" · H: 5 s
 
-N029 · Gap analysis.
-> 4 C: "3 GAP analysis"
+N029 · As is.
+> 4 C: "AS-IS"
 
-N030 · Which of these isn't a kind of business analysis: as is, to be, gap? Or do all three belong to it?
+N030 · One paper asked, which of these isn't a kind of business analysis, as is, to be, or gap?
 > 4 C: "NOT a type: as-is / to-be / gap / ALL ARE TYPES ?" · H: 5 s
 
-N031 · All three belong to it.
+N031 · All three are. So the right option was, all of them belong to it.
 > 4 C: "ALL THREE are types"
 
 N032 · And what must he be able to do? Listen, think, solve problems, be exact, deal with people. In the exam the list also says, advanced programming. Does he need that?
@@ -123,7 +120,7 @@ N033 · Programming isn't needed. He must understand people, not write code.
 
 ## What and why
 
-N034 · Now the four questions. Kabir sorts the calls. January forty, February fifty-five, March ninety. That's a number and a bar, nothing else. What happened?
+N034 · Now the four questions. Kabir sorts the calls. January forty, February fifty-five, March ninety. That's a number and a bar, nothing else. What happened? This is called descriptive.
 > 5 C: "1 DESCRIPTIVE analytics: WHAT HAPPENED? · calls 40 → 55 → 90 · sums, averages, dashboards"
 
 N035 · It's the simplest and the most used. The monthly report of your branch is like that. Does it say why?
@@ -132,7 +129,7 @@ N035 · It's the simplest and the most used. The monthly report of your branch i
 N036 · No. Only that it is so.
 > 5 C: "✗ only WHAT"
 
-N037 · So Kabir digs. Which dryers are they? Which district? Seventy of the ninety come from the coast. And all of them say, the sensor's rusted. Salty air. That's the second question.
+N037 · So Kabir digs. Which dryers are they? Which district? Seventy of the ninety come from the coast. And all of them say, the sensor's rusted. Salty air. Why did it happen? That's the second question, and it's called diagnostic.
 > 5 C: "2 DIAGNOSTIC analytics: WHY DID IT HAPPEN? · drill down, compare, find the ROOT CAUSE"
 
 N038 · Take care of a trap here. In March they also sold more ice cream. So does ice cream make sensors rust?
@@ -165,11 +162,11 @@ N045 · Is that certain?
 N046 · No, it's a probability. In the bank it's the score. How likely is it that this borrower won't pay?
 > 6 C: "PROBABILITY, not certainty · bank: chance of DEFAULT, customers who'll LEAVE"
 
-N047 · And if a model is excellent with the old data and poor with new data? You had that behind the camera.
-> 6 C: "98% on old data, 61% on new = ?" · H: 4 s
+N047 · And if a model is excellent with the old data and poor with new data? Then it has only learnt the old data by heart. That's called overfitting. So with which data do you test it?
+> 6 C: "98% on old data, 61% on new = OVERFITTING → test with ?" · H: 4 s
 
-N048 · Overfitting. So you always test with data that it hasn't seen.
-> 6 C: "OVERFITTING → test on unseen data"
+N048 · With data that it hasn't seen.
+> 6 C: "test on UNSEEN data"
 
 N049 · Now Kabir knows which ones will rust. And? He could wait. He could change all the thousand sensors, that's nine lakh. Or only the two hundred on the coast, before the rain. The fourth question isn't what'll happen, but what should I do.
 > 6 C: "4 PRESCRIPTIVE analytics: WHAT SHOULD WE DO? · optimisation, simulation, rules → the best ACTION"

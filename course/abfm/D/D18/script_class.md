@@ -72,13 +72,13 @@ N017 · And so that he knows which picture works better, he shows half of the pe
 N018 · Thulir also has an app. In it the farmer sees how damp his chillies are. An app has no cookies. It has a piece of program built in from the maker. It's called S-D-K, a software development kit.
 > 3 C: "MOBILE APP ANALYTICS: built-in SDK ( software development kit ) + app ID, no cookies"
 
-N019 · Yazhini's proud. Ten thousand people have downloaded it. Mr. Ponnappa asks, and how many opened it this morning?
-> 3 C: "10,000 DOWNLOADS → success?" · H: 4 s
+N019 · Yazhini's proud. Ten thousand people have downloaded it. Mr. Ponnappa asks, but do they also use it?
+> 3 C: "10,000 DOWNLOADS → success?"
 
-N020 · Downloads are for showing off. What counts is who uses it. Every day three hundred fifty farmers look in. In the whole month it's a thousand different ones.
+N020 · Downloads are for showing off. What counts is who uses it. Every day three hundred fifty farmers look in. In the whole month it's a thousand different ones. Divide the daily ones by the monthly ones, that's called stickiness.
 > 3 C: "DOWNLOADS = vanity · DAU ( daily active users ) 350 · MAU ( monthly ) 1,000"
 
-N021 · How sticky is it, then?
+N021 · How sticky is the app, then?
 > 3 B: "STICKINESS = 350 ÷ 1,000 × 100 = ?" · H: 6 s
 
 N022 · Thirty-five percent. On an ordinary day a third are there.
@@ -90,13 +90,13 @@ N023 · And do they stay? On the first of March, four hundred farmers installed 
 N024 · A hundred twelve out of four hundred, twenty-eight percent. The six hundred is the trap. You follow only the group that began together.
 > 3 B: "DAY-30 RETENTION = 112 ÷ 400 = 28% · not 600"
 
-N025 · And the opposite, those who leave? You know the word from the pitch.
-> 3 C: "users who leave = ?" · H: 3 s
+N025 · And the share of those who leave? That's called churn. Out of these four hundred, a hundred twelve stayed. So how high is the churn on day thirty?
+> 3 B: "CHURN = those who LEFT · 400 − 112 = 288 · 288 ÷ 400 = ?" · H: 9 s
 
-N026 · Churn.
-> 3 C: "CHURN"
+N026 · Seventy-two percent. What stays and what leaves, that's always a hundred together.
+> 3 B: "72% · 28% + 72% = 100%"
 
-N027 · Next he sees where they get lost. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy show their paper. And at the video, only thirty are left. Where do you repair?
+N027 · Next he sees where they get lost. In the bank's app, a hundred people start opening an account. Ninety type in their name. Seventy upload their documents. And at the video K-Y-C, only thirty are left. Where do you repair?
 > 3 C: "FUNNEL: 100 → 90 → 70 → 30 at VIDEO KYC → repair where?" · H: 6 s
 
 N028 · At the video. That picture's called a funnel, wide at the top and narrow at the bottom.
@@ -159,7 +159,7 @@ N044 · In the bank, Swathi says, the careful tailor now pays less interest than
 N045 · We ring up a farmer before he leaves us. And the bank sees the odd payment at three in the morning. And everybody looks at the same number, not everybody at his own.
 > 5 C: "4 keep CUSTOMERS · 5 early sign of RISK and FRAUD · 6 ONE truth for the whole firm"
 
-N046 · That helps you to be ready for things that you didn't expect. That was asked, too.
+N046 · Then you see trouble early, and you're ready for things that you didn't expect. That was asked, too.
 > 5 C: "helps to prepare for UNFORESEEN events"
 
 N047 · And now the two mean questions. The first. Which of these isn't a benefit? Better decisions. Lower costs. A guaranteed rise in profit.
@@ -174,11 +174,11 @@ N049 · The second is finer. Which isn't a direct benefit? More insight into the
 N050 · The satisfied customers. They come too, but by a detour. First the work gets better, and then the customer's happy. So look for the word direct.
 > 5 C: "CUSTOMER SATISFACTION = INDIRECT, follows from better service"
 
-N051 · Two options, one question each. Not a benefit at all? Not a direct benefit?
-> 5 C: "not a benefit AT ALL = ? · not a DIRECT benefit = ?" · H: 6 s
+N051 · Now the other way round. Guaranteed profit. A satisfied customer. Faster work. Which one is a direct benefit?
+> 5 C: "GUARANTEED PROFIT / SATISFIED CUSTOMER / FASTER WORK → DIRECT benefit = ?" · H: 6 s
 
-N052 · Guaranteed profit. Satisfied customers.
-> 5 C: "GUARANTEED PROFIT · CUSTOMER SATISFACTION"
+N052 · Faster work. The profit is never guaranteed, and the satisfied customer only comes after it.
+> 5 C: "FASTER WORK · ✗ guaranteed profit · customer satisfaction = INDIRECT"
 
 
 ## Hoses for Harda
@@ -198,7 +198,7 @@ N056 · Two. The page with the list of dealers has a bounce rate of seventy-five
 N057 · No. People read the address and go.
 > 6 C: "✗ normal"
 
-N058 · Three. When the power's out, the farmers write into the app all the same. How does that work?
+N058 · Three. When there's no network, the farmers write into the app all the same. How does that work?
 > 6 C: "Q3. no network → app ?" · H: 5 s
 
 N059 · It stores it, and sends it later.
@@ -261,7 +261,7 @@ N075 · Cost per acquisition.
 N076 · Kabir made the picture smaller. Now it's there in two seconds. Before you go: page or app, what are the differences? And which two options do you cross out in the exam?
 > 8 C: "PAGE v. APP: 3 differences? · 2 options to cross out?" · H: 22 s
 
-N077 · Cookie or built-in program. Always online, or stored for later. Bounces, or people who stay. And no guarantee, and the customer's joy only by a detour.
+N077 · Cookie or built-in program. Always online, or stored for later. Bounces, or people who stay. And cross out the guaranteed profit, and the satisfied customer when it says direct.
 > 8 M: "WEB: tag + cookie · visits, BOUNCE, CONVERSION, CPA = spend ÷ customers · on-site, off-site · A/B | APP: SDK, app ID · DAU ÷ MAU = stickiness · DAY-30 RETENTION of the same group · funnel · works offline | SAME PERSON: 2 cookies, 1 login · phone browser = WEB | GAINS: decisions, efficiency, price by risk, customers, risk, one truth | ✗ GUARANTEED profit · INDIRECT: customer satisfaction"
 
 N078 · Look at your bank's app today. At which step would you have given up?
