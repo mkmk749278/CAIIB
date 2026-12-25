@@ -1,6 +1,6 @@
 # B16b · "A Letter With a Red Line" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B16 (kinds of letters of credit)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 9 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B11.3 (types of letters of credit).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siraj (imports dates), Hassan in Basra, Meher (exports granite tables). Case: Bembla Commercial Bank, Babhulgaon: Chetan, Mrs Lokhande, Imtiyaz, Rao Textiles.
@@ -18,7 +18,7 @@ N002 · Siraj stands beside him with his phone. Hassan in Basra needs money befo
 
 > 1 C: "Homework: a letter with a red line?"
 
-N003 · The red line said: give this man some money in advance, before there is any ship. That is a red clause letter of credit.
+N003 · The red line said: give this exporter some money in advance, before he ships the goods. That is a red clause letter of credit.
 
 > 1 C: "RED CLAUSE LC: ADVANCE to the exporter BEFORE shipment (written in red ink in old days)"
 
@@ -32,11 +32,11 @@ N005 · And then Thimmaiah finds one with a green line. It does the same, and on
 
 > 1 C: "GREEN CLAUSE LC: the same advance + WAREHOUSING / storage at the port"
 
-N006 · So red is money before the ship. Green is money before the ship, plus storage at the port. This pair has come more than fifteen times.
+N006 · So red is money before the shipment. Green is money before the shipment, plus storage at the port. This pair has come more than fifteen times.
 
 > 1 C: "Red: advance · green: advance + storage"
 
-N007 · Both have one name together, because the money comes before the time. Anticipatory.
+N007 · Both together have one name, because the money comes before the shipment. They are anticipatory letters of credit.
 
 > 1 C: "Both = ANTICIPATORY LCs"
 
@@ -66,7 +66,7 @@ N013 · With another kind the papers are right too, but the money comes only aft
 
 > 1 C: "USANCE LC: payment after an agreed time, e.g. 30, 60, 90 days"
 
-N014 · With a sight letter Siraj gets the papers against his money. With a usance letter he gets them against his signature on a bill.
+N014 · With a sight letter Siraj gets the papers against his money. With a usance letter he gets them against his signature on a bill, that is, against acceptance.
 
 > 1 C: "Sight: documents against PAYMENT (D/P) · usance: documents against ACCEPTANCE (D/A)"
 
@@ -88,7 +88,7 @@ N018 · The second pair. Could we write to Hassan tomorrow, sorry, the letter is
 
 > 1 C: "REVOCABLE: could be cancelled at any time (old)"
 
-N019 · Under today's rule book every letter is irrevocable, even if the word is not in it.
+N019 · Under today's rule book, the U-C-P six hundred, every letter is irrevocable, even if the word is not in it.
 
 > 1 C: "IRREVOCABLE: every LC under UCP 600, by default"
 
@@ -160,7 +160,7 @@ N035 · That is a revolving letter of credit.
 
 > 1 C: "REVOLVING LC: amount is REINSTATED after each drawing (by time or value)"
 
-N036 · And the last one is a strange fish. It is called a standby letter of credit, but in its heart it is a guarantee. Nobody uses it as long as all goes well.
+N036 · And the last one is different from all the others. It is called a standby letter of credit, but it works like a guarantee. Nobody uses it as long as all goes well.
 
 > 1 C: "STANDBY LC (SBLC)"
 
@@ -266,7 +266,7 @@ N060 · Help Thimmaiah up from the floor, and three things. One. Red and green: 
 
 > 1 C: "Memory 1: red vs green?" · H: 6 s
 
-N061 · Both give money before the ship. Green also pays for the store. Second. Two ways to help a trader who buys from somebody else?
+N061 · Both give money before the shipment. Green also pays for the storage. Second. Two ways to help a trader who buys from somebody else?
 
 > 1 C: "Memory 2: two LCs for a middleman?" · H: 7 s
 
@@ -278,7 +278,7 @@ N063 · A revolving one.
 
 > 1 C: "Revolving LC"
 
-N064 · Siraj writes it to Hassan, and Hassan sends back a thumb. You get the red one, so buy your boxes. If you need a store, ask for the green one. Nobody can take the letter back without you. The papers bring you the money on the same day, because I signed for sight. And next year we make one that fills up by itself.
+N064 · Siraj writes it to Hassan, and Hassan sends back a thumbs up. You get the red one, so buy your boxes. If you need a warehouse at the port, ask for the green one. Nobody can take the letter back without you. The papers bring you the money on the same day, because I signed for sight. And next year we make one that fills up by itself.
 
 > 1 M: centre "B16b: kinds of LC" · "Red clause: advance before shipment · green: advance + storage · both anticipatory" · "Sight: at once, D/P · usance: later, D/A" · "Irrevocable by default (UCP 600) · confirmed / unconfirmed · restricted / open" · "Transferable: once, must say so · back-to-back: first LC as security" · "Revolving: fills up again · standby: only on default"
 
