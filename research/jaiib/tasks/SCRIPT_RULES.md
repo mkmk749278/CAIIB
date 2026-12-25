@@ -61,3 +61,4 @@ Learner: a new bank officer, often from science or arts, tired, on a phone, firs
 - **A Section number asked in the quiz is spoken in the lesson first** (25 Dec, B08: 148 and 182 were only on the cards). `taught_check.py` lists such numbers; read its list for every new class and fix it before the class goes to a listener.
 - **The case begins with half a sentence that the learner now tries it in another branch**, in new words each time.
 - **"What percentage?", never "Which per cent?"**; "is not a consumer", never "is none"; "in force since", never "works since"; "worth forty lakh", never "for forty lakh" (25 Dec, Gemini 5).
+- **A rule that a case or quiz question needs is spoken in the lesson, never only on its card** (25 Dec, B17b: "service bills cannot be rediscounted" was only on the card). Before a class goes out, take each question of the case and point to the spoken line that answers it. When the point of view turns (we sell a bill, then we buy one), say so.

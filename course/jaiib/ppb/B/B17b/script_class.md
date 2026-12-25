@@ -32,7 +32,7 @@ N005 · What we did is called discounting. We took our interest at the beginning
 
 > 1 C: "BILL DISCOUNTING: genuine USANCE bill, interest (discount) taken UPFRONT"
 
-N006 · But if the bill is payable at sight, there is no time to wait for. We give him the money, and send the bill to the buyer, who pays when he sees it. That is called purchase.
+N006 · But if the bill is payable at sight, there is no waiting. We give him the money, and send the bill to the buyer, who pays when he sees it. That is called purchase.
 
 > 1 C: "BILL PURCHASE: SIGHT / demand bill, money at once, collected on presentation"
 
@@ -48,7 +48,7 @@ N009 · Discounting.
 
 > 1 C: "Bill discounting"
 
-N010 · Two bills of two lakh. At ten per cent, one has seventy-three days to run. How much is the discount?
+N010 · You calculate one. A bill of two lakh, seventy-three days to run, at ten per cent. How much is the discount?
 
 > 1 C: "Rs 2,00,000 · 10 % · 73 days → discount?" · H: 11 s
 
@@ -70,7 +70,7 @@ N014 · But if we only sign beside the buyer, that we will pay if he does not? T
 
 ## Under a letter of credit, and once more
 
-N015 · If the bill was written under a letter of credit, people do not say purchase or discount. They say, the bill is negotiated.
+N015 · So we have two words, discount and purchase. There is a third one. You remember the letter of credit, where a bank has promised to pay. If a bill is written under such a letter, and we give money for it, we say that we negotiate it.
 
 > 1 C: "Under an LC: NEGOTIATION"
 
@@ -82,7 +82,7 @@ N017 · We may. That is rediscounting.
 
 > 1 C: "REDISCOUNTING"
 
-N018 · But only bills with time, and only those that another bank holds. The bills of a finance company we may not take, with one exception: those from the sale of small lorries and of two- and three-wheelers.
+N018 · Now turn it round, and another institution comes to us with its bills. What may we take? Only bills with time, and only from a bank. From a finance company we take none, with one exception: bills from the sale of small lorries and of two- and three-wheelers.
 
 > 1 C: "Only USANCE bills held by other BANKS · not NBFC bills, except for light commercial vehicles and two / three-wheelers"
 
@@ -112,11 +112,11 @@ N024 · We take only bills behind which something was really sold. And we write 
 
 > 1 C: "Only GENUINE TRADE bills · the trade is identified and recorded"
 
-N025 · Selvam says, I also write programs, and for that a firm really owes me money. May I bring that bill? That is a real one. But a service cannot be sold again if he does not pay. So we treat it as unsecured.
+N025 · Selvam says, I also write programs, and for that a firm really owes me money. May I bring that bill? That is a real one. But a service cannot be sold again if he does not pay. So we treat it as unsecured, and we may not rediscount it, that is, pass it on to another bank.
 
 > 1 C: "SERVICE-SECTOR bills: allowed, but UNSECURED · not eligible for rediscounting"
 
-N026 · And we may not lend such discounted bills to anybody as security for a repo, that is, for money over a few days between banks.
+N026 · One more thing is forbidden, and this for all bills that we have discounted. Banks lend each other money for a few days against security, that is a repo. Our bills may not be that security.
 
 > 1 C: "Discounted bills: NO collateral for REPO"
 
@@ -130,27 +130,27 @@ N028 · The one between friends.
 
 ## What have we become?
 
-N029 · By buying the bill honestly, for money, before the day, we have become somebody with a good name. You remember whom the law protects best?
+N029 · We bought the bill honestly, for money, before the due date. For such a person the law has a special name. Do you remember it?
 
-> 1 C: "Bank paid value, before due date, in good faith → ?"
+> 1 C: "Bank paid value, before due date, in good faith → ?" · H: 5 s
 
-N030 · A holder in due course. So even if there was a quarrel about the ribs, the factory must pay us.
+N030 · A holder in due course. So even if the factory quarrels with Jayaraj about his umbrella ribs, it must pay us.
 
 > 1 C: "Bank = HOLDER IN DUE COURSE (s. 9)"
 
-N031 · But suppose we only collect a bill for Jayaraj, and give him the money when it comes. Then we are only his agent.
+N031 · That is so because we paid for the bill. If we only collect it for him, and give him the money when it comes, we get no such protection. Then we are his agent.
 
 > 1 C: "Only collecting: bank = AGENT"
 
-N032 · And if the factory does not pay on the day? Then we go back to Jayaraj. He wrote the bill, so he is liable too.
+N032 · Back to the bill that we bought. What if the factory does not pay on the due date? Then we go back to Jayaraj. He wrote the bill, so he is liable too.
 
 > 1 C: "Dishonour: all prior parties are liable · recourse to the drawer"
 
-N033 · He would love to write on it, without recourse. For ordinary bills we may not accept that.
+N033 · He would love to write two words on it, without recourse. They mean, you cannot come back to me. For ordinary bills we may not accept that.
 
 > 1 C: "Bills not under an LC: never "WITHOUT RECOURSE""
 
-N034 · From the due day the unpaid bill costs overdue interest, and there may be charges of the notary. Do not call that discount. The discount was at the beginning.
+N034 · From the due date the unpaid bill costs overdue interest. And if a notary writes down officially that nobody paid, he takes his charges too. Do not call that discount. The discount was at the beginning.
 
 > 1 C: "After the due date: OVERDUE INTEREST + noting charges · discount = only upfront"
 
@@ -162,9 +162,9 @@ N036 · Both.
 
 > 1 C: "Acceptor + drawer"
 
-## Papers in exchange for what?
+## Who holds the goods?
 
-N037 · One question comes with a small risk in it. For which bills do we lose the goods out of our hands before we have the money?
+N037 · So a buyer can fail. Then it matters who holds the goods, and you know the two ways from the last class, against payment and against acceptance. In which of them does the buyer get the goods before we have the money?
 
 > 1 C: "D/P or D/A: goods released before payment?" · H: 5 s
 
@@ -266,11 +266,11 @@ N060 · The nine men have their money, so three things. One. How do you find the
 
 > 1 C: "Memory 1: discount = ?" · H: 8 s
 
-N061 · Amount, times rate, times days, divided by three hundred and sixty-five, and by the hundred of the per cent. Second. Which three things may a bank not do with an accommodation bill?
+N061 · Amount, times rate, times days, divided by three hundred and sixty-five, and by one hundred. Second. Which three things may a bank not do with an accommodation bill?
 
 > 1 C: "Memory 2: three things forbidden?" · H: 6 s
 
-N062 · Buy it, discount it, or negotiate it. And the last. In which kind of bill does the bank carry the risk that the buyer does not pay?
+N062 · Buy it, discount it, or negotiate it. And the last. In which kind of bill does the bank give up the goods first, and carry the risk that the buyer never pays?
 
 > 1 C: "Memory 3: credit risk where?" · H: 5 s
 

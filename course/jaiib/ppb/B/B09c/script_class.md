@@ -1,6 +1,6 @@
 # B09c · "Six Ways to Give a House" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 9/9/9/9.5 and 9/9.5/9/9.5 (clarity, flow, exam, keep watching)
+- Status: **c2 LOCKED (25 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9/9/9/9.5 and 9/9.5/9/9.5 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (mortgage and its types).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Raghavendra (Gowri's brother), his mother-in-law Ambakka. Case: Purna Commercial Bank, Murtizapur: Anjum, Dashrath, Mrs Kale, Firdaus.
