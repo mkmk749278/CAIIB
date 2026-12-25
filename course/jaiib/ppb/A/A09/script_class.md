@@ -1,386 +1,357 @@
-# A09 · "Cash, Fake Notes and the Vault" · CLASS EDITION (r1, with cue sheet)
+# A09 · "Cash, Fake Notes and the Vault" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · 24 of 24 past questions, 16 of 16 facts · Steps 1 to 3 of A09 plan (Steps 4 to 8 stand in A09b)
-- Syllabus: A6.3 Cash handling, Clean Note Policy, soiled and mutilated notes, counterfeit notes, Note Sorting Machines and Bulk Note Acceptors; A6.4 Strong room, vault, currency chest, cash remittance, cash shortage and excess, ATM security controls.
+- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1 to 3 of the plan of A09
+- Syllabus: A6.3, A6.4, A17.1–A17.8 (notes and coins, clean note policy, soiled and mutilated notes, counterfeit notes, note sorting machines, bulk note acceptors, recyclers, strong room, currency chest, cash in transit, ATM security).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Srinivas (hardware shop owner), Padma (cloth merchant). Case: Tungabhadra Commercial Bank, Ballari: Nagaraj, Sumitra, Prakash.
-- Greeting / goodbye: fresh for A09 (see greetings.md).
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Husna (vegetable wholesaler), Prema (cloth shop). Case: Bhima Commercial Bank, Kalaburagi: Vishwanath, Sumitra, Dastagir.
+- Greeting / goodbye: fresh for A09.
 
 ---
 
-## Warm-up
+## Opening
 
-N001 · Good morning, and step back behind the glass at Kadamba Bank in Hosapete. Today the cash tray sits open in front of Keerthana, and a long queue of market traders is already waiting.
+N001 · It is market day in Hosapete, and today you sit inside the cash cabin of Kadamba Bank with Keerthana. The door locks behind you. It smells of paper and a little of onions.
 
-> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027 · Cash, Fake Notes & Vault"
+> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · First at the window is Srinivas, who runs a hardware store near the market. He empties a cloth bag of mixed cash onto the counter and watches Keerthana sort it.
+N002 · The onions belong to Husna. She sells vegetables by the lorry, and she empties a bag of notes on the counter. One note is torn and pasted together. And one is very new and very shiny.
 
-> 1 C: "Kadamba Bank, Hosapete · Srinivas (hardware shop owner) brings mixed cash"
+> 1 C: "Husna · one torn note · one suspicious note"
 
-N003 · Inside his bag are two surprises. One is a five-hundred-rupee note torn clean down the middle and taped back together, and the other is a stiff, glossy five-hundred-rupee note that feels wrong between Keerthana's fingers.
+N003 · You had this question for the way home. Which of the two may Keerthana give back, and which one may never leave her hands? The torn one is no problem at all. But the shiny one stays here. Let us see why.
 
-> 1 C: "Two puzzles: 1. Torn ₹500 note taped together · 2. Suspect fake ₹500 note"
+> 1 C: "Torn note: no problem · suspected fake: never give back"
 
-N004 · Keerthana reaches to hand the suspect note back to Srinivas so he can take it to whoever gave it to him. Thimmaiah catches her wrist just in time. Never hand a fake note back, he says quietly.
+## What is still money?
 
-> 1 C: "Never return a suspect counterfeit note"
+N004 · First, what is a bank note at all? Who may print one? Only RBI. No State and no bank may do it.
 
-N005 · Gowri walks over from her cabin. Before we touch that fake note, she tells Keerthana, let us see which notes and coins a bank must accept, which ones we exchange, and how we guard every rupee till the vault shuts at night.
+> 1 C: "Only RBI may issue bank notes (RBI Act 1934)"
 
-> 1 C: "Three stages today: 1. Legal tender & soiled/mutilated notes · 2. Fake notes & machines · 3. Vault & ATM security"
+N005 · Husna says, two thousand was the biggest, and that one is gone. Now it is five hundred. But how high may RBI go, if it wants to? The law gives a limit of its own: ten thousand rupees. It stands in Section twenty-four, and the exam has asked for it.
 
-## Legal tender, Clean Note Policy, and worn notes
+> 1 C: "RBI Act s. 24(1): highest possible note = Rs 10,000"
 
-N006 · Start with who prints the money in your hand. Under Section twenty-two of the Reserve Bank of India Act of nineteen thirty-four, the Reserve Bank of India has the sole right to issue bank notes in India.
+N006 · At the bottom of the bag there are some small coins. Twenty-five paise. Keerthana gives them back with a smile. Since the thirtieth of June twenty eleven, coins of twenty-five paise and less are not money any more.
 
-> 1 C: "RBI Act, 1934 · Section 22(1): RBI has sole right to issue bank notes"
+> 1 C: "Coins of 25 paise and below: not legal tender since 30 June 2011"
 
-N007 · Srinivas jokes that since the two-thousand-rupee note was withdrawn, maybe five hundred is the highest note RBI is allowed to print. Gowri smiles and shakes her head.
+N007 · Now the notes. One has a telephone number on it, in blue ink. One has a tea stain. And on one somebody has printed: vote for our party. Which one must Keerthana refuse?
 
-> 1 C: "What is the highest denomination RBI can legally print?"
+> 1 C: "1. Phone number · 2. Tea stain · 3. 'Vote for our party' → refuse which?" · H: 6 s
 
-N008 · Under Section twenty-four, sub-section one of the RBI Act, the highest denomination note RBI is legally empowered to issue is ten thousand rupees. That statutory ceiling stays ten thousand even after the two-thousand-rupee note left circulation.
+N008 · Only the third. A political or a religious slogan kills a note. Ink and tea do not.
 
-> 1 C: "RBI Act s. 24(1): maximum statutory denomination = ₹10,000"
+> 1 C: "Slogan (political / religious) = no longer legal tender · scribbling, stains = still money"
 
-N009 · Next, Srinivas pulls out a small jar of old twenty-five-paise coins from his father's shop drawer and asks to deposit them. Thimmaiah shakes his head gently.
+N009 · But writing on notes is a bad habit, says Thimmaiah, and we do not help it. RBI wants clean notes in the hands of the people. So no writing, and no stapler. Nobody may put a pin through a bundle. This is called the Clean Note Policy.
 
-> 1 C: "Can a branch accept 25-paise coins?"
+> 1 C: "Clean Note Policy: no stapling, no writing · clean notes go out, dirty ones come in"
 
-N010 · Coins of twenty-five paise and below stopped being legal tender from the thirtieth of June, twenty eleven. Legal tender means money that the law requires people to accept for payment, so those coins can no longer be deposited.
+N010 · And the dirty notes, what do we do with them? We change them, free of charge. Husna's torn note has two pieces, and both belong to the same note. Nothing is missing. Such a note is only soiled, and we change it like a dirty one.
 
-> 1 C: "Coins ≤ 25 paise: ceased to be legal tender from June 30, 2011"
+> 1 C: "Two pieces of the SAME note, nothing missing = SOILED"
 
-N011 · Now Keerthana picks up a worn bundle tied with a staple. Stop, says Gowri. Under RBI's Clean Note Policy, bank staff and customers must not staple, write on, or deface currency notes, so clean genuine notes stay in circulation.
+N011 · How many? Up to twenty notes a day, and together not more than five thousand rupees, at once at the counter.
 
-> 1 C: "RBI Clean Note Policy: no stapling, writing on, or defacing notes"
+> 1 C: "Soiled: up to 20 notes AND up to Rs 5,000 a day → free, over the counter"
 
-N012 · Keerthana spots two odd notes in Srinivas's pile. One has a phone number scribbled in blue pen on the border, and the other has a political slogan stamped across the white space. She sets both aside to reject them.
+N012 · If she brings more, we take them and give her a receipt. The money comes within seven days.
 
-> 1 C: "Scribbled note vs note with political slogan: reject both?"
+> 1 C: "More than that: receipt, value within 7 days"
 
-N013 · Gowri pulls the scribbled note back. Notes with ordinary scribbling or stains continue to be legal tender and must be accepted at the counter.
+N013 · But suppose a rat has eaten a corner, or half of it burned. Then a part is missing. Such a note is mutilated. How much is it still worth? Somebody must look at it and decide. For up to ten of them we normally do that here at the counter.
 
-> 1 C: "Scribbled or stained notes = STILL legal tender (must accept)"
+> 1 C: "Part missing = MUTILATED · up to 10 pieces judged at the counter"
 
-N014 · Only notes carrying political or religious slogans cease to be legal tender and are rejected. So the political-slogan note goes out, while the scribbled note stays in.
+N014 · And if I get nothing for it, asks Husna, can I go to court? No. Section twenty-eight of the RBI Act says it plainly. Nobody has a right to the value of a lost, stolen or damaged note. What RBI pays is a favour, by its refund rules.
 
-> 1 C: "Political or religious slogans = NOT legal tender (rejected under Rule 6(3)(iii))"
+> 1 C: "RBI Act s. 28: no right to the value of a lost, stolen, mutilated note · refund = as a grace"
 
-N015 · Now look at Srinivas's torn five-hundred-rupee note taped cleanly in two halves. Keerthana calls it mutilated and asks if she must refuse it. Wait, says Thimmaiah. Are both halves from the same note, with no piece missing?
+N015 · Husna's neighbour comes with three small bundles. Fifteen dirty notes of a hundred. Twelve dirty notes of five hundred. And six notes with a corner missing. Which bundle can Keerthana not settle at once?
 
-> 1 C: "2-piece pasted note (same note, nothing missing) = Soiled or Mutilated?"
+> 1 C: "15 × Rs 100 dirty · 12 × Rs 500 dirty · 6 with a corner missing → which must wait?" · H: 12 s
 
-N016 · Yes, both halves match. Then it is a soiled note, not a mutilated note. A soiled note is one that has turned dirty from normal use, or a two-piece note pasted together where both halves belong to the same note.
+N016 · The twelve notes of five hundred. They are only twelve pieces, but they make six thousand rupees, and that is over five thousand.
 
-> 1 C: "Soiled note: dirty from use, OR 2 pieces of the SAME note pasted together"
+> 1 C: "12 × 500 = Rs 6,000 > Rs 5,000 → receipt"
 
-N017 · Banks must exchange soiled notes over the counter free of charge, up to twenty pieces with a maximum value of five thousand rupees per day. If a customer brings more than twenty pieces or more than five thousand rupees, the branch takes them against a receipt and settles the value within seven days.
+## The shiny one
 
-> 1 C: "Soiled notes OTC free limit: up to 20 pieces & max ₹5,000/day · Bulk: receipt & settle in 7 days"
+N017 · Now to the note that Keerthana has put aside. She rubs it, she holds it against the light. It is false. She wants to say, sorry, please take it back.
 
-N018 · What if a piece is actually missing, or the note is torn into mismatched halves? That is a mutilated note. Where a person brings up to ten pieces of mutilated notes, the branch must normally adjudicate, meaning judge and pay their value, right over the counter.
+> 1 C: "Suspected counterfeit note"
 
-> 1 C: "Mutilated notes (missing piece / mismatched): up to 10 pieces adjudicated OTC"
+N018 · Thimmaiah holds her hand. If it goes back into Husna's bag, it buys rice tomorrow. Then we have helped the man who printed it. The law sees it in the same way: a bank that lets a false note go is spreading it on purpose.
 
-N019 · Srinivas asks if he can sue the bank if a burnt half-note gets no refund. Gowri points to Section twenty-eight of the RBI Act. No person has an absolute legal right to recover the value of a lost, stolen, mutilated, or imperfect note. Any refund is paid only as a matter of grace under RBI's Note Refund Rules.
+> 1 C: "Not impounding = wilful circulation"
 
-> 1 C: "RBI Act s. 28: no absolute right to recover lost/mutilated notes · refunds by grace (Note Refund Rules)"
+N019 · So never back. And never into the fire either, because the police need it. Keerthana puts a stamp on it, counterfeit note, and keeps it. That is called impounding.
 
-N020 · Pause at the counter for a quick check. A fruit seller brings three notes to your window: a stained hundred-rupee note with a grocery total scribbled on it, a five-hundred-rupee note neatly taped in two halves of the same note, and a hundred-rupee note carrying a religious slogan. Which ones must you accept, and which one do you reject?
+> 1 C: "Counterfeit: stamp 'COUNTERFEIT NOTE' · impound · never return, never destroy"
 
-> 1 C: "1. Scribbled ₹100 · 2. Same-note 2-piece taped ₹500 · 3. Religious-slogan ₹100" · H: 8 s
+N020 · Husna gets a receipt. She pushes it away. I sign nothing, I have done nothing. Then she does not sign. But the receipt is given to her all the same.
 
-N021 · You accept the scribbled note and the two-piece taped note, because scribbled notes remain legal tender and a two-piece paste of the same note is a soiled note. You reject only the note carrying a religious slogan, because political or religious slogans end legal tender status.
+> 1 C: "Receipt issued even if the customer refuses to sign"
 
-> 1 C: "Accept: scribbled & 2-piece same note (soiled) · Reject: religious slogan"
+N021 · And does she get five hundred rupees for it? No. A false note is worth nothing.
 
-## Fake notes, police reporting, and sorting machines
+> 1 C: "No credit for a counterfeit note"
 
-N022 · That brings Keerthana back to the glossy five-hundred-rupee note sitting on her desk. Once a note fails genuineness checks, the rule flips completely from exchange to impounding.
+N022 · Do we call the police now? Look at how many false notes there were in this one payment. For one, two, three or four we do not call at once. A special officer of the bank collects them, and sends them to the police once a month with a list.
 
-> 1 C: "Suspect fake note: exchange stops, impounding begins"
+> 1 C: "1 to 4 fakes in ONE transaction → monthly statement + notes to police, by the Nodal Bank Officer"
 
-N023 · Why could Keerthana not hand that note back to Srinivas? Because if a bank returns a fake note, it goes straight back into the market to cheat someone else. RBI treats failing to impound a fake note as wilful circulation of counterfeit currency.
+N023 · From five upwards, in one payment, it goes to the police immediately, for an F-I-R.
 
-> 1 C: "Returning a fake note = treated as wilful circulation"
+> 1 C: "5 or more in ONE transaction → police at once, FIR"
 
-N024 · So the rule has no exception, even for a single note. A counterfeit note must never be returned to the customer and never destroyed at the counter.
+N024 · One payment, not one month. The exam plays with that every time.
 
-> 1 C: "Counterfeit note: NEVER return, NEVER destroy"
+> 1 C: "Count per TRANSACTION, not per month"
 
-N025 · Instead, Keerthana stamps the note across its face as counterfeit note, impounds it, and writes out the prescribed acknowledgement receipt for Srinivas.
+N025 · At Head Office there is a cell that watches all this, the Forged Notes Vigilance Cell. It reports to RBI, to the crime bureau, and to the Financial Intelligence Unit that you know. That last report must be there by the fifteenth of the next month.
 
-> 1 C: "Procedure: stamp 'COUNTERFEIT NOTE' · impound · issue prescribed receipt"
+> 1 C: "Forged Notes Vigilance Cell (HO) → RBI · NCRB · FIU-IND (report by the 15th of next month)"
 
-N026 · Srinivas crosses his arms and refuses to sign the receipt. Keep it, says Thimmaiah calmly. The bank must still issue the prescribed receipt to the tenderer even if the tenderer refuses to countersign it.
+N026 · You take over. A dairy pays in cash three times this month. Each time there were two false notes in it. A new clerk says, six false notes, I am calling the police today. Is he right?
 
-> 1 C: "Issue prescribed receipt even if tenderer refuses to countersign"
+> 1 C: "3 payments × 2 fakes in a month → FIR today?" · H: 9 s
 
-N027 · Just then, Padma, a cloth merchant from the next lane, brings in her week's cash collection, and the counting machine stops six times on six suspect notes in that one deposit. Keerthana asks Gowri if Srinivas's one fake note and Padma's six fake notes go to the police in the same way.
+N027 · No. In no single payment were there five. It goes into the monthly list. And all six stay with the bank.
 
-> 1 C: "1 fake note vs 6 fake notes in one deposit: same police rule?"
+> 1 C: "Below 5 per transaction → monthly statement"
 
-N028 · No, says Gowri, and this threshold has come up again and again in past exams. Police reporting depends on the number of counterfeit notes detected in a single transaction, never in a whole month.
+## Machines that count faster than we do
 
-> 1 C: "Threshold applies per SINGLE transaction (never per month)"
+N028 · Prema, from the cloth shop, has a full day's money, and she does not want to wait behind Husna. Outside there is a machine for that, says Gowri, and it never sleeps.
 
-N029 · When one to four counterfeit notes are detected in a single transaction, the bank does not file a police complaint that day. Instead, the Nodal Bank Officer sends a consolidated monthly statement along with the impounded notes to the nodal police station.
+> 1 C: "Prema · deposits at night too"
 
-> 1 C: "1 to 4 fake notes in ONE transaction → consolidated monthly statement by Nodal Bank Officer"
+N029 · You put a bundle in, it counts, it tests every note, and the money is in your account at once. This is a Bulk Note Acceptor, a B-N-A.
 
-N030 · When five or more counterfeit notes are detected in a single transaction, like Padma's six notes, the bank must forward the notes immediately to the local police for filing a First Information Report, or FIR.
+> 1 C: "Bulk Note Acceptor (BNA): counts, checks, instant credit"
 
-> 1 C: "5 or more fake notes in ONE transaction → immediate police FIR"
+N030 · The notes may be mixed. But not more than two hundred at a time. The paper likes to say three hundred.
 
-N031 · Every bank also runs a special Forged Notes Vigilance Cell at its Head Office to track these cases, and banks report counterfeit detections to RBI, the National Crime Records Bureau, and the Financial Intelligence Unit of India, or FIU-IND. Counterfeit Currency Reports go to FIU-IND every month by the fifteenth of the next month.
+> 1 C: "BNA: up to 200 mixed notes at a time (300 = wrong)"
 
-> 1 C: "Head Office: Forged Notes Vigilance Cell · Reports to RBI, NCRB & FIU-IND (CCR by 15th of next month)"
+N031 · And if one of them is false? The machine is as strict as Keerthana. It keeps the note and gives no money for it.
 
-N032 · Let us test this rule on a fresh counter case. A dairy agent deposits cash in one transaction and the cashier detects three counterfeit notes. The cashier stamps them counterfeit and returns them to the agent because they are under five. Spot the two mistakes.
+> 1 C: "Fake note in a BNA: impounded, no credit"
 
-> 1 C: "3 fake notes in one transaction: cashier stamps and returns them · 2 mistakes?" · H: 8 s
+N032 · Did you have to ask RBI for the machine? No. It is not a branch. We may put it here at the door, or at the railway station, without any permission.
 
-N033 · First, counterfeit notes are never returned to the customer, not even one or two notes; they must be impounded with a receipt. Second, for one to four notes in a single transaction, the Nodal Bank Officer sends a consolidated monthly statement with the notes to the police.
+> 1 C: "No prior RBI permission · onsite or offsite · not a 'banking outlet'"
 
-> 1 C: "1. Never return (always impound with receipt) · 2. 1–4 notes → monthly statement to police"
+N033 · RBI even helps to pay for it. In a city it pays half of the cost of putting it up. In small towns and villages it pays three quarters, because there people need it more.
 
-N034 · Padma asks how the branch ensures fake notes do not accidentally slip back out to customers through the counter or the ATM. Gowri points to the humming machine behind Thimmaiah's chair.
+> 1 C: "RBI subsidy on installation: urban 50 % · semi-urban, rural 75 %"
 
-> 1 C: "How do branches stop fake or unfit notes from going back out?"
+N034 · Then there is a cousin of it, the cash recycler. It takes your money, and it gives the same money to the next customer.
 
-N035 · RBI requires that bank notes of one hundred rupees and above may be re-issued over counters or through ATMs only after machine authentication and fitness sorting through certified Note Sorting Machines. Notice the floor: one hundred rupees and above, not five hundred and above.
+> 1 C: "Cash recycler: accepts AND dispenses"
 
-> 1 C: "Notes of ₹100 and above: re-issue ONLY after machine authentication & fitness sorting (NSM)"
+N035 · Is that not dangerous, asks Prema? Only if nobody looks at the notes in between. So this is the rule for every bank. A note of one hundred rupees or more may go out again only after a machine has tested it. First, is it genuine? And then, is it still clean enough?
 
-N036 · Outside the glass stands Kadamba Bank's Bulk Note Acceptor, a self-service cash deposit machine where traders feed bundles of cash round the clock. When Padma uses it, the machine counts mixed denominations, checks genuineness, and gives instant credit to her account.
+> 1 C: "Notes of Rs 100 AND ABOVE: machine check for genuineness + fitness before re-issue (Note Sorting Machine)"
 
-> 1 C: "Bulk Note Acceptor (BNA): 24x7 self-service · mixed notes · instant account credit"
+N036 · One hundred and above, not five hundred. Then what about the ten rupee notes? Nobody makes false tens.
 
-N037 · If a suspect fake note hides inside a bundle fed into a Bulk Note Acceptor, the machine automatically detects, segregates, and impounds it without crediting the customer, and logs it under the same counterfeit rules.
+> 1 C: "Rs 100, not Rs 500"
 
-> 1 C: "BNA detects, segregates & impounds fake notes without crediting"
+N037 · Look for the fault. A bank in a small town puts up a Bulk Note Acceptor in front of the cinema. It asks nobody. It gets half of the cost from RBI. And the board says, two hundred notes at a time. What is not right?
 
-N038 · Three figures on Bulk Note Acceptors show up often in past exams. First, a Bulk Note Acceptor accepts at most two hundred mixed currency notes in a single bundle or transaction, not three hundred.
+> 1 C: "BNA at a cinema, semi-urban · no permission asked · 50 % subsidy · 200 notes → what is wrong?" · H: 10 s
 
-> 1 C: "BNA capacity: max 200 mixed notes per transaction (not 300)"
+N038 · The half. In a small town it is three quarters. The rest is fine.
 
-N039 · Second, banks need no prior permission from RBI to install a Bulk Note Acceptor or cash deposit machine, whether onsite at a branch or offsite, because these machines are not treated as banking outlets.
+> 1 C: "Semi-urban: 75 %"
 
-> 1 C: "BNA / CDM installation: NO prior RBI permission needed (onsite or offsite)"
+## When the shutter comes down
 
-N040 · Third, to encourage installation, RBI subsidises fifty per cent of the installation cost of a Bulk Note Acceptor in urban areas, and seventy-five per cent in rural and semi-urban areas.
+N039 · Four o'clock. Keerthana counts her cash, and she counts it again. Two hundred rupees are missing.
 
-> 1 C: "RBI BNA cost subsidy: 50% urban · 75% rural & semi-urban"
+> 1 C: "Day-end: cash short by Rs 200"
 
-N041 · And if a machine both accepts deposits with instant credit and dispenses authenticated notes back to customers, it is called a Cash Recycler. Just like a counter, it authenticates notes of one hundred rupees and above and impounds any counterfeit note without crediting the depositor.
+N040 · That is no crime, says Thimmaiah, but it must be written down today. We book it to a suspense account, and look for it. If nobody finds it, the cashier pays.
 
-> 1 C: "Cash Recycler: accepts & dispenses · authenticates ₹100+ · impounds fakes"
+> 1 C: "Shortage → debit Suspense / Cash Shortage Account · untraced: recovered from the cashier"
 
-N042 · Quick check before the cash van arrives. Which statement about a Bulk Note Acceptor is wrong: it gives instant account credit, it can be installed onsite or offsite without prior RBI approval, it accepts up to three hundred mixed notes per bundle, or RBI subsidises seventy-five per cent in semi-urban areas?
+N041 · And on another day there is too much? That is not a present for us. It goes to an account for money that belongs to somebody, sundry deposits. If a customer comes and we can prove it, he gets it back.
 
-> 1 C: "BNA wrong statement: instant credit · no RBI approval · 300 mixed notes · 75% semi-urban subsidy?" · H: 6 s
+> 1 C: "Excess → credit Sundry Deposit / Sundry Creditors · refunded on a verified claim"
 
-N043 · Accepting up to three hundred mixed notes is wrong. A Bulk Note Acceptor accepts at most two hundred mixed notes in a single bundle. The other three statements are right.
+N042 · The box goes to the strong room. It has one door, because every second door is a door for a thief. The key is not one key. Gowri has one, Thimmaiah has the other, and neither of them can go in alone.
 
-> 1 C: "Wrong: 300 notes · Correct BNA cap = 200 mixed notes per bundle"
+> 1 C: "Strong room: single entry and exit · dual custody of keys"
 
-## Vault, currency chest, cash transit, and ATM security
+N043 · But if both keys are lost? There is a second pair. Does it lie in Gowri's cupboard? No. It lies in a closed cover in another branch nearby, and if we have none nearby, in another bank. And both sides write it in a register.
 
-N044 · At four o'clock, the shutters come down and Keerthana balances her cash scroll, meaning her daily cash sheet. Authentic notes are safe only if the branch handles day-end differences properly and locks the strong room, the cash van, and the ATM tight.
+> 1 C: "Duplicate keys: sealed cover, another nearby branch (or another bank) · key register"
 
-> 1 C: "Day-end balancing · strong room · cash remittance · ATM security"
+N044 · A camera looks at the door, day and night. How long must we keep the pictures? At least one hundred and eighty days. If something was stolen, we keep them until the police and the quarrel are finished.
 
-N045 · Suppose Keerthana counts her tray and finds she is short by five hundred rupees, or has five hundred rupees extra. Thimmaiah says a cashier never puts extra cash in a drawer and never covers a shortage quietly from a pocket.
+> 1 C: "CCTV of strong room: at least 180 days · longer till the investigation / dispute ends"
 
-> 1 C: "Day-end cash shortage vs cash excess: accounting rule"
+N045 · Does Gowri sleep on all this money? No. What is too much goes tomorrow to a bigger branch, which has a currency chest.
 
-N046 · A cash shortage detected at day-end is debited to a Suspense or Cash Shortage Account, and recovered from the responsible cashier if it is not traced. A cash excess is credited to a Sundry Deposit or Sundry Creditors Account, to be refunded only after a valid claim and verification.
+> 1 C: "Surplus cash → currency chest"
 
-> 1 C: "Shortage → debit Suspense / Cash Shortage A/c · Excess → credit Sundry Deposit / Creditors A/c"
+N046 · Many people think that this is only a very big vault. But the money in it does not belong to that branch. It belongs to RBI. The branch only looks after it.
 
-N047 · Now Keerthana carries the cash boxes toward the heavy steel door of the strong room, or vault. Why does this vault have only one door, she asks. Because every extra opening is a weak spot for a break-in.
+> 1 C: "Currency chest: notes and coins held ON BEHALF OF RBI"
 
-> 1 C: "Why a bank strong room has only one door"
+N047 · So if we take out one crore in the morning, nobody writes a cheque. Our balance with RBI becomes one crore smaller. If we bring money, it grows.
 
-N048 · RBI requires every bank strong room or vault to have a single defined entry and exit, to remain adequately guarded, and to preserve CCTV recordings of the strong room entry, exit, and common areas for at least one hundred and eighty days.
+> 1 C: "Deposit / withdrawal at the chest = adjusts the bank's balance with RBI"
 
-> 1 C: "Strong room: single entry/exit · guarded · CCTV preserved ≥ 180 days"
+N048 · Such a chest is guarded more strictly. Two keys again, alarms for burglars and for fire, and behind the door a steel grill. There is a panic button in the room where the guard rests.
 
-N049 · If a theft or dispute occurs, the branch must keep that CCTV footage even longer, until the police investigation and the dispute fully conclude. Banks are also advised to cover the banking hall and cash counters with CCTV so anyone abetting counterfeit note circulation can be identified.
+> 1 C: "Chest: dual custody · burglar and fire alarm · steel grill · panic button in the retiring room"
 
-> 1 C: "Theft/dispute: keep CCTV till case ends · Banking hall & cash counters also under CCTV"
+N049 · In November twenty twenty-six somebody was asked for inches. Fifteen inches for the gap at the guard, eighteen inches for the opening of the gate. These are inside rules of banks. Give them one look, and go on.
 
-N050 · Notice that two keys open the vault: Gowri holds one and Thimmaiah holds the other. Branch vault keys are always kept under dual or joint custody of two authorised officials, never one person alone.
+> 1 C: "Recalled Nov 2026: 15-inch gap near the guard · 18-inch opening (bank's internal specifications)"
 
-> 1 C: "Vault keys: dual / joint custody of two authorised officials"
+N050 · And how does the money travel? In a van, with armed guards, with two officers, and insured. The box is chained and locked to a ring in the floor. If somebody runs away with the van, that is bad. If he runs away with the box alone, that is stupid.
 
-N051 · And where do the duplicate keys stay? The dual-custody officials deposit the duplicate keys in a sealed cover for safe custody with another nearby branch of the same bank, or with another bank if no branch of their own is nearby, and record it in the key register.
+> 1 C: "Cash in transit: box chained and locked to a fixed object · armed guard · dual custody · insurance"
 
-> 1 C: "Duplicate keys: sealed cover at another nearby branch (same bank, else another bank) · logged in key register"
+N051 · One last thing stands outside alone in the rain, the A-T-M. A thief does not need a hammer today. He needs a U-S-B stick. So these holes are closed, and a password protects the computer when it starts.
 
-N052 · Tomorrow morning, Kadamba Bank will send surplus cash to a bigger branch that runs a Currency Chest. What is a Currency Chest, asks Keerthana. It is a storehouse where banknotes and rupee coins are stocked on behalf of RBI to keep cash flowing smoothly across branches.
+> 1 C: "ATM: USB ports and auto-run disabled · BIOS password"
 
-> 1 C: "Currency Chest: storehouse holding banknotes & coins on behalf of RBI"
+N052 · Only programs from a list may run in it. The software is always the newest. And at the card slot there is something that stops a thief from copying your card.
 
-N053 · Here is the point many new officers miss: the cash lying inside a currency chest belongs to RBI, not to the bank that maintains the chest. When the bank deposits cash into the chest or withdraws from it, its own balance with RBI adjusts automatically, and the chest sorts notes into issuable and soiled or mutilated stock.
+> 1 C: "Whitelisting · updated operating system · anti-skimming device"
 
-> 1 C: "Currency Chest cash belongs to RBI · deposits/withdrawals adjust bank's RBI balance"
+N053 · And when the money is filled in, nobody counts notes in the street. The men take out the empty box, and push in a full one, which is locked.
 
-N054 · Because a currency chest holds huge cash stock, its strong room adds extra physical safeguards. It uses dual-custody locks, burglar and fire alarms, a steel barricade grill, and a panic button in the retiring room.
+> 1 C: "Lockable cassettes swapped at refilling"
 
-> 1 C: "Currency chest: dual locks · burglar & fire alarms · steel barricade grill · panic button"
+N054 · Three sentences from a report of our inspector. The cash was two hundred too much, and the cashier put it into the tea box. The camera pictures of the vault were deleted after ninety days. And the second pair of keys lies in our branch in the next street. Which of them is all right?
 
-N054a · Currency chest security norms also specify a fifteen-inch observation gap near the security guard and an eighteen-inch gate opening specification. And while an older recall mentions ninety days for currency chest CCTV, RBI's current strong-room standard is at least one hundred and eighty days.
+> 1 C: "1. Excess → tea box · 2. CCTV deleted after 90 days · 3. Duplicate keys in the next branch → which is correct?" · H: 10 s
 
-> 1 C: "Currency chest specs: 15-inch guard gap · 18-inch gate opening · CCTV ≥ 180 days (legacy 90d)"
+N055 · Only the keys. The two hundred belong in sundry deposits. And the pictures must stay for a hundred and eighty days.
 
-N055 · How will that surplus cash travel from Hosapete to the currency chest? When remitting physical cash from one branch to another, the cash box must be securely chained and locked to a staple or other fixed object inside the cash van, escorted by armed guards and authorised staff under dual custody and insurance cover.
+> 1 C: "Only no. 3"
 
-> 1 C: "Inter-branch cash remittance: box chained & locked to fixed staple in van · armed guards · dual custody · insured"
+## Kalaburagi, Bhima Commercial Bank
 
-N056 · One last door before Gowri locks up: the ATM vestibule outside. Thieves today do not only break metal doors; they plug flash drives into ATM machines or attach card skimmers to steal data and cash.
+N056 · Now you change your chair. In Kalaburagi, at Bhima Commercial Bank, Vishwanath sits at the cash counter, and Sumitra is his manager.
 
-> 1 C: "ATM security: cyber & physical risks"
+> 1 C: "Case: Bhima Commercial Bank, Kalaburagi"
 
-N057 · So RBI requires strict control measures on ATMs: a BIOS password, meaning a lock on the machine's basic start-up settings, disabling USB ports and auto-run, regular operating system and software patching on supported versions, terminal security, anti-skimming devices, and whitelisting solutions so only approved software can run.
+N057 · Dastagir deals in pulses. He pays in one bundle, and in it are seven false notes of five hundred. He says, give them back, then I know whom I got them from. And I sign nothing.
 
-> 1 C: "ATM controls: BIOS password · disable USB & auto-run · patched supported OS · anti-skimming · whitelisting"
+> 1 C: "Dastagir · one deposit · 7 counterfeit notes · refuses to sign"
 
-N058 · And to stop cash theft during refilling, RBI mandated banks to use lockable cassettes in ATMs. Instead of opening loose cash trays on the street, replenishment staff simply swap sealed lockable cassettes in and out.
+N058 · Question one. Does Vishwanath give them back, and does he give him a paper?
 
-> 1 C: "ATM cash replenishment: mandatory lockable cassette swaps"
+> 1 C: "Q1. Return? Receipt?" · H: 6 s
 
-N059 · Quick check on vault and transit. A cashier discovers three hundred rupees extra in her tray at closing, and the branch manager keeps the duplicate vault keys locked in her own office cupboard for quick access. Spot both violations.
+N059 · Not back, never. And the receipt, yes, without a signature.
 
-> 1 C: "₹300 cash excess + manager keeps duplicate vault keys in her cupboard · 2 violations?" · H: 8 s
+> 1 C: "Impound · receipt all the same"
 
-N060 · First, the three hundred rupees extra must be credited to Sundry Deposit or Sundry Creditors Account, never held aside. Second, duplicate vault keys must be deposited in a sealed cover at another nearby branch, never kept inside the same branch.
+N060 · Question two. Sumitra says, we send them with the list at the end of the month. Does that work?
 
-> 1 C: "1. Credit excess to Sundry Deposit / Creditors A/c · 2. Keep duplicate keys at another nearby branch"
+> 1 C: "Q2. Monthly list for 7 notes?" · H: 6 s
 
-## Five-mark case: Tungabhadra Commercial Bank, Ballari
+N061 · No. Five would be enough for the police today, and here there are seven.
 
-N061 · Now leave Hosapete and step into Tungabhadra Commercial Bank in Ballari. Five counter and vault problems land on officer Nagaraj and branch manager Sumitra in one busy afternoon. Call each answer before they do.
+> 1 C: "≥ 5 → police at once, FIR"
 
-> 1 C: "Case: Tungabhadra Commercial Bank, Ballari · Nagaraj & Sumitra"
+N062 · Question three. He also has eighteen dirty notes of two hundred. Must Vishwanath change them at the counter? Count first.
 
-N062 · First. Grain trader Prakash tenders seven five-hundred-rupee notes at Nagaraj's window, and the authentication machine flags all seven as counterfeit. Prakash refuses to countersign any receipt and demands his notes back. Must Nagaraj return them or issue a receipt without Prakash's signature?
+> 1 C: "Q3. 18 × Rs 200 soiled → over the counter?" · H: 12 s
 
-> 1 C: "1. 7 fake ₹500 notes · Prakash refuses to sign · return notes or issue receipt?" · H: 6 s
+N063 · Yes. Eighteen notes, that is below twenty. And three thousand six hundred rupees, that is below five thousand.
 
-N063 · Nagaraj must never return the notes. He must stamp them counterfeit note, impound them, and issue the prescribed receipt even though Prakash refuses to countersign.
+> 1 C: "18 ≤ 20 · Rs 3,600 ≤ Rs 5,000"
 
-> 1 C: "Never return · stamp, impound & issue receipt without countersignature"
+N064 · Question four. One of his notes is burned, and more than half is missing. He says, it is my right to get my money. Is it?
 
-N064 · Second. For those seven counterfeit notes detected in Prakash's single transaction, should Sumitra hold them for the consolidated monthly police statement or file an immediate FIR?
+> 1 C: "Q4. Mutilated note: a legal right?" · H: 6 s
 
-> 1 C: "2. 7 fake notes in ONE transaction: monthly statement or immediate FIR?" · H: 5 s
+N065 · No. No right, only the refund rules.
 
-N065 · Immediate FIR with the local police. Five or more counterfeit notes in a single transaction trigger an immediate FIR, plus reporting through the Head Office Forged Notes Vigilance Cell to RBI, NCRB, and FIU-IND.
-
-> 1 C: "Immediate FIR (≥ 5 notes in a single transaction)"
-
-N066 · Third. Before leaving, Prakash brings eighteen soiled two-hundred-rupee notes worth three thousand six hundred rupees and asks for free over-the-counter exchange. May Nagaraj refuse or charge a fee?
-
-> 1 C: "3. 18 soiled ₹200 notes (₹3,600) · free OTC exchange?" · H: 6 s
-
-N067 · No, he must exchange all eighteen notes free of charge over the counter, because eighteen pieces and three thousand six hundred rupees are both within the daily free limit of twenty pieces and five thousand rupees.
-
-> 1 C: "Must exchange free OTC (≤ 20 pieces & ≤ ₹5,000/day)"
-
-N068 · Fourth. A customer complains of a cash dispute inside the strong room area four months ago. Sumitra checks the CCTV recorder, which overwrites footage every ninety days. Did the branch meet RBI's strong-room CCTV rule?
-
-> 1 C: "4. Strong-room CCTV overwritten at 90 days · meets RBI rule?" · H: 6 s
-
-N069 · No. RBI requires strong-room entry, exit, and common-area CCTV recordings to be preserved for at least one hundred and eighty days, and even longer until any dispute or police investigation concludes.
-
-> 1 C: "No: must preserve strong-room CCTV for ≥ 180 days (and till dispute ends)"
-
-N070 · Fifth. While refilling the branch ATM, the cash agency opens loose cash trays inside the lobby and plugs a personal USB drive into the ATM to check a log. Name the two RBI ATM security rules broken here.
-
-> 1 C: "5. Loose cash trays + USB drive plugged into ATM · 2 rules broken?" · H: 8 s
-
-N071 · First, cash replenishment must use lockable cassette swaps, not loose trays. Second, USB ports and auto-run on ATMs must be disabled under RBI's ATM control measures.
-
-> 1 C: "1. Mandatory lockable cassette swaps · 2. USB ports & auto-run must be disabled"
+> 1 C: "s. 28: as a matter of grace"
 
 ## Five questions, the way they come in the paper
 
-N072 · Five short questions now, the way they come in the paper, on points we have not tested yet. One. Under Section twenty-four, sub-section one of the RBI Act, what is the maximum denomination bank note RBI can legally issue?
+N066 · Five short ones, as the paper asks them. One. What is the highest value of a note that RBI may print by law? A: two thousand. B: five thousand. C: ten thousand.
 
-> 1 C: "1. RBI Act s. 24(1): maximum denomination note RBI can issue?" · H: 5 s
+> 1 C: "1. Highest note by law: Rs 2,000 · 5,000 · 10,000?" · H: 5 s
 
-N073 · Ten thousand rupees. Do not get tricked by two thousand or twenty thousand.
+N067 · Ten thousand.
 
-> 1 C: "₹10,000"
+> 1 C: "Rs 10,000"
 
-N074 · Two. Currency notes of which denomination and above must be authenticated and fitness-sorted through Note Sorting Machines before re-issue over counters or ATMs?
+N068 · Two. From which note upwards must a machine test the notes before they go out again?
 
-> 1 C: "2. Minimum denomination for NSM authentication & sorting?" · H: 5 s
+> 1 C: "2. Machine check from which denomination?" · H: 5 s
 
-N075 · One hundred rupees and above, not five hundred and above.
+N069 · From one hundred.
 
-> 1 C: "₹100 and above"
+> 1 C: "Rs 100 and above"
 
-N076 · Three. What percentage of the installation cost of a Bulk Note Acceptor does RBI subsidise in urban areas compared to rural and semi-urban areas?
+N070 · Three. Which is wrong about the Bulk Note Acceptor? A: the money is in the account at once. B: it needs the permission of RBI. C: it may stand outside the branch.
 
-> 1 C: "3. RBI BNA installation subsidy: urban vs rural/semi-urban?" · H: 6 s
+> 1 C: "3. BNA: which is wrong?" · H: 7 s
 
-N077 · Fifty per cent in urban areas, and seventy-five per cent in rural and semi-urban areas.
+N071 · B is wrong. No permission.
 
-> 1 C: "50% urban · 75% rural & semi-urban"
+> 1 C: "No prior permission"
 
-N078 · Four. When physical cash is remitted from one bank branch to another in a cash van, how must the cash box be secured inside the vehicle?
+N072 · Four. The cashier is short by five hundred at the end of the day. Which account do we debit?
 
-> 1 C: "4. Inter-branch cash van: how must the cash box be secured?" · H: 5 s
+> 1 C: "4. Cash shortage: which account?" · H: 5 s
 
-N079 · Securely chained and locked to a staple or other fixed object inside the van, under armed guard escort, dual custody, and insurance cover.
+N073 · The suspense account. The sundry account is for too much.
 
-> 1 C: "Chained & locked to fixed staple · armed guard · dual custody · insured"
+> 1 C: "Suspense / Cash Shortage"
 
-N080 · Five. Who owns the cash stocked inside a Currency Chest maintained by a commercial bank, and what is the over-the-counter adjudication limit for mutilated notes?
+N074 · Five. To whom does the money in a currency chest belong?
 
-> 1 C: "5. Who owns Currency Chest cash + OTC limit for mutilated notes?" · H: 8 s
+> 1 C: "5. Currency chest: whose cash?" · H: 5 s
 
-N081 · The cash inside a Currency Chest belongs to RBI, not to the maintaining bank. And bank branches normally adjudicate up to ten pieces of mutilated notes over the counter.
+N075 · To RBI, not to the bank that keeps it.
 
-> 1 C: "Cash belongs to RBI · Mutilated notes: up to 10 pieces OTC"
+> 1 C: "RBI"
 
 ## From memory
 
-N082 · Pen down now, and four quick pulls from memory. First: from which date did coins of twenty-five paise and below cease to be legal tender?
+N076 · Lock the cabin, and tell me four things. One. What kills a note: a stain, a telephone number, or a slogan?
 
-> 1 C: "1. Coins ≤ 25 paise ceased to be legal tender from?" · H: 5 s
+> 1 C: "Memory 1: what ends legal tender?" · H: 5 s
 
-N083 · Thirtieth of June, twenty eleven. Second: which account is debited when a branch finds a cash shortage at day-end?
+N077 · A slogan. Second. How many damaged notes, with a part missing, do we normally judge at the counter?
 
-> 1 C: "30 Jun 2011 · 2. Day-end cash shortage debited to?" · H: 5 s
+> 1 C: "Slogan · Memory 2: mutilated notes at the counter?" · H: 5 s
 
-N084 · Suspense or Cash Shortage Account. Third: what is the statutory section that bars an absolute legal right to recover the value of lost or mutilated notes?
+N078 · Up to ten. Third. By which day must the monthly report about false notes be with the Financial Intelligence Unit?
 
-> 1 C: "Suspense / Cash Shortage A/c · 3. RBI Act section barring absolute recovery right?" · H: 5 s
+> 1 C: "10 · Memory 3: report to FIU-IND?" · H: 5 s
 
-N085 · Section twenty-eight of the RBI Act. And last: what is the single-transaction threshold for an immediate police FIR on counterfeit notes?
+N079 · By the fifteenth of the next month. And the last. How is the money box protected inside the van?
 
-> 1 C: "RBI Act s. 28 · 4. Counterfeit threshold for immediate FIR?" · H: 4 s
+> 1 C: "15th · Memory 4: cash box in the van?" · H: 6 s
 
-N086 · Five or more counterfeit notes in a single transaction.
+N080 · It is chained and locked to something that does not move.
 
-> 1 C: "≥ 5 notes in a single transaction"
+> 1 C: "Chained to a fixed object"
 
-N087 · So now you can run a branch cash counter from morning opening to vault closing. You know which worn notes to exchange and which slogan notes to reject, why fake notes are always impounded and when an FIR fires, how sorting machines and Bulk Note Acceptors work, and how the strong room, cash van, and ATM stay locked down.
+N081 · If somebody at home asks what a cashier does all day, tell him this. She changes what is dirty, she keeps what is false, and she writes down what is missing. In the evening two people lock one door. And the really big money belongs to RBI.
 
-> 1 M: centre "Cash, Fake Notes & Vault (A09)" · "Notes & Legal Tender: RBI s.22 sole issue; s.24(1) max ₹10,000; s.28 grace refund; ≤25p ended 30 Jun 2011; Clean Note Policy; Soiled ≤20pcs/₹5,000 free (2-pc same note=soiled, bulk 7d); Mutilated ≤10pcs OTC; Slogans rejected, scribbles valid" · "Counterfeit & Machines: Never return/destroy; stamp & receipt even unsigned; 1–4/txn monthly police statement; ≥5/txn immediate FIR; HO Forged Notes Vigilance Cell → RBI/NCRB/FIU-IND (CCR 15th); NSM sorting ≥₹100; BNA/Recycler no RBI approval, max 200 mixed notes, 50% urban / 75% rural-semi-urban subsidy" · "Vault, Transit & ATM: Shortage→Suspense, Excess→Sundry Deposit/Creditors; Single entry/exit vault; CCTV ≥180d (hall & counters too); Dual custody keys, duplicates at nearby branch; Currency Chest cash = RBI's (15-in gap, 18-in gate, grill, panic button); Cash van box chained to fixed staple; ATM BIOS password, no USB/auto-run, patched OS, anti-skimming, whitelisting, lockable cassettes"
+> 1 M: centre "A09: cash, fake notes, vault" · "Notes: RBI only · max Rs 10,000 (s. 24) · 25 paise out 30 Jun 2011 · slogan kills, scribbling does not · Clean Note Policy" · "Soiled (same note in 2 pieces too): 20 notes and Rs 5,000 a day, more: receipt, 7 days · mutilated: 10 at the counter · no right, s. 28" · "Counterfeit: stamp, impound, receipt, never back · 1-4 monthly list · 5+ FIR · per transaction · FNV Cell, FIU by 15th" · "Machines: ≥ Rs 100 sorted · BNA 200 notes, instant credit, no permission, subsidy 50 / 75 % · recycler gives out again" · "Vault: one door, two keys, duplicates elsewhere, CCTV 180 days · short: suspense · excess: sundry · chest = RBI's cash · van: box chained · ATM: cassettes, USB off, whitelisting"
 
-N088 · One small puzzle before our next class. Suppose a customer's ATM withdrawal fails, her account is debited, and the bank takes eight calendar days to put the money back. Find out how many days RBI gives the bank to reverse it, and how much automatic penalty the bank owes per day after that.
+N082 · Something for the way home. A teacher wanted three thousand rupees from the A-T-M. Her account was charged, and no money came out. Eight days later it was back. Was that quick enough? And does the bank owe her something for the wait?
 
-> 1 C: "Homework: failed ATM withdrawal reversed after 8 days · allowed window & daily penalty?"
+> 1 C: "Homework: failed ATM withdrawal reversed after 8 days · in time? penalty?"
 
-N089 · Back in Hosapete, Gowri and Thimmaiah turn their two vault keys together, while Keerthana locks her cash scroll for the evening. Next time, we step out from the vault to the customer service desk, where ATM penalties, branch timings, and senior citizen rights await.
+N083 · Husna comes back at the last minute. She has found one more note in the onions. This one is good, says Keerthana. It only smells.
 
-> 1 C: "Next: Customer service, ATM penalties & accessibility (A09b)"
-# JAIIB PPB Script A09 (r1) — Verification & Listening Notes
-
-## 1. `script_check.py` Output
+> 1 C: "Next: service at the branch"

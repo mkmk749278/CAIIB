@@ -1,339 +1,399 @@
-# A08 · "Sleeping Accounts and Nominees" · CLASS EDITION (r1, with cue sheet)
+# A08 · "Sleeping Accounts and Nominees" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · 20 of 20 past questions, 18 of 18 facts · Steps 1, 2, and 4 of A08 plan (Step 3 Garnishee & Tax Attachment Orders stands in A08b)
-- Syllabus: A5.4 Inoperative accounts, unclaimed deposits, DEA Fund; A5.6 Nomination facility (Banking Laws Amendment Act, 2025) and death claim settlement reminders; A5.9 Bankers' Books Evidence Act, 1891.
+- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1, 2 and 4 of the plan of A08
+- Syllabus: A5.4 (inoperative accounts, unclaimed deposits, DEA Fund), A5.6 (nomination), A5.8 (claims, recalled from A07b), A5.9 (Bankers' Books Evidence Act).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Meenakshi (retired schoolteacher), Ramesh (tailor). Case: Netravathi Commercial Bank, Mangaluru: Deepak, Kavya, Mohan, Anitha.
-- Greeting / goodbye: fresh for A08 (see greetings.md).
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Siddappa (retired railwayman), Harini and Manoj (young couple), Yusuf (tailor). Case: Kabini Commercial Bank, Nanjangud: Roopa, Prasanna, Jayanna, Leela.
+- Greeting / goodbye: fresh for A08.
 
 ---
 
-## Warm-up
+## Opening
 
-N001 · Welcome back to Kadamba Bank in Hosapete. It is a quiet Wednesday morning, and Keerthana is waiting at the counter for the retired schoolteacher who left us two puzzles yesterday.
+N001 · It is quiet at Kadamba Bank in Hosapete this morning. So quiet that we can talk about accounts that sleep. Take a seat beside Keerthana.
 
-> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027 · Sleeping Accounts & Nominees"
+> 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Meenakshi walks up holding an old savings passbook and a folder of fixed deposits. My savings account has not been touched for twenty-six months, she says, except that your bank credited interest every quarter. Is it still active?
+N002 · The old railwayman is the first at the glass. His name is Siddappa, and he has not touched his savings account for twenty-six months. Is it closed now, he asks.
 
-> 1 C: "Meenakshi (retired teacher): 26 months silent, only bank interest credited · still active?"
+> 1 C: "Siddappa · savings account untouched for 26 months"
 
-N003 · And she has a second wish. She wants to name four people as simultaneous nominees on both her fixed deposits and her safe deposit locker. Can we do both on one form, she asks?
+N003 · Behind him wait Harini and Manoj, with their four names on a paper. First we wake up the old man's account. Then we see where the four names may go.
 
-> 1 C: "Second wish: 4 simultaneous nominees on both FD and locker?"
+> 1 C: "Two questions: a sleeping account · four nominees at once"
 
-N004 · Gowri steps up beside Keerthana with a smile. Both of Meenakshi's questions sit at the heart of today's class: when a silent account goes to sleep, how the twenty twenty-five four-nominee law works, and what happens when a court asks for our bank records.
+## An account falls asleep
 
-> 1 C: "Today: 1. Inoperative accounts & DEA Fund · 2. Four-nominee rules (Nov 2025) · 3. Bankers' Books Evidence Act"
+N004 · Closed, no. But it sleeps, says Thimmaiah. If the customer does nothing in a savings or current account for more than two years, it becomes an inoperative account.
 
-## Sleeping accounts, unclaimed money, and the DEA Fund
+> 1 C: "Inoperative account: savings / current, NO customer transaction for more than 2 years"
 
-N005 · Start with Meenakshi's twenty-six-month-silent passbook. Why do banks freeze accounts that nobody touches for years? Because a sleeping account is the easiest target for fraud if nobody is watching it.
+N005 · Siddappa opens his passbook and shows a line. Here, your bank paid me interest every three months. So something has happened.
 
-> 1 C: "Why banks mark silent accounts inoperative: fraud protection"
+> 1 C: "Bank's interest entry: does it count?"
 
-N006 · Under RBI's rule, a savings or current account with no customer-induced transaction for over two years is classified as an inoperative account. Bank-induced entries like quarterly savings interest or service charges do not keep an account operative.
+N006 · Something happened, but he did not do it. We did it. Interest and charges are the bank's own work, and they do not count. Only the customer can keep his account awake.
 
-> 1 C: "Inoperative account: SB/CA with no customer-induced transaction for > 2 years (bank interest does not count)"
+> 1 C: "Interest, bank charges = bank-induced → do NOT count"
 
-N007 · So Meenakshi's savings account is inoperative today. Wait, says Keerthana, what if a customer set up a standing instruction to pay an electricity bill, or an auto-renewal mandate on a deposit?
+N007 · And if he had told us years ago, pay my electricity bill every month from this account? Then the payments are his, even if he sleeps at home. A standing instruction counts. So does an order to renew a deposit automatically.
 
-> 1 C: "Do standing instructions or auto-renewal mandates count?"
+> 1 C: "Standing instruction · auto-renewal mandate = customer's own orders → count"
 
-N008 · Yes, says Gowri. Standing instructions and auto-renewal mandates do count as customer-induced transactions, because the customer gave those orders. Banks must also review accounts silent for over one year annually and alert the customer before two years pass.
+N008 · Why does the bank put it to sleep at all? Think like a thief. Which account would you choose? The one that nobody looks at. So the bank locks the door before he comes.
 
-> 1 C: "Standing instructions & auto-renewal = customer-induced · Annual review & alert after > 1 year"
+> 1 C: "Why? A forgotten account is easy prey for fraud"
 
-N009 · What about Meenakshi's fixed deposits that sit untouched for three years? Fixed deposits are never classified as inoperative during their contracted tenure, because you are not expected to operate them daily. If a matured fixed deposit stays unpaid, it earns the lower of the savings rate or the contracted rate.
+N009 · And it does not wait for two years to speak. Once a year it looks for accounts that have been silent for more than one year, and it writes to the customer: are you still there?
 
-> 1 C: "Fixed deposits: NOT inoperative during tenure · unpaid matured FD earns lower of SB or contracted rate"
+> 1 C: "Yearly review: silent for over 1 year → alert the customer"
 
-N010 · Meenakshi then asks about her nephew's zero-balance savings account opened for his government college scholarship. Will that turn inoperative if he does not withdraw for two years?
+N010 · I also have a fixed deposit with you, says Siddappa, for five years. I never touch that. Does it sleep too? No. A fixed deposit is made for lying still. Only savings and current accounts can fall asleep.
 
-> 1 C: "Government scholarship / DBT zero-balance account: does it turn inoperative?"
+> 1 C: "Fixed deposit: never inoperative during its term"
 
-N011 · No, says Thimmaiah. Zero-balance accounts opened for government scholarships or Direct Benefit Transfer beneficiaries are segregated inside the bank's core banking system so they are never classified as inoperative after two years.
+N011 · And one more kind stays awake by law. Many children have a zero balance account only for a government scholarship. Many poor families have one for the money that the government sends directly to them.
 
-> 1 C: "Govt scholarship & DBT/EBT zero-balance accounts: segregated in CBS, NEVER inoperative"
+> 1 C: "Zero-balance accounts for scholarships / Direct Benefit Transfer (DBT)"
 
-N012 · Meenakshi looks worried and asks how much penalty she must pay to wake up her own savings account. Zero rupees, says Gowri gently. To reactivate an inoperative account, she submits a reactivation request and fresh Know Your Customer papers.
+N012 · The government may pay late, and that is not the child's fault. So the bank keeps these accounts apart in its computer, and they never become inoperative.
 
-> 1 C: "Reactivation: request + fresh KYC · ₹0 charge"
+> 1 C: "Scholarship / DBT accounts: segregated, never inoperative"
 
-N013 · The bank must activate the account within three working days at zero charge, and it can never levy a minimum-balance penalty while the account is inoperative. Regular savings interest keeps getting credited all along, the branch monitors the reactivated account for at least six months, and a bank can never close an inoperative account unilaterally without informing the customer.
+N013 · Which of these three sleeps? A shop's current account, and for three years only bank charges went out of it. A savings account, where the owner is abroad, but his order pays the house rent every month. And a school girl's scholarship account, silent for thirty months.
 
-> 1 C: "Activate in 3 working days · ₹0 fee · SB interest continues · monitor 6 months · never close without notice"
+> 1 C: "1. Current account, 3 years, only charges · 2. Savings, standing instruction pays rent · 3. Scholarship account, 30 months → which sleeps?" · H: 10 s
 
-N014 · Now suppose nobody comes back for ten long years. Any deposit balance not operated upon or remaining unclaimed for ten years or more becomes an unclaimed deposit.
+N014 · Only the shop's. Charges are the bank's work. The rent is the owner's order. And the girl's account is protected.
 
-> 1 C: "Unclaimed deposit: untouched for 10 years or more"
+> 1 C: "Only no. 1"
 
-N015 · Under Section twenty-six A, sub-section two of the Banking Regulation Act of nineteen forty-nine, which we call the BR Act, the bank must transfer that balance to RBI's Depositor Education and Awareness Fund, or DEA Fund, within three months of completing ten years unclaimed.
+N015 · So wake it up, says Siddappa, and takes out his purse. What does it cost? Nothing. Zero rupees. The exam offers you one hundred and two hundred and fifty, and they are all wrong.
 
-> 1 C: "BR Act s. 26A(2): transfer to RBI's Depositor Education and Awareness Fund (DEAF) within 3 months of 10 years"
+> 1 C: "Reactivation fee: Rs 0"
 
-N016 · Each transferred deposit is tagged with a Unique Deposit Reference Number so it can be traced back easily. And under Section twenty-six of the BR Act, every bank must submit an annual return of unclaimed accounts to RBI within thirty days after the close of each calendar year.
+N016 · He writes a request, and he gives his KYC papers fresh. Within three working days the account must work again.
 
-> 1 C: "Tagged with UDRN · Section 26: annual unclaimed return to RBI within 30 days of calendar year close"
+> 1 C: "Reactivation: request + fresh KYC → within 3 working days"
 
-N017 · Wait, asks Keerthana, does the customer lose that money forever once it goes to RBI? Not at all. The depositor or legal heir can reclaim the full amount plus applicable interest from the bank at any time.
+N017 · Has it lost anything in its sleep? No. The interest went on all the time. And for a low balance the bank may not punish him while the account sleeps.
 
-> 1 C: "Depositor / legal heir can reclaim full balance + interest from the bank anytime"
+> 1 C: "While inoperative: interest continues · no minimum-balance penalty"
 
-N018 · On unclaimed interest-bearing deposits refunded from the DEA Fund, banks pay simple interest at three per cent per annum from the eleventh of May, twenty twenty-one onward. Old books still mention four per cent up to June twenty eighteen and three and a half per cent until May twenty twenty-one, while non-interest-bearing deposits earn zero DEA Fund interest.
+N018 · But for the first six months Keerthana will watch it a little more closely. If it was a thief who woke it up, that is when he moves.
 
-> 1 C: "DEAF refund interest: 3% p.a. simple (w.e.f. 11 May 2021) · Old: 4% / 3.5% · Non-interest-bearing: 0%"
+> 1 C: "After reactivation: watch for at least 6 months"
 
-N019 · Meenakshi mentions a cousin working abroad whose foreign-currency deposit matured four years ago and was never claimed. This point has come up again and again in past exams, says Gowri.
+N019 · And could the bank simply have closed it, to have less work? Not without telling him.
 
-> 1 C: "Foreign-currency deposit unclaimed past maturity: different clock"
+> 1 C: "No closure without informing the customer"
 
-N020 · An unclaimed foreign-currency deposit remaining unclaimed past maturity is crystallised, meaning converted into Indian rupees at the prevailing exchange rate on that date, after three years from maturity. Do not mix that three-year conversion clock with the ten-year transfer to the DEA Fund.
+## Ten years of silence
 
-> 1 C: "Foreign-currency unclaimed deposit: crystallised into INR after 3 years past maturity (distinct from 10-yr DEAF)"
+N020 · Siddappa had a friend, a station master, who died without children. His account is silent for ten years now. What happens to such money?
 
-N021 · Pause at the counter for a quick check. A non-resident customer's US-dollar fixed deposit matured three and a half years ago and has not been claimed, while his local savings account has had no customer transaction for thirty months. What happens to each account, and how much fee can the bank charge to reactivate the savings account?
+> 1 C: "Silent for 10 years: what now?"
 
-> 1 C: "USD FD 3.5 yrs past maturity + SB 30 months silent · status & reactivation fee?" · H: 8 s
+N021 · After ten years it is called an unclaimed deposit, and it leaves the bank. It goes to RBI, into the Depositor Education and Awareness Fund. In short, the DEA Fund.
 
-N022 · The foreign-currency deposit is crystallised into Indian rupees after three years past maturity. The savings account is classified as inoperative after two years, and the bank must reactivate it within three working days at zero rupees charge.
+> 1 C: "Unclaimed deposit: 10 years or more → RBI's DEA Fund (DEAF)"
 
-> 1 C: "USD FD: crystallised into INR at 3 yrs · SB: inoperative, reactivate in 3 working days at ₹0"
+N022 · The bank has three months for it, after the ten years are over. This stands in Section twenty-six A of the Banking Regulation Act, and past exams ask for the ten years again and again.
 
-## The four-nominee law and death claim basics
+> 1 C: "BR Act s. 26A(2): transfer within 3 months of completing 10 years"
 
-N023 · Now Gowri turns to Meenakshi's second wish: naming four nominees on her fixed deposits and her locker. Why did banking law introduce nomination in the first place? So families do not get stuck in years of court paperwork when a depositor passes away.
+N023 · Why take it away from the bank? Because a bank should not grow rich on people who forget. RBI uses the fund to teach depositors about their rights.
 
-> 1 C: "Why nomination exists: smooth settlement without long court delays"
+> 1 C: "Why: banks must not profit from forgotten money"
 
-N024 · Statutory nomination in Indian bank accounts was introduced on the recommendation of the Talwar Committee, the Working Group on Customer Service in Banks of nineteen seventy-five to seventy-seven.
+N024 · Then the family has lost it, says Siddappa. No. If somebody comes who has a right to it, even after twenty years, he goes to the same bank, and he gets everything back.
 
-> 1 C: "Recommended by Talwar Committee (1975–77)"
+> 1 C: "Depositor / heir can claim at any time, from the bank"
 
-N025 · Three sections of the BR Act carry the three facilities. Section forty-five ZA covers deposit accounts, Section forty-five ZC covers articles kept in safe custody, and Section forty-five ZE covers safe deposit lockers.
+N025 · And with interest, if the account earned interest before. It is three per cent a year, simple interest, since May twenty twenty-one. Old books say four, or three and a half.
 
-> 1 C: "BR Act: s. 45ZA = Deposits · s. 45ZC = Safe custody · s. 45ZE = Lockers"
+> 1 C: "Interest on claims: 3 % simple (since 11 May 2021) · old: 4 % · 3.5 % · current accounts: nil"
 
-N026 · Now hear the major change that took effect on the first of November, twenty twenty-five, under the Banking Laws Amendment Act of twenty twenty-five. Old textbooks say a single depositor can name only one nominee, or two for a joint locker. That old limit is gone.
+N026 · A list of all these forgotten accounts goes to RBI once a year, within thirty days after the thirty-first of December.
 
-> 1 C: "Banking Laws (Amendment) Act, 2025 (w.e.f. 1 Nov 2025): up to 4 nominees (Old: 1 nominee)"
+> 1 C: "Annual return of unclaimed accounts: within 30 days of the calendar year's close"
 
-N027 · From the first of November, twenty twenty-five, customers can appoint up to four nominees. Here is the split you must keep straight between deposits and lockers.
+N027 · Now a different clock, and it has come up more often than all the others. Siddappa's nephew worked in Muscat, and he had a deposit here in US dollars. It was ready four years ago. Nobody came for it.
 
-> 1 C: "Up to 4 nominees: deposits vs lockers/safe custody split"
+> 1 C: "Unclaimed foreign-currency deposit, matured 4 years ago"
 
-N028 · For all deposit accounts — savings, current, fixed deposits and pensioner accounts — a customer may appoint up to four nominees either simultaneously with explicit percentage shares totalling one hundred per cent, or successively.
+N028 · Dollars go up and down, and the bank carries that risk for a man who does not come. So after three years the bank changes them into rupees, at the rate of that day. This is called crystallisation.
 
-> 1 C: "Deposits (s. 45ZA): up to 4 nominees · simultaneously (shares = 100%) OR successively"
+> 1 C: "Crystallisation: foreign currency → rupees, 3 years after maturity, at that day's rate"
 
-N029 · For safe custody articles and safe deposit lockers, a customer may appoint up to four nominees successively only, never simultaneously. Why? Because you cannot split one gold chain or one steel locker into four percentage shares at the same time.
+N029 · The money is still his, only now in rupees. And if he stays silent, the ten years for the fund go on as for everybody.
 
-> 1 C: "Safe custody (s. 45ZC) & Lockers (s. 45ZE): up to 4 nominees · SUCCESSIVELY ONLY"
+> 1 C: "Crystallised at 3 years ≠ transferred at 10 years"
 
-N030 · A new Section forty-five ZG governs the order of priority for successive nominations across deposits, safe custody, and lockers, so the next nominee steps in only if the earlier nominee is no longer alive.
+N030 · Put them in order without help. A dollar deposit matured in June twenty twenty-two. When does it become rupees, and when is it ripe for RBI's fund?
 
-> 1 C: "Section 45ZG: governs priority order of successive nominations"
+> 1 C: "Dollar deposit matured June 2022 → rupees when? DEA Fund when?" · H: 9 s
 
-N031 · So Meenakshi can name four simultaneous nominees on her fixed deposits, but on her locker those four nominees must be successive only. Now she asks if she can use one combined form for all five of her fixed deposits.
+N031 · Rupees in June twenty twenty-five. And ten years are full in June twenty thirty-two.
 
-> 1 C: "5 fixed deposits: one combined form or 5 separate nominations?"
+> 1 C: "3 years: June 2025 · 10 years: June 2032"
 
-N032 · No, says Thimmaiah. A separate nomination must be filed for each individual deposit account or fixed deposit, so five fixed deposits need five separate nominations.
+## Four names on a paper
 
-> 1 C: "Separate nomination required for EACH account or FD (5 FDs = 5 forms)"
+N032 · Siddappa signs his request, and Harini and Manoj move up. Both their fathers died without a word about their bank accounts, and the families ran from office to office for two years. We do not want that for ours.
 
-N033 · Next, Meenakshi asks if she can nominate a local temple trust on one fixed deposit, and whether her son's sole proprietorship account can have a nominee.
+> 1 C: "Why nomination: families without delay"
 
-> 1 C: "Temple trust as nominee? · Sole proprietorship account nomination?"
+N033 · A nominee is the person to whom the bank may pay after a death without waiting for a court. In our banks that idea is about fifty years old. It came from the Talwar Committee.
 
-N034 · Only living natural individuals can be nominees, says Gowri, so a temple trust or any non-individual entity can never be nominated. Yes, nomination is fully available for sole proprietorship accounts, because the proprietor is an individual.
+> 1 C: "Nomination: recommended by the Talwar Committee (1975-77)"
 
-> 1 C: "Only natural individuals can be nominees (no trust) · Sole proprietorship accounts eligible"
+N034 · But we have four people whom we love, says Harini. My sister told me, one nominee is allowed, not more. Your sister was right, until the thirty-first of October twenty twenty-five. Since the first of November it is up to four.
 
-N035 · What if a customer refuses to give a nominee? The branch takes a written declaration, or records the refusal, and must never deny or delay opening the account.
+> 1 C: "Banking Laws (Amendment) Act 2025, from 1 Nov 2025: up to 4 nominees · old: 1 (2 for a joint locker)"
 
-> 1 C: "Customer declines nomination: record refusal, NEVER delay or deny account opening"
+N035 · There are two ways to name four. All at once, each with his share: forty, thirty, twenty, ten. The shares must make one hundred. That is simultaneous.
 
-N036 · Once a customer registers, varies or cancels a nomination, the bank must acknowledge it or give written reasons for rejection within three working days. It must also print Nomination Registered and the nominee's name on the passbook or fixed deposit receipt.
+> 1 C: "Simultaneous: all together, shares add up to 100 %"
 
-> 1 C: "Acknowledge or reject in writing in 3 working days · print Nomination Registered & name on passbook/FDR"
+N036 · Or one after the other, like people in a queue. The second one comes only if the first is no longer alive. That is successive.
 
-N036a · For a joint fixed deposit, all joint depositors must sign to vary or cancel the nominee. And the nominee's right arises only after the death of all joint depositors.
+> 1 C: "Successive: next one only if the earlier one is no longer alive"
 
-> 1 C: "Joint FD: all joint depositors sign to vary/cancel · nominee's right only after all die"
+N037 · For the deposit you may choose, says Gowri, and turns to the locker form. And here? Four nominees at once, and in the locker lies one gold chain. Who gets the first piece?
 
-N037 · For Meenakshi's pension account, Section forty-five ZA covers the savings balance. Under the Atal Pension Yojana, the spouse is the default nominee for continued pension after the subscriber's death, while a registered nominee receives the accumulated corpus after both pass away.
+> 1 C: "Locker: 4 nominees at once?"
 
-> 1 C: "Pension A/c: s. 45ZA covers balance · APY: spouse default for pension, nominee gets corpus after both die"
+N038 · Manoj laughs. You cannot cut a chain into shares. So for a locker, and for things that you give us in safe custody, only the queue is allowed. Up to four again, but one after the other.
 
-N038 · Keerthana asks one sharp question: if Meenakshi's nephew is the sole nominee on a fixed deposit, does he become the absolute owner of the money after her death, cutting out her daughter?
+> 1 C: "Locker · safe custody: up to 4, SUCCESSIVE only"
 
-> 1 C: "Does a nominee become the absolute owner against legal heirs?"
+N039 · Now something for the paper, because he asks for the sections. All of them stand in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
 
-N039 · Never, says Gowri. A nominee who receives funds holds them only as a trustee for the legal heirs. Paying the nominee gives a valid discharge to the bank, but nomination never overrides a will or succession law.
+> 1 C: "BR Act: 45ZA deposits · 45ZC safe custody · 45ZE lockers"
 
-> 1 C: "Nominee = TRUSTEE for legal heirs (valid discharge to bank, not absolute owner)"
+N040 · And the order in the queue has a section of its own, a new one, forty-five Z-G.
 
-N040 · While talking of death claims, keep four quick settlement rules handy from our previous class. Banks must settle deceased customer deposit claims within fifteen calendar days of receiving claim documents. From the first of April, twenty twenty-six, the simplified settlement threshold without a nominee is fifteen lakh rupees against a bond of indemnity.
+> 1 C: "New s. 45ZG: priority of successive nominees"
 
-> 1 C: "Death claim: settle in 15 calendar days · without nominee threshold = ₹15 lakh (w.e.f. 1 Apr 2026)"
+N041 · Harini has a sheet of paper with the names. We have three fixed deposits, she says, so please write on it, for all three. No, says Keerthana. Every deposit needs its own nomination. Three deposits, three forms.
 
-N041 · For a missing person, banks can settle claims under one lakh rupees without waiting for a court presumption of death. And on a deceased individual or sole proprietor's current account, the bank pays savings bank interest from the date of death until settlement.
+> 1 C: "Separate nomination for EACH deposit / FD"
 
-> 1 C: "Missing person without court order: < ₹1 lakh · Deceased current A/c earns SB interest till settlement"
+N042 · One of my four is the temple in our street, says Manoj. The trust is very old. But a trust cannot be a nominee. It must be a living person.
 
-N042 · Quick check on nomination. A retired officer holds four fixed deposits and one safe deposit locker. He wants to appoint his three children simultaneously with equal shares on his locker, and also nominate a charitable trust on his four fixed deposits using a single form. Spot all three rules he breaks.
+> 1 C: "Nominee = natural individual only · no trust, no company"
 
-> 1 C: "3 simultaneous nominees on locker + charitable trust on 4 FDs via 1 form · 3 rules broken?" · H: 10 s
+N043 · And my brother's repair shop, asks Harini? He owns it alone. Then he may name somebody. You remember it from the grain merchant: the shop is the man himself.
 
-N043 · First, safe deposit lockers allow up to four nominees successively only, never simultaneously. Second, only natural individuals can be nominees, never a charitable trust. Third, a separate nomination must be filed for each of the four fixed deposits.
+> 1 C: "Sole proprietorship account: nomination allowed"
 
-> 1 C: "1. Lockers: successive only · 2. Only natural individuals (no trust) · 3. Separate nomination per FD"
+N044 · You do the next one. A widow has four fixed deposits and one locker. She writes one form: my two daughters, half and half, for everything. And for the smallest deposit, the orphanage. How many things are wrong?
 
-## When a court asks for bank records: Bankers' Books Evidence Act
+> 1 C: "4 FDs + 1 locker · ONE form · two daughters 50 : 50 for all · orphanage for one FD → what is wrong?" · H: 12 s
 
-N044 · Just before lunch, Ramesh, a local tailor, walks in waving a lawyer's letter. He is in a rent dispute with his landlord, and the landlord's lawyer demands that Keerthana carry Kadamba Bank's physical ledgers to court tomorrow morning as a witness.
+N045 · Three. She needs a form for each deposit. In the locker the daughters cannot stand side by side, only one after the other. And an orphanage is no living person.
 
-> 1 C: "Ramesh (tailor): lawyer demands Keerthana bring physical bank ledgers to court"
+> 1 C: "1. Separate forms · 2. Locker: successive only · 3. Individuals only"
 
-N045 · Keerthana looks alarmed. If every branch officer had to haul registers and computers to court every time two customers fought, no bank counter in India could stay open.
+## What the nominee gets, and what not
 
-> 1 C: "Why the law protects bank officers and original books"
+N046 · Thimmaiah has waited for this moment. If I may ask, he says to Manoj, whom did you put first? My brother, says Manoj. He is good with money.
 
-N046 · That is why India has the Bankers' Books Evidence Act of eighteen ninety-one. Under Section two sub-section three, bankers' books cover ledgers, day-books, cash-books and every other record used in ordinary bank business, whether on paper or stored electronically or mechanically.
+> 1 C: "Manoj's brother is the first nominee"
 
-> 1 C: "Bankers' Books Evidence Act, 1891 · s. 2(3): ledgers, cash-books & electronic/mechanical records"
+N047 · Then think of this. You die, and your brother comes with the paper. We pay him, and for the bank the matter is finished. But the money is not his. He holds it for your legal heirs, for your wife and your child.
 
-N047 · Under Section four of that Act, a certified copy of any entry in a banker's book is received as prima facie evidence, meaning accepted at face value unless disproved, in all legal proceedings to the same extent as the original entry.
+> 1 C: "Payment to nominee = valid discharge for the bank · nominee = TRUSTEE for the legal heirs"
 
-> 1 C: "Section 4: certified copy = prima facie evidence (same weight as original)"
+N048 · And if there is a will, the will decides who keeps it. A nomination does not change a will, and it does not change the law of inheritance.
 
-N048 · And under Section five, no bank officer can be compelled to produce original bankers' books or appear as a witness in a legal proceeding to which the bank is not a party, unless a Court or Judge orders it for special cause.
+> 1 C: "Nomination never overrides a will or succession law"
 
-> 1 C: "Section 5: bank not a party → officer NOT compellable to bring originals or testify (unless Court orders for special cause)"
+N049 · Harini looks at her husband. Then write my name first, he says. And while both of us live? Then no nominee gets anything. You know this rule from Narayan and Kamala.
 
-N049 · Finally, under Section six, sub-section one, if a party to a legal proceeding applies, a Court or Judge may grant liberty to inspect and take copies of specific entries in a banker's book. So Keerthana stays at her counter and prepares a certified copy instead.
+> 1 C: "Joint deposit: nominee's right only after ALL depositors die"
 
-> 1 C: "Section 6(1): Court/Judge may order liberty to inspect & copy entries on a party's application"
+N050 · May we change our minds later? At any time. But both of you must sign for it, because the deposit belongs to both.
 
-## Five-mark case: Netravathi Commercial Bank, Mangaluru
+> 1 C: "Joint FD: ALL depositors sign to change or cancel"
 
-N050 · Now leave Hosapete and step into Netravathi Commercial Bank in Mangaluru. Five problems land on officer Deepak and branch manager Kavya in one afternoon. Call each answer before they do.
+N051 · How do we know that you have not lost our form? The bank must answer within three working days. It says yes, or it says in writing why not. And on the receipt it prints: nomination registered, with the name.
 
-> 1 C: "Case: Netravathi Commercial Bank, Mangaluru · Deepak & Kavya"
+> 1 C: "Acknowledge or reject with reasons: 3 working days · 'Nomination Registered' + name on passbook / FDR"
 
-N051 · First. Spice exporter Mohan has a savings account that has stayed untouched for eleven years, and it was transferred to RBI's DEA Fund. Mohan's son now comes to claim the balance. Can he reclaim it, and at what interest rate for an interest-bearing deposit?
+N052 · An old man on the bench has heard everything, and he does not like it. I trust nobody, he says. No nominee. Then he writes that down for us. And if he will not even write, we make a note. But we may not refuse the account, and we may not let him wait for it.
 
-> 1 C: "1. 11-yr unclaimed SB in DEAF · can heir reclaim + what interest rate?" · H: 6 s
+> 1 C: "Customer declines: written declaration, or bank records the refusal · account NOT refused or delayed"
 
-N052 · Yes, the depositor or legal heir can reclaim the full balance plus interest from the bank at any time. For an interest-bearing deposit refunded from the DEA Fund, the bank pays three per cent per annum simple interest.
+N053 · He is a pensioner. Is it the same for my pension account? Yes, for the money that lies in it. It is a deposit like any other, so up to four nominees. But the Atal Pension Yojana, the government's pension for workers, has its own rule.
 
-> 1 C: "Yes, reclaim anytime · 3% p.a. simple interest (w.e.f. 11 May 2021)"
+> 1 C: "Pension account balance: s. 45ZA, up to 4 nominees"
 
-N053 · Second. Mohan also holds a joint fixed deposit with his wife, and they nominated Mohan's brother. Mohan passes away while his wife is alive, and the brother walks in demanding the money right away. Should Kavya pay the brother?
+N054 · There the wife or husband is the nominee without any form, because the pension goes on to her or him. And the nominee whom he names gets the saved sum, when both have died.
 
-> 1 C: "2. Joint FD with nominee · Mohan dies, wife alive · pay nominee brother?" · H: 6 s
+> 1 C: "Atal Pension Yojana: spouse = default nominee, pension continues · named nominee gets the corpus after both"
 
-N054 · No. In a joint fixed deposit, the nominee's right arises only after the death of all joint depositors. While Mohan's wife is alive, she is the surviving depositor, not the nominee.
+N055 · And if there is no nominee, and somebody dies? That was Shanta's case. Fifteen days for the bank. And up to fifteen lakh rupees without going to court.
 
-> 1 C: "No: joint FD nominee's right arises only after death of ALL joint depositors"
+> 1 C: "Recall: 15 calendar days · simple claim up to Rs 15 lakh · missing person below Rs 1 lakh"
 
-N055 · Third. Retired nurse Anitha opens a new savings account and says she does not want to appoint any nominee. Deepak tells her he cannot open the account without at least one nominee. Is Deepak right?
+N056 · One for you. Manoj's uncle had two nominees in a queue for his deposit, first his son and then his nephew. The son died last year. Now the uncle dies. There is a daughter, and there is no will. Who receives the money from the bank, and for whom?
 
-> 1 C: "3. Anitha declines nomination · can Deepak refuse to open the account?" · H: 5 s
+> 1 C: "Successive: 1. son (dead) · 2. nephew · uncle dies, daughter alive, no will → who receives, for whom?" · H: 10 s
 
-N056 · No. If a customer declines nomination, the bank obtains a written declaration or records the refusal, and must never deny or delay opening the account.
+N057 · The nephew receives it, because he is the next in the queue. And he receives it for the legal heirs, so for the daughter too, not for himself.
 
-> 1 C: "No: record refusal in writing, NEVER deny or delay account opening"
+> 1 C: "Nephew receives · as trustee for the heirs"
 
-N057 · Fourth. Anitha later registers three simultaneous nominees on her fixed deposit with shares of fifty, thirty, and twenty per cent. Within how many working days must the bank acknowledge her nomination, and what must it print on her receipt?
+## The judge wants to see the books
 
-> 1 C: "4. 3 simultaneous nominees on FD · acknowledgement timeline + receipt disclosure?" · H: 6 s
+N058 · A tailor comes in with a letter from a lawyer, and his hands are shaking. Yusuf has a quarrel with his landlord about the rent. The lawyer writes, the bank must bring its books to court tomorrow, with all the payments.
 
-N058 · Within three working days, and the bank must print Nomination Registered along with the nominees' names on the passbook or fixed deposit receipt.
+> 1 C: "Yusuf, tailor · lawyer demands the bank's books in court"
 
-> 1 C: "Acknowledge within 3 working days · print 'Nomination Registered' + nominee names"
+N059 · Keerthana looks at the shelves and at the computer. Shall we carry all this on a scooter? If banks had to do that for every quarrel, says Gowri, no counter would be open on any day.
 
-N059 · Fifth. In a property suit between Mohan and a builder where Netravathi Bank is not a party, the builder's lawyer asks Deepak to bring the branch's original cash-books to court. Must Deepak take the originals?
+> 1 C: "Must the bank carry its books to court?"
 
-> 1 C: "5. Bank not a party · lawyer demands original cash-books · must Deepak carry them?" · H: 6 s
+N060 · So there is an old law for it, the Bankers' Books Evidence Act of eighteen ninety-one. The bank makes a copy of the lines that are asked for, and certifies it. The court must take it like the original, as long as nobody proves it wrong.
 
-N060 · No. Under the Bankers' Books Evidence Act of eighteen ninety-one, certified copies are received as prima facie evidence, and no bank officer is compellable to produce original books or appear as witness when the bank is not a party unless ordered by a Court or Judge for special cause.
+> 1 C: "Bankers' Books Evidence Act, 1891: certified copy = prima facie evidence, like the original entry"
 
-> 1 C: "No: certified copies = prima facie evidence · officer exempt unless Court orders for special cause"
+N061 · What is a banker's book? Not only the big ledger. The cash book, the day book, every record of our daily work. And it may be on paper or in a computer.
+
+> 1 C: "Bankers' books: ledgers, day-books, cash-books, all records · paper or electronic"
+
+N062 · And must Gowri go and speak as a witness? If the quarrel is between two others, no. Only if the judge orders it for a special reason.
+
+> 1 C: "Bank not a party: no officer need produce originals or testify, unless the Court orders for special cause"
+
+N063 · May the landlord come here and turn the pages? He may ask the court. If the judge allows it, he may look at the lines about this case, and copy them.
+
+> 1 C: "Inspection and copies: only with leave of the Court"
+
+N064 · Yusuf gets his certified copy, two pages. He folds them like a good piece of cloth.
+
+> 1 C: "Certified copy issued"
+
+## Nanjangud, Kabini Commercial Bank
+
+N065 · Now it is your desk. We go to Nanjangud, to Kabini Commercial Bank. Roopa is alone at the counter, and her manager Prasanna is on the phone.
+
+> 1 C: "Case: Kabini Commercial Bank, Nanjangud · Roopa, Prasanna"
+
+N066 · Jayanna grew silk, and he forgot things. His savings account was silent for eleven years, and the money is with RBI now. And there is a fixed deposit, which he held together with his wife Leela. His nephew is the nominee.
+
+> 1 C: "Jayanna: savings silent 11 years (DEA Fund) · joint FD with wife Leela · nominee: nephew"
+
+N067 · Jayanna has died. Three days later the nephew comes, and Leela, and a lawyer.
+
+> 1 C: "Visitors: nephew · Leela · a lawyer"
+
+N068 · Question one. The nephew asks for the fixed deposit. Does Roopa give it to him?
+
+> 1 C: "Q1. Joint FD: pay the nominee?" · H: 6 s
+
+N069 · No. Leela is alive, and she was the other holder. The nominee waits.
+
+> 1 C: "Leela alive → no right for the nominee yet"
+
+N070 · Question two. Leela asks for the money that went to RBI. Must she write to RBI? And does she get interest?
+
+> 1 C: "Q2. DEA Fund money: claim where? interest?" · H: 8 s
+
+N071 · She asks Kabini Bank, not RBI. And it was a savings account, so she gets three per cent simple interest.
+
+> 1 C: "Claim at the bank · 3 % simple"
+
+N072 · Question three. The lawyer has a case between Leela and her neighbour. He says to Prasanna, you must come to court with the original books. Must he?
+
+> 1 C: "Q3. Bank not a party: originals and manager to court?" · H: 6 s
+
+N073 · No. A certified copy is enough. He goes only if the judge orders it for a special reason.
+
+> 1 C: "Certified copy · Court order for special cause only"
+
+N074 · Question four. Leela opens a new savings account in her own name. She says, I will not think about death today, no nominee please. Roopa's computer will not go on without a name. What must Roopa do?
+
+> 1 C: "Q4. Customer declines nomination · open the account?" · H: 7 s
+
+N075 · She writes down that Leela does not want one, and she opens the account today. The computer has to obey the rule too.
+
+> 1 C: "Record the refusal, open without delay"
 
 ## Five questions, the way they come in the paper
 
-N061 · Five short questions now, the way they come in the paper, on points we have not tested yet. One. Which committee recommended introducing statutory nomination in Indian bank accounts?
+N076 · Five short ones, in the words of the paper. One. Which committee brought nomination into Indian banks? A: Talwar. B: Damodaran. C: Nayak.
 
-> 1 C: "1. Which committee recommended statutory nomination?" · H: 5 s
+> 1 C: "1. Nomination: Talwar · Damodaran · Nayak?" · H: 6 s
 
-N062 · The Talwar Committee, the Working Group on Customer Service in Banks of nineteen seventy-five to seventy-seven.
+N077 · A, the Talwar Committee.
 
-> 1 C: "Talwar Committee (1975–77)"
+> 1 C: "Talwar Committee"
 
-N063 · Two. Within how many months of completing ten years unclaimed must a bank transfer deposit balances to RBI's DEA Fund, and under which section of the BR Act?
+N078 · Two. One of these is wrong about a sleeping account. A: it still earns interest. B: it is reviewed every year. C: the bank may close it without telling the customer.
 
-> 1 C: "2. DEAF transfer deadline after 10 years + BR Act section?" · H: 6 s
+> 1 C: "2. Inoperative account: which is wrong?" · H: 7 s
 
-N064 · Within three months of completing ten years unclaimed, under Section twenty-six A, sub-section two of the BR Act.
+N079 · C is wrong.
 
-> 1 C: "Within 3 months · BR Act s. 26A(2)"
+> 1 C: "No unilateral closure"
 
-N065 · Three. A student's zero-balance savings account opened for a government scholarship has no withdrawals for thirty months. Should the bank mark it inoperative, and can a bank unilaterally close an inoperative account without informing the customer?
+N080 · Three. How many nominees for a safe deposit locker, and in what manner?
 
-> 1 C: "3. Govt scholarship account silent 30 months: inoperative? · Unilateral closure allowed?" · H: 6 s
+> 1 C: "3. Locker: how many nominees, how?" · H: 6 s
 
-N066 · No on both counts. Government scholarship and Direct Benefit Transfer zero-balance accounts are segregated so they never turn inoperative, and a bank can never close an inoperative account unilaterally without informing the customer.
+N081 · Up to four, one after the other.
 
-> 1 C: "No: DBT/scholarship accounts never inoperative · Never close unilaterally without notice"
+> 1 C: "4, successive only"
 
-N067 · Four. Under the Atal Pension Yojana, who is the default nominee for continued pension after the subscriber passes away, and what is the legal status of any bank nominee who receives a deceased depositor's balance?
+N082 · Four. Harini names three people for a deposit at once, with fifty, thirty and ten per cent. The bank sends the form back. Why?
 
-> 1 C: "4. APY default nominee + legal status of a bank nominee?" · H: 6 s
+> 1 C: "4. Shares 50 + 30 + 10: rejected, why?" · H: 8 s
 
-N068 · Under Atal Pension Yojana, the spouse is the default nominee for continued pension. And any nominee who receives a deceased depositor's bank balance holds it only as a trustee for the legal heirs, never as the absolute owner.
+N083 · Because the shares make ninety, and they must make one hundred.
 
-> 1 C: "APY: spouse default · Bank nominee = trustee for legal heirs"
+> 1 C: "Must total 100 %"
 
-N069 · Five. What is the timeline for a bank to settle a deceased depositor's claim after receiving all documents, and what is the simplified threshold without a nominee from April twenty twenty-six?
+N084 · Five. After how many years does an unclaimed deposit in foreign money become rupees? A: two. B: three. C: ten.
 
-> 1 C: "5. Death claim timeline + simplified no-nominee threshold (Apr 2026)?" · H: 6 s
+> 1 C: "5. Foreign-currency deposit crystallised after? 2 / 3 / 10 years" · H: 6 s
 
-N070 · Fifteen calendar days to settle the claim, and fifteen lakh rupees for simplified settlement without a nominee against a bond of indemnity.
+N085 · Three. Two is for the sleeping account, and ten is for RBI's fund.
 
-> 1 C: "15 calendar days · ₹15 lakh without nominee (w.e.f. 1 Apr 2026)"
+> 1 C: "3 years · (2 = inoperative · 10 = DEA Fund)"
 
 ## From memory
 
-N071 · Pen down now, and four quick pulls from memory. First: after how many years past maturity is an unclaimed foreign-currency deposit crystallised into Indian rupees?
+N086 · Close the book. Four last things. One. How many days has the bank to wake up an account, and what may it charge?
 
-> 1 C: "1. Foreign-currency unclaimed deposit crystallised into INR after?" · H: 4 s
+> 1 C: "Memory 1: reactivation time and fee?" · H: 6 s
 
-N072 · Three years. Second: which three sections of the BR Act cover nomination for deposits, safe custody, and lockers, and which new section governs successive priority?
+N087 · Three working days, and nothing. Second. For how long does it watch the account after that?
 
-> 1 C: "3 years · 2. BR Act sections: deposits, safe custody, lockers, successive priority?" · H: 8 s
+> 1 C: "3 working days, Rs 0 · Memory 2: monitoring period?" · H: 5 s
 
-N073 · Forty-five ZA for deposits, forty-five ZC for safe custody, forty-five ZE for lockers, and forty-five ZG for successive priority. Third: within how many days of the calendar year close must a bank send its annual return of unclaimed accounts to RBI?
+N088 · At least six months. Third. The bank must report its unclaimed accounts once a year. Within how many days, counted from when?
 
-> 1 C: "s. 45ZA / 45ZC / 45ZE / 45ZG · 3. Annual unclaimed return deadline to RBI?" · H: 5 s
+> 1 C: "6 months · Memory 3: annual return?" · H: 6 s
 
-N074 · Within thirty days of the calendar year close, under Section twenty-six of the BR Act. And last: for how many months must a bank monitor a newly reactivated inoperative account?
+N089 · Thirty days, from the end of the calendar year. And the last. Section forty-five Z: which letter for a deposit, which for safe custody, which for a locker?
 
-> 1 C: "30 days (s. 26) · 4. Monitoring period after reactivating an inoperative account?" · H: 4 s
+> 1 C: "30 days after 31 December · Memory 4: 45Z_ for deposit, custody, locker?" · H: 9 s
 
-N075 · At least six months.
+N090 · A, C and E.
 
-> 1 C: "At least 6 months"
+> 1 C: "45ZA · 45ZC · 45ZE"
 
-N076 · Now you can handle every sleeping account and nominee request at your window. You know the two-year inoperative rule, the three-year foreign-currency conversion and the ten-year DEA Fund transfer. You know the November twenty twenty-five four-nominee split, and why certified copies keep branch officers at their desks instead of in courtrooms.
+N091 · How would you tell it to your parents this evening? Do something in every account once in two years. If you forget it, it costs nothing to wake it up. After ten years look for it at your bank all the same. And write down your nominees, four if you like, but tell them that they only carry the money home.
 
-> 1 M: centre "Sleeping Accounts & Nominees (A08)" · "Inoperative & DEAF: >2 yrs no customer txn = inoperative (SI/auto-renewal count; FDs not inoperative; DBT/scholarship segregated); reactivate 3 working days, ₹0, monitor 6 months, never close without notice; Foreign-currency crystallised at 3 yrs past maturity; ≥10 yrs → RBI DEAF u/s 26A(2) within 3 months (UDRN; annual return in 30d u/s 26; 3% p.a. simple interest w.e.f. 11 May 2021)" · "Nomination (1 Nov 2025): Talwar Committee; s.45ZA deposits (up to 4 simultaneous/successive); s.45ZC custody & s.45ZE lockers (up to 4 successive only); s.45ZG priority; natural individuals only (no trust); sole prop eligible; separate form per FD; acknowledge 3 working days & print name; nominee = trustee; death claim 15d, ₹15L no-nominee" · "Bankers' Books Act 1891: s.2(3) paper & electronic books; s.4 certified copy = prima facie evidence; s.5 officer exempt if bank not a party unless special cause; s.6(1) court inspection order"
+> 1 M: centre "A08: sleeping accounts and nominees" · "Inoperative: > 2 years without customer transaction · interest / charges don't count, standing instruction does · FD, scholarship, DBT never · wake: KYC, 3 working days, Rs 0, watch 6 months" · "Unclaimed: 10 years → DEA Fund, s. 26A, within 3 months · claim any time at the bank, 3 % simple · return in 30 days · foreign currency → rupees after 3 years" · "Nominees (1 Nov 2025): up to 4 · deposits: simultaneous (100 %) or successive · locker, custody: successive only · 45ZA / ZC / ZE / ZG · one form per FD · individuals only" · "Nominee = trustee for heirs · joint: after all die · 3 working days · refusal recorded, account opened · APY: spouse" · "Bankers' Books Evidence Act 1891: certified copy = original · no witness unless special cause"
 
-N077 · One small puzzle before our next class. A court bailiff hands Keerthana an attachment order at one in the afternoon freezing a trader's account, and at three o'clock the trader deposits fifty thousand rupees in cash. Find out whether a court garnishee order catches that deposit, and whether an income-tax attachment behaves differently.
+N092 · Something for the way home. At one o'clock a man from the court brings an order against a trader: stop his money. At three o'clock the trader's son pays fifty thousand rupees into the same account. Does the order catch this money too? And would it be different if the order came from the income tax office?
 
-> 1 C: "Homework: 1 PM court order vs 3 PM ₹50,000 deposit · Garnishee vs Income-Tax Attachment?"
+> 1 C: "Homework: court order at 1 PM, Rs 50,000 paid in at 3 PM · caught? · income-tax notice: different?"
 
-N078 · Back in Hosapete, Meenakshi leaves with her reactivated passbook and five fresh nomination acknowledgements tucked neatly inside, just as a court bailiff steps through Kadamba Bank's front door with a stamped envelope in his hand. Next time, we face court garnishee orders and tax attachments head-on.
+N093 · Siddappa wants to buy a tea for everybody, from his own account. In three days, says Keerthana, when it is awake. So today Thimmaiah pays, and the old man writes it down in his passbook, in pencil.
 
-> 1 C: "Next: Court Garnishee & Tax Attachment Orders (A08b)"
+> 1 C: "Next: court and tax orders on an account"

@@ -21,15 +21,18 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 **Syllabus splits** come from the bold headings and commas of IIBF's PDF (`build_syllabus.py`), checked word for word: a few ids are single words
 ("Power", "Rail"), read them with their unit's name.
 
-## Where the scripts stand (25 Dec 2026, 12:01 AM IST)
-- PPB LOCKED: A01, A01b, A02, A03b, A04. A03: one of two final listens in (9 / 9 / 9.5 / 9); lock when r2b is 8+.
-- Rewritten live by Claude (c2), first two listens asked: A04b, A05, A06. How: `tasks/clean_cues.py`, then a line file for `tasks/edit_lines.py`, then `tasks/own_pass.sh` (checks, withdraws Gemini's second-pass job, queues the listeners). Then `take_fixes.py`, second listens, `lock.py`.
-- Drafts that still need the live rewrite (asked from Gemini, slow; Claude does the next one by hand if no answer): A05b, A06b, A07, A08, A08b, A09, A09b, A10. First drafts asked: A11; waiting: A11b, A12, A12b, A13. Then A14 to A24b, B, C, D.
-- To lock a class: `tasks/lock_check.py` (every past question against the final words), `script_check.py`, two fresh listeners at 8+, `tasks/lock.py` (status line and greetings row).
-- Open proof: A06, 50 partners (Companies (Miscellaneous) Rules 2014, Rule 10): official text not seen yet.
-- IE & IFS captions: all videos are down from the phone. Batches 1 to 8, 11, 13, 14 in and checked (3,292 rows, no wrong marks); 9, 10, 12, 15, 16, 17 with Gemini; 18 to 24 waiting.
-- AFM captions: the phone is still fetching.
-- RBWM: bank closed; pattern and proof 9 to 11 open; then the class plans.
+## Where the scripts stand (25 Dec 2026, 7:50 AM IST; session on the owner's main account, branch `claude/jaiib-ppb-2`)
+- **PPB LOCKED (7): A01, A01b, A02, A03, A03b, A04, A06b.**
+- **Written live by Claude, with the listeners:** A04b (8 / 8 / 9 / 8, one more listen open), A05 (order of three lines mended after r3, r4 open), A05b (9 / 9 / 9 / 9, one more open), A06 (9.5 all, one more open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b (first listens asked or waiting).
+- **How (much faster than Gemini drafts, and better: first listens 9 to 9.5):** `make_script.py PPB <class> r1 1-20 <class> --dry` makes the folder with facts and questions; `show_class.py <class>` prints them; Claude writes `spoken || card || hold` lines; `build_class.py <class> <file>` makes script_class.md; `script_check.py`, `template_lines.py`; `queue_listen.sh <class> r1` puts two blind listens in the queue; `round.py <queue.tsv> 11` sends and collects. No first draft and no LIVEN job from Gemini any more.
+- **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b (`course_plan.csv`, `plans/A_status.md`).
+- **Queue:** `tasks/queue/queue.tsv` is a copy of the working file (`.cache/jaiib/queue.tsv`); state `open` = the request is in Drive. A new session copies it back and looks in Drive before it sends anything.
+- **Next to write:** A17 (drafts; its warm-up answers "which paper from the bank does a university trust?"), A18 to A24b, then B, C, D.
+- **Before a lock, by hand:** every past question of `questions.csv` against the final words (these classes have no Gemini part 2, so `lock_check.py` cannot do it), `script_check.py`, two fresh listens at 8 or more, `lock.py`.
+- **Proofs open:** A06, 50 partners: the text of Rule 10 agrees on Indian Kanoon and IBC Laws, official copy not seen. A09b, Official Languages Rule 5: official text not seen. A13b, FCRA: PIB note of 22 Jul 2026 read; the Amendment **Bill** 2026 was not law in what we found; Amendment **Rules** of 22 Jun 2026 are taught (purpose and State on the certificate). Look at both again at the freeze (31 Dec), also the 25 % during suspension (Rule 14) and the nine months for FC-4.
+- **RBWM:** pattern in (`rbwm/recalls/pattern.md`), proofs 9 to 11 and CURRENT_9 merged, 13 plan jobs in the queue (packs in Drive `JAIIB/RBWM/_plan`).
+- **IE & IFS:** caption batches 9 to 17 are in Drive, not yet checked with `check_captions.py`; 18 to 21 with Gemini, 22 to 24 waiting. Then `make_new.py`.
+- **AFM:** the phone has 60 of 155 captions.
 
 ## Wanted in shared files
 - `tools/gemini/handoff.py pull`: saves only the newest `from_gemini*` part of a split answer and falls back to `research/bfm/inbox`.
