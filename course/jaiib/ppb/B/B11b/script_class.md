@@ -1,6 +1,6 @@
 # B11b · "When Somebody Else Pays a Part" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 12 of 12 past questions (0653 and 2085 to 2087 are taught in B12 and B19) · last two fresh listeners 9/9/9/9 and 8.5/8.5/9/9 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B7.7, B7.8, B7.9 (provisioning in special cases, PCR, write-off).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Maruti (exports coir mats), Siddappa (welding shop). Case: Vaitarna Commercial Bank, Wada: Sonali, Rauf, Mr Vartak, Jyoti Spinning Limited.
@@ -24,7 +24,7 @@ N003 · Did you try it? The secret is the order. Always the same three steps.
 
 ## First the security, then the cover
 
-N004 · Step one. Take away the security. Eight minus three is five. That is the piece in the air.
+N004 · Step one. Take away the security. Eight minus three is five. That is the unsecured part, the piece in the air.
 
 > 1 C: "1. Loan − SECURITY: 8 − 3 = 5 lakh unsecured"
 
@@ -32,7 +32,7 @@ N005 · Step two. From this piece E-C-G-C takes over seventy-five per cent. That
 
 > 1 C: "2. − COVER: 75 % of 5 = 3.75 → left 1.25 lakh"
 
-N006 · Step three. Now the per cents. For the left piece everything, one lakh twenty-five thousand. And for the security of three lakh a quarter, seventy-five thousand.
+N006 · Step three. Now the percentages. For the part that nobody covers, one hundred per cent, one lakh twenty-five thousand. And for the security of three lakh a quarter, seventy-five thousand.
 
 > 1 C: "3. 100 % × 1.25 = 1.25 · 25 % × 3 = 0.75"
 
@@ -48,7 +48,7 @@ N009 · Siddappa has a small welding shop, and he has a cover too, from the cred
 
 > 1 C: "CGTMSE-guaranteed portion: NO provision · provide on the rest"
 
-N010 · He owes four lakh. The security is worth one and a half. The fund covers half of what is left. And he is on the second shelf. How much do we put aside? Take your time.
+N010 · He owes four lakh. The security is worth one and a half. The fund covers half of what is left. And he is on the second doubtful shelf, where security needs forty per cent. How much do we put aside? Take your time.
 
 > 1 C: "Loan 4 lakh · security 1.5 lakh · CGTMSE 50 % · D2 → provision?" · H: 18 s
 
@@ -98,7 +98,7 @@ N021 · There is one more extra, and it is a kinder one. After a flood we may re
 
 > 1 C: "Restructured after a NATURAL CALAMITY: additional 5 % · returns when 20 % is repaid"
 
-N022 · And a country can fall ill too. If a bank has lent much abroad, it puts money aside for the country itself. Countries have grades. For the safest ones, A one and A two, it is a quarter per cent.
+N022 · And a country can fall ill too. If a bank has lent much abroad, it also puts money aside for the country itself. That is the country risk. Countries have grades. For the safest ones, A one and A two, it is a quarter per cent.
 
 > 1 C: "COUNTRY RISK (exposure 1 % of total assets or more): ECGC grades A1, A2 → 0.25 %"
 
@@ -120,7 +120,7 @@ N026 · Fifty per cent.
 
 > 1 C: "50 %"
 
-N027 · The higher, the calmer we sleep. RBI does not write any lowest figure for it.
+N027 · The higher, the calmer we sleep. RBI does not prescribe any minimum percentage for it.
 
 > 1 C: "No regulatory MINIMUM"
 
@@ -244,7 +244,7 @@ N055 · Take off the security, take off the cover, then the per cents. Second. W
 
 > 1 C: "Memory 2: standard loan at 5 %?" · H: 7 s
 
-N056 · That of a company with a director twice on the list of wilful defaulters. And the last. Who still pays after a write-off?
+N056 · The loan to a company whose director is twice on the list of wilful defaulters. And the last. Who still pays after a write-off?
 
 > 1 C: "Memory 3: after a write-off, who still owes?" · H: 5 s
 

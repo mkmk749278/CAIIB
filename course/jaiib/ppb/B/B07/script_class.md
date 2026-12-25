@@ -76,7 +76,7 @@ N016 · No. He must have an insurable interest, a loss of his own if that person
 
 > 1 C: "INSURABLE INTEREST is compulsory"
 
-N017 · And one rule about people. A bank may hardly lend anything to its own directors. There are three exceptions: a loan on a life policy, on a deposit with this bank, or on government securities.
+N017 · And a special rule for the directors of a bank. A bank may not lend to its own directors. There are three exceptions: a loan on a life policy, on a deposit with the same bank, or on government securities.
 
 > 1 C: "Loans to the bank's own DIRECTORS: only against LIFE POLICY (surrender value) · own FD · GOVERNMENT SECURITIES"
 
@@ -86,7 +86,7 @@ N018 · The next paper is a fixed deposit receipt with our own name on it. That 
 
 > 1 C: "Loan against the bank's OWN term deposit"
 
-N019 · He has five lakh in it, at six per cent. He asks for two and a half lakh, and we charge him ten. May we do that?
+N019 · He has five lakh rupees in it at six per cent interest. He asks for a loan of two and a half lakh, and we charge him ten per cent. May we do that?
 
 > 1 C: "FD 5,00,000 at 6 % · loan 2,50,000 at 10 % → allowed?" · H: 8 s
 
@@ -160,7 +160,7 @@ N036 · One lakh seventy thousand.
 
 > 1 C: "85 % = Rs 1,70,000"
 
-N037 · And a rich aunt brings gold worth four lakh. She wants all that she can get. Take the middle step. How much is it?
+N037 · And a rich aunt brings gold worth four lakh rupees. She wants all that she can get, and that is the middle step. How much is it?
 
 > 1 C: "Gold worth Rs 4,00,000 → 80 % → ?" · H: 9 s
 
@@ -184,7 +184,7 @@ N042 · Often he pays nothing at all for months, and then everything on one day.
 
 > 1 C: "BULLET REPAYMENT (consumption loan): max 12 MONTHS · renewal only after the interest is paid"
 
-N043 · Now one difference that many people miss. A loan on a deposit does not turn bad while the deposit covers it. A gold loan does, although the gold is in our safe.
+N043 · Now one difference that many people miss. A loan on a deposit does not become an N-P-A while the deposit covers it. A gold loan can, although the gold is in our safe.
 
 > 1 C: "Gold loan: becomes an NPA like any other loan, even with enough gold"
 
@@ -230,7 +230,7 @@ N053 · Yes. Policies, the bank's own deposits, and government securities are th
 
 > 1 C: "Allowed: life policy (surrender value) · own FD · Government securities, within their value"
 
-N054 · He also has a gold loan of six lakh. Up to how many per cent of the gold's value could they lend him there?
+N054 · He also has a gold loan of six lakh. Up to what percentage of the gold's value can the bank lend him?
 
 > 1 C: "Q4. Gold loan of Rs 6 lakh → maximum LTV?" · H: 6 s
 

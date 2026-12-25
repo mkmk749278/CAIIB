@@ -60,7 +60,7 @@ N012 · Eighty per cent, and yes.
 
 > 1 C: "80 % → allowed (30 to 75 lakh)"
 
-N013 · What belongs to the price? The house and the land. The stamp duty and the registration do not. Velu pays these from his own pocket.
+N013 · What is included in the price? The house and the land. The stamp duty and the registration do not. Velu pays these from his own pocket.
 
 > 1 C: "STAMP DUTY, registration, documents: NOT part of the value"
 
@@ -82,11 +82,11 @@ N017 · There were builders who wanted most of the loan before the first wall st
 
 > 1 C: "Upfront lump sum for unfinished houses (80:20 schemes): PROHIBITED"
 
-N018 · And her cousin must sign that he builds only what the plan allows. When all is finished, he brings the certificate, within three months.
+N018 · And her cousin must sign that he builds only what the plan allows. When construction is finished, he brings the completion certificate within three months.
 
 > 1 C: "Undertaking: no violation of the SANCTIONED PLAN · COMPLETION CERTIFICATE within 3 MONTHS"
 
-N019 · And for how long can Velu pay? Thirty years at the longest, with most banks.
+N019 · And for how long can Velu pay? Thirty years at the most, with most banks.
 
 > 1 C: "Maximum tenure usually 30 YEARS"
 
@@ -142,7 +142,7 @@ N031 · My daughter will study in Mysuru. An education loan. Up to twenty-five l
 
 > 1 C: "EDUCATION LOAN: priority sector up to Rs 25 LAKH per person"
 
-N032 · And I need a refrigerator. That is a consumer loan, for a thing in the house. The bank mostly wants ten to twenty-five per cent from her own pocket.
+N032 · And I need a refrigerator. That is a consumer loan, for something like a fridge or a television. The bank mostly wants ten to twenty-five per cent from her own pocket.
 
 > 1 C: "CONSUMER LOAN: goods for the household, vehicle · margin usually 10 % to 25 %"
 
@@ -206,7 +206,7 @@ N046 · On twenty lakh.
 
 > 1 C: "Rs 20 lakh"
 
-N047 · The Patils build a house. They have dug a hole, and they want all the money today. What does she say?
+N047 · The Patils are building a house. They have just dug the foundation, and they want all the money today. What does she say?
 
 > 1 C: "Q3. Only a hole so far, all the money today?" · H: 5 s
 
@@ -282,7 +282,7 @@ N064 · All the costs.
 
 > 1 C: "All charges"
 
-N065 · Chellamma has understood it, and she explains it to the owner of the house. The bank gives nine parts, and my son gives one. The stamp he pays himself. He has thirty years for it, and if he is faster, that is free. A house is the best security, a wedding is the worst. And before he signs, they must show him one page.
+N065 · Chellamma has understood it, and she explains it to the owner of the house. The bank gives nine parts, and my son gives one. He pays the stamp duty himself. He has thirty years for it, and if he is faster, that is free. A house is the best security, a wedding is the worst. And before he signs, they must show him one page.
 
 > 1 M: centre "B18b: loans for people" · "LTV: up to 30 lakh 90 % · 30–75 lakh 80 % · above 75 % · stamp duty not counted (except up to 10 lakh)" · "Construction: in stages · certificate in 3 months · 30 years · floating: no foreclosure charge" · "Risk weight: home 35 / 50 · personal 125" · "Education: priority up to 25 lakh · consumer margin 10–25 % · personal: salary, no margin · 5–7 years" · "KFS 3 working days · APR"
 

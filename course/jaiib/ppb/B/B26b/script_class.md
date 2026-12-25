@@ -1,6 +1,6 @@
 # B26b · "A Mill for Kariyamma" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B20.4, B20.5 (SHG finance, limits, default).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Kariyamma and Yellamma, Yellamma's husband. Case: Nand Commercial Bank, Bhiwapur: Prabhakar, Girijabai, Sarubai.
@@ -54,7 +54,7 @@ N010 · To lend it among themselves.
 
 ## Six lakh for three years
 
-N011 · Now our side. Gowri could give them a small loan each year, with new papers each year. The mission says, please not.
+N011 · Now our side. Gowri could give them a small loan each year, with new papers each year. The mission advises against it.
 
 > 1 C: "New papers every year? No"
 
@@ -142,7 +142,7 @@ N031 · A lien would mean that we lock their savings. And it is just this money 
 
 > 1 C: "Lien = the bank holds the money back"
 
-N032 · Above ten lakh, up to twenty, still no collateral. There the guarantee fund for micro units helps us.
+N032 · Above ten lakh, up to twenty, still no collateral. There the guarantee fund for micro units covers the bank.
 
 > 1 C: "Rs 10 to 20 LAKH: no collateral · CGFMU guarantee"
 
@@ -158,7 +158,7 @@ N035 · In older questions you may meet four per cent. At that time a group got 
 
 > 1 C: "Old: 7 % − 3 % for prompt repayment = 4 %"
 
-N036 · And that holds only as long as the loan is healthy. If it goes bad, the government does not pay the difference any more.
+N036 · And this subsidised interest rate applies only while the loan is repaid properly; if the loan turns bad, the government stops paying the interest difference.
 
 > 1 C: "Only while the account is STANDARD"
 
@@ -206,11 +206,11 @@ N046 · So do not mix them up. In a self help group they save first, and the gro
 
 > 1 C: "SHG: 10-20, saves first, group borrows · JLG: 4-10, borrows individually"
 
-N047 · And many self help groups together? They form a cluster, in the village. Typically ten to twenty groups. An old question wants to hear ten.
+N047 · Back to the self help groups for a moment. And many of them together? They form a cluster, in the village. Typically ten to twenty groups. In an old question the answer is ten.
 
 > 1 C: "CLUSTER / village organisation: typically 10 to 20 SHGs (recalled answer: 10)"
 
-N048 · Does one woman want more than the others, for her own shop? One in each group may get a MUDRA loan of up to one lakh.
+N048 · And if one woman wants more than the others, for her own shop? One in each group may get a MUDRA loan of up to one lakh.
 
 > 1 C: "One woman per group: MUDRA loan up to Rs 1 LAKH"
 
