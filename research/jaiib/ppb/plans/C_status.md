@@ -13,7 +13,8 @@ Plans: `PLAN_C*.md`. **This file wins over the plans.** Machine check (`make_pla
 | C05 Cards (three classes, 25 Dec) | written | | C05b Prepaid, digital banking | written |
 | C05c Liability, failed payments | written | | | |
 | C06 Law, clearing, NEFT, RTGS | written | | C06b NACH, e-RUPI, citizen apps | written |
-| C08 Digital rupee, crypto, sandbox | 1-4 | | C08b AI, blockchain, cloud | 5-7 of C08 |
+| C07 NPCI, IMPS (split 25 Dec) | written | | C07b UPI | written |
+| C08 Digital rupee, crypto, sandbox | written | | C08b AI, blockchain, cloud, wearables | written |
 | C10 What attackers do to machines | 1-3 | | C10b What attackers do to people, and the controls | 4-7 of C10 |
 | C11 Audit, security committees, cryptography | 1-4 | | C11b Disaster recovery, IT Act, incidents | 5-8 of C11 |
 

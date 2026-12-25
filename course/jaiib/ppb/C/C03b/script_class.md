@@ -158,13 +158,13 @@ N035 · It carries the message.
 
 > 1 C: "Messaging only"
 
-## An address of eleven signs
+## An address of eleven characters
 
 N036 · But how does the letter find that one bank among eleven thousand? Each bank has a code.
 
 > 1 C: "BIC = BANK IDENTIFIER CODE, the SWIFT code"
 
-N037 · Ruth has it on her letter. Eight signs, or eleven. Let us read it from the left.
+N037 · Ruth has it on her letter. Eight characters, or eleven. Let us read it from the left.
 
 > 1 C: "8 or 11 characters"
 
@@ -204,7 +204,7 @@ N046 · And how long is a full code, with the branch?
 
 > 1 C: "Full code with branch?" · H: 4 s
 
-N047 · Eleven signs.
+N047 · Eleven characters.
 
 > 1 C: "11"
 
@@ -248,7 +248,7 @@ N056 · Not yet. It is a message. The money comes through the accounts of the ba
 
 > 1 C: "Message is not settlement"
 
-N057 · She gives him a code of eight signs. Is it wrong, because three are missing?
+N057 · She gives him a code of eight characters. Is it wrong, because three are missing?
 
 > 1 C: "Q2. 8 characters → wrong?" · H: 5 s
 
@@ -290,7 +290,7 @@ N066 · In Hyderabad.
 
 > 1 C: "Hyderabad"
 
-N067 · Three. What is the first F in SWIFT: Financial, or Foreign?
+N067 · Three. What does the F in SWIFT stand for: Financial, or Foreign?
 
 > 1 C: "3. SWIFT: F = ?" · H: 4 s
 
@@ -298,7 +298,7 @@ N068 · Financial.
 
 > 1 C: "Interbank Financial Telecommunication"
 
-N069 · Four. Which signs of a SWIFT code show the country?
+N069 · Four. Which characters of a SWIFT code show the country?
 
 > 1 C: "4. BIC: country?" · H: 6 s
 

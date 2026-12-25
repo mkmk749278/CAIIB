@@ -123,7 +123,8 @@ C05b,"Prepaid instruments, internet and mobile banking",C3.4 C3.6
 C05c,"When money goes wrong: liability, failed payments",C3.5
 C06,"Law, cheque clearing, NEFT, RTGS",C4.4 C4.6 C4.7 C4.8 C5.1 C5.3 C9.1
 C06b,"NACH, citizen rails, e-RUPI",C4.4 C4.6 C4.7 C4.8 C5.1 C5.3 C9.1
-C07,NPCI and its products,C5.2
+C07,"NPCI, IMPS and the other products",C5.2
+C07b,"UPI: address, limits, settlement, UPI 2.0",C5.2
 C08,"Digital rupee, crypto, sandbox",C6.1 C6.2 C6.3 C6.4 C6.5
 C08b,"AI, blockchain, cloud",C6.1 C6.2 C6.3 C6.4 C6.5
 C09,"Data, fintech, account aggregators, open banking",C1.5 C9.2 C9.3 C9.4 C9.5 C9.6
