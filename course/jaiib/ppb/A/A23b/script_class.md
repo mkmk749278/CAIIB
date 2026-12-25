@@ -28,11 +28,11 @@ N004 · The old law gave you back the price of a bad cooker. But the hand? For t
 
 > 1 C: "PRODUCT LIABILITY: compensation for HARM caused by a defective product or deficient service"
 
-N005 · We begin at the factory. Perhaps one cooker in a thousand left it with a crack. That is a mistake in the making.
+N005 · We begin at the factory. Perhaps one cooker in a thousand left it with a crack. That is a mistake in the making, a manufacturing defect.
 
 > 1 C: "MANUFACTURER (s. 84): 1. MANUFACTURING defect"
 
-N006 · Or all of them are bad, because somebody drew the valve too small. That is a mistake in the design.
+N006 · Or all of them are bad, because somebody drew the valve too small. That is a mistake in the design, a design defect.
 
 > 1 C: "2. DESIGN defect"
 
@@ -40,7 +40,7 @@ N007 · Perhaps it is not built as the paper says. The paper promises three mill
 
 > 1 C: "3. Deviates from the SPECIFICATIONS"
 
-N008 · Or they gave a promise with it, never explodes, and it did.
+N008 · Or they gave a promise with it, never explodes, and it did. Such a promise is called an express warranty.
 
 > 1 C: "4. Breaks an express WARRANTY"
 
@@ -52,7 +52,7 @@ N010 · With the promise the law is very strict. Even if the factory was careful
 
 > 1 C: "Express warranty: liable even WITHOUT negligence or fraud"
 
-N011 · The valve is two millimetres instead of three, although the leaflet promises three. And in the leaflet not one word stands about steam. Which two mistakes do you see?
+N011 · The valve is two millimetres instead of three, although the leaflet promises three. And in the leaflet there is not one word of warning about steam. Which two mistakes do you see?
 
 > 1 C: "2 mm instead of 3 · no word about steam → which two grounds?" · H: 9 s
 
@@ -62,7 +62,7 @@ N012 · It is not built as promised, and there is no warning.
 
 ## The one who repaired it
 
-N013 · In March, says Ningappa, I had it repaired. The man put in a new rubber ring. He is the second whom we look at.
+N013 · In March, says Ningappa, I had it repaired. The man put in a new rubber ring. So the repair man is the second one to look at.
 
 > 1 C: "PRODUCT SERVICE PROVIDER (s. 85)"
 
@@ -100,7 +100,7 @@ N021 · He put it together carelessly, or he kept back the warning that came wit
 
 > 1 C: "No reasonable care · did not pass on warnings"
 
-N022 · Or nobody knows who made it. A cooker without a name from the back of the market. Then the seller cannot say, go to the factory.
+N022 · Or nobody knows who made it. A cooker without a name from the back of the market. Then the seller cannot say, go to the factory. It is the same if he sells it under his own name.
 
 > 1 C: "Maker unknown or cannot be reached"
 
@@ -122,7 +122,7 @@ N026 · Now Gowri asks something, and Ningappa looks at his shoes. Did you chang
 
 > 1 C: "Defences (s. 87)"
 
-N027 · If you misuse a thing, or build it differently, then you cannot go to the seller for it.
+N027 · If you misuse a thing, or alter it yourself, then neither the seller nor the maker is liable.
 
 > 1 C: "MISUSED, ALTERED or MODIFIED at the time of harm → no action against the seller"
 
@@ -130,7 +130,7 @@ N028 · Somebody uses a machine while he is drunk. Then he cannot say that the f
 
 > 1 C: "Under alcohol or un-prescribed drugs → no failure-to-warn claim"
 
-N029 · And some dangers everybody knows. Nobody must write on a knife that it cuts.
+N029 · And some dangers everybody knows. Nobody needs to write on a knife that it cuts.
 
 > 1 C: "Danger OBVIOUS or commonly known → no duty to warn"
 
@@ -144,7 +144,7 @@ N031 · Gangavva. The first one misused it, and the danger of a knife is obvious
 
 ## Contracts with teeth
 
-N032 · Bhaskara is here again too, with a paper of four pages. He wants to rent a new machine. Read this for me, he says, my eyes are tired.
+N032 · So much for bad products. But not only a product can be bad. A contract can be bad too, and the same Act calls it an unfair contract. Bhaskara is here again, with a paper of four pages. He wants a new machine, and he will pay for it in instalments. Read this for me, he says, my eyes are tired.
 
 > 1 C: "Small print"
 
@@ -152,11 +152,11 @@ N033 · On page two he must leave ninety thousand as a security. For a machine t
 
 > 1 C: "UNFAIR CONTRACT, sign 1: manifestly EXCESSIVE SECURITY DEPOSIT"
 
-N034 · On page three, if he pays one day late, he owes the rent for half a year. The punishment is much bigger than the damage.
+N034 · On page three, if he pays one day late, he owes six instalments at once. The punishment is much bigger than the damage.
 
 > 1 C: "Sign 2: PENALTY wholly disproportionate to the loss"
 
-N035 · If he wants to pay everything back earlier, they refuse, although he would pay the fee for it.
+N035 · If he wants to pay off the rest earlier, they refuse, although he would pay the fee for it.
 
 > 1 C: "Sign 3: refuses EARLY REPAYMENT even with the applicable penalty"
 
@@ -168,11 +168,11 @@ N037 · On the last page they can sell the contract to somebody else, to his har
 
 > 1 C: "Sign 5: ASSIGNS the contract to the consumer's detriment without consent"
 
-N038 · Who can tear up such a sentence? Not the District Commission. You must go to the State or to the National. They can say, this term is null and void.
+N038 · Who can strike out such an unfair term? Not the District Commission, not even for a small sum. You must go to the State or to the National Commission. They can say, this term is null and void.
 
 > 1 C: "Declared NULL AND VOID by the STATE or NATIONAL Commission only"
 
-N039 · And you remember the other numbers there. Up to ten crore it is the State, and above it the National.
+N039 · And you remember that the limits are different there. From the first rupee up to ten crore it is the State, and above ten crore the National.
 
 > 1 C: "State: up to Rs 10 crore · National: above"
 
@@ -182,7 +182,7 @@ N040 · For us at the bank this is a mirror. If a loan paper of ours has such te
 
 ## What you told in confidence
 
-N041 · Gangavva has been silent until now. The shop has given my number away, she says. Every day somebody calls and wants to sell me an oven.
+N041 · There is a third thing that a shop can do wrong, and it has to do with your name and your number. Gangavva has been silent until now. The shop has given my number away, she says. Every day somebody calls and wants to sell me an oven.
 
 > 1 C: "Personal information passed on"
 
@@ -194,11 +194,11 @@ N043 · And there is a younger law only for this. The Digital Personal Data Prot
 
 > 1 C: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023"
 
-N044 · It wants two things together. Your right to protect your data, and the need of others to use them for a lawful purpose.
+N044 · It must balance two things. Your right to protect your data, and the need of others to use the data for a lawful purpose.
 
 > 1 C: "Balance: the person's right + lawful processing"
 
-N045 · Whoever wants your data must have your yes. And not every yes is good. It must be free. It must be specific, for one thing only. It must be informed, so you know what you say yes to. And it must be unconditional and unambiguous, a clear yes.
+N045 · Whoever wants your data must have your yes, your consent. And not every yes is good. It must be free. It must be specific, for one thing only. It must be informed, so you know what you say yes to. It must be unconditional, with no strings attached. And it must be unambiguous, a clear yes.
 
 > 1 C: "CONSENT: free · specific · informed · unconditional · unambiguous"
 
@@ -208,11 +208,11 @@ N046 · A box that is already ticked for you is no yes. And you can take it back
 
 ## Parvathipuram, Suvarnamukhi Commercial Bank
 
-N047 · Into the green hills, to Parvathipuram. Madhuri at Suvarnamukhi Commercial Bank reads old files today.
+N047 · Now four files for you to decide. We go into the green hills, to Parvathipuram. Madhuri at Suvarnamukhi Commercial Bank reads old files today.
 
 > 1 C: "Case: Suvarnamukhi Commercial Bank, Parvathipuram · Madhuri"
 
-N048 · Chinna's scooter burned, because the cables were drawn too close to the engine in every scooter of this kind. What sort of mistake is it, and whose?
+N048 · Chinna's scooter burned, because in every scooter of this kind the cables run too close to the engine. What sort of mistake is it, and whose?
 
 > 1 C: "Q1. Every scooter: cable too near the engine → ?" · H: 8 s
 
@@ -220,7 +220,7 @@ N049 · A mistake in the design. The factory pays.
 
 > 1 C: "Design defect · manufacturer"
 
-N050 · Salma bought a heater without any name on it. It gave her a shock. The shop says, ask the maker. But nobody knows him. Whom can she take?
+N050 · Salma bought a heater without any name on it. It gave her a shock. The shop says, ask the maker. But nobody knows him. Whom can she hold liable?
 
 > 1 C: "Q2. Maker unknown → who?" · H: 6 s
 
@@ -236,7 +236,7 @@ N053 · No. The bank only gave the money.
 
 > 1 C: "Excluded: financial capacity"
 
-N054 · And he goes to the District Commission, because of a cruel sentence in the seller's contract. Can they strike it out there?
+N054 · And he goes to the District Commission, because of an unfair term in the seller's contract. Can they strike it out there?
 
 > 1 C: "Q4. District Commission: declare a term void?" · H: 6 s
 
@@ -254,7 +254,7 @@ N057 · All three.
 
 > 1 C: "All three"
 
-N058 · Two. Who is not a product seller? A: a shop which packs the goods. B: a bank which only finances them. C: an importer.
+N058 · Two. Who is not a product seller? A: a shop which packs the goods. B: a bank which only finances them. C: a shop which sells it under its own name.
 
 > 1 C: "2. NOT a product seller? A shop that packs · B bank that finances · C importer" · H: 6 s
 
@@ -308,7 +308,7 @@ N070 · Free, specific, informed. And also unconditional and unambiguous.
 
 > 1 C: "Free · specific · informed · unconditional · unambiguous"
 
-N071 · Gangavva counts it on the fingers of her good hand. The factory pays, if it was built or drawn badly, or if it did not warn me. The repair man, if he was careless. The shop, if it changed something, or if nobody knows the maker. The bank does not. And who drank or played with the lid gets nothing.
+N071 · Gangavva counts it on the fingers of her good hand. The factory pays, if it was built or designed badly, or if it did not warn me. The repair man, if he was careless. The shop, if it changed something, or if nobody knows the maker. The bank does not. And who drank or played with the lid gets nothing.
 
 > 1 M: centre "A23b: who pays for the harm?" · "Maker: manufacturing, design, specification, warranty (even without negligence), warnings" · "Service provider: faulty, negligent, hid information" · "Seller: controlled, altered, own warranty, no care, maker unknown · NOT a mere financier" · "No claim: misuse, alteration, alcohol, obvious danger" · "Unfair contract: deposit, penalty, no early repayment, one-sided end, assignment · State or National: void" · "Data: DPDP Act 2023, consent free, specific, informed · can withdraw"
 

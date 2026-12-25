@@ -1,6 +1,6 @@
 # C01b · "One Zero Too Many" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 8 of 8 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.2 to C2.10 (transactions, EOD / BOD, passwords, files, logical access, security, roles).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Somashekhar (tyre shop), Pampapati (retired clerk). Case: Bakhla Commercial Bank, Kuhi: Yogita, Raghunath, Ashfaq.
@@ -108,7 +108,7 @@ N023 · In the morning the bank gets a new date. That is Begin of Day, B-O-D. Th
 
 > 1 C: "BEGIN OF DAY (BOD): new date · standing instructions · logins open"
 
-N024 · And on Gowri's table lies a list of everything that was unusual yesterday. The big ones, the cancelled ones, the late ones. She must look through it each day.
+N024 · And on Gowri's table lies a list of everything that was unusual yesterday. Very large payments, cancelled entries, late entries. She must look through it each day.
 
 > 1 C: "EXCEPTIONAL TRANSACTIONS REPORT (ETR): checked daily"
 
@@ -116,7 +116,7 @@ N025 · Now the paper likes this case. The power goes out in the middle of the E
 
 > 1 C: "Power cut during EOD, jobs incomplete → next morning?"
 
-N026 · Open the counters and hope? No. She calls the central helpdesk of the core banking at once. With them she finds out what is missing, and it is completed before the work begins.
+N026 · Open the counters and hope for the best? No. She calls the core banking central helpdesk at once. With them she finds out what is missing, and it is completed before the work begins.
 
 > 1 C: "Contact the CBS HELPDESK / Regional Office AT ONCE · complete the checks first"
 
@@ -192,7 +192,7 @@ N043 · About the password Pampapati has heard something. My grandson writes his
 
 > 1 C: "Never write it down, never share"
 
-N044 · The first password comes from the bank, and one must change it on the first day. It must be long and mixed, and after some wrong tries the door locks.
+N044 · The first password comes from the bank, and you must change it on the first day. It must be long and mixed, and after some wrong tries the door locks.
 
 > 1 C: "PASSWORD: change at FIRST LOGIN · long, mixed · expires · LOCK after repeated wrong tries"
 
@@ -200,7 +200,7 @@ N045 · And the system does not keep it in plain letters. It is stored in a secr
 
 > 1 C: "Password file ENCRYPTED / hashed"
 
-N046 · Does a normal user look after that file? Never. An auditor looks at the rights and the lists from time to time. And one senior officer is responsible for the safety of all information, the C-I-S-O.
+N046 · Does a normal user look after that file? Never. An auditor looks at the rights and the lists from time to time. And one senior officer, the Chief Information Security Officer or C-I-S-O, is responsible for the safety of all information.
 
 > 1 C: "User-maintained password file ✗ · periodic review by AUDITOR ✓ · CISO (Chief Information Security Officer) responsible ✓"
 
@@ -218,7 +218,7 @@ N049 · Pampapati is not finished. And if she swaps two digits of an account num
 
 > 1 C: "Two digits swapped"
 
-N050 · The last digit of the number is no ordinary one. It is calculated from all the others. If one of them is wrong, it does not fit any more.
+N050 · The last digit of an account number is a special one. It is calculated from all the others. If one of them is typed wrong, the last one does not match any more.
 
 > 1 C: "CHECK DIGIT / CHECKSUM: calculated from the other digits, finds typing and transmission errors"
 
@@ -226,7 +226,7 @@ N051 · This is called a check digit, or a checksum.
 
 > 1 C: "CHECKSUM"
 
-N052 · Old Pampapati had every sum looked at by a head clerk. Today banks did not only buy machines, they thought about the whole work anew. Which step do we still need, and which not?
+N052 · Old Pampapati had every sum looked at by a head clerk. When the computers came, the banks did not only buy machines. They planned the whole work again from the beginning. Which step do we still need, and which one can go?
 
 > 1 C: "Work itself is planned anew"
 

@@ -1,6 +1,6 @@
 # B09d · "Two Banks, One House" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 8 of 8 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9.5 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 8 of 8 past questions · last two fresh listeners 9 / 9 / 9 / 9.5 and 8 / 9 / 8 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B5.4, B5.5 (registration of charges, CERSAI, transfers that need a registered paper).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Raghavendra (house), Mrs D'Souza (steel mill). Case: Wan Commercial Bank, Telhara: Shraddhanand, Kokila, Imran, Sagar Oil Limited.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Keerthana has the telephone at her ear and makes a sign to you: quiet. Another bank is on the line, here in Hosapete. A gentleman with a brown folder is sitting there, it says. Is it possible that you have the same one at Kadamba Bank?
+N001 · Keerthana has the telephone at her ear and makes a sign to you: quiet. Another bank here in Hosapete is on the line. The manager says a gentleman with a brown folder is sitting across from him. Is it possible that you have the same one at Kadamba Bank?
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -44,7 +44,7 @@ N008 · And who writes into it? Banks, finance companies, housing finance compan
 
 > 1 C: "Who registers: banks, financial institutions, NBFCs, HFCs, ARCs, other secured creditors"
 
-N009 · Now the point that the exam likes. Who may look into it? Only banks? Or you too, before you buy a flat?
+N009 · Now the point that the exam likes: who is allowed to search CERSAI, only banks, or the general public too?
 
 > 1 C: "Who may SEARCH the register?" · H: 5 s
 
@@ -100,11 +100,11 @@ N021 · Every charge, on anything it owns, in India or abroad.
 
 > 1 C: "Any asset, in or outside India, tangible or not"
 
-N022 · What is it good for? Whoever buys these machines later cannot say, I did not know. The law treats him as if he had read the book.
+N022 · What is it good for? Whoever buys these machines later cannot say, I did not know. The law treats him as if he had read the book. That is called constructive notice.
 
 > 1 C: "After registration: everybody is DEEMED TO HAVE NOTICE"
 
-N023 · And when she has paid everything? Then she tells the registrar that too, again within thirty days.
+N023 · And when she has paid everything? Then she tells the registrar that too, again within thirty days. It is called the satisfaction of the charge.
 
 > 1 C: "Loan repaid: SATISFACTION of charge reported within 30 DAYS"
 
@@ -118,11 +118,11 @@ N025 · For the baker, CERSAI. For the company, both.
 
 ## When the paper itself must be registered
 
-N026 · Do not mix this up with the third office, the one where the deed for a house is registered. You know it: rights in land of a hundred rupees or more, within four months.
+N026 · Do not mix this up with the third office, the Sub-Registrar's office, where property deeds are registered. You know it: rights in land of a hundred rupees or more, within four months.
 
 > 1 C: "REGISTRAR of documents: rights in immovable property, Rs 100 and more, 4 months"
 
-N027 · Which papers must go there? A sale of a house. A simple mortgage.
+N027 · Which papers must go there? The sale of a house. And a simple mortgage. Not the mortgage in which somebody only leaves his title deeds with the bank.
 
 > 1 C: "Registered instrument: SALE of immovable property (Rs 100+) · MORTGAGE other than by deposit of title deeds"
 
@@ -232,7 +232,7 @@ N052 · The telephone is quiet at last, so three things. One. What can be writte
 
 > 1 C: "Memory 1: which assets?" · H: 6 s
 
-N053 · Land, goods, and also claims that one cannot touch. Second. What does the bank win by the entry?
+N053 · Land, goods, and also things that one cannot touch, like claims and patents. Second. What does the bank win by the entry?
 
 > 1 C: "Memory 2: benefit?" · H: 6 s
 
