@@ -85,19 +85,19 @@ N021 · And in five years, on her eighteenth birthday? Then everything is taken 
 
 > 1 C: "Minor turning 18: fresh instructions · specimen signature · fresh photo · balance confirmation"
 
-N021c · And if the uncle had left no will? Then nobody was chosen, so the court chooses. That person is an administrator, and his paper is called Letters of Administration. The executor with a will gets a paper too, and that one is called Probate.
+N021a · Meghna goes out with her passbook. An elderly man takes her chair, and he too has come for somebody else's money. Girish's uncle has died, and in his will he named Girish to settle his affairs. Such a person is an executor. What name do we write on the account? Not simply Girish. We write: Girish, Executor for the Estate of his uncle.
 
-> 1 C: "Executor = Will (Probate) · Administrator = court-appointed when intestate (Letters of Administration)"
+> 1 C: "Executor account title: 'Mr. X, Executor for the Estate of Mr. Y' (fiduciary capacity)"
 
 N021b · Is that not too much for a passbook, asks Keerthana. Gowri says, suppose Girish has a loan with us and does not pay. If the account carries only his name, somebody may take his uncle's money for that loan. The long name protects it.
 
 > 1 C: "Fiduciary title prevents personal set-off"
 
-N021a · Meghna goes out with her passbook. An elderly man takes her chair, and he too has come for somebody else's money. Girish's uncle has died, and in his will he named Girish to settle his affairs. Such a person is an executor. What name do we write on the account? Not simply Girish. We write: Girish, Executor for the Estate of his uncle.
+N021c · And if the uncle had left no will? Then nobody was chosen, so the court chooses. That person is an administrator, and his paper is called Letters of Administration. The executor with a will gets a paper too, and that one is called Probate.
 
-> 1 C: "Executor account title: 'Mr. X, Executor for the Estate of Mr. Y' (fiduciary capacity)"
+> 1 C: "Executor = Will (Probate) · Administrator = court-appointed when intestate (Letters of Administration)"
 
-N022 · For a grown-up it is what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. Must an old customer introduce him, as in our grandfather's time? No. RBI does not allow a bank to ask for that.
+N022 · And an ordinary grown-up, who comes for himself? From him we take what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. Must an old customer introduce him, as in our grandfather's time? No. RBI does not allow a bank to ask for that.
 
 > 1 C: "Personal KYC: 1 of 6 OVDs + photo + PAN/Form 60 · No introduction required"
 
