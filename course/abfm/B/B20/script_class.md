@@ -1,6 +1,6 @@
 # B20 · "What Does One Pump Really Cost? And What No Number Says" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 7/7/8/7; r2 Gemini 4 8/8.5/9/9; r3 Gemini 1 9/9/9/9 (named no fault, not counted) · a lock needs two different Geminis at 8+ that name real faults
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 8 / 8.5 / 9 / 9 · Gemini 1 r4: 8 / 8 / 9 / 8.5; their points mended
 - Syllabus: B6.3, B6.4 — Activity based costing; ethical and non-financial considerations.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Figures added: hand pump 4,000 pieces a year, solar pump 800; set-ups 120 a year (solar 80, hand 40), set-up cost ₹12 lakh. Case: Hulikal Locks, Hosanagara (Savitha, Elvis).
@@ -53,7 +53,7 @@ N012 · So the solar pump must carry eighty times ten thousand. Per piece?
 N013 · A thousand. And the hand pump only a hundred. So all the years the simple hand pump has paid for its difficult sister.
 > 2 B: "₹1,000 solar (not 750) · ₹100 hand (not 150)"
 
-N014 · This is typical. The old spoon makes the simple thing that's made in masses too costly. And the rare, difficult thing?
+N014 · This is typical. The old method makes the simple thing look too costly, the one that's made in large numbers. And the rare, difficult thing?
 > 2 C: "Traditional: HIGH-volume simple product OVERCOSTED · low-volume complex product → ?" · H: 6 s
 
 N015 · Too cheap.
@@ -89,7 +89,7 @@ N023 · Now you. Any factor that brings about a change in the cost of an activit
 N024 · The cost driver.
 > 3 C: "COST DRIVER"
 
-N025 · In a warehouse, picking the goods gets dearer with every order, no matter how large the bill is. What's the driver?
+N025 · In a warehouse, picking the goods costs more with every order, no matter how large the bill is. What's the driver?
 > 3 C: "Warehouse picking → driver: sales value or number of orders?" · H: 6 s
 
 N026 · The number of orders.
@@ -155,7 +155,7 @@ N043 · From this they make a sum that came five times. A firm makes six thousan
 N044 · A hundred and twenty lots. Sixty thousand.
 > 5 B: "120 × 500 = ₹60,000"
 
-N045 · Or it makes all of them at one go, and must rent a store for it. Twelve thousand a month. Then it has one set-up and the rent. What does it cost?
+N045 · Or it makes all of them at one go, and must rent a storeroom for them. Twelve thousand a month. Then it has one set-up and the rent. What does it cost?
 > 5 C: "Strategy B: 1 set-up 500 + store rent 12,000 = ? · better by?" · H: 10 s
 
 N046 · Twelve thousand five hundred. So it's better by forty-seven and a half thousand.
@@ -179,13 +179,13 @@ N050 · One small percentage before we go on, the cost efficiency. What was allo
 N051 · Ninety-seven per cent. It has spent too much.
 > 6 B: "97% · below 100% = OVERRUN"
 
-N052 · Whoever turns it round gets a hundred and three, and praises the wrong people.
+N052 · Whoever turns the fraction upside down gets a hundred and three, and praises the wrong people.
 > 6 C: "✗ actual ÷ allocated = 103%"
 
 
 ## First the price, then the cost
 
-N053 · Usually one says, this is what it costs, and something on top, that's the price. Shailaja wants a new lamp, and turns it round. More than nine hundred nobody pays. I want a hundred and fifty of that. What may it cost?
+N053 · Usually one says, this is what it costs, and something on top, that's the price. Shailaja wants a new lamp, and turns it round. Nobody pays more than nine hundred for it. I want a hundred and fifty of that as profit. What may it cost at the most?
 > 7 C: "Market price 900 − desired profit 150 = ?" · H: 6 s
 
 N054 · Seven hundred and fifty. That is the target cost.
@@ -209,10 +209,10 @@ N059 · About eighty per cent.
 
 ## What no number says
 
-N060 · And now Dattatreya puts his pencil away. Suppose we have the casings made in Hubballi. It's cheaper. But nine people in this hall would have to go. Which line of the sheet does that go in?
+N060 · And now Dattatreya puts his pencil away. Suppose we have the casings made in Hubballi. It's cheaper. But nine people in this hall would have to go. Which line of the cost sheet does that go into?
 > 8 S: an empty line on a sheet
 
-N061 · Into none. And it counts all the same. The people. The safety. The name of the firm. The river behind the factory.
+N061 · Into none of them. And it matters all the same. The people. The safety. The name of the firm. The river behind the factory.
 > 8 C: "NON-FINANCIAL: employee MORALE · customer TRUST · SAFETY · supplier RELIABILITY · ENVIRONMENT · reputation"
 
 N062 · In America, in nineteen eighty-two, somebody put poison into packets of a pain tablet, Tylenol. People died. The maker, Johnson and Johnson, took back thirty-one million bottles. That cost a fortune.
@@ -329,7 +329,7 @@ N095 · Five. Given forty, spent fifty. Cost efficiency?
 N096 · Eighty per cent.
 > 11 B: "80%"
 
-N097 · Six. How many pillars has the Josephson model?
+N097 · Six. How many pillars does the Josephson model have?
 > 11 C: "Q6. Josephson: pillars?" · H: 4 s
 
 N098 · Six.
@@ -339,7 +339,7 @@ N098 · Six.
 ## With the watch switched off
 
 N099 · Lay your pen down. Four parts, five steps, four floors. What are they?
-> 12 C: "4 parts · 5 steps · 4 levels = ?" · H: 15 s
+> 12 C: "4 parts · 5 steps · 4 levels = ?" · H: 28 s
 
 N100 · The four parts end with the object. The five steps end with the cost of one piece. And the four floors go from the unit up to the facility, with batch and product between them.
 > 12 M: "ABC: activity, cost pool, cost driver, cost object | 5 steps | unit, batch, product, facility | corrects over- and undercosting; internal only; ABM removes waste | cost efficiency = allocated ÷ actual | target cost = price − profit, at design; life cycle, 80% at design | non-financial, agency, ESG, Tylenol | Josephson 6 pillars, 7 steps; IMA 4"

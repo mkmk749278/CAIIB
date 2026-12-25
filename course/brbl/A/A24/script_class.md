@@ -1,6 +1,6 @@
 # A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/9/9/9; r2 Gemini 1 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9 / 9 / 9 · Gemini 1 r2: 8 / 9 / 9 / 9 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A6.1 to A6.5 — NBFCs: who regulates them, their role, registration, scale-based regulation, important points.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur, which was a finance company before it was a bank (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Savandurga Finance, Magadi (Pankaja, Shivaprasad).
@@ -17,7 +17,7 @@ N001 · Everybody looks at the lion on Girija's newspaper. Gold loans in five mi
 N002 · A company which lends money and isn't a bank. The law says non-banking financial company, N-B-F-C. In this town alone there are eleven.
 > 1 C: "NBFC: NON-BANKING FINANCIAL COMPANY"
 
-N003 · Who watches over them? When must they register? How much money of their own do they need? And on which floor do they live? The floors are the darling of the exam.
+N003 · Who watches over them? When must they register? How much money of their own do they need? And on which floor do they live? The exam loves to ask about the floors.
 > 1 C: "1. Who regulates? · 2. registration · 3. own money · 4. FOUR LAYERS"
 
 
@@ -92,7 +92,7 @@ N023 · But the RBI may still look at them, and punish them. The exemption isn't
 N024 · A family company, no public money, no customers, seven hundred crore in the whole group. Must it register? And may the RBI still act against it?
 > 4 C: "No public funds, no customers, group ₹700 crore → register? · RBI powers?" · H: 7 s
 
-N025 · It needn't register. But the RBI keeps its powers.
+N025 · It doesn't have to register. But the RBI keeps its powers.
 > 4 C: "Exempt · RBI powers remain"
 
 
@@ -152,7 +152,7 @@ N041 · The first in the base layer. The second in the middle layer, because it 
 
 ## Those who may not move
 
-N042 · Some have their floor for ever, no matter how big they grow. It depends on what they do.
+N042 · Some stay on the same floor for ever, no matter how big they grow. It depends on what they do.
 > 7 S: a house of four floors, some doors without stairs
 
 N043 · Always on the ground floor, four. The people-to-people platform, P-two-P. The account aggregator. The holding company of a bank. And the family company without public money and customers.
@@ -197,13 +197,13 @@ N054 · Second, the infrastructure finance company. Again seventy-five per cent 
 N055 · Third, the platform. It lends nothing itself, and promises nothing. One person may lend at most fifty lakh over all platforms, and one person may borrow at most ten lakh.
 > 8 C: "P2P: only an INTERMEDIARY · lender: max ₹50 LAKH in all · borrower: max ₹10 LAKH in all"
 
-N056 · From one lender to one borrower the limit is fifty thousand rupees. And the loan may run for three years at the longest.
+N056 · From one lender to one borrower the limit is fifty thousand rupees. And the loan may run for three years at the most.
 > 8 C: "one lender → one borrower: ₹50,000 · max 36 MONTHS"
 
 N057 · And fourth, the aggregator. With your consent, and only with it, it brings your account data to the lender who needs it.
 > 8 C: "ACCOUNT AGGREGATOR: shares data only with the customer's CONSENT"
 
-N058 · And the factor, who buys unpaid bills, has his own fifty-fifty. Half of the assets and half of the income must come from factoring.
+N058 · And one more to remember. The factor, who buys unpaid bills, has a fifty-fifty rule of his own. Half of the assets and half of the income must come from factoring.
 > 8 C: "NBFC-FACTOR: at least 50% of assets AND 50% of income from factoring"
 
 N059 · And one rule for all kinds, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
@@ -272,7 +272,7 @@ N077 · Two. Who watches a Nidhi?
 N078 · The Ministry of Corporate Affairs.
 > 10 C: "MCA"
 
-N079 · Three. From which size on does one live in the upper layer?
+N079 · Three. From what size of assets on is a company in the upper layer?
 > 10 C: "Q3. Upper layer from?" · H: 5 s
 
 N080 · One lakh crore.

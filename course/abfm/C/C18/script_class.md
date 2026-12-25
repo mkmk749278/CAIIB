@@ -36,7 +36,7 @@ N006 · Discount. So it can be worth more when you let go. The simplest way is t
 N007 · No. Healthy firms do it too. So why would a company sell a mill? Which three reasons can you find?
 > 2 C: "✗ · REASONS = ?" · H: 10 s
 
-N008 · It makes losses. The company needs cash, to pay off a loan for example. Or it simply doesn't fit any more. And sometimes the competition office demands it.
+N008 · It makes losses. The company needs cash, to pay off a loan for example. Or it simply doesn't fit any more. And sometimes the Competition Commission demands it.
 > 2 C: "LOSS-MAKING unit · CASH, repay debt · FOCUS, reverse synergy · REGULATOR's order"
 
 
@@ -54,7 +54,7 @@ N011 · Slump sale. The net worth of the division is fifty. So the gain?
 N012 · Forty crore. The question gives a tax rate of twelve and a half per cent. How much tax is that?
 > 3 C: "40 × 12.5% = ?" · H: 8 s
 
-N013 · Five. Now the short way. Inside the group, these ten crore were worth six times, so sixty. Outside, ninety. And five goes to the State. How much richer are the shareholders?
+N013 · Five. Now the short way. Inside the group, these ten crore were worth six times, so sixty. Outside, ninety. And five goes in tax. How much richer are the shareholders?
 > 3 C: "90 − 60 − 5 = ?" · H: 9 s
 
 N014 · Twenty-five crore. Nobody's sold one more packet for that.
@@ -129,7 +129,7 @@ N034 · By the cash. Carve-out, money comes in from the public. Spin-off, none.
 
 ## So that the State doesn't share in it
 
-N035 · A demerger can be free of tax. It has to go through the tribunal, by the same doors as a merger, and keep four conditions. First, it must be a real business that's running. Would a piece of land alone do?
+N035 · A demerger can be free of tax. It has to go through the tribunal, just like a merger, and keep four conditions. First, it must be a real business that's running. Would a piece of land alone do?
 > 6 C: "TAX-NEUTRAL DEMERGER: 1 a running UNDERTAKING · land alone?" · H: 5 s
 
 N036 · No. Second, everything that belongs to it goes along, all the assets and the debts. At what value, market or book?
@@ -201,10 +201,10 @@ N055 · Twenty-five.
 N056 · And after the buy-back, how many rupees of debt may stand against each rupee of its own?
 > 8 C: "After buy-back DEBT : CAPITAL + FREE RESERVES ≤ ?" · H: 5 s
 
-N057 · Two to one. And then one year of rest before the next.
+N057 · Two to one. And then a gap of one year before the next buy-back.
 > 8 C: "≤ 2 : 1 · ONE YEAR gap"
 
-N058 · And over the stock exchange? Many books say, abolished since twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. At most sixty-six trading days. Can the promoters sell their shares there too?
+N058 · And over the stock exchange? Many books say, abolished since twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. It may stay open for sixty-six trading days at the most. Can the promoters sell their shares there too?
 > 8 C: "OPEN-MARKET buy-back: allowed again since 1 Aug 2026 · ≤ 66 working days · ≥ 40% used in the first half · promoters?" · H: 5 s
 
 N059 · No.

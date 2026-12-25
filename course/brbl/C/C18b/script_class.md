@@ -33,7 +33,7 @@ N006 · There are several company law tribunals. To which one do you go with Gol
 N007 · Where the registered office is. For people it's where they live or work.
 > 2 C: "REGISTERED OFFICE · individuals: where they live or work"
 
-N008 · And now a guest who's easily sent to the wrong house. The director's guaranteed for his company. He's a person. The company's case is already in the tall house. Where does his go?
+N008 · And now a guest who's easily sent to the wrong house. A director has given his own guarantee for his company. He's a person. The company's case is already in the tall house. Where does his go?
 > 2 C: "PERSONAL GUARANTOR of a company in the NCLT → ?" · H: 7 s
 
 N009 · To the same one, the tall one. The two belong together.
@@ -48,7 +48,7 @@ N011 · No. Not in either of the two houses. And not against the Board either, t
 
 ## Stronger than the rest
 
-N012 · You know the sentence from the bank's Act. If another law says something different, this one counts. The Code has the same sentence. The glue on the one side, the Code on the other. Which one wins?
+N012 · You know the sentence from the bank's Act. If another law says something different, this one counts. The Code has the same sentence. The SARFAESI Act on the one side, the Code on the other. Which one wins?
 > 3 C: "SARFAESI against IBC → ?" · H: 5 s
 
 N013 · The Code. It overrides the tribunal's Act too, and the tax laws, if they don't fit together.
@@ -72,7 +72,7 @@ N017 · Now to the small house. How small may a debt be there, so that a person'
 N018 · No, one lakh is the ceiling.
 > 4 C: "✗ ≤ ₹1 LAKH"
 
-N019 · For very poor people, there's something of their own there. It's called a fresh start. The debts are wiped away. But you must have really very little. An income of up to sixty thousand a year. Things worth up to twenty thousand. Debts of up to thirty-five thousand. And no house of your own.
+N019 · For very poor people, the Code has a way of their own. It's called a fresh start. The debts are wiped away. But you must have really very little. An income of up to sixty thousand a year. Things worth up to twenty thousand. Debts of up to thirty-five thousand. And no house of your own.
 > 4 C: "FRESH START: INCOME ≤ ₹60,000 · ASSETS ≤ ₹20,000 · DEBTS ≤ ₹35,000 · no own house"
 
 N021 · A potter earns fifty-four thousand a year. She owns assets worth eighteen thousand, and owes forty-two thousand. Does she get the fresh start?
@@ -99,13 +99,13 @@ N026 · The interim moratorium.
 N027 · From the small house one goes up to a floor you know already, to the appellate tribunal, D-R-A-T. In how many days?
 > 5 C: "DRT → DRAT ( insolvency ): ? days" · H: 4 s
 
-N028 · Thirty. And here the fifteen extra days are real, that's where they belong. From the tall house, there's one floor up as well, the National Company Law Appellate Tribunal, N-C-L-A-T. There it's the same, thirty days, and fifteen at most.
+N028 · Thirty. And here the upper tribunal can really give fifteen extra days, for a good reason. From the tall house, there's one floor up as well, the National Company Law Appellate Tribunal, N-C-L-A-T. There it's the same, thirty days, and fifteen at most.
 > 5 C: "DRT → DRAT · NCLT → NCLAT: 30 DAYS + at most 15"
 
 N029 · And from both, there's one more step here. To where?
 > 5 C: "NCLAT · DRAT → next: ?" · H: 5 s
 
-N030 · To the Supreme Court. This is different from the bank's case before. But only about a question of law. And here it's forty-five days, not thirty, and again fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days?
+N030 · To the Supreme Court. That's different from the bank's case under the SARFAESI Act. But you may go there only about a question of law. And here it's forty-five days, not thirty, and again fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days?
 > 5 C: "SUPREME COURT, question of LAW only · 45 + 15 = ? days at most" · H: 6 s
 
 N032 · Sixty. If the judgment comes on the first of March, what's the last normal day, and what's the very last one?
@@ -123,7 +123,7 @@ N034 · If somebody lies or hides things in the insolvency, who tries him? Not t
 N036 · No. Only the Board, the Central Government, or somebody whom it has authorised.
 > 6 C: "✗ only the BOARD ( IBBI ), CENTRAL GOVERNMENT or its authorised person"
 
-N037 · Whoever works in good faith is protected, you know that by now. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. This is called a letter of request. Can the tribunal simply send its own people to Dubai instead?
+N037 · And whoever works under the Code in good faith is protected from being sued. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. This is called a letter of request. Can the tribunal simply send its own people to Dubai instead?
 > 6 C: "Assets abroad → LETTER OF REQUEST to a foreign court · or send own people?" · H: 5 s
 
 N038 · No. Its word ends at the border. So it asks.
@@ -201,7 +201,7 @@ N059 · Four. From the N-C-L-A-T to the Supreme Court, how many days?
 N060 · Forty-five, and fifteen more at most.
 > 8 C: "45 + 15"
 
-N061 · Five. A bank says, the glue's stronger than the Code. Right or wrong?
+N061 · Five. A bank says, the SARFAESI Act is stronger than the Code. Right or wrong?
 > 8 C: "Q5. SARFAESI over IBC?" · H: 4 s
 
 N062 · Wrong.

@@ -1,6 +1,6 @@
 # B09b · "What Is Left Over: Net Present Value and the Index" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/8.5/9/8.5; r2 Gemini 5 9/9/9.5/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 9 / 9 / 9.5 / 9 · Gemini 3 r4: 9 / 9 / 9 / 9; their points mended
 - Syllabus: B3.9 — Investment appraisal techniques: net present value, hurdle rate, unequal lives, profitability index, capital rationing.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Kaivara Silks, Chintamani (Saraswati, Dilip).
@@ -69,7 +69,7 @@ N016 · And the money of the first year is already discounted once. Only the mon
 N017 · Two projects cost two hundred lakh each, and each brings two hundred and thirty after a year. But the first is calm and needs ten per cent, the second is risky and needs fifteen. Which ones do you take?
 > 3 C: "−200, +230 after 1 year · A at 10% · B at 15% → NPV of each?" · H: 22 s
 
-N018 · The first has nine lakh over. The second exactly nothing.
+N018 · The first leaves nine lakh over. The second leaves exactly nothing.
 > 3 B: "A: 230 ÷ 1.10 = 209.1 → +9.1 · B: 230 ÷ 1.15 = 200 → 0"
 
 N019 · So the same money, and yet not the same project. The rate decides.
@@ -96,7 +96,7 @@ N024 · No. The hurdle is at fourteen.
 
 ## Two things N-P-V can do
 
-N025 · The net present value has two good habits. First, you may add it up. If the pumps bring one point three eight, and a new shed zero point four, both together bring one point seven eight.
+N025 · The net present value has two strong points. First, you may add it up. If the pumps bring one point three eight, and a new shed zero point four, both together bring one point seven eight.
 > 5 C: "VALUE ADDITIVITY: NPV (A + B) = NPV (A) + NPV (B)"
 
 N026 · This sounds natural. But with percentages it doesn't work. You can't add twelve per cent and fifteen per cent.
@@ -114,7 +114,7 @@ N029 · One point three eight crore. The value is there already, though not a si
 
 ## The short machine and the long one
 
-N030 · Now a thorn. One machine lives three years and has a net present value of six lakh. The other lives five years and has eight. Is eight better?
+N030 · Now a tricky case. One machine lasts three years and has a net present value of six lakh. The other lives five years and has eight. Is eight better?
 > 6 C: "A: 3 years, NPV ₹6 L · B: 5 years, NPV ₹8 L"
 
 N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount, the equivalent annual annuity. N-P-V by annuity factor.
@@ -129,13 +129,13 @@ N032 · Six by two point four eight seven, two point four a year. Eight by three
 N033 · N-P-V tells you how many rupees are left over. But if money is scarce, you want to know, how much do I get for each rupee that I put in?
 > 7 C: "PROFITABILITY INDEX (PI) = present value of inflows ÷ initial investment"
 
-N034 · Eleven point three eight by ten. One point one four. Each rupee becomes one rupee fourteen, in today's money. This is the profitability index. Its other name is benefit-cost ratio.
+N034 · Eleven point three eight by ten. One point one four. Each rupee becomes one rupee fourteen paise, in today's money. This is the profitability index. Its other name is benefit-cost ratio.
 > 7 B: "PI = 11.38 ÷ 10 = 1.14 = 1 + NPV ÷ OUTLAY · also: BENEFIT-COST RATIO"
 
 N035 · More than one, take it. Less than one, leave it. And exactly one is the same as zero with N-P-V.
 > 7 C: "PI > 1: ACCEPT (NPV > 0) · PI < 1: REJECT · PI = 1: NPV = 0"
 
-N036 · Now you. Forty lakh are invested, the present value of all inflows is forty-six. The index, and what does it mean?
+N036 · Now you. Forty lakh is invested, and the present value of all inflows is forty-six lakh. The index, and what does it mean?
 > 7 C: "Outlay ₹40 L · PV of inflows ₹46 L → PI? meaning?" · H: 10 s
 
 N037 · One point one five. Each rupee brings one rupee fifteen of present value.
@@ -153,7 +153,7 @@ N039 · Between the present value of future cash inflows, and the initial invest
 N040 · Here the index shows what it can do. You have a budget of thirty lakh, not more. Three projects. A costs twelve, index one point three. B eighteen, one point two five. C fifteen, also one point two five.
 > 8 C: "Budget ₹30 L · A: 12, PI 1.30 · B: 18, PI 1.25 · C: 15, PI 1.25"
 
-N041 · A is first, that's clear. Eighteen are left. And now B and C are level. Which one do you take?
+N041 · A comes first, that's clear. Eighteen lakh is left. And now B and C are level. Which one do you take?
 > 8 C: "A first · ₹18 L left · B or C?" · H: 14 s
 
 N042 · B. It uses up all the money. B brings four and a half, C only three point seven five, and three lakh would lie idle.
@@ -261,7 +261,7 @@ N072 · Look out of the window for a minute. Say the rule for N-P-V and for the 
 N073 · Above zero or above one, take it. Below, leave it. Exactly on it, it's all the same.
 > 11 M: "NPV = Σ cash flow × factor − outlay | > 0 accept, 0 = cost of capital, < 0 reject | build cash: PAT + dep, working capital out / in, salvage | additive; min. sale price | hurdle = WACC + premium | unequal lives: EAA | PI = PV ÷ outlay = 1 + NPV ÷ outlay; rationing: rank by PI, best basket"
 
-N074 · Do the loom of Saraswati again tonight at fifteen per cent, with an annuity factor of two point eight five five, and point five seven two. Does it still stand?
+N074 · Do Saraswati's loom once more on your own, at fifteen per cent, with an annuity factor of two point eight five five, and point five seven two. Does it still stand?
 > 11 C: "Your task: 14 × 2.855 + 4 × 0.572 − 40 = ? (+2.26)"
 
 N075 · At twelve per cent, one point three eight is left over, says Shailaja. And at fifteen? Less, says Dattatreya. And at twenty? He works it out, and draws a minus sign.

@@ -1,6 +1,6 @@
 # A19 · "Two Pay Slips: How People Decide to Work" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/8.5/9; r2 Gemini 5 8/8.5/9/8.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 5 r2: 8 / 8.5 / 9 / 8.5 · Gemini 1 r3: 8 / 8 / 9 / 9; their points mended
 - Syllabus: A5.5 (part 2) — Motivation: process theories and incentives.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Akash, Shilpa, Ketan, Harsha); see `story_A.md`. Case: Kavaledurga Commercial Bank, Thirthahalli (Sumathi, Ganesh, Noor).
@@ -44,7 +44,7 @@ N009 · Does it work in the other direction too? If you get more than you deserv
 N010 · With whom do we compare? There are four possibilities. With a colleague in my own bank, or with somebody in another bank. With myself in my last post here. Or with myself at my old employer.
 > 2 C: "4 REFERENTS: OTHER-INSIDE · OTHER-OUTSIDE · SELF-INSIDE · SELF-OUTSIDE"
 
-N011 · And what does Akash do now? He may simply work less. He may ask for more. He may tell himself, I learn more here than my friend. He may drag the other one down. He may pick another person to look at. Or he leaves.
+N011 · And what does Akash do now? He may simply work less. He may ask for more. He may tell himself, I learn more here than my friend. He may talk his friend's work down. He may pick another person to look at. Or he leaves.
 > 2 C: "6 ways: change INPUT · change OUTCOME · distort own view · act on or distort the OTHER · change the REFERENT · LEAVE"
 
 N012 · Fairness has three faces, by the way. What I got, that is the distributive one. How it was decided, the procedural one. And how they spoke to me when they told me, the interactional one.
@@ -86,7 +86,7 @@ N022 · There is a case that has come up three times. Ramesh is told to deliver 
 N023 · Expectancy. However hard he tries, it won't work. And so the finest bonus is worth nothing.
 > 3 C: "E = 0 → motivation = 0"
 
-N024 · Now with numbers, so take your calculator. Shilpa believes with zero point eight that she can do it. Three things may follow from it. A bonus, with a value of zero point nine, and it is zero point nine sure. A promotion, value zero point seven, but only zero point five sure.
+N024 · Now with numbers, so take your calculator. Shilpa's belief that she can do it is zero point eight. Three things may follow from it. A bonus, with a value of zero point nine, and it is zero point nine sure. A promotion, value zero point seven, but only zero point five sure.
 > 3 C: "E = 0.8 · bonus: V 0.9, I 0.9 · promotion: V 0.7, I 0.5"
 
 N025 · And her colleagues will be jealous. That has a value of minus zero point four, and it is zero point three sure. For each of the three, multiply the value by how sure it is. Then add up. And what comes out, times zero point eight. How much is it in the end?
@@ -116,7 +116,7 @@ N031 · And Skinner says, look at what comes after the action. If something good
 N032 · And if something bad goes away, they do it again as well. Whoever files his report on time need not come to the Saturday meeting any more. This is negative reinforcement, and here most people make a mistake. It is not a punishment.
 > 4 C: "NEGATIVE REINFORCEMENT: remove something unpleasant → behaviour INCREASES (✗ punishment)"
 
-N033 · Punishment is there to make something stop. The same if you simply don't react any more, and the joke dies by itself. This is called extinction.
+N033 · Punishment is there to make something stop. And if somebody always makes a bad joke, and nobody reacts any more, it dies by itself. This is called extinction.
 > 4 C: "PUNISHMENT, EXTINCTION (no response) → behaviour DECREASES"
 
 N034 · Whoever has no error for three months is freed from the daily check. What is this?
@@ -137,7 +137,7 @@ N037 · The other kind comes from outside. Salary, a prize, or the fear of a let
 N038 · What happens if somebody pays Harsha for each picture? It may be that he soon paints only for the money. Paying can push out the joy.
 > 5 C: "OVERJUSTIFICATION effect: outside reward can weaken inner motivation"
 
-N039 · Deci and Ryan made a theory of it, the self-determination theory. Every human being needs three things. Autonomy, so he decides by himself. Competence, he is good at something. And relatedness, he is together with others.
+N039 · Deci and Ryan made a theory of it, the self-determination theory. Every human being needs three things. Autonomy, so he decides by himself. Competence, he is good at something. And relatedness, he feels close to the others.
 > 5 C: "SELF-DETERMINATION THEORY · DECI and RYAN: AUTONOMY · COMPETENCE · RELATEDNESS"
 
 N040 · And between outside and inside, there are four steps. External, I do it for the prize. Introjected, I do it because otherwise I feel ashamed. Identified, I do it because I find it important. And integrated, I do it because it is a part of me.
@@ -152,7 +152,7 @@ N042 · The third, identified. It still counts as extrinsic, although it comes f
 
 ## A better job, and other gifts
 
-N043 · Two men, Hackman and Oldham, asked, can one build the work itself so that people like to do it? They found five things.
+N043 · Two men, Hackman and Oldham, asked, can you build the work itself so that people like to do it? They found five things.
 > 6 B: five empty boxes
 
 N044 · Variety, do you need different skills for it? Identity, do you see it from the beginning to the end? Significance, does it matter to somebody? Autonomy, may you decide? And feedback, do you see how good it was?
@@ -170,7 +170,7 @@ N047 · Five, times six, times four. One hundred and twenty.
 N048 · At the end, what can a bank really give? Money in many forms, bonus, a share in the profit, shares of the company, a pension, a house. These are the financial incentives.
 > 6 C: "FINANCIAL: pay, bonus, productivity-linked wage, profit sharing, ESOP, retirement benefits, perquisites"
 
-N049 · And without money. A career, a richer job, a thank you, job security, a seat at the table.
+N049 · And then the non-financial incentives, without money. A career, a richer job, a thank you, job security, a seat at the table.
 > 6 C: "NON-FINANCIAL: career advancement, job enrichment, recognition, job security, participation, empowerment, status"
 
 N050 · And the room itself, the canteen, the light, the chairs. It is part of the work environment. If shares of the company stand in this list, take them out. Shares are money.

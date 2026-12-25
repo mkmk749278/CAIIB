@@ -102,13 +102,13 @@ N026 · One of five's an event, and the deed can prevent it. Four of five is com
 N027 · And the fifth way goes through the court. A partner goes there and says, it can't go on like this. For which reasons? Let's collect them. One's lost his mind.
 > 4 C: "5. COURT ( section 44 ): UNSOUND MIND"
 
-N028 · One's lame for good and can't work any more.
+N028 · One's so ill that he can never work again.
 > 4 C: "PERMANENT INCAPACITY of another partner"
 
 N029 · One's in prison for cheating, and no customer comes any more. One breaks the agreement again and again.
 > 4 C: "MISCONDUCT that harms the business · PERSISTENT BREACH of the agreement"
 
-N030 · One's sold his whole share to a stranger. The shop only makes losses. Or the court finds, it's only fair.
+N030 · One's sold his whole share to a stranger. The shop only makes losses. Or the court finds that it's just and equitable, simply fair, to end it.
 > 4 C: "sold his WHOLE share · only LOSSES · JUST and EQUITABLE"
 
 N031 · Can the one who's unfit himself ask for the dissolution because of it?
@@ -171,7 +171,7 @@ N048 · And if it isn't enough, and there's a loss? That's borne first out of th
 N049 · Out of their own pockets, as they shared the profit.
 > 5 C: "3. partners PERSONALLY, in the profit ratio"
 
-N050 · And something of its own, the good name, that brings money too.
+N050 · And then there's the goodwill, the good name of the firm. That brings money too.
 > 5 C: "GOODWILL is an asset, may be sold ( section 55 )"
 
 
@@ -222,10 +222,10 @@ N063 · No.
 N064 · And if Chandrappa sells oil under the old name in the meantime, for himself?
 > 7 C: "old name for HIMSELF before all is settled → others may ?" · H: 4 s
 
-N065 · Stop him.
+N065 · They may stop him.
 > 7 C: "RESTRAIN him ( section 53 )"
 
-N066 · A young partner paid fifty thousand so that he might come in for ten years. After two it's all over. May he have some of it back?
+N066 · A young partner paid a premium of fifty thousand, so that he might come in for ten years. After two it's all over. May he have some of it back?
 > 7 C: "paid a PREMIUM for 10 years, ends after 2 → part back?" · H: 5 s
 
 N067 · Yes, a fair part. But not if it ended through a death, or through his own bad behaviour.

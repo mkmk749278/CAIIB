@@ -29,7 +29,7 @@ N004 · Let us look at his last good year. Sixty crore sales, contribution twent
 N005 · First bar, twenty-four by eight, three. Second bar, eight by four, two.
 > 2 B: "DOL = 24 ÷ 8 = 3 · DFL = 8 ÷ 4 = 2"
 
-N006 · And both together? If his sales rise by one per cent, the operating profit rises by three. And each of these three becomes two. So six.
+N006 · And both together? If his sales rise by one per cent, the operating profit rises by three. The second bar doubles that. So the earnings per share rise by six.
 > 2 B: "DEGREE OF COMBINED LEVERAGE (DCL) = DOL × DFL = 3 × 2 = 6"
 
 N007 · Multiply. Never add. Three plus two is five, and five is always there among the options.
@@ -47,13 +47,13 @@ N010 · Minus sixty per cent. And his sales had only dropped by one tenth.
 
 ## The short way across
 
-N011 · You don't need to work out both bars separately. Look at what stands there. Contribution by E-B-I-T, times E-B-I-T by E-B-T. The E-B-I-T stands once below and once above. It drops out.
+N011 · You don't need to work out both bars separately. Put the two ratios side by side. Contribution by E-B-I-T, times E-B-I-T by E-B-T. The E-B-I-T stands once below and once above. It drops out.
 > 3 B: "(CONTRIBUTION ÷ EBIT) × (EBIT ÷ EBT) = CONTRIBUTION ÷ EBT"
 
 N012 · So contribution, divided by what is left after interest. Twenty-four by four. Six.
 > 3 B: "DCL = CONTRIBUTION ÷ EBT = 24 ÷ 4 = 6 ✓"
 
-N013 · And in per cent, from one end to the other. The change of the E-P-S, by the change of the sales.
+N013 · And in per cent, from one end to the other. The per cent change in E-P-S, divided by the per cent change in sales.
 > 3 C: "DCL = % change in EPS ÷ % change in SALES"
 
 N014 · Three ways to write the same thing. The paper puts all three into the options and asks, which one is right? Then tick, all of them.
@@ -152,7 +152,7 @@ N041 · Combined leverage shows how strongly the E-P-S reacts to the sales. Righ
 N042 · Right.
 > 6 C: "✓"
 
-N043 · And what do both leverages serve for? Better customer service, training, or the profitability of the business?
+N043 · And what's the main purpose of both leverages? Better customer service, training, or the profitability of the business?
 > 6 C: "3. Operating and financial leverage relate to → ?" · H: 5 s
 
 N044 · Profitability.
@@ -161,7 +161,7 @@ N044 · Profitability.
 N045 · One more. A firm has two long bars. With what do you measure its total risk?
 > 6 C: "Total risk = ? · minimum return for a venture capitalist = ?" · H: 5 s
 
-N046 · The combined leverage. In the same old question stood another word. The lowest return that a venture capitalist demands is the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
+N046 · The combined leverage. The same old paper asked for one more word. The lowest return that a venture capitalist demands is the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
 > 6 C: "DCL · HURDLE RATE = minimum acceptable IRR"
 
 
@@ -257,7 +257,7 @@ N074 · Little.
 
 ## Three lines, three ratios
 
-N075 · Now without the board. Write three lines under each other, contribution, E-B-I-T, E-B-T. And now say the three leverages, only by pointing.
+N075 · Now without the board. Write three lines, one below the other. Contribution, E-B-I-T, E-B-T. And now say the three leverages, only by pointing.
 > 9 C: "C / EBIT / EBT → three leverages?" · H: 10 s
 
 N076 · First by second, operating. Second by third, financial. First by third, combined.
