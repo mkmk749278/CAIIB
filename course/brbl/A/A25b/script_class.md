@@ -14,7 +14,7 @@
 N001 · The owner of Simha Finance is called Narasimha, so the lion explains itself. He is sitting in our kitchen, and he has brought his own coffee powder. Two ways, he says. You lend to me, or you lend with me.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · That is a good way to split today's class. First, what may a bank give to a finance company, and what never? Second, co-lending, where the two give one loan together. The second part is new, and in December it was asked several times.
+N002 · So today's class has three parts. First, what may a bank give to a finance company, and what never? Second, co-lending, where the two give one loan together. That's new, and in December it was asked several times. And third, what such loans do for our priority sector target.
 > 1 C: "1. BANK FINANCE TO NBFCs · 2. CO-LENDING (new rules from 1 January 2026) · 3. PRIORITY SECTOR targets"
 
 
@@ -47,7 +47,7 @@ N010 · The bills from selling trucks.
 N011 · And how much to one single company? At most twenty per cent of our Tier one capital. And for a group of them, twenty-five.
 > 2 C: "Bank's exposure: ONE NBFC ≤ 20% of TIER 1 · GROUP of NBFCs ≤ 25%"
 
-N012 · But Narasimha lends against gold. There it is much less. Seven and a half per cent of our capital funds. If the price of gold falls, everything he has falls with it.
+N012 · But Narasimha lends against gold. There it is much less, seven and a half per cent. And notice, it's counted from something else, from all our capital funds, not only from Tier one. If the price of gold falls, everything he has falls with it.
 > 2 C: "GOLD LOAN NBFC (gold loans ≥ 50% of its financial assets): ≤ 7.5% of CAPITAL FUNDS"
 
 N013 · It may go up to twelve and a half per cent, if the extra five per cent goes into infrastructure like roads and power.
@@ -77,7 +77,7 @@ N019 · New rules hold since the first of January twenty twenty-six. For all kin
 N020 · Who may join? Commercial banks, the big development institutions, and finance companies, housing companies too. Who may not? Small finance banks, local area banks, and the rural banks.
 > 3 C: "✓ COMMERCIAL BANKS, AIFIs, NBFCs (with HFCs) · ✗ SFB, LAB, RRB"
 
-N021 · And now five numbers. The first you know from the start, ten rupees of every hundred. Each of the two keeps at least ten per cent of each loan in its own books. Each one. So nobody can hand out bad loans and push them over to the other.
+N021 · And now five numbers. The first is ten rupees of every hundred. Each of the two keeps at least ten per cent of each loan in its own books. Each one. So nobody can hand out bad loans and push them over to the other.
 > 3 C: "1. EACH lender keeps at least 10% of EACH loan"
 
 N022 · The second. After the money is paid out, both must have their part in the books within fifteen days. If not, the whole loan stays with the one who gave it.
@@ -125,22 +125,22 @@ N034 · The rural bank.
 N035 · Anasuya hasn't said anything for a while. She's thinking of a sheet that comes from the RBI each year. How much of our lending went to the priority sector? And with Narasimha's farmers, the sheet would look better.
 > 4 S: a sheet with one red number
 
-N036 · Eight fields count. Farms, small firms, and exports. Education, and housing. Then social infrastructure, renewable energy, and the others.
+N036 · Eight fields count. Farms, small firms, and exports. Education, and housing. Then social infrastructure, renewable energy. And the eighth is simply called Others.
 > 4 C: "PRIORITY SECTOR, 8 categories: agriculture · MSME · export credit · education · housing · social infrastructure · renewable energy · others"
 
-N037 · A bank like ours must lend forty per cent there. Of what? Of its adjusted net bank credit, roughly all its loans of last year, or of the exposures off the balance sheet, whichever is higher.
+N037 · A bank like ours must lend forty per cent there. Of what? Of its adjusted net bank credit, that's roughly all its loans of last year. Or of its off-balance-sheet exposures, if they are higher.
 > 4 C: "DOMESTIC BANK: 40% of ANBC (adjusted net bank credit) or CEOBE, whichever is HIGHER"
 
-N038 · And inside the forty there are smaller targets. Farming, eighteen, and ten of these for small and marginal farmers. The micro firms, seven and a half. And the weaker sections, twelve.
+N038 · And inside the forty there are smaller targets. Slowly, one by one. Farming, eighteen per cent. Ten of these eighteen must go to small and marginal farmers. Micro firms, seven and a half per cent. And weaker sections, twelve.
 > 4 C: "AGRICULTURE 18% (small, marginal farmers 10% · non-corporate farmers 14%) · MICRO enterprises 7.5% · WEAKER SECTIONS 12%"
 
-N039 · For rural banks it is much more, seventy-five. And there the weaker sections get fifteen.
+N039 · That was us. Now the rural banks, the R-R-Bs. For them it is much more, seventy-five per cent. And there the weaker sections get fifteen.
 > 4 C: "RRB: 75% · weaker sections 15%"
 
-N040 · And sixty for two others, small finance banks and urban cooperative banks. The foreign bank with only a few branches has forty, like us, but it may do most of it with exports.
+N040 · Small finance banks and urban cooperative banks must reach sixty per cent. And a foreign bank with fewer than twenty branches has forty, like us, but it may do most of it with exports.
 > 4 C: "SFB: 60% (before 75%) · UCB: 60% · foreign bank below 20 branches: 40% (up to 32% export credit)"
 
-N041 · Our loans count as five thousand crore. How much must go to the priority sector, and how much of that to farming?
+N041 · Our loans count as five thousand crore. How much must go to the priority sector, and how much of the five thousand to farming?
 > 4 C: "ANBC ₹5,000 crore → priority sector? · agriculture?" · H: 14 s
 
 N042 · Two thousand crore. And nine hundred to farming.

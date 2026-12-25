@@ -24,7 +24,7 @@ N003 · Green bonds and green finance were asked more than fifty times. The ques
 
 ## Three boxes, one in the other
 
-N004 · First three words that people mix up. The largest box is sustainable. Everything that's good for people, nature and honest management goes in there. A hospital, too.
+N004 · First three words that people mix up. The largest box is sustainable. Everything that's good for people, nature and honest management goes in there. In short, E-S-G. Environmental, social, governance. A hospital belongs there, too.
 > 2 C: "SUSTAINABLE FINANCE = largest box: ESG = ENVIRONMENTAL · SOCIAL · GOVERNANCE"
 
 N005 · In it is a smaller one, green. Only nature. Clean water, forests, clean power. And in that one there's the smallest, climate. Only things against the warming, or for living with it.
@@ -36,13 +36,13 @@ N006 · A school for girls. A plant that cleans dirty water. Yazhini's solar dry
 N007 · The school's in the large one, sustainable. The water's in the green one. The dryer's in the climate one.
 > 2 C: "SUSTAINABLE · GREEN · CLIMATE"
 
-N008 · And which one of these isn't an aim of green finance? Clean energy. Less waste. Or, not caring about the effect on nature?
+N008 · And one easy mark from an old paper. Which of these isn't an aim of green finance? Clean energy. Less waste. Or ignoring what a project does to nature?
 > 2 C: "NOT an aim: clean energy / less waste / IGNORING environmental impact ?" · H: 4 s
 
-N009 · Not caring.
+N009 · Ignoring it.
 > 2 C: "✗ IGNORING the environment"
 
-N010 · Who pays for it, by the way? Banks, States and funds. And foundations. If a foundation from abroad helps Yazhini, how does it usually do that? By a loan? By shares? Or by a grant for one project?
+N010 · Who pays for it, by the way? Banks, governments and funds. And foundations. If a foundation from abroad helps Yazhini, how does it usually do that? By a loan? By shares? Or by a grant for one project?
 > 2 C: "FOUNDATIONS and NGOs pay by: loan / guarantee / equity / PROJECT-SPECIFIC GRANT ?" · H: 6 s
 
 N011 · A grant for one project. Nobody has to pay it back, but it's only for this one thing.
@@ -75,10 +75,10 @@ N018 · The private person.
 
 ## The colourful relatives
 
-N019 · Now to the other sheets. Blue is for water, the sea and the rivers. Yellow's for the sun. In India, SEBI has given that one its own name.
+N019 · Now to the other sheets. Blue is for water, the sea and the rivers. Yellow's for solar power, and in India SEBI's rules name the yellow bond as a kind of its own.
 > 4 C: "BLUE bond: WATER, sea · YELLOW bond: SOLAR"
 
-N020 · And there's one for the dirty ones who want to get better. A steel works can't become green overnight. But it can burn less coal. For the way there, there's a transition bond.
+N020 · And there's one for smoky industries that want to get cleaner step by step. A steel works can't become green overnight. But it can burn less coal. For the way there, there's a transition bond.
 > 4 C: "TRANSITION bond: dirty industry on its WAY to less smoke ( steel, cement )"
 
 N021 · The red sheet's for people. Homes for the poor, clinics, schools. A social bond. Is that a kind of green bond?
@@ -87,16 +87,16 @@ N021 · The red sheet's for people. Homes for the poor, clinics, schools. A soci
 N022 · No. That's one of the most frequent traps.
 > 4 C: "✗ SOCIAL is not GREEN"
 
-N023 · And if somebody mixes, half the money for schools, half for solar roofs?
-> 4 C: "half schools, half solar roofs = ? BOND" · H: 5 s
+N023 · And if somebody mixes, half the money for schools, half for solar roofs? That one's called a sustainability bond. So what must be in it, green projects, social projects, or both?
+> 4 C: "half schools, half solar roofs = SUSTAINABILITY BOND → green / social / BOTH ?" · H: 5 s
 
-N024 · Sustainability bond.
+N024 · Both.
 > 4 C: "SUSTAINABILITY BOND = green + social"
 
 N025 · Now the white sheet, Kabir's. You can do what you like with the money. But you make a promise. In four years our factory makes thirty percent less smoke. If we don't manage it, we pay more interest.
 > 4 C: "SUSTAINABILITY-LINKED bond: money for ANYTHING · a TARGET is promised · missed → interest goes UP"
 
-N026 · Mixed is called sustainability. With a promise, it's called sustainability-linked. Which of the two may pay wages with it?
+N026 · That one's called a sustainability-linked bond. So the mixed one's a sustainability bond, and the one with the promise is sustainability-linked. Which of the two may pay wages with it?
 > 4 C: "may pay WAGES with it: sustainability bond / sustainability-LINKED bond ?" · H: 6 s
 
 N027 · The linked one. There it's not the money that's tied, it's the promise.
@@ -111,16 +111,16 @@ N029 · Blue, social, linked.
 
 ## Who's got to pay if it goes wrong?
 
-N030 · Within the green ones there are four kinds. The question's always, where does the money come from with which you're paid back? In the ordinary kind, from the whole firm. If the solar plant fails, the firm pays all the same.
+N030 · Within the green ones there are four kinds. And the question's always the same, where does the money come from that pays you back? The first is the standard green bond. There the whole firm pays you back. If the solar plant fails, the firm pays all the same.
 > 5 C: "1 STANDARD green bond: the WHOLE ISSUER pays back ( full recourse )"
 
-N031 · In the second it comes from fees. A city sells a paper for its metro, and pays it back from the tickets.
+N031 · The second is the green revenue bond. It's paid back from fees. A city sells a bond for its metro, and pays it back from the tickets.
 > 5 C: "2 GREEN REVENUE bond: paid from FEES, tickets, taxes"
 
-N032 · In the third from one single project. A solar park, and if the sun doesn't shine, you've got bad luck.
+N032 · The third is the green project bond. It hangs on one single project. A solar park, and if the sun doesn't shine, you've got bad luck.
 > 5 C: "3 GREEN PROJECT bond: paid from ONE project's income, its risk is yours"
 
-N033 · In the fourth there's a pledge behind it. The panels, the loans for electric cars. Now the exam's question. A bond's backed by the assets and the income of a solar farm. What's it called?
+N033 · The fourth is the asset-backed one. Behind it stand certain things and what they earn, solar panels, or loans for electric cars. Now the exam's question. A bond's backed by the assets and the income of a solar farm. Which of the four is it?
 > 5 C: "4 SECURED / ASSET-BACKED green bond · backed by a SOLAR FARM'S assets = ?" · H: 6 s
 
 N034 · Asset-backed. That came three times.
@@ -132,13 +132,13 @@ N034 · Asset-backed. That came three times.
 N035 · Somebody had to begin. The European Investment Bank, in two thousand seven. A year later came the World Bank, and for the first time the word green was on the paper.
 > 6 C: "FIRSTS: 2007 EUROPEAN INVESTMENT BANK · 2008 WORLD BANK, first with the label GREEN"
 
-N036 · And in India? A private bank, in February twenty fifteen, with a thousand crore, for sun and wind. Which bank was it?
-> 6 C: "INDIA: February 2015, ₹1,000 crore = ? BANK" · H: 4 s
+N036 · And in India? The first was Yes Bank, in February twenty fifteen, with a thousand crore, for sun and wind.
+> 6 C: "INDIA'S FIRST: YES BANK, February 2015, ₹1,000 crore, sun and wind"
 
-N037 · Yes Bank. The first city was Ghaziabad, in twenty twenty-one. And the State itself only in the beginning of twenty twenty-three, with sixteen thousand crore.
+N037 · The first city was Ghaziabad, in twenty twenty-one. And the Central Government itself came only at the beginning of twenty twenty-three, with sixteen thousand crore.
 > 6 C: "YES BANK 2015 · GHAZIABAD 2021, ₹150 crore · GOVERNMENT OF INDIA January and February 2023, ₹16,000 crore"
 
-N038 · Bank, city, State. Which year for each?
+N038 · Bank, city, Central Government. Which year for each?
 > 6 C: "bank = ? · city = ? · State = ?" · H: 7 s
 
 N039 · Fifteen, twenty-one, twenty-three.
@@ -153,10 +153,10 @@ N040 · Yazhini's quite cheeky. Can I get the money in London, too? You can. The
 N041 · You. You need more rupees for each dollar.
 > 7 C: "the INDIAN ISSUER"
 
-N042 · And if you sell a paper in London, but it says rupees on it? Then the buyer from London bears it. Such papers have a spicy name.
-> 7 C: "RUPEE bond sold ABROAD = ? BOND" · H: 4 s
+N042 · And if you sell a paper in London, but it says rupees on it? Then the buyer from London bears it. Such a paper is called a Masala bond. And if the money's for something green, what do you call it then?
+> 7 C: "RUPEE bond sold ABROAD = MASALA BOND · for something GREEN = ?" · H: 4 s
 
-N043 · Masala bond. And if the money's for something green, it's a green Masala bond.
+N043 · A green Masala bond.
 > 7 C: "GREEN MASALA BOND: rupee-denominated · issued OUTSIDE India · green use · pioneered by IFC"
 
 N044 · Take it with numbers. A firm sells Masala bonds for a thousand crore rupees. When it has to pay back, the rupee has fallen by fifteen percent. How many rupees does it pay back?
@@ -171,7 +171,7 @@ N046 · So in the exam it says, bonds for renewable energy in which the investor
 N047 · Green Masala bonds.
 > 7 C: "GREEN MASALA BONDS"
 
-N048 · And one name came only in full. The company of the State that puts out tenders for solar power. S-E-C-I. The S isn't for securities.
+N048 · And one short form was asked in full. S-E-C-I, the government company that puts out tenders for solar power. What do you think the S stands for? It isn't securities.
 > 7 C: "SECI = ? ENERGY CORPORATION OF INDIA" · H: 5 s
 
 N049 · Solar. Solar Energy Corporation of India.
@@ -192,7 +192,7 @@ N052 · The one who sells it. He pays less. The buyer gets a little less, and a 
 N053 · And there's something that doesn't stand in any account. The firm shows that it means it. New buyers come who only want such papers.
 > 8 C: "+ REPUTATION: shows real commitment · + new ESG investors · + long-term money"
 
-N054 · And the leaf costs something. Somebody has to check, somebody has to give a stamp, every year somebody has to report. That's the disadvantage that they ask for.
+N054 · And the green label costs money. Somebody has to check, somebody has to give a stamp, every year somebody has to report. That's the disadvantage that they ask for.
 > 8 C: "COSTS: labelling, certification, verification, monitoring, reporting"
 
 N055 · Now Yazhini's question. Should she sell green bonds for ten crore? The inspector alone can cost up to a hundred thousand dollars. And large buyers want issues of a hundred million dollars and more. What do you advise her?
@@ -280,9 +280,9 @@ N079 · A private person.
 ## The white sheet
 
 N080 · Kabir puts the white sheet back. We need the money for dryers anyway, he says. Before you go: the three boxes, the colours, and who bears what in London.
-> 11 C: "3 BOXES · COLOURS · MASALA → who bears? · LEAF: + and −" · H: 22 s
+> 11 C: "3 BOXES · COLOURS · MASALA → who bears? · LEAF: + and −" · H: 14 s
 
-N081 · Sustainable, green, climate. Water, sun, people, and the promise. In London the buyer bears it. And the leaf brings trust and costs money.
+N081 · Sustainable, green, climate. Water, sun, people, and the promise. In London the buyer bears it. And the green label brings trust, and costs money.
 > 11 M: "BOXES: sustainable ( ESG ) > green > climate | GREEN BOND: ring-fenced · 4 kinds: standard, revenue, project, ASSET-BACKED | RELATIVES: blue water, yellow sun, transition · SOCIAL is not green · sustainability = both · LINKED = free use + target | FIRSTS: EIB 2007, World Bank 2008, YES BANK 2015, Ghaziabad 2021, India 2023 | MASALA: rupee, abroad, investor bears currency · SECI = SOLAR | LEAF: greenium, reputation v. cost of checks · foundations = GRANT"
 
 N082 · If you had five hundred crore, for which colour would you borrow?

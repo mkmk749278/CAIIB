@@ -162,7 +162,7 @@ N045 · Now a firm next door. Margin four per cent, turnover one and a half, and
 N046 · No. Less than a third of the money is its own, the rest is debt. Akash writes that down twice.
 > 5 C: "High EQUITY MULTIPLIER = return built on DEBT"
 
-N047 · There's a long version too, with five parts. It takes only the margin apart further. What does the State leave? What does the bank leave? And what does the business itself bring?
+N047 · There's a long version too, with five parts. It takes only the margin apart further. What's left after tax? What's left after interest? And what does the business itself bring?
 > 5 C: "5-STEP: TAX BURDEN ( net profit ÷ profit before tax ) × INTEREST BURDEN ( profit before tax ÷ EBIT ) × EBIT MARGIN × turnover × multiplier"
 
 N048 · An example. Multiply the three together: after tax, three quarters are left; after interest, eight tenths; and the operating margin is ten per cent. What net margin does that make?

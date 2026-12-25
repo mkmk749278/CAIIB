@@ -1,6 +1,6 @@
 # C20 · "Three Hundred People in One Line" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9/8.5; r2 Gemini 1 9/9/9.5/9.5 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9.5 / 9.5 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 9 / 9 / 9.5 / 9.5 · Gemini 3 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: C6.5, C6.6, C6.7 — Financial reporting of business combinations; deal financing; cross-border acquisitions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`. Banks MAY fund an acquisition since 2026 (C_status.md); Malnad is below the ₹500 crore line.
@@ -81,10 +81,10 @@ N020 · Then there's the bill from the advisers. Two crore. Does that belong to 
 N021 · No. It goes into the profit and loss at once, as an expense. Three papers wanted that, each with fifteen crore of costs.
 > 3 C: "EXPENSED at once in PROFIT AND LOSS"
 
-N022 · And if in half a year it turns out that the land was worth more on that day? Narahari may correct it. For how long?
-> 3 C: "MEASUREMENT PERIOD: provisional values may be corrected for up to ? months" · H: 5 s
+N022 · And if in half a year it turns out that the land was worth more on that day? Narahari may correct it, for up to twelve months.
+> 3 C: "MEASUREMENT PERIOD: provisional values may be corrected for up to 12 MONTHS"
 
-N023 · Twelve months. But only what was already so on that day. If the market falls later, that's simply a loss.
+N023 · But only what was already so on that day. If the market falls later, that's simply a loss.
 > 3 C: "12 MONTHS, facts of the acquisition date only"
 
 
@@ -105,7 +105,7 @@ N027 · One may also put in the outsiders at what their shares are worth in the 
 N028 · Nine. Both are allowed.
 > 4 B: "FULL GOODWILL = ₹9 crore · partial = ₹8 crore"
 
-N029 · And the other way round. A firm is worth five hundred, and somebody gets it for four hundred thirty. What's come about?
+N029 · And the other way round. A firm is worth five hundred, and somebody gets it for four hundred thirty. What do we call that?
 > 4 C: "Fair value 500 · paid 430 → ?" · H: 7 s
 
 N030 · Seventy crore too little paid. A bargain purchase, negative goodwill. First check everything once more, whether one's made a mistake. And then, does it go into the profit?
@@ -114,10 +114,10 @@ N030 · Seventy crore too little paid. A bargain purchase, negative goodwill. Fi
 N031 · In India, no. It goes past the profit, into the capital reserve. By the international rule it'd go into the profit, that's the trap.
 > 4 C: "Ind AS 103: other comprehensive income → CAPITAL RESERVE · IFRS 3: profit and loss"
 
-N032 · And the valuer has rules of her own, the International Valuation Standards. The newest edition has been in force since January of which year?
-> 4 C: "INTERNATIONAL VALUATION STANDARDS, latest edition in force from 31 January ?" · H: 5 s
+N032 · And the valuer has rules of her own, the International Valuation Standards. The newest edition has been in force since January twenty twenty-five.
+> 4 C: "INTERNATIONAL VALUATION STANDARDS, latest edition in force from 31 January 2025"
 
-N033 · Twenty twenty-five. Since April twenty twenty-six they also count for valuations in insolvency.
+N033 · Since April twenty twenty-six they also count for valuations in insolvency.
 > 4 C: "IVS 2025: 7 general + 8 asset standards · insolvency valuations from 1 April 2026"
 
 
@@ -144,11 +144,8 @@ N039 · What about a paper that turns into a share some day? It's either compuls
 N040 · Only the one that must. The one that may is a loan from abroad.
 > 5 C: "COMPULSORILY convertible = FDI equity · OPTIONALLY convertible = debt ( ECB rules )"
 
-N041 · And one with a funny name. At an auction, the seller's bank puts a ready loan beside the offer, for any buyer. What kind of financing is that?
-> 5 C: "Loan package prepared by the SELLER'S BANK for any bidder = ?" · H: 5 s
-
-N042 · Stapled financing. Must the buyer take it?
-> 5 C: "STAPLED FINANCING → compulsory for the buyer?" · H: 4 s
+N041 · And one with a funny name. At an auction, the seller's bank puts a ready loan beside the offer, for any buyer. That's called stapled financing. Must the buyer take it?
+> 5 C: "Loan package prepared by the SELLER'S BANK for any bidder = STAPLED FINANCING → compulsory for the buyer?" · H: 4 s
 
 N043 · No.
 > 5 C: "✗ optional"
@@ -189,10 +186,10 @@ N053 · One hundred.
 N054 · And for a giant with a net worth without end there's one more fence. More than one billion dollars in a year, then ask the RBI after all.
 > 6 C: "> USD 1 BILLION in a year → prior RBI approval, even within 400%"
 
-N055 · And for that there are dates. A Unique Identification Number for the investment, before the first rupee goes. Proof within six months. Money that's due comes home in ninety days. And each year there's a report, the Annual Performance Report. By which day?
-> 6 C: "UIN before remitting · share certificate 6 months · dues home 90 days · sale reported 30 days · yearly REPORT by ?" · H: 6 s
+N055 · And for that there are dates. A Unique Identification Number for the investment, before the first rupee goes. Proof within six months. Money that's due comes home in ninety days. And each year there's a report, the Annual Performance Report, by the thirty-first of December.
+> 6 C: "UIN before remitting · share certificate 6 months · dues home 90 days · sale reported 30 days · yearly REPORT by 31 DECEMBER"
 
-N056 · The thirty-first of December. Akash writes it in his calendar at once.
+N056 · Akash writes it in his calendar at once.
 > 6 C: "ANNUAL PERFORMANCE REPORT by 31 DECEMBER"
 
 N057 · May he help this time? For a purchase abroad, an Indian bank may lend in foreign currency, within its limits. And a loan from foreigners, the E-C-B, has to run for how many years on average, at least?
@@ -246,7 +243,7 @@ N071 · An expense, at once.
 N072 · Question five. Cletus asks a bank for a loan for this purchase. The chain has made a profit three years in a row. How much may the banks give at most, on four hundred forty?
 > 7 C: "5. 440 × 75% = ?" · H: 9 s
 
-N073 · Three hundred thirty crore. The net worth's over five hundred, so it's allowed.
+N073 · Seventy-five per cent, so three hundred thirty crore. The net worth's over five hundred, so it's allowed.
 > 7 B: "₹330 crore"
 
 

@@ -104,13 +104,13 @@ N027 · And what happens after ten years? Each head has a small kingdom. They do
 N028 · The other one is divisional. Home loans are a small house of their own, with their own people for everything, and they answer for their own profit. It grows easily, you just add another house. But you pay many things twice, and each house thinks only of itself.
 > 4 C: "DIVISIONAL structure: self-contained divisions = PROFIT CENTRES · easy to expand, clear accountability · duplication, division before enterprise · GEOGRAPHIC = the same by region"
 
-N029 · And then a bank wants both. The deep knowledge of the trades, and the speed of a project. So it lays one over the other. Deepa from IT works for a new app. In IT she has her old boss. And for the app she has a second one.
+N029 · And then a bank wants both. The deep knowledge of the trades, and the speed of a project. So it lays one over the other, and that is called a matrix structure. Deepa from IT works for a new app. In IT she has her old boss. And for the app she has a second one.
 > 4 C: "MATRIX structure: project (horizontal) laid over function (vertical) → TWO bosses"
 
 N030 · You keep the people that you have, and you can use them for many projects at the same time. Everybody talks across. That is the good side of it, and it is asked.
 > 4 C: "Matrix, benefit: several projects with existing resources, used flexibly · information flows across, coordination"
 
-N031 · But on Friday both of them want something from Deepa. Which one comes first? That is the price. Unity of command is gone, and if nobody has settled it, they pull her in two directions.
+N031 · But on Friday both of them want something from Deepa. Which one comes first? That is the price. One person, two bosses. And if nobody has settled who goes first, they pull her in two directions.
 > 4 C: "Matrix, price: dual reporting, confusion, conflict · violates unity of command"
 
 N032 · A person reports to the head of IT for the quality of his work, and to the director of a big project for the result. Which structure is that? And which old principle does it break?
@@ -119,13 +119,13 @@ N032 · A person reports to the head of IT for the quality of his work, and to t
 N033 · A matrix. And it breaks unity of command.
 > 4 C: "Matrix · unity of command"
 
-N034 · In the newest houses you hardly see any boxes. Teams form, do something together, and form again. That is called a network of teams. Or the firm has no big building at all. People sit in ten towns, and much of the work is done by others outside. This is virtual, or boundaryless.
+N034 · In the newest firms you hardly see any boxes. Teams form, do something together, and form again. That is called a network of teams. Or the firm has no big building at all. People sit in ten towns, and much of the work is done by others outside. This is virtual, or boundaryless.
 > 4 C: "TEAM-BASED / NETWORK of teams: flexible, across departments · VIRTUAL / BOUNDARYLESS: linked by technology, outsourced work, hardly any fixed base"
 
 
 ## Stiff or soft
 
-N035 · And now a question on which people have worked very long. Is a strict house better, or a loose one? Two men from Britain, Burns and Stalker, went into twenty firms in England and Scotland and looked.
+N035 · And now a question on which people have worked very long. Is a strict firm better, or a loose one? Two men from Britain, Burns and Stalker, went into twenty firms in England and Scotland and looked.
 > 5 C: "BURNS and STALKER: 20 English and Scottish firms · structure and the speed of change"
 
 N036 · They found two kinds. In one, everything is fixed. Your task is written down, orders come from above, and there is a form for everything. They called this mechanistic, like a machine. And it works very well as long as the world outside stays quiet.
@@ -197,7 +197,7 @@ N056 · The one on the first ring. He is nearer to the centre.
 
 ## The book beside the sheet
 
-N057 · A box on the wall says, Loan Officer. But what may he do? Up to which amount? What does he do with a complaint? For that you need the book beside it, the organisation manual.
+N057 · A box on the wall says, Loan Officer. But what may he do? Up to which amount? What does he do with a complaint? For that you need the written book beside it, the manual.
 > 7 C: "ORGANISATION MANUAL: written job descriptions, duties, authority limits, procedures, policies · completes the chart"
 
 N058 · So the sheet shows who, and the book says what and how. In a big firm it saves a thousand questions, above all for somebody who joined yesterday.

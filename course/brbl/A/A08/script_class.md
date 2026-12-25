@@ -1,6 +1,6 @@
 # A08 · "Who Watches the Table? RBI's Control over Management, and Corporate Governance" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9/9; r2 Gemini 1 8.5/8.5/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · fresh listener r2 8.5 / 8.5 / 9 / 9, fixes applied
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8.5 / 8.5 / 9 / 9 · Gemini 3 r3: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A2.9 to A2.11 — Control over management; corporate governance; directors under the Companies Act.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Pinakini Commercial Bank, Nellore (Jayaram, Bhavani).
@@ -203,7 +203,7 @@ N057 · The second is the risk management committee. It asks, what can hurt us? 
 N058 · And the third is the nomination and remuneration committee. It looks for people, and says what they earn. Only non-executive directors again. The chairman of the bank may sit there, but he may not lead it.
 > 7 C: "NOMINATION AND REMUNERATION (NRC): only NON-EXECUTIVE directors · Chair of the Board may not chair it"
 
-N059 · This one also checks whether a new director is fit and proper, honest, able, and without debts. If the shareholders have elected him, he signs a promise to the bank. It is called a deed of covenant.
+N059 · This one also checks whether a new director is fit and proper. Honest, able, and with no loan in default. If the shareholders have elected him, he signs a promise to the bank. It is called a deed of covenant.
 > 7 C: "FIT AND PROPER check by the NRC · elected directors sign a DEED OF COVENANT"
 
 N060 · In which one of the three may the chairman of the Board not sit at all? And which one must meet every quarter?
