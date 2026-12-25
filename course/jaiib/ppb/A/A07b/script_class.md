@@ -1,6 +1,6 @@
 # A07b · "Interest on Deposits, and When the Money Goes Back" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 LOCKED (25 Dec 2026)** · 0 of 0 past questions (with A07) · last two fresh listeners 9/8/9/9 and 8/8/9/8 (clarity, flow, exam, keep watching)
+- Status: **c2 LOCKED (25 Dec 2026)** · 36 of 36 past questions (one list with A07) · last two fresh listeners 9/8/9/9 and 8/8/9/8 (clarity, flow, exam, keep watching)
 - Syllabus: A5.2 (interest on savings and term deposits, premature withdrawal, extra interest, TDS), A5.3 (brokerage), A5.7 (unauthorised debits, service charges, claims of deceased and missing customers).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Subbarao (again), Kumaraswamy (petrol pump), Fathima (nurse), Shanta (her father has died). Case: Palar Commercial Bank, Vellore: Ilango, Sundaram, Mala, Kannan.

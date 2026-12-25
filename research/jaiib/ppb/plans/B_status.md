@@ -17,7 +17,8 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B09c The six mortgages | | | B09d Registering the charge: CERSAI, RoC (split in four, 25 Dec) | |
 | B10 When a loan becomes an NPA | | | B10b Classes, income, gross and net (split 25 Dec) | |
 | B11 Provisions: rates and sums | | | B11b Cover, faster provisions, PCR, write-off (split 25 Dec; CRILC, automated system, CRR/SLR recall 0650-0653 2085-2087 go to B12) | |
-| B12 Early signs, restructuring, wilful defaulters | 1-3 | | B12b DRT, SARFAESI, ARCs | 4-7 of B12 |
+| B12 Early signs, CRILC, wilful defaulters, PCA | | | B12b Restructuring, sale, ARCs | |
+| B12c DRT and SARFAESI (split in three, 25 Dec) | | | | |
 | B15 The surety: rights and discharge | 1-4 | | B15b Bank guarantees and deferred payment | 5-8 of B15 |
 | B21 Farm loans and KCC | 1-4 | | B21b Crop insurance and the other farm schemes | 5-7 of B21 |
 | B22 NBFCs: kinds and rules | 1-4 | | B22b MFIs and co-lending | 5-8 of B22 |
