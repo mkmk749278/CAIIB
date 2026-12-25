@@ -1,6 +1,6 @@
 # C04c · "A Bag Full of Bus Fares" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of C04 (bulk note acceptor, recycler, PoS, cash at a shop, merchant charges)
+- Status: **c2 LOCKED (25 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C3.1, C3.2 (cash deposit machines, point of sale, MDR).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Murugesh (bus driver), Savitri (sweet shop). Case: Betwa Commercial Bank, Ganj Basoda: Ujjwala, Mukesh, Heena.
@@ -18,7 +18,7 @@ N002 · There are eleven people before him in the queue. He asks if a machine co
 
 > 1 C: "Homework: a bag of mixed notes → which machine takes them?"
 
-N003 · One can, for the notes. The coins he must still bring to Keerthana.
+N003 · One can, for the notes. The coins he must still bring to Keerthana at the counter.
 
 > 1 C: "Notes: machine · coins: counter"
 
@@ -32,7 +32,7 @@ N005 · It is a Bulk Note Acceptor, a B-N-A. You put a whole bunch of notes into
 
 > 1 C: "Accepts a bunch of MIXED notes"
 
-N006 · It counts them, sorts them, and looks if one is false.
+N006 · It counts them, sorts them, and checks if any note is false.
 
 > 1 C: "COUNTS · SORTS · checks if genuine"
 
@@ -160,7 +160,7 @@ N036 · Twenty rupees.
 
 > 1 C: "1 % = Rs 20"
 
-N037 · A tourist wants cash from the shop with his credit card. May he have it?
+N037 · A tourist wants cash from the shop with his credit card. Is that allowed?
 
 > 1 C: "Cash at PoS with a credit card?" · H: 4 s
 
@@ -194,7 +194,7 @@ N044 · Above it, at most point nine per cent, and never more than one thousand.
 
 > 1 C: "Others: up to 0.90 %, max Rs 1,000 per sale"
 
-N045 · If the customer scans a Q-R code, it is a little less in both cases.
+N045 · If the customer scans a Q-R code and pays with the debit card, the ceiling is a little lower in both cases.
 
 > 1 C: "With QR: 0.30 % · 0.80 %"
 
@@ -246,7 +246,7 @@ N056 · Three hundred rupees.
 
 ## Ganj Basoda, Betwa Commercial Bank
 
-N057 · In a town with much wheat and one crossing, Ujjwala of Betwa Commercial Bank sells machines of all kinds. Help her.
+N057 · In a wheat town by a railway crossing, Ujjwala of Betwa Commercial Bank looks after cash machines and card terminals. Help her.
 
 > 1 C: "Case: Betwa Commercial Bank, Ganj Basoda · Ujjwala"
 

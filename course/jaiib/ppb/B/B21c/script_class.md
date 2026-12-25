@@ -1,6 +1,6 @@
 # B21c · "Hail in the Next Village" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Third part of B21 (crop insurance, micro irrigation, support prices)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B16.5, B16.6, B16.7 (PMFBY, irrigation, minimum support price).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shankramma (lost her chilli to hail), Hanumesh. Case: Chandrabhaga Commercial Bank, Achalpur: Rupali, Mr Ingle, Yunus, Kamala.
@@ -36,7 +36,7 @@ N006 · Those that are sown in winter are rabi crops. One and a half per cent.
 
 > 1 C: "RABI food crops and oilseeds: max 1.5 %"
 
-N007 · And for crops that are grown only for the market, like cotton, or for fruit and vegetables of one year, it is five.
+N007 · And for commercial crops, grown for the market like cotton, and for annual fruit and vegetables, it is five per cent.
 
 > 1 C: "Annual COMMERCIAL and HORTICULTURAL crops: max 5 %"
 
@@ -44,7 +44,7 @@ N008 · What does the insurance really cost? Often ten per cent or more. The res
 
 > 1 C: "Rest of the premium: CENTRE and STATE 50 : 50"
 
-N009 · In the North East and in the Himalayan States the Centre pays nine parts of ten.
+N009 · In the North East and in the Himalayan States the Centre pays ninety per cent.
 
 > 1 C: "North Eastern and Himalayan States: 90 : 10"
 
@@ -108,7 +108,7 @@ N023 · Second, the crop stands, and it dries up, or it drowns, or insects eat i
 
 > 1 C: "2. STANDING CROP: drought, flood, PESTS, disease"
 
-N024 · Third, the ice on this plate. Something that hits only a few fields. Hail, a landslide, water that stays, lightning.
+N024 · Third, the ice on this plate. A local calamity that hits only a few fields. Hail, a landslide, waterlogging, lightning.
 
 > 1 C: "3. LOCALISED calamities: hail, landslide, inundation, cloudburst, lightning, natural fire"
 
@@ -132,7 +132,7 @@ N029 · War.
 
 > 1 C: "War"
 
-N030 · And how long must she wait for her money? If it comes too late, twelve per cent is added automatically, since the monsoon of twenty twenty-four.
+N030 · And if her claim is paid too late? Then twelve per cent penalty interest is added automatically, since the monsoon of twenty twenty-four.
 
 > 1 C: "Delayed claim: automatic PENALTY of 12 % (since Kharif 2024)"
 
@@ -150,7 +150,7 @@ N033 · The Government helps with that too. The scheme has a nice name, Per Drop
 
 > 1 C: "PER DROP MORE CROP (PDMC)"
 
-N034 · A small or marginal farmer gets fifty-five per cent of the cost. Others get forty-five.
+N034 · A small or marginal farmer gets fifty-five per cent of the cost as a subsidy. Other farmers get forty-five.
 
 > 1 C: "Subsidy: SMALL and MARGINAL farmers 55 % · others 45 % of the unit cost"
 
