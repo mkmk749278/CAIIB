@@ -159,22 +159,16 @@ N045 · Neither. He only gets money.
 
 ## Two yearly papers
 
-N046 · Now to the numbers that are asked. Each year two papers have to go to the Registrar. The first says, what have we got, and can we pay? For this they have how many months after the year's end?
-> 5 C: "1. STATEMENT OF ACCOUNT and SOLVENCY: made within ? months of the year's end" · H: 4 s
-
-N047 · Six.
+N046 · Now to the numbers that are asked. Each year two papers have to go to the Registrar. The first says, what have we got, and can we pay? For this they have how many months after the year's end? Six.
 > 5 C: "6 MONTHS → by 30 SEPTEMBER, Form 8"
 
-N048 · The second one says, who are we? Its time's much shorter. How many days after the year's end?
-> 5 C: "2. ANNUAL RETURN: within ? days of the year's end" · H: 4 s
-
-N049 · Sixty.
+N048 · The second one says, who are we? Its time's much shorter. How many days after the year's end? Sixty.
 > 5 C: "60 DAYS → by 30 MAY, Form 11 ( section 35 )"
 
-N050 · If the second one's late, what does each day cost?
-> 5 C: "LATE return: ₹ ? a day" · H: 4 s
+N050 · If the second one's late, what does each day cost? A hundred rupees.
+> 5 C: "₹100 a day · up to ₹1 LAKH ( LLP ), ₹50,000 ( designated partner )"
 
-N051 · A hundred rupees. Up to a lakh for the LLP, and up to fifty thousand for each designated partner.
+N051 · Up to a lakh for the LLP, and up to fifty thousand for each designated partner.
 > 5 C: "₹100 a day · up to ₹1 LAKH ( LLP ), ₹50,000 ( designated partner )"
 
 N052 · Forty days late. How much for the LLP?

@@ -27,10 +27,10 @@ N003 · Then I'll stand for the loss, says the man. Mr. Sadashiva puts his spoon
 N004 · Who promised what to whom? The man to the bank, that he'll save it from a loss. More people aren't needed. The one who promises is the indemnifier. The one who's protected is the indemnity holder.
 > 2 C: "INDEMNIFIER promises to save · INDEMNITY-HOLDER is saved from loss"
 
-N005 · So how many parties are there? This question came sixteen times without any choices.
-> 2 C: "PARTIES in an indemnity = ?" · H: 3 s
+N005 · So how many parties are there? This question came sixteen times without any choices. Two.
+> 2 C: "2 · ✗ not 3"
 
-N006 · Two. If somewhere it says three, it's wrong.
+N006 · If somewhere it says three, it's wrong.
 > 2 C: "2 · ✗ not 3"
 
 N007 · And the section? A hundred twenty-four. The one after it, a hundred twenty-five, says what the protected one may ask for.

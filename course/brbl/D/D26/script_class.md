@@ -81,10 +81,7 @@ N020 · How much capital at least?
 N021 · None at all.
 > 3 C: "none"
 
-N022 · Number two. Nilofer gets married and moves to Kerala. Kavya's alone. How long may that go on?
-> 3 C: "only ONE partner left → for how long?" · H: 4 s
-
-N023 · Six months.
+N022 · Number two. Nilofer gets married and moves to Kerala. Kavya's alone. How long may that go on? Six months.
 > 3 C: "6 MONTHS"
 
 N024 · And if she knows it, and goes on in the seventh month?
@@ -108,10 +105,10 @@ N029 · But a company may be an ordinary partner?
 N030 · Yes.
 > 3 C: "✓ any INDIVIDUAL or BODY CORPORATE"
 
-N031 · And number four. One of these two must've been in India for how many days in the year?
-> 3 C: "1 of the 2 RESIDENT: ? days in the financial year" · H: 4 s
+N031 · And number four. One of these two must've been in India for how many days in the year? A hundred twenty.
+> 3 C: "120 DAYS · ✗ old 182"
 
-N032 · A hundred twenty. In old books it says a hundred eighty-two.
+N032 · In old books it says a hundred eighty-two.
 > 3 C: "120 DAYS · ✗ old 182"
 
 N033 · Now four numbers. The least partners. The months that one may go on alone. The designated partners. And the days that one of them must be in India. How many each?
@@ -198,10 +195,7 @@ N056 · No.
 N057 · What does she get from it? If she forgets something, she only pays half the penalty.
 > 6 C: "benefit: HALF the penalty"
 
-N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings. Where do the limits for a small one stand today?
-> 6 C: "ceilings in the Act: ₹5 CRORE · ₹50 CRORE → today's limits?" · H: 4 s
-
-N059 · Twenty-five and forty lakh.
+N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings. Where do the limits for a small one stand today? Twenty-five and forty lakh.
 > 6 C: "₹25 LAKH · ₹40 LAKH"
 
 N060 · And don't confuse it with the small company. What are its two numbers, and what are the two of the small LLP?

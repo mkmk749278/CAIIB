@@ -12,7 +12,7 @@
 
 ## A bill from the bank
 
-N001 · Processing fee, two thousand rupees. Below it, three hundred sixty. Rukmini has underlined the second number twice. For what's that, she asks, if you please?
+N001 · Processing fee, two thousand rupees. Below it, three hundred sixty. Rukmini has underlined the second number twice. What's this one for, she asks.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · That's G-S-T, says Imran. Goods and Services Tax. Eighteen per cent. Then she lays a second sheet beside it. Interest on my loan, four thousand one hundred. And there's nothing below it. Did you forget it there?
@@ -36,10 +36,10 @@ N006 · Yes.
 N007 · And now the bank. Whatever is interest or discount is free of the tax. Interest on a loan, interest on a deposit. Also when two banks sell dollars to each other.
 > 2 C: "EXEMPT: INTEREST and DISCOUNT on loans, deposits · foreign exchange BETWEEN BANKS"
 
-N008 · But what the bank takes as a fee is taxed. A processing fee, a locker, a cheque book. So what's right with Rukmini's two sheets?
-> 2 C: "FEES, LOCKER RENT, CHARGES: taxable · Rukmini's fee ? interest ?" · H: 6 s
+N008 · But what the bank takes as a fee is taxed. A processing fee, a locker, a cheque book. So on which of the two must Rukmini pay the tax, on her fee or on her interest?
+> 2 C: "FEES, LOCKER RENT, CHARGES: taxable · Rukmini's fee ? interest ?" · H: 5 s
 
-N009 · Both. The tax on the fee, and none on the interest.
+N009 · On the fee. None on the interest.
 > 2 C: "FEE ✓ taxed · INTEREST ✗ exempt"
 
 N010 · And there's one kind of interest that isn't free. Where do people pay the highest interest, without noticing it?
@@ -54,7 +54,7 @@ N011 · On the credit card. That interest is taxed. This is the trap that a bank
 N012 · If two things are sold together, which rate counts? There are two cases. In the first they belong together by nature. Shivappa sells rice to Pune, with the transport and the insurance in one price. The rice is the main thing. So the rate of the rice counts for all. That's a composite supply.
 > 3 C: "COMPOSITE SUPPLY: naturally bundled → rate of the PRINCIPAL supply"
 
-N013 · In the second, somebody has only put them into one box. A Diwali box with sweets, a lamp and a perfume, for one price. That's a mixed supply. There the highest rate in the box counts for everything. A bank gives a locker, with a free umbrella thrown in at the same price. Which of the two is a hotel room with breakfast?
+N013 · In the second, somebody has only put them into one box. A Diwali box with sweets, a lamp and a perfume, for one price. That's a mixed supply. There the highest rate in the box counts for everything. And a hotel room with breakfast, which of the two is that?
 > 3 C: "MIXED SUPPLY: only one price, not natural → HIGHEST rate · hotel room with breakfast → ?" · H: 7 s
 
 N014 · Composite. Breakfast belongs to a room.
@@ -66,7 +66,7 @@ N015 · And one word about the size of the tax. The Centre may take at most twen
 
 ## Who must register
 
-N016 · Does Rukmini have to register at all? It depends on what she sells in a year. Twenty lakh is the line, ten in some small hill States. Whoever sells only goods has until forty.
+N016 · Does Rukmini have to register at all? It depends on what she sells in a year. Twenty lakh is the line, ten in some small hill States. For somebody who sells only goods, the line is forty lakh.
 > 4 C: "REGISTRATION: turnover > ₹20 LAKH · special States ₹10 LAKH · only GOODS ₹40 LAKH"
 
 N017 · Her sales are forty-eight lakh, all bags. Must she?
@@ -138,7 +138,7 @@ N036 · Imran has once entered a credit that didn't exist, eighty thousand rupee
 N037 · No. Only if it's been used as well. Then eighteen per cent a year.
 > 6 C: "✗ interest 18% only if AVAILED and UTILISED"
 
-N038 · If you've paid too much, you can ask for it back, for two years. And if the office thinks that you've paid too little, it asks. Once there were two times for that, three years for mistakes and five for fraud. For the years from twenty twenty-four on, there's one section for both, and forty-two months.
+N038 · If you've paid too much, you can ask for it back, for two years. And if the tax office thinks that you've paid too little, it sends you a demand. Once there were two time limits for that, three years for mistakes and five for fraud. For the years from twenty twenty-four on, there's one section for both, and forty-two months.
 > 6 C: "REFUND: 2 YEARS · DEMAND from 2024-25: s. 74A, 42 MONTHS · older years: 3 years, FRAUD 5"
 
 N039 · And if you don't agree? The first appeal goes to the Appellate Authority, within three months. The second to the G-S-T Appellate Tribunal, also within three months. It only opened in September twenty twenty-five. An order came on the tenth of March. Until when is the first appeal possible?
@@ -150,7 +150,7 @@ N040 · Until the tenth of June. With a good reason, a month more.
 
 ## A cousin at the exchange
 
-N041 · One small tax is left, and Shivappa brings it with him. His cousin trades in copper on the exchange, only on paper, without ever seeing a wire. On such deals there's a tax of its own, the commodities transaction tax, C-T-T.
+N041 · That was G-S-T. One small tax is left, and Shivappa brings it with him. His cousin trades in copper on the exchange, only on paper, without ever seeing a wire. On such deals there's a tax of its own, the commodities transaction tax, C-T-T.
 > 7 C: "COMMODITIES TRANSACTION TAX, CTT · Finance Act, 2013 · recognised exchange"
 
 N042 · And my rice, asks Shivappa, if I sell it on the exchange for March? You've got an idea why the law would spare him. Do farm goods pay it?
@@ -159,13 +159,13 @@ N042 · And my rice, asks Shivappa, if I sell it on the exchange for March? You'
 N043 · No. Farm goods are free. Copper, gold and oil pay.
 > 7 C: "✗ agricultural · ✓ metals, energy"
 
-N044 · Who pays it? With a simple contract it's the seller. One rupee on ten thousand. His cousin sells copper for fifty lakh. How much is it?
+N044 · Who pays it? With a futures contract it's the seller. Zero point zero one per cent, one rupee on ten thousand. His cousin sells copper for fifty lakh. How much is it?
 > 7 C: "SELLER of a derivative: 0.01% · 50,00,000 ÷ 10,000 = ?" · H: 8 s
 
 N045 · Five hundred rupees. It's small, but it comes on every deal.
 > 7 B: "₹500"
 
-N046 · With an option, the right to buy later, the seller pays a little more, five rupees on ten thousand. And only if somebody really uses such a right does the buyer pay something. The exchange collects it all, and pays it in by the seventh of the next month. For the deals of June, by when?
+N046 · With an option, the right to buy later, the seller pays zero point zero five per cent, five rupees on ten thousand. And only if somebody really uses such a right does the buyer pay something. The exchange collects it all, and pays it in by the seventh of the next month. For the deals of June, by when?
 > 7 C: "OPTION sold: 0.05% · option USED: the BUYER pays · exchange deposits by the 7th of next month · June → ?" · H: 5 s
 
 N047 · By the seventh of July.

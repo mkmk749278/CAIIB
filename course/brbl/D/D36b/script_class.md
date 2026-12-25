@@ -180,10 +180,7 @@ N050 · To the High Court as well.
 
 ## And the Lokpal
 
-N051 · There's another door besides, in Delhi. The Lokpal, for complaints against the very high ones. How long after the act may one still go there?
-> 7 C: "LOKPAL: complaint within ? YEARS of the offence" · H: 4 s
-
-N052 · Seven.
+N051 · There's another door besides, in Delhi. The Lokpal, for complaints against the very high ones. How long after the act may one still go there? Seven.
 > 7 C: "7 YEARS"
 
 N053 · And how does the complaint get there?

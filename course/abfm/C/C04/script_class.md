@@ -69,20 +69,20 @@ N016 · Let's clean one up. Profit before tax ninety crore. In it, fifteen of in
 N017 · Eighty. The interest back in, the other income out.
 > 3 B: "90 + 15 − 25 = ₹80 crore"
 
-N018 · The firm paid twenty-eight crore in tax. Without a loan it would have had less to take off, so it would have paid more. How much, at thirty per cent?
+N018 · The firm paid twenty-eight crore in tax. Without the fifteen crore of interest it would have had less to take off, so it would have paid more. How much more, at thirty per cent?
 > 3 C: "Tax paid 28 · tax saved by interest: 15 × 30% = ?" · H: 7 s
 
 N019 · Four and a half more.
 > 3 B: "+ 4.50 (INTEREST TAX SHIELD: add)"
 
-N020 · And without the securities it would have paid less. How much less?
+N020 · And without the twenty-five crore from the securities it would have paid less. How much less, at thirty per cent?
 > 3 C: "Tax on other income: 25 × 30% = ?" · H: 7 s
 
 N021 · Seven and a half less.
 > 3 B: "− 7.50 (tax on NON-OPERATING income: subtract)"
 
-N022 · So the tax on the business alone?
-> 3 C: "28 + 4.50 − 7.50 = ?" · H: 6 s
+N022 · So twenty-eight, plus four and a half, minus seven and a half. How much tax is on the business alone?
+> 3 C: "28 + 4.50 − 7.50 = ?" · H: 8 s
 
 N023 · Twenty-five. And what remains is fifty-five.
 > 3 B: "ADJUSTED TAXES = 25 · 80 − 25 = ₹55 crore"
@@ -93,7 +93,7 @@ N024 · Many old notes write both with a plus. Why's that wrong?
 N025 · That tax belongs to the securities, not to the business. It comes off.
 > 3 C: "Tax on NON-OPERATING income is SUBTRACTED"
 
-N026 · One thing more. Sometimes a part of the tax needn't be paid yet, only later. If this deferred tax grows by three crore, that cash is still in the house. Add or take off?
+N026 · One thing more. Sometimes a part of the tax needn't be paid yet, only later. If this deferred tax grows by three crore, that cash is still in the house. Our result was fifty-five. Do you add the three, or take them off?
 > 3 C: "DEFERRED TAX liability rises by 3 → NOPLAT?" · H: 6 s
 
 N027 · Add. Fifty-eight.
@@ -111,7 +111,7 @@ N029 · From the side of those who gave it. Lenders ten, owners thirty-two. But 
 N030 · Forty crore. The invested capital.
 > 4 B: "INVESTED CAPITAL = 10 + 32 − 2 = ₹40 crore"
 
-N031 · From the side of the things. All assets fifty. Off come the suppliers who are still waiting for their money, eight. They don't ask for interest. And the cash. What's left?
+N031 · Now from the side of the things. All assets fifty. Off come the suppliers who are still waiting for their money, eight. They don't ask for interest. And off come two of cash. What's left?
 > 4 C: "OPERATING side: assets 50 − suppliers 8 − cash 2 = ?" · H: 6 s
 
 N032 · Also forty.
@@ -174,7 +174,7 @@ N048 · Six earned, two put back in. What's free?
 N049 · Four crore. There they are. This is the free cash flow.
 > 6 B: "FREE CASH FLOW = NOPAT − NET INVESTMENT = ₹4 crore"
 
-N050 · The exam gives it in a different way. From two balance sheets. At the beginning, machines one hundred twenty and working capital eighty. At the end, one hundred thirty-four and eighty-six. The net investment?
+N050 · The exam gives it in a different way. From two balance sheets. At the beginning, machines, at their net value, one hundred twenty and working capital eighty. At the end, one hundred thirty-four and eighty-six. The net investment?
 > 6 C: "Net fixed assets 120 → 134 · net current assets 80 → 86 → net investment?" · H: 14 s
 
 N051 · Two hundred became two hundred twenty. So twenty.
@@ -216,8 +216,8 @@ N061 · Question three. The return on it?
 N062 · Twenty per cent.
 > 7 B: "20%"
 
-N063 · Question four. How much value does she add in a year? You know it from the first class.
-> 7 C: "4. ECONOMIC VALUE ADDED = ( 20% − 13% ) × 75 = ?" · H: 13 s
+N063 · Question four. How much value does she add in a year? The return less the cost of money, times the capital. Twenty per cent, thirteen per cent, seventy-five crore.
+> 7 C: "4. ECONOMIC VALUE ADDED = ( 20% − 13% ) × 75 = ?" · H: 15 s
 
 N064 · Seven per cent on seventy-five crore. Five crore twenty-five.
 > 7 B: "7% × 75 = ₹5.25 crore"

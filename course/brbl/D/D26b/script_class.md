@@ -30,10 +30,7 @@ N004 · An ordinary partner looks after his work. A designated partner does this
 N005 · All the papers for the authorities. And if there's a penalty on the LLP, he's liable for it, too.
 > 2 C: "all legal FILINGS + liable for PENALTIES on the LLP ( section 8 )"
 
-N006 · When he's appointed he must first say yes, and he gets a number of his own, the D-P-I-N. How many days do they then have to tell the Registrar?
-> 2 C: "appointed, consents → tell the REGISTRAR within ? days" · H: 4 s
-
-N007 · Thirty.
+N006 · When he's appointed he must first say yes, and he gets a number of his own, the D-P-I-N. How many days do they then have to tell the Registrar? Thirty.
 > 2 C: "30 DAYS"
 
 N008 · Now a designated partner leaves. Within how many days must there be a new one?

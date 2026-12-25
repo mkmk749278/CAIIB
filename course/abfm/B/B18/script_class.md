@@ -1,6 +1,6 @@
 # B18 · "Five Hundred Pumps: Where the Loss Stops" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9.5/9; r2 Gemini 1 8/8/8/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 8 / 8 (r2), their points mended
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r2: 8 / 8 / 8 / 9 · Gemini 5 r3: 9.5 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: B6.1 — Cost-volume-profit analysis: contribution, P/V ratio, break-even point, margin of safety, target profit, decisions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. One model only, the solar pump for small wells: price ₹10,000, variable ₹6,000, fixed ₹20 lakh a year, 800 pumps. Case: Kigga Raincoats, Sringeri taluk (Zarina, Walter).
@@ -14,10 +14,10 @@
 N001 · In the empty hall Tejas draws lines on the floor with chalk. One line for each pump. He's already at forty, and his back hurts. Stop, calls Dattatreya. How many do you want to draw? As many, says Tejas, as she must sell so that she loses nothing.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · That one can do faster. With one subtraction and one division.
+N002 · We can do that much faster. With one subtraction and one division.
 > 1 S: chalk lines on the floor of an empty hall
 
-N003 · And you should be able to do it in your sleep. Sixty-one old questions stand behind this class, more than behind almost any other. Many without options, so that you have to type the number yourself.
+N003 · And you should be able to do it in your sleep. Sixty-one past exam questions come from this class, more than from almost any other. Many without options, so that you have to type the number yourself.
 > 1 C: "COST-VOLUME-PROFIT ANALYSIS (CVP) · 61 questions · often TYPED answers"
 
 
@@ -41,7 +41,7 @@ N008 · It falls. And the variable cost per pump stays as it is.
 N009 · That's why a new product looks so costly at the beginning. Few pieces carry the whole rent. And still one keeps the price low, so that people try it at all.
 > 2 C: "LAUNCH: low volume → HIGH cost per unit, price kept affordable"
 
-N010 · How much of each rupee is left, as a percentage? Four thousand of ten thousand. So how many per cent?
+N010 · How much of each rupee is left, as a percentage? Four thousand of ten thousand. So what percentage is that?
 > 2 C: "CONTRIBUTION ÷ SALES = ?" · H: 5 s
 
 N011 · Forty per cent. This is called the P-V ratio, profit volume ratio.
@@ -245,7 +245,7 @@ N070 · With three hundred pumps one makes a loss as well. Shut it then too?
 N071 · No. No. Together they still bring more than what closing would save.
 > 8 C: "✗ keep running: contribution > avoidable fixed cost"
 
-N072 · And a new machine? It costs twelve lakh more a year. But then each pump costs fifteen hundred less. From how many pumps on is it worth it?
+N072 · And a new machine? It costs twelve lakh more a year. But then each pump costs fifteen hundred less. From how many pumps upwards is it worth it?
 > 8 C: "Extra fixed 12,00,000 ÷ saving per pump 1,500 = ?" · H: 10 s
 
 N073 · From eight hundred on. That's the cost indifference point, there both cost the same.

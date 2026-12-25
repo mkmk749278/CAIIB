@@ -21,14 +21,14 @@ N002 · Today the way to the right door. There are three doors, and which one it
 
 ## Three doors
 
-N003 · Three commissions. In the district, in the State, and one for the whole country. The amount decides. In the Act, the district one takes up to one crore. Since the end of twenty twenty-one, it's less. Up to how much?
-> 2 C: "DISTRICT COMMISSION: ≤ ₹ ? · Act says 1 crore, 2021 RULES say ?" · H: 6 s
+N003 · Three commissions. In the district, in the State, and one for the whole country. By the Consumer Protection Act of twenty nineteen, the amount decides. In the Act, the district one takes up to one crore. Since the end of twenty twenty-one, it's less, only up to fifty lakh.
+> 2 C: "DISTRICT COMMISSION: ≤ ₹50 LAKH since the 2021 RULES · Act says 1 crore"
 
-N004 · Fifty lakh. Everything above that goes to the State Commission. Up to how much?
-> 2 C: "₹50 LAKH · STATE COMMISSION: above 50 lakh up to ₹ ?" · H: 5 s
+N004 · Everything above that goes to the State Commission, up to two crore. In the Act it says ten.
+> 2 C: "STATE COMMISSION: above ₹50 LAKH up to ₹2 CRORE · Act says 10 crore"
 
-N005 · Two crore. In the Act it says ten. And above two crore?
-> 2 C: "₹2 CRORE ( Act: 10 crore ) · above 2 crore → ?" · H: 5 s
+N005 · And above two crore?
+> 2 C: "above ₹2 CRORE → ?" · H: 5 s
 
 N006 · The National Commission. If it's exactly fifty lakh, which one?
 > 2 C: "NATIONAL COMMISSION · exactly ₹50 lakh → ?" · H: 5 s
@@ -72,56 +72,46 @@ N016 · Huliyappa asks, what does a lawyer cost? Does he need one at all?
 N017 · No. He can go himself. He can also send a consumer association. Or he does it with his phone, and pays the fee there too.
 > 4 C: "✗ · PERSONALLY, ASSOCIATION or ONLINE with electronic fee"
 
-N018 · And how long can he wait? A television, a cooker, a bank account, it's always the same number. It was asked five times. How many years?
-> 4 C: "LIMITATION for a consumer complaint = ? years" · H: 5 s
+N018 · And how long can he wait? A television, a cooker, a bank account, it's always the same number, and it was asked five times. Two years, from the day on which it happened. If he comes three years later, is the door shut for good?
+> 4 C: "LIMITATION: 2 YEARS from the cause of action · comes after 3 years → never?" · H: 5 s
 
-N019 · Two years, from the day on which it happened. If he comes later, he needs a good reason, and the commission must write it down.
-> 4 C: "2 YEARS from the cause of action · later: recorded reasons"
+N019 · Not quite. With a good reason the commission may still take it, but it must write that reason down.
+> 4 C: "later only with RECORDED reasons"
 
 
 ## In at the door
 
-N020 · Now the complaint's lying on the table. The commission looks at it and says, we'll take it, or we won't. It has a certain number of days for this. How many?
-> 5 C: "ADMIT or not within ? days" · H: 5 s
+N020 · Now the complaint's lying on the table. The commission looks at it and says, we'll take it, or we won't. It has twenty-one days for this. And if it says nothing at all in these twenty-one days?
+> 5 C: "ADMIT or not within 21 DAYS · no order in 21 days → ?" · H: 5 s
 
-N021 · Twenty-one. And if it says nothing at all in these twenty-one days?
-> 5 C: "21 DAYS · no order in 21 days → ?" · H: 5 s
+N021 · Then it counts as accepted. Deemed admitted.
+> 5 C: "DEEMED ADMITTED"
 
-N022 · Then it counts as accepted. Deemed admitted. May it simply throw it out without listening to him?
-> 5 C: "DEEMED ADMITTED · reject without hearing him?" · H: 4 s
+N022 · May it simply throw it out without listening to him?
+> 5 C: "reject without hearing him?" · H: 4 s
 
 N023 · No.
 > 5 C: "✗ must be HEARD"
 
-N024 · Then the factory gets the letter. How many days does it have for an answer, and how many can it get on top?
-> 5 C: "OPPOSITE PARTY replies: ? days + at most ?" · H: 6 s
+N024 · Then the factory gets the letter. It has thirty days for an answer, and it can get fifteen more. On the fiftieth day the answer comes. In time?
+> 5 C: "ANSWER of the other side: 30 DAYS + at most 15 · comes on day 50 → in time?" · H: 5 s
 
-N025 · Thirty, and fifteen on top. If it's an online shop, there's even somebody whose job it is to accept such letters, a nodal officer.
+N025 · No. Forty-five is the end. If it's an online shop, there's even somebody whose job it is to accept such letters, a nodal officer.
 > 5 C: "30 + 15 DAYS · electronic service provider: NODAL OFFICER"
 
-N026 · And how long until it's decided? Three months, if everything's clear. But the cooker first has to go to a laboratory. How many then?
-> 5 C: "Decide in 3 MONTHS · with LABORATORY TEST: ? months" · H: 5 s
-
-N027 · Five.
-> 5 C: "5 MONTHS"
-
+N026 · And how long until it's decided? Three months, if everything's clear. Five months, if the cooker first has to go to a laboratory.
+> 5 C: "decide in 3 MONTHS · with LABORATORY TEST: 5 MONTHS"
 
 ## Who sits up there?
 
-N028 · Who sits at the table in the district? A President, and at least how many members?
-> 6 C: "DISTRICT: PRESIDENT + ≥ ? members" · H: 5 s
-
-N029 · Two. In the State and in the national one, it's at least four.
-> 6 C: "2 · STATE and NATIONAL: ≥ 4"
+N028 · Who sits at the table in the district? A President and at least two members. In the State and in the national one, it's at least four.
+> 6 C: "DISTRICT: PRESIDENT + ≥ 2 members · STATE, NATIONAL: + ≥ 4"
 
 N030 · The State sets up the first two doors. But who decides what these people must have studied, and how long they stay? The State, or the Central Government?
 > 6 C: "DISTRICT, STATE Commission set up by the STATE Government · qualifications and terms by ?" · H: 6 s
 
-N031 · The Central Government. The President of the National Commission falls under the new law on tribunals, like the one in room four. How long does he stay?
-> 6 C: "CENTRAL Government · NATIONAL PRESIDENT: ? years or until ?" · H: 6 s
-
-N032 · Five years, or until seventy. Whichever comes first.
-> 6 C: "5 YEARS or age 70 · Tribunals Reforms Act, 2026"
+N031 · The Central Government. The President of the National Commission falls under the new law on tribunals. He stays for five years, or until seventy, whichever comes first.
+> 6 C: "CENTRAL Government · NATIONAL PRESIDENT: 5 YEARS or age 70"
 
 N033 · And in the State Commission, it's four years, or until sixty-seven for its President.
 > 6 C: "STATE PRESIDENT: 4 YEARS or age 67"

@@ -1,0 +1,150 @@
+<title>D04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A sheet with a cocoon on it + What is a debenture at all? + Who decides when it wakes up? + Two buttons + The rules around it + Three words, one division + Thulir on the sheet + Case: Avinashi Knitwear + Six cocoons + The butterfly (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Kabir has drawn something on the sheet that looks like a peanut. That's a cocoon, he says, slightly offended. First it's a caterpillar and eats interest every year. And one day it wakes up and is a butterfly. A share. Yazhini turns the sheet round. And who decides when it wakes up? That's the first good question of this morning, says Mr. Ponnappa. Everything hangs on it. The convertible debenture. The bond that pays interest for some years, and then becomes shares at a fixed exchange. More than forty questions. Which kinds there are, what the law says, and then the sums. They're short, and they always come. You know the word from pumps in Haveri. A company borrows from many people, and each gets a paper for it. The Companies Act calls that a debenture. Also if it's a bond, also if there's no security behind it. If there's a building or a machine behind it, it's secured. If nothing's behind it, only the good name? Unsecured. In old books it says naked. Is a naked debenture allowed? Yes. And one thing no debenture may ever have, whatever kind it is. Yazhini's happy about it. The section's seventy-one, two. What is it? A vote. As long as it's a caterpillar, it has nothing to say. Only the share votes. From the paper. A company pays fixed interest for five years, and after that you may change the paper into shares, two for one. What kind of instrument is it? A convertible debenture. And if there's nothing like it in the options, take the word hybrid. Now to Yazhini's question. There are four kinds, and they come in two pairs. The first pair asks, how much of it turns? If everything turns into shares, it's fully convertible. If one part turns, and the rest is paid back in money, it's? Partly convertible. The part that stays a loan was called khoka in Mumbai, an empty box. The second pair asks, must it? If the owner may choose, it's optionally convertible. If it turns by itself, on a fixed day, and nobody's asked? Compulsorily convertible. CCD. And this small difference decides a large one. A fund from Singapore wants to buy such papers from Thulir. Our foreign exchange law asks, is that ownership or a debt? One of the two kinds counts as a share from the first day. Which one, CCD or OCD? The CCD, because it can't end any other way. The one with a choice counts as a foreign loan. On many of these papers there are two buttons. The first belongs to the company. It may pay the money back before the end, at a price that's written there. That's the call option. When would Thulir press it? If interest rates in the country rise, or if they fall? When they fall. Then it can borrow again more cheaply. Often it may not press for the first few years, that's call protection. But with a convertible, this button can do more. Suppose the paper would bring twelve hundred rupees in shares. The company says, I'm calling it back now, for one thousand fifty. What does a clever owner do? He quickly takes the shares. So the company got rid of a debt without paying a rupee. This is called forced conversion. And the second button belongs to the investor. If the shares go to sleep, he may give the paper back, at its face value. That's the put option. For whose peace of mind is it? The investor's. And because he has it, he's content with even less interest. What does a call option on a debenture allow? This came three times. The company may pay it back before the date. Now what does the law want? If a debenture may turn into shares, then the old owners' part gets smaller some day. So who must be asked before? The shareholders. By a special resolution, three quarters of the votes. Next, somebody must watch over the small people. If the paper is offered to more than five hundred, or to the public, there must be a debenture trustee beforehand. Two hundred is also in the options. You know from last time what the two hundred was for. For the private placement. Then the reserve. A firm that has to pay back debentures puts something aside for it each year, the debenture redemption reserve. Ten per cent for unlisted firms. In old books twenty-five. Now think. Thulir sells papers which all turn into shares. How much must it put aside? Nothing. Who's to be paid back? The reserve's only for what's paid back in cash. And if at the end the company pays back more than it once got, let's say a hundred five for a hundred? This five is called the premium on redemption. For the company it's a loss, and it writes it into its books on the day of the sale already. Now two old numbers. They come from SEBI's old guidelines, but papers still ask them. If the change comes after more than eighteen months, the investor had to have a choice. And if it comes later than thirty-six months, there had to be buttons on it, a put and a call. From the same old book. A credit rating for every public issue, and two ratings from a hundred crore upwards. So eighteen, thirty-six, a hundred. Which one belongs to the two buttons? Thirty-six months. Now to the sums. One division is behind everything. One paper of a thousand rupees gives forty shares. So what did one share cost you? Twenty-five rupees. This is the conversion price. And the forty, that's the conversion ratio. The same thing the other way round. A paper of a thousand rupees, and the price is forty. How many shares? Twenty-five shares. So always read whether the forty is a price or a number of shares. Now the one with the false track. It came three times. A bond with a face value of five hundred trades on the exchange at five hundred twenty. The ratio's twenty. What's the conversion price? Five hundred by twenty. Twenty-five rupees. And if you took the five hundred twenty? Twenty-six. Nothing's wrong with the calculation, but it's another question. That's what a share would cost somebody who buys the bond today. It's called the parity price. And how high does a company set this conversion price on the first day? At today's share price? No, usually fifteen to thirty per cent above it. Why, do you think? Because it wants to sell its shares at tomorrow's price, not at today's. Kabir's plan. Papers of one thousand rupees each. The share's worth four hundred today. He sets the conversion price at five hundred. How many shares does each paper give? Two. Three years later, a share's worth six hundred. What do you get for your paper if you change it? Twelve hundred. This is the conversion value. The ratio times today's price of the share. But somebody offers twelve hundred sixty for the paper. Sixty more than it'd bring in shares. How much is that in per cent, of the twelve hundred? Five per cent. That's the conversion premium. Why does he pay it? Because the paper protects him. If the shares fall, he still has a bond that pays interest. And be careful with the number you divide by. You divide by the conversion value, not by the market price. With twelve hundred sixty below, you'd get four point seven six. That's in the options too. Five marks from Avinashi. Avinashi Knitwear Limited is listed. It has sold debentures of two thousand rupees each. They pay eight per cent. After four years, each owner may change his paper into shares, at two hundred fifty. Poongodi owns fifty papers. The share's at three hundred now, and a paper trades at two thousand five hundred twenty. Question one. She may, but she needn't. Which kind is it? Optionally convertible. Question two. How many shares for one paper? Eight. Question three. What's one paper worth in shares today? Two thousand four hundred. Question four. So what's the conversion premium? Five per cent. Question five. Rahman, her brother, says, go to the general meeting and vote against the director. Can she? Not before she's changed her papers. Six cocoons in a row. One. Part shares, part money back. Which kind? Partly convertible. Two. Face value one hundred, ratio five. Conversion price? Twenty rupees. Three. Who presses the put button? The investor. Four. All papers turn into shares. Is there a redemption reserve? No. Five. Above how many people must there be a trustee? Five hundred. Six. A foreign fund wants its paper to count as a share. CCD, or OCD? CCD. Take the sheet with the cocoon. Which four kinds, sorted by how much and by must? Whose are the two buttons? And which division gives you the price, and which multiplication the value? Fully and partly. Optionally and compulsorily. The call's the company's, the put's the investor's. Face value divided by the ratio is the price. The ratio times the price of the share is the value. Take any two numbers, a face value and a ratio, and do the division once with your eyes closed. By the next class it takes you two seconds. Yazhini has coloured the butterfly in, with a blue pen. And what's such a paper worth on a day when nobody wants to change it, asks Swathi? Kabir puts his pen away. I knew it'd go on, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

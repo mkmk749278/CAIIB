@@ -36,10 +36,7 @@ N006 · One of those who signed.
 N007 · And if one of them lies there? Up to two years of prison.
 > 2 C: "FALSE statement: up to 2 YEARS prison + fine"
 
-N008 · It all goes to the Registrar of the State where the office is. How many days does he have?
-> 2 C: "REGISTRAR issues the CERTIFICATE within ? days" · H: 4 s
-
-N009 · Fourteen.
+N008 · It all goes to the Registrar of the State where the office is. How many days does he have? Fourteen.
 > 2 C: "14 DAYS ( section 12 )"
 
 N010 · And this certificate, how strong is it as a proof?
@@ -57,10 +54,7 @@ N012 · At the end of the name there has to be something. What?
 N013 · Limited Liability Partnership, or LLP.
 > 3 C: ""LIMITED LIABILITY PARTNERSHIP" or "LLP""
 
-N014 · Can she have a name kept for her? For how long? With a company it was twenty days.
-> 3 C: "name RESERVED for ?" · H: 4 s
-
-N015 · Three months.
+N014 · Can she have a name kept for her? For how long? With a company it was twenty days. Three months.
 > 3 C: "3 MONTHS"
 
 N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well. May they have it?
@@ -162,10 +156,7 @@ N044 · And if he refuses, whom can they go to?
 N045 · The Tribunal.
 > 6 C: "NCLT"
 
-N046 · Now they have to tell the Registrar of Firms, too, or the one for companies. Within how many days?
-> 6 C: "tell the REGISTRAR OF FIRMS or COMPANIES within ? days" · H: 4 s
-
-N047 · Fifteen.
+N046 · Now they have to tell the Registrar of Firms, too, or the one for companies. Within how many days? Fifteen.
 > 6 C: "15 DAYS"
 
 
@@ -192,10 +183,7 @@ N053 · So what do you do, before you give the next one?
 N054 · Personal guarantees.
 > 7 C: "personal GUARANTEES of the partners"
 
-N055 · And so that everybody notices it, each letter has to say for how long, we used to be a firm?
-> 7 C: "every letter: "converted from the firm ..." for ?" · H: 4 s
-
-N056 · Twelve months.
+N055 · And so that everybody notices it, each letter has to say for how long, we used to be a firm? Twelve months.
 > 7 C: "12 MONTHS"
 
 

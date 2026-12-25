@@ -17,7 +17,7 @@ fetch_and_verify() {
   local url="$2"
   local expected="$3"
   if [[ ! -s "$dest" ]]; then
-    curl -fsSL -o "$dest" "$url"
+    curl -fsSL --retry 5 --retry-all-errors -o "$dest" "$url"
   fi
   local actual
   actual="$(sha256sum "$dest" | awk '{print $1}')"

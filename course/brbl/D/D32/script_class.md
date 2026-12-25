@@ -138,10 +138,7 @@ N036 · Yes, with the same two exceptions.
 
 ## What must be there without asking
 
-N037 · And now the best thing. For many things nobody should even have to ask. The office has to put them out by itself. How many kinds of things are there?
-> 7 C: "PUBLISHED without asking ( section 4 ): ? kinds of information" · H: 4 s
-
-N038 · Seventeen.
+N037 · And now the best thing. For many things nobody should even have to ask. The office has to put them out by itself. How many kinds of things are there? Seventeen.
 > 7 C: "17"
 
 N039 · What the office does. Who works there, and what they earn. How much money it's got, and what for.

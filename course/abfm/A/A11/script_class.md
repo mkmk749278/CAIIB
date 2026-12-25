@@ -1,6 +1,6 @@
 # A11 · "Two Teams and One Door: Culture, Change and Conflict" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/9.5/9/9.5 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 8.5 / 9.5 / 9 / 9.5, points applied
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9.5 / 9 / 9.5 · Gemini 2 r2: 9 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: A3.9, A3.12, A3.13 — Organisation culture; change; conflict.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan; Savita of credit, Mahesh of marketing); see `story_A.md`. Case: Haridra Commercial Bank, Ranebennur (Sunanda, Basappa, Imran).
@@ -113,10 +113,10 @@ N029 · John Kotter looked at a hundred companies which wanted to change, and mo
 N030 · First she makes them feel that it is urgent. Forty customers have gone. Without this, nobody even stands up. Then she needs some who go with her, from both rooms, and people whom the others listen to.
 > 5 C: "1. Sense of URGENCY · 2. Guiding COALITION (from all areas)"
 
-N031 · Third, a picture of the future. One customer, one visit and one answer. And fourth, she says it again and again, until even Ganapati knows it by heart.
+N031 · Third, a vision, a picture of the future. One customer, one visit and one answer. And fourth, she says it again and again, until even Ganapati knows it by heart.
 > 5 C: "3. VISION and strategy · 4. COMMUNICATE the vision"
 
-N032 · Then she clears the way. The rule that marketing may not see a credit file must go. And soon there should be a first small success. The first pair comes back, and the customer has said, at last.
+N032 · Fifth, she clears the way. The rule that marketing may not see a credit file must go. And sixth, a first small success, soon. The first pair comes back, and the customer has said, at last.
 > 5 C: "5. Remove obstacles, EMPOWER action · 6. SHORT-TERM WINS"
 
 N033 · And now most people would celebrate and stop. Kotter says, no, now you go on with full strength. And in the end it must be so normal that nobody speaks of it any more. Then it sits in the culture.

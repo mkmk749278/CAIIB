@@ -63,10 +63,7 @@ N014 · Subscriber.
 N015 · Who wants to vouch has to apply to the Controller, with a fee of at most twenty-five thousand. He may say no, but first he's got to hear him.
 > 3 C: "licence: apply to the CONTROLLER, fee up to ₹25,000 · refusal only after HEARING"
 
-N016 · When it runs out he has to come back in time. How many days before?
-> 3 C: "RENEW at least ? days before it ends · fee up to ₹5,000" · H: 4 s
-
-N017 · Forty-five.
+N016 · When it runs out he has to come back in time. How many days before? Forty-five.
 > 3 C: "45 DAYS"
 
 N018 · Something smells. For how many days may the Controller stop the licence without hearing him first?
@@ -75,10 +72,7 @@ N018 · Something smells. For how many days may the Controller stop the licence 
 N019 · Ten.
 > 3 C: "10 DAYS"
 
-N020 · And if a certifying authority stops Lydia's certificate? There it's a little longer.
-> 3 C: "CERTIFICATE suspended without hearing: at most ? days" · H: 4 s
-
-N021 · Fifteen.
+N020 · And if a certifying authority stops Lydia's certificate? There it's a little longer. Fifteen.
 > 3 C: "15 DAYS"
 
 N022 · Ten and fifteen. What's what?

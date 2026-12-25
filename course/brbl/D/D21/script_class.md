@@ -45,10 +45,7 @@ N009 · And the recipe? And what the board said to each other?
 N010 · No. That's for the management.
 > 2 C: "✗ management belongs to the BOARD ( section 179 )"
 
-N011 · He gets the accounts, checked by an auditor. How many days before the yearly meeting?
-> 2 C: "audited ACCOUNTS at least ? days before the yearly meeting" · H: 4 s
-
-N012 · Twenty-one.
+N011 · He gets the accounts, checked by an auditor. How many days before the yearly meeting? Twenty-one.
 > 2 C: "21 DAYS"
 
 N013 · All those books lie at the registered office. Half the members live in Mangaluru, and they'd like to have the register there. More than how much of the members must live there?
@@ -69,10 +66,7 @@ N016 · One each. A hand's a hand.
 N017 · Nagaveni doesn't like that. So she demands a poll. There it goes by shares.
 > 3 C: "POLL: votes by SHARES"
 
-N018 · Who may demand one? The chairman, or members with a tenth of the votes. Or with shares worth how much?
-> 3 C: "POLL demanded by: CHAIRMAN · members with 1/10 of votes · or shares of at least ₹ ?" · H: 4 s
-
-N019 · Five lakh.
+N018 · Who may demand one? The chairman, or members with a tenth of the votes. Or with shares worth how much? Five lakh.
 > 3 C: "₹5 LAKH paid up"
 
 N020 · Mr. Pinto can't come on Sunday. He sends his driver, with a paper. What's he called?
@@ -99,10 +93,7 @@ N026 · For how many members at the most can one driver come?
 N027 · Fifty.
 > 3 C: "50"
 
-N028 · And the paper needs to be there how many hours before, at the most?
-> 3 C: "proxy form: company can't demand it more than ? hours before" · H: 4 s
-
-N029 · Forty-eight.
+N028 · And the paper needs to be there how many hours before, at the most? Forty-eight.
 > 3 C: "48 HOURS"
 
 N030 · A company's a member as well. It doesn't send a proxy. It sends a representative, by a board resolution. May that one speak?

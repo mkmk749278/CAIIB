@@ -99,10 +99,7 @@ N024 · Who decides now how much Raghu gets? Not the ordinary court. An adjudica
 N025 · Director to the Government of India, or the same in a State.
 > 5 C: "DIRECTOR to the Government of India or equal STATE rank"
 
-N026 · Up to which sum may he decide?
-> 5 C: "claims up to ₹ ?" · H: 4 s
-
-N027 · Five crore.
+N026 · Up to which sum may he decide? Five crore.
 > 5 C: "₹5 CRORE"
 
 N028 · Tengina's loss was eleven lakh. And if it had been six crore?
@@ -123,10 +120,7 @@ N031 · Raghu isn't satisfied. Where does he go? This has been asked at least el
 N032 · A court for telephones? Yes, since twenty seventeen. Before, there was one of its own, the Cyber Appellate Tribunal. They were put together.
 > 6 C: "✗ old: CYBER APPELLATE TRIBUNAL, merged in 2017"
 
-N033 · In how many days must he be there?
-> 6 C: "appeal within ? days of getting the order" · H: 4 s
-
-N034 · Forty-five.
+N033 · In how many days must he be there? Forty-five.
 > 6 C: "45 DAYS ( section 57 )"
 
 N035 · And if both had agreed to the order before?

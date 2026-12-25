@@ -117,10 +117,7 @@ N031 · Members. Who's one? Whoever signed at the start. Whoever asked in writin
 
 ## How many?
 
-N032 · How many people does it take? For a private company, for a public one, and for the smallest of all?
-> 5 C: "to form: PRIVATE = ? · PUBLIC = ? · ONE PERSON company = ?" · H: 6 s
-
-N033 · Two, seven, and one.
+N032 · How many people does it take? For a private company, for a public one, and for the smallest of all? Two, seven, and one.
 > 5 C: "2 · 7 · 1"
 
 N034 · And at the most? Private, two hundred. Public, as many as you like.

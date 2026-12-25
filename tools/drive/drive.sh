@@ -23,7 +23,7 @@ FOLDER_ID=${GDRIVE_CAIIB_FOLDER_ID:-1Yw1b2rwppOtup_eCRE5fLP0zLM9qAIXe}
 RCLONE="$CACHE/rclone-$RCLONE_VER-linux-amd64/rclone"
 if [[ ! -x $RCLONE ]]; then
   mkdir -p "$CACHE"
-  curl -sSL -m 300 -o "$CACHE/rclone.zip" "https://downloads.rclone.org/$RCLONE_VER/rclone-$RCLONE_VER-linux-amd64.zip"
+  curl -sSL -f --retry 5 --retry-all-errors -m 300 -o "$CACHE/rclone.zip" "https://downloads.rclone.org/$RCLONE_VER/rclone-$RCLONE_VER-linux-amd64.zip"
   (cd "$CACHE" && unzip -q -o rclone.zip && rm rclone.zip)
 fi
 

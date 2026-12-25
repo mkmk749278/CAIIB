@@ -72,10 +72,10 @@ N016 · Loss. And which rules count, always those of the RBI?
 N017 · Those of whoever regulates the lender. If nobody else does, then the RBI's.
 > 4 C: "its OWN REGULATOR, else RBI"
 
-N018 · Krishna Rice Mills became bad on the first of April. From that day, the loan is called sub-standard. How long can it stay that?
-> 4 C: "SUB-STANDARD for up to ? months" · H: 5 s
+N018 · Krishna Rice Mills became bad on the first of April. From that day, the loan is called sub-standard. How long can it stay that? Twelve months.
+> 4 C: "SUB-STANDARD for up to 12 MONTHS"
 
-N019 · Twelve months. And if nothing's happened by then?
+N019 · And if nothing's happened by then?
 > 4 C: "After 12 months → ?" · H: 4 s
 
 N020 · Then it's doubtful.

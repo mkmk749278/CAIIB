@@ -1,6 +1,6 @@
-# D04 · "The Loan That Wakes Up as a Share" · CLASS EDITION (r1, with cue sheet)
+# D04 · "The Loan That Wakes Up as a Share" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 5 r2: 9.5 / 9.5 / 9.5 / 9.5; their points mended
 - Syllabus: D1.5, D1.8 — Convertible debentures: kinds, rules, call and put, conversion ratio, price, value and premium.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir and his sheet (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -108,7 +108,7 @@ N027 · Now what does the law want? If a debenture may turn into shares, then th
 N028 · The shareholders. By a special resolution, three quarters of the votes.
 > 5 C: "SHAREHOLDERS, SPECIAL RESOLUTION, s. 71(1)"
 
-N029 · Next, somebody must watch over the small people. If the paper is offered to more than five hundred, or to the public, there must be a debenture trustee beforehand. In the options stands two hundred as well. You know from last time what the two hundred was for.
+N029 · Next, somebody must watch over the small people. If the paper is offered to more than five hundred, or to the public, there must be a debenture trustee beforehand. Two hundred is also in the options. You know from last time what the two hundred was for.
 > 5 C: "DEBENTURE TRUSTEE: public or > 500 PERSONS, s. 71(5) · 200 = ?" · H: 6 s
 
 N030 · For the private placement.
@@ -126,7 +126,7 @@ N033 · And if at the end the company pays back more than it once got, let's say
 N034 · Now two old numbers. They come from SEBI's old guidelines, but papers still ask them. If the change comes after more than eighteen months, the investor had to have a choice. And if it comes later than thirty-six months, there had to be buttons on it, a put and a call.
 > 5 C: "OLD SEBI rule: conversion after 18 MONTHS: optional · beyond 36 MONTHS: with PUT and CALL"
 
-N035 · From the same old book. A credit rating for every public issue, and two ratings from a hundred crore on. So eighteen, thirty-six, a hundred. Which one belongs to the two buttons?
+N035 · From the same old book. A credit rating for every public issue, and two ratings from a hundred crore upwards. So eighteen, thirty-six, a hundred. Which one belongs to the two buttons?
 > 5 C: "OLD: 18 · 36 · ₹100 crore, two RATINGS → put and call = ?" · H: 6 s
 
 N036 · Thirty-six months.
@@ -183,7 +183,7 @@ N050 · Five per cent. That's the conversion premium. Why does he pay it?
 N051 · Because the paper protects him. If the shares fall, he still has a bond that pays interest.
 > 7 C: "a FLOOR below him"
 
-N052 · And careful with the word below the line. You divide by the conversion value, not by the market price. With twelve hundred sixty below, you'd get four point seven six. That's in the options too.
+N052 · And be careful with the number you divide by. You divide by the conversion value, not by the market price. With twelve hundred sixty below, you'd get four point seven six. That's in the options too.
 > 7 B: "✗ 60 ÷ 1,260 = 4.76%"
 
 
@@ -252,7 +252,7 @@ N071 · Four. All papers turn into shares. Is there a redemption reserve?
 N072 · No.
 > 9 C: "✗"
 
-N073 · Five. More than how many people, so that there must be a trustee?
+N073 · Five. Above how many people must there be a trustee?
 > 9 C: "Q5. TRUSTEE: > ?" · H: 4 s
 
 N074 · Five hundred.
