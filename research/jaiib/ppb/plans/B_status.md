@@ -8,7 +8,7 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B01 Principles, risks, borrowers | principles, borrowers | | B01b Term loan, working capital, non-fund, leasing · B01c Factoring, export credit, CP (split 25 Dec) | the rest of B01 |
 | B02 Cash credit, drawing power, overdraft | 1-2 | | B02b Appraisal, Cs, bureaus, ratios · B02c Project cost, break-even, DSCR (split again 25 Dec) | the rest of B02 |
 | B03 Gross and net, operating cycle | 1-2 | | B03b Turnover method, cash budget · B03c Gap and Tandon (split again 25 Dec) | the rest of B03 |
-| B04 Interest and how much one borrower may take | 1-3 | | B04b Running the loan: terms, sanction, watching | 4-7 of B04 |
+| B04 The price of a loan | interest | | B04b Exposure limits, capital · B04c Terms, monitoring, closure (split again 25 Dec) | the rest of B04 |
 | B09 Pledge, hypothecation, lien, set-off | 1-2 | | B09b Mortgage and registering the charge | 3-4 of B09 |
 | B12 Early signs, restructuring, wilful defaulters | 1-3 | | B12b DRT, SARFAESI, ARCs | 4-7 of B12 |
 | B15 The surety: rights and discharge | 1-4 | | B15b Bank guarantees and deferred payment | 5-8 of B15 |
