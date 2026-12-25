@@ -32,7 +32,7 @@ N005 · Some may take deposits for a fixed time. Most of them take none at all.
 N006 · Then why do we need them? Because they go where no bank goes. The truck with one owner, the woman with a loom. The law speaks of credit to the last mile. Of all loans to small firms, nearly twelve in a hundred come from them.
 > 2 C: "Role: LAST-MILE CREDIT, unbanked and underserved · 11.7% of bank + NBFC credit to MSMEs"
 
-N007 · And measured against everything that the country produces in a year, their loans were thirteen point six per cent, in the year up to March twenty twenty-four.
+N007 · And measured against the G-D-P, everything the country produces in a year, their loans were thirteen point six per cent, in the year up to March twenty twenty-four.
 > 2 C: "NBFC credit = 13.6% of GDP (2023-24)"
 
 
@@ -50,7 +50,7 @@ N010 · And a Nidhi, where only the members save and borrow among themselves, be
 N011 · And housing finance companies? They once belonged to the National Housing Bank. Since August twenty nineteen the RBI makes the rules for them.
 > 3 C: "HOUSING FINANCE COMPANY → RBI (since August 2019; before: NHB)"
 
-N012 · And there are firms which aren't finance companies at all, even if they lend something now and then. Whoever mainly farms, makes things, trades with goods, or builds houses.
+N012 · And there are firms which aren't finance companies at all, even if they lend something now and then. A company that mainly farms, makes things, trades in goods, or builds houses is not an N-B-F-C.
 > 3 C: "✗ Not an NBFC: main business = FARMING · INDUSTRY · TRADE in goods or services · REAL ESTATE"
 
 N013 · Three names. A chit fund, a housing finance company, and a stock broker. For which one does the RBI make the rules?
@@ -68,7 +68,7 @@ N015 · A shopkeeper lends to his neighbours. A cement company has money in shar
 N016 · More than half of what you own must be loans, shares and such things. And more than half of what you earn must come from them. Both at once. Then you are an N-B-F-C.
 > 4 C: "1. FINANCIAL ASSETS > 50% of total assets AND 2. income from them > 50% of gross income"
 
-N017 · Our old company had loans of sixty crore, and everything together seventy-five. That is eighty per cent. It earned nine crore, and seven of them from interest. Again more than half. So we had to go to the RBI.
+N017 · Our old company had loans of sixty crore, and everything together seventy-five. That is eighty per cent. It earned nine crore, and seven crore of that came from interest. Again more than half. So we had to go to the RBI.
 > 4 B: "60 ÷ 75 = 80% ✓ · 7 ÷ 9 = 78% ✓ → NBFC"
 
 N018 · And now another one. Of its assets sixty per cent are loans. But of its income only forty per cent come from them, the rest from selling tractors. Is it an N-B-F-C?
@@ -83,7 +83,7 @@ N020 · Whoever is one needs a certificate. From whom, and under which law? This
 N021 · And the RBI can take it away again. If the company stops its business, breaks the conditions, or hides its books. Then it may appeal within thirty days to the Central Government.
 > 4 C: "Cancelled by RBI, after a hearing · APPEAL: CENTRAL GOVERNMENT, 30 DAYS"
 
-N022 · There is a new exception, and it came up already. Some companies only move the money of one family. They take no money from the public, and they have no customers. If their group stays below one thousand crore, they need no certificate.
+N022 · There is a new exception, and it came up already. Some companies only move the money of one family. They take no money from the public, and they have no customers. The rule book calls it an N-B-F-C without public funds and customer interface. If their group stays below one thousand crore, they need no certificate.
 > 4 C: "TYPE I NBFC: no PUBLIC FUNDS + no CUSTOMER INTERFACE + group assets below ₹1,000 CRORE → no registration needed"
 
 N023 · But the RBI may still look at them, and punish them. The exemption isn't a hiding place.
@@ -98,23 +98,23 @@ N025 · It needn't register. But the RBI keeps its powers.
 
 ## The entry ticket
 
-N026 · How much of its own money must a finance company have? We call it net owned fund. And here the old books say two crore. For most, that's over.
+N026 · How much of its own money must a finance company have? We call it net owned fund. The old books say two crore for everybody. For most, that's over.
 > 5 C: "NET OWNED FUND (NOF)"
 
-N027 · There are three steps. Ten crore for the usual ones, those who lend, the micro lenders, and those who buy bills.
+N027 · Today there are three amounts, ten crore, two crore and three hundred crore. Ten crore is for the usual ones. Those who lend, the micro lenders, and those who buy unpaid bills, the factors.
 > 5 C: "₹10 CRORE: NBFC-ICC (investment and credit) · NBFC-MFI (micro finance) · NBFC-FACTOR"
 
-N028 · Older companies get time for it, until the thirty-first of March twenty twenty-seven. On the way there, the ordinary lender had to reach five crore by twenty twenty-five already, the micro lender and the factor seven.
+N028 · Older companies get time for it, until the thirty-first of March twenty twenty-seven. And there was a halfway mark in March twenty twenty-five. The ordinary lender had to be at five crore by then, the micro lender and the factor at seven crore.
 > 5 C: "Existing companies: by 31 March 2025: ICC ₹5 cr, MFI and Factor ₹7 cr · by 31 MARCH 2027: ₹10 cr"
 
-N029 · Two crore still holds for three small ones. The platform where people lend to people. The account aggregator. And the family company we just had.
+N029 · Two crore still holds for three small ones. The platform where people lend to people. The account aggregator, who carries your account data to a lender when you allow it. And the family company we just had.
 > 5 C: "₹2 CRORE: P2P platform · ACCOUNT AGGREGATOR · Type I"
 
 N030 · And three hundred crore for the very large tasks, for roads, ports and power. The infrastructure finance company, and the infrastructure debt fund.
 > 5 C: "₹300 CRORE: NBFC-IFC (infrastructure finance) · IDF-NBFC (infrastructure debt fund)"
 
 N031 · Two, ten, three hundred. Which one is it for a new gold loan company? And which one for an infrastructure debt fund?
-> 5 C: "New lending NBFC: ? · infrastructure debt fund: ?" · H: 6 s
+> 5 C: "New lending NBFC: ? · infrastructure debt fund: ?" · H: 9 s
 
 N032 · Ten crore. Three hundred crore.
 > 5 C: "₹10 crore · ₹300 crore"
@@ -128,16 +128,16 @@ N033 · Now to the floors. Eleven finance companies in Puttur, and one giant in 
 N034 · On the ground floor, the base layer, live the small ones. They take no deposits, and have less than one thousand crore.
 > 6 C: "BASE LAYER (BL): non-deposit-taking, assets BELOW ₹1,000 CRORE"
 
-N035 · One floor up, the middle layer. From one thousand crore on. And whoever takes deposits always lives here, even if he is tiny. Remember this sentence, it alone has decided many questions.
+N035 · One floor up, the middle layer. From one thousand crore on. And a company that takes deposits always lives here, even if it is tiny. Remember this sentence, it alone has decided many questions.
 > 6 C: "MIDDLE LAYER (ML): ₹1,000 CRORE and above · + EVERY DEPOSIT-TAKING NBFC, whatever its size"
 
 N036 · Above it the upper layer. Here something important has changed. Before, the RBI counted points, and the ten largest were always in. Since June twenty twenty-six it is simple. One lakh crore and more.
 > 6 C: "UPPER LAYER (UL): assets ₹1,00,000 CRORE and above (since 24 June 2026) · ✗ 'top 10' and scoring = old rule"
 
-N037 · Whoever comes up there must stay for five years at least. After three months he needs a plan from his Board, and after two years he must fulfil everything.
+N037 · A company that comes up there must stay for at least five years. Within three months its Board needs a plan for the move. And within two years it must meet all the rules of the upper layer.
 > 6 C: "UL: Board policy in 3 MONTHS · full compliance in 24 MONTHS · stays at least 5 YEARS"
 
-N038 · And right at the top there is a floor where nobody lives. The top layer is to stay empty. Only if the RBI sees that one from the upper floor has become a danger for all, then he must move up there.
+N038 · And right at the top there is a floor where nobody lives. The top layer is to stay empty. Only if the RBI sees that a company on the upper floor has become a danger for the whole system, it must move up there.
 > 6 C: "TOP LAYER (TL): ideally EMPTY · only if RBI sees a substantial rise in SYSTEMIC RISK → higher capital, closer supervision"
 
 N039 · If several companies belong to one group, you add up their assets. Four companies with three hundred crore each are twelve hundred. So all of them live one floor higher.
@@ -158,7 +158,7 @@ N042 · Some have their floor for ever, no matter how big they grow. It depends 
 N043 · Always on the ground floor, four. The people-to-people platform, P-two-P. The account aggregator. The holding company of a bank. And the family company without public money and customers.
 > 7 C: "ALWAYS BASE: P2P · ACCOUNT AGGREGATOR (AA) · NOFHC (non-operative financial holding company) · Type I"
 
-N044 · Why are they allowed to stay below? Because they hardly risk anything of their own. The platform brings two people together. The aggregator only carries papers.
+N044 · Why are they allowed to stay below? Because they hardly risk anything of their own. The platform brings two people together. The aggregator only passes on account data, with permission.
 > 7 S: two people, a bridge between them
 
 N045 · Always on the middle floor, two. The infrastructure debt fund, and the standalone primary dealer, who trades in Government paper.
@@ -191,22 +191,22 @@ N052 · Four of these companies are asked by name. First, the micro lender. He g
 N053 · And all the instalments of this family together may not eat up more than half of its income. If it pays back early, there is no penalty. Of the lender's assets, seventy-five per cent must be such loans.
 > 8 C: "All repayments ≤ 50% of monthly income · NO prepayment penalty · ≥ 75% of assets = microfinance loans"
 
-N054 · Second, the one for infrastructure. Again seventy-five per cent, in roads and power. A rating of at least A. Fifteen per cent capital, and ten of it Tier one.
+N054 · Second, the infrastructure finance company. Again seventy-five per cent of its assets, here in things like roads and power. It needs a rating of at least A. And its capital must be fifteen per cent, ten of that in Tier one.
 > 8 C: "NBFC-IFC: ≥ 75% infrastructure loans · NOF ₹300 crore · rating at least 'A' · CAPITAL 15%, Tier 1 10%"
 
 N055 · Third, the platform. It lends nothing itself, and promises nothing. One person may lend at most fifty lakh over all platforms, and one person may borrow at most ten lakh.
 > 8 C: "P2P: only an INTERMEDIARY · lender: max ₹50 LAKH in all · borrower: max ₹10 LAKH in all"
 
-N056 · From one lender to one borrower fifty thousand rupees, and for three years at the longest.
+N056 · From one lender to one borrower the limit is fifty thousand rupees. And the loan may run for three years at the longest.
 > 8 C: "one lender → one borrower: ₹50,000 · max 36 MONTHS"
 
-N057 · And fourth, the aggregator. With your consent, and only with it, he brings your account data to the one who needs them.
+N057 · And fourth, the aggregator. With your consent, and only with it, it brings your account data to the lender who needs it.
 > 8 C: "ACCOUNT AGGREGATOR: shares data only with the customer's CONSENT"
 
 N058 · And the factor, who buys unpaid bills, has his own fifty-fifty. Half of the assets and half of the income must come from factoring.
 > 8 C: "NBFC-FACTOR: at least 50% of assets AND 50% of income from factoring"
 
-N059 · One last number, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
+N059 · And one rule for all kinds, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
 > 8 C: "CORE SYSTEM (CFSS, like CBS): middle and upper layer, 10 OR MORE branches · by 30 September 2025"
 
 N060 · Kanakapura Finance is on the middle floor and has nine branches. In June it opens two more. Does it need the core system then? And how much may a family earn for a micro loan?
@@ -305,7 +305,7 @@ N087 · Tell it now to somebody who wasn't here. The four floors, from below. Wh
 N088 · Base, below one thousand crore and no deposits. Middle, from one thousand crore, and everybody with deposits. Upper, from one lakh crore. And the top is empty.
 > 11 C: "BL < ₹1,000 cr · ML ≥ ₹1,000 cr + all deposit-taking · UL ≥ ₹1,00,000 cr · TL empty"
 
-N089 · And the three entry tickets?
+N089 · And the three amounts for net owned fund?
 > 11 C: "NOF: 3 steps?" · H: 6 s
 
 N090 · Two, ten, three hundred crore.

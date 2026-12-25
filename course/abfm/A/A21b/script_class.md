@@ -1,6 +1,6 @@
 # A21b · "One Evening, Forty Branches: Projects, Quality, Scorecard and IT" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8/8.5/8.5/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener r1 clarity 8, flow 8.5, exam 8.5; every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 8.5 / 8.5 / 9 · Gemini 3 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A6.8 (part 2), A6.9 — PERT and CPM, TQM, balanced scorecard; controlling and information technology.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Noor, Deepa, Ganapati); see `story_A.md`. Case: Bababudan Commercial Bank, Kadur (Vanitha, Suresh).
@@ -89,7 +89,7 @@ N022 · Whoever looks only at the end pays twice. Once for the mistake, and once
 N023 · And his circle was asked too. Plan, do, check, act. And then again from the front.
 > 4 C: "PDCA cycle: PLAN · DO · CHECK · ACT"
 
-N024 · The whole house together, always a little better, this is total quality management. T-Q-M. It has come more often than anything else in this class.
+N024 · The whole firm working together, a little better every day, that is total quality management. T-Q-M. It has come more often than anything else in this class.
 > 4 C: "TQM: TOTAL QUALITY MANAGEMENT = continuous improvement by the WHOLE organisation"
 
 N025 · Eight things belong to it. Let us walk through our change-over with them. It begins with the customer. Everybody takes part. You look at the process, not at the guilty man. And everything hangs together in one system.
@@ -155,13 +155,13 @@ N042 · Out of these numbers, the branch manager gets his reports every morning.
 N043 · Ranjani asks, what happens if I close two branches? For that you need something that calculates with you. A decision support system, D-S-S.
 > 6 C: "DSS, DECISION SUPPORT SYSTEM: 'what if' · SEMI-STRUCTURED and unstructured decisions"
 
-N044 · And right at the top, the chief in Panaji sees one page with five lamps. The executive information system, E-I-S.
+N044 · And right at the top, the chief in Panaji sees one dashboard page with five status lights. The executive information system, E-I-S.
 > 6 C: "EIS, EXECUTIVE INFORMATION SYSTEM: dashboards for TOP management"
 
 N045 · And if all departments live in one single system, with one single memory, we call it E-R-P, enterprise resource planning.
 > 6 C: "ERP, ENTERPRISE RESOURCE PLANNING: all functions, ONE database (word coined by Gartner, 1990)"
 
-N046 · The computer is quick, and it rings the bell by itself. But it can also crash, or be broken into. If that happens, the country has one cyber security office for it, CERT-In.
+N046 · The computer is quick, and it raises alerts on its own. But it can also crash, or be broken into. If that happens, the country has one cyber security office for it, CERT-In.
 > 6 C: "IT in control: + real time, accurate, automatic alerts · − cyber attack, downtime, staff fear · CERT-In: national agency for incidents"
 
 N047 · So the computers themselves must be controlled. For this there is a framework, COBIT. The long name was asked, control objectives for information and related technologies. It comes from an association called ISACA.
@@ -176,7 +176,7 @@ N049 · Doesn't it sound familiar? Plan, do, run, check. It is our whole Module 
 N050 · Two neighbours you should only know by sight. ITIL is for good service from the IT people. And COSO is for internal control, with five parts, from the control environment to monitoring.
 > 6 C: "ITIL: IT SERVICE management · COSO: INTERNAL CONTROL, 5 parts: environment, risk assessment, control activities, information, monitoring"
 
-N051 · A cashier's deposit entry, and the five lamps of the chief. Which system is each?
+N051 · A cashier's deposit entry, and the chief's one-page dashboard with five status lights. Which system is each?
 > 6 C: "Deposit entry → ? · chief's dashboard → ?" · H: 6 s
 
 N052 · Transaction processing, and the executive information system.

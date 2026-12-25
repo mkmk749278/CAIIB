@@ -1,4 +1,4 @@
-# Voice parts from `course/brbl/B/B18/script_class.md`
+# Voice parts from `/home/user/CAIIB/course/brbl/B/B18/script_class.md`
 
 One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
 same voice and settings for every part.
