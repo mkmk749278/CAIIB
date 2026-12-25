@@ -36,11 +36,11 @@ N006 · And the third are simply entered with the Registrar. Where does Raghu's 
 N007 · There, among the registered.
 > 2 C: "REGISTERED company"
 
-N008 · SBI, the East India Company, and a tea shop private limited. Which is statutory, which chartered, and which registered?
+N008 · Three examples. SBI, the East India Company, and a tea shop private limited. Which one is chartered, which one is registered, and which one is statutory?
 > 2 C: "SBI = ? · EAST INDIA COMPANY = ? · TEA SHOP PVT. LTD. = ?" · H: 6 s
 
-N009 · Statutory, chartered, registered.
-> 2 C: "STATUTORY · CHARTERED · REGISTERED"
+N009 · The East India Company is chartered, the tea shop is registered, and SBI is statutory.
+> 2 C: "EAST INDIA COMPANY = CHARTERED · TEA SHOP = REGISTERED · SBI = STATUTORY"
 
 N010 · Which Act counts first for the State Bank?
 > 2 C: "STATE BANK → first which Act?" · H: 4 s
@@ -87,7 +87,7 @@ N022 · He has a hundred eighty days for it. If he misses them?
 N023 · A fine of fifty thousand for the company, and a daily one for the officers.
 > 3 C: "company ₹50,000 · officers ₹1,000 a day, at most ₹1 LAKH"
 
-N024 · So Priyanka, before the first loan to a new company, what do you ask for?
+N024 · So in the bank, before the first loan to a new company, which paper do you ask for?
 > 3 C: "BANKER: new company wants a loan → ask for ?" · H: 4 s
 
 N025 · This declaration.
@@ -213,7 +213,7 @@ N061 · Limited.
 N062 · A firm wants to become a member there. Possible?
 > 6 C: "a FIRM as a member → allowed?" · H: 4 s
 
-N063 · Here, yes.
+N063 · Normally a partnership firm can't be a member of a company. But in a section eight company, yes.
 > 6 C: "✓ in a SECTION 8 company"
 
 N064 · And if it's shut one day and there's money left?
@@ -222,7 +222,7 @@ N064 · And if it's shut one day and there's money left?
 N065 · Not to the members. To another one of its kind, or into the insolvency fund.
 > 6 C: "another SECTION 8 company · or the INSOLVENCY fund · ✗ members"
 
-N066 · And one that's only sleeping, because it's waiting for a project? It can be registered as dormant. After five years of sleep the Registrar strikes it off.
+N066 · And what about a company that's only waiting for a future project, with no real business yet? It can be registered as dormant, that means sleeping. After five years of sleep the Registrar strikes it off.
 > 6 C: "DORMANT company: no real business yet · struck off after 5 YEARS"
 
 N067 · And can you change from one kind into another later?
@@ -258,7 +258,7 @@ N075 · Six thousand.
 N076 · Four. A third one's called section eight, and wants to share its profit at Christmas. May it?
 > 7 C: "Q4. = ?" · H: 4 s
 
-N077 · It may not.
+N077 · No. The profit stays in the company, for its good purpose.
 > 7 C: "✗ no DIVIDEND"
 
 N078 · Five. A public company with six founders?

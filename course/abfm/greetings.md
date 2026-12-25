@@ -81,3 +81,5 @@
 | D10 | The card lies on the workbench, between screws. Saldanha, private equity. Kabir… | In her bag she has seven brochures from funds, all glossy, and all unread. | Kovai Medtech (Lakshmi) and Erode Spinning Mills (Rohan) |
 | D11b | Mr. Saldanha has come himself. He sits on the plastic chair in… | They look into every drawer. | Noyyal Forgings (Siddharth, Vivekanand) |
 | D07b | Loss, fifty lakh. That's written on the small paper, with the stamp… | Ponnappa takes a new sheet and draws four boxes on it. | Dewas Scan Labs (Shreya, Devendra) |
+| D06b | Her name's Charulata, and her paper has nine pages. On the first… | Now comes the money in portions, and the tax office. | Punjai Solar Pumps (Devaki, Iqbal) |
+| D06 | Forty-one slides. Yazhini has been working on them for two nights. The… | And read mine before you sign them. | Karamadai Leaf Plates (Vennila, Suresh) |

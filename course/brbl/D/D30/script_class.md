@@ -27,7 +27,7 @@ N003 · Ten questions about these in one single paper, that's happened. They alw
 N004 · On the first sheet nothing changes in the grove. She stays there, and promises, I'll pay it myself. And if I don't, you may have it sold by the court.
 > 2 C: "stays in the GROVE · promises PERSONALLY to pay · default: SOLD through the court"
 
-N005 · That's the simple mortgage. Clause b.
+N005 · That's the simple mortgage. Section fifty-eight of the Transfer of Property Act, clause b. All six stand in this one section, each with its own letter.
 > 2 C: "SIMPLE MORTGAGE = 58 ( b )"
 
 N006 · Who has possession? Does she promise? What may the bank do?
@@ -48,7 +48,7 @@ N009 · Simple.
 N010 · On the second sheet it says, I sell you the grove. But only for show. If I pay by the first of June, the sale's off. If I don't, it's final.
 > 3 C: ""SOLD", only for show · pays by 1 JUNE → sale VOID · doesn't → sale FINAL"
 
-N011 · Or, when I've paid, you sell it back to me. That's the third way to write it. It's the mortgage by conditional sale. Clause c, and this letter's been asked at least fifteen times.
+N011 · Or there's a third way to write it. When I've paid, you sell it back to me. It's the mortgage by conditional sale. Clause c, and this letter's been asked at least fifteen times.
 > 3 C: "MORTGAGE BY CONDITIONAL SALE = 58 ( c ) · also: buyer sells it BACK on payment"
 
 N012 · Where does this condition have to stand? In a letter beside it?
@@ -165,7 +165,7 @@ N045 · No. It only tells what's happened.
 N046 · And if the paper itself says, I hereby mortgage?
 > 6 C: "paper itself CREATES the mortgage → register?" · H: 4 s
 
-N047 · Then it has to be.
+N047 · Then it has to be registered.
 > 6 C: "✓ must be REGISTERED"
 
 N048 · Afterwards another bank gets a registered mortgage on the same grove. Who's first?
@@ -195,7 +195,7 @@ N054 · And if the exam offers you an American mortgage?
 N055 · Doesn't exist here.
 > 7 C: "✗"
 
-N056 · Or a guarantor mortgage? Raghu mortgages his own shed for his mother's loan.
+N056 · And if Raghu mortgages his own shed for his mother's loan? Some call it a guarantor mortgage. Is that a seventh kind?
 > 7 C: ""GUARANTOR mortgage" → a seventh kind?" · H: 4 s
 
 N057 · No. It's one of the six, together with a guarantee.
@@ -309,7 +309,7 @@ N088 · Anywhere in India.
 N089 · We'll take the fifth, says Priyanka. Nagaveni takes the deed out of her sari bag and lays it on the desk. It's still warm. Now go through the six once more, each one with its picture.
 > 11 C: "( b ) to ( g ): 6 NAMES + 1 picture each" · H: 26 s
 
-N090 · With B she stays and promises. C's sold for show. With D the bank picks. E, she promises, and gets it back when she's paid. F's only the deed. And G's none of these.
+N090 · Clause b. She stays and promises. Clause c. It's sold only for show. Clause d. The bank sits in the grove and takes the fruit. Clause e. She promises, and gets it back when she's paid. Clause f. Only the deed. And clause g. None of these.
 > 11 M: "58 ( b ) SIMPLE: stays, personal, court sale | ( c ) CONDITIONAL SALE: sold for show, same document, not personal, FORECLOSURE | ( d ) USUFRUCTUARY: lender in possession, fruits, not personal, no sale, no foreclosure | ( e ) ENGLISH: personal + absolute transfer + back, SALE | ( f ) TITLE DEEDS: no registration, notified town ( State ), land anywhere, SALE | ( g ) ANOMALOUS: mixture, by the deed"
 
 N091 · Draw the six groves on a sheet, one small picture for each, without a word. And in a week see whether you still know them all.

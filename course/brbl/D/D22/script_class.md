@@ -78,7 +78,7 @@ N019 · A soil expert writes in it, the ground's excellent. He's Raghu's partner
 N020 · No. The expert has to be independent, and agree in writing.
 > 3 C: "✗ must be INDEPENDENT + written CONSENT"
 
-N021 · And if you've promised, I'll build a biscuit factory with it, and then you want a hotel? You need a special resolution, two newspapers, and whoever doesn't like it has to be able to get out.
+N021 · And if you've promised, I'll build a biscuit factory with it, and then you want a hotel? You need a special resolution, a notice in two newspapers, and an exit offer for the shareholders who are against it.
 > 3 C: "change the PROMISED use: SPECIAL RESOLUTION + 2 NEWSPAPERS ( 1 English, 1 local ) + EXIT for those against it"
 
 N022 · May he use the money meanwhile to play with shares of other listed companies?
@@ -102,7 +102,7 @@ N026 · Why's it called that? On its first page there's a warning printed in red
 N027 · People then bid, between ninety and a hundred, and so he finds out the price. That's called book building.
 > 4 C: "people BID in a price band = BOOK BUILDING"
 
-N028 · And three days before the offer opens it has to be with the Registrar. A key in one paper said thirty. That's wrong. The offer opens on the tenth. By when must it be there?
+N028 · And three days before the offer opens it has to be with the Registrar. The answer key of one old paper said thirty. That's wrong. The offer opens on the tenth. By when must it be there?
 > 4 C: "RED HERRING filed with the REGISTRAR at least 3 DAYS before the offer OPENS · opens on the 10th → by ?" · H: 5 s
 
 N029 · By the seventh.
@@ -174,7 +174,7 @@ N048 · And now a clever man. He doesn't offer the shares to the public. He give
 N049 · Yes. It's deemed to be one.
 > 6 C: "✓ DEEMED PROSPECTUS ( section 25 )"
 
-N050 · It's taken to be so if he offers them within six months, or before the company's got its whole money.
+N050 · It's taken to be so if he offers them within six months, or before the company has received the full payment.
 > 6 C: "if offered within 6 MONTHS of allotment, or before the company is fully PAID"
 
 N051 · Price missing. For a whole year. Short, with the form. Through a middleman. Which four are these?
@@ -213,10 +213,10 @@ N061 · And where does all this money lie in the meantime? In Raghu's current ac
 N062 · In a separate account, with a scheduled bank. That's where you come in.
 > 7 C: "SEPARATE account in a SCHEDULED BANK ( section 40 )"
 
-N063 · And before all of it he has to ask a stock exchange whether it'll let him in.
+N063 · And before all of it he has to ask a stock exchange for permission to list the shares.
 > 7 C: "BEFORE the offer: apply to a STOCK EXCHANGE, name it in the prospectus"
 
-N064 · Then he gives out the shares, and he tells the Registrar how many.
+N064 · Then he allots the shares, and he files a return of allotment with the Registrar.
 > 7 C: "after it: RETURN OF ALLOTMENT to the REGISTRAR"
 
 
@@ -306,5 +306,5 @@ N089 · Red herring without the price, shelf for a year, abridged with the form,
 N090 · Look up a company that's just offering its shares. Which kind of prospectus is it, and on which day does it open?
 > 10 C: "Your task: 1 offer in the news → which KIND? opens when?"
 
-N091 · Raghu writes his first sentence. Already now we sell in all of India. Nagaveni reads over his shoulder. But that isn't true yet. Oh, says Raghu, but soon it will be.
+N091 · Raghu writes his first sentence. We already sell all over India. Nagaveni reads over his shoulder. But that isn't true yet. Oh, says Raghu, but soon it will be.
 > 10 C: "Next time: a FALSE sentence in the prospectus: who PAYS?"

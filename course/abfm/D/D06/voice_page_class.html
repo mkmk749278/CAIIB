@@ -1,0 +1,150 @@
+<title>D06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/D/D06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Forty-one slides + What Friday is for + The story of an onion + What one farmer is worth + The rest of the ten + A van drives through the small towns + Not everything comes from the same house + Case: plates from leaves + Six stickers on the van + Friday, a quarter past eleven (N001–N079)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N079", "text": "Forty-one slides. Yazhini has been working on them for two nights. The motor, the fan, the wiring plan, a photograph of the wiring plan. Mr. Ponnappa has fallen asleep at number nine. When it gets dark, he opens his eyes. How long do you have on Friday? Ten minutes. Then you've four slides a minute, he says. By then I'm asleep again. What do you want them to do at the end? They should give us the ten crore, says Yazhini. No. On Friday nobody gives anybody ten crore. So what does one want on Friday? Today, how you pitch your firm in ten minutes. And which start-up competitions and touring programmes there are in this country, for this came in the paper twenty times. In ten minutes nobody buys a part of a company. If it goes well, what's the best thing you can hope for in the end? That they say, come again, and bring your papers. The pitch opens the door to the next meeting, not to the bank account. So how long may it be? Ten to fifteen slides, in ten to twenty minutes. There's a rule of thumb from an American called Guy Kawasaki, and it's easy to keep. Ten, twenty, thirty. Ten slides, twenty minutes. And the thirty, what do you think that is? The size of the letters. So that an old man in the last row can read them too. And there are two relatives. A very short one, for thirty seconds in a lift, called an elevator pitch. And a very thick one, a locked room with every paper that the firm has. Where does the wiring plan belong, then? In the lift, on the slides, or in that room? In the locked room. The data room. Then tell me, says Mr. Ponnappa. Not the motor. Whom does it hurt? Yazhini thinks. My uncle, she says. Last year he threw away three tons of onions, because it rained on the fourth day. There's your first slide. The second one's the dryer, in one picture, and a tray of dried onions that goes round the room. Everybody may eat. And the third says how large the whole thing can get. Kabir has written, India has fourteen crore farmers. If only one in a hundred buys a dryer. Mr. Ponnappa has closed his eyes again. Never do that. Count from below, from your own street. How many farmers in this country grow so many onions that a dryer pays? Let's say two lakh. That's the whole field. That's the total addressable market, TAM. How many of them can we reach at all, with our van and our mechanic? In Tamil Nadu and Karnataka, forty thousand. That's the serviceable available market, SAM. And how many will really buy in three years, if we're honest? That's what we can obtain, the serviceable obtainable market. Fifteen hundred, says Kabir. This is the SOM. At one lakh rupees for a dryer. How much money is that? Fifteen crore. And on this number an investor builds, not on the fourteen crore farmers. So put the three in a row, the largest first. TAM, SAM, SOM. What's the O in the last one? Obtainable. What you can really get. The next slide decides nearly everything, and it's about one single customer. How much does it cost Thulir to win one farmer? That's the customer acquisition cost, CAC. A van, a tray of onions, a phone call. Four thousand rupees. And how much does he bring in all his years, after all costs? That's called the lifetime value. The dryer, and the spare parts, and his brother who wants one as well. Fourteen thousand. How many times is that what he cost? Three and a half times. Three's considered healthy. And if it were less than one? Then each new customer makes you poorer. The more you sell, the sooner you're finished. You could also ask, how many leave again? If ten of a hundred farmers send their dryer back each year, that's called churn. Would you put it on the slide, or keep quiet about it? Show it. If they find it out by themselves, you've lost. Now it goes quickly. Who's already bought, that's traction. How you sell. And then, who are your rivals? Yazhini has written, we have none. What do you think an investor hears? That she hasn't looked. There's always a rival. For onions it's the sun, and the sun is free. Then the people. Early on, that's what counts most, who's behind it. And at the end a slide that so many forget out of shyness, the ask. How much do we want, for how long will it last, and what will be different then? Thulir wants ten crore. Four and a half for the machine, three and a half for selling, two for people. Is that enough for the slide? Nearly. Say what you'll have achieved by then. Fifteen hundred dryers in the fields. Put them back into order. Problem, ask, market, solution. What comes first, and what comes last? The problem, the solution, the market. And the ask at the very end. On the way to Chennai, a coloured van overtakes the bus. Startup India Yatra, it says on it. Yatra, a journey. It comes with workshops, and looks for people with ideas, in colleges and market halls. But not everywhere. In Mumbai and Delhi you'll never see it. Why, do you think? Because there's enough there. It goes to the second and third tier of cities. This was asked eight times, and the wrong sentence always says, tier one. And what's the van for? To hand out loans? To check tax papers? Or to find people with ideas, and bring them to an incubator? To find innovators. Who's behind it, you know already, DPIIT. And now one that deceived even an answer key. There's a programme for women who found firms. It's called WING. In the key it said that it comes from SIDBI, the bank for small industries. True? No. It comes from DPIIT as well, as a part of Startup India. In full, women capacity development program. If you want to find a mentor, there's a portal called MAARG, the way. And on the sixteenth of January each year it's National Startup Day. You know why it's just that date. On that day the plan began. DPIIT also gives a prize each year, the National Startup Awards. To good start-ups, and also to those who help them, incubators and so on. If Thulir wins it, may it leave out the audit then? No. A prize is a prize. Now careful, because the next ones come from other government bodies. NITI Aayog has the Atal Innovation Mission. It puts small workshops into schools, with a soldering iron and a printer. They're called tinkering labs. And incubation centres in universities. And each year, the incubators themselves compete against each other. This is called the incubator grand challenge. Which house runs it? NITI Aayog too. INSPIRE belongs to the Department of Science and Technology. It pays young people to study and to do research. And a night in which students solve tasks from ministries, that's the Smart India Hackathon. A girl from Sivakasi wants to become a chemist. Which of these two is for her? INSPIRE. And two competitions that came by name in the exam. One's about cows and milk, with the Department of Animal Husbandry. The other one looked for something to replace the plastic that you use only once. Only for food packing, or for everything? For everything, also for collecting it and making new things from it. Now four sentences, as in the paper. The Yatra goes to tier two and three. NITI Aayog runs the incubator challenge. SIDBI runs WING. INSPIRE is for science. Which one's wrong? The third. Five marks from Karamadai. Vennila presses plates from areca leaves. She wants to take part in a competition, and her brother Suresh has made fifty slides. In them it says, there's nobody else who makes such plates. One new shop costs her two thousand rupees to win, and brings her one thousand eight hundred in all its years. Question one. Fifty slides for fifteen minutes. What do you advise her? Ten to fifteen. The rest goes into the data room. Question two. A shop brings her eighteen hundred, and it costs two thousand to win one. What's the ratio, and what's wrong with it? Zero point nine. She loses on every new one. Question three. Who's her rival, although nobody else presses leaves? Paper and plastic plates. Question four. Which women's programme fits her, and from which house? WING, from DPIIT. Question five. What did she forget on her last slide, if it only says thank you? The ask. Six stickers on the van. One. Tier one, or tier two and three? Two and three. Two. The market that you can really get in three years. Three letters. SOM. Three. Tinkering labs in schools. Which mission? Atal Innovation Mission. Four. Thirty seconds between two floors. What's it called? Elevator pitch. Five. The mentor portal? MAARG. Six. National Startup Day? The sixteenth of January. Now tell me about your own bank in one minute. Whose pain, what do you do about it, how many people need that, what's one worth, and what do you want from me? If you stumbled over the number of people, you're in good company. Nearly everybody does. Explain your job to a child, in one minute. If the child asks something, you've done it right. Yazhini had ten slides, and the tray with the onions was empty after three minutes. In the last row, a woman in a grey saree wrote something down. Afterwards she came to the front. I liked the uncle, she said. Send me your papers. And read mine before you sign them."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

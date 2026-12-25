@@ -36,7 +36,7 @@ N006 · Who gives is the lessor. Who takes, the lessee. She's what?
 N007 · Lessor.
 > 2 C: "LESSOR"
 
-N008 · A thousand every month, how do we call it? And if he'd paid twenty thousand once, at the start?
+N008 · A thousand every month, what do we call that? And if he'd paid twenty thousand once, at the start?
 > 2 C: "every MONTH = ? · once at the START = ?" · H: 4 s
 
 N009 · Rent. And premium.
@@ -156,7 +156,7 @@ N042 · In which Act does it stand?
 N043 · In the Transfer of Property Act.
 > 6 C: "TRANSFER OF PROPERTY ACT, 1882"
 
-N044 · And if you know, was it goods?
+N044 · And you remember the Sale of Goods Act. Is such a claim goods?
 > 6 C: "is it GOODS?" · H: 4 s
 
 N045 · No.
@@ -204,10 +204,10 @@ N057 · Only if he promised it, and only for the day of the sale.
 
 ## Who may, and what's left out
 
-N058 · Three kinds of people may never buy a claim like this. Can you guess why?
-> 8 C: "✗ may NOT buy such claims = ?" · H: 4 s
+N058 · Three kinds of people may never buy a claim like this. Judges, lawyers, and the staff of a court. Can you guess why?
+> 8 C: "✗ may NOT buy such claims: JUDGES · LAWYERS · COURT officers ( section 136 ) → why?" · H: 4 s
 
-N059 · Judges, lawyers, and the staff of a court. They could make themselves work.
+N059 · They could make work for themselves.
 > 8 C: "✗ JUDGES · LAWYERS · COURT officers ( section 136 )"
 
 N060 · And some papers have their own rules, so this chapter doesn't count for them. Shares, debentures, cheques, bills of lading.
@@ -219,7 +219,7 @@ N061 · And marine and fire policies, and the transfer of life policies?
 N062 · Also not. They have the insurance law.
 > 8 C: "✗ INSURANCE law"
 
-N063 · And now your bank, Priyanka. It sells a hundred unsecured loans to another bank. Governed by which Act? In writing? Does a court have to agree?
+N063 · And now your bank, Priyanka. It sells a hundred unsecured loans to another bank. Is that under the Transfer of Property Act? Must it be in writing? And does a court have to agree?
 > 8 C: "bank sells UNSECURED loans: TRANSFER OF PROPERTY ACT? · in WRITING? · COURT approval?" · H: 5 s
 
 N064 · Yes, yes, and no.
@@ -264,7 +264,7 @@ N075 · No.
 N076 · Five. A judge in Koppal wants to buy such a debt. May he?
 > 9 C: "Q5. = ?" · H: 4 s
 
-N077 · He mayn't.
+N077 · No, he can't.
 > 9 C: "✗"
 
 

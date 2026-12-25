@@ -81,7 +81,7 @@ N019 · Now careful with the division. A firm's equity is worth a hundred crore,
 N020 · That those people also bring money. Sixty rupees each.
 > 4 C: "Warrant holders PAY the exercise price"
 
-N021 · So here is the better way, called the treasury stock approach. Add the cash they bring, and divide all the money by all the shares. What's one share worth?
+N021 · So here is the better way, called the treasury stock approach. Add the cash they bring, and divide all the money by all the shares. Take the calculator. What's one share worth?
 > 4 C: "20 lakh × 60 = 12 crore · ( 100 + 12 ) ÷ 1.20 = ? per share" · H: 20 s
 
 N022 · Twelve crore. A hundred twelve by one point two, ninety-three rupees thirty-three.
@@ -93,10 +93,10 @@ N023 · But here too something's missing. The warrant still runs for years, and 
 N024 · Ninety-two crore, and only by the old one crore. For the new ones one has already taken off their part. Ninety-two rupees.
 > 4 B: "OPTION VALUE METHOD = ( EQUITY − VALUE OF WARRANTS ) ÷ CURRENT SHARES = ₹92"
 
-N025 · And the same applies to the shares promised to employees?
+N025 · Do the shares promised to employees, the stock options, count the same way, or not at all?
 > 4 C: "ESOPs → same treatment?" · H: 4 s
 
-N026 · The very same.
+N026 · The very same way. They count too.
 > 4 C: "✓ ESOPs too"
 
 
@@ -168,7 +168,7 @@ N046 · But the last day was five years away. The share cost eight, so it was wo
 N047 · For time. In five years a lot can happen. So a price always has two parts. What you'd get now, that's the intrinsic value. The rest is time value.
 > 6 C: "PREMIUM = INTRINSIC VALUE + TIME VALUE"
 
-N048 · The share is at one hundred five, the strike at a hundred, and the option costs eight and a half. How much of this is time value?
+N048 · The share is at one hundred five, the strike, the price you may buy at, is a hundred, and the option costs eight and a half. How much of this is time value?
 > 6 C: "Intrinsic = 105 − 100 = 5 · time value = 8.50 − 5 = ?" · H: 7 s
 
 N049 · Three and a half. And the wife with the match, Akash asks? She'd have burnt money.
@@ -195,7 +195,7 @@ N054 · In words. The share times the first number. Minus the strike, brought to
 N055 · Sixty-four minus fifty-three point two, ten rupees eighty paise.
 > 7 B: "64 − 53.20 = ₹10.80"
 
-N056 · A second one, with the calculator again. The share two hundred, the first number zero point seven. The strike, already brought to today, one hundred eighty, and the second number zero point six. The call?
+N056 · A second one, with the calculator again. The share is two hundred, and the first number is zero point seven. The strike, already brought to today, is one hundred eighty, and the second number is zero point six. What's the call worth?
 > 7 C: "200 × 0.70 − 180 × 0.60 = ?" · H: 17 s
 
 N057 · One hundred forty less one hundred eight. Thirty-two.
@@ -237,7 +237,7 @@ N067 · Up as well. And more time?
 N068 · Usually both up. So higher volatility and more time help both calls and puts. Interest goes up?
 > 8 C: "INTEREST RATE ↑ → CALL ?" · H: 5 s
 
-N069 · The call up. You pay the strike only later, and later has become cheaper. The put goes down. And the last screw, the firm pays a big dividend. And the call?
+N069 · The call goes up. You pay the strike only later, and money paid later is worth less today. The put goes down. And the last screw, the firm pays a big dividend. And the call?
 > 8 C: "DIVIDEND ↑ → CALL ?" · H: 5 s
 
 N070 · The call down. The share falls after a dividend, and the holder of the option gets none of it.
@@ -324,7 +324,7 @@ N094 · A debt.
 
 ## What comes off before you divide?
 
-N095 · Imagine the last step of every valuation. You have the value of the business, and want the price of one share. What goes on top, and what comes off, before you divide?
+N095 · Imagine the last step of every valuation. You have the value of the business, and want the price of one share. What do you add, and what do you take off, before you divide?
 > 11 C: "Operating value → + ? − ? → ÷ shares" · H: 16 s
 
 N096 · On top, cash, and pieces of other firms. Off, the debts, the minority's part, and the value of all warrants and promised shares. Then by the old shares.

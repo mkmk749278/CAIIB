@@ -24,7 +24,7 @@ N003 · Today we'll see why the bank does this, when it mustn't, and what we do 
 
 ## Taken at the source
 
-N004 · The State doesn't like to wait until March, until everybody remembers his income. So whoever pays you takes a part off at once, and sends it to the State. In full words?
+N004 · The State doesn't like to wait until March, until everybody remembers his income. So whoever pays you takes a part off at once, and sends it to the State. That's T-D-S. What do the three letters stand for?
 > 2 C: "TDS = TAX ? AT ?" · H: 5 s
 
 N005 · Tax deducted at source. It's taken when the money's paid, or when it's written into your account, whichever comes first. We credited Rukmini's interest on the thirty-first of March, and she drew it out in June. When did we have to deduct?
@@ -135,7 +135,7 @@ N034 · And interest on a bad loan. Krishna Rice Mills owes us interest that we'
 N035 · No. Only when it really comes in, or when we've written it into our profit. Whichever is first.
 > 7 C: "✗ s. 56: when RECEIVED or CREDITED to profit and loss, the earlier"
 
-N036 · And two things for our customers. A shop with a turnover of over one crore needs a tax audit, an accountant who checks the books. If nearly nothing goes in cash, only from ten crore. A doctor or a lawyer, from fifty lakh.
+N036 · And two things for our customers. A shop with a turnover of over one crore needs a tax audit, an accountant who checks the books. If nearly nothing goes in cash, only above ten crore. A doctor or a lawyer, from fifty lakh.
 > 7 C: "TAX AUDIT, s. 63: turnover > ₹1 CRORE · > ₹10 crore if cash ≤ 5% · PROFESSION > ₹50 LAKH"
 
 N037 · And nobody may borrow twenty thousand rupees or more in cash. Shivappa's uncle gave sixty thousand, in notes. Was that allowed?
@@ -231,7 +231,7 @@ N062 · Two. By the fifteenth of December, how much of the advance tax?
 N063 · Seventy-five per cent.
 > 11 C: "75%"
 
-N064 · Three. A co-operative society. From where on is cash deducted?
+N064 · Three. A co-operative society. Above how much cash in a year does the bank deduct?
 > 11 C: "Q3. CO-OPERATIVE society: above ₹ ?" · H: 5 s
 
 N065 · Three crore.
@@ -261,7 +261,7 @@ N071 · No.
 N072 · Rukmini would like to explain it to her nine women. What does the bank take, from how much, and with which paper can you stop it? And what happens if you pay too little during the year?
 > 12 C: "TDS: from ? · rate ? · stopped by ? · rest paid as ?" · H: 20 s
 
-N073 · From fifty thousand interest, or one lakh from sixty on. Ten per cent, twenty without a PAN. Form one hundred twenty-one stops it, if you pay no tax at all. And what's still missing in the end, you pay yourself as self-assessment tax.
+N073 · Above fifty thousand of interest, or above one lakh for people of sixty and more. Ten per cent, twenty without a PAN. Form one hundred twenty-one stops it, if you pay no tax at all. And what's still missing in the end, you pay yourself as self-assessment tax.
 > 12 M: "TDS: interest > 50,000 / 60+ > 1,00,000 · 10%, no PAN 20% · cash > 1 crore 2%, co-op 3 crore · FORM 121 · TAN: form 134 / 135 | ADVANCE TAX ≥ 10,000: 15 · 45 · 75 · 100% · SELF-ASSESSMENT = rest | BANK: provision 8.5% + 10% rural · N-P-A interest when received or credited · audit 1 / 10 crore, 50 lakh · cash loan < 20,000 | NOTICE: present and future money, joint = equal, ignored → in default | APPEAL: Commissioner → ITAT ( facts ) → High Court ( law ) → Supreme Court"
 
 N074 · Look at your last deposit statement. Is there a small line with T-D-S on it? Now you know where it went.

@@ -128,7 +128,7 @@ def decide(jobs, st, now):
             h.pop('told', None); h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
     started = lambda k: jobs[k]['working'] >= held[k]['given'] - 60
     on = lambda g: [k for k in held if held[k]['g'] == g]
-    before = lambda o, k: (held[o]['given'], o) < (held[k]['given'], k)  # two jobs given in one round: one is first (24 Dec 2026: each waited for the other, for ever)
+    before = lambda o, k: (not jobs[o]['stage'], held[o]['given'], o) < (not jobs[k]['stage'], held[k]['given'], k)  # two jobs given in one round: one is first (24 Dec 2026: each waited for the other, for ever)
     for k in sorted(held, key=lambda k: held[k]['given']):
         h, j = held[k], jobs[k]; g = h['g']; late = None
         limit = (M['start_stage'] if j['stage'] else M['start']) * 60  # longer than the hourly look: a wake-up mail does not always arrive (25 Dec 2026)
@@ -180,7 +180,7 @@ def decide(jobs, st, now):
         turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
         old = heard_by(k, jobs, st); new_ears = [g for g in G if G[g].get('signed_in') and g not in old]
         if not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if ready(g) and len(on(g)) < CFG.get('hold', 2) and g not in old]  # how many jobs a list holds
+        can = [g for g in G if ready(g) and len(on(g)) < CFG.get('hold', 2) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
@@ -205,7 +205,7 @@ def line(n, k, j, h):
 
 
 def list_text(g, jobs, st, now):
-    mine = sorted((k for k in st['held'] if st['held'][k]['g'] == g), key=lambda k: st['held'][k]['given'])
+    mine = sorted((k for k in st['held'] if st['held'][k]['g'] == g), key=lambda k: (not (k in jobs and jobs[k]['stage']), st['held'][k]['given']))  # a stage video stands first
     head = f"""# Jobs of Gemini {g} · {clock(now)} IST
 
 Only these jobs are yours. Do them from the top, one at a time.
