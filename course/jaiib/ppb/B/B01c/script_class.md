@@ -18,7 +18,7 @@ N002 · Forty bills. The hotel pays each of them after ninety days. You had time
 
 > 1 C: "Homework: 40 bills, due in 90 days → money today?"
 
-N003 · He sells them. There are people who buy bills, and it is a trade of its own.
+N003 · He sells them. There are people who buy bills, and it is a trade of its own. So today we look at the ways to money that are not a normal bank loan.
 
 > 1 C: "Sell the receivables"
 
@@ -44,7 +44,7 @@ N008 · Now the one question that decides everything. What if the hotel goes ban
 
 > 1 C: "The hotel fails → who bears the loss?"
 
-N009 · There are two answers, and the contract says which one. In the first the factor comes back to Rudresh and says, give me my money again. That is with recourse.
+N009 · There are two answers, and the contract says which one. In the first, the factor comes back to Rudresh and says, give me my money back. That is with recourse.
 
 > 1 C: "WITH RECOURSE: the seller bears the default"
 
@@ -56,7 +56,7 @@ N011 · Rudresh sells bills for five lakh, eighty per cent at once, without reco
 
 > 1 C: "Rs 5 lakh · 80 % · without recourse · hotel fails → received? must he return it?" · H: 12 s
 
-N012 · Four lakh, and he keeps them.
+N012 · Four lakh, and he keeps it.
 
 > 1 C: "Rs 4 lakh · no"
 
@@ -92,7 +92,7 @@ N019 · The import factor.
 
 ## The big brother with the French name
 
-N020 · A neighbour of hers builds whole sugar machines for Kenya. They pay him over five years. No factor buys that.
+N020 · The factor is good for tables, but not for everything. A neighbour of hers builds whole sugar machines for Kenya. They pay him over five years. No factor buys that.
 
 > 1 C: "Capital goods, paid over years"
 
@@ -108,7 +108,7 @@ N023 · And he gets the whole sum at once, only the interest is taken off. Not e
 
 > 1 C: "100 % of the value less discount"
 
-N024 · So how do you tell the two apart? Short, or long. Eighty, or all. With recourse or without it, or always without.
+N024 · So how do you tell the two apart? Factoring is for a short time, about eighty per cent, with or without recourse. Forfaiting is for a long time, the full sum less the interest, and always without recourse.
 
 > 1 C: "FACTORING: short · about 80 % · with or without recourse // FORFAITING: long · 100 % less discount · always without"
 
@@ -122,7 +122,7 @@ N026 · Forfaiting.
 
 ## Money before the ship, and after it
 
-N027 · Meher stays a little. Before I have a table to sell, I must buy the stone, she says, and polish it, and pack it.
+N027 · All that begins when the goods are sold. But Meher needs money earlier. Before I have a table to sell, I must buy the stone, she says, and polish it, and pack it.
 
 > 1 C: "Before shipment"
 
@@ -148,11 +148,11 @@ N032 · C. The interest is the matter of the bank.
 
 ## When a company needs no bank
 
-N033 · There are companies so well known that they borrow without us. They sell a paper, and it says, in ninety days we pay you back. No house behind it, only the name.
+N033 · Rudresh sells his bills, and Meher comes to us. But some companies are so well known that they need neither a factor nor a bank. They borrow straight from the market. They sell a commercial paper. It says, in ninety days we pay you back. No house stands behind it as security, only the name.
 
 > 1 C: "COMMERCIAL PAPER (CP): short-term, UNSECURED promissory paper of a strong company"
 
-N034 · One such paper is worth at least five lakh rupees, and then ten, fifteen and so on.
+N034 · One commercial paper is worth at least five lakh rupees, and then ten, fifteen and so on.
 
 > 1 C: "Minimum Rs 5 LAKH and multiples"
 
@@ -164,11 +164,11 @@ N036 · Not everybody may do it. The company needs a credit rating from a rating
 
 > 1 C: "Rating at least A3 · all bank facilities STANDARD"
 
-N037 · In old books it needed four crore of its own as well. The rule of twenty twenty-four has dropped that.
+N037 · In old books it also needed a net worth of four crore. The rule of twenty twenty-four has dropped that.
 
 > 1 C: "Old: net worth Rs 4 crore · 2024 Directions (from 1 Apr 2024): removed"
 
-N038 · A firm wants to sell papers of three lakh each, for eighteen months. How many mistakes do you find?
+N038 · A firm wants to sell commercial papers of three lakh each, for eighteen months. How many mistakes do you find?
 
 > 1 C: "CP of Rs 3 lakh for 18 months → mistakes?" · H: 7 s
 
@@ -178,7 +178,7 @@ N039 · Two. Too small, and too long.
 
 ## Three newer things
 
-N040 · Our manager Gowri closes the door, because the last three are quickly told. A housing company wants to sell bonds, and its mark is a little too low.
+N040 · And the bank itself has learned something new too. Our manager Gowri has a list of three newer kinds of help, and the paper likes them because they are new. The first one is for bonds. A housing company wants to sell bonds, and its credit rating is a little too low.
 
 > 1 C: "Bond rating too low"
 
@@ -190,11 +190,11 @@ N042 · For whom may we do it? For bonds of housing companies and of larger fina
 
 > 1 C: "PCE: BONDS of HFCs and non-deposit-taking NBFCs (Rs 1,000 crore +) · NOT for deposits, inter-corporate deposits, trust loans"
 
-N043 · The second. One company wants to buy another one, to rule over it. For a long time banks were not allowed to give money for that. Now they may, if it is an Indian company that makes something and not one that deals with money.
+N043 · The second is acquisition finance. One company wants to buy another one, and control it. For a long time banks were not allowed to lend for that. Now they may, if the buyer is an Indian company that is not a finance company.
 
 > 1 C: "ACQUISITION FINANCE: now allowed for Indian NON-FINANCIAL companies to gain or raise control"
 
-N044 · And the third you have in your pocket. A loan by an app, in two minutes. And two hours later you are sorry.
+N044 · And the third you have in your pocket. A digital loan, by an app, in two minutes. And two hours later you are sorry.
 
 > 1 C: "DIGITAL LOAN"
 
@@ -204,7 +204,7 @@ N045 · Then there is a time in which you can give it back. You pay the sum, and
 
 ## Kolhapur, Panchaganga Commercial Bank
 
-N046 · We are in Kolhapur, and it smells of leather and chilli. Ketaki works for Panchaganga Commercial Bank.
+N046 · Now four customers for you. We are in Kolhapur, and it smells of leather and chilli. Ketaki works for Panchaganga Commercial Bank.
 
 > 1 C: "Case: Panchaganga Commercial Bank, Kolhapur · Ketaki"
 
@@ -224,11 +224,11 @@ N050 · Pre-shipment credit.
 
 > 1 C: "Packing credit"
 
-N051 · Mr Oswal's company sells a paper for five lakh, for ten days. Is it possible?
+N051 · Mr Oswal's company sells a commercial paper for five lakh, for ten days. Is it possible?
 
 > 1 C: "Q3. CP: Rs 5 lakh, 10 days → allowed?" · H: 6 s
 
-N052 · Yes, with the right mark.
+N052 · Yes, as long as it has the required credit rating.
 
 > 1 C: "Yes · 7 days to 1 year · A3"
 

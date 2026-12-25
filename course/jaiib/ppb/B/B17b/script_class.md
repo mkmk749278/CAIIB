@@ -14,7 +14,7 @@ N001 · It is Saturday, half past eleven, and nine men stand outside Kadamba Ban
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · He has the bill of the umbrella factory. One lakh rupees, to be paid in seventy-three days, and the factory has accepted it. You had to find out how much we give him for it today, at twelve per cent.
+N002 · He has the bill of the umbrella factory. One lakh rupees, to be paid in seventy-three days, and the factory has accepted it. Your task was to find out how much we give him for it today, at twelve per cent.
 
 > 1 C: "Homework: Rs 1 lakh · 73 days · 12 % a year"
 
@@ -36,7 +36,7 @@ N006 · But if the bill is payable at sight, there is no waiting. We give him th
 
 > 1 C: "BILL PURCHASE: SIGHT / demand bill, money at once, collected on presentation"
 
-N007 · So it is easy. A bill with time is discounted. A bill at sight is purchased.
+N007 · So it is easy. A time bill, also called a usance bill, is discounted. A bill at sight is purchased.
 
 > 1 C: "Usance → discount · sight → purchase"
 
@@ -64,7 +64,7 @@ N013 · Fund based.
 
 > 1 C: "FUND-BASED"
 
-N014 · But if we only sign beside the buyer, that we will pay if he does not? That is co-acceptance, you know it from the printing press. No money goes out, so it is non-fund based.
+N014 · But what if we only sign alongside the buyer, promising to pay if he does not? That is co-acceptance, you know it from the printing press. No money goes out, so it is non-fund based.
 
 > 1 C: "CO-ACCEPTANCE of a bill: NON-FUND based"
 
@@ -82,7 +82,7 @@ N017 · We may. That is rediscounting.
 
 > 1 C: "REDISCOUNTING"
 
-N018 · Now turn it round, and another institution comes to us with its bills. What may we take? Only bills with time, and only from a bank. From a finance company we take none, with one exception: bills from the sale of small lorries and of two- and three-wheelers.
+N018 · Now turn it round, and another institution comes to us with its bills. What may we take? Only time bills, and only from another bank. From a finance company we take none, with one exception: bills from the sale of small lorries and of two- and three-wheelers.
 
 > 1 C: "Only USANCE bills held by other BANKS · not NBFC bills, except for light commercial vehicles and two / three-wheelers"
 
@@ -116,7 +116,7 @@ N025 · Selvam says, I also write programs, and for that a firm really owes me m
 
 > 1 C: "SERVICE-SECTOR bills: allowed, but UNSECURED · not eligible for rediscounting"
 
-N026 · One more thing is forbidden, and this for all bills that we have discounted. Banks lend each other money for a few days against security, that is a repo. Our bills may not be that security.
+N026 · One more thing is forbidden, and this for all bills that we have discounted. Banks lend each other money for a few days against security, that is a repo. But bills like this one may not be used as that security.
 
 > 1 C: "Discounted bills: NO collateral for REPO"
 

@@ -1,6 +1,6 @@
 # A22b · "Who Can Stop the Seller?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second part of A22 (CCPA, councils, three commissions, limits)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8.5 / 8.5 / 9.5 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A20.6–A20.10 (councils, Central Authority, commissions, jurisdiction).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Bhaskara (tailor), Vasudha (retired headmistress). Case: Nagavali Commercial Bank, Vizianagaram: Sirisha, Prakasam, Hussain, Rosamma.
@@ -48,11 +48,11 @@ N009 · It can order that the money is paid back, and that the bad practice stop
 
 > 1 C: "Withdraw services · REIMBURSE the price · stop the unfair practice · hearing first"
 
-N010 · The exam turns this question around. Who can recall a bad product from the market? You see, it is the C-C-P-A. Not the police, and not the commission of the district.
+N010 · The exam turns this question around. Who can recall a bad product from the market? You see, it is the C-C-P-A. Not the police, and not the District Commission.
 
 > 1 C: ""Who can order recall?" → CCPA"
 
-N011 · If the matter belongs to somebody who has his own watchman, it can hand it over. A bank's trouble to RBI, an insurance company's to its own regulator.
+N011 · If the business has a regulator of its own, it can hand the matter over. A bank's trouble to RBI, an insurance company's to its own regulator.
 
 > 1 C: "May refer to the sector regulator: RBI, IRDAI, TRAI"
 
@@ -168,7 +168,7 @@ N037 · That is a big change. You see it in every second question about the new 
 
 > 1 C: "New in 2019"
 
-N038 · He can also send it by computer from his shop.
+N038 · He can also file it online, from his shop.
 
 > 1 C: "E-filing"
 
@@ -236,7 +236,7 @@ N053 · B.
 
 > 1 C: "CCPA"
 
-N054 · Two. For which amounts is the State Commission there?
+N054 · Two. What is the rupee range for the State Commission?
 
 > 1 C: "2. State Commission: range?" · H: 6 s
 
@@ -260,7 +260,7 @@ N059 · Up to two years.
 
 > 1 C: "2 years"
 
-N060 · Five. Within which time must a complaint come?
+N060 · Five. Within what time limit must a complaint be filed?
 
 > 1 C: "5. Limitation?" · H: 4 s
 
@@ -290,7 +290,7 @@ N066 · The money that was paid.
 
 > 1 C: "Consideration paid"
 
-N067 · Bhaskara sums it up for the three women over tea. The policeman in Delhi fetches all the machines back, and he fines the liars, ten and fifty. The council talks. The judge decides. Up to fifty lakh we stay in our own district, and we have two years. And we need not go to Surat.
+N067 · Bhaskara sums it up for the three women over tea. The policeman in Delhi recalls all the machines, and he fines the liars, ten and fifty lakh. The council talks. The judge decides. Up to fifty lakh we stay in our own district, and we have two years. And we need not go to Surat.
 
 > 1 M: centre "A22b: policeman, adviser, judge" · "CCPA: class of consumers, recall, refund, misleading ads · Delhi NCR · Investigation Wing under a DG" · "Ads: fine 10 / 50 lakh · endorser ban 1 / 3 years · court: prison 2 / 5 years" · "Councils advise: Union Minister (1 a year), State Minister (2), Collector (2)" · "Commissions: District to 50 lakh (P + 2) · State to 2 crore (P + 4) · National above (P + 4) · by amount PAID" · "Unfair contract: State to 10 crore" · "Where you live or work · 2 years · heirs, associations, Govt"
 
