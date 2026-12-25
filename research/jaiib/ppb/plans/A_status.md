@@ -20,6 +20,8 @@ Plans: `PLAN_A01_A05.md` to `PLAN_A18_A24.md`. **This file wins over the plans.*
 | A14 Note, bill, cheque; holder in due course | instruments | | A14b Endorsement and crossing (split 25 Dec) | the rest of A14 |
 | A15 The paying banker: pay, refuse, forgery | duty and protection | | A15b Dishonour, s. 138, money paid by mistake (split 25 Dec) | the rest of A15 |
 | A16 The collecting banker | s. 131, policy, delays | | A16b Cheque Truncation System (split 25 Dec) | the rest of A16 |
+| A17 Demand draft and its family | drafts | | A17b Cash management (split 25 Dec) | the rest of A17 |
+| A18 NEFT and RTGS | both | | A18b Mobile banking, wallets, DBT (split 25 Dec) | the rest of A18 |
 | A24 Right to Information: who may ask, what | 1-4 | | A24b RTI: time, appeal, commissions, penalty | 5-8 of A24 |
 
 All others stay one class (34 in Module A). A revision class (AR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
