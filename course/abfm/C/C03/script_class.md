@@ -30,7 +30,7 @@ N004 · A firm is worth what it brings in cash later. But a rupee later isn't a 
 N005 · The future cash flows. And a rate at which one calculates them back.
 > 2 C: "1 expected FUTURE CASH FLOWS · 2 a DISCOUNT RATE that fits the risk"
 
-N006 · Four levers move the result. What the firm brings already now. How fast it grows. For how long it can grow so fast. And what the money costs.
+N006 · Four levers move the result. What the firm earns right now. How fast it grows. For how long it can grow so fast. And what the money costs.
 > 2 C: "FOUR DRIVERS: cash from EXISTING assets · GROWTH rate · LENGTH of high growth · COST OF CAPITAL"
 
 N007 · One of these sentences about the method is wrong. It looks at the future. It takes account of risk. It ignores the time value of money. Which one?
@@ -72,8 +72,8 @@ N016 · If a firm is grown up, and always grows by the same bit, one needs no lo
 N017 · Next year, with five per cent more?
 > 4 C: "4.00 × 1.05 = ?" · H: 5 s
 
-N018 · Four crore twenty. This one divides by twelve per cent less five. What comes out?
-> 4 C: "4.20 ÷ ( 12% − 5% ) = ?" · H: 9 s
+N018 · Four crore twenty. Now divide it by the cost of capital less the growth, that's twelve per cent less five. What comes out?
+> 4 C: "4.20 ÷ ( 12% − 5% ) = ?" · H: 10 s
 
 N019 · Sixty crore. That is the whole firm. With eight of net debt off, fifty-two for Rohini.
 > 4 B: "4.20 ÷ 0.07 = ₹60 crore · − 8 = ₹52 crore"
@@ -120,8 +120,8 @@ N031 · Three. The rate. Twelve per cent. Where it comes from we'll see next tim
 N032 · Four. And after year two? She doesn't shut then. Everything that comes later, one packs into a single number. The terminal value.
 > 5 C: "4 TERMINAL VALUE = everything after the last year"
 
-N033 · For it one needs the cash of year three. That grows calmly, five per cent. The terminal value?
-> 5 C: "4.84 × 1.05 ÷ ( 12% − 5% ) = ?" · H: 14 s
+N033 · For this you need the cash of year three. It's this year's four eighty-four, with five per cent more. Then divide by the same gap, seven per cent. The terminal value?
+> 5 C: "4.84 × 1.05 ÷ ( 12% − 5% ) = ?" · H: 20 s
 
 N034 · Seventy-two crore sixty.
 > 5 B: "5.082 ÷ 0.07 = ₹72.60 crore"
@@ -129,19 +129,19 @@ N034 · Seventy-two crore sixty.
 N035 · Two mistakes live here. The first is forgetting the one point zero five. Or one takes another way, and multiplies by what neighbours cost at that time. The exit multiple.
 > 5 C: "✗ do not forget × ( 1 + GROWTH ) · other way: EXIT MULTIPLE"
 
-N036 · Five. Everything back to today. The seventy-two sixty stands at the end of year two. By how many years does one bring them back?
+N036 · Five. Everything back to today. The seventy-two sixty stands at the end of year two. By how many years do you bring them back to today?
 > 5 C: "5 PRESENT VALUE: terminal value at the end of year 2 → discount for ? years" · H: 7 s
 
 N037 · Two. Not three. That's the second mistake, and half the class makes it.
 > 5 C: "2 years · ✗ not 3"
 
-N038 · So for year one, four forty divided by one point one two. For year two, four eighty-four and seventy-two sixty together, divided by it twice. Take the calculator. The sum?
+N038 · So for year one, four forty divided by one point one two. For year two, add four eighty-four and seventy-two sixty, and divide by one point one two twice. Take the calculator. The sum?
 > 5 C: "4.40 ÷ 1.12 + 77.44 ÷ 1.12 ÷ 1.12 = ?" · H: 28 s
 
 N039 · Three crore ninety-three, and sixty-one crore seventy-three. Together sixty-five crore sixty-six.
 > 5 B: "3.93 + 61.73 = ₹65.66 crore = ENTERPRISE VALUE"
 
-N040 · Six. The bridge to the owners. What comes on top, and what comes off?
+N040 · Six. The bridge to the owners. What do you add to the value of the firm, and what do you take off?
 > 5 C: "6 BRIDGE: + ? − ?" · H: 6 s
 
 N041 · On top the cash, two. Off goes the debt, ten.
@@ -193,7 +193,7 @@ N053 · Five marks from the pepper hills. Merlin makes oil from pepper and ginge
 > 8 C: "Case · Sita Spice Oils · Merlin, Taufiq (₹ crore) · free cash to the firm: year 1: 11, year 2: 12.1 · growth after that 5% · cost of capital 10% · debt 40 · cash 6"
 
 N054 · Question one. The terminal value at the end of year two?
-> 8 C: "1. 12.1 × 1.05 ÷ 5% = ?" · H: 13 s
+> 8 C: "1. 12.1 × 1.05 ÷ 5% = ?" · H: 18 s
 
 N055 · Two hundred fifty-four point one.
 > 8 B: "12.705 ÷ 0.05 = 254.10"
@@ -276,7 +276,7 @@ N078 · Look back. Forecast. Rate. Terminal value. Present value. Bridge.
 N079 · Take something that brings you money each year, a rented room, a coconut palm. What's it worth in one line?
 > 10 C: "Your task: yearly cash ÷ ( rate − growth )"
 
-N080 · Forty, sixty-two, seventy-seven, fifty-eight. Rohini folds the envelope and puts it back into her bag.
+N080 · Four values for Kudla by now, one from each way. Forty, sixty-two, seventy-seven, and today fifty-eight. Rohini folds the envelope and puts it back into her bag.
 > 10 C: "KUDLA (₹ crore): assets 40 · market 62 to 77 · cash flow 57.66"
 
 N081 · You believed my drawing, she says to Padmini, surprised. I believed your roasters, she answers. The twelve per cent I haven't proved to anybody yet. And Akash has been biting his pencil for five minutes because of exactly that.

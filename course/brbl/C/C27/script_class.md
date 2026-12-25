@@ -1,6 +1,6 @@
-# C27 · "Which Door for Four Thousand Rupees?" · CLASS EDITION (r1, with cue sheet)
+# C27 · "Which Door for Four Thousand Rupees?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8.5 / 9 / 9.5 / 9 · Gemini 3 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: C19.6, C19.8–C19.10 (steps 1 to 3) — money limits, place, filing, two years, admission, who sits there.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Huliyappa, a tea seller, bought a pressure cooker for ₹4,000 for his stall; it burst and burnt his arm; an advertisement had said it never bursts; see `story_C.md` and `C_status.md`.
@@ -24,7 +24,7 @@ N002 · Today the way to the right door. There are three doors, and which one it
 N003 · Three commissions. In the district, in the State, and one for the whole country. By the Consumer Protection Act of twenty nineteen, the amount decides. In the Act, the district one takes up to one crore. Since the end of twenty twenty-one, it's less, only up to fifty lakh.
 > 2 C: "DISTRICT COMMISSION: ≤ ₹50 LAKH since the 2021 RULES · Act says 1 crore"
 
-N004 · Everything above that goes to the State Commission, up to two crore. In the Act it says ten.
+N004 · Everything above that goes to the State Commission, up to two crore. In the Act itself you still read ten crore.
 > 2 C: "STATE COMMISSION: above ₹50 LAKH up to ₹2 CRORE · Act says 10 crore"
 
 N005 · And above two crore?
@@ -33,7 +33,7 @@ N005 · And above two crore?
 N006 · The National Commission. If it's exactly fifty lakh, which one?
 > 2 C: "NATIONAL COMMISSION · exactly ₹50 lakh → ?" · H: 5 s
 
-N007 · Still the district. Exactly two crore, still the State. In an old paper it said, the National Commission, for whatever doesn't exceed two crore. One single word was wrong. It must be, exceeds.
+N007 · Still the district. Exactly two crore, still the State. In an old paper it said, the National Commission decides when the price doesn't exceed two crore. One word was wrong. It must be, exceeds.
 > 2 C: "≤ 50 lakh DISTRICT · ≤ 2 crore STATE · EXCEEDS 2 crore NATIONAL"
 
 N008 · But the amount of what? Huliyappa paid four thousand for the cooker. For his arm he wants sixty lakh. Which one counts, the price or the damages?
@@ -45,7 +45,7 @@ N009 · The price that he paid. It's called the consideration. So to which door 
 N010 · To the District Commission.
 > 2 C: "DISTRICT COMMISSION"
 
-N011 · And one exception. If it isn't about a cooker, but about an unfair contract. You know, the far too high deposit. The district one may not decide that at all. The smallest door for this is?
+N011 · And one exception. If it isn't about a cooker, but about an unfair contract. Say, with a deposit that's far too high. The district one may not decide that at all. The smallest door for this is?
 > 2 C: "UNFAIR CONTRACT → smallest door = ?" · H: 6 s
 
 N012 · The State Commission. And here the old number's still right, up to ten crore. Above that, the National one.
@@ -60,7 +60,7 @@ N013 · Which district, then? He can choose. Where the firm is. Where the thing 
 N014 · Where he himself lives or works.
 > 3 C: "the COMPLAINANT lives or works"
 
-N015 · And if he complains against two, the factory in Pune and the shop in Hubballi? Then he can file it in Hubballi, if the commission there allows it.
+N015 · And if he complains against two firms in two towns, the factory in Pune and the shop in Hubballi? Then he can file it in Hubballi, if the commission there allows it.
 > 3 C: "Two opponents, only one there → PERMISSION of the Commission"
 
 
@@ -110,7 +110,7 @@ N028 · Who sits at the table in the district? A President and at least two memb
 N030 · The State sets up the first two doors. But who decides what these people must have studied, and how long they stay? The State, or the Central Government?
 > 6 C: "DISTRICT, STATE Commission set up by the STATE Government · qualifications and terms by ?" · H: 6 s
 
-N031 · The Central Government. The President of the National Commission falls under the new law on tribunals. He stays for five years, or until seventy, whichever comes first.
+N031 · The Central Government. The President of the National Commission falls under the new law on tribunals. He stays for five years, or until the age of seventy, whichever comes first.
 > 6 C: "CENTRAL Government · NATIONAL PRESIDENT: 5 YEARS or age 70"
 
 N033 · And in the State Commission, it's four years, or until sixty-seven for its President.
@@ -198,9 +198,9 @@ N057 · May.
 ## The way of the complaint
 
 N058 · Go with Huliyappa from the bus stand to the table. Which door, which town, by when, and what happens after that?
-> 9 C: "DOOR · TOWN · BY WHEN · THEN → ?" · H: 20 s
+> 9 C: "DOOR · TOWN · BY WHEN · THEN → ?" · H: 30 s
 
-N059 · The price decides. Up to fifty lakh the district, up to two crore the State, above that the national one. Where he lives. Within two years. After twenty-one days it's in. Thirty days for the answer. And a decision after three months, or five.
+N059 · The price decides. Up to fifty lakh the district, up to two crore the State, above that the national one. Where he lives. Within two years. After twenty-one days it counts as admitted. Thirty days for the answer. And a decision after three months, or five.
 > 9 M: "PRICE PAID decides: DISTRICT ≤ ₹50 lakh · STATE ≤ 2 crore · NATIONAL > 2 crore ( 2021 Rules; Act 1 and 10 crore ) | UNFAIR CONTRACT: STATE ≤ 10 crore, NATIONAL above | PLACE: also where the complainant lives | himself, association, online · no advocate needed | 2 YEARS | ADMIT 21 days, else deemed · heard first · reply 30 + 15 · 3 months, 5 with test | DISTRICT 2 members, STATE, NATIONAL 4 · rules by CENTRAL Government · NATIONAL PRESIDENT 5 years / 70 · STATE 4 / 67"
 
 N060 · Take a bill of your own, and say which door it'd go to. Most of them go to the first one.

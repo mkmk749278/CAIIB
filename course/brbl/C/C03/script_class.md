@@ -66,7 +66,7 @@ N015 · So, times ten, times five. This has been so since the first of April twe
 N016 · Fifty and two hundred fifty.
 > 3 C: "OLD medium: 50 / 250"
 
-N017 · If the question says, according to the change of twenty twenty, then the old ones are right. If it says nothing, the new ones. A firm has machines for twenty crore, and sales of ninety. The question has no date. Which size?
+N017 · If the question says, according to the change of twenty twenty, then the old ones are right. If it says nothing, the new ones. A firm has machines worth twenty crore, and sales of ninety crore. The question has no date. Which size?
 > 3 C: "No date → NEW limits · machines 20, sales 90 → ?" · H: 7 s
 
 N018 · Small. By the old numbers it would've been medium.
@@ -105,7 +105,7 @@ N027 · Not everything is counted either. The land isn't a machine, and neither 
 N028 · Abroad. Exports don't count.
 > 4 C: "EXPORTS excluded"
 
-N029 · And what if somebody has two workshops under the same PAN? Does one count each by itself?
+N029 · And what if somebody has two workshops under the same PAN? Do you count each one by itself?
 > 4 C: "Two units, SAME PAN → separate / together?" · H: 5 s
 
 N030 · Together.
@@ -153,7 +153,7 @@ N042 · The seventeenth of June. Fifteen full days bring you to the sixteenth, a
 
 ## How much may the bank give?
 
-N043 · Now Rukmini asks for something herself. She needs money for thread and jute until the bills are paid. Imran takes out a calculator. For the running money of small firms there's a simple rule, from the Nayak Committee, for limits up to five crore. In all, a quarter of the yearly sales is needed. She sells for forty-eight lakh. A quarter?
+N043 · Now Rukmini asks for something herself. She needs money for thread and jute until the bills are paid. Imran takes out a calculator. For the working capital of small firms, the money for the daily business, there's a simple rule, from the Nayak Committee, for limits up to five crore. In all, a quarter of the yearly sales is needed. She sells for forty-eight lakh. A quarter?
 > 6 C: "NAYAK COMMITTEE ( limit ≤ ₹5 crore ): working capital = 25% of yearly sales · 48 × 25% = ?" · H: 7 s
 
 N044 · Twelve lakh. Of that, the bank gives at least twenty per cent of the sales. How much is it?
@@ -171,7 +171,7 @@ N047 · One point two five. Above five crore, banks take a stricter method, and 
 
 ## Is the shed perhaps his?
 
-N048 · Before a bank gives a loan, it must also know who really controls the firm. So Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. Paid-up capital of fifteen crore. From where on?
+N048 · Before a bank gives a loan, it must also know who really controls the firm. So Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. The paid-up capital is fifteen crore. From what amount on is it a substantial interest?
 > 7 C: "SUBSTANTIAL INTEREST ( Banking Regulation Act ): > 10% of paid-up capital or ₹2 crore, whichever is LESS · paid-up ₹15 crore → ?" · H: 9 s
 
 N050 · One and a half crore. It's less than two.
@@ -189,7 +189,7 @@ N053 · Rukmini laughs. His wife? She buys her bags from me herself. In the mark
 
 ## Case: Devadurga Hill Bank
 
-N054 · Five marks from Devadurga. Gangamma and a friend make pots, in a partnership, in two workshops with one tax number. Machines, two point nine crore, of which half a crore is a filter for the smoke. Sales, thirteen crore, of which four go abroad. Khaja is in charge of the loan at Devadurga Hill Bank. She plans sales of twelve crore for next year.
+N054 · Five marks from Devadurga. Gangamma and a friend make pots, in a partnership, in two workshops with the same PAN. Machines, two point nine crore, of which half a crore is a filter for the smoke. Sales, thirteen crore, of which four go abroad. Khaja is in charge of the loan at Devadurga Hill Bank. She plans sales of twelve crore for next year.
 > 8 C: "Case · Devadurga Hill Bank · 2 workshops, one PAN · machines ₹2.9 crore ( filter 0.5 ) · sales ₹13 crore ( exports 4 ) · planned sales ₹12 crore · Gangamma, Khaja"
 
 N055 · Question one. Which size is the firm?
@@ -216,7 +216,7 @@ N061 · Question four. Suppose the firm grows, and becomes medium. Does chapter 
 N062 · No.
 > 8 C: "✗"
 
-N063 · Question five. And next year the machines count two point six crore, but the sales stay at nine. Does the firm stay micro?
+N063 · Question five. And next year the machines are worth two point six crore, but the sales stay at nine. Does the firm stay micro?
 > 8 C: "5. Machines 2.6 · sales 9 → micro?" · H: 7 s
 
 N064 · No. One number is over it. So it's small.

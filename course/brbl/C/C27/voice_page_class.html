@@ -1,0 +1,150 @@
+<title>C27 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C27 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C27/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Where do you live? + Three doors + Which town? + Do you need a lawyer? + In at the door + Who sits up there? + Case: Bellundagi Homes + Six people at the bus stand + The way of the complaint (N001–N062)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N062", "text": "Yes, it matters. In the old law, Huliyappa would've had to go where the shop was, and the shop's in Hubballi. That's a day on the bus, without tea, without money. Now it's enough that he lives here. Imran writes, Raichur. Today the way to the right door. There are three doors, and which one it is depends on an amount. This question came eighteen times. And because the amounts changed in twenty twenty-one, many old answer keys are wrong. That's a mark that you can get, and others can't. Three commissions. In the district, in the State, and one for the whole country. By the Consumer Protection Act of twenty nineteen, the amount decides. In the Act, the district one takes up to one crore. Since the end of twenty twenty-one, it's less, only up to fifty lakh. Everything above that goes to the State Commission, up to two crore. In the Act itself you still read ten crore. And above two crore? The National Commission. If it's exactly fifty lakh, which one? Still the district. Exactly two crore, still the State. In an old paper it said, the National Commission decides when the price doesn't exceed two crore. One word was wrong. It must be, exceeds. But the amount of what? Huliyappa paid four thousand for the cooker. For his arm he wants sixty lakh. Which one counts, the price or the damages? The price that he paid. It's called the consideration. So to which door does he go? To the District Commission. And one exception. If it isn't about a cooker, but about an unfair contract. Say, with a deposit that's far too high. The district one may not decide that at all. The smallest door for this is? The State Commission. And here the old number's still right, up to ten crore. Above that, the National one. Which district, then? He can choose. Where the firm is. Where the thing happened. And the new one from twenty nineteen, where? Where he himself lives or works. And if he complains against two firms in two towns, the factory in Pune and the shop in Hubballi? Then he can file it in Hubballi, if the commission there allows it. Huliyappa asks, what does a lawyer cost? Does he need one at all? No. He can go himself. He can also send a consumer association. Or he does it with his phone, and pays the fee there too. And how long can he wait? A television, a cooker, a bank account, it's always the same number, and it was asked five times. Two years, from the day on which it happened. If he comes three years later, is the door shut for good? Not quite. With a good reason the commission may still take it, but it must write that reason down. Now the complaint's lying on the table. The commission looks at it and says, we'll take it, or we won't. It has twenty-one days for this. And if it says nothing at all in these twenty-one days? Then it counts as accepted. Deemed admitted. May it simply throw it out without listening to him? No. Then the factory gets the letter. It has thirty days for an answer, and it can get fifteen more. On the fiftieth day the answer comes. In time? No. Forty-five is the end. If it's an online shop, there's even somebody whose job it is to accept such letters, a nodal officer. And how long until it's decided? Three months, if everything's clear. Five months, if the cooker first has to go to a laboratory. Who sits at the table in the district? A President and at least two members. In the State and in the national one, it's at least four. The State sets up the first two doors. But who decides what these people must have studied, and how long they stay? The State, or the Central Government? The Central Government. The President of the National Commission falls under the new law on tribunals. He stays for five years, or until the age of seventy, whichever comes first. And in the State Commission, it's four years, or until sixty-seven for its President. Five marks from Bellundagi. Vasantha bought a flat from Bellundagi Homes Private Limited for exactly fifty lakh. The roof leaks. She wants twelve lakh damages. She lives in another district by now. She files the complaint on the fourth of May, and then hears nothing. Pasha bought a big house from the same firm, for two crore ten lakh. Question one. Which commission does Vasantha go to? To the District Commission. Exactly fifty lakh still belongs there. Question two. May she file it where she lives now? Yes. Question three. On what day does the complaint count as admitted, if nobody's said anything? On the twenty-fifth of May. Question four. Which commission does Pasha go to? To the National Commission. Question five. The damp came in January twenty twenty-six. Until when can Vasantha complain at the latest? Until January twenty twenty-eight. Six people are waiting at the bus stand. Send each one to the right door. One. A car for eighteen lakh. Which commission? The district one. Two. A flat for one crore ten lakh. Which one? The State one. Three. An unfair loan contract, for twenty lakh. Which one? Not the district one. The State one. Four. A broken fridge, bought three years ago and broken on the first day. Still in time? No. Two years. Five. How many days for the factory's answer? Thirty, and fifteen more. Six. A lawyer. Must, or may? May. Go with Huliyappa from the bus stand to the table. Which door, which town, by when, and what happens after that? The price decides. Up to fifty lakh the district, up to two crore the State, above that the national one. Where he lives. Within two years. After twenty-one days it counts as admitted. Thirty days for the answer. And a decision after three months, or five. Take a bill of your own, and say which door it'd go to. Most of them go to the first one. In September the letter comes. The factory has to pay him forty thousand. Huliyappa reads it three times. And then a second letter comes, from the factory. We don't agree, it says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

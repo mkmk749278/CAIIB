@@ -1,6 +1,6 @@
 # A08 · "Who Does What: Organising, Departments, Authority and Span" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8/8.5; r2 Gemini 2 7/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 7 / 9 / 9 / 9 (one formula line, said right now)
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r3: 8 / 8 / 9 / 9 · Gemini 3 r4: 8.5 / 8.5 / 9 / 9; their points mended
 - Syllabus: A3.1 to A3.5 — Organising: meaning, importance, stages, departmentation, principles.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan) and the bank van (Basavaraj, Shilpa); see `story_A.md`. Case: Malaprabha Commercial Bank, Gokak (Rukmini, Arvind, Zubeda).
@@ -179,7 +179,7 @@ N050 · Shilpa is told, you answer for the van. But she may not even buy diesel.
 N051 · Somebody calls Ranjani because the van needs a new light bulb. She should hear only of the unusual problems, the big ones. The rest is done below. That is the principle of exception.
 > 6 C: "PRINCIPLE OF EXCEPTION: only unusual, complex problems go to the top"
 
-N052 · And the last ones you can nearly guess. Every box in the drawing must serve the goal, that is unity of objective. It must do so with little waste, efficiency. Each one does his special work. And no part may grow too big for the others, that is balance.
+N052 · And the last ones you can nearly guess. Every box in the drawing must serve the goal, that is unity of objective. It must do so with little waste, efficiency. Each one does the one work he knows best. That's specialisation. And no part may grow too big for the others, that is balance.
 > 6 C: "UNITY OF OBJECTIVE · EFFICIENCY · SPECIALISATION (division of work) · BALANCE"
 
 N053 · In a bank with a matrix, middle managers get orders from the head of the region and from the head of the product, and the two do not fit. Which principle is hurt?
@@ -194,13 +194,13 @@ N054 · Unity of command.
 N055 · Ketan once had thirty people under him. I knew their names, he says, and that was all. How many people can one manager really guide? This number is the span of control, or the span of management.
 > 7 C: "SPAN OF CONTROL (span of management): number of direct subordinates a manager can effectively supervise"
 
-N056 · See what it does to a house. If each boss has only three people, you need many bosses, and bosses for the bosses. The house becomes tall. If each has fifteen, two floors are enough, and it is flat.
+N056 · See what it does to an organisation. If each boss has only three people, you need many bosses, and bosses for the bosses. The organisation becomes tall. If each has fifteen, two floors are enough, and it is flat.
 > 7 C: "NARROW span → TALL structure, many levels · WIDE span → FLAT structure, few levels"
 
-N057 · And what is the right number? There is none for everybody. If the work is simple and always the same, take many. If the people are good, take many. If they sit in ten towns, or the work is new, take few.
+N057 · And what is the right number? There is no one number that fits everybody. If the work is simple and always the same, take many. If the people are good, take many. If they sit in ten towns, or the work is new, take few.
 > 7 C: "Depends on: routine or complex work · skill of people and manager · distance · communication technology · planning and standards · workload"
 
-N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. Take one person less, and multiply two by itself that many times. Add that one-less number again. Then multiply all of it by the number of people.
+N058 · One man did a sum with it, Graicunas. If you have four people, you do not have four relations. Each of them talks with each, and in groups too. His rule goes in three steps. First count one person less than you have. Multiply two by itself that many times. Then add the one-less number. Last, multiply the result by the number of people.
 > 7 C: "GRAICUNAS: R = n (2ⁿ⁻¹ + n − 1)"
 
 N059 · For four people, that is two times two times two, which makes eight. Add three. Eleven, times four.
@@ -221,7 +221,7 @@ N063 · Sixty and sixty make one hundred and twenty. So thirty-six are left, twe
 N064 · And one more, which looks harder than it is. To supervise forty-eight people, a manager needs six hours. Now he becomes twenty-five per cent more efficient. How long does he need?
 > 7 C: "48 people: 6 hours · efficiency +25% → hours?" · H: 18 s
 
-N065 · Four point eight hours, that is four hours and forty-eight minutes. Many people take a quarter away from six, and get four and a half. But whoever is faster divides, six by one point two five.
+N065 · Four point eight hours, that is four hours and forty-eight minutes. Many people take a quarter away from six, and get four and a half. But he works twenty-five per cent better than the others, so you divide, six by one point two five.
 > 7 C: "6 ÷ 1.25 = 4.8 h = 4 h 48 min (trap: 4.5 h)"
 
 
@@ -242,7 +242,7 @@ N069 · Question one. She divided the work, and she gave out the duties. Which t
 N070 · Grouping the work, and the reporting lines.
 > 8 C: "Departmentation · reporting relationships"
 
-N071 · Question two. What is wrong around Arvind?
+N071 · Question two. What is wrong in Arvind's case?
 > 8 C: "2. Arvind → which principle?" · H: 5 s
 
 N072 · Two bosses. Unity of command.
