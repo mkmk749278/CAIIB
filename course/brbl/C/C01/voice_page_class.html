@@ -1,0 +1,150 @@
+<title>C01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Rice dust on the statement + One door for everybody + Who's in, who's out + Does it have to hurt? + Who sits there? + Three ways, and one that isn't + The calendar on the desk + Thirty and three + Case: Manvi Town Bank + Seven grains + Under your eyelids (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "It's ten in the morning in Raichur, and already hot. A man puts a bank statement on the counter. There's rice dust on it, and one line is circled in blue. Forty-two thousand rupees, gone at night. I was asleep, he says. My thumb was asleep too. This is Shivappa, from Krishna Rice Mills. He told the bank about it three weeks ago, in writing. Nobody's answered. Imran's been in the recovery team for four days. Then you'll have to go to court, sir, he says. Behind him somebody clears her throat. Savitri runs the recovery department, and she's got one sentence that you'll hear often from now on. First be fair, then be quick. Before we ask anybody for money, she says, let's see how customers complain about us. So today it's about the RBI's Ombudsman. In many papers there were five to eight questions on it, more than on almost anything else. Who's covered, who sits there, and how does one get to him? In the old days there were three doors. One for banks, since two thousand six. One for finance companies, two thousand eighteen. And one for payments by phone, a year later. In twenty twenty-one, the three were made into one. What's the word for that in the name of the scheme? Integrated. The Integrated Ombudsman Scheme. And since the first of July twenty twenty-six there's a new edition. Anyone who complained before that day stays in the old one. Keep this date in mind. Almost all the numbers have changed with it, and the old ones sit among the options, smiling. The scheme stands on four Acts. The RBI Act. The Banking Regulation Act. The Act on payment systems. The fourth has to do with the people who keep your credit score. Which Act is that? The Credit Information Companies Act, two thousand five. And in one option there was the Consumer Protection Act. Does that belong to it? No. That's another road, it comes later in this module. Imran makes two columns. Every commercial bank is in. The regional rural banks too, and the State and Central co-operative banks. A town bank, a co-operative one, is in if it's on the RBI's schedule. And if it isn't? Then it depends on the deposits. From how much? Fifty crore. This one number was asked four times. For a finance company, it depends on its size, on its assets. It must take deposits, or deal with customers. And be how big? A hundred crore. So fifty for the town bank, a hundred for the finance company. A finance company with eighty-five crore, in or out? Out. Then the companies with wallets on the phone that aren't banks, and the credit bureaus. They're in as well. And now the ones outside, although the RBI watches over them. The most famous one was asked five times. Who lends only for flats and houses? Housing finance companies. Also outside are those that only build roads and dams, the infrastructure finance companies. And the primary dealers, who trade in government paper. A case went like this. Mrs. Priyam has a loan from an infrastructure finance company. It wrongly reports her as a defaulter. The company is registered with the RBI. Can she go to the Ombudsman against it? No. The kind of company decides, not the size, and not the registration. Imran's got an objection. If we give Shivappa his money back tomorrow, then he hasn't lost anything. So there's nothing to complain about. Is that right? No. It's enough if the service was bad. It's called deficiency in service, and no money has to be lost for it. Three weeks of silence are enough. What's mostly asked is a payment one didn't make, trouble with a credit card, or a fraud on the phone. All three? All three. And who may complain? A Rahul lives in Dubai and has an NRE account here. His question came up in three papers. May he? Yes. What counts is where the bank works, not where the customer sleeps. He can also send somebody for him. His sister, yes. An advocate? No. Only if it's the advocate's own account. Shivappa pushes back his cap. And who's this Ombudsman? A judge? No. An officer of the RBI itself. It appoints him, and mostly a deputy too. For how long at a time? Three years. This came up five times. In Hindi one says Lokpal for both, and so the examiner once mixed in the other Lokpal, the one against corruption. It sits for five years, or until what age? Seventy. So three for ours, and five for the other. And do I have to travel to Bengaluru? No. It's all the same where you live. One country, one Ombudsman. How do you file a complaint? Over the RBI's website. By email. Or by letter, to a city in the north where all letters arrive. Which one? Chandigarh. Shivappa already has his phone at his ear. There's a number, one four four four eight. Can he complain there? No. They explain things to him in his language, and tell him how far it's got. But a complaint has to be written. And what does it cost? Nothing. Zero rupees, from the first letter to the last. And if somebody complains just for fun? Can the Ombudsman fine him? No. He can only reject it. Savitri lays a calendar down. When did you write to us? On the first of the month. Then you still have to wait a little. First the bank gets its chance. How many days? Thirty. Only then does the way to the RBI open. In one paper, the thirty days were pinned on the Lok Adalat, the people's court. Is that right? No. The Lok Adalat has no such rule. Thirty days, that's ours. And how long does the way stay open then? In the old scheme it was a whole year. Now? Ninety days. If the bank never answers, how many days is it altogether, from the first letter to the last day? One hundred twenty. Now it's the bank's turn. The Ombudsman asks us for our side, in writing. How many days do we get? Fifteen. And if we say nothing, he decides without us. Ex parte, that's what the lawyers call it. May we appeal then? No. Whoever doesn't answer has had his chance. Imran makes a big circle round the fifteen. Last, the money. How big may the quarrel be? It's all the same. Even ten crore. But what the Ombudsman may give as compensation has a lid. For a loss which came from it, thirty lakh. What was it in the old scheme? Twenty lakh. And for lost time, for trouble and grief, there's a second lid. Once it was one lakh. And today, is it two, three or five? Three lakh. Thirty and three. Five marks from Manvi. Manvi Town Bank is an urban co-operative bank, not a scheduled one. It has sixty-two crore of deposits. Yallamma's cheque book didn't come for two months. She wrote to the bank. For thirty-five days, nobody's answered. Ambrose sits at the counter. Question one. Is this bank covered? Yes. Sixty-two is more than fifty. Question two. She hasn't lost any money, says Ambrose. Is that a reason to turn her away? No. Bad service is enough. Question three. How many days does she have left, on the thirty-fifth day after her letter? Eighty-five. Question four. The bank doesn't answer the Ombudsman, and he decides against it. May it appeal? No. Question five. Her brother has a quarrel with a housing finance company. The same way? No. It's outside the scheme. Shivappa has seven grains of rice in the fold of his sleeve. One for each question. One. Which Act isn't one of the four? The Payment Systems Act, or the Consumer Protection Act? Consumer Protection. Two. How many years does an Ombudsman serve at a time? Three. Three. Finance company, from what size of assets? A hundred crore. Four. After the bank's final answer, how long can you still go to the Ombudsman? Ninety days. Five. For anger and lost time, how much at most? Three lakh. Six. What does one pay for the complaint? Nothing. Seven. Which day does the new scheme count from? The first of July twenty twenty-six. Shut your eyes. Two columns, in and out. Four numbers of days. Two lids. What's in them? In are the banks, town banks from fifty crore, finance companies from a hundred. Out are housing finance, infrastructure finance and primary dealers. Thirty days of waiting, ninety to file, one hundred twenty together, fifteen for the bank. And thirty lakh and three. Is there a complaint lying in your own branch that's older than thirty days? Tomorrow, look for it, before somebody in Chandigarh does. Shivappa folds up his statement. I'll give you nine more days, he says to Savitri. She nods, as if that was quite right. When he's gone, there's a thin white line of rice dust on the counter. Imran wants to wipe it off. Leave it, says Savitri. It'll remind us. And what happens when it really gets to Chandigarh?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

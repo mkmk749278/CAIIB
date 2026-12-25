@@ -45,11 +45,8 @@ N009 · On the same day. It doesn't have to use up the mill first.
 
 ## If there are several banks
 
-N010 · Kumaradhara Bank is alone here. But often there are three or four banks in one loan. Do they all have to agree to such a step? Not all. How many per cent, by value of the money?
-> 3 C: "JOINT LENDING: agreement of ≥ ? % by VALUE ( old: 75 )" · H: 6 s
-
-N011 · Sixty per cent. Earlier it was seventy-five. Suppose four banks have lent four crore together. Two of them agree, with two crore sixty. Is that enough?
-> 3 C: "2.60 of 4 crore = ? % → enough?" · H: 10 s
+N010 · Kumaradhara Bank is alone here. But often there are three or four banks in one loan. They don't all have to agree to such a step. Sixty per cent is enough, by value of the money. In old books it's seventy-five. Suppose four banks have lent four crore together. Two of them agree, with two crore sixty. Is that enough?
+> 3 C: "JOINT LENDING: agreement of ≥ 60% by VALUE ( old: 75 ) · 2.60 of 4 crore = ? %" · H: 11 s
 
 N012 · Sixty-five per cent. It's enough.
 > 3 B: "2.60 ÷ 4 = 65% ✓"
@@ -60,11 +57,11 @@ N012 · Sixty-five per cent. It's enough.
 N013 · Back to the gate. This is symbolic possession. Three things belong to it. The sheet goes to Shivappa in his hand. A second goes on the gate. And the third?
 > 4 C: "POSSESSION NOTICE, Appendix IV: 1 to the BORROWER · 2 on the DOOR · 3 in ?" · H: 6 s
 
-N014 · In two newspapers, one in Kannada. And in how many days at the latest?
-> 4 C: "TWO NEWSPAPERS, one local · within ? days" · H: 5 s
+N014 · In two newspapers, one in the local language, here Kannada. And at the latest within seven days. This was asked about a godown. The bank took the godown on the third of June. The newspaper has it on the twelfth. In time?
+> 4 C: "TWO NEWSPAPERS, one local, within 7 DAYS · taken 3 June, printed 12 June → ?" · H: 6 s
 
-N015 · Seven days. This was asked about a godown.
-> 4 C: "≤ 7 DAYS"
+N015 · No. The tenth was the last day.
+> 4 B: "3 + 7 = 10 JUNE → late"
 
 N016 · And if it wasn't Shivappa standing there, but a locked gate and two dogs? May Imran climb over it?
 > 4 C: "Gate locked → officer breaks it open?" · H: 5 s
@@ -75,14 +72,14 @@ N017 · No. He goes to a magistrate. In a big city it's the Chief Metropolitan M
 N018 · The District Magistrate. The bank brings him an affidavit with nine points. That the debt is real, that the notice was sent, that it answered the objection. Is he a judge now, who decides who's right?
 > 4 C: "DISTRICT MAGISTRATE · AFFIDAVIT, 9 points · decides who is right?" · H: 5 s
 
-N019 · No. He only helps to get in. In how many days does he have to decide?
-> 4 C: "✗ only assists · order within ? days" · H: 5 s
+N019 · No. He only helps to get in. He has thirty days for that. If he can't, he writes down why, and then he has a little longer. But in all, not more than sixty. And if he lets eighty days go by, without a word?
+> 4 C: "✗ only assists · order within 30 DAYS · with reasons, in all ≤ 60 · 80 days → ?" · H: 5 s
 
-N020 · Thirty. If he can't, he writes down why, and then he has a little longer. In all, at the most?
-> 4 C: "30 DAYS · with reasons, in all ≤ ?" · H: 5 s
+N020 · Then he's late, by the law. And Imran may go and remind him.
+> 4 C: "30 · 60 IN ALL"
 
-N021 · Sixty. He can send an officer below him, and he can use force, with the police.
-> 4 C: "60 DAYS in all · may send a subordinate, use force"
+N021 · The magistrate can send an officer below him, and he can use force, with the police.
+> 4 C: "may send a SUBORDINATE officer · may use FORCE"
 
 
 ## The last evening
@@ -99,11 +96,11 @@ N024 · And how much must he bring? Only the instalments that are overdue?
 N025 · No. Everything that he owes, with all costs.
 > 5 C: "✗ ALL dues + costs"
 
-N026 · So the notice comes out. How many days are there between it and the first auction of a building?
-> 5 C: "First sale of IMMOVABLE property: ≥ ? days' notice" · H: 5 s
+N026 · So the notice comes out. For the first auction of a building, there must be thirty days in between. And if nobody came, for the second it's only fifteen. The bank printed the first notice on the first of August. May the first auction be on the twentieth?
+> 5 C: "First sale of IMMOVABLE property: ≥ 30 DAYS · next sale: ≥ 15 DAYS · notice 1 Aug, auction 20 Aug → ?" · H: 6 s
 
-N027 · Thirty days. And if nobody came the first time, for the second it's only fifteen.
-> 5 C: "30 DAYS · next sale: 15 DAYS"
+N027 · No. Only from the thirty-first of August on.
+> 5 B: "1 AUGUST + 30 = 31 AUGUST"
 
 
 ## Going once, going twice
@@ -114,11 +111,8 @@ N028 · Suppose a woman from Sindhanur bids the highest, four crore ninety lakh.
 N029 · One crore twenty-two and a half lakh.
 > 6 B: "₹1.225 crore, at once or by the NEXT WORKING DAY"
 
-N030 · And the rest within how many days, after the sale's been confirmed?
-> 6 C: "Balance 75% within ? days of confirmation" · H: 5 s
-
-N031 · Fifteen. In writing it can be made longer, but not beyond three months. And if she doesn't pay? What happens to her quarter?
-> 6 C: "15 DAYS · extendable, ≤ 3 MONTHS · default → 25% is ?" · H: 6 s
+N030 · And the rest within fifteen days, after the sale's been confirmed. In writing it can be made longer, but not beyond three months. And if she doesn't pay? What happens to her quarter?
+> 6 C: "Balance 75% within 15 DAYS of confirmation · extendable, ≤ 3 MONTHS · default → 25% is ?" · H: 6 s
 
 N032 · It's gone. Forfeited.
 > 6 C: "FORFEITED"
@@ -129,11 +123,11 @@ N033 · And if she pays, she's the owner. Even though Shivappa has signed nothin
 N034 · Yes. As if he'd sold it himself.
 > 6 C: "✓ s. 13(6)"
 
-N035 · And if nobody bids enough, may the bank buy the mill itself? Not at the first auction. At a later one, yes. The price is taken off the debt. But a bank isn't a rice miller. In how many years must it get rid of the mill?
-> 6 C: "Bank may bid at a LATER sale, after the first failed · must dispose of it within ? years" · H: 6 s
+N035 · And if nobody bids enough, may the bank buy the mill itself? Not at the first auction. At a later one, yes. The price is taken off the debt. But a bank isn't a rice miller. Within seven years it must get rid of the mill. That's in the Banking Regulation Act, section nine. So why doesn't it simply keep it, if the mill earns well?
+> 6 C: "Bank may bid at a LATER sale · must dispose of it within 7 YEARS ( s. 9, BR Act ) → why?" · H: 6 s
 
-N036 · Seven. That's in the Banking Regulation Act, section nine.
-> 6 C: "7 YEARS · s. 9, Banking Regulation Act"
+N036 · Because a bank may only do banking. Milling rice isn't on its list.
+> 6 C: "NON-BANKING ASSET: 7 YEARS"
 
 
 ## Three glasses

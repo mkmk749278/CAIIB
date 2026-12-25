@@ -21,10 +21,10 @@ N002 · So today we'll change sides. We'll look at it all with Shivappa's eyes. 
 
 ## Somebody else on his chair
 
-N003 · Before the glue there were four doors for the bank. Which was the one with the management?
-> 2 C: "s. 13(4): besides possession, the bank may take over the ? of the business" · H: 4 s
+N003 · Before the glue there were four doors for the bank, and one of them was to take over the management. Why would a bank want the directors' chairs, and not simply the gate?
+> 2 C: "s. 13(4): possession · or MANAGEMENT of the business → why?" · H: 6 s
 
-N004 · Suppose it had chosen that one, with a big company. Then two newspapers carry it. One in English, the other in an Indian language. And from that day on, who's still sitting on the directors' chairs?
+N004 · Because a running business can be worth more than its machines. Suppose the bank had chosen that door, with a big company. Then two newspapers carry it. One in English, the other in an Indian language. And from that day on, who's still sitting on the directors' chairs?
 > 2 C: "MANAGEMENT TAKEOVER: 1 English + 1 Indian-language newspaper → old DIRECTORS ?" · H: 6 s
 
 N005 · Nobody. The old ones have left their office, from that moment on. New ones come. And who picks them, the company tribunal or the bank?
@@ -57,19 +57,19 @@ N013 · Then the bank gives back the management. There's one exception. If the b
 
 ## A paper from the tax office
 
-N014 · In between, a small thing out of the register. The tax office has seized a house, because somebody didn't pay. It files that in the central register, so that every bank can see it. It fills in Form one. What does it have to pay for this?
-> 3 C: "ATTACHMENT for tax dues → CENTRAL REGISTRY, Form I · fee = ?" · H: 5 s
+N014 · Before we open Shivappa's letter, one small rule from the central register. The tax office has seized a house, because somebody didn't pay. It files that in the register with Form one, so that every bank can see it, and it pays nothing for this. A private person who has won in court and has the house attached pays fifty rupees, and for claims of five lakh and more, a hundred. Your brother has won three lakh in court. What does he pay?
+> 3 C: "ATTACHMENT → CENTRAL REGISTRY, Form I · TAX OFFICE: nil · COURT decree-holder: ₹50, from ₹5 lakh ₹100 · claim ₹3 lakh → ?" · H: 6 s
 
-N015 · Nothing. And if a private person has won in court, and has the house attached? Then it costs fifty rupees, and from five lakh on, a hundred.
-> 3 C: "TAX OFFICE: nil · COURT decree-holder: ₹50 up to ₹5 lakh, ₹100 above"
+N015 · Fifty rupees.
+> 3 C: "₹50"
 
 
 ## Two rooms, one old law
 
-N016 · Back to the letter. The room in which one complains is called the Debts Recovery Tribunal, D-R-T. One floor higher there's the Appellate Tribunal, D-R-A-T. Did SARFAESI build these two rooms?
+N016 · Back to the letter. The room in which one complains is called the Debts Recovery Tribunal, D-R-T. One floor higher there's the Appellate Tribunal, D-R-A-T. These rooms have been there since a law of nineteen ninety-three. So can SARFAESI have built them?
 > 4 C: "DRT and DRAT: created by SARFAESI?" · H: 5 s
 
-N017 · No. They were already there, since a law from nineteen ninety-three. It's called the Recovery of Debts Act. In it, the first room is in section three, the upper one in section eight.
+N017 · No, that one's from two thousand two. The law that built them is called the Recovery of Debts Act. In it, the first room is in section three, the upper one in section eight.
 > 4 C: "✗ RECOVERY OF DEBTS ACT, 1993 · DRT s. 3 · DRAT s. 8"
 
 N018 · What one hands in at the first room is an application. And in the upper one?
@@ -87,22 +87,19 @@ N020 · Now Shivappa's question. The glue came on the tenth of June. What can he
 N021 · Only against the sheet. As long as the bank only writes letters, the door's closed. It opens with the first step against his property.
 > 5 C: "✓ a MEASURE under s. 13(4) · ✗ the reply under s. 13(3A)"
 
-N022 · And now the number. How many days does it stay open?
-> 5 C: "s. 17: within ? days of the measure" · H: 5 s
-
-N023 · Forty-five days. Not thirty, not sixty. Twenty days are left in June. From the tenth of June, which day is the last?
-> 5 C: "10 June + 45: 20 in June + ? in July = ?" · H: 9 s
+N022 · And now the number that was asked eight times. The door stays open for forty-five days. Not thirty, not sixty. Twenty days are left in June. From the tenth of June, which day is the last?
+> 5 C: "s. 17: within 45 DAYS of the measure · 10 June + 45: 20 in June + ? in July = ?" · H: 10 s
 
 N024 · The twenty-fifth of July.
 > 5 B: "25 JULY"
 
-N025 · And how much money must he bring along for the first room?
-> 5 C: "Deposit at the DRT = ?" · H: 4 s
+N025 · And money for the first room? Think of Mardia Chemicals. The old rule wanted seventy-five per cent of the debt before anybody listened. What became of it?
+> 5 C: "Deposit at the DRT: old 75% → ?" · H: 6 s
 
-N026 · None, except for the fee. The old rule said seventy-five per cent, and it fell.
+N026 · It was struck down. So today he pays only the fee, and deposits nothing.
 > 5 C: "NIL ( old s. 17(2): 75%, struck down )"
 
-N027 · Is it only open to big borrowers? Is there a smallest sum, so that the tribunal's competent?
+N027 · Is it only open to big borrowers? Must the debt have a certain size, before he may come here?
 > 5 C: "Smallest amount for s. 17 = ?" · H: 6 s
 
 N028 · There's none. No lowest one, and no highest. The twenty lakh that you may have in your head, that's a different door. It's for the bank, when it sues somebody there.
@@ -111,13 +108,13 @@ N028 · There's none. No lowest one, and no highest. The twenty lakh that you ma
 N029 · And not only the borrower may come. Think of somebody who rents a room there. Who else may come?
 > 5 C: "ANY PERSON aggrieved: borrower, …" · H: 5 s
 
-N030 · Anyone who's hurt by the step. The tenant, the aunt with the house. Only the fee may be a different one for them.
+N030 · Anyone who's hurt by the step. A tenant, or a guarantor like the aunt who gave her house as security. Only the fee may be a different one for them.
 > 5 C: "ANY PERSON aggrieved · different fee possible"
 
 
 ## Which city?
 
-N031 · There's such a tribunal in Bengaluru, and in Hyderabad there's one too. The mill's in Raichur. Where may he go? There where it happened. There where the property is. And a third one's possible as well. Think of his account. Which place is the third?
+N031 · There's such a tribunal in Bengaluru, and in Hyderabad there's one too. The mill's in Raichur. Where may he go? Where the bank's action happened, or where the property is located. And a third one's possible as well. Think of his account. Which place is the third?
 > 6 C: "DRT of: 1 cause of action · 2 the secured ASSET · 3 the ? that keeps the account" · H: 6 s
 
 N032 · There where the branch is.
@@ -213,7 +210,7 @@ N058 · The secured creditor.
 N059 · Write Shivappa his answer, in your head. Where does he go, until when, what does it cost, and what can he complain about?
 > 9 C: "WHERE · UNTIL WHEN · HOW MUCH · AGAINST WHAT → ?" · H: 20 s
 
-N060 · To the Debts Recovery Tribunal. Within forty-five days from the bank's step. Without a deposit, and without a smallest sum. And only against the step, not against the letters before it.
+N060 · To the Debts Recovery Tribunal. Within forty-five days from the bank's step. Without a deposit, and whatever the size of the debt. And only against the step, not against the letters before it.
 > 9 M: "MANAGEMENT TAKEOVER: 2 newspapers ( 1 English ) · old directors out · creditor appoints · shareholders need its approval · no compensation for office, earned salary yes · restored when paid, except controlling shares | REGISTER: tax attachment Form I, no fee | ROOMS: Act of 1993 · DRT s. 3 = application s. 17 · DRAT s. 8 = appeal s. 18 | 45 DAYS from the measure · deposit nil · no money limit · any person aggrieved | WHERE: cause, asset, branch · J&K too since 2020"
 
 N061 · Next time an angry customer asks you how he can complain about you, tell him. It's the shortest way to being believed.

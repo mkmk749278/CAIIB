@@ -12,7 +12,7 @@
 
 ## From the first page
 
-N001 · She doesn't know our case, so she reads it from the first page. That takes. Imran hears the pencil. It makes a small tick in the margin, then another one, and then for a long time nothing. You're from Raichur, she says without looking up. Why are you here with me?
+N001 · She doesn't know our case, so she reads it from the first page. That takes time. Imran hears the pencil. It makes a small tick in the margin, then another one, and then for a long time nothing. You're from Raichur, she says without looking up. Why are you here with me?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Every application at the tribunal begins with this question. Why here? So today we go through the first half of the way. Where a bank files, what goes into it, who else may join, and what the borrower may and mustn't do from the day on which he gets the letter.
@@ -21,7 +21,7 @@ N002 · Every application at the tribunal begins with this question. Why here? S
 
 ## Why here?
 
-N003 · There are several tribunals. Which one's the right one? In the past one had to go to where the borrower was. He lived there, or he had his business there. Or it was there that the thing had happened that the quarrel's about.
+N003 · There are several tribunals. Which one's the right one? In the past one had to go to where the borrower was. He lived there, or he had his business there. Or it had happened there, the thing that the quarrel's about. The law calls that the cause of action.
 > 2 C: "OLD ways: where the DEFENDANT lives or works · where the CAUSE OF ACTION arose"
 
 N004 · Since twenty sixteen, there's a third way, and it makes life easier for the bank. It may go where something of its own is. What?
@@ -54,11 +54,11 @@ N011 · Not all of it. Part of it may come back, as the rules lay down.
 N012 · There, on the bench by the wall, the manager of another bank is sitting. A big one, not the one from Raichur town. Shivappa owes it something too. Does it have to make a case of its own?
 > 3 C: "Another bank with a claim on the same borrower → own case?" · H: 5 s
 
-N013 · No. It may join ours. Until when can it do so?
-> 3 C: "✗ may JOIN · until ?" · H: 5 s
+N013 · No. It may join ours, as long as the final order hasn't been given. After the last hearing, before the order is read out, he comes running with his file. Too late?
+> 3 C: "✗ may JOIN before the FINAL ORDER · after the last hearing, before the order → ?" · H: 6 s
 
-N014 · Until the final order.
-> 3 C: "before the FINAL ORDER"
+N014 · Still in time.
+> 3 C: "✓ before the FINAL ORDER"
 
 
 ## Out again
@@ -66,16 +66,13 @@ N014 · Until the final order.
 N015 · And if we file, and then think, we'd rather go with the glue? May we withdraw the application?
 > 4 C: "WITHDRAW the application to use SARFAESI → ?" · H: 5 s
 
-N016 · Yes, but only with the tribunal's permission. It must decide on this within how many days?
-> 4 C: "with PERMISSION · decided within ? days" · H: 5 s
+N016 · Yes, but only with the tribunal's permission. It must decide on this within thirty days, and if it says no, it writes down why.
+> 4 C: "with PERMISSION · decided within 30 DAYS · refusal with written reasons"
 
-N017 · Thirty. If it says no, it writes down why.
-> 4 C: "30 DAYS · refusal with written reasons"
+N018 · But must we withdraw at all, to use the glue? People argued about that for years, until a judgment called Transcore. You've met the name. What did it say about the two ways?
+> 4 C: "TRANSCORE: withdraw first → must / not needed?" · H: 6 s
 
-N018 · But must we withdraw at all, to use the glue? People argued about that for years. The Supreme Court said it in a judgment called Transcore. The two ways can run side by side. So must one, or needn't one?
-> 4 C: "TRANSCORE, 2006: withdraw first → must / not needed?" · H: 5 s
-
-N019 · One doesn't have to.
+N019 · They may run side by side. Nobody has to withdraw first.
 > 4 C: "NOT needed: both remedies side by side"
 
 
@@ -87,7 +84,7 @@ N020 · Now comes the question that was asked eleven times. A borrower has three
 N021 · The Chairperson of the appellate tribunal. And only the Chairperson. If somebody asks, or by their own decision.
 > 5 C: "CHAIRPERSON of the DRAT, s. 17A · on application or own motion"
 
-N022 · But not just so. What has to happen first?
+N022 · But not simply like that. What must the Chairperson do first, before a case is moved?
 > 5 C: "before the transfer: ?" · H: 5 s
 
 N023 · Both sides must be told, and heard.
@@ -108,14 +105,8 @@ N027 · No. The Chairperson writes a report to the Central Government.
 
 ## The letter to Shivappa
 
-N028 · The third pencil writes the summons. That's the letter to Shivappa. Show why the bank shouldn't get what it asks for. How many days does he have to answer?
-> 6 C: "SUMMONS → written statement within ? days" · H: 5 s
-
-N029 · Thirty. And if he was in hospital, or something else really rare happened? Then she can add something. How much at most?
-> 6 C: "30 · exceptional case, reasons in writing: + ? days at most" · H: 5 s
-
-N030 · Fifteen. So thirty and fifteen, that's how many altogether?
-> 6 C: "30 + 15 = ?" · H: 4 s
+N028 · The third pencil writes the summons. That's the letter to Shivappa. Show why the bank shouldn't get what it asks for. He has thirty days to put his answer in writing, the written statement. And if he was in hospital, or something else really rare happened, she can add fifteen at most. So how many days altogether?
+> 6 C: "SUMMONS → written statement within 30 DAYS · exceptional case, reasons in writing: + 15 at most · together = ?" · H: 6 s
 
 N031 · Forty-five. After that it's over. In the options there's often ninety. That comes from the ordinary civil court.
 > 6 C: "45 DAYS, no more · ✗ 90 = civil court"

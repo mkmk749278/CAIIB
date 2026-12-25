@@ -1,0 +1,150 @@
+<title>C02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The tenth day + Three numbers from last time + The sieve + Three ways it can end + The two lids + Yes, or silence + One step up + The switch + Case: Maski Rock Bank + Six more sheets + Upstairs from memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Savitri has turned over nine sheets of the calendar. On the tenth day there's a mail from Chandigarh. Imran reads it standing up. Shivappa's really done it, he says. Now they'll summon us, and tomorrow there'll be a penalty. Sit down, says Savitri. It doesn't go so fast. Between the complaint and the end there are several steps, and today we'll go up all of them. What's looked at first, how it can end, and who may appeal to whom. Before that, quickly, what's left from last time. How many days does the customer wait for the bank, and how many has he after that? Thirty, then ninety. If the paper says one year, look at which scheme it asks about. For the one of twenty twenty-one, that was right. And does the ninety run from the bank's first answer or from its last? From the last one. Every bank also has one person who answers for it. The principal nodal officer, at the head office. A branch manager won't do. How high must he be, at least? A General Manager. The first thing isn't a summons, and it isn't a decision. In Chandigarh, they put the letter in a sieve. Can we take this at all? If so, it goes to the bank, for its answer. This was asked twice as, what does the Ombudsman do first? Take five letters. You say to each, does it go through or not? First letter. I'd like to suggest that you paint your branch green. Through, or stopped? Stopped. A suggestion or a question isn't a complaint. Second letter. The bank has refused me a loan, because my shop earns too little. Through, or stopped? Stopped. That's the bank's own business decision. The Ombudsman doesn't lend with other people's money. Third letter. I'm a clerk at this bank, and I haven't been promoted. And this one? Stopped. A quarrel between employer and employee. The same goes for a supplier whose bill is open, for two banks that are fighting with each other, and for general anger at the management. Fourth letter. My case about this very payment is already before a court. But maybe you're quicker. Does it go through? Stopped. You can't stand in two queues at the same time. A tribunal or an arbitrator counts just the same. Fifth letter. Somebody's stolen money from my account, and I've also been to the police. What about this one? Through. The police look for the thief. The Ombudsman looks at the bank. That's two different things. And one more thing the sieve catches. A long angry letter to the bank's chairman, with a copy to the Ombudsman. Is that a complaint to him? No. He wants to be written to himself. Who throws out what doesn't fit? He doesn't have to do it himself. His deputy may do that. So Shivappa's letter fell through the sieve, or rather, it stayed in it. The bank answers within fifteen days. And now? The Ombudsman first tries to bring the two together. If they agree, what's that called? A settlement. That's what he likes best, and Savitri too. If they don't, he decides himself. He writes it down with reasons. What's that called? The word begins with an A. An award. And the third end is the rejection. A paper offered three months as the time for the award. Must he be ready in three months? No. There's no such limit in the scheme. Don't let anyone talk you into it. You know the two lids. Loss up to thirty, trouble up to three. Now a sum. Somebody's lost thirty-six lakh because of the bank, and for his trouble he asks for four. How much can the award give him at most, altogether? Thirty-six is cut down to thirty. Four is cut down to three. Together, thirty-three lakh. Each lid counts for itself. If the loss is only ten lakh, may he then give more for the trouble? No. And how much would it have been under the old scheme of twenty twenty-one? Twenty-one. The award's there. Shivappa has to say whether he takes it, all of it, and with that the matter's closed. How many days does he have? Thirty. If he keeps silent, the award falls. If he says yes, the bank has to do it. Also within how many days? Thirty again. So the award isn't binding on the bank until the customer's accepted it. In one paper that was one of the right statements. And if either side isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In the old days it was a Deputy Governor. What was the answer again for today? The Executive Director, in charge of consumer education and protection. How many days do you have to appeal? Once more, thirty. And if there's a good reason for being late, how many extra days can the Executive Director add? Another thirty. If the bank wants to appeal, Imran can't just write a letter. Somebody at the very top has to allow it. Who? The chairman, or the managing director. Now remember last time. The bank gave no papers, and lost because of it. Mister Ramesh Iyer against Suraksha Bank, it was asked twice. Can this bank appeal? No. Not even with the signature of the chairman. And the customer whose letter was rejected in the sieve? Can he appeal against that? No. Since twenty twenty-six, only against an award. And after the Executive Director? Is there a second appeal? No. One step, and that's it. Last, a small thing. The RBI can switch the scheme off, all of it, or only some clauses, and even for a single bank. Does it have to ask the government in Delhi? No. It does it with its own order, and it can make it longer too. Five marks from Maski. Money's been stolen from Farzana's account at Maski Rock Bank. She's reported it to the police, and written to the bank. After forty days without an answer, she writes to the Ombudsman. Her loss is thirty-two lakh, and for her trouble she asks for two. Hanumantha is the bank's nodal officer, a General Manager. Question one. The police are already on it. Is her complaint therefore stopped? No. Question two. Did she come too late, on the fortieth day? She's in time. She may until the one hundred twentieth. Question three. How much can the award be, altogether, at most? Thirty and two. Thirty-two lakh. Question four. The bank did send its papers, and wants to appeal. May Hanumantha decide that alone? No. He needs the chairman or the managing director. Question five. Who hears the appeal? The Executive Director at the RBI. Six more sheets of the calendar, and something's written on each. One. What does the centre in Chandigarh do first? It checks whether the complaint can be taken. Two. The nodal officer, at least of what rank? General Manager. Three. A borrower doesn't like the interest rate which the bank offers him. Through or stopped? Stopped. A business decision. Four. How many days for the customer's yes? Thirty. Five. The longest time for an appeal, with the extra days? Sixty days. Six. How many appeals are there? One. Now you go up the stairs alone. Four letters that are stopped, and one that isn't. Three ends. And one step up, with its days. What are they? A suggestion, a business decision, a quarrel at work, and what's already before a court. The police don't stop anything. Settlement, award, rejection. And up to the Executive Director in thirty days, plus thirty. The next time a customer threatens you with the Ombudsman, don't take offence. Give him the address. That's fair, and it's quick too. Two weeks later the matter's closed. Settled, without an award. The bank pays back the forty-two thousand, and Shivappa comes by himself to sign. He's brought a small sack of new rice, and Savitri sends it back with him, all but a handful for the birds. At the door he runs into a woman with a bundle of jute bags on her head. He steps aside, very quickly. She doesn't say hello to him. Imran looks from one to the other. Does he owe her something?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

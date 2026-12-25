@@ -21,35 +21,26 @@ N002 · Stop, says Fathima on the phone. Not on this land. The Act that lets us 
 
 ## The field
 
-N003 · In which section is the list?
-> 2 C: "Exclusions = SARFAESI Act, s. ?" · H: 4 s
+N003 · The list stands in section thirty-one. At the top of it, in your head, you put the field. Why, do you think, did they take out farm land?
+> 2 C: "s. 31 · AGRICULTURAL LAND: ✗ → why?" · H: 6 s
 
-N004 · Thirty-one. And at the top of the list in your head, you put the field. Why, do you think, did they take out farm land?
-> 2 C: "s. 31 · AGRICULTURAL LAND: ✗" · H: 6 s
-
-N005 · Because a family lives on it. The bank can still go to the tribunal or the court. But it can't take the field by its own hand. And what counts, by the way? What's in the register of lands, or what's really growing there?
+N005 · Because a family lives on it. The bank can still go to the tribunal or the court. But it can't take the field by its own hand. And suppose the papers say farm land, but for ten years there's been a petrol pump on it. What counts, the paper or what's really there?
 > 2 C: "What counts: the word in the RECORDS / the ACTUAL USE?" · H: 6 s
 
-N006 · What's really done with it. Here it's sorghum.
+N006 · What's really done with it. Here it's sorghum, so it's farm land.
 > 2 C: "ACTUAL agricultural character and use"
 
 
 ## The two numbers
 
-N007 · Now two numbers, and they always come as a pair. The first one is about small loans. Up to what amount can't the bank use the Act?
-> 3 C: "Loan not exceeding ₹ ? → Act does not apply" · H: 5 s
-
-N008 · Up to one lakh rupees. And with exactly one lakh, is it in or out?
-> 3 C: "≤ ₹1 LAKH ✗ · exactly ₹1 lakh → in / out?" · H: 5 s
+N007 · Now two numbers, and they always come as a pair. The first one is about small loans. The Act is only for loans above one lakh rupees. And with exactly one lakh, is it in or out?
+> 3 C: "Loan NOT EXCEEDING ₹1 LAKH ✗ · exactly ₹1 lakh → in / out?" · H: 6 s
 
 N009 · Out. It has to be above one lakh.
 > 3 C: "exactly 1 lakh: OUT"
 
-N010 · The second one is for somebody who's already paid back most of it. If less than how many per cent are still open, the bank has to leave him alone?
-> 3 C: "Still due < ? % → Act does not apply" · H: 5 s
-
-N011 · Less than twenty. And per cent of what? Not of the loan alone. Of the loan and the interest together. That's where the trap lies.
-> 3 C: "< 20% of PRINCIPAL + INTEREST"
+N010 · The second one is for somebody who's already paid back most of it. If less than twenty per cent is still open, the bank has to leave him alone. Twenty per cent of what? Of the loan and the interest together, not of the loan alone. That's where the trap lies.
+> 3 C: "Still due < 20% of PRINCIPAL + INTEREST → Act does not apply"
 
 N012 · Try it. Eight lakh loan, two lakh interest. Of that, one lakh ninety thousand is still open. How many per cent?
 > 3 C: "1.90 ÷ ( 8 + 2 ) = ? % · allowed?" · H: 12 s
@@ -63,7 +54,7 @@ N014 · If somebody divides only by the eight lakh, he gets almost twenty-four, 
 N015 · Now another one. Four lakh loan, one lakh interest, and exactly one lakh is still open. May the bank?
 > 3 C: "1 ÷ ( 4 + 1 ) = ? % · and ₹1 lakh = ? · allowed?" · H: 14 s
 
-N016 · Twenty per cent. This one would be enough, because less than twenty is out, and exactly twenty isn't less. But one lakh isn't above one lakh. So no, in spite of it.
+N016 · Twenty per cent. This one would be enough, because less than twenty is out, and exactly twenty isn't less. But one lakh isn't above one lakh. So the bank passes one test and fails the other, and it can't use the Act.
 > 3 B: "20% ✓ · ₹1 lakh ✗ → not allowed. BOTH must be met"
 
 
@@ -72,10 +63,10 @@ N016 · Twenty per cent. This one would be enough, because less than twenty is o
 N017 · Then there are things that already have an owner of their own in law. A gold chain in the bank's locker, given as a pledge. Do you need the Act for it?
 > 4 C: "PLEDGE of movables → SARFAESI?" · H: 5 s
 
-N018 · No. The pledge has its own way, in the Contract Act. The same with a lien, that's when one holds on to a thing because the bill's open.
+N018 · No. The pledge has its own way, in the Contract Act. The same with a lien, that's when a repairman holds on to your scooter because his bill is still open.
 > 4 C: "✗ PLEDGE · ✗ LIEN"
 
-N019 · Then two things that move far. One flies, one swims. Which ones?
+N019 · Then two things that move far. One flies through the air, one sails on the sea. Which ones?
 > 4 C: "✗ ? · ✗ ?" · H: 5 s
 
 N020 · Aircraft and ships. They've got their own laws. And you know Rukmini, who delivered her bags and got no money. She's an unpaid seller. Her right isn't touched by this Act either.
@@ -93,14 +84,11 @@ N023 · Pledge and lien. Ships and aircraft. The unpaid seller, and what can't b
 
 ## Can somebody widen the list?
 
-N024 · And if the Government wants to take a whole kind of bank out of the Act? It can, if the public needs it. The Reserve Bank can't. But first the draft lies before Parliament. For how many days?
-> 5 C: "s. 31A: CENTRAL GOVERNMENT may exempt a class of banks · draft before PARLIAMENT for ? days" · H: 5 s
+N024 · And if the Government wants to take a whole kind of bank out of the Act? It can, if the public needs it. The Reserve Bank can't. But first the draft lies before Parliament for thirty days. And the rules for this Act, the ones with the notices and the auctions, they lie there for thirty days as well. So who, do you think, makes these rules, the RBI or the Central Government?
+> 5 C: "s. 31A: CENTRAL GOVERNMENT may exempt a class of banks · draft before PARLIAMENT for 30 DAYS · RULES made by ?" · H: 6 s
 
-N025 · Thirty. And who writes the rules for this Act, the ones with the notices and the auctions?
-> 5 C: "30 DAYS · RULES under the Act made by RBI / CENTRAL GOVERNMENT?" · H: 5 s
-
-N026 · Also the Central Government. And Parliament sees them for thirty days as well.
-> 5 C: "CENTRAL GOVERNMENT, s. 38 · laid before Parliament for 30 days"
+N026 · The Central Government. The RBI doesn't answer to Parliament for rules.
+> 5 C: "RULES: CENTRAL GOVERNMENT, s. 38 · laid before Parliament for 30 days"
 
 
 ## Who can stop the bank?
@@ -126,11 +114,11 @@ N032 · Him personally, no. But only if it was in good faith. The way to the tri
 
 ## Too late
 
-N033 · Can one do it after thirty years as well? No. If the debt is time-barred, the glue doesn't help either. For a mortgage on land and buildings, how many years does the bank have?
-> 7 C: "s. 36: only within LIMITATION · mortgage of immovable property: ? years" · H: 6 s
+N033 · Can a bank come after thirty years as well? No. If the debt is time-barred, the glue doesn't help either. For a mortgage on land and buildings, the bank has twelve years. For most other debts, three. The mill has a mortgage, and stopped paying in twenty twenty-five. Is the glue too late in twenty thirty?
+> 7 C: "s. 36: only within LIMITATION · mortgage of immovable property: 12 YEARS · others mostly 3 · default 2025, action 2030 → ?" · H: 7 s
 
-N034 · Twelve. For most other debts, three. We'll have a class on it.
-> 7 C: "12 YEARS · other debts mostly 3"
+N034 · No. The mortgage has time until twenty thirty-seven. We'll have a class on these clocks.
+> 7 C: "✓ 12 YEARS"
 
 N035 · And if another law says something different? Then this Act wins, if the two don't go together. If they do go together, both hold.
 > 7 C: "s. 35: overrides INCONSISTENT laws · s. 37: otherwise IN ADDITION to them"
@@ -138,7 +126,7 @@ N035 · And if another law says something different? Then this Act wins, if the 
 N036 · But one law's stronger. If a company goes into insolvency, everything has to wait. Which one is it?
 > 7 C: "Company in insolvency → which law wins?" · H: 5 s
 
-N037 · The insolvency code. It's younger, and it has the same strong sentence. While its stop is on, no bank may enforce.
+N037 · The insolvency code. It's younger, and it has the same strong sentence. While its moratorium — its legal stop — is on, no bank may enforce.
 > 7 C: "INSOLVENCY AND BANKRUPTCY CODE, 2016 · MORATORIUM stops SARFAESI"
 
 

@@ -12,7 +12,7 @@
 
 ## Two houses
 
-N001 · On the left she draws a tall house with many windows. On the right a smaller one, with a hedge. In the left one, companies go in, she says. In the right one, people. Imran turns the sheet round. We were in the right one, he says. Room four. Yes, says Fathima. It has a second bell.
+N001 · On the left she draws a tall house with many windows. On the right a smaller one, with a hedge. In the left one, companies and L-L-Ps go in, she says. In the right one, people. Imran turns the sheet round. We were in the right one, he says. Room four. Yes, says Fathima. It has a second bell.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Who goes through which door? That's half of all the questions about the houses. Then what this Code does to other laws. And a small part for small people, that hardly anybody knows and that's still in the syllabus.
@@ -21,22 +21,19 @@ N002 · Who goes through which door? That's half of all the questions about the 
 
 ## The two bells
 
-N003 · Golden Grain Exports is a company. Which house is the tall one?
-> 2 C: "COMPANIES, LLPs → ?" · H: 5 s
-
-N004 · The National Company Law Tribunal, the N-C-L-T. And the small one with the hedge, for people and partnership firms?
-> 2 C: "NCLT · INDIVIDUALS, PARTNERSHIP FIRMS → ?" · H: 5 s
+N003 · The tall one is called the National Company Law Tribunal, N-C-L-T. It's for companies, and also for limited liability partnerships. The small one with the hedge you know. It's for people, and for ordinary partnership firms. What's its name?
+> 2 C: "NCLT: COMPANIES, LLPs · INDIVIDUALS, PARTNERSHIP FIRMS → ?" · H: 5 s
 
 N005 · The Debts Recovery Tribunal. In the Code, both have the same title, Adjudicating Authority. So if somebody asks for the Adjudicating Authority, ask back, for whom?
 > 2 C: "DRT · both are the ADJUDICATING AUTHORITY"
 
-N006 · There are several company law tribunals. To which one does one go with Golden Grain? Where the factory is, or where the registered office is?
+N006 · There are several company law tribunals. To which one do you go with Golden Grain? Where the factory is, or where the registered office is?
 > 2 C: "NCLT at the FACTORY / the REGISTERED OFFICE?" · H: 5 s
 
 N007 · Where the registered office is. For people it's where they live or work.
 > 2 C: "REGISTERED OFFICE · individuals: where they live or work"
 
-N008 · And now a guest whom one easily sends to the wrong house. The director's guaranteed for his company. He's a person. The company's case is already in the tall house. Where does his go?
+N008 · And now a guest who's easily sent to the wrong house. The director's guaranteed for his company. He's a person. The company's case is already in the tall house. Where does his go?
 > 2 C: "PERSONAL GUARANTOR of a company in the NCLT → ?" · H: 7 s
 
 N009 · To the same one, the tall one. The two belong together.
@@ -57,7 +54,7 @@ N012 · You know the sentence from the bank's Act. If another law says something
 N013 · The Code. It overrides the tribunal's Act too, and the tax laws, if they don't fit together.
 > 3 C: "IBC, s. 238: overrides SARFAESI, RDB ACT, TAX laws"
 
-N014 · But one old law it lets come in. If a debt's much too old, can one start an insolvency with it?
+N014 · But one old law it lets come in. If a debt is too old, can you start insolvency proceedings with it?
 > 3 C: "TIME-BARRED debt → insolvency application?" · H: 5 s
 
 N015 · No. The Limitation Act counts here as well. For an ordinary debt, three years.
@@ -69,29 +66,26 @@ N016 · And two very old laws it sent into retirement. They dealt with bankrupt 
 
 ## The part with the hedge
 
-N017 · Now to the small house. How small may a debt be there, so that a person's insolvency can begin? You won't believe it. In the Act it says a thousand rupees. The Government may raise it. Up to where at most?
-> 4 C: "Individuals: default ≥ ₹1,000 · may be raised up to ₹ ?" · H: 5 s
+N017 · Now to the small house. How small may a debt be there, so that a person's insolvency can begin? You won't believe it. In the Act it says a thousand rupees. The Government may raise it, but not above one lakh. Suppose it writes two lakh into the Gazette. Allowed?
+> 4 C: "Individuals: default ≥ ₹1,000 · Government may raise it up to ₹1 LAKH · 2 lakh → ?" · H: 5 s
 
-N018 · Up to one lakh.
-> 4 C: "₹1 LAKH"
+N018 · No, one lakh is the ceiling.
+> 4 C: "✗ ≤ ₹1 LAKH"
 
-N019 · For very poor people, there's something of their own there. It's called a fresh start. The debts are wiped away. But one must have really very little. Three numbers, sixty, twenty and thirty-five, all in thousands. Which one's the income in a year, which one's the assets, which one's the debts?
-> 4 C: "FRESH START: 60 / 20 / 35 thousand = ? / ? / ?" · H: 9 s
+N019 · For very poor people, there's something of their own there. It's called a fresh start. The debts are wiped away. But you must have really very little. An income of up to sixty thousand a year. Things worth up to twenty thousand. Debts of up to thirty-five thousand. And no house of your own.
+> 4 C: "FRESH START: INCOME ≤ ₹60,000 · ASSETS ≤ ₹20,000 · DEBTS ≤ ₹35,000 · no own house"
 
-N020 · Income up to sixty thousand. Assets up to twenty thousand. And debts up to thirty-five thousand. And one mayn't own a house.
-> 4 C: "INCOME ≤ ₹60,000 · ASSETS ≤ ₹20,000 · DEBTS ≤ ₹35,000 · no own house"
-
-N021 · A potter earns fifty-four thousand a year. She owns things for eighteen thousand, and owes forty-two thousand. Does she get the fresh start?
+N021 · A potter earns fifty-four thousand a year. She owns assets worth eighteen thousand, and owes forty-two thousand. Does she get the fresh start?
 > 4 C: "54,000 · 18,000 · 42,000 → fresh start?" · H: 9 s
 
 N022 · No. The first two fit. With the debts, she's seven thousand over.
 > 4 B: "42,000 − 35,000 = 7,000 too much ✗"
 
-N023 · If a person hands in the application, then everybody first has to leave them alone. From the day of filing. It's called the interim moratorium. When it's admitted, the real one comes. How many days at most?
-> 4 C: "Filing → INTERIM MORATORIUM · admission → MORATORIUM ≤ ? days" · H: 6 s
+N023 · If a person hands in the application, then everybody first has to leave them alone. From the day of filing. It's called the interim moratorium. When it's admitted, the real one comes, for a hundred eighty days at most. Admitted on the first of July. May the bank knock again in February?
+> 4 C: "Filing → INTERIM MORATORIUM · admission → MORATORIUM ≤ 180 DAYS · admitted 1 July, February → ?" · H: 7 s
 
-N024 · A hundred eighty.
-> 4 C: "180 DAYS"
+N024 · Yes. The hundred eighty days are over by the end of December.
+> 4 C: "✓ over"
 
 N025 · But there was a trick. Guarantors of big firms filed for themselves, only to have some peace. Since May twenty twenty-six, that's over. What don't they get any more?
 > 4 C: "PERSONAL GUARANTOR of a company, since 26 MAY 2026 → no ?" · H: 6 s
@@ -105,17 +99,14 @@ N026 · The interim moratorium.
 N027 · From the small house one goes up to a floor you know already, to the appellate tribunal, D-R-A-T. In how many days?
 > 5 C: "DRT → DRAT ( insolvency ): ? days" · H: 4 s
 
-N028 · Thirty. And here the fifteen extra days are real, that's where they belong. And from the tall house, there's one floor up as well. Its name has one letter more in the middle. N-C-L-?
-> 5 C: "30 + at most 15 · NCLT → NCL?T" · H: 5 s
+N028 · Thirty. And here the fifteen extra days are real, that's where they belong. From the tall house, there's one floor up as well, the National Company Law Appellate Tribunal, N-C-L-A-T. There it's the same, thirty days, and fifteen at most.
+> 5 C: "DRT → DRAT · NCLT → NCLAT: 30 DAYS + at most 15"
 
-N029 · N-C-L-A-T, the appellate tribunal for companies. And from both, there's one more step here. To where?
+N029 · And from both, there's one more step here. To where?
 > 5 C: "NCLAT · DRAT → next: ?" · H: 5 s
 
-N030 · To the Supreme Court. This is different from the bank's case before. But only about a question of law. It isn't thirty days here. How many is it?
-> 5 C: "SUPREME COURT, question of LAW only · ? days" · H: 6 s
-
-N031 · Forty-five. And again, fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days?
-> 5 C: "45 + 15 = ? days at most" · H: 5 s
+N030 · To the Supreme Court. This is different from the bank's case before. But only about a question of law. And here it's forty-five days, not thirty, and again fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days?
+> 5 C: "SUPREME COURT, question of LAW only · 45 + 15 = ? days at most" · H: 6 s
 
 N032 · Sixty. If the judgment comes on the first of March, what's the last normal day, and what's the very last one?
 > 5 C: "1 March + 45 = ? · + 60 = ?" · H: 14 s
@@ -126,19 +117,16 @@ N033 · The fifteenth of April. And the very last one, the thirtieth of April.
 
 ## Who punishes, who's protected
 
-N034 · If somebody lies or hides things in the insolvency, who tries him? Not the company tribunal itself. It's a court under the Companies Act. What's it called?
-> 6 C: "OFFENCES under the IBC tried by a ? COURT" · H: 5 s
+N034 · If somebody lies or hides things in the insolvency, who tries him? Not the company tribunal itself. It's a court under the Companies Act, a Special Court. And can any creditor complain there?
+> 6 C: "OFFENCES under the IBC → SPECIAL COURT · complaint by any creditor?" · H: 5 s
 
-N035 · A Special Court. And can any creditor complain there?
-> 6 C: "SPECIAL COURT · complaint by any creditor?" · H: 5 s
-
-N036 · No. Only the Board, the Central Government, or somebody whom it's sent.
+N036 · No. Only the Board, the Central Government, or somebody whom it has authorised.
 > 6 C: "✗ only the BOARD ( IBBI ), CENTRAL GOVERNMENT or its authorised person"
 
-N037 · Whoever works in good faith is protected, you know that by now. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. What's such a letter called?
-> 6 C: "Assets abroad → LETTER OF ? to a foreign court" · H: 5 s
+N037 · Whoever works in good faith is protected, you know that by now. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. This is called a letter of request. Can the tribunal simply send its own people to Dubai instead?
+> 6 C: "Assets abroad → LETTER OF REQUEST to a foreign court · or send own people?" · H: 5 s
 
-N038 · A letter of request.
+N038 · No. Its word ends at the border. So it asks.
 > 6 C: "LETTER OF REQUEST, s. 235"
 
 N039 · And two things from the new Act of twenty twenty-six stand on paper, but they don't work yet. An electronic portal, and rules for cases that go across borders. If the question is, are they already in force, what do you say?
@@ -150,7 +138,7 @@ N040 · Not yet.
 
 ## Case: Honnali Sugar
 
-N041 · Five marks from Honnali. Honnali Sugar Private Limited has its registered office in Honnali, and its factory is somewhere else, in another State. The case is already at the company law tribunal. Saroja, a director, has guaranteed for the loan. Nagesh drove cane for the firm with his own tractor. He's in debt himself, as a person, for ninety thousand rupees.
+N041 · Five marks from Honnali. Honnali Sugar Private Limited has its registered office in Honnali, and its factory is somewhere else, in another State. The case is already at the company law tribunal. Saroja, a director, has given a personal guarantee for the loan. Nagesh drove cane for the firm with his own tractor. He's in debt himself, as a person, for ninety thousand rupees.
 > 7 C: "Case · Honnali Sugar Private Limited · registered office Honnali, factory in another State · Saroja: director, guarantor · Nagesh: individual, debts ₹90,000"
 
 N042 · Question one. Which company law tribunal is the right one, by the office or by the factory?

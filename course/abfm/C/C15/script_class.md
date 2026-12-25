@@ -1,6 +1,6 @@
-# C15 · "How Many of Yours for One of Mine?" · CLASS EDITION (r1, with cue sheet)
+# C15 · "How Many of Yours for One of Mine?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9.5 / 9.5 / 9.5 / 9.5 (r2), their points mended
 - Syllabus: C5.5, C5.6 — Exchange ratio in a merger; purchase of a division or plant.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -96,7 +96,7 @@ N025 · By the earnings per share. At zero point six five six it stays exactly a
 N026 · And why did his rise with zero point six? Look at the price-to-earnings ratios, the P-E. His share costs twelve and a half times its profit. Hers costs sixty rupees, on a profit of five rupees twenty-five. What's her P-E?
 > 3 C: "60 ÷ 5.25 = 11.4 times → buyer's P/E 12.5 is higher / lower?" · H: 12 s
 
-N027 · Only eleven point four. Whoever has the higher one buys the lower one, and his earnings per share go up. Did anybody get richer from it?
+N027 · Only eleven point four. Whoever has the higher P-E buys the one with the lower P-E, and his earnings per share go up. Did anybody get richer from it?
 > 3 C: "P/E paid < buyer's P/E → ACCRETIVE · P/E paid > buyer's P/E → DILUTIVE · value created?" · H: 5 s
 
 N028 · No. You know that one, the bootstrap trick.
@@ -141,7 +141,7 @@ N039 · Not quite sixty-six crore. By his price of a hundred, that's zero point 
 N040 · And her floor? She must get at least sixty crore out of the two sixty-six. Each share of the new firm is worth a little more than a hundred, so she needs a little less than zero point six. The formula gives zero point five eight four. So where do the two talk?
 > 4 C: "MINIMUM RATIO = ( 60 × 2 ) ÷ ( 265.6 − 60 ) = 0.584 → room to negotiate = ?" · H: 7 s
 
-N041 · Between zero point five eight and zero point six five.
+N041 · Between zero point five eight and zero point six six.
 > 4 C: "NEGOTIATION ZONE: 0.584 to 0.656"
 
 N042 · And if the market likes the marriage so little that it pays only ten times? Then the ceiling falls below the floor. What does that mean?
@@ -207,7 +207,7 @@ N059 · Second, the G-S-T. For a running business as a whole, there's normally n
 N060 · That's due. This is the pair one mixes up. In an itemised sale, there's G-S-T on the machines as well.
 > 6 C: "STAMP DUTY ✓ applies · itemised sale: GST on movable assets too"
 
-N061 · Third. May the board of a public company simply sell such a big piece? By the Companies Act, a piece is big if more than a fifth of the net worth is stuck in it, or if it brings a fifth of the income. What does the board need then?
+N061 · Third. May the board of a public company simply sell such a big piece? By the Companies Act, such a piece is called substantial if more than twenty per cent of the net worth is in it, or if it brings twenty per cent of the income. What does the board need then?
 > 6 C: "Sale of an UNDERTAKING ( > 20% of net worth or ≥ 20% of income ) → needs ?" · H: 6 s
 
 N062 · A special resolution. Three quarters of the votes. An ordinary one isn't enough.

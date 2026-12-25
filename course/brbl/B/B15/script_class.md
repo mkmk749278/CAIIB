@@ -26,11 +26,11 @@ N003 · This is the best section in the whole Act. We'll walk to it in three ste
 N004 · The RBI sets the standards. It can ask for reports. It can come in, and look into the computers.
 > 2 C: "RBI: sets STANDARDS (s. 10) · calls for RETURNS (12) · ENTERS and INSPECTS (14) · AUDIT (16) · DIRECTIONS (17, 18)"
 
-N005 · Suppose the provider wants to change something at the machine, so that payments run differently. First he needs a yes from the RBI. And he must tell all participants beforehand. How many days? This was asked.
-> 2 C: "CHANGE in the system → RBI's approval + notice to participants: ? days" · H: 5 s
+N005 · Suppose the provider wants to change how the payment system runs. First he needs a yes from the RBI. And he must tell all participants thirty days beforehand. He writes to them on the first of June, and wants to change it on the twentieth. Right?
+> 2 C: "CHANGE in the system → RBI's approval + 30 DAYS' notice · told 1 June, change 20 June → ?" · H: 6 s
 
-N006 · Thirty.
-> 2 C: "30 DAYS' notice"
+N006 · Too early. Thirty days, that would be the first of July.
+> 2 C: "✗ earliest 1 July"
 
 N007 · If the RBI has something against it, it says so within two weeks. Then the provider has two weeks for his answer.
 > 2 C: "RBI objects within 2 WEEKS · provider answers within 2 WEEKS"
@@ -47,7 +47,7 @@ N010 · What the RBI sees on its visits it keeps to itself. Unless the safety of
 N011 · And when two participants fight? First they go to a panel of at least three others, who have nothing to do with it. Then to the RBI, and what it says is final.
 > 2 C: "DISPUTE: PANEL of 3 or more neutral participants → RBI, final and binding"
 
-N012 · And if the RBI itself is one of the two who fight?
+N012 · And if the RBI itself is one of the two who fight? It can't be its own judge. Who stands above it here?
 > 2 C: "RBI is a party → who decides?" · H: 6 s
 
 N013 · Then the Central Government. An officer who is at least a joint secretary.
@@ -107,10 +107,10 @@ N028 · Never. Only for the customers.
 
 ## When the instalment bounces
 
-N029 · Now something that you know. A cheque bounces, section one hundred thirty-eight. And if it wasn't a cheque, but the monthly instalment that the bank fetches by itself, and the account is empty?
+N029 · Now something that you know. A cheque bounces, section one hundred thirty-eight. And what if it wasn't a cheque, but a monthly instalment that the bank auto-debits, and the account is empty?
 > 5 C: "ELECTRONIC transfer (NACH, ECS, standing instruction) fails for INSUFFICIENT FUNDS → ?" · H: 6 s
 
-N030 · Just the same. Only it stands in this Act here, section twenty-five. Up to two years, or twice the amount, or both. With the same thirty and fifteen days.
+N030 · Just the same. Except here it comes under section twenty-five of this Act. Up to two years, or twice the amount, or both. With the same thirty and fifteen days.
 > 5 C: "s. 25: up to 2 YEARS or fine up to TWICE the amount, or both · NI Act notice (30 days), 15 days to pay"
 
 N031 · And who may go to court with it?
@@ -134,16 +134,16 @@ N035 · If he has lied in his application, up to three years, and a fine between
 N036 · If he only doesn't send his reports, a fine of up to ten lakh, and twenty-five thousand a day.
 > 6 C: "RETURNS not sent: up to ₹10 LAKH + ₹25,000 a day"
 
-N037 · And if somebody chatters about what he should have kept secret? Up to six months, or five lakh.
+N037 · And if somebody reveals what he was supposed to keep secret? Up to six months, or five lakh.
 > 6 C: "SECRET disclosed: up to 6 MONTHS, or ₹5 LAKH or twice the damage, whichever is higher"
 
-N038 · Started without leave. The highest fine?
+N038 · Started without authorisation. The highest fine?
 > 6 C: "No authorisation → maximum fine?" · H: 5 s
 
 N039 · A crore.
 > 6 C: "₹1 CRORE"
 
-N040 · All that is for the criminal court. But the RBI can also write a bill itself, without a judge. Up to ten lakh, or twice the amount, if one can count it. Until January twenty twenty-four it was five.
+N040 · All that is for the criminal court. But the RBI can also impose a penalty itself, without going to court. Up to ten lakh, or twice the amount, if one can count it. Until January twenty twenty-four it was five.
 > 6 C: "s. 30, RBI'S OWN PENALTY: up to ₹10 LAKH, or TWICE the amount · + ₹25,000 a day (✗ old ₹5 lakh)"
 
 N041 · It must be paid within thirty days. If not, the RBI may take it from the account that this firm has with it.
@@ -158,11 +158,11 @@ N043 · The RBI has worked out eight lakh. The firm compounds, for the first tim
 N044 · Six lakh.
 > 6 B: "8 − 2 (a quarter) = ₹6 lakh"
 
-N045 · And the one who lied, can he also buy himself free?
+N045 · And the one who lied, can he also buy himself free? The rule is, what is punished with prison and with a fine together has no such door.
 > 6 C: "False statement: compoundable?" · H: 5 s
 
-N046 · No. For what is punished with prison and with a fine together, there's no discount.
-> 6 C: "✗ offences with imprisonment only, or imprisonment AND fine"
+N046 · So no. For him there's only the court.
+> 6 C: "✗ prison AND fine, or prison only: not compoundable"
 
 
 ## The last word
@@ -218,10 +218,10 @@ N060 · Ten lakh.
 N061 · Now I take out six coins, says Nikhil.
 > 9 S: six coins in a row
 
-N062 · One. Netting is final from when?
+N062 · One. The sums are worked out, but nobody has been paid yet. Is the netting already final?
 > 9 C: "Q1. Netting final from?" · H: 5 s
 
-N063 · As soon as it is determined.
+N063 · Yes. As soon as it is determined.
 > 9 C: "as soon as DETERMINED"
 
 N064 · Two. How many days' notice before a change?

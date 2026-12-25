@@ -59,7 +59,7 @@ N014 · What was sent too much. Six lakh twenty-five thousand. Three times that 
 
 ## And what else?
 
-N015 · The bill isn't always all. They may also take the thing itself. The dollars, the bank balance, or the phone that was bought with them. That is confiscation.
+N015 · The penalty isn't always the end of it. They may also take the thing itself. The dollars, the bank balance, or the phone that was bought with them. That is confiscation.
 > 3 C: "CONFISCATION of currency, security, money or property involved, besides the penalty"
 
 N016 · And suppose a company did it. The company pays. And the finance head who signed?
@@ -80,7 +80,7 @@ N019 · No. It goes on against his heirs. But only up to what they got from him.
 N020 · Melwyn raises his hand like in school. And if I just admit it? Good boy, says Yusuf. For that, there's section fifteen. Compounding. One admits, pays a sum, and the matter is closed.
 > 4 C: "s. 15, COMPOUNDING: admit, pay, case CLOSED"
 
-N021 · To whom does one go for it? For almost everything to the RBI. Only for section three, money from the black dealer, to the Enforcement Directorate.
+N021 · To whom does one go for it? For almost everything to the RBI. Only for section three, money from an unauthorised dealer, you go to the Enforcement Directorate.
 > 4 C: "s. 3(a), unauthorised dealing: ENFORCEMENT DIRECTORATE only · others: RBI"
 
 N022 · So where must Melwyn go?
@@ -101,7 +101,7 @@ N026 · And whoever does the same again within three years, can he do it again?
 N027 · No.
 > 4 C: "✗ not within 3 YEARS"
 
-N028 · Inside the RBI, the sum decides who sits at the table. Up to sixty lakh, an assistant general manager. Up to two and a half crore, the deputy. Up to five crore, the general manager. And above, the chief.
+N028 · Inside the RBI, the sum decides who sits at the table. Up to sixty lakh, an Assistant General Manager. Up to two and a half crore, the Deputy General Manager. Up to five crore, the General Manager. And above five crore, the Chief General Manager.
 > 4 C: "RBI: AGM up to ₹60 LAKH · DGM up to ₹2.5 CRORE · GM up to ₹5 CRORE · CGM above"
 
 N029 · A sum of three crore. Who decides?
@@ -143,7 +143,7 @@ N038 · And if Melwyn believes that he's in the right? Then he climbs a ladder. 
 N039 · He may bring a lawyer with him, or a chartered accountant.
 > 6 C: "May bring a LAWYER or CHARTERED ACCOUNTANT"
 
-N040 · If the order comes from a small officer, an assistant director or a deputy director, he goes first to the Special Director for appeals. He has forty-five days for it.
+N040 · If the order comes from a junior officer, an Assistant Director or a Deputy Director, he goes first to the Special Director for Appeals. He has forty-five days for it.
 > 6 C: "Order by ASSISTANT or DEPUTY DIRECTOR → SPECIAL DIRECTOR (APPEALS): 45 DAYS"
 
 N041 · From him, or from the higher officers directly, one goes to the Appellate Tribunal. Again forty-five days.
@@ -176,7 +176,7 @@ N048 · One comparison that is asked. In the law against money laundering, the H
 N049 · Five marks from the temple town. Ronaldo sells cashew nuts. He has kept ten lakh rupees of his export money abroad, against the rules.
 > 7 C: "Case · Koteshwar Temple Bank · Ronaldo, cashew exporter · ₹10 lakh kept abroad (s. 8)"
 
-N050 · Question one. His lawyer Bharathi shall tell him the highest penalty.
+N050 · Question one. His lawyer Bharathi needs to tell him the highest penalty.
 > 7 C: "1. Maximum penalty?" · H: 6 s
 
 N051 · Thirty lakh.
@@ -203,7 +203,7 @@ N057 · Fifteen days.
 N058 · Question five. Two years later he does exactly the same again.
 > 7 C: "5. Same breach 2 years later → compound?" · H: 5 s
 
-N059 · This time not. Three years aren't over.
+N059 · Not this time. Three years aren't over.
 > 7 C: "✗ 3-YEAR bar"
 
 
@@ -251,8 +251,8 @@ N072 · Of law.
 
 ## Bill, handshake, ladder
 
-N073 · Close your eyes for a moment. The bill has three numbers. The handshake has three. The ladder has three.
-> 9 C: "PENALTY: 3 numbers · COMPOUNDING: 180, ?, ? · APPEAL: ?, ?, ?" · H: 16 s
+N073 · Close your eyes for a moment. The penalty has three numbers. Settling it, the compounding, has three. And the ladder of appeal has three. Say what you still have.
+> 9 C: "PENALTY: 3 numbers · COMPOUNDING: 180, ?, ? · APPEAL: ?, ?, ?" · H: 20 s
 
 N074 · Three times, two lakh, five thousand. A hundred eighty days, fifteen days, three years. Forty-five, forty-five, sixty.
 > 9 M: "s. 13: 3× / ₹2 lakh / ₹5,000 a day; confiscation; s. 42 company | s. 15: ED for s. 3(a), RBI rest; ₹10,000 + GST; 180 days; pay 15; 3-year bar; AGM 60 L, DGM 2.5, GM 5, CGM | s. 14: 90 days, > ₹1 crore 3 years, else 6 months | s. 16 written complaint, 1 year → SD(A) 45 → AT 45, 180 → HC 60, law"

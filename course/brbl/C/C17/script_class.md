@@ -12,7 +12,7 @@
 
 ## Come in, it's open
 
-N001 · Come in, calls a voice, it's open. He's a small man with sleeve protectors, and he's eating a guava. There's a scale with weights on his cupboard, that somebody once couldn't pay for. He wipes his hand, takes the certificate, and reads the number aloud. Four crore thirty-two lakh. Then he looks at the three of them. Who's the one who owes it?
+N001 · Come in, calls a voice, it's open. He's a small man with sleeve protectors, and he's eating a guava. There's a scale with weights on his cupboard, that somebody once couldn't pay for. He wipes his hand, takes the certificate, and reads the amount aloud. Four crore thirty-two lakh. Then he looks at the three of them. Who's the one who owes it?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · I am, says Shivappa. The man offers him the second half of the guava. This is the Recovery Officer. With him, an order turns into money. What may he do for that, what may he never do, and what way out is there for Shivappa?
@@ -51,26 +51,23 @@ N010 · The Presiding Officer. The one who issued it. She can correct it, or tak
 N011 · And if Shivappa says to him, I don't owe that much at all? Does he have to listen to it?
 > 3 C: "'The amount is wrong' before the RECOVERY OFFICER → ?" · H: 5 s
 
-N012 · No. With him, one doesn't argue about the amount any more. He only carries it out.
+N012 · No. With him, you can't argue about the amount any more. He only carries it out.
 > 3 C: "✗ cannot be disputed there"
 
 
 ## The way out
 
-N013 · An hour later the number's right. And now the man says something that Shivappa hadn't expected. You can also go back up to her and ask for time. How much would you have to pay straight away?
-> 4 C: "TIME to pay, s. 27: pay at least ? % at once" · H: 5 s
-
-N014 · Twenty-five per cent, at least. Do the sum for him. How much is it now, and how much is left?
-> 4 C: "4.32 × 25% = ? crore · rest = ?" · H: 12 s
+N013 · An hour later the number's right. And now the man says something that Shivappa hadn't expected. You can also go back up to her and ask for time. But then you pay twenty-five per cent straight away, at least. Do the sum for him, on four crore thirty-two. How much is it now, and how much is left?
+> 4 C: "TIME to pay, s. 27: at least 25% at once · 4.32 × 25% = ? crore · rest = ?" · H: 14 s
 
 N015 · One crore eight lakh now. And three crore twenty-four lakh later.
 > 4 B: "1.08 · 4.32 − 1.08 = 3.24 crore"
 
-N016 · For the rest he signs that he'll pay it, without any ifs. And he gives something up with this. What can't he do any more after that?
-> 4 C: "+ UNCONDITIONAL UNDERTAKING · he loses his right to ?" · H: 6 s
+N016 · For the rest he signs that he'll pay it, without any ifs. And with this he gives up something, his right to appeal. Whoever takes this door, the lift's closed for him. Now, on Monday he gets time, and on Friday his lawyer files an appeal upstairs. What will they say there?
+> 4 C: "+ UNCONDITIONAL UNDERTAKING · loses the right to APPEAL · time on Monday, appeal on Friday → ?" · H: 6 s
 
-N017 · Appeal. Whoever takes this door, the lift's closed for him.
-> 4 C: "APPEAL"
+N017 · No. He took time, so he can't fight on.
+> 4 C: "✗ no APPEAL"
 
 N018 · And if he then doesn't keep to it? Do they have to start again from the beginning?
 > 4 C: "Breaks his promise → ?" · H: 5 s
@@ -87,7 +84,7 @@ N020 · Watch out for the twenty-five. There are two of them now. The quarter up
 N021 · And if somebody doesn't come and doesn't pay? Then the man writes letters. To his employer, take something off his salary. All of it?
 > 5 C: "SALARY deduction → the whole salary?" · H: 5 s
 
-N022 · No. What a court mayn't touch, he mayn't either.
+N022 · No. What a civil court may not take from a salary, he may not take either.
 > 5 C: "✗ part protected by the CIVIL PROCEDURE CODE, s. 60"
 
 N023 · Or he writes to somebody who owes money to the borrower. To a bank, where he has an account. You know such a letter from the RBI already. It has a name that sounds like jewellery. What's it called?
@@ -102,16 +99,16 @@ N025 · No. We pay without it. And if it's a joint account, with his wife? The t
 N026 · Three lakh. As long as nobody proves something else, everyone has the same share. And both get a copy of the letter.
 > 5 B: "6 ÷ 2 = ₹3 lakh · equal shares presumed"
 
-N027 · If the bank really owes the man nothing, it says so on oath, and doesn't have to pay for now. But if it stays silent and doesn't pay?
-> 5 C: "Nothing due → statement on OATH · silent and unpaid → treated as ?" · H: 6 s
+N027 · If the bank really owes the man nothing, it says so on oath, and doesn't have to pay for now. But if it stays silent and doesn't pay, it's treated as if it had the debt itself, a defendant in default. A clerk puts such a letter into a drawer, and forgets it for two months. Who can be made to pay now?
+> 5 C: "Nothing due → statement on OATH · silent and unpaid → DEFENDANT IN DEFAULT · letter forgotten → who pays?" · H: 6 s
 
-N028 · Then it's treated as a defendant in default itself. As if it had the debt.
-> 5 C: "a DEFENDANT IN DEFAULT"
+N028 · The clerk's bank.
+> 5 C: "the BANK itself"
 
-N029 · And he can also have the borrower write down on oath what he owns. The rules for all this he borrows from an office that's good at such things. Which one, do you think?
-> 5 C: "Procedure borrowed from the law on ?" · H: 6 s
+N029 · And he can also have the borrower write down on oath what he owns. The rules for all this he borrows from an office that's good at such things, the income tax. In that text it still says assessee. Who's meant by it here?
+> 5 C: "Procedure: INCOME-TAX recovery rules · 'assessee' = ?" · H: 5 s
 
-N030 · From the income tax. In the text it still says assessee, and one reads it as defendant.
+N030 · The defendant, the one who owes the money.
 > 5 C: "INCOME-TAX recovery rules · 'assessee' = DEFENDANT"
 
 

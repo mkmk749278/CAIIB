@@ -1,6 +1,6 @@
-# C14 · "How Much of It Is Mine?" · CLASS EDITION (r1, with cue sheet)
+# C14 · "How Much of It Is Mine?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
 - Syllabus: C5.3, C5.4 — Mechanics of a merger; costs and benefits of a merger (synergy).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -21,10 +21,10 @@ N002 · So that's our order. First the law, a road with five doors. Then subtrac
 
 ## Five doors
 
-N003 · Suppose Malnad wants to take Kudla in, a real merger. Door one. They go to the tribunal, the N-C-L-T, with their plan, the scheme. It calls a meeting of the shareholders. And whose else? Think of Akash and his bank. Who meets there?
+N003 · Suppose Malnad wants to take Kudla in, a real merger. Door one. They go to the tribunal, the N-C-L-T, with their plan, the scheme. It calls a meeting of the shareholders. And whose else? Think of Akash and his bank. Which second group meets there?
 > 2 C: "1 APPLY to the NCLT ( Companies Act s. 230 ) → meetings of MEMBERS and ?" · H: 5 s
 
-N004 · Of the creditors. So Akash's bank has a voice.
+N004 · The creditors. So Akash's bank has a voice.
 > 2 C: "+ CREDITORS"
 
 N005 · Door two. Everybody who might have a say is told. The tax office, the RBI, SEBI, and a few more. They have thirty days. And if somebody says nothing?
@@ -51,13 +51,13 @@ N011 · And door five is only for listed ones, like Malnad. There SEBI wants to 
 N012 · And then in some schemes, the small outside shareholders are asked on their own, by electronic voting. What's enough there?
 > 2 C: "PUBLIC SHAREHOLDERS, e-voting, in certain schemes → needs ?" · H: 5 s
 
-N013 · That more of them say yes than no. In a question on this, the seventy-five per cent by value stood there once more. Read closely who's voting.
+N013 · That more of them say yes than no. In one question on this, seventy-five per cent by value stood among the options as bait. Read closely who's voting.
 > 2 C: "SIMPLE MAJORITY of public shareholders · s. 230: 75% in VALUE"
 
 
 ## Two shortcuts, one long way
 
-N014 · Must a mother that merges with her own daughter company go through all this? There's a fast track. Not to the tribunal, but to the Central Government. For two small companies, for example, or for a holding company and a subsidiary that belongs to it entirely.
+N014 · Must a parent company that merges with its own subsidiary go through all this? There's a fast track. Not to the tribunal, but to the Central Government. For two small companies, for example, or for a holding company and a subsidiary that belongs to it entirely.
 > 3 C: "FAST TRACK, s. 233: small companies · holding + WHOLLY-OWNED subsidiary · CENTRAL GOVERNMENT, not NCLT"
 
 N015 · Since September twenty twenty-five, more may use it, for instance unlisted firms with loans of up to two hundred crore. But the hurdle is higher. Three quarters, or nine tenths?
@@ -96,7 +96,7 @@ N024 · What would it be if there were only one single firm?
 N025 · A hundred times a hundred. Ten thousand, more isn't possible.
 > 4 B: "MONOPOLY = 10,000"
 
-N026 · From when on does one say, highly concentrated? The American guidelines, which everybody quotes, say since twenty twenty-three, over eighteen hundred. But the book still has the old border, twenty-five hundred for highly concentrated. And that's mostly the one in the options.
+N026 · At what level do you call a market highly concentrated? The American guidelines, which everybody quotes, say since twenty twenty-three, over eighteen hundred. But the book still has the old border, twenty-five hundred for highly concentrated. And that's mostly the one in the options.
 > 4 C: "HIGHLY CONCENTRATED: > 1,800 ( 2023 ) · old textbook figures ( 2010 ): < 1,500 low · 1,500–2,500 moderate · > 2,500 high"
 
 N027 · So if there's a two thousand in the question, and the options come from the old book?
@@ -123,7 +123,7 @@ N032 · This was asked at least eight times, always the same way. Bank A twenty-
 N033 · Four thousand. The twelve hundred are already a part of it.
 > 5 B: "TOTAL SYNERGY = ₹4,000 crore · 1,200 is only the COST part"
 
-N034 · In another paper, together it was present values. The present value of both, greater than the first plus the second. The same thing. And one more little word, the profit before all debts. Kudla, eight crore of operating profit, a quarter for tax?
+N034 · In another paper, the same rule was written with present values. The present value of both, greater than the first plus the second. The same thing. And one more little word, the profit before all debts. Kudla, eight crore of operating profit, a quarter for tax?
 > 5 C: "PV(A+B) > PV(A) + PV(B) · NOPAT = 8 × ( 1 − 0.25 ) = ?" · H: 6 s
 
 N035 · Six crore. The NOPAT, you know that one.
@@ -165,7 +165,7 @@ N045 · Then he loses five, although there's synergy. The synergy trap. And if f
 
 ## In shares
 
-N046 · Notes, thinks Rohini. Or could you also give me a piece of you? Nazeer calculates. Seventy crore, my share costs a hundred. So seventy lakh new shares. Up to now there were two crore. Which part of the whole would be hers?
+N046 · Banknotes, thinks Rohini. Or could you also give me a piece of your company? Nazeer calculates. Seventy crore, my share costs a hundred. So seventy lakh new shares. Up to now there were two crore. Which part of the whole would be hers?
 > 7 C: "0.70 ÷ ( 2.00 + 0.70 ) = ? · take the calculator" · H: 15 s
 
 N047 · Not quite twenty-six per cent.
@@ -294,8 +294,8 @@ N084 · Five. In a share deal, may the seller also get a part of the synergy?
 N085 · Yes.
 > 10 C: "✓"
 
-N086 · Six. Paid more than the synergy's worth. What does one call this trap?
-> 10 C: "Q6. Premium > synergy → ?" · H: 4 s
+N086 · Six. Somebody pays more than what the two firms gain together. What have they walked into?
+> 10 C: "Q6. Premium > synergy → ?" · H: 5 s
 
 N087 · The synergy trap.
 > 10 C: "SYNERGY TRAP"

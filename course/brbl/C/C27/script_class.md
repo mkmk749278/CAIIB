@@ -54,13 +54,13 @@ N012 · The State Commission. And here the old number's still right, up to ten c
 
 ## Which town?
 
-N013 · Which district, then? He can choose. Where the firm sits. Where the thing happened. And the new one from twenty nineteen, where?
+N013 · Which district, then? He can choose. Where the firm is. Where the thing happened. And the new one from twenty nineteen, where?
 > 3 C: "PLACE: where the seller works · where it happened · new in 2019: where ?" · H: 5 s
 
 N014 · Where he himself lives or works.
 > 3 C: "the COMPLAINANT lives or works"
 
-N015 · And if there are two against him, the factory in Pune and the shop in Hubballi, and he files the complaint in Hubballi? Then he only needs to ask the commission for permission, because the other one isn't there.
+N015 · And if he complains against two, the factory in Pune and the shop in Hubballi, and he files it in Hubballi?
 > 3 C: "Two opponents, only one there → PERMISSION of the Commission"
 
 
@@ -69,7 +69,7 @@ N015 · And if there are two against him, the factory in Pune and the shop in Hu
 N016 · Huliyappa asks, what does a lawyer cost? Does he need one at all?
 > 4 C: "ADVOCATE compulsory?" · H: 4 s
 
-N017 · No. He can go himself. He can send his association. Or he does it with his phone, and pays the fee there too.
+N017 · No. He can go himself. He can also send a consumer association. Or he does it with his phone, and pays the fee there too.
 > 4 C: "✗ · PERSONALLY, ASSOCIATION or ONLINE with electronic fee"
 
 N018 · And how long can he wait? A television, a cooker, a bank account, it's always the same number. It was asked five times. How many years?
@@ -87,7 +87,7 @@ N020 · Now the complaint's lying on the table. The commission looks at it and s
 N021 · Twenty-one. And if it says nothing at all in these twenty-one days?
 > 5 C: "21 DAYS · no order in 21 days → ?" · H: 5 s
 
-N022 · Then it's been taken. Deemed admitted. May it simply throw it out without listening to him?
+N022 · Then it counts as accepted. Deemed admitted. May it simply throw it out without listening to him?
 > 5 C: "DEEMED ADMITTED · reject without hearing him?" · H: 4 s
 
 N023 · No.
@@ -114,7 +114,7 @@ N028 · Who sits at the table in the district? A President, and at least how man
 N029 · Two. In the State and in the national one, it's at least four.
 > 6 C: "2 · STATE and NATIONAL: ≥ 4"
 
-N030 · The State sets up the first two doors. But who writes down what these people must have learned and how long they stay? The State, or the Central Government?
+N030 · The State sets up the first two doors. But who decides what these people must have studied, and how long they stay? The State, or the Central Government?
 > 6 C: "DISTRICT, STATE Commission set up by the STATE Government · qualifications and terms by ?" · H: 6 s
 
 N031 · The Central Government. The President of the National Commission falls under the new law on tribunals, like the one in room four. How long does he stay?

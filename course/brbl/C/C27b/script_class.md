@@ -21,23 +21,20 @@ N002 · How many days, how much money, and up to which door? The number of days 
 
 ## The stairs
 
-N003 · From the district to the State. How many days does the factory have for this?
-> 2 C: "DISTRICT → STATE COMMISSION: ? days" · H: 5 s
+N003 · From the district to the State, the factory has forty-five days. All the steps after that have thirty. So only the first step's longer. From the State to the national one, how many?
+> 2 C: "DISTRICT → STATE: 45 DAYS · after that always 30 · STATE → NATIONAL: ?" · H: 5 s
 
-N004 · Forty-five. From the State to the national one, it's fewer. How many?
-> 2 C: "45 DAYS · STATE → NATIONAL: ? days" · H: 5 s
+N004 · Thirty.
+> 2 C: "30 DAYS"
 
-N005 · Thirty. And from there, where does it go, if the National Commission heard the case first?
+N005 · And from there, where does it go, if the National Commission heard the case first?
 > 2 C: "30 DAYS · NATIONAL → ? in 30 days" · H: 5 s
 
-N006 · To the Supreme Court. Also in thirty. So remember, only the first step's longer.
+N006 · To the Supreme Court. Also in thirty.
 > 2 C: "SUPREME COURT · 45 – 30 – 30"
 
-N007 · And at each step, whoever's been told to pay first has to put a part of it down. How many per cent?
-> 2 C: "DEPOSIT before the appeal = ?% of the ordered amount" · H: 5 s
-
-N008 · Fifty. So how much does the factory put down for the forty thousand?
-> 2 C: "50% × ₹40,000 = ₹ ?" · H: 6 s
+N007 · And at each step, whoever's been told to pay first has to put half of it down. So how much does the factory put down for the forty thousand?
+> 2 C: "PRE-DEPOSIT at every step: 50% of the amount ordered · 40,000 → ?" · H: 6 s
 
 N009 · Twenty thousand.
 > 2 B: "₹20,000"
@@ -54,20 +51,16 @@ N012 · If they come later, is it over? Not quite. If there's a good reason, the
 N013 · And can one take a case up all the steps, simply because one doesn't like the result? A second appeal, to the National Commission, needs something special. A question of facts, or a question of law?
 > 2 C: "SECOND APPEAL to the NATIONAL COMMISSION only on a substantial question of ?" · H: 5 s
 
-N014 · Of law. An appeal should be finished in how many days after it's been admitted?
-> 2 C: "LAW · APPEAL decided within ? days of admission" · H: 5 s
-
-N015 · Ninety.
-> 2 C: "90 DAYS"
-
+N014 · Of law. And how long may the ones upstairs take? They should be finished ninety days after they've admitted the appeal.
+> 3 C: "SUBSTANTIAL QUESTION OF LAW · appeal decided within 90 DAYS of admission"
 
 ## A mistake in writing
 
-N016 · Sometimes there's only a slip in the order. Four thousand instead of forty thousand. One doesn't have to go upstairs for that. The same commission can look at it again. Within how many days?
-> 3 C: "REVIEW of an obvious error by the same Commission: ? days" · H: 5 s
+N016 · Sometimes there's only a slip in the order. Four thousand instead of forty thousand. One doesn't have to go upstairs for that. That's called review, and the same commission can look at it again. Within thirty days. Is that an appeal?
+> 3 C: "Mistake apparent from the record → REVIEW by the same commission, 30 DAYS · = appeal?" · H: 5 s
 
-N017 · Thirty.
-> 3 C: "30 DAYS"
+N017 · No. An appeal goes upstairs. A review stays in the same room.
+> 3 C: "REVIEW: same commission · APPEAL: one step higher"
 
 N018 · And if the one above sees that the one below did something against the law, it can have the files brought, even without an appeal. That's called revision. Both upper ones can do this. The district one can't. Why not?
 > 3 C: "REVISION: STATE and NATIONAL COMMISSION · not DISTRICT, because ?" · H: 6 s
@@ -90,14 +83,11 @@ N022 · If the judges there are split, two against two, then they ask their Pres
 N023 · Nobody's appealed. Then the order's final. The factory still doesn't pay. Is it now only a matter of money, or can somebody go to prison?
 > 4 C: "Order FINAL, not obeyed → prison possible?" · H: 5 s
 
-N024 · Prison's possible. From one month up to how many years?
-> 4 C: "s. 72: prison 1 month – ? years" · H: 5 s
+N024 · Prison's possible. From one month up to three years. Or a fine, from twenty-five thousand up to one lakh. Or both. The factory laughs and says, then we'll just pay the fine and keep the forty thousand. Does that work?
+> 4 C: "Order NOT obeyed: prison 1 MONTH to 3 YEARS · fine ₹25,000 to ₹1 LAKH · or both → is the ₹40,000 gone?" · H: 6 s
 
-N025 · Three years. Or a fine, from twenty-five thousand up to how much?
-> 4 C: "3 YEARS · fine ₹25,000 – ₹ ?" · H: 5 s
-
-N026 · One lakh. Or both. And the commission can collect the money itself, like a civil court.
-> 4 C: "₹1 LAKH, or both · enforced like a CIVIL COURT DECREE"
+N025 · No. The commission can still collect the money itself, like a civil court.
+> 4 C: "✗ recovery like a CIVIL COURT decree"
 
 N027 · And whoever's been punished like this can appeal as well. Here it's thirty days on every step. So be careful, forty-five only counts for which appeal?
 > 4 C: "Appeal against the PENALTY: 30 days at every step · 45 days only for ?" · H: 6 s
@@ -111,13 +101,13 @@ N028 · For the ordinary one, from the district to the State.
 N029 · Huliyappa says, I'd have been happy with thirty thousand, and with a new cooker. For this there's a room beside each commission. What do they do there?
 > 5 C: "Room beside each Commission = consumer ? CELL" · H: 5 s
 
-N030 · Mediation. If the commission thinks that they could agree, it asks both. They have to say yes in writing. In how many days?
-> 5 C: "MEDIATION · written consent within ? days" · H: 5 s
+N030 · Mediation. If the commission thinks that they could agree, it asks both. They have five days to say yes in writing. Huliyappa writes yes. The factory says nothing for a week. Does the mediation begin?
+> 5 C: "MEDIATION: both agree IN WRITING within 5 DAYS · one is silent → ?" · H: 5 s
 
-N031 · Five. Can the commission force them?
-> 5 C: "5 DAYS · forced?" · H: 4 s
+N031 · No. Nobody can be forced into it.
+> 5 C: "✗ no force"
 
-N032 · No. Then a mediator comes, from a list that counts for five years. If he once worked for the factory, what does he have to do?
+N032 · But if both say yes, a mediator comes, from a panel valid for five years. If he once worked for the factory, what does he have to do?
 > 5 C: "✗ · MEDIATOR on a panel for 5 YEARS · connected with one side → must ?" · H: 5 s
 
 N033 · Say so. And then he can be replaced. If they agree, they sign, and the mediator sends it to the commission. It makes an order out of it within seven days. Can one still appeal against that?
@@ -183,7 +173,7 @@ N050 · Two. From the State to the national one?
 N051 · Thirty days.
 > 7 C: "30"
 
-N052 · Three. How many per cent first?
+N052 · Three. How much must be put down first?
 > 7 C: "Q3. ?%" · H: 4 s
 
 N053 · Fifty.

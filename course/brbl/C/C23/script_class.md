@@ -24,17 +24,20 @@ N002 · Nobody could save Golden Grain. Now it's sold off. Who decides that, who
 N003 · There are four ways into liquidation. Nobody made an offer in time. The tribunal said no to the plan. The buyer didn't keep to it. And the fourth one, the committee itself says, it's no use, sell it. How many per cent does that need?
 > 2 C: "LIQUIDATION: no plan in time · plan rejected · plan broken · COMMITTEE decides ≥ ?%" · H: 5 s
 
-N004 · Sixty-six. In an old paper it said seventy-five for this. That's wrong today. Since May twenty twenty-six, the committee can also ask for one last chance. The rescue's allowed to start once more. For how many days at most?
-> 2 C: "66% · since 26 MAY 2026: one restart of the rescue, ≤ ? days" · H: 5 s
+N004 · Sixty-six. In an old paper it said seventy-five for this. That's wrong today. Since May twenty twenty-six, the committee can also ask for one last chance. The rescue's allowed to start once more, for a hundred twenty days at most, and only once.
+> 2 C: "COMMITTEE ≥ 66% ( old 75 ) · since 26 MAY 2026: CIRP restored ONCE, ≤ 120 DAYS"
 
-N005 · A hundred twenty, and only once. If nobody asks for this, the tribunal gives the order. It has thirty days for it.
-> 2 C: "120 DAYS, once · otherwise order within 30 DAYS"
+N005 · After a hundred days, a second buyer appears, and they'd like another hundred twenty. May they?
+> 2 C: "A second restoration → ?" · H: 5 s
 
-N006 · With this order, the people who worked there get something without anybody writing them a letter. What does the order mean for them?
-> 2 C: "LIQUIDATION ORDER = for employees a notice of ?" · H: 5 s
+N005a · No. Only once. And if nobody asks for this chance, the tribunal gives the order to sell. It has thirty days for it.
+> 2 C: "✗ once · else LIQUIDATION ORDER within 30 DAYS"
 
-N007 · Their notice. They're discharged. Only if the business goes on for a while, then not.
-> 2 C: "DISCHARGE · except where the business is continued"
+N006 · With this order, the people who worked there get something without anybody writing them a letter. The order itself is their notice. They're discharged. But the liquidator lets one machine run on for two months, to finish the last bags. And the men at this machine?
+> 2 C: "LIQUIDATION ORDER = NOTICE OF DISCHARGE · business continued for a while → those workers?" · H: 6 s
+
+N007 · They stay as long as it runs.
+> 2 C: "✗ no discharge where the business is CONTINUED"
 
 N008 · And the quiet, is it over now? One would think so. But since May twenty twenty-six, there's a new one. Nobody can sue the firm. And if the firm wants to sue somebody else, whom does it ask first?
 > 2 C: "New MORATORIUM in liquidation · the LIQUIDATOR sues for the firm only with leave of the ?" · H: 5 s
@@ -48,7 +51,7 @@ N009 · The tribunal.
 N010 · Now somebody's needed who sells. He's called the liquidator. The woman with the grey folder knows every screw in this firm. In the old book it says, she simply carries on. And since May twenty twenty-six, may she?
 > 3 C: "Same RESOLUTION PROFESSIONAL as LIQUIDATOR → old book: yes · today ?" · H: 6 s
 
-N011 · No. It has to be a new one. The Board names him within ten days. That's why she's giving her folder to a man with a green one.
+N011 · No. It has to be a new one. The Board, the I-B-B-I, names him within ten days. That's why she's giving her folder to a man with a green one.
 > 3 C: "✗ s. 34(4) · name from the IBBI within 10 DAYS"
 
 N012 · And who keeps an eye on him? The committee stays at its table now, that's also new. If they're not happy with him, how many per cent can replace him?
@@ -96,14 +99,14 @@ N024 · Twenty-nine A. It counts here as well.
 
 ## Bringing things back
 
-N025 · In the folder there's something strange. Fourteen months before the end, Golden Grain had hardly any money left. But the owner's brother got his loan back, all of it, at once. Everybody else is waiting. That's called a preference. How far may one look back with a relative?
-> 5 C: "PREFERENTIAL payment · RELATED PARTY: look back ? years" · H: 5 s
+N025 · In the folder there's something strange. Eighteen months before the end, Golden Grain had hardly any money left. But the owner's brother got his loan back, all of it, at once. Everybody else is waiting. That's called a preference. With a relative, you may look back two years. With a stranger, one year. So does the brother have to give it back?
+> 5 C: "PREFERENTIAL payment · RELATED PARTY: look back 2 YEARS · others: 1 YEAR · brother, 18 months → ?" · H: 6 s
 
-N026 · Two years. And with a stranger?
-> 5 C: "2 YEARS · others: ?" · H: 4 s
+N026 · Yes. And if he'd been a stranger?
+> 5 C: "✓ brother · a stranger, 18 months → ?" · H: 5 s
 
-N027 · One year. It's counted back from the day of the filing. So the brother has to give it back.
-> 5 C: "1 YEAR · before the INITIATION DATE ( filing )"
+N027 · Then he could keep it. It's counted back from the day of the filing.
+> 5 C: "✗ > 1 YEAR · counted from the INITIATION DATE ( filing )"
 
 N028 · And if the firm sold a car worth twenty lakh to the brother for two lakh? Undervalued. Or simply gave it away. The same numbers?
 > 5 C: "UNDERVALUED sale, or a GIFT: related ? · others ?" · H: 6 s
@@ -126,14 +129,14 @@ N032 · And if the liquidator sees all that and says nothing? Then a creditor ca
 N033 · The two banks have a mortgage on the warehouse. Now they've got a choice. Either they say, here, sell it with everything else, we'll stand in the queue. Or they say what?
 > 6 C: "SECURED CREDITOR: 1 GIVE UP the security to the estate, or 2 ?" · H: 6 s
 
-N034 · We'll sell it ourselves, outside. But they have to say so in time. If they say nothing, it goes into the pot, that's new. How many days do they have?
-> 6 C: "2 REALISE it itself · tell within ? days, else given up" · H: 5 s
+N034 · We'll sell it ourselves, outside. But they have to say so within fourteen days. If they say nothing, it goes into the pot, that's new. The clerk was on leave, and the letter goes out on the twentieth day. What now?
+> 6 C: "2 REALISE it itself · tell within 14 DAYS, else given up · day 20 → ?" · H: 6 s
 
-N035 · Fourteen. And if the two hold it together, one alone can't do what it likes. How many per cent of them must agree?
-> 6 C: "14 DAYS · shared security: ≥ ?% by value" · H: 5 s
+N035 · It's in the pot. And if the two hold it together, one alone can't do what it likes. Sixty-six per cent of them must agree. You know this number by now.
+> 6 C: "✗ given up · shared security: ≥ 66% by value"
 
-N036 · Sixty-six. If a bank sells it by itself and gets more than it's owed, may it keep the rest?
-> 6 C: "66% · surplus from its own sale → ?" · H: 5 s
+N036 · If a bank sells it by itself and gets more than it's owed, may it keep the rest?
+> 6 C: "Surplus from its own sale → ?" · H: 5 s
 
 N037 · No. It goes to the liquidator. And it has to pay its share of the costs and of the workmen's money. And if it gets too little? Then it stands quite far back in the queue with the rest.
 > 6 C: "✗ SURPLUS → liquidator · SHORTFALL ranks low"
@@ -162,7 +165,7 @@ N043 · Question three. And the one to the stranger?
 N044 · No. It was more than one year before.
 > 7 B: "1 June 2026 − 1 year = 1 June 2025 ✗"
 
-N045 · Question four. How much too much did Akram's bank get, and who gets it?
+N045 · Question four. How much more than its debt did Akram's bank get, and who gets it?
 > 7 C: "4. 7.50 − 7 = ? crore → to ?" · H: 8 s
 
 N046 · Fifty lakh. They go to the liquidator.

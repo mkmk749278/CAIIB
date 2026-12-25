@@ -1,6 +1,6 @@
-# C16b · "Whose Money, Exactly?" · CLASS EDITION (r1, with cue sheet)
+# C16b · "Whose Money, Exactly?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 4 to 6)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C5.8, C5.9 — Leveraged buyout, management buyout; financing of mergers and acquisitions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`. Banks MAY fund an acquisition since 2026 (C_status.md, correction 1).
@@ -18,7 +18,7 @@ N001 · Akash's sister has bought a flat. Eighty lakh. Twenty of it was hers, th
 N002 · Nazeer slaps the table. That's it. I buy Kudla, and Kudla pays for it itself.
 > 1 S: a hand flat on a table, a cup jumping
 
-N003 · That really exists, says Padmini. Today, how one buys with borrowed money, when it goes wrong, and what a bank in India may lend for it. The last part has been different since this year. Old books will tell you the opposite.
+N003 · That really exists, says Padmini. Today, how one buys with borrowed money, when it goes wrong, and what a bank in India may lend for it. The last part changed in twenty twenty-six, and old books haven't noticed.
 > 1 C: "LEVERAGED BUYOUT, MANAGEMENT BUYOUT · FINANCING OF ACQUISITIONS"
 
 
@@ -30,11 +30,11 @@ N004 · One buys a firm, sixty to eighty per cent of the price with debts. The f
 N005 · That of the firm that was bought. That's a leveraged buyout, an L-B-O.
 > 2 C: "LEVERAGED BUYOUT ( LBO ) = mostly debt, repaid from the TARGET's cash flows"
 
-N006 · So Rohini's roaster would pay for Nazeer's purchase. In the paper there was a fund that buys mostly with debt, and the debt is repaid from the future cash of the company it bought. How would you name this deal in the options?
-> 2 C: "PE fund, mainly debt, repaid from the acquired company's cash = ?" · H: 5 s
+N006 · So Rohini's roaster would pay for Nazeer's purchase. In the paper there was a fund, which buys mostly with debt, and pays it back from the future cash of the firm. And if the fund had brought all the money itself, without any loan. Is that still a leveraged buyout?
+> 2 C: "All OWN money, no loan → still an LBO?" · H: 6 s
 
-N007 · Leveraged buyout.
-> 2 C: "LBO"
+N007 · No. Without debt there's no lever.
+> 2 C: "✗ no debt, no LEVERAGE"
 
 N008 · Now suppose Nazeer isn't the one who's buying, but Rohini's own production manager, with three colleagues. They've been there twenty years. Out or in?
 > 2 C: "The firm's OWN managers buy it = management buy-OUT / buy-IN?" · H: 6 s
@@ -51,7 +51,7 @@ N010 · Buy-in.
 N011 · Which firm is suited for it? Think of the tenant. He has to pay every month, whether it rains or not. A young software firm that's still burning money, or a firm that's sold cashew for thirty years?
 > 3 C: "Good LBO target: young, cash-burning start-up / steady snack maker?" · H: 6 s
 
-N012 · The cashew. Cash that comes regularly. And hardly any debts until now, because one wants to make new ones.
+N012 · The cashew. Cash that comes regularly. And hardly any existing debt, because the buyer is going to take on new debt.
 > 3 C: "STEADY CASH · LOW existing debt"
 
 N013 · What else does one want? Machines and land for the pledge. And no new factory every three years. What about a steel mill which earns gold in one year, and nothing in the next?
@@ -99,16 +99,16 @@ N025 · And the trap? Somebody divides a hundred by twenty, and writes five. Wha
 N026 · The remaining debts.
 > 4 C: "EXIT EQUITY = EXIT VALUE − DEBT LEFT"
 
-N027 · And per year? Four times in five years. Try thirty-two per cent. Take the calculator, and multiply one point three two by itself, until it's there five times. What do you get?
+N027 · And per year? Four times in five years. Try thirty-two per cent. Take your calculator and multiply one point three two by itself five times in a row. What do you get?
 > 4 C: "1.32 × 1.32 × 1.32 × 1.32 × 1.32 = ?" · H: 20 s
 
 N028 · Four point zero one. So about thirty-two per cent a year.
 > 4 B: "about 32% a year ( IRR ) ✓"
 
-N029 · Where did the profit come from? The firm's grown by thirty, and thirty of debt is gone. Together sixty. There are three such levers. Paying off debt, earning more operating profit, and which third one when selling?
-> 4 C: "THREE LEVERS: 1 pay down DEBT · 2 grow EBITDA · 3 sell at a ?" · H: 6 s
+N029 · Where did the profit come from? The firm's grown by thirty, and thirty of debt is gone. Together sixty. Those are two levers, more operating profit and less debt. And there's a third one. You buy at seven times the operating profit, and sell at eight. Which of the three needs no work in the factory at all, only a better mood in the market?
+> 5 C: "Growth 30 + debt repaid 30 = 60 · 3 LEVERS: operating profit · debt paydown · MULTIPLE 7 → 8 · which needs no work in the firm?" · H: 7 s
 
-N030 · A higher multiple, bought at seven times its operating profit, and sold at eight.
+N030 · The third, a higher multiple.
 > 4 C: "3 HIGHER EXIT MULTIPLE"
 
 
@@ -141,10 +141,10 @@ N037 · Now everybody looks at Akash. Two doors stand between him and the loan. 
 N038 · No. A private company may, under conditions.
 > 6 C: "✗ public company · private company: allowed on CONDITIONS"
 
-N039 · And the second door is the RBI's. For decades it said to banks, no loans for the purchase of shares in Indian companies. That's still in every old book. And since twenty twenty-six, is it still a flat no?
-> 6 C: "OLD answer: banks ✗ lend for buying shares · RBI rules 2026 → ?" · H: 5 s
+N039 · And the second door is the RBI's. For decades it said to banks, no loans for the purchase of shares in Indian companies. That's still in every old book. In twenty twenty-six it opened this door, by a hand's width.
+> 6 C: "RBI: bank loans to buy shares of Indian companies · old books: ✗ · since 2026: door opened"
 
-N040 · No. Now they may. But only inside a fence.
+N040 · So a bank may lend for it now. But only inside a fence.
 > 6 C: "✓ ACQUISITION FINANCE, inside guardrails"
 
 N041 · First plank. The buyer is an Indian firm, not a finance company, and buys control. So may a private equity fund get such a loan?
@@ -165,11 +165,11 @@ N045 · Third plank, how much. All the banks together, at most three quarters of
 N046 · Three hundred crore. And one hundred of its own.
 > 6 B: "400 × 75% = ₹300 crore · own funds ₹100 crore"
 
-N047 · Fourth, after the deal the group may not have more than three rupees of debt to one of its own. And fifth, the bank itself. How much of its capital may it put into such loans at most, a fifth or a half?
-> 6 C: "4 Group DEBT : EQUITY ≤ 3 : 1 after the deal · 5 Bank's total ≤ 20% / 50% of its eligible capital?" · H: 5 s
+N047 · Fourth, after the deal the group may not have more than three rupees of debt to one of its own. And fifth, the bank itself. It may put at most a fifth of its capital into such loans. A bank has capital of ten thousand crore. How much may it lend for takeovers?
+> 6 C: "4 GROUP debt : equity ≤ 3 : 1 · 5 bank's total ≤ 20% of eligible CAPITAL · capital ₹10,000 crore → ?" · H: 7 s
 
-N048 · A fifth.
-> 6 C: "≤ 20% of ELIGIBLE CAPITAL"
+N048 · Two thousand crore.
+> 6 B: "20% × 10,000 = ₹2,000 crore"
 
 
 ## The whole menu
@@ -234,7 +234,7 @@ N066 · One hundred twenty by thirty, four times.
 N067 · Question three. In a bad year the value falls to one hundred five, and the debts are still ninety. What's left of the thirty?
 > 8 C: "3. 105 − 90 = ?" · H: 7 s
 
-N068 · Fifteen. The half.
+N068 · Fifteen. Half of it.
 > 8 B: "₹15 crore"
 
 N069 · Question four. May Roshan's fund take the loan under the RBI's new acquisition rules from a bank?

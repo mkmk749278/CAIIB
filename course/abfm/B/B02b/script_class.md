@@ -20,7 +20,7 @@ N002 · Every half year his father cut off a square, took it to the company, and
 N003 · It is a debenture. You borrow, but not from one bank. You cut the loan into small pieces, a thousand rupees each, and sell them to many people.
 > 1 C: "DEBENTURE = a company's loan, cut into small pieces, held by many"
 
-N004 · Shailaja still needs six crore. So sixty thousand such pieces. And nobody of the sixty thousand would come and look into her workshop.
+N004 · Shailaja still needs six crore. So sixty thousand such pieces. And none of those sixty thousand would come and look into her workshop.
 > 1 B: "₹6,00,00,000 ÷ ₹1,000 = 60,000 debentures"
 
 
@@ -32,7 +32,7 @@ N005 · Whoever holds such a paper, what is he? He isn't an owner. He is a credi
 N006 · So he gets his interest whether the year was good or bad. And he gets it before all shareholders. And for the company, interest is a cost and saves tax.
 > 2 C: "Fixed INTEREST, profit or loss · paid before any dividend · TAX-DEDUCTIBLE"
 
-N007 · And may he vote? No. Section seventy-one, sub-section two, says so quite shortly. No debenture with a vote. Even one that turns into a share later must wait until then.
+N007 · And may he vote? No. Section seventy-one, sub-section two, puts it very plainly. No debenture with a vote. Even one that turns into a share later must wait until then.
 > 2 C: "s. 71(2): NO VOTING RIGHTS on debentures (convertible ones too, until converted)"
 
 N008 · What is a debenture exactly? Section two, sub-section thirty. This number was asked. Debenture stock, bonds, and any other paper by which a company owes money. And now comes the most important half of the sentence. Whether it is secured or not.
@@ -53,7 +53,7 @@ N011 · The second and the third.
 N012 · Suppose Shailaja doesn't pay. One of the sixty thousand can't do much alone. So somebody watches for all of them, the debenture trustee.
 > 3 S: one person with an umbrella over many small people
 
-N013 · From when on is he a must? If the company offers the debentures to more than five hundred people, or to the public. Then he must be there before the issue.
+N013 · From how many people on must there be one? If the company offers the debentures to more than five hundred people, or to the public. Then he must be there before the issue.
 > 3 C: "DEBENTURE TRUSTEE: must be appointed if offered to the public or to MORE THAN 500 persons (s. 71(5))"
 
 N014 · And what was promised is in a long paper, the trust deed. How much interest, how long, which security, and what the company may not do meanwhile. In foreign books it is called an indenture.
@@ -65,7 +65,7 @@ N015 · If there is a security, it must be large enough for the principal and th
 N016 · Ten and thirty here, twenty and thirty at the preference shares. Write that down side by side.
 > 3 C: "Secured debentures 10 / 30 years · preference shares 20 / 30 years"
 
-N017 · And must the company save up for the day when it pays back? It was like that for all once, with a reserve. Today a listed company, a bank, or a registered finance company needn't. Other companies still set aside ten per cent.
+N017 · And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve. Today a listed company, a bank, or a registered finance company needn't. Other companies still set aside ten per cent.
 > 3 C: "DEBENTURE REDEMPTION RESERVE (DRR): listed companies, banks, NBFCs: 0% · unlisted companies: 10% of outstanding debentures"
 
 N018 · More than how many people make a trustee a must? And how long may a normal secured debenture run?
@@ -119,7 +119,7 @@ N031 · And on average she had nine hundred and eighty. Eighty by nine hundred a
 N032 · You know this way already, from the preference shares. Only one thing is new. Here the tax comes off first.
 > 5 C: "Kd = [I × (1 − t) + (RV − NP) ÷ n] ÷ [(RV + NP) ÷ 2] · for Kp: NO tax"
 
-N033 · Now you. Interest one hundred and twenty, tax twenty-five per cent. Nine hundred and fifty arrive, one thousand and fifty go back, after ten years.
+N033 · Now you. Interest one hundred and twenty, tax twenty-five per cent. Nine hundred and fifty arrive, one thousand and fifty go back, after ten years. What is the cost?
 > 5 C: "I ₹120 · t 25% · NP ₹950 · RV ₹1,050 · n 10 → Kd?" · H: 26 s
 
 N034 · Ninety, plus ten, is one hundred. The average is a thousand. Ten per cent.
@@ -134,7 +134,7 @@ N035 · Tejas is still looking at the paper with the coupons. If somebody wants 
 N036 · A paper pays two things. Each year its coupon. And at the end, once, the thousand. Both of them you bring back to today, with the interest that people want today.
 > 6 C: "Price = COUPON × annuity factor + REDEMPTION VALUE × present value factor"
 
-N037 · One paper pays a hundred rupees a year, for five years. But today the people want twelve per cent. The factors are in the paper.
+N037 · One paper pays a hundred rupees a year, for five years. But today the people want twelve per cent. The factors are given in the exam question.
 > 6 C: "Coupon ₹100 · 5 years · required 12% · annuity factor 3.605 · present value factor 0.567"
 
 N038 · A hundred times three point six zero five, three hundred and sixty. Plus a thousand times zero point five six seven, five hundred and sixty-seven. So nine hundred and twenty-seven.
@@ -143,11 +143,11 @@ N038 · A hundred times three point six zero five, three hundred and sixty. Plus
 N039 · Less than a thousand. Is that plausible? Yes. The paper pays only ten, but the world wants twelve. So nobody gives the full price.
 > 6 C: "Coupon BELOW required yield → price BELOW par (discount)"
 
-N040 · And turned round it is the same. If the paper pays more than the world wants, it costs more than a thousand. And if both are equal, exactly a thousand.
+N040 · And the other way round, it is the same. If the paper pays more than the world wants, it costs more than a thousand. And if both are equal, exactly a thousand.
 > 6 C: "Coupon ABOVE yield → PREMIUM · equal → PAR"
 
-N041 · Now you. Eighty rupees a year, for three years. People want ten per cent. The factors are two point four eight seven, and zero point seven five one.
-> 6 C: "Coupon ₹80 · 3 years · 10% · factors 2.487 and 0.751 → price?" · H: 24 s
+N041 · Now you. A debenture of one thousand pays eighty rupees a year, for three years. People want ten per cent. The factors are two point four eight seven, and zero point seven five one. What is it worth today?
+> 6 C: "Coupon ₹80 · 3 years · 10% · factors 2.487 and 0.751 → price?" · H: 28 s
 
 N042 · One hundred and ninety-nine, plus seven hundred and fifty-one. Nine hundred and fifty rupees.
 > 6 B: "80 × 2.487 = 198.96 · 1,000 × 0.751 = 751 · ₹949.96"
@@ -188,7 +188,7 @@ N052 · Question three. Correct Fayaz's two sentences.
 N053 · No votes for debentures. And the call belongs to the company.
 > 7 C: "✗ s. 71(2) · ✗ call = issuer"
 
-N054 · Question four. How much must stand in the redemption reserve?
+N054 · Question four. How much must be kept in the redemption reserve?
 > 7 C: "4. Unlisted: DRR on ₹20 crore?" · H: 8 s
 
 N055 · Ten per cent. Two crore.

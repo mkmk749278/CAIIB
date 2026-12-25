@@ -24,23 +24,20 @@ N002 · Because the Town Co-operative Bank has a paper on the same mill. Two ban
 N003 · Everyone in the bank says CERSAI, and hardly anybody knows what it means. In the paper, the full form was asked three times. I'll say it once slowly. Central Registry, of Securitisation, Asset Reconstruction, and Security Interest, of India.
 > 2 C: "CERSAI = Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
-N004 · Now you. The C and the R first. What do they stand for?
-> 2 C: "C, R = ? · S, A, S, I = ?" · H: 10 s
+N004 · Now you. Which three things stand between Central Registry and India?
+> 2 C: "CENTRAL REGISTRY OF S… · A… R… · AND S… I… · OF INDIA" · H: 9 s
 
-N005 · Central Registry. Then securitisation, asset reconstruction, security interest. And India. In the options there's the Companies Act too. Under which Act was it set up?
-> 2 C: "set up under COMPANIES ACT / SARFAESI ACT?" · H: 5 s
+N005 · Securitisation, asset reconstruction, and security interest. It was set up by the Central Government, not by the RBI. In the options there's the Companies Act too. But look at the three things. Under which Act was it set up?
+> 2 C: "set up by the CENTRAL GOVERNMENT · under COMPANIES ACT / SARFAESI ACT?" · H: 5 s
 
-N006 · The SARFAESI Act, section twenty. And who set it up, the RBI or the Central Government?
-> 2 C: "SARFAESI ACT, s. 20 · by RBI / CENTRAL GOVERNMENT?" · H: 5 s
+N006 · The SARFAESI Act, section twenty.
+> 2 C: "SARFAESI ACT, s. 20 · CENTRAL GOVERNMENT"
 
-N007 · The Central Government.
-> 2 C: "CENTRAL GOVERNMENT"
+N008 · Why does one need it? In the past somebody could take his title deeds, and copies of them, to three banks, and all three gave a loan on the same house. The exam calls this multiple financing. Today the second bank looks first. Whom does that look protect, the borrower or the lenders?
+> 2 C: "Purpose: stops MULTIPLE FINANCING on the same property → protects ?" · H: 6 s
 
-N008 · Why does one need it? In the past somebody could take his title deeds, and copies of them, to three banks. All three gave a loan on the same house. Today the second bank looks first. What does this register stop?
-> 2 C: "Purpose: stops ? on the same property" · H: 6 s
-
-N009 · Several loans on one and the same property. And it isn't only for houses. Machines, stock, trade marks, they can all go in.
-> 2 C: "MULTIPLE FINANCING on the same asset · immovable, movable, intangible"
+N009 · The lenders. And it isn't only for houses. Machines, stock, trade marks, they can all go in.
+> 2 C: "LENDERS · immovable, movable, intangible"
 
 N010 · If a company gives a security, we already register that with the Registrar of Companies. Is that dropped now?
 > 2 C: "Filed with CERSAI → no filing with the REGISTRAR OF COMPANIES?" · H: 5 s
@@ -69,7 +66,7 @@ N015 · The bank writes three kinds of things into it. If loans are sold and tur
 N016 · The security interest. This is section twenty-three. And now the question that's been asked nine times. Think carefully before you say thirty. Within how many days must it be filed?
 > 4 C: "s. 23: create or modify a security interest → within ? days" · H: 7 s
 
-N017 · There's no limit any more. The thirty days were in the old law, and they were crossed out. If thirty days is in the options and no limit as well, then take no limit.
+N017 · There's no limit any more. The thirty-day limit was in the old law, and it has been removed. If thirty days is in the options and no limit as well, then take no limit.
 > 4 C: "NO TIME LIMIT today · old: 30 DAYS, + 30 with a fee"
 
 N018 · Then one could take one's time, says Imran. You could, says Savitri. But you'll see next time what each hour can cost.
@@ -84,20 +81,11 @@ N020 · We. The one who holds the security, always.
 
 ## Small money
 
-N021 · What does it cost? Very little. For a new security, on a loan up to five lakh, fifty rupees. And above that?
-> 5 C: "Form I: loan up to ₹5 LAKH: ₹50 · above: ₹ ?" · H: 5 s
+N021 · What does it cost? Very little. For a new security, on a loan up to five lakh, fifty rupees, and above that, a hundred. If loans are sold to a reconstruction company, five hundred. And when everything's been repaid and the entry goes out, nothing.
+> 5 C: "Form I: loan up to ₹5 LAKH ₹50, above ₹100 · Form III, securitisation or reconstruction ₹500 · Form II, SATISFACTION: NIL"
 
-N022 · A hundred. If loans are sold to a reconstruction company, five hundred.
-> 5 C: "₹100 · Form III, securitisation or reconstruction: ₹500"
-
-N023 · And when everything's been repaid and the entry has to go out?
-> 5 C: "Form II, SATISFACTION: ₹ ?" · H: 4 s
-
-N024 · Nothing.
-> 5 C: "NIL"
-
-N025 · Work it out for one morning. A loan of four lakh fifty thousand, new. A loan of eighteen lakh, new, with a godown and machines together, that's one single fee. A basket sold to an A-R-C. And one repaid loan. How much together?
-> 5 C: "50 + 100 + 500 + 0 = ₹ ?" · H: 12 s
+N025 · Now work it out for one morning. A loan of four lakh fifty thousand, new. A loan of eighteen lakh, new, with a godown and machines together, that's one single fee. A basket sold to an A-R-C. And one repaid loan. How much together?
+> 5 C: "50 + 100 + 500 + 0 = ₹ ?" · H: 14 s
 
 N026 · Six hundred fifty rupees.
 > 5 B: "₹650"
@@ -105,16 +93,16 @@ N026 · Six hundred fifty rupees.
 
 ## Out of the book again
 
-N027 · Somebody has paid back everything. Now he wants to sell his house, and in the register it still says that it belongs to the bank's security. How many days does the bank have to report that it's paid?
-> 6 C: "s. 25: SATISFACTION reported within ? days" · H: 5 s
+N027 · Somebody has paid back everything. Now he wants to sell his house, and the register still shows the bank's charge on it. The bank has thirty days to report that it's paid. He paid on the tenth of March. Until when must it be reported?
+> 6 C: "s. 25: SATISFACTION reported within 30 DAYS · paid 10 March → ?" · H: 7 s
 
-N028 · Thirty. So here they are again, the thirty days. For going in, there's none. For coming out, thirty.
-> 6 C: "IN: no limit · OUT: 30 DAYS"
+N028 · Until the ninth of April. So here they are again, the thirty days. For going in, there's none. For coming out, thirty.
+> 6 B: "10 MARCH + 30 = 9 APRIL · IN: no limit · OUT: 30 DAYS"
 
-N029 · And if the bank forgets it? The customer writes to the Registrar himself. The Registrar asks the bank, why is this still there? How many days does the bank get for its answer?
-> 6 C: "Borrower complains → SHOW CAUSE NOTICE to the bank: ≤ ? days" · H: 5 s
+N029 · And if the bank forgets it? The customer writes to the Registrar himself. The Registrar sends the bank a notice, why is this still there? The bank gets at most fourteen days for its answer. And if it doesn't answer at all?
+> 6 C: "Borrower complains → SHOW CAUSE NOTICE to the bank: ≤ 14 DAYS · silent → ?" · H: 5 s
 
-N030 · At most fourteen. If it doesn't answer, the entry is taken out.
+N030 · Then the entry is taken out.
 > 6 C: "≤ 14 DAYS · no cause shown → satisfaction is entered"
 
 

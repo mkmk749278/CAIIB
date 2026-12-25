@@ -1,6 +1,6 @@
-# C09 · "The Right Spoon" · CLASS EDITION (r1, with cue sheet)
+# C09 · "The Right Spoon" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: C3.4, C3.5, C3.6 — Choosing the right multiples (bludgeon, best multiple, cynical view; DuPont); book value approach; stock and debt approach.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -93,13 +93,13 @@ N024 · In the best. The profit is on the peak, and next year it falls. So one t
 N025 · In one case, two firms stood beside one another. The first had a price-earnings of eighteen, a price to book of three point two, and twelve times EBITDA. The other one twenty-five, two point one, and ten. Is the second firm costlier, or cheaper?
 > 3 C: "X: P/E 18 · P/B 3.2 · EV/EBITDA 12 | Y: P/E 25 · P/B 2.1 · EV/EBITDA 10 → Y dearer?" · H: 9 s
 
-N026 · One can't say that. By one ratio she's costlier, by two cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax.
+N026 · One can't say that. By one ratio it's costlier, by two cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax.
 > 3 C: "MIXED signals → different DEBT, DEPRECIATION, TAX"
 
 N027 · And the printed answer said, a lower price to book means fewer machines. That's not right. What drives price to book?
 > 3 C: "Lower P/B means → fewer machines?" · H: 6 s
 
-N028 · The return on equity. It's precisely firms with few machines that mostly have a high one.
+N028 · The return on equity. It's precisely firms with few machines that mostly have a high price to book ratio.
 > 3 C: "✗ P/B is driven by RETURN ON EQUITY"
 
 
@@ -156,10 +156,10 @@ N043 · Kudla earns five and a quarter crore on fifty of sales, that's ten and a
 N044 · Sixteen point four per cent.
 > 5 B: "ROE = 16.4%"
 
-N045 · Now a firm next door. Margin four per cent, turnover one and a half, and the multiplier three point three three. Also twenty per cent, roughly. Is this return as good as another?
+N045 · Now a firm next door. Margin four per cent, turnover one and a half, and the multiplier three point three three. That makes twenty per cent, roughly, and so more than Kudla. Is it also the better return?
 > 5 C: "4% × 1.5 × 3.33 = 20% → built on what?" · H: 7 s
 
-N046 · No. A third of it is its own money, the rest is debt. Akash writes that down twice.
+N046 · No. Less than a third of the money is its own, the rest is debt. Akash writes that down twice.
 > 5 C: "High EQUITY MULTIPLIER = return built on DEBT"
 
 N047 · There's a long version too, with five parts. It takes only the margin apart further. What does the State leave? What does the bank leave? And what does the business itself bring?
@@ -237,13 +237,13 @@ N068 · Ninety-six.
 N069 · How is this approach better than book value? Brand, skill, hope, it's all in there, if the market is right. And when is it useless?
 > 7 C: "Advantage: captures INTANGIBLES and GROWTH · weak when?" · H: 7 s
 
-N070 · If the shares are hardly traded. And if there's already a rumour. Then the price has run ahead, and one takes the one from before the rumour.
+N070 · If the shares are hardly traded. And if there's already a rumour. Then the price has already jumped, so you take the price from before the rumour.
 > 7 C: "✗ thin trading · ✗ TAKEOVER RUMOUR in the price → use the UNAFFECTED price"
 
 
 ## Case: Kammaradi Bells
 
-N071 · Five marks from the coffee land near Koppa. Theresa casts bells for temples and churches in Kammaradi, and Wilfred from the bank has four values for one share. From the profit ninety, from EBITDA one hundred ten, from the books seventy, from the sales one hundred thirty.
+N071 · Now let's test all of this on a five-mark case from the coffee land near Koppa. Theresa casts bells for temples and churches in Kammaradi, and Wilfred from the bank has four values for one share. From the profit ninety, from EBITDA one hundred ten, from the books seventy, from the sales one hundred thirty.
 > 8 C: "Case · Kammaradi Bells · Theresa, Wilfred · per share: P/E ₹90 · EV/EBITDA ₹110 · P/B ₹70 · P/S ₹130"
 
 N072 · Question one. By the bludgeon view, what's the simple average?

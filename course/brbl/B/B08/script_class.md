@@ -74,7 +74,7 @@ N017 · And now a question that came twice, and that is so often answered wrongl
 N018 · The trader loses a good deal by this. He goes to court against the bank. Will he get anything?
 > 4 C: "Payee sues the bank under s. 31 → ?" · H: 6 s
 
-N019 · No. The bank has a contract only with Mr. Mehra, who wrote the cheque. It must compensate him. Section thirty-one.
+N019 · No. The bank has a contract only with Mr. Mehra, who wrote the cheque. It must compensate him for the wrong it did. Section thirty-one.
 > 4 C: "WRONGFUL DISHONOUR (s. 31): bank compensates the DRAWER only · ✗ payee"
 
 
@@ -83,10 +83,10 @@ N019 · No. The bank has a contract only with Mr. Mehra, who wrote the cheque. I
 N020 · Jacinta's office manager may do everything. Buy, sell, take in money. May he also sign bills and pass on cheques?
 > 5 C: "General authority to do business → sign and indorse bills?" · H: 5 s
 
-N021 · Not by that alone. He needs a special word for it.
+N021 · Not by that alone. He needs a clear permission for exactly this.
 > 5 C: "✗ s. 27: general authority does NOT include accepting or indorsing"
 
-N022 · And if he signs, he must write that he does it for her. Otherwise he stands in it himself.
+N022 · And if he signs, he must write that he does it for her. Otherwise he's liable himself.
 > 5 C: "s. 28: signs without showing he is an AGENT → PERSONALLY liable"
 
 N023 · The same for a son who signs for his dead father. If he doesn't write, only up to what I've inherited, he pays from his own pocket.
@@ -158,10 +158,10 @@ N041 · But if you can see that the three is blue and the five thousand behind i
 N042 · Then you don't pay. It isn't the colour. It's the tampering that one sees.
 > 8 C: "✗ visible TAMPERING of the amount"
 
-N043 · In the picture clearing it is even stricter. Nothing on the cheque may be corrected, except to renew the date. One needs a new cheque.
+N043 · In the clearing by image, C-T-S, it is even stricter. Nothing on the cheque may be corrected, except to renew the date. One needs a new cheque.
 > 8 C: "CTS-2010: NO corrections, except DATE validation"
 
-N044 · And there are changes that the Act allows itself. Crossing a cheque. Making the crossing stricter. Turning a blank signature into a full one. Filling in an empty, stamped paper.
+N044 · And there are changes that the Act allows itself. Crossing a cheque. Making the crossing stricter. Turning a blank endorsement into a full endorsement. Filling in an empty, stamped paper.
 > 8 C: "✓ NOT material: CROSSING (s. 125) · general → special · 'not negotiable' · blank → full indorsement (s. 49) · INCHOATE stamped paper filled in (s. 20)"
 
 N045 · Which of these is not a material alteration? Making a new date. Crossing the cheque. Changing the name.

@@ -1,6 +1,6 @@
-# C12 · "A Slip of Paper in a Wallet" · CLASS EDITION (r1, with cue sheet)
+# C12 · "A Slip of Paper in a Wallet" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
 - Syllabus: C4.8, C4.9 — Special cases of valuation: valuing cash and cross holdings; warrants and convertibles (Black-Scholes).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he) and his old warrant slip; Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -45,7 +45,7 @@ N008 · With him, the market gives less for it. That's called wasting cash.
 N009 · Malnad also owns pieces of others. Of a rice mill, ten per cent. Of a transport firm, thirty. And of a spice firm, sixty. Three drawers, and in each one the books do something else.
 > 3 C: "CROSS HOLDINGS: < 20% MINORITY PASSIVE · 20–50% MINORITY ACTIVE · > 50% MAJORITY"
 
-N010 · With ten per cent, one sees only the dividend in the books. With thirty, a share of the profit. And with sixty per cent, how much of the spice firm appears on Malnad's books?
+N010 · With ten per cent, you see only the dividend in the books. With thirty, a share of the profit. And with sixty per cent, how much of the spice firm appears on Malnad's books?
 > 3 C: "Own 60% → how much of its sales is consolidated?" · H: 6 s
 
 N011 · All of it. The full hundred, although only sixty belong to it.
@@ -75,7 +75,7 @@ N017 · Somebody can also sell you such a right on the exchange, for old shares.
 N018 · There are more. Everybody's piece of the cake gets thinner. Dilution.
 > 4 C: "DILUTION"
 
-N019 · Now careful with the division. A firm's equity is worth a hundred crore, and there are one crore shares. So a hundred rupees each. But twenty lakh warrants are out there as well, at sixty rupees. What's the quick mistake people make first? It divides by one crore twenty lakh. What did it forget?
+N019 · Now careful with the division. A firm's equity is worth a hundred crore, and there are one crore shares. So a hundred rupees each. But twenty lakh warrants are out there as well, at sixty rupees. What's the quick mistake people make first? They divide by one crore twenty lakh. What did they forget?
 > 4 C: "100 ÷ 1.20 = 83.33 ✗ → forgot what?" · H: 7 s
 
 N020 · That those people also bring money. Sixty rupees each.
@@ -87,7 +87,7 @@ N021 · So here is the better way, called the treasury stock approach. Add the c
 N022 · Twelve crore. A hundred twelve by one point two, ninety-three rupees thirty-three.
 > 4 B: "TREASURY STOCK APPROACH = ( EQUITY + EXERCISE MONEY ) ÷ ( OLD + NEW SHARES ) = ₹93.33"
 
-N023 · But here too something's missing. The warrant still runs for years, and that's worth something. So the exact way. First, one values the warrants. Say they're worth eight crore. These belong to somebody else. How much is left for the shareholders, and by how many shares does one divide?
+N023 · But here too something's missing. The warrant still runs for years, and that's worth something. So the exact way. First, you value the warrants. Say they're worth eight crore. These belong to somebody else. How much is left for the shareholders, and by how many shares do you divide?
 > 4 C: "100 − 8 = 92 → ÷ 1.00 or ÷ 1.20 ?" · H: 8 s
 
 N024 · Ninety-two crore, and only by the old one crore. For the new ones one has already taken off their part. Ninety-two rupees.
@@ -114,10 +114,10 @@ N029 · On the exchange it costs one thousand and eighty. The same bond without 
 N030 · One hundred sixty. The nine hundred twenty belong to the debts, the one hundred sixty to the equity.
 > 5 B: "OPTION = CONVERTIBLE − STRAIGHT BOND = ₹160 · straight part → DEBT · option → EQUITY claims"
 
-N031 · And how does one get at the nine hundred twenty? One brings its payments to today. The convertible pays only five per cent, because it has the door. An ordinary bond of the firm pays nine. Which rate does one take?
+N031 · And how do you get the nine hundred twenty? You bring the bond's payments back to today's value. The convertible pays only five per cent, because it has the door. An ordinary bond of the firm pays nine. Which rate do you use?
 > 5 C: "Straight part: discount at 5% coupon or 9% market yield?" · H: 5 s
 
-N032 · At nine per cent.
+N032 · Nine per cent.
 > 5 C: "→ yield of an ORDINARY bond of the same firm"
 
 N033 · For each bond you get ten shares. That's the conversion ratio. The share costs ninety-six. What would you have if you went through the door now?
@@ -180,7 +180,7 @@ N049 · Three and a half. And the wife with the match, Akash asks? She'd have bu
 N050 · What's such a thing worth exactly? Two gentlemen wrote it down in nineteen seventy-three, Black and Scholes. Later there was a Nobel Prize for it. What do you have to know for it? Five things.
 > 7 C: "BLACK-SCHOLES MODEL: price of a EUROPEAN CALL OPTION"
 
-N051 · Today's price. The strike price. The time that's left. The safe interest rate. And how wildly the share jumps. What stands in the paper for this last one?
+N051 · Today's price. The strike price. The time that's left. The safe interest rate. And how wildly the share jumps. What word does the exam paper use for this last one?
 > 7 C: "FIVE INPUTS: S price · K strike · t time · r risk-free rate · and σ² = ?" · H: 5 s
 
 N052 · The variance, or volatility.
@@ -336,5 +336,5 @@ N097 · Look into your own wallet. Do you have a voucher with a date on it? Then
 N098 · And what did you do with yours, asks Akash? The paper's still here. Nazeer folds it up again. I bought the thousand shares, for ten thousand rupees, when they were at sixty. This is only the copy. And I sold them at once, idiot that I am. Then came the good years.
 > 11 S: a yellow paper folded along old creases
 
-N099 · Which year was it, asks Padmini? The year when rice was so expensive? Then you sold at the very top, says she. Just nobody told you.
+N099 · Which year was it, asks Padmini? The year when rice was so expensive? Then you sold at the very top, she says. Just nobody told you.
 > 11 C: "Next time: cyclical firms, holding companies, online firms"

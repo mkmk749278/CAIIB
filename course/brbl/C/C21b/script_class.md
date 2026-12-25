@@ -27,22 +27,22 @@ N003 · Pre-packaged. For whom is it? For large companies, for finance companies
 N004 · For the small ones, M-S-M-Es. But careful, it must be a company or an L-L-P. If the press belongs to Mallikarjun alone, does it fit?
 > 2 C: "MSME · must be a COMPANY or LLP · sole owner → ?" · H: 5 s
 
-N005 · No. But he made a private limited company out of it three years ago, with his wife. Good. It isn't one crore here. From what amount of default does it work?
-> 2 C: "✗ · his is a private limited company ✓ · default ≥ ₹ ? lakh" · H: 5 s
+N005 · No. But he made a private limited company out of it three years ago, with his wife. Good. And it doesn't need a crore here. From ten lakh of default, this door opens. He owes the bank nine lakh forty, and sixty thousand of interest. Enough?
+> 2 C: "MSME company or LLP · default ≥ ₹10 LAKH · 9.40 + 0.60 → ?" · H: 6 s
 
-N006 · Ten lakh.
-> 2 C: "₹10 LAKH"
+N006 · Exactly enough. Ten lakh.
+> 2 B: "9.40 + 0.60 = ₹10 lakh ✓"
 
 N007 · Before he goes there, he needs two groups behind him. His shareholders, the same share as with the big door. How many of them?
 > 2 C: "Before filing: SHAREHOLDERS ?" · H: 5 s
 
-N008 · Three quarters. And the lenders who aren't related to him. Until May twenty twenty-six, it was sixty-six per cent. They made it easier. How many per cent is it now?
-> 2 C: "3/4 · unrelated LENDERS: old 66%, since 26 MAY 2026 ≥ ?%" · H: 6 s
+N008 · Three quarters. And the lenders who aren't related to him, by value. Until May twenty twenty-six it had to be sixty-six per cent. Now fifty-one is enough. And he must not have gone through this same door within the last three years.
+> 2 C: "3/4 of the shareholders · unrelated FINANCIAL CREDITORS ≥ 51% ( old 66 ) · none in the last 3 YEARS"
 
-N009 · Fifty-one. And he mayn't have done this only recently. How many years must lie in between?
-> 2 C: "51% · no such process in the last ? years" · H: 5 s
+N009 · Suppose he did it once before, in the summer of twenty twenty-four. May he come again in twenty twenty-six?
+> 2 C: "Last pre-packaged process: 2024 → again in 2026?" · H: 5 s
 
-N010 · Three.
+N010 · No. Three years must lie in between.
 > 2 C: "3 YEARS"
 
 
@@ -63,10 +63,10 @@ N014 · Sixty-six.
 
 ## The small clock
 
-N015 · He mustn't come with empty hands. The cooked food's the plan, the base plan. When does it have to be on the table, after the start?
-> 4 C: "BASE RESOLUTION PLAN within ? days of the start" · H: 5 s
+N015 · He mustn't come with empty hands. The cooked food's the plan, the base plan. It has to be on the table within two days after the start. What does the name of the whole process tell you, when does he have to cook?
+> 3 C: "BASE RESOLUTION PLAN within 2 DAYS of the start → prepared when?" · H: 5 s
 
-N016 · Within two days. That's why it's called pre-packaged. If the lenders don't like it, or if the suppliers would lose something by it, then others may put a better plan beside it. That's called a Swiss challenge.
+N016 · Before he comes. That's why it's called pre-packaged. If the lenders don't like it, or if the suppliers would lose something by it, then others may put a better plan beside it. That's called a Swiss challenge.
 > 4 C: "2 DAYS · rejected, or suppliers lose → competing plans = SWISS CHALLENGE"
 
 N017 · The committee has to be there within seven days, and meet for the first time seven days later. The plan that's been agreed goes to the tribunal within ninety days. Then the tribunal gets thirty. How long is the small clock altogether?
@@ -87,32 +87,32 @@ N020 · A hundred eighty.
 N021 · Now to the uncomfortable half. Two things changed in May twenty twenty-six. Many small prison sentences turned into money. And there's a new penalty for people who only want to annoy.
 > 5 C: "PENALTIES: 1 starting a case · 2 hiding things · 3 breaking the plan"
 
-N022 · Somebody starts an insolvency only to destroy a rival. That's fraud. The tribunal can make him pay from one lakh up to how much?
-> 5 C: "FRAUDULENT or MALICIOUS start, s. 65: ₹1 lakh – ₹ ?" · H: 5 s
+N022 · Somebody starts an insolvency only to destroy a rival. That's fraud. The tribunal can make him pay from one lakh up to one crore.
+> 5 C: "FRAUDULENT start of a process: ₹1 LAKH to ₹1 CRORE"
 
-N023 · Up to one crore. And the new one. Somebody keeps bringing nonsense, only to hold things up. Strange as it is, here the upper limit's higher. How high?
-> 5 C: "₹1 CRORE · FRIVOLOUS, s. 64A, since 26 MAY 2026: ₹1 lakh – ₹ ?" · H: 6 s
+N023 · And the new one. Somebody keeps bringing nonsense, only to hold things up. The law calls such an application frivolous. Strange as it is, here the upper limit's higher, two crore. So which costs more at most, the fraud or the nonsense?
+> 5 C: "FRIVOLOUS or VEXATIOUS application: up to ₹2 CRORE → fraud / nonsense, which costs more?" · H: 5 s
 
-N024 · Two crore.
+N024 · The nonsense. Two crore against one.
 > 5 C: "₹2 CRORE"
 
-N025 · Next. It's night, and the director's driving the new lorry over to his cousin's. He's hiding what belongs to the firm. It takes very little for that to be a crime. From what value?
-> 5 C: "HIDING PROPERTY of the firm, s. 68: from ₹ ?" · H: 5 s
+N025 · Next. It's night, and the director's driving the new lorry over to his cousin's. He's hiding what belongs to the firm. It takes very little for that to be a crime, ten thousand rupees are enough. And also if he did it earlier, up to twelve months before the start.
+> 6 C: "HIDES the firm's property worth ≥ ₹10,000 · also in the 12 MONTHS before"
 
-N026 · From ten thousand rupees. And also if he did it earlier, up to twelve months before the start. For this, there's still prison. Three to how many years?
-> 5 C: "₹10,000 · also 12 months before · prison 3 – ? years" · H: 5 s
+N026 · For this, there's still prison. Three to five years, and a fine up to one crore. The same for false books, for things left out on purpose, for lies told to creditors.
+> 6 C: "PRISON 3 to 5 YEARS + FINE up to ₹1 crore · also FALSE BOOKS, OMISSIONS, LIES to creditors"
 
-N027 · Three to five years. And a fine up to one crore. The same for false books, for things left out on purpose, for lies told to creditors. So with these three things, is it prison, or only money?
-> 5 C: "3–5 YEARS · FALSE BOOKS, OMISSIONS, LIES to creditors → prison or fine only?" · H: 6 s
+N027 · A director takes home a printer of the firm, worth eight thousand, seven months before the start. A crime under this rule?
+> 6 C: "Printer worth ₹8,000, 7 months before → ?" · H: 6 s
 
-N028 · Prison's possible.
-> 5 C: "3–5 YEARS"
+N028 · No. The time fits, but the value's below ten thousand.
+> 6 C: "✗ < ₹10,000"
 
-N029 · Now two for whom it's milder. A bank writes something false into its application. It only pays. From one lakh to one crore, no prison. And the professional who breaks his duty on purpose. How long can he go to prison at most?
-> 5 C: "False data in a LENDER's application: FINE only · PROFESSIONAL breaks duty: up to ?" · H: 6 s
+N029 · Now two for whom it's milder. A bank writes something false into its application. It only pays, from one lakh to one crore, no prison. And the professional who breaks his duty on purpose can go to prison for six months at most. Bank, director, professional. For whom is there no prison at all?
+> 6 C: "BANK, false application: ₹1 lakh to 1 crore · PROFESSIONAL: prison ≤ 6 MONTHS · no prison for ?" · H: 6 s
 
-N030 · Six months.
-> 5 C: "6 MONTHS · fine ₹1–5 lakh"
+N030 · For the bank.
+> 6 C: "the BANK: money only"
 
 N031 · And the new thing of twenty twenty-six. A plan's been approved, and the buyer doesn't keep to it. In the past that was a crime. What is it today, prison or money?
 > 5 C: "BREAKING an approved PLAN: since 26 MAY 2026 → prison or money?" · H: 5 s

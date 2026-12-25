@@ -1,0 +1,150 @@
+<title>A25b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A25b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/A/A25b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The lion comes for coffee + You lend to me + You lend with me + Why Anasuya likes it + Case: Makalidurga Bank, Doddaballapur + Six, with a cup in your hand + To him or with him (N001–N075)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N075", "text": "The owner of Simha Finance is called Narasimha, so the lion explains itself. He is sitting in our kitchen, and he has brought his own coffee powder. Two ways, he says. You lend to me, or you lend with me. That is a good way to split today's class. First, what may a bank give to a finance company, and what never? Second, co-lending, where the two give one loan together. The second part is new, and in December it was asked several times. If a finance company is registered with the RBI, we may lend to it, as much as we think right. Before, there was a limit by its net owned fund. That's gone. But there is a list of things for which we never lend to it. And it has one thought behind it. Our money is not to go to the stock market by a side door. No loan, if the company uses it to lend people money for an IPO. No loan, if it buys shares with it for itself. No bridge loan, so money that only fills the gap until fresh capital comes in. And no loan which it passes on without security to another company. And if it offers us shares or debentures as security, we don't take them. And bills? If the company has bought bills and wants to sell them on to us, that is a no, too. But here sits the one exception, and the exam went straight for it. Bills from the sale of trucks, three-wheelers and two-wheelers. Four things. An unsecured deposit in another company. Loans to buy an IPO. Bridge finance. Bills from selling trucks. Which one may the bank finance? The bills from selling trucks. And how much to one single company? At most twenty per cent of our Tier one capital. And for a group of them, twenty-five. But Narasimha lends against gold. There it is much less. Seven and a half per cent of our capital funds. If the price of gold falls, everything he has falls with it. It may go up to twelve and a half per cent, if the extra five per cent goes into infrastructure like roads and power. Our capital funds are eight hundred crore. So he can get sixty at most. Narasimha puts down his cup. Sixty, he says, is not much. A bank has capital funds of one thousand two hundred crore. How much may it give to one gold loan company? Ninety crore. Then together, says Narasimha. He knows each farmer in the villages, and we have cheap money. One loan, two lenders. This is a co-lending arrangement. There were old rules, from November twenty twenty, only for the priority sector. In these the finance company had to keep twenty per cent. Forget them, except as a trap. New rules hold since the first of January twenty twenty-six. For all kinds of loans, with security or without. Who may join? Commercial banks, the big development institutions, and finance companies, housing companies too. Who may not? Small finance banks, local area banks, and the rural banks. And now five numbers. The first you know from the start, ten rupees of every hundred. Each of the two keeps at least ten per cent of each loan in its own books. Each one. So nobody can hand out bad loans and push them over to the other. The second. After the money is paid out, both must have their part in the books within fifteen days. If not, the whole loan stays with the one who gave it. All money goes through one common account, an escrow account. So nobody can say, it is still with the other one. Third, the interest. We want nine per cent, he wants fifteen. What does the farmer pay? Neither the one nor the other. He pays a blend, by shares. We give eighty of a hundred, he gives twenty. Eighty per cent of nine is seven point two. Twenty per cent of fifteen is three. Together ten point two. And this rate, with all costs, appears in the key facts statement that the farmer gets. Now you, and take your time. The bank gives seventy per cent of the loan, at ten per cent. The finance company gives thirty, at sixteen. What does the customer pay? Seven, plus four point eight. Eleven point eight per cent. Fourth, the guarantee. Narasimha says, if loans go bad, I'll pay you. How much may he promise? At most five per cent of the loans which are out. More would mean that he carries all the risk, and we only play bank. And fifth, if the farmer stops paying, the loan is bad in both books. Not good here and bad there. The one who sees it first tells the other by the end of the next working day. Let us collect the numbers. What does each one keep at least? In how many days must it be in the books? And how high is the guarantee, at most? Ten per cent. Fifteen days. Five per cent. And which of these may not join, a rural bank, a housing finance company, or a commercial bank? The rural bank. Anasuya hasn't said anything for a while. She's thinking of a sheet that comes from the RBI each year. How much of our lending went to the priority sector? And with Narasimha's farmers, the sheet would look better. Eight fields count. Farms, small firms, and exports. Education, and housing. Then social infrastructure, renewable energy, and the others. A bank like ours must lend forty per cent there. Of what? Of its adjusted net bank credit, roughly all its loans of last year, or of the exposures off the balance sheet, whichever is higher. And inside the forty there are smaller targets. Farming, eighteen, and ten of these for small and marginal farmers. The micro firms, seven and a half. And the weaker sections, twelve. For rural banks it is much more, seventy-five. And there the weaker sections get fifteen. And sixty for two others, small finance banks and urban cooperative banks. The foreign bank with only a few branches has forty, like us, but it may do most of it with exports. Our loans count as five thousand crore. How much must go to the priority sector, and how much of that to farming? Two thousand crore. And nine hundred to farming. And careful, the eighteen per cent is counted from the whole, not from the forty. Five marks from the weavers' town. Hamida leads the Makalidurga Bank, a commercial bank. With Prasanna's finance company she wants to give loans to silk weavers. Together, one hundred crore. Prasanna writes a paper. I keep five crore, you ninety-five. You want nine, I want eighteen per cent. If something goes wrong, I pay up to ten crore. Question one. What's wrong with the five crore? Too little. Each must keep ten per cent of each loan. Question two. They change it to ninety and ten. What does a weaver pay? Eight point one, plus one point eight. Nine point nine per cent. Question three. How high may the guarantee be? Five per cent, so five crore, not ten. Question four. A loan was paid out on the second of May, and on the twentieth of May the bank still hasn't booked its part. What happens now? More than fifteen days. The whole loan stays with Prasanna. Question five. Prasanna also asks for a loan for his own company, and he offers shares as security. May Hamida accept them? No. Shares and debentures are not accepted. Before the coffee gets cold, six short ones. One. Since when do the new co-lending rules hold? The first of January twenty twenty-six. Two. What did the finance company have to keep under the old rules? Twenty per cent. Three. A bank and one single normal finance company. The limit? Twenty per cent of Tier one capital. Four. Through which account does all the money go? An escrow account. Five. The priority target for a rural bank? Seventy-five per cent. Six. And for the weaker sections at a bank like ours? Twelve per cent. Lean back. If we lend to him, what are the things that we never finance? Loans for an IPO, buying shares, bridge loans, unsecured money for other companies. And no shares as security. And if we lend with him, the five rules? Each keeps ten per cent. Fifteen days. One blended rate. Guarantee at most five per cent. And bad here means bad there. Now make up your own blend. Eighty and twenty, with two rates that you like. Do it once on the calculator. Narasimha gets up and leaves his coffee powder here. I'll think about the ten per cent, he says. At the door he turns round. You know, my grandfather's firm wrote everything into one red book. By hand. And you? Everybody looks at the computer, which is just doing an update. Thirty years ago we also had such books, says Mubina. And then came a man called Narasimham."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

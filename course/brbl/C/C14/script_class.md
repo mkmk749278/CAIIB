@@ -24,7 +24,7 @@ N002 · Who sits in this chair, who puts him there, and for how long? In twenty 
 N003 · In the Debts Recovery Tribunal there's one person. In the options there's also a Special Judge. What's this person really called?
 > 2 C: "DRT = ONE person, called ?" · H: 5 s
 
-N004 · The Presiding Officer. And in the appellate tribunal above it, there's one as well. His name?
+N004 · The Presiding Officer. And in the appellate tribunal above it, there's one as well. What's such a judge called?
 > 2 C: "PRESIDING OFFICER · DRAT = ONE person, called ?" · H: 5 s
 
 N005 · The Chairperson. So when a question says, how many Presiding Officers sit in one tribunal, then you say one.
@@ -36,31 +36,31 @@ N006 · And who sets up such a tribunal? The State, the Reserve Bank, or the Cen
 N007 · The Central Government. It also says which districts belong to which tribunal. Does every State have to get one?
 > 2 C: "CENTRAL GOVERNMENT · one DRT for every State?" · H: 5 s
 
-N008 · No. Some have several, others share one. In October twenty twenty-six there were thirty-nine of them in the country. And how many appellate tribunals above them?
-> 2 C: "39 DRTs · ? DRATs ( October 2026 )" · H: 5 s
+N008 · No. Some have several, others share one. In October twenty twenty-six there were thirty-nine of them in the country, and only five appellate tribunals above them.
+> 2 C: "39 DRTs · 5 DRATs ( October 2026 )"
 
-N009 · Five. So one of them looks after several of the lower ones.
+N009 · So one of the upper ones looks after several of the lower ones.
 > 2 C: "5 DRATs"
 
 
 ## Who may sit there?
 
-N010 · You hear the wheels, and Imran asks on. Can somebody like you get there, somebody from a bank? No, says Savitri. The Act says for the lower chair, he's a judge, was one, or could be one. What kind of judge?
-> 3 C: "PRESIDING OFFICER: is, was or could be a ? JUDGE" · H: 5 s
+N010 · You hear the train wheels, and Imran goes on asking. Can somebody like you get there, somebody from a bank? No, says Savitri. For the lower chair, the Act wants somebody who's a District Judge, or was one, or could be one.
+> 3 C: "PRESIDING OFFICER: is, was or could be a DISTRICT JUDGE"
 
-N011 · A District Judge. And for the upper chair one step higher?
-> 3 C: "DISTRICT JUDGE · CHAIRPERSON: ? JUDGE" · H: 5 s
+N010a · For the upper chair, it's one step higher. So what kind of judge is that?
+> 3 C: "CHAIRPERSON: ? JUDGE" · H: 5 s
 
-N012 · A High Court Judge. But there are two other ways up there. Three years in the first grade of the Indian Legal Service. Or three years in the lower chair. Which chair?
-> 3 C: "HIGH COURT JUDGE · or INDIAN LEGAL SERVICE, GRADE I, 3 years · or 3 years as ?" · H: 6 s
+N012 · A High Court Judge. But there are two other ways up there. Three years in the first grade of the Indian Legal Service. Or three years in the lower chair. Riyaz was a Presiding Officer for two years. May he go up?
+> 3 C: "HIGH COURT JUDGE · or INDIAN LEGAL SERVICE, GRADE I, 3 years · or PRESIDING OFFICER for 3 years · only 2 years → ?" · H: 6 s
 
-N013 · As the Presiding Officer of a tribunal.
-> 3 C: "PRESIDING OFFICER"
+N013 · Not on this way. He needs one more year.
+> 3 C: "✗ 3 YEARS as Presiding Officer"
 
 N014 · That's how it stands in the Recovery of Debts and Bankruptcy Act. Since August twenty twenty-six, the Government can also fix such things by rules.
 > 3 C: "now read with rules under the Tribunals Reforms Act, 2026"
 
-N015 · Now one of the old answers. It was asked five times. How old must one be at least? From twenty twenty-one on, it said fifty. And then somebody went to the Supreme Court. What did it say to the fifty?
+N015 · Now one of the old answers. It was asked five times, the minimum age. From twenty twenty-one on, somebody had to be fifty at least. Then it went to the Supreme Court. What do you think it did with the fifty?
 > 3 C: "2021: MINIMUM AGE 50 → Supreme Court, November 2025 = ?" · H: 6 s
 
 N016 · It struck it down. Why should somebody not be a good judge at forty-eight? And the new Act doesn't have the fifty any more either.
@@ -87,11 +87,8 @@ N021 · The Central Government. And within three months.
 
 ## Five years or seventy
 
-N022 · Now the number that's been asked most of all. How long may he sit there? The new answer's simple, and it's the same for both chairs. Five years, or until he's how old, whichever comes first?
-> 5 C: "Both chairs: 5 YEARS or age ?, whichever is earlier" · H: 6 s
-
-N023 · Seventy. And after his five years, he can be appointed again, if he isn't seventy yet.
-> 5 C: "70 · may be reappointed"
+N022 · Now the number that's been asked most of all. How long may he sit there? The new answer's simple, and it's the same for both chairs. Five years, or until he's seventy, whichever comes first. And after his five years, he can be appointed again, if he isn't seventy yet.
+> 5 C: "Both chairs: 5 YEARS or age 70, whichever is EARLIER · may be reappointed"
 
 N024 · Work it out. Somebody's appointed at sixty-six. How long can he stay?
 > 5 C: "Appointed at 66 → years = ?" · H: 7 s
@@ -105,10 +102,10 @@ N026 · And somebody who's sixty-one?
 N027 · Five years. Then he's sixty-six, and he could go on for another term.
 > 5 B: "61 + 5 = 66 ≤ 70 → 5 years"
 
-N028 · And the old answers? In the original Act it says five years too, but for the lower chair sixty-five, and for the upper one seventy. And then came twenty twenty-one, with a shorter time. How many years was it?
-> 5 C: "Old: RDB ACT 5 years, 65 ( DRT ) / 70 ( DRAT ) · 2021 Act: ? years" · H: 6 s
+N028 · And the old answers? In the original Act it says five years too, but for the lower chair until sixty-five, and for the upper one until seventy. And then came twenty twenty-one, with four years only. A question says, four years. From which law does it come?
+> 5 C: "Old: RDB ACT 5 years, 65 ( DRT ) / 70 ( DRAT ) · 2021 Act: 4 years · '4 years' → which law?" · H: 6 s
 
-N029 · Four. So four years is the sign of twenty twenty-one, and sixty-five is the sign of the older Act.
+N029 · From the one of twenty twenty-one. And sixty-five is the sign of the older Act.
 > 5 C: "4 years = 2021 · 65 = RDB ACT · today 5 / 70 for both"
 
 N030 · And his salary? Can the Government cut it because it doesn't like a judgment?
@@ -201,7 +198,7 @@ N055 · The National Tribunals Commission.
 N056 · Two chairs, one above the other. For each one, who sits in it, where does he come from, who puts him there, and for how long?
 > 8 C: "TWO CHAIRS: name · from where · by whom · how long → ?" · H: 20 s
 
-N057 · Below, the Presiding Officer, of the kind of a District Judge. Above, the Chairperson, of the kind of a High Court Judge. The Commission in Delhi chooses, the Central Government appoints. Both five years, at most until seventy.
+N057 · Below, the Presiding Officer, as high as a District Judge. Above, the Chairperson, as high as a High Court Judge. The Commission in Delhi chooses, the Central Government appoints. Both five years, at most until seventy.
 > 8 M: "DRT: one PRESIDING OFFICER · District Judge or qualified · 39 | DRAT: one CHAIRPERSON · High Court Judge, or Legal Service Grade I 3 years, or Presiding Officer 3 years · 5 | SET UP and APPOINTED by the CENTRAL GOVERNMENT · areas by notification | CHOSEN by the NATIONAL TRIBUNALS COMMISSION 1 + 2 + 2 · proposal in 3 days, appointment in 3 months | TERM now: 5 years or 70, both · again possible | OLD: RDB 65 / 70 · 2021: 4 years, minimum age 50 struck down November 2025 | salary never lowered"
 
 N058 · Look at the number on a judge's or an officer's door plate sometime. Since when, and until when? Somebody decided that.

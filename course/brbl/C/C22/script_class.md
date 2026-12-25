@@ -42,7 +42,7 @@ N008 · What about electricity and water? Can they be turned off?
 N009 · No. But what the firm uses from now on, it has to pay for.
 > 2 C: "✗ · current bills must be paid"
 
-N010 · And now the question with the trap. The owner's brother guaranteed for the loan. May the bank go to him while it's quiet?
+N010 · And now the question with the trap. The owner's brother stood guarantor for the loan. May the bank go to him while it's quiet?
 > 2 C: "Bank against the GUARANTOR during the moratorium → ?" · H: 6 s
 
 N011 · Yes. The quiet's only for the firm, not for its guarantor.
@@ -66,17 +66,20 @@ N015 · They're suspended. She runs the firm. If you're the firm's bank, and a d
 N016 · Hers.
 > 3 C: "the INTERIM PROFESSIONAL"
 
-N017 · Who picks her? If a bank began it, she was named in its application. If the firm itself began it, or a supplier who named nobody, the tribunal asks the Board, the I-B-B-I. In how many days does it send a name?
-> 3 C: "Named by the bank · otherwise the IBBI names one within ? days" · H: 5 s
+N017 · Who picks her? If a bank began it, she was named in its application. If the firm itself began it, or a supplier who named nobody, the tribunal asks the Board, the I-B-B-I. The Board has ten days to send a name. And who has the last word on it, the Board or the tribunal?
+> 3 C: "No name in the application → NCLT asks the IBBI: name within 10 DAYS · appointed by ?" · H: 5 s
 
-N018 · Ten.
-> 3 C: "10 DAYS"
+N018 · The tribunal. The Board only suggests.
+> 3 C: "the NCLT appoints"
 
-N019 · The first thing she does is put an advertisement in the newspaper. Come and tell me what the firm owes you. It says who she is, and by when one has to come. In what day's paper does it have to be? Within three days. Then the slips come in. Until twenty twenty-six, it said, she collects them. Since May, she has to do more with them. What?
-> 3 C: "PUBLIC ANNOUNCEMENT within 3 days · CLAIMS: collect, and since 26 MAY 2026 also ?" · H: 7 s
+N019 · The first thing she does is put an advertisement in the newspaper, within three days. Come and tell me what the firm owes you. It says who she is, and by when people have to come. Then the slips come in. In the past she only collected them. Since May twenty twenty-six, she also has to check them, and work out what they're worth if that isn't clear.
+> 3 C: "PUBLIC ANNOUNCEMENT within 3 DAYS · CLAIMS: collect, and since 26 MAY 2026 also VERIFY and value"
 
-N020 · Check them. And if necessary, work out what they're worth.
-> 3 C: "VERIFY, and value if needed"
+N020 · Shivappa's slip says two crore ten lakh. The books say one crore ninety. May she simply file it as it is?
+> 3 C: "Claim ₹2.10 crore · books ₹1.90 crore → only file it?" · H: 6 s
+
+N020a · No. Today she has to look into it.
+> 3 C: "✗ must VERIFY"
 
 N021 · And if the old accountant hides the keys? She can't break his door down. To whom does she go?
 > 3 C: "Staff or owner do not cooperate → she applies to ?" · H: 5 s
@@ -93,7 +96,7 @@ N024 · She does. But there's one thing that she can't do. She can't simply deci
 
 ## Who sits at the table?
 
-N025 · At the table sit the financial creditors, all of them. Only one kind stays out, although it lent money. You met it at the wall. Who?
+N025 · Now the table itself. It's called the Committee of Creditors. All the financial creditors sit there. Only one kind stays out, although it lent money. You met it at the wall. Who?
 > 4 C: "COMMITTEE = all FINANCIAL CREDITORS, except ?" · H: 5 s
 
 N026 · The related parties. The director's brother with his loan. There's one exception. A bank once turned its loan into shares, and has been related to the firm since then. If it's under a regulator, may it stay?
@@ -102,20 +105,20 @@ N026 · The related parties. The director's brother with his loan. There's one e
 N027 · Yes.
 > 4 C: "✓ stays"
 
-N028 · And Shivappa? He may listen, if the suppliers together are owed enough. How many per cent of the whole debt?
-> 4 C: "SUPPLIERS may attend if together ≥ ?% of the debt" · H: 5 s
+N028 · And Shivappa? He may listen, if the suppliers together are owed at least ten per cent of the whole debt. Golden Grain owes forty-five crore in all, and the suppliers get five. Enough?
+> 4 C: "SUPPLIERS may attend if together ≥ 10% of the debt · 5 of 45 crore → ?" · H: 9 s
 
-N029 · Ten per cent. The old directors may come too. But do they vote?
-> 4 C: "10% · suppliers, suspended directors: VOTE?" · H: 5 s
+N029 · Yes, it's eleven per cent. The old directors may come too. But do they vote?
+> 4 C: "5 ÷ 45 = 11% ✓ · suppliers, suspended directors: VOTE?" · H: 5 s
 
 N030 · No.
 > 4 C: "✗ no vote"
 
-N031 · And if a firm has no bank debts at all? Then for once the suppliers sit there. How many of the largest ones?
-> 4 C: "No unrelated lender: the ? largest OPERATIONAL CREDITORS + 1 for workmen + 1 for employees" · H: 5 s
+N031 · And if a firm has no bank debts at all? Then for once the suppliers sit there, the eighteen largest ones. And one for the workmen, and one for the employees. How many chairs is that?
+> 4 C: "No unrelated lender: 18 largest OPERATIONAL CREDITORS + 1 for workmen + 1 for employees = ?" · H: 5 s
 
-N032 · Eighteen. And one for the workmen, and one for the employees.
-> 4 C: "18 + 1 + 1"
+N032 · Twenty.
+> 4 C: "18 + 1 + 1 = 20"
 
 
 ## Three numbers
@@ -126,17 +129,17 @@ N033 · The table meets for the first time seven days after it's been set up. An
 N034 · Fifty-one per cent. For the big things it's sixty-six. The first big thing is, do we keep the woman with the folder? Then she's no longer interim. What's she called then?
 > 5 C: "51% · 66%: keep or replace her → she becomes the ?" · H: 5 s
 
-N035 · Resolution professional. Sixty-six also to replace her, at any time. For ninety days more. For the plan. And for dangerous steps in daily business. For example, if she takes up fresh money, or does business with the owner's family. What if she does that without asking?
+N035 · Resolution professional. Sixty-six also to replace her, at any time. For ninety days more. For the plan. And for dangerous steps in daily business. For example, if she raises fresh funds, or does business with the owner's family. What if she does that without asking?
 > 5 C: "RESOLUTION PROFESSIONAL · 66% also: extension, plan, INTERIM FINANCE, related-party deals · without approval = ?" · H: 6 s
 
 N036 · It's void.
 > 5 C: "VOID, s. 28"
 
-N037 · And what was ninety for?
-> 5 C: "90% = ?" · H: 5 s
+N037 · And there's one number that's even higher than sixty-six. If everybody wants to stop, and take the whole application back, ninety per cent must say yes. Why so high, do you think?
+> 5 C: "WITHDRAWAL of the application ≥ 90% → why so high?" · H: 6 s
 
-N038 · To withdraw it all.
-> 5 C: "WITHDRAWAL"
+N038 · Because then the whole process is gone, and with it the hopes of all the others.
+> 5 C: "90%: WITHDRAWAL, s. 12A"
 
 N039 · One more. In a past question it said, seventy-five per cent. For what's seventy-five still right today?
 > 5 C: "75% → right for ? today" · H: 5 s
@@ -144,11 +147,11 @@ N039 · One more. In a past question it said, seventy-five per cent. For what's 
 N040 · For nothing at this table. That was before twenty eighteen.
 > 5 C: "✗ old rule"
 
-N041 · Home buyers don't come with four hundred people. They send one. And he votes for all of them, the way more than half have voted. Half of all buyers, or half of those who voted?
-> 5 C: "HOME BUYERS' representative: > 50% of ALL / of those WHO VOTED?" · H: 6 s
+N041 · Home buyers don't come with four hundred people. They send one. And he votes for all of them, the way more than half have voted. Not half of all the buyers, only half of those who voted. Of four hundred, two hundred vote, and a hundred ten say yes. How does he vote?
+> 5 C: "HOME BUYERS' representative: > 50% of those WHO VOTED · 400 buyers, 200 vote, 110 yes → ?" · H: 8 s
 
-N042 · Of those who voted.
-> 5 C: "of those WHO CAST their vote"
+N042 · Yes, for all four hundred.
+> 5 C: "110 > 100 → YES for all"
 
 
 ## One per cent
@@ -162,7 +165,7 @@ N044 · Sixty-five. One per cent too little. Shivappa's sitting on a chair at th
 
 ## Case: Hangal Rice Bran
 
-N045 · Five marks from Hangal. Hangal Rice Bran Limited is in insolvency. Three have lent it money. One bank thirty-three crore, another one twenty-one, and the director's brother six crore. The whole debt is eighty crore, and the suppliers are owed eight crore of it. Sumangala's the interim professional. Lawrence guaranteed for the loans.
+N045 · Five marks from Hangal. Hangal Rice Bran Limited is in insolvency. Three have lent it money. One bank thirty-three crore, another one twenty-one, and the director's brother six crore. The whole debt is eighty crore, and the suppliers are owed eight crore of it. Sumangala's the interim professional. Lawrence stood guarantor for the loans.
 > 7 C: "Case · Hangal Rice Bran Limited · bank A ₹33 crore, bank B ₹21 crore, director's brother ₹6 crore · whole debt ₹80 crore, suppliers ₹8 crore · Sumangala, interim professional · Lawrence, guarantor"
 
 N046 · Question one. Does the brother sit at the table?

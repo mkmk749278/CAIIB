@@ -24,14 +24,11 @@ N002 · Does it start from the beginning? For this one question, it's worth know
 N003 · If a Presiding Officer wants to go, he writes to the Central Government. Can he then take his umbrella and go home?
 > 2 C: "RESIGNS by written notice → may leave at once?" · H: 5 s
 
-N004 · Not at once. He goes on working, for up to how many months?
-> 2 C: "✗ continues up to ? months" · H: 5 s
+N004 · Not at once. He goes on working, for up to three months. But it can be over earlier too. If his successor comes, or if his own term ends. Whatever comes first.
+> 2 C: "✗ continues up to 3 MONTHS · or successor joins · or term ends → the EARLIEST"
 
-N005 · Three. But it can be over earlier too. If his successor comes, or if his own term ends. So there are three dates. Which of them counts, the earliest or the latest?
-> 2 C: "3 MONTHS · successor joins · term ends → EARLIEST / LATEST?" · H: 6 s
-
-N006 · The earliest. And if the Government lets him go before that, then it's then.
-> 2 C: "EARLIEST · or earlier if the Government permits"
+N006 · And the Government can also let him go sooner than that.
+> 2 C: "or earlier if the Government permits"
 
 N007 · Take ours here. He gave notice on the first of March. The new one starts on the twenty-fifth of March. When can he go?
 > 2 C: "Notice 1 March · three months = 1 June · successor 25 March → ?" · H: 8 s
@@ -48,29 +45,26 @@ N009 · Now to the old man in the white shirt. The new one sits down in the chai
 N010 · It goes on where it stopped. This came as a case in the exam. Imran breathes out so loudly that two lawyers turn round.
 > 3 C: "CONTINUES from the stage already reached"
 
-N011 · And until the new one's there, can somebody else sit in two chairs? Yes. The Government can ask the Presiding Officer of another tribunal to do it as well. Or a member from there, but only one kind of member. Which one?
-> 3 C: "ADDITIONAL CHARGE: another tribunal's Presiding Officer or its ? member" · H: 6 s
+N011 · And until the new one's there, can somebody else sit in two chairs? Yes. The Government can ask the Presiding Officer of another tribunal to do it as well. Or a judicial member from there, but not one who only comes from the administration. Upstairs, it's the Chairperson of another appellate tribunal. Suhasini was a tax commissioner, and is now an administrative member in Bengaluru. Can she fill the empty chair?
+> 3 C: "ADDITIONAL CHARGE: another tribunal's PRESIDING OFFICER or its JUDICIAL MEMBER · administrative member → ?" · H: 7 s
 
-N012 · A judicial one. Somebody who only comes from the administration can't do it. It's the same above, with the Chairperson of another appellate tribunal.
-> 3 C: "JUDICIAL MEMBER ✓ · administrative ✗ · DRAT: Chairperson of another appellate tribunal"
+N012 · No.
+> 3 C: "✗ administrative member · DRAT: Chairperson of another appellate tribunal"
 
 
 ## How one is made to leave
 
-N013 · He can also be removed. But not because a judgment was unpleasant. Only for two reasons. The first one is misbehaviour that's been proved. And the second one?
-> 4 C: "REMOVED only for proved MISBEHAVIOUR or ?" · H: 5 s
+N013 · He can also be removed. But not because a judgment was unpleasant. Only for two reasons. Misbehaviour that's been proved. Or incapacity, if he can't do the work any more. Now somebody says, he's been slow, and his judgments are always for the borrowers. Is that enough?
+> 4 C: "REMOVED only for proved MISBEHAVIOUR or INCAPACITY · slow, always for borrowers → ?" · H: 6 s
 
-N014 · If he can't do the work any more. Incapacity.
-> 4 C: "INCAPACITY"
+N014 · No. Neither of the two.
+> 4 C: "✗"
 
 N015 · You know who put him there. So who removes him?
 > 4 C: "Removed by ?" · H: 4 s
 
-N016 · The Central Government. But before that, somebody has to look into it, and he must be heard. In the old Act, a judge does this. For the lower chair, a judge of which court?
-> 4 C: "Inquiry, RDB ACT: PRESIDING OFFICER by a judge of ?" · H: 6 s
-
-N017 · Of the High Court. And for the upper chair, one level higher?
-> 4 C: "HIGH COURT · CHAIRPERSON by a judge of ?" · H: 5 s
+N016 · The Central Government. But before that, somebody has to look into it, and he must be heard. In the old Act, a judge does this. For the lower chair, a judge of the High Court. And for the upper chair, one level higher?
+> 4 C: "Inquiry, RDB ACT: PRESIDING OFFICER by a HIGH COURT judge · CHAIRPERSON by a judge of ?" · H: 6 s
 
 N018 · Of the Supreme Court. This pair has been asked about for years. And since August twenty twenty-six, there's somebody new who looks into such cases. You met them on the train. Who is it?
 > 4 C: "SUPREME COURT · since 25 August 2026 inquiry by the ?" · H: 6 s
@@ -78,7 +72,7 @@ N018 · Of the Supreme Court. This pair has been asked about for years. And sinc
 N019 · The National Tribunals Commission.
 > 4 C: "NATIONAL TRIBUNALS COMMISSION"
 
-N020 · While they're looking into it, can he be sent home? Yes, the Government may suspend him. But it has to ask somebody first, the one who leads the selection.
+N020 · While they're looking into it, can he be sent home? Yes, the Government may suspend him. But it has to ask the head of the Commission first.
 > 4 C: "SUSPENSION during the inquiry · after consulting the chair of the selection body"
 
 
@@ -108,8 +102,8 @@ N026 · In the corridor, a lawyer's trying something. The new one's been appoint
 N027 · No. The appointment can't be questioned there, and a mistake in setting up the tribunal doesn't make its work worthless.
 > 6 C: "✗ s. 16: final, not to be questioned"
 
-N028 · A small stumbling block for sharp eyes. In the syllabus, section nine stands beside it. But in the Act, section nine says who sits in the appellate tribunal. So that orders are final, this is in which one?
-> 6 C: "s. 9 = who sits in the DRAT · finality of orders = s. ?" · H: 4 s
+N028 · A small stumbling block for sharp eyes. That orders are final stands in section sixteen. But in the syllabus, section nine is printed beside it. In the Act itself, section nine says who sits in the appellate tribunal. So, final orders, nine or sixteen?
+> 6 C: "s. 9 = who sits in the DRAT · finality of orders = s. 9 / s. 16?" · H: 5 s
 
 N029 · Sixteen.
 > 6 C: "s. 16"
@@ -186,7 +180,7 @@ N050 · Five. Does a new Presiding Officer start from the beginning?
 N051 · No.
 > 8 C: "✗"
 
-N052 · Six. For which two reasons can one be removed?
+N052 · Six. For which two reasons can a Presiding Officer be removed?
 > 8 C: "Q6. ? or ?" · H: 6 s
 
 N053 · Proved misbehaviour, or incapacity.
@@ -195,7 +189,7 @@ N053 · Proved misbehaviour, or incapacity.
 
 ## Straight from the corridor
 
-N054 · Tell the old man in the white shirt how it is. How does one leave, how's one removed, and what goes on in spite of it?
+N054 · Tell the old man in the white shirt how it is. How does a judge leave, how is he removed, and what goes on in spite of it?
 > 9 C: "LEAVES · REMOVED · GOES ON → ?" · H: 20 s
 
 N055 · Whoever leaves stays for up to three months, or until the successor comes or the term ends, whichever's first. He's only removed after an inquiry, for misbehaviour or incapacity. And the case goes on from where it was.

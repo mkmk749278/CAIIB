@@ -48,7 +48,7 @@ N010 · Yes, it says so expressly. But if somebody does something for free, or i
 
 ## Six rights
 
-N011 · The Act gives everybody six rights. Listen for which one's been broken with the cooker. To be safe. To be informed. To be able to choose. To be heard. To get redress. And one last right. That one learns something about it. What's that called?
+N011 · The Act gives everybody six rights. Listen for which one's been broken with the cooker. To be safe. To be informed. To be able to choose. To be heard. To get redress. And one last right. That people teach you about your rights. What's that called?
 > 3 C: "SIX RIGHTS: SAFETY · be INFORMED · CHOICE at fair prices · be HEARD · REDRESS · consumer ?" · H: 6 s
 
 N012 · Awareness. And with the cooker, the first one's been broken, safety. If a service was bad, sloppy or late, or if somebody kept something from you on purpose, that has a word of its own.
@@ -72,11 +72,11 @@ N016 · The bank wants a security deposit that's far too high. It demands an abs
 N017 · Unfair contract. The shop sells an old cooker as a new one. It doesn't give you a bill. It tells your telephone number to others. Contract, or practice?
 > 4 C: "Old sold as NEW · no BILL · gives away personal DATA → ?" · H: 6 s
 
-N018 · Unfair trade practice. That includes a shop that doesn't take back something broken. If no time's written on the bill, within how many days must it?
-> 4 C: "UNFAIR TRADE PRACTICE · refuses to take back defective goods within ? days" · H: 5 s
+N018 · Unfair trade practice. That includes a shop that doesn't take back something broken. If no time's written on the bill, it must take it back within thirty days. Huliyappa's lid cracked in the third week, and there's nothing on his bill about time. Is he late?
+> 4 C: "UNFAIR TRADE PRACTICE · must take back defective goods: time on the bill, else 30 DAYS · third week → ?" · H: 6 s
 
-N019 · Thirty.
-> 4 C: "30 DAYS"
+N019 · No, he's in time.
+> 4 C: "✓ ≤ 30 DAYS"
 
 
 ## Who pays for the arm?
@@ -96,13 +96,13 @@ N022 · Then he has to answer for it too.
 N023 · Now a trap with three names. There are councils, commissions, and an authority. The councils give advice, nothing else. The commissions judge, that's next time. The authority punishes. So can a council help Huliyappa with his money?
 > 6 C: "COUNCIL advises · COMMISSION decides · AUTHORITY regulates · money from a COUNCIL?" · H: 5 s
 
-N024 · No. In the one for the whole of India, the Minister sits at the front. In the one for the district, it was asked twice, who's in the chair?
-> 6 C: "✗ · CENTRAL COUNCIL: Union MINISTER · STATE: State MINISTER · DISTRICT: ?" · H: 5 s
+N024 · No. The council for the whole of India is led by the Minister in Delhi. The one for the State, by the State's minister. The one for the district, it was asked twice, by the District Collector.
+> 6 C: "✗ · CENTRAL COUNCIL: Union MINISTER · STATE: State MINISTER · DISTRICT: COLLECTOR"
 
-N025 · The District Collector. How often must they meet at least? The central one, once a year. And the State and the district ones?
-> 6 C: "DISTRICT COLLECTOR · CENTRAL ≥ 1 a year · STATE and DISTRICT ≥ ?" · H: 5 s
+N025 · They don't meet often. The central one at least once a year, the State and the district ones twice. A district council met in June, and then not again until the next June. Enough?
+> 6 C: "CENTRAL ≥ 1 a year · STATE and DISTRICT ≥ 2 · district: once a year → ?" · H: 5 s
 
-N026 · Twice a year.
+N026 · No. Twice a year.
 > 6 C: "≥ 2 a year"
 
 
@@ -111,31 +111,28 @@ N026 · Twice a year.
 N027 · And now to the film star. The Central Consumer Protection Authority, C-C-P-A, looks after everybody at once, not one single person. It can have all the cookers in the country called back, and the money returned. Is that possible if nobody's complained yet?
 > 7 C: "CENTRAL CONSUMER PROTECTION AUTHORITY ( CCPA ): RECALL, REFUND, stop · without a complaint?" · H: 5 s
 
-N028 · Yes. It can start by itself. And false advertising costs money. How much at most, the first time?
-> 7 C: "✓ on its own · MISLEADING ADVERTISEMENT, first time ≤ ₹ ? lakh" · H: 5 s
+N028 · Yes. It can start by itself. And false advertising costs money. The first time up to ten lakh, and if it happens again, up to fifty. In two old questions they offered twenty-five. That's wrong.
+> 7 C: "✓ on its own · MISLEADING ADVERTISEMENT: ≤ ₹10 LAKH · again ≤ ₹50 LAKH · ✗ 25"
 
-N029 · Ten lakh. In two old questions they offered twenty-five. That's wrong. And if it happens again?
-> 7 C: "₹10 LAKH · again ≤ ₹ ? lakh" · H: 5 s
-
-N030 · Fifty lakh. If somebody's caught once and then once more, how much has it cost him at most in all?
+N030 · If somebody's caught once and then once more, how much has it cost him at most in all?
 > 7 C: "10 + 50 = ? lakh" · H: 5 s
 
 N031 · Sixty lakh.
 > 7 B: "₹60 LAKH"
 
-N032 · The star gets a ban as well. No advertising for one year. The second time, for up to how many?
-> 7 C: "ENDORSER banned: 1 year · again up to ? years" · H: 5 s
+N032 · The star gets a ban as well. No advertising for one year, and the second time for up to three. Unless he'd checked before whether it's true. An actress cooked with the pot for a month, and has the bills and photos. Later it turns out that the pot is bad. Is she banned?
+> 7 C: "ENDORSER banned: 1 YEAR · again up to 3 YEARS · defence: DUE DILIGENCE · she tested it for a month → ?" · H: 6 s
 
-N033 · Three. Unless he'd checked before whether it's true. Who'd test a cooker first, before he smiles? But that's exactly what the law wants.
-> 7 C: "3 YEARS · defence: DUE DILIGENCE"
+N033 · No. She'd done her checking. Who'd test a cooker first, before he smiles? But that's exactly what the law wants.
+> 7 C: "✗ DUE DILIGENCE protects"
 
-N034 · And the firm that knowingly put the lie on the carton can go to court for it, even to prison. For how long at most, the first time?
-> 7 C: "Criminal court, false advertisement: prison up to ? years + fine ₹10 lakh" · H: 5 s
+N034 · And the firm that knowingly put the lie on the carton can go to court for it, even to prison. Up to two years the first time, and up to five the next.
+> 7 C: "Criminal court, false advertisement: prison ≤ 2 YEARS + fine ₹10 lakh · again ≤ 5 YEARS"
 
-N035 · Two years. The next time, five. And if somebody isn't happy with an order of the authority, he appeals. Not to the State Commission. To which one, and in how many days?
-> 7 C: "2 YEARS, again 5 · APPEAL against the CCPA → ? COMMISSION in ? days" · H: 7 s
+N035 · And if somebody isn't happy with an order of the authority, he appeals within thirty days. The authority works for the whole of India. So to which commission does he go, State or National?
+> 7 C: "APPEAL against the CCPA within 30 DAYS → STATE / NATIONAL COMMISSION?" · H: 5 s
 
-N036 · To the National Commission. In thirty days.
+N036 · To the National Commission.
 > 7 C: "NATIONAL COMMISSION · 30 DAYS"
 
 

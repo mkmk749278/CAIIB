@@ -11,7 +11,7 @@
 
 ## A small red box
 
-N001 · The box is no bigger than a matchbox, red, with a brass clasp. Inside lies Jacinta's chain. Nikhil holds it in his hand and doesn't give it to her. There is still, he says, and becomes red himself, the old loan.
+N001 · The box is no bigger than a matchbox, red, with a brass clasp. Inside lies Jacinta's chain. Nikhil holds it in his hand and doesn't give it to her. There is still, he says, and turns red himself, the old loan.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Jacinta says nothing. That's worse than if she had screamed.
@@ -32,7 +32,7 @@ N005 · May he keep the trousers too, which you had left with him last year, and
 N006 · No. The lien is only on the piece he worked on.
 > 2 C: "✗ PARTICULAR = only these goods, only this service"
 
-N007 · Now to the bank. It may keep a thing not only for one debt, but for everything that the customer owes it. That is the general lien. Section one hundred seventy-one.
+N007 · Now to the bank. It may keep a thing not only for one debt, but for everything that the customer owes it. That is the general lien, under section one hundred seventy-one of the Indian Contract Act.
 > 2 C: "GENERAL LIEN, s. 171: keep goods bailed for the GENERAL BALANCE of account"
 
 N008 · Not everybody has it. The Act names five. Bankers. Factors, who sell goods for others. Wharfingers, who own the place where ships unload. Then attorneys of a High Court, and policy brokers.
@@ -188,7 +188,7 @@ N053 · Four lakh. The money of the child doesn't belong to him.
 N054 · One surprise is there. Of two partners one has died. The other is sued for his private debt. May he set off against it what is owed to the firm?
 > 6 C: "SOLE SURVIVING PARTNER sued privately → may set off a debt owed to the firm?" · H: 6 s
 
-N055 · Yes. For now the claim of the firm is his alone.
+N055 · Yes. Because now the claim of the firm is his alone.
 > 6 C: "✓ CPC, illustration (h)"
 
 

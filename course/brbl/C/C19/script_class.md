@@ -33,10 +33,10 @@ N005 · Ten. And at least three of the last five work there full time.
 N006 · Who can remove one of them? The President, a court, or the Central Government?
 > 2 C: "Member removed by PRESIDENT / COURT / CENTRAL GOVERNMENT?" · H: 5 s
 
-N007 · The Central Government. If it really goes wrong, it can even take over the whole Board. For how long at most?
-> 2 C: "CENTRAL GOVERNMENT · may supersede the Board for ≤ ? months" · H: 5 s
+N007 · The Central Government. If it really goes wrong, it can even take over the whole Board, but for six months at most. In March it takes over. Can it still be in charge at Christmas?
+> 2 C: "CENTRAL GOVERNMENT · may supersede the Board for ≤ 6 MONTHS · March → December?" · H: 5 s
 
-N008 · For six months. And its accounts are checked by the same office that checks the Government's own.
+N008 · No. By September the Board must be back. And its accounts are checked by the C-A-G, the same office that checks the Government's own.
 > 2 C: "6 MONTHS · accounts audited by the CAG"
 
 
@@ -60,7 +60,7 @@ N013 · The Board, again.
 
 ## The third tree
 
-N014 · Under the third tree it's quiet. There's only a computer. In it stands who's borrowed what from whom, and whether it was paid. Both sides have confirmed it. If the bank then says, he's in default, nobody has to argue for long. What's this pillar called?
+N014 · Under the third tree it's quiet. There's only a computer. It holds a record of who's borrowed what from whom, and whether it was paid. Both sides have confirmed it. If the bank then says, he's in default, nobody has to argue for long. What's this pillar called?
 > 4 C: "3 The store of loan and default records = INFORMATION ?" · H: 6 s
 
 N015 · The information utility. India has one of them, called NeSL. Does it decide who's right?
@@ -69,11 +69,11 @@ N015 · The information utility. India has one of them, called NeSL. Does it dec
 N016 · No. It keeps, checks and hands over. Deciding is what the fourth one does. You can guess who it needs its permission from. From whom?
 > 4 C: "✗ stores, authenticates, provides · registered by ?" · H: 4 s
 
-N017 · The Board. If a new one applies, the Board has to confirm that it's got the application. In how many days?
-> 4 C: "IBBI · application acknowledged within ? days" · H: 5 s
+N017 · The Board. If a new one applies, the Board has to confirm within seven days that it's got the application. Now don't throw it together with the other numbers here. The seven are for confirming, and the six months?
+> 4 C: "IBBI · application acknowledged within 7 DAYS · and 6 MONTHS = ?" · H: 6 s
 
-N018 · Seven.
-> 4 C: "7 DAYS"
+N018 · For taking over the Board.
+> 4 C: "7 DAYS: acknowledge · 6 MONTHS: supersede"
 
 
 ## The fourth tree
@@ -81,7 +81,7 @@ N018 · Seven.
 N019 · The fourth tree's the one with the judges. You drew it last time, the two houses together. What's their common name?
 > 5 C: "4 NCLT and DRT = ? AUTHORITY" · H: 5 s
 
-N020 · The Adjudicating Authority. In the company law tribunal there's not only one chair, like in room four. It's got a President. And two kinds of members. The one kind judges. What does the other kind know?
+N020 · The Adjudicating Authority. In the company law tribunal there's more than one chair, not like in room four. It's got a President. And two kinds of members. The judicial members come from the courts. And the other kind, what do they know?
 > 5 C: "ADJUDICATING AUTHORITY · NCLT: PRESIDENT + JUDICIAL + ? MEMBERS" · H: 5 s
 
 N021 · The subject. Technical members, for example accountants with fifteen years behind them. And the President must've been a judge of the High Court, for five years.
@@ -105,19 +105,19 @@ N025 · No. Creditors sit in the house, but they don't hold it up.
 N026 · A professional has sold a firm's lorries to his brother-in-law. To whom do you complain, to the tribunal, or to the Board?
 > 6 C: "Complaint about a professional, agency or utility → NCLT / IBBI?" · H: 5 s
 
-N027 · To the Board. It has somebody look into it. And then a committee decides. Which members of the Board may sit in it?
-> 6 C: "IBBI · DISCIPLINARY COMMITTEE: only ? members of the Board · who are they?" · H: 6 s
+N027 · To the Board. It has somebody look into it. And then a committee decides. In it sit only members of the Board who work there full time. Would the man from the Reserve Bank sit there, who comes to Delhi four times a year?
+> 6 C: "IBBI · DISCIPLINARY COMMITTEE: only WHOLE-TIME members · RBI's nominee → ?" · H: 6 s
 
-N028 · Those who work there full time. They can take his registration away, or have him pay. How much? Three times. Of what?
-> 6 C: "WHOLE-TIME · penalty = 3 × ? or 3 × ?, whichever is higher" · H: 6 s
+N028 · No. They can take the professional's registration away, or have him pay. Three times the loss that he caused, or three times what he gained unfairly. Whichever's higher.
+> 6 C: "penalty = 3 × LOSS or 3 × UNLAWFUL GAIN, whichever is HIGHER"
 
-N029 · Three times the loss that he caused. Or three times what he gained unfairly. Whichever's higher. He caused five lakh of loss, and gained seven lakh by it. How much is it?
+N029 · This one here caused five lakh of loss, and gained seven lakh by it. How much is it?
 > 6 C: "3 × 5 = ? · 3 × 7 = ? · higher = ? lakh" · H: 10 s
 
 N030 · Fifteen, or twenty-one. So twenty-one lakh.
 > 6 B: "₹21 lakh"
 
-N031 · And if the Board doesn't let an agency in at all? Then the agency can go to one floor higher. To whom?
+N031 · And if the Board doesn't register an agency at all? Then the agency can appeal, to somebody one floor above the company law tribunal. To whom?
 > 6 C: "Agency or utility refused registration → appeal to ?" · H: 5 s
 
 N032 · To the company law appellate tribunal.
@@ -126,11 +126,8 @@ N032 · To the company law appellate tribunal.
 
 ## Up the stairs
 
-N033 · Now the stairs, and please, not with the numbers from the bank's Act. From the company law tribunal to the appellate tribunal, how many days?
-> 7 C: "NCLT → NCLAT: ? days + at most ?" · H: 5 s
-
-N034 · Thirty. And fifteen more, if there's a good reason. Can they still take somebody on the fifty-second day?
-> 7 C: "30 + 15 = 45 · day 52 → ?" · H: 5 s
+N033 · Now the stairs. You drew them last time. From the company law tribunal to the appellate tribunal, thirty days, and fifteen more, if there's a good reason. Can they still take somebody on the fifty-second day?
+> 7 C: "NCLT → NCLAT: 30 + 15 = 45 · day 52 → ?" · H: 6 s
 
 N035 · No. After forty-five it's over, whatever the reason was.
 > 7 C: "✗ hard limit 45"
@@ -141,10 +138,10 @@ N036 · An order came on the fifth of April. April has thirty days. When does th
 N037 · On the fifth of May. And on the twentieth of May at the latest.
 > 7 B: "25 + 5 = 30 → 5 MAY · + 15 → 20 MAY"
 
-N038 · From the appellate tribunal to the Supreme Court, the two numbers are different. What are they?
-> 7 C: "NCLAT → SUPREME COURT: ? + ? days · how many together?" · H: 6 s
+N038 · From the appellate tribunal to the Supreme Court, both numbers have something to do with fifteen. You had them last time. What's the normal time, and what's the longest?
+> 7 C: "NCLAT → SUPREME COURT: ? + ? days · how many together?" · H: 8 s
 
-N039 · Forty-five and fifteen, so sixty at most. And only for a question of law. Can one go straight from the company law tribunal to the Supreme Court?
+N039 · Forty-five, and with fifteen more, sixty at most. And only for a question of law. Can one go straight from the company law tribunal to the Supreme Court?
 > 7 C: "45 + 15 = 60 · question of LAW only · NCLT → SUPREME COURT directly?" · H: 5 s
 
 N040 · No. One step at a time.
@@ -201,7 +198,7 @@ N054 · One. Which of these is no pillar, the information utility, the committee
 N055 · The committee of creditors.
 > 9 C: "COMMITTEE OF CREDITORS"
 
-N056 · Two. How many members has the Board?
+N056 · Two. How many members does the Board have?
 > 9 C: "Q2. IBBI = ? members" · H: 4 s
 
 N057 · Ten.

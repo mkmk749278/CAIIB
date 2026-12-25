@@ -24,14 +24,14 @@ N002 · In the past it took many years until a sick firm was saved or closed. Me
 N003 · The process that tries to save the firm has a long name. Corporate Insolvency Resolution Process. If it works, there's a plan. If it doesn't, there's a second stage. The paper asked for the two stages. What's the second one?
 > 2 C: "STAGE 1 = CORPORATE INSOLVENCY RESOLUTION PROCESS ( CIRP ) · STAGE 2 = ?" · H: 5 s
 
-N004 · Liquidation. The firm's sold off, and closed. But first we try to save it. How many days does one have for this, from the day of admission?
-> 2 C: "LIQUIDATION · CIRP: ? days from ADMISSION" · H: 5 s
+N004 · Liquidation. The firm's sold off, and closed. But first we try to save it. For this there are a hundred eighty days, from the day of admission. If that isn't enough, you can ask for more time. Once, not twice, and ninety days at most.
+> 2 C: "LIQUIDATION · CIRP: 180 DAYS from ADMISSION + once at most 90"
 
-N005 · A hundred eighty. If that isn't enough, one can ask for more time. Once, not twice. How many days at most?
-> 2 C: "180 DAYS + once at most ? days" · H: 5 s
+N005 · Golden Grain got sixty more, and now wants another thirty. May it?
+> 2 C: "First extension 60 → second extension 30?" · H: 5 s
 
-N006 · Ninety. For this, the lenders must agree. They sit together in a committee, we'll visit it in the next class but one. How many per cent of the votes?
-> 2 C: "+ 90 DAYS · COMMITTEE OF CREDITORS votes ≥ ?%" · H: 5 s
+N006 · No. Only once, even if the ninety weren't used up. And the lenders must agree to it. They sit together in a committee, and we'll visit it in two classes from now. How many per cent of the votes does it take?
+> 2 C: "✗ ONCE only · COMMITTEE OF CREDITORS votes ≥ ?%" · H: 5 s
 
 N007 · Sixty-six. In old books it says seventy-five. That was before twenty eighteen.
 > 2 C: "66% · old: 75%"
@@ -75,16 +75,16 @@ N017 · Wrong.
 N018 · Now somebody wants to have the firm. He makes an offer, and this offer's called a resolution plan. On the fourth day a man in a fine suit came in, says the woman at the desk. He wanted to buy Golden Grain very cheaply, without its debts. It was the owner himself.
 > 4 C: "RESOLUTION PLAN = an offer to take over and rescue the firm"
 
-N019 · Shivappa laughs so loudly that the cardboard number falls off. The Code thought of that. Section twenty-nine A. Who mayn't make an offer? Whoever could pay but doesn't want to. What do banks call him?
+N019 · Shivappa laughs so loudly that the cardboard number falls off. The Code thought of that. Section twenty-nine A. Who is not allowed to make an offer? Whoever could pay but doesn't want to. What do banks call him?
 > 4 C: "s. 29A, may NOT bid: could pay, but did not = ?" · H: 5 s
 
 N020 · A wilful defaulter. Then, whoever's had an account that's been a bad loan for a long time, and hasn't cleared it. For how long at least?
 > 4 C: "WILFUL DEFAULTER · owner of an NPA for ≥ ? before the start" · H: 5 s
 
-N021 · One year. Then those who are insolvent themselves, directors who've been barred. And people who were in prison for something serious. And the suit's brother-in-law? Can he bid for him?
+N021 · One year. Then those who are insolvent themselves, directors who've been barred. And people who were in prison for something serious. And the owner's brother-in-law? Can he bid for him?
 > 4 C: "1 YEAR · undischarged insolvent · disqualified director · conviction · bidder's BROTHER-IN-LAW as a front → ?" · H: 6 s
 
-N022 · No. Connected persons are barred too. And every bidder has to put a statement on oath into the envelope, that nothing of this fits him.
+N022 · No. Connected persons are barred too. And every bidder has to put a statement on oath into the envelope, that none of these bars apply to him.
 > 4 C: "✗ CONNECTED PERSONS · every bidder: AFFIDAVIT under s. 29A"
 
 N023 · But there's an exception for the small ones. If a small firm's for sale, often nobody comes, only its own owner. So the one with the bad loan of one year may bid there. And if he's a wilful defaulter, may he bid for his small firm?
@@ -105,11 +105,8 @@ N026 · The costs of the process.
 N027 · Then it's about those who can't defend themselves. Shivappa has no vote at the first table. So the law looks after him. It works out two amounts. What would he get if the firm were sold off? And what would he get if the money of the plan were shared out in the order of the law? As a supplier, he gets at least one of them. The higher or the lower one?
 > 5 C: "OPERATIONAL CREDITOR gets at least the ? of: LIQUIDATION VALUE | share of the plan money by the legal order" · H: 7 s
 
-N028 · The higher one. And now a lender that voted against the plan. Since May twenty twenty-six, it's protected too, but less well. What does it get at least?
-> 5 C: "HIGHER · LENDER who did not vote for the plan: at least the ?" · H: 6 s
-
-N029 · The lower one. That's how you remember it. No vote, higher. Voted against it, lower.
-> 5 C: "LOWER, since 26 MAY 2026"
+N028 · The higher one. And now a lender that voted against the plan. Since May twenty twenty-six, it's protected too, but only with the lower of its two amounts. That's how you remember it. No vote, higher. Voted against it, lower.
+> 5 C: "HIGHER · LENDER who did not vote for the plan: at least the LOWER, since 26 MAY 2026"
 
 N030 · Two amounts for a supplier, thirty lakh and forty-five lakh. Two amounts for a lender who voted against it, five crore and four crore. What does each of them get at least?
 > 5 C: "Supplier 30 / 45 lakh → ? · dissenting lender 5 / 4 crore → ?" · H: 10 s
@@ -132,19 +129,19 @@ N034 · No. Only if he's a lender himself.
 N035 · Now it goes to the tribunal. Since May twenty twenty-six, a clock hangs there too. In how many days must it say yes or no?
 > 6 C: "NCLT decides on the plan within ? days" · H: 5 s
 
-N036 · Thirty. Or it writes down why it takes longer. And if two really large firms come together, somebody else has to agree. The competition authority. When must its yes be there?
+N036 · Thirty. Or it writes down why it takes longer. And if two really large firms come together, somebody else has to agree. The competition authority. When must its approval come?
 > 6 C: "30 DAYS · large merger: COMPETITION COMMISSION approval BEFORE ?" · H: 7 s
 
 N037 · Before the plan goes to the tribunal. In old books, it was even before the vote of the committee. All the other permits can come later, usually within one year.
 > 6 C: "BEFORE the plan is submitted to the NCLT · other approvals: 1 YEAR"
 
-N038 · The tribunal's said yes. For whom does the plan count now? For the firm, for the workers, for the lenders. Does it count for the tax office too?
+N038 · The tribunal's said yes. Who's bound by the plan now? The firm, the workers, the lenders. Is the tax office bound by it too?
 > 6 C: "APPROVED PLAN binds the TAX OFFICE too?" · H: 5 s
 
 N039 · Yes. For the Government, the State, the town, and for the guarantors. The new owner starts with a clean sheet. Old claims are gone.
 > 6 C: "✓ binds all · old claims EXTINGUISHED"
 
-N040 · And the old owner who guaranteed for the loan? Is his sheet clean as well?
+N040 · And the old owner who guaranteed the loan? Is his sheet clean as well?
 > 6 C: "OLD OWNER as GUARANTOR → free?" · H: 5 s
 
 N041 · No. The clean sheet's for the firm, not for him. And if he broke the law, only the firm goes free, under new people. He doesn't.

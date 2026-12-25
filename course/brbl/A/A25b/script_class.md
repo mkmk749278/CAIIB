@@ -1,6 +1,6 @@
-# A25b · "Ten Rupees of Every Hundred: Lending to a Finance Company, and Together With It" · CLASS EDITION (r1, with cue sheet)
+# A25b · "Ten Rupees of Every Hundred: Lending to a Finance Company, and Together With It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 6 and 7)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A6.10, A6.11 — Bank finance to NBFCs; co-lending between banks and NBFCs; priority sector targets (needed for it).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); Simha Finance and its owner Narasimha; see `story_A.md`. Case: Makalidurga Bank, Doddaballapur (Hamida, Prasanna).
@@ -50,7 +50,7 @@ N011 · And how much to one single company? At most twenty per cent of our Tier 
 N012 · But Narasimha lends against gold. There it is much less. Seven and a half per cent of our capital funds. If the price of gold falls, everything he has falls with it.
 > 2 C: "GOLD LOAN NBFC (gold loans ≥ 50% of its financial assets): ≤ 7.5% of CAPITAL FUNDS"
 
-N013 · Up to twelve and a half it may go, if the extra five go on into roads and power.
+N013 · It may go up to twelve and a half per cent, if the extra five per cent goes into infrastructure like roads and power.
 > 2 C: "12.5%, if the extra 5% is on-lent to INFRASTRUCTURE"
 
 N014 · Our capital funds are eight hundred crore. So he can get sixty at most. Narasimha puts down his cup. Sixty, he says, is not much.
@@ -77,7 +77,7 @@ N019 · New rules hold since the first of January twenty twenty-six. For all kin
 N020 · Who may join? Commercial banks, the big development institutions, and finance companies, housing companies too. Who may not? Small finance banks, local area banks, and the rural banks.
 > 3 C: "✓ COMMERCIAL BANKS, AIFIs, NBFCs (with HFCs) · ✗ SFB, LAB, RRB"
 
-N021 · And now five numbers. The first is the one from last time. Each of the two keeps at least ten per cent of each loan in its own books. Each one. So nobody can hand out bad loans and push them over to the other.
+N021 · And now five numbers. The first you know from the start, ten rupees of every hundred. Each of the two keeps at least ten per cent of each loan in its own books. Each one. So nobody can hand out bad loans and push them over to the other.
 > 3 C: "1. EACH lender keeps at least 10% of EACH loan"
 
 N022 · The second. After the money is paid out, both must have their part in the books within fifteen days. If not, the whole loan stays with the one who gave it.
@@ -92,7 +92,7 @@ N024 · Third, the interest. We want nine per cent, he wants fifteen. What does 
 N025 · We give eighty of a hundred, he gives twenty. Eighty per cent of nine is seven point two. Twenty per cent of fifteen is three. Together ten point two.
 > 3 B: "80% × 9 = 7.20 · 20% × 15 = 3.00 · blend = 10.20%"
 
-N026 · And this rate, with all costs, stands in the key facts statement that the farmer gets.
+N026 · And this rate, with all costs, appears in the key facts statement that the farmer gets.
 > 3 C: "Shown to the borrower in the KEY FACTS STATEMENT, with the APR"
 
 N027 · Now you, and take your time. The bank gives seventy per cent of the loan, at ten per cent. The finance company gives thirty, at sixteen. What does the customer pay?
@@ -131,7 +131,7 @@ N036 · Eight fields count. Farms, small firms, and exports. Education, and hous
 N037 · A bank like ours must lend forty per cent there. Of what? Of its adjusted net bank credit, roughly all its loans of last year, or of the exposures off the balance sheet, whichever is higher.
 > 4 C: "DOMESTIC BANK: 40% of ANBC (adjusted net bank credit) or CEOBE, whichever is HIGHER"
 
-N038 · And inside the forty there are smaller targets. Farming, eighteen. The small and marginal farmers, ten. The micro firms, seven and a half. And the weaker sections, twelve.
+N038 · And inside the forty there are smaller targets. Farming, eighteen, and ten of these for small and marginal farmers. The micro firms, seven and a half. And the weaker sections, twelve.
 > 4 C: "AGRICULTURE 18% (small, marginal farmers 10% · non-corporate farmers 14%) · MICRO enterprises 7.5% · WEAKER SECTIONS 12%"
 
 N039 · For rural banks it is much more, seventy-five. And there the weaker sections get fifteen.
@@ -146,7 +146,7 @@ N041 · Our loans count as five thousand crore. How much must go to the priority
 N042 · Two thousand crore. And nine hundred to farming.
 > 4 B: "40% × 5,000 = ₹2,000 crore · 18% × 5,000 = ₹900 crore"
 
-N043 · And careful, the eighteen are counted from the whole, not from the forty.
+N043 · And careful, the eighteen per cent is counted from the whole, not from the forty.
 > 4 C: "✗ 18% of ₹2,000 crore"
 
 
@@ -176,13 +176,13 @@ N050 · Question three. How high may the guarantee be?
 N051 · Five per cent, so five crore, not ten.
 > 5 C: "5% × ₹100 crore = ₹5 crore"
 
-N052 · Question four. A loan was paid out on the second of May, and on the twentieth of May the bank still hasn't booked its part.
+N052 · Question four. A loan was paid out on the second of May, and on the twentieth of May the bank still hasn't booked its part. What happens now?
 > 5 C: "4. Paid out 2 May · bank's share not booked on 20 May → ?" · H: 9 s
 
 N053 · More than fifteen days. The whole loan stays with Prasanna.
 > 5 C: "> 15 days → stays with the originating lender"
 
-N054 · Question five. Prasanna also asks for a loan for his own company, and he offers shares as security.
+N054 · Question five. Prasanna also asks for a loan for his own company, and he offers shares as security. May Hamida accept them?
 > 5 C: "5. Loan to the NBFC, security: shares?" · H: 5 s
 
 N055 · No. Shares and debentures are not accepted.

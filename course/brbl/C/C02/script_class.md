@@ -1,6 +1,6 @@
-# C02 · "The Tenth Day" · CLASS EDITION (r1, with cue sheet)
+# C02 · "The Tenth Day" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C1.4, C1.5, C1.6 — Procedure for redress; award and appeal; suspension of the Scheme.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". Reserve Bank – Integrated Ombudsman Scheme, 2026 (from 1 July 2026); 2021 figures as old ones only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); see `story_C.md` and `C_status.md`.
@@ -66,7 +66,7 @@ N015 · Stopped. A quarrel between employer and employee. The same goes for a su
 N016 · Fourth letter. My case about this very payment is already before a court. But maybe you're quicker. Does it go through?
 > 3 C: "Letter 4: SAME CASE already before a COURT → ?" · H: 6 s
 
-N017 · Stopped. One can't stand in two queues. A tribunal or an arbitrator counts just the same.
+N017 · Stopped. You can't stand in two queues at the same time. A tribunal or an arbitrator counts just the same.
 > 3 C: "✗ pending before court, tribunal, arbitrator"
 
 N018 · Fifth letter. Somebody's stolen money from my account, and I've also been to the police. What about this one?
@@ -141,13 +141,13 @@ N037 · Thirty again. So the award isn't binding on the bank until the customer'
 
 ## One step up
 
-N038 · And if one isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In the old days it was a Deputy Governor. What was the answer again for today?
+N038 · And if either side isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In the old days it was a Deputy Governor. What was the answer again for today?
 > 7 C: "APPELLATE AUTHORITY: Governor / Deputy Governor / EXECUTIVE DIRECTOR?" · H: 5 s
 
 N039 · The Executive Director, in charge of consumer education and protection.
 > 7 C: "EXECUTIVE DIRECTOR in charge, Consumer Education and Protection Department"
 
-N040 · How many days for it? Once more thirty. And if one had a good reason for being late, how many can he add?
+N040 · How many days do you have to appeal? Once more, thirty. And if there's a good reason for being late, how many extra days can the Executive Director add?
 > 7 C: "Appeal within 30 days + up to ? more" · H: 5 s
 
 N041 · Another thirty.

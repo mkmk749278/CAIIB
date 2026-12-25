@@ -12,7 +12,7 @@
 
 ## Show me your licence
 
-N001 · He has it with him, in a plastic sleeve. A sheet with the stamp of the Reserve Bank. Savitri holds it against the light like a banknote. Mister Damle isn't offended. I'd do the same, he says.
+N001 · He has it with him, in a plastic sleeve. The certificate of his A-R-C, a sheet with the stamp of the Reserve Bank. Savitri holds it against the light like a banknote. Mister Damle isn't offended. I'd do the same, he says.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · How much money does it take to get such a sheet? This one number was asked more than twenty times, and in the books there are four wrong ones. After that, what the RBI checks, what he must ask for beforehand, and where he goes if somebody takes the sheet away from him.
@@ -21,34 +21,34 @@ N002 · How much money does it take to get such a sheet? This one number was ask
 
 ## The number
 
-N003 · What counts isn't the turnover, and not the loans. It's what belongs to the owners themselves, the net owned fund. In the Act itself there's still two crore. That's from another time. Then it was a hundred, then two hundred. And since the end of March twenty twenty-six?
-> 2 C: "ARC: NET OWNED FUND ≥ ₹ ? crore ( old: 2 · 100 · 200 )" · H: 6 s
+N003 · What counts isn't the turnover, and not the loans. It's what belongs to the owners themselves, the net owned fund. In the Act itself there's still two crore. That's from another time. Since the end of March twenty twenty-six, it's three hundred crore. A hundred and two hundred were steps on the way there.
+> 2 C: "ARC: NET OWNED FUND ≥ ₹300 CRORE since 31 March 2026 ( old: 2 · 100 · 200 )"
 
-N004 · Three hundred crore. All the time, not only on the first day.
+N003a · Mister Damle had three hundred and ten on the first day. After a bad year, he has two hundred and ninety. Is that all right?
+> 2 C: "Start 310 · today 290 → ?" · H: 6 s
+
+N004 · No. Three hundred all the time, not only on the first day.
 > 2 C: "₹300 CRORE, on an ongoing basis"
 
-N005 · And if such a company doesn't only buy loans, but wants to take over a whole sick firm in an insolvency? Then it needs much more. How much?
-> 2 C: "To be a RESOLUTION APPLICANT in insolvency: ≥ ₹ ? crore" · H: 6 s
+N005 · And if such a company doesn't only buy loans, but wants to take over a whole sick firm in an insolvency? Then it needs much more, a thousand crore. You'll meet insolvency again in a few classes.
+> 2 C: "To be a RESOLUTION APPLICANT in insolvency: ≥ ₹1,000 CRORE"
 
-N006 · A thousand crore. You'll meet this word again in a few classes.
-> 2 C: "₹1,000 CRORE"
+N007 · The papers like to put another question beside it. How much paid-up capital must a normal company have at the start? In old books it's one lakh for a private one, and five lakh for a public one. In twenty fifteen this was dropped altogether. Two friends start a private company with ten thousand rupees. May they?
+> 2 C: "Minimum paid-up capital ( old: PRIVATE ₹1 lakh, PUBLIC ₹5 lakh ): dropped 29 May 2015 · start with ₹10,000 → ?" · H: 6 s
 
-N007 · Beside it there's often another question. How much paid-up capital does a normal private company need, or a public one? In old books it says one lakh, and five lakh. And today?
-> 2 C: "Minimum paid-up capital: PRIVATE, PUBLIC company ( old: ₹1 lakh, ₹5 lakh ) → today ?" · H: 6 s
-
-N008 · Nothing at all. This was dropped in twenty fifteen.
-> 2 C: "NIL, since 29 May 2015"
+N008 · Yes. There's no minimum any more. But an A-R-C is something else.
+> 2 C: "✓ NIL"
 
 
 ## His own skin
 
-N009 · A second number protects the company from its own risks. Of what it's carrying, it must have a part in capital. How many per cent?
-> 3 C: "ARC: CAPITAL ADEQUACY ≥ ? %" · H: 5 s
+N009 · A second number protects the company from its own risks. For all the risky things that it's carrying, it must have fifteen per cent in capital. A bank needs nine. Why would the RBI ask more of Mister Damle?
+> 3 C: "ARC: CAPITAL ADEQUACY ≥ 15% of risk-weighted assets · bank 9% → why more?" · H: 7 s
 
-N010 · Fifteen. And a third one is for people like us. If he sells receipts to others for our mill, he should also hold some himself. Then he'll take trouble. This is called skin in the game.
-> 3 C: "15% · SKIN IN THE GAME: the ARC must hold part of the security receipts itself"
+N010 · Because he only has bad loans in his basket. And a third number is for people like us. If he sells receipts to others for our mill, he must also hold some himself. Then he'll take trouble to get the money back. This is called skin in the game.
+> 3 C: "SKIN IN THE GAME: the ARC must hold part of the security receipts itself"
 
-N011 · How much? One works out two numbers, and takes the higher one. Fifteen per cent of the receipts which the selling bank takes. Or two and a half per cent of all receipts. Suppose, two hundred crore of receipts, and thirty of these go to the bank. First number?
+N011 · How much? You work out two numbers, and take the higher one. Fifteen per cent of the receipts which the selling bank takes. Or two and a half per cent of all receipts. Suppose, two hundred crore of receipts, and thirty of these go to the bank. First number?
 > 3 C: "HIGHER of: 15% × 30 = ? · 2.5% × 200 = ?" · H: 12 s
 
 N012 · Four and a half crore. And the second?
@@ -60,26 +60,29 @@ N013 · Five crore. So how much must he hold, at least?
 N014 · Five crore. The higher one.
 > 3 B: "₹5 crore"
 
-N015 · Now you alone. A hundred crore of receipts, sixty of them with the bank. How much must he hold?
+N015 · Now you try one on your own. A hundred crore of receipts, sixty of them with the bank. How much must he hold?
 > 3 C: "15% × 60 = ? · 2.5% × 100 = ? → hold ?" · H: 14 s
 
 N016 · Nine crore against two and a half. So nine.
 > 3 B: "9.00 > 2.50 → ₹9 crore"
 
-N017 · And how long may he take, to get the money out of the loans? Five years, that's the rule. His board can make it longer. Up to?
-> 3 C: "Realise within 5 YEARS · board may extend to ?" · H: 5 s
+N017 · And how long may he take, to get the money out of the loans? Five years, that's the rule. His board can make it longer, up to eight. The mill's loan was bought in twenty twenty-four. What's the last year, if the board agrees?
+> 3 C: "Realise within 5 YEARS · board may extend to 8 · bought 2024 → last year ?" · H: 6 s
 
-N018 · Eight.
-> 3 C: "8 YEARS"
+N018 · Twenty thirty-two.
+> 3 C: "2032"
 
 
 ## Who gets the sheet?
 
-N019 · The money alone isn't enough. He sends his application to the Reserve Bank, and it looks at everything. Have there been losses? For how many years back?
-> 4 C: "s. 3: no LOSSES in the last ? financial years" · H: 5 s
+N019 · The money alone isn't enough. He sends his application to the Reserve Bank, and it looks at everything. Has the company made losses in the last three years? Do the directors know something about this work? Were any of them convicted?
+> 4 C: "s. 3: no LOSSES in the last 3 financial years · experienced directors · no conviction"
 
-N020 · Three. Do the directors know something about this work? Were any of them convicted? Are the sponsors fit and proper? And does he have a way to really collect the loans?
-> 4 C: "3 YEARS · experienced directors · no conviction · fit and proper sponsors · a way to realise the assets"
+N020 · Are the sponsors fit and proper? And does he have a way to really collect the loans? A company made a loss four years ago, and profits since then. Does that loss stop it?
+> 4 C: "fit and proper sponsors · a way to realise the assets · loss 4 years ago → ?" · H: 6 s
+
+N020a · No. Only the last three years count.
+> 4 C: "✓ 3 YEARS"
 
 N021 · And suppose the RBI says no. May it do it without having listened to him?
 > 4 C: "RBI rejects without a hearing?" · H: 5 s
@@ -90,10 +93,10 @@ N022 · No. It must hear him first.
 
 ## Ask before, not after
 
-N023 · Now he has the sheet, and hangs it on the wall. Does he have to ask before he moves his desk? No. But there are three things where he has to ask first. If his registered office moves to another place. If the company gets another name. And the third?
-> 5 C: "PRIOR APPROVAL of the RBI: 1 REGISTERED OFFICE · 2 NAME · 3 ?" · H: 7 s
+N023 · Now he has the sheet, and hangs it on the wall. But there are three things where he has to ask the RBI first. If his registered office moves to another place. If the company gets another name. And if there's a big change in the management. A new managing director. A new logo on the door. For which of the two must he ask?
+> 5 C: "PRIOR APPROVAL of the RBI: 1 REGISTERED OFFICE · 2 NAME · 3 SUBSTANTIAL CHANGE IN MANAGEMENT → new MD? new logo?" · H: 8 s
 
-N024 · If there's a big change in the management. That includes a new director, a new managing director, a new chief.
+N024 · For the managing director. A new director or a new chief counts as well.
 > 5 C: "3 SUBSTANTIAL CHANGE IN MANAGEMENT, incl. any DIRECTOR, MD, CEO"
 
 N025 · Suppose he appoints a new chief on Monday, and writes to the RBI on Friday. Is that right?
@@ -222,7 +225,7 @@ N062 · The Central Government.
 
 ## Put the sheet back
 
-N063 · Put the sheet back into its sleeve, and say what it stands for. The numbers, the questions before, and the way out. Can you say all three?
+N063 · Put the sheet back into its sleeve, and say what it stands for. The numbers, the three things he must ask for beforehand, and the way out. Can you say all three?
 > 9 C: "NUMBERS · ASK FIRST · IF CANCELLED → ?" · H: 20 s
 
 N064 · Three hundred crore, and a thousand for insolvency. Fifteen per cent capital. The higher of fifteen and two and a half in receipts. Ask first about management, office and name. And if it's cancelled, thirty days to the Central Government.

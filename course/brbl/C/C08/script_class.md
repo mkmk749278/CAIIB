@@ -12,7 +12,7 @@
 
 ## Two sugars, no milk
 
-N001 · Two sugars, no milk, please, says the thin man. Mister Damle has come from Mumbai with the night train. He's from Sagarika Asset Reconstruction. He puts his tablet on the table, very gently, as if it was asleep. You have a rice mill, I hear.
+N001 · Two sugars, no milk, please, says the thin man. Mister Damle has come from Mumbai by the night train. He's from Sagarika Asset Reconstruction. He puts his tablet on the table, very gently, as if it was asleep. You have a rice mill, I hear.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Can one buy a loan, asks Imran, like a scooter? One can. And even without asking the one who owes it. Today you'll learn the names of everyone who takes part. In the exam they were asked more than twenty times, one name after another. Who's the seller, who's the buyer, and what does the bank get for it?
@@ -30,7 +30,7 @@ N004 · The originator. The loan originated with it. And Shivappa is the obligor
 N005 · The question about the originator came seven times. Once a wrong section stood there, a clause that was deleted long ago. The right one's section two, one, r. Now careful. Is obligor just another word for borrower?
 > 2 C: "ORIGINATOR: s. 2(1)(r) · OBLIGOR = only the borrower?" · H: 6 s
 
-N006 · No, it's wider. The borrower is inside. But so is a customer who owes for goods, even if his duty only comes later, or only under some condition.
+N006 · No, it's wider. The borrower is in it too. But so is a customer who owes for goods, even if his duty only comes later, or only under some condition.
 > 2 C: "OBLIGOR: wider · existing, future, conditional duties"
 
 
@@ -63,11 +63,8 @@ N013 · SEBI, the one with Securities and Exchange Board in its name. The RBI is
 
 ## Who stands behind him?
 
-N014 · Such a company belongs to somebody. The large owners are called sponsors, and this was asked nine times. From how many per cent of the equity is one a sponsor? Ten, twenty-six or fifty-one?
-> 5 C: "SPONSOR = holds at least ? % of the paid-up EQUITY" · H: 6 s
-
-N015 · Ten. And the RBI looks at each one of them, whether he's fit and proper.
-> 5 C: "≥ 10% · must be FIT AND PROPER"
+N014 · Such a company belongs to somebody. The large owners are called sponsors, and this was asked nine times. Whoever holds ten per cent of the equity or more is one. And the RBI looks at each of them, whether he's fit and proper.
+> 5 C: "SPONSOR = holds ≥ 10% of the paid-up EQUITY · must be FIT AND PROPER"
 
 N016 · Let's do it once. The company has three hundred twenty crore of equity. Besides that, eighty crore of preference shares. A family owns thirty crore of the equity, and twenty of the preference shares. How much equity would it need to be a sponsor?
 > 5 C: "Equity ₹320 crore × 10% = ? crore" · H: 8 s
@@ -84,22 +81,22 @@ N018 · No. The preference shares don't count.
 N019 · How do you pay for it all, asks Savitri. Not from my own pocket, says Mister Damle, and turns the tablet round. On it there's a chain with four links. First he buys the loans. To buy them with money from others is called securitisation.
 > 6 C: "1 SECURITISATION = an ARC acquires loans, funded by investors"
 
-N020 · For that he writes an invitation, who'd like to join in? That's the scheme. Each scheme has its own books, so that nothing's mixed up. And to whom does he send the invitation? To everybody in the street?
+N020 · For that he makes a plan, and invites people to join in. That's the scheme, the second link. Each scheme has its own books, so that nothing's mixed up. And whom does he invite? Everybody in the street?
 > 6 C: "2 SCHEME, own accounts · 3 invites: ANYBODY / QUALIFIED BUYERS?" · H: 6 s
 
-N021 · Only to qualified buyers. Banks, insurance companies, mutual funds, foreign funds, other A-R-Cs. And a very rich man from Bengaluru, with fifty crore of his own?
+N021 · No, only qualified buyers. That's the third link. Banks, insurance companies, mutual funds, foreign funds, other A-R-Cs. And a very rich man from Bengaluru, with fifty crore of his own?
 > 6 C: "QUALIFIED BUYERS: banks, insurers, mutual funds, ARCs, foreign funds … · a rich INDIVIDUAL?" · H: 6 s
 
 N022 · No. An individual isn't one, however rich he is. That's how it was asked, who does not belong.
 > 6 C: "✗ individuals are not in the list ( RBI may allow other investors )"
 
-N023 · Until twenty sixteen this was called qualified institutional buyer. Now the word institutional has fallen out, because the list has grown. And who may put more names on it, further companies? The Board. Who was that again?
+N023 · Until twenty sixteen this was called qualified institutional buyer. Now the word institutional has been dropped, because the list has grown. And the Board may add more companies to it. Who was the Board again?
 > 6 C: "More companies as qualified buyers: named by the BOARD = ?" · H: 5 s
 
-N024 · SEBI. Now the fourth link. What does the investor get in his hand for his money?
-> 6 C: "SEBI · 4 the investor gets a ?" · H: 6 s
+N024 · SEBI. And the fourth link is what the investor gets in his hand for his money. A security receipt. It says on it, a part of this basket belongs to you. So does he own a certain loan, say the one of the mill?
+> 6 C: "SEBI · 4 SECURITY RECEIPT → owns one certain loan?" · H: 6 s
 
-N025 · A security receipt. It says on it, a part of this basket belongs to you. Not a certain loan, but an undivided share of everything.
+N025 · No. Not a certain loan, but an undivided share of everything in the basket.
 > 6 C: "SECURITY RECEIPT = UNDIVIDED INTEREST in the financial assets"
 
 N026 · The bank often gets such paper too, instead of money. So it sells its loan, and then holds a receipt for it. How good this receipt is, that depends on how much Mister Damle gets out of the mill.

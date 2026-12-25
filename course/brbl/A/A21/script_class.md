@@ -1,6 +1,6 @@
-# A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (r2, with cue sheet)
+# A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: A5.3, A5.4, A5.5 — Nationalised banks; how the Banking Regulation Act applies to them; disinvestment of the Government's shares.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the cousin's letter); see `story_A.md`. Case: Gersoppa National Bank, Honnavar (illustrative public sector bank; Indumati, Ravindra).
@@ -86,25 +86,25 @@ N021 · Much is as at the State Bank. So only three things, the auditors, the di
 N022 · Then dividends that nobody collects. For these there are three clocks, one after the other. First, thirty days to collect it.
 > 4 C: "Declared → 30 DAYS to pay or claim"
 
-N023 · Then within seven days it goes to the unpaid dividend account. And after seven years to the investors' fund, and now shares and bond money go there too.
+N023 · Then within seven days it goes to the unpaid dividend account. And after seven years to the Investor Education and Protection Fund, and now shares and bond money go there too.
 > 4 C: "30 days to claim + 7 days → UNPAID DIVIDEND ACCOUNT → 7 years → IEPF (also shares, bond interest and redemption)"
 
-N024 · And if the Board fails, the Government can supersede it, on the advice of the RBI. First for six months, and altogether for twelve at most. The administrator mustn't be a Government officer.
+N024 · And if the Board fails, the Government can supersede it, on the advice of the RBI. First for six months, and altogether for twelve at most. The administrator cannot be a Government officer.
 > 4 C: "SUPERSESSION: 6 months, max 12 · Administrator ✗ Central or State Government officer"
 
 N025 · And for income tax? The rural bank was a cooperative there, you remember. A nationalised bank counts as an Indian company.
 > 4 C: "INCOME TAX: nationalised bank = deemed INDIAN COMPANY · RRB = deemed co-operative society"
 
-N026 · And once more the pair. Here it isn't called rules, but a scheme. The Central Government makes the scheme. The Board makes the regulations.
+N026 · And once more, the pair of powers. Here it isn't called rules, but a scheme.
 > 4 C: "SCHEME: CENTRAL GOVERNMENT (s. 9) · REGULATIONS: BOARD (s. 19) · both laid before Parliament, 30 days"
 
 
 ## Does our red book hold for them?
 
-N027 · Now Anasuya's old question. Must they obey the Banking Regulation Act as we do? Partly. There is one section which lists what holds for them. Section fifty-one.
+N027 · Now Anasuya's old question. Must they obey the Banking Regulation Act as we do? Partly. There is one section that lists what applies to them. Section fifty-one.
 > 5 C: "s. 51, BR ACT: which sections apply to SBI, nationalised banks and RRBs"
 
-N028 · Think of it like this. Whatever protects the depositor, holds for all. Inspection, directions of the RBI, loans to directors, nomination, the form of the balance sheet. They have all that too.
+N028 · Think of it like this. Whatever protects the depositor applies to all. Inspection, directions of the RBI, loans to directors, nomination, the form of the balance sheet. They have all that too.
 > 5 C: "✓ applies: ss. 20, 21 (loans) · 29 (accounts) · 35, 35A (inspection, directions) · 35AA, 35AB · nomination"
 
 N029 · And whatever is already in their own law doesn't. The licence, because they were made by an Act. The minimum capital, and the voting limit of the Banking Regulation Act.
@@ -131,7 +131,7 @@ N034 · With a rural bank the fifty-one is held by two together, the Centre and 
 N035 · There's a second wall for buyers from abroad. All foreigners together may hold at most twenty per cent of a nationalised bank. In a private bank it can be seventy-four.
 > 6 C: "FOREIGN holding in a public sector bank: max 20% (private bank: 74%)"
 
-N036 · How does the bank get new money, then? It can sell new shares to the public. But first it must ask two. It consults the RBI, and the Central Government must sanction it.
+N036 · How does the bank get new money, then? It can sell new shares to the public. But first it must go to two authorities. It consults the RBI, and the Central Government must sanction it.
 > 6 C: "New capital (public issue, rights, private placement): CONSULT RBI + PREVIOUS SANCTION of Central Government"
 
 N037 · Then there are more shares, and the Government's part becomes smaller, though it hasn't sold one. Let us calculate. The bank has shares of one thousand crore, and the Government holds sixty per cent. That is six hundred.
@@ -143,13 +143,13 @@ N038 · It issues new shares for one hundred and fifty crore, and the Government
 N039 · And with two hundred crore? Six hundred of twelve hundred is fifty per cent. That is too little.
 > 6 B: "600 ÷ 1,200 = 50% · below 51% ✗"
 
-N040 · So how far may it go? Six hundred must be fifty-one per cent. Six hundred divided by fifty-one, times a hundred, is about one thousand one hundred and seventy-six. So a hundred and seventy-six crore of new shares, and not more.
+N040 · So how far may it go? Six hundred must be fifty-one per cent. Six hundred divided by fifty-one, times a hundred, is about one thousand one hundred and seventy-six, the new total. So a hundred and seventy-six crore of new shares, and not more.
 > 6 B: "600 ÷ 0.51 = 1,176.47 → new shares up to about ₹176 crore"
 
 N041 · And if it wants to make its capital smaller? Then three times as many votes must be for it as against it. And below twenty-five per cent of the old capital it may never fall.
 > 6 C: "REDUCE capital: votes FOR at least 3 TIMES votes against · never below 25% of the capital of 1995"
 
-N042 · The Government holds seven hundred crore of eight hundred in equity. How low may its share go? And how much of this bank may foreigners hold at the most?
+N042 · The Government holds seven hundred crore of eight hundred in equity. Below which percentage may its share not go? And how much of this bank may foreigners hold at the most?
 > 6 C: "Government's minimum: ? · foreigners' maximum: ?" · H: 6 s
 
 N043 · Fifty-one per cent. And twenty.
@@ -224,7 +224,7 @@ N063 · Four. For income tax, a nationalised bank is what?
 N064 · An Indian company.
 > 8 C: "Deemed Indian company"
 
-N065 · Five. Which section says what of the Banking Regulation Act holds for them?
+N065 · Five. Which section says what parts of the Banking Regulation Act apply to them?
 > 8 C: "Q5. BR Act applies through section?" · H: 5 s
 
 N066 · Section fifty-one.

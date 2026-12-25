@@ -1,6 +1,6 @@
-# B02b · "Five Crore and No Answer: Closer Checks" · CLASS EDITION (r1, with cue sheet)
+# B02b · "Five Crore and No Answer: Closer Checks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 8)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B1.5, B1.6 — PMLA: enhanced due diligence; the Maintenance of Records Rules, 2005; information sharing.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Kaup Lighthouse Bank, Kaup (Savita, Naveen).
@@ -14,7 +14,7 @@
 N001 · The young man has brought sweets for the staff. He praises the new counter. And then he lays the cheque down, five crore rupees, and asks whether it might be done by noon.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · From what is the money, asks Nikhil? He has learnt that now. The young man goes on smiling, but only with his mouth.
+N002 · Where is the money from, asks Nikhil? He has learnt that now. The young man goes on smiling, but only with his mouth.
 > 1 S: a box of sweets, a cheque for five crore
 
 N003 · What do you do? Take it, send him away, call the police, close the account? This case came five times, always a little differently. Today you learn the answer that is right each time.
@@ -32,13 +32,13 @@ N005 · There are four kinds. Cash, paid in or taken out, above a certain sum. F
 N006 · Imports or money sent abroad, if the value is high. And whatever else the Government names.
 > 2 C: "(c) HIGH-VALUE import or remittance · (d) any other class PRESCRIBED"
 
-N007 · The exam always hides the same mouse in it. A low-value remittance. That isn't one. Only high ones are.
+N007 · The exam always hides the same wrong word in it. A low-value remittance. That isn't one. Only high ones are.
 > 2 C: "✗ LOW-value import or remittance"
 
-N008 · Cash above the sum, foreign currency above the sum, low-value import. Which isn't a specified transaction?
+N008 · Somebody pays in cash above the sum. Somebody changes dollars above the sum. Somebody sends nine thousand rupees to his sister in Nepal. Which of the three isn't a specified transaction?
 > 2 C: "NOT a specified transaction?" · H: 5 s
 
-N009 · The low-value import.
+N009 · The nine thousand. The value is low.
 > 2 C: "LOW-VALUE import"
 
 N010 · And don't mix up two words. Specified means, the size or the kind stands in the law. Suspicious means, something about it smells strange, be it ever so small.
@@ -71,7 +71,7 @@ N017 · And something separate, which is easily mixed up. How often must a bank 
 
 ## What do I say to him?
 
-N018 · So back to the smile. He won't say where the five crore come from. If it's a specified transaction, it isn't carried out. That's clear.
+N018 · So back to the smile. He won't say where the five crore comes from. If it's a specified transaction, it isn't carried out. That's clear.
 > 4 C: "Specified + no explanation → DO NOT carry out"
 
 N019 · But another customer comes with a cheque for five thousand. Asked about it, he gets angry, and shouts, then close my account. What now?
@@ -116,11 +116,11 @@ N030 · The customer has seven days to explain. Then the bank has seven days to 
 N031 · If the police were told, one waits for thirty days. If no order has come by then, and the bank is satisfied, the hold falls on the thirty-first day.
 > 5 C: "Reported to POLICE: no direction in 30 days + bank satisfied → hold removed on the 31st DAY"
 
-N032 · Seven, seven, thirty. For whom is the first seven?
-> 5 C: "7 · 7 · 30 → the first 7 is for whom?" · H: 5 s
+N032 · Seven, seven, thirty. The bank itself has been told everything on day four. Who has to move now?
+> 5 C: "7 ( customer explains ) · 7 ( bank decides ) · 30 ( police ) → explained on day 4: whose turn?" · H: 5 s
 
-N033 · For the customer.
-> 5 C: "CUSTOMER: to explain"
+N033 · The bank. It has its own seven days to decide.
+> 5 C: "the BANK: 7 days to decide"
 
 
 ## The small book beside the Act
@@ -131,10 +131,10 @@ N034 · Yusuf lays a second book beside the first. The Act says that you must. T
 N035 · In force since the same day as the Act, the first of July two thousand and five. And who made them? The Central Government, in consultation with the RBI. Not the RBI alone.
 > 6 C: "In force 1 July 2005 · framed by the CENTRAL GOVERNMENT in consultation with the RBI"
 
-N036 · If a bank belongs to a group, the whole group needs one programme, and may share what it has noticed. But again so that no customer gets wind of it.
+N036 · If a bank belongs to a group, the whole group needs one programme against money laundering, and may share what it has noticed. But again so that no customer gets wind of it.
 > 6 C: "GROUP-WIDE anti-money-laundering programme · information sharing · no tipping off"
 
-N037 · And if the director has ordered the bank to report on its improvement, this report is due every month, on the tenth of the next.
+N037 · And if the Director of F-I-U has ordered the bank to report on its improvement, this report is due every month, on the tenth of the next.
 > 6 C: "Compliance report ordered under s. 13: monthly, by the 10TH of the next month"
 
 N038 · Rules must be laid before Parliament, for thirty days.
@@ -197,7 +197,7 @@ N054 · Five years from the date of the transaction.
 
 ## Six sweets
 
-N055 · Nobody has touched the box. Six are in it.
+N055 · Nobody has touched the box of sweets. Six pieces are in it.
 > 9 S: a box with six sweets
 
 N056 · One. Which section demands the enhanced check?

@@ -1,0 +1,150 @@
+<title>B07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/B/B07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The goat + I promise. You there, pay. + Too early, too late + Two small words + Three days more + Three people with the same cheque + The bank pays, or it doesn't + Case: Moodbidri Pillars Bank + Six papers from the shirt + Four, five, six. Eight, nine, ten. (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "I promise to pay Lobo five hundred rupees and one goat. Signed, with a date and even a stamp. Nikhil looks from the paper to Lobo. Did you get the goat? Neither the money nor the goat, says Lobo. So is it a promissory note, or not? No. A goat isn't money. Section four wants only money, and a certain sum. So today it's about three papers and what each one needs. Then dates and days. And then the three people at the counter whom the exam loves most in this Act. Holder, holder in due course, holder for value. A promissory note says, I promise. It is in writing, without an if, and signed. Two people are enough. The maker, who promises, and the payee, who gets. Your hundred rupee note also says, I promise to pay. But the Act takes bank notes out expressly. A bill of exchange, under section five, says, you there, pay. So it isn't a promise, but an order. And therefore three people. The drawer gives the order. The drawee has to pay. And the payee gets the money. Would you please be so kind as to pay? Is that a bill? No. A request isn't an order. And the cheque is a special bill. The drawee is always a bank, and it is always payable at once, on demand. Section six. Even without paper. A cheque written on a computer with an electronic signature is one. And so is a truncated cheque, the picture of a paper cheque that stayed behind. Who may take the paper out of the journey and send only the picture? The clearing house, or the bank that pays or the one that collects. I pay when my daughter marries. I pay when my old father dies. Which of the two is without an if? The sad one. Death is certain, only the day isn't. A wedding may never come. Jacinta comes with four cheques from her buyers. Look at them with Nikhil. The first has no date at all. He gives it back. Without a date, he can't know if it is still valid. The second is for next Friday. Post-dated. May he pay it today, since the money is there? No. Till Friday, the one who wrote it can still stop it. Then the bank would have paid from its own pocket. The third is four months old. A cheque lives for three months from its date. And so do drafts and pay orders. Afterwards it's stale. Whoever wrote it can wake it up again, with a new date and his full signature. Only once? No, as often as he likes. And if somebody wants a demand draft and lays sixty thousand in cash down for it? From fifty thousand on, that's not possible with cash. Only from the account, or against a cheque. On the fourth stands, pay Jacinta or bearer. And with a pen, somebody has struck out, or bearer. Now it is an order cheque. May only the drawer do that? No. The holder may as well. It only becomes safer by it. But the other way round? From order to bearer it becomes more dangerous. So only the drawer may do that, with his full signature. Safer with both. With less safety, only the drawer. And if both words stand there, order and bearer, and neither is struck out? Then it is a bearer cheque. A note or a bill often says, in three months. When exactly does one have to pay then? The law gives three more days on top. Days of grace. But only for papers with a time. A cheque has none. And anything on demand, at sight, or on presentment, neither. Watch out for a pair of words. At sight means at once. After sight means, some time after it was shown. That one gets the three days. Months are counted from date to date, not as thirty days. A bill of the twelfth of August, three months. When is it due? Twelfth of November, plus three. The fifteenth of November. If there's no such day in the month, take the last one. Twenty-ninth of January, one month. That's the twenty-eighth of February, and with grace the third of March. If it says days, you don't count the first day. A bill of the fifth of March, thirty days. Fourth of April. Plus three, the seventh. And if a holiday falls on it? Most say, the next day. No. The business day before. A bill of the twenty-ninth of June, three months. With the three days, it lands on the second of October. When is it paid? So you pay on the first of October. And if a note is paid in instalments, each instalment has its own three days. And now the heart. Jacinta has a good cheque for forty thousand. Let's send it on three journeys. First journey. She gives it to her daughter for her birthday. The daughter may have it and may collect the money, in her own name. She is the holder, under section eight. A thief has it in his hand too. Is he the holder? No. Having it in the hand isn't enough. He has no right to it. Second journey. She buys ice for it from the ice factory. The factory gave something for it, got it before it was due, and knew nothing bad about it. It is a holder in due course, under section nine. Four things must come together. Something was given for it, consideration. He really has possession of it, as the bearer, or by a signature as payee or indorsee. Before the day on which it was due, before maturity. And without a reason for suspicion, in good faith. What does he get for it? A clean title. Even if somebody before him got the cheque by fraud, he keeps his right. So the daughter with her birthday cheque. Holder, or holder in due course? Only a holder. She gave nothing for it. Third journey. The bank collects the cheque, and lets her draw on it before the money has come. Then it has given something of its own. A holder for value. Now it isn't only a messenger any more. It has a right of its own on the cheque. You'll need that in the class about collecting. And if the ice factory, which has the clean title, gives the cheque to its accountant as a gift? He gets the good title along with it. As under an umbrella. This is the shelter rule. Whoever takes a paper only after its due date gets no more than the one before him had. With one exception, an accommodation bill written only as a favour. Now say the four things again. Consideration. Possession, or payee, or indorsee. Before maturity. Good faith. And when has a bank made a payment in due course? Section ten. As the paper looks, in good faith, without negligence, and to the one who holds it. If nobody pays, the holder must tell all those from whom he wants something. This is the notice of dishonour. Only for bills? For all three. Note, bill, and cheque. And if nothing about interest stands in it, the law gives eighteen per cent a year. Five marks from the town of the thousand pillars. Wilson has a bill of exchange from the tenth of May, payable four months after date. He bought it honestly in June from a trader. It comes out that the trader had got it by a trick. Question one. On which day is it due? On the thirteenth of September. Question two. What is Wilson? A holder in due course. Question three. Can they refuse to pay him because of the trick? No. His title is clean. Question four. Wilson gives the bill to his sister as a present. How good is her right? As good as his. The shelter rule. Question five. It isn't paid. No interest rate stands in it. How much may be asked for? Eighteen per cent. Lobo's shirt has many pockets. Out of it come six more papers. One. Which section defines the cheque? Six. Two. How many parties does a promissory note have? Two. Three. Days of grace on a cheque? None. Four. Who may make a bearer cheque out of an order cheque? Only the drawer. Five. Due on a holiday. When does one pay? On the business day before. Six. How long is a cheque valid? Three months. Suppose the light goes out, and the screen is black. The numbers of the sections make it easy. Four, five, six. And eight, nine, ten. What is what? Note, bill, cheque. Holder, holder in due course, payment in due course. Write a promissory note for a hundred rupees to your best friend, and check each word of section four. Lobo wants to know if he will ever see the goat. Not by section four, says Leelavathi. But perhaps by asking kindly. Nikhil is meanwhile holding one of Jacinta's cheques against the window. Forty thousand. In the light, one can see that a nought looks newer than the others."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

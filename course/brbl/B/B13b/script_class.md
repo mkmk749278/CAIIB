@@ -47,7 +47,7 @@ N010 · And the Government may also give these powers to others. To people from 
 N011 · Papers that they find count as evidence, even if a stamp is missing. And the signature on them is taken as real, until somebody proves the opposite.
 > 2 C: "Seized DOCUMENTS: presumed genuine, REBUTTABLE · admissible even if UNSTAMPED"
 
-N012 · Nikhil has found a paper without a stamp in the drawer of a customer who is under investigation. Is it worthless?
+N012 · The officer shows Nikhil a paper without a stamp found in the drawer of a customer who is under investigation. Is it worthless?
 > 2 C: "Unstamped document → worthless as evidence?" · H: 5 s
 
 N013 · No. It counts.
@@ -68,13 +68,13 @@ N016 · The house on the hill, for example.
 N017 · But this isn't done by an assistant director. At least a joint director.
 > 3 C: "s. 37A: Authorised Officer = not below JOINT DIRECTOR"
 
-N018 · Investigate, assistant. And seize for something abroad?
-> 3 C: "Investigate: ASSISTANT DIRECTOR · seize under s. 37A: ?" · H: 5 s
+N018 · Two officers come to Puttur. An assistant director and a joint director. The assistant director wants to seize something here because of the house abroad. May he?
+> 3 C: "Assistant Director wants to SEIZE under s. 37A → ?" · H: 6 s
 
-N019 · Joint director.
-> 3 C: "JOINT DIRECTOR"
+N019 · No. He may investigate. To seize, it takes the joint director.
+> 3 C: "✗ only JOINT DIRECTOR or above"
 
-N020 · Then a clock begins to run. Within thirty days he must put his order before somebody else. The Competent Authority. This one is at least a joint secretary to the Government.
+N020 · Then a clock begins to run. Within thirty days he must put his order before somebody else. The Competent Authority. This confirming authority is at least a joint secretary to the Government.
 > 3 C: "Within 30 DAYS → COMPETENT AUTHORITY: not below JOINT SECRETARY to the Government of India"
 
 N021 · And this one has one hundred eighty days to say yes or no.
@@ -92,25 +92,25 @@ N024 · And if a court stops everything meanwhile? This time doesn't count. And 
 N025 · Is there a way back for the owner? Yes, two. He may appeal to the tribunal.
 > 3 C: "APPEAL → APPELLATE TRIBUNAL (45 days), ✗ not the Special Director"
 
-N026 · Or he lays everything open, and brings the money home. Then the seizure may be lifted, at any time.
+N026 · Or he discloses everything and brings the money back to India. Then the seizure may be lifted, at any time.
 > 3 C: "DISCLOSE the foreign asset and BRING IT BACK → seizure may be SET ASIDE"
 
 
 ## Here prison begins
 
-N027 · Now the exception. Whoever holds something hidden abroad which is worth a crore or more doesn't only get a bill.
+N027 · Now the exception. Whoever holds hidden assets abroad worth a crore or more doesn't just pay a penalty.
 > 4 C: "Threshold: ₹1 CRORE (notified 2015)"
 
 N028 · He pays up to three times. His property here is confiscated. And he may go to prison, up to five years. With a fine on top.
 > 4 C: "s. 13(1A), (1C): up to 3 TIMES · CONFISCATION of equal value in India · up to 5 YEARS + fine"
 
-N029 · So how much can the bill for the house in Dubai be?
+N029 · So how much can the maximum penalty for the house in Dubai be?
 > 4 C: "₹1.8 crore → maximum penalty?" · H: 7 s
 
 N030 · Five crore forty lakh.
 > 4 B: "3 × 1.8 = ₹5.4 crore"
 
-N031 · Compare this with the prison from the last class. There somebody hadn't paid his bill. Three years at most. Here somebody has hidden something.
+N031 · Compare this with the prison from the last class. There somebody hadn't paid his penalty. Three years at most. Here somebody has hidden something.
 > 4 C: "s. 14: unpaid penalty, CIVIL prison, up to 3 years || s. 13(1C): hidden asset, CRIMINAL, up to 5 years"
 
 N032 · Can the owner of the house go and say, I admit it, let's compound it?
@@ -191,7 +191,7 @@ N053 · One. Investigates breaches. At least?
 N054 · Assistant director.
 > 7 C: "ASSISTANT DIRECTOR"
 
-N055 · Two. Seizes for a thing abroad?
+N055 · Two. Seizes Indian property for an asset held abroad?
 > 7 C: "Q2. Seizure under s. 37A?" · H: 5 s
 
 N056 · Joint director.

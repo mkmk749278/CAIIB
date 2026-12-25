@@ -14,7 +14,7 @@
 N001 · We bring the customers, you bring the money. Anasuya reads the letter from Simha Finance twice, and then she gives it to Mubina. Would you lend with them? Not before I have looked under their bonnet, says Mubina.
 > 1 C: "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026"
 
-N002 · So today we check a finance company, as if we wanted to marry it. Is it strong enough? Does it put too much on one card? Is it honest about bad loans? Who runs it? And how does it speak to its customers?
+N002 · So today we check a finance company, as if we wanted to marry it. Is it strong enough? Does it lend too much to one borrower? Is it honest about bad loans? Who runs it? And how does it speak to its customers?
 > 1 C: "NBFC check: 1. capital · 2. large exposures · 3. bad loans · 4. governance · 5. fair practice"
 
 N003 · And you still know the floors from last time, base, middle, upper, and the empty top. Almost each rule today asks first, on which floor do you live?
@@ -74,7 +74,7 @@ N018 · Of Tier one, not of the owned fund. The old rule counted differently, wi
 N019 · Tier one is four hundred crore. For one, one hundred crore. For a group, one hundred and sixty.
 > 3 B: "25% × ₹400 crore = ₹100 crore · 40% × ₹400 crore = ₹160 crore"
 
-N020 · An infrastructure company may do a bit more, because a road is simply large. Thirty for one, and fifty for a group.
+N020 · On the middle floor, an infrastructure company may lend thirty per cent to one, and fifty to a group.
 > 3 C: "MIDDLE, infrastructure finance company: 30% · 50%"
 
 N021 · On the upper floor it is stricter. Twenty for one, and with the Board's approval up to twenty-five. For a group twenty-five.
@@ -98,13 +98,13 @@ N026 · And for the stock market and for commercial buildings, every company on 
 
 ## When is a loan bad?
 
-N027 · At our bank a loan is bad if nothing has been paid for more than ninety days. The finance companies had more time, one hundred and eighty. It was unfair, and it is over.
+N027 · Now, bad loans. At our bank, a loan is bad if nothing has been paid for more than ninety days. The finance companies had more time, one hundred and eighty. It was unfair, and it is over.
 > 4 C: "NPA: overdue MORE THAN 90 DAYS: all NBFCs"
 
 N028 · The small ones on the ground floor got three steps. One hundred and fifty days, by March twenty twenty-four. One hundred and twenty, by March twenty twenty-five.
 > 4 C: "BASE LAYER steps: > 150 days (31 Mar 2024) · > 120 days (31 Mar 2025)"
 
-N029 · And ninety, by the thirty-first of March twenty twenty-six. This last date came six times in old papers. Today it is over, and ninety days hold for all.
+N029 · And ninety, by the thirty-first of March twenty twenty-six. This last date came six times in old papers. Today it is over, and ninety days holds for all.
 > 4 C: "> 90 days by 31 MARCH 2026 → today: in force for ALL"
 
 N030 · And for the good loans too, they must put something aside. Ground floor a quarter per cent. Middle floor, zero point four.
@@ -140,7 +140,7 @@ N038 · From the middle floor on there must be three committees. One for the aud
 N039 · And if the boss got a bonus, and later the profit turns out to be false, he must give it back. This is a clawback.
 > 5 C: "PAY POLICY with MALUS (cut unpaid bonus) and CLAWBACK (take back paid bonus)"
 
-N040 · An independent director may sit in the Boards of three such companies at the most. And who belongs to the top managers may have no office in another one, except in a subsidiary.
+N040 · An independent director may sit in the Boards of three such companies at the most. And a top manager cannot hold office in another finance company, except in a subsidiary.
 > 5 C: "INDEPENDENT DIRECTOR: max 3 NBFCs (middle + upper) · KEY MANAGER: no office in another one (except subsidiary)"
 
 N041 · Must the RBI approve an independent director first? No. That's a trap.
@@ -161,7 +161,7 @@ N045 · And something is already printed, but not yet in force. From April twent
 N046 · And those who collect deposits without being allowed to? There section forty-five K helps the RBI. It can order, it can ask for lists, and it can stop deposits.
 > 5 C: "s. 45K, RBI Act: RBI may direct and stop DEPOSITS of any non-bank · s. 45J: advertisements · s. 45NA: no unauthorised collecting"
 
-N047 · Who is the contact for the RBI in such a company?
+N047 · In a middle or upper floor finance company, who is the contact for the RBI?
 > 5 C: "Contact point with the regulator?" · H: 5 s
 
 N048 · The chief compliance officer.
@@ -173,13 +173,13 @@ N048 · The chief compliance officer.
 N049 · Now Girija listens closely, because her aunt has a gold chain at Simha. This is about the fair practices code.
 > 6 C: "FAIR PRACTICES CODE"
 
-N050 · When you apply, you get a receipt. And in it stands by when they'll decide.
+N050 · When you apply, you get a receipt. And it states by when they'll decide.
 > 6 C: "Loan application: ACKNOWLEDGEMENT + time for the decision"
 
 N051 · And the papers must be in a language that you understand. In Puttur, Kannada or Tulu, and not an English page with fine print.
 > 6 C: "Papers in the VERNACULAR or a language the borrower understands"
 
-N052 · If you pay late, there may be a charge. But a fixed one. They may no longer raise the interest rate as a punishment. And on the charge itself, no interest may grow.
+N052 · If you pay late, there may be a charge. But a fixed one. They may no longer raise the interest rate as a punishment. And on the charge itself they may not take any interest.
 > 6 C: "PENAL CHARGES, not penal interest (since 1 April 2024) · NO capitalisation · shown in the KEY FACTS STATEMENT"
 
 N053 · And when may they call you, if you are behind? Not before eight in the morning, and not after seven in the evening. For micro loans it is narrower, from nine to six.
@@ -212,22 +212,28 @@ N060 · One lakh eighty thousand.
 N061 · Five marks from Kunigal, where the horses are bred. Rukmini leads Hutridurga Finance. Assets two thousand crore, no deposits, Tier one capital two hundred and twenty crore. Risk-weighted assets, sixteen hundred crore. Tier two, forty crore.
 > 7 C: "Case · Hutridurga Finance, Kunigal · Rukmini · assets ₹2,000 cr, no deposits · Tier 1 ₹220 cr · Tier 2 ₹40 cr · risk-weighted assets ₹1,600 cr"
 
-N062 · Question one. On which floor, and is the capital enough?
-> 7 C: "1. Layer? · (220 + 40) ÷ 1,600 = ? · enough?" · H: 16 s
+N062 · Question one. On which floor does she stand?
+> 7 C: "1. Layer?" · H: 6 s
 
-N063 · The middle floor. Sixteen and a quarter per cent, and Tier one nearly fourteen. It is enough.
+N063 · The middle floor, with two thousand crore.
+> 7 C: "MIDDLE LAYER · assets ≥ ₹1,000 crore"
+
+N063a · And is the capital enough? She needs fifteen per cent in all, and ten of it Tier one. She has two hundred and twenty, and forty more. Divide by sixteen hundred.
+> 7 C: "( 220 + 40 ) ÷ 1,600 = ? ( ≥ 15% ) · 220 ÷ 1,600 = ? ( ≥ 10% )" · H: 20 s
+
+N063b · Sixteen and a quarter per cent, and Tier one nearly fourteen. It is enough.
 > 7 B: "260 ÷ 1,600 = 16.25% ≥ 15% ✓ · 220 ÷ 1,600 = 13.75% ≥ 10% ✓"
 
-N064 · Question two. The stud farm of Javed wants sixty crore. May it get them?
+N064 · Question two. The stud farm of Javed wants sixty crore. Can he get that?
 > 7 C: "2. One borrower: ₹60 crore? (Tier 1 = ₹220 crore)" · H: 12 s
 
-N065 · No. Twenty-five per cent are fifty-five crore.
+N065 · No. Twenty-five per cent is fifty-five crore.
 > 7 B: "25% × ₹220 crore = ₹55 crore < 60 ✗"
 
 N066 · Question three. His whole group already has seventy crore. How much more can the group get?
 > 7 C: "3. Group: limit 40% · already ₹70 crore → more?" · H: 14 s
 
-N067 · Forty per cent are eighty-eight. So eighteen crore more.
+N067 · Forty per cent is eighty-eight crore. So eighteen crore more.
 > 7 B: "40% × 220 = 88 · 88 − 70 = ₹18 crore"
 
 N068 · Question four. One customer is ninety-five days late. Is the loan bad?

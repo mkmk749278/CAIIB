@@ -30,18 +30,14 @@ N004 · Narasimham. And two years after him, the Act came. So which year is it?
 N005 · Nineteen ninety-three. It counts from the twenty-fifth of June of that year, although it was signed only in August.
 > 2 C: "Act 51 of 1993 · in force from 25 JUNE 1993"
 
-N006 · And its name? When it was born, it was called Recovery of Debts Due to Banks and Financial Institutions. In twenty sixteen, another law gave it a shorter one. Recovery of Debts, and?
-> 2 C: "Old: RDDBFI ACT · today: RECOVERY OF DEBTS AND ? ACT, 1993" · H: 6 s
+N006 · And its name? When it was born, it was called Recovery of Debts Due to Banks and Financial Institutions. Then in twenty sixteen came the insolvency code, and gave it a shorter one. Recovery of Debts and Bankruptcy Act. A question mentions the Recovery of Debts and Bankruptcy Act, nineteen ninety-three. Is the year a printing mistake?
+> 2 C: "Old: RDDBFI ACT · today: RECOVERY OF DEBTS AND BANKRUPTCY ACT, 1993 → is the year wrong?" · H: 6 s
 
-N007 · Bankruptcy. The insolvency code renamed it. The year behind the name stayed.
+N007 · No. The name is new, the year behind it stayed.
 > 2 C: "RECOVERY OF DEBTS AND BANKRUPTCY ACT, 1993 ( RDB ACT ) · renamed by the Insolvency Code, 2016"
 
-N008 · In the beginning it nearly went wrong. The Delhi High Court struck it down. The borrower couldn't even hold up his own claim against the bank. Parliament repaired it in two thousand. And what did the Supreme Court say in the end, valid or not?
-> 2 C: "DELHI HIGH COURT 1995: struck down · amended 2000 · SUPREME COURT 2002 = ?" · H: 5 s
-
-N009 · Valid. It's stood since then.
-> 2 C: "VALID"
-
+N008 · In the beginning it nearly went wrong. In nineteen ninety-five the Delhi High Court struck it down. One reason was that the borrower couldn't even raise his own claim against the bank. Parliament repaired that in two thousand. And in two thousand two, the Supreme Court said, it's valid.
+> 2 C: "DELHI HIGH COURT 1995: struck down · amended 2000 · SUPREME COURT 2002: VALID"
 
 ## The number
 
@@ -81,16 +77,16 @@ N020 · No. This limit is only for the bank that wants its money.
 
 ## Who has a key?
 
-N021 · Not everybody may go there. The nationalised banks, the private ones, State Bank, the Regional Rural Banks, all of them can. And a co-operative bank? That depends on something. On what?
-> 4 C: "CO-OPERATIVE BANK → DRT: depends on ?" · H: 6 s
+N021 · Not everybody may go there. The nationalised banks, the private ones, State Bank, the Regional Rural Banks, all of them can. A co-operative bank only if it works in more than one State. That's been so since twenty thirteen. The Town Co-operative Bank here has three branches, all in Raichur. May it?
+> 4 C: "✓ banks, SBI, RRBs · MULTI-STATE co-operative bank ✓ since 2013 · three branches, all in Raichur → ?" · H: 6 s
 
-N022 · On whether it works in several States. Only the multi-State one may go to the tribunal. That's been so since twenty thirteen.
-> 4 C: "MULTI-STATE co-operative bank ✓ · other co-operative banks ✗"
+N022 · No. It isn't a multi-State one.
+> 4 C: "✗ single-State co-operative banks"
 
-N023 · The manager of the Town Co-operative Bank only works in Raichur. So he can't come along, and he has to go his own way, under the co-operative law.
+N023 · The manager of the Town Co-operative Bank is sorry about it. He can't come along, and has to go his own way, under the co-operative law.
 > 4 S: a man with a thin file on a bench
 
-N024 · And apart from banks, the financial institutions. You've met two of them. The one who buys loans. And the one who looks after the holders of bonds. What are they called?
+N024 · And apart from banks, the financial institutions. You've met two of them. The one who buys loans. And the one who looks after debenture holders. What are they called?
 > 4 C: "FINANCIAL INSTITUTION: public institutions + ? + ?" · H: 8 s
 
 N025 · The asset reconstruction company, and the debenture trustee.
@@ -105,11 +101,11 @@ N026 · What may one ask for there? Every debt from banking business. Does it ne
 N027 · No. That's a big difference from the glue. The tribunal takes debts without security too.
 > 5 C: "✗ SECURED or UNSECURED"
 
-N028 · And with bonds that aren't paid, the trustee has to send a notice first. It isn't sixty days here. How many is it?
-> 5 C: "DEBT SECURITIES, listed: unpaid ? days after the trustee's notice" · H: 5 s
+N028 · And with listed bonds that aren't paid, the trustee has to send a notice first, and wait. Here it isn't sixty days as with the glue, but ninety. You've met this ninety before. With which word?
+> 5 C: "DEBT SECURITIES, listed: unpaid 90 DAYS after the trustee's notice · same 90 as in ?" · H: 6 s
 
-N029 · Ninety.
-> 5 C: "90 DAYS"
+N029 · Default. The second door to it.
+> 5 C: "DEFAULT, door 2"
 
 N030 · Two things must be true on the day when the bank files. The debt must still exist. And it must still be something the law allows one to recover. So what mustn't have happened to it?
 > 5 C: "On the filing date: still existing · not ?" · H: 6 s
@@ -126,7 +122,7 @@ N032 · And what can be taken for it? More than you'd think. Houses, machines, m
 N033 · The tribunal wears two hats. The first one you know now, the bank's debts. The second one it got in twenty sixteen. If a person can't pay any more, not a company but a human being, or a partnership firm. Who decides about their insolvency?
 > 6 C: "Insolvency of INDIVIDUALS, PARTNERSHIP FIRMS → ?" · H: 6 s
 
-N034 · The Debts Recovery Tribunal. For companies it's another one, the National Company Law Tribunal. So that such people don't have to travel far, the tribunal comes to them, to every district headquarters.
+N034 · The Debts Recovery Tribunal. For companies it's another one, the National Company Law Tribunal. So that such people don't have to travel far, the tribunal can come to them, and sit in the district headquarters.
 > 6 C: "DRT · companies: NCLT · CIRCUIT SITTINGS at district headquarters"
 
 N035 · And above it sits the appellate tribunal, the D-R-A-T. How do you get there? With an appeal against an order of the first one.
@@ -138,10 +134,10 @@ N036 · And the civil courts? If the thing belongs to the tribunal, they're out.
 N037 · The Supreme Court, and the High Courts.
 > 6 C: "SUPREME COURT · HIGH COURTS ( Art. 226, 227 )"
 
-N038 · One word more, because it was asked. The Act speaks of the appointed day. Is that the twenty-fifth of June, or the day on which this one tribunal was opened?
+N038 · One word more, because it was asked. The Act speaks of the appointed day. That isn't one date for the whole country. It's the day on which this one tribunal was set up. Two tribunals, one opened in nineteen ninety-four, one in two thousand seven. Do they have the same appointed day?
 > 6 C: "APPOINTED DAY = 25 JUNE 1993 / the day this tribunal was set up?" · H: 6 s
 
-N039 · The day when this tribunal was set up. So every tribunal has its own.
+N039 · No. Each one has its own.
 > 6 C: "the day this DRT or DRAT was ESTABLISHED"
 
 

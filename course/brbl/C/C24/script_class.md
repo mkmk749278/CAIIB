@@ -39,7 +39,7 @@ N007 · And who counts as a bank here? The Reserve Bank, the State Bank, compani
 N008 · At the post office. It's in there too, and the money order office as well.
 > 2 C: "POST OFFICE SAVINGS BANK · MONEY ORDER OFFICE"
 
-N009 · Other houses that deal with money can be added. In the old Act the State did that. Who does it today?
+N009 · Other financial institutions can be added. In the old Act the State did that. Who does it today?
 > 2 C: "Other financial entities added by: old Act the STATE Government · today the ? Government" · H: 5 s
 
 N010 · The Central Government.
@@ -57,10 +57,10 @@ N012 · That too. And if the police are investigating, even before there's a cas
 N013 · Yes. All three were asked.
 > 3 C: "✓ court, inquiry, arbitration, police investigation"
 
-N014 · And one more old question that comes again and again. In the Act of eighteen ninety-one it says, the Judge. Any judge? No. A judge of which court was meant?
-> 3 C: "1891 Act: 'JUDGE' = Judge of a ? COURT" · H: 5 s
+N014 · And one more old question that comes again and again. In the Act of eighteen ninety-one it says, the Judge. And there it means only a judge of a High Court. In the new Act it only says, the Court. So if a question names the old Act, does the judge at our town court count?
+> 3 C: "1891 Act: 'JUDGE' = judge of a HIGH COURT · 2026 Act: 'the COURT' · old Act, town judge → ?" · H: 6 s
 
-N015 · Of a High Court. In the new Act it only says, the Court.
+N015 · By the old Act, no.
 > 3 C: "HIGH COURT · 2026 Act: only 'the COURT'"
 
 
@@ -78,13 +78,13 @@ N018 · With the bank. Now who signs it? In the old Act it was the principal acc
 N019 · Another officer who's been authorised. By hand, or digitally. And with the date.
 > 4 C: "another AUTHORISED OFFICER · dated · by hand or digital"
 
-N020 · But Rukmini's thirty-eight thousand are in a computer. For this there's the Second Schedule. In the old days, the bank needed three certificates here, one after the other. How many today?
+N020 · But Rukmini's thirty-eight thousand is in a computer. For this there's the Second Schedule. In the old days, the bank needed three certificates here, one after the other. How many today?
 > 4 C: "ELECTRONIC entry: old Act 3 certificates · today, SECOND SCHEDULE: ?" · H: 5 s
 
 N021 · Only one.
 > 4 C: "1 certificate"
 
-N022 · In this one certificate it says, the machine was working properly. Only people who were allowed to touched it. Nobody changed anything. And one thing that nobody thought of in eighteen ninety-one. It's protected against what?
+N022 · In this one certificate it says, the machine was working properly. Only authorised people had access to it. Nobody changed anything. And one thing that nobody thought of in eighteen ninety-one. It's protected against what?
 > 4 C: "s. 7: regular use · working properly · authorised persons · no tampering · safe against ? risk" · H: 5 s
 
 N023 · Against cyber risk.
@@ -114,25 +114,25 @@ N028 · No. Something more is needed. A signed paper, a cheque, a witness. Remem
 N029 · The other bank has nothing to do with the quarrel. It isn't suing, and it isn't being sued. Then its officer should be able to work in peace. May the thread dealer's lawyer simply have him called as a witness?
 > 6 C: "Bank NOT a party → officer forced to come or bring the books?" · H: 6 s
 
-N030 · No. Only if the court orders it, for a special reason. In the new Act, for the first time, the three reasons are written down. The entry's doubtful. Or the book has gaps. Or?
-> 6 C: "Only by COURT ORDER for SPECIAL CAUSE: 1 entry doubtful · 2 record-keeping interrupted · 3 ?" · H: 6 s
+N030 · No. Only if the court orders it, for a special reason. In the new Act, for the first time, the three reasons are written down. The entry's doubtful. Or the book has gaps. Or the bank didn't obey an earlier order. The lawyer says, I'd simply like to look the man in the eye. Is that one of them?
+> 6 C: "only by COURT ORDER, special cause: 1 entry DOUBTFUL · 2 book has GAPS · 3 earlier order NOT OBEYED · 'to see him' → ?" · H: 6 s
 
-N031 · Or the bank didn't obey an earlier order.
-> 6 C: "3 bank did not obey an earlier order"
+N031 · No.
+> 6 C: "✗"
 
-N032 · And if the police are investigating, who can give such an order there? A constable? An inspector?
-> 6 C: "POLICE INVESTIGATION: order by an officer not below ?" · H: 6 s
+N032 · And if the police are investigating, somebody there can give such an order too. But not everybody. It takes at least a Superintendent of Police. An inspector stands at the counter, in a hurry, and wants to see the ledger. Is his word enough?
+> 6 C: "POLICE: order only from an officer not below SUPERINTENDENT · an inspector → ?" · H: 6 s
 
-N033 · Not below a Superintendent of Police.
-> 6 C: "SUPERINTENDENT OF POLICE"
+N033 · No. He needs his Superintendent.
+> 6 C: "✗ SUPERINTENDENT OF POLICE or above"
 
 
 ## Three clear days
 
-N034 · The judge orders that Rukmini may look at the entry. The bank has to get this order in time. This is the most frequent question of the class. How many clear days before?
-> 7 C: "Order to INSPECT served ≥ ? CLEAR DAYS before" · H: 5 s
+N034 · The judge orders that Rukmini may look at the entry. The bank has to get this order in time, three clear days before. This is the most frequent question of the class. Clear means, the day on which it comes doesn't count, and the day itself doesn't either.
+> 7 C: "INSPECTION ORDER served ≥ 3 CLEAR DAYS before · day of service ✗ · day of inspection ✗"
 
-N035 · Three. Clear means, the day on which it comes doesn't count, and the day itself doesn't either. And bank holidays?
+N035 · And bank holidays?
 > 7 C: "3 CLEAR DAYS · BANK HOLIDAYS counted?" · H: 5 s
 
 N036 · Aren't counted. Let's try it. The order comes on Thursday. On Saturday the bank's closed, and on Sunday too. What's the first day on which it has to show the book?
@@ -147,7 +147,7 @@ N038 · In these three days, the bank can also say something. We'll bring the bo
 N039 · And who pays for all this? The court decides. When does the bank have to pay itself?
 > 7 C: "COSTS: at the court's discretion · the BANK pays if ?" · H: 5 s
 
-N040 · If it's its own fault, or if it's dawdled. Such an order about costs can be collected like a judgment for money.
+N040 · If it's its own fault, or if it has let things lie. Such an order about costs can be collected like a judgment for money.
 > 7 C: "its own FAULT or DELAY · enforced like a MONEY DECREE"
 
 N041 · And whoever hands over a copy in good faith can't be sued. That's new too.
