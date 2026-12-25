@@ -66,13 +66,19 @@ B06,"Securities: kinds, land, goods, vehicles, insurance",B4.1 B4.2 B4.3 B4.4 B4
 B06b,"Documents of title, warehouse receipts, book debts, supply bills",B4.6 B4.10 B4.13
 B07,"Loans against life policies, term deposits and gold",B4.7 B4.11 B4.12
 B07b,"Loans against shares and bonds; IPO and ESOP finance",B4.8 B4.9
-B08,"Contracts, agency, bailment and documents",B5.1 B5.2 B5.3 B6.1 B6.2
-B09,"Pledge, hypothecation, lien, set-off",B5.4 B5.5
-B09b,Mortgage and registering the charge,B5.4 B5.5
-B10,NPA: when a loan falls sick; gross and net,B7.1 B7.2 B7.3 B7.4 B7.5 B7.6
-B11,"Provisions, write-off and NPA management",B7.7 B7.8 B7.9
-B12,"Early signs, restructuring, wilful defaulters",B7.10 B7.11 B7.12 B8.1 B8.2
-B12b,"DRT, SARFAESI, ARCs",B7.10 B7.11 B7.12 B8.1 B8.2
+B08,"Contracts, agency and bailment",B5.1 B5.2 B5.3
+B08b,"Loan papers: DPN, stamping, registration, limitation",B6.1 B6.2
+B09,Pledge and hypothecation,B5.4 B5.5
+B09b,"Lien, set-off, appropriation, assignment",B5.4 B5.5
+B09c,The six mortgages,B5.4 B5.5
+B09d,"Registering the charge: CERSAI, Registrar of Companies",B5.4 B5.5
+B10,When a loan becomes an NPA,B7.1 B7.2 B7.3 B7.4
+B10b,"Classes of NPA, income, gross and net NPA",B7.4 B7.5 B7.6
+B11,"Provisions: the rates and the sums",B7.7
+B11b,"Guaranteed loans, faster provisions, PCR, write-off",B7.7 B7.8 B7.9
+B12,"Early signs: SMA, CRILC, wilful defaulters, PCA",B7.9 B7.10
+B12b,"Restructuring, sale of bad loans, ARCs",B7.10 B7.11 B7.12
+B12c,DRT and the SARFAESI Act,B8.1 B8.2
 B13,"Insolvency Code, Lok Adalat, limitation",B8.3 B8.4 B8.5
 B14,Indemnity and the contract of guarantee,B9.1 B9.2 B9.3 B9.4 B9.5 B9.6 B10.1 B10.2 B10.3 B10.4
 B15,The surety: rights and discharge,B10.5 B10.6 B10.7 B10.8 B10.9 B10.10 B10.11 B10.12 B10.13 B10.14 B10.15 B10.16 B10.17 B10.18 B10.19 B10.20 B10.21 B12.1 B12.2

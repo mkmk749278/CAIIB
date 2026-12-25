@@ -108,7 +108,7 @@ N023 · And if he puts a bottle of acid into the box, and it eats the chain? Tha
 
 > 1 C: "NOT: SOLE fault or negligence of the customer"
 
-N024 · Can he buy an insurance for the chain here at the counter? No. We may not sell him one, because then we would have to know what is inside.
+N024 · Can he buy insurance for the chain here at the counter? No. We may not sell him one, because then we would have to know what is inside.
 
 > 1 C: "Bank must NOT offer insurance of locker contents"
 

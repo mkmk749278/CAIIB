@@ -36,7 +36,7 @@ N006 · How much of his earnings may go in? Half? In old books, yes. Today all o
 
 > 1 C: "Credit: up to 100 % of forex earnings"
 
-N007 · What counts as earned? The price of his lamps. An advance that the buyer sends before the lamps leave. Even goods that were paid for with other goods.
+N007 · What counts as earned? The price of his lamps. An advance that the buyer sends before the lamps leave. And what comes in from counter-trade, when a man swaps goods for goods with a buyer abroad, and dollars are paid on top.
 
 > 1 C: "Eligible: export proceeds · advance for exports · counter-trade receipts"
 
@@ -72,7 +72,7 @@ N015 · Five thousand dollars, by the thirtieth of April.
 
 > 1 C: "USD 5,000 by 30 April"
 
-N016 · A gambler with a dollar account, is that possible, asks Thimmaiah and smiles. The forbidden list is still forbidden. Not even his own dollars may go into a lottery.
+N016 · And what may he not pay from it? The forbidden list is still forbidden. Not even his own dollars may go into a lottery.
 
 > 1 C: "Schedule I items: barred even from EEFC"
 
@@ -142,7 +142,7 @@ N031 · There is one, the Diamond Dollar Account. Diamonds are bought in dollars
 
 > 1 C: "Diamond Dollar Account (DDA): for diamond exporters"
 
-N032 · Not every jeweller gets it. He must have been in the business for at least two years. And over the last three years his turnover must have been at least three crore rupees a year.
+N032 · Not every jeweller gets it. He must know the business, with a record of at least two years. And we look at his turnover of the last three years. On average it must be three crore rupees a year, or more.
 
 > 1 C: "Eligible: track record 2 years · average turnover Rs 3 CRORE a year over the last 3 licensing years"
 
@@ -180,7 +180,7 @@ N040 · No, no, and yes.
 
 ## An account on the other side
 
-N041 · Vasanth has one more thing. When I was a student in Rome, I had an account there, he says. Was that allowed? It was. For studies abroad, or for anything else under the L-R-S that you learned, a resident may open an account in a foreign bank.
+N041 · So much for dollar accounts in India. Vasanth asks about the other direction, an account abroad. When I was a student in Rome, I had an account there, he says. Was that allowed? It was. For studies abroad, or for anything else under the L-R-S that you learned, a resident may open an account in a foreign bank.
 
 > 1 C: "Resident may open an account ABROAD: studies · LRS purposes"
 
@@ -196,7 +196,7 @@ N044 · Iqbal will show his lamps at a fair in Milan. For two weeks he may keep 
 
 > 1 C: "Trade fair / exhibition abroad: repatriate within 1 MONTH of closing"
 
-N045 · And if he keeps his Swedish payments in a bank outside India? Then they must come home by the end of the next month. Only from GIFT City he has more time, three months.
+N045 · An exporter may also let his buyers pay into a bank account abroad. That money must come home by the end of the next month. If the account is in GIFT City, he has three months.
 
 > 1 C: "Exporter's account abroad: bring back by end of NEXT month · in IFSC: within 3 months"
 
@@ -294,7 +294,7 @@ N067 · Until the thirtieth of September. Second. For how long must somebody hav
 
 > 1 C: "30 September · Memory 2: RFC, stay abroad?" · H: 5 s
 
-N068 · At least one year without a break. Third. How large must the yearly turnover of a diamond firm be?
+N068 · At least one year without a break. Third. How large must the average yearly turnover of a diamond firm be?
 
 > 1 C: "1 year · Memory 3: DDA turnover?" · H: 5 s
 

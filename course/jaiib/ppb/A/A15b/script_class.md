@@ -1,6 +1,6 @@
 # A15b · "When a Cheque Bounces" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second half of A15 (dishonour, Section 138, money paid by mistake)
+- Status: **c2 LOCKED (25 Dec 2026)** · 9 of 9 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A12.9 (dishonour), A13.4 (Section 138), A13.5 (money paid by mistake).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Puttaraju (tiles and bathrooms), Ravindra (builder). Case: Chitravathi Commercial Bank, Chikkaballapura: Roshni, Somanna, Ayesha.
@@ -42,7 +42,7 @@ N007 · Is Ravindra a criminal now, asks Keerthana? Not yet. A cheque can bounce
 
 ## Section 138, day by day
 
-N008 · The law is the same old Act, but this part was put in much later, Section one hundred and thirty-eight. It makes a crime out of a broken promise to pay.
+N008 · The law is the same Negotiable Instruments Act, though this part was put in much later, Section one hundred and thirty-eight. It makes a crime out of a broken promise to pay.
 
 > 1 C: "NI Act s. 138: dishonour for insufficient funds = criminal OFFENCE"
 
@@ -146,7 +146,7 @@ N032 · And a harder one. We paid a cheque on which our customer's own signature
 
 > 1 C: "Forged DRAWER'S signature paid to an honest holder → recover?"
 
-N033 · Usually not. The shopkeeper could not know that hand. We should have.
+N033 · Usually not. The shopkeeper could not know that signature. We should have.
 
 > 1 C: "Bank is deemed to know its customer's signature → recovery generally barred"
 
@@ -154,7 +154,7 @@ N034 · So look at whose mistake it was, and at what the other one has done sinc
 
 > 1 C: "Whose mistake? · changed position?"
 
-N035 · Yes or no, two times. A clerk types one nought too many, and a pensioner gets fifty thousand instead of five. She has not touched it. And a bank pays a cheque with a false signature of its customer to an honest grocer. From whom does the bank get the money back?
+N035 · Yes or no, two times. A clerk types one zero too many, and a pensioner gets fifty thousand instead of five. She has not touched it. And a bank pays a cheque with a false signature of its customer to an honest grocer. From whom does the bank get the money back?
 
 > 1 C: "1. Rs 50,000 instead of 5,000, untouched · 2. drawer's signature forged, honest grocer → recover from?" · H: 9 s
 

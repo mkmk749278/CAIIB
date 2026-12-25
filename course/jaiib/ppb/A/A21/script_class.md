@@ -116,11 +116,11 @@ N025 · The thumb. Treat me fairly, also if I am poor, or old, or cannot read.
 
 > 1 C: "1. Right to FAIR TREATMENT"
 
-N026 · The next finger. Tell me honestly and openly what it costs.
+N026 · The next finger is transparency. Tell me honestly and openly what it costs.
 
 > 1 C: "2. Right to TRANSPARENCY, fair and honest dealing"
 
-N027 · The middle one. Sell me only what suits me. Nobody needs a share fund at eighty-four, only because the clerk has a target.
+N027 · The middle one is suitability. Sell me only what suits me. Nobody needs a share fund at eighty-four, only because the clerk has a target.
 
 > 1 C: "3. Right to SUITABILITY"
 
@@ -132,7 +132,7 @@ N029 · And the small finger. If you made a mistake, hear my complaint, and comp
 
 > 1 C: "5. Right to GRIEVANCE REDRESS and COMPENSATION"
 
-N030 · An agent sells an old lady an insurance for twenty years, and he has not told her about the fee. Which two fingers has he broken?
+N030 · An agent sells an old lady an insurance policy for twenty years, and he has not told her about the fee. Which two fingers has he broken?
 
 > 1 C: "20-year policy to a very old lady, fee hidden → which two rights?" · H: 8 s
 
@@ -170,7 +170,7 @@ N038 · How should she know all this? It hangs on the notice board, it is on the
 
 > 1 C: "Shown at the branch · on the website · on joining (welcome kit)"
 
-N039 · And what if the branch says no? Then it goes up. The one who took the decision may not judge about himself. At least one step higher somebody must look at it.
+N039 · And what if the branch says no? Then it goes up. The one who took the decision cannot judge his own decision. At least one step higher somebody must look at it.
 
 > 1 C: "Dispute heard at least at the NEXT HIGHER LEVEL"
 
@@ -194,7 +194,7 @@ N044 · The first two.
 
 > 1 C: "Fair treatment + clear escalation path"
 
-N045 · And you remember the tea round, where customers sit with us once a month. It writes a report too, every three months, to the Standing Committee.
+N045 · And you remember our tea round, where customers sit with us once a month. Its official name is the Branch Level Committee. It writes a report too, every three months, to the Standing Committee.
 
 > 1 C: "Branch Level Committee: monthly · with customers, also senior citizens · QUARTERLY report to the Standing Committee"
 

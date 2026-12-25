@@ -146,7 +146,7 @@ N032 · Not every bank may be one. If RBI had to put a bank under special watch,
 
 > 1 C: "Not: banks under PCA (Prompt Corrective Action) or moratorium"
 
-N033 · And the wage? For a tax paid with paper at our glass, forty rupees. If it came by computer, twelve. And for each pension that we pay out, eighty rupees.
+N033 · And the agency commission? For a tax paid with paper at our counter, forty rupees. If it came by computer, twelve. And for each pension that we pay out, eighty rupees.
 
 > 1 C: "Commission (1 Apr 2025): Rs 40 physical receipt · Rs 12 e-receipt · Rs 80 per pension payment"
 

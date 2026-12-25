@@ -56,11 +56,11 @@ N011 · Nine thousand rupees.
 
 > 1 C: "Rs 9,000"
 
-N012 · How much can one person borrow on shares and share funds in all? From all of this together, one crore rupees.
+N012 · How much can one person borrow on shares and equity mutual funds in all? Taken together, one crore rupees.
 
 > 1 C: "Per INDIVIDUAL: max Rs 1 CRORE (shares, equity funds, ETFs together)"
 
-N013 · If he wants the money to buy more shares on the market, then only twenty-five lakh of it.
+N013 · Inside this one crore there is a smaller limit. If he takes the loan to buy more shares on the market, he gets twenty-five lakh at the most.
 
 > 1 C: "To BUY shares in the market: max Rs 25 LAKH within that"
 
@@ -78,7 +78,7 @@ N016 · One crore. Sixty per cent would be one crore twenty, but the limit for o
 
 ## How do we hold a share?
 
-N017 · Shares are not paper any more. They are lines in a computer, at a depository. We call that demat form.
+N017 · Shares are not paper any more. They are lines in the computer of a depository, a central agency that keeps everybody's shares. We call that demat form.
 
 > 1 C: "DEMAT form: electronic, at a DEPOSITORY"
 
@@ -90,7 +90,7 @@ N019 · Some shares we may not take. First, our own. A bank that lends on its ow
 
 > 1 C: "NOT allowed: 1. the bank's OWN shares"
 
-N020 · Second, shares that are only partly paid. Third, shares that are locked in and cannot be sold for a time.
+N020 · Second, partly paid shares, where he still owes the company a part of the price. Third, shares that are locked in and cannot be sold for a time.
 
 > 1 C: "2. PARTLY PAID shares · 3. shares under LOCK-IN"
 
@@ -102,7 +102,7 @@ N022 · Only on the steel company.
 
 > 1 C: "Steel company"
 
-N023 · And the bank itself, may it hold as much as it likes of one company? No. There is an old Section for this, nineteen, sub-section two, of the Banking Regulation Act.
+N023 · How much of one company may the bank itself hold? The Banking Regulation Act has a limit, in Section nineteen, sub-section two.
 
 > 1 C: "BANKING REGULATION ACT, s. 19(2)"
 
@@ -128,11 +128,11 @@ N028 · Nisha also has bonds, or debentures, as many people say. A bond is a loa
 
 > 1 C: "DEBENTURES / BONDS: fixed interest, fixed date → steadier price"
 
-N029 · Therefore we may lend more. If the bond has the best mark, triple A, eighty-five per cent.
+N029 · Therefore we may lend more. If the bond has the best credit rating, triple A, eighty-five per cent.
 
 > 1 C: "LISTED BONDS rated AAA: max 85 %"
 
-N030 · With a lower mark, down to triple B, seventy-five.
+N030 · With a lower rating, down to triple B, seventy-five per cent.
 
 > 1 C: "Rated AA to BBB: max 75 %"
 
@@ -148,11 +148,11 @@ N033 · Eighty-five thousand on the first, and sixty thousand on the second.
 
 > 1 C: "85,000 · 60,000"
 
-N034 · And if the mark of a bond falls below triple B? Then she must bring another security or pay back, within thirty working days.
+N034 · And if the rating of a bond falls below triple B? Then she must bring another security or pay back, within thirty working days.
 
 > 1 C: "Rating falls below BBB (−) → replace or repay within 30 WORKING DAYS"
 
-N035 · For shares it was seven days, for bonds with a bad mark it is thirty. Bonds are slower in everything.
+N035 · For shares it was seven working days, for a bond with a bad rating it is thirty. Bonds are slower in everything.
 
 > 1 C: "Shares: 7 working days · bond downgrade: 30 working days"
 
@@ -186,11 +186,11 @@ N042 · In old papers it was ninety per cent and twenty lakh.
 
 > 1 C: "Old: 90 % or Rs 20 lakh"
 
-N043 · A finance company, an N-B-F-C, may go further with an I-P-O. There it is one crore for one borrower.
+N043 · That is for banks. A non-banking financial company, an N-B-F-C, may lend up to one crore to one borrower for an I-P-O.
 
 > 1 C: "NBFC for IPO: max Rs 1 CRORE per borrower"
 
-N044 · And you remember the line around the whole bank. Everything with shares together at most forty per cent of its capital, and what it buys itself, twenty.
+N044 · All this was about one borrower. There is also a limit for the bank as a whole. Its whole business with shares, loans and own shares together, may be forty per cent of its capital at the most. And the shares that it buys for itself, twenty per cent.
 
 > 1 C: "Whole bank: capital market exposure max 40 % · direct 20 % of eligible capital"
 
@@ -292,7 +292,7 @@ N067 · In seven working days.
 
 > 1 C: "7 working days"
 
-N068 · He sums it up himself, and he sounds much older than on Monday. On shares you get sixty, because they fall on a Friday. On bonds you get more, because they are lazy. If they fall, I have one week to pay the gap. And nobody gets more than one crore, not even the engineer.
+N068 · He sums it up himself, and he sounds much older than on Monday. On shares you get sixty, because they fall on a Friday. On bonds you get more, because they are lazy. If they fall, I have seven working days to pay the gap. And nobody gets more than one crore, not even the engineer.
 
 > 1 M: centre "B07b: shares and bonds" · "Listed shares: 60 %, watch daily, 7 working days · Rs 1 crore per person, Rs 25 lakh to buy shares" · "Pledge at the depository · never: own, partly paid, lock-in" · "s. 19(2): 30 % of company or of bank's capital + reserves, whichever less" · "Bonds: AAA 85, AA–BBB 75, convertible 60 · downgrade: 30 working days" · "IPO / ESOP: 75 %, Rs 25 lakh, own cash 25 % · NBFC IPO Rs 1 crore"
 
