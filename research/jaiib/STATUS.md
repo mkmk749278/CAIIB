@@ -45,6 +45,7 @@ Public pages of pw.live, bankersadda, adda247, oliveboard, careerpower, edutap, 
 Guidely's papers need a login: left out. All raw text is in Drive, never in git.
 Request files: `tasks/make.py`; pull with `tools/gemini/handoff.py pull JAIIB_<PAPER>_PAPERS r1`.
 **Shared pool (`tools/gemini/pool.py`):** write to the CAIIB session directly, `session_014NUgNhbYB7hf52woThm4NK`.
+**Drive sharing:** the owner said "No need" (25 Dec, about 2 PM IST) to turning off "editors can share" on the CAIIB folder. Leave it, do not ask again.
 **No stop point (owner, 25 Dec 2026, in the JAIIB session: "Remove the pause and carry on"). The pause of 25 Dec 12:30 PM IST is lifted.**
 
 ## Rules for the facts (2026-12-24)
