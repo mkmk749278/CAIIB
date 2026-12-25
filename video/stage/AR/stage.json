@@ -1,0 +1,8 @@
+{
+  "id": "AR",
+  "look": "room",
+  "audio": "BFM/AR/stage/master.wav",
+  "duration": 1713.933,
+  "entry": "ar_full.html",
+  "script": "course/bfm/A/AR/script_class.md"
+}
