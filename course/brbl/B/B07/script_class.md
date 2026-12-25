@@ -1,6 +1,6 @@
-# B07 · "Five Hundred Rupees and a Goat: Note, Bill, Cheque" · CLASS EDITION (r1, with cue sheet)
+# B07 · "Five Hundred Rupees and a Goat: Note, Bill, Cheque" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B2.2 — Negotiable Instruments Act: promissory note, bill of exchange, cheque; maturity; holder and holder in due course; payment in due course.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Lobo (net mender, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Moodbidri Pillars Bank, Moodbidri (Prema, Wilson).
@@ -113,7 +113,7 @@ N029 · But only for papers with a time. A cheque has none. And anything on dema
 N030 · Watch out for a pair of words. At sight means at once. After sight means, some time after it was shown. That one gets the three days.
 > 5 C: "AT sight = on demand · AFTER sight = after acceptance, +3 days"
 
-N031 · Months are counted from date to date, not as thirty days. A bill of the twelfth of August, three months.
+N031 · Months are counted from date to date, not as thirty days. A bill of the twelfth of August, three months. When is it due?
 > 5 C: "Bill 12 August · 3 months → due?" · H: 9 s
 
 N032 · Twelfth of November, plus three. The fifteenth of November.
@@ -131,7 +131,7 @@ N035 · Fourth of April. Plus three, the seventh.
 N036 · And if a holiday falls on it? Most say, the next day. No. The business day before.
 > 5 C: "PUBLIC HOLIDAY: due on the preceding BUSINESS DAY (✗ not the next)"
 
-N037 · A bill of the twenty-ninth of June, three months. With the three days, it lands on the second of October.
+N037 · A bill of the twenty-ninth of June, three months. With the three days, it lands on the second of October. When is it paid?
 > 5 C: "29 June, 3 months, then 3 days → 2 October, Gandhi Jayanti → due?" · H: 6 s
 
 N038 · So you pay on the first of October.

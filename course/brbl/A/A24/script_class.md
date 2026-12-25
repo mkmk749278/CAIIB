@@ -1,6 +1,6 @@
-# A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (r1, with cue sheet)
+# A24 · "The Lion on the Newspaper: Finance Companies and Their Four Floors" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions (63) and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A6.1 to A6.5 — NBFCs: who regulates them, their role, registration, scale-based regulation, important points.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur, which was a finance company before it was a bank (Anasuya, Mubina, Vikrant, Girija); see `story_A.md`. Case: Savandurga Finance, Magadi (Pankaja, Shivaprasad).
@@ -104,7 +104,7 @@ N026 · How much of its own money must a finance company have? We call it net ow
 N027 · There are three steps. Ten crore for the usual ones, those who lend, the micro lenders, and those who buy bills.
 > 5 C: "₹10 CRORE: NBFC-ICC (investment and credit) · NBFC-MFI (micro finance) · NBFC-FACTOR"
 
-N028 · Older companies get time for it, until the thirty-first of March twenty twenty-seven. A lender had to have five crore in twenty twenty-five already, the other two seven.
+N028 · Older companies get time for it, until the thirty-first of March twenty twenty-seven. On the way there, the ordinary lender had to reach five crore by twenty twenty-five already, the micro lender and the factor seven.
 > 5 C: "Existing companies: by 31 March 2025: ICC ₹5 cr, MFI and Factor ₹7 cr · by 31 MARCH 2027: ₹10 cr"
 
 N029 · Two crore still holds for three small ones. The platform where people lend to people. The account aggregator. And the family company we just had.
@@ -209,10 +209,10 @@ N058 · And the factor, who buys unpaid bills, has his own fifty-fifty. Half of 
 N059 · One last number, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system.
 > 8 C: "CORE SYSTEM (CFSS, like CBS): middle and upper layer, 10 OR MORE branches · by 30 September 2025"
 
-N060 · How many branches, before it is a must? And how much may a family earn for a micro loan?
-> 8 C: "Core system from ? branches · microfinance: income up to ?" · H: 6 s
+N060 · Kanakapura Finance is on the middle floor and has nine branches. In June it opens two more. Does it need the core system then? And how much may a family earn for a micro loan?
+> 8 C: "Core system from ? branches · microfinance: income up to ?" · H: 8 s
 
-N061 · Ten. And three lakh a year.
+N061 · Yes, with eleven it does. And three lakh a year.
 > 8 C: "10 · ₹3 lakh"
 
 
@@ -248,7 +248,7 @@ N070 · Question four. How much net owned fund does Shivaprasad need, and on whi
 N071 · Two crore. And on the ground floor, for ever.
 > 9 C: "₹2 crore · BASE"
 
-N072 · Question five. Shivaprasad wants to promise the lenders a fixed return.
+N072 · Question five. Shivaprasad wants to promise the lenders a fixed return. May he do that?
 > 9 C: "5. P2P promises a fixed return → ?" · H: 5 s
 
 N073 · He may not. He is only an intermediary connecting lenders and borrowers.
@@ -267,7 +267,7 @@ N076 · Forty-five I-A, RBI Act.
 > 10 C: "s. 45-IA, RBI Act"
 
 N077 · Two. Who watches a Nidhi?
-> 10 C: "Q2. Nidhi → ?" · H: 4 s
+> 10 C: "Q2. Nidhi → ?" · H: 6 s
 
 N078 · The Ministry of Corporate Affairs.
 > 10 C: "MCA"

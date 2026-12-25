@@ -1,0 +1,150 @@
+<title>C03b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C03b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C03b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The purse + Is that still valid? + Ten minutes on the computer + Must one, or may one? + Who helps? + Twenty, ten, sixty + The teeth + Case: Shorapur Fort Bank + Six stitches + The palm of your hand (N001–N073)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N073", "text": "Rukmini's holding her purse open. A hundred rupees? Two hundred? The man at the bus stand takes five hundred for it, she says. He's got a printer. Savitri lays her hand on the purse, and closes it. It costs nothing. It never has. Today she gets her number, in ten minutes, on Imran's computer. And after that we'll see what the State and the banks have to do for somebody who has such a number. Before that, a small check from last time. Machines for three crore, sales of eight. Micro or small? Small. One number over the limit is enough. From the very bottom of her bag Rukmini pulls out a paper, soft with folding. Her brother got it in twenty seventeen. Udyog Aadhaar, it says. Is it still valid? No. Neither this one nor the form before it, the entrepreneur's memorandum. Since the first of July twenty twenty, there's only one. What's it called? Udyam. The names sound alike, and that's just what the examiner's counting on. Imran opens the page. Which papers do we have to upload, he asks, and is already looking for the scanner. How many are there? None. She says herself what she is. That's called self-declaration. Only one thing is checked, her Aadhaar, with a code on the phone. The machines and the sales, the computer fetches them itself. From where? From the income tax and the GST. So nobody can make himself smaller than he is, not for long. With Rukmini it's her own Aadhaar, because the shed belongs to her alone. A case asked about a partnership. Whose Aadhaar is it there, that of any partner? The managing partner's. In a joint family it's the karta's, and in a company somebody whom it's authorised. She also wants to sew school bags next year. Does she need a second number for that? No. One enterprise, one number. She just adds it. And in five years, does she have to renew it? Never. It's a number for life. The printer rattles, and out comes a page with a small square on it which one can scan. Imran says, then everybody has to do it. Think of the fifteenth of October twenty twenty-six. Since then, is it compulsory or voluntary? Voluntary. For all three sizes. Before that day it was compulsory for one group, the medium ones that manufacture something. If you see that in an option, it's the old law. But voluntary doesn't mean that it doesn't matter. Whoever wants the shield of chapter five has to have it before. No number, no supplier. Now the fourth chapter, the help. Who can start programmes for small firms, for training, for machines, for selling? The RBI, or the government in Delhi? The Central Government. It also sets up funds for it, and this money may be used for nothing else. And when a Government office buys uniforms or chairs, it can be told to take them from small firms first. From all three sizes? Only from micro and small. The medium ones go away empty-handed again. That's the second time already. Twice the medium one's left out. At the purchases of the State, and where else? With the late payments. And for loans, the law only says that they should flow in time and grow. By whose guidelines? The RBI's. And here the RBI has three numbers for the banks. They come from a task force of the Prime Minister. The loans to micro and small firms should grow each year, by a fifth. In per cent? Twenty per cent. The number of accounts of the micro ones should grow too, by ten per cent. And of all the money for micro and small, it should be more than half for the micro ones. Is it fifty-five, sixty or seventy-five per cent? Sixty per cent. So twenty, ten, sixty. A small catch. The first report, of twenty ten, wanted fifteen per cent for the accounts. The RBI made ten of it. If the question asks about the task force's own report, which do you take? Fifteen. Imran checks our own office. Last year it lent fifty crore to micro and small firms. What does it have to be this year? Sixty crore. And how much of that for the micro ones? Thirty-six crore. Imran looks at Rukmini, then at the number. She's nine lakh and sixty thousand of it, he says. It has to start somewhere. She's got no land, and nobody to stand surety for her. May the bank ask for a pledge? Up to twenty lakh, no. That's been so since April twenty twenty-six. What was it before? Ten lakh. Last, two small hints at what comes next time. Shivappa has a contract with her in which it says, payment when the season allows it. Chapter five says something else. Which one wins? The chapter. It goes over everything that says otherwise. And if a council decides that he must pay, and he wants to go to court against it? Then he has to put money on the table first. Three quarters of the sum. How much is it, with a decision over four lakh? Three lakh. And if it's Rukmini who isn't satisfied? She doesn't pay anything beforehand. Five marks from Shorapur. Veeresh runs an oil press there together with his cousin, as managing partner. He isn't registered. Shahida at Shorapur Fort Bank handles the small firms. Last year the bank lent eighty crore to micro and small ones, and had four hundred accounts of micro firms. Question one. Whose Aadhaar is needed for the registration? Veeresh's. He's the managing partner. Question two. What does the registration cost him, and for how long does it last? Nothing, and for ever. Question three. How much must the bank lend to micro and small firms this year? Ninety-six crore. Question four. And how many accounts of micro firms should it have, by the RBI's number? Four hundred forty. Question five. Of the ninety-six crore, fifty has gone to the micro ones. Is that enough? No. Fifty-seven point six crore is needed. Seven point six crore is missing. Six stitches in a new bag. One answer to each. One. Udyam, or Udyog Aadhaar, which one is valid today? Udyam. Two. A medium factory, must it register? No. Three. By how much should the loans to micro and small firms grow each year? Twenty per cent. Four. What share goes to micro? Sixty. Five. Who sets up the funds for small firms? The Central Government. Six. What does the buyer have to deposit before he goes to court? Seventy-five per cent. Hold your hand in front of you. Five fingers, five things about Udyam. And then the three numbers for the banks. What are they? Free, online, without papers, one for each enterprise, and for ever. And for the banks twenty, ten, and sixty. Tomorrow, ask one small customer whether he has his Udyam number. And if he paid somebody for it, tell him that he didn't need to. Rukmini reads her page twice. Then she blows on it, as if the ink could still be wet, and puts it in the plastic cover with her children's school reports. And now? she asks. Savitri turns the calendar towards her. Now you'll tell me on what day you brought him the bags."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

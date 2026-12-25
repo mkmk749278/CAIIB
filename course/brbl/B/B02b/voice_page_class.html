@@ -1,0 +1,150 @@
+<title>B02b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B02b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/B/B02b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A very friendly young man + Four kinds that need more + Before, not after + What do I say to him? + A hold with a clock + The small book beside the Act + Who helps whom? + Case: Kaup Lighthouse Bank + Six sweets + One answer for five cases (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "The young man has brought sweets for the staff. He praises the new counter. And then he lays the cheque down, five crore rupees, and asks whether it might be done by noon. Where is the money from, asks Nikhil? He has learnt that now. The young man goes on smiling, but only with his mouth. What do you do? Take it, send him away, call the police, close the account? This case came five times, always a little differently. Today you learn the answer that is right each time. For some transactions, an ordinary look isn't enough. The Act calls them specified transactions. Section twelve double A. There are four kinds. Cash, paid in or taken out, above a certain sum. Foreign currency above a certain sum. Imports or money sent abroad, if the value is high. And whatever else the Government names. The exam always hides the same wrong word in it. A low-value remittance. That isn't one. Only high ones are. Somebody pays in cash above the sum. Somebody changes dollars above the sum. Somebody sends nine thousand rupees to his sister in Nepal. Which of the three isn't a specified transaction? The nine thousand. The value is low. And don't mix up two words. Specified means, the size or the kind stands in the law. Suspicious means, something about it smells strange, be it ever so small. What must the bank do with a specified one? And when? Before it begins. Not when the money has gone. First, it looks once more at who he is. Then behind him. Who owns the firm, how rich is it, and from where does the money come? Third, it writes down what the whole thing is for, and what the two sides have to do with each other. And if he doesn't play along? Then it is short. The bank shall not allow the transaction. And if he does answer, but it still smells? Then you look more closely in future. All this is kept for five years from the date of the transaction. And something separate, which is easily mixed up. How often must a bank look again at how risky its customers are? Once in six months at least. So back to the smile. He won't say where the five crore comes from. If it's a specified transaction, it isn't carried out. That's clear. But another customer comes with a cheque for five thousand. Asked about it, he gets angry, and shouts, then close my account. What now? Five thousand isn't a specified transaction. You don't close the account. You don't throw him out. You note it, and give it to the principal officer. He decides whether it is a suspicious transaction and sends a report to FIU. STR. And how quickly? Promptly. The old seven working days are gone since October twenty twenty-three. And now the finest rule. Nobody tells the customer. Not with a word, and not with a face. Tipping off is forbidden. And therefore you also mustn't block his account only because a report was sent. For if his card suddenly doesn't work, he knows everything. An STR was sent this morning. In the afternoon the customer wants to take out four thousand rupees. What do you do? You give it to him, and wish him a good day. And a school child's account with eleven large credits in one week? The same way. Who is the guardian, where's it from, what is it for? Then to the principal officer. There's something in between, not blocked and not free, and it is new. The RBI wrote it down on the twenty-seventh of November twenty twenty-six. It is a must from the first of July twenty twenty-seven. A bank may begin earlier. It is about accounts that others use to pass on stolen money. A money mule. Money may come in, but nothing goes out. That's a debit hold. And at once the clock runs. The customer has seven days to explain. Then the bank has seven days to decide. If the police were told, one waits for thirty days. If no order has come by then, and the bank is satisfied, the hold falls on the thirty-first day. Seven, seven, thirty. The bank itself has been told everything on day four. Who has to move now? The bank. It has its own seven days to decide. Yusuf lays a second book beside the first. The Act says that you must. The rules say how. In force since the same day as the Act, the first of July two thousand and five. And who made them? The Central Government, in consultation with the RBI. Not the RBI alone. If a bank belongs to a group, the whole group needs one programme against money laundering, and may share what it has noticed. But again so that no customer gets wind of it. And if the Director of FIU has ordered the bank to report on its improvement, this report is due every month, on the tenth of the next. Rules must be laid before Parliament, for thirty days. One office alone wouldn't manage it. So the Act says who must help. Customs, income tax, police, the RBI, SEBI, and the stock exchanges. If FIU sees something that breaks another law, tax for instance, it must pass it on. Not may. And a committee of several ministries sees to it that they all speak with each other. And whoever isn't content with a decision goes to the Appellate Tribunal. It is the one under the smugglers' Act, SAFEMA. PMLA no longer has one of its own. Five marks from below the lighthouse. Savita is the manager, Naveen sits at the counter. A firm that is three weeks old wants to send eight crore abroad today, as an advance for machines. Asked about the source of the money, the owner says, that's none of your business. Question one. What kind of transaction is this in the language of section twelve double A? A specified one. Question two. May Naveen send the money first and collect the papers tomorrow? No. The check comes before. Question three. The owner still says nothing. What does Savita do? She doesn't allow the transaction. Question four. Naveen wants to tell him, we're reporting you to Delhi. Good idea? Forbidden. That's tipping off. Question five. How long are the notes about this check kept? Five years from the date of the transaction. Nobody has touched the box of sweets. Six pieces are in it. One. Which section demands the enhanced check? Twelve double A. Two. When must a suspicious transaction be reported? Promptly. Three. The risk of a customer, how often is it looked at? Every six months. Four. Who makes the rules of two thousand and five? The Central Government, in consultation with the RBI. Five. A low-value import. Specified or not? Not. Six. From when is the debit hold with its clock a must? From the first of July twenty twenty-seven. Turn the phone face down. A customer won't say where the money comes from. Which question do you ask yourself first, and what then? Is it a specified transaction? If yes, it isn't carried out. If no, I write it down, give it to the principal officer, and say nothing. Practise your face for it in front of the mirror. Friendly, and quite empty. At noon the young man takes his cheque and goes. The sweets stay. Leelavathi locks the box in the cupboard, untouched, and writes the date on it. Do we have to keep that for five years too, asks Nikhil? Yusuf nearly laughs. But then he sees the calendar and becomes quite serious. Tomorrow is the fifteenth, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,6 +1,6 @@
-# A17b · "The Car in His Wife's Name: After the Closing" · CLASS EDITION (r1, with cue sheet)
+# A17b · "The Car in His Wife's Name: After the Closing" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 8)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A4.10 (part 2) — Part IIIA: speedy disposal of winding up proceedings.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); Mubina's first job; see `story_A.md`. Case: Devarayanadurga Commercial Bank, Tumakuru (Shailaja, Gurumurthy).

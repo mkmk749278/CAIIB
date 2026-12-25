@@ -1,6 +1,6 @@
-# B02 · "Who Are You? What the Law Wants from the Bank" · CLASS EDITION (r1, with cue sheet)
+# B02 · "Who Are You? What the Law Wants from the Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B1.3, B1.4 — PMLA: obligations of banks; reporting entities; penalties and immunity.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, head office, he); see `story_B.md`. Case: Someshwara Bank, Ullal (Hemalatha, Denzil).
@@ -35,7 +35,7 @@ N006 · Then the intermediaries of the share market, brokers for example.
 N007 · And then somebody whom one doesn't expect. A casino. A dealer in gold. An estate agent. A designated business or profession.
 > 2 C: "4 DESIGNATED BUSINESS OR PROFESSION: casino, notified dealers in precious metals and stones, notified real estate agents, notified registrars"
 
-N008 · Notice the word notified. Not each small goldsmith, only those whom the Government has named.
+N008 · The word before it counts, notified. Not each small goldsmith, only those whom the Government has named.
 > 2 C: "Only if NOTIFIED by the Central Government"
 
 N009 · And precious metal isn't only gold and silver. Platinum counts, and two that nobody guesses, palladium and rhodium.
@@ -155,7 +155,7 @@ N041 · Now a sum that was asked. Six failures were found. What's the least and 
 N042 · Sixty thousand, and six lakh.
 > 7 B: "6 × 10,000 = ₹60,000 · 6 × 1,00,000 = ₹6 lakh"
 
-N043 · Another question said, sixty days late, what is the daily penalty? The Act knows no daily rate. But the rules say that each day of delay counts as a violation of its own.
+N043 · Another question said, sixty days late, what is the daily penalty? The Act knows no daily rate. But the rules say that each day of delay counts as a violation of its own, so each day can cost again.
 > 7 C: "✗ no daily rate in s. 13 · PML RULE 8(4): each day of delay = a SEPARATE violation"
 
 N044 · The director may send a chartered accountant into the bank, for a special audit. And who pays him? Everybody says, the bank. No. The Central Government.
@@ -258,7 +258,7 @@ N072 · Fourteen.
 ## Fill it in
 
 N073 · Now without the board. The four kinds of reporting entities, and the four legs of the policy.
-> 11 C: "4 reporting entities? 4 KYC elements?" · H: 16 s
+> 11 C: "4 reporting entities? 4 KYC elements?" · H: 20 s
 
 N074 · Banking company, financial institution, intermediary, designated business. And acceptance, risk, identification, monitoring.
 > 11 M: "Chapter IV: bank, financial institution (posts, chit), intermediary, designated business | s. 11A: client chooses; no Aadhaar number stored | 4 legs: acceptance, risk, identification, monitoring | Designated Director ≠ Principal Officer | s. 12 records + reports to FIU-IND | s. 13: ₹10,000 to ₹1 lakh per failure, audit paid by Government | s. 14 immunity"

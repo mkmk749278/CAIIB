@@ -1,6 +1,6 @@
-# C20 · "Three Hundred People in One Line" · CLASS EDITION (r1, with cue sheet)
+# C20 · "Three Hundred People in One Line" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9.5 / 9.5 (r2), their points mended
 - Syllabus: C6.5, C6.6, C6.7 — Financial reporting of business combinations; deal financing; cross-border acquisitions.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`. Banks MAY fund an acquisition since 2026 (C_status.md); Malnad is below the ₹500 crore line.

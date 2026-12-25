@@ -1,6 +1,6 @@
-# B12 · "Selling to Yourself: Judging Projects Abroad and Transfer Pricing" · CLASS EDITION (r1, with cue sheet)
+# B12 · "Selling to Yourself: Judging Projects Abroad and Transfer Pricing" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: B4.10 to B4.13 — International capital budgeting: issues, three-stage appraisal, adjusted present value, transfer pricing.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Kumaraparvatha Filters, Subrahmanya (Usha, Naushad).

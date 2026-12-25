@@ -74,7 +74,7 @@ N017 · In that paper there was no forty-seven among the options, so seventy-two
 N019 · So Rohini pays nothing today. But one day she sells the Malnad shares. She never bought them. So what did they cost her, for the tax?
 > 4 C: "New shares later sold → cost = ?" · H: 6 s
 
-N020 · The same as the old ones once did. The old price moves over to the new shares.
+N020 · The same as the old ones once did. The old price moves over to the new shares. For that there's section seventy-three. In the old Act it was forty-nine.
 > 4 C: "COST OF NEW SHARES = COST OF THE OLD SHARES · old s. 49 → new s. 73"
 
 N021 · And how long has she held them? From today, or from the day when she got the old ones?
@@ -86,7 +86,7 @@ N022 · From then. The old years count too.
 N023 · She's got a thousand old ones, for example, bought in nineteen ninety-four at ten rupees. There's an old rule for things from before the first of April two thousand one. One may take what one paid, or what it was worth on that day. It was worth twelve. What does she take?
 > 4 C: "Bought before 1 APRIL 2001: actual cost ₹10 or fair value on that day ₹12 → she chooses ?" · H: 6 s
 
-N024 · Twelve, the higher. Then less gain is left to tax. So for a thousand, twelve thousand rupees.
+N024 · Twelve, the higher. Then less gain is left to tax. So for a thousand, twelve thousand rupees. What counts as cost at all, that stands in section ninety, the old fifty-five.
 > 4 B: "1,000 × ₹12 = ₹12,000 · meaning of COST: old s. 55 → new s. 90"
 
 N025 · In exchange, she gets seven hundred new shares. What do these seven hundred cost her in all?
@@ -98,19 +98,19 @@ N026 · Still twelve thousand. The number of shares has changed, but not the cos
 N027 · And the name on the carton, Kudla Crisp? She thought it up on a bus. What did it cost, in the eyes of the law?
 > 4 C: "SELF-MADE brand, goodwill → cost = ?" · H: 5 s
 
-N028 · Nothing. Zero. For bonus shares too. A bought one costs what one paid for it.
+N028 · Nothing. Zero. For bonus shares too. A brand that you buy costs what you paid for it.
 > 4 C: "SELF-GENERATED goodwill, brand = NIL · BONUS shares = NIL · purchased = purchase price"
 
-N029 · Four main sections, then. Seventy, free of tax. Ninety, what cost means. One hundred sixteen, the losses. And which number belongs to the cost taken over?
+N029 · Four main sections, then. Seventy, free of tax. Ninety, what cost means. One hundred sixteen, the losses. And the one where the old price moves over to the new shares?
 > 4 C: "70 · 73 · 90 · 116 → cost carried over = ?" · H: 6 s
 
 N030 · Seventy-three.
 > 4 C: "47 → 70 · 49 → 73 · 55 → 90 · 72A → 116"
 
-N031 · And the slump sale, seventy-seven. There one more question. When's the gain from it long-term? If one has had the business for more than how many months?
-> 4 C: "SLUMP SALE ( s. 77 ): long-term if held more than ? months" · H: 5 s
+N031 · And there's another way to sell. The whole business goes in one go, for one single price, without putting a price on each machine. That's called a slump sale, section seventy-seven. The gain is only long-term if you've had the business for more than thirty-six months. A firm has had its bakery for thirty months, and sells it like this. Long-term?
+> 4 C: "SLUMP SALE ( s. 77 ): whole business, one LUMP SUM · long-term if held > 36 MONTHS · 30 months → ?" · H: 7 s
 
-N032 · Thirty-six. Not twelve, as with shares on the stock exchange.
+N032 · No. Thirty-six are needed, and not twelve, as with shares on the stock exchange.
 > 4 C: "> 36 MONTHS"
 
 
@@ -128,7 +128,7 @@ N035 · First the ordinary rule. A firm makes a loss, and may carry it forward i
 N036 · No, eight years are over. The number was asked just like that. The section was seventy-two, now one hundred twelve.
 > 5 C: "8 YEARS · old s. 72 → new s. 112"
 
-N037 · Losses were one thing. There's a second thing to know about tax, when a whole business is sold in one go, for one single price, without putting a price on each machine.
+N037 · Seventy-two, and seventy-two A. Only one letter between them, and both were among the options. Which of the two takes a loss across in a merger?
 > 5 C: "s. 72 / s. 72A → merger = ?" · H: 5 s
 
 N038 · Seventy-two A.
@@ -140,11 +140,11 @@ N039 · So the loss and the unused depreciation go across to the buyer. Always? 
 N040 · The factory. Hotels, ships, banks and a few more too. A mere trader doesn't.
 > 5 C: "INDUSTRIAL UNDERTAKING, ship, hotel, aircraft, bank, some public sector · ✗ trading, investment company"
 
-N041 · Then it goes by the time before and after. Before, the ice-cream factory must have been in the business for three years, and held three quarters of its machines for two. And after? Nazeer must keep the business and three quarters of the machines. For how long?
-> 5 C: "BEFORE: 3 years in business, 75% of assets for 2 years · AFTER: keep business and 75% of assets for ? years" · H: 6 s
+N041 · Then it goes by the time before and after. Before, the ice-cream factory must have been in the business for three years, and held three quarters of its machines for two. And after, Nazeer must keep the business, and three quarters of the machines, for five years. In the third year he sells half of the freezers. Does that go well?
+> 5 C: "BEFORE: 3 years in business, 75% of assets for 2 years · AFTER: keep business and 75% of assets for 5 YEARS · half sold in year 3 → ?" · H: 7 s
 
-N042 · Five years. And by the end of the fourth, the factory must run at half its capacity again.
-> 5 C: "AFTER: 5 YEARS · 50% of CAPACITY by the end of year 4"
+N042 · No. The tax he saved comes back to him as a bill. And by the end of the fourth year, the factory must run at half its capacity again.
+> 5 C: "✗ tax benefit is lost · 50% of CAPACITY by the end of year 4"
 
 N043 · So it isn't enough to buy it and close it. The State wants the firm to live again. That's the sense behind it all.
 > 5 C: "PURPOSE: REVIVE the business, not trade in losses"
@@ -167,7 +167,7 @@ N048 · And if the government merges a sick bank by force into another one? This
 
 ## Three small numbers
 
-N049 · In the year of the wedding, Kudla's machines lose two crore in value. Who may write this off? Kudla used them for seventy-three days, Malnad the other two hundred ninety-two. What's Kudla's share?
+N049 · In the year of the merger, Kudla's machines lose two crore in value. Who may write this off? Kudla used them for seventy-three days, Malnad the other two hundred ninety-two. What's Kudla's share?
 > 6 C: "DEPRECIATION in the merger year: 2.00 × 73 ÷ 365 = ?" · H: 16 s
 
 N050 · Forty lakh. And Malnad gets one crore sixty. By days, and never both of them the whole.
@@ -179,10 +179,10 @@ N051 · And from what value does Malnad go on writing off? From the new, high pr
 N052 · The old one. Whoever pays no tax doesn't get a higher cost either.
 > 6 C: "OLD WRITTEN-DOWN VALUE carries over, no step-up"
 
-N053 · And the lawyers, two and a half crore. In how many years may Malnad deduct them?
-> 6 C: "Merger expenses ₹2.50 crore → deducted over ? years" · H: 5 s
+N053 · And the lawyers, two and a half crore. Malnad may take that off its profit in five equal parts. How much a year?
+> 6 C: "Merger expenses ₹2.50 crore → 5 EQUAL parts = ?" · H: 6 s
 
-N054 · Five equal ones. So fifty lakh a year.
+N054 · Fifty lakh a year, for five years.
 > 6 B: "2.50 ÷ 5 = ₹0.50 crore a year · old s. 35DD → new s. 52"
 
 N055 · And who has to file papers in the year of the merger, the old firm, the new one, or both?
@@ -251,7 +251,7 @@ N073 · Three. Ninety per cent of the assets go across. Free of tax?
 N074 · No. All of them.
 > 8 C: "✗ ALL"
 
-N075 · A brand you built up yourself. Its cost?
+N075 · Four. A brand you built up yourself. Its cost?
 > 8 C: "Q4. Self-made brand → cost = ?" · H: 4 s
 
 N076 · Nil.

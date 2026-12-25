@@ -1,6 +1,6 @@
-# A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (r2, with cue sheet)
+# A21 · "Can One Sell Half of Delhi? Public Sector Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: A5.3, A5.4, A5.5 — Nationalised banks; how the Banking Regulation Act applies to them; disinvestment of the Government's shares.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the cousin's letter); see `story_A.md`. Case: Gersoppa National Bank, Honnavar (illustrative public sector bank; Indumati, Ravindra).

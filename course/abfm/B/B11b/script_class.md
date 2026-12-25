@@ -48,7 +48,7 @@ N009 · The first year, six hundred thousand times ninety-three forty-six. How m
 N010 · Five point six one crore. And in the second year six point three one.
 > 3 B: "Year 1: 6 × 93.46 = ₹560.8 lakh · Year 2: 6.5 × 97.06 = ₹630.9 lakh"
 
-N011 · Now everything is blue. Divide by one point one two, and the second one twice.
+N011 · Now everything is blue. Divide the first year by one point one two, and divide the second year by one point one two twice.
 > 3 B: "5.608 ÷ 1.12 = 5.007 · 6.309 ÷ 1.12 ÷ 1.12 = 5.029"
 
 N012 · Together ten point zero three six. Less nine. What's left?
@@ -57,7 +57,7 @@ N012 · Together ten point zero three six. Less nine. What's left?
 N013 · One point zero three six crore. The house has a number.
 > 3 B: "NPV = ₹1.036 crore"
 
-N014 · And how long until the nine crore are back? This was asked along with it. After one year five point six one are here. Three point three nine are still missing, of six point three one.
+N014 · And how long until the nine crore are back? This was asked along with it, the payback. Take the plain rupees for it, not the discounted ones. After one year five point six one are here. Three point three nine are still missing, of six point three one that come in the second year. How many years?
 > 3 C: "PAYBACK: 9 − 5.61 = 3.39 still to come · year 2 brings 6.31" · H: 10 s
 
 N015 · One year and a bit more than half. One point five four.
@@ -72,7 +72,7 @@ N016 · Now the red pencil. Everything stays in dollars, and we discount in doll
 N017 · But which rate? Not the twelve per cent. That's a blue number. We need its red twin.
 > 4 C: "Home 12% → dollar rate = ?"
 
-N018 · The bridge is again one plus over one plus. The dollar has a four per cent interest rate where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. One point zero seven eight five.
+N018 · The bridge is again one plus over one plus. The dollar has a four per cent interest rate where the rupee has eight. So one point one two, times one point zero four, divided by one point zero eight. That gives one point zero seven eight five, or seven point eight five per cent.
 > 4 B: "1.12 × 1.04 ÷ 1.08 = 1.0785 → 7.85%"
 
 N019 · This bridge has a name. The international Fisher effect. You can use interest rates for it, or inflation.
@@ -81,7 +81,7 @@ N019 · This bridge has a name. The international Fisher effect. You can use int
 N020 · Now six hundred thousand by one point zero seven eight five. Six hundred fifty thousand by the same, twice.
 > 4 B: "6 ÷ 1.0785 = 5.563 · 6.5 ÷ 1.0785 ÷ 1.0785 = 5.588 (lakh dollars)"
 
-N021 · One million one hundred and fifteen thousand dollars. Less one million. One hundred and fifteen thousand dollars are left.
+N021 · One million one hundred and fifteen thousand dollars. Less one million. About one hundred and fifteen thousand dollars are left.
 > 4 B: "5.563 + 5.588 − 10 = USD 1.151 lakh"
 
 N022 · Times ninety. And?
@@ -114,11 +114,11 @@ N028 · And the two roads only meet if the parity really holds. In real life the
 N029 · Now you with a calculator, for this sum was in the paper. The currency there is small. One rupiah is half a paisa, zero point zero zero five rupees. And it loses five per cent of its value every year.
 > 6 C: "INDONESIA · today ₹0.005 per rupiah · falls 5% a year · home rate 12%"
 
-N030 · Five thousand million go out today. In the first year two thousand million come back, then two and a half thousand, then three thousand.
+N030 · Five thousand million rupiah go out today. In the first year two thousand million come back, then two and a half thousand million, then three thousand million.
 > 6 C: "Rupiah million: −5,000 · +2,000 · +2,500 · +3,000"
 
-N031 · First the start. How many million rupees go out?
-> 6 C: "5,000 × 0.005 = ?" · H: 7 s
+N031 · First the start. Five thousand million, times zero point zero zero five. How many million rupees go out?
+> 6 C: "5,000 × 0.005 = ?" · H: 10 s
 
 N032 · Twenty-five.
 > 6 B: "−₹25 million"
@@ -150,7 +150,7 @@ N039 · Now Shailaja checks the Kenya approval letter again, and finds a sentenc
 N040 · Is money that you cannot touch worth just as much? No. It counts only in the year in which it's set free. And if it earns nothing meanwhile, it loses value every year.
 > 7 C: "Discount from the year of RELEASE, not the year it was earned"
 
-N041 · The sum from the paper. Five lakh a year, four years, ten per cent. Three lakh are free every year. The factor for four years is three point one seven.
+N041 · The sum from the paper. Five lakh a year, four years, ten per cent. Three lakh are free every year. The annuity factor for four years at ten per cent is three point one seven.
 > 7 C: "₹5 lakh a year · 4 years · 10% · 60% free · annuity factor 3.1699"
 
 N042 · The free part first?
@@ -186,14 +186,14 @@ N050 · In America there are five per cent without risk. The fear is the same. H
 N051 · First, find the risk premium. One point one two, by one point zero seven. Then put it on top of the American rate, times one point zero five.
 > 8 B: "1.12 ÷ 1.07 × 1.05 = 1.0991"
 
-N052 · Nine point nine one per cent. If somebody simply adds, he gets seven to twelve, five, and five and five is ten. If the options only have ten, that's the one.
+N052 · Nine point nine one per cent. If somebody simply adds, the gap from seven to twelve is five, and five plus five gives ten. If the options only have ten, that's the one.
 > 8 C: "RISK-ADJUSTED RATE = 9.91% · (simple adding: 5 + 5 = 10%)"
 
 N053 · One plus the adjusted rate is one plus the risk-free rate, times one plus the premium.
 > 8 C: "(1 + R adjusted) = (1 + R risk-free) × (1 + PREMIUM)"
 
 N054 · Risk-free five per cent, premium two point eight?
-> 8 C: "Risk-free 5% · premium 2.8% → ?" · H: 10 s
+> 8 C: "Risk-free 5% · premium 2.8% → ?" · H: 13 s
 
 N055 · Seven point nine four.
 > 8 B: "1.05 × 1.028 = 1.0794 → 7.94%"
@@ -213,10 +213,10 @@ N059 · Thirteen.
 
 ## One warning for the boss
 
-N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes a face. That is guessing. It is better to put the risk into the payments themselves, an insurance, or a probability.
+N060 · Tejas says, my boss just adds two per cent for Africa. Dattatreya makes a face. That is guessing. It is better to put the risk into the payments themselves, as an insurance premium, or as a probability.
 > 9 C: "✗ arbitrary extra points on the WACC · ✓ adjust the CASH FLOWS"
 
-N061 · This is called adjusted present value, A-P-V. Each stream has its own rate. The money from the business, at the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
+N061 · And sometimes the financing itself brings something, a saved tax, or a cheap loan. Then you value each stream by itself, each at its own rate, and add them up. This is called adjusted present value, A-P-V. The money from the business, at the rate that a firm without debts would need. The savings of tax are safer, so they take the ordinary borrowing rate.
 > 9 C: "OPERATING flows: ALL-EQUITY rate · TAX SHIELDS (depreciation, interest): before-tax BORROWING rate"
 
 N062 · A cheap loan which the government over there gives only for this factory adds to the value of the project. If you would get it anyway, it doesn't.

@@ -1,6 +1,6 @@
-# C12 · "A Slip of Paper in a Wallet" · CLASS EDITION (r1, with cue sheet)
+# C12 · "A Slip of Paper in a Wallet" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 4)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
 - Syllabus: C4.8, C4.9 — Special cases of valuation: valuing cash and cross holdings; warrants and convertibles (Black-Scholes).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he) and his old warrant slip; Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.

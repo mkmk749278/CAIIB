@@ -1,6 +1,6 @@
-# C01 · "Rice Dust on the Statement" · CLASS EDITION (r1, with cue sheet)
+# C01 · "Rice Dust on the Statement" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9.5 / 9.5 / 9.5 (r2), their points mended
 - Syllabus: C1.1, C1.2, C1.3 — Integrated Ombudsman Scheme: coverage, office, how to complain.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". Reserve Bank – Integrated Ombudsman Scheme, 2026 (from 1 July 2026); 2021 figures as old ones only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); see `story_C.md` and `C_status.md`.

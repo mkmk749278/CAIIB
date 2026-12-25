@@ -1,0 +1,150 @@
+<title>C09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A drawer full of spoons + Which spoon for whom? + Compare fairly + The club, the best, and the clever one + Where does the return come from? + What stands in the books + What the exchange already says (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "In Rohini's kitchen there's a drawer, and in it lie eleven spoons. For the oil, for the salt, for tasting. Nazeer takes the biggest one, and stirs his tea with it. It works. But the tea is everywhere. We've got six ratios by now. Each one works somewhere. Today you'll learn which ratio fits which firm, what to do when they disagree, and then two quick non-multiple ways to value a firm, book value, and stock and debt. The exam has a funny word for that, and it asked it nine times. Four firms come through the door, one after another. First a telephone company. It has masts on every hill, and it writes off huge sums for them each year. Price to earnings, or EV to EBITDA? EV to EBITDA. Heavy depreciation squeezes profit down, so the price-earnings ratio looks distorted. Second, Akash's bank. Can one take EV to EBITDA there? No. For a bank, interest isn't the cost of its loan, it's the business itself. What does one take then? What does a bank mostly consist of? Of money and loans, and these stand in its books nearly at what they're worth. So price to book, and the same goes for insurance companies. Price to earnings works as well. Third, two young people with a delivery app. Profit, minus nine crore. EBITDA, minus six. What's still above zero there? Sales. If the lower lines are red, one climbs up, from profit to EBITDA, from EBITDA to sales. And fourth, an old soap firm, with the same good profit every year? Price to earnings. For that it's made. EV to EBITDA works too, and one also looks at the dividend. And for a firm that's past the start and is growing fast, one takes the ratio with the speedometer. Do you still know its name? The PEG. Or the price-earnings ratio on next year's profit. Now a question from a case. A cement firm with heavy machines. Which pair doesn't fit? A bank with price to book. An airline with EV to EBITDA. The cement firm with price to earnings. Or the young firm with EV to sales? The cement firm with price to earnings. And if the profit per share jumps up and down like a frog? Then not price to earnings. Rather sales, or EBITDA. Three quick rules, so that nobody compares mangoes with stones. The neighbours have quite different debts. Do you take the ratios with the share price, or those with the enterprise value? Those with the enterprise value. One firm depreciates in equal parts, the other quickly at first. Which ratio doesn't care? EV to EBITDA. And the third rule. A steel firm costs only four times its profit. Never was it so cheap, writes the newspaper. When does it say such a thing, in the best year or in the worst? In the best. The profit is on the peak, and next year it falls. So one takes the profit of a normal, middling year. In one case, two firms stood beside one another. The first had a price-earnings of eighteen, a price to book of three point two, and twelve times EBITDA. The other one twenty-five, two point one, and ten. Is the second firm costlier, or cheaper? One can't say that. By one ratio it's costlier, by two cheaper. When ratios quarrel like this, something else is different, the debts, the depreciation, or the tax. And the printed answer said, a lower price to book means fewer machines. That's not right. What drives price to book? The return on equity. It's precisely firms with few machines that mostly have a high price to book ratio. On Nazeer's sheet, there are four values for one of Rohini's shares. Eighty-four from the profit. Eighty from the books. Eighty from the sales. And sixty-two from EBITDA. What does one do with four numbers? The professor, Damodaran, you know him, sees three ways. The first is called bludgeon. That's a club, a big heavy stick. One takes everything there is, a dozen ratios if one likes, and puts it all together. As a range, or as an average. So the range? From sixty-two to eighty-four. And the simple average of the four? Seventy-six and a half. But Kudla is a factory. So EBITDA should count more. The sixty-two from EBITDA gets half the weight. The eighty-four from profit gets a fifth. Books and sales both say eighty, and they share the last three tenths. What weighted value comes out? Thirty-one, sixteen point eight, and twenty-four. Seventy-one rupees eighty. What's bad about the club? The range is often so wide that a lorry could turn in it. And the simple average takes the bad ratio as seriously as the good one. The second way. One looks for the single ratio that fits this business best, and stays with it. That's the best multiple. And the third. One knows already what one wants to hear, and then one looks for the ratio that says it. He who sells takes the highest one. He who buys? The lowest. That's the cynical view. Nazeer looks out of the window. In old papers the first one was written in all sorts of ways, blended view, Belgian view, once even blood jean. Don't let that disturb you. What do they all mean? Put together the values from many methods. Not choose the best one. One check on price to book before we go on. It hangs on the return on equity. But two firms can both show twenty per cent, and one of them is standing on glass. For this one takes the return apart, in three parts. DuPont. What stays with each rupee of sales? How often does the firm turn over its assets? And how much of it is on borrowed money? Margin, times turnover, times the equity multiplier. Kudla earns five and a quarter crore on fifty of sales, that's ten and a half per cent. Its assets are fifty too, so it turns them over once. And fifty of assets stand on thirty-two of its own. One point five six two five. The return on equity? Sixteen point four per cent. Now a firm next door. Margin four per cent, turnover one and a half, and the multiplier three point three three. That makes twenty per cent, roughly, and so more than Kudla. Is it also the better return? No. Less than a third of the money is its own, the rest is debt. Akash writes that down twice. There's a long version too, with five parts. It takes only the margin apart further. What does the State leave? What does the bank leave? And what does the business itself bring? An example. Multiply the three together: after tax, three quarters are left; after interest, eight tenths; and the operating margin is ten per cent. What net margin does that make? Six per cent. And then on with turnover and multiplier, as before. One quick exam warning before we leave multiples, it once came up as a question about a photocopier. In its laboratory at PARC, Xerox invented half of today's computer. Others got rich with it. What was missing? A business model to sell it. So beautiful inventions alone don't earn a neighbour's high ratio. Now for our second big valuation approach today: the book value approach. Everything the firm has, less everything it owes. You've seen it at Kudla already, on the first two days. Thirty-two in the books, forty if the land counts at today's price, fifteen if everything has to go in one night. What's this approach good for then? As a floor. Below this, hardly anyone sells. And for banks and firms that are being closed. The book value per share. The preference shareholders are inside the equity. So take them off first. Equity ninety crore, ten of it preference, four crore shares. What's one ordinary share worth in the books? Twenty rupees. And whoever is still more careful also takes off what one can't touch. Goodwill and other intangibles, eight crore here. What's that per share? Eighteen. The tangible book value. What makes book values unfair? A medicine firm puts its research straight into costs, and a mill puts its machine on the balance sheet. Who looks poorer in the books, although both have spent the same? The medicine firm. It also depends on the depreciation method and how the firm values its inventory. And if one doesn't ask what it once cost, but what it'd cost to build today? That's the replacement value. Divide market value by replacement cost, that's Tobin's Q. Here the market pays a hundred twenty, and building it new would cost eighty. What's Tobin's Q? One and a half. Above one, it means the firm is worth more than its walls and machines. Last, if one must sell everything. If one has time and looks for buyers, that's orderly liquidation. And if it has to be gone by Friday? Forced, or distress. Then it often brings only a small part. And the third way needs no calculation of the future at all. If shares and debentures are traded, one adds up what they cost today. This is the stock and debt approach. You've seen it with Malnad, in the second class. All in all two hundred fifty crore, and without the cash two hundred forty. Do you take the debentures at what's printed on them, or at what they cost on the exchange? At the market. And a bank loan isn't traded. So one pretends it's a debenture. Its payments, brought to today, at the rate one would have to pay now. Take a hundred-crore loan at eight per cent due in one year, so one hundred and eight crore is payable next year. Today the firm would have to pay twelve and a half per cent, so divide one hundred and eight by one point one two five. What's this loan worth? Ninety-six. How is this approach better than book value? Brand, skill, hope, it's all in there, if the market is right. And when is it useless? If the shares are hardly traded. And if there's already a rumour. Then the price has already jumped, so you take the price from before the rumour."}]}, {"file": "part_2.mp3", "section": "Case: Kammaradi Bells + Six spoons back in the drawer + Three stages, three ratios (N071–N099)", "turns": [{"speaker": "Teacher", "first": "N071", "last": "N099", "text": "Now let's test all of this on a five-mark case from the coffee land near Koppa. Theresa casts bells for temples and churches in Kammaradi, and Wilfred from the bank has four values for one share. From the profit ninety, from EBITDA one hundred ten, from the books seventy, from the sales one hundred thirty. Question one. By the bludgeon view, what's the simple average? One hundred. Question two. Theresa wants to sell, and shows only the hundred and thirty. Which view is that? The cynical one. Question three. Her net margin is eight per cent. She turns over her assets one and a half times, and the equity multiplier is two. The return on equity? Twenty-four per cent. Question four. Her equity is sixty crore, six of it preference shares, on three crore shares. The book value per share? Eighteen rupees. Question five. The market pays seventy-two crore for the firm, and to build it new would cost sixty. Tobin's Q? One point two. Six spoons go back in the drawer, six quick questions. One. An airline. Which ratio? EV to EBITDA. Two. An insurance company? Price to book. Three. Bludgeon view, one ratio or many? Many, put together. Four. Which three parts does the short DuPont have? Margin, turnover, and equity multiplier. Five. Peak year in steel. Take this profit? No, a normal year. Six. Adding up shares and debentures at their market price. What's this approach called? Stock and debt. Now without the board. A firm is young, then it grows, then it's old. Which ratio goes with each age? And which one does a bank take, all its life? Sales when it's young. PEG when it grows. Profit and EBITDA when it's old. And price to book for the bank. Find three firms near you, one young, one old, and one bank. Which spoon would you take for each? Seventy-one rupees eighty paise, says Padmini, and lays the sheet on the table. Rohini looks at it for a long time. Then she goes to the window. Outside, a lorry is being loaded, and printed on every carton is the name she once thought up on a bus. And where on your sheet is that, she asks? Akash looks. It isn't there."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -61,3 +61,13 @@
 | C08 | Two yellow autorickshaws, one with a loan. | "...a firm, a bank or a dream." | Kudla Foods, Mangaluru; Handigodu Brushes, Sagara: Fiona, Narendra |
 | C11 | Umbrellas on a phone call. | A slip of paper from the wallet: "Akash, what was that worth?" | Kudla Foods, Mangaluru; Kuntala Creek Ventures, Bhatkal: Devika, Stanley |
 | B02 | An uncle in Dharwad with money and no opinion. | "But that is possible as well." | Varada Tools, Haveri; Vanivilasa Castings, Hiriyur: Geetha, Salim |
+| B12 | Dattatreya has laid his hat on the table again. And he takes… | In New York, for example. | Kumaraparvatha Filters, Subrahmanya (Usha, Naushad) |
+| B13 | On Shailaja's phone screen, there's a green number, and it keeps jumping.… | Tejas is already looking for a pencil. | Ambajidurga Weighing Scales, Chintamani (Deepthi, Basil) |
+| C09 | In Rohini's kitchen there's a drawer, and in it lie eleven spoons.… | It isn't there. | Kammaradi Bells (Theresa, Wilfred) |
+| C12 | The paper is yellow and has a tea stain. The holder may,… | Just nobody told you. | Mukta Pumps (Sheela, Ibrahim) |
+| C14 | Rohini has brought a cake. She puts it in the middle of… | Who actually decides how many of yours I get for one of mine? | Mirjan Paints (Farida, Sucheta) |
+| C15 | As children we swapped marbles, says Akash. One big one for three… | Perhaps I'll have tea with them. | Unchalli Springs (Mangala, Dominic) |
+| C16 | On Sunday Nazeer really did have tea with the cousins. Four cups,… | Yours. | Hebbe Teas (Nirupama, Benjamin) |
+| C16b | Akash's sister has bought a flat. Eighty lakh. Twenty of it was… | And if I don't buy Kudla at all, he says, but we only do… | Hosagunda Resorts (Roshan, Hegga) |
+| C17 | Every Tuesday, a lorry from Malnad drives from Shivamogga to the coast,… | That one's been losing money for six years. | Ramtirtha Pumps (Gulabi, Terence) |
+| C20 | The accountant is called Narahari. He's sixty-one, and he's never thrown away… | On Monday he's starting somewhere else in the bank, and there they talk about… | Bedti Diagnostics (Kattale Motors not used), people Zubeida, Cletus |

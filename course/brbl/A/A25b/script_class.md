@@ -1,6 +1,6 @@
-# A25b · "Ten Rupees of Every Hundred: Lending to a Finance Company, and Together With It" · CLASS EDITION (r1, with cue sheet)
+# A25b · "Ten Rupees of Every Hundred: Lending to a Finance Company, and Together With It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 6 and 7)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A6.10, A6.11 — Bank finance to NBFCs; co-lending between banks and NBFCs; priority sector targets (needed for it).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); Simha Finance and its owner Narasimha; see `story_A.md`. Case: Makalidurga Bank, Doddaballapur (Hamida, Prasanna).
@@ -131,7 +131,7 @@ N036 · Eight fields count. Farms, small firms, and exports. Education, and hous
 N037 · A bank like ours must lend forty per cent there. Of what? Of its adjusted net bank credit, roughly all its loans of last year, or of the exposures off the balance sheet, whichever is higher.
 > 4 C: "DOMESTIC BANK: 40% of ANBC (adjusted net bank credit) or CEOBE, whichever is HIGHER"
 
-N038 · And inside the forty there are smaller targets. Farming, eighteen. The small and marginal farmers, ten. The micro firms, seven and a half. And the weaker sections, twelve.
+N038 · And inside the forty there are smaller targets. Farming, eighteen, and ten of these for small and marginal farmers. The micro firms, seven and a half. And the weaker sections, twelve.
 > 4 C: "AGRICULTURE 18% (small, marginal farmers 10% · non-corporate farmers 14%) · MICRO enterprises 7.5% · WEAKER SECTIONS 12%"
 
 N039 · For rural banks it is much more, seventy-five. And there the weaker sections get fifteen.
@@ -176,13 +176,13 @@ N050 · Question three. How high may the guarantee be?
 N051 · Five per cent, so five crore, not ten.
 > 5 C: "5% × ₹100 crore = ₹5 crore"
 
-N052 · Question four. A loan was paid out on the second of May, and on the twentieth of May the bank still hasn't booked its part.
+N052 · Question four. A loan was paid out on the second of May, and on the twentieth of May the bank still hasn't booked its part. What happens now?
 > 5 C: "4. Paid out 2 May · bank's share not booked on 20 May → ?" · H: 9 s
 
 N053 · More than fifteen days. The whole loan stays with Prasanna.
 > 5 C: "> 15 days → stays with the originating lender"
 
-N054 · Question five. Prasanna also asks for a loan for his own company, and he offers shares as security.
+N054 · Question five. Prasanna also asks for a loan for his own company, and he offers shares as security. May Hamida accept them?
 > 5 C: "5. Loan to the NBFC, security: shares?" · H: 5 s
 
 N055 · No. Shares and debentures are not accepted.

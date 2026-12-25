@@ -1,5 +1,7 @@
 # CAIIB ABFM — Class A02b
 
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 8.5 / 9 / 9 (r5), their points mended
+
 # Title: The third boss looks out of the window
 
 # Module A · Unit 1 · Part 2 of 2 (Quantitative, Systems, Contingency, Contemporary & Modern Challenges)

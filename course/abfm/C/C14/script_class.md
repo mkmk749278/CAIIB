@@ -1,6 +1,6 @@
-# C14 · "How Much of It Is Mine?" · CLASS EDITION (r1, with cue sheet)
+# C14 · "How Much of It Is Mine?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9.5 (r2), their points mended
 - Syllabus: C5.3, C5.4 — Mechanics of a merger; costs and benefits of a merger (synergy).
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
