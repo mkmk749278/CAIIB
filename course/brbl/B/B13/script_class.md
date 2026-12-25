@@ -176,7 +176,7 @@ N048 · One comparison that is asked. In the law against money laundering, the H
 N049 · Five marks from the temple town. Ronaldo sells cashew nuts. He has kept ten lakh rupees of his export money abroad, against the rules.
 > 7 C: "Case · Koteshwar Temple Bank · Ronaldo, cashew exporter · ₹10 lakh kept abroad (s. 8)"
 
-N050 · Question one. His lawyer Bharathi needs to tell him the highest penalty.
+N050 · Question one. His lawyer Bharathi needs to tell him the highest penalty. How much is it?
 > 7 C: "1. Maximum penalty?" · H: 6 s
 
 N051 · Thirty lakh.
@@ -200,7 +200,7 @@ N056 · Question four. The order comes. Until when must he pay?
 N057 · Fifteen days.
 > 7 C: "15 DAYS"
 
-N058 · Question five. Two years later he does exactly the same again.
+N058 · Question five. Two years later he does exactly the same again. Can he settle it again?
 > 7 C: "5. Same breach 2 years later → compound?" · H: 5 s
 
 N059 · Not this time. Three years aren't over.

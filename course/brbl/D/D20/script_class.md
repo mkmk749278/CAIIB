@@ -18,7 +18,7 @@ N001 · There are biscuit crumbs on the form. Mr. Pinto's written three names on
 N002 · All three of them want to be members of Tengina.
 > 1 S: a share form with crumbs and three names written on it
 
-N003 · How many of the three can be? Today you'll sort people at a door. Who comes in, how he comes in, how he goes out again. And at the end two numbers about a book that's closed.
+N003 · How many of the three can be? Today you'll sort people at a door. Who comes in, how he comes in, how he goes out again. And at the end three numbers about a book that's closed.
 > 1 C: "who CAN be a member? · how IN? · how OUT? · the REGISTER closed: how long?"
 
 
@@ -34,7 +34,7 @@ N006 · His name has to stand in the register of members.
 > 2 C: "name in the REGISTER OF MEMBERS"
 
 N007 · He's signed, but his name isn't in there yet. Is he a member?
-> 2 C: "signed, not yet in the REGISTER → member?" · H: 3 s
+> 2 C: "signed, not yet in the REGISTER → member?" · H: 4 s
 
 N008 · No. It needs both.
 > 2 C: "✗ needs BOTH"
@@ -52,7 +52,7 @@ N011 · A minor. Somebody of unsound mind.
 > 3 C: "✗ MINOR · ✗ UNSOUND mind · ✗ disqualified by law"
 
 N012 · So the son?
-> 3 C: "PINTO'S SON, 16 → member?" · H: 3 s
+> 3 C: "PINTO'S SON, 16 → member?" · H: 4 s
 
 N013 · Not yet.
 > 3 C: "✗"
@@ -63,7 +63,7 @@ N014 · And the brother's firm, Pinto Brothers? Think. Is a firm a person?
 N015 · No. So it can't be one. The two brothers can, each in his own name.
 > 3 C: "✗ a FIRM is no legal person · partners in their OWN names ✓"
 
-N016 · There's one exception, you know it already.
+N016 · There's one exception, you know it already. Which one?
 > 3 C: "exception: a FIRM may join ?" · H: 4 s
 
 N017 · A section eight company.
@@ -81,8 +81,8 @@ N020 · And a company, can that be a member of another company?
 N021 · Yes. It's a person. But its own papers have to allow it.
 > 3 C: "✓ if its memorandum, articles AUTHORISE it"
 
-N022 · And a daughter company in her mother?
-> 3 C: "SUBSIDIARY in its HOLDING company?" · H: 3 s
+N022 · And a subsidiary, a daughter company, in the holding company above it?
+> 3 C: "SUBSIDIARY in its HOLDING company?" · H: 4 s
 
 N023 · No.
 > 3 C: "✗ except representative, trustee, shares from before"
@@ -108,13 +108,13 @@ N028 · Mr. Pinto's got his shares. When does he get his certificate? There are 
 N029 · For the founders, and for new shares, two months.
 > 4 C: "FOUNDERS: 2 MONTHS from incorporation · NEW shares: 2 MONTHS from allotment"
 
-N030 · Somebody's bought his shares from another one. One month. And for debentures it takes longest.
+N030 · Somebody's bought his shares from another one. One month. And for debentures it takes longest. Three months, or six?
 > 4 C: "bought from another ( TRANSFER ): 1 MONTH · DEBENTURES: ? months" · H: 4 s
 
 N031 · Six months.
 > 4 C: "6 MONTHS"
 
-N032 · New shares, transfer, debentures.
+N032 · New shares, transfer, debentures. How many months for each?
 > 4 C: "new SHARES = ? · TRANSFER = ? · DEBENTURES = ?" · H: 6 s
 
 N033 · Two, one, six.
@@ -123,32 +123,32 @@ N033 · Two, one, six.
 
 ## Sold, or inherited
 
-N034 · How do you get out? The usual way is, you sell. For this there's a form. Both sides sign it, it's stamped, and then it has to be with the company within how many days?
-> 5 C: "SELL: transfer form, stamped, signed → to the company within ? days" · H: 4 s
+N034 · How do you get out? The usual way is, you sell. For this there's a form. Both sides sign it, it's stamped, and then it has to be with the company within sixty days. Signed on the first of April, handed in on the tenth of June. In time?
+> 5 C: "SELL: transfer form, stamped, signed → to the company within 60 DAYS · 1 April → 10 June: in time?" · H: 5 s
 
-N035 · Sixty.
-> 5 C: "60 DAYS"
+N035 · No. That's seventy days.
+> 5 C: "✗ 70 days"
 
 N036 · The form's got lost. Is all lost?
-> 5 C: "form LOST or late → ?" · H: 3 s
+> 5 C: "form LOST or late → ?" · H: 4 s
 
 N037 · No. The company may still register it, against an indemnity.
 > 5 C: "✓ may register against an INDEMNITY"
 
-N038 · But suppose Mr. Pinto dies. Nobody signs a sale there. His shares go over by the law. That has a name of its own.
+N038 · But suppose Mr. Pinto dies. Nobody signs a sale there. His shares go over by the law. Is that a transfer, or a transmission?
 > 5 C: "DEATH or insolvency: shares pass by LAW = ?" · H: 4 s
 
 N039 · Transmission.
 > 5 C: "TRANSMISSION"
 
 N040 · Does it need the transfer form?
-> 5 C: "TRANSMISSION → transfer form?" · H: 3 s
+> 5 C: "TRANSMISSION → transfer form?" · H: 4 s
 
 N041 · No. Only a notice, and proof.
 > 5 C: "✗ only INTIMATION + proof of title"
 
 N042 · Sale. Death. Which one's called what?
-> 5 C: "SALE = ? · DEATH = ?" · H: 3 s
+> 5 C: "SALE = ? · DEATH = ?" · H: 4 s
 
 N043 · Transfer, transmission.
 > 5 C: "TRANSFER · TRANSMISSION"
@@ -171,16 +171,16 @@ N048 · And there are other ways out. He doesn't pay, and the company takes them
 
 ## No, says the company
 
-N049 · Mr. Pinto's sold to a man whom Raghu can't stand. A private company may say no. But it has to say it, with reasons, within how many days?
-> 6 C: "PRIVATE company REFUSES a transfer → notice with REASONS within ? days" · H: 4 s
+N049 · Mr. Pinto's sold to a man whom Raghu can't stand. A private company may say no. But it has to say it within thirty days, and with reasons. Raghu writes on the tenth day, only one word, no. Is that enough?
+> 6 C: "PRIVATE company REFUSES a transfer → notice within 30 DAYS, with REASONS · only "no" → enough?" · H: 4 s
 
-N050 · Thirty.
-> 6 C: "30 DAYS"
+N050 · No. The reasons are missing.
+> 6 C: "✗ REASONS needed"
 
-N051 · And the buyer may complain. To whom?
-> 6 C: "buyer APPEALS to ?" · H: 3 s
+N051 · And the buyer may complain, to the Tribunal, the N-C-L-T. Does he have for ever?
+> 6 C: "buyer APPEALS to the NCLT → time limit?" · H: 4 s
 
-N052 · To the Tribunal, the NCLT.
+N052 · No. There's a clock again.
 > 6 C: "NCLT"
 
 N053 · From a private one he's got thirty days. If they never answered, sixty. With a public one he's got longer, sixty, and ninety if they were silent.
@@ -198,38 +198,32 @@ N055 · No. Its shares go freely from hand to hand.
 N056 · All the members stand in one book. The register. For each kind of shares by itself.
 > 7 C: "REGISTER OF MEMBERS ( section 88 ): each CLASS of shares separately · debentures too"
 
-N057 · Its entries are proof, until somebody shows the opposite. What do we call this proof?
-> 7 C: "entry in the register = ? evidence" · H: 4 s
+N057 · Its entries are proof, until somebody shows the opposite. In Latin, prima facie, at first sight. So may somebody still show that an entry's wrong?
+> 7 C: "entry in the register = PRIMA FACIE evidence → can be disproved?" · H: 4 s
 
-N058 · Prima facie. Not conclusive.
-> 7 C: "PRIMA FACIE evidence, can be disproved"
+N058 · He may. It isn't conclusive.
+> 7 C: "✓ not conclusive"
 
 N059 · If there are fifty members or more, it needs a list of names at the front. An index.
 > 7 C: "INDEX of names if 50 or more members"
 
 N060 · And if the name's wrong, who orders it to be put right?
-> 7 C: "wrong ENTRY → corrected by order of ?" · H: 3 s
+> 7 C: "wrong ENTRY → corrected by order of ?" · H: 4 s
 
 N061 · The Tribunal.
 > 7 C: "NCLT ( section 59 )"
 
-N062 · Now the question that's been asked most here. Before a dividend the company closes the book for a while, so that nobody comes in or goes out. For how many days at a time, at the most?
-> 7 C: "REGISTER CLOSED ( section 91 ): at most ? days at ONE time" · H: 4 s
+N062 · Now the question that's been asked most here. Before a dividend the company closes the book for a while, so that nobody comes in or goes out. At most thirty days at one time, and forty-five in the whole year. And it has to tell the members seven days before. It closed for thirty days in May. How many are left for this year?
+> 7 C: "REGISTER CLOSED ( section 91 ): ≤ 30 DAYS at one time · ≤ 45 DAYS a year · 7 DAYS' notice · 30 used → left = ?" · H: 6 s
 
-N063 · Thirty.
-> 7 C: "30 DAYS at one time"
+N063 · Fifteen.
+> 7 B: "45 − 30 = 15 DAYS"
 
-N064 · And in the whole year?
-> 7 C: "in a YEAR, together at most ?" · H: 3 s
+N064 · Now the three numbers from memory. At one time, in the year, and the notice before.
+> 7 C: "at ONE time = ? · in the YEAR = ? · NOTICE = ?" · H: 6 s
 
-N065 · Forty-five.
-> 7 C: "45 DAYS a year"
-
-N066 · And how many days before does it have to tell them?
-> 7 C: "NOTICE before closing = ? days" · H: 3 s
-
-N067 · Seven.
-> 7 C: "7 DAYS"
+N065 · Thirty, forty-five, seven.
+> 7 C: "30 · 45 · 7"
 
 N068 · It closes for twenty days in May, and for twenty-eight in October. Allowed?
 > 7 C: "20 days in MAY + 28 in OCTOBER → allowed?" · H: 6 s
@@ -249,31 +243,31 @@ N071 · The notice, one time, the year.
 N072 · A case, five marks. In Bhatkal, a private company sells dried fish.
 > 8 C: "BHATKAL: a PRIVATE company sells dried FISH"
 
-N073 · One. A firm, Sea Brothers, wants to be a member in its own name.
-> 8 C: "Q1. = ?" · H: 3 s
+N073 · One. A firm, Sea Brothers, wants to be a member in its own name. May it?
+> 8 C: "Q1. = ?" · H: 4 s
 
 N074 · No.
 > 8 C: "✗"
 
-N075 · Two. Hamid sends his transfer form eighty days after signing it.
+N075 · Two. Hamid sends his transfer form eighty days after signing it. Still in time?
 > 8 C: "Q2. in time?" · H: 4 s
 
 N076 · No, sixty.
 > 8 C: "✗ 60 DAYS"
 
-N077 · Three. The company refuses him, and gives its reasons after twenty days.
+N077 · Three. The company refuses him, and gives its reasons after twenty days. Is that in order?
 > 8 C: "Q3. in time?" · H: 4 s
 
 N078 · Yes.
 > 8 C: "✓ within 30"
 
-N079 · Four. A member dies, and his daughter wants the shares.
-> 8 C: "Q4. called ?" · H: 3 s
+N079 · Four. A member dies, and his daughter wants the shares. Transfer, or transmission?
+> 8 C: "Q4. called ?" · H: 4 s
 
 N080 · Transmission.
 > 8 C: "TRANSMISSION"
 
-N081 · Five. The book's closed for thirty-five days in one go.
+N081 · Five. The book's closed for thirty-five days in one go. Allowed?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N082 · Not allowed.
@@ -283,31 +277,31 @@ N082 · Not allowed.
 ## The quick round
 
 N083 · Six short ones. One. For an HUF, whose name?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N084 · The karta's.
 > 9 C: "KARTA"
 
 N085 · Two. How many days in the year may the register be closed?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N086 · Forty-five.
 > 9 C: "45"
 
 N087 · Three. Certificate after a transfer?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N088 · One month.
 > 9 C: "1 MONTH"
 
 N089 · Four. Can a firm be a member of a charity company?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N090 · Yes.
 > 9 C: "✓ SECTION 8"
 
 N091 · Five. Does transmission need a transfer form?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N092 · No.
 > 9 C: "✗"

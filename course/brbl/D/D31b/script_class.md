@@ -25,13 +25,13 @@ N003 · And while they're talking, Raghu comes with a letter. A hotel owes Tengi
 ## Use, not own
 
 N004 · What did Farooq get with the handshake? The shed?
-> 2 C: "FAROOQ got the SHED or the right to USE it?" · H: 3 s
+> 2 C: "FAROOQ got the SHED or the right to USE it?" · H: 4 s
 
 N005 · Only the right to use it, for a while or for ever. That's a lease.
 > 2 C: "LEASE ( section 105 ): right to ENJOY immovable property, for a TIME or for EVER"
 
 N006 · Who gives is the lessor. Who takes, the lessee. She's what?
-> 2 C: "gives = LESSOR · takes = LESSEE → Nagaveni = ?" · H: 3 s
+> 2 C: "gives = LESSOR · takes = LESSEE → Nagaveni = ?" · H: 4 s
 
 N007 · Lessor.
 > 2 C: "LESSOR"
@@ -42,8 +42,8 @@ N008 · A thousand every month, how do we call it? And if he'd paid twenty thous
 N009 · Rent. And premium.
 > 2 C: "RENT · PREMIUM"
 
-N010 · A man may put his tea cart in her yard, in the evenings. No right in the land, only a permission.
-> 2 C: "only a PERMISSION, no right in the land = ?" · H: 3 s
+N010 · A man may put his tea cart in her yard, in the evenings. No right in the land, only a permission. Is that a lease, or a licence?
+> 2 C: "only a PERMISSION, no right in the land = ?" · H: 4 s
 
 N011 · A licence.
 > 2 C: "LICENCE"
@@ -61,13 +61,13 @@ N014 · Six months. And for the rest fifteen days.
 > 3 C: "6 MONTHS · 15 DAYS"
 
 N015 · So when does Farooq have to go?
-> 3 C: "FAROOQ's shed → notice ?" · H: 3 s
+> 3 C: "FAROOQ's shed → notice ?" · H: 4 s
 
 N016 · In fifteen days.
 > 3 C: "15 DAYS"
 
 N017 · From when does it count, from writing it, or from the day he gets it?
-> 3 C: "counts from WRITING or RECEIVING?" · H: 3 s
+> 3 C: "counts from WRITING or RECEIVING?" · H: 4 s
 
 N018 · From the day he gets it. It has to be written and signed.
 > 3 C: "RECEIPT · WRITTEN and signed"
@@ -78,7 +78,7 @@ N019 · She writes to him, in ten days. That's too short. But she only goes to c
 N020 · Yes.
 > 3 C: "✓"
 
-N021 · A rice mill, nothing agreed. And a flat, nothing agreed.
+N021 · A rice mill, nothing agreed. And a flat, nothing agreed. How long's the notice for each?
 > 3 C: "RICE MILL = ? · FLAT = ?" · H: 4 s
 
 N022 · Six months. Fifteen days.
@@ -93,8 +93,8 @@ N023 · When does a lease have to be registered? If it's from year to year, or f
 N024 · One year.
 > 4 C: "1 YEAR ( section 107 )"
 
-N025 · Eleven months. That's why so many flats are let for eleven months.
-> 4 C: "11 MONTHS → registration?" · H: 3 s
+N025 · Eleven months. That's why so many flats are let for eleven months. Does that have to be registered?
+> 4 C: "11 MONTHS → registration?" · H: 4 s
 
 N026 · Not needed.
 > 4 C: "✗ oral + possession is enough"
@@ -102,10 +102,10 @@ N026 · Not needed.
 
 ## How it ends
 
-N027 · It ends when the time's up. Or he gives it back. Or he buys the shed, then he's the owner and the tenant in one. That's called merger.
-> 5 C: "ENDS: TIME up · SURRENDER · notice · tenant becomes OWNER = ?" · H: 3 s
+N027 · It ends when the time's up. Or he gives it back. Or he buys the shed, and then he's owner and tenant in one. That's called merger. After such a merger, does anybody still pay rent?
+> 5 C: "ENDS: TIME up · SURRENDER · notice · tenant becomes OWNER = MERGER → rent?" · H: 4 s
 
-N028 · Merger.
+N028 · No. To whom? He'd pay himself.
 > 5 C: "MERGER"
 
 N029 · Or he breaks a promise in it, and she takes it away from him. That's called forfeiture.
@@ -124,7 +124,7 @@ N033 · It goes on, from month to month. That's holding over.
 > 5 C: "HOLDING OVER: renewed, month to month or year to year"
 
 N034 · He'd like to build a brick wall inside. May he?
-> 5 C: "tenant builds something PERMANENT → allowed?" · H: 3 s
+> 5 C: "tenant builds something PERMANENT → allowed?" · H: 4 s
 
 N035 · Not without her.
 > 5 C: "✗ needs the lessor's CONSENT"
@@ -138,7 +138,7 @@ N037 · No, unless the State's said so.
 
 ## A debt you can carry
 
-N038 · Now to Raghu's letter. The hotel owes fifty thousand, without a security. That's something you can own, but not touch. It's got a name, and you know it from the class on goods.
+N038 · Now to Raghu's letter. The hotel owes fifty thousand, without a security. That's something you can own, but not touch. It's got a name, and you know it from the class on goods. What's it called?
 > 6 C: "hotel owes ₹50,000, no SECURITY = ?" · H: 4 s
 
 N039 · Actionable claim.
@@ -151,13 +151,13 @@ N041 · No. Only unsecured ones.
 > 6 C: "✗ only UNSECURED"
 
 N042 · In which Act does it stand?
-> 6 C: "ACTIONABLE CLAIM → which ACT?" · H: 3 s
+> 6 C: "ACTIONABLE CLAIM → which ACT?" · H: 4 s
 
 N043 · In the Transfer of Property Act.
 > 6 C: "TRANSFER OF PROPERTY ACT, 1882"
 
 N044 · And if you know, was it goods?
-> 6 C: "is it GOODS?" · H: 2 s
+> 6 C: "is it GOODS?" · H: 4 s
 
 N045 · No.
 > 6 C: "✗"
@@ -168,7 +168,7 @@ N045 · No.
 N046 · How does Raghu sell it to a dealer? A phone call?
 > 7 C: "how to TRANSFER an actionable claim?" · H: 4 s
 
-N047 · Only by a paper that he signs. That's all.
+N047 · Only by a paper that he signs. That's all, says section a hundred thirty.
 > 7 C: "WRITTEN instrument signed by the TRANSFEROR ( section 130 )"
 
 N048 · Does it have to be registered? Must the hotel agree? Or a court?
@@ -184,7 +184,7 @@ N051 · Then it's paid. That's why you always send a notice.
 > 7 C: "✗ payment is GOOD → send a written NOTICE"
 
 N052 · Can the dealer sue the hotel in his own name?
-> 7 C: "buyer SUES in his OWN name → allowed?" · H: 3 s
+> 7 C: "buyer SUES in his OWN name → allowed?" · H: 4 s
 
 N053 · Yes.
 > 7 C: "✓"
@@ -214,7 +214,7 @@ N060 · And some papers have their own rules, so this chapter doesn't count for 
 > 8 C: "chapter doesn't apply to: SHARES · DEBENTURES · NEGOTIABLE instruments · documents of TITLE ( section 137 )"
 
 N061 · And marine and fire policies, and the transfer of life policies?
-> 8 C: "MARINE, FIRE policies · LIFE policy transfer → this section?" · H: 3 s
+> 8 C: "MARINE, FIRE policies · LIFE policy transfer → this section?" · H: 4 s
 
 N062 · Also not. They have the insurance law.
 > 8 C: "✗ INSURANCE law"
@@ -249,20 +249,20 @@ N070 · Two. She'd like to let it for five years now. What's needed?
 N071 · A registered paper.
 > 9 C: "REGISTERED"
 
-N072 · Three. A shop owes Xavier thirty thousand. He sells the debt to Yusuf by a signed letter. The shop never agreed.
+N072 · Three. A shop owes Xavier thirty thousand. He sells the debt to Yusuf by a signed letter. The shop never agreed. Is the sale good?
 > 9 C: "Q3. valid?" · H: 4 s
 
 N073 · Yes.
 > 9 C: "✓"
 
-N074 · Four. The shop didn't know it, and paid Xavier.
+N074 · Four. The shop didn't know it, and paid Xavier. Does it have to pay again?
 > 9 C: "Q4. must it pay YUSUF?" · H: 4 s
 
 N075 · No.
 > 9 C: "✗"
 
-N076 · Five. A judge in Koppal wants to buy such a debt.
-> 9 C: "Q5. = ?" · H: 3 s
+N076 · Five. A judge in Koppal wants to buy such a debt. May he?
+> 9 C: "Q5. = ?" · H: 4 s
 
 N077 · He mayn't.
 > 9 C: "✗"
@@ -271,37 +271,37 @@ N077 · He mayn't.
 ## The quick round
 
 N078 · Six short ones. One. The notice for a flat?
-> 10 C: "Q1. = ?" · H: 3 s
+> 10 C: "Q1. = ?" · H: 4 s
 
 N079 · Fifteen days.
 > 10 C: "15 DAYS"
 
 N080 · Two. One sum at the beginning of a lease?
-> 10 C: "Q2. = ?" · H: 3 s
+> 10 C: "Q2. = ?" · H: 4 s
 
 N081 · Premium.
 > 10 C: "PREMIUM"
 
 N082 · Three. Above how long must a lease be registered?
-> 10 C: "Q3. = ?" · H: 3 s
+> 10 C: "Q3. = ?" · H: 4 s
 
 N083 · One year.
 > 10 C: "1 YEAR"
 
 N084 · Four. The section on transferring actionable claims?
-> 10 C: "Q4. = ?" · H: 3 s
+> 10 C: "Q4. = ?" · H: 4 s
 
 N085 · A hundred thirty.
 > 10 C: "130"
 
 N086 · Five. Is a debt with a mortgage an actionable claim?
-> 10 C: "Q5. = ?" · H: 3 s
+> 10 C: "Q5. = ?" · H: 4 s
 
 N087 · No.
 > 10 C: "✗"
 
 N088 · Six. Who has to sign the transfer?
-> 10 C: "Q6. = ?" · H: 3 s
+> 10 C: "Q6. = ?" · H: 4 s
 
 N089 · The one who transfers it.
 > 10 C: "TRANSFEROR"

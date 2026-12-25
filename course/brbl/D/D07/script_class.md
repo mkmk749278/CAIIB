@@ -24,7 +24,7 @@ N003 · You could answer that today. Who owns, who holds? But this time she isn'
 
 ## The same thing, with a purpose
 
-N004 · In the Act it's one line. Pledge is the bailment of goods as security, for the payment of a debt or for a promise.
+N004 · In the Contract Act it's one line, section a hundred seventy-two. Pledge is the bailment of goods as security, for the payment of a debt or for a promise.
 > 2 C: "PLEDGE ( SECTION 172 ): bailment of goods as SECURITY for payment of a DEBT or performance of a PROMISE"
 
 N005 · Whoever gives is called the pawnor. Whoever receives is the pawnee. Nagaveni's what, and the bank's what?
@@ -177,11 +177,11 @@ N049 · And when it has taken it, what's it become now?
 N050 · A pledge.
 > 6 C: "PLEDGE"
 
-N051 · Why doesn't the bank just always take a pledge? A baker needs his flour every day. What would he bake with if you had the key?
-> 6 C: "stock that MOVES every day → pledge / hypothecation?" · H: 4 s
+N051 · Why doesn't the bank just always take a pledge? A baker needs his flour every day. If you had the key, he couldn't bake. So the flour stays with him, and the bank still has a right in it. That's the next class, hypothecation. Who holds the goods there, the bank or the baker?
+> 6 C: "stock that MOVES every day → HYPOTHECATION · goods held by ?" · H: 4 s
 
-N052 · Hypothecation.
-> 6 C: "HYPOTHECATION"
+N052 · The baker.
+> 6 C: "the BORROWER keeps them"
 
 N053 · And tomatoes? Would you like to lock up ten tonnes of them as security?
 > 6 C: "PERISHABLE goods → suitable for pledge?" · H: 3 s
@@ -204,10 +204,10 @@ N057 · Who a mercantile agent is, you'll find in another Act. In the one about 
 N058 · The second one got the thing by a trick. The contract can be cancelled, but nobody's done it yet.
 > 7 C: "2. holds under a VOIDABLE contract, not yet rescinded ( section 178A )"
 
-N059 · And if it's stolen? Then there never was a contract.
-> 7 C: "STOLEN goods → valid pledge?" · H: 3 s
+N059 · And if it's stolen? Can the thief pledge it to the bank?
+> 7 C: "STOLEN goods → valid pledge?" · H: 4 s
 
-N060 · Not valid.
+N060 · No. With a thief there never was a contract.
 > 7 C: "✗"
 
 N061 · The third one only has a small right in it. A pledges gold worth one lakh with B, for forty thousand. B goes on to C with it, and takes sixty thousand. For how much is C secured?
@@ -240,19 +240,19 @@ N068 · Two. A lorry knocks in the godown wall and ruins ten bales. May the bank
 N069 · Yes, the bank or she.
 > 8 C: "✓ EITHER"
 
-N070 · Three. She doesn't pay. The bank sells next morning, without a word.
+N070 · Three. She doesn't pay. The bank sells next morning, without a word. Was that right?
 > 8 C: "Q3. sale without notice → ?" · H: 4 s
 
 N071 · That was wrong.
 > 8 C: "✗ WRONGFUL sale"
 
-N072 · Four. Another time. Notice given, debt five lakh forty thousand, sold for five lakh ninety.
+N072 · Four. Another time. Notice given, debt five lakh forty thousand, sold for five lakh ninety. How much is over, and whose is it?
 > 8 C: "Q4. 5,90,000 − 5,40,000 = ? → whose?" · H: 7 s
 
 N073 · Fifty thousand, hers.
 > 8 C: "₹50,000 to SUMITHRA"
 
-N074 · Five. The day before the sale she comes with everything.
+N074 · Five. The day before the sale she comes with everything. Does she still get it back?
 > 8 C: "Q5. = ?" · H: 3 s
 
 N075 · She gets it back.

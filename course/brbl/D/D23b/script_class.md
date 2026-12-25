@@ -37,7 +37,7 @@ N007 · Then those who signed the memorandum.
 > 2 C: "the SUBSCRIBERS to the memorandum"
 
 N008 · And after that, who normally chooses them, the board or the members?
-> 2 C: "later: chosen by the BOARD or the MEMBERS?" · H: 3 s
+> 2 C: "later: chosen by the BOARD or the MEMBERS?" · H: 4 s
 
 N009 · The members, in the general meeting.
 > 2 C: "MEMBERS in GENERAL MEETING ( section 152 )"
@@ -63,7 +63,7 @@ N014 · Kavya's nineteen. May she sit on the board? For ordinary directors the A
 N015 · Eighteen.
 > 3 C: "18"
 
-N016 · But for the one who runs it all day, the managing director, the whole-time director, the manager, there are two numbers.
+N016 · But for the one who runs it all day, the managing director, the whole-time director, the manager, there are two numbers. From what age, and up to what age?
 > 3 C: "MANAGING, WHOLE-TIME director, MANAGER: at least ? · below ?" · H: 5 s
 
 N017 · Twenty-one, and seventy.
@@ -97,13 +97,13 @@ N025 · Six. So by the end of September.
 > 4 C: "6 MONTHS → by 30 SEPTEMBER"
 
 N026 · And the very first one of a new company?
-> 4 C: "the FIRST one: within ? months" · H: 3 s
+> 4 C: "the FIRST one: within ? months" · H: 4 s
 
 N027 · Nine.
 > 4 C: "9 MONTHS"
 
 N028 · And from one to the next, at the most?
-> 4 C: "gap between two meetings at most ?" · H: 3 s
+> 4 C: "gap between two meetings at most ?" · H: 4 s
 
 N029 · Fifteen months.
 > 4 C: "15 MONTHS"
@@ -115,19 +115,19 @@ N031 · In the six months, yes. But it's more than fifteen months. So no. By the
 > 4 C: "✗ more than 15 MONTHS · by 10 AUGUST"
 
 N032 · The Registrar may give them more time. How much?
-> 4 C: "REGISTRAR may extend by ?" · H: 3 s
+> 4 C: "REGISTRAR may extend by ?" · H: 4 s
 
 N033 · Three months. But not for the first one.
 > 4 C: "3 MONTHS · ✗ not the FIRST one"
 
 N034 · Which kind of company doesn't need this meeting?
-> 4 C: "no such meeting needed = ?" · H: 3 s
+> 4 C: "no such meeting needed = ?" · H: 4 s
 
 N035 · The one-person company.
 > 4 C: "ONE PERSON company"
 
 N036 · How long before do they have to be invited?
-> 4 C: "invitation at least ? days before" · H: 3 s
+> 4 C: "invitation at least ? days before" · H: 4 s
 
 N037 · Twenty-one.
 > 4 C: "21 DAYS"
@@ -139,7 +139,7 @@ N039 · Five. Up to five thousand members fifteen, and above that thirty.
 > 4 C: "5 · up to 5,000: 15 · above: 30"
 
 N040 · Do people with a proxy count?
-> 4 C: "PROXIES count for the quorum?" · H: 3 s
+> 4 C: "PROXIES count for the quorum?" · H: 4 s
 
 N041 · No. Only whoever's there in person.
 > 4 C: "✗ only in PERSON"
@@ -150,7 +150,7 @@ N042 · Tengina has three thousand members. How many then?
 N043 · Fifteen.
 > 4 C: "15"
 
-N044 · After half an hour there are only nine.
+N044 · After half an hour there are only nine. What happens to the meeting?
 > 4 C: "after HALF an hour not enough → ?" · H: 4 s
 
 N045 · The meeting's put off to the same day of the next week.
@@ -190,12 +190,12 @@ N055 · Those who've been there longest. And if two came on the same day, they d
 > 5 C: "LONGEST in office · same day: by LOT"
 
 N056 · May they be chosen again?
-> 5 C: "may be RE-ELECTED?" · H: 3 s
+> 5 C: "may be RE-ELECTED?" · H: 4 s
 
 N057 · They may.
 > 5 C: "✓"
 
-N058 · They forgot to vote about Raghu's chair. The meeting's put off for a week. They forget it again.
+N058 · They forgot to vote about Raghu's chair. The meeting's put off for a week. They forget it again. Is he out?
 > 5 C: "chair not filled → next WEEK → still not filled → retiring director ?" · H: 5 s
 
 N059 · Then he counts as chosen again.
@@ -213,7 +213,7 @@ N061 · Mr. Pinto stands up. I'd like to be a director, too. He isn't one of tho
 N062 · Fourteen.
 > 6 C: "14 DAYS ( section 160 )"
 
-N063 · And he puts something on the table with it, so that not everybody tries it for fun.
+N063 · And he puts something on the table with it, so that not everybody tries it for fun. How much?
 > 6 C: "+ DEPOSIT of ₹ ?" · H: 4 s
 
 N064 · One lakh.
@@ -232,7 +232,7 @@ N068 · Twenty-five and a half per cent. Yes.
 > 6 B: "25.5 % ✓"
 
 N069 · And how many days before does the company tell all the others that he's standing?
-> 6 C: "company tells MEMBERS at least ? days before" · H: 3 s
+> 6 C: "company tells MEMBERS at least ? days before" · H: 4 s
 
 N070 · Seven.
 > 6 C: "7 DAYS"
@@ -270,7 +270,7 @@ N079 · Four. How many of these stand up?
 N080 · Three.
 > 7 B: "3"
 
-N081 · Five. A new candidate wrote ten days before.
+N081 · Five. A new candidate wrote ten days before. Is he in time?
 > 7 C: "Q5. = ?" · H: 4 s
 
 N082 · Too late. Fourteen.
@@ -280,13 +280,13 @@ N082 · Too late. Fourteen.
 ## The quick round
 
 N083 · Six short ones. One. The first yearly meeting within?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N084 · Nine months.
 > 8 C: "9 MONTHS"
 
 N085 · Two. The least age for a managing director?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N086 · Twenty-one.
 > 8 C: "21"
@@ -298,19 +298,19 @@ N088 · The subscribers to the memorandum.
 > 8 C: "SUBSCRIBERS"
 
 N089 · Four. The deposit of a new candidate?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N090 · One lakh.
 > 8 C: "₹1 LAKH"
 
 N091 · Five. Do independent directors go by rotation?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N092 · No.
 > 8 C: "✗"
 
 N093 · Six. The longest gap between two yearly meetings?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N094 · Fifteen months.
 > 8 C: "15 MONTHS"

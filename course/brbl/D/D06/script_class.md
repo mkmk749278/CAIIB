@@ -156,7 +156,7 @@ N042 · Then no.
 N043 · And the owner has a second right. He can say on the spot, the contract's over, give me my horse.
 > 6 C: "also: bailor may END the bailment · VOIDABLE at his option ( section 153 )"
 
-N044 · Now the same thing in a new coat. Royal Furniture gives old furniture worth fifty lakh to a carrier, for a cool warehouse. The carrier moves it to a hot one without asking. Ten lakh damage. It says, but we took reasonable care.
+N044 · Now the same thing in a new coat. Royal Furniture gives old furniture worth fifty lakh to a carrier, for a cool warehouse. The carrier moves it to a hot one without asking. Ten lakh damage. It says, but we took reasonable care. Does that help it?
 > 6 C: "ROYAL FURNITURE → FASTTRACK MOVERS · agreed: cooled warehouse · moved to a HOT one, not asked · damage ₹10 LAKH → "we took care" ?" · H: 6 s
 
 N045 · That doesn't help it. It's the horse in Khandala. Ten lakh.
@@ -186,7 +186,7 @@ N051 · Now he does it without asking. But his sacks have a red stripe, you can 
 N052 · Everybody keeps his own, and he pays for the sorting and for any damage.
 > 7 C: "each keeps his own · BAILEE pays separation and damage"
 
-N053 · And now it's flour. Her fine flour in his coarse one, without a question. Nobody can get that apart any more.
+N053 · And now it's flour. Her fine flour in his coarse one, without a question. Nobody can get that apart any more. What does he owe her?
 > 7 C: "WITHOUT consent, can NOT be separated → ?" · H: 5 s
 
 N054 · Then he has to replace all of it for her.
@@ -216,19 +216,19 @@ N060 · Two. He says, the rain wasn't my fault. Does he pay for the forty?
 N061 · Yes. It wasn't agreed.
 > 8 C: "✓ UNAUTHORISED"
 
-N062 · Three. In his own shop, ten reels are eaten by mice, although he's set traps and locked up.
+N062 · Three. In his own shop, ten reels are eaten by mice, although he's set traps and locked up. Does he have to pay?
 > 8 C: "Q3. 10 reels, normal care taken → liable?" · H: 5 s
 
 N063 · No.
 > 8 C: "✗ ORDINARY PRUDENCE"
 
-N064 · Four. He's mixed twenty reels with his own, and nobody can tell them apart. She wasn't asked.
+N064 · Four. He's mixed twenty reels with his own, and nobody can tell them apart. She wasn't asked. What does he owe her?
 > 8 C: "Q4. inseparable, no consent → ?" · H: 4 s
 
 N065 · He pays for all twenty.
 > 8 C: "FULL compensation"
 
-N066 · Five. The dye that she gave him was poisonous. She knew it, and said nothing. He falls ill.
+N066 · Five. The dye that she gave him was poisonous. She knew it, and said nothing. He falls ill. Who's liable?
 > 8 C: "Q5. known fault hidden → ?" · H: 4 s
 
 N067 · She's liable.

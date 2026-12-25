@@ -197,7 +197,7 @@ N055 · Question two. And the ropes that are still on the machine?
 N056 · Hypothecation.
 > 8 C: "HYPOTHECATION"
 
-N057 · Question three. He doesn't pay. Zohra sells the ropes in the store on the next morning, without telling him.
+N057 · Question three. He doesn't pay. Zohra sells the ropes in the store on the next morning, without telling him. Is that sale good?
 > 8 C: "3. Sold the next day without notice?" · H: 5 s
 
 N058 · Wrong. Without reasonable notice, the sale is invalid.

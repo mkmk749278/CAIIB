@@ -40,7 +40,7 @@ N008 · No.
 > 2 C: "✗"
 
 N009 · It can own things, sue, and be sued. And a stamp of its own, the common seal, must it have that?
-> 2 C: "own property ✓ · sue, be sued ✓ · COMMON SEAL?" · H: 3 s
+> 2 C: "own property ✓ · sue, be sued ✓ · COMMON SEAL?" · H: 4 s
 
 N010 · Only if it wants.
 > 2 C: "OPTIONAL"
@@ -76,7 +76,7 @@ N019 · Two. And no upper limit.
 > 3 C: "2 · NO maximum ( section 6 )"
 
 N020 · How much capital at least?
-> 3 C: "MINIMUM contribution = ?" · H: 3 s
+> 3 C: "MINIMUM contribution = ?" · H: 4 s
 
 N021 · None at all.
 > 3 C: "none"
@@ -103,7 +103,7 @@ N028 · No. Human beings only.
 > 3 C: "✗ only INDIVIDUALS"
 
 N029 · But a company may be an ordinary partner?
-> 3 C: "COMPANY as an ordinary PARTNER → allowed?" · H: 3 s
+> 3 C: "COMPANY as an ordinary PARTNER → allowed?" · H: 4 s
 
 N030 · Yes.
 > 3 C: "✓ any INDIVIDUAL or BODY CORPORATE"
@@ -114,7 +114,7 @@ N031 · And number four. One of these two must've been in India for how many day
 N032 · A hundred twenty. In old books it says a hundred eighty-two.
 > 3 C: "120 DAYS · ✗ old 182"
 
-N033 · Now say all four. Partners, months alone, designated, days.
+N033 · Now four numbers. The least partners. The months that one may go on alone. The designated partners. And the days that one of them must be in India. How many each?
 > 3 C: "PARTNERS = ? · months ALONE = ? · DESIGNATED = ? · DAYS = ?" · H: 7 s
 
 N034 · Two, six, two, a hundred twenty.
@@ -124,7 +124,7 @@ N034 · Two, six, two, a hundred twenty.
 ## The brother in Dubai
 
 N035 · Nilofer's brother Imad lives in Dubai and would like to join. May he be a partner?
-> 4 C: "NRI as a PARTNER → allowed?" · H: 3 s
+> 4 C: "NRI as a PARTNER → allowed?" · H: 4 s
 
 N036 · Yes.
 > 4 C: "✓"
@@ -169,7 +169,7 @@ N048 · Somebody of unsound mind. An insolvent who isn't discharged. And one who
 > 5 C: "✗ UNSOUND mind · ✗ undischarged INSOLVENT · ✗ insolvency application PENDING"
 
 N049 · And a co-operative society, is that a body corporate here?
-> 5 C: "CO-OPERATIVE SOCIETY as partner → body corporate here?" · H: 3 s
+> 5 C: "CO-OPERATIVE SOCIETY as partner → body corporate here?" · H: 4 s
 
 N050 · No.
 > 5 C: "✗"
@@ -198,13 +198,13 @@ N056 · No.
 N057 · What does she get from it? If she forgets something, she only pays half the penalty.
 > 6 C: "benefit: HALF the penalty"
 
-N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings.
+N058 · The Government may raise these numbers. Up to five crore and fifty crore. But those are only the ceilings. Where do the limits for a small one stand today?
 > 6 C: "ceilings in the Act: ₹5 CRORE · ₹50 CRORE → today's limits?" · H: 4 s
 
 N059 · Twenty-five and forty lakh.
 > 6 C: "₹25 LAKH · ₹40 LAKH"
 
-N060 · And don't confuse it with the small company.
+N060 · And don't confuse it with the small company. What are its two numbers, and what are the two of the small LLP?
 > 6 C: "small COMPANY = ? · small LLP = ?" · H: 7 s
 
 N061 · Ten crore and a hundred crore. And twenty-five lakh and forty lakh.
@@ -234,8 +234,8 @@ N067 · Three. Suhas leaves. On the first of January Prema's alone. Until when i
 N068 · Till the end of June.
 > 7 C: "6 MONTHS → 30 JUNE"
 
-N069 · Four. A company wants to join as a partner.
-> 7 C: "Q4. = ?" · H: 3 s
+N069 · Four. A company wants to join as a partner. May it?
+> 7 C: "Q4. = ?" · H: 4 s
 
 N070 · It may.
 > 7 C: "✓"
@@ -250,37 +250,37 @@ N072 · No. It's inside the six months.
 ## The quick round
 
 N073 · Six short ones. One. The year of the Act?
-> 8 C: "Q1. = ?" · H: 3 s
+> 8 C: "Q1. = ?" · H: 4 s
 
 N074 · Two thousand eight.
 > 8 C: "2008"
 
 N075 · Two. The maximum number of partners?
-> 8 C: "Q2. = ?" · H: 3 s
+> 8 C: "Q2. = ?" · H: 4 s
 
 N076 · There's none.
 > 8 C: "none"
 
 N077 · Three. How many designated partners?
-> 8 C: "Q3. = ?" · H: 3 s
+> 8 C: "Q3. = ?" · H: 4 s
 
 N078 · Two.
 > 8 C: "2"
 
 N079 · Four. Does the Partnership Act apply?
-> 8 C: "Q4. = ?" · H: 3 s
+> 8 C: "Q4. = ?" · H: 4 s
 
 N080 · No.
 > 8 C: "✗"
 
 N081 · Five. A small LLP, the limit for turnover?
-> 8 C: "Q5. = ?" · H: 3 s
+> 8 C: "Q5. = ?" · H: 4 s
 
 N082 · Forty lakh.
 > 8 C: "₹40 LAKH"
 
 N083 · Six. How many months may one be alone?
-> 8 C: "Q6. = ?" · H: 3 s
+> 8 C: "Q6. = ?" · H: 4 s
 
 N084 · Six.
 > 8 C: "6"

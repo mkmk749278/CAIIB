@@ -204,7 +204,7 @@ N057 · Two. Is its core checked from the very first round on?
 N058 · No. That began with the first hundred fifty.
 > 7 C: "✗"
 
-N059 · Three. Sreejith wants to have the bond checked by the firm's own auditor's son.
+N059 · Three. Sreejith wants to have the bond checked by the firm's own auditor's son. May he?
 > 7 C: "Q3. reviewer = auditor's son → ?" · H: 4 s
 
 N060 · No. Independent.

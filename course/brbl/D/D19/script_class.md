@@ -27,17 +27,17 @@ N003 · Is it Raghu's problem, or Mr. Pinto's? Today you'll get two walls to loo
 N004 · You know the outer wall. Tengina's there for foods from coconut. Suppose it had ordered a cinema. What's a contract beyond the objects called, and what's it worth?
 > 2 C: "order for a CINEMA, beyond the OBJECTS = ? · worth = ?" · H: 5 s
 
-N005 · Ultra vires, and void.
+N005 · Ultra vires, and void. The old case for it is Ashbury, about a railway.
 > 2 C: "ULTRA VIRES = VOID from the beginning"
 
 N006 · In which Act does this idea live?
-> 2 C: "ULTRA VIRES belongs to which ACT?" · H: 3 s
+> 2 C: "ULTRA VIRES belongs to which ACT?" · H: 4 s
 
 N007 · In the Companies Act.
 > 2 C: "COMPANIES ACT, 2013 · objects clause, section 4"
 
 N008 · The members, all of them, say, but we like the cinema. Does that save it?
-> 2 C: "ALL shareholders approve → saved?" · H: 3 s
+> 2 C: "ALL shareholders approve → saved?" · H: 4 s
 
 N009 · No.
 > 2 C: "✗ can't be RATIFIED"
@@ -79,7 +79,7 @@ N020 · No, only his place in the line.
 > 3 C: "✗ without their security"
 
 N021 · So what's the first thing you read before you lend to a company?
-> 3 C: "before a loan to a company, read ?" · H: 3 s
+> 3 C: "before a loan to a company, read ?" · H: 4 s
 
 N022 · The objects in the memorandum.
 > 3 C: "OBJECTS in the MEMORANDUM"
@@ -112,7 +112,7 @@ N029 · That's called constructive notice.
 > 5 C: "CONSTRUCTIVE NOTICE"
 
 N030 · You lend for the cinema, and you say, I didn't know their objects. Does that help you?
-> 5 C: ""I didn't know their OBJECTS" → helps?" · H: 3 s
+> 5 C: ""I didn't know their OBJECTS" → helps?" · H: 4 s
 
 N031 · No.
 > 5 C: "✗"
@@ -123,14 +123,14 @@ N032 · Whom does constructive notice protect, the company or the outsider?
 N033 · The company.
 > 5 C: "the COMPANY, against outsiders"
 
-N034 · There's a third thing that you're taken to know. Another bank's got a charge on the biscuit oven, and it's registered.
+N034 · There's a third thing that you're taken to know. Another bank's got a charge on the biscuit oven, and it's registered. From which day are you taken to know it?
 > 5 C: "another bank's CHARGE is registered → you're taken to know it from ?" · H: 4 s
 
 N035 · From the day of its registration.
 > 5 C: "the date of REGISTRATION of the charge"
 
 N036 · And a certified copy from the Registrar, is it worth as much in court as the original?
-> 5 C: "CERTIFIED COPY from the Registrar → as evidence?" · H: 3 s
+> 5 C: "CERTIFIED COPY from the Registrar → as evidence?" · H: 4 s
 
 N037 · Just as much.
 > 5 C: "✓ as good as the ORIGINAL"
@@ -195,7 +195,7 @@ N054 · A forged resolution, very well done. Your bank noticed nothing. Does ind
 N055 · No. Something forged is nothing at all.
 > 7 C: "✗ FORGERY"
 
-N056 · And the director says, put the loan into my own account, please.
+N056 · And the director says, put the loan into my own account, please. Does the open door still protect you?
 > 7 C: "company loan to the DIRECTOR's own account → protected?" · H: 4 s
 
 N057 · Not then. You should've asked.
@@ -207,25 +207,25 @@ N057 · Not then. You should've asked.
 N058 · A case, five marks. In Davanagere, a mill that weaves cloth wants a loan. Rekha's the banker.
 > 8 C: "DAVANAGERE: a mill that weaves CLOTH · REKHA is the banker"
 
-N059 · One. The loan's for a new loom. The articles ask for a board resolution. She's shown one, properly signed, but the board had too few people that day.
+N059 · One. The loan's for a new loom. The articles ask for a board resolution. She's shown one, properly signed, but the board had too few people that day. May she trust it?
 > 8 C: "Q1. mill bound?" · H: 5 s
 
 N060 · Yes.
 > 8 C: "✓ INDOOR MANAGEMENT"
 
-N061 · Two. The loan's for a chit fund. It isn't in the objects.
+N061 · Two. The loan's for a chit fund. It isn't in the objects. What's the loan worth?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N062 · Void.
 > 8 C: "ULTRA VIRES"
 
-N063 · Three. She says, I hadn't seen the memorandum.
+N063 · Three. She says, I hadn't seen the memorandum. Does that help her?
 > 8 C: "Q3. = ?" · H: 4 s
 
 N064 · She's taken to have seen it.
 > 8 C: "CONSTRUCTIVE NOTICE"
 
-N065 · Four. The secretary's forged the resolution.
+N065 · Four. The secretary's forged the resolution. Does the open door protect her here?
 > 8 C: "Q4. mill bound?" · H: 4 s
 
 N066 · No.
@@ -241,37 +241,37 @@ N068 · The directors.
 ## The quick round
 
 N069 · Six short ones. One. The case for indoor management?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N070 · Turquand.
 > 9 C: "ROYAL BRITISH BANK v. TURQUAND"
 
 N071 · Two. The case for ultra vires?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N072 · Ashbury.
 > 9 C: "ASHBURY v. RICHE"
 
 N073 · Three. Knowledge of public papers is assumed. What's it called?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N074 · Constructive notice.
 > 9 C: "CONSTRUCTIVE NOTICE"
 
 N075 · Four. Can acts beyond the articles be ratified?
-> 9 C: "Q4. = ?" · H: 3 s
+> 9 C: "Q4. = ?" · H: 4 s
 
 N076 · Yes.
 > 9 C: "✓"
 
 N077 · Five. An ultra vires contract. Voidable or void?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N078 · Void.
 > 9 C: "VOID"
 
 N079 · Six. Whom does indoor management protect?
-> 9 C: "Q6. = ?" · H: 3 s
+> 9 C: "Q6. = ?" · H: 4 s
 
 N080 · Outsiders.
 > 9 C: "OUTSIDERS"
@@ -279,7 +279,7 @@ N080 · Outsiders.
 
 ## The second signature
 
-N081 · Raghu pays the machine. And Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
+N081 · Raghu pays for the machine. And Nagaveni, the second director, scolds him for half an hour. Tell me the three doctrines, each one with whom it protects, and the four times when the door doesn't help.
 > 10 C: "ULTRA VIRES? · CONSTRUCTIVE NOTICE? · INDOOR MANAGEMENT + 4 ✗?" · H: 22 s
 
 N082 · Beyond the objects it's void. What's public, you're taken to know, and that protects the company. What's inside, you may assume, and that protects you. But not if you knew better. Not with a forgery, or when it smelt. And not if you'd never read the articles.

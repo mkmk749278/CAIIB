@@ -101,7 +101,7 @@ N026 · Twelve by three, so E-B-I-T is four. Minus one is three. Twelve by three
 N027 · And the uncle with his preference shares? You divide his dividend by one minus the tax rate, and take it off the E-B-I-T together with the interest, just as last time.
 > 4 C: "DCL = CONTRIBUTION ÷ [EBIT − I − PD ÷ (1 − t)]"
 
-N028 · Contribution forty lakh, fixed costs twenty, interest five, preference dividend three point seven five, tax twenty-five per cent.
+N028 · Contribution forty lakh, fixed costs twenty, interest five, preference dividend three point seven five, tax twenty-five per cent. What's the financial leverage?
 > 4 C: "C 40 · F 20 · I 5 · PD 3.75 · t 25% (₹ lakh) → DCL?" · H: 28 s
 
 N029 · Three point seven five becomes five. Twenty, minus five, minus five, is ten. Forty by ten. Four.
@@ -146,7 +146,7 @@ N039 · Three sentences came together, and you say right or wrong. Financial lev
 N040 · Wrong. From interest.
 > 6 C: "✗ fixed FINANCIAL charges"
 
-N041 · Combined leverage shows how strongly the E-P-S reacts to the sales.
+N041 · Combined leverage shows how strongly the E-P-S reacts to the sales. Right or wrong?
 > 6 C: "2. DCL = sensitivity of EPS to sales?" · H: 5 s
 
 N042 · Right.

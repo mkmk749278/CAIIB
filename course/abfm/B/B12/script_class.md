@@ -105,7 +105,7 @@ N027 · The first brick is the naked business. As if Shailaja had no debts at al
 N028 · A bad business? Wait. The second brick, the tax that is saved because the machines are written off. Twelve. The third, the tax that interest saves. Eight.
 > 4 B: "2 DEPRECIATION tax shield +12 · 3 INTEREST tax shield +8"
 
-N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? What she pays back, one hundred and two, discounted at the normal ten.
+N029 · The fourth is the cheap loan. A crore for one year, at two per cent. Normally she would pay ten. So how much is this favour worth? What she pays back, one hundred and two, discounted at the normal ten. What's that worth today?
 > 4 C: "CONCESSIONARY loan ₹100 lakh, 2%, 1 year · normal rate 10%" · H: 14 s
 
 N030 · Ninety-two point seven three. She got a hundred, and gives back only ninety-two point seven three in today's money. A present of seven point two seven.
@@ -114,7 +114,7 @@ N030 · Ninety-two point seven three. She got a hundred, and gives back only nin
 N031 · And the last brick is taken away. The costs of raising the loan, one lakh.
 > 4 B: "ISSUE COSTS −1"
 
-N032 · Now add them.
+N032 · Now add them. What comes out?
 > 4 C: "−20 + 12 + 8 + 7.27 − 1 = ?" · H: 12 s
 
 N033 · Six point two seven. The naked business lost money, and yet the whole is worth it.

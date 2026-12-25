@@ -90,7 +90,7 @@ N023 · Second trap. In the paper it says, two people stand for it. Raghu signs.
 N024 · No. He wanted it only with two.
 > 3 C: "✗ not bound ( section 144 )"
 
-N025 · Third trap. The bank knows that Manjunath's stolen money before, from his last employer. It says nothing to Raghu.
+N025 · Third trap. The bank knows that Manjunath's stolen money before, from his last employer. It says nothing to Raghu. Is the guarantee good?
 > 3 C: "bank KNOWS a serious fact, stays SILENT → guarantee?" · H: 4 s
 
 N026 · The guarantee falls. It needn't tell every little thing, but that it must.
@@ -117,10 +117,10 @@ N031 · A year later Manjunath stops paying. Raghu says to Priyanka, first you g
 N032 · No. As soon as Manjunath's failed, the bank may go straight to Raghu. On the same day, without ever having sued Manjunath.
 > 4 C: "✗ bank may sue the SURETY DIRECTLY, at once on default"
 
-N033 · Because the Act says, his liability's exactly as large as the debtor's. In English it's one long word, and it's got to sit.
-> 4 C: "surety's liability is ? WITH the principal debtor's" · H: 4 s
+N033 · Because the Act says, his liability's exactly as large as the debtor's. In English it's one long word, co-extensive. If the bank forgives Manjunath the interest, does Raghu still owe it?
+> 4 C: "CO-EXTENSIVE: as large as the debtor's · bank forgives the INTEREST → surety still owes it?" · H: 4 s
 
-N034 · Co-extensive. Section a hundred twenty-eight.
+N034 · No. He never owes more than the debtor. Co-extensive, section a hundred twenty-eight.
 > 4 C: "CO-EXTENSIVE · SECTION 128"
 
 N035 · A asks B, lend C fifty thousand, I'll pay if he doesn't. C doesn't pay, and B sues A at once. Can A wriggle out of it?
@@ -171,7 +171,7 @@ N047 · No. For the bank both are debtors, first in line. What they agree in the
 N048 · Raghu asks, for how long does it hold, then? That depends. If he stands for one loan, one time, two lakh, that's a specific one.
 > 6 C: "one loan, once = SPECIFIC guarantee"
 
-N049 · But if Nagaveni has an account into which money comes and goes every day, and he stands for all of it, up to five lakh? In the exam it says, a guarantee that covers a series of transactions.
+N049 · But if Nagaveni has an account into which money comes and goes every day, and he stands for all of it, up to five lakh? In the exam it says, a guarantee that covers a series of transactions. What kind of guarantee is that?
 > 6 C: "guarantee for a SERIES of transactions, e.g. cash credit account = ?" · H: 4 s
 
 N050 · Continuing guarantee. Section a hundred twenty-nine.
@@ -219,13 +219,13 @@ N062 · Three. How much at most?
 N063 · Five lakh.
 > 7 C: "₹5 LAKH, her cap"
 
-N064 · Four. She says, I never got a rupee for it.
+N064 · Four. She says, I never got a rupee for it. Does that free her?
 > 7 C: "Q4. "I got nothing" → ?" · H: 5 s
 
 N065 · That doesn't matter. Sudhakar got the loan.
 > 7 C: "✓ valid: benefit to the DEBTOR"
 
-N066 · Five. Suppose she'd only signed ten months after the loan was paid out, and there was nothing new for Sudhakar.
+N066 · Five. Suppose she'd only signed ten months after the loan was paid out, and there was nothing new for Sudhakar. Would that count?
 > 7 C: "Q5. signed 10 months LATER, nothing new → ?" · H: 5 s
 
 N067 · Then it'd be void.

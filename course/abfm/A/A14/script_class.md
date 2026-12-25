@@ -212,13 +212,13 @@ N060 · Five disciplines. Each one wants to become better for himself. That is p
 N061 · You want the same thing together, shared vision. You think together, team learning. And the fifth holds all the others together. You see how your work touches the next room. Systems thinking.
 > 7 C: "… 3. SHARED VISION · 4. TEAM LEARNING · 5. SYSTEMS THINKING (the fifth, joins the others)"
 
-N062 · They like to describe a bank in trouble, and ask you what is missing. Marketing blames production, production blames finance, and everybody sees only his own room.
+N062 · They like to describe a bank in trouble, and ask you what is missing. Marketing blames production, production blames finance, and everybody sees only his own room. Which of the five is missing?
 > 7 C: "Departments blame each other, nobody sees the whole → missing discipline?" · H: 7 s
 
 N063 · Systems thinking.
 > 7 C: "Systems thinking"
 
-N064 · And in another one they all share one vision and work well in teams. But nobody does anything for himself, no course, no book.
+N064 · And in another one they all share one vision and work well in teams. But nobody does anything for himself, no course, no book. Which one's missing now?
 > 7 C: "Vision ✓ · teams ✓ · no one develops himself → missing?" · H: 6 s
 
 N065 · Personal mastery.

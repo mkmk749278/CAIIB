@@ -144,7 +144,7 @@ N039 · Then ninety days. And today, the fast track doesn't exist. A firm that o
 N040 · Swathi has been quiet. In our bank they say, nine out of ten don't make it. Is that true? Mr. Ponnappa gives her the calculator. Suppose a firm needs eight things to go right. A good product, a customer, money in time, and so on. And each one works out with eighty per cent. That's a lot, isn't it?
 > 5 C: "8 things must ALL go right · each 80%"
 
-N041 · But all eight must come true. So, zero point eight, multiplied by itself, eight times in all. Three seconds for each key.
+N041 · But all eight must come true. So, zero point eight, multiplied by itself, eight times in all. Three seconds for each key. What's the chance that all eight come true?
 > 5 C: "0.8 × 0.8 × … ( 8 times ) = ?" · H: 22 s
 
 N042 · Zero point one six eight. Not even seventeen per cent. Eighty per cent, eight times, and only every sixth firm lives.

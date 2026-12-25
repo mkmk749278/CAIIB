@@ -81,7 +81,7 @@ N020 · And if she'd promised a reward of two thousand?
 N021 · Then he can.
 > 3 C: "✓"
 
-N022 · May he sell it? Only if nobody can be found, or she doesn't want to pay, and one more condition. Either it's going bad, like fruit. Or his costs have grown up to a certain part of its value.
+N022 · May he sell it? Only if nobody can be found, or she doesn't want to pay, and one more condition. Either it's going bad, like fruit. Or his costs have grown up to a certain part of its value. How large a part?
 > 3 C: "may SELL if owner not found or won't pay, AND: goods PERISH, or lawful charges reach ? of the value" · H: 4 s
 
 N023 · Two thirds.
@@ -153,8 +153,8 @@ N041 · And he only has it if he's put labour or skill into them. Somebody who o
 N042 · No.
 > 6 C: "✗ needs LABOUR or SKILL"
 
-N043 · If the miller had said, pay me next month? Then he's given credit, and he can't keep it now.
-> 6 C: "gave CREDIT → lien?" · H: 3 s
+N043 · And if the miller had said, pay me next month? That's credit. Does he still have his lien today?
+> 6 C: "gave CREDIT → lien?" · H: 4 s
 
 N044 · Gone.
 > 6 C: "✗ waived"
@@ -165,7 +165,7 @@ N044 · Gone.
 N045 · And now you, Priyanka. Your bank has a much stronger right. A customer owes you something on his overdraft. And he's got a bond lying with you, for collection, for quite another reason. May you keep it for the overdraft?
 > 7 C: "customer owes on overdraft · his BOND is with the bank for collection → keep it for the overdraft?" · H: 5 s
 
-N046 · Yes. For everything he owes you. That's the general lien.
+N046 · Yes. For everything he owes you. That's the general lien, section a hundred seventy-one.
 > 7 C: "✓ GENERAL LIEN ( section 171 ): for the WHOLE balance owed"
 
 N047 · Who has it by law? Five kinds of people. The bank's one. The factor, that's a merchant who sells other people's goods. The one who owns the wharf in a harbour. The lawyer at the High Court. And the broker for policies.
@@ -180,10 +180,10 @@ N049 · The banker and the wharf owner. The others only have the small one.
 N050 · Can the miller get the great one, too? Only if she's agreed to it.
 > 7 C: "others: only by AGREEMENT"
 
-N051 · But the bank's lien has limits, and the exam asks for these. The sealed box in safe custody? That was given for a purpose.
-> 7 C: "bank's general lien on: SAFE CUSTODY box / LOCKER contents / a paper left by MISTAKE → ?" · H: 6 s
+N051 · But the bank's lien has limits, and the exam asks for these. The sealed box in safe custody. The things in the locker. A paper that somebody left on the counter by mistake. On which of them does the bank have its lien?
+> 7 C: "bank's general lien on: SAFE CUSTODY box / LOCKER contents / a paper left by MISTAKE → ?" · H: 7 s
 
-N052 · On none of the three.
+N052 · On none of the three. They came for another purpose, or for none at all.
 > 7 C: "✗ none: given for a SPECIFIC purpose, or left by mistake"
 
 N053 · And the bank's got one more thing over the miller. He may only keep. The bank may, after a fair notice, sell as well. That's why they call it an implied pledge.
@@ -213,13 +213,13 @@ N059 · Two. In the night a lorry rams it in his yard. Who may sue the driver?
 N060 · Both of them.
 > 8 C: "EITHER, section 180"
 
-N061 · Three. She pays forty thousand on Monday. On Thursday he still hasn't handed it over, and lightning strikes.
+N061 · Three. She pays forty thousand on Monday. On Thursday he still hasn't handed it over, and lightning strikes. Whose loss is it?
 > 8 C: "Q3. paid Monday, still kept, lightning Thursday → ?" · H: 5 s
 
 N062 · He bears it.
 > 8 C: "BASAVARAJ"
 
-N063 · Four. Her bank has her bonds for collection. She's behind with an overdraft.
+N063 · Four. Her bank has her bonds for collection. She's behind with an overdraft. What may the bank do with them?
 > 8 C: "Q4. bonds + overdraft → ?" · H: 4 s
 
 N064 · General lien.
@@ -247,7 +247,7 @@ N070 · Five.
 > 9 C: "5"
 
 N071 · Three. The section for it?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N072 · A hundred seventy-one.
 > 9 C: "171"

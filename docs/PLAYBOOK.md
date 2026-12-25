@@ -208,7 +208,7 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   4. fact sheets from primary texts, every quote checked by machine; the owner's copy of the book used only as a list of topics (never copied);
   5. the class plan: each class lists its syllabus ids, **every bank question it must answer**, today's question forms, the two ideas most easily confused, and its mind map. No question may be without a class;
   6. the script is written from that plan, so nothing is squeezed in later. It is accepted only when the words answer each listed question (quote each), every sum is solved twice, and the mind map is in;
-  7. a fresh listener who has seen nothing hears it: 8+ for clarity and flow, numbers spoken aloud and not only "on the board"; fix, then a second fresh listen;
+  7. a fresh listener who has seen nothing hears it: 8+ for clarity and flow, numbers spoken aloud and not only "on the board"; fix, then a second fresh listen by a DIFFERENT Gemini (`lock_class.py` checks it); before the first listen run `script_check.py` (no pause without a question) and `untaught.py` (nothing asked before it is taught, 25 Dec 2026);
   8. lock, then the voice page. One module at a time; a lesson is never called ready on the writer's own score.
 
 ## 5. Lesson design (proven on two samples: A1 and Incoterms; template locked 2026-11-20)

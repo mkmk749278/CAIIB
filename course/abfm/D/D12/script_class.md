@@ -240,7 +240,7 @@ N067 · Three. The program for the temperature was written by an outsider, witho
 N068 · A condition before closing. First his signature, then the money.
 > 9 C: "CONDITION PRECEDENT"
 
-N069 · Four. The fund wants the right to give the shares back to Janaki, with fifteen percent a year guaranteed.
+N069 · Four. The fund wants the right to give the shares back to Janaki, with fifteen percent a year guaranteed. May it have that?
 > 9 C: "Q4. foreign fund, guaranteed 15% → ?" · H: 5 s
 
 N070 · Not allowed. Fair value at most.

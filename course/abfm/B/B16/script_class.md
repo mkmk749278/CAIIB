@@ -62,13 +62,13 @@ N014 · What are the two worth today?
 N015 · Five each. Ten in all. Minus nine, there's one crore left.
 > 3 B: "5 + 5 − 9 = ₹1 crore = EXPECTED NPV"
 
-N016 · Now the swings. The first year, one point one. The second, one point two one. Bring them to today as well.
+N016 · Now the swings. The first year, one point one. The second, one point two one. Bring them to today as well. How much is each one worth today?
 > 3 C: "SD year 1: 1.1 ÷ 1.10 · SD year 2: 1.21 ÷ 1.21" · H: 9 s
 
 N017 · One each. And now comes the question on which everything hangs. How do you add two swings?
 > 3 B: "1.0 and 1.0"
 
-N018 · If the years know nothing of each other, a bad first year may be followed by a good second one. They partly cancel out. So one squares each, adds, and takes the root.
+N018 · If the years know nothing of each other, a bad first year may be followed by a good second one. They partly cancel out. So one squares each, adds, and takes the root. What's that?
 > 3 C: "INDEPENDENT years: √ ( 1² + 1² )" · H: 8 s
 
 N019 · One point four one.

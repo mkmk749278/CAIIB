@@ -58,7 +58,7 @@ N013 · Only the rest. Two years.
 > 3 C: "only the REST of the term"
 
 N014 · In old books it says, only in public companies. Today?
-> 3 C: "only PUBLIC companies?" · H: 3 s
+> 3 C: "only PUBLIC companies?" · H: 4 s
 
 N015 · Private ones, too, since two thousand eighteen.
 > 3 C: "✗ also PRIVATE, since 9 FEBRUARY 2018"
@@ -79,7 +79,7 @@ N019 · Three months.
 > 4 C: "ALTERNATE DIRECTOR ( 161 ( 2 ) ): absent 3 MONTHS or more"
 
 N020 · She comes back in January, on a Friday. What happens to the stand-in?
-> 4 C: "original director is BACK → alternate ?" · H: 3 s
+> 4 C: "original director is BACK → alternate ?" · H: 4 s
 
 N021 · He goes, that same day.
 > 4 C: "VACATES at once"
@@ -91,7 +91,7 @@ N023 · No. He has to be independent as well.
 > 4 C: "✗ must qualify as INDEPENDENT"
 
 N024 · May one man stand in for two directors?
-> 4 C: "one alternate for TWO directors → allowed?" · H: 3 s
+> 4 C: "one alternate for TWO directors → allowed?" · H: 4 s
 
 N025 · No.
 > 4 C: "✗"
@@ -105,13 +105,13 @@ N027 · She.
 
 ## One whom the bank sends
 
-N028 · And the fourth. Your bank's lent a lot, and by the contract it may send somebody to the table.
-> 5 C: "sent by a BANK, institution or GOVERNMENT = ? director" · H: 4 s
+N028 · And the fourth, the nominee director. Your bank's lent a lot, and by the contract it may send somebody to the table. Whom does he look after, only the bank, or the company too?
+> 4 C: "4 NOMINEE DIRECTOR: sent by a lender or the Government → looks after ?" · H: 4 s
 
-N029 · A nominee director.
+N029 · The company too. He's a director like the others.
 > 5 C: "NOMINEE DIRECTOR ( 161 ( 3 ) )"
 
-N030 · Now all four. A bank sends him. He's one more. He's there for somebody in Canada. He takes over a rest.
+N030 · Now all four. A bank sends him. He's one more. He's there for somebody in Canada. He takes over a rest. Which of the four is which?
 > 5 C: "sent by a BANK = ? · one MORE = ? · for someone ABROAD = ? · the REST of a term = ?" · H: 9 s
 
 N031 · Nominee, additional, alternate, casual vacancy.
@@ -124,13 +124,13 @@ N032 · Before anybody sits down, he needs three papers. A number, a declaration
 > 6 C: "before sitting down: DIN · DECLARATION not disqualified · written CONSENT"
 
 N033 · He gets the number from the Central Government. In how long?
-> 6 C: "DIN from the CENTRAL Government within ?" · H: 3 s
+> 6 C: "DIN from the CENTRAL Government within ?" · H: 4 s
 
 N034 · One month.
 > 6 C: "1 MONTH"
 
 N035 · He's going to be a director in three companies. How many numbers does he need?
-> 6 C: "3 companies → how many DINs?" · H: 3 s
+> 6 C: "3 companies → how many DINs?" · H: 4 s
 
 N036 · One. For life. A second one's punished.
 > 6 C: "1, for LIFE · a second one = penalty"
@@ -151,7 +151,7 @@ N040 · Yes.
 > 7 C: "✓"
 
 N041 · And one who works there full time, but only for one part, say for the factory?
-> 7 C: "full time in the company's EMPLOYMENT = ? director" · H: 3 s
+> 7 C: "full time in the company's EMPLOYMENT = ? director" · H: 4 s
 
 N042 · A whole-time director.
 > 7 C: "WHOLE-TIME DIRECTOR"
@@ -163,7 +163,7 @@ N044 · Five.
 > 7 C: "5 YEARS"
 
 N045 · And afterwards?
-> 7 C: "and again?" · H: 3 s
+> 7 C: "and again?" · H: 4 s
 
 N046 · Again five. But not decided too early. At the earliest one year before the end.
 > 7 C: "✓ again 5 · not earlier than 1 YEAR before the end"
@@ -175,13 +175,13 @@ N048 · In March twenty thirty.
 > 7 C: "MARCH 2030"
 
 N049 · Is it different in a private company?
-> 7 C: "PRIVATE company → different term?" · H: 3 s
+> 7 C: "PRIVATE company → different term?" · H: 4 s
 
 N050 · No, five there, too.
 > 7 C: "✗ also 5"
 
 N051 · A managing director and a manager, both at once?
-> 7 C: "MD and MANAGER at the same time → allowed?" · H: 3 s
+> 7 C: "MD and MANAGER at the same time → allowed?" · H: 4 s
 
 N052 · No. One or the other.
 > 7 C: "✗ only ONE of them"
@@ -214,7 +214,7 @@ N060 · Twelve. The RBI can make it longer.
 > 8 C: "12 YEARS · RBI may allow up to 15"
 
 N061 · Then he has to stay away for three years. And at the latest he goes at what age?
-> 8 C: "then 3 YEARS away · upper AGE = ?" · H: 3 s
+> 8 C: "then 3 YEARS away · upper AGE = ?" · H: 4 s
 
 N062 · Seventy.
 > 8 C: "70"
@@ -243,14 +243,14 @@ N068 · Three. A director dies, two years before the end. For how long's the new
 N069 · Two years.
 > 9 C: "2 YEARS, the rest"
 
-N070 · Four. The managing director's to be appointed for ten years.
+N070 · Four. The managing director's to be appointed for ten years. Is that possible?
 > 9 C: "Q4. = ?" · H: 4 s
 
 N071 · Not possible. Five.
 > 9 C: "✗ 5 at a time"
 
-N072 · Five. The State owns shares by law and sends an officer.
-> 9 C: "Q5. = ?" · H: 3 s
+N072 · Five. The State owns shares by law and sends an officer. What do you call him?
+> 9 C: "Q5. = ?" · H: 4 s
 
 N073 · A nominee director.
 > 9 C: "NOMINEE"
@@ -259,31 +259,31 @@ N073 · A nominee director.
 ## The quick round
 
 N074 · Six short ones. One. Who appoints an additional director?
-> 10 C: "Q1. = ?" · H: 3 s
+> 10 C: "Q1. = ?" · H: 4 s
 
 N075 · The board.
 > 10 C: "BOARD"
 
 N076 · Two. How many DINs may a person have?
-> 10 C: "Q2. = ?" · H: 3 s
+> 10 C: "Q2. = ?" · H: 4 s
 
 N077 · One.
 > 10 C: "1"
 
 N078 · Three. The form for the consent?
-> 10 C: "Q3. = ?" · H: 3 s
+> 10 C: "Q3. = ?" · H: 4 s
 
 N079 · DIR-two.
 > 10 C: "DIR-2"
 
 N080 · Four. A stand-in for a director abroad is called?
-> 10 C: "Q4. = ?" · H: 3 s
+> 10 C: "Q4. = ?" · H: 4 s
 
 N081 · Alternate director.
 > 10 C: "ALTERNATE"
 
 N082 · Five. The longest single term of a whole-time director?
-> 10 C: "Q5. = ?" · H: 3 s
+> 10 C: "Q5. = ?" · H: 4 s
 
 N083 · Five years.
 > 10 C: "5 YEARS"

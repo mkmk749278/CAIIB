@@ -63,19 +63,19 @@ N014 · Nothing. No fixed interest, no end date.
 N015 · Akash opens his laptop. Then I calculate it properly, and then we have the truth. He believes three things that many believe. Say each time whether it's true.
 > 3 C: "MYTHS of valuation"
 
-N016 · One. A valuation made with numbers is objective.
+N016 · One. A valuation made with numbers is objective. True?
 > 3 C: "1. Uses numbers, so it is objective?" · H: 5 s
 
 N017 · No. Behind each number stands somebody who guessed it. And he often knows already what should come out.
 > 3 C: "✗ inputs are SUBJECTIVE, the analyst has a BIAS"
 
-N018 · Two. A good valuation from six months ago still holds today.
+N018 · Two. A good valuation from six months ago still holds today. True?
 > 3 C: "2. A good valuation is timeless?" · H: 5 s
 
 N019 · No. A new competitor, higher interest rates, and it's old.
 > 3 C: "✗ changes with firm, sector and interest-rate NEWS"
 
-N020 · Three. The more numbers go in, the better.
+N020 · Three. The more numbers go in, the better. True?
 > 3 C: "3. More inputs, more accurate?" · H: 5 s
 
 N021 · No again. With each number another mistake can creep in. Take as few as you need. This is called the principle of parsimony.

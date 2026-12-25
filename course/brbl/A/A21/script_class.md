@@ -188,7 +188,7 @@ N052 · Question four. Whom must they ask before the issue?
 N053 · Consult the RBI, and get the sanction of the Central Government.
 > 7 C: "RBI consulted · Central Government's previous sanction"
 
-N054 · Question five. For the Board they have found a chartered accountant with twelve years of experience.
+N054 · Question five. For the Board they have found a chartered accountant with twelve years of experience. Is that enough?
 > 7 C: "5. Chartered Accountant, 12 years → ?" · H: 5 s
 
 N055 · Not enough. Fifteen.

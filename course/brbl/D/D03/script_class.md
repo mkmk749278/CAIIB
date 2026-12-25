@@ -135,7 +135,7 @@ N036 · Now the other one. Your grandfather has a policy with L-I-C. He dies, an
 N037 · No. You can't make good a life. A fixed sum was promised. So life insurance is no indemnity.
 > 5 C: "✗ LIFE insurance · ✗ personal ACCIDENT insurance"
 
-N038 · Sort them. A godown against fire. A life. A ship.
+N038 · Sort them. A godown against fire. A life. A ship. Which of them are indemnities?
 > 5 C: "godown, fire = ? · a life = ? · a ship = ?" · H: 6 s
 
 N039 · Yes, no, yes.

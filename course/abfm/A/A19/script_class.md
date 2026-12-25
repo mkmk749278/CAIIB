@@ -89,7 +89,7 @@ N023 · Expectancy. However hard he tries, it won't work. And so the finest bonu
 N024 · Now with numbers, so take your calculator. Shilpa believes with zero point eight that she can do it. Three things may follow from it. A bonus, with a value of zero point nine, and it is zero point nine sure. A promotion, value zero point seven, but only zero point five sure.
 > 3 C: "E = 0.8 · bonus: V 0.9, I 0.9 · promotion: V 0.7, I 0.5"
 
-N025 · And her colleagues will be jealous. That has a value of minus zero point four, and it is zero point three sure. For each of the three, multiply the value by how sure it is. Then add up. And what comes out, times zero point eight.
+N025 · And her colleagues will be jealous. That has a value of minus zero point four, and it is zero point three sure. For each of the three, multiply the value by how sure it is. Then add up. And what comes out, times zero point eight. How much is it in the end?
 > 3 C: "Jealousy: V −0.4, I 0.3 · F = E × Σ(V × I) = ?" · H: 28 s
 
 N026 · Zero point eight one, plus zero point three five, minus zero point one two. That is one point zero four. Times zero point eight, it is about zero point eight three.
@@ -161,7 +161,7 @@ N044 · Variety, do you need different skills for it? Identity, do you see it fr
 N045 · And there is a formula for it, the motivating potential score. The first three are averaged. The last two are multiplied with it, so they weigh more.
 > 6 C: "MPS = (variety + identity + significance) ÷ 3 × autonomy × feedback"
 
-N046 · Variety six, identity five, significance four. Autonomy six, feedback four. First the average of the first three, then times autonomy and times feedback.
+N046 · Variety six, identity five, significance four. Autonomy six, feedback four. First the average of the first three, then times autonomy and times feedback. What's the score?
 > 6 C: "(6 + 5 + 4) ÷ 3 × 6 × 4 = ?" · H: 11 s
 
 N047 · Five, times six, times four. One hundred and twenty.

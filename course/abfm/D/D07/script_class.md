@@ -252,7 +252,7 @@ N072 · Six short ones. One. The founder keeps a hundred percent. Which stage?
 N073 · Bootstrapping.
 > 8 C: "BOOTSTRAPPING"
 
-N074 · Two. Known product, slower growth, steady margins.
+N074 · Two. Known product, slower growth, steady margins. Which stage?
 > 8 C: "Q2. = ?" · H: 4 s
 
 N075 · Maturity.

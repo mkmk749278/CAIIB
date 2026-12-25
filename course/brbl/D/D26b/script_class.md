@@ -30,7 +30,7 @@ N004 · An ordinary partner looks after his work. A designated partner does this
 N005 · All the papers for the authorities. And if there's a penalty on the LLP, he's liable for it, too.
 > 2 C: "all legal FILINGS + liable for PENALTIES on the LLP ( section 8 )"
 
-N006 · When he's appointed he must first say yes. How many days do they then have to tell the Registrar?
+N006 · When he's appointed he must first say yes, and he gets a number of his own, the D-P-I-N. How many days do they then have to tell the Registrar?
 > 2 C: "appointed, consents → tell the REGISTRAR within ? days" · H: 4 s
 
 N007 · Thirty.
@@ -76,7 +76,7 @@ N019 · Half. Seven thousand five hundred.
 > 3 B: "₹7,500"
 
 N020 · And who else gets this half?
-> 3 C: "half also for ?" · H: 3 s
+> 3 C: "half also for ?" · H: 4 s
 
 N021 · Start-ups.
 > 3 C: "START-UP LLPs"
@@ -130,7 +130,7 @@ N035 · Three quarters.
 > 5 C: "3/4"
 
 N036 · And within how many days does this go to the Registrar?
-> 5 C: "→ REGISTRAR within ? days" · H: 3 s
+> 5 C: "→ REGISTRAR within ? days" · H: 4 s
 
 N037 · Thirty.
 > 5 C: "30 DAYS, Form 1"
@@ -157,7 +157,7 @@ N044 · Or the Tribunal finds, it's just and fair. You know that from the firm.
 > 5 C: "JUST and EQUITABLE"
 
 N045 · Does it close by itself if one partner's insolvent?
-> 5 C: "one partner INSOLVENT → closed?" · H: 3 s
+> 5 C: "one partner INSOLVENT → closed?" · H: 4 s
 
 N046 · No.
 > 5 C: "✗"
@@ -192,7 +192,7 @@ N054 · Four. They want to close. How many of the ten must be for it?
 N055 · Eight.
 > 6 B: "8"
 
-N056 · Five. The penalty would be eight thousand, but they're a start-up.
+N056 · Five. The penalty would be eight thousand, but they're a start-up. How much do they pay?
 > 6 B: "Q5. half = ?" · H: 4 s
 
 N057 · Four thousand.
@@ -202,31 +202,31 @@ N057 · Four thousand.
 ## The quick round
 
 N058 · Six short ones. One. Days to fill the vacancy?
-> 7 C: "Q1. = ?" · H: 3 s
+> 7 C: "Q1. = ?" · H: 4 s
 
 N059 · Thirty.
 > 7 C: "30"
 
 N060 · Two. The penalty per day?
-> 7 C: "Q2. = ?" · H: 3 s
+> 7 C: "Q2. = ?" · H: 4 s
 
 N061 · A hundred rupees.
 > 7 C: "₹100"
 
 N062 · Three. An appeal goes to?
-> 7 C: "Q3. = ?" · H: 3 s
+> 7 C: "Q3. = ?" · H: 4 s
 
 N063 · The Regional Director.
 > 7 C: "REGIONAL DIRECTOR"
 
 N064 · Four. Voluntary closing needs?
-> 7 C: "Q4. = ?" · H: 3 s
+> 7 C: "Q4. = ?" · H: 4 s
 
 N065 · Three quarters.
 > 7 C: "3/4"
 
 N066 · Five. The number that every designated partner has?
-> 7 C: "Q5. = ?" · H: 3 s
+> 7 C: "Q5. = ?" · H: 4 s
 
 N067 · A DPIN.
 > 7 C: "DPIN"

@@ -122,7 +122,7 @@ N032 · Twelfth of November, plus three. The fifteenth of November.
 N033 · If there's no such day in the month, take the last one. Twenty-ninth of January, one month. That's the twenty-eighth of February, and with grace the third of March.
 > 5 B: "29 JAN + 1 month = 28 FEB · + 3 = 3 MARCH"
 
-N034 · If it says days, you don't count the first day. A bill of the fifth of March, thirty days.
+N034 · If it says days, you don't count the first day. A bill of the fifth of March, thirty days. On which day does it fall due?
 > 5 C: "Bill 5 March · 30 days → due?" · H: 12 s
 
 N035 · Fourth of April. Plus three, the seventh.

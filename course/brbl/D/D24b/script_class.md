@@ -31,19 +31,19 @@ N005 · No.
 > 2 C: "✗"
 
 N006 · And if he misses all of them, for twelve months?
-> 2 C: "misses ALL for 12 MONTHS → ?" · H: 3 s
+> 2 C: "misses ALL for 12 MONTHS → ?" · H: 4 s
 
 N007 · Then his chair's empty, by itself.
 > 2 C: "✓ office VACANT automatically ( section 167 )"
 
-N008 · And Mr. Pinto had excused himself each time, and the board had said, that's fine.
+N008 · And Mr. Pinto had excused himself each time, and the board had said, that's fine. Does that save his chair?
 > 2 C: "with LEAVE of absence each time → saved?" · H: 4 s
 
 N009 · It doesn't save him. With leave or without.
 > 2 C: "✗ with or WITHOUT leave"
 
 N010 · So is Mr. Pinto still a director?
-> 2 C: "MR. PINTO, absent from ALL for a year, excused → director?" · H: 3 s
+> 2 C: "MR. PINTO, absent from ALL for a year, excused → director?" · H: 4 s
 
 N011 · No.
 > 2 C: "✗"
@@ -85,7 +85,7 @@ N021 · Five.
 > 4 C: "5 YEARS"
 
 N022 · And if it was seven years of prison, or longer?
-> 4 C: "prison 7 YEARS or more → barred for ?" · H: 3 s
+> 4 C: "prison 7 YEARS or more → barred for ?" · H: 4 s
 
 N023 · For life.
 > 4 C: "for LIFE"
@@ -100,7 +100,7 @@ N026 · Or it's owed its depositors money for one year, or its debentures, or a 
 > 4 C: "or defaults 1 YEAR on DEPOSITS · DEBENTURES · declared DIVIDEND"
 
 N027 · Then all its directors are barred for how long?
-> 4 C: "→ its directors barred for ?" · H: 3 s
+> 4 C: "→ its directors barred for ?" · H: 4 s
 
 N028 · Five years.
 > 4 C: "5 YEARS"
@@ -112,7 +112,7 @@ N029 · And they lose their chairs in the other companies, but not in this one. 
 ## Must he own shares?
 
 N030 · Must a director own shares of the company?
-> 5 C: "must a DIRECTOR hold SHARES?" · H: 3 s
+> 5 C: "must a DIRECTOR hold SHARES?" · H: 4 s
 
 N031 · Not by the Act of today.
 > 5 C: "✗ no QUALIFICATION SHARES in the 2013 Act"
@@ -133,7 +133,7 @@ N035 · Twenty.
 > 6 C: "20 ( section 165 )"
 
 N036 · And of these how many public ones?
-> 6 C: "of these PUBLIC at most ?" · H: 3 s
+> 6 C: "of these PUBLIC at most ?" · H: 4 s
 
 N037 · Ten.
 > 6 C: "10"
@@ -151,13 +151,13 @@ N041 · Ten already. No.
 > 6 B: "10 ✗ full"
 
 N042 · Do stand-in chairs count, too?
-> 6 C: "ALTERNATE seats count?" · H: 3 s
+> 6 C: "ALTERNATE seats count?" · H: 4 s
 
 N043 · Yes.
 > 6 C: "✓"
 
 N044 · Members may set a smaller number for their own directors. By which resolution?
-> 6 C: "members fix a SMALLER number → by ?" · H: 3 s
+> 6 C: "members fix a SMALLER number → by ?" · H: 4 s
 
 N045 · A special one.
 > 6 C: "SPECIAL RESOLUTION"
@@ -181,7 +181,7 @@ N050 · And all those who only come to the meetings, together? One per cent, if 
 > 7 C: "NON-EXECUTIVE directors together 1 % · 3 % if there's no managing director"
 
 N051 · Is the fee for a meeting inside that?
-> 7 C: "SITTING FEES inside these limits?" · H: 3 s
+> 7 C: "SITTING FEES inside these limits?" · H: 4 s
 
 N052 · No, it comes on top.
 > 7 C: "✗ outside"
@@ -199,7 +199,7 @@ N055 · Since the sixth. The later of the two dates counts.
 > 8 C: "the LATER: 6 JUNE ( section 168 )"
 
 N056 · And what was done wrong while he was there, does it follow him?
-> 8 C: "offences during his time → still liable?" · H: 3 s
+> 8 C: "offences during his time → still liable?" · H: 4 s
 
 N057 · Yes.
 > 8 C: "✓"
@@ -214,7 +214,7 @@ N060 · But it has to be announced beforehand in a special way, and he has to be
 > 8 C: "+ SPECIAL NOTICE + he must be HEARD"
 
 N061 · Can they put him back in on the same day as a gap filler?
-> 8 C: "removed one re-appointed by the board → allowed?" · H: 3 s
+> 8 C: "removed one re-appointed by the board → allowed?" · H: 4 s
 
 N062 · No.
 > 8 C: "✗"
@@ -235,13 +235,13 @@ N066 · Of the workers, the town and the environment as well.
 > 9 C: "✗ also EMPLOYEES · COMMUNITY · ENVIRONMENT"
 
 N067 · He's made a lakh for himself out of his chair. What happens?
-> 9 C: "UNDUE GAIN of ₹1 LAKH → ?" · H: 3 s
+> 9 C: "UNDUE GAIN of ₹1 LAKH → ?" · H: 4 s
 
 N068 · He gives as much to the company.
 > 9 C: "pays an EQUAL sum to the company"
 
 N069 · And may he hand his chair on to his son?
-> 9 C: "ASSIGN his office to another → ?" · H: 3 s
+> 9 C: "ASSIGN his office to another → ?" · H: 4 s
 
 N070 · Never. That's void.
 > 9 C: "✗ VOID"
@@ -252,7 +252,7 @@ N070 · Never. That's void.
 N071 · A case, five marks. In Hosanagara, a public company weaves mats. Suma and Dev are two of its directors.
 > 10 C: "HOSANAGARA: PUBLIC company, MATS · directors SUMA, DEV"
 
-N072 · One. Suma's missed all the meetings for thirteen months, with leave.
+N072 · One. Suma's missed all the meetings for thirteen months, with leave. What's happened to her chair?
 > 10 C: "Q1. = ?" · H: 4 s
 
 N073 · Her chair's empty.
@@ -264,7 +264,7 @@ N074 · Two. Dev was in prison for eight months, and came out two years ago. Can
 N075 · No. Three more years to go.
 > 10 C: "✗ 5 YEARS after release"
 
-N076 · Three. The members want to remove one. Fifty-five per cent are for it.
+N076 · Three. The members want to remove one. Fifty-five per cent are for it. Is that enough?
 > 10 C: "Q3. enough?" · H: 4 s
 
 N077 · Yes.
@@ -276,7 +276,7 @@ N078 · Four. A net profit of one crore. The most for the only managing director
 N079 · Five lakh.
 > 10 B: "₹5 LAKH"
 
-N080 · Five. A new one owns no shares. The articles don't say anything.
+N080 · Five. A new one owns no shares. The articles don't say anything. May she still be a director?
 > 10 C: "Q5. = ?" · H: 4 s
 
 N081 · That's all right.
@@ -286,37 +286,37 @@ N081 · That's all right.
 ## The quick round
 
 N082 · Six short ones. One. The most companies for one director?
-> 11 C: "Q1. = ?" · H: 3 s
+> 11 C: "Q1. = ?" · H: 4 s
 
 N083 · Twenty.
 > 11 C: "20"
 
 N084 · Two. The pay of all the managers together, at the most?
-> 11 C: "Q2. = ?" · H: 3 s
+> 11 C: "Q2. = ?" · H: 4 s
 
 N085 · Eleven per cent.
 > 11 C: "11 %"
 
 N086 · Three. No accounts for three years. Barred for?
-> 11 C: "Q3. = ?" · H: 3 s
+> 11 C: "Q3. = ?" · H: 4 s
 
 N087 · Five years.
 > 11 C: "5 YEARS"
 
 N088 · Four. A resignation counts from which date?
-> 11 C: "Q4. = ?" · H: 3 s
+> 11 C: "Q4. = ?" · H: 4 s
 
 N089 · The later one.
 > 11 C: "LATER"
 
 N090 · Five. Prison from which length on empties the chair?
-> 11 C: "Q5. = ?" · H: 3 s
+> 11 C: "Q5. = ?" · H: 4 s
 
 N091 · Six months.
 > 11 C: "6 MONTHS"
 
 N092 · Six. Is it compulsory to hold qualification shares?
-> 11 C: "Q6. = ?" · H: 3 s
+> 11 C: "Q6. = ?" · H: 4 s
 
 N093 · No.
 > 11 C: "✗"

@@ -228,7 +228,7 @@ N065 · One. Can the dealer get his money by this paper?
 N066 · No. Void from the beginning, even though he lied.
 > 7 C: "✗ VOID AB INITIO, no estoppel"
 
-N067 · Two. Next month he's eighteen, and writes, I stand by it.
+N067 · Two. Next month he's eighteen, and writes, I stand by it. Does that make it good?
 > 7 C: "Q2. confirms at 18 → ?" · H: 4 s
 
 N068 · That doesn't help.
@@ -240,13 +240,13 @@ N069 · Three. The second paper. A trader signed away seventy-five thousand, bec
 N070 · Coercion, voidable.
 > 7 C: "COERCION · VOIDABLE"
 
-N071 · Four. The third paper. Somebody wants a loan for buttons made of ivory.
+N071 · Four. The third paper. Somebody wants a loan for buttons made of ivory. What about the purchase, and the loan?
 > 7 C: "Q4. loan for IVORY buttons → ?" · H: 5 s
 
 N072 · Forbidden goods. The purchase is void, and so is the loan if you know about it.
 > 7 C: "ILLEGAL · loan tainted"
 
-N073 · Five. A weaver's loan ran out of time two years ago. Now he signs that he'll pay.
+N073 · Five. A weaver's loan ran out of time two years ago. Now he signs that he'll pay. Does his promise count?
 > 7 C: "Q5. signed promise for a TIME-BARRED loan → ?" · H: 4 s
 
 N074 · That counts.
@@ -255,7 +255,7 @@ N074 · That counts.
 
 ## The quick round
 
-N075 · Six short ones. One. Usually ill in his mind, signs in a clear hour.
+N075 · Six short ones. One. Usually ill in his mind, signs in a clear hour. Is that valid?
 > 8 C: "Q1. = ?" · H: 3 s
 
 N076 · Valid.

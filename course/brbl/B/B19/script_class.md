@@ -101,7 +101,7 @@ N026 · She gave it to us so that we keep it safe. Not as security. This is safe
 N027 · No. Whoever takes something with the words, I'll look after it for you, can't suddenly say, now it's mine.
 > 4 C: "✗ SAFE CUSTODY · ✗ contents of a LOCKER"
 
-N028 · A customer goes, and forgets his bag with bonds on the counter.
+N028 · A customer goes, and forgets his bag with bonds on the counter. Lien?
 > 4 C: "Left behind by MISTAKE → lien?" · H: 5 s
 
 N029 · Not that either. It never came into the hands of the bank as business.
@@ -197,25 +197,25 @@ N055 · Yes. Because now the claim of the firm is his alone.
 N056 · Five marks from the hills. Ismail owes the Hattiangadi Hill Bank two lakh, since April. Betty looks at what of his lies with the bank.
 > 7 C: "Case · Hattiangadi Hill Bank · Ismail owes ₹2 lakh, due · Betty"
 
-N057 · Question one. Shares, that he left for an overdraft, which is long paid.
+N057 · Question one. Shares, that he left for an overdraft, which is long paid. May the bank keep them?
 > 7 C: "1. Shares left for an old overdraft, now closed → lien?" · H: 6 s
 
 N058 · Yes. General lien.
 > 7 C: "✓ s. 171"
 
-N059 · Question two. His wife's bracelets, in a locker.
+N059 · Question two. His wife's bracelets, in a locker. May it keep those?
 > 7 C: "2. Bracelets in a LOCKER?" · H: 4 s
 
 N060 · No.
 > 7 C: "✗"
 
-N061 · Question three. A savings account of his own, with sixty thousand, in another branch.
+N061 · Question three. A savings account of his own, with sixty thousand, in another branch. May it take from that one?
 > 7 C: "3. Own savings ₹60,000, another branch → set-off?" · H: 5 s
 
 N062 · Yes.
 > 7 C: "✓"
 
-N063 · Question four. An account together with his brother.
+N063 · Question four. An account together with his brother. May it take from that one?
 > 7 C: "4. JOINT account with his brother?" · H: 4 s
 
 N064 · No.

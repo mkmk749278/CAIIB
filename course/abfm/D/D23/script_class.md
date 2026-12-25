@@ -180,7 +180,7 @@ N049 · One. Can they do that on the exchange in Mumbai?
 N050 · No. In GIFT City, or abroad.
 > 7 C: "✗ · GIFT CITY or abroad"
 
-N051 · Two. Bhavin says, then I'll use an S-P-V.
+N051 · Two. Bhavin says, then I'll use an S-P-V. Does that help him?
 > 7 C: "Q2. SPV instead?" · H: 5 s
 
 N052 · That doesn't get him to any exchange. It's only a box for one project.

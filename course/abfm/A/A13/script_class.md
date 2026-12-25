@@ -281,7 +281,7 @@ N080 · One. The bank writes to a good officer of another bank, we would like to
 N081 · Reverse recruiting.
 > 10 C: "Reverse"
 
-N082 · Two. A sheet at the gate, workers for today.
+N082 · Two. A sheet at the gate, workers for today. What's that called?
 > 10 C: "Q2. Notice at the gate, daily wages → ?" · H: 5 s
 
 N083 · Direct recruitment.

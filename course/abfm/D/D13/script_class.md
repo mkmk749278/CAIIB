@@ -33,7 +33,7 @@ N005 · What does this test show? That the machine feels something? Or only that
 N006 · Only the second. It tests what you see, not what's inside.
 > 2 C: "tests BEHAVIOUR, not consciousness"
 
-N007 · Six years later, ten men meet for a summer at a college in America, in Dartmouth. The one who invited them needed a name for the thing, for the application. He wrote, artificial intelligence. His name was John McCarthy.
+N007 · Six years later, ten men meet for a summer at a college in America, in Dartmouth. The one who invited them needed a name for the new field, to ask for the money. He wrote, artificial intelligence. His name was John McCarthy.
 > 2 C: "DARTMOUTH, 1956 · JOHN McCARTHY coined "ARTIFICIAL INTELLIGENCE" → FATHER OF AI"
 
 N008 · So, one with the test, one with the name. Whom does the exam call the father of artificial intelligence?
@@ -42,7 +42,7 @@ N008 · So, one with the test, one with the name. Whom does the exam call the fa
 N009 · McCarthy. Nineteen fifty-six, the name. Turing, nineteen fifty, the test.
 > 2 C: "McCARTHY 1956 · TURING 1950"
 
-N010 · Three years after that, a man writes a program that plays draughts against itself, until it plays better than he does. Arthur Samuel. He called it machine learning.
+N010 · In nineteen fifty-nine a man writes a program that plays draughts against itself, until it plays better than he does. His name was Arthur Samuel, and he called it machine learning.
 > 2 C: "ARTHUR SAMUEL, 1959: "MACHINE LEARNING" · a draughts program that improves by itself"
 
 N011 · Test, name, learning. Three men. Put them in place.
@@ -87,14 +87,14 @@ N021 · From now on they played against people. Nineteen ninety-seven, chess. Th
 N022 · Twenty eleven, a quiz on American television. The machine was called Watson. From the same house, I-B-M.
 > 4 C: "WATSON ( IBM ), 2011: won the quiz JEOPARDY"
 
-N023 · Twenty twelve, pictures. A program recognised cats, ships and mushrooms much better than all before. With it, deep learning began. And in twenty sixteen a machine won at Go, a game that's much larger than chess.
+N023 · Twenty twelve, pictures. A program recognised cats, ships and mushrooms much better than all before. With it, deep learning began. And in twenty sixteen a machine called AlphaGo won at Go, a game that's much larger than chess.
 > 4 C: "ALEXNET, 2012: images, start of DEEP LEARNING · ALPHAGO, 2016: beat LEE SEDOL at GO"
 
-N024 · And the fourth is not a game. Twenty seventeen, a new building plan for machines that work with language. The transformer. Every chat program on your telephone stands on it today.
+N024 · And then something that isn't a game. Twenty seventeen, a new building plan for machines that work with language. The transformer. Every chat program on your telephone stands on it today.
 > 4 C: "TRANSFORMER, 2017 → language models, chat assistants"
 
-N025 · Chess, quiz, Go. Which machine belongs to which?
-> 4 C: "CHESS = ? · QUIZ = ? · GO = ?" · H: 7 s
+N025 · One learned nothing and only calculated. One won a quiz. One won at a game larger than chess. Which three machines?
+> 4 C: "only calculated = ? · quiz = ? · larger than chess = ?" · H: 7 s
 
 N026 · Deep Blue, Watson, AlphaGo.
 > 4 C: "DEEP BLUE · WATSON · ALPHAGO"
@@ -105,8 +105,8 @@ N026 · Deep Blue, Watson, AlphaGo.
 N027 · What can such a thing do? Four things, and you can do all four as well. You see and hear. You plan. You learn. You talk.
 > 5 C: "4 ABILITIES: PERCEPTION ( see, hear ) · REASONING, PLANNING · LEARNING · LANGUAGE"
 
-N028 · The seeing has a name that you must know. In a factory a camera looks at every bottle and throws out the crooked one. In the exam there's a gap. A-I uses, blank, to recognise objects. What goes in?
-> 5 C: "camera finds the crooked bottle · "AI uses ______ to recognise objects"" · H: 5 s
+N028 · The seeing has a name that you must know, computer vision. In a factory a camera looks at every bottle and throws out the crooked one. In the exam there's a gap. A-I uses, blank, to recognise objects. Computer vision, or machine translation?
+> 5 C: "COMPUTER VISION · "AI uses ______ to recognise objects"" · H: 4 s
 
 N029 · Computer vision. In Thulir's dryer it's the same.
 > 5 C: "COMPUTER VISION"
@@ -123,10 +123,10 @@ N032 · And who decides in the hospital in the end?
 N033 · The doctor. The machine points at it, a person signs.
 > 5 C: "a HUMAN decides"
 
-N034 · In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers. On the field a drone sees which row of plants is ill.
+N034 · In the factory it listens to a motor, and says, in nine days the bearing will break. In the shop it changes the price when it rains. On the road it steers, and there are levels for that, from nought to five. At five there's no driver any more. On the field a drone sees which row of plants is ill.
 > 5 C: "factory: PREDICTIVE MAINTENANCE · shop: DYNAMIC PRICING · road: self-driving, levels 0 to 5 · field: PRECISION AGRICULTURE"
 
-N035 · You repair a machine every six months, whether it needs it or not. You repair it when the numbers show that it'll break soon. Which one is the predictive?
+N035 · You repair a machine every six months, whether it needs it or not. Or you repair it when the numbers show that it'll break soon. Which one is predictive maintenance?
 > 5 C: "every 6 months · when the data warns → PREDICTIVE = ?" · H: 5 s
 
 N036 · The second.
@@ -135,7 +135,7 @@ N036 · The second.
 N037 · And there's a danger in the office. A program sorts applications. It learned from the last twenty years, and in these twenty years the boss only took men. What does it do now?
 > 5 C: "trained on 20 years of hiring only MEN → result?" · H: 6 s
 
-N038 · It sorts out the women. It learned the prejudice with it. That's called bias.
+N038 · It rejects the women. It learned the prejudice from the old data. That's called bias.
 > 5 C: "BIAS: learns the past, with its mistakes"
 
 N039 · And can one of these machines do everything? The camera sees chillies and knows nothing about bearings. All that exists today can do one thing well. That's called narrow or weak A-I.
@@ -144,28 +144,28 @@ N039 · And can one of these machines do everything? The camera sees chillies an
 
 ## Like a person, or right?
 
-N040 · What does one actually want from such a machine? In the best-known textbook there's a table with four boxes. Should it think or act? And like a person, or rightly?
+N040 · And what do people want from such a machine at all? The textbook answers with a table of four boxes. Should it think or act? And like a person, or rationally, so that the best comes out?
 > 6 C: "4 GOALS: THINK or ACT × like a HUMAN or RATIONALLY"
 
-N041 · Turing's game with the door. Is that thinking or acting? And like a person, or rightly?
+N041 · Turing's game with the door. Is that thinking or acting? And like a person, or rationally?
 > 6 C: "TURING TEST → which box?" · H: 6 s
 
 N042 · Acting like a person. It has to talk like us, with mistakes and all.
 > 6 C: "ACTING HUMANLY = Turing Test"
 
-N043 · And if I want to have the best result, no matter whether a person would do it like that? The dryer should switch off at the right moment. I don't care what it's thinking.
+N043 · And if I want to have the best result, no matter whether a person would do it like that? The dryer should switch off at the right moment. I don't care what it's thinking. Which of the four boxes?
 > 6 C: "best result, no matter how a person does it → which box?" · H: 5 s
 
 N044 · Acting rationally. That's the aim today.
 > 6 C: "ACTING RATIONALLY = today's main approach ( rational agent )"
 
-N045 · The two others are for researchers. How does a person think? And what does pure logic say?
+N045 · That leaves two boxes, and they're about thinking. Thinking like a person, there you study the mind. And thinking rationally, there you follow the laws of logic.
 > 6 C: "THINKING HUMANLY = model of the mind · THINKING RATIONALLY = laws of logic"
 
 
 ## Three names from one house
 
-N046 · Now to the three names. They all come from Google, and they came up in the exam in more than fifteen questions. A shelf, a team, and a search.
+N046 · And who builds such machines? Three names all come from Google, and they came up in the exam in more than fifteen questions. A shelf, a team, and a search.
 > 7 C: "3 GOOGLE NAMES: a SHELF · a TEAM · a SEARCH"
 
 N047 · The shelf. Yazhini didn't build everything herself. She took ready-made parts from a shelf on the internet, parts of programs that others had already tested. That was AI Hub. Hub, a place where all roads meet.
@@ -228,7 +228,7 @@ N064 · No. It can do one thing, narrow A-I. And it's supposed to act rightly, n
 
 ## The quick round
 
-N065 · Six short ones. One. The first program that could prove theorems was called Logic Theorist. Newell and Simon showed it in Dartmouth. In which year?
+N065 · Six short ones. One. In Dartmouth, Newell and Simon showed the first program that could prove theorems, the Logic Theorist. Dartmouth, which year was that?
 > 9 C: "Q1. LOGIC THEORIST ( NEWELL, SIMON ), DARTMOUTH = ?" · H: 5 s
 
 N066 · Nineteen fifty-six.
@@ -267,10 +267,10 @@ N076 · Google Brain.
 
 ## Two notes
 
-N077 · Which note was from the machine? They still don't know. While they're arguing, tell me the story in five steps, and the three names.
+N077 · Which note was from the machine? They still don't know. While they're arguing, tell me the story from the test to the pictures, and the three Google names.
 > 10 C: "1950 · 1956 · 1959 · winter · 2012 → ? · 3 NAMES → ?" · H: 22 s
 
-N078 · The test, the name, the learning. Two winters, and then the pictures. And a shelf, a team and a search.
+N078 · The test, the name, the learning. Two winters, and then the pictures. And AI Hub is the shelf, Google Brain the team, and RankBrain the search.
 > 10 M: "STORY: 1950 Turing, test · 1956 McCarthy, name · 1959 Samuel, machine learning · 1966 ELIZA · winters · 1997 Deep Blue · 2011 Watson · 2012 AlexNet · 2016 AlphaGo · 2017 transformer | RULES by people = expert system · from data = machine learning | CAN: see ( COMPUTER VISION ), plan, learn, talk · narrow AI · bias | GOALS: act rationally ( today ), act humanly ( Turing ) | GOOGLE: AI HUB shelf · BRAIN team, TensorFlow · RANKBRAIN search"
 
 N079 · Look at your telephone today. Which three things in it have learned from examples, and which only follow a rule?
