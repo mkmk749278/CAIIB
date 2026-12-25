@@ -129,23 +129,23 @@ N035 · No. A bank can buy the machine, but not get rid of the responsibility. I
 
 ## Where it hurts
 
-N036 · Why did it refuse the tailor? They look it up. The program doesn't know that he's a tailor. It doesn't know his religion or his caste, somebody had deleted that. It's his postal code.
+N036 · Why did it refuse the tailor? They look it up. The program doesn't know that he's a tailor. It doesn't know his religion or his caste, somebody had deleted that. But the postal code was still in there. Can that be unfair too?
 > 5 C: "caste, gender DELETED · POSTAL CODE left in → still unfair?" · H: 5 s
 
 N037 · Yes. In his street many have paid badly. So the machine punishes the street. A number that stands for something else is called a proxy. Deleting a column doesn't make it fair.
 > 5 C: "PROXY: a harmless-looking number that carries the old bias · deleting a column is NOT enough"
 
-N038 · The second harm. The program was built three years ago. People live differently now, they pay differently, they earn differently. It still believes in the old world.
+N038 · The second harm. The program was built three years ago. People live differently now, they pay differently, they earn differently. It still believes in the old world. What happens to its answers?
 > 5 C: "trained 3 years ago, behaviour has changed → ?" · H: 4 s
 
-N039 · It gets worse and worse, without anybody noticing. That's called drift. You have to test it again and again.
+N039 · They get worse and worse, without anybody noticing. That's called drift. You have to test it again and again.
 > 5 C: "MODEL DRIFT, concept drift → keep MONITORING"
 
-N040 · The third is about data. A lending app wants your whole address book. Just in case we need it one day. What's the principle against that?
-> 5 C: ""collect it, just in case" → against which principle?" · H: 5 s
+N040 · The third is about data. A lending app wants your whole address book, just in case it needs it one day. The principle against that is data minimisation. Take only what you need for this one purpose. A loan for a fridge. What may the app ask for, your income or your friends' numbers?
+> 5 C: "DATA MINIMISATION: only what this purpose needs · loan for a fridge → income or friends' numbers?" · H: 5 s
 
-N041 · Data minimisation. Take only what you need for this one purpose. India's law for that is the Digital Personal Data Protection Act of twenty twenty-three.
-> 5 C: "DATA MINIMISATION · DPDP ACT 2023"
+N041 · Your income. India's law for that is the Digital Personal Data Protection Act of twenty twenty-three.
+> 5 C: "✓ INCOME · ✗ address book · DPDP ACT 2023"
 
 N042 · You remember that chat programs invent things. What was that called? And there's something worse. A voice on the telephone that sounds just like your boss. Transfer eight lakh, quickly.
 > 5 C: "invents things = ? · a false voice or video of a real person = ?" · H: 5 s
@@ -240,7 +240,7 @@ N068 · Doctor Pushpak Bhattacharyya.
 N069 · Two. The third sutra in the report of twenty twenty-five?
 > 8 C: "Q2. INNOVATION over ?" · H: 4 s
 
-N070 · Restraint.
+N070 · Restraint. Innovation over restraint.
 > 8 C: "INNOVATION OVER RESTRAINT"
 
 N071 · Three. R-B-I looks through the data of the banks by machine. RegTech or SupTech?

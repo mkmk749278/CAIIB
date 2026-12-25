@@ -57,17 +57,17 @@ N013 · Now the exam. Less smoke per rupee. More clean power. More forest. Which
 N014 · All three.
 > 2 C: "ALL 3"
 
-N015 · Old and new. Forty and? Thirty-three to thirty-five, and?
+N015 · Old and new. Clean capacity, from forty percent to? And smoke per rupee, from thirty-three to thirty-five percent less, to?
 > 2 C: "capacity: 40 → ? · intensity: 33–35 → ?" · H: 6 s
 
 N016 · Fifty, and forty-five.
 > 2 C: "40 → 50 · 33–35 → 45"
 
-N017 · Even before that, in two thousand eight, there was a national plan with eight missions. Sun, water, forests, the Himalayas, farming and so on. How many missions?
-> 2 C: "NATIONAL ACTION PLAN ON CLIMATE CHANGE, 2008 = ? MISSIONS" · H: 3 s
+N017 · Even before that, in two thousand eight, there was the national action plan on climate change. It had eight missions, from the sun to the Himalayas. In which year was that, the plan with the eight missions?
+> 2 C: "NATIONAL ACTION PLAN ON CLIMATE CHANGE: 8 MISSIONS → year = ?" · H: 4 s
 
-N018 · Eight.
-> 2 C: "8 MISSIONS"
+N018 · Two thousand eight. Long before the promises.
+> 2 C: "2008 · 8 MISSIONS"
 
 
 ## India's own list
@@ -117,11 +117,11 @@ N030 · And now Swathi's own drawer. R-B-I tells every bank, part of your loans 
 N031 · A firm that builds a solar plant, or a village that puts up solar street lights. Up to thirty-five crore for one borrower. In the old books it says thirty.
 > 5 C: "firms, public utilities: up to ₹35 CRORE per borrower ( from April 2025; old: 30 )"
 
-N032 · And a family that puts panels on its roof?
-> 5 C: "a HOUSEHOLD: up to ₹ ?" · H: 4 s
+N032 · And a family that puts panels on its roof, ten lakh. That's stayed the same. Now put both in their place. The solar plant, up to how much? And the roof?
+> 5 C: "HOUSEHOLD: up to ₹10 LAKH · solar plant = ? · roof = ?" · H: 5 s
 
-N033 · Ten lakh. That's stayed the same.
-> 5 C: "₹10 LAKH"
+N033 · Thirty-five crore, and ten lakh.
+> 5 C: "₹35 CRORE · ₹10 LAKH"
 
 N034 · A borrower gets twenty-eight crore for a wind plant. Another gets forty. Do they count as priority sector?
 > 5 C: "₹28 crore, wind → ? · ₹40 crore, solar → ?" · H: 6 s
@@ -138,10 +138,10 @@ N037 · Priority sector, under renewable energy.
 N038 · Besides that, the State helps in other ways. Farmers get help for solar pumps, that's PM-KUSUM. It pays for a part of plants that wouldn't pay for themselves, viability gap funding. And there's a mission for green hydrogen.
 > 5 C: "PM-KUSUM: solar PUMPS · VIABILITY GAP FUNDING · GREEN HYDROGEN MISSION: ₹19,744 crore, 5 million tonnes a year by 2030"
 
-N039 · And whoever makes less smoke than he's allowed to may sell the rest. That's the carbon market from last time. The office that looks after it saves energy, and it's called?
-> 5 C: "CARBON CREDIT TRADING SCHEME ( CCTS ) is run by the BUREAU OF ?" · H: 5 s
+N039 · And whoever makes less smoke than he's allowed to may sell the rest. That's the carbon market from last time. The Bureau of Energy Efficiency looks after it, B-E-E. In the options you'll find R-B-I, SEBI and B-E-E. Which one runs the scheme?
+> 5 C: "CARBON CREDIT TRADING SCHEME ( CCTS ) is run by: RBI / SEBI / BEE ?" · H: 4 s
 
-N040 · Bureau of Energy Efficiency.
+N040 · B-E-E. The people who save energy.
 > 5 C: "BUREAU OF ENERGY EFFICIENCY ( BEE )"
 
 

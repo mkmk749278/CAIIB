@@ -93,7 +93,7 @@ N023 · Yes. That sounds mad, but we'll see why he does it.
 N024 · Can a SPAC be listed on the exchange in Mumbai? A committee recommended it in twenty twenty-two. But there's no rule for it yet.
 > 4 C: "MUMBAI ( NSE, BSE ): NO rules for SPACs yet · recommended by the COMPANY LAW COMMITTEE, 2022"
 
-N025 · In GIFT City, though, it's allowed. There's another authority there, and it has rules of its own since twenty twenty-four.
+N025 · In GIFT City, though, it's allowed. There's another authority there, and it has rules of its own since twenty twenty-four. The offer there is made at a fixed price, not by bidding.
 > 4 C: "GIFT CITY: ALLOWED · IFSCA ( Listing ) Regulations, 2024"
 
 N026 · Has an Indian firm ever done it? Yes, in America. A company for wind and sun, in August twenty twenty-one. ReNew Power.

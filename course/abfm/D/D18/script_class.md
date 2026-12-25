@@ -69,7 +69,7 @@ N017 · And so that he knows which picture works better, he shows half of the pe
 
 ## In the farmer's pocket
 
-N018 · Thulir also has an app. In it the farmer sees how damp his chillies are. An app has no cookies. It has a piece of program built in from the maker. Three letters.
+N018 · Thulir also has an app. In it the farmer sees how damp his chillies are. An app has no cookies. It has a piece of program built in from the maker. It's called S-D-K, a software development kit.
 > 3 C: "MOBILE APP ANALYTICS: built-in SDK ( software development kit ) + app ID, no cookies"
 
 N019 · Yazhini's proud. Ten thousand people have downloaded it. Mr. Ponnappa asks, and how many opened it this morning?

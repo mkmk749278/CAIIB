@@ -45,7 +45,7 @@ N009 · A promise. Now there's one who's promised, that's the promisor, and one 
 N010 · But why should Nagaveni keep it? Because she gets something for it. The bank gives two lakh, she gives it back with interest. Something for something. In the Act it's called consideration.
 > 2 C: "4 CONSIDERATION: something for something · promise + consideration = AGREEMENT"
 
-N011 · When two people promise each other something, there's a word with a mirror in it.
+N011 · When two people promise each other something, those are reciprocal promises. Like two mirrors that look at each other.
 > 2 C: "each promises the other = RECIPROCAL promises"
 
 N012 · And the last step. If you don't keep it, can the other one go to court? Only then is it a contract.
@@ -87,11 +87,11 @@ N021 · Then yes. In business, people assume that you mean it.
 N022 · Now three things that everybody mixes up. Take one paper, and change only one thing each time. In the first, Raghu buys something that nobody's allowed to sell. That paper was dead from the first day. A void agreement.
 > 4 C: "dead from the FIRST day = VOID AGREEMENT"
 
-N023 · In the second, somebody lied to him. Now he may choose. He can tear it up, or he can keep it. The liar can't choose. What do you call that?
-> 4 C: "the injured one may CHOOSE = ? CONTRACT" · H: 4 s
+N023 · In the second, somebody lied to him. Now he may choose. He can tear it up, or he can keep it. That's called voidable. And the one who lied, may he choose too?
+> 4 C: "the injured one may CHOOSE = VOIDABLE CONTRACT · the liar too?" · H: 4 s
 
-N024 · Voidable.
-> 4 C: "VOIDABLE CONTRACT"
+N024 · No. Only the one who was wronged.
+> 4 C: "✗ only the INJURED side"
 
 N025 · In the third, everything was fine. He's rented a boat for the festival, and the night before, lightning sets it on fire. It was a good contract, and now it's dead. A contract that's become void.
 > 4 C: "good at first, dead LATER = CONTRACT BECOMES VOID"
@@ -135,7 +135,7 @@ N036 · Yes, it may. The advertisement only invited offers. The offer came from 
 
 ## The letter on its way
 
-N037 · Raghu writes a letter to a farmer in Tiptur, I'll buy your copra for eighty thousand. On Monday the farmer reads it. On Tuesday he posts his yes. On Thursday it arrives at Raghu's. When's Raghu bound?
+N037 · Raghu writes a letter to a farmer in Tiptur, I'll buy your copra for eighty thousand. On Monday the farmer reads it, and with that the offer is complete. On Tuesday he posts his yes. On Thursday it arrives at Raghu's. When's Raghu bound?
 > 6 C: "offer read Monday · yes POSTED Tuesday · yes ARRIVES Thursday → Raghu bound from ?" · H: 7 s
 
 N038 · On Tuesday. As soon as the yes is in the post and the farmer can't get it back, the one who made the offer is tied.
