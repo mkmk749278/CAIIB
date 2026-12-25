@@ -32,7 +32,7 @@ N005 · How did he come so far? Let us walk the road once. He applied, and he go
 
 > 1 C: "PRE-SANCTION: 1. application + acknowledgement · 2. KYC + credit report · 3. inspection + appraisal"
 
-N006 · Then came the yes, in a letter, with the sheet that shows him all costs. That is the Key Facts Statement, and it becomes a part of the loan agreement.
+N006 · Then came the yes, in a sanction letter, with the sheet that shows him all costs. That is the Key Facts Statement, and it becomes a part of the loan agreement.
 
 > 1 C: "4. SANCTION LETTER + KEY FACTS STATEMENT (part of the agreement, retail and MSME term loans)"
 
@@ -122,7 +122,7 @@ N026 · The fifteenth of March. It is complete only when the last one has signed
 
 ## The stamp again
 
-N027 · How much does the stamp cost? For a mortgage or a hypothecation it depends on the State. In Karnataka you pay something else than in Goa.
+N027 · How much does the stamp cost? For a mortgage or a hypothecation it depends on the State. Karnataka takes one rate, and Goa takes another.
 
 > 1 C: "Mortgage, hypothecation: STATE duty, differs"
 

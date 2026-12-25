@@ -1,6 +1,6 @@
 # A09b · "Service at the Branch" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 4 to 8 of the plan of A09
+- Status: **c2 LOCKED (25 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8/9/9/9 and 8/8/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.3, A6.4, A17 and A18 service rules (customer service committees, hours, ATM rules, unauthorised debits, drafts and cheques, KFS, seniors and persons with disabilities, lockers, Hindi replies).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nirmala (teacher), Farhana (bakery), Vasudha (74), Saroja, Jagadish (blind businessman), Mohan (locker). Case: Arkavathi Commercial Bank, Ramanagara: Prashanth, Sunitha, George, Malathi.
@@ -168,7 +168,7 @@ N038 · A customer's cheque to her comes back unpaid. When must we give it to he
 
 > 1 C: "Dishonoured cheque: return within 24 hours · same-bank transfer cheque: immediately"
 
-N039 · Now she asks for a loan, for a bigger oven. And here Gowri takes a page that did not exist when Subbarao worked here. It is called the Key Facts Statement. One page, and on it stands what the loan really costs.
+N039 · Now she asks for a loan, for a bigger oven. And here Gowri takes a page that did not exist when Subbarao worked here. It is called the Key Facts Statement. One page, and it tells her what the loan really costs.
 
 > 1 C: "Key Facts Statement (KFS): real cost of the loan on one page"
 
@@ -268,7 +268,7 @@ N062 · And if he dies, the bank has its fifteen days again. For a locker a late
 
 > 1 C: "Locker / safe custody claim: after 15 days → Rs 5,000 per day of delay"
 
-N063 · Mohan leaves a letter, and it is in Hindi. Must we answer it in Hindi, asks Keerthana? For central government offices and their banks there are three regions, A, B and C, and in many things they have different targets.
+N063 · Before he goes, Mohan puts a letter on the desk, and it is in Hindi. Must we answer it in Hindi, asks Keerthana? For central government offices and their banks there are three regions, A, B and C, and in many things they have different targets.
 
 > 1 C: "Official language: Regions A, B, C"
 

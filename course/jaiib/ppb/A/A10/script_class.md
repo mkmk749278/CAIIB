@@ -1,6 +1,6 @@
 # A10 · "When Somebody Else Signs: Mandate and Power of Attorney" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first half of A10 (mandate, power of attorney)
+- Status: **c2 LOCKED (25 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A7.1 (mandate), A7.2 (power of attorney), A18.4 (agents on accounts).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Somashekar and his brother Dinesh (lorries), Kavitha (Deccan Looms). Case: Manjira Commercial Bank, Bidar: Zeenat, Appanna, Mallamma, Usha.
@@ -48,7 +48,7 @@ N009 · And what may Dinesh do? Only what the letter says. It says, sign cheques
 
 > 1 C: "Agent: only the authority given"
 
-N010 · If I am ill, asks Dinesh, may my son sign for me? He writes better than I. No. Somashekar trusted you, and not your son. Whoever holds a mandate cannot pass it on.
+N010 · If I am ill, asks Dinesh, may my son sign for me? He writes better than I do. No. Somashekar trusted you, and not your son. Whoever holds a mandate cannot pass it on.
 
 > 1 C: "Mandate holder cannot delegate"
 
@@ -122,7 +122,7 @@ N027 · For whom is this power? Not for her. It is for him. It is his only safet
 
 > 1 C: "Whose interest does the power protect?"
 
-N028 · That would be a trick, and the law does not allow it. If the attorney has an interest of his own in the property, the power cannot be ended to harm him, unless the contract says so clearly. This is Section two hundred and two.
+N028 · That would be a trick, and the law does not allow it. If the attorney has an interest of his own in the property, the power cannot be ended to harm him, unless the contract says so clearly. This is Section two hundred and two of the Contract Act.
 
 > 1 C: "Contract Act s. 202: POA COUPLED WITH AN INTEREST → cannot be revoked to the agent's harm"
 
