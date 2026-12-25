@@ -1,6 +1,6 @@
 # A08b · "Court and Tax Orders on an Account" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Step 3 of the plan of A08
+- Status: **c2 LOCKED (25 Dec 2026)** · 37 of 37 past questions · last two fresh listeners 9/9/9/9 and 9/9/9/9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.8 (attachment orders, frozen accounts), A18.3 (garnishee and attachment orders).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Govindappa (tractor workshop), Rekha (garment shop). Case: Malaprabha Commercial Bank, Gadag: Harish, Shaheen, Eknath, Vimala.
@@ -220,7 +220,7 @@ N050 · All this time a second envelope has been lying there, brown, from the in
 
 > 1 C: "Income-tax attachment order · Rekha, garment shop"
 
-N051 · This one needs no court and no lawsuit. The tax law itself gives the officer the power. In the old Act it was Section two hundred and twenty-six, and in the exam you will still meet that number. The paper is called an attachment order.
+N051 · This one needs no court and no lawsuit. The tax law itself gives the officer the power. In the old Income Tax Act it was Section two hundred and twenty-six, and in the exam you will still meet that number. The paper is called an attachment order.
 
 > 1 C: "Attachment order by the tax authority · old IT Act s. 226(3) (now in the Income-tax Act 2025)"
 
@@ -266,7 +266,7 @@ N061 · Rekha has come in herself, and she has red eyes. So my savings bring not
 
 > 1 C: "Frozen savings account: interest continues to be credited"
 
-N062 · And my deposit? It is for three years, and it is ready next month. We will ask you for how long you want to renew it. If you do not answer, we renew it for the same time again, for three years.
+N062 · And my deposit? It is for three years, and it matures next month. We will ask you for how long you want to renew it. If you do not answer, we renew it for the same time again, for three years.
 
 > 1 C: "Frozen FD matures: ask the depositor · no reply → renew for the original term"
 
@@ -292,7 +292,7 @@ N067 · He holds the five thousand for the first order. To the second court he w
 
 > 1 C: "First order takes all · inform the second court"
 
-N068 · The second is about Eknath. He has an overdraft account, and today it shows twenty thousand in plus. And there is a cheque for five thousand, which we sent for collection yesterday. What is caught?
+N068 · The second is about Eknath. He has an overdraft account, and today it shows a credit balance of twenty thousand. And there is a cheque for five thousand, which we sent for collection yesterday. What is caught?
 
 > 1 C: "Overdraft account + Rs 20,000 · cheque in collection Rs 5,000" · H: 7 s
 

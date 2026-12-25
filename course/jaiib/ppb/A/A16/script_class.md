@@ -28,7 +28,7 @@ N004 · Luckily Keerthana had not done it. The cheque still lies in the drawer. 
 
 ## The other bank
 
-N005 · For every cheque there are two banks. One is the bank of the man who wrote it. It pays, and you sat on its high chair. The other is the bank of the one who brings it. It collects.
+N005 · For every cheque there are two banks. One is the bank of the man who wrote it. It pays, and you already sat in its chair in the last class. The other is the bank of the one who brings it. It collects.
 
 > 1 C: "Paying banker (drawer's bank) · COLLECTING banker (payee's bank)"
 
@@ -152,7 +152,7 @@ N034 · A cheque is not the only paper that we collect. Basavaraj has sold cotto
 
 > 1 C: "Collection of BILLS: a seller's written claim on the buyer"
 
-N035 · Each of these four steps may take two days. Send it off, show it, send the money, put it into the account. So a bill has eight days.
+N035 · Each of these four steps may take two days. Send it off, show it, send the money, put it into the account. So for a bill, eight days are normal.
 
 > 1 C: "Normal transit: dispatch 2 + presentation 2 + remittance 2 + credit 2 = 8 DAYS"
 
@@ -284,7 +284,7 @@ N065 · No.
 
 ## From memory
 
-N066 · Close the drawer, and look into it once more, please. Four things. One. Name the four posts of the shelter.
+N066 · Before we close the drawer, look into it once more, please. Four things. One. Name the four posts of the shelter.
 
 > 1 C: "Memory 1: s. 131, four conditions?" · H: 12 s
 
