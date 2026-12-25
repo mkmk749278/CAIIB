@@ -252,7 +252,7 @@ N070 · Question three. How much money of her own does she have for the new mach
 N071 · Five crore.
 > 10 B: "6 + 1 − 2 = ₹5 crore"
 
-N072 · Question four. Her brother Iqbal of the sales office says, then take this first, it costs nothing.
+N072 · Question four. Her brother Iqbal of the sales office says, then take this first, it costs nothing. Is it free?
 > 10 C: "4. 'It costs nothing' → right?" · H: 6 s
 
 N073 · Wrong. It costs twelve per cent, like the equity.

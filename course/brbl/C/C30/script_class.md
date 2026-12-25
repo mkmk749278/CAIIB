@@ -123,13 +123,13 @@ N032 · Eleven and a half lakh. Go up the steps with me. The first three lakh ar
 N033 · Ten thousand. From five to ten, that's five lakh at twenty per cent?
 > 5 C: "10,000 · 5,00,000 × 20% = ?" · H: 6 s
 
-N034 · One lakh. And what lies above ten lakh is one and a half lakh, at thirty per cent.
+N034 · One lakh. And what lies above ten lakh is one and a half lakh, at thirty per cent. How much is that?
 > 5 C: "1,00,000 · 1,50,000 × 30% = ?" · H: 7 s
 
-N035 · Forty-five thousand. Now all three together, ten thousand, one lakh and forty-five thousand.
+N035 · Forty-five thousand. Now all three together, ten thousand, one lakh and forty-five thousand. How much altogether?
 > 5 C: "10,000 + 1,00,000 + 45,000 = ?" · H: 6 s
 
-N036 · One lakh fifty-five thousand. And four per cent on that. Take the calculator, times one point zero four.
+N036 · One lakh fifty-five thousand. And four per cent on that. Take the calculator, times one point zero four. What comes out?
 > 5 C: "1,55,000 × 1.04 = ?" · H: 10 s
 
 N037 · One lakh sixty-one thousand two hundred. So your man at the tax shop can calculate. He only forgot to ask you which road you'd like.

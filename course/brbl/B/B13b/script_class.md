@@ -167,7 +167,7 @@ N046 · Question three. The penalty, at most?
 N047 · Six crore.
 > 6 B: "3 × 2 = ₹6 crore"
 
-N048 · Question four. Janaki, his lawyer, asks if he can go to prison at all, since FEMA is a civil law.
+N048 · Question four. Janaki, his lawyer, asks if he can go to prison at all, since FEMA is a civil law. Can he?
 > 6 C: "4. Prison?" · H: 5 s
 
 N049 · Yes. Up to five years, for it's over a crore.

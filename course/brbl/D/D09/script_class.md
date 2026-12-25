@@ -42,7 +42,7 @@ N007 · So a boy of fifteen can't buy a motorbike by himself here, either.
 N008 · Now the word goods. In short, it's all that can be moved. Copra, a cow, a van. But two movable things are thrown out, and this was asked very often.
 > 3 C: "GOODS ( section 2 ( 7 ) ): every kind of MOVABLE property, EXCEPT 2 things → ?"
 
-N009 · The first one's lying in your purse.
+N009 · The first one's lying in your purse. What is it?
 > 3 C: "✗ 1. in your purse = ?" · H: 3 s
 
 N010 · Money. For money's what you pay with. An old coin for a collector's something else, that's goods again.

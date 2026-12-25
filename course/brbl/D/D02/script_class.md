@@ -210,13 +210,13 @@ N058 · Three. She sold her pepper before the harvest. Then hail destroys the ga
 N059 · No. It's become impossible, and nobody's to blame.
 > 8 C: "✗ FRUSTRATION"
 
-N060 · Four. The bank gives a guarantee for a tender, claims within four months.
+N060 · Four. The bank gives a guarantee for a tender, claims within four months. Is that good?
 > 8 C: "Q4. claim period 4 MONTHS → ?" · H: 4 s
 
 N061 · Too short. A year at least.
 > 8 C: "✗ ≥ 1 YEAR"
 
-N062 · Five. Prabhakar says, I'll pay if the rain comes before the tenth of June. On the tenth it's dry.
+N062 · Five. Prabhakar says, I'll pay if the rain comes before the tenth of June. On the tenth it's dry. Does he have to pay?
 > 8 C: "Q5. "if it rains before 10 June", it didn't → ?" · H: 5 s
 
 N063 · Then the promise is over.

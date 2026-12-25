@@ -137,7 +137,7 @@ N037 · And may a bank whose borrower's cheque bounced go two ways? To the crimi
 N038 · Yes, both. The tribunal from twenty lakh on.
 > 5 C: "✓ both · DRT: ₹20 LAKH and above"
 
-N039 · And one limitation rule for loans. A claim normally lasts three years. But whenever the borrower pays a part in time, three new years begin for the bank.
+N039 · And one limitation rule for loans. A claim normally lasts three years. But whenever the borrower pays a part in time, three new years begin for the bank. Is that still so?
 > 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 8 s
 
 N040 · No. From September twenty twenty-two, the three years begin anew.

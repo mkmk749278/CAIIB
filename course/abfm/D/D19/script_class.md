@@ -201,19 +201,19 @@ N054 · Two. They write the standard on their paper. What do they need then?
 N055 · An inspector from outside, part four.
 > 9 C: "PART 4: third-party VERIFICATION"
 
-N056 · Three. Harshad wants to say in rupees how much the smoke that's saved is worth.
+N056 · Three. Harshad wants to say in rupees how much the smoke that's saved is worth. Which number does he need?
 > 9 C: "Q3. = ISO ?" · H: 4 s
 
 N057 · Fourteen thousand eight.
 > 9 C: "14008"
 
-N058 · Four. The old batteries are full of lead. Devika wants to be sure that they do no harm.
+N058 · Four. The old batteries are full of lead. Devika wants to be sure that they do no harm. Which number?
 > 9 C: "Q4. no serious harm = ISO ?" · H: 5 s
 
 N059 · Fourteen thousand one hundred.
 > 9 C: "14100"
 
-N060 · Five. The bank wants to report whether all its loans fit the climate goals.
+N060 · Five. The bank wants to report whether all its loans fit the climate goals. Which number?
 > 9 C: "Q5. = ISO ?" · H: 4 s
 
 N061 · Fourteen thousand ninety-seven.

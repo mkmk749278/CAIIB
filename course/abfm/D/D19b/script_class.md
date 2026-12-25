@@ -54,7 +54,7 @@ N012 · The degrees. The other pair's Dubai.
 
 ## The rules of the bond people
 
-N013 · Now it gets closer to the money. If somebody sells a bond with a leaf on it, who says what that means? Not a State. It's a club of the market itself, in Zurich. International Capital Market Association.
+N013 · Now it gets closer to the money. If somebody sells a bond with a leaf on it, who says what that means? Not a State. It's a club of the market itself, in Zurich. International Capital Market Association. What are its four letters?
 > 3 C: "GREEN BOND PRINCIPLES ( GBP ) are issued by the INTERNATIONAL CAPITAL MARKET ASSOCIATION = ?" · H: 5 s
 
 N014 · ICMA. That came four times.

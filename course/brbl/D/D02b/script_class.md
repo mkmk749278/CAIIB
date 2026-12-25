@@ -90,7 +90,7 @@ N023 · No. In India he may simply do it.
 N024 · And anybody who cancels a contract because he was cheated must give back what he's got from it.
 > 3 C: "cancelling a VOIDABLE contract, or one found VOID → give back the BENEFIT"
 
-N025 · But you remember for whom that didn't apply.
+N025 · But you remember for whom that didn't apply. Who was it?
 > 3 C: "exception = ?" · H: 3 s
 
 N026 · The minor.
@@ -192,7 +192,7 @@ N053 · One. What's still open of the January and March debts?
 N054 · January's paid. Of March, seven thousand are open.
 > 7 B: "0 · ₹7,000"
 
-N055 · Two. Suppose she'd written, for May.
+N055 · Two. Suppose she'd written, for May. Which instalment would've been paid?
 > 7 C: "Q2. "for MAY" → ?" · H: 4 s
 
 N056 · Then May would've been paid, whatever Lokesh wanted.

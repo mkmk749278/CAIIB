@@ -168,7 +168,7 @@ N047 · Both.
 N048 · Who takes such money? A firm that already earns, and wants to grow. Or somebody who's buying a whole firm. With a first idea on a sheet of paper you don't get it, because each year there's interest to pay.
 > 5 C: "USED FOR: GROWTH, BUYOUTS, PROJECTS · needs steady CASH FLOW · ✗ idea-stage start-up"
 
-N049 · And is it cheap? Swathi thinks so, because it's a loan. Compare it with the bank's money, and with the owners'.
+N049 · And is it cheap? Swathi thinks so, because it's a loan. Compare it with the bank's money, and with the owners'. Dearer or cheaper than each?
 > 5 C: "MEZZANINE cost compared with SENIOR DEBT? with EQUITY?" · H: 6 s
 
 N050 · Dearer than any other loan, and cheaper than shares.

@@ -27,11 +27,11 @@ N003 · Behind it lies a gold chain that Manjunath gave the bank as security. It
 N004 · When Raghu's paid everything, he steps into the bank's shoes. Whatever the bank could've demanded from Manjunath, he can demand now. Nobody has to write it down for him.
 > 2 C: "surety PAID all → gets ALL rights the creditor had against the debtor · automatically ( section 140 )"
 
-N005 · This stepping in has a difficult name. In the exam it says, he steps into the shoes of the creditor.
-> 2 C: "steps into the CREDITOR'S SHOES = right of ?" · H: 4 s
+N005 · This stepping in has a difficult name, subrogation. In the exam it says, he steps into the shoes of the creditor. When does he get there, when he signs, or when he's paid?
+> 2 C: "SUBROGATION: steps into the CREDITOR'S SHOES · from SIGNING, or from PAYMENT?" · H: 4 s
 
-N006 · Subrogation.
-> 2 C: "SUBROGATION"
+N006 · When he's paid.
+> 2 C: "when he has PAID"
 
 N007 · Has he already got it when the bank's only written him a letter?
 > 2 C: "right begins: on DEMAND or after he has PAID?" · H: 4 s
@@ -63,7 +63,7 @@ N014 · Take a larger case. A loan of fifteen lakh. There was gold for it, worth
 N015 · Nine and a half lakh. Not free, but free to the extent of the gold.
 > 3 B: "₹9.5 LAKH · discharged only UP TO THE VALUE of the security"
 
-N016 · Many write, he's quite free.
+N016 · Many write, he's quite free. Is that right?
 > 3 C: ""fully discharged" → ?" · H: 4 s
 
 N017 · No.

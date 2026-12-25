@@ -204,7 +204,7 @@ N058 · One. What does the machine use to see the bales, and which field lifts t
 N059 · Computer vision and robotics.
 > 6 C: "COMPUTER VISION · ROBOTICS"
 
-N060 · Two. The carts draw a map and find themselves on it.
+N060 · Two. The carts draw a map and find themselves on it. What's that called?
 > 6 C: "Q2. = ?" · H: 4 s
 
 N061 · SLAM.

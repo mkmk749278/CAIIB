@@ -218,7 +218,7 @@ N062 · Question one. On which floor does she stand?
 N063 · The middle floor, with two thousand crore.
 > 7 C: "MIDDLE LAYER · assets ≥ ₹1,000 crore"
 
-N063a · And is the capital enough? She needs fifteen per cent in all, and ten of it Tier one. She has two hundred and twenty, and forty more. Divide by sixteen hundred.
+N063a · And is the capital enough? She needs fifteen per cent in all, and ten of it Tier one. She has two hundred and twenty, and forty more. Divide by sixteen hundred. How much capital has she, in per cent?
 > 7 C: "( 220 + 40 ) ÷ 1,600 = ? ( ≥ 15% ) · 220 ÷ 1,600 = ? ( ≥ 10% )" · H: 20 s
 
 N063b · Sixteen and a quarter per cent, and Tier one nearly fourteen. It is enough.
@@ -242,7 +242,7 @@ N068 · Question four. One customer is ninety-five days late. Is the loan bad?
 N069 · Yes. More than ninety.
 > 7 C: "✓ NPA"
 
-N070 · Question five. Her collector calls Javed at half past seven in the evening.
+N070 · Question five. Her collector calls Javed at half past seven in the evening. May he?
 > 7 C: "5. Recovery call at 7:30 PM?" · H: 5 s
 
 N071 · Not allowed. At seven it ends.

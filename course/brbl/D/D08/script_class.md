@@ -102,7 +102,7 @@ N026 · A power of attorney. In the bank a mandate, too.
 N027 · Through the second, implied, nobody says anything. For years Raghu's been fetching goods from the shop on Nagaveni's account, and she's always paid.
 > 4 C: "2. IMPLIED: from conduct, the ordinary course of things"
 
-N028 · Through the third she comes herself. Nagaveni stands beside Raghu in the shop, and hears him say, I buy for her. She keeps silent. Next day she says, he was never allowed to.
+N028 · Through the third she comes herself. Nagaveni stands beside Raghu in the shop, and hears him say, I buy for her. She keeps silent. Next day she says, he was never allowed to. Can she still say that?
 > 4 C: "stands by, hears "I buy for her", says nothing → bound?" · H: 5 s
 
 N029 · Too late. She let the shopkeeper believe it. That's estoppel.
@@ -144,7 +144,7 @@ N039 · Kavya's to buy copra. Nobody's said a word about a cart. She hires one f
 N040 · Yes. She may do whatever goes with it.
 > 5 C: "✓ every lawful thing NECESSARY for the job ( section 188 )"
 
-N041 · On the road the axle breaks, and it's raining on the sacks. She can't reach anybody. She sells ten sacks on the spot, before they rot.
+N041 · On the road the axle breaks, and it's raining on the sacks. She can't reach anybody. She sells ten sacks on the spot, before they rot. May she?
 > 5 C: "axle broken, rain, no one reachable, sells 10 sacks → allowed?" · H: 5 s
 
 N042 · Yes. In need she may do what a sensible person would do with his own.
@@ -171,7 +171,7 @@ N047 · On Thursday Kavya has an examination. She'd like to send her cousin to t
 N048 · As a rule, no. You were chosen, so go yourself.
 > 6 C: "✗ rule: an agent can't DELEGATE ( section 190 )"
 
-N049 · Except where it's usual, or where the job can't be done otherwise. Your bank in Tumakuru gets a cheque on a small town in Assam. It sends it to a bank there.
+N049 · Except where it's usual, or where the job can't be done otherwise. Your bank in Tumakuru gets a cheque on a small town in Assam. It sends it to a bank there. Is that allowed?
 > 6 C: "bank uses a correspondent bank for an outstation cheque → allowed?" · H: 4 s
 
 N050 · Allowed. That's the custom.
@@ -267,7 +267,7 @@ N077 · Four. He bought a sack of pepper as well, without permission. Leela like
 N078 · Ratification.
 > 8 C: "RATIFICATION"
 
-N079 · Five. Dinesh told him about wet bags. Leela says, I didn't know.
+N079 · Five. Dinesh told him about wet bags. Leela says, I didn't know. Does that help her?
 > 8 C: "Q5. = ?" · H: 4 s
 
 N080 · She counts as knowing it.

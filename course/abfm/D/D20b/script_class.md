@@ -189,7 +189,7 @@ N053 · Four. For the last three years there's been less and less rain, and the 
 N054 · Physical, and chronic.
 > 6 C: "PHYSICAL, CHRONIC"
 
-N055 · Five. The State forbids diesel coolers from next year.
+N055 · Five. The State forbids diesel coolers from next year. Physical, or transition risk?
 > 6 C: "Q5. = ?" · H: 4 s
 
 N056 · Transition risk.

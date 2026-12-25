@@ -93,13 +93,13 @@ N024 · On the ninety thousand. That's one thousand eight hundred.
 N025 · And for the ten thousand he's liable as well.
 > 3 C: "and he makes good the LOSS"
 
-N026 · Until he's paid, he may keep your things. You know a word for that.
+N026 · Until he's paid, he may keep your things. You know a word for that. What's it called?
 > 3 C: "may KEEP the principal's goods and papers until paid = ?" · H: 4 s
 
 N027 · Lien.
 > 3 C: "LIEN ( section 221 ), PARTICULAR"
 
-N028 · The miller could only keep movable things. With an agent it's more.
+N028 · The miller could only keep movable things. With an agent it's more. What else may he keep?
 > 3 C: "AGENT'S lien: MOVABLE and also ?" · H: 4 s
 
 N029 · Immovable things as well.

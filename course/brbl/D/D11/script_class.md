@@ -255,7 +255,7 @@ N072 · One. Who are the partners?
 N073 · Shabnam and Mohan.
 > 9 C: "SHABNAM, MOHAN · not RITA"
 
-N074 · Two. They haven't settled how long.
+N074 · Two. They haven't settled how long. What kind of partnership is that?
 > 9 C: "Q2. = ?" · H: 4 s
 
 N075 · At will.

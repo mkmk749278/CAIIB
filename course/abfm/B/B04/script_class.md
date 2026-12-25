@@ -75,7 +75,7 @@ N017 · Three means, one per cent more sales brings three per cent more profit. 
 N018 · Not sales by profit. Not net profit. Contribution by E-B-I-T.
 > 4 C: "✗ Sales ÷ EBIT · ✗ contribution ÷ net profit"
 
-N019 · Now you. Sales fifty lakh, variable costs twenty lakh, fixed costs ten lakh.
+N019 · Now you. Sales fifty lakh, variable costs twenty lakh, fixed costs ten lakh. How large is the operating leverage?
 > 4 C: "Sales ₹50 L · variable ₹20 L · fixed ₹10 L → DOL?" · H: 16 s
 
 N020 · Contribution thirty, profit twenty. One point five.
@@ -90,13 +90,13 @@ N022 · Eighteen per cent.
 
 ## Three ways to make it look harder
 
-N023 · The exam knows that you know the formula. So it hides something. First, it throws in a loan. Sales twenty lakh, variable costs forty per cent, fixed costs six lakh. And a loan of five lakh at ten per cent.
+N023 · The exam knows that you know the formula. So it hides something. First, it throws in a loan. Sales twenty lakh, variable costs forty per cent, fixed costs six lakh. And a loan of five lakh at ten per cent. What's the leverage from the business alone?
 > 5 C: "Sales ₹20 L · variable 40% · fixed ₹6 L · loan ₹5 L at 10% → DOL?" · H: 20 s
 
 N024 · Contribution twelve, profit six. Two. And the loan? You don't need it. Interest isn't an operating cost.
 > 5 B: "20 − 8 = 12 · 12 − 6 = 6 · DOL = 2 · ✗ loan and interest: not needed"
 
-N025 · Second, it hides the interest inside the fixed costs. Contribution fourteen lakh, fixed costs nine lakh, and in them there are two lakh interest.
+N025 · Second, it hides the interest inside the fixed costs. Contribution fourteen lakh, fixed costs nine lakh, and in them there are two lakh interest. What's the operating leverage?
 > 5 C: "Contribution ₹14 L · fixed ₹9 L, INCLUDING interest ₹2 L → DOL?" · H: 18 s
 
 N026 · Take the interest out first. Seven is really fixed. Fourteen minus seven is seven. So two.
@@ -105,7 +105,7 @@ N026 · Take the interest out first. Seven is really fixed. Fourteen minus seven
 N027 · Third, it gives no variable costs at all, only a Profit-Volume ratio, or P-V ratio. How many of a hundred rupees sales remain as contribution? Varada keeps forty.
 > 5 C: "P/V RATIO (profit-volume) = CONTRIBUTION ÷ SALES = 24 ÷ 60 = 40%"
 
-N028 · Sales two lakh, P-V ratio forty per cent, fixed costs thirty thousand.
+N028 · Sales two lakh, P-V ratio forty per cent, fixed costs thirty thousand. What's the operating leverage?
 > 5 C: "Sales ₹2,00,000 · P/V 40% · fixed ₹30,000 → DOL?" · H: 20 s
 
 N029 · Contribution eighty thousand, profit fifty thousand. One point six.

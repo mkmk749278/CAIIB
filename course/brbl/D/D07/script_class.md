@@ -240,19 +240,19 @@ N068 · Two. A lorry knocks in the godown wall and ruins ten bales. May the bank
 N069 · Yes, the bank or she.
 > 8 C: "✓ EITHER"
 
-N070 · Three. She doesn't pay. The bank sells next morning, without a word.
+N070 · Three. She doesn't pay. The bank sells next morning, without a word. Was that right?
 > 8 C: "Q3. sale without notice → ?" · H: 4 s
 
 N071 · That was wrong.
 > 8 C: "✗ WRONGFUL sale"
 
-N072 · Four. Another time. Notice given, debt five lakh forty thousand, sold for five lakh ninety.
+N072 · Four. Another time. Notice given, debt five lakh forty thousand, sold for five lakh ninety. How much is over, and whose is it?
 > 8 C: "Q4. 5,90,000 − 5,40,000 = ? → whose?" · H: 7 s
 
 N073 · Fifty thousand, hers.
 > 8 C: "₹50,000 to SUMITHRA"
 
-N074 · Five. The day before the sale she comes with everything.
+N074 · Five. The day before the sale she comes with everything. Does she still get it back?
 > 8 C: "Q5. = ?" · H: 3 s
 
 N075 · She gets it back.

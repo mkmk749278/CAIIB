@@ -219,7 +219,7 @@ N061 · Two. Investors of fund C want to be able to get out every month. Is that
 N062 · For C, yes. It may be open. For B, no. Closed, for at least three years.
 > 8 C: "C ✓ open-ended allowed · B ✗"
 
-N063 · Three. Fund A has a gap and wants to borrow twenty-five crore for ten days.
+N063 · Three. Fund A has a gap and wants to borrow twenty-five crore for ten days. May it?
 > 8 B: "Q3. 25 ÷ 200 × 100 = ? → allowed?" · H: 8 s
 
 N064 · No. That's twelve and a half percent, and ten is the limit. Twenty crore would do.

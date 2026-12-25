@@ -105,7 +105,7 @@ N027 · The first was a condition. And these two? Quiet possession, and no hidde
 N028 · Warranties. That's exactly what's asked.
 > 4 C: "both = implied WARRANTIES"
 
-N029 · Once more from memory. Right to sell, quiet possession, hidden charge.
+N029 · Once more from memory. Right to sell, quiet possession, hidden charge. Which are conditions, and which are warranties?
 > 4 C: "right to SELL = ? · QUIET possession = ? · hidden CHARGE = ?" · H: 6 s
 
 N030 · Condition, warranty, warranty.

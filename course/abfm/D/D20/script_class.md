@@ -102,7 +102,7 @@ N026 · Mixed is called sustainability. With a promise, it's called sustainabili
 N027 · The linked one. There it's not the money that's tied, it's the promise.
 > 4 C: "LINKED: free use, tied to a TARGET"
 
-N028 · A paper for a sewage plant at the coast. A paper for two hundred clinics. A paper with the promise of less smoke.
+N028 · A paper for a sewage plant at the coast. A paper for two hundred clinics. A paper with the promise of less smoke. Which three labels fit?
 > 4 C: "sewage plant at the coast = ? · 200 clinics = ? · promise of less smoke = ?" · H: 9 s
 
 N029 · Blue, social, linked.
@@ -132,7 +132,7 @@ N034 · Asset-backed. That came three times.
 N035 · Somebody had to begin. The European Investment Bank, in two thousand seven. A year later came the World Bank, and for the first time the word green was on the paper.
 > 6 C: "FIRSTS: 2007 EUROPEAN INVESTMENT BANK · 2008 WORLD BANK, first with the label GREEN"
 
-N036 · And in India? A private bank, in February twenty fifteen, with a thousand crore, for sun and wind.
+N036 · And in India? A private bank, in February twenty fifteen, with a thousand crore, for sun and wind. Which bank was it?
 > 6 C: "INDIA: February 2015, ₹1,000 crore = ? BANK" · H: 4 s
 
 N037 · Yes Bank. The first city was Ghaziabad, in twenty twenty-one. And the State itself only in the beginning of twenty twenty-three, with sixteen thousand crore.
@@ -219,7 +219,7 @@ N060 · Two. The rupee falls by a tenth. What does the firm pay more?
 N061 · Nothing.
 > 9 C: "NOTHING · investor bears it"
 
-N062 · Three. A hundred twenty crore are still left. Anirudh would like to pay wages with it.
+N062 · Three. A hundred twenty crore are still left. Anirudh would like to pay wages with it. May he?
 > 9 C: "Q3. wages from ₹120 crore left → ?" · H: 5 s
 
 N063 · No. Only for green projects.

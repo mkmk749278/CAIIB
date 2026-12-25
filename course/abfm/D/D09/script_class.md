@@ -189,7 +189,7 @@ N053 · Four times. This number has a name too, multiple on invested capital. Bu
 N054 · Kabir says, she gained three hundred percent, divided by four, that's seventy-five a year. Is that right?
 > 6 C: "300% ÷ 4 = 75% a year?" · H: 5 s
 
-N055 · No. Money earns on money, too. For four years you need the fourth root of four, and then you take away one. On your calculator, type four and press the root key twice.
+N055 · No. Money earns on money, too. For four years you need the fourth root of four, and then you take away one. On your calculator, type four and press the root key twice. How much a year?
 > 6 B: "4 → √ → √ → − 1 = ?" · H: 12 s
 
 N056 · Forty-one point four percent. Check it. One point four one four, multiplied by itself four times, gives four again.

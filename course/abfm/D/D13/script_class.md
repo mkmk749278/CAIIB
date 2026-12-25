@@ -153,7 +153,7 @@ N041 · Turing's game with the door. Is that thinking or acting? And like a pers
 N042 · Acting like a person. It has to talk like us, with mistakes and all.
 > 6 C: "ACTING HUMANLY = Turing Test"
 
-N043 · And if I want to have the best result, no matter whether a person would do it like that? The dryer should switch off at the right moment. I don't care what it's thinking.
+N043 · And if I want to have the best result, no matter whether a person would do it like that? The dryer should switch off at the right moment. I don't care what it's thinking. Which of the four boxes?
 > 6 C: "best result, no matter how a person does it → which box?" · H: 5 s
 
 N044 · Acting rationally. That's the aim today.

@@ -111,7 +111,7 @@ N029 · From the paper. Seventy-five rupees for a dollar. India six per cent, Am
 N030 · Eighty-one.
 > 4 B: "75 × 1.06 ÷ 1.02 × 1.06 ÷ 1.02 = 80.998 ≈ ₹81"
 
-N031 · And another one, that came many times. Eighty-three rupees. India nine, America three. Again two years.
+N031 · And another one, that came many times. Eighty-three rupees. India nine, America three. Again two years. What will a dollar cost then?
 > 4 C: "Spot ₹83 · India 9% · USA 3% · 2 years → ?" · H: 25 s
 
 N032 · Ninety-two rupees ninety-five. In the options it stood as ninety-three.

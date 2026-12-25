@@ -176,7 +176,7 @@ N048 · One crore fifty lakh.
 N049 · And how much does it swing? How far is each picture away from one point five? Three point three. Then zero point one. And three point one.
 > 7 B: "4.8 − 1.5 = 3.3 · 1.4 − 1.5 = −0.1 · −1.6 − 1.5 = −3.1"
 
-N050 · Each multiplied by itself, then by its chance, then added. That's the variance, five point one three. And now take the square root.
+N050 · Each multiplied by itself, then by its chance, then added. That's the variance, five point one three. And now take the square root. What do you get?
 > 7 C: "0.25 × 10.89 + 0.50 × 0.01 + 0.25 × 9.61 = 5.13 → √ = ?" · H: 10 s
 
 N051 · Two point two six.

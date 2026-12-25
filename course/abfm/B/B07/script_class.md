@@ -126,7 +126,7 @@ N033 · But why did we take off the depreciation first, if we put it back again?
 N034 · There's a second way, and it must bring the same. The three crore forty after tax, plus the tax shield.
 > 5 B: "3.40 × 0.75 = 2.55 · 2.55 + 0.45 = ₹3.00 crore ✓"
 
-N035 · Now you. A loom brings ninety lakh more sales. Cash costs fifty, depreciation sixteen. Tax twenty-five per cent.
+N035 · Now you. A loom brings ninety lakh more sales. Cash costs fifty, depreciation sixteen. Tax twenty-five per cent. How much cash comes in each year?
 > 5 C: "Sales ₹90 L · cash costs ₹50 L · depreciation ₹16 L · tax 25% → CFAT?" · H: 28 s
 
 N036 · Ninety, minus fifty, minus sixteen, twenty-four. After tax eighteen. Plus sixteen, thirty-four lakh.

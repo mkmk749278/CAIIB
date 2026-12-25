@@ -36,7 +36,7 @@ N006 · Raghu also stands for Nagaveni's account, up to five lakh. She's drawn f
 N007 · For the four and a half that were there before. Not for a rupee that she draws after that.
 > 2 C: "✓ ₹4.5 LAKH drawn BEFORE · ✗ nothing after"
 
-N008 · In the exam somebody writes, he's free of everything, the old and the new.
+N008 · In the exam somebody writes, he's free of everything, the old and the new. Right, or wrong?
 > 2 C: ""free from ALL past and future liability" → ?" · H: 3 s
 
 N009 · Wrong.
@@ -93,7 +93,7 @@ N023 · In the second case the bank's just lazy. The instalment doesn't come, an
 N024 · No. Waiting isn't a promise.
 > 4 C: "✗ MERE FORBEARANCE doesn't free him ( section 137 )"
 
-N025 · And there's a third one, for the very sharp. The bank promises the time not to Manjunath, but to his father-in-law.
+N025 · And there's a third one, for the very sharp. The bank promises the time not to Manjunath, but to his father-in-law. Is Raghu free by that?
 > 4 C: "promise of time made to a THIRD PERSON → surety free?" · H: 5 s
 
 N026 · Not free. Manjunath himself can't rely on it.
@@ -174,13 +174,13 @@ N048 · Yes. That one came first.
 
 ## Said wrong, or not said
 
-N049 · And finally, a guarantee can be invalid from the beginning. The bank says to Raghu, the shop's running splendidly. It knows that it isn't true.
+N049 · And finally, a guarantee can be invalid from the beginning. The bank says to Raghu, the shop's running splendidly. It knows that it isn't true. Does the guarantee count?
 > 7 C: "bank MISREPRESENTS an important fact → guarantee?" · H: 4 s
 
 N050 · It doesn't count. Nor if the bank keeps quiet about something important.
 > 7 C: "✗ INVALID: misrepresentation ( 142 ) or SILENCE ( 143 ) of the creditor"
 
-N051 · Somebody stands for the honesty of a cashier. The bank knows that there was money missing two years ago, and says nothing.
+N051 · Somebody stands for the honesty of a cashier. The bank knows that there was money missing two years ago, and says nothing. Does that guarantee count?
 > 7 C: "cashier's earlier THEFT hidden from the surety → ?" · H: 4 s
 
 N052 · Doesn't count.
@@ -210,13 +210,13 @@ N058 · Two. The bank lets eight months pass, and doesn't go to court. Does that
 N059 · No.
 > 8 C: "✗ FORBEARANCE"
 
-N060 · Three. Suppose the bank had agreed with Keshava in writing, no instalments until next monsoon.
+N060 · Three. Suppose the bank had agreed with Keshava in writing, no instalments until next monsoon. Would she be free then?
 > 8 C: "Q3. written agreement for TIME → ?" · H: 4 s
 
 N061 · Then yes.
 > 8 C: "✓ section 135"
 
-N062 · Four. Keshava goes bankrupt, and the court frees him.
+N062 · Four. Keshava goes bankrupt, and the court frees him. Is she free, too?
 > 8 C: "Q4. INSOLVENCY → ?" · H: 4 s
 
 N063 · She stays liable.

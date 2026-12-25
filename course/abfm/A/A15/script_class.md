@@ -62,7 +62,7 @@ N014 · With eleven people that is hard to do in your head. So take only two at 
 N015 · How many pairs is this? With ten people, each one has nine others. Ten times nine is ninety. But you have counted each pair twice, so half of it. Forty-five.
 > 3 C: "PAIRS = N (N − 1) ÷ 2 = 10 × 9 ÷ 2 = 45"
 
-N016 · Your turn. Harsha has eleven people.
+N016 · Your turn. Harsha has eleven people. How many pairs is that?
 > 3 C: "N = 11 → pairs = ?" · H: 10 s
 
 N017 · Fifty-five. With fifty people it would be one thousand two hundred and twenty-five. And that has been asked, fifty people in different jobs, compared for the same qualities, two by two.
@@ -230,7 +230,7 @@ N064 · Question one. Which method did they have up to now?
 N065 · Three hundred and sixty degrees.
 > 9 C: "360-degree feedback"
 
-N066 · Question two. Bopanna's first idea, only numbers.
+N066 · Question two. Bopanna's first idea, only numbers. Which method is it?
 > 9 C: "2. Only numbers 1 to 5 → method?" · H: 5 s
 
 N067 · The graphic rating scale.

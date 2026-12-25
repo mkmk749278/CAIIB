@@ -81,7 +81,7 @@ N020 · And if she'd promised a reward of two thousand?
 N021 · Then he can.
 > 3 C: "✓"
 
-N022 · May he sell it? Only if nobody can be found, or she doesn't want to pay, and one more condition. Either it's going bad, like fruit. Or his costs have grown up to a certain part of its value.
+N022 · May he sell it? Only if nobody can be found, or she doesn't want to pay, and one more condition. Either it's going bad, like fruit. Or his costs have grown up to a certain part of its value. How large a part?
 > 3 C: "may SELL if owner not found or won't pay, AND: goods PERISH, or lawful charges reach ? of the value" · H: 4 s
 
 N023 · Two thirds.
@@ -213,13 +213,13 @@ N059 · Two. In the night a lorry rams it in his yard. Who may sue the driver?
 N060 · Both of them.
 > 8 C: "EITHER, section 180"
 
-N061 · Three. She pays forty thousand on Monday. On Thursday he still hasn't handed it over, and lightning strikes.
+N061 · Three. She pays forty thousand on Monday. On Thursday he still hasn't handed it over, and lightning strikes. Whose loss is it?
 > 8 C: "Q3. paid Monday, still kept, lightning Thursday → ?" · H: 5 s
 
 N062 · He bears it.
 > 8 C: "BASAVARAJ"
 
-N063 · Four. Her bank has her bonds for collection. She's behind with an overdraft.
+N063 · Four. Her bank has her bonds for collection. She's behind with an overdraft. What may the bank do with them?
 > 8 C: "Q4. bonds + overdraft → ?" · H: 4 s
 
 N064 · General lien.

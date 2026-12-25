@@ -56,13 +56,13 @@ N012 · Only the systematic risk, the risk of the whole market. Whoever holds ju
 N013 · Now slowly. There are two ways to ask, and they sound alike. The market return is twelve. Or, the market risk premium is twelve.
 > 3 C: "MARKET RETURN 12% ≠ MARKET RISK PREMIUM 12%"
 
-N014 · Safe rate six. Beta one point two. Market return twelve.
+N014 · Safe rate six. Beta one point two. Market return twelve. What do the owners want?
 > 3 C: "Rf 6 · β 1.2 · market RETURN 12 → ?" · H: 13 s
 
 N015 · Thirteen point two.
 > 3 B: "6 + 1.2 × ( 12 − 6 ) = 6 + 7.2 = 13.2%"
 
-N016 · And now. Safe rate six. Beta one point two. Market risk premium seven.
+N016 · And now. Safe rate six. Beta one point two. Market risk premium seven. What do they want now?
 > 3 C: "Rf 6 · β 1.2 · market risk PREMIUM 7 → ?" · H: 12 s
 
 N017 · Fourteen point four. This time there was nothing more to subtract.
@@ -203,7 +203,7 @@ N056 · What does such a factor beta say? How strongly the share reacts to a sur
 N057 · Now a sum, and it came three times in this form. Safe rate three. Growth, sensitivity zero point six, premium four. Inflation, zero point eight, premium two.
 > 8 B: "Rf 3 · growth 0.6 × 4 = 2.4 · inflation 0.8 × 2 = 1.6"
 
-N058 · Gold, minus zero point seven, premium five. The stock market, one point three, premium nine. All four numbers are there now. Multiply each pair, and add everything up.
+N058 · Gold, minus zero point seven, premium five. The stock market, one point three, premium nine. All four numbers are there now. Multiply each pair, and add everything up. What does the whole ask for?
 > 8 C: "Gold −0.7 × 5 · market 1.3 × 9 → total with 3 + 2.4 + 1.6?" · H: 26 s
 
 N059 · Fifteen point two per cent.
@@ -281,13 +281,13 @@ N079 · Unsystematic. Nobody pays a premium for it.
 N080 · Six pushes for the swing.
 > 11 S: a swing pushed by a hand
 
-N081 · One. Safe rate five, beta two, premium six.
+N081 · One. Safe rate five, beta two, premium six. How much?
 > 11 C: "Q1. 5 + 2 × 6 = ?" · H: 7 s
 
 N082 · Seventeen.
 > 11 B: "5 + 12 = 17%"
 
-N083 · Two. Safe rate five, beta two, market return ten.
+N083 · Two. Safe rate five, beta two, market return ten. How much?
 > 11 C: "Q2. Rf 5 · β 2 · Rm 10 → ?" · H: 9 s
 
 N084 · Fifteen.
