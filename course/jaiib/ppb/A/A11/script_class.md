@@ -1,6 +1,6 @@
 # A11 · "Foreign Money at an Indian Counter: FEMA and Travel Money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1 to 3 of the plan of A11
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 16 of 16 past questions · last two fresh listeners 8.5 / 8 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A8.1–A8.6 (FEMA, definitions, authorised persons, foreign exchange, currency declaration, travel money).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Philomina (nurse back from Muscat), her son Arvind (job in Germany), Lokesh (back from Nepal), Zakir (going to Iraq). Case: Tunga Commercial Bank, Thirthahalli: Rehana, Suman, Colin, Ganapathi.
@@ -78,7 +78,7 @@ N016 · An Indian, always. But FEMA does not ask for the passport. It asks, wher
 
 > 1 C: "FEMA: residence, NOT citizenship"
 
-N017 · The first test is about days. Anyone who was in India for more than one hundred and eighty-two days in the last financial year is a person resident in India. More than. One hundred and eighty-two alone are not enough.
+N017 · The first test is about days. Anyone who was in India for more than one hundred and eighty-two days in the last financial year is a person resident in India. More than. One hundred and eighty-two days alone is not enough.
 
 > 1 C: "Person resident in India: MORE THAN 182 days in the preceding financial year"
 
@@ -120,7 +120,7 @@ N026 · Then foreign currency is easy: any currency that is not Indian. And fore
 
 > 1 C: "Foreign currency = any non-Indian currency · foreign exchange = foreign currency + deposits, drafts, LCs, bills payable in it"
 
-N027 · India has a big bag of its own, at RBI, the foreign exchange reserves. There are four things in it. The dollars and euros. The gold. And two things that we have with the Monetary Fund in Washington.
+N027 · India has a big bag of its own, at RBI, the foreign exchange reserves. There are four things in it. The dollars and euros. The gold. And two things that we hold with the International Monetary Fund, the I-M-F, in Washington.
 
 > 1 C: "Forex reserves at RBI: 4 parts"
 
@@ -152,11 +152,11 @@ N034 · Everything else is a current account transaction: goods, services, a jou
 
 > 1 C: "CURRENT account: everything else · trade, services, travel, education"
 
-N035 · Why do we divide them? The daily life may flow almost freely. For owning things across the border there are stricter rules. And for a few current payments, too, you must first ask the government. They are listed in Schedule Two.
+N035 · Why do we divide them? The daily life may flow almost freely. For owning things across the border there are stricter rules. And for a few current payments, too, you must first take the permission of the government. They are listed in Schedule Two of the FEMA current account rules.
 
 > 1 C: "Current: free unless restricted · Schedule II: Central Government approval needed"
 
-N036 · Two payments today. Arvind buys shares of a German car maker. Philomina pays for an operation of her sister in Muscat. Which of the two is a capital account transaction?
+N036 · Two payments today. Arvind buys shares of a German car maker. Philomina pays for her sister's operation in Muscat. Which of the two is a capital account transaction?
 
 > 1 C: "Shares of a German company · operation in Muscat → capital account?" · H: 7 s
 
@@ -178,7 +178,7 @@ N040 · There are classes. A big bank like ours is an Authorised Dealer of Categ
 
 > 1 C: "AD Category-I: full range, trade + capital"
 
-N041 · Below us stands Category Two. A money changer that has grown up, a cooperative bank, a Regional Rural Bank. It changes money, and it may also send some payments that have nothing to do with trade.
+N041 · Below us stands Category Two. An upgraded money changer, a cooperative bank, or a Regional Rural Bank. It changes money, and it may also send some payments that have nothing to do with trade.
 
 > 1 C: "AD Category-II: upgraded money changers, select co-operative banks, RRBs · money changing + specified NON-TRADE current payments"
 
@@ -356,7 +356,7 @@ N082 · Two thousand.
 
 > 1 C: "USD 2,000"
 
-N083 · You can tell it as one journey. Anyone who goes for a job is a foreigner for FEMA from that day, whatever his passport says. A trip is current, a flat is capital. Anyone who comes home must tell the customs what is over ten thousand, or over five thousand in notes. And who goes out takes three thousand in his pocket, or five to Iraq and Libya.
+N083 · You can tell it as one journey. Anyone who goes abroad for a job is a non-resident under FEMA from that day, whatever his passport says. A trip is current, a flat is capital. Anyone who comes home must tell the customs what is over ten thousand, or over five thousand in notes. And who goes out takes three thousand in his pocket, or five to Iraq and Libya.
 
 > 1 M: centre "A11: FEMA and travel money" · "FERA 1973 (control, criminal) → FEMA 1999, in force 1 Jun 2000 (manage, civil) · Finance Ministry, RBI, ED · India + offices abroad" · "Resident: > 182 days last FY · job abroad = non-resident · passport does not matter" · "Currency incl. credit card · direct: 1 USD = Rs · indirect: Rs 100 = USD · reserves: FCA, gold, SDR, RTP" · "Capital: assets / debts across the border · current: the rest · AD-I all, AD-II non-trade" · "In: declare > 10,000 total or > 5,000 notes, to Customs · Rs 25,000; Nepal / Bhutan ≤ Rs 100 notes free · Out: 3,000, Iraq / Libya 5,000 · surrender 180 days, keep 2,000 + coins"
 
