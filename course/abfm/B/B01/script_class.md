@@ -1,6 +1,6 @@
 # B01 · "The Owners' Money: Equity and Internal Accruals" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 9/9/9.5/9.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9.5 (r1); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9.5 / 9.5 · Gemini 3 r2: 8 / 8 / 9 / 9; their points mended
 - Syllabus: B1.1, B1.2 — Sources of finance: equity capital; internal accruals.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Hemagiri Pipes, Krishnarajpet (Suma, Iqbal).
@@ -93,7 +93,7 @@ N023 · And what they have really paid is the paid-up capital. So it goes down l
 N024 · And if somebody doesn't pay his instalment, his shares are taken away from him. They are forfeited.
 > 4 C: "FORFEITED: cancelled for unpaid calls"
 
-N025 · What people have agreed to take, but not yet paid. Which word is it?
+N025 · What people have agreed to take, whether they've paid yet or not. Which word is it?
 > 4 C: "Taken up by members → ?" · H: 5 s
 
 N026 · Subscribed.
@@ -156,7 +156,7 @@ N041 · Now Shailaja wants to know the exact number. If I needn't pay a dividend
 N042 · Next year he expects six rupees dividend on a share of a hundred. That's six per cent. And he expects that this dividend grows by eight per cent each year. So together, fourteen.
 > 7 B: "Ke = D1 ÷ P0 + g = 6 ÷ 100 + 8% = 14% (GORDON model)"
 
-N043 · Careful with the dividend. You need the one of next year, not the one that was paid already. If the paper gives the last one, let it grow by one year first.
+N043 · Careful with the dividend. You need next year's dividend, not the one that was paid already. If the exam gives you the last one, add one year's growth first.
 > 7 C: "D1 = NEXT dividend = last dividend × (1 + g) · ✗ D0"
 
 N044 · And new shares cost still more. Printing, lawyers, the banks that sell them. Flotation cost. If four rupees of the hundred are lost, only ninety-six arrive. Six divided by ninety-six is six and a quarter. Plus eight, fourteen and a quarter.
@@ -168,7 +168,7 @@ N045 · Now you. Next dividend nine rupees. Price one hundred. Growth five per c
 N046 · Nine plus five, fourteen. And nine by ninety is ten, plus five, fifteen per cent.
 > 7 B: "9 + 5 = 14% · 9 ÷ 90 = 10% · 10 + 5 = 15%"
 
-N047 · And can the company also take shares back? Yes, a buy-back, section sixty-eight. From free reserves, from the premium account, or from the money of another kind of shares. Not from a fresh issue of the same kind.
+N047 · And can the company also take shares back? Yes, a buy-back, section sixty-eight. From free reserves, from the securities premium account, or from the money of a new issue of another kind of shares. Not from a fresh issue of the same kind.
 > 7 C: "BUY-BACK, s. 68: from FREE RESERVES · SECURITIES PREMIUM · proceeds of a DIFFERENT kind of shares"
 
 
@@ -207,7 +207,7 @@ N057 · From free reserves you can also give bonus shares. But what are free res
 
 ## Is it free?
 
-N058 · Then our own four crore cost nothing, says Shailaja. And she says it quite happily. Dattatreya puts down his pen. That, he says, is the most expensive mistake in the book.
+N058 · Then our own four crore costs nothing, says Shailaja. And she says it quite happily. Dattatreya puts down his pen. That, he says, is the most expensive mistake in the book.
 > 9 S: a pen laid down beside a sum
 
 N059 · Whose money is it? The shareholders'. If you had paid it out, they could have bought other shares with it, and earned fourteen per cent. Now they can't. So you must earn fourteen for them.
@@ -222,7 +222,7 @@ N061 · In some papers one more thing is given, the shareholder's own tax. If he
 N062 · A company is always profitable. It wants no costs of issue, no new owners, and no fixed duty. Which money is it? And what does the exam warn of here?
 > 9 C: "Always profitable · no issue cost · no dilution · no obligation → ? · danger?" · H: 8 s
 
-N063 · Internal accruals. And the warning is that one gets careless with it.
+N063 · Internal accruals. And the warning is that managers get careless with it.
 > 9 C: "INTERNAL ACCRUALS · lack of discipline"
 
 
@@ -315,7 +315,7 @@ N089 · Tell it now to somebody who wasn't here. Equity, three sentences about i
 N090 · Never. The shareholder. And the most of all.
 > 12 C: "Permanent · residual claim · highest cost"
 
-N091 · And how do you work out what a company has from its own strength?
+N091 · And how do you work out a company's internal accruals?
 > 12 C: "Internal accrual = ?" · H: 7 s
 
 N092 · Profit after tax, plus depreciation, minus dividend.

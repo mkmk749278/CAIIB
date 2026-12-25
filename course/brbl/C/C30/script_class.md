@@ -57,7 +57,7 @@ N013 · Income from other sources. The interest on your savings, for example. In
 
 ## Two roads
 
-N014 · Now to the two friends. There are two roads, and everybody may choose. The new road has low rates, but you may take off nearly nothing. The old one has higher rates, but you may take off what you've saved. If you don't say anything, which one are you on?
+N014 · Now to the two friends. There are two roads, and everybody may choose. The new road has low rates, but you may deduct almost nothing. The old one has higher rates, but you may take off what you've saved. If you don't say anything, which one are you on?
 > 3 C: "NEW REGIME: low rates, few deductions · OLD REGIME: higher rates, savings deducted · say nothing → ?" · H: 5 s
 
 N015 · On the new one. It's the default now, section two hundred two.
@@ -66,7 +66,7 @@ N015 · On the new one. It's the default now, section two hundred two.
 N016 · Take the new road first. It goes up in steps of four lakh. The first four lakh are free. The next four cost five per cent. The next four, ten.
 > 3 C: "NEW: 0 to 4 lakh NIL · 4 to 8: 5% · 8 to 12: 10% · 12 to 16: 15% · 16 to 20: 20% · 20 to 24: 25% · above 24: 30%"
 
-N017 · And so it goes on, five more on each step, until thirty. And this road doesn't ask your age. Sixty-three, or eighty-three, or twenty-three. How much is free for each of them?
+N017 · And so it goes on, five percent more on each step, until thirty percent. And this road doesn't ask your age. Sixty-three, or eighty-three, or twenty-three. How much is free for each of them?
 > 3 C: "NEW: age 23, 63, 83 → free up to ?" · H: 5 s
 
 N018 · Four lakh. For all of them.
@@ -90,7 +90,7 @@ N023 · A pensioner of sixty-three, old road. What's free for him, the first ste
 N024 · Three lakh fifty thousand. This came twice, exactly like that.
 > 3 B: "₹3,50,000"
 
-N025 · And at the end two small things. If a resident has a taxable income of up to twelve lakh on the new road, the State gives back the whole tax. That's the rebate. On the old road it does this only up to five lakh.
+N025 · And at the end two small things. If a resident has a taxable income of up to twelve lakh on the new road, the Government lets him off the whole tax. That's the rebate. On the old road it does this only up to five lakh.
 > 3 C: "REBATE, s. 156: NEW: taxable ≤ ₹12 LAKH → tax nil · OLD: ≤ ₹5 LAKH · residents only"
 
 N026 · And whatever tax is left, four per cent of it comes on top, the cess for health and education. If nothing's left, how much is the cess?
@@ -135,7 +135,7 @@ N036 · One lakh fifty-five thousand. And four per cent on that. Take the calcul
 N037 · One lakh sixty-one thousand two hundred. So your man at the tax shop can calculate. He only forgot to ask you which road you'd like.
 > 5 B: "₹1,61,200"
 
-N038 · And now watch for one word. In the best-known version of this question, Mister Harish Kumar is sixty-three as well, and he has a taxable income of twelve lakh. Taxable means, the fifty thousand are off already. So above ten lakh lie two lakh. What's his whole tax, with the cess?
+N038 · And now watch for one word. In the best-known version of this question, Mister Harish Kumar is sixty-three as well, and he has a taxable income of twelve lakh. Taxable means that the fifty thousand has already been taken off. So above ten lakh lie two lakh. What's his whole tax, with the cess?
 > 5 C: "HARISH KUMAR, 63, OLD, TAXABLE ₹12 lakh: ( 10,000 + 1,00,000 + 2,00,000 × 30% ) × 1.04 = ?" · H: 20 s
 
 N039 · One lakh seventy-six thousand eight hundred. This number was asked five times.
@@ -159,7 +159,7 @@ N043 · Fifteen thousand. And with four per cent?
 N044 · Fifteen thousand six hundred.
 > 6 B: "₹15,600 · ✗ 64,740"
 
-N045 · This only helps just above the line. With fourteen lakh, thirteen and a quarter are taxable. The steps give seventy-eight thousand seven hundred fifty, and the piece above twelve lakh is one lakh twenty-five thousand. Which one does she pay?
+N045 · This only helps just above the line. Of fourteen lakh, thirteen and a quarter lakh is taxable. The steps give seventy-eight thousand seven hundred fifty, and the piece above twelve lakh is one lakh twenty-five thousand. Which one does she pay?
 > 6 C: "Pension 14 lakh → taxable 13,25,000 · slab tax 78,750 · piece above 12 lakh 1,25,000 → pays ?" · H: 7 s
 
 N046 · The smaller one, the steps. With the cess, eighty-one thousand nine hundred.
@@ -168,7 +168,7 @@ N046 · The smaller one, the steps. With the cess, eighty-one thousand nine hund
 
 ## Do I still have to write?
 
-N047 · Then I pay nothing next year, says Govindappa. So I needn't send in any return? Many pensioners believe that. There's an exemption from the return, but only from seventy-five years on, with a pension and interest from one and the same bank, and nothing else. He's sixty-three.
+N047 · Then I pay nothing next year, says Govindappa. So I needn't send in any return? Many pensioners believe that. Some people needn't file a return at all. They must be seventy-five or older, and have only a pension and interest, both from the same bank. He's sixty-three.
 > 7 C: "ITR EXEMPTION: resident ≥ 75 YEARS · only PENSION + INTEREST in the same bank · FORM 125 ( old s. 194P )"
 
 N048 · So must he file one, even with zero tax?
@@ -258,7 +258,7 @@ N072 · Three. A pension on the old road. Standard deduction?
 N073 · Fifty thousand.
 > 10 C: "₹50,000"
 
-N074 · Four. A company that isn't a person. Does it get the rebate?
+N074 · Four. A company. Does it get the rebate?
 > 10 C: "Q4. FIRM, COMPANY → REBATE?" · H: 4 s
 
 N075 · No. Only a resident individual.

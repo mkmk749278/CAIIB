@@ -1,6 +1,6 @@
-# D11 · "Three Drawers for Seven Brochures" · CLASS EDITION (r1, with cue sheet)
+# D11 · "Three Drawers for Seven Brochures" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 8 / 9 / 9 / 9 · Gemini 3 r2: 8 / 9 / 9 / 9; their points mended
 - Syllabus: D3.4 — how private equity works: SEBI's categories of alternative investment funds, limits, PIPE and QIP.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Mandovi Bank, Coimbatore: Swathi (she); Mr. Ponnappa (he); Kabir (he); see `story_D.md` and `D_status.md`.
@@ -30,7 +30,7 @@ N004 · First the ground rule. Whoever collects money from rich people and insti
 N005 · No. First the certificate from SEBI, then the money. It's a duty, since twenty twelve.
 > 2 C: "NO ONE acts as an AIF without a SEBI CERTIFICATE · SEBI ( AIF ) REGULATIONS 2012, regulation 3(1)"
 
-N006 · And he may not call on the public. No poster, no television. He asks people privately, and at most a thousand in one scheme.
+N006 · And he may not invite the public. No poster, no television. He asks people privately, and at most a thousand in one scheme.
 > 2 C: "private placement only · ≤ 1,000 INVESTORS in a scheme"
 
 N007 · But not everybody who manages money for others is such a fund. A family puts its money into its own trust. A firm keeps a trust for the shares of its staff. Do they need the certificate?
@@ -60,10 +60,10 @@ N013 · The one with the rocket.
 N014 · And the cement works? That's private equity. It goes into the second drawer. That one is simply for everything that fits neither the first nor the third.
 > 3 C: "CATEGORY II: PRIVATE EQUITY · PRIVATE CREDIT ( debt funds ) · REAL ESTATE"
 
-N015 · The one with the tower belongs there, too. It buys office houses. How does such a property fund differ from the others? The exam wants one sentence. You need much more money at the start. A tower isn't sold in slices.
+N015 · The one with the tower belongs there, too. It buys office buildings. How does such a property fund differ from the others? The exam wants one sentence. You need much more money at the start. A tower isn't sold in slices.
 > 3 C: "REAL ESTATE FUND v. other private equity: HIGHER MINIMUM INVESTMENT, money tied up for years"
 
-N016 · And they come in four kinds, from quiet to wild. The rented house in the best street is called core. If you have to improve it a little, core plus. If you rebuild it, value added. And the empty field on which you want to build one day is opportunistic. Which of the four can lose you the most?
+N016 · And they come in four kinds, from quiet to wild. A building in the best street, fully rented out, is called core. If you have to improve it a little, core plus. If you rebuild it, value added. And the empty field on which you want to build one day is opportunistic. Which of the four can lose you the most?
 > 3 C: "CORE · CORE PLUS · VALUE ADDED · OPPORTUNISTIC ( bare land ) → highest risk = ?" · H: 5 s
 
 N017 · Opportunistic. There's no rent yet, only a plan.
@@ -75,7 +75,7 @@ N017 · Opportunistic. There's no rent yet, only a plan.
 N018 · Now the brochure with the man with folded arms. We buy and sell every day, it says, we bet on rising and on falling prices, and we work with borrowed money. That belongs in the third one.
 > 4 C: "CATEGORY III: complex TRADING strategies · listed and unlisted DERIVATIVES · HEDGE FUNDS"
 
-N019 · There are two things that only the third drawer may do. It may work with borrowed money for good, up to twice its own value. And it may be open. Do you remember what open means for a fund? You can go in and out while it's running.
+N019 · There are two things that only the third drawer may do. It may use borrowed money as a normal part of its plan, up to twice its own value. And it may be open. Do you remember what open means for a fund? You can go in and out while it's running.
 > 4 C: "ONLY CATEGORY III: LEVERAGE up to 2 × its net assets · may be OPEN-ENDED"
 
 N020 · And the other two? They're closed. Whoever is in stays in, for at least three years.
@@ -136,7 +136,7 @@ N037 · Fifty, and twenty. Many write fifty for the third one too.
 > 5 C: "I, II: 50% · III: 20%"
 
 N038 · And the entrance fee? You know it from Charulata's fund. A scheme has at least how much? And one investor puts in at least how much?
-> 5 C: "smallest SCHEME = ? · smallest INVESTMENT per investor = ?" · H: 6 s
+> 5 C: "smallest SCHEME = ? · smallest INVESTMENT per investor = ?" · H: 9 s
 
 N039 · Twenty crore, and one crore. For an accredited investor there's no minimum, and an angel fund has none either.
 > 5 C: "₹20 CRORE · ₹1 CRORE · accredited: none · ANGEL FUND: none ( old: ₹25 lakh )"
@@ -159,7 +159,7 @@ N043 · PIPE. It may be shares, preference shares, or paper that turns into shar
 N044 · Twenty-five percent. The other seventy-five within eighteen months.
 > 6 C: "25% now · 75% within 18 MONTHS"
 
-N045 · And then you're stuck for a while, usually six months. After that you sell on the exchange, quite normally. Here's the great difference to Mr. Saldanha. He has to search for a buyer for years.
+N045 · And then you can't sell for a while, usually six months. That's the lock-in. After that you sell on the exchange, quite normally. That's the great difference from Mr. Saldanha. He has to search for a buyer for years.
 > 6 C: "LOCK-IN usually 6 MONTHS ( non-promoters ) · then sell on the EXCHANGE"
 
 N046 · Two deals. A fund buys new shares of a listed tyre company, directly. A fund buys the whole of an unlisted spinning mill. Which one is a PIPE?
@@ -282,7 +282,7 @@ N080 · Opportunistic.
 N081 · The seven brochures are in their drawers. What's in the first, the second and the third? And what may only the third do?
 > 10 C: "I = ? · II = ? · III = ? · only III may ?" · H: 20 s
 
-N082 · In the first, what helps the country. In the second, private equity, credit and property. In the third, the traders. And only that one may borrow for good and stay open.
+N082 · In the first, what helps the country. In the second, private equity, credit and property. In the third, the traders. And only that one may borrow as part of its plan, and stay open.
 > 10 M: "REGISTER first: SEBI, 2012, private, ≤ 1,000 | CAT I: start-ups, angel, SME, infrastructure, social · closed ≥ 3 years | CAT II: private equity, private credit, real estate · closed ≥ 3 years | CAT III: hedge, PIPE · 2 × leverage, open or closed | LIMITS: one firm 25% / 10%, large value 50% / 20% · I, II borrow ≤ 30 days, 4 times, 10% · scheme ₹20 crore, investor ₹1 crore | LISTED FIRMS: PIPE, few investors, warrants 25 + 75, 6 months · QIP, institutions only, 2 weeks, −5%"
 
 N083 · Look up one fund that you've heard of. Which drawer? You find the answer in the small print at the bottom.

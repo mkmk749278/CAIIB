@@ -12,7 +12,7 @@
 
 ## At the barber's
 
-N001 · Half a year's rest they gave him, says the barber, and holds the razor still. Didn't you know? Raghu sits there with foam on one cheek, and he hasn't known.
+N001 · Half a year's rest they gave him, says the barber, and holds the razor still. Didn't you know? Raghu sits there with foam on one cheek, and he had no idea.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Fifteen minutes later he's at Mr. Sadashiva's table, still with some foam behind his ear. Am I free now?
@@ -51,7 +51,7 @@ N011 · He's free. Kind or not, it's a different deal.
 N012 · So what does Priyanka do before she changes anything?
 > 2 C: "before any change, the bank gets ?" · H: 4 s
 
-N013 · The surety's signature.
+N013 · She gets the surety's signature.
 > 2 C: "the SURETY'S written CONSENT"
 
 
@@ -93,7 +93,7 @@ N023 · In the second case the bank's just lazy. The instalment doesn't come, an
 N024 · No. Waiting isn't a promise.
 > 4 C: "✗ MERE FORBEARANCE doesn't free him ( section 137 )"
 
-N025 · And there's a third one, for the very sharp. The bank promises the time not to Manjunath, but to his father-in-law. Is Raghu free by that?
+N025 · And there's a third one, for the very sharp. The bank promises the time not to Manjunath, but to his father-in-law. Does that make Raghu free?
 > 4 C: "promise of time made to a THIRD PERSON → surety free?" · H: 5 s
 
 N026 · Not free. Manjunath himself can't rely on it.
@@ -105,7 +105,7 @@ N027 · Agreed with the debtor. Agreed with somebody else. Just waited. Which on
 N028 · Only the first.
 > 4 C: "agreed with the DEBTOR"
 
-N029 · So what was it at the barber's? A letter, signed by both sides, half a year.
+N029 · So what was it at the barber's? A letter, signed by both sides, six months more. So is Raghu free?
 > 4 C: "signed letter, six months' time → Raghu?" · H: 4 s
 
 N030 · He's free. He jumps up, and wipes the foam off.
@@ -174,7 +174,7 @@ N048 · Yes. That one came first.
 
 ## Said wrong, or not said
 
-N049 · And finally, a guarantee can be invalid from the beginning. The bank says to Raghu, the shop's running splendidly. It knows that it isn't true. Does the guarantee count?
+N049 · And finally, a guarantee can be invalid from the beginning. The bank says to Raghu, the shop's running very well. It knows that it isn't true. Does the guarantee count?
 > 7 C: "bank MISREPRESENTS an important fact → guarantee?" · H: 4 s
 
 N050 · It doesn't count. Nor if the bank keeps quiet about something important.
@@ -189,7 +189,7 @@ N052 · Doesn't count.
 N053 · And if Manjunath himself lied to his cousin, and the bank didn't know anything about it?
 > 7 C: "the DEBTOR lied, the bank did NOT know → ?" · H: 5 s
 
-N054 · Then it counts. For the lies of the family the bank isn't responsible.
+N054 · Then it counts. The bank isn't responsible for the family's lies.
 > 7 C: "✓ stays VALID"
 
 
