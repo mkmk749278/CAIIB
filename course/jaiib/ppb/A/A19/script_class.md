@@ -208,27 +208,27 @@ N046 · A long name and a small town. In Hagaribommanahalli, at Hagari Commercia
 
 > 1 C: "Case: Hagari Commercial Bank, Hagaribommanahalli · Rekhamma"
 
-N047 · Mr and Mrs Srivastava have a locker together, and two sons. We want both sons as nominees, they say, side by side.
+N047 · Mr and Mrs Srivastava have a locker together, and two sons. We want both sons as nominees, they say, side by side. Is that allowed?
 
 > 1 C: "Q1. Joint locker · two sons as nominees, simultaneously?" · H: 7 s
 
-N048 · Both, yes. But not side by side. The elder first, and the younger if the elder is no longer alive.
+N048 · Both sons, yes, but not side by side. The elder first, and the younger if the elder is no longer alive.
 
 > 1 C: "Both, SUCCESSIVELY"
 
-N049 · In the monsoon lightning hits the branch, and a box melts. They ask for money.
+N049 · In the monsoon lightning hits the branch, and a box melts. They ask for money. Must the bank pay?
 
 > 1 C: "Q2. Lightning → compensation?" · H: 5 s
 
-N050 · There is none. It is an act of God.
+N050 · No. Lightning is an act of God.
 
 > 1 C: "Not liable"
 
-N051 · Kaleem has had an account here for eighteen years without one mistake. Rekhamma asks him for a fixed deposit, before he gets a locker.
+N051 · Kaleem has had an account here for eighteen years without one mistake. Rekhamma asks him for a fixed deposit, before he gets a locker. May she?
 
 > 1 C: "Q3. Term deposit demanded from an old, good customer?" · H: 6 s
 
-N052 · She may not.
+N052 · No, she may not.
 
 > 1 C: "Cannot insist"
 

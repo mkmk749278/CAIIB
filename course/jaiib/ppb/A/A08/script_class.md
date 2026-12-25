@@ -18,7 +18,7 @@ N002 · The old railwayman is the first at the glass. His name is Siddappa, and 
 
 > 1 C: "Siddappa · savings account untouched for 26 months"
 
-N003 · Behind him wait Harini and Manoj, with their four names on a paper. First we wake up the old man's account. Then we see where the four names may go.
+N003 · Behind him wait Harini and Manoj, with their four names on a paper. First we wake up the old man's account. Then we see where the four names may go, and what happens when a lawyer asks for our bank's books.
 
 > 1 C: "Two questions: a sleeping account · four nominees at once"
 
@@ -168,7 +168,7 @@ N038 · Manoj laughs. You cannot cut a chain into shares. So for a locker, and f
 
 > 1 C: "Locker · safe custody: up to 4, SUCCESSIVE only"
 
-N039 · Now something for the paper, because he asks for the sections. All of them are in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
+N039 · Now something for the paper, because the examiner asks for the sections. All of them are in the Banking Regulation Act, and all begin with forty-five Z. A for a deposit. C for safe custody. E for a locker.
 
 > 1 C: "BR Act: 45ZA deposits · 45ZC safe custody · 45ZE lockers"
 
@@ -332,7 +332,7 @@ N077 · A, the Talwar Committee.
 
 > 1 C: "Talwar Committee"
 
-N078 · Two. One of these is wrong about a sleeping account. A: it still earns interest. B: it is reviewed every year. C: the bank may close it without telling the customer.
+N078 · Two. One of these is wrong about a sleeping account. A: it still earns interest. B: it is reviewed every year. C: the bank may close it without telling the customer. Which one?
 
 > 1 C: "2. Inoperative account: which is wrong?" · H: 7 s
 

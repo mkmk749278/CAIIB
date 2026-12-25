@@ -74,7 +74,7 @@ N015 · Can I sign without that promise, asks Prema? You can. Write, without rec
 
 > 1 C: "SANS RECOURS ('without recourse'), s. 52: endorser excludes his own liability"
 
-N016 · And there is the opposite, a very polite person. Normally you must tell the endorser quickly that the paper was not paid. Otherwise he is free. This one writes: you need not tell me, I pay anyway.
+N016 · And there is the opposite, a very polite person. Normally you must tell the endorser quickly that the paper was not paid. Otherwise he is free. This one writes: you need not tell me, I pay anyway, which is called a facultative endorsement.
 
 > 1 C: "FACULTATIVE: endorser waives a right · 'Notice of dishonour waived' → stays liable"
 
@@ -90,7 +90,7 @@ N019 · Do you remember that a note or a bill may have no if? The paper itself m
 
 > 1 C: "Instrument: unconditional · endorsement: may be conditional"
 
-N020 · Four backs of four cheques. Give each its name. Only a signature. Pay Meera, and a signature. Pay Meera only. And, pay Meera, without recourse to me.
+N020 · Four backs of four cheques. Give each its name. Only a signature. Pay Meera, and a signature. Pay Meera only. And, pay Meera, without recourse to me. What do we call each one?
 
 > 1 C: "1. signature · 2. 'Pay Meera' · 3. 'Pay Meera only' · 4. 'Pay Meera, without recourse' → names?" · H: 14 s
 
@@ -208,7 +208,7 @@ N047 · No. It pays only to the bank whose name is written there, or to one that
 
 > 1 C: "Only the named banker / its agent"
 
-N048 · Question three. A third one is crossed account payee, for Harish. His brother says, put it into my account, he owes me money.
+N048 · Question three. A third one is crossed account payee, for Harish. His brother says, put it into my account, he owes me money. Should Tanvir allow it?
 
 > 1 C: "Q3. A/c payee cheque → brother's account?" · H: 5 s
 

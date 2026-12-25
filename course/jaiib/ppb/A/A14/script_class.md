@@ -64,7 +64,7 @@ N013 · The rupee note in your pocket also says, I promise to pay. But the Act t
 
 > 1 C: "Bank notes, currency notes: excluded from s. 4"
 
-N014 · Which of these is a promissory note? I promise to pay Prema five thousand rupees on demand. I promise to pay Prema five thousand rupees when I marry. And, Mr Prema, I am in your debt for five thousand.
+N014 · Which of these is a promissory note? I promise to pay Prema five thousand rupees on demand. I promise to pay Prema five thousand rupees when I marry. And, Prema, I am in your debt for five thousand.
 
 > 1 C: "1. promise, on demand · 2. promise 'when I marry' · 3. 'I am in your debt' → which is a promissory note?" · H: 9 s
 
@@ -126,7 +126,7 @@ N028 · Every cheque is a bill, but not every bill is a cheque. Four, five, six:
 
 > 1 C: "s. 4 note · s. 5 bill · s. 6 cheque"
 
-N029 · Put a name to three papers. One: Bank of the East, pay Ravi eight thousand rupees. Two: Ravi Stores, pay Leela eight thousand rupees after ninety days. Three: I promise Leela eight thousand rupees on demand.
+N029 · Put a name to three papers. One: Bank of the East, pay Ravi eight thousand rupees. Two: Ravi Stores, pay Leela eight thousand rupees after ninety days. Three: I promise Leela eight thousand rupees on demand. What is each of them?
 
 > 1 C: "Paper 1 · Paper 2 · Paper 3 → what are they?" · H: 9 s
 

@@ -9,5 +9,7 @@ P, c, want = sys.argv[1], sys.argv[2], sys.argv[3:]; who = {}
 for k, g in json.loads((W / 'state.json').read_text())['last'].items():
     m = re.search(rf'JAIIB_{P}_LISTEN_{c}_(r\d+)([a-d])\|', k)
     if m: who.setdefault(m[1], {})[m[2]] = g
+H = R / 'research/jaiib/tasks/heard_by_hand.json'  # answers that never reached Drive (owner's screenshot)
+for r, x in json.loads(H.read_text()).get(c, {}).items(): who.setdefault(r, {}).update(x)
 want = want or sorted(who, key=lambda r: int(r[1:]))[-1:]; G = {g for r in want for g in who.get(r, {}).values()}
 print(c, who, '| rounds', want, '| different Geminis:', len(G)); sys.exit(len(G) < 2)

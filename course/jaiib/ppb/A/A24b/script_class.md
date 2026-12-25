@@ -204,7 +204,7 @@ N046 · And one letter was answered after fifty days, with a bill for sixty page
 
 > 1 C: "Q4. Reply after 50 days, 60 pages → charge?" · H: 6 s
 
-N047 · No. Who comes late gives it free.
+N047 · No. If the office is late, it is free.
 
 > 1 C: "Free"
 
@@ -268,7 +268,7 @@ N061 · A refusal. And the last. Who pays nothing at all?
 
 > 1 C: "Deemed refusal · Memory 4: no fee?" · H: 6 s
 
-N062 · Who has a B-P-L paper. And everybody, if the office is late.
+N062 · Somebody with a B-P-L paper. And everybody, if the office is late.
 
 > 1 C: "BPL · and all, when the reply is late"
 

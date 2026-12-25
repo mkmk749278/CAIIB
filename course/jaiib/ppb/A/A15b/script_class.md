@@ -18,7 +18,7 @@ N002 · Puttaraju sells tiles. He put a whole bathroom into the house of Ravindr
 
 > 1 C: "Puttaraju · cheque Rs 1,50,000 from Ravindra · returned: insufficient funds"
 
-N003 · Everything else was right, the date, the hand, the name. You were asked, for whom does that become a crime? And how long has he before the judge? We take it day by day, because here everything hangs on the calendar.
+N003 · Everything else was right, the date, the signature, the name. You were asked, for whom does that become a crime? And how long has he before the judge? We take it day by day, because here everything hangs on the calendar.
 
 > 1 C: "Cheque bounces → crime? calendar?"
 
@@ -130,7 +130,7 @@ N028 · In the middle of this Keerthana turns pale. She has found a slip in her 
 
 > 1 C: "Stop-payment instruction overlooked · Rs 12,000 paid to a painter"
 
-N029 · What now? The money went out by mistake. The Contract Act has a simple sentence for that, Section seventy-two. Who got money by mistake must give it back.
+N029 · What now? The money went out by mistake. The Contract Act has a simple sentence for that, Section seventy-two. Anyone who got money by mistake must give it back.
 
 > 1 C: "Contract Act s. 72: money paid by MISTAKE must be repaid"
 
@@ -200,7 +200,7 @@ N045 · One lakh sixty thousand rupees.
 
 > 1 C: "2 × 80,000 = 1,60,000"
 
-N046 · Question four. Before the first cheque came back, Ayesha had closed her account. She says, there was no lack of money, there was no account.
+N046 · Question four. Before the first cheque came back, Ayesha had closed her account. She says, there was no lack of money, there was no account. Does that excuse save her?
 
 > 1 C: "Q4. Account closed: a way out?" · H: 5 s
 
@@ -268,7 +268,7 @@ N061 · One month. And the last. Why can a bank usually not get back money that 
 
 > 1 C: "1 month · Memory 4: forged drawer's signature, why no recovery?" · H: 7 s
 
-N062 · Because it must know the hand of its customer.
+N062 · Because it must know the signature of its customer.
 
 > 1 C: "Bank is deemed to know it"
 

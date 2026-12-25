@@ -196,7 +196,7 @@ N044 · A smaller town, a bigger hurry. In Kadur, at Bhadravathi Commercial Bank
 
 > 1 C: "Case: Bhadravathi Commercial Bank, Kadur · Arpitha"
 
-N045 · Siddiq has no account. He has seventy thousand rupees in notes, and his son needs them in Pune. Please by NEFT, he says.
+N045 · Siddiq has no account. He has seventy thousand rupees in notes, and his son needs them in Pune. Please by NEFT, he says. Can he do that?
 
 > 1 C: "Q1. Walk-in · cash Rs 70,000 · NEFT?" · H: 6 s
 
@@ -204,7 +204,7 @@ N046 · Not at once. For cash without an account it ends at fifty thousand.
 
 > 1 C: "Limit Rs 50,000 per transaction"
 
-N047 · Hombaiah buys a tractor for six lakh. The dealer wants to see the money before he gives the key.
+N047 · Hombaiah buys a tractor for six lakh. The dealer wants to see the money before he gives the key. Which way do you send it?
 
 > 1 C: "Q2. Rs 6 lakh, at once, final → which system?" · H: 5 s
 

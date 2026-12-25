@@ -68,7 +68,7 @@ N014 · And since November twenty twenty-five the quarrels are kept apart. Payme
 
 > 1 C: "+ 2 separate dispute cycles (DC1, DC2) since 3 Nov 2025 = 12 in all"
 
-N015 · Place these numbers. Seven. Twelve. Sixteen. One is an M-M-I-D, one is the number of a NEFT payment, one belongs to a U-P-I payment.
+N015 · Place these numbers. Seven. Twelve. Sixteen. One is an M-M-I-D, one is the number of a NEFT payment, one belongs to a U-P-I payment. Which number belongs to which?
 
 > 1 C: "7 · 12 · 16 → MMID? NEFT? UPI?" · H: 8 s
 
@@ -200,7 +200,7 @@ N045 · Down to Maddur, where the trains stop for the vadas. At Shimsha Commerci
 
 > 1 C: "Case: Shimsha Commercial Bank, Maddur · Darshan"
 
-N046 · Sundari has two accounts with him and one phone. She wants to get money by I-M-P-S into the second one.
+N046 · Sundari has two accounts with him and one phone. She wants to get money by I-M-P-S into the second one. How many M-M-I-Ds does she need?
 
 > 1 C: "Q1. One phone, two accounts: how many MMIDs?" · H: 5 s
 
@@ -208,7 +208,7 @@ N047 · Two. Each account has its own.
 
 > 1 C: "One MMID per account"
 
-N048 · Joel wants to send six lakh rupees by I-M-P-S to a builder, tonight.
+N048 · Joel wants to send six lakh rupees by I-M-P-S to a builder, tonight. Can he do it in one go?
 
 > 1 C: "Q2. IMPS Rs 6 lakh at once?" · H: 6 s
 
@@ -216,19 +216,19 @@ N049 · Not in one piece. It ends at five lakh. Or he takes the taxi, R-T-G-S.
 
 > 1 C: "IMPS max Rs 5 lakh · RTGS possible"
 
-N050 · Nanjegowda has a small purse in his phone, opened with a name and a number. He would like two thousand rupees in cash from it.
+N050 · Nanjegowda has a small purse in his phone, opened with a name and a number. He would like two thousand rupees in cash from it. Can he have it?
 
 > 1 C: "Q3. Cash from a small PPI?" · H: 5 s
 
-N051 · No cash from a small purse.
+N051 · No. There is no cash from a small purse.
 
 > 1 C: "Not allowed"
 
-N052 · And his bank takes him eighteen rupees every quarter for messages. In three months he got two.
+N052 · And his bank takes him eighteen rupees every quarter for messages. In three months he got two. Is that fair?
 
 > 1 C: "Q4. Flat SMS charge?" · H: 6 s
 
-N053 · That is wrong. He pays for two messages.
+N053 · No. He pays only for two messages.
 
 > 1 C: "Actual usage only"
 
