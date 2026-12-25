@@ -1,6 +1,6 @@
 # A06 · "Accounts of Firms, LLPs and Families (HUF)" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2, live rewrite by Claude on a Gemini draft**
+- Status: **c4 LOCKED (25 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 9.5 / 9.5 / 9.5 / 9.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A4.2 Non-individual customer accounts — Sole Proprietorships, Self Help Groups (SHGs), Partnership Firms, Limited Liability Partnerships (LLPs), and Hindu Undivided Families (HUFs).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Chandrappa (grain merchant, sole proprietor), Renuka (women's SHG secretary), Lingaraj, Basappa, Siddesh & minor Tejas (Tungabhadra Dal Mill partnership), Nikhil & Priya (solar-pump LLP), Kavya & Kartik (HUF). Case: Penna Commercial Bank, Anantapur: Harsha, Prasad, Eswar, Mohan, Ananya, Meenakshi.
