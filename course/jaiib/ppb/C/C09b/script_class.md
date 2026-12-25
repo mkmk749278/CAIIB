@@ -1,0 +1,339 @@
+# C09b · "Who Told Them?" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of C09 (account aggregators, open banking, fintech, regtech, suptech, social media banking)
+- Syllabus: C9.2 to C9.6 (fintech, regtech, account aggregator, open banking, hashtag banking).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Puttamma (flour mill), Tanvi from a young company. Case: Kosi Commercial Bank, Supaul: Sarita, Lakhan, Mannan.
+- Greeting / goodbye: fresh for C09b.
+
+---
+
+## Opening
+
+N001 · Puttamma has not taken off her shoes. That is how angry she is. She stands on our clean floor with flour on her soles, and you are the first one whom she asks: did you tell them?
+
+> 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
+
+N002 · Another bank had called her. It knew what goes through her account each month, and it offered her a loan.
+
+> 1 C: "Homework: may a bank show my data to another one?"
+
+N003 · We did not tell them. She herself did. Three days ago she pressed yes on her phone, and forgot it.
+
+> 1 C: "Her own YES"
+
+## The man who carries sealed letters
+
+N004 · Earlier she would have copied her statement twelve times, and carried it to the other bank.
+
+> 1 C: "Old way: paper statements"
+
+N005 · Today somebody carries it for her. He is called an account aggregator.
+
+> 1 C: "ACCOUNT AGGREGATOR (AA)"
+
+N006 · Think of a postman with a sealed letter. He takes it from our bank, and he brings it to the other one. He cannot read it, and he keeps nothing.
+
+> 1 C: "DATA-BLIND: cannot read, cannot store"
+
+N007 · There are three in it. We, who have the data, give them. We are the financial information provider.
+
+> 1 C: "FIP = FINANCIAL INFORMATION PROVIDER: gives the data (our bank)"
+
+N008 · The other bank, which wants to use them, is the financial information user.
+
+> 1 C: "FIU = FINANCIAL INFORMATION USER: uses the data (the other bank)"
+
+N009 · And the postman between them.
+
+> 1 C: "AA: the carrier in between"
+
+N010 · He is a company, not a bank, and RBI has given him a certificate.
+
+> 1 C: "AA = NBFC, regulated by RBI (Account Aggregator Directions 2025)"
+
+N011 · He needs two crore of his own funds. You know where he lives in the house with the four floors. Always on the ground floor.
+
+> 1 C: "Net owned fund: Rs 2 CRORE · always in the BASE LAYER"
+
+N012 · In a paper it said, he may keep the data for ninety days. How long may he really keep them?
+
+> 1 C: ""AA may store data for 90 days" → really?" · H: 5 s
+
+N013 · Not for one minute.
+
+> 1 C: "No storage"
+
+N014 · Our bank gives Puttamma's data. The other bank looks at them. Which one is the provider, and which one is the user?
+
+> 1 C: "Gives · looks at → FIP? FIU?" · H: 7 s
+
+N015 · We are the provider, the other one is the user.
+
+> 1 C: "FIP · FIU"
+
+## Nothing without a yes
+
+N016 · And now the most important word. Consent. Without her clear yes nothing at all may move.
+
+> 1 C: "EXPLICIT CONSENT of the customer"
+
+N017 · And it is not a yes for everything and for ever. It is written down who gets the data, what for, and until when.
+
+> 1 C: "CONSENT ARTEFACT: who, which data, purpose, from / until when, recipient"
+
+N018 · Can she take it back? Yes, at any time. After that nothing more is sent.
+
+> 1 C: "Consent can be REVOKED at any time"
+
+N019 · Puttamma takes out her phone. Keerthana shows her the place. One press, and the other bank gets nothing new from her.
+
+> 1 C: "Revoked"
+
+N020 · She has said yes to her statement of one year, for a loan. Now the other bank wants to use it for insurance too. May it?
+
+> 1 C: "Consent for a loan → use for insurance?" · H: 6 s
+
+N021 · No. The yes was only for the loan.
+
+> 1 C: "Purpose-bound"
+
+## Open windows
+
+N022 · In all that there is an idea that comes from other countries. Your data belong to you, and not to your bank.
+
+> 1 C: "OPEN BANKING"
+
+N023 · If you want it, the bank must open a window, and let others in through it. That is called open banking.
+
+> 1 C: "Customer-permitted sharing of bank data with third parties"
+
+N024 · Such a window between two computers is called an A-P-I.
+
+> 1 C: "API = APPLICATION PROGRAMMING INTERFACE: a fixed door between two programmes"
+
+N025 · In some countries the state orders it. In others it is left to the market. We have taken a bit of both, a hybrid way.
+
+> 1 C: "INDIA: HYBRID approach (rules + help)"
+
+N026 · And you use it each day. Your U-P-I app is mostly not from your bank at all. It comes in through that window.
+
+> 1 C: "UPI apps = example of open APIs"
+
+N027 · For loans there is a similar plan, OCEN, the Open Credit Enablement Network.
+
+> 1 C: "OCEN = OPEN CREDIT ENABLEMENT NETWORK: common language for lenders and apps"
+
+N028 · Two countries. In one the law orders every bank to open the window. In ours there are rules and there is help, both. What is our way called?
+
+> 1 C: "Rules + help → India's way?" · H: 5 s
+
+N029 · Hybrid.
+
+> 1 C: "Hybrid"
+
+## The young woman with the laptop
+
+N030 · Behind Puttamma waits Tanvi. She is twenty-six, she has a company with five people, and no counter. But she does what we do, only on a screen.
+
+> 1 C: "A company without a counter"
+
+N031 · That is a fintech. Finance and technology. It brings financial services to people by technology.
+
+> 1 C: "FINTECH = FINANCIAL TECHNOLOGY: financial services through technology"
+
+N032 · Her brother collects money for a school library on the internet. Nine hundred people give, each one a little. That is one kind of it, crowdfunding.
+
+> 1 C: "CROWDFUNDING: small sums from MANY people online"
+
+N033 · Should we be afraid of her? Our manager Gowri says no. She has ideas and speed. We have the licence, the money, and the trust. Together it is something.
+
+> 1 C: "BANK + FINTECH: licence, trust, capital + speed, ideas → partners"
+
+N034 · There are two more words that end in the same way, and the paper swaps them.
+
+> 1 C: "FinTech · RegTech · SupTech"
+
+N035 · If a bank uses technology to obey the rules, to check papers, to report, that is regtech.
+
+> 1 C: "REGTECH: used by BANKS to follow rules (KYC, reports)"
+
+N036 · And if the policeman himself uses it, RBI, to watch over us, that is suptech.
+
+> 1 C: "SUPTECH: used by the REGULATOR to supervise"
+
+N037 · The system of RBI itself is called DAKSH.
+
+> 1 C: "DAKSH = RBI's supervision system"
+
+N038 · So ask only, who holds the tool? The customer's helper, the bank that must obey, or the supervisor.
+
+> 1 C: "Who uses it? service → Fin · obeying → Reg · watching → Sup"
+
+N039 · A bank buys a programme that writes its reports to RBI by itself. RBI builds one that finds late reports. Which one is regtech, which one is suptech?
+
+> 1 C: "Bank's report tool · RBI's watching tool → names?" · H: 8 s
+
+N040 · The bank's tool is regtech, RBI's tool is suptech.
+
+> 1 C: "RegTech · SupTech"
+
+N041 · RBI has had a department only for fintech since January twenty twenty-two. And in August twenty twenty-four it recognised a body in which the fintechs watch over each other. It is called FACE.
+
+> 1 C: "RBI FINTECH DEPARTMENT: January 2022 · self-regulatory body FACE: 28 August 2024"
+
+## A bank between birthday pictures
+
+N042 · Tanvi has an idea for us. Your young customers live on social media. Why are you not there?
+
+> 1 C: "SOCIAL MEDIA BANKING"
+
+N043 · We are. One can ask for a balance by message, or complain. But we must know the dangers.
+
+> 1 C: "Balance, mini statement, complaints on messaging apps"
+
+N044 · A thief builds a page that looks like ours. And Puttamma writes her account number under it, for all to read.
+
+> 1 C: "RISKS: FALSE bank pages · private data in PUBLIC posts · account takeover"
+
+N045 · So there is one verified page, a code for each payment, and never a number in public.
+
+> 1 C: "Controls: verified page · encryption · second proof (OTP)"
+
+N046 · Some banks let you write a word with a hash before it. Hash bal, and the balance comes. That is hashtag banking.
+
+> 1 C: "HASHTAG BANKING: commands with #, e.g. #bal, #mini"
+
+N047 · Before that you must register the account with the bank. And for a payment you need a second proof, on a safe page.
+
+> 1 C: "Register first · payments only with OTP / PIN on a secure page"
+
+N048 · Now a case from the paper. A bank lets people pay by voice through social media, and then there are worries about safety. Should it close the thing?
+
+> 1 C: "Voice payments on social media, security worries → close it?" · H: 7 s
+
+N049 · No. It should make it safer, for example by checking the voice, and with a second proof.
+
+> 1 C: "Keep it, add VOICE BIOMETRICS + two factors"
+
+N050 · And one very strange question. Twitter, YouTube, LinkedIn, Ning. Which one is hardly known? It is Ning. The textbook says so.
+
+> 1 C: "Social networks: NING = the less popular one"
+
+N051 · Hash mini. What does the customer want with that?
+
+> 1 C: "#mini → ?" · H: 4 s
+
+N052 · A mini statement.
+
+> 1 C: "Mini statement"
+
+## Supaul, Kosi Commercial Bank
+
+N053 · Puttamma has taken off her shoes at last, so we can go. In Supaul, on the great flat land, Sarita works for Kosi Commercial Bank, and today everybody wants to be modern.
+
+> 1 C: "Case: Kosi Commercial Bank, Supaul · Sarita"
+
+N054 · Lakhan wants a loan. She would like to see his statements of another bank, without paper. Who may bring them?
+
+> 1 C: "Q1. Statements from another bank, no paper → ?" · H: 5 s
+
+N055 · An account aggregator, if Lakhan says yes.
+
+> 1 C: "AA + consent"
+
+N056 · The company that brings them says, we have looked at them too, he spends a lot. What is wrong with that?
+
+> 1 C: "Q2. AA has read the data → ?" · H: 6 s
+
+N057 · It may not read them at all.
+
+> 1 C: "Data-blind"
+
+N058 · Mannan calls the programme that checks the papers of new customers a suptech. What is it really?
+
+> 1 C: "Q3. Bank's KYC tool → ?" · H: 5 s
+
+N059 · A regtech.
+
+> 1 C: "RegTech"
+
+N060 · And a customer asks her openly under a photo, how much is on my account, and he writes the number too. What does she do?
+
+> 1 C: "Q4. Account number in a public post → ?" · H: 6 s
+
+N061 · She does not answer there. She asks him to write to her in the safe channel, and to delete the number.
+
+> 1 C: "No private data in public"
+
+## Five questions, the way they come in the paper
+
+N062 · Five from the paper. One. Without what may an account aggregator move nothing?
+
+> 1 C: "1. AA: nothing without?" · H: 4 s
+
+N063 · Without the consent of the customer.
+
+> 1 C: "Explicit consent"
+
+N064 · Two. Who regulates it?
+
+> 1 C: "2. AA regulated by?" · H: 4 s
+
+N065 · The Reserve Bank.
+
+> 1 C: "RBI"
+
+N066 · Three. Small sums from many people, collected online. What is that?
+
+> 1 C: "3. Small sums from many people?" · H: 5 s
+
+N067 · Crowdfunding.
+
+> 1 C: "Crowdfunding"
+
+N068 · Four. Which of the three does the supervisor use: fintech, regtech, or suptech?
+
+> 1 C: "4. Used by the supervisor?" · H: 5 s
+
+N069 · Suptech.
+
+> 1 C: "SupTech"
+
+N070 · Five. Which approach has India taken to open banking?
+
+> 1 C: "5. India: open banking approach?" · H: 5 s
+
+N071 · The hybrid one.
+
+> 1 C: "Hybrid"
+
+## From memory
+
+N072 · There is a trail of flour to the door, and three things. One. The three around Puttamma's data?
+
+> 1 C: "Memory 1: three roles?" · H: 8 s
+
+N073 · Provider, aggregator, user. Second. What is written in her yes? Two of the things?
+
+> 1 C: "Memory 2: consent, two things?" · H: 7 s
+
+N074 · Who gets it, what for, and until when. And the last. Who uses regtech?
+
+> 1 C: "Memory 3: RegTech used by?" · H: 4 s
+
+N075 · Banks, and all who must obey the rules.
+
+> 1 C: "Regulated entities"
+
+N076 · Puttamma rings up the other bank by herself. I gave you a letter, she says, sealed, and for one loan. I have taken it back now. The postman has not read it. And if you want to know more about me, come and buy flour.
+
+> 1 M: centre "C09b: who may see my data" · "AA: NBFC under RBI, data-blind, no storage, NOF 2 crore, base layer" · "FIP gives → AA carries → FIU uses" · "Consent: explicit, for a purpose, for a time, can be revoked" · "Open banking: customer-permitted sharing by API, India hybrid, UPI, OCEN" · "FinTech serves · RegTech banks obey · SupTech regulator watches (DAKSH)" · "Hashtag banking: #bal, #mini, second proof"
+
+N077 · Then her phone shows a new message. Dear customer, your account will be closed today, press here. It has our sign on it. And it is not from us.
+
+> 1 C: "Homework: a false message with the bank's sign → what kind of attack is that?"
+
+N078 · Thimmaiah sweeps the floor. This data trail, he says, I shall delete without consent.
+
+> 1 C: "Next: those who attack a bank"

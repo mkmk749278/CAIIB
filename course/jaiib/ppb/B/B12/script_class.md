@@ -1,6 +1,6 @@
 # B12 · "The Cough Before the Fever" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B12 (early signs, CRILC, wilful defaulters, PCA)
+- Status: **c3 LOCKED (25 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 9.5 (Gemini 5) and 9 / 9 / 9 / 9 (Gemini 2) (clarity, flow, exam, keep watching)
 - Syllabus: B7.9, B7.10 (special mention accounts, reporting, defaulters).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Siddappa (welding shop), Mrs D'Souza (steel mill). Case: Kanhan Commercial Bank, Ramtek: Pradnya, Moin, Mrs Bawankar, Vidarbha Tiles Limited.
@@ -24,7 +24,7 @@ N003 · Nobody should wait until a loan is dead. So RBI has put three steps befo
 
 ## Three steps
 
-N004 · On the first step a term loan is late by up to thirty days. That is S-M-A zero.
+N004 · On the first step a term loan is late by up to thirty days. That is a Special Mention Account, S-M-A zero.
 
 > 1 C: "SMA-0: overdue up to 30 DAYS"
 
@@ -160,7 +160,7 @@ N035 · And if a whole bank has too many such loans? Then RBI puts the bank to b
 
 > 1 C: "PROMPT CORRECTIVE ACTION (PCA)"
 
-N036 · RBI looks at three things there. Is there enough capital? How many bad loans are left after the provisions? And how much has the bank lent and invested compared with its own capital? That is the leverage.
+N036 · RBI looks at three things there. Is there enough capital? How many bad loans are left after the provisions, the net N-P-A? And how much has the bank lent and invested compared with its own capital? That is the leverage.
 
 > 1 C: "3 parameters: CAPITAL · ASSET QUALITY (net NPA) · LEVERAGE"
 
@@ -178,7 +178,7 @@ N039 · The rate of provisions.
 
 ## Ramtek, Kanhan Commercial Bank
 
-N040 · Up to Ramtek, with the white temples on the hill. At Kanhan Commercial Bank Pradnya listens for coughs.
+N040 · Let us try the rules at another branch, up in Ramtek, with the white temples on the hill. At Kanhan Commercial Bank Pradnya listens for coughs.
 
 > 1 C: "Case: Kanhan Commercial Bank, Ramtek · Pradnya"
 

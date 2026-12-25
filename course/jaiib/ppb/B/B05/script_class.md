@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Gowri has locked the glass door of Kadamba Bank in Hosapete, and that never happens during office hours. She wants everybody at one table for ten minutes. There is a chair for you, next to the water jug.
+N001 · Our manager Gowri has locked the glass door of Kadamba Bank in Hosapete, and that never happens during office hours. She wants everybody at one table for ten minutes. There is a chair for you, next to the water jug.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

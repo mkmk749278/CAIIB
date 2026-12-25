@@ -5,13 +5,19 @@ Plans: `PLAN_C*.md`. **This file wins over the plans.** Machine check (`make_pla
 ## Splits (more than about eight big new ideas = two classes)
 | Class | Steps of the plan | | Class | Steps |
 |---|---|---|---|---|
-| C01 From ledger to core banking | 1-4 | | C01b How one transaction travels, end of day, files, controls | 5-8 of C01 |
-| C04 ATMs: kinds, owners, free use, penalty | 1-5 | | C04b Cash machines, cash at a shop, card charges | 6-8 of C04 |
-| C05 Cards, controls, prepaid instruments | 1-4 | | C05b When money goes wrong: liability and turnaround time | 5-7 of C05 |
-| C06 Law, cheque clearing, NEFT, RTGS | 1-4 | | C06b NACH, citizen rails, e-RUPI | 5-7 of C06 |
-| C08 Digital rupee, crypto, sandbox | 1-4 | | C08b AI, blockchain, cloud | 5-7 of C08 |
-| C10 What attackers do to machines | 1-3 | | C10b What attackers do to people, and the controls | 4-7 of C10 |
-| C11 Audit, security committees, cryptography | 1-4 | | C11b Disaster recovery, IT Act, incidents | 5-8 of C11 |
+| C01 From ledger to core banking | written | | C01b One transaction, end of day, files | written |
+| C02 LAN, WAN, devices (split 25 Dec) | written | | C02b Topologies, protocols | written |
+| C03 Cables and waves (split 25 Dec) | written | | C03b INFINET, SWIFT | written |
+| C04 Channels, kinds and owners of ATMs (three classes, 25 Dec) | written | | C04b ATM services, free use, penalty | written |
+| C04c Cash machines, PoS, MDR | written | | | |
+| C05 Cards (three classes, 25 Dec) | written | | C05b Prepaid, digital banking | written |
+| C05c Liability, failed payments | written | | | |
+| C06 Law, clearing, NEFT, RTGS | written | | C06b NACH, e-RUPI, citizen apps | written |
+| C07 NPCI, IMPS (split 25 Dec) | written | | C07b UPI | written |
+| C08 Digital rupee, crypto, sandbox | written | | C08b AI, blockchain, cloud, wearables | written |
+| C09 Data of a bank (split 25 Dec) | written | | C09b Consent, open banking, fintech | written |
+| C10 Tricks on people (order changed 25 Dec: people first) | written | | C10b Attacks on machines, controls | written |
+| C11 Audit, committees, keys | written | | C11b Disaster recovery, IT Act, incidents | written |
 
 All others stay one class (18 in Module C). A revision class (CR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
 

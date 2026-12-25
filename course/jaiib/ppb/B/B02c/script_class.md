@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Bring your calculator. The basic one, with the big keys, the same as in the exam hall. On Gowri's desk at Kadamba Bank there are forty paper cups in a row, and Imtiaz has written a figure on each of them.
+N001 · Bring your calculator. The basic one, with the big keys, the same as in the exam hall. On the desk of our manager Gowri at Kadamba Bank there are forty paper cups in a row, and Imtiaz has written a figure on each of them.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

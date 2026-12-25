@@ -300,7 +300,7 @@ N069 · Imtiaz draws it on a cup, one line running all the way around. The rupee
 
 > 1 M: centre "B03: how long is the money away?" · "Gross = all current assets · net = CA − CL = long funds − long assets" · "NWC: cushion for short creditors · negative: stress" · "Too little: stops · too much: less profit" · "Cycle: RM + WIP + FG + debtors − creditors" · "Need = yearly cost ÷ 365 × net days" · "Holding = average stock ÷ daily use (RM: consumption, FG: COGS, debtors: credit sales)"
 
-N070 · Must Gowri count the days for every small shop in Hosapete? There are hundreds. Do you remember the simple rule for Rudresh? One fifth of a year's sales. Where does this fifth come from?
+N070 · Must our manager Gowri count the days for every small shop in Hosapete? There are hundreds. Do you remember the simple rule for Rudresh? One fifth of a year's sales. Where does this fifth come from?
 
 > 1 C: "Homework: limit = one fifth of a year's sales → where does the fifth come from?"
 

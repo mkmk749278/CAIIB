@@ -266,7 +266,7 @@ N060 · Before he goes, Irfan repeats it slowly. The bank may keep what it alrea
 
 > 1 M: centre "B09b: lien, set-off, assignment" · "General lien s. 171: keep what came as banker, implied pledge · not: safe custody, locker, trust" · "Set-off: balance against due debt, same name, same right" · "Appropriation ss. 59–61: debtor, creditor, oldest" · "Assignment, TPA s. 130: book debts, claims · written + signed · notice not needed, but wise · only rights · life policy: Insurance Act s. 38" · "NSC pledged: bank before nominee"
 
-N061 · Of the four charges only one is left, and it is the heaviest. Gowri's brother wants a loan on his house. But he wants to go on living in it. And he says, take the papers of the house, that will be enough. Is it?
+N061 · Of the four charges only one is left, and it is the heaviest. Our manager Gowri's brother wants a loan on his house. But he wants to go on living in it. And he says, take the papers of the house, that will be enough. Is it?
 
 > 1 C: "Homework: can we have a charge on a house only by keeping its papers?"
 

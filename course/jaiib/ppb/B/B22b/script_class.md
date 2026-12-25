@@ -36,7 +36,7 @@ N006 · But now the list of what we may not. He may not use our money to buy sha
 
 > 1 C: "NOT for: share purchase, IPO finance"
 
-N007 · Not to give loans without security to other companies. And not to pass it to his own daughter companies.
+N007 · Not to give loans without security to other companies. And not to pass it to his own subsidiary companies.
 
 > 1 C: "NOT for: UNSECURED loans / inter-corporate deposits to companies · loans to SUBSIDIARIES and group companies"
 
@@ -52,7 +52,7 @@ N010 · And as security we do not take shares from him.
 
 > 1 C: "Shares and debentures: not accepted as COLLATERAL"
 
-N011 · Three wishes. Money for second-hand lorries. Money for his sister company. Money until his bonds are sold. Which one can Gowri fulfil?
+N011 · Three wishes. Money for second-hand lorries. Money for his sister company. Money until his bonds are sold. Which one can our manager Gowri fulfil?
 
 > 1 C: "Second-hand lorries · sister company · bridge until bond issue → which?" · H: 7 s
 

@@ -32,7 +32,9 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 | B21c Crop insurance, drip, MSP (split in three, 25 Dec) | written | | | |
 | B22 NBFCs, layers, capital | written | | B22b Bank finance to NBFCs | written |
 | B22c Microfinance, co-lending (split in three, 25 Dec) | written | | | |
-| B24 TReDS and credit guarantee | 1-4 | | B24b MUDRA, KVIC, PMEGP | 5-7 of B24 |
+| B23 MSME: who is micro, small, medium | written | | B23b Delayed payments, support (split 25 Dec) | written |
+| B24 TReDS and credit guarantee | written | | B24b MUDRA, KVIC, PMEGP | written |
+| B25 Missions, Jan Dhan, small insurances | written | | B26 / B26b Self help groups (split 25 Dec) | written |
 
 All others stay one class (35 in Module B). A revision class (BR) comes from the finished scripts. The case, round and homework of a split class are written new for its half.
 

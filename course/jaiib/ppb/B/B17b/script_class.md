@@ -56,7 +56,7 @@ N011 · Four thousand. Twenty thousand for a year, and a fifth of it.
 
 > 1 C: "Rs 4,000"
 
-N012 · Money has left our house today. So which family does this business belong to: fund based, or non-fund based?
+N012 · Money has left our bank today. So which family does this business belong to: fund based, or non-fund based?
 
 > 1 C: "Discounting: fund-based or non-fund?" · H: 5 s
 
@@ -100,7 +100,7 @@ N021 · Behind Jayaraj waits his cousin Selvam. He has a bill too, for two lakh,
 
 > 1 C: "Bill Rs 2 lakh on a friend"
 
-N022 · Gowri asks one question. What did you sell him? Selvam looks at his shoes. Nothing. He signed it for me, because I need money.
+N022 · Our manager Gowri asks one question. What did you sell him? Selvam looks at his shoes. Nothing. He signed it for me, because I need money.
 
 > 1 C: "No goods, no service behind it"
 
@@ -150,7 +150,7 @@ N033 · He would love to write two words on it, without recourse. They mean, you
 
 > 1 C: "Bills not under an LC: never "WITHOUT RECOURSE""
 
-N034 · From the due date the unpaid bill costs overdue interest. And if a notary writes down officially that nobody paid, he takes his charges too. Do not call that discount. The discount was at the beginning.
+N034 · From the due date the unpaid bill costs overdue interest. And if a notary writes down officially that nobody paid, there are noting charges too. Do not call that discount. The discount was at the beginning.
 
 > 1 C: "After the due date: OVERDUE INTEREST + noting charges · discount = only upfront"
 

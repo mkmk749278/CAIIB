@@ -1,0 +1,361 @@
+# D04b · "The Manager's Brother" · CLASS EDITION (c1, with cue sheet)
+
+- Status: **c1 written by Claude (25 Dec 2026)** · Second part of D04 (conflict of interest, related parties, fairness at work, harassment, HR ethics)
+- Syllabus: D3.5 to D3.11 (discrimination, harassment, conflict of interest, related party, HR ethics, representation, leaders).
+- Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module D · May / June 2027".
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri (manager); Gowri's brother. Case: Manimuthar Commercial Bank, Ambasamudram: Thilakam, Ganga, Vetri.
+- Greeting / goodbye: fresh for D04b.
+
+---
+
+## Opening
+
+N001 · Our manager Gowri has not signed anything for an hour. On the desk lies an application, one crore twenty lakh for a rice mill, and all the papers are in order. You read the name, and you understand.
+
+> 1 C: "JAIIB Principles & Practices of Banking · Module D · May / June 2027"
+
+N002 · It is her brother. You had to think what to do if your own family wants a loan.
+
+> 1 C: "Homework: my own relative applies for a loan → what do I do?"
+
+N003 · Say yes? Then people will talk. Say no? Then she is unjust to him. Both are wrong.
+
+> 1 C: "Neither yes nor no"
+
+## Two chairs at once
+
+N004 · Gowri sits on two chairs today. On the one she is his sister. On the other one she is the manager. And the two chairs want different things.
+
+> 1 C: "Sister ↔ manager"
+
+N005 · That is a conflict of interest. What is good for me or mine, stands against what is good for the bank or the customer.
+
+> 1 C: "CONFLICT OF INTEREST: PERSONAL interest ↔ DUTY to bank or customer"
+
+N006 · Is it already something bad? No. She can do nothing for it that he is her brother. Bad is only to hide it.
+
+> 1 C: "Not wrong in itself · must be DISCLOSED"
+
+N007 · The paper has a sentence about it, a conflict of interest always ends badly for the bank. That is wrong. If one shows it, nothing happens.
+
+> 1 C: ""Always harms the bank" ✗"
+
+N008 · So what does she do? Two things. She writes to the head office, this is my brother. Disclosure.
+
+> 1 C: "1. DISCLOSE the relationship"
+
+N009 · And then she stands up, and does not touch the file any more. Somebody else decides. That is recusal.
+
+> 1 C: "2. RECUSE: take no part in the decision"
+
+N010 · A manager says openly, that is my nephew, and then he signs the loan. Is that enough?
+
+> 1 C: "Discloses, but signs himself → enough?" · H: 5 s
+
+N011 · No. He must also stay out of the decision.
+
+> 1 C: "Disclose AND recuse"
+
+N012 · Between whom can it happen? Between the bank and a customer. Between two customers, if we advise both. Between two of us. And between one of us and a customer.
+
+> 1 C: "Bank ↔ client · client ↔ client · employee ↔ employee · employee ↔ client"
+
+N013 · And a bank can do much, so that it does not come so far. It writes a list of such interests, and it does not give one person two jobs that watch each other.
+
+> 1 C: "Bank's tools: identify, register, disclose, SEPARATE duties"
+
+N014 · The one who watches over the risks may not also be the chief of sales. That would be two hats.
+
+> 1 C: "Chief Risk Officer: no second post (no DUAL HATTING)"
+
+## The nephew with the computers
+
+N015 · In the next case from the paper it is about a purchase. A director wants the bank to buy computers from a certain firm. There are better ones, and cheaper ones.
+
+> 1 C: "Director pushes one supplier"
+
+N016 · Then it turns out, the firm belongs to his nephew. What is right?
+
+> 1 C: "Right way?"
+
+N017 · One compares all offers by the same points, price, quality, service.
+
+> 1 C: "Choose by MERIT: cost, quality, clear criteria"
+
+N018 · And the director says whose nephew it is, and leaves the room when they decide.
+
+> 1 C: "Director DISCLOSES and leaves the decision"
+
+N019 · The nephew has the best offer, really. May the bank buy from him?
+
+> 1 C: "Nephew's offer is truly the best → may the bank buy?" · H: 6 s
+
+N020 · Yes. If it was compared fairly, and the uncle did not vote.
+
+> 1 C: "Allowed, with disclosure and recusal"
+
+## Family of a company
+
+N021 · For companies there is a law about it. They too have relatives, so to speak.
+
+> 1 C: "RELATED PARTIES"
+
+N022 · The parent company, its subsidiaries, and the sister companies. The directors, the great managers, and their families. All of them are related parties.
+
+> 1 C: "Holding, subsidiary, associate, joint venture · directors, KEY MANAGERIAL PERSONNEL, their relatives"
+
+N023 · If a firm sells something to one of them, the Board must agree to it.
+
+> 1 C: "Companies Act 2013, s. 188: BOARD approval"
+
+N024 · Not if it is quite an everyday business, and at the same price as for a stranger. Both must be true.
+
+> 1 C: "Exception: ORDINARY business AND ARM'S LENGTH price"
+
+N025 · Arm's length, that means, one keeps the other one as far away as a stranger.
+
+> 1 C: "ARM'S LENGTH = as with a stranger"
+
+N026 · And everybody must be able to read it in the accounts. The accounting standard for that has the number eighteen.
+
+> 1 C: "AS 18 = RELATED PARTY DISCLOSURES"
+
+N027 · In the large companies with the new standards it is number twenty-four.
+
+> 1 C: "Ind AS 24"
+
+N028 · A company sells flour to its director's wife, on a normal day, at the normal price. Must the Board vote on it?
+
+> 1 C: "Normal business, normal price, director's wife → Board vote?" · H: 6 s
+
+N029 · No.
+
+> 1 C: "Ordinary course + arm's length"
+
+N030 · Which accounting standard is about related parties?
+
+> 1 C: "Related party disclosures → AS?" · H: 4 s
+
+N031 · Number eighteen.
+
+> 1 C: "AS 18"
+
+## Fair among ourselves
+
+N032 · After lunch there is a quarrel in the staff room. Two new guards do the same work. The man gets eighteen thousand, the woman sixteen.
+
+> 1 C: "Same work, different pay"
+
+N033 · Why, asks Keerthana? Because it was always like that.
+
+> 1 C: ""It was always like that""
+
+N034 · Unequal pay for the same work, only because she is a woman, is forbidden. It is in the Code on Wages of twenty nineteen.
+
+> 1 C: "CODE ON WAGES, 2019: same work → same pay, no difference by GENDER"
+
+N035 · And the same holds when one chooses people for a job.
+
+> 1 C: "Also in RECRUITMENT"
+
+N036 · That is open discrimination. There is a quieter one. A rule that sounds the same for all, but hits only some.
+
+> 1 C: "DIRECT (open) · INDIRECT (a neutral rule that shuts some out)"
+
+N037 · All meetings are at eight in the evening. No word about mothers. But it is they who can never come.
+
+> 1 C: "Meetings at 8 PM → who is shut out?"
+
+N038 · A notice says, only unmarried women need apply. Direct, or indirect?
+
+> 1 C: ""Only unmarried women" → direct or indirect?" · H: 5 s
+
+N039 · Direct.
+
+> 1 C: "Open bias"
+
+## When somebody goes too far
+
+N040 · And one thing we do not talk about with a smile. A senior man makes remarks about the clothes of a trainee, again and again.
+
+> 1 C: "Unwelcome remarks"
+
+N041 · He says, but I did not touch her. It does not need a touch. Words are enough, if they are not welcome.
+
+> 1 C: "SEXUAL HARASSMENT: also remarks, pictures, requests · POSH Act, 2013"
+
+N042 · Each office with ten people or more must have an Internal Committee. A woman leads it, and at least half of its members are women.
+
+> 1 C: "INTERNAL COMMITTEE: from 10 employees · chaired by a senior WOMAN · at least HALF women"
+
+N043 · She can go there within three months.
+
+> 1 C: "Complaint within 3 MONTHS"
+
+N044 · And the committee must be ready within ninety days.
+
+> 1 C: "Inquiry finished within 90 DAYS"
+
+N045 · And ten days later its report is on the desk of the employer.
+
+> 1 C: "Report within 10 days after that"
+
+N046 · It happened on the second of May. Until when can she complain?
+
+> 1 C: "Incident 2 May → complaint until?" · H: 5 s
+
+N047 · Until the second of August.
+
+> 1 C: "3 months"
+
+N048 · A bank wants to make its oldest director the head of that committee, a man. Can he be?
+
+> 1 C: "Chairman of the committee: a man?" · H: 4 s
+
+N049 · No. It must be a woman.
+
+> 1 C: "Woman Presiding Officer"
+
+## A face for the bank
+
+N050 · At the door stands Halamma, and an old man asks her for the way to the pension desk. She puts down her bucket, and she goes with him.
+
+> 1 C: "Halamma helps an old man"
+
+N051 · At this moment she is the bank. Everybody who wears our sign is our ambassador.
+
+> 1 C: "Every employee = AMBASSADOR of the bank's ethics"
+
+N052 · So you do not promise what you may not promise. That loan will surely come, says the clerk, and he does not know it at all.
+
+> 1 C: "No promises without authority"
+
+N053 · For the chiefs it counts twice. People do what they do, and not what they say.
+
+> 1 C: "Leaders: TONE AT THE TOP, and in the middle"
+
+N054 · And a fair house looks after its people, from the first day to the last one. How one is chosen, how one is judged, how one goes.
+
+> 1 C: "HR ETHICS: fair recruitment, appraisal, pay, safety, privacy, hearing"
+
+N055 · The great salaries too must not make people greedy. In private banks a large part of the bonus of the top people is paid only after three years.
+
+> 1 C: "Top pay in private banks: at least 60 % of variable pay DEFERRED for 3 years or more · cap 300 % of fixed pay"
+
+N056 · A salesman brings the most new accounts, and he lies while doing it. The chief gives him the first prize. What do the others learn?
+
+> 1 C: "Prize for a liar → others learn?" · H: 5 s
+
+N057 · That lying pays.
+
+> 1 C: "Wrong tone at the top"
+
+## Ambasamudram, Manimuthar Commercial Bank
+
+N058 · Leave the application on the desk, others will decide on it. In Ambasamudram, below the waterfalls, Thilakam of Manimuthar Commercial Bank has a hard day before her.
+
+> 1 C: "Case: Manimuthar Commercial Bank, Ambasamudram · Thilakam"
+
+N059 · Her husband has a printing shop, and he wants to print the calendars of the bank. What does she do first?
+
+> 1 C: "Q1. Husband offers to print the calendars → first?" · H: 5 s
+
+N060 · She tells the bank who he is.
+
+> 1 C: "Disclose"
+
+N061 · Ganga has heard remarks from her chief for weeks. Her office has fourteen people. Where can she go?
+
+> 1 C: "Q2. Remarks for weeks, 14 employees → go to?" · H: 6 s
+
+N062 · To the Internal Committee.
+
+> 1 C: "Internal Committee"
+
+N063 · Vetri says, we have no women in the cash department, because the bags are heavy. Nobody has ever asked a woman. What is that?
+
+> 1 C: "Q3. No women in cash, nobody asked them → ?" · H: 5 s
+
+N064 · Discrimination.
+
+> 1 C: "Discrimination in recruitment"
+
+N065 · And the bank has rented a hall from the firm of its own director, at a price far above all others. Which two things are missing?
+
+> 1 C: "Q4. Hall from the director's firm, too dear → missing?" · H: 8 s
+
+N066 · The price for a stranger, and the vote of the Board.
+
+> 1 C: "Arm's length · Board approval"
+
+## Five questions, the way they come in the paper
+
+N067 · Five from the paper. One. What does one do first in a conflict of interest?
+
+> 1 C: "1. Conflict of interest: first step?" · H: 4 s
+
+N068 · One discloses it.
+
+> 1 C: "Disclosure"
+
+N069 · Two. Does it always harm the bank?
+
+> 1 C: "2. Always harms the bank?" · H: 4 s
+
+N070 · No.
+
+> 1 C: "Not if managed"
+
+N071 · Three. What is accounting standard eighteen about?
+
+> 1 C: "3. AS 18?" · H: 5 s
+
+N072 · About related party disclosures.
+
+> 1 C: "Related Party Disclosures"
+
+N073 · Four. Between whom can a conflict arise: only bank and customer, or also between two employees?
+
+> 1 C: "4. Only bank ↔ customer, or also employees?" · H: 5 s
+
+N074 · Also between employees.
+
+> 1 C: "All of these"
+
+N075 · Five. From how many employees on must there be an Internal Committee?
+
+> 1 C: "5. Internal Committee from?" · H: 5 s
+
+N076 · From ten.
+
+> 1 C: "10 employees"
+
+## From memory
+
+N077 · The desk is empty, and three things. One. The two words for the manager and the brother?
+
+> 1 C: "Memory 1: two steps?" · H: 7 s
+
+N078 · Disclosure and recusal. She says it, and she stays out. Second. When does the Board not have to vote on a related party?
+
+> 1 C: "Memory 2: no Board vote when?" · H: 8 s
+
+N079 · If it is ordinary business, and the price is as for a stranger. And the last. Who leads the Internal Committee?
+
+> 1 C: "Memory 3: Internal Committee led by?" · H: 4 s
+
+N080 · A senior woman.
+
+> 1 C: "Woman Presiding Officer"
+
+N081 · In the evening her brother calls. They have refused it, he says, those people in Ballari. The mill had too little of its own money. Are you angry? No, he says. If you had done it, everybody in town would have known why.
+
+> 1 M: centre "D04b: two interests, one person" · "Conflict of interest: not wrong, but disclose + recuse · bank, clients, employees" · "Vendor: merit, disclosure" · "Related parties: s. 188 Board, except ordinary + arm's length · AS 18" · "Code on Wages 2019: equal pay · direct, indirect" · "POSH 2013: Internal Committee from 10, woman chair, half women, 3 months, 90 days" · "Every employee an ambassador · tone at the top"
+
+N082 · On Friday the trainee is late for the fourth time. He sells mobile covers from his bag, during office hours. He is friendly, and he reaches all his targets.
+
+> 1 C: "Homework: good targets, but private business in office hours → is that all right?"
+
+N083 · The rice mill is still for sale, by the way. Thimmaiah asks if he counts as a stranger.
+
+> 1 C: "Next: work ethics"

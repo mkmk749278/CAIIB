@@ -48,7 +48,7 @@ N009 · Twenty lakh seventy thousand.
 
 > 1 C: "Rs 20.7 LAKH"
 
-N010 · And if Velu asks for twenty-one? Then the L-T-V would be a little over ninety-one per cent, and Gowri has to say no.
+N010 · And if Velu asks for twenty-one? Then the L-T-V would be a little over ninety-one per cent, and our manager Gowri has to say no.
 
 > 1 C: "21 ÷ 23 × 100 = 91.30 % → over 90 %, not allowed"
 
@@ -78,7 +78,7 @@ N016 · Chellamma whispers, my cousin builds one himself, it would be cheaper. T
 
 > 1 C: "House under construction: money in STAGES of construction"
 
-N017 · There were builders who wanted all the money on the first day, eighty per cent now, twenty later. RBI has stopped that.
+N017 · There were builders who wanted most of the loan before the first wall stood, eighty per cent now, twenty later. RBI has stopped that.
 
 > 1 C: "Upfront lump sum for unfinished houses (80:20 schemes): PROHIBITED"
 
@@ -90,11 +90,11 @@ N019 · And for how long can Velu pay? Thirty years at the longest, with most ba
 
 > 1 C: "Maximum tenure usually 30 YEARS"
 
-N020 · And if he wins in the lottery and wants to pay it all back tomorrow? With a floating rate he may do that, and it costs him nothing.
+N020 · And if he wins a lottery and wants to close the loan tomorrow? If his rate is a floating one, that is, it goes up and down with the market, he may do that, and it costs him nothing.
 
 > 1 C: "FLOATING rate, individual, not for business: NO prepayment / foreclosure charge"
 
-N021 · A bank gave a man a home loan at a floating rate. After four years he pays the rest, from his savings. The bank takes two per cent for that. May it?
+N021 · A bank gave a man a home loan at a floating rate. After four years he pays the rest, from his savings. The bank charges two per cent for that. Is that allowed?
 
 > 1 C: "Floating home loan paid back early · 2 % charge → allowed?" · H: 5 s
 
@@ -104,7 +104,7 @@ N022 · No.
 
 ## Which loan is the safest?
 
-N023 · Now look at it with the eyes of the bank. For every loan it needs some capital, and RBI says how heavy the loan weighs. That is the risk weight.
+N023 · Now look at the same home loan from the side of the bank. For every loan it must keep some of its own capital aside, in case it goes wrong. How much, depends on how risky RBI thinks such a loan is. That percentage is the risk weight.
 
 > 1 C: "RISK WEIGHT: how much capital a loan needs"
 
@@ -112,7 +112,7 @@ N024 · A home loan weighs the least of all. Thirty-five per cent, if it is up t
 
 > 1 C: "HOME LOAN: 35 % (loan up to Rs 75 lakh, LTV up to 80 %)"
 
-N025 · Fifty, if it is a larger one, or if the L-T-V of a small one is between eighty and ninety.
+N025 · Fifty per cent, if the loan is above seventy-five lakh, or if a small one has an L-T-V between eighty and ninety.
 
 > 1 C: "50 %: above Rs 75 lakh · or up to Rs 30 lakh with LTV over 80 up to 90 %"
 
@@ -146,7 +146,7 @@ N032 · And I need a refrigerator. That is a consumer loan, for a thing in the h
 
 > 1 C: "CONSUMER LOAN: goods for the household, vehicle · margin usually 10 % to 25 %"
 
-N033 · And money for my brother's wedding. There is no thing behind it. That is a personal loan. We look only at her salary, and there is no margin.
+N033 · And money for my brother's wedding. There is no security behind it. That is a personal loan. We look only at her salary, and there is no margin, no share that she must bring herself.
 
 > 1 C: "PERSONAL LOAN: no security, repaid from SALARY · margin nil"
 
@@ -164,11 +164,11 @@ N036 · For the wedding.
 
 ## One page before the signature
 
-N037 · Before any of them signs, there is the page that Farhana got for her oven, the Key Facts Statement.
+N037 · Before any of them signs, the bank must give each one a single page with all the costs, the Key Facts Statement. You know it from the lady with the oven.
 
 > 1 C: "KEY FACTS STATEMENT (KFS)"
 
-N038 · It has a number that is only for this offer. And it is good for at least three working days. For a very short loan, under seven days, only one.
+N038 · It has a number of its own, and the offer stays good for at least three working days. For a very short loan, under seven days, it is one working day.
 
 > 1 C: "Unique proposal number · valid 3 WORKING DAYS (loan of 7 days or more) · 1 working day (under 7 days)"
 
@@ -210,7 +210,7 @@ N047 · The Patils build a house. They have dug a hole, and they want all the mo
 
 > 1 C: "Q3. Only a hole so far, all the money today?" · H: 5 s
 
-N048 · That it comes with the walls.
+N048 · That the money comes in steps, as the walls go up.
 
 > 1 C: "Stage by stage"
 

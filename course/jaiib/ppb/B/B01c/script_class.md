@@ -178,7 +178,7 @@ N039 · Two. Too small, and too long.
 
 ## Three newer things
 
-N040 · Gowri closes the door, because the last three are quickly told. A housing company wants to sell bonds, and its mark is a little too low.
+N040 · Our manager Gowri closes the door, because the last three are quickly told. A housing company wants to sell bonds, and its mark is a little too low.
 
 > 1 C: "Bond rating too low"
 
