@@ -87,7 +87,7 @@ N022 · A creditor may also be generous. He may let you off a part, or give you 
 N023 · No. In India he may simply do it.
 > 3 C: "✗ no new consideration needed ( section 63 )"
 
-N024 · And who cancels a contract because he was cheated gives back what he's got from it.
+N024 · And anybody who cancels a contract because he was cheated must give back what he's got from it.
 > 3 C: "cancelling a VOIDABLE contract, or one found VOID → give back the BENEFIT"
 
 N025 · But you remember for whom that didn't apply.
@@ -105,11 +105,11 @@ N027 · Now something quite different. On Monday there are fifty thousand rupees
 N028 · No. He has to give it back, as if he'd promised to.
 > 4 C: "✗ must RETURN it"
 
-N029 · There's no offer here, no acceptance, no signature. The law makes the contract by itself, so that nobody gets rich for nothing. A contract that isn't really one. What's it called?
-> 4 C: "obligation from CIRCUMSTANCES, without offer or acceptance = ?" · H: 4 s
+N029 · There's no offer here, no acceptance, no signature. The law makes the contract by itself, so that nobody gets rich for nothing. It's called a quasi-contract, one that isn't really one. Which of the usual parts is missing, the duty or the agreement?
+> 4 C: "QUASI-CONTRACT ( sections 68 to 72 ): obligation from CIRCUMSTANCES · missing = ?" · H: 4 s
 
-N030 · Quasi-contract.
-> 4 C: "QUASI-CONTRACT ( sections 68 to 72 )"
+N030 · The agreement. The duty is there all the same.
+> 4 C: "no AGREEMENT, but a DUTY to pay or return"
 
 N031 · There are a few more of them. Somebody gives rice and medicine to a child whom nobody looks after. From whom does he get his money? From the child?
 > 4 C: "NECESSARIES supplied to a minor or a mentally ill person → paid from ?" · H: 5 s
@@ -168,7 +168,7 @@ N046 · The whole. There it's about the public.
 N047 · And the last question. A man owes the bank money, the court's said so too. He doesn't pay. Can he go to prison for it?
 > 6 C: "owes a debt, doesn't pay → PRISON?"
 
-N048 · A bank in Cochin wanted that, and in nineteen eighty the case went up to the Supreme Court. Jolly George Verghese. He'd once been rich. Now he had nothing.
+N048 · A bank in Cochin wanted that, and in nineteen eighty the case went up to the Supreme Court. Jolly George Verghese. He'd once been rich. Now he had nothing. May he go to prison for his debt?
 > 6 C: "JOLLY GEORGE VERGHESE v. BANK OF COCHIN, 1980: once rich, now poor → prison?" · H: 6 s
 
 N049 · No. Being poor's no crime. Only somebody who could pay and doesn't want to, or who cheats, can be sent to prison.
@@ -204,7 +204,7 @@ N057 · Three. In July the bank pays her twenty thousand of somebody else's by m
 N058 · Quasi-contract.
 > 7 C: "QUASI-CONTRACT"
 
-N059 · Four. A dealer doesn't deliver coconuts. In the contract it says, thirty thousand for a breach. Her loss is nine thousand.
+N059 · Four. A dealer doesn't deliver coconuts. In the contract it says, thirty thousand for a breach. Her loss is nine thousand. What does she get?
 > 7 C: "Q4. clause ₹30,000, loss ₹9,000 → ?" · H: 5 s
 
 N060 · A reasonable sum, thirty at most.

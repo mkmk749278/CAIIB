@@ -24,13 +24,13 @@ N003 · That's a real exam question, and a real one in the bank, too. Today, wha
 
 ## What was said, and what was given
 
-N004 · Eight thousand five hundred at most, that was the order. She paid nine thousand, for sixty sacks. How much too much?
+N004 · Eight thousand five hundred a sack at most, that was the order. She paid nine thousand a sack, for sixty sacks. How much too much altogether?
 > 2 B: "( 9,000 − 8,500 ) × 60 = ?" · H: 7 s
 
 N005 · Thirty thousand.
 > 2 B: "₹30,000"
 
-N006 · A grown-up agent would have to make that good. For the first duty is, do what you've been told. And if nothing was said, do what's usual in the trade.
+N006 · Kavya isn't eighteen, so she needn't make it good. A grown-up agent would have to. For the first duty is, do what you've been told. And if nothing was said, do what's usual in the trade.
 > 2 C: "DUTY 1 ( section 211 ): follow DIRECTIONS · none given → the CUSTOM of the trade"
 
 N007 · A broker sells your goods on credit, though in his trade everybody pays cash. The buyer goes bust. Who bears the loss?
@@ -51,7 +51,7 @@ N011 · The interest, yes. The bankruptcy's too far away.
 N012 · Third, show the accounts when you're asked. And fourth, if something's difficult, ask.
 > 2 C: "DUTY 3: ACCOUNTS on demand ( 213 ) · DUTY 4: in difficulty, ASK the principal ( 214 )"
 
-N013 · And now to the five hundred. What an agent earns secretly with your job, whose is that?
+N013 · And now to the five hundred. There's a section for it, two hundred sixteen. What an agent earns secretly with your job, whose is that?
 > 2 C: "SECRET PROFIT of an agent → whose?" · H: 4 s
 
 N014 · The principal's. Every rupee.
@@ -60,7 +60,7 @@ N014 · The principal's. Every rupee.
 N015 · Nagaveni says, find me a buyer for my old mill. The agent says, I've found one. It's he himself, and he doesn't say so. What can she do?
 > 2 C: "agent secretly buys it HIMSELF → principal may ?" · H: 5 s
 
-N016 · She can throw the deal over, if he hid something important or it's bad for her. Or she claims what he's earned by it.
+N016 · She can cancel the deal, if he hid something important or it's bad for her. Or she can claim what he's earned by it.
 > 2 C: "REPUDIATE ( 215 ) if hidden or harmful · or CLAIM his benefit ( 216 )"
 
 N017 · A question from one paper. An agent sells goods that are on the way, in the middle of the journey. Is he liable for the damage?
@@ -72,7 +72,7 @@ N018 · It depends. Was it an emergency, and did he act sensibly? Then no. Did h
 
 ## What the agent may ask
 
-N019 · Now the other side. He's collected ten thousand for you, and has spent six hundred on the way, and his wage's four hundred. May he take it off?
+N019 · Now the other side, what he may ask for. He's collected ten thousand for you, he's spent six hundred on the way, and his wage is four hundred. May he take that off first? And how much does he hand over?
 > 3 C: "collected 10,000 · spent 600 · wage 400 → may he deduct? hands over ?" · H: 7 s
 
 N020 · Yes. He gives you nine thousand.
@@ -111,7 +111,7 @@ N030 · And what does the principal owe him? If he had damage because he did wha
 N031 · You don't have to. A promise like that's worth nothing.
 > 3 C: "✗ no indemnity for a CRIME ( 224 )"
 
-N032 · You send him up a ladder that you know's broken. He falls.
+N032 · You send him up a ladder that you know's broken. He falls. Who pays for his leg?
 > 3 C: "hurt by the principal's own NEGLECT → ?" · H: 4 s
 
 N033 · You pay.
@@ -120,7 +120,7 @@ N033 · You pay.
 
 ## Two hundred lambs
 
-N034 · Buy me five hundred sheep, says the farmer. The agent buys five hundred sheep and two hundred lambs on top, all for one price. Must the farmer take the sheep?
+N034 · And what if the agent does more than he was told? Buy me five hundred sheep, says the farmer. The agent buys five hundred sheep and two hundred lambs on top, all for one price. Must the farmer take the sheep?
 > 4 C: "told: 500 sheep · bought: 500 sheep + 200 LAMBS for ONE price → must he take the sheep?" · H: 6 s
 
 N035 · No. You can't pull it apart, so he may refuse all of it.
@@ -138,7 +138,7 @@ N038 · And if the agent cheats the buyer while he's at his work?
 N039 · Then it's as if the principal had cheated.
 > 4 C: "✓ ( section 238 )"
 
-N040 · But a captain signs for a cargo that never came on board. That wasn't his job at all.
+N040 · But a captain signs for a cargo that never came on board. That wasn't his job at all. Is the owner of the ship bound?
 > 4 C: "fraud OUTSIDE his authority → principal bound?" · H: 4 s
 
 N041 · Not bound.
@@ -147,7 +147,7 @@ N041 · Not bound.
 
 ## When he has to pay himself
 
-N042 · As a rule the agent's out of it. He signs, and the other's bound. But in three cases he's supposed to be liable himself.
+N042 · So much for the principal. Now the agent himself. As a rule he's out of it. He signs, and the other one's bound. But in three cases he's liable himself.
 > 5 C: "agent PERSONALLY liable? normally ✗ · 3 exceptions ( section 230 )"
 
 N043 · He buys for a dealer in Dubai, whom nobody here can reach. He doesn't say for whom he's buying. Or he buys for somebody whom you can't sue at all.
@@ -168,7 +168,7 @@ N047 · But if you'd told the agent, don't worry, I'll only go to your principal
 N048 · Then you can't do it any more.
 > 5 C: "✗ ( section 234 )"
 
-N049 · Now somebody doesn't even say that he's an agent. You sell him cloth, and you owe him two thousand from before. Then a principal pops up and says, that was for me. May you still count the two thousand?
+N049 · It gets harder if he doesn't even say that he's an agent. You sell him cloth for ten thousand, and you owe him two thousand from before. Then his principal appears, the undisclosed principal, and says, that was for me. May you still count your two thousand against it?
 > 5 C: "UNDISCLOSED principal appears · set-off against the agent → still allowed?" · H: 6 s
 
 N050 · Yes. He's got to take the contract as it was with the agent.
@@ -180,10 +180,10 @@ N051 · And if he shows himself before it's finished, and you say, with that man
 N052 · You may refuse.
 > 5 C: "✓ may REFUSE"
 
-N053 · And the pretended one, who was nobody's agent? If nobody ratifies it, he pays your damage himself.
+N053 · And then there are two who only pretend. The first says he's somebody's agent, and he's nobody's. If that person doesn't ratify it, he pays your damage himself.
 > 5 C: "PRETENDED agent, no ratification → he pays COMPENSATION ( 235 )"
 
-N054 · And somebody who says, I'm buying for Raghu, and it's really for himself. Can he demand the goods?
+N054 · The second says, I'm buying for Raghu, and it's really for himself. Can he demand the goods?
 > 5 C: "says "for RAGHU", really for himself → can he demand performance?" · H: 4 s
 
 N055 · No.
@@ -207,13 +207,13 @@ N059 · She'd promised her a whole year, and throws her out after two months for
 N060 · She may, but it costs her compensation. And she has to give proper notice.
 > 6 C: "allowed, but COMPENSATION ( 205 ) · REASONABLE NOTICE ( 206 )"
 
-N061 · Does it have to be in writing? She just sells the copra herself, that she'd asked him to sell.
+N061 · Does she have to take the power back in writing? Suppose she'd asked him to sell the copra, and now she sells it herself. Is that enough?
 > 6 C: "sells the goods HERSELF → revoked?" · H: 4 s
 
 N062 · That's enough. It's implied.
 > 6 C: "✓ express or IMPLIED ( 207 )"
 
-N063 · Now to your counter, Priyanka. A customer dies on Sunday. On Monday his standing instruction goes off as always. The bank only hears of it on Tuesday.
+N063 · Now to your counter, Priyanka. A customer dies on Sunday. On Monday his standing instruction goes off as always. The bank only hears of it on Tuesday. Is Monday's payment good?
 > 6 C: "customer dies SUNDAY · payment MONDAY · bank learns TUESDAY → payment good?" · H: 6 s
 
 N064 · Yes. It only counts from when you know it.
@@ -234,10 +234,10 @@ N068 · Gone as well.
 
 ## The power that stays
 
-N069 · And now the one that can't be taken back. Raghu takes a loan, and gives the bank a power, you may collect the money from my customers, and pay the loan with it. Then he's angry and writes, I'm taking it back.
+N069 · And now the one that can't be taken back. Raghu takes a loan, and gives the bank a power, you may collect the money from my customers, and pay the loan with it. Then he's angry and writes, I'm taking it back. Can he?
 > 7 C: "RAGHU: loan + power to the bank to collect his dues and repay itself → may he REVOKE it?" · H: 6 s
 
-N070 · He can't. The bank has its own interest in it.
+N070 · He can't. The bank has its own interest in it. That's an agency coupled with interest.
 > 7 C: "✗ AGENCY COUPLED WITH INTEREST ( section 202 )"
 
 N071 · And if he dies?
@@ -258,7 +258,7 @@ N074 · No. Wages aren't enough. She'd have to have a right in the thing itself.
 N075 · A case, five marks. In Shivamogga, Prakash sells areca nut for Geetha. He's to sell for cash only. Commission, three per cent when it's done.
 > 8 C: "SHIVAMOGGA: PRAKASH sells ARECA NUT for GEETHA · cash only · 3 % on completion"
 
-N076 · One. He sells on credit, and the buyer runs away.
+N076 · One. He sells on credit, and the buyer runs away. Who bears the loss?
 > 8 C: "Q1. loss = ?" · H: 4 s
 
 N077 · Prakash bears it.
@@ -270,19 +270,19 @@ N078 · Two. He sells for two lakh properly. His commission?
 N079 · Six thousand.
 > 8 B: "₹6,000"
 
-N080 · Three. The buyer secretly gives him four thousand.
+N080 · Three. The buyer secretly gives him four thousand. Whose is it?
 > 8 C: "Q3. whose?" · H: 4 s
 
 N081 · Geetha's.
 > 8 C: "GEETHA'S"
 
-N082 · Four. She doesn't pay his commission. He's still got her papers.
+N082 · Four. She doesn't pay his commission. He's still got her papers. What may he do?
 > 8 C: "Q4. = ?" · H: 4 s
 
 N083 · He may keep them.
 > 8 C: "LIEN"
 
-N084 · Five. Geetha dies. He sells the next day, and hasn't heard of it.
+N084 · Five. Geetha dies. He sells the next day, and hasn't heard of it. Is the sale valid?
 > 8 C: "Q5. valid?" · H: 5 s
 
 N085 · Yes.
@@ -292,31 +292,31 @@ N085 · Yes.
 ## The quick round
 
 N086 · Six short ones. One. An agency coupled with interest. Does death end it?
-> 9 C: "Q1. = ?" · H: 3 s
+> 9 C: "Q1. = ?" · H: 4 s
 
 N087 · No.
 > 9 C: "✗"
 
 N088 · Two. The agent didn't say the principal's name. Who's liable?
-> 9 C: "Q2. = ?" · H: 3 s
+> 9 C: "Q2. = ?" · H: 4 s
 
 N089 · The agent.
 > 9 C: "AGENT"
 
 N090 · Three. The principal's insolvent. What about the agency?
-> 9 C: "Q3. = ?" · H: 3 s
+> 9 C: "Q3. = ?" · H: 4 s
 
 N091 · It ends.
 > 9 C: "ENDS"
 
-N092 · Four. Accounts, when?
-> 9 C: "Q4. = ?" · H: 3 s
+N092 · Four. When must an agent show his accounts?
+> 9 C: "Q4. = ?" · H: 4 s
 
-N093 · On demand.
+N093 · When he's asked for them. On demand.
 > 9 C: "ON DEMAND"
 
 N094 · Five. The agent's lien. Only on movable things?
-> 9 C: "Q5. = ?" · H: 3 s
+> 9 C: "Q5. = ?" · H: 4 s
 
 N095 · No, on both.
 > 9 C: "✗ MOVABLE and IMMOVABLE"
