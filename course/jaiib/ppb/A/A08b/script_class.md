@@ -1,353 +1,393 @@
-# A08b · "Court and Tax Orders on an Account" · CLASS EDITION (r1, with cue sheet)
+# A08b · "Court and Tax Orders on an Account" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · 37 of 37 past questions, 7 of 7 facts · `script_check.py` PASS
-- Syllabus: A5.8 Garnishee Orders & Attachment Orders (Court & Income Tax), RBI Rules on Frozen Accounts & Lockers; A18.3 Garnishee Order Nisi/Absolute & Tax Attachment.
+- Status: **c1 written by Claude (25 Dec 2026)** · Step 3 of the plan of A08
+- Syllabus: A5.8 (attachment orders, frozen accounts), A18.3 (garnishee and attachment orders).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Narasimha (Narasimha Agro Works, tractor repair workshop; brother Santosh), Rekha (readymade garment shop). Case: Malaprabha Commercial Bank, Gadag: Harish, Deepa; customers: Jagadish, Bharathi, Ramesh.
-- Greeting / goodbye: fresh for A08b (not in greetings.md).
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Govindappa (tractor workshop), Rekha (garment shop). Case: Malaprabha Commercial Bank, Gadag: Harish, Shaheen, Eknath, Vimala.
+- Greeting / goodbye: fresh for A08b.
 
 ---
 
-## Warm-up
+## Opening
 
-N001 · Welcome back to Kadamba Bank in Hosapete. Keerthana has barely finished sorting sleeping accounts and nomination forms when a man in a khaki coat steps up to her counter with a folded court paper.
+N001 · You were with us when the old man woke up his account. Come back to the same counter in Hosapete, because now it is one o'clock, and somebody comes in who has no account here at all.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · It is a court bailiff carrying a Garnishee Order Nisi against Narasimha, who runs a tractor repair workshop near the highway. Right behind the bailiff sits a registered envelope from the Income Tax Office for Rekha, who owns a garment shop down the road.
+N002 · He wears a khaki coat, and he puts a folded paper with a round stamp on Keerthana's glass. He is a bailiff, a messenger of the court.
 
-> 1 C: "Two orders at the counter: Court Garnishee Order (Narasimha) · Income Tax Attachment Order (Rekha)"
+> 1 C: "Bailiff · court order · 1:00 PM"
 
-N003 · Keerthana freezes for a second. Madam, do we hand over their cash right now, or lock their accounts, she asks Gowri. Thimmaiah chuckles quietly. One wrong button here and we answer to a judge.
+N003 · The paper is about Govindappa, who repairs tractors on the highway. Stop his money, it says. And at three o'clock his son will come and pay in fifty thousand rupees, because he knows nothing. Do we stop that too? That was your question for the way home.
 
-> 1 C: "Court order vs Tax order: freeze, pay, or ignore?"
+> 1 C: "Order at 1 PM · Rs 50,000 paid in at 3 PM · caught?"
 
-N004 · Today we learn how court garnishee orders and tax attachment orders work, which rupees they freeze, which ones escape, and how RBI expects us to treat frozen accounts.
+N004 · Keep your answer for a moment. First we must understand the paper, because one wrong click here, says Thimmaiah, and we explain it to a judge.
 
-> 1 C: "Today: Garnishee Orders · What attaches & escapes · Ownership & Priority · Tax Orders & Frozen Accounts"
+> 1 C: "First: what kind of paper is it?"
 
-## Court garnishee orders: parties and two stages
+## Who wants what from whom?
 
-N005 · Start with why a court sends an attachment order to a bank in the first place. When a borrower loses a civil suit and refuses to pay, the court freezes the customer's bank account or financial assets so he cannot empty them before dues are recovered.
+N005 · What has our bank to do with it, asks Keerthana. Nothing, at first. Govindappa bought parts from a dealer in Hubballi, for two lakh rupees, and did not pay. The dealer went to court, and he won.
 
-> 1 C: "Purpose of attachment order: freeze account/assets so customer cannot withdraw before dues are recovered"
+> 1 C: "Dealer sued Govindappa for Rs 2 lakh and won"
 
-N006 · That court order is called a Garnishee Order. It is issued only by a Civil Court under Order twenty-one, Rule forty-six and forty-six A of the Code of Civil Procedure of nineteen hundred and eight, which we call the CPC, alongside Section sixty of the CPC on attachable property.
+N006 · Govindappa still does not pay. But the dealer knows that he has money in a bank. So the court writes to the one who holds the money. That is us.
 
-> 1 C: "Garnishee Order: Civil Court ONLY · CPC 1908, Order 21 Rule 46 / 46A & Section 60"
+> 1 C: "Court writes to whoever holds the debtor's money"
 
-N007 · Keep the issuer sharp. An Income Tax Officer cannot issue a Garnishee Order, nor can a Debt Recovery Tribunal or a creditor bank. Only a Civil Court issues a Garnishee Order.
+N007 · Such a paper is called a garnishee order. The strange word means only this: the third one, who holds the money. So the bank is the garnishee.
 
-> 1 C: "ONLY a Civil Court issues a Garnishee Order (not ITO, DRT, or creditor bank)"
+> 1 C: "Garnishee = the bank, which holds the debtor's money"
 
-N008 · Look at the three names on the bailiff's paper. Narasimha, the customer who lost the case, is the Judgment Debtor. The supplier who won the court decree is the Judgment Creditor. And Kadamba Bank, holding Narasimha's money, is called the Garnishee.
+N008 · The other two have names as well. Govindappa lost, so he must pay: he is the judgment debtor. The dealer won, so he may collect: he is the judgment creditor.
 
-> 1 C: "Three parties: Customer = Judgment Debtor · Decree-holder = Judgment Creditor · Bank = Garnishee"
+> 1 C: "Judgment debtor = customer · judgment creditor = the one who won"
 
-N009 · A Garnishee Order always moves in two stages, and this comes up repeatedly in past exams. Stage one is Order Nisi, the preliminary order that just landed on Keerthana's desk.
+N009 · And who can send us such an order? Only a civil court. Not an income tax officer, not a Debts Recovery Tribunal, and not another bank. This has come up again and again in past exams.
 
-> 1 C: "Two stages: Stage 1 = Order Nisi · Stage 2 = Order Absolute"
+> 1 C: "Garnishee order: ONLY a civil court · not ITO, not DRT, not a bank"
 
-N010 · What does Order Nisi tell Kadamba Bank to do? It does not ask us to send money today. It immediately freezes Narasimha's attachable credit balance, tells us to stop payments out of it, inform Narasimha, and show cause to the court explaining why the money should not go to the creditor.
+N010 · The rule for it stands in the Code of Civil Procedure of nineteen hundred and eight: Order twenty-one, Rule forty-six. The exam likes to turn the two numbers around. Twenty-one comes first.
 
-> 1 C: "Order Nisi: immediately freeze attachable balance · inform customer · show cause to court (NO immediate payment)"
+> 1 C: "CPC 1908: Order 21, Rule 46 and 46A · s. 60: what may be attached"
 
-N011 · What if the Order Nisi names Narasimha's account but mentions no rupee amount? Then the entire attachable credit balance stands frozen until the court clarifies.
+N011 · Which property may be taken at all, that stands in Section sixty of the same Code.
 
-> 1 C: "No amount specified in Order Nisi → ENTIRE attachable credit balance freezes"
+> 1 C: "CPC s. 60 = attachable property"
 
-N012 · Stage two comes after the hearing. If Kadamba Bank shows no valid objection, the court issues Order Absolute. Only on receiving Order Absolute does the bank remit the attached sum into court.
+N012 · Put the names in place. A carpenter owes money to a timber shop. The shop wins in court, and the court writes to the bank where the carpenter has his savings. Who is the garnishee? And who is the judgment creditor?
 
-> 1 C: "Order Absolute: final stage directing bank to pay attached sum into court"
+> 1 C: "Carpenter · timber shop · bank → garnishee? judgment creditor?" · H: 8 s
 
-N013 · What if a busy clerk mistakenly debits Narasimha's frozen account by oversight after Order Nisi arrives? Gowri is firm. The bank must credit that mistaken amount back to the customer's account and tighten internal controls so it never happens again.
+N013 · The bank is the garnishee. The timber shop is the judgment creditor, because it won.
 
-> 1 C: "Mistaken debit after Garnishee Order → credit back to customer's account + tighten internal controls"
+> 1 C: "Garnishee = bank · judgment creditor = timber shop"
 
-N014 · Quick check before Keerthana opens Narasimha's ledger. A branch receives a Garnishee Order Nisi for fifty thousand rupees at eleven in the morning. The clerk wants to immediately issue a demand draft of fifty thousand rupees to the creditor's lawyer. Should he?
+## Two letters, not one
 
-> 1 C: "Check: Order Nisi ₹50,000 arrives · Issue DD to creditor immediately?" · H: 5 s
+N014 · On Keerthana's paper there are two words that she has never seen: Order Nisi. She takes the draft book, to send the money to the dealer. Thimmaiah puts his hand on the book.
 
-N015 · No. Order Nisi is only the provisional stage that freezes the balance and asks the bank to show cause. The bank pays into court only after receiving the final Order Absolute.
+> 1 C: "Order NISI"
 
-> 1 C: "No: freeze & show cause on Order Nisi · pay into court ONLY on Order Absolute"
+N015 · Nisi means unless. The court says: hold this money, unless you can tell us a good reason why not. So it is only the first letter.
 
-## Exact time of service: what attaches and what escapes
+> 1 C: "Order Nisi = first, provisional order: 'unless you show cause'"
 
-N016 · Now Keerthana looks at the wall clock: one thirty in the afternoon. Why does Gowri ask her to note the exact minute the bailiff handed over the order?
+N016 · What do we do on the first letter? We stop the money, at once. We tell Govindappa. And we answer the court. We do not pay anybody.
 
-> 1 C: "Exact time of service matters: 1:30 PM"
+> 1 C: "On Order Nisi: freeze · inform the customer · reply to the court · do NOT pay"
 
-N017 · Because a Court Garnishee Order attaches only the clear credit balance already due or accruing due at the exact moment of service. It freezes a photograph of the account at that minute, nothing that arrives later.
+N017 · Perhaps we have a reason. Perhaps the money is not his, or he owes it to us. The judge listens to that.
 
-> 1 C: "Garnishee Order attaches ONLY clear credit balance due/accruing due at exact moment of service"
+> 1 C: "Bank may show cause (not his money, bank's own claim)"
 
-N018 · Suppose Narasimha has three lakh rupees in savings and the Garnishee Order is for two lakh rupees at noon. We freeze two lakh rupees and let him freely operate the remaining one lakh. And if the order is larger than the balance, the entire clear balance attaches, with no minimum-balance fee held back ahead of the court.
+N018 · Then comes the second letter, the Order Absolute. Now it is final. And now we pay, and we pay into the court, not to the dealer.
 
-> 1 C: "Order < Balance → freeze ordered sum, surplus stays free · Order > Balance → entire clear balance attaches"
+> 1 C: "Order Absolute = final → pay INTO COURT"
 
-N019 · Here is one surprise on Narasimha's screen. His overdraft account actually shows a credit balance today because a big buyer paid early. Does a Garnishee Order attach a credit balance in an overdraft account? Yes, because any credit balance is a debt the bank owes to Narasimha.
+N019 · And if the first letter forgets to say how much? Then we hold everything that is there, until the court tells us the sum.
 
-> 1 C: "Credit balance inside an Overdraft account → ATTACHED (debt owed by bank to customer)"
+> 1 C: "No amount in the order → whole balance attached"
 
-N020 · Now watch the four things that completely escape a Court Garnishee Order. First, future deposits arriving after the exact time of service.
+N020 · Once a clerk in this branch slept over such an order, says Thimmaiah, and a payment went out of the account by mistake. What do you do then? You put the money back into the customer's account, and you make sure that it does not happen twice.
 
-> 1 C: "Four things that ESCAPE a Garnishee Order · 1. Future deposits after service"
+> 1 C: "Debit by oversight → credit the amount back + tighten internal controls"
 
-N021 · Let us test that with numbers on your calculator. Suppose Narasimha's balance is one lakh fifty thousand rupees at one thirty when the order arrives, and he deposits twenty thousand rupees at three thirty. How much is attached?
+N021 · A dealer's lawyer stands at the counter with an Order Nisi for thirty thousand rupees. The amount is clear, he says, so give me a draft for it. What does he get?
 
-> 1 C: "1:30 PM balance ₹1,50,000 · Order served 1:30 PM · 3:30 PM deposit ₹20,000 · Attached?" · H: 8 s
+> 1 C: "Order Nisi for Rs 30,000 · lawyer wants a draft" · H: 6 s
 
-N022 · One lakh fifty thousand rupees only. The twenty thousand deposited two hours later at three thirty is completely outside the court order.
+N022 · Nothing yet. The money is stopped, and it goes into the court only after the Order Absolute.
 
-> 1 C: "₹1,50,000 ONLY (3:30 PM deposit of ₹20,000 escapes)"
+> 1 C: "Freeze only · payment after Order Absolute, into court"
 
-N023 · Second item that escapes: uncleared cheques sent for collection. Until a cheque actually clears, the bank does not owe that money to the customer, so it is not yet a debt due.
+## What was there at one o'clock
 
-> 1 C: "2. Uncleared cheques sent for collection (not yet a debt due)"
+N023 · Now look at the clock, says Gowri. Write down the minute when the bailiff came. Keerthana writes, one zero four. Why the minute?
 
-N024 · Third item that escapes: an unutilised overdraft or cash credit limit. Permission to borrow is not a credit balance owed to the customer.
+> 1 C: "Note the exact time of service"
 
-> 1 C: "3. Unutilised Overdraft / Cash Credit limits"
+N024 · Because the order works like a photograph. It takes what is in the account at that moment, and nothing that comes later.
 
-N025 · Fourth, two boundary limits: trust funds held for somebody else never attach for a personal debt, and an Indian civil court's Garnishee Order stops at India's borders. If an order reaches Head Office, domestic branches like Mumbai, Chennai, and Kolkata are covered, but a foreign branch such as Singapore is never attached.
+> 1 C: "Garnishee order attaches only what is due at the moment of service"
 
-> 1 C: "4. Trust funds · Foreign branches (e.g. Singapore) outside Indian court jurisdiction"
+N025 · So here is your answer. The son's fifty thousand at three o'clock is not in the picture. It stays free.
 
-N026 · Quick check on timing and scope. A Garnishee Order arrives at two in the afternoon when a customer holds one lakh rupees clear balance, a thirty thousand rupee cheque still in collection, and an unused overdraft limit of two lakh rupees. At four in the afternoon he deposits forty thousand in cash. How much is attached?
+> 1 C: "Deposit AFTER service → not attached"
 
-> 1 C: "Check: 2 PM ₹1L clear + ₹30k uncleared cheque + ₹2L unused OD · 4 PM +₹40k cash · Attached?" · H: 8 s
+N026 · There is one lakh twenty thousand in the account, and the order says two lakh. So all of it is stopped. May we keep back our minimum balance? No. The court comes before our small rules.
 
-N027 · One lakh rupees only. Uncleared cheques in collection, unutilised overdraft limits, and deposits made after service all escape a Court Garnishee Order.
+> 1 C: "Order > balance → entire clear balance · no minimum balance kept back"
 
-> 1 C: "₹1,00,000 only (uncleared cheque, unused OD, and later cash deposit all escape)"
+N027 · And the other way round? If he had three lakh, and the order says two, we stop two. With the third one he may go on working.
 
-## Account ownership, bank priority, and special cases
+> 1 C: "Balance Rs 3 lakh, order Rs 2 lakh → Rs 2 lakh held, Rs 1 lakh free"
 
-N028 · Keerthana scrolls down Narasimha's profile and sees three more accounts: his sole proprietorship firm called Narasimha Agro Works, a joint Either or Survivor account with his brother Santosh, and a partnership account with two mechanics. Which of those can the court order touch?
+N028 · The picture shows only real money. This morning Govindappa gave us a cheque, and it is still on its way to the other bank. Is that his money? Not yet. So the order does not catch it.
 
-> 1 C: "Order in Narasimha's single name: Sole proprietorship · Joint E/S · Partnership?"
+> 1 C: "Cheque sent for collection, not cleared → not attached"
 
-N029 · Gowri draws a clean line. A sole proprietorship and its owner are the same legal person, so an order in Narasimha's individual name DOES attach Narasimha Agro Works.
+N029 · He also has an overdraft with us, up to five lakh, and he has not used it. That is not his money. It is only our promise to lend. The order does not catch it.
 
-> 1 C: "Single-debtor order → ATTACHES sole proprietorship account (same legal person)"
+> 1 C: "Unused overdraft / cash credit limit → not attached"
 
-N030 · It does NOT attach his joint account with Santosh, even with an Either or Survivor mandate, and you never split a joint balance fifty-fifty. Nor does it attach a partnership firm account for one partner's personal debt.
+N030 · But be careful with the word overdraft. Last week a customer paid him too early, and today this account stands in plus. Then we owe him something, and that is caught.
 
-> 1 C: "Single-debtor order → DOES NOT attach joint account (even E/S, no 50/50 split) or partnership account"
+> 1 C: "Overdraft account with a CREDIT balance → attached"
 
-N031 · Now flip the order. Suppose a single Garnishee Order names BOTH Narasimha and Santosh together as joint judgment debtors. Then all three accounts attach: their joint account AND both Narasimha's individual account and Santosh's individual account.
+N031 · And money that he only holds for others? He is the treasurer of a temple. That account stays out.
 
-> 1 C: "Order naming BOTH joint debtors → attaches joint account + BOTH individual accounts"
+> 1 C: "Trust money → not attached for a personal debt"
 
-N032 · Next, Narasimha also has an eight lakh rupee fixed deposit here, against which Kadamba Bank already gave him a five lakh rupee loan with a lien marked on the deposit. Now a six lakh rupee Garnishee Order arrives. Who stands first, the bank or the court?
+N032 · How far does such an order reach? If it goes to our Head Office, it reaches Mumbai, Chennai and Kolkata. But an Indian court ends where India ends. The branch in Singapore stays out.
 
-> 1 C: "₹8L FD with bank's prior ₹5L loan lien · Later ₹6L Garnishee Order arrives"
+> 1 C: "Served at Head Office: all Indian branches · NOT a foreign branch (Singapore)"
 
-N033 · The bank stands first. A bank's existing prior lien or Right of Set-off for a matured debt always takes priority over a subsequent Garnishee Order. Let us work the exact attachable figure on your calculator.
+N033 · Your photograph, please. At eleven o'clock a customer has eighty thousand in savings, a cheque of fifteen thousand on its way, and an unused limit of one lakh. At noon somebody pays in ten thousand more. The order came at eleven, and it is for two lakh. How much do you stop?
 
-> 1 C: "Bank's prior lien / Right of Set-off ALWAYS beats a subsequent Garnishee Order"
+> 1 C: "11:00 → savings Rs 80,000 · uncleared cheque Rs 15,000 · unused limit Rs 1 lakh · 12:00: + Rs 10,000 · order Rs 2 lakh → ?" · H: 15 s
 
-N034 · Take eight lakh rupees fixed deposit minus five lakh rupees prior bank loan lien. That leaves three lakh rupees of free surplus. Compare that three lakh surplus with the six lakh court order: the smaller number wins, so at most three lakh rupees is liable to be attached.
+N034 · Eighty thousand, and nothing else.
 
-> 1 C: "Way 1: ₹8L − ₹5L prior lien = ₹3L surplus (< ₹6L order) → max ₹3L attached"
+> 1 C: "Rs 80,000"
 
-N035 · Check it a second way: five lakh bank lien plus six lakh court order needs eleven lakh, which is three lakh over eight lakh, leaving three lakh for the court. Interest on the deposit is left out on purpose here.
+## Whose account is it?
 
-> 1 C: "Way 2: 8 − 5 = 3 · 5 + 6 = 11 (3 short of 8) → max ₹3 lakh attached"
+N035 · Keerthana types the name, and the computer shows more than one account. Which of them are his?
 
-N036 · Two quick special cases before our check. First, if two Garnishee Orders arrive one after another on the same account, honour the earlier order first up to the clear balance, and inform the second court if nothing remains.
+> 1 C: "Search by name: several accounts"
 
-> 1 C: "Two sequential Garnishee Orders → honour EARLIER order first; report nil balance to second court"
+N036 · Govindappa Tractor Works, that is one. He owns it alone. You know this from the grain merchant: the shop is the man. So it is caught.
 
-N037 · Second, what if the bank receives notice of the customer's death before a Garnishee Order arrives, say death notice on fifteenth June and the order on seventeenth June? A Garnishee Order arriving after notice of death does not attach the deceased customer's account. Pay the balance to the registered nominee, who holds it as trustee for legal heirs.
+> 1 C: "Sole proprietorship account → attached (same person)"
 
-> 1 C: "Death notice BEFORE Garnishee Order → Order does NOT attach · Pay registered nominee (trustee for heirs)"
+N037 · Then one together with his brother Santosh, Either or Survivor. The order names Govindappa alone. Do we take half? No. We take nothing. The money belongs to both, and nobody has sued the brother.
 
-N038 · Quick check on ownership. A Garnishee Order arrives in the single name of Rajesh. Rajesh holds a joint Either or Survivor account with his sister Meenakshi and a sole proprietorship account called Rajesh Traders. Which account is attached?
+> 1 C: "Order on ONE holder → joint account NOT attached · no 50 : 50 split"
 
-> 1 C: "Check: Order in Rajesh's name alone · Joint E/S with sister vs Rajesh Traders (sole prop)?" · H: 5 s
+N038 · And he is a partner in a rice mill. The firm's money belongs to all partners, so his own debt does not touch it.
 
-N039 · Only Rajesh Traders, the sole proprietorship, because owner and sole proprietor are one legal person. The joint account with his sister cannot be attached.
+> 1 C: "Partner's personal debt → firm's account not attached"
 
-> 1 C: "Rajesh Traders ONLY (joint account escapes)"
+N039 · But suppose the brothers bought the parts together, and the order names both. Then the joint account is caught. And the single account of each brother is caught too.
 
-## Income tax attachment orders and frozen account rules
+> 1 C: "Order on BOTH → joint account + each one's own account"
 
-N040 · Now Keerthana slits open the second envelope on her desk: an Income Tax Attachment Order against Rekha's garment shop. Who sends this, and how is it different from the court bailiff's order?
+N040 · Now the fixed deposit. It is eight lakh rupees. But last year we gave him a loan of five lakh on it, and the deposit is marked: this belongs to the bank first.
 
-> 1 C: "Rekha's envelope: Income Tax Attachment Order"
+> 1 C: "FD Rs 8 lakh · bank's lien Rs 5 lakh"
 
-N041 · An Income Tax Attachment Order is a statutory order issued by tax authorities, such as an Income Tax Officer under Section two hundred and twenty-six, sub-section three of the Income Tax Act. It operates independently of civil court garnishee orders and requires the bank to remit funds due to the taxpayer, called the assessee.
+N041 · Here we have a good reason to tell the court. Our right is older than the order. So we take our five lakh first.
 
-> 1 C: "IT Attachment Order: ITO under s. 226(3) IT Act · independent of civil court · remit funds due to assessee"
+> 1 C: "Bank's earlier lien / set-off comes FIRST"
 
-N042 · Put the Court Garnishee Order and the Income Tax Attachment Order side by side once, because this contrast comes up again and again in past exams. A Court Garnishee Order attaches only the existing clear balance at the moment of service, never future deposits. An Income Tax Attachment Order attaches both existing balances AND future credits arriving later.
+N042 · Suppose the order said six lakh. Eight minus five leaves three. Then the court can get three lakh, and not six. Exactly these figures have come up in past exams.
 
-> 1 C: "Garnishee = existing clear balance ONLY · IT Attachment = existing balance + FUTURE credits too"
+> 1 C: "8 − 5 = 3 lakh · order 6 lakh → attach Rs 3 lakh"
 
-N043 · Let us work a real tax-order sum on Rekha's account. Rekha has one lakh rupees in her account. An Income Tax Attachment Order for sixty-five thousand rupees arrives, the bank exercises its prior Right of Set-off for ten thousand rupees, the account carries a ten thousand rupee minimum balance rule, and a twenty thousand rupee cheque comes in.
+N043 · You try it with other figures. A deposit of six lakh, a loan of two lakh on it. The order is for three lakh. How much is stopped?
 
-> 1 C: "Rekha: ₹1,00,000 balance · Prior Set-off ₹10k · IT Order ₹65k · Min bal ₹10k · Cheque ₹20k"
+> 1 C: "FD Rs 6 lakh · lien Rs 2 lakh · order Rs 3 lakh → ?" · H: 15 s
 
-N044 · Take your calculator. What is the remaining balance after set-off and tax attachment, and will the twenty thousand rupee cheque clear?
+N044 · Three lakh. Four would be free, and the court wants only three. You always take the smaller one.
 
-> 1 C: "Calculate remaining balance & whether ₹20,000 cheque clears" · H: 12 s
+> 1 C: "6 − 2 = 4 lakh free · order 3 lakh → Rs 3 lakh (the smaller)"
 
-N045 · Step one: subtract the bank's prior Right of Set-off of ten thousand from one lakh, leaving ninety thousand. Step two: subtract the sixty-five thousand Income Tax Attachment Order from ninety thousand, leaving twenty-five thousand rupees remaining.
+N045 · Two orders on one day also happen. The first one comes in the morning, and it eats up everything. In the afternoon comes the second. Do we divide? No. The first is first. To the second court we write that nothing is left.
 
-> 1 C: "Way 1: 1,00,000 − 10,000 (set-off) = 90,000 − 65,000 (IT order) = ₹25,000 remaining"
+> 1 C: "Two orders: first in time first · second court told: no balance left"
 
-N046 · Check it the second way: ten thousand plus sixty-five thousand is seventy-five thousand, leaving twenty-five thousand from one lakh. Will the twenty thousand cheque clear? No: the tax attachment freezes debit cheques, and after ten thousand minimum balance only fifteen thousand would remain.
+N046 · And one last case, with a death in it. On the fifteenth the family tells us that a customer has died. On the seventeenth comes a garnishee order in his name.
 
-> 1 C: "Way 2: 10k + 65k = 75k → 1,00k − 75k = ₹25k · Cheque ₹20k will NOT clear (account encumbered; free ₹15k < ₹20k)"
+> 1 C: "Death notice on 15th · order on 17th"
 
-N047 · Finally, Rekha asks three practical questions about her frozen accounts and her locker. RBI gives us three clear rules to follow.
+N047 · From the fifteenth it is no longer his account. So the order finds nothing. The bank pays the nominee, who takes it for the heirs.
 
-> 1 C: "Three RBI rules on frozen accounts & lockers"
+> 1 C: "Order after notice of death → not attached · pay the nominee (trustee for heirs)"
 
-N048 · First, frozen savings account. Even while a savings bank account stays frozen by enforcement authorities, the bank must continue crediting interest on a regular basis.
+N048 · Three accounts, and the order names only Usman. A shop called Usman Cycles, which he owns alone. A savings account with his wife. And the account of a firm where he is one of three partners. Which one do you stop?
 
-> 1 C: "1. Frozen savings account → interest MUST continue to be credited regularly"
+> 1 C: "Order names Usman only: Usman Cycles · joint with wife · partnership firm → which?" · H: 8 s
 
-N049 · Second, frozen term deposit. When a term deposit frozen by a law enforcement order reaches maturity, the bank must ask the depositor for their choice of renewal period. If the depositor does not respond, the bank renews it for a term equal to the original term.
+N049 · Only the shop.
 
-> 1 C: "2. Frozen TD at maturity → ask customer's renewal term; if no reply, renew for original term"
+> 1 C: "Sole proprietorship only"
 
-N050 · Third, lockers and safe custody. When a court or competent authority orders attachment or recovery of locker contents or safe custody articles, the bank must verify and satisfy itself about the orders and connected documents, and inform the customer.
+## The other envelope
 
-> 1 C: "3. Locker / safe custody attachment → verify orders & connected documents + inform customer"
+N050 · All this time a second envelope has been lying there, brown, from the income tax office. It is about Rekha, who has a shop for clothes. Keerthana wants to do the same as before. Stop, says Thimmaiah. It looks the same, but it is a different animal.
 
-N051 · Quick check on frozen accounts. Enforcement authorities freeze a customer's savings account and his two-year fixed deposit. Does the savings account stop earning interest while frozen, and if the customer stays silent when the fixed deposit matures, for how long does the bank renew it?
+> 1 C: "Income-tax attachment order · Rekha, garment shop"
 
-> 1 C: "Check: Frozen SB & 2-year FD · Does SB interest stop? · Silent at maturity → renewal term?" · H: 8 s
+N051 · This one needs no court and no lawsuit. The tax law itself gives the officer the power. In the old Act it was Section two hundred and twenty-six, and in the exam you will still meet that number. The paper is called an attachment order.
 
-N052 · Savings interest does not stop; it must be credited regularly. And when the two-year fixed deposit matures without instructions, the bank renews it for two years, equal to its original term.
+> 1 C: "Attachment order by the tax authority · old IT Act s. 226(3) (now in the Income-tax Act 2025)"
 
-> 1 C: "SB interest continues regularly · FD renews for 2 years (equal to original term)"
+N052 · And now comes the difference that he loves to ask. The court takes a photograph. The tax office leaves the camera running.
+
+> 1 C: "Court = photograph · tax = camera stays on"
+
+N053 · What is there today is caught, and what comes in tomorrow is caught too, until the tax is paid. So if it had been a tax paper at one o'clock, the fifty thousand at three o'clock would have been gone.
+
+> 1 C: "Tax attachment: existing balance AND future credits"
+
+N054 · We look at Rekha's account. She has one lakh rupees. She owes us ten thousand from an old loan, and we take that first. The tax office wants sixty-five thousand.
+
+> 1 C: "Rs 1,00,000 · bank's set-off Rs 10,000 · tax order Rs 65,000"
+
+N055 · What is left? One lakh minus ten is ninety. Minus sixty-five is twenty-five thousand.
+
+> 1 C: "1,00,000 − 10,000 − 65,000 = 25,000"
+
+N056 · And there comes a cheque of hers for twenty thousand. Can we pay it? She must keep ten thousand as her minimum balance. So only fifteen are free, and the cheque goes back.
+
+> 1 C: "25,000 − 10,000 minimum = 15,000 < 20,000 → cheque NOT paid"
+
+N057 · Your sum. The balance is ninety thousand. The bank has an old claim of twenty thousand, and the tax order is for forty thousand. How much is left in the account?
+
+> 1 C: "Rs 90,000 · bank's claim Rs 20,000 · tax order Rs 40,000 → left?" · H: 15 s
+
+N058 · Thirty thousand.
+
+> 1 C: "90,000 − 20,000 − 40,000 = 30,000"
+
+N059 · And who gets this one? Two papers reach a bank at ten o'clock, one from a civil court and one from the tax office. At four o'clock the salary comes into the account. Which paper catches the salary?
+
+> 1 C: "Court order · tax order, both at 10 AM · salary credited at 4 PM → caught by?" · H: 7 s
+
+N060 · The tax paper. For the court the photograph was already taken.
+
+> 1 C: "Tax attachment only"
+
+## Stopped, but not dead
+
+N061 · Rekha has come in herself, and she has red eyes. So my savings bring nothing any more? They do, says Gowri. The account is stopped, but the interest goes on as always.
+
+> 1 C: "Frozen savings account: interest continues to be credited"
+
+N062 · And my deposit? It is for three years, and it is ready next month. We will ask you for how long you want to renew it. If you do not answer, we renew it for the same time again, for three years.
+
+> 1 C: "Frozen FD matures: ask the depositor · no reply → renew for the original term"
+
+N063 · Will they come and open my locker? If a court or an officer with that power orders it, yes. But the bank does not run at every paper. First it checks that the order is genuine and complete. And it tells you.
+
+> 1 C: "Locker / safe custody: verify the order and papers · inform the customer"
+
+N064 · She wipes her face. Nobody has shouted at me here, she says. That also belongs to the rules, says Thimmaiah, although nobody has written it down.
+
+> 1 C: "A frozen account still belongs to a customer"
 
 ## Gadag, Malaprabha Commercial Bank
 
-N053 · Now let us put every rule to work at another branch: Malaprabha Commercial Bank in Gadag, where officers Harish and Deepa handle five live cases before closing. Answer before they do.
+N065 · A new branch, and no Thimmaiah beside you. In Gadag, at Malaprabha Commercial Bank, Harish has four papers on one morning.
 
-> 1 C: "Case: Malaprabha Commercial Bank, Gadag · 5 questions"
+> 1 C: "Case: Malaprabha Commercial Bank, Gadag · Harish"
 
-N054 · First. Ramesh held twenty thousand rupees in savings with a registered nominee. Gadag branch receives notice of Ramesh's death on tenth May. On twelfth May, both a fifteen thousand rupee Garnishee Order and the nominee's claim arrive. What should Harish do?
+N066 · The first is about Shaheen, who prints wedding cards. She has five thousand rupees in the bank. At three minutes past ten comes an order for six thousand. At three minutes past one comes another one, for three thousand. What does Harish do?
 
-> 1 C: "1. Balance ₹20k · Death notice 10 May · Garnishee ₹15k + nominee claim on 12 May · Action?" · H: 6 s
+> 1 C: "Balance Rs 5,000 · order 1: Rs 6,000 at 10:03 · order 2: Rs 3,000 at 1:03" · H: 9 s
 
-N055 · Pay the full twenty thousand rupees to the registered nominee, who holds it as trustee for legal heirs. The tempting mistake is paying the court fifteen thousand first, but a Garnishee Order served after notice of the customer's death does not attach the deceased's account.
+N067 · He holds the five thousand for the first order. To the second court he writes that nothing is left.
 
-> 1 C: "Pay ₹20,000 to registered nominee (Garnishee after death notice does NOT attach)"
+> 1 C: "First order takes all · inform the second court"
 
-N056 · Second. Jagadish and Bharathi are named together as joint judgment debtors in a single Garnishee Order. At Gadag branch they hold a three lakh rupee joint account plus separate individual accounts of one lakh each. Which accounts are attached?
+N068 · The second is about Eknath. He has an overdraft account, and today it shows twenty thousand in plus. And there is a cheque for five thousand, which we sent for collection yesterday. What is caught?
 
-> 1 C: "2. Garnishee names BOTH Jagadish & Bharathi · Joint ₹3L + individual accounts · Attached?" · H: 6 s
+> 1 C: "Overdraft account + Rs 20,000 · cheque in collection Rs 5,000" · H: 7 s
 
-N057 · All three accounts are attached: the three lakh joint account plus both Jagadish's and Bharathi's individual accounts. People mix this up with a single-debtor order, which cannot touch a joint account, but an order naming both joint debtors attaches everything in their joint and sole names.
+N069 · The twenty thousand. The cheque is not money yet.
 
-> 1 C: "ALL THREE attached (joint account + both individual accounts)"
+> 1 C: "Rs 20,000 attached · cheque not"
 
-N058 · Third. Jagadish has a five thousand rupee balance in his current account. Two Garnishee Orders arrive in his name: six thousand rupees at ten oh three in the morning, and three thousand rupees at one oh three in the afternoon. How should Deepa act?
+N070 · The third names two people together, Vimala and her sister. They have a joint account with three lakh, and each has a small account of her own. How many accounts does Harish stop?
 
-> 1 C: "3. Balance ₹5,000 · Order 1: ₹6,000 at 10:03 AM · Order 2: ₹3,000 at 1:03 PM · Action?" · H: 6 s
+> 1 C: "Order names BOTH sisters · joint + two single accounts" · H: 6 s
 
-N059 · Honour the first order from ten oh three in the morning, which attaches the entire available five thousand rupees, and inform the second court that no attachable balance remains. Never split the money proportionately between sequential orders.
+N071 · All three.
 
-> 1 C: "Honour 10:03 AM order for ₹5,000 · inform 1:03 PM court no balance remains"
+> 1 C: "All three attached"
 
-N060 · Fourth. Bharathi has a five thousand rupee cheque sent for collection in her current account and an overdraft account currently showing a twenty thousand rupee credit balance when a Garnishee Order arrives. Which item is attached?
+N072 · And the fourth is an old man with forty-five thousand rupees, who died. The family told us on Monday. On Wednesday comes a garnishee order for thirty thousand, and with it comes his nominee. Whom does Harish pay, and how much?
 
-> 1 C: "4. ₹5,000 uncleared cheque in CA vs ₹20,000 credit balance in OD · Attached?" · H: 6 s
+> 1 C: "Death notice Monday · order Rs 30,000 + nominee on Wednesday · balance Rs 45,000" · H: 8 s
 
-N061 · The twenty thousand rupee credit balance in the overdraft account IS attached because the bank owes that credit balance to Bharathi. The five thousand rupee cheque sent for collection is NOT attached because an uncleared cheque is not yet a debt due.
+N073 · The nominee, and the whole forty-five thousand. The order came too late.
 
-> 1 C: "OD credit balance ₹20,000 ATTACHED · Uncleared cheque ₹5,000 NOT attached"
-
-N062 · Fifth, take your calculator. Jagadish has a ten lakh rupee fixed deposit with a six lakh rupee loan lien already marked by the bank. A seven lakh rupee Garnishee Order arrives. What is the maximum amount liable to be attached?
-
-> 1 C: "5. ₹10L FD · Prior ₹6L bank loan lien · ₹7L Garnishee Order · Max attachable?" · H: 12 s
-
-N063 · Four lakh rupees. First way: ten lakh fixed deposit minus six lakh prior bank lien leaves four lakh surplus, which is less than the seven lakh court order, so four lakh attaches. Second way: six lakh bank lien plus seven lakh court order would need thirteen lakh, three lakh more than ten lakh, leaving only four lakh for the court.
-
-> 1 C: "Way 1: 10 − 6 = ₹4L (< ₹7L) · Way 2: 6 + 7 = 13 (3 short of 10) → max ₹4 lakh attached"
+> 1 C: "Rs 45,000 to the nominee"
 
 ## Five questions, the way they come in the paper
 
-N064 · Five short questions now, the way they appear in the paper. One. Among an Income Tax Officer, a Civil Court, a Debt Recovery Tribunal, and a creditor bank, who is legally empowered to issue a Garnishee Order, and who is called the garnishee?
+N074 · Five short ones, as the paper asks them. One. A garnishee order is issued under which rule? A: Order forty-six, Rule twenty-one. B: Order twenty-one, Rule forty-six.
 
-> 1 C: "1. Who issues a Garnishee Order, and who is the 'garnishee'?" · H: 6 s
+> 1 C: "1. Order 46 Rule 21 · or Order 21 Rule 46?" · H: 6 s
 
-N065 · Only a Civil Court is empowered to issue a Garnishee Order, and the bank holding the judgment debtor's funds is called the garnishee.
+N075 · B. Order twenty-one, Rule forty-six, of the Code of Civil Procedure.
 
-> 1 C: "Issuer: Civil Court · Garnishee: the bank holding debtor's funds"
+> 1 C: "CPC Order 21 Rule 46"
 
-N066 · Two. A Garnishee Order from an Indian civil court reaches a bank's Head Office. The judgment debtor holds accounts at the Mumbai, Chennai, Kolkata, and Singapore branches. Which branch's account will NOT be attached?
+N076 · Two. On which order must the bank stop payments and tell the customer? A: Order Absolute. B: Order Nisi.
 
-> 1 C: "2. Indian court order at Head Office · Mumbai, Chennai, Kolkata, Singapore · Which escapes?" · H: 5 s
+> 1 C: "2. Freeze and inform: Nisi or Absolute?" · H: 5 s
 
-N067 · The Singapore branch. An Indian civil court's Garnishee Order has jurisdiction only inside India and cannot attach an account at a foreign branch.
+N077 · B, already on the Order Nisi.
 
-> 1 C: "Singapore branch (outside Indian civil court jurisdiction)"
+> 1 C: "Order Nisi"
 
-N068 · Three. A Garnishee Order Nisi arrives naming a customer who has four lakh rupees in savings, without mentioning any rupee amount. How much must the bank freeze?
+N078 · Three. A garnishee order comes at one thirty. The balance is one lakh fifty thousand. At three thirty twenty thousand are paid in. What is attached?
 
-> 1 C: "3. Order Nisi with NO amount specified · Balance ₹4L · Freeze how much?" · H: 5 s
+> 1 C: "3. Rs 1,50,000 at 1:30 PM · + Rs 20,000 at 3:30 PM" · H: 7 s
 
-N069 · The entire attachable credit balance of four lakh rupees. When no amount is stated in an Order Nisi, the full clear balance freezes.
+N079 · One lakh fifty thousand.
 
-> 1 C: "Entire attachable balance (₹4 lakh)"
+> 1 C: "Rs 1,50,000"
 
-N070 · Four. After receiving a Garnishee Order, a branch accidentally debits twelve thousand rupees from the frozen account by oversight. What is the bank's proper corrective action?
+N080 · Four. An order without any amount arrives for a man with four lakh rupees. How much is stopped?
 
-> 1 C: "4. Bank mistakenly debits ₹12,000 after Garnishee Order · Corrective action?" · H: 5 s
+> 1 C: "4. No amount stated · balance Rs 4 lakh" · H: 5 s
 
-N071 · Credit the twelve thousand rupees back into the customer's account immediately and put stricter internal controls in place.
+N081 · All four lakh.
 
-> 1 C: "Credit ₹12,000 back to customer's account + tighten internal controls"
+> 1 C: "Whole balance"
 
-N072 · Five. An Income Tax Attachment Order for eighty thousand rupees arrives at eleven in the morning when the customer's balance is forty thousand rupees, and thirty thousand rupees arrives at two in the afternoon. Does the tax order attach that later thirty thousand?
+N082 · Five. What is the purpose of an attachment order? A: to close the account. B: to keep the money from being taken out, so that a debt can be paid from it.
 
-> 1 C: "5. IT Attachment ₹80k at 11 AM (bal ₹40k) · 2 PM deposit +₹30k · Attached?" · H: 5 s
+> 1 C: "5. Purpose of attachment?" · H: 5 s
 
-N073 · Yes. Unlike a Court Garnishee Order, an Income Tax Attachment Order attaches both existing balances and future credits arriving after service.
+N083 · B.
 
-> 1 C: "Yes: IT Attachment Order attaches future credits too"
+> 1 C: "Preserve the money for recovery"
 
 ## From memory
 
-N074 · Four quick pulls from memory before we close. First: which Order and Rule of the Code of Civil Procedure govern a Garnishee Order?
+N084 · Put everything away. Four things, and think of Govindappa. One. In the court's language, what is he, and what is our bank?
 
-> 1 C: "1. CPC Order & Rule for Garnishee Order?" · H: 5 s
+> 1 C: "Memory 1: Govindappa? the bank?" · H: 6 s
 
-N075 · Order twenty-one, Rule forty-six and forty-six A, alongside Section sixty of the CPC. Second: name the two stages of a Garnishee Order and what each one does.
+N085 · The judgment debtor, and the garnishee. Second. After the final order, to whom does the bank pay?
 
-> 1 C: "Order 21 Rule 46/46A (s. 60 CPC) · 2. Two stages & effect?" · H: 6 s
+> 1 C: "Judgment debtor · garnishee · Memory 2: Order Absolute, pay whom?" · H: 5 s
 
-N076 · Order Nisi freezes the balance and asks the bank to show cause; Order Absolute directs the bank to pay the attached sum into court. Third: what are the three parties called in a Garnishee Order?
+N086 · Into the court. Third. An order names one brother. What happens to the account of both?
 
-> 1 C: "Order Nisi (freeze & show cause) · Order Absolute (pay into court) · 3. Three parties?" · H: 5 s
+> 1 C: "Into court · Memory 3: joint account?" · H: 5 s
 
-N077 · The customer is the Judgment Debtor, the decree-holder is the Judgment Creditor, and the bank is the Garnishee. Fourth: what must a bank verify before acting on an order to attach locker contents or safe custody articles?
+N087 · Nothing. And the last. An order sent to Head Office: which branches does it not reach?
 
-> 1 C: "Judgment Debtor · Judgment Creditor · Garnishee · 4. Locker attachment rule?" · H: 5 s
+> 1 C: "Not attached · Memory 4: which branches stay out?" · H: 5 s
 
-N078 · The bank must verify and satisfy itself about the orders and connected documents, and inform the customer.
+N088 · Those outside India.
 
-> 1 C: "Verify orders & connected documents + inform customer"
+> 1 C: "Foreign branches"
 
-N079 · You now hold every court and tax order rule apart cleanly: Order Nisi freezes existing clear balance at the exact minute of service, prior bank lien and set-off come first, single-debtor orders hit sole proprietorships but never joint accounts, and Income Tax Attachment Orders catch future credits too.
+N089 · Say it at home in one breath. A court order takes a photograph: only his own money, only what is there at that minute, and only after the bank has taken what it was owed before. First it is held, then it is paid into the court. A tax order leaves the camera on.
 
-> 1 M: centre "Court & Tax Orders" · "Garnishee (CPC O.21 R.46/46A, s.60): Civil Court ONLY · Debtor / Creditor / Garnishee · Order Nisi (freeze & show cause; no amt = full balance) → Order Absolute (pay court) · Mistaken debit = credit back" · "Attaches vs Escapes: ONLY clear balance at exact service time (incl. OD credit) · ESCAPES: future deposits, uncleared cheques, unused OD limit, trust funds, foreign branch (Singapore), death notice before order" · "Ownership & Priority: Single debtor → Sole prop YES, Joint E/S NO (no 50/50), Partnership NO · Both joint debtors → Joint + BOTH individual · Prior bank lien/set-off beats order · Sequential orders → earlier first" · "IT Attachment (s.226(3)) & Frozen Rules: Independent of court · attaches FUTURE credits too · Frozen SB earns regular interest · Frozen TD renews for original term if silent · Lockers = verify orders & inform customer"
+> 1 M: centre "A08b: orders on an account" · "Who: civil court only · CPC Order 21 Rule 46, 46A, s. 60 · judgment creditor, judgment debtor, garnishee = bank" · "Stages: Nisi = freeze, inform, reply · Absolute = pay into court · no amount = whole balance · wrong debit: put back" · "Attached: clear balance at service, OD account in credit, sole proprietorship · NOT: later deposits, uncleared cheque, unused limit, trust money, foreign branch, joint / firm account" · "Order on both holders: joint + single accounts · bank's earlier lien first (8 − 5 = 3) · first order first · after death notice: nominee" · "Tax attachment: officer's own power, existing + future credits · interest continues · FD renewed for same term · locker: verify, inform"
 
-N080 · One small puzzle to carry into our next class. A customer brings a torn, soiled five hundred rupee note and a suspected counterfeit five hundred rupee note to Keerthana's cash counter, while another customer complains that a failed ATM withdrawal took eight days to reverse.
+N090 · Two things to think about until we sit here again. A customer brings you a torn five hundred rupee note, and another one that looks false. Which one do you give back to him, and which one may never leave your hands?
 
-> 1 C: "Homework 1: Soiled ₹500 note + suspected fake ₹500 note · Impound or return fake note?"
+> 1 C: "Homework: torn note · suspected fake note → return which, keep which?"
 
-N081 · Must Keerthana impound the fake note or hand it back to the customer, and how much daily penalty must the bank pay for a delayed ATM reversal? We will settle both at the cash counter next time.
+N091 · The bailiff drinks up his water and folds his bag. In every bank they are afraid of me, he says. Here they gave me a chair.
 
-> 1 C: "Homework 2: Daily penalty for delayed failed ATM reversal?"
-
-N082 · As the bailiff steps out into the Hosapete afternoon, Thimmaiah unlocks the cash cabin and lifts a fresh bundle of currency notes onto Keerthana's desk. Next time, we sort cash handling, fake notes, and vault rules.
-
-> 1 C: "Next: Cash, fake notes, and vault"
+> 1 C: "Next: cash, fake notes and the vault"

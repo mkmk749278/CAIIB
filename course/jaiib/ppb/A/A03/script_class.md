@@ -1,6 +1,6 @@
 # A03 · "Dirty Money: The Law, KYC Policy, Who Is Responsible" · CLASS EDITION (liven r1, with cue sheet)
 
-- Status: **liven r1 (24 Dec 2026)** · Split first half of A03 (Steps 1 to 4 of plan.md) · 26 of 26 past questions, 27 of 27 facts
+- Status: **c4 LOCKED (25 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 9 / 9 / 9.5 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A2.1–A2.6 Money laundering and terrorist financing, PMLA 2002, Enforcement Directorate and FIU-IND, Board KYC policy, Customer Acceptance Policy, Designated Director and Principal Officer, five-year record keeping, risk categorisation and review.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Nagaraj (visitor depositing cash for a newly formed charitable trust), Padmavathi (retired schoolteacher, existing savings customer using a wheelchair). Case: Varada Commercial Bank, Haveri: Mahesh, Savitha, Imran (hardware trader), Yamuna (trustee of a charitable school).
@@ -342,7 +342,7 @@ N080 · First July two thousand five. Enacted in two thousand two, enforced on f
 
 > 1 C: "1 July 2005"
 
-N081 · Three. Where does PMLA take its definition of an authorised person?
+N081 · Three. From which section of which Act does PMLA take its definition of an authorised person?
 
 > 1 C: "3. PMLA definition of 'authorised person' comes from which Act and section?" · H: 10 s
 

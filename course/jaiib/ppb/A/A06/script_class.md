@@ -13,7 +13,7 @@ N001 · Friday is business day at Kadamba Bank in Hosapete. The market is open, 
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · Four parties are waiting. A grain merchant. Three men from a dal mill. Two young people with a company for solar pumps. And a young woman in white, who has lost her father.
+N002 · Four parties are waiting. A grain merchant. Three men from a dal mill. Two young people who sell solar pumps. And a young woman in white, who has lost her father.
 
 > 1 C: "Sole prop · Partnership · LLP · HUF at Kadamba Bank"
 
@@ -31,7 +31,7 @@ N005 · The grain merchant is the easy one. Chandrappa owns his shop alone. He c
 
 > 1 C: "Sole Proprietorship — Chandrappa Grain House"
 
-N006 · Is the shop somebody else than Chandrappa? No. A sole proprietorship is only a man with a signboard. If the shop owes money, he owes it, with his house and with everything else he has. And because he is one person, he can also name a nominee, as in a personal account.
+N006 · Is the shop a separate person from Chandrappa? No. A sole proprietorship is only a man with a signboard. If the shop owes money, he owes it, with his house and with everything else he has. And because he is one person, he can also name a nominee, as in a personal account.
 
 > 1 C: "Sole prop = NOT a separate legal entity · Same person in law · Nomination allowed"
 
@@ -43,11 +43,11 @@ N008 · And a small tailor who has only one paper? The bank may accept one, if i
 
 > 1 C: "1 proof allowed at bank's discretion WITH contact point verification"
 
-N009 · What if Chandrappa dies one day? When the bank hears of it, nobody may operate the account any more. And here is something surprising. A current account earns no interest, but now it does. From the day of his death until the heirs are paid, the bank pays the savings rate.
+N009 · What if Chandrappa dies one day? When the bank hears of it, nobody may operate the account any more. The money lies with us, and his family cannot touch it till the papers are ready. So here is something surprising. A current account earns no interest, but now it does. From the day of his death until the heirs are paid, the bank pays the savings rate.
 
 > 1 C: "Sole prop death: stop operations · Current a/c earns SB interest from death till repayment"
 
-N010 · Behind him stands Renuka. She is not one of our four, she has come for her Self Help Group. Twelve women save together, and they want a savings account. Must all twelve come here with their papers?
+N010 · While the three cousins look for their papers, Renuka steps up. She does not bring a business, she has come for her Self Help Group. Twelve women put a little money together every month, and they want a savings account. Must all twelve come here with their papers?
 
 > 1 C: "Renuka's 12-member SHG — do all 12 need KYC today?"
 
@@ -57,7 +57,7 @@ N011 · No, only the office bearers, says Gowri. Their KYC is enough to open it.
 
 N012 · Now you sit at the desk. A group of ten women wants a savings account and no loan. And a tailor wants an account for his shop, and he has one licence only. Whom and what do you check?
 
-> 1 C: "SHG of 10, no loan: whose KYC? · Tailor, one licence: enough?" · H: 7 s
+> 1 C: "SHG of 10, no loan: whose KYC? · Tailor, one licence: enough?" · H: 9 s
 
 N013 · For the group, only the office bearers. For the tailor, his own KYC and his one licence. And somebody must visit the shop.
 
@@ -89,7 +89,7 @@ N019 · Today it is fifty, for every kind of business. The Companies Act of twen
 
 > 1 C: "Max partners = 50 uniformly (Companies Act 2013 s.464 r/w Rule 10; statutory ceiling 100)"
 
-N020 · In KYC we also look for the person behind the firm. You remember him, the beneficial owner. In a partnership, that is anybody with more than ten per cent of the capital or of the profits.
+N020 · Gowri writes the three names on her form. And beside each name, his share. Why the share, asks Keerthana. Because in KYC we also look for the person behind the firm. You remember him, the beneficial owner. In a partnership, that is anybody with more than ten per cent of the capital or of the profits.
 
 > 1 C: "Partnership Beneficial Owner threshold: > 10% of capital or profits"
 
@@ -97,11 +97,11 @@ N021 · And now the second question of Gowri: if the mill cannot pay, who must? 
 
 > 1 C: "Partnership Act s.25: Joint AND several unlimited personal liability"
 
-N022 · This helps the bank in one direction. The mill owes us two lakh rupees, and Lingaraj has two lakh in his own savings account. May we take it? Yes, because the debt of the firm is also his debt.
+N022 · This helps the bank in one direction. The mill owes us two lakh rupees and cannot pay, and Lingaraj has two lakh in his own savings account. May we take it? Yes, because the debt of the firm is also his debt. To take a customer's deposit for his unpaid debt is called set-off.
 
 > 1 C: "Set-off: Partner's personal credit -> firm's debt = ALLOWED"
 
-N023 · And the other way round? Siddesh does not pay his car loan, and the mill has money in its account. Hands off. That money belongs to the others too, and they never bought his car.
+N023 · Does set-off work the other way round? Siddesh does not pay his car loan, and the mill has money in its account. Hands off. That money belongs to the others too, and they never bought his car.
 
 > 1 C: "Set-off: Firm's credit -> partner's personal debt = NOT allowed"
 
@@ -117,7 +117,7 @@ N026 · Does Basappa need a letter for every small thing? No. If he buys sacks f
 
 > 1 C: "Section 19(1): Implied authority binds firm for usual business acts"
 
-N027 · But it does not reach everywhere. Without the clear consent of the others he may not open an account for the firm in his own name. He may not take a dispute to an arbitrator. And he may not sell the firm's land.
+N027 · But it does not reach everywhere. Without the clear consent of the others he may not open an account for the firm in his own name. He may not give a dispute of the firm to an outsider to decide, to an arbitrator. And he may not sell the firm's land.
 
 > 1 C: "Section 19(2): NO implied authority to open a/c in own name, arbitrate, or transfer immovable property"
 
@@ -139,7 +139,7 @@ N031 · A week later the cousins have made peace, and Siddesh phones again: now 
 
 N032 · Two for you. A firm has never told the bank who signs. Who must sign the cheque? And a partner wants to open an account for the firm, but in his own name. Can he say, I have implied authority?
 
-> 1 C: "No mandate: who signs? · Account for the firm in his own name: implied authority?" · H: 7 s
+> 1 C: "No mandate: who signs? · Account for the firm in his own name: implied authority?" · H: 10 s
 
 N033 · All partners sign. And no, implied authority ends exactly there.
 
@@ -165,9 +165,13 @@ N038 · There is a harder question, and Lingaraj asks it quietly. If one of us d
 
 > 1 C: "Section 42(c): Death of a partner dissolves firm (unless deed provides otherwise)"
 
-N039 · And what does the bank do? Suppose the mill has an overdraft. When we hear of the death, we stop the account. Why so quickly? Because every deposit that comes in later pays off the oldest debt first. That is Clayton's rule. In a few weeks the dead partner's share of the debt would be paid away, and his estate would owe us nothing.
+N039 · And what does the bank do? Suppose the mill has an overdraft of five lakh on the day of the death. The dead partner's estate must answer for those five lakh. So we stop the account at once. Why so quickly?
 
 > 1 C: "On death: stop debit/CC account to fix estate liability (Clayton's Rule)"
+
+N039a · Suppose we let it run. The others pay in five lakh, and next week they draw five lakh again. The balance looks the same. But the law says that money paid in clears the oldest debt first. That is Clayton's rule. So the old five lakh are paid, and the five lakh of today are a new debt, made after he died. His estate owes us nothing.
+
+> 1 C: "Clayton's rule: Rs 5L paid in clears the OLD debt · Rs 5L drawn later = NEW debt, estate not liable"
 
 N040 · If the account has money in it, it is easier. The two others may settle the affairs of the firm. Or, if the deed lets them go on, they open a new account.
 
@@ -187,7 +191,7 @@ N043 · But one day it can hurt you. A buyer takes your dal and does not pay. An
 
 N044 · Try these. Tejas becomes eighteen in January, he knows that he was admitted, and in August he still has said nothing. What is he now? And a firm without registration delivers grain, and the buyer does not pay. Can the firm sue him?
 
-> 1 C: "Tejas silent from January to August: what is he? · Unregistered firm: can it sue the buyer?" · H: 8 s
+> 1 C: "Tejas silent from January to August: what is he? · Unregistered firm: can it sue the buyer?" · H: 11 s
 
 N045 · He is a partner with full liability, and that goes back to the day of his admission. And the firm cannot sue.
 
@@ -215,7 +219,7 @@ N050 · How many people does it need? At least two partners. And at least two of
 
 > 1 C: "Min 2 partners + min 2 individual Designated Partners (at least 1 resident in India)"
 
-N051 · They are the ones who answer to the law. Each of them has his own number, the DPIN, from the Central Government. And when an LLP opens a bank account, we ask for their resolution.
+N051 · They are the ones who answer to the law. Each of them gets his own number from the Central Government, the Designated Partner Identification Number, DPIN. And when an LLP opens a bank account, we ask for a resolution. That is the decision of its partners, in writing.
 
 > 1 C: "Every Designated Partner needs DPIN · DPs pass resolution to open bank account"
 
@@ -241,7 +245,7 @@ N056 · What the partners brought in may not be more than twenty-five lakh rupee
 
 N057 · So test this one. The partners brought in twenty lakh, and last year the turnover was forty-five lakh. Is it a small LLP? And if one of the partners dies, is the LLP dissolved?
 
-> 1 C: "Contribution ₹20 lakh, turnover ₹45 lakh: small LLP? · A partner dies: dissolved?" · H: 8 s
+> 1 C: "Contribution ₹20 lakh, turnover ₹45 lakh: small LLP? · A partner dies: dissolved?" · H: 10 s
 
 N058 · It is not small. The first test is passed, but the second is not. And it is not dissolved, it goes on.
 
@@ -261,7 +265,7 @@ N061 · The head of the family is the Karta. Now Kavya wants to sign as the Kart
 
 > 1 C: "Can 22-year-old daughter Kavya become Karta?"
 
-N062 · Gowri shakes her head. Since two thousand and five a daughter is a coparcener by birth, just like a son. A coparcener is a member who has his own share in the family property from birth.
+N062 · Gowri shakes her head. Since two thousand and five a daughter is a coparcener by birth, just like a son. A coparcener is a member who has a share in the family property from birth.
 
 > 1 C: "Hindu Succession Act s.6(1)(a): Daughter (married or unmarried) = coparcener by birth"
 
@@ -291,7 +295,7 @@ N068 · And who must pay, if the sari business fails? The Karta, without any lim
 
 N069 · Here is another family. The father dies. The eldest child is a daughter, and she is married. Her brother is twenty-five. Who becomes the Karta? And if the HUF cannot repay its loan, whose own savings are in danger?
 
-> 1 C: "Married eldest daughter · brother, 25: who is Karta? · whose own savings are in danger?" · H: 7 s
+> 1 C: "Married eldest daughter · brother, 25: who is Karta? · whose own savings are in danger?" · H: 10 s
 
 N070 · The daughter, because she is the eldest, and marriage changes nothing. And only her own savings, because she is the Karta.
 
@@ -303,11 +307,11 @@ N071 · Come with me across the border to Anantapur, to Penna Commercial Bank. H
 
 > 1 C: "5-Mark Case: Penna Commercial Bank, Anantapur — officer Harsha"
 
-N072 · The first file is a spice firm, not registered: Prasad, Eswar, and Mohan, who sleeps. But today Mohan is wide awake. He writes, stop the cheque that Prasad signed. A week later Prasad comes alone, and wants that cheque paid.
+N072 · The first file is a spice firm, not registered: Prasad, Eswar, and Mohan, a sleeping partner. But today Mohan is wide awake. He writes, stop the cheque that Prasad signed. A week later Prasad comes alone, and wants that cheque paid.
 
 > 1 C: "Unregistered firm (Prasad, Eswar, sleeping partner Mohan) — stop-payment & revocation"
 
-N073 · The second is an LLP with three partners, and Ananya is one of the designated partners. They brought in thirty lakh rupees, and last year they sold for twenty lakh. They need a loan.
+N073 · The second is an LLP with three partners, and Ananya is one of the designated partners. They brought in thirty lakh rupees, and last year their turnover was twenty lakh. They need a loan.
 
 > 1 C: "Ananya's LLP — ₹30L contribution, ₹20L turnover, loan guarantee"
 
@@ -325,7 +329,7 @@ N076 · He must stop it. And Prasad alone cannot release it. For that, all of th
 
 N077 · Now Ananya. She tells Harsha, we are a small LLP. Is that right? And Harsha asks the partners for a personal guarantee. She is offended. What is his reason?
 
-> 1 C: "₹30 lakh brought in, ₹20 lakh turnover: small LLP? · Why a guarantee?" · H: 8 s
+> 1 C: "₹30 lakh brought in, ₹20 lakh turnover: small LLP? · Why a guarantee?" · H: 10 s
 
 N078 · It is not small, because thirty lakh is over twenty-five. And his reason is not mistrust. Without a guarantee, the partners can lose only what they agreed to bring in.
 
@@ -347,7 +351,7 @@ N081 · Five more, short, as the paper asks them.
 
 N082 · One. A firm has an overdraft, and a partner has a fixed deposit of his own with the same bank. Another partner has a personal loan, and the firm has money. In which of the two cases can the bank set off?
 
-> 1 C: "1. Partner's deposit → firm's overdraft? · Firm's money → partner's loan?" · H: 8 s
+> 1 C: "1. Partner's deposit → firm's overdraft? · Firm's money → partner's loan?" · H: 12 s
 
 N083 · Only in the first. The partner is liable for the firm. The firm is not liable for the partner.
 
@@ -357,7 +361,7 @@ N084 · Two. Which of these is an LLPIN? A: three letters and four digits. B: tw
 
 > 1 C: "2. LLPIN? A: 3 letters + 4 digits · B: 20 characters · C: 10 characters" · H: 5 s
 
-N085 · A, seven in all. The twenty characters belong to the LEI.
+N085 · A, seven in all. Twenty characters is the Legal Entity Identifier, a worldwide number for big borrowers and big payments.
 
 > 1 C: "A: 7 characters · (20 = LEI)"
 
@@ -371,7 +375,7 @@ N087 · Both. Two are enough, and one of the two must be resident in India.
 
 N088 · Four. How many partners may an ordinary firm have at the most? And from what share is a partner a beneficial owner?
 
-> 1 C: "4. Most partners in a firm? · Beneficial owner from?" · H: 6 s
+> 1 C: "4. Most partners in a firm? · Beneficial owner from?" · H: 8 s
 
 N089 · Fifty. And more than ten per cent of the capital or the profits.
 
@@ -425,7 +429,7 @@ N100 · Only the Karta. And here they are together on one map: the man with a si
 
 ## Closing and Homework for A06b
 
-N101 · Kavya takes her new cheque book and thanks everybody. At the door she meets two men. One has founded a company all alone, and he wants to know why he must name a nominee for it. The other is one of three trustees of a temple, and he would like to sign alone. What would you tell them?
+N101 · Kavya takes her new cheque book and thanks everybody. At the door she meets the next two. Srinivas has a new company, and his sister wants one all alone. Why must she name a nominee for it? And Meenakshi is one of three trustees of a temple, and she would like to sign alone. What would you tell them?
 
 > 1 C: "Homework for A06b: One Person Company nominee + 1 of 3 trustees signing alone"
 
