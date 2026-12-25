@@ -1,6 +1,6 @@
 # B12 · "Lottery Tickets at the Top: What Is Free and What Needs Leave" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/8/8/9; r2 Gemini 1 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B3.2, B3.3 — FEMA, 1999: regulation and management of foreign exchange; authorised person.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), her cousin Alwyn (he); see `story_B.md`. Case: Padubidri Beach Bank, Padubidri (Shalet, Rohan).

@@ -1,6 +1,6 @@
 # C02 · "The Second Road: What Does the Market Say?" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/8/8; r2 Gemini 4 8/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: C1.3, C1.4 — Stock and debt approach; direct comparison approach.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md` (Malnad: 2 crore shares at ₹100).

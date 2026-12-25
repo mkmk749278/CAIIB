@@ -1,6 +1,6 @@
 # A07 · "A Chair for Life: the Board, the Chairman and Who May Not Work in a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: second listen 9 / 9 / 9 / 9
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/9/9.5/9; r2 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): second listen 9 / 9 / 9 / 9
 - Syllabus: A2.5 to A2.8 — Board of Directors; Chairman and Managing Director; additional directors; restrictions on employment.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Papagni Commercial Bank, Kadiri (Lavanya, Raghunath, Sirisha).

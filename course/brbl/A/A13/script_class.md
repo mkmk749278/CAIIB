@@ -1,6 +1,6 @@
 # A13 · "Money for One Night: Money Market, Deposit Insurance and the Dividend" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 9 / 8.5 / 9.5 (r3); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/9.5/9; r2 Gemini 2 7/7/8/8; r3 Gemini 1 9/8.5/9.5/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 8.5 / 9.5 (r3); every point fixed
 - Syllabus: A3.8, A3.10 — Money market instruments and derivatives; deposit insurance, leverage, dividend.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Seethamma); see `story_A.md`. Case: Jenukal Commercial Bank, Arsikere (Vimala, Suresh).

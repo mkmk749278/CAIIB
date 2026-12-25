@@ -1,6 +1,6 @@
 # B05 · "The Second Bar: Financial Leverage" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8.5 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/9/9/8.5; r2 Gemini 1 7/8/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8.5 / 9 / 9 (r2), their points mended
 - Syllabus: B2.1, B2.2 — Financial leverage; degree of financial leverage; interest coverage.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. The neighbour: Nagaraja Tools, Hubballi (EBIT ₹8 crore, interest ₹4 crore). Case: Kollur Paper, Byndoor (Anitha, Stephen).

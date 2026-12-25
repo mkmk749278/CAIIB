@@ -1,6 +1,6 @@
 # B20 · "Tell the Registrar: A Charge on a Company" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8.5 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 7/7/8.5/8; r2 Gemini 4 9/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 8.5 / 9 (r2), their points mended
 - Syllabus: B7.1 to B7.5 — Registration and satisfaction of charges: definition, procedure, effect, non-registration, provisions of law.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), Lobo (net mender, he), Babanna (deck hand, he); see `story_B.md`. Case: Tonse River Bank, Kemmannu (Lydia, Mahabala).

@@ -1,6 +1,6 @@
 # A22 · "Two Masters: Co-operative Banks and Private Banks" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: A5.6, A5.7 — Co-operative banks; private sector banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Mrs. Pai of the milk cooperative); see `story_A.md`. Case: Gangavali Urban Co-operative Bank, Ankola (Nalini, Baburao).

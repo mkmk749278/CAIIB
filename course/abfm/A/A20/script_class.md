@@ -1,6 +1,6 @@
 # A20 · "Seventy-Two Out of Two Hundred and Forty: Controlling" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · fresh listener r1 9 / 9 / 9 / 9, all points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · fresh listener r1 9 / 9 / 9 / 9, all points mended
 - Syllabus: A6.1 to A6.7 — Controlling: nature, importance, limitations, types, process; planning and controlling.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Shilpa, Ganapati); see `story_A.md`. Case: Kodachadri Commercial Bank, Hosanagara (Sharada, Vittal).

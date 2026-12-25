@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Who heard a class, and does it meet the lock rule: two DIFFERENT Geminis, each with every score 8 or more (25 Dec 2026).
+
+The Gemini of a listen comes from the `working_G<n>` note it saves in the job's Drive folder just before its answer; the scores
+from the saved report (lock_class.score). Found on 25 Dec 2026: the pool had given second listens to the Gemini that did the first.
+  listeners.py audit abfm brbl        every written class, sorted into groups (a listen without a note counts as unknown, not as good)
+  listeners.py audit abfm --ids       the class ids of each group on one line
+"""
+import collections, glob, json, re, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(R / 'tools/research'))
+import lock_class  # noqa: E402
+
+def notes():
+    """{'BRBL_LISTEN_C29': [(round, gemini)]} from the Drive folders."""
+    ev = collections.defaultdict(list)
+    for x in json.loads(lock_class.rc('lsjson', '-R', '--files-only', '--no-mimetype', '--fast-list', '--include', '/{ABFM,BRBL}_LISTEN_*/**', 'gd:_gemini/handoff') or '[]'):
+        d, n = x['Path'].split('/', 1); ev[d].append((x['ModTime'], n))
+    out = {}
+    for d, L in ev.items():
+        g = '?'; o = []
+        for _, n in sorted(L):
+            if m := re.match(r'working_G(\d)', n): g = m[1]
+            elif m := re.match(r'from_gemini_\w+?_(r\d+)(?:\.|_|$)', n): o.append((m[1], g)); g = '?'
+        out[d] = o
+    return out
+
+def heard(s, i, N):
+    o = []
+    for r, g in N.get(f'{s.upper()}_LISTEN_{i}', []):
+        f = R / f'research/{s}/inbox/gemini_{s.upper()}_LISTEN_{i}_{r}.md'
+        v = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', lock_class.score(f.read_text()))] if f.exists() else []
+        o.append((r, g, v, len(v) >= 3 and min(v) >= 8))
+    return o
+
+def good(H):
+    return len({g for _, g, _, ok in H if ok and g != '?'}) > 1
+
+def group(H):
+    ok = [h for h in H if h[3]]; ears = {h[1] for h in H if h[1] != '?'}
+    if good(H): return '1 meets the rule: two different at 8+'
+    if not ok: return '2 never heard at 8+'
+    if len(H) == 1: return '3 heard once'
+    return '4 same Gemini each time' if len(ears) < 2 else '5 two different heard it, only one of them at 8+'
+
+def audit(a):
+    N = notes(); ids = '--ids' in a
+    for s in [x for x in a if x in ('abfm', 'brbl')]:
+        out = collections.defaultdict(list)
+        for p in sorted(glob.glob(str(R / f'course/{s}/*/*/script_class.md'))):
+            i = p.split('/')[-2]; H = heard(s, i, N); out[group(H) if H else '6 not heard yet'].append(i)
+        for k in sorted(out): print(f'{s} {k}: {len(out[k])}' + ('  ' + ' '.join(out[k]) if ids else ''))
+
+if __name__ == '__main__': audit(sys.argv[2:])

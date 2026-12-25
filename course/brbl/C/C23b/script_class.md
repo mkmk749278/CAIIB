@@ -1,6 +1,6 @@
 # C23b · "Eight Steps for the Water" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/7/9/9; r2 Gemini 1 9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 (r2), their points mended
 - Syllabus: C16.15–C16.17 — the order of payment, dissolution, fast track and the new process, voluntary liquidation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); Golden Grain Exports Private Limited, Bengaluru, owes Shivappa ₹2.10 crore for rice; its rescue failed with 65 of the 66 per cent needed; two banks have lent it ₹40 crore, their security is worth ₹14 crore; see `story_C.md` and `C_status.md`.

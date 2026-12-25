@@ -1,6 +1,6 @@
 # A11 · "Two Teams and One Door: Culture, Change and Conflict" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED c4 (24 Dec 2026)**: first listen 8.5 / 9.5 / 9 / 9.5, points applied
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 8.5/9.5/9/9.5 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 8.5 / 9.5 / 9 / 9.5, points applied
 - Syllabus: A3.9, A3.12, A3.13 — Organisation culture; change; conflict.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan; Savita of credit, Mahesh of marketing); see `story_A.md`. Case: Haridra Commercial Bank, Ranebennur (Sunanda, Basappa, Imran).

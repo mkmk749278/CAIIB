@@ -1,6 +1,6 @@
 # B17 · "Forty for Sure, or a Hundred Perhaps" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 (r2), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8/8.5/8; r2 Gemini 4 8/8.5/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 8 / 9 / 9 (r2), their points mended
 - Syllabus: B5.7 to B5.10 — Corporate risk analysis; managing risk; project selection under risk; risk analysis in practice.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools, Haveri: Shailaja (managing director, she), Dattatreya (finance head, he), Tejas of Mandovi Bank (he); see `story_B.md`. Rates from B14: safe 6 %, firm 14 %, pump line 16.4 %. Case: Ballupet Timber Works, Ballupet (Shobhana, Derek).

@@ -1,6 +1,6 @@
 # B09c · "The Rate at Which Nothing Is Left: IRR and MIRR" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8.5 / 9 / 9 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini ? 8.5/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8.5 / 9 / 9 (r1); every point fixed
 - Syllabus: B3.9 — Investment appraisal techniques: internal rate of return, modified internal rate of return; choosing between methods.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Skandagiri Printers, Chikkaballapur road (Vasanthi, Peter).

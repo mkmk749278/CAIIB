@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pull listener answers and lock classes.
   lock_class.py pull                               new answers of ABFM_LISTEN_* and BRBL_LISTEN_* into research/<s>/inbox, marked read; prints the scores
-  lock_class.py lock abfm C12 "9 / 9 / 9 (r2)" …   LOCKED head line, voice text and page, a row in greetings.md; refuses a script that fails script_check.py"""
+  lock_class.py lock abfm C12 "9 / 9 / 9 (r2)" …   LOCKED head line (only when two different Geminis gave 8+, listeners.py), voice text and page, a row in greetings.md; refuses a script that fails script_check.py"""
 import concurrent.futures as cf, json, re, subprocess, sys, tempfile
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; D = str(R / 'tools/drive/drive.sh')
@@ -30,13 +30,17 @@ def pull():
         return f'{n[:4].lower()} {n[12:]} {r}   {score(s)}'
     with cf.ThreadPoolExecutor(8) as ex: print('\n'.join(sorted(ex.map(one, new))) or 'nothing new')
 def lock(a):
+    import listeners; N = listeners.notes()
     for s, i, sc in zip(a[::3], a[1::3], a[2::3]):
+        H = listeners.heard(s, i, N)  # two different Geminis, each at 8+ (25 Dec 2026)
+        if not listeners.good(H): print(i, 'NOT LOCKED: needs another Gemini at 8+:', '; '.join(f'{r} G{g} {v}' for r, g, v, _ in H)); continue
+        sc = ' · '.join(f"Gemini {g} {r}: {' / '.join(f'{x:g}' for x in v)}" for r, g, v, ok in H if ok)
         d = R / f'course/{s}/{i[0]}/{i}'; p = d / 'script_class.md'
         k = subprocess.run([sys.executable, 'tools/gemini/script_check.py', str(p)], capture_output=True, text=True, cwd=R)
         if k.returncode: print(i, 'NOT LOCKED', k.stdout[-300:]); continue
         t = p.read_text(); t = re.sub(r'CLASS EDITION \(\w+, with', 'CLASS EDITION (c4, with', t, count=1)
-        t, n = re.subn(r'(?m)^- Status: .*$', f'- Status: **LOCKED (25 Dec 2026)** · fresh listeners {sc}, their points mended', t, count=1)
-        if not n: t = re.sub(r'(?m)^(# .*\n)', rf'\1\n- Status: **LOCKED (25 Dec 2026)** · fresh listeners {sc}, their points mended\n', t, count=1)
+        t, n = re.subn(r'(?m)^- Status: .*$', f'- Status: **LOCKED (25 Dec 2026)** · two different listeners: {sc}; their points mended', t, count=1)
+        if not n: t = re.sub(r'(?m)^(# .*\n)', rf'\1\n- Status: **LOCKED (25 Dec 2026)** · two different listeners: {sc}; their points mended\n', t, count=1)
         p.write_text(t)
         v = subprocess.run([sys.executable, 'tools/video/voice_blocks.py', str(p), str(d / 'voice_class.md'), str(d / 'voice_page_class.html')], capture_output=True, text=True, cwd=R)
         L = re.findall(r'(?m)^[NRM]\d+\w* · (.*)$', t); w = lambda x, z: ' '.join(x.split()[:z]) + ('…' if len(x.split()) > z else '')

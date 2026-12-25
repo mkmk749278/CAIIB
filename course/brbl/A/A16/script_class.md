@@ -1,6 +1,6 @@
 # A16 · "All the Chairs: When the Government Takes Over a Bank" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · listener r1 8.5 / 9 / 9 / 9, all fixes applied
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 5 8.5/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · listener r1 8.5 / 9 / 9 / 9, all fixes applied
 - Syllabus: A4.8 — Acquisition of undertakings of banking companies.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, the uncle) and the neighbour, Payaswini Bank; see `story_A.md`. Case: Biligiri Commercial Bank, Yelandur (Devaki, Chandrasekhar).

@@ -1,6 +1,6 @@
 # A03b · "RBI over everyone: public banks, cooperatives, finance companies" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (24 Dec 2026)** · from Gemini r1, rewritten by Claude · fresh blind listen r1: clarity 8, flow 8.5, exam 9, keep watching 9, points fixed · every past question and fact placed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 4 8/8.5/9/9 · a lock needs two different Geminis at 8+; c4 was locked (24 Dec 2026) · from Gemini r1, rewritten by Claude · fresh blind listen r1: clarity 8, flow 8.5, exam 9, keep watching 9, points fixed · every past question and fact placed
 - Syllabus: A1.5 — RBI as regulator of banks and NBFCs (what RBI does not do, Lender of Last Resort under s. 18, Trend and Progress report under BR Act s. 36(2), Chapter IIIB entry/reserves/directions, 2019 NBFC enforcement powers, and penalties).
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur, Karnataka — Anasuya, Mubina, Vikrant (see `story.md`), plus the group's existing finance company, Kumaradhara Finance.

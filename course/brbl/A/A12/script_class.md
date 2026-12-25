@@ -1,6 +1,6 @@
 # A12 · "The Flower Seller's Phone: Payments, Net Banking and the Ombudsman" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 1 7/8.5/8.5/8; r2 Gemini 5 8/8.5/9/8.5 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 8.5 / 9 (r2); every point fixed
 - Syllabus: A3.6, A3.7, A3.9 — Payment and settlement systems; internet banking; Banking Ombudsman.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant), the flower seller Girija; see `story_A.md`. Case: Mahendragiri Commercial Bank, Srikakulam (Usha, Naresh).

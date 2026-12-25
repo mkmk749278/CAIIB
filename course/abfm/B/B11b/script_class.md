@@ -1,6 +1,6 @@
 # B11b · "Two Roads to the Same House: The Value of a Project Abroad" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 2 7/7.5/8.5/8; r2 Gemini 1 8/7.5/9/8.5; r3 Gemini 1 7/7/8.5/8; r4 Gemini ? 9/9/9/9 · a lock needs two different Geminis at 8+; was locked (25 Dec 2026) · fresh listeners 9 / 9 / 9 / 9 (r4), their points mended
 - Syllabus: B4.2, B4.3 — International projects: home and foreign currency approach; blocked funds; discount rates across borders.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Agumbe Rain Instruments, Agumbe (Meghana, Oscar).

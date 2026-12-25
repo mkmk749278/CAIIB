@@ -1,6 +1,6 @@
 # B09 · "When Do I Get My Money Back? Payback, ARR and ROI" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **c4 LOCKED (25 Dec 2026)** · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
+- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 8 / 9 / 9 (r1); every point fixed
 - Syllabus: B3.9 — Investment appraisal techniques: time value of money, payback, discounted payback, accounting rate of return, return on investment. (B09b: NPV, profitability index. B09c: IRR, MIRR.)
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Nandidurga Grapes, Chikkaballapur (Nagaveni, Tabrez).
