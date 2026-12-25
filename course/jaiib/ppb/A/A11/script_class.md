@@ -1,383 +1,369 @@
-# A11 · "FEMA and travel money" · CLASS EDITION (r1, with cue sheet)
+# A11 · "Foreign Money at an Indian Counter: FEMA and Travel Money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · 16 of 16 past questions, 20 of 20 facts (Steps 1–3 only; Steps 4–6 belong to A11b)
-- Syllabus: A11.1–A11.3 International banking, FEMA 1999 vs FERA 1973, administration and applicability, key definitions (currency, foreign currency, foreign exchange, capital vs current account, PRII/PROI, Authorised Person & AD Category-II), direct vs indirect quotes, India's forex reserves, travel money rules (CDF, INR notes including Dec 2025 Nepal/Bhutan change, cash ceiling, 180-day surrender, retention).
+- Status: **c1 written by Claude (25 Dec 2026)** · Steps 1 to 3 of the plan of A11
+- Syllabus: A8.1–A8.6 (FEMA, definitions, authorised persons, foreign exchange, currency declaration, travel money).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
-- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Shashidhar (granite-polishing unit owner, Hampi road), his daughter Kavya, his brother Nagaraj, his cousin Prabhakar, and his nephew Chaitanya. Case: Malaprabha Commercial Bank, Dharwad: Ramesh, Rekha, Irfan, Savitha, Ganesh.
-- Greeting / goodbye: fresh; see greetings.md.
+- Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Philomina (nurse back from Muscat), her son Arvind (job in Germany), Lokesh (back from Nepal), Zakir (going to Iraq). Case: Tunga Commercial Bank, Thirthahalli: Rehana, Suman, Colin, Ganapathi.
+- Greeting / goodbye: fresh for A11.
 
 ---
 
-## Warm-up
+## Opening
 
-N001 · Welcome back to Kadamba Bank in Hosapete. The morning shutters have just gone up, and the smell of wet stone dust drifts in from the Hampi road.
+N001 · Today it smells of airport in Kadamba Bank in Hosapete. There is a big suitcase in front of Keerthana's desk, and you may put your bag beside it.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · At the counter sits Keerthana, our young officer from a botany background, beside Thimmaiah with his thirty years of counter stories. Across the glass sits Gowri, the branch manager.
+N002 · The suitcase belongs to Philomina. She was a nurse in Muscat for eleven years, and she landed this morning. She had six thousand US dollars in notes, and travellers' cheques for three thousand more. Did she need the form at the customs? You had time to think.
 
-> 1 C: "Kadamba Bank, Hosapete · Keerthana · Thimmaiah · Gowri"
+> 1 C: "Philomina · USD 6,000 notes + USD 3,000 travellers' cheques"
 
-N003 · The first person through the door is Shashidhar, who runs a small granite-polishing unit on the Hampi road. He places a thick travel folder on the glass. Half my family is crossing a border this month, he says, and I do not want anyone stopped at an airport.
+N003 · She did need it, and she knew it. She shows us the paper with the round stamp. Why was it so? For that we first ask, why does India look into a nurse's bag at all?
 
-> 1 C: "Shashidhar (granite unit, Hampi road): family travel & foreign exchange"
+> 1 C: "Currency Declaration Form needed: why?"
 
-N004 · His daughter Kavya leaves next week for a four-year engineering job in Germany. His brother Nagaraj is flying home from Dubai with dollar notes and travellers' cheques. His cousin Prabhakar is returning from Kathmandu with Indian notes. And Shashidhar himself needs dollars for a stone-machinery fair in Singapore.
+## From the lock to the door
 
-> 1 C: "Kavya (job in Germany) · Nagaraj (Dubai → India) · Prabhakar (Nepal → India) · Shashidhar (Singapore fair)"
+N004 · Keerthana has never touched a dollar. Money that crosses a border, says Gowri, is a business of its own: trade, travel, sending money home. Banks call it international banking.
 
-N005 · Keerthana looks at the folder and blinks. She has handled rupee deposits all week, never a single dollar. Thimmaiah grins and slides a blue handbook toward her. Welcome to cross-border money, he says. When a bank handles payments and currency across national borders, we call it international banking.
+> 1 C: "International banking = services for cross-border transactions"
 
-> 1 C: "International banking = banking services for cross-border transactions"
+N005 · India once had very little foreign money, and it needed all of it for oil and machines. So in nineteen seventy-three came a hard law, the Foreign Exchange Regulation Act, FERA. It had one aim: hold every dollar tight.
 
-## Why FEMA replaced FERA, and who runs it
+> 1 C: "FERA 1973: conserve and strictly control scarce foreign exchange"
 
-N006 · Why can Shashidhar not simply carry any stack of notes he likes across an airport, asks Keerthana. Gowri steps out from her cabin. Because a country's foreign currency is a shared pool, she says. If money leaks out without rules, the country cannot pay for oil, medicine, or machines.
+N006 · Who broke it was treated as a criminal. Thimmaiah remembers a man who had forgotten forty dollars in his coat, and he did not sleep for a week.
 
-> 1 C: "Why countries regulate foreign exchange"
+> 1 C: "FERA: criminal offence"
 
-N007 · For years, India guarded that pool with a strict lock called the Foreign Exchange Regulation Act of nineteen seventy-three, or FERA. Its main purpose was strict regulation and conservation of India's scarce foreign exchange resources, and breaking it was treated as a criminal offence.
+N007 · Then trade grew, and the lock was in the way of honest people. So Parliament made a new law, the Foreign Exchange Management Act, FEMA. Listen to the one word that changed. Regulation became management.
 
-> 1 C: "FERA, 1973: strict regulation & conservation of forex · criminal law"
+> 1 C: "FEMA 1999: Regulation → Management"
 
-N008 · Then India's trade grew, and a lock built for scarcity began to slow genuine business down. So Parliament passed a new law: the Foreign Exchange Management Act, Act number forty-two of nineteen ninety-nine, known as FEMA.
+N008 · FEMA is a civil law. Who breaks it pays, and is not a criminal. And its aim is a friendly one: to make foreign trade and payments easier, and to let the market for foreign money grow in good order.
 
-> 1 C: "FEMA, 1999 (Act No. 42 of 1999)"
+> 1 C: "FEMA: civil law · facilitate external trade and payments · orderly development of the forex market"
 
-N009 · Keep two dates straight for the exam. FEMA was enacted on twenty-nine December nineteen ninety-nine. It came into force on one June two thousand. Question papers love to swap those two dates.
+N009 · Two dates, and he likes to exchange them. Parliament passed it in December nineteen ninety-nine. It began to work on the first of June two thousand.
 
-> 1 C: "Enacted: 29 Dec 1999 · In force: 1 Jun 2000"
+> 1 C: "Enacted 29 Dec 1999 (Act 42 of 1999) · in force 1 June 2000"
 
-N010 · The change was not just in the name. FEMA is a civil law, not a criminal law. Its aim is to facilitate external trade and payments, and to promote the orderly development and maintenance of the foreign exchange market in India.
+N010 · It pushed out the FERA of nineteen seventy-three. There was an older one of nineteen forty-seven too, and the paper sometimes puts that one in its place.
 
-> 1 C: "FEMA = civil law · aim: facilitate external trade & payments + orderly forex market"
+> 1 C: "FEMA s. 49 repealed FERA 1973 (NOT 1947)"
 
-N011 · Under Section forty-nine, sub-section one, FEMA repealed FERA of nineteen seventy-three, Act forty-six of nineteen seventy-three, and dissolved the old Appellate Board set up under Section fifty-two, sub-section one of FERA. If an option says FEMA replaced FERA of nineteen forty-seven, leave it.
+N011 · Who looks after FEMA? The Act belongs to the Ministry of Finance. RBI makes the daily rules. And if somebody cheats, the Enforcement Directorate comes. You know it already from the dirty money.
 
-> 1 C: "s. 49(1): repealed FERA 1973 (Act 46 of 1973) & dissolved Appellate Board under s. 52(1)"
+> 1 C: "Ministry of Finance (Dept of Economic Affairs) administers · RBI regulates · Enforcement Directorate investigates"
 
-N012 · Who runs FEMA at the top? The Ministry of Finance administers the Act through its Department of Economic Affairs. The Reserve Bank of India is the regulator that makes the working rules, and the Directorate of Enforcement investigates violations.
+N012 · How far does it reach? All of India, and also GIFT City in Gujarat, although some rules are lighter there. And it follows us abroad. If an Indian firm has an office in Dubai, FEMA sits in that office too.
 
-> 1 C: "Administered by: Ministry of Finance (DEA) · Regulator: RBI · Enforcement: Directorate of Enforcement"
+> 1 C: "Whole of India (incl. GIFT City) + branches, offices, agencies abroad owned or controlled by residents"
 
-N013 · And where does FEMA apply? Section one, sub-sections two and three say it extends to the whole of India. That includes financial hubs like GIFT City, though specific exemptions apply inside an International Financial Services Centre.
+N013 · Three sentences are on the table. FEMA is a criminal law. It came into force in the year two thousand. It replaced the FERA of nineteen forty-seven. How many of them are true?
 
-> 1 C: "s. 1(2): extends to whole of India (incl. GIFT City / IFSC with specific exemptions)"
+> 1 C: "1. criminal law · 2. in force in 2000 · 3. replaced FERA 1947 → how many are true?" · H: 9 s
 
-N014 · It also reaches outside India. Any branch, office, or agency outside India that is owned or controlled by a person resident in India is covered by FEMA. So an Indian company cannot dodge the law simply by opening a desk in Singapore.
+N014 · One, only the second.
 
-> 1 C: "s. 1(3): also covers branches, offices & agencies outside India owned or controlled by a PRII"
+> 1 C: "Only no. 2"
 
-N015 · A quick check at the counter. Suppose an Indian firm in Bengaluru owns a sales office in Dubai. The office manager claims FEMA stops at Mumbai airport. Is he right?
+## Who is a resident?
 
-> 1 C: "Dubai office owned by an Indian firm · covered by FEMA?" · H: 5 s
+N015 · Philomina has her son Arvind with her. He is an engineer, and on Sunday he flies to Germany for a job of four years. My son has lived in Hosapete all his life, she says. So for you he stays an Indian.
 
-N016 · He is wrong. Because the overseas office is owned or controlled by a person resident in India, Section one brings it right under FEMA.
+> 1 C: "Arvind · 4-year job in Germany from Sunday"
 
-> 1 C: "Yes: s. 1(3) covers overseas offices owned/controlled by a PRII"
+N016 · An Indian, always. But FEMA does not ask for the passport. It asks, where do you live, and what do you want there?
 
-## The definitions behind Shashidhar's folder
+> 1 C: "FEMA: residence, NOT citizenship"
 
-N017 · Now Gowri opens Shashidhar's folder. Every rule in FEMA rests on six definitions in Section two, she tells Keerthana. Once you hear them cleanly, the whole folder sorts itself out.
+N017 · The first test is about days. Who was in India for more than one hundred and eighty-two days in the last financial year is a person resident in India. More than. One hundred and eighty-two alone are not enough.
 
-> 1 C: "Six core definitions in FEMA Section 2"
+> 1 C: "Person resident in India: MORE THAN 182 days in the preceding financial year"
 
-N018 · Start with currency, in Section two h. Most people think currency means only paper notes. Under FEMA, it covers every common way to carry or promise money: currency notes and postal notes, postal orders, money orders, cheques and drafts.
+N018 · The second test is about the plan, and it is stronger. Arvind was here for three hundred and sixty-five days. But he goes abroad for a job. From Sunday on he is a person resident outside India.
 
-> 1 C: "s. 2(h) Currency: notes, postal/money orders, cheques, drafts, TCs, LCs, bills, promissory notes, credit cards"
+> 1 C: "Leaves for employment / business / uncertain period → non-resident, whatever the day count"
 
-N019 · Travellers' cheques, letters of credit, bills of exchange and promissory notes are currency too, along with credit cards, debit cards and ATM cards. So if the exam asks whether a credit card or a travellers' cheque counts as currency under FEMA, say yes.
+N019 · And it works in the other direction. A Canadian comes to Hosapete to run a hotel for good. His passport is Canadian, and he is a resident of India.
 
-> 1 C: "Also includes debit/ATM cards · TCs and credit cards = currency under s. 2(h)"
+> 1 C: "Comes to India for employment / business / indefinitely → resident"
 
-N020 · Next, split foreign currency from foreign exchange. Section two m says foreign currency is simply any currency other than Indian currency. Dollars, euros, yen, pounds.
+N020 · Then what about me, asks Philomina? She has come home, and she wants to stay. So from today she is one of us again.
 
-> 1 C: "s. 2(m) Foreign currency = any currency other than Indian currency"
+> 1 C: "Philomina: returned to stay → resident"
 
-N021 · Section two n says foreign exchange is wider. It means foreign currency, plus any deposit, credit or balance payable in foreign currency. It also pulls in drafts and travellers' cheques, letters of credit and bills of exchange payable in foreign currency.
+N021 · But I bought a small flat in Muscat, she says, and suddenly she is afraid. Must I sell it? No. What you bought while you lived there, you may keep. The same is true for what you inherit from somebody who lived abroad.
 
-> 1 C: "s. 2(n) Foreign exchange = foreign currency + deposits, credits, balances, drafts, TCs, LCs, bills in foreign currency"
+> 1 C: "Resident may keep foreign property acquired while non-resident, or inherited from a non-resident"
 
-N022 · While we are on foreign currency, Keerthana points at the rate board on the wall. One board reads one US dollar equals eighty-five rupees. Another training sheet reads one hundred rupees equals two US dollars sixty cents. Why do they look backwards?
+N022 · Judge these two. Mohini was in India for one hundred and ninety days last year, and tomorrow she begins a five-year contract in Canada. Pierre, a Frenchman, moved to Puducherry last month and opened a bakery there. Who is a resident under FEMA?
 
-> 1 C: "Direct quote vs Indirect quote"
+> 1 C: "Mohini: 190 days, leaving for a 5-year job · Pierre: French, has opened a bakery in Puducherry → resident?" · H: 10 s
 
-N023 · Thimmaiah taps the glass. When one unit of foreign currency is fixed and you count how many rupees it costs, that is a direct quote. When domestic currency is fixed, like one hundred rupees equals two dollars sixty cents, and the foreign currency changes, that is an indirect quote.
+N023 · Pierre is, and Mohini is not.
 
-> 1 C: "Direct: USD 1 = ₹85 (foreign fixed) · Indirect: ₹100 = USD 2.60 (domestic fixed)"
+> 1 C: "Resident: Pierre"
 
-N024 · And where does India's national pool of foreign exchange sit? With the Reserve Bank of India, as India's Foreign Exchange Reserves. Those reserves have four parts: Foreign Currency Assets, Gold, Special Drawing Rights, and the Reserve Tranche Position with the International Monetary Fund.
+## Big words, small meanings
 
-> 1 C: "India's Forex Reserves (4 parts): Foreign Currency Assets · Gold · SDRs · Reserve Tranche Position (IMF)"
+N024 · On Keerthana's screen there are words that sound alike. Is a credit card currency? In the bazaar nobody would say so. In FEMA it is.
 
-N025 · Now comes the definition that settles Kavya's move to Germany: who is a resident under FEMA? Under Section two v, a Person Resident in India is someone who resided in India for strictly more than one hundred and eighty-two days during the preceding financial year.
+> 1 C: "Is a credit card 'currency' under FEMA?"
 
-> 1 C: "s. 2(v) PRII: resided in India > 182 days in preceding FY"
+N025 · Currency there means everything with which you can pay or promise to pay. Notes, of course. But also a cheque, a draft, a money order, a travellers' cheque, a letter of credit. And yes, a credit card.
 
-N026 · Strictly more than one hundred and eighty-two days means one hundred and eighty-two days alone is not enough. It must be at least one hundred and eighty-three days.
+> 1 C: "Currency, s. 2(h): notes · postal and money orders · cheques, drafts · travellers' cheques · LCs, bills, promissory notes · credit cards"
 
-> 1 C: "Trap: exactly 182 days is NOT enough (must be > 182 days)"
+N026 · Then foreign currency is easy: any currency that is not Indian. And foreign exchange is the bigger bag. It holds the foreign currency, and also every deposit and every paper that will be paid in foreign money.
 
-N027 · Wait, says Shashidhar. Kavya lived in Hosapete for two hundred days last financial year, and she holds an Indian passport. So she stays a resident even after she starts her four-year job in Germany, right?
+> 1 C: "Foreign currency = any non-Indian currency · foreign exchange = foreign currency + deposits, drafts, LCs, bills payable in it"
 
-> 1 C: "Kavya: 200 days in India last FY + Indian passport · moving to Germany for a 4-year job · PRII or PROI?" · H: 5 s
+N027 · India has a big bag of its own, at RBI, the foreign exchange reserves. There are four things in it. The dollars and euros. The gold. And two things that we have with the Monetary Fund in Washington.
 
-N028 · No, says Gowri. Citizenship does not decide FEMA status, and intention overrides the day count. Section two v excludes anyone who goes out of India or stays outside India for employment, business, or vocation, or for any purpose that shows an intention to stay abroad for an uncertain period.
+> 1 C: "Forex reserves at RBI: 4 parts"
 
-> 1 C: "Citizenship ≠ FEMA status · Leaving for employment/business/vocation → becomes PROI immediately"
+N028 · Those two are called special drawing rights, and the reserve tranche. You need only recognise the names.
 
-N029 · Under Section two w, a Person Resident Outside India is simply anyone who is not resident in India. So the day Kavya leaves for her German job, she becomes a Person Resident Outside India. And if a Canadian citizen moves to India to run a business long term, she becomes a Person Resident in India.
+> 1 C: "1. Foreign Currency Assets · 2. Gold · 3. Special Drawing Rights (SDR) · 4. Reserve Tranche Position with the IMF"
 
-> 1 C: "s. 2(w) PROI = not a PRII · Foreign citizen moving to India long-term for business = PRII"
+N029 · The rate board on the wall says: one dollar, eighty-five rupees. The foreign money stands still at one, and we see how many rupees it costs. That is a direct quote.
 
-N030 · Shashidhar asks one worried question about his brother Nagaraj, who bought a flat in Dubai while working there. If Nagaraj retires and returns to India, must he sell that Dubai flat? No, says Gowri. Under FEMA, a resident may continue to hold foreign property acquired while non-resident, or inherited from a non-resident.
+> 1 C: "DIRECT quote: 1 USD = Rs 85 (foreign currency fixed)"
 
-> 1 C: "Resident may retain foreign property acquired while non-resident or inherited from a non-resident"
+N030 · In an old book Keerthana finds it the other way round: one hundred rupees, two dollars and sixty cents. Here our own money stands still. That is an indirect quote.
 
-N031 · Now sort the transactions themselves into two baskets: capital account and current account. Why separate them? Because a country usually lets everyday trade and travel flow freely, while watching long-term ownership and debt much more closely.
+> 1 C: "INDIRECT quote: Rs 100 = USD 2.60 (home currency fixed)"
 
-> 1 C: "Why FEMA splits transactions into Capital Account vs Current Account"
+N031 · And the last pair is the most important one, because half of FEMA hangs on it. Philomina pays for a holiday in Singapore. Or she buys a flat in Singapore. What is the difference?
 
-N032 · Under Section two e, a capital account transaction is one that alters the assets or liabilities, including contingent liabilities, outside India of a person resident in India, or alters the assets or liabilities in India of a person resident outside India.
+> 1 C: "Holiday in Singapore · flat in Singapore"
 
-> 1 C: "s. 2(e) Capital account: alters assets or liabilities (incl. contingent) outside India of PRII, or in India of PROI"
+N032 · After the holiday nothing is left abroad except a photograph. After the flat something belongs to her there. So we ask: has somebody now more property, or more debt, on the other side of the border?
 
-N033 · Think of buying foreign shares, buying land overseas, or a foreign company making direct investment into an Indian factory. Every one of those changes a cross-border asset or liability, so it is a capital account transaction.
+> 1 C: "Test: do assets or liabilities across the border change?"
 
-> 1 C: "Capital account examples: foreign securities · overseas property · FDI into India"
+N033 · If yes, it is a capital account transaction. Buying land abroad, buying foreign shares, or a foreign company that builds a factory here. Even a guarantee counts, because it may become a debt.
 
-N034 · Under Section two j, a current account transaction is simply any transaction other than a capital account transaction. That covers payments for foreign trade, current business, services, short-term banking and credit facilities, and ordinary foreign travel.
+> 1 C: "CAPITAL account: foreign securities · property abroad · FDI into India · contingent liabilities too"
 
-> 1 C: "s. 2(j) Current account = any transaction other than capital account (trade, services, travel)"
+N034 · Everything else is a current account transaction: goods, services, a journey, school fees.
 
-N035 · Most current account payments are free unless restricted. Some need prior approval of the Central Government under Schedule two of the current account rules, while others are prohibited outright.
+> 1 C: "CURRENT account: everything else · trade, services, travel, education"
 
-> 1 C: "Current account rules: Schedule II requires prior Central Government approval"
+N035 · Why do we divide them? The daily life may flow almost freely. For owning things across the border there are stricter rules. And for a few current payments, too, you must first ask the government. They stand in Schedule Two.
 
-N036 · Try a quick check. Kavya buys shares of a German car company from her Indian account, while Shashidhar buys a hotel stay in Singapore for his trade fair. Which one is capital account and which one is current account?
+> 1 C: "Current: free unless restricted · Schedule II: Central Government approval needed"
 
-> 1 C: "Buying German shares vs paying for a Singapore hotel · which is capital, which is current?" · H: 5 s
+N036 · Two payments today. Arvind buys shares of a German car maker. Philomina pays for an operation of her sister in Muscat. Which of the two is a capital account transaction?
 
-N037 · Buying German shares creates an asset outside India, so it is a capital account transaction. Paying for a Singapore hotel is foreign travel and alters no lasting asset or liability, so it is a current account transaction.
+> 1 C: "Shares of a German company · operation in Muscat → capital account?" · H: 7 s
 
-> 1 C: "German shares = capital account (s. 2e) · Singapore hotel = current account (s. 2j)"
+N037 · The shares. The operation is a service, so it is current.
 
-## Who is allowed to deal in foreign exchange
+> 1 C: "Shares = capital · medical treatment = current"
 
-N038 · Just then Shashidhar's nephew Chaitanya walks in with a laptop printout. Uncle, he says, my GRE exam fee is due tomorrow. The money-changing shop near the railway station says it is an AD Category-Two and can send the fee for me. Is that legal, or must I use a full bank?
+## Who may touch it?
 
-> 1 C: "Chaitanya: can an AD Category-II send his GRE exam fee abroad?"
+N038 · Arvind has one more payment. His cousin must pay the fee for an American entrance test, today. There is a small shop at the station, says Arvind, with dollar signs on the window. Can they do it, or only you?
 
-N039 · Thimmaiah smiles. First know who is allowed to touch foreign exchange at all. Under Section two c of FEMA, an Authorised Person means an authorised dealer, a money changer, an off-shore banking unit, or any other person authorised by RBI under Section ten, sub-section one to deal in foreign exchange or foreign securities.
+> 1 C: "Exam fee abroad · money changer at the station"
 
-> 1 C: "s. 2(c) Authorised Person = AD, money changer, OBU, or any person authorised under s. 10(1)"
+N039 · Nobody may deal in foreign money just because he has a window. RBI must allow him, and then he is an authorised person. That can be a bank, or a money changer, or an off-shore unit.
 
-N040 · RBI does not give every Authorised Person the same licence. Full commercial banks like ours hold an Authorised Dealer Category-One licence and handle trade and capital flows.
+> 1 C: "Authorised person (s. 2(c), licensed under s. 10(1)): authorised dealer · money changer · off-shore banking unit"
 
-> 1 C: "AD Category-I = full commercial banks (trade + capital + current)"
+N040 · There are classes. A big bank like ours is an Authorised Dealer of Category One. We may do everything: exports, imports, investments.
 
-N041 · An Authorised Dealer Category-Two is a narrower licence given by RBI under Section ten, sub-section one to upgraded full-fledged money changers, select co-operative banks, and regional rural banks.
+> 1 C: "AD Category-I: full range, trade + capital"
 
-> 1 C: "AD Category-II (s. 10(1)): upgraded FFMCs, select co-op banks, RRBs"
+N041 · Below us stands Category Two. A money changer that has grown up, a cooperative bank, a Regional Rural Bank. It changes money, and it may also send some payments that have nothing to do with trade.
 
-N042 · An AD Category-Two can do all full-fledged money-changing work plus a list of specified non-trade current account transactions. That list includes overseas education and exam fees like GRE and TOEFL, medical treatment abroad, global conferences and training, film shooting abroad, and visa or immigration fees.
+> 1 C: "AD Category-II: upgraded money changers, select co-operative banks, RRBs · money changing + specified NON-TRADE current payments"
 
-> 1 C: "AD Cat-II allowed: FFMC work + non-trade current account (GRE/TOEFL, medical, conferences, film shooting, visa)"
+N042 · Which ones? Think of a person with a plan, and not of a merchant. Exam fees. A treatment abroad. A conference. Fees for a visa. Even the cost of making a film there.
 
-N043 · What can an AD Category-Two not do? It cannot handle full trade letters of credit or general capital account flows. So Chaitanya's GRE fee is completely fine there, while Shashidhar's granite export letter of credit must stay with an AD Category-One bank.
+> 1 C: "AD-II may remit: exam / education fees · medical treatment · conferences, training · visa, emigration · film shooting"
 
-> 1 C: "AD Cat-II NOT allowed: full trade LCs or general capital flows"
+N043 · So the cousin may go to the station. But a letter of credit for granite, or a flat in Berlin? For that they send him to us.
 
-## Travel money: coming into India
+> 1 C: "AD-II may NOT: trade LCs, general capital account → AD Category-I"
 
-N044 · Now Gowri turns to the two people arriving in India: brother Nagaraj from Dubai, and cousin Prabhakar from Kathmandu. Why do airports care how much cash you carry in? Because undeclared cash can hide illicit flows, so Customs checks big bundles at the gate.
+## Coming home with money
 
-> 1 C: "Bringing money into India: why Customs checks cash"
+N044 · Now back to the bag of Philomina. She could bring as much foreign money as she liked. India is happy about dollars. It only wants to know about big sums.
 
-N045 · A person coming into India may bring foreign exchange without limit, as long as it is declared when required. The paper you fill at the airport is the Currency Declaration Form, or CDF, and you hand it to the Customs authorities on arrival.
+> 1 C: "Bringing forex into India: no limit · declaration above a limit"
 
-> 1 C: "Currency Declaration Form (CDF) → submitted to Customs authorities on arrival"
+N045 · There are two lines, and crossing one of them is enough. The first is for everything together, notes and travellers' cheques: ten thousand US dollars.
 
-N046 · When is the CDF needed? There are two ceilings, and crossing either one triggers the form. If your total foreign exchange in notes and travellers' cheques exceeds ten thousand US dollars or its equivalent, you must file the CDF. Up to ten thousand dollars, no form is needed unless cash alone crosses the next limit.
+> 1 C: "Line 1: total (notes + travellers' cheques) above USD 10,000 → declare"
 
-> 1 C: "CDF trigger 1: aggregate foreign currency notes + TCs > USD 10,000 (no CDF if ≤ USD 10,000)"
+N046 · The second is for notes alone: five thousand. Why lower? A note has no name on it. Nobody can say where it slept last night.
 
-N047 · Second, even if the total is under ten thousand, if foreign currency notes alone exceed five thousand US dollars or its equivalent, you still must file the CDF. Cash alone is easier to hide, so the cash trigger is half the total trigger.
+> 1 C: "Line 2: notes alone above USD 5,000 → declare"
 
-> 1 C: "CDF trigger 2: foreign currency notes (cash) alone > USD 5,000"
+N047 · Philomina had nine thousand together, that is below ten. But six thousand were notes, and that is over five. So she filled in the Currency Declaration Form. And she gave it to the customs officer, not to a bank and not to RBI.
 
-N048 · Let us test Nagaraj's pouch from Dubai. He carries six thousand US dollars in cash notes and three thousand US dollars in travellers' cheques. His total is nine thousand dollars, which is below ten thousand. Must he file a CDF with Customs?
+> 1 C: "CDF → submitted to CUSTOMS on arrival"
 
-> 1 C: "Nagaraj: USD 6,000 cash + USD 3,000 TCs = USD 9,000 total · CDF needed?" · H: 5 s
+N048 · Two men come out of the same plane. One has four thousand in notes and seven thousand in cheques. The other has five thousand in notes and four thousand in cheques. Who must go to the customs desk?
 
-N049 · Yes, he must. Even though his total is nine thousand, his foreign currency notes alone are six thousand dollars, which crosses the five thousand dollar cash trigger.
+> 1 C: "A: 4,000 notes + 7,000 TCs · B: 5,000 notes + 4,000 TCs → who declares?" · H: 12 s
 
-> 1 C: "Yes: cash notes (USD 6,000) exceed USD 5,000"
+N049 · The first one, because together he has eleven thousand. The second stands exactly on the line of five, and he is not over it.
 
-N050 · Now what about bringing Indian rupee notes back into India? A resident returning from any country other than Nepal or Bhutan may bring Indian currency notes up to twenty-five thousand rupees. Old books say ten thousand or seven thousand five hundred; leave those figures behind.
+> 1 C: "A: total 11,000 > 10,000 · B: 5,000 not above 5,000; total 9,000"
 
-> 1 C: "Returning from outside Nepal/Bhutan: INR notes up to ₹25,000 (old: ₹10,000 / ₹7,500)"
+N050 · And our own rupees? Philomina has kept some for the taxi. Up to twenty-five thousand rupees in notes she may bring back. An old book says ten thousand.
 
-N051 · Now look at cousin Prabhakar coming back from Kathmandu in Nepal. This rule changed in December twenty twenty-five, so watch it closely. From Nepal or Bhutan, a traveller who is not a citizen of Pakistan or Bangladesh may bring Indian rupee notes up to the one hundred rupee denomination for any amount.
+> 1 C: "Indian notes brought back: up to Rs 25,000 (old: Rs 10,000)"
 
-> 1 C: "From Nepal or Bhutan (non-Pak/BD citizens): INR notes ≤ ₹100 for ANY amount"
+N051 · For our neighbours Nepal and Bhutan there is another rule, because people there use our notes in every shop. Lokesh has just come back from Kathmandu. Notes up to one hundred rupees he may bring without any limit.
 
-N052 · And what about higher notes, like five hundred rupee notes, from Nepal or Bhutan? Since December twenty twenty-five, notes above one hundred rupees are also allowed, up to a total limit of twenty-five thousand rupees. Old study notes say only hundred-rupee notes are permitted; that is now out of date.
+> 1 C: "From Nepal / Bhutan: notes up to Rs 100 → any amount"
 
-> 1 C: "CHANGED (Dec 2025): Nepal/Bhutan notes > ₹100 also allowed, up to ₹25,000 total"
+N052 · Bigger notes, like five hundred? For years they were forbidden there. Since December twenty twenty-five they are allowed, up to twenty-five thousand rupees altogether.
 
-## Travel money: going out, surrendering, and keeping spare notes
+> 1 C: "Notes above Rs 100 from Nepal / Bhutan: up to Rs 25,000 in all (new, Dec 2025; not for citizens of Pakistan / Bangladesh)"
 
-N053 · Last in Shashidhar's folder is his own trip to Singapore, plus a friend heading to Iraq for a power project. When a resident travels abroad, most of the money goes on a forex card or travellers' cheques, because loose cash is risky.
+## Going out with money
 
-> 1 C: "Travelling abroad: ceiling on buying foreign currency notes/coins"
+N053 · At last comes Zakir. He repairs power lines, and he goes to Iraq for four months. How many dollars can I have in my pocket, he asks.
 
-N054 · So for general destinations like Singapore, a resident traveller may buy foreign currency notes and coins up to three thousand US dollars per visit, or its equivalent. The rest of the travel allowance can be taken in cards or travellers' cheques.
+> 1 C: "Zakir · Iraq · dollars in cash?"
 
-> 1 C: "General destinations: foreign currency notes/coins up to USD 3,000 per visit"
+N054 · For most countries it is three thousand US dollars in notes for a journey. What you need above that, you take on a card. But in Iraq and in Libya a card is only a piece of plastic. So there you may take five thousand.
 
-N055 · For Iraq and Libya, where card networks are limited, RBI gives a higher cash ceiling. A resident traveller going to Iraq or Libya may buy foreign currency notes and coins up to five thousand US dollars per visit, or its equivalent.
+> 1 C: "Notes per visit: USD 3,000 · Iraq, Libya: USD 5,000 · rest by card / travellers' cheques"
 
-> 1 C: "Iraq & Libya: foreign currency notes/coins up to USD 5,000 per visit"
+N055 · And if I bring something back? Then sell it to a bank or a money changer within one hundred and eighty days. That is about half a year.
 
-N056 · Suppose Shashidhar comes back from Singapore with leftover dollars in his coat pocket. Can he tuck them into his cupboard forever? No, says Thimmaiah. Unused foreign exchange is meant to return to the banking system.
+> 1 C: "Unspent forex: surrender within 180 days"
 
-> 1 C: "Returning with unspent forex: surrender rule"
+N056 · All of it? You may keep two thousand dollars for the next journey, for as long as you like. And the coins you may keep, however many they are. Nobody wants to count them.
 
-N057 · A resident who receives, realises, or brings back unspent foreign exchange must surrender it to an Authorised Person within one hundred and eighty days from the date of return or receipt. Old books split this into ninety days for notes and one hundred and eighty days for travellers' cheques; today it is one hundred and eighty days for both.
+> 1 C: "May keep: up to USD 2,000 (notes + travellers' cheques) · coins without limit"
 
-> 1 C: "Surrender unspent/unused forex to an Authorised Person within 180 days (old: 90d notes / 180d TCs)"
+N057 · Zakir comes back in May with two thousand seven hundred dollars in notes and a tin full of Iraqi coins. He puts everything into his cupboard. What must he do before November, and with how much?
 
-N058 · Does Shashidhar have to surrender every single dollar? Not quite. A resident may retain foreign currency notes and travellers' cheques up to two thousand US dollars in aggregate beyond one hundred and eighty days, for future travel. And foreign coins may be kept without any ceiling at all.
+> 1 C: "Back with USD 2,700 notes + coins → surrender?" · H: 10 s
 
-> 1 C: "Retention beyond 180 days: notes + TCs up to USD 2,000 aggregate · foreign coins: NO ceiling"
+N058 · Seven hundred dollars must go to a bank. The rest and the tin may stay.
 
-N059 · Quick check on Shashidhar's return. He comes back from Singapore with two thousand six hundred US dollars in leftover notes and a handful of Singapore coins worth forty dollars. He plans to keep all of it in his locker for next year's fair. Can he?
+> 1 C: "2,700 − 2,000 = USD 700"
 
-> 1 C: "Leftover: USD 2,600 notes + USD 40 coins · may he keep all of it past 180 days?" · H: 6 s
+## Thirthahalli, Tunga Commercial Bank
 
-N060 · Not all of it. He may keep all the coins, because coins have no ceiling, and he may keep up to two thousand dollars in notes. The extra six hundred dollars in notes must be surrendered to an Authorised Person within one hundred and eighty days.
+N059 · It rains, and we are in Thirthahalli. At Tunga Commercial Bank, Rehana has the counter for foreign money, and four people are dripping in front of it.
 
-> 1 C: "Keep all coins + USD 2,000 notes · surrender USD 600 within 180 days"
+> 1 C: "Case: Tunga Commercial Bank, Thirthahalli · Rehana"
 
-## Dharwad, Malaprabha Commercial Bank
+N060 · Suman is flying to Doha on Monday, for a three-year job in a hotel. He was at home all last year. In your papers, he says, please write resident.
 
-N061 · Rules sound clean on paper until five real customers line up at once. Let us cross over to Malaprabha Commercial Bank in Dharwad. Five customers walk up to the forex desk. Answer before the desk officer does.
+> 1 C: "Q1. Suman: home all year, leaving for a 3-year job → resident after Monday?" · H: 7 s
 
-> 1 C: "Case: Malaprabha Commercial Bank, Dharwad · 5 questions"
+N061 · From Monday not any more. He leaves for a job, and that is stronger than all the days.
 
-N062 · First. Ramesh is an Indian citizen who stayed in Dharwad for one hundred and ninety days in the last financial year. Tomorrow he flies to Canada on a five-year job contract. Is he a Person Resident in India or a Person Resident Outside India once he leaves?
+> 1 C: "Person resident outside India"
 
-> 1 C: "1. Ramesh: Indian citizen, 190 days in India, leaving for 5-year job in Canada · PRII or PROI?" · H: 6 s
+N062 · Colin is from Canada. Two years ago he came to stay, and he grows vanilla here. He says, I am a foreigner, so FEMA does not speak to me.
 
-N063 · Person Resident Outside India. Even with one hundred and ninety days in India and an Indian passport, leaving for employment abroad makes him non-resident under Section two v.
+> 1 C: "Q2. Colin: Canadian, farming in India for 2 years" · H: 6 s
 
-> 1 C: "PROI: leaving for employment overrides > 182 days & citizenship"
+N063 · It does. He lives here for his business, so he is a resident.
 
-N064 · Second. Rekha asks the desk officer to send money for her daughter's global medical conference in London through an AD Category-Two money changer next door. The clerk says AD Category-Two can only exchange cash and cannot send conference fees. Is the clerk right?
+> 1 C: "Person resident in India"
 
-> 1 C: "2. Global conference fee abroad via AD Category-II · clerk says no · right?" · H: 6 s
+N064 · Ganapathi comes home from Dubai with four thousand eight hundred dollars in notes and six thousand in travellers' cheques. He did not fill in any form, because the notes are below five thousand.
 
-N065 · The clerk is wrong. An AD Category-Two is authorised by RBI under Section ten, sub-section one to handle specified non-trade current account payments, including global conferences, exam fees, medical treatment, film shooting, and visa fees.
+> 1 C: "Q3. 4,800 notes + 6,000 TCs · no CDF → right?" · H: 10 s
 
-> 1 C: "Wrong: AD Cat-II handles specified non-trade current account items (incl. conferences)"
+N065 · He was wrong. Together it is ten thousand eight hundred, and that is over ten.
 
-N066 · Third. Irfan lands at Bengaluru from Doha carrying four thousand five hundred US dollars in cash notes and six thousand five hundred US dollars in travellers' cheques. Neither piece is huge on its own, he says, so he walks past the Customs declaration counter. Did he break the rule?
+> 1 C: "Total USD 10,800 > 10,000"
 
-> 1 C: "3. Irfan: USD 4,500 cash + USD 6,500 TCs · skips CDF · broke the rule?" · H: 8 s
+N066 · And his wife wants four thousand dollars in notes for a journey to Libya. Rehana's young colleague says, three thousand is the limit.
 
-N067 · Yes, he broke the rule. His cash notes are under five thousand, but his aggregate foreign exchange is eleven thousand US dollars, which crosses the ten thousand dollar CDF ceiling. He had to file a CDF with Customs.
+> 1 C: "Q4. USD 4,000 in notes for Libya?" · H: 5 s
 
-> 1 C: "Yes: aggregate USD 11,000 > USD 10,000 → CDF required"
+N067 · She may have it. For Libya it is five thousand.
 
-N068 · Fourth. Savitha returns to Dharwad from a holiday in Bhutan carrying twenty thousand rupees in five-hundred-rupee notes and twelve thousand rupees in hundred-rupee notes. A friend tells her that five-hundred-rupee notes from Bhutan are completely banned. Is the friend right?
-
-> 1 C: "4. From Bhutan: ₹20,000 in ₹500 notes + ₹12,000 in ₹100 notes · allowed?" · H: 6 s
-
-N069 · The friend is using the old rule. Since December twenty twenty-five, notes up to one hundred rupees have no limit from Nepal or Bhutan, and notes above one hundred rupees are allowed up to twenty-five thousand rupees. Both bundles are within the rule.
-
-> 1 C: "Allowed (Dec 2025 rule): ≤ ₹100 unlimited + > ₹100 up to ₹25,000"
-
-N070 · Fifth. Ganesh is flying to Libya for an engineering contract and asks the bank for four thousand eight hundred US dollars in foreign currency notes. The clerk refuses, quoting the three thousand dollar limit. Who is right?
-
-> 1 C: "5. Ganesh flying to Libya · asks for USD 4,800 cash · allowed?" · H: 6 s
-
-N071 · Ganesh is right. The three thousand dollar cash limit is for general destinations. For Iraq and Libya, a resident traveller may buy up to five thousand US dollars in notes and coins per visit.
-
-> 1 C: "Allowed: Iraq & Libya ceiling is USD 5,000 per visit"
+> 1 C: "Libya: USD 5,000"
 
 ## Five questions, the way they come in the paper
 
-N072 · Five short exam questions now. One. Which ministry administers the Foreign Exchange Management Act of nineteen ninety-nine?
+N068 · Five short ones, as the paper asks them. One. Which ministry looks after FEMA? A: Home. B: Finance. C: Commerce.
 
-> 1 C: "1. Which ministry administers FEMA, 1999?" · H: 5 s
+> 1 C: "1. FEMA: which ministry?" · H: 5 s
 
-N073 · The Ministry of Finance, through the Department of Economic Affairs, with RBI as regulator and the Directorate of Enforcement for enforcement.
+N069 · B, Finance.
 
-> 1 C: "Ministry of Finance (Department of Economic Affairs)"
+> 1 C: "Ministry of Finance"
 
-N074 · Two. On a Mumbai dealing screen you see the rate written as one hundred rupees equals two US dollars sixty cents. Is this a direct quote or an indirect quote?
+N070 · Two. Which of these is an indirect quote? A: one dollar is thirty-nine rupees fifty-six. B: one hundred rupees are two dollars sixty.
 
-> 1 C: "2. ₹100 = USD 2.60 · direct quote or indirect quote?" · H: 5 s
+> 1 C: "2. Indirect quote?" · H: 7 s
 
-N075 · An indirect quote. The domestic currency, rupees, is held fixed and the foreign currency varies.
+N071 · B. Our own money stands still.
 
-> 1 C: "Indirect quote (domestic currency fixed)"
+> 1 C: "Rs 100 = USD 2.60"
 
-N076 · Three. Which of these is a current account transaction under FEMA: buying foreign securities, buying a flat overseas, foreign direct investment into India, or paying for foreign travel?
+N072 · Three. Which one is a current account transaction? A: buying foreign shares. B: a journey abroad. C: a foreign company invests here.
 
-> 1 C: "3. Current account: foreign securities · overseas flat · FDI · foreign travel?" · H: 5 s
+> 1 C: "3. Current account?" · H: 6 s
 
-N077 · Paying for foreign travel. The other three alter cross-border assets or liabilities, so they are capital account transactions.
+N073 · B, the journey.
 
-> 1 C: "Foreign travel = current account · others = capital account"
+> 1 C: "Foreign travel"
 
-N078 · Four. Name the four components of India's Foreign Exchange Reserves held by the Reserve Bank of India.
+N074 · Four. To whom do you hand the Currency Declaration Form? A: RBI. B: your bank. C: the customs.
 
-> 1 C: "4. Four components of India's Foreign Exchange Reserves?" · H: 8 s
+> 1 C: "4. CDF goes to?" · H: 5 s
 
-N079 · Foreign Currency Assets, Gold, Special Drawing Rights, and the Reserve Tranche Position with the International Monetary Fund.
+N075 · C, the customs.
 
-> 1 C: "FCA · Gold · SDRs · Reserve Tranche Position (IMF)"
+> 1 C: "Customs"
 
-N080 · Five. When arriving in India, what is the threshold for foreign currency notes alone above which you must submit a Currency Declaration Form, and to whom do you submit it?
+N076 · Five. What was the main purpose of the old FERA? A: to make trade easier. B: to save and control foreign exchange.
 
-> 1 C: "5. CDF threshold for cash notes alone + authority?" · H: 5 s
+> 1 C: "5. Purpose of FERA 1973?" · H: 5 s
 
-N081 · Exceeding five thousand US dollars in foreign currency notes alone, submitted to the Customs authorities on arrival.
+N077 · B. The easier one is FEMA.
 
-> 1 C: "> USD 5,000 in cash notes alone · submitted to Customs authorities"
+> 1 C: "Conserve and regulate"
 
 ## From memory
 
-N082 · Four quick figures from memory. First, on what date did FEMA come into force, and which Act did it repeal?
+N078 · Close your suitcase. Four things. One. How many days must somebody have been here last year, to be a resident?
 
-> 1 C: "1. FEMA effective date + repealed Act?" · H: 5 s
+> 1 C: "Memory 1: day test?" · H: 5 s
 
-N083 · One June two thousand, repealing FERA of nineteen seventy-three. Second, how many days in the preceding financial year make a person resident in India, and what overrides the day count?
+N079 · More than one hundred and eighty-two. Second. What are the four parts of India's foreign exchange reserves?
 
-> 1 C: "1 Jun 2000; FERA 1973 · 2. PRII day count + override?" · H: 5 s
+> 1 C: "> 182 · Memory 2: forex reserves, 4 parts?" · H: 12 s
 
-N084 · Strictly more than one hundred and eighty-two days, overridden by intention to stay abroad for employment, business, or vocation. Third, what are the two cash ceilings for resident travellers going abroad?
+N080 · Foreign currency, gold, special drawing rights, and the reserve tranche at the Monetary Fund. Third. Which small dealers may send an exam fee abroad, but not a payment for trade?
 
-> 1 C: "> 182 days; intention overrides · 3. Outbound cash ceilings?" · H: 5 s
+> 1 C: "FCA · gold · SDR · RTP · Memory 3: non-trade payments only?" · H: 6 s
 
-N085 · Three thousand US dollars for general destinations, and five thousand US dollars for Iraq and Libya. Fourth, within how many days must unspent foreign exchange be surrendered, and how much may a resident retain?
+N081 · The Authorised Dealers of Category Two. And the last. How many dollars may you keep in your cupboard for ever?
 
-> 1 C: "USD 3,000 general; USD 5,000 Iraq/Libya · 4. Surrender window + retention?" · H: 6 s
+> 1 C: "AD Category-II · Memory 4: may retain?" · H: 5 s
 
-N086 · Surrender within one hundred and eighty days, retaining up to two thousand US dollars in notes and travellers' cheques together, plus foreign coins with no ceiling.
+N082 · Two thousand.
 
-> 1 C: "180 days · retain ≤ USD 2,000 (notes + TCs) + unlimited coins"
+> 1 C: "USD 2,000"
 
-N087 · So now you know why FEMA replaced FERA, how Section two separates currency, residency, and capital from current flows, what an AD Category-Two can handle, and every rupee and dollar ceiling at the airport gate.
+N083 · You can tell it as one journey. Who goes for a job is a foreigner for FEMA from that day, whatever his passport says. A trip is current, a flat is capital. Who comes home shows the customs what is over ten thousand, or over five thousand in notes. And who goes out takes three thousand in his pocket, or five to Iraq and Libya.
 
-> 1 M: centre "FEMA & Travel Money" · "FEMA 1999: Act 42 (29 Dec 1999 / 1 Jun 2000); civil law; MoF/RBI/ED; s.49 repealed FERA 1973; s.1(2)-(3) whole of India + overseas PRII offices" · "Definitions (s.2): s.2(h) currency; s.2(m)-(n) foreign currency vs forex; s.2(e) capital vs s.2(j) current; s.2(v)-(w) PRII (>182d + intention) vs PROI; direct/indirect quote; 4 Forex Reserve parts" · "Authorised Persons: s.2(c) & s.10(1); AD Cat-II = FFMC + non-trade current (GRE/medical/conference/film/visa)" · "Travel Money: CDF to Customs (>USD 10k total / >USD 5k cash); INR ₹25,000 (Nepal/Bhutan Dec 2025: ≤₹100 unlimited + >₹100 up to ₹25,000); outbound cash USD 3k (Iraq/Libya USD 5k); surrender 180d; retain USD 2k + unlimited coins"
+> 1 M: centre "A11: FEMA and travel money" · "FERA 1973 (control, criminal) → FEMA 1999, in force 1 Jun 2000 (manage, civil) · Finance Ministry, RBI, ED · India + offices abroad" · "Resident: > 182 days last FY · job abroad = non-resident · passport does not matter" · "Currency incl. credit card · direct: 1 USD = Rs · indirect: Rs 100 = USD · reserves: FCA, gold, SDR, RTP" · "Capital: assets / debts across the border · current: the rest · AD-I all, AD-II non-trade" · "In: declare > 10,000 total or > 5,000 notes, to Customs · Rs 25,000; Nepal / Bhutan ≤ Rs 100 notes free · Out: 3,000, Iraq / Libya 5,000 · surrender 180 days, keep 2,000 + coins"
 
-N088 · One small check before the next class. When an Indian family sends money abroad for university tuition, or when a worker in Dubai sends salary home to Hosapete, how much can go out in a year, and which rupee or dollar account holds the money? Look up your branch's foreign remittance slip before we meet again.
+N084 · Two questions fly with Arvind. He wants to send money home every month: how can his mother get it, if she has no computer and no patience? And his mother wants to send money to him for his first room. How much may she send abroad in one year?
 
-> 1 C: "Homework: branch remittance slip · how much can go out per year, and which NRI accounts hold it?"
+> 1 C: "Homework: money home from Germany · money out to a son abroad: yearly limit?"
 
-N089 · Back at Kadamba Bank, Shashidhar closes his travel folder and pulls out one more sheet: Kavya wants to open an account before she leaves for Germany, and Shashidhar wants to wire her first semester's living expenses. Next time, we walk through the Liberalised Remittance Scheme, inward remittances, and NRI accounts.
+N085 · Philomina closes the big suitcase. On the desk stays a small box of dates from Muscat. That, says Thimmaiah, need not be declared to anybody.
 
-> 1 C: "Next: LRS, remittances & NRI accounts (A11b)"
+> 1 C: "Next: money in and money out"

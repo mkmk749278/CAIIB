@@ -26,7 +26,7 @@ N003 · Keerthana reaches for the partnership form. Gowri holds her wrist. None 
 
 ## Companies: Birth, Kinds, and Who Owns Them
 
-N004 · Srinivas is quick. He lays a stamped paper from the Registrar of Companies on the glass. Born last month, he says. Thimmaiah nods. That is the Certificate of Incorporation. It is the final proof that the company exists.
+N004 · Srinivas is quick. He lays a stamped paper from the Registrar of Companies on the glass. Born last month, he says. Thimmaiah nods. That is the Certificate of Incorporation. It is the final, conclusive proof that the company exists.
 
 > 1 C: "Certificate of Incorporation = conclusive proof of a company's legal existence"
 
@@ -266,7 +266,7 @@ N051 · The trust deed. It must clearly allow a mortgage, and the loan must be f
 
 > 1 C: "Mortgage ONLY if Trust Deed allows · All trustees die → court appoints new trustees"
 
-N052 · And the fifth is Padma, from a dairy society. She has brought her PAN. Which three papers of the society does Deepa still need?
+N052 · And the fifth is Padma, from a dairy society. She has brought the society's PAN. Which three papers of the society does Deepa still need?
 
 > 1 C: "5. Dairy cooperative society · 3 core society documents?" · H: 8 s
 

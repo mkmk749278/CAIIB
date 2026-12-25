@@ -148,7 +148,7 @@ N033 · Third, we must not have promised him anything else.
 
 > 1 C: "Condition 3: no agreement to the contrary"
 
-N034 · Now a careful one. Pampa is guarantor for her neighbour. The neighbour pays on time, every month. Can the bank take the money of Pampa, just to be safe?
+N034 · Now a careful one. Rukmini is guarantor for her neighbour. The neighbour pays on time, every month. Can the bank take the money of Rukmini, just to be safe?
 
 > 1 C: "Guarantor's deposit · loan is regular → set-off?" · H: 6 s
 

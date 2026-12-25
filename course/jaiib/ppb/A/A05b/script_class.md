@@ -221,11 +221,11 @@ N041b · She pays the ten thousand. That is an everyday thing. The loan needs Ba
 
 ## Five questions, the way they come in the paper
 
-N042 · Now five short ones, as the paper asks them. One. Two people open a joint account and leave the box empty: who must sign? And if the form says either A or B or survivor, what is that clause called?
+N042 · Now five short ones, as the paper asks them. One. Two people open a joint account and leave the box empty: who must sign? And on another form stands, either A or B or survivor. May B draw money while A is alive?
 
-> 1 C: "1. Blank mode of operation vs 'Either A or B or Survivor'?" · H: 9 s
+> 1 C: "1. Box left blank: who signs? · 'Either A or B or Survivor': may B act alone?" · H: 10 s
 
-N043 · Empty means that all must sign. And the clause is Either or Survivor.
+N043 · Empty means that all must sign. And yes, B may. That form is an Either or Survivor clause.
 
 > 1 C: "Blank = Jointly by all · 'Either A or B or Survivor' = Either or Survivor (E or S)"
 
@@ -289,7 +289,7 @@ N061 · How would you tell it at home? On a joint account, write down who may si
 
 > 1 M: centre "Joint Accounts" · "Opening: KYC all holders, relationship, purpose, explicit mode; blank = Jointly; 1 forged sig = cheque VOID" · "4 Survivorship Clauses: E/S (2), A/S (3+, survivors continue), F/S (only Former live; mandatory for NRE+resident relative), L/S (only Latter live); no survivorship + 1 death (incl. Any two jointly) = stop & pay survivor + legal heirs" · "Premature & Changes: while all live, closure / premature TD / loan against TD / add-delete-split need ALL signatures (+ duration & total unchanged); after 1 death, survivor premature TD needs prior specific joint mandate" · "Nominee: right arises ONLY after ALL depositors die; survivor beats nominee; nominee is trustee for legal heirs, NOT legal owner"
 
-N062 · Narayan and Kamala sign their letter, and Kamala takes a copy for her sister. At the door they let four parties in. Three men from a dal mill, who never registered their firm. And a young woman whose father has died, and who wants to sign for the whole family.
+N062 · Narayan and Kamala sign their letter, and Kamala takes a copy for her sister. At the door they let four people in. Three men from a dal mill, who never registered their firm. And a young woman whose father has died, and who wants to sign for the whole family.
 
 > 1 C: "Homework: Unregistered partnership illegal? · 22-year-old daughter as HUF Karta?"
 
