@@ -153,6 +153,15 @@ def decide(jobs, st, now):
             if now - max(h['given'], G[g].get('free_at', 0)) > (M['tell_stage'] if j['stage'] else M['tell_work'] if started(k) else M['tell_start']) * 60:
                 h['told'] = now; G[g]['told'] = True; acts.append(('tell', k, g))
     ready = lambda g: G[g].get('signed_in') and G[g].get('rest', 0) <= now
+    # 26 Dec 2026: Gemini 2 (Drive refused every save) and Gemini 4 (nothing woke it) saved nothing for 10 hours and still held six jobs each, 70 minutes
+    # at a time. One that has not answered for `cold` hours holds one job only, as a test, and no stage video; its next answer makes it warm again.
+    cold = lambda g: bool(G[g].get('free_at')) and now - G[g]['free_at'] > CFG.get('cold_hours', 4) * 3600
+    cap = lambda g: 1 if cold(g) else CFG.get('hold', 2)
+    for g in G:
+        if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
+            mine = sorted((k for k in on(g) if not started(k) and not jobs[k]['slug'].startswith('POOL_HELLO_G')), key=lambda k: (jobs[k]['stage'], held[k]['given'], k))
+            for i, k in enumerate(mine):
+                if i or jobs[k]['stage']: held.pop(k)
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
@@ -180,7 +189,7 @@ def decide(jobs, st, now):
         turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
         old = heard_by(k, jobs, st); new_ears = [g for g in G if G[g].get('signed_in') and g not in old]
         if not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if ready(g) and len(on(g)) < CFG.get('hold', 2) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
+        can = [g for g in G if ready(g) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
@@ -219,10 +228,10 @@ Only these jobs are yours. Do them from the top, one at a time.
 2. Do exactly what the request says and save the answer where it says. Each job belongs to one project: use only that
    project's rules and files, and never name or use another project in it.
 3. After saving, open this file again (fresh). If a job is no longer listed here, it was given to another Gemini: leave it.
-4. A job listed here is open, also if you paused it or could not save it earlier: the CAIIB folder is private since
-   23 Dec 07:01 AM IST, so that block is gone. Try it again now. If a save is refused, wait a minute and try once more.
+4. A job listed here is open, also if you could not save it earlier. If Drive or a safety check refuses a save, do not try to get round it: stop saving,
+   write the full answer in the chat and say in one line what was refused. The owner decides what to allow.
 5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here. In the chat write one
-   line per job: its name, saved or not saved. Only if Drive refused the save twice, write the full answer in the chat.
+   line per job: its name, saved or not saved.
 6. Save as few files as you can, for each save may wait for the owner's tap on "Allow": no other file than the ones named above. The wake-up file in `Studio-Queue/pending/`
    that some requests ask for is now written by the dispatcher itself within two minutes of your answer: do not save it.
 
