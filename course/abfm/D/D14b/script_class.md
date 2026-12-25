@@ -24,10 +24,10 @@ N003 · So today we go through the box. What's each tool for? And at the end you
 
 ## Three kinds of pupils
 
-N004 · A machine can learn in three ways. Think of three pupils. The first gets exercises with the solutions. Four thousand pictures, and under each one it says dry or wet.
+N004 · A machine can learn in three ways. Think of three pupils. The first gets exercises with the solutions. That's supervised learning. Four thousand pictures, and under each one it says dry or wet.
 > 2 C: "1 SUPERVISED learning: examples WITH the answer ( labels )"
 
-N005 · The second gets a heap without any solutions. Nobody tells him anything. He only sorts together what looks alike.
+N005 · The second gets a heap without any solutions. That's unsupervised learning. Nobody tells him anything. He only sorts together what looks alike.
 > 2 C: "2 UNSUPERVISED learning: no labels → finds groups, odd ones"
 
 N006 · The third gets neither. He tries something. If it's good, there's a sweet, if it's bad, there isn't. How does a dog learn to sit?
@@ -78,11 +78,11 @@ N019 · A third way is borrowed from nature. You take a hundred timetables, keep
 
 ## Reading and rules
 
-N020 · Then there's a tool for language. A letter from a farmer comes in. The machine cuts it up into words. It marks, this is a noun, that's a verb. It finds names and places. And at the end it notices, he's angry. The whole field?
-> 4 C: "cuts into words · marks nouns, verbs · finds names · feels the mood = ?" · H: 5 s
+N020 · Then there's a tool for language, natural language processing, N-L-P. A letter from a farmer comes in. The machine cuts it up into words. It marks, this is a noun, that's a verb. It finds names and places. And at the end it notices something about the farmer. What?
+> 4 C: "NATURAL LANGUAGE PROCESSING ( NLP ): cuts into words · marks nouns, verbs · finds names · and at the end ?" · H: 5 s
 
-N021 · Natural language processing, N-L-P.
-> 4 C: "NATURAL LANGUAGE PROCESSING ( NLP )"
+N021 · That he's angry.
+> 4 C: "the MOOD"
 
 N022 · Marking the parts of speech was asked by itself, POS tagging. And finding the mood is called sentiment analysis. A bank lets it run over its complaints. What does it want to find?
 > 4 C: "POS TAGGING = noun, verb, adjective · SENTIMENT ANALYSIS on complaints → finds ?" · H: 5 s
@@ -153,13 +153,13 @@ N041 · No, for the whole chain, from the data to sending it out.
 N042 · The second name. Imagine that every step of the chain sits in its own steel box, like on a ship. In the box is everything it needs. You can put it on any ship, it always works the same. Such a box is called a container.
 > 6 C: "CONTAINER ( DOCKER ): a step packed with all it needs · runs the same everywhere"
 
-N043 · And Kubeflow puts these boxes into the right order. What do you gain by boxes? You can carry them elsewhere. You get the same result every time. And if you need more, you put more boxes there.
+N043 · And Kubeflow puts these boxes into the right order. What do you gain by boxes? You can carry them elsewhere, so they're portable. You get the same result every time, so they're reproducible. And if you need more, you put more boxes there, so they're scalable.
 > 6 C: "KUBEFLOW PIPELINES: containers on KUBERNETES → PORTABLE · REPRODUCIBLE · SCALABLE"
 
-N044 · Same result every time. Which of the three words was that?
-> 6 C: "same result every time = ?" · H: 4 s
+N044 · A year later the auditor runs the same step again. Which of the three words does he need?
+> 6 C: "auditor runs it again a year later → which word?" · H: 5 s
 
-N045 · Reproducible.
+N045 · Reproducible. He must get the same result.
 > 6 C: "REPRODUCIBLE"
 
 N046 · And you still know the shelf, AI Hub. Two advantages of it were asked four times. On the shelf lies good material that Google built itself, open for everybody. And there's a locked drawer in it. For whom?

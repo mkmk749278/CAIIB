@@ -36,7 +36,7 @@ N006 · So how long may it be? Ten to fifteen slides, in ten to twenty minutes. 
 N007 · The size of the letters. So that an old man in the last row can read them too.
 > 2 C: "10 SLIDES · 20 MINUTES · 30-POINT letters"
 
-N008 · And there are two relatives. A very short one, for thirty seconds in a lift. And a very thick one, a locked room with every paper that the firm has. Where does the wiring plan belong, then? In the lift, on the slides, or in that room?
+N008 · And there are two relatives. A very short one, for thirty seconds in a lift, called an elevator pitch. And a very thick one, a locked room with every paper that the firm has. Where does the wiring plan belong, then? In the lift, on the slides, or in that room?
 > 2 C: "ELEVATOR PITCH 30 to 60 s · PITCH DECK · DATA ROOM: all papers → wiring plan?" · H: 5 s
 
 N009 · In the locked room. The data room.
@@ -54,13 +54,13 @@ N011 · There's your first slide. The second one's the dryer, in one picture, an
 N012 · And the third says how large the whole thing can get. Kabir has written, India has fourteen crore farmers. If only one in a hundred buys a dryer. Mr. Ponnappa has closed his eyes again.
 > 3 C: "3 MARKET SIZE · 'only 1% of 14 crore farmers' ✗"
 
-N013 · Never do that. Count from below, from your own street. How many farmers in this country grow so many onions that a dryer pays? Let's say two lakh. That's the whole field. It has a name of three letters, T-A-M.
+N013 · Never do that. Count from below, from your own street. How many farmers in this country grow so many onions that a dryer pays? Let's say two lakh. That's the whole field. That's the total addressable market, T-A-M.
 > 3 C: "TAM = TOTAL ADDRESSABLE MARKET: 2,00,000 farmers"
 
-N014 · How many of them can we reach at all, with our van and our mechanic? In Tamil Nadu and Karnataka, forty thousand. That's S-A-M.
+N014 · How many of them can we reach at all, with our van and our mechanic? In Tamil Nadu and Karnataka, forty thousand. That's the serviceable available market, S-A-M.
 > 3 C: "SAM = SERVICEABLE AVAILABLE MARKET: 40,000 in reach"
 
-N015 · And how many will really buy in three years, if we're honest?
+N015 · And how many will really buy in three years, if we're honest? That's what we can obtain, the serviceable obtainable market.
 > 3 C: "SOM = SERVICEABLE OBTAINABLE MARKET: honestly, in 3 years ?"
 
 N016 · Fifteen hundred, says Kabir. This is the S-O-M. At one lakh rupees for a dryer. How much money is that?
@@ -69,7 +69,7 @@ N016 · Fifteen hundred, says Kabir. This is the S-O-M. At one lakh rupees for a
 N017 · Fifteen crore. And on this number an investor builds, not on the fourteen crore farmers.
 > 3 B: "SOM = ₹15 crore"
 
-N018 · So put the three in a row, the largest first. What's the O in the last one?
+N018 · So put the three in a row, the largest first. T-A-M, S-A-M, S-O-M. What's the O in the last one?
 > 3 C: "TAM > SAM > SOM · O = ?" · H: 5 s
 
 N019 · Obtainable. What you can really get.
