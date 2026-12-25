@@ -93,7 +93,7 @@ N023 · A power company borrows. Its coal plant has to close in ten years. Does 
 N024 · It has four pillars. Governance, who's in charge of it at the top? Strategy, how does it change your plans? Risk management, what can happen? And metrics and targets, how do you measure it?
 > 4 C: "4 PILLARS: GOVERNANCE · STRATEGY · RISK MANAGEMENT · METRICS and TARGETS"
 
-N025 · The group doesn't exist any more. Its job was done in twenty twenty-three, and the people who write the accounting rules took it over. Two standards came out of it. S-one for everything that's sustainable, S-two only for?
+N025 · In twenty twenty-three its job was done, and the I-S-S-B took over, the International Sustainability Standards Board. It wrote two standards. S-one for sustainability in general, and S-two only for?
 > 4 C: "since 2023: ISSB, IFRS S1 = sustainability in general · IFRS S2 = ?" · H: 4 s
 
 N026 · The climate. The four pillars live on in there.
@@ -108,14 +108,14 @@ N028 · Metrics and targets.
 
 ## The central banks' club
 
-N029 · And R-B-I? It sits in a club too. In it are central banks and supervisors who ask, can the climate make our banks fall? The club's called N-G-F-S.
+N029 · And R-B-I? It sits in a club too. In it are central banks and supervisors who ask, can the climate make our banks fall? The club's called N-G-F-S, the Network for Greening the Financial System.
 > 5 C: "NGFS: NETWORK FOR GREENING THE FINANCIAL SYSTEM · central banks and supervisors · founded December 2017"
 
-N030 · R-B-I joined in April twenty twenty-one. This club writes three stories about the future. The first is orderly, everybody begins now, slowly and step by step. The second is disorderly, everybody sleeps, and then it has to go very fast. And in the third?
-> 5 C: "RBI joined 23 APRIL 2021 · 3 SCENARIOS: 1 ORDERLY · 2 DISORDERLY, late and sudden · 3 = ?" · H: 5 s
+N030 · R-B-I joined in April twenty twenty-one. This club writes three stories about the future. The first is orderly, everybody begins now, slowly and step by step. The second is disorderly, everybody sleeps, and then it has to go very fast. The third is called hot house world. What do you think, what happens in that one?
+> 5 C: "RBI joined 23 APRIL 2021 · 3 SCENARIOS: 1 ORDERLY · 2 DISORDERLY, late and sudden · 3 HOT HOUSE WORLD = ?" · H: 5 s
 
-N031 · Nobody does anything. Hot house world.
-> 5 C: "3 HOT HOUSE WORLD"
+N031 · Nobody does anything, and it gets hotter and hotter.
+> 5 C: "3 HOT HOUSE WORLD: no action"
 
 N032 · A country does nothing for fifteen years, and then forbids coal within twelve months. Which story?
 > 5 C: "nothing for 15 years, then a sudden ban = ?" · H: 5 s
@@ -138,11 +138,11 @@ N036 · And then there's the smoke of everybody whom you deal with. For a bank, 
 N037 · The third, by a long way. For this smoke, which you've paid for as it were, there's a way of counting, called P-C-A-F.
 > 6 C: "SCOPE 3 = FINANCED EMISSIONS · counted by PCAF"
 
-N038 · Now Thulir as a firm. Its own lorry burns diesel. It buys current. And a farmer who buys its dryers cooks with coal. Which scope is each of them for Thulir?
-> 6 C: "own lorry = ? · bought current = ? · customer's coal = ?" · H: 7 s
+N038 · Now Thulir as a firm. A farmer who buys its dryer burns coal in it. The firm's own lorry burns diesel. And it buys electricity. Which scope is each of them for Thulir?
+> 6 C: "customer's coal = ? · own lorry = ? · bought electricity = ?" · H: 7 s
 
-N039 · One, two, three.
-> 6 C: "1 · 2 · 3"
+N039 · The farmer's coal is three, the lorry is one, the electricity is two.
+> 6 C: "3 · 1 · 2"
 
 N040 · For large projects, a dam or a mine, many banks have promised each other to check first what it does to people and nature. That promise is called the Equator Principles.
 > 6 C: "EQUATOR PRINCIPLES: banks check people and nature before financing large PROJECTS"
@@ -159,7 +159,7 @@ N042 · A dam gives clean power. For that a rare fish dies out. Green by this li
 N043 · No. It harms another aim.
 > 7 C: "✗ significant harm"
 
-N044 · And the United Nations have seventeen goals for a better world. Thirteen's the climate. Fourteen's life under water. And fifteen? Forests, soil, deserts, animals.
+N044 · And the United Nations have seventeen goals for a better world, the S-D-Gs, the Sustainable Development Goals. Thirteen's the climate. Fourteen's life under water. And fifteen? Forests, soil, deserts, animals.
 > 7 C: "UN GOALS: 13 CLIMATE · 14 life BELOW WATER · 15 = ?" · H: 5 s
 
 N045 · Life on land. That was asked with exactly this number.

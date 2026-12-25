@@ -18,7 +18,7 @@ N001 · Vikas is seventeen. In three weeks he's found eleven new shops that take
 N002 · His father, the cousin Basappa, is glowing with pride.
 > 1 S: a boy with an order book, three grown-ups at a shop table
 
-N003 · And Priyanka asks only one thing. If the firm goes under next year, does Vikas lose his moped, or his whole future? That's what it's about today. How you come in while you're still a child. And how you get out again.
+N003 · And at the bank Priyanka asks only one thing. If the firm goes under next year, does Vikas lose his moped, or his whole future? That's what it's about today. How you come in while you're still a child. And how you get out again.
 > 1 C: "a MINOR comes IN: rights? risk? · at 18? · a partner goes OUT: retire · expelled · insolvent · dead"
 
 
@@ -87,13 +87,13 @@ N023 · Not enough. By public notice.
 N024 · Now the best question of all. He forgets it. Six months pass, and he says nothing. What is he now?
 > 3 C: "says NOTHING for 6 months → ?" · H: 4 s
 
-N025 · Then he's a partner. By himself.
+N025 · Then he's a partner, automatically, by law.
 > 3 C: "he BECOMES a partner"
 
 N026 · And he says afterwards, but I never knew that I was in it. Who has to prove that?
 > 3 C: ""I never KNEW I was admitted" → who must prove it?" · H: 4 s
 
-N027 · Whoever says it. So he.
+N027 · The one who says it. So he has to prove it himself.
 > 3 C: "the one who SAYS it"
 
 
@@ -126,10 +126,10 @@ N035 · Until which day exactly? His birthday, or the notice?
 N036 · The notice.
 > 4 C: "PUBLIC NOTICE"
 
-N037 · And if afterwards he sits in the shop and lets people call him partner? You know that one.
+N037 · And if afterwards he sits in the shop and lets people call him partner? What's that called, and does he pay?
 > 4 C: "says OUT, but lets himself be called partner → ?" · H: 4 s
 
-N038 · Holding out. He pays.
+N038 · It's called holding out. And yes, he pays.
 > 4 C: "HOLDING OUT ( 28 )"
 
 
@@ -171,7 +171,7 @@ N049 · Not needed.
 N050 · And what do you do at the bank, on the day you hear that Basappa's going? The cash credit runs on, money comes in, and money goes out. Do you let the account run on?
 > 5 C: "bank hears a partner RETIRES → cash credit account = ?" · H: 5 s
 
-N051 · You stop it. Rule it off, and open a new one. Otherwise every deposit wipes out his old debt.
+N051 · You stop it. Rule it off, and open a new one for the new firm. Otherwise every deposit first wipes out his old debt. That's the rule from Clayton's case.
 > 5 C: "RULE OFF the account · new account for the new firm"
 
 
