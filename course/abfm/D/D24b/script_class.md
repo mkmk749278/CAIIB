@@ -246,7 +246,7 @@ N071 · Yes.
 N072 · Yazhini draws herself a plate on Mr. Whitcombe's picture. Tell her who the seven are, what opens the box, and how you work out the value of a share.
 > 7 C: "7 CHAIRS? · BOX opens for? · VALUE = ? ÷ ?" · H: 22 s
 
-N073 · Sponsor, investors and bank. Then the firm, the fresh money, the keeper and the watchman. It opens for a merger, for people who leave, at the end, and for tax. And it's the money and the interest, divided by the public shares.
+N073 · Sponsor, investors and bank. Then the firm and the fresh money. And the keeper and the watchman. It opens for a merger, for people who leave, and at the end. And for tax. The value is the money and the interest, divided by the public shares.
 > 7 M: "CHAIRS: SPONSOR · PUBLIC INVESTORS · BANK · TARGET · PIPE ( no redemption ) · TRUSTEE · REGULATOR | BOX: 100% of the IPO, independent keeper, safe short papers, never shares · interest = public holders' | OPENS: merger, redemption, liquidation, tax | GIFT CITY: ≥ 50% of the fee waits · interest only by special resolution without sponsors · one bad sponsor = no listing | VALUE per share = ( trust + interest − tax ) ÷ PUBLIC shares"
 
 N074 · Work it out: eight hundred crore in the box, eight crore public shares, thirty-two crore of interest. What's one worth?

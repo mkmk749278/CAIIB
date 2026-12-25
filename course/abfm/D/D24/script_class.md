@@ -231,7 +231,7 @@ N064 · The interest.
 N065 · The five won't come off Swathi's hand. Before you go: tell me the life of a SPAC in five stations, how much time it has, and what happens on the last day.
 > 9 C: "5 STATIONS? · TIME: US? GIFT? · LAST DAY?" · H: 20 s
 
-N066 · Founded, listed, searching, voting, joined. A year and a half to two years, in GIFT City three at most. And otherwise everybody gets his money back, with interest, and the sponsor nothing.
+N066 · It's founded, it's listed, it searches. Then they vote, and it joins. A year and a half to two years, in GIFT City three at most. And otherwise everybody gets his money back, with interest, and the sponsor nothing.
 > 9 M: "BIRTH ( 0 to 2 ): certificate of incorporation, founder shares · GIFT: 10 million or 2.5%, lower | IPO ( 2 to 4 ): all money locked · GIFT ≥ 50 million, ≥ 100,000 each, 1 to 10 days | SEARCH ( 4 to 18 ): checks, letter of intent, PIPE, merger agreement | VOTE ( 18 to 24 ): papers 20 days, redemption, DE-SPAC · lock-in 1 year | TIME: US 18 to 24, GIFT ≤ 36, not 1 year | FAILS: money + interest back · sponsor, warrants, deferred fee zero"
 
 N067 · When did you last buy something because the seller was in a hurry? Who'd have had more time?
