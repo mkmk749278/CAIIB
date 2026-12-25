@@ -45,7 +45,7 @@ N009 · And because the dead ones die early and the large ones grow late, a fund
 N010 · Like a J. The J-curve.
 > 2 C: "J-CURVE"
 
-N011 · What does she look at, then? At five things that all begin with a T. The team. The size of the market, the tam. Traction, that means, does anybody buy? The technology. And the terms. In a very young firm one of them counts most. Which?
+N011 · What does she look at, then? At five things that all begin with a T. The team. The size of the whole market, called T-A-M, total addressable market. Traction, that means, does anybody buy? The technology. And the terms. In a very young firm one of them counts most. Which?
 > 2 C: "5 Ts: TEAM · TAM · TRACTION · TECHNOLOGY · TERMS → very early, most weight on ?" · H: 6 s
 
 N012 · The team. In the first year there's hardly anything else to look at.
@@ -57,7 +57,7 @@ N013 · Some years ago growing was enough. Today she also wants to see when you'
 N014 · Not any more.
 > 2 C: "✗ path to PROFIT, clean GOVERNANCE"
 
-N015 · She has a quick test for it. How many rupees did you burn for each rupee of new yearly sales? Four crore burned, two crore of new sales. This is called the burn multiple.
+N015 · She has a quick test for it, called the burn multiple. How many rupees did you burn for each rupee of new yearly sales? Four crore burned, two crore of new sales. What's the burn multiple here?
 > 2 C: "BURN MULTIPLE = net burn ÷ new yearly revenue = 4 ÷ 2 = ?" · H: 5 s
 
 N016 · Two. The smaller the better.
@@ -99,13 +99,13 @@ N025 · Seventy, and not eighty. One word, before. Mr. Ponnappa nods at Kabir. H
 N026 · Page four is about something that nobody likes to think of on the first day. Suppose the firm's sold, but cheaply, for twelve crore. Who gets how much?
 > 4 S: a page with one paragraph underlined twice
 
-N027 · Charulata wants her ten crore back first. That's the liquidation preference, once her money. What's left for the others, then?
+N027 · Charulata wants her ten crore back first. That's the liquidation preference, one times her money. What's left for the others, then?
 > 4 C: "LIQUIDATION PREFERENCE 1 × : sold at ₹12 crore · investor 10 · founders ?" · H: 5 s
 
 N028 · Two crore. And now two kinds, and a lot of money lies between them. In the first, she has to choose. Either her ten back, or her fifth of everything. Sold for a hundred crore. What does she take?
 > 4 C: "NON-PARTICIPATING: 10 crore OR 20% · sold at ₹100 crore → ?" · H: 7 s
 
-N029 · Her fifth, twenty crore. That's the usual kind. In the second kind, she takes the ten first, and then she sits down at the table again, and takes a fifth of the rest too. At twelve crore, how much is that?
+N029 · Her fifth, twenty crore. That's the usual kind. In the second kind, called participating, she takes the ten first, and then she sits down at the table again, and takes a fifth of the rest too. At twelve crore, how much is that?
 > 4 C: "20 · PARTICIPATING: 10 + 20% of the rest ( 12 − 10 ) = ?" · H: 9 s
 
 N030 · Ten crore forty lakh. Which of the two would you prefer as Yazhini?
@@ -114,8 +114,8 @@ N030 · Ten crore forty lakh. Which of the two would you prefer as Yazhini?
 N031 · The one where she must choose. Non-participating.
 > 4 C: "NON-PARTICIPATING"
 
-N032 · And page five. If the next investor pays only two hundred for a share, Charulata wants something for having paid four hundred. She gets some more shares. That's anti-dilution. In the mild kind, a middle price is worked out. In the hard kind, it's as if she'd paid two hundred too. What's the hard one called?
-> 4 C: "next round at a LOWER price → ANTI-DILUTION · WEIGHTED AVERAGE ( mild ) · as if she paid the low price = ?" · H: 5 s
+N032 · And page five. If the next investor pays only two hundred for a share, Charulata wants something for having paid four hundred. She gets some more shares. That's anti-dilution. In the mild kind, a middle price is worked out. In the hard kind, called full ratchet, it's as if she'd paid two hundred too. Which of the two hurts Yazhini more?
+> 4 C: "next round at a LOWER price → ANTI-DILUTION · WEIGHTED AVERAGE ( mild ) · FULL RATCHET ( as if she paid the low price ) → worse for founders = ?" · H: 5 s
 
 N033 · Full ratchet. For founders it can be terrible.
 > 4 C: "FULL RATCHET"
@@ -171,7 +171,7 @@ N047 · And if somebody wants the world, but doesn't want to leave India? There'
 N048 · GIFT City. An Indian company may even sell its shares directly to foreigners there, on an exchange of its own. Only there, so far.
 > 6 C: "GIFT CITY, IFSCA · direct listing abroad: only there so far"
 
-N049 · One last mistake that costs a lot. Thulir has a patent in India. A firm in Kenya copies the dryer. Can Yazhini do something with her paper?
+N049 · Now the other way round. An Indian firm looks abroad, and one mistake there costs a lot. Thulir has a patent in India. A firm in Kenya copies the dryer. Can Yazhini do something with her paper?
 > 6 C: "INDIAN PATENT → protects in Kenya?" · H: 5 s
 
 N050 · No. A patent only counts in the country that gave it. But with one application you can start in many countries, under the Patent Cooperation Treaty.
@@ -196,7 +196,7 @@ N055 · Twenty-five per cent.
 > 7 B: "25%"
 
 N056 · Question two. What does he pay for one share?
-> 7 C: "2. 18 crore ÷ 8 lakh = ?" · H: 9 s
+> 7 C: "2. 18 crore ÷ 8 lakh = ?" · H: 11 s
 
 N057 · Two hundred twenty-five rupees.
 > 7 B: "₹225"

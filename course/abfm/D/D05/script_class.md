@@ -93,7 +93,7 @@ N023 · Kabir has already filled it in. So what do we get now? He reads aloud, a
 N024 · The first. In January an inspector was here, for half a day. A recognised start-up may confirm by itself that it keeps nine labour laws and three environment laws. For three to five years nobody comes, unless there's a written complaint that sounds true.
 > 4 C: "1 SELF-CERTIFICATION: 9 LABOUR laws · 3 ENVIRONMENT laws · 3 to 5 years"
 
-N025 · Nine and three. In the options you'll find six and six. Which of the two belongs to labour?
+N025 · Nine and three. In the options you'll find six and six. Between nine and three, which one belongs to labour?
 > 4 C: "9 and 3 → LABOUR = ?" · H: 4 s
 
 N026 · Nine.
