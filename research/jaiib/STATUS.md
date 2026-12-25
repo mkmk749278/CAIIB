@@ -22,8 +22,8 @@ Past cycles on this syllabus: May and Oct/Nov of 2023, 2024, 2025, 2026 (Nov 202
 ("Power", "Rail"), read them with their unit's name.
 
 ## Where the scripts stand (25 Dec 2026, 7:50 AM IST; session on the owner's main account, branch `claude/jaiib-ppb-2`)
-- **PPB LOCKED (7): A01, A01b, A02, A03, A03b, A04, A06b.**
-- **Written live by Claude, with the listeners:** A04b (8 / 8 / 9 / 8, one more listen open), A05 (order of three lines mended after r3, r4 open), A05b (9 / 9 / 9 / 9, one more open), A06 (9.5 all, one more open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b (first listens asked or waiting).
+- **PPB LOCKED (10): A01, A01b, A02, A03, A03b, A04, A04b, A05b, A06, A06b.**
+- **Written live by Claude, with the listeners:** A05 (order of three lines mended after r3, r4 open), A07, A07b, A08, A08b, A09, A09b, A10, A10b, A11, A11b, A12, A12b, A13, A13b, A14, A14b, A15, A15b, A16, A16b (first listens asked or waiting).
 - **How (much faster than Gemini drafts, and better: first listens 9 to 9.5):** `make_script.py PPB <class> r1 1-20 <class> --dry` makes the folder with facts and questions; `show_class.py <class>` prints them; Claude writes `spoken || card || hold` lines; `build_class.py <class> <file>` makes script_class.md; `script_check.py`, `template_lines.py`; `queue_listen.sh <class> r1` puts two blind listens in the queue; `round.py <queue.tsv> 11` sends and collects. No first draft and no LIVEN job from Gemini any more.
 - **Splits made on 25 Dec** (too many ideas for one class): A07b, A10b, A13b, A14b, A15b, A16b (`course_plan.csv`, `plans/A_status.md`).
 - **Queue:** `tasks/queue/queue.tsv` is a copy of the working file (`.cache/jaiib/queue.tsv`); state `open` = the request is in Drive. A new session copies it back and looks in Drive before it sends anything.

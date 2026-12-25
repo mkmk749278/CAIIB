@@ -1,6 +1,6 @@
 # A05b · "Joint Accounts" · CLASS EDITION (r1, with cue sheet)
 
-- Status: **c2, live rewrite by Claude on a Gemini draft**
+- Status: **c3 LOCKED (25 Dec 2026)** · 15 of 15 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A5.5 Joint deposit accounts, operational mandates, survivorship clauses, premature closure rules, and rights of survivors versus nominees.
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; customers: Narayan & Kamala (husband & wife with Former or Survivor FD and nominee Harish), Gopal, Satish & Chandra (three-holder joint accounts). Case: Pennar Commercial Bank, Nellore: Latha, Ramana, Usha, Tarun, Ajay, Babu, Siva.
@@ -45,7 +45,7 @@ N008 · He has seen a bad case. Two signatures were needed on the cheque. One wa
 
 > 1 C: "Jointly operated account: forgery of even ONE required signature = entire cheque VOID"
 
-N009 · Narayan asks, but if I die, surely my wife goes on with the account? Only if it is written there, says Gowri. The word survivor must stand on the form.
+N009 · Narayan asks, but if I die, surely my wife goes on with the account? Only if it is written there, says Gowri. The word survivor must be written on the form.
 
 > 1 C: "Survivorship applies ONLY when expressly written in the mandate"
 
@@ -73,7 +73,7 @@ N013 · Narayan and Kamala chose the third one, Former or Survivor. As long as h
 
 > 1 C: "Former or Survivor (Para 178): ONLY Former operates while both live · Survivor operates after Former's death"
 
-N014 · Who wants something so strict? Think of a son in Dubai who opens a rupee account with money from abroad, an NRE account, and takes his mother in Hosapete as the joint holder. For him it is no choice. With a close relative who lives in India, it must be Former or Survivor.
+N014 · Who wants something so strict? Think of a son in Dubai who opens a rupee account with money from abroad, a Non-Resident External account, an N-R-E, and takes his mother in Hosapete as the joint holder. For him it is no choice. With a close relative who lives in India, it must be Former or Survivor.
 
 > 1 C: "F or S is MANDATORY for joint NRE account with a resident close relative"
 
@@ -221,7 +221,7 @@ N041b · She pays the ten thousand. That is an everyday thing. The loan needs Ba
 
 ## Five questions, the way they come in the paper
 
-N042 · Now five short ones, as the paper asks them. One. Two people open a joint account and leave the box empty: who must sign? And on another form stands, either A or B or survivor. May B draw money while A is alive?
+N042 · Now five short ones, as the paper asks them. One. Two people open a joint account and leave the box empty: who must sign? And another form says, either A or B or survivor. May B draw money while A is alive?
 
 > 1 C: "1. Box left blank: who signs? · 'Either A or B or Survivor': may B act alone?" · H: 10 s
 
