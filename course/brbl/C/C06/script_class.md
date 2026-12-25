@@ -81,10 +81,7 @@ N019 · Now the letter, the demand notice under section thirteen, two. It only g
 N020 · Which property the bank wants to use. Exactly, with the plot number and the machines. Not just, your assets.
 > 4 C: "2 the SECURED ASSETS to be enforced"
 
-N021 · And now the number that was asked most often. How many days does he have to pay everything?
-> 4 C: "Pay in full within ? days of the notice" · H: 4 s
-
-N022 · Sixty days.
+N021 · And now the number that was asked most often. How many days does he have to pay everything? Sixty days.
 > 4 C: "60 DAYS"
 
 N023 · May Imran go to the mill before that, only to paste a paper on the door?

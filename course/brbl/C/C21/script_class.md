@@ -30,19 +30,16 @@ N004 · Liquidation. The firm's sold off, and closed. But first we try to save i
 N005 · Golden Grain got sixty more, and now wants another thirty. May it?
 > 2 C: "First extension 60 → second extension 30?" · H: 5 s
 
-N006 · No. Only once, even if the ninety weren't used up. And the lenders must agree to it. They sit together in a committee, and we'll visit it in two classes from now. How many per cent of the votes does it take?
-> 2 C: "✗ ONCE only · COMMITTEE OF CREDITORS votes ≥ ?%" · H: 5 s
+N006 · No. Only once, even if the ninety weren't used up. And the lenders must agree to it. They sit together in a committee, and we'll visit it in two classes from now. How many per cent of the votes does it take? Sixty-six.
+> 2 C: "66% · old: 75%"
 
-N007 · Sixty-six. In old books it says seventy-five. That was before twenty eighteen.
+N007 · In old books it says seventy-five. That was before twenty eighteen.
 > 2 C: "66% · old: 75%"
 
 N008 · And if somebody's fighting before a court in the meantime, and the days are running away? With everything together, court cases as well, there's a last limit. This number was asked six times.
 > 2 C: "OUTER LIMIT, court cases included = ? days"
 
-N009 · Which number is it?
-> 2 C: "= ? days" · H: 5 s
-
-N010 · Three hundred thirty.
+N009 · Which number is it? Three hundred thirty.
 > 2 C: "330 DAYS"
 
 N011 · Now with the calendar. A firm was admitted on the tenth of January. February has twenty-eight days this year. On what day are the hundred eighty over?

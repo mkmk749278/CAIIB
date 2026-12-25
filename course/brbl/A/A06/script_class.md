@@ -1,6 +1,6 @@
 # A06 · "The Owners' Money: Capital, the Ladder, and the Reserve Fund" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 8/9/9/9 · a lock needs two different Geminis at 8+; was locked c4 (24 Dec 2026): first listen 8 / 9 / 9 / 9, points applied
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r1: 8 / 9 / 9 / 9 · Gemini 1 r2: 9 / 9 / 9 / 9; their points mended
 - Syllabus: A2.2 — Minimum capital and reserves (s. 11), regulation of capital (s. 12), brokerage (s. 13), dividend (s. 15), reserve fund (s. 17); licensing capital of Universal and Small Finance Banks.
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant); see `story_A.md`. Case: Varada Commercial Bank, Haveri (Chaitra, Dhanesh).

@@ -141,10 +141,10 @@ N038 · And Karnataka Government Biscuits?
 N039 · Only with the Government's approval.
 > 5 C: "only with CENTRAL Government approval"
 
-N040 · He asks the Registrar, keep this name for me. For how many days does a new company get it? And one that only wants to change its name?
-> 5 C: "name RESERVED: NEW company = ? days · CHANGE of name = ? days" · H: 5 s
+N040 · He asks the Registrar, keep this name for me. For how many days does a new company get it? And one that only wants to change its name? Twenty days.
+> 5 C: "20 · 60"
 
-N041 · Twenty days. Sixty days.
+N041 · Sixty days.
 > 5 C: "20 · 60"
 
 N042 · Somebody with a trade mark says, that's my name. He has three years for it. Then the company has how long to change?
@@ -165,10 +165,7 @@ N046 · You can see who it was before.
 
 ## Where the post comes
 
-N047 · And the office. How many days after its birth must it have one, where letters arrive?
-> 6 C: "REGISTERED OFFICE within ? days of incorporation" · H: 4 s
-
-N048 · Thirty.
+N047 · And the office. How many days after its birth must it have one, where letters arrive? Thirty.
 > 6 C: "30 DAYS"
 
 N049 · It moves to another street. Within how many days does it tell the Registrar? In the old text it says fifteen.

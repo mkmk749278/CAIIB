@@ -138,10 +138,7 @@ N036 · And how much of that for the micro ones?
 N037 · Thirty-six crore. Imran looks at Rukmini, then at the number. She's nine lakh and sixty thousand of it, he says. It has to start somewhere.
 > 6 B: "MICRO: ₹36 crore"
 
-N038 · She's got no land, and nobody to stand surety for her. May the bank ask for a pledge? Up to twenty lakh, no. That's been so since April twenty twenty-six. What was it before?
-> 6 C: "NO COLLATERAL for micro and small up to ₹20 LAKH ( from 1 April 2026 ) · before: ₹ ? lakh" · H: 5 s
-
-N039 · Ten lakh.
+N038 · She's got no land, and nobody to stand surety for her. May the bank ask for a pledge? Up to twenty lakh, no. That's been so since April twenty twenty-six. What was it before? Ten lakh.
 > 6 C: "old: ₹10 LAKH"
 
 

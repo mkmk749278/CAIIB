@@ -30,10 +30,7 @@ N004 · The normal clock. How many days for the answer, whether it's yes or no?
 N005 · Thirty.
 > 2 C: "30 DAYS ( section 7 )"
 
-N006 · And if somebody's life or freedom's at stake, like that of Anil's father?
-> 2 C: "LIFE or LIBERTY of a person → within ?" · H: 4 s
-
-N007 · Forty-eight hours.
+N006 · And if somebody's life or freedom's at stake, like that of Anil's father? Forty-eight hours.
 > 2 C: "48 HOURS"
 
 N008 · You handed it to the assistant officer. How many days come on top? So altogether?

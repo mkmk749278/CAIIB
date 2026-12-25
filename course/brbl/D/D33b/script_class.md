@@ -27,10 +27,7 @@ N003 · No. Now it goes up two steps. And at the top somebody's sitting who can 
 N004 · The first step's still inside the same office. To somebody who's above Mrs. Kulkarni in rank.
 > 2 C: "FIRST APPEAL → an officer SENIOR in rank, in the SAME office ( section 19 )"
 
-N005 · For how many days does Nagaveni have the time?
-> 2 C: "FIRST appeal within ?" · H: 4 s
-
-N006 · Thirty.
+N005 · For how many days does Nagaveni have the time? Thirty.
 > 2 C: "30 DAYS"
 
 N007 · From when? She never got any letter.
@@ -54,10 +51,10 @@ N012 · He may accept it all the same.
 N013 · And how long does he have to decide?
 > 2 C: "he decides within ?" · H: 4 s
 
-N014 · Thirty days. And with written reasons how many at the most?
-> 2 C: "30 DAYS · with reasons at most ? altogether" · H: 4 s
+N014 · Thirty days. And with written reasons how many at the most? Forty-five.
+> 2 C: "45 DAYS in all, not 30 + 45"
 
-N015 · Forty-five. Altogether, not on top.
+N015 · Altogether, not on top.
 > 2 C: "45 DAYS in all, not 30 + 45"
 
 N016 · The contractor may appeal as well, if his papers are to be given out. In which time?
@@ -75,10 +72,7 @@ N018 · The officer above says, no. Then it goes to the second step, outside the
 N019 · To the Information Commission.
 > 3 C: "INFORMATION COMMISSION"
 
-N020 · In which time? Here she's got longer.
-> 3 C: "within ?" · H: 4 s
-
-N021 · Ninety days.
+N020 · In which time? Here she's got longer. Ninety days.
 > 3 C: "90 DAYS"
 
 N022 · For the public works of Karnataka, which commission is it? And for the State Bank?
@@ -141,10 +135,7 @@ N038 · Now to the sum that comes every time. Who pays the penalty, the office o
 N039 · The officer himself.
 > 5 C: "the OFFICER, personally ( section 20 )"
 
-N040 · Two hundred fifty rupees for each day. And at the most?
-> 5 C: "₹250 a DAY · at most ?" · H: 4 s
-
-N041 · Twenty-five thousand.
+N040 · Two hundred fifty rupees for each day. And at the most? Twenty-five thousand.
 > 5 C: "₹25,000"
 
 N042 · The engineer held back the papers for sixty days. How much does he pay?

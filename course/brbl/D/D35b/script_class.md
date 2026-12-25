@@ -96,10 +96,7 @@ N024 · CERT-In.
 N025 · And whoever doesn't answer it? Up to a year of prison, or a fine of up to one crore.
 > 4 C: "ignores CERT-In → up to 1 YEAR or ₹1 CRORE"
 
-N026 · The Government may have messages read, or a website blocked, for the safety of the country. Whoever doesn't help there?
-> 4 C: "must help to DECRYPT ( 69 ) or BLOCK ( 69A ), refuses → up to ? YEARS" · H: 4 s
-
-N027 · Seven years.
+N026 · The Government may have messages read, or a website blocked, for the safety of the country. Whoever doesn't help there? Seven years.
 > 4 C: "7 YEARS + fine"
 
 N028 · Now put them in order. Password theft. Protected system. Terror. Refusing to decrypt. How many years each?

@@ -45,10 +45,10 @@ N009 · With fourteen. Only as much as the security was worth. The other twenty-
 
 ## The third to the fifth step
 
-N010 · On the third step stand the people from the office. They aren't workmen, they're the other employees. It's fewer months for them. How many?
-> 3 C: "STEP 3 = other EMPLOYEES: ? months" · H: 5 s
+N010 · On the third step stand the people from the office. They aren't workmen, they're the other employees. It's fewer months for them. How many? Twelve.
+> 3 C: "12 MONTHS · 4 UNSECURED FINANCIAL CREDITORS"
 
-N011 · Twelve. On the fourth, those who lent money without any security. The bank's other twenty-six crore stand here too.
+N011 · On the fourth, those who lent money without any security. The bank's other twenty-six crore stand here too.
 > 3 C: "12 MONTHS · 4 UNSECURED FINANCIAL CREDITORS"
 
 N012 · And only now, on the fifth step, somebody comes who usually likes to be right at the front. Who?

@@ -57,16 +57,10 @@ N013 · And his written yes has to be with the Registrar within thirty days.
 
 ## How old?
 
-N014 · Kavya's nineteen. May she sit on the board? For ordinary directors the Act has no age at all. But she makes a contract, so how old at least?
-> 3 C: "ordinary DIRECTOR: age in the ACT = none · but must be able to CONTRACT → at least ?" · H: 4 s
-
-N015 · Eighteen.
+N014 · Kavya's nineteen. May she sit on the board? For ordinary directors the Act has no age at all. But she makes a contract, so how old at least? Eighteen.
 > 3 C: "18"
 
-N016 · But for the one who runs it all day, the managing director, the whole-time director, the manager, there are two numbers. From what age, and up to what age?
-> 3 C: "MANAGING, WHOLE-TIME director, MANAGER: at least ? · below ?" · H: 5 s
-
-N017 · Twenty-one, and seventy.
+N016 · But for the one who runs it all day, the managing director, the whole-time director, the manager, there are two numbers. From what age, and up to what age? Twenty-one, and seventy.
 > 3 C: "21 · 70"
 
 N018 · Is seventy a wall?
@@ -75,10 +69,7 @@ N018 · Is seventy a wall?
 N019 · No. With a special resolution, and reasons for it.
 > 3 C: "✓ with SPECIAL RESOLUTION + reasons"
 
-N020 · And one that doesn't work there daily, in a listed company, may sit there up to what age without this resolution?
-> 3 C: "LISTED company, NON-EXECUTIVE director without special resolution: up to ?" · H: 4 s
-
-N021 · Seventy-five.
+N020 · And one that doesn't work there daily, in a listed company, may sit there up to what age without this resolution? Seventy-five.
 > 3 C: "75"
 
 N022 · Seventy, seventy-five. Whose is which?
@@ -90,10 +81,10 @@ N023 · The whole-time one, the non-executive one.
 
 ## The big meeting
 
-N024 · The members choose in the yearly meeting. The financial year ends on the thirty-first of March. How many months later at the most must it be held?
-> 4 C: "ANNUAL GENERAL MEETING ( section 96 ): within ? months of the YEAR's end" · H: 4 s
+N024 · The members choose in the yearly meeting. The financial year ends on the thirty-first of March. How many months later at the most must it be held? Six.
+> 4 C: "6 MONTHS → by 30 SEPTEMBER"
 
-N025 · Six. So by the end of September.
+N025 · So by the end of September.
 > 4 C: "6 MONTHS → by 30 SEPTEMBER"
 
 N026 · And the very first one of a new company?
@@ -102,10 +93,7 @@ N026 · And the very first one of a new company?
 N027 · Nine.
 > 4 C: "9 MONTHS"
 
-N028 · And from one to the next, at the most?
-> 4 C: "gap between two meetings at most ?" · H: 4 s
-
-N029 · Fifteen months.
+N028 · And from one to the next, at the most? Fifteen months.
 > 4 C: "15 MONTHS"
 
 N030 · Last year's was on the tenth of May. This year they want the twentieth of September. All right?
@@ -114,10 +102,10 @@ N030 · Last year's was on the tenth of May. This year they want the twentieth o
 N031 · In the six months, yes. But it's more than fifteen months. So no. By the tenth of August.
 > 4 C: "✗ more than 15 MONTHS · by 10 AUGUST"
 
-N032 · The Registrar may give them more time. How much?
-> 4 C: "REGISTRAR may extend by ?" · H: 4 s
+N032 · The Registrar may give them more time. How much? Three months.
+> 4 C: "3 MONTHS · ✗ not the FIRST one"
 
-N033 · Three months. But not for the first one.
+N033 · But not for the first one.
 > 4 C: "3 MONTHS · ✗ not the FIRST one"
 
 N034 · Which kind of company doesn't need this meeting?
@@ -207,10 +195,7 @@ N060 · But not if they'd voted against him, or he doesn't want to, or isn't all
 
 ## Somebody from outside
 
-N061 · Mr. Pinto stands up. I'd like to be a director, too. He isn't one of those who are retiring. How many days before the meeting does he have to say it in writing?
-> 6 C: "NEW candidate: written notice at least ? days before the meeting" · H: 4 s
-
-N062 · Fourteen.
+N061 · Mr. Pinto stands up. I'd like to be a director, too. He isn't one of those who are retiring. How many days before the meeting does he have to say it in writing? Fourteen.
 > 6 C: "14 DAYS ( section 160 )"
 
 N063 · And he puts something on the table with it, so that not everybody tries it for fun. How much?
@@ -219,10 +204,7 @@ N063 · And he puts something on the table with it, so that not everybody tries 
 N064 · One lakh.
 > 6 C: "₹1 LAKH"
 
-N065 · He gets it back if he's chosen. And also if he loses, but got more than how much of the votes?
-> 6 C: "refunded if elected, or got more than ? % of votes" · H: 4 s
-
-N066 · Twenty-five per cent.
+N065 · He gets it back if he's chosen. And also if he loses, but got more than how much of the votes? Twenty-five per cent.
 > 6 C: "25 %"
 
 N067 · Two thousand votes were given, and he has five hundred ten. Does he get his lakh back?

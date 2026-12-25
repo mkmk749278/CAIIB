@@ -24,28 +24,22 @@ N003 · The board leads the company, that's right. But there are things so large
 
 ## How it meets
 
-N004 · A new company. Within how many days must the board sit together for the first time?
-> 2 C: "first BOARD MEETING within ? days of incorporation" · H: 4 s
-
-N005 · Thirty.
+N004 · A new company. Within how many days must the board sit together for the first time? Thirty.
 > 2 C: "30 DAYS ( section 173 )"
 
-N006 · And after that, how often in the year?
-> 2 C: "then at least ? a YEAR" · H: 4 s
+N006 · And after that, how often in the year? Four times.
+> 2 C: "120 DAYS"
 
-N007 · Four times. And never more than how many days between two of them?
-> 2 C: "4 · gap at most ? days" · H: 4 s
-
-N008 · A hundred twenty.
+N007 · And never more than how many days between two of them? A hundred twenty.
 > 2 C: "120 DAYS"
 
 N009 · Small companies and one-person companies only need two, one in each half of the year.
 > 2 C: "SMALL, ONE PERSON, dormant: 1 in each HALF year"
 
-N010 · How many days before do you invite them?
-> 2 C: "NOTICE = ? days" · H: 4 s
+N010 · How many days before do you invite them? Seven.
+> 2 C: "7 DAYS · urgent: shorter, with an INDEPENDENT director present"
 
-N011 · Seven. If it's urgent, less, but then an independent one has to be there.
+N011 · If it's urgent, less, but then an independent one has to be there.
 > 2 C: "7 DAYS · urgent: shorter, with an INDEPENDENT director present"
 
 N012 · And how many have to be there so that it counts? A third of them, or two, whichever's more.

@@ -111,10 +111,7 @@ N029 · In Delhi.
 N030 · In old books it says, five years. Since twenty nineteen the Government sets it, and it's set it at how long?
 > 4 C: "TERM since 2019: ? years · old 5" · H: 4 s
 
-N031 · Three years. And at the latest until which age?
-> 4 C: "3 YEARS · up to age ?" · H: 4 s
-
-N032 · Sixty-five.
+N031 · Three years. And at the latest until which age? Sixty-five.
 > 4 C: "65"
 
 N033 · May the chief be appointed again afterwards?

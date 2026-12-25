@@ -156,10 +156,7 @@ N044 · A fine. A company can't sit in prison.
 N045 · Unless it had done everything to prevent such things.
 > 4 C: "defence: adequate PROCEDURES to prevent it"
 
-N046 · And the director who knew it and nodded?
-> 4 C: "DIRECTOR who agreed ( section 10 ) → ?" · H: 4 s
-
-N047 · Three to seven years.
+N046 · And the director who knew it and nodded? Three to seven years.
 > 4 C: "3 to 7 YEARS + fine"
 
 N048 · Now both sides. The one who takes. The one who gives. The company. The director who nodded. What does each one risk?
@@ -186,10 +183,7 @@ N053 · The law then presumes that he's enriched himself. That's called criminal
 N054 · And there's a second kind. A public servant puts something aside that was entrusted to him. You're in charge of the cash, for example.
 > 5 C: "2 kinds: MISAPPROPRIATES what was entrusted · ILLICIT ENRICHMENT"
 
-N055 · How many years? More than for the envelope.
-> 5 C: "CRIMINAL MISCONDUCT → from ? to ? YEARS" · H: 4 s
-
-N056 · Four to ten.
+N055 · How many years? More than for the envelope. Four to ten.
 > 5 C: "4 to 10 YEARS + fine"
 
 N057 · Before twenty eighteen there were more kinds. The option with, obtained by corrupt means, for a third person?
@@ -198,16 +192,10 @@ N057 · Before twenty eighteen there were more kinds. The option with, obtained 
 N058 · Gone.
 > 5 C: "✗ deleted"
 
-N059 · And who only tried to put something aside?
-> 5 C: "ATTEMPT to misappropriate ( section 15 ) → from ? to ?" · H: 4 s
-
-N060 · Two to five years.
+N059 · And who only tried to put something aside? Two to five years.
 > 5 C: "2 to 5 YEARS + fine"
 
-N061 · And whoever does it again, after he's been punished once?
-> 5 C: "convicted AGAIN ( habitual, section 14 ) → from ? to ?" · H: 4 s
-
-N062 · Five to ten.
+N061 · And whoever does it again, after he's been punished once? Five to ten.
 > 5 C: "5 to 10 YEARS + fine"
 
 N063 · Now all the ladders. Attempt to misappropriate. The envelope. Misconduct. The one who does it again. From how many years to how many?

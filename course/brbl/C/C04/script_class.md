@@ -51,10 +51,7 @@ N010 · Fifteen. So until the sixteenth of June. The day after is the appointed 
 N011 · And if they'd written, sixty days? In a case it was just like that. Can you agree on sixty days with a small supplier?
 > 3 C: "Written credit of 60 DAYS → valid?" · H: 6 s
 
-N012 · No. There's an upper limit, even if both have signed. Not sixty, not ninety. This was asked more than ten times. What's the limit in days?
-> 3 C: "Even with a written agreement: at most ? days" · H: 5 s
-
-N013 · Forty-five days.
+N012 · No. There's an upper limit, even if both have signed. Not sixty, not ninety. This was asked more than ten times. What's the limit in days? Forty-five days.
 > 3 C: "≤ 45 DAYS from acceptance"
 
 N014 · So the latest day, from the first of June on?

@@ -72,10 +72,7 @@ N018 · Only benefits, everybody's consent, only his share, only the accounts.
 
 ## Six months to think
 
-N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He's got a time for it, and this number was asked more than twenty times. How many months has he got?
-> 3 C: "turns 18 → must choose IN or OUT within ?" · H: 4 s
-
-N020 · Six months.
+N019 · In May Vikas turns eighteen. Now he's got to say what he wants. In or out? He's got a time for it, and this number was asked more than twenty times. How many months has he got? Six months.
 > 3 C: "6 MONTHS"
 
 N021 · Six months from when? From the day on which he's become a major. Or from the day on which he's learnt that he was admitted at all. Whichever's later.

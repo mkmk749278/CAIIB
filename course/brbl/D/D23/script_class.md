@@ -57,10 +57,7 @@ N012 · Don't mix it up with the members. A public company has how many members 
 N013 · Seven members, three directors.
 > 3 C: "7 · 3"
 
-N014 · And a private one?
-> 3 C: "PRIVATE: MEMBERS = ? · DIRECTORS = ?" · H: 4 s
-
-N015 · Two and two.
+N014 · And a private one? Two and two.
 > 3 C: "2 · 2"
 
 N016 · So is Nagaveni right, that two are enough?
@@ -69,10 +66,7 @@ N016 · So is Nagaveni right, that two are enough?
 N017 · Not any more. A third one's missing.
 > 3 C: "✗ needs 3"
 
-N018 · And at the most? The same number for all of them.
-> 3 C: "MAXIMUM = ?" · H: 4 s
-
-N019 · Fifteen.
+N018 · And at the most? The same number for all of them. Fifteen.
 > 3 C: "15"
 
 N020 · And if a company really wants more?
@@ -102,10 +96,7 @@ N026 · Two kinds have no upper limit at all.
 N027 · Two Indians in Dubai want to start a private company here, and be its two directors themselves. Both live over there the whole year. Is that allowed?
 > 4 C: "2 directors, both live in DUBAI → allowed?" · H: 5 s
 
-N028 · No. At least one director has to have been here for how many days?
-> 4 C: "at least 1 director in INDIA for ? days in the year" · H: 4 s
-
-N029 · A hundred eighty-two.
+N028 · No. At least one director has to have been here for how many days? A hundred eighty-two.
 > 4 C: "182 DAYS in the financial year"
 
 N030 · Careful. With an LLP it was fewer. How many days for a company, and how many for an LLP?
@@ -216,10 +207,7 @@ N062 · Only if he knew it, and agreed, or didn't look carefully.
 
 ## One for the small ones
 
-N063 · And the three thousand little ones? In a listed company they can choose one director of their own. Who's a small shareholder? Whoever has shares with a face value up to how much?
-> 7 C: "SMALL SHAREHOLDERS' director: shares of FACE value up to ₹ ?" · H: 4 s
-
-N064 · Twenty thousand.
+N063 · And the three thousand little ones? In a listed company they can choose one director of their own. Who's a small shareholder? Whoever has shares with a face value up to how much? Twenty thousand.
 > 7 C: "₹20,000 face value, not market price"
 
 N065 · It takes a thousand of them, or a tenth of them, whichever's fewer.
