@@ -18,13 +18,13 @@ N002 · The friend for whom he paid has never written. But in our safe there is 
 
 > 1 C: "Homework: surety has paid all → who gets the borrower's security?"
 
-N003 · Gurunath does. And that is only the first of his rights. We saw him as a purse. Today we see him as a person.
+N003 · Gurunath does. A surety who has paid has three rights, and this chain belongs to the second one. We saw him as a purse. Today we see him as a person.
 
 > 1 C: "The SURETY"
 
 ## He steps into our shoes
 
-N004 · When a surety has paid everything that he owed, he gets all the rights that the bank had against the borrower. It is as if he put on our shoes. The word for it is subrogation.
+N004 · The first right. When a surety has paid everything that he owed, he gets all the rights that the bank had against the borrower. It is as if he put on our shoes. The word for it is subrogation.
 
 > 1 C: "SUBROGATION, s. 140: surety who has PAID IN FULL gets all the creditor's rights against the borrower"
 
@@ -32,7 +32,7 @@ N005 · So he can sue Prahlad, and he can take the chain. But only after he has 
 
 > 1 C: "Only after full payment of what he guaranteed"
 
-N006 · And the chain? He never knew that we had it. Does that matter? No. Every security that we held when he signed is for him too, if he knew of it or not.
+N006 · The second right, the securities. So the chain. He never knew that we had it. Does that matter? No. Every security that we held when he signed is for him too, if he knew of it or not.
 
 > 1 C: "SECURITIES, s. 141: every security held WHEN HE SIGNED, known to him or not"
 
@@ -44,7 +44,7 @@ N008 · Then Gurunath would have had to pay one lakh less. Not nothing, only one
 
 > 1 C: "Surety is free to the extent of the VALUE of that security"
 
-N009 · And the third right. Prahlad owes him the six lakh, although no paper says so. You met that promise with the indemnity. But he may ask only for what he paid rightly, not for fighting a pointless case in court.
+N009 · And the third right, the indemnity. The law says, Prahlad has promised to pay him back, even if no paper says so. So he owes him the six lakh. But Gurunath may ask only for what he really had to pay, not for a pointless case in court.
 
 > 1 C: "INDEMNITY, s. 145: borrower owes him what he RIGHTFULLY paid"
 
@@ -58,7 +58,7 @@ N011 · Three lakh.
 
 ## Not alone
 
-N012 · Often there are two or three sureties for one loan. They are called co-sureties. How do they share it among themselves? Equally.
+N012 · Gurunath was alone. But often there are two or three sureties for one loan. They are called co-sureties. How do they share it among themselves? Equally.
 
 > 1 C: "CO-SURETIES, s. 146: share EQUALLY"
 
@@ -70,7 +70,7 @@ N014 · And if one of them pays more than his part? He gets it back from the oth
 
 > 1 C: "CONTRIBUTION from the others"
 
-N015 · Now the exam makes it a little harder. Three men are sureties, one for up to ten thousand, one for up to twenty, one for up to forty. The borrower owes thirty thousand. Do they pay one, two and four parts?
+N015 · Now the exam makes it a little harder. Three men are sureties, one for up to ten thousand, one for up to twenty, one for up to forty. The borrower owes thirty thousand. Do they share it in the same way as their limits, one part, two parts and four parts?
 
 > 1 C: "Limits 10,000 · 20,000 · 40,000 · debt 30,000 → shares?"
 
@@ -96,7 +96,7 @@ N020 · No. They stay, and later they can still ask the old man for his part.
 
 ## A promise that goes on
 
-N021 · Manohari comes in. She is the surety for her brother's cash credit, and that account goes up and down every day.
+N021 · So much for sharing. The next question is how long a surety must answer. Manohari comes in with it. She is the surety for her brother's cash credit, and that account goes up and down every day.
 
 > 1 C: "Guarantee for a running account"
 
@@ -112,11 +112,11 @@ N024 · But only for the future. For all that he owes today, you stay liable.
 
 > 1 C: "Existing balance: she stays liable"
 
-N025 · What must Keerthana do in that minute? She draws a line under the account, and nothing goes through it any more. You remember why, from the dal mill.
+N025 · What must Keerthana do right away? She stops the account immediately, so no more transactions go through it. You remember why, from the dal mill.
 
 > 1 C: "Bank must RULE OFF / stop the account at once (Clayton's rule)"
 
-N026 · If money still came in, it would pay the old rupees, for which Manohari is responsible. And what goes out would be new, and for that she does not answer.
+N026 · If the account went on, the money that comes in would pay off the old debt, for which Manohari is liable. And the money that goes out would be a new debt, for which she is not liable. So the bank would lose her.
 
 > 1 C: "Otherwise new credits wipe out the guaranteed debt"
 
@@ -166,11 +166,11 @@ N037 · No. To be slow is not a contract.
 
 > 1 C: "s. 137: mere FORBEARANCE does NOT discharge her"
 
-N038 · And if the borrower's company goes through insolvency, and the law wipes out his debt? The law did that, not we. The surety stays.
+N038 · And if the borrower's company cannot pay any more, goes through insolvency, and the law wipes out its debt? The law did that, not the bank. The surety stays liable.
 
 > 1 C: "Borrower discharged by LAW (insolvency) → surety NOT free"
 
-N039 · Many banks write a sentence into the deed: I agree now to every later change. It helps. A careful bank asks her again all the same.
+N039 · Many banks write a sentence into the guarantee paper: I agree now to every later change. It helps. A careful bank asks her again all the same.
 
 > 1 C: "Waiver clause in the deed · better: fresh consent"
 
@@ -184,7 +184,7 @@ N041 · The lazy one.
 
 ## Umred, Nag Commercial Bank
 
-N042 · Then off to Umred, where the coal comes out of the ground. Tushar at Nag Commercial Bank has black dust on his files.
+N042 · Now use all this in four cases. Off to Umred, where the coal comes out of the ground. Tushar at Nag Commercial Bank has black dust on his files.
 
 > 1 C: "Case: Nag Commercial Bank, Umred · Tushar"
 
@@ -200,7 +200,7 @@ N045 · Shirin was the surety for a cash credit, and she died in May. The accoun
 
 > 1 C: "Q2. Surety died in May · account ran on until July → estate liable for?" · H: 7 s
 
-N046 · For the balance of the day when it ended for her, not for what came later.
+N046 · For the balance on the day of her death, not for what came later.
 
 > 1 C: "Not for later transactions"
 
@@ -268,7 +268,7 @@ N061 · Gurunath has got his breath back, so three things. One. His three rights
 
 > 1 C: "Memory 1: three rights?" · H: 9 s
 
-N062 · The shoes of the bank, the securities, and his money back. Second. The four doors through which a surety walks out?
+N062 · To stand in the shoes of the bank, the securities, and his money back. Second. The four doors through which a surety walks out?
 
 > 1 C: "Subrogation · securities · indemnity · Memory 2: four ways?" · H: 11 s
 
@@ -280,7 +280,7 @@ N064 · It stops the account.
 
 > 1 C: "Rule off the account"
 
-N065 · He holds the chain up to the window and tells it to Manohari. I paid all, so I am now in the place of the bank. If there had been two of us, I would have paid half. They must ask us before they change anything. If they only sleep, that does not help us. And you, write your letter today.
+N065 · He holds the chain up to the window and sums it up for Manohari. I paid all, so I am now in the place of the bank. If there had been two of us, I would have paid half. They must ask us before they change anything. If they only sleep, that does not help us. And you, write your letter today.
 
 > 1 M: centre "B15: the surety" · "Rights: subrogation s. 140 (full payment) · securities s. 141 · indemnity s. 145" · "Co-sureties: equal s. 146–147 · release of one does not free others s. 138" · "Continuing s. 129: notice s. 130, death s. 131, future only → rule off" · "Discharged: variance s. 133 · release s. 134 · time by contract s. 135 · lost security (value)" · "Not: mere waiting s. 137 · insolvency"
 

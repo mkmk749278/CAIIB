@@ -44,7 +44,7 @@ N008 · Then the second rule. All that this household pays back each month, for 
 
 > 1 C: "All repayments together: max 50 % of the MONTHLY household income"
 
-N009 · That counts for the loans of other lenders too, and also for those with security.
+N009 · That includes the loans from other lenders too, and also those with security.
 
 > 1 C: "All lenders, all loans"
 
@@ -62,7 +62,7 @@ N012 · Some finance companies do mostly this kind of lending. They are called N
 
 > 1 C: "NBFC-MFI: NBFC – MICROFINANCE INSTITUTION"
 
-N013 · To carry this name, at least sixty per cent of what they own must be such small loans.
+N013 · To carry this name, at least sixty per cent of their total assets must be such small loans.
 
 > 1 C: "QUALIFYING ASSETS: at least 60 % of total assets"
 
@@ -70,11 +70,11 @@ N014 · Until June twenty twenty-five it was seventy-five, and long before that 
 
 > 1 C: "Old: 75 % (until June 2025) · 85 % (2011)"
 
-N015 · And they need money of their own. Seven crore since March twenty twenty-five, and ten crore by March twenty twenty-seven.
+N015 · And they need money of their own, net owned funds. Seven crore since March twenty twenty-five, and ten crore by March twenty twenty-seven.
 
 > 1 C: "NET OWNED FUND: Rs 7 CRORE by 31 March 2025 (North East: 5) → Rs 10 CRORE by 31 MARCH 2027"
 
-N016 · Lalitamma has a question. The company takes twenty-four per cent interest from us. Is there no upper limit? In the past there was one. Today RBI fixes none.
+N016 · Lalitamma has a question. The company takes twenty-four per cent interest from us. Is there no upper limit? In the past there was a cap. Today RBI fixes no upper limit.
 
 > 1 C: "INTEREST: no fixed cap any more (old: margin cap)"
 
@@ -144,7 +144,7 @@ N032 · And he may promise us a small cushion for the first losses. Up to five p
 
 > 1 C: "DEFAULT LOSS GUARANTEE by the originating lender: up to 5 %"
 
-N033 · How large must the part of the finance company be today, in each loan, at the least?
+N033 · What is the smallest share that the finance company must keep in each loan today?
 
 > 1 C: "Minimum share of each lender today?" · H: 4 s
 
@@ -242,7 +242,7 @@ N055 · Income up to three lakh a year, and repayments up to half of the income.
 
 > 1 C: "Memory 2: NOF by 31 March 2027?" · H: 5 s
 
-N056 · Ten crore. And the last. Three numbers of co-lending: the least share, the days, the cushion?
+N056 · Ten crore. And the last. Three numbers of co-lending: the minimum share, the days, the cushion?
 
 > 1 C: "Memory 3: share · days · loss guarantee?" · H: 9 s
 

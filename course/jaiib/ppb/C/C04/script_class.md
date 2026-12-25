@@ -1,6 +1,6 @@
 # C04 · "Whose Machine Is It?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of C04 (delivery channels, kinds and owners of ATMs)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 8.5 / 9 / 9.5 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C3.1, C3.2 (alternate delivery channels, ATMs: types, white label and brown label).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Annappa (night watchman). Case: Tapti Commercial Bank, Barwani: Shivani, Badri, Kalpana.
@@ -36,7 +36,7 @@ N006 · The machine here. The app on the phone. The website. The small machine i
 
 > 1 C: "ATM · mobile banking · internet banking · PoS · phone banking · kiosks"
 
-N007 · With the telephone you can do more than most people think. Annappa's wife cannot read well. She calls, a voice answers, and she stops a lost cheque.
+N007 · With the telephone you can do more than most people think. Annappa's wife cannot read well. She calls, a voice answers, and she stops a lost cheque. She can also move money between her own accounts, get a new PIN, or ask for her interest certificate.
 
 > 1 C: "TELEBANKING / IVR: stop a cheque · transfer between own accounts · make an ATM PIN · interest certificate"
 
@@ -66,7 +66,7 @@ N013 · You know the man already. C. Rangarajan, with the machines on the counte
 
 > 1 C: "RANGARAJAN COMMITTEE recommended ATMs in India"
 
-N014 · A-T-M stands for Automated Teller Machine. A teller is the man at the cash.
+N014 · A-T-M stands for Automated Teller Machine. A teller is the cashier at the bank counter.
 
 > 1 C: "ATM = AUTOMATED TELLER MACHINE"
 
@@ -88,7 +88,7 @@ N018 · Then came one that asks the core banking at once, before it pays. That i
 
 > 1 C: "ONLINE ATM: checks the live balance in the bank's own database"
 
-N019 · And today a third thing is added. You can come with the card of any other bank. The machines of all banks hang on one switch. Those are networked ones.
+N019 · And today a third thing is added. You can come with the card of any other bank. The machines of all banks are connected to one common switch. Those are networked ones.
 
 > 1 C: "NETWORKED ATM: linked between BANKS by a shared switch → any bank's card"
 
@@ -96,11 +96,11 @@ N020 · You have that switch already, from the lesson on SWIFT. The National Fin
 
 > 1 C: "NATIONAL FINANCIAL SWITCH (NFS)"
 
-N021 · It was started by the I-D-R-B-T in two thousand and four. Since December two thousand nine it belongs to the N-P-C-I.
+N021 · It was started by I-D-R-B-T, RBI's banking technology institute, in two thousand and four. Since December two thousand nine, it has been run by N-P-C-I.
 
 > 1 C: "Started by IDRBT, 2004 → taken over by NPCI, December 2009"
 
-N022 · And in Mallige's village the grocer has one that fits into his hand. It reads a finger, and gives the money out of his drawer. It is a micro A-T-M.
+N022 · And in Mallige's village the grocer has one that fits into his hand. It reads the finger of the customer, and the grocer gives the money out of his drawer. It is a micro A-T-M.
 
 > 1 C: "MICRO ATM: handheld, used by BUSINESS CORRESPONDENTS in villages"
 
@@ -168,7 +168,7 @@ N037 · The company. The bank looks only after cash and name.
 
 ## The rules for the white ones
 
-N038 · Can anybody set up such a White Label A-T-M? No. RBI must authorise it under the Payment and Settlement Systems Act of two thousand seven.
+N038 · RBI opened this door in twenty twelve. Can anybody set up such a White Label A-T-M? No. RBI must authorise it under the Payment and Settlement Systems Act of two thousand seven.
 
 > 1 C: "Authorised by RBI, PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
@@ -184,11 +184,11 @@ N041 · So there is a rule for where they must be placed. For each machine in a 
 
 > 1 C: "Ratio 1 : 2 : 3 = metro and urban : semi-urban : rural (Directions of November 2026)"
 
-N042 · In older books there are three schemes, A, B and C. They are over.
+N042 · In older books you find three schemes for this, A, B and C. They do not exist any more.
 
 > 1 C: "Old: Schemes A, B, C of 2012"
 
-N043 · Which cards may one use there? Those of all banks.
+N043 · Which cards can you use there? Cards of any bank.
 
 > 1 C: "Cards of ALL banks"
 
@@ -248,7 +248,7 @@ N056 · Yellow, and green.
 
 ## Barwani, Tapti Commercial Bank
 
-N057 · Leave Annappa his tea. In Barwani, not far from the river, Shivani of Tapti Commercial Bank wants a new machine, and everybody advises her.
+N057 · Leave Annappa his tea, and try the rules yourself. In Barwani, not far from the river, Shivani of Tapti Commercial Bank wants a new machine, and everybody advises her.
 
 > 1 C: "Case: Tapti Commercial Bank, Barwani · Shivani"
 
@@ -280,7 +280,7 @@ N064 · A farmer comes with another bank's card to Shivani's machine. Through wh
 
 > 1 C: "Q4. Other bank's card → which network?" · H: 6 s
 
-N065 · By the National Financial Switch.
+N065 · Through the National Financial Switch.
 
 > 1 C: "NFS"
 
@@ -344,7 +344,7 @@ N079 · The N-P-C-I.
 
 > 1 C: "NPCI"
 
-N080 · Annappa tells it to the next customer, who only wants his money. This one here is brown. The machine belongs to a company, the notes and the name belong to us. Out on the highway there is a white one, no bank at all. And both know your card, because one switch connects them.
+N080 · Annappa sums it up for the next customer, who only wants his money. This one here is brown. The machine belongs to a company, the notes and the name belong to us. Out on the highway there is a white one, no bank at all. And both know your card, because one switch connects them.
 
 > 1 M: centre "C04: whose machine is it" · "ADC: ATM, mobile, internet, PoS, phone, kiosk, DBU" · "Offline: preset limit · online: live balance · networked: all banks (NFS, NPCI) · micro ATM: correspondent" · "Brown: company's hardware and lease, bank's cash and logo" · "White: non-bank owns and runs, PSS Act, 100 crore, ratio 1:2:3, no deposits, no logo" · "Yellow e-commerce · green farm · orange shares · pink women"
 

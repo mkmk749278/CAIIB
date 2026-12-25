@@ -1,6 +1,6 @@
 # C07 · "The Wedding Cook Wants His Money" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1.1 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 26 of 26 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 8 / 8 / 9 / 8.5 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C5.2 (NPCI and its products).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module C · May / June 2027".
 - Story: Keerthana, Thimmaiah and Gowri of Kadamba Bank at a wedding in Hosapete; Yallappa (cook). Case: Sabarmati Commercial Bank, Idar: Falguni, Jignesh, Damini.
@@ -52,7 +52,7 @@ N010 · R-T-G-S.
 
 > 1 C: "RTGS: RBI"
 
-N011 · And a finance company, an N-B-F-C, that is not a bank? The paper has asked which way it uses. N-E-F-T and R-T-G-S as well, through its bank.
+N011 · And a finance company, an N-B-F-C, that is not a bank? The paper has asked which systems it uses for its payments. N-E-F-T and R-T-G-S as well, through its bank.
 
 > 1 C: "NBFC pays by → NEFT and RTGS, through its bank"
 
@@ -102,7 +102,7 @@ N022 · Yallappa has it on a slip in his turban. Keerthana types. The phone in h
 
 > 1 C: "Paid in seconds"
 
-N023 · And she gets a number for it, twelve digits long, in case somebody asks later.
+N023 · And she gets a twelve-digit reference number for it, in case somebody asks later.
 
 > 1 C: "REFERENCE NUMBER: 12 digits (IMPS, UPI)"
 
@@ -140,7 +140,7 @@ N031 · In the app, the proof is the mobile number and a secret PIN, the M-PIN. 
 
 > 1 C: "At an ATM or on internet banking: mobile banking registration NOT needed"
 
-N032 · And if the money does not arrive? You had that with the bus driver. On the next day it must be back, or it costs one hundred rupees a day.
+N032 · And if the money does not arrive? You had that with the bus driver. On the next day it must be back, or the bank pays the customer one hundred rupees a day.
 
 > 1 C: "Failed IMPS: back by T + 1, then Rs 100 a day"
 
@@ -170,11 +170,11 @@ N038 · It was built by the I-D-R-B-T, the Institute for Development and Researc
 
 > 1 C: "IDRBT 2004 → NPCI, 14 DECEMBER 2009"
 
-N039 · On it you can put cash in, send money from card to card, or register your mobile. But it does not give you a personal loan.
+N039 · At an ATM on this switch, you can deposit cash, send money from card to card, or register your mobile. But it does not give you a personal loan.
 
 > 1 C: "On NFS: cash deposit, card to card, mobile registration · NOT personal loans"
 
-N040 · Now three that are new for you. The first one is for people who have only their Aadhaar number and their finger.
+N040 · Now three that are new for you. The first one is for people who have only their Aadhaar number and their fingerprint.
 
 > 1 C: "Three more"
 
@@ -316,7 +316,7 @@ N073 · Her Aadhaar number and her finger.
 
 > 1 C: "Aadhaar + fingerprint"
 
-N074 · Yallappa wipes his hands and tells it to his boy. They paid me on a Sunday night, in one breath. Up to five lakh it goes. She needed only my number and seven digits. You can do it with the phone, at the computer, even at the cash machine. And if it gets lost, it is back tomorrow.
+N074 · Yallappa wipes his hands and sums it up for his boy. They paid me on a Sunday night, in one breath. Up to five lakh it goes. She needed only my number and seven digits. You can do it with the phone, at the computer, even at the cash machine. And if it gets lost, it is back tomorrow.
 
 > 1 M: centre "C07: NPCI and its children" · "NPCI: Section 8, not for profit, ten core banks, RBI regulates" · "Not NPCI: NEFT, RTGS" · "IMPS: instant, 24 × 7, Rs 5 lakh, account + IFSC or mobile + MMID (7 digits), reference 12" · "IMPS also at ATM, internet, branch" · "NFS: IDRBT 2004 → NPCI 2009" · "AePS finger · BBPS bills (NBBL) · FASTag toll · RuPay card network"
 

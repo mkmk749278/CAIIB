@@ -1,6 +1,6 @@
 # B22 · "The Red Sign in the Lane" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · First part of B22 (NBFCs: what they are, layers, capital)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 7 of 7 past questions · last two fresh listeners 8 / 8 / 8 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B17.1, B17.2, B17.3 (NBFCs, regulation, layers, capital).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Shankramma (chilli), Mr Joseph (manager of the finance company with the red sign). Case: Sipna Commercial Bank, Dharni: Tejas, Mrs Belsare, Rafique, Melghat Finance.
@@ -28,7 +28,7 @@ N004 · The manager, Mister Joseph, has seen us through the window and calls us 
 
 > 1 C: "1. NO DEMAND DEPOSITS (no savings or current accounts)"
 
-N005 · Can you give me a cheque book? No. He is not part of the great payment system. A cheque on him does not exist.
+N005 · Can you give me a cheque book? No. He is not part of the great payment system. You cannot draw a cheque on a finance company.
 
 > 1 C: "2. NOT part of the PAYMENT AND SETTLEMENT SYSTEM: no cheques drawn on itself"
 
@@ -54,7 +54,7 @@ N010 · Shankramma has her money. Forty minutes, not twenty, but still. In a ban
 
 > 1 C: "Faster"
 
-N011 · Mister Joseph's man knows her field. He has eaten in her house. He takes her chilli as an answer to the question what she earns.
+N011 · Mister Joseph's man knows her field. He has eaten in her house. He looks at her chilli crop to judge what she earns.
 
 > 1 C: "Knows the PLACE and the people"
 
@@ -116,7 +116,7 @@ N025 · And the top floor should be empty. RBI sends a company up there only if 
 
 > 1 C: "TOP LAYER: ideally EMPTY"
 
-N026 · Two companies. One takes deposits and owns two hundred crore. The other one takes none and owns two hundred crore. On which floors do they live?
+N026 · Two companies. One takes deposits and has assets of two hundred crore. The other takes none and has assets of two hundred crore. On which floors do they live?
 
 > 1 C: "Deposit-taking, 200 crore · non-deposit, 200 crore → layers?" · H: 9 s
 
@@ -142,7 +142,7 @@ N031 · If a company mostly lends on gold, it needs twelve of the best kind.
 
 > 1 C: "GOLD LOAN company (half or more of its assets): Tier 1 at least 12 %, CRAR 15 %"
 
-N032 · And the giants of the upper floor need nine per cent in pure shares.
+N032 · And the giants of the upper floor need nine per cent in the purest form, shares and reserves. That is common equity tier one.
 
 > 1 C: "UPPER LAYER: common equity (CET1) at least 9 %"
 
@@ -238,7 +238,7 @@ N054 · From one lakh crore rupees.
 
 > 1 C: "Rs 1,00,000 crore"
 
-N055 · Four. What is the least capital adequacy for a gold loan company?
+N055 · Four. What is the minimum capital adequacy for a gold loan company?
 
 > 1 C: "4. Gold loan NBFC: minimum CRAR?" · H: 5 s
 
@@ -272,7 +272,7 @@ N062 · As much as there is in tier one.
 
 > 1 C: "100 % of Tier 1"
 
-N063 · Shankramma counts her notes under the sign, and says it to nobody in particular. He gave it to me quickly, and he takes more for it. My savings I will never bring to him. For that I go to the other ones, who need four days. Each for what he is good at.
+N063 · Shankramma counts her notes under the sign, and says it to nobody in particular. He gave it to me quickly, and he takes more for it. I will never put my savings with him. For that I go to the other ones, who need four days. Each for what he is good at.
 
 > 1 M: centre "B22: NBFCs" · "Not: demand deposits, payment system, deposit insurance" · "Edge: reach, local knowledge, speed" · "Layers: base under 1,000 crore, P2P, AA · middle: all deposit-taking, 1,000 crore+ · upper: 1 lakh crore+ · top: empty" · "CRAR 15 %, Tier 1 10 % (gold 12 %) · upper: CET1 9 % · Tier 2 up to Tier 1"
 
