@@ -5,6 +5,7 @@ Plans: `PLAN_B*.md`. **This file wins over the plans.** Machine check (`make_pla
 ## Splits (more than about eight big new ideas = two classes)
 | Class | Steps of the plan | | Class | Steps |
 |---|---|---|---|---|
+| B01 Principles, risks, borrowers | principles, borrowers | | B01b Term loan, working capital, non-fund, leasing · B01c Factoring, export credit, CP (split 25 Dec) | the rest of B01 |
 | B02 Working capital facilities and appraisal | 1-4 | | B02b Project cost, break-even, DSCR: the sums | 5-7 of B02 |
 | B03 Working capital, operating cycle, Nayak | 1-3 | | B03b Tandon, cash budget, Chore | 4-7 of B03 |
 | B04 Interest and how much one borrower may take | 1-3 | | B04b Running the loan: terms, sanction, watching | 4-7 of B04 |
