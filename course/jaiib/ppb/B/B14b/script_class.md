@@ -1,6 +1,6 @@
 # B14b · "I Only Said He Is a Good Man" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9.5 / 9.5 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9.5 / 9.5 / 9.5 / 9.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B10.1, B10.2, B10.3, B10.4 (guarantee: parties, consideration, liability).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Gurunath (signed for his friend), Prahlad (the friend, has run away). Case: Kathani Commercial Bank, Armori: Swati, Mr Uikey, Noor, Ramdas.
@@ -24,7 +24,7 @@ N003 · You had to think about that. Must we first look for Prahlad, or may we k
 
 ## Three people in it
 
-N004 · What Gurunath signed is a contract of guarantee, Section one hundred and twenty-six. If Prahlad does not pay, I pay.
+N004 · What Gurunath signed is a contract of guarantee, under Section one hundred and twenty-six of the Indian Contract Act. If Prahlad does not pay, I pay.
 
 > 1 C: "CONTRACT OF GUARANTEE, s. 126: promise to discharge the liability of a THIRD person in case of his DEFAULT"
 
@@ -112,7 +112,7 @@ N024 · Money is not the only thing. Suppose Prahlad already owed us, and we wan
 
 > 1 C: "FORBEARANCE: agreeing not to sue for a time = valid consideration"
 
-N025 · But if the loan is old, and we do nothing new for him, no new money, no waiting? Then a guarantee that somebody signs today hangs in the air.
+N025 · But if the loan is old, and we do nothing new for him, no new money, no waiting? Then a guarantee that somebody signs today hangs in the air. It is void.
 
 > 1 C: "PAST loan, nothing new → guarantee NOT valid"
 
@@ -154,7 +154,7 @@ N034 · The bank knew that the borrower's factory had closed. It said nothing, a
 
 > 1 C: "Bank hid an important fact → surety bound?" · H: 6 s
 
-N035 · No. The silence has spoiled it.
+N035 · No. The bank kept silent, and that has made it invalid.
 
 > 1 C: "Invalid"
 
@@ -184,7 +184,7 @@ N041 · Nothing. She has not failed.
 
 > 1 C: "Liability arises on default"
 
-N042 · Ramdas wants the bank to wait six months before it sues him, and his brother signs a guarantee for that. The bank waits. Is there something for something?
+N042 · Ramdas wants the bank to wait six months before it sues him, and his brother signs a guarantee for that. The bank waits. Is there valid consideration?
 
 > 1 C: "Q3. Six months' waiting = consideration?" · H: 6 s
 
@@ -238,7 +238,7 @@ N054 · Five. For whose benefit must something be done, so that the guarantee ha
 
 > 1 C: "5. Consideration: benefit to whom?" · H: 5 s
 
-N055 · For the borrower's.
+N055 · For the borrower's benefit.
 
 > 1 C: "Principal debtor, s. 127"
 
@@ -252,7 +252,7 @@ N057 · Creditor, principal debtor, surety. Second. What does co-extensive mean 
 
 > 1 C: "Memory 2: co-extensive means?" · H: 7 s
 
-N058 · That it may go to the surety at once, for as much as the borrower owes. And the last. How can a bank spoil its own guarantee?
+N058 · That it may go to the surety at once, for as much as the borrower owes. And the last. How can a bank make its own guarantee invalid?
 
 > 1 C: "Memory 3: what makes it invalid?" · H: 6 s
 

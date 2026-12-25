@@ -1,6 +1,6 @@
 # B22b · "Our Calendar on His Wall" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Second part of B22 (bank finance to NBFCs, exposure limits, factoring, leasing)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B17.4, B17.5 (bank finance to NBFCs, prudential ceilings).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Mr Joseph (finance company). Case: Gadga Commercial Bank, Paratwada: Neha, Vidarbha Gold Loans, Mr Kale, a leasing firm.
@@ -32,7 +32,7 @@ N005 · Earlier the loan was tied to his own funds: so many times his own money,
 
 > 1 C: "Old ceiling linked to his NET OWNED FUND: WITHDRAWN"
 
-N006 · But now the list of what we may not. He may not use our money to buy shares, or to lend it to people who want to buy shares in an I-P-O.
+N006 · Now here is what we may not finance. He cannot use our money to buy shares, or to lend to people who want to buy shares in an I-P-O.
 
 > 1 C: "NOT for: share purchase, IPO finance"
 
@@ -82,7 +82,7 @@ N017 · For a company that mostly gives gold loans, the limit is much lower. Sev
 
 > 1 C: "GOLD LOAN NBFC: 7.5 % of the bank's CAPITAL FUNDS (Tier 1 + Tier 2)"
 
-N018 · It can go up to twelve and a half, if the additional five go into infrastructure.
+N018 · It can go up to twelve and a half per cent, if the additional five per cent goes into infrastructure.
 
 > 1 C: "up to 12.5 % if the extra 5 % is lent on to infrastructure"
 
@@ -112,7 +112,7 @@ N024 · Mister Joseph has another idea. I sell bonds to rich people. But my name
 
 > 1 C: "Bank helps an NBFC's BOND to a better rating"
 
-N025 · We could promise to jump in for a part, if he cannot pay. Then the rating of the bond goes up. You met that before, it is partial credit enhancement.
+N025 · We could promise to pay a part, if he cannot. Then the rating of the bond goes up. You met that before, it is called partial credit enhancement.
 
 > 1 C: "PARTIAL CREDIT ENHANCEMENT (PCE): non-funded promise of the bank"
 
@@ -142,7 +142,7 @@ N031 · There are two more kinds of such companies, and the paper asks for both.
 
 > 1 C: "FACTOR (NBFC-Factor): buys RECEIVABLES"
 
-N032 · There is an Act for that, from twenty eleven. It can buy them with recourse, then the factory must help if the buyer does not pay. Or without.
+N032 · There is an Act for that, from twenty eleven. It can buy them with recourse. Then the factory must pay it back if the buyer does not pay. Or without recourse. Then the factor bears the loss.
 
 > 1 C: "FACTORING REGULATION ACT 2011 · WITH or WITHOUT recourse"
 
@@ -252,7 +252,7 @@ N057 · As an expense.
 
 ## From memory
 
-N058 · Mister Joseph loosens his tie, and three things. One. Name three things for which a bank may not lend to him.
+N058 · Mister Joseph loosens his tie, now tell me three things. One. Name three things for which a bank may not lend to him.
 
 > 1 C: "Memory 1: three forbidden purposes?" · H: 9 s
 

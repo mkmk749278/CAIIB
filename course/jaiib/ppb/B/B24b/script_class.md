@@ -74,7 +74,7 @@ N015 · No. He has never repaid a Tarun loan.
 
 ## For whom, and who carries the risk
 
-N016 · Behind Kotresh stands a farmer, with a full mouth. Can I have that for my maize? No. It is for work outside the field. For the field there is the Kisan Credit Card.
+N016 · Behind Kotresh stands a farmer, still chewing. Can I have that for my maize? No. It is for work outside the field. For the field there is the Kisan Credit Card.
 
 > 1 C: "NOT for crop loans"
 
@@ -82,7 +82,7 @@ N017 · But things close to the farm are allowed. Hens, milk cows, bees.
 
 > 1 C: "YES: non-farm work + allied activities: poultry, dairy, beekeeping"
 
-N018 · And who helps the bank, if the cart is stolen and he cannot pay? You know the idea from Sumangala. Here it is a fund of its own, the Credit Guarantee Fund for Micro Units.
+N018 · And who helps the bank, if the cart is stolen and he cannot pay? You know the credit-guarantee idea from Sumangala. Here it is a separate fund, the Credit Guarantee Fund for Micro Units.
 
 > 1 C: "CREDIT GUARANTEE FUND FOR MICRO UNITS (CGFMU): covers PMMY loans up to Rs 20 lakh"
 
@@ -200,7 +200,7 @@ N045 · Now you. Her neighbour is a man of the general category, in the same vil
 
 > 1 C: "General, village, 10 lakh → subsidy? own money?" · H: 12 s
 
-N046 · Two lakh fifty thousand is the gift, one lakh he brings.
+N046 · His margin money subsidy is two lakh fifty thousand, and he brings one lakh himself.
 
 > 1 C: "25 % = Rs 2.5 lakh · 10 % = Rs 1 lakh"
 
@@ -218,7 +218,7 @@ N049 · Her project costs twenty lakh. She looks at her feet. Then Keerthana has
 
 > 1 C: "20 lakh → class VIII needed · 9 lakh → not"
 
-N050 · Then she must go to a training of at least two weeks, before the gift comes. How to keep books, how to sell.
+N050 · Then she must complete at least two weeks of training before the subsidy is released. How to keep books, how to sell.
 
 > 1 C: "EDP TRAINING (Entrepreneurship Development Programme): at least TWO WEEKS, mandatory"
 
@@ -294,7 +294,7 @@ N067 · The Khadi and Village Industries Commission.
 
 > 1 C: "KVIC"
 
-N068 · Two. From which two schemes was it made?
+N068 · Two. Which two older schemes were joined to make it?
 
 > 1 C: "2. PMEGP = merger of?" · H: 7 s
 
@@ -332,7 +332,7 @@ N076 · The gas lamp is off, and three things. One. The four names, from the bab
 
 > 1 C: "Memory 1: four names?" · H: 8 s
 
-N077 · Shishu, Kishore, Tarun, Tarun Plus. Second. A woman in a village: which gift, and which own share?
+N077 · Shishu, Kishore, Tarun, Tarun Plus. Second. A woman in a village: how much subsidy does she get, and how much must she bring herself?
 
 > 1 C: "Memory 2: special, rural?" · H: 7 s
 

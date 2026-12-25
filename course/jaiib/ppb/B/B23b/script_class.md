@@ -1,6 +1,6 @@
 # B23b · "Four Hundred Jars" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c2 ONE MORE LISTENER DUE (lock taken back 25 Dec 2026: one of its two reports named no fault)** · 5 of 5 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
+- Status: **c2.1 LOCKED (25 Dec 2026)** · 5 of 5 past questions · last two fresh listeners 9 / 8.5 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B18.5 to B18.8 (delayed payments, facilitation council, bank finance, policy support).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module B · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Nagaveni (pickles), Mister Shetty (purchase manager of the big shop). Case: Painganga Commercial Bank, Risod: Vaishali, Rehan, Vandana.
@@ -154,11 +154,11 @@ N034 · The banks also have a target to grow. Their loans to micro and small ent
 
 > 1 C: "Target: credit to micro and small + 20 % A YEAR"
 
-N035 · And of this pot, sixty per cent should reach the micro ones. Otherwise all the money would go to the bigger of the small.
+N035 · And of all these loans, sixty per cent should reach the micro ones. Otherwise most of the money would go to the larger ones.
 
 > 1 C: "Share of MICRO: 60 % of lending to micro and small"
 
-N036 · Keerthana opens the list of people who owe Nagaveni money. Those are her debtors. We lend against them too. But the shop in Ballari was ten weeks old. How old may such a bill be?
+N036 · Keerthana opens the list of people who owe Nagaveni money. Those are her debtors. We lend against them too. But the bill for the shop in Ballari was ten weeks old. How old may such a bill be?
 
 > 1 C: "DEBTORS (customers who still have to pay) as cover for working capital"
 
@@ -196,11 +196,11 @@ N044 · It is planned for fifty thousand crore rupees. Ten thousand of that come
 
 > 1 C: "Rs 50,000 CRORE = 10,000 Government + 40,000 private funds"
 
-N045 · And a new thing for the smallest ones, since May twenty twenty-six: a credit card for micro enterprises.
+N045 · And something new for the very small ones, since May twenty twenty-six: a credit card for micro enterprises.
 
 > 1 C: "CREDIT CARDS FOR MICRO ENTERPRISES: launched 25 May 2026"
 
-N046 · Who watches over all this? A National Board under the Minister. It must meet at least once in three months.
+N046 · And over all this there is a National Board, with the Minister at its head. It must meet at least once in three months.
 
 > 1 C: "NATIONAL BOARD FOR MSME: at least once in 3 MONTHS"
 
@@ -294,7 +294,7 @@ N067 · Up to twenty lakh rupees.
 
 ## From memory
 
-N068 · The jar is still on the counter, so three things. One. How many days without a written date, and how many with one?
+N068 · The jar is still sitting on the counter, now tell me three things. One. How many days without a written date, and how many with one?
 
 > 1 C: "Memory 1: days?" · H: 6 s
 
