@@ -1,6 +1,6 @@
 # A18 · "The Voucher That Came Back: What People Need" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **SECOND LISTENER DUE (25 Dec 2026)** · heard: r1 Gemini 3 7/9/9/9; r2 Gemini 4 9/9/9/9 · a lock needs two different Geminis at 8+; c4 was locked (25 Dec 2026) · fresh listener clarity / flow / exam 9 / 9 / 9 (r2); every point fixed
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 4 r2: 9 / 9 / 9 / 9 · Gemini 1 r3: 8.5 / 9 / 9 / 9; their points mended
 - Syllabus: A5.5 (part 1) — Motivation: content theories.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
 - Story: Mandovi Bank, Hubballi (Ranjani, Desai, Shilpa, Akash, Ketan, Harsha, Ganapati); see `story_A.md`. Case: Araku Commercial Bank, Paderu (Lavanya, Somesh, Yamini).
@@ -92,7 +92,7 @@ N023 · Two things are different from Maslow. You can have all three needs at th
 N024 · And you can go down again. This is called frustration and regression. Remember this one. Shilpa applies for the promotion, three times, and three times she is told no. Now she no longer talks about learning. She talks about more salary, and she wants a better chair.
 > 4 C: "FRUSTRATION-REGRESSION: a blocked higher need → stronger demand for a lower one"
 
-N025 · So if good people suddenly quarrel about small money, perhaps it isn't the money. Perhaps something is closed at the top.
+N025 · So if good people suddenly quarrel about small money, perhaps it isn't the money. Perhaps the way up is closed for them.
 > 4 S: a closed door at the top of a staircase
 
 N026 · Now sort three things. A clean, safe room and a fair salary. A team in which people like each other. And a course that opens new doors. E, R or G?
@@ -107,7 +107,7 @@ N027 · Existence, relatedness, growth.
 N028 · And now the man whom the examiner loves most. Frederick Herzberg asked about two hundred engineers and accountants in Pittsburgh. Tell me about a day when you were really happy at work. And about one when you wanted to throw everything away.
 > 5 C: "HERZBERG, 1959 · about 200 accountants and engineers, Pittsburgh · critical incidents"
 
-N029 · You would expect the same things, only turned round. But they spoke about different things. Angry, they spoke about the boss, the rules, the salary, the heat in the room.
+N029 · You would expect the same things, only turned round. But they spoke about different things. When they were angry, they spoke about the boss, the rules, the salary, the heat in the room.
 > 5 C: "Unhappy because of: policy · supervision · SALARY · working conditions · relations · security · status"
 
 N030 · And when they were happy, they spoke about the work itself. I did it. They noticed me. They trusted me with it. I moved up.
@@ -131,7 +131,7 @@ N035 · A second pair is just as nasty. Status, the big car, is hygiene. Recogni
 N036 · The theory has several names, and they were asked four times. Two-factor theory. Motivation-hygiene theory. And also, satisfier and dissatisfier theory. It is always Herzberg.
 > 5 C: "TWO-FACTOR = MOTIVATION-HYGIENE = SATISFIER-DISSATISFIER theory"
 
-N037 · What does Ranjani do with this? First she has the fan repaired. And then she gives people work which is bigger, not just more. Ten files instead of five, that is only job enlargement. But if Shilpa may decide on them herself, that is job enrichment.
+N037 · What does Ranjani do with this? First she has the fan repaired. And then she gives people work which is bigger, not just more. Ten files instead of five, that is only job enlargement. But if Shilpa gets the power to decide on them herself, that is job enrichment.
 > 5 C: "1. fix hygiene · 2. add motivators: JOB ENRICHMENT (more responsibility) ✗ job enlargement (more of the same)"
 
 N038 · Which one is not a hygiene factor? Job security, status, responsibility, or the salary?
@@ -155,7 +155,7 @@ N042 · One wants to win against a task. It should be hard, but possible, and he
 N043 · One wants to be liked. He would never spoil the mood in a team. The need for affiliation, for belonging.
 > 6 C: "nAff: NEED FOR AFFILIATION: harmony, acceptance"
 
-N044 · And one wants to move people. He wants to have a say. The need for power. That isn't a bad thing. In a big organisation, good managers often have much of it, and not so much of the wish to be liked.
+N044 · And the third one wants to lead people, and to have a say. The need for power. That isn't a bad thing. In a big organisation, good managers often have much of it, and not so much of the wish to be liked.
 > 6 C: "nPow: NEED FOR POWER: influence, control · big organisations: high nPow + low nAff = effective manager · high nAch: entrepreneurs"
 
 N045 · Three times they asked which one does not belong here. Achievement, affiliation, power, appreciation?
@@ -200,7 +200,7 @@ N055 · Now a five-mark case study from the coffee hills. The Araku Commercial B
 N056 · Somesh, a clerk, says honestly, before, I was angry. Now I am not angry any more. That is all. And Yamini wanted to lead the new coffee loan desk. She was refused twice. Since then, she only asks about the canteen and her allowance.
 > 8 C: "Somesh: 'not angry any more, that is all' · Yamini: refused the coffee loan desk twice, now asks about canteen and allowance"
 
-N057 · Question one. By Herzberg, what kind of factor is the salary?
+N057 · Question one. According to Herzberg, what kind of factor is the salary?
 > 8 C: "1. Salary → Herzberg?" · H: 5 s
 
 N058 · A hygiene factor.
