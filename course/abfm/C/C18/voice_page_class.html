@@ -1,0 +1,150 @@
+<title>C18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Grandfather's mill + Three less one is four + Expensive apart, cheap together + A slice on the stock exchange + Three times split + So that the State doesn't share in it + Dividing the old price and the old loan + And if there's money left over? + Case: Sahasralinga Group + Six peppercorns + Six words apart (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "The spice mill in Sirsi was bought by the old grocer himself, says Nazeer. It smells of pepper there, as far as the bus stand. And it loses forty lakh a year. Padmini asks why he's keeping it. He thinks for a long time. Because of the smell. For four classes we put things together. Today we take them apart. There are six words for that, spin-off, split-off, split-up, and three more. The exam asked at least twenty-five times about them. They all sound the same, and they aren't. Three brothers have one shop together, for cloth, medicines and tyres. Separately, each one would earn more. How can this be, less together than alone? They're in each other's way. The boss understands cloth, and decides about tyres. That's reverse synergy. The stock exchange sees it, and gives such mixed firms a lower price. What's this called, conglomerate premium or conglomerate discount? Discount. So it can be worth more when you let go. The simplest way is to sell a part to a stranger, for cash. A sell-off, or a partial sell-off. Is it only firms in trouble that do this? No. Healthy firms do it too. So why would a company sell a mill? Which three reasons can you find? It makes losses. The company needs cash, to pay off a loan for example. Or it simply doesn't fit any more. And sometimes the competition office demands it. And now a sum that shows how selling can make the shareholders richer. A group earns fifty crore of EBITDA, and the market pays six times for it. One of its divisions earns ten of these. Somebody offers nine times for the division. What does he pay? Ninety crore. It's sold as a whole, for one lump sum. What's the word for such a sale? Slump sale. The net worth of the division is fifty. So the gain? Forty crore. The question gives a tax rate of twelve and a half per cent. How much tax is that? Five. Now the short way. Inside the group, these ten crore were worth six times, so sixty. Outside, ninety. And five goes to the State. How much richer are the shareholders? Twenty-five crore. Nobody's sold one more packet for that. Second way. You keep the division, but take it to the stock exchange, and sell a fifth of it to the public. The money comes in, and you still give the orders. That was the most asked word in this whole chapter. Equity carve-out. Say it once more by yourself. One firm sells the whole mill to a stranger for cash. Another sells twenty per cent of its subsidiary in an IPO, and keeps the control. What are the two called? The first a sell-off. The second, an equity carve-out. Then a tricky one came. A group lists thirty per cent of its battery business. It gets cash. The market gives the business a price of its own. The group keeps control. And, last option, the group is now completely free of all its risk. Which of the four is wrong? The last. Whoever keeps seventy per cent keeps the risk as well. But to whom does the money go? Two cases. The subsidiary has eighty lakh shares, all with the parent. Now it prints twenty lakh new ones for the public. Who gets the cash? The subsidiary. And the parent hasn't sold anything. It has eighty of a hundred. What part is that? Eighty per cent. Now the other case. No new shares, but the parent sells twenty lakh of its own. Who gets the cash, and what part does it keep? The parent, and it keeps sixty of eighty. Seventy-five per cent. And because it's sold something, it pays tax on its gain. Third way, without any stranger and without cash. The company simply gives the shares to its own shareholders. That's what demerger means, one big firm is divided into several independent ones. And here come the three splits. Spin-off. You have a hundred shares of Malnad, the parent. On Monday you find new shares of the mill in your account as well, and you've paid nothing. What happens to your old hundred? They stay with you. So now you own two firms, and no money has moved. Split-off. Now you must choose. If you want shares of the mill, what must you give away for them? Some of your old ones. It's a swap. So afterwards, some have only the mill, and some only Malnad. Split-up. The whole firm is divided into two or three new ones. What happens to the old firm? It's gone. Dissolved. Often it's a family that divides itself this way. Off, one goes off and the old one stays. Up, broken up, and nothing's left. Now try. A conglomerate hands its solar division as a firm of its own to its shareholders, each one according to his shares. Which of the three? Spin-off. A demerger. And at the same firm the choice in the options was, spin-off or carve-out. By what do you tell them apart at once? By the cash. Carve-out, money comes in from the public. Spin-off, none. A demerger can be free of tax. It has to go through the tribunal, by the same doors as a merger, and keep four conditions. First, it must be a real business that's running. Would a piece of land alone do? No. Second, everything that belongs to it goes along, all the assets and the debts. At what value, market or book? At book value. Third, the shareholders get shares, each by his part. And cash instead of shares? Then it isn't free of tax any more. And fourth, not all shareholders must go along. How many must, by value? Three quarters of the value. And are the new shares in your account a dividend, on which you pay tax? No. The law says so explicitly. Two things still have to be divided. The first is yours. You once paid one lakh sixty thousand for your shares. Now you've two kinds. What did the new ones cost? The law goes by the books. The whole firm had a net worth of eight hundred crore, and two hundred of it moved. What part is that? A quarter. And a quarter of one lakh sixty thousand? Forty thousand. For the old shares, one lakh twenty thousand stays. The second worry is the bank's, so Akash bends over the sheet. The firm had a loan of three hundred crore for everything together. Which part of it goes along? Here one looks at the assets. Fifteen hundred crore in all, and four hundred fifty go. What part of the loan goes along? Thirty per cent, so ninety crore. If the assets were once written up by revaluation, that doesn't count. And a loan that was taken only for the mill's machines? That goes along whole. Two divisions, two different bases. For the shareholder, which base do you use? The net worth or all the assets? The net worth. For the loan, all the assets. Suppose Nazeer sells the mill, and doesn't need the money. Then the firm can buy back its own shares. From what may it pay for that? From its free reserves, or from the securities premium. And may it bring out new shares of the same kind, and pay with that money? No. The same kind, no. Only shares of another kind. Otherwise you'd be going round in a circle. How much? The board alone may go up to ten per cent of capital and free reserves. And with a special resolution of the shareholders? Twenty-five. And after the buy-back, how many rupees of debt may stand against each rupee of its own? Two to one. And then one year of rest before the next. And over the stock exchange? Many books say, abolished since twenty twenty-five. SEBI has allowed it again, since August twenty twenty-six. At most sixty-six trading days. Can the promoters sell their shares there too? No. Five marks from Yellapur. The Sahasralinga Group makes cloth and chemicals. The cloth earns sixty crore of EBITDA, the chemicals ninety. The market gives six times for the whole. Pure cloth firms get ten times, and pure chemical firms five. Fathima Bi owns shares, Digambar is the finance head. Question one. What's the group worth today? Nine hundred crore. Question two. And what would the two be worth apart? Six hundred and four hundred fifty. One thousand fifty. Question three. What's this difference of one hundred fifty called? The conglomerate discount. Question four. Two new firms are made from it, and the old one is dissolved. What's this form called? Split-up. Question five. Forty per cent of the shareholders are to get cash instead of shares. Does it stay free of tax? No. Only sixty per cent would go along, and it needs seventy-five. Six peppercorns, small and sharp. One. Keep the old, get the new, no cash. What is it? Spin-off. Two. Give up the old, get the new. And this one? Split-off. Three. Twenty-five per cent to the public, control stays. What's that called? Equity carve-out. Four. A unit is sold whole to a stranger, for one sum. Which sale is it? Slump sale. Five. How much may the board buy back without asking the shareholders? Ten per cent. Six. In a demerger free of tax, how many by value must go along? Seventy-five per cent. Hide the board with your hand. There's a stranger who pays, there's the public, and there are your own shareholders. Which words belong to whom? The stranger, sell-off and slump sale. The public, carve-out. Your own, spin-off, split-off and split-up. Think of a group whose name everybody knows, and which split itself in the last few years. Look up whether the shareholders got new shares, or had to pay for them. Then you know the word. Nazeer telephones Sirsi. The man who's worked there for forty years would like to buy the mill himself. Nazeer listens, and his voice becomes quite soft. Good, he says. But keep the smell. Then he puts the phone away, and pulls his chair up to the table. So, Rohini. The price. She's got her pencil ready already."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

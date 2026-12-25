@@ -1,0 +1,150 @@
+<title>B02b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B02b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/B/B02b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "A paper with little coupons + An owner or a creditor? + Who looks after sixty thousand people? + A family with many cousins + What do they cost? + What is the old paper worth? + Case: Jogimatti Cables, Chitradurga + Six stamps to cut off + Three papers side by side (N001–N077)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N077", "text": "Dattatreya has cleaned out a drawer, and he found a paper from his father. In the middle is a picture of a steel plant, and along the edge small squares, like stamps. Three are cut off. Every half year his father cut off a square, took it to the company, and got his interest for it. That is why the interest on such a paper is called a coupon even today. It is a debenture. You borrow, but not from one bank. You cut the loan into small pieces, a thousand rupees each, and sell them to many people. Shailaja still needs six crore. So sixty thousand such pieces. And none of those sixty thousand would come and look into her workshop. Whoever holds such a paper, what is he? He isn't an owner. He is a creditor. The company owes him something. So he gets his interest whether the year was good or bad. And he gets it before all shareholders. And for the company, interest is a cost and saves tax. And may he vote? No. Section seventy-one, sub-section two, puts it very plainly. No debenture with a vote. Even one that turns into a share later must wait until then. What is a debenture exactly? Section two, sub-section thirty. This number was asked. Debenture stock, bonds, and any other paper by which a company owes money. And now comes the most important half of the sentence. Whether it is secured or not. In American books a debenture is always without security. In India both are possible. And exactly there the exam sets its trap. Three sentences. Debentures are always unsecured. The holders are creditors. They get a fixed interest. Which are right? The second and the third. Suppose Shailaja doesn't pay. One of the sixty thousand can't do much alone. So somebody watches for all of them, the debenture trustee. Above how many people must there be one? If the company offers the debentures to more than five hundred people, or to the public. Then he must be there before the issue. And what was promised is in a long paper, the trust deed. How much interest, how long, which security, and what the company may not do meanwhile. In foreign books it is called an indenture. If there is a security, it must be large enough for the principal and the interest. And such a secured debenture may run for ten years at the most. Thirty in infrastructure. Ten and thirty here, twenty and thirty for preference shares. Write that down side by side. And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve. Today a listed company, a bank, or a registered finance company needn't. Other companies still set aside ten per cent. More than how many people make a trustee a must? And how long may a normal secured debenture run? Five hundred. Ten years. There are many kinds, but you always ask only one question. Is your name recorded somewhere? If it does, in a book of the company, it is registered. If not, it belongs to whoever has it in his hand. Bearer. Can it become a share? Then it is convertible, fully or partly. For this, the shareholders must agree by special resolution. Does it pay interest at all? One doesn't. You buy it for six hundred, and years later you get a thousand. The gain is the difference. A zero-coupon bond. And who comes first, if things go wrong? A subordinated debenture stands behind the other lenders, so it pays more interest. But it still stands before all shareholders. And now the one that was asked four times. The call option. The interest in the country falls, and Shailaja thinks, I could borrow more cheaply now. May she pay back the old ones early? If a call was agreed, yes. And if the holder may give his back early, it is a put. He does so when interest rises, for then he gets more elsewhere. So who holds the call, the company or the buyer? The company. Back to Shailaja's pumps. What does such a debenture really cost her? Dattatreya reckons, one piece for a thousand rupees, ten per cent interest. That's one hundred rupees a year. But the interest saves tax. At twenty-five per cent, she really pays only seventy-five. Nine hundred and sixty rupees arrive, a thousand go back after eight years. Forty rupees lost, spread over eight years, that's five a year. So eighty. And on average she had nine hundred and eighty. Eighty by nine hundred and eighty. Eight point two per cent. You know this way already, from the preference shares. Only one thing is new. Here the tax comes off first. Now you. Interest one hundred and twenty, tax twenty-five per cent. Nine hundred and fifty arrive, one thousand and fifty go back, after ten years. What is the cost? Ninety, plus ten, is one hundred. The average is a thousand. Ten per cent. Tejas is still looking at the paper with the coupons. If somebody wants to sell such a thing today, he asks, for how much? That was the next most frequent question. A paper pays two things. Each year its coupon. And at the end, once, the thousand. Both of them you bring back to today, with the interest that people want today. One paper pays a hundred rupees a year, for five years. But today the people want twelve per cent. The present value factors are given in the exam question. A hundred times three point six zero five, three hundred and sixty. Plus a thousand times zero point five six seven, five hundred and sixty-seven. So nine hundred and twenty-seven. Less than a thousand. Is that plausible? Yes. The paper pays only ten, but the world wants twelve. So nobody gives the full price. And the other way round, it is the same. If the paper pays more than the world wants, it costs more than a thousand. And if both are equal, exactly a thousand. Now you. A debenture of one thousand pays eighty rupees a year, for three years. People want ten per cent. The factors are two point four eight seven, and zero point seven five one. What is it worth today? One hundred and ninety-nine, plus seven hundred and fifty-one. Nine hundred and fifty rupees. Check it with the rule. Eight is less than ten, so it must be less than a thousand. Right. And if it pays twice a year, as with the father's stamps? Then take half the coupon, half the rate, and twice as many periods. And one trap more. The coupon is always reckoned from the thousand printed on it, never from today's price. Five marks from the town with the stone fort. Roopa leads Jogimatti Cables. The company isn't listed. She wants to sell debentures for twenty crore to eight hundred people. Secured, for twelve years, eleven per cent. Her adviser Fayaz has added two sentences. The holders get a vote each. And if interest falls, the holders may use the call option. Question one. Does she need a trustee? Yes. More than five hundred. Question two. What is wrong with the twelve years? Secured ones may run for ten at most. She makes cables, not roads. Question three. Correct Fayaz's two sentences. No votes for debentures. And the call belongs to the company. Question four. How much must be kept in the redemption reserve? Ten per cent. Two crore. Question five. In one year people want fourteen per cent. Is her paper then above or below par? Below. Dattatreya takes the scissors. For each right answer you may cut off one stamp. One. Which section says what a debenture is? Two, sub-section thirty. Two. And which one forbids the vote? Seventy-one, sub-section two. Three. Interest falls. Who uses his option, the company or the holder? The company, the call. Four. A paper which pays no interest at all? A zero-coupon bond. Five. A bearer debenture. How does it change its owner? By simply handing it over. Six. A listed company, how much redemption reserve? None. Lean back. A share, a preference share, a debenture. Who may vote? The share, always. The preference share, after two years without dividend. The debenture, never. And on which of the three does the company save tax? Only on the interest of the debenture. Do it once with your own numbers. A thousand, nine per cent, two years, and people want ten. Dattatreya lays the old paper back into the drawer. The steel plant doesn't exist any more. But my father got every stamp, he says. Shailaja has written three numbers on the back of an envelope. Eight point two, nine, and fourteen. And if somebody wanted interest now and a piece of the company later, she asks? For that there's also a paper, says Tejas. Today there is one for almost everything."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

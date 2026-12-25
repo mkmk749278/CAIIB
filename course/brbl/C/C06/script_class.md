@@ -1,6 +1,6 @@
-# C06 · "Sixty Days on One Page" · CLASS EDITION (r1, with cue sheet)
+# C06 · "Sixty Days on One Page" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C4.6, C4.13, C4.17, C4.21–C4.25, C6.1 (notice and reply).
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -75,7 +75,7 @@ N018 · The debt. The mill is the asset.
 
 ## What must be on it?
 
-N019 · Now the letter. It only goes out when the account is an N-P-A. Two things have to be on it, otherwise it's worth nothing. The first is the amount. And the second?
+N019 · Now the letter, the demand notice under section thirteen, two. It only goes out when the account is an N-P-A. Two things have to be on it, otherwise it's worth nothing. The first is the amount. And the second?
 > 4 C: "s. 13(3): the notice must state 1 AMOUNT payable · 2 ?" · H: 6 s
 
 N020 · Which property the bank wants to use. Exactly, with the plot number and the machines. Not just, your assets.

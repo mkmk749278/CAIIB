@@ -1,6 +1,6 @@
-# C10 · "Eleven Twenty in the Morning" · CLASS EDITION (r1, with cue sheet)
+# C10 · "Eleven Twenty in the Morning" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C4.7, C7.1–C7.8 — the Central Registry, filing, fees, satisfaction.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Fathima, the bank's lawyer (she); the Town Co-operative Bank also has a mortgage on Shivappa's mill, registered two years after ours; see `story_C.md` and `C_status.md`.

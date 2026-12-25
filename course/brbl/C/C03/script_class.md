@@ -1,6 +1,6 @@
-# C03 · "Nine Women and a Sewing Machine" · CLASS EDITION (r1, with cue sheet)
+# C03 · "Nine Women and a Sewing Machine" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 8 / 9 / 9 (r2), their points mended
 - Syllabus: C2.1, C2.2 (first half) — MSMED Act: who is micro, small, medium; supplier; working capital.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSME limits from 1 April 2025; MSMED (Amendment) Act, 2026 from 15 October 2026; old figures as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags, nine women (she); see `story_C.md` and `C_status.md`.
@@ -171,7 +171,7 @@ N047 · One point two five. Above five crore, banks take a stricter method, and 
 
 ## Is the shed perhaps his?
 
-N048 · Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. Paid-up capital of fifteen crore. From where on?
+N048 · Before a bank gives a loan, it must also know who really controls the firm. So Savitri has one last question, and it sounds unfriendly. Does the shed perhaps belong to Shivappa's wife? If somebody in the family holds a good part of a firm, the banking law calls it a substantial interest. In a company, that's more than ten per cent of the capital, or more than two crore, whichever is less. Paid-up capital of fifteen crore. From where on?
 > 7 C: "SUBSTANTIAL INTEREST ( Banking Regulation Act ): > 10% of paid-up capital or ₹2 crore, whichever is LESS · paid-up ₹15 crore → ?" · H: 9 s
 
 N050 · One and a half crore. It's less than two.

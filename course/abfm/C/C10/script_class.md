@@ -1,6 +1,6 @@
-# C10 · "The Name on the Carton" · CLASS EDITION (r1, with cue sheet)
+# C10 · "The Name on the Carton" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C4.1, C4.2, C4.3 — Special cases of valuation: intangibles and brand, human resources, real estate and REITs.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kudla Foods Limited, Mangaluru: Rohini Shenoy (founder, she); Nazeer of Malnad Provisions (he); Padmini, registered valuer (she); Akash of Mandovi Bank (he); see `story_C.md` and `C_status.md`.
@@ -24,7 +24,7 @@ N002 · A bus ticket that's worth more than the roasters. But how much? And what
 N003 · First a list, the way it was asked ten times. Software. A patent. A brand name. And insurance paid in advance. Which of them is not an intangible asset?
 > 2 C: "NOT an intangible asset? software · patent · brand · INSURANCE PAID" · H: 6 s
 
-N004 · The insurance. That's a prepaid expense, a current asset. One has paid, and still has something to get for it.
+N004 · The insurance. That's a prepaid expense, a current asset. You've already paid, and you still have a benefit coming for it.
 > 2 C: "INSURANCE PAID = PREPAID EXPENSE → CURRENT ASSET"
 
 N005 · And in another paper, plant and machinery was among them. Is that intangible?
@@ -33,19 +33,19 @@ N005 · And in another paper, plant and machinery was among them. Is that intang
 N006 · Of course not. If it falls on your foot, it's tangible.
 > 2 C: "✗ PLANT AND MACHINERY = TANGIBLE ( Ind AS 16 )"
 
-N007 · The standard for this has the number thirty-eight. An intangible asset, it says, has no physical substance, isn't money, and can be identified. That means one could sell it alone, or a contract or a law stands behind it.
+N007 · The accounting standard for this is Ind AS thirty-eight. An intangible asset, it says, has no physical substance, isn't money, and can be identified.
 > 2 C: "Ind AS 38: IDENTIFIABLE · NON-MONETARY · WITHOUT PHYSICAL SUBSTANCE · identifiable = SEPARABLE or from CONTRACTUAL / LEGAL RIGHTS"
 
-N008 · And it must be likely to bring something, and one must know what it cost. And one must control it. So others must be kept away from it. Does Rohini control Karim?
+N008 · That means you could sell it on its own, or a contract or a law stands behind it. It must be likely to bring future benefits, and you must know what it cost. And you must control it. So you must be able to keep others away from it. Does Rohini control Karim?
 > 2 C: "+ FUTURE BENEFITS probable · COST reliably measured · CONTROL: can keep others out → staff?" · H: 6 s
 
 N009 · No. He can go tomorrow. That's why no worker stands in a balance sheet, however good he is.
 > 2 C: "✗ skilled STAFF and training: no control"
 
-N010 · Now her brand. She built it up herself, over twenty years. May she write it into her balance sheet?
+N010 · Now her brand. She built it up herself, over twenty years. The standard says that what you have built up yourself, a brand, a customer list, goodwill, stays out of the books, because nobody can say what exactly it cost. May she write it into her balance sheet?
 > 2 C: "SELF-MADE brand on the balance sheet?" · H: 5 s
 
-N011 · No. Not the brand, not the goodwill, and not her customer list either. If Nazeer buys Kudla, though, then he may write the brand into his. Bought, yes. Self-made, no.
+N011 · No. And if Nazeer buys Kudla, he may write the brand into his, because he has paid a price for it. Bought, yes. Self-made, no.
 > 2 C: "INTERNALLY GENERATED brand, goodwill, customer lists: ✗ not recognised · ACQUIRED in a business combination: ✓ at fair value"
 
 N012 · And this has a strange effect. Everything Rohini spent on advertising went straight into costs. So her capital looks too small. But good advertising brings something for years, like a roasting machine does. So does Damodaran treat it like a yearly cost, or like a machine?
@@ -63,10 +63,10 @@ N014 · Three ways lead to it, and you know them from the milk scooter. What did
 N015 · The first one, adding up all the advertising of the last twenty years. Think of an advertisement that everybody laughed about, and nobody bought anything. What's wrong with this way?
 > 3 C: "COST approach: add up past advertising → weakness?" · H: 7 s
 
-N016 · What was expensive needn't be worth anything. And nobody knows which part of it served the brand, or how long a brand lives.
+N016 · Something expensive doesn't have to be worth anything. And nobody knows which part of it served the brand, or how long a brand lives.
 > 3 C: "✗ how much of it built the BRAND? · ✗ how long does it LIVE? · cost ≠ value"
 
-N017 · The second one, one compares. A bag with a name, and the same nuts in a bag without one. How much more do people pay for the name?
+N017 · In the second approach, you compare. A bag with a name, and the same nuts in a bag without one. How much more do people pay for the name?
 > 3 C: "MARKET approach: BRANDED vs GENERIC"
 
 N018 · And the third is the one with the sum. Imagine the name didn't belong to Rohini. Then she'd have to pay for it, on each bag, four rupees of every hundred. A royalty. As it does belong to her, she saves that, the exam calls this relief from royalty. So the name is worth what one doesn't have to pay.
@@ -138,7 +138,7 @@ N037 · And if everything depends on one person? If Rohini goes, half of the dea
 N038 · Down. This is the key-person discount.
 > 5 C: "KEY-PERSON DISCOUNT"
 
-N039 · Can one do something about it? One pays her a part of the price only later, if things go well. A bonus for staying. And she promises not to open a second factory across the road.
+N039 · Can a buyer do something about it? You pay her part of the price only later, if things go well. A bonus for staying. And she promises not to open a second factory across the road.
 > 5 C: "EARN-OUT · RETENTION BONUS · NON-COMPETE"
 
 N040 · Shares promised to the staff count too, the ESOP. No money leaves the firm. So do they cost nothing?
@@ -180,7 +180,7 @@ N050 · And the interest on the loan for the house, does that come off as well?
 N051 · No. The house is worth the same, no matter how one pays for it. Depreciation doesn't come off either.
 > 6 C: "✗ NOI is BEFORE interest, depreciation and income tax"
 
-N052 · And this income one divides by the return that such houses usually bring. The capitalisation rate, short, cap rate. Here, eight per cent. So what's the building worth?
+N052 · And you divide this income by the return that such properties usually bring. The capitalisation rate, short, cap rate. Here, eight per cent. So what's the building worth?
 > 6 C: "60 lakh ÷ 8% = ?" · H: 8 s
 
 N053 · Seven hundred fifty lakh. Seven and a half crore.
@@ -213,7 +213,7 @@ N060 · Real Estate Investment Trust.
 N061 · From the profit, depreciation goes off each year, although the house isn't getting any worse. Would you take price to earnings there?
 > 7 C: "REIT → P/E?" · H: 6 s
 
-N062 · No. The depreciation spoils it. One adds it back, and takes off the profit from houses sold. This is called funds from operations, F-F-O.
+N062 · No. The depreciation spoils it. You add depreciation back, and subtract the profit from properties sold. This is called funds from operations, F-F-O.
 > 7 C: "FUNDS FROM OPERATIONS ( FFO ) = NET INCOME + DEPRECIATION − GAINS ON PROPERTY SALES"
 
 N063 · Net income forty, depreciation twenty-five, and a house was sold with a profit of five. What are the funds from operations?
@@ -234,7 +234,7 @@ N067 · And whoever has all his money in a single house carries all of its risk.
 N068 · Zero point eight.
 > 7 B: "TOTAL BETA = 0.8"
 
-N069 · And that one can't sell it quickly, one may put that into the rate. Or take it off the price. And both?
+N069 · And because you can't sell it quickly, you can put that penalty into the discount rate. Or take it off the price. And both?
 > 7 C: "Illiquidity: premium in the RATE, or discount on the VALUE, or both?" · H: 5 s
 
 N070 · Never. Punish it only once.
@@ -321,7 +321,7 @@ N093 · Five. What replaces the profit in a REIT's price ratio?
 N094 · Funds from operations.
 > 9 C: "FFO"
 
-N095 · Six. A patent that earns nothing yet. How does one value it?
+N095 · Six. A patent that earns nothing yet. How do you value it?
 > 9 C: "Q6. Idle patent → ?" · H: 4 s
 
 N096 · As an option.

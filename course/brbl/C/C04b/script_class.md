@@ -1,6 +1,6 @@
-# C04b · "Two Chairs in Front of the Council" · CLASS EDITION (r1, with cue sheet)
+# C04b · "Two Chairs in Front of the Council" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C2.3, C2.4, C2.8, C2.9 (second half) — conciliation, award, appeal; penalties; National Board and Advisory Committee.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSMED (Amendment) Act, 2026: from 15 October 2026 (the council's new composition from 15 December 2026); new section 18 not yet in force; old rules as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags (she); see `story_C.md` and `C_status.md`.
@@ -108,7 +108,7 @@ N027 · Now we fly to Delhi. There, two groups think about small firms. Neither 
 N028 · The Minister. And how often must they meet? Twice a year was a wrong option. It's more often.
 > 5 C: "Chair: MINISTER for MSMEs · meets at least once every ? months" · H: 5 s
 
-N029 · Every three months. Three members of Parliament are in it. Two from the one house, one from the other. And from the RBI, somebody of a certain rank. Governor, or Executive Director?
+N029 · Every three months. Three members of Parliament are in it. Two from the Lok Sabha, and one from the Rajya Sabha. And from the RBI, somebody of a certain rank. Governor, or Executive Director?
 > 5 C: "3 MPs: 2 Lok Sabha + 1 Rajya Sabha · RBI: officer not below ?" · H: 6 s
 
 N030 · An Executive Director. And twenty people come from the associations. At least three of them speak for the firms of women.

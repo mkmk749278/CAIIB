@@ -1,6 +1,6 @@
-# B15 · "If a Bank Falls at Half Past Two: Settlement, Netting, Penalties" · CLASS EDITION (r1, with cue sheet)
+# B15 · "If a Bank Falls at Half Past Two: Settlement, Netting, Penalties" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 8 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B4.3 to B4.5 — Payment and Settlement Systems Act, 2007: RBI's supervision; settlement and netting; offences, penalties, regulations.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he), Jacinta D'Souza (fish exporter, she); see `story_B.md`. Case: Trasi Beach Bank, Trasi (Ramola, Godwin).
@@ -62,7 +62,7 @@ N014 · Now to the bowl. Half past two. The machine has worked out who owes what
 N015 · Then comes the man who winds up the bank, the liquidator, and says, everything back, please. I want to look at each payment again. May he?
 > 3 C: "Liquidator wants to reopen the settlement → allowed?" · H: 6 s
 
-N016 · No. As soon as it is determined, that is worked out, it is final. Nobody can take it back.
+N016 · No. As soon as it is determined, that is worked out, it is final, under section twenty-three. Nobody can take it back.
 > 3 C: "s. 23: settlement and netting are FINAL and IRREVOCABLE as soon as DETERMINED"
 
 N017 · Even if the Companies Act, the Banking Regulation Act or the insolvency law say something else? Even then.
@@ -149,7 +149,7 @@ N040 · All that is for the criminal court. But the RBI can also impose a penalt
 N041 · It must be paid within thirty days. If not, the RBI may take it from the account that this firm has with it.
 > 6 C: "Pay within 30 DAYS · else RBI may DEBIT the current account, sell securities, or go to the civil court"
 
-N042 · One can also admit it here, and get it cheaper. A quarter less. But whoever does it again within five years pays half as much more.
+N042 · One can also admit it here, which is called compounding, and get it cheaper. A quarter less. But whoever does it again within five years pays half as much more.
 > 6 C: "COMPOUNDING (s. 31), RBI framework January 2025: 25% LESS · repeated within 5 YEARS: 50% MORE · decided in 6 MONTHS"
 
 N043 · The RBI has worked out eight lakh. The firm compounds, for the first time. How much?

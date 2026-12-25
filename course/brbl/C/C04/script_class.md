@@ -1,6 +1,6 @@
-# C04 · "When the Season Allows It" · CLASS EDITION (r1, with cue sheet)
+# C04 · "When the Season Allows It" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C2.6, C2.7, C2.8 (first half) — delayed payment: the clock, the interest, the council.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026". MSMED (Amendment) Act, 2026: from 15 October 2026 (the council's new composition from 15 December 2026); new section 18 not yet in force; old rules as traps only.
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Rukmini, jute bags (she); see `story_C.md` and `C_status.md`.
@@ -21,7 +21,7 @@ N002 · And when does it allow it, he asks. Nobody in the room knows. But the la
 
 ## Three little things first
 
-N003 · Before we count Rukmini's days, two small rules about growing and closing. A small firm becomes a medium one. It'd lose all its advantages at once. So it may keep them for a while. Once it was for one year. Now it's three. A firm moves up on the first of April twenty twenty-six. Until when does it keep them?
+N003 · Before we count Rukmini's days, three quick rules about growing, closing, and shops. A small firm becomes a medium one. It'd lose all its advantages at once. So it may keep them for a while. Once it was for one year. Now it's three. A firm moves up on the first of April twenty twenty-six. Until when does it keep them?
 > 2 C: "Moves UP a class → keeps its non-tax benefits for 3 YEARS ( old: 1 ) · up on 1 April 2026 → until ?" · H: 7 s
 
 N004 · Until the end of March twenty twenty-nine.

@@ -1,0 +1,150 @@
+<title>C04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "One line in a contract + Three little things first + Fifteen, or forty-five + Three times, and month after month + The tax office counts too + The right door + Case: Koppal Fort Bank + Six knots + Count on your fingers (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "On the first of June, says Rukmini. In the rain. I brought him the bags under a plastic sheet. She lays down the bill, two lakh rupees, and with it a contract of half a page. Imran reads the last line aloud. Payment when the season allows it. And when does it allow it, he asks. Nobody in the room knows. But the law knows it to the day. Today you'll learn to count these days, to charge the interest, and to find the right door. Before we count Rukmini's days, three quick rules about growing, closing, and shops. A small firm becomes a medium one. It'd lose all its advantages at once. So it may keep them for a while. Once it was for one year. Now it's three. A firm moves up on the first of April twenty twenty-six. Until when does it keep them? Until the end of March twenty twenty-nine. And if somebody gives up, the government can make a scheme to help close the firm. For all firms, or not for companies? Not for companies. They've got their own law for that. And shops, which only buy and sell? They can get an Udyam number too. But what for? For the loans which count as priority sector. Back to the bags. Shivappa took them on the first of June, and didn't write a word. So they count as accepted. You know this from the class with the staircase. On which day are they accepted? On the same day. Now you look into the contract. Is there a date in it? When the season allows it, that isn't a date. So it's as if nothing was agreed. How many days does he have then? Fifteen. So until the sixteenth of June. The day after is the appointed day, the seventeenth. From that day on, interest starts running. And if they'd written, sixty days? In a case it was just like that. Can you agree on sixty days with a small supplier? No. There's an upper limit, even if both have signed. Not sixty, not ninety. This was asked more than ten times. What's the limit in days? Forty-five days. So the latest day, from the first of June on? The sixteenth of July. Twenty-nine more days in June, and sixteen in July. Fifteen if nobody says anything, forty-five at the most. Now once with a repair. It was asked like this. A small factory brings machine parts on the fifth of March. The buyer writes that one is broken. On the fifteenth it is repaired. When were they accepted? On the fifteenth. Now fifteen days, and then the next one. Which is the appointed day? The thirty-first of March. What does the delay cost? Three times. But three times what? The repo rate, or the Bank Rate? The Bank Rate of the RBI. Imran knows both. The Bank Rate's been at six and a quarter since December. Let's suppose six, it's easier to count. So how much interest a year? Eighteen per cent. And it's added every month, compound. So first by the month. Eighteen by twelve? One and a half per cent. Two lakh are open. What does the first month cost? Three thousand. In the second month, the interest runs on the two lakh and also on the three thousand. Take the calculator. What does the second month cost? Three thousand forty-five. Together? Six thousand forty-five rupees, for two months. Shivappa says, in the contract there's nothing about interest. Does that help him? No. The Act stands above every contract. There's something else that he doesn't know. His accountant would like to take this interest off his profit, so that he pays less tax. May he? No. This interest never counts as an expense. And the two lakh for the bags themselves? They're an ordinary expense. But only in which year, the one of the purchase, or the one of the payment? In the year in which he really pays. In the old tax law that was section forty-three B, clause h. In the new one it's section thirty-seven. And the big companies of the Central Government have had a duty of their own since October twenty twenty-six. They have to pay the bills of small firms over a platform where small firms can sell their bills. It starts with a T. What's the platform called? TReDS. Shivappa won't pay. Eight of the bags were torn, he says now. Two people, two opinions. Where does Rukmini go? To the police, to the bank, or to a council? To the council. It's called the Micro and Small Enterprises Facilitation Council. Who sets it up, Delhi or the State? The State. The mill sells its rice in three States, and has an office in Hyderabad. Rukmini sits in Raichur. Where does the council meet, at his place or hers? At hers. The one who waits for her money shouldn't have to travel as well. And who sits there? The wrong option was three to seven people. From three to how many is it really? Five. In the chair there's been somebody new since the fifteenth of December twenty twenty-six. Before, it was the Director of Industries. That's how it is in all the old books. Now it's an officer of the State who's at least a Joint Director. A Deputy Director from Kalaburagi, may he take the chair? No, he's one step too low. And now at least one must be there who knows something about law, and one from an association of small firms. A tailor, a computer repairer, may they come too, or only those who make something? They may. Services count just the same. Five marks from Koppal. Neelamma builds wooden doors, she's a small enterprise, registered. On the fifth of March she delivers doors for one lakh to a builder. He writes that two are warped. On the fifteenth of March they've been changed. In the contract it says payment in sixty days. Dawood at Koppal Fort Bank explains it to her. Suppose the Bank Rate is six. Question one. From when do the days count? From the fifteenth of March. Question two. How many of the sixty days are valid? Forty-five. Question three. So by which day must the builder have paid? Sixteen days are left in March, then twenty-nine in April. By the twenty-ninth of April. Question four. He pays two months later. How much interest? Fifteen hundred, then one thousand five hundred twenty-two and a half. Together three thousand twenty-two rupees and fifty paise. Question five. The builder is in Pune. Where's the council that decides? At Neelamma's, in Karnataka. Six knots in the red thread. Undo each one with an answer. One. Without an agreement, within how many days? Fifteen. Two. With one, at most? Forty-five. Three. The Bank Rate is seven. What's the interest for a year? Twenty-one per cent. Four. Simple or compound? Compound, month by month. Five. How many members may the council have at most? Five. Six. May a medium enterprise go there with its unpaid bill? No. Without looking. How does the clock run, what does it cost, and which door is it? Can you say it in three sentences? Fifteen days if nothing's agreed, forty-five at the most. Three times the Bank Rate, month by month, and nobody gets it off his tax. And the council of the State, there where the supplier lives. Do you owe a small workshop money? For a cupboard, for a blouse? Look at how many days it's been. Imran types the reference, and Rukmini spells her own name for him, slowly, as if it was somebody else's. Then he presses send. In the evening Shivappa stands at the door. He's read the mail. He doesn't shout. I've been waiting for eleven months for my own money, he says. Did anybody ever ask me?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

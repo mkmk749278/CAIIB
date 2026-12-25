@@ -1,6 +1,6 @@
-# A25 · "We Bring the Customers: The Rules for Finance Companies" · CLASS EDITION (r1, with cue sheet)
+# A25 · "We Bring the Customers: The Rules for Finance Companies" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 1 to 5)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: A6.6 to A6.9 — NBFCs: capital, prudential norms, governance and compliance, fair practices code. (A6.10, A6.11 follow in A25b.)
 - Rule / Edition note (opening card): "CAIIB Banking Regulations and Business Laws · Module A · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Puttur (Anasuya, Mubina, Vikrant, Girija); the lion = Simha Finance; see `story_A.md`. Case: Hutridurga Finance, Kunigal (Rukmini, Javed).

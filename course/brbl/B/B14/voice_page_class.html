@@ -1,0 +1,150 @@
+<title>B14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/B/B14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Four hours in the air + Two dates + One by one, or all together + If one falls + Six chairs + I want one too + Case: Kumbhashi Lagoon Bank + Six short messages + From one phone to the other (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Look, says Jacinta. Here it says, sent. Eleven past two. And the ice man says he has nothing, and without money there's no ice. Nikhil looks at the display, then at the clock. So where is it now? With a cheque one could at least have looked under the table. Between two telephones lies a machine that nobody at the harbour has ever seen. And of course there's an Act for it, the Payment and Settlement Systems Act. It's young, it is short, and it asks above all, who may run such a machine at all? Four of the old questions want only a year. So this at once. The President signed the Act in December two thousand seven. And it began to work on the twelfth of August two thousand eight. A paper offers four dates. December two thousand seven. April two thousand eight. August two thousand eight. January two thousand nine. From which of them on did the Act apply? August two thousand eight, the twelfth. December was only the signature. What is a payment system? Everything that brings money from one who pays to one who gets it. With clearing, payment, or settlement. And the stock exchange in Mumbai, where money flows every second: does this Act cover it? No. It is expressly left out. And in GIFT City, once again, not the RBI rules, but the authority there. And who is a bank here? The usual ones. And cooperative banks too, and even the post office savings bank. A small case mixed two Acts. Two lines across a cheque, account payee. Which Act is that from? And the picture of the cheque that travels to Chennai? The two lines, the Negotiable Instruments Act. The journey of the picture, the Payment and Settlement Systems Act. Now to Jacinta's money. There are two kinds of machines. The first one takes each order alone, and settles it at once, in full. Gross settlement. The second one collects. For half an hour, all payments lie in one pot. And at the end, one only works out who still owes what to whom. That is netting. Our bank must pay the bank in Udupi forty lakh. And the bank in Udupi must pay us thirty-one lakh. Gross, how much money moves altogether? Seventy-one lakh. And net? Nine. From us to them. Net needs little money. But all wait for the end, and for each other. Gross needs a lot, but nobody waits. How's gross settlement defined in the Act? This was asked. On the basis of what? Of separate, individual instructions. Jacinta used the second kind. So her money lies in the pot, and waits. And the Act has a word for all of this together. Electronic funds transfer. Whether by card, by telephone, on the internet or at the machine. Who runs the machine is called the system provider. Whoever connects to it, for example our bank, is a system participant. Now think of the pot. Ten banks have put in, and all are waiting. And one of them can't pay. Then the second has no money either, and then the third. This fear has a name. Systemic risk. And if somebody disputes whether it's really so dangerous? Who has the last word? The RBI. Against this there's somebody who sits down in the middle. To each seller he is the buyer. To each buyer he is the seller. If one falls, he pays. A trade repository is something quite different, a big notebook in which one only writes down who has made which bet with whom. It pays nothing. It only remembers. Bets, you say? Contracts about tomorrow, whose value hangs on something else, on interest, on a currency, on a share price. What are they called? Derivatives. That stands in the RBI Act, section forty-five U. The one who steps in between, and the one who writes down. Which one of them carries the risk? The one in the middle. The central counterparty. And so that everybody in this notebook is written correctly, each firm gets a Legal Entity Identifier, a number that exists only once in the world. Who watches over all these machines? The RBI. But inside it there's a board of its own. It was changed in May twenty twenty-five, and since then it is called the Payments Regulatory Board. Before that there was a board with five people, all from the RBI. Its short name was BPSS. Old books still swear by it. Now there are six chairs. Three for the RBI. The Governor in the chair, then the deputy governor and the executive director for payments. And three whom the Central Government sends. The secretary for financial services, the secretary of the ministry for information technology, and one expert. Six chairs. The deputy governor, the secretary of the technology ministry, the executive director. Who of them was sent by the Government? The secretary. The other two are from the RBI. Three and three. At this moment a young man with a laptop comes in. His name is Solomon, and he has thought up a machine for the whole harbour. Each fisherman pays the other with it. May he? Only if the RBI has authorised him. Without that, nobody but the RBI itself may start a payment system. There are a few exceptions. A parent company pays its subsidiary. Or somebody collects as an agent for the one who gets the money. Then he fills in form A, and pays ten thousand rupees, plus tax. And the RBI tries to answer within six months. If somebody wants to run a clearing house for cheques, it takes something else as well. At least fifty-one per cent of it must belong to public sector banks. Two private banks want to open one, with thirty per cent from the State Bank. Allowed? No. Fifty-one is missing. And if the RBI says no to Solomon? It must give him its reasons in writing before, and hear him. It can also take an authorisation away later. Again, first it hears him. Except when it's about monetary policy. And then he may complain. To whom? Not to a court, but to the Central Government. Within thirty days. Five marks from the lagoon. Netra works at the Kumbhashi Lagoon Bank. A firm called Quick Shell comes to her, and it wants to move money between shops. Question one. It has already begun, and says, we'll ask the RBI later. Allowed? No. First the authorisation. Question two. The RBI refuses. The letter is dated the second of June, and arrived on the fifth. Until when may the firm appeal, counted from the fifth? Until the fifth of July. To the Central Government. Question three. Another firm only pays money to its own subsidiary company. Does it need an authorisation? No. Question four. Netra's bank owes others eighty-five lakh, and gets ninety-two. Net? It gets seven lakh. Question five. The old textbook says, the BPSS decides. And today? The Payments Regulatory Board. Six messages, sent one by one. One. In force since? The twelfth of August two thousand eight. Two. Each instruction alone. Gross or net? Gross. Three. Who keeps data about derivatives? The trade repository. Four. How many members does the Payments Regulatory Board have? Six. Five. Who hears the appeal of a refused firm? The Central Government. Six. Is the stock exchange a payment system? No. Turn the phone face down. What are the four words with money in the middle? One by one, pot, the man between, the notebook. Gross settlement, netting, central counterparty, trade repository. Look at your last transfer. Was it settled alone, or in a pot? There, calls Jacinta. The telephone has hummed. The ice man has it, and now he's sending a picture of a very big block of ice. Nikhil laughs. But then he thinks of something. And if one of the banks had fallen over in these four hours, while everything lay in the pot? Whose money would it have been?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

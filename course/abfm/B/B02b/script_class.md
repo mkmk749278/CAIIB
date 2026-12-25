@@ -1,6 +1,6 @@
-# B02b · "A Little from Each: Debentures" · CLASS EDITION (r1, with cue sheet)
+# B02b · "A Little from Each: Debentures" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 7 and 8)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B1.5 — Sources of finance: debentures; cost of debentures; bond price.
 - Rule / Edition note (opening card): "CAIIB ABFM · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: Varada Tools Limited, Haveri (Shailaja, Dattatreya) and Tejas of Mandovi Bank; see `story_B.md`. Case: Jogimatti Cables, Chitradurga (Roopa, Fayaz).
@@ -53,7 +53,7 @@ N011 · The second and the third.
 N012 · Suppose Shailaja doesn't pay. One of the sixty thousand can't do much alone. So somebody watches for all of them, the debenture trustee.
 > 3 S: one person with an umbrella over many small people
 
-N013 · From how many people on must there be one? If the company offers the debentures to more than five hundred people, or to the public. Then he must be there before the issue.
+N013 · Above how many people must there be one? If the company offers the debentures to more than five hundred people, or to the public. Then he must be there before the issue.
 > 3 C: "DEBENTURE TRUSTEE: must be appointed if offered to the public or to MORE THAN 500 persons (s. 71(5))"
 
 N014 · And what was promised is in a long paper, the trust deed. How much interest, how long, which security, and what the company may not do meanwhile. In foreign books it is called an indenture.
@@ -62,7 +62,7 @@ N014 · And what was promised is in a long paper, the trust deed. How much inter
 N015 · If there is a security, it must be large enough for the principal and the interest. And such a secured debenture may run for ten years at the most. Thirty in infrastructure.
 > 3 C: "SECURED debentures: charge covers principal + interest · max 10 YEARS (infrastructure: 30)"
 
-N016 · Ten and thirty here, twenty and thirty at the preference shares. Write that down side by side.
+N016 · Ten and thirty here, twenty and thirty for preference shares. Write that down side by side.
 > 3 C: "Secured debentures 10 / 30 years · preference shares 20 / 30 years"
 
 N017 · And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve. Today a listed company, a bank, or a registered finance company needn't. Other companies still set aside ten per cent.
@@ -77,7 +77,7 @@ N019 · Five hundred. Ten years.
 
 ## A family with many cousins
 
-N020 · There are many kinds, but you always ask only one question. Does your name stand somewhere? If it does, in a book of the company, it is registered. If not, it belongs to whoever has it in his hand. Bearer.
+N020 · There are many kinds, but you always ask only one question. Is your name recorded somewhere? If it does, in a book of the company, it is registered. If not, it belongs to whoever has it in his hand. Bearer.
 > 4 C: "REGISTERED: in the company's register, transfer deed · BEARER: by mere delivery"
 
 N021 · Can it become a share? Then it is convertible, fully or partly. For this, the shareholders must agree by special resolution.
@@ -104,7 +104,7 @@ N027 · The company.
 
 ## What do they cost?
 
-N028 · Back to the pumps. Dattatreya reckons, one piece for a thousand rupees, ten per cent interest. That's one hundred rupees a year.
+N028 · Back to Shailaja's pumps. What does such a debenture really cost her? Dattatreya reckons, one piece for a thousand rupees, ten per cent interest. That's one hundred rupees a year.
 > 5 C: "Par ₹1,000 · coupon 10% = ₹100 a year"
 
 N029 · But the interest saves tax. At twenty-five per cent, she really pays only seventy-five.
@@ -134,7 +134,7 @@ N035 · Tejas is still looking at the paper with the coupons. If somebody wants 
 N036 · A paper pays two things. Each year its coupon. And at the end, once, the thousand. Both of them you bring back to today, with the interest that people want today.
 > 6 C: "Price = COUPON × annuity factor + REDEMPTION VALUE × present value factor"
 
-N037 · One paper pays a hundred rupees a year, for five years. But today the people want twelve per cent. The factors are given in the exam question.
+N037 · One paper pays a hundred rupees a year, for five years. But today the people want twelve per cent. The present value factors are given in the exam question.
 > 6 C: "Coupon ₹100 · 5 years · required 12% · annuity factor 3.605 · present value factor 0.567"
 
 N038 · A hundred times three point six zero five, three hundred and sixty. Plus a thousand times zero point five six seven, five hundred and sixty-seven. So nine hundred and twenty-seven.

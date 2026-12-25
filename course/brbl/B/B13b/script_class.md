@@ -1,6 +1,6 @@
-# B13b · "The White Car: The Enforcement Directorate" · CLASS EDITION (r1, with cue sheet)
+# B13b · "The White Car: The Enforcement Directorate" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan (steps 5 to 7)
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B3.6, B3.7 — FEMA, 1999: Directorate of Enforcement; assets held abroad (s. 37A).
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Yusuf (compliance, he); see `story_B.md`. Case: Belman Areca Bank, Belman (Janaki, Darius).
@@ -113,7 +113,7 @@ N030 · Five crore forty lakh.
 N031 · Compare this with the prison from the last class. There somebody hadn't paid his penalty. Three years at most. Here somebody has hidden something.
 > 4 C: "s. 14: unpaid penalty, CIVIL prison, up to 3 years || s. 13(1C): hidden asset, CRIMINAL, up to 5 years"
 
-N032 · Can the owner of the house go and say, I admit it, let's compound it?
+N032 · Compounding means paying to end a case that would go to court. For hidden wealth the law doesn't offer that. Can the owner of the house go and say, I admit it, let's compound it?
 > 4 C: "s. 37A case → compounding?" · H: 5 s
 
 N033 · No. In this case the door is shut.
@@ -209,7 +209,7 @@ N059 · Four. Orders the prosecution?
 N060 · The Director of Enforcement.
 > 7 C: "DIRECTOR OF ENFORCEMENT"
 
-N061 · Five. From which amount on?
+N061 · Five. From what amount?
 > 7 C: "Q5. Threshold?" · H: 4 s
 
 N062 · One crore.
@@ -224,7 +224,7 @@ N064 · Thirty, and one hundred eighty.
 
 ## The way of the white car
 
-N065 · Now without the board. From the suspicion to the court, who does what?
+N065 · Now from memory. From the suspicion to the court, who does what?
 > 8 C: "Investigate → seize → confirm → recommend → direct → complain: who?" · H: 16 s
 
 N066 · Assistant director. Joint director. Competent Authority. Adjudicating Authority. Director. And again an assistant director.

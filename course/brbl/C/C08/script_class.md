@@ -1,6 +1,6 @@
-# C08 · "The Man Who Buys Sad Loans" · CLASS EDITION (r1, with cue sheet)
+# C08 · "The Man Who Buys Sad Loans" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C4.3, C4.5, C4.11, C4.15, C4.16, C4.18–C4.20, C4.26, C4.27 — originator, obligor, ARC, sponsor, securitisation, security receipts.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Mr. Damle of Sagarika Asset Reconstruction, Mumbai (he); see `story_C.md` (numbers at its end) and `C_status.md`.

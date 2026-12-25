@@ -1,0 +1,150 @@
+<title>C05b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C05b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "What does bad mean? + Two doors to remember + What did we give him? + Three months, and then + What it costs the bank + Default has two doors + Case: Hunasagi Canal Bank + Six marks with the ruler + Close the ledger (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "A bad mango you can smell, says Savitri. A bad loan you can only count. She's opened the ledger at the page of Krishna Rice Mills. Imran sits beside her with a ruler, so that he doesn't slip into the wrong line. Before the bank may use its special law, three words have to fit. A debt with a security behind it. A loan that the rules call bad. And a default. Today we'll test all three on this one page. First, quickly, out of the last class. Which case took away the deposit of seventy-five per cent? Mardia Chemicals. And is a rural bank inside or outside the circle? Inside. Savitri lays three papers side by side. A term loan. A guarantee, where the bank once vouched for Krishna Rice Mills' owner, Shivappa, to the electricity company. And a letter of credit for a machine. In the guarantee, no money was paid out. Is it still help from the bank in the eyes of this law? Yes. The word is financial assistance. It covers money, and also a promise of the bank. If the bank subscribes to a company's bonds, it's in too. And since twenty sixteen also a financial lease. That's when somebody rents a machine for years, and in the end it belongs to him. Shivappa rents a generator for the harvest, and gives it back in January. Is that a financial lease? No. He gives it back. So he has a debt. But not every debt is enough. What must be behind it? A security. Then it's a secured debt. A personal loan with no security behind it is outside this law. Now the ledger. The instalment was due at the end of December. Nothing in January. For the first ninety days it's only a worry. Imran knows the three steps of worry, SMA zero, one and two. Is an account in SMA two already a bad loan? No. Only after ninety days. The special mention accounts are the coughing, not yet the illness. And what does the Act itself say? It has no number of days in it. It says, whatever the lender's regulator has called sub-standard, doubtful, or? Loss. And which rules count, always those of the RBI? Those of whoever regulates the lender. If nobody else does, then the RBI's. Krishna Rice Mills became bad on the first of April. From that day, the loan is called sub-standard. How long can it stay that? Twelve months. And if nothing's happened by then? Then it's doubtful. A bad loan costs money, even before the bank has really lost anything. It has to put something aside, a provision. How much? For the first year, and if there's a security, fifteen per cent. The mill's loan is four crore. How much is it? Sixty lakh. Imran whistles through his teeth. But is it all secured? Suppose the land and the machines were only worth three crore. One crore is hanging in the air. For this part, more is put aside. Fifteen, twenty or twenty-five? Twenty-five. So fifteen per cent on three crore, and twenty-five on one. Together? Forty-five and twenty-five. Seventy lakh. And the twenty also exists. It's for the unsecured part of a loan for roads or power, if the money goes through a guarded account, the escrow. In the old books you'll see ten, twenty and fifteen for the three. That was before twenty eleven. Say today's once more. Secured, unsecured, and unsecured for roads? Fifteen, twenty-five, twenty. Now Imran picks up the stamp on which it says default. Wait, says Savitri. What does it mean? There are two doors to this word. The first is the one with the mill. Somebody doesn't pay a secured lender, and the account becomes? An NPA. Only then is it a default by this law. Not on the first day after the instalment. The second door is for bonds which are traded on the stock exchange. There the trustee writes to the company, pay. And if after a certain time nothing's come, it's a default. How many days? Sixty or ninety? Ninety. And here nobody needs an NPA. If the bond isn't listed, only sold privately to a rich friend? Does the second door open? No. Only listed ones. What default means has been asked five times in the exam. So what are door one and door two, in your own words? A secured loan isn't paid, and is an NPA. Or listed bonds aren't paid ninety days after a notice. Next time there'll be a sixty as well, in a letter called the demand notice. Ninety decides about the word default. Sixty is the time he gets to pay. Five marks from Hunasagi. Siddamma has a dairy with cooling tanks. Hunasagi Canal Bank gave her a loan of one crore. The security's worth sixty lakh. On the first of June the account became an NPA. Jaffer has to work it out. Two years ago, the bank also gave a guarantee for her. Question one. Does the guarantee also count as financial assistance? Yes. Question two. What's the loan called in July, and until when can it stay that? Sub-standard, for twelve months, until the end of May. Question three. One crore of loan, sixty lakh of it secured. How much does the bank have to put aside? Nine and ten. Nineteen lakh. Question four. Is it a default by the Act? Yes. The first door. Question five. She's also sold a few bonds to her uncle, not listed. He's waited ninety days. Can he use the second door? No. Six lines along the ruler. Put a short answer beside each one. One. After how many days is a loan an NPA? Ninety. Two. Is a letter of credit financial assistance? Yes. Three. Sub-standard and unsecured, how much is put aside? Twenty-five per cent. Four. Two crore, sub-standard, fully secured. In lakh? Thirty lakh. Five. After sub-standard comes? Doubtful. Six. Is an account in SMA one a default by this Act? Not yet. Close the ledger. Which three words had to fit? What are the three rates? And which two doors lead to default? Secured debt, NPA, default. Fifteen, twenty-five, twenty. A secured loan that's an NPA, or listed bonds, ninety days after a notice. In your own branch, take one account that's sub-standard. How many months does it have left before it's doubtful? Imran presses the stamp down. It isn't loud. Then he looks at it, and blows on the ink, and suddenly he doesn't like the word. Now I'll write to him, he says. That he has to be out by tomorrow. Savitri takes the pen from his hand. Sixty days, she says. And every word in this letter counts."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
