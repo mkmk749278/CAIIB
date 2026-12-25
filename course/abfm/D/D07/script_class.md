@@ -54,7 +54,7 @@ N012 · Mr. Ponnappa holds up two envelopes, the seed and the A. A firm needs mo
 N013 · The first is seed, the second is Series A. Finding out, and growing. If you remember one difference today, then take this one.
 > 2 C: "SEED = finding out · SERIES A = growing what is proven"
 
-N014 · Then Series B and Series C. The same again, only larger. New factories, other countries, perhaps you buy a competitor.
+N014 · Number five, Series B and Series C. The same again, only larger. New factories, other countries, perhaps you buy a competitor.
 > 2 C: "5 SERIES B, C: large EXPANSION · the risk falls, price and cheque rise"
 
 N015 · Number six, shortly before the end. The firm is grown up. It grows slowly now, but it earns steadily and lives on its own cash. That's maturity, and money at this stage is called mezzanine or pre-I-P-O.
@@ -231,7 +231,7 @@ N066 · Three. An angel fund wants to put in the whole one crore forty. Is that 
 N067 · Yes. It lies between ten lakh and twenty-five crore.
 > 7 C: "✓ ₹10 lakh to ₹25 crore"
 
-N068 · Four. A steel trader with a net worth of thirty-five crore wants to join this fund as a company.
+N068 · Four. A steel trader with a net worth of thirty-five crore wants to join this fund as a company. Can it?
 > 7 C: "Q4. company, net worth ₹35 crore → ?" · H: 6 s
 
 N069 · No. Fifty crore is needed. Thirty-five was enough under the old rule.

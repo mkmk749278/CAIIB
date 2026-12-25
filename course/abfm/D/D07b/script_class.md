@@ -45,7 +45,7 @@ N009 · When do you choose them, then? Think of Thulir now, with its loss. If it
 N010 · Nothing. Where there's no profit, there's no tax. That's why the law gives you ten years. You wait until there's something to earn.
 > 2 C: "no profit, no tax → choose the years with PROFIT"
 
-N011 · Now the name. In every old book it's section eighty I-A-C. In the new law it's section one hundred forty. The rule is nearly the same, only the house number is new. And instead of assessment year you say tax year.
+N011 · Now the name. In every old book it's section eighty I-A-C. In the new Income-tax Act of twenty twenty-five, in force since April twenty twenty-six, it's section one hundred forty. The rule is nearly the same, only the house number is new. And instead of assessment year you say tax year.
 > 2 C: "OLD: section 80-IAC ( Act of 1961 ) · NOW: SECTION 140 ( Act of 2025 ) · "tax year""
 
 

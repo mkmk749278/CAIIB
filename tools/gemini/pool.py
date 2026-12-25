@@ -214,7 +214,8 @@ Only these jobs are yours. Do them from the top, one at a time.
 3. After saving, open this file again (fresh). If a job is no longer listed here, it was given to another Gemini: leave it.
 4. A job listed here is open, also if you paused it or could not save it earlier: the CAIIB folder is private since
    23 Dec 07:01 AM IST, so that block is gone. Try it again now. If a save is refused, wait a minute and try once more.
-5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here.
+5. Work in Drive only: no email, no draft, no question to the owner. Stop when nothing is left here. In the chat write one
+   line per job: its name, saved or not saved. Only if Drive refused the save twice, write the full answer in the chat.
 6. Save as few files as you can: `working_G{g}.md` once, then the finished answer. The wake-up file in `Studio-Queue/pending/`
    that some requests ask for is now written by the dispatcher itself within two minutes of your answer: do not save it.
 
