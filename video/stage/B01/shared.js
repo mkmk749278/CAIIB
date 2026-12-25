@@ -659,9 +659,9 @@
     const pulse = 0.7 + 0.3 * Math.sin(t * 2.5);
     return `
       <g opacity="${p.toFixed(3)}">
-        <rect x="290" y="210" width="700" height="260" rx="24" fill="${C.panel}" stroke="${C.gold}" stroke-width="3.5" stroke-opacity="${pulse.toFixed(3)}" data-card="1"/>
-        <text x="640" y="318" text-anchor="middle" font-family="${FONT}" font-size="52" font-weight="800" fill="${C.gold}">${esc(s.line1)}</text>
-        <text x="640" y="402" text-anchor="middle" font-family="${FONT}" font-size="36" font-weight="600" fill="${C.ink}">${esc(s.line2)}</text>
+        <rect x="290" y="110" width="700" height="240" rx="24" fill="${C.panel}" stroke="${C.gold}" stroke-width="3.5" stroke-opacity="${pulse.toFixed(3)}" data-card="1"/>
+        <text x="640" y="212" text-anchor="middle" font-family="${FONT}" font-size="52" font-weight="800" fill="${C.gold}">${esc(s.line1)}</text>
+        <text x="640" y="292" text-anchor="middle" font-family="${FONT}" font-size="36" font-weight="600" fill="${C.ink}">${esc(s.line2)}</text>
       </g>`;
   }
 
