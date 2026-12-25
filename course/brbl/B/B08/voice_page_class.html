@@ -1,0 +1,150 @@
+<title>B08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/B/B08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Against the window + Three people on a cheque + Who first, who later? + The bank makes a mistake + Signing for somebody else + How a holder loses people + The nought + What isn't an alteration + And the bank at the window? + Case: Shirva Garden Bank + Six looks through the window + Who promised what (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "Four thousand, or forty? Nikhil holds the cheque against the window again. The last nought is blacker than its sisters. Outside, a gull walks along the sill and looks at it as well. It could be a new pen, says Leelavathi. Or a new nought. In the first case you pay, in the second you don't. And if you choose wrongly, somebody pays for it. But who? For this you must first know who has promised what on such a paper. So first the people, and then the nought. Seven times they were simply asked for. Who are the three parties to a cheque? Somebody writes it, the drawer. Somebody is to pay, the drawee, and that is always a bank. And somebody gets it, the payee. Now with goods. Asha sends cashew nuts to a buyer called Bose. She writes a bill, he shall pay. And the money shall go to the Delta Bank. Who is who? Asha is the drawer, Bose the drawee, and the bank here is the payee. Bose isn't bound yet. Only when he writes accepted on it, and signs, does he become the acceptor. And then he must. Can his neighbour accept instead of him? No. No stranger can do that. Unless there's a second name on it from the beginning. If Bose doesn't pay, go to Chandran. This is the drawee in case of need. It may stand in the bill, or beside a later signature. And if there are two drawees who aren't partners, each accepts only for himself. If in the end nobody pays, whom do you grab first? One person owes it himself. All the others only stand good for him, like guarantors. With a note, it's whoever wrote it. With a cheque, too. With a bill it changes in the middle of the way. Before acceptance, Asha who wrote it. After acceptance? Bose. He has said yes. But the others are only liable if they were told that it wasn't paid. Without a notice, no claim. And now a question that came twice, and that is so often answered wrongly. A Mr. Mehra has thirty-five lakh in his account. He writes a cheque for two lakh for a trader. The bank sends it back by mistake. The trader loses a good deal by this. He goes to court against the bank. Will he get anything? No. The bank has a contract only with Mr. Mehra, who wrote the cheque. It must compensate him for the wrong it did. Section thirty-one. Jacinta's office manager may do everything. Buy, sell, take in money. May he also sign bills and pass on cheques? Not by that alone. He needs a clear permission for exactly this. And if he signs, he must write that he does it for her. Otherwise he's liable himself. The same for a son who signs for his dead father. If he doesn't write, only up to what I've inherited, he pays from his own pocket. And whoever signs a paper may not say afterwards, it was never valid, or, the one before me was only a child. Against an honest holder he is held to it. This is called estoppel. You've five names on your bill, five who stand good for it. And with one careless step you lose some of them. Four such steps. You strike out a name in the middle. Then whoever signed after it is free, for he can no longer turn to that person. Bose says, let me think about it. You may give him forty-eight hours, holidays not counted. If you give him more, without asking the others, they are free. Bose says, I accept, but only half of it. If you're content with that and don't ask the others, they're free. And fourth, you carry a cheque around for too long. The bank breaks down in the meantime. If the drawer had had his money in it, then he's free, as far as he suffered a loss by it. How many hours for thinking it over? Forty-eight. Now to the window. Somebody has changed something important on the paper. The amount, the date, the name. This is a material alteration. Section eighty-seven. What happens? The paper is void against everybody who had signed before and didn't agree. And whoever signs only after it is bound to what stands there now. And if Lobo has got a cheque from Jacinta and changes it himself? Then he loses not only the cheque. He can't even ask for the money for his nets any more. That's hard. For one nought. Jacinta wrote four thousand. Somebody made forty of it. Later a trader signs on the back. Who is bound, and to what? Jacinta isn't bound any more. The trader is, for forty thousand. And yet, not each strange thing is a crime. On a cheque there are three colours. Name in blue, amount in black, date in green. And two different handwritings. This was asked six times. Valid? Valid. The RBI has never prescribed a colour. Somebody else may fill it in, too. Only the signature must be real, and nothing may be tampered with. But if you can see that the three is blue and the five thousand behind it green, as if somebody had added it later? Then you don't pay. It isn't the colour. It's the tampering that one sees. In the clearing by image, CTS, it is even stricter. Nothing on the cheque may be corrected, except to renew the date. One needs a new cheque. And there are changes that the Act allows itself. Crossing a cheque. Making the crossing stricter. Turning a blank endorsement into a full endorsement. Filling in an empty, stamped paper. Which of these is not a material alteration? Making a new date. Crossing the cheque. Changing the name. The crossing. Whoever makes it safer is allowed to. But to wipe away a crossing, that is one. And the empty, stamped paper, called an inchoate instrument? If somebody writes more into it than was agreed, only a holder in due course gets the whole amount. All others only what was meant. What if Nikhil had paid, and had seen nothing, because there was nothing to see? Then the law protects him. Section eighty-nine. The same if somebody wiped off a crossing so well that nothing can be seen. But if one could see it, there's no umbrella. Today the paying bank often sees only the picture. So whoever sends it must take care that it is the same as the paper. And whoever receives it checks with the sender. Five marks from a village between areca trees. Umesh writes a cheque for six thousand to Celine. She adds a nought, and passes it on to a shop, which knows nothing. The bank looks very closely and sees nothing. It pays sixty thousand. Question one. Drawer, drawee, payee. Who? Umesh, the bank, Celine. Question two. Is the bank protected? Yes. It couldn't be seen. Question three. Suppose the bank had returned it unpaid. Would Umesh be bound to the shop by this cheque? No. Against him, the paper is void. Question four. And Celine, who signed on the back when she passed it on? She is, for sixty thousand. Question five. The shop had also drawn two lines across it. A material alteration too? No. That's allowed. The gull is still there. Six short ones. One. The drawee of a cheque is always who? A bank. Two. Wrongful dishonour. To whom does the bank pay? To the drawer. Three. A bill after acceptance. Who is the main debtor? The acceptor. Four. Which section holds material alteration? Eighty-seven. Five. Two inks. Invalid? No. Six. The protection of the paying banker for a hidden change? Eighty-nine. Cover up your notes. Which changes does the Act allow by itself? Four of them. Crossing. Making the crossing stricter. Blank into full. And filling in a stamped, empty paper. Take a used cheque from your own drawer and mark on it who the three people are. Jacinta is on the phone. Yes, she says, the pen ran dry at the last nought, I took my husband's. Forty thousand is right. Nikhil breathes out. He wants to stamp it. Slowly, says Leelavathi. Now you know that the paper is good. But you still don't know whom you're paying."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

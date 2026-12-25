@@ -6,6 +6,7 @@
 - **D04** = steps 1 to 4 (convertible debenture, rules, conversion sums), **D04b** = steps 5 to 8 (value, dollar bonds, SWAGAT-FI).
 - **D06** = steps 1 to 4 (pitch and programmes), **D06b** = steps 5 to 8 (the investor, the term sheet, money across the border).
 - **D11** = steps 1 to 3 (SEBI's three categories, PIPE and QIP), **D11b** = steps 4 to 7 (how a buyout earns, good and bad side).
+- **D07** = steps 1 to 5 (stages, incubators, angel funds), **D07b** = steps 6 to 8 (section 140, losses, staff shares, angel tax). Split 25 Dec 2026: two sets of numbers.
 - **D14** = steps 1 to 3 (control, agents, robots), **D14b** = steps 4 to 6 (tools, pipelines, testing a model).
 - **D24** = steps 1 to 3 (birth and clock of a SPAC), **D24b** = steps 4 to 6 (who sits at the table, the locked account).
 

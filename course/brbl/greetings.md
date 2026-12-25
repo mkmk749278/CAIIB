@@ -50,3 +50,5 @@
 | B02 | Name, he has written down. The rest of the form is blank.… | Five crore, says the cheque. | Someshwara Bank, Ullal (Hemalatha, Denzil) |
 | B02b | The young man has brought sweets for the staff. He praises the… | Tomorrow is the fifteenth, he says. | Kaup Lighthouse Bank, Kaup (Savita, Naveen) |
 | B07 | I promise to pay Lobo five hundred rupees and one goat. Signed,… | In the light, one can see that a nought looks newer than the others. | Moodbidri Pillars Bank, Moodbidri (Prema, Wilson) |
+| B11 | Jacinta doesn't put the cheque down. She holds it up like a… | On it is a list of things that are forbidden, and lottery tickets are… | Kinnigoli Hill Bank, Kinnigoli (Flavia, Shashidhar) |
+| B08 | Four thousand, or forty? Nikhil holds the cheque against the window again.… | But you still don't know whom you're paying. | Shirva Garden Bank, Shirva (Celine, Umesh) |

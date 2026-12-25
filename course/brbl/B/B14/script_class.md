@@ -125,7 +125,7 @@ N034 · The one who steps in between, and the one who writes down. Which one of 
 N035 · The one in the middle. The central counterparty.
 > 4 C: "CENTRAL COUNTERPARTY"
 
-N036 · And so that everybody in this notebook is written correctly, each firm gets a number that exists only once in the world.
+N036 · And so that everybody in this notebook is written correctly, each firm gets a Legal Entity Identifier, a number that exists only once in the world.
 > 4 C: "LEGAL ENTITY IDENTIFIER (LEI): unique code for a party"
 
 

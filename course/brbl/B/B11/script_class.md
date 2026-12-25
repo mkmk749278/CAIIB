@@ -1,6 +1,6 @@
-# B11 · "Where Do You Live? The Words of FEMA" · CLASS EDITION (r1, with cue sheet)
+# B11 · "Where Do You Live? The Words of FEMA" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (24 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: B3.1 — FEMA, 1999: preliminary, definitions.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module B · May / June 2027 · rules up to 31 December 2026".
 - Story: the Malpe harbour branch of Kumaradhara Bank: Leelavathi (manager, she), Nikhil (new officer, he), Jacinta D'Souza (fish exporter, she), her cousin Alwyn (he); see `story_B.md`. Case: Kinnigoli Hill Bank, Kinnigoli (Flavia, Shashidhar).
@@ -287,5 +287,5 @@ N082 · Think of a relative who works abroad. What is he under FEMA, and since w
 N083 · Alwyn has come himself. He has a new suitcase, and tries hard not to look at the harbour. Your savings account must become another one, says Nikhil quietly.
 > 10 S: a new suitcase at the counter
 
-N084 · And he may send money, asks Jacinta? As much as he likes? Leelavathi takes a list out of the drawer. On it is a list of things that are forbidden, and lottery tickets are right at the top.
+N084 · And he may send money, asks Jacinta? As much as he likes? Leelavathi takes a sheet out of the drawer. On it is a list of things that are forbidden, and lottery tickets are right at the top.
 > 10 C: "Next time: what is free, and what needs leave"

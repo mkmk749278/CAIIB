@@ -1,0 +1,150 @@
+<title>C10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/abfm/C/C10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Bus number fifty-one + What can't be touched + What's a name worth? + Which of them stands on its own feet? + Karim's ears + The land behind the wall + Many houses in one share (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "It was on the bus to Kinnigoli, says Rohini. Raining, no seat. I wrote it on the ticket, Kudla Crisp. She still has the ticket. It hangs behind glass, beside the fire extinguisher. A bus ticket that's worth more than the roasters. But how much? And what are Karim's ears worth, and what's the land behind the wall worth? Today, three things for which our balance sheet has only an empty line, or an old number. First a list, the way it was asked ten times. Software. A patent. A brand name. And insurance paid in advance. Which of them is not an intangible asset? The insurance. That's a prepaid expense, a current asset. You've already paid, and you still have a benefit coming for it. And in another paper, plant and machinery was among them. Is that intangible? Of course not. If it falls on your foot, it's tangible. The accounting standard for this is Ind A-S thirty-eight. An intangible asset, it says, has no physical substance, isn't money, and can be identified. That means you could sell it on its own, or a contract or a law stands behind it. It must be likely to bring future benefits, and you must know what it cost. And you must control it. So you must be able to keep others away from it. Does Rohini control Karim? No. He can go tomorrow. That's why no worker stands in a balance sheet, however good he is. Now her brand. She built it up herself, over twenty years. The standard says that what you have built up yourself, a brand, a customer list, goodwill, stays out of the books, because nobody can say what exactly it cost. May she write it into her balance sheet? No. And if Nazeer buys Kudla, he may write the brand into his, because he has paid a price for it. Bought, yes. Self-made, no. And this has a strange effect. Everything Rohini spent on advertising went straight into costs. So her capital looks too small. But good advertising brings something for years, like a roasting machine does. So does Damodaran treat it like a yearly cost, or like a machine? He treats them like a machine. Put them on the asset side, and write them off over their life. Three ways lead to it, and you know them from the milk scooter. What did it cost? What do others get for something like it? And what will it bring in? The first one, adding up all the advertising of the last twenty years. Think of an advertisement that everybody laughed about, and nobody bought anything. What's wrong with this way? Something expensive doesn't have to be worth anything. And nobody knows which part of it served the brand, or how long a brand lives. In the second approach, you compare. A bag with a name, and the same nuts in a bag without one. How much more do people pay for the name? And the third is the one with the sum. Imagine the name didn't belong to Rohini. Then she'd have to pay for it, on each bag, four rupees of every hundred. A royalty. As it does belong to her, she saves that, the exam calls this relief from royalty. So the name is worth what one doesn't have to pay. Sales fifty crore, four per cent. How much does she save a year? Two crore. But then the State gets its quarter. How much is left? One and a half crore. Now comes the old way. This money grows by two per cent for ever, and one wants twelve. The name's worth how much? Fifteen crore. For a bus ticket. All by yourself. Sales eighty crore, royalty five per cent, tax twenty-five. No growth, and one wants fifteen per cent. What's the brand worth? Four crore, three after tax. By fifteen per cent, twenty. Nazeer is already reaching for the pen. So sixty crore from the cash, and fifteen for the name, seventy-five. May he? No. Why do people pay more for her nuts? Because of the name. This money is in the cash already. He'd pay for the name twice. One question came with four answers. For which intangible assets can one estimate the cash all alone? The answer is, those that can be told apart, and bring in their own money. Like a licence, a franchise, or a doctor's practice. Copyright or the good reputation? Copyright. A song earns by itself. A good reputation always sticks to the whole firm. And a patent in the drawer, that earns nothing yet? Worth zero? No. You know that from the second module. The right to begin later is worth something. It's an option. Karim is fifty-one, and hears when the nuts are done. What's he worth to the firm? Several people have thought about it. The first two ways are easy. What did it cost to find and train him? And what would a new one cost? The third way comes from Lev and Schwartz. Take everything he'll still earn until he retires, and bring it to today. Say he earns six lakh next year and six the year after, and then he's retired. Take the calculator. At ten per cent, what's he worth today? About ten point four lakh. But this model believes everybody stays until the last day. What does it forget? That people leave. Or become foreman. Flamholtz put that in. With him, each step has a probability. And if everything depends on one person? If Rohini goes, half of the dealers go. A buyer thinks of that. What does he do with the price? Down. This is the key-person discount. Can a buyer do something about it? You pay her part of the price only later, if things go well. A bonus for staying. And she promises not to open a second factory across the road. Shares promised to the staff count too, the ESOP. No money leaves the firm. So do they cost nothing? They do. Somebody will get a piece of the cake. So take their value off before you divide by the shares. And Karim's ten lakh, does one add them to the sixty crore? No. The same as with the name. His ears are already in the good nuts. Now out, behind the factory. Every piece of land is different. It can't run away. It sells slowly. And whoever buys it also pays the stamp duty. This was asked as a question, unique, immobile, liquid, costly to trade. Which word doesn't fit real estate? Liquid. Selling a plot takes months. What's it worth? The first way, what did the one next door cost? In the exam it's called the direct comparison approach. For what else did we use it? For whole firms, with the ratios of the neighbours. The second way is the one with the marks. What does it bring in rent? On the main road Rohini has a small shop building. It brings eighty lakh of rent a year. Five per cent of it is always vacant or unpaid. Caretaker, tax and repairs cost sixteen lakh. What's left? Seventy-six, less sixteen, sixty lakh. The net operating income, NOI. And the interest on the loan for the house, does that come off as well? No. The house is worth the same, no matter how one pays for it. Depreciation doesn't come off either. And you divide this income by the return that such properties usually bring. The capitalisation rate, short, cap rate. Here, eight per cent. So what's the building worth? Seven hundred fifty lakh. Seven and a half crore. A question from June wanted something else besides, the capitalisation multiple. That's just one divided by the rate. With eight per cent? Twelve and a half times. With an income of forty-five lakh and a cap rate of nine per cent. The multiple, and the value? Eleven point one one. And five crore. If the rents change a lot, one counts every single year, and at the end what one gets for selling it. Again next year's income, divided by a cap rate. That you can do in your sleep by now. Nobody can afford a shopping mall alone. But one can buy a unit of a trust that owns ten. REIT. The full form was asked three times. What does it stand for? Real Estate Investment Trust. From the profit, depreciation goes off each year, although the house isn't getting any worse. Would you take price to earnings there? No. The depreciation spoils it. You add depreciation back, and subtract the profit from properties sold. This is called funds from operations, FFO. Net income forty, depreciation twenty-five, and a house was sold with a profit of five. What are the funds from operations? Sixty. And with this one compares the price. Or one takes what all houses are worth, less the loans, the net asset value. With real estate, two things quietly go wrong. Houses are appraised only once a year. So on paper their price hardly shakes. Is it really so calm? No. It only looks smooth. This is called appraisal smoothing. And whoever has all his money in a single house carries all of its risk. For him the ordinary beta is too small. One divides it by how closely the house runs with the market. Beta zero point four, correlation zero point five. His total beta? Zero point eight. And because you can't sell it quickly, you can put that penalty into the discount rate. Or take it off the price. And both? Never. Punish it only once. The last one, private equity or real estate, what's the difference? Both need a lot of money, and in both, one doesn't get out quickly. Who lives from rent and a rising price, and who wants to rebuild a business and sell it? From rent, real estate. Rebuild and sell, private equity."}]}, {"file": "part_2.mp3", "section": "Case: Kuppalli Coffee + Six tickets + A name, a man, a house (N073–N101)", "turns": [{"speaker": "Teacher", "first": "N073", "last": "N101", "text": "Five marks, a case from the hills where the poet Kuvempu was born. Leena sells coffee with her name on the packet, and Hanumanth from the bank should value it. Sales forty crore. A royalty for such a name would be five per cent, and tax is twenty-five. No growth, and one wants twelve and a half. She also owns a shop building. The rent is fifty lakh, a tenth of it stands vacant, and the costs are nine lakh. The cap rate is nine per cent. First the name, then the building. Question one. The royalty saved a year, after tax? One and a half crore. Question two. So what's the brand worth? Twelve crore. Question three. The net operating income of the building? Thirty-six lakh. Question four. And its value, at nine per cent? Four crore. Question five. Hanumanth's cash flow model already uses her high prices. May he add the twelve crore for the name? No, that would be counting twice. Six bus tickets, six quick questions, and then we get off. One. Insurance paid in advance. Intangible, or a current asset? A current asset. Two. A brand one has made oneself. On the balance sheet? No. Three. The rent after vacancy and costs, thirty-two lakh, cap rate eight per cent. The value? Four crore. Four. Which model lets workers leave, Lev and Schwartz, or Flamholtz? Flamholtz. Five. What replaces the profit in a REIT's price ratio? Funds from operations. Six. A patent that earns nothing yet. How do you value it? As an option. Lay your pen aside, and say it aloud. How do you value a name? How a man? And how a house? The name by the royalty one saves. The man by the wages still to come. And the house by its net rent, divided by the cap rate. Take the shop you pass every morning. What rent might it bring, and what would the whole house be worth at eight per cent? In the evening Nazeer still stands in front of the ticket behind the glass. I had one like this too, he says. Another firm, before Malnad. Three years, no profit, and in the fourth, no money either. What was it worth, asks Akash? In the first year, forty crore, says Nazeer. In the fourth, the chairs."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

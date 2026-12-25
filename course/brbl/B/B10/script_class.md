@@ -110,7 +110,7 @@ N028 · A man opens an account with a false identity card. The clerk could have 
 N029 · Not protected. The hole was there since the first day.
 > 5 C: "✗ s. 131 lost"
 
-N030 · A second hole. The cheque says, account payee only, and a name. And you put it into an account with quite a different name.
+N030 · A second hole. The cheque says, account payee only, and a name. And you put it into an account with quite a different name. Is the bank protected?
 > 5 C: "ACCOUNT PAYEE cheque credited to a THIRD PARTY → ?" · H: 5 s
 
 N031 · Careless. Protection gone.
@@ -119,7 +119,7 @@ N031 · Careless. Protection gone.
 N032 · One small door the RBI has left open. Members of a co-operative credit society often have no account of their own. The society may collect for them, up to fifty thousand rupees.
 > 5 C: "EXCEPTION: co-operative CREDIT SOCIETY collecting for its member: up to ₹50,000"
 
-N033 · And a third hole. Today you send only the cheque image, so the paying bank never sees the physical paper. You're the only one who still holds it in his hand. So you must look. Is anything rubbed, glued, scratched?
+N033 · And a third hole. Today you send only the cheque image, so the paying bank never sees the physical paper. You're the only one who still holds it in your hand. So you must look. Is anything rubbed, glued, scratched?
 > 5 C: "TRUNCATED cheque: collecting banker must VERIFY apparent genuineness · fraud, forgery, tampering on its face (EXPLANATION II)"
 
 N034 · Explanation one was the early credit. And explanation two?
@@ -245,5 +245,5 @@ N069 · Ask in your branch who looks at the cheques before they're scanned, and 
 N070 · Leelavathi has telephoned. The electricity company doesn't know any Suvarna Traders. The cheque goes nowhere today, but a letter goes to Yusuf.
 > 9 S: a telephone, a cheque set aside
 
-N071 · Nikhil says nothing for a long time. Then he asks if he may open all the accounts of the last month once again. Good, says Leelavathi. But first look who's at the door. Jacinta stands there, beaming, with an envelope from Lisbon. In it, a cheque in dollars.
+N071 · Nikhil says nothing for a long time. Then he asks if he may check all the account files from last month once again. Good, says Leelavathi. But first look who's at the door. Jacinta stands there, beaming, with an envelope from Lisbon. In it, a cheque in dollars.
 > 9 C: "Next time: foreign exchange law, and the words that decide everything"
