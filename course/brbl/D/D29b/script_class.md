@@ -1,0 +1,283 @@
+# D29b · "Who Was First?" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: D24.2 — mortgage: priority, future advances, marshalling, contribution, rights and duties of mortgagor and mortgagee.
+- Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
+- Story: Tumakuru, Kumaradhara Bank: Nagaveni (she); Raghu (he); Priyanka (she); Mr. Sadashiva (he); her colleague Ashok (he); co-operative bank in Tiptur; see `story_D.md` and `D_status.md`.
+- Figures: first mortgage maximum ₹10 lakh, second ₹5 lakh, land sells for ₹13 lakh; margin 1/3 land, 1/2 buildings: debt ₹9 lakh → 12, 13.5; 9 % expenses. Case: Yadgir godown ( Salma ).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## Hot and cold
+
+N001 · The grove's already mortgaged? Priyanka looks for the file with cold fingers. Two lakh, to the co-operative bank in Tiptur. From three years ago.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
+
+N002 · Nagaveni had forgotten to say it. Or she hadn't thought that it was important.
+> 1 S: a banker searching a file cabinet, an old document in the other hand
+
+N003 · Now two lenders have a right in the same coconut trees. Who gets his money first? For this there's an old rule. And three exceptions, that cost banks a lot of money.
+> 1 C: "2 LENDERS, 1 land → who's FIRST? · 3 exceptions"
+
+
+## First come
+
+N004 · The rule's simple. Whoever was there first. Tiptur's from three years ago, you're from this week.
+> 2 C: "TIPTUR 3 years ago · your bank this WEEK → first = ?" · H: 3 s
+
+N005 · Tiptur.
+> 2 C: "the EARLIER one ( section 48 )"
+
+N006 · But what if Tiptur had only a simple paper, never registered, and yours is registered?
+> 2 C: "TIPTUR's paper UNREGISTERED · yours REGISTERED → first = ?" · H: 5 s
+
+N007 · You. The registered one goes before the unregistered one.
+> 2 C: "REGISTERED beats UNREGISTERED ( Registration Act, section 50 )"
+
+N008 · Except if Tiptur had the title deeds lying there. That kind needs no registration.
+> 2 C: "but earlier DEPOSIT OF TITLE DEEDS → stays FIRST"
+
+N009 · And two registered ones? One was signed on the first of March and registered on the twentieth. The other one signed on the tenth, and registered on the twelfth.
+> 2 C: "A: signed 1 MARCH, registered 20 · B: signed 10 MARCH, registered 12 → first = ?" · H: 6 s
+
+N010 · A. It counts from the signing, not from the registering.
+> 2 C: "A: counts from the day it was SIGNED ( section 47 )"
+
+
+## When the first one goes to the back
+
+N011 · Now the first exception. Nagaveni asked Tiptur, please say nothing about it to the other bank. And when you phoned, they said, no, no, there's nothing. So you lent.
+> 3 C: "TIPTUR hides its mortgage, so you LEND → who's first now?" · H: 5 s
+
+N012 · You. Whoever tricks somebody else into lending by fraud or gross carelessness goes to the back.
+> 3 C: "first lender by FRAUD or GROSS NEGLECT → POSTPONED ( section 78 )"
+
+N013 · The second one's for running accounts. Tiptur gives a cash credit on it, and in the deed it says, up to ten lakh. Today only three are used. Then you come and lend five, and Tiptur knows it. Afterwards it lets her draw up to ten. For how much is Tiptur before you?
+> 3 C: "TIPTUR: running account, MAXIMUM ₹10 LAKH in the deed · you lend 5 in between · it goes up to 10 → first for ?" · H: 7 s
+
+N014 · For the whole ten. Because the maximum was written in it.
+> 3 C: "the whole ₹10 LAKH ( section 79 )"
+
+N015 · Then the land's sold, for thirteen. What's left for you?
+> 3 B: "13 − 10 = ? → you get ? of 5" · H: 6 s
+
+N016 · Three lakh, of your five.
+> 3 B: "₹3 LAKH"
+
+N017 · And if there hadn't been a maximum in it? Then what they lent after you, and knowing about you, would stand behind you.
+> 3 C: "no MAXIMUM written → later advances stand BEHIND you"
+
+N018 · So what must stand in your own deed for a cash credit?
+> 3 C: "your own cash credit deed must state ?" · H: 4 s
+
+N019 · The maximum.
+> 3 C: "the MAXIMUM sum"
+
+N020 · And the third. Somebody buys up the oldest mortgage, to jump over the one in the middle with his new loan. May he?
+> 3 C: "lender 3 pays off lender 1, wants to jump over lender 2 with his OWN loan → allowed?" · H: 5 s
+
+N021 · No. That's called tacking, and it's forbidden.
+> 3 C: "✗ TACKING ( section 93 )"
+
+N022 · But whoever pays off the first one completely steps into its shoes for that sum. You know the word from the guarantee.
+> 3 C: "pays lender 1 in FULL → takes ITS place = ?" · H: 4 s
+
+N023 · Subrogation.
+> 3 C: "SUBROGATION ( section 92 )"
+
+
+## Is it worth enough?
+
+N024 · You look at the grove now. The debt's nine lakh. How much must land be worth, so that it counts as enough? A third more.
+> 4 B: "land: 9 + 9 ÷ 3 = ?" · H: 7 s
+
+N025 · Twelve lakh.
+> 4 B: "₹12 LAKH"
+
+N026 · And if it's a house? Then it's half as much again.
+> 4 B: "building: 9 + 9 ÷ 2 = ?" · H: 7 s
+
+N027 · Thirteen and a half.
+> 4 B: "₹13.5 LAKH ( section 66 )"
+
+N028 · Land, building. A third, a half.
+> 4 C: "LAND = ? more · BUILDING = ? more" · H: 4 s
+
+N029 · A third, a half.
+> 4 C: "1/3 · 1/2"
+
+
+## What the two may do
+
+N030 · She lives in it, and you've only got the paper. Who pays the land tax?
+> 5 C: "mortgagor in POSSESSION → land TAX paid by ?" · H: 3 s
+
+N031 · She does.
+> 5 C: "the MORTGAGOR"
+
+N032 · May she let the shed to somebody?
+> 5 C: "may LEASE it out?" · H: 3 s
+
+N033 · Yes, at a proper rent, and without taking money for years in advance. A building for at most three years.
+> 5 C: "✓ best RENT, no advance · building at most 3 YEARS ( section 65A )"
+
+N034 · A storm tears off the roof. She doesn't do anything. You pay for the repair, so that your security isn't washed away. Do you get it back?
+> 5 C: "bank pays a NECESSARY repair → may add it to the loan?" · H: 4 s
+
+N035 · Yes, on top of the loan. With what interest, if nothing was agreed?
+> 5 C: "✓ interest if nothing agreed = ? %" · H: 4 s
+
+N036 · Nine per cent.
+> 5 C: "9 % ( section 72 )"
+
+N037 · And now the other way round. The bank itself is in the house. It collects the rents. May it be careless with it?
+> 5 C: "MORTGAGEE in possession → care?" · H: 4 s
+
+N038 · No. Like a careful owner. It repairs, it pays the taxes, and it keeps clear accounts.
+> 5 C: "like a PRUDENT owner: REPAIRS · TAXES · ACCOUNTS ( section 76 )"
+
+N039 · And if it's planted new trees there while it had it, to whom do they belong afterwards?
+> 5 C: "GROWTH and improvements during the mortgage → on redemption = ?" · H: 4 s
+
+N040 · To the mortgagor.
+> 5 C: "the MORTGAGOR'S"
+
+N041 · The State takes the grove for a road, and pays for it. Where's your security?
+> 5 C: "land ACQUIRED for a road → bank's right moves to ?" · H: 4 s
+
+N042 · In the money.
+> 5 C: "the COMPENSATION ( section 73 )"
+
+
+## Two pieces, one debt
+
+N043 · She's mortgaged two pieces to you for one loan, the grove and the shop. Then she sells the shop to a tailor. The tailor says, first take the money out of the grove, please. May he ask that?
+> 6 C: "grove + shop mortgaged · tailor buys the SHOP → may ask: first the GROVE?" · H: 5 s
+
+N044 · Yes. That's called marshalling.
+> 6 C: "✓ MARSHALLING ( section 56 )"
+
+N045 · And if the two pieces belong to two different people, for one debt? Then each one carries his part by its value.
+> 6 C: "2 OWNERS, 1 debt → each pays by the VALUE of his land = CONTRIBUTION ( section 82 )"
+
+N046 · She wants to pay, and you're not to be found, or you say no. Where can she put the money?
+> 6 C: "wants to REPAY, lender refuses → deposits it in ?" · H: 3 s
+
+N047 · In court. And then the interest stops.
+> 6 C: "COURT ( section 83 ) → INTEREST stops"
+
+N048 · Who else may redeem, besides her? Whoever has a right in it, the guarantor, and whoever has a judgment.
+> 6 C: "also may REDEEM: anyone with an INTEREST · SURETY · decree holder ( section 91 )"
+
+N049 · Three lenders one behind the other. The middle one wants everything. What does he do with the one before him, and with the one behind him?
+> 6 C: "MIDDLE lender: with the one BEFORE? · the one BEHIND?" · H: 5 s
+
+N050 · He pays off the one before him. And he shuts out the one behind him.
+> 6 C: "REDEEM UP, FORECLOSE DOWN"
+
+
+## A charge is less
+
+N051 · There's one more word that sounds like a mortgage. Charge. Rangappa had one for his price. There no interest passes over, it's only a claim on the land. And if an honest buyer knows nothing about it?
+> 7 C: "CHARGE ( section 100 ): no interest passes · buyer who paid, without NOTICE → bound?" · H: 5 s
+
+N052 · Then it doesn't bind him.
+> 7 C: "✗ not bound"
+
+N053 · Mortgage or charge. Which one's stronger against a stranger?
+> 7 C: "stronger = MORTGAGE / CHARGE?" · H: 3 s
+
+N054 · The mortgage.
+> 7 C: "MORTGAGE"
+
+
+## A godown in Yadgir
+
+N055 · A case, five marks. In Yadgir, Salma has a godown. Bank A has a mortgage on it from January, maximum fifteen lakh. Bank B lends her six in June.
+> 8 C: "YADGIR: SALMA's GODOWN · bank A JANUARY, maximum ₹15 LAKH · bank B JUNE, ₹6 LAKH"
+
+N056 · One. In August A lets her draw up to twelve. For how much is A in front?
+> 8 C: "Q1. = ?" · H: 4 s
+
+N057 · Twelve.
+> 8 C: "₹12 LAKH"
+
+N058 · Two. It's sold for sixteen. What's left for B?
+> 8 B: "Q2. 16 − 12 = ?" · H: 5 s
+
+N059 · Four lakh.
+> 8 B: "₹4 LAKH"
+
+N060 · Three. A had told B, there's nothing on it.
+> 8 C: "Q3. = ?" · H: 4 s
+
+N061 · A goes to the back.
+> 8 C: "A POSTPONED"
+
+N062 · Four. The debt's twelve lakh, and it's a building. What must it be worth?
+> 8 B: "Q4. 12 + 6 = ?" · H: 5 s
+
+N063 · Eighteen.
+> 8 B: "₹18 LAKH"
+
+N064 · Five. B repairs the roof for forty thousand. Interest, if nothing was agreed?
+> 8 C: "Q5. = ?" · H: 4 s
+
+N065 · Nine per cent.
+> 8 C: "9 %"
+
+
+## The quick round
+
+N066 · Six short ones. One. Registered against unregistered. Who wins?
+> 9 C: "Q1. = ?" · H: 3 s
+
+N067 · The registered one.
+> 9 C: "REGISTERED"
+
+N068 · Two. Does a registered deed count from its registration?
+> 9 C: "Q2. = ?" · H: 3 s
+
+N069 · No, from its signing.
+> 9 C: "✗ from SIGNING"
+
+N070 · Three. The buyer of one piece asks, take the other one first. What's that?
+> 9 C: "Q3. = ?" · H: 3 s
+
+N071 · Marshalling.
+> 9 C: "MARSHALLING"
+
+N072 · Four. Jumping over the middle one?
+> 9 C: "Q4. = ?" · H: 3 s
+
+N073 · Tacking. Not allowed.
+> 9 C: "✗ TACKING"
+
+N074 · Five. The margin for land?
+> 9 C: "Q5. = ?" · H: 3 s
+
+N075 · A third.
+> 9 C: "1/3"
+
+N076 · Six. Can a guarantor redeem?
+> 9 C: "Q6. = ?" · H: 3 s
+
+N077 · Yes.
+> 9 C: "✓"
+
+
+## Two lakh, off the table
+
+N078 · Nagaveni pays off the two lakh in Tiptur, out of the first oil money. Now you're first, Priyanka. And from today on you look into the register before you lend. Tell me the rule, the three exceptions, the margins, and the word for each push.
+> 10 C: "FIRST = ? · FRAUD? MAXIMUM? TACKING? · 1/3, 1/2? · MARSHALLING?" · H: 22 s
+
+N079 · Whoever was first, and registered before unregistered. Fraud goes to the back. A written maximum stays in front. And nobody jumps over the middle. A third for land, a half for houses.
+> 10 M: "PRIORITY ( 48 ): earlier first · registered beats unregistered, except title deeds · from signing | ✗ fraud, gross neglect → back ( 78 ) · running account up to stated MAXIMUM stays first ( 79 ) · no tacking ( 93 ) · subrogation ( 92 ) | ENOUGH ( 66 ): land + 1/3 · building + 1/2 | EXPENSES 9 % ( 72 ) · bank in possession = prudent owner ( 76 ) | MARSHALLING ( 56 ) · CONTRIBUTION ( 82 ) · redeem up, foreclose down | CHARGE ( 100 ) weaker"
+
+N080 · How would you find out whether a piece of land in your town's already mortgaged? Name two places.
+> 10 C: "Your task: 2 places where you'd SEARCH for an old mortgage"
+
+N081 · There are six ways to do this, says Mr. Sadashiva, and lays six sheets on the table. All of them for the same grove. In one of them the bank eats her coconuts. Priyanka looks up. Eats?
+> 10 C: "Next time: SIX MORTGAGES for one plot"

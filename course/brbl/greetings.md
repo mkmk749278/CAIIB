@@ -67,3 +67,12 @@
 | C07 | How does one complain against glue? That's really what's written there, in… | And on page two there's a date, and Imran goes pale. | Yadgir Fort Bank (Chandrakala, Devaraj): possession 5 August + 45 = 19 September; loan ₹3 lakh, no money limit |
 | A25 | We bring the customers, you bring the money. Anasuya reads the letter… | Then ten rupees of every hundred must stay with each of us. | Hutridurga Finance, Kunigal (Rukmini, Javed) |
 | C10 | Eleven twenty in the morning. That's what it says on the screen,… | And now I'll call their manager. | Hampi Road Bank (Dyamavva, Farooq): loan 4 lakh → ₹50; repaid 6 October, told 20 November = 45 days, 15 late |
+| A14b | Anasuya has put tea on the table, and biscuits, and a small… | Which list? | Pushpagiri Commercial Bank, Somwarpet (Chandrika, Lokesh) |
+| B09b | Babanna is a deck hand. For two months he hauled in nets… | In the box for collection lies one last cheque, for a customer that nobody… | Ujire Forest Bank, Ujire (Philomena, Dayanand) |
+| B13 | Melwyn is nineteen and wears his best shirt. He doesn't sit. Aunt… | It belongs to a man who has a second one in Dubai. | Koteshwar Temple Bank, Koteshwar (Bharathi, Ronaldo) |
+| B12 | Winnings from the lottery. Money from horse races. Forbidden magazines. Nikhil reads… | And this morning somebody rang him up from the Enforcement Directorate. | Padubidri Beach Bank, Padubidri (Shalet, Rohan) |
+| C06b | The brush is too big for the pot. Imran stands at the… | In it Shivappa asks how one complains against glue. | Koppal is used; Surpur Rock Bank (Mehboob, Neelavva): dues ₹1.50 crore, costs 5 lakh, price 1.70 → residue 15 lakh; 25 % = 42.50 lakh |
+| C07b | On page two there are two newspaper cuttings, glued side by side.… | Especially the sad ones. | Hattigudur Cotton Bank (Basamma, Noorjahan): claim 90, fixed 80 lakh → 40 / 20 lakh; order received 6 May + 30 = 5 June |
+| C08b | He has it with him, in a plastic sleeve. The certificate of… | Only one of them hurts. | Anegundi Stone Bank (Neelakantha, Rehana): fund 290 < 300; cancellation told 3 March → 2 April |
+| C09 | The napkin is still lying there. Twenty-two per cent of the debt,… | Imran sits down. | Mundgod Lamp Bank (Dorji, Sangeetha): payment ₹4 crore after the sale; receipts 50 crore, holder 30 = 60 % < 75 % |
+| C15b | Eight lakh rupees. Shivappa's written it out neatly, with a stamp under… | But the lift costs something. | Jalahalli Granite Bank (Lakshmana): admitted 60 of 85 lakh; set-off 5 → 80; sale 72 − 4 = 68 → short 12 |

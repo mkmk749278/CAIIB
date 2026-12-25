@@ -1,6 +1,6 @@
-# C07b · "Nine Days" · CLASS EDITION (r1, with cue sheet)
+# C07b · "Nine Days" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · fresh listeners 9 / 9 / 9 / 9 (r2), their points mended
 - Syllabus: C6.5 (second half), C6.6, C6.7 — inside the DRT, DRAT, compensation.
 - Rule / Edition note (opening card): "CAIIB BRBL · Module C · May / June 2027 · rules up to 31 December 2026".
 - Story: Kumaradhara Bank, Raichur: Savitri, head of recovery (she); Imran, new officer (he); Shivappa of Krishna Rice Mills (he); Fathima, the bank's lawyer (she); see `story_C.md` (numbers at its end) and `C_status.md`.
@@ -78,13 +78,13 @@ N019 · Here, at the tribunal. That's the trap.
 
 ## One floor higher
 
-N020 · Whoever loses here can go upstairs. Shivappa, but the bank too. In the papers forty-five days stood among the options, and sixty, and both were wrong. It's thirty. Forty-five for the first room, thirty for the second. The order reaches Shivappa on the first of September. Until when may he go upstairs?
+N020 · Whoever loses here can go upstairs. Shivappa, but the bank too. In past exam papers, forty-five days stood among the options, and sixty, and both were wrong. It's thirty. Forty-five for the first room, thirty for the second. The order reaches Shivappa on the first of September. Until when may he go upstairs?
 > 5 C: "DRT, s. 17: 45 DAYS · DRAT, s. 18: 30 DAYS from receiving the order · 1 September + 30 = ?" · H: 8 s
 
 N021 · Until the first of October.
 > 5 B: "1 OCTOBER"
 
-N022 · Upstairs it does cost something. The borrower has to put down half the debt. With good reasons less, but never below a quarter. Half of which debt? The bank asks for four crore forty. The tribunal has said, it's four crore twenty. Which one is taken?
+N022 · Upstairs it does cost something. The borrower has to put down half the debt. With good reasons less, but never below a quarter. Half of which debt? Suppose the bank asks for four crore forty. The tribunal has said, it's four crore twenty. Which one is taken?
 > 5 C: "Borrower's DEPOSIT at the DRAT: 50%, at least 25% · bank claims 4.40 · tribunal fixes 4.20 → base = ?" · H: 7 s
 
 N024 · The smaller one. So half, and a quarter?

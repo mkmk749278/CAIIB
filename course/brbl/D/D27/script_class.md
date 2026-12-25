@@ -1,0 +1,289 @@
+# D27 · "Just Like That?" · CLASS EDITION (r1, with cue sheet)
+
+- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Syllabus: D23.5, D23.7 — LLP: incorporation, name, registered office, conversion of a firm or company.
+- Rule / Edition note (opening card): "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026".
+- Story: Tumakuru: Kavya (she), Nilofer (she), Kite Graphics LLP; Raghu's father-in-law Mr. Gowda (he) and his two brothers, firm Gowda Transport; Mr. Sadashiva (he); see `story_D.md` and `D_status.md`.
+- Figures: certificate in 14 days; name 3 months; conversion: all partners and no one else, tell in 15 days, letters 12 months. Case: Hassan flowers ( a firm of four ).
+- Greeting / goodbye: fresh (checked against `greetings.md`).
+
+---
+
+
+## Thirty years and a lorry
+
+N001 · Mr. Gowda has a firm with his two brothers. For thirty years. One lorry, one house, nine workers, and a loan. He'd like to become an LLP.
+> 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module D · May / June 2027 · rules up to 31 December 2026"
+
+N002 · And what happens to the lorry? he asks. And to the bank?
+> 1 S: an old lorry in front of a house with three brothers
+
+N003 · So today there are two births. Kavya's, out of nothing. And Mr. Gowda's, out of something that's there already. The second one's in the exam nearly every time, with one sentence in it. All of them, and nobody else.
+> 1 C: "LLP is BORN: 1. NEW · 2. by CONVERSION of a firm or company"
+
+
+## Kavya's birth
+
+N004 · What did the two girls need? At least two people who want to earn money with something lawful. Both sign the incorporation document.
+> 2 C: "2 or more, LAWFUL business, for PROFIT → sign the INCORPORATION DOCUMENT ( section 11 )"
+
+N005 · Besides, two people have to swear that it's all been done properly. You know that from the company. An expert, and?
+> 2 C: "COMPLIANCE statement by an EXPERT and ?" · H: 4 s
+
+N006 · One of those who signed.
+> 2 C: "any SUBSCRIBER"
+
+N007 · And if one of them lies there? Up to two years of prison.
+> 2 C: "FALSE statement: up to 2 YEARS prison + fine"
+
+N008 · It all goes to the Registrar of the State where the office is. How many days does he have?
+> 2 C: "REGISTRAR issues the CERTIFICATE within ? days" · H: 4 s
+
+N009 · Fourteen.
+> 2 C: "14 DAYS ( section 12 )"
+
+N010 · And this certificate, how strong is it as a proof?
+> 2 C: "CERTIFICATE = ? evidence of incorporation" · H: 4 s
+
+N011 · Conclusive.
+> 2 C: "CONCLUSIVE"
+
+
+## A name with three letters
+
+N012 · At the end of the name there has to be something.
+> 3 C: "LLP's name ends with ?" · H: 3 s
+
+N013 · Limited Liability Partnership, or LLP.
+> 3 C: ""LIMITED LIABILITY PARTNERSHIP" or "LLP""
+
+N014 · Can she have a name kept for her? For how long? With a company it was twenty days.
+> 3 C: "name RESERVED for ?" · H: 4 s
+
+N015 · Three months.
+> 3 C: "3 MONTHS"
+
+N016 · There's a Kite Graphic LLP in Pune already, and a trade mark Kite as well.
+> 3 C: "too like another LLP, a COMPANY or a registered TRADE MARK → ?" · H: 3 s
+
+N017 · Not allowed.
+> 3 C: "✗"
+
+N018 · And if it's got through all the same? The owner of the trade mark has three years. And the LLP then has three months to change it.
+> 3 C: "trade mark owner: 3 YEARS to complain · LLP: 3 MONTHS to change"
+
+N019 · Two boys at the bus station write LLP on their board, and there isn't one.
+> 3 C: "writes "LLP" without being one → ?" · H: 4 s
+
+N020 · That costs them from fifty thousand up to five lakh.
+> 3 C: "fine ₹50,000 to ₹5 LAKH"
+
+
+## An address
+
+N021 · It needs an office, where the letters go. They move. From when does the new address count, from the day of moving?
+> 4 C: "new ADDRESS counts from ?" · H: 4 s
+
+N022 · Only when it's been filed with the Registrar.
+> 4 C: "only when FILED with the REGISTRAR"
+
+N023 · And on each bill of Kite there stand four things. The name, the address, the number. And the sentence that its liability's limited.
+> 4 C: "every INVOICE: NAME · ADDRESS · registration NUMBER · "registered with LIMITED LIABILITY""
+
+N024 · Why's this important for you, Priyanka?
+> 4 C: "why does a BANKER care?" · H: 4 s
+
+N025 · You see at once whom you can't hold on to. The partners.
+> 4 C: "you see that PARTNERS aren't personally liable"
+
+
+## Mr. Gowda's birth
+
+N026 · Now the second one. Who can turn into an LLP? A firm. A private company. And a public one?
+> 5 C: "can CONVERT: FIRM ✓ · PRIVATE company ✓ · PUBLIC company?" · H: 4 s
+
+N027 · Only if it isn't listed.
+> 5 C: "only UNLISTED · ✗ LISTED"
+
+N028 · For each of them there's its own page at the back of the Act. The firm's in the second schedule, the private company in the third, the unlisted public one in the fourth.
+> 5 C: "SCHEDULES: FIRM = 2nd · PRIVATE = 3rd · UNLISTED PUBLIC = 4th"
+
+N029 · Say it. Second, third, fourth.
+> 5 C: "2nd = ? · 3rd = ? · 4th = ?" · H: 5 s
+
+N030 · Firm, private, unlisted public.
+> 5 C: "FIRM · PRIVATE · UNLISTED PUBLIC"
+
+N031 · Now the sentence that's asked. Mr. Gowda's got two brothers. One doesn't want to come along. And he'd like to have Raghu in it instead. Is that possible?
+> 5 C: "firm of 3 brothers: ONE stays out, RAGHU comes in → conversion?" · H: 5 s
+
+N032 · No. All partners of the firm, and nobody else.
+> 5 C: "✗ ALL partners of the firm and NO ONE ELSE"
+
+N033 · May Raghu come in later?
+> 5 C: "RAGHU later, after conversion → ?" · H: 3 s
+
+N034 · Then he may.
+> 5 C: "✓"
+
+N035 · And a private company? The same thing with the shareholders. And there's one more condition, for you. The bank has a mortgage on the factory.
+> 5 C: "PRIVATE company: ALL shareholders become partners + bank has a CHARGE on its assets → conversion?" · H: 5 s
+
+N036 · Not as long as there's a charge on it.
+> 5 C: "✗ no SECURITY INTEREST may exist"
+
+N037 · Must a firm be free of a charge as well? That condition isn't in the page for firms.
+> 5 C: "same condition in the FIRM's schedule?" · H: 3 s
+
+N038 · No.
+> 5 C: "✗ only for COMPANIES"
+
+
+## What happens to the lorry
+
+N039 · The Registrar gives him his certificate. And at this moment the lorry goes over, the house too, and the good name. Does he need a new deed of sale for the house?
+> 6 C: "lorry, house, goodwill, DEBTS → pass to the LLP → separate deed needed?" · H: 5 s
+
+N040 · No. Everything goes over by itself. Things that can be touched, and things that can't.
+> 6 C: "✗ all vests AUTOMATICALLY ( section 58 ) · tangible and intangible, rights and DEBTS"
+
+N041 · And the old firm?
+> 6 C: "old FIRM → ?" · H: 3 s
+
+N042 · It counts as dissolved.
+> 6 C: "deemed DISSOLVED"
+
+N043 · What does the Registrar do if everything's in order? He enters it, and gives him a certificate that it's changed.
+> 6 C: "REGISTRAR: registers + CERTIFICATE of conversion"
+
+N044 · And if he refuses, whom can they go to?
+> 6 C: "REFUSED → appeal to ?" · H: 3 s
+
+N045 · The Tribunal.
+> 6 C: "NCLT"
+
+N046 · Now they have to tell the Registrar of Firms, too, or the one for companies. Within how many days?
+> 6 C: "tell the REGISTRAR OF FIRMS or COMPANIES within ? days" · H: 4 s
+
+N047 · Fifteen.
+> 6 C: "15 DAYS"
+
+
+## And the bank?
+
+N048 · Your bank had lent the firm nine lakh. Before, all three brothers were liable with their houses. Now it's an LLP, with limited liability. Is your security gone?
+> 7 C: "loan from BEFORE the conversion → brothers still personally liable?" · H: 5 s
+
+N049 · No. For the old debts they stay liable themselves, together with the LLP.
+> 7 C: "✓ partners + LLP, for OLD debts"
+
+N050 · And if one of them pays, he gets it back from the LLP.
+> 7 C: "who pays is INDEMNIFIED by the LLP"
+
+N051 · And for a new loan from tomorrow?
+> 7 C: "NEW loan after conversion → brothers personally?" · H: 3 s
+
+N052 · No longer.
+> 7 C: "✗ only the LLP"
+
+N053 · So what do you do, before you give the next one?
+> 7 C: "BANKER before a new loan: ask for ?" · H: 4 s
+
+N054 · Personal guarantees.
+> 7 C: "personal GUARANTEES of the partners"
+
+N055 · And so that everybody notices it, each letter has to say for how long, we used to be a firm?
+> 7 C: "every letter: "converted from the firm ..." for ?" · H: 4 s
+
+N056 · Twelve months.
+> 7 C: "12 MONTHS"
+
+
+## Flowers in Hassan
+
+N057 · A case, five marks. In Hassan, four friends sell flowers as a firm, and want to be an LLP.
+> 8 C: "HASSAN: a firm of 4 friends, FLOWERS → LLP"
+
+N058 · One. Three of them go along, the fourth doesn't.
+> 8 C: "Q1. = ?" · H: 4 s
+
+N059 · Not possible.
+> 8 C: "✗ ALL partners"
+
+N060 · Two. It's done on the first of August. By when must the Registrar of Firms know it?
+> 8 C: "Q2. by ?" · H: 4 s
+
+N061 · By the sixteenth.
+> 8 C: "15 DAYS → 16 AUGUST"
+
+N062 · Three. A flower grower has two lakh to get from last May. From whom?
+> 8 C: "Q3. = ?" · H: 5 s
+
+N063 · From the LLP, and from the friends themselves.
+> 8 C: "LLP + the PARTNERS personally"
+
+N064 · Four. Do they need a deed for the cold store?
+> 8 C: "Q4. = ?" · H: 3 s
+
+N065 · No.
+> 8 C: "✗ automatic"
+
+N066 · Five. Their neighbour's a listed company. Can it do this as well?
+> 8 C: "Q5. = ?" · H: 3 s
+
+N067 · No.
+> 8 C: "✗ LISTED"
+
+
+## The quick round
+
+N068 · Six short ones. One. How many days until the certificate?
+> 9 C: "Q1. = ?" · H: 3 s
+
+N069 · Fourteen.
+> 9 C: "14"
+
+N070 · Two. Which schedule's for a firm?
+> 9 C: "Q2. = ?" · H: 3 s
+
+N071 · The second.
+> 9 C: "2nd"
+
+N072 · Three. How long's a name kept?
+> 9 C: "Q3. = ?" · H: 3 s
+
+N073 · Three months.
+> 9 C: "3 MONTHS"
+
+N074 · Four. The certificate's what kind of evidence?
+> 9 C: "Q4. = ?" · H: 3 s
+
+N075 · Conclusive.
+> 9 C: "CONCLUSIVE"
+
+N076 · Five. The section on turning a firm into an LLP?
+> 9 C: "Q5. = ?" · H: 3 s
+
+N077 · Fifty-five.
+> 9 C: "55"
+
+N078 · Six. After it, what's the old firm?
+> 9 C: "Q6. = ?" · H: 3 s
+
+N079 · Dissolved.
+> 9 C: "DISSOLVED"
+
+
+## New letters on the lorry
+
+N080 · The painter paints three letters on the lorry behind the name. The third brother came along, after a long talk and much coffee. Tell me the numbers of the birth, who can change, the one sentence, and what happens to the old debts.
+> 10 C: "BIRTH: 2 / 14 DAYS / 3 MONTHS? · who can CONVERT? · the SENTENCE? · OLD debts?" · H: 22 s
+
+N081 · Two people, fourteen days, a name for three months. A firm, a private company, an unlisted public one. All of them and nobody else. And for the old debts they stay liable.
+> 10 M: "BIRTH ( 11 ): 2 persons, profit · expert + subscriber · certificate 14 days, conclusive ( 12 ) · name ends LLP, held 3 months · false "LLP" ₹50,000 to 5 lakh | CONVERT: firm ( 55, 2nd ) · private ( 3rd ) · unlisted public ( 4th ) · ✗ listed | RULE: ALL partners and no one else · company: no charge on assets | EFFECT ( 58 ): all passes automatically, old firm dissolved, tell in 15 days, letters 12 months | OLD DEBTS: partners stay liable"
+
+N082 · Do you know a family firm? Would all the partners come along, without one missing?
+> 10 C: "Your task: 1 family FIRM → would ALL partners agree?"
+
+N083 · Kite's got a customer for the whole year now. And at the end of the month Nilofer takes forty thousand, and Kavya twenty. I put in more, says Nilofer. Did we ever write that down? asks Kavya.
+> 10 C: "Next time: INSIDE an LLP: what counts if nothing's written"

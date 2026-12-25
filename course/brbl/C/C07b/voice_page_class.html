@@ -1,0 +1,150 @@
+<title>C07b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C07b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From /home/user/CAIIB/course/brbl/C/C07b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Two pieces of newspaper + What does she look at? + A tenant under the stairs + How fast? + One floor higher + Don't start without me + What does a mistake cost? + Case: Hattigudur Cotton Bank + Six turns of the fan + Four clocks on one wall (N001–N063)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N063", "text": "On page two there are two newspaper cuttings, glued side by side. The English one is from the fourteenth of June. The Kannada one is from the nineteenth. And the notice on the gate, from the tenth. Imran has counted it four times. It's always nine. How many would've been allowed? Seven. So it's our mistake, he says. Yes, says Savitri. And now we'll go there, and see what a tribunal does with a bank's mistake. You'll need four time limits for this, and there are people who mix them up every single time. In the hall there's a fan, and a woman behind a high table, the presiding officer. Shivappa sits on the left, Imran and Fathima on the right. She doesn't ask, does he owe four crore? She asks something else. What? Whether the bank kept to the law, and to the rules. That's what it says in section seventeen, two, today. And what stood in the same place once? The deposit of seventy-five per cent. The old sentence was thrown out, and the new one put in its place. If the question is, does section seventeen, two still exist? Yes, but with a different rule inside it. And if the bank did everything right? Then it may go through one of its doors, or through two of them, one after another. And if it didn't? Then she can declare the step invalid. She can give back the mill, or the management. Suddenly there's a man named Gopalappa standing there. He says he's rented the back shed of the mill for thirty years. The contract is from the second of May. But the bank's sixty-day letter went out on the tenth of April. Does the lease protect him? No. The lease was made after the notice. There are four such weak leases, and the tribunal may test them all. One has simply run out. One goes against the Transfer of Property Act. One goes against the mortgage contract. And the fourth you've just heard. Shivappa is ashamed. That was my cousin's idea, he says. How long may such a case take? The law says sixty days. If it doesn't work out, she writes down the reasons. But there's an outer border, four months. Shivappa filed his on the first of July. When must it be over, at the very latest? By the end of October. And if it's still lying there after that, may one do something? Yes. Either side can go one floor higher, to the Debts Recovery Appellate Tribunal, and ask it to push the case. Now careful. The magistrate had two numbers as well. Do you still know them? Thirty, and sixty at the most. So the one opens a door, and the other decides a dispute. Two more clocks hang in this hall, but they belong to the old law from nineteen ninety-three, and the exam likes to mix them in. If the bank itself sues somebody here for its money, it normally has three years. And if you don't like what the Recovery Officer has ordered, you have thirty days. But with whom, here or upstairs? Here, at the tribunal. That's the trap. Whoever loses here can go upstairs. Shivappa, but the bank too. In past exam papers, forty-five days stood among the options, and sixty, and both were wrong. It's thirty. Forty-five for the first room, thirty for the second. The order reaches Shivappa on the first of September. Until when may he go upstairs? Until the first of October. Upstairs it does cost something. The borrower has to put down half the debt. With good reasons less, but never below a quarter. Half of which debt? Suppose the bank asks for four crore forty. The tribunal has said, it's four crore twenty. Which one is taken? The smaller one. So half, and a quarter? Two crore ten. At least one crore five. A widow comes upstairs. She has nothing left but the house. May the judges let her in without a single rupee? No. However hard it is, a quarter is the floor. Fathima has one more trick, and both sides may use it. She's afraid that Shivappa could get an order upstairs, before anybody's heard the bank. So she puts a paper there in advance. It says, don't decide anything without calling me. This paper is called a caveat, and it lives for ninety days. She files it on the first of March. In July Shivappa goes upstairs. Does it still protect her? No. It ended in May. She'd have to file a new one. And as long as it lives, whoever files something has to give her a copy. In the afternoon the order comes. The bank's step is invalid. The Kannada newspaper was two days late. The bank must do it again, and do it right. And it has to pay Shivappa compensation, and his costs. This was asked three times. Is there a fixed percentage for it? No. The tribunal decides it. And not only the borrower can get it, everybody who was wronged. For Shivappa it's twelve thousand rupees, for the lawyer and the journeys. He'd thought that it'd be more. Imran had thought that it'd hurt less. Five marks from Hattigudur. Basamma has a cotton gin. Hattigudur Cotton Bank asks her for ninety lakh. The tribunal says, only eighty lakh are due, but the bank's step was lawful. She receives the order on the sixth of May, and wants to appeal. Her tenant Noorjahan has had her lease for six years, long before the notice, and it's in order. Question one. Where does she appeal? At the Debts Recovery Appellate Tribunal. Question two. Twenty-five days are left in May. Until which day can she appeal? Until the fifth of June. Question three. What's the normal deposit? Forty lakh. Half of eighty, not of ninety. Question four. And the least? Twenty lakh. Question five. Is Noorjahan's lease one of the four weak ones? No. The fan in the hall turns slowly. Six turns, six answers. One. Within how many days does a borrower go to the first room, the DRT? Forty-five. Two. And to the upper one? Thirty. Three. How many months can a case in the first room take at most? Four. Four. The deposit below which nothing goes upstairs? Twenty-five per cent. Five. How long does a caveat live? Ninety days. Six. The bank was wrong. The mill goes back, and what else? Compensation and costs. Hang four clocks on one wall. First room, upper room, magistrate, caveat. What does each one show? Forty-five to come in, sixty to decide, four months at the most. Thirty to go up, with half, and never below a quarter. The magistrate, thirty, sixty at most. And the caveat ninety. Everybody makes a nine-day mistake once. Write it down for yourself, with the date. Then it was good for something. Outside it's raining. Shivappa and Imran wait under the same roof for the same bus to Raichur. I'd rather have had five more good months than twelve thousand rupees, says Shivappa. On Monday Savitri has a visitor from Mumbai. A thin man with a tablet, very polite. I buy loans, he says. Especially the sad ones."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
