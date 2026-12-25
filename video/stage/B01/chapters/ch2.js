@@ -461,10 +461,10 @@ window.B01_CH2 = [
     "ch": "Ch 2 · Case 4",
     "q": "USD floating-rate loan abroad: name 4 risks!",
     "opts": [
-      "1. Credit?",
-      "2. Rate?",
-      "3. Currency?",
-      "4. Country?"
+      "Risk 1 = ?",
+      "Risk 2 = ?",
+      "Risk 3 = ?",
+      "Risk 4 = ?"
     ],
     "lid": "N061a",
     "t0": 629.3,

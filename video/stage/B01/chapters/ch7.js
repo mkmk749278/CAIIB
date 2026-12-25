@@ -159,7 +159,7 @@ window.B01_CH7 = [
     },
     "right": {
       "h": "2. Systematic",
-      "b": "Economy-wide downturn",
+      "b": "Whole economy",
       "t": "teal"
     },
     "lid": "N157i",

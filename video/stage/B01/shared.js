@@ -59,7 +59,7 @@
     const titleSize = titleStr.length > 42 ? 36 : 42;
     return `
       <g opacity="${p.toFixed(3)}" transform="translate(0,${dy.toFixed(1)})">
-        <text x="90" y="54" font-family="${FONT}" font-size="30" font-weight="700"
+        <text x="90" y="54" font-family="${FONT}" font-size="34" font-weight="700"
               letter-spacing="1.4" fill="${C.gold}" data-header="1">${esc(ch)}</text>
         ${titleStr ? `<text x="90" y="104" font-family="${FONT}" font-size="${titleSize}" font-weight="800"
               fill="${C.ink}" data-header="1">${esc(titleStr)}</text>` : ''}
@@ -118,13 +118,13 @@
         <g opacity="${p.toFixed(3)}" transform="translate(0,${dy.toFixed(1)})">
           <rect x="90" y="150" width="1100" height="236" rx="24" fill="${C.panel}" stroke="${col}" stroke-width="3.5" data-card="1"/>
           <rect x="90" y="150" width="1100" height="10" rx="5" fill="${col}"/>
-          <text x="640" y="216" text-anchor="middle" font-family="${FONT}" font-size="30" font-weight="700" letter-spacing="1" fill="${C.inkMuted}">${esc(kickerStr)}</text>
+          <text x="640" y="216" text-anchor="middle" font-family="${FONT}" font-size="34" font-weight="700" letter-spacing="1" fill="${C.inkMuted}">${esc(kickerStr)}</text>
           <text x="640" y="322" text-anchor="middle" font-family="${FONT}" font-size="${bigSize}" font-weight="800" fill="${col}">${esc(bigStr)}</text>
           ${emptyFrameSvg(90, 412, 1100, 224, 24)}
           ${pSub > 0.02 ? `
             <g opacity="${pSub.toFixed(3)}">
               <rect x="90" y="412" width="1100" height="224" rx="24" fill="${toneBg(s.tone)}" stroke="${col}" stroke-width="3" data-card="1"/>
-              <text x="640" y="478" text-anchor="middle" font-family="${FONT}" font-size="28" font-weight="700" letter-spacing="1" fill="${col}">TAKEAWAY</text>
+              <text x="640" y="478" text-anchor="middle" font-family="${FONT}" font-size="34" font-weight="700" letter-spacing="1" fill="${col}">TAKEAWAY</text>
               <text x="640" y="556" text-anchor="middle" font-family="${FONT}" font-size="${subSize}" font-weight="800" fill="${C.ink}">${esc(subStr)}</text>
             </g>` : ''}
         </g>`;
@@ -234,7 +234,6 @@
         <g transform="translate(${xOff},-14)">
           <rect x="${-boxW / 2}" y="${-boxH}" width="${boxW}" height="${boxH}" rx="18"
                 fill="rgba(28,23,19,0.42)" stroke="${C.brassDark}" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.82"/>
-          <text x="0" y="${(-boxH / 2 + 12).toFixed(1)}" text-anchor="middle" font-family="${FONT}" font-size="${fSize}" font-weight="700" fill="${C.inkMuted}" opacity="${(1 - pFill * 0.85).toFixed(3)}">${esc(txt)}</text>
           ${pFill > 0.02 ? `
             <g opacity="${pFill.toFixed(3)}">
               <rect x="${-boxW / 2}" y="${-boxH}" width="${boxW}" height="${boxH}" rx="18" fill="${bg}" stroke="${col}" stroke-width="3.5"/>

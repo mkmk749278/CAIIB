@@ -340,7 +340,7 @@ window.B01_CH5 = [
     },
     "right": {
       "h": "Systematic",
-      "b": "Market-wide non-diversifiable",
+      "b": "The whole market",
       "t": "teal"
     },
     "lid": "N105b",
