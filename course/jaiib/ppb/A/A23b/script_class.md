@@ -1,6 +1,6 @@
 # A23b · "Who Pays for the Burnt Hand?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split second part of A23 (product liability, unfair contracts, personal data)
+- Status: **c1.2 LOCKED (25 Dec 2026)** · 2 of 2 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: A20.16–A20.18 (product liability, unfair contract, privacy).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Kadamba Bank, Hosapete: Keerthana, Thimmaiah, Gowri; Ningappa and his wife Gangavva (pressure cooker), Bhaskara. Case: Suvarnamukhi Commercial Bank, Parvathipuram: Madhuri, Chinna, Salma, Jacob.
@@ -36,7 +36,7 @@ N006 · Or all of them are bad, because somebody drew the valve too small. That 
 
 > 1 C: "2. DESIGN defect"
 
-N007 · Perhaps it is not built as the paper says. The paper promises three millimetres of steel, and it is two.
+N007 · Perhaps it is not built as the leaflet says. The leaflet promises three millimetres of steel, and it is two.
 
 > 1 C: "3. Deviates from the SPECIFICATIONS"
 
@@ -84,15 +84,15 @@ N017 · The third is the shop. Now you would say, he only took it from the shelf
 
 > 1 C: "PRODUCT SELLER (s. 86), who is not the maker"
 
-N018 · But sometimes he does. He told the factory how it should be built or packed.
+N018 · But in some cases the seller does pay. For example, he told the factory how it should be built or packed.
 
 > 1 C: "Controlled design, testing, packaging or labelling"
 
-N019 · He changed something on it, and this change did the harm.
+N019 · Or he changed something on it, and this change did the harm.
 
 > 1 C: "Altered or modified the product"
 
-N020 · He gave a promise of his own.
+N020 · Or he gave a promise of his own.
 
 > 1 C: "Gave an independent warranty"
 
@@ -144,7 +144,7 @@ N031 · Gangavva. The first one misused it, and the danger of a knife is obvious
 
 ## Contracts with teeth
 
-N032 · So much for bad products. But not only a product can be bad. A contract can be bad too, and the same Act calls it an unfair contract. Bhaskara is here again, with a paper of four pages. He wants a new machine, and he will pay for it in instalments. Read this for me, he says, my eyes are tired.
+N032 · So much for bad products. But a contract can be bad too, and the same Act calls it an unfair contract. Bhaskara is here again, with a paper of four pages. He wants a new machine, and he will pay for it in instalments. Read this for me, he says, my eyes are tired.
 
 > 1 C: "Small print"
 
@@ -160,11 +160,11 @@ N035 · If he wants to pay off the rest earlier, they refuse, although he would 
 
 > 1 C: "Sign 3: refuses EARLY REPAYMENT even with the applicable penalty"
 
-N036 · And the company may stop it on any day and give no reason. He may not.
+N036 · And the company can cancel the contract on any day without giving a reason, while he cannot.
 
 > 1 C: "Sign 4: ONE-SIDED TERMINATION without reasonable cause"
 
-N037 · On the last page they can sell the contract to somebody else, to his harm, and they need not ask him.
+N037 · On the last page, they can pass the contract on to somebody else, even if it harms him, and they need not ask him.
 
 > 1 C: "Sign 5: ASSIGNS the contract to the consumer's detriment without consent"
 
@@ -176,7 +176,7 @@ N039 · And you remember that the limits are different there. From the first rup
 
 > 1 C: "State: up to Rs 10 crore · National: above"
 
-N040 · For us at the bank this is a mirror. If a loan paper of ours has such teeth, then we sit on the other side of the table.
+N040 · For us at the bank this is a mirror. If a loan agreement of ours has such unfair clauses, then we end up on the other side of the table.
 
 > 1 C: "Applies to service providers too: banks"
 
@@ -186,11 +186,11 @@ N041 · There is a third thing that a shop can do wrong, and it has to do with y
 
 > 1 C: "Personal information passed on"
 
-N042 · If you gave it in confidence, then he may not pass it on. It is an unfair trade practice, and we met it already at the tailor's. The only exception is when a law demands it.
+N042 · If you gave your number in confidence, then the shop may not pass it on. It is an unfair trade practice, and we met it already at the tailor's. The only exception is when a law demands it.
 
 > 1 C: "Disclosing personal information given in confidence = UNFAIR TRADE PRACTICE (unless a law allows)"
 
-N043 · And there is a younger law only for this. The Digital Personal Data Protection Act of twenty twenty-three.
+N043 · And there is a newer law made just for this. The Digital Personal Data Protection Act of twenty twenty-three.
 
 > 1 C: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023"
 
@@ -202,7 +202,7 @@ N045 · Whoever wants your data must have your yes, your consent. And not every 
 
 > 1 C: "CONSENT: free · specific · informed · unconditional · unambiguous"
 
-N046 · A box that is already ticked for you is no yes. And you can take it back at any time.
+N046 · A box that is already ticked for you does not count as a yes. And you can take it back at any time.
 
 > 1 C: "Consent can be WITHDRAWN at any time"
 
@@ -296,7 +296,7 @@ N067 · In the making, in the design, or no warning. And also if it is not as pr
 
 > 1 C: "Making · design · specification · warranty · warning · Memory 2: one ground against the seller?" · H: 8 s
 
-N068 · If he changed it, for instance, or if nobody knows the maker. Third. When can nobody go to the seller?
+N068 · If he changed it, for instance, or if nobody knows the maker. Third. When can a buyer not hold the seller liable?
 
 > 1 C: "Altered it · own warranty · unknown maker · Memory 3: when is the seller safe?" · H: 7 s
 
@@ -308,11 +308,11 @@ N070 · Free, specific, informed. And also unconditional and unambiguous.
 
 > 1 C: "Free · specific · informed · unconditional · unambiguous"
 
-N071 · Gangavva counts it on the fingers of her good hand. The factory pays, if it was built or designed badly, or if it did not warn me. The repair man, if he was careless. The shop, if it changed something, or if nobody knows the maker. The bank does not. And who drank or played with the lid gets nothing.
+N071 · Gangavva counts it on the fingers of her good hand. The factory pays if it was built or designed badly. It also pays if it did not warn me. The repair man pays if he was careless. The shop pays if it changed something or if nobody knows the maker. The bank does not. Anybody who was drunk, or altered the lid, gets nothing.
 
 > 1 M: centre "A23b: who pays for the harm?" · "Maker: manufacturing, design, specification, warranty (even without negligence), warnings" · "Service provider: faulty, negligent, hid information" · "Seller: controlled, altered, own warranty, no care, maker unknown · NOT a mere financier" · "No claim: misuse, alteration, alcohol, obvious danger" · "Unfair contract: deposit, penalty, no early repayment, one-sided end, assignment · State or National: void" · "Data: DPDP Act 2023, consent free, specific, informed · can withdraw"
 
-N072 · Ningappa has one question left, and it has nothing to do with cookers. The road to my village was paid two years ago, and there is no road. Whom can I ask where the money went? And must they answer an old farmer?
+N072 · Ningappa has one question left, and it has nothing to do with cookers. The road to my village was paid for two years ago, and there is no road. Whom can I ask where the money went? And must they answer an old farmer?
 
 > 1 C: "Homework: a road paid for but never built → may a farmer ask, and must the office answer?"
 

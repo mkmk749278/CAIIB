@@ -14,7 +14,7 @@ N001 · There is mud on the floor of Kadamba Bank in Hosapete, a long brown line
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
-N002 · He came on foot, because his bus does not go in the rain. On paper there is a road to his village. It was paid two years ago. You were asked if a farmer may ask where the money went.
+N002 · He came on foot, because his bus does not go in the rain. On paper there is a road to his village. It was paid for two years ago. You were asked if a farmer may ask where the money went.
 
 > 1 C: "Homework: may a farmer ask? must the office answer?"
 
@@ -24,7 +24,7 @@ N003 · He may. And they must. It is one of the strongest rights that a small ma
 
 ## Who may ask?
 
-N004 · In the middle of this Act there is one very short sentence. All citizens have the right to information.
+N004 · In the middle of the Right to Information Act there is one very short sentence. All citizens have the right to information.
 
 > 1 C: "s. 3: ALL CITIZENS shall have the right to information"
 
@@ -32,7 +32,7 @@ N005 · Look at the word citizens. Ningappa is one, and so are you. But a man fr
 
 > 1 C: "UK citizen doing business in India → RTI application?" · H: 6 s
 
-N006 · He may not ask under this Act, even if he has lived here for twenty years. A company cannot ask either, because a company is no citizen.
+N006 · He may not ask under this Act, even if he has lived here for twenty years. A company cannot ask either, because a company is not a citizen.
 
 > 1 C: "Foreigner: NO · company: not a citizen"
 
@@ -50,7 +50,7 @@ N009 · Nothing. He needs no reason. They may only ask how they can reach him.
 
 ## Whom may one ask?
 
-N010 · Not everybody. You cannot ask your neighbour what he paid for his cow. You ask a public authority.
+N010 · And whom may he ask? Not everybody. You cannot ask your neighbour what he paid for his cow. You ask a public authority.
 
 > 1 C: "PUBLIC AUTHORITY"
 
@@ -120,7 +120,7 @@ N026 · He can have the files on a disk as well.
 
 > 1 C: "Electronic copy or printout"
 
-N027 · What he cannot do is to ask the officer, what would you do in my place, should I go to court? That is advice. It does not lie in any cupboard.
+N027 · But he cannot ask the officer for advice. What would you do in my place, should I go to court? That is advice. It does not lie in any cupboard.
 
 > 1 C: "NOT: asking for legal advice or an opinion that is not on record"
 
@@ -188,7 +188,7 @@ N042 · Mr Collins is British and buys cotton here. He asks for the rules of the
 
 > 1 C: "Q1. Mr Collins, British → under the RTI Act?" · H: 6 s
 
-N043 · Not under this Act. He is no citizen.
+N043 · Not under this Act. He is not a citizen.
 
 > 1 C: "Not a citizen"
 

@@ -1,6 +1,6 @@
 # A23 · "Bhaskara's Day at the Commission" · CLASS EDITION (c1, with cue sheet)
 
-- Status: **c1 written by Claude (25 Dec 2026)** · Split first part of A23 (procedure, orders, appeals, mediation, enforcement)
+- Status: **c1.1 LOCKED (25 Dec 2026)** · 4 of 4 past questions · last two fresh listeners 8.5 / 9 / 9.5 / 9 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A20.11–A20.15 (complaint, appeal, enforcement, mediation).
 - Rule / Edition note (opening card): "JAIIB Principles & Practices of Banking · Module A · May / June 2027".
 - Story: Bhaskara (tailor) with Keerthana and Thimmaiah at the District Commission, Ballari. Case: Champavathi Commercial Bank, Bobbili: Sudhir, Ramulu, Yasmin, Polaiah.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · We have taken a day off for this. You, Keerthana, Thimmaiah, and Bhaskara with his best shirt on. We sit on a long bench in Ballari, in the house of the District Commission.
+N001 · We have taken a day off for this. You, Keerthana, Thimmaiah, and Bhaskara with his best shirt on. We sit on a long bench in Ballari, inside the District Consumer Commission.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -32,7 +32,7 @@ N005 · Now the commission must say if it takes the case. For that it has twenty
 
 > 1 C: "ADMISSIBILITY: ordinarily within 21 DAYS"
 
-N006 · And if it says nothing in that time? Then you would think he waits for ever. But the Act is clever. If they are silent, his complaint is taken.
+N006 · And if it says nothing in that time? Then you would think he waits for ever. But the Act is clever. If they stay silent, his complaint is automatically admitted.
 
 > 1 C: "No decision in 21 days → DEEMED ADMITTED"
 
@@ -86,7 +86,7 @@ N018 · Hers by the first of July. His by the first of September.
 
 > 1 C: "1 July (3 months) · 1 September (5 months)"
 
-N019 · And there is a case where many were cheated, and nobody knows their names. A thousand people paid two rupees too much for milk. Then the seller pays at least a quarter of the value of what he sold.
+N019 · And what if a seller has cheated a great many people, and nobody knows their names? A thousand people paid two rupees too much for milk. Then the seller pays at least a quarter of the value of what he sold.
 
 > 1 C: "Many UNIDENTIFIABLE consumers: at least 25 % of the value of the defective goods or services"
 
@@ -112,7 +112,7 @@ N024 · If they agree, he writes a report. And within seven days the commission 
 
 > 1 C: "Settlement report → order within 7 DAYS"
 
-N025 · Five, five and seven. Now a question that is almost too simple. After such a peace, one of them is sorry about it, and he wants to appeal. Can he?
+N025 · Five, five and seven. Now a question that is almost too simple. After such a settlement, one of them regrets it, and he wants to appeal. Can he?
 
 > 1 C: "Appeal against a mediated settlement?" · H: 6 s
 
@@ -126,7 +126,7 @@ N027 · Back to our bench. Suppose that the order goes against you. First look i
 
 > 1 C: "REVIEW of its own order: error on the face of the record · within 30 DAYS"
 
-N028 · All three floors can do that. It is new.
+N028 · All three can do that, the District, the State and the National Commission. It is new.
 
 > 1 C: "District, State and National: power of review"
 
