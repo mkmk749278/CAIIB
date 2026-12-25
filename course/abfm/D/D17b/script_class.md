@@ -42,19 +42,19 @@ N008 · Two more were added later. Dryer number four hundred always sends minus 
 N009 · And the fifth is value. What do I get out of it? If it's nothing, then you've only got a full disk.
 > 2 C: "5 VALUE: is it USEFUL?"
 
-N010 · Listen, and tell me the V. A thousand new pictures a second. Half the addresses are wrong. Mails, videos and tables, all together.
-> 2 C: "1,000 pictures a SECOND = ? · half the addresses WRONG = ? · mails, videos, tables = ?" · H: 9 s
+N010 · Listen, and tell me the V for each. A thousand new pictures a second. Then, half the addresses are wrong. And then, mails, videos and tables, all together.
+> 2 C: "1,000 pictures a SECOND = ? · half the addresses WRONG = ? · mails, videos, tables = ?" · H: 12 s
 
 N011 · Velocity, veracity, variety.
 > 2 C: "VELOCITY · VERACITY · VARIETY"
 
-N012 · Many mix up two of them. Variety means many kinds. Veracity means true. And now an exam question that was wrong itself. Which isn't a mark of big data: volume, velocity, variety, veracity?
+N012 · Many mix up two of them. Variety means many kinds. Veracity means true. And now an exam question. Which isn't a mark of big data, volume, velocity, variety, or veracity?
 > 2 C: "NOT a mark of big data: volume / velocity / variety / veracity ?" · H: 6 s
 
-N013 · All four are marks. If you see that, look for something that isn't on the list of five.
+N013 · None of them. All four are marks, the question itself was wrong. If you see that, look for something that isn't on the list of five.
 > 2 C: "ALL are real Vs · look for an option outside the 5"
 
-N014 · A table with rows and columns is orderly, structured. A video isn't, unstructured. And something in between, with labels but without a table, like the messages of the dryers?
+N014 · And the many kinds have three names. A table with rows and columns is orderly, structured. A video isn't, unstructured. And something in between, with labels but without a table, like the messages of the dryers?
 > 2 C: "STRUCTURED: tables · UNSTRUCTURED: text, video · between, with labels ( JSON, XML ) = ?" · H: 5 s
 
 N015 · Semi-structured.
@@ -72,10 +72,10 @@ N017 · What if one of the hundred breaks? So every block is lying on several ma
 N018 · In this kitchen there are two kinds of helpers. One, the NameNode, has a book in which it says which block's lying where. She doesn't cook at all. The others, the DataNodes, have the blocks, and hand them out when somebody asks.
 > 3 C: "NAMENODE: the BOOK, which block is where · DATANODES: hold the BLOCKS, serve reading and writing"
 
-N019 · The exam only asks for the second. What's the main job of a DataNode?
-> 3 C: "DATANODE = keeps the book / STORES the data BLOCKS, serves read and write ?" · H: 5 s
+N019 · The exam only asks for the second. A customer's photo has to be read. Who gives the block out, the NameNode or a DataNode?
+> 3 C: "read a block → who hands it out: NAMENODE / DATANODE ?" · H: 5 s
 
-N020 · It stores the real blocks, and gives them out.
+N020 · The DataNode. It stores the real blocks, reads them and writes them. That's its main job.
 > 3 C: "STORES actual BLOCKS · read and write"
 
 N021 · And one man stands at the door and shares out the work. You take these four machines, you wait ten minutes. He stores nothing himself. His name is YARN.
@@ -87,10 +87,10 @@ N022 · Who knows where the block is? Who has it? Who shares out the machines?
 N023 · NameNode, DataNode, YARN.
 > 3 C: "NAMENODE · DATANODE · YARN"
 
-N024 · The first kitchen, MapReduce, was slow. After every step the cook put everything into the cupboard, and took it out again. The new one, Spark, keeps everything on the table. Table, that's the working memory. Which one's faster?
-> 3 C: "MAPREDUCE ( Hadoop ): after each step to the DISK · SPARK: keeps it in MEMORY → faster = ?" · H: 4 s
+N024 · The first kitchen, MapReduce, was slow. After every step the cook put everything into the cupboard and took it out again. The new one is called Spark. It keeps everything on the table, that's the working memory. How many times faster can it be, ten times or a hundred times?
+> 3 C: "MAPREDUCE ( Hadoop ): after each step to the DISK · SPARK: keeps it in MEMORY → faster by 10 / 100 × ?" · H: 5 s
 
-N025 · Spark, sometimes a hundred times. So you take it when it has to be quick, for fraud or for learning machines.
+N025 · Sometimes a hundred times. So you take Spark when it has to be quick, to catch fraud at once, or for machine learning.
 > 3 C: "SPARK: in memory, up to 100 × · live streams, machine learning"
 
 N026 · A bank calculates all interest once, overnight. A bank checks every card payment in the same second. Which kitchen for which?
@@ -111,7 +111,7 @@ N029 · And where do you keep it all? Think of water. In the bottle, it's clean,
 N030 · A lake takes in everything as it comes. Rain, leaves, fish. You clean it only when you want to drink. That's schema on read. That's a data lake.
 > 4 C: "DATA LAKE = everything RAW · order it only when you READ: schema on READ"
 
-N031 · You know E-T-L, fetch, transform, load. That's the way of the bottle. In the lake it's the other way round. First load, then transform. So which letters are swapped?
+N031 · You know E-T-L, extract, transform, load. That's the way of the bottle. In the lake it's the other way round. First load, then transform. So which letters are swapped?
 > 4 C: "bottle: E – T – L · lake: E – ? – ?" · H: 5 s
 
 N032 · E-L-T.
@@ -126,11 +126,11 @@ N034 · Lake, bottle.
 N035 · And some want both in one, the wide lake and the order of the bottle. They've called it a lakehouse.
 > 4 C: "LAKEHOUSE: the lake's freedom + the warehouse's ORDER"
 
-N036 · And what does a lake become when nobody looks after it, and nobody writes down what's in it?
-> 4 C: "a data lake without rules and a catalogue = ?" · H: 4 s
+N036 · And if nobody looks after a lake, and nobody writes down what's in it? Then it's called a data swamp. What was missing, more data, or a catalogue?
+> 4 C: "a data lake without rules = DATA SWAMP · missing: more data / a CATALOGUE ?" · H: 4 s
 
-N037 · A swamp. They really say it like that.
-> 4 C: "DATA SWAMP"
+N037 · A catalogue. They really say swamp.
+> 4 C: "DATA SWAMP → needs a CATALOGUE and rules"
 
 
 ## May the bank go into the cloud?
@@ -141,7 +141,7 @@ N038 · A hundred machines of your own are expensive, and most days they'd stand
 N039 · Swathi's boss is afraid. Our customers' accounts in somebody else's house? Never. And the new fraud program needs a hundred machines, but only on festival days. What would you do?
 > 5 C: "accounts must be SAFE · festival days need 100 machines → solution?" · H: 7 s
 
-N040 · Both. The accounts stay in your own cellar. And the great load goes to the rented machines. That's called hybrid.
+N040 · Both. The accounts stay on the bank's own machines. And the great load of the festival days goes to the rented ones. That's called hybrid.
 > 5 C: "HYBRID CLOUD: core and personal data in the OWN house + public cloud for the PEAKS"
 
 N041 · What's the main advantage when a bank joins its old system with the cloud? It's cheaper in any case. It never fails. Or, it's flexible and still safe.

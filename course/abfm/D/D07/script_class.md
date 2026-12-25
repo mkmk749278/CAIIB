@@ -1,6 +1,6 @@
-# D07 · "Seven Envelopes in a Shoe Box" · CLASS EDITION (r1, with cue sheet)
+# D07 · "Seven Envelopes in a Shoe Box" · CLASS EDITION (c4, with cue sheet)
 
-- Status: **r1 DRAFT (25 Dec 2026)** · written by Claude from the fact sheet, the past questions and the plan
+- Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 1 r1: 9 / 9 / 9 / 9 · Gemini 3 r2: 8 / 8.5 / 9.5 / 9; their points mended
 - Syllabus: D2.6, D2.8, D2.10 — stages of start-up funding; incubators and accelerators; angel investors and angel funds.
 - Rule / Edition note (opening card): "CAIIB ABFM · Advanced Business and Financial Management · Module D · May / June 2027 · rules up to 31 December 2026".
 - Story: Thulir Dryers, Coimbatore: Yazhini (she); Kabir (he); Mr. Ponnappa (he); Swathi of Mandovi Bank (she); see `story_D.md` and `D_status.md`.
@@ -39,10 +39,10 @@ N007 · Third, the seed. Now you build a simple version that somebody can really
 N008 · At this point most firms still fail. So the cheques are small. Who writes them? Rich single persons, whom you call angels. Small funds. And schemes of the State.
 > 2 C: "SEED money: ANGELS · micro funds · incubators, seed fund schemes · small cheques, highest risk"
 
-N009 · And the big venture capital funds? The textbook says, they come later. So if the exam gives you four sources and asks which doesn't belong to the seed stage, which one do you cross out?
+N009 · And the big venture capital funds? The exam gives you four sources, angels, incubators, a Government grant and venture capitalists, and asks which doesn't belong to the seed stage. Which one do you cross out?
 > 2 C: "NOT a seed source: angels / incubators / Government grant / VENTURE CAPITALISTS ?" · H: 5 s
 
-N010 · The venture capitalists. In real life a few small ones come early. In the exam they come at the next envelope.
+N010 · The venture capitalists. By the textbook they come at the next envelope, although in real life a few small ones come early.
 > 2 C: "✗ VENTURE CAPITALISTS at seed ( exam ) → they start at SERIES A"
 
 N011 · Fourth envelope. The thing is proven. People buy it, and they come again. Now you need money to do it big: more users, a real team, a second State. That's Series A.
@@ -57,7 +57,7 @@ N013 · The first is seed, the second is Series A. Finding out, and growing. If 
 N014 · Number five, Series B and Series C. The same again, only larger. New factories, other countries, perhaps you buy a competitor.
 > 2 C: "5 SERIES B, C: large EXPANSION · the risk falls, price and cheque rise"
 
-N015 · Number six, shortly before the end. The firm is grown up. It grows slowly now, but it earns steadily and lives on its own cash. That's maturity, and money at this stage is called mezzanine or pre-I-P-O.
+N015 · Number six, shortly before the end. The firm is grown up. It grows more slowly now, but it earns steadily and lives on its own cash. That's maturity, and money at this stage is called mezzanine or pre-I-P-O.
 > 2 C: "6 MATURITY, MEZZANINE / PRE-IPO: known product, slower growth, steady margins, own cash"
 
 N016 · And in the seventh envelope there's a door. The early investors want to go out. Either the shares go to the stock exchange, or another firm buys the whole. That's the exit.
@@ -105,7 +105,7 @@ N028 · So. Kabir puts dryers on a website: pay now, get it in winter. And besid
 N029 · The first. The second must go before anyone clicks on it.
 > 3 C: "✓ REWARD · ✗ EQUITY to the public"
 
-N030 · The exam likes to give you four names and four sentences. Many people give small amounts online. People lend to people. A fund gives young firms money for a share. A fund buys into grown-up firms, often the whole. Name them.
+N030 · And a fund that buys into grown-up firms, that's called private equity. The exam likes to give you four sentences, and you find the names. Many people give small amounts online. People lend to people. A fund gives young firms money for a share. A fund buys into grown-up firms, often the whole. Name them.
 > 3 C: "many small amounts online = ? · people lend to people = ? · share in a YOUNG firm = ? · share in a GROWN firm = ?" · H: 9 s
 
 N031 · Crowdfunding, peer-to-peer lending, venture capital, private equity.
@@ -144,7 +144,7 @@ N039 · Angel. And do angels buy listed companies, State bonds, houses? No. Star
 N040 · Many such people can put their money together. That's an angel fund, and there SEBI looks closely. Its family is called alternative investment funds, with three categories. The angel fund belongs to the first one.
 > 5 C: "ANGEL FUND = sub-category of CATEGORY I ALTERNATIVE INVESTMENT FUND ( AIF )"
 
-N041 · Who may join? In the old book it says: a private person with two crore of assets that you can touch, not counting his house, and some experience. And a company with a net worth of ten crore. That came in the exam more than twenty times.
+N041 · Who may join? In the old book it says: a private person with two crore of net tangible assets, that's things you can touch, not counting his house, and some experience. And a company with a net worth of ten crore. That came in the exam more than twenty times.
 > 5 C: "OLD RULE: person ₹2 CRORE net tangible assets ( without main home ) + experience · company ₹10 CRORE net worth"
 
 N042 · Since the ninth of September twenty twenty-five it's different. Now only an accredited investor may join. That's a person whom an agency has checked and who has a paper that says: he's rich enough to bear a loss.
@@ -177,7 +177,7 @@ N050 · Two crore. If it asks about a company, ten. But if the question names th
 
 ## Five new numbers
 
-N051 · Then the fund itself. What does each one have to put in at least? In the old days twenty-five lakh. Today? Nothing is prescribed any more. No minimum.
+N051 · Then the fund itself. What's the least that each investor has to put in? In the old days twenty-five lakh. Today? Nothing is prescribed any more. No minimum.
 > 6 C: "MINIMUM per investor: NONE ( old: ₹25 LAKH )"
 
 N052 · And how large does the fund have to be? The old book says five crore. That's gone. Instead you need five investors with the paper before the fund can say, we've begun. That's called the first close.
@@ -210,7 +210,7 @@ N060 · Where does it tip over? Fifty thousand is half a percent of one crore. B
 
 ## A foot from Palani
 
-N061 · A case, five marks. Palani Prosthetics makes light artificial feet. Sivagami and Elango have a first model, and eleven people walk with it. Sales, almost none. They want to find out whether hospitals buy it, and for that they need one crore forty lakh.
+N061 · Now all of it in one case, for five marks. Palani Prosthetics makes light artificial feet. Sivagami and Elango have a first model, and eleven people walk with it. Sales, almost none. They want to find out whether hospitals buy it, and for that they need one crore forty lakh.
 > 7 C: "PALANI PROSTHETICS: first model, 11 users, hardly any sales · needs ₹1.4 crore to test the market"
 
 N062 · One. Which stage is that?

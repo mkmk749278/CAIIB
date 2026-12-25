@@ -27,10 +27,10 @@ N003 · Anybody can print a leaf. So the world has agreed on rules, and each of 
 N004 · There's an organisation in Geneva that writes down how things are done properly all over the world. The size of a screw, the paper in your printer. I-S-O. It also writes standards about money and the environment.
 > 2 C: "ISO: INTERNATIONAL ORGANIZATION FOR STANDARDIZATION · worldwide, voluntary standards"
 
-N005 · Swathi begins with her own house. How should a bank behave as a whole, so that its money does good? Who decides there, what's the plan, what are the dangers, does it say openly what it does? For that there's one number that stands above all the others.
+N005 · Swathi begins with her own bank. How should a bank behave as a whole, so that its money does good? Who decides there, what's the plan, what are the dangers, does it say openly what it does? For that there's one number that stands above all the others.
 > 2 C: "a whole FINANCIAL HOUSE: governance · strategy · risk · impact · transparency"
 
-N006 · Thirty-two, two ten. Sustainable finance, from October twenty twenty-two. That's the one with the nineteen times.
+N006 · I-S-O thirty-two, two ten. Sustainable finance, from October twenty twenty-two. That's the one with the nineteen times.
 > 2 C: "ISO 32210 = SUSTAINABLE FINANCE ( October 2022 ) · guidance for ALL financial organisations"
 
 N007 · Say it once yourself. Sustainable finance is I-S-O?
@@ -111,7 +111,7 @@ N028 · And part four is the inspector. He comes from outside and checks the oth
 N029 · Yes. Whoever claims it must have it checked.
 > 5 C: "✓ MANDATORY when you claim it"
 
-N030 · Bonds, loans, list, inspector. Say it with the numbers. Which part is the list?
+N030 · Four parts, then. One for bonds, two for loans, and two more. Without looking, which number has the list, and which has the inspector?
 > 5 C: "1 bonds · 2 loans · ? = the LIST · ? = the INSPECTOR" · H: 5 s
 
 N031 · Three, and the inspector's four.
@@ -135,7 +135,7 @@ N035 · So is the roof with the dirty river green, by this rule?
 N036 · No. You may not help the sky and poison the river.
 > 6 C: "✗ harms elsewhere"
 
-N037 · And there's fourteen thousand eighty. It's about how you build methods for climate action at all. Remember only this: eighty is for methods, ninety-seven is for the banker's money.
+N037 · And there's fourteen thousand eighty. It's about how you build methods for climate action. Remember only this: eighty is for methods, ninety-seven is for the banker's money.
 > 6 C: "ISO 14080 ( 2018 ): methods for CLIMATE ACTION · 14097: the banker's money"
 
 N038 · One project's checked for harm. A bank's whole loan book is checked for the climate. Which number for each?
@@ -150,13 +150,13 @@ N039 · Fourteen thousand one hundred, fourteen thousand ninety-seven.
 N040 · All of them belong to an older family, the fourteen thousands. The head of the family is fourteen thousand one. It isn't about money. It's about how a factory runs its affairs so that it does less harm to the environment.
 > 7 C: "ISO 14001 = ENVIRONMENTAL MANAGEMENT SYSTEM ( EMS ) · requirements · you can be CERTIFIED"
 
-N041 · In April twenty twenty-six a new edition came out. In most books it still says twenty fifteen. If the exam asks for the present edition, which one's that?
-> 7 C: "current edition: 2015 or 2026?" · H: 4 s
+N041 · In April twenty twenty-six a new edition came out. In most books it still says twenty fifteen. An option says, the present edition is of twenty fifteen. Right or wrong?
+> 7 C: "current edition = 2015 → right / wrong ?" · H: 4 s
 
-N042 · Twenty twenty-six.
+N042 · Wrong. Today it's twenty twenty-six.
 > 7 C: "ISO 14001:2026 ( April 2026 ) · 2015 withdrawn"
 
-N043 · Her sister's fourteen thousand four. She only gives advice on how you set it up. Can you get a certificate from her?
+N043 · Beside it stands fourteen thousand four. It only gives advice on how you set it up. Can you get a certificate by it?
 > 7 C: "ISO 14004: GUIDELINES on how to set it up → certificate?" · H: 4 s
 
 N044 · No. Only by the one with the rules, fourteen thousand one.
@@ -264,7 +264,7 @@ N073 · Twenty twenty-two.
 N074 · Yazhini writes to the buyer again, and this time she's got something. Before she presses the button, give me the four great numbers, and the four parts.
 > 11 C: "4 NUMBERS → 4 matters · 14030: 4 PARTS" · H: 22 s
 
-N075 · Thirty-two, two ten for the house. Fourteen thousand seven for costs and benefits, fourteen thousand eight for the price in money. Fourteen thousand ninety-seven for the climate. And the parts are bond, loan, sorting list and inspector.
+N075 · Thirty-two, two ten for the whole bank. Fourteen thousand seven for costs and benefits, fourteen thousand eight for the price in money. Fourteen thousand ninety-seven for the climate. And the parts are bond, loan, sorting list and inspector.
 > 11 M: "32210: SUSTAINABLE FINANCE, 2022 · 14007: costs and benefits · 14008: MONEY VALUE · 14097: CLIMATE and finance, lenders report | 14030 GREEN DEBT: 1 bonds · 2 loans · 3 taxonomy · 4 verification | PROJECT: 14100 criteria, no harm, greenwashing · 14080 methods | FACTORY: 14001:2026 certificate · 14004 advice · 14040 / 44 life cycle | WHO: TC 322 finance, TC 207 environment"
 
 N076 · Look for a leaf on something in your kitchen. Is there a number beside it?

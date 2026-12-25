@@ -117,13 +117,13 @@ N030 · Within the green ones there are four kinds. And the question's always th
 N031 · The second is the green revenue bond. It's paid back from fees. A city sells a bond for its metro, and pays it back from the tickets.
 > 5 C: "2 GREEN REVENUE bond: paid from FEES, tickets, taxes"
 
-N032 · The third is the green project bond. It hangs on one single project. A solar park, and if the sun doesn't shine, you've got bad luck.
+N032 · The third is the green project bond. It hangs on one single project. A solar park, and if this one park earns nothing, the investor bears the loss.
 > 5 C: "3 GREEN PROJECT bond: paid from ONE project's income, its risk is yours"
 
-N033 · The fourth is the asset-backed one. Behind it stand certain things and what they earn, solar panels, or loans for electric cars. Now the exam's question. A bond's backed by the assets and the income of a solar farm. Which of the four is it?
-> 5 C: "4 SECURED / ASSET-BACKED green bond · backed by a SOLAR FARM'S assets = ?" · H: 6 s
+N033 · The fourth is the asset-backed one. Behind it stand certain things and what they earn, solar panels, or loans for electric cars. Now you. If these bonds aren't paid, investors can take the solar farm itself. Which of the four is it?
+> 5 C: "4 SECURED / ASSET-BACKED green bond · not paid → investors take the SOLAR FARM = ?" · H: 6 s
 
-N034 · Asset-backed. That came three times.
+N034 · The asset-backed one. In the exam it said, backed by the assets and the income of a solar farm. That came three times.
 > 5 C: "ASSET-BACKED BOND"
 
 
@@ -171,12 +171,8 @@ N046 · So in the exam it says, bonds for renewable energy in which the investor
 N047 · Green Masala bonds.
 > 7 C: "GREEN MASALA BONDS"
 
-N048 · And one short form was asked in full. S-E-C-I, the government company that puts out tenders for solar power. What do you think the S stands for? It isn't securities.
-> 7 C: "SECI = ? ENERGY CORPORATION OF INDIA" · H: 5 s
-
-N049 · Solar. Solar Energy Corporation of India.
-> 7 C: "SOLAR ENERGY CORPORATION OF INDIA"
-
+N048 · And one short form was asked in full. S-E-C-I, the government company that puts out tenders for solar power. That's the Solar Energy Corporation of India. The trap in the options is the word securities.
+> 7 C: "SECI = SOLAR ENERGY CORPORATION OF INDIA · ✗ Securities"
 
 ## What does the leaf cost?
 
@@ -189,13 +185,13 @@ N051 · Greenium. And who's pleased about it, the one who sells the paper, or th
 N052 · The one who sells it. He pays less. The buyer gets a little less, and a good conscience with it.
 > 8 C: "the ISSUER"
 
-N053 · And there's something that doesn't stand in any account. The firm shows that it means it. New buyers come who only want such papers.
+N053 · And there's a gain that you don't see in the accounts. The firm shows that it means it. New buyers come who only want such papers.
 > 8 C: "+ REPUTATION: shows real commitment · + new ESG investors · + long-term money"
 
-N054 · And the green label costs money. Somebody has to check, somebody has to give a stamp, every year somebody has to report. That's the disadvantage that they ask for.
+N054 · And the green label costs money. Somebody has to check, somebody has to give a stamp, every year somebody has to report. That's the disadvantage that the exam asks for.
 > 8 C: "COSTS: labelling, certification, verification, monitoring, reporting"
 
-N055 · Now Yazhini's question. Should she sell green bonds for ten crore? The inspector alone can cost up to a hundred thousand dollars. And large buyers want issues of a hundred million dollars and more. What do you advise her?
+N055 · Now Yazhini's question. Should she sell green bonds for ten crore? The check from outside alone can cost up to a hundred thousand dollars. And large buyers want issues of a hundred million dollars and more. What do you advise her?
 > 8 C: "THULIR: ₹10 crore green bond? · check up to USD 100,000 · buyers want USD 100 million + → ?" · H: 7 s
 
 N056 · No. Too small, too expensive. For somebody like her there's the green loan from the bank.
@@ -213,7 +209,7 @@ N058 · One. What's this paper called?
 N059 · A green Masala bond.
 > 9 C: "GREEN MASALA BOND"
 
-N060 · Two. The rupee falls by a tenth. What does the firm pay more?
+N060 · Two. The rupee falls by a tenth. How much more does the firm pay?
 > 9 C: "Q2. rupee −10% → firm pays ? more" · H: 5 s
 
 N061 · Nothing.
@@ -280,7 +276,7 @@ N079 · A private person.
 ## The white sheet
 
 N080 · Kabir puts the white sheet back. We need the money for dryers anyway, he says. Before you go: the three boxes, the colours, and who bears what in London.
-> 11 C: "3 BOXES · COLOURS · MASALA → who bears? · LEAF: + and −" · H: 14 s
+> 11 C: "3 BOXES · COLOURS · MASALA → who bears? · LEAF: + and −" · H: 18 s
 
 N081 · Sustainable, green, climate. Water, sun, people, and the promise. In London the buyer bears it. And the green label brings trust, and costs money.
 > 11 M: "BOXES: sustainable ( ESG ) > green > climate | GREEN BOND: ring-fenced · 4 kinds: standard, revenue, project, ASSET-BACKED | RELATIVES: blue water, yellow sun, transition · SOCIAL is not green · sustainability = both · LINKED = free use + target | FIRSTS: EIB 2007, World Bank 2008, YES BANK 2015, Ghaziabad 2021, India 2023 | MASALA: rupee, abroad, investor bears currency · SECI = SOLAR | LEAF: greenium, reputation v. cost of checks · foundations = GRANT"

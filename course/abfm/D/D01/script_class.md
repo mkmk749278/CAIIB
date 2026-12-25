@@ -66,20 +66,17 @@ N015 · And if somebody sells such a bond abroad, in dollars, it's called a fore
 N016 · Which of these is no hybrid? Venture debt, mezzanine debt, convertible debt, or an ordinary share?
 > 3 C: "NOT hybrid? VENTURE DEBT · MEZZANINE DEBT · CONVERTIBLE DEBT · TRADITIONAL EQUITY" · H: 6 s
 
-N017 · The ordinary share. It's pure. And in another paper stood a convertible bond, a preference share, a structured note, and an E-T-F. Which one doesn't belong?
+N017 · The ordinary share. It's pure. And in another paper stood a convertible bond, a preference share, a structured note, that's a bond tied to shares or an index, and an exchange-traded fund, a basket that many people buy together. Which one doesn't belong?
 > 3 C: "CONVERTIBLE BOND · PREFERENCE SHARE · STRUCTURED NOTE · ETF → not hybrid?" · H: 6 s
 
-N018 · The E-T-F, the exchange-traded fund. It's a basket in which many people have put their money together, like a mutual fund. No firm gets money for itself with it, and it's no paper between loan and share.
+N018 · The exchange-traded fund, the E-T-F. It's like a mutual fund. No firm gets money for itself with it, and it's no paper between loan and share.
 > 3 C: "✗ ETF, MUTUAL FUND: pooled investment, not a company's own security"
 
 N019 · A mutual fund, by the way, is set up as a trust, and its rules are new. SEBI has written them again, since April twenty twenty-six.
 > 3 C: "MUTUAL FUND = TRUST · SEBI ( Mutual Funds ) Regulations, 2026"
 
-N020 · One more that people put into the wrong corner. A bond whose interest changes every six months, because it hangs on the repo rate, with a fixed bit on top. What's it called?
-> 3 C: "Interest resets with a BENCHMARK + fixed spread = ?" · H: 5 s
-
-N021 · A floating rate note. F-R-N. Is it a hybrid?
-> 3 C: "FLOATING RATE NOTE, FRN → hybrid?" · H: 5 s
+N020 · One more that people put into the wrong corner. A bond whose interest changes every six months, because it hangs on the repo rate, with a fixed bit on top. It's called a floating rate note, F-R-N. Is it a hybrid?
+> 3 C: "FLOATING RATE NOTE, FRN: interest resets with a BENCHMARK + fixed spread → hybrid?" · H: 5 s
 
 N022 · No. It never becomes a share. It's a loan with a moving rate. And because the rate moves along, its price hardly falls when interest goes up.
 > 3 C: "✗ pure DEBT · low interest-rate risk"
@@ -87,7 +84,7 @@ N022 · No. It never becomes a share. It's a loan with a moving rate. And becaus
 N023 · And two that only start-ups or banks have. A start-up may take a convertible note, from twenty-five lakh on, and it has ten years to pay it back or turn it into shares. In old books it's five.
 > 3 C: "START-UP CONVERTIBLE NOTE: ≥ ₹25 LAKH in one tranche · up to 10 YEARS ( old: 5 )"
 
-N024 · And banks sell bonds that never end, A-T-one. If the bank gets into great trouble, this money's simply written off. A pensioner asks Swathi, is that like a fixed deposit?
+N024 · And banks sell bonds that never end, additional Tier one bonds, A-T-one. If the bank gets into great trouble, this money's simply written off. A pensioner asks Swathi, is that like a fixed deposit?
 > 3 C: "AT1 BOND: PERPETUAL, can be WRITTEN DOWN · = fixed deposit?" · H: 5 s
 
 N025 · No. Never let anybody believe that.
@@ -123,7 +120,7 @@ N033 · Now a question that was asked five times. Which of these is no advantage
 N034 · Easy to value. It's just the opposite.
 > 4 C: "✗ complex to value"
 
-N035 · And two others where the answer was all of the above. A benefit is money without giving away shares at once, a better credit rating, and money for many purposes. A risk is that it can cost more, that it's complicated, and that investors get more of a say.
+N035 · And two others where the answer was all of the above, once for the benefits and once for the risks. A benefit is money without giving away shares at once, a better credit rating, and money for many purposes. A risk is that it can cost more, that it's complicated, and that investors get more of a say.
 > 4 C: "KEY BENEFIT = ALL OF THE ABOVE · KEY RISK = ALL OF THE ABOVE"
 
 
@@ -168,10 +165,10 @@ N047 · Both.
 N048 · Who takes such money? A firm that already earns, and wants to grow. Or somebody who's buying a whole firm. With a first idea on a sheet of paper you don't get it, because each year there's interest to pay.
 > 5 C: "USED FOR: GROWTH, BUYOUTS, PROJECTS · needs steady CASH FLOW · ✗ idea-stage start-up"
 
-N049 · And is it cheap? Swathi thinks so, because it's a loan. Compare it with the bank's money, and with the owners'. Dearer or cheaper than each?
+N049 · And is it cheap? Swathi thinks so, because it's a loan. Compare it with the bank's money, and with the owners'. Does it cost more or less than each?
 > 5 C: "MEZZANINE cost compared with SENIOR DEBT? with EQUITY?" · H: 6 s
 
-N050 · Dearer than any other loan, and cheaper than shares.
+N050 · More than any other loan, and less than shares.
 > 5 C: "SENIOR DEBT < MEZZANINE < EQUITY"
 
 N051 · In India it mostly comes from private debt funds, which are registered with SEBI as category two, and from finance companies. A bank rarely does it itself.
@@ -180,7 +177,7 @@ N051 · In India it mostly comes from private debt funds, which are registered w
 
 ## A shoe that isn't one
 
-N052 · One small thing is left, because it stood in a question about this chapter. If a firm sells its shares to the public for the first time, the manager may sell up to fifteen per cent more, and support the price with it for thirty days. This is called the green shoe option. It'll come in the last class, slowly. Just the number now. How much per cent more?
+N052 · One small thing is left, a word from the share market that stood in a question about this chapter. If a firm sells its shares to the public for the first time, the manager may sell up to fifteen per cent more, and support the price with it for thirty days. This is called the green shoe option. It'll come in the last class, slowly. Just the number now. How much per cent more?
 > 6 C: "GREEN SHOE OPTION: up to ?% of the issue, 30 days" · H: 5 s
 
 N053 · Fifteen.
